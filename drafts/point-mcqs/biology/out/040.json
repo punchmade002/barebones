@@ -1,11 +1,11 @@
 {
  "bio34-s1.1.0": {
-  "q": "How do plants, algae and phytoplankton affect atmospheric carbon, and what does that make them in the carbon cycle?",
-  "a": "They fix CO₂ by photosynthesis into glucose and then biomass, so they act as carbon sinks.",
+  "q": "How do plants, algae and phytoplankton take carbon out of the air, making them carbon sinks?",
+  "a": "By fixing CO₂ by photosynthesis into glucose and then into the rest of their biomass.",
   "d": [
-   "They fix CO₂ by photosynthesis into glucose and then biomass, so they act as carbon sources.",
-   "They lock CO₂ into calcium carbonate shells and skeletons, so they act as carbon sinks.",
-   "They lock CO₂ into calcium carbonate shells and skeletons, so they act as carbon sources."
+   "By locking CO₂ into calcium carbonate shells and skeletons built from dissolved carbonate.",
+   "By dissolving CO₂ directly into surface water and storing it there as dissolved carbonate.",
+   "By absorbing CO₂ through their roots and storing it as carbonate in the soil around them."
   ]
  },
  "bio34-s1.3.0": {
@@ -18,12 +18,12 @@
   ]
  },
  "bio34-s1.3.2": {
-  "q": "What does combustion of biomass or fossil fuels combine with the carbon, what is released, and how fast?",
-  "a": "It combines the carbon with oxygen and releases it as CO₂ very quickly.",
+  "q": "Burning biomass or fossil fuels releases carbon very quickly; what does it combine with the carbon, and what is released?",
+  "a": "It combines the carbon with oxygen and releases it as CO₂.",
   "d": [
-   "It combines the carbon with hydrogen and releases it as CO₂ very slowly.",
-   "It combines the carbon with oxygen and releases it as methane very slowly.",
-   "It combines the carbon with hydrogen and releases it as methane very quickly."
+   "It combines the carbon with hydrogen and releases it as methane.",
+   "It combines the carbon with water and releases it as carbonic acid.",
+   "It combines the carbon with nitrogen and releases it as nitrogen oxides."
   ]
  },
  "bio34-s1.4.0": {
@@ -36,7 +36,7 @@
   ]
  },
  "bio34-s1.5.0": {
-  "q": "What are the fossil fuels coal, oil and natural gas, and what happened to them before they could decompose fully?",
+  "q": "When did the organisms that formed coal, oil and natural gas live, and what happened to their remains?",
   "a": "They are the remains of organisms that lived millions of years ago and were buried before they could decompose fully.",
   "d": [
    "They are the remains of organisms that lived thousands of years ago and were buried before they could decompose fully.",
@@ -63,25 +63,25 @@
   ]
  },
  "bio34-s2.0.2": {
-  "q": "In which form do plants mainly absorb nitrogen, and what must happen to nitrogen gas before it enters food chains?",
-  "a": "Mainly as nitrate ions dissolved in soil water; nitrogen gas must first be fixed into usable forms.",
+  "q": "In which form do plants mainly absorb nitrogen, and does it have to be fixed first?",
+  "a": "As nitrate ions dissolved in soil water, after nitrogen gas has been fixed into usable forms.",
   "d": [
-   "Mainly as nitrite ions dissolved in soil water; nitrogen gas must first be fixed into usable forms.",
-   "Mainly as nitrate ions dissolved in soil water; nitrogen gas must first be denitrified into usable forms.",
-   "Mainly as nitrite ions dissolved in soil water; nitrogen gas must first be denitrified into usable forms."
+   "As nitrite ions dissolved in soil water, after nitrogen gas has been fixed into usable forms.",
+   "As nitrogen gas taken in through the stomata, with no need for it to be fixed first.",
+   "As ammonia gas taken in through the leaves, with no need for it to be fixed first."
   ]
  },
  "bio34-s2.1.0": {
   "q": "What do free-living nitrogen-fixing bacteria convert N₂ into, and how does that nitrogen reach the soil?",
   "a": "Ammonium, which they use to make their own proteins; the nitrogen reaches the soil when they die and decompose.",
   "d": [
-   "Nitrite, which they use to make their own proteins; the nitrogen reaches the soil when they die and decompose.",
-   "Ammonium, which they use to make their own proteins; the nitrogen reaches the soil when they pass it to legume root nodules.",
-   "Nitrite, which they use to make their own proteins; the nitrogen reaches the soil when they pass it to legume root nodules."
+   "Nitrate, which they use to make their own proteins; the nitrogen reaches the soil when they die and decompose.",
+   "Ammonium, which they use to make their own proteins; the nitrogen reaches the soil when they secrete it continuously while alive.",
+   "Nitrate, which they use to make their own proteins; the nitrogen reaches the soil when they secrete it continuously while alive."
   ]
  },
  "bio34-s2.1.1": {
-  "q": "Where do the other nitrogen-fixing bacteria live, in which plants, and for whom do they fix nitrogen?",
+  "q": "Where do nitrogen-fixing bacteria that live in partnership with plants live, in which plants, and who gets the nitrogen?",
   "a": "In root nodules of legumes such as clover, peas and beans, fixing nitrogen for the plant.",
   "d": [
    "In stem nodules of legumes such as clover, peas and beans, fixing nitrogen for the soil.",
@@ -100,20 +100,20 @@
  },
  "bio34-s2.1.5": {
   "q": "Why do farmers grow clover with grass and use legumes in crop rotation?",
-  "a": "Their nitrogen-fixing bacteria reduce the need for nitrogen fertiliser.",
+  "a": "Their root bacteria fix nitrogen, which reduces the need for nitrogen fertiliser.",
   "d": [
-   "Their nitrogen-fixing bacteria reduce the need for phosphate fertiliser.",
-   "Their nitrogen-fixing bacteria reduce the need for irrigation water.",
-   "Their nitrogen-fixing bacteria reduce the need for crop pesticides."
+   "Their deep roots draw up water, which reduces the need for irrigation.",
+   "Their dense leaf cover shades out weeds, which reduces the need for herbicides.",
+   "Their leaves are eaten by pests instead of the crop, which reduces the need for pesticides."
   ]
  },
  "bio34-s2.1.b": {
-  "q": "What does nitrogen fixation convert, which organisms carry out the biological route, and where do they live?",
+  "q": "What does nitrogen fixation convert, and which organisms carry out the biological route, living where?",
   "a": "It converts nitrogen gas into ammonium, ammonia or nitrate; bacteria do this, living freely or in partnership with plants.",
   "d": [
-   "It converts nitrate into nitrogen gas; bacteria do this, living only inside the guts of animals.",
-   "It converts nitrogen gas into ammonium, ammonia or nitrate; fungi do this, living only inside the guts of animals.",
-   "It converts nitrate into nitrogen gas; fungi do this, living freely or in partnership with plants."
+   "It converts ammonium into nitrite and then nitrate; bacteria do this, living freely or in partnership with plants.",
+   "It converts nitrogen gas into ammonium, ammonia or nitrate; fungi do this, living in partnership with tree roots.",
+   "It converts ammonium into nitrite and then nitrate; fungi do this, living in partnership with tree roots."
   ]
  },
  "bio34-s2.3.1": {
@@ -126,57 +126,57 @@
   ]
  },
  "bio34-s2.3.2": {
-  "q": "How do animals get nitrogen, and what do they do with the proteins they eat?",
+  "q": "How do animals get nitrogen, and what do they do with it to make their own proteins?",
   "a": "Only by eating plants or other animals; they digest the proteins into amino acids and build their own proteins from them.",
   "d": [
-   "Only by eating plants as their food; they digest the proteins into amino acids and build their own proteins from them.",
    "Only by eating plants or other animals; they absorb the proteins whole and use them unchanged as their own proteins.",
-   "Only by eating plants as their food; they absorb the proteins whole and use them unchanged as their own proteins."
+   "Only by breathing in nitrogen gas; they convert it into amino acids and build their own proteins from them.",
+   "Only by absorbing nitrate through their skin; they convert it into amino acids and build their own proteins from them."
   ]
  },
  "bio34-s2.3.3": {
-  "q": "How do mammals excrete excess nitrogen, and what returns organic nitrogen to the soil?",
+  "q": "How do mammals excrete excess nitrogen, and which materials return organic nitrogen to the soil?",
   "a": "Mammals excrete it as urea in urine; faeces, urine, dead plants and dead animals all return organic nitrogen to the soil.",
   "d": [
    "Mammals excrete it as ammonia in sweat; faeces, urine, dead plants and dead animals all return organic nitrogen to the soil.",
-   "Mammals excrete it as urea in urine; faeces, urine, dead plants and dead animals all release nitrogen gas straight to the air.",
-   "Mammals excrete it as ammonia in sweat; faeces, urine, dead plants and dead animals all release nitrogen gas straight to the air."
+   "Mammals excrete it as urea in urine; just dead plants and dead animals, once they have decayed, return organic nitrogen to the soil.",
+   "Mammals excrete it as ammonia in sweat; just dead plants and dead animals, once they have decayed, return organic nitrogen to the soil."
   ]
  },
  "bio34-s2.4.0": {
   "q": "Which organisms carry out nitrogen decomposition, what form do they release the nitrogen in, and what is the step called?",
   "a": "Bacteria and fungi release the nitrogen as ammonia, forming ammonium in soil water; this step is called ammonification.",
   "d": [
-   "Bacteria and algae release the nitrogen as ammonia, forming ammonium in soil water; this step is called nitrification.",
+   "Bacteria and algae release the nitrogen as ammonia, forming ammonium in soil water; this step is called ammonification.",
    "Bacteria and fungi release the nitrogen as nitrite, forming nitrate in soil water; this step is called nitrification.",
-   "Bacteria and algae release the nitrogen as nitrite, forming nitrate in soil water; this step is called ammonification."
+   "Bacteria and algae release the nitrogen as nitrite, forming nitrate in soil water; this step is called nitrification."
   ]
  },
  "bio34-s2.5.0": {
-  "q": "What does nitrification convert, and what are its two steps in order?",
-  "a": "Ammonium into nitrate, in two oxidation steps: ammonium to nitrite, then nitrite to nitrate.",
+  "q": "Which two steps make up nitrification, in order, and are they oxidation or reduction?",
+  "a": "Oxidation: ammonium to nitrite, then nitrite to nitrate.",
   "d": [
-   "Ammonium into nitrate, in two reduction steps: ammonium to nitrite, then nitrite to nitrate.",
-   "Nitrate into ammonium, in two oxidation steps: nitrate to nitrite, then nitrite to ammonium.",
-   "Nitrate into ammonium, in two reduction steps: nitrate to nitrite, then nitrite to ammonium."
+   "Reduction: ammonium to nitrite, then nitrite to nitrate.",
+   "Oxidation: ammonium to nitrogen gas, then nitrogen gas to nitrate.",
+   "Reduction: ammonium to nitrogen gas, then nitrogen gas to nitrate."
   ]
  },
  "bio34-s2.6.0": {
-  "q": "What does denitrification convert, which bacteria carry it out, and where does the nitrogen end up?",
-  "a": "Nitrate in the soil into nitrogen gas by denitrifying bacteria, returning nitrogen to the atmosphere.",
+  "q": "Which type of soil bacteria converts nitrate back into nitrogen gas, returning nitrogen to the atmosphere?",
+  "a": "Denitrifying bacteria, which complete the nitrogen cycle.",
   "d": [
-   "Nitrogen gas from the air into nitrate by denitrifying bacteria, adding nitrogen to the soil.",
-   "Nitrate in the soil into nitrogen gas by nitrifying bacteria, returning nitrogen to the atmosphere.",
-   "Nitrogen gas from the air into nitrate by nitrifying bacteria, adding nitrogen to the soil."
+   "Nitrifying bacteria, which complete the nitrogen cycle.",
+   "Nitrogen-fixing bacteria, which complete the nitrogen cycle.",
+   "Ammonifying decomposer bacteria, which complete the nitrogen cycle."
   ]
  },
  "bio34-s3.1.0": {
   "q": "What does leached mean for nitrate in fertilised fields after rain, and why is nitrate lost so easily?",
   "a": "Washed down through the soil into streams and groundwater, because nitrate is very soluble.",
   "d": [
-   "Evaporated from the soil into the air above it, because nitrate is very soluble.",
-   "Washed down through the soil into streams and groundwater, because nitrate is very volatile.",
-   "Evaporated from the soil into the air above it, because nitrate is very volatile."
+   "Evaporated from the soil into the air above it, because nitrate is very volatile.",
+   "Taken up by crops and removed at harvest, because nitrate is very readily absorbed.",
+   "Broken down by sunlight at the soil surface, because nitrate is very unstable."
   ]
  },
  "bio34-s3.2.1": {
@@ -192,9 +192,9 @@
   "q": "In eutrophication, what does the algal bloom block, and what happens to the rooted plants and the algae below it?",
   "a": "It blocks light, so rooted plants and the algae below it die.",
   "d": [
-   "It blocks oxygen, so rooted plants and the algae below it die.",
-   "It blocks light, so rooted plants and the algae below it grow faster.",
-   "It blocks oxygen, so rooted plants and the algae below it grow faster."
+   "It blocks carbon dioxide, so rooted plants and the algae below it die.",
+   "It blocks light, so rooted plants and the algae below it are stunted but survive.",
+   "It blocks carbon dioxide, so rooted plants and the algae below it are stunted but survive."
   ]
  },
  "bio34-s3.2.3": {
@@ -207,21 +207,21 @@
   ]
  },
  "bio34-s3.2.4": {
-  "q": "In eutrophication, which decomposers feed on the dead algae and plants, what do they use up, and what happens to biochemical oxygen demand?",
+  "q": "In eutrophication, which decomposers feed on the dead algae and plants, what do they use or give off, and what happens to biochemical oxygen demand?",
   "a": "Aerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved oxygen, so biochemical oxygen demand rises.",
   "d": [
-   "Anaerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved oxygen, so biochemical oxygen demand falls.",
-   "Aerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved nitrate, so biochemical oxygen demand falls.",
-   "Anaerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved nitrate, so biochemical oxygen demand rises."
+   "Anaerobic decomposer bacteria feed on the dead matter and multiply, giving off hydrogen sulfide, so biochemical oxygen demand falls.",
+   "Aerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved nitrate, so biochemical oxygen demand stays low.",
+   "Anaerobic decomposer bacteria feed on the dead matter and multiply, using up dissolved nitrate, so biochemical oxygen demand stays low."
   ]
  },
  "bio34-s3.2.5": {
-  "q": "In the final stage of eutrophication, what happens to dissolved oxygen, and which fish die first because they need high oxygen?",
+  "q": "In the final stage of eutrophication, what changes in the water, and which fish are most affected?",
   "a": "Dissolved oxygen falls, so fish, especially salmon and trout, which need high oxygen, and invertebrates die.",
   "d": [
-   "Dissolved nitrate falls, so fish, especially salmon and trout, which need high oxygen, and invertebrates die.",
-   "Dissolved oxygen falls, so fish, especially eels and carp, which need high oxygen, and invertebrates die.",
-   "Dissolved nitrate falls, so fish, especially eels and carp, which need high oxygen, and invertebrates die."
+   "Dissolved nitrate rises to toxic levels, so fish, especially salmon and trout, which need high oxygen, and invertebrates die.",
+   "Dissolved oxygen falls, so fish, especially eels and carp, which need warm water, and invertebrates die.",
+   "Dissolved nitrate rises to toxic levels, so fish, especially eels and carp, which need warm water, and invertebrates die."
   ]
  }
 }

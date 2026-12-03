@@ -3,27 +3,27 @@
   "q": "What are the roles of the testa and the food store for the embryo in a seed?",
   "a": "The testa protects the embryo, and the food store supplies it until the seedling can photosynthesise.",
   "d": [
-   "The testa protects the embryo, and the food store supplies it until the seedling can flower.",
-   "The testa supplies the embryo, and the food store protects it until the seedling can photosynthesise.",
-   "The testa supplies the embryo, and the food store protects it until the seedling can flower."
+   "The testa protects the embryo, and the food store supplies it until the seedling is fully grown.",
+   "The testa digests food for the embryo, and the food store supplies it until the seedling can photosynthesise.",
+   "The testa digests food for the embryo, and the food store supplies it until the seedling is fully grown."
   ]
  },
  "bio24-s3.4.2": {
-  "q": "What does seeds within fruits spreading away from the parent reduce, and between whom and for which resources?",
-  "a": "It reduces competition between parent and offspring for light, water and nutrients.",
+  "q": "Seeds within fruits spread away from the parent. For which resources does this reduce competition between parent and offspring?",
+  "a": "It reduces competition for light, water and nutrients.",
   "d": [
-   "It reduces competition between offspring and other species for light, water and nutrients.",
-   "It reduces competition between parent and offspring for light, oxygen and warmth.",
-   "It reduces competition between offspring and other species for light, oxygen and warmth."
+   "It reduces competition for light, oxygen and warmth.",
+   "It reduces competition for pollinators, mates and seed dispersers.",
+   "It reduces competition for carbon dioxide, warmth and shelter."
   ]
  },
  "bio24-s3.4.3": {
-  "q": "What conditions can dry seeds with a tough testa survive, and what do they carry the species through to?",
-  "a": "They survive conditions that would kill the parent plant, such as winter or drought, so they carry the species through to a new growing season.",
+  "q": "Dry seeds with a tough testa survive conditions, such as winter or drought, that would kill the parent plant. What do they carry the species through to?",
+  "a": "They carry the species through to a new growing season.",
   "d": [
-   "They survive conditions that would kill the parent plant, such as winter or drought, so they carry the species to new habitats away from it.",
-   "They survive conditions that would kill the parent plant, such as spring rain or warm sunshine, so they carry the species through to a new growing season.",
-   "They survive conditions that would kill the parent plant, such as spring rain or warm sunshine, so they carry the species to new habitats away from it."
+   "They carry the species through to a new habitat away from the parent plant.",
+   "They carry the species through to a new generation formed without fertilisation.",
+   "They carry the species through to the next stage of fruit ripening on the parent."
   ]
  },
  "bio24-s3.4.4": {
@@ -46,20 +46,20 @@
  },
  "bio24-s4.0.0": {
   "q": "What does dispersal reduce competition for, and why does spreading the seeds out do this?",
-  "a": "It reduces competition between the young plants and the parent, and among the young plants, for light, water, minerals and space, because spread-out seeds are not all drawing on the same patch of soil.",
+  "a": "It reduces competition for light, water, minerals and space, because spread-out seeds are not all drawing on the same patch of soil.",
   "d": [
-   "It reduces competition between the young plants and the parent, and among the young plants, for light, water, minerals and space, because spread-out seeds are not all exposed to the same grazing animals.",
-   "It reduces competition between the young plants and the parent, and among the young plants, for light, oxygen, warmth and pollinators, because spread-out seeds are not all drawing on the same patch of soil.",
-   "It reduces competition between the young plants and the parent, and among the young plants, for light, oxygen, warmth and pollinators, because spread-out seeds are not all exposed to the same grazing animals."
+   "It reduces competition for pollinators and seed dispersers, because spread-out plants do not all rely on the same animals.",
+   "It reduces competition for warmth, oxygen and shelter, because spread-out seeds are not all exposed to the same weather.",
+   "It reduces competition for mates and territory, because spread-out plants do not all breed in the same place."
   ]
  },
  "bio24-s4.0.1": {
-  "q": "What does dispersal let a species do with new areas, and what does that allow it to do?",
-  "a": "Dispersal lets the species colonise new areas and new habitats, so it can grow beyond the place where the parent happens to live.",
+  "q": "Dispersal lets a species colonise new areas and new habitats. What does that allow it to do?",
+  "a": "Grow beyond the place where the parent happens to live.",
   "d": [
-   "Dispersal lets the species pollinate new areas and new habitats, so it can grow beyond the place where the parent happens to live.",
-   "Dispersal lets the species colonise new areas and new habitats, so it can stay concentrated in the place where the parent happens to live.",
-   "Dispersal lets the species pollinate new areas and new habitats, so it can stay concentrated in the place where the parent happens to live."
+   "Produce fruits without needing fertilisation by pollen.",
+   "Grow faster and taller than the parent plant did.",
+   "Escape competition from every other species around it."
   ]
  },
  "bio24-s4.0.b": {
@@ -72,30 +72,30 @@
   ]
  },
  "bio24-s4.2.0": {
-  "q": "What adaptations do wind-dispersed fruits or seeds have, and how do these help them travel?",
-  "a": "They are small and light, or have wings or parachutes that increase their surface area, so they fall slowly and are carried further by the wind.",
+  "q": "What do the wings or parachutes of wind-dispersed fruits and seeds do, and what effect does this have on their fall?",
+  "a": "They increase the surface area, so the fruit or seed falls slowly and is carried further by the wind.",
   "d": [
-   "They are small and light, or have wings or parachutes that reduce their surface area, so they fall quickly and land closer to the parent.",
-   "They are small and heavy, or have hooks or sticky hairs that increase their surface area, so they fall slowly and are carried further by the wind.",
-   "They are small and heavy, or have hooks or sticky hairs that reduce their surface area, so they fall quickly and land closer to the parent."
+   "They reduce the surface area, so the fruit or seed falls quickly and lands closer to the parent.",
+   "They increase the mass, so the fruit or seed falls quickly and lands closer to the parent.",
+   "They increase the stickiness, so the fruit or seed clings to passing animals and is carried further."
   ]
  },
  "bio24-s4.2.b": {
-  "q": "What decides how far wind carries a fruit or seed, and what build do wind-dispersed plants therefore make?",
-  "a": "Wind carries it further the more slowly it falls, so wind-dispersed plants make fruits or seeds that are light with a large surface area compared with their mass.",
+  "q": "Wind carries a fruit or seed further the more slowly it falls. What build do wind-dispersed plants therefore make?",
+  "a": "Fruits or seeds that are light with a large surface area compared with their mass.",
   "d": [
-   "Wind carries it further the more slowly it falls, so wind-dispersed plants make fruits or seeds that are heavy with a small surface area compared with their mass.",
-   "Wind carries it further the faster it falls, so wind-dispersed plants make fruits or seeds that are light with a large surface area compared with their mass.",
-   "Wind carries it further the faster it falls, so wind-dispersed plants make fruits or seeds that are heavy with a small surface area compared with their mass."
+   "Fruits or seeds that are heavy with a small surface area compared with their mass.",
+   "Fruits or seeds that are light with a small surface area compared with their mass.",
+   "Fruits or seeds that are heavy with a large surface area compared with their mass."
   ]
  },
  "bio24-s4.5.0": {
-  "q": "How do fruits dispersed on the outside of animals attach to them, and what happens to the fruits afterwards?",
-  "a": "Fruits have hooks or sticky surfaces that catch on the fur or feathers of passing animals, and fall or are brushed off later, away from the parent.",
+  "q": "Fruits dispersed on the outside of animals fall or are brushed off later, away from the parent. How do they attach to the animals?",
+  "a": "They have hooks or sticky surfaces that catch on the fur or feathers of passing animals.",
   "d": [
-   "Fruits have hooks or sticky surfaces that catch on the fur or feathers of passing animals, and pass out in the faeces later, away from the parent.",
-   "Fruits have hooks or sticky surfaces that catch on the stems or leaves of nearby plants, and fall or are brushed off later, away from the parent.",
-   "Fruits have hooks or sticky surfaces that catch on the stems or leaves of nearby plants, and pass out in the faeces later, away from the parent."
+   "They have wings or parachutes that carry them up onto the fur of passing animals.",
+   "They have sweet fleshy coats that make passing animals pick them up in their mouths.",
+   "They have dry pores that shake the seeds onto the fur of passing animals."
   ]
  },
  "bio25-s1.0.0": {
@@ -117,30 +117,30 @@
   ]
  },
  "bio25-s1.0.4": {
-  "q": "How do fully permeable and semi-permeable barriers differ, what decides passage through the semi-permeable one, and which example goes with each?",
-  "a": "Fully permeable lets water and all solutes through, e.g. the plant cell wall; semi-permeable lets water and small molecules through but not larger ones, by pore size, e.g. Visking tubing.",
+  "q": "Which examples go with fully permeable and semi-permeable barriers, and what decides passage through the semi-permeable one?",
+  "a": "Fully permeable: the plant cell wall; semi-permeable: Visking tubing, where passage is decided by the size of its pores.",
   "d": [
-   "Fully permeable lets water and all solutes through, e.g. Visking tubing; semi-permeable lets water and small molecules through but not larger ones, by pore size, e.g. the plant cell wall.",
-   "Fully permeable lets water and all solutes through, e.g. the plant cell wall; semi-permeable lets water and small molecules through but not larger ones, by charge, e.g. Visking tubing.",
-   "Fully permeable lets water and all solutes through, e.g. Visking tubing; semi-permeable lets water and small molecules through but not larger ones, by charge, e.g. the plant cell wall."
+   "Fully permeable: the plant cell wall; semi-permeable: Visking tubing, where passage is decided by the charge of the particles.",
+   "Fully permeable: Visking tubing; semi-permeable: the plant cell wall, where passage is decided by the size of its pores.",
+   "Fully permeable: Visking tubing; semi-permeable: the plant cell wall, where passage is decided by the charge of the particles."
   ]
  },
  "bio25-s1.0.6": {
-  "q": "What are the solute and the solvent in a solution, and how does water concentration differ in concentrated and dilute solutions?",
-  "a": "The solute (sugar or salt) dissolves in the solvent (water); a concentrated solution has much solute and a lower water concentration, a dilute solution has little solute and a higher one.",
+  "q": "A concentrated solution has much solute and a dilute solution has little. How does the concentration of water compare in each?",
+  "a": "The concentrated solution has a lower water concentration and the dilute solution has a higher one.",
   "d": [
-   "The solute (sugar or salt) dissolves in the solvent (water); a concentrated solution has much solute and a higher water concentration, a dilute solution has little solute and a lower one.",
-   "The solvent (sugar or salt) dissolves in the solute (water); a concentrated solution has much solute and a lower water concentration, a dilute solution has little solute and a higher one.",
-   "The solvent (sugar or salt) dissolves in the solute (water); a concentrated solution has much solute and a higher water concentration, a dilute solution has little solute and a lower one."
+   "The concentrated solution has a higher water concentration and the dilute solution has a lower one.",
+   "The concentrated and dilute solutions have the same water concentration, because water is the solvent in both.",
+   "The concentrated solution has no water at all, because the solute has used up the water."
   ]
  },
  "bio25-s1.1.0": {
-  "q": "What is diffusion, and what is the concentration gradient that it follows?",
-  "a": "Net movement of molecules or ions from higher to lower concentration until evenly spread; the gradient is the difference in concentration between two regions, and diffusion goes down it.",
+  "q": "What is diffusion, which carries on until particles are evenly spread, and what is the concentration gradient that it follows?",
+  "a": "Net movement of molecules or ions from higher to lower concentration; the gradient is the difference in concentration between two regions, and diffusion goes down it.",
   "d": [
-   "Net movement of molecules or ions from lower to higher concentration until evenly spread; the gradient is the difference in concentration between two regions, and diffusion goes up it.",
-   "Net movement of molecules or ions from higher to lower concentration until evenly spread; the gradient is the speed of particles moving between two regions, and diffusion goes down it.",
-   "Net movement of molecules or ions from lower to higher concentration until evenly spread; the gradient is the speed of particles moving between two regions, and diffusion goes up it."
+   "Net movement of molecules or ions from higher to lower concentration; the gradient is the speed of particles moving between two regions, and diffusion goes down it.",
+   "Net movement of molecules or ions from lower to higher concentration; the gradient is the difference in concentration between two regions, and diffusion goes up it.",
+   "Net movement of molecules or ions from lower to higher concentration; the gradient is the speed of particles moving between two regions, and diffusion goes up it."
   ]
  },
  "bio25-s1.1.6": {
@@ -171,57 +171,57 @@
   ]
  },
  "bio25-s1.2.2": {
-  "q": "Why do water molecules move in osmosis: what do solute molecules do, and which side do more free water molecules cross from?",
-  "a": "Solute molecules attract water molecules around them, so fewer are free to move in a concentrated solution, and more free water molecules cross from the dilute side than from the concentrated side.",
+  "q": "In osmosis, which side do more free water molecules cross from, and why?",
+  "a": "From the dilute side, because solute molecules in the concentrated solution attract water molecules around them, leaving fewer free to move.",
   "d": [
-   "Solute molecules attract water molecules around them, so fewer are free to move in a concentrated solution, and more free water molecules cross from the concentrated side than from the dilute side.",
-   "Solute molecules attract water molecules around them, so fewer are free to move in a dilute solution, and more free water molecules cross from the dilute side than from the concentrated side.",
-   "Solute molecules attract water molecules around them, so fewer are free to move in a dilute solution, and more free water molecules cross from the concentrated side than from the dilute side."
+   "From the concentrated side, because solute molecules repel water molecules, leaving more of them free to move.",
+   "From the concentrated side, because solute molecules pull water molecules across the membrane.",
+   "From the dilute side, because water molecules there carry more energy than those in the concentrated solution."
   ]
  },
  "bio25-s1.2.3": {
-  "q": "In osmosis, which way is the net flow of water, what stops it, and does water still cross in both directions?",
-  "a": "Net flow is into the concentrated solution until the concentrations are equal or a pressure, such as a cell wall, stops it; water still crosses in both directions, but more go one way.",
+  "q": "In osmosis, water crosses in both directions but there is a net flow into the concentrated solution. Besides a pressure such as a cell wall, what stops the net flow?",
+  "a": "The concentrations on both sides becoming equal.",
   "d": [
-   "Net flow is into the concentrated solution until all the water has crossed or a pressure, such as a cell wall, stops it; water crosses only in the direction of the net flow.",
-   "Net flow is into the dilute solution until the concentrations are equal or a pressure, such as a cell wall, stops it; water crosses only in the direction of the net flow.",
-   "Net flow is into the dilute solution until all the water has crossed or a pressure, such as a cell wall, stops it; water still crosses in both directions, but more go one way."
+   "The solute molecules crossing to the dilute side.",
+   "The membrane becoming saturated with water.",
+   "The dilute solution becoming warmer than the concentrated one."
   ]
  },
  "bio25-s1.3.0": {
   "q": "What do hypotonic, hypertonic and isotonic each mean for the outside solution, and what happens to the water?",
   "a": "Hypotonic means more dilute than the cell, so water enters it; hypertonic means more concentrated, so water leaves it; isotonic means the same concentration, so there is no net movement.",
   "d": [
-   "Hypotonic means more dilute than the cell, so water enters it; hypertonic means more dilute, so water leaves it; isotonic means the same concentration, so water leaves it slowly.",
-   "Hypotonic means more concentrated than the cell, so water leaves it; hypertonic means more concentrated, so water leaves it; isotonic means the same concentration, so water leaves it slowly.",
-   "Hypotonic means more concentrated than the cell, so water leaves it; hypertonic means more dilute, so water leaves it; isotonic means the same concentration, so there is no net movement."
+   "Hypotonic means more dilute than the cell, so water enters it; hypertonic means more concentrated, so water leaves it; isotonic means the same concentration, so no water crosses the membrane at all.",
+   "Hypotonic means more concentrated than the cell, so water leaves it; hypertonic means more dilute, so water enters it; isotonic means the same concentration, so there is no net movement.",
+   "Hypotonic means more concentrated than the cell, so water leaves it; hypertonic means more dilute, so water enters it; isotonic means the same concentration, so no water crosses the membrane at all."
   ]
  },
  "bio25-s1.3.1": {
-  "q": "What happens to animal cells in a hypotonic solution, why, and what is it called when red blood cells burst?",
-  "a": "They gain water, swell and may burst, because they have no cell wall to hold them in; red blood cells bursting is called haemolysis.",
+  "q": "Animal cells in a hypotonic solution gain water, swell and may burst. Why, and what is it called when red blood cells burst?",
+  "a": "They have no cell wall to hold them in; red blood cells bursting is called haemolysis.",
   "d": [
-   "They gain water, swell and may burst, because they have no vacuole to store the water; red blood cells bursting is called crenation.",
-   "They lose water, shrink and may collapse, because they have no cell wall to hold them in; red blood cells bursting is called crenation.",
-   "They lose water, shrink and may collapse, because they have no vacuole to store the water; red blood cells bursting is called haemolysis."
+   "They have no cell wall to hold them in; red blood cells bursting is called crenation.",
+   "They have no vacuole to store the water; red blood cells bursting is called haemolysis.",
+   "They have no vacuole to store the water; red blood cells bursting is called crenation."
   ]
  },
  "bio25-s1.3.2": {
-  "q": "What happens to animal cells and red blood cells in a hypertonic solution, and how must body fluids be kept?",
-  "a": "Animal cells lose water and shrink, and red blood cells become shrivelled and spiky (crenated), so body fluids must be kept isotonic with the cells.",
+  "q": "Animal cells lose water and shrink in a hypertonic solution. What happens to red blood cells, and how must body fluids be kept?",
+  "a": "Red blood cells become shrivelled and spiky (crenated), so body fluids must be kept isotonic with the cells.",
   "d": [
-   "Animal cells lose water and shrink, and red blood cells burst (haemolysis), so body fluids must be kept hypotonic to the cells.",
-   "Animal cells gain water and swell, and red blood cells become shrivelled and spiky (crenated), so body fluids must be kept hypotonic to the cells.",
-   "Animal cells gain water and swell, and red blood cells burst (haemolysis), so body fluids must be kept isotonic with the cells."
+   "Red blood cells become shrivelled and spiky (crenated), so body fluids must be kept hypotonic to the cells.",
+   "Red blood cells become shrivelled and collapsed (plasmolysed), so body fluids must be kept isotonic with the cells.",
+   "Red blood cells become shrivelled and collapsed (plasmolysed), so body fluids must be kept hypotonic to the cells."
   ]
  },
  "bio25-s1.3.3": {
-  "q": "What happens to plant cells in a hypotonic solution, and what is the pressure of the contents on the wall called?",
-  "a": "They take water into the vacuole, the cytoplasm is pushed against the wall, so the cell becomes turgid and does not burst; the pressure of the contents on the wall is turgor pressure.",
+  "q": "Plant cells in a hypotonic solution become turgid and do not burst. Where does the water go, and what is the pressure of the contents against the wall called?",
+  "a": "The water goes into the vacuole; the pressure of the contents against the wall is turgor pressure.",
   "d": [
-   "They take water into the vacuole, the cytoplasm is pushed against the wall, so the cell becomes flaccid and may burst; the pressure of the contents on the wall is root pressure.",
-   "They take water into the chloroplasts, the cytoplasm is pushed against the wall, so the cell becomes turgid and does not burst; the pressure of the contents on the wall is root pressure.",
-   "They take water into the chloroplasts, the cytoplasm is pushed against the wall, so the cell becomes flaccid and may burst; the pressure of the contents on the wall is turgor pressure."
+   "The water goes into the chloroplasts; the pressure of the contents against the wall is turgor pressure.",
+   "The water goes into the vacuole; the pressure of the contents against the wall is root pressure.",
+   "The water goes into the chloroplasts; the pressure of the contents against the wall is root pressure."
   ]
  }
 }

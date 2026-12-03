@@ -21,18 +21,18 @@
   "q": "In Dalton's theory, what happens to atoms in a chemical reaction, and what does the reaction therefore do?",
   "a": "Atoms are not created or destroyed in chemical reactions, so a reaction only rearranges the atoms that were already there.",
   "d": [
-   "Atoms are not created or destroyed in chemical reactions, so a reaction turns the atoms that were already there into atoms of other elements.",
-   "Atoms are created but not destroyed in chemical reactions, so a reaction only rearranges the atoms that were already there.",
-   "Atoms are created but not destroyed in chemical reactions, so a reaction turns the atoms that were already there into atoms of other elements."
+   "Atoms are rearranged but some are destroyed in chemical reactions, so a reaction leaves fewer atoms than it started with.",
+   "Atoms are split in chemical reactions, so a reaction divides the atoms that were already there into smaller particles.",
+   "Atoms are created as new compounds form in chemical reactions, so a reaction produces more atoms than it started with."
   ]
  },
  "chem2-s1.0.3": {
   "q": "What did Thomson discover in 1897 using cathode rays, and what did it show about atoms?",
   "a": "The electron, a negatively charged particle much lighter than an atom, which showed that atoms are divisible.",
   "d": [
-   "The electron, a negatively charged particle much lighter than an atom, which showed that atoms are indivisible.",
    "The electron, a positively charged particle much lighter than an atom, which showed that atoms are divisible.",
-   "The electron, a positively charged particle much lighter than an atom, which showed that atoms are indivisible."
+   "The electron, a negatively charged particle much lighter than an atom, which showed that atoms have a dense central nucleus.",
+   "The electron, a positively charged particle much lighter than an atom, which showed that atoms have a dense central nucleus."
   ]
  },
  "chem2-s1.0.4": {
@@ -40,74 +40,74 @@
   "a": "A sphere of positive charge with negative electrons embedded in it, neutral overall because the charges cancel.",
   "d": [
    "A dense positive centre with negative electrons orbiting it, neutral overall because the charges cancel.",
-   "A sphere of positive charge with negative electrons embedded in it, positive overall because the sphere outweighs the electrons.",
-   "A dense positive centre with negative electrons orbiting it, positive overall because the centre outweighs the electrons."
+   "A sphere of positive charge with negative electrons embedded in it, neutral overall because neutrons balance the charge.",
+   "A dense positive centre with negative electrons orbiting it, neutral overall because neutrons balance the charge."
   ]
  },
  "chem2-s1.0.b": {
   "skip": true
  },
  "chem2-s1.1.0": {
-  "q": "Who carried out the 1909 gold-foil experiment, and what did they fire at what?",
-  "a": "Geiger and Marsden, directed by Rutherford, fired small, fast, positively charged alpha particles at a very thin sheet of gold foil.",
+  "q": "Who directed the 1909 gold-foil experiment, and what did Geiger and Marsden fire at the foil?",
+  "a": "Rutherford directed it, and they fired small, fast, positively charged alpha particles at a very thin sheet of gold foil.",
   "d": [
-   "Geiger and Marsden, directed by Thomson, fired tiny, fast, negatively charged beta particles at a very thin sheet of gold foil.",
-   "Geiger and Marsden, directed by Thomson, fired small, fast, positively charged alpha particles at a thick sheet of silver foil.",
-   "Geiger and Marsden, directed by Rutherford, fired tiny, fast, negatively charged beta particles at a thick sheet of silver foil."
+   "Thomson directed it, and they fired small, fast, positively charged alpha particles at a very thin sheet of gold foil.",
+   "Rutherford directed it, and they fired small, fast, negatively charged beta particles at a very thin sheet of gold foil.",
+   "Thomson directed it, and they fired small, fast, negatively charged beta particles at a very thin sheet of gold foil."
   ]
  },
  "chem2-s1.1.1": {
   "q": "Where was the fluorescent screen placed in the gold-foil experiment, and what did it show?",
-  "a": "A fluorescent screen placed around the foil, which flashed where a particle hit it and showed where the particles went.",
+  "a": "Around the foil, so it flashed wherever a particle hit it and showed where all the particles went.",
   "d": [
-   "A fluorescent screen placed only behind the foil, which flashed where a particle hit it and showed where the particles went.",
-   "A fluorescent screen placed around the foil, which flashed where a particle hit it and showed how fast the particles went.",
-   "A fluorescent screen placed only behind the foil, which flashed where a particle hit it and showed how fast the particles went."
+   "Only behind the foil, so it flashed wherever a particle hit it and showed where the forward-going particles went.",
+   "Only in front of the foil, so it flashed wherever a particle hit it and showed where the reflected particles went.",
+   "Only to one side of the foil, so it flashed wherever a particle hit it and showed where the sideways particles went."
   ]
  },
  "chem2-s1.1.2": {
   "q": "What happened to most of the particles in the gold-foil experiment, and what did this show about the atom?",
   "a": "Most particles passed straight through the foil, so most of the atom is empty space.",
   "d": [
-   "Most particles passed straight through the foil, so most of the atom is solid positive charge.",
-   "Most particles were deflected through large angles, so most of the atom is empty space.",
-   "Most particles were deflected through large angles, so most of the atom is solid positive charge."
+   "Most particles were deflected through small angles, so the positive charge is spread evenly through the atom.",
+   "Most particles bounced straight back from the foil, so most of the atom is dense solid matter.",
+   "Most particles were absorbed by the foil, so most of the atom is packed with electrons."
   ]
  },
  "chem2-s1.1.3": {
-  "q": "What deflection of alpha particles was seen in the gold-foil experiment, and what did it show about the atom?",
-  "a": "Some particles were deflected through large angles, so a concentrated region of positive charge repels them, because like charges repel.",
+  "q": "Some alpha particles were deflected through large angles in the gold-foil experiment. What did this show about the atom, and why?",
+  "a": "A concentrated region of positive charge repels them, because like charges repel.",
   "d": [
-   "Most particles were deflected through small angles, so a concentrated region of positive charge repels them, because like charges repel.",
-   "Some particles were deflected through large angles, so a concentrated region of negative charge attracts them, because opposite charges attract.",
-   "Most particles were deflected through small angles, so a concentrated region of negative charge attracts them, because opposite charges attract."
+   "A concentrated region of negative charge attracts them, because opposite charges attract.",
+   "A large, spread-out region of positive charge repels them, because like charges repel.",
+   "A large, spread-out region of negative charge attracts them, because opposite charges attract."
   ]
  },
  "chem2-s1.1.4": {
   "q": "How many particles bounced straight back in the gold-foil experiment, and what did this show about the positive region?",
   "a": "A very few particles bounced straight back, so the positive region is very small and very dense, with almost all of the atom's mass.",
   "d": [
-   "Many particles bounced straight back, so the positive region is very small and very dense, with almost all of the atom's mass.",
-   "A very few particles bounced straight back, so the positive region is fairly large and spread out, with little of the atom's mass.",
-   "Many particles bounced straight back, so the positive region is fairly large and spread out, with little of the atom's mass."
+   "Many particles bounced straight back, so the positive region fills most of the atom, with most of its mass.",
+   "No particles bounced straight back, so the positive region is fairly large and spread out, with little of the atom's mass.",
+   "A very few particles bounced straight back, so the positive region is very small and light, with most of the atom's mass in the electrons."
   ]
  },
  "chem2-s1.1.5": {
-  "q": "Who published the nuclear model, when, and what did it describe?",
-  "a": "Rutherford in 1911: a tiny, dense, positively charged nucleus at the centre, with electrons moving around it in mostly empty space.",
+  "q": "Who published the nuclear model of the atom, with a tiny, dense, positively charged nucleus and electrons moving around it in mostly empty space, and when?",
+  "a": "Rutherford in 1911.",
   "d": [
-   "Thomson in 1897: a tiny, dense, positively charged nucleus at the centre, with electrons moving around it in mostly empty space.",
-   "Rutherford in 1911: a large, light, positively charged sphere at the centre, with electrons embedded throughout it.",
-   "Thomson in 1897: a large, light, positively charged sphere at the centre, with electrons embedded throughout it."
+   "Thomson in 1897.",
+   "Rutherford in 1897.",
+   "Thomson in 1911."
   ]
  },
  "chem2-s1.1.6": {
-  "q": "What does the nucleus contain, and who identified the proton and who discovered the neutron?",
-  "a": "Positive protons and neutrons with no charge; Rutherford identified the proton and Chadwick discovered the neutron in 1932.",
+  "q": "The nucleus contains positive protons and neutrons with no charge. Who identified the proton, and who discovered the neutron and when?",
+  "a": "Rutherford identified the proton and Chadwick discovered the neutron in 1932.",
   "d": [
-   "Positive protons and neutrons with no charge; Chadwick identified the proton and Rutherford discovered the neutron in 1932.",
-   "Positive protons and negative neutrons; Rutherford identified the proton and Chadwick discovered the neutron in 1932.",
-   "Positive protons and negative neutrons; Chadwick identified the proton and Rutherford discovered the neutron in 1932."
+   "Chadwick identified the proton and Rutherford discovered the neutron in 1932.",
+   "Rutherford identified the proton and Chadwick discovered the neutron in 1913.",
+   "Chadwick identified the proton and Rutherford discovered the neutron in 1913."
   ]
  },
  "chem2-s1.1.7": {
@@ -118,8 +118,8 @@
   "a": "A beam of particles is fired at a target and the paths of the deflected particles are studied; the plum pudding model could not explain the results.",
   "d": [
    "A beam of particles is fired at a target and the paths of the deflected particles are studied; the Bohr model could not explain the results.",
-   "A beam of particles is fired at a target and the light given out by the target is studied; the plum pudding model could not explain the results.",
-   "A beam of particles is fired at a target and the light given out by the target is studied; the Bohr model could not explain the results."
+   "A beam of particles is fired at a target and the number of particles absorbed by the target is counted; the plum pudding model could not explain the results.",
+   "A beam of particles is fired at a target and the number of particles absorbed by the target is counted; the Bohr model could not explain the results."
   ]
  },
  "chem2-s1.2.0": {
@@ -135,9 +135,9 @@
   "q": "Why does an electron in a given energy level in the Bohr model stay in that level?",
   "a": "An electron in a given energy level does not lose energy, so it stays in that level rather than spiralling inwards.",
   "d": [
-   "An electron in a given energy level gains energy steadily, so it stays in that level rather than spiralling inwards.",
-   "An electron in a given energy level loses energy only as heat, so it stays in that level rather than spiralling inwards.",
-   "An electron in a given energy level has no charge, so it stays in that level rather than spiralling inwards."
+   "An electron in a given energy level is repelled by the other electrons, so it stays in that level rather than spiralling inwards.",
+   "An electron in a given energy level is shielded from the nucleus by neutrons, so it stays in that level rather than spiralling inwards.",
+   "An electron in a given energy level moves too fast to be attracted by the nucleus, so it stays in that level rather than spiralling inwards."
   ]
  },
  "chem2-s1.2.2": {
@@ -145,17 +145,17 @@
   "a": "It moves to a higher energy level by absorbing a definite amount of energy.",
   "d": [
    "It moves to a higher energy level by absorbing any amount of energy.",
-   "It moves to a lower energy level by absorbing a definite amount of energy.",
-   "It moves to a lower energy level by absorbing any amount of energy."
+   "It moves to a higher energy level by absorbing energy gradually in small steps.",
+   "It moves to a higher energy level by absorbing at least a minimum amount of energy."
   ]
  },
  "chem2-s1.2.3": {
   "q": "What happens when an electron falls back to a lower energy level, and what does this explain?",
   "a": "It emits light of a definite energy, which explains the lines in emission spectra.",
   "d": [
-   "It absorbs light of a definite energy, which explains the lines in emission spectra.",
-   "It emits light of a definite energy, which explains the continuous band of colours in a spectrum.",
-   "It absorbs light of a definite energy, which explains the continuous band of colours in a spectrum."
+   "It emits light of a definite energy, which explains the lines in absorption spectra.",
+   "It emits light of a definite energy, which explains why the atom stays stable.",
+   "It emits light of a continuous range of energies, which explains the continuous band of colours in a spectrum."
   ]
  },
  "chem2-s1.2.4": {
@@ -180,9 +180,9 @@
   "q": "When did Bohr propose energy levels, and what was he trying to explain?",
   "a": "In 1913, to explain why atoms emit light only at certain frequencies.",
   "d": [
-   "In 1913, to explain why alpha particles are deflected by gold foil.",
+   "In 1913, to explain why atoms of the same element can have different masses.",
    "In 1911, to explain why atoms emit light only at certain frequencies.",
-   "In 1911, to explain why alpha particles are deflected by gold foil."
+   "In 1911, to explain why atoms of the same element can have different masses."
   ]
  },
  "chem2-s1.3.0": {
@@ -204,12 +204,12 @@
   ]
  },
  "chem2-s1.3.2": {
-  "q": "What evidence led to the orbital model, and what could Bohr's fixed circular paths not describe?",
-  "a": "Evidence that electrons behave as waves as well as particles, which a fixed circular path cannot describe.",
+  "q": "What evidence led to the orbital model, which replaced Bohr's fixed circular paths?",
+  "a": "That electrons behave as waves as well as particles.",
   "d": [
-   "Electrons behave as particles only, which a fixed circular path cannot describe.",
-   "Electrons behave as waves as well as particles, which a region of probability cannot describe.",
-   "Electrons behave as particles only, which a region of probability cannot describe."
+   "That electrons behave as particles only, not as waves.",
+   "That electrons behave as waves only, not as particles.",
+   "That electrons have no definite energy."
   ]
  }
 }

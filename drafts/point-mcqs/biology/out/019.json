@@ -1,11 +1,11 @@
 {
  "bio16-s2.1.2": {
-  "q": "Why does each gamete receive a different mix of chromosomes in meiosis, and what does it receive?",
+  "q": "How do homologous pairs behave in the first division of meiosis, and what does each gamete then receive?",
   "a": "Homologous pairs line up and separate independently of one another, so each gamete gets a random mixture of maternal and paternal chromosomes.",
   "d": [
-   "Homologous pairs line up and separate independently of one another, so each gamete gets chromosomes from one parent only, maternal or paternal.",
-   "Homologous pairs line up and separate together as a block, so each gamete gets a random mixture of maternal and paternal chromosomes.",
-   "Homologous pairs line up and separate together as a block, so each gamete gets chromosomes from one parent only, maternal or paternal."
+   "Homologous pairs line up and separate together as a block, so each gamete gets either all the maternal or all the paternal chromosomes.",
+   "Sister chromatids line up and separate independently of one another, so each gamete gets a random mixture of the two copies of each chromosome.",
+   "Homologous pairs are copied again between the divisions, so each gamete gets a double set of maternal and paternal chromosomes."
   ]
  },
  "bio16-s2.1.3": {
@@ -13,35 +13,35 @@
   "a": "2²³, more than 8 million combinations, the basis of Mendel's Law of Independent Assortment.",
   "d": [
    "2²³, more than 8 million combinations, the basis of Mendel's Law of Segregation.",
-   "23², about 500 combinations, the basis of Mendel's Law of Independent Assortment.",
-   "23², about 500 combinations, the basis of Mendel's Law of Segregation."
+   "2²², about 4 million combinations, the basis of Mendel's Law of Independent Assortment.",
+   "2²², about 4 million combinations, the basis of Mendel's Law of Segregation."
   ]
  },
  "bio16-s2.1.4": {
-  "q": "Which chromosomes exchange matching segments during meiosis, in which division, and what is the process called?",
-  "a": "Homologous chromosomes exchange matching segments in the first division (crossing over), mixing their alleles.",
+  "q": "Which chromosomes exchange matching segments in crossing over, and in which division of meiosis does it happen?",
+  "a": "Homologous chromosomes exchange matching segments in the first division, mixing their alleles.",
   "d": [
-   "Homologous chromosomes exchange matching segments in the second division (crossing over), mixing their alleles.",
-   "Sister chromatids exchange matching segments in the first division (crossing over), mixing their alleles.",
-   "Sister chromatids exchange matching segments in the second division (crossing over), mixing their alleles."
+   "Homologous chromosomes exchange matching segments in the second division, mixing their alleles.",
+   "Sister chromatids exchange matching segments in the first division, mixing their alleles.",
+   "Sister chromatids exchange matching segments in the second division, mixing their alleles."
   ]
  },
  "bio16-s2.1.5": {
-  "q": "How does random fertilisation add variation, and which offspring are the exception?",
-  "a": "Any one of a huge number of different sperm may fuse with any one of a huge number of different eggs, so offspring differ from each other except identical twins.",
+  "q": "Any one of a huge number of different sperm may fuse with any one of a huge number of different eggs, so offspring differ from each other. Which offspring are the exception?",
+  "a": "Identical twins, which come from one fertilised egg that splits in two.",
   "d": [
-   "Any one of a huge number of different sperm may fuse with any one of a huge number of different eggs, so offspring differ from each other except non-identical twins.",
-   "Each of a huge number of different sperm can fuse only with one matching egg out of a huge number of different eggs, so offspring differ from each other except identical twins.",
-   "Each of a huge number of different sperm can fuse only with one matching egg out of a huge number of different eggs, so offspring differ from each other except non-identical twins."
+   "Non-identical twins, which come from two eggs fertilised by two sperm.",
+   "Half-siblings, which share only one parent but not the other.",
+   "Siblings born in the same year, which come from the same two parents."
   ]
  },
  "bio16-s2.1.6": {
-  "q": "How does meiosis keep the chromosome number constant across generations, and what would happen without it?",
-  "a": "Gametes are haploid, so the zygote is diploid (n + n = 2n); without meiosis the number would double every generation.",
+  "q": "What would happen to the chromosome number in each generation if meiosis did not halve it in the gametes?",
+  "a": "It would double every generation, since two diploid gametes would give a tetraploid zygote (2n + 2n = 4n).",
   "d": [
-   "Gametes are haploid, so the zygote is diploid (n + n = 2n); without meiosis the number would halve every generation.",
-   "Gametes are diploid, so the zygote is tetraploid (2n + 2n = 4n); without meiosis the number would double every generation.",
-   "Gametes are diploid, so the zygote is tetraploid (2n + 2n = 4n); without meiosis the number would halve every generation."
+   "It would increase by one chromosome every generation, since each gamete would add a single extra chromosome.",
+   "It would stay constant, since mitosis in the zygote would halve the number (4n to 2n).",
+   "It would rise only in males, since only sperm would carry the full diploid number (2n + n = 3n)."
   ]
  },
  "bio16-s2.1.b": {
@@ -54,30 +54,30 @@
   ]
  },
  "bio16-s2.2.0": {
-  "q": "What does mitosis followed by cell division give in Amoeba and yeast, and how does yeast do it?",
-  "a": "Asexual reproduction, giving two genetically identical organisms from one; in yeast this happens by budding.",
+  "q": "How does yeast reproduce asexually through mitosis followed by cell division?",
+  "a": "Budding, in which a small outgrowth forms and breaks off as a new organism.",
   "d": [
-   "Asexual reproduction, giving two genetically identical organisms from one; in yeast this happens by binary fission.",
-   "Sexual reproduction, giving two genetically different organisms from one; in yeast this happens by budding.",
-   "Sexual reproduction, giving two genetically different organisms from one; in yeast this happens by binary fission."
+   "Fragmentation, in which the body breaks into pieces that each grow into a new organism.",
+   "Vegetative propagation, in which a runner forms and grows into a new organism.",
+   "Regeneration, in which a lost body part regrows into a complete new organism."
   ]
  },
  "bio16-s2.2.1": {
-  "q": "What are the strengths of asexual reproduction, and what can a population then do when conditions are good?",
-  "a": "It is fast, needs only one parent and passes on a successful set of genes unchanged, so a population can grow quickly when conditions are good.",
+  "q": "What is the main strength of asexual reproduction for a population?",
+  "a": "It lets the population grow quickly, because it is fast, needs only one parent and passes on a successful set of genes unchanged.",
   "d": [
-   "It is fast, needs only one parent and passes on a successful set of genes mixed with another's, so a population can adapt quickly when conditions change.",
-   "It is fast, needs two parents and passes on a successful set of genes unchanged, so a population can adapt quickly when conditions change.",
-   "It is fast, needs two parents and passes on a successful set of genes mixed with another's, so a population can grow quickly when conditions are good."
+   "It lets the population adapt quickly to change, because it mixes genes from two parents to give varied offspring.",
+   "It lets the population survive disease, because it gives offspring that each carry different combinations of genes.",
+   "It lets the population fill new habitats, because its offspring are made slowly and in small numbers."
   ]
  },
  "bio16-s2.2.2": {
-  "q": "What is the drawback of asexual reproduction, and how far can a change such as a new disease reach?",
+  "q": "What is the drawback of asexual reproduction when conditions change, for example when a new disease arrives?",
   "a": "All the offspring are alike, so one change in conditions, such as a new disease, can affect them all.",
   "d": [
-   "All the offspring are alike, so one change in conditions, such as a new disease, can affect only a few of them.",
-   "The offspring are all slightly different, so one change in conditions, such as a new disease, can affect them all.",
-   "The offspring are all slightly different, so one change in conditions, such as a new disease, can affect only a few of them."
+   "All the offspring are slow to produce, so one change in conditions, such as a new disease, can stop any offspring being made.",
+   "The offspring are all slightly different, so one change in conditions, such as a new disease, can affect only some of them.",
+   "The offspring need two parents, so one change in conditions, such as a new disease, can stop them finding a mate."
   ]
  },
  "bio16-s2.2.4": {
@@ -86,7 +86,7 @@
   "d": [
    "It makes it more likely that all offspring survive a changed environment.",
    "It makes it less likely that some offspring survive a changed environment.",
-   "It makes it less likely that all offspring survive a changed environment."
+   "It makes no difference to whether any offspring survive a changed environment."
   ]
  },
  "bio16-s2.2.5": {
@@ -108,12 +108,12 @@
   ]
  },
  "bio16-s2.3.0": {
-  "q": "How does a multicellular organism develop from the zygote, and what do its body cells then share?",
-  "a": "It develops by repeated mitosis, so every body cell has the same genetic information as the zygote.",
+  "q": "How does a multicellular organism develop from the zygote?",
+  "a": "By repeated mitosis, so every body cell has the same genetic information as the zygote.",
   "d": [
-   "It develops by repeated meiosis, so every body cell has the same genetic information as the zygote.",
-   "It develops by repeated mitosis, so every body cell has different genetic information from the zygote.",
-   "It develops by repeated meiosis, so every body cell has different genetic information from the zygote."
+   "By repeated meiosis, so every body cell has half the genetic information of the zygote.",
+   "By repeated meiosis, so every body cell has a different mix of the zygote's genetic information.",
+   "By repeated meiosis, so every body cell has twice the genetic information of the zygote."
   ]
  },
  "bio16-s2.3.1": {
@@ -121,8 +121,8 @@
   "a": "At the tips of roots and shoots, regions called meristems.",
   "d": [
    "At the tips of roots and shoots, regions called mesophylls.",
-   "Along the whole length of roots and shoots, regions called meristems.",
-   "Along the whole length of roots and shoots, regions called mesophylls."
+   "In the stem and leaf veins, regions called meristems.",
+   "In the stem and leaf veins, regions called mesophylls."
   ]
  },
  "bio16-s2.3.2": {
@@ -160,26 +160,26 @@
   "a": "Mitosis builds and maintains the body, and meiosis only makes cells for sexual reproduction.",
   "d": [
    "Meiosis builds and maintains the body, and mitosis only makes cells for sexual reproduction.",
-   "Mitosis builds and maintains the body, and meiosis only makes cells for repair and replacement.",
-   "Meiosis builds and maintains the body, and mitosis only makes cells for repair and replacement."
+   "Mitosis only makes cells for sexual reproduction, and meiosis makes cells for repair and replacement.",
+   "Both mitosis and meiosis build and maintain the body, and neither is involved in sexual reproduction."
   ]
  },
  "bio16-s2.4.1": {
   "q": "How many divisions and how many cells does mitosis involve and give, compared with meiosis?",
   "a": "Mitosis has one division and gives two cells; meiosis has two divisions and gives four cells.",
   "d": [
-   "Mitosis has two divisions and gives two cells; meiosis has one division and gives four cells.",
-   "Mitosis has one division and gives four cells; meiosis has two divisions and gives two cells.",
-   "Mitosis has two divisions and gives four cells; meiosis has one division and gives two cells."
+   "Mitosis has two divisions and gives four cells; meiosis has one division and gives two cells.",
+   "Mitosis has one division and gives two cells; meiosis has one division and gives two cells.",
+   "Mitosis has two divisions and gives four cells; meiosis has two divisions and gives four cells."
   ]
  },
  "bio16-s2.4.2": {
-  "q": "How does the chromosome number change in mitosis and in meiosis, and what state are the meiosis cells in?",
-  "a": "Mitosis keeps it the same (2n to 2n); meiosis halves it (2n to n), so its cells are haploid.",
+  "q": "How does the chromosome number change in mitosis and in meiosis?",
+  "a": "Mitosis keeps it the same (2n to 2n); meiosis halves it (2n to n).",
   "d": [
-   "Meiosis keeps it the same (2n to 2n); mitosis halves it (2n to n), so its cells are haploid.",
-   "Mitosis keeps it the same (2n to 2n); meiosis halves it (2n to n), so its cells are diploid.",
-   "Meiosis keeps it the same (2n to 2n); mitosis halves it (2n to n), so its cells are diploid."
+   "Mitosis halves it (2n to n); meiosis keeps it the same (2n to 2n).",
+   "Mitosis halves it (2n to n); meiosis doubles it (2n to 4n).",
+   "Mitosis doubles it (2n to 4n); meiosis keeps it the same (2n to 2n)."
   ]
  },
  "bio16-s2.4.3": {
@@ -204,9 +204,9 @@
   "q": "What is the role of meiosis in sexual reproduction?",
   "a": "It produces gametes or spores, giving variation and keeping the chromosome number constant across generations.",
   "d": [
-   "It produces gametes or spores, giving identical offspring and doubling the chromosome number across generations.",
-   "It produces body cells for growth, giving variation and keeping the chromosome number constant across generations.",
-   "It produces body cells for growth, giving identical offspring and doubling the chromosome number across generations."
+   "It produces gametes or spores, giving variation and halving the chromosome number every generation.",
+   "It produces gametes or spores, giving identical offspring and keeping the chromosome number constant across generations.",
+   "It produces gametes or spores, giving identical offspring and halving the chromosome number every generation."
   ]
  },
  "bio16-s2.4.6": {

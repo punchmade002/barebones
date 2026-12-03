@@ -4,8 +4,8 @@
   "a": "Stand it in a little solvent in a covered container, with the solvent level below the spots, so the spots are not washed into the solvent.",
   "d": [
    "Stand it in a little solvent in an open container, with the solvent level below the spots, so the spots are not washed into the solvent.",
-   "Stand it in a little solvent in a covered container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent.",
-   "Stand it in a little solvent in an open container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent."
+   "Stand it in a little solvent in a covered container, with the solvent level above the spots, so the solvent reaches the spots sooner.",
+   "Stand it in a little solvent in an open container, with the solvent level above the spots, so the solvent reaches the spots sooner."
   ]
  },
  "chem9-s2.11.3": {
@@ -30,9 +30,9 @@
   "q": "How are the components of a mixture identified from a finished chromatogram?",
   "a": "Components are identified by matching their spots and Rf values with those of known substances.",
   "d": [
-   "Components are identified by matching their spots and Rf values with those of the original mixture.",
    "Components are identified by matching their spot sizes and start lines with those of known substances.",
-   "Components are identified by matching their spot sizes and start lines with those of the original mixture."
+   "Components are identified by matching the total number of spots with the number of known substances.",
+   "Components are identified by matching the distance of the solvent front with those of known substances."
   ]
  },
  "chem9-s2.11.7": {
@@ -42,9 +42,9 @@
   "q": "What does paper chromatography separate, and what carries each substance up the paper?",
   "a": "It separates and identifies small amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed.",
   "d": [
-   "It separates and identifies large amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
-   "It separates and identifies small amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
-   "It separates and identifies large amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed."
+   "It separates and identifies large amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed.",
+   "It separates and identifies small amounts of soluble substances, such as the dyes in an ink, and air currents in the container carry each substance up the paper at its own speed.",
+   "It separates and identifies large amounts of soluble substances, such as the dyes in an ink, and air currents in the container carry each substance up the paper at its own speed."
   ]
  },
  "chem9-s2.12.0": {
@@ -60,25 +60,25 @@
   "q": "What is the first step when using a separating funnel to separate a mixture?",
   "a": "Pour the mixture into the separating funnel and let the layers settle.",
   "d": [
-   "Pour the mixture into the separating funnel and shake until the layers mix.",
-   "Pour the mixture in through the tap and let the layers settle.",
-   "Pour the mixture in through the tap and shake until the layers mix."
+   "Pour the mixture into the separating funnel and warm it gently until the layers separate.",
+   "Pour the mixture into the separating funnel and add a solvent to dissolve the lower layer.",
+   "Pour the mixture into the separating funnel and filter off the lower layer."
   ]
  },
  "chem9-s2.12.2": {
-  "q": "Once the layers have settled in a separating funnel, how is the first liquid drained and which layer comes off first?",
+  "q": "Once the layers have settled in a separating funnel, how is the first liquid drained?",
   "a": "Remove the stopper and run off the lower, denser layer through the tap.",
   "d": [
    "Keep the stopper in and run off the lower, denser layer through the tap.",
-   "Remove the stopper and run off the upper, lighter layer through the tap.",
-   "Keep the stopper in and run off the upper, lighter layer through the tap."
+   "Remove the stopper and pour off the upper, lighter layer from the top of the funnel.",
+   "Keep the stopper in and pour off the upper, lighter layer from the top of the funnel."
   ]
  },
  "chem9-s2.12.3": {
   "q": "After the lower layer has been run off a separating funnel, what is done with the upper layer?",
   "a": "Collect the upper layer separately, in a different container from the lower layer.",
   "d": [
-   "Collect the upper layer together, in the same container as the lower layer.",
+   "Heat the upper layer in the funnel to evaporate it, keeping the lower layer.",
    "Discard the upper layer, keeping only the lower layer in a clean container.",
    "Return the upper layer to the funnel, then shake it with fresh solvent again."
   ]
@@ -87,34 +87,34 @@
   "skip": true
  },
  "chem9-s2.12.b": {
-  "q": "What kind of liquids does a separating funnel separate, and how do they settle?",
-  "a": "It separates two immiscible liquids of different density, which settle into layers with the denser liquid underneath.",
+  "q": "What kind of liquids does a separating funnel separate, and which layer sits underneath?",
+  "a": "It separates two immiscible liquids of different density; the denser liquid is underneath.",
   "d": [
-   "It separates two immiscible liquids of different boiling point, which settle into layers with the denser liquid on top.",
-   "It separates two miscible liquids of different density, which settle into layers with the denser liquid on top.",
-   "It separates two miscible liquids of different boiling point, which settle into layers with the denser liquid underneath."
+   "It separates two immiscible liquids of different density; the less dense liquid is underneath.",
+   "It separates two immiscible liquids of different boiling point; the liquid with the higher boiling point is underneath.",
+   "It separates two immiscible liquids of different boiling point; the liquid with the lower boiling point is underneath."
   ]
  },
  "chem9-s3.0.0": {
-  "q": "State Boyle's law: at constant temperature, how are the volume and pressure of a fixed mass of gas related, and what equation shows it?",
-  "a": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁V₁ = P₂V₂.",
+  "q": "What equation expresses Boyle's law, in which the volume of a fixed mass of gas at constant temperature is inversely proportional to its pressure?",
+  "a": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁V₁ = P₂V₂, so the product of P and V is constant.",
   "d": [
-   "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁/V₁ = P₂/V₂.",
-   "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁V₁ = P₂V₂.",
-   "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁/V₁ = P₂/V₂."
+   "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁/V₁ = P₂/V₂, so the ratio of P to V is constant.",
+   "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁ + V₁ = P₂ + V₂, so the sum of P and V is constant.",
+   "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁² V₁ = P₂² V₂, so P squared times V is constant."
   ]
  },
  "chem10-s1.6.0": {
-  "q": "State the law of conservation of mass: what happens to matter, and what is equal in a reaction?",
-  "a": "In a chemical reaction or physical change, matter is neither created nor destroyed, so the total mass of the products equals the total mass of the reactants.",
+  "q": "Which changes does the law that matter is neither created nor destroyed cover, and what quantity is equal in a reaction?",
+  "a": "It covers a chemical reaction or physical change, and the total mass of the products equals the total mass of the reactants.",
   "d": [
-   "In a chemical reaction or physical change, matter can be created but not destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
-   "In a chemical reaction only, matter is neither created nor destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
-   "In a chemical reaction only, matter can be created but not destroyed, so the total mass of the products equals the total mass of the reactants."
+   "It covers a chemical reaction or physical change, and the total number of molecules of the products equals the total number of molecules of the reactants.",
+   "It covers a chemical reaction only, and the total mass of the products equals the total mass of the reactants.",
+   "It covers a chemical reaction only, and the total number of molecules of the products equals the total number of molecules of the reactants."
   ]
  },
  "chem10-s2.1.b": {
-  "q": "What does percentage composition by mass tell you, and how are Ar and Mr defined?",
+  "q": "What does percentage composition tell you about a compound, and how are Ar and Mr defined?",
   "a": "It gives the fraction of a compound's mass made up by one element, using Ar, the mass of an atom compared with other atoms, and Mr, the sum of the Ar values of all the atoms in the formula.",
   "d": [
    "It gives the fraction of a compound's mass made up by one element, using Ar, the number of protons in an atom of the element, and Mr, the average of the Ar values of the elements in the formula.",
@@ -126,9 +126,9 @@
   "q": "What does a balanced equation show about each side, and why must it be so?",
   "a": "A balanced equation has the same number of atoms of each element on both sides, because atoms are conserved.",
   "d": [
-   "A balanced equation has the same number of molecules of each substance on both sides, because atoms are conserved.",
-   "A balanced equation has the same number of atoms of each element on both sides, because molecules are conserved.",
-   "A balanced equation has the same number of molecules of each substance on both sides, because molecules are conserved."
+   "A balanced equation has the same total number of molecules on both sides, because molecules are conserved.",
+   "A balanced equation has the same number of atoms of each element on both sides, because energy is conserved.",
+   "A balanced equation has the same number of moles of each substance on both sides, because moles are conserved."
   ]
  },
  "chem10-s2.7.3": {
@@ -137,16 +137,16 @@
   "d": [
    "They give the ratio of masses, or grams, that react.",
    "They give the ratio of atoms, or elements, inside each molecule.",
-   "They give the ratio of relative formula masses, or Mr values, that react."
+   "They give the ratio of concentrations, or mol/dm³, that react."
   ]
  },
  "chem10-s2.12.0": {
-  "q": "What does a balanced equation tell you about any two substances in the reaction?",
-  "a": "It gives the mole ratio of any two substances in the reaction.",
+  "q": "Which ratio, taken from a balanced equation, is the starting point for mass calculations involving any two substances in the reaction?",
+  "a": "The mole ratio of the two substances.",
   "d": [
-   "It gives the mass ratio of any two substances in the reaction.",
-   "It gives the concentration ratio of any two substances in the reaction.",
-   "It gives the relative formula mass ratio of any two substances in the reaction."
+   "The mass ratio of the two substances.",
+   "The concentration ratio of the two substances.",
+   "The relative formula mass ratio of the two substances."
   ]
  },
  "chem11-s1.2.1": {
@@ -177,12 +177,12 @@
   ]
  },
  "chem11-s2.2.0": {
-  "q": "In acid–base theory, what is a proton in terms of hydrogen, and what has happened to the atom?",
+  "q": "In acid–base theory, a proton is the same particle as which hydrogen species, and what has happened to the atom?",
   "a": "A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has lost its electron.",
   "d": [
-   "A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has gained an electron.",
-   "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has lost its electron.",
-   "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has gained an electron."
+   "A proton is the same particle as a hydride ion, H⁻, a hydrogen atom that has gained an electron.",
+   "A proton is the same particle as a hydrogen atom, H, which has neither gained nor lost an electron.",
+   "A proton is the same particle as a hydrogen molecule, H₂, a pair of hydrogen atoms bonded together."
   ]
  },
  "chem11-s2.2.1": {
@@ -198,9 +198,9 @@
   "q": "After an acid donates a proton, what can the species left behind do, and what is it called?",
   "a": "When an acid donates a proton, what is left can accept a proton back: it is the conjugate base of that acid.",
   "d": [
-   "When an acid donates a proton, what is left can accept a proton back: it is the conjugate acid of that acid.",
-   "When an acid donates a proton, what is left can accept an electron back: it is the conjugate base of that acid.",
-   "When an acid donates a proton, what is left can accept an electron back: it is the conjugate acid of that acid."
+   "When an acid donates a proton, what is left can donate another proton: it is the conjugate base of that acid.",
+   "When an acid donates a proton, what is left can donate another proton: it is the conjugate acid of that acid.",
+   "When an acid donates a proton, what is left can accept a proton back: it is the conjugate acid of that acid."
   ]
  },
  "chem11-s2.8.0": {

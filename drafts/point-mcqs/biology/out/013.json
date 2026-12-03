@@ -12,18 +12,18 @@
   "q": "What does a positive glucose result from the column show, and what result does the sucrose solution give before entering it?",
   "a": "The sucrose has been converted to glucose and fructose, and the sucrose solution tested before it enters the column gives a negative result.",
   "d": [
-   "The sucrose has been converted to glucose and fructose, and the sucrose solution tested before it enters the column gives a positive result.",
    "The sucrose has been converted to glucose and galactose, and the sucrose solution tested before it enters the column gives a negative result.",
-   "The sucrose has been converted to glucose and galactose, and the sucrose solution tested before it enters the column gives a positive result."
+   "The sucrose has been converted to glucose and maltose, and the sucrose solution tested before it enters the column gives a negative result.",
+   "The sucrose has been converted to glucose and ribose, and the sucrose solution tested before it enters the column gives a negative result."
   ]
  },
  "bio13-s4.12.2": {
   "q": "What is the control for the yeast beads, and what does its result show about where the conversion comes from?",
   "a": "Beads made without yeast (alginate only) give no glucose, so the conversion is due to the yeast and not the beads.",
   "d": [
-   "Beads made without yeast (alginate only) give glucose, so the conversion is due to the beads and not the yeast.",
-   "Beads made without alginate (yeast only) give no glucose, so the conversion is due to the yeast and not the beads.",
-   "Beads made without alginate (yeast only) give glucose, so the conversion is due to the beads and not the yeast."
+   "Beads made without yeast (alginate only) give glucose, so the conversion is due to the alginate and not the yeast.",
+   "Beads made without yeast (alginate only) give less glucose, so the conversion is due to both the yeast and the alginate.",
+   "Beads made without yeast (alginate only) give glucose, so the conversion is due to the sucrose solution itself and not the yeast."
   ]
  },
  "bio14-s1.0.0": {
@@ -36,39 +36,39 @@
   ]
  },
  "bio14-s1.0.1": {
-  "q": "What are organisms that make their own food from simple inorganic substances called, and how do animals and fungi get their food?",
-  "a": "Autotrophs (self-feeders); animals and fungi cannot make their own food, so they must eat food made by an autotroph.",
+  "q": "Autotrophs make their own food from simple inorganic substances. How do animals and fungi, which cannot do this, get their food?",
+  "a": "They must eat food that was made by an autotroph.",
   "d": [
-   "Heterotrophs (other-feeders); animals and fungi cannot make their own food, so they must eat food made by an autotroph.",
-   "Autotrophs (self-feeders); animals and fungi cannot make their own food, so they must absorb inorganic substances from the soil.",
-   "Heterotrophs (other-feeders); animals and fungi cannot make their own food, so they must absorb inorganic substances from the soil."
+   "They absorb simple inorganic substances directly into their cells.",
+   "They make it from simple organic substances using their own enzymes.",
+   "They break down their own body tissue for food."
   ]
  },
  "bio14-s1.0.2": {
-  "q": "What energy conversion is the key change in photosynthesis, and why does it matter for the energy living things use?",
-  "a": "Light energy becomes chemical energy stored in glucose bonds; almost every food chain starts here, so nearly all the energy living things use was first captured by photosynthesis.",
+  "q": "Almost every food chain starts with photosynthesis. What energy conversion is its key change?",
+  "a": "Light energy becomes chemical energy, stored in the bonds of the glucose molecule.",
   "d": [
-   "Light energy becomes chemical energy stored in glucose bonds; only plant-eating food chains start here, so only the energy herbivores use was first captured by photosynthesis.",
-   "Light energy becomes heat energy released from glucose bonds; almost every food chain starts here, so nearly all the energy living things use was first captured by photosynthesis.",
-   "Light energy becomes heat energy released from glucose bonds; only plant-eating food chains start here, so only the energy herbivores use was first captured by photosynthesis."
+   "Heat energy becomes chemical energy, stored in the bonds of the glucose molecule.",
+   "Light energy becomes heat energy, stored in the bonds of the glucose molecule.",
+   "Light energy becomes kinetic energy, stored in the bonds of the glucose molecule."
   ]
  },
  "bio14-s1.0.4": {
   "q": "How is the word equation for photosynthesis written, and why are light energy and chlorophyll placed above the arrow?",
   "a": "Carbon dioxide + water → glucose + oxygen; light energy and chlorophyll go above the arrow because both are needed for the reaction but neither is a reacting substance.",
   "d": [
-   "Carbon dioxide + water → glucose + oxygen; light energy and chlorophyll go above the arrow because both are made during the reaction but neither is a reacting substance.",
+   "Carbon dioxide + water → glucose + oxygen; light energy and chlorophyll go above the arrow because both are reacting substances that are used up in the reaction.",
    "Glucose + oxygen → carbon dioxide + water; light energy and chlorophyll go above the arrow because both are needed for the reaction but neither is a reacting substance.",
-   "Glucose + oxygen → carbon dioxide + water; light energy and chlorophyll go above the arrow because both are made during the reaction but neither is a reacting substance."
+   "Glucose + oxygen → carbon dioxide + water; light energy and chlorophyll go above the arrow because both are reacting substances that are used up in the reaction."
   ]
  },
  "bio14-s1.0.5": {
-  "q": "What is the balanced equation for photosynthesis, and why are six CO₂ molecules needed?",
-  "a": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; six CO₂ are needed because each one supplies one of glucose's six carbon atoms.",
+  "q": "In the equation 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, why are six CO₂ molecules needed?",
+  "a": "Six CO₂ are needed because each one supplies one of glucose's six carbon atoms.",
   "d": [
-   "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; six CO₂ are needed because each one supplies one of glucose's twelve hydrogen atoms.",
-   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O; six CO₂ are needed because each one supplies one of glucose's six carbon atoms.",
-   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O; six CO₂ are needed because each one supplies one of glucose's twelve hydrogen atoms."
+   "Six CO₂ are needed because each one supplies one of glucose's six oxygen atoms.",
+   "Six CO₂ are needed because each one produces one of the six O₂ molecules released.",
+   "Six CO₂ are needed because each one supplies one of the six water molecules glucose contains."
   ]
  },
  "bio14-s1.1.0": {
@@ -81,30 +81,30 @@
   ]
  },
  "bio14-s1.1.1": {
-  "q": "What large molecule does photosynthesis build, and from which small molecules, to show it is anabolic?",
-  "a": "It builds a large organic molecule, glucose (C₆H₁₂O₆), from small inorganic molecules, carbon dioxide and water.",
+  "q": "To show that photosynthesis is anabolic, what large molecule does it build from small inorganic molecules, carbon dioxide and water?",
+  "a": "A large organic molecule, glucose (C₆H₁₂O₆).",
   "d": [
-   "It builds a large organic molecule, glucose (C₆H₁₂O₆), from small inorganic molecules, oxygen and water.",
-   "It builds a large organic molecule, glucose (C₆H₁₂O₆), from small inorganic molecules, carbon dioxide and oxygen.",
-   "It builds a large organic molecule, glucose (C₆H₁₂O₆), from small inorganic molecules, carbon monoxide and water."
+   "A large organic molecule, starch.",
+   "A large organic molecule, cellulose.",
+   "A large organic molecule, protein."
   ]
  },
  "bio14-s1.2.7": {
-  "q": "What happens to the glucose a plant makes: how is part of it used straight away, and what is the rest turned into?",
-  "a": "Part is used straight away in the plant's own respiration, releasing its energy as ATP; the rest is turned into sucrose, starch and cellulose.",
+  "q": "Part of the glucose a plant makes is used straight away in respiration, releasing its energy as ATP. What is the rest turned into?",
+  "a": "The rest is turned into sucrose, starch and cellulose.",
   "d": [
-   "Part is used straight away in the plant's own respiration, releasing its energy as ATP; the rest is turned into sucrose, glycogen and chitin.",
-   "Part is used straight away in the plant's own photosynthesis, releasing its energy as ATP; the rest is turned into sucrose, starch and cellulose.",
-   "Part is used straight away in the plant's own photosynthesis, releasing its energy as ATP; the rest is turned into sucrose, glycogen and chitin."
+   "The rest is turned into sucrose, glycogen and chitin.",
+   "The rest is turned into lactose, starch and chitin.",
+   "The rest is turned into lactose, glycogen and cellulose."
   ]
  },
  "bio14-s1.3.b": {
-  "q": "Why do plants convert glucose into other carbohydrates, and how many different ones do they make?",
-  "a": "Glucose is a good fuel but isn't ideal for moving, storing or building with, so plants convert it into three other carbohydrates, each suited to one job.",
+  "q": "Why do plants convert glucose into other carbohydrates?",
+  "a": "Glucose is a good fuel but isn't ideal for moving, storing or building with, so plants convert it into carbohydrates each suited to one job.",
   "d": [
-   "Glucose is a good fuel but isn't ideal for moving, storing or building with, so plants convert it into four other carbohydrates, each suited to one job.",
-   "Glucose is a poor fuel and isn't ideal for moving, storing or building with, so plants convert it into three other carbohydrates, each suited to one job.",
-   "Glucose is a poor fuel and isn't ideal for moving, storing or building with, so plants convert it into four other carbohydrates, each suited to one job."
+   "Glucose is a poor fuel, so plants convert it into carbohydrates that release more energy when respired.",
+   "Glucose is insoluble in water, so plants convert it into carbohydrates that can dissolve for transport.",
+   "Glucose cannot enter plant cells, so plants convert it into carbohydrates that are able to pass through."
   ]
  },
  "bio14-s1.5.1": {
@@ -112,7 +112,7 @@
   "a": "On the thylakoid membranes, the flattened sacs inside the chloroplast that are stacked into piles called grana.",
   "d": [
    "In the stroma, the fluid that fills the chloroplast around the flattened sacs called thylakoids.",
-   "On the cristae, the folded inner membranes of the mitochondrion that are stacked into layers.",
+   "On the ribosomes, the small granules scattered in the stroma of the chloroplast.",
    "On the envelope, the double outer membrane of the chloroplast that surrounds the stroma."
   ]
  },
@@ -149,34 +149,34 @@
   "d": [
    "In the thylakoid space, the fluid that fills the sacs inside the chloroplast.",
    "In the cytoplasm, the fluid that fills the cell around the chloroplasts.",
-   "In the matrix, the fluid that fills the mitochondrion around the cristae."
+   "In the vacuole, the fluid-filled sac that stores sap in the cell."
   ]
  },
  "bio14-s1.5.b": {
-  "q": "How many stages does photosynthesis have, where do they happen, and what does each stage do?",
-  "a": "Two linked stages in two parts of the chloroplast: the first captures energy from light, and the second uses that energy to build glucose.",
+  "q": "Photosynthesis runs as two linked stages. Where do they happen, and what does the second stage do?",
+  "a": "Two parts of the chloroplast; the second stage uses the energy captured from light to build glucose.",
   "d": [
-   "Two linked stages in two different cell types of the leaf: the first captures energy from light, and the second uses that energy to build glucose.",
-   "Two linked stages in two parts of the chloroplast: the first uses energy to build glucose, and the second captures energy from light.",
-   "Two linked stages in two different cell types of the leaf: the first uses energy to build glucose, and the second captures energy from light."
+   "Two parts of the chloroplast; the second stage uses the energy captured from light to make lipids.",
+   "The chloroplast and the mitochondrion; the second stage uses the energy captured from light to build glucose.",
+   "The chloroplast and the mitochondrion; the second stage uses the energy captured from light to make lipids."
   ]
  },
  "bio14-s1.6.2": {
   "q": "Why is stage 2, and so the whole process of photosynthesis, affected by temperature?",
   "a": "Its reactions are controlled by enzymes, so temperature affects how fast the enzymes work.",
   "d": [
-   "Its reactions are controlled by light, so temperature affects how fast light is absorbed.",
+   "Its reactions are controlled by carbon dioxide, so temperature affects how fast carbon dioxide diffuses into the leaf.",
    "Its reactions are controlled by hormones, so temperature affects how fast the hormones work.",
    "Its reactions are controlled by chlorophyll, so temperature affects how fast chlorophyll absorbs light."
   ]
  },
  "bio14-s2.0.1": {
-  "q": "Why is oxygen a good thing to measure when following the rate of photosynthesis, and where does it come from?",
-  "a": "It is a product that comes from the splitting of water in the light-dependent stage.",
+  "q": "Oxygen is a good thing to measure because it is a product of photosynthesis. Where does it come from?",
+  "a": "From the splitting of water in the light-dependent stage.",
   "d": [
-   "It is a product that comes from the splitting of water in the light-independent stage.",
-   "It is a product that comes from the splitting of carbon dioxide in the light-dependent stage.",
-   "It is a product that comes from the splitting of carbon dioxide in the light-independent stage."
+   "From the splitting of water in the light-independent stage.",
+   "From the splitting of carbon dioxide in the light-dependent stage.",
+   "From the splitting of carbon dioxide in the light-independent stage."
   ]
  },
  "bio14-s2.0.2": {
@@ -192,36 +192,36 @@
   "q": "Why does raising the temperature increase the rate of photosynthesis, and up to what point?",
   "a": "Molecules move faster and collide more often with enzyme active sites, up to an optimum.",
   "d": [
-   "Molecules move faster and collide more often with enzyme active sites, up to 100°C.",
+   "Molecules move faster and collide more often with enzyme active sites, up to the point where light becomes limiting.",
    "Molecules move faster and collide more often with chlorophyll molecules, up to an optimum.",
-   "Molecules move faster and collide more often with chlorophyll molecules, up to 100°C."
+   "Molecules move faster and collide more often with chlorophyll molecules, up to the point where light becomes limiting."
   ]
  },
  "bio14-s2.0.5": {
   "q": "What happens to the rate of photosynthesis above the optimum temperature, and why?",
   "a": "It falls quickly because the enzymes are denatured, so their shape is permanently changed and they stop working.",
   "d": [
-   "It levels off because the enzymes are denatured, so their shape is permanently changed and they stop working.",
+   "It levels off because all the enzyme active sites are occupied, so extra heat has no further effect.",
    "It falls quickly because the chlorophyll is bleached, so its colour is permanently lost and it stops absorbing.",
-   "It levels off because the chlorophyll is bleached, so its colour is permanently lost and it stops absorbing."
+   "It levels off because the chlorophyll is saturated with light, so it cannot absorb any more."
   ]
  },
  "bio14-s2.0.6": {
   "q": "What is a limiting factor, and which factor is limiting at any moment?",
   "a": "The factor in shortest supply; at any moment it is whichever of light intensity, CO₂ concentration or temperature is furthest from its best value.",
   "d": [
-   "The factor in greatest supply; at any moment it is whichever of light intensity, CO₂ concentration or temperature is furthest from its best value.",
-   "The factor in shortest supply; at any moment it is whichever of light intensity, CO₂ concentration or temperature is closest to its best value.",
-   "The factor in greatest supply; at any moment it is whichever of light intensity, CO₂ concentration or temperature is closest to its best value."
+   "The factor in shortest supply; at any moment it is whichever of light intensity, CO₂ concentration or temperature has the lowest numerical value.",
+   "The factor the experimenter changes; at any moment it is whichever of light intensity, CO₂ concentration or temperature is furthest from its best value.",
+   "The factor the experimenter changes; at any moment it is whichever of light intensity, CO₂ concentration or temperature has the lowest numerical value."
   ]
  },
  "bio14-s2.0.7": {
   "q": "What happens to the rate when you raise a limiting factor, and when you raise a factor that is not limiting?",
   "a": "Raising a limiting factor increases the rate; raising a non-limiting factor has no effect, as something else still holds the rate back.",
   "d": [
-   "Raising a limiting factor increases the rate; raising a non-limiting factor also increases it, as each factor adds to the rate separately.",
-   "Raising a limiting factor decreases the rate; raising a non-limiting factor has no effect, as something else still holds the rate back.",
-   "Raising a limiting factor decreases the rate; raising a non-limiting factor also increases it, as each factor adds to the rate separately."
+   "Raising a limiting factor increases the rate only if every other factor is raised too; raising a non-limiting factor has no effect, as something else still holds the rate back.",
+   "Raising a limiting factor increases the rate; raising a non-limiting factor has no effect, as the extra supply is quickly used up and wasted.",
+   "Raising a limiting factor increases the rate only if every other factor is raised too; raising a non-limiting factor has no effect, as the extra supply is quickly used up and wasted."
   ]
  }
 }

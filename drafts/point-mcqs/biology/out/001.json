@@ -1,127 +1,227 @@
 {
-"bio2-s2.5.1": {"q": "What are replicates in an investigation, and what is an example using potato cylinders and sucrose solutions?",
- "a": "Several identical set-ups at each value of the independent variable, run at the same time, such as three potato cylinders in each sucrose concentration.",
- "d": ["Several identical set-ups at each value of the independent variable, run at the same time, such as one potato cylinder in each of three sucrose concentrations.",
-       "Several identical set-ups at each value of the independent variable, run one after another, such as three potato cylinders in each sucrose concentration.",
-       "Several identical set-ups at each value of the independent variable, run one after another, such as one potato cylinder in each of three sucrose concentrations."]},
-"bio2-s2.5.2": {"q": "What are repeats, and what do repeats and replicates both allow you to do with the results?",
- "a": "Carrying out the whole measurement again; both allow a mean to be calculated and an anomalous result, one that does not fit the pattern, to be spotted.",
- "d": ["Carrying out the whole measurement again; both allow a mean to be calculated and a fair test, one with all other variables kept constant, to be guaranteed.",
-       "Setting up several identical samples at once; both allow a mean to be calculated and an anomalous result, one that does not fit the pattern, to be spotted.",
-       "Setting up several identical samples at once; both allow a mean to be calculated and a fair test, one with all other variables kept constant, to be guaranteed."]},
-"bio2-s2.5.3": {"q": "What is sample size, and why does it matter when investigating living things?",
- "a": "The number of organisms, samples or measurements in each group; living things vary naturally, so no two potato cylinders, leaves or people are identical.",
- "d": ["The number of organisms, samples or measurements in each group; living things vary very little, so most potato cylinders, leaves or people are identical.",
-       "The number of different values of the independent variable tested; living things vary naturally, so no two potato cylinders, leaves or people are identical.",
-       "The number of different values of the independent variable tested; living things vary very little, so most potato cylinders, leaves or people are identical."]},
-"bio2-s2.7.0": {"q": "When is a risk assessment carried out, and what does it do with each hazard?",
- "a": "Before practical work: it identifies each hazard, judges the risk by how likely and how serious the harm is, and states a control measure that reduces it.",
- "d": ["Before practical work: it identifies each hazard, judges the risk by how costly the equipment is and how long the practical takes, and states a control measure that reduces it.",
-       "After practical work: it identifies each hazard, judges the risk by how likely and how serious the harm is, and states a control measure that reduces it.",
-       "After practical work: it identifies each hazard, judges the risk by how costly the equipment is and how long the practical takes, and states a control measure that reduces it."]},
-"bio2-s2.7.4": {"q": "How should sharp scalpels and cork borers be used to avoid cuts?",
- "a": "Cut downwards onto a tile, with the blade moving away from the body.",
- "d": ["Cut downwards onto a tile, with the blade moving towards the body.",
-       "Cut downwards onto a paper towel, with the blade moving away from the body.",
-       "Cut downwards onto a paper towel, with the blade moving towards the body."]},
-"bio2-s3.1.0": {"q": "In a single-blind trial, who is kept unaware of the group, and what are they unsure about?",
- "a": "The participants; they do not know whether they are in the treatment group, given the real treatment, or the control group, not given it.",
- "d": ["The participants; they do not know whether they are in the treatment group, not given the real treatment, or the control group, given it.",
-       "The researchers; they do not know whether the participants are in the treatment group, given the real treatment, or the control group, not given it.",
-       "The researchers; they do not know whether the participants are in the treatment group, not given the real treatment, or the control group, given it."]},
-"bio2-s3.1.1": {"q": "Who is kept unaware of the group in a double-blind trial, and until when?",
- "a": "Both the participants and the researchers who give the treatment, until the results are analysed.",
- "d": ["Both the participants and the researchers who give the treatment, until the treatment is finished.",
-       "Only the participants who are given the treatment, until the results are analysed.",
-       "Only the participants who are given the treatment, until the treatment is finished."]},
-"bio2-s4.0.0": {"q": "What is qualitative data, and what colour change shows a positive Benedict's test?",
- "a": "Descriptions or categories that are not numerical; a positive Benedict's test turns from blue to brick-red through green, yellow and orange.",
- "d": ["Descriptions or categories that are not numerical; a positive Benedict's test turns from blue to brick-red through orange, yellow and green.",
-       "Numerical measurements or counts with units; a positive Benedict's test turns from blue to brick-red through green, yellow and orange.",
-       "Numerical measurements or counts with units; a positive Benedict's test turns from blue to brick-red through orange, yellow and green."]},
-"bio2-s4.0.1": {"q": "What is quantitative data, and what is a quadrat in a count such as daisies per quadrat?",
- "a": "Numerical measurements or counts with units; a quadrat is a square frame laid on the ground to sample a small area.",
- "d": ["Numerical measurements or counts with units; a quadrat is a long tape laid along the ground to sample a line of habitat.",
-       "Descriptions or categories that are not numerical; a quadrat is a square frame laid on the ground to sample a small area.",
-       "Descriptions or categories that are not numerical; a quadrat is a long tape laid along the ground to sample a line of habitat."]},
-"bio2-s4.6.1": {"q": "On a graph, what are a peak or optimum and a plateau?",
- "a": "A peak or optimum is the value giving the highest result; a plateau is where the line levels off.",
- "d": ["A peak or optimum is the value giving the highest result; a plateau is where the line rises most steeply.",
-       "A peak or optimum is the value giving the lowest result; a plateau is where the line levels off.",
-       "A peak or optimum is the value giving the lowest result; a plateau is where the line rises most steeply."]},
-"bio5-s1.4.0": {"q": "What is metabolism, and what controls every reaction in it?",
- "a": "The sum of all the chemical reactions in an organism; every reaction is controlled by an enzyme, a protein that speeds up a reaction.",
- "d": ["The sum of all the chemical reactions in an organism; every reaction is controlled by a hormone, a chemical messenger carried in the blood.",
-       "The sum of all the energy-releasing reactions in an organism; every reaction is controlled by an enzyme, a protein that speeds up a reaction.",
-       "The sum of all the energy-releasing reactions in an organism; every reaction is controlled by a hormone, a chemical messenger carried in the blood."]},
-"bio5-s1.7.0": {"q": "What is response in living things, and what does it help the organism do?",
- "a": "The ability to detect a change in the internal or external environment, a stimulus, and react to it, which helps the organism survive.",
- "d": ["The ability to detect a change in the internal or external environment, a stimulus, and react to it, which helps the organism reproduce.",
-       "The ability to detect a change in the external environment only, a stimulus, and react to it, which helps the organism survive.",
-       "The ability to detect a change in the external environment only, a stimulus, and react to it, which helps the organism reproduce."]},
-"bio5-s2.0.3": {"q": "What is a tissue, and where does it sit in the levels of organisation?",
- "a": "A group of similar cells with the same structure working together for one function; it sits between the cell and the organ.",
- "d": ["A group of similar cells with the same structure working together for one function; it sits between the organ and the organ system.",
-       "A group of different tissues working together for one or more functions; it sits between the cell and the organ.",
-       "A group of different tissues working together for one or more functions; it sits between the organ and the organ system."]},
-"bio5-s2.0.4": {"q": "What is an organ, in terms of what it is made of and how many functions it carries out?",
- "a": "A structure made of several different tissues working together to carry out one or more functions.",
- "d": ["A structure made of several different tissues working together to carry out one particular function.",
-       "A structure made of a group of similar cells working together to carry out one or more functions.",
-       "A structure made of a group of similar cells working together to carry out one particular function."]},
-"bio5-s2.2.0": {"q": "What does epithelial tissue do, and what are examples of it?",
- "a": "It lines and covers surfaces, e.g. the lining of the gut and the skin surface.",
- "d": ["It lines and covers surfaces, e.g. the brain and the spinal cord.",
-       "It supports and connects other tissues, e.g. the lining of the gut and the skin surface.",
-       "It supports and connects other tissues, e.g. the brain and the spinal cord."]},
-"bio5-s2.2.2": {"q": "What does muscle tissue do, and what are its three types?",
- "a": "It contracts, shortening to cause movement, and has three types: skeletal, smooth and cardiac.",
- "d": ["It contracts, shortening to cause movement, and has three types: skeletal, smooth and connective.",
-       "It carries impulses to cause movement, and has three types: skeletal, smooth and cardiac.",
-       "It carries impulses to cause movement, and has three types: skeletal, smooth and connective."]},
-"bio6-s1.0.0": {"q": "What kind of parasite is a virus, and what can it not do outside a host cell?",
- "a": "An obligate intracellular parasite: it reproduces only inside a living host cell and cannot survive and multiply on its own.",
- "d": ["An obligate intracellular parasite: it reproduces only inside a living host cell and can survive on its own but cannot multiply.",
-       "A facultative intracellular parasite: it reproduces mainly inside a living host cell and cannot survive and multiply on its own.",
-       "A facultative intracellular parasite: it reproduces mainly inside a living host cell and can survive on its own but cannot multiply."]},
-"bio6-s1.1.0": {"q": "What does the nucleic acid core of a virus contain, and what does it do?",
- "a": "Either DNA or RNA, never both; it carries the genes for making new virus particles.",
- "d": ["Either DNA or RNA, never both; it attaches to specific receptor molecules on the host cell.",
-       "Both DNA and RNA together in each particle; it carries the genes for making new virus particles.",
-       "Both DNA and RNA together in each particle; it attaches to specific receptor molecules on the host cell."]},
-"bio6-s1.1.1": {"q": "What is the protein coat (capsid) of a virus made of, and what is its job?",
- "a": "Many repeating protein subunits, called capsomeres; it protects the nucleic acid inside it.",
- "d": ["Many repeating protein subunits, called capsomeres; it carries the genes for making new virus particles.",
-       "Many repeating lipid subunits, called capsomeres; it protects the nucleic acid inside it.",
-       "Many repeating lipid subunits, called capsomeres; it carries the genes for making new virus particles."]},
-"bio6-s1.1.2": {"q": "What attaches a virus to its host cell, and what does this explain about the cells and species it infects?",
- "a": "Coat proteins fit specific receptor molecules on the host cell surface, like a key in a lock, so each virus infects only particular species and cell types.",
- "d": ["Coat proteins fit specific ribosomes inside the host cell, like a key in a lock, so each virus infects only particular species and cell types.",
-       "The nucleic acid fits specific receptor molecules on the host cell surface, like a key in a lock, so each virus infects only particular species and cell types.",
-       "The nucleic acid fits specific ribosomes inside the host cell, like a key in a lock, so each virus infects only particular species and cell types."]},
-"bio6-s1.1.3": {"q": "What is a virus envelope made of and where does it come from, and which viruses have one?",
- "a": "An outer lipid membrane taken from the host cell's membrane as the virus leaves; found in some viruses only, e.g. influenza virus and HIV.",
- "d": ["An outer lipid membrane taken from the host cell's membrane as the virus leaves; found in some viruses only, e.g. tobacco mosaic virus and adenovirus.",
-       "An outer protein layer built from the virus's own genes as the virus assembles; found in some viruses only, e.g. influenza virus and HIV.",
-       "An outer protein layer built from the virus's own genes as the virus assembles; found in some viruses only, e.g. tobacco mosaic virus and adenovirus."]},
-"bio6-s1.2.2": {"q": "Which shape of virus is tobacco mosaic virus an example of?",
- "a": "A rod-shaped or helical virus particle.",
- "d": ["A many-sided or polyhedral virus particle.",
-       "A head-and-tail complex virus particle.",
-       "A spherical, ball-shaped virus particle."]},
-"bio6-s1.2.5": {"q": "What are the complex viruses with a head and tail called, and which cells do they infect?",
- "a": "Bacteriophages, which are the viruses that infect bacteria.",
- "d": ["Bacteriophages, which are the viruses that infect plant cells.",
-       "Adenoviruses, which are the viruses that infect bacteria.",
-       "Adenoviruses, which are the viruses that infect plant cells."]},
-"bio6-s1.4.1": {"q": "Which of respiration, nutrition and excretion can a virus carry out for itself, as evidence about whether it is living?",
- "a": "None of them, because a virus has no metabolism of its own.",
- "d": ["Respiration and nutrition, using its own enzymes, but not excretion.",
-       "Respiration and excretion, using its own enzymes, but not nutrition.",
-       "Nutrition and excretion, using its own enzymes, but not respiration."]},
-"bio6-s1.5.0": {"q": "Which viruses cause the common cold and COVID-19?",
- "a": "Rhinoviruses cause the common cold and SARS-CoV-2 causes COVID-19.",
- "d": ["Rhinoviruses cause the common cold and the influenza virus causes COVID-19.",
-       "HIV causes the common cold and SARS-CoV-2 causes COVID-19.",
-       "HIV causes the common cold and the influenza virus causes COVID-19."]}
+ "bio2-s2.5.1": {
+  "q": "What are replicates in an investigation, and what is an example using potato cylinders and sucrose solutions?",
+  "a": "Several identical set-ups at each value of the independent variable, run at the same time, such as three potato cylinders in each sucrose concentration.",
+  "d": [
+   "The whole measurement carried out again at each value of the independent variable, one after another, such as one potato cylinder measured three times in each sucrose concentration.",
+   "Several different values of the independent variable, run at the same time, such as one potato cylinder in each of three sucrose concentrations.",
+   "Several different values of the independent variable, run one after another, such as the same potato cylinder moved through three sucrose concentrations."
+  ]
+ },
+ "bio2-s2.5.2": {
+  "q": "What are repeats, and what do repeats and replicates both allow you to do with the results?",
+  "a": "Carrying out the whole measurement again; both allow a mean to be calculated and an anomalous result, one that does not fit the pattern, to be spotted.",
+  "d": [
+   "Carrying out the whole measurement again; both allow a mean to be calculated and the true value of the quantity to be found.",
+   "Measuring the same sample with a different method; both allow a mean to be calculated and an anomalous result, one that does not fit the pattern, to be spotted.",
+   "Measuring the same sample with a different method; both allow a mean to be calculated and the true value of the quantity to be found."
+  ]
+ },
+ "bio2-s2.5.3": {
+  "q": "What is sample size, and why does it matter when investigating living things?",
+  "a": "The number of organisms, samples or measurements in each group; living things vary naturally, so no two potato cylinders, leaves or people are identical.",
+  "d": [
+   "The number of organisms, samples or measurements in each group; living things respond to treatment in the same way, so one organism represents all the others.",
+   "The number of times the whole measurement is repeated on different days; living things vary naturally, so no two potato cylinders, leaves or people are identical.",
+   "The number of times the whole measurement is repeated on different days; living things respond to treatment in the same way, so one organism represents all the others."
+  ]
+ },
+ "bio2-s2.7.0": {
+  "q": "When is a risk assessment carried out, and what does it do with each hazard?",
+  "a": "Before practical work: it identifies each hazard, judges the risk by how likely and how serious the harm is, and states a control measure that reduces it.",
+  "d": [
+   "Before practical work: it identifies each hazard, judges the risk by how many students are in the class and how experienced the teacher is, and states a control measure that reduces it.",
+   "Before practical work: it identifies each hazard, judges the risk by how likely and how serious the harm is, and records which students are allowed to handle it.",
+   "Before practical work: it identifies each hazard, judges the risk by how many students are in the class and how experienced the teacher is, and records which students are allowed to handle it."
+  ]
+ },
+ "bio2-s2.7.4": {
+  "q": "How should sharp scalpels and cork borers be used to avoid cuts?",
+  "a": "Cut downwards onto a tile, with the blade moving away from the body.",
+  "d": [
+   "Cut downwards onto a paper towel, with the blade moving away from the body.",
+   "Cut downwards onto a tile, holding the sample steady with the free hand close to the blade.",
+   "Cut across a sample held in the palm, with the blade moving away from the body."
+  ]
+ },
+ "bio2-s3.1.0": {
+  "q": "In a single-blind trial, who is kept unaware of which group the participants are in?",
+  "a": "The participants, who do not know whether they are in the treatment group or the control group.",
+  "d": [
+   "The researchers, who do not know whether the participants are in the treatment group or the control group.",
+   "Both the participants and the researchers, who do not know which group each participant is in.",
+   "The statistician analysing the results, who does not know which group each participant is in."
+  ]
+ },
+ "bio2-s3.1.1": {
+  "q": "Who is kept unaware of the group in a double-blind trial, and until when?",
+  "a": "Both the participants and the researchers who give the treatment, until the results are analysed.",
+  "d": [
+   "Both the participants and the researchers who give the treatment, until the treatment is finished.",
+   "Both the researchers who give the treatment and the statisticians who analyse the results, until the results are analysed.",
+   "Both the researchers who give the treatment and the statisticians who analyse the results, until the treatment is finished."
+  ]
+ },
+ "bio2-s4.0.0": {
+  "q": "Qualitative data are descriptions or categories that are not numerical. What colour change shows a positive Benedict's test?",
+  "a": "A positive Benedict's test turns from blue to brick-red through green, yellow and orange.",
+  "d": [
+   "A positive Benedict's test turns from brick-red to blue through orange, yellow and green.",
+   "A positive Benedict's test turns from yellow-brown to blue-black, as with iodine.",
+   "A positive Benedict's test turns from blue to purple, as in the biuret test."
+  ]
+ },
+ "bio2-s4.0.1": {
+  "q": "Quantitative data are numerical measurements or counts with units. In a count such as daisies per quadrat, what is a quadrat?",
+  "a": "A square frame laid on the ground to sample a small area.",
+  "d": [
+   "A long tape laid along the ground to sample a line of habitat.",
+   "A net swept through vegetation to sample insects.",
+   "A trap set in the soil to sample ground animals."
+  ]
+ },
+ "bio2-s4.6.1": {
+  "q": "On a graph, what are a peak or optimum and a plateau?",
+  "a": "A peak or optimum is the value giving the highest result; a plateau is where the line levels off.",
+  "d": [
+   "A peak or optimum is where the line levels off; a plateau is the value giving the highest result.",
+   "A peak or optimum is the value giving the highest result; a plateau is where the line falls steeply.",
+   "A peak or optimum is where the line levels off; a plateau is where the line falls steeply."
+  ]
+ },
+ "bio5-s1.4.0": {
+  "q": "What is metabolism, and what controls every reaction in it?",
+  "a": "The sum of all the chemical reactions in an organism; every reaction is controlled by an enzyme, a protein that speeds up a reaction.",
+  "d": [
+   "The sum of all the chemical reactions in an organism; every reaction is controlled by a hormone, a chemical messenger carried in the blood.",
+   "The sum of all the energy-releasing reactions in an organism; every reaction is controlled by an enzyme, a protein that speeds up a reaction.",
+   "The sum of all the energy-releasing reactions in an organism; every reaction is controlled by a hormone, a chemical messenger carried in the blood."
+  ]
+ },
+ "bio5-s1.7.0": {
+  "q": "What is response in living things, and what does it help the organism do?",
+  "a": "The ability to detect a change in the internal or external environment, a stimulus, and react to it, which helps the organism survive.",
+  "d": [
+   "The ability to detect a change in the internal or external environment, a stimulus, and react to it, which helps the organism reproduce.",
+   "The ability to detect a change in the external environment only, a stimulus, and react to it, which helps the organism survive.",
+   "The ability to detect a change in the external environment only, a stimulus, and react to it, which helps the organism reproduce."
+  ]
+ },
+ "bio5-s2.0.3": {
+  "q": "What is a tissue, and where does it sit in the levels of organisation?",
+  "a": "A group of similar cells with the same structure working together for one function; it sits between the cell and the organ.",
+  "d": [
+   "A group of similar cells with the same structure working together for one function; it sits between the organ and the organ system.",
+   "A group of different organs working together for one or more functions; it sits between the organ and the organ system.",
+   "A group of similar cells with the same structure working together for several functions; it sits between the cell and the organ."
+  ]
+ },
+ "bio5-s2.0.4": {
+  "q": "An organ carries out one or more functions. What is an organ made of?",
+  "a": "A structure made of several different tissues working together.",
+  "d": [
+   "A structure made of a group of similar cells working together.",
+   "A structure made of several different organs working together.",
+   "A structure made of a single specialised cell working alone."
+  ]
+ },
+ "bio5-s2.2.0": {
+  "q": "What does epithelial tissue do, and what are examples of it?",
+  "a": "It lines and covers surfaces, e.g. the lining of the gut and the skin surface.",
+  "d": [
+   "It supports and connects other tissues, e.g. bone and blood.",
+   "It carries electrical impulses, e.g. the brain and the spinal cord.",
+   "It contracts to cause movement, e.g. the biceps and the heart wall."
+  ]
+ },
+ "bio5-s2.2.2": {
+  "q": "What does muscle tissue do, and what are its three types?",
+  "a": "It contracts, shortening to cause movement, and has three types: skeletal, smooth and cardiac.",
+  "d": [
+   "It contracts, shortening to cause movement, and has three types: skeletal, smooth and connective.",
+   "It carries impulses to cause movement, and has three types: skeletal, smooth and cardiac.",
+   "It carries impulses to cause movement, and has three types: skeletal, smooth and connective."
+  ]
+ },
+ "bio6-s1.0.0": {
+  "q": "What kind of parasite is a virus, and where and how does it reproduce?",
+  "a": "An obligate intracellular parasite: it reproduces only inside a living host cell and cannot survive and multiply on its own.",
+  "d": [
+   "A facultative intracellular parasite: it reproduces inside a living host cell but can also multiply on its own.",
+   "An obligate extracellular parasite: it reproduces only on the surface of a living host cell and cannot multiply on its own.",
+   "A saprophyte: it feeds on dead organic matter and can multiply on its own."
+  ]
+ },
+ "bio6-s1.1.0": {
+  "q": "What does the nucleic acid core of a virus contain, and what does it do?",
+  "a": "Either DNA or RNA, never both; it carries the genes for making new virus particles.",
+  "d": [
+   "Either DNA or RNA, never both; it provides the energy for making new virus particles.",
+   "Both DNA and RNA together in each particle; it carries the genes for making new virus particles.",
+   "Both DNA and RNA together in each particle; it provides the energy for making new virus particles."
+  ]
+ },
+ "bio6-s1.1.1": {
+  "q": "What is the capsid of a virus made of, and what is its job?",
+  "a": "Many repeating protein subunits, called capsomeres; it protects the nucleic acid inside it.",
+  "d": [
+   "Many repeating protein subunits, called capsomeres; it produces the energy the virus needs.",
+   "Many repeating lipid subunits, called capsomeres; it protects the nucleic acid inside it.",
+   "Many repeating lipid subunits, called capsomeres; it produces the energy the virus needs."
+  ]
+ },
+ "bio6-s1.1.2": {
+  "q": "A virus attaches to its host cell when coat proteins fit specific receptor molecules on the cell surface, like a key in a lock. What does this explain?",
+  "a": "Each virus infects only particular species and cell types.",
+  "d": [
+   "Each virus infects only species that share its type of nucleic acid.",
+   "Each virus infects only cells that are actively dividing.",
+   "Each virus infects any cell it touches, but at different speeds."
+  ]
+ },
+ "bio6-s1.1.3": {
+  "q": "What is a virus envelope made of and where does it come from, and which viruses have one?",
+  "a": "An outer lipid membrane taken from the host cell's membrane as the virus leaves; found in some viruses only, e.g. influenza virus and HIV.",
+  "d": [
+   "An outer lipid membrane taken from the host cell's membrane as the virus leaves; found in some viruses only, e.g. tobacco mosaic virus and adenovirus.",
+   "An outer protein layer built from the virus's own genes as the virus assembles; found in some viruses only, e.g. influenza virus and HIV.",
+   "An outer protein layer built from the virus's own genes as the virus assembles; found in some viruses only, e.g. tobacco mosaic virus and adenovirus."
+  ]
+ },
+ "bio6-s1.2.2": {
+  "q": "Which shape of virus is tobacco mosaic virus an example of?",
+  "a": "A rod-shaped or helical virus particle.",
+  "d": [
+   "A many-sided or polyhedral virus particle.",
+   "A head-and-tail complex virus particle.",
+   "A spherical, ball-shaped virus particle."
+  ]
+ },
+ "bio6-s1.2.5": {
+  "q": "What are the complex viruses with a head and tail called, and which cells do they infect?",
+  "a": "Bacteriophages, which are the viruses that infect bacteria.",
+  "d": [
+   "Adenoviruses, which are the viruses that infect human respiratory cells.",
+   "Retroviruses, which are the viruses that infect white blood cells.",
+   "Tobacco mosaic viruses, which are the viruses that infect plant cells."
+  ]
+ },
+ "bio6-s1.4.1": {
+  "q": "Which of respiration, nutrition and excretion can a virus carry out for itself, as evidence about whether it is living?",
+  "a": "None of them, because a virus has no metabolism of its own.",
+  "d": [
+   "Respiration and nutrition, using its own enzymes, but not excretion.",
+   "Respiration and excretion, using its own enzymes, but not nutrition.",
+   "Nutrition and excretion, using its own enzymes, but not respiration."
+  ]
+ },
+ "bio6-s1.5.0": {
+  "q": "Which viruses cause the common cold and COVID-19?",
+  "a": "Rhinoviruses cause the common cold and SARS-CoV-2 causes COVID-19.",
+  "d": [
+   "Rhinoviruses cause the common cold and the influenza virus causes COVID-19.",
+   "HIV causes the common cold and SARS-CoV-2 causes COVID-19.",
+   "HIV causes the common cold and the influenza virus causes COVID-19."
+  ]
+ }
 }

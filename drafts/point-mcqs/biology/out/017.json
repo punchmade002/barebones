@@ -9,12 +9,12 @@
   ]
  },
  "bio15-s2.8.6": {
-  "q": "What should you do with the fermentation diagram, and which optional control flask can be drawn beside it?",
-  "a": "Label each part, and optionally draw beside it the control flask containing boiled yeast.",
+  "q": "The fermentation diagram has each part labelled. Which optional control flask can be drawn beside it?",
+  "a": "The control flask containing boiled yeast.",
   "d": [
-   "Label each part, and optionally draw beside it the control flask containing extra oil.",
-   "Label only the flask, and optionally draw beside it the control flask containing boiled yeast.",
-   "Label only the flask, and optionally draw beside it the control flask containing extra oil."
+   "The control flask containing extra yeast.",
+   "The control flask containing extra sugar.",
+   "The control flask containing limewater instead of yeast."
   ]
  },
  "bio15-s3.0.0": {
@@ -39,9 +39,9 @@
   "q": "What is the product of glycolysis per glucose, and why can much more energy be released from it later?",
   "a": "Two molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
   "d": [
-   "Two molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later.",
    "Four molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
-   "Four molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later."
+   "Two molecules of pyruvate per glucose, which carries a large store of ATP, so much more can be released later.",
+   "Four molecules of pyruvate per glucose, which carries a large store of ATP, so much more can be released later."
   ]
  },
  "bio15-s4.0.0": {
@@ -66,9 +66,9 @@
   "q": "In the link step, what happens to the remaining acetyl group after pyruvate loses a carbon, and what is formed?",
   "a": "The remaining two-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
   "d": [
-   "The remaining three-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
-   "The remaining two-carbon acetyl group joins NAD⁺, a hydrogen carrier molecule, forming NADH.",
-   "The remaining three-carbon acetyl group joins NAD⁺, a hydrogen carrier molecule, forming NADH."
+   "The remaining two-carbon acetyl group joins oxaloacetate, a four-carbon molecule, forming citrate.",
+   "The remaining two-carbon acetyl group joins water, a small molecule, forming acetic acid.",
+   "The remaining two-carbon acetyl group joins a fatty acid chain, a lipid molecule, forming a longer fatty acid."
   ]
  },
  "bio15-s4.0.3": {
@@ -94,71 +94,71 @@
   "a": "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
   "d": [
    "One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
-   "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH.",
-   "One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH."
+   "Three carbon atoms are removed as three molecules of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
+   "Two carbon atoms are removed as two molecules of ethanol per turn, so the carbon of the acetyl group leaves as ethanol."
   ]
  },
  "bio15-s4.1.4": {
   "q": "In the citric acid cycle, where does the hydrogen removed at several steps end up, and how much ATP is made directly per turn?",
   "a": "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, one per turn, is also made directly.",
   "d": [
-   "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, two per turn, is also made directly.",
-   "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, one per turn, is also made directly.",
-   "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, two per turn, is also made directly."
+   "The hydrogen is loaded onto NADP⁺, forming NADPH, and a small amount of ATP, two per turn, is also made directly.",
+   "The hydrogen is loaded onto NADP⁺, forming NADPH, and a small amount of ATP, one per turn, is also made directly.",
+   "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, two per turn, is also made directly."
   ]
  },
  "bio15-s4.1.b": {
-  "q": "Why is acetyl CoA the fuel for the citric acid cycle, what happens to its carbon, and why can the cycle keep running?",
+  "q": "What does the citric acid cycle do with the carbon and hydrogen of acetyl CoA, and what happens to its starting compound each turn?",
   "a": "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
   "d": [
-   "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out.",
    "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
-   "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out."
+   "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out.",
+   "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out."
   ]
  },
  "bio15-s4.2.0": {
   "q": "What is the electron transport chain made of, and where in the mitochondrion is it found?",
   "a": "A series of electron carriers, protein complexes and mobile carriers, in the inner mitochondrial membrane, especially on the cristae.",
   "d": [
-   "A series of hydrogen carriers, NAD⁺ and coenzyme A, in the inner mitochondrial membrane, especially on the cristae.",
-   "A series of electron carriers, protein complexes and mobile carriers, in the mitochondrial matrix, especially between the cristae.",
-   "A series of hydrogen carriers, NAD⁺ and coenzyme A, in the mitochondrial matrix, especially between the cristae."
+   "A series of enzymes, dehydrogenases and decarboxylases, in the mitochondrial matrix, especially between the cristae.",
+   "A series of enzymes, dehydrogenases and decarboxylases, in the inner mitochondrial membrane, especially on the cristae.",
+   "A series of electron carriers, protein complexes and mobile carriers, in the mitochondrial matrix, especially between the cristae."
   ]
  },
  "bio15-s4.2.1": {
-  "q": "Which NADH feeds the electron transport chain, and where does it deliver its electrons and protons?",
-  "a": "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
+  "q": "NADH delivers its high-energy electrons and protons to the start of the electron transport chain. Which NADH is used, and what is released?",
+  "a": "NADH from glycolysis, the link step and the citric acid cycle, releasing NAD⁺ to collect more.",
   "d": [
-   "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺.",
-   "NADH from fermentation, the light reactions and the Calvin cycle delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
-   "NADH from fermentation, the light reactions and the Calvin cycle delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺."
+   "NADH from fermentation, the light reactions and the Calvin cycle, releasing NAD⁺ to collect more.",
+   "NADH from glycolysis, the link step and the citric acid cycle, releasing NADP⁺ to collect more.",
+   "NADH from fermentation, the light reactions and the Calvin cycle, releasing NADP⁺ to collect more."
   ]
  },
  "bio15-s4.2.2": {
-  "q": "As electrons pass along the electron transport chain, what happens to their energy level, and what is the released energy used for?",
-  "a": "Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is used to make ATP from ADP and Pi.",
+  "q": "Electrons are passed from carrier to carrier, each at a lower energy level. What is the energy released at each transfer used for?",
+  "a": "It is used to make ATP from ADP and Pi (phosphate).",
   "d": [
-   "Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is used to split water into hydrogen and oxygen.",
-   "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is used to make ATP from ADP and Pi.",
-   "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is used to split water into hydrogen and oxygen."
+   "It is used to split water into hydrogen and oxygen.",
+   "It is used to make glucose from carbon dioxide and water.",
+   "It is used to make NADH from NAD⁺ and hydrogen."
   ]
  },
  "bio15-s4.2.3": {
   "q": "What role does oxygen play at the end of the electron transport chain, and what does it form?",
   "a": "Oxygen is the final electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
   "d": [
-   "Oxygen is the final electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation.",
-   "Oxygen is the first electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
-   "Oxygen is the first electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation."
+   "Oxygen is the final electron donor, releasing electrons and protons that form water, the source of the 6H₂O in the equation.",
+   "Oxygen is the final electron acceptor in the citric acid cycle, combining with acetyl groups to form carbon dioxide, the source of the 6CO₂ in the equation.",
+   "Oxygen is the final electron acceptor, combining with electrons and glucose to form water, the source of the 6H₂O in the equation."
   ]
  },
  "bio15-s5.0.1": {
-  "q": "Describe the inner mitochondrial membrane: how it is folded, what it holds, and how permeable it is to protons.",
+  "q": "Describe the inner mitochondrial membrane: what it is folded into, what it holds, and how permeable it is to protons.",
   "a": "Folded into cristae that increase surface area; it holds the electron transport chains and ATP synthase, and is impermeable to protons except through ATP synthase.",
   "d": [
    "Folded into cristae that increase surface area; it holds the enzymes of the citric acid cycle, and is freely permeable to protons.",
-   "Smooth and unfolded, which keeps its surface area small; it holds the electron transport chains and ATP synthase, and is freely permeable to protons.",
-   "Smooth and unfolded, which keeps its surface area small; it holds the enzymes of the citric acid cycle, and is impermeable to protons except through ATP synthase."
+   "Folded into grana that increase surface area; it holds the enzymes of the citric acid cycle, and is impermeable to protons except through ATP synthase.",
+   "Folded into grana that increase surface area; it holds the electron transport chains and ATP synthase, and is freely permeable to protons."
   ]
  },
  "bio16-s1.0.0": {
@@ -175,53 +175,53 @@
   "a": "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible with a light microscope when stained.",
   "d": [
    "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible only with an electron microscope.",
-   "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible with a light microscope when stained.",
-   "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible only with an electron microscope."
+   "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible with the naked eye.",
+   "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible with a light microscope without any stain."
   ]
  },
  "bio16-s1.0.2": {
   "q": "What are homologous chromosomes, and how many such pairs do human body cells contain?",
   "a": "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, though their alleles may differ; humans have 23 pairs.",
   "d": [
+   "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, with identical alleles; humans have 46 pairs.",
    "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, though their alleles may differ; humans have 46 pairs.",
-   "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, so their alleles are identical; humans have 46 pairs.",
-   "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, so their alleles are identical; humans have 23 pairs."
+   "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, with identical alleles; humans have 23 pairs."
   ]
  },
  "bio16-s1.0.3": {
   "q": "What does diploid mean, and what is the diploid number for human body cells?",
   "a": "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 46 chromosomes.",
   "d": [
-   "One set of chromosomes with no homologous pairs, so human body cells are 2n = 46 chromosomes.",
-   "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 23 pairs.",
-   "One set of chromosomes with no homologous pairs, so human body cells are 2n = 23 pairs."
+   "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 23 chromosomes.",
+   "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 92 chromosomes.",
+   "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 44 chromosomes."
   ]
  },
  "bio16-s1.0.4": {
   "q": "What does haploid mean, and which human cells are haploid, with what number?",
   "a": "One complete set of chromosomes, one from each homologous pair, found in human sperm and egg cells, n = 23.",
   "d": [
-   "One complete set of chromosomes, one from each homologous pair, found in human body cells, n = 46.",
-   "Half of every chromosome, taken from each homologous pair, found in human sperm and egg cells, n = 23.",
-   "Half of every chromosome, taken from each homologous pair, found in human body cells, n = 46."
+   "Two complete sets of chromosomes, one from each parent, found in human body cells, 2n = 46.",
+   "One complete set of chromosomes, one from each homologous pair, found in human sperm and egg cells, n = 46.",
+   "One complete set of chromosomes, one from each homologous pair, found in human body cells, n = 23."
   ]
  },
  "bio16-s1.0.5": {
   "q": "What is the zygote's chromosome number when two gametes fuse, and what does this do to the number between generations?",
   "a": "The zygote is diploid again, 23 + 23 = 46, so the chromosome number stays the same from generation to generation.",
   "d": [
-   "The zygote is diploid again, 23 + 23 = 46, so the chromosome number doubles from generation to generation.",
-   "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number stays the same from generation to generation.",
-   "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number doubles from generation to generation."
+   "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number doubles from generation to generation.",
+   "The zygote is haploid, 23, so the chromosome number halves from generation to generation.",
+   "The zygote is triploid, 23 + 46 = 69, so the chromosome number rises by half each generation."
   ]
  },
  "bio16-s1.1.0": {
   "q": "What is the cell cycle, from when does it start, and when does it end?",
   "a": "The sequence of events in a cell's life, from when it is formed by division until it divides into two daughter cells.",
   "d": [
-   "The sequence of events in a cell's life, from when it is formed by division until it dies.",
    "The sequence of events in a cell's life, from when it copies its DNA until it divides into two daughter cells.",
-   "The sequence of events in a cell's life, from when it copies its DNA until it dies."
+   "The sequence of events in a cell's life, from when it is formed by division until it has doubled in size.",
+   "The sequence of events in a cell's life, from when it copies its DNA until it has doubled in size."
   ]
  }
 }

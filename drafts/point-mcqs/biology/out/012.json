@@ -9,39 +9,39 @@
   ]
  },
  "bio13-s3.12.4": {
-  "q": "In the catalase pH method, when is the foam read, and how is the foam volume calculated?",
-  "a": "After 2 minutes, read the top of the foam at eye level; foam volume is this reading minus the starting volume.",
+  "q": "In the catalase pH method, the foam volume is the reading minus the starting volume. After how long is the top of the foam read at eye level?",
+  "a": "After 2 minutes, the top of the foam is read at eye level.",
   "d": [
-   "After 2 minutes, read the top of the foam at eye level; foam volume is this reading plus the starting volume.",
-   "After 5 minutes, read the top of the foam at eye level; foam volume is this reading minus the starting volume.",
-   "After 5 minutes, read the top of the foam at eye level; foam volume is this reading plus the starting volume."
+   "After 5 minutes, the top of the foam is read at eye level.",
+   "After 30 seconds, the top of the foam is read at eye level.",
+   "After 10 minutes, the top of the foam is read at eye level."
   ]
  },
  "bio13-s3.12.5": {
-  "q": "How many times is each buffer tested in the catalase pH method, and what is worked out from the results?",
-  "a": "Wash the cylinder and test each buffer three times, then calculate the mean rate.",
+  "q": "In the catalase pH method, how many times is each buffer tested, with the cylinder washed between tests, before the mean rate is calculated?",
+  "a": "Three times for each buffer.",
   "d": [
-   "Wash the cylinder and test each buffer three times, then record the highest rate.",
-   "Wash the cylinder and test each buffer five times, then calculate the mean rate.",
-   "Wash the cylinder and test each buffer five times, then record the highest rate."
+   "Five times for each buffer.",
+   "Twice for each buffer.",
+   "Ten times for each buffer."
   ]
  },
  "bio13-s3.12.6": {
   "q": "In the catalase pH apparatus diagram, what is at the bottom of the cylinder, and what does the syringe add?",
-  "a": "Buffer, celery extract and washing-up liquid at the bottom, foam above, and a syringe adding hydrogen peroxide.",
+  "a": "Buffer, celery extract and washing-up liquid at the bottom, and a syringe adding hydrogen peroxide.",
   "d": [
-   "Buffer, celery extract and washing-up liquid at the bottom, foam above, and a syringe adding celery extract.",
-   "Buffer, hydrogen peroxide and washing-up liquid at the bottom, foam above, and a syringe adding hydrogen peroxide.",
-   "Buffer, hydrogen peroxide and washing-up liquid at the bottom, foam above, and a syringe adding celery extract."
+   "Buffer, hydrogen peroxide and washing-up liquid at the bottom, and a syringe adding celery extract.",
+   "Buffer, celery extract and hydrogen peroxide at the bottom, and a syringe adding washing-up liquid.",
+   "Hydrogen peroxide, celery extract and washing-up liquid at the bottom, and a syringe adding buffer."
   ]
  },
  "bio13-s3.13.0": {
-  "q": "In the catalase pH investigation, at which pH is the most foam expected, how does foam change at the extremes, and what does the control give?",
-  "a": "Most foam at about pH 7, less in acidic and alkaline buffers and very little at the extremes; the control gives no foam.",
+  "q": "In the catalase pH investigation, at which pH is the most foam expected, and what does the control give?",
+  "a": "Most foam at about pH 7; the control gives no foam.",
   "d": [
-   "Most foam at about pH 7, less in acidic and alkaline buffers and very little at the extremes; the control gives foam at all pH values.",
-   "Most foam at about pH 2, less in acidic and alkaline buffers and very little at the extremes; the control gives no foam.",
-   "Most foam at about pH 2, less in acidic and alkaline buffers and very little at the extremes; the control gives foam at all pH values."
+   "Most foam at about pH 7; the control gives a little foam at every pH.",
+   "Most foam at about pH 9; the control gives no foam.",
+   "Most foam at about pH 9; the control gives a little foam at every pH."
   ]
  },
  "bio13-s3.13.1": {
@@ -49,35 +49,35 @@
   "a": "The pH at which the active site has the shape and charges that best fit the substrate.",
   "d": [
    "The pH at which the active site has the shape and charges that best fit the product.",
-   "The pH at which the active site has the size and temperature that best fit the substrate.",
-   "The pH at which the active site has the size and temperature that best fit the product."
+   "The pH at which the active site has the shape and charges that best fit an inhibitor.",
+   "The pH at which the active site has the shape and charges that best fit a coenzyme."
   ]
  },
  "bio13-s3.13.3": {
   "q": "How do small changes and extreme changes in pH away from the optimum affect an enzyme?",
   "a": "Small changes are reversible; extreme pH denatures the enzyme permanently.",
   "d": [
-   "Small changes are permanent; extreme pH only slows the enzyme reversibly.",
-   "Small changes are reversible; extreme pH only slows the enzyme reversibly.",
-   "Small changes are permanent; extreme pH denatures the enzyme permanently."
+   "Small changes are reversible; extreme pH only slows the enzyme, which recovers when the pH returns.",
+   "Small changes have no effect; extreme pH denatures the enzyme permanently.",
+   "Small and extreme changes both denature the enzyme permanently."
   ]
  },
  "bio13-s3.13.5": {
-  "q": "On a rate against pH graph for catalase, where is the peak labelled, and what is the optional second curve?",
+  "q": "On a rate against pH graph for catalase, where is the peak labelled, and where does the optional second curve peak?",
   "a": "The peak is labelled optimum pH at about 7, and a second curve peaking at about pH 2 is labelled pepsin.",
   "d": [
-   "The peak is labelled optimum pH at about 7, and a second curve peaking at about pH 9 is labelled pepsin.",
+   "The peak is labelled optimum pH at about 7, and a second curve peaking at about pH 4 is labelled pepsin.",
    "The peak is labelled optimum pH at about 9, and a second curve peaking at about pH 2 is labelled pepsin.",
-   "The peak is labelled optimum pH at about 9, and a second curve peaking at about pH 9 is labelled pepsin."
+   "The peak is labelled optimum pH at about 9, and a second curve peaking at about pH 4 is labelled pepsin."
   ]
  },
  "bio13-s3.16.0": {
-  "q": "In the catalase temperature investigation, how does the rate change up to the optimum and above it, and what happens at the highest temperatures?",
-  "a": "Little foam at 0 °C; the rate rises to a maximum at the optimum, then falls steeply, with little or no activity at the highest temperatures.",
+  "q": "In the catalase temperature investigation there is little foam at 0 °C and the rate rises to a maximum at the optimum. What happens above it, and at the highest temperatures?",
+  "a": "Above the optimum the rate falls steeply, with little or no activity at the highest temperatures.",
   "d": [
-   "Little foam at 0 °C; the rate rises to a maximum at the optimum, then falls gradually, with little or no activity at the highest temperatures.",
-   "Little foam at 0 °C; the rate rises to a maximum at the optimum, then falls steeply, with about half the maximum activity at the highest temperatures.",
-   "Little foam at 0 °C; the rate rises to a maximum at the optimum, then falls gradually, with about half the maximum activity at the highest temperatures."
+   "Above the optimum the rate falls gradually, with little or no activity at the highest temperatures.",
+   "Above the optimum the rate falls steeply, with about half the maximum activity at the highest temperatures.",
+   "Above the optimum the rate falls gradually, with about half the maximum activity at the highest temperatures."
   ]
  },
  "bio13-s3.16.7": {
@@ -85,8 +85,8 @@
   "a": "The peak is labelled optimum temperature and the steeply falling part is labelled enzyme denatured.",
   "d": [
    "The peak is labelled optimum temperature and the steeply falling part is labelled enzyme inhibited.",
-   "The peak is labelled optimum pH and the steeply falling part is labelled enzyme denatured.",
-   "The peak is labelled optimum pH and the steeply falling part is labelled enzyme inhibited."
+   "The peak is labelled maximum temperature and the steeply falling part is labelled enzyme denatured.",
+   "The peak is labelled maximum temperature and the steeply falling part is labelled enzyme inhibited."
   ]
  },
  "bio13-s3.17.1": {
@@ -120,45 +120,45 @@
   "q": "What is the limitation of free enzymes in industry, and what solves it?",
   "a": "Free enzymes dissolved in the mixture are lost in the product after one use; immobilisation solves this.",
   "d": [
-   "Free enzymes dissolved in the mixture are lost in the product after one use; genetic modification solves this.",
    "Free enzymes dissolved in the mixture are denatured by the product after one use; immobilisation solves this.",
-   "Free enzymes dissolved in the mixture are denatured by the product after one use; genetic modification solves this."
+   "Free enzymes dissolved in the mixture are lost in the product after one use; adding more enzyme each time solves this.",
+   "Free enzymes dissolved in the mixture are denatured by the product after one use; adding a buffer solves this."
   ]
  },
  "bio13-s4.9.0": {
-  "q": "What is an immobilised enzyme, and how is it held while the substrate solution passes by?",
-  "a": "An enzyme, or a whole cell containing it, fixed to or trapped in an inert, insoluble material and held in place while the substrate solution passes over or through it.",
+  "q": "What is an immobilised enzyme, what material is it fixed in, and what does this mean for the product?",
+  "a": "An enzyme, or a whole cell containing it, fixed to or trapped in an inert, insoluble material, so it does not mix freely with the product.",
   "d": [
-   "An enzyme, or a whole cell containing it, fixed to or trapped in a reactive, soluble material and held in place while the substrate solution passes over or through it.",
-   "An enzyme, or a whole cell containing it, fixed to or trapped in an inert, insoluble material and carried along with the substrate solution as it passes over or through it.",
-   "An enzyme, or a whole cell containing it, fixed to or trapped in a reactive, soluble material and carried along with the substrate solution as it passes over or through it."
+   "An enzyme, or a whole cell containing it, fixed to or trapped in a reactive, insoluble material, so it does not mix freely with the product.",
+   "An enzyme, or a whole cell containing it, fixed to or trapped in an inert, insoluble material, so it is used up when the substrate passes over it.",
+   "An enzyme, or a whole cell containing it, fixed to or trapped in a reactive, insoluble material, so it is used up when the substrate passes over it."
   ]
  },
  "bio13-s4.9.1": {
-  "q": "How does entrapment immobilise an enzyme, and what is an example of the material used?",
-  "a": "The enzyme is trapped in a gel bead, such as calcium alginate.",
+  "q": "How does entrapment immobilise an enzyme, and what material is used?",
+  "a": "The enzyme is trapped inside a gel bead, such as calcium alginate.",
   "d": [
-   "The enzyme is trapped in a gel bead, such as charcoal.",
-   "The enzyme is chemically bonded to a gel bead, such as calcium alginate.",
-   "The enzyme is chemically bonded to a gel bead, such as charcoal."
+   "The enzyme is stuck onto the surface of charcoal granules.",
+   "The enzyme is bonded to glass beads packed in a column.",
+   "The enzyme is cross-linked into clumps with glutaraldehyde."
   ]
  },
  "bio13-s4.10.0": {
   "q": "What is the cost advantage of using an immobilised enzyme?",
   "a": "The enzyme can be recovered and reused many times, cutting costs.",
   "d": [
-   "The enzyme can be recovered and reused only once, cutting costs.",
-   "The enzyme can be recovered and reused many times, speeding the reaction.",
-   "The enzyme can be recovered and reused only once, speeding the reaction."
+   "The enzyme can be recovered and reused many times, cutting the cost of the substrate.",
+   "The enzyme can be recovered and reused a few times, cutting costs slightly.",
+   "The enzyme can be recovered and reused many times, cutting the cost of the equipment."
   ]
  },
  "bio13-s4.10.1": {
   "q": "What is the advantage of an immobilised enzyme for the purity of the product?",
   "a": "The product is not contaminated with enzyme, so it needs no purification.",
   "d": [
-   "The product is not contaminated with substrate, so it needs no purification.",
-   "The product is not contaminated with enzyme, so it needs only a little purification.",
-   "The product is not contaminated with substrate, so it needs only a little purification."
+   "The product is contaminated with a little enzyme, so it needs filtering.",
+   "The product is contaminated with the beads holding the enzyme, so it needs sieving.",
+   "The product is contaminated with coenzymes, so it needs dialysis."
   ]
  },
  "bio13-s4.10.2": {
@@ -166,12 +166,12 @@
   "a": "The enzyme is packed in a column, with substrate fed in at the top and product collected at the bottom.",
   "d": [
    "The enzyme is packed in a column, with substrate fed in at the bottom and product collected at the top.",
-   "The enzyme is stirred in a tank, with substrate fed in at the top and product collected at the bottom.",
-   "The enzyme is stirred in a tank, with substrate fed in at the bottom and product collected at the top."
+   "The enzyme is spread in a shallow tray, with substrate fed in at the top and product collected at the bottom.",
+   "The enzyme is spread in a shallow tray, with substrate fed in at the bottom and product collected at the top."
   ]
  },
  "bio13-s4.11.0": {
-  "q": "In making alginate beads with yeast, what is mixed with the yeast suspension, and which enzyme does the yeast contain?",
+  "q": "In the first step of immobilising yeast, what is mixed with the yeast suspension, and which enzyme does the yeast contain?",
   "a": "Mix sodium alginate solution with a yeast suspension, which contains the enzyme sucrase (also called invertase).",
   "d": [
    "Mix calcium chloride solution with a yeast suspension, which contains the enzyme sucrase (also called invertase).",
@@ -180,12 +180,12 @@
   ]
  },
  "bio13-s4.11.1": {
-  "q": "How are alginate beads formed from the alginate and yeast mixture?",
-  "a": "Drop the mixture from a syringe, one drop at a time, into calcium chloride solution; each drop forms a bead of insoluble calcium alginate gel.",
+  "q": "Into which solution is the alginate and yeast mixture dropped from a syringe, one drop at a time, to form beads?",
+  "a": "Calcium chloride solution, where each drop forms a bead of insoluble calcium alginate gel.",
   "d": [
-   "Drop the mixture from a syringe, one drop at a time, into sodium chloride solution; each drop forms a bead of insoluble calcium alginate gel.",
-   "Drop the mixture from a syringe, one drop at a time, into calcium chloride solution; each drop forms a bead of soluble calcium alginate gel.",
-   "Drop the mixture from a syringe, one drop at a time, into sodium chloride solution; each drop forms a bead of soluble calcium alginate gel."
+   "Sodium chloride solution, where each drop forms a bead of insoluble alginate gel.",
+   "Distilled water, where each drop forms a bead of insoluble alginate gel.",
+   "Sucrose solution, where each drop forms a bead of insoluble alginate gel."
   ]
  },
  "bio13-s4.11.2": {
@@ -201,9 +201,9 @@
   "q": "After hardening, how are the alginate beads rinsed, and what does the rinse remove?",
   "a": "Sieve them out and rinse with distilled water to remove the calcium chloride and any free yeast.",
   "d": [
-   "Sieve them out and rinse with sucrose solution to remove the calcium chloride and any free yeast.",
-   "Sieve them out and rinse with distilled water to remove the sodium alginate and any free sucrose.",
-   "Sieve them out and rinse with sucrose solution to remove the sodium alginate and any free sucrose."
+   "Sieve them out and rinse with distilled water to remove the sodium alginate and any free yeast.",
+   "Sieve them out and rinse with hot water to remove the calcium chloride and any free yeast.",
+   "Sieve them out and rinse with hot water to remove the sodium alginate and any free yeast."
   ]
  },
  "bio13-s4.11.4": {
@@ -211,17 +211,17 @@
   "a": "Place the beads in a separating funnel, or a syringe barrel with a tap, as a column.",
   "d": [
    "Place the beads in a graduated cylinder, or a conical flask with a lid, as a column.",
-   "Place the beads in a separating funnel, or a syringe barrel with a tap, as a flat layer.",
-   "Place the beads in a graduated cylinder, or a conical flask with a lid, as a flat layer."
+   "Place the beads in a separating funnel, or a syringe barrel with a tap, stirred loose in the sucrose solution.",
+   "Place the beads in a graduated cylinder, or a conical flask with a lid, stirred loose in the sucrose solution."
   ]
  },
  "bio13-s4.11.6": {
-  "q": "In the diagram of the bead column, where is sucrose solution added, and what is collected below the tap?",
-  "a": "Sucrose solution is added at the top of the column, and glucose and fructose are collected below the tap.",
+  "q": "In the diagram of the bead column, where is sucrose solution added, and which sugars are collected below the tap?",
+  "a": "Sucrose solution is added at the top of the column, and glucose and fructose are collected.",
   "d": [
-   "Sucrose solution is added at the bottom of the column, and glucose and fructose are collected above the tap.",
-   "Sucrose solution is added at the top of the column, and glucose and galactose are collected below the tap.",
-   "Sucrose solution is added at the bottom of the column, and glucose and galactose are collected above the tap."
+   "Sucrose solution is added at the bottom of the column, and glucose and fructose are collected.",
+   "Sucrose solution is added at the top of the column, and glucose and galactose are collected.",
+   "Sucrose solution is added at the bottom of the column, and glucose and galactose are collected."
   ]
  }
 }

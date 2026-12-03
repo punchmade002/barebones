@@ -1,127 +1,227 @@
 {
-"bio26-s2.1.2": {"q": "Why does pressure build up inside the glomerulus, and what does that pressure do?",
- "a": "Blood enters through a wider vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives filtration.",
- "d": ["Blood enters through a narrower vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives filtration.",
-       "Blood enters through a wider vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives reabsorption.",
-       "Blood enters through a narrower vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives reabsorption."]},
-"bio26-s2.2.0": {"q": "What is filtration in the nephron, what drives it, and which molecules does it move out of the blood?",
- "a": "The forcing of small molecules out of the blood by the high pressure in the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
- "d": ["The forcing of large molecules out of the blood by the high pressure in the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
-       "The active transport of small molecules out of the blood by ATP in the cells of the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
-       "The active transport of large molecules out of the blood by ATP in the cells of the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule."]},
-"bio26-s2.2.1": {"q": "Which substances pass from the blood into the filtrate in Bowman's capsule?",
- "a": "Water, glucose, amino acids, salts such as sodium and chloride ions, urea, vitamins and some hormones.",
- "d": ["Water, glucose, amino acids, salts such as sodium and chloride ions, urea, plasma proteins and some hormones.",
-       "Water, glucose, red blood cells, salts such as sodium and chloride ions, urea, vitamins and some hormones.",
-       "Water, glucose, red blood cells, salts such as sodium and chloride ions, urea, plasma proteins and some hormones."]},
-"bio26-s2.2.2": {"q": "Which substances are not filtered and stay in the blood, and why do they stay?",
- "a": "Red and white blood cells, platelets and plasma proteins stay in the blood, because they are too large to pass through.",
- "d": ["Red and white blood cells, urea and plasma proteins stay in the blood, because they are too large to pass through.",
-       "Red and white blood cells, platelets and plasma proteins stay in the blood, because the body needs to keep them.",
-       "Red and white blood cells, urea and plasma proteins stay in the blood, because the body needs to keep them."]},
-"bio26-s2.3.0": {"q": "What is reabsorption in the nephron, and how selective is it?",
- "a": "The return of useful substances from the filtrate into the blood around the tubule; it is selective, so the body keeps what it needs.",
- "d": ["The removal of waste substances from the blood into the filtrate around the tubule; it is selective, so the body keeps what it needs.",
-       "The return of useful substances from the filtrate into the blood around the tubule; it sorts by size only, so everything small is taken back.",
-       "The removal of waste substances from the blood into the filtrate around the tubule; it sorts by size only, so everything small is taken back."]},
-"bio26-s2.3.1": {"q": "Which part of the nephron is the main site of reabsorption, and how much sodium and water does it take back?",
- "a": "The PCT: all the glucose and amino acids, and about two-thirds of the sodium and of the water, are reabsorbed here.",
- "d": ["The PCT: all the glucose and amino acids, and about one-third of the sodium and of the water, are reabsorbed here.",
-       "The DCT: all the glucose and amino acids, and about two-thirds of the sodium and of the water, are reabsorbed here.",
-       "The DCT: all the glucose and amino acids, and about one-third of the sodium and of the water, are reabsorbed here."]},
-"bio26-s2.4.3": {"q": "What does the DCT secrete into the filtrate, which way does secretion go, and how does it compare with reabsorption?",
- "a": "Hydrogen ions (to control blood pH), potassium ions and some drugs, moved from the blood into the filtrate, the opposite direction to reabsorption.",
- "d": ["Hydrogen ions (to control blood pH), potassium ions and some drugs, moved from the filtrate into the blood, the same direction as reabsorption.",
-       "Sodium ions (to control water balance), potassium ions and some drugs, moved from the blood into the filtrate, the opposite direction to reabsorption.",
-       "Sodium ions (to control water balance), potassium ions and some drugs, moved from the filtrate into the blood, the same direction as reabsorption."]},
-"bio26-s2.5.0": {"q": "Where is protein found when plasma, filtrate and urine are compared, and why?",
- "a": "Protein is present in plasma but absent from the filtrate and urine, because it is too large to be filtered.",
- "d": ["Protein is present in plasma and filtrate but absent from urine, because it is too large to be filtered.",
-       "Protein is present in plasma but absent from the filtrate and urine, because all of it is reabsorbed in the PCT.",
-       "Protein is present in plasma and filtrate but absent from urine, because all of it is reabsorbed in the PCT."]},
-"bio26-s3.1.2": {"q": "What does ADH do when it binds to its receptors on the collecting duct cells, and what effect does that have?",
- "a": "It causes water channel proteins, called aquaporins, to be inserted into their membranes, making the duct wall more permeable to water.",
- "d": ["It causes water channel proteins, called aquaporins, to be inserted into their membranes, making the duct wall less permeable to water.",
-       "It causes sodium pump proteins, called transporters, to be inserted into their membranes, making the duct wall more permeable to water.",
-       "It causes sodium pump proteins, called transporters, to be inserted into their membranes, making the duct wall less permeable to water."]},
-"bio26-s3.1.4": {"q": "What happens to water reabsorption and to the urine when there is more ADH?",
- "a": "More water is reabsorbed, less water is left in the duct, and a small volume of concentrated urine is produced.",
- "d": ["Less water is reabsorbed, more water is left in the duct, and a small volume of concentrated urine is produced.",
-       "More water is reabsorbed, less water is left in the duct, and a large volume of dilute urine is produced.",
-       "Less water is reabsorbed, more water is left in the duct, and a large volume of dilute urine is produced."]},
-"bio27-s1.0.2": {"q": "What does digestion do to food molecules, and what two kinds of digestion are there?",
- "a": "The breakdown of large, insoluble food molecules into small, soluble ones; it is mechanical (physical breakdown) and chemical (hydrolysis, the splitting of molecules by enzymes).",
- "d": ["The joining of small, soluble food molecules into large, insoluble ones; it is mechanical (physical breakdown) and chemical (hydrolysis, the splitting of molecules by enzymes).",
-       "The breakdown of large, insoluble food molecules into small, soluble ones; it is mechanical (physical breakdown) and chemical (condensation, the joining of molecules by enzymes).",
-       "The joining of small, soluble food molecules into large, insoluble ones; it is mechanical (physical breakdown) and chemical (condensation, the joining of molecules by enzymes)."]},
-"bio27-s1.0.3": {"q": "Why is digestion necessary, and what do large food molecules become?",
- "a": "Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become glucose, amino acids, fatty acids and glycerol, which are absorbed into the blood.",
- "d": ["Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become maltose, amino acids, fatty acids and glycerol, which are absorbed into the blood.",
-       "Large molecules such as starch, proteins and vitamins cannot pass through the gut wall or cell membranes, so they become glucose, amino acids, fatty acids and glycerol, which are absorbed into the blood.",
-       "Large molecules such as starch, proteins and vitamins cannot pass through the gut wall or cell membranes, so they become maltose, amino acids, fatty acids and glycerol, which are absorbed into the blood."]},
-"bio27-s1.0.6": {"q": "What is egestion, what mainly leaves the body through it, and by what route?",
- "a": "The removal of undigested and unabsorbed material, mainly dietary fibre, as faeces through the anus.",
- "d": ["The removal of undigested and unabsorbed material, mainly urea, as faeces through the anus.",
-       "The removal of undigested and unabsorbed material, mainly dietary fibre, as urine through the urethra.",
-       "The removal of undigested and unabsorbed material, mainly urea, as urine through the urethra."]},
-"bio27-s1.3.5": {"q": "Which part of the gut is the rectum, and what does it do?",
- "a": "The rectum is the last part of the large intestine, and it stores faeces until egestion.",
- "d": ["The rectum is the last part of the small intestine, and it stores faeces until egestion.",
-       "The rectum is the last part of the large intestine, and it digests the remaining fibre before egestion.",
-       "The rectum is the last part of the small intestine, and it digests the remaining fibre before egestion."]},
-"bio27-s1.4.1": {"q": "Where is the liver in the body, and what is its digestive role?",
- "a": "The largest internal organ, in the upper right of the abdomen just below the diaphragm; it makes bile.",
- "d": ["The largest internal organ, in the upper left of the abdomen just below the diaphragm; it makes bile.",
-       "The largest internal organ, in the upper right of the abdomen just below the diaphragm; it stores bile.",
-       "The largest internal organ, in the upper left of the abdomen just below the diaphragm; it stores bile."]},
-"bio27-s1.4.3": {"q": "What does the gallbladder do with bile, and where does it send the bile?",
- "a": "A small sac under the liver that stores and concentrates bile, then squeezes it through the bile duct into the duodenum when fatty food arrives.",
- "d": ["A small sac under the liver that stores and concentrates bile, then squeezes it through the bile duct into the stomach when fatty food arrives.",
-       "A small sac under the liver that makes and concentrates bile, then squeezes it through the bile duct into the duodenum when fatty food arrives.",
-       "A small sac under the liver that makes and concentrates bile, then squeezes it through the bile duct into the stomach when fatty food arrives."]},
-"bio27-s2.4.0": {"q": "What is peristalsis, over what length of the gut does it occur, and where else in the body does it happen?",
- "a": "A wave of muscular contraction along the gut wall that pushes food along, from the oesophagus to the rectum; it also happens in the ureters, the tubes from the kidneys to the bladder.",
- "d": ["A wave of muscular contraction along the gut wall that pushes food along, from the mouth to the stomach; it also happens in the ureters, the tubes from the kidneys to the bladder.",
-       "A wave of muscular contraction along the gut wall that pushes food along, from the oesophagus to the rectum; it also happens in the urethra, the tube from the bladder out of the body.",
-       "A wave of muscular contraction along the gut wall that pushes food along, from the mouth to the stomach; it also happens in the urethra, the tube from the bladder out of the body."]},
-"bio27-s3.0.1": {"q": "What small soluble units do carbohydrates, proteins and fats become in chemical digestion?",
- "a": "Carbohydrates become simple sugars, proteins become amino acids, and fats become fatty acids and glycerol.",
- "d": ["Carbohydrates become simple sugars, proteins become polypeptides, and fats become fatty acids and glycerol.",
-       "Carbohydrates become simple sugars, proteins become amino acids, and fats become fatty acids only.",
-       "Carbohydrates become simple sugars, proteins become polypeptides, and fats become fatty acids only."]},
-"bio27-s3.0.2": {"q": "How many types of substrate does a digestive enzyme act on, and what pH is best for it?",
- "a": "Each acts on one type of substrate and works best at its optimum pH, the pH of the part of the gut where it acts.",
- "d": ["Each acts on many types of substrate and works best at its optimum pH, the pH of the part of the gut where it acts.",
-       "Each acts on one type of substrate and works best at a neutral pH, the pH of the mouth where digestion begins.",
-       "Each acts on many types of substrate and works best at a neutral pH, the pH of the mouth where digestion begins."]},
-"bio27-s3.2.0": {"q": "Where is gastric juice made and released, and what does it contain?",
- "a": "Made by gastric glands in the stomach lining and released into the stomach; it contains hydrochloric acid, pepsin (as inactive pepsinogen) and mucus.",
- "d": ["Made by glands in the duodenum lining and released into the duodenum; it contains hydrochloric acid, pepsin (as inactive pepsinogen) and mucus.",
-       "Made by gastric glands in the stomach lining and released into the stomach; it contains sodium hydrogencarbonate, pepsin (as inactive pepsinogen) and mucus.",
-       "Made by glands in the duodenum lining and released into the duodenum; it contains sodium hydrogencarbonate, pepsin (as inactive pepsinogen) and mucus."]},
-"bio27-s3.2.1": {"q": "What is the pH in the stomach, and what is it the optimum for?",
- "a": "About pH 2, strongly acidic, which is the optimum for pepsin.",
- "d": ["About pH 7, neutral, which is the optimum for pepsin.",
-       "About pH 8, weakly alkaline, which is the optimum for pepsin.",
-       "About pH 6, weakly acidic, which is the optimum for pepsin."]},
-"bio27-s3.4.3": {"q": "What does lipase digest, and what are the products?",
- "a": "Fats and oils (triglycerides) are digested into fatty acids and glycerol.",
- "d": ["Fats and oils (triglycerides) are digested into fatty acids and glucose.",
-       "Fats and oils (triglycerides) are digested into amino acids and glycerol.",
-       "Fats and oils (triglycerides) are digested into amino acids and glucose."]},
-"bio27-s3.6.4": {"q": "Where is lipase made, where does it act, at what pH, and what does it produce?",
- "a": "Made in the pancreas, acts in the duodenum, pH about 8; fats become fatty acids and glycerol.",
- "d": ["Made in the liver, acts in the stomach, pH about 8; fats become fatty acids and glycerol.",
-       "Made in the pancreas, acts in the stomach, pH about 2; fats become fatty acids and glycerol.",
-       "Made in the liver, acts in the duodenum, pH about 2; fats become fatty acids and glycerol."]},
-"bio27-s4.0.0": {"q": "Where does most absorption of digested food, and most of the water, take place?",
- "a": "The small intestine, mainly the ileum (its last section).",
- "d": ["The small intestine, mainly the duodenum (its first section).",
-       "The large intestine, mainly the colon (its longest section).",
-       "The large intestine, mainly the rectum (its last section)."]},
-"bio27-s4.0.1": {"q": "Why is the surface area of the small intestine huge, so that many molecules can cross at once?",
- "a": "The intestine is very long and its inner wall is folded.",
- "d": ["The intestine is very wide and its inner wall is folded.",
-       "The intestine is very long and its inner wall is thickened.",
-       "The intestine is very wide and its inner wall is thickened."]}
+ "bio26-s2.1.2": {
+  "q": "How do the blood vessels at the glomerulus affect the pressure inside it, and what does that pressure drive?",
+  "a": "Blood enters through a wider vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives filtration.",
+  "d": [
+   "Blood enters through a wider vessel than it leaves by, so pressure builds up in the glomerulus, and this high pressure drives reabsorption.",
+   "Blood enters through a narrower vessel than it leaves by, so pressure falls in the glomerulus, and this low pressure drives reabsorption.",
+   "Blood enters through a narrower vessel than it leaves by, so pressure falls in the glomerulus, and this low pressure drives filtration."
+  ]
+ },
+ "bio26-s2.2.0": {
+  "q": "What is filtration in the nephron, what drives it, and which molecules does it move out of the blood?",
+  "a": "The forcing of small molecules out of the blood by the high pressure in the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
+  "d": [
+   "The forcing of large molecules out of the blood by the high pressure in the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
+   "The active transport of small molecules out of the blood by ATP in the cells of the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule.",
+   "The active transport of large molecules out of the blood by ATP in the cells of the glomerulus, through pores in the capillary walls and the inner wall of Bowman's capsule, into the capsule."
+  ]
+ },
+ "bio26-s2.2.1": {
+  "q": "Which substances pass from the blood into the filtrate in Bowman's capsule?",
+  "a": "Water, glucose, amino acids, salts such as sodium and chloride ions, urea, vitamins and some hormones.",
+  "d": [
+   "Water, glucose, amino acids, salts such as sodium and chloride ions, urea, plasma proteins and some hormones.",
+   "Water, glucose, red blood cells, salts such as sodium and chloride ions, urea, vitamins and some hormones.",
+   "Water, glucose, red blood cells, salts such as sodium and chloride ions, urea, plasma proteins and some hormones."
+  ]
+ },
+ "bio26-s2.2.2": {
+  "q": "Which substances are not filtered and stay in the blood, and why do they stay?",
+  "a": "Red and white blood cells, platelets and plasma proteins stay in the blood, because they are too large to pass through.",
+  "d": [
+   "Red and white blood cells, urea and plasma proteins stay in the blood, because they are too large to pass through.",
+   "Red and white blood cells, platelets and plasma proteins stay in the blood, because they are actively pumped back into it.",
+   "Red and white blood cells, glucose and plasma proteins stay in the blood, because they are actively pumped back into it."
+  ]
+ },
+ "bio26-s2.3.0": {
+  "q": "What is reabsorption in the nephron, and how selective is it?",
+  "a": "The return of useful substances from the filtrate into the blood around the tubule; it is selective, so the body keeps what it needs.",
+  "d": [
+   "The return of water and salts only from the filtrate into the blood around the tubule; it is selective, so the body keeps what it needs.",
+   "The return of all of the filtrate into the blood around the tubule; it is not selective, so no substance is lost in the urine.",
+   "The passing of small substances from the blood into the capsule under pressure; it sorts by size only, so everything small is taken out."
+  ]
+ },
+ "bio26-s2.3.1": {
+  "q": "Which part of the nephron is the main site of reabsorption, and how much sodium and water does it take back?",
+  "a": "The PCT: all the glucose and amino acids, and about two-thirds of the sodium and of the water, are reabsorbed here.",
+  "d": [
+   "The PCT: all the glucose and amino acids, and about one-third of the sodium and of the water, are reabsorbed here.",
+   "The DCT: all the glucose and amino acids, and about two-thirds of the sodium and of the water, are reabsorbed here.",
+   "The DCT: all the glucose and amino acids, and about one-third of the sodium and of the water, are reabsorbed here."
+  ]
+ },
+ "bio26-s2.4.3": {
+  "q": "What does the DCT secrete, which way does secretion go, and how does it compare with reabsorption?",
+  "a": "Hydrogen ions (to control blood pH), potassium ions and some drugs, moved from the blood into the filtrate, the opposite direction to reabsorption.",
+  "d": [
+   "Hydrogen ions (to control blood pH), potassium ions and some drugs, moved from the filtrate into the blood, the same direction as reabsorption.",
+   "Sodium ions (to control water balance), potassium ions and some drugs, moved from the blood into the filtrate, the opposite direction to reabsorption.",
+   "Sodium ions (to control water balance), potassium ions and some drugs, moved from the filtrate into the blood, the same direction as reabsorption."
+  ]
+ },
+ "bio26-s2.5.0": {
+  "q": "Where is protein found when plasma, filtrate and urine are compared, and why?",
+  "a": "Protein is present in plasma but absent from the filtrate and urine, because it is too large to be filtered.",
+  "d": [
+   "Protein is present in plasma and filtrate but absent from urine, because all of it is reabsorbed in the PCT.",
+   "Protein is present in plasma, filtrate and urine, because it is too small to be held back by the filter.",
+   "Protein is present in plasma and urine but absent from the filtrate, because it is secreted in the DCT."
+  ]
+ },
+ "bio26-s3.1.2": {
+  "q": "What does ADH do when it binds to its receptors on the collecting duct cells, and what effect does that have?",
+  "a": "It causes water channel proteins, called aquaporins, to be inserted into their membranes, making the duct wall more permeable to water.",
+  "d": [
+   "It causes water channel proteins, called aquaporins, to be removed from their membranes, making the duct wall less permeable to water.",
+   "It causes sodium pump proteins, called transporters, to be inserted into their membranes, making the duct wall more permeable to sodium.",
+   "It causes sodium pump proteins, called transporters, to be removed from their membranes, making the duct wall less permeable to sodium."
+  ]
+ },
+ "bio26-s3.1.4": {
+  "q": "What happens to water reabsorption and to the urine when there is more ADH?",
+  "a": "More water is reabsorbed, less water is left in the duct, and a small volume of concentrated urine is produced.",
+  "d": [
+   "Less water is reabsorbed, more water is left in the duct, and a large volume of dilute urine is produced.",
+   "More salt is reabsorbed, less salt is left in the duct, and a small volume of concentrated urine is produced.",
+   "Less salt is reabsorbed, more salt is left in the duct, and a large volume of dilute urine is produced."
+  ]
+ },
+ "bio27-s1.0.2": {
+  "q": "What does digestion do to food molecules, and what two kinds of digestion are there?",
+  "a": "The breakdown of large, insoluble food molecules into small, soluble ones; it is mechanical (physical breakdown) and chemical (hydrolysis, the splitting of molecules by enzymes).",
+  "d": [
+   "The joining of small, soluble food molecules into large, insoluble ones; it is mechanical (physical breakdown) and chemical (condensation, the joining of molecules by enzymes).",
+   "The breakdown of large, insoluble food molecules into small, soluble ones; it is mechanical (physical breakdown) and chemical (oxidation, the burning of molecules by oxygen).",
+   "The absorption of small, soluble food molecules into the blood; it is mechanical (physical breakdown) and chemical (hydrolysis, the splitting of molecules by enzymes)."
+  ]
+ },
+ "bio27-s1.0.3": {
+  "q": "Why is digestion necessary, and what do large food molecules become?",
+  "a": "Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become glucose, amino acids, fatty acids and glycerol, which are absorbed into the blood.",
+  "d": [
+   "Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become maltose, amino acids, fatty acids and glycerol, which are absorbed into the blood.",
+   "Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become glucose, peptides, fatty acids and glycerol, which are absorbed into the blood.",
+   "Large molecules such as starch, proteins and fats cannot pass through the gut wall or cell membranes, so they become maltose, peptides, fatty acids and glycerol, which are absorbed into the blood."
+  ]
+ },
+ "bio27-s1.0.6": {
+  "q": "What is egestion, what mainly leaves the body through it, and by what route?",
+  "a": "The removal of undigested and unabsorbed material, mainly dietary fibre, as faeces through the anus.",
+  "d": [
+   "The removal of undigested and unabsorbed material, mainly urea, as faeces through the anus.",
+   "The removal of undigested and unabsorbed material, mainly dietary fibre, as urine through the urethra.",
+   "The removal of undigested and unabsorbed material, mainly urea, as urine through the urethra."
+  ]
+ },
+ "bio27-s1.3.5": {
+  "q": "Which part of the gut is the rectum, and what does it do?",
+  "a": "The rectum is the last part of the large intestine, and it stores faeces until egestion.",
+  "d": [
+   "The rectum is the last part of the small intestine, and it stores faeces until egestion.",
+   "The rectum is the last part of the large intestine, and it digests the remaining fibre before egestion.",
+   "The rectum is the last part of the small intestine, and it digests the remaining fibre before egestion."
+  ]
+ },
+ "bio27-s1.4.1": {
+  "q": "Where is the liver in the body, and what is its digestive role?",
+  "a": "The largest internal organ, in the upper right of the abdomen just below the diaphragm; it makes bile.",
+  "d": [
+   "The largest internal organ, in the upper left of the abdomen just below the diaphragm; it makes bile.",
+   "The largest internal organ, in the upper right of the abdomen just below the diaphragm; it stores bile.",
+   "The largest internal organ, in the upper left of the abdomen just below the diaphragm; it stores bile."
+  ]
+ },
+ "bio27-s1.4.3": {
+  "q": "What does the gallbladder do with bile, and where does it send the bile?",
+  "a": "A small sac under the liver that stores and concentrates bile, then squeezes it through the bile duct into the duodenum when fatty food arrives.",
+  "d": [
+   "A small sac under the liver that stores and concentrates bile, then squeezes it through the bile duct into the stomach when fatty food arrives.",
+   "A small sac under the liver that makes and concentrates bile, then squeezes it through the bile duct into the duodenum when fatty food arrives.",
+   "A small sac under the liver that makes and concentrates bile, then squeezes it through the bile duct into the stomach when fatty food arrives."
+  ]
+ },
+ "bio27-s2.4.0": {
+  "q": "What is peristalsis, over what length of the gut does it occur, and where else in the body does it happen?",
+  "a": "A wave of muscular contraction along the gut wall that pushes food along, from the oesophagus to the rectum; it also happens in the ureters, the tubes from the kidneys to the bladder.",
+  "d": [
+   "A wave of muscular contraction along the gut wall that pushes food along, from the mouth to the stomach; it also happens in the ureters, the tubes from the kidneys to the bladder.",
+   "A wave of muscular contraction along the gut wall that pushes food along, from the oesophagus to the rectum; it also happens in the urethra, the tube from the bladder out of the body.",
+   "A wave of muscular contraction along the gut wall that pushes food along, from the mouth to the stomach; it also happens in the urethra, the tube from the bladder out of the body."
+  ]
+ },
+ "bio27-s3.0.1": {
+  "q": "What small soluble units do carbohydrates, proteins and fats become in chemical digestion?",
+  "a": "Carbohydrates become simple sugars, proteins become amino acids, and fats become fatty acids and glycerol.",
+  "d": [
+   "Carbohydrates become simple sugars, proteins become polypeptides, and fats become fatty acids and glycerol.",
+   "Carbohydrates become simple sugars, proteins become amino acids, and fats become fatty acids only.",
+   "Carbohydrates become simple sugars, proteins become polypeptides, and fats become fatty acids only."
+  ]
+ },
+ "bio27-s3.0.2": {
+  "q": "How many types of substrate does a digestive enzyme act on, and what pH is best for it?",
+  "a": "Each acts on one type of substrate and works best at its optimum pH, the pH of the part of the gut where it acts.",
+  "d": [
+   "Each acts on many types of substrate and works best at its optimum pH, the pH of the part of the gut where it acts.",
+   "Each acts on one type of substrate and works best at a neutral pH, the pH of the mouth where digestion begins.",
+   "Each acts on many types of substrate and works best at a neutral pH, the pH of the mouth where digestion begins."
+  ]
+ },
+ "bio27-s3.2.0": {
+  "q": "Where is gastric juice made and released, and what does it contain?",
+  "a": "Made by gastric glands in the stomach lining and released into the stomach; it contains hydrochloric acid, pepsin (as inactive pepsinogen) and mucus.",
+  "d": [
+   "Made by glands in the duodenum lining and released into the duodenum; it contains hydrochloric acid, pepsin (as inactive pepsinogen) and mucus.",
+   "Made by gastric glands in the stomach lining and released into the stomach; it contains sodium hydrogencarbonate, pepsin (as inactive pepsinogen) and mucus.",
+   "Made by glands in the duodenum lining and released into the duodenum; it contains sodium hydrogencarbonate, pepsin (as inactive pepsinogen) and mucus."
+  ]
+ },
+ "bio27-s3.2.1": {
+  "q": "What is the pH in the stomach, and what is it the optimum for?",
+  "a": "About pH 2, strongly acidic, which is the optimum for pepsin.",
+  "d": [
+   "About pH 7, neutral, which is the optimum for pepsin.",
+   "About pH 8, weakly alkaline, which is the optimum for pepsin.",
+   "About pH 6, weakly acidic, which is the optimum for pepsin."
+  ]
+ },
+ "bio27-s3.4.3": {
+  "q": "What does lipase digest, and what are the products?",
+  "a": "Fats and oils (triglycerides) are digested into fatty acids and glycerol.",
+  "d": [
+   "Fats and oils (triglycerides) are digested into fatty acids and glucose.",
+   "Fats and oils (triglycerides) are digested into amino acids and glycerol.",
+   "Fats and oils (triglycerides) are digested into amino acids and glucose."
+  ]
+ },
+ "bio27-s3.6.4": {
+  "q": "Where is lipase made, where does it act, at what pH, and what does it produce?",
+  "a": "Made in the pancreas, acts in the duodenum, pH about 8; fats become fatty acids and glycerol.",
+  "d": [
+   "Made in the liver, acts in the stomach, pH about 8; fats become fatty acids and glycerol.",
+   "Made in the pancreas, acts in the stomach, pH about 2; fats become fatty acids and glycerol.",
+   "Made in the liver, acts in the duodenum, pH about 2; fats become fatty acids and glycerol."
+  ]
+ },
+ "bio27-s4.0.0": {
+  "q": "Where does most absorption of digested food, and most of the water, take place?",
+  "a": "The small intestine, mainly the ileum (its last section).",
+  "d": [
+   "The small intestine, mainly the duodenum (its first section).",
+   "The large intestine, mainly the colon (its longest section).",
+   "The large intestine, mainly the rectum (its last section)."
+  ]
+ },
+ "bio27-s4.0.1": {
+  "q": "What two features of the small intestine give it a huge surface area?",
+  "a": "The intestine is very long and its inner wall is folded.",
+  "d": [
+   "The intestine is very long and its inner wall is lined with cilia.",
+   "The intestine is very long and its wall is thickened with muscle.",
+   "The intestine is very long and its inner wall is lined with mucus glands."
+  ]
+ }
 }

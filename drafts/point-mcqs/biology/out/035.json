@@ -1,127 +1,227 @@
 {
-"bio31-s7.3.4": {"q": "How does energy move through an ecosystem, in what forms does it enter and leave, and what does that mean for the ecosystem?",
- "a": "It flows in one direction and is not recycled, entering as light and leaving as heat, so the ecosystem needs a continuous input of energy from the Sun.",
- "d": ["It flows in one direction and is not recycled, entering as heat and leaving as light, so the ecosystem needs a continuous input of energy from the Sun.",
-       "It is recycled around the ecosystem in cycles, entering as light and leaving as heat, so the ecosystem needs only a one-off input of energy from the Sun.",
-       "It is recycled around the ecosystem in cycles, entering as heat and leaving as light, so the ecosystem needs only a one-off input of energy from the Sun."]},
-"bio31-s7.5.0": {"q": "In the five-step method for predicting the effects of changing one species in a food web, what is step 1?",
- "a": "Find the organisms that eat the changed species, which are its predators.",
- "d": ["Find what the changed species eats, which is its food.",
-       "Find the species that share its food, which are its competitors.",
-       "Predict the direction of each change, giving reasons for each."]},
-"bio31-s8.0.0": {"q": "What does a pyramid of numbers show, and how is each trophic level drawn?",
- "a": "The number of organisms at each trophic level in an area at one time, with each level drawn as a horizontal bar whose width is proportional to the number.",
- "d": ["The number of organisms at each trophic level in an area at one time, with each level drawn as a vertical column whose height is proportional to the number.",
-       "The total dry mass of organisms at each trophic level in an area at one time, with each level drawn as a horizontal bar whose width is proportional to the mass.",
-       "The total dry mass of organisms at each trophic level in an area at one time, with each level drawn as a vertical column whose height is proportional to the mass."]},
-"bio31-s8.0.1": {"q": "Which organisms form the bottom bar of a pyramid of numbers, and how are the consumer levels arranged above it?",
- "a": "The producers form the bottom bar, with the primary, secondary and tertiary consumers drawn above them in that order.",
- "d": ["The producers form the bottom bar, with the tertiary, secondary and primary consumers drawn above them in that order.",
-       "The decomposers form the bottom bar, with the primary, secondary and tertiary consumers drawn above them in that order.",
-       "The decomposers form the bottom bar, with the tertiary, secondary and primary consumers drawn above them in that order."]},
-"bio31-s8.0.2": {"q": "What is the usual shape of a pyramid of numbers, and how do the numbers change from producers to top consumers?",
- "a": "Upright: many producers, fewer primary consumers, fewer still secondary consumers and very few top consumers, as in grass, rabbits and foxes.",
- "d": ["Inverted: few producers, more primary consumers, more still secondary consumers and very many top consumers, as in grass, rabbits and foxes.",
-       "Rectangular: similar numbers of producers, primary consumers, secondary consumers and top consumers, as in grass, rabbits and foxes.",
-       "Diamond-shaped: few producers, many primary consumers, fewer still secondary consumers and very few top consumers, as in grass, rabbits and foxes."]},
-"bio31-s8.0.3": {"q": "Why do numbers usually decrease up a pyramid of numbers, and how much energy is lost at each trophic level?",
- "a": "About 90% of the energy is lost at each trophic level, so each level can support fewer organisms than the one below.",
- "d": ["About 10% of the energy is lost at each trophic level, so each level can support fewer organisms than the one below.",
-       "About 50% of the energy is lost at each trophic level, so each level can support fewer organisms than the one below.",
-       "About 99% of the energy is lost at each trophic level, so each level can support fewer organisms than the one below."]},
-"bio31-s8.1.6": {"q": "What are steps 1 and 2 of drawing a pyramid of numbers?",
- "a": "Step 1: write out the food chain and count the organisms at each level. Step 2: draw a horizontal bar for each level, with the producers at the bottom, all centred on a vertical line.",
- "d": ["Step 1: write out the food chain and count the organisms at each level. Step 2: draw a horizontal bar for each level, with the producers at the top, all centred on a vertical line.",
-       "Step 1: write out the food chain and count the organisms at each level. Step 2: draw a horizontal bar for each level, with the producers at the bottom, all lined up along their left edges.",
-       "Step 1: write out the food chain and count the organisms at each level. Step 2: draw a horizontal bar for each level, with the producers at the top, all lined up along their left edges."]},
-"bio31-s8.1.7": {"q": "What are steps 3 and 4 of drawing a pyramid of numbers, covering bar width and labels?",
- "a": "Step 3: make each bar's width proportional to the number of organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and the number.",
- "d": ["Step 3: make each bar's width proportional to the mass of the organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and the number.",
-       "Step 3: make each bar's width proportional to the number of organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and its energy content.",
-       "Step 3: make each bar's width proportional to the mass of the organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and its energy content."]},
-"bio31-s8.2.0": {"q": "When does an upright pyramid of numbers occur, in terms of producer size and consumer size?",
- "a": "It occurs when the producers are small and numerous and each consumer is larger than its prey.",
- "d": ["It occurs when the producers are small and numerous and each consumer is smaller than its prey.",
-       "It occurs when the producers are large and few and each consumer is larger than its prey.",
-       "It occurs when the producers are large and few and each consumer is smaller than its prey."]},
-"bio31-s8.2.1": {"q": "In an inverted narrow-base pyramid of numbers, what supports what, and which bar is wider?",
- "a": "One large producer supports many small herbivores, so the second bar is wider than the first, as with one oak tree and thousands of caterpillars.",
- "d": ["One large producer supports many small herbivores, so the base is the widest bar, as with one oak tree and thousands of caterpillars.",
-       "Many small producers support one large herbivore, so the second bar is wider than the first, as with thousands of grass plants and one rabbit.",
-       "Many small producers support one large herbivore, so the base is the widest bar, as with thousands of grass plants and one rabbit."]},
-"bio31-s8.2.4": {"q": "When is a pyramid of numbers inverted at the top, and what happens to the top bar?",
- "a": "When the top level is made of parasites, which are smaller and more numerous than their host, so the top bar is wider than the one below.",
- "d": ["When the top level is made of predators, which are larger and fewer than their prey, so the top bar is wider than the one below.",
-       "When the top level is made of predators, which are smaller and more numerous than their prey, so the top bar is narrower than the one below.",
-       "When the top level is made of parasites, which are larger and fewer than their host, so the top bar is narrower than the one below."]},
-"bio31-s8.3.0": {"q": "What do pyramids of numbers ignore about organisms, and what does that do to their shape?",
- "a": "They take no account of the size of organisms, so one oak tree counts the same as one blade of grass and the shape can be inverted and misleading about food.",
- "d": ["They take no account of the size of organisms, so one oak tree counts the same as one blade of grass and the shape reliably shows how much food each level provides.",
-       "They take no account of the lifespan of organisms, so one oak tree counts the same as one blade of grass and the shape can be inverted and misleading about food.",
-       "They take no account of the lifespan of organisms, so one oak tree counts the same as one blade of grass and the shape reliably shows how much food each level provides."]},
-"bio31-s10.0.0": {"q": "What is the niche of a species, and what does it include?",
- "a": "Its role, or functional position, in its ecosystem, including what it feeds on and what feeds on it, where it lives and feeds, and when it is active.",
- "d": ["Its address, or physical location, in its ecosystem, including what it feeds on and what feeds on it, where it lives and feeds, and when it is active.",
-       "Its role, or functional position, in its ecosystem, including its body size and colour, how many young it has, how long it lives and how fast it grows.",
-       "Its address, or physical location, in its ecosystem, including its body size and colour, how many young it has, how long it lives and how fast it grows."]},
-"bio31-s10.0.4": {"q": "How is a species' niche related to its adaptations, and what do those adaptations do to its way of life?",
- "a": "A species' niche is the result of its adaptations: its structural, behavioural and physiological features suit it to a particular way of life and also limit it to that way of life.",
- "d": ["A species' niche is the result of its adaptations: its structural, behavioural and physiological features suit it to a particular way of life and allow it to move freely between many ways of life.",
-       "A species' niche is the same as its habitat: its structural, behavioural and physiological features suit it to a particular way of life and also limit it to that way of life.",
-       "A species' niche is the same as its habitat: its structural, behavioural and physiological features suit it to a particular way of life and allow it to move freely between many ways of life."]},
-"bio32-s1.4.0": {"q": "How is a pitfall trap set up, and how does it catch animals?",
- "a": "A jar or plastic cup sunk into a hole with its rim exactly level with the soil surface, so animals walking across the ground fall in and can't climb the smooth sides.",
- "d": ["A jar or plastic cup sunk into a hole with its rim a few centimetres above the soil surface, so animals walking across the ground fall in and can't climb the smooth sides.",
-       "A jar or plastic cup sunk into a hole with its rim exactly level with the soil surface, so animals walking across the ground crawl in under a lid and can't find the way out.",
-       "A jar or plastic cup sunk into a hole with its rim a few centimetres above the soil surface, so animals walking across the ground crawl in under a lid and can't find the way out."]},
-"bio32-s1.5.0": {"q": "What is a Tullgren funnel used for?",
- "a": "It extracts small animals from a sample of soil or leaf litter.",
- "d": ["It catches crawling animals as they walk across the soil surface.",
-       "It draws small, fast animals gently into a container through a tube.",
-       "It collects small flying insects from the air above a habitat."]},
-"bio32-s1.5.1": {"q": "How is a Tullgren funnel set up, and how far is the lamp from the sample?",
- "a": "The sample sits on a wire mesh in a funnel under a lamp, a light bulb about 10-20 cm above it.",
- "d": ["The sample sits on a wire mesh in a funnel above a lamp, a light bulb about 10-20 cm below it.",
-       "The sample sits on a wire mesh in a funnel under a lamp, a light bulb about 50-100 cm above it.",
-       "The sample sits on a wire mesh in a funnel above a lamp, a light bulb about 50-100 cm below it."]},
-"bio32-s1.8.0": {"q": "What is a pooter made of?",
- "a": "A clear container (jar or tube) closed by a stopper through which two tubes pass.",
- "d": ["A clear container (jar or tube) closed by a metal lid through which one tube passes.",
-       "A dark container (tin or flask) closed by a stopper through which two tubes pass.",
-       "A dark container (tin or flask) closed by a metal lid through which one tube passes."]},
-"bio32-s1.8.1": {"q": "How is a pooter used to collect an animal?",
- "a": "The user places the end of the long inlet tube next to the animal and sucks on the mouthpiece tube, drawing it up the inlet tube into the container.",
- "d": ["The user places the end of the long inlet tube next to the animal and blows into the mouthpiece tube, pushing it down the inlet tube into the container.",
-       "The user places the end of the mouthpiece tube next to the animal and sucks on the long inlet tube, drawing it up the mouthpiece tube into the container.",
-       "The user places the end of the mouthpiece tube next to the animal and blows into the long inlet tube, pushing it down the mouthpiece tube into the container."]},
-"bio32-s1.8.2": {"q": "Where is the fine gauze fitted in a pooter, and what does it do?",
- "a": "A piece of fine gauze over the inner end of the mouthpiece tube stops the animal or debris being sucked into the user's mouth.",
- "d": ["A piece of fine gauze over the inner end of the inlet tube stops the animal or debris being sucked into the user's mouth.",
-       "A piece of fine gauze over the inner end of the mouthpiece tube stops the animal escaping back out of the container through the inlet tube.",
-       "A piece of fine gauze over the inner end of the inlet tube stops the animal escaping back out of the container through the mouthpiece tube."]},
-"bio32-s1.11.0": {"q": "What is an identification key, and what does it work from?",
- "a": "A tool for naming an unknown organism by working through a series of questions or statements about its visible features.",
- "d": ["A tool for naming an unknown organism by working through a series of laboratory tests on its cells and chemistry.",
-       "A tool for estimating how many organisms of a species live in an area by working through a series of questions about its visible features.",
-       "A tool for estimating how many organisms of a species live in an area by working through a series of laboratory tests on its cells."]},
-"bio32-s2.0.0": {"q": "What does a qualitative survey record, and what does it leave out?",
- "a": "Which species are present, as a species list, without measuring how many of each, so it gives the 'what' but not the 'how much'.",
- "d": ["How many of each species there are, as a density, without a species list, so it gives the 'how much' but not the 'what'.",
-       "Which species are present, as a species list, together with exact counts of how many of each, so it gives both the 'what' and the 'how much'.",
-       "How many of each species there are, as percentages, without recording where in the habitat each is found, so it gives the 'how much' but not the 'where'."]},
-"bio32-s2.0.4": {"q": "What does a quantitative survey measure, and in what forms?",
- "a": "How many of each species there are, as numbers, percentages or densities: percentage frequency, percentage cover or density per m2.",
- "d": ["How many of each species there are, as subjective grades judged by eye: Dominant, Abundant, Frequent, Occasional or Rare.",
-       "Which species are present, as names, ticks or sightings: a species list, a collection record or a field sketch.",
-       "Which species are present, as subjective grades judged by eye: Dominant, Abundant, Frequent, Occasional or Rare."]},
-"bio32-s2.0.6": {"q": "In surveys, what do distribution and abundance mean, and which do surveys measure?",
- "a": "Distribution means where in the habitat a species is found; abundance means how many there are. Surveys measure both.",
- "d": ["Distribution means how many there are; abundance means where in the habitat a species is found. Surveys measure both.",
-       "Distribution means where in the habitat a species is found; abundance means how many there are. Surveys measure only abundance.",
-       "Distribution means how many there are; abundance means where in the habitat a species is found. Surveys measure only abundance."]},
-"bio32-s2.1.0": {"q": "What must a sample be, what does that mean, and how must it be chosen?",
- "a": "Representative, meaning it reflects the whole habitat: it must be large enough and chosen without bias, without favouring particular spots.",
- "d": ["Representative, meaning it reflects the whole habitat: it must be small enough to count quickly and chosen from the most species-rich spots, to capture more species.",
-       "Representative, meaning it contains every species in the habitat: it must be large enough and chosen without bias, without favouring particular spots.",
-       "Representative, meaning it contains every species in the habitat: it must be small enough to count quickly and chosen from the most species-rich spots, to capture more species."]}
+ "bio31-s7.3.4": {
+  "q": "How does energy move through an ecosystem, in what forms does it enter and leave, and what does that mean for the ecosystem?",
+  "a": "It flows in one direction and is not recycled, entering as light and leaving as heat, so the ecosystem needs a continuous input of energy from the Sun.",
+  "d": [
+   "It flows in one direction and is not recycled, entering as light and ending up as chemical energy in dead matter, so the ecosystem needs a continuous input of energy from the Sun.",
+   "It is recycled around the ecosystem in cycles, entering as light and turning to heat, so the ecosystem needs only a one-off input of energy from the Sun.",
+   "It is recycled around the ecosystem in cycles, entering as light and ending up as chemical energy in dead matter, so the ecosystem needs only a one-off input of energy from the Sun."
+  ]
+ },
+ "bio31-s7.5.0": {
+  "q": "In the five-step method for predicting the effects of changing one species in a food web, what is step 1?",
+  "a": "Find the organisms that eat the changed species, which are its predators.",
+  "d": [
+   "Find what the changed species eats, which is its food.",
+   "Find the species that share its food, which are its competitors.",
+   "Predict the direction of each change, giving reasons for each."
+  ]
+ },
+ "bio31-s8.0.0": {
+  "q": "What does a pyramid of numbers show, and how is each trophic level drawn?",
+  "a": "The number of organisms at each trophic level in an area at one time, with each level drawn as a horizontal bar whose width is proportional to the number.",
+  "d": [
+   "The number of organisms at each trophic level in an area at one time, with each level drawn as a horizontal bar whose width is proportional to the size of the organisms.",
+   "The number of different species at each trophic level in an area over a year, with each level drawn as a horizontal bar whose width is proportional to the number.",
+   "The number of different species at each trophic level in an area over a year, with each level drawn as a horizontal bar whose width is proportional to the size of the species."
+  ]
+ },
+ "bio31-s8.0.1": {
+  "q": "Which organisms form the bottom bar of a pyramid of numbers, and how are the consumer levels arranged above it?",
+  "a": "The producers form the bottom bar, with the primary, secondary and tertiary consumers drawn above them in that order.",
+  "d": [
+   "The producers form the bottom bar, with all the consumers combined into a single bar above them.",
+   "The decomposers form the bottom bar, with the primary, secondary and tertiary consumers drawn above them in that order.",
+   "The decomposers form the bottom bar, with all the consumers combined into a single bar above them."
+  ]
+ },
+ "bio31-s8.0.2": {
+  "q": "What is the usual shape of a pyramid of numbers, and how do the numbers change from producers to top consumers?",
+  "a": "Upright: many producers, fewer primary consumers, fewer still secondary consumers and very few top consumers, as in grass, rabbits and foxes.",
+  "d": [
+   "Spindle-shaped: one large producer, many primary consumers, fewer secondary consumers and very few top consumers, as in one oak tree, caterpillars and blue tits.",
+   "Inverted at the top: many producers, fewer primary consumers, fewer secondary consumers and very many parasites at the top, as in grass, rabbits and fleas.",
+   "Rectangular: similar numbers of producers, primary consumers, secondary consumers and top consumers, so each bar is about as wide as the others, as in grass, rabbits and foxes."
+  ]
+ },
+ "bio31-s8.0.3": {
+  "q": "Numbers usually decrease up a pyramid of numbers because each level can support fewer organisms than the one below. How much energy is lost at each trophic level?",
+  "a": "About 90% of the energy is lost at each trophic level.",
+  "d": [
+   "About 99% of the energy is lost at each trophic level.",
+   "About 10% of the energy is lost at each trophic level.",
+   "About 50% of the energy is lost at each trophic level."
+  ]
+ },
+ "bio31-s8.1.6": {
+  "q": "To draw a numbers diagram for a food chain, step 1 is to write out the chain and count the organisms at each level. What is step 2?",
+  "a": "Draw a horizontal bar for each level, with the producers at the bottom, all centred on a vertical line.",
+  "d": [
+   "Draw a horizontal bar for each level, with the producers at the bottom, all lined up along their left edges.",
+   "Draw a horizontal bar for each level, with the producers at the top, all centred on a vertical line.",
+   "Draw a horizontal bar for each level, with the producers at the top, all lined up along their left edges."
+  ]
+ },
+ "bio31-s8.1.7": {
+  "q": "What are steps 3 and 4 of drawing a pyramid of numbers, covering bar width and labels?",
+  "a": "Step 3: make each bar's width proportional to the number of organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and the number.",
+  "d": [
+   "Step 3: make each bar's width proportional to the number of different species, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and the number.",
+   "Step 3: make each bar's width proportional to the number of organisms, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and its Latin name.",
+   "Step 3: make each bar's width proportional to the number of different species, using a scale, a logarithmic scale or 'not to scale' with a note. Step 4: label each bar with the trophic level, the organism and its Latin name."
+  ]
+ },
+ "bio31-s8.2.0": {
+  "q": "When does an upright pyramid of numbers occur, in terms of producer size and consumer size?",
+  "a": "It occurs when the producers are small and numerous and each consumer is larger than its prey.",
+  "d": [
+   "It occurs when the producers are small and numerous and each consumer is smaller than its prey.",
+   "It occurs when the producers are small and numerous and each consumer is the same size as its prey.",
+   "It occurs when the producers are small and numerous and each consumer is faster than its prey."
+  ]
+ },
+ "bio31-s8.2.1": {
+  "q": "In an inverted narrow-base pyramid of numbers, what supports what, and which bar is wider?",
+  "a": "One large producer supports many small herbivores, so the second bar is wider than the first, as with one oak tree and thousands of caterpillars.",
+  "d": [
+   "Many small producers support one large herbivore, so the base is the widest bar, as with thousands of grass plants and one rabbit.",
+   "One large producer supports one small herbivore, so the two bars are the same width, as with one oak tree and one caterpillar.",
+   "One large herbivore supports many small parasites, so the third bar is wider than the second, as with one deer and thousands of ticks."
+  ]
+ },
+ "bio31-s8.2.4": {
+  "q": "Which organisms at the top level make a pyramid of numbers inverted at the top, so that the top bar is wider than the one below?",
+  "a": "Parasites, organisms that live on or in a host and are smaller and more numerous than it.",
+  "d": [
+   "Herbivores, organisms that feed on producers and are smaller and more numerous than them.",
+   "Decomposers, organisms that break down dead matter and are smaller and more numerous than it.",
+   "Omnivores, organisms that eat plants and animals and are smaller and more numerous than them."
+  ]
+ },
+ "bio31-s8.3.0": {
+  "q": "What do pyramids of numbers ignore about organisms, and what does that do to their shape?",
+  "a": "They take no account of the size of organisms, so one oak tree counts the same as one blade of grass and the shape can be inverted and misleading about food.",
+  "d": [
+   "They take no account of the size of organisms, so one oak tree counts the same as one blade of grass and the shape is always upright, however large the producers are.",
+   "They take no account of the lifespan of organisms, so one oak tree counts the same as one blade of grass and the shape is always upright, however large the producers are.",
+   "They take no account of the lifespan of organisms, so one oak tree counts the same as one blade of grass and the shape can be inverted and misleading about food."
+  ]
+ },
+ "bio31-s10.0.0": {
+  "q": "What is the niche of a species, and what does it include?",
+  "a": "Its role, or functional position, in its ecosystem, including what it feeds on and what feeds on it, where it lives and feeds, and when it is active.",
+  "d": [
+   "Its address, or physical location, in its ecosystem, including the habitat it lives in, the type of soil and the local climate and weather.",
+   "Its role, or functional position, in its ecosystem, including what it feeds on and what feeds on it but not where it lives or when it is active.",
+   "Its role, or functional position, in its ecosystem, including its body size and colour, how many young it has, how long it lives and how fast it grows."
+  ]
+ },
+ "bio31-s10.0.4": {
+  "q": "What is a species' niche the result of, and what effect does that have on its way of life?",
+  "a": "Its niche is the result of its adaptations, which suit it to a particular way of life and also limit it to that way of life.",
+  "d": [
+   "Its niche is the result of its adaptations, which allow it to move freely between many different ways of life.",
+   "Its niche is the result of its habitat, which suits it to a particular way of life and also limits it to that way of life.",
+   "Its niche is the result of its habitat, which allows it to move freely between many different ways of life."
+  ]
+ },
+ "bio32-s1.4.0": {
+  "q": "How is a pitfall trap set up, and how does it catch animals?",
+  "a": "A jar or plastic cup sunk into a hole with its rim exactly level with the soil surface, so animals walking across the ground fall in and can't climb the smooth sides.",
+  "d": [
+   "A jar or plastic cup sunk into a hole with its rim a few centimetres below the soil surface, so animals walking across the ground fall in and can't climb the smooth sides.",
+   "A jar or plastic cup sunk into a hole with its rim exactly level with the soil surface, so animals walking across the ground fall in and are held by a sticky coating on the sides.",
+   "A jar or plastic cup sunk into a hole with its rim a few centimetres below the soil surface, so animals walking across the ground fall in and are held by a sticky coating on the sides."
+  ]
+ },
+ "bio32-s1.5.0": {
+  "q": "What is a Tullgren funnel used for?",
+  "a": "It extracts small animals from a sample of soil or leaf litter.",
+  "d": [
+   "It catches crawling animals as they walk across the soil surface.",
+   "It draws small, fast animals gently into a container through a tube.",
+   "It collects small flying insects from the air above a habitat."
+  ]
+ },
+ "bio32-s1.5.1": {
+  "q": "How is a Tullgren funnel set up, and how far is the lamp from the sample?",
+  "a": "The sample sits on a wire mesh in a funnel under a lamp, a light bulb about 10-20 cm above it.",
+  "d": [
+   "The sample sits on a wire mesh in a funnel above a lamp, a light bulb about 10-20 cm below it.",
+   "The sample sits on a wire mesh in a funnel under a lamp, a light bulb about 50-100 cm above it.",
+   "The sample sits on a wire mesh in a funnel above a lamp, a light bulb about 50-100 cm below it."
+  ]
+ },
+ "bio32-s1.8.0": {
+  "q": "What is a pooter made of?",
+  "a": "A clear container (jar or tube) closed by a stopper through which two tubes pass.",
+  "d": [
+   "A clear container (jar or tube) closed by a metal lid through which one tube passes.",
+   "A dark container (tin or flask) closed by a stopper through which two tubes pass.",
+   "A dark container (tin or flask) closed by a metal lid through which one tube passes."
+  ]
+ },
+ "bio32-s1.8.1": {
+  "q": "How is a pooter used to collect an animal?",
+  "a": "The user places the end of the long inlet tube next to the animal and sucks on the mouthpiece tube, drawing it up the inlet tube into the container.",
+  "d": [
+   "The user places the end of the long inlet tube next to the animal and squeezes a rubber bulb on the mouthpiece tube, drawing it up the inlet tube into the container.",
+   "The user places the end of the long inlet tube next to the animal and sucks on the mouthpiece tube, drawing it past the gauze into the user's mouth.",
+   "The user places the end of the long inlet tube next to the animal and taps the container, so the animal climbs up the inlet tube into the container."
+  ]
+ },
+ "bio32-s1.8.2": {
+  "q": "What does the piece of fine gauze over the inner end of a pooter's mouthpiece tube do?",
+  "a": "It stops the animal or debris being sucked into the user's mouth.",
+  "d": [
+   "It stops the animal being crushed as it travels up the inlet tube.",
+   "It keeps the air in the container damp so the animal stays alive.",
+   "It lets the user see how many animals have been collected."
+  ]
+ },
+ "bio32-s1.11.0": {
+  "q": "What is an identification key, and what does it work from?",
+  "a": "A tool for naming an unknown organism by working through a series of questions or statements about its visible features.",
+  "d": [
+   "A tool for naming an unknown organism by working through a series of laboratory tests on its cells and chemistry.",
+   "A tool for naming an unknown organism by working through a series of questions about where it lives and what it eats.",
+   "A tool for naming an unknown organism by working through a series of statements about its DNA and chromosome number."
+  ]
+ },
+ "bio32-s2.0.0": {
+  "q": "What does a qualitative survey record, and what does a quantitative survey record?",
+  "a": "A qualitative survey records which species are present, as a species list, without measuring how many; a quantitative survey measures how many of each there are.",
+  "d": [
+   "A qualitative survey measures how many of each species there are; a quantitative survey records which species are present, as a species list, without measuring how many.",
+   "A qualitative survey records which species are present, as a species list, without measuring how many; a quantitative survey records how big each organism is.",
+   "A qualitative survey records how big each species is, without measuring how many; a quantitative survey measures how many of each there are."
+  ]
+ },
+ "bio32-s2.0.4": {
+  "q": "What does a quantitative survey measure, and in what forms?",
+  "a": "How many of each species there are, as numbers, percentages or densities: percentage frequency, percentage cover or density per m2.",
+  "d": [
+   "How many of each species there are, as subjective grades judged by eye: Dominant, Abundant, Frequent, Occasional or Rare.",
+   "How many of each species there are, as exact counts of every individual in the whole habitat.",
+   "How big each species is, as lengths, masses or girths: average length, mass per individual or trunk girth."
+  ]
+ },
+ "bio32-s2.0.6": {
+  "q": "In surveys, what do distribution and abundance mean, and which do surveys measure?",
+  "a": "Distribution means where in the habitat a species is found; abundance means how many there are. Surveys measure both.",
+  "d": [
+   "Distribution means where in the habitat a species is found; abundance means how many there are. Surveys measure only abundance.",
+   "Distribution means which species are present; abundance means how many there are. Surveys measure both.",
+   "Distribution means which species are present; abundance means how many there are. Surveys measure only abundance."
+  ]
+ },
+ "bio32-s2.1.0": {
+  "q": "A sample must be chosen without bias, without favouring particular spots. What must it be, what does that mean, and how big must it be?",
+  "a": "Representative, meaning it reflects the whole habitat, and large enough.",
+  "d": [
+   "Representative, meaning it contains every species in the habitat, and large enough.",
+   "Representative, meaning it reflects the whole habitat, and small enough to count quickly.",
+   "Representative, meaning it contains every species in the habitat, and small enough to count quickly."
+  ]
+ }
 }

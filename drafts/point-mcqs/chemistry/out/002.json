@@ -18,12 +18,12 @@
   ]
  },
  "chem2-s1.8.b": {
-  "q": "What is an atom made of, and why are the masses and charges of its particles given as relative values?",
-  "a": "Protons, neutrons and electrons; values are given relative to the proton because the real values are very small numbers.",
+  "q": "Why are the masses and charges of an atom's particles given as relative values, and relative to which particle?",
+  "a": "Relative to the proton, because the real values are very small numbers.",
   "d": [
-   "Protons, neutrons and electrons; values are given relative to the proton because the real values vary from atom to atom.",
-   "Protons, neutrons and electrons; values are given relative to the neutron because the real values are very small numbers.",
-   "Protons, neutrons and electrons; values are given relative to the neutron because the real values vary from atom to atom."
+   "Relative to the proton, because the real values vary from atom to atom.",
+   "Relative to the neutron, because the real values are very small numbers.",
+   "Relative to the neutron, because the real values vary from atom to atom."
   ]
  },
  "chem2-s1.9.0": {
@@ -39,18 +39,18 @@
   "q": "How do the actual masses of the proton and neutron compare, and what relative mass does that give each?",
   "a": "They are almost equal, so each is given a relative mass of 1.",
   "d": [
-   "They are almost equal, so each is given a relative mass of 2.",
-   "The neutron is much heavier, so each is given a relative mass of 1.",
-   "The neutron is much heavier, so each is given a relative mass of 2."
+   "They are almost equal, so each is given a relative mass of about 1/1840.",
+   "The neutron is slightly heavier, so it is given a relative mass of 2 and the proton 1.",
+   "They are almost equal, so each is given a relative mass of 2."
   ]
  },
  "chem2-s1.9.2": {
   "q": "How does the charge on a proton compare with the charge on an electron, and what happens with equal numbers of each?",
   "a": "Equal in size and opposite in sign, so equal numbers of each cancel each other out.",
   "d": [
-   "Equal in size and opposite in sign, so equal numbers of each leave a net positive charge.",
-   "Larger on the proton and opposite in sign, so equal numbers of each cancel each other out.",
-   "Larger on the proton and opposite in sign, so equal numbers of each leave a net positive charge."
+   "Equal in size and the same sign, so equal numbers of each add up rather than cancel.",
+   "Larger on the proton, opposite in sign, so more electrons than protons are needed to cancel.",
+   "Larger on the electron, opposite in sign, so more protons than electrons are needed to cancel."
   ]
  },
  "chem2-s1.9.b": {
@@ -58,17 +58,17 @@
   "a": "They hide the real sizes; the actual masses show how tiny the particles are and how much lighter the electron is.",
   "d": [
    "They hide the real sizes; the actual masses show how tiny the particles are and how much heavier the electron is.",
-   "They hide the real charges; the actual masses show how tiny the particles are and how much lighter the electron is.",
-   "They hide the real charges; the actual masses show how tiny the particles are and how much heavier the electron is."
+   "They hide the real numbers of particles; the actual masses show how tiny the particles are and how much lighter the electron is.",
+   "They hide the real numbers of particles; the actual masses show how tiny the particles are and how much heavier the electron is."
   ]
  },
  "chem2-s1.10.0": {
   "q": "What are protons and neutrons collectively called, and why does the nucleus hold almost all of the atom's mass?",
   "a": "Nucleons; the nucleus holds almost all the atom's mass because electrons are so light.",
   "d": [
-   "Nucleons; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons.",
+   "Nucleons; the nucleus holds almost all the atom's mass because it takes up most of the atom's volume.",
    "Nuclides; the nucleus holds almost all the atom's mass because electrons are so light.",
-   "Nuclides; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons."
+   "Nuclides; the nucleus holds almost all the atom's mass because it takes up most of the atom's volume."
   ]
  },
  "chem2-s1.10.1": {
@@ -85,8 +85,8 @@
   "a": "Equal numbers of protons and electrons, so the positive and negative charges cancel.",
   "d": [
    "Equal numbers of protons and neutrons, so the positive and negative charges cancel.",
-   "Equal numbers of protons and electrons, so the masses of the particles balance.",
-   "Equal numbers of protons and neutrons, so the masses of the particles balance."
+   "Equal numbers of protons and electrons, so the neutrons cancel the charge on the protons.",
+   "Equal numbers of protons and neutrons, so the neutrons cancel the charge on the protons."
   ]
  },
  "chem2-s1.10.3": {
@@ -99,21 +99,21 @@
   ]
  },
  "chem2-s1.10.b": {
-  "q": "How big is the nucleus compared with the atom, how much of the mass does it hold, and what is the rest of the atom like?",
-  "a": "A tiny nucleus holding almost all the mass, with the rest of the atom mostly empty.",
+  "q": "How much of the atom's mass does its tiny nucleus hold, and what is the rest of the atom like?",
+  "a": "Almost all the mass, with the rest of the atom mostly empty.",
   "d": [
-   "A tiny nucleus holding almost all the mass, with the rest of the atom evenly filled with matter.",
-   "A tiny nucleus holding very little of the mass, with the rest of the atom mostly empty.",
-   "A tiny nucleus holding very little of the mass, with the rest of the atom evenly filled with matter."
+   "Almost all the mass, with the rest of the atom packed with electrons.",
+   "About half the mass, with the rest of the atom mostly empty.",
+   "About half the mass, with the rest of the atom packed with electrons."
   ]
  },
  "chem2-s1.11.0": {
-  "q": "In an atom, which count is equal to the atomic number?",
-  "a": "The number of protons present in the nucleus of the atom.",
+  "q": "An atom of an element has atomic number 17. How many protons does it have?",
+  "a": "17 protons.",
   "d": [
-   "The number of neutrons present in the nucleus of the atom.",
-   "The number of protons and neutrons in the nucleus of the atom.",
-   "The number of electrons in the outermost energy level of the atom."
+   "18 protons.",
+   "34 protons.",
+   "35 protons."
   ]
  },
  "chem2-s1.11.2": {
@@ -129,9 +129,9 @@
   "q": "What is an ion, and what happens to its number of protons?",
   "a": "An atom that has lost or gained electrons, so it carries a charge; its number of protons never changes.",
   "d": [
-   "An atom that has lost or gained electrons, so it carries a charge; its number of protons changes to match.",
-   "An atom that has lost or gained neutrons, so it carries a charge; its number of protons never changes.",
-   "An atom that has lost or gained neutrons, so it carries a charge; its number of protons changes to match."
+   "An atom that has lost or gained protons, so it carries a charge; its number of electrons never changes.",
+   "An atom that has lost or gained neutrons, so it carries a charge; its number of electrons never changes.",
+   "An atom that has lost or gained neutrons, so it carries a charge; its number of protons never changes."
   ]
  },
  "chem2-s1.12.0": {
@@ -144,7 +144,7 @@
   ]
  },
  "chem2-s1.12.1": {
-  "q": "Who identified the proton, and in which years?",
+  "q": "Who identified the proton, and when?",
   "a": "Rutherford, about 1917–1919.",
   "d": [
    "Rutherford, in 1932.",

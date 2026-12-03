@@ -12,18 +12,18 @@
   "q": "What happens to the carbon atoms of glucose in respiration, and what does this return to the environment?",
   "a": "They leave the cell as CO₂, returning to the atmosphere the carbon that photosynthesis fixed into sugar.",
   "d": [
-   "They leave the cell as CO₂, returning to the atmosphere the carbon that digestion released from starch.",
+   "They leave the cell as CO₂, returning to the atmosphere the carbon that plants took up from the soil as minerals.",
    "They leave the cell as carbon monoxide, returning to the atmosphere the carbon that photosynthesis fixed into sugar.",
-   "They leave the cell as carbon monoxide, returning to the atmosphere the carbon that digestion released from starch."
+   "They leave the cell as carbon monoxide, returning to the atmosphere the carbon that plants took up from the soil as minerals."
   ]
  },
  "bio15-s1.0.7": {
-  "q": "What is the main respiratory substrate, and how do glycogen, starch, fats and proteins fit in?",
-  "a": "Glucose is the main substrate. Glycogen in animals and starch in plants are first broken down to glucose, and fats and, when needed, proteins can also be respired.",
+  "q": "Glucose is the main respiratory substrate. How do glycogen, starch, fats and proteins fit in?",
+  "a": "Glycogen in animals and starch in plants are first broken down to glucose, and fats and, when needed, proteins can also be respired.",
   "d": [
-   "Glucose is the main substrate. Glycogen in plants and starch in animals are first broken down to glucose, and fats and, when needed, proteins can also be respired.",
-   "Fat is the main substrate. Glycogen in animals and starch in plants are first broken down to glucose, and glucose and, when needed, proteins can also be respired.",
-   "Fat is the main substrate. Glycogen in plants and starch in animals are first broken down to glucose, and glucose and, when needed, proteins can also be respired."
+   "Glycogen in plants and starch in animals are first broken down to glucose, and fats and, when needed, proteins can also be respired.",
+   "Glycogen in animals and starch in plants are first broken down to glucose, and proteins and, when needed, fats can also be respired.",
+   "Glycogen in plants and starch in animals are first broken down to glucose, and proteins and, when needed, fats can also be respired."
   ]
  },
  "bio15-s1.1.0": {
@@ -36,39 +36,39 @@
   ]
  },
  "bio15-s1.1.1": {
-  "q": "Give the balanced equation for aerobic respiration and say how it compares with photosynthesis.",
-  "a": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy, the photosynthesis chemicals reversed, releasing energy as ATP and heat.",
+  "q": "Aerobic respiration is C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy. How do its chemicals and its energy compare with photosynthesis?",
+  "a": "It uses the photosynthesis chemicals reversed, releasing energy as ATP and heat.",
   "d": [
-   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy, the photosynthesis chemicals reversed, taking in energy as light.",
-   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 12H₂O + energy, the same chemicals as photosynthesis, releasing energy as ATP and heat.",
-   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 12H₂O + energy, the same chemicals as photosynthesis, taking in energy as light."
+   "It uses the photosynthesis chemicals reversed, releasing energy as ATP and light.",
+   "It uses the photosynthesis chemicals reversed, releasing energy as heat and light.",
+   "It uses the photosynthesis chemicals reversed, releasing energy as sound and heat."
   ]
  },
  "bio15-s1.2.0": {
   "q": "Why does anaerobic respiration release much less energy and make much less ATP per glucose than aerobic respiration?",
   "a": "Glucose is only partly broken down without oxygen, so much of the energy stays in the products.",
   "d": [
-   "Glucose is completely broken down without oxygen, so much of the energy is used up making the enzymes.",
    "Glucose is only partly broken down without oxygen, so much of the energy is used up making the enzymes.",
-   "Glucose is completely broken down without oxygen, so much of the energy stays in the products."
+   "Glucose is broken down more slowly without oxygen, so much of the energy is lost as heat.",
+   "Less glucose enters the cell without oxygen, so much of the energy is used up making the enzymes."
   ]
  },
  "bio15-s1.2.1": {
   "q": "In human muscle during intense exercise, what is the product of anaerobic respiration, and what is its equation?",
   "a": "Lactic acid, with no CO₂ produced: C₆H₁₂O₆ → 2C₃H₆O₃ + energy.",
   "d": [
-   "Lactic acid, with CO₂ also produced: C₆H₁₂O₆ → 2C₃H₆O₃ + 2CO₂ + energy.",
-   "Ethanol, with no CO₂ produced: C₆H₁₂O₆ → 2C₂H₅OH + energy.",
-   "Ethanol, with CO₂ also produced: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy."
+   "Ethanol, with CO₂ also produced: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy.",
+   "Acetic acid, with no CO₂ produced: C₆H₁₂O₆ → 3C₂H₄O₂ + energy.",
+   "Pyruvic acid, with hydrogen released: C₆H₁₂O₆ → 2C₃H₄O₃ + 4H + energy."
   ]
  },
  "bio15-s1.2.2": {
   "q": "Which products does anaerobic respiration give in yeast and in waterlogged plant roots, and what is the balanced equation?",
   "a": "Ethanol and carbon dioxide: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy.",
   "d": [
-   "Ethanol and carbon dioxide: C₆H₁₂O₆ → C₂H₅OH + CO₂ + energy.",
-   "Lactic acid and carbon dioxide: C₆H₁₂O₆ → 2C₃H₆O₃ + 2CO₂ + energy.",
-   "Lactic acid and carbon dioxide: C₆H₁₂O₆ → C₃H₆O₃ + CO₂ + energy."
+   "Lactic acid, with no carbon dioxide: C₆H₁₂O₆ → 2C₃H₆O₃ + energy.",
+   "Pyruvic acid and hydrogen: C₆H₁₂O₆ → 2C₃H₄O₃ + 4H + energy.",
+   "Methane and carbon dioxide: C₆H₁₂O₆ → 3CH₄ + 3CO₂ + energy."
   ]
  },
  "bio15-s1.4.1": {
@@ -84,18 +84,18 @@
   "q": "What is fermentation, and what does yeast ferment sugar to compared with lactic acid bacteria?",
   "a": "Anaerobic respiration by microorganisms: yeast, a single-celled fungus, makes ethanol and carbon dioxide; lactic acid bacteria make lactic acid.",
   "d": [
-   "Anaerobic respiration by microorganisms: yeast, a single-celled fungus, makes lactic acid; lactic acid bacteria make ethanol and carbon dioxide.",
-   "Aerobic respiration by microorganisms: yeast, a single-celled fungus, makes ethanol and carbon dioxide; lactic acid bacteria make lactic acid.",
-   "Aerobic respiration by microorganisms: yeast, a single-celled fungus, makes lactic acid; lactic acid bacteria make ethanol and carbon dioxide."
+   "Aerobic respiration by microorganisms: yeast, a single-celled fungus, makes carbon dioxide and water; lactic acid bacteria do the same.",
+   "Anaerobic respiration by microorganisms: yeast, a single-celled fungus, makes lactic acid and carbon dioxide; lactic acid bacteria make lactic acid.",
+   "Anaerobic respiration by microorganisms: yeast, a single-celled fungus, makes ethanol and water; lactic acid bacteria make lactic acid."
   ]
  },
  "bio15-s2.0.1": {
   "q": "In the yeast fermentation investigation, how is each of the two products detected?",
   "a": "CO₂ is shown by bubbles and by limewater turning milky; ethanol is shown by the iodoform test.",
   "d": [
-   "CO₂ is shown by the iodoform test; ethanol is shown by bubbles and by limewater turning milky.",
    "CO₂ is shown by bubbles and by limewater turning milky; ethanol is shown by the iodine test.",
-   "CO₂ is shown by the iodine test; ethanol is shown by bubbles and by limewater turning milky."
+   "CO₂ is shown by bubbles and by a glowing splint relighting; ethanol is shown by the iodoform test.",
+   "CO₂ is shown by bubbles and by a glowing splint relighting; ethanol is shown by the iodine test."
   ]
  },
  "bio15-s2.0.2": {
@@ -103,8 +103,8 @@
   "a": "It is the respiratory substrate, the molecule that is broken down, so it is the source of energy for fermentation.",
   "d": [
    "It is the respiratory substrate, the molecule that is broken down, so it is the source of oxygen for fermentation.",
-   "It is the enzyme, the catalyst that is not used up, so it is the source of energy for fermentation.",
-   "It is the enzyme, the catalyst that is not used up, so it is the source of oxygen for fermentation."
+   "It is the respiratory substrate, the molecule that is broken down, so it is the source of enzymes for fermentation.",
+   "It is the respiratory substrate, the molecule that is broken down, so it is the source of water for fermentation."
   ]
  },
  "bio15-s2.0.4": {
@@ -112,26 +112,26 @@
   "a": "With oxygen, yeast respires mainly aerobically, producing CO₂ and water instead of ethanol.",
   "d": [
    "With oxygen, yeast respires mainly aerobically, producing lactic acid and water instead of ethanol.",
-   "With oxygen, yeast respires mainly anaerobically, producing CO₂ and water instead of ethanol.",
-   "With oxygen, yeast respires mainly anaerobically, producing lactic acid and water instead of ethanol."
+   "With oxygen, yeast respires mainly aerobically, producing hydrogen and water instead of ethanol.",
+   "With oxygen, yeast respires mainly aerobically, producing CO₂ and hydrogen instead of ethanol."
   ]
  },
  "bio15-s2.2.0": {
   "q": "Which items make up the core equipment for the fermentation investigation, including how gas and temperature are handled?",
   "a": "Conical flasks or boiling tubes, fermentation locks or bungs with delivery tubes, test tubes of limewater, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch.",
   "d": [
-   "Conical flasks or boiling tubes, fermentation locks or bungs with delivery tubes, test tubes of iodine solution, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch.",
-   "Conical flasks or boiling tubes, open corks without delivery tubes, test tubes of limewater, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch.",
-   "Conical flasks or boiling tubes, open corks without delivery tubes, test tubes of iodine solution, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch."
+   "Conical flasks or boiling tubes, fermentation locks or bungs with delivery tubes, test tubes of Benedict's solution, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch.",
+   "Conical flasks or boiling tubes, cotton wool plugs with no delivery tubes, test tubes of limewater, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch.",
+   "Conical flasks or boiling tubes, cotton wool plugs with no delivery tubes, test tubes of Benedict's solution, a balance, graduated cylinders, a water bath or incubator, a thermometer and a stopwatch."
   ]
  },
  "bio15-s2.3.0": {
   "q": "In step 1 of the full flask, how is the distilled water prepared, and why?",
   "a": "Boil it for a few minutes and cool it to about 30 °C; boiling drives out dissolved oxygen and kills unwanted microorganisms, and cooling stops it killing the yeast.",
   "d": [
+   "Boil it for a few minutes and cool it to about 60 °C; boiling drives out dissolved carbon dioxide and kills unwanted microorganisms, and cooling stops it killing the yeast.",
    "Boil it for a few minutes and cool it to about 60 °C; boiling drives out dissolved oxygen and kills unwanted microorganisms, and cooling stops it killing the yeast.",
-   "Boil it for a few minutes and cool it to about 30 °C; boiling drives out dissolved carbon dioxide and activates the yeast enzymes, and cooling stops it killing the yeast.",
-   "Boil it for a few minutes and cool it to about 60 °C; boiling drives out dissolved carbon dioxide and activates the yeast enzymes, and cooling stops it killing the yeast."
+   "Boil it for a few minutes and cool it to about 30 °C; boiling drives out dissolved carbon dioxide and kills unwanted microorganisms, and cooling stops it killing the yeast."
   ]
  },
  "bio15-s2.3.1": {
@@ -153,30 +153,30 @@
   ]
  },
  "bio15-s2.3.3": {
-  "q": "In step 4 of the full flask, what is fitted to the flask, and what must it allow?",
-  "a": "A fermentation lock containing water, or a bung with a delivery tube into limewater, so that gas can escape but air cannot get in.",
+  "q": "In step 4 of the full flask, what is fitted to the flask so that gas can escape but air cannot get in?",
+  "a": "A fermentation lock containing water, or a bung with a delivery tube leading into a test tube of limewater.",
   "d": [
-   "A fermentation lock containing water, or a bung with a delivery tube into limewater, so that air can get in but gas cannot escape.",
-   "A fermentation lock containing limewater, or a bung with a delivery tube into water, so that gas can escape but air cannot get in.",
-   "A fermentation lock containing limewater, or a bung with a delivery tube into water, so that air can get in but gas cannot escape."
+   "A fermentation lock containing limewater, or a bung with a delivery tube leading into a test tube of water.",
+   "A fermentation lock containing water, or a bung with a delivery tube leading into a test tube of iodine solution.",
+   "A fermentation lock containing oil, or a bung with a delivery tube leading into a test tube of limewater."
   ]
  },
  "bio15-s2.3.4": {
-  "q": "In step 5 of the full flask, where is the flask placed, at what temperature, and where is the control flask set up?",
-  "a": "In a water bath or incubator at about 30 °C, with the control flask set up beside it.",
+  "q": "In step 5 of the full flask, at what temperature is the flask kept in the water bath or incubator?",
+  "a": "At about 30 °C, in a water bath or incubator, with the control flask set up beside it.",
   "d": [
-   "In a water bath or incubator at about 60 °C, with the control flask set up beside it.",
-   "In a water bath or incubator at about 30 °C, with the control flask set up in the fridge.",
-   "In a water bath or incubator at about 60 °C, with the control flask set up in the fridge."
+   "At about 60 °C, in a water bath or incubator, with the control flask set up beside it.",
+   "At about 15 °C, in a water bath or incubator, with the control flask set up beside it.",
+   "At about 45 °C, in a water bath or incubator, with the control flask set up beside it."
   ]
  },
  "bio15-s2.3.7": {
   "q": "In step 7, how long are the flasks left before testing for ethanol?",
   "a": "Until bubbling stops, a day or more, then test for ethanol.",
   "d": [
-   "Until bubbling stops, a day or more, then test for carbon dioxide.",
    "Until bubbling stops, about ten minutes, then test for ethanol.",
-   "Until bubbling stops, about ten minutes, then test for carbon dioxide."
+   "Until bubbling stops, about an hour, then test for ethanol.",
+   "Until bubbling stops, about three hours, then test for ethanol."
   ]
  },
  "bio15-s2.5.1": {
@@ -202,8 +202,8 @@
   "a": "Warm it gently in a water bath at about 60 °C for a few minutes.",
   "d": [
    "Warm it gently in a water bath at about 30 °C for a few minutes.",
-   "Heat it strongly over a Bunsen flame at about 60 °C for a few minutes.",
-   "Heat it strongly over a Bunsen flame at about 30 °C for a few minutes."
+   "Warm it gently in a water bath at about 60 °C for an hour.",
+   "Warm it gently in a water bath at about 30 °C for an hour."
   ]
  },
  "bio15-s2.5.5": {

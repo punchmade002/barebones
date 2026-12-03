@@ -1,27 +1,227 @@
 {
-"chem3-s1.18.2": {"q": "How many orbitals does a p sublevel have, and how many electrons does it hold?", "a": "A p sublevel has 3 orbitals, holding 6 electrons.", "d": ["A p sublevel has 3 orbitals, holding 10 electrons.", "A p sublevel has 5 orbitals, holding 6 electrons.", "A p sublevel has 5 orbitals, holding 10 electrons."]},
-"chem3-s1.18.3": {"q": "How many orbitals does a d sublevel have, and how many electrons does it hold?", "a": "A d sublevel has 5 orbitals, holding 10 electrons.", "d": ["A d sublevel has 5 orbitals, holding 6 electrons.", "A d sublevel has 3 orbitals, holding 10 electrons.", "A d sublevel has 3 orbitals, holding 6 electrons."]},
-"chem3-s1.18.b": {"q": "How are main energy levels, sublevels and orbitals related, and what decides how many electrons a sublevel holds?", "a": "Each main level splits into sublevels made of orbitals, and the sublevel type decides the number of orbitals and so the electrons held.", "d": ["Each main level splits into sublevels made of orbitals, and the main level number decides the number of orbitals and so the electrons held.", "Each main level splits into orbitals made of sublevels, and the sublevel type decides the number of orbitals and so the electrons held.", "Each main level splits into orbitals made of sublevels, and the main level number decides the number of orbitals and so the electrons held."]},
-"chem3-s1.19.0": {"q": "Which sublevels does main energy level 1 contain, and how many electrons can it hold?", "a": "Level 1 contains 1s only, so it holds just 2 electrons.", "d": ["Level 1 contains 1s and 1p, so it holds just 8 electrons.", "Level 1 contains 1s and 1p, so it holds just 2 electrons.", "Level 1 contains 1s only, so it holds just 8 electrons."]},
-"chem3-s1.19.1": {"q": "Which sublevels does main energy level 2 contain, and how many electrons can it hold in total?", "a": "Level 2 contains 2s and 2p, so it holds 2 + 6 = 8 electrons.", "d": ["Level 2 contains 2s and 2p, so it holds 2 + 10 = 12 electrons.", "Level 2 contains 2s and 2d, so it holds 2 + 6 = 8 electrons.", "Level 2 contains 2s and 2d, so it holds 2 + 10 = 12 electrons."]},
-"chem3-s1.19.2": {"q": "Which sublevels does main energy level 3 contain?", "a": "Level 3 contains 3s, 3p and 3d.", "d": ["Level 3 contains 3s, 3p and 3f.", "Level 3 contains 3s, 3d and 3f.", "Level 3 contains 3p, 3d and 3f."]},
-"chem3-s1.19.3": {"q": "Which sublevels does main energy level 4 contain?", "a": "Level 4 contains 4s, 4p, 4d and 4f.", "d": ["Level 4 contains 4s, 4p, 4d and 4g.", "Level 4 contains 4s, 4p, 4f and 4g.", "Level 4 contains 4s, 4d, 4f and 4g."]},
-"chem3-s1.19.4": {"q": "What is the order of filling of the sublevels from 1s up to 4p, lowest to highest energy?", "a": "The order of filling is 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.", "d": ["The order of filling is 1s, 2s, 2p, 3s, 3p, 3d, 4s, 4p.", "The order of filling is 1s, 2s, 3s, 2p, 3p, 4s, 3d, 4p.", "The order of filling is 1s, 2s, 3s, 2p, 3p, 3d, 4s, 4p."]},
-"chem3-s1.19.5": {"q": "How does the energy of the 4s sublevel compare with 3d, and which one fills first?", "a": "The 4s sublevel is lower in energy than 3d, so 4s fills first.", "d": ["The 3d sublevel is lower in energy than 4s, so 3d fills first.", "The 4s and 3d sublevels are equal in energy, so they fill together.", "The 4s sublevel is higher in energy than 3d, so 4s fills first."]},
-"chem3-s1.19.b": {"q": "How does the number of sublevel types change with main energy level, and what is the filling order's surprise?", "a": "Higher main levels hold more sublevel types, and sublevels fill in order of increasing energy, with a surprise at 4s and 3d.", "d": ["Higher main levels hold fewer sublevel types, and sublevels fill in order of increasing energy, with a surprise at 3p and 4s.", "Higher main levels hold more sublevel types, and sublevels fill in order of decreasing energy, with a surprise at 4s and 3d.", "Higher main levels hold fewer sublevel types, and sublevels fill in order of decreasing energy, with a surprise at 3p and 4s."]},
-"chem3-s1.20.0": {"q": "What does the Aufbau principle say about which orbital electrons occupy?", "a": "Electrons occupy the lowest-energy orbital available first, before any higher one.", "d": ["Electrons occupy the highest-energy orbital available first, before any lower one.", "Electrons occupy equal-energy orbitals singly first, before any pairing begins.", "Electrons occupy orbitals in a fixed order of s, p, d, f, whatever their energy."]},
-"chem3-s1.20.1": {"q": "What does the Pauli exclusion principle say about electrons in one orbital, and how is it shown?", "a": "An orbital holds at most two electrons, with opposite spins, shown as ↑↓.", "d": ["An orbital holds at most two electrons, with parallel spins, shown as ↑↑.", "An orbital holds at most four electrons, with opposite spins, shown as ↑↓.", "An orbital holds at most four electrons, with parallel spins, shown as ↑↑."]},
-"chem3-s1.20.2": {"q": "What does Hund's rule say about filling orbitals of equal energy?", "a": "Equal-energy orbitals, such as the three 2p orbitals, fill singly with parallel spins before any pairing occurs.", "d": ["Equal-energy orbitals, such as the three 2p orbitals, fill singly with opposite spins before any pairing occurs.", "Equal-energy orbitals, such as the two 2s orbitals, fill singly with parallel spins before any pairing occurs.", "Equal-energy orbitals, such as the two 2s orbitals, fill singly with opposite spins before any pairing occurs."]},
-"chem3-s1.20.3": {"q": "What does each box and each arrow represent in an orbital (box) diagram?", "a": "Orbital diagrams show one box per orbital, with arrows for electrons.", "d": ["Orbital diagrams show one box per sublevel, with arrows for electrons.", "Orbital diagrams show one box per orbital, with dots for electrons.", "Orbital diagrams show one box per sublevel, with dots for electrons."]},
-"chem3-s1.20.b": {"q": "How many rules decide how electrons are placed in orbitals, and what do they let you do?", "a": "Three rules decide how electrons are placed in orbitals, letting you draw a box diagram and count unpaired electrons.", "d": ["Four rules decide how electrons are placed in orbitals, letting you draw a box diagram and count unpaired electrons.", "Three rules decide how electrons are placed in orbitals, letting you draw a box diagram and count outer electrons.", "Four rules decide how electrons are placed in orbitals, letting you draw a box diagram and count outer electrons."]},
-"chem3-s1.21.0": {"q": "How is the electron configuration of sodium written, with each sublevel's electron count as a superscript?", "a": "Sodium is 1s² 2s² 2p⁶ 3s¹.", "d": ["Sodium is 1s² 2s² 2p⁶ 3s².", "Sodium is 1s² 2s² 2p⁶ 3p¹.", "Sodium is 1s² 2s² 2p⁵ 3s²."]},
-"chem3-s1.21.1": {"q": "What is the electron configuration of chlorine in s, p, d notation?", "a": "Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁵.", "d": ["Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁶.", "Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁴.", "Chlorine is 1s² 2s² 2p⁶ 3s² 3p³."]},
-"chem3-s1.21.2": {"q": "What is the electron configuration of calcium, and why does 4s appear where it does?", "a": "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 4s filling before 3d because 4s is lower in energy.", "d": ["Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d², with 3d filling before 4s because 3d is lower in energy.", "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 3d filling before 4s because 3d is lower in energy.", "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d², with 4s filling before 3d because 4s is lower in energy."]},
-"chem3-s1.21.3": {"q": "Which sublevel fills in the elements after calcium?", "a": "Beyond calcium the 3d sublevel fills.", "d": ["Beyond calcium the 4p sublevel fills.", "Beyond calcium the 4d sublevel fills.", "Beyond calcium the 5s sublevel fills."]},
-"chem3-s1.21.b": {"q": "How does the s, p, d notation show electron counts, and how do sublevels fill up to calcium?", "a": "Each sublevel is followed by its number of electrons as a superscript, and up to calcium the sublevels fill in the order given above.", "d": ["Each sublevel is followed by its number of orbitals as a superscript, and up to calcium the sublevels fill in the order given above.", "Each sublevel is followed by its number of electrons as a superscript, and up to calcium the 3d sublevel fills before 4s.", "Each sublevel is followed by its number of orbitals as a superscript, and up to calcium the 3d sublevel fills before 4s."]},
-"chem3-s1.22.0": {"q": "What is the electron configuration of iron, and in what order is it written?", "a": "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s², written in level order rather than filling order.", "d": ["Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶, written in filling order rather than level order.", "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s², written in level order rather than filling order.", "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁸, written in filling order rather than level order."]},
-"chem3-s1.22.1": {"q": "What is the electron configuration of bromine?", "a": "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵.", "d": ["Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶.", "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴.", "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³."]},
-"chem3-s1.22.2": {"q": "How does the configuration of krypton, element 36, end?", "a": "Krypton ends 3d¹⁰ 4s² 4p⁶.", "d": ["Krypton ends 3d¹⁰ 4s¹ 4p⁵.", "Krypton ends 3d⁸ 4s² 4p⁵.", "Krypton ends 3d⁸ 4s¹ 4p⁶."]},
-"chem3-s1.22.3": {"q": "How does noble-gas shorthand work, using potassium and iron as examples?", "a": "It replaces the previous noble gas configuration with its symbol in square brackets: potassium [Ar] 4s¹; iron [Ar] 3d⁶ 4s².", "d": ["It replaces the previous noble gas configuration with its symbol in square brackets: potassium [Ne] 4s¹; iron [Ne] 3d⁶ 4s².", "It replaces the next noble gas configuration with its symbol in square brackets: potassium [Ar] 4s¹; iron [Ar] 3d⁶ 4s².", "It replaces the next noble gas configuration with its symbol in square brackets: potassium [Ne] 4s¹; iron [Ne] 3d⁶ 4s²."]},
-"chem3-s1.22.b": {"q": "How do configurations change once 3d starts to fill, and how are 4s and 3d written?", "a": "Configurations get longer once 3d fills: 4s fills before 3d, but the configuration is written with levels in order.", "d": ["Configurations get longer once 3d fills: 3d fills before 4s, but the configuration is written with levels in order.", "Configurations get longer once 3d fills: 4s fills before 3d, and the configuration is written in filling order.", "Configurations get longer once 3d fills: 3d fills before 4s, and the configuration is written in filling order."]}
+ "chem3-s1.18.2": {
+  "q": "How many orbitals does a p sublevel have, and how many electrons does it hold?",
+  "a": "A p sublevel has 3 orbitals, holding 6 electrons.",
+  "d": [
+   "A p sublevel has 3 orbitals, holding 10 electrons.",
+   "A p sublevel has 5 orbitals, holding 6 electrons.",
+   "A p sublevel has 5 orbitals, holding 10 electrons."
+  ]
+ },
+ "chem3-s1.18.3": {
+  "q": "How many orbitals does a d sublevel have, and how many electrons does it hold?",
+  "a": "A d sublevel has 5 orbitals, holding 10 electrons.",
+  "d": [
+   "A d sublevel has 5 orbitals, holding 6 electrons.",
+   "A d sublevel has 3 orbitals, holding 10 electrons.",
+   "A d sublevel has 3 orbitals, holding 6 electrons."
+  ]
+ },
+ "chem3-s1.18.b": {
+  "q": "How are main energy levels, sublevels and orbitals related, and what decides how many electrons a sublevel holds?",
+  "a": "Each main level splits into sublevels made of orbitals, and the sublevel type decides the number of orbitals and so the electrons held.",
+  "d": [
+   "Each main level splits into sublevels made of orbitals, and the main level number decides the number of orbitals and so the electrons held.",
+   "Each main level splits into orbitals made of sublevels, and the sublevel type decides the number of orbitals and so the electrons held.",
+   "Each main level splits into orbitals made of sublevels, and the main level number decides the number of orbitals and so the electrons held."
+  ]
+ },
+ "chem3-s1.19.0": {
+  "q": "Which sublevels does main energy level 1 contain, and how many electrons can it hold?",
+  "a": "Level 1 contains 1s only, so it holds just 2 electrons.",
+  "d": [
+   "Level 1 contains 1s and 1p, so it holds just 8 electrons.",
+   "Level 1 contains 1s and 1p, so it holds just 2 electrons.",
+   "Level 1 contains 1s only, so it holds just 8 electrons."
+  ]
+ },
+ "chem3-s1.19.1": {
+  "q": "Which sublevels does main energy level 2 contain, and how many electrons can it hold in total?",
+  "a": "Level 2 contains 2s and 2p, so it holds 2 + 6 = 8 electrons.",
+  "d": [
+   "Level 2 contains 2s and 2p, so it holds 2 + 10 = 12 electrons.",
+   "Level 2 contains 2s and 2d, so it holds 2 + 6 = 8 electrons.",
+   "Level 2 contains 2s and 2d, so it holds 2 + 10 = 12 electrons."
+  ]
+ },
+ "chem3-s1.19.2": {
+  "q": "Which sublevels does main energy level 3 contain?",
+  "a": "Level 3 contains 3s, 3p and 3d.",
+  "d": [
+   "Level 3 contains 3s, 3p and 3f.",
+   "Level 3 contains 3s, 3d and 3f.",
+   "Level 3 contains 3p, 3d and 3f."
+  ]
+ },
+ "chem3-s1.19.3": {
+  "q": "Which sublevels does main energy level 4 contain?",
+  "a": "Level 4 contains 4s, 4p, 4d and 4f.",
+  "d": [
+   "Level 4 contains 4s, 4p, 4d and 4g.",
+   "Level 4 contains 4s, 4p, 4f and 4g.",
+   "Level 4 contains 4s, 4d, 4f and 4g."
+  ]
+ },
+ "chem3-s1.19.4": {
+  "q": "What is the order of filling of the sublevels from 1s up to 4p, lowest to highest energy?",
+  "a": "The order of filling is 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
+  "d": [
+   "The order of filling is 1s, 2s, 2p, 3s, 3p, 3d, 4s, 4p.",
+   "The order of filling is 1s, 2s, 3s, 2p, 3p, 4s, 3d, 4p.",
+   "The order of filling is 1s, 2s, 3s, 2p, 3p, 3d, 4s, 4p."
+  ]
+ },
+ "chem3-s1.19.5": {
+  "q": "How does the energy of the 4s sublevel compare with 3d, and which one fills first?",
+  "a": "The 4s sublevel is lower in energy than 3d, so 4s fills first.",
+  "d": [
+   "The 4s sublevel is higher in energy than 3d, so 3d fills first.",
+   "The 4s sublevel is lower in energy than 3d, but 3d fills first because it is closer to the nucleus.",
+   "The 4s and 3d sublevels are equal in energy, so they fill together."
+  ]
+ },
+ "chem3-s1.19.b": {
+  "q": "How does the number of sublevel types change with main energy level, and what is the filling order's surprise?",
+  "a": "Higher main levels hold more sublevel types, and sublevels fill in order of increasing energy, with a surprise at 4s and 3d.",
+  "d": [
+   "Higher main levels hold fewer sublevel types, and sublevels fill in order of increasing energy, with a surprise at 3p and 4s.",
+   "Higher main levels hold more sublevel types, and sublevels fill in order of decreasing energy, with a surprise at 4s and 3d.",
+   "Higher main levels hold fewer sublevel types, and sublevels fill in order of decreasing energy, with a surprise at 3p and 4s."
+  ]
+ },
+ "chem3-s1.20.0": {
+  "q": "What does the Aufbau principle say about which orbital electrons occupy?",
+  "a": "Electrons occupy the lowest-energy orbital available first, before any higher one.",
+  "d": [
+   "Electrons occupy the highest-energy orbital available first, before any lower one.",
+   "Electrons occupy equal-energy orbitals singly first, before any pairing begins.",
+   "Electrons occupy orbitals in a fixed order of s, p, d, f, whatever their energy."
+  ]
+ },
+ "chem3-s1.20.1": {
+  "q": "What does the Pauli exclusion principle say about electrons in one orbital, and how is it shown?",
+  "a": "An orbital holds at most two electrons, with opposite spins, shown as ↑↓.",
+  "d": [
+   "An orbital holds at most one electron, with a single spin, shown as ↑.",
+   "An orbital holds at most two electrons, with parallel spins, shown as ↑↑.",
+   "An orbital holds at most six electrons, in opposite-spin pairs, shown as ↑↓ ↑↓ ↑↓."
+  ]
+ },
+ "chem3-s1.20.2": {
+  "q": "What does Hund's rule say about filling orbitals of equal energy?",
+  "a": "Equal-energy orbitals, such as the three 2p orbitals, fill singly with parallel spins before any pairing occurs.",
+  "d": [
+   "Equal-energy orbitals, such as the three 2p orbitals, fill singly with opposite spins before any pairing occurs.",
+   "Equal-energy orbitals, such as the two 2s orbitals, fill singly with parallel spins before any pairing occurs.",
+   "Equal-energy orbitals, such as the two 2s orbitals, fill singly with opposite spins before any pairing occurs."
+  ]
+ },
+ "chem3-s1.20.3": {
+  "q": "In a box diagram of electron arrangement, what does each box represent, and how are electrons drawn?",
+  "a": "One box per orbital, with arrows for electrons.",
+  "d": [
+   "One box per sublevel, with arrows for electrons.",
+   "One box per sublevel, with dots for electrons.",
+   "One box per orbital, with dots for electrons."
+  ]
+ },
+ "chem3-s1.20.b": {
+  "q": "How many rules decide how electrons are placed in orbitals, and what do they let you do?",
+  "a": "Three rules decide how electrons are placed in orbitals, letting you draw a box diagram and count unpaired electrons.",
+  "d": [
+   "Four rules decide how electrons are placed in orbitals, letting you draw a box diagram and count unpaired electrons.",
+   "Three rules decide how electrons are placed in orbitals, letting you draw a box diagram and count outer electrons.",
+   "Four rules decide how electrons are placed in orbitals, letting you draw a box diagram and count outer electrons."
+  ]
+ },
+ "chem3-s1.21.0": {
+  "q": "How is the electron configuration of sodium written, with each sublevel's electron count as a superscript?",
+  "a": "Sodium is 1s² 2s² 2p⁶ 3s¹.",
+  "d": [
+   "Sodium is 1s² 2s² 2p⁶ 3s².",
+   "Sodium is 1s² 2s² 2p⁶ 3p¹.",
+   "Sodium is 1s² 2s² 2p⁵ 3s²."
+  ]
+ },
+ "chem3-s1.21.1": {
+  "q": "What is the electron configuration of chlorine in s, p, d notation?",
+  "a": "Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁵.",
+  "d": [
+   "Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁶.",
+   "Chlorine is 1s² 2s² 2p⁶ 3s² 3p⁴.",
+   "Chlorine is 1s² 2s² 2p⁶ 3s² 3p³."
+  ]
+ },
+ "chem3-s1.21.2": {
+  "q": "What is the electron configuration of calcium, and why does 4s appear where it does?",
+  "a": "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 4s filling before 3d because 4s is lower in energy.",
+  "d": [
+   "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d², with 3d filling before 4s because 3d is in a lower main energy level.",
+   "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d², with 3d filling before 4s because 3d is lower in energy.",
+   "Calcium is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 4s filling before 3d because 4s is in a lower main energy level."
+  ]
+ },
+ "chem3-s1.21.3": {
+  "q": "Which sublevel fills in the elements after calcium?",
+  "a": "Beyond calcium the 3d sublevel fills.",
+  "d": [
+   "Beyond calcium the 4p sublevel fills.",
+   "Beyond calcium the 4d sublevel fills.",
+   "Beyond calcium the 5s sublevel fills."
+  ]
+ },
+ "chem3-s1.21.b": {
+  "q": "How does the s, p, d notation show what each sublevel holds, and in what order do sublevels fill up to calcium?",
+  "a": "Each sublevel is followed by its number of electrons as a superscript, and up to calcium the sublevels fill in order of increasing energy, with 4s before 3d.",
+  "d": [
+   "Each sublevel is followed by its number of electrons as a superscript, and up to calcium 3d fills before 4s.",
+   "Each sublevel is followed by its number of orbitals as a superscript, and up to calcium 3d fills before 4s.",
+   "Each sublevel is followed by its number of orbitals as a superscript, and up to calcium the sublevels fill in order of increasing energy, with 4s before 3d."
+  ]
+ },
+ "chem3-s1.22.0": {
+  "q": "What is the electron configuration of iron, written with the levels in order?",
+  "a": "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².",
+  "d": [
+   "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s².",
+   "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s².",
+   "Iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²."
+  ]
+ },
+ "chem3-s1.22.1": {
+  "q": "What is the electron configuration of bromine?",
+  "a": "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵.",
+  "d": [
+   "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶.",
+   "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴.",
+   "Bromine is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³."
+  ]
+ },
+ "chem3-s1.22.2": {
+  "q": "How does the configuration of krypton, element 36, end?",
+  "a": "Krypton ends 3d¹⁰ 4s² 4p⁶.",
+  "d": [
+   "Krypton ends 3d¹⁰ 4s¹ 4p⁵.",
+   "Krypton ends 3d⁸ 4s² 4p⁵.",
+   "Krypton ends 3d⁸ 4s¹ 4p⁶."
+  ]
+ },
+ "chem3-s1.22.3": {
+  "q": "Noble-gas shorthand replaces the previous noble gas's configuration with its symbol in square brackets. How are potassium and iron written?",
+  "a": "Potassium [Ar] 4s¹; iron [Ar] 3d⁶ 4s².",
+  "d": [
+   "Potassium [Ne] 4s¹; iron [Ne] 3d⁶ 4s².",
+   "Potassium [Kr] 4s¹; iron [Kr] 3d⁶ 4s².",
+   "Potassium [He] 4s¹; iron [He] 3d⁶ 4s²."
+  ]
+ },
+ "chem3-s1.22.b": {
+  "q": "How do configurations change once 3d starts to fill, and how are 4s and 3d written?",
+  "a": "Configurations get longer once 3d fills: 4s fills before 3d, but the configuration is written with levels in order.",
+  "d": [
+   "Configurations get longer once 3d fills: 3d fills before 4s, and the configuration is written with the highest level first.",
+   "Configurations get longer once 3d fills: 3d fills before 4s, and the configuration is written with levels in order.",
+   "Configurations get longer once 3d fills: 4s fills before 3d, and the configuration is written with the highest level first."
+  ]
+ }
 }

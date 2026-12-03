@@ -9,48 +9,48 @@
   ]
  },
  "chem9-s2.6.b": {
-  "q": "When choosing how to separate a mixture, what is the first step and what does the chosen technique use?",
-  "a": "Work out how the components differ in a physical property, then choose the technique that uses that difference.",
+  "q": "When choosing how to separate a mixture, which kind of difference between the components do you work out first, and what do you do with it?",
+  "a": "A difference in a physical property, then choose the technique that uses that difference.",
   "d": [
-   "Work out how the components differ in a chemical property, then choose the technique that uses that difference.",
-   "Choose a technique you know well, then check whether it uses a physical property in which the components differ.",
-   "Choose a technique you know well, then check whether it uses a chemical property in which the components differ."
+   "A difference in a chemical property, then choose the technique that uses that difference.",
+   "A difference in the relative amounts of each component, then choose the technique that uses that difference.",
+   "A difference in the hazard of each component, then choose the technique that uses that difference."
   ]
  },
  "chem9-s2.7.0": {
   "q": "Why can sand be separated from salt solution by filtration, and what happens to the salt?",
   "a": "Sand is insoluble, so the paper holds it back, and the dissolved salt passes through with the water.",
   "d": [
-   "Salt is insoluble, so the paper holds it back, and the dissolved sand passes through with the water.",
-   "Sand is insoluble, so the paper holds it back, and the dissolved salt is held back on the paper too.",
-   "Salt is insoluble, so the paper holds it back, and the dissolved sand is held back on the paper too."
+   "Sand is insoluble, so the paper holds it back, and the dissolved salt is left on the paper as crystals.",
+   "Sand is denser than water, so it settles on the paper, and the dissolved salt passes through with the water.",
+   "Sand is denser than water, so it settles on the paper, and the dissolved salt is left on the paper as crystals."
   ]
  },
  "chem9-s2.7.1": {
   "q": "What is step 1 of filtration?",
   "a": "Fold filter paper into a cone and place it in a funnel.",
   "d": [
-   "Fold filter paper into a cone and place it in a conical flask.",
    "Lay filter paper flat over the top of a funnel.",
+   "Fold filter paper into a cone and clip it onto the rim of a conical flask.",
    "Lay filter paper flat over the top of a conical flask."
   ]
  },
  "chem9-s2.7.2": {
-  "q": "In step 2 of filtration, what happens when the mixture is poured through the paper, and what are the parts called?",
-  "a": "The solid (residue) stays on the paper and the liquid (filtrate) passes through.",
+  "q": "In step 2 of filtration, after the mixture is poured through the paper, what are the solid left on the paper and the liquid that passes through called?",
+  "a": "The solid is the residue and the liquid is the filtrate.",
   "d": [
-   "The solid (filtrate) stays on the paper and the liquid (residue) passes through.",
-   "The solid (residue) passes through the paper and the liquid (filtrate) stays on it.",
-   "The solid (filtrate) passes through the paper and the liquid (residue) stays on it."
+   "The solid is the sediment and the liquid is the filtrate.",
+   "The solid is the residue and the liquid is the distillate.",
+   "The solid is the sediment and the liquid is the distillate."
   ]
  },
  "chem9-s2.7.3": {
-  "q": "In the filtration diagram, what sits where, and where are the residue and filtrate labelled?",
-  "a": "Filter paper in a funnel over a conical flask; the residue is on the paper and the filtrate is in the flask.",
+  "q": "In the standard filtration set-up, what holds the filter paper, and what sits beneath it to catch the filtrate?",
+  "a": "A filter funnel holds the paper, with a conical flask beneath it.",
   "d": [
-   "Filter paper in a funnel over a beaker; the residue is on the paper and the filtrate is in the beaker.",
-   "Filter paper in a funnel over a conical flask; the filtrate is on the paper and the residue is in the flask.",
-   "Filter paper in a funnel over a beaker; the filtrate is on the paper and the residue is in the beaker."
+   "A separating funnel holds the paper, with a conical flask beneath it.",
+   "A filter funnel holds the paper, with an evaporating dish beneath it.",
+   "A separating funnel holds the paper, with an evaporating dish beneath it."
   ]
  },
  "chem9-s2.7.b": {
@@ -58,8 +58,8 @@
   "a": "An insoluble solid from a liquid; the holes hold back the solid particles but let the liquid through.",
   "d": [
    "A dissolved solid from a liquid; the holes hold back the solid particles but let the liquid through.",
-   "An insoluble solid from a liquid; the holes let the solid particles through but hold back the liquid.",
-   "A dissolved solid from a liquid; the holes let the solid particles through but hold back the liquid."
+   "An insoluble solid from a liquid; the paper chemically reacts with the solid particles and removes them.",
+   "A dissolved solid from a liquid; the paper chemically reacts with the solid particles and removes them."
   ]
  },
  "chem9-s2.8.0": {
@@ -72,12 +72,12 @@
   ]
  },
  "chem9-s2.8.1": {
-  "q": "What is step 1 of crystallisation, and how can you tell the solution is ready?",
-  "a": "Heat the solution to evaporate some solvent until it is saturated; a drop on a cold glass rod forms crystals.",
+  "q": "In step 1 of crystallisation, once some solvent has been evaporated by heating, how can you tell the solution is saturated?",
+  "a": "A drop placed on a cold glass rod forms crystals.",
   "d": [
-   "Heat the solution to evaporate all the solvent until it is dry; a drop on a cold glass rod forms crystals.",
-   "Heat the solution to evaporate some solvent until it is saturated; a drop on a hot glass rod forms crystals.",
-   "Heat the solution to evaporate all the solvent until it is dry; a drop on a hot glass rod forms crystals."
+   "A drop placed on a hot glass rod forms crystals.",
+   "A drop placed on a cold glass rod stays clear and runs off.",
+   "A drop placed on a cold glass rod forms a coloured ring."
   ]
  },
  "chem9-s2.8.2": {
@@ -90,21 +90,21 @@
   ]
  },
  "chem9-s2.8.3": {
-  "q": "What is step 3 of crystallisation, once the crystals have formed?",
-  "a": "Filter off the crystals, wash them with a little cold solvent and dry them.",
+  "q": "In step 3 of crystallisation, after the crystals are filtered off, how are they washed before being dried?",
+  "a": "Wash them with a little cold solvent, then dry them.",
   "d": [
-   "Filter off the crystals, dry them and then wash them with a little cold solvent.",
-   "Filter off the crystals, wash them with plenty of hot solvent and dry them.",
-   "Filter off the crystals, dry them and then wash them with plenty of hot solvent."
+   "Wash them with plenty of hot solvent, then dry them.",
+   "Wash them with a little hot solvent, then dry them.",
+   "Wash them with plenty of cold solvent, then dry them."
   ]
  },
  "chem9-s2.8.4": {
-  "q": "Why does crystallisation give purer, larger crystals than evaporating a solution to dryness?",
+  "q": "Why does crystallisation give purer crystals than evaporating a solution to dryness?",
   "a": "Soluble impurities stay in the solution instead of being left behind with the solid.",
   "d": [
    "Soluble impurities evaporate along with the solvent instead of being left behind with the solid.",
    "Soluble impurities are broken down by the heating instead of being left behind with the solid.",
-   "Soluble impurities sink to the bottom of the flask instead of being left behind with the solid."
+   "Soluble impurities are removed by the filter paper instead of being left behind with the solid."
   ]
  },
  "chem9-s2.8.b": {
@@ -112,8 +112,8 @@
   "a": "The dissolved solid passes through the paper, so the solvent is removed by heating, completely (evaporation) or partly (crystallisation).",
   "d": [
    "The dissolved solid passes through the paper, so the solvent is removed by heating, partly (evaporation) or completely (crystallisation).",
-   "The dissolved solid clogs the paper, so the solvent is removed by heating, completely (evaporation) or partly (crystallisation).",
-   "The dissolved solid clogs the paper, so the solvent is removed by heating, partly (evaporation) or completely (crystallisation)."
+   "The dissolved solid reacts with the paper, so the solvent is removed by heating, completely (evaporation) or partly (crystallisation).",
+   "The dissolved solid reacts with the paper, so the solvent is removed by heating, partly (evaporation) or completely (crystallisation)."
   ]
  },
  "chem9-s2.9.0": {
@@ -121,17 +121,17 @@
   "a": "A solvent from a solution, or two liquids with very different boiling points, e.g. pure water from salt water.",
   "d": [
    "A solvent from a solution, or two liquids with very different densities, e.g. pure water from salt water.",
-   "A solvent from a solution, or two liquids with very different boiling points, e.g. salt from salt water.",
-   "A solvent from a solution, or two liquids with very different densities, e.g. salt from salt water."
+   "A solvent from a solution, or two liquids with very different boiling points, e.g. sand from a sand and water mixture.",
+   "A solvent from a solution, or two liquids with very different densities, e.g. sand from a sand and water mixture."
   ]
  },
  "chem9-s2.9.1": {
   "q": "What goes into the flask in step 1 of distillation, and what does it do?",
   "a": "Anti-bumping granules, which make boiling smooth and stop violent bursts of bubbling.",
   "d": [
-   "Anti-bumping granules, which raise the boiling point and make the liquid boil faster.",
+   "Anti-bumping granules, which absorb impurities from the liquid being heated.",
    "Silica gel, which makes boiling smooth and stops violent bursts of bubbling.",
-   "Silica gel, which raises the boiling point and makes the liquid boil faster."
+   "Silica gel, which absorbs impurities from the liquid being heated."
   ]
  },
  "chem9-s2.9.2": {
@@ -153,48 +153,48 @@
   ]
  },
  "chem9-s2.9.4": {
-  "q": "In step 4 of distillation, what is the distillate and where is it collected?",
+  "q": "In step 4 of distillation, what is the distillate and where does it end up?",
   "a": "The liquid that has condensed, collected in a receiving flask.",
   "d": [
-   "The liquid that has condensed, collected in the round-bottomed flask.",
-   "The liquid left behind after boiling, collected in a receiving flask.",
-   "The liquid left behind after boiling, collected in the round-bottomed flask."
+   "The liquid that has condensed, which drips back into the round-bottomed flask.",
+   "The liquid left behind after boiling, which stays in the round-bottomed flask.",
+   "The liquid left behind after boiling, which is poured into a receiving flask."
   ]
  },
  "chem9-s2.9.5": {
   "q": "In step 5 of distillation, where is the thermometer and what does it read?",
   "a": "At the side arm, reading the boiling point of the liquid that is distilling.",
   "d": [
-   "At the side arm, reading the temperature of the water in the condenser.",
-   "In the receiving flask, reading the boiling point of the liquid that is distilling.",
-   "In the receiving flask, reading the temperature of the water in the condenser."
+   "In the condenser jacket, reading the temperature of the water in the condenser.",
+   "In the receiving flask, reading the temperature of the distillate collected.",
+   "Dipping into the liquid being heated, reading the temperature of the heater."
   ]
  },
  "chem9-s2.9.b": {
-  "q": "How does distillation separate a liquid from a solution, and which liquid comes off first?",
-  "a": "By boiling and condensing the vapour; the liquid with the lower boiling point boils off first.",
+  "q": "Which liquid comes off first when distillation separates a mixture of liquids?",
+  "a": "The liquid with the lower boiling point, which boils off first and is condensed.",
   "d": [
-   "By boiling and condensing the vapour; the liquid with the higher boiling point boils off first.",
-   "By evaporating the solvent and cooling the residue; the liquid with the lower boiling point boils off first.",
-   "By evaporating the solvent and cooling the residue; the liquid with the higher boiling point boils off first."
+   "The liquid with the higher boiling point, which boils off first and is condensed.",
+   "The liquid with the lower density, which boils off first and is condensed.",
+   "The liquid with the smaller volume, which boils off first and is condensed."
   ]
  },
  "chem9-s2.10.0": {
   "q": "How should flammable liquids be heated during distillation, and why?",
   "a": "With a heating mantle or water bath, so the vapour cannot ignite.",
   "d": [
-   "With a Bunsen burner flame, so the vapour cannot ignite.",
    "With a heating mantle or water bath, so the liquid cannot boil over.",
-   "With a Bunsen burner flame, so the liquid cannot boil over."
+   "With a Bunsen burner flame, so the liquid boils more quickly.",
+   "With a Bunsen burner flame, so the liquid heats more evenly."
   ]
  },
  "chem9-s2.10.1": {
   "q": "Why is a closed system never heated in distillation?",
   "a": "The pressure would build up as the vapour expands.",
   "d": [
-   "The vapour would condense before it reached the condenser.",
-   "The anti-bumping granules would stop working as the liquid heats.",
-   "The thermometer would read a boiling point that is too high."
+   "Air inside would contract and draw water back in.",
+   "The vapour could not condense in the condenser.",
+   "The liquid would boil dry far too quickly."
   ]
  },
  "chem9-s2.10.b": {
@@ -210,9 +210,9 @@
   "q": "In step 1 of paper chromatography, what is drawn near the bottom of the paper, and why?",
   "a": "A pencil line, because ink would run.",
   "d": [
-   "A pencil line, because ink would not show.",
-   "A pen line, because pencil would run.",
-   "A pen line, because pencil would not show."
+   "A pen line, because pencil would dissolve.",
+   "A pencil line, because graphite helps spots stick.",
+   "A pen line, because ink is easier to see."
   ]
  },
  "chem9-s2.11.1": {
@@ -220,8 +220,8 @@
   "a": "Small spots of the mixture and of known substances.",
   "d": [
    "Large spots of the mixture and of known substances.",
-   "Small spots of the mixture and of the solvent.",
-   "Large spots of the mixture and of the solvent."
+   "Small spots of the mixture only.",
+   "Large spots of the mixture only."
   ]
  }
 }

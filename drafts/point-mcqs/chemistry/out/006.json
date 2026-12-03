@@ -4,16 +4,16 @@
   "a": "Barium salts are toxic, so wash hands after handling them and do not ingest them.",
   "d": [
    "Barium salts are corrosive, so wash hands after handling them and do not ingest them.",
-   "Barium salts are toxic, so rinse leftovers down the sink and do not inhale them.",
-   "Barium salts are corrosive, so rinse leftovers down the sink and do not inhale them."
+   "Barium salts are toxic, so wear a mask when handling them and do not touch them.",
+   "Barium salts are corrosive, so wear a mask when handling them and do not touch them."
   ]
  },
  "chem3-s1.10.3": {
   "q": "What safety precaution applies to the wire held in the flame in the flame test, and why?",
   "a": "Keep the wire away from the skin, because it can burn.",
   "d": [
-   "Keep the wire away from the skin, because it can stain it with metal salts.",
-   "Keep the wire away from the skin, because it can scorch nearby clothing.",
+   "Keep the wire away from the skin, because it can give an electric shock.",
+   "Keep the wire away from the skin, because it can give off toxic fumes.",
    "Keep the wire away from the skin, because it can melt and drip."
   ]
  },
@@ -22,8 +22,8 @@
   "a": "A flame colour that matches a reference colour in the list identifies the metal in the salt.",
   "d": [
    "A flame colour that matches a reference colour in the list identifies the anion in the salt.",
-   "A flame colour that matches a reference colour in the list identifies the concentration of the salt.",
-   "A flame colour that matches a reference colour in the list identifies the purity of the salt."
+   "A flame colour that matches a reference colour in the list identifies the charge on the metal ion.",
+   "A flame colour that matches a reference colour in the list identifies the formula of the salt."
   ]
  },
  "chem3-s1.10.6": {
@@ -64,11 +64,11 @@
  },
  "chem3-s1.11.1": {
   "q": "What flame colour does sodium give, and how does that colour behave?",
-  "a": "Bright yellow-orange; the colour is persistent, so it lasts and is strong.",
+  "a": "Bright yellow-orange; the colour is persistent, so it lasts and stays strong.",
   "d": [
-   "Bright yellow-orange; the colour is fleeting, so it fades quickly and is faint.",
-   "Crimson red; the colour is persistent, so it lasts and is strong.",
-   "Crimson red; the colour is fleeting, so it fades quickly and is faint."
+   "Bright yellow-orange; the colour is fleeting, so it flashes briefly and fades quickly.",
+   "Crimson red; the colour is persistent, so it lasts and stays strong.",
+   "Crimson red; the colour is fleeting, so it flashes briefly and fades quickly."
   ]
  },
  "chem3-s1.11.2": {
@@ -138,9 +138,9 @@
   "q": "What is a line emission spectrum, and what makes it useful for identifying an element?",
   "a": "A pattern of bright lines at specific wavelengths on a dark background, unique to that element like a fingerprint.",
   "d": [
-   "A pattern of bright lines at specific wavelengths on a dark background, shared by all elements in the same group.",
+   "A pattern of bright lines at specific wavelengths on a dark background, stronger the more of the element is present.",
    "A pattern of dark lines at specific wavelengths on a bright background, unique to that element like a fingerprint.",
-   "A pattern of dark lines at specific wavelengths on a bright background, shared by all elements in the same group."
+   "A pattern of dark lines at specific wavelengths on a bright background, stronger the more of the element is present."
   ]
  },
  "chem3-s1.12.b": {
@@ -148,17 +148,17 @@
   "a": "The flame colour is a mix of several wavelengths, which the spectroscope separates into individual lines.",
   "d": [
    "The flame colour is a mix of several wavelengths, which the spectroscope makes brighter and easier to see.",
-   "The flame colour is one single wavelength, which the spectroscope separates into individual lines.",
-   "The flame colour is one single wavelength, which the spectroscope makes brighter and easier to see."
+   "The flame colour can look alike for different metals, which the spectroscope separates into individual lines.",
+   "The flame colour can look alike for different metals, which the spectroscope makes brighter and easier to see."
   ]
  },
  "chem3-s1.13.0": {
   "q": "What does the sodium line spectrum show, and what flame colour does it explain?",
   "a": "Two very close bright yellow lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its yellow flame.",
   "d": [
-   "Several very close bright red lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its red flame.",
+   "Two very close bright red lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its red flame.",
    "Two very close bright red lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its red flame.",
-   "Several very close bright yellow lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its yellow flame."
+   "Two very close bright yellow lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its yellow flame."
   ]
  },
  "chem3-s1.13.1": {
@@ -180,12 +180,12 @@
   ]
  },
  "chem3-s1.13.3": {
-  "q": "What are line spectra used for, and where?",
-  "a": "To identify elements in samples and in stars.",
+  "q": "What are line spectra used for in samples and in stars?",
+  "a": "To identify the elements present.",
   "d": [
-   "To measure the mass of atoms in samples and in stars.",
-   "To count the electrons in atoms in samples and in stars.",
-   "To find the age of elements in samples and in stars."
+   "To measure the mass of each atom.",
+   "To count the electrons in each atom.",
+   "To find the charge on each ion."
   ]
  },
  "chem3-s1.13.4": {
@@ -210,13 +210,13 @@
   "q": "In what order do electrons fill energy levels, and why?",
   "a": "Lowest energy levels first, because that is the most stable arrangement.",
   "d": [
-   "Lowest energy levels first, because that spreads the electrons out most evenly.",
+   "Lowest energy levels first, because the electrons then repel each other least.",
    "Highest energy levels first, because that is the most stable arrangement.",
-   "Highest energy levels first, because that spreads the electrons out most evenly."
+   "Highest energy levels first, because the electrons then repel each other least."
   ]
  },
  "chem3-s1.14.1": {
-  "q": "For elements 1 to 20, how many electrons do the first three levels hold, and where does the fourth start filling?",
+  "q": "For elements 1 to 20, up to how many electrons do the first three levels take before the next level starts, and where does the fourth start filling?",
   "a": "The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at potassium.",
   "d": [
    "The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at argon.",

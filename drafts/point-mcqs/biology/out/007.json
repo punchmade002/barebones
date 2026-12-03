@@ -1,29 +1,29 @@
 {
  "bio10-s1.2.5": {
-  "q": "What shape do the two linked DNA strands form, what is it called, and what everyday object is it compared to?",
+  "q": "What shape do the linked DNA strands twist into, and what is that shape called?",
   "a": "They twist around each other into a spiral called a double helix, like a twisted ladder.",
   "d": [
-   "They twist around each other into a spiral called a double helix, like a flat ribbon.",
    "They twist around each other into a spiral called a single helix, like a twisted ladder.",
-   "They twist around each other into a spiral called a single helix, like a flat ribbon."
+   "They twist around each other into a spiral called a triple helix, like a twisted ladder.",
+   "They twist around each other into a spiral called an alpha helix, like a twisted ladder."
   ]
  },
  "bio10-s1.4.0": {
-  "q": "What does DNA store, and how does it control the cell's activities?",
+  "q": "What does DNA store, and what does that information code for to control the cell's activities?",
   "a": "DNA stores the genetic information (genes) that controls the cell's activities by coding for proteins.",
   "d": [
    "DNA stores the genetic information (genes) that controls the cell's activities by coding for carbohydrates.",
-   "DNA stores the stock of amino acids that controls the cell's activities by coding for proteins.",
-   "DNA stores the stock of amino acids that controls the cell's activities by coding for carbohydrates."
+   "DNA stores the genetic information (genes) that controls the cell's activities by coding for lipids.",
+   "DNA stores the genetic information (genes) that controls the cell's activities by coding for ATP."
   ]
  },
  "bio10-s1.4.1": {
   "q": "When is DNA copied, and how much of the information does each new cell then receive?",
   "a": "Before the cell divides, so each new cell receives the full set of information, allowing it to be passed from parents to offspring.",
   "d": [
-   "Before the cell divides, so each new cell receives half the set of information, allowing it to be passed from parents to offspring.",
-   "After the cell divides, so each new cell receives the full set of information, allowing it to be passed from parents to offspring.",
-   "After the cell divides, so each new cell receives half the set of information, allowing it to be passed from parents to offspring."
+   "After the cell divides, so each new cell makes its own full set of information, allowing it to be passed from parents to offspring.",
+   "Before the cell divides, so only one new cell receives the full set of information, allowing it to be passed from parents to offspring.",
+   "After the cell divides, so only one new cell keeps the full set of information, allowing it to be passed from parents to offspring."
   ]
  },
  "bio10-s1.4.2": {
@@ -57,9 +57,9 @@
   "q": "What does RNA use the information in DNA to make, and what role does that give RNA?",
   "a": "It uses the information in DNA to make proteins, so it is the go-between linking DNA to the protein-making machinery.",
   "d": [
-   "It uses the information in DNA to make proteins, so it is the long-term store linking DNA to the protein-making machinery.",
-   "It uses the information in DNA to make copies of DNA, so it is the go-between linking DNA to the protein-making machinery.",
-   "It uses the information in DNA to make copies of DNA, so it is the long-term store linking DNA to the protein-making machinery."
+   "It uses the information in DNA to make copies of DNA, so it is the enzyme that duplicates DNA before cell division.",
+   "It uses the information in DNA to make lipids, so it is the go-between linking DNA to the lipid-making machinery.",
+   "It uses the information in DNA to make lipids, so it is the enzyme that joins fatty acids into fats."
   ]
  },
  "bio10-s1.6.4": {
@@ -75,9 +75,9 @@
   "q": "What is the job of transfer RNA (tRNA), and what is the job of ribosomal RNA (rRNA)?",
   "a": "tRNA brings amino acids to the ribosome; rRNA forms part of the ribosome.",
   "d": [
-   "tRNA brings amino acids to the ribosome; rRNA forms part of the chromosome.",
+   "tRNA brings amino acids to the ribosome; rRNA unwinds DNA before it is copied.",
    "tRNA carries a gene copy to the ribosome; rRNA forms part of the ribosome.",
-   "tRNA carries a gene copy to the ribosome; rRNA forms part of the chromosome."
+   "tRNA carries a gene copy to the ribosome; rRNA unwinds DNA before it is copied."
   ]
  },
  "bio10-s1.6.6": {
@@ -99,30 +99,30 @@
   ]
  },
  "bio10-s2.0.0": {
-  "q": "What is a gene made of, and how does it relate to a protein?",
-  "a": "A gene is a section of DNA containing the code for a polypeptide; it is the recipe for a protein, not a protein itself.",
+  "q": "A gene is the recipe for a protein, not a protein itself. What is a gene?",
+  "a": "A section of DNA containing the code for a polypeptide.",
   "d": [
-   "A gene is a section of DNA containing the code for a polypeptide; it is a short protein itself, not a recipe for one.",
-   "A gene is a section of RNA containing the code for a polypeptide; it is the recipe for a protein, not a protein itself.",
-   "A gene is a section of RNA containing the code for a polypeptide; it is a short protein itself, not a recipe for one."
+   "A section of RNA containing the code for a polypeptide.",
+   "A whole chromosome containing the code for a polypeptide.",
+   "A single nucleotide containing the code for a polypeptide."
   ]
  },
  "bio10-s3.0.1": {
-  "q": "How many bases make up a codon, on which molecule is it found, and what are the matching DNA bases called?",
-  "a": "Three bases on mRNA, with the matching DNA bases called a triplet.",
+  "q": "A codon is three bases long. On which molecule is it found, and what are the matching DNA bases called?",
+  "a": "On mRNA, with the matching DNA bases called a triplet.",
   "d": [
-   "Two bases on mRNA, with the matching DNA bases called an anticodon.",
-   "Three bases on tRNA, with the matching DNA bases called an anticodon.",
-   "Two bases on tRNA, with the matching DNA bases called a triplet."
+   "On tRNA, with the matching DNA bases called a triplet.",
+   "On mRNA, with the matching DNA bases called an anticodon.",
+   "On tRNA, with the matching DNA bases called an anticodon."
   ]
  },
  "bio10-s3.2.0": {
-  "q": "How many bases make up an anticodon, which molecule carries it, and what is it complementary to?",
-  "a": "Three bases on tRNA, complementary to a codon on mRNA.",
+  "q": "An anticodon is three bases long. Which molecule carries it, and what is it complementary to?",
+  "a": "It is on tRNA, complementary to a codon on mRNA.",
   "d": [
-   "Two bases on tRNA, complementary to a triplet on DNA.",
-   "Three bases on rRNA, complementary to a triplet on DNA.",
-   "Two bases on rRNA, complementary to a codon on mRNA."
+   "It is on tRNA, complementary to a triplet on DNA.",
+   "It is on rRNA, complementary to a codon on mRNA.",
+   "It is on rRNA, complementary to a triplet on DNA."
   ]
  },
  "bio11-s1.0.0": {
@@ -138,9 +138,9 @@
   "q": "How many chromosomes are in a human body cell, how many pairs are autosomes, and which sex chromosomes do females and males have?",
   "a": "46 chromosomes in 23 pairs, 22 of them autosome pairs, with XX in females and XY in males.",
   "d": [
-   "48 chromosomes in 24 pairs, 22 of them autosome pairs, with XY in females and XX in males.",
-   "46 chromosomes in 23 pairs, 21 of them autosome pairs, with XY in females and XX in males.",
-   "48 chromosomes in 24 pairs, 21 of them autosome pairs, with XX in females and XY in males."
+   "48 chromosomes in 24 pairs, 23 of them autosome pairs, with XX in females and XY in males.",
+   "46 chromosomes in 23 pairs, 22 of them autosome pairs, with XY in females and XX in males.",
+   "48 chromosomes in 24 pairs, 23 of them autosome pairs, with XY in females and XX in males."
   ]
  },
  "bio11-s1.0.4": {
@@ -148,8 +148,8 @@
   "a": "They carry the same genes at the same positions, and one comes from each parent.",
   "d": [
    "They carry the same genes at the same positions, and both are copied from one parent.",
-   "They carry different genes at the same positions, and one comes from each parent.",
-   "They carry different genes at the same positions, and both are copied from one parent."
+   "They carry the same alleles of every gene at the same positions, and one comes from each parent.",
+   "They carry the same alleles of every gene at the same positions, and both are copied from one parent."
   ]
  },
  "bio11-s1.2.0": {
@@ -165,9 +165,9 @@
   "q": "What does a replicated chromosome consist of, and how much DNA does each part contain?",
   "a": "Two identical sister chromatids, each holding one complete DNA molecule with the same genes and alleles.",
   "d": [
-   "Two identical sister chromatids, each holding half a DNA molecule with the same genes and alleles.",
+   "Two identical sister chromatids, each holding two complete DNA molecules with the same genes and alleles.",
    "Two homologous chromatids, each holding one complete DNA molecule with the same genes and alleles.",
-   "Two homologous chromatids, each holding half a DNA molecule with the same genes and alleles."
+   "Two homologous chromatids, each holding two complete DNA molecules with the same genes and alleles."
   ]
  },
  "bio11-s1.3.0": {
@@ -180,12 +180,12 @@
   ]
  },
  "bio11-s1.3.1": {
-  "q": "What is the fixed position of a gene on a chromosome called, and how does it compare between members of a species?",
+  "q": "What is the fixed position of a gene on a chromosome called?",
   "a": "It is called its locus, and it is the same in every member of the species.",
   "d": [
    "It is called its allele, and it is the same in every member of the species.",
-   "It is called its locus, and it differs between members of the species.",
-   "It is called its allele, and it differs between members of the species."
+   "It is called its genotype, and it is the same in every member of the species.",
+   "It is called its centromere, and it is the same in every member of the species."
   ]
  },
  "bio11-s1.3.5": {
@@ -211,17 +211,17 @@
   "a": "All DNA that does not code for protein, making up about 98% of the human genome.",
   "d": [
    "All DNA that does not code for protein, making up about 1-2% of the human genome.",
-   "Only the introns inside genes, making up about 98% of the human genome.",
-   "Only the introns inside genes, making up about 1-2% of the human genome."
+   "All DNA that does not code for protein, making up about 50% of the human genome.",
+   "All DNA that does not code for protein, making up about 75% of the human genome."
   ]
  },
  "bio11-s1.4.2": {
   "q": "What role do regulatory sequences beside genes play, and what do they control?",
   "a": "They act as switches, controlling when, where and how much a gene is expressed.",
   "d": [
-   "They act as switches, controlling which amino acids and in what order a gene codes.",
-   "They act as blueprints, controlling when, where and how much a gene is expressed.",
-   "They act as blueprints, controlling which amino acids and in what order a gene codes."
+   "They act as blueprints, setting out which amino acids a gene codes for and in what order.",
+   "They act as switches, controlling how many copies of the DNA are made before division.",
+   "They act as spacers, keeping genes the same distance apart on the chromosome."
   ]
  }
 }

@@ -4,15 +4,15 @@
   "a": "The seed is a fertilised ovule holding the embryo, food store and coat; the fruit is a developed ovary that protects the seeds and helps disperse them.",
   "d": [
    "The seed is a fertilised ovary holding the embryo, food store and coat; the fruit is a developed ovule that protects the seeds and helps disperse them.",
-   "The seed is a fertilised ovule holding the embryo, food store and coat; the fruit is a developed ovary that feeds the seeds and helps pollinate them.",
-   "The seed is a fertilised ovary holding the embryo, food store and coat; the fruit is a developed ovule that feeds the seeds and helps pollinate them."
+   "The seed is a fertilised ovule holding the embryo, food store and coat; the fruit is a developed ovary that stores food for the seeds and helps attract pollinators.",
+   "The seed is a fertilised ovary holding the embryo, food store and coat; the fruit is a developed ovule that stores food for the seeds and helps attract pollinators."
   ]
  },
  "bio24-s1.0.3": {
   "skip": true
  },
  "bio24-s1.0.4": {
-  "q": "What makes a flower bisexual (hermaphrodite), and which plant is an example?",
+  "q": "What does bisexual (hermaphrodite) mean for a flowering plant's flowers, and which plant is an example?",
   "a": "It has both male and female parts in the same flower, e.g. buttercup.",
   "d": [
    "It has both male and female parts in the same flower, e.g. holly.",
@@ -21,7 +21,7 @@
   ]
  },
  "bio24-s1.0.5": {
-  "q": "Which plant has separate male and female flowers on one plant, which has them on different plants, and how do hazel's flowers look?",
+  "q": "Which plant, hazel or holly, has separate male and female flowers on one plant, and how do that plant's flowers look?",
   "a": "Hazel has them on one plant, male flowers in hanging catkins and small female flowers with red stigmas; holly has them on different plants.",
   "d": [
    "Holly has them on one plant, male flowers in hanging catkins and small female flowers with red stigmas; hazel has them on different plants.",
@@ -34,8 +34,8 @@
   "a": "By flowers, which make the gametes and bring about pollination and fertilisation; the three structures are the flower, the seed and the fruit.",
   "d": [
    "By flowers, which make the gametes and bring about pollination and fertilisation; the three structures are the flower, the seed and the root.",
-   "By flowers, which make the spores and bring about pollination and germination; the three structures are the flower, the seed and the fruit.",
-   "By flowers, which make the spores and bring about pollination and germination; the three structures are the flower, the seed and the root."
+   "By flowers, which make the gametes and bring about pollination and germination; the three structures are the flower, the seed and the fruit.",
+   "By flowers, which make the gametes and bring about pollination and germination; the three structures are the flower, the seed and the root."
   ]
  },
  "bio24-s1.1.0": {
@@ -57,7 +57,7 @@
   ]
  },
  "bio24-s1.1.2": {
-  "q": "Where are the petals, what do they together form, and how do petals of insect-pollinated flowers look?",
+  "q": "What do the petals together form, and how do petals of insect-pollinated flowers look?",
   "a": "Inside the sepals; together they form the corolla, and in insect-pollinated flowers they are large, coloured and often scented.",
   "d": [
    "Inside the sepals; together they form the calyx, and in insect-pollinated flowers they are large, coloured and often scented.",
@@ -66,16 +66,16 @@
   ]
  },
  "bio24-s1.1.3": {
-  "q": "What are nectar guides, and how do the petals of wind-pollinated flowers compare?",
+  "q": "What are nectar guides, and why are the petals of wind-pollinated flowers small, dull or absent?",
   "a": "Lines or patches that lead insects to the nectar; wind-pollinated petals are small, dull or absent because there is no need to attract animals.",
   "d": [
-   "Lines or patches that lead insects to the nectar; wind-pollinated petals are large, coloured or scented because there is a need to attract animals.",
-   "Lines or patches that trap pollen from the air; wind-pollinated petals are small, dull or absent because there is no need to attract animals.",
-   "Lines or patches that trap pollen from the air; wind-pollinated petals are large, coloured or scented because there is a need to attract animals."
+   "Lines or patches that lead insects to the nectar; wind-pollinated petals are small, dull or absent because large petals would block the wind-blown pollen.",
+   "Lines or patches that guide insects away from the stigma; wind-pollinated petals are small, dull or absent because there is no need to attract animals.",
+   "Lines or patches that guide insects away from the stigma; wind-pollinated petals are small, dull or absent because large petals would block the wind-blown pollen."
   ]
  },
  "bio24-s1.1.4": {
-  "q": "Where is the nectary found, what does it secrete, and why do bees collect pollen?",
+  "q": "Where is the nectary found, and why do bees collect pollen?",
   "a": "A gland, usually at the base of the petals, secreting sugary nectar to reward insects; bees collect pollen to feed their larvae.",
   "d": [
    "A gland, usually at the base of the stamens, secreting sugary nectar to reward insects; bees collect pollen to feed their larvae.",
@@ -114,9 +114,9 @@
   "q": "What does the filament do for the anther, and what does it carry to it through its vascular strand?",
   "a": "It holds the anther in position for insects or wind, and carries water and nutrients to the anther.",
   "d": [
-   "It holds the stigma in position for insects or wind, and carries water and nutrients to the stigma.",
-   "It holds the anther in position for insects or wind, and carries pollen away from the anther.",
-   "It holds the stigma in position for insects or wind, and carries pollen away from the stigma."
+   "It encloses the anther and protects it while it is a bud, and carries sugary nectar to the anther.",
+   "It holds the anther in position for insects or wind, and carries sugary nectar to the anther.",
+   "It encloses the anther and protects it while it is a bud, and carries water and nutrients to the anther."
   ]
  },
  "bio24-s1.2.3": {
@@ -127,8 +127,8 @@
   "a": "The stamen; it makes pollen, the package carrying the male gametes, and holds it where a pollinator can pick it up.",
   "d": [
    "The carpel; it makes pollen, the package carrying the male gametes, and holds it where a pollinator can pick it up.",
-   "The stamen; it makes pollen, the package carrying the male gametes, and catches it from where a pollinator brought it.",
-   "The carpel; it makes pollen, the package carrying the male gametes, and catches it from where a pollinator brought it."
+   "The stamen; it makes pollen, the package carrying the male gametes, and passes it down to the ovule.",
+   "The carpel; it makes pollen, the package carrying the male gametes, and passes it down to the ovule."
   ]
  },
  "bio24-s1.3.0": {
@@ -150,16 +150,16 @@
   ]
  },
  "bio24-s1.3.2": {
-  "q": "What is the style, and what grows down through it?",
+  "q": "What is the style, and what grows through it, in which direction?",
   "a": "The stalk joining the stigma to the ovary; the pollen tube grows down through it to the ovary.",
   "d": [
    "The stalk joining the ovary to the receptacle; the pollen tube grows down through it to the ovary.",
-   "The stalk joining the stigma to the ovary; the ovule grows up through it to the stigma.",
-   "The stalk joining the ovary to the receptacle; the ovule grows up through it to the stigma."
+   "The stalk joining the stigma to the ovary; the pollen tube grows up through it from the ovary to the stigma.",
+   "The stalk joining the ovary to the receptacle; the pollen tube grows up through it from the ovary to the stigma."
   ]
  },
  "bio24-s1.3.3": {
-  "q": "What is the ovary, what does it contain, and what does it become after fertilisation?",
+  "q": "What does the ovary contain, and what does it become after fertilisation?",
   "a": "The swollen base of the carpel, containing one or more ovules; after fertilisation it develops into the fruit.",
   "d": [
    "The swollen base of the carpel, containing one or more ovules; after fertilisation it develops into the seed.",
@@ -189,7 +189,7 @@
   ]
  },
  "bio24-s1.4.0": {
-  "q": "What is pollination, and what happens later in the ovule?",
+  "q": "What is pollination, and where does fertilisation, the fusion of gamete nuclei, happen later?",
   "a": "The transfer of pollen from an anther to a stigma of a flower of the same species; fertilisation, the fusion of gamete nuclei in the ovule, comes later.",
   "d": [
    "The transfer of pollen from a stigma to an anther of a flower of the same species; fertilisation, the fusion of gamete nuclei in the ovule, comes later.",

@@ -36,16 +36,16 @@
   ]
  },
  "bio33-s1.5.0": {
-  "q": "How do bacteria reproduce, and in what order do the steps happen?",
-  "a": "Asexually by binary fission: the circular chromosome is copied, the cell grows and the two copies move apart.",
+  "q": "How do bacteria reproduce asexually, and what happens to their genetic material?",
+  "a": "By binary fission: the circular chromosome is copied, the cell grows and the two copies move apart.",
   "d": [
-   "Asexually by binary fission: the cell grows, the circular chromosome is copied and the two copies move apart.",
-   "Asexually by budding: the circular chromosome is copied, the cell grows and the two copies move apart.",
-   "Asexually by budding: the cell grows, the circular chromosome is copied and the two copies move apart."
+   "By budding: the circular chromosome is copied, the cell grows and the two copies move apart.",
+   "By binary fission: the nucleus divides by mitosis, the cell grows and the two nuclei move apart.",
+   "By budding: the nucleus divides by mitosis, the cell grows and the two nuclei move apart."
   ]
  },
  "bio33-s1.5.1": {
-  "q": "Once the chromosome is copied in binary fission, how does the cell divide and what are the two products like?",
+  "q": "How does a bacterial cell divide in binary fission, and what are the two products like?",
   "a": "It divides in two as a new wall forms across the middle, giving two genetically identical cells.",
   "d": [
    "It divides in two as a new wall forms across the middle, giving two genetically different cells.",
@@ -81,12 +81,12 @@
   ]
  },
  "bio33-s1.7.3": {
-  "q": "How do parasitic bacteria feed, and which bacterium causing which disease is the named example?",
-  "a": "They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
+  "q": "What feeding type is Mycobacterium tuberculosis, and how does it get its food?",
+  "a": "Parasitic: it feeds on a living host and harms it, causing disease.",
   "d": [
-   "They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes cholera.",
-   "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
-   "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes cholera."
+   "Saprophytic: it feeds on dead organic matter and decays it, causing rot.",
+   "Mutualistic: it feeds on a living host and helps it, sharing the food.",
+   "Autotrophic: it makes its own food from simple inorganic substances."
   ]
  },
  "bio33-s1.8.2": {
@@ -111,9 +111,9 @@
   "q": "What are septa in fungal hyphae, and how many does Rhizopus have?",
   "a": "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has none.",
   "d": [
-   "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has many.",
-   "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has none.",
-   "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has many."
+   "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has only a few.",
+   "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has many, one for each nucleus.",
+   "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has many, evenly spaced."
   ]
  },
  "bio33-s1.9.0": {
@@ -165,9 +165,9 @@
   "q": "What are rhizoids in Rhizopus, and where do they grow?",
   "a": "Short, branched, root-like hyphae that grow down into the food where a stolon touches it.",
   "d": [
-   "Short, branched, root-like hyphae that grow up into the air from the tip of a stolon.",
-   "Long, unbranched, spore-bearing hyphae that grow down into the food where a stolon touches it.",
-   "Long, unbranched, spore-bearing hyphae that grow up into the air from the tip of a stolon."
+   "Long, unbranched, spore-bearing hyphae that grow up into the air from the stolons.",
+   "Long, unbranched hyphae that grow horizontally over the surface of the food to spread the mould.",
+   "Round, spore-filled cases that form at the tips of hyphae growing up into the air."
   ]
  },
  "bio33-s1.10.6": {
@@ -216,12 +216,12 @@
   ]
  },
  "bio33-s1.12.5": {
-  "q": "How do parasitic fungi feed, and which named diseases affect humans and ash trees?",
-  "a": "They feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees.",
+  "q": "What type of fungi are athlete's foot in humans and ash dieback in ash trees examples of, and how do they feed?",
+  "a": "Parasitic fungi, which feed on living hosts and harm them.",
   "d": [
-   "They feed on living hosts and harm them, e.g. athlete's foot in ash trees and ash dieback in humans.",
-   "They feed on living hosts without harming them, e.g. athlete's foot in humans and ash dieback in ash trees.",
-   "They feed on living hosts without harming them, e.g. athlete's foot in ash trees and ash dieback in humans."
+   "Saprophytic fungi, which feed on dead organic matter and decay it.",
+   "Mycorrhizal fungi, which share nutrients with living plant roots and help them.",
+   "Commensal fungi, which live on a living host without harming or helping it."
   ]
  }
 }

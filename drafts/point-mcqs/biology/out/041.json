@@ -3,40 +3,40 @@
   "q": "What restrictions apply to spreading slurry and fertiliser in Ireland, and what must farms have to support them?",
   "a": "Not in a winter closed period or near watercourses, and farms must have enough slurry storage so that slurry is not spread at the wrong time.",
   "d": [
-   "Not in a winter closed period or near watercourses, and farms must use a licensed contractor so that slurry is spread evenly.",
+   "Not in a winter closed period or near watercourses, and farms must have a weather station so that slurry is only spread when no rain is forecast.",
    "Not in a summer closed period or near roads, and farms must have enough slurry storage so that slurry is not spread at the wrong time.",
-   "Not in a summer closed period or near roads, and farms must use a licensed contractor so that slurry is spread evenly."
+   "Not in a summer closed period or near roads, and farms must have a weather station so that slurry is only spread when no rain is forecast."
   ]
  },
  "bio34-s3.9.0": {
   "q": "How should a farmer apply nitrogen fertiliser to cut nitrogen losses, and why?",
   "a": "Test soil and apply only the nitrogen the crop needs, while it is growing and not before heavy rain, because excess nitrogen is lost to water.",
   "d": [
-   "Test soil and apply extra nitrogen as a safety margin, while it is growing and not before heavy rain, because excess nitrogen scorches the roots.",
-   "Test soil and apply only the nitrogen the crop needs, before it is sown and just before heavy rain, because excess nitrogen scorches the roots.",
-   "Test soil and apply extra nitrogen as a safety margin, before it is sown and just before heavy rain, because excess nitrogen is lost to water."
+   "Test soil and apply the whole season's nitrogen in one dose in early spring, because plants store it until they need it.",
+   "Test soil and apply only the nitrogen the crop needs, in autumn after harvest, because soil microbes hold it until spring.",
+   "Test soil and apply extra nitrogen as a safety margin just before heavy rain, because rain carries it down to the roots."
   ]
  },
  "bio35-s1.0.0": {
-  "q": "What is genetic engineering (genetic modification), and how is it usually carried out?",
-  "a": "The deliberate change of an organism's DNA by artificial means, usually by cutting a gene out of one organism and inserting it into the DNA of another.",
+  "q": "How is genetic engineering (genetic modification) usually carried out?",
+  "a": "By cutting a gene out of one organism and inserting it into the DNA of another, often a different species.",
   "d": [
-   "The deliberate change of an organism's DNA by artificial means, usually by crossing two organisms and selecting offspring that carry the wanted gene.",
-   "The deliberate change of an organism's DNA by artificial means, usually by cutting a gene out of an organism and inserting it elsewhere in its own DNA.",
-   "The deliberate change of an organism's DNA by artificial means, usually by cutting a whole chromosome out of one organism and inserting it into another."
+   "By exposing the organism to chemicals that change its DNA at random until a useful change appears.",
+   "By cutting a gene out of an organism and inserting it elsewhere in the DNA of that same organism.",
+   "By cutting a whole chromosome out of one organism and inserting it into the DNA of another."
   ]
  },
  "bio35-s1.0.1": {
-  "q": "What is a genetically modified organism, and what does it mean for it to be transgenic?",
-  "a": "The organism made by genetic engineering; transgenic means it holds a gene from another species, DNA that did not come from its own species.",
+  "q": "What is a genetically modified organism, and what is one carrying a gene from another species called?",
+  "a": "The organism made by genetic engineering; one carrying a gene from another species is transgenic.",
   "d": [
-   "The organism made by genetic engineering; transgenic means it holds extra copies of its own genes, DNA that came from its own species.",
-   "The organism made by selective breeding; transgenic means it holds a gene from another species, DNA that did not come from its own species.",
-   "The organism made by selective breeding; transgenic means it holds extra copies of its own genes, DNA that came from its own species."
+   "The organism made by genetic engineering; one carrying a gene from another species is a hybrid.",
+   "The organism made by selective breeding; one carrying a gene from another species is transgenic.",
+   "The organism made by selective breeding; one carrying a gene from another species is a hybrid."
   ]
  },
  "bio35-s1.1.1": {
-  "q": "What must an inserted gene include to work in its host, and what then happens to it there?",
+  "q": "What must an inserted gene include so that it works after insertion, and what then happens to it?",
   "a": "Instructions the host needs to switch it on, so it is transcribed into mRNA and translated into a protein in the host.",
   "d": [
    "Instructions the host needs to switch it on, so it is translated into mRNA and transcribed into a protein in the host.",
@@ -48,8 +48,8 @@
   "q": "What is a plasmid, and why is a new gene carried in it copied when the bacterium divides?",
   "a": "A small circle of double-stranded DNA separate from the main chromosome, which copies itself independently and is passed on when the bacterium divides.",
   "d": [
-   "A small circle of double-stranded DNA separate from the main chromosome, which is copied only with the chromosome and passed on when the bacterium divides.",
-   "A small circle of single-stranded DNA attached to the main chromosome, which copies itself independently and is passed on when the bacterium divides.",
+   "A small circle of double-stranded DNA attached to the main chromosome, which is copied only with the chromosome and passed on when the bacterium divides.",
+   "A small circle of single-stranded DNA separate from the main chromosome, which copies itself independently and is passed on when the bacterium divides.",
    "A small circle of single-stranded DNA attached to the main chromosome, which is copied only with the chromosome and passed on when the bacterium divides."
   ]
  },
@@ -63,12 +63,12 @@
   ]
  },
  "bio35-s1.5.0": {
-  "q": "What happens in stage 1, DNA isolation, when making a recombinant plasmid?",
-  "a": "Donor DNA containing the gene is extracted from donor cells, and plasmids are separately extracted from bacteria by breaking the cells open.",
+  "q": "In stage 1 of making a recombinant plasmid, DNA isolation, which cells is the gene DNA extracted from, and which cells are the plasmids extracted from?",
+  "a": "Donor DNA containing the gene is extracted from donor cells, and plasmids are extracted from bacteria.",
   "d": [
-   "Donor DNA containing the gene is extracted from donor cells, and plasmids are separately extracted from the same donor cells by breaking them open.",
-   "Donor mRNA for the gene is extracted from donor cells, and plasmids are separately extracted from bacteria by breaking the cells open.",
-   "Donor mRNA for the gene is extracted from donor cells, and plasmids are separately extracted from the same donor cells by breaking them open."
+   "Donor DNA containing the gene is extracted from donor cells, and plasmids are extracted from the same donor cells.",
+   "Donor DNA containing the gene is extracted from bacteria, and plasmids are extracted from bacteria.",
+   "Donor DNA containing the gene is extracted from bacteria, and plasmids are extracted from the donor cells."
   ]
  },
  "bio35-s1.5.1": {
@@ -81,12 +81,12 @@
   ]
  },
  "bio35-s1.6.0": {
-  "q": "What happens to the recombinant plasmid in stage 4, transformation, and what does transformation mean?",
-  "a": "Bacteria take up the recombinant plasmid from their surroundings; transformation means a cell taking up and keeping foreign DNA.",
+  "q": "What happens to the recombinant plasmid in stage 4, transformation?",
+  "a": "Bacteria take up the recombinant plasmid from their surroundings and keep it.",
   "d": [
-   "Bacteria take up the recombinant plasmid from their surroundings; transformation means a cell changing its own DNA by mutation.",
-   "Bacteria receive the recombinant plasmid from a virus that infects them; transformation means a cell taking up and keeping foreign DNA.",
-   "Bacteria receive the recombinant plasmid from a virus that infects them; transformation means a cell changing its own DNA by mutation."
+   "Bacteria receive the recombinant plasmid from a virus that infects them and keep it.",
+   "Bacteria receive the recombinant plasmid from another bacterium through a hollow tube and keep it.",
+   "Bacteria build the recombinant plasmid inside the cell by joining DNA pieces together and keep it."
   ]
  },
  "bio35-s1.6.4": {
@@ -99,39 +99,39 @@
   ]
  },
  "bio35-s1.7.0": {
-  "q": "Which gene is put into bacteria or yeast to make a medicine, and who is it made for?",
-  "a": "The human insulin gene is put into bacteria (or yeast), which make human insulin for people with type 1 diabetes.",
+  "q": "Which gene is put into bacteria or yeast to make a medicine for people with type 1 diabetes?",
+  "a": "The human insulin gene, so the bacteria (or yeast) make human insulin.",
   "d": [
-   "The human insulin gene is put into bacteria (or yeast), which make human insulin for people with diabetes insipidus.",
-   "The human growth hormone gene is put into bacteria (or yeast), which make growth hormone for people with type 1 diabetes.",
-   "The human growth hormone gene is put into bacteria (or yeast), which make growth hormone for people with diabetes insipidus."
+   "The human growth hormone gene, so the bacteria (or yeast) make growth hormone.",
+   "The human amylase gene, so the bacteria (or yeast) make amylase to digest starch.",
+   "The human haemoglobin gene, so the bacteria (or yeast) make haemoglobin to carry oxygen."
   ]
  },
  "bio35-s1.8.0": {
-  "q": "Where does the gene for insect-resistant Bt maize and Bt cotton come from, and what does it code for?",
-  "a": "A gene from the soil bacterium Bacillus thuringiensis for a protein toxic to certain insect larvae, such as caterpillars and corn borers.",
+  "q": "Which organism supplies the gene inserted into maize and cotton to make insect-resistant crops, and what does it code for?",
+  "a": "The soil bacterium Bacillus thuringiensis, for a protein toxic to certain insect larvae, such as caterpillars and corn borers.",
   "d": [
-   "A gene from the soil bacterium Bacillus thuringiensis for a protein that gives resistance to herbicides such as glyphosate, so weeds can be sprayed.",
-   "A gene from the gut bacterium Escherichia coli for a protein toxic to certain insect larvae, such as caterpillars and corn borers.",
-   "A gene from the gut bacterium Escherichia coli for a protein that gives resistance to herbicides such as glyphosate, so weeds can be sprayed."
+   "The soil bacterium Bacillus thuringiensis, for a protein that makes the leaves taste bitter to adult insects, such as aphids and beetles.",
+   "The gut bacterium Escherichia coli, for a protein toxic to certain insect larvae, such as caterpillars and corn borers.",
+   "The gut bacterium Escherichia coli, for a protein that makes the leaves taste bitter to adult insects, such as aphids and beetles."
   ]
  },
  "bio35-s1.9.0": {
   "q": "What gene does AquAdvantage salmon carry, which species is it from, and what is the effect?",
   "a": "A growth-hormone gene from another salmon species, the Chinook salmon, so it grows to market size faster.",
   "d": [
-   "A disease-resistance gene from another salmon species, the Chinook salmon, so it survives in colder water.",
-   "A growth-hormone gene from another fish species, the rainbow trout, so it survives in colder water.",
-   "A disease-resistance gene from another fish species, the rainbow trout, so it grows to market size faster."
+   "A growth-hormone gene from another fish species, the rainbow trout, so it grows to market size faster.",
+   "A disease-resistance gene from another salmon species, the Chinook salmon, so it resists infection by sea lice.",
+   "A disease-resistance gene from another fish species, the rainbow trout, so it resists infection by sea lice."
   ]
  },
  "bio35-s3.0.1": {
-  "q": "What is step 2 of generating a DNA profile, and what does it mean?",
-  "a": "Extract the DNA, which means freeing it from the cells and separating it from everything else.",
+  "q": "Which step of generating a DNA profile (step 2) frees the DNA from the cells and separates it from everything else?",
+  "a": "Extract the DNA from the sample.",
   "d": [
-   "Extract the DNA, which means copying it many times so that there is enough to detect.",
-   "Extract the DNA, which means cutting it into pieces and sorting the pieces by size.",
-   "Extract the DNA, which means freeing it from the cells and joining it into a plasmid."
+   "Copy the DNA many times by PCR.",
+   "Cut the DNA into pieces with enzymes.",
+   "Sort the DNA pieces by size on a gel."
   ]
  },
  "bio35-s3.0.3": {
@@ -162,21 +162,21 @@
   ]
  },
  "bio35-s3.1.3": {
-  "q": "In step 2 of DNA extraction, which enzyme is used and what does it digest?",
-  "a": "A protease enzyme digests proteins, including the histones bound to the DNA, leaving the DNA free.",
+  "q": "In step 2 of DNA extraction, which enzyme digests the histones bound to the DNA to leave the DNA free, and what does it digest?",
+  "a": "A protease enzyme, which digests proteins.",
   "d": [
-   "A protease enzyme digests the phospholipid membranes, including the nuclear envelope, leaving the DNA free.",
-   "A nuclease enzyme digests proteins, including the histones bound to the DNA, leaving the DNA free.",
-   "A nuclease enzyme digests the phospholipid membranes, including the nuclear envelope, leaving the DNA free."
+   "A lipase enzyme, which digests lipids.",
+   "An amylase enzyme, which digests starch.",
+   "A nuclease enzyme, which digests nucleic acids."
   ]
  },
  "bio35-s3.1.4": {
   "q": "In step 3 of DNA extraction, why can the DNA be collected, and what does the salt do?",
   "a": "DNA is insoluble in cold ethanol, so it precipitates and can be collected; salt helps the DNA strands clump together.",
   "d": [
-   "DNA is insoluble in cold ethanol, so it precipitates and can be collected; salt helps the DNA strands separate from the proteins.",
+   "DNA is insoluble in cold ethanol, so it precipitates and can be collected; salt helps the DNA strands unwind into single strands.",
    "DNA is insoluble in cold water, so it precipitates and can be collected; salt helps the DNA strands clump together.",
-   "DNA is insoluble in cold water, so it precipitates and can be collected; salt helps the DNA strands separate from the proteins."
+   "DNA is insoluble in cold water, so it precipitates and can be collected; salt helps the DNA strands unwind into single strands."
   ]
  },
  "bio35-s3.2.0": {
@@ -184,8 +184,8 @@
   "a": "To break cell walls and give a large surface area.",
   "d": [
    "To break cell membranes and release the DNA directly.",
-   "To denature enzymes and stop the DNA being broken down.",
-   "To break the DNA strands and make the mixture smoother."
+   "To break cell membranes and give a large surface area.",
+   "To break cell walls and release the DNA directly."
   ]
  },
  "bio35-s3.2.2": {

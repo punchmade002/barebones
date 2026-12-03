@@ -3,18 +3,18 @@
   "q": "What is stage 3 of the usual cycle of science, and what happens in it?",
   "a": "Hypothesis: a proposed, testable explanation is put forward.",
   "d": [
-   "Hypothesis: a well-tested explanation is accepted as proved.",
-   "Question: a proposed, testable explanation is put forward.",
-   "Question: a well-tested explanation is accepted as proved."
+   "Prediction: a specific result expected if the hypothesis is correct is stated.",
+   "Experiment: a fair test is carried out to see what happens.",
+   "Conclusion: the results are used to decide whether the hypothesis is supported."
   ]
  },
  "bio1-s1.2.6": {
   "q": "What is stage 6 of the usual cycle of science, and what is done in it?",
   "a": "Collection and analysis of data: results are gathered and worked on to see what they show.",
   "d": [
-   "Collection and analysis of data: results are shared with other experts for independent checking.",
-   "Conclusion: results are gathered and worked on to see what they show.",
-   "Conclusion: results are shared with other experts for independent checking."
+   "Experiment: a fair test is carried out with the other variables controlled.",
+   "Prediction: a specific result expected if the hypothesis is correct is stated.",
+   "Conclusion: the results are used to decide whether the hypothesis is supported."
   ]
  },
  "bio1-s1.3.0": {
@@ -27,102 +27,102 @@
   ]
  },
  "bio1-s1.3.3": {
-  "q": "In peer review before publication in a scientific journal, who checks the work, and when?",
+  "q": "In peer review for a scientific journal, who checks the work, and at what point?",
   "a": "Other experts check the work before it is published.",
   "d": [
    "Other experts check the work after it is published.",
-   "The scientist's own team checks the work before it is published.",
-   "The scientist's own team checks the work after it is published."
+   "The journal's editor alone checks the work before it is published.",
+   "The journal's editor alone checks the work after it is published."
   ]
  },
  "bio1-s1.7.0": {
-  "q": "How do current knowledge and technology limit science, and what do microscopes show about this?",
-  "a": "Some questions cannot yet be investigated: cells needed microscopes to be observed, and the internal structure of organelles needed electron microscopes.",
+  "q": "Some questions cannot yet be investigated because of current knowledge and technology. What did cells and the internal structure of organelles each need in order to be observed?",
+  "a": "Cells needed microscopes to be observed, and the internal structure of organelles needed electron microscopes.",
   "d": [
-   "Some questions cannot yet be investigated: cells needed electron microscopes to be observed, and the internal structure of organelles needed microscopes.",
-   "Some questions are not worth investigating: cells needed microscopes to be observed, and the internal structure of organelles needed electron microscopes.",
-   "Some questions are not worth investigating: cells needed electron microscopes to be observed, and the internal structure of organelles needed microscopes."
+   "Cells needed electron microscopes to be observed, and the internal structure of organelles needed microscopes.",
+   "Cells needed only the naked eye to be observed, and the internal structure of organelles needed microscopes.",
+   "Both cells and the internal structure of organelles needed only microscopes to be observed."
   ]
  },
  "bio1-s1.7.1": {
-  "q": "Which limitation applies when the theory or assumption behind a hypothesis is false, and what follows?",
-  "a": "The basis of the investigation may be wrong, so the conclusions may be false too.",
+  "q": "If the theory or assumption behind a hypothesis is false, so that the basis of the investigation is wrong, what follows?",
+  "a": "The conclusions drawn from the results may be false too.",
   "d": [
-   "The basis of the investigation may be wrong, so the data may be misread too.",
-   "The experimental design may be poor, so the conclusions may be false too.",
-   "The experimental design may be poor, so the data may be misread too."
+   "The data collected will be false too.",
+   "The equipment will give faulty readings too.",
+   "No data can be collected at all."
   ]
  },
  "bio1-s1.7.2": {
   "q": "How does human error and interpretation limit the scientific method?",
   "a": "Data can be misread, and scientists can interpret the same results in different ways.",
   "d": [
-   "Data can be misread, and scientists must agree on how to interpret the same results.",
+   "Data can be misread, and scientists usually interpret the same results in the same way.",
    "Assumptions can be false, and scientists can interpret the same results in different ways.",
-   "Assumptions can be false, and scientists must agree on how to interpret the same results."
+   "Assumptions can be false, and scientists usually interpret the same results in the same way."
   ]
  },
  "bio1-s1.7.4": {
-  "q": "Why may laboratory results not apply to nature, and what does the drug example show?",
-  "a": "Laboratory conditions are simpler and more controlled, so a drug that works on cells in a dish may not work in a person.",
+  "q": "Laboratory conditions are simpler and more controlled than natural ones. What does the drug example show about applying laboratory results?",
+  "a": "A drug that works on cells in a dish may not work in a person.",
   "d": [
-   "Laboratory conditions are simpler and more controlled, so a drug that works on cells in a dish may work even better in a person.",
-   "Laboratory conditions are more complex and variable, so a drug that works on cells in a dish may not work in a person.",
-   "Laboratory conditions are more complex and variable, so a drug that works on cells in a dish may work even better in a person."
+   "A drug that works on cells in a dish may work even better in a person.",
+   "A drug that works in a person may not work on cells in a dish.",
+   "A drug that works on cells in a dish will also work in a person, since a person is made of cells."
   ]
  },
  "bio1-s1.8.0": {
-  "q": "How is a hypothesis defined, and what does it make that can be checked?",
+  "q": "How is a hypothesis defined, and how is it judged?",
   "a": "A proposed, testable explanation for an observation, which makes predictions that can be checked by experiment or observation.",
   "d": [
-   "A proposed, testable explanation for an observation, which has already been confirmed by experiment or observation.",
+   "A proposed, testable explanation for an observation, which is accepted once most scientists agree with it.",
    "A broad, well-tested explanation of many observations, which makes predictions that can be checked by experiment or observation.",
-   "A broad, well-tested explanation of many observations, which has already been confirmed by experiment or observation."
+   "A broad, well-tested explanation of many observations, which is accepted once most scientists agree with it."
   ]
  },
  "bio1-s1.9.0": {
-  "q": "How is a scientific theory defined, and what supports it?",
-  "a": "A broad, well-tested explanation of a wide range of observations, supported by many confirmed hypotheses and evidence from many independent sources.",
+  "q": "A scientific theory is a broad, well-tested explanation of a wide range of observations. What supports it?",
+  "a": "Many confirmed hypotheses and evidence from many independent sources.",
   "d": [
-   "A broad, well-tested explanation of a wide range of observations, supported by one successful experiment and findings from one research group.",
-   "A proposed, testable explanation for a single observation, supported by many confirmed hypotheses and evidence from many independent sources.",
-   "A proposed, testable explanation for a single observation, supported by one successful experiment and findings from one research group."
+   "A single confirmed hypothesis and evidence from one independent source.",
+   "Many confirmed hypotheses, all produced by one research group.",
+   "The agreement of most scientists, even where evidence from independent sources is limited."
   ]
  },
  "bio1-s2.1.0": {
   "q": "How do scientists mainly communicate, and what other routes do they use?",
   "a": "Mainly papers in scientific journals, plus conferences, review articles and shared online databases such as genome databases.",
   "d": [
-   "Mainly papers in scientific journals, plus textbooks, news reports and private company records such as sales databases.",
+   "Mainly papers in scientific journals, plus textbooks, news reports, social media posts and personal blogs by individual scientists.",
    "Mainly conferences, plus papers in scientific journals, review articles and shared online databases such as genome databases.",
-   "Mainly conferences, plus textbooks, news reports and private company records such as sales databases."
+   "Mainly conferences, plus textbooks, news reports, social media posts and personal blogs by individual scientists."
   ]
  },
  "bio2-s1.0.6": {
-  "q": "What makes an investigable question good: its focus, its variables, and the equipment and time it needs?",
-  "a": "It is specific, names one independent variable (the factor you change) and one dependent variable (the factor you measure), and can be done with available equipment in the time available.",
+  "q": "A good investigable question names one independent and one dependent variable. What else makes it good: its focus, and the equipment and time it needs?",
+  "a": "It is specific, and can be done with available equipment in the time available.",
   "d": [
-   "It is specific, names one independent variable (the factor you measure) and one dependent variable (the factor you change), and needs specialist equipment and as much time as is necessary.",
-   "It is broad, names one independent variable (the factor you measure) and one dependent variable (the factor you change), and can be done with available equipment in the time available.",
-   "It is broad, names one independent variable (the factor you change) and one dependent variable (the factor you measure), and needs specialist equipment and as much time as is necessary."
+   "It is specific, and can be done with the most precise equipment available, however long it takes.",
+   "It is broad, covering the whole topic, and can be done with available equipment in the time available.",
+   "It is broad, covering the whole topic, and can be done with the most precise equipment available, however long it takes."
   ]
  },
  "bio2-s1.1.1": {
-  "q": "What is a hypothesis in an investigation, and what does it explain?",
+  "q": "How is a hypothesis defined in an investigation, and what does it do?",
   "a": "A proposed, testable explanation based on existing scientific knowledge, which explains why something might happen.",
   "d": [
-   "A proposed, testable explanation based on existing scientific knowledge, which says what will happen in this particular experiment.",
-   "A specific statement of the result based on existing scientific knowledge, which explains why something might happen.",
-   "A specific statement of the result based on existing scientific knowledge, which says what will happen in this particular experiment."
+   "A proposed, testable explanation based on existing scientific knowledge, which states the exact result expected in this particular experiment.",
+   "A well-tested explanation based on many earlier experiments, which explains why something happens.",
+   "A well-tested explanation based on many earlier experiments, which states the exact result expected in this particular experiment."
   ]
  },
  "bio2-s1.1.3": {
   "q": "How is a prediction usually worded, and what does it say about the experiment?",
   "a": "A specific statement of the result expected if the hypothesis is correct, often written \"If ... then ...\", saying what will happen, not why.",
   "d": [
-   "A specific statement of the result expected if the hypothesis is correct, often written \"If ... then ...\", saying why it will happen, not what.",
-   "A specific statement of the result expected if the hypothesis is correct, often written \"Because ... so ...\", saying what will happen, not why.",
-   "A specific statement of the result expected if the hypothesis is correct, often written \"Because ... so ...\", saying why it will happen, not what."
+   "A specific statement of the reason for the result, often written \"Because ... so ...\", saying why it will happen, not what.",
+   "A question about the effect of the variable, often written \"Does ... affect ...?\", asking whether it will happen, not what.",
+   "A statement of the aim of the work, often written \"To investigate ...\", saying what is being tested, not what will happen."
   ]
  },
  "bio2-s2.0.0": {
@@ -138,63 +138,63 @@
   "q": "What is the independent variable, and what are examples of it?",
   "a": "The one variable the investigator deliberately changes, such as water bath temperature or sucrose solution concentration.",
   "d": [
-   "The one variable the investigator deliberately changes, such as oxygen volume released or percentage change in mass.",
-   "The one variable the investigator measures, such as water bath temperature or sucrose solution concentration.",
-   "The one variable the investigator measures, such as oxygen volume released or percentage change in mass."
+   "The one variable the investigator measures, such as oxygen volume released or percentage change in mass.",
+   "The variables the investigator keeps the same, such as pH or enzyme amount.",
+   "The variable the investigator does not control, such as room temperature or humidity."
   ]
  },
  "bio2-s2.0.2": {
   "q": "What is the dependent variable, and what are examples of it?",
   "a": "The variable that is measured because it is expected to change as a result, such as oxygen volume released per minute or percentage change in mass of potato cylinders.",
   "d": [
-   "The variable that is measured because it is expected to change as a result, such as water bath temperature or sucrose solution concentration.",
-   "The variable that is deliberately changed because it is expected to alter the result, such as oxygen volume released per minute or percentage change in mass of potato cylinders.",
-   "The variable that is deliberately changed because it is expected to alter the result, such as water bath temperature or sucrose solution concentration."
+   "The variable that is deliberately changed because it is expected to alter the result, such as water bath temperature or sucrose solution concentration.",
+   "The variables that are kept the same because they could otherwise alter the result, such as pH or enzyme amount.",
+   "The variable that is left uncontrolled because it is not expected to alter the result, such as room temperature or humidity."
   ]
  },
  "bio2-s2.0.3": {
-  "q": "What are controlled variables, and how is pH controlled in an enzyme rate investigation?",
-  "a": "All other variables that could affect the dependent variable, kept the same: pH (held with a buffer), substrate concentration and volume, enzyme amount and time of measurement.",
+  "q": "Controlled variables are all other variables that could affect the dependent variable, kept the same. How is pH controlled in an enzyme rate investigation?",
+  "a": "It is held with a buffer solution.",
   "d": [
-   "All other variables that could affect the dependent variable, kept the same: pH (held with a water bath), substrate concentration and volume, enzyme amount and time of measurement.",
-   "All variables that depend on the independent variable, measured each time: pH (held with a buffer), substrate concentration and volume, enzyme amount and time of measurement.",
-   "All variables that depend on the independent variable, measured each time: pH (held with a water bath), substrate concentration and volume, enzyme amount and time of measurement."
+   "It is held with a water bath.",
+   "It is held by using distilled water.",
+   "It is held by stirring the mixture."
   ]
  },
  "bio2-s2.1.0": {
   "q": "Which equipment holds temperature and pH constant, and why does each work?",
   "a": "A thermostatically controlled water bath or incubator for temperature, because it holds a set temperature; a buffer solution for pH, because a buffer resists changes in pH.",
   "d": [
-   "A thermostatically controlled water bath or incubator for temperature, because it holds a set temperature; distilled water for pH, because water has a neutral pH.",
-   "A Bunsen burner or hot plate for temperature, because it heats quickly and steadily; a buffer solution for pH, because a buffer resists changes in pH.",
-   "A Bunsen burner or hot plate for temperature, because it heats quickly and steadily; distilled water for pH, because water has a neutral pH."
+   "A thermostatically controlled water bath or incubator for temperature, because it holds a set temperature; distilled water for pH, because pure water keeps the pH at 7 whatever is added.",
+   "A Bunsen burner or hot plate for temperature, because it keeps the temperature steady once switched on; a buffer solution for pH, because a buffer resists changes in pH.",
+   "A Bunsen burner or hot plate for temperature, because it keeps the temperature steady once switched on; distilled water for pH, because pure water keeps the pH at 7 whatever is added."
   ]
  },
  "bio2-s2.1.1": {
-  "q": "What equipment gives each set-up the same volume, and why is it used?",
-  "a": "A graduated pipette, syringe or graduated cylinder, so each set-up gets the same amount.",
+  "q": "Which equipment is used to measure out the same volume for each set-up?",
+  "a": "A graduated pipette, syringe or graduated cylinder.",
   "d": [
-   "A graduated pipette, syringe or graduated cylinder, so each set-up reacts at the same speed.",
-   "A beaker, test tube or conical flask, so each set-up gets the same amount.",
-   "A beaker, test tube or conical flask, so each set-up reacts at the same speed."
+   "A beaker, test tube or conical flask.",
+   "A thermometer, stopwatch or balance.",
+   "A water bath, incubator or hot plate."
   ]
  },
  "bio2-s2.2.0": {
-  "q": "What is a fair test, and what can be concluded from it about the dependent variable?",
-  "a": "Only the independent variable is changed and all other variables are controlled, so any change in the dependent variable can be put down to the independent variable.",
+  "q": "In a fair test, only the independent variable is changed and all other variables are controlled. What can be concluded about the dependent variable?",
+  "a": "Any change in it can be put down to the independent variable.",
   "d": [
-   "Only the independent variable is changed and all other variables are controlled, so the results can be trusted because they are consistent when the investigation is repeated.",
-   "Every set-up is identical except that the factor tested is absent, so any change in the dependent variable can be put down to the independent variable.",
-   "Every set-up is identical except that the factor tested is absent, so the results can be trusted because they are consistent when the investigation is repeated."
+   "It will stay the same in every set-up.",
+   "Any change in it is caused by the controlled variables.",
+   "Any change in it is only due to random error."
   ]
  },
  "bio2-s2.2.1": {
-  "q": "What is a control experiment, and what does it provide?",
-  "a": "A set-up identical to the experiment except that the factor being tested is absent or not applied, giving a standard for comparison.",
+  "q": "A control experiment is a set-up identical to the experiment except that the factor being tested is absent or not applied. What does it provide?",
+  "a": "A standard for comparison with the results of the experiment.",
   "d": [
-   "A set-up identical to the experiment except that the factor being tested is absent or not applied, giving a repeat that shows consistent results.",
-   "A set-up identical to the experiment except that the factor being tested is at a higher value, giving a standard for comparison.",
-   "A set-up identical to the experiment except that the factor being tested is at a higher value, giving a repeat that shows consistent results."
+   "A repeat of the experiment that shows the results are consistent.",
+   "A check that the measuring instruments are accurate.",
+   "A way of removing the need to keep other variables constant."
   ]
  },
  "bio2-s2.2.2": {
@@ -202,26 +202,26 @@
   "a": "Boiled (denatured) enzyme, which shows that the enzyme, not the substrate breaking down on its own, causes the reaction.",
   "d": [
    "Boiled (denatured) enzyme, which shows that the substrate breaking down on its own, not the enzyme, causes the reaction.",
-   "Active enzyme kept on ice, which shows that the enzyme, not the substrate breaking down on its own, causes the reaction.",
-   "Active enzyme kept on ice, which shows that the substrate breaking down on its own, not the enzyme, causes the reaction."
+   "Double the amount of active enzyme, which shows that a higher enzyme concentration speeds up the reaction.",
+   "A different enzyme from another organism, which shows that any enzyme can cause the reaction."
   ]
  },
  "bio2-s2.2.3": {
-  "q": "What response is a negative control expected to give, and what are examples of one?",
-  "a": "A set-up expected to give no response, such as boiled enzyme or distilled water in place of the test solution.",
+  "q": "Which control set-up is expected to give no response, and what are examples of it?",
+  "a": "A negative control, such as boiled enzyme or distilled water in place of the test solution.",
   "d": [
-   "A set-up expected to give no response, such as active enzyme or a known positive solution in place of the test solution.",
-   "A set-up expected to give the maximum response, such as boiled enzyme or distilled water in place of the test solution.",
-   "A set-up expected to give the maximum response, such as active enzyme or a known positive solution in place of the test solution."
+   "A positive control, such as active enzyme or a known positive solution in place of the test solution.",
+   "A replicate, such as a second identical set-up containing the test solution.",
+   "A repeat, such as the whole experiment carried out again on another day."
   ]
  },
  "bio2-s2.5.0": {
   "q": "What is reliability, and what improves it?",
   "a": "How far results can be trusted because they are consistent when repeated, improved by replicates, repeats and a large sample size.",
   "d": [
-   "How far results can be trusted because they are consistent when repeated, improved by one careful measurement and a small sample group.",
+   "How far results can be trusted because they are consistent when repeated, improved by calibrating the instruments and using a more precise scale.",
    "How closely results match the true value of the quantity measured, improved by replicates, repeats and a large sample size.",
-   "How closely results match the true value of the quantity measured, improved by one careful measurement and a small sample group."
+   "How closely results match the true value of the quantity measured, improved by calibrating the instruments and using a more precise scale."
   ]
  }
 }

@@ -1,127 +1,227 @@
 {
-"bio12-s1.2.1": {"q": "What makes independent assortment random, and how many chromosome combinations can one person's gametes have?",
- "a": "Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 2²³, about 8.4 million, combinations.",
- "d": ["Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 2⁴⁶, about 70 trillion, combinations.",
-       "Which chromosome of each homologous pair enters a gamete is fixed by the other pairs, so one person can make 2²³, about 8.4 million, combinations.",
-       "Which chromosome of each homologous pair enters a gamete is fixed by the other pairs, so one person can make 2⁴⁶, about 70 trillion, combinations."]},
-"bio12-s1.2.4": {"q": "How do asexual organisms divide to make offspring, what are the offspring like, and what is their only source of genetic variation?",
- "a": "One parent, no gametes: cells divide by mitosis, so offspring are genetically identical clones, and their only source of variation is mutation.",
- "d": ["One parent, no gametes: cells divide by mitosis, so offspring are genetically identical clones, and their only source of variation is independent assortment.",
-       "One parent, no gametes: cells divide by meiosis, so offspring are genetically identical clones, and their only source of variation is mutation.",
-       "One parent, no gametes: cells divide by meiosis, so offspring are genetically identical clones, and their only source of variation is independent assortment."]},
-"bio12-s1.3.0": {"q": "What is a mutation, and which genetic material can it change?",
- "a": "A change in the DNA: in the base sequence of a gene, or in the structure or number of chromosomes.",
- "d": ["A change in the RNA: in the base sequence of a gene, or in the structure or number of chromosomes.",
-       "A change in the DNA: in the base sequence of a gene, or in the structure or number of ribosomes.",
-       "A change in the RNA: in the base sequence of a gene, or in the structure or number of ribosomes."]},
-"bio12-s2.0.0": {"q": "What is evolution, and over what timescale does it occur?",
- "a": "The change in the inherited characteristics of a population over many generations, which over long periods can produce new species.",
- "d": ["The change in the inherited characteristics of a population during one lifetime, which over long periods can produce new species.",
-       "The change in the inherited characteristics of an individual over many generations, which over long periods can produce new species.",
-       "The change in the inherited characteristics of an individual during one lifetime, which over long periods can produce new species."]},
-"bio12-s2.0.2": {"q": "What is an adaptation, and why can natural selection act on it?",
- "a": "An inherited feature that increases an organism's chance of surviving and reproducing, so it can be passed to offspring and selected.",
- "d": ["An inherited feature that increases an organism's body size and strength, so it can be passed to offspring and selected.",
-       "An acquired feature that increases an organism's chance of surviving and reproducing, so it can be passed to offspring and selected.",
-       "An acquired feature that increases an organism's body size and strength, so it can be passed to offspring and selected."]},
-"bio12-s2.1.0": {"q": "Which naturalist sailed around the world on HMS Beagle, and between which years?",
- "a": "Charles Darwin, an English naturalist, sailed around the world on HMS Beagle from 1831 to 1836.",
- "d": ["Charles Darwin, an English naturalist, sailed around the world on HMS Beagle from 1841 to 1846.",
-       "Alfred Russel Wallace, an English naturalist, sailed around the world on HMS Beagle from 1831 to 1836.",
-       "Alfred Russel Wallace, an English naturalist, sailed around the world on HMS Beagle from 1841 to 1846."]},
-"bio12-s2.2.1": {"q": "What did Thomas Malthus argue about population growth and what it outpaces?",
- "a": "Populations tend to grow faster than their food supply, so there is a struggle for existence.",
- "d": ["Populations tend to grow faster than their living space, so there is a struggle for existence.",
-       "Populations tend to grow slower than their food supply, so there is a struggle for existence.",
-       "Populations tend to grow slower than their living space, so there is a struggle for existence."]},
-"bio12-s2.2.3": {"q": "Which naturalist reached the same idea as Darwin independently, and where was he working?",
- "a": "Alfred Russel Wallace, working in the Malay Archipelago, reached the same idea independently and wrote to Darwin.",
- "d": ["Alfred Russel Wallace, working in the Galápagos Islands, reached the same idea independently and wrote to Darwin.",
-       "Charles Lyell, working in the Malay Archipelago, reached the same idea independently and wrote to Darwin.",
-       "Charles Lyell, working in the Galápagos Islands, reached the same idea independently and wrote to Darwin."]},
-"bio12-s2.3.0": {"q": "What is step 1 of natural selection, and what happens to population sizes?",
- "a": "Overproduction: organisms produce more offspring than can survive, yet population sizes stay fairly stable over time.",
- "d": ["Overproduction: organisms produce more offspring than can survive, so population sizes rise steadily over time.",
-       "Overproduction: organisms produce fewer offspring than can survive, yet population sizes stay fairly stable over time.",
-       "Overproduction: organisms produce fewer offspring than can survive, so population sizes rise steadily over time."]},
-"bio12-s2.3.1": {"q": "What is step 2 of natural selection: what is true of resources, and what happens to individuals?",
- "a": "Struggle for existence: food, water, space and mates are limited, so individuals compete and many die from predation, disease or harsh conditions before reproducing.",
- "d": ["Struggle for existence: food, water, space and mates are limited, so individuals compete and many die from mutation, inbreeding or old age before reproducing.",
-       "Struggle for existence: food, water, space and mates are unevenly spread, so individuals migrate and many die from predation, disease or harsh conditions before reproducing.",
-       "Struggle for existence: food, water, space and mates are unevenly spread, so individuals migrate and many die from mutation, inbreeding or old age before reproducing."]},
-"bio12-s2.3.2": {"q": "What is step 3 of natural selection, and where do the inherited differences between individuals come from?",
- "a": "Variation: individuals of a species differ, and many differences are inherited, arising from sexual reproduction and mutation.",
- "d": ["Variation: individuals of a species differ, and many differences are inherited, arising from asexual reproduction and mitosis.",
-       "Variation: individuals of a species differ, and few differences are inherited, arising from sexual reproduction and mutation.",
-       "Variation: individuals of a species differ, and few differences are inherited, arising from asexual reproduction and mitosis."]},
-"bio12-s2.3.3": {"q": "In survival of the fittest, what does fittest mean, and who coined the phrase?",
- "a": "Fittest means best adapted to the environment, with the greatest reproductive success; the phrase was coined by Herbert Spencer.",
- "d": ["Fittest means strongest and most aggressive, with the greatest reproductive success; the phrase was coined by Herbert Spencer.",
-       "Fittest means best adapted to the environment, with the greatest reproductive success; the phrase was coined by Thomas Malthus.",
-       "Fittest means strongest and most aggressive, with the greatest reproductive success; the phrase was coined by Thomas Malthus."]},
-"bio12-s2.3.4": {"q": "What is step 5 of natural selection: what do survivors pass on, and what happens to those alleles?",
- "a": "Inheritance: survivors pass favourable alleles to their offspring, so these alleles become more common in the next generation and less favourable ones become less common.",
- "d": ["Inheritance: survivors pass favourable alleles to their offspring, so these alleles appear in every individual of the next generation and less favourable ones disappear.",
-       "Inheritance: survivors pass characteristics acquired during life to their offspring, so these characteristics become more common in the next generation and less favourable ones become less common.",
-       "Inheritance: survivors pass characteristics acquired during life to their offspring, so these characteristics appear in every individual of the next generation and less favourable ones disappear."]},
-"bio12-s3.0.0": {"q": "What is a fossil, and what are examples of fossils?",
- "a": "The preserved remains or traces of an organism that lived long ago, for example bones, shells, teeth, footprints or impressions of leaves.",
- "d": ["The preserved remains or traces of an organism that lived long ago, for example crystals, pebbles, ripple marks, volcanic ash or layers of sediment.",
-       "The sediment that buried an organism that lived long ago, for example bones, shells, teeth, footprints or impressions of leaves.",
-       "The sediment that buried an organism that lived long ago, for example crystals, pebbles, ripple marks, volcanic ash or layers of sediment."]},
-"bio13-s1.0.0": {"q": "What is a catalyst, and what happens to it during the reaction?",
- "a": "A substance that speeds up a chemical reaction without being used up or permanently changed, so it can be used again and again.",
- "d": ["A substance that increases the yield of a chemical reaction without being used up or permanently changed, so it can be used again and again.",
-       "A substance that speeds up a chemical reaction and is used up in the process, so a fresh supply is needed for each reaction.",
-       "A substance that increases the yield of a chemical reaction and is used up in the process, so a fresh supply is needed for each reaction."]},
-"bio13-s1.0.2": {"q": "What is an enzyme, and where does it come from?",
- "a": "A biological catalyst: a catalyst made by a living cell.",
- "d": ["A biological catalyst: a catalyst taken in from food.",
-       "A biological reactant: a substrate made by a living cell.",
-       "A biological reactant: a substrate taken in from food."]},
-"bio13-s1.0.3": {"q": "What kind of molecule are almost all enzymes, and what decides what an enzyme can do?",
- "a": "Globular proteins, folded into a precise three-dimensional shape that decides what the enzyme can do.",
- "d": ["Fibrous proteins, folded into a precise three-dimensional shape that decides what the enzyme can do.",
-       "Globular proteins, built to a precise molecular size that decides what the enzyme can do.",
-       "Fibrous proteins, built to a precise molecular size that decides what the enzyme can do."]},
-"bio13-s1.0.4": {"q": "Where in a cell are enzymes made, and what gives the instructions for making them?",
- "a": "At ribosomes, following the instructions in a gene, the length of DNA that codes for the protein.",
- "d": ["At ribosomes, following the instructions in a chromosome, the whole DNA structure that codes for the protein.",
-       "At the Golgi apparatus, following the instructions in a gene, the length of DNA that codes for the protein.",
-       "At the Golgi apparatus, following the instructions in a chromosome, the whole DNA structure that codes for the protein."]},
-"bio13-s1.1.3": {"q": "Which two factors affect enzyme activity, and what happens to enzymes at high heat and at extremes of the second factor?",
- "a": "Temperature and pH affect enzyme activity, and heat and extremes of pH denature enzymes, changing their shape so they stop working.",
- "d": ["Temperature and light affect enzyme activity, and heat and strong light denature enzymes, changing their shape so they stop working.",
-       "Temperature and pH affect enzyme activity, and heat and extremes of pH use up enzymes, removing the molecules so they stop working.",
-       "Temperature and light affect enzyme activity, and heat and strong light use up enzymes, removing the molecules so they stop working."]},
-"bio13-s1.4.0": {"q": "In an enzyme reaction, what are the substrate and the products?",
- "a": "The substrate is the molecule an enzyme acts on; the products are the molecules made.",
- "d": ["The substrate is the region of the enzyme where binding occurs; the products are the molecules made.",
-       "The substrate is the molecule an enzyme acts on; the products are the molecules that bind the enzyme.",
-       "The substrate is the region of the enzyme where binding occurs; the products are the molecules that bind the enzyme."]},
-"bio13-s1.4.1": {"q": "In the catalase example, what is the substrate, what does it break down to, and what is the equation?",
- "a": "Its substrate is hydrogen peroxide, which it breaks down to water and oxygen: 2H₂O₂ → 2H₂O + O₂.",
- "d": ["Its substrate is hydrogen peroxide, which it breaks down to hydrogen and oxygen: 2H₂O₂ → 2H₂ + 2O₂.",
-       "Its substrate is water, which it breaks down to hydrogen and oxygen: 2H₂O → 2H₂ + O₂.",
-       "Its substrate is water, which it combines with oxygen to make hydrogen peroxide: 2H₂O + O₂ → 2H₂O₂."]},
-"bio13-s1.4.2": {"q": "What is the active site of an enzyme, where is it, and what happens there?",
- "a": "A small region of the enzyme, a pocket or groove on its surface, where the substrate binds and the reaction takes place.",
- "d": ["A small region of the enzyme, a pocket or groove on its surface, where the products bind and the enzyme is rebuilt.",
-       "A small region of the enzyme, a solid core buried deep inside, where the substrate binds and the reaction takes place.",
-       "A small region of the enzyme, a solid core buried deep inside, where the products bind and the enzyme is rebuilt."]},
-"bio13-s1.4.3": {"q": "How do the shape and chemical charges of the active site relate to the substrate?",
- "a": "Its shape and chemical charges are complementary to the substrate, so the two fit together like matching pieces.",
- "d": ["Its shape and chemical charges are identical to the substrate, so the two fit together like matching pieces.",
-       "Its shape and chemical charges are complementary to the substrate, so the active site binds any molecule of similar size.",
-       "Its shape and chemical charges are identical to the substrate, so the active site binds any molecule of similar size."]},
-"bio13-s1.5.0": {"q": "What happens in step 1 of enzyme action, and what complex forms?",
- "a": "The substrate collides with the enzyme and binds to the active site, forming an enzyme–substrate complex.",
- "d": ["The substrate collides with the enzyme and binds to the active site, forming an enzyme–product complex.",
-       "The substrate collides with the enzyme and reshapes the active site, forming an enzyme–substrate complex.",
-       "The substrate collides with the enzyme and reshapes the active site, forming an enzyme–product complex."]},
-"bio13-s1.5.4": {"q": "What happens in step 3 of enzyme action: how do the products relate to the active site, and what happens to them?",
- "a": "The products have a different shape, no longer fit the active site, and are released.",
- "d": ["The products have a different shape, no longer fit the active site, and are converted back into substrate.",
-       "The products have the same shape, still fit the active site, and are released.",
-       "The products have the same shape, still fit the active site, and are converted back into substrate."]}
+ "bio12-s1.2.1": {
+  "q": "Given that which chromosome of each pair enters a gamete is random and independent of the other pairs, how many chromosome combinations can one person make?",
+  "a": "Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 2²³, about 8.4 million, combinations.",
+  "d": [
+   "Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 2⁴⁶, about 70 trillion, combinations.",
+   "Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 46², about 2,100, combinations.",
+   "Which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 23², about 530, combinations."
+  ]
+ },
+ "bio12-s1.2.4": {
+  "q": "Asexual organisms have one parent and no gametes, and divide by mitosis to make genetically identical clones. What is their only source of genetic variation?",
+  "a": "Mutation, which creates new alleles in the cells of the one parent.",
+  "d": [
+   "Crossing over, which swaps alleles between the parent's matching chromosomes.",
+   "Independent assortment, which shuffles the parent's chromosomes into new combinations.",
+   "Random fertilisation, which joins alleles from different family lines."
+  ]
+ },
+ "bio12-s1.3.0": {
+  "q": "What is a mutation, and which genetic material can it change?",
+  "a": "A change in the DNA: in the base sequence of a gene, or in the structure or number of chromosomes.",
+  "d": [
+   "A change in the RNA: in the base sequence of a gene, or in the structure or number of chromosomes.",
+   "A change in the DNA: in the base sequence of a gene, or in the structure or number of ribosomes.",
+   "A change in the RNA: in the base sequence of a gene, or in the structure or number of ribosomes."
+  ]
+ },
+ "bio12-s2.0.0": {
+  "q": "What is evolution, and over what timescale does it occur?",
+  "a": "The change in the inherited characteristics of a population over many generations, which over long periods can produce new species.",
+  "d": [
+   "The change in the inherited characteristics of a community of different species over many generations, which over long periods can produce new species.",
+   "The change in the inherited characteristics of a population over a few generations, which over long periods can produce new species.",
+   "The change in the inherited characteristics of a community of different species over a few generations, which over long periods can produce new species."
+  ]
+ },
+ "bio12-s2.0.2": {
+  "q": "What is an adaptation, and why can natural selection act on it?",
+  "a": "An inherited feature that increases an organism's chance of surviving and reproducing, so it can be passed to offspring and selection can act on it.",
+  "d": [
+   "An inherited feature that increases an organism's body size and strength, so it can be passed to offspring and selection can act on it.",
+   "An acquired feature that increases an organism's chance of surviving and reproducing, so it cannot be passed to offspring and selection cannot act on it.",
+   "An acquired feature that increases an organism's body size and strength, so it cannot be passed to offspring and selection cannot act on it."
+  ]
+ },
+ "bio12-s2.1.0": {
+  "q": "Which naturalist sailed around the world on HMS Beagle, and between which years?",
+  "a": "Charles Darwin, an English naturalist, sailed around the world on HMS Beagle from 1831 to 1836.",
+  "d": [
+   "Charles Darwin, an English naturalist, sailed around the world on HMS Beagle from 1841 to 1846.",
+   "Alfred Russel Wallace, an English naturalist, sailed around the world on HMS Beagle from 1831 to 1836.",
+   "Alfred Russel Wallace, an English naturalist, sailed around the world on HMS Beagle from 1841 to 1846."
+  ]
+ },
+ "bio12-s2.2.1": {
+  "q": "What did Thomas Malthus argue that populations tend to grow faster than, leading to a struggle for existence?",
+  "a": "Populations tend to grow faster than their food supply, so there is a struggle for existence.",
+  "d": [
+   "Populations tend to grow faster than their living space, so there is a struggle for existence.",
+   "Populations tend to grow faster than their supply of mates, so there is a struggle for existence.",
+   "Populations tend to grow faster than their supply of water, so there is a struggle for existence."
+  ]
+ },
+ "bio12-s2.2.3": {
+  "q": "Which naturalist reached the same idea as Darwin independently, and where was he working?",
+  "a": "Alfred Russel Wallace, working in the Malay Archipelago, reached the same idea independently and wrote to Darwin.",
+  "d": [
+   "Alfred Russel Wallace, working in the Galápagos Islands, reached the same idea independently and wrote to Darwin.",
+   "Charles Lyell, working in the Malay Archipelago, reached the same idea independently and wrote to Darwin.",
+   "Charles Lyell, working in the Galápagos Islands, reached the same idea independently and wrote to Darwin."
+  ]
+ },
+ "bio12-s2.3.0": {
+  "q": "What is step 1 of natural selection, and what happens to population sizes despite it?",
+  "a": "Overproduction: organisms produce more offspring than can survive, and population sizes stay fairly stable over time.",
+  "d": [
+   "Overproduction: organisms produce more offspring than can survive, and population sizes rise steadily over time.",
+   "Overproduction: organisms produce more offspring than can survive, and population sizes fall steadily over time.",
+   "Overproduction: organisms produce more offspring than can survive, and population sizes swing wildly from year to year."
+  ]
+ },
+ "bio12-s2.3.1": {
+  "q": "What is step 2 of natural selection: what is true of resources, and what happens to individuals?",
+  "a": "Struggle for existence: food, water, space and mates are limited, so individuals compete and many die from predation, disease or harsh conditions before reproducing.",
+  "d": [
+   "Struggle for existence: food, water, space and mates are limited, so individuals compete and only a few die from predation, disease or harsh conditions before reproducing.",
+   "Struggle for existence: food, water, space and mates are unevenly spread, so individuals migrate and many die from predation, disease or harsh conditions before reproducing.",
+   "Struggle for existence: food, water, space and mates are unevenly spread, so individuals migrate and only a few die from predation, disease or harsh conditions before reproducing."
+  ]
+ },
+ "bio12-s2.3.2": {
+  "q": "What is step 3 of natural selection, and where do the inherited differences between individuals come from?",
+  "a": "Variation: individuals of a species differ, and many differences are inherited, arising from sexual reproduction and mutation.",
+  "d": [
+   "Variation: individuals of a species differ, and many differences are inherited, arising from asexual reproduction and mitosis.",
+   "Variation: individuals of a species differ, and few differences are inherited, arising from sexual reproduction and mutation.",
+   "Variation: individuals of a species differ, and few differences are inherited, arising from asexual reproduction and mitosis."
+  ]
+ },
+ "bio12-s2.3.3": {
+  "q": "In survival of the fittest, what does fittest mean, and who coined the phrase?",
+  "a": "Fittest means best adapted to the environment, with the greatest reproductive success; the phrase was coined by Herbert Spencer.",
+  "d": [
+   "Fittest means strongest and most aggressive, with the greatest reproductive success; the phrase was coined by Herbert Spencer.",
+   "Fittest means best adapted to the environment, with the greatest reproductive success; the phrase was coined by Thomas Malthus.",
+   "Fittest means strongest and most aggressive, with the greatest reproductive success; the phrase was coined by Thomas Malthus."
+  ]
+ },
+ "bio12-s2.3.4": {
+  "q": "What is step 5 of natural selection: what do survivors pass on, and what happens to those alleles?",
+  "a": "Inheritance: survivors pass favourable alleles to their offspring, so these alleles become more common in the next generation and less favourable ones become less common.",
+  "d": [
+   "Inheritance: survivors pass favourable alleles to their offspring, so these alleles stay equally common in the next generation and less favourable ones are unchanged.",
+   "Inheritance: survivors pass favourable alleles to their offspring, so these alleles appear in every individual of the next generation and less favourable ones disappear.",
+   "Inheritance: survivors pass favourable alleles to their offspring, so these alleles become less common in the next generation and less favourable ones become more common."
+  ]
+ },
+ "bio12-s3.0.0": {
+  "q": "What is a fossil, and what are examples of fossils?",
+  "a": "The preserved remains or traces of an organism that lived long ago, for example bones, shells, teeth, footprints or impressions of leaves.",
+  "d": [
+   "The sediment that buried an organism that lived long ago, for example sand, mud, silt, volcanic ash or layers of rock.",
+   "The dating of the rock layers around an organism that lived long ago, for example half-lives, isotope ratios, carbon-14 or radioactive decay.",
+   "The preserved remains or traces of an organism that lived recently, for example fresh bones, shells, teeth, hair or fur."
+  ]
+ },
+ "bio13-s1.0.0": {
+  "q": "What is a catalyst, and what happens to it during the reaction?",
+  "a": "A substance that speeds up a chemical reaction without being used up or permanently changed, so it can be used again and again.",
+  "d": [
+   "A substance that increases the yield of a chemical reaction without being used up or permanently changed, so it can be used again and again.",
+   "A substance that speeds up a chemical reaction and is used up in the process, so a fresh supply is needed for each reaction.",
+   "A substance that increases the yield of a chemical reaction and is used up in the process, so a fresh supply is needed for each reaction."
+  ]
+ },
+ "bio13-s1.0.2": {
+  "q": "What is an enzyme, and where does it come from?",
+  "a": "A biological catalyst: a catalyst made by a living cell.",
+  "d": [
+   "A biological catalyst: a catalyst taken in from food.",
+   "A biological reactant: a substrate made by a living cell.",
+   "A biological reactant: a substrate taken in from food."
+  ]
+ },
+ "bio13-s1.0.3": {
+  "q": "What kind of molecule are almost all enzymes, and what decides what an enzyme can do?",
+  "a": "Globular proteins, folded into a precise three-dimensional shape that decides what the enzyme can do.",
+  "d": [
+   "Fibrous proteins, folded into a precise three-dimensional shape that decides what the enzyme can do.",
+   "Globular proteins, built to a precise molecular size that decides what the enzyme can do.",
+   "Fibrous proteins, built to a precise molecular size that decides what the enzyme can do."
+  ]
+ },
+ "bio13-s1.0.4": {
+  "q": "Where in a cell are enzymes made, and what gives the instructions for making them?",
+  "a": "At ribosomes, following the instructions in a gene, the length of DNA that codes for the protein.",
+  "d": [
+   "At ribosomes, following the instructions in a chromosome, the whole DNA structure that codes for the protein.",
+   "At the Golgi apparatus, following the instructions in a gene, the length of DNA that codes for the protein.",
+   "At the Golgi apparatus, following the instructions in a chromosome, the whole DNA structure that codes for the protein."
+  ]
+ },
+ "bio13-s1.1.3": {
+  "q": "Which two factors affect enzyme activity, and what happens to enzymes at high heat and at extremes of the second factor?",
+  "a": "Temperature and pH affect enzyme activity, and heat and extremes of pH denature enzymes, changing their shape so they stop working.",
+  "d": [
+   "Temperature and light affect enzyme activity, and heat and strong light denature enzymes, changing their shape so they stop working.",
+   "Temperature and pH affect enzyme activity, and heat and extremes of pH use up enzymes, removing the molecules so they stop working.",
+   "Temperature and light affect enzyme activity, and heat and strong light use up enzymes, removing the molecules so they stop working."
+  ]
+ },
+ "bio13-s1.4.0": {
+  "q": "In an enzyme reaction, what are the substrate and the products?",
+  "a": "The substrate is the molecule an enzyme acts on; the products are the molecules made.",
+  "d": [
+   "The substrate is the molecule made; the products are the molecules an enzyme acts on.",
+   "The substrate is the region of the enzyme where binding occurs; the products are the molecules made.",
+   "The substrate is the region of the enzyme where binding occurs; the products are the molecules an enzyme acts on."
+  ]
+ },
+ "bio13-s1.4.1": {
+  "q": "In the catalase example, what is the substrate, what does it break down to, and what is the equation?",
+  "a": "Its substrate is hydrogen peroxide, which it breaks down to water and oxygen: 2H₂O₂ → 2H₂O + O₂.",
+  "d": [
+   "Its substrate is hydrogen peroxide, which it breaks down to hydrogen and oxygen: 2H₂O₂ → 2H₂ + 2O₂.",
+   "Its substrate is water, which it breaks down to hydrogen peroxide and hydrogen: 2H₂O → H₂O₂ + H₂.",
+   "Its substrate is water, which it breaks down to hydrogen and oxygen: 2H₂O → 2H₂ + O₂."
+  ]
+ },
+ "bio13-s1.4.2": {
+  "q": "What is the active site of an enzyme, where is it, and what happens there?",
+  "a": "A small region of the enzyme, a pocket or groove on its surface, where the substrate binds and the reaction takes place.",
+  "d": [
+   "A small region of the enzyme, a raised bump on its surface, where the products bind and the enzyme is rebuilt.",
+   "A small region of the enzyme, a pocket or groove on its surface, where the products bind and the enzyme is rebuilt.",
+   "A small region of the enzyme, a raised bump on its surface, where the substrate binds and the reaction takes place."
+  ]
+ },
+ "bio13-s1.4.3": {
+  "q": "How do the shape and chemical charges of the active site relate to the substrate?",
+  "a": "Its shape and chemical charges are complementary to the substrate, so the two fit together like matching pieces.",
+  "d": [
+   "Its shape and chemical charges are identical to the substrate, so the two stack on top of each other like matching coins.",
+   "Its shape and chemical charges are unrelated to the substrate, so the two meet only by chance.",
+   "Its shape and chemical charges are the same as the rest of the enzyme, so the substrate fits anywhere on the enzyme."
+  ]
+ },
+ "bio13-s1.5.0": {
+  "q": "What happens in step 1 of enzyme action, and what complex forms?",
+  "a": "The substrate collides with the enzyme and binds to the active site, forming an enzyme–substrate complex.",
+  "d": [
+   "The products collide with the enzyme and bind to the active site, forming an enzyme–product complex.",
+   "The substrate collides with the enzyme and binds to the enzyme's outer surface, forming an enzyme–substrate complex.",
+   "The products collide with the enzyme and bind to the enzyme's outer surface, forming an enzyme–product complex."
+  ]
+ },
+ "bio13-s1.5.4": {
+  "q": "What happens in step 3 of enzyme action: how do the products relate to the active site, and what happens to them?",
+  "a": "The products have a different shape, no longer fit the active site, and are released.",
+  "d": [
+   "The products have the same shape, still fit the active site, and stay bound.",
+   "The products have a different shape, no longer fit the active site, and are converted back into substrate.",
+   "The products have the same shape, still fit the active site, and are converted back into substrate."
+  ]
+ }
 }

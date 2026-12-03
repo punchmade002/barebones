@@ -18,21 +18,21 @@
   ]
  },
  "bio20-s2.3.5": {
-  "q": "Which hormone product makes cuttings form roots, so that new plants can be grown from them?",
-  "a": "Auxin rooting powder, which lets new plants be grown from the cuttings.",
+  "q": "Which plant hormone, used as a rooting powder, makes cuttings form roots so that new plants can be grown from them?",
+  "a": "Auxin rooting powder.",
   "d": [
-   "Ethene rooting powder, which lets new plants be grown from the cuttings.",
-   "Progesterone rooting powder, which lets new plants be grown from the cuttings.",
-   "Bovine somatotropin rooting powder, which lets new plants be grown from the cuttings."
+   "Ethene rooting powder.",
+   "Gibberellin rooting powder.",
+   "Cytokinin rooting powder."
   ]
  },
  "bio20-s2.3.6": {
-  "q": "Which gas ripens bananas in storage after transport, and why is this done?",
-  "a": "Ethene gas, so fruit can be shipped unripe and ripened when needed.",
+  "q": "Which gas is used to ripen bananas in storage, so fruit can be shipped unripe and ripened when needed?",
+  "a": "Ethene gas.",
   "d": [
-   "Ethene gas, so fruit can be shipped ripe and stored for months.",
-   "Nitrogen gas, so fruit can be shipped unripe and ripened when needed.",
-   "Nitrogen gas, so fruit can be shipped ripe and stored for months."
+   "Ethane gas.",
+   "Carbon dioxide gas.",
+   "Nitrogen gas."
   ]
  },
  "bio21-s1.7.0": {
@@ -40,21 +40,21 @@
   "a": "They deter grazing animals by making the plant painful to eat, as in holly leaves, brambles and cacti.",
   "d": [
    "They deter grazing animals by making the plant painful to eat, as in nettles, brambles and cacti.",
-   "They stop water loss by forming a waterproof layer on the surface, as in holly leaves, brambles and cacti.",
-   "They stop water loss by forming a waterproof layer on the surface, as in nettles, brambles and cacti."
+   "They block pathogens by forming a tough barrier microbes cannot cross, as in holly leaves, brambles and cacti.",
+   "They block pathogens by forming a tough barrier microbes cannot cross, as in nettles, brambles and cacti."
   ]
  },
  "bio21-s2.0.1": {
-  "q": "Which conditions do enzymes work best within, and what happens when they drift outside that range?",
-  "a": "Enzymes work best within a narrow range of temperature and pH, so a drift outside that range slows or stops reactions.",
+  "q": "Enzymes work best only within a narrow range of which conditions, so a drift outside that range slows or stops reactions?",
+  "a": "Temperature and pH.",
   "d": [
-   "Enzymes work best within a narrow range of temperature and pH, so a drift outside that range speeds up reactions.",
-   "Enzymes work best within a narrow range of temperature and light, so a drift outside that range slows or stops reactions.",
-   "Enzymes work best within a narrow range of temperature and light, so a drift outside that range speeds up reactions."
+   "Temperature and light.",
+   "Light and humidity.",
+   "pH and oxygen level."
   ]
  },
  "bio21-s2.0.b": {
-  "q": "What is homeostasis, and which fluids make up the internal environment it keeps steady?",
+  "q": "What is homeostasis, and what is meant by the internal environment?",
   "a": "Keeping a relatively constant internal environment despite changes in conditions, where the internal environment is the tissue fluid and blood around the cells.",
   "d": [
    "Keeping a relatively constant internal environment despite changes in conditions, where the internal environment is the cytoplasm and organelles inside the cells.",
@@ -67,8 +67,8 @@
   "a": "An organism or agent that causes disease in its host, the organism it lives in or on.",
   "d": [
    "An organism or agent that causes disease in its host, the organism that carries it between people.",
-   "An organism or agent that is harmless to its host, the organism it lives in or on.",
-   "An organism or agent that is harmless to its host, the organism that carries it between people."
+   "Any bacterium or fungus, whether or not it harms its host, the organism it lives in or on.",
+   "Any bacterium or fungus, whether or not it harms its host, the organism that carries it between people."
   ]
  },
  "bio22-s2.0.0": {
@@ -81,21 +81,21 @@
   ]
  },
  "bio22-s2.0.1": {
-  "q": "What do the body's own cells carry on their surface, and why are foreign cells attacked?",
-  "a": "Their own marker molecules, which the immune system normally ignores, so foreign cells, which lack these markers, are attacked.",
+  "q": "The immune system normally ignores the body's own cells, so foreign cells that lack the body's markers are attacked. What do the body's own cells carry on their surface?",
+  "a": "Their own marker molecules.",
   "d": [
-   "Their own marker molecules, which the immune system normally ignores, so foreign cells, which carry too many of them, are attacked.",
-   "Their own antibody molecules, which the immune system normally ignores, so foreign cells, which lack these antibodies, are attacked.",
-   "Their own antibody molecules, which the immune system normally ignores, so foreign cells, which carry too many of them, are attacked."
+   "Their own antibodies.",
+   "Their own complement proteins.",
+   "Their own cytokines."
   ]
  },
  "bio22-s2.6.0": {
-  "q": "What is an antigen, what is it usually made of, where is it found, and how does the immune system treat it?",
-  "a": "A molecule, usually a protein or polysaccharide on the surface of a pathogen or on its toxin, that the immune system recognises as foreign.",
+  "q": "An antigen is a molecule that the immune system recognises as foreign. What is it usually made of, and where is it found?",
+  "a": "A protein or polysaccharide on the surface of a pathogen or on a toxin it releases.",
   "d": [
-   "A molecule, usually a protein or polysaccharide inside the cytoplasm of a pathogen or inside its toxin, that the immune system makes to destroy it.",
-   "A molecule, usually a lipid or vitamin on the surface of a pathogen or on its toxin, that the immune system makes to destroy it.",
-   "A molecule, usually a lipid or vitamin inside the cytoplasm of a pathogen or inside its toxin, that the immune system recognises as foreign."
+   "A lipid or vitamin on the surface of a pathogen or on a toxin it releases.",
+   "A protein or polysaccharide inside the cytoplasm of a pathogen or inside a toxin it releases.",
+   "A lipid or vitamin inside the cytoplasm of a pathogen or inside a toxin it releases."
   ]
  },
  "bio22-s2.7.0": {
@@ -121,17 +121,17 @@
   "a": "They stimulate the matching killer T cells to divide.",
   "d": [
    "They turn the matching killer T cells into plasma cells.",
-   "They switch off the matching killer T cells.",
+   "They stimulate the matching killer T cells to engulf the pathogens.",
    "They stimulate the matching killer T cells to make antibodies."
   ]
  },
  "bio22-s2.13.0": {
-  "q": "What do killer T cells of the clone do on binding body cells that display the antigen?",
-  "a": "They kill those cells, destroying the pathogens inside before they can multiply.",
+  "q": "Killer T cells of the clone bind to body cells displaying the antigen, destroying the pathogens inside before they can multiply. What do they do to those cells?",
+  "a": "They kill those cells directly.",
   "d": [
-   "They kill those cells, switching off the response before healthy tissue is damaged.",
-   "They engulf those cells, destroying the pathogens inside before they can multiply.",
-   "They engulf those cells, switching off the response before healthy tissue is damaged."
+   "They engulf those cells whole.",
+   "They coat those cells in antibodies.",
+   "They make those cells divide."
   ]
  },
  "bio22-s3.0.0": {
@@ -147,9 +147,9 @@
   "q": "What is given to the person in passive immunity, and how much of the work does their own immune system do?",
   "a": "Ready-made antibodies from another person or animal are given to the person, so their own immune system does none of the work.",
   "d": [
-   "Ready-made antibodies from another person or animal are given to the person, so their own immune system does most of the work.",
-   "Weakened antigens from another person or animal are given to the person, so their own immune system does none of the work.",
-   "Weakened antigens from another person or animal are given to the person, so their own immune system does most of the work."
+   "A weakened form of the pathogen is given to the person, so their own immune system does most of the work.",
+   "Ready-made antibodies from another person or animal are given to the person, so their own immune system must still make memory cells.",
+   "Weakened antigens from another person or animal are given to the person, so their own immune system makes antibodies and memory cells."
   ]
  },
  "bio22-s3.2.0": {
@@ -166,8 +166,8 @@
   "a": "Proteins on the capsid or envelope bind to specific receptor proteins on the host cell membrane.",
   "d": [
    "Proteins on the capsid or envelope bind to specific ribosomes in the host cell cytoplasm.",
-   "Strands of viral nucleic acid inside the capsid bind to specific receptor proteins on the host cell membrane.",
-   "Strands of viral nucleic acid inside the capsid bind to specific ribosomes in the host cell cytoplasm."
+   "Enzymes on the capsid or envelope bind to specific receptor proteins on the host cell membrane.",
+   "Enzymes on the capsid or envelope bind to specific ribosomes in the host cell cytoplasm."
   ]
  },
  "bio22-s4.1.2": {
@@ -175,8 +175,8 @@
   "a": "It injects only its nucleic acid through the bacterial wall, leaving the empty coat outside.",
   "d": [
    "It injects only its capsid proteins through the bacterial wall, leaving the nucleic acid outside.",
-   "It enters whole by endocytosis, with the bacterial membrane folding in around it.",
-   "It fuses its envelope with the bacterial membrane, leaving the empty coat outside."
+   "It injects only its enzymes through the bacterial wall, leaving the nucleic acid and coat outside.",
+   "It injects only its envelope through the bacterial wall, leaving the nucleic acid and capsid outside."
   ]
  },
  "bio22-s4.2.0": {
@@ -189,7 +189,7 @@
   ]
  },
  "bio22-s4.2.2": {
-  "q": "How do new virus particles form in stage 5, assembly, and roughly how many per cell?",
+  "q": "How do new virus particles form in stage 5, and roughly how many per cell?",
   "a": "New nucleic acid and capsid proteins come together to form many new virus particles, often hundreds per cell.",
   "d": [
    "New nucleic acid and capsid proteins come together to form a few new virus particles, often two or four per cell.",
@@ -198,12 +198,12 @@
   ]
  },
  "bio22-s4.2.3": {
-  "q": "How are new viruses released in stage 6, and which viruses bud through the membrane?",
-  "a": "Either the cell bursts (lysis), releasing all the viruses at once and killing it, or enveloped viruses bud out through the membrane, taking a piece of it as their envelope.",
+  "q": "In stage 6, release, the cell either bursts (lysis) or viruses bud through the membrane. Which viruses bud, and what do they take from the membrane?",
+  "a": "Enveloped viruses, which take a piece of the membrane as their envelope.",
   "d": [
-   "Either the cell bursts (lysis), releasing a few viruses at a time while it survives, or enveloped viruses bud out through the membrane, taking a piece of it as their envelope.",
-   "Either the cell bursts (lysis), releasing all the viruses at once and killing it, or non-enveloped viruses bud out through the membrane, taking a piece of it as their capsid.",
-   "Either the cell bursts (lysis), releasing a few viruses at a time while it survives, or non-enveloped viruses bud out through the membrane, taking a piece of it as their capsid."
+   "Non-enveloped viruses, which take a piece of the membrane as their capsid.",
+   "Bacteriophages, which take a piece of the bacterial wall as their coat.",
+   "Enveloped viruses, which take a droplet of cytoplasm as their envelope."
   ]
  },
  "bio24-s1.0.0": {
@@ -219,9 +219,9 @@
   "q": "Which of the flower, seed and fruit exists before fertilisation, and why?",
   "a": "The flower, because the seed and fruit develop from flower parts afterwards.",
   "d": [
-   "The flower, because the seed and fruit develop from the stem and roots afterwards.",
    "The seed, because the flower and fruit develop from seed parts afterwards.",
-   "The seed, because the flower and fruit develop from the stem and roots afterwards."
+   "The fruit, because the flower and seed develop from fruit parts afterwards.",
+   "All three, because the flower, seed and fruit all develop together at the start."
   ]
  }
 }

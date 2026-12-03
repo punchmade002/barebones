@@ -1,127 +1,227 @@
 {
-"bio11-s8.7.3": {"q": "What phenotype ratio does a dihybrid test cross give, and why does it come out that way?",
- "a": "1 round yellow : 1 round green : 1 wrinkled yellow : 1 wrinkled green (25% each), because each of the four gametes has a 1/4 chance.",
- "d": ["9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green (56%, 19%, 19%, 6%), because each of the four gametes has a 1/4 chance.",
-       "1 round yellow : 1 round green : 1 wrinkled yellow : 1 wrinkled green (25% each), because the recessive parent makes four equally likely gametes.",
-       "9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green (56%, 19%, 19%, 6%), because the recessive parent makes four equally likely gametes."]},
-"bio11-s9.0.3": {"q": "How are linked genotypes written, and what does AB/ab mean?",
- "a": "Alleles on the same chromosome are written together, with a slash separating the pair. AB/ab means one chromosome carries A and B and its homologue carries a and b.",
- "d": ["Alleles on the same chromosome are written together, with a slash separating the pair. AB/ab means one chromosome carries A and a and its homologue carries B and b.",
-       "Alleles of the same gene are written together, with a slash separating the genes. AB/ab means one chromosome carries A and B and its homologue carries a and b.",
-       "Alleles of the same gene are written together, with a slash separating the genes. AB/ab means one chromosome carries A and a and its homologue carries B and b."]},
-"bio11-s9.1.2": {"q": "Which gametes does a linked double heterozygote AB/ab produce, and in what proportions?",
- "a": "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, AB and ab, in equal numbers.",
- "d": ["A double heterozygote with linked genes, AB/ab, produces only two types of gamete, Aa and Bb, in equal numbers.",
-       "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, AB and ab, in a 3 : 1 ratio.",
-       "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, Aa and Bb, in a 3 : 1 ratio."]},
-"bio11-s9.1.4": {"q": "Compared with unlinked genes, which combinations of traits do offspring show when genes are linked?",
- "a": "Mostly the parental combinations of traits appear, while the new combinations seen with unlinked genes are missing or rare.",
- "d": ["Mostly the new combinations of traits appear, while the parental combinations seen with unlinked genes are missing or rare.",
-       "Mostly the parental combinations of traits appear, while the new combinations seen with unlinked genes are just as common.",
-       "Mostly the new combinations of traits appear, while the parental combinations seen with unlinked genes are just as common."]},
-"bio11-s9.5.0": {"q": "A dihybrid cross gives offspring showing mainly the parental combinations. What does this suggest about the two genes?",
- "a": "It suggests that the two genes are linked.",
- "d": ["It suggests that the two genes assort independently.",
-       "It suggests that the two genes are both homozygous.",
-       "It suggests that the two genes are alleles of one gene."]},
-"bio11-s10.0.0": {"q": "How many chromosomes does a human body cell have, and which of them are autosomes and which are sex chromosomes?",
- "a": "46 chromosomes in 23 pairs: 22 pairs of autosomes, which are the same in both sexes, and one pair of sex chromosomes.",
- "d": ["48 chromosomes in 24 pairs: 23 pairs of autosomes, which are the same in both sexes, and one pair of sex chromosomes.",
-       "46 chromosomes in 23 pairs: 22 pairs of autosomes, which decide the person's sex, and one pair of sex chromosomes.",
-       "48 chromosomes in 24 pairs: 23 pairs of autosomes, which decide the person's sex, and one pair of sex chromosomes."]},
-"bio11-s10.0.1": {"q": "Which sex chromosomes do females and males have, and which cells carry this pair?",
- "a": "Females have two X chromosomes (XX); males have one X and one Y (XY). Every body cell carries this pair, not just the gametes.",
- "d": ["Females have one X and one Y (XY); males have two X chromosomes (XX). Every body cell carries this pair, not just the gametes.",
-       "Females have two X chromosomes (XX); males have one X and one Y (XY). Only the gametes carry this pair, not the other body cells.",
-       "Females have one X and one Y (XY); males have two X chromosomes (XX). Only the gametes carry this pair, not the other body cells."]},
-"bio11-s10.0.3": {"q": "How does the human Y chromosome compare with the X in size and gene number, and what are its genes mostly for?",
- "a": "The Y is much smaller and carries well under 100 genes, most of them concerned with male development and sperm production.",
- "d": ["The Y is much larger and carries over 800 genes, most of them concerned with male development and sperm production.",
-       "The Y is much larger and carries well under 100 genes, most of them concerned with general body growth and repair.",
-       "The Y is much smaller and carries over 800 genes, most of them concerned with general body growth and repair."]},
-"bio11-s10.1.2": {"q": "Which sex chromosomes do a man's sperm carry, in what numbers, and why?",
- "a": "A man's sperm carry either an X (23,X) or a Y (23,Y), in equal numbers, because the X and Y separate into different cells in meiosis.",
- "d": ["A man's sperm carry both an X and a Y (46,XY), with more X than Y, because the X and Y separate into different cells in meiosis.",
-       "A man's sperm carry both an X and a Y (46,XY), in equal numbers, because the X and Y separate into different cells in mitosis.",
-       "A man's sperm carry either an X (23,X) or a Y (23,Y), with more X than Y, because the X and Y separate into different cells in mitosis."]},
-"bio11-s10.2.0": {"q": "When is the sex of a child decided, by which gamete, and which sperm gives a girl?",
- "a": "The sex of a child is decided at fertilisation by the sperm: an X-carrying sperm gives a girl (XX); a Y-carrying sperm gives a boy (XY).",
- "d": ["The sex of a child is decided at fertilisation by the sperm: an X-carrying sperm gives a boy (XY); a Y-carrying sperm gives a girl (XX).",
-       "The sex of a child is decided at implantation by the sperm: an X-carrying sperm gives a girl (XX); a Y-carrying sperm gives a boy (XY).",
-       "The sex of a child is decided at implantation by the sperm: an X-carrying sperm gives a boy (XY); a Y-carrying sperm gives a girl (XX)."]},
-"bio11-s11.0.0": {"q": "On which chromosome are almost all sex-linked genes found, and why?",
- "a": "Sex-linked genes are almost all on the X chromosome (X-linked), because the Y carries very few genes.",
- "d": ["Sex-linked genes are almost all on the Y chromosome (Y-linked), because the X carries very few genes.",
-       "Sex-linked genes are almost all on the X chromosome (X-linked), because the Y is much larger than the X.",
-       "Sex-linked genes are almost all on the Y chromosome (Y-linked), because the Y is much larger than the X."]},
-"bio11-s11.0.1": {"q": "Where is the gene for a sex-linked trait, and why do males have no second copy of an X-linked gene?",
- "a": "A sex-linked trait is controlled by a gene on a sex chromosome. The Y has no matching allele for most X-linked genes, so males have no second copy to pair with.",
- "d": ["A sex-linked trait is controlled by a gene in the mitochondria. The Y has no matching allele for most X-linked genes, so males have no second copy to pair with.",
-       "A sex-linked trait is controlled by a gene on a sex chromosome. The Y has a matching allele for most X-linked genes, so males always have a second copy to pair with.",
-       "A sex-linked trait is controlled by a gene in the mitochondria. The Y has a matching allele for most X-linked genes, so males always have a second copy to pair with."]},
-"bio11-s11.0.2": {"q": "Who has two copies of each X-linked gene, and what genotypes can they therefore have?",
- "a": "Females (XX) have two copies of each X-linked gene, so they can be homozygous (two identical alleles) or heterozygous (two different alleles).",
- "d": ["Males (XY) have two copies of each X-linked gene, so they can be homozygous (two identical alleles) or heterozygous (two different alleles).",
-       "Females (XX) have two copies of each X-linked gene, so they can be homozygous (two different alleles) or heterozygous (two identical alleles).",
-       "Males (XY) have two copies of each X-linked gene, so they can be homozygous (two different alleles) or heterozygous (two identical alleles)."]},
-"bio11-s11.0.3": {"q": "Why is a heterozygous female with one recessive X-linked allele a carrier who does not show the trait?",
- "a": "Her dominant allele masks the recessive allele, so she carries it but does not show the trait.",
- "d": ["The Y chromosome masks the recessive allele, so she carries it but does not show the trait.",
-       "The recessive allele is switched off in every body cell, so she carries it but does not show the trait.",
-       "The recessive allele sits on her autosomes where it is not expressed, so she carries it but does not show the trait."]},
-"bio11-s11.0.4": {"q": "How many copies of an X-linked gene do males have, and what happens to the allele on their X?",
- "a": "Males (XY) have only one copy, so whatever allele their single X carries is expressed, with no second allele to mask it.",
- "d": ["Females (XX) have only one copy, so whatever allele their single X carries is expressed, with no second allele to mask it.",
-       "Males (XY) have only one copy, so a recessive allele on their X is masked by the dominant allele on their Y.",
-       "Females (XX) have only one copy, so a recessive allele on their X is masked by the dominant allele on their Y."]},
-"bio11-s11.1.0": {"q": "Which sex chromosome does a father pass to his daughters, and which to his sons?",
- "a": "A father passes his X to all his daughters and his Y to all his sons.",
- "d": ["A father passes his Y to all his daughters and his X to all his sons.",
-       "A father passes his X to half his daughters and his Y to half his sons.",
-       "A father passes his Y to half his daughters and his X to half his sons."]},
-"bio11-s11.1.2": {"q": "Which children of an X-linked affected father are at least carriers, and why?",
- "a": "All his daughters are at least carriers, because each receives his X with the recessive allele.",
- "d": ["All his daughters are at least carriers, because each receives his Y with the recessive allele.",
-       "All his sons are at least carriers, because each receives his X with the recessive allele.",
-       "All his sons are at least carriers, because each receives his Y with the recessive allele."]},
-"bio11-s11.2.0": {"q": "How are X-linked alleles written in genotypes, and why is the Y written differently?",
- "a": "Write the allele as a superscript on the X, and the Y with no allele, because the Y has no matching allele for these genes.",
- "d": ["Write the allele as a superscript on the X, and the Y with no allele, because males express only recessive alleles.",
-       "Write the allele as a superscript on both the X and the Y, because the Y has a matching allele for these genes.",
-       "Write the allele as a superscript on both the X and the Y, because males express only recessive alleles."]},
-"bio11-s11.8.1": {"q": "In a haemophilia cross, what are the parents' genotypes for a mother with two normal alleles and an affected father?",
- "a": "Parents' genotypes: normal female XᴴXᴴ × affected male XʰY.",
- "d": ["Parents' genotypes: normal female XᴴXʰ × affected male XʰY.",
-       "Parents' genotypes: normal female XᴴXᴴ × affected male XʰXʰ.",
-       "Parents' genotypes: normal female XᴴXʰ × affected male XʰXʰ."]},
-"bio11-s11.8.2": {"q": "In the haemophilia cross of normal female XᴴXᴴ and affected male XʰY, which gametes does each parent make?",
- "a": "Gametes: normal female Xᴴ × affected male Xʰ, Y.",
- "d": ["Gametes: normal female Xᴴ, Xʰ × affected male Xʰ, Y.",
-       "Gametes: normal female Xᴴ × affected male Xᴴ, Y.",
-       "Gametes: normal female Xᴴ, Xʰ × affected male Xᴴ, Y."]},
-"bio11-s11.9.1": {"q": "In a colour-blindness cross, what are the parents' genotypes for a carrier mother and a colour-blind father?",
- "a": "Parents' genotypes: carrier female XᴮXᵇ × colour-blind male XᵇY.",
- "d": ["Parents' genotypes: carrier female XᴮXᴮ × colour-blind male XᵇY.",
-       "Parents' genotypes: carrier female XᴮXᵇ × colour-blind male XᵇXᵇ.",
-       "Parents' genotypes: carrier female XᴮXᴮ × colour-blind male XᵇXᵇ."]},
-"bio11-s11.9.2": {"q": "Which gametes do a carrier female and a colour-blind male make in a colour-blindness cross?",
- "a": "Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᵇ, Y.",
- "d": ["Gametes: carrier female Xᴮ × colour-blind male Xᵇ, Y.",
-       "Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᴮ, Y.",
-       "Gametes: carrier female Xᴮ × colour-blind male Xᴮ, Y."]},
-"bio11-s11.9.3": {"q": "What offspring and ratio does a carrier female × colour-blind male cross give?",
- "a": "XᴮXᵇ (carrier female), XᵇXᵇ (colour-blind female), XᴮY (normal male), XᵇY (colour-blind male), 1 : 1 : 1 : 1.",
- "d": ["XᴮXᵇ (carrier female), XᵇXᵇ (colour-blind female), XᴮY (normal male), XᵇY (colour-blind male), 2 : 1 : 2 : 1.",
-       "XᴮXᵇ (carrier female), XᴮXᴮ (normal female), XᴮY (normal male), XᵇY (colour-blind male), 1 : 1 : 1 : 1.",
-       "XᴮXᵇ (carrier female), XᴮXᴮ (normal female), XᴮY (normal male), XᵇY (colour-blind male), 2 : 1 : 2 : 1."]},
-"bio12-s1.0.0": {"q": "What is variation, and what are some examples of it?",
- "a": "Variation is the differences between individuals of the same species, such as in height, eye colour, blood group or resistance to a disease.",
- "d": ["Variation is the differences between individuals of different species, such as in height, eye colour, blood group or resistance to a disease.",
-       "Variation is the differences between individuals of the same species, such as in the genetic code, DNA base pairing or cell structure.",
-       "Variation is the differences between individuals of different species, such as in the genetic code, DNA base pairing or cell structure."]},
-"bio12-s1.0.1": {"q": "What causes genetic (inherited) variation, and can it be passed to offspring?",
- "a": "Genetic (inherited) variation is caused by differences in alleles and genes, so it can be passed to offspring in the DNA.",
- "d": ["Genetic (inherited) variation is caused by the conditions an organism lives in, so it can be passed to offspring in the DNA.",
-       "Genetic (inherited) variation is caused by differences in alleles and genes, so it can be passed to offspring only if the parent shows it.",
-       "Genetic (inherited) variation is caused by the conditions an organism lives in, so it can be passed to offspring only if the parent shows it."]}
+ "bio11-s8.7.3": {
+  "q": "A dihybrid test cross gives four equally likely gametes from the heterozygous parent and only ry from the recessive parent. What phenotype ratio results?",
+  "a": "1 round yellow : 1 round green : 1 wrinkled yellow : 1 wrinkled green (25% each).",
+  "d": [
+   "9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green (56%, 19%, 19%, 6%).",
+   "3 round yellow : 1 round green : 3 wrinkled yellow : 1 wrinkled green (37.5%, 12.5%, 37.5%, 12.5%).",
+   "1 round yellow : 2 round green : 2 wrinkled yellow : 1 wrinkled green (17%, 33%, 33%, 17%)."
+  ]
+ },
+ "bio11-s9.0.3": {
+  "q": "Linked alleles on the same chromosome are written together, with a slash between the two chromosomes. What does AB/ab mean?",
+  "a": "One chromosome carries A and B, and its homologue carries a and b.",
+  "d": [
+   "One chromosome carries A and a, and its homologue carries B and b.",
+   "One chromosome carries A with b, and its homologue carries a with B.",
+   "Both chromosomes carry A and B, and a and b are on a different pair."
+  ]
+ },
+ "bio11-s9.1.2": {
+  "q": "Which gametes does a linked double heterozygote AB/ab produce, and in what proportions?",
+  "a": "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, AB and ab, in equal numbers.",
+  "d": [
+   "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, Aa and Bb, in equal numbers.",
+   "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, AB and ab, in a 3 : 1 ratio.",
+   "A double heterozygote with linked genes, AB/ab, produces only two types of gamete, Aa and Bb, in a 3 : 1 ratio."
+  ]
+ },
+ "bio11-s9.1.4": {
+  "q": "Compared with unlinked genes, which combinations of traits do offspring show when genes are linked?",
+  "a": "Mostly the parental combinations of traits appear, while the new combinations seen with unlinked genes are missing or rare.",
+  "d": [
+   "Mostly the new combinations of traits appear, while the parental combinations seen with unlinked genes are missing or rare.",
+   "Parental and new combinations of traits appear in equal numbers, so the offspring look no different from unlinked genes.",
+   "Mostly the dominant combinations of traits appear, while the recessive combinations seen with unlinked genes are missing or rare."
+  ]
+ },
+ "bio11-s9.5.0": {
+  "q": "A dihybrid cross gives offspring showing mainly the parental combinations. What does this suggest about the two genes?",
+  "a": "It suggests that the two genes are linked.",
+  "d": [
+   "It suggests that the two genes assort independently.",
+   "It suggests that the two genes are on different chromosomes.",
+   "It suggests that the two genes are always separated by crossing over."
+  ]
+ },
+ "bio11-s10.0.0": {
+  "q": "How many chromosomes does a human body cell have, and which of them are autosomes and which are sex chromosomes?",
+  "a": "46 chromosomes in 23 pairs: 22 pairs of autosomes, which are the same in both sexes, and one pair of sex chromosomes.",
+  "d": [
+   "48 chromosomes in 24 pairs: 23 pairs of autosomes, which are the same in both sexes, and one pair of sex chromosomes.",
+   "46 chromosomes in 23 pairs: 22 pairs of autosomes, which are inherited only from the mother, and one pair of sex chromosomes.",
+   "48 chromosomes in 24 pairs: 23 pairs of autosomes, which are inherited only from the mother, and one pair of sex chromosomes."
+  ]
+ },
+ "bio11-s10.0.1": {
+  "q": "Which sex chromosomes do females and males have, and which cells carry this pair?",
+  "a": "Females have two X chromosomes (XX); males have one X and one Y (XY). Every body cell carries this pair, not just the gametes.",
+  "d": [
+   "Females have one X and one Y (XY); males have two X chromosomes (XX). Every body cell carries this pair, not just the gametes.",
+   "Females have two X chromosomes (XX); males have one X and one Y (XY). Only the gametes carry this pair, not the other body cells.",
+   "Females have one X and one Y (XY); males have two X chromosomes (XX). Only the gametes carry this pair, not the other body cells."
+  ]
+ },
+ "bio11-s10.0.3": {
+  "q": "How does the human Y chromosome compare with the X in size and gene number, and what are its genes mostly for?",
+  "a": "The Y is much smaller and carries well under 100 genes, most of them concerned with male development and sperm production.",
+  "d": [
+   "The Y is much larger and carries over 800 genes, most of them concerned with male development and sperm production.",
+   "The Y is much larger and carries well under 100 genes, most of them concerned with general body growth and repair.",
+   "The Y is much smaller and carries over 800 genes, most of them concerned with general body growth and repair."
+  ]
+ },
+ "bio11-s10.1.2": {
+  "q": "Which sex chromosomes do a man's sperm carry, in what numbers, and why?",
+  "a": "A man's sperm carry either an X (23,X) or a Y (23,Y), in equal numbers, because the X and Y separate into different cells in meiosis.",
+  "d": [
+   "A man's sperm carry either an X (23,X) or a Y (23,Y), in equal numbers, because the X and Y separate into different cells in mitosis.",
+   "A man's sperm all carry both an X and a Y (46,XY), because the X and Y stay together during meiosis.",
+   "A man's sperm all carry only an X (23,X), because the Y chromosome is lost from every sperm during meiosis."
+  ]
+ },
+ "bio11-s10.2.0": {
+  "q": "Which gamete decides a child's sex at fertilisation, and which sex chromosome in it gives a girl?",
+  "a": "The sperm decides it: an X-carrying sperm gives a girl, a Y-carrying sperm gives a boy.",
+  "d": [
+   "The sperm decides it: a Y-carrying sperm gives a girl, an X-carrying sperm gives a boy.",
+   "The egg decides it: an X-carrying egg gives a girl, a Y-carrying egg gives a boy.",
+   "The egg decides it: a Y-carrying egg gives a girl, an X-carrying egg gives a boy."
+  ]
+ },
+ "bio11-s11.0.0": {
+  "q": "On which chromosome are almost all sex-linked genes found, and why?",
+  "a": "Sex-linked genes are almost all on the X chromosome (X-linked), because the Y carries very few genes.",
+  "d": [
+   "Sex-linked genes are almost all on the Y chromosome (Y-linked), because the X carries very few genes.",
+   "Sex-linked genes are almost all on the X chromosome (X-linked), because the X is passed only from mothers.",
+   "Sex-linked genes are almost all on the Y chromosome (Y-linked), because the Y is the larger chromosome carrying many genes."
+  ]
+ },
+ "bio11-s11.0.1": {
+  "q": "Why do males have just one copy of most X-linked genes?",
+  "a": "The Y has no matching allele for most X-linked genes, so males have no second allele to pair with.",
+  "d": [
+   "One of the two X chromosomes in males is inactivated early in development, leaving a single working copy.",
+   "Males inherit their X-linked genes from the father alone, so they receive only one copy.",
+   "The Y carries only the recessive version of each X-linked gene, so males show just one copy."
+  ]
+ },
+ "bio11-s11.0.2": {
+  "q": "Females (XX) have two copies of each X-linked gene. What genotypes can they therefore have?",
+  "a": "They can be homozygous (two identical alleles) or heterozygous (two different alleles).",
+  "d": [
+   "They can only be homozygous, because both X chromosomes are copies of each other.",
+   "They can only be heterozygous, because one X always comes from each parent.",
+   "They can be homozygous or heterozygous, but heterozygous females always show the recessive trait."
+  ]
+ },
+ "bio11-s11.0.3": {
+  "q": "Why is a heterozygous female with one recessive X-linked allele a carrier who does not show the trait?",
+  "a": "Her dominant allele masks the recessive allele, so she carries it but does not show the trait.",
+  "d": [
+   "The recessive allele is switched off in every body cell, so she carries it but does not show the trait.",
+   "The recessive allele is expressed only in her egg cells, so she carries it but does not show the trait.",
+   "The recessive allele is expressed only in males, so she carries it but does not show the trait."
+  ]
+ },
+ "bio11-s11.0.4": {
+  "q": "How many copies of an X-linked gene do males have, and what happens to the allele on their X?",
+  "a": "Males (XY) have only one copy, so whatever allele their single X carries is expressed, with no second allele to mask it.",
+  "d": [
+   "Males (XY) have two copies, one on the X and one on the Y, so a recessive allele on their X is masked by the dominant allele on their Y.",
+   "Males (XY) have only one copy, so a recessive allele on their X is expressed only if it came from their father.",
+   "Males (XY) have only one copy, so their single allele is expressed only if it is the dominant one."
+  ]
+ },
+ "bio11-s11.1.0": {
+  "q": "Which sex chromosome does a father pass to his daughters, and which to his sons?",
+  "a": "A father passes his X to all his daughters and his Y to all his sons.",
+  "d": [
+   "A father passes his Y to all his daughters and his X to all his sons.",
+   "A father passes his X to all his daughters and either his X or Y to each son.",
+   "A father passes both X and Y to all his sons and his X to all his daughters."
+  ]
+ },
+ "bio11-s11.1.2": {
+  "q": "Which children of an X-linked affected father are at least carriers, and why?",
+  "a": "All his daughters are at least carriers, because each receives his X with the recessive allele.",
+  "d": [
+   "All his sons are at least carriers, because sons inherit all their father's traits.",
+   "All his children are at least carriers, because each receives one of his sex chromosomes.",
+   "All his daughters are at least carriers, because each receives the allele from her mother's X."
+  ]
+ },
+ "bio11-s11.2.0": {
+  "q": "How are X-linked alleles written in genotypes, and why is the Y written differently?",
+  "a": "Write the allele as a superscript on the X, and the Y with no allele, because the Y has no matching allele for these genes.",
+  "d": [
+   "Write the allele as a superscript on the X, and the Y with no allele, because the Y carries only genes that decide sex.",
+   "Write the allele as a superscript on both the X and the Y, because the Y has a matching allele for these genes.",
+   "Write the allele as a superscript on the Y, and the X with no allele, because the Y carries these genes."
+  ]
+ },
+ "bio11-s11.8.1": {
+  "q": "In a haemophilia cross, the mother has two normal alleles and the father is affected. How is the father's genotype written?",
+  "a": "Affected male XʰY.",
+  "d": [
+   "Affected male XʰYʰ.",
+   "Affected male XʰXʰ.",
+   "Affected male XYʰ."
+  ]
+ },
+ "bio11-s11.8.2": {
+  "q": "In the haemophilia cross of normal female XᴴXᴴ and affected male XʰY, which gametes does each parent make?",
+  "a": "Gametes: normal female Xᴴ × affected male Xʰ, Y.",
+  "d": [
+   "Gametes: normal female XᴴXᴴ × affected male XʰY.",
+   "Gametes: normal female Xᴴ × affected male Xʰ only.",
+   "Gametes: normal female Xᴴ, Xᴴ × affected male Xʰ, Xʰ."
+  ]
+ },
+ "bio11-s11.9.1": {
+  "q": "In a colour-blindness cross, the mother is a carrier (XᴮXᵇ) and the father is colour-blind. How is the father's genotype written?",
+  "a": "Colour-blind male XᵇY.",
+  "d": [
+   "Colour-blind male XᵇYᵇ.",
+   "Colour-blind male XᵇXᵇ.",
+   "Colour-blind male XYᵇ."
+  ]
+ },
+ "bio11-s11.9.2": {
+  "q": "Which gametes do a carrier female and a colour-blind male make in a colour-blindness cross?",
+  "a": "Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᵇ, Y.",
+  "d": [
+   "Gametes: carrier female XᴮXᵇ × colour-blind male XᵇY.",
+   "Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᵇ only.",
+   "Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᵇ, Xᵇ."
+  ]
+ },
+ "bio11-s11.9.3": {
+  "q": "What offspring and ratio does a carrier female × colour-blind male cross give?",
+  "a": "XᴮXᵇ (carrier female), XᵇXᵇ (colour-blind female), XᴮY (normal male), XᵇY (colour-blind male), 1 : 1 : 1 : 1.",
+  "d": [
+   "XᴮXᵇ (carrier female), XᵇXᵇ (colour-blind female), XᴮY (normal male), XᵇY (colour-blind male), 2 : 1 : 2 : 1.",
+   "XᴮXᵇ (carrier female), XᴮXᴮ (normal female), XᴮY (normal male), XᵇY (colour-blind male), 1 : 1 : 1 : 1.",
+   "XᴮXᵇ (carrier female), XᴮXᴮ (normal female), XᴮY (normal male), XᵇY (colour-blind male), 2 : 1 : 2 : 1."
+  ]
+ },
+ "bio12-s1.0.0": {
+  "q": "What is variation, and what are some examples of it?",
+  "a": "Variation is the differences between individuals of the same species, such as in height, eye colour, blood group or resistance to a disease.",
+  "d": [
+   "Variation is the differences between individuals of different species, such as in height, eye colour, blood group or resistance to a disease.",
+   "Variation is the differences between individuals of the same species, such as in the genetic code, DNA base pairing or cell structure.",
+   "Variation is the differences between individuals of different species, such as in the genetic code, DNA base pairing or cell structure."
+  ]
+ },
+ "bio12-s1.0.1": {
+  "q": "Genetic (inherited) variation is caused by differences in alleles and genes. Can it be passed to offspring, and how?",
+  "a": "Yes, it can be passed to offspring in the DNA.",
+  "d": [
+   "It can be passed to offspring only if the parent shows it.",
+   "It can be passed to offspring only through the mother's DNA.",
+   "It cannot be passed to offspring, as the alleles are lost when gametes form."
+  ]
+ }
 }

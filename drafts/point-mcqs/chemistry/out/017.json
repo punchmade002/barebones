@@ -3,63 +3,63 @@
   "q": "How do a fast reaction and a slow reaction differ in the size of the change and the time it takes?",
   "a": "A fast reaction has a large change in a short time; a slow reaction has a small change over a long time.",
   "d": [
-   "A fast reaction has a large change in a long time; a slow reaction has a small change over a short time.",
    "A fast reaction has a small change in a short time; a slow reaction has a large change over a long time.",
-   "A fast reaction has a small change in a long time; a slow reaction has a large change over a short time."
+   "A fast reaction has a large change in a long time; a slow reaction has a small change over a short time.",
+   "A fast reaction has a small change in a short time; a slow reaction has a small change over a long time."
   ]
  },
  "chem17-s1.0.6": {
   "q": "For the same amount of change, how is rate related to time taken, and what does halving the time do to the rate?",
   "a": "Rate is proportional to 1/time, so halving the time taken doubles the rate.",
   "d": [
-   "Rate is proportional to 1/time, so halving the time taken halves the rate.",
-   "Rate is proportional to time, so halving the time taken doubles the rate.",
-   "Rate is proportional to time, so halving the time taken halves the rate."
+   "Rate is proportional to time, so halving the time taken halves the rate.",
+   "Rate is proportional to time², so halving the time taken quarters the rate.",
+   "Rate is proportional to 1/time², so halving the time taken quadruples the rate."
   ]
  },
  "chem17-s1.0.b": {
-  "q": "What does rate of reaction measure, and in what form is it always expressed?",
-  "a": "How fast a reaction goes, always expressed as a change per unit of time.",
+  "q": "Rate of reaction is how fast a reaction goes. Per what is it always expressed?",
+  "a": "A change per unit of time.",
   "d": [
-   "How far a reaction goes, always expressed as a change per unit of time.",
-   "How fast a reaction goes, always expressed as a total change over the whole time.",
-   "How far a reaction goes, always expressed as a total change over the whole time."
+   "A change per unit of volume.",
+   "A change per unit of mass.",
+   "A change per unit of temperature."
   ]
  },
  "chem17-s1.1.0": {
-  "q": "How do you follow a gas-producing reaction by gas volume, and what is the usual example?",
-  "a": "Measure the volume of gas at regular time intervals, collected in a gas syringe or over water in an inverted graduated cylinder, e.g. oxygen from hydrogen peroxide.",
+  "q": "A gas-producing reaction, such as oxygen from hydrogen peroxide, is followed by measuring gas volume at regular time intervals. What is the gas collected in?",
+  "a": "In a gas syringe, or over water in an inverted graduated cylinder.",
   "d": [
-   "Measure the volume of gas at regular time intervals, collected in a gas syringe or over water in an inverted gas jar, e.g. oxygen from hydrogen peroxide.",
-   "Measure the volume of gas once at the end of the reaction, collected in a gas syringe or over water in an inverted graduated cylinder, e.g. oxygen from hydrogen peroxide.",
-   "Measure the volume of gas once at the end of the reaction, collected in a gas syringe or over water in an inverted gas jar, e.g. oxygen from hydrogen peroxide."
+   "In a gas syringe, or over water in an inverted gas jar.",
+   "In a gas syringe, or over water in an inverted beaker.",
+   "In a gas syringe, or over water in an inverted test tube."
   ]
  },
  "chem17-s1.1.1": {
-  "q": "Why is a graduated cylinder or gas syringe used, rather than a gas jar, when the gas volume is measured?",
-  "a": "A gas jar has no scale to read the volume from, but a graduated cylinder or gas syringe does.",
+  "q": "Why is a gas jar not used to collect the gas when its volume is measured?",
+  "a": "A gas jar has no scale to read the volume from.",
   "d": [
-   "A gas jar cannot be filled with water, but a graduated cylinder or gas syringe can.",
-   "A gas jar is too wide for a delivery tube, but a graduated cylinder or gas syringe fits.",
-   "A gas jar lets the gas react with the glass, but a graduated cylinder or gas syringe does not."
+   "A gas jar is not wide enough to hold the volume of gas produced.",
+   "A gas jar has too narrow a neck for the delivery tube to enter.",
+   "A gas jar cannot be filled with water first, so no gas is displaced."
   ]
  },
  "chem17-s1.1.2": {
-  "q": "In the gas-volume diagram, what joins the flask to the collector, and what fills the inverted cylinder?",
-  "a": "A delivery tube joins the flask to a gas syringe, or to an inverted graduated cylinder full of water standing in a trough.",
+  "q": "In the gas-volume diagram, what joins the flask to the gas syringe or to the inverted graduated cylinder full of water standing in a trough?",
+  "a": "A delivery tube.",
   "d": [
-   "A thistle funnel joins the flask to a gas syringe, or to an inverted graduated cylinder full of water standing in a trough.",
-   "A delivery tube joins the flask to a gas syringe, or to an inverted graduated cylinder full of air standing in a trough.",
-   "A thistle funnel joins the flask to a gas syringe, or to an inverted graduated cylinder full of air standing in a trough."
+   "A thistle funnel.",
+   "A reflux condenser.",
+   "A filter funnel."
   ]
  },
  "chem17-s1.1.3": {
-  "q": "Why is the flask placed on an electronic balance when a gas escapes during the reaction?",
-  "a": "The mass falls as the escaping gas carries mass away from the flask, so the loss can be measured.",
+  "q": "When a gas escapes during the reaction, why does the reading on the electronic balance fall?",
+  "a": "The escaping gas carries mass away from the flask, so the loss can be measured.",
   "d": [
-   "The mass rises as the gas dissolves and adds mass to the flask, so the gain can be measured.",
-   "The mass falls as the acid is used up and leaves the flask, so the loss can be measured.",
-   "The mass falls as the water evaporates from the solution, so the loss can be measured."
+   "The acid is used up and its mass disappears from the flask, so the loss can be measured.",
+   "The water evaporates from the solution and leaves the flask, so the loss can be measured.",
+   "The gas pushes up on the flask so it presses less on the balance, so the loss can be measured."
   ]
  },
  "chem17-s1.1.4": {
@@ -67,143 +67,143 @@
   "a": "It lets the gas out but stops acid spray being lost, which would give a false mass loss.",
   "d": [
    "It lets the gas out but stops air entering the flask, which would give a false mass gain.",
-   "It traps the gas in the flask but stops acid spray being lost, which would give a false mass loss.",
-   "It traps the gas in the flask but stops air entering the flask, which would give a false mass gain."
+   "It lets the gas out but stops dust falling into the flask, which would give a false mass gain.",
+   "It lets the gas out but stops the flask cooling, which would give a false mass loss."
   ]
  },
  "chem17-s1.1.5": {
-  "q": "Which equation and escaping product match the mass-loss method?",
-  "a": "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); the carbon dioxide escapes.",
+  "q": "In the mass-loss method, CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). Which gas escapes from the flask?",
+  "a": "Carbon dioxide, CO₂(g), escapes from the flask.",
   "d": [
-   "CaCO₃(s) + HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); the carbon dioxide escapes.",
-   "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); the water vapour escapes.",
-   "CaCO₃(s) + HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); the water vapour escapes."
+   "Hydrogen, H₂(g), escapes from the flask.",
+   "Chlorine, Cl₂(g), escapes from the flask.",
+   "Oxygen, O₂(g), escapes from the flask."
   ]
  },
  "chem17-s1.1.6": {
-  "q": "In the mass-loss diagram, what reactants are in the conical flask and what closes its neck?",
-  "a": "A conical flask of calcium carbonate and hydrochloric acid, with a cotton-wool plug in its neck, stands on an electronic balance; the CO₂ escapes.",
+  "q": "In the mass-loss diagram, what reactants are in the conical flask standing on the electronic balance?",
+  "a": "Calcium carbonate and hydrochloric acid, with a cotton-wool plug in its neck.",
   "d": [
-   "A conical flask of calcium carbonate and hydrochloric acid, with a rubber bung in its neck, stands on an electronic balance; the CO₂ escapes.",
-   "A conical flask of sodium thiosulfate and hydrochloric acid, with a cotton-wool plug in its neck, stands on an electronic balance; the CO₂ escapes.",
-   "A conical flask of sodium thiosulfate and hydrochloric acid, with a rubber bung in its neck, stands on an electronic balance; the CO₂ escapes."
+   "Calcium chloride and hydrochloric acid, with a cotton-wool plug in its neck.",
+   "Sodium chloride and hydrochloric acid, with a cotton-wool plug in its neck.",
+   "Calcium carbonate and sodium hydroxide, with a cotton-wool plug in its neck."
   ]
  },
  "chem17-s1.1.b": {
-  "q": "What kind of property is needed to find a rate, and what can be tracked when a gas is given off?",
-  "a": "A property that changes as the reaction goes and can be measured repeatedly, such as gas volume or mass lost.",
+  "q": "To find a rate you need a property that changes as the reaction goes and can be measured repeatedly. When a reaction gives off a gas, what can be tracked?",
+  "a": "The gas volume or the mass lost.",
   "d": [
-   "A property that changes as the reaction goes and can be measured repeatedly, such as gas volume or gas density.",
-   "A property that stays constant as the reaction goes and can be measured repeatedly, such as gas volume or mass lost.",
-   "A property that stays constant as the reaction goes and can be measured repeatedly, such as gas volume or gas density."
+   "The gas volume or the gas density.",
+   "The final temperature or the mass gained.",
+   "The pH of the gas or the mass gained."
   ]
  },
  "chem17-s1.2.0": {
-  "q": "How can a reaction be followed by timing a fixed change, using a precipitate and a cross?",
-  "a": "Measure the time for a fixed amount of reaction to happen, e.g. a sulfur precipitate hiding a cross under the flask.",
+  "q": "In the cross method, the time for a fixed amount of reaction to happen is measured. What precipitate hides the cross under the flask?",
+  "a": "A sulfur precipitate.",
   "d": [
-   "Measure the amount of reaction in a fixed time, e.g. a sulfur precipitate hiding a cross under the flask.",
-   "Measure the time for a fixed amount of reaction to happen, e.g. a sodium chloride precipitate hiding a cross under the flask.",
-   "Measure the amount of reaction in a fixed time, e.g. a sodium chloride precipitate hiding a cross under the flask."
+   "A sodium chloride precipitate.",
+   "A calcium carbonate precipitate.",
+   "A sodium sulfate precipitate."
   ]
  },
  "chem17-s1.2.1": {
-  "q": "What is the balanced equation for the cross method?",
+  "q": "What is the balanced equation for the cross method, sodium thiosulfate reacting with hydrochloric acid?",
   "a": "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(g) + S(s) + H₂O(l)",
   "d": [
-   "Na₂S₂O₃(aq) + HCl(aq) → NaCl(aq) + SO₂(g) + S(s) + H₂O(l)",
-   "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₃(g) + S(s) + H₂O(l)",
-   "Na₂S₂O₃(aq) + HCl(aq) → NaCl(aq) + SO₃(g) + S(s) + H₂O(l)"
+   "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂S(g) + SO₃(g)",
+   "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂(g) + SO₃(g) + S(s)",
+   "Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂SO₃(aq) + S(s)"
   ]
  },
  "chem17-s1.2.3": {
-  "q": "In the cross method diagram, what solution is in the flask and from where is the cross viewed?",
-  "a": "A conical flask of sodium thiosulfate solution stands on a paper marked with a cross, viewed from above.",
+  "q": "In the cross method diagram, the cross is viewed from above. What solution is in the conical flask standing on the paper?",
+  "a": "A conical flask of sodium thiosulfate solution stands on a paper marked with a cross.",
   "d": [
-   "A conical flask of sodium thiosulfate solution stands on a paper marked with a cross, viewed from the side.",
-   "A conical flask of sodium chloride solution stands on a paper marked with a cross, viewed from above.",
-   "A conical flask of sodium chloride solution stands on a paper marked with a cross, viewed from the side."
+   "A conical flask of sodium chloride solution stands on a paper marked with a cross.",
+   "A conical flask of sodium sulfate solution stands on a paper marked with a cross.",
+   "A conical flask of copper sulfate solution stands on a paper marked with a cross."
   ]
  },
  "chem17-s1.2.4": {
-  "q": "When can colour change be used to follow a reaction, and what can monitor it?",
-  "a": "Follow it by eye or with a light sensor when a reactant or product is coloured.",
+  "q": "When can a colour change be used to follow a reaction, by eye or with a light sensor?",
+  "a": "When a reactant or product is coloured.",
   "d": [
-   "Follow it by eye or with a thermometer when a reactant or product is coloured.",
-   "Follow it by eye or with a light sensor when the mixture changes temperature.",
-   "Follow it by eye or with a thermometer when the mixture changes temperature."
+   "When the mixture changes temperature.",
+   "When the mixture loses mass.",
+   "When the solution is acidic."
   ]
  },
  "chem17-s1.2.5": {
-  "q": "What must the measured property do for a method of following a reaction to be suitable?",
-  "a": "It must change as the reaction proceeds and be measurable quickly without disturbing the reaction.",
+  "q": "The method used to follow a reaction must measure a property that changes as the reaction proceeds. What else is needed?",
+  "a": "It can be measured quickly without disturbing the reaction.",
   "d": [
-   "It must change as the reaction proceeds and be measurable only after the reaction is stopped.",
-   "It must stay constant as the reaction proceeds and be measurable quickly without disturbing the reaction.",
-   "It must stay constant as the reaction proceeds and be measurable only after the reaction is stopped."
+   "It can be measured only after the reaction is stopped.",
+   "It can be measured only after the mixture is diluted by half.",
+   "It can be measured only after the reaction has reached equilibrium."
   ]
  },
  "chem17-s1.2.b": {
   "q": "If a reaction gives off no gas, what two other ways can be used to follow it?",
   "a": "Time how long a fixed amount of change takes, or watch a colour change.",
   "d": [
+   "Time how long a fixed amount of change takes, or measure the temperature once at the end.",
    "Time how long a reaction takes to begin, or watch a colour change.",
-   "Time how long a fixed amount of change takes, or weigh the mass lost.",
-   "Time how long a reaction takes to begin, or weigh the mass lost."
+   "Time how long a reaction takes to begin, or measure the temperature once at the end."
   ]
  },
  "chem17-s1.3.0": {
   "q": "When is the rate of a reaction greatest, and what is the reason?",
   "a": "At the start, when the concentration of reactants is highest, so the most particles are available to react.",
   "d": [
+   "Midway, when the mixture is hottest, so the particles collide with the most energy.",
    "At the start, when the mixture is hottest, so the particles collide with the most energy.",
-   "Midway, when the concentration of reactants is highest, so the most particles are available to react.",
-   "Midway, when the mixture is hottest, so the particles collide with the most energy."
+   "At the end, when the concentration of products is highest, so the products catalyse the reaction."
   ]
  },
  "chem17-s1.3.1": {
-  "q": "As a reaction proceeds and reactants are used up, what happens to their concentration and to the rate?",
-  "a": "Their concentration falls and the rate decreases.",
+  "q": "As a reaction proceeds and reactants are used up, their concentration falls. What happens to the rate?",
+  "a": "The rate decreases as the reaction goes on.",
   "d": [
-   "Their concentration falls and the rate stays constant.",
-   "Their concentration falls and the rate increases.",
-   "Their concentration falls and the rate increases at first."
+   "The rate increases as the reaction goes on.",
+   "The rate stays constant as the reaction goes on.",
+   "The rate rises at first, then falls as the reaction goes on."
   ]
  },
  "chem17-s1.3.2": {
-  "q": "What stops the reaction, and what is the rate once it has stopped?",
-  "a": "The reaction stops when the limiting reactant, the reactant that runs out first, is used up; the rate is then zero.",
+  "q": "What stops the reaction?",
+  "a": "The reaction stops when the limiting reactant, the reactant that runs out first, is used up.",
   "d": [
-   "The reaction stops when the limiting reactant, the reactant that runs out first, is used up; the rate is then at its minimum but not zero.",
-   "The reaction stops when the excess reactant, the reactant left over at the end, is used up; the rate is then zero.",
-   "The reaction stops when the excess reactant, the reactant left over at the end, is used up; the rate is then at its minimum but not zero."
+   "The reaction stops when the catalyst, the substance that speeds it up, is used up.",
+   "The reaction stops when the products build up to their highest concentration.",
+   "The reaction stops when the mixture cools to room temperature."
   ]
  },
  "chem17-s1.3.3": {
   "q": "On a graph of product volume against time, how does the steepness of the curve change from start to finish?",
   "a": "The curve is steepest at the start, becomes less steep, and levels off to a horizontal line when the reaction is complete.",
   "d": [
-   "The curve is steepest at the start, becomes less steep, and rises in a straight line when the reaction is complete.",
-   "The curve is flattest at the start, becomes steeper, and levels off to a horizontal line when the reaction is complete.",
-   "The curve is flattest at the start, becomes steeper, and rises in a straight line when the reaction is complete."
+   "The curve is flattest at the start, becomes steeper, and is steepest when the reaction is complete.",
+   "The curve is steepest at the start, stays equally steep, and rises in a straight line until the reaction is complete.",
+   "The curve is flattest at the start, becomes steeper, and levels off to a horizontal line when the reaction is complete."
   ]
  },
  "chem17-s1.3.4": {
-  "q": "On a rate graph, what does the curve's gradient at a point give, and what do steep and flat parts mean?",
-  "a": "The gradient of the curve at any point is the rate at that time, so a steep curve means fast and a flat line means no reaction.",
+  "q": "The gradient of the curve at a point on a rate graph gives the rate at that time. What do steep and flat parts mean?",
+  "a": "A steep curve means fast and a flat line means no reaction.",
   "d": [
-   "The gradient of the curve at any point is the rate at that time, so a steep curve means slow and a flat line means fast.",
-   "The height of the curve at any point is the rate at that time, so a steep curve means fast and a flat line means no reaction.",
-   "The height of the curve at any point is the rate at that time, so a steep curve means slow and a flat line means fast."
+   "A steep curve means slow and a flat line means fast.",
+   "A steep curve means no reaction and a flat line means slow.",
+   "A steep curve means fast and a flat line means the reaction is just starting."
   ]
  },
  "chem17-s1.3.5": {
-  "q": "On a graph of reactant concentration against time, what is the curve's shape, and how do gradient sign and quoted rate compare?",
-  "a": "It falls steeply at first and levels off; the gradient is negative, but the rate is quoted as a positive number.",
+  "q": "On a graph of reactant concentration against time the gradient is negative. What is the curve's shape, and how is the rate quoted?",
+  "a": "It falls steeply at first and levels off, and the rate is quoted as a positive number.",
   "d": [
-   "It falls steeply at first and levels off; the gradient is positive, but the rate is quoted as a negative number.",
-   "It rises steeply at first and levels off; the gradient is negative, but the rate is quoted as a positive number.",
-   "It rises steeply at first and levels off; the gradient is positive, but the rate is quoted as a negative number."
+   "It falls steeply at first and levels off, and the rate is quoted as a negative number.",
+   "It falls slowly at first and then drops steeply, and the rate is quoted as a positive number.",
+   "It falls slowly at first and then drops steeply, and the rate is quoted as a negative number."
   ]
  },
  "chem17-s1.3.6": {
@@ -211,17 +211,17 @@
   "a": "It depends only on the amount of limiting reactant, not on how fast the reaction went.",
   "d": [
    "It depends on the amount of limiting reactant and on how fast the reaction went.",
-   "It depends only on the amount of excess reactant, not on how fast the reaction went.",
-   "It depends on the amount of excess reactant and on how fast the reaction went."
+   "It depends only on the starting temperature, not on how fast the reaction went.",
+   "It depends on the starting temperature and on how fast the reaction went."
   ]
  },
  "chem17-s1.3.7": {
-  "q": "On the graph of gas volume against time, what labels the steep start and what labels the horizontal end?",
-  "a": "The steep start is labelled “reaction fastest” and the horizontal end is labelled “reaction complete”.",
+  "q": "On the graph of gas volume against time, which label belongs to the horizontal end of the curve?",
+  "a": "“Reaction complete”, where the volume stops rising.",
   "d": [
-   "The steep start is labelled “slowing down” and the horizontal end is labelled “reaction complete”.",
-   "The steep start is labelled “reaction fastest” and the horizontal end is labelled “reaction starting”.",
-   "The steep start is labelled “slowing down” and the horizontal end is labelled “reaction starting”."
+   "“Reaction fastest”, where the volume stops rising.",
+   "“Slowing down”, where the volume stops rising.",
+   "“Reaction starting”, where the volume stops rising."
   ]
  }
 }

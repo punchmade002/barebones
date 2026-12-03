@@ -18,21 +18,21 @@
   ]
  },
  "bio8-s2.3.0": {
-  "q": "What is a polysaccharide, how are its units joined, and how do starch, glycogen and cellulose differ?",
-  "a": "A polymer of thousands of monosaccharide units joined by condensation; starch, glycogen and cellulose are all glucose polymers differing in linkage and branching.",
+  "q": "How are the units of a polysaccharide joined, and what is true of starch, glycogen and cellulose?",
+  "a": "Joined by condensation; starch, glycogen and cellulose are all glucose polymers differing in linkage and branching.",
   "d": [
-   "A polymer of thousands of monosaccharide units joined by hydrolysis; starch, glycogen and cellulose are all glucose polymers differing in linkage and branching.",
-   "A polymer of thousands of monosaccharide units joined by condensation; starch, glycogen and cellulose are different sugar polymers sharing identical linkage and branching.",
-   "A polymer of thousands of monosaccharide units joined by hydrolysis; starch, glycogen and cellulose are different sugar polymers sharing identical linkage and branching."
+   "Joined by hydrolysis; starch, glycogen and cellulose are all glucose polymers differing in linkage and branching.",
+   "Joined by condensation; starch, glycogen and cellulose are all glucose polymers identical in linkage and branching.",
+   "Joined by hydrolysis; starch, glycogen and cellulose are all glucose polymers identical in linkage and branching."
   ]
  },
  "bio8-s2.3.1": {
-  "q": "Which organisms store starch, and what two kinds of chain make up the starch mixture?",
-  "a": "Plants store it as a mixture of unbranched amylose that coils into a helix and branched amylopectin.",
+  "q": "Where is starch stored, and what two kinds of chain make up the starch mixture?",
+  "a": "Held as grains in potato tubers, seeds and cereal grains, as a mixture of unbranched amylose that coils into a helix and branched amylopectin.",
   "d": [
-   "Plants store it as a mixture of branched amylose that coils into a helix and unbranched amylopectin.",
-   "Animals store it as a mixture of unbranched amylose that coils into a helix and branched amylopectin.",
-   "Animals store it as a mixture of branched amylose that coils into a helix and unbranched amylopectin."
+   "Held as grains in potato tubers, seeds and cereal grains, as a mixture of branched amylose that coils into a helix and unbranched amylopectin.",
+   "Held as granules in liver and muscle cells, as a mixture of unbranched amylose that coils into a helix and branched amylopectin.",
+   "Held as granules in liver and muscle cells, as a mixture of branched amylose that coils into a helix and unbranched amylopectin."
   ]
  },
  "bio8-s2.3.4": {
@@ -45,21 +45,21 @@
   ]
  },
  "bio8-s2.4.0": {
-  "q": "How does the oxygen content of lipids compare with carbohydrates, and which lipids also contain phosphorus?",
+  "q": "How does the oxygen content of lipids compare with carbohydrates, and which extra element do phospholipids contain?",
   "a": "Lipids contain much less oxygen in proportion to carbon and hydrogen than carbohydrates; phospholipids also contain phosphorus.",
   "d": [
    "Lipids contain much more oxygen in proportion to carbon and hydrogen than carbohydrates; phospholipids also contain phosphorus.",
-   "Lipids contain much less oxygen in proportion to carbon and hydrogen than carbohydrates; triglycerides also contain phosphorus.",
-   "Lipids contain much more oxygen in proportion to carbon and hydrogen than carbohydrates; triglycerides also contain phosphorus."
+   "Lipids contain much less oxygen in proportion to carbon and hydrogen than carbohydrates; phospholipids also contain sulfur.",
+   "Lipids contain much more oxygen in proportion to carbon and hydrogen than carbohydrates; phospholipids also contain sulfur."
   ]
  },
  "bio8-s2.4.2": {
-  "q": "What is a triglyceride made of, and what feature of glycerol lets it bond to that many fatty acids?",
-  "a": "One glycerol joined to three fatty acids; glycerol has three carbons, each carrying an –OH group.",
+  "q": "What is a triglyceride made of, and what group does each carbon of glycerol carry?",
+  "a": "One glycerol joined to three fatty acids; each of its three carbons carries an –OH group.",
   "d": [
-   "One glycerol joined to two fatty acids; glycerol has three carbons, each carrying an –OH group.",
-   "One glycerol joined to three fatty acids; glycerol has three carbons, each carrying a –COOH group.",
-   "One glycerol joined to two fatty acids; glycerol has three carbons, each carrying a –COOH group."
+   "One glycerol joined to two fatty acids; each of its three carbons carries an –OH group.",
+   "One glycerol joined to three fatty acids; each of its three carbons carries a –COOH group.",
+   "One glycerol joined to two fatty acids; each of its three carbons carries a –COOH group."
   ]
  },
  "bio8-s2.4.3": {
@@ -72,12 +72,12 @@
   ]
  },
  "bio8-s2.6.0": {
-  "q": "What is a phospholipid made of, and what takes the place of a fatty acid compared with a triglyceride?",
-  "a": "Glycerol joined to two fatty acids and a phosphate-containing group in place of the third fatty acid.",
+  "q": "How many fatty acids is glycerol joined to in a phospholipid, and what other group is joined to it?",
+  "a": "Glycerol is joined to two fatty acids and a phosphate-containing group.",
   "d": [
-   "Glycerol joined to one fatty acid and a phosphate-containing group in place of the other two fatty acids.",
-   "Glycerol joined to two fatty acids and a sulfate-containing group in place of the third fatty acid.",
-   "Glycerol joined to one fatty acid and a sulfate-containing group in place of the other two fatty acids."
+   "Glycerol is joined to one fatty acid and a phosphate-containing group.",
+   "Glycerol is joined to two fatty acids and a sugar-containing group.",
+   "Glycerol is joined to one fatty acid and a sugar-containing group."
   ]
  },
  "bio8-s2.6.1": {
@@ -99,30 +99,30 @@
   ]
  },
  "bio8-s2.7.0": {
-  "q": "Which four elements do proteins contain, and where do sulfur, phosphorus and iron occur?",
-  "a": "Carbon, hydrogen, oxygen and nitrogen; sulfur is in cysteine and methionine, phosphorus is in casein, and iron is in haemoglobin.",
+  "q": "Proteins contain carbon, hydrogen, oxygen and nitrogen. Where do sulfur, phosphorus and iron occur?",
+  "a": "Sulfur is in cysteine and methionine, phosphorus is in casein, and iron is in haemoglobin.",
   "d": [
-   "Carbon, hydrogen, oxygen and nitrogen; sulfur is in glycine and alanine, phosphorus is in keratin, and iron is in haemoglobin.",
-   "Carbon, hydrogen, oxygen and nitrogen; sulfur is in glycine and alanine, phosphorus is in casein, and iron is in collagen.",
-   "Carbon, hydrogen, oxygen and nitrogen; sulfur is in cysteine and methionine, phosphorus is in keratin, and iron is in collagen."
+   "Sulfur is in glycine and alanine, phosphorus is in keratin, and iron is in haemoglobin.",
+   "Sulfur is in glycine and alanine, phosphorus is in casein, and iron is in collagen.",
+   "Sulfur is in cysteine and methionine, phosphorus is in keratin, and iron is in collagen."
   ]
  },
  "bio8-s2.7.1": {
-  "q": "What are proteins made of, and how many different kinds are found in the proteins of living things?",
-  "a": "Amino acids; there are 20 different kinds in the proteins of living things.",
+  "q": "Proteins are made of amino acids. How many different kinds of amino acid are found in the proteins of living things?",
+  "a": "There are 20 different kinds.",
   "d": [
-   "Amino acids; there are 4 different kinds in the proteins of living things.",
-   "Amino acids; there are 8 different kinds in the proteins of living things.",
-   "Amino acids; there are 64 different kinds in the proteins of living things."
+   "There are 4 different kinds.",
+   "There are 8 different kinds.",
+   "There are 64 different kinds."
   ]
  },
  "bio8-s2.7.2": {
-  "q": "What four groups bond to the central carbon of an amino acid, and which one differs between amino acids?",
-  "a": "An amino group, a carboxyl group, a hydrogen atom and an R group; only the R group differs between amino acids.",
+  "q": "The central carbon of an amino acid bonds to an amino group, a carboxyl group, a hydrogen atom and an R group. Which of these differs between amino acids?",
+  "a": "Only the R group differs between amino acids.",
   "d": [
-   "An amino group, a carboxyl group, a hydrogen atom and an R group; only the carboxyl group differs between amino acids.",
-   "An amino group, a phosphate group, a hydrogen atom and an R group; only the R group differs between amino acids.",
-   "An amino group, a phosphate group, a hydrogen atom and an R group; only the carboxyl group differs between amino acids."
+   "Only the carboxyl group differs between amino acids.",
+   "Only the amino group differs between amino acids.",
+   "Only the hydrogen atom differs between amino acids."
   ]
  },
  "bio8-s2.7.4": {
@@ -135,12 +135,12 @@
   ]
  },
  "bio8-s2.7.5": {
-  "q": "What do two amino acids form, and what is a protein in terms of polypeptides?",
-  "a": "Two amino acids form a dipeptide, and a protein is one or more polypeptides folded into a particular shape.",
+  "q": "Two amino acids form a dipeptide. What is a protein in terms of polypeptides?",
+  "a": "One or more polypeptides folded into a particular shape.",
   "d": [
-   "Two amino acids form a dipeptide, and a protein is a single polypeptide left as an unfolded chain.",
-   "Two amino acids form a polypeptide, and a protein is one or more polypeptides folded into a particular shape.",
-   "Two amino acids form a polypeptide, and a protein is a single polypeptide left as an unfolded chain."
+   "A single polypeptide left as an unfolded straight chain.",
+   "Two or more dipeptides held together without any folding.",
+   "One or more short peptides folded into a particular shape."
   ]
  },
  "bio8-s2.7.6": {
@@ -162,48 +162,48 @@
   ]
  },
  "bio8-s2.8.2": {
-  "q": "Why does a protein's shape determine its function, and which examples show this?",
-  "a": "Other molecules must fit the shape, as with an enzyme's active site and an antibody's binding site.",
+  "q": "Why does a protein's shape determine its function, as with an enzyme's active site and an antibody's binding site?",
+  "a": "Other molecules must fit its shape, so only particular molecules can bind to it.",
   "d": [
-   "Other molecules must fit the shape, as with a starch grain and a glycogen granule.",
-   "The shape makes the protein dissolve in water, as with an enzyme's active site and an antibody's binding site.",
-   "The shape makes the protein dissolve in water, as with a starch grain and a glycogen granule."
+   "Its shape must match the DNA that codes for it, so only particular proteins can be made.",
+   "Its shape sets its solubility, so only particular proteins can dissolve in the cytoplasm.",
+   "Its shape protects it from heat, so only particular proteins can survive denaturation."
   ]
  },
  "bio8-s2.8.3": {
-  "q": "What is the loss of a protein's shape by heat, extreme pH or chemicals called, how lasting is it, and what egg example shows it?",
-  "a": "Denaturation, which is usually permanent, as when egg white turns solid and white on cooking.",
+  "q": "What is the loss of a protein's shape by heat, extreme pH or chemicals called, and how lasting is it?",
+  "a": "It is called denaturation, and it is usually permanent.",
   "d": [
-   "Hydrolysis, which is usually reversible, as when egg white turns solid and white on cooking.",
-   "Hydrolysis, which is usually permanent, as when egg white turns clear and runny on cooking.",
-   "Denaturation, which is usually reversible, as when egg white turns clear and runny on cooking."
+   "It is called hydrolysis, and it is usually permanent.",
+   "It is called denaturation, and it is usually reversible.",
+   "It is called hydrolysis, and it is usually reversible."
   ]
  },
  "bio8-s2.8.4": {
-  "q": "What are fibrous proteins like, and which proteins are examples of them?",
-  "a": "Long, insoluble, structural strands, such as keratin in hair and nails and collagen in skin and tendons.",
+  "q": "Keratin in hair and nails and collagen in skin and tendons are structural proteins. What shape and solubility do they have?",
+  "a": "Long strands that are insoluble.",
   "d": [
-   "Long, insoluble, structural strands, such as keratin in skin and tendons and collagen in hair and nails.",
-   "Compact, soluble, spherical shapes, such as keratin in hair and nails and collagen in skin and tendons.",
-   "Compact, soluble, spherical shapes, such as keratin in skin and tendons and collagen in hair and nails."
+   "Long strands that are soluble.",
+   "Compact, roughly spherical shapes that are insoluble.",
+   "Compact, roughly spherical shapes that are soluble."
   ]
  },
  "bio8-s2.8.5": {
-  "q": "What shape and solubility do globular proteins have, and which proteins are examples of them?",
-  "a": "Compact, roughly spherical shapes, usually soluble, such as enzymes, antibodies, haemoglobin and insulin.",
+  "q": "Enzymes, antibodies, haemoglobin and insulin belong to one protein group. What shape and solubility do they usually have?",
+  "a": "Compact, roughly spherical shapes that are usually soluble.",
   "d": [
-   "Compact, roughly spherical shapes, usually soluble, such as enzymes, antibodies, keratin and collagen.",
-   "Long, straight strands, usually insoluble, such as enzymes, antibodies, haemoglobin and insulin.",
-   "Long, straight strands, usually insoluble, such as enzymes, antibodies, keratin and collagen."
+   "Compact, roughly spherical shapes that are usually insoluble.",
+   "Long, straight strands that are usually soluble.",
+   "Long, straight strands that are usually insoluble."
   ]
  },
  "bio8-s2.9.0": {
-  "q": "What are nucleic acids polymers of, what three parts does each unit contain, and which elements result?",
-  "a": "Nucleotides, each containing a sugar, a phosphate group and a nitrogenous base, so nucleic acids contain C, H, O, N and P.",
+  "q": "Nucleic acids are polymers of nucleotides. What three parts does each nucleotide contain, and which elements result?",
+  "a": "A sugar, a phosphate group and a nitrogenous base, so nucleic acids contain C, H, O, N and P.",
   "d": [
-   "Nucleotides, each containing a sugar, a phosphate group and a fatty acid, so nucleic acids contain C, H, O, N and P.",
-   "Nucleotides, each containing a sugar, a phosphate group and a nitrogenous base, so nucleic acids contain C, H, O, N and S.",
-   "Nucleotides, each containing a sugar, a phosphate group and a fatty acid, so nucleic acids contain C, H, O, N and S."
+   "A sugar, a phosphate group and a fatty acid, so nucleic acids contain C, H, O and P.",
+   "A sugar, an amino group and a fatty acid, so nucleic acids contain C, H, O and N.",
+   "A sugar, a sulfate group and an amino acid, so nucleic acids contain C, H, O, N and S."
   ]
  },
  "bio8-s3.0.4": {
@@ -216,12 +216,12 @@
   ]
  },
  "bio8-s3.1.0": {
-  "q": "What is the respiratory and catabolic role of fats, and when does it matter most?",
-  "a": "Fats are respired to release energy, especially when glucose and glycogen run low.",
+  "q": "Fats are respired to release energy. When does this role matter most?",
+  "a": "Especially when glucose and glycogen run low.",
   "d": [
-   "Fats are respired to release energy, especially when glucose and glycogen are plentiful.",
-   "Fats are respired to release energy, especially when protein and starch run low.",
-   "Fats are respired to release energy, especially when oxygen and ATP run low."
+   "Especially when protein and amino acids run low.",
+   "Especially when water and salts run low.",
+   "Especially when oxygen and ATP run low."
   ]
  }
 }

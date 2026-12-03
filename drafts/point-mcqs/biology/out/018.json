@@ -3,18 +3,18 @@
   "q": "What is the first of the cell cycle's three main activities, and what does the cell do during it?",
   "a": "Growth: the cell makes new proteins and organelles and gets bigger.",
   "d": [
-   "Growth: the cell copies every chromosome and gets bigger.",
-   "DNA synthesis: the cell makes new proteins and organelles and gets bigger.",
-   "DNA synthesis: the cell copies every chromosome and gets bigger."
+   "DNA synthesis: the cell copies every chromosome to give two copies.",
+   "Division: the nucleus divides, then the cytoplasm divides into two cells.",
+   "Repair: the cell mends damaged DNA and stays the same size."
   ]
  },
  "bio16-s1.1.2": {
-  "q": "What happens to the chromosomes during DNA synthesis in the cell cycle, and what does that give the cell?",
+  "q": "In the second main activity of the cell cycle, what happens to every chromosome, and what does that give the cell?",
   "a": "Every chromosome is copied, so the cell has two copies of its genetic information to hand out.",
   "d": [
-   "Every chromosome is copied, so each daughter cell can keep both copies of its genetic information.",
-   "Every chromosome is checked and repaired, so the cell has two copies of its genetic information to hand out.",
-   "Every chromosome is checked and repaired, so each daughter cell can keep both copies of its genetic information."
+   "Every chromosome is checked and repaired, so the cell has one corrected copy of its genetic information to hand out.",
+   "Every chromosome is halved, so the cell has half of its genetic information to hand out.",
+   "Every chromosome is shuffled with its partner, so the cell has a new mix of genetic information to hand out."
   ]
  },
  "bio16-s1.1.4": {
@@ -27,12 +27,12 @@
   ]
  },
  "bio16-s1.2.0": {
-  "q": "Which cells leave the cycle once specialised and stop dividing, and why can mature red blood cells not divide?",
-  "a": "Most mature nerve cells stop dividing; mature red blood cells have no nucleus.",
+  "q": "Which cells leave the cycle once specialised and stop dividing?",
+  "a": "Most mature nerve cells, which stop dividing once they are specialised.",
   "d": [
-   "Most mature skin cells stop dividing; mature red blood cells have no nucleus.",
-   "Most mature nerve cells stop dividing; mature red blood cells have no haemoglobin.",
-   "Most mature skin cells stop dividing; mature red blood cells have no haemoglobin."
+   "Most mature skin cells, which stop dividing once they are specialised.",
+   "Most mature gut lining cells, which stop dividing once they are specialised.",
+   "Most mature bone marrow cells, which stop dividing once they are specialised."
   ]
  },
  "bio16-s1.2.1": {
@@ -45,16 +45,16 @@
   ]
  },
  "bio16-s1.3.1": {
-  "q": "What happens in the S phase of interphase, and what are the two copies of each chromosome then called?",
-  "a": "DNA replication, so each chromosome has two identical sister chromatids joined at the centromere.",
+  "q": "What happens in the S phase of interphase?",
+  "a": "DNA replication, so each chromosome consists of two identical sister chromatids joined at the centromere.",
   "d": [
-   "DNA replication, so each chromosome has two identical homologous chromosomes joined at the centromere.",
-   "Spindle protein synthesis, so each chromosome has two identical sister chromatids joined at the centromere.",
-   "Spindle protein synthesis, so each chromosome has two identical homologous chromosomes joined at the centromere."
+   "Growth and protein synthesis, so the cell makes the enzymes needed to copy its DNA.",
+   "Spindle protein synthesis, so the cell makes the fibres that later pull chromosomes apart.",
+   "More organelle growth, so the cell makes extra mitochondria and stores ATP for division."
   ]
  },
  "bio16-s1.4.0": {
-  "q": "What is the order of the four stages of mitosis, and how does cytokinesis relate to them?",
+  "q": "What is the order of the stages of mitosis, and how does cytokinesis relate to them?",
   "a": "Prophase, metaphase, anaphase, telophase; cytokinesis then follows and divides the cytoplasm, and is not a stage of mitosis.",
   "d": [
    "Prophase, anaphase, metaphase, telophase; cytokinesis then follows and divides the cytoplasm, and is not a stage of mitosis.",
@@ -64,11 +64,11 @@
  },
  "bio16-s1.4.1": {
   "q": "What happens to the chromosomes, nucleolus and nuclear membrane in prophase?",
-  "a": "The chromosomes condense and become visible, each as two sister chromatids; the nucleolus disappears and the nuclear membrane breaks down.",
+  "a": "The chromosomes condense and become visible; the nucleolus disappears and the nuclear membrane breaks down.",
   "d": [
-   "The chromosomes condense and become visible, each as two sister chromatids; the nucleolus reappears and the nuclear membrane re-forms.",
-   "The chromosomes uncoil and become invisible, each as two sister chromatids; the nucleolus disappears and the nuclear membrane breaks down.",
-   "The chromosomes uncoil and become invisible, each as two sister chromatids; the nucleolus reappears and the nuclear membrane re-forms."
+   "The chromosomes condense and become visible; the nucleolus reappears and the nuclear membrane re-forms.",
+   "The chromosomes uncoil and become invisible; the nucleolus disappears and the nuclear membrane breaks down.",
+   "The chromosomes uncoil and become invisible; the nucleolus reappears and the nuclear membrane re-forms."
   ]
  },
  "bio16-s1.4.3": {
@@ -81,12 +81,12 @@
   ]
  },
  "bio16-s1.4.4": {
-  "q": "What do the spindle fibres do to the sister chromatids in anaphase, and what shape does this give?",
-  "a": "The spindle fibres shorten and pull the sister chromatids to opposite poles, centromere first, giving a V shape.",
+  "q": "What do the spindle fibres do to the sister chromatids in anaphase, and which part of each leads?",
+  "a": "The spindle fibres shorten and pull the sister chromatids to opposite poles, centromere first.",
   "d": [
-   "The spindle fibres shorten and pull the sister chromatids to opposite poles, centromere first, giving an X shape.",
-   "The spindle fibres lengthen and push the sister chromatids to opposite poles, centromere first, giving a V shape.",
-   "The spindle fibres lengthen and push the sister chromatids to opposite poles, centromere first, giving an X shape."
+   "The spindle fibres shorten and pull the sister chromatids to opposite poles, arms first.",
+   "The spindle fibres lengthen and push the sister chromatids to opposite poles, centromere first.",
+   "The spindle fibres lengthen and push the sister chromatids to opposite poles, arms first."
   ]
  },
  "bio16-s1.4.5": {
@@ -114,18 +114,18 @@
   "q": "How does an animal cell divide its cytoplasm in cytokinesis?",
   "a": "The cell membrane is pulled inwards around the middle of the cell, forming a cleavage furrow that deepens until the cell pinches into two.",
   "d": [
-   "The cell wall is pulled inwards around the middle of the cell, forming a cleavage furrow that deepens until the cell pinches into two.",
-   "The cell membrane is pulled inwards around the poles of the cell, forming a cleavage furrow that deepens until the cell pinches into two.",
-   "The cell wall is pulled inwards around the poles of the cell, forming a cleavage furrow that deepens until the cell pinches into two."
+   "A cell plate forms across the middle of the cell from Golgi vesicles and grows outwards until it divides the cell into two.",
+   "The spindle fibres are pulled inwards around the middle of the cell, forming a cleavage furrow that deepens until the cell pinches into two.",
+   "The cell wall grows inwards around the middle of the cell, forming a ring of new wall that thickens until the cell is split into two."
   ]
  },
  "bio16-s1.6.2": {
-  "q": "How does a plant cell divide its cytoplasm in cytokinesis, and where do the vesicles involved come from?",
-  "a": "Vesicles from the Golgi apparatus collect across the middle of the cell and fuse to form a cell plate.",
+  "q": "In plant cell cytokinesis, which organelle supplies the vesicles that collect across the middle of the cell and fuse to form a cell plate?",
+  "a": "Vesicles from the Golgi apparatus.",
   "d": [
-   "Vesicles from the Golgi apparatus collect across the middle of the cell and fuse to form a cleavage furrow.",
-   "Vesicles from the endoplasmic reticulum collect across the middle of the cell and fuse to form a cell plate.",
-   "Vesicles from the endoplasmic reticulum collect across the middle of the cell and fuse to form a cleavage furrow."
+   "Vesicles from the endoplasmic reticulum.",
+   "Vesicles from the lysosomes.",
+   "Vesicles from the mitochondria."
   ]
  },
  "bio16-s1.6.3": {
@@ -133,35 +133,35 @@
   "a": "It grows outwards to the sides and becomes the new cell membranes and cell wall between the two cells.",
   "d": [
    "It grows inwards from the sides and becomes the new cell membranes and cell wall between the two cells.",
-   "It grows outwards to the sides and becomes the new nuclear envelopes around the two daughter nuclei.",
-   "It grows inwards from the sides and becomes the new nuclear envelopes around the two daughter nuclei."
+   "It grows outwards to the sides and becomes the new cell membranes only, with the old cell wall shared by both cells.",
+   "It grows inwards from the sides and becomes the new cell membranes only, with the old cell wall shared by both cells."
   ]
  },
  "bio16-s2.0.0": {
   "q": "How many nuclei does mitosis produce, and how does each compare with the parent nucleus?",
   "a": "Two nuclei, each with the same chromosome number as the parent nucleus and genetically identical to it.",
   "d": [
-   "Four nuclei, each with the same chromosome number as the parent nucleus and genetically different from it.",
    "Two nuclei, each with half the chromosome number of the parent nucleus and genetically different from it.",
-   "Four nuclei, each with half the chromosome number of the parent nucleus and genetically identical to it."
+   "Four nuclei, each with half the chromosome number of the parent nucleus and genetically different from it.",
+   "Four nuclei, each with the same chromosome number as the parent nucleus and genetically identical to it."
   ]
  },
  "bio16-s2.0.1": {
-  "q": "In mitosis, what does a diploid cell give, and what does a haploid cell give?",
-  "a": "A diploid cell gives two diploid cells (2n to 2n); a haploid cell gives two haploid cells (n to n).",
+  "q": "In mitosis, what does a diploid cell give?",
+  "a": "Two diploid cells (2n to 2n).",
   "d": [
-   "A diploid cell gives two haploid cells (2n to n); a haploid cell gives two haploid cells (n to n).",
-   "A diploid cell gives two diploid cells (2n to 2n); a haploid cell gives two diploid cells (n to 2n).",
-   "A diploid cell gives two haploid cells (2n to n); a haploid cell gives two diploid cells (n to 2n)."
+   "Two haploid cells (2n to n).",
+   "Four haploid cells (2n to n).",
+   "Four diploid cells (2n to 2n)."
   ]
  },
  "bio16-s2.0.2": {
-  "q": "When are chromosomes copied in relation to mitosis, what is separated, and how many divisions and daughter cells result?",
-  "a": "Every chromosome is copied before mitosis, then the identical copies are separated in one division giving two daughter cells.",
+  "q": "Every chromosome is copied before mitosis. What is then separated, and how many divisions and daughter cells result?",
+  "a": "The identical copies are separated in one division giving two daughter cells.",
   "d": [
-   "Every chromosome is copied before mitosis, then the homologous pairs are separated in one division giving two daughter cells.",
-   "Every chromosome is copied before mitosis, then the identical copies are separated in two divisions giving four daughter cells.",
-   "Every chromosome is copied before mitosis, then the homologous pairs are separated in two divisions giving four daughter cells."
+   "The homologous pairs are separated in one division giving two daughter cells.",
+   "The identical copies are separated in two divisions giving four daughter cells.",
+   "The homologous pairs are separated in two divisions giving four daughter cells."
   ]
  },
  "bio16-s2.0.3": {
@@ -169,43 +169,43 @@
   "a": "They do not pair up; homologous chromosomes are the matching pair, one from each parent.",
   "d": [
    "They pair up; homologous chromosomes are the matching pair, one from each parent.",
-   "They do not pair up; homologous chromosomes are the two identical copies of one chromosome, joined at the centromere.",
-   "They pair up; homologous chromosomes are the two identical copies of one chromosome, joined at the centromere."
+   "They do not pair up; homologous chromosomes are the matching pair, both from the same parent.",
+   "They pair up; homologous chromosomes are the matching pair, both from the same parent."
   ]
  },
  "bio16-s2.0.4": {
-  "q": "What is a clone, and which type of cell division produces the cells that form one from a single parent cell?",
-  "a": "A group of genetically identical cells or organisms, formed by mitosis from one parent cell.",
+  "q": "A clone is a group of genetically identical cells or organisms. Which process forms the cells of a clone from one parent cell?",
+  "a": "Mitosis, which copies the DNA once and divides once to give two cells.",
   "d": [
-   "A group of genetically identical cells or organisms, formed by meiosis from one parent cell.",
-   "A group of genetically different cells or organisms, formed by mitosis from one parent cell.",
-   "A group of genetically different cells or organisms, formed by meiosis from one parent cell."
+   "Meiosis, which copies the DNA once and divides twice to give four cells.",
+   "Fertilisation, which fuses two gametes together to give one new cell.",
+   "Crossing over, which swaps matching segments between homologous chromosomes."
   ]
  },
  "bio16-s2.0.5": {
-  "q": "Why does mitosis on its own produce no genetic variation, and what is the only source of difference?",
+  "q": "In mitosis, what happens to the genetic information, and what is the only source of difference between the cells?",
   "a": "The information is copied exactly; the only difference is a rare copying mistake called a mutation.",
   "d": [
-   "The information is copied exactly; the only difference is independent assortment of the homologous pairs.",
-   "The information is shuffled between homologous pairs; the only difference is a rare copying mistake called a mutation.",
-   "The information is shuffled between homologous pairs; the only difference is independent assortment of the homologous pairs."
+   "The information is shuffled between homologous pairs; the only difference is the random sorting of those pairs.",
+   "The information is mixed with another cell's; the only difference is the random fusion of gametes.",
+   "The information is copied exactly; the only difference is a rare change caused by the environment, called adaptation."
   ]
  },
  "bio16-s2.0.b": {
-  "q": "What happens to the genetic information in mitosis, and how do the new cells compare with the cell they came from?",
-  "a": "It is passed on unchanged, and the new cells are exact genetic copies of the cell they came from.",
+  "q": "What happens to the genetic information in mitosis?",
+  "a": "It is passed on unchanged, so the new cells are exact genetic copies of the cell they came from.",
   "d": [
-   "It is passed on unchanged, and the new cells are genetic mixtures of the cell they came from and another cell.",
-   "It is shuffled between the homologous pairs, and the new cells are exact genetic copies of the cell they came from.",
-   "It is shuffled between the homologous pairs, and the new cells are genetic mixtures of the cell they came from and another cell."
+   "It is shuffled between the homologous pairs, so each new cell is genetically different from the cell it came from.",
+   "It is mixed with that of another cell, so the new cells are genetic blends of two parent cells.",
+   "It is halved, so the new cells carry half the genetic information of the cell they came from."
   ]
  },
  "bio16-s2.1.0": {
   "q": "What does meiosis produce from one diploid nucleus, and how many divisions does it involve after how many DNA copyings?",
   "a": "Four haploid nuclei (2n to n), in two divisions one after the other, after the DNA has been copied once.",
   "d": [
-   "Two haploid nuclei (2n to n), in two divisions one after the other, after the DNA has been copied twice.",
-   "Four haploid nuclei (2n to n), in one division, after the DNA has been copied twice.",
+   "Four haploid nuclei (2n to n), in two divisions one after the other, after the DNA has been copied twice.",
+   "Two haploid nuclei (2n to n), in one division, after the DNA has been copied twice.",
    "Two haploid nuclei (2n to n), in one division, after the DNA has been copied once."
   ]
  },
@@ -213,9 +213,9 @@
   "q": "What separates in the first division of meiosis, and what separates in the second division?",
   "a": "In the first division homologous chromosomes pair up and separate; in the second division the two copies of each chromosome separate.",
   "d": [
-   "In the first division the two copies of each chromosome separate; in the second division the two copies of each chromosome separate.",
-   "In the first division homologous chromosomes pair up and separate; in the second division homologous chromosomes pair up again and separate.",
-   "In the first division the two copies of each chromosome separate; in the second division homologous chromosomes pair up again and separate."
+   "In the first division the two copies of each chromosome separate; in the second division homologous chromosomes pair up and separate.",
+   "In the first division homologous chromosomes pair up and separate; in the second division the nuclear membrane re-forms without any chromosomes separating.",
+   "In the first division the nuclear membrane breaks down without any chromosomes separating; in the second division homologous chromosomes pair up and separate."
   ]
  }
 }

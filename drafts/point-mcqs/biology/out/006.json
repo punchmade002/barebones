@@ -1,20 +1,20 @@
 {
  "bio9-s1.0.1": {
   "q": "What is ATP's role in living cells, and in which cells does it do this?",
-  "a": "It is the main energy-transfer molecule in all living cells, from bacteria to humans, accepted by every reaction like common money.",
+  "a": "It is the main energy-transfer molecule in all living cells, from bacteria to humans.",
   "d": [
-   "It is the main long-term energy-reserve molecule in all living cells, from bacteria to humans, accepted by every reaction like common money.",
-   "It is the main energy-transfer molecule in animal cells only, from insects to humans, accepted by every reaction like common money.",
-   "It is the main long-term energy-reserve molecule in animal cells only, from insects to humans, accepted by every reaction like common money."
+   "It is the main long-term energy-reserve molecule in all living cells, from bacteria to humans.",
+   "It is the main energy-transfer molecule in animal cells only, from insects to humans.",
+   "It is the main long-term energy-reserve molecule in animal cells only, from insects to humans."
   ]
  },
  "bio9-s1.0.b": {
-  "q": "What does a transfer molecule carry, and between which reactions does it carry it?",
+  "q": "What does a transfer molecule carry from the reaction that releases it to the reaction that uses it?",
   "a": "Energy, or electrons and hydrogen, from the reaction that releases them to the reaction that uses them.",
   "d": [
-   "Energy, or electrons and hydrogen, from the reaction that uses them to the reaction that releases them.",
    "Heat, or ions and water, from the reaction that releases them to the reaction that uses them.",
-   "Heat, or ions and water, from the reaction that uses them to the reaction that releases them."
+   "Amino acids, or lipids and oxygen, from the reaction that releases them to the reaction that uses them.",
+   "Genetic information, or enzymes and minerals, from the reaction that releases them to the reaction that uses them."
   ]
  },
  "bio9-s1.1.0": {
@@ -48,12 +48,12 @@
   "skip": true
  },
  "bio9-s1.2.0": {
-  "q": "Which equation shows the energy released when ATP's end phosphate is removed, and what are the products?",
+  "q": "Which equation shows the energy released when ATP's end phosphate is removed?",
   "a": "ATP + H₂O → ADP + Pi + energy, so the products are ADP, Pi and energy.",
   "d": [
-   "ATP + H₂O + energy → ADP + Pi, so the products are ADP and Pi only.",
-   "ADP + Pi + energy → ATP + H₂O, so the products are ATP and water.",
-   "ATP + O₂ → ADP + Pi + energy, so the products are ADP, Pi and energy."
+   "ATP + O₂ → ADP + Pi + energy, so the products are ADP, Pi and energy.",
+   "ATP + CO₂ → ADP + Pi + energy, so the products are ADP, Pi and energy.",
+   "ATP + glucose → ADP + Pi + energy, so the products are ADP, Pi and energy."
   ]
  },
  "bio9-s1.2.3": {
@@ -61,8 +61,8 @@
   "a": "In one quick step, as a small packet suited to a single reaction.",
   "d": [
    "In a slow series of steps, as a small packet suited to a single reaction.",
-   "In one quick step, as a large burst suited to many reactions at once.",
-   "In a slow series of steps, as a large burst suited to many reactions at once."
+   "In one quick step, as a large packet suited to many reactions at once.",
+   "In a slow series of steps, as a large packet suited to many reactions at once."
   ]
  },
  "bio9-s1.3.0": {
@@ -70,8 +70,8 @@
   "a": "By adding a phosphate group on to ADP: ADP + Pi + energy → ATP + H₂O.",
   "d": [
    "By adding a phosphate group on to ADP: ADP + Pi → ATP + H₂O + energy.",
-   "By removing a phosphate group from ATP: ATP + energy → ADP + Pi + H₂O.",
-   "By removing a phosphate group from ATP: ATP + H₂O → ADP + Pi + energy."
+   "By adding a water molecule on to ADP: ADP + H₂O + energy → ATP + Pi.",
+   "By adding a water molecule on to ADP: ADP + H₂O → ATP + Pi + energy."
   ]
  },
  "bio9-s2.0.3": {
@@ -88,17 +88,17 @@
   "a": "NAD⁺ and NADP⁺ are oxidised and empty; NADH and NADPH are reduced and loaded.",
   "d": [
    "NADH and NADPH are oxidised and empty; NAD⁺ and NADP⁺ are reduced and loaded.",
-   "NAD⁺ and NADH are oxidised and empty; NADP⁺ and NADPH are reduced and loaded.",
-   "NAD⁺ and NADPH are oxidised and empty; NADH and NADP⁺ are reduced and loaded."
+   "NAD⁺ and NADP⁺ are oxidised and loaded; NADH and NADPH are reduced and empty.",
+   "NADH and NADPH are oxidised and loaded; NAD⁺ and NADP⁺ are reduced and empty."
   ]
  },
  "bio9-s2.1.0": {
-  "q": "What does each carrier accept when it is loaded, and what are the equations for NAD⁺ and NADP⁺?",
-  "a": "Each accepts two electrons and one proton (H⁺): NAD⁺ + 2e⁻ + H⁺ → NADH, and NADP⁺ + 2e⁻ + H⁺ → NADPH.",
+  "q": "What does each carrier accept when it is loaded, and what does it become?",
+  "a": "Each accepts two electrons and one proton (H⁺), so NAD⁺ becomes NADH and NADP⁺ becomes NADPH.",
   "d": [
-   "Each accepts one electron and one proton (H⁺): NAD⁺ + e⁻ + H⁺ → NADH, and NADP⁺ + e⁻ + H⁺ → NADPH.",
-   "Each accepts two electrons and two protons (2H⁺): NAD⁺ + 2e⁻ + 2H⁺ → NADH, and NADP⁺ + 2e⁻ + 2H⁺ → NADPH.",
-   "Each accepts one electron and two protons (2H⁺): NAD⁺ + e⁻ + 2H⁺ → NADH, and NADP⁺ + e⁻ + 2H⁺ → NADPH."
+   "Each accepts one electron and one proton (H⁺), so NAD⁺ becomes NADH and NADP⁺ becomes NADPH.",
+   "Each accepts two electrons and two protons (2H⁺), so NAD⁺ becomes NADH and NADP⁺ becomes NADPH.",
+   "Each accepts one electron and two protons (2H⁺), so NAD⁺ becomes NADH and NADP⁺ becomes NADPH."
   ]
  },
  "bio10-s1.0.0": {
@@ -106,17 +106,17 @@
   "a": "Large polymers built from many small nucleotides joined in a chain, like beads threaded on a string.",
   "d": [
    "Large polymers built from many small amino acids joined in a chain, like beads threaded on a string.",
-   "Large polymers built from many small nucleotides joined in a folded sheet, like tiles laid on a floor.",
-   "Large polymers built from many small amino acids joined in a folded sheet, like tiles laid on a floor."
+   "Large polymers built from many small nucleotides stacked in a flat sheet, like tiles laid on a floor.",
+   "Large polymers built from many small amino acids stacked in a flat sheet, like tiles laid on a floor."
   ]
  },
  "bio10-s1.0.1": {
-  "q": "What do DNA and RNA stand for, in that order, and which elements do both contain?",
-  "a": "Deoxyribonucleic acid and ribonucleic acid; both contain carbon, hydrogen, oxygen, nitrogen and phosphorus.",
+  "q": "DNA and RNA stand for deoxyribonucleic acid and ribonucleic acid. Which elements do both contain?",
+  "a": "Carbon, hydrogen, oxygen, nitrogen and phosphorus.",
   "d": [
-   "Ribonucleic acid and deoxyribonucleic acid; both contain carbon, hydrogen, oxygen, nitrogen and phosphorus.",
-   "Deoxyribonucleic acid and ribonucleic acid; both contain carbon, hydrogen, oxygen, nitrogen and sulfur.",
-   "Ribonucleic acid and deoxyribonucleic acid; both contain carbon, hydrogen, oxygen, nitrogen and sulfur."
+   "Carbon, hydrogen, oxygen, nitrogen and sulfur.",
+   "Carbon, hydrogen, oxygen, phosphorus and sulfur.",
+   "Carbon, hydrogen, nitrogen, phosphorus and sulfur."
   ]
  },
  "bio10-s1.0.2": {
@@ -129,16 +129,16 @@
   ]
  },
  "bio10-s1.0.3": {
-  "q": "Which sugar is in DNA and which in RNA, and how do the two sugars differ?",
-  "a": "Deoxyribose in DNA and ribose in RNA; deoxyribose has one fewer oxygen atom than ribose.",
+  "q": "DNA contains deoxyribose and RNA contains ribose. How do the two sugars differ?",
+  "a": "Deoxyribose has one fewer oxygen atom than ribose.",
   "d": [
-   "Ribose in DNA and deoxyribose in RNA; deoxyribose has one fewer oxygen atom than ribose.",
-   "Deoxyribose in DNA and ribose in RNA; deoxyribose has one fewer carbon atom than ribose.",
-   "Ribose in DNA and deoxyribose in RNA; deoxyribose has one fewer carbon atom than ribose."
+   "Deoxyribose has one fewer carbon atom than ribose.",
+   "Deoxyribose has one extra oxygen atom compared with ribose.",
+   "Deoxyribose has one extra carbon atom compared with ribose."
   ]
  },
  "bio10-s1.0.4": {
-  "q": "Which four bases does DNA have, and which four does RNA have, with uracil in place of thymine?",
+  "q": "Which four bases does DNA have, and which four does RNA have?",
   "a": "DNA has adenine, thymine, cytosine and guanine; RNA has adenine, uracil, cytosine and guanine.",
   "d": [
    "DNA has adenine, thymine, cytosine and guanine; RNA has adenine, thymine, cytosine and guanine.",
@@ -159,9 +159,9 @@
   "q": "What does one base in a nucleotide represent, and what along a strand carries the genetic information?",
   "a": "Each base is one letter, and the order of bases along a strand carries the information, like letters making a word.",
   "d": [
-   "Each base is one letter, and the number of bases along a strand carries the information, like letters making a word.",
+   "Each base is one letter, and the total number of bases in a strand carries the information, like the number of letters in a word.",
    "Each base is one word, and the order of bases along a strand carries the information, like words making a sentence.",
-   "Each base is one word, and the number of bases along a strand carries the information, like words making a sentence."
+   "Each base is one word, and the total number of bases in a strand carries the information, like the number of words in a sentence."
   ]
  },
  "bio10-s1.1.0": {
@@ -184,11 +184,11 @@
  },
  "bio10-s1.2.0": {
   "q": "How many strands does DNA have, and where do the backbones and the bases lie?",
-  "a": "Two strands lie side by side, with the sugar–phosphate backbones outside and the bases pointing inwards, like a ladder's rails and rungs.",
+  "a": "Two strands lie side by side, with the sugar–phosphate backbones outside and the bases pointing inwards.",
   "d": [
-   "One long strand folds back on itself, with the sugar–phosphate backbones outside and the bases pointing inwards, like a ladder's rails and rungs.",
-   "Two strands lie side by side, with the bases outside and the sugar–phosphate backbones pointing inwards, like a ladder's rails and rungs.",
-   "One long strand folds back on itself, with the bases outside and the sugar–phosphate backbones pointing inwards, like a ladder's rails and rungs."
+   "One long strand folds back on itself, with the sugar–phosphate backbone outside and the bases pointing inwards.",
+   "Two strands lie side by side, with the bases outside and the sugar–phosphate backbones pointing inwards.",
+   "One long strand folds back on itself, with the bases outside and the sugar–phosphate backbone pointing inwards."
   ]
  },
  "bio10-s1.2.1": {
@@ -196,17 +196,17 @@
   "a": "Adenine pairs with thymine (A–T) and cytosine with guanine (C–G), called complementary base pairs.",
   "d": [
    "Adenine pairs with guanine (A–G) and cytosine with thymine (C–T), called complementary base pairs.",
-   "Adenine pairs with thymine (A–T) and cytosine with guanine (C–G), called identical base pairs.",
-   "Adenine pairs with guanine (A–G) and cytosine with thymine (C–T), called identical base pairs."
+   "Adenine pairs with thymine (A–T) and cytosine with guanine (C–G), called homologous base pairs.",
+   "Adenine pairs with guanine (A–G) and cytosine with thymine (C–T), called homologous base pairs."
   ]
  },
  "bio10-s1.2.2": {
   "q": "What does each DNA base pair consist of, and what does that do to the width of the rungs?",
   "a": "One purine with one pyrimidine, so every rung is the same width and the ladder stays an even shape.",
   "d": [
-   "Two purines, so every rung is the same width and the ladder stays an even shape.",
-   "One purine with one pyrimidine, so rung widths vary and the ladder becomes an uneven shape.",
-   "Two purines, so rung widths vary and the ladder becomes an uneven shape."
+   "Two purines, so every rung is too wide and the ladder bulges out of shape.",
+   "Two pyrimidines, so every rung is too narrow and the ladder pinches out of shape.",
+   "A sugar with a phosphate, so every rung is the same width and the ladder stays an even shape."
   ]
  },
  "bio10-s1.2.3": {

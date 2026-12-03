@@ -1,127 +1,227 @@
 {
-"chem2-s1.3.3": {"q": "Which principle does the orbital model rest on about an electron's position and path, and what follows from it?",
- "a": "The exact position and exact path of an electron cannot be known at the same time, so only probabilities can be given.",
- "d": ["The exact position and exact path of an electron cannot be known at the same time, so only approximate paths can be given.",
-       "The exact position and exact energy of an electron cannot be known at the same time, so only probabilities can be given.",
-       "The exact position and exact energy of an electron cannot be known at the same time, so only approximate paths can be given."]},
-"chem2-s1.3.b": {"q": "What is the status of the orbital model, and what does it describe about electrons?",
- "a": "It is the current model; it describes where electrons are likely to be found, not the path they follow.",
- "d": ["It is the current model; it describes the path electrons follow, not where they are likely to be found.",
-       "It is a superseded model; it describes where electrons are likely to be found, not the path they follow.",
-       "It is a superseded model; it describes the path electrons follow, not where they are likely to be found."]},
-"chem2-s1.4.0": {"q": "What two things did Dalton assume about atoms?",
- "a": "Atoms are indivisible, and all atoms of an element are identical.",
- "d": ["Atoms are indivisible, and all atoms of an element have different masses.",
-       "Atoms are made of smaller particles, and all atoms of an element are identical.",
-       "Atoms are made of smaller particles, and all atoms of an element have different masses."]},
-"chem2-s1.4.1": {"q": "Why is Dalton's model limited? Give the two pieces of evidence it could not explain.",
- "a": "Subatomic particles smaller than the atom exist, and isotopes show that atoms of one element can differ in mass.",
- "d": ["Subatomic particles smaller than the atom exist, and isotopes show that atoms of one element can differ in charge.",
-       "Atoms were found to combine in fixed ratios, and isotopes show that atoms of one element can differ in mass.",
-       "Atoms were found to combine in fixed ratios, and isotopes show that atoms of one element can differ in charge."]},
-"chem2-s1.4.2": {"q": "What did the plum pudding model assume about the atom's positive charge?",
- "a": "Positive charge is spread through the atom.",
- "d": ["Positive charge is held in a dense centre.",
-       "Positive charge is carried by orbiting particles.",
-       "Positive charge is stored in the outer shell."]},
-"chem2-s1.4.3": {"q": "Why is the plum pudding model limited, in terms of the gold-foil experiment?",
- "a": "It cannot explain the large deflections and bounced-back particles in the gold-foil experiment, which need a small, dense positive centre.",
- "d": ["It cannot explain the large deflections and bounced-back particles in the gold-foil experiment, which need electrons in fixed circular orbits.",
-       "It cannot explain the energy lost by particles passing through the gold foil, which need a small, dense positive centre.",
-       "It cannot explain the energy lost by particles passing through the gold foil, which need electrons in fixed circular orbits."]},
-"chem2-s1.4.b": {"q": "What does the limitation of each early model represent, and why do the first two models fail?",
- "a": "Evidence it could not explain; the first two fail because the atom has parts and a structure they did not allow for.",
- "d": ["Evidence it could not explain; the first two fail because electrons have wave properties and sublevels they did not allow for.",
-       "A mathematical error in its calculations; the first two fail because the atom has parts and a structure they did not allow for.",
-       "A mathematical error in its calculations; the first two fail because electrons have wave properties and sublevels they did not allow for."]},
-"chem2-s1.5.0": {"q": "What did the nuclear model assume about the electrons?",
- "a": "Electrons orbit the nucleus in the way planets do.",
- "d": ["Electrons are embedded in the positive charge like raisins.",
-       "Electrons occupy orbitals where they are likely found.",
-       "Electrons move in shells with fixed energy levels."]},
-"chem2-s1.5.1": {"q": "What does the nuclear model fail to say about electrons?",
- "a": "It does not say how electrons are arranged in the space around the nucleus.",
- "d": ["It does not say that electrons carry a negative charge, unlike protons.",
-       "It does not say that electrons are found outside the nucleus, around it.",
-       "It does not say how electrons are lost when atoms form positive ions."]},
-"chem2-s1.5.2": {"q": "Why would an atom be unstable according to the nuclear model, and what would the electron do?",
- "a": "A charged electron moving in a circle would be expected to lose energy and spiral into the nucleus, so the atom would not be stable.",
- "d": ["A charged electron moving in a circle would be expected to lose energy and spiral into the nucleus, so the atom would not be neutral.",
-       "A charged electron moving in a circle would be expected to gain energy and escape from the atom, so the atom would not be stable.",
-       "A charged electron moving in a circle would be expected to gain energy and escape from the atom, so the atom would not be neutral."]},
-"chem2-s1.5.3": {"q": "Which observation can the nuclear model not explain, and what is it?",
- "a": "Line spectra, the separate lines of light that an element emits.",
- "d": ["Continuous spectra, the unbroken band of colours that a hot solid emits.",
-       "Charge balance, the equal positive and negative charges in a neutral atom.",
-       "Alpha scattering, the large deflections of particles fired at gold foil."]},
-"chem2-s1.5.b": {"q": "What problem did the nuclear model fix, and what did it say little about?",
- "a": "It fixed the problem of the positive charge but said little about the electrons.",
- "d": ["It fixed the problem of the positive charge but said little about the nucleus.",
-       "It fixed the problem of the atom's mass but said little about the electrons.",
-       "It fixed the problem of the atom's mass but said little about the nucleus."]},
-"chem2-s1.6.0": {"q": "What did the Bohr model assume about the movement and energies of electrons?",
- "a": "Electrons move in fixed circular orbits with fixed energies.",
- "d": ["Electrons move in fixed circular orbits with continuously varying energies.",
-       "Electrons move in regions of probability with fixed energies.",
-       "Electrons move in regions of probability with continuously varying energies."]},
-"chem2-s1.6.1": {"q": "Which spectra can the Bohr model explain, and which can it not explain?",
- "a": "It explains the spectrum of hydrogen, which has one electron, but not the spectra of atoms with more than one electron.",
- "d": ["It explains the spectrum of hydrogen, which has one electron, but not the spectra of atoms with more than three electrons.",
-       "It explains the spectrum of helium, which has two electrons, but not the spectra of atoms with more than three electrons.",
-       "It explains the spectrum of helium, which has two electrons, but not the spectra of atoms with more than two electrons."]},
-"chem2-s1.6.2": {"q": "What two things does the Bohr model not account for?",
- "a": "It does not account for sublevels or for the wave nature of electrons.",
- "d": ["It does not account for sublevels or for the existence of a nucleus.",
-       "It does not account for fixed energy levels or for the wave nature of electrons.",
-       "It does not account for fixed energy levels or for the existence of a nucleus."]},
-"chem2-s1.6.3": {"q": "How does the Bohr model treat the electron's path, and what limit on knowledge does it ignore?",
- "a": "It treats the electron's exact path as known, but the exact position and path cannot be known at the same time.",
- "d": ["It treats the electron's exact path as known, but the exact position and energy cannot be known at the same time.",
-       "It treats the electron's energy as continuous, but the exact position and path cannot be known at the same time.",
-       "It treats the electron's energy as continuous, but the exact position and energy cannot be known at the same time."]},
-"chem2-s1.6.4": {"q": "What is the limitation of the orbital model, even though it is the best fit for the evidence?",
- "a": "It is the best fit for the evidence, but it is mathematical and abstract.",
- "d": ["It is the best fit for the evidence, but it ignores the wave nature of electrons.",
-       "It is the best fit for the evidence, but it cannot explain the spectrum of hydrogen.",
-       "It is the best fit for the evidence, but it assumes electrons follow fixed circular orbits."]},
-"chem2-s1.6.5": {"q": "What does the orbital model give about an electron's location, and what is its drawback?",
- "a": "It gives probabilities of where an electron is found, not exact positions, and is hard to picture.",
- "d": ["It gives probabilities of where an electron is found, not exact positions, and cannot explain line spectra.",
-       "It gives exact positions of where an electron is found, not probabilities, and is hard to picture.",
-       "It gives exact positions of where an electron is found, not probabilities, and cannot explain line spectra."]},
-"chem2-s1.6.b": {"q": "For which atoms did the Bohr model fix the nuclear model's problems, and which model is the best fit for the evidence?",
- "a": "It fixed them for hydrogen but not other atoms; the orbital model is the best fit, though it has its own limitation.",
- "d": ["It fixed them for hydrogen but not other atoms; the nuclear model is the best fit, though it has its own limitation.",
-       "It fixed them for all atoms, not only hydrogen; the orbital model is the best fit, though it has its own limitation.",
-       "It fixed them for all atoms, not only hydrogen; the nuclear model is the best fit, though it has its own limitation."]},
-"chem2-s1.7.0": {"q": "Why was each atomic model accepted, and why was it later replaced or refined?",
- "a": "It was accepted because it explained the evidence of its time, and was replaced or refined when new evidence did not fit.",
- "d": ["It was accepted because it explained the evidence of its time, and was replaced when a simpler model was proposed.",
-       "It was accepted because it was easy to picture, and was replaced or refined when new evidence did not fit.",
-       "It was accepted because it was easy to picture, and was replaced when a simpler model was proposed."]},
-"chem2-s1.7.1": {"q": "What can the Bohr model still explain well enough?",
- "a": "Flame colours and simple line spectra.",
- "d": ["Sublevels and the shapes of orbitals.",
-       "The wave nature of electrons and orbitals.",
-       "Spectra of atoms with many electrons."]},
-"chem2-s1.7.2": {"q": "Which feature of the Bohr model is still used to predict bonding, and what is an example?",
- "a": "The arrangement of electrons in shells, such as 2, 8, 8.",
- "d": ["The arrangement of electrons in shells, such as 2, 2, 6.",
-       "The arrangement of electrons in sublevels, such as 2, 8, 8.",
-       "The arrangement of electrons in sublevels, such as 2, 2, 6."]},
-"chem2-s1.7.3": {"q": "What does the nuclear model still explain well, even though it has been replaced?",
- "a": "Why atoms are mostly empty space.",
- "d": ["Why electrons have fixed energies in atoms.",
-       "Why atoms emit separate lines of light.",
-       "Why electrons occupy sublevels in atoms."]},
-"chem2-s1.7.b": {"q": "How do scientists judge a model, and why are replaced models not simply thrown away?",
- "a": "By how well it explains the evidence; replaced models are not useless, because they still work for what they explain well.",
- "d": ["By how well it explains the evidence; replaced models are kept only for teaching, because they are easy to picture.",
-       "By how recently it was proposed; replaced models are not useless, because they still work for what they explain well.",
-       "By how recently it was proposed; replaced models are kept only for teaching, because they are easy to picture."]},
-"chem2-s1.8.0": {"q": "Give the relative mass, relative charge and location of a proton.",
- "a": "Relative mass 1, relative charge +1, found in the nucleus.",
- "d": ["Relative mass 1, relative charge −1, found outside the nucleus.",
-       "Relative mass 1/1840, relative charge −1, found in the nucleus.",
-       "Relative mass 1/1840, relative charge +1, found outside the nucleus."]}
+ "chem2-s1.3.3": {
+  "q": "Which principle does the orbital model rest on, and what follows from it?",
+  "a": "The exact position and exact path of an electron cannot be known at the same time, so only probabilities can be given.",
+  "d": [
+   "The exact position and exact path of an electron cannot be known at the same time, so only approximate paths can be given.",
+   "The exact position and exact mass of an electron cannot be known at the same time, so only probabilities can be given.",
+   "The exact position and exact mass of an electron cannot be known at the same time, so only approximate paths can be given."
+  ]
+ },
+ "chem2-s1.3.b": {
+  "q": "What is the status of the orbital model, and what does it describe about electrons?",
+  "a": "It is the current model; it describes where electrons are likely to be found, not the path they follow.",
+  "d": [
+   "It is the current model; it describes the path electrons follow, not where they are likely to be found.",
+   "It is a superseded model; it describes where electrons are likely to be found, not the path they follow.",
+   "It is a superseded model; it describes the path electrons follow, not where they are likely to be found."
+  ]
+ },
+ "chem2-s1.4.0": {
+  "q": "What two things did Dalton assume about atoms?",
+  "a": "Atoms are indivisible, and all atoms of an element are identical.",
+  "d": [
+   "Atoms are indivisible, and all atoms of an element have different masses.",
+   "Atoms are made of smaller particles, and all atoms of an element are identical.",
+   "Atoms are made of smaller particles, and all atoms of an element have different masses."
+  ]
+ },
+ "chem2-s1.4.1": {
+  "q": "Why is Dalton's model limited? Give the two pieces of evidence it could not explain.",
+  "a": "Subatomic particles smaller than the atom exist, and isotopes show that atoms of one element can differ in mass.",
+  "d": [
+   "Subatomic particles smaller than the atom exist, and isotopes show that atoms of one element can differ in charge.",
+   "Atoms were found to combine in fixed ratios, and isotopes show that atoms of one element can differ in mass.",
+   "Atoms were found to combine in fixed ratios, and isotopes show that atoms of one element can differ in charge."
+  ]
+ },
+ "chem2-s1.4.2": {
+  "q": "What did Thomson's 1897 model assume about the atom's positive charge?",
+  "a": "Positive charge is spread through the atom.",
+  "d": [
+   "Positive charge is held in a dense centre.",
+   "Positive charge is carried by orbiting particles.",
+   "Positive charge is stored in the outer shell."
+  ]
+ },
+ "chem2-s1.4.3": {
+  "q": "Why is the plum pudding model limited, in terms of the gold-foil experiment?",
+  "a": "It cannot explain the large deflections and bounced-back particles in the gold-foil experiment, which need a small, dense positive centre.",
+  "d": [
+   "It cannot explain the large deflections and bounced-back particles in the gold-foil experiment, which need electrons in fixed circular orbits.",
+   "It cannot explain the energy lost by particles passing through the gold foil, which need a small, dense positive centre.",
+   "It cannot explain the energy lost by particles passing through the gold foil, which need electrons in fixed circular orbits."
+  ]
+ },
+ "chem2-s1.4.b": {
+  "q": "What does the limitation of each early model represent, and why do the first two models fail?",
+  "a": "Evidence it could not explain; the first two fail because the atom has parts and a structure they did not allow for.",
+  "d": [
+   "Evidence it could not explain; the first two fail because electrons have wave properties and sublevels they did not allow for.",
+   "A mathematical error in its calculations; the first two fail because the atom has parts and a structure they did not allow for.",
+   "A mathematical error in its calculations; the first two fail because electrons have wave properties and sublevels they did not allow for."
+  ]
+ },
+ "chem2-s1.5.0": {
+  "q": "What did the nuclear model assume about the electrons?",
+  "a": "Electrons orbit the nucleus in the way planets do.",
+  "d": [
+   "Electrons are embedded in the positive charge like raisins.",
+   "Electrons occupy orbitals where they are likely found.",
+   "Electrons move in shells with fixed energy levels."
+  ]
+ },
+ "chem2-s1.5.1": {
+  "q": "What does the nuclear model fail to say about electrons?",
+  "a": "It does not say how electrons are arranged in the space around the nucleus.",
+  "d": [
+   "It does not say that electrons carry a negative charge, unlike protons.",
+   "It does not say that electrons are found outside the nucleus, around it.",
+   "It does not say how electrons are lost when atoms form positive ions."
+  ]
+ },
+ "chem2-s1.5.2": {
+  "q": "According to the nuclear model, what would a charged electron moving in a circle be expected to do, making the atom unstable?",
+  "a": "It would lose energy and spiral into the nucleus.",
+  "d": [
+   "It would gain energy and escape from the atom.",
+   "It would lose energy and be repelled away from the nucleus.",
+   "It would gain energy and spiral outwards into a neighbouring atom."
+  ]
+ },
+ "chem2-s1.5.3": {
+  "q": "Which observation can the nuclear model not explain, and what is it?",
+  "a": "Line spectra, the separate lines of light that an element emits.",
+  "d": [
+   "Continuous spectra, the unbroken band of colours that a hot solid emits.",
+   "Charge balance, the equal positive and negative charges in a neutral atom.",
+   "Alpha scattering, the large deflections of particles fired at gold foil."
+  ]
+ },
+ "chem2-s1.5.b": {
+  "q": "The nuclear model fixed the problem of the positive charge in the plum pudding model. What did it say little about?",
+  "a": "It said little about the electrons.",
+  "d": [
+   "It said little about the mass of the atom.",
+   "It said little about where the positive charge sits.",
+   "It said little about the size of the nucleus."
+  ]
+ },
+ "chem2-s1.6.0": {
+  "q": "What did the Bohr model assume about the movement and energies of electrons?",
+  "a": "Electrons move in fixed circular orbits with fixed energies.",
+  "d": [
+   "Electrons move in fixed circular orbits with continuously varying energies.",
+   "Electrons move in regions of probability with fixed energies.",
+   "Electrons move in regions of probability with continuously varying energies."
+  ]
+ },
+ "chem2-s1.6.1": {
+  "q": "Which spectra can the Bohr model explain, and which can it not explain?",
+  "a": "It explains the spectrum of hydrogen, which has one electron, but not the spectra of atoms with more than one electron.",
+  "d": [
+   "It explains the spectrum of helium, which has two electrons, but not the spectra of atoms with more than two electrons.",
+   "It explains the spectra of atoms with up to three electrons, but not the spectra of atoms with more than three electrons.",
+   "It explains the spectrum of sodium, which has one outer electron, but not the spectra of atoms with a full outer shell."
+  ]
+ },
+ "chem2-s1.6.2": {
+  "q": "What two things does the Bohr model not account for?",
+  "a": "It does not account for sublevels or for the wave nature of electrons.",
+  "d": [
+   "It does not account for sublevels or for the existence of a nucleus.",
+   "It does not account for fixed energy levels or for the wave nature of electrons.",
+   "It does not account for fixed energy levels or for the existence of a nucleus."
+  ]
+ },
+ "chem2-s1.6.3": {
+  "q": "The Bohr model gives an electron a fixed, known path. What limit on knowledge does this ignore?",
+  "a": "That the exact position and exact path of an electron cannot be known at the same time.",
+  "d": [
+   "That the exact position and exact energy of an electron cannot be known at the same time.",
+   "That the exact charge and exact mass of an electron cannot be known at the same time.",
+   "That the exact speed and exact energy of an electron cannot be known at the same time."
+  ]
+ },
+ "chem2-s1.6.4": {
+  "q": "What is the limitation of the orbital model, even though it is the best fit for the evidence?",
+  "a": "It is the best fit for the evidence, but it is mathematical and abstract.",
+  "d": [
+   "It is the best fit for the evidence, but it ignores the wave nature of electrons.",
+   "It is the best fit for the evidence, but it cannot explain the spectrum of hydrogen.",
+   "It is the best fit for the evidence, but it assumes electrons follow fixed circular orbits."
+  ]
+ },
+ "chem2-s1.6.5": {
+  "q": "The orbital model gives probabilities of where an electron is found, not exact positions. What is its drawback?",
+  "a": "It is hard to picture.",
+  "d": [
+   "It cannot explain line spectra.",
+   "It cannot explain why atoms are neutral.",
+   "It only works for atoms with one electron."
+  ]
+ },
+ "chem2-s1.6.b": {
+  "q": "The Bohr model fixed the nuclear model's problems only for hydrogen. What is the limitation of the orbital model, the best fit for the evidence?",
+  "a": "It gives only probabilities of where electrons are found, so it is hard to picture.",
+  "d": [
+   "It only explains the spectrum of hydrogen, so it cannot be used for other atoms.",
+   "It treats the electron as a particle on a fixed path, so it cannot show waves.",
+   "It explains line spectra only for atoms with two electrons, so it is hard to apply."
+  ]
+ },
+ "chem2-s1.7.0": {
+  "q": "Why was each atomic model accepted, and why was it later replaced or refined?",
+  "a": "It was accepted because it explained the evidence of its time, and was replaced or refined when new evidence did not fit.",
+  "d": [
+   "It was accepted because it explained the evidence of its time, and was replaced when a simpler model was proposed.",
+   "It was accepted because it was easy to picture, and was replaced or refined when new evidence did not fit.",
+   "It was accepted because it was easy to picture, and was replaced when a simpler model was proposed."
+  ]
+ },
+ "chem2-s1.7.1": {
+  "q": "What can the Bohr model still explain well enough?",
+  "a": "Flame colours and simple line spectra.",
+  "d": [
+   "Sublevels and the shapes of orbitals.",
+   "The wave nature of electrons and orbitals.",
+   "Spectra of atoms with many electrons."
+  ]
+ },
+ "chem2-s1.7.2": {
+  "q": "Which feature of the Bohr model is still used to predict bonding, and what is an example?",
+  "a": "The arrangement of electrons in shells, such as 2, 8, 8.",
+  "d": [
+   "The arrangement of electrons in shells, such as 2, 2, 6.",
+   "The arrangement of electrons in sublevels, such as 2, 8, 8.",
+   "The arrangement of electrons in sublevels, such as 2, 2, 6."
+  ]
+ },
+ "chem2-s1.7.3": {
+  "q": "What does the nuclear model still explain well, even though it has been replaced?",
+  "a": "Why atoms are mostly empty space.",
+  "d": [
+   "Why electrons have fixed energies in atoms.",
+   "Why atoms emit separate lines of light.",
+   "Why electrons occupy sublevels in atoms."
+  ]
+ },
+ "chem2-s1.7.b": {
+  "q": "How do scientists judge a model, and why are replaced models not simply thrown away?",
+  "a": "By how well it explains the evidence; replaced models are not useless, because they still work for what they explain well.",
+  "d": [
+   "By how well it explains the evidence; replaced models are kept only for teaching, because they are easy to picture.",
+   "By how many scientists support it; replaced models are not useless, because they still work for what they explain well.",
+   "By how many scientists support it; replaced models are kept only for teaching, because they are easy to picture."
+  ]
+ },
+ "chem2-s1.8.0": {
+  "q": "Give the relative mass, relative charge and location of a proton.",
+  "a": "Relative mass 1, relative charge +1, found in the nucleus.",
+  "d": [
+   "Relative mass 1, relative charge −1, found outside the nucleus.",
+   "Relative mass 1/1840, relative charge −1, found in the nucleus.",
+   "Relative mass 1/1840, relative charge +1, found outside the nucleus."
+  ]
+ }
 }

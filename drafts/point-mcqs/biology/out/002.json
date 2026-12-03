@@ -1,127 +1,227 @@
 {
-"bio6-s1.6.0": {"q": "What are vaccines made from, and how do they protect the body?",
- "a": "Weakened or inactivated viruses or viral proteins, which train the immune system without causing the disease.",
- "d": ["Weakened or inactivated viruses or viral proteins, which supply ready-made antibodies without the immune system responding.",
-       "Fully active viruses or bacterial proteins, which train the immune system without causing the disease.",
-       "Fully active viruses or bacterial proteins, which supply ready-made antibodies without the immune system responding."]},
-"bio6-s1.6.1": {"q": "What role do harmless modified viruses play as vectors, and where are they used?",
- "a": "They carry genes into human cells, in gene therapy and in some vaccines.",
- "d": ["They carry genes into human cells, in phage therapy and in some antibiotics.",
-       "They remove faulty genes from human cells, in gene therapy and in some vaccines.",
-       "They remove faulty genes from human cells, in phage therapy and in some antibiotics."]},
-"bio6-s3.4.1": {"q": "Which organisms does the kingdom Protista include, and which protist causes potato blight?",
- "a": "Eukaryotes that belong in none of the other three eukaryotic kingdoms; Phytophthora infestans causes potato blight.",
- "d": ["Eukaryotes that belong in none of the other three eukaryotic kingdoms; Plasmodium causes potato blight.",
-       "Eukaryotes with tissues of the kind found in plants and animals; Phytophthora infestans causes potato blight.",
-       "Eukaryotes with tissues of the kind found in plants and animals; Plasmodium causes potato blight."]},
-"bio6-s3.4.2": {"q": "What are fungal cell walls made of, and how are most fungi built?",
- "a": "Cell walls of chitin; mostly multicellular, made of hyphae forming a mycelium.",
- "d": ["Cell walls of chitin; mostly unicellular, made of single cells forming colonies.",
-       "Cell walls of cellulose; mostly multicellular, made of hyphae forming a mycelium.",
-       "Cell walls of cellulose; mostly unicellular, made of single cells forming colonies."]},
-"bio7-s1.0.0": {"q": "What does a prokaryotic cell lack, and which organisms have prokaryotic cells?",
- "a": "No nucleus or membrane-bound organelles; bacteria and archaea are prokaryotes.",
- "d": ["No nucleus or membrane-bound organelles; protists and fungi are prokaryotes.",
-       "No nucleus but has membrane-bound organelles; bacteria and archaea are prokaryotes.",
-       "No nucleus but has membrane-bound organelles; protists and fungi are prokaryotes."]},
-"bio7-s1.0.1": {"q": "How is the DNA of a eukaryotic cell enclosed, and which organisms have eukaryotic cells?",
- "a": "In a nucleus with a double membrane; protists, fungi, plants and animals.",
- "d": ["In a nucleus with a double membrane; bacteria, archaea, plants and animals.",
-       "In a nucleus with a single membrane; protists, fungi, plants and animals.",
-       "In a nucleus with a single membrane; bacteria, archaea, plants and animals."]},
-"bio7-s1.2.0": {"q": "Where is DNA held in a prokaryote, and what does the eukaryotic nucleus have?",
- "a": "In a nucleoid with no membrane; eukaryotes have a nuclear envelope with nuclear pores.",
- "d": ["In a nucleoid with no membrane; eukaryotes have a nuclear envelope with no pores.",
-       "In a nucleoid inside a membrane; eukaryotes have a nuclear envelope with nuclear pores.",
-       "In a nucleoid inside a membrane; eukaryotes have a nuclear envelope with no pores."]},
-"bio7-s2.0.0": {"q": "What does magnification mean in microscopy, and what size is a ×100 image?",
- "a": "How many times larger the image is than the real object; ×100 means 100 times the real size.",
- "d": ["How many times larger the image is than the real object; ×100 means 1000 times the real size.",
-       "The ability to show close points as separate points; ×100 means 100 times the real size.",
-       "The ability to show close points as separate points; ×100 means 1000 times the real size."]},
-"bio7-s2.0.3": {"q": "How is total magnification worked out for a ×10 eyepiece with a ×40 objective, and what is the result?",
- "a": "Multiply eyepiece by objective magnification, giving ×400.",
- "d": ["Add eyepiece to objective magnification, giving ×50.",
-       "Divide objective by eyepiece magnification, giving ×4.",
-       "Subtract eyepiece from objective magnification, giving ×30."]},
-"bio7-s2.1.0": {"q": "Which lens do you look through on a light microscope, what is its usual magnification, and what does it magnify?",
- "a": "The eyepiece (ocular) lens, usually ×10, magnifying the image from the objective.",
- "d": ["The eyepiece (ocular) lens, usually ×40, magnifying the image from the objective.",
-       "The objective lens, usually ×10, magnifying the image from the eyepiece.",
-       "The objective lens, usually ×40, magnifying the image from the eyepiece."]},
-"bio7-s2.1.2": {"q": "What is the stage with clips on a light microscope, and what is its job?",
- "a": "A platform that holds the slide in place over the hole through which light passes.",
- "d": ["A lens under the platform that focuses light onto the specimen through the hole.",
-       "A ring that adjusts the amount of light reaching the specimen through the hole.",
-       "A mount that holds the objective lenses so they can be swapped over the hole."]},
-"bio7-s2.1.3": {"q": "How far does the coarse focus knob move the stage, and at what power is it used?",
- "a": "It moves the stage a long way quickly, so it is used at low power only.",
- "d": ["It moves the stage a long way quickly, so it is used at high power only.",
-       "It moves the stage a small distance slowly, so it is used at low power only.",
-       "It moves the stage a small distance slowly, so it is used at high power only."]},
-"bio7-s2.1.4": {"q": "What does the fine focus knob do, and when is it the only focus used?",
- "a": "It moves the stage a small distance for a sharp image, and is the only focus used at high power.",
- "d": ["It moves the stage a small distance for a sharp image, and is the only focus used at low power.",
-       "It moves the stage a long way quickly for a rough image, and is the only focus used at high power.",
-       "It moves the stage a long way quickly for a rough image, and is the only focus used at low power."]},
-"bio7-s2.2.2": {"q": "What does the iris diaphragm adjust, and what does using less light do for pale, unstained cells?",
- "a": "It adjusts the amount of light reaching the specimen; less light improves contrast.",
- "d": ["It adjusts the amount of light reaching the specimen; less light improves magnification.",
-       "It adjusts the colour of light reaching the specimen; less light improves contrast.",
-       "It adjusts the colour of light reaching the specimen; less light improves magnification."]},
-"bio7-s2.3.2": {"q": "When setting up a light microscope, where is the slide clipped, and why must the specimen be positioned there?",
- "a": "On the stage with the specimen over the hole, so light can pass through it.",
- "d": ["On the stage with the specimen over the hole, so the objective cannot touch it.",
-       "On the nosepiece with the specimen under the lens, so light can pass through it.",
-       "On the nosepiece with the specimen under the lens, so the objective cannot touch it."]},
-"bio7-s2.3.8": {"q": "What should be recorded with every drawing made from a light microscope?",
- "a": "The total magnification used to view the specimen.",
- "d": ["The resolving power used to view the specimen.",
-       "The thickness of the slide used to view the specimen.",
-       "The light intensity used to view the specimen."]},
-"bio7-s2.5.0": {"q": "What is a wet mount: what is the specimen placed in, and what covers it?",
- "a": "A specimen in a drop of water or stain on a glass slide, covered with a coverslip.",
- "d": ["A specimen in a drop of water or stain on a glass slide, covered with filter paper.",
-       "A specimen in a drop of oil on a glass slide, covered with a coverslip.",
-       "A specimen in a drop of oil on a glass slide, covered with filter paper."]},
-"bio7-s2.5.1": {"q": "How thick should a specimen for a light microscope be, and why?",
- "a": "Ideally one layer of cells thick, so light can pass through and cells do not overlap.",
- "d": ["Ideally one layer of cells thick, so the lamp cannot heat it and cells do not dry out.",
-       "Ideally several layers of cells thick, so light can pass through and cells do not overlap.",
-       "Ideally several layers of cells thick, so the lamp cannot heat it and cells do not dry out."]},
-"bio7-s2.5.2": {"q": "Which stain is used on plant cells, and what colours does it give the nucleus and starch?",
- "a": "Iodine solution; it stains the nucleus yellow-brown and turns starch blue-black.",
- "d": ["Iodine solution; it stains the nucleus dark blue and turns starch yellow-brown.",
-       "Methylene blue; it stains the nucleus yellow-brown and turns starch blue-black.",
-       "Methylene blue; it stains the nucleus dark blue and turns starch yellow-brown."]},
-"bio7-s2.5.3": {"q": "At what angle is a coverslip lowered with a mounted needle, and what does this achieve?",
- "a": "About 45°, which pushes air out ahead of it and avoids air bubbles.",
- "d": ["About 45°, which spreads the stain evenly and stops the coverslip cracking.",
-       "About 90°, which pushes air out ahead of it and avoids air bubbles.",
-       "About 90°, which spreads the stain evenly and stops the coverslip cracking."]},
-"bio7-s2.5.4": {"q": "What three jobs does a coverslip do, and how is excess liquid removed?",
- "a": "It keeps the specimen flat, stops it drying out and protects the objective lens; excess liquid is removed by touching filter paper to the edge.",
- "d": ["It keeps the specimen flat, stops it drying out and protects the eyepiece lens; excess liquid is removed by touching filter paper to the edge.",
-       "It keeps the specimen flat, stops it drying out and protects the objective lens; excess liquid is removed by tilting the slide so it runs off.",
-       "It keeps the specimen flat, stops it drying out and protects the eyepiece lens; excess liquid is removed by tilting the slide so it runs off."]},
-"bio7-s2.7.1": {"q": "What is the maximum useful magnification of a light microscope, and how does an electron microscope compare?",
- "a": "About ×1000–1500, compared with hundreds of thousands of times or more for electron microscopes.",
- "d": ["About ×1000–1500, compared with only a few thousand times at most for electron microscopes.",
-       "About ×100–150, compared with hundreds of thousands of times or more for electron microscopes.",
-       "About ×100–150, compared with only a few thousand times at most for electron microscopes."]},
-"bio7-s3.0.0": {"q": "Where is a plant cell wall relative to the cell membrane, what is it mainly made of, and how permeable is it?",
- "a": "A rigid layer outside the cell membrane, made mainly of cellulose fibres, that is fully permeable.",
- "d": ["A rigid layer outside the cell membrane, made mainly of chitin fibres, that is selectively permeable.",
-       "A rigid layer inside the cell membrane, made mainly of cellulose fibres, that is selectively permeable.",
-       "A rigid layer inside the cell membrane, made mainly of chitin fibres, that is fully permeable."]},
-"bio7-s3.0.1": {"q": "What does the cell wall do when a plant cell takes in water by osmosis, and what state does the cell reach?",
- "a": "It stops the cell bursting, so the cell becomes firm (turgid), which supports non-woody plants.",
- "d": ["It stops the cell bursting, so the cell becomes limp (flaccid), which supports woody plants.",
-       "It stops the cell shrinking, so the cell becomes firm (turgid), which supports woody plants.",
-       "It stops the cell shrinking, so the cell becomes limp (flaccid), which supports non-woody plants."]},
-"bio7-s3.0.2": {"q": "Which cells have cell walls, and can the cell wall be seen with a light microscope?",
- "a": "Plant cells, fungi and bacteria, but not animal cells; visible with the light microscope.",
- "d": ["Plant cells, fungi and bacteria, but not animal cells; visible only with an electron microscope.",
-       "Plant cells, fungi and animal cells, but not bacteria; visible with the light microscope.",
-       "Plant cells, fungi and animal cells, but not bacteria; visible only with an electron microscope."]}
+ "bio6-s1.6.0": {
+  "q": "Vaccines are made from weakened or inactivated viruses or from viral proteins. How do they protect the body?",
+  "a": "They train the immune system to respond to the virus without causing the disease.",
+  "d": [
+   "They supply ready-made antibodies that fight the virus without the immune system responding.",
+   "They kill the virus directly inside the body, as an antibiotic would, without the immune system responding.",
+   "They coat the body cells so the virus cannot enter, without the immune system learning anything."
+  ]
+ },
+ "bio6-s1.6.1": {
+  "q": "Harmless modified viruses are used as vectors to deliver genes into human cells. Where are they used?",
+  "a": "In gene therapy and in some vaccines.",
+  "d": [
+   "In phage therapy and in some antibiotics.",
+   "In gene therapy and in some antibiotics.",
+   "In phage therapy and in some vaccines."
+  ]
+ },
+ "bio6-s3.4.1": {
+  "q": "Which organisms does the kingdom Protista include, and which protist causes potato blight?",
+  "a": "Eukaryotes that belong in none of the other three eukaryotic kingdoms; Phytophthora infestans causes potato blight.",
+  "d": [
+   "Eukaryotes that belong in none of the other three eukaryotic kingdoms; Plasmodium causes potato blight.",
+   "Eukaryotes with tissues of the kind found in plants and animals; Phytophthora infestans causes potato blight.",
+   "Eukaryotes with tissues of the kind found in plants and animals; Plasmodium causes potato blight."
+  ]
+ },
+ "bio6-s3.4.2": {
+  "q": "What are fungal cell walls made of, and how are most fungi built?",
+  "a": "Cell walls of chitin; mostly multicellular, made of hyphae forming a mycelium.",
+  "d": [
+   "Cell walls of chitin; mostly unicellular, made of single cells forming colonies.",
+   "Cell walls of cellulose; mostly multicellular, made of hyphae forming a mycelium.",
+   "Cell walls of cellulose; mostly unicellular, made of single cells forming colonies."
+  ]
+ },
+ "bio7-s1.0.0": {
+  "q": "What does a prokaryotic cell lack, and which organisms have prokaryotic cells?",
+  "a": "No nucleus or membrane-bound organelles; bacteria and archaea are prokaryotes.",
+  "d": [
+   "No nucleus or membrane-bound organelles; protists and fungi are prokaryotes.",
+   "No nucleus but has membrane-bound organelles; bacteria and archaea are prokaryotes.",
+   "No nucleus but has membrane-bound organelles; protists and fungi are prokaryotes."
+  ]
+ },
+ "bio7-s1.0.1": {
+  "q": "How is the DNA of a eukaryotic cell enclosed, and which organisms have eukaryotic cells?",
+  "a": "In a nucleus with a double membrane; protists, fungi, plants and animals.",
+  "d": [
+   "In a nucleus with a double membrane; bacteria, archaea, plants and animals.",
+   "In a nucleus with a single membrane; protists, fungi, plants and animals.",
+   "In a nucleus with a single membrane; bacteria, archaea, plants and animals."
+  ]
+ },
+ "bio7-s1.2.0": {
+  "q": "Where is DNA held in a prokaryote, and what does the eukaryotic nucleus have?",
+  "a": "In a nucleoid with no membrane; eukaryotes have a nuclear envelope with nuclear pores.",
+  "d": [
+   "In a nucleoid with no membrane; eukaryotes have a nuclear envelope with no pores.",
+   "In a nucleoid inside a membrane; eukaryotes have a nuclear envelope with nuclear pores.",
+   "In a nucleoid inside a membrane; eukaryotes have a nuclear envelope with no pores."
+  ]
+ },
+ "bio7-s2.0.0": {
+  "q": "What does magnification mean in microscopy?",
+  "a": "How many times larger the image is than the real object.",
+  "d": [
+   "The ability to show two close points as separate points.",
+   "How strongly the image stands out against its background.",
+   "How much of the real object fits into the field of view."
+  ]
+ },
+ "bio7-s2.0.3": {
+  "q": "Total magnification is eyepiece magnification multiplied by objective magnification. What is it for a ×10 eyepiece with a ×40 objective?",
+  "a": "×400",
+  "d": [
+   "×50",
+   "×4000",
+   "×40"
+  ]
+ },
+ "bio7-s2.1.0": {
+  "q": "What is the usual magnification of the eyepiece (ocular) lens, and what does it magnify?",
+  "a": "Usually ×10, magnifying the image from the objective.",
+  "d": [
+   "Usually ×40, magnifying the image from the objective.",
+   "Usually ×10, magnifying the specimen directly.",
+   "Usually ×40, magnifying the specimen directly."
+  ]
+ },
+ "bio7-s2.1.2": {
+  "q": "What is the stage with clips on a light microscope?",
+  "a": "A platform that holds the slide in place over the hole through which light passes.",
+  "d": [
+   "A platform that holds the objective lenses in place over the slide while they are swapped.",
+   "A platform that holds the lamp in place beneath the hole through which light passes.",
+   "A platform that holds the condenser lens in place under the slide to focus the light."
+  ]
+ },
+ "bio7-s2.1.3": {
+  "q": "The coarse focus knob moves the stage a long way quickly. At what power is it used?",
+  "a": "At low power only.",
+  "d": [
+   "At high power only.",
+   "At medium power only.",
+   "At every power."
+  ]
+ },
+ "bio7-s2.1.4": {
+  "q": "The fine focus knob moves the stage or tube a small distance to give a sharp image. At what power is it the only focus used?",
+  "a": "At high power.",
+  "d": [
+   "At low power.",
+   "At medium power.",
+   "At every power."
+  ]
+ },
+ "bio7-s2.2.2": {
+  "q": "Using less light with the iris diaphragm helps pale, unstained cells, which look washed out in bright light. What does it improve?",
+  "a": "Contrast, so the nearly transparent cells stand out.",
+  "d": [
+   "Focus, so the image stays sharp without the fine focus knob.",
+   "Colour, so the cells show their natural pigments.",
+   "Field of view, so more cells fit into the image."
+  ]
+ },
+ "bio7-s2.3.2": {
+  "q": "When setting up a light microscope, how is the slide positioned on the stage so that light can pass through the specimen?",
+  "a": "Clipped on the stage with the specimen over the hole.",
+  "d": [
+   "Clipped on the stage with the specimen beside the hole.",
+   "Clipped on the stage with the specimen at the far edge of the stage.",
+   "Clipped on the stage with the specimen over the clips."
+  ]
+ },
+ "bio7-s2.3.8": {
+  "q": "What should be recorded with every drawing made from a light microscope?",
+  "a": "The total magnification used to view the specimen.",
+  "d": [
+   "The resolving power used to view the specimen.",
+   "The thickness of the slide used to view the specimen.",
+   "The light intensity used to view the specimen."
+  ]
+ },
+ "bio7-s2.5.0": {
+  "q": "A wet mount places the specimen in a drop of water or stain on a clean glass slide. What covers it?",
+  "a": "A thin square of glass called a coverslip.",
+  "d": [
+   "A second glass slide, pressed on top.",
+   "A thin layer of oil, spread over the top.",
+   "A strip of clear sticky tape, pressed on top."
+  ]
+ },
+ "bio7-s2.5.1": {
+  "q": "A specimen for a light microscope is ideally one layer of cells thick. Why?",
+  "a": "So light can pass through it and the cells do not overlap.",
+  "d": [
+   "So the stain can soak through it and the cells keep their shape.",
+   "So the lamp cannot heat it and the cells do not dry out.",
+   "So the coverslip lies flat on it and no air bubbles form."
+  ]
+ },
+ "bio7-s2.5.2": {
+  "q": "Which stain is used on plant cells to stain the nucleus yellow-brown and turn starch blue-black?",
+  "a": "Iodine solution.",
+  "d": [
+   "Methylene blue.",
+   "Benedict's reagent.",
+   "Biuret reagent."
+  ]
+ },
+ "bio7-s2.5.3": {
+  "q": "At what angle is a coverslip lowered with a mounted needle, and what does this achieve?",
+  "a": "About 45°, which pushes air out ahead of it and avoids air bubbles.",
+  "d": [
+   "About 45°, which spreads the stain evenly and stops the coverslip cracking.",
+   "About 90°, which pushes air out ahead of it and avoids air bubbles.",
+   "About 90°, which spreads the stain evenly and stops the coverslip cracking."
+  ]
+ },
+ "bio7-s2.5.4": {
+  "q": "What three jobs does a coverslip do, and how is excess liquid removed?",
+  "a": "It keeps the specimen flat, stops it drying out and protects the objective lens from the liquid; excess liquid is removed by touching filter paper to the edge.",
+  "d": [
+   "It keeps the specimen flat, stops it drying out and protects the objective lens from the liquid; excess liquid is removed by tilting the slide so it runs off.",
+   "It keeps the specimen flat, stops it drying out and stops the lamp's heat damaging it; excess liquid is removed by touching filter paper to the edge.",
+   "It keeps the specimen flat, stops it drying out and stops the lamp's heat damaging it; excess liquid is removed by tilting the slide so it runs off."
+  ]
+ },
+ "bio7-s2.7.1": {
+  "q": "What is the maximum useful magnification of a light microscope, and how does an electron microscope compare?",
+  "a": "About ×1000–1500, compared with hundreds of thousands of times or more for electron microscopes.",
+  "d": [
+   "About ×1000–1500, compared with only a few thousand times at most for electron microscopes.",
+   "About ×100–150, compared with hundreds of thousands of times or more for electron microscopes.",
+   "About ×100–150, compared with only a few thousand times at most for electron microscopes."
+  ]
+ },
+ "bio7-s3.0.0": {
+  "q": "Where is a plant cell wall relative to the cell membrane, what is it mainly made of, and how permeable is it?",
+  "a": "A rigid layer outside the cell membrane, made mainly of cellulose fibres, that is fully permeable.",
+  "d": [
+   "A rigid layer outside the cell membrane, made mainly of chitin fibres, that is selectively permeable.",
+   "A rigid layer inside the cell membrane, made mainly of cellulose fibres, that is selectively permeable.",
+   "A rigid layer inside the cell membrane, made mainly of chitin fibres, that is fully permeable."
+  ]
+ },
+ "bio7-s3.0.1": {
+  "q": "A plant cell takes in water by osmosis, so its cell wall stops it bursting and the cell becomes firm (turgid). What does this firm state support?",
+  "a": "Non-woody plants.",
+  "d": [
+   "Woody plants.",
+   "Plant roots only.",
+   "Animal tissues."
+  ]
+ },
+ "bio7-s3.0.2": {
+  "q": "Which cells have cell walls, and can the cell wall be seen with a light microscope?",
+  "a": "Plant cells, fungi and bacteria, but not animal cells; visible with the light microscope.",
+  "d": [
+   "Plant cells, fungi and bacteria, but not animal cells; visible only with an electron microscope.",
+   "Plant cells, fungi and animal cells, but not bacteria; visible with the light microscope.",
+   "Plant cells, fungi and animal cells, but not bacteria; visible only with an electron microscope."
+  ]
+ }
 }

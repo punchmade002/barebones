@@ -10,11 +10,11 @@
  },
  "ch10-s3.0.1": {
   "q": "How do debt and equity differ in repayment and in what the providers of the money get?",
-  "a": "Debt is borrowed money repaid with interest; equity comes from owners and shareholders, who share control and profit.",
+  "a": "Debt is borrowed money that must be repaid with interest; equity comes from owners and shareholders, who share control and profit.",
   "d": [
-   "Debt is borrowed money repaid with interest; equity comes from owners and shareholders, who have no say in running the business.",
-   "Debt is borrowed money repaid only if the business makes a profit; equity comes from owners and shareholders, who share control and profit.",
-   "Debt is borrowed money repaid only if the business makes a profit; equity comes from owners and shareholders, who have no say in running the business."
+   "Debt is borrowed money that must be repaid with interest; equity comes from owners and shareholders, who receive fixed interest and have no control.",
+   "Debt is borrowed money that must be repaid without interest; equity comes from owners and shareholders, who share control and profit.",
+   "Debt is borrowed money that must be repaid without interest; equity comes from owners and shareholders, who receive fixed interest and have no control."
   ]
  },
  "ch10-s3.0.b": {
@@ -27,156 +27,156 @@
   ]
  },
  "ch10-s3.1.0": {
-  "q": "How does a bank overdraft work, how is interest charged on it, and why is it flexible?",
-  "a": "The current account goes below zero up to an agreed limit, with interest on the amount used, so the business borrows only what it needs on the day.",
+  "q": "How is interest charged on a bank overdraft, and what makes it flexible?",
+  "a": "Interest is charged only on the amount used, so the business borrows only what it needs on the day.",
   "d": [
-   "The current account goes below zero up to an agreed limit, with interest on the full limit, so the business borrows only what it needs on the day.",
-   "The current account goes below zero up to an agreed limit, with interest on the amount used, so the business borrows a fixed sum agreed for the year.",
-   "The current account goes below zero up to an agreed limit, with interest on the full limit, so the business borrows a fixed sum agreed for the year."
+   "Interest is charged on the full agreed limit, so the business can borrow up to that limit without further approval.",
+   "Interest is charged only on the amount used, so the business can borrow beyond the agreed limit whenever it wants.",
+   "Interest is charged on the full agreed limit, so the business borrows a fixed sum agreed for the year."
   ]
  },
  "ch10-s3.1.1": {
   "q": "When can a bank usually ask for an overdraft to be repaid, and what does this mean for the business?",
   "a": "The bank can usually ask for repayment at short notice, so it is a flexible but less secure source of finance.",
   "d": [
-   "The bank can usually ask for repayment at short notice, so it is a less flexible but more secure source of finance.",
-   "The bank can usually ask for repayment only at the end of a fixed term, so it is a flexible but less secure source of finance.",
-   "The bank can usually ask for repayment only at the end of a fixed term, so it is a less flexible but more secure source of finance."
+   "The bank can usually ask for repayment only at the end of a fixed term, so it is a less flexible but more secure source of finance.",
+   "The bank can usually ask for repayment only after the annual review, so it is a flexible and fully secure source of finance.",
+   "The bank can usually ask for repayment only once the business is making a loss, so it is a flexible but less secure source of finance."
   ]
  },
  "ch10-s3.1.b": {
   "q": "How long is short-term finance normally repaid over, and which need does it suit and why?",
   "a": "It is normally repaid within a year and suits working capital, as the cash flows back quickly from sales.",
   "d": [
-   "It is normally repaid within a year and suits fixed assets, as the cash flows back slowly over many years.",
-   "It is normally repaid within five years and suits working capital, as the cash flows back quickly from sales.",
-   "It is normally repaid within five years and suits fixed assets, as the cash flows back slowly over many years."
+   "It is normally repaid within five years and suits fixed assets, as the cash flows back slowly over many years.",
+   "It is normally repaid within a month and suits wage bills only, as the cash flows back from sales within days.",
+   "It is normally repaid within five years and suits expansion projects, as the cash flows back steadily from new sales."
   ]
  },
  "ch10-s3.4.4": {
   "q": "What are retained earnings, and what do they cost the business in interest and control?",
   "a": "Profits kept in the business rather than paid out, carrying no interest and no loss of control.",
   "d": [
-   "Cash set aside in a bank account rather than spent, carrying no interest and no loss of control.",
-   "Profits kept in the business rather than paid out, carrying a fixed interest cost but no loss of control.",
-   "Cash set aside in a bank account rather than spent, carrying a fixed interest cost but no loss of control."
+   "Money borrowed from the bank and repaid later, carrying a fixed interest cost but no loss of control.",
+   "New share capital from outside investors, carrying no interest but a share of control given up.",
+   "Profits paid out to shareholders as dividends, carrying a fixed interest cost and a share of control given up."
   ]
  },
  "ch10-s3.7.0": {
-  "q": "How should the term of finance be matched to its purpose, and why is an overdraft a poor way to buy premises?",
-  "a": "Short-term finance for working capital and long-term finance for fixed assets; an overdraft for premises is a mistake because the bank can ask for repayment at short notice.",
+  "q": "Why is using an overdraft to buy premises a common mistake?",
+  "a": "The bank can ask for repayment at short notice, while premises are a long-term asset.",
   "d": [
-   "Long-term finance for working capital and short-term finance for fixed assets; an overdraft for premises is a mistake because the bank can ask for repayment at short notice.",
-   "Short-term finance for working capital and long-term finance for fixed assets; an overdraft for premises is a mistake because interest is charged on the full limit.",
-   "Long-term finance for working capital and short-term finance for fixed assets; an overdraft for premises is a mistake because interest is charged on the full limit."
+   "Interest is charged on the full agreed limit, however little of it the business uses.",
+   "The bank takes a share of ownership in the premises, so the owners lose control.",
+   "The overdraft must be repaid in fixed instalments over the whole life of the premises."
   ]
  },
  "ch10-s3.7.1": {
-  "q": "What does debt do to ownership, and what is its drawback in a weak year?",
-  "a": "Debt keeps ownership intact, but its fixed interest and repayments must still be met in a weak year.",
+  "q": "What does debt do to ownership, and what happens to its interest and repayments in a weak year?",
+  "a": "Debt keeps ownership intact, and its fixed interest and repayments must still be met in a weak year.",
   "d": [
-   "Debt dilutes ownership, but its fixed interest and repayments must still be met in a weak year.",
-   "Debt keeps ownership intact, but its fixed interest and repayments can be paused in a weak year.",
-   "Debt dilutes ownership, but its fixed interest and repayments can be paused in a weak year."
+   "Debt keeps ownership intact, and its interest and repayments fall in line with profits in a weak year.",
+   "Debt dilutes ownership, and its fixed interest and repayments must still be met in a weak year.",
+   "Debt dilutes ownership, and its interest and repayments fall in line with profits in a weak year."
   ]
  },
  "ch11-s2.0.1": {
   "q": "What two things does a growing market share increase for a firm, and with which parties?",
   "a": "It increases bargaining power with suppliers and brand recognition with customers.",
   "d": [
-   "It increases bargaining power with lenders and brand recognition with customers.",
-   "It increases bargaining power with suppliers and brand recognition with competitors.",
-   "It increases bargaining power with lenders and brand recognition with competitors."
+   "It increases bargaining power with employees and brand recognition with customers.",
+   "It increases bargaining power with suppliers and access to credit from lenders.",
+   "It increases bargaining power with employees and access to credit from lenders."
   ]
  },
  "ch11-s2.0.2": {
-  "q": "What does diversification involve, and how does it help a firm?",
-  "a": "Selling a wider range of products or in more markets spreads risk, so a fall in one product does not sink the business.",
+  "q": "Diversification means selling a wider range of products or in more markets. How does it help a firm?",
+  "a": "It spreads risk, so a fall in one product or market does not sink the whole business.",
   "d": [
-   "Selling a wider range of products or in more markets locks customers into one brand, so a fall in one product is offset by loyal buyers.",
-   "Selling the same single product at a lower price in its existing market spreads risk, so a fall in one product does not sink the business.",
-   "Selling the same single product at a lower price in its existing market locks customers into one brand, so a fall in sales is offset by loyal buyers."
+   "It lowers the average cost of each product, so a fall in one product is offset by cheaper production.",
+   "It builds loyalty to a single brand, so a fall in one product is offset by loyal buyers.",
+   "It gives the firm control over its suppliers, so a fall in one product is offset by lower input prices."
   ]
  },
  "ch11-s2.0.3": {
-  "q": "Why can growth be necessary for survival, and what do firms often grow to defend or build?",
-  "a": "A growing competitor with lower costs may squeeze a small firm out of the market, so firms grow to defend or build competitive advantage.",
+  "q": "A growing competitor with lower costs may squeeze a small firm out of the market. What do firms often grow to defend or build?",
+  "a": "Their competitive advantage.",
   "d": [
-   "A growing competitor with higher prices may squeeze a small firm out of the market, so firms grow to defend or build competitive advantage.",
-   "A growing competitor with lower costs may squeeze a small firm out of the market, so firms grow to defend or build liquidity.",
-   "A growing competitor with higher prices may squeeze a small firm out of the market, so firms grow to defend or build liquidity."
+   "Their liquidity.",
+   "Their credit rating.",
+   "Their tax allowances."
   ]
  },
  "ch11-s2.0.b": {
   "q": "What must a business adapt to in order to survive, and what is expansion?",
   "a": "It must adapt to customers, competitors and technology; expansion is a decision to grow output, markets or products.",
   "d": [
-   "It must adapt to customers, competitors and technology; expansion is a decision to lower prices, wages or output.",
+   "It must adapt to customers, competitors and technology; expansion is a decision to change legal form, ownership or location.",
    "It must adapt to suppliers, banks and regulators; expansion is a decision to grow output, markets or products.",
-   "It must adapt to suppliers, banks and regulators; expansion is a decision to lower prices, wages or output."
+   "It must adapt to suppliers, banks and regulators; expansion is a decision to change legal form, ownership or location."
   ]
  },
  "ch11-s2.1.0": {
-  "q": "What is new product development, and why does it suit a firm with an established name?",
-  "a": "Adding products to the range, building on its existing brand and skills, so customers already trust the name.",
+  "q": "New product development adds products to the range. Why does it suit a firm with an established name?",
+  "a": "It builds on the firm's existing brand and skills, so customers already trust the name.",
   "d": [
-   "Adding products to the range, using a new brand and new skills, so customers must learn to trust the name.",
-   "Selling existing products in new regions, building on its existing brand and skills, so customers already trust the name.",
-   "Selling existing products in new regions, using a new brand and new skills, so customers must learn to trust the name."
+   "It lets the firm launch under a new brand name, so customers judge each product on its own.",
+   "It avoids spending on research and design, because customers already buy the firm's products.",
+   "It uses the firm's existing cash reserves, so no outside finance is needed for the launch."
   ]
  },
  "ch11-s2.1.1": {
-  "q": "What does entering new markets mean as an organic strategy?",
-  "a": "Selling existing or new products to new customer groups or places, for example a new region or age group.",
+  "q": "Entering new markets is an organic strategy. Which products does it involve selling to new customer groups or places?",
+  "a": "Existing or new products, for example in a new region or age group.",
   "d": [
-   "Selling existing or new products to the same customers online, for example a new website or app.",
-   "Selling only new products to new customer groups or places, for example a new region or age group.",
-   "Selling only new products to the same customers online, for example a new website or app."
+   "Existing products only, for example in a new region or age group.",
+   "New products only, for example in a new region or age group.",
+   "Products bought in from other firms, for example in a new region or age group."
   ]
  },
  "ch11-s2.1.2": {
   "q": "What does increasing capacity involve, and why does a firm do it?",
   "a": "Investing in more premises, machinery or staff so the firm can produce more to meet rising demand.",
   "d": [
-   "Investing in more advertising, discounts or stock so the firm can sell more to meet rising demand.",
-   "Investing in more premises, machinery or staff so the firm can hold reserves in case demand falls.",
-   "Investing in more advertising, discounts or stock so the firm can hold reserves in case demand falls."
+   "Investing in more premises, machinery or staff so the firm can enter new markets abroad.",
+   "Buying out a rival's premises, machinery and staff so the firm can produce more to meet rising demand.",
+   "Investing in more research and design staff so the firm can launch new products to meet rising demand."
   ]
  },
  "ch11-s2.1.4": {
-  "q": "What is exporting, and which routes can a firm use to do it?",
-  "a": "Selling goods or services abroad, either directly to customers or through agents or distributors who handle foreign sales.",
+  "q": "Exporting sells goods or services abroad. Which routes can a firm use to do it?",
+  "a": "Directly to customers, or through agents or distributors who handle sales in the foreign market.",
   "d": [
-   "Selling goods or services abroad, either directly to customers or by opening its own factories in the foreign market.",
-   "Buying goods or services from abroad, either directly from producers or through agents or distributors who handle home sales.",
-   "Buying goods or services from abroad, either directly from producers or by opening its own factories in the foreign country."
+   "By opening its own factories in the foreign market to make and sell the goods there.",
+   "By licensing its brand to a local firm that makes and sells the goods in the foreign market.",
+   "By forming a joint venture with a foreign firm that sells in both countries."
   ]
  },
  "ch11-s2.1.5": {
-  "q": "Is e-commerce an organic or inorganic growth route, and why?",
-  "a": "It is an organic route, because selling online reaches new customers without opening new premises.",
+  "q": "E-commerce is an organic growth route. What is the reason?",
+  "a": "Selling online reaches new customers without opening new premises.",
   "d": [
-   "It is an inorganic route, because selling online reaches new customers without opening new premises.",
-   "It is an organic route, because selling online reaches new customers by lowering prices below rivals.",
-   "It is an inorganic route, because selling online reaches new customers by lowering prices below rivals."
+   "Selling online reaches new customers without any marketing spend.",
+   "Selling online reaches new customers without holding any stock.",
+   "Selling online reaches new customers without any delivery costs."
   ]
  },
  "ch11-s2.1.b": {
-  "q": "What resources does organic growth use, and how does its speed and control compare with external growth?",
-  "a": "It uses the firm's own resources, such as profits, staff and brand, and is slower than external growth but keeps control within the firm.",
+  "q": "Organic growth uses the firm's own profits, staff and brand. How do its speed and control compare with external growth?",
+  "a": "It is slower than external growth but keeps control within the firm.",
   "d": [
-   "It uses the firm's own resources, such as profits, staff and brand, and is faster than external growth but gives up control to other firms.",
-   "It uses other firms' resources gained by buying or merging, and is slower than external growth but keeps control within the firm.",
-   "It uses other firms' resources gained by buying or merging, and is faster than external growth but gives up control to other firms."
+   "It is slower than external growth and gives up control to a partner firm.",
+   "It is faster than external growth and keeps control within the firm.",
+   "It is faster than external growth and gives up control to a partner firm."
   ]
  },
  "ch11-s2.2.0": {
   "q": "What cost does organic growth avoid, and where do decisions stay?",
   "a": "It avoids paying a purchase premium and keeps decisions within the existing business.",
   "d": [
-   "It avoids paying a purchase premium and shares decisions with a new partner firm.",
-   "It avoids paying tax on profits and keeps decisions within the existing business.",
-   "It avoids paying tax on profits and shares decisions with a new partner firm."
+   "It avoids paying a purchase premium and shares decisions with a partner firm.",
+   "It avoids paying dividends to new shareholders and keeps decisions within the existing business.",
+   "It avoids paying dividends to new shareholders and shares decisions with a partner firm."
   ]
  },
  "ch11-s2.2.1": {
@@ -192,36 +192,36 @@
   "q": "What are the disadvantages of exporting as a growth strategy?",
   "a": "Exporting adds transport and distribution costs and reduces the firm's direct control over how its product is sold abroad.",
   "d": [
-   "Exporting adds transport and distribution costs and reduces the quality of the product made at home.",
-   "Exporting adds a purchase premium and integration costs and reduces the firm's direct control over how its product is sold abroad.",
-   "Exporting adds a purchase premium and integration costs and reduces the quality of the product made at home."
+   "Exporting adds transport and distribution costs and reduces the firm's control over its domestic selling prices.",
+   "Exporting adds research and development costs and reduces the firm's direct control over how its product is sold abroad.",
+   "Exporting adds research and development costs and reduces the firm's control over its domestic selling prices."
   ]
  },
  "ch11-s2.2.4": {
-  "q": "Why can a new product fail, and what should a firm do before committing money to it?",
-  "a": "It can fail if customers do not accept it, so demand should be tested before the firm commits money.",
+  "q": "A new product can fail if customers do not accept it. What should the firm do before committing money to it?",
+  "a": "It should test demand before the firm commits money to it.",
   "d": [
-   "It can fail if customers do not accept it, so the price should be cut after launch to win them over.",
-   "It can fail if suppliers raise their prices, so demand should be tested before the firm commits money.",
-   "It can fail if suppliers raise their prices, so the price should be cut after launch to win them over."
+   "It should set a low price before the firm commits money to it.",
+   "It should build full capacity before the firm commits money to it.",
+   "It should sign a fixed supplier contract before the firm commits money to it."
   ]
  },
  "ch11-s2.2.b": {
-  "q": "What kind of firm suits organic strategies, and what is their weakness?",
-  "a": "They suit firms wanting steady growth and tight control, but can be too slow when a market is moving fast.",
+  "q": "Organic strategies suit firms that want steady growth and tight control. What is their weakness?",
+  "a": "They can be too slow when a market is moving fast.",
   "d": [
-   "They suit firms wanting steady growth and tight control, but can be too costly when a market is shrinking.",
-   "They suit firms wanting rapid growth and shared control, but can be too slow when a market is moving fast.",
-   "They suit firms wanting rapid growth and shared control, but can be too costly when a market is shrinking."
+   "They can be too costly when a market is shrinking.",
+   "They can give away part of the firm's profits to outside investors.",
+   "They can bring serious integration risk when two firms combine."
   ]
  },
  "ch11-s2.3.0": {
-  "q": "What is a merger, and why do firms usually do it?",
-  "a": "A merger joins two firms into one new combined business by agreement, usually to gain scale and share skills.",
+  "q": "A merger joins two firms into one new combined business by agreement. Why do firms usually do it?",
+  "a": "Usually to gain scale and share skills.",
   "d": [
-   "A merger joins two firms into one new combined business by agreement, usually to share the cost and risk of one project.",
-   "A merger has one firm buy control of the other, sometimes against its board's wishes, usually to gain scale and share skills.",
-   "A merger has one firm buy control of the other, sometimes against its board's wishes, usually to share the cost and risk of one project."
+   "Usually to share the cost and risk of one project.",
+   "Usually to gain a tax advantage on the combined profits.",
+   "Usually to raise cash by selling off the combined firm's assets."
   ]
  }
 }

@@ -1,11 +1,11 @@
 {
  "bio11-s2.0.0": {
-  "q": "How is a species defined, and why are a horse and a donkey classed as different species?",
+  "q": "How is a species defined, and what does the mule show about a horse and a donkey?",
   "a": "Organisms that interbreed naturally to produce fertile offspring; a horse and donkey produce a sterile mule, so they are different species.",
   "d": [
-   "Organisms that interbreed naturally to produce healthy offspring; a horse and donkey produce a sterile mule, so they are different species.",
+   "Organisms that interbreed naturally to produce healthy offspring; a horse and donkey produce a healthy mule, so they are the same species.",
    "Organisms that interbreed naturally to produce fertile offspring; a horse and donkey produce a fertile mule, so they are the same species.",
-   "Organisms that interbreed naturally to produce healthy offspring; a horse and donkey produce a fertile mule, so they are the same species."
+   "Organisms that interbreed naturally to produce healthy offspring; a horse and donkey produce a sterile but healthy mule, so they are the same species."
   ]
  },
  "bio11-s2.0.2": {
@@ -36,48 +36,48 @@
   ]
  },
  "bio11-s2.2.4": {
-  "q": "What does homozygous mean, and why is a homozygous organism called pure-breeding?",
-  "a": "Having two identical alleles of a gene, such as RR or rr; it is called pure-breeding because it passes on the same allele in every gamete.",
+  "q": "Why is a homozygous organism, with two identical alleles such as RR or rr, called pure-breeding?",
+  "a": "Because it passes on the same allele in every gamete.",
   "d": [
-   "Having two identical alleles of a gene, such as RR or rr; it is called pure-breeding because it only mates with partners of the same genotype.",
-   "Having two different alleles of a gene, such as Rr; it is called pure-breeding because it passes on the same allele in every gamete.",
-   "Having two different alleles of a gene, such as Rr; it is called pure-breeding because it only mates with partners of the same genotype."
+   "Because it only mates with partners of the same genotype.",
+   "Because its two alleles are never separated during meiosis.",
+   "Because its offspring are always homozygous as well."
   ]
  },
  "bio11-s2.2.5": {
-  "q": "What does heterozygous mean, and what else is a heterozygous organism called?",
-  "a": "Having two different alleles of a gene, such as Rr; also called a hybrid for that gene.",
+  "q": "A heterozygous organism has two different alleles of a gene, such as Rr. What else is it called?",
+  "a": "It is also called a hybrid for that gene.",
   "d": [
-   "Having two different alleles of a gene, such as Rr; also called pure-breeding for that gene.",
-   "Having two identical alleles of a gene, such as RR; also called a hybrid for that gene.",
-   "Having two identical alleles of a gene, such as RR; also called pure-breeding for that gene."
+   "It is also called a mutant for that gene.",
+   "It is also called a recessive for that gene.",
+   "It is also called a clone for that gene."
   ]
  },
  "bio11-s2.3.0": {
-  "q": "What is an organism's genotype, and how is it written for a trait?",
-  "a": "The genetic make-up of an organism, meaning the alleles it has for a trait, written with letters such as RR, Rr or rr.",
+  "q": "What is an organism's genotype?",
+  "a": "Its genetic make-up, meaning the alleles it has for a trait, written with letters such as RR, Rr or rr.",
   "d": [
-   "The genetic make-up of an organism, meaning the alleles it has for a trait, described in words such as round or wrinkled.",
-   "The observable make-up of an organism, meaning the features it shows for a trait, written with letters such as RR, Rr or rr.",
-   "The observable make-up of an organism, meaning the features it shows for a trait, described in words such as round or wrinkled."
+   "Its observable features, meaning the characteristics it shows for a trait, described in words such as round or wrinkled.",
+   "Its chromosome number, meaning how many chromosomes it has in each cell, written as a number such as 14 or 46.",
+   "Its ratio of offspring types, meaning how often each trait appears in a cross, written as a ratio such as 3:1."
   ]
  },
  "bio11-s2.4.1": {
-  "q": "When is a recessive allele expressed in the phenotype, and how is it written?",
-  "a": "Only when no dominant allele is present, which means the homozygous condition rr; it is written with a lower-case letter.",
+  "q": "When is a recessive allele expressed in the phenotype?",
+  "a": "Only when no dominant allele is present, which means the homozygous condition rr.",
   "d": [
-   "Only when no dominant allele is present, which means the homozygous condition rr; it is written with a capital letter.",
-   "Only when one dominant allele is present, which means the heterozygous condition Rr; it is written with a lower-case letter.",
-   "Only when one dominant allele is present, which means the heterozygous condition Rr; it is written with a capital letter."
+   "Whenever it is present, which means either the heterozygous condition Rr or the homozygous condition rr.",
+   "Only in the F1 generation of a cross, which means the heterozygous condition Rr.",
+   "Only when it was inherited from the father, which means the homozygous condition rr."
   ]
  },
  "bio11-s5.0.1": {
-  "q": "Why does each gamete carry only one of the two alleles of a gene, and which process is responsible?",
+  "q": "Which process makes each gamete carry only one of the two alleles of a gene, and what does it do?",
   "a": "Meiosis separates the two chromosomes of each homologous pair, so each gamete receives only one allele of the gene.",
   "d": [
-   "Meiosis splits each chromosome of a homologous pair in half, so each gamete receives only one allele of the gene.",
    "Mitosis separates the two chromosomes of each homologous pair, so each gamete receives only one allele of the gene.",
-   "Mitosis splits each chromosome of a homologous pair in half, so each gamete receives only one allele of the gene."
+   "Fertilisation separates the two chromosomes of each homologous pair, so each gamete receives only one allele of the gene.",
+   "Crossing over separates the two chromosomes of each homologous pair, so each gamete receives only one allele of the gene."
   ]
  },
  "bio11-s5.1.b": {
@@ -85,8 +85,8 @@
   "a": "Which gametes each parent can make, depending only on whether the parent is homozygous or heterozygous.",
   "d": [
    "Which gametes each parent can make, depending only on whether the parent shows a dominant or a recessive trait.",
-   "Which genotypes the offspring can have, depending only on whether the parent is homozygous or heterozygous.",
-   "Which genotypes the offspring can have, depending only on whether the parent shows a dominant or a recessive trait."
+   "Which alleles each parent inherited from its own parents, depending only on whether the parent is homozygous or heterozygous.",
+   "Which alleles each parent inherited from its own parents, depending only on whether the parent shows a dominant or a recessive trait."
   ]
  },
  "bio11-s5.4.2": {
@@ -120,36 +120,36 @@
   "q": "The dwarf trait vanished in the F1 and reappeared in the F2. What did Mendel deduce about the dwarf factor?",
   "a": "It must have been present in the F1 but hidden, masked by the tall factor.",
   "d": [
-   "It must have been lost in the F1 and then created again by mutation in the F2.",
-   "It must have been blended with the tall factor in the F1, giving plants between the two.",
-   "It must have been present in the F1 but only in half of the plants, hidden in the rest."
+   "It must have been present in the F1 but changed into the tall factor, then changed back into the dwarf factor in the F2.",
+   "It must have been present in the F1 but hidden by the environment, which let it show again in the F2.",
+   "It must have been present in the F1 but diluted by the tall factor, then made stronger again in the F2."
   ]
  },
  "bio11-s7.3.4": {
   "q": "What did Mendel conclude about the factors a plant has for each trait and how they interact?",
   "a": "Each plant has two factors for each trait, one from each parent, and the dominant factor masks the recessive factor.",
   "d": [
-   "Each plant has two factors for each trait, one from each parent, and the recessive factor masks the dominant factor.",
-   "Each plant has one factor for each trait, from the pollen parent only, and the dominant factor masks the recessive factor.",
-   "Each plant has one factor for each trait, from the pollen parent only, and the recessive factor masks the dominant factor."
+   "Each plant has two factors for each trait, one from each parent, and the two factors blend into an intermediate.",
+   "Each plant has two factors for each trait, both from the seed parent, and the dominant factor masks the recessive factor.",
+   "Each plant has two factors for each trait, both from the seed parent, and the two factors blend into an intermediate."
   ]
  },
  "bio11-s7.4.0": {
-  "q": "What does Mendel's Law of Segregation say happens to the two alleles of a gene at gamete formation?",
+  "q": "What does Mendel's Law of Segregation say happens to the two alleles of a gene, and what is the result?",
   "a": "The two alleles of a gene separate from each other during gamete formation, so each gamete receives only one allele of each gene.",
   "d": [
-   "The two alleles of a gene separate from each other during gamete formation, so each zygote receives only one allele of each gene.",
-   "The two alleles of a gene separate from each other during fertilisation, so each gamete receives only one allele of each gene.",
-   "The two alleles of a gene separate from each other during fertilisation, so each zygote receives only one allele of each gene."
+   "The two alleles of a gene stay together during gamete formation, so each gamete receives both alleles of each gene.",
+   "The two alleles of a gene mix together during gamete formation, so each gamete receives one blended allele of each gene.",
+   "The two alleles of a gene separate from each other only in the male parent, so only sperm receive one allele of each gene."
   ]
  },
  "bio11-s7.5.0": {
   "q": "What does Mendel's Law of Independent Assortment say about the alleles of two different genes when gametes form?",
   "a": "The alleles of one gene separate independently of the alleles of another gene, so either allele of one gene can combine at random with either allele of the other.",
   "d": [
-   "The alleles of one gene separate independently of the alleles of another gene, so alleles that came from the same parent stay together in the same gamete.",
+   "The two alleles of one gene separate independently of each other, so each gamete receives only one allele of that gene.",
    "The alleles of one gene separate in step with the alleles of another gene, so alleles that came from the same parent stay together in the same gamete.",
-   "The alleles of one gene separate in step with the alleles of another gene, so either allele of one gene can combine at random with either allele of the other."
+   "The alleles of one gene separate independently of the alleles of another gene, so a gamete can only combine alleles that came from different parents."
   ]
  },
  "bio11-s8.1.0": {
@@ -157,15 +157,15 @@
   "a": "One allele of each gene, giving two letters, one per gene, such as RY and never Rr.",
   "d": [
    "Both alleles of each gene, giving four letters, two per gene, such as RrYy and never RY.",
-   "Both alleles of one gene, giving two letters, both for the same gene, such as Rr and never RY.",
-   "One allele of one gene only, giving a single letter, such as R and never RY."
+   "Both alleles of one gene and one allele of the other, giving three letters, such as RrY and never RY.",
+   "One allele of each gene, giving two letters, one per gene, such as RY and never Ry or rY."
   ]
  },
  "bio11-s8.1.1": {
   "q": "What is the method for working out the gametes of a two-gene genotype such as RrYy?",
   "a": "Pair each allele of the first gene with each allele of the second gene.",
   "d": [
-   "Pair each allele of the first gene with the other allele of the same gene.",
+   "Pair each allele of the first gene with the allele of the second gene on the same chromosome.",
    "Pair each dominant allele with each recessive allele of the other gene.",
    "Pair each allele of the first gene with only the dominant allele of the second gene."
   ]
@@ -175,44 +175,44 @@
   "a": "Four types, RY, Ry, rY and ry, in equal numbers, explained by the Law of Independent Assortment.",
   "d": [
    "Four types, RY, Ry, rY and ry, in equal numbers, explained by the Law of Segregation.",
-   "Two types, RY and ry, in equal numbers, explained by the Law of Independent Assortment.",
-   "Two types, RY and ry, in equal numbers, explained by the Law of Segregation."
+   "Two types, RY and ry, in equal numbers, explained by the Law of Segregation.",
+   "Two types, RY and ry, in equal numbers, explained by the Law of Dominance."
   ]
  },
  "bio11-s8.1.3": {
   "q": "What decides how many gamete types a genotype makes, and how many do RRYY, RRYy and Rryy give?",
   "a": "The number of heterozygous genes: RRYY gives one type, RRYy gives two and Rryy gives two.",
   "d": [
-   "The number of heterozygous genes: RRYY gives one type, RRYy gives two and Rryy gives four.",
-   "The number of dominant alleles: RRYY gives one type, RRYy gives two and Rryy gives two.",
-   "The number of dominant alleles: RRYY gives one type, RRYy gives two and Rryy gives four."
+   "The number of dominant alleles: RRYY gives four types, RRYy gives three and Rryy gives one.",
+   "The number of homozygous genes: RRYY gives four types, RRYy gives two and Rryy gives two.",
+   "The number of genes, whatever their alleles: RRYY, RRYy and Rryy each give four types."
   ]
  },
  "bio11-s8.2.2": {
   "q": "In the cross RRYY × rryy, which gametes do the parents make, and why?",
   "a": "RY × ry, because each parent has only one type of gamete.",
   "d": [
-   "RY × ry, because each parent makes two types of gamete.",
-   "Rr × Yy, because each parent has only one type of gamete.",
-   "Rr × Yy, because each parent makes two types of gamete."
+   "RY, Ry × rY, ry, because each parent makes two types of gamete.",
+   "RR, YY × rr, yy, because each parent makes two types of gamete.",
+   "RRYY × rryy, because each parent passes on its whole genotype in one gamete."
   ]
  },
  "bio11-s8.2.3": {
-  "q": "In the cross RRYY × rryy, what is the F1 genotype, and why?",
-  "a": "All RrYy, as every offspring gets one dominant and one recessive allele of each gene.",
+  "q": "In the cross RRYY × rryy, why is every F1 offspring RrYy?",
+  "a": "Every offspring gets one dominant and one recessive allele of each gene, one from each parent.",
   "d": [
-   "All RRYY, as every offspring gets two dominant alleles of each gene.",
-   "Half RRYY and half rryy, as each offspring takes all its alleles from one parent.",
-   "All rryy, as every offspring gets two recessive alleles of each gene."
+   "Each parent makes two gamete types, which combine to give one dominant and one recessive allele per gene.",
+   "Crossing over between the parents' chromosomes swaps one allele of each gene, making every offspring heterozygous.",
+   "The dominant alleles of the first parent convert the recessive alleles of the second, making every offspring heterozygous."
   ]
  },
  "bio11-s8.7.1": {
-  "q": "In the dihybrid test cross RrYy × rryy, which gametes does each parent make, and why?",
-  "a": "RY, Ry, rY, ry × ry, because rryy can only make ry gametes.",
+  "q": "In the dihybrid test cross RrYy × rryy, which gametes does the RrYy parent make, and why?",
+  "a": "RY, Ry, rY and ry in equal numbers, because the alleles of each gene separate independently.",
   "d": [
-   "RY, Ry, rY, ry × RY, ry, because rryy can make two types of gamete.",
-   "RY, ry × ry, because rryy can only make ry gametes.",
-   "RY, ry × RY, ry, because rryy can make two types of gamete."
+   "RY and ry only, because the alleles of the two genes always stay together.",
+   "Rr and Yy only, because both alleles of each gene go into every gamete.",
+   "RY, Ry, rY and ry with RY the most common, because dominant alleles are passed on more often."
   ]
  },
  "bio11-s8.7.2": {

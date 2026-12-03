@@ -1,24 +1,24 @@
 {
  "bio24-s3.1.2": {
-  "q": "What is the plumule of a seed embryo, and what will it grow into?",
+  "q": "What will the plumule of a seed embryo grow into?",
   "a": "The embryonic shoot, which will grow into the stem and leaves of the new plant.",
   "d": [
-   "The embryonic shoot, which will grow into the first root of the new plant.",
-   "The embryonic root, which will grow into the stem and leaves of the new plant.",
-   "The embryonic root, which will grow into the first root of the new plant."
+   "The embryonic root, which will grow into the first root of the new plant.",
+   "The seed coat, which will grow into the protective bark of the new plant.",
+   "The seed leaf, which will grow into the endosperm of the new plant."
   ]
  },
  "bio24-s3.1.3": {
   "q": "What is the radicle, what does it grow into, and which seed structure does it point towards?",
   "a": "The embryonic root, which grows into the first root of the new plant and points towards the micropyle.",
   "d": [
-   "The embryonic root, which grows into the stem and leaves of the new plant and points towards the hilum.",
-   "The embryonic shoot, which grows into the first root of the new plant and points towards the hilum.",
-   "The embryonic shoot, which grows into the stem and leaves of the new plant and points towards the micropyle."
+   "The embryonic root, which grows into the first root of the new plant and points towards the hilum.",
+   "The embryonic shoot, which grows into the stem and leaves of the new plant and points towards the micropyle.",
+   "The embryonic shoot, which grows into the stem and leaves of the new plant and points towards the hilum."
   ]
  },
  "bio24-s3.1.4": {
-  "q": "What is a cotyledon, and what two roles can it play in feeding the embryo?",
+  "q": "What is a cotyledon, and what two roles can it play in a seed?",
   "a": "A seed leaf that is part of the embryo; in some seeds it absorbs and stores food, in others it passes food from the endosperm to the embryo.",
   "d": [
    "A seed leaf that is part of the embryo; in some seeds it absorbs and stores water, in others it passes water from the testa to the embryo.",
@@ -63,30 +63,30 @@
   ]
  },
  "bio24-s3.2.0": {
-  "q": "How many cotyledons do monocotyledons and dicotyledons have, and where do the names come from?",
-  "a": "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of cotyledons.",
+  "q": "How many cotyledons do monocotyledons and dicotyledons each have?",
+  "a": "Monocotyledons have one cotyledon and dicotyledons have two.",
   "d": [
-   "Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of cotyledons.",
-   "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of embryos.",
-   "Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of embryos."
+   "Monocotyledons have two cotyledons and dicotyledons have one.",
+   "Monocotyledons have one cotyledon and dicotyledons have three.",
+   "Monocotyledons have two cotyledons and dicotyledons have three."
   ]
  },
  "bio24-s3.2.1": {
-  "q": "How do endospermic and non-endospermic seeds differ in where their food is kept when mature, and when does the change happen?",
-  "a": "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the cotyledons as the seed developed, so the cotyledons hold the food.",
+  "q": "Endospermic seeds keep the endosperm as the food store. In non-endospermic seeds, where does the endosperm go, when, and what then holds the food?",
+  "a": "The endosperm was absorbed into the cotyledons as the seed developed, so the cotyledons hold the food instead.",
   "d": [
-   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the testa as the seed developed, so the testa holds the food.",
-   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the cotyledons as the seed germinated, so the cotyledons hold the food.",
-   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the testa as the seed germinated, so the testa holds the food."
+   "The endosperm was absorbed into the testa as the seed developed, so the testa holds the food instead.",
+   "The endosperm was absorbed into the cotyledons as the seed germinated, so the cotyledons hold the food instead.",
+   "The endosperm was absorbed into the testa as the seed germinated, so the testa holds the food instead."
   ]
  },
  "bio24-s3.2.2": {
   "q": "In maize, how many cotyledons are there, where is the food stored, and what does the cotyledon do with it?",
   "a": "One cotyledon; a large endosperm is the food store; the cotyledon passes food from the endosperm to the embryo.",
   "d": [
-   "One cotyledon; a large cotyledon is the food store; the cotyledon passes food from the embryo to the endosperm.",
-   "Two cotyledons; a large endosperm is the food store; the cotyledon passes food from the embryo to the endosperm.",
-   "Two cotyledons; a large cotyledon is the food store; the cotyledon passes food from the endosperm to the embryo."
+   "Two cotyledons; a large endosperm is the food store; the cotyledon passes food from the endosperm to the embryo.",
+   "One cotyledon; a large cotyledon is the food store; the cotyledon passes its stored food on to the embryo.",
+   "Two cotyledons; a large cotyledon is the food store; the cotyledon passes its stored food on to the embryo."
   ]
  },
  "bio24-s3.2.3": {
@@ -112,8 +112,8 @@
   "a": "Testa, micropyle, hilum, cotyledon, plumule and radicle.",
   "d": [
    "Testa, micropyle, endosperm, cotyledon, plumule and radicle.",
-   "Testa, micropyle, hilum, fruit wall, plumule and radicle.",
-   "Testa, micropyle, endosperm, fruit wall, plumule and radicle."
+   "Testa, fruit wall, hilum, cotyledon, plumule and radicle.",
+   "Testa, fruit wall, endosperm, cotyledon, plumule and radicle."
   ]
  },
  "bio24-s3.2.6": {
@@ -171,21 +171,21 @@
   ]
  },
  "bio24-s3.3.4": {
-  "q": "What did Nitsch's strawberry experiments show when pips were removed, when auxin was applied, and when one strip was de-seeded?",
-  "a": "Removing the pips stopped receptacle growth, auxin restored it, and a strawberry with one strip de-seeded grew only where seeds remained.",
+  "q": "What did Nitsch's strawberry experiments show about removing the pips and then applying auxin to the de-seeded receptacle?",
+  "a": "Removing the pips stopped receptacle growth, and applying auxin to the de-seeded receptacle restored it.",
   "d": [
-   "Removing the pips stopped receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only in that strip.",
-   "Removing the pips increased receptacle growth, auxin returned it to normal, and a strawberry with one strip de-seeded grew only in that strip.",
-   "Removing the pips increased receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only where seeds remained."
+   "Removing the pips stopped receptacle growth, and applying auxin to the de-seeded receptacle had no effect.",
+   "Removing the pips sped up receptacle growth, and applying auxin to the de-seeded receptacle slowed it to normal.",
+   "Removing the pips sped up receptacle growth, and applying auxin to the de-seeded receptacle had no effect."
   ]
  },
  "bio24-s3.3.5": {
-  "q": "How do the number and spread of fertilised seeds affect fruit size and shape, and why does that matter to growers?",
-  "a": "Few or unevenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
+  "q": "Fruits with few or unevenly spread fertilised seeds are small or misshapen. What does this make important to growers?",
+  "a": "Good pollination, so that many fertilised seeds form evenly in each fruit.",
   "d": [
-   "Many or evenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
-   "Few or unevenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers.",
-   "Many or evenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers."
+   "Good seed dispersal, so that seeds are carried away from the parent plant.",
+   "Good seed storage, so that stored seeds stay viable until they are sown.",
+   "Good weed control, so that weeds do not shade the developing fruits."
   ]
  },
  "bio24-s3.3.6": {
@@ -211,17 +211,17 @@
   "a": "The developing seeds inside send it, using chemical messengers called growth regulators.",
   "d": [
    "The mature leaves nearby send it, using chemical messengers called growth regulators.",
-   "The developing seeds inside send it, using mechanical pressure on the ovary wall.",
-   "The mature leaves nearby send it, using mechanical pressure on the ovary wall."
+   "The developing seeds inside send it, using water pressure carried in the xylem.",
+   "The mature leaves nearby send it, using water pressure carried in the xylem."
   ]
  },
  "bio24-s3.4.0": {
-  "q": "How is a seed's embryo formed, where do its genes come from, and what does this give the species?",
-  "a": "By sexual reproduction, with half its genes from each parent, so seeds give genetic variation within the species.",
+  "q": "A seed's embryo is a new individual formed by sexual reproduction, with half its genes from each parent. What does this give the species?",
+  "a": "Greater genetic variation among the individuals within the whole species.",
   "d": [
-   "By sexual reproduction, with all its genes from the female parent, so seeds give genetic variation within the species.",
-   "By mitosis of the parent's body cells, with half its genes from each parent, so seeds give genetic variation within the species.",
-   "By mitosis of the parent's body cells, with all its genes from one parent, so seeds give genetic variation within the species."
+   "A doubling of the chromosome number in every new generation.",
+   "Faster growth in every seedling than in either of its parents.",
+   "Fewer genes in each seedling than either of its two parents."
   ]
  }
 }

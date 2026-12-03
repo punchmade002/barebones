@@ -1,6 +1,6 @@
 {
  "chem12-s1.0.0": {
-  "q": "In a titration, which solution is the analyte, and what is measured to find its concentration?",
+  "q": "In a titration, which solution is the analyte, and what is measured to find the concentration?",
   "a": "The solution being analysed; the volume of the other solution that reacts exactly with a known volume of it.",
   "d": [
    "The solution of known concentration; the volume of the other solution that reacts exactly with a known volume of it.",
@@ -9,12 +9,12 @@
   ]
  },
  "chem12-s1.0.1": {
-  "q": "What is a standard solution, and why does the titration calculation need at least one?",
-  "a": "One whose concentration is accurately known; the calculation needs one concentration known exactly.",
+  "q": "What is a standard solution?",
+  "a": "A solution whose concentration is accurately known.",
   "d": [
-   "One whose pH is accurately known; the calculation needs one concentration known exactly.",
-   "One whose concentration is accurately known; the calculation needs both volumes to be equal.",
-   "One whose pH is accurately known; the calculation needs both volumes to be equal."
+   "A solution whose pH is accurately known.",
+   "A solution that has been made exactly neutral.",
+   "A solution whose volume is measured accurately."
   ]
  },
  "chem12-s1.0.2": {
@@ -31,26 +31,26 @@
   "a": "The point at which the indicator changes colour in the flask.",
   "d": [
    "The point at which the reactants are in exact mole ratio.",
-   "The point at which the indicator is first added to the flask.",
-   "The point at which the burette is first filled to zero."
+   "The point at which the burette has run completely empty.",
+   "The point at which all of the pipetted solution has been run in."
   ]
  },
  "chem12-s1.0.4": {
   "q": "In a titration, what is the equivalence point?",
   "a": "The point at which the reactants have reacted in exactly the mole ratio of the balanced equation.",
   "d": [
-   "The point at which the reactants have reacted in exactly equal numbers of moles, whatever the equation shows.",
+   "The point at which the reactants have reacted in exactly equal numbers of moles of the two reactants.",
    "The point at which the reactants have reacted in exactly the volume ratio of the balanced equation.",
-   "The point at which the reactants have reacted in exactly equal volumes of the two solutions, whatever the equation shows."
+   "The point at which the reactants have reacted in exactly equal volumes of the two solutions."
   ]
  },
  "chem12-s1.0.5": {
   "q": "What makes an indicator a good choice for a titration?",
   "a": "Its end point coincides with the equivalence point, so the colour change shows the moment the reaction is exactly complete.",
   "d": [
-   "Its end point comes just before the equivalence point, so the colour change warns you the reaction is almost complete.",
-   "Its end point comes well after the equivalence point, so the colour change shows the reaction has gone fully to completion.",
-   "Its colour change happens gradually over a wide range, so the colour change shows roughly when the reaction is complete."
+   "Its end point comes just before the equivalence point, so the colour change shows the moment the reaction is nearly complete.",
+   "Its end point comes just after the equivalence point, so the colour change shows the moment the reaction is fully complete.",
+   "Its colour change spreads over a wide range, so the colour change shows the moment the reaction is roughly complete."
   ]
  },
  "chem12-s1.0.b": {
@@ -67,17 +67,17 @@
   "a": "A very pure, stable substance of known formula, weighed accurately and dissolved to give a standard solution directly.",
   "d": [
    "A very pure, stable substance of known formula, weighed accurately, then standardised against another solution before use.",
-   "A very soluble, reactive substance of variable formula, weighed accurately and dissolved to give a standard solution directly.",
-   "A very soluble, reactive substance of variable formula, weighed accurately, then standardised against another solution before use."
+   "A very pure, stable substance of known formula, dissolved roughly, then titrated against an indicator to find its concentration.",
+   "A very pure, stable substance of known formula, diluted from a stronger stock solution to give a standard solution."
   ]
  },
  "chem12-s1.1.1": {
   "q": "Which substance is the acid–base primary standard, and what does anhydrous mean for it?",
-  "a": "Sodium carbonate, Na₂CO₃; anhydrous means no water of crystallisation, so its formula and mass are exact.",
+  "a": "Sodium carbonate, Na₂CO₃; anhydrous means it has no water of crystallisation.",
   "d": [
-   "Sodium hydroxide, NaOH; anhydrous means no water of crystallisation, so its formula and mass are exact.",
-   "Sodium carbonate, Na₂CO₃; anhydrous means no absorbed carbon dioxide, so its formula and mass are exact.",
-   "Sodium hydroxide, NaOH; anhydrous means no absorbed carbon dioxide, so its formula and mass are exact."
+   "Sodium hydroxide, NaOH; anhydrous means it has no water of crystallisation.",
+   "Sodium carbonate, Na₂CO₃; anhydrous means it is already dissolved in water.",
+   "Sodium hydroxide, NaOH; anhydrous means it is already dissolved in water."
   ]
  },
  "chem12-s1.1.2": {
@@ -90,30 +90,30 @@
   ]
  },
  "chem12-s1.1.3": {
-  "q": "How accurate is a volumetric analysis result compared with its standard, and what does an impure standard cause?",
-  "a": "Only as accurate as the standard; an impure or unstable one gives a wrong concentration and so a wrong analyte answer.",
+  "q": "How accurate is a volumetric analysis result, and why?",
+  "a": "Only as accurate as the standard, because an error in it carries through to the analyte answer.",
   "d": [
-   "Only as accurate as the standard; an impure or unstable one gives a wrong titre but the analyte answer stays correct.",
-   "More accurate than the standard; an impure or unstable one gives a wrong concentration and so a wrong analyte answer.",
-   "More accurate than the standard; an impure or unstable one gives a wrong titre but the analyte answer stays correct."
+   "More accurate than the standard, because repeated titres average out any error in it.",
+   "Only as accurate as the burette, because its scale error carries through to the analyte answer.",
+   "Only as accurate as the indicator, because its end point error carries through to the analyte answer."
   ]
  },
  "chem12-s1.1.b": {
-  "q": "Why is a primary standard used to set the concentration in a titration?",
-  "a": "It fixes the concentration, because an answer can only be as good as the solution it is measured against.",
+  "q": "An answer is only as good as the solution it is measured against. What does a primary standard fix in a titration?",
+  "a": "The exact concentration of the solution it is measured against.",
   "d": [
-   "It fixes the end point, because an answer can only be as good as the solution it is measured against.",
-   "It fixes the titre, because an answer can only be as good as the solution it is measured against.",
-   "It fixes the indicator colour, because an answer can only be as good as the solution it is measured against."
+   "The exact volume of indicator needed to show the end point.",
+   "The exact titre that every student should obtain.",
+   "The exact pH at which the colour change occurs."
   ]
  },
  "chem12-s1.2.0": {
   "q": "Why can sodium hydroxide not be made up directly as a standard solution?",
   "a": "It absorbs water and carbon dioxide from the air, so the mass weighed out is not all NaOH.",
   "d": [
-   "It slowly decomposes in light, forming MnO₂, so the mass weighed out is not all NaOH.",
-   "It absorbs oxygen and nitrogen from the air, so the mass weighed out is not all NaOH.",
-   "It is volatile and evaporates easily into the air, so the mass weighed out is not all NaOH."
+   "It reacts with oxygen and nitrogen in the air, so the mass weighed out is not all NaOH.",
+   "It loses water of crystallisation in the air, so the mass weighed out is not all NaOH.",
+   "It reacts with the glass of the weighing bottle, so the mass weighed out is not all NaOH."
   ]
  },
  "chem12-s1.2.1": {
@@ -139,26 +139,26 @@
   "a": "Their water content is uncertain, so their formula mass, and the number of moles weighed out, is uncertain.",
   "d": [
    "They absorb carbon dioxide from the air, so their formula mass, and the number of moles weighed out, is uncertain.",
-   "They evaporate easily from the container, so their formula mass, and the number of moles weighed out, is uncertain.",
-   "They decompose in light, forming MnO₂, so their formula mass, and the number of moles weighed out, is uncertain."
+   "They absorb oxygen from the air, so their formula mass, and the number of moles weighed out, is uncertain.",
+   "They slowly lose sulfur on standing, so their formula mass, and the number of moles weighed out, is uncertain."
   ]
  },
  "chem12-s1.2.4": {
   "q": "What is standardisation of a solution?",
-  "a": "Finding the exact concentration of the solution by titrating it against a primary standard, or a solution already standardised against one.",
+  "a": "Finding the exact concentration of the solution by titrating it against a primary standard, or against a solution already standardised against one.",
   "d": [
-   "Finding the exact concentration of the solution by titrating it against an acid–base indicator, or a solution of roughly known concentration.",
-   "Finding the volume at the end point by titrating it against a primary standard, or a solution already standardised against one.",
-   "Finding the volume at the end point by titrating it against an acid–base indicator, or a solution of roughly known concentration."
+   "Finding the exact concentration of the solution by titrating it against any acid or base, whichever is closest in concentration.",
+   "Finding the exact concentration of the solution by weighing the solute accurately and dissolving it in a known volume.",
+   "Finding the volume at the end point by titrating it against a primary standard, or against a solution already standardised against one."
   ]
  },
  "chem12-s1.2.5": {
   "q": "Hydrochloric acid is standardised against standard sodium carbonate solution. What is the balanced equation for the reaction?",
   "a": "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)",
   "d": [
-   "Na₂CO₃(aq) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g)",
-   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO(g)",
-   "Na₂CO₃(aq) + HCl(aq) → NaCl(aq) + H₂O(l) + CO(g)"
+   "Na₂CO₃(aq) + HCl(aq) → NaHCO₃(aq) + NaCl(aq)",
+   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O₂(l) + CO(g)",
+   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂(g) + CO₂(g) + ½O₂(g)"
   ]
  },
  "chem12-s1.2.6": {
@@ -171,21 +171,21 @@
   ]
  },
  "chem12-s1.2.7": {
-  "q": "What is a solution standardised against a primary standard sometimes called, and why?",
-  "a": "A secondary standard, because it is standardised against a primary standard.",
+  "q": "What is a solution standardised against a primary standard sometimes called?",
+  "a": "A secondary standard.",
   "d": [
-   "A tertiary standard, because it is standardised against a primary standard.",
-   "A secondary standard, because it is diluted from a stock solution.",
-   "A tertiary standard, because it is diluted from a stock solution."
+   "A tertiary standard.",
+   "A stock standard.",
+   "A control standard."
   ]
  },
  "chem12-s1.2.b": {
   "q": "Why must some reagents be standardised instead of made up directly as standard solutions, and how?",
   "a": "Their concentration changes or cannot be known from the mass weighed out, so it is found by titration, called standardisation.",
   "d": [
-   "Their concentration changes or cannot be known from the mass weighed out, so it is found by dilution, called calibration.",
-   "Their volume changes or cannot be read accurately from the flask, so it is found by titration, called standardisation.",
-   "Their volume changes or cannot be read accurately from the flask, so it is found by dilution, called calibration."
+   "Their concentration is too high to titrate directly, so it is found by dilution, called calibration.",
+   "Their concentration cannot be known from the mass weighed out, so it is found by dilution, called calibration.",
+   "Their concentration changes on standing, so it is found by weighing again each day, called calibration."
   ]
  },
  "chem12-s1.3.0": {
@@ -207,21 +207,21 @@
   ]
  },
  "chem12-s1.3.2": {
-  "q": "Why is a conical flask used in a titration, and what does it hold?",
-  "a": "It can be swirled without splashing, and holds the pipetted solution.",
+  "q": "Why is a conical flask used in a titration?",
+  "a": "It can be swirled to mix the contents without splashing out.",
   "d": [
-   "It can be swirled without splashing, and holds the burette solution.",
-   "It carries a graduation mark for exact volumes, and holds the pipetted solution.",
-   "It carries a graduation mark for exact volumes, and holds the burette solution."
+   "It carries a graduation mark so it measures exact volumes.",
+   "It has a stopper so the contents can be shaken upside down.",
+   "It is heat-resistant so the contents can be warmed as they react."
   ]
  },
  "chem12-s1.3.3": {
-  "q": "Where is the white tile placed in a titration, and why?",
-  "a": "Under the flask, so the colour change shows clearly.",
+  "q": "What is the white tile used for in a titration?",
+  "a": "It is placed under the flask so that the colour change shows clearly.",
   "d": [
-   "Under the burette, so the colour change shows clearly.",
-   "Under the flask, so the temperature stays steady.",
-   "Under the burette, so the temperature stays steady."
+   "It is placed under the flask so that it cannot slip while being swirled.",
+   "It is placed under the flask so that the heat from the bench is blocked.",
+   "It is placed under the flask so that spilled solution can be seen and wiped up."
   ]
  }
 }

@@ -1,11 +1,11 @@
 {
  "bio14-s3.2.2": {
-  "q": "In the cyclic pathway, why is water not needed, and what is not made as a result?",
-  "a": "The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no NADPH is made.",
+  "q": "In the cyclic pathway the electrons return to the chlorophyll, so it needs no electrons from water. What is not made as a result?",
+  "a": "No oxygen is released and no NADPH is made.",
   "d": [
-   "The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no ATP is made.",
-   "The electrons return to the chlorophyll, so it needs no electrons from NADP⁺; no oxygen is released and no NADPH is made.",
-   "The electrons return to the chlorophyll, so it needs no electrons from NADP⁺; no oxygen is released and no ATP is made."
+   "No oxygen is released and no ATP is made.",
+   "No oxygen is released and no ATP or NADPH is made.",
+   "No oxygen is released and no NADP⁺ is regenerated."
   ]
  },
  "bio14-s3.2.3": {
@@ -18,12 +18,12 @@
   ]
  },
  "bio14-s3.2.b": {
-  "q": "Where do the energised electrons go in the cyclic pathway, and what is made on the way?",
-  "a": "They loop back to the chlorophyll they came from, making ATP on the way but nothing else.",
+  "q": "What is made as the energised electrons loop back to their chlorophyll in the cyclic pathway?",
+  "a": "ATP, but nothing else.",
   "d": [
-   "They loop back to the chlorophyll they came from, making ATP and NADPH on the way but nothing else.",
-   "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP on the way but nothing else.",
-   "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP and NADPH on the way."
+   "ATP and oxygen.",
+   "ATP and NADPH.",
+   "NADPH only, with no ATP."
   ]
  },
  "bio14-s3.3.0": {
@@ -31,8 +31,8 @@
   "a": "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
   "d": [
    "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
-   "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and on to water.",
-   "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and on to water."
+   "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and back to the first carrier.",
+   "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and back to the first carrier."
   ]
  },
  "bio14-s3.3.1": {
@@ -49,8 +49,8 @@
   "a": "Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because the electrons come back.",
   "d": [
    "Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because no light is absorbed.",
-   "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because the electrons come back.",
-   "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because no light is absorbed."
+   "Split by photolysis in the non-cyclic pathway, to make ATP directly; not needed in the cyclic pathway, because the electrons come back.",
+   "Split by photolysis in the non-cyclic pathway, to make ATP directly; not needed in the cyclic pathway, because no light is absorbed."
   ]
  },
  "bio14-s3.3.3": {
@@ -126,12 +126,12 @@
   ]
  },
  "bio14-s3.4.b": {
-  "q": "What overall job do the light-dependent reactions do for the rest of the chloroplast?",
+  "q": "What overall job do the light-dependent reactions do, and what happens to the energy produced?",
   "a": "They turn light into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
   "d": [
-   "They turn light into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later.",
-   "They turn heat into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
-   "They turn heat into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later."
+   "They turn light into a form of energy the rest of the chloroplast can use, and pass it on to the mitochondria for respiration.",
+   "They turn light into a form of energy the rest of the chloroplast can use, and release it from the leaf as heat.",
+   "They turn light into a form of energy the rest of the chloroplast can use, and store it in the thylakoids until it is dark."
   ]
  },
  "bio14-s4.0.0": {
@@ -148,53 +148,53 @@
   "a": "It diffuses into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
   "d": [
    "It is pumped into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
-   "It diffuses into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines.",
-   "It is pumped into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines."
+   "It diffuses into the stroma and is fixed by being split by an enzyme into carbon and oxygen before it combines.",
+   "It is pumped into the stroma and is fixed by being split by an enzyme into carbon and oxygen before it combines."
   ]
  },
  "bio14-s4.0.2": {
-  "q": "Why do NADPH and ATP enter the light-independent reactions, and what does each supply?",
+  "q": "Why do NADPH and ATP enter the light-independent reactions to turn CO₂ into glucose, and what does each supply?",
   "a": "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become glucose.",
   "d": [
    "ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become glucose.",
-   "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become oxygen.",
-   "ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become oxygen."
+   "NADPH supplies the energy and ATP supplies the phosphate that CO₂ needs to become glucose.",
+   "NADPH supplies the carbon and ATP supplies the energy that CO₂ needs to become glucose."
   ]
  },
  "bio14-s4.0.3": {
-  "q": "What happens to the hydrogen on NADPH in the light-independent reactions, and what is this process called?",
-  "a": "Hydrogen is transferred from NADPH to the carbon compounds, which is reduction, turning CO₂ into carbohydrate.",
+  "q": "NADPH passes hydrogen to the carbon compounds in the light-independent reactions. What is this process called, and what does it do?",
+  "a": "Reduction, which adds hydrogen and builds CO₂ up into carbohydrate.",
   "d": [
-   "Hydrogen is transferred from the carbon compounds to NADPH, which is reduction, turning CO₂ into carbohydrate.",
-   "Hydrogen is transferred from NADPH to the carbon compounds, which is oxidation, turning carbohydrate into CO₂.",
-   "Hydrogen is transferred from the carbon compounds to NADPH, which is oxidation, turning carbohydrate into CO₂."
+   "Oxidation, which removes hydrogen and breaks carbohydrate down to CO₂.",
+   "Hydrolysis, which adds water and breaks carbon compounds down.",
+   "Phosphorylation, which adds phosphate and activates the carbon compounds."
   ]
  },
  "bio14-s4.0.4": {
   "q": "In the light-independent reactions, what provides the energy for converting CO₂ to glucose, and what is it broken down to?",
   "a": "ATP, which is broken down to ADP + Pi (phosphate).",
   "d": [
-   "ATP, which is broken down to NADP⁺ + Pi (phosphate).",
-   "NADPH, which is broken down to ADP + Pi (phosphate).",
-   "NADPH, which is broken down to NADP⁺ + Pi (phosphate)."
+   "NADPH, which is broken down to NADP⁺ and hydrogen.",
+   "Glucose, which is broken down to CO₂ and water.",
+   "ATP, which is broken down to AMP + Pi (phosphate)."
   ]
  },
  "bio14-s4.0.5": {
   "q": "What is the product of the light-independent reactions, and why are six CO₂ fixed for each one?",
   "a": "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six carbon atoms.",
   "d": [
-   "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six hydrogen atoms.",
-   "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six carbon atoms.",
-   "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six hydrogen atoms."
+   "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six phosphate groups.",
+   "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of the six water molecules it is built from.",
+   "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of the six ATP molecules it needs."
   ]
  },
  "bio14-s4.0.6": {
-  "q": "What returns from the light-independent reactions, where does it go, and what happens to it there?",
+  "q": "ADP + Pi and NADP⁺ return from the light-independent reactions. Where do they go, and what happens to them there?",
   "a": "ADP + Pi and NADP⁺ return to the thylakoid membranes, where they are reloaded to ATP and NADPH and re-used.",
   "d": [
    "ADP + Pi and NADP⁺ return to the chloroplast envelope, where they are reloaded to ATP and NADPH and re-used.",
-   "ATP and NADPH return to the thylakoid membranes, where they are reloaded to ADP + Pi and NADP⁺ and re-used.",
-   "ATP and NADPH return to the chloroplast envelope, where they are reloaded to ADP + Pi and NADP⁺ and re-used."
+   "ADP + Pi and NADP⁺ return to the stroma, where they are reloaded to ATP and NADPH and re-used.",
+   "ADP + Pi and NADP⁺ return to the cytoplasm, where they are reloaded to ATP and NADPH and re-used."
   ]
  },
  "bio14-s4.1.2": {
@@ -207,21 +207,21 @@
   ]
  },
  "bio14-s4.2.2": {
-  "q": "What do the transfer molecules carry between the two stages, in which direction, and what do they return as?",
-  "a": "ATP carries energy and NADPH carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
+  "q": "Between the two stages, from stage 1 to stage 2, what does each transfer molecule carry, and what do they return as?",
+  "a": "ATP carries energy and NADPH carries electrons and hydrogen, and they return empty as ADP + Pi and NADP⁺.",
   "d": [
-   "NADPH carries energy and ATP carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
-   "ATP carries energy and NADPH carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺.",
-   "NADPH carries energy and ATP carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺."
+   "NADPH carries energy and ATP carries electrons and hydrogen, and they return empty as ADP + Pi and NADP⁺.",
+   "ATP carries energy and NADPH carries phosphate and carbon, and they return empty as ADP + Pi and NADP⁺.",
+   "ATP carries oxygen and carbon and NADPH carries energy, and they return empty as ADP + Pi and NADP⁺."
   ]
  },
  "bio14-s5.1.0": {
-  "q": "What is an electron transport chain, and how does it release the electrons' energy?",
+  "q": "What is an electron transport chain, and how is energy released as electrons pass along it?",
   "a": "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in small steps.",
   "d": [
-   "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in small steps.",
-   "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in one large burst.",
-   "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in one large burst."
+   "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing the energy as light at each step.",
+   "A series of carriers that pass electrons from one to the next, each at the same energy level, releasing energy in one large burst at the end.",
+   "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, absorbing energy in small steps."
   ]
  }
 }

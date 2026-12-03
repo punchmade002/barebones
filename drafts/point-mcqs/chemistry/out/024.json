@@ -4,17 +4,17 @@
   "a": "Mass of ester = 0.667 mol × 88 g mol⁻¹ = 58.7 g, using M(CH₃COOC₂H₅) = 88 g mol⁻¹.",
   "d": [
    "Mass of ester = 0.667 mol × 74 g mol⁻¹ = 49.4 g, using M(CH₃COOC₂H₅) = 74 g mol⁻¹.",
-   "Mass of ester = 0.667 mol ÷ 88 g mol⁻¹ = 0.00758 g, using M(CH₃COOC₂H₅) = 88 g mol⁻¹.",
-   "Mass of ester = 0.667 mol ÷ 74 g mol⁻¹ = 0.00901 g, using M(CH₃COOC₂H₅) = 74 g mol⁻¹."
+   "Mass of ester = 0.667 mol × 60 g mol⁻¹ = 40.0 g, using M(CH₃COOC₂H₅) = 60 g mol⁻¹.",
+   "Mass of ester = 0.667 mol × 46 g mol⁻¹ = 30.7 g, using M(CH₃COOC₂H₅) = 46 g mol⁻¹."
   ]
  },
  "chem18-s1.12.b": {
-  "q": "When Kc is given and you must find an amount, what do you do if the expression is a perfect square?",
+  "q": "When Kc is given and you must find an amount, what do you do if the expression is a perfect square, and why?",
   "a": "Take the square root of both sides, because the same bracket is squared on top and bottom, which avoids a quadratic.",
   "d": [
-   "Take the square root of both sides, because the same bracket appears once on top and bottom, which avoids a quadratic.",
-   "Multiply out both sides, because the same bracket is squared on top and bottom, which avoids a quadratic.",
-   "Multiply out both sides, because the same bracket appears once on top and bottom, which avoids a quadratic."
+   "Multiply out both sides, because the brackets on top and bottom differ, which gives a quadratic to solve with the formula.",
+   "Divide both sides by Kc, because the same bracket is squared on top and bottom, which cancels the brackets entirely.",
+   "Take the logarithm of both sides, because the same bracket is squared on top and bottom, which turns the squares into factors of two."
   ]
  },
  "chem18-s1.13.0": {
@@ -27,21 +27,21 @@
   ]
  },
  "chem18-s1.13.1": {
-  "q": "If x mol of H₂ react, what are the equilibrium amounts of H₂, I₂ and HI, and why do they equal concentrations?",
-  "a": "H₂ = (1.00 − x), I₂ = (2.00 − x) and HI = 2x; as the volume is 1.00 L, these amounts are also the concentrations in mol L⁻¹.",
+  "q": "If x mol of H₂ react in the 1.00 L flask, what are the equilibrium amounts of H₂, I₂ and HI (which are also their concentrations in mol L⁻¹)?",
+  "a": "H₂ = (1.00 − x), I₂ = (2.00 − x) and HI = 2x.",
   "d": [
-   "H₂ = (1.00 − x), I₂ = (2.00 − 2x) and HI = x; as the volume is 1.00 L, these amounts are also the concentrations in mol L⁻¹.",
-   "H₂ = (1.00 + x), I₂ = (2.00 − x) and HI = x; as the volume is 1.00 L, these amounts are also the concentrations in mol L⁻¹.",
-   "H₂ = (1.00 + x), I₂ = (2.00 − 2x) and HI = 2x; as the volume is 1.00 L, these amounts are also the concentrations in mol L⁻¹."
+   "H₂ = (1.00 − x), I₂ = (2.00 − 2x) and HI = x.",
+   "H₂ = (1.00 − 2x), I₂ = (2.00 − x) and HI = x.",
+   "H₂ = (1.00 − 2x), I₂ = (2.00 − 2x) and HI = 2x."
   ]
  },
  "chem18-s1.13.2": {
   "q": "What equation results when the equilibrium amounts are put into Kc for H₂ + I₂ ⇌ 2HI and the denominator is cleared?",
   "a": "49.0 = (2x)² ÷ [(1.00 − x)(2.00 − x)], so 4x² = 49.0(2.00 − 3.00x + x²).",
   "d": [
-   "4.90 = (2x)² ÷ [(1.00 − x)(2.00 − x)], so 4x² = 4.90(2.00 − 2.00x + x²).",
-   "4.90 = 2x² ÷ [(1.00 − x)(2.00 − x)], so 2x² = 4.90(2.00 − 3.00x + x²).",
-   "49.0 = 2x² ÷ [(1.00 − x)(2.00 − x)], so 2x² = 49.0(2.00 − 2.00x + x²)."
+   "4.90 = (2x)² ÷ [(1.00 − x)(2.00 − x)], so 4x² = 4.90(2.00 − 3.00x + x²).",
+   "49.0 = x² ÷ [(1.00 − x)(2.00 − x)], so x² = 49.0(2.00 − 3.00x + x²).",
+   "4.90 = x² ÷ [(1.00 − x)(2.00 − x)], so x² = 4.90(2.00 − 3.00x + x²)."
   ]
  },
  "chem18-s1.13.3": {
@@ -66,9 +66,9 @@
   "q": "Which root of x is rejected in the H₂ + I₂ problem, why, and which value is kept?",
   "a": "x = 2.33 is impossible because it exceeds the 1.00 mol of H₂ present, so x = 0.933.",
   "d": [
-   "x = 2.33 is impossible because it exceeds the 1.00 L volume of the flask, so x = 0.933.",
-   "x = 0.933 is impossible because it exceeds the 1.00 L volume of the flask, so x = 2.33.",
-   "x = 0.933 is impossible because it exceeds the 1.00 mol of H₂ present, so x = 2.33."
+   "x = 2.33 is impossible because it gives a negative amount of HI, so x = 0.933.",
+   "x = 0.933 is impossible because it leaves too little I₂ for equilibrium to be reached, so x = 2.33.",
+   "x = 0.933 is impossible because it would make Kc smaller than 49.0, so x = 2.33."
   ]
  },
  "chem18-s1.13.6": {
@@ -93,9 +93,9 @@
   "q": "When the Kc expression is not a perfect square, what does it rearrange to, and why is only one root usable?",
   "a": "It rearranges to a quadratic equation (one containing x²) with two roots; only one is physically possible, as the other would need more of a reactant than is present.",
   "d": [
-   "It rearranges to a quadratic equation (one containing x²) with two roots; only one is physically possible, as the other would give a negative value of Kc.",
+   "It rearranges to a quadratic equation (one containing x²) with two roots; only one is physically possible, as the other would be a complex number rather than a real amount.",
    "It rearranges to a cubic equation (one containing x³) with three roots; only one is physically possible, as the others would need more of a reactant than is present.",
-   "It rearranges to a cubic equation (one containing x³) with three roots; only one is physically possible, as the others would give a negative value of Kc."
+   "It rearranges to a cubic equation (one containing x³) with three roots; only one is physically possible, as the others would be complex numbers rather than real amounts."
   ]
  }
 }
