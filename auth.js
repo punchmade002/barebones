@@ -204,6 +204,45 @@
     return data;
   }
 
+  // Leaves the page for Google; Supabase brings the student back to app.html signed in.
+  async function signInWithGoogle() {
+    const authClient = requireClient();
+    const { error } = await authClient.auth.signInWithOAuth({
+      provider: "google",
+      // select_account: on a shared family or school computer, don't silently reuse whoever is signed in to Google
+      options: { redirectTo: redirectUrl(), queryParams: { prompt: "select_account" } },
+    });
+    if (error) throw error;
+  }
+
+  // Google sign-ups start with a temporary 'user-<id>' username (supabase/google-signin.sql),
+  // longer than the 24 characters anyone can choose.
+  function needsUsername(profile) {
+    return String(profile?.username || "").length > 24;
+  }
+
+  async function chooseUsername({ username, marketingOptIn = false }) {
+    const authClient = requireClient();
+    const normalized = normalizeUsername(username);
+    // Consent first (same record an email sign-up stores), so no account gets a username without it.
+    const { error: metaError } = await authClient.auth.updateUser({
+      data: {
+        username: normalized,
+        terms_version: TERMS_VERSION,
+        terms_accepted_at: new Date().toISOString(),
+        marketing_opt_in: Boolean(marketingOptIn),
+      },
+    });
+    if (metaError) throw metaError;
+    const { error } = await authClient.rpc("choose_username", { new_username: normalized });
+    if (error?.code === "23505") {
+      const taken = new Error("That username is already taken.");
+      taken.code = "username_taken";
+      throw taken;
+    }
+    if (error) throw error;
+  }
+
   async function signOut() {
     const authClient = requireClient();
     const { error } = await authClient.auth.signOut();
@@ -449,6 +488,9 @@
     resendConfirmation,
     urlAuthError,
     signIn,
+    signInWithGoogle,
+    needsUsername,
+    chooseUsername,
     signOut,
     sendPasswordReset,
     updatePassword,

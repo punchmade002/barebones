@@ -27,7 +27,7 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=147" />
+    <link rel="stylesheet" href="./styles.css?v=148" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=15" />
@@ -170,6 +170,14 @@
               <button id="showSignUp" class="auth-tab" type="button" role="tab" aria-selected="false">Make a new account</button>
             </div>
 
+            <div id="oauthOptions" class="auth-oauth">
+              <button id="googleSignIn" class="auth-google" type="button">
+                <svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                <span>Continue with Google</span>
+              </button>
+              <p class="auth-divider"><span>or with email</span></p>
+            </div>
+
             <form id="signInForm" class="auth-form" novalidate>
               <label for="signInEmail">Email</label>
               <input id="signInEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
@@ -228,6 +236,22 @@
             <form id="checkEmailPanel" class="auth-form hidden" novalidate>
               <p class="auth-intro">We’ve sent a confirmation link to <strong id="checkEmailAddress"></strong>. Open it, then come back here and press Verified. Can’t find it? Check your spam or junk folder.</p>
               <button class="button-primary auth-submit" type="submit">Verified</button>
+            </form>
+
+            <form id="chooseUsernameForm" class="auth-form hidden" novalidate>
+              <label for="chooseUsername">Username</label>
+              <input id="chooseUsername" name="username" type="text" autocomplete="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_\-]+" placeholder="How you’ll appear in the app" required />
+              <p class="field-hint">3–24 characters. Letters, numbers, _ and - only.</p>
+              <label class="auth-consent" for="chooseUsernameTerms">
+                <input id="chooseUsernameTerms" name="terms" type="checkbox" required />
+                <span>I’m 16 or older (or my parent or guardian has agreed), and I agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+              </label>
+              <label class="auth-consent" for="chooseUsernameMarketing">
+                <input id="chooseUsernameMarketing" name="marketing" type="checkbox" />
+                <span>Email me study tips and barebones news (optional, unsubscribe any time).</span>
+              </label>
+              <button class="button-primary auth-submit" type="submit">Start studying</button>
+              <button id="chooseUsernameSignOut" class="auth-text-button" type="button">Not you? Sign out</button>
             </form>
 
             <form id="legacySetupForm" class="auth-form hidden" novalidate>
@@ -594,7 +618,7 @@
     <script defer src="./exam-questions-db.js?v=4"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script defer src="./auth-config.js?v=1"></script>
-    <script defer src="./auth.js?v=9"></script>
+    <script defer src="./auth.js?v=10"></script>
     <script defer src="./usage-tracker.js?v=1"></script>
     <!-- Paper guides, one per subject: pipeline/exam-info/<subject>.json rendered by pipeline/exam_info.py -->
     <script defer src="./biology-exam-info.js?v=1"></script>
@@ -625,7 +649,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=19"></script>
-    <script defer src="./app.js?v=177"></script>
+    <script defer src="./app.js?v=178"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>

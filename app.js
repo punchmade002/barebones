@@ -184,6 +184,11 @@ const els = {
   authTitle: document.getElementById("authTitle"),
   authIntro: document.getElementById("authIntro"),
   authTabs: document.getElementById("authTabs"),
+  oauthOptions: document.getElementById("oauthOptions"),
+  googleSignIn: document.getElementById("googleSignIn"),
+  chooseUsernameForm: document.getElementById("chooseUsernameForm"),
+  chooseUsername: document.getElementById("chooseUsername"),
+  chooseUsernameSignOut: document.getElementById("chooseUsernameSignOut"),
   showSignIn: document.getElementById("showSignIn"),
   showSignUp: document.getElementById("showSignUp"),
   signInForm: document.getElementById("signInForm"),
@@ -443,6 +448,9 @@ function bindEvents() {
   els.resendConfirmation.addEventListener("click", handleResendConfirmation);
   els.checkEmailPanel.addEventListener("submit", handleCheckEmailVerified);
   els.checkEmailRestart.addEventListener("click", () => showAuthMode("signup"));
+  els.googleSignIn.addEventListener("click", handleGoogleSignIn);
+  els.chooseUsernameForm.addEventListener("submit", handleChooseUsername);
+  els.chooseUsernameSignOut.addEventListener("click", () => accountAuth.signOut().catch(console.error));
   els.legacySetupForm.addEventListener("submit", handleLegacySetup);
   els.legacySignIn.addEventListener("click", () => {
     showExistingAccountSignIn(els.legacyEmail.value);
@@ -1176,6 +1184,30 @@ async function handleSignUp(event) {
   });
 }
 
+async function handleGoogleSignIn() {
+  if (!accountAuth?.configured) return setAuthStatus("Account services are not configured yet.", "error");
+  els.googleSignIn.disabled = true;
+  try {
+    await accountAuth.signInWithGoogle(); // the page leaves for Google from here
+  } catch (error) {
+    console.error(error);
+    setAuthStatus(friendlyAuthError(error), "error");
+    els.googleSignIn.disabled = false;
+  }
+}
+
+async function handleChooseUsername(event) {
+  event.preventDefault();
+  if (!els.chooseUsernameForm.reportValidity()) return;
+  await runAuthAction(els.chooseUsernameForm, async () => {
+    await accountAuth.chooseUsername({
+      username: els.chooseUsername.value,
+      marketingOptIn: document.getElementById("chooseUsernameMarketing").checked,
+    });
+    await activateAuthenticatedSession(accountAuth.getSession());
+  });
+}
+
 async function handleCheckEmailVerified(event) {
   event.preventDefault();
   const email = localStorage.getItem(pendingAuthEmailKey) || "";
@@ -1311,6 +1343,7 @@ function showAuthMode(mode) {
     "new-password": els.newPasswordForm,
     details: els.accountDetails,
     "check-email": els.checkEmailPanel,
+    "choose-username": els.chooseUsernameForm,
   };
   if (mode !== "check-email") pendingSignUpPassword = "";
   Object.values(forms).forEach((form) => form.classList.add("hidden"));
@@ -1319,6 +1352,7 @@ function showAuthMode(mode) {
   document.body.classList.add("auth-open");
   setAuthBackgroundInert(true);
   els.authTabs.classList.toggle("hidden", !["signin", "signup"].includes(mode));
+  els.oauthOptions.classList.toggle("hidden", !["signin", "signup"].includes(mode));
   els.showSignIn.classList.toggle("active", mode === "signin");
   els.showSignIn.setAttribute("aria-selected", String(mode === "signin"));
   els.showSignUp.classList.toggle("active", mode === "signup");
@@ -1358,6 +1392,9 @@ function showAuthMode(mode) {
     els.authTitle.textContent = "Your account.";
     els.authIntro.textContent = "The details connected to this study profile.";
     renderAccount();
+  } else if (mode === "choose-username") {
+    els.authTitle.textContent = "Pick a username.";
+    els.authIntro.textContent = "One last step: choose how you’ll appear in the app.";
   } else if (mode === "check-email") {
     els.authTitle.textContent = "Please check your email.";
     els.authIntro.textContent = "";
@@ -1379,6 +1416,7 @@ function showAuthMode(mode) {
     forgot: els.forgotEmail,
     "new-password": els.newPassword,
     "check-email": els.checkEmailPanel.querySelector("[type='submit']"),
+    "choose-username": els.chooseUsername,
   }[mode];
   window.setTimeout(() => focusTarget?.focus(), 40);
 }
@@ -1555,6 +1593,11 @@ async function activateAuthenticatedSession(session, options = {}) {
     const snapshot = await accountAuth.getAccountSnapshot();
     if (!snapshot?.profile?.username) {
       throw new Error("Your account profile could not be loaded.");
+    }
+    // A new Google account has only a temporary username; handleChooseUsername comes back here.
+    if (accountAuth.needsUsername(snapshot.profile)) {
+      showAuthMode("choose-username");
+      return;
     }
 
     const username = accountAuth.normalizeUsername(snapshot.profile.username);
