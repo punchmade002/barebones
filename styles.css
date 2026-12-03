@@ -948,6 +948,20 @@ body.auth-open {
   font-size: 0.8rem;
 }
 
+/* Same pill as .auth-privacy-link, stacked under the status line */
+.auth-text-button.is-outlined {
+  display: block;
+  width: fit-content;
+  margin-top: 0.6rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-full);
+  font-weight: 600;
+  transition: background var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+.auth-text-button.is-outlined:hover:not(:disabled) { background: var(--accent-xlight); border-color: var(--accent-light); }
+.auth-text-button.is-outlined:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 .field-hint {
   margin: -0.25rem 0 0;
   color: var(--muted);

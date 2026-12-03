@@ -1321,6 +1321,7 @@ function showAuthMode(mode) {
   els.showSignUp.setAttribute("aria-selected", String(mode === "signup"));
   setAuthStatus("", "neutral");
   showResendConfirmation(false);
+  els.checkEmailRestart.classList.toggle("hidden", mode !== "check-email");
 
   const current = getCurrentUser();
   if (mode === "legacy") {
