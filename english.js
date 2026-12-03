@@ -5,7 +5,7 @@
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, draft: null, editingCopy: false, matches: {}, picking: false };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, p1: "a", p1type: "", draft: null, editingCopy: false, matches: {}, picking: false };
   // How many quotes to learn: 4 a poem (5 is ideal), 12 for the single text, 10 for each comparative text
   const TARGET = { poem: 4, poemIdeal: 5, "Single text": 12, Comparative: 10 };
   // Full poem text, where the poem is public domain (english-poems.js)
@@ -352,17 +352,47 @@
   const marks = (n) => `<span class="eng-marks">${n} marks</span>`;
   const withMarks = (text, fixed) => esc(text).replace(/\((\d{2})\)/g, (_, n) => marks(n)).replace(/ \(b\) /g, "<br>(b) ") + (fixed ? ` ${marks(fixed)}` : "");
   const partsHtml = (parts, fixed) => parts.map((p) => `<p>${withMarks(p, fixed)}</p>`).join(`<p class="eng-or">or</p>`);
+  // Paper 1: the three unseen texts (Question A on one, Question B on another) and the seven compositions
+  function paper1Html() {
+    const years = [...BANK.paper1].sort(yearsDesc);
+    const views = [["a", "Question A"], ["b", "Question B"], ["comp", "Composing"]];
+    const label = (t, i) => `<strong>Text ${i + 1}${t.title ? `: ${esc(t.title)}` : ""}</strong>`;
+    // Question B tasks and compositions filter by type (article, speech, short story...), most common first
+    const typeChips = (types) => {
+      const counts = {};
+      types.forEach((t) => { counts[t] = (counts[t] || 0) + 1; });
+      return `<div class="exam-type-chips">${chip(!ui.p1type, "English.p1type('')", "All")}${Object.entries(counts).sort((a, b) => b[1] - a[1])
+        .map(([t, n]) => chip(ui.p1type === t, `English.p1type('${esc(t)}')`, t, String(n))).join("")}</div>`;
+    };
+    const keep = (type) => !ui.p1type || type === ui.p1type;
+    let list = "";
+    if (ui.p1 === "b") {
+      list = typeChips(years.flatMap((y) => y.texts.map((t) => t.qbType))) + `<ol class="eng-qs">${years.filter((y) => y.texts.some((t) => keep(t.qbType))).map((y) =>
+        qItem(y.year, y.texts.map((t, i) => (keep(t.qbType) ? `${label(t, i)}<p>${withMarks(t.qb)} <span class="eng-tag">${esc(t.qbType)}</span></p>` : "")).join(""))).join("")}</ol>`;
+    } else if (ui.p1 === "comp") {
+      list = typeChips(years.flatMap((y) => y.compositions.map((c) => c.type))) + `<ol class="eng-qs">${years.filter((y) => y.compositions.some((c) => keep(c.type))).map((y) =>
+        qItem(y.year, `<p class="field-hint">Theme: ${esc(y.theme || "")}</p>${y.compositions.map((c, i) => (keep(c.type)
+          ? `<p>${i + 1}. ${withMarks(c.q, 100)} <span class="eng-tag">${esc(c.type)}</span></p>` : "")).join("")}`)).join("")}</ol>`;
+    } else {
+      list = `<ol class="eng-qs">${years.map((y) => qItem(y.year, `<p class="field-hint">Theme: ${esc(y.theme || "")}</p>${y.texts.map((t, i) =>
+        `${label(t, i)}${t.qa.map((p) => `<p>${withMarks(p)}</p>`).join("")}`).join("")}`)).join("")}</ol>`;
+    }
+    return `<div class="exam-type-chips">${views.map(([id, l]) => chip(ui.p1 === id, `English.p1('${id}')`, l)).join("")}</div>
+      <p class="field-hint">${ui.p1 === "comp" ? "Section II: write one composition from seven titles."
+        : "Section I: answer a Question A on one text and a Question B on a different text."}</p>${list}`;
+  }
   const qItem = (year, body) => `<li><span class="eng-year">${year}</span><div class="eng-q">${body}</div></li>`;
 
   function questionsHtml() {
-    if (ui.picking) return courseHtml("Pick your texts and poets to see their past questions.");
+    if (ui.picking && ui.qTab !== "paper1") return courseHtml("Pick your texts and poets to see their past questions.");
     const m = mine(), lvl = level();
-    const tabs = [["single", "Single text"], ["comparative", "Comparative"], ["poetry", "Poetry"]];
-    const nav = `<div class="exam-views" role="tablist" aria-label="Paper 2 sections">${tabs.map(([id, label]) => `
+    const tabs = [["paper1", "Paper 1"], ["single", "Single text"], ["comparative", "Comparative"], ["poetry", "Poetry"]];
+    const nav = `<div class="exam-views" role="tablist" aria-label="Exam sections">${tabs.map(([id, label]) => `
       <button type="button" role="tab" class="exam-view ${ui.qTab === id ? "active" : ""}" aria-selected="${ui.qTab === id}" onclick="English.qTab('${id}')">${label}</button>`).join("")}</div>`;
-    const note = `<p class="field-hint">Every Higher Level Paper 2 question, 2001–2026${lvl === "ordinary" ? ". Ordinary Level questions are easier, but these are good practice." : "."}</p>`;
+    const note = `<p class="field-hint">Every Higher Level Paper ${ui.qTab === "paper1" ? 1 : 2} question, 2001–2026${lvl === "ordinary" ? ". Ordinary Level questions are easier, but these are good practice." : "."}</p>`;
     let body = "";
-    if (ui.qTab === "single") {
+    if (ui.qTab === "paper1") body = paper1Html();
+    else if (ui.qTab === "single") {
       const t = singleText(m.single);
       if (!t) return nav + emptyHtml("Pick your single text to see its past questions.");
       const own = BANK.single.filter((q) => q.text === t.id).sort(yearsDesc);
@@ -416,6 +446,8 @@
     SECTIONS, html, checkQuote, matchLines,
     pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
+    p1(v) { ui.p1 = v; ui.p1type = ""; redraw(); },
+    p1type(t) { ui.p1type = t; redraw(); },
     donePicking() { ui.picking = false; redraw(); },
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
     adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },

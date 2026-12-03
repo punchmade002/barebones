@@ -92,3 +92,16 @@ test("every comparative question in the bank shows its marks: 70, or 30 + 40", (
     assert.ok(total === 70, `${q.year} ${q.mode}: marks ${m.join("+")} in "${p.slice(0, 60)}"`);
   }
 });
+
+test("Paper 1 bank: every year has 3+ texts whose Question A and B marks add up, and 6+ compositions", () => {
+  const marks = (s) => (s.match(/\((\d{2})\)/g) || []).map((x) => Number(x.slice(1, 3))).reduce((a, b) => a + b, 0);
+  assert.equal(bank.paper1.length, 26);
+  for (const y of bank.paper1) {
+    const full = y.year === 2021 || y.year === 2022 ? 40 : 50; // Section I was cut to 40 marks a question in 2021–22
+    assert.ok(y.texts.length >= 3 && y.compositions.length >= 6, `${y.year} texts and compositions`);
+    for (const t of y.texts) {
+      assert.equal(marks(t.qa.join(" ")), full, `${y.year} Question A marks`);
+      assert.equal(marks(t.qb), full, `${y.year} Question B marks`);
+    }
+  }
+});

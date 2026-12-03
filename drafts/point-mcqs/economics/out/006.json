@@ -1,0 +1,215 @@
+{
+ "econ6-s2.4.1": {
+  "q": "What happens to an average when the marginal unit costs more than the average, and when it costs the same?",
+  "a": "The average is pulled up when the new unit costs more, and left unchanged when it costs the same.",
+  "d": [
+   "The average is pulled up when the new unit costs more, and pulled down when it costs the same.",
+   "The average is pulled down when the new unit costs more, and left unchanged when it costs the same.",
+   "The average is pulled down when the new unit costs more, and pulled up when it costs the same."
+  ]
+ },
+ "econ6-s2.4.2": {
+  "q": "Where does MC cut AVC, and why does MC not cut AFC?",
+  "a": "MC cuts AVC at its lowest point; it does not cut AFC, because AFC has no minimum.",
+  "d": [
+   "MC cuts AVC at its lowest point; it does not cut AFC, because AFC has no maximum.",
+   "MC cuts AVC at its highest point; it does not cut AFC, because AFC has no minimum.",
+   "MC cuts AVC at its highest point; it does not cut AFC, because AFC has no maximum."
+  ]
+ },
+ "econ6-s2.4.3": {
+  "q": "How does the MC curve cross the AC curve, where, and where is it relative to AC afterwards?",
+  "a": "MC cuts AC from below at AC's lowest point, then rises above AC.",
+  "d": [
+   "MC cuts AC from above at AC's lowest point, then falls below AC.",
+   "MC cuts AC from below at AC's highest point, then falls below AC.",
+   "MC cuts AC from above at AC's highest point, then rises above AC."
+  ]
+ },
+ "econ6-s2.4.4": {
+  "q": "MC is €26 and AVC €29 at Q = 4; MC is €34 and AVC €30 at Q = 5. Where does MC cut AVC?",
+  "a": "Between Q = 4 and Q = 5, because MC switches from below AVC to above it.",
+  "d": [
+   "Between Q = 3 and Q = 4, because MC switches from below AVC to above it.",
+   "Between Q = 5 and Q = 6, because MC switches from below AVC to above it.",
+   "At Q = 4 exactly, because MC switches from below AVC to above it."
+  ]
+ },
+ "econ6-s2.4.5": {
+  "q": "MC is €34 and AC €42 at Q = 5; MC is €50 and AC €43.33 at Q = 6. Where does MC cut AC?",
+  "a": "Between Q = 5 and Q = 6, because MC switches from below AC to above it.",
+  "d": [
+   "Between Q = 4 and Q = 5, because MC switches from below AC to above it.",
+   "Between Q = 6 and Q = 7, because MC switches from below AC to above it.",
+   "At Q = 5 exactly, because MC switches from below AC to above it."
+  ]
+ },
+ "econ6-s2.4.6": {
+  "q": "What does the lowest point of the AC curve show, and what does the 2022 HL scheme call it?",
+  "a": "The lowest cost per unit for the plant, called the most efficient level of production.",
+  "d": [
+   "The lowest cost per unit for the plant, called the profit-maximising level of production.",
+   "The lowest total cost for the plant, called the most efficient level of production.",
+   "The lowest total cost for the plant, called the profit-maximising level of production."
+  ]
+ },
+ "econ6-s2.4.b": {
+  "skip": true
+ },
+ "econ6-s2.5.0": {
+  "q": "How is a firm's total revenue calculated?",
+  "a": "TR = price times quantity sold (P × Q).",
+  "d": [
+   "TR = price divided by quantity sold (P ÷ Q).",
+   "TR = price plus quantity sold (P + Q).",
+   "TR = average cost times quantity sold (AC × Q)."
+  ]
+ },
+ "econ6-s2.5.1": {
+  "q": "How is average revenue worked out, and which curve does the AR curve become?",
+  "a": "AR = TR ÷ Q, which equals price, so the AR curve is the firm's demand curve.",
+  "d": [
+   "AR = TR ÷ Q, which equals price, so the AR curve is the firm's supply curve.",
+   "AR = TC ÷ Q, which equals cost per unit, so the AR curve is the firm's demand curve.",
+   "AR = TC ÷ Q, which equals cost per unit, so the AR curve is the firm's supply curve."
+  ]
+ },
+ "econ6-s2.5.2": {
+  "q": "How is marginal revenue calculated, and what does it measure?",
+  "a": "MR = ΔTR ÷ ΔQ, the addition to total revenue from selling one more unit.",
+  "d": [
+   "MR = ΔTR ÷ ΔQ, the total revenue received per unit sold.",
+   "MR = TR ÷ Q, the addition to total revenue from selling one more unit.",
+   "MR = TR ÷ Q, the total revenue received per unit sold."
+  ]
+ },
+ "econ6-s2.5.3": {
+  "q": "What are the formulas for profit, profit per unit and total profit using revenue and cost?",
+  "a": "Profit = TR − TC; profit per unit = AR − AC; total profit = (AR − AC) × Q.",
+  "d": [
+   "Profit = TC − TR; profit per unit = AR − AC; total profit = (AR − AC) ÷ Q.",
+   "Profit = TR − TC; profit per unit = AR − MC; total profit = (AR − MC) ÷ Q.",
+   "Profit = TC − TR; profit per unit = AR − MC; total profit = (AR − MC) × Q."
+  ]
+ },
+ "econ6-s2.5.4": {
+  "q": "How do you find the price a firm must charge to earn a target profit?",
+  "a": "Required TR = TC plus target profit, then price = required TR divided by Q.",
+  "d": [
+   "Required TR = TC minus target profit, then price = required TR divided by Q.",
+   "Required TR = TC plus target profit, then price = required TR times Q.",
+   "Required TR = TC minus target profit, then price = required TR times Q."
+  ]
+ },
+ "econ6-s2.5.5": {
+  "q": "A firm has total cost €480 at 30 units and wants €60 profit. What price must it charge, and how?",
+  "a": "Required TR = €480 + €60 = €540, so P = €540 ÷ 30 = €18.",
+  "d": [
+   "Required TR = €480 − €60 = €420, so P = €420 ÷ 30 = €14.",
+   "Required TR = €480 + €60 = €540, so P = €540 ÷ 60 = €9.",
+   "Required TR = €480 − €60 = €420, so P = €420 ÷ 60 = €7."
+  ]
+ },
+ "econ6-s2.5.b": {
+  "q": "What is revenue, and what do total, average and marginal revenue mirror?",
+  "a": "The money a firm receives from selling its output; they mirror total, average and marginal cost.",
+  "d": [
+   "The money a firm receives from selling its output; they mirror total, average and marginal profit.",
+   "The money a firm spends on producing its output; they mirror total, average and marginal cost.",
+   "The money a firm spends on producing its output; they mirror total, average and marginal profit."
+  ]
+ },
+ "econ6-s2.6.5": {
+  "q": "A price-maker sells at €80 for Q = 3, and TR at Q = 2 is €180. What are TR and MR at Q = 3?",
+  "a": "TR = 80 × 3 = €240 and MR = 240 − 180 = €60.",
+  "d": [
+   "TR = 80 × 3 = €240 and MR = 240 ÷ 3 = €80.",
+   "TR = 80 × 3 = €240 and MR = 240 + 180 = €420.",
+   "TR = 80 × 3 = €240 and MR = 180 − 80 = €100."
+  ]
+ },
+ "econ6-s2.6.b": {
+  "q": "What decides the shape of a firm's revenue curves?",
+  "a": "Whether the firm can set its price, so a price-taker and a price-maker face different curves.",
+  "d": [
+   "Whether the firm can set its costs, so a low-cost and a high-cost firm face different curves.",
+   "Whether the firm can set its output, so a small and a large firm face different curves.",
+   "Whether the firm can set its wages, so a unionised and a non-unionised firm face different curves."
+  ]
+ },
+ "econ6-s2.7.0": {
+  "q": "In table calculations, what order should the working follow, and what does leaving off the € sign cost?",
+  "a": "Formula, then substitution, then the answer with the € sign; leaving off the € sign loses a mark.",
+  "d": [
+   "Formula, then substitution, then the answer with the € sign; leaving off the € sign loses the whole answer.",
+   "Substitution, then formula, then the answer with the € sign; leaving off the € sign loses a mark.",
+   "Substitution, then formula, then the answer with the € sign; leaving off the € sign loses the whole answer."
+  ]
+ },
+ "econ6-s2.7.3": {
+  "q": "What two check numbers confirm a completed cost table?",
+  "a": "AC must equal AFC + AVC, and the MC figures must add up to the final TVC.",
+  "d": [
+   "AC must equal AFC + AVC, and the MC figures must add up to the final TC.",
+   "AC must equal AVC + MC, and the MC figures must add up to the final TVC.",
+   "AC must equal AVC + MC, and the MC figures must add up to the final TC."
+  ]
+ },
+ "econ6-s2.7.6": {
+  "q": "A price-taker sells at €45 with AC €42 at Q = 5; at Q = 6, TR is €270 and TC €260. What is profit at each output?",
+  "a": "€15 at Q = 5 (€3 per unit × 5), and €10 at Q = 6 (€270 − €260).",
+  "d": [
+   "€3 at Q = 5 (€3 per unit × 1), and €10 at Q = 6 (€270 − €260).",
+   "€15 at Q = 5 (€3 per unit × 5), and €530 at Q = 6 (€270 + €260).",
+   "€3 at Q = 5 (€3 per unit × 1), and €530 at Q = 6 (€270 + €260)."
+  ]
+ },
+ "econ6-s2.7.7": {
+  "q": "What steps should you follow when drawing cost or revenue curves from a table?",
+  "a": "Label both axes with units and fill in the scale, plot each point, join with a smooth curve and label each curve.",
+  "d": [
+   "Label the price axis only and fill in the scale, plot each point, join with a smooth curve and label the final point.",
+   "Label both axes with units and fill in the scale, plot each point, join with straight lines and label the final point.",
+   "Label the price axis only and fill in the scale, plot each point, join with straight lines and label each curve."
+  ]
+ },
+ "econ6-s2.7.b": {
+  "skip": true
+ },
+ "econ7-s1.4.5": {
+  "q": "What is privatisation?",
+  "a": "The sale of a state-owned company or asset, in whole or in part, to the private sector.",
+  "d": [
+   "The sale of a privately owned company or asset, in whole or in part, to the State.",
+   "The sale of a state-owned company or asset, in whole or in part, to other semi-state bodies.",
+   "The sale of a privately owned company or asset, in whole or in part, to foreign investors."
+  ]
+ },
+ "econ7-s2.0.0": {
+  "q": "What three judgements about a free market's outcome might lead a government to intervene?",
+  "a": "That the market price is too high or too low, that too much or too little is produced or consumed, or that the result is unfair to some groups.",
+  "d": [
+   "That the market wage is too high or too low, that too much or too little is produced or consumed, or that the result is too profitable for some firms.",
+   "That the market price is too high or too low, that too much or too little is imported or exported, or that the result is too profitable for some firms.",
+   "That the market wage is too high or too low, that too much or too little is imported or exported, or that the result is unfair to some groups."
+  ]
+ },
+ "econ7-s2.0.2": {
+  "q": "What are the main tools a government uses to intervene in markets?",
+  "a": "Taxes, subsidies and grants, price controls, quotas, legislation and regulation, and information and education.",
+  "d": [
+   "Taxes, subsidies and grants, wage controls, quotas, legislation and regulation, and advertising and sponsorship.",
+   "Taxes, subsidies and grants, price controls, tariffs, legislation and regulation, and advertising and sponsorship.",
+   "Taxes, subsidies and grants, wage controls, tariffs, legislation and regulation, and information and education."
+  ]
+ },
+ "econ7-s2.0.3": {
+  "q": "How do positive and negative incentives work, and what are examples of each?",
+  "a": "A positive incentive (subsidy, grant or tax relief) makes an activity cheaper or more rewarding; a negative incentive (tax or fine) makes it dearer.",
+  "d": [
+   "A positive incentive (tax or fine) makes an activity cheaper or more rewarding; a negative incentive (subsidy, grant or tax relief) makes it dearer.",
+   "A positive incentive (subsidy, grant or tax relief) makes an activity dearer; a negative incentive (tax or fine) makes it cheaper or more rewarding.",
+   "A positive incentive (tax or fine) makes an activity dearer; a negative incentive (subsidy, grant or tax relief) makes it cheaper or more rewarding."
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "chem17-s1.13.b": {
+  "q": "Where does pressure come in the list of rate factors, and when does it matter?",
+  "a": "Pressure is the last factor, and it only matters when gases are reacting.",
+  "d": [
+   "Pressure is the last factor, and it only matters when reactions happen in solution.",
+   "Pressure is the main factor, and it only matters when gases are reacting.",
+   "Pressure is the main factor, and it only matters when reactions happen in solution."
+  ]
+ },
+ "chem17-s1.14.0": {
+  "q": "Even when colliding molecules have enough energy, what does collision theory say about their orientation?",
+  "a": "A collision is effective only if the reacting parts of the molecules face each other.",
+  "d": [
+   "A collision is effective only if the molecules strike each other at equal speeds.",
+   "A collision is effective only if the heaviest atoms of the molecules face each other.",
+   "A collision is effective whatever way the molecules face, so long as they have enough energy."
+  ]
+ },
+ "chem17-s1.14.1": {
+  "q": "What does orientation explain about energetic collisions, and for which molecules is the effect strongest?",
+  "a": "Only a small fraction of energetic collisions lead to reaction, especially for large molecules.",
+  "d": [
+   "Only a small fraction of energetic collisions lead to reaction, especially for small molecules.",
+   "Most energetic collisions lead to reaction, especially for large molecules.",
+   "Most energetic collisions lead to reaction, especially for small molecules."
+  ]
+ },
+ "chem17-s1.14.5": {
+  "q": "What is a catalyst poison, and what happens to the catalyst?",
+  "a": "A catalyst poison binds strongly to the active sites and blocks them, so the catalyst stops working.",
+  "d": [
+   "A catalyst poison binds strongly to the active sites and blocks them, so the catalyst is used up.",
+   "A catalyst poison binds strongly to the reactant molecules and blocks them, so the catalyst stops working.",
+   "A catalyst poison binds strongly to the reactant molecules and blocks them, so the catalyst is used up."
+  ]
+ },
+ "chem17-s1.14.6": {
+  "q": "Which metals are the catalysts in a car's catalytic converter, and which compounds poison them?",
+  "a": "Platinum, palladium and rhodium, poisoned by lead compounds and by sulfur and phosphorus compounds.",
+  "d": [
+   "Platinum, palladium and rhodium, poisoned by mercury compounds and by chlorine and nitrogen compounds.",
+   "Nickel, copper and iron, poisoned by lead compounds and by sulfur and phosphorus compounds.",
+   "Nickel, copper and iron, poisoned by mercury compounds and by chlorine and nitrogen compounds."
+  ]
+ },
+ "chem17-s1.14.b": {
+  "q": "Which three things does the simple collision theory leave out that explain why real reactions behave differently?",
+  "a": "Orientation of collisions, surfaces that become full, and poisoned catalysts.",
+  "d": [
+   "Orientation of collisions, rising temperature, and activation energy.",
+   "Collision frequency, surfaces that become full, and activation energy.",
+   "Collision frequency, rising temperature, and poisoned catalysts."
+  ]
+ },
+ "chem18-s1.0.0": {
+  "q": "What happens to the reactants in a reaction that goes to completion, how easily is it reversed, and what is an example?",
+  "a": "The reactants are converted completely into products and the reaction cannot easily be reversed, e.g. burning magnesium.",
+  "d": [
+   "The reactants are converted completely into products and the reaction is easily reversed, e.g. burning magnesium.",
+   "The reactants are only partly converted into products and the reaction cannot easily be reversed, e.g. burning magnesium.",
+   "The reactants are only partly converted into products and the reaction is easily reversed, e.g. burning magnesium."
+  ]
+ },
+ "chem18-s1.0.1": {
+  "q": "What is a reversible reaction, and what kind of arrow shows it in an equation?",
+  "a": "The products can react to form the reactants again, so both reactions take place, shown by a double arrow.",
+  "d": [
+   "The products can react to form the reactants again, so both reactions take place, shown by a single arrow.",
+   "The products cannot react to re-form the reactants, so only the forward reaction takes place, shown by a double arrow.",
+   "The products cannot react to re-form the reactants, so only the forward reaction takes place, shown by a single arrow."
+  ]
+ },
+ "chem18-s1.0.2": {
+  "q": "Which direction is the forward reaction in a reversible reaction, and what are the forward and reverse labels based on?",
+  "a": "Left to right as written, with the reverse reaction right to left, both labelled relative to how the equation is written.",
+  "d": [
+   "Left to right as written, with the reverse reaction right to left, both labelled by which reaction is faster at equilibrium.",
+   "Right to left as written, with the reverse reaction left to right, both labelled relative to how the equation is written.",
+   "Right to left as written, with the reverse reaction left to right, both labelled by which reaction is faster at equilibrium."
+  ]
+ },
+ "chem18-s1.0.3": {
+  "q": "What equation does the Haber process use to make ammonia, and who developed it industrially?",
+  "a": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g), developed industrially by Carl Bosch.",
+  "d": [
+   "N₂(g) + 3H₂(g) ⇌ 2NH₃(g), developed industrially by Wilhelm Ostwald.",
+   "N₂(g) + 2H₂(g) ⇌ N₂H₄(g), developed industrially by Carl Bosch.",
+   "N₂(g) + 2H₂(g) ⇌ N₂H₄(g), developed industrially by Wilhelm Ostwald."
+  ]
+ },
+ "chem18-s1.0.4": {
+  "q": "How do hydrogen and iodine gases react, and what is HI?",
+  "a": "They react reversibly, H₂(g) + I₂(g) ⇌ 2HI(g), where HI is hydrogen iodide gas.",
+  "d": [
+   "They react reversibly, H₂(g) + I₂(g) ⇌ 2HI(g), where HI is hydroiodic acid.",
+   "They react to completion, H₂(g) + I₂(g) → 2HI(g), where HI is hydrogen iodide gas.",
+   "They react to completion, H₂(g) + I₂(g) → 2HI(g), where HI is hydroiodic acid."
+  ]
+ },
+ "chem18-s1.0.5": {
+  "q": "What is the reaction of an acid with an alcohol to make an ester and water called, and is it reversible?",
+  "a": "Esterification, which is reversible: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+  "d": [
+   "Esterification, which goes to completion: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O.",
+   "Hydrolysis, which is reversible: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+   "Hydrolysis, which goes to completion: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O."
+  ]
+ },
+ "chem18-s1.0.6": {
+  "q": "In 2NO₂(g) ⇌ N₂O₄(g), what colour is each gas, and what does the colour of the mixture show?",
+  "a": "NO₂ is brown and N₂O₄ is colourless, so the colour shows how far the reaction has moved.",
+  "d": [
+   "NO₂ is brown and N₂O₄ is colourless, so the colour shows the temperature of the mixture.",
+   "NO₂ is colourless and N₂O₄ is brown, so the colour shows how far the reaction has moved.",
+   "NO₂ is colourless and N₂O₄ is brown, so the colour shows the temperature of the mixture."
+  ]
+ },
+ "chem18-s1.0.7": {
+  "q": "Which two kinds of substance are reversible in water, as in CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq) and HIn ⇌ H⁺ + In⁻?",
+  "a": "Weak acids and acid–base indicators, whose ionisation in water can go in either direction.",
+  "d": [
+   "Strong acids and acid–base indicators, whose ionisation in water can go in either direction.",
+   "Weak acids and neutral salts, whose ionisation in water can go in either direction.",
+   "Strong acids and neutral salts, whose ionisation in water can go in either direction."
+  ]
+ },
+ "chem18-s1.0.b": {
+  "q": "Which two types of reaction must you tell apart as the starting point for the equilibrium chapter?",
+  "a": "Reactions that run to completion, and reactions that reach a balance where the forward and reverse reactions both continue.",
+  "d": [
+   "Reactions that run to completion, and reactions that reach a balance where the forward and reverse reactions both stop.",
+   "Reactions that run slowly, and reactions that reach a balance where the forward and reverse reactions both continue.",
+   "Reactions that run slowly, and reactions that reach a balance where the forward and reverse reactions both stop."
+  ]
+ },
+ "chem18-s1.1.0": {
+  "q": "How is chemical equilibrium defined in terms of the rates of the forward and reverse reactions?",
+  "a": "A state of dynamic balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
+  "d": [
+   "A state of dynamic balance in which the rate of the forward reaction and the rate of the reverse reaction both fall to zero.",
+   "A state of static balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
+   "A state of static balance in which the rate of the forward reaction and the rate of the reverse reaction both fall to zero."
+  ]
+ },
+ "chem18-s1.1.1": {
+  "q": "Why is chemical equilibrium called dynamic?",
+  "a": "Both reactions are still happening, with reactants and products forming each other at the same rate.",
+  "d": [
+   "Both reactions are still happening, with reactants forming products slightly faster than the reverse reaction.",
+   "Both reactions are still happening, with products forming reactants slightly faster than the forward reaction.",
+   "Both reactions have stopped, with reactants and products left mixed at the same concentration."
+  ]
+ },
+ "chem18-s1.1.2": {
+  "q": "Why do concentrations stay constant at equilibrium, and what happens to colour, pressure and density?",
+  "a": "Substances are formed and used up at the same rate, so colour, pressure and density stop changing.",
+  "d": [
+   "Substances are formed and used up at the same rate, so colour, pressure and density keep changing slowly.",
+   "Substances are formed faster than they are used up, so colour, pressure and density stop changing.",
+   "Substances are formed faster than they are used up, so colour, pressure and density keep changing slowly."
+  ]
+ },
+ "chem18-s1.1.3": {
+  "q": "At equilibrium, which quantity is equal and which is only constant, not necessarily equal?",
+  "a": "The rates of the two reactions are equal; the concentrations are constant but not necessarily equal.",
+  "d": [
+   "The concentrations are equal; the rates of the two reactions are constant but not necessarily equal.",
+   "The rates of the two reactions are equal; the concentrations are constant and must also be equal.",
+   "Both the concentrations and the rates are equal, though neither need stay constant over time."
+  ]
+ },
+ "chem18-s1.1.4": {
+  "q": "How does static equilibrium differ from dynamic equilibrium, and what is an example?",
+  "a": "Nothing moves at all, e.g. a metre stick balanced at its centre.",
+  "d": [
+   "Nothing moves at all, e.g. a person walking up a down-escalator.",
+   "Opposing motions continue equally, e.g. a metre stick balanced at its centre.",
+   "Opposing motions continue equally, e.g. a person walking up a down-escalator."
+  ]
+ },
+ "chem18-s1.1.5": {
+  "q": "How does a person walking up a down-escalator at the escalator's speed illustrate equilibrium?",
+  "a": "The person stays in the same place although both movements continue, just as both reactions carry on at equilibrium.",
+  "d": [
+   "The person slowly moves upward although both movements continue, just as the forward reaction wins at equilibrium.",
+   "The person slowly moves downward although both movements continue, just as the reverse reaction wins at equilibrium.",
+   "The person stays in the same place because both movements stop, just as both reactions stop at equilibrium."
+  ]
+ },
+ "chem18-s1.1.b": {
+  "q": "What happens to a reversible reaction in a sealed container, and how do the two reaction rates compare?",
+  "a": "The mixture settles into a balance in which both reactions continue and their rates are equal.",
+  "d": [
+   "The mixture settles into a balance in which both reactions continue and the forward rate is higher.",
+   "The mixture settles into a balance in which both reactions continue and the reverse rate is higher.",
+   "The mixture settles into a balance in which only the forward reaction continues and its rate is constant."
+  ]
+ },
+ "chem18-s1.2.0": {
+  "q": "What kind of system is needed to reach equilibrium, and can heat still pass to and from the surroundings?",
+  "a": "It must be closed, so no reactants or products can enter or leave, though heat can pass to and from the surroundings.",
+  "d": [
+   "It must be closed, so no reactants or products can enter or leave, and no heat can pass to or from the surroundings.",
+   "It must be open, so reactants and products can enter or leave, and heat can pass to and from the surroundings.",
+   "It must be open, so reactants and products can enter or leave, though no heat can pass to or from the surroundings."
+  ]
+ },
+ "chem18-s1.2.1": {
+  "q": "Calcium carbonate is heated in a sealed container, CaCO₃(s) ⇌ CaO(s) + CO₂(g). What happens to the CO₂, and what is reached?",
+  "a": "The CO₂ gas builds up in the container and equilibrium is reached.",
+  "d": [
+   "The CO₂ gas builds up in the container and the calcium carbonate decomposes completely.",
+   "The CO₂ gas escapes from the container and equilibrium is reached.",
+   "The CO₂ gas escapes from the container and the calcium carbonate decomposes completely."
+  ]
+ },
+ "chem18-s1.2.2": {
+  "q": "Calcium carbonate is heated in an open container. What happens to the CO₂ and the reverse reaction, and what is the result?",
+  "a": "The CO₂ escapes, so the reverse reaction cannot happen and the calcium carbonate decomposes completely.",
+  "d": [
+   "The CO₂ escapes, so the reverse reaction cannot happen and the calcium carbonate reaches equilibrium.",
+   "The CO₂ builds up, so the reverse reaction speeds up and the calcium carbonate decomposes completely.",
+   "The CO₂ builds up, so the reverse reaction speeds up and the calcium carbonate reaches equilibrium."
+  ]
+ }
+}
