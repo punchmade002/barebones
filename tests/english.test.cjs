@@ -8,10 +8,10 @@ const root = path.resolve(__dirname, "..");
 const context = { escapeHtml: (s) => s, crypto: globalThis.crypto, TextEncoder };
 context.window = context;
 vm.createContext(context);
-for (const file of ["english-course.js", "english-quotes.js", "english-poems.js", "english-bank.js", "english.js"]) {
+for (const file of ["english-course.js", "english-quotes.js", "english-poems.js", "english-bank.js", "english-moments.js", "english.js"]) {
   vm.runInContext(fs.readFileSync(path.join(root, file), "utf8"), context);
 }
-const { ENGLISH_COURSE: course, ENGLISH_BANK: bank, ENGLISH_QUOTES: quotes, ENGLISH_POEMS: poems, English } = context;
+const { ENGLISH_COURSE: course, ENGLISH_BANK: bank, ENGLISH_QUOTES: quotes, ENGLISH_POEMS: poems, ENGLISH_MOMENTS: moments, English } = context;
 
 test("quote checker forgives case, punctuation and one-letter slips, not missing or extra words", () => {
   const target = "Things fall apart; the centre cannot hold;";
@@ -106,6 +106,20 @@ test("Paper 1 bank: every year has 3+ texts whose Question A and B marks add up,
     for (const c of y.compositions) {
       assert.match(c.type, /^[A-Z]/, `${y.year} composition type is capitalised`);
       assert.doesNotMatch(c.q, /Page \d+ of \d+|Acknowledg|examination material|https?:/i, `${y.year} composition has page furniture`);
+    }
+  }
+});
+
+test("key moments: every public-domain studied text has 10+, each with a reference, own-words summary and valid modes", () => {
+  const ids = ["othello", "macbeth", "the-great-gatsby", "dracula", "wuthering-heights", "the-tenant-of-wildfell-hall", "the-mayor-of-casterbridge"];
+  const known = new Set([...course.singleTexts, ...course.comparativeTexts].map((t) => t.id));
+  for (const id of Object.keys(moments)) assert.ok(known.has(id), `${id} is a course text`);
+  for (const id of ids) {
+    assert.ok(moments[id]?.length >= 10, `${id} moments`);
+    for (const m of moments[id]) {
+      assert.match(m.work, /^(Chapter \d+|Act \d, Scene \d)$/, `${id} reference`);
+      assert.ok(m.title && m.what.length > 40 && m.why.length > 40, `${id} ${m.title}`);
+      assert.ok(m.modes.length && m.modes.every((x) => course.modes.higher.includes(x)), `${id} ${m.title} modes`);
     }
   }
 });

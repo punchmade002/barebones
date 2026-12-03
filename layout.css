@@ -28,6 +28,10 @@
   overscroll-behavior: contain;
 }
 
+/* The home screen scrolls without a visible scrollbar */
+.subject-area > .dashboard { scrollbar-width: none; }
+.subject-area > .dashboard::-webkit-scrollbar { display: none; }
+
 /* ── Subject header ─────────────────────────── */
 .subject-head {
   flex: none;
