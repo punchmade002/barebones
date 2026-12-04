@@ -109,9 +109,9 @@
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
-  var TIER_POINTS = [0, 25, 50, 75, 100];
+  var TIER_POINTS = [0, 40, 60, 80, 100];
   var TYPO_PENALTY = 10;
-  var TREEHOUSE_AT = 400;      // points needed to reach the top
+  var TREEHOUSE_AT = 350;      // points needed to reach the top
   var PER_DAY = 5;
   var LAUNCH = Date.UTC(2026, 11, 4);
 

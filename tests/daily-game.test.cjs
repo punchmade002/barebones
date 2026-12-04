@@ -12,11 +12,11 @@ const G = context.DAILY_GAME;
 const q = (text) => G.BANK.find((x) => x.q === text);
 
 test("plurals, case, accents and articles match for free", () => {
-  assert.equal(G.score(q("Name a noble gas."), "  ARGON ").pts, 50);
-  assert.equal(G.score(q("Name a part of a flower."), "Petals").pts, 25);
-  assert.equal(G.score(q("Name a signatory of the 1916 Proclamation."), "Eamonn Ceannt").pts, 75);
-  assert.equal(G.score(q("Name a play by Shakespeare."), "tempest").pts, 50);
-  assert.equal(G.score(q("Name a type of electromagnetic radiation."), "x ray").pts, 25);
+  assert.equal(G.score(q("Name a noble gas."), "  ARGON ").pts, 60);
+  assert.equal(G.score(q("Name a part of a flower."), "Petals").pts, 40);
+  assert.equal(G.score(q("Name a signatory of the 1916 Proclamation."), "Eamonn Ceannt").pts, 80);
+  assert.equal(G.score(q("Name a play by Shakespeare."), "tempest").pts, 60);
+  assert.equal(G.score(q("Name a type of electromagnetic radiation."), "x ray").pts, 40);
 });
 
 test("aliases score as their answer", () => {

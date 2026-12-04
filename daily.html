@@ -16,16 +16,15 @@
       --brand: #fa4c06;
       --dusk: #2b1630;
       --t0: #8c7a70; --t1: #6f8f3a; --t2: #2f8fa8; --t3: #b0369a; --t4: #fa4c06;
-      --px: 4px;
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; background: var(--dusk); color: var(--ink); }
     body { font-family: 'Pixelify Sans', 'Courier New', monospace; overflow: hidden; }
 
     #scene { position: fixed; inset: 0; overflow: hidden; }
-    #scene canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }
-    #bear { position: absolute; left: 0; top: 0; transform-origin: center; will-change: transform; }
-    #bear.climbing { transition: left 1.8s steps(18), top 1.8s steps(18); }
+    #world { position: absolute; left: 0; top: 0; will-change: transform; }
+    #world canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }
+    #bear { position: absolute; left: 0; top: 0; }
     #bear.shake { animation: shake .4s steps(4); }
     @keyframes shake { 25% { translate: -4px 0; } 75% { translate: 4px 0; } }
 
@@ -103,16 +102,17 @@
       .question { font-size: 23px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      #bear.climbing { transition: none; }
       .pop { animation-duration: .01s; }
     }
   </style>
 </head>
 <body>
   <div id="scene" aria-hidden="true">
-    <canvas id="sky"></canvas>
-    <div id="bear"></div>
-    <div id="altimeter">0.0 m</div>
+    <div id="world">
+      <canvas id="sky"></canvas>
+      <div id="bear"></div>
+      <div id="altimeter">0.0 m</div>
+    </div>
   </div>
 
   <main id="panel" aria-live="polite"></main>
@@ -128,6 +128,8 @@
     var QS = G.questionsFor(today).map(function (i) { return G.BANK[i]; });
     var TREE_METRES = 10;
     var TIER_COLOURS = ['var(--t0)', 'var(--t1)', 'var(--t2)', 'var(--t3)', 'var(--t4)'];
+    var POP_COLOURS = ['#e8dccf', '#c9f07a', '#7ae0ff', '#ff8ae6', '#ffb37a'];
+    var CHEERS = ['', 'Solid. The one everyone reaches for.', 'Nice, off the beaten track.', 'Sharp pick!', 'Nobody thinks of that one!'];
     var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     var state;
@@ -137,45 +139,51 @@
     function total() { return state.answers.reduce(function (s, a) { return s + a.pts; }, 0); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
 
-    // ================================================================ scene
+    // ================================================================ world
+    // The world is about twice as tall as the screen; a camera follows the bear up the tree.
     var sceneEl = document.getElementById('scene');
+    var worldEl = document.getElementById('world');
     var canvas = document.getElementById('sky');
     var ctx = canvas.getContext('2d');
-    var L = {};          // layout in scene pixels
-    var back, front;     // pre-rendered static layers
+    var L = {};
+    var back, front;
     var clouds = [], birds = [];
+    var cam = { y: 0, target: 0 };
 
-    var SKY = ['#2b1630', '#4a1d3c', '#7a2843', '#b23a3f', '#e0562f', '#fa7a2a', '#fda042', '#ffc46a'];
+    var SKY = ['#140c24', '#1d1130', '#2b1630', '#4a1d3c', '#7a2843', '#b23a3f', '#e0562f', '#fa7a2a', '#fda042', '#ffc46a'];
 
     function layout() {
       var w = sceneEl.clientWidth, h = sceneEl.clientHeight;
-      var s = Math.max(2, Math.round(h / 220));
+      var s = Math.max(3, Math.round(h / 150));
       var W = Math.ceil(w / s), H = Math.ceil(h / s);
-      var narrow = W < 220;
+      var narrow = W < 200;
+      var WH = Math.round(H * 2.2);
       L = {
-        s: s, W: W, H: H, narrow: narrow,
-        horizon: Math.round(H * 0.64),
-        ground: H - Math.max(14, Math.round(H * 0.12)),
-        trunkX: Math.round(W * (narrow ? 0.64 : 0.72)),
-        trunkW: 8,
-        house: Math.round(H * (narrow ? 0.26 : 0.22)),
-        sunX: Math.round(W * (narrow ? 0.28 : 0.53)),
-        sunR: Math.round(H * 0.15)
+        s: s, W: W, H: H, WH: WH, narrow: narrow,
+        horizon: WH - Math.round(H * 0.4),
+        ground: WH - Math.max(12, Math.round(H * 0.12)),
+        trunkX: Math.round(W * (narrow ? 0.62 : 0.7)),
+        trunkW: 12,
+        house: Math.round(H * 0.42),
+        sunX: Math.round(W * (narrow ? 0.26 : 0.5)),
+        sunR: Math.round(H * 0.2)
       };
-      canvas.width = W; canvas.height = H;
-      canvas.style.width = W * s + 'px'; canvas.style.height = H * s + 'px';
+      canvas.width = W; canvas.height = WH;
+      canvas.style.width = W * s + 'px'; canvas.style.height = WH * s + 'px';
+      worldEl.style.width = W * s + 'px'; worldEl.style.height = WH * s + 'px';
     }
 
-    function layer() { var c = document.createElement('canvas'); c.width = L.W; c.height = L.H; return c; }
+    function layer() { var c = document.createElement('canvas'); c.width = L.W; c.height = L.WH; return c; }
     function rect(c, col, x, y, w, h) { c.fillStyle = col; c.fillRect(x, y, w, h); }
-    function blob(c, col, cx, cy, r) {   // a filled pixel circle
+    function blob(c, col, cx, cy, r) {
       c.fillStyle = col;
       for (var y = -r; y <= r; y++) { var hw = Math.round(Math.sqrt(r * r - y * y)); c.fillRect(cx - hw, cy + y, hw * 2 + 1, 1); }
     }
 
     function paintBack() {
       back = layer(); var c = back.getContext('2d');
-      // Sky: flat bands with a checker-dithered seam between each pair.
+      var R = G.rng(3);
+      // Sky: flat bands, night at the top of the tree down to sunset at the horizon, dithered seams.
       var band = L.horizon / SKY.length;
       SKY.forEach(function (col, i) { rect(c, col, 0, Math.round(i * band), L.W, Math.ceil(band) + 1); });
       for (var i = 1; i < SKY.length; i++) {
@@ -183,47 +191,59 @@
         c.fillStyle = SKY[i - 1];
         for (var y = y0; y < y0 + 3; y++) for (var x = (y % 2); x < L.W; x += 2) if (y - y0 < 2 || x % 4 === 0) c.fillRect(x, y, 1, 1);
       }
-      // Sun with a dithered halo and the classic stripe cuts across its lower half.
-      var sx = L.sunX, sy = L.horizon - Math.round(L.sunR * 0.35), r = L.sunR;
+      // Stars, thinning out as the sky warms.
+      for (var n = 0; n < L.W * 0.9; n++) {
+        var sy = Math.floor(Math.pow(R(), 1.8) * band * 4), sx = Math.floor(R() * L.W);
+        rect(c, R() < .15 ? '#ffe9b0' : '#c9b8e8', sx, sy, 1, 1);
+        if (R() < .06) { rect(c, '#8a7ab0', sx - 1, sy, 1, 1); rect(c, '#8a7ab0', sx + 1, sy, 1, 1); rect(c, '#8a7ab0', sx, sy - 1, 1, 1); rect(c, '#8a7ab0', sx, sy + 1, 1, 1); }
+      }
+      // Sun with a dithered halo and stripe cuts across its lower half.
+      var sx2 = L.sunX, sy2 = L.horizon - Math.round(L.sunR * 0.35), r = L.sunR;
       c.fillStyle = '#ffd27a';
       for (var yy = -r - 6; yy <= r + 6; yy++) for (var xx = -r - 6; xx <= r + 6; xx++) {
         var d = Math.sqrt(xx * xx + yy * yy);
-        if (d > r + 1 && d < r + 6 && (xx + yy) % 2 === 0 && (d < r + 3 || (xx % 2 === 0 && yy % 2 === 0))) c.fillRect(sx + xx, sy + yy, 1, 1);
+        if (d > r + 1 && d < r + 6 && (xx + yy) % 2 === 0 && (d < r + 3 || (xx % 2 === 0 && yy % 2 === 0))) c.fillRect(sx2 + xx, sy2 + yy, 1, 1);
       }
-      blob(c, '#ffb347', sx, sy, r);
-      blob(c, '#ffd98a', sx - 1, sy - 1, r - 3);
-      blob(c, '#fff0b8', sx - Math.round(r * .3), sy - Math.round(r * .3), Math.max(2, Math.round(r * .35)));
-      for (var k = 0, yS = sy + 2; yS < sy + r; k++, yS += 4 + k) {
-        rect(c, SKY[SKY.length - 1 - Math.min(2, k >> 1)], sx - r, yS, r * 2 + 1, 1 + (k >> 1));
+      blob(c, '#ffb347', sx2, sy2, r);
+      blob(c, '#ffd98a', sx2 - 1, sy2 - 1, r - 3);
+      blob(c, '#fff0b8', sx2 - Math.round(r * .3), sy2 - Math.round(r * .3), Math.max(2, Math.round(r * .35)));
+      for (var k = 0, yS = sy2 + 2; yS < sy2 + r; k++, yS += 4 + k) {
+        rect(c, SKY[SKY.length - 1 - Math.min(2, k >> 1)], sx2 - r, yS, r * 2 + 1, 1 + (k >> 1));
       }
     }
 
     function paintFront() {
       front = layer(); var c = front.getContext('2d');
-      var R = G.rng(7), W = L.W, H = L.H, hz = L.horizon;
-      // Far hills, then nearer hills.
-      [['#c4523d', 0.08, 0.021, 6], ['#8a3340', 0.05, 0.034, 2]].forEach(function (hill, n) {
+      var R = G.rng(7), W = L.W, H = L.H, hz = L.horizon, WH = L.WH;
+      [['#c4523d', 0.09, 0.021, 5], ['#8a3340', 0.06, 0.034, 2]].forEach(function (hill, n) {
         for (var x = 0; x < W; x++) {
           var top = hz - Math.round(H * hill[1] * (1 + Math.sin(x * hill[2] + n * 2) * 0.6 + Math.sin(x * hill[2] * 2.7) * 0.25)) + hill[3];
           rect(c, hill[0], x, top, 1, hz - top + 1);
         }
       });
-      // Plains: golden at the horizon, cooling to green as they come closer.
+      // Far trees on the hills: hazy silhouettes with a thin rim of sunlight.
+      for (var t = 0; t < W / 9; t++) farTree(c, R, Math.floor(R() * W), hz - 1 + Math.floor(R() * 3), 2 + Math.floor(R() * 3));
       var GRASS = ['#b7853a', '#9a7a34', '#7d7231', '#5f6a2c', '#4a5c27', '#3a4d22', '#2e4020'];
-      var depth = H - hz;
-      for (var y = hz; y < H; y++) {
-        var t = Math.pow((y - hz) / depth, 0.8);
-        var gi = Math.min(GRASS.length - 1, Math.floor(t * GRASS.length));
+      var depth = WH - hz;
+      for (var y = hz; y < WH; y++) {
+        var tt = Math.pow((y - hz) / depth, 0.8);
+        var gi = Math.min(GRASS.length - 1, Math.floor(tt * GRASS.length));
         rect(c, GRASS[gi], 0, y, W, 1);
-        if (gi > 0 && (y - hz) % 2 === 0) {                       // dither the seam
-          var seam = Math.floor(Math.pow((y - hz + 1) / depth, 0.8) * GRASS.length) !== gi;
-          if (seam) for (var x2 = y % 4; x2 < W; x2 += 4) rect(c, GRASS[gi - 1], x2, y, 1, 1);
+        if (gi > 0 && (y - hz) % 2 === 0 && Math.floor(Math.pow((y - hz + 1) / depth, 0.8) * GRASS.length) !== gi) {
+          for (var x2 = y % 4; x2 < W; x2 += 4) rect(c, GRASS[gi - 1], x2, y, 1, 1);
         }
       }
-      // Long tree shadow, cast away from the sun.
+      // Mid-distance trees out on the plains, kept clear of the big tree.
+      var spots = [0.08, 0.2, 0.34, 0.46, 0.88, 0.97];
+      spots.forEach(function (fx, i) {
+        var x = Math.round(W * fx + (R() - .5) * 8);
+        if (Math.abs(x - L.trunkX) < 30) return;
+        var baseY = hz + 4 + Math.floor(R() * Math.max(4, depth * 0.3));
+        var size = 0.7 + (baseY - hz) / depth * 1.6;
+        if (i % 3 === 1) poplar(c, R, x, baseY, size); else roundTree(c, R, x, baseY, size);
+      });
       var shY = L.ground + 1, shX = L.trunkX + L.trunkW, shLen = Math.round(W * 0.28);
       for (var i = 0; i < shLen; i++) if (i % 3 !== 2 || i < shLen * 0.6) rect(c, 'rgba(20,24,10,.32)', shX + i, shY + (i > shLen * .5 ? 1 : 0), 1, 2);
-      // Grass tufts and flowers, thicker toward the front.
       for (var n2 = 0; n2 < W * 2.2; n2++) {
         var gy = hz + 2 + Math.floor(Math.pow(R(), 0.55) * (depth - 2)), gx = Math.floor(R() * W);
         var near = (gy - hz) / depth, tall = 1 + Math.round(near * 3 * R());
@@ -234,37 +254,64 @@
       paintTree(c, R);
     }
 
+    function farTree(c, R, x, y, r) {
+      rect(c, '#5a2436', x, y - r - 1, 1, r + 1);
+      blob(c, '#6a2a3c', x, y - r - 2, r);
+      rect(c, '#d0603e', x - r, y - r - 2, 1, 1);
+    }
+    function roundTree(c, R, x, y, k) {
+      var h = Math.round(9 * k), r = Math.max(3, Math.round(6 * k));
+      rect(c, 'rgba(20,24,10,.3)', x + 1, y, Math.round(r * 2.2), 1);
+      rect(c, '#3e2016', x - 1, y - h, 3, h); rect(c, '#b0602e', x - 1, y - h, 1, h);
+      leaves(c, R, x - Math.round(r * .5), y - h - 1, r - 1);
+      leaves(c, R, x + Math.round(r * .6), y - h, r - 1);
+      leaves(c, R, x, y - h - Math.round(r * .8), r);
+    }
+    function poplar(c, R, x, y, k) {
+      var h = Math.round(26 * k), w = Math.max(3, Math.round(4 * k));
+      rect(c, '#3e2016', x, y - 4, 2, 4);
+      for (var i = 0; i < h; i++) {
+        var hw = Math.max(1, Math.round(w * Math.sin(Math.PI * Math.min(1, (i + 2) / h))));
+        rect(c, '#1f3319', x + 1 - hw, y - 4 - i, hw * 2, 1);
+        rect(c, i % 3 ? '#2f4a22' : '#1f3319', x + 2 - hw, y - 4 - i, Math.max(1, hw * 2 - 2), 1);
+        if (R() < .7) rect(c, i < h * .5 ? '#b0702e' : '#e0903a', x + 1 - hw, y - 4 - i, 1, 1);
+      }
+    }
+
     function paintTree(c, R) {
       var x = L.trunkX, w = L.trunkW, top = L.house, bot = L.ground;
-      // Roots
-      rect(c, '#3e2016', x - 3, bot - 2, w + 6, 3); rect(c, '#3e2016', x - 5, bot, 3, 1); rect(c, '#3e2016', x + w + 2, bot, 3, 1);
-      rect(c, '#b0602e', x - 3, bot - 2, 2, 1);
-      // Trunk: sun-lit on the left, bark flecks down the middle.
+      rect(c, '#3e2016', x - 4, bot - 3, w + 8, 4); rect(c, '#3e2016', x - 7, bot, 4, 1); rect(c, '#3e2016', x + w + 3, bot, 4, 1);
+      rect(c, '#b0602e', x - 4, bot - 3, 3, 1);
       rect(c, '#6b3a22', x, top, w, bot - top);
-      rect(c, '#b0602e', x, top, 2, bot - top);
+      rect(c, '#b0602e', x, top, 3, bot - top);
       rect(c, '#e0803a', x, top, 1, bot - top);
-      rect(c, '#3e2016', x + w - 2, top, 2, bot - top);
-      for (var y = top + 3; y < bot - 3; y += 2) if (R() < .45) rect(c, R() < .5 ? '#4e2a1a' : '#8a4a26', x + 2 + Math.floor(R() * (w - 4)), y, 1, 1 + Math.floor(R() * 3));
-      // A knot hole and a side branch partway up.
-      var mid = Math.round(top + (bot - top) * 0.55);
-      rect(c, '#2a140c', x + 3, mid, 2, 3);
-      rect(c, '#6b3a22', x + w, mid - 10, 10, 2); rect(c, '#6b3a22', x + w + 8, mid - 14, 2, 4);
-      leaves(c, R, x + w + 10, mid - 17, 6);
-      // Canopy behind the treehouse.
+      rect(c, '#3e2016', x + w - 3, top, 3, bot - top);
+      for (var y = top + 3; y < bot - 3; y += 2) if (R() < .5) rect(c, R() < .5 ? '#4e2a1a' : '#8a4a26', x + 3 + Math.floor(R() * (w - 6)), y, 1, 1 + Math.floor(R() * 3));
+      // Knots and side branches all the way up, so the climb has landmarks.
+      var span = bot - top;
+      [0.28, 0.55, 0.8].forEach(function (p, i) {
+        var by = Math.round(bot - span * p);
+        rect(c, '#2a140c', x + 4 + (i % 2) * 3, by + 6, 2, 3);
+        if (i % 2) {
+          rect(c, '#6b3a22', x - 12, by, 12, 2); rect(c, '#b0602e', x - 12, by, 12, 1); rect(c, '#6b3a22', x - 12, by - 4, 2, 4);
+          leaves(c, R, x - 13, by - 7, 6);
+        } else {
+          rect(c, '#6b3a22', x + w, by, 12, 2); rect(c, '#6b3a22', x + w + 10, by - 4, 2, 4);
+          leaves(c, R, x + w + 11, by - 7, 6);
+        }
+      });
       var cx = x + (w >> 1);
-      [[-20, 4, 12], [22, 2, 13], [0, -6, 15], [-10, 10, 10], [14, 12, 10], [-26, -4, 8], [28, -6, 8]].forEach(function (b) {
+      [[-22, 4, 13], [24, 2, 14], [0, -8, 17], [-11, 11, 11], [15, 13, 11], [-30, -4, 9], [31, -6, 9], [8, -18, 10], [-14, -16, 9]].forEach(function (b) {
         leaves(c, R, cx + b[0], top + b[1] - 10, b[2]);
       });
       paintHouse(c, cx, top);
-      // Leaves overlapping the platform edges so the house sits *in* the tree.
-      leaves(c, R, cx + 26, top + 6, 7); leaves(c, R, cx - 30, top + 8, 6);
+      leaves(c, R, cx + 28, top + 7, 8); leaves(c, R, cx - 34, top + 9, 6);
     }
 
     function leaves(c, R, cx, cy, r) {
       blob(c, '#1f3319', cx, cy + 1, r);
       blob(c, '#2f4a22', cx, cy, r - 1);
       blob(c, '#4a6a2a', cx - Math.round(r * .3), cy - Math.round(r * .3), Math.max(1, r - 4));
-      // Sunset rim light on the side facing the sun.
       for (var y = -r + 2; y < r - 1; y++) {
         var hw = Math.round(Math.sqrt(r * r - y * y));
         if (R() < .8) rect(c, y < 0 ? '#e0903a' : '#b0702e', cx - hw, cy + y, 1, 1);
@@ -273,45 +320,36 @@
     }
 
     function paintHouse(c, cx, floor) {
-      var pl = cx - 30, pw = 54;
+      var pl = cx - 34, pw = 60;
       L.platformL = pl;
-      // Platform and its brace
       rect(c, '#3e2016', pl, floor, pw, 4); rect(c, '#a8703c', pl, floor, pw, 2); rect(c, '#d4925a', pl, floor, pw, 1);
       for (var i = pl + 3; i < pl + pw; i += 6) rect(c, '#3e2016', i, floor + 1, 1, 1);
       rect(c, '#4e2a1a', pl + 4, floor + 4, 2, 6); rect(c, '#4e2a1a', pl + 6, floor + 9, 6, 2);
-      // Rail on the left
-      rect(c, '#8a5a32', pl, floor - 7, 1, 7); rect(c, '#8a5a32', pl, floor - 7, 14, 1); rect(c, '#8a5a32', pl + 7, floor - 7, 1, 7);
-      // House body: horizontal planks
-      var hx = cx - 6, hw = 26, hh = 18, hy = floor - hh;
+      var hx = cx - 4, hw = 28, hh = 20, hy = floor - hh;
       rect(c, '#3e2016', hx - 1, hy, hw + 2, hh);
       for (var y = hy + 1; y < floor; y++) rect(c, (y - hy) % 3 === 0 ? '#7a4a28' : '#a8703c', hx, y, hw, 1);
       rect(c, '#c48850', hx, hy + 1, 2, hh - 1);
-      // Window, glowing like someone left a lamp on
       rect(c, '#3e2016', hx + 4, hy + 5, 9, 8); rect(c, '#ffd27a', hx + 5, hy + 6, 7, 6); rect(c, '#fff0b8', hx + 5, hy + 6, 3, 2);
       rect(c, '#3e2016', hx + 8, hy + 6, 1, 6); rect(c, '#3e2016', hx + 5, hy + 9, 7, 1);
-      // Door
-      rect(c, '#3e2016', hx + 16, hy + 6, 8, hh - 6); rect(c, '#5a3320', hx + 17, hy + 7, 6, hh - 7); rect(c, '#ffd27a', hx + 21, hy + 12, 1, 1);
-      // Roof: stepped, lit on the sun side
-      for (var r = 0; r < 12; r++) {
-        var rw = hw + 8 - r * 2 - (r > 8 ? 2 : 0);
-        var rx = cx + 7 - (rw >> 1);
+      rect(c, '#3e2016', hx + 17, hy + 6, 8, hh - 6); rect(c, '#5a3320', hx + 18, hy + 7, 6, hh - 7); rect(c, '#ffd27a', hx + 22, hy + 13, 1, 1);
+      var mid = hx + (hw >> 1);
+      for (var r = 0; r < 13; r++) {
+        var rw = hw + 8 - r * 2 - (r > 9 ? 2 : 0), rx = mid - (rw >> 1);
         rect(c, '#3e2016', rx - 1, hy - 1 - r, rw + 2, 1);
         rect(c, '#7a2e22', rx, hy - 1 - r, rw, 1);
         rect(c, '#c4543a', rx, hy - 1 - r, Math.max(1, rw >> 1), 1);
       }
-      rect(c, '#3e2016', cx - 7, hy - 1, hw + 10, 1);
-      // Flag in barebones orange
-      var fx = cx + 7, fy = hy - 13;
+      var fx = mid, fy = hy - 14;
       rect(c, '#3e2016', fx, fy - 9, 1, 10);
       rect(c, '#fa4c06', fx + 1, fy - 9, 6, 2); rect(c, '#fa4c06', fx + 1, fy - 7, 4, 2); rect(c, '#ff8a4a', fx + 1, fy - 9, 6, 1);
     }
 
     function seedSky() {
       var R = G.rng(42);
-      clouds = [0, 1, 2, 3].map(function (i) {
-        return { x: R() * L.W, y: Math.round(L.horizon * (0.12 + i * 0.13 + R() * 0.06)), w: 14 + Math.floor(R() * 22), v: 0.06 + R() * 0.08 };
+      clouds = [0, 1, 2, 3, 4, 5, 6].map(function (i) {
+        return { x: R() * L.W, y: Math.round(L.horizon * (0.3 + i * 0.09 + R() * 0.04)), w: 14 + Math.floor(R() * 24), v: 0.04 + R() * 0.06 };
       });
-      birds = [0, 1, 2].map(function (i) { return { x: R() * L.W, y: Math.round(L.horizon * (0.25 + R() * 0.3)), v: 0.25 + R() * 0.2, p: i }; });
+      birds = [0, 1, 2].map(function (i) { return { x: R() * L.W, y: Math.round(L.horizon * (0.6 + R() * 0.25)), v: 0.2 + R() * 0.15, p: i }; });
     }
 
     function drawCloud(cl) {
@@ -324,7 +362,7 @@
     }
 
     var tick = 0;
-    function frame() {
+    function draw() {
       ctx.drawImage(back, 0, 0);
       clouds.forEach(function (cl) { drawCloud(cl); if (!still) { cl.x += cl.v; if (cl.x > L.W) cl.x = -cl.w; } });
       birds.forEach(function (b) {
@@ -334,67 +372,101 @@
         if (!still) { b.x -= b.v; if (b.x < -4) b.x = L.W + 4; }
       });
       ctx.drawImage(front, 0, 0);
-      tick++;
-    }
-
-    function build() {
-      layout(); paintBack(); paintFront(); seedSky(); frame(); placeBear(false);
     }
 
     // ================================================================ bear
+    // Climb sprites hug a trunk whose left edge is sprite column 33. Each 4-frame loop moves him up SHIFT px:
+    // paws reach, body slides, legs pull up. We move the sprite SHIFT px as the loop restarts, so he never slips.
+    var SHIFT = 5;
     var bearEl = document.getElementById('bear');
     var altEl = document.getElementById('altimeter');
     var bear = null;
+    var B = { mode: 'ground', x: 0, y: 0, target: 0, k: 0, tier: 0, react: 0 };
 
-    function playFresh(anim) { bear.anim = null; bear.play(anim); }
-    function freeze() { clearInterval(bear.timer); }
+    function onTrunkY(f) {
+      var low = L.ground - 38, high = L.house - 1;
+      return Math.round(low - f * (low - high));
+    }
+    function showFrame(anim, i) { clearInterval(bear.timer); bear.anim = null; bear._show(anim, i); }
+    function play(anim) { bear.anim = null; bear.play(anim); }
 
-    // Where the bear is for a given climb fraction, in scene pixels (top-left of his 40x40 frame).
-    // Rotating him -90° turns his walk cycle into a climb, with his feet on the trunk.
-    function bearSpot(f) {
-      if (f <= 0) return { x: L.trunkX - 34, y: L.ground - 32, rot: 0 };
-      if (f >= 1) return { x: L.platformL - 4, y: L.house - 32, rot: 0 };
-      var lowY = L.ground - 30, highY = L.house + 14;
-      return { x: L.trunkX - 31, y: Math.round(lowY - f * (lowY - highY)), rot: -90 };
+    function settle() {   // jump straight to where the score says he is
+      var f = climbFraction();
+      if (f <= 0) { B.mode = 'ground'; B.x = L.trunkX - 32; B.y = L.ground - 32; play(state.started ? 'idle' : 'wave'); }
+      else if (f >= 1) { B.mode = 'top'; B.x = L.platformL - 6; B.y = L.house - 32; play('wave'); }
+      else { B.mode = 'hold'; B.x = L.trunkX - 33; B.y = B.target = onTrunkY(f); showFrame('climb', 0); }
+      place();
     }
 
-    function placeBear(animate) {
-      if (!bear) bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' });
-      bear.setScale(L.s);
-      var f = climbFraction(), p = bearSpot(f), s = L.s;
-      var wasRot = bearEl.dataset.rot === '-90';
-      bearEl.dataset.rot = p.rot;
-      bearEl.classList.toggle('climbing', !!animate && !still);
-      bearEl.style.transform = p.rot ? 'rotate(-90deg)' : '';
-      bearEl.style.left = p.x * s + 'px';
-      bearEl.style.top = p.y * s + 'px';
-      altEl.textContent = (f * TREE_METRES).toFixed(1) + ' m';
+    function place() {
+      var s = L.s;
+      bearEl.style.left = B.x * s + 'px';
+      bearEl.style.top = B.y * s + 'px';
+      var f = B.mode === 'top' ? 1 : B.mode === 'ground' ? 0 : (onTrunkY(0) - B.y) / (onTrunkY(0) - onTrunkY(1));
+      altEl.textContent = (Math.max(0, f) * TREE_METRES).toFixed(1) + ' m';
       altEl.style.left = (L.trunkX + L.trunkW + 4) * s + 'px';
-      altEl.style.top = Math.max(L.house + 22, (p.y + 12)) * s + 'px';
-      if (!animate || still) {
-        if (f >= 1) playFresh('wave'); else if (p.rot) { playFresh('walk'); freeze(); } else playFresh('idle');
-        return;
+      altEl.style.top = (B.mode === 'top' ? L.house + 8 : B.y + 18) * s + 'px';
+    }
+
+    function climb(tier) {
+      var f = climbFraction();
+      B.tier = tier;
+      B.target = onTrunkY(f);
+      if (B.mode === 'top') { play('cheer'); B.react = Date.now() + 3200; return; }
+      if (B.mode !== 'climb') {
+        if (B.mode === 'ground') B.y = onTrunkY(0);
+        B.mode = 'climb'; B.x = L.trunkX - 33; B.k = 0;
       }
-      playFresh('walk');
-      setTimeout(function () {
-        if (f >= 1) playFresh('wave'); else if (p.rot) freeze(); else playFresh('idle');
-      }, 1850);
-      return wasRot;
+      if (still) { finishClimb(); return; }
+    }
+
+    function finishClimb() {
+      if (climbFraction() >= 1) {
+        B.mode = 'top'; B.x = L.platformL - 6; B.y = L.house - 32;
+        play('cheer'); B.react = Date.now() + 3200;
+      } else {
+        B.mode = 'hold'; B.y = B.target;
+        play(B.tier >= 3 ? 'climbcheer' : 'climbjoy'); B.react = Date.now() + (B.tier >= 3 ? 2600 : 1800);
+      }
+      place();
+    }
+
+    function stepBear() {
+      if (B.mode === 'climb') {
+        B.k = (B.k + 1) % 4;
+        if (B.k === 0) {
+          if (B.y - B.target <= SHIFT) { B.y = B.target; finishClimb(); return; }
+          B.y -= SHIFT;
+        }
+        showFrame('climb', B.k);
+        place();
+      } else if (B.react && Date.now() > B.react) {
+        B.react = 0;
+        if (B.mode === 'hold') showFrame('climb', 0); else if (B.mode === 'top') play('wave');
+      }
+    }
+
+    function stepCamera(snap) {
+      var focus = !state.started ? 0 : B.y + 20 - L.H * 0.55;
+      cam.target = Math.max(0, Math.min(L.WH - L.H, focus));
+      cam.y = snap || still ? cam.target : cam.y + (cam.target - cam.y) * 0.1;
+      if (Math.abs(cam.target - cam.y) < 0.5) cam.y = cam.target;
+      worldEl.style.transform = 'translateY(' + (-Math.round(cam.y) * L.s) + 'px)';
     }
 
     function pop(text, colour) {
       var el = document.createElement('div');
       el.className = 'pop'; el.textContent = text; el.style.color = colour;
-      el.style.left = (parseFloat(bearEl.style.left) + 40 * L.s * 0.2) + 'px';
-      el.style.top = (parseFloat(bearEl.style.top)) + 'px';
-      sceneEl.appendChild(el);
+      el.style.left = (B.x + 2) * L.s + 'px';
+      el.style.top = (B.y - 2) * L.s + 'px';
+      worldEl.appendChild(el);
       setTimeout(function () { el.remove(); }, 1700);
     }
 
     function miss() {
-      if (bearEl.dataset.rot !== '-90') playFresh('surprise');
+      if (B.mode === 'ground') play('surprise');
       bearEl.classList.remove('shake'); void bearEl.offsetWidth; bearEl.classList.add('shake');
-      setTimeout(function () { if (climbFraction() <= 0 && !state.done) playFresh('idle'); }, 1200);
+      setTimeout(function () { if (B.mode === 'ground') play('idle'); }, 1200);
     }
 
     // ================================================================ game UI
@@ -405,14 +477,14 @@
     function renderIntro() {
       panel.innerHTML = eyebrow('Daily game') +
         '<h1>Tree<span>house</span></h1>' +
-        '<p class="lede">Five questions. Type one answer to each. The rarer the right answer, the higher the bear climbs.</p>' +
+        '<p class="lede">Five questions. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
         '<ul class="rules">' +
-          '<li><b>+25</b><span>Common answer, the one everyone says</span></li>' +
-          '<li><b>+100</b><span>Very rare answer, the one nobody thinks of</span></li>' +
+          '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
+          '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
           '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
         '</ul>' +
         '<button class="go" id="start" type="button">Start climbing</button>';
-      document.getElementById('start').onclick = function () { state.started = true; save(); render(); };
+      document.getElementById('start').onclick = function () { state.started = true; save(); play('idle'); render(); };
       document.getElementById('start').focus();
     }
 
@@ -442,7 +514,7 @@
       state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
       if (state.answers.length === QS.length) state.done = true;
       save();
-      if (r.pts > 0) { placeBear(true); pop('+' + r.pts, TIER_COLOURS[r.tier].replace('var(--t4)', '#ffb37a')); }
+      if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
       else miss();
       renderResult();
     }
@@ -457,7 +529,7 @@
         '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>+' + a.pts + '</small></p>' +
         '<p class="said">' + (a.idx < 0
           ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.'
-          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '.')) + '</p>' +
+          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '. ' + CHEERS[a.tier])) + '</p>' +
         (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
         '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
       var next = document.getElementById('next');
@@ -467,7 +539,7 @@
 
     function renderEnd() {
       var pts = total(), f = climbFraction();
-      var head = f >= 1 ? 'He made it to the <span>treehouse</span>.' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
+      var head = f >= 1 ? 'He made it to the <span>treehouse</span>!' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
       panel.innerHTML = eyebrow('Today\'s climb') +
         '<h1 style="font-size:34px;line-height:1.05">' + head + '</h1>' +
         '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
@@ -493,9 +565,15 @@
     }
 
     // ================================================================ go
+    function build() {
+      layout(); paintBack(); paintFront(); seedSky();
+      if (!bear) bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' });
+      bear.setScale(L.s);
+      settle(); stepCamera(true); draw();
+    }
     build();
     render();
-    setInterval(frame, still ? 60000 : 100);
+    setInterval(function () { tick++; stepBear(); stepCamera(false); if (!still || tick % 600 === 0) draw(); }, 1000 / 14);
     setInterval(countdown, 30000);
     var resizeT;
     addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(build, 120); });

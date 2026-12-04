@@ -46,6 +46,26 @@
       "frames": 6,
       "fps": 8,
       "loop": false
+    },
+    "climb": {
+      "row": 8,
+      "frames": 4,
+      "fps": 14
+    },
+    "climbjoy": {
+      "row": 9,
+      "frames": 2,
+      "fps": 4
+    },
+    "climbcheer": {
+      "row": 10,
+      "frames": 4,
+      "fps": 8
+    },
+    "cheer": {
+      "row": 11,
+      "frames": 4,
+      "fps": 8
     }
   }
 }
