@@ -24,11 +24,11 @@ A pixel-art bear in an orange scarf who lives on top of the chat bar. There are 
 | `sleep` | 12 | Naps with little Zs floating up |
 | `surprise` | 6 | Jumps with a "!" (plays once, then holds) |
 | `cheer` | 4 | Punches the air with a big grin |
-| `climb` | 4 | Side-on, hugging a trunk: paws up, body slides, legs pull up (moves 5 px per loop) |
+| `climb` | 4 | Side-on, arm wrapped round a trunk: arm slides up, body follows, legs pull up (5 px per loop) |
 | `climbjoy` | 2 | Holding the trunk, beaming |
-| `climbcheer` | 4 | Hangs on with one paw and punches the air with the other |
+| `climbcheer` | 4 | Hugs the trunk tight, bouncing with sparkles |
 
-The four newer states are drawn by `make_frames.py`, which also adds them to the JS and the sheets. In the climb states the trunk's left edge is sprite column 33.
+The four newer states are drawn by `make_frames.py`, which also adds them to the JS and the sheets. In the climb states he hugs a 12 px trunk whose left edge is sprite column 25.
 
 Each frame is 40×40 sprite pixels. **Row 32 sits on the top edge of the chat bar**, and nothing is drawn below it.
 

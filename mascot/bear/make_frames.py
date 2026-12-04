@@ -35,15 +35,15 @@ def stamp(g, art, x0, y0):
                 g[y0 + y][x0 + x] = ch
 
 
-def limb(g, pts, end=None, pad=None):
+def limb(g, pts, end=None, pad=None, w=2):
     """Thick outlined stroke through pts, with an optional paw/fist blob at the end."""
     mask = set()
     for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
         n = max(abs(x2 - x1), abs(y2 - y1), 1)
         for i in range(n + 1):
             cx, cy = round(x1 + (x2 - x1) * i / n), round(y1 + (y2 - y1) * i / n)
-            for dx in (0, 1):
-                for dy in (0, 1):
+            for dx in range(w):
+                for dy in range(w):
                     mask.add((cx + dx, cy + dy))
     if end:
         ex, ey = pts[-1]
@@ -82,7 +82,7 @@ BODY = [
     "...abbbbbbbbbbba..",
     "....aaaaaaaaaaa...",
 ]
-TRUNK = 33         # first column of the trunk, in sprite pixels
+TRUNK = 25         # first column of the trunk, in sprite pixels; the page's trunk is 12 px wide (25-36)
 
 
 def eye(g, x, y, happy):
@@ -92,25 +92,22 @@ def eye(g, x, y, happy):
         g[y][x] = 'd'
 
 
-def climber(body_y, paw_y, foot_y, happy=False, free_arm=None, sparkle=False):
-    """body_y: head top row. paw_y / foot_y: rows where the paws and feet grip the trunk."""
+def climber(by, paw_y, foot_y, happy=False, sparkle=None):
+    """Hugging the trunk. by: head top row. paw_y: row his arm wraps the trunk at. foot_y: row his feet grip."""
     g = blank()
-    hx, bx = 15, 15
-    # far arm and leg, behind him
-    limb(g, [(bx + 11, body_y + 12), (TRUNK - 3, body_y + 6), (TRUNK - 2, paw_y - 1)], end=3)
-    limb(g, [(bx + 6, body_y + 22), (bx + 10, foot_y - 4), (TRUNK - 2, foot_y - 1)], end=3)
-    stamp(g, BODY, bx, body_y + 10)
-    stamp(g, HEAD, hx, body_y)
-    eye(g, hx + 6, body_y + 7, happy)
-    # near leg: hip -> knee sticking out -> foot on the trunk
-    knee = (bx + 4, min(foot_y - 2, body_y + 25)) if foot_y - body_y < 30 else (bx + 8, body_y + 27)
-    limb(g, [(bx + 6, body_y + 20), knee, (TRUNK - 2, foot_y)], end=3, pad=[(TRUNK, foot_y), (TRUNK, foot_y + 1)])
-    if free_arm:   # one paw off the trunk, fist pumping
-        limb(g, [(bx + 6, body_y + 13)] + free_arm, end=4)
-    else:
-        limb(g, [(bx + 10, body_y + 15), (TRUNK - 4, body_y + 9), (TRUNK - 3, paw_y + 2), (TRUNK - 2, paw_y)], end=3, pad=[(TRUNK, paw_y), (TRUNK, paw_y + 1)])
+    bx = TRUNK - 17
+    # far leg and the far paw curling round the back edge of the trunk
+    limb(g, [(bx + 8, by + 20), (TRUNK - 1, foot_y - 2)], end=3)
+    limb(g, [(TRUNK + 9, paw_y - 4), (TRUNK + 9, paw_y - 3)], end=2)
+    stamp(g, BODY, bx, by + 10)
+    stamp(g, HEAD, bx, by)
+    eye(g, bx + 6, by + 7, happy)
+    # near leg: short and tucked, foot pressed flat on the trunk
+    limb(g, [(bx + 9, by + 21), (bx + 12, max(foot_y, by + 21) + 1), (TRUNK, foot_y)], end=3, pad=[(TRUNK + 2, foot_y), (TRUNK + 2, foot_y + 1)])
+    # near arm wrapped right across the front of the trunk
+    limb(g, [(bx + 9, by + 13), (TRUNK + 1, paw_y), (TRUNK + 7, paw_y - 1)], end=3, pad=[(TRUNK + 9, paw_y - 1), (TRUNK + 9, paw_y)], w=3)
     if sparkle:
-        sparkles(g, [(6, body_y + 2), (10, body_y - 3), (3, body_y + 9)])
+        sparkles(g, sparkle)
     return g
 
 
@@ -122,18 +119,21 @@ def sparkles(g, pts):
 
 
 B = 9   # head top row at rest
+P, F = B + 12, B + 21   # arm and feet rows at rest
 climb = [
-    climber(B, B + 3, B + 23),                          # holding on
-    climber(B, B + 3 - SHIFT, B + 23),                  # arms reach up first
-    climber(B - SHIFT, B + 3 - SHIFT, B + 23),          # body slides up after them
-    climber(B - SHIFT, B + 3 - SHIFT, B + 23 - SHIFT),  # then the legs pull up
+    climber(B, P, F),                          # hugging the trunk
+    climber(B, P - SHIFT, F),                  # arm slides up the trunk first
+    climber(B - SHIFT, P - SHIFT, F),          # body follows it up
+    climber(B - SHIFT, P - SHIFT, F - SHIFT),  # then the legs pull up
 ]
-climbjoy = [climber(B, B + 3, B + 23, happy=True), climber(B, B + 3, B + 23, happy=True, sparkle=True)]
+S1, S2 = [(3, B + 3), (6, B - 2), (2, B + 10)], [(5, B + 1), (2, B + 6), (7, B - 4)]
+climbjoy = [climber(B, P, F, happy=True), climber(B, P, F, happy=True, sparkle=S1)]
+# rare answers: still hugging the tree, but he squeezes it with a little bounce and sparkles fly
 climbcheer = [
-    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 12), (12, B + 8)]),
-    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 10), (13, B + 4)], sparkle=True),
-    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 10), (13, B + 3)], sparkle=True),
-    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 12), (12, B + 7)]),
+    climber(B, P, F, happy=True, sparkle=S1),
+    climber(B - 1, P - 1, F - 1, happy=True, sparkle=S2),
+    climber(B - 2, P - 1, F - 1, happy=True, sparkle=S1 + [(30, B - 2)]),
+    climber(B - 1, P, F, happy=True, sparkle=S2 + [(33, B)]),
 ]
 
 # ------------------------------------------------------------------ cheer (front view fist pump, from the wave pose)
@@ -177,7 +177,7 @@ cheer = [
 
 NEW = {'climb': (climb, 14), 'climbjoy': (climbjoy, 4), 'climbcheer': (climbcheer, 8), 'cheer': (cheer, 8)}
 LABEL = {'climb': 'Bear climbing a tree', 'climbjoy': 'Bear holding the tree, beaming',
-         'climbcheer': 'Bear hanging on with one paw, punching the air', 'cheer': 'Bear punching the air'}
+         'climbcheer': 'Bear hugging the tree, bouncing with joy', 'cheer': 'Bear punching the air'}
 
 
 def to_paths(g):
@@ -243,7 +243,7 @@ def preview(path):
             tile = Image.new('RGBA', (SIZE, SIZE), (250, 160, 90, 255))
             if name.startswith('climb'):
                 for y in range(SIZE):
-                    for x in range(TRUNK, SIZE):
+                    for x in range(TRUNK, min(SIZE, TRUNK + 12)):
                         tile.putpixel((x, y), (107, 58, 34, 255))
             for y in range(SIZE):
                 for x in range(SIZE):

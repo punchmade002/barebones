@@ -381,7 +381,7 @@
     }
 
     // ================================================================ bear
-    // Climb sprites hug a trunk whose left edge is sprite column 33. Each 4-frame loop moves him up SHIFT px:
+    // Climb sprites hug a trunk whose left edge is sprite column 25. Each 4-frame loop moves him up SHIFT px:
     // paws reach, body slides, legs pull up. We move the sprite SHIFT px as the loop restarts, so he never slips.
     var SHIFT = 5;
     var bearEl = document.getElementById('bear');
@@ -390,7 +390,7 @@
     var B = { mode: 'ground', x: 0, y: 0, target: 0, k: 0, tier: 0, react: 0 };
 
     function onTrunkY(f) {
-      var low = L.ground - 34, high = L.house - 10;
+      var low = L.ground - 32, high = L.house - 6;
       return Math.round(low - f * (low - high));
     }
     function showFrame(anim, i) { clearInterval(bear.timer); bear.anim = null; bear._show(anim, i); }
@@ -400,7 +400,7 @@
       var f = climbFraction();
       if (f <= 0) { B.mode = 'ground'; B.x = L.trunkX - 32; B.y = L.ground - 32; play(state.started ? 'idle' : 'wave'); }
       else if (f >= 1) { B.mode = 'top'; B.x = L.platformL - 6; B.y = L.house - 32; play('wave'); }
-      else { B.mode = 'hold'; B.x = L.trunkX - 33; B.y = B.target = onTrunkY(f); showFrame('climb', 0); }
+      else { B.mode = 'hold'; B.x = L.trunkX - 25; B.y = B.target = onTrunkY(f); showFrame('climb', 0); }
       place();
     }
 
@@ -421,7 +421,7 @@
       if (B.mode === 'top') { play('cheer'); B.react = Date.now() + 3200; return; }
       if (B.mode !== 'climb') {
         if (B.mode === 'ground') B.y = onTrunkY(0);
-        B.mode = 'climb'; B.x = L.trunkX - 33; B.k = 0;
+        B.mode = 'climb'; B.x = L.trunkX - 25; B.k = 0;
       }
       if (still) { finishClimb(); return; }
     }
