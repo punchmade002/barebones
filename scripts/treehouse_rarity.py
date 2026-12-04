@@ -1,0 +1,201 @@
+"""Set Treehouse answer tiers from how often each answer appears in books.
+
+Rarer answers score more. For each question we look up every canonical answer in
+Google Books Ngram (2000-2019, case-insensitive), rank the answers from most to
+least written-about, and split them into quarters: the most common quarter is
+tier 1, the rarest quarter tier 4.
+
+Questions where book frequency would be misleading keep their hand-set tiers:
+Irish words (no corpus), everyday-word answers ("depression", "henry", "power"),
+sports results (fame isn't how often a county is written about), the 2016 French
+regions, and people too recent for a corpus that ends in 2019. Lookups are cached in scripts/treehouse_ngrams.json so re-runs
+are offline and reproducible.
+
+    python3 scripts/treehouse_rarity.py          # rewrite tiers in daily-game.js
+    python3 scripts/treehouse_rarity.py --dry    # just print the changes
+"""
+import json, subprocess, sys, time, urllib.parse
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+GAME = ROOT / 'daily-game.js'
+CACHE = ROOT / 'scripts' / 'treehouse_ngrams.json'
+CORPUS = {'French': 'fr-2019', 'Spanish': 'es-2019'}
+ENGLISH_ANSWERS = {'Name a country where Spanish is an official language.'}
+
+# Keep hand tiers: no corpus (Irish) or answers that are everyday words.
+HAND = {
+    'Name one of the seven SI base units.',
+    'Name a movement that can happen at a joint.',
+    'Name one of the 22 SI derived units with a special name.',
+    'Name a character in Macbeth.',
+    'Name a character in Hamlet.',
+    'Name a novel by Jane Austen.',
+    'Name one of the main nutrient groups in food.',
+    'Name a shelf of the Irish food pyramid.',
+    'Name one of the seven elements of art.',
+    'Name one of the 13 regions of metropolitan France.',
+    'Name one of the five kingdoms of living things.',
+    'Name one of the 11 components of fitness.',
+    'Name a sport played under the GAA or its sister associations.',
+    'Name a county that has won the All-Ireland Senior Football Championship.',
+    'Name a county that has won the All-Ireland Senior Hurling Championship.',
+    "Name a country that has won the men's FIFA World Cup.",
+    "Name a team in the men's Six Nations rugby championship.",
+    'Name a type of radioactive decay.',
+    'Name an SI prefix (like kilo- or milli-).',
+    'Name a British monarch who reigned at any point since 1900.',
+    'Name someone who has been First Minister of Northern Ireland.',
+}
+# What to look up for each answer: a template (or several, summed) per question.
+TEMPLATE = {
+    'Name a county on the island of Ireland.': ['County {}'],
+    'Name a county in Leinster.': ['County {}'],
+    'Name a county in Ulster.': ['County {}'],
+    'Name one of the five oceans.': ['{} Ocean'],
+    'Name a city that has hosted the Summer Olympics.': ['{} Olympics'],
+    'Name a type of synovial joint.': ['{} joint'],
+    'Name a type of muscle contraction.': ['{} contraction'],
+    'Name one of the 14 allergens food businesses must declare.': ['{} allergy'],
+}
+# Per-answer lookups where the canonical name is ambiguous or badly tokenised.
+# None = keep the hand tier for that one answer.
+OVERRIDE = {
+    'USA': 'United States', 'UK': 'United Kingdom', 'Czechia': 'Czech Republic',
+    'X-rays': 'X rays', 'breaking': 'breakdancing', 'shooting': None, 'fencing': None,
+    'handball': 'Gaelic handball', 'rounders': 'Gaelic rounders', 'radius': None,
+    'Hard Times': None, 'The Chimes': None, 'Austria-Hungary': 'Austria Hungary',
+    'Bangor': None, 'Victoria': None, 'West Germany': None, '360': None,
+    'pituitary gland': 'pituitary', 'thyroid gland': 'thyroid', 'adrenal gland': 'adrenal',
+    'pineal gland': 'pineal', 'parathyroid gland': 'parathyroid',
+    # too recent for a 2000-2019 corpus
+    'Michael D. Higgins': None, 'Catherine Connolly': None, 'Leo Varadkar': None, 'Simon Harris': None,
+    'Micheál Martin': None, 'Joe Biden': None, 'Donald Trump': None,
+    'Enda Kenny': None, 'Paris': None,  # Paris: its Games were 2024
+    'Pericles': None, 'Mercury': None,  # the statesman, the element
+    # allergy lookups read better singular
+    'peanuts': 'peanut', 'eggs': 'egg', 'tree nuts': 'nut', 'molluscs': 'shellfish',
+    'crustaceans': 'crustacean', 'sulphites': 'sulfite', 'soya': 'soy', 'cereals containing gluten': 'gluten',
+}
+
+
+def quartile_tiers(freqs):
+    """{answer: freq} -> {answer: tier}, most written-about quarter = 1. Unseen answers are 4."""
+    order = sorted(freqs, key=lambda i: -freqs[i])
+    return {i: 4 if freqs[i] <= 0 else 1 + 4 * r // len(order) for r, i in enumerate(order)}
+
+
+def load_bank():
+    js = ("const vm=require('vm'),fs=require('fs');const c={};c.window=c;vm.createContext(c);"
+          f"vm.runInContext(fs.readFileSync({json.dumps(str(GAME))},'utf8'),c);"
+          "process.stdout.write(JSON.stringify(c.DAILY_GAME.BANK))")
+    return json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
+
+
+def lookups(q):
+    """[(answer index, [phrases])] for a question, skipping hand-tier answers."""
+    out = []
+    for i, (name, *_rest) in enumerate(q['a']):
+        if name in OVERRIDE and OVERRIDE[name] is None:
+            continue
+        base = OVERRIDE.get(name, name)
+        base = base[4:] if base.lower().startswith('the ') else base
+        base = base.replace('-', ' ')
+        if ',' in base:
+            continue
+        out.append((i, [t.format(base) for t in TEMPLATE.get(q['q'], ['{}'])]))
+    return out
+
+
+def norm(phrase):
+    # Ngram splits possessives: "Night's" comes back as "Night 's".
+    return phrase.lower().replace(" '", "'")
+
+
+def corpus_for(q):
+    return 'en-2019' if q['q'] in ENGLISH_ANSWERS else CORPUS.get(q['s'], 'en-2019')
+
+
+def fetch(phrases, corpus, cache):
+    want = [p for p in phrases if f'{corpus}|{p}' not in cache]
+    for n in range(0, len(want), 10):
+        batch = want[n:n + 10]
+        url = 'https://books.google.com/ngrams/json?' + urllib.parse.urlencode({
+            'content': ','.join(batch), 'year_start': 2000, 'year_end': 2019,
+            'corpus': corpus, 'smoothing': 0, 'case_insensitive': 'true'})
+        for attempt in range(4):
+            try:
+                # curl, not urllib: this Mac's python.org build has no CA certificates
+                out = subprocess.run(['curl', '-sf', '-m', '30', '-A', 'Mozilla/5.0', url],
+                                     capture_output=True, text=True, check=True).stdout
+                rows = json.loads(out)
+                break
+            except Exception as e:  # rate limits: back off and retry
+                print('  retry', attempt + 1, e, file=sys.stderr)
+                time.sleep(5 * (attempt + 1))
+        else:
+            raise SystemExit(f'Ngram lookup failed for {batch}')
+        got = {}
+        for r in rows:
+            name = r['ngram']
+            if r.get('type') == 'CASE_INSENSITIVE':
+                name = name[:-len(' (All)')]
+            elif r.get('type') == 'EXPANSION':
+                continue
+            got[norm(name)] = sum(r['timeseries']) / len(r['timeseries'])
+        for p in batch:
+            cache[f'{corpus}|{p}'] = got.get(norm(p), 0.0)
+        CACHE.write_text(json.dumps(cache, indent=0, ensure_ascii=False, sort_keys=True))
+        time.sleep(1.2)
+
+
+def new_tiers(bank, cache):
+    """{(question idx, answer idx): tier} from cached frequencies."""
+    tiers = {}
+    for qi, q in enumerate(bank):
+        if q['q'] in HAND or q['s'] == 'Irish':
+            continue
+        corpus = corpus_for(q)
+        freqs = {i: sum(cache[f'{corpus}|{p}'] for p in ps) for i, ps in lookups(q)}
+        tiers.update({(qi, i): t for i, t in quartile_tiers(freqs).items()})
+    return tiers
+
+
+def rewrite(bank, tiers, dry):
+    """Change each answer's tier digit in daily-game.js, walking the file in bank order."""
+    src = GAME.read_text()
+    pos, changed = 0, 0
+    for qi, q in enumerate(bank):
+        pos = src.index(json.dumps(q['q'], ensure_ascii=False)[1:-1].replace("'", "\\'"), pos)
+        for i, (name, tier, *_r) in enumerate(q['a']):
+            lit = "['" + name.replace("'", "\\'") + "', "
+            pos = src.index(lit, pos) + len(lit)
+            assert src[pos] == str(tier), (q['q'], name)
+            t = tiers.get((qi, i), tier)
+            if t != tier:
+                changed += 1
+                if dry:
+                    print(f'{q["s"]:10} {name:34} {tier} -> {t}')
+                src = src[:pos] + str(t) + src[pos + 1:]
+    if not dry:
+        GAME.write_text(src)
+    return changed
+
+
+def self_check():
+    assert quartile_tiers({'a': 9, 'b': 7, 'c': 5, 'd': 3}) == {'a': 1, 'b': 2, 'c': 3, 'd': 4}
+    assert quartile_tiers({'a': 9, 'b': 0, 'c': 8, 'd': 7, 'e': 6}) == {'a': 1, 'c': 1, 'd': 2, 'e': 3, 'b': 4}
+    assert norm("Midsummer Night 's Dream") == norm("Midsummer Night's Dream")
+
+
+if __name__ == '__main__':
+    self_check()
+    bank = load_bank()
+    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    for q in bank:
+        if q['q'] in HAND or q['s'] == 'Irish':
+            continue
+        corpus = corpus_for(q)
+        fetch([p for _, ps in lookups(q) for p in ps], corpus, cache)
+    n = rewrite(bank, new_tiers(bank, cache), '--dry' in sys.argv)
+    print(f'{n} tiers changed')
