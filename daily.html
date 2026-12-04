@@ -7,7 +7,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Silkscreen&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Silkscreen&display=swap" rel="stylesheet" />
   <style>
     :root {
       --ink: #2a1712;
@@ -19,7 +19,7 @@
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; background: var(--dusk); color: var(--ink); }
-    body { font-family: 'Pixelify Sans', 'Courier New', monospace; font-variant-ligatures: none; overflow: hidden; }
+    body { font-family: 'Jersey 10', 'Courier New', monospace; font-synthesis: none; letter-spacing: .02em; overflow: hidden; }
 
     #scene { position: fixed; inset: 0; overflow: hidden; }
     #world { position: absolute; left: 0; top: 0; will-change: transform; }
@@ -49,43 +49,43 @@
       box-shadow: inset 0 0 0 4px var(--ink), inset 0 -10px 0 0 var(--paper-2);
     }
     .eyebrow { font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; display: flex; justify-content: space-between; gap: 12px; opacity: .78; }
-    h1 { font-size: 46px; line-height: .95; margin: 10px 0 6px; font-weight: 700; letter-spacing: -.01em; }
+    h1 { font-size: 60px; line-height: .95; margin: 10px 0 6px; font-weight: 700; letter-spacing: -.01em; }
     h1 span { color: var(--brand); }
-    .lede { font-size: 18px; line-height: 1.35; margin: 0 0 18px; }
-    .rules { list-style: none; padding: 0; margin: 0 0 22px; font-size: 16px; line-height: 1.4; }
+    .lede { font-size: 23px; line-height: 1.35; margin: 0 0 18px; }
+    .rules { list-style: none; padding: 0; margin: 0 0 22px; font-size: 21px; line-height: 1.4; }
     .rules li { display: flex; gap: 10px; align-items: baseline; margin-bottom: 6px; }
     .rules b { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 13px; min-width: 2.2em; color: var(--brand); }
 
     .chip { display: inline-block; font-family: 'Silkscreen', monospace; font-size: 12px; padding: 3px 8px 2px; background: var(--ink); color: var(--paper); }
-    .question { font-size: 27px; line-height: 1.15; font-weight: 600; margin: 12px 0 18px; text-wrap: balance; }
+    .question { font-size: 35px; line-height: 1.15; font-weight: 600; margin: 12px 0 18px; text-wrap: balance; }
     .row { display: flex; gap: 10px; }
     input[type=text] {
-      flex: 1; min-width: 0; font: 500 20px 'Pixelify Sans', monospace; color: var(--ink);
+      flex: 1; min-width: 0; font: 500 26px 'Jersey 10', monospace; color: var(--ink);
       background: #fffaf2; border: 0; padding: 12px 12px 11px; outline: none;
       box-shadow: inset 0 0 0 3px var(--ink), inset 3px 3px 0 3px #e9d2b2;
     }
     input[type=text]:focus { box-shadow: inset 0 0 0 3px var(--brand), inset 3px 3px 0 3px #ffd2b8; }
     button.go {
-      font: 600 18px 'Pixelify Sans', monospace; color: #fff; background: var(--brand); border: 0; cursor: pointer;
+      font: 600 23px 'Jersey 10', monospace; color: #fff; background: var(--brand); border: 0; cursor: pointer;
       padding: 12px 18px 14px; box-shadow: inset 0 -5px 0 0 #b83400, inset 0 0 0 3px var(--ink);
     }
     button.go:hover { filter: brightness(1.06); }
     button.go:active { box-shadow: inset 0 0 0 3px var(--ink); transform: translateY(2px); }
     button.go:disabled { background: #c9b8a6; box-shadow: inset 0 -5px 0 0 #a8978a, inset 0 0 0 3px var(--ink); cursor: default; }
     button.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
-    .hint { font-size: 14px; opacity: .65; margin: 10px 0 0; }
+    .hint { font-size: 18px; opacity: .65; margin: 10px 0 0; }
 
     .verdict { font-family: 'Silkscreen', monospace; font-size: 30px; line-height: 1; margin: 16px 0 6px; }
-    .verdict small { font-size: 18px; margin-left: 8px; color: var(--ink); }
-    .said { font-size: 18px; margin: 0 0 14px; }
-    .rarer { font-size: 16px; line-height: 1.4; margin: 0 0 20px; padding: 10px 12px; background: var(--paper-2); }
+    .verdict small { font-size: 23px; margin-left: 8px; color: var(--ink); }
+    .said { font-size: 23px; margin: 0 0 14px; }
+    .rarer { font-size: 21px; line-height: 1.4; margin: 0 0 20px; padding: 10px 12px; background: var(--paper-2); }
     .rarer b { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 12px; display: block; margin-bottom: 3px; opacity: .75; }
 
     .tiles { display: flex; gap: 6px; margin: 16px 0 14px; }
     .tiles i { width: 34px; height: 34px; box-shadow: inset 0 0 0 3px var(--ink), inset 0 -6px 0 0 rgba(0,0,0,.18); }
-    .total { font-size: 20px; margin: 0 0 4px; }
+    .total { font-size: 26px; margin: 0 0 4px; }
     .next { font-family: 'Silkscreen', monospace; font-size: 12px; opacity: .72; margin: 16px 0 0; }
-    a.quiet { color: var(--ink); font-size: 15px; }
+    a.quiet { color: var(--ink); font-size: 20px; }
     .actions { display: flex; align-items: center; gap: 18px; margin-top: 4px; }
 
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -98,8 +98,8 @@
         position: relative; left: auto; top: auto; transform: none; width: auto; margin: -14px 10px 16px;
         padding: 22px 18px 20px;
       }
-      h1 { font-size: 38px; }
-      .question { font-size: 23px; }
+      h1 { font-size: 49px; }
+      .question { font-size: 30px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .pop { animation-duration: .01s; }
@@ -125,7 +125,9 @@
     var today = new Date();
     var KEY = 'bb-treehouse-' + G.dayKey(today);
     var DAY = G.dayNumber(today);
-    var QS = G.questionsFor(today).map(function (i) { return G.BANK[i]; });
+    var seen = G.questionsFor(today);      // question indices asked so far this visit
+    var QS = seen.map(function (i) { return G.BANK[i]; });
+    var round = 0;                          // 0 is the daily; replays count up and aren't saved
     var TREE_METRES = 10;
     var TIER_COLOURS = ['var(--t0)', 'var(--t1)', 'var(--t2)', 'var(--t3)', 'var(--t4)'];
     var POP_COLOURS = ['#e8dccf', '#c9f07a', '#7ae0ff', '#ff8ae6', '#ffb37a'];
@@ -140,7 +142,7 @@
     }
     try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
     if (!state || !Array.isArray(state.answers)) state = { answers: [], started: false };
-    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    function save() { if (!round) try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
     function total() { return state.answers.reduce(function (s, a) { return s + a.pts; }, 0); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
 
@@ -478,7 +480,7 @@
     // ================================================================ game UI
     var panel = document.getElementById('panel');
     function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); }
-    function eyebrow(left) { return '<div class="eyebrow"><span>' + left + '</span><span>Day ' + DAY + '</span></div>'; }
+    function eyebrow(left) { return '<div class="eyebrow"><span>' + left + '</span><span>' + (round ? 'Replay ' + round : 'Day ' + DAY) + '</span></div>'; }
 
     function renderIntro() {
       panel.innerHTML = eyebrow('Daily game') +
@@ -531,7 +533,7 @@
         .sort(function (x, y) { return y[1] - x[1]; }).slice(0, 3).map(function (x) { return x[0]; });
       var last = i === QS.length - 1;
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
-        '<p class="question" style="font-size:20px;margin:12px 0 0">' + esc(q.q) + '</p>' +
+        '<p class="question" style="font-size:26px;margin:12px 0 0">' + esc(q.q) + '</p>' +
         '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>+' + a.pts + '</small></p>' +
         '<p class="said">' + (a.idx < 0
           ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.'
@@ -546,15 +548,29 @@
     function renderEnd() {
       var pts = total(), f = climbFraction();
       var head = f >= 1 ? 'He made it to the <span>treehouse</span>!' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
-      panel.innerHTML = eyebrow('Today\'s climb') +
-        '<h1 style="font-size:34px;line-height:1.05">' + head + '</h1>' +
+      panel.innerHTML = eyebrow(round ? 'Replay climb' : 'Today\'s climb') +
+        '<h1 style="font-size:44px;line-height:1.05">' + head + '</h1>' +
         '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
           return '<i title="Q' + (k + 1) + ': ' + G.TIER_NAMES[a.tier] + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
         }).join('') + '</div>' +
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
         '<p class="next" id="countdown"></p>' +
-        '<div class="actions" style="margin-top:18px"><a class="go" href="app.html" style="text-decoration:none;display:inline-block;font:600 18px \'Pixelify Sans\';color:#fff;background:var(--brand);padding:12px 18px 14px;box-shadow:inset 0 -5px 0 0 #b83400, inset 0 0 0 3px var(--ink)">Back to studying</a></div>';
+        '<div class="actions" style="margin-top:18px"><button class="go" id="again" type="button">Play again</button><a class="quiet" href="app.html">Back to studying</a></div>' +
+        '<p class="hint">Every replay deals five new questions.</p>';
+      document.getElementById('again').onclick = replay;
+      document.getElementById('again').focus({ preventScroll: true });
       countdown();
+    }
+
+    function replay() {
+      var idx = G.randomRound(seen);
+      seen = seen.concat(idx);
+      QS = idx.map(function (i) { return G.BANK[i]; });
+      round++;
+      state = { answers: [], started: true };
+      B.react = 0;
+      settle(); stepCamera(false);
+      render();
     }
 
     function countdown() {
