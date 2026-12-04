@@ -123,17 +123,17 @@ def sparkles(g, pts):
 
 B = 9   # head top row at rest
 climb = [
-    climber(B, B - 4, B + 27),                          # holding on
-    climber(B, B - 4 - SHIFT, B + 27),                  # arms reach up first
-    climber(B - SHIFT, B - 4 - SHIFT, B + 27),          # body slides up after them
-    climber(B - SHIFT, B - 4 - SHIFT, B + 27 - SHIFT),  # then the legs pull up
+    climber(B, B + 3, B + 23),                          # holding on
+    climber(B, B + 3 - SHIFT, B + 23),                  # arms reach up first
+    climber(B - SHIFT, B + 3 - SHIFT, B + 23),          # body slides up after them
+    climber(B - SHIFT, B + 3 - SHIFT, B + 23 - SHIFT),  # then the legs pull up
 ]
-climbjoy = [climber(B, B - 4, B + 27, happy=True), climber(B, B - 4, B + 27, happy=True, sparkle=True)]
+climbjoy = [climber(B, B + 3, B + 23, happy=True), climber(B, B + 3, B + 23, happy=True, sparkle=True)]
 climbcheer = [
-    climber(B, B - 4, B + 27, happy=True, free_arm=[(10, B + 12), (8, B + 6)]),
-    climber(B, B - 4, B + 27, happy=True, free_arm=[(9, B + 8), (8, B)], sparkle=True),
-    climber(B, B - 4, B + 27, happy=True, free_arm=[(9, B + 8), (8, B - 1)], sparkle=True),
-    climber(B, B - 4, B + 27, happy=True, free_arm=[(10, B + 12), (8, B + 5)]),
+    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 12), (12, B + 8)]),
+    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 10), (13, B + 4)], sparkle=True),
+    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 10), (13, B + 3)], sparkle=True),
+    climber(B, B + 3, B + 23, happy=True, free_arm=[(14, B + 12), (12, B + 7)]),
 ]
 
 # ------------------------------------------------------------------ cheer (front view fist pump, from the wave pose)
@@ -169,10 +169,10 @@ def cheerer(fist, hop, happy=True, sparkle=False):
 
 
 cheer = [
-    cheerer([(32, 17), (32, 12)], 0),
-    cheerer([(32, 14), (32, 4)], 2, sparkle=True),
-    cheerer([(32, 14), (32, 3)], 2, sparkle=True),
-    cheerer([(32, 17), (32, 11)], 0),
+    cheerer([(31, 18), (31, 15)], 0),
+    cheerer([(31, 16), (31, 9)], 2, sparkle=True),
+    cheerer([(31, 16), (31, 8)], 2, sparkle=True),
+    cheerer([(31, 18), (31, 14)], 0),
 ]
 
 NEW = {'climb': (climb, 14), 'climbjoy': (climbjoy, 4), 'climbcheer': (climbcheer, 8), 'cheer': (cheer, 8)}

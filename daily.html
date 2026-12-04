@@ -19,7 +19,7 @@
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; background: var(--dusk); color: var(--ink); }
-    body { font-family: 'Pixelify Sans', 'Courier New', monospace; overflow: hidden; }
+    body { font-family: 'Pixelify Sans', 'Courier New', monospace; font-variant-ligatures: none; overflow: hidden; }
 
     #scene { position: fixed; inset: 0; overflow: hidden; }
     #world { position: absolute; left: 0; top: 0; will-change: transform; }
@@ -226,8 +226,9 @@
           rect(c, hill[0], x, top, 1, hz - top + 1);
         }
       });
-      // Far trees on the hills: hazy silhouettes with a thin rim of sunlight.
-      for (var t = 0; t < W / 9; t++) farTree(c, R, Math.floor(R() * W), hz - 1 + Math.floor(R() * 3), 2 + Math.floor(R() * 3));
+      // Two tree lines on the horizon: hazy ones on the far hills, darker woods in front of them.
+      for (var t = 0; t < W; t += 2 + Math.floor(R() * 3)) farTree(c, t, hz - 3 - Math.floor(R() * 4), 2 + Math.floor(R() * 2), '#7a3446', '#9a4048');
+      for (var t2 = 0; t2 < W; t2 += 3 + Math.floor(R() * 4)) farTree(c, t2, hz + 1 + Math.floor(R() * 2), 3 + Math.floor(R() * 3), '#3a2a2e', '#d0603e');
       var GRASS = ['#b7853a', '#9a7a34', '#7d7231', '#5f6a2c', '#4a5c27', '#3a4d22', '#2e4020'];
       var depth = WH - hz;
       for (var y = hz; y < WH; y++) {
@@ -238,14 +239,14 @@
           for (var x2 = y % 4; x2 < W; x2 += 4) rect(c, GRASS[gi - 1], x2, y, 1, 1);
         }
       }
-      // Mid-distance trees out on the plains, kept clear of the big tree.
-      var spots = [0.08, 0.2, 0.34, 0.46, 0.88, 0.97];
-      spots.forEach(function (fx, i) {
-        var x = Math.round(W * fx + (R() - .5) * 8);
-        if (Math.abs(x - L.trunkX) < 30) return;
-        var baseY = hz + 4 + Math.floor(R() * Math.max(4, depth * 0.3));
-        var size = 0.7 + (baseY - hz) / depth * 1.6;
-        if (i % 3 === 1) poplar(c, R, x, baseY, size); else roundTree(c, R, x, baseY, size);
+      // Scattered trees out on the plains, back to front, plus two big ones framing the edges.
+      var trees = [];
+      for (var m = 0; m < W / 9; m++) trees.push({ x: Math.floor(R() * W), y: hz + 3 + Math.floor(Math.pow(R(), 1.4) * depth * 0.55), kind: R() });
+      trees.push({ x: -4, y: WH - 4, kind: 0, big: 2.6 }, { x: W + 2, y: WH - 6, kind: 0, big: 2.3 });
+      trees.sort(function (a, b) { return a.y - b.y; }).forEach(function (t) {
+        if (!t.big && Math.abs(t.x - L.trunkX - 6) < 18 && t.y > hz + depth * 0.25) return;
+        var size = t.big || 0.5 + (t.y - hz) / depth * 1.8;
+        if (t.kind < 0.3) poplar(c, R, t.x, t.y, size); else roundTree(c, R, t.x, t.y, size);
       });
       var shY = L.ground + 1, shX = L.trunkX + L.trunkW, shLen = Math.round(W * 0.28);
       for (var i = 0; i < shLen; i++) if (i % 3 !== 2 || i < shLen * 0.6) rect(c, 'rgba(20,24,10,.32)', shX + i, shY + (i > shLen * .5 ? 1 : 0), 1, 2);
@@ -259,10 +260,10 @@
       paintTree(c, R);
     }
 
-    function farTree(c, R, x, y, r) {
-      rect(c, '#5a2436', x, y - r - 1, 1, r + 1);
-      blob(c, '#6a2a3c', x, y - r - 2, r);
-      rect(c, '#d0603e', x - r, y - r - 2, 1, 1);
+    function farTree(c, x, y, r, col, rim) {
+      rect(c, col, x, y - r, 1, r + 1);
+      blob(c, col, x, y - r - 1, r);
+      rect(c, rim, x - r, y - r - 1, 1, 1);
     }
     function roundTree(c, R, x, y, k) {
       var h = Math.round(9 * k), r = Math.max(3, Math.round(6 * k));
@@ -389,7 +390,7 @@
     var B = { mode: 'ground', x: 0, y: 0, target: 0, k: 0, tier: 0, react: 0 };
 
     function onTrunkY(f) {
-      var low = L.ground - 38, high = L.house - 1;
+      var low = L.ground - 34, high = L.house - 10;
       return Math.round(low - f * (low - high));
     }
     function showFrame(anim, i) { clearInterval(bear.timer); bear.anim = null; bear._show(anim, i); }
