@@ -30,9 +30,9 @@
   "q": "How did contraceptive technology change birth rates, and why?",
   "a": "It lowered birth rates, because couples could choose family size.",
   "d": [
-   "It raised birth rates, because couples could choose family size.",
-   "It lowered birth rates, because the state set family size.",
-   "It raised birth rates, because the state set family size."
+   "It raised birth rates, because couples could not choose family size.",
+   "It lowered birth rates, because the state chose family size.",
+   "It raised birth rates, because couples chose larger families than before."
   ]
  },
  "geo-population-migration-s2.13.5": {
@@ -99,7 +99,7 @@
   ]
  },
  "geo-population-migration-s2.18.0": {
-  "q": "What are the economic effects when there are too many people for the jobs available?",
+  "q": "What are the economic effects of population growth on work and incomes?",
   "a": "Unemployment and underemployment, with poverty and low incomes.",
   "d": [
    "Unemployment and underemployment, with rising wages and high savings.",
@@ -108,34 +108,34 @@
   ]
  },
  "geo-population-migration-s2.18.1": {
-  "q": "Which services come under pressure from rapid population growth, and why?",
-  "a": "Schools, hospitals, housing, water and sanitation, because these cannot expand as fast as the population.",
+  "q": "Why do schools, hospitals, housing, water and sanitation come under pressure from rapid population growth?",
+  "a": "Because these cannot expand as fast as the population.",
   "d": [
-   "Schools, hospitals, housing, water and sanitation, because tax income falls faster than the population grows.",
-   "Schools, hospitals, roads, electricity and broadband, because these cannot expand as fast as the population.",
-   "Schools, hospitals, roads, electricity and broadband, because tax income falls faster than the population grows."
+   "Because these expand faster than the population.",
+   "Because they are mostly run by private firms for profit.",
+   "Because they are mostly funded by private donations."
   ]
  },
  "geo-population-migration-s2.20.0": {
-  "q": "Where do savings go when population grows rapidly, and what is lost as a result?",
-  "a": "Savings go on feeding and educating more people rather than investment, so there is less money for factories and infrastructure.",
+  "q": "Why is there less money for factories and infrastructure when population grows rapidly?",
+  "a": "Because savings go on feeding and educating more people rather than investment.",
   "d": [
-   "Savings go on feeding and educating more people rather than investment, so there is less money for exports and foreign aid.",
-   "Savings go on repaying foreign debt rather than investment, so there is less money for factories and infrastructure.",
-   "Savings go on repaying foreign debt rather than investment, so there is less money for exports and foreign aid."
+   "Because savings go on repaying foreign debt rather than investment.",
+   "Because savings go on subsidising petrol and rents rather than investment.",
+   "Because savings go on exports and foreign aid rather than investment."
   ]
  },
  "geo-population-migration-s2.20.2": {
   "q": "How does rapid population growth affect jobs and the environment?",
   "a": "Jobs cannot keep up with population growth, and the environment is degraded.",
   "d": [
-   "Jobs cannot keep up with population growth, and the environment is protected.",
-   "Wages rise faster than population growth, and the environment is degraded.",
-   "Wages rise faster than population growth, and the environment is protected."
+   "Jobs cannot keep up with population growth, and the environment is unaffected.",
+   "Jobs can easily keep up with population growth, and the environment is degraded.",
+   "Jobs can easily keep up with population growth, and the environment is unaffected."
   ]
  },
  "geo-population-migration-s2.20.3": {
-  "q": "What trap keeps families and countries poor, and what drives it?",
+  "q": "What trap keeps families and countries stuck, and what drives it?",
   "a": "The 'poverty trap' of high fertility keeps families and countries poor.",
   "d": [
    "The 'poverty trap' of rural-urban migration keeps families and countries poor.",
@@ -198,12 +198,12 @@
   ]
  },
  "geo-region-concept-s1.1.2": {
-  "q": "How is a peripheral region defined using multiple indices, and which criteria does it combine?",
-  "a": "Multiple indices: a peripheral region is defined by income, unemployment and out-migration together.",
+  "q": "Using multiple indices together, which criteria define a peripheral region?",
+  "a": "Income, unemployment and out-migration.",
   "d": [
-   "Multiple indices: a peripheral region is defined by language, religion and customs together.",
-   "Single indices: a peripheral region is defined by income, unemployment and out-migration separately.",
-   "Single indices: a peripheral region is defined by language, religion and customs separately."
+   "Language, religion and customs.",
+   "Rock type, rainfall and soil types.",
+   "Rock type, rainfall and relief."
   ]
  },
  "geo-region-concept-s1.8.b": {
@@ -219,9 +219,9 @@
   "q": "What does it mean to call a region an administrative region?",
   "a": "An administrative region is one involved in governing the functions and organisation of an area.",
   "d": [
-   "An administrative region is one defined by the landforms and landscape processes found across an area.",
-   "An administrative region is one united by the shared language and customs of the people in an area.",
-   "An administrative region is one defined by a single index of income measured across an area."
+   "An administrative region is one whose edges fade gradually into its neighbours through transition zones.",
+   "An administrative region is one whose boundaries are set by its landforms and river catchments.",
+   "An administrative region is one whose residents share a common identity and customs across an area."
   ]
  }
 }

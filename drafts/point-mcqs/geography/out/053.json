@@ -12,9 +12,9 @@
   "q": "Which areas make up a city's industrial zones?",
   "a": "The port, inner-city industry, suburban industrial estates and business parks.",
   "d": [
-   "The CBD, inner-city housing, suburban industrial estates and business parks.",
-   "The CBD, inner-city industry, suburban housing estates and retail parks.",
-   "The port, inner-city housing, suburban housing estates and retail parks."
+   "The port, inner-city housing, suburban industrial estates and business parks.",
+   "The CBD, inner-city industry, suburban industrial estates and business parks.",
+   "The port, inner-city industry, suburban retail parks and business parks."
   ]
  },
  "geo-urban-s4.0.5": {
@@ -27,57 +27,57 @@
   ]
  },
  "geo-urban-s4.1.0": {
-  "q": "Why are land values highest in the CBD, and how are its most valuable sites used?",
-  "a": "Because accessibility is greatest, so the most valuable sites are used for the most profitable activities.",
+  "q": "Land values are highest in the CBD because accessibility is greatest. What are its most valuable sites used for?",
+  "a": "The most profitable activities.",
   "d": [
-   "Because accessibility is greatest, so the most valuable sites are used for the most essential public services.",
-   "Because more people live there, so the most valuable sites are used for the most profitable activities.",
-   "Because more people live there, so the most valuable sites are used for the most essential public services."
+   "The most essential public services.",
+   "The largest open green spaces.",
+   "The cheapest housing in the area."
   ]
  },
  "geo-urban-s4.1.1": {
   "q": "Why does the CBD have tall buildings, and what do their floors contain?",
   "a": "They maximise the use of expensive land, with several floors of offices or shops on a small site.",
   "d": [
-   "They maximise the use of expensive land, with several floors of flats or factories on a small site.",
+   "They maximise the use of expensive land, with several floors of flats or homes on a small site.",
    "They free up ground for open space, with several floors of offices or shops on a small site.",
-   "They free up ground for open space, with several floors of flats or factories on a small site."
+   "They free up ground for open space, with several floors of flats or homes on a small site."
   ]
  },
  "geo-urban-s4.1.3": {
-  "q": "Which shops occupy the CBD's main shopping streets, and why?",
-  "a": "Department stores, chain stores and specialist shops, because these sites bring the most customers.",
+  "q": "Because these sites bring the most customers, which shops occupy the CBD's main shopping streets?",
+  "a": "Department stores, chain stores and specialist shops.",
   "d": [
-   "Department stores, chain stores and specialist shops, because these sites have the cheapest rents.",
-   "Corner shops, convenience stores and discount shops, because these sites bring the most customers.",
-   "Corner shops, convenience stores and discount shops, because these sites have the cheapest rents."
+   "Corner shops, convenience stores and discount shops.",
+   "Warehouses, wholesalers and car showrooms.",
+   "Petrol stations, car parks and taxi ranks."
   ]
  },
  "geo-urban-s4.1.4": {
-  "q": "Which activities cluster together in the centre of the CBD, and why can they locate there?",
-  "a": "Offices, banks and company head offices, because they can pay the high land values and need to be close to each other and to clients.",
+  "q": "Which activities cluster together in the centre of the CBD, given that they can pay high land values and need to be close to each other and to clients?",
+  "a": "Offices, banks and company head offices.",
   "d": [
-   "Offices, banks and company head offices, because they can pay the high land values and need to be close to motorways and to their workers.",
-   "Warehouses, factories and depots, because they can pay the high land values and need to be close to each other and to clients.",
-   "Warehouses, factories and depots, because they can pay the high land values and need to be close to motorways and to their workers."
+   "Warehouses, factories and depots.",
+   "Houses and flats in large residential estates.",
+   "Suburban shopping centres and retail parks."
   ]
  },
  "geo-urban-s4.1.6": {
-  "q": "How many people live in the CBD, and what is it like by day and at night?",
-  "a": "Few people live there, so it is crowded during the working day and quiet at night.",
+  "q": "How many people live in the CBD, given that it is crowded during the working day and quiet at night?",
+  "a": "Few people live there.",
   "d": [
-   "Many people live there, so it is crowded during the working day and quiet at night.",
-   "Few people live there, so it is quiet during the working day and crowded at night.",
-   "Many people live there, so it is quiet during the working day and crowded at night."
+   "Many people live there.",
+   "Lots of people live there.",
+   "Most people live there."
   ]
  },
  "geo-urban-s4.1.7": {
-  "q": "Where are pedestrian streets used in the CBD, and why?",
-  "a": "In the busiest shopping areas, where traffic and crowds would otherwise congest the streets.",
+  "q": "Where are pedestrian streets used in the CBD, given that traffic and crowds would otherwise congest the streets?",
+  "a": "In the busiest shopping areas.",
   "d": [
-   "In the busiest shopping areas, where noise and fumes would otherwise damage the old buildings.",
-   "In the quietest residential streets, where traffic and crowds would otherwise congest the streets.",
-   "In the quietest residential streets, where noise and fumes would otherwise damage the old buildings."
+   "In the busiest office parks.",
+   "In the busiest industrial estates.",
+   "In the busiest ring-road junctions."
   ]
  },
  "geo-urban-s4.2.0": {
@@ -138,9 +138,9 @@
   "q": "Which port and which airport are Dublin's major transport and industrial land uses?",
   "a": "Dublin Port and Dublin Airport.",
   "d": [
-   "Dublin Port and Connolly Station.",
-   "Heuston Station and Dublin Airport.",
-   "Heuston Station and Connolly Station."
+   "Dublin Port and Shannon Airport.",
+   "Cork Port and Dublin Airport.",
+   "Cork Port and Shannon Airport."
   ]
  },
  "geo-urban-s4.6.7": {
@@ -171,30 +171,30 @@
   ]
  },
  "geo-urban-s4.8.1": {
-  "q": "Where did many inner-city industrial sites close or move to, and why those locations?",
-  "a": "To suburban industrial estates and business parks near motorways, so that lorries can reach them easily.",
+  "q": "Where did many inner-city industrial sites close or move to, so that lorries could reach them easily?",
+  "a": "To suburban industrial estates and business parks near motorways.",
   "d": [
-   "To suburban industrial estates and business parks near motorways, so that workers can walk to them easily.",
-   "To the inner-city docklands and canal basins near the port, so that lorries can reach them easily.",
-   "To the inner-city docklands and canal basins near the port, so that workers can walk to them easily."
+   "To inner-city docklands and canal basins near the port.",
+   "To rural villages and farmland beside the county roads.",
+   "To town-centre shopping streets near the main bus routes."
   ]
  },
  "geo-urban-s4.8.2": {
-  "q": "Which three reasons help explain why industry moved out of the inner city to the edge?",
-  "a": "Lack of space for expansion, cheaper land on the edge and road access for lorries.",
+  "q": "Besides lack of space for expansion, which two reasons help explain why industry moved out of the inner city to the edge?",
+  "a": "Cheaper land on the edge and road access for lorries.",
   "d": [
-   "Lack of customers for expansion, cheaper land in the centre and road access for lorries.",
-   "Lack of customers for expansion, cheaper land on the edge and canal access for barges.",
-   "Lack of space for expansion, cheaper land in the centre and canal access for barges."
+   "Cheaper land on the edge and canal access for barges.",
+   "Dearer land on the edge and road access for lorries.",
+   "Dearer land on the edge and canal access for barges."
   ]
  },
  "geo-urban-s4.8.3": {
-  "q": "What is brownfield land, and what can be done with the vacated inner-city sites?",
+  "q": "What is brownfield land, and what can be done with it?",
   "a": "Land previously developed and now available for reuse, which can be redeveloped for other uses.",
   "d": [
-   "Land previously developed and now available for reuse, which must be kept for industrial use only.",
-   "Farmland never built on and now available for development, which can be redeveloped for other uses.",
-   "Farmland never built on and now available for development, which must be kept for industrial use only."
+   "Land previously developed and now available for reuse, which must be kept for industrial use.",
+   "Undeveloped land now available for building, which can be used for other purposes.",
+   "Undeveloped land now available for building, which must be kept for industrial use."
   ]
  },
  "geo-urban-s4.8.5": {

@@ -1,127 +1,227 @@
 {
-"hom-home-services-s7.1.b": {"q": "What collects indoors when stale air cannot escape, and which results come first and which come later?",
- "a": "Moisture, heat and smells collect; stuffy rooms and condensation come first, and damp, damage to the house and health problems come later.",
- "d": ["Moisture, heat and smells collect; damp, damage to the house and health problems come first, and stuffy rooms and condensation come later.",
-       "Dust, cold and smells collect; stuffy rooms and condensation come first, and damp, damage to the house and health problems come later.",
-       "Dust, cold and smells collect; damp, damage to the house and health problems come first, and stuffy rooms and condensation come later."]},
-"hom-home-services-s7.2.0": {"q": "Which principle ventilates a room using the density of warm air, and how does the air move?",
- "a": "Convection: warm air is less dense, so it rises to high outlets while cooler fresh air enters through low openings to replace it.",
- "d": ["Convection: warm air is more dense, so it sinks to low outlets while cooler fresh air enters through high openings to replace it.",
-       "Suction: warm air is less dense, so it rises to high outlets while cooler fresh air enters through low openings to replace it.",
-       "Suction: warm air is more dense, so it sinks to low outlets while cooler fresh air enters through high openings to replace it."]},
-"hom-home-services-s7.2.1": {"q": "How does an extractor fan ventilate a room, and how does fresh air get in to replace the stale air?",
- "a": "It lowers the air pressure inside the room, so stale air is drawn out and fresh air enters through vents and gaps under doors.",
- "d": ["It lowers the air pressure inside the room, so stale air is drawn out and fresh air enters through the flue and the fan housing.",
-       "It raises the air pressure inside the room, so stale air is pushed out and fresh air enters through vents and gaps under doors.",
-       "It raises the air pressure inside the room, so stale air is pushed out and fresh air enters through the flue and the fan housing."]},
-"hom-home-services-s7.2.2": {"q": "How does wind ventilate a building with cross-ventilation, and on which side does air enter?",
- "a": "Wind creates pressure differences, so air enters on the windward side and leaves on the opposite side.",
- "d": ["Wind creates pressure differences, so air leaves on the windward side and enters on the opposite side.",
-       "Wind creates temperature differences, so air enters on the windward side and leaves on the opposite side.",
-       "Wind creates temperature differences, so air leaves on the windward side and enters on the opposite side."]},
-"hom-home-services-s7.2.3": {"q": "What do combustion appliances need, and how does a flue remove their waste gases?",
- "a": "A steady air supply, with a flue carrying waste gases up and out of the house by convection as hot gases rise.",
- "d": ["A steady air supply, with a flue carrying waste gases out of the house by suction as a fan lowers the pressure.",
-       "A sealed airtight space, with a flue carrying waste gases up and out of the house by convection as hot gases rise.",
-       "A sealed airtight space, with a flue carrying waste gases out of the house by suction as a fan lowers the pressure."]},
-"hom-home-services-s7.2.b": {"q": "Which two forces drive air movement in a home, and why is a flue treated as a separate idea?",
- "a": "Convection and pressure difference; a flue is a third idea because it carries waste gases away from burning fuel.",
- "d": ["Convection and pressure difference; a flue is a third force because it drives fresh air in to burning fuel.",
-       "Conduction and radiation; a flue is a third idea because it carries waste gases away from burning fuel.",
-       "Conduction and radiation; a flue is a third force because it drives fresh air in to burning fuel."]},
-"hom-home-services-s7.3.0": {"q": "How are windows opened to give convection, and how to give cross-ventilation with the greatest air change?",
- "a": "A window open at the top and bottom gives convection; windows on opposite sides of a room give cross-ventilation.",
- "d": ["A window open at the top and bottom gives convection; windows on the same side of a room give cross-ventilation.",
-       "Two windows open on the same wall give convection; windows on opposite sides of a room give cross-ventilation.",
-       "Two windows open on the same wall give convection; windows on the same side of a room give cross-ventilation."]},
-"hom-home-services-s7.3.1": {"q": "Where are air bricks and wall vents placed, what do high and low openings give, and what must never happen to them?",
- "a": "Openings in external walls; high and low openings give an exchange of air, and they must never be blocked.",
- "d": ["Openings in external walls; high and low openings give an exchange of air, and they should be closed in winter.",
-       "Openings in internal walls; high and low openings give an exchange of air, and they must never be blocked.",
-       "Openings in internal walls; high and low openings give an exchange of air, and they should be closed in winter."]},
-"hom-home-services-s7.3.2": {"q": "What are trickle vents, where are they fitted, and how do they let fresh air in?",
- "a": "Small adjustable slots in window frames that let fresh air in continuously at a low, slow rate.",
- "d": ["Small adjustable slots in window frames that let fresh air in briefly at a high, fast rate.",
-       "Small adjustable slots in door frames that let fresh air in continuously at a low, slow rate.",
-       "Small adjustable slots in door frames that let fresh air in briefly at a high, fast rate."]},
-"hom-home-services-s7.3.3": {"q": "What does an open fire in a fireplace do to the air in the room, and how does the smoke leave?",
- "a": "It draws air into the room and carries smoke up the chimney as the hot gases rise.",
- "d": ["It draws air into the room and carries smoke up the chimney as the pressure drops.",
-       "It pushes air out of the room and carries smoke up the chimney as the hot gases rise.",
-       "It pushes air out of the room and carries smoke up the chimney as the pressure drops."]},
-"hom-home-services-s7.3.4": {"q": "What does natural ventilation depend on, and why can it not be relied on for a steady air supply?",
- "a": "It depends on weather, wind and season, so the air change is not constant and can cause draughts and heat loss.",
- "d": ["It depends on weather, wind and season, so the air change is constant but low and can cause damp and noise.",
-       "It depends on window size and room height, so the air change is not constant and can cause draughts and heat loss.",
-       "It depends on window size and room height, so the air change is constant but low and can cause damp and noise."]},
-"hom-home-services-s7.3.5": {"q": "In a cross-section of natural ventilation by convection, where does warm stale air leave and where does cooler fresh air enter?",
- "a": "Warm, stale air rises out of a high vent, and cooler fresh air enters through a low air brick.",
- "d": ["Warm, stale air rises out of a high vent, and cooler fresh air enters through a high air brick.",
-       "Warm, stale air leaves through a low vent, and cooler fresh air enters through a low air brick.",
-       "Warm, stale air leaves through a low vent, and cooler fresh air enters through a high air brick."]},
-"hom-home-services-s7.3.b": {"q": "What do natural ventilation methods use to move air, what power do they need, and what is their drawback?",
- "a": "Openings in the building and air moving through them, needing no electricity; they are simple but depend on conditions outside.",
- "d": ["Openings in the building and air moving through them, needing no electricity; they are reliable but costly to install.",
-       "Openings in the building and air moving through them, needing mains electricity; they are simple but depend on conditions outside.",
-       "Openings in the building and air moving through them, needing mains electricity; they are reliable but costly to install."]},
-"hom-home-services-s7.4.3": {"q": "What does a ductless cooker hood do with the air it filters, and does it reduce steam and heat?",
- "a": "Filters trap grease and fumes and the air is recirculated into the room, so it does not remove steam or heat.",
- "d": ["Filters trap grease and fumes and the air is recirculated into the room, so it removes steam and heat as well.",
-       "Filters trap grease and fumes and the air is expelled outside through a duct, so it does not remove steam or heat.",
-       "Filters trap grease and fumes and the air is expelled outside through a duct, so it removes steam and heat as well."]},
-"hom-home-services-s7.4.5": {"q": "What does air conditioning control as a ventilation alternative, and how common is it in Irish homes?",
- "a": "It also controls humidity and temperature, but it is unusual in Irish homes.",
- "d": ["It also controls humidity and temperature, and it is standard in new Irish homes.",
-       "It controls only air speed and smells, but it is unusual in Irish homes.",
-       "It controls only air speed and smells, and it is standard in new Irish homes."]},
-"hom-home-services-s7.4.6": {"q": "What should be recommended to ventilate a kitchen, and which principle should be named?",
- "a": "An extractor fan or ducted cooker hood plus a window or trickle vent, giving suction and the replacement of air.",
- "d": ["An extractor fan or ducted cooker hood plus a window or trickle vent, giving convection and the replacement of air.",
-       "A ductless cooker hood or air conditioning plus a window or trickle vent, giving suction and the replacement of air.",
-       "A ductless cooker hood or air conditioning plus a window or trickle vent, giving convection and the replacement of air."]},
-"hom-home-services-s7.4.b": {"q": "How do artificial ventilation methods move air, and why do modern airtight homes need them?",
- "a": "They use electric fans for a reliable air change, and airtight homes need them because natural air flow is limited.",
- "d": ["They use electric fans for a reliable air change, and airtight homes need them because heat loss is high.",
-       "They use open flues for a reliable air change, and airtight homes need them because natural air flow is limited.",
-       "They use open flues for a reliable air change, and airtight homes need them because heat loss is high."]},
-"hom-home-services-s7.5.0": {"q": "Why does water vapour turn to liquid when warm, moist air touches a cold surface?",
- "a": "Warm air holds more water vapour than cold air, so on cooling at a cold surface its vapour turns to liquid water.",
- "d": ["Warm air holds more water vapour than cold air, so on cooling at a cold surface its liquid water turns to vapour.",
-       "Cold air holds more water vapour than warm air, so on cooling at a cold surface its vapour turns to liquid water.",
-       "Cold air holds more water vapour than warm air, so on cooling at a cold surface its liquid water turns to vapour."]},
-"hom-home-services-s7.5.1": {"q": "Which everyday sources of moisture in a home lead to condensation?",
- "a": "Cooking, kettles, bathing and showers, drying clothes indoors, breathing, and unflued gas or paraffin heaters.",
- "d": ["Cooking, toasters, bathing and showers, running a fridge, breathing, and unflued gas or paraffin heaters.",
-       "Cooking, toasters, bathing and showers, drying clothes indoors, breathing, and electric storage heaters.",
-       "Cooking, kettles, bathing and showers, running a fridge, breathing, and electric storage heaters."]},
-"hom-home-services-s7.5.3": {"q": "How is condensation prevented using ventilation, and what should be done with lids when cooking?",
- "a": "Ventilate with extractor fans, trickle vents and open windows, and keep lids on pots so less steam escapes.",
- "d": ["Ventilate with extractor fans, trickle vents and open windows, and take lids off pots so steam escapes faster.",
-       "Seal trickle vents, switch off fans and keep windows closed, and keep lids on pots so less steam escapes.",
-       "Seal trickle vents, switch off fans and keep windows closed, and take lids off pots so steam escapes faster."]},
-"hom-home-services-s7.5.4": {"q": "Where should clothes be dried, and how should heating be run, to reduce condensation?",
- "a": "Dry clothes outdoors or in a well-ventilated room, and keep the heating steady so surfaces do not get cold.",
- "d": ["Dry clothes outdoors or in a well-ventilated room, and use the heating in short bursts so surfaces warm up quickly.",
-       "Dry clothes on radiators in a closed room, and keep the heating steady so surfaces do not get cold.",
-       "Dry clothes on radiators in a closed room, and use the heating in short bursts so surfaces warm up quickly."]},
-"hom-home-services-s7.5.b": {"q": "How common a ventilation problem is condensation in homes, and what actually causes it?",
- "a": "The most common ventilation problem in homes, caused by water vapour in the air turning to liquid on a cold surface, not by damp walls.",
- "d": ["A rare ventilation problem in homes, caused by water vapour in the air turning to liquid on a cold surface, not by damp walls.",
-       "The most common ventilation problem in homes, caused by damp walls letting liquid water pass through onto a cold surface, not by water vapour in the air.",
-       "A rare ventilation problem in homes, caused by damp walls letting liquid water pass through onto a cold surface, not by water vapour in the air."]},
-"hom-home-services-s7.6.1": {"q": "When evaluating a room, what should be checked about vents, air bricks and extractor fans, and why?",
- "a": "Check they are present, working and not blocked, because a blocked vent gives no air change.",
- "d": ["Check they are present, working and not blocked, because a blocked vent gives a stronger draught.",
-       "Check they are present, new and professionally fitted, because a blocked vent gives no air change.",
-       "Check they are present, new and professionally fitted, because a blocked vent gives a stronger draught."]},
-"hom-home-services-s7.6.b": {"q": "When judging how well a room is ventilated, in what order should the steps be done?",
- "a": "Look for the signs of poor air change first, then check what is provided to deal with it.",
- "d": ["Check what is provided to deal with poor air change first, then look for the signs of it.",
-       "Recommend improvements first, then look for the signs of poor air change in the room.",
-       "Recommend improvements first, then check what is provided to deal with poor air change."]},
-"hom-housing-s2.0.3": {"q": "What is a deposit, what sets the minimum percentage, and what does the lender supply?",
- "a": "The buyer's own money paid towards the price; Central Bank rules set the minimum percentage, and the lender supplies the balance as a mortgage.",
- "d": ["The buyer's own money paid towards the price; Central Bank rules set the minimum percentage, and the State supplies the balance as a grant.",
-       "The buyer's own money paid towards the price; the buyer's solicitor sets the minimum percentage, and the lender supplies the balance as a mortgage.",
-       "The buyer's own money paid towards the price; the buyer's solicitor sets the minimum percentage, and the State supplies the balance as a grant."]}
+ "hom-home-services-s7.1.b": {
+  "q": "What collects indoors when stale air cannot escape, and which results come first and which come later?",
+  "a": "Moisture, heat and smells collect; stuffy rooms and condensation come first, and damp, damage to the house and health problems come later.",
+  "d": [
+   "Moisture, heat and smells collect; damp, damage to the house and health problems come first, and stuffy rooms and condensation come later.",
+   "Cold, sunlight and noise collect; stuffy rooms and condensation come first, and damp, damage to the house and health problems come later.",
+   "Cold, sunlight and noise collect; damp, damage to the house and health problems come first, and stuffy rooms and condensation come later."
+  ]
+ },
+ "hom-home-services-s7.2.0": {
+  "q": "Warm air is less dense, so it rises to high outlets while cooler fresh air enters through low openings to replace it. Which principle of ventilation is this?",
+  "a": "Convection, as warm air rises out of the room.",
+  "d": [
+   "Suction, as a fan pulls stale air out of the room.",
+   "Cross-ventilation, as wind passes across the building.",
+   "Conduction, as heat passes through a solid wall."
+  ]
+ },
+ "hom-home-services-s7.2.1": {
+  "q": "How does an extractor fan ventilate a room, and how does fresh air get in to replace the stale air?",
+  "a": "It lowers the air pressure inside the room, so stale air is drawn out and fresh air enters through vents and gaps under doors.",
+  "d": [
+   "It lowers the air pressure inside the room, so fresh air is drawn out and stale air enters through vents and gaps under doors.",
+   "It heats the air inside the room, so warm stale air rises and leaves through high vents, while fresh air enters through low openings.",
+   "It cools the air inside the room, so cold stale air sinks and leaves through low vents, while fresh air enters through high openings."
+  ]
+ },
+ "hom-home-services-s7.2.2": {
+  "q": "Wind moving across a building creates pressure differences. On which side does air enter in cross-ventilation, and where does it leave?",
+  "a": "Air enters on the windward side and leaves on the opposite side.",
+  "d": [
+   "Air leaves on the windward side and enters on the opposite side.",
+   "Air enters on the windward side and leaves through the roof.",
+   "Air enters on the windward side and leaves on that same side."
+  ]
+ },
+ "hom-home-services-s7.2.3": {
+  "q": "What do combustion appliances need, and how does a flue remove their waste gases?",
+  "a": "A steady air supply, with a flue carrying waste gases up and out of the house by convection as hot gases rise.",
+  "d": [
+   "A steady air supply, with a flue carrying waste gases out of the house by suction as a fan lowers the pressure.",
+   "A small, occasional air supply, with a flue carrying waste gases up and out of the house by convection as hot gases rise.",
+   "A small, occasional air supply, with a flue carrying waste gases out of the house by suction as a fan lowers the pressure."
+  ]
+ },
+ "hom-home-services-s7.2.b": {
+  "q": "Which two forces drive air movement in a home, and why is a flue treated as a separate idea?",
+  "a": "Convection and pressure difference; a flue is a third idea because it carries waste gases away from burning fuel.",
+  "d": [
+   "Convection and pressure difference; a flue is a third force because it drives fresh air in to burning fuel.",
+   "Conduction and radiation; a flue is a third idea because it carries waste gases away from burning fuel.",
+   "Conduction and radiation; a flue is a third force because it drives fresh air in to burning fuel."
+  ]
+ },
+ "hom-home-services-s7.3.0": {
+  "q": "How are windows opened to give convection, and how to give cross-ventilation with the greatest air change?",
+  "a": "A window open at the top and bottom gives convection; windows on opposite sides of a room give cross-ventilation.",
+  "d": [
+   "A window open at the top and bottom gives convection; windows on the same side of a room give cross-ventilation.",
+   "Two windows open on the same wall give convection; windows on opposite sides of a room give cross-ventilation.",
+   "Two windows open on the same wall give convection; windows on the same side of a room give cross-ventilation."
+  ]
+ },
+ "hom-home-services-s7.3.1": {
+  "q": "Where are air bricks and wall vents placed, what do high and low openings give, and what must never happen to them?",
+  "a": "Openings in external walls; high and low openings give an exchange of air, and they must never be blocked.",
+  "d": [
+   "Openings in external walls; high and low openings give an exchange of air, and they may be blocked in winter.",
+   "Openings in internal walls; high and low openings give an exchange of air, and they must never be blocked.",
+   "Openings in internal walls; high and low openings give an exchange of air, and they may be blocked in winter."
+  ]
+ },
+ "hom-home-services-s7.3.2": {
+  "q": "What are trickle vents, where are they fitted, and how do they let fresh air in?",
+  "a": "Small adjustable slots in window frames that let fresh air in continuously at a low, slow rate.",
+  "d": [
+   "Small adjustable slots in door frames that let fresh air in continuously at a low, slow rate.",
+   "Small adjustable slots in window frames that let fresh air in when the window is fully open.",
+   "Small adjustable slots in door frames that let fresh air in when the window is fully open."
+  ]
+ },
+ "hom-home-services-s7.3.3": {
+  "q": "What does an open fire in a fireplace do to the air in the room, and how does the smoke leave?",
+  "a": "It draws air into the room and carries smoke up the chimney as the hot gases rise.",
+  "d": [
+   "It draws air into the room and carries smoke up the chimney as the pressure drops.",
+   "It pushes air out of the room and carries smoke up the chimney as the hot gases rise.",
+   "It pushes air out of the room and carries smoke up the chimney as the pressure drops."
+  ]
+ },
+ "hom-home-services-s7.3.4": {
+  "q": "What does natural ventilation depend on, and why can it not be relied on for a steady air supply?",
+  "a": "It depends on weather, wind and season, so the air change is not constant and can cause draughts and heat loss.",
+  "d": [
+   "It depends on mains electricity and fans, so the air change is not constant and can cause draughts and heat loss.",
+   "It depends on the number of occupants and cooking, so the air change is not constant and can cause draughts and heat loss.",
+   "It depends on the central heating system, so the air change is not constant and can cause draughts and heat loss."
+  ]
+ },
+ "hom-home-services-s7.3.5": {
+  "q": "In natural ventilation by convection, where does warm, stale air leave a room and where does cooler, fresh air enter?",
+  "a": "Warm, stale air rises out of a high vent, and cooler fresh air enters through a low air brick.",
+  "d": [
+   "Warm, stale air rises out of a high vent, and cooler fresh air enters through a high air brick.",
+   "Warm, stale air leaves through a low vent, and cooler fresh air enters through a low air brick.",
+   "Warm, stale air leaves through a low vent, and cooler fresh air enters through a high air brick."
+  ]
+ },
+ "hom-home-services-s7.3.b": {
+  "q": "What do natural ventilation methods use to move air, what power do they need, and what is their drawback?",
+  "a": "Openings in the building and air moving through them, needing no electricity; they are simple but depend on conditions outside.",
+  "d": [
+   "Openings in the building and air moving through them, needing no electricity; they are reliable but costly to install.",
+   "Openings in the building and air moving through them, needing mains electricity; they are simple but depend on conditions outside.",
+   "Openings in the building and air moving through them, needing mains electricity; they are reliable but costly to install."
+  ]
+ },
+ "hom-home-services-s7.4.3": {
+  "q": "What does a ductless cooker hood do with the air it filters, and does it reduce steam and heat?",
+  "a": "Filters trap grease and fumes and the air is recirculated into the room, so it does not remove steam or heat.",
+  "d": [
+   "Filters trap grease and fumes and the air is expelled outside through a duct, so it removes steam and heat as well.",
+   "Filters trap grease and fumes and the air is recirculated into the room, so it removes some steam but no heat.",
+   "Filters trap grease and fumes and the air is recirculated into the room, so it removes some heat but no steam."
+  ]
+ },
+ "hom-home-services-s7.4.5": {
+  "q": "What does air conditioning control as a ventilation alternative, and how common is it in Irish homes?",
+  "a": "It also controls humidity and temperature, but it is unusual in Irish homes.",
+  "d": [
+   "It also controls humidity and temperature, and it is standard in new Irish homes.",
+   "It controls only air speed and smells, but it is unusual in Irish homes.",
+   "It controls only air speed and smells, and it is standard in new Irish homes."
+  ]
+ },
+ "hom-home-services-s7.4.6": {
+  "q": "What should be recommended to ventilate a kitchen, and which principle should be named?",
+  "a": "An extractor fan or ducted cooker hood plus a window or trickle vent, giving suction and the replacement of air.",
+  "d": [
+   "A ductless cooker hood or air conditioning plus a window or trickle vent, giving suction and the replacement of air.",
+   "A ductless cooker hood or air conditioning plus a window or trickle vent, giving convection and the replacement of air.",
+   "A window or trickle vent with no fan or hood, giving convection and the replacement of air."
+  ]
+ },
+ "hom-home-services-s7.4.b": {
+  "q": "How do artificial ventilation methods move air, and why do modern airtight homes need them?",
+  "a": "They use electric fans for a reliable air change, and airtight homes need them because natural air flow is limited.",
+  "d": [
+   "They use electric fans for a reliable air change, and airtight homes need them because there are more draughts.",
+   "They use open flues for a reliable air change, and airtight homes need them because natural air flow is limited.",
+   "They use open flues for a reliable air change, and airtight homes need them because there are more draughts."
+  ]
+ },
+ "hom-home-services-s7.5.0": {
+  "q": "Why does water vapour in warm, moist air turn to liquid when it touches a surface?",
+  "a": "Warm air holds more water vapour than cold air, so on cooling at a cold surface its vapour turns to liquid water.",
+  "d": [
+   "Warm air holds more water vapour than cold air, so on cooling at a warm surface its vapour turns to liquid water.",
+   "Warm air holds more water vapour than cold air, so on cooling at a cold surface its vapour turns to solid ice.",
+   "Warm air holds more water vapour than cold air, so on cooling at a warm surface its vapour turns to solid ice."
+  ]
+ },
+ "hom-home-services-s7.5.1": {
+  "q": "Cooking, kettles, bathing and showers, drying clothes indoors and breathing all add moisture to a home. Which heaters also add moisture to a home?",
+  "a": "Unflued gas or paraffin heaters, which release water vapour into the room.",
+  "d": [
+   "Electric storage heaters, which release water vapour into the room.",
+   "Flued gas fires, which release water vapour into the room.",
+   "Electric fan heaters, which release water vapour into the room."
+  ]
+ },
+ "hom-home-services-s7.5.3": {
+  "q": "How can condensation be prevented in a home, and what should be done with lids when cooking?",
+  "a": "Ventilate with extractor fans, trickle vents and open windows, and keep lids on pots so less steam escapes.",
+  "d": [
+   "Ventilate with extractor fans, trickle vents and open windows, and take lids off pots so steam escapes faster.",
+   "Seal trickle vents, switch off fans and keep windows closed, and keep lids on pots so less steam escapes.",
+   "Seal trickle vents, switch off fans and keep windows closed, and take lids off pots so steam escapes faster."
+  ]
+ },
+ "hom-home-services-s7.5.4": {
+  "q": "Where should clothes be dried, and how should heating be run, to reduce condensation?",
+  "a": "Dry clothes outdoors or in a well-ventilated room, and keep the heating steady so surfaces do not get cold.",
+  "d": [
+   "Dry clothes outdoors or in a well-ventilated room, and use the heating in short bursts so surfaces warm up quickly.",
+   "Dry clothes on radiators, and keep the heating steady so surfaces do not get cold.",
+   "Dry clothes on radiators, and use the heating in short bursts so surfaces warm up quickly."
+  ]
+ },
+ "hom-home-services-s7.5.b": {
+  "q": "How common a ventilation problem is condensation in homes, and what actually causes it?",
+  "a": "The most common ventilation problem in homes, caused by water vapour in the air turning to liquid on a cold surface, not by damp walls.",
+  "d": [
+   "A rare ventilation problem in homes, caused by water vapour in the air turning to liquid on a cold surface, not by damp walls.",
+   "The most common ventilation problem in homes, caused by damp walls letting liquid water pass through onto a cold surface, not by water vapour in the air.",
+   "A rare ventilation problem in homes, caused by damp walls letting liquid water pass through onto a cold surface, not by water vapour in the air."
+  ]
+ },
+ "hom-home-services-s7.6.1": {
+  "q": "When evaluating a room, vents, air bricks and extractor fans should be checked to see whether they are present, working and not blocked. What is the consequence of a blocked one?",
+  "a": "A blocked vent gives no air change.",
+  "d": [
+   "A blocked vent gives a stronger draught.",
+   "A blocked vent gives a faster air change.",
+   "A blocked vent gives a steady air change."
+  ]
+ },
+ "hom-home-services-s7.6.b": {
+  "q": "When judging how well a room is ventilated, in what order should the steps be done?",
+  "a": "Look for the signs of poor air change first, then check what is provided to deal with it.",
+  "d": [
+   "Check what is provided to deal with poor air change first, then look for the signs of it.",
+   "Recommend improvements first, then look for the signs of poor air change in the room.",
+   "Check what is provided to deal with poor air change first, then recommend improvements."
+  ]
+ },
+ "hom-housing-s2.0.3": {
+  "q": "What is a deposit, what sets the minimum percentage, and what does the lender supply?",
+  "a": "The buyer's own money paid towards the price; Central Bank rules set the minimum percentage, and the lender supplies the balance as a mortgage.",
+  "d": [
+   "The buyer's own money paid towards the price; Central Bank rules set the minimum percentage, and the State supplies the balance as a grant.",
+   "The buyer's own money paid towards the price; the buyer's solicitor sets the minimum percentage, and the lender supplies the balance as a mortgage.",
+   "The buyer's own money paid towards the price; the buyer's solicitor sets the minimum percentage, and the State supplies the balance as a grant."
+  ]
+ }
 }

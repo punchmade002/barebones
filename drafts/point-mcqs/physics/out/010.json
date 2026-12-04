@@ -1,127 +1,227 @@
 {
-"phy13-s1.9.1": {"q": "In step 1 of deriving the critical angle formula, which way does the light travel, and what are i and r at the critical angle?",
+ "phy13-s1.9.1": {
+  "q": "In step 1 of deriving the critical angle formula, which way does the light travel, and what are i and r at the critical angle?",
   "a": "Light goes from the denser material to air, and at the critical angle i = C and r = 90°.",
-  "d": ["Light goes from the denser material to air, and at the critical angle i = 90° and r = C.",
-        "Light goes from air to the denser material, and at the critical angle i = C and r = 90°.",
-        "Light goes from air to the denser material, and at the critical angle i = 90° and r = C."]},
-"phy13-s1.9.2": {"q": "For light going from glass to air, what does the law of refraction give in step 2 of the critical angle derivation?",
+  "d": [
+   "Light goes from air to the denser material, and at the critical angle i = C and r = 90°.",
+   "Light goes from the denser material to air, and at the critical angle i = 90° and r = C.",
+   "Light goes from the denser material to air, and at the critical angle i = C and r = 45°."
+  ]
+ },
+ "phy13-s1.9.2": {
+  "q": "For light going from glass to air, what does the law of refraction give in step 2 of the critical angle derivation?",
   "a": "For light going from glass to air the law gives sin r / sin i = n.",
-  "d": ["For light going from glass to air the law gives sin i / sin r = n.",
-        "For light going from glass to air the law gives sin r / sin i = n².",
-        "For light going from glass to air the law gives sin i / sin r = n²."]},
-"phy13-s1.9.3": {"q": "What does step 3 of the critical angle derivation substitute, and what does it conclude about n?",
+  "d": [
+   "For light going from glass to air the law gives sin i / sin r = n.",
+   "For light going from glass to air the law gives sin r / sin i = n².",
+   "For light going from glass to air the law gives sin i / sin r = n²."
+  ]
+ },
+ "phy13-s1.9.3": {
+  "q": "What does step 3 of the critical angle derivation substitute, and what does it conclude about n?",
   "a": "Substitute to get sin 90° / sin C = n, and since sin 90° = 1, n = 1/sin C.",
-  "d": ["Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = 1/sin C.",
-        "Substitute to get sin 90° / sin C = n, and since sin 90° = 1, n = sin C.",
-        "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = sin C."]},
-"phy13-s1.9.4": {"q": "What are the critical angles of water (n = 1.33), glass (n = 1.5) and diamond (n = 2.42)?",
+  "d": [
+   "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = 1/sin C.",
+   "Substitute to get sin 90° / sin C = n, and since sin 90° = 1, n = sin C.",
+   "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = sin C."
+  ]
+ },
+ "phy13-s1.9.4": {
+  "q": "What are the critical angles of water (n = 1.33), glass (n = 1.5) and diamond (n = 2.42)?",
   "a": "Water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.",
-  "d": ["Water (n = 1.33) 41.8°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°.",
-        "Water (n = 1.33) 41.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 48.8°.",
-        "Water (n = 1.33) 24.4°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°."]},
-"phy13-s1.9.7": {"q": "In the semicircular block experiment, how is the refractive index n calculated from the averaged critical angle C?",
+  "d": [
+   "Water (n = 1.33) 41.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 48.8°.",
+   "Water (n = 1.33) 24.4°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°.",
+   "Water (n = 1.33) 48.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 41.8°."
+  ]
+ },
+ "phy13-s1.9.7": {
+  "q": "In the semicircular block experiment, how is the refractive index n calculated from the averaged critical angle C?",
   "a": "Calculate n = 1/sin C from the averaged critical angle C.",
-  "d": ["Calculate n = sin C from the averaged critical angle C.",
-        "Calculate n = 1/cos C from the averaged critical angle C.",
-        "Calculate n = 1/tan C from the averaged critical angle C."]},
-"phy13-s1.9.b": {"q": "Which law, and which substitution into it, gives the formula that links the critical angle C and n?",
-  "a": "Putting r = 90° into the law of refraction gives a formula that links C and n.",
-  "d": ["Putting i = 90° into the law of refraction gives a formula that links C and n.",
-        "Putting r = 90° into the law of reflection gives a formula that links C and n.",
-        "Putting i = 90° into the law of reflection gives a formula that links C and n."]},
-"phy13-s1.10.0": {"q": "At what angle do rays make the edge of the disc of light from an underwater lamp, and what gives its radius r?",
+  "d": [
+   "Calculate n = sin C from the averaged critical angle C.",
+   "Calculate n = 1/cos C from the averaged critical angle C.",
+   "Calculate n = 1/tan C from the averaged critical angle C."
+  ]
+ },
+ "phy13-s1.9.b": {
+  "q": "Which substitution into the law of refraction gives the formula that links the critical angle C and n?",
+  "a": "Putting r = 90° into the law gives a formula that links C and n.",
+  "d": [
+   "Putting r = 45° into the law gives a formula that links C and n.",
+   "Putting r = 0° into the law gives a formula that links C and n.",
+   "Putting i = 0° into the law gives a formula that links C and n."
+  ]
+ },
+ "phy13-s1.10.0": {
+  "q": "At what angle do rays make the edge of the disc of light from an underwater lamp, and what gives its radius r?",
   "a": "Rays reaching the surface at exactly C make the edge of the disc, so r = d tan C, where d is the depth of the lamp.",
-  "d": ["Rays reaching the surface at exactly C make the edge of the disc, so r = d sin C, where d is the depth of the lamp.",
-        "Rays reaching the surface at 90° make the edge of the disc, so r = d tan C, where d is the depth of the lamp.",
-        "Rays reaching the surface at 90° make the edge of the disc, so r = d sin C, where d is the depth of the lamp."]},
-"phy13-s1.10.1": {"q": "For a lamp 2.0 m under water of n = 1.33, how is the critical angle C calculated, and what is its value?",
+  "d": [
+   "Rays reaching the surface at exactly C make the edge of the disc, so r = d sin C, where d is the depth of the lamp.",
+   "Rays reaching the surface at 90° make the edge of the disc, so r = d tan C, where d is the depth of the lamp.",
+   "Rays reaching the surface at 90° make the edge of the disc, so r = d sin C, where d is the depth of the lamp."
+  ]
+ },
+ "phy13-s1.10.1": {
+  "q": "For a lamp 2.0 m under water of n = 1.33, how is the critical angle C calculated, and what is its value?",
   "a": "C = sin⁻¹(1/1.33) = 48.8°.",
-  "d": ["C = sin⁻¹(1/1.33) = 41.8°.",
-        "C = tan⁻¹(1/1.33) = 48.8°.",
-        "C = tan⁻¹(1/1.33) = 41.8°."]},
-"phy13-s1.10.2": {"q": "For the lamp 2.0 m under water with C = 48.8°, how is the radius of the disc of light calculated, and what is it?",
+  "d": [
+   "C = sin⁻¹(1/1.33) = 41.8°.",
+   "C = tan⁻¹(1/1.33) = 48.8°.",
+   "C = tan⁻¹(1/1.33) = 41.8°."
+  ]
+ },
+ "phy13-s1.10.2": {
+  "q": "For the lamp 2.0 m under water with C = 48.8°, how is the radius of the disc of light calculated, and what is it?",
   "a": "Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.",
-  "d": ["Radius of the disc = 2.0 × sin 41.8° = 2.0 × 0.67 = 1.33 m.",
-        "Radius of the disc = 2.0 ÷ tan 48.8° = 2.0 ÷ 1.14 = 1.75 m.",
-        "Radius of the disc = 2.0 ÷ sin 41.8° = 2.0 ÷ 0.67 = 2.99 m."]},
-"phy13-s1.10.4": {"q": "How does the circular window a diver sees in the same pool compare with the disc of light from the underwater lamp?",
-  "a": "The diver's circular window in the same pool is the same disc, reversed.",
-  "d": ["The diver's circular window in the same pool is the same disc, doubled.",
-        "The diver's circular window in the same pool is a wider disc, reversed.",
-        "The diver's circular window in the same pool is a wider disc, doubled."]},
-"phy13-s1.10.b": {"q": "Relative to C, at what angle do rays escaping from an underwater lamp strike the surface, and what does that set?",
+  "d": [
+   "Radius of the disc = 2.0 × sin 48.8° = 2.0 × 0.75 = 1.50 m.",
+   "Radius of the disc = 2.0 ÷ tan 48.8° = 2.0 ÷ 1.14 = 1.75 m.",
+   "Radius of the disc = 2.0 ÷ sin 48.8° = 2.0 ÷ 0.75 = 2.67 m."
+  ]
+ },
+ "phy13-s1.10.4": {
+  "q": "A diver in the same pool sees a circular window which is the lamp's disc of light, reversed. How does its size compare with the disc?",
+  "a": "It is the same size as the disc.",
+  "d": [
+   "It is a wider disc than the lamp's.",
+   "It is a smaller disc than the lamp's.",
+   "It is twice the size of the disc."
+  ]
+ },
+ "phy13-s1.10.b": {
+  "q": "Relative to C, at what angle do rays escaping from an underwater lamp strike the surface, and what does that set?",
   "a": "The rays that escape from a lamp under water all strike the surface at less than C, which sets the size of the bright disc.",
-  "d": ["The rays that escape from a lamp under water all strike the surface at less than C, which sets the brightness of the bright disc.",
-        "The rays that escape from a lamp under water all strike the surface at more than C, which sets the size of the bright disc.",
-        "The rays that escape from a lamp under water all strike the surface at more than C, which sets the brightness of the bright disc."]},
-"phy13-s1.11.0": {"q": "In the investigation verifying the law of refraction, which variable is changed and how, and which one is measured?",
+  "d": [
+   "The rays that escape from a lamp under water all strike the surface at less than C, which sets the brightness of the bright disc.",
+   "The rays that escape from a lamp under water all strike the surface at more than C, which sets the size of the bright disc.",
+   "The rays that escape from a lamp under water all strike the surface at more than C, which sets the brightness of the bright disc."
+  ]
+ },
+ "phy13-s1.11.0": {
+  "q": "In the investigation verifying the law of refraction, which variable is changed and how, and which one is measured?",
   "a": "Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.",
-  "d": ["Independent variable: the angle of refraction r, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of incidence i.",
-        "Independent variable: the angle of incidence i, changed in steps, for example 70°, 75°, … 90°, and mainly near 90°. Dependent variable: the angle of refraction r.",
-        "Independent variable: the angle of refraction r, changed in steps, for example 70°, 75°, … 90°, and mainly near 90°. Dependent variable: the angle of incidence i."]},
-"phy13-s1.11.1": {"q": "Which quantities are kept controlled in the investigation verifying the law of refraction?",
+  "d": [
+   "Independent variable: the angle of refraction r, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of incidence i.",
+   "Independent variable: the angle of incidence i, changed in steps, for example 70°, 75°, … 90°, and mainly near 90°. Dependent variable: the angle of refraction r.",
+   "Independent variable: the angle of refraction r, changed in steps, for example 70°, 75°, … 90°, and mainly near 90°. Dependent variable: the angle of incidence i."
+  ]
+ },
+ "phy13-s1.11.1": {
+  "q": "Which quantities are kept controlled in the investigation verifying the law of refraction?",
   "a": "Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).",
-  "d": ["Controlled: the block (the same material and colour of light), the angle of incidence, and the wavelength (the same ray box or laser).",
-        "Controlled: the block (the same material and colour of light), the point of incidence, and the angle of refraction (the same protractor).",
-        "Controlled: the block (the same material and colour of light), the angle of incidence, and the angle of refraction (the same protractor)."]},
-"phy13-s1.11.3": {"q": "What are the first two steps of the investigation verifying the law of refraction?",
+  "d": [
+   "Controlled: the block (the same material and colour of light), the angle of incidence, and the wavelength (the same ray box or laser).",
+   "Controlled: the block (the same material and colour of light), the point of incidence, and the angle of refraction (the same protractor).",
+   "Controlled: the block (the same material and colour of light), the angle of incidence, and the angle of refraction (the same protractor)."
+  ]
+ },
+ "phy13-s1.11.3": {
+  "q": "What are the first two steps of the investigation verifying the law of refraction?",
   "a": "1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
-  "d": ["1. Place the block on the paper and draw round it. 2. Draw the normal at one corner of the block and mark the point of incidence.",
-        "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
-        "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at one corner of the block and mark the point of incidence."]},
-"phy13-s1.11.6": {"q": "In step 7 of the refraction investigation, how many values of i are used, how is n tabulated, and what is the safety point?",
+  "d": [
+   "1. Place the block on the paper and draw round it. 2. Draw the normal at one corner of the block and mark the point of incidence.",
+   "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
+   "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at one corner of the block and mark the point of incidence."
+  ]
+ },
+ "phy13-s1.11.6": {
+  "q": "In step 7 of the refraction investigation, how many values of i are used, how is n tabulated, and what is the safety point?",
   "a": "Repeat for at least six values of i, with n = sin i / sin r in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
-  "d": ["Repeat for at least three values of i, with n = sin r / sin i in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
-        "Repeat for at least three values of i, with n = sin i / sin r in the table. Safety: a glass block gets hot, and never look into a laser beam.",
-        "Repeat for at least six values of i, with n = sin r / sin i in the table. Safety: a glass block gets hot, and never look into a laser beam."]},
-"phy13-s1.11.b": {"q": "What is the aim of the investigation verifying the law of refraction for light going from air into a block?",
+  "d": [
+   "Repeat for at least three values of i, with n = sin r / sin i in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
+   "Repeat for at least three values of i, with n = sin i / sin r in the table. Safety: a glass block gets hot, and never look into a laser beam.",
+   "Repeat for at least six values of i, with n = sin r / sin i in the table. Safety: a glass block gets hot, and never look into a laser beam."
+  ]
+ },
+ "phy13-s1.11.b": {
+  "q": "What is the aim of the investigation verifying the law of refraction for light going from air into a block?",
   "a": "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.",
-  "d": ["To test whether i is proportional to r for light going from air into a transparent block, and to find n for the block's material.",
-        "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find the wavelength of the light.",
-        "To test whether i is proportional to r for light going from air into a transparent block, and to find the wavelength of the light."]},
-"phy13-s1.12.0": {"q": "For the refraction results, how is the graph of sin i against sin r plotted, what does it verify, and what is its gradient?",
+  "d": [
+   "To test whether i is proportional to r for light going from air into a transparent block, and to find n for the block's material.",
+   "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find the critical angle of the block's material.",
+   "To test whether i is proportional to r for light going from air into a transparent block, and to find the critical angle of the block's material."
+  ]
+ },
+ "phy13-s1.12.0": {
+  "q": "For the refraction results, how is the graph of sin i against sin r plotted, what does it verify, and what is its gradient?",
   "a": "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying sin i ∝ sin r. The gradient is n.",
-  "d": ["Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying sin i ∝ sin r. The gradient is 1/n.",
-        "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is n.",
-        "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is 1/n."]},
-"phy13-s1.12.2": {"q": "In the sample refraction data, what are the values of sin r for r = 10°, 19°, 28°, 35°, 39°, 41°?",
+  "d": [
+   "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying sin i ∝ sin r. The gradient is 1/n.",
+   "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is n.",
+   "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is 1/n."
+  ]
+ },
+ "phy13-s1.12.2": {
+  "q": "In the sample refraction data, what are the values of sin r for r = 10°, 19°, 28°, 35°, 39°, 41°?",
   "a": "sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.",
-  "d": ["sin r = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985.",
-        "sin r = 0.985, 0.946, 0.883, 0.819, 0.777, 0.755.",
-        "sin r = 0.176, 0.344, 0.532, 0.700, 0.810, 0.869."]},
-"phy13-s1.12.3": {"q": "In the sample data, how is the gradient of the sin i against sin r line found from its end points, and what is it?",
+  "d": [
+   "sin r = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985.",
+   "sin r = 0.985, 0.946, 0.883, 0.819, 0.777, 0.755.",
+   "sin r = 0.176, 0.344, 0.532, 0.700, 0.810, 0.869."
+  ]
+ },
+ "phy13-s1.12.3": {
+  "q": "Sin i against sin r is plotted for sample data whose end points are sin i = 0.259 with sin r = 0.174, and sin i = 0.985 with sin r = 0.656. How is the gradient of the straight line found from these end points, and what is it?",
   "a": "(0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.",
-  "d": ["(0.656 − 0.174) ÷ (0.985 − 0.259) = 0.482 ÷ 0.726 = 0.66.",
-        "(0.985 − 0.174) ÷ (0.656 − 0.259) = 0.811 ÷ 0.397 = 2.04.",
-        "(0.985 − 0.259) × (0.656 − 0.174) = 0.726 × 0.482 = 0.35."]},
-"phy13-s1.12.b": {"q": "For the refraction results, which feature of the straight-line graph gives which quantity, and what else does the graph show?",
+  "d": [
+   "(0.656 − 0.174) ÷ (0.985 − 0.259) = 0.482 ÷ 0.726 = 0.66.",
+   "(0.985 − 0.174) ÷ (0.656 − 0.259) = 0.811 ÷ 0.397 = 2.04.",
+   "(0.985 − 0.259) ÷ (0.656 + 0.174) = 0.726 ÷ 0.830 = 0.87."
+  ]
+ },
+ "phy13-s1.12.b": {
+  "q": "For the refraction results, which feature of the straight-line graph gives which quantity, and what else does the graph show?",
   "a": "The right graph gives a straight line, whose gradient gives n and which shows whether the model holds.",
-  "d": ["The right graph gives a straight line, whose intercept gives n and which shows whether the model holds.",
-        "The right graph gives a straight line, whose gradient gives the critical angle and which shows whether the model holds.",
-        "The right graph gives a straight line, whose intercept gives the critical angle and which shows whether the model holds."]},
-"phy13-s1.13.0": {"q": "What apparatus is used in the investigation of the critical angle and total internal reflection?",
-  "a": "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
-  "d": ["Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a protractor.",
-        "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a ruler.",
-        "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a ruler."]},
-"phy13-s1.13.1": {"q": "In step 1 of the critical angle investigation, how is the block placed and what is marked on the paper?",
+  "d": [
+   "The right graph gives a straight line, whose intercept gives n and which shows whether the model holds.",
+   "The right graph gives a straight line, whose gradient gives the critical angle and which shows whether the model holds.",
+   "The right graph gives a straight line, whose intercept gives the critical angle and which shows whether the model holds."
+  ]
+ },
+ "phy13-s1.13.0": {
+  "q": "Besides a ray box with a single slit (or a laser) and a sheet of paper, what apparatus is used in the investigation of the critical angle and total internal reflection?",
+  "a": "A semicircular (D-shaped) glass or Perspex block and a protractor.",
+  "d": [
+   "A rectangular (brick-shaped) glass or Perspex block and a protractor.",
+   "A semicircular (D-shaped) glass or Perspex block and a ruler.",
+   "A rectangular (brick-shaped) glass or Perspex block and a ruler."
+  ]
+ },
+ "phy13-s1.13.1": {
+  "q": "In step 1 of the critical angle investigation, how is the block placed and what is marked on the paper?",
   "a": "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the flat face and the normal there.",
-  "d": ["Place the block on paper with its curved face towards you, draw round it, and mark the centre of the flat face and the normal there.",
-        "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the curved face and the normal there.",
-        "Place the block on paper with its curved face towards you, draw round it, and mark the centre of the curved face and the normal there."]},
-"phy13-s1.13.2": {"q": "In step 2 of the critical angle investigation, how is the narrow ray sent in, and what happens at the curved surface?",
+  "d": [
+   "Place the block on paper with its curved face towards you, draw round it, and mark the centre of the flat face and the normal there.",
+   "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the curved face and the normal there.",
+   "Place the block on paper with its curved face towards you, draw round it, and mark the centre of the curved face and the normal there."
+  ]
+ },
+ "phy13-s1.13.2": {
+  "q": "In step 2 of the critical angle investigation, how is the narrow ray sent in, and what happens at the curved surface?",
   "a": "Send a narrow ray along a radius towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
-  "d": ["Send a narrow ray along a chord towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
-        "Send a narrow ray along a radius towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
-        "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there."]},
-"phy13-s1.13.3": {"q": "In step 3 of the critical angle investigation, how is i changed at the flat face, and until what happens?",
-  "a": "Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
-  "d": ["Decrease the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
-        "Increase the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°).",
-        "Decrease the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°)."]},
-"phy13-s1.13.4": {"q": "In step 4 of the critical angle investigation, which angle is measured after removing the block, and what is it?",
+  "d": [
+   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
+   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent away from the normal there.",
+   "Send a narrow ray along a radius towards the centre of the flat face; it enters the curved surface along the normal and is reflected straight back there."
+  ]
+ },
+ "phy13-s1.13.3": {
+  "q": "In step 3 of the critical angle investigation, the angle of incidence i at the flat face is increased. Until what happens?",
+  "a": "The refracted ray just skims along the flat face (r = 90°).",
+  "d": [
+   "The refracted ray just travels along the normal (r = 0°).",
+   "The refracted ray just skims along the curved face (r = 90°).",
+   "The refracted ray just reaches the curved face (r = 0°)."
+  ]
+ },
+ "phy13-s1.13.4": {
+  "q": "In step 4 of the critical angle investigation, which angle is measured after removing the block, and what is it?",
   "a": "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.",
-  "d": ["Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is C.",
-        "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is the angle of refraction.",
-        "Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is the angle of refraction."]}
+  "d": [
+   "Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is C.",
+   "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is the angle of refraction.",
+   "Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is the angle of refraction."
+  ]
+ }
 }

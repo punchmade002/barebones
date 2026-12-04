@@ -76,7 +76,7 @@ def check(q):
     a, d = q.get("a", ""), q.get("d", [])
     if not isinstance(d, list) or len(d) != 3 or not all(isinstance(x, str) and x.strip() for x in d):
         return errs + ["need 3 distractors"]
-    norm = lambda s: re.sub(r"\W+", " ", s.lower()).strip()
+    norm = lambda s: re.sub(r"[^\w+−=<>×÷]+", " ", s.lower()).strip()  # keep maths signs: (1 − x) ≠ (1 + x)
     if len({norm(x) for x in [a, *d]}) < 4:
         errs.append("duplicate option")
     for x in d:  # same structure: lengths stay close, so length doesn't give the answer away

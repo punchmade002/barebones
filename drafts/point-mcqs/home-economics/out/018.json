@@ -1,127 +1,227 @@
 {
-"hom-food-additives-s2.6.2": {"q": "What must claims such as low fat or high in fibre be, and which EU regulation sets the rules for nutrition and health claims?",
- "a": "They must be accurate and not misleading, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1924/2006.",
- "d": ["They must be accurate and not misleading, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1169/2011.",
-       "They must be approved by an inspector before sale, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1924/2006.",
-       "They must be approved by an inspector before sale, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1169/2011."]},
-"hom-food-additives-s2.6.3": {"q": "Why must shoppers read the full nutrition declaration even when a pack says low fat?",
- "a": "Low fat does not necessarily mean low sugar, salt or energy, so the full declaration must be read.",
- "d": ["Low fat usually means low sugar, salt and energy as well, so the full declaration can be skipped.",
-       "Low fat does not necessarily mean low sugar, salt or energy, so only the front-of-pack claim must be read.",
-       "Low fat usually means low sugar, salt and energy as well, so only the front-of-pack claim must be read."]},
-"hom-food-additives-s2.6.b": {"q": "What does the nutrition declaration let shoppers do, and how should claims on the front of a pack be treated?",
- "a": "It is a standard table that lets shoppers compare foods on the same terms; front-of-pack claims are separate and need careful reading.",
- "d": ["It is a standard table that lets shoppers compare foods on the same terms; front-of-pack claims are part of it and can be trusted.",
-       "It is a brand-designed panel that lets shoppers judge each food on its own terms; front-of-pack claims are separate and need careful reading.",
-       "It is a brand-designed panel that lets shoppers judge each food on its own terms; front-of-pack claims are part of it and can be trusted."]},
-"hom-food-additives-s2.7.0": {"q": "What do labels let consumers compare products on, rather than being guided by brand, pictures or health claims?",
- "a": "Energy, fat, sugar and salt, rather than being guided by brand, pictures or health claims.",
- "d": ["Price, pack size and shelf life, rather than being guided by brand, pictures or health claims.",
-       "Protein, calcium, iron and vitamins, rather than being guided by brand, pictures or health claims.",
-       "Additives, colourings, preservatives and packaging, rather than being guided by brand, pictures or health claims."]},
-"hom-food-additives-s2.7.1": {"q": "How can consumers following a low-salt, low-saturated-fat or high-fibre diet use a label to choose products?",
- "a": "They can select products by their declared nutrient values on the label.",
- "d": ["They can select products by their brand reputation and front-of-pack pictures.",
-       "They can select products by their use-by date and storage instructions.",
-       "They can select products by the manufacturer's details and the lot code."]},
-"hom-food-additives-s2.7.4": {"q": "What does the origin shown on a label let consumers do?",
- "a": "It lets consumers choose to buy Irish goods.",
- "d": ["It lets consumers choose to avoid allergens.",
-       "It lets consumers trace a faulty batch quickly.",
-       "It lets consumers compare energy and salt content."]},
-"hom-food-additives-s2.7.5": {"q": "What do the manufacturer's details and the lot code on a label support?",
- "a": "They support traceability and complaints.",
- "d": ["They support allergen warnings and special diets.",
-       "They support storage advice and reheating.",
-       "They support comparison of products and buying Irish."]},
-"hom-food-additives-s2.7.b": {"q": "What is a label to the consumer at the point of purchase, and what three things does it help shoppers do?",
- "a": "It is the consumer's main source of information; it helps shoppers choose, stay safe and avoid waste.",
- "d": ["It is the consumer's main source of information; it helps shoppers choose, save money and avoid queues.",
-       "It is a minor source of information behind advertising; it helps shoppers choose, stay safe and avoid waste.",
-       "It is a minor source of information behind advertising; it helps shoppers choose, save money and avoid queues."]},
-"hom-food-preservation-s2.0.4": {"q": "By roughly how much does water expand when it freezes, and why does that matter for liquids in containers?",
- "a": "About 9 per cent, so liquids need headspace, an empty gap at the top of the container.",
- "d": ["About 9 per cent, so liquids need filling to the brim, leaving no air at the top of the container.",
-       "About 19 per cent, so liquids need headspace, an empty gap at the top of the container.",
-       "About 19 per cent, so liquids need filling to the brim, leaving no air at the top of the container."]},
-"hom-food-preservation-s2.1.b": {"q": "What does the speed of freezing decide, and which type of freezing makes small ice crystals?",
- "a": "Speed decides crystal size, and crystal size decides how much damage the food suffers; quick freezing makes small crystals, slow freezing large ones.",
- "d": ["Speed decides crystal size, and crystal size decides how much damage the food suffers; slow freezing makes small crystals, quick freezing large ones.",
-       "Speed decides crystal size, and crystal size decides how long the food keeps; quick freezing makes small crystals, slow freezing large ones.",
-       "Speed decides crystal size, and crystal size decides how long the food keeps; slow freezing makes small crystals, quick freezing large ones."]},
-"hom-food-preservation-s3.5.2": {"q": "What is pectin, where is it mostly found in fruit, what does it form a gel with, and is it a preservative?",
- "a": "A natural gelling carbohydrate found in the skin and core of fruit; it forms a gel with sugar and acid as jam cools, and is not a preservative.",
- "d": ["A natural gelling carbohydrate found in the flesh and juice of fruit; it forms a gel with sugar and water as jam cools, and is also a preservative.",
-       "A natural gelling protein found in the skin and core of fruit; it forms a gel with sugar and water as jam cools, and is not a preservative.",
-       "A natural gelling protein found in the flesh and juice of fruit; it forms a gel with sugar and acid as jam cools, and is also a preservative."]},
-"hom-food-preservation-s9.0.1": {"q": "Which kinds of food can all be frozen at home, so a cook can store prepared dishes as well as raw ingredients?",
- "a": "Meat and fish, baked foods, soups, sauces and complete meals.",
- "d": ["Meat and fish, baked foods, soups, bananas and lettuce.",
-       "Meat and fish, melons, pears, soups and lettuce.",
-       "Bananas, melons, baked foods, sauces and complete meals."]},
-"hom-food-preservation-s9.0.2": {"q": "Which two foods do not freeze well at home, and why are they unsuitable?",
- "a": "Bananas and lettuce, because they turn soft and limp when thawed.",
- "d": ["Bananas and lettuce, because they turn hard and brittle when thawed.",
-       "Carrots and broccoli, because they turn soft and limp when thawed.",
-       "Carrots and broccoli, because they turn hard and brittle when thawed."]},
-"hom-food-preservation-s9.0.3": {"q": "Which two fruits, as well as bananas, also freeze poorly at home?",
- "a": "Melons and pears also freeze poorly.",
- "d": ["Apples and strawberries also freeze poorly.",
-       "Melons and apples also freeze poorly.",
-       "Pears and strawberries also freeze poorly."]},
-"hom-food-preservation-s9.0.4": {"q": "What is the principle of home freezing, and what happens to the water in the food?",
- "a": "Low temperature stops enzyme action and microbial growth, and the water in the food turns to ice, which micro-organisms cannot use.",
- "d": ["Low temperature stops enzyme action and microbial growth, and the water in the food is drawn out by osmosis, so micro-organisms cannot reach it.",
-       "Low temperature kills micro-organisms and destroys enzymes, and the water in the food turns to ice, which micro-organisms cannot use.",
-       "Low temperature kills micro-organisms and destroys enzymes, and the water in the food is drawn out by osmosis, so micro-organisms cannot reach it."]},
-"hom-food-preservation-s9.0.5": {"q": "How do quick freezing and slow freezing differ in the ice crystals they make and their effect on the food?",
- "a": "Quick freezing makes small ice crystals that protect the texture, whereas slow freezing makes the food softer.",
- "d": ["Slow freezing makes small ice crystals that protect the texture, whereas quick freezing makes the food softer.",
-       "Quick freezing makes small ice crystals that protect the texture, whereas slow freezing makes the food firmer.",
-       "Slow freezing makes small ice crystals that protect the texture, whereas quick freezing makes the food firmer."]},
-"hom-food-preservation-s9.0.b": {"q": "How does home freezing keep food, which food does it work best on, and does freezing improve poor food?",
- "a": "It keeps food by cold, working best on fresh, good-quality food frozen soon after it is harvested or bought; poor food comes out poor.",
- "d": ["It keeps food by cold, working best on fresh, good-quality food frozen soon after it is harvested or bought; freezing improves poor food.",
-       "It keeps food by cold, working best on fresh, good-quality food frozen after a few days in the fridge; poor food comes out poor.",
-       "It keeps food by cold, working best on fresh, good-quality food frozen after a few days in the fridge; freezing improves poor food."]},
-"hom-food-preservation-s9.1.0": {"q": "What is the first step in preparing vegetables for home freezing?",
- "a": "Choose fresh, young vegetables, wash them, then trim, peel and cut them into even pieces so they blanch evenly.",
- "d": ["Choose fresh, young vegetables, wash them, then trim and peel them but leave them whole so they keep their juices.",
-       "Choose large, mature vegetables, wash them, then trim, peel and cut them into even pieces so they blanch evenly.",
-       "Choose large, mature vegetables, wash them, then trim and peel them but leave them whole so they keep their juices."]},
-"hom-food-preservation-s9.1.1": {"q": "When blanching vegetables for the freezer, what are the pieces plunged into and for how long?",
- "a": "Plunge the pieces into boiling water for the recommended time for that vegetable.",
- "d": ["Plunge the pieces into boiling water for the same five minutes for every vegetable.",
-       "Plunge the pieces into simmering water for the recommended time for that vegetable.",
-       "Plunge the pieces into simmering water for the same five minutes for every vegetable."]},
-"hom-food-preservation-s9.1.2": {"q": "After blanching vegetables for freezing, how are the pieces cooled and for how long?",
- "a": "Transfer the pieces to ice-cold water for the same time as the blanching, which stops the cooking at once.",
- "d": ["Transfer the pieces to ice-cold water for half the time of the blanching, which stops the cooking at once.",
-       "Transfer the pieces to cold running tap water for the same time as the blanching, which stops the cooking at once.",
-       "Transfer the pieces to cold running tap water for half the time of the blanching, which stops the cooking at once."]},
-"hom-food-preservation-s9.1.3": {"q": "What is the last step when preparing blanched vegetables for freezing, and why is it done?",
- "a": "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that surface water does not form ice.",
- "d": ["Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the pieces keep their colour.",
-       "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the enzymes are inactivated.",
-       "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the pieces finish cooking evenly."]},
-"hom-food-preservation-s9.1.b": {"q": "What spoils vegetables in the freezer, and how does blanching, a key step, deal with it?",
- "a": "Enzymes keep working in the freezer and spoil colour, flavour and texture; a short scald in boiling water inactivates them.",
- "d": ["Enzymes keep working in the freezer and spoil colour, flavour and texture; a long boil until tender inactivates them.",
-       "Micro-organisms keep growing in the freezer and spoil colour, flavour and texture; a short scald in boiling water inactivates them.",
-       "Micro-organisms keep growing in the freezer and spoil colour, flavour and texture; a long boil until tender kills them."]},
-"hom-food-preservation-s9.2.0": {"q": "How should fruit be selected and prepared before home freezing, in terms of ripeness, washing and hulling?",
- "a": "Select sound, ripe fruit, wash it quickly, hull it and dry it.",
- "d": ["Select sound, ripe fruit, soak it for an hour, blanch it and dry it.",
-       "Select sound, slightly under-ripe fruit, wash it quickly, blanch it and dry it.",
-       "Select sound, slightly under-ripe fruit, soak it for an hour, hull it and dry it."]},
-"hom-food-preservation-s9.2.1": {"q": "How is fruit open-frozen, why is it done that way, and what happens afterwards?",
- "a": "Spread it in a single layer on a tray so the pieces do not stick together, then pack it in portions.",
- "d": ["Spread it in a single layer on a tray so the pieces do not stick together, then blanch it for two minutes.",
-       "Spread it in a single layer on a tray so the pieces freeze slowly and gently, then pack it in portions.",
-       "Spread it in a single layer on a tray so the pieces freeze slowly and gently, then blanch it for two minutes."]},
-"hom-food-preservation-s9.2.b": {"q": "Is fruit such as strawberries blanched before freezing, and what is the aim?",
- "a": "It is frozen without blanching, and the aim is to keep the pieces separate and whole.",
- "d": ["It is frozen without blanching, and the aim is to soften the pieces so they pack tightly.",
-       "It is blanched briefly before freezing, and the aim is to keep the pieces separate and whole.",
-       "It is blanched briefly before freezing, and the aim is to soften the pieces so they pack tightly."]}
+ "hom-food-additives-s2.6.2": {
+  "q": "What must claims such as low fat or high in fibre be, and which EU regulation sets the rules for nutrition and health claims?",
+  "a": "They must be accurate and not misleading, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1924/2006.",
+  "d": [
+   "They must be accurate and not misleading, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1169/2011.",
+   "They must be approved by an inspector before sale, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1924/2006.",
+   "They must be approved by an inspector before sale, and nutrition and health claims must meet the EU rules set by Regulation (EC) No 1169/2011."
+  ]
+ },
+ "hom-food-additives-s2.6.3": {
+  "q": "Why must shoppers read the full nutrition declaration even when a pack says low fat?",
+  "a": "Low fat does not necessarily mean low sugar, salt or energy, so the full declaration must be read.",
+  "d": [
+   "Low fat usually means low sugar, salt and energy as well, so the full declaration can be skipped.",
+   "Low fat does not necessarily mean low sugar, salt or energy, so the front-of-pack claim can be ignored.",
+   "Low fat usually means low sugar, salt and energy as well, so the front-of-pack claim can be ignored."
+  ]
+ },
+ "hom-food-additives-s2.6.b": {
+  "q": "What does the nutrition declaration let shoppers do, and how should claims on the front of a pack be treated?",
+  "a": "It is a standard table that lets shoppers compare foods on the same terms; front-of-pack claims are separate and need careful reading.",
+  "d": [
+   "It is a standard table that lets shoppers compare foods on the same terms; front-of-pack claims are part of it and can be trusted.",
+   "It is a brand-designed panel that lets shoppers judge each food on its own terms; front-of-pack claims are separate and need careful reading.",
+   "It is a brand-designed panel that lets shoppers judge each food on its own terms; front-of-pack claims are part of it and can be trusted."
+  ]
+ },
+ "hom-food-additives-s2.7.0": {
+  "q": "What do labels let consumers compare products on, rather than being guided by brand, pictures or health claims?",
+  "a": "Energy, fat, sugar and salt, rather than being guided by brand, pictures or health claims.",
+  "d": [
+   "Price, pack size and shelf life, rather than being guided by brand, pictures or health claims.",
+   "Protein, calcium, iron and vitamins, rather than being guided by brand, pictures or health claims.",
+   "Additives, colourings, preservatives and packaging, rather than being guided by brand, pictures or health claims."
+  ]
+ },
+ "hom-food-additives-s2.7.1": {
+  "q": "How can consumers following a low-salt, low-saturated-fat or high-fibre diet use a label to choose products?",
+  "a": "They can select products by their declared nutrient values on the label.",
+  "d": [
+   "They can select products by their front-of-pack health claims on the label.",
+   "They can select products by their brand name and pictures on the label.",
+   "They can select products by their allergen emphasis in the ingredients list."
+  ]
+ },
+ "hom-food-additives-s2.7.4": {
+  "q": "What does the origin shown on a label let consumers do?",
+  "a": "It lets consumers choose to buy Irish goods.",
+  "d": [
+   "It lets consumers choose to avoid Irish goods.",
+   "It lets consumers choose to buy cheaper goods.",
+   "It lets consumers choose to buy foreign goods."
+  ]
+ },
+ "hom-food-additives-s2.7.5": {
+  "q": "What do the manufacturer's details and the lot code on a label support?",
+  "a": "They support traceability and complaints.",
+  "d": [
+   "They support traceability and brand loyalty.",
+   "They support advertising and complaints.",
+   "They support advertising and brand loyalty."
+  ]
+ },
+ "hom-food-additives-s2.7.b": {
+  "q": "What is a label for the consumer at the point of purchase, which helps shoppers choose, stay safe and avoid waste?",
+  "a": "It is the consumer's main source of information.",
+  "d": [
+   "It is a minor source of information behind advertising.",
+   "It is the retailer's main source of information.",
+   "It is a minor source of information behind the shelf price."
+  ]
+ },
+ "hom-food-preservation-s2.0.4": {
+  "q": "By roughly how much does water expand when it freezes, and why does that matter for liquids in containers?",
+  "a": "About 9 per cent, so liquids need headspace, an empty gap at the top of the container.",
+  "d": [
+   "About 9 per cent, so liquids need filling to the brim, leaving no air at the top of the container.",
+   "About 19 per cent, so liquids need headspace, an empty gap at the top of the container.",
+   "About 19 per cent, so liquids need filling to the brim, leaving no air at the top of the container."
+  ]
+ },
+ "hom-food-preservation-s2.1.b": {
+  "q": "What does the speed of freezing decide, and which type of freezing makes small ice crystals?",
+  "a": "Speed decides crystal size, and crystal size decides how much damage the food suffers; quick freezing makes small crystals, slow freezing large ones.",
+  "d": [
+   "Speed decides crystal size, and crystal size decides how much damage the food suffers; slow freezing makes small crystals, quick freezing large ones.",
+   "Speed decides crystal size, and crystal size decides how long the food keeps; quick freezing makes small crystals, slow freezing large ones.",
+   "Speed decides crystal size, and crystal size decides how long the food keeps; slow freezing makes small crystals, quick freezing large ones."
+  ]
+ },
+ "hom-food-preservation-s3.5.2": {
+  "q": "What is pectin, where is it mostly found in fruit, what does it form a gel with, and is it a preservative?",
+  "a": "A natural gelling carbohydrate found in the skin and core of fruit; it forms a gel with sugar and acid as jam cools, and is not a preservative.",
+  "d": [
+   "A natural gelling carbohydrate found in the flesh and juice of fruit; it forms a gel with sugar and water as jam cools, and is also a preservative.",
+   "A natural gelling protein found in the skin and core of fruit; it forms a gel with sugar and water as jam cools, and is not a preservative.",
+   "A natural gelling protein found in the flesh and juice of fruit; it forms a gel with sugar and acid as jam cools, and is also a preservative."
+  ]
+ },
+ "hom-food-preservation-s9.0.1": {
+  "q": "Which kinds of food can all be frozen at home, so a cook can store prepared dishes as well as raw ingredients?",
+  "a": "Meat and fish, baked foods, soups, sauces and complete meals.",
+  "d": [
+   "Meat and fish, baked foods, soups, bananas and lettuce.",
+   "Meat and fish, melons, pears, soups and lettuce.",
+   "Bananas, melons, baked foods, sauces and complete meals."
+  ]
+ },
+ "hom-food-preservation-s9.0.2": {
+  "q": "Which two foods do not freeze well at home, because they turn soft and limp when thawed?",
+  "a": "Bananas and lettuce.",
+  "d": [
+   "Carrots and broccoli.",
+   "Peas and carrots.",
+   "Carrots and beans."
+  ]
+ },
+ "hom-food-preservation-s9.0.3": {
+  "q": "Which two fruits, as well as bananas, also freeze poorly at home?",
+  "a": "Melons and pears also freeze poorly.",
+  "d": [
+   "Apples and strawberries also freeze poorly.",
+   "Melons and apples also freeze poorly.",
+   "Pears and strawberries also freeze poorly."
+  ]
+ },
+ "hom-food-preservation-s9.0.4": {
+  "q": "What is the principle of home freezing, and what happens to the water in the food?",
+  "a": "Low temperature stops enzyme action and microbial growth, and the water in the food turns to ice, which micro-organisms cannot use.",
+  "d": [
+   "Low temperature stops enzyme action and microbial growth, and the water in the food is drawn out by osmosis, so micro-organisms cannot reach it.",
+   "Low temperature kills micro-organisms and destroys enzymes, and the water in the food turns to ice, which micro-organisms cannot use.",
+   "Low temperature kills micro-organisms and destroys enzymes, and the water in the food is drawn out by osmosis, so micro-organisms cannot reach it."
+  ]
+ },
+ "hom-food-preservation-s9.0.5": {
+  "q": "How do quick freezing and slow freezing differ in the ice crystals they make and their effect on the food?",
+  "a": "Quick freezing makes small ice crystals that protect the texture, whereas slow freezing makes the food softer.",
+  "d": [
+   "Slow freezing makes small ice crystals that protect the texture, whereas quick freezing makes the food softer.",
+   "Quick freezing makes small ice crystals that protect the texture, whereas slow freezing makes the food firmer.",
+   "Slow freezing makes small ice crystals that protect the texture, whereas quick freezing makes the food firmer."
+  ]
+ },
+ "hom-food-preservation-s9.0.b": {
+  "q": "How does home freezing keep food, which food does it work best on, and does freezing improve poor food?",
+  "a": "It keeps food by cold, working best on fresh, good-quality food frozen soon after it is harvested or bought; poor food comes out poor.",
+  "d": [
+   "It keeps food by cold, working best on fresh, good-quality food frozen soon after it is harvested or bought; freezing improves poor food.",
+   "It keeps food by cold, working best on fresh, good-quality food frozen a week or more after it is harvested or bought; poor food comes out poor.",
+   "It keeps food by cold, working best on fresh, good-quality food frozen a week or more after it is harvested or bought; freezing improves poor food."
+  ]
+ },
+ "hom-food-preservation-s9.1.0": {
+  "q": "What is the first step in preparing vegetables for home freezing?",
+  "a": "Choose fresh, young vegetables, wash them, then trim, peel and cut them into even pieces so they blanch evenly.",
+  "d": [
+   "Choose fresh, young vegetables, wash them, then trim and peel them but leave them whole so they keep their juices.",
+   "Choose large, mature vegetables, wash them, then trim, peel and cut them into even pieces so they blanch evenly.",
+   "Choose large, mature vegetables, wash them, then trim and peel them but leave them whole so they keep their juices."
+  ]
+ },
+ "hom-food-preservation-s9.1.1": {
+  "q": "When blanching vegetables for the freezer, what are the pieces plunged into and for how long?",
+  "a": "Plunge the pieces into boiling water for the recommended time for that vegetable.",
+  "d": [
+   "Plunge the pieces into boiling water for the same five minutes for every vegetable.",
+   "Plunge the pieces into simmering water for the recommended time for that vegetable.",
+   "Plunge the pieces into simmering water for the same five minutes for every vegetable."
+  ]
+ },
+ "hom-food-preservation-s9.1.2": {
+  "q": "After blanching vegetables for freezing, how are the pieces cooled and for how long?",
+  "a": "Transfer the pieces to ice-cold water for the same time as the blanching, which stops the cooking at once.",
+  "d": [
+   "Transfer the pieces to ice-cold water for half the time of the blanching, which stops the cooking at once.",
+   "Transfer the pieces to cold running tap water for the same time as the blanching, which stops the cooking at once.",
+   "Transfer the pieces to cold running tap water for half the time of the blanching, which stops the cooking at once."
+  ]
+ },
+ "hom-food-preservation-s9.1.3": {
+  "q": "What is the last step when preparing blanched vegetables for freezing, and why is it done?",
+  "a": "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that surface water does not form ice.",
+  "d": [
+   "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the pieces keep their colour.",
+   "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the enzymes are inactivated.",
+   "Drain thoroughly and dry the pieces on absorbent paper or a clean tea towel, so that the pieces finish cooking evenly."
+  ]
+ },
+ "hom-food-preservation-s9.1.b": {
+  "q": "What spoils vegetables in the freezer, and how does blanching, a key step, deal with it?",
+  "a": "Enzymes keep working in the freezer and spoil colour, flavour and texture; a short scald in boiling water inactivates them.",
+  "d": [
+   "Enzymes keep working in the freezer and spoil colour, flavour and texture; a long boil until tender inactivates them.",
+   "Micro-organisms keep growing in the freezer and spoil colour, flavour and texture; a short scald in boiling water inactivates them.",
+   "Micro-organisms keep growing in the freezer and spoil colour, flavour and texture; a long boil until tender kills them."
+  ]
+ },
+ "hom-food-preservation-s9.2.0": {
+  "q": "How should fruit be selected and prepared before home freezing, in terms of ripeness, washing and hulling?",
+  "a": "Select sound, ripe fruit, wash it quickly, hull it and dry it.",
+  "d": [
+   "Select sound, ripe fruit, soak it for an hour, blanch it and dry it.",
+   "Select sound, slightly under-ripe fruit, wash it quickly, blanch it and dry it.",
+   "Select sound, slightly under-ripe fruit, soak it for an hour, hull it and dry it."
+  ]
+ },
+ "hom-food-preservation-s9.2.1": {
+  "q": "How is fruit open-frozen, why is it done that way, and what happens afterwards?",
+  "a": "Spread it in a single layer on a tray so the pieces do not stick together, then pack it in portions.",
+  "d": [
+   "Spread it in a single layer on a tray so the pieces do not stick together, then blanch it for two minutes.",
+   "Spread it in a single layer on a tray so the pieces freeze slowly and gently, then pack it in portions.",
+   "Spread it in a single layer on a tray so the pieces freeze slowly and gently, then blanch it for two minutes."
+  ]
+ },
+ "hom-food-preservation-s9.2.b": {
+  "q": "Is fruit such as strawberries blanched before freezing, and what is the aim?",
+  "a": "It is frozen without blanching, and the aim is to keep the pieces separate and whole.",
+  "d": [
+   "It is frozen without blanching, and the aim is to soften the pieces so they pack tightly.",
+   "It is blanched briefly before freezing, and the aim is to keep the pieces separate and whole.",
+   "It is blanched briefly before freezing, and the aim is to soften the pieces so they pack tightly."
+  ]
+ }
 }

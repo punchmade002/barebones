@@ -3,17 +3,17 @@
   "q": "In recognising bias, what does confirmation bias involve?",
   "a": "Favouring evidence that fits what you already believe about the topic.",
   "d": [
-   "Using a sample that is not representative of the whole group.",
-   "Letting those who paid for the work shape what is reported.",
-   "Favouring evidence that comes from the source you read most recently."
+   "Trusting evidence that comes from the most famous source on the topic.",
+   "Accepting results without checking how the data were measured.",
+   "Recording the results that come from the newest study available."
   ]
  },
  "phy1-s1.7.3": {
   "q": "In recognising bias, what does sampling bias involve?",
-  "a": "Using a sample that is not representative of the whole group.",
+  "a": "Using a subset that is not representative of the whole group.",
   "d": [
    "Letting a sponsor who gains from the result shape what is reported.",
-   "Choosing only the results that support the view you hold.",
+   "Choosing the results that support the view you already hold.",
    "Drawing a graph whose scale exaggerates the change in the data."
   ]
  },
@@ -39,45 +39,45 @@
   "q": "What does bias do to evidence?",
   "a": "It bends the evidence towards a conclusion that was chosen in advance.",
   "d": [
-   "It bends the evidence towards a conclusion that follows from the data collected.",
    "It weakens the evidence until no firm conclusion can be drawn at all.",
-   "It removes the evidence that is hard to measure from the final record."
+   "It makes the evidence more precise than the measurements can support.",
+   "It adds random errors so that the results vary from one repeat to the next."
   ]
  },
  "phy1-s1.8.0": {
-  "q": "When evaluating a media-based argument about science, what steps should you take?",
-  "a": "Separate the claim from the evidence, check the evidence really supports the claim, and check the original source if one is named.",
+  "q": "When evaluating a media-based argument about science, what should you do with the claim and the evidence, and what should you check if a source is named?",
+  "a": "Separate the claim from the evidence, check whether the evidence really supports the claim, and check the original source.",
   "d": [
-   "Separate the claim from the evidence, check the evidence really supports the claim, and trust the source if one is named.",
-   "Combine the claim and evidence into one summary, check the evidence really supports the claim, and check the original source if one is named.",
-   "Combine the claim and evidence into one summary, check the evidence really supports the claim, and trust the source if one is named."
+   "Combine the claim and the evidence into one summary, check whether the evidence really supports the claim, and check the original source.",
+   "Separate the claim from the evidence, take the evidence as given without checking it, and check the original source.",
+   "Combine the claim and the evidence into one summary, take the evidence as given without checking it, and check the original source."
   ]
  },
  "phy1-s1.8.1": {
   "q": "Which four warning signs should you look for when checking a media argument about science?",
   "a": "Correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given without context.",
   "d": [
-   "Causation presented as correlation, an unrepresentative sample, a missing comparison, and a number given without context.",
-   "Correlation presented as cause, an oversized sample, a missing comparison, and a number given without context.",
-   "Causation presented as correlation, an oversized sample, a missing comparison, and a number given without context."
+   "Correlation presented as cause, a representative sample, a missing comparison, and a number given without context.",
+   "Correlation presented as cause, an unrepresentative sample, a clear comparison, and a number given without context.",
+   "Correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given with its context."
   ]
  },
  "phy1-s1.8.2": {
-  "q": "Why does a pair of quantities rising together not settle cause and effect, and what is needed?",
-  "a": "Two quantities rising together does not show that one causes the other; a controlled experiment or a mechanism is needed.",
+  "q": "Two quantities rising together does not show that one causes the other. What is needed to show that it does?",
+  "a": "A controlled experiment or a mechanism.",
   "d": [
-   "Two quantities rising together does not show that one causes the other; a larger sample or a trend line is needed.",
-   "Two quantities rising together does not show that they are related; a controlled experiment or a mechanism is needed.",
-   "Two quantities rising together does not show that they are related; a larger sample or a trend line is needed."
+   "A larger sample or a trend line.",
+   "A larger sample or a bar chart.",
+   "A longer timescale or a trend line."
   ]
  },
  "phy1-s1.8.3": {
-  "q": "How can headlines and 'scientists say' mislead, and where are the limits of the evidence often stated?",
-  "a": "They can overstate the evidence; the original paper often states the limits.",
+  "q": "Headlines and 'scientists say' can overstate the evidence, so where are the limits of that evidence often stated?",
+  "a": "The original paper often states them in full.",
   "d": [
-   "They can overstate the evidence; the press release often states the limits.",
-   "They can understate the evidence; the original paper often states the limits.",
-   "They can understate the evidence; the press release often states the limits."
+   "The headline often states them in full.",
+   "'Scientists say' often states them in full.",
+   "The advert often states them in full."
   ]
  },
  "phy1-s1.8.4": {
@@ -93,21 +93,21 @@
   "skip": true
  },
  "phy1-s1.8.7": {
-  "q": "A site claims houses with solar panels use 40% less electricity. Which two further questions should you ask?",
+  "q": "A site claims houses with solar panels use 40% less electricity. Which two questions should you ask about this claim?",
   "a": "Whether the houses were otherwise similar, and whether the figure was measured or estimated.",
   "d": [
-   "Whether the panels were all made by one company, and whether the figure was measured or estimated.",
-   "Whether the houses were otherwise similar, and whether the figure was quoted in kilowatt-hours or euro.",
-   "Whether the panels were all made by one company, and whether the figure was quoted in kilowatt-hours or euro."
+   "Whether the houses were otherwise different, and whether the figure was measured or estimated.",
+   "Whether the houses were otherwise similar, and whether the figure was measured or invented.",
+   "Whether the houses were otherwise different, and whether the figure was measured or invented."
   ]
  },
  "phy1-s1.8.b": {
   "q": "What does taking a media claim about science apart into claim and evidence show?",
   "a": "Whether the argument in the story or advert holds up.",
   "d": [
-   "Whether the story or advert was written by a qualified scientist.",
-   "Whether the claim in the story or advert will be widely shared.",
-   "Whether the story or advert is recent enough to be reliable."
+   "Whether the headline in the story or advert is accurate.",
+   "Whether the story or advert has been peer reviewed.",
+   "Whether the story or advert quotes a qualified scientist."
   ]
  },
  "phy1-s1.9.0": {
@@ -151,17 +151,17 @@
   "a": "A clear claim, evidence, balance and references; balance means including a drawback or limit, not only the benefits.",
   "d": [
    "A clear claim, evidence, balance and a glossary; balance means including a drawback or limit, not only the benefits.",
-   "A clear claim, evidence, balance and references; balance means including a second example, not only the first one.",
-   "A clear claim, evidence, balance and a glossary; balance means including a second example, not only the first one."
+   "A clear claim, evidence, balance and references; balance means giving each side of the argument the same length.",
+   "A clear claim, evidence, balance and a glossary; balance means giving each side of the argument the same length."
   ]
  },
  "phy1-s1.9.b": {
   "q": "What should a good answer about a scientist's contribution cover?",
   "a": "The work done and the consequences, both good and bad.",
   "d": [
-   "The work done and the consequences, but only the good.",
    "The life story and the consequences, both good and bad.",
-   "The life story and the consequences, but only the good."
+   "The work done and the consequences for their own career.",
+   "The life story and the consequences for their own career."
   ]
  },
  "phy1-s1.10.0": {

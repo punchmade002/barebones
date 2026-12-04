@@ -1,227 +1,227 @@
 {
-"geo-aerial-photographs-s1.2.0": {
-"q": "Which clues identify an oblique aerial photograph rather than a vertical one?",
-"a": "Sides of buildings are visible, foreground features look larger than background ones, and a horizon or depth is shown.",
-"d": [
-"Sides of buildings are visible, the scale looks even across the picture, and it looks like a map.",
-"Only roofs are visible, foreground features look larger than background ones, and it looks like a map.",
-"Only roofs are visible, the scale looks even across the picture, and a horizon or depth is shown."
-]
-},
-"geo-aerial-photographs-s1.3.0": {
-"q": "Which three strips run across an oblique photograph in the nine-area grid, and what do they divide it into?",
-"a": "Left, centre and right, so every feature falls in one of three columns.",
-"d": [
-"Left, centre and right, so every feature falls in one of three rows.",
-"Foreground, middleground and background, so every feature falls in one of three columns.",
-"Foreground, middleground and background, so every feature falls in one of three rows."
-]
-},
-"geo-aerial-photographs-s1.3.1": {
-"q": "Name the three strips running into an oblique photograph, from bottom to top, with their distance from the camera.",
-"a": "Foreground at the bottom, nearest the camera; middleground in the centre; background at the top, furthest from the camera.",
-"d": [
-"Background at the bottom, nearest the camera; middleground in the centre; foreground at the top, furthest from the camera.",
-"Foreground at the bottom, furthest from the camera; middleground in the centre; background at the top, nearest the camera.",
-"Background at the bottom, furthest from the camera; middleground in the centre; foreground at the top, nearest the camera."
-]
-},
-"geo-aerial-photographs-s1.3.2": {
-"q": "In nine-area location notation, which term comes first, and what must be correct to score?",
-"a": "Give the across-term first, then the depth term, for example centre middleground; both parts must be correct to score.",
-"d": [
-"Give the across-term first, then the depth term, for example centre middleground; a correct across-term alone scores half marks.",
-"Give the depth term first, then the across-term, for example middleground centre; both parts must be correct to score.",
-"Give the depth term first, then the across-term, for example middleground centre; a correct depth term alone scores half marks."
-]
-},
-"geo-aerial-photographs-s1.3.4": {
-"q": "What is the method for placing a feature using the nine-area grid on a photograph?",
-"a": "Draw the grid lightly in pencil, or fold the picture into thirds in your head, find the feature, then state its zone.",
-"d": [
-"Draw the grid lightly in pencil, or fold the picture into quarters in your head, find the feature, then state its zone.",
-"Draw the grid firmly in pen, or fold the picture into thirds in your head, find the feature, then state its zone.",
-"Draw the grid firmly in pen, or fold the picture into quarters in your head, find the feature, then state its zone."
-]
-},
-"geo-aerial-photographs-s1.3.5": {
-"q": "Besides naming where a feature is, what two other tasks does the nine-area method answer?",
-"a": "Judging true or false statements about what lies in a zone, and matching cropped sections of the photo to zones.",
-"d": [
-"Judging true or false statements about what lies in a zone, and calculating the scale of the photo from its zones.",
-"Measuring the distance between features in different zones, and matching cropped sections of the photo to zones.",
-"Measuring the distance between features in different zones, and calculating the scale of the photo from its zones."
-]
-},
-"geo-aerial-photographs-s1.7.3": {
-"q": "How do you tell a sports pitch from a running track on an aerial photograph?",
-"a": "Sports pitch: a rectangle with lines and goalposts. Running track: an oval with lanes.",
-"d": [
-"Sports pitch: a rectangle with lanes. Running track: an oval with lines and goalposts.",
-"Sports pitch: an oval with lines and goalposts. Running track: a rectangle with lanes.",
-"Sports pitch: an oval with lanes. Running track: a rectangle with lines and goalposts."
-]
-},
-"geo-aerial-photographs-s1.10.0": {
-"q": "How do absolute and relative location differ when placing a feature seen on an aerial photograph?",
-"a": "Absolute location is a grid reference read from the OS map; relative location is a nine-area zone or a position beside other features.",
-"d": [
-"Absolute location is a grid reference read from the OS map; relative location is a distance measured from the edge of the photograph.",
-"Absolute location is a latitude and longitude read from the OS map; relative location is a nine-area zone or a position beside other features.",
-"Absolute location is a latitude and longitude read from the OS map; relative location is a distance measured from the edge of the photograph."
-]
-},
-"geo-aerial-photographs-s1.10.3": {
-"q": "How do you name a road or river seen on an aerial photograph, and which road letters carry numbers?",
-"a": "Trace it on the photograph, find the same route on the map, and read its number (N, R or M) or name from the map.",
-"d": [
-"Trace it on the photograph, find the same route on the map, and read its number (N, R or S) or name from the map.",
-"Trace it on the map, find the same route on the photograph, and read its number (N, R or M) or name from the photograph.",
-"Trace it on the map, find the same route on the photograph, and read its number (N, R or S) or name from the photograph."
-]
-},
-"geo-aerial-photographs-s1.14.0": {
-"q": "How should the frame of a sketch map be drawn?",
-"a": "Draw a frame with four ruled sides, the same shape as the photograph.",
-"d": [
-"Draw a frame with four freehand sides, the same shape as the photograph.",
-"Draw a frame with four ruled sides, a square rather than the photograph's shape.",
-"Draw a frame with four freehand sides, a square rather than the photograph's shape."
-]
-},
-"geo-aerial-photographs-s1.14.1": {
-"q": "What size does the exam usually ask a sketch map to be, and what share of the photograph's area is that?",
-"a": "Half the length and half the breadth, so the sketch has a quarter of the photograph's area.",
-"d": [
-"Half the length and half the breadth, so the sketch has half of the photograph's area.",
-"A third of the length and a third of the breadth, so the sketch has a quarter of the photograph's area.",
-"A third of the length and a third of the breadth, so the sketch has half of the photograph's area."
-]
-},
-"geo-aerial-photographs-s1.14.2": {
-"q": "What should you do before drawing the frame of a sketch map?",
-"a": "Measure the photograph and calculate the sketch size before drawing.",
-"d": [
-"Measure the photograph and estimate the sketch size by eye before drawing.",
-"Measure the answer page and calculate the sketch size before drawing.",
-"Measure the answer page and estimate the sketch size by eye before drawing."
-]
-},
-"geo-aerial-photographs-s1.15.0": {
-"q": "How are rivers and roads, areas such as housing and lakes, and single buildings drawn on a sketch map?",
-"a": "Rivers, roads and railways are lines, the river a broad double line; areas such as housing and lakes are closed outlined shapes; single buildings are small blocks.",
-"d": [
-"Rivers, roads and railways are lines, the river a single thin line; areas such as housing and lakes are open shaded patches; single buildings are small blocks.",
-"Rivers, roads and railways are lines, the river a single thin line; areas such as housing and lakes are closed outlined shapes; single buildings are large outlined shapes.",
-"Rivers, roads and railways are lines, the river a broad double line; areas such as housing and lakes are open shaded patches; single buildings are large outlined shapes."
-]
-},
-"geo-aerial-photographs-s1.15.1": {
-"q": "How must features on a sketch map be labelled, what else is needed, and what does an unlabelled feature score?",
-"a": "Label every feature on or beside it, or in a key, and give the sketch a title; an unlabelled feature scores nothing.",
-"d": [
-"Label every feature in a key at the side only, and leave the sketch without a title; an unlabelled feature scores nothing.",
-"Label every feature in a key at the side only, and give the sketch a title; an unlabelled feature loses half the marks.",
-"Label every feature on or beside it, or in a key, and leave the sketch without a title; an unlabelled feature loses half the marks."
-]
-},
-"geo-aerial-photographs-s1.16.2": {
-"q": "In the Rivertown worked example, how is the river drawn and where does it run?",
-"a": "As a broad double line from the left foreground to the right background.",
-"d": [
-"As a single thin line from the right foreground to the right background.",
-"As a single thin line from the left foreground to the left background.",
-"As a broad double line from the right foreground to the left background."
-]
-},
-"geo-economic-activities-s1.5.2": {
-"q": "What was Ireland's corporation tax rate on trading profits from which year, and why does it matter to industry?",
-"a": "12.5% from 2003, which is a main reason multinationals choose to locate in Ireland.",
-"d": [
-"15% from 1999, which is a main reason multinationals choose to locate in Ireland.",
-"15% from 2003, which is a main reason Irish firms trade without exchange-rate costs.",
-"12.5% from 1999, which is a main reason Irish firms trade without exchange-rate costs."
-]
-},
-"geo-economic-activities-s1.5.b": {
-"q": "What is corporation tax, and what effect does Ireland's low rate of it have on multinationals?",
-"a": "It is the tax a company pays on its profits, and Ireland's low rate draws multinational companies to set up there.",
-"d": [
-"It is the tax a company pays on its profits, and Ireland's low rate shields Irish-owned firms from foreign competition.",
-"It is the tax a company pays on the goods it sells, and Ireland's low rate draws multinational companies to set up there.",
-"It is the tax a company pays on the goods it sells, and Ireland's low rate shields Irish-owned firms from foreign competition."
-]
-},
-"geo-economic-activities-s1.19.0": {
-"q": "What is foreign direct investment (FDI) in the Irish economy?",
-"a": "Investment by foreign companies that set up or expand plants and offices in Ireland.",
-"d": [
-"Investment by foreign companies that buy shares in Irish firms without opening plants or offices.",
-"Investment by Irish companies that set up or expand plants and offices in Ireland.",
-"Investment by Irish companies that buy shares in foreign firms without opening plants or offices."
-]
-},
-"geo-economic-activities-s1.23.4": {
-"q": "When did the UK leave the EU, when did the transition end, and what did Brexit change for Irish industry?",
-"a": "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020, changing trade, supply chains and access to the UK market.",
-"d": [
-"The UK left the EU on 29 March 2019 and the transition ended on 31 December 2021, changing trade, supply chains and access to the UK market.",
-"The UK left the EU on 29 March 2019 and the transition ended on 31 December 2020, ending Ireland's access to the Single Market and the euro.",
-"The UK left the EU on 31 January 2020 and the transition ended on 31 December 2021, ending Ireland's access to the Single Market and the euro."
-]
-},
-"geo-economic-activities-s1.25.1": {
-"q": "Since when have Microsoft and Google been in Ireland, and where is Google's European headquarters in Dublin?",
-"a": "Microsoft has been in Ireland since 1985; Google has had its European headquarters in Dublin since 2003, at Barrow Street on Grand Canal Dock.",
-"d": [
-"Microsoft has been in Ireland since 1995; Google has had its European headquarters in Dublin since 2013, at Barrow Street on Grand Canal Dock.",
-"Microsoft has been in Ireland since 1995; Google has had its European headquarters in Dublin since 2003, at O'Connell Street beside the River Liffey.",
-"Microsoft has been in Ireland since 1985; Google has had its European headquarters in Dublin since 2013, at O'Connell Street beside the River Liffey."
-]
-},
-"geo-economic-activities-s1.26.2": {
-"q": "Which airport, with how many passengers a year, and which kind of connectivity link the Dublin region to the world?",
-"a": "Dublin Airport, with over 30 million passengers a year, and fibre connectivity link the region to the world.",
-"d": [
-"Shannon Airport, with over 3 million passengers a year, and fibre connectivity link the region to the world.",
-"Shannon Airport, with over 30 million passengers a year, and motorway connectivity link the region to the world.",
-"Dublin Airport, with over 3 million passengers a year, and motorway connectivity link the region to the world."
-]
-},
-"geo-economic-activities-s1.36.2": {
-"q": "Which things count as the access factor in tourism development?",
-"a": "Airports, ports, roads and low-cost airlines.",
-"d": [
-"Hotels, hostels, restaurants and marketing agencies.",
-"Climate, coast, scenery, mountains and lakes.",
-"Heritage sites, music, festivals and sport."
-]
-},
-"geo-economic-activities-s1.39.0": {
-"q": "Name Ireland's international airports, giving the year Knock opened and the location of Kerry Airport.",
-"a": "Dublin, Shannon, Cork, Ireland West Airport Knock (opened 1986) and Kerry Airport at Farranfore.",
-"d": [
-"Dublin, Shannon, Cork, Ireland West Airport Knock (opened 1996) and Kerry Airport at Dingle.",
-"Dublin, Shannon, Waterford, Ireland West Airport Knock (opened 1996) and Kerry Airport at Farranfore.",
-"Dublin, Shannon, Waterford, Ireland West Airport Knock (opened 1986) and Kerry Airport at Dingle."
-]
-},
-"geo-economic-activities-s1.40.0": {
-"q": "Which airport and which port are the main entry points for overseas visitors to Ireland?",
-"a": "Dublin Airport and Dublin Port are the main entry points.",
-"d": [
-"Dublin Airport and Rosslare Europort are the main entry points.",
-"Shannon Airport and Dublin Port are the main entry points.",
-"Shannon Airport and Rosslare Europort are the main entry points."
-]
-},
-"geo-economic-activities-s1.40.1": {
-"q": "What is Dublin's status, and what does it have the most of, that draws visitors to the east coast?",
-"a": "Dublin is the capital, with the most attractions, hotels and events.",
-"d": [
-"Dublin is the capital, with the most mountains, lakes and national parks.",
-"Dublin is the oldest city, with the most attractions, hotels and events.",
-"Dublin is the oldest city, with the most mountains, lakes and national parks."
-]
-}
+ "geo-aerial-photographs-s1.2.0": {
+  "q": "Which clues identify an oblique aerial photograph rather than a vertical one?",
+  "a": "Sides of buildings are visible, foreground features look larger than background ones, and a horizon or depth is shown.",
+  "d": [
+   "Only roofs are visible, the scale looks even across the picture, and it looks like a map.",
+   "Only roofs are visible, the scale looks even across the picture, and it is taken straight down.",
+   "Only roofs are visible, the scale looks even across the picture, and it looks like a flat map."
+  ]
+ },
+ "geo-aerial-photographs-s1.3.0": {
+  "q": "Which three strips run across an oblique photograph, and what do they divide it into?",
+  "a": "Left, centre and right, so every feature falls in one of three columns.",
+  "d": [
+   "Top, centre and bottom, so every feature falls in one of three rows.",
+   "Near, middle and far, so every feature falls in one of three layers.",
+   "Foreground, middleground and background, so every feature falls in one of three layers."
+  ]
+ },
+ "geo-aerial-photographs-s1.3.1": {
+  "q": "From bottom to top, name the three strips running into an oblique photograph, with their distance from the camera.",
+  "a": "Foreground at the bottom, nearest the camera; middleground in the centre; background at the top, furthest from the camera.",
+  "d": [
+   "Background at the bottom, furthest from the camera; middleground in the centre; foreground at the top, nearest the camera.",
+   "Middleground at the bottom, nearest the camera; foreground in the centre; background at the top, furthest from the camera.",
+   "Foreground at the bottom, nearest the camera; background in the centre, furthest from the camera; middleground at the top."
+  ]
+ },
+ "geo-aerial-photographs-s1.3.2": {
+  "q": "In nine-area location notation, which term comes first, and what must be correct to score?",
+  "a": "Give the across-term first, then the depth term, for example centre middleground; both parts must be correct to score.",
+  "d": [
+   "Give the across-term first, then the depth term, for example centre middleground; a correct across-term alone scores half marks.",
+   "Give the depth term first, then the across-term, for example middleground centre; both parts must be correct to score.",
+   "Give the depth term first, then the across-term, for example middleground centre; a correct depth term alone scores half marks."
+  ]
+ },
+ "geo-aerial-photographs-s1.3.4": {
+  "q": "What is the method for placing a feature on an oblique photograph by its zone?",
+  "a": "Draw the grid lightly in pencil, or fold the picture into thirds in your head, find the feature, then state its zone.",
+  "d": [
+   "Draw the grid lightly in pencil, or fold the picture into quarters in your head, find the feature, then state its zone.",
+   "Draw the grid lightly in pencil, or fold the picture into halves in your head, find the feature, then state its zone.",
+   "Draw the grid lightly in pencil, or fold the picture into fifths in your head, find the feature, then state its zone."
+  ]
+ },
+ "geo-aerial-photographs-s1.3.5": {
+  "q": "Besides naming where a feature is, what two other tasks does the nine-area method answer?",
+  "a": "Judging true or false statements about what lies in a zone, and matching cropped sections of the photo to zones.",
+  "d": [
+   "Judging true or false statements about what lies in a zone, and calculating the scale of the photo from its zones.",
+   "Measuring the distance between features in different zones, and matching cropped sections of the photo to zones.",
+   "Measuring the distance between features in different zones, and calculating the scale of the photo from its zones."
+  ]
+ },
+ "geo-aerial-photographs-s1.7.3": {
+  "q": "How do you tell a sports pitch from a running track on an aerial photograph?",
+  "a": "Sports pitch: a rectangle with lines and goalposts. Running track: an oval with lanes.",
+  "d": [
+   "Sports pitch: a rectangle with lanes. Running track: an oval with lanes.",
+   "Sports pitch: an oval with lines and goalposts. Running track: an oval with lanes.",
+   "Sports pitch: a rectangle with lines and goalposts. Running track: a rectangle with lanes."
+  ]
+ },
+ "geo-aerial-photographs-s1.10.0": {
+  "q": "How do absolute and relative location differ when placing a feature seen on an aerial photograph?",
+  "a": "Absolute location is a grid reference read from the OS map; relative location is a nine-area zone or a position beside other features.",
+  "d": [
+   "Absolute location is a grid reference read from the OS map; relative location is a distance measured from the edge of the photograph.",
+   "Absolute location is a position beside other features; relative location is a grid reference read from the OS map.",
+   "Absolute location is a distance measured from the edge of the photograph; relative location is a nine-area zone or a position beside other features."
+  ]
+ },
+ "geo-aerial-photographs-s1.10.3": {
+  "q": "How do you name a road or river seen on an aerial photograph, and which road letters carry numbers?",
+  "a": "Trace it on the photograph, find the same route on the map, and read its number (N, R or M) or name from the map.",
+  "d": [
+   "Trace it on the photograph, find the same route on the map, and read its number (N, R or S) or name from the map.",
+   "Trace it on the photograph, find the same route on the map, and read its number (N, S or T) or name from the map.",
+   "Trace it on the photograph, find the same route on the map, and read its number (M, S or T) or name from the map."
+  ]
+ },
+ "geo-aerial-photographs-s1.14.0": {
+  "q": "How should the frame of a sketch map be drawn?",
+  "a": "Draw a frame with four ruled sides, the same shape as the photograph.",
+  "d": [
+   "Draw a frame with four freehand sides, the same shape as the photograph.",
+   "Draw a frame with four ruled sides, a square rather than the photograph's shape.",
+   "Draw a frame with four freehand sides, a square rather than the photograph's shape."
+  ]
+ },
+ "geo-aerial-photographs-s1.14.1": {
+  "q": "What size does the exam usually ask a sketch map to be, and what share of the photograph's area is that?",
+  "a": "Half the length and half the breadth, so the sketch has a quarter of the photograph's area.",
+  "d": [
+   "A third of the length and a third of the breadth, so the sketch has a ninth of the photograph's area.",
+   "Two-thirds of the length and two-thirds of the breadth, so the sketch has four-ninths of the photograph's area.",
+   "Three-quarters of the length and three-quarters of the breadth, so the sketch has nine-sixteenths of the photograph's area."
+  ]
+ },
+ "geo-aerial-photographs-s1.14.2": {
+  "q": "What should you do before drawing the frame of a sketch map?",
+  "a": "Measure the photograph and calculate the sketch size before drawing.",
+  "d": [
+   "Trace the photograph and calculate the sketch size before drawing the frame.",
+   "Measure the photograph, draw the frame, then calculate its size.",
+   "Count the features on the photograph and calculate the sketch size before drawing the frame."
+  ]
+ },
+ "geo-aerial-photographs-s1.15.0": {
+  "q": "How are rivers and roads, areas such as housing and lakes, and single buildings drawn on a sketch map?",
+  "a": "Rivers, roads and railways are lines, the river a broad double line; areas such as housing and lakes are closed outlined shapes; single buildings are small blocks.",
+  "d": [
+   "Rivers, roads and railways are lines, the river a single thin line; areas such as housing and lakes are open shaded patches; single buildings are small blocks.",
+   "Rivers, roads and railways are lines, the river a single thin line; areas such as housing and lakes are closed outlined shapes; single buildings are large outlined shapes.",
+   "Rivers, roads and railways are lines, the river a broad double line; areas such as housing and lakes are open shaded patches; single buildings are large outlined shapes."
+  ]
+ },
+ "geo-aerial-photographs-s1.15.1": {
+  "q": "How must features on a sketch map be labelled, what else must the sketch have, and what does an unlabelled feature score?",
+  "a": "Label every feature on or beside it, or in a key, and give the sketch a title; an unlabelled feature scores nothing.",
+  "d": [
+   "Label every feature on or beside it, or in a key, and give the sketch a title; an unlabelled feature loses half the marks.",
+   "Label every feature on or beside it, or in a key, and give the sketch a date; an unlabelled feature scores nothing.",
+   "Label every feature on or beside it, or in a key, and give the sketch a north arrow; an unlabelled feature scores nothing."
+  ]
+ },
+ "geo-aerial-photographs-s1.16.2": {
+  "q": "In the Rivertown worked example, how is the river drawn and where does it run?",
+  "a": "As a broad double line from the left foreground to the right background.",
+  "d": [
+   "As a single thin line from the right foreground to the right background.",
+   "As a single thin line from the left foreground to the left background.",
+   "As a broad double line from the right foreground to the left background."
+  ]
+ },
+ "geo-economic-activities-s1.5.2": {
+  "q": "What was Ireland's corporation tax rate on trading profits from which year, and why does it matter to industry?",
+  "a": "12.5% from 2003, which is a main reason multinationals choose to locate in Ireland.",
+  "d": [
+   "15% from 2003, which is a main reason multinationals choose to locate in Ireland.",
+   "12.5% from 1999, which is a main reason multinationals choose to locate in Ireland.",
+   "12.5% from 2003, which is a main reason Irish firms trade without exchange-rate costs."
+  ]
+ },
+ "geo-economic-activities-s1.5.b": {
+  "q": "What is corporation tax, and what effect does Ireland's low rate of it have on multinationals?",
+  "a": "It is the tax a company pays on its profits, and Ireland's low rate draws multinational companies to set up there.",
+  "d": [
+   "It is the tax a company pays on the goods it sells, and Ireland's low rate draws multinational companies to set up there.",
+   "It is the tax a company pays on its profits, and Ireland's low rate shields Irish-owned firms from foreign competition.",
+   "It is the tax a worker pays on their wages, and Ireland's low rate draws multinational companies to set up there."
+  ]
+ },
+ "geo-economic-activities-s1.19.0": {
+  "q": "What is foreign direct investment (FDI) in the Irish economy?",
+  "a": "Investment by foreign companies that set up or expand plants and offices in Ireland.",
+  "d": [
+   "Investment by foreign companies that buy shares in Irish firms without opening plants or offices.",
+   "Investment by Irish companies that set up or expand plants and offices abroad.",
+   "Investment by foreign companies that set up or expand schools and hospitals in Ireland."
+  ]
+ },
+ "geo-economic-activities-s1.23.4": {
+  "q": "When did the UK leave the EU, when did the transition end, and what did Brexit change for Irish industry?",
+  "a": "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020, changing trade, supply chains and access to the UK market.",
+  "d": [
+   "The UK left the EU on 29 March 2019 and the transition ended on 31 December 2020, changing trade, supply chains and access to the UK market.",
+   "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2021, changing trade, supply chains and access to the UK market.",
+   "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020, changing trade, supply chains and access to the Irish market."
+  ]
+ },
+ "geo-economic-activities-s1.25.1": {
+  "q": "Since when have Microsoft and Google been in Ireland, and where is Google's European headquarters in Dublin?",
+  "a": "Microsoft has been in Ireland since 1985; Google has had its European headquarters in Dublin since 2003, at Barrow Street on Grand Canal Dock.",
+  "d": [
+   "Microsoft has been in Ireland since 1995; Google has had its European headquarters in Dublin since 2013, at Barrow Street on Grand Canal Dock.",
+   "Microsoft has been in Ireland since 1995; Google has had its European headquarters in Dublin since 2003, at O'Connell Street beside the River Liffey.",
+   "Microsoft has been in Ireland since 1985; Google has had its European headquarters in Dublin since 2013, at O'Connell Street beside the River Liffey."
+  ]
+ },
+ "geo-economic-activities-s1.26.2": {
+  "q": "Which airport, with how many passengers a year, and which kind of connectivity link the Dublin region to the world?",
+  "a": "Dublin Airport, with over 30 million passengers a year, and fibre connectivity link the region to the world.",
+  "d": [
+   "Shannon Airport, with over 30 million passengers a year, and fibre connectivity link the region to the world.",
+   "Dublin Airport, with over 3 million passengers a year, and fibre connectivity link the region to the world.",
+   "Dublin Airport, with over 30 million passengers a year, and satellite connectivity link the region to the world."
+  ]
+ },
+ "geo-economic-activities-s1.36.2": {
+  "q": "Which things count as the access factor in tourism development?",
+  "a": "Airports, ports, roads and low-cost airlines.",
+  "d": [
+   "Hotels, hostels, restaurants and marketing agencies.",
+   "Climate, coast, scenery, mountains and lakes.",
+   "Heritage sites, music, festivals and sport."
+  ]
+ },
+ "geo-economic-activities-s1.39.0": {
+  "q": "Name Ireland's international airports, giving the year Knock opened and the location of Kerry Airport.",
+  "a": "Dublin, Shannon, Cork, Ireland West Airport Knock (opened 1986) and Kerry Airport at Farranfore.",
+  "d": [
+   "Dublin, Shannon, Cork, Ireland West Airport Knock (opened 1996) and Kerry Airport at Dingle.",
+   "Dublin, Shannon, Waterford, Ireland West Airport Knock (opened 1996) and Kerry Airport at Farranfore.",
+   "Dublin, Shannon, Waterford, Ireland West Airport Knock (opened 1986) and Kerry Airport at Dingle."
+  ]
+ },
+ "geo-economic-activities-s1.40.0": {
+  "q": "Which airport and which port are the main entry points for overseas visitors to Ireland?",
+  "a": "Dublin Airport and Dublin Port are the main entry points.",
+  "d": [
+   "Dublin Airport and Rosslare Europort are the main entry points.",
+   "Shannon Airport and Dublin Port are the main entry points.",
+   "Shannon Airport and Rosslare Europort are the main entry points."
+  ]
+ },
+ "geo-economic-activities-s1.40.1": {
+  "q": "What is Dublin's status, and what does it have the most of, that draws visitors to the east coast?",
+  "a": "Dublin is the capital, with the most attractions, hotels and events.",
+  "d": [
+   "Cork is the second city, with the most attractions, hotels and events.",
+   "Dublin is the oldest city, with the most attractions, hotels and events.",
+   "Dublin is the capital, with the most factories, hotels and events."
+  ]
+ }
 }

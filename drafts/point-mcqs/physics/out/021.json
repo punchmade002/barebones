@@ -1,11 +1,11 @@
 {
  "phy19-s3.11.1": {
-  "q": "In the sample data (9.9 Ω and 22.1 Ω measured separately), what are the predicted and measured series totals, and how far apart are they?",
-  "a": "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
+  "q": "In the sample data, the predicted series total is 32.0 Ω and the measured series total is 31.8 Ω. What is the difference between them?",
+  "a": "A difference of 0.6%.",
   "d": [
-   "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 6%.",
-   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
-   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 6%."
+   "A difference of 6%.",
+   "A difference of 0.06%.",
+   "A difference of 2.6%."
   ]
  },
  "phy19-s3.11.2": {
@@ -21,18 +21,18 @@
   "q": "What do differences within the quoted tolerance show about the formulae, and what does a systematic difference suggest?",
   "a": "The data support the formulae; a systematic difference suggests contact resistance or meter error.",
   "d": [
-   "The data support the formulae; a systematic difference suggests random scatter in the readings.",
+   "The data support the formulae; a systematic difference suggests a faulty power supply.",
    "The data contradict the formulae; a systematic difference suggests contact resistance or meter error.",
-   "The data contradict the formulae; a systematic difference suggests random scatter in the readings."
+   "The data contradict the formulae; a systematic difference suggests a faulty power supply."
   ]
  },
  "phy19-s3.11.b": {
   "q": "With secondary data for resistors in series and parallel, what do you calculate from the formula, and what do you compare it with?",
   "a": "Work out the totals the formula predicts, then see how far the measured totals are from them.",
   "d": [
-   "Work out the totals the formula predicts, then see how far the labelled resistor values are from them.",
+   "Work out the totals the formula predicts, then see how far the measured individual resistances are from them.",
    "Work out the totals the formula predicts, then see how far the measured currents are from them.",
-   "Work out the totals the formula predicts, then see how far the measured individual resistances are from them."
+   "Work out the totals the formula predicts, then see how far the measured voltages are from them."
   ]
  },
  "phy26-s1.0.0": {
@@ -130,8 +130,8 @@
   "a": "It is not finished: it has changed as new evidence appeared, showing how scientists build and test models.",
   "d": [
    "It is now finished: it has changed as new evidence appeared, showing how scientists build and test models.",
-   "It is not finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built.",
-   "It is now finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built."
+   "It is not finished: it has changed as new evidence appeared, showing that its particles themselves change.",
+   "It is now finished: it has changed as new evidence appeared, showing that its particles themselves change."
   ]
  },
  "phy26-s2.2.0": {

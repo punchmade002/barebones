@@ -1,127 +1,227 @@
 {
-"hist-ire1-s4.8.0": {"q": "How far did Ireland's population fall between 1841 and 1871, and what caused the fall?",
- "a": "It fell from about 8.2 million in 1841 to about 6.6 million in 1851 and about 5.4 million in 1871, through death and emigration.",
- "d": ["It fell from about 8.2 million in 1841 to about 6.6 million in 1851 and about 5.4 million in 1871, through death and movement to towns.",
-       "It fell from about 8.2 million in 1841 to about 7.6 million in 1851 and about 7.0 million in 1871, through death and emigration.",
-       "It fell from about 8.2 million in 1841 to about 7.6 million in 1851 and about 7.0 million in 1871, through death and movement to towns."]},
-"hist-ire1-s4.8.1": {"q": "Which social classes suffered most from Famine death and emigration, and what happened to the potato-dependent class?",
- "a": "The cottiers (tenants with tiny plots) and labourers were hardest hit by death and emigration, and the potato-dependent class largely disappeared.",
- "d": ["The cottiers (tenants with tiny plots) and labourers were hardest hit by death and emigration, and the potato-dependent class moved into the towns.",
-       "The strong farmers (tenants with large holdings) and shopkeepers were hardest hit by death and emigration, and the potato-dependent class largely disappeared.",
-       "The strong farmers (tenants with large holdings) and shopkeepers were hardest hit by death and emigration, and the potato-dependent class moved into the towns."]},
-"hist-ire1-s4.8.5": {"q": "How did Irish agriculture change after the Famine, and why?",
- "a": "Farming shifted from tillage to pasture, because cattle and sheep needed less labour and rising British demand made them more profitable.",
- "d": ["Farming shifted from tillage to pasture, because cattle and sheep needed less land and rising Irish demand made them more profitable.",
-       "Farming shifted from pasture to tillage, because crops needed less labour and rising British demand made them more profitable.",
-       "Farming shifted from pasture to tillage, because crops needed less land and rising Irish demand made them more profitable."]},
-"hist-ire1-s4.8.b": {"q": "What overall change did the Famine make to Irish society and landholding in the years to 1870?",
- "a": "It changed who lived in Ireland and who owned and worked the land: the poorest classes were swept away, and farms and estates were reshaped.",
- "d": ["It changed who lived in Ireland and who owned and worked the land: the poorest classes were swept away, and farms and estates stayed much as before.",
-       "It changed who lived in Ireland and who owned and worked the land: the landlord class was swept away, and farms and estates were reshaped.",
-       "It changed who lived in Ireland and who owned and worked the land: the landlord class was swept away, and farms and estates stayed much as before."]},
-"hist-ire1-s4.9.0": {"q": "What happened to the subdivision of farms after the Famine, and what became of the children who did not inherit?",
- "a": "Subdivision ended: farmers passed the whole farm to one son, and the other children emigrated, entered the Church or married into other farms.",
- "d": ["Subdivision ended: farmers passed the whole farm to one son, and the other children took labouring work, rented cottier plots or moved to Dublin.",
-       "Subdivision was reduced: farmers split the farm between two sons, and the other children emigrated, entered the Church or married into other farms.",
-       "Subdivision was reduced: farmers split the farm between two sons, and the other children took labouring work, rented cottier plots or moved to Dublin."]},
-"hist-ire1-s4.9.1": {"q": "How did marriage patterns change after the Famine, and what kind of match became the norm?",
- "a": "Marriage came later and fewer people married, because a son had to wait to inherit the farm; the arranged match between farming families became the norm.",
- "d": ["Marriage came later and fewer people married, because a son had to wait to inherit the farm; free choice of partner across all classes became the norm.",
-       "Marriage came earlier and more people married, because a son could split the farm with his brothers; the arranged match between farming families became the norm.",
-       "Marriage came earlier and more people married, because a son could split the farm with his brothers; free choice of partner across all classes became the norm."]},
-"hist-ire1-s4.9.2": {"q": "What was the dowry in post-Famine marriage matches, and what was it often used for?",
- "a": "The dowry (money or stock the bride's family gave the groom's family) became central to the match, and was often used to give a dowry to his sister.",
- "d": ["The dowry (money or stock the bride's family gave the groom's family) became central to the match, and was often used to buy more land from the landlord.",
-       "The dowry (money or stock the groom's family gave the bride's family) became central to the match, and was often used to give a dowry to his sister.",
-       "The dowry (money or stock the groom's family gave the bride's family) became central to the match, and was often used to buy more land from the landlord."]},
-"hist-ire1-s4.9.3": {"q": "How did emigration become a habit after the Famine, and what paid for later emigrants' passage?",
- "a": "Emigration became a habit: remittances (money sent home) and prepaid tickets from relatives abroad paid the passage of later emigrants.",
- "d": ["Emigration became a habit: remittances (money sent home) and free tickets from the government paid the passage of later emigrants.",
-       "Emigration became a habit: church collections (money gathered at Mass) and prepaid tickets from relatives abroad paid the passage of later emigrants.",
-       "Emigration became a habit: church collections (money gathered at Mass) and free tickets from the government paid the passage of later emigrants."]},
-"hist-ire1-s4.9.4": {"q": "Why did the Irish language decline fastest after the Famine, and how many speakers did the 1851 census record?",
- "a": "Its heartlands in the west and south lost most people; the 1851 census recorded about 1.5 million speakers, and English became the language of advancement.",
- "d": ["Its heartlands in the west and south lost most people; the 1851 census recorded about 3 million speakers, and English became the language of advancement.",
-       "Its heartlands in the north and east lost most people; the 1851 census recorded about 1.5 million speakers, and English became the language of advancement.",
-       "Its heartlands in the north and east lost most people; the 1851 census recorded about 3 million speakers, and English became the language of advancement."]},
-"hist-ire1-s4.9.5": {"q": "What lasting hatred did the Famine leave among Irish Americans and at home, and which movements did it feed?",
- "a": "Hatred of landlordism and of British government, which fed Fenianism and, later, the Land War.",
- "d": ["Hatred of landlordism and of British government, which fed the Repeal movement and, later, the Catholic Association.",
-       "Hatred of the Orange Order and of the Church of Ireland, which fed Fenianism and, later, the Land War.",
-       "Hatred of the Orange Order and of the Church of Ireland, which fed the Repeal movement and, later, the Catholic Association."]},
-"hist-ire1-s4.9.6": {"q": "Which church gained from the post-Famine society, and why?",
- "a": "The Catholic Church gained: the surviving farming class was more devout and better able to support priests, nuns and church building.",
- "d": ["The Catholic Church gained: the surviving landlord class was more generous and better able to support schools, hospitals and glebe houses.",
-       "The Church of Ireland gained: the surviving farming class was more devout and better able to support clergy, curates and church building.",
-       "The Church of Ireland gained: the surviving landlord class was more generous and better able to support schools, hospitals and glebe houses."]},
-"hist-ire1-s4.9.b": {"q": "What farm change after the Famine reshaped family life, and what else did the Famine's memory shape?",
- "a": "Fewer, larger farms: because the farm had to stay in one piece, marriage, inheritance and emigration all followed, and the Famine's memory shaped language and politics too.",
- "d": ["Fewer, larger farms: because the farm had to stay in one piece, marriage, inheritance and emigration all followed, and the Famine's memory shaped trade and industry too.",
-       "More, smaller farms: because the farm had to be split among sons, marriage, inheritance and emigration all followed, and the Famine's memory shaped language and politics too.",
-       "More, smaller farms: because the farm had to be split among sons, marriage, inheritance and emigration all followed, and the Famine's memory shaped trade and industry too."]},
-"hist-ire1-s4.10.0": {"q": "What did private relief achieve during the Famine, and which group is remembered most respectfully for it?",
- "a": "Speed, compassion and practical aid, above all by the Quakers, whose non-sectarian work is still remembered with respect.",
- "d": ["Speed, compassion and practical aid, above all by evangelical societies, whose proselytising work is still remembered with bitterness.",
-       "Scale, planning and lasting employment, above all by the Quakers, whose non-sectarian work is still remembered with respect.",
-       "Scale, planning and lasting employment, above all by evangelical societies, whose proselytising work is still remembered with bitterness."]},
-"hist-ire1-s4.10.2": {"q": "What two things made some private responses damaging during the Famine, and with what effect?",
- "a": "Souperism and landlord clearances meant that some private responses deepened suffering and division rather than relieving them.",
- "d": ["Souperism and landlord clearances meant that some private responses relieved suffering but deepened division among landlords themselves.",
-       "Souperism and Quaker soup kitchens meant that some private responses deepened suffering and division rather than relieving them.",
-       "Souperism and Quaker soup kitchens meant that some private responses relieved suffering but deepened division among landlords themselves."]},
-"hist-ire1-s4.10.3": {"q": "How many people died in the Famine, and what kind of rural society followed it?",
- "a": "About a million deaths, then a smaller, older, more commercial and more Catholic-devout rural society.",
- "d": ["About a million deaths, then a smaller, younger, more self-sufficient and more secular rural society.",
-       "About two million deaths, then a smaller, older, more commercial and more Catholic-devout rural society.",
-       "About two million deaths, then a smaller, younger, more self-sufficient and more secular rural society."]},
-"hist-ire1-s4.10.4": {"q": "How did British opinion and Irish nationalists differ in judging the Famine, and who led the nationalist view?",
- "a": "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by John Mitchel saw a crime of British government.",
- "d": ["Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by John Mitchel saw a natural disaster worsened by landlords.",
-       "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by William Smith O'Brien saw a crime of British government.",
-       "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by William Smith O'Brien saw a natural disaster worsened by landlords."]},
-"hist-ire1-s4.10.b": {"q": "What two comparisons should a good judgement of private relief and the Famine's impact make?",
- "a": "It weighs what private relief did against what it could not do, and separates the Famine's immediate impact from its long-term effects.",
- "d": ["It weighs what private relief did against what it cost its donors, and separates the Famine's immediate impact from its long-term effects.",
-       "It weighs what private relief did against what it could not do, and separates the Famine's impact on Ulster from its impact on Munster.",
-       "It weighs what private relief did against what it cost its donors, and separates the Famine's impact on Ulster from its impact on Munster."]},
-"hist-ire1-s6.0.0": {"q": "What qualification did the Disenfranchisement Act set for county voters, and what happened to the county electorate?",
- "a": "It abolished the forty-shilling freeholders and raised the county qualification to £10 freeholders, so the county electorate fell sharply.",
- "d": ["It abolished the forty-shilling freeholders and raised the county qualification to £10 freeholders, so the county electorate fell slightly.",
-       "It abolished the forty-shilling freeholders and raised the county qualification to £20 freeholders, so the county electorate fell sharply.",
-       "It abolished the forty-shilling freeholders and raised the county qualification to £20 freeholders, so the county electorate fell slightly."]},
-"hist-ire1-s6.0.1": {"q": "What did the Irish Reform Act of 1832 do to the number of Irish seats and to the borough vote?",
- "a": "It raised the number of Irish seats from 100 to 105 and gave the borough vote to £10 householders.",
- "d": ["It raised the number of Irish seats from 100 to 105 and gave the borough vote to £5 householders.",
-       "It raised the number of Irish seats from 100 to 125 and gave the borough vote to £10 householders.",
-       "It raised the number of Irish seats from 100 to 125 and gave the borough vote to £5 householders."]},
-"hist-ire1-s6.0.2": {"q": "Which Act introduced secret voting in Ireland, and who could pressure voters until then?",
- "a": "The Ballot Act of 1872 introduced secret voting; until then landlords, agents and priests could see and pressure voters.",
- "d": ["The Ballot Act of 1872 introduced secret voting; until then Poor Law guardians, army officers and judges could see and pressure voters.",
-       "The Franchise Act of 1850 introduced secret voting; until then landlords, agents and priests could see and pressure voters.",
-       "The Franchise Act of 1850 introduced secret voting; until then Poor Law guardians, army officers and judges could see and pressure voters."]},
-"hist-ire1-s6.0.3": {"q": "What rated values did the Irish Franchise Act of 1850 set for the county vote and the borough vote?",
- "a": "The county vote went to occupiers rated at £12 or more, and the borough vote to occupiers rated at £8 or more.",
- "d": ["The county vote went to occupiers rated at £12 or more, and the borough vote to occupiers rated at £5 or more.",
-       "The county vote went to occupiers rated at £10 or more, and the borough vote to occupiers rated at £8 or more.",
-       "The county vote went to occupiers rated at £10 or more, and the borough vote to occupiers rated at £5 or more."]},
-"hist-ire1-s6.0.4": {"q": "Where did the 1850 Franchise Act make a big difference, and why?",
- "a": "In the counties the electorate more than doubled because many tenant farmers now qualified, while the borough electorate remained small.",
- "d": ["In the counties the electorate more than doubled because many landless labourers now qualified, while the borough electorate remained small.",
-       "In the boroughs the electorate more than doubled because many tenant farmers now qualified, while the county electorate remained small.",
-       "In the boroughs the electorate more than doubled because many landless labourers now qualified, while the county electorate remained small."]},
-"hist-ire1-s6.0.5": {"q": "Whose candidates did well once the county electorate of tenant farmers grew, and at which general election, despite the thinning of small tenants?",
- "a": "Tenant League candidates did well in 1852, though the Famine, emigration and eviction had already thinned out the small tenants.",
- "d": ["Tenant League candidates did well in 1865, though the Famine, emigration and eviction had already thinned out the small tenants.",
-       "Repeal Association candidates did well in 1852, though the Famine, emigration and eviction had already thinned out the small tenants.",
-       "Repeal Association candidates did well in 1865, though the Famine, emigration and eviction had already thinned out the small tenants."]},
-"hist-ire1-s6.0.b": {"q": "How did the Irish electorate change between 1829 and 1850, and what kept tenant farmers' political weight limited?",
- "a": "It was cut, nudged up and then widened in the counties, but voting stayed open, so landlords and clergy could still lean on voters.",
- "d": ["It was cut, nudged up and then widened in the counties, but voting became secret, so landlords and clergy lost their hold on voters.",
-       "It was widened, cut and then nudged up in the boroughs, but voting stayed open, so landlords and clergy could still lean on voters.",
-       "It was widened, cut and then nudged up in the boroughs, but voting became secret, so landlords and clergy lost their hold on voters."]},
-"hist-ire1-s6.1.0": {"q": "When, where and after what clash was the Orange Order founded, and what did it aim to defend?",
- "a": "In 1795 near Loughgall, County Armagh, after the Battle of the Diamond, to defend the Protestant ascendancy and the link with Britain.",
- "d": ["In 1795 near Loughgall, County Armagh, after the Battle of the Diamond, to defend the Irish Parliament and the Catholic Relief Acts.",
-       "In 1798 near Ballynahinch, County Down, after the Battle of Antrim, to defend the Protestant ascendancy and the link with Britain.",
-       "In 1798 near Ballynahinch, County Down, after the Battle of Antrim, to defend the Irish Parliament and the Catholic Relief Acts."]}
+ "hist-ire1-s4.8.0": {
+  "q": "How far did Ireland's population fall between 1841 and 1871, and what caused the fall?",
+  "a": "It fell from about 8.2 million in 1841 to about 6.6 million in 1851 and about 5.4 million in 1871, through death and emigration.",
+  "d": [
+   "It fell from about 8.2 million in 1841 to about 6.6 million in 1851 and about 5.4 million in 1871, through death and fewer marriages.",
+   "It fell from about 8.2 million in 1841 to about 7.6 million in 1851 and about 7.0 million in 1871, through death and emigration.",
+   "It fell from about 8.2 million in 1841 to about 7.6 million in 1851 and about 7.0 million in 1871, through death and fewer marriages."
+  ]
+ },
+ "hist-ire1-s4.8.1": {
+  "q": "Which social classes suffered most from Famine death and emigration, and what happened to the potato-dependent class?",
+  "a": "The cottiers (tenants with tiny plots) and labourers were hardest hit by death and emigration, and the potato-dependent class largely disappeared.",
+  "d": [
+   "The cottiers (tenants with tiny plots) and labourers were hardest hit by death and emigration, and the potato-dependent class moved into the towns.",
+   "The landlords and agents (estate managers) were hardest hit by death and emigration, and the potato-dependent class largely disappeared.",
+   "The landlords and agents (estate managers) were hardest hit by death and emigration, and the potato-dependent class moved into the towns."
+  ]
+ },
+ "hist-ire1-s4.8.5": {
+  "q": "How did Irish agriculture change after the Famine, and why?",
+  "a": "Farming shifted from tillage to pasture, because cattle and sheep needed less labour and rising British demand made them more profitable.",
+  "d": [
+   "Farming shifted from tillage to pasture, because cattle and sheep needed less land and rising Irish demand made them more profitable.",
+   "Farming shifted from pasture to tillage, because crops needed less labour and rising British demand made them more profitable.",
+   "Farming shifted from pasture to tillage, because crops needed less land and rising Irish demand made them more profitable."
+  ]
+ },
+ "hist-ire1-s4.8.b": {
+  "q": "What overall change did the Famine make to Irish society and landholding in the years to 1870?",
+  "a": "It changed who lived in Ireland and who owned and worked the land: the poorest classes were swept away, and farms and estates were reshaped.",
+  "d": [
+   "It changed who lived in Ireland and who owned and worked the land: the poorest classes were swept away, and farms and estates stayed much as before.",
+   "It changed who lived in Ireland and who owned and worked the land: the landlord class was swept away, and farms and estates were reshaped.",
+   "It changed who lived in Ireland and who owned and worked the land: the landlord class was swept away, and farms and estates stayed much as before."
+  ]
+ },
+ "hist-ire1-s4.9.0": {
+  "q": "What happened to the subdivision of farms after the Famine, and what became of the children who did not inherit?",
+  "a": "Subdivision ended: farmers passed the whole farm to one son, and the other children emigrated, entered the Church or married into other farms.",
+  "d": [
+   "Subdivision ended: farmers passed the whole farm to one son, and the other children took labouring work, rented cottier plots or moved to Dublin.",
+   "Subdivision was reduced: farmers split the farm between two sons, and the other children emigrated, entered the Church or married into other farms.",
+   "Subdivision was reduced: farmers split the farm between two sons, and the other children took labouring work, rented cottier plots or moved to Dublin."
+  ]
+ },
+ "hist-ire1-s4.9.1": {
+  "q": "How did marriage patterns change after the Famine, and what kind of match became the norm?",
+  "a": "Marriage came later and fewer people married, because a son had to wait to inherit the farm; the arranged match between farming families became the norm.",
+  "d": [
+   "Marriage came later and fewer people married, because a son had to wait to inherit the farm; free choice of partner across all classes became the norm.",
+   "Marriage came earlier and more people married, because a son could split the farm with his brothers; the arranged match between farming families became the norm.",
+   "Marriage came earlier and more people married, because a son could split the farm with his brothers; free choice of partner across all classes became the norm."
+  ]
+ },
+ "hist-ire1-s4.9.2": {
+  "q": "After the Famine the dowry (money or stock the bride's family gave the groom's family) became central to the match. What was it often used for?",
+  "a": "To give a dowry to the groom's sister.",
+  "d": [
+   "To buy more land from the landlord.",
+   "To pay the groom's debts to the landlord.",
+   "To fund the building of a new church."
+  ]
+ },
+ "hist-ire1-s4.9.3": {
+  "q": "How did emigration become a habit after the Famine, and what paid for later emigrants' passage?",
+  "a": "Emigration became a habit: remittances (money sent home) and prepaid tickets from relatives abroad paid the passage of later emigrants.",
+  "d": [
+   "Emigration became a habit: remittances (money sent home) and free tickets from the government paid the passage of later emigrants.",
+   "Emigration became a habit: church collections (money gathered at Mass) and prepaid tickets from relatives abroad paid the passage of later emigrants.",
+   "Emigration became a habit: church collections (money gathered at Mass) and free tickets from the government paid the passage of later emigrants."
+  ]
+ },
+ "hist-ire1-s4.9.4": {
+  "q": "Why did the Irish language decline fastest after the Famine, and how many speakers did the 1851 census record?",
+  "a": "Its heartlands in the west and south lost most people; the 1851 census recorded about 1.5 million speakers, and English became the language of advancement.",
+  "d": [
+   "Its heartlands in the west and south lost most people; the 1851 census recorded about 3 million speakers, and English became the language of advancement.",
+   "Its heartlands in the north and east lost most people; the 1851 census recorded about 1.5 million speakers, and English became the language of advancement.",
+   "Its heartlands in the north and east lost most people; the 1851 census recorded about 3 million speakers, and English became the language of advancement."
+  ]
+ },
+ "hist-ire1-s4.9.5": {
+  "q": "What lasting hatred did the Famine leave among Irish Americans and at home, and which movements did it feed?",
+  "a": "Hatred of landlordism and of British government, which fed Fenianism and, later, the Land War.",
+  "d": [
+   "Hatred of landlordism and of British government, which fed the Repeal movement and, later, the Catholic Association.",
+   "Hatred of the Orange Order and of the Church of Ireland, which fed Fenianism and, later, the Land War.",
+   "Hatred of the Orange Order and of the Church of Ireland, which fed the Repeal movement and, later, the Catholic Association."
+  ]
+ },
+ "hist-ire1-s4.9.6": {
+  "q": "Which church gained from the post-Famine society, and why?",
+  "a": "The Catholic Church gained: the surviving farming class was more devout and better able to support priests, nuns and church building.",
+  "d": [
+   "The Catholic Church gained: the surviving landlord class was more generous and better able to support schools, hospitals and glebe houses.",
+   "The Church of Ireland gained: the surviving farming class was more devout and better able to support clergy, curates and church building.",
+   "The Church of Ireland gained: the surviving landlord class was more generous and better able to support schools, hospitals and glebe houses."
+  ]
+ },
+ "hist-ire1-s4.9.b": {
+  "q": "What farm change after the Famine reshaped family life, and what else did the Famine's memory shape?",
+  "a": "Fewer, larger farms: because the farm had to stay in one piece, marriage, inheritance and emigration all followed, and the Famine's memory shaped language and politics too.",
+  "d": [
+   "Fewer, larger farms: because the farm had to stay in one piece, marriage, inheritance and emigration all followed, and the Famine's memory shaped trade and industry too.",
+   "More, smaller farms: because the farm had to be split among sons, marriage, inheritance and emigration all followed, and the Famine's memory shaped language and politics too.",
+   "More, smaller farms: because the farm had to be split among sons, marriage, inheritance and emigration all followed, and the Famine's memory shaped trade and industry too."
+  ]
+ },
+ "hist-ire1-s4.10.0": {
+  "q": "What did private relief achieve during the Famine, and which group is remembered most respectfully for it?",
+  "a": "Speed, compassion and practical aid, above all by the Quakers, whose non-sectarian work is still remembered with respect.",
+  "d": [
+   "Speed, compassion and practical aid, above all by evangelical societies, whose proselytising work is still remembered with bitterness.",
+   "Scale, planning and lasting employment, above all by the Quakers, whose non-sectarian work is still remembered with respect.",
+   "Scale, planning and lasting employment, above all by evangelical societies, whose proselytising work is still remembered with bitterness."
+  ]
+ },
+ "hist-ire1-s4.10.2": {
+  "q": "What two things made some private responses damaging during the Famine, and with what effect?",
+  "a": "Souperism and landlord clearances meant that some private responses deepened suffering and division rather than relieving them.",
+  "d": [
+   "Souperism and landlord clearances meant that some private responses relieved suffering but deepened division among landlords themselves.",
+   "Souperism and Quaker soup kitchens meant that some private responses deepened suffering and division rather than relieving them.",
+   "Souperism and Quaker soup kitchens meant that some private responses relieved suffering but deepened division among landlords themselves."
+  ]
+ },
+ "hist-ire1-s4.10.3": {
+  "q": "How many people died in the Famine, and what kind of rural society followed it?",
+  "a": "About a million deaths, then a smaller, older, more commercial and more Catholic-devout rural society.",
+  "d": [
+   "About a million deaths, then a smaller, younger, more self-sufficient and more secular rural society.",
+   "About two million deaths, then a smaller, older, more commercial and more Catholic-devout rural society.",
+   "About two million deaths, then a smaller, younger, more self-sufficient and more secular rural society."
+  ]
+ },
+ "hist-ire1-s4.10.4": {
+  "q": "How did British opinion and Irish nationalists differ in judging the Famine, and who led the nationalist view?",
+  "a": "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by John Mitchel saw a crime of British government.",
+  "d": [
+   "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by John Mitchel saw a natural disaster worsened by landlords.",
+   "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by William Smith O'Brien saw a crime of British government.",
+   "Many British people saw an opportunity to modernise Irish agriculture, while Irish nationalists led by William Smith O'Brien saw a natural disaster worsened by landlords."
+  ]
+ },
+ "hist-ire1-s4.10.b": {
+  "q": "What two comparisons does a good judgement of private relief and the Famine's impact make?",
+  "a": "It weighs what private relief did against what it could not do, and separates the Famine's immediate impact from its long-term effects.",
+  "d": [
+   "It weighs what private relief did against what it cost its donors, and separates the Famine's immediate impact from its long-term effects.",
+   "It weighs what private relief did against what it could not do, and separates the Famine's impact on the poor from its impact on landlords.",
+   "It weighs what private relief did against what it cost its donors, and separates the Famine's impact on the poor from its impact on landlords."
+  ]
+ },
+ "hist-ire1-s6.0.0": {
+  "q": "The Disenfranchisement Act abolished the forty-shilling freeholders. What county qualification did it set, and what happened to the county electorate?",
+  "a": "It raised the county qualification to £10 freeholders, and the county electorate fell sharply.",
+  "d": [
+   "It raised the county qualification to £20 freeholders, and the county electorate fell sharply.",
+   "It raised the county qualification to £10 freeholders, and the county electorate rose sharply.",
+   "It raised the county qualification to £20 freeholders, and the county electorate rose sharply."
+  ]
+ },
+ "hist-ire1-s6.0.1": {
+  "q": "What did the Irish Reform Act of 1832 do to the number of Irish seats and to the borough vote?",
+  "a": "It raised the number of Irish seats from 100 to 105 and gave the borough vote to £10 householders.",
+  "d": [
+   "It raised the number of Irish seats from 100 to 105 and gave the borough vote to £5 householders.",
+   "It raised the number of Irish seats from 100 to 125 and gave the borough vote to £10 householders.",
+   "It raised the number of Irish seats from 100 to 125 and gave the borough vote to £5 householders."
+  ]
+ },
+ "hist-ire1-s6.0.2": {
+  "q": "Which Act introduced secret voting in Ireland, and who could pressure voters until then?",
+  "a": "The Ballot Act of 1872 introduced secret voting; until then landlords, agents and priests could see and pressure voters.",
+  "d": [
+   "The Ballot Act of 1872 introduced secret voting; until then Poor Law guardians, army officers and judges could see and pressure voters.",
+   "The Franchise Act of 1850 introduced secret voting; until then landlords, agents and priests could see and pressure voters.",
+   "The Franchise Act of 1850 introduced secret voting; until then Poor Law guardians, army officers and judges could see and pressure voters."
+  ]
+ },
+ "hist-ire1-s6.0.3": {
+  "q": "What rated values did the Irish Franchise Act of 1850 set for the county vote and the borough vote?",
+  "a": "The county vote went to occupiers rated at £12 or more, and the borough vote to occupiers rated at £8 or more.",
+  "d": [
+   "The county vote went to occupiers rated at £12 or more, and the borough vote to occupiers rated at £5 or more.",
+   "The county vote went to occupiers rated at £10 or more, and the borough vote to occupiers rated at £8 or more.",
+   "The county vote went to occupiers rated at £10 or more, and the borough vote to occupiers rated at £5 or more."
+  ]
+ },
+ "hist-ire1-s6.0.4": {
+  "q": "What did the 1850 Franchise Act do to the county and borough electorates, and which group drove the county change?",
+  "a": "The county electorate more than doubled because many tenant farmers now qualified, while the borough electorate remained small.",
+  "d": [
+   "The county electorate more than doubled because many small landholders now qualified, while the borough electorate remained small.",
+   "The county electorate more than doubled because many tenant farmers now qualified, while the borough electorate more than doubled too.",
+   "The county electorate more than doubled because many small landholders now qualified, while the borough electorate more than doubled too."
+  ]
+ },
+ "hist-ire1-s6.0.5": {
+  "q": "Whose candidates did well once the county electorate of tenant farmers grew, and at which general election, despite the thinning of small tenants?",
+  "a": "Tenant League candidates did well in 1852, though the Famine, emigration and eviction had already thinned out the small tenants.",
+  "d": [
+   "Tenant League candidates did well in 1865, though the Famine, emigration and eviction had already thinned out the small tenants.",
+   "Repeal Association candidates did well in 1852, though the Famine, emigration and eviction had already thinned out the small tenants.",
+   "Repeal Association candidates did well in 1865, though the Famine, emigration and eviction had already thinned out the small tenants."
+  ]
+ },
+ "hist-ire1-s6.0.b": {
+  "q": "How did the Irish electorate change between 1829 and 1850, and what kept tenant farmers' political weight limited?",
+  "a": "It was cut, nudged up and then widened in the counties, but voting stayed open, so landlords and clergy could still lean on voters.",
+  "d": [
+   "It was widened, cut and then nudged up in the counties, but voting stayed open, so landlords and clergy could still lean on voters.",
+   "It was cut, nudged up and then widened in the counties, but voting became secret, so landlords and clergy lost their hold on voters.",
+   "It was widened, cut and then nudged up in the counties, but voting became secret, so landlords and clergy lost their hold on voters."
+  ]
+ },
+ "hist-ire1-s6.1.0": {
+  "q": "When, where and after what clash was the Orange Order founded, and what did it aim to defend?",
+  "a": "In 1795 near Loughgall, County Armagh, after the Battle of the Diamond, to defend the Protestant ascendancy and the link with Britain.",
+  "d": [
+   "In 1798 near Ballynahinch, County Down, after the Battle of Antrim, to defend the Protestant ascendancy and the link with Britain.",
+   "In 1795 near Loughgall, County Armagh, after the Battle of the Diamond, to defend the Irish Parliament and the Protestant ascendancy.",
+   "In 1798 near Ballynahinch, County Down, after the Battle of Antrim, to defend the Irish Parliament and the Protestant ascendancy."
+  ]
+ }
 }

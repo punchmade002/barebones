@@ -1,127 +1,227 @@
 {
-"econ7-s2.5.5": {"q": "What is the main argument for, and the main argument against, a windfall tax on excess profits?",
- "a": "For: it reduces consumer exploitation and raises revenue. Against: it may deter future investment.",
- "d": ["For: it reduces consumer exploitation and raises revenue. Against: it may encourage the hidden economy.",
-       "For: it lowers inflation and rewards risk-taking. Against: it may deter future investment.",
-       "For: it lowers inflation and rewards risk-taking. Against: it may encourage the hidden economy."]},
-"econ7-s2.5.b": {"q": "What is the purpose of taxes aimed at behaviour, and which goods are the standard example of excise duty?",
- "a": "To change what people do, not just raise money; excise duty on alcohol, tobacco and petrol.",
- "d": ["To change what people do, not just raise money; excise duty on bread, milk and electricity.",
-       "To lower prices for consumers, not just raise money; excise duty on alcohol, tobacco and petrol.",
-       "To lower prices for consumers, not just raise money; excise duty on bread, milk and electricity."]},
-"econ7-s2.6.0": {"q": "What is a subsidy meant to do, and how does the government support public transport with one?",
- "a": "A payment from the government to encourage production or consumption of a good; for public transport, the government pays part of the provider's cost.",
- "d": ["A payment from the government to encourage production or consumption of a good; for public transport, the government charges the provider a fee on each journey.",
-       "A payment from the government to discourage production or consumption of a good; for public transport, the government pays part of the provider's cost.",
-       "A payment from the government to discourage production or consumption of a good; for public transport, the government charges the provider a fee on each journey."]},
-"econ7-s2.6.1": {"q": "What is a grant, and which examples does the course give?",
- "a": "A usually one-off payment for a stated purpose, such as buying equipment; examples include grants for milking machines, electric vehicles and solar panels.",
- "d": ["A usually one-off payment for a stated purpose, such as buying equipment; examples include grants for bus fares, school meals and pensions.",
-       "A regular payment on every unit sold, such as cutting the shelf price; examples include grants for milking machines, electric vehicles and solar panels.",
-       "A regular payment on every unit sold, such as cutting the shelf price; examples include grants for bus fares, school meals and pensions."]},
-"econ7-s2.6.2": {"q": "How does a subsidy shift the supply curve, and what happens to equilibrium price and quantity?",
- "a": "Supply increases, so S shifts to the right (or down); the new equilibrium price is lower and the quantity higher.",
- "d": ["Supply increases, so S shifts to the right (or down); the new equilibrium price is higher and the quantity lower.",
-       "Supply decreases, so S shifts to the left (or up); the new equilibrium price is lower and the quantity higher.",
-       "Supply decreases, so S shifts to the left (or up); the new equilibrium price is higher and the quantity lower."]},
-"econ7-s2.6.3": {"q": "Under a subsidy, what do producers receive per unit, and how is the government's total cost worked out?",
- "a": "Producers receive the market price plus the subsidy; the cost is subsidy per unit × quantity sold after the subsidy.",
- "d": ["Producers receive the market price plus the subsidy; the cost is subsidy per unit × quantity sold before the subsidy.",
-       "Producers receive the market price minus the subsidy; the cost is subsidy per unit × quantity sold after the subsidy.",
-       "Producers receive the market price minus the subsidy; the cost is subsidy per unit × quantity sold before the subsidy."]},
-"econ7-s2.6.b": {"q": "How does a subsidy compare with a tax, and what does it do to firms' supply and the price to buyers?",
- "a": "It works like a tax in reverse: it lowers costs, so firms supply more and the price to buyers falls.",
- "d": ["It works like a tax in reverse: it raises demand, so firms supply more and the price to buyers rises.",
-       "It works like a price ceiling: it lowers costs, so firms supply more and the price to buyers falls.",
-       "It works like a price ceiling: it raises demand, so firms supply more and the price to buyers rises."]},
-"econ7-s2.7.1": {"q": "What is the evaluation point on the cost of a subsidy, and how does that cost change if the quantity rises?",
- "a": "There is an opportunity cost, as the money could fund health, housing or education; the cost rises if the quantity rises.",
- "d": ["There is an opportunity cost, as the money could fund health, housing or education; the cost falls if the quantity rises.",
-       "There is a tax cost, as the money must be raised through higher excise duty; the cost rises if the quantity rises.",
-       "There is a tax cost, as the money must be raised through higher excise duty; the cost falls if the quantity rises."]},
-"econ7-s2.7.2": {"q": "What drawbacks of subsidies are noted on who benefits, dependence, and whether polluters pay?",
- "a": "It may mainly help those who could afford the product anyway; it may also encourage over-reliance, and it does not make polluters pay.",
- "d": ["It may mainly help those who could afford the product anyway; it may also raise the price to buyers, and it makes polluters pay.",
-       "It may mainly help those on the lowest incomes; it may also encourage over-reliance, and it makes polluters pay.",
-       "It may mainly help those on the lowest incomes; it may also raise the price to buyers, and it does not make polluters pay."]},
-"econ7-s2.7.3": {"q": "For the same aim, how does a tax differ from a subsidy in its effect on behaviour and on the government's money?",
- "a": "A tax discourages the harmful activity and raises revenue, while a subsidy encourages the better alternative and costs the government money.",
- "d": ["A tax discourages the harmful activity and raises revenue, while a subsidy rewards the harmful activity and saves the government money.",
-       "A tax encourages the better alternative and lowers revenue, while a subsidy encourages the better alternative and costs the government money.",
-       "A tax encourages the better alternative and lowers revenue, while a subsidy rewards the harmful activity and saves the government money."]},
-"econ7-s2.7.4": {"q": "How should a tax-versus-subsidy question be answered, and what should the answer depend on?",
- "a": "Either can be argued; give reasons and say it depends on factors such as elasticity and the cost to the government.",
- "d": ["Either can be argued; give reasons and say it depends on factors such as profits and the number of firms.",
-       "A subsidy is the correct choice; give reasons and say it depends on factors such as elasticity and the cost to the government.",
-       "A subsidy is the correct choice; give reasons and say it depends on factors such as profits and the number of firms."]},
-"econ7-s2.7.b": {"q": "Why are subsidies popular with governments, and what is the drawback compared with other tools?",
- "a": "They reward the behaviour the government wants, but they cost money and a tax may be a better tool for the same aim.",
- "d": ["They reward the behaviour the government wants, but they cost jobs and a quota may be a better tool for the same aim.",
-       "They make polluters pay for the damage they do, but they cost money and a tax may be a better tool for the same aim.",
-       "They make polluters pay for the damage they do, but they cost jobs and a quota may be a better tool for the same aim."]},
-"econ7-s2.8.0": {"q": "What is a maximum price meant to achieve, and where must it be set relative to equilibrium to have any effect?",
- "a": "To stop consumers paying excessive prices; it only has effect if set below the equilibrium price, and a ceiling above it does nothing.",
- "d": ["To stop consumers paying excessive prices; it only has effect if set above the equilibrium price, and a ceiling below it does nothing.",
-       "To stop producers receiving unfairly low prices; it only has effect if set below the equilibrium price, and a ceiling above it does nothing.",
-       "To stop producers receiving unfairly low prices; it only has effect if set above the equilibrium price, and a ceiling below it does nothing."]},
-"econ7-s2.8.1": {"q": "At a binding maximum price, how do quantity demanded and supplied compare, and which quantity is actually traded?",
- "a": "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the lower quantity supplied.",
- "d": ["Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the higher quantity demanded.",
-       "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the lower quantity demanded.",
-       "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the higher quantity supplied."]},
-"econ7-s2.8.4": {"q": "What are Irish rent controls called, and what EU measure is another example of a ceiling below the market price?",
- "a": "Rent Pressure Zones, introduced in 2016; a proposed EU limit on electricity prices during the 2022 energy crisis.",
- "d": ["Rent Pressure Zones, introduced in 2016; a proposed EU limit on fuel prices during the 2008 financial crisis.",
-       "Rent Stability Zones, introduced in 2016; a proposed EU limit on electricity prices during the 2022 energy crisis.",
-       "Rent Stability Zones, introduced in 2016; a proposed EU limit on fuel prices during the 2008 financial crisis."]},
-"econ7-s2.8.5": {"q": "At a maximum price of €4, demand is 80 and supply is 20. What is the gap and how is it found?",
- "a": "A shortage of 60, found as demand of 80 minus supply of 20.",
- "d": ["A shortage of 100, found as demand of 80 plus supply of 20.",
-       "A surplus of 60, found as demand of 80 minus supply of 20.",
-       "A surplus of 100, found as demand of 80 plus supply of 20."]},
-"econ7-s2.8.b": {"q": "What is a maximum price, and what problem does it cause if the limit is set badly?",
- "a": "A legal limit above which a good cannot be sold, to protect consumers; it creates a shortage if set too low.",
- "d": ["A legal limit above which a good cannot be sold, to protect consumers; it creates a surplus if set too high.",
-       "A legal limit below which a good cannot be sold, to protect consumers; it creates a shortage if set too low.",
-       "A legal limit below which a good cannot be sold, to protect consumers; it creates a surplus if set too high."]},
-"econ7-s2.9.0": {"q": "What are minimum prices used for, and where must one be set relative to equilibrium to have any effect?",
- "a": "To protect incomes, stabilise markets and enforce public health measures; it only has effect if set above the equilibrium price.",
- "d": ["To protect incomes, stabilise markets and enforce public health measures; it only has effect if set below the equilibrium price.",
-       "To protect consumers from high prices, lower costs and guarantee supply to buyers; it only has effect if set above the equilibrium price.",
-       "To protect consumers from high prices, lower costs and guarantee supply to buyers; it only has effect if set below the equilibrium price."]},
-"econ7-s2.9.1": {"q": "At a binding minimum price, how do quantity supplied and demanded compare, and which quantity is actually traded?",
- "a": "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the lower quantity demanded.",
- "d": ["Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the higher quantity supplied.",
-       "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the lower quantity supplied.",
-       "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the higher quantity demanded."]},
-"econ7-s2.9.2": {"q": "What are the consequences of a minimum price above equilibrium for unsold goods, producers and consumers?",
- "a": "Goods go unsold and the government may buy the surplus at taxpayers' cost; producers may over-produce, and consumers pay more and buy less.",
- "d": ["Goods go unsold and the government may buy the surplus at taxpayers' cost; producers may cut output, and consumers pay less and buy more.",
-       "Goods run short and the government may ration supply through queues; producers may over-produce, and consumers pay less and buy more.",
-       "Goods run short and the government may ration supply through queues; producers may cut output, and consumers pay more and buy less."]},
-"econ7-s2.9.3": {"q": "What does minimum unit pricing on alcohol do, and under which law is it set?",
- "a": "It sets a minimum price per unit of alcohol to deter harmful consumption, under the Public Health (Alcohol) Act 2018.",
- "d": ["It sets a minimum price per unit of alcohol to deter harmful consumption, under the Intoxicating Liquor Act 2008.",
-       "It sets a minimum tax per unit of alcohol to raise revenue, under the Public Health (Alcohol) Act 2018.",
-       "It sets a minimum tax per unit of alcohol to raise revenue, under the Intoxicating Liquor Act 2008."]},
-"econ7-s2.9.4": {"q": "What kind of price control is the national minimum wage, and where is its effect on employment covered?",
- "a": "A price floor in the labour market, with its effect on employment covered in the Labour market chapter.",
- "d": ["A price floor in the housing market, with its effect on rents covered in the Housing chapter.",
-       "A price ceiling in the labour market, with its effect on employment covered in the Labour market chapter.",
-       "A price ceiling in the housing market, with its effect on rents covered in the Housing chapter."]},
-"econ7-s2.9.5": {"q": "What is a quota, and what happened to Irish milk quotas?",
- "a": "A maximum limit on the quantity produced, with penalties if exceeded; Irish milk quotas were removed in 2015.",
- "d": ["A maximum limit on the quantity produced, with penalties if exceeded; Irish milk quotas were introduced in 2015.",
-       "A minimum target for the quantity produced, with penalties if missed; Irish milk quotas were removed in 2015.",
-       "A minimum target for the quantity produced, with penalties if missed; Irish milk quotas were introduced in 2015."]},
-"econ7-s2.9.6": {"q": "At a minimum price of €8 with demand 40 and supply 100, what is the surplus and the cost of the government buying it?",
- "a": "The surplus is 60, and buying it would cost €8 × 60 = €480.",
- "d": ["The surplus is 60, and buying it would cost €8 × 100 = €800.",
-       "The surplus is 140, and buying it would cost €8 × 140 = €1,120.",
-       "The surplus is 140, and buying it would cost €8 × 100 = €800."]},
-"econ7-s2.9.b": {"q": "What is a minimum price, what is it for, and what problem does it create if set badly?",
- "a": "A legal floor below which a good cannot be sold, to protect producers or deter consumption; it creates a surplus if set above equilibrium.",
- "d": ["A legal floor below which a good cannot be sold, to protect producers or deter consumption; it creates a shortage if set below equilibrium.",
-       "A legal limit above which a good cannot be sold, to protect producers or deter consumption; it creates a surplus if set above equilibrium.",
-       "A legal limit above which a good cannot be sold, to protect producers or deter consumption; it creates a shortage if set below equilibrium."]}
+ "econ7-s2.5.5": {
+  "q": "What is the main argument for, and the main argument against, a windfall tax on excess profits?",
+  "a": "For: it reduces consumer exploitation and raises revenue. Against: it may deter future investment.",
+  "d": [
+   "For: it reduces consumer exploitation and raises revenue. Against: it may encourage the hidden economy.",
+   "For: it encourages firms to raise prices and cuts revenue. Against: it may deter future investment.",
+   "For: it encourages firms to raise prices and cuts revenue. Against: it may encourage the hidden economy."
+  ]
+ },
+ "econ7-s2.5.b": {
+  "q": "What is the purpose of taxes aimed at behaviour, and which goods are the standard example of excise duty?",
+  "a": "To change what people do, not just raise money; excise duty on alcohol, tobacco and petrol.",
+  "d": [
+   "To change what people do, not just raise money; excise duty on bread, milk and electricity.",
+   "To lower prices for consumers, not just raise money; excise duty on alcohol, tobacco and petrol.",
+   "To lower prices for consumers, not just raise money; excise duty on bread, milk and electricity."
+  ]
+ },
+ "econ7-s2.6.0": {
+  "q": "What is a subsidy meant to do, and how does the government support public transport with one?",
+  "a": "A payment from the government to encourage production or consumption of a good; for public transport, the government pays part of the provider's cost.",
+  "d": [
+   "A payment from the government to encourage production or consumption of a good; for public transport, the government charges the provider a fee on each journey.",
+   "A payment from the government to discourage production or consumption of a good; for public transport, the government pays part of the provider's cost.",
+   "A payment from the government to discourage production or consumption of a good; for public transport, the government charges the provider a fee on each journey."
+  ]
+ },
+ "econ7-s2.6.1": {
+  "q": "What is a grant, and which examples does the course give?",
+  "a": "A usually one-off payment for a stated purpose, such as buying equipment; examples include grants for milking machines, electric vehicles and solar panels.",
+  "d": [
+   "A usually one-off payment for a stated purpose, such as buying equipment; examples include grants for bus fares, school meals and pensions.",
+   "A regular payment on every unit sold, such as cutting the shelf price; examples include grants for milking machines, electric vehicles and solar panels.",
+   "A regular payment on every unit sold, such as cutting the shelf price; examples include grants for bus fares, school meals and pensions."
+  ]
+ },
+ "econ7-s2.6.2": {
+  "q": "A subsidy lowers firms' costs, so supply increases and S shifts to the right (or down). How do the new equilibrium price and quantity compare with the old?",
+  "a": "The new equilibrium price is lower and the quantity higher.",
+  "d": [
+   "The new equilibrium price is higher and the quantity lower.",
+   "The new equilibrium price is higher and the quantity higher.",
+   "The new equilibrium price is unchanged and the quantity higher."
+  ]
+ },
+ "econ7-s2.6.3": {
+  "q": "Under a subsidy, producers receive the market price plus the subsidy. How is the government's total cost worked out?",
+  "a": "Subsidy per unit × quantity sold after the subsidy.",
+  "d": [
+   "Subsidy per unit × quantity sold before the subsidy.",
+   "Market price per unit × quantity sold after the subsidy.",
+   "Subsidy per unit × consumer price after the subsidy."
+  ]
+ },
+ "econ7-s2.6.b": {
+  "q": "How does a subsidy compare with a tax? A subsidy lowers firms' costs, so supply rises and the price to buyers falls.",
+  "a": "It works like a tax in reverse.",
+  "d": [
+   "It works like a tax, in the same way.",
+   "It works like a tax on profits.",
+   "It works like a tax paid by buyers."
+  ]
+ },
+ "econ7-s2.7.1": {
+  "q": "What is the evaluation point on the cost of a subsidy, and how does that cost change if the quantity rises?",
+  "a": "There is an opportunity cost, as the money could fund health, housing or education; the cost rises if the quantity rises.",
+  "d": [
+   "There is an opportunity cost, as the money could fund health, housing or education; the cost stays the same if the quantity rises.",
+   "There is a tax cost, as the money must be raised through higher excise duty; the cost rises if the quantity rises.",
+   "There is a tax cost, as the money must be raised through higher excise duty; the cost stays the same if the quantity rises."
+  ]
+ },
+ "econ7-s2.7.2": {
+  "q": "What drawbacks of subsidies are noted on who benefits, dependence, and whether polluters pay?",
+  "a": "It may mainly help those who could afford the product anyway; it may also encourage over-reliance, and it does not make polluters pay.",
+  "d": [
+   "It may mainly help those who could afford the product anyway; it may also raise the price to buyers, and it makes polluters pay.",
+   "It may mainly help those on the lowest incomes; it may also encourage over-reliance, and it makes polluters pay.",
+   "It may mainly help those on the lowest incomes; it may also raise the price to buyers, and it does not make polluters pay."
+  ]
+ },
+ "econ7-s2.7.3": {
+  "q": "For the same aim, how does a tax differ from a subsidy in its effect on behaviour and on the government's money?",
+  "a": "A tax discourages the harmful activity and raises revenue, while a subsidy encourages the better alternative and costs the government money.",
+  "d": [
+   "A tax discourages the harmful activity and raises revenue, while a subsidy rewards the harmful activity and saves the government money.",
+   "A tax encourages the better alternative and lowers revenue, while a subsidy encourages the better alternative and costs the government money.",
+   "A tax encourages the better alternative and lowers revenue, while a subsidy rewards the harmful activity and saves the government money."
+  ]
+ },
+ "econ7-s2.7.4": {
+  "q": "How should a tax-versus-subsidy question be answered, and what should the answer depend on?",
+  "a": "Either can be argued; give reasons and say it depends on factors such as elasticity and the cost to the government.",
+  "d": [
+   "Either can be argued; give reasons and say it depends on factors such as profits and the number of firms.",
+   "A subsidy is the correct choice; give reasons and say it depends on factors such as elasticity and the cost to the government.",
+   "A subsidy is the correct choice; give reasons and say it depends on factors such as profits and the number of firms."
+  ]
+ },
+ "econ7-s2.7.b": {
+  "q": "Why are subsidies popular with governments, and what is the drawback compared with other tools?",
+  "a": "They reward the behaviour the government wants, but they cost money and a tax may be a better tool for the same aim.",
+  "d": [
+   "They reward the behaviour the government wants, but they cost jobs and a quota may be a better tool for the same aim.",
+   "They make polluters pay for the damage they do, but they cost money and a tax may be a better tool for the same aim.",
+   "They make polluters pay for the damage they do, but they cost jobs and a quota may be a better tool for the same aim."
+  ]
+ },
+ "econ7-s2.8.0": {
+  "q": "A maximum price is meant to stop consumers paying excessive prices. Where must it be set relative to equilibrium to have any effect?",
+  "a": "Below the equilibrium price; a ceiling above it does nothing.",
+  "d": [
+   "Above the equilibrium price; a ceiling below it does nothing.",
+   "At the equilibrium price; a ceiling set elsewhere does nothing.",
+   "Above the equilibrium price; a ceiling below it stops all trade."
+  ]
+ },
+ "econ7-s2.8.1": {
+  "q": "At a binding maximum price, how do quantity demanded and supplied compare, and which quantity is actually traded?",
+  "a": "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the lower quantity supplied.",
+  "d": [
+   "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the higher quantity demanded.",
+   "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the lower quantity demanded.",
+   "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the higher quantity supplied."
+  ]
+ },
+ "econ7-s2.8.4": {
+  "q": "What are Irish rent controls called, and what EU measure is another example of a ceiling below the market price?",
+  "a": "Rent Pressure Zones, introduced in 2016; a proposed EU limit on electricity prices during the 2022 energy crisis.",
+  "d": [
+   "Rent Pressure Zones, introduced in 2016; a proposed EU limit on fuel prices during the 2008 financial crisis.",
+   "Rent Stability Zones, introduced in 2016; a proposed EU limit on electricity prices during the 2022 energy crisis.",
+   "Rent Stability Zones, introduced in 2016; a proposed EU limit on fuel prices during the 2008 financial crisis."
+  ]
+ },
+ "econ7-s2.8.5": {
+  "q": "At a maximum price of €4, demand is 80 and supply is 20. What is the size of the shortage, and how is it found?",
+  "a": "A shortage of 60, found as demand of 80 minus supply of 20.",
+  "d": [
+   "A shortage of 100, found as demand of 80 plus supply of 20.",
+   "A shortage of 40, found as twice the supply of 20.",
+   "A shortage of 80, found as the demand of 80 alone."
+  ]
+ },
+ "econ7-s2.8.b": {
+  "q": "What is a maximum price, and what problem does it cause if the limit is set badly?",
+  "a": "A legal limit above which a good cannot be sold, to protect consumers; it creates a shortage if set too low.",
+  "d": [
+   "A legal limit above which a good cannot be sold, to protect consumers; it creates a surplus if set too high.",
+   "A legal limit below which a good cannot be sold, to protect consumers; it creates a shortage if set too low.",
+   "A legal limit below which a good cannot be sold, to protect consumers; it creates a surplus if set too high."
+  ]
+ },
+ "econ7-s2.9.0": {
+  "q": "What are minimum prices used for, and where must one be set relative to equilibrium to have any effect?",
+  "a": "To protect incomes, stabilise markets and enforce public health measures; it only has effect if set above the equilibrium price.",
+  "d": [
+   "To protect incomes, stabilise markets and enforce public health measures; it only has effect if set below the equilibrium price.",
+   "To protect consumers from high prices, lower costs and guarantee supply to buyers; it only has effect if set above the equilibrium price.",
+   "To protect consumers from high prices, lower costs and guarantee supply to buyers; it only has effect if set below the equilibrium price."
+  ]
+ },
+ "econ7-s2.9.1": {
+  "q": "At a binding minimum price, how do quantity supplied and demanded compare, and which quantity is actually traded?",
+  "a": "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the lower quantity demanded.",
+  "d": [
+   "Quantity supplied exceeds quantity demanded, a surplus; the quantity traded is the higher quantity supplied.",
+   "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the lower quantity supplied.",
+   "Quantity demanded exceeds quantity supplied, a shortage; the quantity traded is the higher quantity demanded."
+  ]
+ },
+ "econ7-s2.9.2": {
+  "q": "What are the consequences of a minimum price above equilibrium for unsold goods, producers and consumers?",
+  "a": "Goods go unsold and the government may buy the surplus at taxpayers' cost; producers may over-produce, and consumers pay more and buy less.",
+  "d": [
+   "Goods go unsold and the government may buy the surplus at taxpayers' cost; producers may cut output, and consumers pay less and buy more.",
+   "Goods run short and the government may ration supply through queues; producers may over-produce, and consumers pay less and buy more.",
+   "Goods run short and the government may ration supply through queues; producers may cut output, and consumers pay more and buy less."
+  ]
+ },
+ "econ7-s2.9.3": {
+  "q": "What does minimum unit pricing on alcohol do, and under which law is it set?",
+  "a": "It sets a minimum price per unit of alcohol to deter harmful consumption, under the Public Health (Alcohol) Act 2018.",
+  "d": [
+   "It sets a minimum price per unit of alcohol to deter harmful consumption, under the Intoxicating Liquor Act 2008.",
+   "It sets a minimum tax per unit of alcohol to deter harmful consumption, under the Public Health (Alcohol) Act 2018.",
+   "It sets a minimum tax per unit of alcohol to deter harmful consumption, under the Intoxicating Liquor Act 2008."
+  ]
+ },
+ "econ7-s2.9.4": {
+  "q": "What kind of price control is the national minimum wage, and in which market does it operate?",
+  "a": "A price floor in the labour market, with its effect on employment covered in the Labour market chapter.",
+  "d": [
+   "A price floor in the housing market, with its effect on rents covered in the Housing chapter.",
+   "A price ceiling in the labour market, with its effect on employment covered in the Labour market chapter.",
+   "A price ceiling in the housing market, with its effect on rents covered in the Housing chapter."
+  ]
+ },
+ "econ7-s2.9.5": {
+  "q": "What is a quota, and what happened to Irish milk quotas?",
+  "a": "A maximum limit on the quantity produced, with penalties if exceeded; Irish milk quotas were removed in 2015.",
+  "d": [
+   "A maximum limit on the quantity produced, with penalties if exceeded; Irish milk quotas were introduced in 2015.",
+   "A minimum target for the quantity produced, with penalties if missed; Irish milk quotas were removed in 2015.",
+   "A minimum target for the quantity produced, with penalties if missed; Irish milk quotas were introduced in 2015."
+  ]
+ },
+ "econ7-s2.9.6": {
+  "q": "At a minimum price of €8 with demand 40 and supply 100, what is the surplus and the cost of the government buying it?",
+  "a": "The surplus is 60, and buying it would cost €8 × 60 = €480.",
+  "d": [
+   "The surplus is 40, and buying it would cost €8 × 40 = €320.",
+   "The surplus is 140, and buying it would cost €8 × 140 = €1,120.",
+   "The surplus is 100, and buying it would cost €8 × 100 = €800."
+  ]
+ },
+ "econ7-s2.9.b": {
+  "q": "A minimum price is a legal floor below which a good cannot be sold, used to protect producers or deter consumption. What problem does it create if it is set above equilibrium?",
+  "a": "A surplus, because quantity supplied is greater than quantity demanded.",
+  "d": [
+   "A shortage, because quantity demanded is greater than quantity supplied.",
+   "No change in quantity, because the floor binds when set below equilibrium.",
+   "A lower price for consumers, because the floor pushes the price down."
+  ]
+ }
 }

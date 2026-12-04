@@ -21,7 +21,7 @@
   ]
  },
  "geo-region-concept-s4.9.1": {
-  "q": "How does secondary activity differ between core and peripheral regions, including how peripheral factories are often supported?",
+  "q": "How does secondary activity differ between core and peripheral regions?",
   "a": "Concentrations of manufacturing and multinational investment in the core; few, small and often grant-aided factories in the periphery.",
   "d": [
    "Concentrations of manufacturing and multinational investment in the core; few, small and often state-owned factories in the periphery.",
@@ -39,12 +39,12 @@
   ]
  },
  "geo-region-concept-s4.9.b": {
-  "q": "What is the clearest difference between core and peripheral regions, and how should the two be compared?",
-  "a": "The kind of work people do, compared sector by sector: primary, secondary and tertiary.",
+  "q": "Which difference between core and peripheral regions is compared sector by sector across primary, secondary and tertiary?",
+  "a": "The kind of work people do.",
   "d": [
-   "The kind of work people do, compared county by county: urban, suburban and rural.",
-   "The amount of money people earn, compared sector by sector: primary, secondary and tertiary.",
-   "The amount of money people earn, compared county by county: urban, suburban and rural."
+   "The amount of money people earn.",
+   "The age of people's homes.",
+   "The size of the population."
   ]
  },
  "geo-region-continental-s1.11.1": {
@@ -84,12 +84,12 @@
   ]
  },
  "geo-region-continental-s1.50.1": {
-  "q": "Which minerals does the Chota Nagpur Plateau mostly hold, and which industry is based on them?",
+  "q": "Which resources does the Chota Nagpur Plateau mostly hold, and which industry is based on them?",
   "a": "It holds most of India's coal and iron ore, so it is the basis of the steel industry.",
   "d": [
-   "It holds most of India's coal and iron ore, so it is the basis of the textile industry.",
-   "It holds most of India's bauxite and copper ore, so it is the basis of the steel industry.",
-   "It holds most of India's bauxite and copper ore, so it is the basis of the textile industry."
+   "It holds most of India's cotton and jute, so it is the basis of the textile industry.",
+   "It holds most of India's tea and sugar cane, so it is the basis of the food-processing industry.",
+   "It holds most of India's rubber and timber, so it is the basis of the furniture industry."
   ]
  },
  "geo-region-continental-s1.54.3": {
@@ -111,12 +111,12 @@
   ]
  },
  "geo-region-continental-s1.55.3": {
-  "q": "What did the Licence Raj require of factory owners, and what effect did it have on industry?",
-  "a": "Permits to start or expand a factory, which made industry inefficient.",
+  "q": "What did India's industrial controls of 1947–1991 require a factory owner to obtain before starting or expanding, which made industry inefficient?",
+  "a": "Permits from the government.",
   "d": [
-   "Permits to start or expand a factory, which made industry dependent on foreign aid.",
-   "Foreign partners to start or expand a factory, which made industry inefficient.",
-   "Foreign partners to start or expand a factory, which made industry dependent on foreign aid."
+   "Partners from overseas firms.",
+   "Bank loans from the government.",
+   "Import quotas from the government."
   ]
  },
  "geo-region-continental-s1.56.1": {
@@ -165,20 +165,20 @@
   ]
  },
  "geo-region-continental-s1.58.b": {
-  "q": "What is a location factor, and which factor was decisive for India's oldest industries?",
-  "a": "A reason a factory is sited in one place; raw materials were decisive for India's oldest industries.",
+  "q": "A location factor is a reason a factory is sited in one place. Which such factor was decisive for India's oldest industries?",
+  "a": "Raw materials were decisive for India's oldest industries.",
   "d": [
-   "A reason a factory is sited in one place; cheap labour was decisive for India's oldest industries.",
-   "A permit that lets a factory be sited in one place; raw materials were decisive for India's oldest industries.",
-   "A permit that lets a factory be sited in one place; cheap labour was decisive for India's oldest industries."
+   "Cheap labour was decisive for India's oldest industries.",
+   "Government licences were decisive for India's oldest industries.",
+   "Foreign capital was decisive for India's oldest industries."
   ]
  },
  "geo-region-continental-s1.62.0": {
-  "q": "How has government policy changed where industry locates in India, in the licensing era and now?",
+  "q": "How has government policy changed where industry locates in India?",
   "a": "Licensing shaped where firms could expand, and incentive schemes now steer firms to chosen sites.",
   "d": [
-   "Licensing shaped where firms could expand, and market forces alone now steer firms to chosen sites.",
    "Import quotas shaped where firms could expand, and incentive schemes now steer firms to chosen sites.",
+   "Licensing shaped where firms could expand, and market forces alone now steer firms to chosen sites.",
    "Import quotas shaped where firms could expand, and market forces alone now steer firms to chosen sites."
   ]
  },
@@ -192,21 +192,21 @@
   ]
  },
  "geo-region-continental-s1.64.4": {
-  "q": "In India's electronics assembly, which firm assembles which product, and where?",
-  "a": "Foxconn assembles Apple iPhones at Sriperumbudur, near Chennai.",
+  "q": "Which firm assembles Apple iPhones in India, and where?",
+  "a": "Foxconn, at Sriperumbudur, near Chennai.",
   "d": [
-   "Hyundai assembles Apple iPhones at Manesar, in Haryana.",
-   "Foxconn assembles Sony televisions at Manesar, in Haryana.",
-   "Hyundai assembles Sony televisions at Sriperumbudur, near Chennai."
+   "Foxconn, at Noida, near Delhi.",
+   "Samsung, at Sriperumbudur, near Chennai.",
+   "Samsung, at Noida, near Delhi."
   ]
  },
  "geo-region-continental-s1.66.b": {
-  "q": "Which sector now dominates the Indian economy, and which activities does it include?",
+  "q": "Which sector dominates the Indian economy now, and which activities does it include?",
   "a": "Tertiary activities (services such as IT, tourism and transport) now dominate the Indian economy.",
   "d": [
-   "Tertiary activities (services such as IT, tourism and transport) dominated the Indian economy before 1991.",
    "Secondary activities (industries such as steel, cars and textiles) now dominate the Indian economy.",
-   "Secondary activities (industries such as steel, cars and textiles) dominated the Indian economy before 1991."
+   "Primary activities (farming, forestry and fishing) now dominate the Indian economy.",
+   "Quaternary activities (research and knowledge work) now dominate the Indian economy."
   ]
  },
  "geo-region-continental-s1.69.0": {

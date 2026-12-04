@@ -9,21 +9,21 @@
   ]
  },
  "hom-meal-planning-s1.7.0": {
-  "q": "When answering questions on food choice data, what do you describe first, and what supports it?",
+  "q": "When answering a food choice data question, what should you start with, and what supports it?",
   "a": "Describe the overall trend first, then support it with specific figures read from the data.",
   "d": [
-   "Describe the overall trend first, then support it with the healthy eating guidelines for the group.",
+   "Describe the overall trend first, then support it with the factors that shape food choices.",
    "Suggest reasons first, then support them with specific figures read from the data.",
-   "Suggest reasons first, then support them with the healthy eating guidelines for the group."
+   "Suggest reasons first, then support them with the factors that shape food choices."
   ]
  },
  "hom-meal-planning-s1.7.1": {
   "q": "How should you compare two groups, such as parents and children, in a food choice data answer?",
   "a": "State which group is higher and by how much.",
   "d": [
-   "State which group is healthier and by how much.",
    "State which group is higher and the reason why.",
-   "State which group is healthier and the reason why."
+   "State the reason the groups differ and by how much.",
+   "Describe each group's trend and by how much."
   ]
  },
  "hom-meal-planning-s1.7.2": {
@@ -36,7 +36,7 @@
   ]
  },
  "hom-meal-planning-s1.7.4": {
-  "q": "What should you comment on about the results in a food choice data answer?",
+  "q": "Besides whether the results meet the healthy eating guidelines, what should you comment on about the results?",
   "a": "What the results mean for planning meals or for health and health education.",
   "d": [
    "What the results mean for food prices or for health and health education.",
@@ -54,21 +54,21 @@
   ]
  },
  "hom-meal-planning-s1.8.0": {
-  "q": "When comparing meal patterns between countries, which two things are compared?",
+  "q": "When comparing meal patterns between countries, which two features are compared?",
   "a": "When the main meal is eaten and how many meals are normal.",
   "d": [
    "When the main meal is eaten and how much each meal costs.",
-   "What the main meal contains and how many meals are normal.",
-   "What the main meal contains and how much each meal costs."
+   "Where the main meal is eaten and how many meals are normal.",
+   "Where the main meal is eaten and how much each meal costs."
   ]
  },
  "hom-meal-planning-s1.8.1": {
   "q": "What theme day or week is suggested for discussing food choice, and what is the example?",
   "a": "A theme day or week on the foods of a culture or period, such as a traditional Irish breakfast.",
   "d": [
-   "A theme day or week on the foods of a culture or period, such as a traditional Irish dinner.",
-   "A theme day or week on the foods of a food group or nutrient, such as a traditional Irish breakfast.",
-   "A theme day or week on the foods of a food group or nutrient, such as a traditional Irish dinner."
+   "A theme day or week on the foods of a food group or nutrient, such as a high-fibre breakfast.",
+   "A theme day or week on the foods of a food group or nutrient, such as a high-protein dinner.",
+   "A theme day or week on the foods of a sport or hobby, such as a match-day dinner."
   ]
  },
  "hom-meal-planning-s1.8.b": {
@@ -78,9 +78,9 @@
   "q": "What does household spending on goods and services support?",
   "a": "The businesses that supply them, and the jobs those businesses provide.",
   "d": [
+   "The businesses that supply them, and the jobs those businesses cut.",
    "The businesses that supply them, and the savings those businesses hold.",
-   "The banks that lend for them, and the jobs those banks provide.",
-   "The banks that lend for them, and the savings those banks hold."
+   "The businesses that supply them, and the debts those businesses owe."
   ]
  },
  "hom-personal-finance-s1.0.1": {
@@ -88,62 +88,62 @@
   "a": "Public services and State welfare payments.",
   "d": [
    "Public services and household mortgage payments.",
-   "Business wages and State welfare payments.",
-   "Business wages and household mortgage payments."
+   "Public services and household rent payments.",
+   "Public services and household savings accounts."
   ]
  },
  "hom-personal-finance-s1.0.2": {
   "q": "Which tax do household property purchases generate, and who receives it as income?",
   "a": "Stamp duty, a tax that is income for the State.",
   "d": [
-   "Stamp duty, a tax that is income for the seller.",
+   "Income tax, a tax that is income for the State.",
    "Capital gains tax, a tax that is income for the State.",
-   "Capital gains tax, a tax that is income for the seller."
+   "Inheritance tax, a tax that is income for the State."
   ]
  },
  "hom-personal-finance-s1.0.3": {
-  "q": "How do households supply the workforce, and why does teaching children money management matter?",
-  "a": "Children who grow up in families become the future workers, so families that teach children money management also prepare the next generation.",
+  "q": "Children who grow up in families become what, and what does teaching them money management prepare?",
+  "a": "The future workers, and the next generation.",
   "d": [
-   "Children who grow up in families become the future workers, so families that teach children money management also raise the current household income.",
-   "Children who grow up in families become the future employers, so families that teach children money management also prepare the next generation.",
-   "Children who grow up in families become the future employers, so families that teach children money management also raise the current household income."
+   "The future employers, and the next generation.",
+   "The future consumers, and the next generation.",
+   "The future pensioners, and the next generation."
   ]
  },
  "hom-personal-finance-s1.0.4": {
   "q": "How do families usually run their finances, and when might they need State aid such as MABS?",
   "a": "Usually independently, but they may need State aid, such as welfare payments or help from MABS, when income falls short of need.",
   "d": [
-   "Usually independently, but they may need State aid, such as welfare payments or help from MABS, when a tax bill falls due.",
-   "Usually under State supervision, but they may need State aid, such as welfare payments or help from MABS, when income falls short of need.",
-   "Usually under State supervision, but they may need State aid, such as welfare payments or help from MABS, when a tax bill falls due."
+   "Usually jointly with other families, but they may need State aid, such as welfare payments or help from MABS, when income falls short of need.",
+   "Usually through their employer, but they may need State aid, such as welfare payments or help from MABS, when income falls short of need.",
+   "Usually jointly with their neighbours, but they may need State aid, such as welfare payments or help from MABS, when income falls short of need."
   ]
  },
  "hom-personal-finance-s1.0.b": {
   "q": "What is a household, and why is it the basic financial unit of the economy?",
   "a": "A group who share a home and make shared decisions about income, spending and saving, because everything the economy produces is ultimately bought, taxed or worked for by households.",
   "d": [
-   "A group who share a home and make shared decisions about income, spending and saving, because everything the economy produces is ultimately sold, lent or invested by businesses.",
    "A group related by blood who make shared decisions about income, spending and saving, because everything the economy produces is ultimately bought, taxed or worked for by households.",
-   "A group related by blood who make shared decisions about income, spending and saving, because everything the economy produces is ultimately sold, lent or invested by businesses."
+   "A group who share a home but make separate decisions about income, spending and saving, because everything the economy produces is ultimately bought, taxed or worked for by households.",
+   "A single person who makes decisions about income, spending and saving, because everything the economy produces is ultimately bought, taxed or worked for by households."
   ]
  },
  "hom-personal-finance-s1.1.0": {
   "q": "How is a wage paid, and what happens to it in a week with fewer hours?",
   "a": "Pay for hours worked or output, usually weekly or fortnightly, so fewer hours mean a smaller wage.",
   "d": [
-   "Pay for hours worked or output, usually weekly or fortnightly, so fewer hours still mean the same wage.",
+   "Pay for hours worked or output, usually monthly, so fewer hours mean a smaller wage.",
    "A fixed annual amount, usually paid monthly, so fewer hours still mean the same wage.",
-   "A fixed annual amount, usually paid monthly, so fewer hours mean a smaller wage."
+   "A fixed annual amount, usually weekly or fortnightly, so fewer hours still mean the same wage."
   ]
  },
  "hom-personal-finance-s1.1.1": {
   "q": "What is a salary, what work is it usually paid for, and how does pay compare from period to period?",
   "a": "A fixed annual amount paid in regular instalments, usually for non-manual or professional work, so the pay is the same each period.",
   "d": [
-   "A fixed annual amount paid in regular instalments, usually for manual or hourly work, so the pay varies each period.",
+   "A fixed annual amount paid in regular instalments, usually for manual or hourly work, so the pay is the same each period.",
    "Payment for hours worked paid in regular instalments, usually for non-manual or professional work, so the pay varies each period.",
-   "Payment for hours worked paid in regular instalments, usually for manual or hourly work, so the pay is the same each period."
+   "Payment for hours worked paid in regular instalments, usually for manual or hourly work, so the pay varies each period."
   ]
  },
  "hom-personal-finance-s1.1.2": {
@@ -151,17 +151,17 @@
   "a": "Income after retirement from an employer's scheme, a personal pension fund or the State; money paid in while working is a voluntary deduction.",
   "d": [
    "Income after retirement from an employer's scheme, a personal pension fund or the State; money paid in while working is a compulsory deduction.",
-   "Income after retirement from an employer's bonus, a personal savings account or the State; money paid in while working is a voluntary deduction.",
-   "Income after retirement from an employer's bonus, a personal savings account or the State; money paid in while working is a compulsory deduction."
+   "Income while working from an employer's scheme, a personal pension fund or the State; money paid in while working is a voluntary deduction.",
+   "Income while working from an employer's scheme, a personal pension fund or the State; money paid in while working is a compulsory deduction."
   ]
  },
  "hom-personal-finance-s1.1.3": {
   "q": "Who pays social welfare allowances and benefits, and to which people?",
   "a": "Payments made by the State to people who are unemployed, ill, disabled, caring, retired, widowed or raising children.",
   "d": [
-   "Payments made by the State to people who are employed, ill, disabled, caring, retired, widowed or raising children.",
-   "Payments made by employers to people who are unemployed, ill, disabled, caring, retired, widowed or raising children.",
-   "Payments made by employers to people who are employed, ill, disabled, caring, retired, widowed or raising children."
+   "Payments made by private insurers to people who are unemployed, ill, disabled, caring, retired, widowed or raising children.",
+   "Payments made by local businesses to people who are unemployed, ill, disabled, caring, retired, widowed or raising children.",
+   "Payments made by private pension funds to people who are unemployed, ill, disabled, caring, retired, widowed or raising children."
   ]
  },
  "hom-personal-finance-s1.1.b": {
@@ -177,45 +177,45 @@
   "q": "How does household income tend to change with age, through working life and into retirement?",
   "a": "It tends to rise with experience and promotion, then falls at retirement unless a pension has been arranged.",
   "d": [
-   "It tends to rise with experience and promotion, then falls at retirement unless the children have left home.",
    "It tends to stay level through working life, then falls at retirement unless a pension has been arranged.",
-   "It tends to stay level through working life, then falls at retirement unless the children have left home."
+   "It tends to fall with experience and promotion, then falls at retirement unless a pension has been arranged.",
+   "It tends to rise with the number of years in school, then falls at retirement unless a pension has been arranged."
   ]
  },
  "hom-personal-finance-s1.2.1": {
-  "q": "How can teenagers' part-time earnings affect the financial strain on the family?",
+  "q": "How can teenagers' part-time earnings change the financial strain on the family?",
   "a": "Teenagers can earn part-time income, which eases the financial strain on the family.",
   "d": [
    "Teenagers can earn part-time income, which adds to the financial strain on the family.",
    "Teenagers can earn part-time income, which has no effect on the financial strain on the family.",
-   "Teenagers can earn part-time income, which moves the financial strain onto the State."
+   "Teenagers can earn part-time income, which doubles the financial strain on the family."
   ]
  },
  "hom-personal-finance-s1.2.3": {
   "q": "Under social class, how do low qualifications and higher education each affect work and pay?",
   "a": "Low qualifications or early school leaving can lead to low pay or unemployment, while higher education widens access to better-paid work.",
   "d": [
-   "Low qualifications or early school leaving can lead to higher pay in manual work, while higher education widens access to better-paid work.",
    "Low qualifications or early school leaving can lead to low pay or unemployment, while higher education mainly leads to longer hours of work.",
-   "Low qualifications or early school leaving can lead to higher pay in manual work, while higher education mainly leads to longer hours of work."
+   "Low qualifications or early school leaving can lead to low pay or unemployment, while higher education has no effect on access to work.",
+   "Low qualifications or early school leaving can lead to low pay or unemployment, while higher education narrows access to better-paid work."
   ]
  },
  "hom-personal-finance-s1.2.4": {
   "q": "What do cultural attitudes shape that affects household income and spending?",
   "a": "Whether women take paid work, which occupations are seen as suitable, and which spending priorities a household sets.",
   "d": [
-   "Whether women take paid work, which occupations are seen as suitable, and which tax band a household falls into.",
-   "Whether teenagers take part-time work, which employers pay the highest wages, and which spending priorities a household sets.",
-   "Whether teenagers take part-time work, which employers pay the highest wages, and which tax band a household falls into."
+   "Whether teenagers take part-time work, which occupations are seen as suitable, and which spending priorities a household sets.",
+   "Whether pensioners take part-time work, which occupations are seen as suitable, and which spending priorities a household sets.",
+   "Whether households take out mortgages, which occupations are seen as suitable, and which spending priorities a household sets."
   ]
  },
  "hom-personal-finance-s1.2.5": {
   "q": "Under employment pattern, what two things change household income?",
   "a": "The number of family members in paid work, and whether hours are full-time, part-time, job-sharing, flexible or seasonal.",
   "d": [
-   "The number of family members in paid work, and whether pay is weekly, fortnightly, monthly or annual.",
-   "The number of family members in full-time education, and whether hours are full-time, part-time, job-sharing, flexible or seasonal.",
-   "The number of family members in full-time education, and whether pay is weekly, fortnightly, monthly or annual."
+   "The number of family members in paid work, and whether pay is weekly, fortnightly, monthly, annual or cash-in-hand.",
+   "The number of family members in paid work, and how many years each of them has worked for their current employer.",
+   "The number of family members in paid work, and which employer each of them has worked for over their career."
   ]
  }
 }

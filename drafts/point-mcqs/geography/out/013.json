@@ -72,12 +72,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s5.10.2": {
-  "q": "How does the sea affect the seasons in the cool temperate oceanic climate, and with what result?",
-  "a": "It heats and cools slowly, so winters are not very cold and summers are not hot.",
+  "q": "The sea heats and cools slowly. How does this affect winter and summer temperatures?",
+  "a": "Winters are not very cold and summers are not hot.",
   "d": [
-   "It heats and cools slowly, so winters are not very cold but summers are very hot.",
-   "It heats and cools quickly, so winters are not very cold and summers are not hot.",
-   "It heats and cools quickly, so winters are not very cold but summers are very hot."
+   "Winters are very cold and summers are very hot.",
+   "Winters are not very cold but summers are very hot.",
+   "Winters are very cold but summers are not hot."
   ]
  },
  "geo-option-atmosphere-ocean-s5.10.5": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s5.18.1": {
-  "q": "How does continentality change the annual temperature range from coast to interior, and how do Ireland and Verkhoyansk compare?",
-  "a": "Continentality increases the annual range: Ireland's is about 10 °C, while Verkhoyansk's is over 60 °C.",
+  "q": "Continentality increases the annual range from coast to interior. What are the approximate annual ranges of Ireland and Verkhoyansk?",
+  "a": "Ireland's is about 10 °C, while Verkhoyansk's is over 60 °C.",
   "d": [
-   "Continentality increases the annual range: Ireland's is over 60 °C, while Verkhoyansk's is about 10 °C.",
-   "Continentality decreases the annual range: Ireland's is about 10 °C, while Verkhoyansk's is over 60 °C.",
-   "Continentality decreases the annual range: Ireland's is over 60 °C, while Verkhoyansk's is about 10 °C."
+   "Ireland's is about 20 °C, while Verkhoyansk's is about 50 °C.",
+   "Ireland's is about 5 °C, while Verkhoyansk's is over 30 °C.",
+   "Ireland's is about 15 °C, while Verkhoyansk's is about 40 °C."
   ]
  },
  "geo-option-atmosphere-ocean-s5.26.1": {
@@ -113,25 +113,25 @@
   "d": [
    "About 0.5–0.6 °C.",
    "About 2.1–2.2 °C.",
-   "About 11–12 °C."
+   "About 1.5–1.6 °C."
   ]
  },
  "geo-option-culture-identity-s2.0.0": {
   "q": "Why does losing a language mean losing part of a group's culture?",
   "a": "Because it carries the group's history, literature, songs, place names and ways of thinking.",
   "d": [
-   "Because it carries the group's laws, borders, taxes, trade routes and ways of governing.",
-   "Because it carries the group's census records, voting rules, maps, flags and ways of counting.",
-   "Because it carries the group's armies, treaties, currencies, capitals and ways of fighting."
+   "Because it carries the group's road networks, water supply, power grids and sewage systems.",
+   "Because it carries the group's farming methods, tools, crops, livestock and markets.",
+   "Because it carries the group's genes, bloodlines, family trees and inherited health traits."
   ]
  },
  "geo-option-culture-identity-s2.0.1": {
   "q": "Why does language mark who belongs to a cultural group?",
   "a": "Sharing a language means sharing a way of speaking and thinking that outsiders do not have.",
   "d": [
-   "Sharing a language means sharing a legal system and a tax record that outsiders do not have.",
-   "Sharing a language means sharing a homeland border and a national flag that outsiders do not have.",
-   "Sharing a language means sharing a trade network and an army that outsiders do not have."
+   "Sharing a language means sharing a common ancestry that outsiders do not have.",
+   "Sharing a language means sharing a single political party that outsiders do not have.",
+   "Sharing a language means sharing a common diet that outsiders do not have."
   ]
  },
  "geo-option-culture-identity-s2.0.2": {
@@ -139,35 +139,35 @@
   "a": "It is easy to map from census questions on language, so it is used to define cultural regions.",
   "d": [
    "It is easy to map from census questions on language, so it is used to define political boundaries.",
-   "It is easy to map from land-use surveys of farms, so it is used to define cultural regions.",
-   "It is easy to map from land-use surveys of farms, so it is used to define political boundaries."
+   "It is easy to map from census questions on diet, so it is used to define cultural regions.",
+   "It is easy to map from census questions on income, so it is used to define political boundaries."
   ]
  },
  "geo-option-culture-identity-s2.0.b": {
   "q": "What is a cultural indicator, and why is language one of the strongest?",
   "a": "A feature that helps identify and map a cultural group; language is strong because it is part of identity and easy to measure.",
   "d": [
-   "A feature that helps identify and map a cultural group; language is strong because it is part of government and easy to translate.",
-   "A feature that helps rank and tax a cultural group; language is strong because it is part of identity and easy to measure.",
-   "A feature that helps rank and tax a cultural group; language is strong because it is part of government and easy to translate."
+   "A feature that helps identify and map a political state; language is strong because it is part of identity and easy to measure.",
+   "A feature that helps identify and map a cultural group; language is strong because it is part of government and easy to measure.",
+   "A feature that helps identify and map a political state; language is strong because it is part of government and easy to measure."
   ]
  },
  "geo-option-culture-identity-s2.1.0": {
   "q": "Why were many nation states built around a single language?",
   "a": "Because a common language helps unite the population.",
   "d": [
-   "Because a common language helps the state keep its regions distinct.",
-   "Because a common language helps the state separate its social classes.",
-   "Because a common language helps the state separate minorities from the majority."
+   "Because a common language helps keep regions distinct.",
+   "Because a common language helps collect the taxes.",
+   "Because a common language helps defeat neighbours."
   ]
  },
  "geo-option-culture-identity-s2.1.1": {
-  "q": "When was the Gaelic League founded, by whom, and what did it lead?",
-  "a": "Founded in 1893 by Douglas Hyde and Eoin MacNeill, it led a language revival that fed the Irish independence movement.",
+  "q": "The Gaelic League led a language revival that fed the Irish independence movement. When and by whom was it founded?",
+  "a": "Founded in 1893 by Douglas Hyde and Eoin MacNeill.",
   "d": [
-   "Founded in 1893 by Patrick Pearse and Michael Collins, it led a language revival that fed the Irish independence movement.",
-   "Founded in 1913 by Douglas Hyde and Eoin MacNeill, it led a language revival that fed the Irish independence movement.",
-   "Founded in 1913 by Patrick Pearse and Michael Collins, it led a language revival that fed the Irish independence movement."
+   "Founded in 1893 by Patrick Pearse and Michael Collins.",
+   "Founded in 1913 by Douglas Hyde and Eoin MacNeill.",
+   "Founded in 1913 by Patrick Pearse and Michael Collins."
   ]
  },
  "geo-option-culture-identity-s2.1.2": {
@@ -198,12 +198,12 @@
   ]
  },
  "geo-option-culture-identity-s2.1.b": {
-  "q": "What is nationalism, and how have governments used language because of it?",
-  "a": "The belief that a people with a shared culture should govern themselves; governments promoted a language to build a nation or suppressed one to weaken a group.",
+  "q": "Nationalism is the belief that a people with a shared culture should govern themselves. How have governments used language because of it?",
+  "a": "They promoted a language to build a nation or suppressed one to weaken a group.",
   "d": [
-   "The belief that a people with a shared culture should govern themselves; governments promoted a language to weaken a group or suppressed one to build a nation.",
-   "The belief that a strong state should rule its neighbours; governments promoted a language to build a nation or suppressed one to weaken a group.",
-   "The belief that a strong state should rule its neighbours; governments promoted a language to weaken a group or suppressed one to build a nation."
+   "They promoted a language to weaken a group or suppressed one to build a nation.",
+   "They promoted a language to govern the economy or suppressed one to tax a group.",
+   "They promoted a language to tax a group or suppressed one to rule neighbours."
   ]
  },
  "geo-option-culture-identity-s2.2.0": {

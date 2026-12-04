@@ -1,6 +1,6 @@
 {
  "phy1-s1.3.5": {
-  "q": "Why do some science projects involve many countries, and which organisation that runs the Large Hadron Collider is the example?",
+  "q": "Why do some science projects involve many countries, and which European organisation is a well-known example?",
   "a": "They are too large or expensive for one country, so countries share equipment, data and cost; CERN is the example.",
   "d": [
    "They are too large or expensive for one country, so countries share equipment, data and cost; the European Space Agency is the example.",
@@ -22,8 +22,8 @@
   "a": "Define the question you are trying to answer.",
   "d": [
    "Find a range of sources, not just one.",
-   "Record every source as you go along.",
-   "Compare what the sources say and where they differ."
+   "Collect facts that support your own view.",
+   "Write down the conclusion you expect to reach."
   ]
  },
  "phy1-s1.4.1": {
@@ -67,35 +67,35 @@
   "a": "So a reader can find it; using someone else's words or data without credit is plagiarism, which breaks scientific integrity.",
   "d": [
    "So a reader can find it; using someone else's words or data without credit is cherry-picking, which breaks scientific integrity.",
-   "So the source's author is paid; using someone else's words or data without credit is plagiarism, which breaks scientific integrity.",
-   "So the source's author is paid; using someone else's words or data without credit is cherry-picking, which breaks scientific integrity."
+   "So the work meets the required length; using someone else's words or data without credit is plagiarism, which breaks scientific integrity.",
+   "So the work meets the required length; using someone else's words or data without credit is cherry-picking, which breaks scientific integrity."
   ]
  },
  "phy1-s1.4.b": {
   "q": "What does research mean in science, and what does a clear sequence let a reader do?",
   "a": "Finding out what the evidence says about a question, not collecting facts that agree with you; a clear sequence lets a reader check your work.",
   "d": [
-   "Finding out what the evidence says about a question, not collecting facts that agree with you; a clear sequence lets a reader skip your sources.",
-   "Collecting facts that agree with your view, not finding out what the evidence says about a question; a clear sequence lets a reader check your work.",
-   "Collecting facts that agree with your view, not finding out what the evidence says about a question; a clear sequence lets a reader skip your sources."
+   "Finding out what the evidence says about a question, not collecting facts that agree with you; a clear sequence lets a reader trust your result unchecked.",
+   "Proving a view you already hold, rather than testing a question against the evidence; a clear sequence lets a reader check your work.",
+   "Proving a view you already hold, rather than testing a question against the evidence; a clear sequence lets a reader trust your result unchecked."
   ]
  },
  "phy1-s1.5.0": {
   "q": "What is a primary source, and what are examples of one?",
   "a": "It reports the original work, for example a research paper or a data set from the measurement itself.",
   "d": [
-   "It reports the original work, for example a textbook, an encyclopaedia or a news article.",
-   "It reports on other people's work, for example a research paper or a data set from the measurement itself.",
-   "It reports on other people's work, for example a textbook, an encyclopaedia or a news article."
+   "It reports on other people's work, for example a textbook, an encyclopaedia or a news article.",
+   "It reports a summary of the original work, for example a textbook or an encyclopaedia.",
+   "It reports the first published opinion on a topic, for example a news article or a blog post."
   ]
  },
  "phy1-s1.5.1": {
   "q": "What is a secondary source, and what does secondary data mean?",
   "a": "It reports on other people's work, such as a textbook or news article; secondary data is data collected by someone else.",
   "d": [
-   "It reports on other people's work, such as a textbook or news article; secondary data is data collected by you in your own experiment.",
+   "It reports on other people's work, such as a textbook or news article; secondary data is data collected at a later stage of the investigation.",
    "It reports the original work, such as a research paper or data set; secondary data is data collected by someone else.",
-   "It reports the original work, such as a research paper or data set; secondary data is data collected by you in your own experiment."
+   "It reports the original work, such as a research paper or data set; secondary data is data collected at a later stage of the investigation."
   ]
  },
  "phy1-s1.5.2": {
@@ -103,26 +103,26 @@
   "a": "Because expertise in the field makes the claims more trustworthy.",
   "d": [
    "Because expertise in the field makes the claims more up to date.",
-   "Because a famous name makes the claims more trustworthy.",
-   "Because a famous name makes the claims more up to date."
+   "Because expertise in the field makes the claims more widely shared.",
+   "Because expertise in the field makes the claims more expensive to produce."
   ]
  },
  "phy1-s1.5.3": {
   "q": "What evidence should a source give, and why does it matter whether it is up to date?",
-  "a": "Data, method and references, and whether it is up to date, since older evidence may have been replaced.",
+  "a": "Data, method and references, since older evidence may have been replaced.",
   "d": [
-   "Data, method and references, and whether it is up to date, since newer evidence may be untested.",
-   "Headline, length and layout, and whether it is up to date, since older evidence may have been replaced.",
-   "Headline, length and layout, and whether it is up to date, since newer evidence may be untested."
+   "Data, method and the author's name, since older evidence may have been replaced.",
+   "Data, method and the page count, since older evidence may have been replaced.",
+   "Data, method and the publisher's logo, since older evidence may have been replaced."
   ]
  },
  "phy1-s1.5.4": {
   "q": "When checking a source, what do you ask about checking, about money, and about other sources?",
   "a": "Whether it has been peer reviewed or checked, who paid for it or gains from it, and whether other independent sources agree.",
   "d": [
-   "Whether it has been peer reviewed or checked, who owns the website that hosts it, and whether the author's earlier work agrees.",
-   "Whether it has been widely shared online, who paid for it or gains from it, and whether the author's earlier work agrees.",
-   "Whether it has been widely shared online, who owns the website that hosts it, and whether other independent sources agree."
+   "Whether it has been peer reviewed or checked, who paid for it or gains from it, and whether the author's earlier work agrees.",
+   "Whether it has been widely shared online, who paid for it or gains from it, and whether other independent sources agree.",
+   "Whether it has been widely shared online, who paid for it or gains from it, and whether the author's earlier work agrees."
   ]
  },
  "phy1-s1.5.5": {
@@ -138,36 +138,36 @@
   "q": "Before relying on a source, which two things should you establish about it?",
   "a": "Whether it is primary or secondary, and who produced it and what their expertise is.",
   "d": [
-   "Whether it is primary or secondary, and how long it is and how it is laid out.",
-   "Whether it is printed or online, and who produced it and what their expertise is.",
-   "Whether it is printed or online, and how long it is and how it is laid out."
+   "Whether it is primary or secondary, and whether it has been widely shared on social media.",
+   "Whether it is a book or a website, and who produced it and what their expertise is.",
+   "Whether it is a book or a website, and whether it has been widely shared on social media."
   ]
  },
  "phy1-s1.6.0": {
   "q": "What does the relevance test ask of evidence?",
   "a": "Whether the evidence answers your question and applies to your situation.",
   "d": [
-   "Whether the numbers are correct and given with their uncertainty.",
-   "Whether the evidence is presented fairly rather than one-sided.",
-   "Whether the evidence is the newest available on your topic."
+   "Whether the evidence is recent and has been widely cited by other studies.",
+   "Whether the evidence agrees with what you already believe about the topic.",
+   "Whether the evidence came from a well-known journal and is long enough to trust."
   ]
  },
  "phy1-s1.6.1": {
   "q": "What does the accuracy test ask about measurements and numbers?",
   "a": "Whether they are correct and given with their uncertainty.",
   "d": [
-   "Whether they answer your question and apply to your situation.",
-   "Whether they are presented fairly rather than one-sided.",
-   "Whether they come from the most recent study available."
+   "Whether they were measured with expensive equipment.",
+   "Whether they are rounded neatly to whole numbers.",
+   "Whether they were collected by a large group of people."
   ]
  },
  "phy1-s1.6.2": {
   "q": "What does the bias test ask about how evidence is presented?",
   "a": "Whether it is presented fairly, or is one-sided.",
   "d": [
-   "Whether it answers your question, or a different one.",
-   "Whether the numbers are correct, or lack uncertainty.",
-   "Whether it agrees with other data, or stands alone."
+   "Whether it is presented in an attractive, colourful way.",
+   "Whether it is presented with a clear, confident tone.",
+   "Whether it is presented in a short, simple format."
   ]
  },
  "phy1-s1.6.3": {
@@ -183,9 +183,9 @@
   "q": "Which features of the data do you ask about, and why do they matter?",
   "a": "The sample, the units and the range, because these show whether the data fit your question.",
   "d": [
-   "The sample, the units and the range, because these show whether the data were peer reviewed.",
-   "The author, the title and the date, because these show whether the data fit your question.",
-   "The author, the title and the date, because these show whether the data were peer reviewed."
+   "The sample, the units and the publisher's reputation, because these show whether the data fit your question.",
+   "The sample, the units and the funding body, because these show whether the data fit your question.",
+   "The sample, the units and the page count, because these show whether the data fit your question."
   ]
  },
  "phy1-s1.6.5": {
@@ -198,7 +198,7 @@
   ]
  },
  "phy1-s1.6.b": {
-  "q": "Once a source passes the first checks, how many tests do you apply to the evidence, and what else do they cover?",
+  "q": "Once a source passes the first checks, how many tests do you apply to its evidence, and do the same tests cover a table or graph of secondary data?",
   "a": "Three tests, and the same tests apply to a table or graph of secondary data.",
   "d": [
    "Three tests, but a different set applies to a table or graph of secondary data.",
@@ -210,13 +210,13 @@
   "q": "What is funding or conflict-of-interest bias, and who may shape what is reported?",
   "a": "The people who paid for the work, or who gain from the result, may shape what is reported.",
   "d": [
-   "The people who paid for the work, or who gain from the result, may choose the units the results are given in.",
    "The people who peer reviewed the work, or who cite the result, may shape what is reported.",
-   "The people who peer reviewed the work, or who cite the result, may choose the units the results are given in."
+   "The people who wrote the textbook on the topic, or who teach the result, may shape what is reported.",
+   "The people who chose the sample, or who measured the results, may shape what is reported."
   ]
  },
  "phy1-s1.7.1": {
-  "q": "What is selective use of evidence, also called cherry-picking?",
+  "q": "What is selective use of evidence?",
   "a": "Choosing only the results that support one view.",
   "d": [
    "Leaving out the uncertainty when quoting results.",

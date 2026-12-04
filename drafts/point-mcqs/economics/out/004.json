@@ -39,9 +39,9 @@
   "q": "With demand and supply written as equations, how do you find the equilibrium price and quantity in each case?",
   "a": "Set Qd equal to Qs and solve for P, then put P back in either equation to find Q.",
   "d": [
-   "Set Qd equal to Qs and solve for P, then divide P by Qd to find Q.",
-   "Add Qd and Qs together and solve for P, then put P back in either equation to find Q.",
-   "Add Qd and Qs together and solve for P, then divide P by Qd to find Q."
+   "Set Qd equal to Qs and solve for P, then add P to either equation to find Q.",
+   "Set Qd equal to 0 and solve for P, then put P back in either equation to find Q.",
+   "Set Qd equal to Qs and solve for P, then divide P by 10 to find Q."
   ]
  },
  "econ4-s2.4.b": {
@@ -57,9 +57,9 @@
   "q": "When demand and supply both shift at the same time, what can be predicted for certain about price and quantity?",
   "a": "One of price and quantity can be predicted for certain, but the other depends on which shift is bigger.",
   "d": [
-   "One of price and quantity can be predicted for certain, but the other depends on which shift comes first.",
+   "One of price and quantity can be predicted for certain, but the other depends on which curve is steeper.",
    "Both price and quantity can be predicted for certain, but their size depends on which shift is bigger.",
-   "Both price and quantity can be predicted for certain, but their size depends on which shift comes first."
+   "Both price and quantity can be predicted for certain, but their size depends on which curve is steeper."
   ]
  },
  "econ4-s2.6.0": {
@@ -129,9 +129,9 @@
   "q": "What are network effects in platform markets, and what can they lead to?",
   "a": "The platform is more valuable as more people use it, which can lead to a few dominant firms.",
   "d": [
-   "The platform is more valuable as more people use it, which can lead to many small competing firms.",
-   "The platform is more valuable as its fees fall, which can lead to a few dominant firms.",
-   "The platform is more valuable as its fees fall, which can lead to many small competing firms."
+   "The platform is more valuable as its fees fall, which can lead to many small competing firms.",
+   "The platform is less valuable as fewer people use it, which can lead to many small competing firms.",
+   "The platform is more valuable as its fees fall, which can lead to a few dominant firms."
   ]
  },
  "econ4-s2.8.0": {
@@ -144,21 +144,21 @@
   ]
  },
  "econ4-s2.8.1": {
-  "q": "What do consumers gain from new technology, and what do firms that adopt it gain?",
-  "a": "Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.",
+  "q": "Consumers gain from lower prices and choice. What do firms that adopt the technology gain?",
+  "a": "They gain from lower costs of production.",
   "d": [
-   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from fewer competitors.",
-   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from lower costs.",
-   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from fewer competitors."
+   "They gain from fewer rival firms in the market.",
+   "They gain from higher wages for their staff.",
+   "They gain from longer working hours for their staff."
   ]
  },
  "econ4-s2.8.2": {
   "q": "Which groups can lose out when a new technology spreads through a market?",
   "a": "Workers whose skills are replaced, and small firms without the capital to adopt, can lose.",
   "d": [
-   "Workers whose skills are replaced, and firms that adopt it for lower costs, can lose.",
+   "Workers whose skills are replaced, and large firms with the capital to adopt, can lose.",
    "Workers with higher or different skills, and small firms without the capital to adopt, can lose.",
-   "Workers with higher or different skills, and firms that adopt it for lower costs, can lose."
+   "Workers with higher or different skills, and large firms with the capital to adopt, can lose."
   ]
  },
  "econ4-s2.8.3": {
@@ -171,12 +171,12 @@
   ]
  },
  "econ4-s2.8.b": {
-  "q": "Technology does not help everyone equally, so how should you examine its effect on a market?",
+  "q": "How should you examine the effect of a new technology on a market?",
   "a": "Weigh the gains against the losses, then say what the outcome depends on.",
   "d": [
-   "Weigh the gains against the losses, then state one definite outcome for everyone.",
+   "Weigh the gains against the losses, then state one definite outcome.",
    "List only the gains for consumers, then say what the outcome depends on.",
-   "List only the gains for consumers, then state one definite outcome for everyone."
+   "List only the gains for consumers, then state one definite outcome."
   ]
  },
  "econ5-s2.0.0": {
@@ -184,17 +184,17 @@
   "a": "How responsive one variable is to a change in another.",
   "d": [
    "How steeply one variable falls as another variable rises.",
-   "How much one variable changes in total over a period of time.",
-   "How closely one good's price matches another good's price."
+   "How much one variable changes in total as another variable changes.",
+   "How closely one variable moves in step with another variable."
   ]
  },
  "econ5-s2.0.1": {
-  "q": "What responds to what when price elasticity of demand (PED) is measured?",
-  "a": "PED measures how responsive the quantity demanded of a good is to a change in its price.",
+  "q": "PED measures how responsive the quantity demanded of a good is to a change in what?",
+  "a": "A change in its price.",
   "d": [
-   "PED measures how responsive the quantity supplied of a good is to a change in its price.",
-   "PED measures how responsive the quantity demanded of a good is to a change in consumers' income.",
-   "PED measures how responsive the quantity supplied of a good is to a change in consumers' income."
+   "A change in consumers' income.",
+   "A change in the price of another good.",
+   "A change in its production cost."
   ]
  },
  "econ5-s2.0.2": {

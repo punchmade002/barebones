@@ -9,12 +9,12 @@
   ]
  },
  "geo-option-culture-identity-s2.2.b": {
-  "q": "How does power affect which languages spread, and what happens to smaller languages?",
-  "a": "The language of the rulers or the wealthy tends to spread, and smaller languages lose ground.",
+  "q": "The language of the rulers or the wealthy tends to spread. What happens to smaller languages?",
+  "a": "They lose ground.",
   "d": [
-   "The language of the rulers or the wealthy tends to spread, and smaller languages gain ground.",
-   "The language of the rulers or the wealthy tends to fade, and smaller languages lose ground.",
-   "The language of the rulers or the wealthy tends to fade, and smaller languages gain ground."
+   "They gain ground.",
+   "They stay unchanged.",
+   "They grow in number."
   ]
  },
  "geo-option-culture-identity-s2.3.0": {
@@ -84,18 +84,18 @@
   "q": "What is a language family, and how is it divided?",
   "a": "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains languages.",
   "d": [
-   "A set of languages descended from a common ancestor; each family divides into languages, and each language contains branches.",
-   "A set of languages spoken in a common region; each family divides into branches, and each branch contains languages.",
-   "A set of languages spoken in a common region; each family divides into languages, and each language contains branches."
+   "A set of languages written in a common script; each family divides into branches, and each branch contains languages.",
+   "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains dialects.",
+   "A set of languages written in a common script; each family divides into branches, and each branch contains dialects."
   ]
  },
  "geo-option-culture-identity-s2.5.1": {
   "q": "What is a dialect, and how does its size compare with a language?",
   "a": "A regional variety of a single language, so it is smaller than a language.",
   "d": [
-   "A regional variety of a whole language family, so it is larger than a language.",
-   "A written standard of a single language, so it is smaller than a language.",
-   "A written standard of a whole language family, so it is larger than a language."
+   "A family of languages from one ancestor, so it is larger than a language.",
+   "A branch of a family, a group of related languages, so it is larger than a language.",
+   "A written standard of a single language, so it is larger than a language."
   ]
  },
  "geo-option-culture-identity-s2.5.2": {
@@ -113,7 +113,7 @@
   "d": [
    "By number of speakers, which shows how widely each language is used across the world.",
    "By region of the world, which shows where each language is spoken today.",
-   "By alphabet and writing system, which shows how languages that look different are related."
+   "By alphabet and writing system, which shows how languages that look different are written alike."
   ]
  },
  "geo-option-culture-identity-s2.6.0": {
@@ -129,9 +129,9 @@
   "q": "Which languages are listed in the Sino-Tibetan family?",
   "a": "Mandarin and other Chinese languages, Tibetan and Burmese.",
   "d": [
-   "Mandarin and other Chinese languages, Tibetan and Tamil.",
-   "Mandarin and other Chinese languages, Malay and Burmese.",
-   "Mandarin and other Chinese languages, Malay and Tamil."
+   "Mandarin and other Chinese languages, Hindi and Bengali.",
+   "Mandarin and other Chinese languages, Arabic and Hausa.",
+   "Mandarin and other Chinese languages, Swahili and Zulu."
   ]
  },
  "geo-option-culture-identity-s2.6.2": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-option-culture-identity-s2.7.3": {
-  "q": "Which holy book is Arabic the language of, and where is it an official language?",
-  "a": "The Qur'an; it is official in over 20 states of the Middle East and North Africa.",
+  "q": "Arabic is the language of the Qur'an. In how many states is it an official language, and in which region are they?",
+  "a": "It is official in over 20 states of the Middle East and North Africa.",
   "d": [
-   "The Torah; it is official in over 20 states of sub-Saharan Africa.",
-   "The Qur'an; it is official in about 5 states of sub-Saharan Africa.",
-   "The Torah; it is official in about 5 states of the Middle East and North Africa."
+   "It is official in over 20 states of South Asia.",
+   "It is official in about 5 states of the Middle East and North Africa.",
+   "It is official in about 5 states of South Asia."
   ]
  }
 }

@@ -3,9 +3,9 @@
   "q": "Which kinds of multinationals do universities and technological universities supply graduates to?",
   "a": "Multinationals in pharmaceuticals, medical devices and information technology.",
   "d": [
-   "Multinationals in pharmaceuticals, food processing and tourism.",
-   "Multinationals in medical devices, banking and construction.",
-   "Multinationals in information technology, textiles and mining."
+   "Multinationals in food processing, tourism and textile manufacturing.",
+   "Multinationals in banking, construction and agricultural machinery.",
+   "Multinationals in agriculture, retail and shipbuilding and repair."
   ]
  },
  "geo-economic-development-s1.15.2": {
@@ -21,22 +21,22 @@
   "q": "What did colonies send to the colonial power and buy from it, and what role did that give the colony?",
   "a": "They sent cheap raw materials such as cotton, sugar, rubber and minerals and bought its manufactured goods, so they were suppliers and markets, not manufacturers.",
   "d": [
-   "They sent cheap raw materials such as cotton, sugar, rubber and minerals and bought its manufactured goods, so they were manufacturers and exporters, not markets.",
    "They sent processed goods such as cloth, refined sugar, tyres and steel and bought its raw materials, so they were manufacturers and exporters, not markets.",
-   "They sent processed goods such as cloth, refined sugar, tyres and steel and bought its raw materials, so they were suppliers and markets, not manufacturers."
+   "They sent cheap raw materials such as cotton, sugar, rubber and minerals and kept their own manufactured goods, so they were manufacturers and exporters, not markets.",
+   "They sent cheap raw materials such as cotton, sugar, rubber and minerals and bought its manufactured goods, so they were suppliers and rivals, not markets."
   ]
  },
  "geo-economic-development-s3.0.5": {
-  "q": "What happened to local colonial industries that competed with imports, and what did the colony lose as a result?",
+  "q": "What happened to local colonial industries that competed with imports, and what did that do to the colony's manufacturing?",
   "a": "They were destroyed by the cheap imports, so the colony lost its own manufacturing.",
   "d": [
-   "They were destroyed by the cheap imports, so the colony lost its own raw materials.",
-   "They were merged into larger colonial firms, so the colony lost its own manufacturing.",
-   "They were merged into larger colonial firms, so the colony lost its own raw materials."
+   "They were protected by tariffs, so the colony kept its own manufacturing.",
+   "They were merged into larger colonial firms, so the colony kept its own manufacturing.",
+   "They were merged into larger colonial firms, so the colony lost its own manufacturing."
   ]
  },
  "geo-economic-development-s3.0.7": {
-  "q": "What replaced what in colonial farming, and what is growing mainly one crop called?",
+  "q": "In colonial farming, what replaced what, and what was that pattern called?",
   "a": "Food crops were replaced by cash crops grown for sale and export, a pattern called monoculture.",
   "d": [
    "Food crops were replaced by cash crops grown for sale and export, a pattern called polyculture.",
@@ -57,9 +57,9 @@
   "q": "Where did colonial railways and roads run, why, and what did that mean for movement between regions?",
   "a": "They ran from the interior to the ports to export raw materials, so movement between regions stayed poor.",
   "d": [
-   "They ran from the interior to the ports to export raw materials, so movement improved mainly between coastal cities.",
+   "They ran from the interior to the ports to export raw materials, so movement between regions improved greatly.",
    "They ran from the ports to the interior to distribute imported goods, so movement between regions stayed poor.",
-   "They ran from the ports to the interior to distribute imported goods, so movement improved mainly between coastal cities."
+   "They ran from the ports to the interior to distribute imported goods, so movement between regions improved greatly."
   ]
  },
  "geo-economic-development-s3.3.2": {
@@ -72,12 +72,12 @@
   ]
  },
  "geo-economic-development-s3.3.3": {
-  "q": "On what date did India gain independence from Britain, and what happened to the territory then?",
-  "a": "On 15 August 1947, when British rule ended and India was partitioned into separate states.",
+  "q": "When British rule ended, on what date did India gain independence, and what happened to the territory then?",
+  "a": "On 15 August 1947, and India was partitioned into separate states.",
   "d": [
-   "On 15 August 1947, when British rule continued in name and India stayed one united state.",
-   "On 26 January 1950, when British rule ended and India was partitioned into separate states.",
-   "On 26 January 1950, when British rule continued in name and India stayed one united state."
+   "On 15 August 1947, and India stayed one united state.",
+   "On 26 January 1950, and India was partitioned into separate states.",
+   "On 26 January 1950, and India stayed one united state."
   ]
  },
  "geo-economic-development-s3.4.0": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-economic-development-s3.4.b": {
-  "q": "How did British rule change India's economy, and what is the loss of an economy's industry called?",
+  "q": "How did British rule change India's economy, and what is that change called?",
   "a": "India moved from being a major manufacturer to a supplier of raw materials, which is called deindustrialisation.",
   "d": [
+   "India moved from being a major supplier of raw materials to a manufacturer, which is called industrialisation.",
    "India moved from being a major manufacturer to a supplier of raw materials, which is called industrialisation.",
-   "India moved from being a major supplier of raw materials to a manufacturer, which is called deindustrialisation.",
-   "India moved from being a major supplier of raw materials to a manufacturer, which is called industrialisation."
+   "India moved from being a major supplier of raw materials to a manufacturer, which is called deindustrialisation."
   ]
  },
  "geo-economic-development-s3.5.2": {
@@ -129,18 +129,18 @@
   "q": "What effect did British land taxes and the flow of money to Britain have on India's farmers and on the country?",
   "a": "Indian farmers were left poor and the country was left vulnerable to famine.",
   "d": [
-   "Indian farmers were left poor and the country was left closed to foreign trade.",
+   "Indian farmers were left poor and the country was left free from famine.",
    "Indian farmers were pushed into the cities and the country was left vulnerable to famine.",
-   "Indian farmers were pushed into the cities and the country was left closed to foreign trade."
+   "Indian farmers were pushed into the cities and the country was left free from famine."
   ]
  },
  "geo-economic-development-s3.6.1": {
-  "q": "What was India's railway network mainly built to do, and what did it serve rather than Indian travellers?",
-  "a": "To carry raw materials to the ports of Bombay and Calcutta and to move troops, serving exports and control.",
+  "q": "India's railway network was mainly built to carry raw materials to which ports and to move troops, serving exports and control rather than Indian travellers?",
+  "a": "Bombay and Calcutta.",
   "d": [
-   "To carry raw materials to the ports of Madras and Cochin and to move troops, serving exports and control.",
-   "To carry raw materials to the ports of Bombay and Calcutta and to link towns for passengers, serving local trade and travel.",
-   "To carry raw materials to the ports of Madras and Cochin and to link towns for passengers, serving local trade and travel."
+   "Madras and Cochin.",
+   "Karachi and Surat.",
+   "Delhi and Lahore."
   ]
  },
  "geo-economic-development-s3.7.2": {

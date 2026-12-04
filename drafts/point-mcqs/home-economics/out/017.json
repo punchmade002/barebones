@@ -4,17 +4,17 @@
   "a": "It guards food against physical damage and contamination by micro-organisms and dirt, so the food stays safe and intact.",
   "d": [
    "It guards food against physical damage and contamination by micro-organisms and dirt, so the consumer can tell if it was opened.",
-   "It guards food against temperature change and contamination by pesticides and dust, so the food stays safe and intact.",
-   "It guards food against temperature change and contamination by pesticides and dust, so the consumer can tell if it was opened."
+   "It guards food against physical damage and contamination by micro-organisms and dirt, so the pack holds the portion size intended for the consumer.",
+   "It guards food against physical damage and contamination by micro-organisms and dirt, so the consumer can carry it more easily."
   ]
  },
  "hom-food-additives-s2.2.1": {
-  "q": "What does the containment function of food packaging do?",
+  "q": "What does the containment function of food packaging do, and for whom?",
   "a": "It holds the product in the portion size intended for the consumer.",
   "d": [
+   "It holds the product in the bulk size intended for the consumer.",
    "It holds the product in the portion size intended for the retailer.",
-   "It holds the product at the storage temperature intended for the consumer.",
-   "It holds the product in the bulk size intended for the manufacturer."
+   "It holds the product in the bulk size intended for the retailer."
   ]
  },
  "hom-food-additives-s2.2.3": {
@@ -22,8 +22,8 @@
   "a": "A sealed pack shows whether the contents have been interfered with, so the consumer can tell if it has been opened.",
   "d": [
    "A sealed pack shows whether the contents have been interfered with, so the consumer can tell how long it has been stored.",
-   "A sealed pack shows whether the contents have been heated or frozen, so the consumer can tell if it has been opened.",
-   "A sealed pack shows whether the contents have been heated or frozen, so the consumer can tell how long it has been stored."
+   "A sealed pack shows whether the contents have been interfered with, so the consumer can tell whether it has been heated or frozen.",
+   "A sealed pack shows whether the contents have been interfered with, so the consumer can tell how much it weighs."
   ]
  },
  "hom-food-additives-s2.2.4": {
@@ -48,45 +48,45 @@
   "q": "How do metal and plastic packaging compare for biodegradability, type of resource and recycling?",
   "a": "Neither is biodegradable and both are made from non-renewable resources, but both can be recycled.",
   "d": [
-   "Both are biodegradable and both are made from non-renewable resources, but neither can be recycled.",
-   "Neither is biodegradable and both are made from renewable resources, but neither can be recycled.",
-   "Both are biodegradable and both are made from renewable resources, but both can be recycled."
+   "Both are biodegradable and both are made from non-renewable resources, but both can be recycled.",
+   "Neither is biodegradable and both are made from renewable resources, but both can be recycled.",
+   "Neither is biodegradable and both are made from non-renewable resources, but neither can be recycled."
   ]
  },
  "hom-food-additives-s2.3.1": {
-  "q": "How many times can glass packaging be reused and recycled, and does its quality suffer?",
-  "a": "Glass can be reused and recycled indefinitely without losing quality.",
+  "q": "How many times can glass packaging be reused and recycled without losing quality?",
+  "a": "Glass can be reused and recycled indefinitely.",
   "d": [
-   "Glass can be reused and recycled indefinitely but loses quality each time.",
-   "Glass can be reused and recycled only a few times without losing quality.",
-   "Glass can be reused and recycled only a few times and loses quality each time."
+   "Glass can be reused and recycled a few times.",
+   "Glass can be reused and recycled about twelve times.",
+   "Glass can be reused and recycled once."
   ]
  },
  "hom-food-additives-s2.3.2": {
   "q": "What are the resource type, biodegradability and recyclability of paper and cardboard packaging?",
   "a": "They are made from a renewable resource, are biodegradable and are widely recyclable.",
   "d": [
-   "They are made from a non-renewable resource, are biodegradable and are rarely recyclable.",
-   "They are made from a renewable resource, are not biodegradable and are rarely recyclable.",
-   "They are made from a non-renewable resource, are not biodegradable and are widely recyclable."
+   "They are made from a non-renewable resource, are biodegradable and are widely recyclable.",
+   "They are made from a renewable resource, are not biodegradable and are widely recyclable.",
+   "They are made from a renewable resource, are biodegradable and are rarely recyclable."
   ]
  },
  "hom-food-additives-s2.3.b": {
   "q": "Which three properties of a material decide how much harm packaging waste does?",
   "a": "Whether the material is renewable, biodegradable (breaks down naturally) and recyclable (reprocessed into new products).",
   "d": [
-   "Whether the material is renewable, biodegradable (breaks down by heat) and recyclable (reused without reprocessing).",
-   "Whether the material is lightweight, biodegradable (breaks down naturally) and recyclable (reused without reprocessing).",
-   "Whether the material is lightweight, biodegradable (breaks down by heat) and recyclable (reprocessed into new products)."
+   "Whether the material is lightweight, biodegradable (breaks down naturally) and recyclable (reprocessed into new products).",
+   "Whether the material is renewable, biodegradable (stays unchanged in landfill) and recyclable (reprocessed into new products).",
+   "Whether the material is renewable, biodegradable (breaks down naturally) and recyclable (reused without reprocessing)."
   ]
  },
  "hom-food-additives-s2.4.0": {
   "q": "What happens to the air and the gases in modified atmosphere packaging, and how is the pack closed?",
   "a": "The air is removed and replaced with a controlled mixture of carbon dioxide, nitrogen and oxygen, and the pack is heat sealed.",
   "d": [
-   "The air is removed and replaced with a controlled mixture of carbon dioxide, nitrogen and oxygen, and the pack is vacuum sealed.",
+   "The air is removed and replaced with a controlled mixture of carbon dioxide, nitrogen and oxygen, and the pack is stapled shut.",
    "The air is removed and replaced with a controlled mixture of carbon dioxide, hydrogen and oxygen, and the pack is heat sealed.",
-   "The air is removed and replaced with a controlled mixture of carbon dioxide, hydrogen and oxygen, and the pack is vacuum sealed."
+   "The air is removed and replaced with a controlled mixture of carbon dioxide, hydrogen and oxygen, and the pack is stapled shut."
   ]
  },
  "hom-food-additives-s2.4.1": {
@@ -102,9 +102,9 @@
   "q": "Which foods is modified atmosphere packaging used for?",
   "a": "Fresh meat, fish, fruit and vegetables, baked goods and cheese.",
   "d": [
-   "Frozen meat, fish, fruit and vegetables, canned goods and cheese.",
-   "Fresh meat, fish, fruit and vegetables, canned goods and dried pasta.",
-   "Frozen meat, fish, fruit and vegetables, baked goods and dried pasta."
+   "Fresh meat, fish, fruit and vegetables, dried pasta and crisps.",
+   "Frozen meat, fish, fruit and vegetables, baked goods and cheese.",
+   "Frozen meat, fish, fruit and vegetables, dried pasta and crisps."
   ]
  },
  "hom-food-additives-s2.4.3": {
@@ -112,12 +112,12 @@
   "a": "It breaks down into the raw materials of nature, with micro-organisms doing much of the work.",
   "d": [
    "It breaks down into the raw materials of nature, with sunlight doing much of the work.",
-   "It breaks down into smaller pieces of plastic, with micro-organisms doing much of the work.",
-   "It breaks down into smaller pieces of plastic, with sunlight doing much of the work."
+   "It breaks down into the raw materials of industry, with micro-organisms doing much of the work.",
+   "It breaks down into the raw materials of industry, with sunlight doing much of the work."
   ]
  },
  "hom-food-additives-s2.4.4": {
-  "q": "Which biodegradable packaging suits bread, cakes, sugar and flour, and which suits cereals, takeaway foods and eggs?",
+  "q": "Which packaging suits bread, cakes, sugar and flour, and which suits cereals, takeaway foods and eggs?",
   "a": "Paper bags for bread, cakes, sugar and flour, and cardboard for cereals, takeaway foods and eggs.",
   "d": [
    "Paper bags for bread, cakes, sugar and flour, and polystyrene for cereals, takeaway foods and eggs.",
@@ -126,7 +126,7 @@
   ]
  },
  "hom-food-additives-s2.4.5": {
-  "q": "What does a labelled diagram of a modified atmosphere pack show inside the tray and on top of it?",
+  "q": "What fills the tray of a modified atmosphere pack, and how is the lid closed?",
   "a": "The gas mixture inside the tray and the heat-sealed film lid.",
   "d": [
    "The gas mixture inside the tray and the snap-on plastic lid.",
@@ -148,12 +148,12 @@
   "a": "In descending order by weight, so the main ingredient comes first.",
   "d": [
    "In descending order by price, so the dearest ingredient comes first.",
-   "In ascending order by weight, so the main ingredient comes last.",
-   "In ascending order by price, so the dearest ingredient comes last."
+   "In descending order by volume, so the bulkiest ingredient comes first.",
+   "In alphabetical order by name, so the alphabetically first ingredient comes first."
   ]
  },
  "hom-food-additives-s2.5.3": {
-  "q": "Which quantity and which business details must a food label state?",
+  "q": "Which quantity must a food label state, and whose name and address must appear on it?",
   "a": "The net quantity, and the name and address of the food business operator.",
   "d": [
    "The net quantity, and the name and address of the enforcement agency.",
@@ -165,17 +165,17 @@
   "q": "Which storage and usage information must a label give, and what are the examples?",
   "a": "Storage conditions and cooking or usage instructions, for example keep refrigerated or stir before use.",
   "d": [
-   "Storage conditions and cooking or usage instructions, for example per 100 g or per portion.",
-   "Storage conditions and nutrition information, for example keep refrigerated or stir before use.",
-   "Storage conditions and nutrition information, for example per 100 g or per portion."
+   "Nutritional values and energy content, for example per 100 g or per portion, and salt levels.",
+   "Net quantity and business details, for example 500 g or the operator's name and address.",
+   "Allergen emphasis and ingredient order, for example milk or egg, and gluten cereals in bold."
   ]
  },
  "hom-food-additives-s2.5.6": {
-  "q": "When must the country of origin or place of provenance appear on a label?",
+  "q": "When is the country of origin or place of provenance given on a label?",
   "a": "It is given wherever the law requires it to be shown.",
   "d": [
+   "It is given on every pack, whatever the law says.",
    "It is given wherever the retailer chooses to show it.",
-   "It is given wherever the food is sold in a supermarket.",
    "It is given wherever the pack is larger than 500 g."
   ]
  },

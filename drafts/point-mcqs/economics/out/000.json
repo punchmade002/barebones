@@ -1,11 +1,11 @@
 {
  "econ2-s1.0.0": {
-  "q": "What are wants in economics, why are they unlimited, and how do they relate to needs?",
+  "q": "What are wants in economics, and how do they relate to needs?",
   "a": "Goods and services people would like to have; unlimited because as one want is met another appears, and going beyond needs such as food and shelter.",
   "d": [
    "Goods and services people would like to have; limited because once one want is met no other appears, and going beyond needs such as food and shelter.",
-   "Goods and services people would like to have; unlimited because as one want is met another appears, and covering only needs such as food and shelter.",
-   "Goods and services people would like to have; limited because once one want is met no other appears, and covering only needs such as food and shelter."
+   "Goods and services people would like to have; unlimited because as one want is met another appears, and the same as needs such as food and shelter.",
+   "Goods and services people would like to have; limited because once one want is met no other appears, and the same as needs such as food and shelter."
   ]
  },
  "econ2-s1.0.1": {
@@ -27,12 +27,12 @@
   ]
  },
  "econ2-s1.1.1": {
-  "q": "What is choosing in economics, and what does every choice involve?",
+  "q": "What is choosing in economics, and what does a choice in economics involve?",
   "a": "Deciding between competing uses of limited resources, and every choice involves giving up something.",
   "d": [
    "Deciding between competing uses of limited resources, and every choice involves gaining something at no cost.",
-   "Deciding how to share out unlimited resources, and every choice involves giving up something.",
-   "Deciding how to share out unlimited resources, and every choice involves gaining something at no cost."
+   "Deciding between competing uses of unlimited resources, and every choice involves giving up something.",
+   "Deciding between competing uses of unlimited resources, and every choice involves gaining something at no cost."
   ]
  },
  "econ2-s2.0.0": {
@@ -54,12 +54,12 @@
   ]
  },
  "econ2-s2.0.2": {
-  "q": "How do firms and businesses produce, what do they pay for the factors, and who do they sell to?",
-  "a": "They combine land, labour, capital and enterprise, pay wages, rent, interest and profit, and sell to households, other firms, the government and foreign buyers.",
+  "q": "Combining land, labour, capital and enterprise, what do firms and businesses pay for the factors, and who do they sell to?",
+  "a": "They pay wages, rent, interest and profit, and sell to households, other firms, the government and foreign buyers.",
   "d": [
-   "They combine land, labour, capital and government grants, pay wages, rent, tariffs and subsidies, and sell to households, other firms, the government and foreign buyers.",
-   "They combine land, labour, capital and government grants, pay wages, rent, interest and profit, and sell to households, banks, trade unions and tax authorities.",
-   "They combine land, labour, capital and enterprise, pay wages, rent, tariffs and subsidies, and sell to households, banks, trade unions and tax authorities."
+   "They pay wages, rent, taxes and profit, and sell to households, other firms, the government and foreign buyers.",
+   "They pay wages, rent, interest and profit, and sell to households, banks, trade unions and tax authorities.",
+   "They pay wages, rent, taxes and profit, and sell to households, banks, trade unions and tax authorities."
   ]
  },
  "econ2-s2.0.3": {
@@ -72,12 +72,12 @@
   ]
  },
  "econ2-s2.0.4": {
-  "q": "What do NGOs provide, how are they funded, and what else do they do?",
-  "a": "They provide what markets or the state miss, such as help for homeless people; rely on donations, volunteers and often government grants; and campaign on issues.",
+  "q": "NGOs also campaign on issues. What do they provide, and how are they funded?",
+  "a": "They provide what markets or the state miss, such as help for homeless people, and rely on donations, volunteers and often government grants.",
   "d": [
-   "They provide what only markets supply, such as consumer electronics; rely on donations, volunteers and often government grants; and regulate markets.",
-   "They provide what only markets supply, such as consumer electronics; rely on taxes, bank loans and share issues; and campaign on issues.",
-   "They provide what markets or the state miss, such as help for homeless people; rely on taxes, bank loans and share issues; and regulate markets."
+   "They provide what only markets supply, such as consumer electronics, and rely on donations, volunteers and often government grants.",
+   "They provide what markets or the state miss, such as help for homeless people, and rely on bank loans, share issues and asset sales.",
+   "They provide what only markets supply, such as consumer electronics, and rely on bank loans, share issues and asset sales."
   ]
  },
  "econ2-s2.0.5": {
@@ -108,12 +108,12 @@
   ]
  },
  "econ2-s2.1.0": {
-  "q": "What do households supply, what income do they receive, and how does their spending affect firms?",
-  "a": "They supply labour to firms and the government, receive wages, rent, interest and profit, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
+  "q": "Households supply labour to firms and the government and receive wages, rent, interest and profit. What do they do with that income, and what does it do for firms?",
+  "a": "They spend it on firms' goods, giving firms revenue to pay for production and wages.",
   "d": [
-   "They supply goods to firms and the government, receive wages, rent, interest and profit, and save that income with banks, giving banks revenue to pay for loans and interest.",
-   "They supply goods to firms and the government, receive wages, rent, tariffs and subsidies, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
-   "They supply labour to firms and the government, receive wages, rent, tariffs and subsidies, and save that income with banks, giving banks revenue to pay for loans and interest."
+   "They save it with banks, giving banks revenue to pay for loans and interest.",
+   "They pay it to the government as taxes, giving the government revenue to pay for public services.",
+   "They give it to NGOs as donations, giving NGOs revenue to pay for production and wages."
   ]
  },
  "econ2-s2.1.1": {
@@ -156,27 +156,27 @@
   "q": "Why is how income is shared a normative question as well as a positive one?",
   "a": "Because it depends on what people think is fair, so different people judge it differently.",
   "d": [
-   "Because it depends on what people think is fair, so it can be settled by measuring incomes.",
    "Because it depends on how much each household earns, so different people judge it differently.",
-   "Because it depends on how much each household earns, so it can be settled by measuring incomes."
+   "Because it depends on how much each household earns, so it can be settled by measuring incomes.",
+   "Because it depends on how much tax each household pays, so it can be settled by measuring incomes."
   ]
  },
  "econ2-s2.1.6": {
   "q": "How do a minimum wage rise and a government grant to a firm show that agents are interdependent?",
   "a": "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may keep jobs for households.",
   "d": [
-   "A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may keep jobs for households.",
+   "A minimum wage rise raises workers' incomes and leaves firms' costs unchanged, and a grant to a firm may keep jobs for households.",
    "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may lower incomes for households.",
-   "A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may lower incomes for households."
+   "A minimum wage rise raises workers' incomes and leaves firms' costs unchanged, and a grant to a firm may lower incomes for households."
   ]
  },
  "econ2-s2.1.7": {
-  "q": "What does the economic system (market, command or mixed) decide?",
+  "q": "What does the type of economic system (market, command or mixed) shape?",
   "a": "How much the government directs and how much markets decide.",
   "d": [
    "How much the government taxes and how much households save.",
-   "How much NGOs fundraise and how much firms donate.",
-   "How much the central bank lends and how much banks borrow."
+   "How much firms earn in profit and how much NGOs fundraise.",
+   "How much banks lend and how much the central bank sets rates."
   ]
  },
  "econ2-s2.1.b": {
@@ -184,35 +184,35 @@
   "a": "Through flows of goods, services and money, so a change in one agent's decisions spreads to the others.",
   "d": [
    "Through common ownership of land and capital, so a change in one agent's decisions spreads to the others.",
-   "Through flows of goods, services and money, so a change in one agent's decisions stays with that agent alone.",
-   "Through common ownership of land and capital, so a change in one agent's decisions stays with that agent alone."
+   "Through separate budgets and no trade, so a change in one agent's decisions stays with that agent alone.",
+   "Through separate budgets and no trade, so a change in one agent's decisions reaches only the agent's own household."
   ]
  },
  "econ2-s2.2.0": {
   "q": "What is an incentive, and how does it change behaviour?",
   "a": "Something that motivates people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
   "d": [
-   "Something that compels people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
    "Something that motivates people, firms or governments to act in a particular way by changing the supply or quality of a good.",
-   "Something that compels people, firms or governments to act in a particular way by changing the supply or quality of a good."
+   "Something that motivates people, firms or governments to act in a particular way by changing the size of the population.",
+   "Something that motivates people, firms or governments to act in a particular way by changing the number of firms in the market."
   ]
  },
  "econ2-s2.2.1": {
   "q": "What do positive and negative incentives do, and what is an example of each?",
   "a": "A positive incentive rewards an action, such as a grant or discount; a negative incentive penalises it, such as a tax or fine.",
   "d": [
-   "A positive incentive rewards an action, such as a tax or fine; a negative incentive penalises it, such as a grant or discount.",
-   "A positive incentive penalises an action, such as a grant or discount; a negative incentive rewards it, such as a tax or fine.",
-   "A positive incentive penalises an action, such as a tax or fine; a negative incentive rewards it, such as a grant or discount."
+   "A positive incentive rewards an action, such as a fine or a higher price; a negative incentive penalises it, such as a grant or discount.",
+   "A positive incentive rewards an action, such as a higher pay or profit; a negative incentive penalises it, such as a grant or discount.",
+   "A positive incentive rewards an action, such as a tax or fine; a negative incentive penalises it, such as a higher price or loss of benefit."
   ]
  },
  "econ2-s2.2.2": {
   "q": "What are financial, social and moral incentives?",
   "a": "Financial means money rewards and costs, social means approval and disapproval from others, and moral means a sense of right and wrong.",
   "d": [
-   "Financial means gifts and favours from friends, social means the price and quality of goods, and moral means a sense of right and wrong.",
-   "Financial means gifts and favours from friends, social means approval and disapproval from others, and moral means a wish to maximise profit.",
-   "Financial means money rewards and costs, social means the price and quality of goods, and moral means a wish to maximise profit."
+   "Financial means gifts and favours from friends, social means approval and disapproval from others, and moral means a sense of right and wrong.",
+   "Financial means money rewards and costs, social means the price and quality of goods, and moral means a sense of right and wrong.",
+   "Financial means money rewards and costs, social means approval and disapproval from others, and moral means a wish to maximise profit."
   ]
  },
  "econ2-s2.2.3": {

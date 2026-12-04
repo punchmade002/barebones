@@ -1,127 +1,227 @@
 {
-"phy13-s1.13.6": {"q": "In the critical angle investigation, what is observed below C, at C and above C?",
- "a": "Below C most light emerges, with a weak reflected ray; at C the emerging ray runs along the flat face; above C there is no emerging ray and the reflected ray is bright.",
- "d": ["Below C most light emerges, with a weak reflected ray; at C the emerging ray runs along the normal; above C a faint emerging ray remains and the reflected ray is dim.",
-       "Below C most light is reflected, with a weak emerging ray; at C the emerging ray runs along the flat face; above C a faint emerging ray remains and the reflected ray is dim.",
-       "Below C most light is reflected, with a weak emerging ray; at C the emerging ray runs along the normal; above C there is no emerging ray and the reflected ray is bright."]},
-"phy13-s1.13.7": {"q": "In the critical angle diagram with a semicircular block, how does the ray enter and what is drawn at C?",
- "a": "The ray enters along a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the flat face, with the normal and reflected ray also shown.",
- "d": ["The ray enters along a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the normal, with the flat face and reflected ray also shown.",
-       "The ray enters at an angle to a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the flat face, with the normal and reflected ray also shown.",
-       "The ray enters at an angle to a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the normal, with the flat face and reflected ray also shown."]},
-"phy13-s1.13.b": {"q": "Why is a semicircular block used to find the critical angle, and what is then adjusted?",
- "a": "The ray enters along a radius, so it is not bent at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
- "d": ["The ray enters along a radius, so it is not bent at the curved face; the ray is then tilted at the curved face until total internal reflection appears.",
-       "The ray enters along a radius, so it is bent towards the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
-       "The ray enters along a radius, so it is bent towards the normal at the curved face; the ray is then tilted at the curved face until total internal reflection appears."]},
-"phy13-s1.14.b": {"q": "What are secondary data, and what do you do with them?",
- "a": "Results collected by someone else and given to you; you analyse them the same way as your own, then judge how well they support the model.",
- "d": ["Results collected by someone else and given to you; you analyse them with a different method from your own, then judge how well they support the model.",
-       "Results calculated from the accepted value of n and given to you; you analyse them the same way as your own, then judge how well they support the model.",
-       "Results calculated from the accepted value of n and given to you; you analyse them with a different method from your own, then judge how well they support the model."]},
-"phy13-s1.15.0": {"q": "For the apparent depth model for n, what is its status in the specification, its formula and when does it apply?",
- "a": "It is a second model not printed in the specification; n = real depth ÷ apparent depth, applying only to rays nearly perpendicular to the surface.",
- "d": ["It is a second model not printed in the specification; n = apparent depth ÷ real depth, applying only to rays at wide angles to the surface.",
-       "It is a second model printed in the specification; n = real depth ÷ apparent depth, applying only to rays at wide angles to the surface.",
-       "It is a second model printed in the specification; n = apparent depth ÷ real depth, applying only to rays nearly perpendicular to the surface."]},
-"phy13-s1.15.3": {"q": "Which graph of depths gives n, and where does a coin 12.0 cm deep in water appear to be?",
- "a": "Real depth (y) against apparent depth (x) is a straight line through the origin with gradient n; the coin appears at 9.0 cm below the surface.",
- "d": ["Real depth (y) against apparent depth (x) is a straight line with a positive intercept and gradient n; the coin appears at 16.0 cm below the surface.",
-       "Apparent depth (y) against real depth (x) is a straight line through the origin with gradient n; the coin appears at 16.0 cm below the surface.",
-       "Apparent depth (y) against real depth (x) is a straight line with a positive intercept and gradient n; the coin appears at 9.0 cm below the surface."]},
-"phy13-s1.15.4": {"q": "How do rays from an object under water behave as they leave the water, and where does the eye place the image?",
- "a": "Rays bend away from the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a shallower depth.",
- "d": ["Rays bend away from the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a greater depth.",
-       "Rays bend towards the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a shallower depth.",
-       "Rays bend towards the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a greater depth."]},
-"phy13-s1.15.b": {"q": "How does an object under water appear, and what does the ratio of its real and apparent depths give?",
- "a": "It seems nearer the surface than it is, and the ratio of the two depths is the refractive index.",
- "d": ["It seems nearer the surface than it is, and the ratio of the two depths is the critical angle.",
-       "It seems deeper below the surface than it is, and the ratio of the two depths is the refractive index.",
-       "It seems deeper below the surface than it is, and the ratio of the two depths is the critical angle."]},
-"phy17-s1.2.0": {"q": "What holds electrons in an insulator, and how do they behave?",
- "a": "Attraction between opposite charges holds them; all are bound, each staying with its own atom or molecule and unable to move through the material.",
- "d": ["Attraction between opposite charges holds them; only some are bound, the rest moving freely through the material between atoms and molecules.",
-       "Repulsion between like charges holds them; all are bound, each staying with its own atom or molecule and unable to move through the material.",
-       "Repulsion between like charges holds them; only some are bound, the rest moving freely through the material between atoms and molecules."]},
-"phy17-s1.2.1": {"q": "In a metal, which electrons are free to move, and what do the ions do?",
- "a": "The outer electrons are not tied to one atom and move throughout the metal, while the positive ions stay fixed in a lattice.",
- "d": ["The outer electrons are not tied to one atom and move throughout the metal, while the negative ions drift slowly through the lattice.",
-       "The inner electrons are not tied to one atom and move throughout the metal, while the positive ions drift slowly through the lattice.",
-       "The inner electrons are not tied to one atom and move throughout the metal, while the negative ions stay fixed in a lattice."]},
-"phy18-s1.0.1": {"q": "What unit measures charge, what are the charges of an electron and a proton, and what is e?",
- "a": "Charge is measured in coulombs (C); an electron has charge −e and a proton +e, where e = 1.60 × 10⁻¹⁹ C.",
- "d": ["Charge is measured in coulombs (C); an electron has charge +e and a proton −e, where e = 1.60 × 10⁻¹⁷ C.",
-       "Charge is measured in amperes (A); an electron has charge −e and a proton +e, where e = 1.60 × 10⁻¹⁷ C.",
-       "Charge is measured in amperes (A); an electron has charge +e and a proton −e, where e = 1.60 × 10⁻¹⁹ C."]},
-"phy18-s1.0.2": {"q": "What is a point charge in the model used for Coulomb's law?",
- "a": "A charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point.",
- "d": ["A charged object with so little charge, compared with other charges nearby, that all its charge can be treated as sitting at one point.",
-       "A charged object so small, compared with its distance from other charges, that all its charge can be treated as spread evenly over its surface.",
-       "A charged object with so little charge, compared with other charges nearby, that all its charge can be treated as spread evenly over its surface."]},
-"phy18-s1.0.3": {"q": "How does a charged sphere behave as a point charge, and where are distances measured from?",
- "a": "A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from its centre.",
- "d": ["A charged sphere acts like a point charge at its surface for points outside it, so distances are measured from its centre.",
-       "A charged sphere acts like a point charge at its centre for points inside it, so distances are measured from its surface.",
-       "A charged sphere acts like a point charge at its surface for points inside it, so distances are measured from its surface."]},
-"phy18-s1.0.4": {"q": "Static charges are tiny fractions of a coulomb. What are the values of the micro, nano and pico prefixes?",
- "a": "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁶ C), nanocoulombs (10⁻⁹ C) and picocoulombs (10⁻¹² C).",
- "d": ["The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁹ C), nanocoulombs (10⁻¹² C) and picocoulombs (10⁻⁶ C).",
-       "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻³ C), nanocoulombs (10⁻⁶ C) and picocoulombs (10⁻⁹ C).",
-       "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁹ C), nanocoulombs (10⁻¹² C) and picocoulombs (10⁻¹⁵ C)."]},
-"phy18-s1.1.0": {"q": "State Coulomb's law in words and symbols: how does the force depend on the charges and the distance?",
- "a": "The force is directly proportional to the product of the charges and inversely proportional to the square of the distance: F ∝ q₁q₂/d².",
- "d": ["The force is directly proportional to the sum of the charges and inversely proportional to the square of the distance: F ∝ (q₁ + q₂)/d².",
-       "The force is directly proportional to the product of the charges and inversely proportional to the distance itself: F ∝ q₁q₂/d.",
-       "The force is directly proportional to the sum of the charges and inversely proportional to the distance itself: F ∝ (q₁ + q₂)/d."]},
-"phy18-s1.2.0": {"q": "In an inverse square law, how does the force change when the distance doubles, triples or halves?",
- "a": "When the distance doubles the force falls to one quarter (÷4); when it triples, to one ninth (÷9); when it halves, the force becomes four times larger (×4).",
- "d": ["When the distance doubles the force falls to one half (÷2); when it triples, to one third (÷3); when it halves, the force becomes two times larger (×2).",
-       "When the distance doubles the force becomes four times larger (×4); when it triples, nine times larger (×9); when it halves, the force falls to one quarter (÷4).",
-       "When the distance doubles the force falls to one eighth (÷8); when it triples, to one twenty-seventh (÷27); when it halves, the force becomes eight times larger (×8)."]},
-"phy18-s1.4.0": {"q": "Write Coulomb's law as a formula for the force in newtons, and give the unit of d and the meaning of ε₀.",
- "a": "F = (1/4πε₀)(q₁q₂/d²), with d the distance in metres (m) and ε₀ the permittivity of free space.",
- "d": ["F = (1/4πε₀)(q₁q₂/d²), with d the distance in centimetres (cm) and ε₀ the permeability of free space.",
-       "F = (1/4πε₀)(q₁q₂/d), with d the distance in metres (m) and ε₀ the permeability of free space.",
-       "F = (1/4πε₀)(q₁q₂/d), with d the distance in centimetres (cm) and ε₀ the permittivity of free space."]},
-"phy18-s1.4.1": {"q": "What are the value of ε₀, the value of 1/(4πε₀), and the medium Coulomb's law is written for?",
- "a": "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result.",
- "d": ["ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for water, and air gives a very different result.",
-       "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for water, and air gives a very different result.",
-       "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result."]},
-"phy18-s2.0.0": {"q": "Define an electric field, and say where the second charge feels the force.",
- "a": "The region of space around a charged object in which another charged object experiences a force, felt by the second charge at its own position.",
- "d": ["The region of space around a charged object in which another charged object experiences a force, felt by the second charge at the position of the first.",
-       "The region of space inside a charged object in which another charged object experiences a force, felt by the second charge at its own position.",
-       "The region of space inside a charged object in which another charged object experiences a force, felt by the second charge at the position of the first."]},
-"phy18-s2.0.1": {"q": "Whose field does a charge feel, and is there a field when no second charge is present?",
- "a": "A charge feels the field made by the other charges, not its own; without a second charge there is still a field, because the field belongs to the charge that makes it.",
- "d": ["A charge feels the field made by the other charges, not its own; without a second charge there is no field, because a field only exists where another charge feels it.",
-       "A charge feels its own field as well as the others; without a second charge there is still a field, because the field belongs to the charge that makes it.",
-       "A charge feels its own field as well as the others; without a second charge there is no field, because a field only exists where another charge feels it."]},
-"phy18-s2.0.2": {"q": "What kind of field is the electric field, and what defines its direction at a point?",
- "a": "A vector field, with a size and direction at each point; its direction is that of the force on a small positive charge placed there.",
- "d": ["A vector field, with a size and direction at each point; its direction is that of the force on a small negative charge placed there.",
-       "A vector field, with a size and direction at each point; its direction is that of the force on the positive charge that makes the field.",
-       "A vector field, with a size and direction at each point; its direction is that of the force on the negative charge that makes the field."]},
-"phy18-s2.0.3": {"q": "In an electric field, which way is a positive charge pushed, and which way is an electron pushed?",
- "a": "A positive charge is pushed along the field direction; an electron is pushed in the opposite direction, against the field arrow.",
- "d": ["A positive charge is pushed against the field direction; an electron is pushed in the opposite direction, along the field arrow.",
-       "A positive charge is pushed along the field direction; an electron is pushed in the same direction, along the field arrow.",
-       "A positive charge is pushed against the field direction; an electron is pushed in the same direction, against the field arrow."]},
-"phy18-s2.0.4": {"q": "Why is the test charge small, and what causes the field it measures?",
- "a": "It is small so that it does not disturb the field being measured; the field is set up by the source charges, not by the test charge.",
- "d": ["It is small so that it does not disturb the field being measured; the field is set up by the test charge, not by the source charges.",
-       "It is small so that the force on it is easy to measure; the field is set up by the source charges, not by the test charge.",
-       "It is small so that the force on it is easy to measure; the field is set up by the test charge, not by the source charges."]},
-"phy18-s2.0.5": {"q": "What do gravitational and electric fields have in common?",
- "a": "Both are fields of force that act across empty space and have a size and direction at each point.",
- "d": ["Both are fields of force that act across empty space and have a size but no direction at each point.",
-       "Both are fields of force that need a material medium to act and have a size and direction at each point.",
-       "Both are fields of force that need a material medium to act and have a size but no direction at each point."]},
-"phy18-s2.0.6": {"q": "Compare the directions of gravitational and electric field strength, both force per unit quantity.",
- "a": "Gravitational field points towards the mass; electric field points away from positive charges and towards negative charges, so electric forces can push or pull.",
- "d": ["Gravitational field points towards the mass; electric field points towards positive charges and away from negative charges, so electric forces can push or pull.",
-       "Gravitational field points away from the mass; electric field points away from positive charges and towards negative charges, so electric forces can push or pull.",
-       "Gravitational field points away from the mass; electric field points towards positive charges and away from negative charges, so electric forces can push or pull."]}
+ "phy13-s1.13.6": {
+  "q": "In the critical angle investigation, what is observed below C, at C and above C?",
+  "a": "Below C most light emerges, with a weak reflected ray; at C the emerging ray runs along the flat face; above C there is no emerging ray and the reflected ray is bright.",
+  "d": [
+   "Below C most light emerges, with a weak reflected ray; at C the emerging ray runs along the normal; above C a faint emerging ray remains and the reflected ray is dim.",
+   "Below C most light is reflected, with a weak emerging ray; at C the emerging ray runs along the flat face; above C a faint emerging ray remains and the reflected ray is dim.",
+   "Below C most light is reflected, with a weak emerging ray; at C the emerging ray runs along the normal; above C there is no emerging ray and the reflected ray is bright."
+  ]
+ },
+ "phy13-s1.13.7": {
+  "q": "In the critical angle diagram with a semicircular block, how does the ray enter and what is drawn at C?",
+  "a": "The ray enters along a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the flat face, with the normal and reflected ray also shown.",
+  "d": [
+   "The ray enters along a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the normal, with the flat face and reflected ray also shown.",
+   "The ray enters at an angle to a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the flat face, with the normal and reflected ray also shown.",
+   "The ray enters at an angle to a radius and strikes the centre of the flat face; at C the refracted ray is drawn along the normal, with the flat face and reflected ray also shown."
+  ]
+ },
+ "phy13-s1.13.b": {
+  "q": "Why is a semicircular block used to find the critical angle, and what is then adjusted?",
+  "a": "The ray enters along a radius, so it is not bent at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
+  "d": [
+   "The ray enters along a chord, so it is bent towards the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
+   "The ray enters along a chord, so it is bent away from the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
+   "The ray enters along a radius, so it is not bent at the curved face; the block is then tilted at the flat face until total internal reflection appears."
+  ]
+ },
+ "phy13-s1.14.b": {
+  "q": "Secondary data are results collected by someone else and given to you. What do you do with them?",
+  "a": "You analyse them the same way as your own, then judge how well they support the model.",
+  "d": [
+   "You analyse them with a different method from your own, then judge how well they support the model.",
+   "You accept them without analysis, since someone else has already analysed them.",
+   "You check them only against the accepted value of n, and do not plot them."
+  ]
+ },
+ "phy13-s1.15.0": {
+  "q": "For the apparent depth model for n, what is its status in the specification, its formula and when does it apply?",
+  "a": "It is a second model not printed in the specification; n = real depth ÷ apparent depth, applying only to rays nearly perpendicular to the surface.",
+  "d": [
+   "It is a second model not printed in the specification; n = apparent depth ÷ real depth, applying only to rays at wide angles to the surface.",
+   "It is a second model printed in the specification; n = real depth ÷ apparent depth, applying only to rays at wide angles to the surface.",
+   "It is a second model printed in the specification; n = apparent depth ÷ real depth, applying only to rays nearly perpendicular to the surface."
+  ]
+ },
+ "phy13-s1.15.3": {
+  "q": "Which graph of depths gives n, and where does a coin 12.0 cm deep in water appear to be?",
+  "a": "Real depth (y) against apparent depth (x) is a straight line through the origin with gradient n; the coin appears at 9.0 cm below the surface.",
+  "d": [
+   "Real depth (y) against apparent depth (x) is a straight line with a positive intercept and gradient n; the coin appears at 16.0 cm below the surface.",
+   "Apparent depth (y) against real depth (x) is a straight line through the origin with gradient n; the coin appears at 16.0 cm below the surface.",
+   "Apparent depth (y) against real depth (x) is a straight line with a positive intercept and gradient n; the coin appears at 9.0 cm below the surface."
+  ]
+ },
+ "phy13-s1.15.4": {
+  "q": "How do rays from an object under water behave as they leave the water, and where does the eye place the image?",
+  "a": "Rays bend away from the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a shallower depth.",
+  "d": [
+   "Rays bend away from the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a greater depth.",
+   "Rays bend towards the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a shallower depth.",
+   "Rays bend towards the normal as they leave the water; the eye extends them backwards in straight lines, so the image appears at a greater depth."
+  ]
+ },
+ "phy13-s1.15.b": {
+  "q": "How does an object under water appear, and how is the refractive index found from its depths?",
+  "a": "It seems nearer the surface than it is; the refractive index is the ratio of the two depths.",
+  "d": [
+   "It seems nearer the surface than it is; the refractive index is the difference between the two depths.",
+   "It seems deeper below the surface than it is; the refractive index is the ratio of the two depths.",
+   "It seems deeper below the surface than it is; the refractive index is the difference between the two depths."
+  ]
+ },
+ "phy17-s1.2.0": {
+  "q": "What holds electrons in an insulator, and how do they behave?",
+  "a": "Attraction between opposite charges holds them; all are bound, each staying with its own atom or molecule and unable to move through the material.",
+  "d": [
+   "Attraction between opposite charges holds them; only some are bound, the rest moving freely through the material between atoms and molecules.",
+   "Repulsion between like charges holds them; all are bound, each staying with its own atom or molecule and unable to move through the material.",
+   "Repulsion between like charges holds them; only some are bound, the rest moving freely through the material between atoms and molecules."
+  ]
+ },
+ "phy17-s1.2.1": {
+  "q": "In a metal, which electrons are free to move, and what do the remaining particles do?",
+  "a": "The outer electrons are not tied to one atom and move throughout the metal, while the positive ions stay fixed in a lattice.",
+  "d": [
+   "The inner electrons are not tied to one atom and move throughout the metal, while the positive ions stay fixed in a lattice.",
+   "The outer electrons are not tied to one atom and move throughout the metal, while the neutral atoms stay fixed in a lattice.",
+   "The inner electrons are not tied to one atom and move throughout the metal, while the neutral atoms stay fixed in a lattice."
+  ]
+ },
+ "phy18-s1.0.1": {
+  "q": "What unit measures charge, what are the charges of an electron and a proton, and what is e?",
+  "a": "Charge is measured in coulombs (C); an electron has charge −e and a proton +e, where e = 1.60 × 10⁻¹⁹ C.",
+  "d": [
+   "Charge is measured in coulombs (C); an electron has charge +e and a proton −e, where e = 1.60 × 10⁻¹⁷ C.",
+   "Charge is measured in amperes (A); an electron has charge −e and a proton +e, where e = 1.60 × 10⁻¹⁷ C.",
+   "Charge is measured in amperes (A); an electron has charge +e and a proton −e, where e = 1.60 × 10⁻¹⁹ C."
+  ]
+ },
+ "phy18-s1.0.2": {
+  "q": "What is a point charge in the model used for Coulomb's law?",
+  "a": "A charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point.",
+  "d": [
+   "A charged object with so little charge, compared with other charges nearby, that all its charge can be treated as sitting at one point.",
+   "A charged object so small, compared with its distance from other charges, that all its charge can be treated as spread evenly over its surface.",
+   "A charged object with so little charge, compared with other charges nearby, that all its charge can be treated as spread evenly over its surface."
+  ]
+ },
+ "phy18-s1.0.3": {
+  "q": "How does a charged sphere behave as a point charge, and where are distances measured from?",
+  "a": "It acts like a point charge at its centre for points outside it, so distances are measured from its centre.",
+  "d": [
+   "It acts like a point charge at its surface for points outside it, so distances are measured from its surface.",
+   "It acts like a point charge at its centre for points inside it, so distances are measured from its centre.",
+   "It acts like a point charge at its surface for points inside it, so distances are measured from its surface."
+  ]
+ },
+ "phy18-s1.0.4": {
+  "q": "Static charges are tiny fractions of a coulomb. What are the values of the micro, nano and pico prefixes?",
+  "a": "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁶ C), nanocoulombs (10⁻⁹ C) and picocoulombs (10⁻¹² C).",
+  "d": [
+   "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁹ C), nanocoulombs (10⁻¹² C) and picocoulombs (10⁻⁶ C).",
+   "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻³ C), nanocoulombs (10⁻⁶ C) and picocoulombs (10⁻⁹ C).",
+   "The coulomb is very large for static electricity, so charges are in microcoulombs (10⁻⁹ C), nanocoulombs (10⁻¹² C) and picocoulombs (10⁻¹⁵ C)."
+  ]
+ },
+ "phy18-s1.1.0": {
+  "q": "State Coulomb's law in words and symbols: how does the force depend on the charges and the distance?",
+  "a": "The force is directly proportional to the product of the charges and inversely proportional to the square of the distance: F ∝ q₁q₂/d².",
+  "d": [
+   "The force is directly proportional to the sum of the charges and inversely proportional to the square of the distance: F ∝ (q₁ + q₂)/d².",
+   "The force is directly proportional to the product of the charges and inversely proportional to the distance itself: F ∝ q₁q₂/d.",
+   "The force is directly proportional to the sum of the charges and inversely proportional to the distance itself: F ∝ (q₁ + q₂)/d."
+  ]
+ },
+ "phy18-s1.2.0": {
+  "q": "For the force between two point charges, when the distance between them doubles, triples or halves, how does the force change?",
+  "a": "When the distance doubles the force falls to one quarter (÷4); when it triples, to one ninth (÷9); when it halves, the force becomes four times larger (×4).",
+  "d": [
+   "When the distance doubles the force falls to one half (÷2); when it triples, to one third (÷3); when it halves, the force becomes two times larger (×2).",
+   "When the distance doubles the force falls to one eighth (÷8); when it triples, to one twenty-seventh (÷27); when it halves, the force becomes eight times larger (×8).",
+   "When the distance doubles the force becomes four times larger (×4); when it triples, nine times larger (×9); when it halves, the force falls to one quarter (÷4)."
+  ]
+ },
+ "phy18-s1.4.0": {
+  "q": "Write Coulomb's law as a formula for the force in newtons, and give the unit of d and the meaning of ε₀.",
+  "a": "F = (1/4πε₀)(q₁q₂/d²), with d the distance in metres (m) and ε₀ the permittivity of free space.",
+  "d": [
+   "F = (1/4πε₀)(q₁q₂/d²), with d the distance in centimetres (cm) and ε₀ the permeability of free space.",
+   "F = (1/4πε₀)(q₁q₂/d), with d the distance in metres (m) and ε₀ the permeability of free space.",
+   "F = (1/4πε₀)(q₁q₂/d), with d the distance in centimetres (cm) and ε₀ the permittivity of free space."
+  ]
+ },
+ "phy18-s1.4.1": {
+  "q": "What are the values of ε₀ and of 1/(4πε₀), and which medium is Coulomb's law written for?",
+  "a": "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result.",
+  "d": [
+   "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for water, and air gives almost the same result.",
+   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result.",
+   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for water, and air gives almost the same result."
+  ]
+ },
+ "phy18-s2.0.0": {
+  "q": "Define an electric field, and say where the second charge feels the force.",
+  "a": "The region of space around a charged object in which another charged object experiences a force, felt by the second charge at its own position.",
+  "d": [
+   "The region of space around a charged object in which another charged object experiences a force, felt by the second charge at the position of the first.",
+   "The region of space between charged objects in which another charged object experiences a force, felt by the second charge at its own position.",
+   "The region of space between charged objects in which another charged object experiences a force, felt by the second charge at the position of the first."
+  ]
+ },
+ "phy18-s2.0.1": {
+  "q": "Whose field does a charge feel, and is there a field when no second charge is present?",
+  "a": "A charge feels the field made by the other charges, not its own; without a second charge there is still a field, because the field belongs to the charge that makes it.",
+  "d": [
+   "A charge feels the field made by the other charges, not its own; without a second charge there is no field, because a field only exists where another charge feels it.",
+   "A charge feels its own field as well as the others; without a second charge there is still a field, because the field belongs to the charge that makes it.",
+   "A charge feels its own field as well as the others; without a second charge there is no field, because a field only exists where another charge feels it."
+  ]
+ },
+ "phy18-s2.0.2": {
+  "q": "The electric field is a vector field, with a size and direction at each point. At a point, its direction is the direction of the force on what?",
+  "a": "A small positive charge placed there.",
+  "d": [
+   "A small negative charge placed there.",
+   "The positive charge that makes the field.",
+   "The negative charge that makes the field."
+  ]
+ },
+ "phy18-s2.0.3": {
+  "q": "In an electric field, which way is a positive charge pushed, and which way is an electron pushed?",
+  "a": "A positive charge is pushed along the field direction; an electron is pushed in the opposite direction, against the field arrow.",
+  "d": [
+   "A positive charge is pushed against the field direction; an electron is pushed in the opposite direction, along the field arrow.",
+   "A positive charge is pushed along the field direction; an electron is pushed in the same direction, along the field arrow.",
+   "A positive charge is pushed against the field direction; an electron is pushed in the same direction, against the field arrow."
+  ]
+ },
+ "phy18-s2.0.4": {
+  "q": "Why is the test charge small, and what causes the field it measures?",
+  "a": "It is small so that it does not disturb the field being measured; the field is set up by the source charges, not by the test charge.",
+  "d": [
+   "It is small so that it does not disturb the field being measured; the field is set up by the test charge, not by the source charges.",
+   "It is small so that the force on it is easy to measure; the field is set up by the source charges, not by the test charge.",
+   "It is small so that the force on it is easy to measure; the field is set up by the test charge, not by the source charges."
+  ]
+ },
+ "phy18-s2.0.5": {
+  "q": "What do gravitational and electric fields have in common?",
+  "a": "Both are fields of force that act across empty space and have a size and direction at each point.",
+  "d": [
+   "Both are fields of force that act across empty space and have a size and direction only near the source.",
+   "Both are fields of force that need a material medium to act and have a size and direction at each point.",
+   "Both are fields of force that need a material medium to act and have a size and direction only near the source."
+  ]
+ },
+ "phy18-s2.0.6": {
+  "q": "Compare the directions of gravitational and electric field strength, both force per unit quantity.",
+  "a": "Gravitational field points towards the mass; electric field points away from positive charges and towards negative charges, so electric forces can push or pull.",
+  "d": [
+   "Gravitational field points towards the mass; electric field points towards positive charges and away from negative charges, so electric forces can push or pull.",
+   "Gravitational field points away from the mass; electric field points away from positive charges and towards negative charges, so electric forces can push or pull.",
+   "Gravitational field points away from the mass; electric field points towards positive charges and away from negative charges, so electric forces can push or pull."
+  ]
+ }
 }

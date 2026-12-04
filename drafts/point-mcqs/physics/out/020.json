@@ -1,77 +1,227 @@
 {
-"phy19-s3.7.3": {"q": "In the 18 V mixed network, a 5 Ω resistor is in series with 20 Ω and 5 Ω resistors in parallel. What does the parallel pair give, and how?",
- "a": "The pair gives 4.0 Ω, because 20 × 5/25 = 4.0 Ω.",
- "d": ["The pair gives 25 Ω, because 20 + 5 = 25 Ω.", "The pair gives 12.5 Ω, because (20 + 5)/2 = 12.5 Ω.", "The pair gives 100 Ω, because 20 × 5 = 100 Ω."]},
-"phy19-s3.7.4": {"q": "In the 18 V mixed network, what are the total resistance, the total current and the p.d. across the parallel pair?",
- "a": "R = 9.0 Ω, I = 2.0 A, and the pair has 8.0 V across it.",
- "d": ["R = 9.0 Ω, I = 0.72 A, and the pair has 10 V across it.", "R = 25 Ω, I = 2.0 A, and the pair has 10 V across it.", "R = 25 Ω, I = 0.72 A, and the pair has 8.0 V across it."]},
-"phy19-s3.7.5": {"q": "In the 18 V mixed network, what are the currents in the 20 Ω branch and the 5 Ω branch of the parallel pair?",
- "a": "0.40 A in the 20 Ω branch and 1.6 A in the 5 Ω branch.",
- "d": ["1.6 A in the 20 Ω branch and 0.40 A in the 5 Ω branch.", "0.50 A in the 20 Ω branch and 2.0 A in the 5 Ω branch.", "2.0 A in the 20 Ω branch and 0.50 A in the 5 Ω branch."]},
-"phy19-s3.7.6": {"q": "In the mixed-network diagram, how are the resistors arranged, and where are the labels X and Y placed?",
- "a": "One resistor in series with a parallel pair, with X and Y at the two junctions of the pair.",
- "d": ["One resistor in series with a parallel pair, with X and Y at the two terminals of the supply.", "One resistor in parallel with a series pair, with X and Y at the two ends of the pair.", "One resistor in parallel with a series pair, with X and Y at the two terminals of the supply."]},
-"phy19-s3.7.b": {"q": "What method analyses a mixed network, and what quantities does it end by finding in each part?",
- "a": "Work inwards to find the total resistance, then outwards again to find the current and p.d. in each part.",
- "d": ["Work outwards to find the total resistance, then inwards again to find the current and p.d. in each part.", "Work inwards to find the total resistance, then outwards again to find the resistance and power in each part.", "Work outwards to find the total resistance, then inwards again to find the resistance and power in each part."]},
-"phy19-s3.8.1": {"q": "In the 18 V circuit, the switch in the 5 Ω parallel branch is opened. What are the new total resistance and current?",
- "a": "R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.",
- "d": ["R = 5 + 5 = 10 Ω and I = 18/10 = 1.8 A.", "R = 5 + 20 = 25 Ω and I = 25/18 = 1.4 A.", "R = 5 + 5 = 10 Ω and I = 10/18 = 0.56 A."]},
-"phy19-s3.8.2": {"q": "After the switch opens, the p.d. across the series 5 Ω is 3.6 V. What is the p.d. across the 20 Ω, and how has it changed?",
- "a": "The p.d. across the 20 Ω is 14.4 V, up from 8.0 V.",
- "d": ["The p.d. across the 20 Ω is 14.4 V, up from 10 V.", "The p.d. across the 20 Ω is 10.8 V, up from 8.0 V.", "The p.d. across the 20 Ω is 10.8 V, up from 10 V."]},
-"phy19-s3.8.3": {"q": "What happens to the current in the components when a switch in a series path is opened?",
- "a": "Opening a switch in a series path stops the current in every component.",
- "d": ["Opening a switch in a series path stops the current only in the components after it.", "Opening a switch in a series path raises the current in every other component.", "Opening a switch in a series path splits the current between the remaining components."]},
-"phy19-s3.8.4": {"q": "One bulb is in series with two identical bulbs in parallel. Which bulb or bulbs are brightest, and why?",
- "a": "The single bulb is brightest, because it carries the full current and the other two carry half each.",
- "d": ["The single bulb is brightest, because it has the full supply p.d. across it and the others share the rest.", "The two parallel bulbs are brightest, because each carries the full current and the single bulb carries half.", "The two parallel bulbs are brightest, because each has the full supply p.d. across it and the single bulb has less."]},
-"phy19-s3.8.5": {"q": "What happens to the other identical bulbs when one is removed from a series string, and from a parallel arrangement?",
- "a": "Series: they all go out. Parallel: the others stay at the same brightness.",
- "d": ["Series: they all go out. Parallel: the others drop to half their brightness.", "Series: the others glow brighter. Parallel: the others stay at the same brightness.", "Series: the others glow brighter. Parallel: the others drop to half their brightness."]},
-"phy19-s3.8.6": {"q": "Why are household appliances wired in parallel rather than in series?",
- "a": "Each gets the full supply p.d. and can be switched on and off independently.",
- "d": ["Each gets the full supply p.d. but all switch on and off together.", "Each gets a share of the supply p.d. and can be switched on and off independently.", "Each gets a share of the supply p.d. and all switch on and off together."]},
-"phy19-s3.8.7": {"q": "What happens to the total current from the supply as more appliances are added in parallel, and why?",
- "a": "The total current increases, because the total resistance falls.",
- "d": ["The total current increases, because the total resistance rises.", "The total current decreases, because the total resistance falls.", "The total current decreases, because the total resistance rises."]},
-"phy19-s3.8.b": {"q": "What does opening a switch or removing a bulb change in a circuit, and what follows from that?",
- "a": "It changes the total resistance, which changes the current and the p.d.s.",
- "d": ["It changes the total resistance, which changes the current but not the p.d.s.", "It changes the supply p.d., which changes the current and the p.d.s.", "It changes the supply p.d., which changes the current but not the p.d.s."]},
-"phy19-s3.9.0": {"q": "What does the investigation on resistors in series and parallel ask, and which formulae does it test?",
- "a": "Whether total resistance agrees with R = R₁ + R₂ in series and 1/R = 1/R₁ + 1/R₂ in parallel.",
- "d": ["Whether total resistance agrees with R = R₁ + R₂ in series and R = (R₁ + R₂)/2 in parallel.", "Whether total resistance agrees with R = R₁R₂ in series and 1/R = 1/R₁ + 1/R₂ in parallel.", "Whether total resistance agrees with R = R₁R₂ in series and R = (R₁ + R₂)/2 in parallel."]},
-"phy19-s3.9.1": {"q": "What apparatus does the resistor investigation need, and what does the second method add?",
- "a": "An ohmmeter and at least two fixed resistors of different values; the second method adds a d.c. supply, an ammeter and a voltmeter.",
- "d": ["An ohmmeter and at least two fixed resistors of different values; the second method adds a d.c. supply and two ammeters.", "An ohmmeter and at least two fixed resistors of different values; the second method adds an a.c. supply, an ammeter and a voltmeter.", "An ohmmeter and at least two fixed resistors of different values; the second method adds an a.c. supply and two ammeters."]},
-"phy19-s3.9.2": {"q": "In the resistor investigation, what are the independent and dependent variables?",
- "a": "Independent: the arrangement and the resistors used. Dependent: the measured total resistance.",
- "d": ["Independent: the arrangement and the resistors used. Dependent: the current in each resistor.", "Independent: the p.d. across the resistors. Dependent: the measured total resistance.", "Independent: the p.d. across the resistors. Dependent: the current in each resistor."]},
-"phy19-s3.9.3": {"q": "Which variables are controlled in the resistor investigation, and under what condition does one stay steady?",
- "a": "The temperature, which stays steady if the currents are small, and the same meter.",
- "d": ["The temperature, which stays steady if the currents are large, and the same meter.", "The supply p.d., which stays steady if the currents are small, and the same meter.", "The supply p.d., which stays steady if the currents are large, and the same meter."]},
-"phy19-s3.9.4": {"q": "In the set-up diagram, which circuit is (a) and which is (b), and where do the meters go in the supply version?",
- "a": "(a) two resistors in series, (b) two in parallel, each with an ammeter in series and a voltmeter across the combination.",
- "d": ["(a) two resistors in parallel, (b) two in series, each with an ammeter in series and a voltmeter across the combination.", "(a) two resistors in series, (b) two in parallel, each with a voltmeter in series and an ammeter across the combination.", "(a) two resistors in parallel, (b) two in series, each with a voltmeter in series and an ammeter across the combination."]},
-"phy19-s3.9.b": {"q": "What is the aim of the resistor investigation, and what must you do to each resistor first?",
- "a": "To check whether measured resistances agree with the formulae; measure each resistor alone first, since labelled values are approximate.",
- "d": ["To check whether measured resistances agree with the formulae; use the labelled values throughout, since measuring each alone adds error.", "To derive the formulae from the data; measure each resistor alone first, since labelled values are approximate.", "To derive the formulae from the data; use the labelled values throughout, since measuring each alone adds error."]},
-"phy19-s3.10.2": {"q": "Which extra readings are taken to test V = V₁ + V₂ and I = I₁ + I₂?",
- "a": "The p.d. across each resistor in the series circuit and the current in each branch of the parallel circuit.",
- "d": ["The p.d. across each resistor in the series circuit and the p.d. across each branch of the parallel circuit.", "The current in each resistor in the series circuit and the current in each branch of the parallel circuit.", "The current in each resistor in the series circuit and the p.d. across each branch of the parallel circuit."]},
-"phy19-s3.10.3": {"q": "How is the measured total resistance analysed, and how close must it be to the prediction to verify the formulae?",
- "a": "Compare it with the predicted R; agreement within the resistors' tolerance, a few per cent, verifies the formulae.",
- "d": ["Compare it with the predicted R; agreement within the resistors' tolerance, about 20 per cent, verifies the formulae.", "Compare it with the predicted R; only exact agreement, with no difference at all, verifies the formulae.", "Compare it with the predicted R; agreement within the resistors' tolerance, about 50 per cent, verifies the formulae."]},
-"phy19-s3.10.4": {"q": "If the formulae hold, what graph of measured R against predicted R is expected?",
- "a": "A straight line of gradient 1 through the origin.",
- "d": ["A straight line of gradient 1 cutting the y-axis above the origin.", "A straight line of gradient 2 through the origin.", "A straight line of gradient 2 cutting the y-axis above the origin."]},
-"phy19-s3.10.5": {"q": "What safety precaution applies in the resistor investigation, and what is the reason for it?",
- "a": "Use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.",
- "d": ["Use a low voltage and don't exceed the resistors' current rating, because the supply may overheat.", "Use a low voltage and don't exceed the voltmeter's p.d. rating, because the resistors may become warm.", "Use a low voltage and don't exceed the voltmeter's p.d. rating, because the supply may overheat."]},
-"phy19-s3.10.b": {"q": "How many ways are there to measure the total resistance, what are they, and what are they compared with?",
- "a": "Two ways: an ohmmeter and measuring V and I; both are compared with the value the formula predicts.",
- "d": ["Two ways: an ohmmeter and measuring V and I; both are compared with the labelled value of each resistor.", "Two ways: an ohmmeter and measuring V and power; both are compared with the value the formula predicts.", "Two ways: an ohmmeter and measuring V and power; both are compared with the labelled value of each resistor."]},
-"phy19-s3.11.0": {"q": "Given individual resistances and measured totals, what do you calculate, and how do you compare it with the measured totals?",
- "a": "Calculate each predicted total from the formula for that arrangement, then express the difference from the measured total as a percentage.",
- "d": ["Calculate each predicted total from the formula for that arrangement, then express the difference from the measured total in ohms.", "Calculate each predicted total by adding the resistances for every arrangement, then express the difference from the measured total as a percentage.", "Calculate each predicted total by adding the resistances for every arrangement, then express the difference from the measured total in ohms."]}
+ "phy19-s3.7.3": {
+  "q": "In the 18 V mixed network, a 5 Ω resistor is in series with 20 Ω and 5 Ω resistors in parallel. What does the parallel pair give, and how?",
+  "a": "The pair gives 4.0 Ω, because 20 × 5/25 = 4.0 Ω.",
+  "d": [
+   "The pair gives 25 Ω, because 20 + 5 = 25 Ω.",
+   "The pair gives 12.5 Ω, because (20 + 5)/2 = 12.5 Ω.",
+   "The pair gives 100 Ω, because 20 × 5 = 100 Ω."
+  ]
+ },
+ "phy19-s3.7.4": {
+  "q": "An 18 V supply feeds a 5 Ω resistor in series with a parallel pair of 20 Ω and 5 Ω resistors. What are the total resistance, the total current and the p.d. across the pair?",
+  "a": "R = 9.0 Ω, I = 2.0 A, and the pair has 8.0 V across it.",
+  "d": [
+   "R = 25 Ω, I = 0.72 A, and the pair has 14.4 V across it.",
+   "R = 10 Ω, I = 1.8 A, and the pair has 9.0 V across it.",
+   "R = 9.0 Ω, I = 2.0 A, and the pair has 10 V across it."
+  ]
+ },
+ "phy19-s3.7.5": {
+  "q": "In the 18 V mixed network, what are the currents in the 20 Ω branch and the 5 Ω branch of the parallel pair?",
+  "a": "0.40 A in the 20 Ω branch and 1.6 A in the 5 Ω branch.",
+  "d": [
+   "1.6 A in the 20 Ω branch and 0.40 A in the 5 Ω branch.",
+   "0.50 A in the 20 Ω branch and 2.0 A in the 5 Ω branch.",
+   "2.0 A in the 20 Ω branch and 0.50 A in the 5 Ω branch."
+  ]
+ },
+ "phy19-s3.7.6": {
+  "q": "In the mixed-network diagram, how are the resistors arranged, and where are the labels X and Y placed?",
+  "a": "One resistor in series with a parallel pair, with X and Y at the two junctions of the pair.",
+  "d": [
+   "One resistor in series with a parallel pair, with X and Y at the two terminals of the supply.",
+   "One resistor in parallel with a series pair, with X and Y at the two ends of the pair.",
+   "One resistor in parallel with a series pair, with X and Y at the two terminals of the supply."
+  ]
+ },
+ "phy19-s3.7.b": {
+  "q": "What method analyses a mixed network, and what quantities does it end by finding in each part?",
+  "a": "Work inwards to find the total resistance, then outwards again to find the current and p.d. in each part.",
+  "d": [
+   "Work outwards to find the total resistance, then inwards again to find the current and p.d. in each part.",
+   "Work inwards to find the total resistance, then outwards again to find the resistance and power in each part.",
+   "Work outwards to find the total resistance, then inwards again to find the resistance and power in each part."
+  ]
+ },
+ "phy19-s3.8.1": {
+  "q": "An 18 V supply feeds a 5 Ω resistor in series with a parallel pair of 20 Ω and 5 Ω resistors. The switch in the 5 Ω parallel branch is opened. What are the new total resistance and current?",
+  "a": "R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.",
+  "d": [
+   "R = 5 + 5 = 10 Ω and I = 18/10 = 1.8 A.",
+   "R = 5 + 20 = 25 Ω and I = 25/18 = 1.4 A.",
+   "R = 5 + 5 = 10 Ω and I = 10/18 = 0.56 A."
+  ]
+ },
+ "phy19-s3.8.2": {
+  "q": "After the switch opens, the p.d. across the series 5 Ω is 3.6 V. What is the p.d. across the 20 Ω, and how has it changed?",
+  "a": "The p.d. across the 20 Ω is 14.4 V, up from 8.0 V.",
+  "d": [
+   "The p.d. across the 20 Ω is 14.4 V, up from 10 V.",
+   "The p.d. across the 20 Ω is 10.8 V, up from 8.0 V.",
+   "The p.d. across the 20 Ω is 10.8 V, up from 10 V."
+  ]
+ },
+ "phy19-s3.8.3": {
+  "q": "What happens to the current in the components when a switch in a series path is opened?",
+  "a": "Opening a switch in a series path stops the current in every component.",
+  "d": [
+   "Opening a switch in a series path stops the current only in the components after it.",
+   "Opening a switch in a series path raises the current in every other component.",
+   "Opening a switch in a series path splits the current between the remaining components."
+  ]
+ },
+ "phy19-s3.8.4": {
+  "q": "Three identical bulbs: one is in series with two in parallel. Which bulb or bulbs are brightest, and why?",
+  "a": "The single bulb is brightest, because it carries the full current and the other two carry half each.",
+  "d": [
+   "The two parallel bulbs are brightest, because each carries the full current and the single bulb carries half.",
+   "The two parallel bulbs are brightest, because each has the full supply p.d. and the single bulb has less.",
+   "The single bulb is dimmest, because it carries half the current that each parallel bulb carries."
+  ]
+ },
+ "phy19-s3.8.5": {
+  "q": "What happens to the other identical bulbs when one is removed from a series string, and from a parallel arrangement?",
+  "a": "Series: they all go out. Parallel: the others stay at the same brightness.",
+  "d": [
+   "Series: they all go out. Parallel: the others drop to half their brightness.",
+   "Series: the others glow brighter. Parallel: the others stay at the same brightness.",
+   "Series: the others glow brighter. Parallel: the others drop to half their brightness."
+  ]
+ },
+ "phy19-s3.8.6": {
+  "q": "Household appliances are wired in parallel so that each can be switched on and off independently. What does each appliance receive from the supply?",
+  "a": "Each gets the full supply p.d.",
+  "d": [
+   "Each gets a share of the supply p.d.",
+   "Each gets half the supply p.d.",
+   "Each gets one-third of the supply p.d."
+  ]
+ },
+ "phy19-s3.8.7": {
+  "q": "What happens to the total current from the supply as more appliances are added in parallel, and why?",
+  "a": "The total current increases, because the total resistance falls.",
+  "d": [
+   "The total current decreases, because the total resistance rises.",
+   "The total current stays the same, because the total resistance stays the same.",
+   "The total current increases, because the supply p.d. rises."
+  ]
+ },
+ "phy19-s3.8.b": {
+  "q": "What does opening a switch or removing a bulb change in a circuit, and what follows from that?",
+  "a": "It changes the total resistance, which changes the current and the p.d.s.",
+  "d": [
+   "It changes the total resistance, which changes the current but not the p.d.s.",
+   "It changes the supply p.d., which changes the current and the p.d.s.",
+   "It changes the total resistance, which changes the p.d.s but not the current."
+  ]
+ },
+ "phy19-s3.9.0": {
+  "q": "What does the investigation on resistors in series and parallel ask, and which formulae does it test?",
+  "a": "Whether total resistance agrees with R = R₁ + R₂ in series and 1/R = 1/R₁ + 1/R₂ in parallel.",
+  "d": [
+   "Whether total resistance agrees with R = R₁ + R₂ in series and R = (R₁ + R₂)/2 in parallel.",
+   "Whether total resistance agrees with R = R₁R₂ in series and 1/R = 1/R₁ + 1/R₂ in parallel.",
+   "Whether total resistance agrees with R = R₁R₂ in series and R = (R₁ + R₂)/2 in parallel."
+  ]
+ },
+ "phy19-s3.9.1": {
+  "q": "What apparatus does the resistor investigation need, and what does the second method add?",
+  "a": "An ohmmeter and at least two fixed resistors of different values; the second method adds a d.c. supply, an ammeter and a voltmeter.",
+  "d": [
+   "An ohmmeter and at least two fixed resistors of different values; the second method adds a d.c. supply and two ammeters.",
+   "An ohmmeter and at least two fixed resistors of different values; the second method adds an a.c. supply, an ammeter and a voltmeter.",
+   "An ohmmeter and at least two fixed resistors of different values; the second method adds an a.c. supply and two ammeters."
+  ]
+ },
+ "phy19-s3.9.2": {
+  "q": "In the investigation of resistors in series and in parallel, what are the independent and dependent variables?",
+  "a": "Independent: the arrangement and the resistors used. Dependent: the measured total resistance.",
+  "d": [
+   "Independent: the arrangement and the resistors used. Dependent: the current in each resistor.",
+   "Independent: the p.d. across the resistors. Dependent: the measured total resistance.",
+   "Independent: the p.d. across the resistors. Dependent: the current in each resistor."
+  ]
+ },
+ "phy19-s3.9.3": {
+  "q": "Which variables are controlled in the resistor investigation, and under what condition does one stay steady?",
+  "a": "The temperature, which stays steady if the currents are small, and the same meter.",
+  "d": [
+   "The temperature, which stays steady if the currents are large, and the same meter.",
+   "The supply p.d., which stays steady if the currents are small, and the same meter.",
+   "The supply p.d., which stays steady if the currents are large, and the same meter."
+  ]
+ },
+ "phy19-s3.9.4": {
+  "q": "In the set-up diagram, which circuit is (a) and which is (b), and where do the meters go in the supply version?",
+  "a": "(a) two resistors in series, (b) two in parallel, each with an ammeter in series and a voltmeter across the combination.",
+  "d": [
+   "(a) two resistors in parallel, (b) two in series, each with an ammeter in series and a voltmeter across the combination.",
+   "(a) two resistors in series, (b) two in parallel, each with a voltmeter in series and an ammeter across the combination.",
+   "(a) two resistors in parallel, (b) two in series, each with a voltmeter in series and an ammeter across the combination."
+  ]
+ },
+ "phy19-s3.9.b": {
+  "q": "What is the aim of the resistor investigation, and what must you do to each resistor first?",
+  "a": "To check whether measured resistances agree with the formulae; measure each resistor alone first, since labelled values are approximate.",
+  "d": [
+   "To check whether measured resistances agree with the formulae; use the labelled values throughout, since measuring each alone adds error.",
+   "To derive the formulae from the data; measure each resistor alone first, since labelled values are approximate.",
+   "To derive the formulae from the data; use the labelled values throughout, since measuring each alone adds error."
+  ]
+ },
+ "phy19-s3.10.2": {
+  "q": "In the investigation, which extra readings are taken in the series circuit and in the parallel circuit?",
+  "a": "The p.d. across each resistor in the series circuit and the current in each branch of the parallel circuit.",
+  "d": [
+   "The current in each resistor in the series circuit and the current in each branch of the parallel circuit.",
+   "The p.d. across each resistor in the series circuit and the p.d. across each branch of the parallel circuit.",
+   "The current in each resistor in the series circuit and the p.d. across each branch of the parallel circuit."
+  ]
+ },
+ "phy19-s3.10.3": {
+  "q": "How is the measured total resistance analysed, and how close must it be to the prediction to verify the formulae?",
+  "a": "Compare it with the predicted R; agreement within the resistors' tolerance, a few per cent, verifies the formulae.",
+  "d": [
+   "Compare it with the predicted R; agreement within the resistors' tolerance, 20 per cent, verifies the formulae.",
+   "Compare it with the predicted R; agreement within the resistors' tolerance, 50 per cent, verifies the formulae.",
+   "Compare it with the predicted R; agreement within the resistors' tolerance, 30 per cent, verifies the formulae."
+  ]
+ },
+ "phy19-s3.10.4": {
+  "q": "What graph of measured R against predicted R is expected?",
+  "a": "A straight line of gradient 1 through the origin.",
+  "d": [
+   "A straight line of gradient 1 cutting the y-axis above the origin.",
+   "A straight line of gradient 2 through the origin.",
+   "A straight line of gradient 2 cutting the y-axis above the origin."
+  ]
+ },
+ "phy19-s3.10.5": {
+  "q": "What safety precaution applies in the resistor investigation, and what is the reason for it?",
+  "a": "Use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.",
+  "d": [
+   "Use a low voltage and don't exceed the resistors' current rating, because the supply may overheat.",
+   "Use a low voltage and don't exceed the voltmeter's p.d. rating, because the resistors may become warm.",
+   "Use a low voltage and don't exceed the voltmeter's p.d. rating, because the supply may overheat."
+  ]
+ },
+ "phy19-s3.10.b": {
+  "q": "The total resistance is measured in two ways, one with an ohmmeter, and both are compared with the value the formula predicts. What is the other way?",
+  "a": "Measuring the p.d. and the current.",
+  "d": [
+   "Measuring the p.d. and the power.",
+   "Measuring the current and the power.",
+   "Measuring the p.d. and the temperature."
+  ]
+ },
+ "phy19-s3.11.0": {
+  "q": "Given individual resistances and measured totals, what do you calculate, and how do you compare it with the measured totals?",
+  "a": "Calculate each predicted total from the formula for that arrangement, then express the difference from the measured total as a percentage.",
+  "d": [
+   "Calculate each predicted total from the formula for that arrangement, then express the difference from the measured total in ohms.",
+   "Calculate each predicted total by adding the resistances for every arrangement, then express the difference from the measured total as a percentage.",
+   "Calculate each predicted total by adding the resistances for every arrangement, then express the difference from the measured total in ohms."
+  ]
+ }
 }

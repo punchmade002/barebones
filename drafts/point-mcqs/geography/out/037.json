@@ -13,8 +13,8 @@
   "a": "About 30–70 km thick, and thickest under high mountain ranges.",
   "d": [
    "About 5–10 km thick, and thickest under high mountain ranges.",
-   "About 30–70 km thick, and thickest under the deep ocean trenches.",
-   "About 5–10 km thick, and thickest under the deep ocean trenches."
+   "About 30–70 km thick, and thickest under coastal lowlands.",
+   "About 5–10 km thick, and thickest under coastal lowlands."
   ]
  },
  "geo-plate-tectonics-s1.1.1": {
@@ -45,12 +45,12 @@
   ]
  },
  "geo-plate-tectonics-s1.2.0": {
-  "q": "What is a discontinuity in the structure of the earth?",
-  "a": "A sharp boundary between two layers of the earth, where the material changes.",
+  "q": "In the earth's structure, what does a discontinuity (a sharp boundary where the material changes) lie between?",
+  "a": "Two layers of the earth.",
   "d": [
-   "A gradual transition between two layers of the earth, where the material changes.",
-   "A sharp boundary between two plates of the crust, where the material changes.",
-   "A gradual transition between two plates of the crust, where the material changes."
+   "Two plates of the crust.",
+   "Two minerals in the rock.",
+   "Two oceans on the surface."
   ]
  },
  "geo-plate-tectonics-s1.2.1": {
@@ -81,21 +81,21 @@
   ]
  },
  "geo-plate-tectonics-s2.5.2": {
-  "q": "Which list gives the smaller plates named in the notes, as opposed to the seven major plates?",
+  "q": "Which list gives the smaller plates named in the notes?",
   "a": "Nazca, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia.",
   "d": [
-   "Nazca, Eurasian, Caribbean, Juan de Fuca, Philippine, Arabian and African.",
-   "Nazca, Eurasian, Caribbean, Antarctic, Philippine, Arabian and Scotia.",
-   "Nazca, Cocos, Caribbean, Antarctic, Philippine, Arabian and African."
+   "Pacific, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia.",
+   "Nazca, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Indo-Australian.",
+   "Nazca, Pacific, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia."
   ]
  },
  "geo-plate-tectonics-s3.0.0": {
-  "q": "At a constructive (divergent) boundary, how do the plates move, what happens to the crust, and why?",
-  "a": "Plates move apart and crust is created, because magma fills the gap.",
+  "q": "Where two plates move apart, what happens to the crust, and why?",
+  "a": "The crust is created, because magma fills the gap.",
   "d": [
-   "Plates move apart and crust is destroyed, because one plate sinks into the mantle.",
-   "Plates move together and crust is created, because magma fills the gap.",
-   "Plates move together and crust is destroyed, because one plate sinks into the mantle."
+   "The crust is destroyed, because one plate sinks into the mantle.",
+   "The crust is conserved, because no magma is involved.",
+   "The crust is recycled, because magma fills the gap."
   ]
  },
  "geo-plate-tectonics-s3.0.1": {
@@ -120,9 +120,9 @@
   "q": "In what three ways can plates meet at a boundary?",
   "a": "They move apart, move together or slide past each other.",
   "d": [
-   "They rise upward, move together or rotate around each other.",
-   "They move apart, sink downward or rotate around each other.",
-   "They rise upward, sink downward or slide past each other."
+   "They move apart, move together or rise over each other.",
+   "They move apart, stay fixed or slide past each other.",
+   "They stay fixed, move together or slide past each other."
   ]
  },
  "geo-plate-tectonics-s3.1.0": {
@@ -138,9 +138,9 @@
   "q": "In the second step at a constructive boundary, what happens to pressure as the plates separate, and what is the result?",
   "a": "Pressure drops as the plates separate, so the mantle partly melts, producing magma (molten rock).",
   "d": [
-   "Pressure rises as the plates separate, so the mantle partly melts, producing magma (molten rock).",
-   "Pressure drops as the plates separate, so the mantle cools and hardens, producing solid rock.",
-   "Pressure rises as the plates separate, so the mantle cools and hardens, producing solid rock."
+   "Pressure rises as the plates separate, so the mantle partly freezes, producing solid rock.",
+   "Pressure stays the same as the plates separate, so the mantle partly cools and hardens, producing solid rock.",
+   "Pressure rises as the plates separate, so the mantle partly cools and hardens, producing solid rock."
   ]
  },
  "geo-plate-tectonics-s3.1.2": {
@@ -153,12 +153,12 @@
   ]
  },
  "geo-plate-tectonics-s3.1.b": {
-  "q": "What are the three steps at a constructive boundary, in order, ending in new crust?",
-  "a": "Convection currents carry plates apart, pressure drops so the mantle partly melts, and magma rises and cools into new basaltic crust.",
+  "q": "At a constructive boundary, where pressure drops so the mantle partly melts, what drives the plates apart, and what does the magma cool into?",
+  "a": "Convection currents carry plates apart, and magma rises and cools into new basaltic crust.",
   "d": [
-   "Convection currents carry plates apart, pressure rises so the mantle fully melts, and magma sinks and cools into new granitic crust.",
-   "Convection currents push plates together, pressure drops so the mantle partly melts, and magma sinks and cools into new granitic crust.",
-   "Convection currents push plates together, pressure rises so the mantle fully melts, and magma rises and cools into new basaltic crust."
+   "Convection currents carry plates apart, and magma rises and cools into new granitic crust.",
+   "Convection currents push plates together, and magma rises and cools into new basaltic crust.",
+   "Convection currents push plates together, and magma rises and cools into new granitic crust."
   ]
  },
  "geo-plate-tectonics-s3.2.0": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-plate-tectonics-s3.2.1": {
-  "q": "How do transform faults relate to a mid-ocean ridge, and what is the result?",
-  "a": "Transform faults cut across the ridge, so it is offset in sections.",
+  "q": "Transform faults cut across a mid-ocean ridge. What is the result for the ridge?",
+  "a": "The ridge is offset in sections by the transform faults.",
   "d": [
-   "Transform faults run along the ridge, so it is offset in sections.",
-   "Transform faults cut across the ridge, so it is lifted into separate islands.",
-   "Transform faults run along the ridge, so it is lifted into separate islands."
+   "The ridge is buried beneath a deep ocean trench.",
+   "The ridge is folded up into high fold mountains.",
+   "The ridge is destroyed as it sinks at a subduction zone."
   ]
  },
  "geo-plate-tectonics-s3.2.2": {
@@ -210,18 +210,18 @@
   "q": "What is a mid-ocean ridge, how does it form, and what type of boundary is it the main oceanic example of?",
   "a": "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a constructive boundary.",
   "d": [
-   "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a destructive boundary.",
-   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a constructive boundary.",
-   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a destructive boundary."
+   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a destructive boundary.",
+   "A long underwater mountain chain built from sea floor sediment where plates slide past each other under the ocean; the main oceanic example of a passive boundary.",
+   "A long underwater mountain chain built from sea floor sediment where plates collide under the ocean; the main oceanic example of a destructive boundary."
   ]
  },
  "geo-plate-tectonics-s3.3.0": {
-  "q": "What happens to the crust where a continent starts to split, and what forms?",
-  "a": "The crust stretches and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
+  "q": "Where a continent is breaking up, what happens to the crust and what landform forms there, with volcanoes nearby?",
+  "a": "The crust stretches and a block drops between parallel faults to form a rift valley.",
   "d": [
-   "The crust stretches and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby.",
-   "The crust is compressed and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
-   "The crust is compressed and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby."
+   "The crust is compressed and the layers fold upward to form a mountain range.",
+   "The crust stretches and a block rises between parallel faults to form a plateau.",
+   "The crust is compressed and a block rises between parallel faults to form a plateau."
   ]
  }
 }

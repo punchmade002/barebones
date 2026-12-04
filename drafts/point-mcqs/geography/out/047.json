@@ -1,11 +1,11 @@
 {
  "geo-region-continental-s1.69.1": {
-  "q": "Which cities does India's Golden Triangle link, and which of them is the 'Pink City' of Rajasthan?",
-  "a": "Delhi, Agra and Jaipur; Jaipur is the 'Pink City' of Rajasthan.",
+  "q": "The Golden Triangle links Delhi, Agra and one other city, which is also Rajasthan's 'Pink City'. Which city is it?",
+  "a": "Jaipur.",
   "d": [
-   "Delhi, Agra and Jaipur; Jodhpur is the 'Pink City' of Rajasthan.",
-   "Delhi, Agra and Jodhpur; Jaipur is the 'Pink City' of Rajasthan.",
-   "Delhi, Agra and Jodhpur; Jodhpur is the 'Pink City' of Rajasthan."
+   "Jodhpur.",
+   "Udaipur.",
+   "Ajmer."
   ]
  },
  "geo-region-continental-s1.69.2": {
@@ -13,8 +13,8 @@
   "a": "Its royal history.",
   "d": [
    "Its colonial history.",
-   "Its farming history.",
-   "Its Portuguese history."
+   "Its Dutch history.",
+   "Its Goan history."
   ]
  },
  "geo-region-continental-s1.70.1": {
@@ -45,12 +45,12 @@
   ]
  },
  "geo-region-continental-s1.71.0": {
-  "q": "Which monuments and other features make up the culture and history that draw tourists to India?",
-  "a": "Mughal and Hindu monuments, religion and festivals.",
+  "q": "Apart from religion and festivals, which features make up the culture and history that draw tourists to India?",
+  "a": "Mughal and Hindu monuments.",
   "d": [
-   "Mughal and Hindu monuments, language and sport.",
-   "Mughal and Buddhist monuments, religion and festivals.",
-   "Mughal and Buddhist monuments, language and sport."
+   "Beaches and backwaters.",
+   "Himalayan mountain peaks.",
+   "Warm, dry winter weather."
   ]
  },
  "geo-region-continental-s1.71.1": {
@@ -72,21 +72,21 @@
   ]
  },
  "geo-region-continental-s1.71.3": {
-  "q": "Which cost-related reason draws visitors to India?",
-  "a": "Low costs for travellers.",
+  "q": "Low costs draw visitors to India. For which group are these costs low?",
+  "a": "Visiting travellers.",
   "d": [
-   "Low fares on flights from Europe.",
-   "Low taxes on foreign visitors.",
-   "Low prices for imported goods."
+   "Domestic airlines.",
+   "Local shopkeepers.",
+   "Indian exporters."
   ]
  },
  "geo-region-continental-s1.71.4": {
-  "q": "Which forms of tourism linked to wellbeing and faith draw visitors to India?",
-  "a": "Spiritual tourism, yoga, Ayurveda and medical tourism.",
+  "q": "Besides spiritual tourism and Ayurveda, which two forms of tourism draw visitors to India?",
+  "a": "Yoga and medical tourism.",
   "d": [
-   "Spiritual tourism, tai chi, Ayurveda and medical tourism.",
-   "Spiritual tourism, yoga, Ayurveda and wine tourism.",
-   "Spiritual tourism, tai chi, Ayurveda and wine tourism."
+   "Tai chi and medical tourism.",
+   "Yoga and wine tourism.",
+   "Tai chi and wine tourism."
   ]
  },
  "geo-region-continental-s1.72.0": {
@@ -138,18 +138,18 @@
   "q": "Besides jobs, foreign currency earnings and preserved heritage and wildlife, which positive impact of tourism is listed for India?",
   "a": "Investment in infrastructure.",
   "d": [
-   "Reduced site overcrowding.",
-   "Lower Goan water use.",
-   "Cleaner air quality."
+   "Overcrowding at major sites.",
+   "Water shortages in Goa.",
+   "Erosion of local culture."
   ]
  },
  "geo-region-continental-s1.74.1": {
   "q": "What has air pollution done to the Taj Mahal, and what has the Supreme Court restricted around it?",
   "a": "It has discoloured the white marble; polluting industry around it was restricted.",
   "d": [
-   "It has discoloured the white marble; tourist coaches around it were restricted.",
-   "It has cracked the foundations; polluting industry around it was restricted.",
-   "It has cracked the foundations; tourist coaches around it were restricted."
+   "It has discoloured the white marble; tourist shops around it were restricted.",
+   "It has eroded the white marble; polluting industry around it was restricted.",
+   "It has eroded the white marble; tourist shops around it were restricted."
   ]
  },
  "geo-region-continental-s1.102.2": {
@@ -166,8 +166,8 @@
   "a": "A smaller river that flows into a larger river, adding its water to it.",
   "d": [
    "A smaller river that branches off a larger river, taking water from it.",
-   "A larger river that flows into a smaller river, adding its water to it.",
-   "A larger river that branches off a smaller river, taking water from it."
+   "A smaller river that flows into the sea, adding its water to it.",
+   "A smaller river that flows into a larger lake, adding its water to it."
   ]
  },
  "geo-rivers-s1.0.3": {
@@ -183,9 +183,9 @@
   "q": "How does a river's gradient change from source to mouth, and what shape does that give the long profile?",
   "a": "Steep near the source and gentle near the mouth, making the profile concave.",
   "d": [
-   "Gentle near the source and steep near the mouth, making the profile concave.",
-   "Steep near the source and gentle near the mouth, making the profile convex.",
-   "Gentle near the source and steep near the mouth, making the profile convex."
+   "Gentle near the source and steep near the mouth, making the profile convex.",
+   "Steep all the way from source to mouth, making the profile straight.",
+   "Gentle all the way from source to mouth, making the profile straight."
   ]
  },
  "geo-rivers-s1.2.0": {
@@ -207,12 +207,12 @@
   ]
  },
  "geo-rivers-s1.2.3": {
-  "q": "Which erosion dominates in a river's upper course, and what does it do to the valley?",
+  "q": "What process dominates in a river's upper course, and what does it do to the valley?",
   "a": "Vertical erosion, deepening the bed, so valleys are cut downwards.",
   "d": [
    "Lateral erosion, widening the valley, so valleys are cut sideways.",
-   "Vertical erosion, deepening the bed, so valleys become wide.",
-   "Lateral erosion, widening the valley, so valleys are cut downwards."
+   "Deposition, building up the bed, so valleys are filled in with sediment.",
+   "Lateral erosion, widening the valley, so valleys become flat-floored."
   ]
  },
  "geo-rivers-s1.2.4": {

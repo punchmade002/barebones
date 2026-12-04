@@ -3,9 +3,9 @@
   "q": "Where does a free market settle price and quantity, and what may the government do about that outcome?",
   "a": "Where demand equals supply; the government may judge that outcome wrong and has a set of tools to change it.",
   "d": [
-   "Where demand equals supply; the government may judge that outcome wrong but can only ask firms to change it.",
+   "Where demand equals supply; the government may judge that outcome wrong but has no tools to change it.",
    "Where producers choose the price; the government may judge that outcome wrong and has a set of tools to change it.",
-   "Where producers choose the price; the government may judge that outcome wrong but can only ask firms to change it."
+   "Where producers choose the price; the government may judge that outcome wrong but has no tools to change it."
   ]
  },
  "econ7-s2.1.0": {
@@ -27,11 +27,11 @@
   ]
  },
  "econ7-s2.1.2": {
-  "q": "What is a specific (unit) tax, and which products is excise duty charged this way on?",
+  "q": "What is a specific tax, and which products is excise duty charged this way on?",
   "a": "A fixed amount per unit sold; excise duty is charged this way on alcohol, tobacco and petrol.",
   "d": [
-   "A percentage of the price; excise duty is charged this way on alcohol, tobacco and petrol.",
    "A fixed amount per unit sold; excise duty is charged this way on food, clothing and footwear.",
+   "A percentage of the price; excise duty is charged this way on alcohol, tobacco and petrol.",
    "A percentage of the price; excise duty is charged this way on food, clothing and footwear."
   ]
  },
@@ -54,7 +54,7 @@
   ]
  },
  "econ7-s2.2.0": {
-  "q": "How does an indirect tax charged on sellers affect the supply and demand curves?",
+  "q": "How does an indirect tax affect the supply and demand curves?",
   "a": "The supply curve shifts upwards (to the left) by the tax per unit; the demand curve does not shift.",
   "d": [
    "The demand curve shifts downwards (to the left) by the tax per unit; the supply curve does not shift.",
@@ -63,12 +63,12 @@
   ]
  },
  "econ7-s2.2.1": {
-  "q": "After an indirect tax, how does the price rise at the new equilibrium compare with the tax, and why?",
-  "a": "Price is higher and quantity is lower; the price rises by less than the tax, because some buyers drop out as the price rises.",
+  "q": "After an indirect tax, the new equilibrium has a higher price and a lower quantity. How does the price rise compare with the tax, and why?",
+  "a": "The price rises by less than the tax, because some buyers drop out as the price rises.",
   "d": [
-   "Price is higher and quantity is lower; the price rises by more than the tax, because some buyers drop out as the price rises.",
-   "Price is higher and quantity is lower; the price rises by less than the tax, because some sellers drop out as the price rises.",
-   "Price is higher and quantity is lower; the price rises by more than the tax, because some sellers drop out as the price rises."
+   "The price rises by more than the tax, because some sellers drop out as the price rises.",
+   "The price rises by the same as the tax, because all buyers keep buying as the price rises.",
+   "The price rises by more than the tax, because all buyers keep buying as the price rises."
   ]
  },
  "econ7-s2.2.2": {
@@ -76,8 +76,8 @@
   "a": "Impact is who the tax is first charged on, the seller; incidence is who finally bears it, shared by consumer and producer.",
   "d": [
    "Impact is who the tax is first charged on, the consumer; incidence is who finally bears it, shared by consumer and producer.",
-   "Impact is who the tax is first charged on, the seller; incidence is who first hands it to the State, shared by consumer and producer.",
-   "Impact is who the tax is first charged on, the consumer; incidence is who first hands it to the State, shared by consumer and producer."
+   "Impact is who the tax is first charged on, the seller; incidence is who finally bears it, borne by the producer.",
+   "Impact is who the tax is first charged on, the consumer; incidence is who finally bears it, borne by the producer."
   ]
  },
  "econ7-s2.2.3": {
@@ -93,9 +93,9 @@
   "q": "How does a tax charged on sellers affect their costs of production?",
   "a": "It is an extra cost of production for every unit they sell, which moves the market.",
   "d": [
-   "It is a lower cost of production for every unit they sell, which moves the market.",
-   "It is an extra cost of production for the first unit they sell only, which moves the market.",
-   "It is a lower cost of production for the first unit they sell only, which moves the market."
+   "It is an extra cost of production for every unit they buy, which moves the market.",
+   "It is a fixed charge of production regardless of units sold, which moves the market.",
+   "It is an extra cost of production for every unit they sell after the first, which moves the market."
   ]
  },
  "econ7-s2.3.0": {
@@ -144,11 +144,11 @@
   ]
  },
  "econ7-s2.3.b": {
-  "q": "What does the split of an indirect tax between buyer and seller depend on?",
+  "q": "Is the split of an indirect tax between buyer and seller fixed, and what does it depend on?",
   "a": "It is not fixed; it depends on how responsive buyers and sellers are to a price change.",
   "d": [
    "It is not fixed; it depends on how much profit sellers make before the tax is charged.",
-   "It is not fixed; it depends on who the tax is first charged on, the seller.",
+   "It is not fixed; it depends on the size of the tax rate that the State sets.",
    "It is not fixed; it depends on how much revenue the State wants to raise from the tax."
   ]
  },
@@ -183,18 +183,18 @@
   "q": "What is a disadvantage of indirect taxes for prices, and what may follow from it?",
   "a": "They raise prices, so they add to inflation and may lead to wage demands.",
   "d": [
-   "They raise prices, so they add to deflation and may lead to wage demands.",
-   "They raise prices, so they add to inflation and may lead to wage cuts.",
-   "They raise prices, so they add to deflation and may lead to wage cuts."
+   "They lower prices, so they add to deflation and may lead to wage cuts.",
+   "They raise prices, so they cut demand and may lead to wage cuts.",
+   "They raise prices, so they add to inflation and may lead to a fall in exports."
   ]
  },
  "econ7-s2.4.4": {
   "q": "Why are indirect taxes regressive?",
   "a": "They take a larger share of a low income, because low-income households spend more of their income on necessities.",
   "d": [
-   "They take a larger share of a low income, because low-income households spend more of their income on luxuries.",
-   "They take a larger share of a high income, because high-income households spend more of their income on necessities.",
-   "They take a larger share of a high income, because high-income households spend more of their income on luxuries."
+   "They take a larger share of a high income, because high-income households spend more of their income on luxuries.",
+   "They take a smaller share of a low income, because low-income households spend less of their income on necessities.",
+   "They take an equal share of every income, because all households spend the same share on necessities."
   ]
  },
  "econ7-s2.4.5": {
@@ -211,8 +211,8 @@
   "a": "Governments rely heavily on them; they have costs as well as benefits, so give one of each, with the reason.",
   "d": [
    "Governments rely little on them; they have costs as well as benefits, so give one of each, with the reason.",
-   "Governments rely heavily on them; they have costs as well as benefits, so give one benefit only, with the reason.",
-   "Governments rely little on them; they have costs as well as benefits, so give one benefit only, with the reason."
+   "Governments rely heavily on them; they have no costs, so give benefits, with the reason.",
+   "Governments rely heavily on them; they have costs as well as benefits, so give two benefits, with the reason."
   ]
  },
  "econ7-s2.5.4": {

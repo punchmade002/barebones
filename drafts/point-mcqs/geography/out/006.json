@@ -3,9 +3,9 @@
   "q": "On an emergent coast, how is the land moving relative to sea level, and where do former shore features stand?",
   "a": "The land rises relative to sea level, and former shore features stand above the present tide reach.",
   "d": [
-   "The land rises relative to sea level, and former shore features lie below the present low tide.",
-   "The land falls relative to sea level, and former shore features stand above the present tide reach.",
-   "The land falls relative to sea level, and former shore features lie below the present low tide."
+   "The land falls relative to sea level, and former shore features lie below the present low tide.",
+   "The sea level rises relative to the land, and former shore features lie below the present low tide.",
+   "The land is stable relative to sea level, and former shore features lie below the present low tide."
   ]
  },
  "geo-glaciation-s2.9.0": {
@@ -21,8 +21,8 @@
   "q": "After a fall in base level, what is a river terrace, and where does it sit relative to the channel?",
   "a": "The old valley floor is left as a step above the new, lowered channel.",
   "d": [
-   "The old valley wall is left as a step above the new, widened floodplain.",
-   "The old valley floor is left as a step below the new, widened floodplain.",
+   "The old valley wall is left as a step above the new, lowered channel.",
+   "The old valley floor is left as a step below the new, lowered channel.",
    "The old valley wall is left as a step below the new, lowered channel."
   ]
  },
@@ -39,9 +39,9 @@
   "q": "Which items should you check on a figure before reading any value from it, because each changes what a number means?",
   "a": "Check the title, both axis labels, the key, the units, the years shown and the source line.",
   "d": [
-   "Check the title, both axis labels, the key, the gridline spacing, the years shown and the highest value.",
-   "Check the title, both axis labels, the key, the units, the bar colours and the highest value.",
-   "Check the title, both axis labels, the key, the gridline spacing, the bar colours and the source line."
+   "Check the title, both axis labels, the key, the gridline spacing, the years shown and the source line.",
+   "Check the title, both axis labels, the key, the units, the years shown and the highest value.",
+   "Check the title, both axis labels, the gridline spacing, the units, the years shown and the source line."
   ]
  },
  "geo-graph-skills-s1.0.2": {
@@ -49,8 +49,8 @@
   "a": "Find the row and the column and read the cell where they meet, then check the totals row to see whether the number is a part or the whole.",
   "d": [
    "Find the row and the column and read the cell where they meet, then check the header row to see whether the number is a part or the whole.",
-   "Find the row and the column and read the last cell in the row, then check the totals row to see whether the number is a part or the whole.",
-   "Find the row and the column and read the last cell in the row, then check the header row to see whether the number is a part or the whole."
+   "Find the row and read the cell at the end of it, then check the totals row to see whether the number is a part or the whole.",
+   "Find the row and read the cell at the end of it, then check the header row to see whether the number is a part or the whole."
   ]
  },
  "geo-graph-skills-s1.0.4": {
@@ -63,12 +63,12 @@
   ]
  },
  "geo-graph-skills-s1.0.5": {
-  "q": "How do you count how many bars or points are above an average line?",
+  "q": "How do you count how many bars or points are above an average line, and which part of each one do you compare with the line?",
   "a": "Count the bars or points whose tops lie above the line.",
   "d": [
-   "Count the bars or points whose tops lie below the line.",
-   "Count the bars or points whose tops touch the line.",
-   "Count the bars or points whose tops lie closest to the line."
+   "Count the bars or points whose bottoms lie above the line.",
+   "Count the bars or points whose middles lie above the line.",
+   "Count the bars or points whose tops touch the line."
   ]
  },
  "geo-graph-skills-s1.3.0": {
@@ -81,39 +81,39 @@
   ]
  },
  "geo-graph-skills-s1.3.1": {
-  "q": "What is the difference between Town B (32) and Town C (25), which town is larger, and how is it found?",
-  "a": "Town B is larger, exceeding Town C by 7 thousand, found by subtracting 25 from 32.",
+  "q": "Town B (32) is larger than Town C (25). By how much does it exceed Town C, and how is that found?",
+  "a": "7 thousand, found by subtracting 25 from 32.",
   "d": [
-   "Town B is larger, exceeding Town C by 57 thousand, found by adding 25 to 32.",
-   "Town C is larger, exceeding Town B by 7 thousand, found by subtracting 32 from 25.",
-   "Town C is larger, exceeding Town B by 57 thousand, found by adding 32 to 25."
+   "9 thousand, found by subtracting 23 from 32.",
+   "17 thousand, found by subtracting 15 from 32.",
+   "3 thousand, found by subtracting 29 from 32."
   ]
  },
  "geo-graph-skills-s1.3.2": {
   "q": "How is the mean of the six town populations found from their total of 157, and what is it to one decimal place?",
   "a": "Divide the total, 157, by the number of values, 6, to get 26.2 thousand.",
   "d": [
-   "Divide the total, 157, by the number of values, 6, to get 27 thousand.",
-   "Divide the sum of the middle two values, 54, by 2, to get 26.2 thousand.",
-   "Divide the sum of the middle two values, 54, by 2, to get 27 thousand."
+   "Divide the total, 157, by the number of values, 6, to get 26.1 thousand.",
+   "Divide the total, 157, by the number of values, 6, to get 26.3 thousand.",
+   "Divide the total, 157, by the number of values, 6, to get 26.4 thousand."
   ]
  },
  "geo-graph-skills-s1.4.0": {
   "q": "How do you work out Town D's percentage share of the six towns (41 out of a total of 157), and what is it?",
   "a": "Divide Town D's 41 by the total, 157, and multiply by 100, giving 26.1%.",
   "d": [
-   "Divide Town D's 41 by the total, 157, and multiply by 1,000, giving 261%.",
-   "Divide Town D's 41 by the number of towns, 6, and multiply by 100, giving 683%.",
-   "Divide Town D's 41 by the number of towns, 6, and multiply by 1,000, giving 6,833%."
+   "Divide Town D's 41 by the other towns' total, 116, and multiply by 100, giving 35.3%.",
+   "Divide Town D's 41 by the total, 157, and multiply by 10, giving 2.6%.",
+   "Divide Town D's 41 by the total, 157, and multiply by 100, giving 26.8%."
   ]
  },
  "geo-graph-skills-s1.4.5": {
-  "q": "How do you find a missing value X in a pie chart, a percentage table or a stacked bar?",
-  "a": "The parts add to 100% or a stated total, so X equals the total minus the sum of the known parts.",
+  "q": "A pie chart, percentage table or stacked bar has a missing value X, and its parts add to 100% or a stated total. How do you find X?",
+  "a": "X equals the total minus the sum of the known parts.",
   "d": [
-   "The parts add to 100% or a stated total, so X equals the sum of the known parts minus the total.",
-   "The parts add to 100% or a stated total, so X equals the total divided by the number of known parts.",
-   "The parts add to 100% or a stated total, so X equals the total minus the largest of the known parts."
+   "X equals the total minus the largest of the known parts.",
+   "X equals the total divided by the number of known parts.",
+   "X equals the total minus the smallest of the known parts."
   ]
  },
  "geo-graph-skills-s1.6.0": {
@@ -153,20 +153,20 @@
   ]
  },
  "geo-graph-skills-s1.9.2": {
-  "q": "How is a compound (stacked) bar chart built, and what does the top of the whole bar show?",
-  "a": "Each bar is split into components, and the top of the whole bar is the total.",
+  "q": "In a compound (stacked) bar chart, where each bar is split into components, what does the top of the whole bar show?",
+  "a": "The total of all the components.",
   "d": [
-   "Each bar is split into components, and the top of the whole bar is the mean.",
-   "Each category has bars side by side, and the top of the tallest bar is the total.",
-   "Each category has bars side by side, and the top of the tallest bar is the mean."
+   "The mean of all the components.",
+   "The largest single component.",
+   "The first component in the stack."
   ]
  },
  "geo-graph-skills-s2.5.5": {
-  "q": "How do governments use population figures to help disadvantaged areas and to plan development?",
+  "q": "How do governments use population figures to target resources and to plan development?",
   "a": "They target resources at disadvantaged areas, which the figures help to identify, and plan regional and county development.",
   "d": [
-   "They target resources at the fastest-growing areas, which the figures help to identify, and plan regional and county development.",
    "They target resources at disadvantaged areas, which the figures help to identify, and plan parish and townland development.",
+   "They target resources at the fastest-growing areas, which the figures help to identify, and plan regional and county development.",
    "They target resources at the fastest-growing areas, which the figures help to identify, and plan parish and townland development."
   ]
  },
@@ -174,27 +174,27 @@
   "q": "What causes local imbalances in sex structure, and what example is given?",
   "a": "Migration, for example young women moving to cities for work.",
   "d": [
-   "Migration, for example young women moving to rural areas for work.",
-   "Migration, for example young men moving to cities for work.",
-   "Migration, for example young men moving to rural areas for work."
+   "Falling birth rates, for example fewer young women born in cities.",
+   "Higher death rates, for example more older men dying in cities.",
+   "Higher birth rates, for example more young women born in cities."
   ]
  },
  "geo-graph-skills-s2.11.2": {
   "q": "How is the percentage of the population in an age group calculated?",
   "a": "People in the group ÷ the total population × 100.",
   "d": [
-   "People in the group ÷ the total population × 1,000.",
    "People in the group ÷ all the other age groups × 100.",
-   "People in the group ÷ all the other age groups × 1,000."
+   "People in the group ÷ the total number of households × 100.",
+   "People in the group ÷ the number of males × 100."
   ]
  },
  "geo-graph-skills-s2.14.1": {
-  "q": "What does rural decline in remote areas bring, and why?",
+  "q": "What happens in remote rural areas, and why?",
   "a": "A falling population, an ageing population and more single-person households, because younger people tend to leave.",
   "d": [
-   "A rising population, an ageing population and more large-family households, because young families tend to move in.",
-   "A falling population, a younger population and more large-family households, because younger people tend to leave.",
-   "A rising population, a younger population and more single-person households, because young families tend to move in."
+   "A rising population, a younger population and more large-family households, because young families tend to move in.",
+   "A rising population, an ageing population and more single-person households, because older people tend to move in.",
+   "A falling population, an ageing population and more large-family households, because younger people tend to leave."
   ]
  },
  "geo-mapwork-s1.0.0": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-mapwork-s1.0.3": {
-  "q": "How do a linear scale and a statement scale such as '2 cm to 1 km' relate to each other?",
-  "a": "They express the same scale in different forms, the linear scale as a printed bar and the statement scale in words.",
+  "q": "How do a linear scale and a statement scale relate to each other?",
+  "a": "They express the same scale in different forms: the linear scale as a printed bar, the statement scale in words.",
   "d": [
-   "They express the same scale in different forms, the linear scale in words and the statement scale as a printed bar.",
-   "They express different scales on the same map, the linear scale as a printed bar and the statement scale in words.",
-   "They express different scales on the same map, the linear scale in words and the statement scale as a printed bar."
+   "They express different scales on the same map: the linear scale as a printed bar, the statement scale in words.",
+   "They express the same scale in different forms: the linear scale in words, the statement scale as a printed bar.",
+   "They express different scales on the same map: the linear scale in words, the statement scale as a printed bar."
   ]
  }
 }

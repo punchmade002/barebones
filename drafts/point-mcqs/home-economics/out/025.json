@@ -1,127 +1,227 @@
 {
-"hom-housing-s4.3.7": {"q": "What do adaptation grants do, and how long can social housing applicants wait because demand exceeds supply?",
- "a": "Grants help older people and people with disabilities adapt a home to stay in it; demand exceeds supply, so applicants can wait for a number of years.",
- "d": ["Grants help older people and people with disabilities adapt a home to stay in it; supply exceeds demand, so applicants are housed within a few months.",
-       "Grants help first-time buyers and young families pay a deposit on a home; demand exceeds supply, so applicants can wait for a number of years.",
-       "Grants help first-time buyers and young families pay a deposit on a home; supply exceeds demand, so applicants are housed within a few months."]},
-"hom-housing-s4.3.b": {"q": "Who provides homes for people who cannot afford to buy or rent privately, and through how many routes?",
- "a": "The State and voluntary bodies provide them, through several routes that each work differently.",
- "d": ["The State and commercial banks provide them, through several routes that each work differently.",
-       "The State and voluntary bodies provide them, through a single route that works the same way for everyone.",
-       "The State and commercial banks provide them, through a single route that works the same way for everyone."]},
-"hom-housing-s4.4.0": {"q": "By tenure, which is the largest in Ireland, and in what order do the three tenures follow?",
- "a": "Homes are owner-occupied, privately rented or socially rented; owner-occupation is the largest tenure, followed by private renting and social housing.",
- "d": ["Homes are owner-occupied, privately rented or socially rented; private renting is the largest tenure, followed by owner-occupation and social housing.",
-       "Homes are owner-occupied, privately rented or socially rented; owner-occupation is the largest tenure, followed by social housing and private renting.",
-       "Homes are owner-occupied, privately rented or socially rented; social housing is the largest tenure, followed by owner-occupation and private renting."]},
-"hom-housing-s4.4.1": {"q": "In the distribution of housing by sector, who builds private housing and who builds and allocates social housing?",
- "a": "Private housing is built by developers and sold or let on the open market; social housing is built and allocated by local authorities and approved housing bodies.",
- "d": ["Private housing is built by developers and sold or let on the open market; social housing is built and allocated by developers and private landlords.",
-       "Private housing is built by local authorities and let through a waiting list; social housing is built and allocated by local authorities and approved housing bodies.",
-       "Private housing is built by local authorities and let through a waiting list; social housing is built and allocated by developers and private landlords."]},
-"hom-housing-s4.4.2": {"q": "In the distribution of housing by location, how do urban and rural areas differ?",
- "a": "Urban areas have higher density, more apartments and greater demand; rural areas have one-off houses and bungalows and, in some places, vacant homes.",
- "d": ["Urban areas have higher density, more apartments and greater demand; rural areas have terraced estates and apartment blocks and, in some places, high demand.",
-       "Urban areas have lower density, more one-off houses and weaker demand; rural areas have one-off houses and bungalows and, in some places, vacant homes.",
-       "Urban areas have lower density, more one-off houses and weaker demand; rural areas have terraced estates and apartment blocks and, in some places, high demand."]},
-"hom-housing-s4.4.3": {"q": "What does strong demand in cities and commuter areas do to prices and rents, and why do vacant rural homes not solve the shortage?",
- "a": "It pushes up prices and rents; vacant rural homes have fewer jobs and services, so they do not solve the shortage where people want to live.",
- "d": ["It pushes up prices and rents; vacant rural homes are cheap and plentiful, so they solve the shortage where people want to live.",
-       "It pushes down prices and rents; vacant rural homes have fewer jobs and services, so they do not solve the shortage where people want to live.",
-       "It pushes down prices and rents; vacant rural homes are cheap and plentiful, so they solve the shortage where people want to live."]},
-"hom-housing-s4.4.b": {"q": "What does the distribution of housing describe, and how does it relate to whether homes meet need?",
- "a": "It is about where homes are and in what tenure, and it is separate from whether those homes meet need.",
- "d": ["It is about where homes are and in what tenure, and it is measured by whether those homes meet need.",
-       "It is about how many homes are built and at what price, and it is separate from whether those homes meet need.",
-       "It is about how many homes are built and at what price, and it is measured by whether those homes meet need."]},
-"hom-housing-s4.5.0": {"q": "What does a Building Energy Rating certificate rate, in which order, and why is it useful?",
- "a": "It rates energy efficiency from A, the most efficient, to G, the least efficient, so buyers and tenants can compare running costs.",
- "d": ["It rates energy efficiency from A, the least efficient, to G, the most efficient, so buyers and tenants can compare running costs.",
-       "It rates energy efficiency from A, the most efficient, to G, the least efficient, so landlords can qualify for a rent supplement.",
-       "It rates energy efficiency from A, the least efficient, to G, the most efficient, so landlords can qualify for a rent supplement."]},
-"hom-housing-s4.5.1": {"q": "What problem can older housing stock cause, and which regulations must new homes meet?",
- "a": "Older housing stock is often poorly insulated and costly to heat, which can cause fuel poverty; new homes must meet the Building Regulations.",
- "d": ["Older housing stock is often poorly insulated and costly to heat, which can cause fuel poverty; new homes must meet the Standards for Rented Houses Regulations.",
-       "Older housing stock is often poorly lit and prone to damp, which can cause overcrowding; new homes must meet the Building Regulations.",
-       "Older housing stock is often poorly lit and prone to damp, which can cause overcrowding; new homes must meet the Standards for Rented Houses Regulations."]},
-"hom-housing-s4.5.2": {"q": "What effect do damp, poor ventilation and inadequate lighting have, and what else do cold and overcrowding harm?",
- "a": "They reduce quality and can affect health; cold and overcrowding also harm health, and school and work performance.",
- "d": ["They reduce quality and can affect health; cold and overcrowding also harm the structure, and repair and heating costs.",
-       "They lower running costs and can affect rent levels; cold and overcrowding also harm health, and school and work performance.",
-       "They lower running costs and can affect rent levels; cold and overcrowding also harm the structure, and repair and heating costs."]},
-"hom-housing-s4.5.b": {"q": "Can an existing home still be a poor place to live, and what is quality of accommodation judged by?",
- "a": "Yes; quality is judged by structure and repair, insulation and heating, damp and ventilation, lighting, space for the household, safety and facilities.",
- "d": ["Yes; quality is judged by structure and repair, insulation and heating, age and style, garden size, space for the household, safety and facilities.",
-       "Yes; quality is judged by price and rent, location and commute, damp and ventilation, lighting, space for the household, safety and facilities.",
-       "Yes; quality is judged by price and rent, location and commute, age and style, garden size, space for the household, safety and facilities."]},
-"hom-housing-s4.6.5": {"q": "How does the buying price of rural homes compare with urban ones, and what is the trade-off for residents?",
- "a": "Rural homes are often cheaper to buy than urban ones, but residents may have to travel further to reach schools, shops and jobs.",
- "d": ["Rural homes are often cheaper to buy than urban ones, but residents usually pay higher stamp duty and legal fees on the purchase.",
-       "Rural homes are often dearer to buy than urban ones, but residents may have to travel further to reach schools, shops and jobs.",
-       "Rural homes are often dearer to buy than urban ones, but residents usually pay higher stamp duty and legal fees on the purchase."]},
-"hom-housing-s4.6.b": {"q": "How do the timing and returns of buying and renting costs compare, and what does a comparison look at?",
- "a": "Both cost money at different times and with different returns; compare initial costs, ongoing costs and what you are left with.",
- "d": ["Both cost money at different times and with different returns; compare initial costs, ongoing costs and how long the lease lasts.",
-       "Both cost money at the same time and with the same returns; compare initial costs, ongoing costs and what you are left with.",
-       "Both cost money at the same time and with the same returns; compare initial costs, ongoing costs and how long the lease lasts."]},
-"hom-housing-s4.7.0": {"q": "What must housing be to count as adequate, and for whom?",
- "a": "Housing must be enough in number, affordable, secure, suitable, accessible, in good condition and near employment, transport, schools, healthcare and shops, for each type of household.",
- "d": ["Housing must be enough in number, affordable, secure, suitable, accessible, newly built and near employment, transport, schools, healthcare and shops, for the average household.",
-       "Housing must be enough in number, owner-occupied, secure, suitable, accessible, in good condition and near employment, transport, schools, parks and shops, for each type of household.",
-       "Housing must be enough in number, owner-occupied, secure, suitable, accessible, newly built and near employment, transport, schools, parks and shops, for the average household."]},
-"hom-housing-s4.7.3": {"q": "What does emergency accommodation fail to offer compared with a permanent home, and how are long stays regarded?",
- "a": "It does not offer the stability of a permanent home, and long stays in it are a weakness of provision.",
- "d": ["It does not offer the stability of a permanent home, and short stays in it are a weakness of provision.",
-       "It does not offer the accessibility of a permanent home, and long stays in it are a weakness of provision.",
-       "It does not offer the accessibility of a permanent home, and short stays in it are a weakness of provision."]},
-"hom-housing-s4.7.5": {"q": "What do local authority, voluntary and co-operative schemes do for supply, and what do adaptation grants do?",
- "a": "Local authority building, voluntary and co-operative schemes increase supply, and adaptation grants help particular groups to stay in their homes.",
- "d": ["Local authority building, voluntary and co-operative schemes increase supply, and adaptation grants help tenants to move to larger homes.",
-       "Local authority building, voluntary and co-operative schemes reduce demand, and adaptation grants help particular groups to stay in their homes.",
-       "Local authority building, voluntary and co-operative schemes reduce demand, and adaptation grants help tenants to move to larger homes."]},
-"hom-housing-s4.7.6": {"q": "Besides schemes and grants, what are further ways to improve the adequacy of housing?",
- "a": "Renovating vacant property and planning mixed, serviced developments, with more social, affordable and cost rental homes and planning for need.",
- "d": ["Renovating vacant property and planning mixed, serviced developments, with more private, luxury and short-term rental homes and planning for investors.",
-       "Demolishing vacant property and planning single-use, unserviced estates, with more social, affordable and cost rental homes and planning for need.",
-       "Demolishing vacant property and planning single-use, unserviced estates, with more private, luxury and short-term rental homes and planning for investors."]},
-"hom-housing-s4.7.b": {"q": "What does adequacy of housing ask, and how does it relate to counting dwellings?",
- "a": "It asks whether the housing on offer matches what households need, which goes beyond counting dwellings.",
- "d": ["It asks whether the housing on offer matches what households need, which relies mainly on counting dwellings.",
-       "It asks whether the housing on offer is owned rather than rented, which goes beyond counting dwellings.",
-       "It asks whether the housing on offer is owned rather than rented, which relies mainly on counting dwellings."]},
-"hom-housing-s4.8.0": {"q": "Who do schools, childcare and playgrounds serve, and what do they reduce for families?",
- "a": "They serve children and reduce long journeys for families.",
- "d": ["They serve children and reduce housing costs for families.",
-       "They serve older people and reduce long journeys for families.",
-       "They serve older people and reduce housing costs for families."]},
-"hom-housing-s4.8.1": {"q": "What do shops, post offices, banks, health services, pharmacies and community centres provide, and what does that build?",
- "a": "They provide necessities and social contact, which builds a sense of community.",
- "d": ["They provide necessities and social contact, which reduces the need for private transport.",
-       "They provide jobs and cheap rents, which builds a sense of community.",
-       "They provide jobs and cheap rents, which reduces the need for private transport."]},
-"hom-housing-s4.8.2": {"q": "What does public transport give access to, and what happens to a development without it?",
- "a": "It gives access to employment and services, so a development without it isolates its residents.",
- "d": ["It gives access to employment and services, so a development without it has lower rents.",
-       "It gives access to parks and play areas, so a development without it isolates its residents.",
-       "It gives access to parks and play areas, so a development without it has lower rents."]},
-"hom-housing-s4.8.3": {"q": "What do parks, sports grounds and play areas promote?",
- "a": "They promote exercise, leisure and community interaction.",
- "d": ["They promote employment, leisure and access to healthcare.",
-       "They promote exercise, safety and access to healthcare.",
-       "They promote employment, safety and community interaction."]},
-"hom-housing-s4.8.4": {"q": "What does street lighting improve, and what does regular refuse collection keep?",
- "a": "Street lighting improves safety, and regular refuse collection keeps the area hygienic.",
- "d": ["Street lighting improves safety, and regular refuse collection keeps rents down.",
-       "Street lighting lowers heating costs, and regular refuse collection keeps the area hygienic.",
-       "Street lighting lowers heating costs, and regular refuse collection keeps rents down."]},
-"hom-housing-s4.8.5": {"q": "What do accessible healthcare, pharmacies and services support, and for whom?",
- "a": "They support independence for older people and people with disabilities.",
- "d": ["They support independence for children and young families.",
-       "They support employment for older people and people with disabilities.",
-       "They support employment for children and young families."]},
-"hom-housing-s4.8.6": {"q": "What kind of study is the setting for local amenities, and what does it record?",
- "a": "A group study of a local area such as a townland, village or housing estate, recording which amenities are present and which are missing.",
- "d": ["A group study of a local area such as a townland, village or housing estate, recording the house prices and rents for each home.",
-       "A group study of a whole county, city or region, recording which amenities are present and which are missing.",
-       "A group study of a whole county, city or region, recording the house prices and rents for each home."]}
+ "hom-housing-s4.3.7": {
+  "q": "What do adaptation grants do, and how long can social housing applicants wait?",
+  "a": "Grants help older people and people with disabilities adapt a home to stay in it; demand exceeds supply, so applicants can wait for a number of years.",
+  "d": [
+   "Grants help first-time buyers and young families pay a deposit on a home; demand exceeds supply, so applicants can wait for a number of years.",
+   "Grants help older people and people with disabilities adapt a home to stay in it; supply exceeds demand, so applicants are housed within a few months.",
+   "Grants help first-time buyers and young families pay a deposit on a home; supply exceeds demand, so applicants are housed within a few months."
+  ]
+ },
+ "hom-housing-s4.3.b": {
+  "q": "Who provides homes for people who cannot afford to buy or rent privately, and through how many routes?",
+  "a": "The State and voluntary bodies provide them, through several routes that each work differently.",
+  "d": [
+   "The State and private developers provide them, through several routes that each work differently.",
+   "The State and voluntary bodies provide them, through a single route that works the same way for everyone.",
+   "The State and private developers provide them, through a single route that works the same way for everyone."
+  ]
+ },
+ "hom-housing-s4.4.0": {
+  "q": "By tenure, which is the largest in Ireland, and in what order do the three tenures follow?",
+  "a": "Homes are owner-occupied, privately rented or socially rented; owner-occupation is the largest tenure, followed by private renting and social housing.",
+  "d": [
+   "Homes are owner-occupied, privately rented or socially rented; private renting is the largest tenure, followed by owner-occupation and social housing.",
+   "Homes are owner-occupied, privately rented or socially rented; owner-occupation is the largest tenure, followed by social housing and private renting.",
+   "Homes are owner-occupied, privately rented or socially rented; social housing is the largest tenure, followed by owner-occupation and private renting."
+  ]
+ },
+ "hom-housing-s4.4.1": {
+  "q": "In the distribution of housing by sector, who builds private housing and who builds and allocates social housing?",
+  "a": "Private housing is built by developers and sold or let on the open market; social housing is built and allocated by local authorities and approved housing bodies.",
+  "d": [
+   "Private housing is built by developers and sold or let on the open market; social housing is built and allocated by developers and private landlords.",
+   "Private housing is built by local authorities and sold or let on the open market; social housing is built and allocated by local authorities and approved housing bodies.",
+   "Private housing is built by local authorities and sold or let on the open market; social housing is built and allocated by developers and private landlords."
+  ]
+ },
+ "hom-housing-s4.4.2": {
+  "q": "In the distribution of housing by location, how do urban and rural areas differ?",
+  "a": "Urban areas have higher density, more apartments and greater demand; rural areas have one-off houses and bungalows and, in some places, vacant homes.",
+  "d": [
+   "Urban areas have higher density, more apartments and greater demand; rural areas have terraced estates and apartment blocks and, in some places, a shortage of homes.",
+   "Urban areas have lower density, more one-off houses and weaker demand; rural areas have one-off houses and bungalows and, in some places, vacant homes.",
+   "Urban areas have lower density, more one-off houses and weaker demand; rural areas have terraced estates and apartment blocks and, in some places, a shortage of homes."
+  ]
+ },
+ "hom-housing-s4.4.3": {
+  "q": "What does strong demand in cities and commuter areas do to prices and rents, and why do vacant rural homes not solve the shortage?",
+  "a": "It pushes up prices and rents; vacant rural homes have fewer jobs and services, so they do not solve the shortage where people want to live.",
+  "d": [
+   "It pushes up prices and rents; vacant rural homes are cheap and plentiful, so they solve the shortage where people want to live.",
+   "It pushes down prices and rents; vacant rural homes have fewer jobs and services, so they do not solve the shortage where people want to live.",
+   "It pushes down prices and rents; vacant rural homes are cheap and plentiful, so they solve the shortage where people want to live."
+  ]
+ },
+ "hom-housing-s4.4.b": {
+  "q": "What does the distribution of housing describe, and how does it relate to whether homes meet need?",
+  "a": "It is about where homes are and in what tenure, and it is separate from whether those homes meet need.",
+  "d": [
+   "It is about where homes are and in what tenure, and it is measured by whether those homes meet need.",
+   "It is about where homes are and at what price, and it is separate from whether those homes meet need.",
+   "It is about where homes are and at what price, and it is measured by whether those homes meet need."
+  ]
+ },
+ "hom-housing-s4.5.0": {
+  "q": "What does a Building Energy Rating certificate rate, in which order, and why is it useful?",
+  "a": "It rates energy efficiency from A, the most efficient, to G, the least efficient, so buyers and tenants can compare running costs.",
+  "d": [
+   "It rates energy efficiency from 1, the most efficient, to 10, the least efficient, so buyers and tenants can compare running costs.",
+   "It rates energy efficiency from A, the most efficient, to G, the least efficient, so buyers and tenants can compare house sizes.",
+   "It rates energy efficiency from A, the most efficient, to G, the least efficient, so buyers can qualify for a mortgage."
+  ]
+ },
+ "hom-housing-s4.5.1": {
+  "q": "What problem can older housing stock cause, and which regulations must new homes meet?",
+  "a": "Older housing stock is often poorly insulated and costly to heat, which can cause fuel poverty; new homes must meet the Building Regulations.",
+  "d": [
+   "Older housing stock is often poorly insulated and costly to heat, which can cause fuel poverty; new homes must meet the Standards for Rented Houses Regulations.",
+   "Older housing stock is often poorly lit and prone to damp, which can cause overcrowding; new homes must meet the Building Regulations.",
+   "Older housing stock is often poorly lit and prone to damp, which can cause overcrowding; new homes must meet the Standards for Rented Houses Regulations."
+  ]
+ },
+ "hom-housing-s4.5.2": {
+  "q": "What effect do damp, poor ventilation and inadequate lighting have, and what else do cold and overcrowding harm?",
+  "a": "They reduce quality and can affect health; cold and overcrowding also harm health, and school and work performance.",
+  "d": [
+   "They reduce quality and can affect health; cold and overcrowding also harm the structure, and repair and heating costs.",
+   "They reduce quality and do not affect health; cold and overcrowding also harm health, and school and work performance.",
+   "They reduce quality and do not affect health; cold and overcrowding also harm the structure, and repair and heating costs."
+  ]
+ },
+ "hom-housing-s4.5.b": {
+  "q": "Can an existing home still be a poor place to live, and what is quality of accommodation judged by?",
+  "a": "Yes; quality is judged by structure and repair, insulation and heating, damp and ventilation, lighting, space for the household, safety and facilities.",
+  "d": [
+   "No; quality is judged by structure and repair, insulation and heating, damp and ventilation, lighting, space for the household, safety and facilities.",
+   "Yes; quality is judged by price and rent, location and commute, age and style, garden size, parking and views, tax and fees.",
+   "No; quality is judged by price and rent, location and commute, age and style, garden size, parking and views, tax and fees."
+  ]
+ },
+ "hom-housing-s4.6.5": {
+  "q": "How does the buying price of rural homes compare with urban ones, and what is the trade-off for residents?",
+  "a": "Rural homes are often cheaper to buy than urban ones, but residents may have to travel further to reach schools, shops and jobs.",
+  "d": [
+   "Rural homes are often cheaper to buy than urban ones, but residents usually pay higher stamp duty and legal fees on the purchase.",
+   "Rural homes are often dearer to buy than urban ones, but residents may have to travel further to reach schools, shops and jobs.",
+   "Rural homes are often dearer to buy than urban ones, but residents usually pay higher stamp duty and legal fees on the purchase."
+  ]
+ },
+ "hom-housing-s4.6.b": {
+  "q": "How do the timing and returns of buying and renting costs compare, and what does a comparison look at?",
+  "a": "Both cost money at different times and with different returns; compare initial costs, ongoing costs and what you are left with.",
+  "d": [
+   "Both cost money at different times and with different returns; compare initial costs, ongoing costs and how long the lease lasts.",
+   "Both cost money at the same time and with the same returns; compare initial costs, ongoing costs and what you are left with.",
+   "Both cost money at the same time and with the same returns; compare initial costs, ongoing costs and how long the lease lasts."
+  ]
+ },
+ "hom-housing-s4.7.0": {
+  "q": "What must housing be to count as adequate, and for whom?",
+  "a": "Housing must be enough in number, affordable, secure, suitable, accessible, in good condition and near employment, transport, schools, healthcare and shops, for each type of household.",
+  "d": [
+   "Housing must be enough in number, affordable, secure, suitable, accessible, newly built and near employment, transport, schools, healthcare and shops, for the average household.",
+   "Housing must be enough in number, owner-occupied, secure, suitable, accessible, in good condition and near employment, transport, schools, parks and shops, for each type of household.",
+   "Housing must be enough in number, owner-occupied, secure, suitable, accessible, newly built and near employment, transport, schools, parks and shops, for the average household."
+  ]
+ },
+ "hom-housing-s4.7.3": {
+  "q": "How does emergency accommodation compare with a permanent home in stability, and how are long stays regarded?",
+  "a": "It does not offer the stability of a permanent home, and long stays in it are a weakness of provision.",
+  "d": [
+   "It does not offer the stability of a permanent home, and long stays in it are a strength of provision.",
+   "It offers the stability of a permanent home, and long stays in it are a weakness of provision.",
+   "It offers the stability of a permanent home, and long stays in it are a strength of provision."
+  ]
+ },
+ "hom-housing-s4.7.5": {
+  "q": "What do local authority, voluntary and co-operative schemes do for supply, and what do adaptation grants do?",
+  "a": "Local authority building, voluntary and co-operative schemes increase supply, and adaptation grants help particular groups to stay in their homes.",
+  "d": [
+   "Local authority building, voluntary and co-operative schemes increase supply, and adaptation grants help particular groups to buy their first home.",
+   "Local authority building, voluntary and co-operative schemes reduce supply, and adaptation grants help particular groups to stay in their homes.",
+   "Local authority building, voluntary and co-operative schemes reduce supply, and adaptation grants help particular groups to buy their first home."
+  ]
+ },
+ "hom-housing-s4.7.6": {
+  "q": "Besides schemes and grants, and planning mixed, serviced developments, what are further ways to improve the adequacy of housing?",
+  "a": "Renovating vacant property, with more social, affordable and cost rental homes and planning for need.",
+  "d": [
+   "Demolishing vacant property, with more social, affordable and cost rental homes and planning for need.",
+   "Renovating vacant property, with more private, luxury and short-term rental homes and planning for investors.",
+   "Demolishing vacant property, with more private, luxury and short-term rental homes and planning for investors."
+  ]
+ },
+ "hom-housing-s4.7.b": {
+  "q": "What does adequacy of housing ask, and how does it relate to counting dwellings?",
+  "a": "It asks whether the housing on offer matches what households need, which goes beyond counting dwellings.",
+  "d": [
+   "It asks whether the housing on offer matches what households need, which relies mainly on counting dwellings.",
+   "It asks whether the housing on offer is owned rather than rented, which goes beyond counting dwellings.",
+   "It asks whether the housing on offer is owned rather than rented, which relies mainly on counting dwellings."
+  ]
+ },
+ "hom-housing-s4.8.0": {
+  "q": "Schools, childcare and playgrounds reduce long journeys for families; who do they serve?",
+  "a": "They serve children.",
+  "d": [
+   "They serve pensioners.",
+   "They serve employers.",
+   "They serve landlords."
+  ]
+ },
+ "hom-housing-s4.8.1": {
+  "q": "What do shops, post offices, banks, health services, pharmacies and community centres provide that builds a sense of community?",
+  "a": "They provide necessities and social contact for residents.",
+  "d": [
+   "They provide jobs and cheap rents for residents.",
+   "They provide jobs and affordable housing for residents.",
+   "They provide cheap rents and car parking for residents."
+  ]
+ },
+ "hom-housing-s4.8.2": {
+  "q": "What does public transport give access to, and what happens to a development without it?",
+  "a": "It gives access to employment and services, so a development without it isolates its residents.",
+  "d": [
+   "It gives access to employment and services, so a development without it has lower rents.",
+   "It gives access to parks and play areas, so a development without it isolates its residents.",
+   "It gives access to parks and play areas, so a development without it has lower rents."
+  ]
+ },
+ "hom-housing-s4.8.3": {
+  "q": "What do parks, sports grounds and play areas promote?",
+  "a": "They promote exercise, leisure and community interaction.",
+  "d": [
+   "They promote employment, leisure and community interaction.",
+   "They promote exercise, parking and access to healthcare.",
+   "They promote housing, traffic and access to schools."
+  ]
+ },
+ "hom-housing-s4.8.4": {
+  "q": "What effect does street lighting have on safety, and what does regular refuse collection do for an area?",
+  "a": "Street lighting improves safety, and regular refuse collection keeps the area hygienic.",
+  "d": [
+   "Street lighting reduces safety, and regular refuse collection keeps the area hygienic.",
+   "Street lighting improves safety, and regular refuse collection leaves the area untidy.",
+   "Street lighting reduces safety, and regular refuse collection leaves the area untidy."
+  ]
+ },
+ "hom-housing-s4.8.5": {
+  "q": "What do accessible healthcare, pharmacies and services support for older people and people with disabilities?",
+  "a": "They support independence.",
+  "d": [
+   "They support employment.",
+   "They support housing.",
+   "They support leisure."
+  ]
+ },
+ "hom-housing-s4.8.6": {
+  "q": "What kind of group study is the setting for studying amenities, and what does it record?",
+  "a": "A group study of a local area such as a townland, village or housing estate, recording which amenities are present and which are missing.",
+  "d": [
+   "A group study of a local area such as a townland, village or housing estate, recording the house prices and rents for each home.",
+   "A group study of a whole county, city or region, recording which amenities are present and which are missing.",
+   "A group study of a whole county, city or region, recording the house prices and rents for each home."
+  ]
+ }
 }

@@ -21,9 +21,9 @@
   "q": "Which programmes followed BurrenLIFE, with what dates, and which department funded them?",
   "a": "The Burren Farming for Conservation Programme (2010 to 2015) and the Burren Programme (from 2016), funded by the Department of Agriculture.",
   "d": [
-   "The Burren Farming for Conservation Programme (2010 to 2015) and the Burren Programme (from 2016), funded by the EU LIFE programme.",
+   "The Burren Farming for Conservation Programme (2010 to 2015) and the Burren Programme (from 2016), funded by the Department of the Environment.",
    "The Burren Farming for Conservation Programme (2012 to 2017) and the Burren Programme (from 2018), funded by the Department of Agriculture.",
-   "The Burren Farming for Conservation Programme (2012 to 2017) and the Burren Programme (from 2018), funded by the EU LIFE programme."
+   "The Burren Farming for Conservation Programme (2012 to 2017) and the Burren Programme (from 2018), funded by the Department of the Environment."
   ]
  },
  "geo-option-geoecology-s3.23.3": {
@@ -36,7 +36,7 @@
   ]
  },
  "geo-option-geoecology-s3.23.4": {
-  "q": "What has happened to the Burren payment model in other Irish agri-environment schemes?",
+  "q": "What has happened to the Burren payment model since it was developed?",
   "a": "It has been copied in other Irish agri-environment schemes.",
   "d": [
    "It has been rejected by other Irish agri-environment schemes.",
@@ -49,8 +49,8 @@
   "a": "A payment system that rewards farmers for the quality of their land.",
   "d": [
    "A payment system that rewards farmers for the size of their herds.",
-   "A quota system that rewards farmers for the quality of their land.",
-   "A quota system that rewards farmers for the size of their herds."
+   "A payment system that penalises farmers for the quality of their land.",
+   "A payment system that rewards farmers for the size of their land."
   ]
  },
  "geo-option-geoecology-s3.24.0": {
@@ -67,17 +67,17 @@
   "a": "An estimated quarter or more of the island, and today only about 1 to 2%.",
   "d": [
    "An estimated quarter or more of the island, and today only about 10 to 12%.",
-   "An estimated a tenth or less of the island, and today only about 1 to 2%.",
-   "An estimated a tenth or less of the island, and today only about 10 to 12%."
+   "An estimated one tenth or less of the island, and today only about 1 to 2%.",
+   "An estimated one tenth or less of the island, and today only about 10 to 12%."
   ]
  },
  "geo-option-geoecology-s3.24.2": {
   "q": "What three uses did Iceland's settlers have for the birch they cut and burned?",
   "a": "They cut and burned birch for fuel, for charcoal used in iron working, and for grazing land.",
   "d": [
-   "They cut and burned birch for ship timber, for charcoal used in pottery firing, and for grazing land.",
-   "They cut and burned birch for ship timber, for charcoal used in iron working, and for cereal fields.",
-   "They cut and burned birch for fuel, for charcoal used in pottery firing, and for cereal fields."
+   "They cut and burned birch for fuel, for charcoal used in iron working, and for cereal fields.",
+   "They cut and burned birch for fuel, for charcoal used in iron working, and for hay meadows.",
+   "They cut and burned birch for fuel, for charcoal used in iron working, and for gardens."
   ]
  },
  "geo-option-geoecology-s3.24.3": {
@@ -111,35 +111,35 @@
   "q": "What happens to Iceland's soils once the vegetation cover is broken?",
   "a": "They are easily blown away by strong winds and washed out by rain.",
   "d": [
-   "They are easily blown away by strong winds and washed out by glacial floods.",
-   "They are easily buried by lava flows and washed out by rain.",
-   "They are easily buried by lava flows and washed out by glacial floods."
+   "They are frozen solid by hard winters and washed out by snowmelt.",
+   "They are set alight by summer heat and washed out by rain.",
+   "They are trampled by sheep and washed out by heavy rain."
   ]
  },
  "geo-option-geoecology-s3.25.2": {
-  "q": "What are erosion escarpments (rofabörð) in Iceland?",
-  "a": "Steep banks of soil being eaten away from their edges.",
+  "q": "Rofabörð are steep soil banks in Iceland. What is happening to them?",
+  "a": "They are being eaten away from their edges.",
   "d": [
-   "Steep banks of soil being built up from their base.",
-   "Flat plains of ash being eaten away from their edges.",
-   "Flat plains of ash being built up from their base."
+   "They are being built up from their base.",
+   "They are being rebuilt from their tops.",
+   "They are being levelled by glacial ice."
   ]
  },
  "geo-option-geoecology-s3.25.3": {
   "q": "How do volcanic eruptions affect plant cover in Iceland?",
   "a": "They add ash that smothers vegetation, so plant cover is lost again after each eruption.",
   "d": [
-   "They add lava that scorches vegetation, so plant cover is lost again after each eruption.",
-   "They add lava that smothers vegetation, so plant cover is lost again only after the largest eruptions.",
-   "They add ash that scorches vegetation, so plant cover is lost again only after the largest eruptions."
+   "They add ash that feeds vegetation, so plant cover grows back after each eruption.",
+   "They add ash that smothers vegetation, so plant cover is lost again after the largest eruptions.",
+   "They add ash that feeds vegetation, so plant cover grows back after the largest eruptions."
   ]
  },
  "geo-option-geoecology-s3.25.4": {
   "q": "How do Iceland's climate and growing season affect how fast vegetation recovers?",
   "a": "A cold climate and a short growing season mean vegetation recovers very slowly.",
   "d": [
-   "A dry climate and a long growing season mean vegetation recovers very slowly.",
-   "A dry climate and a short growing season mean vegetation recovers very quickly.",
+   "A warm climate and a long growing season mean vegetation recovers very quickly.",
+   "A warm climate and a short growing season mean vegetation recovers very quickly.",
    "A cold climate and a long growing season mean vegetation recovers very quickly."
   ]
  },
@@ -147,9 +147,9 @@
   "q": "Why did Iceland's soil and climate make the damage from settlement worse?",
   "a": "The soil is easily blown away and plants recover slowly.",
   "d": [
-   "The soil is easily blown away and plants cannot root in ash.",
+   "The soil is easily blown away and plants recover quickly.",
    "The soil is easily waterlogged and plants recover slowly.",
-   "The soil is easily waterlogged and plants cannot root in ash."
+   "The soil is easily waterlogged and plants recover quickly."
   ]
  },
  "geo-option-geoecology-s3.26.0": {
@@ -189,21 +189,21 @@
   ]
  },
  "geo-option-geoecology-s3.26.5": {
-  "q": "What has happened to Iceland's sheep numbers since their peak, and why does this help the soil?",
-  "a": "They have fallen from a peak in the late 1970s, so there is less grazing pressure on the soil.",
+  "q": "Iceland's sheep numbers have fallen since their peak, which means less grazing pressure on the soil. When was the peak?",
+  "a": "In the late 1970s.",
   "d": [
-   "They have fallen from a peak in the late 1970s, so there is less wind blowing across the soil.",
-   "They have fallen from a peak in the late 1940s, so there is less grazing pressure on the soil.",
-   "They have fallen from a peak in the late 1940s, so there is less wind blowing across the soil."
+   "In the late 1940s.",
+   "In the late 1990s.",
+   "In the early 1960s."
   ]
  },
  "geo-option-geoecology-s3.26.6": {
-  "q": "What two periods of impact does Iceland show for its soils, and what caused each?",
-  "a": "Over a century of positive impact through conservation and reclamation, after centuries of negative impact through deforestation, overgrazing and erosion.",
+  "q": "Iceland shows both sides of its soil history. After centuries of negative impact through deforestation, overgrazing and erosion, for how long has conservation and reclamation had a positive impact?",
+  "a": "Over a century.",
   "d": [
-   "Over a decade of positive impact through tourism and hydropower, after centuries of negative impact through deforestation, overgrazing and erosion.",
-   "Over a decade of positive impact through conservation and reclamation, after centuries of negative impact through mining, flooding and overfishing.",
-   "Over a century of positive impact through tourism and hydropower, after centuries of negative impact through mining, flooding and overfishing."
+   "Over a decade.",
+   "Over fifty years.",
+   "Over a generation."
   ]
  },
  "geo-option-geoecology-s3.26.7": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-option-geoecology-s3.26.b": {
-  "q": "What positive side does Iceland show for its soil, and over what period?",
+  "q": "What positive side does Iceland show, and over what period?",
   "a": "Over a century of work to hold and rebuild its soil.",
   "d": [
    "Over fifty years of work to hold and rebuild its soil.",
-   "Over a century of work to protect and expand its forests.",
-   "Over fifty years of work to protect and expand its forests."
+   "Over a century of work to protect and expand its farmland.",
+   "Over fifty years of work to protect and expand its farmland."
   ]
  }
 }

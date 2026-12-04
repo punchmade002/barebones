@@ -48,9 +48,9 @@
   "q": "In the second stage of oxbow lake formation, after the river cuts through the meander neck, what seals off the old bend, and what shape is the lake?",
   "a": "Deposition seals off the old bend, so the water left behind forms a crescent-shaped oxbow lake.",
   "d": [
-   "Deposition seals off the old bend, so the water left behind forms a circular oxbow lake.",
-   "Erosion seals off the old bend, so the water left behind forms a crescent-shaped oxbow lake.",
-   "Erosion seals off the old bend, so the water left behind forms a circular oxbow lake."
+   "Deposition seals off the old bend, so the water left behind drains into a crescent-shaped channel.",
+   "Flooding seals off the old bend, so the water left behind forms a circular oxbow lake.",
+   "Flooding seals off the old bend, so the water left behind drains into a crescent-shaped channel."
   ]
  },
  "geo-rivers-s1.12.1": {
@@ -72,7 +72,7 @@
   ]
  },
  "geo-rivers-s1.12.4": {
-  "q": "What do repeated floods build up beside the river, and what may happen to the river bed itself?",
+  "q": "What do repeated floods form beside the river, and what may happen to the river bed itself?",
   "a": "Natural embankments called levees, while the river bed itself may rise above the level of the floodplain.",
   "d": [
    "Natural embankments called levees, while the river bed itself may sink below the level of the floodplain.",
@@ -99,12 +99,12 @@
   ]
  },
  "geo-rivers-s1.13.b": {
-  "q": "What type of landform is a delta, where is it found, and when does it build up?",
-  "a": "A landform of deposition at a river mouth, building up when the river drops its load faster than the sea can remove it.",
+  "q": "A delta is a landform of deposition at a river mouth. When does it build up?",
+  "a": "When the river drops its load faster than the sea can remove it.",
   "d": [
-   "A landform of deposition at a river mouth, building up when the river drops its load more slowly than the sea can remove it.",
-   "A landform of deposition at a river source, building up when the river drops its load faster than the sea can remove it.",
-   "A landform of deposition at a river source, building up when the river drops its load more slowly than the sea can remove it."
+   "When the river drops its load more slowly than the sea can remove it.",
+   "When the sea drops its load faster than the river can remove it.",
+   "When the river picks up its load faster than the sea can remove it."
   ]
  },
  "geo-rivers-s2.1.b": {
@@ -126,12 +126,12 @@
   ]
  },
  "geo-rivers-s4.2.1": {
-  "q": "What process slowly fills a reservoir with sediment, and what does it reduce?",
-  "a": "Sedimentation, which slowly reduces the reservoir's capacity to hold water.",
+  "q": "What process slowly fills a reservoir, and what does it reduce?",
+  "a": "Sedimentation, which reduces the reservoir's capacity to hold water.",
   "d": [
-   "Sedimentation, which slowly reduces the reservoir's discharge through the dam.",
-   "Saltation, which slowly reduces the reservoir's capacity to hold water.",
-   "Saltation, which slowly reduces the reservoir's discharge through the dam."
+   "Sedimentation, which reduces the reservoir's discharge through the dam.",
+   "Saltation, which reduces the reservoir's capacity to hold water.",
+   "Saltation, which reduces the reservoir's discharge through the dam."
   ]
  },
  "geo-rivers-s4.2.2": {
@@ -144,30 +144,30 @@
   ]
  },
  "geo-rivers-s4.3.0": {
-  "q": "Why does water released from a dam erode the bed and banks below it, and what is this called?",
-  "a": "It is clear of sediment, so it has spare energy to erode; this is called clear-water erosion.",
+  "q": "Water released from a dam is clear of sediment, so it has spare energy to erode the bed and banks below. What is this erosion called?",
+  "a": "It is called clear-water erosion.",
   "d": [
-   "It is clear of sediment, so it has spare energy to erode; this is called hydraulic action.",
-   "It is full of sediment, so it has extra abrasive power to erode; this is called clear-water erosion.",
-   "It is full of sediment, so it has extra abrasive power to erode; this is called hydraulic action."
+   "It is called hydraulic action.",
+   "It is called solution erosion.",
+   "It is called plucking erosion."
   ]
  },
  "geo-rivers-s4.3.2": {
-  "q": "How does a dam change discharge downstream, and what happens to natural floods and low flows?",
-  "a": "Discharge is regulated, so natural floods and low flows are evened out.",
+  "q": "A dam regulates discharge downstream. What happens to natural floods and low flows?",
+  "a": "They are evened out.",
   "d": [
-   "Discharge is regulated, so natural floods and low flows are made more extreme.",
-   "Discharge is greatly increased, so natural floods and low flows are evened out.",
-   "Discharge is greatly increased, so natural floods and low flows are made more extreme."
+   "They are made extreme.",
+   "They are left unchanged.",
+   "They are made erratic."
   ]
  },
  "geo-rivers-s4.3.3": {
-  "q": "What does less flooding do to deposition on the floodplain below a dam, and why?",
-  "a": "Less deposition, because floodwater is what normally lays down silt there.",
+  "q": "Floodwater normally lays down silt on the floodplain. What does less flooding below a dam do to deposition there?",
+  "a": "Less deposition there.",
   "d": [
-   "More deposition, because floodwater is what normally washes silt away there.",
-   "Less deposition, because floodwater is what normally washes silt away there.",
-   "More deposition, because floodwater is what normally lays down silt there."
+   "More deposition there.",
+   "Deposition is unchanged.",
+   "Deposition moves upstream."
   ]
  },
  "geo-rivers-s4.4.1": {
@@ -181,11 +181,11 @@
  },
  "geo-rivers-s4.4.3": {
   "q": "Why does the Old River Shannon between Parteen and Limerick carry much less water?",
-  "a": "Most of the Shannon's water is diverted into the headrace canal to the power station.",
+  "a": "It is diverted into the headrace canal to the power station.",
   "d": [
-   "Most of the Shannon's water is diverted into the tailrace canal to Lough Derg.",
-   "Most of the Shannon's water is lost to evaporation from the headrace canal to Ardnacrusha.",
-   "Most of the Shannon's water is abstracted for the drinking supply of Limerick city."
+   "It is diverted into the tailrace canal to Lough Derg.",
+   "It is pumped back up to Lough Derg each evening.",
+   "It is drawn off into a canal to the Limerick docks."
   ]
  },
  "geo-rivers-s4.4.b": {

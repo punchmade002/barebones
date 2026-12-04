@@ -12,18 +12,18 @@
   "q": "What is the cost of production, and what does it include beyond payments for factors of production?",
   "a": "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the return the owner could have earned elsewhere.",
   "d": [
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, but excluding the return the owner could have earned elsewhere.",
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and sales revenue, plus the return the owner could have earned elsewhere.",
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and sales revenue, but excluding the return the owner could have earned elsewhere."
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the profit the firm keeps after all costs are paid.",
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the revenue the firm earns from selling its output.",
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the tax the firm pays on its profits to the state."
   ]
  },
  "econ6-s2.0.1": {
   "q": "What defines a fixed cost, and which costs are examples?",
   "a": "Costs that do not change as output changes and must be paid even if nothing is produced, such as rent, insurance, loan repayments and depreciation of equipment.",
   "d": [
-   "Costs that do not change as output changes but are paid only once production starts, such as rent, insurance, loan repayments and depreciation of equipment.",
-   "Costs that do not change as output changes and must be paid even if nothing is produced, such as rent, insurance, packaging and fuel.",
-   "Costs that do not change as output changes but are paid only once production starts, such as rent, insurance, packaging and fuel."
+   "Costs that do not change as output changes and must be paid even if nothing is produced, such as hourly wages, electricity and raw materials.",
+   "Costs that do not change as output changes and are paid only once production starts, such as rent, insurance, loan repayments and depreciation of equipment.",
+   "Costs that do not change as output changes and are paid only once production starts, such as hourly wages, electricity and raw materials."
   ]
  },
  "econ6-s2.0.2": {
@@ -36,12 +36,12 @@
   ]
  },
  "econ6-s2.0.3": {
-  "q": "How are salaried wages, hourly wages and electricity usually classified as costs?",
-  "a": "Salaried wages are fixed in the short run, wages by the hour are variable, and electricity is mostly variable.",
+  "q": "Wages by the hour are variable. How are salaried wages and electricity usually classified as costs?",
+  "a": "Salaried wages are fixed in the short run, and electricity is mostly variable.",
   "d": [
-   "Salaried wages are variable in the short run, wages by the hour are variable, and electricity is mostly fixed.",
-   "Salaried wages are fixed in the short run, wages by the hour are fixed, and electricity is mostly fixed.",
-   "Salaried wages are variable in the short run, wages by the hour are fixed, and electricity is mostly variable."
+   "Salaried wages are fixed in the short run, and electricity is mostly fixed.",
+   "Salaried wages are variable in the short run, and electricity is mostly variable.",
+   "Salaried wages are variable in the short run, and electricity is mostly fixed."
   ]
  },
  "econ6-s2.0.4": {
@@ -67,26 +67,26 @@
   "a": "What the firm must pay to use factors of production; first, sort costs into those that change with output and those that do not.",
   "d": [
    "What the firm must pay to use factors of production; first, work out the average cost of each unit of output produced.",
-   "What the firm must pay in taxes to the government; first, sort costs into those that change with output and those that do not.",
-   "What the firm must pay in taxes to the government; first, work out the average cost of each unit of output produced."
+   "The price the firm charges customers for each unit sold; first, sort costs into those that change with output and those that do not.",
+   "The price the firm charges customers for each unit sold; first, work out the average cost of each unit of output produced."
   ]
  },
  "econ6-s2.1.0": {
   "q": "How does total fixed cost (TFC) behave as output changes, including at zero output?",
   "a": "TFC is the sum of fixed costs and is constant at every output, including zero.",
   "d": [
-   "TFC is the sum of fixed costs and is zero at zero output, then rises with output.",
-   "TFC is the sum of fixed costs and falls as output rises, becoming zero at high output.",
-   "TFC is the sum of fixed costs and is constant at positive outputs but zero at zero output."
+   "TFC is the sum of fixed costs and is constant at positive outputs, but zero at zero output.",
+   "TFC is the sum of fixed costs and rises with output, but is positive at zero output.",
+   "TFC is the sum of fixed costs and rises with output, and is zero at zero output."
   ]
  },
  "econ6-s2.1.1": {
   "q": "How does total variable cost (TVC) behave at zero output and as output rises?",
   "a": "TVC is the sum of variable costs. It is zero at zero output and rises with output.",
   "d": [
-   "TVC is the sum of variable costs. It is constant at every output, including zero.",
+   "TVC is the sum of variable costs. It is zero at zero output and falls as output rises.",
    "TVC is the sum of variable costs. It equals TFC at zero output and rises with output.",
-   "TVC is the sum of variable costs. It is zero at zero output and falls as output rises."
+   "TVC is the sum of variable costs. It equals TFC at zero output and falls as output rises."
   ]
  },
  "econ6-s2.1.2": {
@@ -102,27 +102,27 @@
   "q": "What do total costs add up, and how many totals are there?",
   "a": "All the money a firm spends at a given output; there are three totals, linked by one equation.",
   "d": [
-   "All the money a firm earns at a given output; there are three totals, linked by one equation.",
+   "All the money a firm spends in a year, whatever its output; there are three totals, linked by one equation.",
    "All the money a firm spends at a given output; there are two totals, linked by one equation.",
-   "All the money a firm earns at a given output; there are two totals, linked by one equation."
+   "All the money a firm spends in a year, whatever its output; there are two totals, linked by one equation."
   ]
  },
  "econ6-s2.2.0": {
-  "q": "How is average fixed cost (AFC) calculated, and what happens to it as output rises?",
-  "a": "AFC = TFC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it never reaches zero.",
+  "q": "Average fixed cost (AFC = TFC ÷ Q) falls as output rises, because the same cost is spread over more units. What happens to AFC at high output?",
+  "a": "It never reaches zero.",
   "d": [
-   "AFC = TVC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it never reaches zero.",
-   "AFC = TFC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it reaches zero at high output.",
-   "AFC = TVC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it reaches zero at high output."
+   "It reaches zero eventually.",
+   "It rises again eventually.",
+   "It stays level eventually."
   ]
  },
  "econ6-s2.2.1": {
   "q": "How is average variable cost (AVC) calculated, and what shape does it usually take as output rises?",
   "a": "AVC = TVC ÷ Q. It usually falls and then rises.",
   "d": [
-   "AVC = TFC ÷ Q. It usually falls and then rises.",
+   "AVC = TC ÷ Q. It usually falls and then rises.",
    "AVC = TVC ÷ Q. It usually rises and then falls.",
-   "AVC = TFC ÷ Q. It usually rises and then falls."
+   "AVC = TC ÷ Q. It usually rises and then falls."
   ]
  },
  "econ6-s2.2.2": {
@@ -135,12 +135,12 @@
   ]
  },
  "econ6-s2.2.3": {
-  "q": "What is the gap between the AC and AVC curves, how does it change with output, and which curve bottoms out first?",
-  "a": "The gap equals AFC and gets smaller as output rises, so AVC reaches its lowest point at a smaller output than AC.",
+  "q": "The gap between the AC and AVC curves equals AFC and gets smaller as output rises. How does the lowest point of AVC compare with that of AC?",
+  "a": "AVC reaches its lowest point at a smaller output than AC.",
   "d": [
-   "The gap equals AFC and gets smaller as output rises, so AC reaches its lowest point at a smaller output than AVC.",
-   "The gap equals AFC and gets larger as output rises, so AVC reaches its lowest point at a smaller output than AC.",
-   "The gap equals AFC and gets larger as output rises, so AC reaches its lowest point at a smaller output than AVC."
+   "AC reaches its lowest point at a smaller output than AVC.",
+   "AVC and AC reach their lowest points at the same output.",
+   "AVC reaches its lowest point at a larger output than AC."
   ]
  },
  "econ6-s2.2.b": {
@@ -162,12 +162,12 @@
   ]
  },
  "econ6-s2.3.1": {
-  "q": "Is MC the same worked from TC or from TVC, and why?",
-  "a": "MC is the same worked from TC or TVC, because fixed costs do not change as output changes.",
+  "q": "Why is MC the same whether worked from TC or from TVC?",
+  "a": "Because fixed costs do not change as output changes.",
   "d": [
-   "MC is the same worked from TC or TVC, because fixed costs rise with each extra unit.",
-   "MC is larger worked from TC than from TVC, because fixed costs do not change as output changes.",
-   "MC is larger worked from TC than from TVC, because fixed costs rise with each extra unit."
+   "Because fixed costs are not paid when output is positive.",
+   "Because TVC equals TC at every level of output.",
+   "Because fixed costs are added to each extra unit's cost."
   ]
  },
  "econ6-s2.3.2": {
@@ -216,12 +216,12 @@
   ]
  },
  "econ6-s2.4.0": {
-  "q": "How does AC respond when MC is below it, above it and equal to it?",
-  "a": "AC falls when MC is below it, rises when MC is above it, and is at its minimum when MC equals it.",
+  "q": "AC is at its minimum when MC equals it. How does AC respond when MC is below it, and when MC is above it?",
+  "a": "AC falls when MC is below it, and rises when MC is above it.",
   "d": [
-   "AC rises when MC is below it, falls when MC is above it, and is at its minimum when MC equals it.",
-   "AC falls when MC is below it, falls when MC is above it, and is at its maximum when MC equals it.",
-   "AC rises when MC is below it, rises when MC is above it, and is at its maximum when MC equals it."
+   "AC rises when MC is below it, and falls when MC is above it.",
+   "AC falls when MC is below it, and falls when MC is above it.",
+   "AC rises when MC is below it, and rises when MC is above it."
   ]
  }
 }

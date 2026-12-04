@@ -54,52 +54,52 @@
   ]
  },
  "econ6-s2.4.b": {
-  "q": "How are the marginal curve and the average curve linked, and what everyday example is it compared to?",
+  "q": "How are the MC and AC curves linked, and what everyday example is it compared to?",
   "a": "By simple arithmetic, the same as your average mark in a series of tests.",
   "d": [
-   "By simple arithmetic, the same as your savings balance over a series of deposits.",
+   "By simple arithmetic, the same as your savings balance over deposits.",
    "By a fixed percentage mark-up, the same as your average mark in a series of tests.",
-   "By a fixed percentage mark-up, the same as your savings balance over a series of deposits."
+   "By a fixed percentage mark-up, the same as your savings balance over deposits."
   ]
  },
  "econ6-s2.5.0": {
   "q": "How is a firm's total revenue calculated?",
   "a": "TR = price times quantity sold (P × Q).",
   "d": [
-   "TR = price divided by quantity sold (P ÷ Q).",
-   "TR = price plus quantity sold (P + Q).",
-   "TR = average cost times quantity sold (AC × Q)."
+   "TR = price times total cost (P × TC).",
+   "TR = total cost times quantity sold (TC × Q).",
+   "TR = price times average cost (P × AC)."
   ]
  },
  "econ6-s2.5.1": {
-  "q": "How is average revenue worked out, and which curve does the AR curve become?",
-  "a": "AR = TR ÷ Q, which equals price, so the AR curve is the firm's demand curve.",
+  "q": "Since AR = TR ÷ Q equals price, what does the AR curve become?",
+  "a": "The firm's demand curve.",
   "d": [
-   "AR = TR ÷ Q, which equals price, so the AR curve is the firm's supply curve.",
-   "AR = TC ÷ Q, which equals cost per unit, so the AR curve is the firm's demand curve.",
-   "AR = TC ÷ Q, which equals cost per unit, so the AR curve is the firm's supply curve."
+   "The firm's supply curve.",
+   "The firm's cost curve.",
+   "The firm's MR curve."
   ]
  },
  "econ6-s2.5.2": {
   "q": "How is marginal revenue calculated, and what does it measure?",
   "a": "MR = ΔTR ÷ ΔQ, the addition to total revenue from selling one more unit.",
   "d": [
-   "MR = ΔTR ÷ ΔQ, the total revenue received per unit sold.",
+   "MR = ΔTR ÷ ΔQ, the average revenue per unit sold.",
    "MR = TR ÷ Q, the addition to total revenue from selling one more unit.",
-   "MR = TR ÷ Q, the total revenue received per unit sold."
+   "MR = TR ÷ Q, the average revenue per unit sold."
   ]
  },
  "econ6-s2.5.3": {
-  "q": "What are the formulas for profit, profit per unit and total profit using revenue and cost?",
-  "a": "Profit = TR − TC; profit per unit = AR − AC; total profit = (AR − AC) × Q.",
+  "q": "Using profit = TR − TC, what are profit per unit and total profit?",
+  "a": "Profit per unit = AR − AC; total profit = (AR − AC) × Q.",
   "d": [
-   "Profit = TC − TR; profit per unit = AR − AC; total profit = (AR − AC) ÷ Q.",
-   "Profit = TR − TC; profit per unit = AR − MC; total profit = (AR − MC) ÷ Q.",
-   "Profit = TC − TR; profit per unit = AR − MC; total profit = (AR − MC) × Q."
+   "Profit per unit = AR − MC; total profit = (AR − MC) × Q.",
+   "Profit per unit = AR − AVC; total profit = (AR − AVC) × Q.",
+   "Profit per unit = AR − AFC; total profit = (AR − AFC) × Q."
   ]
  },
  "econ6-s2.5.4": {
-  "q": "How do you find the price a firm must charge to earn a target profit?",
+  "q": "What must a firm's required total revenue be to earn a target profit, and how do you get the price from it?",
   "a": "Required TR = TC plus target profit, then price = required TR divided by Q.",
   "d": [
    "Required TR = TC minus target profit, then price = required TR divided by Q.",
@@ -120,9 +120,9 @@
   "q": "What is revenue, and what do total, average and marginal revenue mirror?",
   "a": "The money a firm receives from selling its output; they mirror total, average and marginal cost.",
   "d": [
+   "The profit a firm keeps after paying its costs; they mirror total, average and marginal cost.",
    "The money a firm receives from selling its output; they mirror total, average and marginal profit.",
-   "The money a firm spends on producing its output; they mirror total, average and marginal cost.",
-   "The money a firm spends on producing its output; they mirror total, average and marginal profit."
+   "The profit a firm keeps after paying its costs; they mirror total, average and marginal profit."
   ]
  },
  "econ6-s2.6.5": {
@@ -144,12 +144,12 @@
   ]
  },
  "econ6-s2.7.0": {
-  "q": "In table calculations, what order should the working follow, and what does leaving off the € sign cost?",
-  "a": "Formula, then substitution, then the answer with the € sign; leaving off the € sign loses a mark.",
+  "q": "Showing the formula, then the substitution, then the answer with the € sign, what does leaving off the € sign cost?",
+  "a": "It loses a mark.",
   "d": [
-   "Formula, then substitution, then the answer with the € sign; leaving off the € sign loses the whole answer.",
-   "Substitution, then formula, then the answer with the € sign; leaving off the € sign loses a mark.",
-   "Substitution, then formula, then the answer with the € sign; leaving off the € sign loses the whole answer."
+   "It loses two marks.",
+   "It loses nothing.",
+   "It loses all marks."
   ]
  },
  "econ6-s2.7.3": {
@@ -165,9 +165,9 @@
   "q": "A price-taker sells at €45 with AC €42 at Q = 5; at Q = 6, TR is €270 and TC €260. What is profit at each output?",
   "a": "€15 at Q = 5 (€3 per unit × 5), and €10 at Q = 6 (€270 − €260).",
   "d": [
-   "€3 at Q = 5 (€3 per unit × 1), and €10 at Q = 6 (€270 − €260).",
-   "€15 at Q = 5 (€3 per unit × 5), and €530 at Q = 6 (€270 + €260).",
-   "€3 at Q = 5 (€3 per unit × 1), and €530 at Q = 6 (€270 + €260)."
+   "€3 at Q = 5 (€3 per unit), and €10 at Q = 6 (€270 − €260).",
+   "€15 at Q = 5 (€3 per unit × 5), and −€10 at Q = 6 (€260 − €270).",
+   "€3 at Q = 5 (€3 per unit), and −€10 at Q = 6 (€260 − €270)."
   ]
  },
  "econ6-s2.7.7": {
@@ -192,18 +192,18 @@
   "q": "What is privatisation?",
   "a": "The sale of a state-owned company or asset, in whole or in part, to the private sector.",
   "d": [
-   "The sale of a privately owned company or asset, in whole or in part, to the State.",
+   "The sale of a privately owned company or asset, in whole or in part, to the private sector.",
    "The sale of a state-owned company or asset, in whole or in part, to other semi-state bodies.",
-   "The sale of a privately owned company or asset, in whole or in part, to foreign investors."
+   "The sale of a privately owned company or asset, in whole or in part, to other semi-state bodies."
   ]
  },
  "econ7-s2.0.0": {
   "q": "What three judgements about a free market's outcome might lead a government to intervene?",
   "a": "That the market price is too high or too low, that too much or too little is produced or consumed, or that the result is unfair to some groups.",
   "d": [
-   "That the market price is too slow or too quick to adjust, that too much or too little is produced or consumed, or that the result is too profitable for some firms.",
-   "That the market price is too high or too low, that too much or too little is taxed or subsidised, or that the result is too profitable for some firms.",
-   "That the market price is too slow or too quick to adjust, that too much or too little is taxed or subsidised, or that the result is unfair to some groups."
+   "That the market price is too high or too low, that too much or too little is produced or consumed, or that firms are too profitable.",
+   "That the market price is too high or too low, that too many or too few firms operate, or that the result is unfair to some groups.",
+   "That the market price is too slow to adjust, that too much or too little is produced or consumed, or that the result is unfair to some groups."
   ]
  },
  "econ7-s2.0.2": {
@@ -219,9 +219,9 @@
   "q": "How do positive and negative incentives work, and what are examples of each?",
   "a": "A positive incentive (subsidy, grant or tax relief) makes an activity cheaper or more rewarding; a negative incentive (tax or fine) makes it dearer.",
   "d": [
-   "A positive incentive (tax or fine) makes an activity cheaper or more rewarding; a negative incentive (subsidy, grant or tax relief) makes it dearer.",
    "A positive incentive (subsidy, grant or tax relief) makes an activity dearer; a negative incentive (tax or fine) makes it cheaper or more rewarding.",
-   "A positive incentive (tax or fine) makes an activity dearer; a negative incentive (subsidy, grant or tax relief) makes it cheaper or more rewarding."
+   "A positive incentive (subsidy, grant or tax relief) makes an activity cheaper or more rewarding; a negative incentive (tax or fine) makes it cheaper.",
+   "A positive incentive (subsidy, grant or tax relief) makes an activity dearer; a negative incentive (tax or fine) makes it dearer."
   ]
  }
 }

@@ -58,8 +58,8 @@
   "a": "Surrender the family holding before he could be given any relief food.",
   "d": [
    "Repay all of his rent arrears before he could be given any relief food.",
-   "Work on the public roads for a year before he could be given any relief food.",
-   "Emigrate with his family before he could be given any relief food."
+   "Sell his livestock to the Poor Law union before he could be given any relief food.",
+   "Pay the poor rate in full before he could be given any relief food."
   ]
  },
  "hist-ire4-s1.3.4": {
@@ -81,21 +81,21 @@
   ]
  },
  "hist-ire4-s1.3.b": {
-  "q": "How did government relief affect people's hold on the land, and what does that help explain about emigration?",
+  "q": "How did government relief affect people's hold on the land, and what did that help explain?",
   "a": "It did little to keep people on the land, helping explain why so many chose, or were forced, to leave.",
   "d": [
-   "It did little to keep people on the land, helping explain why so many returned from abroad after a few years.",
-   "It kept most people on the land, helping explain why so many chose, or were forced, to leave.",
-   "It kept most people on the land, helping explain why so many returned from abroad after a few years."
+   "It kept most people on the land, helping explain why so few chose, or were forced, to leave.",
+   "It kept most people on the land, helping explain why so many chose, or were allowed, to stay put.",
+   "It kept most people on the land, helping explain why so few were ever evicted from their holdings."
   ]
  },
  "hist-ire4-s1.4.0": {
   "q": "Why did some landlords pay their tenants' passages abroad?",
   "a": "Shipping tenants abroad was cheaper than paying rates to support them in the workhouse.",
   "d": [
-   "Landlords were required by law to pay the passages of every evicted tenant.",
-   "Tenants abroad could be made to send back rent that covered the poor rates they owed.",
-   "The government repaid the full cost of each passage once tenants reached Canada."
+   "Shipping tenants abroad was cheaper than paying their rent to keep them on the estate.",
+   "Shipping tenants abroad was cheaper than paying wages to keep them working as estate labourers.",
+   "Shipping tenants abroad was cheaper than paying their rent arrears to the Poor Law union."
   ]
  },
  "hist-ire4-s1.4.2": {
@@ -129,27 +129,27 @@
   "q": "How much Famine emigration did assisted emigration pay for, and how did the remaining emigrants fund their passage?",
   "a": "Only a small minority; the rest paid their own way or had it paid by relatives.",
   "d": [
-   "Only a small minority; the rest had their passage paid by the Poor Law unions.",
    "About half of them; the rest paid their own way or had it paid by relatives.",
-   "About half of them; the rest had their passage paid by the Poor Law unions."
+   "Only a small minority; the rest had their passage paid by the parish priest.",
+   "About half of them; the rest had their passage paid by the parish priest."
   ]
  },
  "hist-ire4-s1.4.b": {
-  "q": "What does assisted emigration mean, and what was it the clearest case of?",
-  "a": "Passages paid by landlords, unions or governments; it was the clearest case of tenants being pushed out.",
+  "q": "Assisted emigration was the clearest case of tenants being pushed out. What did it mean, in terms of who paid the passages?",
+  "a": "Passages paid by landlords, unions or governments.",
   "d": [
-   "Passages paid by landlords, unions or governments; it was the clearest case of tenants leaving voluntarily.",
-   "Passages paid by relatives or shipping agents; it was the clearest case of tenants being pushed out.",
-   "Passages paid by relatives or shipping agents; it was the clearest case of tenants leaving voluntarily."
+   "Passages paid by relatives already settled abroad.",
+   "Passages paid by emigrants themselves from savings.",
+   "Passages paid by the Catholic Church and parishes."
   ]
  },
  "hist-ire4-s1.5.0": {
-  "q": "What were pre-paid passages, who bought them, and how did they reach the emigrant?",
-  "a": "Tickets bought from shipping agents by relatives already abroad and posted home, so people with no money could still leave.",
+  "q": "Pre-paid passages were posted home to the emigrant. What were they, and who bought them?",
+  "a": "Tickets bought from shipping agents by relatives already abroad, so people with no money could still leave.",
   "d": [
-   "Tickets bought from shipping agents by relatives already abroad and held at Liverpool until collected, so people with no money could still leave.",
-   "Tickets bought from shipping agents by landlords and posted home, so people with no money could still leave.",
-   "Tickets bought from shipping agents by landlords and held at Liverpool until collected, so people with no money could still leave."
+   "Tickets bought from shipping agents by landlords, so people with no money could still leave.",
+   "Tickets bought from shipping agents by the Poor Law unions, so people with no money could still leave.",
+   "Tickets bought from shipping agents by the parish priest, so people with no money could still leave."
   ]
  },
  "hist-ire4-s1.5.1": {
@@ -162,12 +162,12 @@
   ]
  },
  "hist-ire4-s1.5.2": {
-  "q": "What was chain-emigration, who started each chain, and how did families and parishes move?",
-  "a": "The first member to settle abroad sent money and tickets for the next, who paid for others, so whole families and parishes moved in stages.",
+  "q": "The first member of a family to settle abroad sent money and tickets for the next, who in turn paid for others. How did whole families and parishes move?",
+  "a": "They moved in stages, one wave after another.",
   "d": [
-   "The first member to settle abroad sent money and tickets for the next, who paid for others, so whole families and parishes moved together on one ship.",
-   "The first parish priest to settle abroad sent money and tickets for each family, who paid for others, so whole families and parishes moved in stages.",
-   "The first parish priest to settle abroad sent money and tickets for each family, who paid for others, so whole families and parishes moved together on one ship."
+   "They moved together on one ship in a single voyage.",
+   "They moved in a single wave within one season.",
+   "They moved singly, one at a time over years."
   ]
  },
  "hist-ire4-s1.5.3": {
@@ -193,17 +193,17 @@
   "a": "Fares to Quebec were cheaper than fares to New York.",
   "d": [
    "Fares to New York were cheaper than fares to Quebec.",
-   "Landlords paid the fares to Quebec but not to New York.",
-   "The poorest had relatives in Quebec but none in New York."
+   "Fares to Quebec were the same as fares to New York.",
+   "Fares to Quebec were dearer than fares to New York."
   ]
  },
  "hist-ire4-s1.6.3": {
-  "q": "Where were steerage passengers kept on a sailing ship, for how long, and in what conditions?",
-  "a": "Crammed into the lower decks for six weeks or more, with poor ventilation, little water and poor food.",
+  "q": "Steerage passengers were crammed into the lower decks of sailing ships, with little water and poor food. How long was the voyage, and how was the ventilation?",
+  "a": "The voyage lasted six weeks or more, with poor ventilation.",
   "d": [
-   "Crammed into the lower decks for two weeks or less, with good ventilation, little water and poor food.",
-   "Crammed onto the open upper decks for six weeks or more, with good ventilation, little water and poor food.",
-   "Crammed onto the open upper decks for two weeks or less, with poor ventilation, little water and poor food."
+   "The voyage lasted two weeks or less, with poor ventilation.",
+   "The voyage lasted six weeks or more, with good ventilation.",
+   "The voyage lasted two weeks or less, with good ventilation."
   ]
  },
  "hist-ire4-s1.6.4": {
@@ -216,12 +216,12 @@
   ]
  },
  "hist-ire4-s1.6.b": {
-  "q": "What decided where a poor emigrant went, and what decided what the voyage was like?",
-  "a": "The cost of the fare decided where they went, and what that fare could buy decided the voyage.",
+  "q": "What decided where a poor emigrant went, given that what the fare could buy decided what the voyage was like?",
+  "a": "The cost of the fare decided where they went.",
   "d": [
-   "The cost of the fare decided where they went, and the time of year they sailed decided the voyage.",
-   "The nearest port decided where they went, and what that fare could buy decided the voyage.",
-   "The nearest port decided where they went, and the time of year they sailed decided the voyage."
+   "The nearest port decided where they went.",
+   "The season they sailed decided where they went.",
+   "The ships available decided where they went."
   ]
  }
 }

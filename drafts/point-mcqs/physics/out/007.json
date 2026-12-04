@@ -1,127 +1,227 @@
 {
-"phy1-s6.6.6": {"q": "In the Physics in Practice investigation, what should you do about the sources you use and any other help or tools?",
+ "phy1-s6.6.6": {
+  "q": "In the Physics in Practice investigation, what should you do about the sources you use and any other help or tools?",
   "a": "Reference every source, and acknowledge any other help or tools used.",
-  "d": ["Reference every source, and acknowledge only help from your teacher.",
-        "Reference only sources you quote, and acknowledge any other help or tools used.",
-        "Reference only sources you quote, and acknowledge only help from your teacher."]},
-"phy1-s6.6.7": {"q": "How does the written paper relate to the investigation skills, and what share of the marks do those questions form part of?",
+  "d": [
+   "Reference every source, and acknowledge only help from your teacher.",
+   "Reference only sources you quote, and acknowledge any other help or tools used.",
+   "Reference only sources you quote, and acknowledge only help from your teacher."
+  ]
+ },
+ "phy1-s6.6.7": {
+  "q": "How does the written paper relate to the investigation skills, and what share of the marks do those questions form part of?",
   "a": "It examines the same skills: questions on models, verifying and evaluating from data, error and units are part of the 60%.",
-  "d": ["It examines the same skills: questions on models, verifying and evaluating from data, error and units are part of the 40%.",
-        "It examines different skills: questions on recalling definitions, equipment lists and safety rules are part of the 60%.",
-        "It examines different skills: questions on recalling definitions, equipment lists and safety rules are part of the 40%."]},
-"phy1-s6.6.b": {"q": "Which briefs do the good-practice habits for the investigation apply to, and where else are the same skills examined?",
+  "d": [
+   "It examines the same skills: questions on models, verifying and evaluating from data, error and units are part of the 40%.",
+   "It examines different skills: questions on recalling definitions, equipment lists and safety rules are part of the 60%.",
+   "It examines different skills: questions on recalling definitions, equipment lists and safety rules are part of the 40%."
+  ]
+ },
+ "phy1-s6.6.b": {
+  "q": "Which briefs do the good-practice habits for the investigation apply to, and where else are the same skills examined?",
   "a": "They apply to any brief and follow from the skills above, and the same skills are examined in the written paper.",
-  "d": ["They apply to any brief and follow from the skills above, but those skills are tested only in the investigation.",
-        "They apply only to the brief you were set and follow from the skills above, and the same skills are examined in the written paper.",
-        "They apply only to the brief you were set and follow from the skills above, but those skills are tested only in the investigation."]},
-"phy2-s1.0.1": {"q": "How many dimensions is motion in a straight line, and what is the origin you choose?",
+  "d": [
+   "They apply to the brief you were set and follow from the skills above, and the same skills are examined in the written paper.",
+   "They apply to any brief and follow from the skills above, and the same skills are examined in class tests.",
+   "They apply to the brief you were set and follow from the skills above, and the same skills are examined in class tests."
+  ]
+ },
+ "phy2-s1.0.1": {
+  "q": "How many dimensions is motion in a straight line, and what is the origin you choose?",
   "a": "It is motion in one dimension; the origin is a fixed starting point, and you choose which way along the line is positive.",
-  "d": ["It is motion in one dimension; the origin is the point where the object stops, and you choose which way along the line is positive.",
-        "It is motion in two dimensions; the origin is a fixed starting point, and you choose which way along the line is positive.",
-        "It is motion in two dimensions; the origin is the point where the object stops, and you choose which way along the line is positive."]},
-"phy2-s1.1.0": {"q": "What is displacement (s), and what is its SI unit?",
+  "d": [
+   "It is motion in one dimension; the origin is the point where the object stops, and you choose which way along the line is positive.",
+   "It is motion in two dimensions; the origin is a fixed starting point, and you choose which way along the line is positive.",
+   "It is motion in two dimensions; the origin is the point where the object stops, and you choose which way along the line is positive."
+  ]
+ },
+ "phy2-s1.1.0": {
+  "q": "What is displacement (s), and what is its SI unit?",
   "a": "How far an object is from its starting point in a stated direction, which is the change in its position; unit the metre (m).",
-  "d": ["How far an object is from its starting point in a stated direction, which is the change in its position; unit m s⁻¹.",
-        "The total length of path travelled, whatever the direction, which is the sum of all its movements; unit the metre (m).",
-        "The total length of path travelled, whatever the direction, which is the sum of all its movements; unit m s⁻¹."]},
-"phy2-s1.1.4": {"q": "What is a time interval (Δt), what is its SI unit, and what does the symbol Δ mean?",
+  "d": [
+   "How far an object is from its starting point in a stated direction, which is the change in its position; unit the centimetre (cm).",
+   "The total length of path travelled, whatever the direction, which is the sum of all its movements; unit the metre (m).",
+   "The total length of path travelled, whatever the direction, which is the sum of all its movements; unit the centimetre (cm)."
+  ]
+ },
+ "phy2-s1.1.4": {
+  "q": "What is a time interval (Δt), what is its SI unit, and what does the symbol Δ mean?",
   "a": "The time taken for a change, in seconds (s); Δ means \"change in\", the final value minus the initial value.",
-  "d": ["The time taken for a change, in seconds (s); Δ means \"change in\", the initial value minus the final value.",
-        "The time taken for a change, in minutes (min); Δ means \"change in\", the final value minus the initial value.",
-        "The time taken for a change, in minutes (min); Δ means \"change in\", the initial value minus the final value."]},
-"phy2-s1.1.5": {"q": "How is the change in displacement Δs calculated, and what does a negative Δs tell you?",
+  "d": [
+   "The time taken for a change, in seconds (s); Δ means \"change in\", the initial value minus the final value.",
+   "The time taken for a change, in minutes (min); Δ means \"change in\", the final value minus the initial value.",
+   "The time taken for a change, in minutes (min); Δ means \"change in\", the initial value minus the final value."
+  ]
+ },
+ "phy2-s1.1.5": {
+  "q": "How is the change in displacement Δs calculated, and what does a negative Δs tell you?",
   "a": "Δs = s_final − s_initial; a negative Δs means the object moved in the negative direction.",
-  "d": ["Δs = s_initial − s_final; a negative Δs means the object moved in the negative direction.",
-        "Δs = s_final − s_initial; a negative Δs means the object was slowing down.",
-        "Δs = s_initial − s_final; a negative Δs means the object was slowing down."]},
-"phy2-s1.2.0": {"q": "Define velocity, give its formula and give its SI unit.",
+  "d": [
+   "Δs = s_initial − s_final; a negative Δs means the object moved in the negative direction.",
+   "Δs = s_final − s_initial; a negative Δs means the object was slowing down.",
+   "Δs = s_initial − s_final; a negative Δs means the object was slowing down."
+  ]
+ },
+ "phy2-s1.2.0": {
+  "q": "Define velocity, give its formula and give its SI unit.",
   "a": "The rate of change of displacement, v = Δs/Δt, with SI unit m s⁻¹ (metres per second).",
-  "d": ["The rate of change of displacement, v = Δs/Δt, with SI unit m s⁻² (metres per second squared).",
-        "The rate of change of distance, v = Δd/Δt, with SI unit m s⁻¹ (metres per second).",
-        "The rate of change of distance, v = Δd/Δt, with SI unit m s⁻² (metres per second squared)."]},
-"phy2-s1.4.0": {"q": "Define acceleration, give its formula with Δv, and say what its SI unit means.",
+  "d": [
+   "The rate of change of distance, v = Δd/Δt, with SI unit m s⁻¹ (metres per second).",
+   "The rate of change of velocity, v = Δv/Δt, with SI unit m s⁻² (metres per second squared).",
+   "The change in displacement, v = Δs, with SI unit m s⁻¹ (metres per second)."
+  ]
+ },
+ "phy2-s1.4.0": {
+  "q": "Define acceleration, give its formula with Δv, and say what its SI unit means.",
   "a": "The rate of change of velocity, a = Δv/Δt, where Δv = v_final − v_initial; unit m s⁻², so velocity changes by that many m s⁻¹ every second.",
-  "d": ["The rate of change of displacement, a = Δs/Δt, where Δs = s_final − s_initial; unit m s⁻¹, so displacement changes by that many m every second.",
-        "The rate of change of velocity, a = Δv/Δt, where Δv = v_initial − v_final; unit m s⁻¹, so velocity changes by that many m every second.",
-        "The rate of change of displacement, a = Δs/Δt, where Δs = s_initial − s_final; unit m s⁻², so displacement changes by that many m s⁻¹ every second."]},
-"phy3-s1.0.0": {"q": "What is the difference between a scalar quantity and a vector quantity?",
+  "d": [
+   "The rate of change of velocity, a = Δv/Δt, where Δv = v_initial − v_final; unit m s⁻², so velocity changes by that many m s⁻¹ every second.",
+   "The rate of change of speed, a = Δv/Δt, where Δv = v_final − v_initial; unit m s⁻², so speed changes by that many m s⁻¹ every second.",
+   "The rate of change of speed, a = Δv/Δt, where Δv = v_initial − v_final; unit m s⁻², so speed changes by that many m s⁻¹ every second."
+  ]
+ },
+ "phy3-s1.0.0": {
+  "q": "What is the difference between a scalar quantity and a vector quantity?",
   "a": "A scalar has magnitude (size) only; a vector has both magnitude and direction.",
-  "d": ["A scalar has both magnitude and direction; a vector has magnitude (size) only.",
-        "A scalar has both magnitude and direction; a vector has direction only.",
-        "A scalar has magnitude (size) only; a vector has direction only."]},
-"phy3-s1.1.2": {"q": "How are scalars added, and how must vectors be added?",
+  "d": [
+   "A scalar has both magnitude and direction; a vector has magnitude (size) only.",
+   "A scalar has magnitude (size) only; a vector has magnitude (size) only.",
+   "A scalar has both magnitude and direction; a vector has both magnitude and direction."
+  ]
+ },
+ "phy3-s1.1.2": {
+  "q": "How are scalars added, and how must vectors be added?",
   "a": "Scalars are added by ordinary arithmetic; vectors must be added with their directions taken into account.",
-  "d": ["Scalars are added by ordinary arithmetic; vectors are too, with their directions ignored.",
-        "Scalars must be added with their directions taken into account; vectors must be too.",
-        "Scalars must be added with their directions taken into account; vectors by ordinary arithmetic."]},
-"phy3-s1.3.0": {"q": "What is the resultant of two or more vectors, and what is it called for forces?",
+  "d": [
+   "Scalars are added by ordinary arithmetic; vectors are too, with their directions ignored.",
+   "Scalars must be added with their directions taken into account; vectors must be too.",
+   "Scalars must be added with their directions taken into account; vectors by ordinary arithmetic."
+  ]
+ },
+ "phy3-s1.3.0": {
+  "q": "What is the resultant of two or more vectors, and what is it called for forces?",
   "a": "The single vector with the same effect as all of them together, their vector sum; for forces, the net force.",
-  "d": ["The single vector with the same effect as all of them together, their vector sum; for forces, the largest single force.",
-        "The average vector of all of them taken together, their vector mean; for forces, the net force.",
-        "The average vector of all of them taken together, their vector mean; for forces, the largest single force."]},
-"phy3-s1.4.0": {"q": "How do you combine two vectors at right angles, and what is the magnitude of the resultant?",
+  "d": [
+   "The single vector with the same effect as the largest of them alone, their largest vector; for forces, the largest single force.",
+   "The single vector with the same effect as all of them together, their vector mean; for forces, the average force.",
+   "The single vector that cancels all of them out, their vector sum reversed; for forces, the balancing force."
+  ]
+ },
+ "phy3-s1.4.0": {
+  "q": "How do you combine two vectors at right angles, and what is the magnitude of the resultant?",
   "a": "Draw the vectors head to tail; the resultant is the hypotenuse, so its magnitude is R = √(A² + B²).",
-  "d": ["Draw the vectors head to tail; the resultant is the hypotenuse, so its magnitude is R = A + B.",
-        "Draw the vectors tail to tail; the resultant is the hypotenuse, so its magnitude is R = √(A² + B²).",
-        "Draw the vectors tail to tail; the resultant is the hypotenuse, so its magnitude is R = A + B."]},
-"phy4-s1.0.2": {"q": "How is the newton defined in terms of mass and acceleration, and what is it in base units?",
+  "d": [
+   "Draw the vectors head to tail; the resultant is the hypotenuse, so its magnitude is R = A + B.",
+   "Draw the vectors tail to tail; the resultant is the hypotenuse, so its magnitude is R = √(A² + B²).",
+   "Draw the vectors tail to tail; the resultant is the hypotenuse, so its magnitude is R = A + B."
+  ]
+ },
+ "phy4-s1.0.2": {
+  "q": "How is the newton defined in terms of mass and acceleration, and what is it in base units?",
   "a": "The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².",
-  "d": ["The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m² s⁻².",
-        "The force that gives a mass of 1 kg an acceleration of 9.8 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².",
-        "The force that gives a mass of 1 kg an acceleration of 9.8 m s⁻² in the direction of the force, so 1 N = 1 kg m² s⁻²."]},
-"phy4-s1.1.0": {"q": "What is mass a measure of, is it a scalar or a vector, and what is its unit?",
+  "d": [
+   "The force that gives a mass of 1 kg an acceleration of 9.8 m s⁻² in the direction of the force, so 1 N = 9.8 kg m s⁻².",
+   "The force that gives a mass of 1 kg an acceleration of 10 m s⁻² in the direction of the force, so 1 N = 10 kg m s⁻².",
+   "The force that gives a mass of 1 kg an acceleration of 0.1 m s⁻² in the direction of the force, so 1 N = 0.1 kg m s⁻²."
+  ]
+ },
+ "phy4-s1.1.0": {
+  "q": "What is mass a measure of, is it a scalar or a vector, and what is its unit?",
   "a": "Mass is the amount of matter in an object and a measure of its inertia; it is a scalar, with unit the kilogram (kg).",
-  "d": ["Mass is the amount of matter in an object and a measure of its weight; it is a scalar, with unit the newton (N).",
-        "Mass is the amount of matter in an object and a measure of its inertia; it is a vector, with unit the newton (N).",
-        "Mass is the amount of matter in an object and a measure of its weight; it is a vector, with unit the kilogram (kg)."]},
-"phy4-s1.1.2": {"q": "What is weight, what formula gives it, and what are its direction and unit?",
+  "d": [
+   "Mass is the amount of matter in an object and a measure of its weight; it is a scalar, with unit the newton (N).",
+   "Mass is the amount of matter in an object and a measure of its inertia; it is a vector, with unit the newton (N).",
+   "Mass is the amount of matter in an object and a measure of its weight; it is a vector, with unit the kilogram (kg)."
+  ]
+ },
+ "phy4-s1.1.2": {
+  "q": "What is weight, what formula gives it, and what are its direction and unit?",
   "a": "The gravitational force the Earth exerts on an object, W = mg with g = 9.8 m s⁻²; a vector directed towards the Earth's centre, measured in newtons.",
-  "d": ["The gravitational force the Earth exerts on an object, W = m/g with g = 9.8 m s⁻²; a vector directed away from the Earth's centre, measured in newtons.",
-        "The gravitational force the Earth exerts on an object, W = mg with g = 9.8 m s⁻²; a vector directed away from the Earth's centre, measured in kilograms.",
-        "The gravitational force the Earth exerts on an object, W = m/g with g = 9.8 m s⁻²; a vector directed towards the Earth's centre, measured in kilograms."]},
-"phy7-s2.0.0": {"q": "How is work done by a constant force defined, and what are the units of F and s in W = Fs?",
-  "a": "The product of the force and the distance moved in the direction of the force, W = Fs, with F in newtons and s in metres.",
-  "d": ["The product of the force and the distance moved in any direction, W = Fs, with F in newtons and s in metres.",
-        "The ratio of the force to the distance moved in the direction of the force, W = F/s, with F in newtons and s in metres.",
-        "The ratio of the force to the distance moved in any direction, W = F/s, with F in newtons and s in metres."]},
-"phy7-s2.0.3": {"q": "How is work related to energy, and what happens if the force takes energy away from the object?",
+  "d": [
+   "The gravitational force the Earth exerts on an object, W = m/g with g = 9.8 m s⁻²; a vector directed away from the Earth's centre, measured in newtons.",
+   "The gravitational force the Earth exerts on an object, W = mg with g = 9.8 m s⁻²; a vector directed away from the Earth's centre, measured in kilograms.",
+   "The gravitational force the Earth exerts on an object, W = m/g with g = 9.8 m s⁻²; a vector directed towards the Earth's centre, measured in kilograms."
+  ]
+ },
+ "phy7-s2.0.0": {
+  "q": "With F in newtons and s in metres, how is work done by a constant force defined?",
+  "a": "The product of the force and the distance moved in the direction of the force, W = Fs.",
+  "d": [
+   "The product of the force and the distance moved in any direction, W = Fs.",
+   "The ratio of the force to the distance moved in the direction of the force, W = F/s.",
+   "The ratio of the force to the distance moved in any direction, W = F/s."
+  ]
+ },
+ "phy7-s2.0.3": {
+  "q": "How is work related to energy, and what happens if the force takes energy away from the object?",
   "a": "Work is a way of transferring energy: a force doing work moves energy to the object, or from it if the force takes energy away.",
-  "d": ["Work is a way of transferring energy: a force doing work moves energy to the object only, and a force taking energy away does none.",
-        "Work is a way of creating energy: a force doing work makes energy in the object, or destroys it if the force takes energy away.",
-        "Work is a way of creating energy: a force doing work makes energy in the object only, and a force taking energy away does none."]},
-"phy7-s2.1.3": {"q": "How do you find the work done raising a mass m through a height h, and what force is needed?",
-  "a": "At constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.",
-  "d": ["At constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mg/h.",
-        "At constant acceleration the force needed equals the weight, F = mg, and the distance is h, so W = mgh.",
-        "At constant acceleration the force needed equals the weight, F = mg, and the distance is h, so W = mg/h."]},
-"phy7-s2.2.0": {"q": "How is energy defined, what is its unit, and is it a scalar or a vector?",
+  "d": [
+   "Work is a way of transferring energy: a force doing work moves energy to the object, whatever the force does.",
+   "Work is a way of creating energy: a force doing work makes energy in the object, or removes energy from it if the force takes energy away.",
+   "Work is a way of creating energy: a force doing work makes energy in the object, whatever the force does."
+  ]
+ },
+ "phy7-s2.1.3": {
+  "q": "How do you find the work done raising a mass m through a height h at constant speed, and what force is needed?",
+  "a": "The force needed equals the weight, F = mg, and the distance is h, so W = mgh.",
+  "d": [
+   "The force needed is twice the weight, F = 2mg, and the distance is h, so W = 2mgh.",
+   "The force needed is half the weight, F = mg/2, and the distance is h, so W = mgh/2.",
+   "The force needed equals the weight, F = mg, and the distance is 2h, so W = 2mgh."
+  ]
+ },
+ "phy7-s2.2.0": {
+  "q": "How is energy defined, what is its unit, and is it a scalar or a vector?",
   "a": "Energy is the ability to do work, the ability to cause change; its unit is the joule and it is a scalar.",
-  "d": ["Energy is the rate of doing work, the rate of causing change; its unit is the joule and it is a vector.",
-        "Energy is the ability to do work, the ability to cause change; its unit is the watt and it is a vector.",
-        "Energy is the rate of doing work, the rate of causing change; its unit is the watt and it is a scalar."]},
-"phy7-s2.6.0": {"q": "What is gravitational potential energy, and what is its formula with the value of g?",
+  "d": [
+   "Energy is the rate of doing work, the rate of causing change; its unit is the joule and it is a vector.",
+   "Energy is the ability to do work, the ability to cause change; its unit is the watt and it is a vector.",
+   "Energy is the rate of doing work, the rate of causing change; its unit is the watt and it is a scalar."
+  ]
+ },
+ "phy7-s2.6.0": {
+  "q": "What is gravitational potential energy, and what is its formula with the value of g?",
   "a": "The energy an object has because of its position in a gravitational field, its height above a reference level: E_P = mgh, with g = 9.8 m s⁻².",
-  "d": ["The energy an object has because of the path it took in a gravitational field, its path length from a reference level: E_P = mgh, with g = 6.67 × 10⁻¹¹ m s⁻².",
-        "The energy an object has because of its position in a gravitational field, its height above a reference level: E_P = mg/h, with g = 6.67 × 10⁻¹¹ m s⁻².",
-        "The energy an object has because of the path it took in a gravitational field, its path length from a reference level: E_P = mg/h, with g = 9.8 m s⁻²."]},
-"phy8-s1.0.0": {"q": "State Newton's law of universal gravitation.",
+  "d": [
+   "The energy an object has because of the path it took in a gravitational field, its path length from a reference level: E_P = mgh, with g = 6.67 × 10⁻¹¹ m s⁻².",
+   "The energy an object has because of its position in a gravitational field, its height above a reference level: E_P = mg/h, with g = 6.67 × 10⁻¹¹ m s⁻².",
+   "The energy an object has because of the path it took in a gravitational field, its path length from a reference level: E_P = mg/h, with g = 9.8 m s⁻²."
+  ]
+ },
+ "phy8-s1.0.0": {
+  "q": "State Newton's law of universal gravitation.",
   "a": "Every body attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres.",
-  "d": ["Every body attracts every other body with a force directly proportional to the sum of their masses and inversely proportional to the square of the distance between their surfaces.",
-        "Every body attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the distance between their surfaces.",
-        "Every body attracts every other body with a force directly proportional to the sum of their masses and inversely proportional to the distance between their centres."]},
-"phy8-s1.3.0": {"q": "What is a gravitational field, and what kind of field is it?",
+  "d": [
+   "Every body attracts every other body with a force directly proportional to the sum of their masses and inversely proportional to the square of the distance between their surfaces.",
+   "Every body attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the distance between their surfaces.",
+   "Every body attracts every other body with a force directly proportional to the sum of their masses and inversely proportional to the distance between their centres."
+  ]
+ },
+ "phy8-s1.3.0": {
+  "q": "What is a gravitational field, and what kind of field is it?",
   "a": "A region of space in which a mass experiences a force because of the mass of another body; it is a field of force.",
-  "d": ["A region of space in which a mass experiences a force because of the charge of another body; it is a field of force.",
-        "A region of space in which a mass gains energy because of the mass of another body; it is a field of energy.",
-        "A region of space in which a mass gains energy because of the charge of another body; it is a field of energy."]},
-"phy8-s1.3.1": {"q": "How is gravitational field strength g at a point defined, and what is its formula?",
+  "d": [
+   "A region of space in which a mass experiences a force because of the charge of another body; it is a field of force.",
+   "A region of space in which a mass gains energy because of the mass of another body; it is a field of energy.",
+   "A region of space in which a mass gains energy because of the charge of another body; it is a field of energy."
+  ]
+ },
+ "phy8-s1.3.1": {
+  "q": "How is gravitational field strength g at a point defined, and what is its formula?",
   "a": "The force per unit mass acting on a small mass placed at that point, g = F/m.",
-  "d": ["The mass per unit force acting on a small mass placed at that point, g = m/F.",
-        "The force per unit mass acting on the body creating the field, g = F/m.",
-        "The mass per unit force acting on the body creating the field, g = m/F."]},
-"phy12-s3.1.0": {"q": "What does a wavefront join, and how is a ray related to the wavefronts?",
+  "d": [
+   "The force per unit mass acting on the body creating the field, g = F/m.",
+   "The force per unit volume acting on a small mass placed at that point, g = F/V.",
+   "The force per unit volume acting on the body creating the field, g = F/V."
+  ]
+ },
+ "phy12-s3.1.0": {
+  "q": "What does a wavefront join, and how is a ray related to the wavefronts?",
   "a": "A wavefront joins points vibrating in step, such as all the crests; a ray shows the direction of travel and is at right angles to the wavefronts.",
-  "d": ["A wavefront joins points vibrating in step, such as all the crests; a ray shows the direction of travel and is parallel to the wavefronts.",
-        "A wavefront joins points vibrating out of step, such as a crest and a trough; a ray shows the direction of travel and is at right angles to the wavefronts.",
-        "A wavefront joins points vibrating out of step, such as a crest and a trough; a ray shows the direction of travel and is parallel to the wavefronts."]}
+  "d": [
+   "A wavefront joins points vibrating in step, such as all the crests; a ray shows the direction of travel and is parallel to the wavefronts.",
+   "A wavefront joins points vibrating out of step, such as a crest and a trough; a ray shows the direction of travel and is at right angles to the wavefronts.",
+   "A wavefront joins points vibrating out of step, such as a crest and a trough; a ray shows the direction of travel and is parallel to the wavefronts."
+  ]
+ }
 }

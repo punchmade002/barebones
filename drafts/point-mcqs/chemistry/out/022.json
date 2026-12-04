@@ -1,227 +1,227 @@
 {
-"chem18-s1.6.2": {
-"q": "What happens to Kc when the pressure of a gas mixture is changed?",
-"a": "Kc is unchanged: the concentrations change, but the new equilibrium mixture gives the same value of Kc.",
-"d": [
-"Kc increases: the concentrations change, and the new equilibrium mixture gives a larger value of Kc.",
-"Kc decreases: the concentrations change, and the new equilibrium mixture gives a smaller value of Kc.",
-"Kc is unchanged: the concentrations stay fixed, because the new equilibrium mixture is identical to the old one."
-]
-},
-"chem18-s1.6.3": {
-"q": "How does a catalyst affect the forward and reverse reaction rates, and the equilibrium composition?",
-"a": "It speeds up the forward and reverse reactions equally, so equilibrium is reached sooner with the same composition.",
-"d": [
-"It speeds up the forward reaction more than the reverse, so equilibrium is reached sooner with more product present.",
-"It speeds up the reverse reaction more than the forward, so equilibrium is reached sooner with more reactant present.",
-"It speeds up the forward and reverse reactions equally, so equilibrium is reached later with the same composition."
-]
-},
-"chem18-s1.6.4": {
-"q": "For an exothermic forward reaction, how does raising the temperature change Kc, and what example is used?",
-"a": "Kc decreases, so less product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃.",
-"d": [
-"Kc increases, so more product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃.",
-"Kc decreases, so less product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂.",
-"Kc increases, so more product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂."
-]
-},
-"chem18-s1.6.5": {
-"q": "For an endothermic forward reaction, how does raising the temperature change Kc, and what example is used?",
-"a": "Kc increases, so more product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂, which decomposes further on heating.",
-"d": [
-"Kc decreases, so less product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂, which decomposes less on heating.",
-"Kc increases, so more product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃, which forms more ammonia on heating.",
-"Kc decreases, so less product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃, which makes less ammonia on heating."
-]
-},
-"chem18-s1.6.6": {
-"q": "What does a Kc that rises with temperature tell you about the forward reaction, and what does a falling Kc tell you?",
-"a": "If Kc rises with temperature the forward reaction is endothermic, so heating favours products; if Kc falls with temperature it is exothermic, so heating favours reactants.",
-"d": [
-"If Kc rises with temperature the forward reaction is exothermic, so heating favours reactants; if Kc falls with temperature it is endothermic, so heating favours products.",
-"If Kc rises with temperature the forward reaction is faster than the reverse, so heating favours products; if Kc falls with temperature it is slower, so heating favours reactants.",
-"If Kc rises with temperature the forward reaction is reversible, so heating favours products; if Kc falls with temperature it is irreversible, so heating favours reactants."
-]
-},
-"chem18-s1.6.b": {
-"q": "Which single factor changes the value of Kc, in contrast to the many changes that alter the composition of an equilibrium mixture?",
-"a": "Only temperature changes the value of Kc, while many changes, such as concentration or pressure, alter the composition.",
-"d": [
-"Only pressure changes the value of Kc, while many changes, such as concentration or temperature, alter the composition.",
-"Only a catalyst changes the value of Kc, while many changes, such as concentration or pressure, alter the composition.",
-"Only concentration changes the value of Kc, while many changes, such as pressure or temperature, alter the composition."
-]
-},
-"chem18-s1.7.0": {
-"q": "What does a large Kc mean for the equilibrium mixture, and what does a small Kc mean?",
-"a": "A large Kc means mainly products, with the equilibrium to the right; a small Kc means mainly reactants, with the equilibrium to the left.",
-"d": [
-"A large Kc means mainly reactants, with the equilibrium to the left; a small Kc means mainly products, with the equilibrium to the right.",
-"A large Kc means a fast reaction, with the equilibrium to the right; a small Kc means a slow reaction, with the equilibrium to the left.",
-"A large Kc means all reactants are used up, with the equilibrium to the right; a small Kc means no reaction occurs, with the equilibrium to the left."
-]
-},
-"chem18-s1.7.1": {
-"q": "What does a Kc near 1 mean, and how much ester forms from 1 mol each of ethanoic acid and ethanol when Kc ≈ 4?",
-"a": "Appreciable amounts of both reactants and products are present; about two-thirds of a mole of ester forms.",
-"d": [
-"Mainly products are present at equilibrium; about two-thirds of a mole of ester forms.",
-"Appreciable amounts of both reactants and products are present; about one-third of a mole of ester forms.",
-"Exactly equal amounts of reactants and products are present; about one-half of a mole of ester forms."
-]
-},
-"chem18-s1.7.2": {
-"q": "What does Kc tell you about a reaction, and what does it not tell you?",
-"a": "Kc tells how far a reaction goes, not how fast it goes.",
-"d": [
-"Kc tells how fast a reaction goes, not how far it goes.",
-"Kc tells how much heat a reaction gives out, not how fast it goes.",
-"Kc tells how long a reaction takes to finish, not how far it goes."
-]
-},
-"chem18-s1.7.3": {
-"q": "How does the reaction quotient Q compare with Kc in its expression and in the concentrations it uses?",
-"a": "Q has the same expression as Kc but uses the concentrations at any moment, not necessarily at equilibrium.",
-"d": [
-"Q has the inverse expression of Kc but uses the concentrations at any moment, not necessarily at equilibrium.",
-"Q has the same expression as Kc but uses only the initial concentrations at the start, before any reaction.",
-"Q has the inverse expression of Kc but uses only the initial concentrations at the start, before any reaction."
-]
-},
-"chem18-s1.7.4": {
-"q": "Which way does a reaction go if Q is less than Kc, and what does Q = Kc mean?",
-"a": "It proceeds forward, to the right, until Q = Kc; Q = Kc means the mixture is at equilibrium.",
-"d": [
-"It proceeds in reverse, to the left, until Q = Kc; Q = Kc means the mixture is at equilibrium.",
-"It proceeds forward, to the right, until Q = Kc; Q = Kc means the reaction has gone to completion.",
-"It proceeds in reverse, to the left, until Q = Kc; Q = Kc means the reaction has gone to completion."
-]
-},
-"chem18-s1.7.5": {
-"q": "For esterification with Kc = 4.0 and 0.50 mol each of acid, ethanol, ester and water, what is Q and what happens?",
-"a": "Q = 1.0, which is less than Kc, so more ester forms.",
-"d": [
-"Q = 1.0, which is less than Kc, so more acid forms.",
-"Q = 0.50, which is less than Kc, so more ester forms.",
-"Q = 0.50, which is less than Kc, so more acid forms."
-]
-},
-"chem18-s1.7.6": {
-"q": "How does the Q expression explain why adding a reactant shifts the equilibrium?",
-"a": "Adding a reactant makes the denominator larger, Q falls below Kc, and the reaction proceeds forward until Q = Kc again.",
-"d": [
-"Adding a reactant makes the numerator larger, Q rises above Kc, and the reaction proceeds in reverse until Q = Kc again.",
-"Adding a reactant makes the denominator larger, Q falls below Kc, and Kc increases until Q = Kc again.",
-"Adding a reactant makes the numerator larger, Q rises above Kc, and Kc decreases until Q = Kc again."
-]
-},
-"chem18-s1.7.7": {
-"q": "How is Kc for 2HI ⇌ H₂ + I₂ related to Kc for H₂ + I₂ ⇌ 2HI at the same temperature?",
-"a": "Kc = [H₂][I₂] ÷ [HI]², which is the inverse, 1 ÷ Kc, of the other equation.",
-"d": [
-"Kc = [H₂][I₂] ÷ [HI]², which is the same value as Kc of the other equation.",
-"Kc = [H₂][I₂] ÷ [HI], which is the inverse, 1 ÷ Kc, of the other equation.",
-"Kc = [H₂][I₂] ÷ [HI], which is the same value as Kc of the other equation."
-]
-},
-"chem18-s1.7.b": {
-"q": "What does the size of Kc tell you, and what does comparing Kc with the current mixture tell you?",
-"a": "The size of Kc tells you where the equilibrium lies, and comparing it with the current mixture tells you which way a reaction will go.",
-"d": [
-"The size of Kc tells you how fast equilibrium is reached, and comparing it with the current mixture tells you which way a reaction will go.",
-"The size of Kc tells you where the equilibrium lies, and comparing it with the current mixture tells you how long a reaction will take.",
-"The size of Kc tells you how fast equilibrium is reached, and comparing it with the current mixture tells you how long a reaction will take."
-]
-},
-"chem18-s1.8.0": {
-"q": "What is the first step in a Kc calculation?",
-"a": "Write the balanced equation and the Kc expression.",
-"d": [
-"Convert any masses to moles using n = mass ÷ M.",
-"Set up a table of Initial, Change and Equilibrium.",
-"Divide each equilibrium amount by the container volume."
-]
-},
-"chem18-s1.8.1": {
-"q": "In a Kc calculation, how are masses converted to moles, and in what units is M given?",
-"a": "Convert any masses to moles using n = mass ÷ M, where M is the molar mass in g mol⁻¹.",
-"d": [
-"Convert any masses to moles using n = M ÷ mass, where M is the molar mass in g mol⁻¹.",
-"Convert any masses to moles using n = mass ÷ M, where M is the molar mass in kg mol⁻¹.",
-"Convert any masses to moles using n = mass × M, where M is the molar mass in g L⁻¹."
-]
-},
-"chem18-s1.8.2": {
-"q": "What rows does the table of amounts in a Kc calculation have, and how is Change set?",
-"a": "Initial, Change (in the ratio of the coefficients) and Equilibrium (initial + change) for every species.",
-"d": [
-"Initial, Change (equal for every species) and Equilibrium (initial + change) for every species.",
-"Initial, Change (in the ratio of the coefficients) and Equilibrium (initial minus change) for every species.",
-"Initial, Change (equal for every species) and Equilibrium (initial minus change) for every species."
-]
-},
-"chem18-s1.8.3": {
-"q": "How do you turn equilibrium amounts into concentrations, and when can moles be used directly?",
-"a": "Divide by the volume in litres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
-"d": [
-"Divide by the volume in litres; moles can be used directly when there are fewer moles of product, as in N₂ + 3H₂ ⇌ 2NH₃.",
-"Divide by the volume in litres; moles can be used directly when there are more moles of product, as in PCl₅ ⇌ PCl₃ + Cl₂.",
-"Divide by the volume in millilitres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI."
-]
-},
-"chem18-s1.8.4": {
-"q": "What is the final step in a Kc calculation, and to how many significant figures is the answer given?",
-"a": "Substitute the concentrations into the Kc expression and calculate; give the answer to 3 significant figures.",
-"d": [
-"Substitute the initial concentrations into the Kc expression and calculate; give the answer to 3 significant figures.",
-"Substitute the concentrations into the Kc expression and calculate; give the answer to 2 significant figures.",
-"Substitute the initial concentrations into the Kc expression and calculate; give the answer to 2 significant figures."
-]
-},
-"chem18-s1.8.5": {
-"q": "How do you find equilibrium amounts when Kc is given?",
-"a": "Let x be the amount that reacts, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x.",
-"d": [
-"Let x be the starting amount of a reactant, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x.",
-"Let x be the amount that reacts, write each starting amount in terms of x, substitute into the Kc expression and solve for x.",
-"Let x be the volume of the flask in litres, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x."
-]
-},
-"chem18-s1.8.6": {
-"q": "How do you solve for x when both sides are perfect squares, and when they are not?",
-"a": "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
-"d": [
-"Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
-"Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a.",
-"Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a."
-]
-},
-"chem18-s1.8.7": {
-"q": "Which root of the quadratic should you choose, and what limit does that put on x?",
-"a": "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the starting amount of a reactant.",
-"d": [
-"Choose the root that makes physical sense: no equilibrium amount can be negative, so x must be larger than the starting amount of a reactant.",
-"Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the equilibrium amount of a product.",
-"Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the volume of the flask in litres."
-]
-},
-"chem18-s1.8.b": {
-"q": "The routine for Kc calculations is the same every time. What keeps its steps in order?",
-"a": "Working through a table of amounts keeps the steps in order.",
-"d": [
-"Plotting a graph of concentrations against time keeps the steps in order.",
-"Listing the atomic masses of every element keeps the steps in order.",
-"Drawing an energy profile diagram for the reaction keeps the steps in order."
-]
-},
-"chem18-s1.9.0": {
-"q": "For H₂(g) + I₂(g) ⇌ 2HI(g) in a 2.00 L flask, what equilibrium amounts of H₂, I₂ and HI are given?",
-"a": "0.100 mol H₂, 0.150 mol I₂ and 0.840 mol HI.",
-"d": [
-"0.150 mol H₂, 0.150 mol I₂ and 0.480 mol HI.",
-"0.100 mol H₂, 0.250 mol I₂ and 0.480 mol HI.",
-"0.150 mol H₂, 0.250 mol I₂ and 0.840 mol HI."
-]
-}
+ "chem18-s1.6.2": {
+  "q": "What happens to Kc when the pressure of a gas mixture is changed?",
+  "a": "Kc is unchanged: the concentrations change, but the new equilibrium mixture gives the same value of Kc.",
+  "d": [
+   "Kc increases: the concentrations change, and the new equilibrium mixture gives a larger value of Kc.",
+   "Kc decreases: the concentrations change, and the new equilibrium mixture gives a smaller value of Kc.",
+   "Kc doubles: the concentrations change, and the new equilibrium mixture gives a value of Kc twice as large."
+  ]
+ },
+ "chem18-s1.6.3": {
+  "q": "How does a catalyst affect the forward and reverse reaction rates, and the equilibrium composition?",
+  "a": "It speeds up the forward and reverse reactions equally, so equilibrium is reached sooner with the same composition.",
+  "d": [
+   "It speeds up the forward reaction more than the reverse, so equilibrium is reached sooner with more product present.",
+   "It speeds up the reverse reaction more than the forward, so equilibrium is reached sooner with more reactant present.",
+   "It speeds up the forward and reverse reactions equally, so equilibrium is reached later with the same composition."
+  ]
+ },
+ "chem18-s1.6.4": {
+  "q": "For an exothermic forward reaction, how does raising the temperature change Kc, and what example is used?",
+  "a": "Kc decreases, so less product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃.",
+  "d": [
+   "Kc increases, so more product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃.",
+   "Kc decreases, so less product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂.",
+   "Kc increases, so more product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂."
+  ]
+ },
+ "chem18-s1.6.5": {
+  "q": "For an endothermic forward reaction, how does raising the temperature change Kc, and what example is used?",
+  "a": "Kc increases, so more product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂, which decomposes further on heating.",
+  "d": [
+   "Kc decreases, so less product is present at equilibrium; example: PCl₅ ⇌ PCl₃ + Cl₂, which decomposes less on heating.",
+   "Kc increases, so more product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃, which forms more ammonia on heating.",
+   "Kc decreases, so less product is present at equilibrium; example: N₂ + 3H₂ ⇌ 2NH₃, which makes less ammonia on heating."
+  ]
+ },
+ "chem18-s1.6.6": {
+  "q": "What does a Kc that rises with temperature tell you about the forward reaction, and what does a falling Kc tell you?",
+  "a": "If Kc rises with temperature the forward reaction is endothermic, so heating favours products; if Kc falls with temperature it is exothermic, so heating favours reactants.",
+  "d": [
+   "If Kc rises with temperature the forward reaction is exothermic, so heating favours reactants; if Kc falls with temperature it is endothermic, so heating favours products.",
+   "If Kc rises with temperature the forward reaction is endothermic, so heating favours reactants; if Kc falls with temperature it is exothermic, so heating favours products.",
+   "If Kc rises with temperature the forward reaction is exothermic, so heating favours products; if Kc falls with temperature it is endothermic, so heating favours reactants."
+  ]
+ },
+ "chem18-s1.6.b": {
+  "q": "Which single factor changes the value of Kc, in contrast to the many changes that alter the composition of an equilibrium mixture?",
+  "a": "Only temperature changes the value of Kc, while many changes, such as concentration or pressure, alter the composition.",
+  "d": [
+   "Only pressure changes the value of Kc, while many changes, such as concentration or temperature, alter the composition.",
+   "Only a catalyst changes the value of Kc, while many changes, such as concentration or pressure, alter the composition.",
+   "Only concentration changes the value of Kc, while many changes, such as pressure or temperature, alter the composition."
+  ]
+ },
+ "chem18-s1.7.0": {
+  "q": "What does a large Kc mean for the equilibrium mixture, and what does a small Kc mean?",
+  "a": "A large Kc means mainly products, with the equilibrium to the right; a small Kc means mainly reactants, with the equilibrium to the left.",
+  "d": [
+   "A large Kc means mainly reactants, with the equilibrium to the left; a small Kc means mainly products, with the equilibrium to the right.",
+   "A large Kc means a fast reaction, with the equilibrium to the right; a small Kc means a slow reaction, with the equilibrium to the left.",
+   "A large Kc means equal amounts of reactants and products, with the equilibrium in the middle; a small Kc means mainly reactants, with the equilibrium to the left."
+  ]
+ },
+ "chem18-s1.7.1": {
+  "q": "What does a Kc near 1 mean, and how much ester forms from 1 mol each of ethanoic acid and ethanol when Kc ≈ 4?",
+  "a": "Appreciable amounts of both reactants and products are present; about two-thirds of a mole of ester forms.",
+  "d": [
+   "Mainly products are present at equilibrium; about two-thirds of a mole of ester forms.",
+   "Appreciable amounts of both reactants and products are present; about one-third of a mole of ester forms.",
+   "Exactly equal amounts of reactants and products are present; about one-half of a mole of ester forms."
+  ]
+ },
+ "chem18-s1.7.2": {
+  "q": "What does Kc tell you about a reaction, and what does it not tell you?",
+  "a": "Kc tells how far a reaction goes, not how fast it goes.",
+  "d": [
+   "Kc tells how fast a reaction goes, not how far it goes.",
+   "Kc tells how much heat a reaction gives out, not how fast it goes.",
+   "Kc tells how long a reaction takes to finish, not how far it goes."
+  ]
+ },
+ "chem18-s1.7.3": {
+  "q": "How does the reaction quotient Q compare with Kc in its expression and in the concentrations it uses?",
+  "a": "Q has the same expression as Kc but uses the concentrations at any moment, not necessarily at equilibrium.",
+  "d": [
+   "Q has the inverse expression of Kc but uses the concentrations at any moment, not necessarily at equilibrium.",
+   "Q has the same expression as Kc but uses only the initial concentrations at the start, before any reaction.",
+   "Q has the inverse expression of Kc but uses only the initial concentrations at the start, before any reaction."
+  ]
+ },
+ "chem18-s1.7.4": {
+  "q": "Which way does a reaction go if Q is less than Kc, and what does Q = Kc mean?",
+  "a": "It proceeds forward, to the right, until Q = Kc; Q = Kc means the mixture is at equilibrium.",
+  "d": [
+   "It proceeds in reverse, to the left, until Q = Kc; Q = Kc means the mixture is at equilibrium.",
+   "It proceeds forward, to the right, until Q = Kc; Q = Kc means the reaction has gone to completion.",
+   "It proceeds in reverse, to the left, until Q = Kc; Q = Kc means the reaction has gone to completion."
+  ]
+ },
+ "chem18-s1.7.5": {
+  "q": "For esterification with Kc = 4.0 and 0.50 mol each of acid, ethanol, ester and water, what is Q and what happens?",
+  "a": "Q = 1.0, which is less than Kc, so more ester forms.",
+  "d": [
+   "Q = 1.0, which is less than Kc, so more acid forms.",
+   "Q = 0.50, which is less than Kc, so more ester forms.",
+   "Q = 0.50, which is less than Kc, so more acid forms."
+  ]
+ },
+ "chem18-s1.7.6": {
+  "q": "How does the Q expression explain why adding a reactant shifts the equilibrium?",
+  "a": "Adding a reactant makes the denominator larger, Q falls below Kc, and the reaction proceeds forward until Q = Kc again.",
+  "d": [
+   "Adding a reactant makes the numerator larger, Q rises above Kc, and the reaction proceeds in reverse until Q = Kc again.",
+   "Adding a reactant makes the denominator larger, Q falls below Kc, and Kc is raised until Q = Kc again.",
+   "Adding a reactant makes the numerator larger, Q rises above Kc, and Kc is lowered until Q = Kc again."
+  ]
+ },
+ "chem18-s1.7.7": {
+  "q": "How is Kc for 2HI ⇌ H₂ + I₂ related to Kc for H₂ + I₂ ⇌ 2HI at the same temperature?",
+  "a": "Kc = [H₂][I₂] ÷ [HI]², which is the inverse, 1 ÷ Kc, of the other equation.",
+  "d": [
+   "Kc = [H₂][I₂] ÷ [HI]², which is the same value as Kc of the other equation.",
+   "Kc = [H₂][I₂] ÷ [HI], which is the inverse, 1 ÷ Kc, of the other equation.",
+   "Kc = [H₂][I₂] ÷ [HI], which is the same value as Kc of the other equation."
+  ]
+ },
+ "chem18-s1.7.b": {
+  "q": "What does the size of Kc tell you, and what does comparing Kc with the current mixture tell you?",
+  "a": "The size of Kc tells you where the equilibrium lies, and comparing it with the current mixture tells you which way a reaction will go.",
+  "d": [
+   "The size of Kc tells you how fast equilibrium is reached, and comparing it with the current mixture tells you which way a reaction will go.",
+   "The size of Kc tells you where the equilibrium lies, and comparing it with the current mixture tells you how long a reaction will take.",
+   "The size of Kc tells you how fast equilibrium is reached, and comparing it with the current mixture tells you how long a reaction will take."
+  ]
+ },
+ "chem18-s1.8.0": {
+  "q": "What is the first step in a Kc calculation?",
+  "a": "Write the balanced equation and the Kc expression.",
+  "d": [
+   "Convert any masses to moles using n = mass ÷ M.",
+   "Set up a table of Initial, Change and Equilibrium.",
+   "Divide each equilibrium amount by the container volume."
+  ]
+ },
+ "chem18-s1.8.1": {
+  "q": "In a Kc calculation, how are masses converted to moles, and in what units is M given?",
+  "a": "Convert any masses to moles using n = mass ÷ M, where M is the molar mass in g mol⁻¹.",
+  "d": [
+   "Convert any masses to moles using n = M ÷ mass, where M is the molar mass in g mol⁻¹.",
+   "Convert any masses to moles using n = mass ÷ M, where M is the molar mass in kg mol⁻¹.",
+   "Convert any masses to moles using n = mass × M, where M is the molar mass in g L⁻¹."
+  ]
+ },
+ "chem18-s1.8.2": {
+  "q": "What rows does the table of amounts in a Kc calculation have, and how is Change set?",
+  "a": "Initial, Change (in the ratio of the coefficients) and Equilibrium (initial + change) for every species.",
+  "d": [
+   "Initial, Change (equal for every species) and Equilibrium (initial + change) for every species.",
+   "Initial, Change (in the ratio of the coefficients) and Equilibrium (initial minus change) for every species.",
+   "Initial, Change (equal for every species) and Equilibrium (initial minus change) for every species."
+  ]
+ },
+ "chem18-s1.8.3": {
+  "q": "How do you turn equilibrium amounts into concentrations, and when can moles be used directly?",
+  "a": "Divide by the volume in litres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
+  "d": [
+   "Divide by the volume in millilitres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
+   "Divide by the volume in litres; moles can be used directly when there are more moles of product, as in PCl₅ ⇌ PCl₃ + Cl₂.",
+   "Divide by the volume in millilitres; moles can be used directly when there are fewer moles of product, as in N₂ + 3H₂ ⇌ 2NH₃."
+  ]
+ },
+ "chem18-s1.8.4": {
+  "q": "What is the final step in a Kc calculation, and to how many significant figures is the answer given?",
+  "a": "Substitute the concentrations into the Kc expression and calculate; give the answer to 3 significant figures.",
+  "d": [
+   "Substitute the initial concentrations into the Kc expression and calculate; give the answer to 3 significant figures.",
+   "Substitute the concentrations into the Kc expression and calculate; give the answer to 2 significant figures.",
+   "Substitute the initial concentrations into the Kc expression and calculate; give the answer to 2 significant figures."
+  ]
+ },
+ "chem18-s1.8.5": {
+  "q": "How do you find equilibrium amounts when Kc is given?",
+  "a": "Let x be the amount that reacts, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x.",
+  "d": [
+   "Let x be the starting amount of a reactant, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x.",
+   "Let x be the amount that reacts, write each starting amount in terms of x, substitute into the Kc expression and solve for x.",
+   "Let x be the volume of the flask in litres, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x."
+  ]
+ },
+ "chem18-s1.8.6": {
+  "q": "How do you solve for x when both sides are perfect squares, and when they are not?",
+  "a": "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
+  "d": [
+   "Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
+   "Take the square root of both sides; otherwise rearrange into a cubic and use the cubic formula to solve for x.",
+   "Square both sides; otherwise rearrange into a cubic and use the cubic formula to solve for x."
+  ]
+ },
+ "chem18-s1.8.7": {
+  "q": "Which root of the quadratic should you choose, and what limit does that put on x?",
+  "a": "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the starting amount of a reactant.",
+  "d": [
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x must be larger than the starting amount of a reactant.",
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the equilibrium amount of a product.",
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the volume of the flask in litres."
+  ]
+ },
+ "chem18-s1.8.b": {
+  "q": "The routine for Kc calculations is the same every time. Working through which kind of table keeps the steps in order?",
+  "a": "Working through a table of amounts keeps the steps in order.",
+  "d": [
+   "Working through a table of masses keeps the steps in order.",
+   "Working through a table of volumes keeps the steps in order.",
+   "Working through a table of concentrations keeps the steps in order."
+  ]
+ },
+ "chem18-s1.9.0": {
+  "q": "For H₂(g) + I₂(g) ⇌ 2HI(g) in a 2.00 L flask, what equilibrium amounts of H₂, I₂ and HI are given?",
+  "a": "0.100 mol H₂, 0.150 mol I₂ and 0.840 mol HI.",
+  "d": [
+   "0.150 mol H₂, 0.150 mol I₂ and 0.480 mol HI.",
+   "0.100 mol H₂, 0.250 mol I₂ and 0.480 mol HI.",
+   "0.150 mol H₂, 0.250 mol I₂ and 0.840 mol HI."
+  ]
+ }
 }

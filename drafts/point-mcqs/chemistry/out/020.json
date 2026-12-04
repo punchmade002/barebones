@@ -12,9 +12,9 @@
   "q": "Even when colliding molecules have enough energy, what does collision theory say about their orientation?",
   "a": "A collision is effective only if the reacting parts of the molecules face each other.",
   "d": [
-   "A collision is effective only if the molecules strike each other at equal speeds.",
-   "A collision is effective only if the heaviest atoms of the molecules face each other.",
-   "A collision is effective only if the molecules have the same mass as each other."
+   "A collision is effective only if the molecules are moving in the same direction.",
+   "A collision is effective only if the molecules strike each other at a right angle.",
+   "A collision is effective only if the heaviest atoms of the molecules face each other."
   ]
  },
  "chem17-s1.14.1": {
@@ -30,9 +30,9 @@
   "q": "What is a catalyst poison, and what happens to the catalyst?",
   "a": "A catalyst poison binds strongly to the active sites and blocks them, so the catalyst stops working.",
   "d": [
-   "A catalyst poison binds strongly to the active sites and blocks them, so the catalyst is used up.",
    "A catalyst poison binds strongly to the reactant molecules and blocks them, so the catalyst stops working.",
-   "A catalyst poison binds strongly to the reactant molecules and blocks them, so the catalyst is used up."
+   "A catalyst poison binds weakly to the active sites and blocks them, so the catalyst stops working.",
+   "A catalyst poison binds strongly to the active sites and speeds them up, so the catalyst works faster."
   ]
  },
  "chem17-s1.14.6": {
@@ -45,12 +45,12 @@
   ]
  },
  "chem17-s1.14.b": {
-  "q": "Which three things does the simple collision theory leave out that explain why real reactions behave differently?",
-  "a": "Orientation of collisions, surfaces that become full, and poisoned catalysts.",
+  "q": "Apart from orientation and surfaces that become full, what else does the simple collision theory leave out?",
+  "a": "Poisoned catalysts.",
   "d": [
-   "Orientation of collisions, rising temperature, and activation energy.",
-   "Collision frequency, surfaces that become full, and activation energy.",
-   "Collision frequency, rising temperature, and poisoned catalysts."
+   "Rising temperature.",
+   "Activation energy.",
+   "Gas pressure changes."
   ]
  },
  "chem18-s1.0.0": {
@@ -93,13 +93,13 @@
   "q": "How do hydrogen and iodine gases react, and what is HI?",
   "a": "They react reversibly, H₂(g) + I₂(g) ⇌ 2HI(g), where HI is hydrogen iodide gas.",
   "d": [
-   "They react reversibly, H₂(g) + I₂(g) ⇌ 2HI(g), where HI is hydroiodic acid.",
+   "They react reversibly, H₂(g) + I₂(g) ⇌ 2HI(g), where HI is hydrogen iodate gas.",
    "They react to completion, H₂(g) + I₂(g) → 2HI(g), where HI is hydrogen iodide gas.",
-   "They react to completion, H₂(g) + I₂(g) → 2HI(g), where HI is hydroiodic acid."
+   "They react to completion, H₂(g) + I₂(g) → 2HI(g), where HI is hydrogen iodate gas."
   ]
  },
  "chem18-s1.0.5": {
-  "q": "What is the reaction of an acid with an alcohol to make an ester and water called, and is it reversible?",
+  "q": "CH₃COOH reacts with C₂H₅OH. What is this reaction called, and is it reversible?",
   "a": "Esterification, which is reversible: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
   "d": [
    "Esterification, which goes to completion: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O.",
@@ -108,12 +108,12 @@
   ]
  },
  "chem18-s1.0.6": {
-  "q": "In 2NO₂(g) ⇌ N₂O₄(g), what colour is each gas, and what does the colour of the mixture show?",
-  "a": "NO₂ is brown and N₂O₄ is colourless, so the colour shows how far the reaction has moved.",
+  "q": "In 2NO₂(g) ⇌ N₂O₄(g), the colour of the mixture shows how far the reaction has moved. What colour is each gas?",
+  "a": "NO₂ is brown and N₂O₄ is colourless.",
   "d": [
-   "NO₂ is brown and N₂O₄ is colourless, so the colour shows the temperature of the mixture.",
-   "NO₂ is colourless and N₂O₄ is brown, so the colour shows how far the reaction has moved.",
-   "NO₂ is colourless and N₂O₄ is brown, so the colour shows the temperature of the mixture."
+   "NO₂ is colourless and N₂O₄ is brown.",
+   "NO₂ is brown and N₂O₄ is brown.",
+   "NO₂ is colourless and N₂O₄ is colourless."
   ]
  },
  "chem18-s1.0.7": {
@@ -135,12 +135,12 @@
   ]
  },
  "chem18-s1.1.0": {
-  "q": "How is chemical equilibrium defined in terms of the rates of the forward and reverse reactions?",
+  "q": "How is chemical equilibrium defined?",
   "a": "A state of dynamic balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
   "d": [
-   "A state of dynamic balance in which the rates of the forward and reverse reactions both fall to zero.",
    "A state of static balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
-   "A state of static balance in which the rates of the forward and reverse reactions both fall to zero."
+   "A state of dynamic balance in which the concentrations of the reactants and products are equal.",
+   "A state of static balance in which the concentrations of the reactants and products are equal."
   ]
  },
  "chem18-s1.1.1": {
@@ -192,9 +192,9 @@
   "q": "What happens to a reversible reaction in a sealed container, and how do the two reaction rates compare?",
   "a": "The mixture settles into a balance in which both reactions continue and their rates are equal.",
   "d": [
-   "The mixture settles into a balance in which both reactions continue and their concentrations are equal.",
+   "The mixture settles into a balance in which both reactions continue and their rates are not equal.",
    "The mixture settles into a balance in which both reactions stop and their rates are equal.",
-   "The mixture settles into a balance in which both reactions stop and their concentrations are equal."
+   "The mixture settles into a balance in which both reactions stop and their rates are not equal."
   ]
  },
  "chem18-s1.2.0": {
@@ -216,12 +216,12 @@
   ]
  },
  "chem18-s1.2.2": {
-  "q": "Calcium carbonate is heated in an open container. What happens to the CO₂ and the reverse reaction, and what is the result?",
-  "a": "The CO₂ escapes, so the reverse reaction cannot happen and the calcium carbonate decomposes completely.",
+  "q": "Calcium carbonate is heated in an open container, so the CO₂ escapes. What happens to the reverse reaction, and what is the result?",
+  "a": "The reverse reaction cannot happen, so the calcium carbonate decomposes completely.",
   "d": [
-   "The CO₂ escapes, so the reverse reaction cannot happen and the calcium carbonate reaches equilibrium.",
-   "The CO₂ builds up, so the reverse reaction speeds up and the calcium carbonate decomposes completely.",
-   "The CO₂ builds up, so the reverse reaction speeds up and the calcium carbonate reaches equilibrium."
+   "The reverse reaction is faster, so the calcium carbonate reaches equilibrium.",
+   "The reverse reaction is slowed down, so the calcium carbonate reaches equilibrium.",
+   "The reverse reaction cannot happen, so the calcium carbonate decomposes partly."
   ]
  }
 }

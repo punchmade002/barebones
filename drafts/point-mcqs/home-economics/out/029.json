@@ -1,107 +1,197 @@
 {
-"hom-meal-planning-s1.1.0": {"q": "How does nutritional awareness shape food choices, and what does low awareness lead to?",
- "a": "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products; low awareness leads to poorer choices.",
- "d": ["Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products; low awareness has little effect on what people buy.",
-       "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products; low awareness leads to poorer choices.",
-       "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products; low awareness has little effect on what people buy."]},
-"hom-meal-planning-s1.1.4": {"q": "How does having a higher income affect food choices?",
- "a": "Income sets the budget, so people with more money buy expensive foods more often, eat out and meet foreign foods on holidays.",
- "d": ["Income sets the budget, so people with more money buy expensive foods more often, eat at home and rely on seasonal local produce.",
-       "Income sets the budget, so people with more money buy own brands and special offers more often, eat out and meet foreign foods on holidays.",
-       "Income sets the budget, so people with more money buy own brands and special offers more often, eat at home and rely on seasonal local produce."]},
-"hom-meal-planning-s1.1.5": {"q": "What do people on low incomes tend to buy, including which protein foods?",
- "a": "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as pulses, eggs and tinned fish.",
- "d": ["They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as steak, fresh salmon and lamb.",
-       "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as pulses, eggs and tinned fish.",
-       "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as steak, fresh salmon and lamb."]},
-"hom-meal-planning-s1.1.b": {"skip": true},
-"hom-meal-planning-s1.2.0": {"q": "How do lack of time or cooking skill affect food choices, and what do busy households choose?",
- "a": "Lack of time or cooking skill increases the use of ready meals and takeaways, so busy households choose food that is quick to prepare.",
- "d": ["Lack of time or cooking skill increases home baking and fresh seasonal cooking, so busy households choose food made from scratch.",
-       "Lack of storage space or kitchen equipment increases the use of ready meals and takeaways, so busy households choose food that is quick to prepare.",
-       "Lack of storage space or kitchen equipment increases home baking and fresh seasonal cooking, so busy households choose food made from scratch."]},
-"hom-meal-planning-s1.2.1": {"q": "What does eating food away from home cover, and why are more people doing it?",
- "a": "It covers restaurants, cafés, hotels, takeaways, delicatessens and pub food, because people have more money and choice, less time and less cooking skill.",
- "d": ["It covers restaurants, cafés, hotels, takeaways, delicatessens and pub food, because people have less money and choice, more time and more cooking skill.",
-       "It covers restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets, because people have more money and choice, less time and less cooking skill.",
-       "It covers restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets, because people have less money and choice, more time and more cooking skill."]},
-"hom-meal-planning-s1.2.2": {"q": "What do people choose for health and wellbeing, and which factor is this an example of?",
- "a": "People choose less fat, salt and sugar and more fibre for health reasons, which is an example of nutritional awareness at work.",
- "d": ["People choose less fat, salt and sugar and more fibre for health reasons, which is an example of health status at work.",
-       "People choose less salt and sugar and more protein and calcium for health reasons, which is an example of nutritional awareness at work.",
-       "People choose less salt and sugar and more protein and calcium for health reasons, which is an example of health status at work."]},
-"hom-meal-planning-s1.2.3": {"q": "Why do people choose foods under responsible living, and what do these choices reflect?",
- "a": "Ethical and environmental reasons, such as organic, Fairtrade, local and seasonal foods and less food waste; these choices reflect personal values and culture.",
- "d": ["Ethical and environmental reasons, such as organic, Fairtrade, local and seasonal foods and less food waste; these choices reflect income and food availability.",
-       "Cost and time reasons, such as own-brand, frozen and special-offer foods and less food preparation; these choices reflect personal values and culture.",
-       "Cost and time reasons, such as own-brand, frozen and special-offer foods and less food preparation; these choices reflect income and food availability."]},
-"hom-meal-planning-s1.2.b": {"skip": true},
-"hom-meal-planning-s1.3.2": {"q": "How have eating out, takeaways and fast food changed in Ireland, and what does eating away from home cover?",
- "a": "They have increased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, delicatessens and pubs.",
- "d": ["They have decreased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, delicatessens and pubs.",
-       "They have increased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets.",
-       "They have decreased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets."]},
-"hom-meal-planning-s1.3.4": {"q": "What has introduced new cuisines to Irish diets, and what is an example of what it brought?",
- "a": "Foreign holidays, television, the internet, travel, immigration and food bloggers, bringing in new ingredients such as ethnic cuisines.",
- "d": ["Foreign holidays, television, the internet, travel, immigration and food bloggers, bringing in new ingredients such as ready meals.",
-       "Wartime rationing, farm subsidies, school meals, local shops, price rises and fixed menus, bringing in new ingredients such as ethnic cuisines.",
-       "Wartime rationing, farm subsidies, school meals, local shops, price rises and fixed menus, bringing in new ingredients such as ready meals."]},
-"hom-meal-planning-s1.3.7": {"q": "Which two eating trends are recent in Ireland, and what do they reflect?",
- "a": "Intermittent fasting and plant-based eating, reflecting people's interest in health.",
- "d": ["Intermittent fasting and plant-based eating, reflecting people's lack of time to cook.",
-       "Home baking and family dinners, reflecting people's interest in health.",
-       "Home baking and family dinners, reflecting people's lack of time to cook."]},
-"hom-meal-planning-s1.3.b": {"skip": true},
-"hom-meal-planning-s1.4.1": {"q": "Besides nutrition, cost, allergies and processing, what else do parents weigh up when choosing food for a pre-school child?",
- "a": "Portion size suited to a small child, ease of handling, packaging and labelling, and family habits.",
- "d": ["Portion size suited to a small child, advertising and social media, and pocket money.",
-       "Portion size suited to an average adult, ease of handling, packaging and labelling, and pocket money.",
-       "Portion size suited to an average adult, advertising and social media, and family habits."]},
-"hom-meal-planning-s1.4.2": {"q": "How do young children often react to new foods, and what is this reluctance called?",
- "a": "They often refuse them at first and may need the food offered many times; this reluctance is called food neophobia.",
- "d": ["They often refuse them at first and may need the food offered once or twice; this reluctance is called food neophobia.",
-       "They often refuse them at first and may need the food offered many times; this reluctance is called food intolerance.",
-       "They often refuse them at first and may need the food offered once or twice; this reluctance is called food intolerance."]},
-"hom-meal-planning-s1.4.3": {"q": "What encourages pre-school children to try new foods, and why does it work?",
- "a": "Involving them in preparation and presenting food attractively, because the food becomes familiar and appealing.",
- "d": ["Involving them in preparation and presenting food attractively, because the food becomes quicker and cheaper to prepare.",
-       "Offering a reward for eating and serving large portions, because the food becomes familiar and appealing.",
-       "Offering a reward for eating and serving large portions, because the food becomes quicker and cheaper to prepare."]},
-"hom-meal-planning-s1.4.b": {"skip": true},
-"hom-meal-planning-s1.5.1": {"q": "Where does teenagers' own money come from, and what does it give them?",
- "a": "Pocket money or part-time work, which gives them the buying power to choose for themselves.",
- "d": ["Pocket money or part-time work, which gives them the skills to cook for themselves.",
-       "A school grant or family allowance, which gives them the buying power to choose for themselves.",
-       "A school grant or family allowance, which gives them the skills to cook for themselves."]},
-"hom-meal-planning-s1.5.2": {"q": "Besides peers, advertising, money and independence, which three things also play a part in teenagers' food choices?",
- "a": "Body image, convenience and busy lives.",
- "d": ["Body image, supermarket distance and school canteens.",
-       "Family size, convenience and school canteens.",
-       "Family size, supermarket distance and busy lives."]},
-"hom-meal-planning-s1.5.3": {"q": "What kinds of foods do many teenagers prefer, and why?",
- "a": "Fatty, salty and sugary foods, which they have often been exposed to since early childhood.",
- "d": ["Fatty, salty and sugary foods, which they have mainly met through friends since secondary school.",
-       "Low-fat, high-fibre and low-sugar foods, which they have often been exposed to since early childhood.",
-       "Low-fat, high-fibre and low-sugar foods, which they have mainly met through friends since secondary school."]},
-"hom-meal-planning-s1.5.5": {"q": "How do culture and religion affect young people's food choices?",
- "a": "Through foods linked with cultures and religious restrictions, plus travel, television, immigration and multicultural influences.",
- "d": ["Through foods linked with cultures and religious restrictions, plus pocket money, part-time work, peer groups and social media.",
-       "Through food ranges set by school canteens and vending machines, plus travel, television, immigration and multicultural influences.",
-       "Through food ranges set by school canteens and vending machines, plus pocket money, part-time work, peer groups and social media."]},
-"hom-meal-planning-s1.5.b": {"skip": true},
-"hom-meal-planning-s1.6.0": {"q": "What do the food choices of post-primary students depend on?",
- "a": "Personal preference, cost, nutritional awareness, advertising and peers.",
- "d": ["Personal preference, cost, religious restrictions, television and travel.",
-       "Parental choice, availability, nutritional awareness, television and travel.",
-       "Parental choice, availability, religious restrictions, advertising and peers."]},
-"hom-meal-planning-s1.6.1": {"q": "Besides taste, cost and peers, which health and lifestyle factors also affect students' food choices?",
- "a": "Health status and allergies, and activity level.",
- "d": ["Health status and allergies, and family size.",
-       "Marketing and brand loyalty, and activity level.",
-       "Marketing and brand loyalty, and family size."]},
-"hom-meal-planning-s1.6.3": {"q": "What limits students living away or on a budget, and what foods do they tend to choose?",
- "a": "Limited time, money and cooking skill, so they tend to choose quick, cheap foods.",
- "d": ["Limited time, money and cooking skill, so they tend to choose fresh, seasonal foods.",
-       "Pressure from peers, advertising and allergies, so they tend to choose quick, cheap foods.",
-       "Pressure from peers, advertising and allergies, so they tend to choose fresh, seasonal foods."]}
+ "hom-meal-planning-s1.1.0": {
+  "q": "Low awareness of nutrition leads to poorer choices. Which knowledge steers people, and towards which products?",
+  "a": "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products.",
+  "d": [
+   "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products.",
+   "Knowledge of healthy eating guidelines and food labels steers people to higher-fat, higher-sugar, lower-fibre products.",
+   "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, higher-sugar, lower-fibre products."
+  ]
+ },
+ "hom-meal-planning-s1.1.4": {
+  "q": "How does having a higher income affect food choices?",
+  "a": "Income sets the budget, so people with more money buy expensive foods more often, eat out and meet foreign foods on holidays.",
+  "d": [
+   "Income sets the budget, so people with more money buy own brands and special offers more often, eat out and meet foreign foods on holidays.",
+   "Income sets the budget, so people with more money buy expensive foods more often, eat at home and meet foreign foods on holidays.",
+   "Income sets the budget, so people with more money buy own brands and special offers more often, eat at home and meet foreign foods on holidays."
+  ]
+ },
+ "hom-meal-planning-s1.1.5": {
+  "q": "What do people on low incomes tend to buy, including which protein foods?",
+  "a": "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as pulses, eggs and tinned fish.",
+  "d": [
+   "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as chicken, cheese and fresh fish.",
+   "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as pulses, eggs and tinned fish.",
+   "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as chicken, cheese and fresh fish."
+  ]
+ },
+ "hom-meal-planning-s1.1.b": {
+  "skip": true
+ },
+ "hom-meal-planning-s1.2.0": {
+  "q": "How do lack of time or cooking skill affect food choices, and what do busy households choose?",
+  "a": "Lack of time or cooking skill increases the use of ready meals and takeaways, so busy households choose food that is quick to prepare.",
+  "d": [
+   "Lack of time or cooking skill reduces the use of ready meals and takeaways, so busy households choose food that takes longer to prepare.",
+   "Lack of time or cooking skill increases the use of home baking and fresh seasonal cooking, so busy households choose food made from scratch.",
+   "Lack of time or cooking skill reduces the use of ready meals and takeaways, so busy households choose food made from scratch."
+  ]
+ },
+ "hom-meal-planning-s1.2.1": {
+  "q": "Eating food away from home covers restaurants, cafés, hotels, takeaways, delicatessens and pub food. Why are more people doing it?",
+  "a": "Because they have more money and choice, less time and less cooking skill.",
+  "d": [
+   "Because they have less money and choice, more time and more cooking skill.",
+   "Because they have more money and choice, more time and more cooking skill.",
+   "Because they have less money and choice, less time and less cooking skill."
+  ]
+ },
+ "hom-meal-planning-s1.2.2": {
+  "q": "People choose less fat, salt and sugar and more fibre for health reasons. Which influence on food choice is this an example of?",
+  "a": "It is an example of nutritional awareness at work.",
+  "d": [
+   "It is an example of food availability at work.",
+   "It is an example of eating patterns at work.",
+   "It is an example of personal values at work."
+  ]
+ },
+ "hom-meal-planning-s1.2.3": {
+  "q": "Why do people choose foods under responsible living, and what do these choices reflect?",
+  "a": "Ethical and environmental reasons, such as organic, Fairtrade, local and seasonal foods and less food waste; these choices reflect personal values and culture.",
+  "d": [
+   "Ethical and environmental reasons, such as organic, Fairtrade, local and seasonal foods and less food waste; these choices reflect income and food availability.",
+   "Cost and time reasons, such as own-brand, frozen and special-offer foods and less food preparation; these choices reflect personal values and culture.",
+   "Cost and time reasons, such as own-brand, frozen and special-offer foods and less food preparation; these choices reflect income and food availability."
+  ]
+ },
+ "hom-meal-planning-s1.2.b": {
+  "skip": true
+ },
+ "hom-meal-planning-s1.3.2": {
+  "q": "How have eating out, takeaways and fast food changed in Ireland, and what does eating away from home cover?",
+  "a": "They have increased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, delicatessens and pubs.",
+  "d": [
+   "They have decreased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, delicatessens and pubs.",
+   "They have increased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets.",
+   "They have decreased, as has eating on the go, covering restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets."
+  ]
+ },
+ "hom-meal-planning-s1.3.4": {
+  "q": "What has introduced new cuisines to Irish diets, and what is an example of what it brought?",
+  "a": "Foreign holidays, television, the internet, travel, immigration and food bloggers, bringing in new ingredients such as ethnic cuisines.",
+  "d": [
+   "Foreign holidays, television, the internet, travel, immigration and food bloggers, bringing in new ingredients such as ready meals.",
+   "Wartime rationing, farm subsidies, school meals, local shops, price rises and fixed menus, bringing in new ingredients such as ethnic cuisines.",
+   "Wartime rationing, farm subsidies, school meals, local shops, price rises and fixed menus, bringing in new ingredients such as ready meals."
+  ]
+ },
+ "hom-meal-planning-s1.3.7": {
+  "q": "Which two eating trends are recent in Ireland, and what do they reflect?",
+  "a": "Intermittent fasting and plant-based eating, reflecting people's interest in health.",
+  "d": [
+   "Intermittent fasting and plant-based eating, reflecting people's interest in body image.",
+   "Home baking and family dinners, reflecting people's interest in health.",
+   "Home baking and family dinners, reflecting people's interest in body image."
+  ]
+ },
+ "hom-meal-planning-s1.3.b": {
+  "skip": true
+ },
+ "hom-meal-planning-s1.4.1": {
+  "q": "Besides nutrition, cost, allergies, processing and a portion size suited to a small child, what else do parents weigh up when choosing food for a pre-school child?",
+  "a": "Ease of handling, packaging and labelling, and family habits.",
+  "d": [
+   "Advertising and social media, pocket money and brand loyalty.",
+   "Peer pressure and teenage independence, and pocket money choices.",
+   "Price promotions and loyalty cards, and eating out at restaurants."
+  ]
+ },
+ "hom-meal-planning-s1.4.2": {
+  "q": "How do young children often react to new foods, and what is this reluctance called?",
+  "a": "They often refuse them at first and may need the food offered many times; this reluctance is called food neophobia.",
+  "d": [
+   "They often refuse them at first and may need the food offered once or twice; this reluctance is called food neophobia.",
+   "They often refuse them at first and may need the food offered many times; this reluctance is called food intolerance.",
+   "They often refuse them at first and may need the food offered once or twice; this reluctance is called food intolerance."
+  ]
+ },
+ "hom-meal-planning-s1.4.3": {
+  "q": "What encourages pre-school children to try new foods, and why does it work?",
+  "a": "Involving them in preparation and presenting food attractively, because the food becomes familiar and appealing.",
+  "d": [
+   "Involving them in preparation and presenting food attractively, because the food becomes quicker and cheaper to prepare.",
+   "Offering a reward for eating and serving large portions, because the food becomes familiar and appealing.",
+   "Offering a reward for eating and serving large portions, because the food becomes quicker and cheaper to prepare."
+  ]
+ },
+ "hom-meal-planning-s1.4.b": {
+  "skip": true
+ },
+ "hom-meal-planning-s1.5.1": {
+  "q": "Where does teenagers' own money come from, and what does it give them?",
+  "a": "Pocket money or part-time work, which gives them the buying power to choose for themselves.",
+  "d": [
+   "Pocket money or part-time work, which gives them the skills to cook for themselves.",
+   "A school grant or family allowance, which gives them the buying power to choose for themselves.",
+   "A school grant or family allowance, which gives them the skills to cook for themselves."
+  ]
+ },
+ "hom-meal-planning-s1.5.2": {
+  "q": "Besides peers, advertising, money and independence, which three things also play a part in teenagers' food choices?",
+  "a": "Body image, convenience and busy lives.",
+  "d": [
+   "Body image, supermarket distance and school canteens.",
+   "Family size, convenience and school canteens.",
+   "Family size, supermarket distance and busy lives."
+  ]
+ },
+ "hom-meal-planning-s1.5.3": {
+  "q": "What kinds of foods do many teenagers prefer, and why?",
+  "a": "Fatty, salty and sugary foods, which they have often been exposed to since early childhood.",
+  "d": [
+   "Fatty, salty and sugary foods, which they have mainly met through friends since secondary school.",
+   "Low-fat, high-fibre and low-sugar foods, which they have often been exposed to since early childhood.",
+   "Low-fat, high-fibre and low-sugar foods, which they have mainly met through friends since secondary school."
+  ]
+ },
+ "hom-meal-planning-s1.5.5": {
+  "q": "How do culture and religion affect young people's food choices?",
+  "a": "Through foods linked with cultures and religious restrictions, plus travel, television, immigration and multicultural influences.",
+  "d": [
+   "Through foods linked with cultures and religious restrictions, plus pocket money, part-time work, peer groups and social media.",
+   "Through foods linked with diet trends and body image, plus travel, television, immigration and multicultural influences.",
+   "Through foods linked with diet trends and body image, plus pocket money, part-time work, peer groups and social media."
+  ]
+ },
+ "hom-meal-planning-s1.5.b": {
+  "skip": true
+ },
+ "hom-meal-planning-s1.6.0": {
+  "q": "What do the food choices of post-primary students depend on?",
+  "a": "Personal preference, cost, nutritional awareness, advertising and peers.",
+  "d": [
+   "Parental choice, cost, nutritional awareness, advertising and peers.",
+   "Personal preference, cost, family size, advertising and peers.",
+   "Parental choice, cost, family size, advertising and peers."
+  ]
+ },
+ "hom-meal-planning-s1.6.1": {
+  "q": "Besides taste, cost and peers, which other factors also affect students' food choices?",
+  "a": "Health status and allergies, and activity level.",
+  "d": [
+   "Parental choice and family size, and shop layout.",
+   "Brand loyalty and shop layout, and family size.",
+   "Parental choice and brand loyalty, and family size."
+  ]
+ },
+ "hom-meal-planning-s1.6.3": {
+  "q": "What limits students living away or on a budget, so that they tend to choose quick, cheap foods?",
+  "a": "Limited time, money and cooking skill.",
+  "d": [
+   "Pressure from peers, advertising and allergies.",
+   "Strict parental rules and fixed school hours.",
+   "Peer pressure, advertising and parental choice."
+  ]
+ }
 }

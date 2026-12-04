@@ -1,20 +1,20 @@
 {
  "econ2-s2.6.3": {
-  "q": "What do aggregate demand and aggregate supply measure, and at what price level?",
+  "q": "What do aggregate demand and aggregate supply measure, and at what prices?",
   "a": "Total demand for all goods and services and the total output firms supply, at the general price level.",
   "d": [
+   "Total demand for all goods and services and the total output firms supply, at the price of one good.",
    "Total demand for one industry's goods and the total output its firms supply, at the general price level.",
-   "Total demand for all goods and services and the total output firms supply, at the price of the best-selling good.",
-   "Total demand for one industry's goods and the total output its firms supply, at the price of the best-selling good."
+   "Total demand for one industry's goods and the total output its firms supply, at the price of one good."
   ]
  },
  "econ2-s2.6.4": {
   "q": "How do macro results relate to micro decisions, and what are rising prices in many markets together called?",
   "a": "Macro results are made up of many micro decisions, and rising prices in many markets together are inflation.",
   "d": [
-   "Macro results are made up of many micro decisions, and rising prices in many markets together are economic growth.",
+   "Macro results are made up of many micro decisions, and rising prices in many markets together are unemployment.",
    "Micro results are made up of many macro decisions, and rising prices in many markets together are inflation.",
-   "Micro results are made up of many macro decisions, and rising prices in many markets together are economic growth."
+   "Micro results are made up of many macro decisions, and rising prices in many markets together are unemployment."
   ]
  },
  "econ2-s2.6.5": {
@@ -22,8 +22,8 @@
   "a": "Micro: why the price of strawberries has risen. Macro: what causes inflation across the economy.",
   "d": [
    "Micro: why the price of strawberries has risen. Macro: how many workers a bakery should employ.",
-   "Micro: what causes inflation across the economy. Macro: how a government deficit affects national debt.",
-   "Micro: what causes inflation across the economy. Macro: how many workers a bakery should employ."
+   "Micro: how a government deficit affects national debt. Macro: what causes inflation across the economy.",
+   "Micro: how a government deficit affects national debt. Macro: how many workers a bakery should employ."
   ]
  },
  "econ2-s2.6.b": {
@@ -36,12 +36,12 @@
   ]
  },
  "econ2-s2.7.0": {
-  "q": "Which list gives the macro aims?",
-  "a": "Economic growth, high employment, stable prices, sustainable public finances, a fairer distribution of income and a healthy balance of trade.",
+  "q": "The macro aims are economic growth, high employment, sustainable public finances, a fairer distribution of income and a healthy balance of trade. Which aim about prices completes the list?",
+  "a": "Stable prices.",
   "d": [
-   "Economic growth, high employment, stable prices, a permanent budget surplus, an equal distribution of income and a healthy balance of trade.",
-   "Economic growth, high employment, falling prices, sustainable public finances, an equal distribution of income and a healthy balance of trade.",
-   "Economic growth, high employment, falling prices, a permanent budget surplus, a fairer distribution of income and a healthy balance of trade."
+   "Rising prices.",
+   "Falling prices.",
+   "Volatile prices."
   ]
  },
  "econ2-s2.7.1": {
@@ -69,9 +69,9 @@
   "q": "How is demand defined, and what does ceteris paribus hold constant in it?",
   "a": "The quantity consumers are willing and able to buy at each price in a given period, with every other influence held constant.",
   "d": [
-   "The quantity consumers are willing and able to buy at each price in a given period, with only income allowed to change.",
    "The quantity consumers would like to buy at each price in a given period, with every other influence held constant.",
-   "The quantity consumers would like to buy at each price in a given period, with only income allowed to change."
+   "The quantity consumers are willing and able to buy at each price in a given period, with income held constant and other influences free to vary.",
+   "The quantity consumers would like to buy at each price in a given period, with income held constant and other influences free to vary."
   ]
  },
  "econ4-s1.0.4": {
@@ -87,9 +87,9 @@
   "q": "What is a demand schedule, and how does it relate to the demand curve?",
   "a": "A table of prices and the quantity demanded at each; the demand curve is the graph of that schedule.",
   "d": [
-   "A table of prices and the quantity supplied at each; the demand curve is the graph of that schedule.",
+   "A table of prices and the total revenue at each; the demand curve is the graph of that schedule.",
    "A table of prices and the quantity demanded at each; the demand curve is a second table of that schedule.",
-   "A table of prices and the quantity supplied at each; the demand curve is a second table of that schedule."
+   "A table of prices and the total revenue at each; the demand curve is a second table of that schedule."
   ]
  },
  "econ4-s1.2.0": {
@@ -111,25 +111,25 @@
   ]
  },
  "econ4-s1.3.2": {
-  "q": "In a surplus, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
-  "a": "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
+  "q": "In a surplus, price is above equilibrium, quantity supplied exceeds quantity demanded, and unsold stock builds up. How do sellers react?",
+  "a": "Sellers cut prices to sell the unsold stock.",
   "d": [
-   "At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
-   "At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices.",
-   "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices."
+   "Sellers cut production to reduce the unsold stock.",
+   "Sellers hold prices steady to wait for buyers.",
+   "Sellers order more stock to meet the demand."
   ]
  },
  "econ4-s1.3.3": {
-  "q": "In a shortage, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
-  "a": "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
+  "q": "In a shortage, price is below equilibrium, quantity demanded exceeds quantity supplied, and buyers compete for the limited stock. How do sellers react?",
+  "a": "Sellers raise prices to ration the limited stock.",
   "d": [
-   "At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
-   "At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices.",
-   "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices."
+   "Sellers cut production to share out the limited stock.",
+   "Sellers hold prices steady to wait for more buyers.",
+   "Sellers order less stock to meet the demand."
   ]
  },
  "econ4-s1.4.0": {
-  "q": "In the sample schedule, how do quantity demanded and quantity supplied change as price rises from €2 to €10?",
+  "q": "Sample data: price (€) 2, 4, 6, 8, 10; quantity demanded 100, 80, 60, 40, 20; quantity supplied 20, 40, 60, 80, 100. In this schedule, how do quantity demanded and quantity supplied change as price rises from €2 to €10?",
   "a": "Quantity demanded falls from 100 to 20, while quantity supplied rises from 20 to 100.",
   "d": [
    "Quantity demanded rises from 20 to 100, while quantity supplied rises from 20 to 100.",
@@ -138,16 +138,16 @@
   ]
  },
  "econ4-s1.4.1": {
-  "q": "In the sample schedule, what are the equilibrium price and quantity, and why?",
+  "q": "Sample data: price (€) 2, 4, 6, 8, 10; quantity demanded 100, 80, 60, 40, 20; quantity supplied 20, 40, 60, 80, 100. In this schedule, what are the equilibrium price and quantity, and why?",
   "a": "€6 and 60, because that is the only price where quantity demanded equals quantity supplied.",
   "d": [
-   "€6 and 60, because that is the price where quantity demanded is at its highest.",
-   "€4 and 80, because that is the only price where quantity demanded equals quantity supplied.",
-   "€4 and 80, because that is the price where quantity demanded is at its highest."
+   "€2 and 100, because that is the price where quantity demanded is at its highest.",
+   "€10 and 20, because that is the price where quantity demanded is at its lowest.",
+   "€10 and 100, because that is the price where quantity supplied is at its highest."
   ]
  },
  "econ4-s1.4.4": {
-  "q": "Which equations lie behind the sample figures, and what price results from setting them equal?",
+  "q": "Sample data: price (€) 2, 4, 6, 8, 10; quantity demanded 100, 80, 60, 40, 20; quantity supplied 20, 40, 60, 80, 100. Which equations lie behind these figures, and what price results from setting them equal?",
   "a": "Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6.",
   "d": [
    "Qd = 120 − 20P and Qs = 10P. Setting them equal gives 120 − 20P = 10P, so P = 4.",
@@ -156,21 +156,21 @@
   ]
  },
  "econ4-s1.7.1": {
-  "q": "Why does the market get goods with externalities wrong, and what happens to goods with harmful and with beneficial side effects?",
-  "a": "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are under-produced.",
+  "q": "Price reflects only private costs and benefits, so what happens to goods with harmful side effects, such as pollution, and to goods with beneficial side effects?",
+  "a": "Those with harmful side effects are over-produced and those with beneficial side effects are under-produced.",
   "d": [
-   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are over-produced.",
-   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are under-produced.",
-   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are over-produced."
+   "Those with harmful side effects are over-produced and those with beneficial side effects are over-produced.",
+   "Those with harmful side effects are under-produced and those with beneficial side effects are under-produced.",
+   "Those with harmful side effects are under-produced and those with beneficial side effects are over-produced."
   ]
  },
  "econ4-s1.7.3": {
-  "q": "Why are merit goods such as education and vaccination under-consumed, and how are demerit goods consumed?",
-  "a": "People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
+  "q": "Merit goods such as education and vaccination are under-consumed. Why does this happen, and how are demerit goods consumed?",
+  "a": "People undervalue the benefit, while demerit goods are over-consumed.",
   "d": [
-   "People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed.",
-   "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
-   "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed."
+   "People undervalue the benefit, while demerit goods are under-consumed.",
+   "People cannot exclude others from the benefit, while demerit goods are over-consumed.",
+   "People cannot exclude others from the benefit, while demerit goods are under-consumed."
   ]
  },
  "econ4-s1.7.4": {
@@ -192,12 +192,12 @@
   ]
  },
  "econ4-s2.0.1": {
-  "q": "What does a change in any determinant other than own price do to the curve, and which direction is an increase?",
-  "a": "It shifts the whole curve, giving a change in demand or supply; a shift to the right, or outward, is an increase.",
+  "q": "A change in any determinant other than own price does what to the curve? A shift to the right, or outward, is an increase.",
+  "a": "It shifts the whole curve, giving a change in demand or supply.",
   "d": [
-   "It shifts the whole curve, giving a change in demand or supply; a shift to the left, or inward, is an increase.",
-   "It moves along the curve, giving a change in quantity demanded or supplied; a move to the right, or outward, is an increase.",
-   "It moves along the curve, giving a change in quantity demanded or supplied; a move to the left, or inward, is an increase."
+   "It moves along the curve, giving a change in quantity demanded or supplied.",
+   "It rotates the whole curve, giving a change in demand or supply.",
+   "It leaves the curve unchanged, giving a change in quantity demanded or supplied."
   ]
  },
  "econ4-s2.0.2": {

@@ -1,77 +1,227 @@
 {
-"geo-economic-activities-s2.4.2": {"q": "What was the Irish corporation tax rate from 2003, and what rate do very large groups pay from 2024?",
- "a": "12.5% from 2003, with very large groups paying 15% from 2024.",
- "d": ["12.5% from 2003, with very large groups paying 25% from 2024.", "15% from 2003, with very large groups paying 25% from 2024.", "15% from 2003, with very large groups paying 12.5% from 2024."]},
-"geo-economic-activities-s2.4.3": {"q": "Which body supports Irish-owned firms and which supports Gaeltacht enterprise, and in what years were they set up?",
- "a": "Enterprise Ireland (1998) supports Irish-owned firms; Údarás na Gaeltachta (1980) supports enterprise in Gaeltacht areas.",
- "d": ["Enterprise Ireland (1998) supports enterprise in Gaeltacht areas; Údarás na Gaeltachta (1980) supports Irish-owned firms.", "Enterprise Ireland (1980) supports Irish-owned firms; Údarás na Gaeltachta (1998) supports enterprise in Gaeltacht areas.", "Enterprise Ireland (1980) supports enterprise in Gaeltacht areas; Údarás na Gaeltachta (1998) supports Irish-owned firms."]},
-"geo-economic-activities-s2.4.4": {"q": "Where does regional policy steer firms, and by what means?",
- "a": "Towards less-developed areas, through grants and incentives.",
- "d": ["Towards less-developed areas, through planning restrictions and higher taxes.", "Towards the main cities, through grants and incentives.", "Towards the main cities, through planning restrictions and higher taxes."]},
-"geo-economic-activities-s2.4.5": {"q": "What is planning permission, who gives it, and when is it needed?",
- "a": "Official approval from the local authority, needed before a site can be built on.",
- "d": ["Official approval from the local authority, needed after a site has been built on.", "Official approval from IDA Ireland, needed before a site can be built on.", "Official approval from IDA Ireland, needed after a site has been built on."]},
-"geo-economic-activities-s2.4.b": {"q": "Besides money, what else does a firm need from a location, and how can governments and the EU shape its attractiveness?",
- "a": "A welcoming policy environment; governments and the EU can make a place more or less attractive through money, tax and rules.",
- "d": ["A welcoming policy environment; governments and the EU can make a place more or less attractive through climate, landscape and language.", "A large local market; governments and the EU can make a place more or less attractive through money, tax and rules.", "A large local market; governments and the EU can make a place more or less attractive through climate, landscape and language."]},
-"geo-economic-activities-s2.5.0": {"q": "What should a good industrial site be like in terms of land, size and price?",
- "a": "Flat, well-drained land that is large enough for later expansion, at a cheap price.",
- "d": ["Flat, well-drained land that is only big enough for the first plant, at a high price.", "Sloping, naturally wet land that is large enough for later expansion, at a high price.", "Sloping, naturally wet land that is only big enough for the first plant, at a cheap price."]},
-"geo-economic-activities-s2.5.3": {"q": "Which services count as location factors, and why do housing and schools belong on the list?",
- "a": "Water, electricity, gas, broadband, waste treatment, housing and schools, because workers must be able to live near the plant.",
- "d": ["Water, electricity, gas, broadband, waste treatment, housing and schools, because customers must be able to visit the plant easily.", "Water, electricity, gas, broadband, waste treatment, ports and airports, because workers must be able to live near the plant.", "Water, electricity, gas, broadband, waste treatment, ports and airports, because customers must be able to visit the plant easily."]},
-"geo-economic-activities-s2.6.4": {"q": "How does quality of life act as a location factor for firms, and why does it work?",
- "a": "Attractive places to live help firms recruit skilled staff, because graduates can choose where to work.",
- "d": ["Attractive places to live help firms recruit skilled staff, because planning authorities favour firms in such places.", "Attractive places to live help firms keep wage costs low, because graduates can choose where to work.", "Attractive places to live help firms keep wage costs low, because planning authorities favour firms in such places."]},
-"geo-economic-activities-s2.8.0": {"q": "Which location factors dominated in the 19th century, and where did industry sit as a result?",
- "a": "Raw materials and power, so industry sat on or near coalfields and sources of materials.",
- "d": ["Raw materials and power, so industry sat near large cities and the biggest ports.", "Markets and labour, so industry sat on or near coalfields and sources of materials.", "Markets and labour, so industry sat near large cities and the biggest ports."]},
-"geo-economic-activities-s2.11.2": {"q": "Which state support and which tax feature attracted Intel's investment to Leixlip?",
- "a": "IDA Ireland support and a low rate of corporation tax drew the investment.",
- "d": ["IDA Ireland support and a low rate of income tax drew the investment.", "Enterprise Ireland support and a low rate of corporation tax drew the investment.", "Enterprise Ireland support and a low rate of income tax drew the investment."]},
-"geo-economic-activities-s2.11.3": {"q": "What market access does Leixlip give Intel, and from what kind of base?",
- "a": "Access to the EU single market from an English-speaking base.",
- "d": ["Access to the EU single market from a low-wage base.", "Access to the US market from an English-speaking base.", "Access to the US market from a low-wage base."]},
-"geo-economic-activities-s2.11.5": {"q": "What kind of site does Intel occupy at Leixlip, and what does it have supplied?",
- "a": "A large greenfield site of undeveloped land, with electricity and water supplies.",
- "d": ["A large greenfield site of undeveloped land, with rail and port connections.", "A large brownfield site of former factory land, with electricity and water supplies.", "A large brownfield site of former factory land, with rail and port connections."]},
-"geo-economic-activities-s2.12.1": {"q": "What feature of the Port of Cork at Ringaskiddy suits the pharmaceutical cluster, and why?",
- "a": "Deep-water berths, which suit the import and export of pharmaceutical goods.",
- "d": ["Deep-water berths, which suit the import of bulk grain and fuel.", "Shallow-water jetties, which suit the import and export of pharmaceutical goods.", "Shallow-water jetties, which suit the import of bulk grain and fuel."]},
-"geo-economic-activities-s2.12.2": {"q": "What kind of sites around Cork Harbour are zoned for industry, how are they zoned, and what do they have?",
- "a": "Large flat sites set aside for industry in the local plan, with water supply and waste facilities.",
- "d": ["Large flat sites set aside for industry in the local plan, with rail sidings and a power station.", "Large flat sites set aside for industry by the national plan, with water supply and waste facilities.", "Large flat sites set aside for industry by the national plan, with rail sidings and a power station."]},
-"geo-economic-activities-s2.12.5": {"q": "Which product group makes up Ireland's largest goods exports?",
- "a": "Pharmaceuticals and chemicals.",
- "d": ["Computers and electronic equipment.", "Food and live animals.", "Machinery and transport equipment."]},
-"geo-economic-activities-s2.15.3": {"q": "Why is Ireland attractive for data centres: what do its climate, its links, its existing firms and its tax offer?",
- "a": "A cool, mild climate that cuts cooling costs, fibre links to the USA and Europe, existing clusters of technology firms, and favourable tax.",
- "d": ["A cool, mild climate that cuts cooling costs, ferry links to Britain and France, existing clusters of heavy engineering firms, and favourable tax.", "A warm, sunny climate that boosts solar power, fibre links to the USA and Europe, existing clusters of heavy engineering firms, and favourable tax.", "A warm, sunny climate that boosts solar power, ferry links to Britain and France, existing clusters of technology firms, and favourable tax."]},
-"geo-economic-activities-s2.16.0": {"q": "Which developments have lowered transport costs, and what does that let goods do?",
- "a": "Containerisation and air freight, which let goods move cheaply over long distances.",
- "d": ["Containerisation and air freight, which let goods move cheaply only over short distances.", "Pipelines and canals, which let goods move cheaply over long distances.", "Pipelines and canals, which let goods move cheaply only over short distances."]},
-"geo-economic-activities-s2.16.1": {"q": "Which technologies provide instant communications, and what do they let firms do?",
- "a": "The internet, fibre and video calls, which let firms manage plants at a distance.",
- "d": ["The internet, fibre and video calls, which mean firms must keep managers on site at each plant.", "Faster post, fax and telegrams, which let firms manage plants at a distance.", "Faster post, fax and telegrams, which mean firms must keep managers on site at each plant."]},
-"geo-economic-activities-s2.16.2": {"q": "What kind of workers can do standardised production, and so where can the work locate?",
- "a": "Low-skilled workers, so the work can go anywhere with a cheap labour supply.",
- "d": ["Low-skilled workers, so the work must stay near universities and research centres.", "Highly skilled workers, so the work can go anywhere with a cheap labour supply.", "Highly skilled workers, so the work must stay near universities and research centres."]},
-"geo-economic-activities-s2.16.4": {"q": "Why are multinationals (firms operating in many countries) more mobile than local firms?",
- "a": "They can compare many countries and move capital quickly.",
- "d": ["They can compare many countries but move capital only slowly.", "They can compare sites within one country and move capital quickly.", "They can compare sites within one country but move capital only slowly."]},
-"geo-economic-activities-s2.17.1": {"q": "Why are branch plants vulnerable to closure in a host country?",
- "a": "Decisions are made at a distant headquarters, not in the host country.",
- "d": ["Wages are set at a distant headquarters, not in the host country.", "Machinery is built at a distant headquarters, not in the host country.", "Taxes are paid at a distant headquarters, not in the host country."]},
-"geo-economic-activities-s2.17.2": {"q": "How do countries compete with each other to win investment?",
- "a": "By offering tax and grants.",
- "d": ["By raising import tariffs and quotas.", "By lowering interest rates and exchange rates.", "By cutting national debt and public spending."]},
-"geo-economic-activities-s2.18.1": {"q": "How does getting inside a trade bloc help a firm opening a branch plant, and what is a tariff?",
- "a": "It gives tariff-free access to the EU; a tariff is a tax on imports.",
- "d": ["It gives tariff-free access to the EU; a tariff is a tax on profits.", "It gives tariff-free access to the USA; a tariff is a tax on imports.", "It gives tariff-free access to the USA; a tariff is a tax on profits."]},
-"geo-economic-activities-s2.18.3": {"q": "Why does a company open a branch plant abroad to gain access to skilled labour?",
- "a": "Because some work cannot be done without trained staff.",
- "d": ["Because some work cannot be done without nearby customers.", "Because some work cannot be done without a tax break.", "Because some work cannot be done without cheap raw materials."]},
-"geo-economic-activities-s2.19.1": {"q": "Where does a parent company move production when it closes a branch plant by relocation, and why?",
- "a": "It moves to lower-cost countries, because production costs are lower there.",
- "d": ["It moves to lower-cost countries, because demand is higher there.", "It moves to countries with larger markets, because production costs are lower there.", "It moves to countries with larger markets, because demand is higher there."]}
+ "geo-economic-activities-s2.4.2": {
+  "q": "What was the Irish corporation tax rate from 2003, and what rate do very large groups pay from 2024?",
+  "a": "12.5% from 2003, with very large groups paying 15% from 2024.",
+  "d": [
+   "12.5% from 2003, with very large groups paying 25% from 2024.",
+   "15% from 2003, with very large groups paying 25% from 2024.",
+   "15% from 2003, with very large groups paying 12.5% from 2024."
+  ]
+ },
+ "geo-economic-activities-s2.4.3": {
+  "q": "Which body supports Irish-owned firms and which supports Gaeltacht enterprise, and in what years were they set up?",
+  "a": "Enterprise Ireland (1998) supports Irish-owned firms; Údarás na Gaeltachta (1980) supports enterprise in Gaeltacht areas.",
+  "d": [
+   "Enterprise Ireland (1998) supports enterprise in Gaeltacht areas; Údarás na Gaeltachta (1980) supports Irish-owned firms.",
+   "Enterprise Ireland (1980) supports Irish-owned firms; Údarás na Gaeltachta (1998) supports enterprise in Gaeltacht areas.",
+   "Enterprise Ireland (1980) supports enterprise in Gaeltacht areas; Údarás na Gaeltachta (1998) supports Irish-owned firms."
+  ]
+ },
+ "geo-economic-activities-s2.4.4": {
+  "q": "Where does regional policy steer firms, and by what means?",
+  "a": "Towards less-developed areas, through grants and incentives.",
+  "d": [
+   "Towards the main cities, through grants and incentives.",
+   "Towards the main cities, through tax breaks and cheap land.",
+   "Away from less-developed areas, through higher taxes."
+  ]
+ },
+ "geo-economic-activities-s2.4.5": {
+  "q": "What is planning permission, who gives it, and when is it needed?",
+  "a": "Official approval from the local authority, needed before a site can be built on.",
+  "d": [
+   "Official approval from the local authority, needed before a site can be sold.",
+   "Official approval from IDA Ireland, needed before a site can be built on.",
+   "Official approval from IDA Ireland, needed before a site can be sold."
+  ]
+ },
+ "geo-economic-activities-s2.4.b": {
+  "q": "Besides money, what else does a firm need from a location, and how can governments and the EU shape its attractiveness?",
+  "a": "A welcoming policy environment; governments and the EU can make a place more or less attractive through money, tax and rules.",
+  "d": [
+   "A welcoming policy environment; governments and the EU can make a place more or less attractive through climate, landscape and language.",
+   "A large local market; governments and the EU can make a place more or less attractive through money, tax and rules.",
+   "A large local market; governments and the EU can make a place more or less attractive through climate, landscape and language."
+  ]
+ },
+ "geo-economic-activities-s2.5.0": {
+  "q": "A good industrial site is large enough for later expansion and sold at a cheap price. What should its land be like?",
+  "a": "Flat and well-drained.",
+  "d": [
+   "Sloping and well-drained.",
+   "Flat and waterlogged.",
+   "Sloping and waterlogged."
+  ]
+ },
+ "geo-economic-activities-s2.5.3": {
+  "q": "Water, electricity, gas, broadband and waste treatment count as location services. Which others count, since workers must be able to live near the plant?",
+  "a": "Housing and schools.",
+  "d": [
+   "Ports and airports.",
+   "Cinemas and shops.",
+   "Motorways and rail."
+  ]
+ },
+ "geo-economic-activities-s2.6.4": {
+  "q": "How does quality of life act as a location factor for firms, and why does it work?",
+  "a": "Attractive places to live help firms recruit skilled staff, because graduates can choose where to work.",
+  "d": [
+   "Attractive places to live help firms keep wage costs low, because workers accept lower pay in pleasant places.",
+   "Attractive places to live help firms recruit unskilled staff, because workers accept lower pay in pleasant places.",
+   "Attractive places to live help firms keep wage costs low, because graduates can choose where to work."
+  ]
+ },
+ "geo-economic-activities-s2.8.0": {
+  "q": "Which location factors dominated in the 19th century, and where did industry sit as a result?",
+  "a": "Raw materials and power, so industry sat on or near coalfields and sources of materials.",
+  "d": [
+   "Markets and labour, so industry sat near large cities and the biggest ports.",
+   "Skills and quality of life, so industry sat in university towns and pleasant suburbs.",
+   "Tax and connectivity, so industry sat beside airports and motorway junctions."
+  ]
+ },
+ "geo-economic-activities-s2.11.2": {
+  "q": "Which state support and which tax feature attracted Intel's investment to Leixlip?",
+  "a": "IDA Ireland support and a low rate of corporation tax drew the investment.",
+  "d": [
+   "IDA Ireland support and a low rate of income tax drew the investment.",
+   "Enterprise Ireland support and a low rate of corporation tax drew the investment.",
+   "Enterprise Ireland support and a low rate of income tax drew the investment."
+  ]
+ },
+ "geo-economic-activities-s2.11.3": {
+  "q": "What market access does Leixlip give Intel, and from what kind of base?",
+  "a": "Access to the EU single market from an English-speaking base.",
+  "d": [
+   "Access to the EU single market from a low-wage base.",
+   "Access to the US market from an English-speaking base.",
+   "Access to the US market from a low-wage base."
+  ]
+ },
+ "geo-economic-activities-s2.11.5": {
+  "q": "What kind of site does Intel occupy at Leixlip, and what does it have supplied?",
+  "a": "A large greenfield site of undeveloped land, with electricity and water supplies.",
+  "d": [
+   "A large greenfield site of undeveloped land, with rail and port connections.",
+   "A large brownfield site of former factory land, with electricity and water supplies.",
+   "A large brownfield site of former factory land, with rail and port connections."
+  ]
+ },
+ "geo-economic-activities-s2.12.1": {
+  "q": "What feature of the Port of Cork at Ringaskiddy suits the pharmaceutical cluster, and why?",
+  "a": "Deep-water berths, which suit the import and export of pharmaceutical goods.",
+  "d": [
+   "Deep-water berths, which suit the import of bulk grain and fuel.",
+   "Shallow-water jetties, which suit the import and export of pharmaceutical goods.",
+   "Shallow-water jetties, which suit the import of bulk grain and fuel."
+  ]
+ },
+ "geo-economic-activities-s2.12.2": {
+  "q": "What kind of sites around Cork Harbour are zoned for industry, how are they zoned, and what do they have?",
+  "a": "Large flat sites set aside for industry in the local plan, with water supply and waste facilities.",
+  "d": [
+   "Large flat sites set aside for industry in the local plan, with rail sidings and a power station.",
+   "Large flat sites set aside for industry by the national plan, with water supply and waste facilities.",
+   "Large flat sites set aside for industry by the national plan, with rail sidings and a power station."
+  ]
+ },
+ "geo-economic-activities-s2.12.5": {
+  "q": "Which product group makes up Ireland's largest goods exports?",
+  "a": "Pharmaceuticals and chemicals.",
+  "d": [
+   "Computers and electronic equipment.",
+   "Food and live animals.",
+   "Machinery and transport equipment."
+  ]
+ },
+ "geo-economic-activities-s2.15.3": {
+  "q": "Ireland's data centres also have fibre links to the USA and Europe, existing clusters of technology firms and favourable tax. What climate feature attracts them, and what does it do?",
+  "a": "A cool, mild climate that cuts cooling costs.",
+  "d": [
+   "A warm, sunny climate that boosts solar power.",
+   "A cold, snowy climate that raises heating costs.",
+   "A hot, dry climate that raises cooling costs."
+  ]
+ },
+ "geo-economic-activities-s2.16.0": {
+  "q": "Which developments have lowered transport costs, and what does that let goods do?",
+  "a": "Containerisation and air freight, which let goods move cheaply over long distances.",
+  "d": [
+   "Containerisation and air freight, which let goods move cheaply only over short distances.",
+   "Pipelines and canals, which let goods move cheaply over long distances.",
+   "Pipelines and canals, which let goods move cheaply only over short distances."
+  ]
+ },
+ "geo-economic-activities-s2.16.1": {
+  "q": "Which technologies give instant communications that let firms manage plants at a distance?",
+  "a": "The internet, fibre and video calls.",
+  "d": [
+   "Postal letters and telegrams.",
+   "Paper ledgers and courier runners.",
+   "Horse riders and messenger boys."
+  ]
+ },
+ "geo-economic-activities-s2.16.2": {
+  "q": "What kind of workers can do standardised production, and so where can the work locate?",
+  "a": "Low-skilled workers, so the work can go anywhere with a cheap labour supply.",
+  "d": [
+   "Low-skilled workers, so the work must stay near universities and research centres.",
+   "Highly skilled workers, so the work can go anywhere with a cheap labour supply.",
+   "Highly skilled workers, so the work must stay near universities and research centres."
+  ]
+ },
+ "geo-economic-activities-s2.16.4": {
+  "q": "Why can multinationals move capital quickly?",
+  "a": "They can compare many countries.",
+  "d": [
+   "They are subsidised by one government.",
+   "They keep most staff in one country.",
+   "They sell mainly to local customers."
+  ]
+ },
+ "geo-economic-activities-s2.17.1": {
+  "q": "Why are branch plants vulnerable to closure in a host country?",
+  "a": "Decisions are made at a distant headquarters, not in the host country.",
+  "d": [
+   "Wages are set at a distant headquarters, not in the host country.",
+   "Contracts are signed at a distant headquarters, not in the host country.",
+   "Profits are kept at a distant headquarters, not in the host country."
+  ]
+ },
+ "geo-economic-activities-s2.17.2": {
+  "q": "How do countries compete with each other to win investment?",
+  "a": "By offering tax and grants.",
+  "d": [
+   "By raising import tariffs and quotas.",
+   "By lowering interest rates and exchange rates.",
+   "By cutting national debt and public spending."
+  ]
+ },
+ "geo-economic-activities-s2.18.1": {
+  "q": "How does getting inside a trade bloc help a firm opening a branch plant, and what is a tariff?",
+  "a": "It gives tariff-free access to the EU; a tariff is a tax on imports.",
+  "d": [
+   "It gives tariff-free access to the EU; a tariff is a tax on profits.",
+   "It gives tariff-free access to the USA; a tariff is a tax on imports.",
+   "It gives tariff-free access to the USA; a tariff is a tax on profits."
+  ]
+ },
+ "geo-economic-activities-s2.18.3": {
+  "q": "Why does a company open a branch plant abroad for its workforce?",
+  "a": "Because some work cannot be done without trained staff.",
+  "d": [
+   "Because some work cannot be done without cheap labour.",
+   "Because some work cannot be done without nearby customers.",
+   "Because some work cannot be done without a tax break."
+  ]
+ },
+ "geo-economic-activities-s2.19.1": {
+  "q": "Where does a parent company move production when it closes a branch plant by relocation, and why?",
+  "a": "It moves to lower-cost countries, because production costs are lower there.",
+  "d": [
+   "It moves to countries with larger markets, because demand is higher there.",
+   "It moves to countries with more skilled workers, because skilled work is needed there.",
+   "It moves to countries nearer its headquarters, because transport costs are lower there."
+  ]
+ }
 }

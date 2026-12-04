@@ -1,127 +1,227 @@
 {
-"geo-plate-tectonics-s3.3.1": {"q": "At the East African Rift Valley, which plate is splitting apart, and which volcano in Tanzania is associated with it?",
- "a": "The African plate is splitting apart; Mount Kilimanjaro, Tanzania, is a volcano associated with it.",
- "d": ["The African plate is splitting apart; Mount Etna, Italy, is a volcano associated with it.",
-       "The Arabian plate is splitting apart; Mount Kilimanjaro, Tanzania, is a volcano associated with it.",
-       "The Arabian plate is splitting apart; Mount Etna, Italy, is a volcano associated with it."]},
-"geo-plate-tectonics-s3.3.2": {"q": "If continental spreading continues, what happens next, and which sea is at this stage?",
- "a": "The sea floods in and a new ocean begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
- "d": ["The sea floods in and a new ocean begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage.",
-       "The crust folds up and a new mountain chain begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
-       "The crust folds up and a new mountain chain begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage."]},
-"geo-plate-tectonics-s3.5.0": {"q": "Where oceanic and continental crust meet, which crust is denser, and which plate is forced down into the mantle?",
- "a": "Oceanic crust is denser than continental crust, so where the two meet the oceanic plate is forced down into the mantle.",
- "d": ["Oceanic crust is denser than continental crust, so where the two meet the oceanic plate is pushed up over the continental plate.",
-       "Continental crust is denser than oceanic crust, so where the two meet the continental plate is forced down into the mantle.",
-       "Continental crust is denser than oceanic crust, so where the two meet the oceanic plate is pushed up over the continental plate."]},
-"geo-plate-tectonics-s3.5.1": {"q": "What is the process of one converging plate sinking into the mantle called, and what is the zone where it sinks called?",
- "a": "This process is subduction, and the zone where the plate sinks is the subduction zone.",
- "d": ["This process is subduction, and the zone where the plate sinks is the collision zone.",
-       "This process is convection, and the zone where the plate sinks is the subduction zone.",
-       "This process is convection, and the zone where the plate sinks is the collision zone."]},
-"geo-plate-tectonics-s3.5.2": {"q": "How is crust destroyed at a destructive boundary once a plate has been forced down?",
- "a": "Crust is destroyed as the subducting plate melts in the hot mantle.",
- "d": ["Crust is destroyed as the subducting plate hardens in the cold mantle.",
-       "Crust is destroyed as the subducting plate is crumpled up into fold mountains.",
-       "Crust is destroyed as the subducting plate breaks apart along a transform fault."]},
-"geo-plate-tectonics-s3.5.3": {"q": "What landform marks the place where two converging plates meet at the surface, and what is it like?",
- "a": "An ocean trench, a deep, narrow valley in the sea floor.",
- "d": ["An ocean ridge, a long, high mountain chain on the sea floor.",
-       "An island arc, a curved chain of volcanic islands above the sea.",
-       "A rift valley, a block dropped between two parallel faults."]},
-"geo-plate-tectonics-s3.6.0": {"q": "Where does an ocean trench form when oceanic and continental plates converge, and why does it form there?",
- "a": "An ocean trench forms where the oceanic plate bends down, because the plate is forced into the mantle.",
- "d": ["An ocean trench forms where the oceanic plate bends down, because magma wells up beneath it.",
-       "An ocean trench forms where the continental plate bends down, because the plate is forced into the mantle.",
-       "An ocean trench forms where the continental plate bends down, because magma wells up beneath it."]},
-"geo-plate-tectonics-s3.6.1": {"q": "At an ocean-continent boundary, what happens to sea-floor sediments on the subducting plate, and what landform results?",
- "a": "Sediments are scraped off the subducting plate and crumpled against the continent into fold mountains.",
- "d": ["Sediments are scraped off the subducting plate and piled up against the continent into a chain of volcanoes.",
-       "Sediments are scraped off the subducting plate and spread across the ocean floor into an island arc.",
-       "Sediments are scraped off the subducting plate and dropped between parallel faults into a rift valley."]},
-"geo-plate-tectonics-s3.6.2": {"q": "At an ocean-continent boundary, what does melting of the sinking plate produce, and what forms from it?",
- "a": "Melting of the sinking plate produces magma that rises to form a chain of volcanoes on the continent.",
- "d": ["Melting of the sinking plate produces magma that rises to form a curved chain of volcanic islands in the ocean.",
-       "Melting of the sinking plate produces magma that rises to form a range of fold mountains on the continent.",
-       "Melting of the sinking plate produces magma that spreads out to form a new strip of crust on the sea floor."]},
-"geo-plate-tectonics-s3.6.3": {"q": "Where along the sinking plate are earthquakes shallow and deep, and what is this inclined earthquake zone called?",
- "a": "Earthquakes are shallow near the trench and deeper inland; this inclined zone is the Benioff zone.",
- "d": ["Earthquakes are shallow near the trench and deeper inland; this inclined zone is the Moho zone.",
-       "Earthquakes are deep near the trench and shallower inland; this inclined zone is the Benioff zone.",
-       "Earthquakes are deep near the trench and shallower inland; this inclined zone is the Moho zone."]},
-"geo-plate-tectonics-s3.6.5": {"q": "Which plate subducts beneath the North American plate, and which volcanic range, including Mount St Helens, does it produce?",
- "a": "The Juan de Fuca plate subducts beneath the North American plate, producing the Cascade Range volcanoes, including Mount St Helens, Washington, USA.",
- "d": ["The Nazca plate subducts beneath the North American plate, producing the Cascade Range volcanoes, including Mount St Helens, Washington, USA.",
-       "The Juan de Fuca plate subducts beneath the North American plate, producing the Sierra Nevada volcanoes, including Mount St Helens, Washington, USA.",
-       "The Nazca plate subducts beneath the North American plate, producing the Sierra Nevada volcanoes, including Mount St Helens, Washington, USA."]},
-"geo-plate-tectonics-s3.7.0": {"q": "When two oceanic plates converge, which plate subducts beneath the other, and why?",
- "a": "The older, denser oceanic plate subducts beneath the other, because denser crust sinks more easily.",
- "d": ["The older, denser oceanic plate subducts beneath the other, because faster plates are pushed under more easily.",
-       "The larger, faster oceanic plate subducts beneath the other, because denser crust sinks more easily.",
-       "The larger, faster oceanic plate subducts beneath the other, because faster plates are pushed under more easily."]},
-"geo-plate-tectonics-s3.7.1": {"q": "What forms where two oceanic plates converge, and how frequent are earthquakes there?",
- "a": "An ocean trench and a curved chain of volcanic islands, called an island arc, form, and earthquakes are frequent.",
- "d": ["An ocean trench and a curved chain of volcanic islands, called an island arc, form, and earthquakes are rare.",
-       "A rift valley and a long chain of fold mountains, called a mountain range, form, and earthquakes are frequent.",
-       "A rift valley and a long chain of fold mountains, called a mountain range, form, and earthquakes are rare."]},
-"geo-plate-tectonics-s3.8.0": {"q": "Why does the crust between two colliding continental plates form high fold mountains, and what happens to it?",
- "a": "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
- "d": ["Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley.",
-       "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
-       "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley."]},
-"geo-plate-tectonics-s3.8.1": {"q": "How common are earthquakes and volcanic activity where two continents collide, and why is that?",
- "a": "Earthquakes are common, and there is little or no volcanic activity, because no plate sinks and melts to make magma.",
- "d": ["Earthquakes are rare, and there is little or no volcanic activity, because no plate sinks and melts to make magma.",
-       "Earthquakes are common, and volcanic activity is frequent, because the sinking plate melts to make magma.",
-       "Earthquakes are rare, and volcanic activity is frequent, because the sinking plate melts to make magma."]},
-"geo-plate-tectonics-s3.8.5": {"q": "Which two plates are colliding to form the Alps?",
- "a": "The Alps formed where the African plate is colliding with the Eurasian plate.",
- "d": ["The Alps formed where the Indo-Australian plate is colliding with the Eurasian plate.",
-       "The Alps formed where the African plate is colliding with the North American plate.",
-       "The Alps formed where the Nazca plate is colliding with the South American plate."]},
-"geo-plate-tectonics-s3.9.2": {"q": "What magnitude did the Tōhoku, Japan, earthquake of 11 March 2011 have, how many did its tsunami kill, and which nuclear disaster did it cause?",
- "a": "Magnitude 9.0; its tsunami killed about 18,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster.",
- "d": ["Magnitude 9.0; its tsunami killed about 230,000 people (dead and missing) and caused the Chernobyl nuclear disaster.",
-       "Magnitude 9.1; its tsunami killed about 18,000 people (dead and missing) and caused the Chernobyl nuclear disaster.",
-       "Magnitude 9.1; its tsunami killed about 230,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster."]},
-"geo-plate-tectonics-s3.9.4": {"q": "When did Mount St Helens erupt, and how many people did the eruption kill?",
- "a": "Mount St Helens erupted on 18 May 1980, killing 57 people.",
- "d": ["Mount St Helens erupted on 18 May 1980, killing 570 people.",
-       "Mount St Helens erupted on 18 May 1990, killing 57 people.",
-       "Mount St Helens erupted on 18 May 1990, killing 570 people."]},
-"geo-plate-tectonics-s3.9.b": {"q": "Which hazards do destructive boundaries cause, and what should a discussion of their impacts give?",
- "a": "Destructive boundaries cause hazards such as powerful earthquakes, tsunamis and explosive volcanic eruptions; a discussion of their impacts gives landforms and hazards, each with a named example.",
- "d": ["Destructive boundaries cause hazards such as powerful earthquakes, tsunamis and explosive volcanic eruptions; a discussion of their impacts gives causes and effects, each with a labelled diagram.",
-       "Destructive boundaries cause hazards such as powerful earthquakes, floods and gentle lava flows; a discussion of their impacts gives landforms and hazards, each with a named example.",
-       "Destructive boundaries cause hazards such as powerful earthquakes, floods and gentle lava flows; a discussion of their impacts gives causes and effects, each with a labelled diagram."]},
-"geo-plate-tectonics-s3.10.0": {"q": "Why do earthquakes happen at a transform boundary, and how is the stress released?",
- "a": "Friction locks the plates until stress builds up, and the stress is released suddenly as an earthquake.",
- "d": ["Friction locks the plates until stress builds up, and the stress is released slowly as a volcanic eruption.",
-       "Gravity pulls the plates apart until stress builds up, and the stress is released suddenly as an earthquake.",
-       "Gravity pulls the plates apart until stress builds up, and the stress is released slowly as a volcanic eruption."]},
-"geo-plate-tectonics-s3.12.2": {"q": "At a transform (passive) boundary, how do the plates move, what happens to crust, and what is the example?",
- "a": "Plates slide past and crust is conserved. Example: the San Andreas Fault.",
- "d": ["Plates slide past and crust is destroyed. Example: the Mariana Trench.",
-       "Plates move together and crust is conserved. Example: the Mariana Trench.",
-       "Plates move together and crust is destroyed. Example: the San Andreas Fault."]},
-"geo-plate-tectonics-s3.13.0": {"q": "Which boundary types make up the Pacific Ring of Fire, and where does the belt lie?",
- "a": "The Pacific Ring of Fire is the belt of destructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
- "d": ["The Pacific Ring of Fire is the belt of destructive and some transform boundaries through the interior of the Pacific plate and its neighbours.",
-       "The Pacific Ring of Fire is the belt of constructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
-       "The Pacific Ring of Fire is the belt of constructive and some transform boundaries through the interior of the Pacific plate and its neighbours."]},
-"geo-plate-tectonics-s3.13.1": {"q": "What share of the world's active volcanoes and of its earthquakes does the Ring of Fire contain?",
- "a": "The Ring of Fire contains about 75% of the world's active volcanoes and about 90% of its earthquakes.",
- "d": ["The Ring of Fire contains about 75% of the world's active volcanoes and about 50% of its earthquakes.",
-       "The Ring of Fire contains about 90% of the world's active volcanoes and about 90% of its earthquakes.",
-       "The Ring of Fire contains about 90% of the world's active volcanoes and about 50% of its earthquakes."]},
-"geo-plate-tectonics-s3.13.2": {"q": "Along which boundaries do belts of earthquakes, volcanoes and fold mountains form, and why do they form there?",
- "a": "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because plates interact there.",
- "d": ["Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because the mantle is thinnest there.",
-       "Plate interiors, shields, basins and hot spots are the places where these belts form, because plates interact there.",
-       "Plate interiors, shields, basins and hot spots are the places where these belts form, because the mantle is thinnest there."]},
-"geo-plate-tectonics-s3.13.3": {"q": "At which type of boundary are fold mountains found, in what shape, and which ranges are examples?",
- "a": "Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples.",
- "d": ["Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Mid-Atlantic Ridge are examples.",
-       "Fold mountains are found only at divergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples.",
-       "Fold mountains are found only at divergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Mid-Atlantic Ridge are examples."]}
+ "geo-plate-tectonics-s3.3.1": {
+  "q": "At the East African Rift Valley, which plate is splitting apart, and which volcano is associated with it?",
+  "a": "The African plate is splitting apart; Mount Kilimanjaro, Tanzania, is a volcano associated with it.",
+  "d": [
+   "The African plate is splitting apart; Mount Etna, Italy, is a volcano associated with it.",
+   "The Arabian plate is splitting apart; Mount Kilimanjaro, Tanzania, is a volcano associated with it.",
+   "The Arabian plate is splitting apart; Mount Etna, Italy, is a volcano associated with it."
+  ]
+ },
+ "geo-plate-tectonics-s3.3.2": {
+  "q": "If continental spreading continues, what happens next, and which sea is at this stage?",
+  "a": "The sea floods in and a new ocean begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
+  "d": [
+   "The sea floods in and a new ocean begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage.",
+   "The rift fills with lava and a new volcano begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
+   "The rift fills with lava and a new volcano begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage."
+  ]
+ },
+ "geo-plate-tectonics-s3.5.0": {
+  "q": "Where oceanic and continental crust meet, which crust is denser, and which plate is forced down into the mantle?",
+  "a": "Oceanic crust is denser than continental crust, so where the two meet the oceanic plate is forced down into the mantle.",
+  "d": [
+   "Continental crust is denser than oceanic crust, so where the two meet the continental plate is forced down into the mantle.",
+   "Continental crust is denser than oceanic crust, so where the two meet the oceanic plate is pushed up over the continental plate.",
+   "Oceanic crust is less dense than continental crust, so where the two meet the continental plate is forced down into the mantle."
+  ]
+ },
+ "geo-plate-tectonics-s3.5.1": {
+  "q": "What is the process of one plate sinking into the mantle at a boundary called, and what is the zone where it sinks called?",
+  "a": "This process is subduction, and the zone where the plate sinks is the subduction zone.",
+  "d": [
+   "This process is convection, and the zone where the plate sinks is the convection zone.",
+   "This process is rifting, and the zone where the plate sinks is the rift valley.",
+   "This process is spreading, and the zone where the plate sinks is the mid-ocean ridge."
+  ]
+ },
+ "geo-plate-tectonics-s3.5.2": {
+  "q": "At a destructive boundary, how is crust destroyed?",
+  "a": "Crust is destroyed as the subducting plate melts in the hot mantle.",
+  "d": [
+   "Crust is destroyed as the subducting plate is pushed back up onto the continent.",
+   "Crust is destroyed as the subducting plate breaks apart along a transform fault.",
+   "Crust is destroyed as the subducting plate is crushed into fold mountains."
+  ]
+ },
+ "geo-plate-tectonics-s3.5.3": {
+  "q": "What landform marks the place where two converging plates meet at the surface, and what is it like?",
+  "a": "An ocean trench, a deep, narrow valley in the sea floor.",
+  "d": [
+   "An ocean ridge, a long, high mountain chain on the sea floor.",
+   "An island arc, a curved chain of volcanic islands above the sea.",
+   "A rift valley, a block dropped between two parallel faults."
+  ]
+ },
+ "geo-plate-tectonics-s3.6.0": {
+  "q": "Where does an ocean trench form when oceanic and continental plates converge, and why does it form there?",
+  "a": "An ocean trench forms where the oceanic plate bends down, because the plate is forced into the mantle.",
+  "d": [
+   "An ocean trench forms where the continental plate bends down, because the plate is forced into the mantle.",
+   "An ocean trench forms where the oceanic plate bends up, because magma pushes it upward.",
+   "An ocean trench forms where the continental plate bends up, because magma pushes it upward."
+  ]
+ },
+ "geo-plate-tectonics-s3.6.1": {
+  "q": "At an ocean-continent boundary, what happens to sea-floor sediments on the subducting plate, and what landform results?",
+  "a": "Sediments are scraped off the subducting plate and crumpled against the continent into fold mountains.",
+  "d": [
+   "Sediments are melted off the subducting plate and rise into a chain of volcanoes on the continent.",
+   "Sediments are scraped off the subducting plate and spread across the ocean floor into an island arc.",
+   "Sediments are scraped off the subducting plate and dropped between parallel faults into a rift valley."
+  ]
+ },
+ "geo-plate-tectonics-s3.6.2": {
+  "q": "At an ocean-continent boundary, what does melting of the sinking plate produce, and what forms from it?",
+  "a": "Melting of the sinking plate produces magma that rises to form a chain of volcanoes on the continent.",
+  "d": [
+   "Melting of the sinking plate produces magma that rises to form a curved chain of volcanic islands in the ocean.",
+   "Melting of the sinking plate produces magma that rises to form a range of fold mountains on the continent.",
+   "Melting of the sinking plate produces magma that spreads out to form a new strip of crust on the sea floor."
+  ]
+ },
+ "geo-plate-tectonics-s3.6.3": {
+  "q": "Where along the sinking plate are earthquakes shallow and deep, and what is this inclined earthquake zone called?",
+  "a": "Earthquakes are shallow near the trench and deeper inland; this inclined zone is the Benioff zone.",
+  "d": [
+   "Earthquakes are shallow near the trench and deeper inland; this inclined zone is the Moho zone.",
+   "Earthquakes are deep near the trench and shallower inland; this inclined zone is the Benioff zone.",
+   "Earthquakes are deep near the trench and shallower inland; this inclined zone is the Moho zone."
+  ]
+ },
+ "geo-plate-tectonics-s3.6.5": {
+  "q": "Which plate subducts beneath the North American plate, and which volcanic range, including Mount St Helens, does it produce?",
+  "a": "The Juan de Fuca plate subducts beneath the North American plate, producing the Cascade Range volcanoes, including Mount St Helens, Washington, USA.",
+  "d": [
+   "The Nazca plate subducts beneath the North American plate, producing the Cascade Range volcanoes, including Mount St Helens, Washington, USA.",
+   "The Juan de Fuca plate subducts beneath the North American plate, producing the Sierra Nevada volcanoes, including Mount St Helens, Washington, USA.",
+   "The Nazca plate subducts beneath the North American plate, producing the Sierra Nevada volcanoes, including Mount St Helens, Washington, USA."
+  ]
+ },
+ "geo-plate-tectonics-s3.7.0": {
+  "q": "When two oceanic plates converge, which plate subducts beneath the other, and why?",
+  "a": "The older, denser oceanic plate subducts beneath the other, because denser crust sinks more easily.",
+  "d": [
+   "The younger, lighter oceanic plate subducts beneath the other, because lighter crust is pushed under more easily.",
+   "The larger, faster oceanic plate subducts beneath the other, because faster plates are pushed under more easily.",
+   "The younger, denser oceanic plate subducts beneath the other, because denser crust sinks more easily."
+  ]
+ },
+ "geo-plate-tectonics-s3.7.1": {
+  "q": "What forms where two oceanic plates converge, and how frequent are earthquakes there?",
+  "a": "An ocean trench and a curved chain of volcanic islands, called an island arc, form, and earthquakes are frequent.",
+  "d": [
+   "An ocean trench and a curved chain of volcanic islands, called an island arc, form, and earthquakes are rare.",
+   "A rift valley and a long chain of fold mountains, called a mountain range, form, and earthquakes are frequent.",
+   "A rift valley and a long chain of fold mountains, called a mountain range, form, and earthquakes are rare."
+  ]
+ },
+ "geo-plate-tectonics-s3.8.0": {
+  "q": "Why does the crust between two colliding continental plates form high fold mountains, and what happens to it?",
+  "a": "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
+  "d": [
+   "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley.",
+   "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
+   "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley."
+  ]
+ },
+ "geo-plate-tectonics-s3.8.1": {
+  "q": "How common are earthquakes and volcanic activity where two continents collide, and why is that?",
+  "a": "Earthquakes are common, and there is little or no volcanic activity, because no plate sinks and melts to make magma.",
+  "d": [
+   "Earthquakes are rare, and there is little or no volcanic activity, because no plate sinks and melts to make magma.",
+   "Earthquakes are common, and volcanic activity is frequent, because the sinking plate melts to make magma.",
+   "Earthquakes are rare, and volcanic activity is frequent, because the sinking plate melts to make magma."
+  ]
+ },
+ "geo-plate-tectonics-s3.8.5": {
+  "q": "Which two plates are colliding to form the Alps?",
+  "a": "The Alps formed where the African plate is colliding with the Eurasian plate.",
+  "d": [
+   "The Alps formed where the Indo-Australian plate is colliding with the Eurasian plate.",
+   "The Alps formed where the African plate is colliding with the North American plate.",
+   "The Alps formed where the Nazca plate is colliding with the South American plate."
+  ]
+ },
+ "geo-plate-tectonics-s3.9.2": {
+  "q": "What magnitude did the Tōhoku, Japan, earthquake of 11 March 2011 have, how many did its tsunami kill, and which nuclear disaster did it cause?",
+  "a": "Magnitude 9.0; its tsunami killed about 18,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster.",
+  "d": [
+   "Magnitude 9.0; its tsunami killed about 230,000 people (dead and missing) and caused the Three Mile Island nuclear disaster.",
+   "Magnitude 9.1; its tsunami killed about 18,000 people (dead and missing) and caused the Three Mile Island nuclear disaster.",
+   "Magnitude 9.1; its tsunami killed about 230,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster."
+  ]
+ },
+ "geo-plate-tectonics-s3.9.4": {
+  "q": "When did Mount St Helens erupt, and how many people did the eruption kill?",
+  "a": "Mount St Helens erupted on 18 May 1980, killing 57 people.",
+  "d": [
+   "Mount St Helens erupted on 18 May 1980, killing 570 people.",
+   "Mount St Helens erupted on 18 May 1990, killing 57 people.",
+   "Mount St Helens erupted on 18 May 1990, killing 570 people."
+  ]
+ },
+ "geo-plate-tectonics-s3.9.b": {
+  "q": "Which hazards do destructive boundaries cause, and what should a discussion of their impacts give?",
+  "a": "Destructive boundaries cause hazards such as powerful earthquakes, tsunamis and explosive volcanic eruptions; a discussion of their impacts gives landforms and hazards, each with a named example.",
+  "d": [
+   "Destructive boundaries cause hazards such as powerful earthquakes, tsunamis and explosive volcanic eruptions; a discussion of their impacts gives causes and effects, each with a labelled diagram.",
+   "Destructive boundaries cause hazards such as powerful earthquakes, floods and gentle lava flows; a discussion of their impacts gives landforms and hazards, each with a named example.",
+   "Destructive boundaries cause hazards such as powerful earthquakes, floods and gentle lava flows; a discussion of their impacts gives causes and effects, each with a labelled diagram."
+  ]
+ },
+ "geo-plate-tectonics-s3.10.0": {
+  "q": "Why do earthquakes happen at a transform boundary, and how is the stress released?",
+  "a": "Friction locks the plates until stress builds up, and the stress is released suddenly as an earthquake.",
+  "d": [
+   "Gravity pulls the plates apart until stress builds up, and the stress is released suddenly as an earthquake.",
+   "Friction locks the plates until stress builds up, and the stress is released slowly in small earthquakes.",
+   "Gravity pulls the plates apart until stress builds up, and the stress is released slowly in small earthquakes."
+  ]
+ },
+ "geo-plate-tectonics-s3.12.2": {
+  "q": "At a transform (passive) boundary, how do the plates move, what happens to crust, and what is the example?",
+  "a": "Plates slide past and crust is conserved. Example: the San Andreas Fault.",
+  "d": [
+   "Plates slide past and crust is destroyed. Example: the Mariana Trench.",
+   "Plates move together and crust is conserved. Example: the Mariana Trench.",
+   "Plates move together and crust is destroyed. Example: the San Andreas Fault."
+  ]
+ },
+ "geo-plate-tectonics-s3.13.0": {
+  "q": "Which boundary types make up the Pacific Ring of Fire, and where does the belt lie?",
+  "a": "The Pacific Ring of Fire is the belt of destructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
+  "d": [
+   "The Pacific Ring of Fire is the belt of destructive and some transform boundaries through the interior of the Pacific plate and its neighbours.",
+   "The Pacific Ring of Fire is the belt of constructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
+   "The Pacific Ring of Fire is the belt of constructive and some transform boundaries through the interior of the Pacific plate and its neighbours."
+  ]
+ },
+ "geo-plate-tectonics-s3.13.1": {
+  "q": "What share of the world's active volcanoes and of its earthquakes does the Ring of Fire contain?",
+  "a": "The Ring of Fire contains about 75% of the world's active volcanoes and about 90% of its earthquakes.",
+  "d": [
+   "The Ring of Fire contains about 75% of the world's active volcanoes and about 50% of its earthquakes.",
+   "The Ring of Fire contains about 90% of the world's active volcanoes and about 90% of its earthquakes.",
+   "The Ring of Fire contains about 90% of the world's active volcanoes and about 50% of its earthquakes."
+  ]
+ },
+ "geo-plate-tectonics-s3.13.2": {
+  "q": "Where do belts of earthquakes, volcanoes and fold mountains form, and why?",
+  "a": "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because plates interact there.",
+  "d": [
+   "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because the mantle is thinnest there.",
+   "Plate interiors, shields, basins and hot spots are the places where these belts form, because plates are stationary there.",
+   "Plate interiors, shields, basins and hot spots are the places where these belts form, because the crust is thickest there."
+  ]
+ },
+ "geo-plate-tectonics-s3.13.3": {
+  "q": "At which type of boundary are fold mountains found, in what shape, and which ranges are examples?",
+  "a": "Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples.",
+  "d": [
+   "Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Mid-Atlantic Ridge are examples.",
+   "Fold mountains are found only at divergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples.",
+   "Fold mountains are found only at divergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Mid-Atlantic Ridge are examples."
+  ]
+ }
 }

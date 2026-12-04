@@ -4,8 +4,8 @@
   "a": "Every carbohydrate in the diet starts in a plant, so the answer opens with the plant.",
   "d": [
    "Every carbohydrate in the diet starts in an animal, so the answer opens with the animal.",
-   "Every carbohydrate in the diet starts in milk, so the answer opens with the dairy.",
-   "Every carbohydrate in the diet starts in the liver, so the answer opens with the body."
+   "Every carbohydrate in the diet starts in the soil, so the answer opens with the soil.",
+   "Every carbohydrate in the diet starts in fat, so the answer opens with the fat."
   ]
  },
  "hom-carbohydrates-s6.0.2": {
@@ -30,45 +30,45 @@
   "q": "What do climate and season decide about clothing, and why does this matter?",
   "a": "They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the body stays comfortable in the weather.",
   "d": [
-   "They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the outfit matches the current fashion for the season.",
-   "They decide the colour, style, brand and price range of the garment, so the body stays comfortable in the weather.",
-   "They decide the colour, style, brand and price range of the garment, so the outfit matches the current fashion for the season."
+   "They decide the colour, style and fit of the garment, so the outfit matches the current fashion for the season and the wearer's taste.",
+   "They decide the price and brand of the garment, so the buyer can afford it and the outfit matches the current fashion for the season.",
+   "They decide the price and brand of the garment, so the body stays comfortable in the weather."
   ]
  },
  "hom-clothing-selection-s2.0.2": {
   "q": "How is the cost of a garment weighed against money available, and when can a dearer garment be better value?",
   "a": "Price is weighed against budget and balanced against durability and number of wears, so a dearer, hardwearing garment can be better value.",
   "d": [
-   "Price is weighed against budget and balanced against durability and number of wears, so a cheaper, fast-fashion garment can be better value.",
-   "Price is weighed against budget and balanced against brand and current fashion, so a dearer, hardwearing garment can be better value.",
-   "Price is weighed against budget and balanced against brand and current fashion, so a cheaper, fast-fashion garment can be better value."
+   "Price is weighed against budget and balanced against brand and current fashion, so a dearer, designer garment can be better value.",
+   "Price is weighed against budget and balanced against brand and current fashion, so a cheaper, fast-fashion garment can be better value.",
+   "Price is weighed against budget and balanced against durability and number of wears, so a cheaper, flimsy garment can be better value."
   ]
  },
  "hom-clothing-selection-s2.0.3": {
   "q": "What must be true before clothing can be bought under availability, and how does this limit what a person wears?",
   "a": "It must be stocked in the right size, colour and style, so what a person wears is limited by what they can find.",
   "d": [
-   "It must be stocked in the right size, colour and style, so what a person wears is limited by what they are allowed to wear.",
    "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they can find.",
-   "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they are allowed to wear."
+   "It must be stocked in the right brand and price, so what a person wears is limited by what they can find.",
+   "It must be stocked in the right fabric and price, so what a person wears is limited by what they can find."
   ]
  },
  "hom-clothing-selection-s2.0.4": {
   "q": "Which clothing factors guide the choice of style, colour and fit, and why?",
   "a": "Personal taste and body shape, because people want clothes that suit them and feel comfortable.",
   "d": [
-   "Personal taste and body shape, because people want clothes that are cheap and hardwearing.",
-   "Climate and season, because people want clothes that suit them and feel comfortable.",
-   "Climate and season, because people want clothes that are cheap and hardwearing."
+   "Climate and season, because people want clothes that keep them warm and dry in rain.",
+   "Cost and availability, because people want clothes that are cheap and easy to find.",
+   "Function and climate, because people want clothes that protect them from the weather."
   ]
  },
  "hom-clothing-selection-s2.0.5": {
-  "q": "What do occasion and activity define in clothing, and which examples show it?",
-  "a": "The level of formality, such as a school uniform, work wear, sportswear or a wedding outfit.",
+  "q": "What do occasion and activity define in clothing, such as a school uniform, work wear, sportswear or a wedding outfit?",
+  "a": "The level of formality expected.",
   "d": [
-   "The weight of fabric, such as a raincoat, thermal layers, a wool coat or a summer dress.",
-   "The source of the garment, such as a designer label, a high street brand, a charity shop or a hand-me-down.",
-   "The rank of the wearer, such as a judge's robe, a company director's suit, a chef's whites or a crown."
+   "The weight of fabric needed.",
+   "The source of the garment chosen.",
+   "The rank of the wearer shown."
   ]
  },
  "hom-clothing-selection-s2.0.b": {
@@ -81,7 +81,7 @@
   ]
  },
  "hom-clothing-selection-s2.1.1": {
-  "q": "Which traditions influence clothing for ceremonies and festivals, and what are rites of passage?",
+  "q": "What influences clothing for ceremonies and festivals, and what are rites of passage?",
   "a": "Religious and national traditions; rites of passage are key events in life, such as a wedding or graduation.",
   "d": [
    "Religious and national traditions; rites of passage are daily routines, such as a school day or a commute.",
@@ -129,9 +129,9 @@
   "q": "Whose clothes do young people copy as a media influence on fashion?",
   "a": "Those worn by actors, presenters, musicians and sports stars they admire.",
   "d": [
-   "Those worn by politicians, newsreaders, business leaders and judges they respect.",
-   "Those worn by teachers, parents, neighbours and relatives they respect.",
-   "Those worn by models, hairdressers, shop assistants and photographers they follow."
+   "Those worn by politicians, business leaders, judges and priests they admire.",
+   "Those worn by classmates, friends, neighbours and cousins they admire.",
+   "Those worn by teachers, parents, neighbours and relatives they admire."
   ]
  },
  "hom-clothing-selection-s2.2.2": {
@@ -180,30 +180,30 @@
   ]
  },
  "hom-clothing-selection-s2.3.1": {
-  "q": "How have changes in women's status and in male roles affected what designers offer, and which garment became common?",
-  "a": "They altered the silhouettes and tailoring designers offer, so women's trouser suits became common.",
+  "q": "Changes in women's status and in male roles have altered the silhouettes and tailoring that designers offer. Which garment became common as a result?",
+  "a": "Women's tailored trouser suits.",
   "d": [
-   "They altered the silhouettes and tailoring designers offer, so women's full crinoline skirts became common.",
-   "They reduced the range of fabrics and colours designers offer, so women's trouser suits became common.",
-   "They reduced the range of fabrics and colours designers offer, so women's full crinoline skirts became common."
+   "Women's full crinoline skirts.",
+   "Women's tightly laced corsets.",
+   "Women's floor-length ball gowns."
   ]
  },
  "hom-clothing-selection-s2.3.b": {
-  "q": "How do changing social conditions affect what people want to wear, and what do designers and makers do as a result?",
-  "a": "They change what people want to wear, so designers and makers change the garments they produce.",
+  "q": "What do designers and makers do when social conditions change what people want to wear?",
+  "a": "They change the garments they produce to match.",
   "d": [
-   "They change what people want to wear, so designers and makers keep the garments they produce unchanged.",
-   "They change the cost of raw materials, so designers and makers change the garments they produce.",
-   "They change the cost of raw materials, so designers and makers keep the garments they produce unchanged."
+   "They keep the garments they produce unchanged.",
+   "They change the names of the garments they produce.",
+   "They stop producing garments until the trend passes."
   ]
  },
  "hom-clothing-selection-s2.4.0": {
-  "q": "How does prosperity affect consumers' spending on clothing, and why?",
-  "a": "It encourages spending on fashion, including power dressing and luxury items, because consumers have more money to spare.",
+  "q": "Because consumers have more money to spare in prosperous times, how does prosperity affect their spending on clothing?",
+  "a": "It encourages spending on fashion, including power dressing and luxury items.",
   "d": [
-   "It encourages spending on fashion, including power dressing and luxury items, because production costs have fallen.",
-   "It encourages simpler, more sombre, lower-cost clothing choices and cheaper materials, because consumers have more money to spare.",
-   "It encourages simpler, more sombre, lower-cost clothing choices and cheaper materials, because production costs have fallen."
+   "It encourages simpler, more sombre, lower-cost clothing choices.",
+   "It discourages spending on fashion, including power dressing and luxury items.",
+   "It leaves spending on fashion unchanged, including power dressing and luxury items."
   ]
  },
  "hom-clothing-selection-s2.4.1": {
