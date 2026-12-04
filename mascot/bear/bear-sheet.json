@@ -1,0 +1,51 @@
+{
+  "frameWidth": 40,
+  "frameHeight": 40,
+  "groundRow": 32,
+  "note": "Row 32 (0-based) of each frame sits on the top edge of the chat bar; nothing is drawn below it.",
+  "animations": {
+    "walk": {
+      "row": 0,
+      "frames": 8,
+      "fps": 10
+    },
+    "idle": {
+      "row": 1,
+      "frames": 8,
+      "fps": 8
+    },
+    "puton": {
+      "row": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false
+    },
+    "read": {
+      "row": 3,
+      "frames": 16,
+      "fps": 8,
+      "playFirst": "puton"
+    },
+    "write": {
+      "row": 4,
+      "frames": 12,
+      "fps": 8
+    },
+    "wave": {
+      "row": 5,
+      "frames": 8,
+      "fps": 8
+    },
+    "sleep": {
+      "row": 6,
+      "frames": 12,
+      "fps": 6
+    },
+    "surprise": {
+      "row": 7,
+      "frames": 6,
+      "fps": 8,
+      "loop": false
+    }
+  }
+}

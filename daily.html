@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Treehouse · daily Leaving Cert game · barebones</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Silkscreen&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #2a1712;
+      --paper: #fff1dc;
+      --paper-2: #ffe2bd;
+      --brand: #fa4c06;
+      --dusk: #2b1630;
+      --t0: #8c7a70; --t1: #6f8f3a; --t2: #2f8fa8; --t3: #b0369a; --t4: #fa4c06;
+      --px: 4px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--dusk); color: var(--ink); }
+    body { font-family: 'Pixelify Sans', 'Courier New', monospace; overflow: hidden; }
+
+    #scene { position: fixed; inset: 0; overflow: hidden; }
+    #scene canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }
+    #bear { position: absolute; left: 0; top: 0; transform-origin: center; will-change: transform; }
+    #bear.climbing { transition: left 1.8s steps(18), top 1.8s steps(18); }
+    #bear.shake { animation: shake .4s steps(4); }
+    @keyframes shake { 25% { translate: -4px 0; } 75% { translate: 4px 0; } }
+
+    .pop {
+      position: absolute; font-family: 'Silkscreen', monospace; font-size: 22px; color: #fff6d6;
+      text-shadow: 3px 0 0 var(--ink), -3px 0 0 var(--ink), 0 3px 0 var(--ink), 0 -3px 0 var(--ink);
+      pointer-events: none; animation: rise 1.6s steps(12) forwards; white-space: nowrap;
+    }
+    @keyframes rise { from { transform: translateY(0); opacity: 1; } 70% { opacity: 1; } to { transform: translateY(-56px); opacity: 0; } }
+
+    #altimeter {
+      position: absolute; font-family: 'Silkscreen', monospace; font-size: 14px; color: #fff1dc;
+      background: rgba(42, 23, 18, .82); padding: 6px 10px; pointer-events: none;
+      clip-path: polygon(0 4px, 4px 4px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px));
+    }
+
+    /* ---------------------------------------------------------------- panel: a pixel-cut paper sign */
+    #panel {
+      position: fixed; left: max(5vw, 24px); top: 50%; transform: translateY(-50%);
+      width: min(430px, 42vw); background: var(--paper); padding: 26px 26px 24px;
+      clip-path: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px, 100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%, 8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px));
+      box-shadow: inset 0 0 0 4px var(--ink), inset 0 -10px 0 0 var(--paper-2);
+    }
+    .eyebrow { font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; display: flex; justify-content: space-between; gap: 12px; opacity: .78; }
+    h1 { font-size: 46px; line-height: .95; margin: 10px 0 6px; font-weight: 700; letter-spacing: -.01em; }
+    h1 span { color: var(--brand); }
+    .lede { font-size: 18px; line-height: 1.35; margin: 0 0 18px; }
+    .rules { list-style: none; padding: 0; margin: 0 0 22px; font-size: 16px; line-height: 1.4; }
+    .rules li { display: flex; gap: 10px; align-items: baseline; margin-bottom: 6px; }
+    .rules b { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 13px; min-width: 2.2em; color: var(--brand); }
+
+    .chip { display: inline-block; font-family: 'Silkscreen', monospace; font-size: 12px; padding: 3px 8px 2px; background: var(--ink); color: var(--paper); }
+    .question { font-size: 27px; line-height: 1.15; font-weight: 600; margin: 12px 0 18px; text-wrap: balance; }
+    .row { display: flex; gap: 10px; }
+    input[type=text] {
+      flex: 1; min-width: 0; font: 500 20px 'Pixelify Sans', monospace; color: var(--ink);
+      background: #fffaf2; border: 0; padding: 12px 12px 11px; outline: none;
+      box-shadow: inset 0 0 0 3px var(--ink), inset 3px 3px 0 3px #e9d2b2;
+    }
+    input[type=text]:focus { box-shadow: inset 0 0 0 3px var(--brand), inset 3px 3px 0 3px #ffd2b8; }
+    button.go {
+      font: 600 18px 'Pixelify Sans', monospace; color: #fff; background: var(--brand); border: 0; cursor: pointer;
+      padding: 12px 18px 14px; box-shadow: inset 0 -5px 0 0 #b83400, inset 0 0 0 3px var(--ink);
+    }
+    button.go:hover { filter: brightness(1.06); }
+    button.go:active { box-shadow: inset 0 0 0 3px var(--ink); transform: translateY(2px); }
+    button.go:disabled { background: #c9b8a6; box-shadow: inset 0 -5px 0 0 #a8978a, inset 0 0 0 3px var(--ink); cursor: default; }
+    button.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
+    .hint { font-size: 14px; opacity: .65; margin: 10px 0 0; }
+
+    .verdict { font-family: 'Silkscreen', monospace; font-size: 30px; line-height: 1; margin: 16px 0 6px; }
+    .verdict small { font-size: 18px; margin-left: 8px; color: var(--ink); }
+    .said { font-size: 18px; margin: 0 0 14px; }
+    .rarer { font-size: 16px; line-height: 1.4; margin: 0 0 20px; padding: 10px 12px; background: var(--paper-2); }
+    .rarer b { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 12px; display: block; margin-bottom: 3px; opacity: .75; }
+
+    .tiles { display: flex; gap: 6px; margin: 16px 0 14px; }
+    .tiles i { width: 34px; height: 34px; box-shadow: inset 0 0 0 3px var(--ink), inset 0 -6px 0 0 rgba(0,0,0,.18); }
+    .total { font-size: 20px; margin: 0 0 4px; }
+    .next { font-family: 'Silkscreen', monospace; font-size: 12px; opacity: .72; margin: 16px 0 0; }
+    a.quiet { color: var(--ink); font-size: 15px; }
+    .actions { display: flex; align-items: center; gap: 18px; margin-top: 4px; }
+
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+    /* Phones: the scene becomes a band across the top, the sign sits on the earth below it. */
+    @media (max-width: 720px) {
+      body { overflow: auto; }
+      #scene { position: relative; height: 56svh; }
+      #panel {
+        position: relative; left: auto; top: auto; transform: none; width: auto; margin: -14px 10px 16px;
+        padding: 22px 18px 20px;
+      }
+      h1 { font-size: 38px; }
+      .question { font-size: 23px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #bear.climbing { transition: none; }
+      .pop { animation-duration: .01s; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scene" aria-hidden="true">
+    <canvas id="sky"></canvas>
+    <div id="bear"></div>
+    <div id="altimeter">0.0 m</div>
+  </div>
+
+  <main id="panel" aria-live="polite"></main>
+
+  <script src="mascot/bear/bear-mascot.js"></script>
+  <script src="daily-game.js"></script>
+  <script>
+  (function () {
+    var G = DAILY_GAME;
+    var today = new Date();
+    var KEY = 'bb-treehouse-' + G.dayKey(today);
+    var DAY = G.dayNumber(today);
+    var QS = G.questionsFor(today).map(function (i) { return G.BANK[i]; });
+    var TREE_METRES = 10;
+    var TIER_COLOURS = ['var(--t0)', 'var(--t1)', 'var(--t2)', 'var(--t3)', 'var(--t4)'];
+    var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var state;
+    try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+    if (!state || !Array.isArray(state.answers)) state = { answers: [], started: false };
+    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    function total() { return state.answers.reduce(function (s, a) { return s + a.pts; }, 0); }
+    function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
+
+    // ================================================================ scene
+    var sceneEl = document.getElementById('scene');
+    var canvas = document.getElementById('sky');
+    var ctx = canvas.getContext('2d');
+    var L = {};          // layout in scene pixels
+    var back, front;     // pre-rendered static layers
+    var clouds = [], birds = [];
+
+    var SKY = ['#2b1630', '#4a1d3c', '#7a2843', '#b23a3f', '#e0562f', '#fa7a2a', '#fda042', '#ffc46a'];
+
+    function layout() {
+      var w = sceneEl.clientWidth, h = sceneEl.clientHeight;
+      var s = Math.max(2, Math.round(h / 220));
+      var W = Math.ceil(w / s), H = Math.ceil(h / s);
+      var narrow = W < 220;
+      L = {
+        s: s, W: W, H: H, narrow: narrow,
+        horizon: Math.round(H * 0.64),
+        ground: H - Math.max(14, Math.round(H * 0.12)),
+        trunkX: Math.round(W * (narrow ? 0.64 : 0.72)),
+        trunkW: 8,
+        house: Math.round(H * (narrow ? 0.26 : 0.22)),
+        sunX: Math.round(W * (narrow ? 0.28 : 0.53)),
+        sunR: Math.round(H * 0.15)
+      };
+      canvas.width = W; canvas.height = H;
+      canvas.style.width = W * s + 'px'; canvas.style.height = H * s + 'px';
+    }
+
+    function layer() { var c = document.createElement('canvas'); c.width = L.W; c.height = L.H; return c; }
+    function rect(c, col, x, y, w, h) { c.fillStyle = col; c.fillRect(x, y, w, h); }
+    function blob(c, col, cx, cy, r) {   // a filled pixel circle
+      c.fillStyle = col;
+      for (var y = -r; y <= r; y++) { var hw = Math.round(Math.sqrt(r * r - y * y)); c.fillRect(cx - hw, cy + y, hw * 2 + 1, 1); }
+    }
+
+    function paintBack() {
+      back = layer(); var c = back.getContext('2d');
+      // Sky: flat bands with a checker-dithered seam between each pair.
+      var band = L.horizon / SKY.length;
+      SKY.forEach(function (col, i) { rect(c, col, 0, Math.round(i * band), L.W, Math.ceil(band) + 1); });
+      for (var i = 1; i < SKY.length; i++) {
+        var y0 = Math.round(i * band);
+        c.fillStyle = SKY[i - 1];
+        for (var y = y0; y < y0 + 3; y++) for (var x = (y % 2); x < L.W; x += 2) if (y - y0 < 2 || x % 4 === 0) c.fillRect(x, y, 1, 1);
+      }
+      // Sun with a dithered halo and the classic stripe cuts across its lower half.
+      var sx = L.sunX, sy = L.horizon - Math.round(L.sunR * 0.35), r = L.sunR;
+      c.fillStyle = '#ffd27a';
+      for (var yy = -r - 6; yy <= r + 6; yy++) for (var xx = -r - 6; xx <= r + 6; xx++) {
+        var d = Math.sqrt(xx * xx + yy * yy);
+        if (d > r + 1 && d < r + 6 && (xx + yy) % 2 === 0 && (d < r + 3 || (xx % 2 === 0 && yy % 2 === 0))) c.fillRect(sx + xx, sy + yy, 1, 1);
+      }
+      blob(c, '#ffb347', sx, sy, r);
+      blob(c, '#ffd98a', sx - 1, sy - 1, r - 3);
+      blob(c, '#fff0b8', sx - Math.round(r * .3), sy - Math.round(r * .3), Math.max(2, Math.round(r * .35)));
+      for (var k = 0, yS = sy + 2; yS < sy + r; k++, yS += 4 + k) {
+        rect(c, SKY[SKY.length - 1 - Math.min(2, k >> 1)], sx - r, yS, r * 2 + 1, 1 + (k >> 1));
+      }
+    }
+
+    function paintFront() {
+      front = layer(); var c = front.getContext('2d');
+      var R = G.rng(7), W = L.W, H = L.H, hz = L.horizon;
+      // Far hills, then nearer hills.
+      [['#c4523d', 0.08, 0.021, 6], ['#8a3340', 0.05, 0.034, 2]].forEach(function (hill, n) {
+        for (var x = 0; x < W; x++) {
+          var top = hz - Math.round(H * hill[1] * (1 + Math.sin(x * hill[2] + n * 2) * 0.6 + Math.sin(x * hill[2] * 2.7) * 0.25)) + hill[3];
+          rect(c, hill[0], x, top, 1, hz - top + 1);
+        }
+      });
+      // Plains: golden at the horizon, cooling to green as they come closer.
+      var GRASS = ['#b7853a', '#9a7a34', '#7d7231', '#5f6a2c', '#4a5c27', '#3a4d22', '#2e4020'];
+      var depth = H - hz;
+      for (var y = hz; y < H; y++) {
+        var t = Math.pow((y - hz) / depth, 0.8);
+        var gi = Math.min(GRASS.length - 1, Math.floor(t * GRASS.length));
+        rect(c, GRASS[gi], 0, y, W, 1);
+        if (gi > 0 && (y - hz) % 2 === 0) {                       // dither the seam
+          var seam = Math.floor(Math.pow((y - hz + 1) / depth, 0.8) * GRASS.length) !== gi;
+          if (seam) for (var x2 = y % 4; x2 < W; x2 += 4) rect(c, GRASS[gi - 1], x2, y, 1, 1);
+        }
+      }
+      // Long tree shadow, cast away from the sun.
+      var shY = L.ground + 1, shX = L.trunkX + L.trunkW, shLen = Math.round(W * 0.28);
+      for (var i = 0; i < shLen; i++) if (i % 3 !== 2 || i < shLen * 0.6) rect(c, 'rgba(20,24,10,.32)', shX + i, shY + (i > shLen * .5 ? 1 : 0), 1, 2);
+      // Grass tufts and flowers, thicker toward the front.
+      for (var n2 = 0; n2 < W * 2.2; n2++) {
+        var gy = hz + 2 + Math.floor(Math.pow(R(), 0.55) * (depth - 2)), gx = Math.floor(R() * W);
+        var near = (gy - hz) / depth, tall = 1 + Math.round(near * 3 * R());
+        rect(c, R() < .5 ? '#2a3a1a' : '#d9a24a', gx, gy - tall, 1, tall);
+        if (near > .4 && R() < .5) rect(c, '#2a3a1a', gx + 1, gy - tall + 1, 1, tall - 1);
+        if (R() < .06) rect(c, R() < .5 ? '#ffe08a' : '#ff6b4a', gx, gy - tall - 1, 1, 1);
+      }
+      paintTree(c, R);
+    }
+
+    function paintTree(c, R) {
+      var x = L.trunkX, w = L.trunkW, top = L.house, bot = L.ground;
+      // Roots
+      rect(c, '#3e2016', x - 3, bot - 2, w + 6, 3); rect(c, '#3e2016', x - 5, bot, 3, 1); rect(c, '#3e2016', x + w + 2, bot, 3, 1);
+      rect(c, '#b0602e', x - 3, bot - 2, 2, 1);
+      // Trunk: sun-lit on the left, bark flecks down the middle.
+      rect(c, '#6b3a22', x, top, w, bot - top);
+      rect(c, '#b0602e', x, top, 2, bot - top);
+      rect(c, '#e0803a', x, top, 1, bot - top);
+      rect(c, '#3e2016', x + w - 2, top, 2, bot - top);
+      for (var y = top + 3; y < bot - 3; y += 2) if (R() < .45) rect(c, R() < .5 ? '#4e2a1a' : '#8a4a26', x + 2 + Math.floor(R() * (w - 4)), y, 1, 1 + Math.floor(R() * 3));
+      // A knot hole and a side branch partway up.
+      var mid = Math.round(top + (bot - top) * 0.55);
+      rect(c, '#2a140c', x + 3, mid, 2, 3);
+      rect(c, '#6b3a22', x + w, mid - 10, 10, 2); rect(c, '#6b3a22', x + w + 8, mid - 14, 2, 4);
+      leaves(c, R, x + w + 10, mid - 17, 6);
+      // Canopy behind the treehouse.
+      var cx = x + (w >> 1);
+      [[-20, 4, 12], [22, 2, 13], [0, -6, 15], [-10, 10, 10], [14, 12, 10], [-26, -4, 8], [28, -6, 8]].forEach(function (b) {
+        leaves(c, R, cx + b[0], top + b[1] - 10, b[2]);
+      });
+      paintHouse(c, cx, top);
+      // Leaves overlapping the platform edges so the house sits *in* the tree.
+      leaves(c, R, cx + 26, top + 6, 7); leaves(c, R, cx - 30, top + 8, 6);
+    }
+
+    function leaves(c, R, cx, cy, r) {
+      blob(c, '#1f3319', cx, cy + 1, r);
+      blob(c, '#2f4a22', cx, cy, r - 1);
+      blob(c, '#4a6a2a', cx - Math.round(r * .3), cy - Math.round(r * .3), Math.max(1, r - 4));
+      // Sunset rim light on the side facing the sun.
+      for (var y = -r + 2; y < r - 1; y++) {
+        var hw = Math.round(Math.sqrt(r * r - y * y));
+        if (R() < .8) rect(c, y < 0 ? '#e0903a' : '#b0702e', cx - hw, cy + y, 1, 1);
+      }
+      for (var k = 0; k < r; k++) if (R() < .5) rect(c, '#1f3319', cx - r + 2 + Math.floor(R() * (2 * r - 3)), cy - r + 3 + Math.floor(R() * (2 * r - 4)), 1, 1);
+    }
+
+    function paintHouse(c, cx, floor) {
+      var pl = cx - 30, pw = 54;
+      L.platformL = pl;
+      // Platform and its brace
+      rect(c, '#3e2016', pl, floor, pw, 4); rect(c, '#a8703c', pl, floor, pw, 2); rect(c, '#d4925a', pl, floor, pw, 1);
+      for (var i = pl + 3; i < pl + pw; i += 6) rect(c, '#3e2016', i, floor + 1, 1, 1);
+      rect(c, '#4e2a1a', pl + 4, floor + 4, 2, 6); rect(c, '#4e2a1a', pl + 6, floor + 9, 6, 2);
+      // Rail on the left
+      rect(c, '#8a5a32', pl, floor - 7, 1, 7); rect(c, '#8a5a32', pl, floor - 7, 14, 1); rect(c, '#8a5a32', pl + 7, floor - 7, 1, 7);
+      // House body: horizontal planks
+      var hx = cx - 6, hw = 26, hh = 18, hy = floor - hh;
+      rect(c, '#3e2016', hx - 1, hy, hw + 2, hh);
+      for (var y = hy + 1; y < floor; y++) rect(c, (y - hy) % 3 === 0 ? '#7a4a28' : '#a8703c', hx, y, hw, 1);
+      rect(c, '#c48850', hx, hy + 1, 2, hh - 1);
+      // Window, glowing like someone left a lamp on
+      rect(c, '#3e2016', hx + 4, hy + 5, 9, 8); rect(c, '#ffd27a', hx + 5, hy + 6, 7, 6); rect(c, '#fff0b8', hx + 5, hy + 6, 3, 2);
+      rect(c, '#3e2016', hx + 8, hy + 6, 1, 6); rect(c, '#3e2016', hx + 5, hy + 9, 7, 1);
+      // Door
+      rect(c, '#3e2016', hx + 16, hy + 6, 8, hh - 6); rect(c, '#5a3320', hx + 17, hy + 7, 6, hh - 7); rect(c, '#ffd27a', hx + 21, hy + 12, 1, 1);
+      // Roof: stepped, lit on the sun side
+      for (var r = 0; r < 12; r++) {
+        var rw = hw + 8 - r * 2 - (r > 8 ? 2 : 0);
+        var rx = cx + 7 - (rw >> 1);
+        rect(c, '#3e2016', rx - 1, hy - 1 - r, rw + 2, 1);
+        rect(c, '#7a2e22', rx, hy - 1 - r, rw, 1);
+        rect(c, '#c4543a', rx, hy - 1 - r, Math.max(1, rw >> 1), 1);
+      }
+      rect(c, '#3e2016', cx - 7, hy - 1, hw + 10, 1);
+      // Flag in barebones orange
+      var fx = cx + 7, fy = hy - 13;
+      rect(c, '#3e2016', fx, fy - 9, 1, 10);
+      rect(c, '#fa4c06', fx + 1, fy - 9, 6, 2); rect(c, '#fa4c06', fx + 1, fy - 7, 4, 2); rect(c, '#ff8a4a', fx + 1, fy - 9, 6, 1);
+    }
+
+    function seedSky() {
+      var R = G.rng(42);
+      clouds = [0, 1, 2, 3].map(function (i) {
+        return { x: R() * L.W, y: Math.round(L.horizon * (0.12 + i * 0.13 + R() * 0.06)), w: 14 + Math.floor(R() * 22), v: 0.06 + R() * 0.08 };
+      });
+      birds = [0, 1, 2].map(function (i) { return { x: R() * L.W, y: Math.round(L.horizon * (0.25 + R() * 0.3)), v: 0.25 + R() * 0.2, p: i }; });
+    }
+
+    function drawCloud(cl) {
+      var x = Math.round(cl.x), y = cl.y, w = cl.w;
+      rect(ctx, '#d4553a', x + 3, y - 2, w - 8, 2);
+      rect(ctx, '#ff8a5a', x, y, w, 3);
+      rect(ctx, '#ff8a5a', x + 4, y - 1, w - 10, 1);
+      rect(ctx, '#ffc78a', x + 2, y + 3, w - 4, 1);
+      rect(ctx, '#ffe2a8', x + 5, y + 4, w - 12, 1);
+    }
+
+    var tick = 0;
+    function frame() {
+      ctx.drawImage(back, 0, 0);
+      clouds.forEach(function (cl) { drawCloud(cl); if (!still) { cl.x += cl.v; if (cl.x > L.W) cl.x = -cl.w; } });
+      birds.forEach(function (b) {
+        var x = Math.round(b.x), y = b.y, up = ((tick >> 2) + b.p) % 2;
+        ctx.fillStyle = '#2b1630';
+        ctx.fillRect(x, y, 1, 1); ctx.fillRect(x - 1, y - up, 1, 1); ctx.fillRect(x + 1, y - up, 1, 1); ctx.fillRect(x - 2, y - 1, 1, 1); ctx.fillRect(x + 2, y - 1, 1, 1);
+        if (!still) { b.x -= b.v; if (b.x < -4) b.x = L.W + 4; }
+      });
+      ctx.drawImage(front, 0, 0);
+      tick++;
+    }
+
+    function build() {
+      layout(); paintBack(); paintFront(); seedSky(); frame(); placeBear(false);
+    }
+
+    // ================================================================ bear
+    var bearEl = document.getElementById('bear');
+    var altEl = document.getElementById('altimeter');
+    var bear = null;
+
+    function playFresh(anim) { bear.anim = null; bear.play(anim); }
+    function freeze() { clearInterval(bear.timer); }
+
+    // Where the bear is for a given climb fraction, in scene pixels (top-left of his 40x40 frame).
+    // Rotating him -90° turns his walk cycle into a climb, with his feet on the trunk.
+    function bearSpot(f) {
+      if (f <= 0) return { x: L.trunkX - 34, y: L.ground - 32, rot: 0 };
+      if (f >= 1) return { x: L.platformL - 4, y: L.house - 32, rot: 0 };
+      var lowY = L.ground - 30, highY = L.house + 14;
+      return { x: L.trunkX - 31, y: Math.round(lowY - f * (lowY - highY)), rot: -90 };
+    }
+
+    function placeBear(animate) {
+      if (!bear) bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' });
+      bear.setScale(L.s);
+      var f = climbFraction(), p = bearSpot(f), s = L.s;
+      var wasRot = bearEl.dataset.rot === '-90';
+      bearEl.dataset.rot = p.rot;
+      bearEl.classList.toggle('climbing', !!animate && !still);
+      bearEl.style.transform = p.rot ? 'rotate(-90deg)' : '';
+      bearEl.style.left = p.x * s + 'px';
+      bearEl.style.top = p.y * s + 'px';
+      altEl.textContent = (f * TREE_METRES).toFixed(1) + ' m';
+      altEl.style.left = (L.trunkX + L.trunkW + 4) * s + 'px';
+      altEl.style.top = Math.max(L.house + 22, (p.y + 12)) * s + 'px';
+      if (!animate || still) {
+        if (f >= 1) playFresh('wave'); else if (p.rot) { playFresh('walk'); freeze(); } else playFresh('idle');
+        return;
+      }
+      playFresh('walk');
+      setTimeout(function () {
+        if (f >= 1) playFresh('wave'); else if (p.rot) freeze(); else playFresh('idle');
+      }, 1850);
+      return wasRot;
+    }
+
+    function pop(text, colour) {
+      var el = document.createElement('div');
+      el.className = 'pop'; el.textContent = text; el.style.color = colour;
+      el.style.left = (parseFloat(bearEl.style.left) + 40 * L.s * 0.2) + 'px';
+      el.style.top = (parseFloat(bearEl.style.top)) + 'px';
+      sceneEl.appendChild(el);
+      setTimeout(function () { el.remove(); }, 1700);
+    }
+
+    function miss() {
+      if (bearEl.dataset.rot !== '-90') playFresh('surprise');
+      bearEl.classList.remove('shake'); void bearEl.offsetWidth; bearEl.classList.add('shake');
+      setTimeout(function () { if (climbFraction() <= 0 && !state.done) playFresh('idle'); }, 1200);
+    }
+
+    // ================================================================ game UI
+    var panel = document.getElementById('panel');
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); }
+    function eyebrow(left) { return '<div class="eyebrow"><span>' + left + '</span><span>Day ' + DAY + '</span></div>'; }
+
+    function renderIntro() {
+      panel.innerHTML = eyebrow('Daily game') +
+        '<h1>Tree<span>house</span></h1>' +
+        '<p class="lede">Five questions. Type one answer to each. The rarer the right answer, the higher the bear climbs.</p>' +
+        '<ul class="rules">' +
+          '<li><b>+25</b><span>Common answer, the one everyone says</span></li>' +
+          '<li><b>+100</b><span>Very rare answer, the one nobody thinks of</span></li>' +
+          '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
+        '</ul>' +
+        '<button class="go" id="start" type="button">Start climbing</button>';
+      document.getElementById('start').onclick = function () { state.started = true; save(); render(); };
+      document.getElementById('start').focus();
+    }
+
+    function renderQuestion() {
+      var i = state.answers.length, q = QS[i];
+      panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
+        '<p style="margin:14px 0 0"><span class="chip">' + esc(q.s) + '</span></p>' +
+        '<p class="question" id="qtext">' + esc(q.q) + '</p>' +
+        '<form class="row" id="f" autocomplete="off">' +
+          '<label class="sr" for="ans">Your answer</label>' +
+          '<input type="text" id="ans" placeholder="One answer" maxlength="60" spellcheck="false" autocapitalize="off" aria-describedby="qtext" />' +
+          '<button class="go" type="submit" id="send" disabled>Climb</button>' +
+        '</form>' +
+        '<p class="hint">Small typos still count, minus 10.</p>';
+      var input = document.getElementById('ans'), send = document.getElementById('send');
+      input.oninput = function () { send.disabled = !input.value.trim(); };
+      document.getElementById('f').onsubmit = function (e) {
+        e.preventDefault();
+        if (!input.value.trim()) return;
+        submit(input.value.trim());
+      };
+      input.focus({ preventScroll: true });
+    }
+
+    function submit(text) {
+      var q = QS[state.answers.length], r = G.score(q, text);
+      state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
+      if (state.answers.length === QS.length) state.done = true;
+      save();
+      if (r.pts > 0) { placeBear(true); pop('+' + r.pts, TIER_COLOURS[r.tier].replace('var(--t4)', '#ffb37a')); }
+      else miss();
+      renderResult();
+    }
+
+    function renderResult() {
+      var i = state.answers.length - 1, q = QS[i], a = state.answers[i];
+      var rarer = q.a.filter(function (x, k) { return k !== a.idx && x[1] > a.tier; })
+        .sort(function (x, y) { return y[1] - x[1]; }).slice(0, 3).map(function (x) { return x[0]; });
+      var last = i === QS.length - 1;
+      panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
+        '<p class="question" style="font-size:20px;margin:12px 0 0">' + esc(q.q) + '</p>' +
+        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>+' + a.pts + '</small></p>' +
+        '<p class="said">' + (a.idx < 0
+          ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.'
+          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '.')) + '</p>' +
+        (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
+        '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
+      var next = document.getElementById('next');
+      next.onclick = render;
+      next.focus({ preventScroll: true });
+    }
+
+    function renderEnd() {
+      var pts = total(), f = climbFraction();
+      var head = f >= 1 ? 'He made it to the <span>treehouse</span>.' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
+      panel.innerHTML = eyebrow('Today\'s climb') +
+        '<h1 style="font-size:34px;line-height:1.05">' + head + '</h1>' +
+        '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
+          return '<i title="Q' + (k + 1) + ': ' + G.TIER_NAMES[a.tier] + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
+        }).join('') + '</div>' +
+        '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
+        '<p class="next" id="countdown"></p>' +
+        '<div class="actions" style="margin-top:18px"><a class="go" href="app.html" style="text-decoration:none;display:inline-block;font:600 18px \'Pixelify Sans\';color:#fff;background:var(--brand);padding:12px 18px 14px;box-shadow:inset 0 -5px 0 0 #b83400, inset 0 0 0 3px var(--ink)">Back to studying</a></div>';
+      countdown();
+    }
+
+    function countdown() {
+      var el = document.getElementById('countdown'); if (!el) return;
+      var now = new Date(), mid = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      var m = Math.ceil((mid - now) / 60000);
+      el.textContent = 'New tree in ' + Math.floor(m / 60) + 'h ' + (m % 60) + 'm';
+    }
+
+    function render() {
+      if (state.done) renderEnd();
+      else if (!state.started) renderIntro();
+      else renderQuestion();
+    }
+
+    // ================================================================ go
+    build();
+    render();
+    setInterval(frame, still ? 60000 : 100);
+    setInterval(countdown, 30000);
+    var resizeT;
+    addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(build, 120); });
+  })();
+  </script>
+</body>
+</html>
