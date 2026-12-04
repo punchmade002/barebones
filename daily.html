@@ -133,6 +133,11 @@
     var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     var state;
+    // ?replay wipes today's run (handy for testing; the game is client-side so this gives nothing away).
+    if (/[?&]replay\b/.test(location.search)) {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      history.replaceState(null, '', location.pathname);
+    }
     try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
     if (!state || !Array.isArray(state.answers)) state = { answers: [], started: false };
     function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
