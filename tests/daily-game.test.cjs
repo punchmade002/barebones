@@ -100,3 +100,19 @@ test("no two answers in a question share a match key", () => {
     }));
   }
 });
+
+test("picking subjects limits the daily and replay questions to them", () => {
+  const picked = ["Geography", "History"];
+  const day = G.questionsFor(new Date(2026, 11, 4), picked);
+  assert.equal(new Set(day).size, G.PER_DAY);
+  assert.ok(day.every((i) => picked.includes(G.BANK[i].s)));
+  assert.notDeepEqual(G.questionsFor(new Date(2026, 11, 5), picked), day);
+  for (let n = 0; n < 6; n++) {
+    const r = G.randomRound(day, Math.random, picked);
+    assert.equal(new Set(r).size, G.PER_DAY);
+    assert.ok(r.every((i) => picked.includes(G.BANK[i].s)));
+  }
+  assert.equal(G.countFor(picked), G.BANK.filter((q) => picked.includes(q.s)).length);
+  assert.equal(G.countFor(null), G.BANK.length);
+  assert.ok(G.SUBJECTS.length >= 10);
+});

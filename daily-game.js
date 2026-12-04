@@ -291,23 +291,33 @@
     for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = o[i]; o[i] = o[j]; o[j] = t; }
     return o;
   })();
-  function questionsFor(d) {
-    var n = dayNumber(d), out = [];
-    for (var i = 0; i < PER_DAY; i++) out.push(ORDER[(((n - 1) * PER_DAY + i) % ORDER.length + ORDER.length) % ORDER.length]);
+  // Subjects in bank order, and how many questions each has.
+  var SUBJECTS = [];
+  BANK.forEach(function (q) { if (SUBJECTS.indexOf(q.s) < 0) SUBJECTS.push(q.s); });
+  function inSubjects(subjects) {
+    return function (i) { return !subjects || subjects.indexOf(BANK[i].s) >= 0; };
+  }
+  function countFor(subjects) { return BANK.filter(function (_, i) { return inSubjects(subjects)(i); }).length; }
+
+  // The day's questions: the next five from the fixed shuffle, among the chosen subjects (all if none given).
+  function questionsFor(d, subjects) {
+    var order = ORDER.filter(inSubjects(subjects)), n = dayNumber(d), out = [];
+    for (var i = 0; i < Math.min(PER_DAY, order.length); i++) out.push(order[(((n - 1) * PER_DAY + i) % order.length + order.length) % order.length]);
     return out;
   }
 
-  // A replay round: five random questions, avoiding the ones in `seen` until the bank runs out.
-  function randomRound(seen, random) {
+  // A replay round: five random questions from the chosen subjects, avoiding the ones in `seen` until they run out.
+  function randomRound(seen, random, subjects) {
     random = random || Math.random;
-    var pool = BANK.map(function (_, i) { return i; }).filter(function (i) { return seen.indexOf(i) < 0; });
-    if (pool.length < PER_DAY) pool = BANK.map(function (_, i) { return i; });
+    var allowed = BANK.map(function (_, i) { return i; }).filter(inSubjects(subjects));
+    var pool = allowed.filter(function (i) { return seen.indexOf(i) < 0; });
+    if (pool.length < PER_DAY) pool = allowed.slice();
     for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(random() * (i + 1)); var x = pool[i]; pool[i] = pool[j]; pool[j] = x; }
     return pool.slice(0, PER_DAY);
   }
 
   global.DAILY_GAME = {
-    BANK: BANK, TIER_NAMES: TIER_NAMES, TIER_POINTS: TIER_POINTS, TREEHOUSE_AT: TREEHOUSE_AT, PER_DAY: PER_DAY,
+    BANK: BANK, SUBJECTS: SUBJECTS, countFor: countFor, TIER_NAMES: TIER_NAMES, TIER_POINTS: TIER_POINTS, TREEHOUSE_AT: TREEHOUSE_AT, PER_DAY: PER_DAY,
     key: key, match: match, score: score, climbTotal: climbTotal, dayKey: dayKey, dayNumber: dayNumber, questionsFor: questionsFor, randomRound: randomRound, rng: rng
   };
 })(typeof window !== 'undefined' ? window : globalThis);
