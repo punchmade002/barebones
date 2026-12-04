@@ -16,11 +16,28 @@ const q = (text) => {
 };
 
 test("plurals, case, accents and articles match for free", () => {
-  assert.equal(G.score(q("Name a noble gas."), "  ARGON ").pts, 60);
-  assert.equal(G.score(q("Name a signatory of the 1916 Proclamation."), "Eamonn Ceannt").pts, 80);
-  assert.equal(G.score(q("Name a play by Shakespeare."), "tempest").pts, 60);
-  assert.equal(G.score(q("Name a region of the electromagnetic spectrum."), "x ray").pts, 40);
-  assert.equal(G.score(q("Name a day of the week in Irish."), "de ceadaoin").pts, 80);
+  assert.equal(G.score(q("Name a noble gas."), "  ARGON ").pts, 50);
+  assert.equal(G.score(q("Name a signatory of the 1916 Proclamation."), "Eamonn Ceannt").pts, 90);
+  assert.equal(G.score(q("Name a play by Shakespeare."), "tempest").pts, 50);
+  assert.equal(G.score(q("Name a region of the electromagnetic spectrum."), "x ray").pts, 20);
+  assert.equal(G.score(q("Name a day of the week in Irish."), "de ceadaoin").pts, 90);
+});
+
+test("3 good (rare) and 2 alright (uncommon) answers reach the treehouse; less doesn't", () => {
+  const [wrong, common, uncommon, rare, veryRare] = G.TIER_POINTS;
+  assert.ok(common < 40 && rare > 80, "common answers climb less and rare ones more than before");
+  assert.ok(G.climbTotal([rare, rare, rare, uncommon, uncommon]) >= G.TREEHOUSE_AT);
+  assert.ok(G.climbTotal([rare, rare, rare, uncommon, common]) < G.TREEHOUSE_AT);
+  assert.ok(G.climbTotal([rare, rare, rare, uncommon, wrong]) < G.TREEHOUSE_AT);
+  assert.ok(G.climbTotal([uncommon, uncommon, uncommon, uncommon, uncommon]) < G.TREEHOUSE_AT);
+  assert.ok(G.climbTotal([veryRare, veryRare, rare, uncommon, common]) >= G.TREEHOUSE_AT);
+});
+
+test("a wrong answer slides him down a little, but never below the ground", () => {
+  const [wrong, , uncommon, rare] = G.TIER_POINTS;
+  assert.ok(wrong < 0 && -wrong <= uncommon / 2, "a small slide, not a fall");
+  assert.equal(G.climbTotal([rare, wrong]), rare + wrong);
+  assert.equal(G.climbTotal([wrong, wrong, uncommon]), uncommon, "wrong answers on the ground cost nothing later");
 });
 
 test("aliases score as their answer", () => {
@@ -28,14 +45,15 @@ test("aliases score as their answer", () => {
   assert.equal(G.score(q("Name a country in the EU."), "Holland").tier, 2);
 });
 
-test("typos cost 10; wrong answers, number and numeral near-misses score 0", () => {
+test("typos cost 10; wrong answers, number and numeral near-misses are wrong", () => {
   const r = G.score(q("Name a halogen."), "astatin");
-  assert.deepEqual([r.tier, r.typo, r.pts], [4, true, 90]);
-  assert.equal(G.score(q("Name a noble gas."), "oxygen").pts, 0);
-  assert.equal(G.score(q("Name a prime number under 100."), "57").pts, 0);
-  assert.equal(G.score(q("Name a prime number under 100."), "54").pts, 0);
-  assert.equal(G.score(q("Name a Tudor monarch of England."), "Henry VI").pts, 0);
-  assert.equal(G.score(q("Name a noble gas."), "").pts, 0);
+  assert.deepEqual([r.tier, r.typo, r.pts], [4, true, 110]);
+  const wrong = G.TIER_POINTS[0];
+  assert.equal(G.score(q("Name a noble gas."), "oxygen").pts, wrong);
+  assert.equal(G.score(q("Name a prime number under 100."), "57").pts, wrong);
+  assert.equal(G.score(q("Name a prime number under 100."), "54").pts, wrong);
+  assert.equal(G.score(q("Name a Tudor monarch of England."), "Henry VI").pts, wrong);
+  assert.equal(G.score(q("Name a noble gas."), "").tier, 0);
 });
 
 test("every day gets five different questions and days don't overlap", () => {

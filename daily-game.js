@@ -210,9 +210,10 @@
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
-  var TIER_POINTS = [0, 40, 60, 80, 100];
+  // Rare answers climb much further than common ones; a wrong answer (tier 0) slides him back a little.
+  var TIER_POINTS = [-20, 20, 50, 90, 120];
   var TYPO_PENALTY = 10;
-  var TREEHOUSE_AT = 350;      // points needed to reach the top
+  var TREEHOUSE_AT = 370;      // points needed to reach the top: 3 rare + 2 uncommon answers
   var PER_DAY = 5;
   var LAUNCH = Date.UTC(2026, 11, 4);
 
@@ -258,9 +259,14 @@
 
   function score(question, input) {
     var m = match(question, input);
-    if (!m) return { idx: -1, typo: false, tier: 0, pts: 0 };
+    if (!m) return { idx: -1, typo: false, tier: 0, pts: TIER_POINTS[0] };
     var tier = question.a[m.idx][1];
     return { idx: m.idx, typo: m.typo, tier: tier, pts: Math.max(0, TIER_POINTS[tier] - (m.typo ? TYPO_PENALTY : 0)) };
+  }
+
+  // Height in points after a run of answers. He can't slide below the ground, so a wrong first answer costs nothing.
+  function climbTotal(pts) {
+    return pts.reduce(function (s, p) { return Math.max(0, s + p); }, 0);
   }
 
   function dayKey(d) {
@@ -302,6 +308,6 @@
 
   global.DAILY_GAME = {
     BANK: BANK, TIER_NAMES: TIER_NAMES, TIER_POINTS: TIER_POINTS, TREEHOUSE_AT: TREEHOUSE_AT, PER_DAY: PER_DAY,
-    key: key, match: match, score: score, dayKey: dayKey, dayNumber: dayNumber, questionsFor: questionsFor, randomRound: randomRound, rng: rng
+    key: key, match: match, score: score, climbTotal: climbTotal, dayKey: dayKey, dayNumber: dayNumber, questionsFor: questionsFor, randomRound: randomRound, rng: rng
   };
 })(typeof window !== 'undefined' ? window : globalThis);

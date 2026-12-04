@@ -143,7 +143,8 @@
     try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
     if (!state || !Array.isArray(state.answers)) state = { answers: [], started: false };
     function save() { if (!round) try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
-    function total() { return state.answers.reduce(function (s, a) { return s + a.pts; }, 0); }
+    function totalAfter(n) { return G.climbTotal(state.answers.slice(0, n).map(function (a) { return a.pts; })); }
+    function total() { return totalAfter(state.answers.length); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
 
     // ================================================================ world
@@ -439,8 +440,26 @@
       place();
     }
 
+    // A wrong answer: he slips back down the trunk to where the score now puts him.
+    function slide() {
+      if (B.mode === 'top') { B.x = L.trunkX - 25; B.y = onTrunkY(1); }
+      B.mode = 'slide'; B.target = onTrunkY(climbFraction()); B.react = 0;
+      showFrame('climb', 0);
+      if (still) finishSlide();
+    }
+
+    function finishSlide() {
+      if (climbFraction() <= 0) { B.mode = 'ground'; B.x = L.trunkX - 32; B.y = L.ground - 32; play('idle'); }
+      else { B.mode = 'hold'; B.y = B.target; showFrame('climb', 0); }
+      place();
+    }
+
     function stepBear() {
-      if (B.mode === 'climb') {
+      if (B.mode === 'slide') {
+        if (B.target - B.y <= SHIFT) { B.y = B.target; finishSlide(); return; }
+        B.y += SHIFT;   // slipping is quicker than climbing: SHIFT per tick, not per 4-frame loop
+        place();
+      } else if (B.mode === 'climb') {
         B.k = (B.k + 1) % 4;
         if (B.k === 0) {
           if (B.y - B.target <= SHIFT) { B.y = B.target; finishClimb(); return; }
@@ -471,8 +490,9 @@
       setTimeout(function () { el.remove(); }, 1700);
     }
 
-    function miss() {
-      if (B.mode === 'ground') play('surprise');
+    function miss(drop) {
+      if (drop < 0) { slide(); pop('−' + -drop, POP_COLOURS[0]); }
+      else if (B.mode === 'ground') play('surprise');
       bearEl.classList.remove('shake'); void bearEl.offsetWidth; bearEl.classList.add('shake');
       setTimeout(function () { if (B.mode === 'ground') play('idle'); }, 1200);
     }
@@ -489,6 +509,7 @@
         '<ul class="rules">' +
           '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
           '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
+          '<li><b>−' + -G.TIER_POINTS[0] + '</b><span>Wrong answer, he slides back down a bit</span></li>' +
           '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
         '</ul>' +
         '<button class="go" id="start" type="button">Start climbing</button>';
@@ -518,12 +539,12 @@
     }
 
     function submit(text) {
-      var q = QS[state.answers.length], r = G.score(q, text);
+      var q = QS[state.answers.length], r = G.score(q, text), before = total();
       state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
       if (state.answers.length === QS.length) state.done = true;
       save();
       if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
-      else miss();
+      else miss(total() - before);
       renderResult();
     }
 
@@ -532,11 +553,12 @@
       var rarer = q.a.filter(function (x, k) { return k !== a.idx && x[1] > a.tier; })
         .sort(function (x, y) { return y[1] - x[1]; }).slice(0, 3).map(function (x) { return x[0]; });
       var last = i === QS.length - 1;
+      var change = totalAfter(i + 1) - totalAfter(i);   // a wrong answer on the ground costs nothing
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p class="question" style="font-size:26px;margin:12px 0 0">' + esc(q.q) + '</p>' +
-        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>+' + a.pts + '</small></p>' +
+        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
         '<p class="said">' + (a.idx < 0
-          ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.'
+          ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.' + (change < 0 ? ' He slips down a little.' : '')
           : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '. ' + CHEERS[a.tier])) + '</p>' +
         (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
         '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
