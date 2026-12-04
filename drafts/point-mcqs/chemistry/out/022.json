@@ -5,7 +5,7 @@
   "d": [
    "Kc increases: the concentrations change, and the new equilibrium mixture gives a larger value of Kc.",
    "Kc decreases: the concentrations change, and the new equilibrium mixture gives a smaller value of Kc.",
-   "Kc doubles: the concentrations change, and the new equilibrium mixture gives a value of Kc twice as large."
+   "Kc is unchanged: the concentrations stay fixed, because the new equilibrium mixture is identical to the old one."
   ]
  },
  "chem18-s1.6.3": {
@@ -40,8 +40,8 @@
   "a": "If Kc rises with temperature the forward reaction is endothermic, so heating favours products; if Kc falls with temperature it is exothermic, so heating favours reactants.",
   "d": [
    "If Kc rises with temperature the forward reaction is exothermic, so heating favours reactants; if Kc falls with temperature it is endothermic, so heating favours products.",
-   "If Kc rises with temperature the forward reaction is endothermic, so heating favours reactants; if Kc falls with temperature it is exothermic, so heating favours products.",
-   "If Kc rises with temperature the forward reaction is exothermic, so heating favours products; if Kc falls with temperature it is endothermic, so heating favours reactants."
+   "If Kc rises with temperature the forward reaction is faster than the reverse, so heating favours products; if Kc falls with temperature it is slower, so heating favours reactants.",
+   "If Kc rises with temperature the forward reaction is reversible, so heating favours products; if Kc falls with temperature it is irreversible, so heating favours reactants."
   ]
  },
  "chem18-s1.6.b": {
@@ -59,7 +59,7 @@
   "d": [
    "A large Kc means mainly reactants, with the equilibrium to the left; a small Kc means mainly products, with the equilibrium to the right.",
    "A large Kc means a fast reaction, with the equilibrium to the right; a small Kc means a slow reaction, with the equilibrium to the left.",
-   "A large Kc means equal amounts of reactants and products, with the equilibrium in the middle; a small Kc means mainly reactants, with the equilibrium to the left."
+   "A large Kc means all reactants are used up, with the equilibrium to the right; a small Kc means no reaction occurs, with the equilibrium to the left."
   ]
  },
  "chem18-s1.7.1": {
@@ -112,8 +112,8 @@
   "a": "Adding a reactant makes the denominator larger, Q falls below Kc, and the reaction proceeds forward until Q = Kc again.",
   "d": [
    "Adding a reactant makes the numerator larger, Q rises above Kc, and the reaction proceeds in reverse until Q = Kc again.",
-   "Adding a reactant makes the denominator larger, Q falls below Kc, and Kc is raised until Q = Kc again.",
-   "Adding a reactant makes the numerator larger, Q rises above Kc, and Kc is lowered until Q = Kc again."
+   "Adding a reactant makes the denominator larger, Q falls below Kc, and Kc increases until Q = Kc again.",
+   "Adding a reactant makes the numerator larger, Q rises above Kc, and Kc decreases until Q = Kc again."
   ]
  },
  "chem18-s1.7.7": {
@@ -165,9 +165,9 @@
   "q": "How do you turn equilibrium amounts into concentrations, and when can moles be used directly?",
   "a": "Divide by the volume in litres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
   "d": [
-   "Divide by the volume in millilitres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
+   "Divide by the volume in litres; moles can be used directly when there are fewer moles of product, as in N₂ + 3H₂ ⇌ 2NH₃.",
    "Divide by the volume in litres; moles can be used directly when there are more moles of product, as in PCl₅ ⇌ PCl₃ + Cl₂.",
-   "Divide by the volume in millilitres; moles can be used directly when there are fewer moles of product, as in N₂ + 3H₂ ⇌ 2NH₃."
+   "Divide by the volume in millilitres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI."
   ]
  },
  "chem18-s1.8.4": {
@@ -193,8 +193,8 @@
   "a": "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
   "d": [
    "Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
-   "Take the square root of both sides; otherwise rearrange into a cubic and use the cubic formula to solve for x.",
-   "Square both sides; otherwise rearrange into a cubic and use the cubic formula to solve for x."
+   "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a.",
+   "Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a."
   ]
  },
  "chem18-s1.8.7": {
@@ -207,12 +207,12 @@
   ]
  },
  "chem18-s1.8.b": {
-  "q": "The routine for Kc calculations is the same every time. Working through which kind of table keeps the steps in order?",
+  "q": "The routine for Kc calculations is the same every time. What keeps its steps in order?",
   "a": "Working through a table of amounts keeps the steps in order.",
   "d": [
-   "Working through a table of masses keeps the steps in order.",
-   "Working through a table of volumes keeps the steps in order.",
-   "Working through a table of concentrations keeps the steps in order."
+   "Plotting a graph of concentrations against time keeps the steps in order.",
+   "Listing the atomic masses of every element keeps the steps in order.",
+   "Drawing an energy profile diagram for the reaction keeps the steps in order."
   ]
  },
  "chem18-s1.9.0": {

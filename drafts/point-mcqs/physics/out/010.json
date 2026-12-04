@@ -3,9 +3,9 @@
   "q": "In step 1 of deriving the critical angle formula, which way does the light travel, and what are i and r at the critical angle?",
   "a": "Light goes from the denser material to air, and at the critical angle i = C and r = 90°.",
   "d": [
-   "Light goes from air to the denser material, and at the critical angle i = C and r = 90°.",
    "Light goes from the denser material to air, and at the critical angle i = 90° and r = C.",
-   "Light goes from the denser material to air, and at the critical angle i = C and r = 45°."
+   "Light goes from air to the denser material, and at the critical angle i = C and r = 90°.",
+   "Light goes from air to the denser material, and at the critical angle i = 90° and r = C."
   ]
  },
  "phy13-s1.9.2": {
@@ -30,9 +30,9 @@
   "q": "What are the critical angles of water (n = 1.33), glass (n = 1.5) and diamond (n = 2.42)?",
   "a": "Water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.",
   "d": [
+   "Water (n = 1.33) 41.8°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°.",
    "Water (n = 1.33) 41.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 48.8°.",
-   "Water (n = 1.33) 24.4°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°.",
-   "Water (n = 1.33) 48.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 41.8°."
+   "Water (n = 1.33) 24.4°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°."
   ]
  },
  "phy13-s1.9.7": {
@@ -45,12 +45,12 @@
   ]
  },
  "phy13-s1.9.b": {
-  "q": "Which substitution into the law of refraction gives the formula that links the critical angle C and n?",
-  "a": "Putting r = 90° into the law gives a formula that links C and n.",
+  "q": "Which law, and which substitution into it, gives the formula that links the critical angle C and n?",
+  "a": "Putting r = 90° into the law of refraction gives a formula that links C and n.",
   "d": [
-   "Putting r = 45° into the law gives a formula that links C and n.",
-   "Putting r = 0° into the law gives a formula that links C and n.",
-   "Putting i = 0° into the law gives a formula that links C and n."
+   "Putting i = 90° into the law of refraction gives a formula that links C and n.",
+   "Putting r = 90° into the law of reflection gives a formula that links C and n.",
+   "Putting i = 90° into the law of reflection gives a formula that links C and n."
   ]
  },
  "phy13-s1.10.0": {
@@ -75,18 +75,18 @@
   "q": "For the lamp 2.0 m under water with C = 48.8°, how is the radius of the disc of light calculated, and what is it?",
   "a": "Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.",
   "d": [
-   "Radius of the disc = 2.0 × sin 48.8° = 2.0 × 0.75 = 1.50 m.",
+   "Radius of the disc = 2.0 × sin 41.8° = 2.0 × 0.67 = 1.33 m.",
    "Radius of the disc = 2.0 ÷ tan 48.8° = 2.0 ÷ 1.14 = 1.75 m.",
-   "Radius of the disc = 2.0 ÷ sin 48.8° = 2.0 ÷ 0.75 = 2.67 m."
+   "Radius of the disc = 2.0 ÷ sin 41.8° = 2.0 ÷ 0.67 = 2.99 m."
   ]
  },
  "phy13-s1.10.4": {
-  "q": "A diver in the same pool sees a circular window which is the lamp's disc of light, reversed. How does its size compare with the disc?",
-  "a": "It is the same size as the disc.",
+  "q": "How does the circular window a diver sees in the same pool compare with the disc of light from the underwater lamp?",
+  "a": "The diver's circular window in the same pool is the same disc, reversed.",
   "d": [
-   "It is a wider disc than the lamp's.",
-   "It is a smaller disc than the lamp's.",
-   "It is twice the size of the disc."
+   "The diver's circular window in the same pool is the same disc, doubled.",
+   "The diver's circular window in the same pool is a wider disc, reversed.",
+   "The diver's circular window in the same pool is a wider disc, doubled."
   ]
  },
  "phy13-s1.10.b": {
@@ -139,8 +139,8 @@
   "a": "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.",
   "d": [
    "To test whether i is proportional to r for light going from air into a transparent block, and to find n for the block's material.",
-   "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find the critical angle of the block's material.",
-   "To test whether i is proportional to r for light going from air into a transparent block, and to find the critical angle of the block's material."
+   "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find the wavelength of the light.",
+   "To test whether i is proportional to r for light going from air into a transparent block, and to find the wavelength of the light."
   ]
  },
  "phy13-s1.12.0": {
@@ -162,12 +162,12 @@
   ]
  },
  "phy13-s1.12.3": {
-  "q": "Sin i against sin r is plotted for sample data whose end points are sin i = 0.259 with sin r = 0.174, and sin i = 0.985 with sin r = 0.656. How is the gradient of the straight line found from these end points, and what is it?",
+  "q": "In the sample data, how is the gradient of the sin i against sin r line found from its end points, and what is it?",
   "a": "(0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.",
   "d": [
    "(0.656 − 0.174) ÷ (0.985 − 0.259) = 0.482 ÷ 0.726 = 0.66.",
    "(0.985 − 0.174) ÷ (0.656 − 0.259) = 0.811 ÷ 0.397 = 2.04.",
-   "(0.985 − 0.259) ÷ (0.656 + 0.174) = 0.726 ÷ 0.830 = 0.87."
+   "(0.985 − 0.259) × (0.656 − 0.174) = 0.726 × 0.482 = 0.35."
   ]
  },
  "phy13-s1.12.b": {
@@ -180,12 +180,12 @@
   ]
  },
  "phy13-s1.13.0": {
-  "q": "Besides a ray box with a single slit (or a laser) and a sheet of paper, what apparatus is used in the investigation of the critical angle and total internal reflection?",
-  "a": "A semicircular (D-shaped) glass or Perspex block and a protractor.",
+  "q": "What apparatus is used in the investigation of the critical angle and total internal reflection?",
+  "a": "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
   "d": [
-   "A rectangular (brick-shaped) glass or Perspex block and a protractor.",
-   "A semicircular (D-shaped) glass or Perspex block and a ruler.",
-   "A rectangular (brick-shaped) glass or Perspex block and a ruler."
+   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a protractor.",
+   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a ruler.",
+   "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a ruler."
   ]
  },
  "phy13-s1.13.1": {
@@ -201,18 +201,18 @@
   "q": "In step 2 of the critical angle investigation, how is the narrow ray sent in, and what happens at the curved surface?",
   "a": "Send a narrow ray along a radius towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
   "d": [
-   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
-   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent away from the normal there.",
-   "Send a narrow ray along a radius towards the centre of the flat face; it enters the curved surface along the normal and is reflected straight back there."
+   "Send a narrow ray along a chord towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
+   "Send a narrow ray along a radius towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
+   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there."
   ]
  },
  "phy13-s1.13.3": {
-  "q": "In step 3 of the critical angle investigation, the angle of incidence i at the flat face is increased. Until what happens?",
-  "a": "The refracted ray just skims along the flat face (r = 90°).",
+  "q": "In step 3 of the critical angle investigation, how is i changed at the flat face, and until what happens?",
+  "a": "Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
   "d": [
-   "The refracted ray just travels along the normal (r = 0°).",
-   "The refracted ray just skims along the curved face (r = 90°).",
-   "The refracted ray just reaches the curved face (r = 0°)."
+   "Decrease the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
+   "Increase the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°).",
+   "Decrease the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°)."
   ]
  },
  "phy13-s1.13.4": {

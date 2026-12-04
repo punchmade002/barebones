@@ -3,18 +3,18 @@
   "q": "How does the electric field model explain two charges pushing or pulling on each other across empty space?",
   "a": "The first charge changes the space around it, and the second charge reacts to that change.",
   "d": [
-   "The first charge changes the space around it, and the first charge reacts to that change.",
-   "The first charge changes the space around it, and a third charge reacts to that change.",
-   "The first charge changes the space around it, and neither charge reacts to that change."
+   "The first charge changes the space around it, and the second charge reacts only to the first charge itself.",
+   "The first charge shields the space around it, and the second charge reacts to that change.",
+   "The first charge shields the space around it, and the second charge reacts only to the first charge itself."
   ]
  },
  "phy18-s2.1.0": {
-  "q": "How is electric field strength E at a point defined?",
+  "q": "How is electric field strength E at a point defined, in terms of force and charge?",
   "a": "The force per unit positive charge acting on a small charge placed at that point.",
   "d": [
+   "The charge per unit force acting on a small charge placed at that point.",
    "The force per unit mass acting on a small mass placed at that point.",
-   "The force multiplied by the positive charge acting on a small charge placed at that point.",
-   "The charge per unit force acting on a small charge placed at that point."
+   "The force multiplied by the charge acting on a small charge placed at that point."
   ]
  },
  "phy18-s2.1.1": {
@@ -72,12 +72,12 @@
   ]
  },
  "phy18-s2.2.1": {
-  "q": "An electron has charge −1.60 × 10⁻¹⁹ C. Using F = qE, in which direction is the force on it relative to E?",
-  "a": "Opposite to the direction of E.",
+  "q": "Using F = qE, in which direction is the force on an electron relative to E, and what is the electron's charge?",
+  "a": "Opposite to E; an electron has charge −1.60 × 10⁻¹⁹ C.",
   "d": [
-   "In the same direction as E.",
-   "Perpendicular to the direction of E.",
-   "At 45 degrees to the direction of E."
+   "Opposite to E; an electron has charge −1.60 × 10⁻¹⁵ C.",
+   "In the direction of E; an electron has charge −1.60 × 10⁻¹⁹ C.",
+   "In the direction of E; an electron has charge −1.60 × 10⁻¹⁵ C."
   ]
  },
  "phy18-s2.2.2": {
@@ -85,8 +85,8 @@
   "a": "1.5 × 10⁴ N C⁻¹, in the direction of the force.",
   "d": [
    "1.5 × 10⁴ N C⁻¹, opposite to the direction of the force.",
-   "1.5 × 10¹ N C⁻¹, in the direction of the force.",
-   "1.5 × 10¹ N C⁻¹, opposite to the direction of the force."
+   "6.0 × 10⁻¹⁴ N C⁻¹, in the direction of the force.",
+   "6.0 × 10⁻¹⁴ N C⁻¹, opposite to the direction of the force."
   ]
  },
  "phy18-s2.2.3": {
@@ -108,12 +108,12 @@
   ]
  },
  "phy18-s2.3.0": {
-  "q": "How are the field lines of a point charge directed for each sign of charge, and how does field size vary with distance?",
+  "q": "How are the field lines of a point charge directed for each sign of charge, and how does field size change with distance?",
   "a": "Radial: away from a positive charge and towards a negative charge, getting weaker as distance increases.",
   "d": [
    "Radial: towards a positive charge and away from a negative charge, getting weaker as distance increases.",
-   "Radial: away from a positive charge and towards a negative charge, staying the same as distance increases.",
-   "Radial: towards a positive charge and away from a negative charge, staying the same as distance increases."
+   "Radial: away from a positive charge and towards a negative charge, getting stronger as distance increases.",
+   "Radial: towards a positive charge and away from a negative charge, getting stronger as distance increases."
   ]
  },
  "phy18-s2.3.1": {
@@ -121,17 +121,17 @@
   "a": "E is inversely proportional to d² and directly proportional to Q, so doubling the distance divides E by 4.",
   "d": [
    "E is inversely proportional to d and directly proportional to Q, so doubling the distance divides E by 2.",
-   "E is inversely proportional to d² and independent of Q, so doubling the distance divides E by 4.",
-   "E is inversely proportional to d and independent of Q, so doubling the distance divides E by 2."
+   "E is inversely proportional to d² and inversely proportional to Q, so doubling the distance divides E by 4.",
+   "E is inversely proportional to d and inversely proportional to Q, so doubling the distance divides E by 2."
   ]
  },
  "phy18-s2.3.2": {
-  "q": "In what direction does the field of a point charge or charged sphere point?",
+  "q": "In what direction does the field of a point charge or charged sphere point, depending on the sign of its charge?",
   "a": "Away from it if it is positive, and towards it if it is negative.",
   "d": [
    "Towards it if it is positive, and away from it if it is negative.",
-   "Away from it both when it is positive and when it is negative.",
-   "Towards it both when it is positive and when it is negative."
+   "Away from it if it is positive, and away from it if it is negative.",
+   "Towards it if it is positive, and towards it if it is negative."
   ]
  },
  "phy18-s2.3.3": {
@@ -165,9 +165,9 @@
   "q": "What is the field around a single point charge or charged sphere like in different directions, and as you move away?",
   "a": "It is the same in every direction and gets weaker as you move away.",
   "d": [
-   "It is the same in every direction and stays unchanged as you move away.",
+   "It is the same in every direction and gets stronger as you move away.",
    "It is stronger along one axis and gets weaker as you move away.",
-   "It is stronger along one axis and stays unchanged as you move away."
+   "It is stronger along one axis and gets stronger as you move away."
   ]
  },
  "phy18-s2.4.0": {
@@ -189,12 +189,12 @@
   ]
  },
  "phy18-s2.4.2": {
-  "q": "A +5.0 nC point charge gives E = 1.1 × 10³ N C⁻¹ at 0.20 m. What is E at 0.40 m, directed away from the charge?",
-  "a": "2.8 × 10² N C⁻¹, a quarter as large.",
+  "q": "A +5.0 nC point charge gives E = 1.1 × 10³ N C⁻¹ at 0.20 m, directed away. What is E at 0.40 m, and in which direction?",
+  "a": "2.8 × 10² N C⁻¹, a quarter as large, directed away from the charge.",
   "d": [
-   "5.5 × 10² N C⁻¹, half as large.",
-   "1.1 × 10³ N C⁻¹, the same as before.",
-   "1.4 × 10² N C⁻¹, an eighth as large."
+   "2.8 × 10² N C⁻¹, a quarter as large, directed towards the charge.",
+   "5.5 × 10² N C⁻¹, half as large, directed away from the charge.",
+   "5.5 × 10² N C⁻¹, half as large, directed towards the charge."
   ]
  },
  "phy18-s2.4.b": {
@@ -202,8 +202,8 @@
   "a": "Coulomb's law is put into the definition E = F/q.",
   "d": [
    "Coulomb's law is put into the definition V = W/q.",
-   "Ohm's law is put into the definition E = F/q.",
-   "Ohm's law is put into the definition V = W/q."
+   "Newton's law of gravitation is put into the definition E = F/q.",
+   "Newton's law of gravitation is put into the definition V = W/q."
   ]
  },
  "phy18-s2.5.0": {
@@ -219,9 +219,9 @@
   "q": "What charge produces E = 1.5 × 10³ N C⁻¹ at 0.10 m, and how is its sign decided?",
   "a": "About 1.7 nC, with the sign decided from the direction of the field.",
   "d": [
-   "About 1.7 nC, with the sign decided from the strength of the field.",
+   "About 1.7 nC, with the sign decided from the size of the field.",
    "About 17 nC, with the sign decided from the direction of the field.",
-   "About 17 nC, with the sign decided from the strength of the field."
+   "About 17 nC, with the sign decided from the size of the field."
   ]
  }
 }

@@ -9,30 +9,30 @@
   ]
  },
  "geo-option-geoecology-s3.11.2": {
-  "q": "Sahel farmers build stone lines, or bunds, along the contours (lines of equal height). What do these lines do?",
-  "a": "They slow the runoff and trap the soil.",
+  "q": "How do Sahel farmers build stone lines (bunds), and what do these lines do?",
+  "a": "They build them along the contours, lines of equal height, to slow runoff and trap soil.",
   "d": [
-   "They speed the runoff and wash the soil away.",
-   "They block the wind and dry the soil out.",
-   "They drain the water away and bake the soil."
+   "They build them along the contours, lines of equal height, to speed up drainage and carry soil away.",
+   "They build them straight up and down the slope, lines of steepest descent, to slow runoff and trap soil.",
+   "They build them straight up and down the slope, lines of steepest descent, to speed up drainage and carry soil away."
   ]
  },
  "geo-option-geoecology-s3.11.b": {
-  "q": "Which methods that fit dry soil are among the most effective Sahel responses?",
-  "a": "Low-cost methods used by farmers themselves.",
+  "q": "What kind of farmer-led methods are among the most effective Sahel responses to soil degradation?",
+  "a": "Low-cost methods that fit dry soil, used by farmers themselves.",
   "d": [
-   "High-cost methods used by farmers themselves.",
-   "Low-cost methods used by foreign aid agencies.",
-   "High-cost methods used by foreign aid agencies."
+   "High-cost methods that need imported machinery, run by farmers themselves.",
+   "Low-cost methods that fit dry soil, but only when run by foreign aid agencies.",
+   "High-cost methods that fit dry soil, funded by large irrigation schemes."
   ]
  },
  "geo-option-geoecology-s3.12.0": {
   "q": "What is farmer-managed natural regeneration (FMNR) in Niger?",
   "a": "Farmers protect and prune tree shoots that regrow from old stumps and roots in their fields.",
   "d": [
-   "Farmers plant and water tree seedlings raised in nurseries beside their fields.",
-   "Farmers cut down and burn tree shoots that regrow from old stumps and roots in their fields.",
-   "Farmers sow new seeds and tend young trees that grow from them in their fields."
+   "Farmers uproot and replant tree seedlings that have grown from old seeds in nurseries beside their fields.",
+   "Farmers protect and prune tree shoots, then clear them from the fields once the crop has been sown.",
+   "Farmers uproot tree stumps and roots from their fields, then replant seedlings from nurseries."
   ]
  },
  "geo-option-geoecology-s3.12.1": {
@@ -58,8 +58,8 @@
   "a": "Without planting: they simply protected what was already growing.",
   "d": [
    "By planting: they sowed new seedlings in rows across their fields.",
-   "Without planting: they simply cleared what was already growing.",
-   "By planting: they raised seedlings in nurseries and moved them out."
+   "Without planting: they simply cleared the weeds around what was already growing.",
+   "By planting: they protected only the seedlings grown in government nurseries."
   ]
  },
  "geo-option-geoecology-s3.13.0": {
@@ -84,12 +84,12 @@
   ]
  },
  "geo-option-geoecology-s3.14.1": {
-  "q": "Heavy machinery and livestock on wet ground destroy soil structure. What do they do to the soil?",
-  "a": "They compact the soil.",
+  "q": "What do heavy machinery and livestock on wet ground do to soil?",
+  "a": "They compact the soil and destroy its structure.",
   "d": [
-   "They fertilise the soil.",
-   "They dry out the soil.",
-   "They aerate the soil."
+   "They compact the soil and build up its humus.",
+   "They loosen the soil and destroy its structure.",
+   "They loosen the soil and build up its humus."
   ]
  },
  "geo-option-geoecology-s3.14.3": {
@@ -106,8 +106,8 @@
   "a": "Because the peat itself is the soil that is being cut away from the bog.",
   "d": [
    "Because the peat sits on top of the soil, which is stripped off with it.",
-   "Because the peat is a thin litter layer, which is burned off when it is cut.",
-   "Because the peat is a loose crust, which blows away once the bog is drained."
+   "Because the peat is washed away by the rivers that drain the bog.",
+   "Because the peat is the litter layer, which is burned off when it is cut."
   ]
  },
  "geo-option-geoecology-s3.14.5": {
@@ -126,9 +126,9 @@
   "q": "What is contour ploughing, and what do its furrows do with water?",
   "a": "Ploughing across a slope along the contours, so that furrows trap water instead of channelling it downhill.",
   "d": [
-   "Ploughing up and down a slope along the steepest line, so that furrows channel water downhill instead of trapping it.",
-   "Ploughing down a slope in straight lines, so that furrows channel water downhill instead of trapping it.",
-   "Ploughing across a slope in straight rows, so that furrows drain water away instead of trapping it."
+   "Ploughing up and down a slope along the steepest line, so that furrows trap water instead of channelling it downhill.",
+   "Ploughing across a slope along the contours, so that furrows channel water downhill instead of trapping it.",
+   "Ploughing up and down a slope along the steepest line, so that furrows channel water downhill instead of trapping it."
   ]
  },
  "geo-option-geoecology-s3.15.1": {
@@ -141,21 +141,21 @@
   ]
  },
  "geo-option-geoecology-s3.15.2": {
-  "q": "Strip cropping alternates strips of crops with grass. What does the grass do with soil washed or blown from the cropped strip?",
-  "a": "It traps that soil in place.",
+  "q": "What does strip cropping alternate, and what does the alternate strip do with soil?",
+  "a": "It alternates strips of crops and grass, and the grass traps soil washed or blown from the cropped strip.",
   "d": [
-   "It releases that soil.",
-   "It sends that soil onward.",
-   "It washes that soil away."
+   "It alternates strips of crops and grass, and the grass releases soil washed or blown from the cropped strip.",
+   "It alternates strips of crops and bare fallow, and the fallow traps soil washed or blown from the cropped strip.",
+   "It alternates strips of crops and bare fallow, and the fallow releases soil washed or blown from the cropped strip."
   ]
  },
  "geo-option-geoecology-s3.15.3": {
   "q": "What do shelter belts and windbreaks of trees and hedges do for soil?",
   "a": "They cut wind speed and reduce wind erosion.",
   "d": [
-   "They raise wind speed and dry out soil.",
-   "They trap rain and reduce water erosion.",
-   "They raise wind speed and increase wind erosion."
+   "They cut wind speed and reduce soil acidity.",
+   "They raise soil temperature and reduce wind erosion.",
+   "They raise soil temperature and reduce soil acidity."
   ]
  },
  "geo-option-geoecology-s3.15.b": {
@@ -180,24 +180,24 @@
   ]
  },
  "geo-option-geoecology-s3.16.2": {
-  "q": "What do reduced or zero tillage and mulching leave behind, and why?",
+  "q": "What do reduced or zero tillage and mulching leave on the surface, and why?",
   "a": "They leave crop residue on the surface to protect the soil.",
   "d": [
    "They leave crop residue on the surface to dry out the soil.",
    "They bury crop residue below the surface to protect the soil.",
-   "They leave crop residue on the surface to fertilise the soil."
+   "They bury crop residue below the surface to dry out the soil."
   ]
  },
  "geo-option-geoecology-s3.16.b": {
   "skip": true
  },
  "geo-option-geoecology-s3.17.0": {
-  "q": "Along with fencing and reseeding, which grazing controls allow vegetation to recover?",
-  "a": "Controlled stocking (limiting animal numbers) and rotational grazing (moving animals between fields).",
+  "q": "Which grazing controls and planting measures allow vegetation to recover?",
+  "a": "Controlled stocking (limiting animal numbers), rotational grazing (moving animals between fields), fencing and reseeding.",
   "d": [
-   "Controlled stocking (limiting animal numbers) and continuous grazing (keeping animals in one field).",
-   "Higher stocking (increasing animal numbers) and rotational grazing (moving animals between fields).",
-   "Higher stocking (increasing animal numbers) and continuous grazing (keeping animals in one field)."
+   "Controlled stocking (limiting animal numbers), continuous grazing (keeping animals in one field), fencing and burning.",
+   "Higher stocking (increasing animal numbers), rotational grazing (moving animals between fields), fencing and reseeding.",
+   "Higher stocking (increasing animal numbers), continuous grazing (keeping animals in one field), fencing and burning."
   ]
  }
 }

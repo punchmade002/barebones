@@ -1,20 +1,20 @@
 {
  "geo-option-global-interdependence-s4.18.4": {
-  "q": "Fairtrade producers are organised in democratic groups owned and run by their members. What are these groups?",
-  "a": "They are co-operatives.",
+  "q": "How are Fairtrade producers organised, and who owns and runs these groups?",
+  "a": "In democratic co-operatives, owned and run by their members.",
   "d": [
-   "They are trade unions.",
-   "They are limited companies.",
-   "They are charities."
+   "In democratic co-operatives, owned and run by Fairtrade International.",
+   "In trade unions, owned and run by their members.",
+   "In trade unions, owned and run by Fairtrade International."
   ]
  },
  "geo-option-global-interdependence-s4.18.5": {
-  "q": "Fairtrade labour standards require safe conditions. What do they ban, and what do they do for union membership?",
-  "a": "They ban forced and child labour, and protect the freedom to join unions.",
+  "q": "What do Fairtrade labour standards ban, protect and require?",
+  "a": "They ban forced and child labour, protect the freedom to join unions and require safe conditions.",
   "d": [
-   "They ban forced and child labour, and restrict the freedom to join unions.",
-   "They ban overtime and night work, and protect the freedom to join unions.",
-   "They ban overtime and night work, and restrict the freedom to join unions."
+   "They ban forced and child labour, restrict the freedom to join unions and require safe conditions.",
+   "They ban overtime and night work, protect the freedom to join unions and require safe conditions.",
+   "They ban overtime and night work, restrict the freedom to join unions and require safe conditions."
   ]
  },
  "geo-option-global-interdependence-s4.18.6": {
@@ -27,12 +27,12 @@
   ]
  },
  "geo-option-global-interdependence-s4.18.7": {
-  "q": "To whom does the Fairtrade Mark guarantee that the Fairtrade standards have been met?",
+  "q": "What does the Fairtrade Mark guarantee, and to whom?",
   "a": "It guarantees to consumers that the Fairtrade standards have been met.",
   "d": [
+   "It guarantees to consumers that the product is fully organic.",
    "It guarantees to retailers that the Fairtrade standards have been met.",
-   "It guarantees to producers that the Fairtrade standards have been met.",
-   "It guarantees to the government that the Fairtrade standards have been met."
+   "It guarantees to retailers that the product is fully organic."
   ]
  },
  "geo-option-global-interdependence-s4.19.1": {
@@ -93,9 +93,9 @@
   "q": "Why does part-owning the Divine brand benefit Kuapa Kokoo farmers beyond the beans they sell?",
   "a": "They share in the brand's profits, so some of the value added in making chocolate stays with them.",
   "d": [
-   "They share in the brand's losses, so some of the value added in making chocolate stays with them.",
-   "They set the brand's chocolate prices, so some of the value added in making chocolate stays with them.",
-   "They share in the brand's sales volume, so some of the value added in making chocolate stays with them."
+   "They share in the brand's profits, so some of the value added in growing cocoa stays with them.",
+   "They share in the Fairtrade premium, so some of the value added in making chocolate stays with them.",
+   "They share in the Fairtrade premium, so some of the value added in growing cocoa stays with them."
   ]
  },
  "geo-option-global-interdependence-s4.20.b": {
@@ -120,9 +120,9 @@
   "q": "How does the Oromia union sell its members' coffee, and whose share of the price does that remove?",
   "a": "It sells directly to buyers, including Fairtrade coffee, cutting out middlemen who would otherwise take a share of the price.",
   "d": [
-   "It sells directly to buyers, including Fairtrade coffee, cutting out the union's own members who would otherwise take a share of the price.",
-   "It sells directly to buyers, including Fairtrade coffee, cutting out banks who would otherwise take a share of the price.",
-   "It sells directly to buyers, including Fairtrade coffee, cutting out the government who would otherwise take a share of the price."
+   "It sells directly to the government, including Fairtrade coffee, cutting out supermarkets who would otherwise take a share of the price.",
+   "It sells directly to the government, including Fairtrade coffee, cutting out middlemen who would otherwise take a share of the price.",
+   "It sells directly to buyers, including Fairtrade coffee, cutting out supermarkets who would otherwise take a share of the price."
   ]
  },
  "geo-option-global-interdependence-s4.21.2": {
@@ -157,7 +157,7 @@
   "a": "It shows how a co-operative can sell directly to buyers.",
   "d": [
    "It shows how a co-operative can fix the world market price.",
-   "It shows how a co-operative can sell through middlemen.",
+   "It shows how a co-operative can sell only to local traders.",
    "It shows how a co-operative can ban imports of cheaper coffee."
   ]
  },
@@ -165,18 +165,18 @@
   "q": "What does Fairtrade income do for farmers, and how is that income described?",
   "a": "Higher and more stable income gives farmers money to invest and plan.",
   "d": [
-   "Higher and more stable income gives farmers money to pay off debts.",
+   "Higher and more stable income gives farmers freedom to set world prices.",
    "Higher but seasonal income gives farmers money to invest and plan.",
-   "Higher but seasonal income gives farmers money to pay off debts."
+   "Higher but seasonal income gives farmers freedom to set world prices."
   ]
  },
  "geo-option-global-interdependence-s4.22.1": {
   "q": "What does the Fairtrade Premium fund?",
   "a": "Community projects such as education, health and clean water.",
   "d": [
-   "Community projects such as education, health and export subsidies.",
-   "Community projects such as education, health and tax refunds.",
-   "Community projects such as education, health and bank loans."
+   "Community projects such as sports stadiums, health and export subsidies.",
+   "Community projects such as education, banking and export subsidies.",
+   "Community projects such as sports stadiums, banking and clean water."
   ]
  },
  "geo-option-global-interdependence-s4.22.3": {
@@ -192,27 +192,27 @@
   "q": "Which two practices help environmental sustainability in Fairtrade farming?",
   "a": "Organic farming and reduced clearing of land help environmental sustainability.",
   "d": [
-   "Organic farming and increased clearing of land help environmental sustainability.",
+   "Organic farming and heavier pesticide use help environmental sustainability.",
    "GM farming and reduced clearing of land help environmental sustainability.",
-   "GM farming and increased clearing of land help environmental sustainability."
+   "GM farming and heavier pesticide use help environmental sustainability."
   ]
  },
  "geo-option-global-interdependence-s4.22.5": {
-  "q": "When does child labour fall under fair trade, since children are less needed to earn money?",
-  "a": "Child labour falls when families earn a fairer income.",
+  "q": "When does child labour fall under fair trade, and why?",
+  "a": "Child labour falls when families earn a fairer income, because children are less needed to earn money.",
   "d": [
-   "Child labour falls when families grow larger harvests.",
-   "Child labour falls when families have more land.",
-   "Child labour falls when families borrow more money."
+   "Child labour falls when families earn a fairer income, because school fees are lower for most families.",
+   "Child labour falls when families grow larger harvests, because children are less needed to earn money.",
+   "Child labour falls when families grow larger harvests, because school fees are lower for most families."
   ]
  },
  "geo-option-global-interdependence-s4.22.6": {
   "q": "Which skills do producers learn through fair trade?",
   "a": "Producers learn processing and marketing skills.",
   "d": [
-   "Producers learn processing and packaging skills.",
-   "Producers learn bookkeeping and marketing skills.",
-   "Producers learn bookkeeping and packaging skills."
+   "Producers learn processing and construction skills.",
+   "Producers learn tourism and marketing skills.",
+   "Producers learn tourism and construction skills."
   ]
  },
  "geo-option-global-interdependence-s4.22.7": {

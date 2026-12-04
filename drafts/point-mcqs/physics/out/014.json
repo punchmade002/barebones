@@ -3,9 +3,9 @@
   "q": "In the field pattern investigation, what do the seeds do once the supply is switched on, and what does that show?",
   "a": "The seeds line up along the field lines, so the pattern becomes visible.",
   "d": [
-   "The seeds gather around the electrodes, so the field strength can be read off.",
-   "The seeds scatter away from the electrodes, so the charge on each electrode is shown.",
-   "The seeds sink to the bottom of the dish, so the potential difference is shown."
+   "The seeds line up along the field lines, so the field strength can be read off.",
+   "The seeds gather around the electrodes, so the pattern becomes visible.",
+   "The seeds gather around the electrodes, so the field strength can be read off."
   ]
  },
  "phy18-s2.9.4": {
@@ -45,12 +45,12 @@
   ]
  },
  "phy18-s2.10.1": {
-  "q": "What is the volt in terms of other units, and what does 1 V mean for the work done?",
+  "q": "What is the volt in terms of other units, and what does 1 V mean for the work done on a charge?",
   "a": "The volt is a joule per coulomb (1 V = 1 J C⁻¹): 1 joule of work is done moving 1 coulomb of charge.",
   "d": [
-   "The volt is a joule per second (1 V = 1 J s⁻¹): 1 joule of work is done in each second that passes.",
-   "The volt is a joule per ampere (1 V = 1 J A⁻¹): 1 joule of work is done per ampere of current.",
-   "The volt is a joule per metre (1 V = 1 J m⁻¹): 1 joule of work is done over each metre moved."
+   "The volt is a coulomb per joule (1 V = 1 C J⁻¹): 1 coulomb of charge is moved by 1 joule of work.",
+   "The volt is a joule per second (1 V = 1 J s⁻¹): 1 joule of work is done in 1 second.",
+   "The volt is a joule per ampere (1 V = 1 J A⁻¹): 1 joule of work is done per 1 ampere of current."
   ]
  },
  "phy18-s2.10.2": {
@@ -72,12 +72,12 @@
   ]
  },
  "phy18-s2.10.4": {
-  "q": "In a uniform field between parallel plates, how does potential vary across the gap, and which plate is at the higher potential?",
+  "q": "In a uniform field between parallel plates, how does potential change across the gap, and which plate is at the higher potential?",
   "a": "The potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.",
   "d": [
    "The potential rises from the positive plate to the negative plate, so the negative plate is at the higher potential.",
-   "The potential falls from the negative plate to the positive plate, so the negative plate is at the higher potential.",
-   "The potential stays the same from the positive plate to the negative plate, so both plates are at the same potential."
+   "The potential stays constant from the positive plate to the negative plate, so both plates are at the same potential.",
+   "The potential falls from the negative plate to the positive plate, so the negative plate is at the higher potential."
   ]
  },
  "phy18-s2.10.5": {
@@ -99,12 +99,12 @@
   ]
  },
  "phy18-s2.10.b": {
-  "q": "Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. What does potential difference measure?",
-  "a": "It measures energy per unit charge.",
+  "q": "What does moving a charge through a field involve, what is it compared to, and what does potential difference measure?",
+  "a": "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit charge.",
   "d": [
-   "It measures energy per unit time.",
-   "It measures energy per unit current.",
-   "It measures energy per unit length."
+   "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit time.",
+   "It takes work or releases it, just as stretching a spring does; potential difference measures energy per unit charge.",
+   "It takes work or releases it, just as stretching a spring does; potential difference measures energy per unit time."
   ]
  },
  "phy18-s2.11.0": {
@@ -120,9 +120,9 @@
   "q": "0.60 J of work moves 0.20 C between two points. What is the potential difference and how is it found?",
   "a": "V = W/q = 0.60/0.20 = 3.0 V.",
   "d": [
-   "V = qW = 0.60 × 0.20 = 0.12 V.",
+   "V = Wq = 0.60 × 0.20 = 0.12 V.",
    "V = q/W = 0.20/0.60 = 0.33 V.",
-   "V = W + q = 0.60 + 0.20 = 0.80 V."
+   "V = W/q = 0.60/0.020 = 30 V."
   ]
  },
  "phy18-s2.11.2": {
@@ -139,8 +139,8 @@
   "a": "At Higher Level the definition is written as a formula, used to find the work done on a charge or the potential difference between two points.",
   "d": [
    "At Ordinary Level the definition is written as a formula, used to find the work done on a charge or the potential difference between two points.",
-   "At Higher Level the definition is written as a formula, used to find the power delivered by a source or the current in a wire.",
-   "At Ordinary Level the definition is written as a formula, used to find the power delivered by a source or the current in a wire."
+   "At Higher Level the definition is written as a formula, used to find the current in a wire or the resistance between two points.",
+   "At Ordinary Level the definition is written as a formula, used to find the current in a wire or the resistance between two points."
   ]
  },
  "phy19-s1.0.0": {
@@ -153,12 +153,12 @@
   ]
  },
  "phy19-s1.0.1": {
-  "q": "Current is the rate of flow of charge. What formula and units go with it?",
-  "a": "I = q/t, with I in amperes, q in coulombs and t in seconds.",
+  "q": "How is electric current defined, and what formula and units go with it?",
+  "a": "The rate of flow of charge, I = q/t, with I in amperes, q in coulombs and t in seconds.",
   "d": [
-   "I = q/t, with I in amperes, q in coulombs and t in minutes.",
-   "I = t/q, with I in amperes, q in coulombs and t in seconds.",
-   "I = t/q, with I in amperes, q in coulombs and t in minutes."
+   "The rate of flow of charge, I = q/t, with I in amperes, q in coulombs and t in minutes.",
+   "The rate of flow of charge, I = t/q, with I in amperes, q in coulombs and t in seconds.",
+   "The rate of flow of charge, I = t/q, with I in amperes, q in coulombs and t in minutes."
   ]
  },
  "phy19-s1.3.0": {
@@ -184,8 +184,8 @@
   "a": "Both are energy per unit charge, measured in volts: emf is energy given to each coulomb by the source, p.d. is energy taken by a component.",
   "d": [
    "Both are energy per unit charge, measured in volts: emf is energy taken from each coulomb by a component, p.d. is energy given by the source.",
-   "Both are energy per unit time, measured in watts: emf is power given by the source, p.d. is power taken by a component.",
-   "Both are energy per unit charge, measured in volts: emf is energy given to each coulomb by a component, p.d. is energy taken from each coulomb by the source."
+   "Both are energy per unit time, measured in watts: emf is energy given to each coulomb by the source, p.d. is energy taken by a component.",
+   "Both are energy per unit time, measured in watts: emf is energy taken from each coulomb by a component, p.d. is energy given by the source."
   ]
  },
  "phy19-s1.4.3": {
@@ -207,12 +207,12 @@
   ]
  },
  "phy19-s1.7.1": {
-  "q": "A switch opens or closes the circuit. What happens to the current when the switch is open?",
-  "a": "It breaks the circuit, so no current flows.",
+  "q": "What does a switch do in a circuit, and what happens when it is open?",
+  "a": "It opens or closes the circuit; an open switch breaks the circuit, so no current flows.",
   "d": [
-   "It shorts the circuit, so more current flows.",
-   "It halves the current, so less current flows.",
-   "It doubles the current, so more current flows."
+   "It opens or closes the circuit; an open switch short-circuits the component, so a larger current flows.",
+   "It raises or lowers the current; an open switch breaks the circuit, so no current flows.",
+   "It raises or lowers the current; an open switch short-circuits the component, so a larger current flows."
   ]
  },
  "phy19-s1.7.4": {

@@ -31,8 +31,8 @@
   "a": "Density is population divided by area, so it rises when people are added to an area that does not grow.",
   "d": [
    "Density is population multiplied by area, so it rises when people are added to an area that does not grow.",
-   "Density is area divided by population, so it falls when people are added to an area that does not grow.",
-   "Density is population divided by area, so it stays the same when people are added to an area that does not grow."
+   "Density is population divided by area, so it falls when people are added to an area that does not grow.",
+   "Density is population multiplied by area, so it falls when people are added to an area that does not grow."
   ]
  },
  "geo-population-migration-s1.15.0": {
@@ -54,21 +54,21 @@
   ]
  },
  "geo-population-migration-s1.17.0": {
-  "q": "In DTM stage 3, what happens to the birth and death rates, and to population growth?",
+  "q": "What happens to the birth and death rates in DTM stage 3, and why does growth slow?",
   "a": "Birth rate falling; death rate low; growth slows because births are no longer far above deaths.",
   "d": [
-   "Birth rate rising; death rate high; growth speeds up because births are far above deaths.",
-   "Death rate falling; birth rate high; growth speeds up because births are far above deaths.",
-   "Birth rate falling; death rate high; growth stops because deaths are far above births."
+   "Birth rate falling; death rate low; growth slows because deaths rise to match births.",
+   "Death rate falling; birth rate low; growth slows because births are no longer far above deaths.",
+   "Death rate falling; birth rate low; growth slows because deaths rise to match births."
   ]
  },
  "geo-population-migration-s1.18.0": {
   "q": "What are the birth rate, death rate and growth in DTM stage 4?",
   "a": "Birth rate low, death rate low, and little growth.",
   "d": [
-   "Birth rate high, death rate high, and little growth.",
+   "Birth rate low, death rate high, and rapid growth.",
    "Birth rate high, death rate low, and rapid growth.",
-   "Birth rate low, death rate high, and a falling population."
+   "Birth rate high, death rate high, and little growth."
   ]
  },
  "geo-population-migration-s1.18.1": {
@@ -117,7 +117,7 @@
   ]
  },
  "geo-population-migration-s1.22.0": {
-  "q": "How do female education and paid work affect when and how many children women have?",
+  "q": "How do female education and paid work help lower the birth rate?",
   "a": "Women have later and fewer children.",
   "d": [
    "Women have earlier and fewer children.",
@@ -126,12 +126,12 @@
   ]
  },
  "geo-population-migration-s1.22.1": {
-  "q": "How does the availability of contraception affect family size, and why?",
+  "q": "Why does wide availability of contraception lower the birth rate?",
   "a": "Methods of preventing pregnancy are widely available, so couples can choose their family size.",
   "d": [
    "Methods of preventing pregnancy are widely available, so governments can set their family size.",
-   "Methods of preventing pregnancy are rarely used, so couples have more children.",
-   "Methods of preventing disease are widely available, so families are healthier."
+   "Methods of preventing disease are widely available, so couples can choose their family size.",
+   "Methods of preventing disease are widely available, so governments can set their family size."
   ]
  },
  "geo-population-migration-s1.25.0": {
@@ -165,17 +165,17 @@
   "q": "How are the young dependency ratio and the old-age dependency ratio calculated?",
   "a": "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
   "d": [
-   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ total population × 100.",
-   "Young: people aged 65 and over ÷ people aged 15-64 × 100. Old-age: people aged 0-14 ÷ people aged 15-64 × 100.",
-   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 0-14 and 65 and over ÷ people aged 15-64 × 100."
+   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ total population × 100.",
+   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
+   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ total population × 100."
   ]
  },
  "geo-population-migration-s1.29.1": {
   "q": "Why do rural areas often have a higher share of dependants than cities?",
   "a": "Young working adults migrate to cities for jobs and college, so rural areas are left with older people and sometimes children.",
   "d": [
-   "Young working adults migrate to rural areas for farm jobs, so cities are left with older people and sometimes children.",
-   "Young working adults stay in rural areas for farm jobs, so rural areas keep a larger share of workers.",
+   "Young working adults migrate to cities for hospitals and pensions, so rural areas are left with older people and sometimes children.",
+   "Older people migrate to cities for jobs and college, so rural areas are left with young working adults and sometimes children.",
    "Older people migrate to cities for hospitals and pensions, so rural areas are left with young working adults and sometimes children."
   ]
  },
@@ -192,18 +192,18 @@
   "q": "What does an ageing population do to demand for services, and why?",
   "a": "More demand for health care, nursing homes and carers, because older people need more care.",
   "d": [
-   "Less demand for health care, nursing homes and carers, because older people are healthier.",
-   "More demand for schools, childcare and teachers, because there are more young families.",
-   "Less demand for schools, childcare and teachers, because fewer children are born."
+   "More demand for health care, nursing homes and carers, because older people earn lower wages.",
+   "More demand for schools, childcare and teachers, because older people need more care.",
+   "More demand for schools, childcare and teachers, because older people earn lower wages."
   ]
  },
  "geo-population-migration-s1.30.2": {
   "q": "What happens to the tax base as the population ages, and why?",
   "a": "A smaller tax base (the pool of workers paying tax) from fewer workers.",
   "d": [
+   "A smaller tax base (the pool of people claiming benefits) from fewer workers.",
    "A larger tax base (the pool of workers paying tax) from more older taxpayers.",
-   "A smaller tax base (the pool of workers paying tax) from more older people.",
-   "A larger tax base (the pool of workers paying tax) from more workers."
+   "A larger tax base (the pool of people claiming benefits) from more older taxpayers."
   ]
  },
  "geo-population-migration-s1.30.b": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-population-migration-s1.32.2": {
-  "q": "Which factor affects birth rates, and why?",
+  "q": "Which factor affects birth rates through ideas of a normal family size, and why?",
   "a": "Religion and culture, because beliefs and traditions shape ideas of a normal family size.",
   "d": [
-   "Income and economic development, because rising incomes make larger families affordable.",
-   "Status and education of women, because educated women want larger families.",
-   "Access to contraception, because it makes unplanned births more common."
+   "Religion and culture, because laws and taxes set the allowed family size.",
+   "Income and economic development, because beliefs and traditions shape ideas of a normal family size.",
+   "Income and economic development, because laws and taxes set the allowed family size."
   ]
  }
 }

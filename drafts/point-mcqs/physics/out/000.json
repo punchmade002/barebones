@@ -1,20 +1,20 @@
 {
  "phy1-s1.0.0": {
   "q": "How is scientific knowledge built, and what do theories and models do with it?",
-  "a": "Built from checkable evidence; theories and models then explain it and can be tested against new evidence.",
+  "a": "Built from checkable evidence; theories and models then explain that evidence and can be tested against new evidence.",
   "d": [
-   "Built from expert consensus; theories and models then explain it and can be tested against new evidence.",
-   "Built from checkable evidence; theories and models then explain it and are proved final by new evidence.",
-   "Built from expert consensus; theories and models then explain it and are proved final by new evidence."
+   "Built from checkable evidence; theories and models then explain that evidence and are proved final by new evidence.",
+   "Built from expert consensus; theories and models then explain that evidence and can be tested against new evidence.",
+   "Built from expert consensus; theories and models then explain that evidence and are proved final by new evidence."
   ]
  },
  "phy1-s1.0.1": {
   "q": "What is an observation, and what is a theory?",
   "a": "An observation is what is measured or seen; a theory is a well-tested explanation of why, not a guess.",
   "d": [
-   "An observation is a conclusion drawn from measurements; a theory is a well-tested explanation of why, not a guess.",
-   "An observation is what is measured or seen; a theory is a well-tested description of what, not a guess.",
-   "An observation is a conclusion drawn from measurements; a theory is a well-tested description of what, not a guess."
+   "An observation is what is measured or seen; a theory is an untested explanation of why, much like a guess.",
+   "An observation is what a model predicts; a theory is a well-tested explanation of why, not a guess.",
+   "An observation is what a model predicts; a theory is an untested explanation of why, much like a guess."
   ]
  },
  "phy1-s1.0.2": {
@@ -27,21 +27,21 @@
   ]
  },
  "phy1-s1.0.3": {
-  "q": "What status does scientific knowledge have, and what does 'tentative' mean for it?",
+  "q": "Is scientific knowledge fixed, and what does 'tentative' mean for it?",
   "a": "It is reliable but open to revision when new evidence appears, and tentative does not mean weak.",
   "d": [
-   "It is reliable and fixed once it is accepted as a theory, and tentative does not mean weak.",
-   "It is reliable but open to revision when new evidence appears, and tentative means weak.",
-   "It is reliable and fixed once it is accepted as a theory, and tentative means weak."
+   "It is reliable but open to revision when new evidence appears, and tentative means the idea is weak.",
+   "It is reliable and fixed once a theory is accepted, and tentative does not mean weak.",
+   "It is reliable and fixed once a theory is accepted, and tentative means the idea is weak."
   ]
  },
  "phy1-s1.0.4": {
   "q": "What must a scientific statement be, and what follows for a claim that nothing could contradict?",
   "a": "It must be testable, meaning some possible observation could show it is wrong; a claim nothing could contradict is not scientific.",
   "d": [
-   "It must be proven, meaning observations have confirmed it; a claim nothing could contradict is still scientific.",
-   "It must be popular among scientists, meaning many accept it; a claim nothing could contradict is not scientific.",
-   "It must be accepted by experts, meaning it is widely agreed; a claim nothing could contradict is still scientific."
+   "It must be testable, meaning some possible observation could show it is wrong; a claim nothing could contradict is the strongest kind.",
+   "It must be proven, meaning some observation has already shown it is right; a claim nothing could contradict is not scientific.",
+   "It must be proven, meaning some observation has already shown it is right; a claim nothing could contradict is the strongest kind."
   ]
  },
  "phy1-s1.0.5": {
@@ -57,9 +57,9 @@
   "q": "What is science a way of building, from what, and why does knowing its limits matter?",
   "a": "A way of building knowledge about the physical world from evidence; knowing its limits helps you judge any claim that says 'science shows'.",
   "d": [
-   "A way of building knowledge about the physical world from evidence; knowing its limits means you need not judge any claim that says 'science shows'.",
+   "A way of building knowledge about the physical world from evidence; knowing its limits means you can accept any claim that says 'science shows'.",
    "A way of building knowledge about the physical world from expert opinion; knowing its limits helps you judge any claim that says 'science shows'.",
-   "A way of building knowledge about the physical world from expert opinion; knowing its limits means you need not judge any claim that says 'science shows'."
+   "A way of building knowledge about the physical world from expert opinion; knowing its limits means you can accept any claim that says 'science shows'."
   ]
  },
  "phy1-s1.1.0": {
@@ -126,7 +126,7 @@
   ]
  },
  "phy1-s1.2.0": {
-  "q": "What did Thomson's atom contain, when were these particles discovered, and where were they placed?",
+  "q": "What did Thomson's 'plum pudding' atom contain, when were these particles discovered, and where were they placed?",
   "a": "Electrons, which were discovered in 1897, placed inside a positive sphere.",
   "d": [
    "Electrons, which were discovered in 1911, placed inside a positive sphere.",
@@ -156,8 +156,8 @@
   "q": "How does the specification describe the standard model of particle physics, and what does that make it?",
   "a": "As 'forever being updated': a current model that is still being tested and extended.",
   "d": [
-   "As 'largely settled': a settled model that is no longer being tested and extended.",
-   "As 'a finished theory': an older model that has since been replaced and is no longer tested.",
+   "As 'forever being updated': an older model that has since been replaced and is no longer tested.",
+   "As 'largely settled': a current model that is still being tested and extended.",
    "As 'largely settled': an older model that has since been replaced and is no longer tested."
   ]
  },
@@ -174,45 +174,45 @@
   "q": "In the changing atomic model, what did each new step do with the earlier model's ideas?",
   "a": "Each step kept what the evidence supported and replaced what it did not.",
   "d": [
+   "Each step kept what the evidence supported and replaced the whole earlier model.",
    "Each step kept what most scientists believed and replaced what they did not.",
-   "Each step kept what the evidence supported and replaced nothing.",
-   "Each step kept what most scientists believed and replaced nothing."
+   "Each step kept what most scientists believed and replaced the whole earlier model."
   ]
  },
  "phy1-s1.3.0": {
   "q": "What does openness mean in science, and why do scientists do it?",
   "a": "Scientists publish their methods and data so that others can examine, repeat and challenge them.",
   "d": [
-   "Scientists keep their methods and data private so that rival labs cannot copy their results.",
-   "Scientists publish their conclusions so that others can cite, use and build on them.",
-   "Scientists publish their methods and data so that funders can rank each paper's prestige."
+   "Scientists publish their methods and data so that others can cite, praise and apply them.",
+   "Scientists publish their conclusions so that others can examine, repeat and challenge them.",
+   "Scientists publish their conclusions so that others can cite, praise and apply them."
   ]
  },
  "phy1-s1.3.1": {
-  "q": "Clear communication in science relies on agreed terms, units and formats. What does it achieve?",
-  "a": "Results have the same meaning everywhere.",
+  "q": "What does clear communication in science rely on, and what does it achieve?",
+  "a": "Agreed terms, units and formats, so that results have the same meaning everywhere.",
   "d": [
-   "Results can be published more quickly.",
-   "Results need less checking by peer review.",
-   "Results can be funded by more countries."
+   "Agreed terms, units and formats, so that results can be published more quickly.",
+   "Each country's own terms, units and formats, so that results have the same meaning everywhere.",
+   "Each country's own terms, units and formats, so that results can be published more quickly."
   ]
  },
  "phy1-s1.3.2": {
   "q": "What do international conventions such as the SI system allow, and when does the name Système International date from?",
   "a": "Scientists in any country can compare measurements directly; the name Système International dates from 1960.",
   "d": [
-   "Scientists in any country can publish in each other's journals; the name Système International dates from 1960.",
    "Scientists in any country can compare measurements directly; the name Système International dates from 1860.",
-   "Scientists in any country can publish in each other's journals; the name Système International dates from 1860."
+   "Scientists in any country can read each other's papers for free; the name Système International dates from 1960.",
+   "Scientists in any country can read each other's papers for free; the name Système International dates from 1860."
   ]
  },
  "phy1-s1.3.3": {
-  "q": "Who checks a scientific paper before it is published, and does that guarantee it is correct?",
+  "q": "Who checks a result in peer review before publication, and does this guarantee the paper is correct?",
   "a": "Independent experts check the methods, evidence and conclusions before publication, which catches mistakes but does not guarantee a paper is correct.",
   "d": [
-   "Journal editors check the methods, evidence and conclusions before publication, which catches mistakes but does not guarantee a paper is correct.",
    "Independent experts check the methods, evidence and conclusions before publication, which catches mistakes and guarantees a paper is correct.",
-   "Journal editors check the methods, evidence and conclusions before publication, which catches mistakes and guarantees a paper is correct."
+   "Editors of the journal check the methods, evidence and conclusions before publication, which catches mistakes but does not guarantee a paper is correct.",
+   "Editors of the journal check the methods, evidence and conclusions before publication, which catches mistakes and guarantees a paper is correct."
   ]
  },
  "phy1-s1.3.4": {
@@ -220,8 +220,8 @@
   "a": "Others with different equipment and in different places get the same result from the published method; a result that cannot be reproduced is not accepted as established.",
   "d": [
    "Others with different equipment and in different places get the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed.",
-   "Others with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is not accepted as established.",
-   "Others with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed."
+   "The original scientists with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is not accepted as established.",
+   "The original scientists with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed."
   ]
  }
 }

@@ -21,18 +21,18 @@
   "q": "Why is a semicircular block used to find the critical angle, and what is then adjusted?",
   "a": "The ray enters along a radius, so it is not bent at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
   "d": [
-   "The ray enters along a chord, so it is bent towards the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
-   "The ray enters along a chord, so it is bent away from the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
-   "The ray enters along a radius, so it is not bent at the curved face; the block is then tilted at the flat face until total internal reflection appears."
+   "The ray enters along a radius, so it is not bent at the curved face; the ray is then tilted at the curved face until total internal reflection appears.",
+   "The ray enters along a radius, so it is bent towards the normal at the curved face; the ray is then tilted at the flat face until total internal reflection appears.",
+   "The ray enters along a radius, so it is bent towards the normal at the curved face; the ray is then tilted at the curved face until total internal reflection appears."
   ]
  },
  "phy13-s1.14.b": {
-  "q": "Secondary data are results collected by someone else and given to you. What do you do with them?",
-  "a": "You analyse them the same way as your own, then judge how well they support the model.",
+  "q": "What are secondary data, and what do you do with them?",
+  "a": "Results collected by someone else and given to you; you analyse them the same way as your own, then judge how well they support the model.",
   "d": [
-   "You analyse them with a different method from your own, then judge how well they support the model.",
-   "You accept them without analysis, since someone else has already analysed them.",
-   "You check them only against the accepted value of n, and do not plot them."
+   "Results collected by someone else and given to you; you analyse them with a different method from your own, then judge how well they support the model.",
+   "Results calculated from the accepted value of n and given to you; you analyse them the same way as your own, then judge how well they support the model.",
+   "Results calculated from the accepted value of n and given to you; you analyse them with a different method from your own, then judge how well they support the model."
   ]
  },
  "phy13-s1.15.0": {
@@ -63,12 +63,12 @@
   ]
  },
  "phy13-s1.15.b": {
-  "q": "How does an object under water appear, and how is the refractive index found from its depths?",
-  "a": "It seems nearer the surface than it is; the refractive index is the ratio of the two depths.",
+  "q": "How does an object under water appear, and what does the ratio of its real and apparent depths give?",
+  "a": "It seems nearer the surface than it is, and the ratio of the two depths is the refractive index.",
   "d": [
-   "It seems nearer the surface than it is; the refractive index is the difference between the two depths.",
-   "It seems deeper below the surface than it is; the refractive index is the ratio of the two depths.",
-   "It seems deeper below the surface than it is; the refractive index is the difference between the two depths."
+   "It seems nearer the surface than it is, and the ratio of the two depths is the critical angle.",
+   "It seems deeper below the surface than it is, and the ratio of the two depths is the refractive index.",
+   "It seems deeper below the surface than it is, and the ratio of the two depths is the critical angle."
   ]
  },
  "phy17-s1.2.0": {
@@ -81,12 +81,12 @@
   ]
  },
  "phy17-s1.2.1": {
-  "q": "In a metal, which electrons are free to move, and what do the remaining particles do?",
+  "q": "In a metal, which electrons are free to move, and what do the ions do?",
   "a": "The outer electrons are not tied to one atom and move throughout the metal, while the positive ions stay fixed in a lattice.",
   "d": [
-   "The inner electrons are not tied to one atom and move throughout the metal, while the positive ions stay fixed in a lattice.",
-   "The outer electrons are not tied to one atom and move throughout the metal, while the neutral atoms stay fixed in a lattice.",
-   "The inner electrons are not tied to one atom and move throughout the metal, while the neutral atoms stay fixed in a lattice."
+   "The outer electrons are not tied to one atom and move throughout the metal, while the negative ions drift slowly through the lattice.",
+   "The inner electrons are not tied to one atom and move throughout the metal, while the positive ions drift slowly through the lattice.",
+   "The inner electrons are not tied to one atom and move throughout the metal, while the negative ions stay fixed in a lattice."
   ]
  },
  "phy18-s1.0.1": {
@@ -109,11 +109,11 @@
  },
  "phy18-s1.0.3": {
   "q": "How does a charged sphere behave as a point charge, and where are distances measured from?",
-  "a": "It acts like a point charge at its centre for points outside it, so distances are measured from its centre.",
+  "a": "A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from its centre.",
   "d": [
-   "It acts like a point charge at its surface for points outside it, so distances are measured from its surface.",
-   "It acts like a point charge at its centre for points inside it, so distances are measured from its centre.",
-   "It acts like a point charge at its surface for points inside it, so distances are measured from its surface."
+   "A charged sphere acts like a point charge at its surface for points outside it, so distances are measured from its centre.",
+   "A charged sphere acts like a point charge at its centre for points inside it, so distances are measured from its surface.",
+   "A charged sphere acts like a point charge at its surface for points inside it, so distances are measured from its surface."
   ]
  },
  "phy18-s1.0.4": {
@@ -135,12 +135,12 @@
   ]
  },
  "phy18-s1.2.0": {
-  "q": "For the force between two point charges, when the distance between them doubles, triples or halves, how does the force change?",
+  "q": "In an inverse square law, how does the force change when the distance doubles, triples or halves?",
   "a": "When the distance doubles the force falls to one quarter (÷4); when it triples, to one ninth (÷9); when it halves, the force becomes four times larger (×4).",
   "d": [
    "When the distance doubles the force falls to one half (÷2); when it triples, to one third (÷3); when it halves, the force becomes two times larger (×2).",
-   "When the distance doubles the force falls to one eighth (÷8); when it triples, to one twenty-seventh (÷27); when it halves, the force becomes eight times larger (×8).",
-   "When the distance doubles the force becomes four times larger (×4); when it triples, nine times larger (×9); when it halves, the force falls to one quarter (÷4)."
+   "When the distance doubles the force becomes four times larger (×4); when it triples, nine times larger (×9); when it halves, the force falls to one quarter (÷4).",
+   "When the distance doubles the force falls to one eighth (÷8); when it triples, to one twenty-seventh (÷27); when it halves, the force becomes eight times larger (×8)."
   ]
  },
  "phy18-s1.4.0": {
@@ -153,12 +153,12 @@
   ]
  },
  "phy18-s1.4.1": {
-  "q": "What are the values of ε₀ and of 1/(4πε₀), and which medium is Coulomb's law written for?",
+  "q": "What are the value of ε₀, the value of 1/(4πε₀), and the medium Coulomb's law is written for?",
   "a": "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result.",
   "d": [
-   "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for water, and air gives almost the same result.",
-   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result.",
-   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for water, and air gives almost the same result."
+   "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for water, and air gives a very different result.",
+   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²; the law is written for water, and air gives a very different result.",
+   "ε₀ = 8.85 × 10⁻⁹ F m⁻¹, so 1/(4πε₀) is about 8.99 × 10⁶ N m² C⁻²; the law is written for a vacuum, and air gives almost the same result."
   ]
  },
  "phy18-s2.0.0": {
@@ -166,8 +166,8 @@
   "a": "The region of space around a charged object in which another charged object experiences a force, felt by the second charge at its own position.",
   "d": [
    "The region of space around a charged object in which another charged object experiences a force, felt by the second charge at the position of the first.",
-   "The region of space between charged objects in which another charged object experiences a force, felt by the second charge at its own position.",
-   "The region of space between charged objects in which another charged object experiences a force, felt by the second charge at the position of the first."
+   "The region of space inside a charged object in which another charged object experiences a force, felt by the second charge at its own position.",
+   "The region of space inside a charged object in which another charged object experiences a force, felt by the second charge at the position of the first."
   ]
  },
  "phy18-s2.0.1": {
@@ -180,12 +180,12 @@
   ]
  },
  "phy18-s2.0.2": {
-  "q": "The electric field is a vector field, with a size and direction at each point. At a point, its direction is the direction of the force on what?",
-  "a": "A small positive charge placed there.",
+  "q": "What kind of field is the electric field, and what defines its direction at a point?",
+  "a": "A vector field, with a size and direction at each point; its direction is that of the force on a small positive charge placed there.",
   "d": [
-   "A small negative charge placed there.",
-   "The positive charge that makes the field.",
-   "The negative charge that makes the field."
+   "A vector field, with a size and direction at each point; its direction is that of the force on a small negative charge placed there.",
+   "A vector field, with a size and direction at each point; its direction is that of the force on the positive charge that makes the field.",
+   "A vector field, with a size and direction at each point; its direction is that of the force on the negative charge that makes the field."
   ]
  },
  "phy18-s2.0.3": {
@@ -210,9 +210,9 @@
   "q": "What do gravitational and electric fields have in common?",
   "a": "Both are fields of force that act across empty space and have a size and direction at each point.",
   "d": [
-   "Both are fields of force that act across empty space and have a size and direction only near the source.",
+   "Both are fields of force that act across empty space and have a size but no direction at each point.",
    "Both are fields of force that need a material medium to act and have a size and direction at each point.",
-   "Both are fields of force that need a material medium to act and have a size and direction only near the source."
+   "Both are fields of force that need a material medium to act and have a size but no direction at each point."
   ]
  },
  "phy18-s2.0.6": {

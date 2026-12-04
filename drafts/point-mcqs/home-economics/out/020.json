@@ -1,11 +1,11 @@
 {
  "hom-food-preservation-s9.7.2": {
-  "q": "Which ingredient in jam works with acid, and what does the pair do?",
+  "q": "Which natural setting substance in fruit works with acid in jam, and what does the pair do?",
   "a": "Pectin; together with acid it makes the jam set.",
   "d": [
-   "Pectin; together with acid it makes the jam sweeter.",
+   "Pectin; together with acid it stops the fruit floating.",
    "Sugar; together with acid it makes the jam set.",
-   "Sugar; together with acid it makes the jam sweeter."
+   "Sugar; together with acid it stops the fruit floating."
   ]
  },
  "hom-food-preservation-s9.7.3": {
@@ -21,9 +21,9 @@
   "q": "Which things working together keep jam from spoiling?",
   "a": "Heat, sugar, pectin and acid, and a tight seal.",
   "d": [
-   "Heat, sugar, pectin and water, and a tight seal.",
-   "Heat, sugar, pectin and acid, and a loose lid.",
-   "Heat, sugar, pectin and water, and a loose lid."
+   "Heat, sugar, pectin and acid, and refrigeration.",
+   "Heat, salt, pectin and acid, and a tight seal.",
+   "Heat, salt, pectin and acid, and refrigeration."
   ]
  },
  "hom-food-preservation-s9.8.0": {
@@ -45,21 +45,21 @@
   ]
  },
  "hom-food-preservation-s9.8.2": {
-  "q": "Strawberries are low in pectin, so why is acid added to strawberry jam, and what can be added if needed?",
-  "a": "Acid is added to help it set, plus pectin or pectin-rich fruit such as apple if needed.",
+  "q": "Why is acid added to strawberry jam, and what else can be added if needed?",
+  "a": "Strawberries are low in pectin, so acid is added to help it set, plus pectin or pectin-rich fruit such as apple if needed.",
   "d": [
-   "Acid is added to help it set, plus extra sugar or sugar-rich fruit such as dates if needed.",
-   "Acid is added to help it set, plus extra water or watery fruit such as melon if needed.",
-   "Acid is added to help it set, plus extra salt or salty stock if needed."
+   "Strawberries are low in pectin, so acid is added to help it set, plus extra sugar or sugar-rich fruit such as banana if needed.",
+   "Strawberries are low in sugar, so acid is added to help it set, plus pectin or pectin-rich fruit such as apple if needed.",
+   "Strawberries are low in sugar, so acid is added to help it set, plus extra sugar or sugar-rich fruit such as banana if needed."
   ]
  },
  "hom-food-preservation-s9.8.3": {
-  "q": "Sugar is added in the proportion given in a tested recipe and fully dissolved before boiling; what does undissolved sugar cause?",
-  "a": "It makes the jam crystallise.",
+  "q": "How is sugar added for jam, when must it be dissolved, and what does undissolved sugar cause?",
+  "a": "In the proportion given in a tested recipe and fully dissolved before boiling, because undissolved sugar makes the jam crystallise.",
   "d": [
-   "It makes the jam go runny.",
-   "It makes the jam go mouldy.",
-   "It makes the jam lose its colour."
+   "In the proportion given in a tested recipe and fully dissolved before boiling, because undissolved sugar makes the jam scorch.",
+   "In the proportion given in a tested recipe and fully dissolved after boiling starts, because undissolved sugar makes the jam crystallise.",
+   "In the proportion given in a tested recipe and fully dissolved after boiling starts, because undissolved sugar makes the jam scorch."
   ]
  },
  "hom-food-preservation-s9.8.b": {
@@ -108,7 +108,7 @@
   ]
  },
  "hom-food-preservation-s9.9.4": {
-  "q": "What is step 5 of making jam: how is it cooked, and what about stirring once setting point is reached?",
+  "q": "What is step 5 of making jam: how is it boiled, and what about stirring once setting point is reached?",
   "a": "Bring to a full rolling boil and boil rapidly until setting point is reached; do not stir after setting point is reached.",
   "d": [
    "Bring to a full rolling boil and boil rapidly until setting point is reached; stir constantly once setting point is reached.",
@@ -135,12 +135,12 @@
   ]
  },
  "hom-food-preservation-s9.9.7": {
-  "q": "What is step 8 of jam making: what kind of jars is the jam poured into, and how much space is left at the top?",
+  "q": "What is step 8 of making jam: which jars is it poured into, and how full are they filled?",
   "a": "Pour the jam into hot sterilised jars, leave a small space at the top, and wipe the rim.",
   "d": [
-   "Pour the jam into hot sterilised jars, leave a large space at the top, and wipe the rim.",
+   "Pour the jam into hot sterilised jars, fill right to the top, and wipe the rim.",
    "Pour the jam into cold clean jars, leave a small space at the top, and wipe the rim.",
-   "Pour the jam into cold clean jars, leave a large space at the top, and wipe the rim."
+   "Pour the jam into cold clean jars, fill right to the top, and wipe the rim."
   ]
  },
  "hom-food-preservation-s9.9.b": {
@@ -171,21 +171,21 @@
   ]
  },
  "hom-food-preservation-s9.10.2": {
-  "q": "Each jar of jam is labelled with two things. What are they?",
-  "a": "The name of the contents and the date.",
+  "q": "What two things go on the label of each jar of jam?",
+  "a": "Label each jar with the name of the contents and the date.",
   "d": [
-   "The name of the contents and the time.",
-   "The name of the cook and the date.",
-   "The name of the cook and the time."
+   "Label each jar with the name of the contents and the price.",
+   "Label each jar with the name of the cook and the date.",
+   "Label each jar with the name of the cook and the price."
   ]
  },
  "hom-food-preservation-s9.10.3": {
-  "q": "Where should sealed jars of jam be stored, and what is done with a jar once it has been opened?",
-  "a": "In a cool, dry, dark place, and any opened jar is refrigerated.",
+  "q": "Where are sealed jars of jam stored, and what is done with a jar once opened?",
+  "a": "Store sealed jars in a cool, dry, dark place, and refrigerate any jar once it has been opened.",
   "d": [
-   "In a cool, dry, dark place, and any opened jar is frozen.",
-   "In a warm, dry, dark place, and any opened jar is refrigerated.",
-   "In a warm, dry, dark place, and any opened jar is frozen."
+   "Store sealed jars in a cool, dry, dark place, and freeze any jar once it has been opened.",
+   "Store sealed jars in a warm, bright place, and refrigerate any jar once it has been opened.",
+   "Store sealed jars in a warm, bright place, and freeze any jar once it has been opened."
   ]
  },
  "hom-food-preservation-s9.10.b": {
@@ -201,9 +201,9 @@
   "q": "What two things cause crystallised jam?",
   "a": "Too much sugar or sugar that was not dissolved.",
   "d": [
-   "Too little pectin or sugar that was not dissolved.",
-   "Too much sugar or a pan that is too thin.",
-   "Too little pectin or a pan that is too thin."
+   "Too little sugar or too little acid in the jam.",
+   "Too little sugar or a pan that was too thin.",
+   "Too much pectin or too little acid in the jam."
   ]
  },
  "hom-food-preservation-s9.11.3": {
@@ -211,7 +211,7 @@
   "a": "Potting the jam when it is too hot.",
   "d": [
    "Using a pan that is too thin.",
-   "Potting the jam when it is too cold.",
+   "Boiling the jam for too short a time.",
    "Adding too little sugar to the fruit."
   ]
  },
@@ -219,9 +219,9 @@
   "q": "What two things cause scorching in jam?",
   "a": "Not stirring or a pan that is too thin.",
   "d": [
-   "Adding too much sugar or a pan that is too thin.",
-   "Not stirring or a pan that is too large.",
-   "Adding too much sugar or a pan that is too large."
+   "Stirring too often or a pan that is too large.",
+   "Stirring too often or adding too much sugar.",
+   "Potting it too hot or a pan that is too large."
   ]
  }
 }

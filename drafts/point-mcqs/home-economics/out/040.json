@@ -1,6 +1,6 @@
 {
  "hom-vitamins-minerals-s5.4.1": {
-  "q": "Which vitamin aids the absorption of calcium?",
+  "q": "Which vitamin, the one that helps iron absorption by converting non-haem iron to its ferrous form, also aids calcium absorption?",
   "a": "Vitamin C",
   "d": [
    "Vitamin A",
@@ -9,12 +9,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.4.2": {
-  "q": "Vitamin D stimulates production of a calcium-binding protein, so more calcium crosses into the blood. In which part of the gut does this happen?",
-  "a": "In the lining of the small intestine.",
+  "q": "How does vitamin D help calcium absorption, and where does it act?",
+  "a": "It stimulates production of a calcium-binding protein in the lining of the small intestine, so more calcium crosses into the blood.",
   "d": [
-   "In the lining of the stomach.",
-   "In the lining of the large intestine.",
-   "In the lining of the oesophagus."
+   "It stimulates production of a calcium-binding protein in the lining of the stomach, so more calcium crosses into the blood.",
+   "It stimulates production of a calcium-splitting enzyme in the lining of the small intestine, so more calcium crosses into the blood.",
+   "It stimulates production of a calcium-splitting enzyme in the lining of the stomach, so more calcium crosses into the blood."
   ]
  },
  "hom-vitamins-minerals-s5.4.3": {
@@ -39,9 +39,9 @@
   "q": "Which vitamin is mainly linked to iron absorption, and which is mainly linked to calcium absorption?",
   "a": "Vitamin C is linked to iron and vitamin D is linked to calcium.",
   "d": [
-   "Vitamin D is linked to iron and vitamin C is linked to calcium.",
-   "Vitamin A is linked to iron and vitamin E is linked to calcium.",
-   "Vitamin E is linked to iron and vitamin A is linked to calcium."
+   "Vitamin C is linked to iron and vitamin A is linked to calcium.",
+   "Vitamin D is linked to iron and vitamin D is linked to calcium.",
+   "Vitamin D is linked to iron and vitamin A is linked to calcium."
   ]
  },
  "hom-vitamins-minerals-s5.5.0": {
@@ -54,12 +54,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.5.1": {
-  "q": "Which sugar improves calcium absorption, which is one reason milk, cheese and yoghurt are good calcium sources?",
-  "a": "Lactose.",
+  "q": "Which sugar in milk improves calcium absorption, helping make milk, cheese and yoghurt good calcium sources?",
+  "a": "Lactose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
   "d": [
-   "Maltose.",
-   "Sucrose.",
-   "Fructose."
+   "Maltose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
+   "Sucrose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
+   "Fructose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources."
   ]
  },
  "hom-vitamins-minerals-s5.5.2": {
@@ -72,12 +72,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.5.3": {
-  "q": "Adequate protein provides amino acids that combine with calcium. What do they make the calcium, and what does that do to its absorption?",
-  "a": "More soluble, aiding absorption.",
+  "q": "How does adequate protein aid calcium absorption?",
+  "a": "Its amino acids combine with calcium to make it more soluble, aiding absorption.",
   "d": [
-   "Less soluble, hindering absorption.",
-   "Insoluble soaps, hindering absorption.",
-   "Excreted, hindering absorption."
+   "Its fatty acids combine with calcium to make it more soluble, aiding absorption.",
+   "Its amino acids combine with calcium to make it easier to store in bone.",
+   "Its fatty acids combine with calcium to make it easier to store in bone."
   ]
  },
  "hom-vitamins-minerals-s5.5.4": {
@@ -108,12 +108,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.6.0": {
-  "q": "What does excess dietary fibre do to calcium in the gut?",
+  "q": "How does excess dietary fibre reduce calcium absorption?",
   "a": "It binds calcium and speeds it through the gut.",
   "d": [
-   "It binds calcium and slows it through the gut.",
+   "It binds calcium and increases its loss in urine.",
    "It forms insoluble soaps with calcium and speeds it through the gut.",
-   "It forms insoluble soaps with calcium and slows it through the gut."
+   "It forms insoluble soaps with calcium and increases its loss in urine."
   ]
  },
  "hom-vitamins-minerals-s5.6.1": {
@@ -153,21 +153,21 @@
   ]
  },
  "hom-vitamins-minerals-s5.6.5": {
-  "q": "What do smoking and nicotine do to calcium absorption and to bone density?",
+  "q": "What do smoking and nicotine reduce, in terms of calcium and bone?",
   "a": "They reduce calcium absorption and bone density.",
   "d": [
-   "They increase calcium absorption and bone density.",
-   "They reduce calcium absorption and increase bone density.",
-   "They increase calcium absorption and reduce bone density."
+   "They reduce calcium absorption and muscle mass.",
+   "They reduce vitamin D absorption and bone density.",
+   "They reduce vitamin D absorption and muscle mass."
   ]
  },
  "hom-vitamins-minerals-s5.6.6": {
   "q": "Why are fizzy drinks containing phosphoric acid listed as calcium inhibitors?",
   "a": "Their excess phosphorus upsets the calcium balance.",
   "d": [
-   "Their excess potassium upsets the calcium balance.",
-   "Their excess magnesium upsets the calcium balance.",
-   "Their excess sugar upsets the calcium balance."
+   "Their excess sugar binds calcium into insoluble salts.",
+   "Their acid destroys vitamin D before it is absorbed.",
+   "Their fizz speeds calcium through the gut too quickly."
   ]
  },
  "hom-vitamins-minerals-s5.6.b": {
@@ -189,12 +189,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.7.1": {
-  "q": "Yeast and soaking break phytate down using which enzyme, and is leavened or unleavened wholemeal bread less affected by this?",
-  "a": "Phytase; leavened wholemeal bread is less affected.",
+  "q": "What breaks phytate down, and how does this affect leavened versus unleavened wholemeal bread?",
+  "a": "Yeast and soaking, using the enzyme phytase, so leavened wholemeal bread is less affected than unleavened.",
   "d": [
-   "Amylase; leavened wholemeal bread is less affected.",
-   "Phytase; unleavened wholemeal bread is less affected.",
-   "Amylase; unleavened wholemeal bread is less affected."
+   "Yeast and soaking, using the enzyme phytase, so unleavened wholemeal bread is less affected than leavened.",
+   "Yeast and soaking, using the enzyme amylase, so leavened wholemeal bread is less affected than unleavened.",
+   "Yeast and soaking, using the enzyme amylase, so unleavened wholemeal bread is less affected than leavened."
   ]
  },
  "hom-vitamins-minerals-s5.7.2": {
@@ -216,12 +216,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.7.4": {
-  "q": "Eaten at the same meal as calcium-rich foods, when are phytates and oxalates most damaging to calcium absorption?",
-  "a": "In large amounts, when the diet is otherwise low in calcium.",
+  "q": "When are phytates and oxalates most damaging to calcium absorption?",
+  "a": "Eaten in large amounts at the same meal as calcium-rich foods, and when the diet is otherwise low in calcium.",
   "d": [
-   "In large amounts, when the diet is otherwise high in calcium.",
-   "In small amounts, when the diet is otherwise low in calcium.",
-   "In small amounts, when the diet is otherwise high in calcium."
+   "Eaten in large amounts at the same meal as calcium-rich foods, and when the diet is otherwise high in calcium.",
+   "Eaten in small amounts hours apart from calcium-rich foods, and when the diet is otherwise low in calcium.",
+   "Eaten in small amounts hours apart from calcium-rich foods, and when the diet is otherwise high in calcium."
   ]
  }
 }

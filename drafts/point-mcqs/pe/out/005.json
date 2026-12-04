@@ -3,27 +3,27 @@
   "q": "What do outcome, performance and process goals differ in, and what does that decide about training?",
   "a": "They differ in how much of the result is in your own hands, and that decides which kind is most useful in training.",
   "d": [
+   "They differ in how much of the result is in your own hands, and that decides which kind is easiest to measure in matches.",
    "They differ in how long they take to achieve, and that decides which kind is most useful in training.",
-   "They differ in who sets them, and that decides which kind is most useful in training.",
-   "They differ in how much of the result is in your own hands, and that decides which kind is easiest to measure in matches."
+   "They differ in how long they take to achieve, and that decides which kind is easiest to measure in matches."
   ]
  },
  "pe-planning-optimum-performance-s4.2.0": {
   "q": "How long do short-term goals take to achieve, and how are they structured?",
   "a": "Short-term goals are achieved in a few days to a few weeks and are broken into steps.",
   "d": [
-   "Short-term goals are achieved in a few days to a few weeks and are set as one large effort.",
+   "Short-term goals are achieved in a few days to a few weeks and are built up from several long-term goals.",
    "Short-term goals are achieved over a season or more and are broken into steps.",
-   "Short-term goals are achieved over a season or more and are set as one large effort."
+   "Short-term goals are achieved over a season or more and are built up from several long-term goals."
   ]
  },
  "pe-planning-optimum-performance-s4.2.1": {
-  "q": "Given that long-term goals take a season or more to achieve, what are they usually built from?",
-  "a": "Several short-term goals, each one leading towards the long-term goal.",
+  "q": "How long do long-term goals take to achieve, and what are they usually built from?",
+  "a": "Long-term goals are achieved over a season or more and are usually built from several short-term goals.",
   "d": [
-   "A single large step, checked at the end of the season.",
-   "Several one-off tests, none of them linked to the long-term goal.",
-   "A single season-long test with no intermediate steps or checks."
+   "Long-term goals are achieved over a season or more and are usually built from a single large step.",
+   "Long-term goals are achieved in a few days to a few weeks and are usually built from several short-term goals.",
+   "Long-term goals are achieved in a few days to a few weeks and are usually built from a single large step."
   ]
  },
  "pe-planning-optimum-performance-s4.2.2": {
@@ -31,8 +31,8 @@
   "a": "Each short-term step leads towards the long-term goal, so the achievement of one step is checked before the next is set.",
   "d": [
    "Each short-term step leads towards the long-term goal, so the achievement of all steps is checked at the end of the season.",
-   "Each short-term step replaces the long-term goal, so the achievement of one step is checked before the next is set.",
-   "Each short-term step is a reward for the long-term goal, so the achievement of one step is checked at the end of the season."
+   "Each short-term step is separate from the long-term goal, so the achievement of one step is checked before the next is set.",
+   "Each short-term step is separate from the long-term goal, so the achievement of all steps is checked at the end of the season."
   ]
  },
  "pe-planning-optimum-performance-s4.2.b": {
@@ -57,18 +57,18 @@
   "q": "What does the Measurable part of a SMART goal provide, and what does it show?",
   "a": "Measurable: a number or test result shows whether the goal has been achieved.",
   "d": [
-   "Measurable: a clear description of what will improve shows whether the goal has been achieved.",
-   "Measurable: a check that the goal is a stretch shows whether the goal has been achieved.",
-   "Measurable: a check that the goal is possible given the time shows whether the goal has been achieved."
+   "Measurable: a number or test result shows what you need to practise.",
+   "Measurable: a stated deadline shows whether the goal has been achieved.",
+   "Measurable: a stated deadline shows what you need to practise."
   ]
  },
  "pe-planning-optimum-performance-s4.3.2": {
   "q": "What does the Achievable part of a SMART goal mean, and how hard should the goal be?",
   "a": "Achievable: the goal is a stretch that the performer can reach with effort and the planned training, so it is neither too easy nor out of reach.",
   "d": [
-   "Achievable: the goal states exactly what will improve, so you know what to practise and which drills to plan.",
-   "Achievable: a number or test result shows whether the goal has been achieved, so it can be checked after each session.",
-   "Achievable: a stated deadline or review date keeps the goal from drifting, so it is reviewed at a fixed time."
+   "Achievable: the goal is a stretch that the performer can reach with effort and the planned training, so it is as hard as the top performers manage.",
+   "Achievable: the goal is possible given the time and facilities the performer has, so it is neither too easy nor out of reach.",
+   "Achievable: the goal is possible given the time and facilities the performer has, so it is as hard as the top performers manage."
   ]
  },
  "pe-planning-optimum-performance-s4.3.3": {
@@ -84,18 +84,18 @@
   "q": "What does the Time-bound part of a SMART goal provide, and what does it prevent?",
   "a": "Time-bound: the goal has a deadline or review date, which stops it drifting.",
   "d": [
-   "Time-bound: a clear description of what will improve, which stops it drifting.",
-   "Time-bound: a stretch the performer can reach, which stops it drifting.",
-   "Time-bound: a number or test result, which shows whether it was achieved."
+   "Time-bound: the goal has a deadline or review date, which shows what to practise.",
+   "Time-bound: the goal has a number or test result, which stops it drifting.",
+   "Time-bound: the goal has a number or test result, which shows what to practise."
   ]
  },
  "pe-planning-optimum-performance-s4.3.5": {
-  "q": "In the example short-term performance goal for free-throw success, due by the next competition, what are the target and how is it measured?",
-  "a": "Raise free-throw success in training from the first-analysis baseline to 75%, measured out of a set number of attempts in each session.",
+  "q": "In the example short-term performance goal for free-throw success, what are the target, the deadline and the way it is measured?",
+  "a": "Raise free-throw success in training from the first-analysis baseline to 75% by the next competition, measured out of a set number of attempts in each session.",
   "d": [
-   "Raise free-throw success in training from the first-analysis baseline to 75%, measured from a single test at the end of the programme.",
-   "Raise free-throw success in training from the first-analysis baseline to 90%, measured out of a set number of attempts in each session.",
-   "Raise free-throw success in training from the first-analysis baseline to 90%, measured from a single test at the end of the programme."
+   "Raise free-throw success in training from the first-analysis baseline to 75% by the end of the season, measured from a single test at the end of the programme.",
+   "Raise free-throw success in training from the first-analysis baseline to 90% by the next competition, measured from a single test at the end of the programme.",
+   "Raise free-throw success in training from the first-analysis baseline to 90% by the end of the season, measured out of a set number of attempts in each session."
   ]
  },
  "pe-planning-optimum-performance-s4.3.b": {
@@ -111,27 +111,27 @@
   "q": "What are the three contents of a training plan?",
   "a": "Plan contents: the goals; the methods and drills for each goal; the sessions per week, their duration and how they progress across the weeks.",
   "d": [
-   "Plan contents: the goals; one method used for every goal; the sessions per week, their duration and how they progress across the weeks.",
-   "Plan contents: the coach's opinions; the methods and drills for each goal; the sessions per week, their duration and how they progress across the weeks.",
-   "Plan contents: the goals; the methods and drills for each goal; the sessions per week, their duration and the same load each week."
+   "Plan contents: the goals; one method used for every goal; the sessions per week and their duration, with the same load each week.",
+   "Plan contents: the opponents' results; the methods and drills for each goal; the sessions per week and their duration, with the same load each week.",
+   "Plan contents: the opponents' results; one method used for every goal; the sessions per week, their duration and how they progress across the weeks."
   ]
  },
  "pe-planning-optimum-performance-s4.4.2": {
   "q": "What are the purposes of the warm-up and cool-down in each session, and what else does the plan set?",
   "a": "Each session includes a warm-up (to prepare the body) and cool-down (to help recovery), and the plan sets the rest days and how progress will be recorded.",
   "d": [
-   "Each session includes a warm-up (to build strength) and cool-down (to help recovery), and the plan sets the rest days and how progress will be recorded.",
-   "Each session includes a warm-up (to prepare the body) and cool-down (to help recovery), and the plan sets the match tactics and the team's selection.",
-   "Each session includes a warm-up (to build strength) and cool-down (to help recovery), and the plan sets the match tactics and the team's selection."
+   "Each session includes a warm-up (to help recovery) and cool-down (to prepare the body), and the plan sets the rest days and how progress will be recorded.",
+   "Each session includes a warm-up (to prepare the body) and cool-down (to help recovery), and the performer chooses the rest days and judges progress by feel.",
+   "Each session includes a warm-up (to help recovery) and cool-down (to prepare the body), and the performer chooses the rest days and judges progress by feel."
   ]
  },
  "pe-planning-optimum-performance-s4.4.3": {
-  "q": "When FITT is applied to each component of training, what does it stand for, and what kind of values are used?",
-  "a": "FITT (frequency, intensity, time, type), using guidance values for each component.",
+  "q": "What does FITT stand for, and where is it applied in a training plan?",
+  "a": "FITT (frequency, intensity, time, type) is applied to each component of training, using guidance values for each component.",
   "d": [
-   "FITT (frequency, intensity, technique, tempo), using guidance values for each component.",
-   "FITT (frequency, intensity, time, type), using fixed values for each component.",
-   "FITT (frequency, intensity, technique, tempo), using fixed values for each component."
+   "FITT (frequency, intensity, time, type) is applied only to the fitness component of training, using guidance values for that component.",
+   "FITT (frequency, intensity, technique, tempo) is applied to each component of training, using guidance values for each component.",
+   "FITT (frequency, intensity, technique, tempo) is applied only to the fitness component of training, using guidance values for that component."
   ]
  },
  "pe-planning-optimum-performance-s4.4.4": {
@@ -147,27 +147,27 @@
   "q": "Which type of practice suits a beginner, and what reason is given?",
   "a": "Distributed practice (shorter sessions with rest between) suits a beginner, because it lowers fatigue and injury risk.",
   "d": [
-   "Massed practice (longer sessions with little rest) suits a beginner, because it builds tolerance of fatigue quickly.",
-   "Distributed practice (shorter sessions with rest between) suits a beginner, because it builds fitness quickly.",
-   "Massed practice (longer sessions with little rest) suits a beginner, because it keeps the drills fresh in memory."
+   "Distributed practice (shorter sessions with rest between) suits a beginner, because it builds tolerance of fatigue quickly.",
+   "Massed practice (longer sessions with little rest) suits a beginner, because it lowers fatigue and injury risk.",
+   "Massed practice (longer sessions with little rest) suits a beginner, because it builds tolerance of fatigue quickly."
   ]
  },
  "pe-planning-optimum-performance-s4.4.6": {
   "q": "Which training principle suits a strength goal, and why?",
   "a": "Progressive overload (gradually increasing the training load) suits a strength goal, because the load is raised as the performer adapts, so strength keeps improving.",
   "d": [
-   "Skill practice (repeating a technique until it is automatic) suits a strength goal, because the technique is refined as the performer adapts, so strength keeps improving.",
+   "Progressive overload (gradually increasing the training load) suits a concentration goal, because the load is raised as the performer adapts, so concentration keeps improving.",
    "Variety (changing the drills often) suits a strength goal, because the drills change as the performer adapts, so strength keeps improving.",
-   "Psychological strategy (mental techniques) suits a strength goal, because the mental skills are raised as the performer adapts, so strength keeps improving."
+   "Variety (changing the drills often) suits a concentration goal, because the drills change as the performer adapts, so concentration keeps improving."
   ]
  },
  "pe-planning-optimum-performance-s4.4.7": {
   "q": "What principle justifies the number of sessions per week, and what must the plan allow?",
   "a": "Sessions per week are justified by the principles of recovery: the plan must allow enough rest for adaptation (the body getting stronger after training) to take place.",
   "d": [
-   "Sessions per week are justified by the principle of progression: the plan must allow a steady rise in load for adaptation (the body getting stronger after training) to take place.",
-   "Sessions per week are justified by the principle of overload: the plan must allow a heavier load for adaptation (the body getting stronger after training) to take place.",
-   "Sessions per week are justified by the principle of variety: the plan must allow a changed set of drills for adaptation (the body getting stronger after training) to take place."
+   "Sessions per week are justified by the principles of recovery: the plan must allow a steady rise in load for adaptation (the body getting stronger after training) to take place.",
+   "Sessions per week are justified by the principle of progression: the plan must allow enough rest for adaptation (the body getting stronger after training) to take place.",
+   "Sessions per week are justified by the principle of progression: the plan must allow a steady rise in load for adaptation (the body getting stronger after training) to take place."
   ]
  },
  "pe-planning-optimum-performance-s4.4.b": {
@@ -202,26 +202,26 @@
   "a": "Mid-programme retests repeat some of the analysis tests partway through the programme to check progress.",
   "d": [
    "Mid-programme retests repeat some of the analysis tests partway through the programme to set the baseline.",
-   "Mid-programme retests repeat every analysis test partway through the programme to check progress.",
-   "Mid-programme retests repeat every analysis test partway through the programme to set the baseline."
+   "Mid-programme retests repeat every analysis test plus new ones partway through the programme to check progress.",
+   "Mid-programme retests repeat every analysis test plus new ones partway through the programme to set the baseline."
   ]
  },
  "pe-planning-optimum-performance-s4.5.3": {
   "q": "What do heart-rate data show when a training programme is monitored?",
   "a": "Heart-rate data show whether training intensity stayed at the intended level.",
   "d": [
-   "Heart-rate data show whether the performer's fitness has improved since the start.",
-   "Heart-rate data show whether the drills were completed in the planned order.",
-   "Heart-rate data show whether the performer's technique has changed since the start."
+   "Heart-rate data show whether technique has improved since the analysis.",
+   "Heart-rate data show whether sessions kept to the planned length.",
+   "Heart-rate data show whether attendance stayed at the planned rate."
   ]
  },
  "pe-planning-optimum-performance-s4.5.4": {
   "q": "How is coach feedback recorded in monitoring, and what does it give?",
   "a": "Coach feedback is recorded alongside the performer's own notes, giving an outside view as well as your own.",
   "d": [
+   "Coach feedback is recorded alongside the performer's own notes, giving a measured fitness score as well as your own.",
    "Coach feedback is recorded instead of the performer's own notes, giving an outside view in place of your own.",
-   "Coach feedback is recorded alongside the performer's own notes, giving a timed record of the session as well as your own.",
-   "Coach feedback is recorded instead of the performer's own notes, giving a timed record of the session in place of your own."
+   "Coach feedback is recorded instead of the performer's own notes, giving a measured fitness score in place of your own."
   ]
  }
 }

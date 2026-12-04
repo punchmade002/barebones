@@ -13,8 +13,8 @@
   "a": "Growing cash crops and shortening fallow periods.",
   "d": [
    "Growing cash crops and lengthening fallow periods.",
-   "Growing food crops and shortening fallow periods.",
-   "Growing food crops and lengthening fallow periods."
+   "Planting shelter belts and shortening fallow periods.",
+   "Planting shelter belts and lengthening fallow periods."
   ]
  },
  "geo-option-geoecology-s3.1.b": {
@@ -45,30 +45,30 @@
   ]
  },
  "geo-option-geoecology-s3.2.2": {
-  "q": "After the drought, strong winds blew away the bare, dry soil in huge dust storms. What did this force many farming families to do?",
-  "a": "Leave their farms and move away.",
+  "q": "What happened to the bare Dust Bowl soil after the drought, and what did it force farming families to do?",
+  "a": "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to leave.",
   "d": [
-   "Switch to raising cattle instead.",
-   "Stay and plant more wheat there.",
-   "Switch to growing sunflowers there."
+   "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to switch to cattle.",
+   "Heavy rains washed the bare, loose soil away in huge floods, and many farming families were forced to leave.",
+   "Heavy rains washed the bare, loose soil away in huge floods, and many farming families were forced to switch to cattle."
   ]
  },
  "geo-option-geoecology-s3.2.4": {
   "q": "What was the response to the Dust Bowl: which body was set up, when, and which measures did it promote?",
   "a": "The US Soil Conservation Service was set up in 1935, promoting shelter belts of trees, contour ploughing and crop rotation.",
   "d": [
-   "The US Soil Conservation Service was set up in 1935, promoting irrigation canals, fertiliser use and drainage ditches.",
+   "The US Soil Conservation Service was set up in 1935, promoting irrigation canals, heavy fertiliser use and monoculture.",
    "The US Soil Conservation Service was set up in 1945, promoting shelter belts of trees, contour ploughing and crop rotation.",
-   "The US Soil Conservation Service was set up in 1945, promoting irrigation canals, fertiliser use and drainage ditches."
+   "The US Soil Conservation Service was set up in 1945, promoting irrigation canals, heavy fertiliser use and monoculture."
   ]
  },
  "geo-option-geoecology-s3.2.b": {
   "q": "What does the Dust Bowl show can strip away a whole region's soil?",
   "a": "Ploughing up natural vegetation, followed by drought, can strip away a whole region's soil.",
   "d": [
-   "Ploughing up natural vegetation, followed by heavy rain, can strip away a whole region's soil.",
+   "Ploughing up natural vegetation, followed by flooding, can strip away a whole region's soil.",
    "Draining natural wetlands, followed by drought, can strip away a whole region's soil.",
-   "Draining natural wetlands, followed by heavy rain, can strip away a whole region's soil."
+   "Draining natural wetlands, followed by flooding, can strip away a whole region's soil."
   ]
  },
  "geo-option-geoecology-s3.3.0": {
@@ -99,21 +99,21 @@
   ]
  },
  "geo-option-geoecology-s3.3.3": {
-  "q": "Sheet, rill and gully erosion wash away a thin layer, then small channels, then deep channels. What do they remove, and what does less litter do to humus?",
-  "a": "Topsoil and humus; less litter means less humus.",
+  "q": "What do sheet, rill and gully erosion wash away in turn, what do they remove, and what does less litter mean?",
+  "a": "A thin layer, then small channels, then deep channels, removing topsoil and humus; less litter means less humus.",
   "d": [
-   "Topsoil and humus; less litter means more humus.",
-   "Subsoil and bedrock; less litter means less humus.",
-   "Subsoil and bedrock; less litter means more humus."
+   "A thin layer, then small channels, then deep channels, removing subsoil and bedrock; less litter means more humus.",
+   "Deep channels, then small channels, then a thin layer, removing topsoil and humus; less litter means more humus.",
+   "Deep channels, then small channels, then a thin layer, removing subsoil and bedrock; less litter means less humus."
   ]
  },
  "geo-option-geoecology-s3.3.4": {
-  "q": "On loose, light peat, why do bare surfaces erode quickly?",
-  "a": "It is easily washed and blown away.",
+  "q": "On peat, why do bare surfaces erode quickly?",
+  "a": "Loose, light peat is easily washed and blown away.",
   "d": [
-   "It is easily dissolved and leached.",
-   "It is easily compacted and drained.",
-   "It is easily frozen and cracked."
+   "Loose, light peat is easily dissolved and leached downward.",
+   "Dense, heavy peat is easily washed and blown away.",
+   "Dense, heavy peat is easily dissolved and leached downward."
   ]
  },
  "geo-option-geoecology-s3.3.5": {
@@ -129,36 +129,36 @@
   "q": "How does overgrazing damage soil, and what second problem do animals add?",
   "a": "It removes the plant cover that protects the soil, and animals add a second problem by trampling the ground.",
   "d": [
-   "It removes the plant cover that protects the soil, and animals add a second problem by fouling the ground.",
+   "It removes the plant cover that protects the soil, and animals add a second problem by fouling the ground with dung.",
    "It leaches the minerals that feed the soil, and animals add a second problem by trampling the ground.",
-   "It leaches the minerals that feed the soil, and animals add a second problem by fouling the ground."
+   "It leaches the minerals that feed the soil, and animals add a second problem by fouling the ground with dung."
   ]
  },
  "geo-option-geoecology-s3.4.0": {
-  "q": "EU (CAP) headage payments paid farmers per animal, so sheep numbers rose sharply on west of Ireland hill commonage. From when did this happen?",
-  "a": "From the 1980s.",
+  "q": "Why did sheep numbers rise sharply on west of Ireland hill commonage, and from when?",
+  "a": "From the 1980s, EU (CAP) headage payments paid farmers per animal.",
   "d": [
-   "From the 1970s.",
-   "From the 1990s.",
-   "From the 2000s."
+   "From the 1980s, EU (CAP) headage payments paid farmers per hectare.",
+   "From the 1990s, EU (CAP) headage payments paid farmers per animal.",
+   "From the 1990s, EU (CAP) headage payments paid farmers per hectare."
   ]
  },
  "geo-option-geoecology-s3.4.1": {
-  "q": "Which areas were affected by overgrazing of hill commonage, and the mountains of which three counties?",
+  "q": "Which areas were affected by overgrazing of hill commonage: the Galway area and the mountains of which three counties?",
   "a": "Connemara, Co. Galway, and the mountains of Co. Mayo, Co. Donegal and Co. Kerry.",
   "d": [
    "The Golden Vale, Co. Limerick, and the mountains of Co. Mayo, Co. Donegal and Co. Kerry.",
-   "Connemara, Co. Galway, and the mountains of Co. Mayo, Co. Donegal and Co. Meath.",
-   "The Golden Vale, Co. Limerick, and the mountains of Co. Mayo, Co. Donegal and Co. Meath."
+   "Connemara, Co. Galway, and the plains of Co. Louth, Co. Meath and Co. Kildare.",
+   "The Golden Vale, Co. Limerick, and the plains of Co. Louth, Co. Meath and Co. Kildare."
   ]
  },
  "geo-option-geoecology-s3.4.2": {
-  "q": "What did overgrazing strip from Irish hills, what did it do to blanket peat, and what did it send out of the hills?",
+  "q": "What did overgrazing do to the heather, grass and blanket peat of Irish hills, and what did it send into rivers?",
   "a": "It stripped heather and grass, exposed and eroded blanket peat, and sent silt into rivers.",
   "d": [
-   "It stripped gorse and grass, exposed and eroded blanket peat, and sent silt into rivers.",
    "It stripped heather and grass, compacted and drained blanket peat, and sent nitrates into groundwater.",
-   "It stripped gorse and grass, compacted and drained blanket peat, and sent nitrates into groundwater."
+   "It stripped heather and gorse, exposed and eroded blanket peat, and sent nitrates into groundwater.",
+   "It stripped heather and gorse, compacted and drained blanket peat, and sent silt into rivers."
   ]
  },
  "geo-option-geoecology-s3.4.3": {
@@ -171,21 +171,21 @@
   ]
  },
  "geo-option-geoecology-s3.4.4": {
-  "q": "Payments changed from per-head to per-area, and Commonage Framework Plans set lower stocking rates. From when were the plans introduced?",
-  "a": "From the early 2000s.",
+  "q": "How did the response to overgrazing on Irish commonage change payments, and what did Commonage Framework Plans set?",
+  "a": "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 2000s set lower stocking rates.",
   "d": [
-   "From the early 1990s.",
-   "From the late 1990s.",
-   "From the early 2010s."
+   "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 1990s set higher stocking rates.",
+   "Payments changed from per-area to per-head, and Commonage Framework Plans from the early 2000s set higher stocking rates.",
+   "Payments changed from per-area to per-head, and Commonage Framework Plans from the early 1990s set lower stocking rates."
   ]
  },
  "geo-option-geoecology-s3.4.5": {
   "q": "What was REPS, when was it introduced, and what did it pay farmers to do?",
   "a": "The Rural Environment Protection Scheme, introduced in 1994, paid farmers to farm in environmentally friendly ways.",
   "d": [
+   "The Rural Environment Protection Scheme, introduced in 1994, paid farmers per head of sheep kept on hill commonage.",
    "The Rural Environment Protection Scheme, introduced in 2004, paid farmers to farm in environmentally friendly ways.",
-   "The Rural Environment Protection Scheme, introduced in 1994, paid farmers to plant new commercial forests.",
-   "The Rural Environment Protection Scheme, introduced in 2004, paid farmers to plant new commercial forests."
+   "The Rural Environment Protection Scheme, introduced in 2004, paid farmers per head of sheep kept on hill commonage."
   ]
  },
  "geo-option-geoecology-s3.4.b": {
@@ -193,35 +193,35 @@
   "a": "A change in farm payments, not a change in the land; commonage is hill land that farmers use together for grazing.",
   "d": [
    "A change in farm payments, not a change in the land; commonage is hill land that the State rents out for forestry.",
-   "A change in rainfall, not a change in the land; commonage is hill land that farmers use together for grazing.",
-   "A change in rainfall, not a change in the land; commonage is hill land that the State rents out for forestry."
+   "A change in rainfall, not a change in farm payments; commonage is hill land that farmers use together for grazing.",
+   "A change in rainfall, not a change in farm payments; commonage is hill land that the State rents out for forestry."
   ]
  },
  "geo-option-geoecology-s3.5.0": {
-  "q": "Desertification is land degradation in arid, semi-arid and dry sub-humid areas. What does it result from?",
-  "a": "Climatic variations and human activities.",
+  "q": "How is desertification defined: what happens to land, in which areas, and resulting from what?",
+  "a": "Land degradation in arid, semi-arid and dry sub-humid areas, resulting from climatic variations and human activities.",
   "d": [
-   "Human activities and sand dune advance.",
-   "Climatic variations and volcanic activity.",
-   "Tectonic movement and volcanic activity."
+   "Land degradation in arid, semi-arid and dry sub-humid areas, resulting from human activities rather than from climatic variations.",
+   "Land degradation in humid, temperate and cold sub-polar areas, resulting from climatic variations and human activities.",
+   "Land degradation in humid, temperate and cold sub-polar areas, resulting from human activities rather than from climatic variations."
   ]
  },
  "geo-option-geoecology-s3.5.1": {
   "q": "What is desertification, and what is it not?",
   "a": "The degradation of land on desert margins, not the advance of sand dunes from an existing desert.",
   "d": [
-   "The degradation of land on desert coasts, not the advance of sand dunes from an existing desert.",
+   "The degradation of land in the centre of deserts, not the advance of sand dunes from an existing desert.",
    "The advance of sand dunes from an existing desert, not the degradation of land on desert margins.",
-   "The advance of sand dunes from an existing desert, not the degradation of land on desert coasts."
+   "The advance of sand dunes from an existing desert, not the degradation of land in the centre of deserts."
   ]
  },
  "geo-option-geoecology-s3.5.2": {
   "q": "What are the physical causes of desertification?",
   "a": "Drought, unreliable rainfall, high temperatures and evaporation.",
   "d": [
-   "Drought, population growth, high temperatures and fuelwood cutting.",
-   "Unreliable rainfall, overgrazing, evaporation and salinisation.",
-   "Overcropping, drought, population growth and high temperatures."
+   "Drought, unreliable rainfall, salinisation and fuelwood cutting.",
+   "Overgrazing, population growth, high temperatures and evaporation.",
+   "Overcropping, population growth, salinisation and fuelwood cutting."
   ]
  }
 }

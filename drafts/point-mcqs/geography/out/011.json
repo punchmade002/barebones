@@ -9,12 +9,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.24.0": {
-  "q": "In clouds colder than 0 °C, ice crystals grow at the droplets' expense as vapour is deposited on them; how does the precipitation end up at the ground?",
-  "a": "They fall as snow that melts into rain below the freezing level.",
+  "q": "In clouds colder than 0 °C, how do supercooled droplets and ice crystals interact, and how does the precipitation end up at the ground?",
+  "a": "Ice crystals grow at the droplets' expense as vapour is deposited on the crystals, then fall as snow that melts into rain below the freezing level.",
   "d": [
-   "They fall as snow that freezes into hail below the freezing level.",
-   "They fall as snow that stays frozen all the way to the ground.",
-   "They fall as hail that melts into rain below the freezing level."
+   "Ice crystals grow at the droplets' expense as vapour is deposited on the crystals, then fall as snow that freezes into hail below the freezing level.",
+   "Droplets grow at the ice crystals' expense as vapour is deposited on the droplets, then fall as snow that melts into rain below the freezing level.",
+   "Droplets grow at the ice crystals' expense as vapour is deposited on the droplets, then fall as snow that freezes into hail below the freezing level."
   ]
  },
  "geo-option-atmosphere-ocean-s3.24.1": {
@@ -30,16 +30,16 @@
   "q": "In clouds that are never cold enough for ice, how do the droplets grow?",
   "a": "By colliding with each other and merging into larger droplets.",
   "d": [
-   "By breaking apart into many smaller droplets, each falling more slowly.",
-   "By evaporating and then condensing again onto larger droplets.",
-   "By breaking apart as they fall through warmer air layers."
+   "By vapour being deposited on them as ice crystals.",
+   "By being carried repeatedly above the freezing level.",
+   "By ice crystals growing at their expense and then melting."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.0": {
   "q": "What is the first step in the formation of convectional rainfall?",
   "a": "The ground is heated strongly, warming the air above it.",
   "d": [
-   "The sea is heated strongly, warming the air above it.",
+   "The sea is heated strongly, evaporating water into the air above it.",
    "The ground is cooled strongly, chilling the air above it.",
    "The upper atmosphere is heated strongly, warming the air below it."
   ]
@@ -49,12 +49,12 @@
   "a": "The warm air expands, rises and cools adiabatically.",
   "d": [
    "The warm air expands, rises and warms adiabatically.",
-   "The warm air contracts, rises and cools adiabatically.",
-   "The warm air contracts, rises and warms adiabatically."
+   "The warm air contracts, sinks and cools adiabatically.",
+   "The warm air contracts, sinks and warms adiabatically."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.2": {
-  "q": "In convectional rainfall, at what point does the rising air's moisture condense, and which clouds form?",
+  "q": "In convectional rainfall, what happens when the rising air cools to its limit, and which clouds form?",
   "a": "When it reaches dew point, cumulus and then cumulonimbus clouds form.",
   "d": [
    "When it reaches freezing point, cumulus and then cumulonimbus clouds form.",
@@ -63,21 +63,21 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.3": {
-  "q": "Convectional rain comes as heavy showers, often with thunder. When does it usually fall, and why?",
-  "a": "Usually in the afternoon, because that is when the ground is hottest.",
+  "q": "What kind of rain follows in convectional rainfall, and when does it usually fall and why?",
+  "a": "Heavy showers, often with thunder, usually in the afternoon, because that is when the ground is hottest.",
   "d": [
-   "Usually at night, because that is when the air is most humid.",
-   "Usually in the morning, because that is when the air is coolest.",
-   "Usually at midday, because that is when the sun is highest."
+   "Heavy showers, often with thunder, usually at night, because that is when the air is most humid.",
+   "Steady drizzle, often with fog, usually in the afternoon, because that is when the ground is hottest.",
+   "Steady drizzle, often with fog, usually at night, because that is when the air is most humid."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.4": {
-  "q": "Where is convectional rain typical every day, and when does it occasionally fall in Ireland?",
+  "q": "Where is convectional rain typical, and when does it occasionally occur in Ireland?",
   "a": "The equatorial belt every day, and Irish summer afternoons occasionally, especially inland.",
   "d": [
    "The equatorial belt every day, and Irish winter mornings occasionally, especially on west coasts.",
-   "The mid-latitudes every day, and Irish summer afternoons occasionally, especially inland.",
-   "The mid-latitudes every day, and Irish winter mornings occasionally, especially on west coasts."
+   "The tropical savanna belt every summer, and Irish summer afternoons occasionally, especially inland.",
+   "The tropical savanna belt every summer, and Irish winter mornings occasionally, especially on west coasts."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.b": {
@@ -85,17 +85,17 @@
   "a": "Air heated from below that rises; it is the daily rain of the equator.",
   "d": [
    "Air heated from below that rises; it is the daily rain of the mid-latitudes.",
-   "Air cooled from above that sinks; it is the daily rain of the equator.",
-   "Air cooled from above that sinks; it is the daily rain of the mid-latitudes."
+   "Air forced up over high ground; it is the daily rain of the equator.",
+   "Air forced up over high ground; it is the daily rain of the mid-latitudes."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.0": {
-  "q": "Moist air from the sea meets land. What is the first step in the formation of relief rainfall?",
-  "a": "It is forced to rise over a mountain barrier.",
+  "q": "What is the first step in the formation of relief rainfall?",
+  "a": "Moist air from the sea is forced to rise over a mountain barrier.",
   "d": [
-   "It is heated by the ground and rises over a plain.",
-   "It is forced to sink down a mountain's far side.",
-   "It is cooled and spreads out over a flat coast."
+   "Moist air from the sea is heated and rises over a warm plain.",
+   "Dry air from the land is forced to rise over a mountain barrier.",
+   "Dry air from the land is heated and rises over a warm plain."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.1": {
@@ -108,21 +108,21 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.2": {
-  "q": "In relief rainfall, the air on the leeward side descends, is compressed and warms. What happens to the clouds, and what results?",
-  "a": "Clouds evaporate, and a rain shadow results.",
+  "q": "In relief rainfall, what happens to the air on the leeward side, and what results?",
+  "a": "On the leeward side the air descends, is compressed and warms, so clouds evaporate and a rain shadow results.",
   "d": [
-   "Clouds thicken, and a second wet zone results.",
-   "Clouds form, and leeward rain falls heavily.",
-   "Clouds spread, and the leeward side turns wet."
+   "On the leeward side the air descends, is compressed and warms, so clouds thicken and a second wet zone results.",
+   "On the leeward side the air rises, expands and cools, so clouds evaporate and a rain shadow results.",
+   "On the leeward side the air rises, expands and cools, so clouds thicken and a second wet zone results."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.4": {
-  "q": "Ireland's west coast mountains receive rain caused by moist air. Which type of rain is it, and what makes the air rise?",
-  "a": "Relief rain, forced up over the mountains.",
+  "q": "Which type of rain do Ireland's west coast mountains receive, and what causes it?",
+  "a": "Relief rain, caused by moist air forced up over the mountains.",
   "d": [
-   "Convectional rain, heated from the ground and rising.",
-   "Convergence rain, where air streams meet and rise.",
-   "Frontal rain, where warm air rises over cold air."
+   "Convectional rain, caused by moist air heated and rising from the ground.",
+   "Convergence rain, caused by moist air streams meeting and rising together.",
+   "Rain shadow rain, caused by moist air sinking down the sheltered side."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.5": {
@@ -167,16 +167,16 @@
   "d": [
    "Relief rain, from moist air rising over the western mountains.",
    "Convectional rain, from the ground heating on summer afternoons.",
-   "Convergence rain, from winds converging over the midlands."
+   "Convergence rain, from trade winds meeting along the ITCZ."
   ]
  },
  "geo-option-atmosphere-ocean-s3.29.b": {
-  "q": "Frontal rain, where air is forced to rise, is Ireland's main source of rain. In a depression, a low-pressure system, where does it fall?",
-  "a": "Where warm air meets cold air.",
+  "q": "Where does frontal rain fall, and how important is it in Ireland?",
+  "a": "Where warm air meets cold air in a depression, a low-pressure system; it is Ireland's main source of rain.",
   "d": [
-   "Where air is heated from below.",
-   "Where air streams converge and meet.",
-   "Where the sea breeze meets the land."
+   "Where warm air meets cold air in an anticyclone, a high-pressure system; it is Ireland's main source of rain.",
+   "Where air is heated from below in a depression, a low-pressure system; it is Ireland's main source of rain.",
+   "Where air is heated from below in an anticyclone, a high-pressure system; it is Ireland's main source of rain."
   ]
  },
  "geo-option-atmosphere-ocean-s3.30.0": {

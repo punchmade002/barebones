@@ -54,12 +54,12 @@
   ]
  },
  "phy1-s6.3.0": {
-  "q": "What marks high achievement in knowledge and understanding, besides describing the physical phenomena accurately using appropriate means?",
-  "a": "Engage thoroughly with the concepts and describe clearly the purpose of the investigation.",
+  "q": "What marks high achievement in knowledge and understanding?",
+  "a": "Engage thoroughly with the concepts, describe clearly the purpose of the investigation, and describe the physical phenomena accurately using appropriate means.",
   "d": [
-   "Engage thoroughly with the concepts and describe the purpose of the investigation.",
-   "Engage with the concepts and describe clearly the purpose of the investigation.",
-   "Engage with the concepts and describe the purpose of the investigation."
+   "Engage thoroughly with the concepts, describe only briefly the purpose of the investigation, and describe the physical phenomena in general terms using appropriate means.",
+   "Engage in a limited way with the concepts, describe clearly the purpose of the investigation, and describe the physical phenomena in general terms using appropriate means.",
+   "Engage in a limited way with the concepts, describe only briefly the purpose of the investigation, and describe the physical phenomena accurately using appropriate means."
   ]
  },
  "phy1-s6.3.1": {
@@ -72,12 +72,12 @@
   ]
  },
  "phy1-s6.3.2": {
-  "q": "For high achievement in investigating, what do you pose, where appropriate, alongside using a large number of varied, balanced and referenced sources?",
-  "a": "A testable hypothesis underpinned by physics theory.",
+  "q": "In the investigating area, what marks high achievement for sources and for the hypothesis?",
+  "a": "A large number of varied, balanced and referenced sources and, where appropriate, a testable hypothesis underpinned by physics theory.",
   "d": [
-   "A testable hypothesis taken from a class experiment.",
-   "A testable hypothesis taken from a textbook answer.",
-   "A testable hypothesis chosen after the results are in."
+   "A number of balanced, mostly referenced sources and, where appropriate, a testable hypothesis underpinned by physics theory.",
+   "A large number of varied, balanced and referenced sources and, where appropriate, a testable hypothesis taken from a class experiment.",
+   "A number of balanced, mostly referenced sources and, where appropriate, a testable hypothesis taken from a class experiment."
   ]
  },
  "phy1-s6.3.4": {
@@ -102,9 +102,9 @@
   "q": "What marks high achievement in the communicating area?",
   "a": "You design an investigation leading to high-quality data presentation and analysis, and include new directions or approaches at your own initiative as the work progresses.",
   "d": [
-   "You design an investigation leading to good-quality data presentation and analysis, and include new directions or approaches at your own initiative as the work progresses.",
    "You design an investigation leading to high-quality data presentation and analysis, and include new directions or approaches at your teacher's suggestion as the work progresses.",
-   "You design an investigation leading to good-quality data presentation and analysis, and include new directions or approaches at your teacher's suggestion as the work progresses."
+   "You design an investigation leading to a large volume of data and routine analysis, and include new directions or approaches at your own initiative as the work progresses.",
+   "You design an investigation leading to a large volume of data and routine analysis, and include new directions or approaches at your teacher's suggestion as the work progresses."
   ]
  },
  "phy1-s6.4.1": {
@@ -126,12 +126,12 @@
   ]
  },
  "phy1-s6.4.4": {
-  "q": "Given that limited or no conclusions is one sign of low achievement to avoid, which signs cover sources and errors?",
-  "a": "No thought about the reliability of sources, and no identified sources of error.",
+  "q": "Which set lists signs of low achievement to avoid, covering sources, errors and conclusions?",
+  "a": "No thought about the reliability of sources, no identified sources of error, and limited or no conclusions.",
   "d": [
-   "Some thought about the reliability of sources, and no identified sources of error.",
-   "No thought about the reliability of sources, and some identified sources of error.",
-   "Some thought about the reliability of sources, and some identified sources of error."
+   "No thought about the reliability of sources, a full list of identified sources of error, and cautious, justified conclusions.",
+   "Careful checking of the reliability of sources, no identified sources of error, and cautious, justified conclusions.",
+   "Careful checking of the reliability of sources, a full list of identified sources of error, and limited or no conclusions."
   ]
  },
  "phy1-s6.4.b": {
@@ -147,18 +147,18 @@
   "q": "Where are research and source evaluation skills (varied sources, reliability, recognising bias) taught?",
   "a": "The notes on how science works and science in society.",
   "d": [
-   "The notes on error, its causes and analysing data.",
+   "The notes on error and how to analyse data.",
    "The notes on questions, hypotheses and designing investigations.",
-   "The notes on the particle model and how it simplifies motion."
+   "The notes on units, dimensions and orders of magnitude."
   ]
  },
  "phy1-s6.5.1": {
-  "q": "Where are the skills of framing a testable idea grounded in theory, planning a fair test, controlling variables, safety, equipment, integrity and communicating taught?",
+  "q": "Where are posing a question, a testable hypothesis, fair design, variables, safety and integrity taught?",
   "a": "The notes on questions, hypotheses and designing investigations.",
   "d": [
    "The notes on how science works and science in society.",
-   "The notes on error, its causes and how to analyse data.",
-   "The notes on the particle model and how it simplifies motion."
+   "The notes on error and how to analyse data.",
+   "The notes on units, dimensions and orders of magnitude."
   ]
  },
  "phy1-s6.5.2": {
@@ -171,20 +171,20 @@
   ]
  },
  "phy1-s6.5.3": {
-  "q": "Where are correct prefixes, significant figures and checking that an answer is reasonable taught?",
+  "q": "Where are correct units, prefixes, significant figures and checking an answer is reasonable taught?",
   "a": "The notes on units, dimensions and orders of magnitude.",
   "d": [
    "The notes on how science works and science in society.",
    "The notes on questions, hypotheses and designing investigations.",
-   "The notes on error, its causes and how to analyse data."
+   "The notes on error and how to analyse data."
   ]
  },
  "phy1-s6.5.5": {
-  "q": "Where are the economic, sustainability and ethical considerations of physics taught?",
+  "q": "Where is relating to society, through economic, social, sustainability and ethical considerations, taught?",
   "a": "The notes on how science works and science in society.",
   "d": [
+   "The notes on error and how to analyse data.",
    "The notes on questions, hypotheses and designing investigations.",
-   "The notes on error, its causes and how to analyse data.",
    "The notes on units, dimensions and orders of magnitude."
   ]
  },

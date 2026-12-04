@@ -18,12 +18,12 @@
   ]
  },
  "geo-option-culture-identity-s2.13.4": {
-  "q": "What does Iceland do to protect its language from English when new things appear, such as the computer (tölva)?",
-  "a": "It coins new Icelandic words for new things.",
+  "q": "How does Iceland protect its language from English, and which word is the example?",
+  "a": "It coins new Icelandic words for new things, such as tölva for computer.",
   "d": [
-   "It respells English words for new things.",
-   "It takes English words for new things unchanged.",
-   "It borrows the English word for new things."
+   "It coins new Icelandic words for new things, such as tölva for telephone.",
+   "It respells English words for new things, such as tölva for computer.",
+   "It respells English words for new things, such as tölva for telephone."
   ]
  },
  "geo-option-culture-identity-s2.13.b": {
@@ -84,9 +84,9 @@
   "q": "What do social media and online content let small languages do?",
   "a": "They let small languages reach young people.",
   "d": [
-   "They let small languages reach older speakers.",
-   "They let small languages replace English in offices.",
-   "They let small languages reach foreign learners."
+   "They let small languages replace schools.",
+   "They let small languages gain legal status.",
+   "They let small languages reach older speakers."
   ]
  },
  "geo-option-culture-identity-s2.14.b": {
@@ -120,27 +120,27 @@
   "q": "How many languages are under threat, and which languages are most at risk?",
   "a": "Many languages are under threat, and minority languages are the most at risk.",
   "d": [
-   "Many languages are under threat, and official languages are the most at risk.",
-   "Few languages are under threat, and minority languages are the most at risk.",
-   "Few languages are under threat, and official languages are the most at risk."
+   "Many languages are under threat, and dominant languages are the most at risk.",
+   "Only a few languages are under threat, and minority languages are the most at risk.",
+   "Only a few languages are under threat, and dominant languages are the most at risk."
   ]
  },
  "geo-option-culture-identity-s2.16.0": {
   "q": "How do conquest and official suppression harm a minority language?",
-  "a": "A ruling power can ban the language in schools and public life.",
+  "a": "A ruling power can ban the language from schools and public life.",
   "d": [
-   "A ruling power can fund the language in schools and public life.",
-   "A ruling power can ignore the language in schools and public life.",
-   "A ruling power can protect the language in schools and public life."
+   "A ruling power can ban the language from homes and churches.",
+   "A ruling power can ban the language from shops and farms.",
+   "A ruling power can ban the language from mines and fishing boats."
   ]
  },
  "geo-option-culture-identity-s2.16.1": {
-  "q": "Which things is a dominant language needed for, so that people see the minority language as less useful?",
-  "a": "Jobs, education and emigration.",
+  "q": "Why does needing a dominant language lead people away from a minority language?",
+  "a": "It is needed for jobs, education and emigration, so people see the minority language as less useful.",
   "d": [
-   "Religion, farming and tourism.",
-   "Sport, fashion and tourism.",
-   "Religion, sport and fashion."
+   "It is needed for jobs, education and emigration, so people see the minority language as less authentic.",
+   "It is needed for religion, farming and tourism, so people see the minority language as less useful.",
+   "It is needed for religion, farming and tourism, so people see the minority language as less authentic."
   ]
  },
  "geo-option-culture-identity-s2.16.2": {
@@ -153,21 +153,21 @@
   ]
  },
  "geo-option-culture-identity-s2.16.3": {
-  "q": "Besides mass media, which two forces expose people to the dominant language?",
-  "a": "Urbanisation and globalisation.",
+  "q": "Which three forces expose people to the dominant language?",
+  "a": "Urbanisation, mass media and globalisation.",
   "d": [
-   "Urbanisation and decolonisation.",
-   "Counter-urbanisation and globalisation.",
-   "Counter-urbanisation and decolonisation."
+   "Counter-urbanisation, mass media and decolonisation.",
+   "Urbanisation, land reform and decolonisation.",
+   "Counter-urbanisation, land reform and globalisation."
   ]
  },
  "geo-option-culture-identity-s2.16.4": {
   "q": "What happens within families to break the inter-generational transmission of a minority language?",
   "a": "Parents do not pass the language on to their children at home.",
   "d": [
+   "Children refuse to learn the language that their parents speak at home.",
    "Parents teach the language at home but the state bans it from schools.",
-   "Parents teach the language at home but urbanisation draws the children away.",
-   "Parents teach the language at home but emigration takes the speakers away."
+   "Grandparents stop speaking the language once their children move to the city."
   ]
  },
  "geo-option-culture-identity-s2.16.b": {

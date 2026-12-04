@@ -4,8 +4,8 @@
   "a": "For: it reduces consumer exploitation and raises revenue. Against: it may deter future investment.",
   "d": [
    "For: it reduces consumer exploitation and raises revenue. Against: it may encourage the hidden economy.",
-   "For: it encourages firms to raise prices and cuts revenue. Against: it may deter future investment.",
-   "For: it encourages firms to raise prices and cuts revenue. Against: it may encourage the hidden economy."
+   "For: it lowers inflation and rewards risk-taking. Against: it may deter future investment.",
+   "For: it lowers inflation and rewards risk-taking. Against: it may encourage the hidden economy."
   ]
  },
  "econ7-s2.5.b": {
@@ -36,39 +36,39 @@
   ]
  },
  "econ7-s2.6.2": {
-  "q": "A subsidy lowers firms' costs, so supply increases and S shifts to the right (or down). How do the new equilibrium price and quantity compare with the old?",
-  "a": "The new equilibrium price is lower and the quantity higher.",
+  "q": "How does a subsidy shift the supply curve, and what happens to equilibrium price and quantity?",
+  "a": "Supply increases, so S shifts to the right (or down); the new equilibrium price is lower and the quantity higher.",
   "d": [
-   "The new equilibrium price is higher and the quantity lower.",
-   "The new equilibrium price is higher and the quantity higher.",
-   "The new equilibrium price is unchanged and the quantity higher."
+   "Supply increases, so S shifts to the right (or down); the new equilibrium price is higher and the quantity lower.",
+   "Supply decreases, so S shifts to the left (or up); the new equilibrium price is lower and the quantity higher.",
+   "Supply decreases, so S shifts to the left (or up); the new equilibrium price is higher and the quantity lower."
   ]
  },
  "econ7-s2.6.3": {
-  "q": "Under a subsidy, producers receive the market price plus the subsidy. How is the government's total cost worked out?",
-  "a": "Subsidy per unit × quantity sold after the subsidy.",
+  "q": "Under a subsidy, what do producers receive per unit, and how is the government's total cost worked out?",
+  "a": "Producers receive the market price plus the subsidy; the cost is subsidy per unit × quantity sold after the subsidy.",
   "d": [
-   "Subsidy per unit × quantity sold before the subsidy.",
-   "Market price per unit × quantity sold after the subsidy.",
-   "Subsidy per unit × consumer price after the subsidy."
+   "Producers receive the market price plus the subsidy; the cost is subsidy per unit × quantity sold before the subsidy.",
+   "Producers receive the market price minus the subsidy; the cost is subsidy per unit × quantity sold after the subsidy.",
+   "Producers receive the market price minus the subsidy; the cost is subsidy per unit × quantity sold before the subsidy."
   ]
  },
  "econ7-s2.6.b": {
-  "q": "How does a subsidy compare with a tax? A subsidy lowers firms' costs, so supply rises and the price to buyers falls.",
-  "a": "It works like a tax in reverse.",
+  "q": "How does a subsidy compare with a tax, and what does it do to firms' supply and the price to buyers?",
+  "a": "It works like a tax in reverse: it lowers costs, so firms supply more and the price to buyers falls.",
   "d": [
-   "It works like a tax, in the same way.",
-   "It works like a tax on profits.",
-   "It works like a tax paid by buyers."
+   "It works like a tax in reverse: it raises demand, so firms supply more and the price to buyers rises.",
+   "It works like a price ceiling: it lowers costs, so firms supply more and the price to buyers falls.",
+   "It works like a price ceiling: it raises demand, so firms supply more and the price to buyers rises."
   ]
  },
  "econ7-s2.7.1": {
   "q": "What is the evaluation point on the cost of a subsidy, and how does that cost change if the quantity rises?",
   "a": "There is an opportunity cost, as the money could fund health, housing or education; the cost rises if the quantity rises.",
   "d": [
-   "There is an opportunity cost, as the money could fund health, housing or education; the cost stays the same if the quantity rises.",
+   "There is an opportunity cost, as the money could fund health, housing or education; the cost falls if the quantity rises.",
    "There is a tax cost, as the money must be raised through higher excise duty; the cost rises if the quantity rises.",
-   "There is a tax cost, as the money must be raised through higher excise duty; the cost stays the same if the quantity rises."
+   "There is a tax cost, as the money must be raised through higher excise duty; the cost falls if the quantity rises."
   ]
  },
  "econ7-s2.7.2": {
@@ -108,12 +108,12 @@
   ]
  },
  "econ7-s2.8.0": {
-  "q": "A maximum price is meant to stop consumers paying excessive prices. Where must it be set relative to equilibrium to have any effect?",
-  "a": "Below the equilibrium price; a ceiling above it does nothing.",
+  "q": "What is a maximum price meant to achieve, and where must it be set relative to equilibrium to have any effect?",
+  "a": "To stop consumers paying excessive prices; it only has effect if set below the equilibrium price, and a ceiling above it does nothing.",
   "d": [
-   "Above the equilibrium price; a ceiling below it does nothing.",
-   "At the equilibrium price; a ceiling set elsewhere does nothing.",
-   "Above the equilibrium price; a ceiling below it stops all trade."
+   "To stop consumers paying excessive prices; it only has effect if set above the equilibrium price, and a ceiling below it does nothing.",
+   "To stop producers receiving unfairly low prices; it only has effect if set below the equilibrium price, and a ceiling above it does nothing.",
+   "To stop producers receiving unfairly low prices; it only has effect if set above the equilibrium price, and a ceiling below it does nothing."
   ]
  },
  "econ7-s2.8.1": {
@@ -135,12 +135,12 @@
   ]
  },
  "econ7-s2.8.5": {
-  "q": "At a maximum price of €4, demand is 80 and supply is 20. What is the size of the shortage, and how is it found?",
+  "q": "At a maximum price of €4, demand is 80 and supply is 20. What is the gap and how is it found?",
   "a": "A shortage of 60, found as demand of 80 minus supply of 20.",
   "d": [
    "A shortage of 100, found as demand of 80 plus supply of 20.",
-   "A shortage of 40, found as twice the supply of 20.",
-   "A shortage of 80, found as the demand of 80 alone."
+   "A surplus of 60, found as demand of 80 minus supply of 20.",
+   "A surplus of 100, found as demand of 80 plus supply of 20."
   ]
  },
  "econ7-s2.8.b": {
@@ -184,12 +184,12 @@
   "a": "It sets a minimum price per unit of alcohol to deter harmful consumption, under the Public Health (Alcohol) Act 2018.",
   "d": [
    "It sets a minimum price per unit of alcohol to deter harmful consumption, under the Intoxicating Liquor Act 2008.",
-   "It sets a minimum tax per unit of alcohol to deter harmful consumption, under the Public Health (Alcohol) Act 2018.",
-   "It sets a minimum tax per unit of alcohol to deter harmful consumption, under the Intoxicating Liquor Act 2008."
+   "It sets a minimum tax per unit of alcohol to raise revenue, under the Public Health (Alcohol) Act 2018.",
+   "It sets a minimum tax per unit of alcohol to raise revenue, under the Intoxicating Liquor Act 2008."
   ]
  },
  "econ7-s2.9.4": {
-  "q": "What kind of price control is the national minimum wage, and in which market does it operate?",
+  "q": "What kind of price control is the national minimum wage, and where is its effect on employment covered?",
   "a": "A price floor in the labour market, with its effect on employment covered in the Labour market chapter.",
   "d": [
    "A price floor in the housing market, with its effect on rents covered in the Housing chapter.",
@@ -210,18 +210,18 @@
   "q": "At a minimum price of €8 with demand 40 and supply 100, what is the surplus and the cost of the government buying it?",
   "a": "The surplus is 60, and buying it would cost €8 × 60 = €480.",
   "d": [
-   "The surplus is 40, and buying it would cost €8 × 40 = €320.",
+   "The surplus is 60, and buying it would cost €8 × 100 = €800.",
    "The surplus is 140, and buying it would cost €8 × 140 = €1,120.",
-   "The surplus is 100, and buying it would cost €8 × 100 = €800."
+   "The surplus is 140, and buying it would cost €8 × 100 = €800."
   ]
  },
  "econ7-s2.9.b": {
-  "q": "A minimum price is a legal floor below which a good cannot be sold, used to protect producers or deter consumption. What problem does it create if it is set above equilibrium?",
-  "a": "A surplus, because quantity supplied is greater than quantity demanded.",
+  "q": "What is a minimum price, what is it for, and what problem does it create if set badly?",
+  "a": "A legal floor below which a good cannot be sold, to protect producers or deter consumption; it creates a surplus if set above equilibrium.",
   "d": [
-   "A shortage, because quantity demanded is greater than quantity supplied.",
-   "No change in quantity, because the floor binds when set below equilibrium.",
-   "A lower price for consumers, because the floor pushes the price down."
+   "A legal floor below which a good cannot be sold, to protect producers or deter consumption; it creates a shortage if set below equilibrium.",
+   "A legal limit above which a good cannot be sold, to protect producers or deter consumption; it creates a surplus if set above equilibrium.",
+   "A legal limit above which a good cannot be sold, to protect producers or deter consumption; it creates a shortage if set below equilibrium."
   ]
  }
 }

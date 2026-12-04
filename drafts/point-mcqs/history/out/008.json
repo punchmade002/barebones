@@ -9,12 +9,12 @@
   ]
  },
  "hist-ire1-s4.0.1": {
-  "q": "Private Famine relief came from local committees, landlords, churches, the Quakers, British charities, emigrants and donors worldwide. What did that show about who did the work?",
-  "a": "It was never the work of one group alone.",
+  "q": "Which groups provided private Famine relief, and what does that show about who did the work?",
+  "a": "Local committees, landlords, churches, the Quakers, British charities, emigrants and donors worldwide, so it was never the work of one group alone.",
   "d": [
-   "It was chiefly the work of the Quakers alone.",
-   "It was chiefly the work of the landlords alone.",
-   "It was chiefly the work of the Church of Ireland alone."
+   "Local committees, landlords, churches, the Quakers, British charities, emigrants and donors worldwide, so it was chiefly the work of the Quakers alone.",
+   "Local committees, landlords, churches, the Quakers, British charities, Poor Law boards and the Treasury, so it was never the work of one group alone.",
+   "Local committees, landlords, churches, the Quakers, British charities, Poor Law boards and the Treasury, so it was chiefly the work of the Quakers alone."
   ]
  },
  "hist-ire1-s4.0.2": {
@@ -148,8 +148,8 @@
   "a": "Congress lent the Jamestown, which reached Cork in April, and the Macedonian later; both carried food raised by public subscription.",
   "d": [
    "Congress lent the Macedonian, which reached Cork in April, and the Jamestown later; both carried food raised by public subscription.",
-   "The British Admiralty lent the Jamestown, which reached Cork in April, and the Macedonian later; both carried food raised by public subscription.",
-   "The British Admiralty lent the Macedonian, which reached Cork in April, and the Jamestown later; both carried food raised by public subscription."
+   "Boston merchants lent the Jamestown, which reached Cork in April, and the Macedonian later; both carried food paid for by the British Treasury.",
+   "Boston merchants lent the Macedonian, which reached Cork in April, and the Jamestown later; both carried food paid for by the British Treasury."
   ]
  },
  "hist-ire1-s4.2.6": {
@@ -180,12 +180,12 @@
   ]
  },
  "hist-ire1-s4.3.1": {
-  "q": "Church of Ireland clergy, often the only resident educated men in poor parishes, were the backbone of many local committees. What was their fate?",
-  "a": "They died in large numbers.",
+  "q": "Why were Church of Ireland clergy central to local committees in poor parishes, and what was their fate?",
+  "a": "They were often the only resident educated men in poor parishes, so were the backbone of many committees and died in large numbers.",
   "d": [
-   "They mostly left for England.",
-   "They mostly survived unharmed.",
-   "They mostly lived to old age."
+   "They were often the only resident educated men in poor parishes, so were the backbone of many committees and mostly left for England.",
+   "They were often the largest resident landowners in poor parishes, so were the backbone of many committees and died in large numbers.",
+   "They were often the largest resident landowners in poor parishes, so were the backbone of many committees and mostly left for England."
   ]
  },
  "hist-ire1-s4.3.2": {
@@ -201,27 +201,27 @@
   "q": "What was souperism, and who was accused of it?",
   "a": "The charge that some evangelical Protestants offered food, clothing or schooling only to those who attended Protestant services or sent children to Protestant schools.",
   "d": [
-   "The charge that some evangelical Protestants offered food, clothing or schooling only to those who attended Catholic Mass or sent children to Catholic schools.",
+   "The charge that some evangelical Protestants offered food, clothing or schooling only to those who paid rent promptly or voted for the landlord's candidate.",
    "The charge that some Poor Law guardians offered food, clothing or schooling only to those who attended Protestant services or sent children to Protestant schools.",
-   "The charge that some Poor Law guardians offered food, clothing or schooling only to those who attended Catholic Mass or sent children to Catholic schools."
+   "The charge that some Poor Law guardians offered food, clothing or schooling only to those who paid rent promptly or voted for the landlord's candidate."
   ]
  },
  "hist-ire1-s4.3.5": {
-  "q": "On what terms was most Protestant relief given, and what did the actions of a few do to charity?",
+  "q": "On what terms was most Protestant relief given, and how did the actions of a few affect Protestant charity?",
   "a": "Most, including the Quakers', was given without religious conditions, but the actions of a few tainted Protestant charity as a whole.",
   "d": [
+   "Most, including the Quakers', was given without religious conditions, but the actions of a few led Catholic committees to turn away Protestant donations.",
    "Most, including the Quakers', was given on condition of attending services, but the actions of a few tainted Protestant charity as a whole.",
-   "Most, including the Quakers', was given without religious conditions, but the actions of a few tainted Catholic charity as a whole.",
-   "Most, including the Quakers', was given on condition of attending services, but the actions of a few tainted Catholic charity as a whole."
+   "Most, including the Quakers', was given on condition of attending services, but the actions of a few led Catholic committees to turn away Protestant donations."
   ]
  },
  "hist-ire1-s4.3.6": {
-  "q": "In Catholic memory, taking the soup became a mark of shame. What happened to converts, and how did this affect sectarian division?",
-  "a": "Converts were often ostracised, and sectarian division sharpened.",
+  "q": "What was the lasting legacy of souperism in Catholic memory, and what happened to converts?",
+  "a": "Taking the soup became a mark of shame, converts were often ostracised, and sectarian division sharpened.",
   "d": [
-   "Converts were often welcomed back, and sectarian division softened.",
-   "Converts were often ostracised, and sectarian division softened.",
-   "Converts were often welcomed back, and sectarian division sharpened."
+   "Taking the soup became a mark of shame, converts were often welcomed back, and sectarian division softened.",
+   "Refusing the soup became a mark of shame, converts were often ostracised, and sectarian division sharpened.",
+   "Refusing the soup became a mark of shame, converts were often welcomed back, and sectarian division softened."
   ]
  }
 }

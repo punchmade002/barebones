@@ -21,18 +21,18 @@
   "q": "Where does regional policy steer firms, and by what means?",
   "a": "Towards less-developed areas, through grants and incentives.",
   "d": [
+   "Towards less-developed areas, through planning restrictions and higher taxes.",
    "Towards the main cities, through grants and incentives.",
-   "Towards the main cities, through tax breaks and cheap land.",
-   "Away from less-developed areas, through higher taxes."
+   "Towards the main cities, through planning restrictions and higher taxes."
   ]
  },
  "geo-economic-activities-s2.4.5": {
   "q": "What is planning permission, who gives it, and when is it needed?",
   "a": "Official approval from the local authority, needed before a site can be built on.",
   "d": [
-   "Official approval from the local authority, needed before a site can be sold.",
+   "Official approval from the local authority, needed after a site has been built on.",
    "Official approval from IDA Ireland, needed before a site can be built on.",
-   "Official approval from IDA Ireland, needed before a site can be sold."
+   "Official approval from IDA Ireland, needed after a site has been built on."
   ]
  },
  "geo-economic-activities-s2.4.b": {
@@ -45,39 +45,39 @@
   ]
  },
  "geo-economic-activities-s2.5.0": {
-  "q": "A good industrial site is large enough for later expansion and sold at a cheap price. What should its land be like?",
-  "a": "Flat and well-drained.",
+  "q": "What should a good industrial site be like in terms of land, size and price?",
+  "a": "Flat, well-drained land that is large enough for later expansion, at a cheap price.",
   "d": [
-   "Sloping and well-drained.",
-   "Flat and waterlogged.",
-   "Sloping and waterlogged."
+   "Flat, well-drained land that is only big enough for the first plant, at a high price.",
+   "Sloping, naturally wet land that is large enough for later expansion, at a high price.",
+   "Sloping, naturally wet land that is only big enough for the first plant, at a cheap price."
   ]
  },
  "geo-economic-activities-s2.5.3": {
-  "q": "Water, electricity, gas, broadband and waste treatment count as location services. Which others count, since workers must be able to live near the plant?",
-  "a": "Housing and schools.",
+  "q": "Which services count as location factors, and why do housing and schools belong on the list?",
+  "a": "Water, electricity, gas, broadband, waste treatment, housing and schools, because workers must be able to live near the plant.",
   "d": [
-   "Ports and airports.",
-   "Cinemas and shops.",
-   "Motorways and rail."
+   "Water, electricity, gas, broadband, waste treatment, housing and schools, because customers must be able to visit the plant easily.",
+   "Water, electricity, gas, broadband, waste treatment, ports and airports, because workers must be able to live near the plant.",
+   "Water, electricity, gas, broadband, waste treatment, ports and airports, because customers must be able to visit the plant easily."
   ]
  },
  "geo-economic-activities-s2.6.4": {
   "q": "How does quality of life act as a location factor for firms, and why does it work?",
   "a": "Attractive places to live help firms recruit skilled staff, because graduates can choose where to work.",
   "d": [
-   "Attractive places to live help firms keep wage costs low, because workers accept lower pay in pleasant places.",
-   "Attractive places to live help firms recruit unskilled staff, because workers accept lower pay in pleasant places.",
-   "Attractive places to live help firms keep wage costs low, because graduates can choose where to work."
+   "Attractive places to live help firms recruit skilled staff, because planning authorities favour firms in such places.",
+   "Attractive places to live help firms keep wage costs low, because graduates can choose where to work.",
+   "Attractive places to live help firms keep wage costs low, because planning authorities favour firms in such places."
   ]
  },
  "geo-economic-activities-s2.8.0": {
   "q": "Which location factors dominated in the 19th century, and where did industry sit as a result?",
   "a": "Raw materials and power, so industry sat on or near coalfields and sources of materials.",
   "d": [
-   "Markets and labour, so industry sat near large cities and the biggest ports.",
-   "Skills and quality of life, so industry sat in university towns and pleasant suburbs.",
-   "Tax and connectivity, so industry sat beside airports and motorway junctions."
+   "Raw materials and power, so industry sat near large cities and the biggest ports.",
+   "Markets and labour, so industry sat on or near coalfields and sources of materials.",
+   "Markets and labour, so industry sat near large cities and the biggest ports."
   ]
  },
  "geo-economic-activities-s2.11.2": {
@@ -135,12 +135,12 @@
   ]
  },
  "geo-economic-activities-s2.15.3": {
-  "q": "Ireland's data centres also have fibre links to the USA and Europe, existing clusters of technology firms and favourable tax. What climate feature attracts them, and what does it do?",
-  "a": "A cool, mild climate that cuts cooling costs.",
+  "q": "Why is Ireland attractive for data centres: what do its climate, its links, its existing firms and its tax offer?",
+  "a": "A cool, mild climate that cuts cooling costs, fibre links to the USA and Europe, existing clusters of technology firms, and favourable tax.",
   "d": [
-   "A warm, sunny climate that boosts solar power.",
-   "A cold, snowy climate that raises heating costs.",
-   "A hot, dry climate that raises cooling costs."
+   "A cool, mild climate that cuts cooling costs, ferry links to Britain and France, existing clusters of heavy engineering firms, and favourable tax.",
+   "A warm, sunny climate that boosts solar power, fibre links to the USA and Europe, existing clusters of heavy engineering firms, and favourable tax.",
+   "A warm, sunny climate that boosts solar power, ferry links to Britain and France, existing clusters of technology firms, and favourable tax."
   ]
  },
  "geo-economic-activities-s2.16.0": {
@@ -153,12 +153,12 @@
   ]
  },
  "geo-economic-activities-s2.16.1": {
-  "q": "Which technologies give instant communications that let firms manage plants at a distance?",
-  "a": "The internet, fibre and video calls.",
+  "q": "Which technologies provide instant communications, and what do they let firms do?",
+  "a": "The internet, fibre and video calls, which let firms manage plants at a distance.",
   "d": [
-   "Postal letters and telegrams.",
-   "Paper ledgers and courier runners.",
-   "Horse riders and messenger boys."
+   "The internet, fibre and video calls, which mean firms must keep managers on site at each plant.",
+   "Faster post, fax and telegrams, which let firms manage plants at a distance.",
+   "Faster post, fax and telegrams, which mean firms must keep managers on site at each plant."
   ]
  },
  "geo-economic-activities-s2.16.2": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-economic-activities-s2.16.4": {
-  "q": "Why can multinationals move capital quickly?",
-  "a": "They can compare many countries.",
+  "q": "Why are multinationals (firms operating in many countries) more mobile than local firms?",
+  "a": "They can compare many countries and move capital quickly.",
   "d": [
-   "They are subsidised by one government.",
-   "They keep most staff in one country.",
-   "They sell mainly to local customers."
+   "They can compare many countries but move capital only slowly.",
+   "They can compare sites within one country and move capital quickly.",
+   "They can compare sites within one country but move capital only slowly."
   ]
  },
  "geo-economic-activities-s2.17.1": {
@@ -184,8 +184,8 @@
   "a": "Decisions are made at a distant headquarters, not in the host country.",
   "d": [
    "Wages are set at a distant headquarters, not in the host country.",
-   "Contracts are signed at a distant headquarters, not in the host country.",
-   "Profits are kept at a distant headquarters, not in the host country."
+   "Machinery is built at a distant headquarters, not in the host country.",
+   "Taxes are paid at a distant headquarters, not in the host country."
   ]
  },
  "geo-economic-activities-s2.17.2": {
@@ -207,21 +207,21 @@
   ]
  },
  "geo-economic-activities-s2.18.3": {
-  "q": "Why does a company open a branch plant abroad for its workforce?",
+  "q": "Why does a company open a branch plant abroad to gain access to skilled labour?",
   "a": "Because some work cannot be done without trained staff.",
   "d": [
-   "Because some work cannot be done without cheap labour.",
    "Because some work cannot be done without nearby customers.",
-   "Because some work cannot be done without a tax break."
+   "Because some work cannot be done without a tax break.",
+   "Because some work cannot be done without cheap raw materials."
   ]
  },
  "geo-economic-activities-s2.19.1": {
   "q": "Where does a parent company move production when it closes a branch plant by relocation, and why?",
   "a": "It moves to lower-cost countries, because production costs are lower there.",
   "d": [
-   "It moves to countries with larger markets, because demand is higher there.",
-   "It moves to countries with more skilled workers, because skilled work is needed there.",
-   "It moves to countries nearer its headquarters, because transport costs are lower there."
+   "It moves to lower-cost countries, because demand is higher there.",
+   "It moves to countries with larger markets, because production costs are lower there.",
+   "It moves to countries with larger markets, because demand is higher there."
   ]
  }
 }

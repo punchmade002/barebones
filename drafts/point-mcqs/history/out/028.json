@@ -13,8 +13,8 @@
   "a": "Farms were no longer subdivided: one son inherited the holding and one daughter received a dowry, so the other children emigrated or stayed unmarried.",
   "d": [
    "Farms were no longer subdivided: one son inherited the holding and one daughter received a dowry, so the other children took jobs in local factories.",
-   "Farms were no longer subdivided: one son inherited the holding and one daughter received a dowry, so the other children went to work as servants on the farm.",
-   "Farms were no longer subdivided: one son inherited the holding and one daughter received a dowry, so the other children stayed at home and married early."
+   "Farms were divided equally among all the sons, and one daughter received a dowry, so the other children emigrated or stayed unmarried.",
+   "Farms were divided equally among all the sons, and one daughter received a dowry, so the other children took jobs in local factories."
   ]
  },
  "hist-ire4-s2.1.1": {
@@ -22,17 +22,17 @@
   "a": "Marriage came late, which left many young adults without prospects at home.",
   "d": [
    "Marriage came early, which left many young adults without prospects at home.",
-   "Marriage came in the teens, which left many young adults without prospects at home.",
-   "Marriage was rarely entered into, which left many young adults without prospects at home."
+   "Marriage came late, which left many young adults with prospects only in the towns.",
+   "Marriage came early, which left many young adults with prospects only in the towns."
   ]
  },
  "hist-ire4-s2.1.2": {
-  "q": "After the Famine, a shift from tillage to cattle grazing did what to the work available on the land?",
-  "a": "It reduced the work available on the land.",
+  "q": "What change in farming after the Famine affected the work available on the land, and how?",
+  "a": "A shift from tillage to cattle grazing reduced the work available on the land.",
   "d": [
-   "It increased the work available on the land.",
-   "It left the work available on the land unchanged.",
-   "It moved the work available on the land to towns."
+   "A shift from tillage to cattle grazing increased the work available on the land.",
+   "A shift from cattle grazing to tillage reduced the work available on the land.",
+   "A shift from cattle grazing to tillage increased the work available on the land."
   ]
  },
  "hist-ire4-s2.1.3": {
@@ -108,30 +108,30 @@
   ]
  },
  "hist-ire4-s2.2.5": {
-  "q": "When did cheap passages and pre-paid tickets come into use, and what did that mean for later emigrants?",
-  "a": "They were already used before 1855, so later emigrants used a well established system.",
+  "q": "What travel arrangements were already in use before 1855, and what did that mean for later emigrants?",
+  "a": "Cheap passages and pre-paid tickets were already used before 1855, so later emigrants used a well established system.",
   "d": [
-   "They first came into use after 1855, so later emigrants used a newly developed system.",
-   "They first came into use in the 1880s, so later emigrants used a newly developed system.",
-   "They were introduced in the 1870s, so later emigrants used a newly developed system."
+   "Cheap passages and free government tickets were already used before 1855, so later emigrants used a well established system.",
+   "Cheap passages and pre-paid tickets only appeared after 1855, so later emigrants used a newly developed system.",
+   "Cheap passages and free government tickets only appeared after 1855, so later emigrants used a newly developed system."
   ]
  },
  "hist-ire4-s2.2.b": {
-  "q": "Leaving became a normal stage of life in the period 1855 to 1914. What changed about the crossing and the farewell?",
-  "a": "Both the crossing and the farewell changed.",
+  "q": "How did emigration come to be seen in this period, and what changed about it?",
+  "a": "Leaving became a normal stage of life, and both the crossing and the farewell changed.",
   "d": [
-   "The crossing changed, but not the farewell.",
-   "The farewell changed, but not the crossing.",
-   "Neither the crossing nor the farewell changed."
+   "Leaving became a normal stage of life, but only the crossing changed, not the farewell.",
+   "Leaving remained a rare last resort, and both the crossing and the farewell changed.",
+   "Leaving remained a rare last resort, but only the crossing changed, not the farewell."
   ]
  },
  "hist-ire4-s2.3.0": {
-  "q": "Where did most Irish settle in the USA, in places where unskilled work was plentiful?",
-  "a": "In cities such as New York, Boston, Philadelphia and Chicago, and in the mill and mining towns of New England and Pennsylvania.",
+  "q": "Where did the Irish mostly settle in the USA, and why there?",
+  "a": "In cities such as New York, Boston, Philadelphia and Chicago and in the mill and mining towns of New England and Pennsylvania, where unskilled work was plentiful.",
   "d": [
-   "On homesteads in farming counties of the Midwest and the Great Plains, such as Iowa, Kansas and Nebraska.",
-   "On cotton plantations across the rural South, such as Georgia, Alabama and Mississippi, working the fields.",
-   "On large ranches across the open West, such as Texas, Wyoming and Montana, working the cattle herds."
+   "In cities such as New York, Boston, Philadelphia and Chicago and in the mill and mining towns of New England and Pennsylvania, where cheap farmland was plentiful.",
+   "On homesteads in farming counties of the Midwest and the Great Plains, such as Iowa, Kansas and Nebraska, where unskilled work was plentiful.",
+   "On homesteads in farming counties of the Midwest and the Great Plains, such as Iowa, Kansas and Nebraska, where cheap farmland was plentiful."
   ]
  },
  "hist-ire4-s2.3.1": {
@@ -162,21 +162,21 @@
   ]
  },
  "hist-ire4-s2.3.4": {
-  "q": "In Liverpool, Glasgow, London, Manchester and the industrial towns of Lancashire and west-central Scotland, what work did the Irish do?",
-  "a": "Working on the docks, in building, in mills and in mines.",
+  "q": "Where did the Irish settle in Britain, and what work did they do there?",
+  "a": "In Liverpool, Glasgow, London, Manchester and the industrial towns of Lancashire and west-central Scotland, working on the docks, in building, in mills and in mines.",
   "d": [
-   "Working on farms, in fishing, in forestry and in shops.",
-   "Working on the land, in dairies, in orchards and in shops.",
-   "Working as clerks, in banks, in offices and in shops."
+   "In Liverpool, Glasgow, London, Manchester and the industrial towns of Lancashire and west-central Scotland, working on farms, in fishing, in forestry and in shops.",
+   "In Birmingham, Cardiff, Bristol, Newcastle and the industrial towns of the Midlands and south Wales, working on the docks, in building, in mills and in mines.",
+   "In Birmingham, Cardiff, Bristol, Newcastle and the industrial towns of the Midlands and south Wales, working on farms, in fishing, in forestry and in shops."
   ]
  },
  "hist-ire4-s2.3.5": {
   "q": "Which jobs were prominent among Irish women emigrants to Britain, and what did Irish harvest labourers do?",
   "a": "Nurses, teachers and domestic servants, while harvest labourers crossed seasonally and returned home when the work ended.",
   "d": [
-   "Nurses, teachers and domestic servants, while harvest labourers settled permanently in Britain and stayed there.",
+   "Nurses, teachers and domestic servants, while harvest labourers crossed seasonally and settled permanently in Britain when the work ended.",
    "Shop assistants, factory hands and seamstresses, while harvest labourers crossed seasonally and returned home when the work ended.",
-   "Shop assistants, factory hands and seamstresses, while harvest labourers settled permanently in Britain and stayed there."
+   "Shop assistants, factory hands and seamstresses, while harvest labourers crossed seasonally and settled permanently in Britain when the work ended."
   ]
  },
  "hist-ire4-s2.3.6": {
@@ -189,12 +189,12 @@
   ]
  },
  "hist-ire4-s2.3.7": {
-  "q": "Some Irish emigrants went to New Zealand and Argentina; where in Canada did many Irish Protestants settle?",
-  "a": "Many Protestants settled in Ontario.",
+  "q": "Where in Canada did many Irish Protestants settle, and which other countries received some Irish emigrants?",
+  "a": "Many Protestants settled in Ontario, and some Irish emigrants also went to New Zealand and Argentina.",
   "d": [
-   "Many Protestants settled in Quebec.",
-   "Many Protestants settled in Manitoba.",
-   "Many Protestants settled in Alberta."
+   "Many Protestants settled in Ontario, and some Irish emigrants also went to South Africa and Brazil.",
+   "Many Protestants settled in Quebec, and some Irish emigrants also went to New Zealand and Argentina.",
+   "Many Protestants settled in Quebec, and some Irish emigrants also went to South Africa and Brazil."
   ]
  },
  "hist-ire4-s2.3.b": {
@@ -202,8 +202,8 @@
   "a": "Their destination, sex and skills decided it; most started at the bottom and many worked their way up.",
   "d": [
    "Their destination, sex and skills decided it; most started in skilled posts and few moved any higher.",
-   "Their height, age and accent decided it; most started at the bottom and many worked their way up.",
-   "Their height, age and accent decided it; most started in skilled posts and few moved any higher."
+   "Their religion, age and home county decided it; most started at the bottom and many worked their way up.",
+   "Their religion, age and home county decided it; most started in skilled posts and few moved any higher."
   ]
  },
  "hist-ire4-s2.4.0": {

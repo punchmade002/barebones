@@ -4,8 +4,8 @@
   "a": "A labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.",
   "d": [
    "A labelled diagram, the substitution with V = IR, the current or p.d. relationship, then the final formula.",
-   "A labelled diagram, the current or p.d. relationship, then the final formula, then the substitution with V = IR.",
-   "The current or p.d. relationship, a labelled diagram, the substitution with V = IR, then the final formula."
+   "The final formula, the current or p.d. relationship, the substitution with V = IR, then a labelled diagram.",
+   "The final formula, the substitution with V = IR, the current or p.d. relationship, then a labelled diagram."
   ]
  },
  "phy19-s3.3.b": {
@@ -18,7 +18,7 @@
   ]
  },
  "phy19-s3.4.0": {
-  "q": "What does step 1 of the derivation of the formula 1/R = 1/R₁ + 1/R₂ tell you to draw and show?",
+  "q": "What does step 1 of the parallel derivation tell you to draw and show?",
   "a": "Draw two resistors R₁ and R₂ in parallel across a supply, showing the currents I₁ and I₂ in the branches and I in the main wire.",
   "d": [
    "Draw two resistors R₁ and R₂ in parallel across a supply, showing the p.d.s V₁ and V₂ in the branches and V in the main wire.",
@@ -39,9 +39,9 @@
   "q": "Which relationship is applied to each branch and to the whole combination in step 3 of the parallel derivation?",
   "a": "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.",
   "d": [
-   "Use I = R/V for each: I₁ = R₁/V and I₂ = R₂/V. For the combination, I = V/R.",
+   "Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination, I = V/R.",
    "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/(R₁ + R₂).",
-   "Use I = R/V for each: I₁ = R₁/V and I₂ = R₂/V. For the combination, I = V/(R₁ + R₂)."
+   "Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination, I = V/(R₁ + R₂)."
   ]
  },
  "phy19-s3.4.3": {
@@ -57,9 +57,9 @@
   "q": "What is the final step of the parallel derivation, and how does the result extend to three resistors?",
   "a": "Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
   "d": [
-   "Divide by V: 1/R = R₁ + R₂. For three resistors, 1/R = R₁ + R₂ + R₃.",
-   "Divide by V: R = 1/R₁ + 1/R₂. For three resistors, R = 1/R₁ + 1/R₂ + 1/R₃.",
-   "Divide by V: 1/R = 1/(R₁ + R₂). For three resistors, 1/R = 1/(R₁ + R₂ + R₃)."
+   "Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/(R₁ + R₂ + R₃).",
+   "Divide by V: R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
+   "Divide by V: R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/(R₁ + R₂ + R₃)."
   ]
  },
  "phy19-s3.4.b": {
@@ -93,36 +93,36 @@
   "q": "What is the method for finding the equivalent resistance of a network containing both series and parallel parts?",
   "a": "Work from the inside out: replace each parallel group by its equivalent resistance, then add the series resistances.",
   "d": [
-   "Work from the inside out: add all the resistances together, whatever their arrangement.",
+   "Work from the inside out: add the series resistances, then replace each parallel group by its equivalent resistance.",
    "Work from the outside in: replace each parallel group by its equivalent resistance, then add the series resistances.",
-   "Work from the outside in: add all the resistances together, whatever their arrangement."
+   "Work from the outside in: add the series resistances, then replace each parallel group by its equivalent resistance."
   ]
  },
  "phy19-s3.5.3": {
-  "q": "A 2 kΩ and a 500 Ω resistor are in series. What must you do to the values to find the total?",
+  "q": "What unit step must you do before adding resistances given in kΩ?",
   "a": "Convert kΩ to Ω before adding.",
   "d": [
    "Convert kΩ to Ω after adding.",
-   "Invert each value before adding.",
-   "Round each value before adding."
+   "Convert kΩ to Ω only for parallel groups.",
+   "Convert kΩ to Ω only for series groups."
   ]
  },
  "phy19-s3.5.4": {
   "q": "For a 5 Ω and a 20 Ω resistor, what are the series and the parallel equivalent resistances?",
   "a": "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω.",
   "d": [
-   "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so 1/R = 0.25.",
+   "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 0.25 Ω.",
    "Series: R = 20 − 5 = 15 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω.",
-   "Series: R = 20 − 5 = 15 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so 1/R = 0.25."
+   "Series: R = 20 − 5 = 15 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 0.25 Ω."
   ]
  },
  "phy19-s3.5.5": {
-  "q": "With 10 V across a parallel 5 Ω and 20 Ω pair, the branch currents are 2.0 A and 0.50 A. How is the total of 2.5 A used to check R?",
-  "a": "R = 10/2.5 = 4.0 Ω agrees.",
+  "q": "With 10 V across a parallel 5 Ω and 20 Ω pair, what is the total current and how does the check on R go?",
+  "a": "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.",
   "d": [
-   "R = 2.5/10 = 0.25 Ω agrees.",
-   "R = 10 + 2.5 = 12.5 Ω agrees.",
-   "R = 10 × 2.5 = 25 Ω agrees."
+   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 1.5 A, and the check R = 10/1.5 = 6.7 Ω agrees.",
+   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 2.5/10 = 0.25 Ω agrees.",
+   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 1.5 A, and the check R = 1.5/10 = 0.15 Ω agrees."
   ]
  },
  "phy19-s3.5.6": {
@@ -130,8 +130,8 @@
   "a": "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.",
   "d": [
    "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 0.50 Ω, smaller than 4 Ω.",
-   "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 6.0 Ω, larger than 4 Ω.",
-   "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 12 Ω, larger than 4 Ω."
+   "1/R = 1/4 + 1/6 + 1/12 = 3/22, so R = 7.3 Ω, larger than 4 Ω.",
+   "1/R = 1/4 + 1/6 + 1/12 = 3/22, so R = 0.14 Ω, smaller than 4 Ω."
   ]
  },
  "phy19-s3.5.7": {
@@ -144,7 +144,7 @@
   ]
  },
  "phy19-s3.5.b": {
-  "q": "What is equivalent resistance, and how do the methods for series and parallel compare?",
+  "q": "What is equivalent resistance, and how does the method for finding it vary between series and parallel?",
   "a": "The single resistance that would do the same job as a whole group; the method is different for series and parallel.",
   "d": [
    "The single resistance that would do the same job as a whole group; the method is the same for series and parallel.",
@@ -174,9 +174,9 @@
   "q": "For 6 Ω and 12 Ω in parallel across 12 V, what are the branch currents and the total current?",
   "a": "I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.",
   "d": [
-   "I₁ = 12/12 = 1.0 A and I₂ = 12/6 = 2.0 A, so I = 3.0 A.",
+   "I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 1.5 A.",
    "I₁ = 6/12 = 0.50 A and I₂ = 12/12 = 1.0 A, so I = 1.5 A.",
-   "I₁ = 6/12 = 0.50 A and I₂ = 12/6 = 2.0 A, so I = 2.5 A."
+   "I₁ = 6/12 = 0.50 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A."
   ]
  },
  "phy19-s3.6.3": {

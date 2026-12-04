@@ -63,12 +63,12 @@
   ]
  },
  "geo-option-culture-identity-s5.20.2": {
-  "q": "Iraq's 2005 constitution recognised the Kurdistan Region as autonomous, with its own government and parliament. Where are they based?",
-  "a": "Its government and parliament are based in Erbil.",
+  "q": "What did Iraq's 2005 constitution do for the Kurdistan Region, and where are its government and parliament based?",
+  "a": "It recognised the Kurdistan Region as autonomous, with its own government and parliament in Erbil.",
   "d": [
-   "Its government and parliament are based in Mosul.",
-   "Its government and parliament are based in Kirkuk.",
-   "Its government and parliament are based in Baghdad."
+   "It recognised the Kurdistan Region as independent, with its own government and parliament in Erbil.",
+   "It recognised the Kurdistan Region as autonomous, with its own government and parliament in Mosul.",
+   "It recognised the Kurdistan Region as independent, with its own government and parliament in Mosul."
   ]
  },
  "geo-option-culture-identity-s5.20.4": {
@@ -81,12 +81,12 @@
   ]
  },
  "geo-option-culture-identity-s5.29.0": {
-  "q": "The state of Northern Ireland was created around a unionist majority (people wanting to stay in the UK). What size of nationalist minority (people wanting a united Ireland) did it have?",
-  "a": "A large nationalist minority.",
+  "q": "Around which majority and which minority was the state of Northern Ireland created?",
+  "a": "Around a unionist majority (people wanting to stay in the UK) with a large nationalist minority (people wanting a united Ireland).",
   "d": [
-   "A small nationalist minority.",
-   "A tiny nationalist minority.",
-   "A marginal nationalist minority."
+   "Around a nationalist majority (people wanting a united Ireland) with a large unionist minority (people wanting to stay in the UK).",
+   "Around a unionist majority (people wanting to stay in the UK) with a small nationalist minority (people wanting a united Ireland).",
+   "Around a nationalist majority (people wanting a united Ireland) with a small unionist minority (people wanting to stay in the UK)."
   ]
  },
  "geo-option-culture-identity-s5.29.1": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-option-geoecology-s1.8.2": {
-  "q": "Capillary water is held in small pores by surface tension. Can plants use it, and which way can it move?",
-  "a": "It is available to plants, and can move up as well as down.",
+  "q": "How is capillary water held in the soil, can plants use it, and which way can it move?",
+  "a": "It is held in small pores by surface tension, is available to plants, and can move up as well as down.",
   "d": [
-   "It is unavailable to plants, and can move up as well as down.",
-   "It is available to plants, and can move down but not up.",
-   "It is unavailable to plants, and can move down but not up."
+   "It is held in large pores by gravity, is unavailable to plants, and can move up as well as down.",
+   "It is held in large pores by gravity, is available to plants, and can move down but not up.",
+   "It is held in small pores by surface tension, is unavailable to plants, and can move down but not up."
   ]
  }
 }

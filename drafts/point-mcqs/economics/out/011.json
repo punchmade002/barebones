@@ -1,11 +1,11 @@
 {
  "econ12-s1.0.1": {
-  "q": "Given that revenue never includes borrowed money and borrowing is not a source of revenue, what role does borrowing play in the accounts?",
-  "a": "It is how a deficit is paid for.",
+  "q": "What does government revenue exclude, and what role does borrowing play in the accounts?",
+  "a": "Revenue never includes borrowed money; borrowing is how a deficit is paid for, not a source of revenue.",
   "d": [
-   "It is how a surplus is spent.",
-   "It is how past debt is repaid.",
-   "It is how tax receipts are collected."
+   "Revenue never includes borrowed money; borrowing is how past debt is repaid, not a source of revenue.",
+   "Revenue includes borrowed money; borrowing is how a deficit is paid for, as a source of revenue.",
+   "Revenue includes borrowed money; borrowing is how past debt is repaid, as a source of revenue."
   ]
  },
  "econ12-s1.0.2": {
@@ -22,8 +22,8 @@
   "a": "The Department of Finance sets tax policy, Revenue collects most taxes and the Oireachtas approves the changes in law.",
   "d": [
    "The Department of Finance sets tax policy, the NTMA collects most taxes and the Oireachtas approves the changes in law.",
-   "The Department of Finance sets tax policy, Revenue collects most taxes and the Central Bank of Ireland approves the changes in law.",
-   "The Department of Finance sets tax policy, the NTMA collects most taxes and the Central Bank of Ireland approves the changes in law."
+   "The Department of Finance sets tax policy, Revenue collects most taxes and the Fiscal Advisory Council approves the changes in law.",
+   "The Department of Finance sets tax policy, the NTMA collects most taxes and the Fiscal Advisory Council approves the changes in law."
   ]
  },
  "econ12-s1.0.4": {
@@ -36,30 +36,30 @@
   ]
  },
  "econ12-s1.0.5": {
-  "q": "Which body is responsible for the national debt and government borrowing?",
+  "q": "Which body manages the national debt and the government's borrowing?",
   "a": "The National Treasury Management Agency (NTMA).",
   "d": [
-   "The Department of Finance (DoF).",
-   "The Revenue Commissioners (Revenue).",
-   "The Oireachtas (the Dáil)."
+   "The Irish Fiscal Advisory Council (IFAC).",
+   "The Central Bank of Ireland (CBI).",
+   "The Department of Public Expenditure (DPER)."
   ]
  },
  "econ12-s1.0.b": {
-  "q": "Given that a government must raise money before it can spend it, what is the Budget?",
-  "a": "The yearly plan of what comes in, what goes out and who is responsible.",
+  "q": "What must a government do before it can spend, and what is the Budget?",
+  "a": "It must raise money before it can spend it; the Budget is the yearly plan of what comes in, what goes out and who is responsible.",
   "d": [
-   "The five-year plan of what comes in, what goes out and who is responsible.",
-   "The monthly plan of what comes in, what goes out and who is responsible.",
-   "The two-year plan of what comes in, what goes out and who is responsible."
+   "It can spend money before it has to raise it; the Budget is the yearly plan of what comes in, what goes out and who is responsible.",
+   "It must raise money before it can spend it; the Budget is the five-year plan of what comes in, what goes out and who is responsible.",
+   "It can spend money before it has to raise it; the Budget is the five-year plan of what comes in, what goes out and who is responsible."
   ]
  },
  "econ12-s1.1.0": {
   "q": "What are direct taxes charged on, and which taxes are examples?",
   "a": "Income or wealth, such as income tax, the USC and corporation tax, paid by the person or firm that bears them.",
   "d": [
-   "Spending, such as VAT, excise duties and stamp duty, paid by the person or firm that bears them.",
-   "Spending, such as carbon tax, VAT and alcohol excise, paid by the person or firm that bears them.",
-   "Spending, such as stamp duty, carbon tax and tobacco excise, paid by the person or firm that bears them."
+   "Income or wealth, such as VAT, excise duties and stamp duty, paid by the person or firm that bears them.",
+   "Spending, such as income tax, the USC and corporation tax, paid by the person or firm that bears them.",
+   "Spending, such as VAT, excise duties and stamp duty, paid by the person or firm that bears them."
   ]
  },
  "econ12-s1.1.2": {
@@ -75,9 +75,9 @@
   "q": "Which list gives sources of non-tax government revenue?",
   "a": "Dividends from state-owned companies, fees and charges, income from selling state assets and EU grants.",
   "d": [
-   "Stamp duty on property, fees and charges, income from selling state assets and EU grants.",
-   "Dividends from state-owned companies, fees and charges, income from selling state assets and borrowing from lenders.",
-   "Dividends from state-owned companies, capital acquisitions tax, income from selling state assets and EU grants."
+   "Stamp duty on property, capital acquisitions tax, income from selling state assets and EU grants.",
+   "Stamp duty on property, fees and charges, borrowing from lenders and EU grants.",
+   "Dividends from state-owned companies, capital acquisitions tax, borrowing from lenders and EU grants."
   ]
  },
  "econ12-s1.1.4": {
@@ -93,9 +93,9 @@
   "q": "What does broadening the tax base mean, and what is its aim?",
   "a": "Bringing more people, incomes or activities into the tax net, for example by cutting reliefs and exemptions, so revenue depends less on a few sources.",
   "d": [
+   "Bringing more people, incomes or activities into the tax net, for example by cutting reliefs and exemptions, so revenue depends more on a few sources.",
    "Raising rates on those already in the tax net, for example by increasing income tax bands, so revenue depends less on a few sources.",
-   "Raising rates on those already in the tax net, for example by increasing income tax bands, so revenue depends more on a few sources.",
-   "Narrowing the tax base, for example by adding reliefs and exemptions, so revenue depends more on a few sources."
+   "Raising rates on those already in the tax net, for example by increasing income tax bands, so revenue depends more on a few sources."
   ]
  },
  "econ12-s1.2.0": {
@@ -120,13 +120,13 @@
   "q": "How are social welfare and public-sector pay classed in government spending?",
   "a": "Welfare is a transfer payment moving income between groups; public-sector pay is a purchase, payment for output.",
   "d": [
-   "Welfare is a purchase of services for households; public-sector pay is a purchase, payment for output.",
-   "Welfare is a transfer payment moving income between groups; public-sector pay is a transfer moving income between groups.",
-   "Welfare is a purchase of services for households; public-sector pay is a transfer moving income between groups."
+   "Welfare is a transfer payment moving income between groups; public-sector pay is a transfer, not payment for output.",
+   "Welfare is a purchase of output from producers; public-sector pay is a purchase, payment for output.",
+   "Welfare is a purchase of output from producers; public-sector pay is a transfer moving income between groups."
   ]
  },
  "econ12-s1.2.3": {
-  "q": "What is debt interest spending, and what does the money spent on it mean for other services?",
+  "q": "What is debt interest spending, and what opportunity cost does it carry?",
   "a": "Spending on interest on past borrowing, not on services; it has an opportunity cost as the money cannot fund health or education.",
   "d": [
    "Spending on interest on past borrowing, not on services; it has no opportunity cost as the money is paid to domestic lenders.",
@@ -138,9 +138,9 @@
   "q": "What is government spending needed for?",
   "a": "To provide public goods, correct inequality, support jobs and provide infrastructure.",
   "d": [
-   "To control interest rates, correct inequality, support jobs and provide infrastructure.",
-   "To provide public goods, set the exchange rate, support jobs and provide infrastructure.",
-   "To provide public goods, correct inequality, support jobs and control inflation."
+   "To fund private firms' profits, set the exchange rate, support jobs and provide infrastructure.",
+   "To fund private firms' profits, correct inequality, control interest rates and provide infrastructure.",
+   "To provide public goods, set the exchange rate, control interest rates and provide infrastructure."
   ]
  },
  "econ12-s1.2.b": {
@@ -156,18 +156,18 @@
   "q": "What is current expenditure, with examples, and what does it create?",
   "a": "Day-to-day spending such as public-sector pay, social welfare and debt interest; it recurs and creates no lasting physical asset.",
   "d": [
-   "Capital spending such as roads, rail, schools and hospitals; it is once-off and creates a lasting physical asset.",
-   "Capital spending such as social housing, energy and water projects; it is once-off and creates a lasting physical asset.",
-   "Capital spending such as transport, justice and policing; it is once-off and creates a lasting physical asset."
+   "Day-to-day spending such as roads, rail, hospitals and social housing; it recurs and creates no lasting physical asset.",
+   "Day-to-day spending such as public-sector pay, social welfare and debt interest; it is once-off and creates a lasting physical asset.",
+   "Day-to-day spending such as roads, rail, hospitals and social housing; it is once-off and creates a lasting physical asset."
   ]
  },
  "econ12-s1.3.1": {
   "q": "What is capital expenditure, and which projects are examples?",
   "a": "Spending on long-lasting assets that raise productive capacity, such as roads, rail, schools and hospitals.",
   "d": [
-   "Spending on recurring costs of supporting incomes, such as pensions, jobseeker's payments and child benefit.",
-   "Spending on recurring costs of running the state, such as public-sector pay, social welfare and debt interest.",
-   "Spending on recurring running costs of health and schools, such as hospital and school staff pay."
+   "Spending on long-lasting assets that raise productive capacity, such as pensions, jobseeker's payments and child benefit.",
+   "Spending on recurring costs of running the state and supporting incomes, such as roads, rail, schools and hospitals.",
+   "Spending on recurring costs of running the state and supporting incomes, such as pensions, jobseeker's payments and child benefit."
   ]
  },
  "econ12-s1.3.2": {
@@ -180,12 +180,12 @@
   ]
  },
  "econ12-s1.3.3": {
-  "q": "Given that a surplus means current revenue exceeds current expenditure, how is the current budget balance worked out?",
-  "a": "Current revenue excluding borrowing minus current expenditure.",
+  "q": "How is the current budget balance worked out, and what does a surplus mean?",
+  "a": "Current revenue excluding borrowing minus current expenditure; a surplus means current revenue exceeds current expenditure.",
   "d": [
-   "Current revenue including borrowing minus current expenditure.",
-   "Current revenue excluding borrowing plus current expenditure.",
-   "Current revenue excluding borrowing divided by current expenditure."
+   "Current revenue excluding borrowing minus current expenditure; a surplus means current expenditure exceeds current revenue.",
+   "Current revenue including borrowing minus current expenditure; a surplus means current revenue exceeds current expenditure.",
+   "Current revenue including borrowing minus current expenditure; a surplus means current expenditure exceeds current revenue."
   ]
  },
  "econ12-s1.3.4": {
@@ -201,18 +201,18 @@
   "q": "Why does the split between current and capital accounts matter for borrowing?",
   "a": "Borrowing to build assets that benefit future taxpayers is easier to justify than borrowing to pay day-to-day costs.",
   "d": [
-   "Borrowing to pay day-to-day costs is easier to justify than borrowing to build assets that benefit future taxpayers.",
+   "Borrowing to build assets that benefit current taxpayers only is easier to justify than borrowing to pay day-to-day costs.",
    "Borrowing to build assets that benefit future taxpayers is harder to justify than borrowing to pay day-to-day costs.",
-   "Borrowing to pay day-to-day costs is harder to justify than borrowing to build assets that benefit future taxpayers."
+   "Borrowing to build assets that benefit current taxpayers only is harder to justify than borrowing to pay day-to-day costs."
   ]
  },
  "econ12-s1.3.b": {
-  "q": "The government splits its accounts into a current part for day-to-day running and a capital part for lasting assets; why does the split matter?",
-  "a": "Because the two are paid for differently.",
+  "q": "How does the government split its accounts, and why does the split matter?",
+  "a": "Into a current part for day-to-day running and a capital part for lasting assets, because the two are paid for differently.",
   "d": [
-   "Because the two are approved by different bodies.",
-   "Because the two are both paid for by borrowing.",
-   "Because the two must be balanced in one year."
+   "Into a current part for day-to-day running and a capital part for lasting assets, because the two are approved by different bodies.",
+   "Into a revenue part for taxes and a spending part for services, because the two are paid for differently.",
+   "Into a revenue part for taxes and a spending part for services, because the two are approved by different bodies."
   ]
  },
  "econ12-s1.1.b": {
@@ -220,8 +220,8 @@
   "a": "Most of it comes from taxes; the sources can be sorted by who pays and what is taxed.",
   "d": [
    "Most of it comes from taxes; the sources can be sorted by who collects and when it is paid.",
-   "Most of it comes from borrowing; the sources can be sorted by who pays and what is taxed.",
-   "Most of it comes from borrowing; the sources can be sorted by who collects and when it is paid."
+   "Most of it comes from fees and charges; the sources can be sorted by who pays and what is taxed.",
+   "Most of it comes from fees and charges; the sources can be sorted by who collects and when it is paid."
   ]
  }
 }

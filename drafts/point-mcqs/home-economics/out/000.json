@@ -1,11 +1,11 @@
 {
  "hom-carbohydrates-s1.0.0": {
-  "q": "How do plants get their food, and how do animals, including people, get their carbohydrate?",
+  "q": "Why are plants called producers, and how do animals, including people, get their carbohydrate?",
   "a": "Plants make their own food; animals get carbohydrate by eating plants, or animals that ate plants.",
   "d": [
-   "Plants absorb food from the soil; animals get carbohydrate by eating plants, or animals that ate plants.",
    "Plants make their own food; animals get carbohydrate by making it in their own cells from fat.",
-   "Plants absorb food from the soil; animals get carbohydrate by making it in their own cells from fat."
+   "Plants absorb ready-made food from the soil; animals get carbohydrate by eating plants, or animals that ate plants.",
+   "Plants absorb ready-made food from the soil; animals get carbohydrate by making it in their own cells from fat."
   ]
  },
  "hom-carbohydrates-s1.0.1": {
@@ -36,21 +36,21 @@
   ]
  },
  "hom-carbohydrates-s1.0.5": {
-  "q": "Where in a leaf cell is the green pigment found, and which light does it mainly absorb?",
-  "a": "It is found in the chloroplasts of leaf cells and mainly absorbs red and blue light.",
+  "q": "Where in leaf cells is chlorophyll found, and which light does it mainly absorb?",
+  "a": "It is the green pigment in the chloroplasts of leaf cells and mainly absorbs red and blue light.",
   "d": [
-   "It is found in the chloroplasts of leaf cells and mainly absorbs green and yellow light.",
-   "It is found in the nucleus of leaf cells and mainly absorbs red and blue light.",
-   "It is found in the nucleus of leaf cells and mainly absorbs green and yellow light."
+   "It is the green pigment in the chloroplasts of leaf cells and mainly absorbs green and yellow light.",
+   "It is the green pigment in the mitochondria of leaf cells and mainly absorbs red and blue light.",
+   "It is the green pigment in the mitochondria of leaf cells and mainly absorbs green and yellow light."
   ]
  },
  "hom-carbohydrates-s1.0.6": {
   "q": "Does chlorophyll reflect or absorb green light, and what colour do leaves therefore look?",
   "a": "It reflects green light rather than absorbing it, so leaves look green.",
   "d": [
-   "It absorbs green light rather than reflecting it, so leaves look red.",
-   "It reflects red light rather than absorbing it, so leaves look red.",
-   "It reflects yellow light rather than absorbing it, so leaves look yellow."
+   "It reflects green light rather than absorbing it, so leaves look yellow.",
+   "It absorbs green light rather than reflecting it, so leaves look green.",
+   "It absorbs green light rather than reflecting it, so leaves look yellow."
   ]
  },
  "hom-carbohydrates-s1.0.7": {
@@ -93,18 +93,18 @@
   "q": "Where does the light that a leaf uses for photosynthesis come from?",
   "a": "Light comes from the sun.",
   "d": [
-   "Light comes from the moon.",
-   "Light comes from the stars.",
-   "Light comes from the lamps."
+   "Light comes from the soil.",
+   "Light comes from the air.",
+   "Light comes from the chlorophyll."
   ]
  },
  "hom-carbohydrates-s1.1.3": {
-  "q": "Some of the oxygen made in photosynthesis is used in the plant's own respiration. By what route does the rest of it leave the leaf?",
-  "a": "It diffuses out through the stomata.",
+  "q": "How does the oxygen made in photosynthesis leave the leaf, and what does the plant do with some of it?",
+  "a": "Oxygen diffuses out through the stomata, and some is used in the plant's own respiration.",
   "d": [
-   "It diffuses out through the xylem.",
-   "It diffuses out through the phloem.",
-   "It diffuses out through the root hairs."
+   "Oxygen diffuses out through the stomata, and some is used in the plant's own photosynthesis.",
+   "Oxygen diffuses out through the xylem, and some is used in the plant's own respiration.",
+   "Oxygen diffuses out through the xylem, and some is used in the plant's own photosynthesis."
   ]
  },
  "hom-carbohydrates-s1.1.4": {
@@ -147,9 +147,9 @@
   "q": "Why can starch be stored in large amounts in a plant cell?",
   "a": "It is insoluble, so it does not affect the water balance of the cell.",
   "d": [
-   "It is soluble, so it would change the water balance of the cell.",
-   "It is insoluble, so it is quickly used up for energy in the cell.",
-   "It is soluble, so it is quickly used up for energy in the cell."
+   "It is soluble, so it does not affect the water balance of the cell.",
+   "It is insoluble, so it is easily carried in the phloem to other cells.",
+   "It is soluble, so it is easily carried in the phloem to other cells."
   ]
  },
  "hom-carbohydrates-s1.2.3": {
@@ -171,7 +171,7 @@
   ]
  },
  "hom-carbohydrates-s1.2.b": {
-  "q": "In what form does a plant store surplus glucose, and in what form does it move glucose to other parts?",
+  "q": "Which form of glucose does a plant use to store it, and which to move it around?",
   "a": "It stores it as starch and moves it as sucrose.",
   "d": [
    "It stores it as starch and moves it as glucose.",
@@ -184,26 +184,26 @@
   "a": "Plants make glucose by photosynthesis and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
   "d": [
    "Plants make glucose by respiration and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
-   "Plants make glucose by digesting food and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
-   "Plants take in glucose from the soil and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant."
+   "Plants make glucose by photosynthesis and break it into smaller sugars, so every sugar, starch and fibre was first made by a plant.",
+   "Plants make glucose by respiration and break it into smaller sugars, so every sugar, starch and fibre was first made by a plant."
   ]
  },
  "hom-carbohydrates-s1.3.1": {
-  "q": "Plant foods supply carbohydrate directly. Why do animal foods supply it only indirectly?",
-  "a": "Because animal feed is plant material.",
+  "q": "How do plant foods and animal foods each supply carbohydrate, and why?",
+  "a": "Plant foods supply it directly, and animal foods supply it indirectly because animal feed is plant material.",
   "d": [
-   "Because animals make it from their own fat.",
-   "Because animals make it from their own protein.",
-   "Because animals make it from their own muscle."
+   "Plant foods supply it directly, and animal foods supply it indirectly because animals make it from their own fat.",
+   "Plant foods supply it indirectly, and animal foods supply it directly because animal feed is plant material.",
+   "Plant foods supply it indirectly, and animal foods supply it directly because animals make it from their own fat."
   ]
  },
  "hom-carbohydrates-s1.3.2": {
-  "q": "Lactose in milk is made by the animal, not by plants. What is it made from?",
-  "a": "It is made from glucose.",
+  "q": "Who makes the lactose in milk, and from what?",
+  "a": "It is made by the animal from glucose; it is not made by plants.",
   "d": [
-   "It is made from fat.",
-   "It is made from protein.",
-   "It is made from starch."
+   "It is made by the animal from fat; it is not made by plants.",
+   "It is made by plants from glucose; it is not made by the animal.",
+   "It is made by plants from fat; it is not made by the animal."
   ]
  },
  "hom-carbohydrates-s1.3.3": {

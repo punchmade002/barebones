@@ -4,8 +4,8 @@
   "a": "Good motorway and rail links radiate from Dublin, so visitors can reach other places easily.",
   "d": [
    "Good motorway and rail links radiate from Cork, so visitors can reach other places easily.",
-   "Good motorway and rail links radiate from Galway, so visitors can reach other places easily.",
-   "Good motorway and rail links radiate from Limerick, so visitors can reach other places easily."
+   "Good motorway and ferry links radiate from Dublin, so visitors can reach other places easily.",
+   "Good motorway and ferry links radiate from Cork, so visitors can reach other places easily."
   ]
  },
  "geo-economic-activities-s1.41.1": {
@@ -30,9 +30,9 @@
   "q": "Which negative impacts of tourism affect the Carrauntoohil paths and the popular trails in Kerry?",
   "a": "Negative: erosion on the Carrauntoohil paths and litter on popular trails.",
   "d": [
-   "Negative: erosion on the Carrauntoohil paths and traffic on popular trails.",
-   "Negative: congestion on the Carrauntoohil paths and litter on popular trails.",
-   "Negative: erosion on the Carrauntoohil paths and litter on the Ring of Kerry."
+   "Negative: erosion on the Carrauntoohil paths and forest fires on popular trails.",
+   "Negative: flooding on the Carrauntoohil paths and litter on popular trails.",
+   "Negative: flooding on the Carrauntoohil paths and forest fires on popular trails."
   ]
  },
  "geo-economic-activities-s1.58.1": {
@@ -48,9 +48,9 @@
   "q": "What defines a bulk-reducing industry, where does its plant locate, and which examples fit?",
   "a": "The raw material loses weight in processing, so the plant locates near the raw material. Examples: alumina refining, dairy processing.",
   "d": [
-   "The product gains weight in processing, so the plant locates near the market. Examples: brewing, soft drinks bottling.",
-   "The raw material loses weight in processing, so the plant locates near the raw material. Examples: brewing, bakeries.",
-   "The raw material loses weight in processing, so the plant locates near the raw material. Examples: soft drinks bottling, bakeries."
+   "The raw material loses weight in processing, so the plant locates near the market. Examples: brewing, soft drinks bottling.",
+   "The product gains weight in processing, so the plant locates near the raw material. Examples: brewing, soft drinks bottling.",
+   "The product gains weight in processing, so the plant locates near the market. Examples: alumina refining, dairy processing."
   ]
  },
  "geo-economic-activities-s2.0.1": {
@@ -72,16 +72,16 @@
   ]
  },
  "geo-economic-activities-s2.1.0": {
-  "q": "A footloose industry is free to choose its location because it is not tied to what?",
-  "a": "A raw material or a market.",
+  "q": "What is a footloose industry, and what does that allow it to do?",
+  "a": "One that is not tied to a raw material or a market, so it is free to choose its location.",
   "d": [
-   "A labour pool or a grant.",
-   "A seaport or a motorway.",
-   "An energy supply or a grant."
+   "One that is not tied to a workforce or a grant, so it is free to choose its location.",
+   "One that is not tied to a raw material or a market, so it locates beside the nearest port.",
+   "One that is not tied to a workforce or a grant, so it locates beside the nearest port."
   ]
  },
  "geo-economic-activities-s2.1.2": {
-  "q": "In location terms, what are a company's HQ and its R&D?",
+  "q": "In location terms, what are a company's headquarters (HQ) and its research and development (R&D)?",
   "a": "HQ is the head office where a company's main decisions are made; R&D is the work of designing new products and processes.",
   "d": [
    "HQ is the head office where a company's main decisions are made; R&D is the work of marketing new products abroad.",
@@ -90,12 +90,12 @@
   ]
  },
  "geo-economic-activities-s2.1.3": {
-  "q": "A greenfield site is undeveloped land on which a new plant is built. What, by contrast, is a brownfield site?",
-  "a": "Land already built on, often a former industrial site.",
+  "q": "How do a greenfield site and a brownfield site differ as locations for a new plant?",
+  "a": "Greenfield is undeveloped land on which a new plant is built; brownfield is land already built on, often a former industrial site.",
   "d": [
-   "Undeveloped farmland kept for growing crops.",
-   "Protected land set aside as a nature reserve.",
-   "Open land set aside as a public park in towns."
+   "Greenfield is undeveloped land on which a new plant is built; brownfield is protected land set aside as a nature reserve.",
+   "Greenfield is land set aside as a public park in a city centre; brownfield is land already built on, often a former industrial site.",
+   "Greenfield is land set aside as a public park in a city centre; brownfield is protected land set aside as a nature reserve."
   ]
  },
  "geo-economic-activities-s2.1.4": {
@@ -111,9 +111,9 @@
   "q": "What is a cluster (agglomeration) of firms, and what do the firms in it share?",
   "a": "Firms in the same or related industries grouped together, sharing skills, suppliers and research.",
   "d": [
-   "Firms in the same or related industries grouped together, sharing premises, marketing and car parks.",
-   "Firms in any mix of industries grouped together, sharing skills, suppliers and research.",
-   "Firms in any mix of industries grouped together, sharing premises, marketing and car parks."
+   "Firms in the same or related industries grouped together, sharing land, taxes and grants.",
+   "Firms in unrelated industries grouped together, sharing skills, suppliers and research.",
+   "Firms in unrelated industries grouped together, sharing land, taxes and grants."
   ]
  },
  "geo-economic-activities-s2.1.7": {
@@ -157,8 +157,8 @@
   "a": "High-technology and service firms seek graduates because their work needs advanced skills; standardised assembly seeks low wages.",
   "d": [
    "High-technology and service firms seek graduates because their work needs advanced skills; standardised assembly seeks skilled technicians.",
-   "High-technology and service firms seek fast road links because their work needs quick deliveries; standardised assembly seeks low wages.",
-   "High-technology and service firms seek fast road links because their work needs quick deliveries; standardised assembly seeks skilled technicians."
+   "High-technology and service firms seek cheap land because their work needs large sites; standardised assembly seeks low wages.",
+   "High-technology and service firms seek cheap land because their work needs large sites; standardised assembly seeks skilled technicians."
   ]
  },
  "geo-economic-activities-s2.3.0": {
@@ -207,12 +207,12 @@
   ]
  },
  "geo-economic-activities-s2.3.b": {
-  "q": "Markets, transport links and communications decide how products reach customers and inputs arrive. Which two qualities of delivery do they set?",
-  "a": "Cheaply and quickly.",
+  "q": "Which three things decide how products reach customers and inputs reach firms, and which two qualities of delivery do they set?",
+  "a": "Markets, transport links and communications decide how cheaply and quickly products reach customers and inputs arrive.",
   "d": [
-   "Safely and reliably.",
-   "Slowly and expensively.",
-   "Slowly and safely."
+   "Markets, transport links and communications decide how safely and reliably products reach customers and inputs arrive.",
+   "Labour, energy and raw materials decide how cheaply and quickly products reach customers and inputs arrive.",
+   "Labour, energy and raw materials decide how safely and reliably products reach customers and inputs arrive."
   ]
  },
  "geo-economic-activities-s2.4.1": {

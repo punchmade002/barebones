@@ -9,12 +9,12 @@
   ]
  },
  "geo-option-geoecology-s1.9.1": {
-  "q": "Where evaporation exceeds precipitation, as in deserts and grasslands, capillary action raises water to the surface. What does it leave there?",
-  "a": "It leaves salts and lime there.",
+  "q": "Where evaporation exceeds precipitation, what does capillary action do to water, and what does it leave behind in deserts and grasslands?",
+  "a": "Capillary action raises water to the surface and leaves salts and lime there, as in deserts and grasslands.",
   "d": [
-   "It leaves iron and humus there.",
-   "It leaves quartz sand and clay there.",
-   "It leaves peat and litter there."
+   "Capillary action raises water to the surface and leaves iron and humus there, as in deserts and grasslands.",
+   "Capillary action draws water down below the roots and leaves salts and lime there, as in deserts and grasslands.",
+   "Capillary action draws water down below the roots and leaves iron and humus there, as in deserts and grasslands."
   ]
  },
  "geo-option-geoecology-s1.9.2": {
@@ -54,12 +54,12 @@
   ]
  },
  "geo-option-geoecology-s1.15.2": {
-  "q": "Compaction by machinery and trampling by livestock on wet ground destroy peds and close up the pores. What is that trampling called in Ireland?",
-  "a": "Poaching.",
+  "q": "What do compaction by machinery and trampling by livestock on wet ground do to peds and pores, and what is the trampling called in Ireland?",
+  "a": "They destroy peds and close up the pores; trampling by livestock on wet ground is called poaching in Ireland.",
   "d": [
-   "Leaching.",
-   "Gleying.",
-   "Humification."
+   "They break up peds and open up the pores; trampling by livestock on wet ground is called poaching in Ireland.",
+   "They destroy peds and close up the pores; trampling by livestock on wet ground is called leaching in Ireland.",
+   "They break up peds and open up the pores; trampling by livestock on wet ground is called leaching in Ireland."
   ]
  },
  "geo-option-geoecology-s1.19.0": {
@@ -72,12 +72,12 @@
   ]
  },
  "geo-option-geoecology-s2.2.1": {
-  "q": "The A horizon is a dark topsoil. What makes it dark?",
-  "a": "It is dark because of the humus mixed with its minerals.",
+  "q": "What is the A horizon made of, and why is it dark?",
+  "a": "Dark topsoil, with humus mixed with minerals, dark because of the humus.",
   "d": [
-   "It is dark because of the iron mixed with its minerals.",
-   "It is dark because of the quartz mixed with its minerals.",
-   "It is dark because of the chalk mixed with its minerals."
+   "Dark topsoil, with humus mixed with minerals, dark because of the iron.",
+   "Dark topsoil, with loose litter and few minerals, dark because of the humus.",
+   "Dark topsoil, with loose litter and few minerals, dark because of the iron."
   ]
  },
  "geo-option-geoecology-s2.2.2": {
@@ -90,12 +90,12 @@
   ]
  },
  "geo-option-geoecology-s2.2.3": {
-  "q": "The B horizon is an illuvial subsoil, meaning material is washed into it. What accumulates there?",
-  "a": "Washed-down iron, aluminium, clay or humus.",
+  "q": "What type of layer is the B horizon, and what accumulates in it?",
+  "a": "Illuvial subsoil, where material is washed into it and washed-down iron, aluminium, clay or humus accumulate.",
   "d": [
-   "Washed-down quartz sand, pebbles or gravel.",
-   "Washed-down chalk, pebbles or gravel.",
-   "Washed-down quartz sand, chalk or gravel."
+   "Illuvial subsoil, where material is washed into it and washed-down quartz sand, leaf litter or bedrock fragments accumulate.",
+   "Illuvial topsoil, where material is washed into it and washed-down iron, aluminium, clay or humus accumulate.",
+   "Illuvial topsoil, where material is washed into it and washed-down quartz sand, leaf litter or bedrock fragments accumulate."
   ]
  },
  "geo-option-geoecology-s2.4.0": {
@@ -129,9 +129,9 @@
   "q": "How do natural geological erosion and accelerated erosion differ, and what causes the accelerated kind?",
   "a": "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the removal of vegetation, which no longer protects the soil.",
   "d": [
-   "Natural geological erosion is slow but outpaces soil formation; accelerated erosion follows the removal of vegetation, which no longer protects the soil.",
    "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil.",
-   "Natural geological erosion is slow but outpaces soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil."
+   "Natural geological erosion is rapid and exceeds soil formation; accelerated erosion follows the removal of vegetation, which no longer protects the soil.",
+   "Natural geological erosion is rapid and exceeds soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil."
   ]
  },
  "geo-option-geoecology-s2.4.4": {
@@ -166,8 +166,8 @@
   "a": "Leaching is common in Ireland's wet climate; mild leaching gives brown earths, and intense leaching gives podzols.",
   "d": [
    "Leaching is common in Ireland's wet climate; mild leaching gives podzols, and intense leaching gives brown earths.",
-   "Leaching is common in dry continental grasslands; mild leaching gives brown earths, and intense leaching gives podzols.",
-   "Leaching is common in dry continental grasslands; mild leaching gives podzols, and intense leaching gives brown earths."
+   "Leaching is common in hot desert climates; mild leaching gives brown earths, and intense leaching gives podzols.",
+   "Leaching is common in hot desert climates; mild leaching gives podzols, and intense leaching gives brown earths."
   ]
  },
  "geo-option-geoecology-s2.5.b": {
@@ -189,30 +189,30 @@
   ]
  },
  "geo-option-geoecology-s2.7.2": {
-  "q": "In the second step of podzolisation, the acids carry something down along with bases and humus. What do they combine with, and by what process?",
-  "a": "Iron and aluminium, by chelation.",
+  "q": "In the second step of podzolisation, what do the acids combine with, by what process, and what else is carried down?",
+  "a": "The acids combine with iron and aluminium by chelation, and carry them down, along with bases and humus.",
   "d": [
-   "Iron and aluminium, by hydrolysis.",
-   "Quartz and clay, by chelation.",
-   "Quartz and clay, by hydrolysis."
+   "The acids combine with iron and aluminium by hydrolysis, and carry them down, along with bases and humus.",
+   "The acids combine with quartz and clay by chelation, and carry them down, along with bases and humus.",
+   "The acids combine with quartz and clay by hydrolysis, and carry them down, along with bases and humus."
   ]
  },
  "geo-option-geoecology-s2.7.3": {
   "q": "In the third step of podzolisation, what does the A/E horizon become, and why?",
   "a": "It is left as a bleached, ash-grey, sandy layer of quartz, because the coloured minerals have been removed.",
   "d": [
-   "It is left as a dark reddish-brown, clay-rich layer, because iron and humus have been added to it.",
-   "It is left as a dark reddish-brown, sandy layer of quartz, because the coloured minerals have been added.",
-   "It is left as a bleached, ash-grey, clay-rich layer, because iron and humus have been removed."
+   "It is left as a bleached, ash-grey, sandy layer of quartz, because iron and humus have been added.",
+   "It is left as a dark reddish-brown, clay layer, because the coloured minerals have been removed.",
+   "It is left as a dark reddish-brown, clay layer, because iron and humus have been added."
   ]
  },
  "geo-option-geoecology-s2.7.4": {
-  "q": "In the fourth step of podzolisation, something is deposited in the B horizon. What is it, and what colour does the horizon turn?",
-  "a": "Iron, aluminium and humus, which turns it dark reddish-brown.",
+  "q": "In the fourth step of podzolisation, what is deposited in the B horizon, and what colour does it turn?",
+  "a": "Iron, aluminium and humus are deposited in the B horizon, which turns dark reddish-brown.",
   "d": [
-   "Quartz and fine silt, which turns it bleached ash-grey.",
-   "Calcium carbonate and silt, which turns it chalky white.",
-   "Clay and humus, which turns it dark reddish-brown."
+   "Iron, aluminium and humus are deposited in the B horizon, which turns bleached ash-grey.",
+   "Quartz, calcium and silt are deposited in the B horizon, which turns dark reddish-brown.",
+   "Quartz, calcium and silt are deposited in the B horizon, which turns bleached ash-grey."
   ]
  },
  "geo-option-geoecology-s2.7.5": {

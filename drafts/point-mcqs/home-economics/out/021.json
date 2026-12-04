@@ -9,12 +9,12 @@
   ]
  },
  "hom-food-preservation-s9.12.0": {
-  "q": "Hot sugar syrup can cause severe scalds, so it must not be touched directly. How should the pan be handled and the syrup poured?",
-  "a": "Use oven gloves and pour carefully from a jug or jam funnel.",
+  "q": "Why must hot sugar syrup be handled carefully when making jam, and how should it be handled?",
+  "a": "It can cause severe scalds, so do not touch it; use oven gloves and pour carefully from a jug or jam funnel.",
   "d": [
-   "Use oven gloves and pour quickly straight from the pan.",
-   "Use a tea towel and pour carefully from a jug or jam funnel.",
-   "Use a tea towel and pour quickly straight from the pan."
+   "It can cause severe scalds, so do not touch it; use oven gloves and pour quickly straight from the pan.",
+   "It can cause severe scalds, so do not touch it; use a tea towel and pour carefully from a jug or jam funnel.",
+   "It can cause severe scalds, so do not touch it; use a tea towel and pour quickly straight from the pan."
   ]
  },
  "hom-food-preservation-s9.12.1": {
@@ -27,21 +27,21 @@
   ]
  },
  "hom-food-preservation-s9.12.2": {
-  "q": "Where should children and pets be kept during jam making, and for how long?",
-  "a": "Away from the cooker while the jam is boiling.",
+  "q": "Where should children and pets be kept while jam is boiling?",
+  "a": "Away from the cooker for as long as the jam is boiling.",
   "d": [
-   "Beside the cooker while the jam is boiling.",
-   "Away from the cooker only once the jam has cooled.",
-   "Beside the cooker only once the jam has cooled."
+   "Out of the kitchen only until the jam reaches setting point.",
+   "Beside the cooker, where they can be watched while the jam boils.",
+   "Away from the cooker only while the filled jars are cooling."
   ]
  },
  "hom-food-preservation-s9.12.3": {
   "q": "How should scum be removed from boiling jam, and why?",
   "a": "Use a clean, dry spoon, because a wet or used spoon can introduce micro-organisms into the jam.",
   "d": [
-   "Use a clean, wet spoon, because a dry spoon can introduce micro-organisms into the jam.",
    "Use a clean, dry spoon, because a wet or used spoon can dilute the sugar and stop the jam setting.",
-   "Use a warm, damp spoon, because a cold spoon can introduce micro-organisms into the jam."
+   "Use a warm, damp spoon, because a cold or dry spoon can introduce micro-organisms into the jam.",
+   "Use a warm, damp spoon, because a cold or dry spoon can dilute the sugar and stop the jam setting."
   ]
  },
  "hom-food-preservation-s9.12.4": {
@@ -54,12 +54,12 @@
   ]
  },
  "hom-food-preservation-s9.12.b": {
-  "q": "Boiling jam is very hot and sticky. What are most jam-making safety guidelines about?",
-  "a": "Most safety guidelines are about preventing burns.",
+  "q": "What makes boiling jam dangerous, and what are most jam-making safety guidelines about?",
+  "a": "Boiling jam is very hot and sticky, so most safety guidelines are about preventing burns.",
   "d": [
-   "Most safety guidelines are about preventing food poisoning.",
-   "Most safety guidelines are about preventing crystallisation.",
-   "Most safety guidelines are about preventing a failed set."
+   "Boiling jam is very hot and sticky, so most safety guidelines are about preventing food poisoning.",
+   "Boiling jam is very sweet and thick, so most safety guidelines are about preventing burns.",
+   "Boiling jam is very sweet and thick, so most safety guidelines are about preventing food poisoning."
   ]
  },
  "hom-food-preservation-s9.13.0": {
@@ -90,39 +90,39 @@
   ]
  },
  "hom-food-preservation-s9.13.b": {
-  "q": "A second method does not have to be jam, as chutney is an alternative. How may other home methods be treated?",
-  "a": "They can be named briefly.",
+  "q": "If the second preservation method is not jam, which alternative is suggested, and how may other home methods be treated?",
+  "a": "Chutney is an alternative to jam, and other home methods can be named briefly.",
   "d": [
-   "They must be described in full.",
-   "They cannot be mentioned at all.",
-   "They must be listed as steps."
+   "Chutney is an alternative to jam, and other home methods must be described in full.",
+   "Marmalade is an alternative to jam, and other home methods can be named briefly.",
+   "Marmalade is an alternative to jam, and other home methods must be described in full."
   ]
  },
  "hom-food-safety-s6.0.1": {
-  "q": "Cross-contamination is the transfer of bacteria from raw food to cooked or ready-to-eat food, directly or by hands, chopping boards, cloths, utensils or meat juices. What rule does this explain?",
-  "a": "Raw and cooked foods are kept apart.",
+  "q": "What is cross-contamination, how does it spread, and what does it explain about raw and cooked foods?",
+  "a": "The transfer of bacteria from raw food to cooked or ready-to-eat food, directly or by hands, chopping boards, cloths, utensils or meat juices, so raw and cooked foods are kept apart.",
   "d": [
-   "Raw foods are washed before storage.",
-   "Frozen food is thawed on the counter.",
-   "Raw meat is cooked before it is stored."
+   "The transfer of bacteria from cooked or ready-to-eat food to raw food, directly or by hands, chopping boards, cloths, utensils or meat juices, so raw foods are washed before they are stored.",
+   "The transfer of bacteria from raw food to cooked or ready-to-eat food, directly or by steam, oven doors, packaging, fridge shelves or cooking fat, so raw foods are washed before they are stored.",
+   "The transfer of bacteria from cooked or ready-to-eat food to raw food, directly or by steam, oven doors, packaging, fridge shelves or cooking fat, so raw and cooked foods are kept apart."
   ]
  },
  "hom-food-safety-s6.0.b": {
   "q": "Which two facts about food poisoning bacteria explain almost every rule for handling food?",
   "a": "They multiply fastest in warm food, and they travel easily from one food to another.",
   "d": [
-   "They multiply fastest in cold food, and they travel easily from one food to another.",
    "They multiply fastest in warm food, and they are destroyed by cold storage.",
-   "They multiply fastest in cold food, and they are destroyed by cold storage."
+   "They multiply fastest in very hot food, and they travel easily from one food to another.",
+   "They multiply fastest in very hot food, and they are destroyed by cold storage."
   ]
  },
  "hom-home-services-s7.0.0": {
-  "q": "Besides breathing, fresh air from ventilation is needed for combustion of fuel in open fires, stoves and gas appliances. Why?",
-  "a": "Because a flame needs a steady air supply.",
+  "q": "Besides breathing, what is fresh air from ventilation needed for, and why?",
+  "a": "Combustion of fuel in open fires, stoves and gas appliances, because a flame needs a steady air supply.",
   "d": [
-   "Because a flame needs cool air to stop overheating.",
-   "Because a steady air supply puts a flame out.",
-   "Because a flame needs damp air to keep burning."
+   "Combustion of fuel in open fires, stoves and gas appliances, because a flame burns best when the room air stays still.",
+   "Combustion of fuel in electric heaters, kettles and immersion tanks, because a flame needs a steady air supply.",
+   "Combustion of fuel in electric heaters, kettles and immersion tanks, because a flame burns best when the room air stays still."
   ]
  },
  "hom-home-services-s7.0.2": {
@@ -147,18 +147,18 @@
   "q": "Which part of the Building Regulations covers ventilation, and where does it require adequate ventilation?",
   "a": "Part F, which requires adequate ventilation in new homes.",
   "d": [
+   "Part F, which requires adequate ventilation in existing homes only.",
    "Part L, which requires adequate ventilation in new homes.",
-   "Part F, which requires adequate ventilation in existing homes.",
-   "Part L, which requires adequate ventilation in existing homes."
+   "Part L, which requires adequate ventilation in existing homes only."
   ]
  },
  "hom-home-services-s7.0.6": {
-  "q": "Fresh air should be introduced into a room without causing a draught or lowering the room temperature. Why?",
-  "a": "Because the aim is controlled air change and not lost heat.",
+  "q": "How should fresh air be introduced into a room, and what is the aim?",
+  "a": "Without causing a draught or lowering the room temperature, because the aim is controlled air change and not lost heat.",
   "d": [
-   "Because the aim is maximum air change and not stale air.",
-   "Because the aim is controlled air change and not stale air.",
-   "Because the aim is maximum air change and not lost heat."
+   "Without causing a draught or lowering the room temperature, because the aim is maximum air change and not stale air.",
+   "Without causing noise or raising the humidity, because the aim is controlled air change and not lost heat.",
+   "Without causing noise or raising the humidity, because the aim is maximum air change and not stale air."
   ]
  },
  "hom-home-services-s7.0.b": {
@@ -183,9 +183,9 @@
   "q": "What does persistent damp damage in a house, and what happens to wet insulation?",
   "a": "It damages walls, ceilings and window frames, and wet insulation insulates less well.",
   "d": [
+   "It damages walls, ceilings and window frames, and wet insulation insulates just as well.",
    "It damages floors, pipes and doors, and wet insulation insulates less well.",
-   "It damages walls, ceilings and window frames, and wet insulation insulates better.",
-   "It damages floors, pipes and doors, and wet insulation insulates better."
+   "It damages floors, pipes and doors, and wet insulation insulates just as well."
   ]
  },
  "hom-home-services-s7.1.3": {
@@ -198,12 +198,12 @@
   ]
  },
  "hom-home-services-s7.1.4": {
-  "q": "Steam, heat, grease and smells collect in poorly ventilated kitchens and bathrooms. What do they create?",
-  "a": "Overheating and slippery floors.",
+  "q": "What collects in poorly ventilated kitchens and bathrooms, and what does it cause?",
+  "a": "Steam, heat, grease and smells, which create overheating and slippery floors.",
   "d": [
-   "Cold draughts and dusty floors.",
-   "Low humidity and dusty floors.",
-   "Cleaner rooms and dry floors."
+   "Steam, heat, grease and smells, which create low humidity and dusty floors.",
+   "Dust, pollen, soot and cold draughts, which create overheating and slippery floors.",
+   "Dust, pollen, soot and cold draughts, which create low humidity and dusty floors."
   ]
  },
  "hom-home-services-s7.1.5": {
@@ -216,12 +216,12 @@
   ]
  },
  "hom-home-services-s7.1.6": {
-  "q": "Combustion appliances that are not properly vented are starved of air and burn incompletely. Which gas can this produce?",
-  "a": "Carbon monoxide, a poisonous gas.",
+  "q": "What happens to combustion appliances that are not properly vented, and what gas can result?",
+  "a": "They are starved of air and burn incompletely, which can produce carbon monoxide.",
   "d": [
-   "Sulphur dioxide, a poisonous gas.",
-   "Hydrogen, a light and flammable gas.",
-   "Oxygen, a gas that people breathe in."
+   "They are starved of air and burn incompletely, which can produce sulphur dioxide.",
+   "They get too much air and burn too quickly, which can produce carbon monoxide.",
+   "They get too much air and burn too quickly, which can produce sulphur dioxide."
   ]
  }
 }

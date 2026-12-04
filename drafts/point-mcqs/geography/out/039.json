@@ -1,20 +1,20 @@
 {
  "geo-plate-tectonics-s3.13.b": {
-  "q": "Earthquakes, volcanoes and fold mountains are concentrated in narrow belts along plate boundaries. How common are they in plate interiors?",
-  "a": "Very few of them occur in plate interiors.",
+  "q": "Where are earthquakes, volcanoes and fold mountains concentrated, and how common are they in plate interiors?",
+  "a": "In narrow belts along plate boundaries, with very few in plate interiors.",
   "d": [
-   "An even scatter of them occurs in plate interiors.",
-   "As common in plate interiors as at boundaries.",
-   "They are common throughout plate interiors."
+   "In narrow belts along plate boundaries, with an even scatter across plate interiors.",
+   "In broad zones across whole plates, with very few along plate boundaries.",
+   "In broad zones across whole plates, with an even scatter along plate boundaries."
   ]
  },
  "geo-population-migration-s1.0.0": {
   "q": "What does crude birth rate measure, and why is it called 'crude'?",
   "a": "Live births per 1,000 people per year; crude because it counts the whole population, not just women of childbearing age.",
   "d": [
-   "Live births per 1,000 women per year; crude because it counts only women of childbearing age, not the whole population.",
-   "Live births per 100 people per year; crude because it counts only the population of towns, not the whole country.",
-   "Live births per 1,000 people per year; crude because it counts only the population over 65, not the whole population."
+   "Live births per 1,000 people per year; crude because it counts only women of childbearing age, not the whole population.",
+   "Live births per 1,000 women per year; crude because it counts the whole population, not just women of childbearing age.",
+   "Live births per 1,000 women per year; crude because it counts only women of childbearing age, not the whole population."
   ]
  },
  "geo-population-migration-s1.0.1": {
@@ -23,16 +23,16 @@
   "d": [
    "Deaths per 100 people per year.",
    "Deaths per 1,000 live births per year.",
-   "Deaths per 1,000 people per month."
+   "Deaths per 1,000 women per year."
   ]
  },
  "geo-population-migration-s1.0.2": {
   "q": "How is natural change worked out, and what does a negative result mean?",
   "a": "Birth rate minus death rate; a negative result is natural decrease, with more deaths than births.",
   "d": [
-   "Death rate minus birth rate; a negative result is natural increase, with more births than deaths.",
-   "Birth rate divided by death rate; a result below 1 is natural decrease, with more deaths than births.",
-   "Death rate divided by birth rate; a result above 1 is natural decrease, with more deaths than births."
+   "Birth rate minus death rate; a negative result is net emigration, with more people leaving than arriving.",
+   "Death rate minus birth rate; a negative result is natural decrease, with more deaths than births.",
+   "Death rate minus birth rate; a negative result is net emigration, with more people leaving than arriving."
   ]
  },
  "geo-population-migration-s1.0.4": {
@@ -66,13 +66,13 @@
   "q": "What does life expectancy measure?",
   "a": "The average number of years a newborn is expected to live.",
   "d": [
-   "The average number of years a 65-year-old is expected to live.",
-   "The maximum number of years a newborn is able to live.",
-   "The maximum number of years a 65-year-old is able to live."
+   "The average years a retired person is expected to live.",
+   "The maximum number of years a newborn is expected to live.",
+   "The average age of everyone currently alive in a population."
   ]
  },
  "geo-population-migration-s1.3.4": {
-  "q": "How do governments use population statistics?",
+  "q": "How do governments use population statistics for funding and workforce planning?",
   "a": "Funding is allocated to regions by population, and forecasts show future labour supply and the need for workers from abroad.",
   "d": [
    "Funding is allocated to regions by population, and forecasts show future tax revenue and the need for new housing.",
@@ -95,25 +95,25 @@
   "d": [
    "Density = area in km² divided by population.",
    "Density = population multiplied by area in km².",
-   "Density = population divided by perimeter in km."
+   "Density = population divided by area in hectares."
   ]
  },
  "geo-population-migration-s1.4.2": {
   "q": "What is the density of a region of 400 km² with 120,000 people, and how is it worked out?",
   "a": "120,000 ÷ 400 = 300 people per km².",
   "d": [
-   "120,000 ÷ 40 = 3,000 people per km².",
-   "120,000 ÷ 400 = 30 people per km².",
-   "120,000 ÷ 4 = 30,000 people per km²."
+   "400 ÷ 120,000 = 0.003 people per km².",
+   "120,000 × 400 = 48,000,000 people per km².",
+   "120,000 − 400 = 119,600 people per km²."
   ]
  },
  "geo-population-migration-s1.5.0": {
   "q": "How does relief affect where people live, and why?",
   "a": "Lowlands attract more people than high mountains, which are costly to farm and build on.",
   "d": [
+   "Lowlands attract more people than high mountains, which are too cold to farm but easy to build on.",
    "High mountains attract more people than lowlands, which are costly to farm and build on.",
-   "Lowlands attract fewer people than high mountains, which are cheap to farm and build on.",
-   "High mountains attract more people than lowlands, which are prone to flooding."
+   "High mountains attract more people than lowlands, which are too cold to farm but easy to build on."
   ]
  },
  "geo-population-migration-s1.5.1": {
@@ -139,35 +139,35 @@
   "a": "Jobs attract people, and regions with few jobs lose their young people.",
   "d": [
    "Jobs attract people, and regions with few jobs lose their older people.",
-   "Jobs attract people, and regions with few jobs lose their middle-aged people.",
-   "Jobs attract people, and regions with few jobs lose their retired people."
+   "Low wages attracts people, and regions with few jobs lose their young people.",
+   "Low wages attracts people, and regions with few jobs lose their older people."
   ]
  },
  "geo-population-migration-s1.6.1": {
   "q": "How do transport routes affect settlement, and what counts as navigable water?",
   "a": "Roads, rail lines and navigable water attract settlement along them; navigable water means rivers deep enough for boats.",
   "d": [
-   "Roads, rail lines and navigable water attract settlement along them; navigable water means rivers wide enough for boats.",
+   "Roads, rail lines and navigable water attract settlement along them; navigable water means rivers that are fast-flowing.",
    "Roads, rail lines and navigable water discourage settlement beside them; navigable water means rivers deep enough for boats.",
-   "Roads, rail lines and navigable water discourage settlement beside them; navigable water means rivers wide enough for boats."
+   "Roads, rail lines and navigable water discourage settlement beside them; navigable water means rivers that are fast-flowing."
   ]
  },
  "geo-population-migration-s1.6.2": {
   "q": "What do cities and ports offer that draws large populations?",
   "a": "They offer jobs and services, so they draw large populations.",
   "d": [
-   "They offer jobs and farmland, so they draw large populations.",
-   "They offer cheap housing and services, so they draw large populations.",
-   "They offer cheap housing and farmland, so they draw large populations."
+   "They offer jobs and fertile soil, so they draw large populations.",
+   "They offer cheap land and services, so they draw large populations.",
+   "They offer cheap land and fertile soil, so they draw large populations."
   ]
  },
  "geo-population-migration-s1.6.4": {
   "q": "What effect can government policy have on population distribution?",
   "a": "It can direct population into or out of particular areas.",
   "d": [
-   "It has no effect on population moving into or out of particular areas.",
-   "It can direct population into particular areas, but not out of them.",
-   "It can direct population out of particular areas, but not into them."
+   "It can direct population into or out of particular age groups.",
+   "It can direct population into but not out of particular areas.",
+   "It can direct population out of but not into particular areas."
   ]
  },
  "geo-population-migration-s1.7.0": {
@@ -175,25 +175,25 @@
   "a": "They are difficult to farm and build on, and difficult to reach.",
   "d": [
    "They are difficult to farm and build on, but easy to reach.",
-   "They are fertile and easy to build on, and difficult to reach.",
-   "They are fertile and easy to build on, and easy to reach."
+   "They are easy to farm but costly to build on, and difficult to reach.",
+   "They are easy to farm but costly to build on, and easy to reach."
   ]
  },
  "geo-population-migration-s1.7.1": {
   "q": "Why do deserts and dense forest have few people?",
   "a": "They offer little water or farmland, and little access.",
   "d": [
-   "They offer little water or farmland, and easy access.",
-   "They offer little water or farmland, and good roads.",
-   "They offer little water or farmland, and cities close by."
+   "They offer little water or farmland, but easy access.",
+   "They offer plenty of water and farmland, but little access.",
+   "They offer plenty of water and farmland, and easy access."
   ]
  },
  "geo-population-migration-s1.7.2": {
   "q": "What limits farming in low-density areas, and what do remote areas lack?",
   "a": "Poor soils and remoteness limit farming, and remote areas lack markets and services.",
   "d": [
-   "Flat land and mild climates limit farming, and remote areas lack markets and services.",
    "Poor soils and remoteness limit farming, and remote areas lack rainfall and sunshine.",
+   "Flat land and mild climates limit farming, and remote areas lack markets and services.",
    "Flat land and mild climates limit farming, and remote areas lack rainfall and sunshine."
   ]
  },
@@ -210,9 +210,9 @@
   "q": "How evenly is world population spread, and where do most people live?",
   "a": "Very unevenly: most people crowd into a few regions, while large areas are almost empty.",
   "d": [
-   "Fairly evenly: most regions hold similar numbers, while small areas are almost empty.",
-   "Very unevenly: most people crowd into a few polar regions, while large areas are almost empty.",
-   "Very evenly: most regions hold similar numbers, while few areas are almost empty."
+   "Very unevenly: most regions hold similar numbers, while small areas are almost empty.",
+   "Fairly evenly: most people crowd into a few regions, while large areas are almost empty.",
+   "Fairly evenly: most regions hold similar numbers, while small areas are almost empty."
   ]
  },
  "geo-population-migration-s1.9.0": {

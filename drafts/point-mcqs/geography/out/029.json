@@ -13,8 +13,8 @@
   "a": "It lets plants recover, and their roots hold the soil.",
   "d": [
    "It lets plants recover, and their leaf litter feeds the soil.",
-   "It lets the soil rest, and the plants' roots hold it.",
-   "It lets the soil rest, and leaf litter feeds it back."
+   "It lets the soil rest, and their roots hold the soil.",
+   "It lets the soil rest, and their leaf litter feeds the soil."
   ]
  },
  "geo-option-geoecology-s3.18.0": {
@@ -27,7 +27,7 @@
   ]
  },
  "geo-option-geoecology-s3.18.b": {
-  "q": "What must soil conservation methods do in the Sahel?",
+  "q": "What must soil conservation methods do in dry regions?",
   "a": "Methods that capture scarce rain and protect soil from wind.",
   "d": [
    "Methods that drain surplus rain and protect soil from wind.",
@@ -48,9 +48,9 @@
   "q": "Which soils do field and arterial drainage improve, and what did the Arterial Drainage Act, 1945, begin?",
   "a": "Gleys, which are waterlogged; state schemes to deepen and straighten Irish rivers to drain wet farmland.",
   "d": [
-   "Gleys, which are waterlogged; state schemes to deepen and straighten English rivers to drain wet farmland.",
+   "Gleys, which are waterlogged; state schemes to widen and dam Irish rivers to store water for farmland.",
    "Podzols, which have an iron pan; state schemes to deepen and straighten Irish rivers to drain wet farmland.",
-   "Podzols, which have an iron pan; state schemes to deepen and straighten English rivers to drain wet farmland."
+   "Podzols, which have an iron pan; state schemes to widen and dam Irish rivers to store water for farmland."
   ]
  },
  "geo-option-geoecology-s3.19.2": {
@@ -84,9 +84,9 @@
   "q": "How do soil conservation and soil improvement methods differ?",
   "a": "Conservation protects existing soil; improvement goes further and upgrades poor soils or even creates soil.",
   "d": [
+   "Conservation protects existing soil; improvement goes further and only restores eroded topsoil.",
    "Conservation rebuilds lost soil; improvement goes further and upgrades poor soils or even creates soil.",
-   "Conservation protects existing soil; improvement goes further and restores eroded topsoil to its full depth.",
-   "Conservation rebuilds lost soil; improvement goes further and restores eroded topsoil to its full depth."
+   "Conservation rebuilds lost soil; improvement goes further and only restores eroded topsoil."
   ]
  },
  "geo-option-geoecology-s3.20.0": {
@@ -99,20 +99,20 @@
   ]
  },
  "geo-option-geoecology-s3.20.1": {
-  "q": "What does the EU Nitrates Directive (1991) limit per hectare, and what does it ban during a closed period?",
+  "q": "What does the EU Nitrates Directive (1991) limit per hectare, and what does it ban in winter?",
   "a": "The organic nitrogen spread per hectare, and spreading slurry during a closed winter period.",
   "d": [
+   "The organic nitrogen spread per hectare, and ploughing grassland during a closed winter period.",
    "The number of cattle kept per hectare, and spreading slurry during a closed winter period.",
-   "The organic nitrogen spread per hectare, and spreading slurry during a closed summer period.",
-   "The number of cattle kept per hectare, and spreading slurry during a closed summer period."
+   "The number of cattle kept per hectare, and ploughing grassland during a closed winter period."
   ]
  },
  "geo-option-geoecology-s3.20.b": {
   "q": "How do government schemes and EU rules each help protect soil from farming?",
   "a": "Schemes pay farmers to protect soil, and EU rules limit pollution from farming.",
   "d": [
-   "Schemes pay farmers to protect soil, and EU rules cap the size of farms.",
    "Schemes fine farmers who damage soil, and EU rules limit pollution from farming.",
+   "Schemes pay farmers to protect soil, and EU rules cap the size of farms.",
    "Schemes fine farmers who damage soil, and EU rules cap the size of farms."
   ]
  },
@@ -135,12 +135,12 @@
   ]
  },
  "geo-option-geoecology-s3.21.3": {
-  "q": "Poulnabrone, a Neolithic portal tomb, is evidence of early farming communities. How old is it?",
-  "a": "Over 5,000 years old.",
+  "q": "What is Poulnabrone, how old is it, and what is it evidence of?",
+  "a": "A Neolithic portal tomb over 5,000 years old, evidence of early farming communities.",
   "d": [
-   "About 2,000 years old.",
-   "About 800 years old.",
-   "About 300 years old."
+   "A Neolithic portal tomb about 2,000 years old, evidence of early Viking settlements.",
+   "An Iron Age ring fort over 5,000 years old, evidence of early Viking settlements.",
+   "An Iron Age ring fort about 2,000 years old, evidence of early farming communities."
   ]
  },
  "geo-option-geoecology-s3.21.4": {
@@ -153,12 +153,12 @@
   ]
  },
  "geo-option-geoecology-s3.21.5": {
-  "q": "Besides early farming, which other process acted on the Burren?",
+  "q": "Besides early farming, which natural process also acted on the Burren?",
   "a": "The Burren was also glaciated.",
   "d": [
    "The Burren was also volcanic.",
    "The Burren was also desertified.",
-   "The Burren was also ploughed flat."
+   "The Burren was also struck by a meteorite."
   ]
  },
  "geo-option-geoecology-s3.21.b": {
@@ -211,17 +211,17 @@
   "a": "Undergrazing, not overgrazing.",
   "d": [
    "Overgrazing, not undergrazing.",
-   "Overgrazing, not winterage.",
-   "Overgrazing, not scrub."
+   "Overgrazing and undergrazing equally.",
+   "Overgrazing, not undergrazing here."
   ]
  },
  "geo-option-geoecology-s3.22.b": {
-  "q": "On the Burren, grazing is part of the solution. What is the problem today?",
-  "a": "Too little grazing.",
+  "q": "On the Burren, what part does grazing play, and what is the problem today?",
+  "a": "Grazing is part of the solution, and the problem today is too little grazing.",
   "d": [
-   "Too much grazing.",
-   "Overgrazing by sheep.",
-   "Too many sheep."
+   "Grazing is part of the solution, and the problem today is too much grazing.",
+   "Grazing is the main cause of damage, and the problem today is too little grazing.",
+   "Grazing is the main cause of damage, and the problem today is too much grazing."
   ]
  }
 }

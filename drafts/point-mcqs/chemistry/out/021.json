@@ -4,8 +4,8 @@
   "a": "CO₂(g) ⇌ CO₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat.",
   "d": [
    "CO₂(g) ⇌ CO₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, more gas is absorbed and the drink stays fizzy.",
-   "O₂(g) ⇌ O₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat.",
-   "O₂(g) ⇌ O₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, more gas is absorbed and the drink stays fizzy."
+   "CO₂(g) ⇌ CO₂(s) is at equilibrium, with gas above the drink and solid CO₂ in it; once opened, the gas escapes and the drink goes flat.",
+   "CO₂(g) ⇌ CO₂(s) is at equilibrium, with gas above the drink and solid CO₂ in it; once opened, more gas is absorbed and the drink stays fizzy."
   ]
  },
  "chem18-s1.2.b": {
@@ -54,16 +54,16 @@
   ]
  },
  "chem18-s1.3.4": {
-  "q": "Starting from N₂ and H₂, the reactant curves fall and the NH₃ curve rises from zero on a concentration-time graph for N₂ + 3H₂ ⇌ 2NH₃. How do the curves change over time, and why?",
-  "a": "They change quickly at first, because the reactants are most concentrated then.",
+  "q": "On a concentration-time graph for N₂ + 3H₂ ⇌ 2NH₃ starting from N₂ and H₂, how do the curves behave, and why?",
+  "a": "The reactant curves fall and the NH₃ curve rises from zero, each changing quickly at first because the reactants are most concentrated then.",
   "d": [
-   "They change slowly at first, because the reactants are least concentrated then.",
-   "They change at a steady rate throughout, because the reactants are at equilibrium then.",
-   "They change quickly at first, because the products are most concentrated then."
+   "The reactant curves fall and the NH₃ curve rises from zero, each changing slowly at first because the reactants are least concentrated then.",
+   "The reactant curves rise and the NH₃ curve falls to zero, each changing quickly at first because the reactants are most concentrated then.",
+   "The reactant curves rise and the NH₃ curve falls to zero, each changing slowly at first because the reactants are least concentrated then."
   ]
  },
  "chem18-s1.3.6": {
-  "q": "On a rate-time graph for a reversible reaction starting from reactants only, how do the forward-rate and reverse-rate curves behave?",
+  "q": "On a rate-time graph for a reversible reaction, how do the forward-rate and reverse-rate curves behave?",
   "a": "The forward-rate curve falls and the reverse-rate curve rises from zero until they meet, then continue as one horizontal line at equilibrium.",
   "d": [
    "The forward-rate curve falls and the reverse-rate curve rises from zero until they meet, then both drop to zero at equilibrium.",
@@ -72,12 +72,12 @@
   ]
  },
  "chem18-s1.3.b": {
-  "q": "Is equilibrium reached instantly? If not, how do the forward and reverse rates move on the way there?",
-  "a": "The two rates start far apart and move towards each other until they meet.",
+  "q": "Is equilibrium reached instantly, and how do the forward and reverse rates behave on the way there?",
+  "a": "No: the two rates start far apart and move towards each other until they meet.",
   "d": [
-   "The two rates start far apart and move away from each other until the reactants run out.",
-   "The two rates start far apart and stay apart at fixed values.",
-   "The two rates start far apart and move towards each other, then stop short of meeting."
+   "No: the two rates start far apart and move away from each other until the reactants run out.",
+   "No: the two rates start equal and move away from each other until the reactants run out.",
+   "No: the two rates start equal and stay equal while the reactants are used up."
   ]
  },
  "chem18-s1.4.0": {
@@ -138,9 +138,9 @@
   "q": "What is Kc for esterification, CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, and is water included?",
   "a": "Kc = [CH₃COOC₂H₅][H₂O] ÷ [CH₃COOH][C₂H₅OH]; water is included because it is a product, not the solvent.",
   "d": [
-   "Kc = [CH₃COOC₂H₅] ÷ [CH₃COOH][C₂H₅OH]; water is left out because it is a liquid, not a dissolved substance.",
+   "Kc = [CH₃COOC₂H₅] ÷ [CH₃COOH][C₂H₅OH]; water is left out because it is the solvent, not a product.",
    "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅][H₂O]; water is included because it is a product, not the solvent.",
-   "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅]; water is left out because it is a liquid, not a dissolved substance."
+   "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅]; water is left out because it is the solvent, not a product."
   ]
  },
  "chem18-s1.4.7": {
@@ -153,12 +153,12 @@
   ]
  },
  "chem18-s1.4.b": {
-  "q": "For a given reaction at a given temperature, equilibrium concentrations always fit one fixed pattern. What is that pattern called?",
-  "a": "That pattern is a number, the equilibrium constant Kc.",
+  "q": "For a given reaction at a given temperature, how do equilibrium concentrations behave, and what is that pattern called?",
+  "a": "They always fit one fixed pattern, and that pattern is a number, the equilibrium constant Kc.",
   "d": [
-   "That pattern is a number, the rate constant k.",
-   "That pattern is a number, the reaction quotient Q.",
-   "That pattern is a number, the enthalpy change ΔH."
+   "They always fit one fixed pattern, and that pattern is a number, the rate constant k.",
+   "They depend on the starting amounts of each substance, and that variation is a number, the equilibrium constant Kc.",
+   "They depend on the starting amounts of each substance, and that variation is a number, the rate constant k."
   ]
  },
  "chem18-s1.5.0": {
@@ -167,7 +167,7 @@
   "d": [
    "Substitute mol for each concentration in the Kc expression and cancel.",
    "Substitute g L⁻¹ for each concentration in the Kc expression and cancel.",
-   "Substitute mol L⁻¹ for each concentration in the Kc expression and add the powers."
+   "Substitute s⁻¹ for each concentration in the Kc expression and cancel."
   ]
  },
  "chem18-s1.5.1": {
@@ -176,43 +176,43 @@
   "d": [
    "When the total of the powers is greater on top than on the bottom, the units cancel.",
    "When the total of the powers is smaller on top than on the bottom, the units cancel.",
-   "When the total of the powers is one more on top than on the bottom, the units cancel."
+   "When the same number of different formulas is on top and bottom, the units cancel."
   ]
  },
  "chem18-s1.5.2": {
   "q": "What are the units of Kc for N₂ + 3H₂ ⇌ 2NH₃, and why?",
   "a": "L² mol⁻², because there are fewer powers on top than on the bottom.",
   "d": [
-   "mol² L⁻², because there are more powers on top than on the bottom.",
-   "Kc has no units, because the same number of powers is on top and bottom.",
-   "mol L⁻¹, because there is one more power on top than on the bottom."
+   "L² mol⁻², because there are more powers on top than on the bottom.",
+   "mol² L⁻², because there are fewer powers on top than on the bottom.",
+   "mol² L⁻², because there are more powers on top than on the bottom."
   ]
  },
  "chem18-s1.5.3": {
   "q": "What are the units of Kc for PCl₅ ⇌ PCl₃ + Cl₂, and how do they come out?",
   "a": "mol L⁻¹, from (mol L⁻¹)² ÷ (mol L⁻¹).",
   "d": [
-   "L mol⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)².",
-   "mol² L⁻², from (mol L⁻¹)⁴ ÷ (mol L⁻¹)².",
-   "No units, from (mol L⁻¹)² ÷ (mol L⁻¹)²."
+   "mol L⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)².",
+   "L mol⁻¹, from (mol L⁻¹)² ÷ (mol L⁻¹).",
+   "L mol⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)²."
   ]
  },
  "chem18-s1.5.b": {
   "q": "Why does whether Kc has units depend on the reaction?",
   "a": "Kc is a ratio of concentrations, so it depends on how many concentrations are on top and on the bottom.",
   "d": [
+   "Kc is a ratio of concentrations, so it depends on the volume of the container in which the equilibrium forms.",
    "Kc is a ratio of rates, so it depends on how many rates are on top and on the bottom.",
-   "Kc is a ratio of concentrations, so it depends on whether the forward reaction is endothermic.",
-   "Kc is a ratio of rates, so it depends on whether the forward reaction is endothermic."
+   "Kc is a ratio of rates, so it depends on the volume of the container in which the equilibrium forms."
   ]
  },
  "chem18-s1.6.0": {
   "q": "Which factor changes the value of Kc, and what must a value of Kc be quoted with?",
   "a": "Only temperature changes Kc, so a value of Kc must always be quoted with its temperature.",
   "d": [
+   "Only temperature changes Kc, so a value of Kc must always be quoted with its pressure.",
    "Only concentration changes Kc, so a value of Kc must always be quoted with its temperature.",
-   "Only pressure changes Kc, so a value of Kc must always be quoted with its pressure.",
-   "Only a catalyst changes Kc, so a value of Kc must always be quoted with the catalyst used."
+   "Only concentration changes Kc, so a value of Kc must always be quoted with its pressure."
   ]
  },
  "chem18-s1.6.1": {

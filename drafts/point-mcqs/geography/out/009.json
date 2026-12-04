@@ -1,11 +1,11 @@
 {
  "geo-option-atmosphere-ocean-s2.1.1": {
-  "q": "When water evaporates, what form of energy is stored in the vapour, which later powers storms when it condenses?",
-  "a": "Latent heat (hidden heat).",
+  "q": "What happens to the energy used to evaporate water, and what does it later power?",
+  "a": "It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour condenses.",
   "d": [
-   "Sensible heat (felt heat).",
-   "Kinetic energy (movement).",
-   "Radiant energy (radiation)."
+   "It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour evaporates.",
+   "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour condenses.",
+   "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour evaporates."
   ]
  },
  "geo-option-atmosphere-ocean-s2.9.0": {
@@ -18,12 +18,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s2.9.1": {
-  "q": "On about 21 March and 23 September (the equinoxes) and about 21 June (the June solstice), where is the sun overhead?",
-  "a": "At the equator at the equinoxes and at the Tropic of Cancer at the June solstice.",
+  "q": "Where is the sun overhead at the equinoxes and at the June solstice, and on roughly what dates?",
+  "a": "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Cancer at the June solstice (about 21 June).",
   "d": [
-   "At the equator at the equinoxes and at the Tropic of Capricorn at the June solstice.",
-   "At the Tropic of Capricorn at the equinoxes and at the Tropic of Cancer at the June solstice.",
-   "At the Tropic of Capricorn at the equinoxes and at the Tropic of Capricorn at the June solstice."
+   "Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Cancer at the June solstice (about 21 June).",
+   "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Capricorn at the June solstice (about 21 June).",
+   "Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Capricorn at the June solstice (about 21 June)."
   ]
  },
  "geo-option-atmosphere-ocean-s2.13.0": {
@@ -57,9 +57,9 @@
   "q": "In the Ferrel cell (30-60°), which surface winds carry warm air poleward, and where do they meet cold polar air?",
   "a": "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
   "d": [
-   "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 45°.",
+   "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 30°.",
    "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
-   "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 45°."
+   "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 30°."
   ]
  },
  "geo-option-atmosphere-ocean-s2.21.1": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.0.0": {
-  "q": "What happens to the total amount of water on earth in the hydrological cycle, and why?",
-  "a": "It stays the same, because nothing enters or leaves and water only moves between stores.",
+  "q": "Why is the hydrological cycle called a closed system, and what happens to the total water on earth?",
+  "a": "Nothing enters or leaves, so the total amount of water stays the same and water only moves between stores.",
   "d": [
-   "It slowly falls, because water leaves the earth into space and only moves between stores.",
-   "It slowly rises, because water enters the earth from space and only moves between stores.",
-   "It changes unpredictably, because water enters and leaves the earth at random."
+   "Nothing enters or leaves, so the total amount of water slowly falls and water only moves between stores.",
+   "Water enters from space but never leaves, so the total amount of water stays the same and water only moves between stores.",
+   "Water enters from space but never leaves, so the total amount of water slowly rises and water only moves between stores."
   ]
  },
  "geo-option-atmosphere-ocean-s3.0.1": {
@@ -156,9 +156,9 @@
   "q": "What is advection, and why can rain fall far from where the water evaporated?",
   "a": "Wind carries water vapour horizontally from sea to land, so rain can fall far from where the water evaporated.",
   "d": [
+   "Wind carries water vapour vertically from sea to land, so rain can fall far from where the water evaporated.",
    "Wind carries liquid water horizontally from sea to land, so rain can fall far from where the water evaporated.",
-   "Ocean currents carry water vapour horizontally from sea to land, so rain can fall far from where the water evaporated.",
-   "Wind carries water vapour horizontally from land to sea, so rain can fall far from where the water evaporated."
+   "Wind carries liquid water vertically from sea to land, so rain can fall far from where the water evaporated."
   ]
  },
  "geo-option-atmosphere-ocean-s3.3.0": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.3.1": {
-  "q": "Over the oceans, where evaporation exceeds rainfall, how is the surplus carried over land, and how does it return to the sea?",
-  "a": "Wind carries it over land, and it returns to the sea through rivers and groundwater.",
+  "q": "Over the oceans, how do evaporation and rainfall compare, and how does the surplus get carried over land and back to the sea?",
+  "a": "Evaporation exceeds rainfall, so the surplus is carried over land by wind and returns to the sea through rivers and groundwater.",
   "d": [
-   "Ocean currents carry it over land, and it returns to the sea through rivers and groundwater.",
-   "Wind carries it over land, and it returns to the sea through tides and waves.",
-   "Ocean currents carry it over land, and it returns to the sea through tides and waves."
+   "Evaporation exceeds rainfall, so the surplus is carried over land by ocean currents and returns to the sea through tides and waves.",
+   "Rainfall exceeds evaporation, so the surplus is carried over land by wind and returns to the sea through tides and waves.",
+   "Rainfall exceeds evaporation, so the surplus is carried over land by ocean currents and returns to the sea through rivers and groundwater."
   ]
  },
  "geo-option-atmosphere-ocean-s3.4.0": {
@@ -193,8 +193,8 @@
   "a": "The atmosphere's water is recycled quickly, while ocean water changes slowly.",
   "d": [
    "The atmosphere's water is recycled slowly, while ocean water changes quickly.",
-   "The atmosphere's water and ocean water are both recycled quickly, at about the same speed.",
-   "The atmosphere's water is recycled slowly, and ocean water is recycled at about the same speed."
+   "The atmosphere's water is recycled quickly, while ocean water changes quickly.",
+   "The atmosphere's water is recycled slowly, while ocean water changes slowly."
   ]
  },
  "geo-option-atmosphere-ocean-s3.4.b": {
@@ -202,17 +202,17 @@
   "a": "How long a water molecule stays in a store before moving on, and it differs enormously between stores.",
   "d": [
    "How long a water molecule stays in a store before moving on, and it is much the same between stores.",
-   "How much water a store holds at any one time, and it differs enormously between stores.",
-   "How much water a store holds at any one time, and it is much the same between stores."
+   "How fast a water molecule moves between stores, and it differs enormously between stores.",
+   "How fast a water molecule moves between stores, and it is much the same between stores."
   ]
  },
  "geo-option-atmosphere-ocean-s3.5.0": {
   "q": "Over the subtropical oceans, how do evaporation and precipitation compare, and what does this help explain?",
   "a": "Evaporation exceeds precipitation, helping explain high salinity, because water leaves but the salt stays.",
   "d": [
-   "Precipitation exceeds evaporation, helping explain low salinity, because rain dilutes the salt.",
-   "Evaporation equals precipitation, helping explain no change in salinity, because water leaves and returns.",
-   "Evaporation exceeds precipitation, helping explain low salinity, because rivers dilute the sea."
+   "Evaporation exceeds precipitation, helping explain low salinity, because water leaves but the salt stays.",
+   "Precipitation exceeds evaporation, helping explain high salinity, because water arrives and the salt stays.",
+   "Precipitation exceeds evaporation, helping explain low salinity, because water arrives and the salt stays."
   ]
  },
  "geo-option-atmosphere-ocean-s3.5.1": {

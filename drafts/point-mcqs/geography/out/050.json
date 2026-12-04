@@ -3,18 +3,18 @@
   "q": "What does sandstone look like in a photo, and why is it layered?",
   "a": "Gritty grains, often reddish or buff, and layered, because it is made of cemented sand laid down in beds.",
   "d": [
-   "Pale grey, and layered, because it is made of crushed shells laid down in beds.",
+   "Gritty grains, often reddish or buff, and layered, because it is made of crushed shells laid down in beds.",
    "Smooth fine grains, often dark grey or black, and layered, because it is made of cemented sand laid down in beds.",
-   "Dark and fine-grained, and layered, because it cooled quickly at the surface."
+   "Smooth fine grains, often dark grey or black, and layered, because it is made of crushed shells laid down in beds."
   ]
  },
  "geo-rocks-weathering-s1.15.3": {
   "q": "What does limestone look like in a photo, and why may it show fossils?",
   "a": "Pale grey, and it may show fossils, because it is made from shells and skeletons.",
   "d": [
-   "Dark grey, and it may show fossils, because it is made from shells and skeletons.",
    "Pale grey, and it may show fossils, because it is made from cemented sand grains.",
-   "Pale grey, and it may show fossils, because it cooled from molten rock."
+   "Dark and fine-grained, and it may show fossils, because it is made from shells and skeletons.",
+   "Dark and fine-grained, and it may show fossils, because it is made from cemented sand grains."
   ]
  },
  "geo-rocks-weathering-s3.0.3": {
@@ -49,17 +49,17 @@
   "a": "It freezes and expands by about 9%, which widens the crack.",
   "d": [
    "It freezes and expands by about 90%, which widens the crack.",
-   "It freezes and expands by about 9%, which seals the crack.",
-   "It freezes and expands by about 90%, which seals the crack."
+   "It freezes and contracts by about 9%, which narrows the crack.",
+   "It freezes and contracts by about 90%, which narrows the crack."
   ]
  },
  "geo-rocks-weathering-s3.1.2": {
-  "q": "In freeze-thaw action, what does the water do when the ice thaws by day?",
-  "a": "It seeps deeper into the crack.",
+  "q": "In freeze-thaw action, what happens to the ice by day, and where does the water go?",
+  "a": "The ice thaws, and the water seeps deeper into the crack.",
   "d": [
-   "It drains out of the crack.",
-   "It evaporates from the crack.",
-   "It pools on the rock surface."
+   "The ice thaws, and the water drains out of the crack.",
+   "The ice thaws, and the water evaporates from the crack.",
+   "The ice thaws, and the water pools on the rock surface."
   ]
  },
  "geo-rocks-weathering-s3.1.3": {
@@ -120,9 +120,9 @@
   "q": "Once stress builds up in exfoliation, what happens to the outer rock, and what is left?",
   "a": "Curved outer sheets peel off like the layers of an onion, leaving rounded boulders.",
   "d": [
-   "Curved outer sheets peel off like the layers of an onion, leaving flat-topped blocks.",
-   "Angular outer fragments split off like the pieces of a jigsaw, leaving jagged peaks.",
-   "Angular outer fragments split off like the pieces of a jigsaw, leaving flat-topped blocks."
+   "Curved outer sheets peel off like the layers of an onion, leaving jagged peaks.",
+   "Angular outer fragments split off like the pieces of a jigsaw, leaving rounded boulders.",
+   "Angular outer fragments split off like the pieces of a jigsaw, leaving jagged peaks."
   ]
  },
  "geo-rocks-weathering-s3.2.4": {
@@ -135,21 +135,21 @@
   ]
  },
  "geo-rocks-weathering-s3.2.b": {
-  "q": "What type of weathering are exfoliation and granular disintegration, and what is the process driven by daily temperature change called?",
+  "q": "What type of weathering are exfoliation and granular disintegration, and what is the heating and cooling process called?",
   "a": "Physical weathering driven by heating and cooling between hot days and cold nights, called insolation.",
   "d": [
-   "Chemical weathering driven by heating and cooling between hot days and cold nights, called insolation.",
    "Physical weathering driven by freezing and thawing between cold nights and warm days, called frost shattering.",
+   "Chemical weathering driven by heating and cooling between hot days and cold nights, called insolation.",
    "Chemical weathering driven by freezing and thawing between cold nights and warm days, called frost shattering."
   ]
  },
  "geo-rocks-weathering-s3.5.0": {
-  "q": "How does the chemical weathering that dissolves limestone begin: what does rainwater absorb, and what weak acid does it form?",
+  "q": "How does carbonation begin: what does rainwater absorb, and what weak acid does it form?",
   "a": "Rainwater absorbs carbon dioxide from the air and soil to form weak carbonic acid.",
   "d": [
-   "Rainwater absorbs sulphur dioxide from the air and soil to form weak sulphuric acid.",
-   "Rainwater absorbs nitrogen dioxide from the air and soil to form weak nitric acid.",
-   "Rainwater absorbs hydrogen chloride from the air and soil to form weak hydrochloric acid."
+   "Rainwater absorbs carbon dioxide from the air and soil to form weak sulphuric acid.",
+   "Rainwater absorbs oxygen from the air and soil to form weak carbonic acid.",
+   "Rainwater absorbs oxygen from the air and soil to form weak sulphuric acid."
   ]
  },
  "geo-rocks-weathering-s3.5.1": {
@@ -162,12 +162,12 @@
   ]
  },
  "geo-rocks-weathering-s3.5.2": {
-  "q": "What is the word equation for the reaction that dissolves limestone in rainwater?",
+  "q": "What is the word equation for the carbonation of limestone?",
   "a": "Calcium carbonate + water + carbon dioxide gives calcium bicarbonate.",
   "d": [
-   "Calcium carbonate + water + sulphur dioxide gives calcium sulphate.",
-   "Calcium carbonate + water + nitrogen dioxide gives calcium nitrate.",
-   "Calcium carbonate + water + hydrogen chloride gives calcium chloride."
+   "Calcium carbonate + water + oxygen gives calcium bicarbonate.",
+   "Calcium carbonate + water + carbon dioxide gives calcium oxide.",
+   "Calcium carbonate + water + oxygen gives calcium oxide."
   ]
  },
  "geo-rocks-weathering-s3.5.3": {
@@ -180,7 +180,7 @@
   ]
  },
  "geo-rocks-weathering-s3.5.b": {
-  "q": "What type of weathering acts on limestone, and where in the rock does it work?",
+  "q": "What type of weathering is carbonation of limestone, and where in the rock does it work?",
   "a": "Chemical weathering that dissolves limestone and works along joints and bedding planes.",
   "d": [
    "Chemical weathering that dissolves limestone and works along the surface grains of the rock.",
@@ -189,12 +189,12 @@
   ]
  },
  "geo-rocks-weathering-s3.6.b": {
-  "q": "What do hydrolysis, oxidation, hydration and solution have in common?",
+  "q": "What do hydrolysis, oxidation, hydration and solution have in common, and why are they chemical weathering?",
   "a": "Each works on different minerals and changes or dissolves the mineral, so each is chemical weathering.",
   "d": [
    "Each works on the same mineral and changes or dissolves the mineral, so each is chemical weathering.",
-   "Each works on different minerals and breaks the mineral into pieces, so each is physical weathering.",
-   "Each works on the same mineral and breaks the mineral into pieces, so each is physical weathering."
+   "Each works on different minerals and only breaks the mineral into pieces, so each is physical weathering.",
+   "Each works on the same mineral and only breaks the mineral into pieces, so each is physical weathering."
   ]
  },
  "geo-rocks-weathering-s3.7.2": {
@@ -211,8 +211,8 @@
   "a": "As a trigger through expansion and contraction, and as a control on chemical reaction rates; the temperature pattern of the place decides the type.",
   "d": [
    "As a trigger through expansion and contraction, and as a control on chemical reaction rates; the height of the place above sea level decides the type.",
-   "As a trigger through freezing and thawing, and as a control on chemical reaction rates; the temperature pattern of the place decides the type.",
-   "As a trigger through freezing and thawing, and as a control on chemical reaction rates; the height of the place above sea level decides the type."
+   "As a trigger through expansion and contraction, and as a control on the speed of erosion; the temperature pattern of the place decides the type.",
+   "As a trigger through expansion and contraction, and as a control on the speed of erosion; the height of the place above sea level decides the type."
   ]
  },
  "geo-rocks-weathering-s4.0.0": {

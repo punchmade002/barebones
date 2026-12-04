@@ -21,9 +21,9 @@
   "q": "Which foods are listed as sources of fat?",
   "a": "Butter, oils, fatty meat, nuts, cheese and oily fish.",
   "d": [
-   "Butter, oils, fatty meat, nuts, cheese and potatoes.",
    "Butter, oils, fatty meat, nuts, cheese and white fish.",
-   "Butter, oils, fatty meat, nuts, cheese and wholemeal bread."
+   "Butter, oils, lean meat, nuts, cheese and oily fish.",
+   "Butter, oils, lean meat, nuts, cheese and white fish."
   ]
  },
  "hom-energy-nutrition-s3.5.b": {
@@ -48,9 +48,9 @@
   "q": "Is surplus protein stored in the body, and what happens to it?",
   "a": "It is not stored as protein; it is broken down and used for energy or converted to fat.",
   "d": [
+   "It is not stored as protein; it is broken down and used for energy or converted to carbohydrate.",
    "It is stored as protein; it is broken down later and used for energy or converted to fat.",
-   "It is not stored as protein; it is excreted unchanged in the urine, as the body has no use for it.",
-   "It is stored as protein; it is excreted unchanged in the urine, as the body has no use for it."
+   "It is stored as protein; it is broken down later and used for energy or converted to carbohydrate."
   ]
  },
  "hom-energy-nutrition-s3.6.2": {
@@ -63,7 +63,7 @@
   ]
  },
  "hom-energy-nutrition-s3.6.4": {
-  "q": "How does the energy per gram of protein compare with that of other energy nutrients, and how much protein is eaten in a healthy diet?",
+  "q": "Why is protein not a major energy source in a healthy diet, and how does its energy per gram compare?",
   "a": "Its value per gram is close to that of carbohydrate, but it is eaten in smaller amounts.",
   "d": [
    "Its value per gram is close to that of carbohydrate, but it is eaten in larger amounts.",
@@ -84,9 +84,9 @@
   "q": "What is energy density, and which foods are the most energy-dense?",
   "a": "Energy per gram of a food; foods rich in fat and sugar are the most energy-dense.",
   "d": [
+   "Energy per gram of a food; foods rich in fibre and water are the most energy-dense.",
    "Energy per portion of a food; foods rich in fat and sugar are the most energy-dense.",
-   "Energy per gram of a food; wholegrain foods and fruit are the most energy-dense.",
-   "Energy per portion of a food; wholegrain foods and fruit are the most energy-dense."
+   "Energy per portion of a food; foods rich in fibre and water are the most energy-dense."
   ]
  },
  "hom-energy-nutrition-s3.7.1": {
@@ -120,9 +120,9 @@
   "q": "What two things decide how much a nutrient contributes to the energy in a diet?",
   "a": "How much of it is eaten and how much energy each gram of the food carries.",
   "d": [
-   "How much of it is eaten and how much fibre each gram of the food holds.",
+   "How much of it is eaten and how much water each gram of the food holds.",
    "How much of it is stored in the body and how much energy each gram of the food carries.",
-   "How much of it is stored in the body and how much fibre each gram of the food holds."
+   "How much of it is stored in the body and how much water each gram of the food holds."
   ]
  },
  "hom-energy-nutrition-s5.1.6": {
@@ -139,8 +139,8 @@
   "a": "A wax coating makes the board waterproof, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
   "d": [
    "A wax coating makes the board waterproof, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled.",
-   "A wax coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
-   "A wax coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled."
+   "A plastic coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
+   "A plastic coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled."
   ]
  },
  "hom-food-additives-s2.0.b": {
@@ -156,36 +156,36 @@
   "q": "Why must packaging be strong and durable?",
   "a": "So it survives handling and transport and the food arrives undamaged.",
   "d": [
-   "So it survives heating in the pack and the food stays fresh for longer.",
-   "So it survives being stacked and the food stays fresh for longer.",
-   "So it survives being opened and the food stays hot for longer."
+   "So it survives handling and transport and the food stays fresh for longer.",
+   "So it survives heating in the pack and the food arrives undamaged.",
+   "So it survives heating in the pack and the food stays fresh for longer."
   ]
  },
  "hom-food-additives-s2.1.1": {
-  "q": "What must a pack be to keep the food in good condition, and what does this stop happening to the food?",
+  "q": "What barrier property must a pack have, and what does it stop happening to the food?",
   "a": "It must be airtight or moisture- and vapour-proof, so the food does not dry out, go soft or spoil.",
   "d": [
-   "It must be heat-resistant or shock-absorbing, so the food does not melt, crack or lose colour.",
-   "It must be transparent or resealable, so the food does not melt, crack or lose colour.",
-   "It must be strong and stackable, so the food does not dry out, go soft or spoil."
+   "It must be airtight or moisture- and vapour-proof, so the food does not melt, crack or lose colour.",
+   "It must be heat-resistant or shock-absorbing, so the food does not dry out, go soft or spoil.",
+   "It must be heat-resistant or shock-absorbing, so the food does not melt, crack or lose colour."
   ]
  },
  "hom-food-additives-s2.1.2": {
-  "q": "What must packaging not do to the food, and what quality should it have as a result?",
+  "q": "What must packaging not do to the food, and what smell quality follows from this?",
   "a": "It must be hygienic and safe, and must not react with or taint the food, so it should be odourless.",
   "d": [
-   "It must be hygienic and safe, and must not absorb or soften the food, so it should be transparent.",
-   "It must be hygienic and safe, and must not melt or warp the food, so it should be heat-resistant.",
-   "It must be hygienic and safe, and must not stain or colour the food, so it should be opaque."
+   "It must be hygienic and safe, and must not react with or taint the food, so it should be transparent.",
+   "It must be hygienic and safe, and must not absorb or soften the food, so it should be odourless.",
+   "It must be hygienic and safe, and must not absorb or soften the food, so it should be transparent."
   ]
  },
  "hom-food-additives-s2.1.3": {
-  "q": "A pack should be easy to open and, where needed, easy to reseal. How does that help the consumer?",
-  "a": "It lets the consumer use it a little at a time.",
+  "q": "What opening feature should a pack have, and how does that help the consumer?",
+  "a": "It should be easy to open and, where needed, easy to reseal, so the consumer can use it a little at a time.",
   "d": [
-   "It lets the consumer use it all at once.",
-   "It lets the consumer carry it home more easily.",
-   "It lets the consumer see the food inside it."
+   "It should be easy to open and, where needed, easy to reseal, so the consumer can carry it home more easily.",
+   "It should be easy to open and, where needed, easy to recycle, so the consumer can use it a little at a time.",
+   "It should be easy to open and, where needed, easy to recycle, so the consumer can carry it home more easily."
   ]
  },
  "hom-food-additives-s2.1.4": {
@@ -198,7 +198,7 @@
   ]
  },
  "hom-food-additives-s2.1.5": {
-  "q": "What must a pack withstand, and what must its surface allow?",
+  "q": "When must a pack be heat resistant, and why must it be printable?",
   "a": "It should be heat resistant where the food is heated in the pack, and printable so that labels can be applied.",
   "d": [
    "It should be heat resistant where the food is heated in the pack, and recyclable so that it can be reused.",
@@ -210,13 +210,13 @@
   "q": "What appeal quality and what cost quality should a pack have?",
   "a": "It should be attractive to the consumer and economical to produce.",
   "d": [
-   "It should be attractive to the consumer and easy to produce.",
-   "It should be strong and durable to the consumer and economical to produce.",
-   "It should be strong and durable to the consumer and easy to produce."
+   "It should be attractive to the consumer and costly to produce.",
+   "It should be plain and neutral to the consumer and economical to produce.",
+   "It should be plain and neutral to the consumer and costly to produce."
   ]
  },
  "hom-food-additives-s2.1.b": {
-  "q": "For whom does a pack have to do a job, and what decides which of its qualities matter most?",
+  "q": "What does a pack have to do, and what decides which of its qualities matter most?",
   "a": "It has to do a job for the food inside it, and which qualities matter most depends on the food.",
   "d": [
    "It has to do a job for the food inside it, and which qualities matter most depends on the brand.",

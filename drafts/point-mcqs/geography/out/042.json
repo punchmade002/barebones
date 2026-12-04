@@ -21,9 +21,9 @@
   "q": "How have the size and living arrangements of Irish households changed, and why?",
   "a": "Households are smaller and more people live alone, for example because families are smaller and people live longer.",
   "d": [
-   "Households are larger and fewer people live alone, for example because families are larger and people die younger.",
-   "Households are larger and more people live alone, for example because families are larger and people live longer.",
-   "Households are smaller and fewer people live alone, for example because families are smaller and people die younger."
+   "Households are smaller and more people live alone, for example because people marry younger and life expectancy is falling.",
+   "Households are larger and fewer people live alone, for example because families are smaller and people live longer.",
+   "Households are larger and fewer people live alone, for example because people marry younger and life expectancy is falling."
   ]
  },
  "geo-population-migration-s1.45.1": {
@@ -72,12 +72,12 @@
   ]
  },
  "geo-population-migration-s2.2.0": {
-  "q": "Besides desertification, drought, overgrazing and fuelwood cutting, which factor cuts what the land of the Sahel can support?",
-  "a": "The shrinking of Lake Chad.",
+  "q": "Which factors cut what the land of the Sahel can support?",
+  "a": "Desertification, drought, overgrazing, fuelwood cutting and the shrinking of Lake Chad.",
   "d": [
-   "The spread of the Green Revolution.",
-   "The rise of high-yield seeds.",
-   "The growth of river flooding."
+   "Desertification, drought, overgrazing, deep mining and the growth of Lake Chad.",
+   "Desertification, heavy flooding, overgrazing, fuelwood cutting and the growth of Lake Chad.",
+   "Desertification, heavy flooding, overgrazing, deep mining and the shrinking of Lake Chad."
   ]
  },
  "geo-population-migration-s2.2.1": {
@@ -102,9 +102,9 @@
   "q": "What happens to the same population where its resources are not developed, are degraded or shrink?",
   "a": "It becomes too many, because the number its resources can support has fallen.",
   "d": [
-   "It becomes too few, because its resources go unused for lack of people to develop them.",
-   "It reaches the optimum, because its resources are fully developed and can support it.",
-   "It reaches the optimum, because its resources go unused for lack of people to develop them."
+   "It becomes too few, because the number its resources can support has risen.",
+   "It reaches the optimum, because the number its resources can support has risen.",
+   "It keeps the same balance, because the number its resources can support has not changed."
   ]
  },
  "geo-population-migration-s2.4.0": {
@@ -129,36 +129,36 @@
   "q": "Which social and cultural factors raise family size and so population growth against resources?",
   "a": "Religion and attitudes to contraception, the status and education of women, early marriage, preference for sons, children as farm labour and old-age security, and the prestige of large families.",
   "d": [
-   "Religion and attitudes to contraception, the status and education of women, late marriage, preference for sons, children as farm labour and old-age security, and the prestige of large families.",
-   "Religion and attitudes to contraception, the status and paid work of women, early marriage, preference for sons, children as farm labour and old-age security, and the prestige of large families.",
-   "Religion and attitudes to contraception, the status and education of women, early marriage, preference for sons, children as farm labour and old-age security, and the cost of raising children."
+   "Religion and attitudes to contraception, the status and education of women, early marriage, preference for daughters, children as farm labour and old-age security, and the prestige of small families.",
+   "Religion and attitudes to contraception, the status and education of women, late marriage, preference for sons, children as farm labour and old-age security, and the prestige of small families.",
+   "Religion and attitudes to contraception, the status and education of women, late marriage, preference for daughters, children as farm labour and old-age security, and the prestige of large families."
   ]
  },
  "geo-population-migration-s2.7.0": {
-  "q": "Because women in Niger start having children young, how many children do they have over their lives, and why?",
-  "a": "More, because they have more years of childbearing.",
+  "q": "Why does the common early marriage of girls in Niger raise fertility?",
+  "a": "Women start having children young and have more of them over their lives.",
   "d": [
-   "Fewer, because they have fewer years of childbearing.",
-   "The same, because couples widely use contraception in Niger.",
-   "Fewer, because they marry into small families."
+   "Women start having children young and have fewer of them over their lives.",
+   "Women start having children late and have more of them over their lives.",
+   "Women start having children late and have fewer of them over their lives."
   ]
  },
  "geo-population-migration-s2.7.1": {
   "q": "What effect does Niger's low female literacy have on women?",
   "a": "It limits women's choices and their use of family planning.",
   "d": [
-   "It limits women's choices but not their use of family planning.",
-   "It widens women's choices and their use of family planning.",
-   "It has no effect on women's choices or family planning."
+   "It limits women's choices but raises their use of family planning.",
+   "It widens women's choices but limits their use of family planning.",
+   "It widens women's choices and raises their use of family planning."
   ]
  },
  "geo-population-migration-s2.7.2": {
   "q": "What cultural reason makes people in Niger want many children?",
   "a": "Large families carry prestige, so having many children raises a family's standing.",
   "d": [
-   "Schooling carries prestige, so having many years of schooling raises a family's standing.",
-   "Land carries prestige, so owning much land raises a family's standing.",
-   "Early marriage carries prestige, so marrying young raises a family's standing."
+   "Small families carry prestige, so having few children raises a family's standing.",
+   "Large families carry stigma, so having many children lowers a family's standing.",
+   "Small families carry stigma, so having few children lowers a family's standing."
   ]
  },
  "geo-population-migration-s2.7.3": {
@@ -201,9 +201,9 @@
   "q": "Why do low-income countries have high birth rates?",
   "a": "Children are economic assets, infant mortality is high so parents have extra children, and there are no pensions, so children support parents in old age.",
   "d": [
-   "Children are economic assets, infant mortality is high so parents have extra children, and there are generous pensions, so children are not needed in old age.",
-   "Children are economic assets, infant mortality is low so parents have fewer children, and there are no pensions, so children support parents in old age.",
-   "Children are a cost to the family, infant mortality is high so parents have extra children, and there are no pensions, so children support parents in old age."
+   "Children are economic assets, contraception is banned so parents have extra children, and there are no schools, so children care for parents in old age.",
+   "Children are status symbols, infant mortality is high so parents have extra children, and there are no schools, so children care for parents in old age.",
+   "Children are status symbols, contraception is banned so parents have extra children, and there are no pensions, so children support parents in old age."
   ]
  },
  "geo-population-migration-s2.10.2": {

@@ -39,27 +39,27 @@
   "q": "What do universities supply that helps keep high-technology firms in a host country?",
   "a": "Universities supply the graduates that keep high-technology firms in place.",
   "d": [
-   "Universities supply the research funding that keeps high-technology firms in place.",
-   "Universities supply the government grants that keep high-technology firms in place.",
-   "Universities supply the patents that keep high-technology firms in place."
+   "Universities supply the tax relief that keeps high-technology firms in place.",
+   "Universities supply the unskilled workers that keep high-technology firms in place.",
+   "Universities supply the cheaper land that keeps high-technology firms in place."
   ]
  },
  "geo-economic-activities-s2.29.0": {
   "q": "In a map or photograph answer on location, what do you name first and what evidence do you give?",
-  "a": "Name the factor, then give a grid reference or the photograph's location in accepted notation.",
+  "a": "Name the factor, then give evidence from the map or photograph: a grid reference, or the photograph's location in accepted notation.",
   "d": [
-   "Name the factor, then give a distance in kilometres or the photograph's direction in compass points.",
-   "Give a grid reference or the photograph's location in accepted notation, then name the factor.",
-   "Give a distance in kilometres or the photograph's direction in compass points, then name the factor."
+   "Name the factor, then give evidence from the map or photograph: a distance in kilometres, or the photograph's direction in compass points.",
+   "Give evidence from the map or photograph, then name the factor: a grid reference, or the photograph's location in accepted notation.",
+   "Give evidence from the map or photograph, then name the factor: a distance in kilometres, or the photograph's direction in compass points."
   ]
  },
  "geo-economic-activities-s2.30.0": {
   "q": "Which land features on a map suit a factory or multinational, and why?",
   "a": "Flat land and an edge-of-town site, where there is room and land is cheaper.",
   "d": [
-   "Flat land and a town-centre site, where services are close and shoppers are nearby.",
+   "Flat land and a town-centre site, where services are close and land is dearer.",
    "Sloping land and an edge-of-town site, where there is room and land is cheaper.",
-   "Sloping land and a town-centre site, where services are close and shoppers are nearby."
+   "Sloping land and a town-centre site, where services are close and land is dearer."
   ]
  },
  "geo-economic-activities-s2.30.1": {
@@ -84,99 +84,99 @@
   "q": "What four kinds of feature should you look for on a map when judging a site for a factory or multinational?",
   "a": "Features that supply land, transport, workers and services.",
   "d": [
+   "Features that supply land, climate, workers and services.",
    "Features that supply land, transport, workers and markets.",
-   "Features that supply land, transport, workers and customers.",
-   "Features that supply land, transport, workers and shoppers."
+   "Features that supply land, climate, workers and markets."
   ]
  },
  "geo-economic-activities-s2.31.0": {
   "q": "Which coastal feature should a fish processing plant be next to on a map?",
   "a": "A pier, harbour or fishing port, on the coast.",
   "d": [
-   "A marina or yacht club, on the coast.",
-   "A cliff or rocky headland, on the coast.",
-   "A sandy beach or dunes, on the coast."
+   "A lighthouse, headland or cliff, on the coast.",
+   "A marina, beach or caravan park, on the coast.",
+   "A river, lake or canal, inland."
   ]
  },
  "geo-economic-activities-s2.31.1": {
   "q": "What transport link does a fish processing plant need, and what does it achieve?",
   "a": "Roads to markets, so that fresh fish reaches buyers quickly.",
   "d": [
+   "Roads to markets, so that fishing boats reach the pier quickly.",
    "Railways to markets, so that fresh fish reaches buyers quickly.",
-   "Canals to markets, so that fresh fish reaches buyers quickly.",
-   "Air freight to markets, so that fresh fish reaches buyers quickly."
+   "Railways to markets, so that fishing boats reach the pier quickly."
   ]
  },
  "geo-economic-activities-s2.31.b": {
-  "q": "Where should a fish processing plant be, given that fish is a bulk-reducing, perishable raw material?",
-  "a": "A fish processing plant needs to be close to where fish are landed.",
+  "q": "Where should a fish processing plant be, and what is the reason based on the nature of fish?",
+  "a": "A fish processing plant needs to be close to where fish are landed, because fish is a bulk-reducing, perishable raw material.",
   "d": [
-   "A fish processing plant needs to be close to the nearest town centre.",
-   "A fish processing plant needs to be inland, away from the coast.",
-   "A fish processing plant needs to be close to the nearest motorway junction."
+   "A fish processing plant needs to be close to where fish are landed, because fish is a bulk-gaining, durable raw material.",
+   "A fish processing plant needs to be close to the nearest town centre, because fish is a bulk-reducing, perishable raw material.",
+   "A fish processing plant needs to be close to the nearest town centre, because fish is a bulk-gaining, durable raw material."
   ]
  },
  "geo-economic-activities-s2.32.0": {
   "q": "Which natural and heritage attractions on a map draw visitors to a hotel?",
   "a": "Coast, beach and scenery; lakes or mountains; antiquities (ancient sites and monuments).",
   "d": [
-   "Coast, beach and scenery; lakes or mountains; tourist information offices.",
-   "Coast, beach and scenery; lakes or mountains; road access and nearby town services.",
-   "Coast, beach and scenery; lakes or mountains; a golf course and water sports."
+   "Coast, beach and scenery; lakes or mountains; shopping centres (large retail units and malls).",
+   "Coast, beach and scenery; bogs or quarries; antiquities (ancient sites and monuments).",
+   "Coast, beach and scenery; bogs or quarries; shopping centres (large retail units and malls)."
   ]
  },
  "geo-economic-activities-s2.32.2": {
   "q": "Which nearby services and access does a hotel need, and why?",
   "a": "Nearby town services and road access, so guests and staff can reach the hotel.",
   "d": [
+   "Nearby town services and road access, so food and laundry can be delivered.",
    "Nearby airport services and rail access, so guests and staff can reach the hotel.",
-   "Nearby attractions and scenery, so guests and staff can reach the hotel.",
-   "Nearby tourist information and a golf course, so guests and staff can reach the hotel."
+   "Nearby airport services and rail access, so food and laundry can be delivered."
   ]
  },
  "geo-economic-activities-s2.32.3": {
   "q": "Why is tourist information on a hotel's location checklist, and what does it help visitors do?",
   "a": "Tourist information, which helps visitors plan trips.",
   "d": [
-   "Tourist information, which helps visitors book rooms.",
-   "Tourist information, which helps visitors get health care.",
-   "Tourist information, which helps hotels set staff rotas."
+   "Tourist information, which sets room prices for hotels.",
+   "Tourist information, which gives guests golf and water sports.",
+   "Tourist information, which supplies staff to hotels."
   ]
  },
  "geo-economic-activities-s2.33.0": {
   "q": "Which relief of the land is a reason against locating a factory at a site, and why?",
   "a": "Steep or high land, which is hard and costly to build on.",
   "d": [
-   "Flat, low-lying land, which is ideal and cheap to build on.",
-   "Gently sloping land, which is ideal and cheap to build on.",
-   "Steep or high land, which is ideal and cheap to build on."
+   "Gently sloping land, which is hard and costly to build on.",
+   "Steep or high land, which is too expensive to buy.",
+   "Gently sloping land, which is too expensive to buy."
   ]
  },
  "geo-economic-activities-s2.33.2": {
-  "q": "Which kind of area is a reason against a site, because planning conflict is likely there?",
-  "a": "A protected or scenic area.",
+  "q": "Which kind of area is a reason against a site, and what problem is likely there?",
+  "a": "A protected or scenic area, where planning conflict is likely.",
   "d": [
-   "A low-lying coastal area.",
-   "A pier or harbour on the coast.",
-   "A main road junction nearby."
+   "A protected or scenic area, where soil erosion is likely.",
+   "A quarry or mining area, where planning conflict is likely.",
+   "A quarry or mining area, where soil erosion is likely."
   ]
  },
  "geo-economic-activities-s2.33.3": {
-  "q": "Poor roads, remoteness from labour, distance from services and impact on residents all count as reasons against a site. What does each do to the plant?",
-  "a": "Each makes the plant harder to run or provokes opposition.",
+  "q": "Which road, labour, service and resident factors count as reasons against a site, and what do they do to the plant?",
+  "a": "Poor roads, remoteness from labour, distance from services, and impact on residents, because each makes the plant harder to run or provokes opposition.",
   "d": [
-   "Each makes the plant cheaper to run or wins local support.",
-   "Each makes the plant easier to run or raises its profits.",
-   "Each makes the plant easier to staff or wins local support."
+   "Poor rail links, remoteness from markets, distance from services, and impact on residents, because each raises its taxes or attracts competitors.",
+   "Poor roads, remoteness from labour, distance from the coast, and impact on wildlife, because each raises its taxes or attracts competitors.",
+   "Poor rail links, remoteness from markets, distance from the coast, and impact on wildlife, because each makes the plant harder to run or provokes opposition."
   ]
  },
  "geo-economic-development-s1.1.3": {
-  "q": "Which term do the World Bank and UN now use, and which older measure is it essentially the same as? Data tables may use either term, so treat them as the same measure.",
-  "a": "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GNP.",
+  "q": "Which term do the World Bank and UN now use, and which older measure is it essentially the same as?",
+  "a": "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.",
   "d": [
-   "Gross domestic product (GDP) is the term the World Bank and UN now use, and it is essentially the same as GNP.",
-   "Gross national product (GNP) is the term the World Bank and UN now use, and it is essentially the same as GDP.",
-   "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GDP."
+   "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.",
+   "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure.",
+   "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure."
   ]
  },
  "geo-economic-development-s1.5.3": {
@@ -198,21 +198,21 @@
   ]
  },
  "geo-economic-development-s1.5.5": {
-  "q": "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s). What does that show about GDP as a guide to Irish prosperity, and which measure is the better guide?",
-  "a": "GDP overstates Irish prosperity, so use GNI* as the better guide to Irish living standards.",
+  "q": "Where does Ireland rank in the EU for GDP per head, and which measure should be used as the better guide to Irish living standards?",
+  "a": "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.",
   "d": [
-   "GDP understates Irish prosperity, so use GNI* as the better guide to Irish living standards.",
-   "GDP is an accurate guide to Irish prosperity, so keep using GDP as the better guide to Irish living standards.",
-   "GDP overstates Irish prosperity, so use GNP as the better guide to Irish living standards."
+   "Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.",
+   "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards.",
+   "Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards."
   ]
  },
  "geo-economic-development-s1.6.b": {
   "q": "What three things does the HDI combine into one value, and what was it designed to measure?",
   "a": "The HDI combines health, education and income into one value. It was designed to measure people's well-being, not just the economy.",
   "d": [
-   "The HDI combines health, education and income into one value. It was designed to measure the economy, not people's well-being.",
+   "The HDI combines health, education and income into one value. It was designed to measure environmental damage, not just the economy.",
    "The HDI combines health, housing and income into one value. It was designed to measure people's well-being, not just the economy.",
-   "The HDI combines health, housing and income into one value. It was designed to measure the economy, not people's well-being."
+   "The HDI combines health, housing and income into one value. It was designed to measure environmental damage, not just the economy."
   ]
  },
  "geo-economic-development-s1.14.4": {

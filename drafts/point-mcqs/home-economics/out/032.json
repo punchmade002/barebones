@@ -3,9 +3,9 @@
   "q": "Besides being a means-tested payment for basic needs, what else can Supplementary Welfare Allowance be?",
   "a": "A temporary payment for people awaiting another benefit while their claim is being processed.",
   "d": [
+   "A permanent payment for people awaiting another benefit while their claim is being processed.",
    "A temporary payment for people refused another benefit after their claim was processed.",
-   "A temporary payment for people whose Child Benefit has been stopped while their claim is being processed.",
-   "A temporary payment for people awaiting a payment from their employer while their claim is being processed."
+   "A permanent payment for people refused another benefit after their claim was processed."
   ]
  },
  "hom-personal-finance-s1.7.4": {
@@ -23,16 +23,16 @@
   "d": [
    "It is paid to everyone who meets one condition, with a means test but without a contribution record.",
    "It is paid to everyone who meets one condition, without a means test but with a contribution record.",
-   "It is paid to everyone who meets one condition, with a means test and a set contribution record."
+   "It is paid to everyone who meets one condition, with a means test and a contribution record."
   ]
  },
  "hom-personal-finance-s1.8.0": {
-  "q": "On what is the State pension for older people, formerly the old age pension, based?",
+  "q": "On what is the contributory State pension, formerly the old age pension, based?",
   "a": "It is based on the claimant's record of PRSI contributions.",
   "d": [
-   "It is based on the claimant's record of income tax paid.",
-   "It is based on the claimant's record of residence in the State.",
-   "It is based on the claimant's record of state benefits received."
+   "It is based on the claimant's means, tested against an income limit.",
+   "It is based on the claimant's habitual residence in the State.",
+   "It is based on the claimant's final salary before retirement."
   ]
  },
  "hom-personal-finance-s1.8.1": {
@@ -40,17 +40,17 @@
   "a": "It is not means tested, so other income does not normally remove entitlement.",
   "d": [
    "It is means tested, so other income above a weekly limit reduces entitlement.",
-   "It is means tested, so savings above a set limit reduce entitlement.",
-   "It is means tested, so other income of any amount removes entitlement."
+   "It is not means tested, but other income above a weekly limit reduces entitlement.",
+   "It is means tested, so other income does not normally remove entitlement."
   ]
  },
  "hom-personal-finance-s1.8.2": {
-  "q": "What type of State pension is given to an older person who lacks enough PRSI contributions?",
-  "a": "Means-tested social assistance.",
+  "q": "What type of State pension is the non-contributory pension, and who is it for?",
+  "a": "Means-tested social assistance for an older person who lacks enough PRSI contributions.",
   "d": [
-   "Non-means-tested social assistance.",
-   "Means-tested social insurance.",
-   "Non-means-tested social insurance."
+   "Means-tested social assistance for an older person who has enough PRSI contributions.",
+   "Non-means-tested social insurance for an older person who lacks enough PRSI contributions.",
+   "Non-means-tested social insurance for an older person who has enough PRSI contributions."
   ]
  },
  "hom-personal-finance-s1.8.3": {
@@ -63,75 +63,75 @@
   ]
  },
  "hom-personal-finance-s1.8.b": {
-  "q": "There are two State pensions for older people. How do they differ from each other?",
-  "a": "They differ in the same way as social insurance and social assistance.",
+  "q": "How many State pensions are there for older people, and how do they differ from each other?",
+  "a": "There are two, and they differ in the same way as social insurance and social assistance.",
   "d": [
-   "They differ in the same way as universal payments and social assistance.",
-   "They differ in the same way as social insurance and universal payments.",
-   "They differ in the same way as pay-related and flat-rate payments."
+   "There are three, and they differ in the same way as social insurance and social assistance.",
+   "There are two, and they differ in the same way as universal payments and social assistance.",
+   "There are three, and they differ in the same way as universal payments and social assistance."
   ]
  },
  "hom-personal-finance-s2.0.0": {
   "q": "How do low-income households divide their spending, and what does that leave for discretionary spending and saving?",
   "a": "Most goes on essentials such as housing, food and heat, with a larger share on food than richer households, leaving little or no discretionary spending or saving.",
   "d": [
-   "Most goes on essentials such as housing, food and heat, with a smaller share on food than richer households, leaving little or no discretionary spending or saving.",
-   "Most goes on essentials such as housing, food and heat, with the same share on food as richer households, leaving little or no discretionary spending or saving.",
-   "Most goes on essentials such as housing, food and heat, with a larger share on leisure than richer households, leaving little or no discretionary spending or saving."
+   "Most goes on essentials such as housing, clothing and education, with a smaller share on food than richer households, leaving little or no discretionary spending or saving.",
+   "Most goes on essentials such as housing, clothing and education, with a larger share on food than richer households, leaving little discretionary spending but regular saving.",
+   "Most goes on essentials such as housing, food and heat, with a smaller share on food than richer households, leaving little discretionary spending but regular saving."
   ]
  },
  "hom-personal-finance-s2.0.1": {
-  "q": "How do higher-income households spend compared with others, and can they save and pay for credit?",
-  "a": "They spend more in total and a bigger share on discretionary items such as leisure and holidays.",
+  "q": "How do higher-income households spend compared with others, and what does that leave them able to do?",
+  "a": "They spend more in total and a bigger share on discretionary items such as leisure and holidays, so they can also save and pay for credit.",
   "d": [
-   "They spend less in total and a smaller share on discretionary items such as leisure and holidays.",
-   "They spend more in total and a smaller share on discretionary items such as leisure and holidays.",
-   "They spend less in total and a bigger share on discretionary items such as leisure and holidays."
+   "They spend less in total and a smaller share on discretionary items such as leisure and holidays, so they can also save and pay for credit.",
+   "They spend less in total and a bigger share on discretionary items such as leisure and holidays, so they have less discretionary income and cannot save.",
+   "They spend more in total and a smaller share on discretionary items such as leisure and holidays, so they have less discretionary income and cannot save."
   ]
  },
  "hom-personal-finance-s2.0.2": {
-  "q": "Given the number of children and whether it is a one-parent or two-parent household, why do these features matter for household spending?",
-  "a": "Because each extra person adds to food, clothing and housing needs.",
+  "q": "Which features of family size and composition affect household spending, and why do they matter?",
+  "a": "The number of children and whether it is a one-parent or two-parent household, because each extra person adds to food, clothing and housing needs.",
   "d": [
-   "Because each extra person adds to food and clothing needs but not housing.",
-   "Because each extra person adds to housing needs but not food or clothing.",
-   "Because each extra person adds to none of the food, clothing or housing needs."
+   "The number of children and whether the parents rent or own their home, because each extra person adds to food, clothing and housing needs.",
+   "The number of children and whether it is a one-parent or two-parent household, because each extra person adds to food and clothing needs but not housing.",
+   "The number of children and whether the parents rent or own their home, because each extra person adds to food and clothing needs but not housing."
   ]
  },
  "hom-personal-finance-s2.0.3": {
   "q": "How does the family life cycle change spending when children are young and when they are teenagers?",
   "a": "Young children add costs for food, clothing, childcare and schooling, while teenagers cost more for food, clothing and education.",
   "d": [
-   "Young children save money on food, clothing, childcare and schooling, while teenagers cost more for food, clothing and education.",
-   "Young children add costs for food, clothing, childcare and schooling, while teenagers cost less for food, clothing and education.",
-   "Young children save money on food, clothing, childcare and schooling, while teenagers cost less for food, clothing and education."
+   "Young children add costs for toys, holidays and gadgets, while teenagers cost more for food, clothing and education.",
+   "Young children add costs for food, clothing, childcare and schooling, while teenagers cost more for childcare, nappies and baby equipment.",
+   "Young children add costs for toys, holidays and gadgets, while teenagers cost more for childcare, nappies and baby equipment."
   ]
  },
  "hom-personal-finance-s2.0.4": {
-  "q": "How does spending change once children are independent and at retirement, and can older children help decide and manage spending?",
-  "a": "Spending falls and shifts towards health, leisure and heating.",
+  "q": "How does spending change once children are independent and at retirement, and what role can older children play?",
+  "a": "Spending falls and shifts towards health, leisure and heating, and older children can help decide and manage spending.",
   "d": [
-   "Spending rises and shifts towards health, leisure and heating.",
-   "Spending falls and shifts towards food, clothing and education.",
-   "Spending rises and shifts towards food, clothing and education."
+   "Spending rises and shifts towards food, clothing and education, and older children can help decide and manage spending.",
+   "Spending rises and shifts towards health, leisure and heating, and older children add to costs for food and clothing.",
+   "Spending falls and shifts towards food, clothing and education, and older children add to costs for food and clothing."
   ]
  },
  "hom-personal-finance-s2.0.5": {
   "q": "How does employment affect household spending: what does working outside the home add, and what does shift work change?",
   "a": "It adds travel, convenience food and childcare costs, while shift work changes meal and sleep patterns and transport costs.",
   "d": [
-   "It cuts travel, convenience food and childcare costs, while shift work changes meal and sleep patterns and transport costs.",
-   "It adds travel, convenience food and childcare costs, while shift work leaves meal and sleep patterns and transport costs unchanged.",
-   "It cuts travel, convenience food and childcare costs, while shift work leaves meal and sleep patterns and transport costs unchanged."
+   "It adds heating, clothing and insurance costs, while shift work changes meal and sleep patterns and transport costs.",
+   "It adds travel, convenience food and childcare costs, while shift work changes pension contributions and tax credits.",
+   "It adds heating, clothing and insurance costs, while shift work changes pension contributions and tax credits."
   ]
  },
  "hom-personal-finance-s2.0.6": {
   "q": "How do rural and urban locations change household spending patterns?",
   "a": "Rural households depend more on cars, while urban rents and mortgages are higher.",
   "d": [
-   "Rural households depend less on cars, while urban rents and mortgages are higher.",
-   "Rural households depend more on cars, while urban rents and mortgages are much the same.",
-   "Rural households depend less on cars, while urban rents and mortgages are much the same."
+   "Rural households depend more on public transport, while urban rents and mortgages are higher.",
+   "Rural households depend more on cars, while urban rents and mortgages are lower.",
+   "Rural households depend more on public transport, while urban rents and mortgages are lower."
   ]
  },
  "hom-personal-finance-s2.0.b": {
@@ -147,9 +147,9 @@
   "q": "What is essential expenditure, and which items are examples of it?",
   "a": "Spending on necessities needed to manage family life, such as housing, utilities, food, clothing and insurance.",
   "d": [
-   "Spending on luxuries, such as holidays, entertainment, eating out, leisure and gym membership.",
-   "Spending on luxuries, such as cosmetics, alcohol, streaming services, leisure and holidays.",
-   "Spending on optional extras, such as holidays, alcohol, cosmetics, eating out and gym membership."
+   "Spending on non-essentials made after savings are provided for, such as housing, utilities, food, clothing and insurance.",
+   "Spending on necessities needed to manage family life, such as holidays, entertainment, eating out and gym membership.",
+   "Spending on non-essentials made after savings are provided for, such as holidays, entertainment, eating out and gym membership."
   ]
  },
  "hom-personal-finance-s2.1.1": {
@@ -165,9 +165,9 @@
   "q": "Which list contains only examples of discretionary expenditure?",
   "a": "Holidays, entertainment, alcohol, cosmetics, eating out and gym membership.",
   "d": [
-   "Holidays, entertainment, alcohol, cosmetics, eating out and transport.",
-   "Holidays, entertainment, clothing, cosmetics, eating out and gym membership.",
-   "Holidays, entertainment, alcohol, cosmetics, eating out and insurance."
+   "Insurance, transport, clothing, medical bills, eating out and gym membership.",
+   "Insurance, transport, alcohol, cosmetics, heating and loan repayments.",
+   "Holidays, entertainment, clothing, medical bills, heating and loan repayments."
   ]
  },
  "hom-personal-finance-s2.1.3": {
@@ -183,18 +183,18 @@
   "q": "What must a budget do for irregular essential costs, and which of them are also seasonal?",
   "a": "Set money aside for them, and some are seasonal, such as heating, Christmas and back to school.",
   "d": [
-   "Treat them as fixed costs, and some are seasonal, such as heating, Christmas and back to school.",
+   "Borrow on credit when they arise, and some are seasonal, such as heating, Christmas and back to school.",
    "Set money aside for them, and some are seasonal, such as rent, insurance and telephone bills.",
-   "Treat them as fixed costs, and some are seasonal, such as rent, insurance and telephone bills."
+   "Borrow on credit when they arise, and some are seasonal, such as rent, insurance and telephone bills."
   ]
  },
  "hom-personal-finance-s2.1.5": {
   "q": "What decides whether an item is essential, and for which family is a car more likely to be essential?",
   "a": "It depends on the household, so a car is more likely essential for a rural family than a city family.",
   "d": [
-   "It depends on the government's list, so a car is more likely essential for a city family than a rural family.",
+   "It depends on the item's price, so a car is more likely essential for a rural family than a city family.",
    "It depends on the household, so a car is more likely essential for a city family than a rural family.",
-   "It depends on the government's list, so a car is more likely essential for a rural family than a city family."
+   "It depends on the item's price, so a car is more likely essential for a city family than a rural family."
   ]
  },
  "hom-personal-finance-s2.1.6": {
@@ -211,17 +211,17 @@
   "a": "Into what they must pay to manage family life and what they can choose to spend once necessities are covered.",
   "d": [
    "Into what they pay at regular times and what they can choose to spend once necessities are covered.",
-   "Into what they must pay to manage family life and what they pay at regular times once necessities are covered.",
-   "Into what they can choose to spend and what they can choose to save, once necessities are covered."
+   "Into what they must pay to manage family life and what they can choose to spend before necessities are covered.",
+   "Into what they pay at regular times and what they can choose to spend before necessities are covered."
   ]
  },
  "hom-personal-finance-s2.2.0": {
   "q": "In the first step of planning a budget, which income figure is listed, and why?",
   "a": "Net income, because it is the money actually available to spend.",
   "d": [
-   "Gross income, because it is the full amount earned before tax.",
-   "Gross income, because it is the largest figure on the payslip.",
-   "Gross income, because it is the figure employers quote for a job."
+   "Gross income, because it is the money actually available to spend.",
+   "Net income, because it is the figure Revenue uses to assess tax.",
+   "Gross income, because it is the figure Revenue uses to assess tax."
   ]
  }
 }

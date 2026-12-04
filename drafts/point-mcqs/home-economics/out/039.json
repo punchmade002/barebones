@@ -36,21 +36,21 @@
   ]
  },
  "hom-vitamins-minerals-s4.7.b": {
-  "q": "Most of the sodium Irish people eat comes from salt, which is sodium chloride. What is the sodium problem in Ireland?",
-  "a": "Eating too much of it, not too little.",
+  "q": "What is the sodium problem in Ireland, and which compound supplies most of the sodium we eat?",
+  "a": "Eating too much of it, not too little; most comes from salt, which is sodium chloride.",
   "d": [
-   "Eating too little of it, not too much.",
-   "Eating too much of it, from fresh foods.",
-   "Eating too little of it, from fresh foods."
+   "Eating too much of it, not too little; most comes from salt, which is potassium chloride.",
+   "Eating too little of it, not too much; most comes from salt, which is sodium chloride.",
+   "Eating too little of it, not too much; most comes from salt, which is potassium chloride."
   ]
  },
  "hom-vitamins-minerals-s5.0.0": {
-  "q": "Most iron is absorbed at one site, where the factors that help or block absorption mainly act. Where is that site?",
-  "a": "In the duodenum, the first part of the small intestine.",
+  "q": "Where is most iron absorbed, and why does that site matter for absorption?",
+  "a": "In the duodenum, the first part of the small intestine, where the factors that help or block absorption act.",
   "d": [
-   "In the ileum, the last part of the small intestine.",
-   "In the colon, the last part of the large intestine.",
-   "In the stomach, the first organ of the digestive tract."
+   "In the ileum, the last part of the small intestine, where the factors that help or block absorption act.",
+   "In the duodenum, the first part of the small intestine, where surplus iron is stored as ferritin.",
+   "In the ileum, the last part of the small intestine, where surplus iron is stored as ferritin."
   ]
  },
  "hom-vitamins-minerals-s5.0.1": {
@@ -108,16 +108,16 @@
   ]
  },
  "hom-vitamins-minerals-s5.1.b": {
-  "q": "Iron in food comes in forms that the body treats very differently. How many forms are there, and what decides how much iron you actually get from a food?",
-  "a": "Two forms; the form a food contains decides how much iron you get from it.",
+  "q": "How many forms of iron are there in food, and what decides how much iron you actually get from a food?",
+  "a": "Two forms, which the body treats very differently; the form a food contains decides how much iron you get from it.",
   "d": [
-   "Three forms; the form a food contains decides how much iron you get from it.",
-   "Two forms; the total iron a food contains decides how much iron you get from it.",
-   "Three forms; the total iron a food contains decides how much iron you get from it."
+   "Three forms, which the body treats very differently; the form a food contains decides how much iron you get from it.",
+   "Two forms, which the body treats very differently; the total iron a food contains decides how much iron you get from it.",
+   "Three forms, which the body treats very differently; the total iron a food contains decides how much iron you get from it."
   ]
  },
  "hom-vitamins-minerals-s5.2.0": {
-  "q": "Which vitamin helps non-haem iron absorption, and how does it act on the iron?",
+  "q": "Which vitamin is a major enhancer of non-haem iron absorption, and how does it act on the iron?",
   "a": "Vitamin C, a reducing agent that changes ferric iron to the soluble ferrous form and keeps it soluble.",
   "d": [
    "Vitamin D, a reducing agent that changes ferric iron to the soluble ferrous form and keeps it soluble.",
@@ -135,30 +135,30 @@
   ]
  },
  "hom-vitamins-minerals-s5.2.2": {
-  "q": "Eating vitamin C-rich fruit or vegetables with an iron-rich meal increases iron absorption. Which pairing is an example?",
-  "a": "A glass of orange juice with lentils.",
+  "q": "What does eating vitamin C-rich fruit or vegetables with an iron-rich meal do to iron absorption, and which pairing is an example?",
+  "a": "It increases absorption, for example a glass of orange juice with lentils.",
   "d": [
-   "A cup of strong tea with lentils.",
-   "A cup of strong coffee with lentils.",
-   "A glass of red wine with lentils."
+   "It decreases absorption, for example a glass of orange juice with lentils.",
+   "It increases absorption, for example a cup of strong tea with lentils.",
+   "It decreases absorption, for example a cup of strong tea with lentils."
   ]
  },
  "hom-vitamins-minerals-s5.2.3": {
-  "q": "The body absorbs more iron when its stores are low. How do meat, fish or poultry in a meal affect non-haem iron absorption?",
-  "a": "They raise its absorption.",
+  "q": "How do meat, fish or poultry in a meal affect non-haem iron absorption, and when does the body absorb more iron?",
+  "a": "They raise it, and the body absorbs more iron when its stores are low.",
   "d": [
-   "They lower its absorption.",
-   "They do not change absorption.",
-   "They block its absorption."
+   "They lower it, and the body absorbs more iron when its stores are low.",
+   "They raise it, and the body absorbs more iron when its stores are high.",
+   "They lower it, and the body absorbs more iron when its stores are high."
   ]
  },
  "hom-vitamins-minerals-s5.2.b": {
-  "q": "Non-haem iron is poorly absorbed, so other foods in a meal make a large difference. How do some of these foods act on the iron?",
-  "a": "They turn ferric iron into the soluble ferrous form.",
+  "q": "Why do the other things in a meal matter so much for non-haem iron, and how do some of them help?",
+  "a": "Non-haem iron is poorly absorbed, so other foods make a large difference; some turn ferric iron into the soluble ferrous form.",
   "d": [
-   "They turn ferrous iron into the insoluble ferric form.",
-   "They turn ferric iron into the insoluble ferrous form.",
-   "They turn ferrous iron into the soluble ferric form."
+   "Non-haem iron is well absorbed, so other foods make a small difference; some turn ferric iron into the soluble ferrous form.",
+   "Non-haem iron is poorly absorbed, so other foods make a large difference; some turn ferrous iron into the insoluble ferric form.",
+   "Non-haem iron is well absorbed, so other foods make a small difference; some turn ferrous iron into the insoluble ferric form."
   ]
  },
  "hom-vitamins-minerals-s5.3.0": {

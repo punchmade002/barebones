@@ -12,9 +12,9 @@
   "q": "How does the price of a house compare with its build cost, and how do its costs divide?",
   "a": "It is more than the build cost, and costs split into initial costs and ongoing maintenance and running costs.",
   "d": [
-   "It is more than the build cost, and costs split into building costs and estate agent fees.",
+   "It is more than the build cost, and costs split into building costs and professional fees paid to the architect.",
    "It is the same as the build cost, and costs split into initial costs and ongoing maintenance and running costs.",
-   "It is the same as the build cost, and costs split into building costs and estate agent fees."
+   "It is the same as the build cost, and costs split into building costs and professional fees paid to the architect."
   ]
  },
  "hom-housing-s6.5.0": {
@@ -30,22 +30,22 @@
   "q": "Which parts of the technical guidance cover energy conservation and access for people with disabilities?",
   "a": "Part L covers conservation of fuel and energy and Part M covers access and use for people with disabilities.",
   "d": [
-   "Part M covers conservation of fuel and energy and Part L covers access and use for people with disabilities.",
-   "Part L covers conservation of fuel and energy and Part L covers access and use for people with disabilities.",
-   "Part M covers conservation of fuel and energy and Part M covers access and use for people with disabilities."
+   "Part L covers access and use for people with disabilities and Part M covers conservation of fuel and energy.",
+   "Part L covers conservation of fuel and energy and Part M covers fire safety and structure of buildings.",
+   "Part L covers access and use for people with disabilities and Part M covers fire safety and structure of buildings."
   ]
  },
  "hom-housing-s6.5.2": {
   "q": "Who enforces the Building Regulations, and what do they do to check building work?",
   "a": "Local authorities, acting as building control authorities, enforce them and inspect building work.",
   "d": [
-   "The Health and Safety Authority, acting as a building control authority, enforces them and inspects building work.",
-   "The Environmental Protection Agency, as a building control authority, enforces them and inspects building work.",
-   "HomeBond, acting as a building control authority, enforces them and inspects building work."
+   "Local authorities, acting as building control authorities, enforce them and issue the technical guidance.",
+   "An Bord Pleanála, acting as the planning appeals authority, enforces them and inspects building work.",
+   "An Bord Pleanála, acting as the planning appeals authority, enforces them and issues the technical guidance."
   ]
  },
  "hom-housing-s6.5.5": {
-  "q": "What does a warranty such as HomeBond's cover, and for how long?",
+  "q": "What does a structural defects warranty such as HomeBond's cover, and for how long?",
   "a": "The cost of repairing major structural defects in a new home for ten years from completion.",
   "d": [
    "The cost of repairing major structural defects in a new home for five years from completion.",
@@ -57,27 +57,27 @@
   "q": "What is HomeBond, and what do lenders often require before lending on a new home?",
   "a": "A company inspecting registered builders' homes during construction; lenders often require its warranty or latent defects insurance before lending.",
   "d": [
-   "A company inspecting registered builders' homes during construction; lenders often require a planning permission certificate before lending.",
-   "A State body certifying completed homes after construction; lenders often require a warranty or latent defects insurance before lending.",
-   "A State body certifying completed homes after construction; lenders often require a planning permission certificate before lending."
+   "A company inspecting registered builders' homes during construction; lenders often require a planning permission certificate instead before lending.",
+   "A State body certifying completed homes after construction; lenders often require its warranty or latent defects insurance before lending.",
+   "A State body certifying completed homes after construction; lenders often require a planning permission certificate instead before lending."
   ]
  },
  "hom-housing-s6.5.8": {
-  "q": "Why do house-building standards matter, given that a lender may require them and they protect resale value?",
-  "a": "They secure safety, comfort, durability and energy saving.",
+  "q": "Why do house-building standards matter, and how do lenders and resale value come into it?",
+  "a": "They secure safety, comfort, durability and energy saving, a lender may require them, and they protect resale value.",
   "d": [
-   "They secure appearance, size, speed and low cost.",
-   "They secure fast building, cheap finishes and large rooms.",
-   "They secure a quick sale, cheap materials and a low price."
+   "They secure appearance, size, speed and low cost, a lender will not ask about them, and they protect resale value.",
+   "They secure safety, comfort, durability and energy saving, a lender will not ask about them, and they lower stamp duty.",
+   "They secure appearance, size, speed and low cost, a lender may require them, and they lower stamp duty."
   ]
  },
  "hom-housing-s6.5.b": {
-  "q": "Buildings must be safe, durable and energy efficient, so who sets and checks the legal standards, and what can builders offer?",
-  "a": "The State sets and checks legal standards, and builders can offer warranties.",
+  "q": "What must buildings be, who sets and checks the legal standards, and what can builders offer?",
+  "a": "Buildings must be safe, durable and energy efficient, so the State sets and checks legal standards, and builders can offer warranties.",
   "d": [
-   "The State sets and checks legal standards, and builders can offer a mortgage.",
-   "Lenders set and check legal standards, and builders can offer warranties.",
-   "Lenders set and check legal standards, and builders can offer a mortgage."
+   "Buildings must be cheap, attractive and quick to build, so lenders set and check legal standards, and builders can offer warranties.",
+   "Buildings must be safe, durable and energy efficient, so lenders set and check legal standards, and builders can grant planning permission.",
+   "Buildings must be cheap, attractive and quick to build, so the State sets and checks legal standards, and builders can grant planning permission."
   ]
  },
  "hom-lipids-s1.0.0": {
@@ -112,44 +112,44 @@
   "a": "Two or more double bonds between carbon atoms.",
   "d": [
    "Exactly one double bond between carbon atoms.",
-   "Two or more triple bonds between carbon atoms.",
-   "Exactly one triple bond between carbon atoms."
+   "No double bonds between carbon atoms.",
+   "Two or more triple bonds between carbon atoms."
   ]
  },
  "hom-lipids-s1.0.4": {
   "q": "Which fats are generally solid at room temperature, and which plant oils are rich in them?",
   "a": "Saturated fats are generally solid; coconut oil and palm oil are plant oils rich in them.",
   "d": [
-   "Saturated fats are generally liquid; olive oil and sunflower oil are plant oils rich in them.",
-   "Unsaturated fats are generally liquid; coconut oil and palm oil are plant oils rich in them.",
-   "Unsaturated fats are generally liquid; olive oil and sunflower oil are plant oils rich in them."
+   "Saturated fats are generally solid; olive oil and sunflower oil are plant oils rich in them.",
+   "Unsaturated fats are generally solid; coconut oil and palm oil are plant oils rich in them.",
+   "Unsaturated fats are generally solid; olive oil and sunflower oil are plant oils rich in them."
   ]
  },
  "hom-lipids-s1.0.b": {
-  "q": "Fatty acids are sorted by the number of double bonds between carbon atoms. How many classes are there, and what does that count decide?",
-  "a": "Three classes, and the count decides how the fat behaves.",
+  "q": "How are fatty acids sorted into classes, and what does that decide?",
+  "a": "Three classes by the number of double bonds between carbon atoms, which decides how the fat behaves.",
   "d": [
-   "Three classes, and the count decides how much energy the fat gives.",
-   "Four classes, and the count decides how the fat behaves.",
-   "Four classes, and the count decides how much energy the fat gives."
+   "Three classes by the number of double bonds between carbon atoms, which decides how much energy it gives.",
+   "Three classes by the length of the carbon chain, which decides how the fat behaves.",
+   "Three classes by the length of the carbon chain, which decides how much energy it gives."
   ]
  },
  "hom-lipids-s1.1.0": {
-  "q": "What bonds does a saturated fatty acid chain have, and what does that do to the chain's shape and packing?",
+  "q": "What bonds does a saturated fatty acid chain have, and how does that make the fat solid?",
   "a": "Only single C–C bonds, so the chain is straight and flexible, packs tightly and the fat is solid.",
   "d": [
-   "One C=C double bond, so the chain is kinked and rigid, packs loosely and the fat is liquid.",
-   "Two C=C double bonds, so the chain is kinked, packs loosely and the fat is liquid.",
-   "One C=C double bond, so the chain is straight and flexible, packs tightly and the fat is solid."
+   "One C=C double bond, so the chain is kinked and rigid, packs tightly and the fat is solid.",
+   "Only single C–C bonds, so the chain is kinked and rigid, packs loosely and the fat is liquid.",
+   "One C=C double bond, so the chain is straight and flexible, packs loosely and the fat is liquid."
   ]
  },
  "hom-lipids-s1.1.1": {
   "q": "What does each cis C=C double bond do to the chain, and how does that affect packing and state?",
   "a": "It puts a kink in the chain, so molecules pack less tightly and the fat stays liquid.",
   "d": [
-   "It keeps the chain straight, so molecules pack more tightly and the fat turns solid.",
-   "It has no effect on the chain, so molecules pack tightly and the fat turns solid.",
-   "It shortens the chain, so molecules pack loosely and the fat stays liquid."
+   "It keeps the chain straight, so molecules pack more tightly and the fat stays liquid.",
+   "It puts a kink in the chain, so molecules pack more tightly and the fat turns solid.",
+   "It keeps the chain straight, so molecules pack less tightly and the fat turns solid."
   ]
  },
  "hom-lipids-s1.1.2": {
@@ -165,8 +165,8 @@
   "q": "Where is the first double bond counted from the methyl end in omega-3 and in omega-6 fatty acids?",
   "a": "Omega-3 has it between the third and fourth carbons; omega-6 has it at the sixth carbon.",
   "d": [
+   "Omega-3 has it at the sixth carbon; omega-6 has it between the third and fourth carbons.",
    "Omega-3 has it between the third and fourth carbons; omega-6 has it at the ninth carbon.",
-   "Omega-3 has it at the sixth carbon; omega-6 has it at the sixth carbon.",
    "Omega-3 has it at the sixth carbon; omega-6 has it at the ninth carbon."
   ]
  },
@@ -175,8 +175,8 @@
   "a": "The shape of the carbon chain; Higher Level questions ask you to describe and draw each type.",
   "d": [
    "The shape of the carbon chain; Higher Level questions ask you to calculate and compare each type.",
-   "The colour of the fat; Higher Level questions ask you to describe and draw each type.",
-   "The colour of the fat; Higher Level questions ask you to calculate and compare each type."
+   "The length of the carbon chain; Higher Level questions ask you to describe and draw each type.",
+   "The length of the carbon chain; Higher Level questions ask you to calculate and compare each type."
   ]
  },
  "hom-lipids-s1.2.0": {
@@ -219,9 +219,9 @@
   "q": "How many arrangements can a double bond's two hydrogen atoms take, and what does the arrangement change?",
   "a": "Two different arrangements, which change the shape of the chain and how the fat acts in the body.",
   "d": [
-   "Two different arrangements, which change the length of the chain and how the fat acts in the body.",
+   "Two different arrangements, which change the number of carbon atoms and how the fat tastes in food.",
    "Three different arrangements, which change the shape of the chain and how the fat acts in the body.",
-   "Three different arrangements, which change the length of the chain and how the fat acts in the body."
+   "Three different arrangements, which change the number of carbon atoms and how the fat tastes in food."
   ]
  }
 }

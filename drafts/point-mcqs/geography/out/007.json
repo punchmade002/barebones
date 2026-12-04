@@ -1,11 +1,11 @@
 {
  "geo-mapwork-s1.0.4": {
   "q": "On a 1:50 000 map, how many cm make 1 km, and what real area does a 2 cm × 2 cm grid square cover?",
-  "a": "2 cm = 1 km, so a 2 cm × 2 cm grid square covers 1 km².",
+  "a": "2 cm = 1 km, so a 2 cm × 2 cm grid square is 1 km × 1 km = 1 km².",
   "d": [
-   "1 cm = 1 km, so a 2 cm × 2 cm grid square covers 4 km².",
-   "4 cm = 1 km, so a 2 cm × 2 cm grid square covers 0.25 km².",
-   "5 cm = 1 km, so a 2 cm × 2 cm grid square covers 0.16 km²."
+   "2 cm = 1 km, so a 2 cm × 2 cm grid square is 2 km × 2 km = 4 km².",
+   "1 cm = 1 km, so a 2 cm × 2 cm grid square is 1 km × 1 km = 1 km².",
+   "1 cm = 1 km, so a 2 cm × 2 cm grid square is 2 km × 2 km = 4 km²."
   ]
  },
  "geo-mapwork-s1.1.1": {
@@ -49,8 +49,8 @@
   "a": "A short code pinning a place on the map: a four-figure reference names a whole square, a six-figure reference names a point inside it.",
   "d": [
    "A short code pinning a place on the map: a four-figure reference names a point inside a square, a six-figure reference names a whole square.",
-   "A short code giving a place's bearing on the map: a four-figure reference names a whole square, a six-figure reference names a point inside it.",
-   "A short code giving a place's bearing on the map: a four-figure reference names a point inside a square, a six-figure reference names a whole square."
+   "A short code giving the height of a place on the map: a four-figure reference names a whole square, a six-figure reference names a point inside it.",
+   "A short code giving the height of a place on the map: a four-figure reference names a point inside a square, a six-figure reference names a whole square."
   ]
  },
  "geo-mapwork-s1.2.2": {
@@ -63,12 +63,12 @@
   ]
  },
  "geo-mapwork-s1.2.5": {
-  "q": "When an exam asks where on the map a named feature is, what kind of answer does it want?",
+  "q": "When an exam names a feature and asks where on the map it is, what kind of location answer is wanted?",
   "a": "Which area of the map it lies in, such as the north-west or south-east.",
   "d": [
-   "Which height it reaches on the map, such as 100 m or 200 m.",
-   "Which road class runs beside it, such as a motorway or a minor road.",
-   "Which distance from the nearest map edge it is, such as 3.5 km."
+   "Which 100 km sub-zone of the Irish Grid it lies in, such as R or S.",
+   "Its height above sea level, read from the nearest contour, such as 120 m.",
+   "Its distance in km from the map's centre, read against the scale bar, such as 3.5 km."
   ]
  },
  "geo-mapwork-s1.5.2": {
@@ -81,30 +81,30 @@
   ]
  },
  "geo-mapwork-s1.5.3": {
-  "q": "Where must you start and stop when measuring a distance on the map, so that the length is not too long or too short?",
-  "a": "Exactly at the points named, such as a junction or a roundabout.",
+  "q": "Where must you start and stop when measuring a distance on the map, and why?",
+  "a": "Exactly at the points named, such as a junction or a roundabout, so that the length is not too long or too short.",
   "d": [
-   "On the nearest grid line to each point named, such as a junction.",
-   "A little beyond the points named, such as a junction or a roundabout.",
-   "At the centre of the grid square holding each point, such as a junction."
+   "Exactly at the points named, such as a junction or a roundabout, so that the answer comes out in whole kilometres.",
+   "At the nearest grid lines to the points named, such as a junction or a roundabout, so that the length is not too long or too short.",
+   "At the nearest grid lines to the points named, such as a junction or a roundabout, so that the answer comes out in whole kilometres."
   ]
  },
  "geo-mapwork-s1.5.b": {
   "q": "What do distance questions ask for, and how do straight-line and curved distances differ in how they are measured?",
   "a": "A length in km between two points: straight-line is measured directly, while curved distance has to follow the bends of a road, railway, river or walk.",
   "d": [
+   "A length in km between two points: straight-line follows the grid lines, while curved distance is measured directly from end to end of a road, railway, river or walk.",
    "A length in m between two points: straight-line is measured directly, while curved distance has to follow the bends of a road, railway, river or walk.",
-   "A length in km between two points: straight-line is measured along the grid lines, while curved distance is measured by counting the grid squares it crosses.",
-   "A length in m between two points: straight-line is measured along the grid lines, while curved distance is measured by counting the grid squares it crosses."
+   "A length in m between two points: straight-line follows the grid lines, while curved distance is measured directly from end to end of a road, railway, river or walk."
   ]
  },
  "geo-mapwork-s1.6.0": {
   "q": "How do you find the area of a rectangular part of the map, and what is each 1 km square worth?",
   "a": "Multiply the kilometres east–west by the kilometres north–south; each 1 km square is 1 km².",
   "d": [
-   "Multiply the kilometres east–west by the kilometres north–south; each 1 km square is 1 000 m².",
+   "Multiply the kilometres east–west by the kilometres north–south; each 1 km square is 2 km².",
    "Add the kilometres east–west to the kilometres north–south; each 1 km square is 1 km².",
-   "Add the kilometres east–west to the kilometres north–south; each 1 km square is 1 000 m²."
+   "Add the kilometres east–west to the kilometres north–south; each 1 km square is 2 km²."
   ]
  },
  "geo-mapwork-s1.6.1": {
@@ -138,9 +138,9 @@
   "q": "What is the method for reading the direction of travel between two points on the map?",
   "a": "Draw a line from the start point to the destination, imagine a compass centred on the start, and read the direction of travel.",
   "d": [
+   "Draw a line from the destination back to the start point, imagine a compass centred on the start, and read the direction of travel.",
    "Draw a line from the start point to the destination, imagine a compass centred on the destination, and read the direction of travel.",
-   "Draw a line from the start point to the destination, imagine a compass centred on the midpoint of the line, and read the direction of travel.",
-   "Draw a line from the start point to the destination, imagine a compass centred on the top-left corner of the map, and read the direction of travel."
+   "Draw a line from the destination back to the start point, imagine a compass centred on the destination, and read the direction of travel."
   ]
  },
  "geo-mapwork-s1.7.5": {
@@ -153,16 +153,16 @@
   ]
  },
  "geo-mapwork-s1.8.0": {
-  "q": "Some contours are numbered with their height. What do contours join, and what is the vertical interval between them on the Discovery Series?",
-  "a": "Places of equal height above sea level, with a vertical interval of 10 m.",
+  "q": "What do contours join, and what is the vertical interval between contours on the Discovery Series?",
+  "a": "Places of equal height above sea level; the vertical interval is 10 m, and some contours are numbered with their height.",
   "d": [
-   "Places of equal height above sea level, with a vertical interval of 20 m.",
-   "Places of equal steepness of slope, with a vertical interval of 10 m.",
-   "Places of equal steepness of slope, with a vertical interval of 20 m."
+   "Places of equal height above sea level; the vertical interval is 20 m, and some contours are numbered with their height.",
+   "Places of equal steepness of slope; the vertical interval is 10 m, and some contours are numbered with their height.",
+   "Places of equal steepness of slope; the vertical interval is 20 m, and some contours are numbered with their height."
   ]
  },
  "geo-mapwork-s1.8.1": {
-  "q": "What do spot heights, triangulation pillars and layer colouring each show on the OS map?",
+  "q": "How do spot heights, triangulation pillars and layer colouring show height on the OS map?",
   "a": "Spot heights are dots giving height in metres; pillars are survey points with their height; layer colouring uses colour bands for ranges of height.",
   "d": [
    "Spot heights are dots giving height in metres; pillars are survey points with their height; layer colouring uses colour bands for ranges of slope.",
@@ -219,9 +219,9 @@
   "q": "How do you identify the land use or forestry type at a given point on the OS map?",
   "a": "Read it from the map symbol at that point, using the legend to name it.",
   "d": [
-   "Read it from the contour height at that point, using the legend to name it.",
-   "Read it from the road number beside that point, using the legend to name it.",
-   "Read it from the spacing of contours at that point, using the legend to name it."
+   "Read it from the height of the contour at that point, using the layer colouring to name it.",
+   "Read it from the colour of the road beside that point, using the scale bar to name it.",
+   "Read it from the spacing of contours at that point, using the grid lines to name it."
   ]
  }
 }

@@ -45,7 +45,7 @@
   ]
  },
  "econ7-s2.11.1": {
-  "q": "In evaluating an intervention, what does the efficiency test ask?",
+  "q": "In evaluating an intervention, what does the efficiency test ask, and what new distortions might appear?",
   "a": "Whether it fixes the market failure or creates a new distortion, such as a shortage, a surplus or a black market.",
   "d": [
    "Whether it fixes the market failure or creates a new cost, such as lost revenue, enforcement costs or opportunity cost.",
@@ -57,9 +57,9 @@
   "q": "In evaluating an intervention, what does the cost test count, and what is added to it?",
   "a": "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the opportunity cost.",
   "d": [
-   "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the equity impact on households.",
+   "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the long-run elasticity.",
    "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the opportunity cost.",
-   "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the equity impact on households."
+   "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the long-run elasticity."
   ]
  },
  "econ7-s2.11.5": {
@@ -165,18 +165,18 @@
   "q": "Where does the long-run tangency point T lie on AC in monopolistic competition, and what does that mean for the firm?",
   "a": "T lies on the falling part of AC, left of its lowest point, so the firm has excess capacity.",
   "d": [
-   "T lies on the lowest point of AC, so the firm is productively efficient.",
-   "T lies on the rising part of AC, right of its lowest point, so the firm is productively inefficient.",
-   "T lies on the rising part of AC, right of its lowest point, so the firm is allocatively efficient."
+   "T lies on the falling part of AC, left of its lowest point, so the firm is productively efficient.",
+   "T lies on the rising part of AC, right of its lowest point, so the firm has excess capacity.",
+   "T lies on the rising part of AC, right of its lowest point, so the firm is productively efficient."
   ]
  },
  "econ8-s4.2.b": {
-  "q": "Monopolistic competition has no barriers to entry. What happens to supernormal profit as a result?",
-  "a": "New firms keep arriving until the supernormal profit is gone.",
+  "q": "Why does supernormal profit not last in monopolistic competition, and how long do new firms keep arriving?",
+  "a": "There are no barriers to entry, so new firms arrive until the profit is gone.",
   "d": [
-   "New firms keep arriving until price equals the minimum of AC.",
-   "Existing firms exit until the supernormal profit is gone.",
-   "Firms cut prices until the supernormal profit is gone."
+   "There are no barriers to entry, so new firms arrive until price equals the minimum of AC.",
+   "Firms cut prices to deter rivals, so new firms arrive until the profit is gone.",
+   "Firms cut prices to deter rivals, so new firms arrive until price equals the minimum of AC."
   ]
  },
  "econ8-s4.3.0": {
@@ -189,12 +189,12 @@
   ]
  },
  "econ8-s4.3.1": {
-  "q": "What is the argument against saying monopolistic competition wastes resources, and what does it say about spending that increases sales?",
+  "q": "What is the argument against saying monopolistic competition wastes resources, and what does it say about innovation spending?",
   "a": "There is variety and innovation, so a firm's investment in innovation that increases sales may not be wasteful.",
   "d": [
-   "There is heavy advertising, so a firm's spending on advertising that increases sales is wasteful because it raises costs.",
-   "There are high long-run profits, so a firm's investment in innovation that increases sales may not be wasteful.",
-   "There is lower quality, so a firm's investment in innovation that increases sales is wasteful because it raises costs."
+   "There is variety and innovation, so a firm's investment in innovation that increases sales is still wasteful because it raises costs.",
+   "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales may not be wasteful.",
+   "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales is still wasteful because it raises costs."
   ]
  },
  "econ8-s4.3.4": {

@@ -12,9 +12,9 @@
   "q": "What do primary, secondary and tertiary jobs each involve, and what does the mix of the three show about a region?",
   "a": "Primary jobs take materials from land and sea, secondary jobs make goods in factories and tertiary jobs provide services; the mix shows how developed a region is.",
   "d": [
-   "Primary jobs take materials from land and sea, secondary jobs make goods in factories and tertiary jobs provide services; the mix shows how fast its population is growing.",
    "Primary jobs take materials from land and sea, secondary jobs provide services and tertiary jobs make goods in factories; the mix shows how developed a region is.",
-   "Primary jobs take materials from land and sea, secondary jobs provide services and tertiary jobs make goods in factories; the mix shows how fast its population is growing."
+   "Primary jobs take materials from land and sea, secondary jobs make goods in factories and tertiary jobs provide services; the mix shows how old its population is.",
+   "Primary jobs take materials from land and sea, secondary jobs provide services and tertiary jobs make goods in factories; the mix shows how old its population is."
   ]
  },
  "geo-region-concept-s4.0.2": {
@@ -22,26 +22,26 @@
   "a": "They concentrate in the core, while the periphery loses people and capital to it.",
   "d": [
    "They concentrate in the periphery, while the core loses people and capital to it.",
-   "They concentrate in the core, while the periphery keeps its people and capital.",
-   "They concentrate in the periphery, while the core keeps its people and capital."
+   "They concentrate in the core, while the periphery loses people but gains capital from it.",
+   "They concentrate in the periphery, while the core loses people but gains capital from it."
   ]
  },
  "geo-region-concept-s4.0.3": {
-  "q": "Unless governments or the EU intervene, what does cumulative causation do to the gap between core and periphery, and why?",
-  "a": "Each advantage in the core attracts more, so the gap tends to widen.",
+  "q": "What does cumulative causation mean for the gap between core and periphery, and what can change it?",
+  "a": "Each advantage in the core attracts more, so the gap tends to widen unless governments or the EU intervene.",
   "d": [
-   "Each advantage in the core spreads outwards, so the gap tends to narrow.",
-   "Each advantage in the periphery attracts more, so the gap tends to narrow.",
-   "Each advantage in the core attracts more, so the gap tends to stay the same."
+   "Each advantage in the core attracts more, so the gap tends to narrow without any government or EU intervention.",
+   "Each advantage in the core spreads outwards, so the gap tends to widen unless governments or the EU intervene.",
+   "Each advantage in the core spreads outwards, so the gap tends to narrow without any government or EU intervention."
   ]
  },
  "geo-region-concept-s4.1.0": {
-  "q": "What are GDP per head and unemployment like in a core region, and why?",
+  "q": "How do GDP per head and unemployment compare in a core region, and why?",
   "a": "High GDP per head and low unemployment, because jobs are plentiful.",
   "d": [
-   "Low GDP per head and high unemployment, because jobs are scarce.",
-   "High GDP per head and high unemployment, because jobs are scarce.",
-   "Low GDP per head and low unemployment, because jobs are plentiful."
+   "High GDP per head and high unemployment, because jobs are plentiful.",
+   "Low GDP per head and low unemployment, because jobs are plentiful.",
+   "Low GDP per head and high unemployment, because jobs are plentiful."
   ]
  },
  "geo-region-concept-s4.1.1": {
@@ -54,21 +54,21 @@
   ]
  },
  "geo-region-concept-s4.1.2": {
-  "q": "Most foreign investment goes to the core: why do firms from abroad choose it?",
-  "a": "Because firms from abroad want its markets, workers and transport links.",
+  "q": "Where does most foreign investment go, and why do firms from abroad choose it?",
+  "a": "Most goes to the core, because firms from abroad want its markets, workers and transport links.",
   "d": [
-   "Because firms from abroad want its cheap land, low wages and grants.",
-   "Because firms from abroad want its quiet, remote sites and low taxes.",
-   "Because firms from abroad want its low rents and quiet, remote sites."
+   "Most goes to the core, because firms from abroad want its cheap land, low wages and grants.",
+   "Most goes to the periphery, because firms from abroad want its markets, workers and transport links.",
+   "Most goes to the periphery, because firms from abroad want its cheap land, low wages and grants."
   ]
  },
  "geo-region-concept-s4.1.3": {
   "q": "What migration pattern shapes a core region's age structure, and what is the result?",
   "a": "Net in-migration of young, educated workers gives it a young population, because they move to where the jobs are.",
   "d": [
-   "Net out-migration of young, educated workers gives it an older population, because they leave for cheaper regions.",
-   "Net in-migration of retired people gives it an older population, because they move to where the services are.",
-   "Net out-migration of retired people gives it a young population, because they move to where the services are."
+   "Net out-migration of young, educated workers gives it a young population, because they move to where the jobs are.",
+   "Net in-migration of young, educated workers gives it an older population, because they move to where the jobs are.",
+   "Net out-migration of young, educated workers gives it an older population, because they move to where the jobs are."
   ]
  },
  "geo-region-concept-s4.1.4": {
@@ -81,30 +81,30 @@
   ]
  },
  "geo-region-concept-s4.1.5": {
-  "q": "Which place usually holds a core region's universities and research institutions, which supply skilled workers?",
-  "a": "The capital city with the seat of government.",
+  "q": "What do a core region's universities and research institutions supply, and which city is usually found there?",
+  "a": "Universities and research institutions, which supply skilled workers, and usually the capital city with the seat of government.",
   "d": [
-   "A large market town with a regional airport.",
-   "A rural village with a regional hospital.",
-   "A coastal fishing port with a ferry terminal."
+   "Universities and research institutions, which supply skilled workers, and usually a large market town with a regional airport.",
+   "Universities and research institutions, which supply unskilled labour, and usually the capital city with the seat of government.",
+   "Universities and research institutions, which supply unskilled labour, and usually a large market town with a regional airport."
   ]
  },
  "geo-region-concept-s4.1.6": {
   "q": "What causes a core region to develop, and what does agglomeration mean?",
   "a": "Accessibility, a large market and labour force, an early start, government and capital functions, and agglomeration, where firms cluster together to gain from nearby suppliers, customers and workers.",
   "d": [
+   "Accessibility, a large market and labour force, an early start, government and capital functions, and agglomeration, where firms spread apart to avoid competing for nearby suppliers, customers and workers.",
    "Accessibility, a large market and labour force, a late start, cheap land, and agglomeration, where firms cluster together to gain from nearby suppliers, customers and workers.",
-   "Accessibility, a large market and labour force, an early start, government and capital functions, and agglomeration, where firms merge into one large company, sharing their suppliers, customers and workers.",
-   "Accessibility, a large market and labour force, a late start, cheap land, and agglomeration, where firms merge into one large company, sharing their suppliers, customers and workers."
+   "Accessibility, a large market and labour force, a late start, cheap land, and agglomeration, where firms spread apart to avoid competing for nearby suppliers, customers and workers."
   ]
  },
  "geo-region-concept-s4.1.7": {
-  "q": "In a core region, what are the problems of success, given that urban sprawl means the city spreading outwards over farmland?",
-  "a": "Congestion, high house prices, urban sprawl and pressure on services.",
+  "q": "What are the problems of success in a core region, and what is urban sprawl?",
+  "a": "Congestion, high house prices, urban sprawl (the city spreading outwards over farmland) and pressure on services.",
   "d": [
-   "Congestion, falling house prices, urban sprawl and spare capacity in services.",
-   "Congestion, high house prices, urban sprawl and spare capacity in services.",
-   "Congestion, falling house prices, urban sprawl and pressure on services."
+   "Congestion, high house prices, urban sprawl (the city shrinking inwards as people leave) and pressure on services.",
+   "Congestion, falling house prices, urban sprawl (the city spreading outwards over farmland) and spare capacity in services.",
+   "Congestion, falling house prices, urban sprawl (the city shrinking inwards as people leave) and spare capacity in services."
   ]
  },
  "geo-region-concept-s4.1.b": {
@@ -112,8 +112,8 @@
   "a": "A strong, growing economy and high incomes, with population, investment and decision-making all concentrated there.",
   "d": [
    "A strong, growing economy and high incomes, with population, investment and decision-making all spread out across the country.",
-   "A slow, stable economy and low incomes, with population, investment and decision-making all concentrated there.",
-   "A slow, stable economy and low incomes, with population, investment and decision-making all spread out across the country."
+   "A slow, stable economy and average incomes, with population, investment and decision-making all concentrated there.",
+   "A slow, stable economy and average incomes, with population, investment and decision-making all spread out across the country."
   ]
  },
  "geo-region-concept-s4.2.0": {
@@ -147,30 +147,30 @@
   "skip": true
  },
  "geo-region-concept-s4.3.0": {
-  "q": "How does a peripheral region's location affect access, and what does that cost?",
+  "q": "How does a peripheral region's location affect access, and what does that make costly?",
   "a": "Remote location and poor access to markets and services, so it is costly to sell goods or reach shops, hospitals and schools.",
   "d": [
-   "Central location and good access to markets and services, so it is cheap to sell goods or reach shops, hospitals and schools.",
-   "Central location and good access to markets and services, so it is cheap to buy raw materials or reach ports and airports.",
-   "Central location and good access to markets and services, so it is easy to sell goods or reach shops, hospitals and schools."
+   "Remote location and poor access to markets and services, so it is costly to buy raw materials or reach ports, airports and universities.",
+   "Central location but congested access to markets and services, so it is costly to sell goods or reach shops, hospitals and schools.",
+   "Central location but congested access to markets and services, so it is costly to buy raw materials or reach ports, airports and universities."
   ]
  },
  "geo-region-concept-s4.3.1": {
   "q": "What physical conditions affect a peripheral region, and what do they do to farmers?",
   "a": "Mountains, high rainfall, poor soils and a short growing season, which limit what farmers can produce.",
   "d": [
-   "Flat land, low rainfall, fertile soils and a long growing season, which let farmers produce a wide range of crops.",
-   "Flat land, high rainfall, fertile soils and a long growing season, which let farmers produce a wide range of crops.",
-   "Mountains, low rainfall, fertile soils and a long growing season, which let farmers produce a wide range of crops."
+   "Mountains, high rainfall, poor soils and a short growing season, which force farmers to grow only cereal crops.",
+   "Flat land, high rainfall, fertile soils and a short growing season, which limit what farmers can produce.",
+   "Flat land, high rainfall, fertile soils and a short growing season, which force farmers to grow only cereal crops."
   ]
  },
  "geo-region-concept-s4.3.2": {
   "q": "On which type of activity does a peripheral region depend, and what does it include?",
   "a": "Dependence on primary activity (taking materials from land and sea): small farms, fishing and forestry.",
   "d": [
-   "Dependence on secondary activity (making goods in factories): small workshops, assembly and packaging.",
-   "Dependence on tertiary activity (providing services): call centres, banking and retail.",
-   "Dependence on secondary activity (making goods in factories): large factories, shipbuilding and car assembly."
+   "Dependence on primary activity (taking materials from land and sea): small workshops, assembly and packaging.",
+   "Dependence on secondary activity (making goods in factories): small farms, fishing and forestry.",
+   "Dependence on secondary activity (making goods in factories): small workshops, assembly and packaging."
   ]
  },
  "geo-region-concept-s4.3.3": {
@@ -178,8 +178,8 @@
   "a": "Low incomes and higher unemployment, so people look elsewhere for work, or underemployment (working fewer hours or in lower-skilled jobs than they want).",
   "d": [
    "Low incomes and higher unemployment, so people look elsewhere for work, or underemployment (working more hours or in higher-skilled jobs than they want).",
-   "High incomes and lower unemployment, so people move in to take up work, or underemployment (working fewer hours or in lower-skilled jobs than they want).",
-   "High incomes and lower unemployment, so people move in to take up work, or underemployment (working more hours or in higher-skilled jobs than they want)."
+   "High incomes and higher unemployment, so people look elsewhere for work, or underemployment (working fewer hours or in lower-skilled jobs than they want).",
+   "High incomes and higher unemployment, so people look elsewhere for work, or underemployment (working more hours or in higher-skilled jobs than they want)."
   ]
  },
  "geo-region-concept-s4.3.4": {
@@ -195,27 +195,27 @@
   "q": "What are services and settlements like in a peripheral region, and what does that mean for providing services?",
   "a": "Fewer services, and small, scattered settlements, which means services are costly to provide.",
   "d": [
-   "More services, and large, compact settlements, which means services are cheap to provide.",
-   "Fewer services, and large, compact settlements, which means services are cheap to provide.",
-   "More services, and small, scattered settlements, which means services are costly to provide."
+   "Fewer services, and large, compact settlements, which means services are costly to provide.",
+   "Fewer services, and small, scattered settlements, which means services are cheap to provide.",
+   "Fewer services, and large, compact settlements, which means services are cheap to provide."
   ]
  },
  "geo-region-concept-s4.3.b": {
   "q": "How is a peripheral region defined, and how do its problems affect people and the region?",
   "a": "A region distant, physically or economically, from the core, with a weaker economy and fewer opportunities; its problems feed each other, so people leave and it falls further behind.",
   "d": [
-   "A region distant physically but not economically, from the core, with a weaker economy and fewer opportunities; its problems feed each other, so people leave and it falls further behind.",
-   "A region distant, physically or economically, from the core, with a weaker economy and fewer opportunities; its problems are solved by investment from the core, so people stay and it slowly catches up.",
-   "A region distant physically but not economically, from the core, with a weaker economy and fewer opportunities; its problems are solved by investment from the core, so people stay and it slowly catches up."
+   "A region distant, but only physically, from the core, with a weaker economy and fewer opportunities; its problems feed each other, so people leave and it falls further behind.",
+   "A region distant, physically or economically, from the core, with a weaker economy and fewer opportunities; its problems balance out, so people stay and it slowly catches up.",
+   "A region distant, but only physically, from the core, with a weaker economy and fewer opportunities; its problems balance out, so people stay and it slowly catches up."
   ]
  },
  "geo-region-concept-s4.4.0": {
   "q": "Where do EU regional and cohesion funds and state agencies channel investment, and what are the funds meant to do?",
   "a": "Into the periphery; the funds are meant to narrow the gap between richer and poorer regions.",
   "d": [
-   "Into the core; the funds are meant to protect the competitiveness of the richest regions.",
-   "Into the core; the funds are meant to attract more firms and workers to the richest regions.",
-   "Into the core; the funds are meant to protect the core's competitiveness against the periphery."
+   "Into the periphery; the funds are meant to protect the competitiveness of the richest regions.",
+   "Into the core; the funds are meant to narrow the gap between richer and poorer regions.",
+   "Into the core; the funds are meant to protect the competitiveness of the richest regions."
   ]
  }
 }

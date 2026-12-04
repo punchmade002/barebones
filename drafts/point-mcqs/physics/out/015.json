@@ -45,12 +45,12 @@
   ]
  },
  "phy19-s2.0.3": {
-  "q": "A resistor is a component with a chosen resistance. Which instrument measures resistance?",
-  "a": "An ohmmeter.",
+  "q": "What is a resistor, and which instrument measures resistance?",
+  "a": "A component with a chosen resistance, and resistance is measured with an ohmmeter.",
   "d": [
-   "An ammeter.",
-   "A voltmeter.",
-   "A wattmeter."
+   "A component with a chosen resistance, and resistance is measured with an ammeter.",
+   "A component with a chosen p.d., and resistance is measured with an ohmmeter.",
+   "A component with a chosen p.d., and resistance is measured with an ammeter."
   ]
  },
  "phy19-s2.0.4": {
@@ -59,25 +59,25 @@
   "d": [
    "By changing the length of wire the current passes through, because a longer length gives a smaller resistance.",
    "By changing the cross-sectional area of wire the current passes through, because a thicker wire gives a larger resistance.",
-   "By changing the temperature of the wire the current passes through, because a hotter wire gives a smaller resistance."
+   "By changing the cross-sectional area of wire the current passes through, because a thinner wire gives a smaller resistance."
   ]
  },
  "phy19-s2.0.6": {
   "q": "What does R = V/I define, and does it mean that R is constant?",
   "a": "It is the definition of resistance and applies to any component; it does not mean R is constant, which is what Ohm's law tests.",
   "d": [
-   "It is the definition of resistance and applies to any component; it means R is constant, which is what Ohm's law tests.",
-   "It is the definition of resistance and applies to ohmic conductors; it does not mean R is constant, which is what Ohm's law tests.",
-   "It is the definition of resistance and applies to ohmic conductors; it means R is constant, which is what Ohm's law tests."
+   "It is the definition of resistance and applies to any component; it means R is constant, so Ohm's law adds nothing.",
+   "It is a special case that applies only to ohmic conductors; it does not mean R is constant, which is what Ohm's law tests.",
+   "It is a special case that applies only to ohmic conductors; it means R is constant, so Ohm's law adds nothing."
   ]
  },
  "phy19-s2.0.b": {
   "q": "In general terms, what is resistance a measure of?",
   "a": "How much a component opposes the flow of current.",
   "d": [
-   "How easily a component lets current through.",
-   "How much energy a component turns into light.",
-   "How much a component speeds up the flow of current."
+   "How much energy a component stores from the flow of current.",
+   "How much a component speeds up the flow of current.",
+   "How much charge a component stores from the flow of current."
   ]
  },
  "phy19-s2.1.0": {
@@ -138,9 +138,9 @@
   "q": "What does an ohmic conductor give on a graph of I against V, what is the gradient, and what does a steeper graph mean?",
   "a": "A straight line through the origin; the gradient is 1/R, so a steeper graph means a smaller resistance.",
   "d": [
+   "A curve through the origin; the gradient is 1/R, so a steeper graph means a smaller resistance.",
    "A straight line through the origin; the gradient is R, so a steeper graph means a larger resistance.",
-   "A straight line not through the origin; the gradient is 1/R, so a steeper graph means a smaller resistance.",
-   "A straight line not through the origin; the gradient is R, so a steeper graph means a larger resistance."
+   "A curve through the origin; the gradient is R, so a steeper graph means a larger resistance."
   ]
  },
  "phy19-s2.2.1": {
@@ -156,9 +156,9 @@
   "q": "In what order should you work through a calculation using V = IR?",
   "a": "Write the formula, convert units, substitute, then give the answer with its unit.",
   "d": [
-   "Substitute, write the formula, convert units, then give the answer with its unit.",
+   "Convert units, write the formula, substitute, then give the answer with its unit.",
    "Write the formula, substitute, convert units, then give the answer with its unit.",
-   "Write the formula, convert units, give the answer with its unit, then substitute."
+   "Substitute, write the formula, convert units, then give the answer with its unit."
   ]
  },
  "phy19-s2.2.3": {
@@ -167,7 +167,7 @@
   "d": [
    "V = I/R = 0.50 / 24 = 0.021 V.",
    "V = R/I = 24 / 0.50 = 48 V.",
-   "V = IR = 0.50 × 24 = 1.2 V."
+   "V = I + R = 0.50 + 24 = 24.5 V."
   ]
  },
  "phy19-s2.2.4": {
@@ -176,7 +176,7 @@
   "d": [
    "R = I/V = 0.30/6.0 = 0.050 Ω.",
    "R = VI = 6.0 × 0.30 = 1.8 Ω.",
-   "R = V/I = 6.0/0.30 = 2.0 Ω."
+   "R = V − I = 6.0 − 0.30 = 5.7 Ω."
   ]
  },
  "phy19-s2.2.5": {
@@ -201,12 +201,12 @@
   ]
  },
  "phy19-s2.3.1": {
-  "q": "Which supply and which meter are used to verify Ohm's law with a fixed resistor, an ammeter, a switch and connecting leads?",
-  "a": "A variable d.c. supply and a voltmeter.",
+  "q": "Which apparatus is used to verify Ohm's law with a resistor?",
+  "a": "A variable d.c. supply, a fixed resistor, an ammeter, a voltmeter, a switch and connecting leads.",
   "d": [
-   "A variable a.c. supply and a voltmeter.",
-   "A variable d.c. supply and an ohmmeter.",
-   "A variable a.c. supply and an ohmmeter."
+   "A variable a.c. supply, a filament lamp, an ammeter, a voltmeter, a switch and connecting leads.",
+   "A variable a.c. supply, a fixed resistor, an ammeter, an ohmmeter, a switch and connecting leads.",
+   "A variable d.c. supply, a filament lamp, an ammeter, an ohmmeter, a switch and connecting leads."
   ]
  },
  "phy19-s2.3.2": {

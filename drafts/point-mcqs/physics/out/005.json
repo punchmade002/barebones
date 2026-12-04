@@ -4,17 +4,17 @@
   "a": "Test the same prediction with the same decision rule, and quote the numbers from the table.",
   "d": [
    "Test the same prediction with the same decision rule, and describe the trend in the table in words.",
-   "Test a different prediction with the same decision rule, and quote the numbers from the table.",
-   "Test a different prediction with the same decision rule, and describe the trend in the table in words."
+   "Test a different prediction with a looser decision rule, and quote the numbers from the table.",
+   "Test a different prediction with a looser decision rule, and describe the trend in the table in words."
   ]
  },
  "phy1-s5.6.b": {
   "q": "What two things make the verification of a model convincing?",
   "a": "Good-quality evidence, and agreement between the prediction and the data within the uncertainty.",
   "d": [
+   "Good-quality evidence, and exact equality between the prediction and the data in every reading.",
    "A large amount of evidence, and agreement between the prediction and the data within the uncertainty.",
-   "Good-quality evidence, and a steady trend in the data as the prediction rises.",
-   "A large amount of evidence, and a steady trend in the data as the prediction rises."
+   "A large amount of evidence, and exact equality between the prediction and the data in every reading."
   ]
  },
  "phy1-s5.7.0": {
@@ -32,7 +32,7 @@
   "d": [
    "Check the model's assumptions first, and then check the method, for example for a systematic error.",
    "Check the method first, for example for a systematic error, and then replace the model with a new one.",
-   "Check the model's assumptions first, and then replace the model with a new one."
+   "Replace the model first, and then check the method, for example for a systematic error."
   ]
  },
  "phy1-s5.7.2": {
@@ -40,35 +40,35 @@
   "a": "The model needs changing, since the mismatch keeps appearing under well-controlled conditions.",
   "d": [
    "The model should be kept, since the mismatch is most likely a hidden systematic error.",
-   "The model should be kept, since a later test would probably confirm it under the same conditions.",
-   "The model should be kept, since its assumptions are already known to be true in this case."
+   "The data should be discarded, since the mismatch is most likely a random slip.",
+   "The test should be rerun until it agrees, since the mismatch is likely a fluke."
   ]
  },
  "phy1-s5.7.3": {
   "q": "What has been shown about a verified model, could a later test still fail it, and over what range does it hold?",
   "a": "It has been supported, not proved; a later test might fail it, and it holds only over the range tested.",
   "d": [
-   "It has been proved, not just supported; a later test cannot fail it, and it holds over every range.",
-   "It has been supported, not proved; a later test might fail it, and it holds over every range.",
-   "It has been proved, not just supported; a later test cannot fail it, and it holds only over the range tested."
+   "It has been proved, not just supported; a later test cannot fail it, and it holds only over the range tested.",
+   "It has been proved, not just supported; a later test might fail it, and it holds over every range.",
+   "It has been supported, not proved; a later test cannot fail it, and it holds over every range."
   ]
  },
  "phy1-s5.7.b": {
   "q": "What does a mismatch between data and a model tell you, and does the order in which you look for causes matter?",
   "a": "It is information, but it does not automatically mean the model is wrong, and the order you check causes in matters.",
   "d": [
-   "It is information, and it automatically means the model is wrong, and the order you check causes in matters.",
+   "It is information, so it automatically means the model is wrong, and the order you check causes in matters.",
    "It is information, but it does not automatically mean the model is wrong, and the order you check causes in is unimportant.",
-   "It is information, and it automatically means the model is wrong, and the order you check causes in is unimportant."
+   "It is information, so it automatically means the model is wrong, and the order you check causes in is unimportant."
   ]
  },
  "phy1-s5.8.0": {
   "q": "When a measurement contradicts a model's prediction, how is the model changed?",
   "a": "It is revised, by removing an assumption or adding a term, or else replaced.",
   "d": [
+   "It is revised, by changing the data or adding a term, or else replaced.",
    "It is revised, by removing an assumption or adding a term, or else the measurement is discarded.",
-   "It is revised, by removing an assumption or adding a term, or else the measurement is rerun until it agrees.",
-   "It is revised, by removing an assumption or adding a term, or else the prediction is rewritten to match the data."
+   "It is revised, by changing the data or adding a term, or else the measurement is discarded."
   ]
  },
  "phy1-s5.8.1": {
@@ -76,17 +76,17 @@
   "a": "The newer model includes the older as a limiting case; Newtonian mechanics still works at everyday speeds.",
   "d": [
    "The newer model includes the older as a limiting case; Newtonian mechanics still works near the speed of light.",
-   "The newer model is unrelated to the older one; Newtonian mechanics still works at everyday speeds.",
-   "The newer model is unrelated to the older one; Newtonian mechanics still works near the speed of light."
+   "The older model includes the newer as a limiting case; Newtonian mechanics still works at everyday speeds.",
+   "The older model includes the newer as a limiting case; Newtonian mechanics still works near the speed of light."
   ]
  },
  "phy1-s5.8.2": {
   "q": "In what order did the atomic model change, and which model is described as forever being updated?",
   "a": "Thomson, Rutherford, Bohr, then quantum-mechanical; the standard model is the one forever being updated.",
   "d": [
+   "Thomson, Rutherford, Bohr, then quantum-mechanical; the Bohr model is the one forever being updated.",
    "Thomson, Bohr, Rutherford, then quantum-mechanical; the standard model is the one forever being updated.",
-   "Thomson, Rutherford, Bohr, then quantum-mechanical; the quantum-mechanical model is the one forever being updated.",
-   "Thomson, Bohr, Rutherford, then quantum-mechanical; the quantum-mechanical model is the one forever being updated."
+   "Thomson, Bohr, Rutherford, then quantum-mechanical; the Bohr model is the one forever being updated."
   ]
  },
  "phy1-s5.8.3": {
@@ -102,9 +102,9 @@
   "q": "What happens when rival models exist, and how do you decide which one is better?",
   "a": "They can coexist until data decide; the better one fits all the data and makes testable predictions.",
   "d": [
-   "They can coexist until data decide; the better one fits the data it was first built on and makes testable predictions.",
+   "They can coexist until data decide; the better one is the one most scientists prefer and the easier to teach.",
    "The older one is dropped at once; the better one fits all the data and makes testable predictions.",
-   "The older one is dropped at once; the better one fits the data it was first built on and makes testable predictions."
+   "The older one is dropped at once; the better one is the one most scientists prefer and the easier to teach."
   ]
  },
  "phy1-s5.8.b": {
@@ -112,8 +112,8 @@
   "a": "No; new measurements can confirm, refine or overturn them, and the best evidence is often a prediction made before anyone saw it.",
   "d": [
    "No; new measurements can confirm, refine or overturn them, and the best evidence is often agreement with data already collected.",
-   "Yes, once verified; new measurements can confirm them, and the best evidence is often a prediction made before anyone saw it.",
-   "Yes, once verified; new measurements can confirm them, and the best evidence is often agreement with data already collected."
+   "Yes, once verified; new measurements can only confirm them, and the best evidence is often a prediction made before anyone saw it.",
+   "Yes, once verified; new measurements can only confirm them, and the best evidence is often agreement with data already collected."
   ]
  },
  "phy1-s6.0.0": {
@@ -139,8 +139,8 @@
   "a": "Part of normal teaching and learning, drawing on selected outcomes and the themes Technology, Health and Sustainability.",
   "d": [
    "Part of normal teaching and learning, drawing on selected outcomes and the themes Technology, Energy and Environment.",
-   "An optional extra taken alongside the course, drawing on selected outcomes and the themes Technology, Health and Sustainability.",
-   "An optional extra taken alongside the course, drawing on selected outcomes and the themes Technology, Energy and Environment."
+   "A separate project after the course ends, drawing on selected outcomes and the themes Technology, Health and Sustainability.",
+   "A separate project after the course ends, drawing on selected outcomes and the themes Technology, Energy and Environment."
   ]
  },
  "phy1-s6.0.3": {
@@ -156,18 +156,18 @@
   "q": "How many hours of work does the specification envisage for the investigation, and what covers how it is organised?",
   "a": "Up to 20 hours of work in total, with its organisation covered by an NCCA guidance document.",
   "d": [
-   "Up to 20 hours of work in total, with its organisation covered by the SEC's annual brief.",
+   "Up to 20 hours of work in total, with its organisation covered by an SEC marking scheme.",
    "Up to 40 hours of work in total, with its organisation covered by an NCCA guidance document.",
-   "Up to 40 hours of work in total, with its organisation covered by the SEC's annual brief."
+   "Up to 40 hours of work in total, with its organisation covered by an SEC marking scheme."
   ]
  },
  "phy1-s6.0.b": {
   "q": "What is the status of the Physics in Practice Investigation, and what does it use the chapter's skills for?",
   "a": "It is part of your Leaving Cert grade, and it puts the chapter's skills to work on a real issue.",
   "d": [
-   "It is part of your Leaving Cert grade, and it puts the chapter's skills to work on a hypothetical issue.",
+   "It is part of your Leaving Cert grade, and it puts the chapter's skills to work on set textbook problems.",
    "It is an optional extra to your grade, and it puts the chapter's skills to work on a real issue.",
-   "It is an optional extra to your grade, and it puts the chapter's skills to work on a hypothetical issue."
+   "It is an optional extra to your grade, and it puts the chapter's skills to work on set textbook problems."
   ]
  },
  "phy1-s6.1.0": {
@@ -184,8 +184,8 @@
   "a": "It includes stimulus material that sets a context for the investigation.",
   "d": [
    "It includes a list of approved experiments that sets a context for the investigation.",
-   "It includes a fixed set of experimental results that sets a context for the investigation.",
-   "It includes a list of approved research websites that sets a context for the investigation."
+   "It includes a sample student report that sets a context for the investigation.",
+   "It includes a set of worked solutions that sets a context for the investigation."
   ]
  },
  "phy1-s6.1.2": {
@@ -204,18 +204,18 @@
   "q": "What does the investigation brief tell you, and when does it give you something to start thinking about?",
   "a": "It tells you what the investigation requires, and gives you something to think about well before the work begins.",
   "d": [
-   "It tells you what the investigation requires, and gives you something to think about once the experiment begins.",
-   "It tells you which experiment to carry out, and gives you something to think about well before the work begins.",
-   "It tells you which experiment to carry out, and gives you something to think about once the experiment begins."
+   "It tells you what the investigation requires, and gives you something to think about only once the experiment begins.",
+   "It tells you the answers the investigation expects, and gives you something to think about well before the work begins.",
+   "It tells you the answers the investigation expects, and gives you something to think about only once the experiment begins."
   ]
  },
  "phy1-s6.2.0": {
   "q": "What is the scientific research part of the investigation, and what may the knowledge gained inform?",
   "a": "You gather, process and evaluate information from secondary sources, and the knowledge may inform your experimental work.",
   "d": [
-   "You gather, process and evaluate information from secondary sources, and the knowledge may replace the need for your experiment.",
+   "You gather, process and evaluate information from secondary sources, and the knowledge may set the marks for your report.",
    "You gather, process and evaluate information from primary sources, and the knowledge may inform your experimental work.",
-   "You gather, process and evaluate information from primary sources, and the knowledge may replace the need for your experiment."
+   "You gather, process and evaluate information from primary sources, and the knowledge may set the marks for your report."
   ]
  }
 }

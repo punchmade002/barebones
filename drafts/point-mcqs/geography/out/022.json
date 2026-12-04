@@ -36,21 +36,21 @@
   ]
  },
  "geo-option-culture-identity-s3.18.0": {
-  "q": "Competing claims to holy sites and territory arise because each side may see the same place as sacred. Which city is the example?",
-  "a": "Jerusalem.",
+  "q": "Which factor in religious conflict involves rival claims to sacred places, which city is the example, and why do such claims cause conflict?",
+  "a": "Competing claims to holy sites and territory, as in Jerusalem, because each side may see the same place as sacred.",
   "d": [
-   "Belfast.",
-   "Derry.",
-   "Armagh."
+   "Competing claims to holy sites and territory, as in Jerusalem, because each side may see the same place as strategically valuable.",
+   "Competing claims to holy sites and territory, as in Belfast, because each side may see the same place as sacred.",
+   "Competing claims to holy sites and territory, as in Belfast, because each side may see the same place as strategically valuable."
   ]
  },
  "geo-option-culture-identity-s3.18.1": {
-  "q": "Which factor in religious conflict leads a religious divide to become a divide over who governs?",
-  "a": "Religion overlapping with national identity and political power.",
+  "q": "Which factor feeds conflict when a religious divide becomes a political one, and what does the divide then become?",
+  "a": "Religion overlapping with national identity and political power, so a religious divide also becomes a divide over who governs.",
   "d": [
-   "Religion overlapping with language and economic class.",
-   "Religion overlapping with language and local custom.",
-   "Religion overlapping with farming and local custom."
+   "Religion overlapping with national identity and political power, so a religious divide also becomes a divide over who controls holy sites.",
+   "Religion overlapping with language and economic class, so a religious divide also becomes a divide over who governs.",
+   "Religion overlapping with language and economic class, so a religious divide also becomes a divide over who controls holy sites."
   ]
  },
  "geo-option-culture-identity-s3.19.0": {
@@ -72,12 +72,12 @@
   ]
  },
  "geo-option-culture-identity-s3.19.3": {
-  "q": "In which areas did Catholics in Northern Ireland face discrimination, and in which city was gerrymandering (drawing boundaries to favour one group) an example?",
+  "q": "In which areas did Catholics in Northern Ireland face discrimination, including gerrymandering, and in which city is gerrymandering the example?",
   "a": "Housing, jobs and local voting, with gerrymandering as in Derry.",
   "d": [
    "Housing, jobs and local voting, with gerrymandering as in Armagh.",
-   "Housing, schooling and policing, with gerrymandering as in Derry.",
-   "Housing, schooling and policing, with gerrymandering as in Armagh."
+   "Housing, schooling and taxation, with gerrymandering as in Derry.",
+   "Housing, schooling and taxation, with gerrymandering as in Armagh."
   ]
  },
  "geo-option-culture-identity-s3.20.0": {
@@ -91,11 +91,11 @@
  },
  "geo-option-culture-identity-s3.20.1": {
   "q": "Roughly how many people did the Troubles kill between the late 1960s and 1998?",
-  "a": "About 3,500 people were killed.",
+  "a": "Over 3,500 people were killed.",
   "d": [
-   "About 350 people were killed.",
-   "About 13,000 people were killed.",
-   "About 35,000 people were killed."
+   "Fewer than 350 people were killed.",
+   "Over 13,000 people were killed.",
+   "Over 35,000 people were killed."
   ]
  },
  "geo-option-culture-identity-s3.20.3": {
@@ -108,7 +108,7 @@
   ]
  },
  "geo-option-culture-identity-s3.21.0": {
-  "q": "When was the Belfast Agreement signed, and what does its consent principle say about Northern Ireland's status?",
+  "q": "When was the Good Friday (Belfast) Agreement signed, and what does its consent principle say about Northern Ireland's status?",
   "a": "10 April 1998; no change in Northern Ireland's status without the consent of its people.",
   "d": [
    "10 April 1998; no change in Northern Ireland's status without the consent of the British Parliament.",
@@ -189,39 +189,39 @@
   ]
  },
  "geo-option-culture-identity-s5.0.3": {
-  "q": "A nation is defined by identity, not by a government. What do its members share?",
-  "a": "Culture and history.",
+  "q": "What do the members of a nation share, and what defines a nation?",
+  "a": "They share culture and history, and a nation is defined by identity, not by a government.",
   "d": [
-   "Territory and laws.",
-   "A currency and borders.",
-   "Wealth and trade."
+   "They share culture and history, and a nation is defined by a government, not by identity.",
+   "They share territory and laws, and a nation is defined by identity, not by a government.",
+   "They share territory and laws, and a nation is defined by a government, not by identity."
   ]
  },
  "geo-option-culture-identity-s5.0.5": {
-  "q": "A nation state is a state whose people largely form one nation. Which countries are given as examples?",
-  "a": "Iceland, Portugal or Japan.",
+  "q": "What is a nation state, and which countries are given as examples?",
+  "a": "A state whose people largely form one nation, as in Iceland, Portugal or Japan.",
   "d": [
-   "Belgium, Switzerland or Spain.",
-   "The UK, Belgium or Switzerland.",
-   "The UK, Spain or Belgium."
+   "A state whose people largely form one nation, as in Belgium, Switzerland or Spain.",
+   "A state containing several nations, as in Iceland, Portugal or Japan.",
+   "A state containing several nations, as in Belgium, Switzerland or Spain."
   ]
  },
  "geo-option-culture-identity-s5.0.6": {
-  "q": "The UK, Belgium, Switzerland and Spain are examples of what kind of state?",
-  "a": "A state containing several nations.",
+  "q": "What is a multinational state, and which countries are given as examples?",
+  "a": "A state containing several nations, as in the UK, Belgium, Switzerland or Spain.",
   "d": [
-   "A single nation split into states.",
-   "A state whose people form one nation.",
-   "A state ruled by religious leaders."
+   "A single nation split across several states, as in the UK, Belgium, Switzerland or Spain.",
+   "A state containing several nations, as in Iceland, Portugal or Japan.",
+   "A single nation split across several states, as in Iceland, Portugal or Japan."
   ]
  },
  "geo-option-culture-identity-s5.10.0": {
-  "q": "Which approaches give regions control of their own affairs through self-rule within the state, and which states show them?",
+  "q": "Which approaches give regions control of their own affairs by dividing power or granting self-rule, and which states show them?",
   "a": "Federalism and autonomy, as in Belgium, Switzerland and Spain's autonomous communities.",
   "d": [
-   "Multiculturalism and power-sharing, as in Canada, Lebanon and Northern Ireland.",
-   "Power-sharing and multiculturalism, as in Northern Ireland and Lebanon.",
-   "Power-sharing and multiculturalism, as in the UK, Canada and Lebanon."
+   "Power-sharing and multiculturalism, as in Belgium, Switzerland and Spain's autonomous communities.",
+   "Federalism and autonomy, as in the UK, Northern Ireland and Lebanon.",
+   "Power-sharing and multiculturalism, as in the UK, Northern Ireland and Lebanon."
   ]
  }
 }

@@ -27,12 +27,12 @@
   ]
  },
  "geo-economic-environment-s2.9.2": {
-  "q": "What causes thermal pollution of rivers, by returning water to them warmer than it was taken?",
-  "a": "Cooling water from power stations.",
+  "q": "What causes thermal pollution of rivers, and how does the water differ when it is returned?",
+  "a": "Cooling water from power stations, returned to the river warmer than it was taken.",
   "d": [
-   "Ballast water from oil tankers.",
-   "Sewage discharge from coastal towns.",
-   "Runoff from peat-cutting bogs."
+   "Cooling water from power stations, returned to the river cooler than it was taken.",
+   "Ballast water from oil tankers, returned to the river warmer than it was taken.",
+   "Ballast water from oil tankers, returned to the river cooler than it was taken."
   ]
  },
  "geo-economic-environment-s2.10.2": {
@@ -102,18 +102,18 @@
   "q": "How does glacial abrasion work, what is it compared to, and what does it produce?",
   "a": "Rock fragments frozen into the ice base scrape and polish the bedrock, like sandpaper on wood, producing striations, polished rock and rock flour.",
   "d": [
-   "Meltwater freezing in joints tears blocks from the bedrock, like a crowbar levering stone, producing jagged faces and loose blocks.",
-   "Water freezing in rock cracks expands and breaks off fragments, like a wedge splitting wood, producing angular scree and loose debris.",
-   "Rock fragments frozen into the ice base tear blocks from the bedrock, like a crowbar levering stone, producing jagged faces and loose blocks."
+   "Meltwater freezing in joints tears blocks from the bedrock, like a crowbar levering stone, producing striations, polished rock and rock flour.",
+   "Meltwater freezing in joints tears blocks from the bedrock, like sandpaper on wood, producing jagged faces, loose blocks and angular debris.",
+   "Rock fragments frozen into the ice base scrape and polish the bedrock, like a crowbar levering stone, producing jagged faces, loose blocks and angular debris."
   ]
  },
  "geo-glaciation-s1.7.1": {
-  "q": "In corrie formation, once the snow has turned to ice, what does the rotating glacier do?",
-  "a": "It plucks and abrades the back wall and floor, deepening the hollow and steepening the back wall.",
+  "q": "In corrie formation, what does the rotating glacier do once the snow has turned to ice?",
+  "a": "The rotating glacier plucks and abrades the back wall and floor, deepening the hollow and steepening the back wall.",
   "d": [
-   "It freezes and thaws the back wall and floor, deepening the hollow and steepening the back wall.",
-   "It deposits till on the back wall and floor, filling the hollow and gently sloping the back wall.",
-   "It plucks and abrades the valley floor below, deepening the valley and steepening the valley sides."
+   "The rotating glacier freezes and thaws the rim and lip, deepening the hollow and steepening the back wall.",
+   "The rotating glacier freezes and thaws the back wall and floor, filling the hollow and softening the back wall.",
+   "The rotating glacier plucks and abrades the rim and lip, filling the hollow and softening the back wall."
   ]
  },
  "geo-glaciation-s1.7.2": {
@@ -135,12 +135,12 @@
   ]
  },
  "geo-glaciation-s1.7.b": {
-  "q": "On a mountainside, which landform is where a mountain glacier begins, and whose ice feeds the valley glaciers below?",
-  "a": "An armchair-shaped hollow on the mountainside.",
+  "q": "What is a corrie, where does a mountain glacier start in it, and how is it linked to the valleys below?",
+  "a": "An armchair-shaped hollow where a mountain glacier begins; its ice feeds the valley glaciers below.",
   "d": [
-   "A pyramid-shaped peak on the mountainside.",
-   "A sharp-crested ridge on the mountainside.",
-   "A flat-bottomed valley on the mountainside."
+   "A pyramid-shaped peak where a mountain glacier ends; its ice feeds the valley glaciers below.",
+   "A pyramid-shaped peak where a mountain glacier begins; its meltwater feeds the valley rivers below.",
+   "An armchair-shaped hollow where a mountain glacier ends; its meltwater feeds the valley rivers below."
   ]
  },
  "geo-glaciation-s1.9.3": {
@@ -162,12 +162,12 @@
   ]
  },
  "geo-glaciation-s1.13.4": {
-  "q": "Fine parallel scratches are cut into bedrock by rock fragments. Where are the fragments held or carried, and what do the scratches show?",
-  "a": "In the base of the ice, showing the direction of ice flow.",
+  "q": "What are striations, what cuts them, and what do they show?",
+  "a": "Fine parallel scratches cut into bedrock by rock fragments held in the base of the ice, showing the direction of ice flow.",
   "d": [
-   "In meltwater beneath the ice, showing the direction of ice flow.",
-   "In the base of the ice, showing how thick the ice was.",
-   "In meltwater beneath the ice, showing how thick the ice was."
+   "Deep curved grooves cut into bedrock by meltwater freezing in joints under the ice, showing the direction of ice flow.",
+   "Deep curved grooves cut into bedrock by rock fragments held in the base of the ice, showing how thick the ice was.",
+   "Fine parallel scratches cut into bedrock by meltwater freezing in joints under the ice, showing how thick the ice was."
   ]
  },
  "geo-glaciation-s1.15.0": {
@@ -180,12 +180,12 @@
   ]
  },
  "geo-glaciation-s1.16.0": {
-  "q": "A lateral moraine is a ridge of till along the side of a glacier. What is it built from?",
-  "a": "Debris falling from the valley walls, such as frost-shattered rock.",
+  "q": "Where does a lateral moraine lie, and what is it built from?",
+  "a": "A ridge of till along the side of a glacier, built from debris falling from the valley walls, such as frost-shattered rock.",
   "d": [
-   "Debris scraped from the glacier floor, such as ground rock flour.",
-   "Debris carried by meltwater from the upland streams, such as sorted gravel.",
-   "Debris dropped where two glaciers join, such as stones from the middle."
+   "A ridge of till down the middle of a glacier, built from debris falling from the valley walls, such as frost-shattered rock.",
+   "A ridge of till along the side of a glacier, built from debris scraped from the glacier floor, such as ground rock flour.",
+   "A ridge of till down the middle of a glacier, built from debris scraped from the glacier floor, such as ground rock flour."
   ]
  },
  "geo-glaciation-s2.2.0": {
@@ -198,30 +198,30 @@
   ]
  },
  "geo-glaciation-s2.2.1": {
-  "q": "What triggers isostatic rebound, and how fast does the crust rise?",
+  "q": "What is isostatic rebound: what triggers it, and how does the crust respond?",
   "a": "When the ice melts and the load is removed, the crust slowly rises.",
   "d": [
-   "When the ice melts and the load is removed, the crust quickly rises.",
-   "When the ice forms and the load is added, the crust slowly rises.",
-   "When the ice forms and the load is added, the crust quickly rises."
+   "When the ice melts and sea level rises, the crust slowly sinks.",
+   "When the ice melts and sea level rises, the crust quickly rises.",
+   "When the ice melts and the load is removed, the crust quickly sinks."
   ]
  },
  "geo-glaciation-s2.6.0": {
-  "q": "What process forms a raised beach, and what does it leave above present high tide?",
+  "q": "What process forms a raised beach, and which former shore features does it leave above present high tide?",
   "a": "Isostatic uplift leaves a former beach, its cliffs and its rock platform above present high tide.",
   "d": [
-   "Isostatic uplift leaves a former river channel, its flood plain and its meanders above present high tide.",
    "A rise in sea level leaves a former beach, its cliffs and its rock platform above present high tide.",
-   "A rise in sea level leaves a former river channel, its flood plain and its meanders above present high tide."
+   "Isostatic uplift leaves a former beach, its sand dunes and its river delta above present high tide.",
+   "A rise in sea level leaves a former beach, its sand dunes and its river delta above present high tide."
   ]
  },
  "geo-glaciation-s2.6.1": {
-  "q": "What does an old steep slope inland of a former beach mark, and why is it now inland?",
+  "q": "What does an old steep slope behind a raised beach mark on an emergent coast, and why is it now inland?",
   "a": "The former sea cliffs, left inland because isostatic uplift raised the land.",
   "d": [
-   "The former sea cliffs, left inland because isostatic depression lowered the land.",
-   "The former sea cliffs, left inland because sea level rose relative to the land.",
-   "The former sea cliffs, left inland because the land was pushed up by ice sheets."
+   "The former rock platform, left inland because isostatic uplift raised the land.",
+   "The former sea cliffs, left inland because waves deposited shingle seaward.",
+   "The former rock platform, left inland because waves deposited shingle seaward."
   ]
  }
 }

@@ -3,45 +3,45 @@
   "q": "Why do local amenities and services matter to a housing estate, and what happens to an estate without them?",
   "a": "They meet residents' daily needs, and an estate without them isolates its residents.",
   "d": [
-   "They meet residents' daily needs, and an estate without them does not isolate its residents.",
-   "They add to residents' travel costs, and an estate without them isolates its residents.",
-   "They add to residents' travel costs, and an estate without them does not isolate its residents."
+   "They meet residents' daily needs, and an estate without them becomes overcrowded.",
+   "They lower the building cost of each house, and an estate without them isolates its residents.",
+   "They lower the building cost of each house, and an estate without them becomes overcrowded."
   ]
  },
  "hom-housing-s6.0.1": {
   "q": "Which way should a living room face to gain the most daylight and solar heat, and where do living rooms therefore go?",
   "a": "A south-facing living room gains the most daylight and solar heat, so living rooms go on the south side.",
   "d": [
+   "A south-facing bedroom gains the most daylight and solar heat, so bedrooms go on the south side.",
    "A north-facing living room gains the most daylight and solar heat, so living rooms go on the north side.",
-   "An east-facing living room gains the most daylight and solar heat, so living rooms go on the east side.",
-   "A west-facing living room gains the most daylight and solar heat, so living rooms go on the west side."
+   "A north-facing bedroom gains the most daylight and solar heat, so bedrooms go on the north side."
   ]
  },
  "hom-housing-s6.0.3": {
   "q": "What do the environmental factors in house design say about materials and about energy?",
   "a": "Use durable, sustainable, locally sourced materials, and minimise energy used in making them and in running the house.",
   "d": [
-   "Use durable, sustainable, imported materials, and minimise energy used in making them and in running the house.",
-   "Use durable, sustainable, locally sourced materials, and minimise energy used in making them, but ignore energy used in running the house.",
-   "Use durable, sustainable, imported materials, and minimise energy used in making them, but ignore energy used in running the house."
+   "Use durable, sustainable, locally sourced materials, and minimise energy used only during construction of the house.",
+   "Use cheap, recyclable, imported materials, and minimise energy used in making them and in running the house.",
+   "Use cheap, recyclable, imported materials, and minimise energy used only during construction of the house."
   ]
  },
  "hom-housing-s6.0.4": {
-  "q": "How should a house's scale and materials be chosen so that it does not look out of place?",
+  "q": "How should a house fit its surroundings so that it does not look out of place?",
   "a": "Its scale and materials should suit the landscape and neighbouring buildings.",
   "d": [
    "Its scale and materials should suit the owner's taste and the latest fashions.",
-   "Its scale and materials should suit the cost of the land and the owner's budget.",
-   "Its scale and materials should suit the size of the family and the owner's budget."
+   "Its cost and layout should suit the landscape and neighbouring buildings.",
+   "Its cost and layout should suit the owner's taste and the latest fashions."
   ]
  },
  "hom-housing-s6.0.5": {
   "q": "What do site slope and drainage affect in house design, and what must happen to water on the site?",
   "a": "They affect the layout, foundations and garden position, and water has to be drained away from the building.",
   "d": [
-   "They affect the layout, foundations and garden position, and water has to be drained towards the building.",
+   "They affect the layout, foundations and garden position, and water has to soak into the ground beneath the building.",
    "They affect the roof design, windows and chimney position, and water has to be drained away from the building.",
-   "They affect the roof design, windows and chimney position, and water has to be drained towards the building."
+   "They affect the roof design, windows and chimney position, and water has to soak into the ground beneath the building."
   ]
  },
  "hom-housing-s6.0.b": {
@@ -57,18 +57,18 @@
   "q": "What do the number and ages of family members determine in a home, and why?",
   "a": "The number of bedrooms, bathrooms and amount of living space, because a growing family needs more room than a couple.",
   "d": [
-   "The garden size, heating and roof type, because a growing family needs more garden space than a couple.",
-   "The price and location of the house, because a growing family needs more money than a couple.",
-   "The colour and style of the walls, because a growing family needs brighter rooms than a couple."
+   "The number of bedrooms, bathrooms and amount of living space, because a growing family qualifies for a bigger mortgage than a couple.",
+   "The garden size, heating and roof type, because a growing family needs more room than a couple.",
+   "The garden size, heating and roof type, because a growing family qualifies for a bigger mortgage than a couple."
   ]
  },
  "hom-housing-s6.1.1": {
-  "q": "How much storage for clothing, sports and garden equipment should a home have, so that belongings do not clutter the living areas?",
-  "a": "Storage in proportion to the size of the family.",
+  "q": "How much storage for clothing, sports and garden equipment should a home have, and why?",
+  "a": "Storage in proportion to the size of the family, so belongings do not clutter the living areas.",
   "d": [
-   "Storage in proportion to the size of the garden.",
-   "The same fixed amount of storage in every home.",
-   "Storage in proportion to the number of rooms."
+   "Storage in proportion to the size of the family, so the living areas are easier to heat.",
+   "The same fixed amount of storage in every home, so belongings do not clutter the living areas.",
+   "The same fixed amount of storage in every home, so the living areas are easier to heat."
   ]
  },
  "hom-housing-s6.1.2": {
@@ -84,18 +84,18 @@
   "q": "How should a home be designed to keep young children safe?",
   "a": "A layout that allows supervision, so adults can see and reach them easily.",
   "d": [
-   "A layout that keeps them in a separate wing, so adults can hear them from any room.",
-   "A layout with a lockable door on each room, so adults can keep them away from the stairs.",
-   "A layout that places their rooms on another floor, so adults can hear them from the hall."
+   "A layout that allows supervision, so adults can hear them from any room.",
+   "A layout that keeps their rooms apart, so adults can see and reach them easily.",
+   "A layout that keeps their rooms apart, so adults can hear them from any room."
   ]
  },
  "hom-housing-s6.1.4": {
-  "q": "Room use should be planned so that each room suits its function. What does a utility room for washing and drying achieve?",
-  "a": "It keeps laundry out of the kitchen.",
+  "q": "Why should room use be planned, and what does a utility room for washing and drying achieve?",
+  "a": "Each room suits its function, so a utility room for washing and drying keeps laundry out of the kitchen.",
   "d": [
-   "It keeps laundry out of the bedrooms.",
-   "It keeps laundry out of the living room.",
-   "It keeps laundry out of the hallway."
+   "Each room suits its function, so a utility room for washing and drying keeps laundry out of the bedrooms.",
+   "Each room suits its function, so a utility room for ironing and sewing keeps laundry out of the kitchen.",
+   "Each room suits its function, so a utility room for ironing and sewing keeps laundry out of the bedrooms."
   ]
  },
  "hom-housing-s6.1.5": {
@@ -108,34 +108,34 @@
   ]
  },
  "hom-housing-s6.1.6": {
-  "q": "What features make a home accessible for ageing or disability, so that it stays usable if someone's mobility changes?",
-  "a": "Wide doors, level access and an accessible bathroom.",
+  "q": "What features make a home accessible for ageing or disability, and why are they included?",
+  "a": "Wide doors, level access and an accessible bathroom, so the home stays usable if someone's mobility changes.",
   "d": [
-   "Narrow doors, stepped entrances and a steep staircase.",
-   "Wide windows, open-plan rooms and a sunny garden.",
-   "Dark carpets, narrow hallways and a high bath."
+   "Wide doors, level access and an accessible bathroom, so the home earns a better BER rating.",
+   "Wide windows, open-plan rooms and a second toilet, so the home stays usable if someone's mobility changes.",
+   "Wide windows, open-plan rooms and a second toilet, so the home earns a better BER rating."
   ]
  },
  "hom-housing-s6.1.b": {
-  "q": "Whom must a home suit, to avoid costly alterations later?",
-  "a": "The people living in it now and the people they will become.",
+  "q": "Whom must a home suit, and what does planning for this avoid?",
+  "a": "The people living in it now and the people they will become, which avoids costly alterations later.",
   "d": [
-   "The people who will first buy it and the people who later buy it.",
-   "The people who designed it and the people who built it.",
-   "The people who live nearby and the people who visit."
+   "The people living in it now and the people they will become, which avoids planning permission delays.",
+   "The people who first buy it and the people who later buy it, which avoids costly alterations later.",
+   "The people who first buy it and the people who later buy it, which avoids planning permission delays."
   ]
  },
  "hom-housing-s6.2.3": {
   "q": "What scale does a BER certificate use, and what does the very top band A0 mean?",
   "a": "A to G, with A the most efficient; the top band A0 uses no fossil fuel for heating.",
   "d": [
-   "A to G, with A the most efficient; the top band A0 burns fossil fuel for heating.",
+   "A to G, with A the most efficient; the top band A0 uses no electricity at all.",
    "A to E, with A the most efficient; the top band A0 uses no fossil fuel for heating.",
-   "A to E, with A the most efficient; the top band A0 burns fossil fuel for heating."
+   "A to E, with A the most efficient; the top band A0 uses no electricity at all."
   ]
  },
  "hom-housing-s6.2.b": {
-  "q": "What does a well-designed house do, and what is the BER like?",
+  "q": "What does a well-designed house do, and what is the BER label compared to?",
   "a": "It keeps its heat in and uses fuel efficiently, and the BER is like the energy label on an appliance.",
   "d": [
    "It keeps its heat in and uses fuel efficiently, and the BER is like the fuel gauge on a car.",
@@ -144,39 +144,39 @@
   ]
  },
  "hom-housing-s6.3.0": {
-  "q": "In kitchen ergonomics, the sink, cooker and fridge sit at the three points of a triangle. Why is this layout used?",
-  "a": "So the cook does not walk far between them.",
+  "q": "In kitchen ergonomics, what is the work triangle and why is it used?",
+  "a": "The sink, cooker and fridge sit at the three points of a triangle, so the cook does not walk far between them.",
   "d": [
-   "So the cook can watch the dining area from each.",
-   "So the cook has more floor space to spare.",
-   "So the cook can reach the back door quickly."
+   "The sink, cooker and fridge sit at the three points of a triangle, so the cook can watch the dining area from each.",
+   "The sink, cooker and table sit at the three points of a triangle, so the cook does not walk far between them.",
+   "The sink, cooker and table sit at the three points of a triangle, so the cook can watch the dining area from each."
   ]
  },
  "hom-housing-s6.3.1": {
-  "q": "Cramped layouts cause accidents. What must circulation space allow?",
-  "a": "People to move safely between work surfaces and open doors and drawers.",
+  "q": "What must circulation space allow, and what do cramped layouts cause?",
+  "a": "People to move safely between work surfaces and open doors and drawers, because cramped layouts cause accidents.",
   "d": [
-   "Furniture to be moved easily between rooms and windows to be opened fully.",
-   "Guests to be seated in the hall and coats to be hung at the door.",
-   "Shoes to be stored by the front door and bins to be emptied daily."
+   "People to move safely between work surfaces and open doors and drawers, because cramped layouts raise heating costs.",
+   "Furniture to be moved easily between rooms and windows to be opened fully, because cramped layouts cause accidents.",
+   "Furniture to be moved easily between rooms and windows to be opened fully, because cramped layouts raise heating costs."
   ]
  },
  "hom-housing-s6.3.2": {
-  "q": "At what height should switches and sockets be placed in a home?",
+  "q": "At what heights does ergonomic design place switches and sockets?",
   "a": "At heights that can be reached comfortably, including by children and people with limited mobility.",
   "d": [
-   "At heights that suit the average adult, including the tallest members of the family.",
-   "At heights that keep them out of children's reach, including behind the furniture.",
-   "At a height just above the skirting board, including where the cables run."
+   "At heights that suit the average adult, so children and wheelchair users need help.",
+   "At heights that keep them out of children's reach, high above counters and shelves.",
+   "At a standard height just above the skirting board, to keep the wiring short."
   ]
  },
  "hom-housing-s6.3.3": {
   "q": "How do LED lamps and sensor lights reduce energy use in the home?",
   "a": "LEDs use little electricity, and sensor lights switch on only when someone is there.",
   "d": [
-   "LEDs use little electricity, and sensor lights stay on all night.",
-   "LEDs run hot and use more electricity, and sensor lights switch on only when someone is there.",
-   "LEDs run hot and use more electricity, and sensor lights stay on all night."
+   "LEDs use little electricity, and sensor lights switch on only when it gets dark.",
+   "LEDs give off heat that warms the room, and sensor lights switch on only when someone is there.",
+   "LEDs give off heat that warms the room, and sensor lights switch on only when it gets dark."
   ]
  },
  "hom-housing-s6.3.5": {
@@ -189,39 +189,39 @@
   ]
  },
  "hom-housing-s6.3.6": {
-  "q": "Factory-built timber frame or panels are modern methods of construction. What kind of development are they?",
-  "a": "A technological development in how the house itself is built.",
+  "q": "What are modern methods of construction, and what kind of development are they?",
+  "a": "Factory-built timber frame or panels, a technological development in how the house itself is built.",
   "d": [
-   "A technological development in how the house is powered.",
-   "A cosmetic change to how the house looks from the street.",
-   "A financial change to how the house itself is valued and sold."
+   "Factory-built timber frame or panels, a technological development in how the house is powered.",
+   "Site-built solid brick or stone walls, a technological development in how the house itself is built.",
+   "Site-built solid brick or stone walls, a technological development in how the house is powered."
   ]
  },
  "hom-housing-s6.3.b": {
   "q": "What does ergonomics mean in house design, and what does technology add to the home?",
   "a": "Designing a space to suit how people move and work, while technology saves energy and labour and protects the home.",
   "d": [
-   "Designing a space to suit how people move and work, while technology spends more energy and labour.",
+   "Designing a space to suit how people move and work, while technology adds floor space and raises the home's value.",
    "Designing a space to suit how a building is heated and lit, while technology saves energy and labour and protects the home.",
-   "Designing a space to suit how a building is heated and lit, while technology spends more energy and labour."
+   "Designing a space to suit how a building is heated and lit, while technology adds floor space and raises the home's value."
   ]
  },
  "hom-housing-s6.4.1": {
-  "q": "What do the maintenance costs of a house include, and how often are they paid?",
+  "q": "What do the maintenance costs of a house include, and when are they paid?",
   "a": "Cleaning, decorating, roof and gutter repair, heating servicing and replacing worn parts, recurring throughout the life of the house.",
   "d": [
-   "Cleaning, decorating, roof and gutter repair, heating servicing and replacing worn parts, paid once when the house is built.",
-   "Architect fees, legal fees, stamp duty, planning charges and furnishing, recurring throughout the life of the house.",
-   "Architect fees, legal fees, stamp duty, planning charges and furnishing, paid once when the house is built."
+   "Cleaning, decorating, roof and gutter repair, heating servicing and replacing worn parts, paid once, before the family moves into the house.",
+   "Architect fees, legal fees, stamp duty, mortgage costs, planning charges and furnishing, recurring throughout the life of the house.",
+   "Architect fees, legal fees, stamp duty, mortgage costs, planning charges and furnishing, paid once, before the family moves into the house."
   ]
  },
  "hom-housing-s6.4.2": {
-  "q": "Why do brick and uPVC windows reduce long-term repair and decoration costs?",
-  "a": "They need less upkeep, so there are fewer repairs and less decorating.",
+  "q": "Which durable, low-maintenance materials reduce long-term repair and decoration costs, and why?",
+  "a": "Brick and uPVC windows, because they need less upkeep.",
   "d": [
-   "They cost less to buy at the start, so there are fewer repairs and less decorating.",
-   "They use less energy, so there are fewer repairs and less decorating.",
-   "They cost less to insure, so there are fewer repairs and less decorating."
+   "Brick and uPVC windows, because they cost less to buy at the start.",
+   "Timber cladding and wooden windows, because they need less upkeep.",
+   "Timber cladding and wooden windows, because they cost less to buy at the start."
   ]
  }
 }

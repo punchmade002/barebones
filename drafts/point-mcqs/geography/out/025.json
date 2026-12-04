@@ -9,21 +9,21 @@
   ]
  },
  "geo-option-geoecology-s2.7.b": {
-  "q": "Podzolisation is an intense form of leaching that produces the podzol. What does it do to iron and aluminium?",
-  "a": "It strips them from the upper soil and deposits them lower down.",
+  "q": "What is podzolisation, and what does it do to iron and aluminium in the soil?",
+  "a": "An intense form of leaching that produces the podzol. It strips iron and aluminium from the upper soil and deposits them lower down.",
   "d": [
-   "It strips them from the lower soil and deposits them nearer the surface.",
-   "It strips them from the upper soil and deposits them at the surface.",
-   "It strips them from the upper soil and dissolves them away."
+   "An intense form of leaching that produces the podzol. It strips iron and aluminium from the lower soil and deposits them nearer the surface.",
+   "A mild form of leaching that produces the brown earth. It strips iron and aluminium from the upper soil and deposits them lower down.",
+   "A mild form of leaching that produces the brown earth. It strips iron and aluminium from the lower soil and deposits them nearer the surface."
   ]
  },
  "geo-option-geoecology-s2.9.0": {
   "q": "In the first step of calcification, how far does rain penetrate and how strong is leaching?",
   "a": "Rain penetrates only part of the way down, so leaching is weak.",
   "d": [
-   "Rain penetrates right through the profile, so leaching is strong.",
-   "Rain runs off across the surface, so leaching is weak.",
-   "Rain penetrates deep into the bedrock, so leaching is strong."
+   "Rain penetrates only part of the way down, so leaching is strong.",
+   "Rain penetrates right through the profile, so leaching is weak.",
+   "Rain penetrates right through the profile, so leaching is strong."
   ]
  },
  "geo-option-geoecology-s2.9.1": {
@@ -36,21 +36,21 @@
   ]
  },
  "geo-option-geoecology-s2.9.2": {
-  "q": "In calcification, what does capillary action do to water and calcium in dry periods?",
-  "a": "It draws water and calcium back up.",
+  "q": "What does capillary action do to water and calcium in dry periods in calcification?",
+  "a": "In dry periods, capillary action draws water and calcium back up.",
   "d": [
-   "It washes water and calcium further down.",
-   "It leaves water and calcium where they are.",
-   "It draws water and calcium away."
+   "In dry periods, capillary action washes water and calcium further down.",
+   "In wet periods, capillary action draws water and calcium back up.",
+   "In wet periods, capillary action washes water and calcium further down."
   ]
  },
  "geo-option-geoecology-s2.9.3": {
-  "q": "In calcification, which roots take up calcium and return it to the surface in litter?",
-  "a": "Deep grass roots.",
+  "q": "What do deep grass roots do with calcium in calcification, and how does it return to the surface?",
+  "a": "Deep grass roots take up calcium and return it to the surface in litter.",
   "d": [
-   "Shallow grass roots.",
-   "Shallow tree roots.",
-   "Deep tree roots."
+   "Deep grass roots take up calcium and return it to the surface in rainwater.",
+   "Shallow tree roots take up calcium and return it to the surface in litter.",
+   "Shallow tree roots take up calcium and return it to the surface in rainwater."
   ]
  },
  "geo-option-geoecology-s2.9.4": {
@@ -93,18 +93,18 @@
   "q": "How acidic is a podzol, and what causes it?",
   "a": "Strongly acidic, at about pH 4 to 4.5. Acid mor humus and leached bases cause this.",
   "d": [
-   "Slightly acidic, at about pH 5.5 to 6.5. Mull humus and surplus bases cause this.",
-   "Neutral, at about pH 7. Mull humus and surplus bases cause this.",
-   "Slightly alkaline, at about pH 7.5 to 8. Mull humus and surplus bases cause this."
+   "Slightly acidic, at about pH 5.5 to 6.5. Acid mor humus and leached bases cause this.",
+   "Strongly acidic, at about pH 4 to 4.5. Mull humus and surplus bases cause this.",
+   "Slightly acidic, at about pH 5.5 to 6.5. Mull humus and surplus bases cause this."
   ]
  },
  "geo-option-geoecology-s2.19.7": {
-  "q": "Apart from fertiliser, how can a podzol be improved for farming?",
-  "a": "Deep ploughing to break the iron pan, and heavy liming.",
+  "q": "How can a podzol be improved for farming?",
+  "a": "Deep ploughing to break the iron pan, heavy liming and fertiliser.",
   "d": [
-   "Deep ploughing to break the iron pan, and heavy drainage.",
-   "Shallow ploughing to mix the humus layer, and heavy drainage.",
-   "Shallow ploughing to mix the humus layer, and heavy liming."
+   "Deep ploughing to break the iron pan, heavy drainage and irrigation.",
+   "Shallow ploughing to mix the humus layer, heavy liming and fertiliser.",
+   "Shallow ploughing to mix the humus layer, heavy drainage and irrigation."
   ]
  },
  "geo-option-geoecology-s2.24.2": {
@@ -117,12 +117,12 @@
   ]
  },
  "geo-option-geoecology-s2.24.3": {
-  "q": "On natural steppe or prairie grassland, why is chernozem soil so rich in humus?",
-  "a": "Dense, deep roots that die back each year, supplying large amounts of organic matter.",
+  "q": "Why is chernozem soil so rich in humus?",
+  "a": "Natural steppe or prairie grassland has dense, deep roots that die back each year, supplying large amounts of organic matter.",
   "d": [
-   "Dense, shallow roots that stay alive all year, supplying large amounts of organic matter.",
-   "Dense, deep roots that stay alive all year, supplying large amounts of organic matter.",
-   "Dense, shallow roots that die back each year, supplying large amounts of organic matter."
+   "Natural steppe or prairie grassland has dense, shallow roots that stay alive all year, supplying small amounts of organic matter.",
+   "Natural coniferous forest has dense, deep roots that stay alive all year, supplying small amounts of organic matter.",
+   "Natural coniferous forest has dense, shallow roots that die back each year, supplying large amounts of organic matter."
   ]
  },
  "geo-option-geoecology-s2.25.3": {
@@ -138,9 +138,9 @@
   "q": "What is the chernozem B horizon like, and why?",
   "a": "Calcium-rich, with white lime nodules, because calcification deposits dissolved calcium carbonate there.",
   "d": [
-   "Iron-rich, with a thin black pan, because podzolisation deposits dissolved iron and aluminium there.",
-   "Salt-rich, with white salt crusts, because evaporation deposits dissolved salts there.",
-   "Clay-rich, with grey mottles, because rainwater deposits fine clay particles there."
+   "Calcium-rich, with white lime nodules, because podzolisation deposits dissolved iron and aluminium there.",
+   "Iron-rich, with a thin black pan, because calcification deposits dissolved calcium carbonate there.",
+   "Iron-rich, with a thin black pan, because podzolisation deposits dissolved iron and aluminium there."
   ]
  },
  "geo-option-geoecology-s2.26.0": {
@@ -162,12 +162,12 @@
   ]
  },
  "geo-option-geoecology-s3.0.0": {
-  "q": "Soil forms very slowly but can be lost quickly. Why does this matter on a human timescale?",
-  "a": "Once it is gone, it will not be replaced within our lifetimes.",
+  "q": "Why is soil called a non-renewable resource on a human timescale?",
+  "a": "Soil forms very slowly but can be lost quickly, so once it is gone, it will not be replaced within our lifetimes.",
   "d": [
-   "Once it is gone, it can be replaced with fertiliser.",
-   "Once it is gone, it can be replaced by planting trees.",
-   "Once it is gone, it can be replaced by ploughing."
+   "Soil forms very quickly but can be lost slowly, so once it is gone, it will not be replaced within our lifetimes.",
+   "Soil forms very slowly but can be lost quickly, so once it is gone, it will be replaced within a few years.",
+   "Soil forms very quickly but can be lost slowly, so once it is gone, it will be replaced within a few years."
   ]
  },
  "geo-option-geoecology-s3.0.1": {
@@ -189,20 +189,20 @@
   ]
  },
  "geo-option-geoecology-s3.0.b": {
-  "q": "Almost all land plants and farming depend on soil. How thick is the soil layer, and how easily can damage to it be undone?",
-  "a": "It is thin, and damage to it is hard to undo.",
+  "q": "What is soil, how much of the land's plant life and farming depends on it, and how easily can damage to it be undone?",
+  "a": "Soil is the thin layer on which almost all land plants and farming depend, and damage to it is hard to undo.",
   "d": [
-   "It is thick, and damage to it is hard to undo.",
-   "It is thin, and damage to it is easy to undo.",
-   "It is thick, and damage to it is easy to undo."
+   "Soil is the thin layer on which almost all land plants and farming depend, and damage to it is easy to undo.",
+   "Soil is the deep layer on which a few land plants and farming depend, and damage to it is hard to undo.",
+   "Soil is the deep layer on which a few land plants and farming depend, and damage to it is easy to undo."
   ]
  },
  "geo-option-geoecology-s3.1.0": {
   "q": "What is overcropping, and what is missing when it happens?",
   "a": "Growing crops on the same land too intensively, without fallow, rotation or enough organic matter returned, so the soil is exhausted.",
   "d": [
-   "Letting livestock graze the same land too intensively, without fallow, rotation or enough organic matter returned, so the soil is exhausted.",
    "Growing crops on the same land too intensively, without drainage, irrigation or enough chemical fertiliser added, so the soil is waterlogged.",
+   "Letting livestock graze the same land too intensively, without fallow, rotation or enough organic matter returned, so the soil is exhausted.",
    "Letting livestock graze the same land too intensively, without drainage, irrigation or enough chemical fertiliser added, so the soil is waterlogged."
   ]
  },
@@ -210,18 +210,18 @@
   "q": "In overcropping, what happens to nutrients, humus content and crumb structure?",
   "a": "Nutrients are removed faster than they are replaced, so humus content falls and crumb structure breaks down.",
   "d": [
+   "Nutrients are replaced faster than they are removed, so humus content falls and crumb structure breaks down.",
    "Nutrients are removed faster than they are replaced, so humus content rises and crumb structure strengthens.",
-   "Nutrients are replaced faster than they are removed, so humus content rises and crumb structure strengthens.",
-   "Nutrients are removed faster than they are replaced, so humus content falls and crumb structure is unchanged."
+   "Nutrients are replaced faster than they are removed, so humus content rises and crumb structure strengthens."
   ]
  },
  "geo-option-geoecology-s3.1.2": {
   "q": "What happens to the physical state, water-holding and yields of overcropped soil?",
   "a": "The soil becomes dusty or compacted, holds less water, and is easily eroded by wind and rain, so yields fall.",
   "d": [
-   "The soil becomes dusty or compacted, holds less water, and is easily eroded by wind and rain, so yields are unaffected.",
+   "The soil becomes dusty or compacted, holds less water, and is easily eroded by wind and rain, so yields rise.",
    "The soil becomes sticky or waterlogged, holds more water, and is slowly eroded by wind and rain, so yields fall.",
-   "The soil becomes sticky or waterlogged, holds more water, and is slowly eroded by wind and rain, so yields are unaffected."
+   "The soil becomes sticky or waterlogged, holds more water, and is slowly eroded by wind and rain, so yields rise."
   ]
  }
 }

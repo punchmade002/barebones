@@ -27,16 +27,16 @@
   ]
  },
  "hom-sociological-concepts-s4.5.5": {
-  "q": "Unemployment lowers living standards. What does it do to family relationships, and what does growth of service industries do?",
-  "a": "It strains relationships, while growth of service industries creates jobs.",
+  "q": "What effect does unemployment have on families, and what does growth of service industries do?",
+  "a": "Unemployment lowers living standards and strains relationships, while growth of service industries creates jobs.",
   "d": [
-   "It strengthens relationships, while growth of service industries creates jobs.",
-   "It strains relationships, while growth of service industries moves jobs abroad.",
-   "It strengthens relationships, while growth of service industries moves jobs abroad."
+   "Unemployment raises living standards and strains relationships, while growth of service industries creates jobs.",
+   "Unemployment lowers living standards and strains relationships, while growth of service industries removes jobs.",
+   "Unemployment raises living standards and strains relationships, while growth of service industries removes jobs."
   ]
  },
  "hom-sociological-concepts-s4.5.6": {
-  "q": "What role do families play in the economy, and what pays for it?",
+  "q": "What role do families play in the economy as consumers, and what pays for it?",
   "a": "Families buy goods and services with the income that work provides.",
   "d": [
    "Families buy goods and services with the income that savings provide.",
@@ -46,11 +46,11 @@
  },
  "hom-sociological-concepts-s4.5.b": {
   "q": "What does the economy decide for a society, and how does economic change reach family life?",
-  "a": "How a society produces and shares what people need, and work is how most families connect to it.",
+  "a": "It decides how a society produces and shares what people need, and work is how most families connect to it.",
   "d": [
-   "How a society produces and shares what people need, and school is how most families connect to it.",
-   "How a society is governed and makes its laws, and work is how most families connect to it.",
-   "How a society is governed and makes its laws, and school is how most families connect to it."
+   "It decides how a society produces and shares what people need, and school is how most families connect to it.",
+   "It decides how a society teaches and passes on what people believe, and work is how most families connect to it.",
+   "It decides how a society teaches and passes on what people believe, and school is how most families connect to it."
   ]
  },
  "hom-sociological-concepts-s4.6.0": {
@@ -90,12 +90,12 @@
   ]
  },
  "hom-sociological-concepts-s4.6.5": {
-  "q": "Citizens take part in government by voting in elections and referendums. In general elections, what do they elect?",
-  "a": "They elect representatives to the Dáil.",
+  "q": "How do citizens take part in government, and whom do they elect to the Dáil in general elections?",
+  "a": "By voting in elections and referendums, electing representatives to the Dáil in general elections.",
   "d": [
-   "They elect representatives to the Seanad.",
-   "They elect the President of Ireland.",
-   "They elect the judges of the courts."
+   "By voting in elections and referendums, electing representatives to the Seanad in general elections.",
+   "By voting in elections and petitions, electing representatives to the Dáil in general elections.",
+   "By voting in elections and petitions, electing representatives to the Seanad in general elections."
   ]
  },
  "hom-sociological-concepts-s4.6.7": {
@@ -108,39 +108,39 @@
   ]
  },
  "hom-sociological-concepts-s4.6.b": {
-  "q": "Government has the power to make rules for whom, and how does its structure handle that power?",
-  "a": "Everyone, and its structure spreads that power so no single body holds all of it.",
+  "q": "What power does government hold, and how does its structure handle that power?",
+  "a": "It has the power to make rules for everyone, and its structure spreads that power so no single body holds all of it.",
   "d": [
-   "Everyone, and its structure gathers that power so one single body holds all of it.",
-   "Citizens, and its structure spreads that power so no single body holds all of it.",
-   "Citizens, and its structure gathers that power so one single body holds all of it."
+   "It has the power to make rules for everyone, and its structure gathers that power so one single body holds all of it.",
+   "It has the power to make rules for its members only, and its structure spreads that power so no single body holds all of it.",
+   "It has the power to make rules for its members only, and its structure gathers that power so one single body holds all of it."
   ]
  },
  "hom-sociological-concepts-s4.7.0": {
-  "q": "What does the health institution promote, and what does it provide?",
-  "a": "Health, and care and treatment for illness and injury.",
+  "q": "What does the health institution do?",
+  "a": "It promotes health and provides care and treatment for illness and injury.",
   "d": [
-   "Health, and housing for poverty and homelessness.",
-   "Employment, and care and treatment for illness and injury.",
-   "Employment, and housing for poverty and homelessness."
+   "It promotes education and provides care and treatment for illness and injury.",
+   "It promotes health and provides support and housing for poverty and homelessness.",
+   "It promotes education and provides support and housing for poverty and homelessness."
   ]
  },
  "hom-sociological-concepts-s4.7.1": {
   "q": "Which body provides public health care in Ireland?",
-  "a": "The Health Service Executive (HSE).",
+  "a": "The Health Service Executive (HSE) provides public health care in Ireland.",
   "d": [
-   "The Department of Health (DoH).",
-   "The Health Research Board (HRB).",
-   "The Department of Social Protection (DSP)."
+   "Tusla, the Child and Family Agency, provides public health care in Ireland.",
+   "The Department of Social Protection provides public health care in Ireland.",
+   "The Health Information and Quality Authority provides public health care in Ireland."
   ]
  },
  "hom-sociological-concepts-s4.7.2": {
-  "q": "What do the media, such as newspapers, radio, television and online platforms, do for the public?",
-  "a": "They inform the public and entertain it.",
+  "q": "What are the media, and what do they do for the public?",
+  "a": "Newspapers, radio, television and online platforms, which inform the public and entertain it.",
   "d": [
-   "They educate the public and entertain it.",
-   "They inform the public and sell goods to it.",
-   "They educate the public and sell goods to it."
+   "Newspapers, radio, television and online platforms, which govern the public and employ it.",
+   "Schools, hospitals, courts and local councils, which inform the public and entertain it.",
+   "Schools, hospitals, courts and local councils, which govern the public and employ it."
   ]
  },
  "hom-sociological-concepts-s4.7.3": {
@@ -153,12 +153,12 @@
   ]
  },
  "hom-sociological-concepts-s4.7.4": {
-  "q": "The legal system, courts and law, needs no separate institution of its own. Why?",
-  "a": "It is part of government.",
+  "q": "Why does the legal system need no separate institution of its own?",
+  "a": "The legal system, courts and law, is part of government.",
   "d": [
-   "It is part of the Oireachtas.",
-   "It is part of the Dáil.",
-   "It is part of the Seanad."
+   "The legal system, courts and law, is part of the economy.",
+   "The legal system, courts and law, is part of the family.",
+   "The legal system, courts and law, is part of the media."
   ]
  },
  "hom-sociological-concepts-s4.7.b": {
@@ -189,12 +189,12 @@
   ]
  },
  "hom-unemployment-poverty-s2.0.0": {
-  "q": "Seasonal unemployment affects jobs that depend on the time of year, as in construction, farming, fishing, tourism and hotels, which slow in winter. What is its nature?",
-  "a": "It is predictable and temporary.",
+  "q": "What is seasonal unemployment, which industries does it hit, and what is its nature?",
+  "a": "Jobs depend on the time of year, as in construction, farming, fishing, tourism and hotels, which slow in winter. It is predictable and temporary.",
   "d": [
-   "It is unpredictable and temporary.",
-   "It is predictable and permanent.",
-   "It is unpredictable and permanent."
+   "Jobs depend on the time of year, as in construction, farming, fishing, tourism and hotels, which slow in winter. It is unpredictable and permanent.",
+   "Jobs depend on the region, as in construction, farming, fishing, tourism and hotels, which slow in winter. It is predictable and temporary.",
+   "Jobs depend on the region, as in construction, farming, fishing, tourism and hotels, which slow in winter. It is unpredictable and permanent."
   ]
  },
  "hom-unemployment-poverty-s2.0.1": {
@@ -216,12 +216,12 @@
   ]
  },
  "hom-unemployment-poverty-s2.0.3": {
-  "q": "Moving to where the jobs are costs money. What else about moving keeps many people out of work in areas with few vacancies?",
-  "a": "It means leaving family.",
+  "q": "Why do many people stay out of work in areas with few vacancies instead of moving to where the jobs are?",
+  "a": "Moving costs money and means leaving family.",
   "d": [
-   "It means leaving friends.",
-   "It means losing a pension.",
-   "It means changing schools."
+   "Moving costs money and means paying higher taxes.",
+   "Moving saves money and means leaving family.",
+   "Moving saves money and means paying higher taxes."
   ]
  }
 }

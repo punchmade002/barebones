@@ -3,9 +3,9 @@
   "q": "Once E is found from each of two point charges, how do you combine the two fields at a point?",
   "a": "Add the fields if they point the same way, and subtract them if they point in opposite directions.",
   "d": [
-   "Subtract the fields if they point the same way, and add them if they point in opposite directions.",
-   "Average the fields if they point the same way, and take the larger if they point in opposite directions.",
-   "Ignore the fields if they point the same way, and take the larger if they point in opposite directions."
+   "Multiply the fields if they point the same way, and subtract them if they point in opposite directions.",
+   "Add the fields if they point the same way, and divide them if they point in opposite directions.",
+   "Multiply the fields if they point the same way, and divide them if they point in opposite directions."
   ]
  },
  "phy18-s2.5.3": {
@@ -31,17 +31,17 @@
   "a": "Subtract them, because the contributions oppose each other.",
   "d": [
    "Add them, because the contributions reinforce each other.",
-   "Add them, because both contributions point the same way.",
-   "Add them, because each charge pulls the point the same way."
+   "Add them, because the two charges have opposite signs.",
+   "Subtract them, because the two charges have equal magnitudes."
   ]
  },
  "phy18-s2.5.b": {
   "q": "Besides the field of one charge, what can the point-charge field formula be used to find, and how are two fields combined?",
   "a": "It finds an unknown charge and gives the field of two charges by adding their fields.",
   "d": [
-   "It finds an unknown charge and gives the field of two charges by subtracting their fields.",
+   "It finds an unknown charge and gives the field of two charges by multiplying their fields.",
    "It finds an unknown mass and gives the field of two charges by adding their fields.",
-   "It finds an unknown mass and gives the field of two charges by subtracting their fields."
+   "It finds an unknown mass and gives the field of two charges by multiplying their fields."
   ]
  },
  "phy18-s2.6.0": {
@@ -49,8 +49,8 @@
   "a": "The direction a small positive charge would move if free to move; an arrowhead on every line.",
   "d": [
    "The direction a small negative charge would move if free to move; an arrowhead on every line.",
-   "The direction a small positive charge would move if free to move; a + or − sign on every line.",
-   "The direction a small negative charge would move if free to move; a + or − sign on every line."
+   "The direction a small positive charge would move if free to move; a strength label on every line.",
+   "The direction a small negative charge would move if free to move; a strength label on every line."
   ]
  },
  "phy18-s2.6.1": {
@@ -58,17 +58,17 @@
   "a": "They start on positive charges and end on negative charges, and never cross because the field at a point has only one direction.",
   "d": [
    "They start on negative charges and end on positive charges, and never cross because the field at a point has only one direction.",
-   "They start on positive charges and end on negative charges, and never cross because neighbouring field lines repel each other.",
-   "They start on negative charges and end on positive charges, and never cross because neighbouring field lines repel each other."
+   "They start on positive charges and end on negative charges, and never cross because the field at a point has only one size.",
+   "They start on negative charges and end on positive charges, and never cross because the field at a point has only one size."
   ]
  },
  "phy18-s2.6.2": {
   "q": "What does the tangent to a field line at a point give?",
   "a": "The direction of the field at that point.",
   "d": [
-   "The direction of the potential at that point.",
-   "The direction of the field at the nearest charge.",
-   "The direction towards the nearest charge."
+   "The strength of the field at that point.",
+   "The potential of the field at that point.",
+   "The distance to the nearest charge from that point."
   ]
  },
  "phy18-s2.6.3": {
@@ -84,9 +84,9 @@
   "q": "In a static situation, at what angle do field lines meet the surface of a conductor?",
   "a": "At right angles to the surface.",
   "d": [
-   "At a shallow angle to the surface.",
+   "Parallel to the surface.",
    "At 45° to the surface.",
-   "At an angle set by the charge."
+   "At an angle that depends on the charge."
   ]
  },
  "phy18-s2.6.b": {
@@ -103,8 +103,8 @@
   "a": "Straight radial lines pointing outwards, further apart at larger distances.",
   "d": [
    "Straight radial lines pointing inwards, further apart at larger distances.",
-   "Straight radial lines pointing outwards, the same spacing at all distances.",
-   "Straight radial lines pointing inwards, the same spacing at all distances."
+   "Straight radial lines pointing outwards, closer together at larger distances.",
+   "Straight radial lines pointing inwards, closer together at larger distances."
   ]
  },
  "phy18-s2.7.1": {
@@ -183,21 +183,21 @@
   ]
  },
  "phy18-s2.8.b": {
-  "q": "What must every field diagram include, and what does that mark show?",
-  "a": "Arrows on the field lines, showing the direction of the field.",
+  "q": "What must every field diagram include to show the direction of the field?",
+  "a": "Arrows on the field lines showing the direction of the field.",
   "d": [
-   "Numbers on the field lines, showing the strength of the field.",
-   "Equal lengths on the field lines, showing the size of the field.",
-   "Shading between the field lines, showing the potential of the field."
+   "Numbers on the field lines showing the strength of the field.",
+   "Equal lengths on the field lines showing the size of the field.",
+   "Shading between the field lines showing the potential of the field."
   ]
  },
  "phy18-s2.9.0": {
   "q": "What is the aim of the investigation using oil, seeds and two electrodes?",
   "a": "To show the field pattern between charged electrodes.",
   "d": [
-   "To show the potential pattern between charged electrodes.",
-   "To show the force pattern between charged electrodes.",
-   "To show the current pattern between charged electrodes."
+   "To measure the field strength between charged electrodes.",
+   "To show the charge distribution on charged electrodes.",
+   "To measure the potential difference between charged electrodes."
   ]
  },
  "phy18-s2.9.1": {
@@ -213,9 +213,9 @@
   "q": "In the field-pattern investigation, how are the electrodes powered and who controls the supply?",
   "a": "Two metal electrodes in the oil connect to a high voltage supply of several kilovolts, controlled by the teacher.",
   "d": [
-   "Two metal electrodes in the oil connect to a high voltage supply of several kilovolts, controlled by a lab technician.",
+   "Two metal electrodes in the oil connect to a high voltage supply of several kilovolts, controlled by the student.",
    "Two metal electrodes in the oil connect to a low voltage supply of several volts, controlled by the teacher.",
-   "Two metal electrodes in the oil connect to a low voltage supply of several volts, controlled by a lab technician."
+   "Two metal electrodes in the oil connect to a low voltage supply of several volts, controlled by the student."
   ]
  }
 }

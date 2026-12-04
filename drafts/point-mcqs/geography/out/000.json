@@ -3,27 +3,27 @@
   "q": "Which clues identify an oblique aerial photograph rather than a vertical one?",
   "a": "Sides of buildings are visible, foreground features look larger than background ones, and a horizon or depth is shown.",
   "d": [
-   "Only roofs are visible, the scale looks even across the picture, and it looks like a map.",
-   "Only roofs are visible, the scale looks even across the picture, and it is taken straight down.",
-   "Only roofs are visible, the scale looks even across the picture, and it looks like a flat map."
+   "Sides of buildings are visible, the scale looks even across the picture, and it looks like a map.",
+   "Only roofs are visible, foreground features look larger than background ones, and it looks like a map.",
+   "Only roofs are visible, the scale looks even across the picture, and a horizon or depth is shown."
   ]
  },
  "geo-aerial-photographs-s1.3.0": {
-  "q": "Which three strips run across an oblique photograph, and what do they divide it into?",
+  "q": "Which three strips run across an oblique photograph in the nine-area grid, and what do they divide it into?",
   "a": "Left, centre and right, so every feature falls in one of three columns.",
   "d": [
-   "Top, centre and bottom, so every feature falls in one of three rows.",
-   "Near, middle and far, so every feature falls in one of three layers.",
-   "Foreground, middleground and background, so every feature falls in one of three layers."
+   "Left, centre and right, so every feature falls in one of three rows.",
+   "Foreground, middleground and background, so every feature falls in one of three columns.",
+   "Foreground, middleground and background, so every feature falls in one of three rows."
   ]
  },
  "geo-aerial-photographs-s1.3.1": {
-  "q": "From bottom to top, name the three strips running into an oblique photograph, with their distance from the camera.",
+  "q": "Name the three strips running into an oblique photograph, from bottom to top, with their distance from the camera.",
   "a": "Foreground at the bottom, nearest the camera; middleground in the centre; background at the top, furthest from the camera.",
   "d": [
-   "Background at the bottom, furthest from the camera; middleground in the centre; foreground at the top, nearest the camera.",
-   "Middleground at the bottom, nearest the camera; foreground in the centre; background at the top, furthest from the camera.",
-   "Foreground at the bottom, nearest the camera; background in the centre, furthest from the camera; middleground at the top."
+   "Background at the bottom, nearest the camera; middleground in the centre; foreground at the top, furthest from the camera.",
+   "Foreground at the bottom, furthest from the camera; middleground in the centre; background at the top, nearest the camera.",
+   "Background at the bottom, furthest from the camera; middleground in the centre; foreground at the top, nearest the camera."
   ]
  },
  "geo-aerial-photographs-s1.3.2": {
@@ -36,12 +36,12 @@
   ]
  },
  "geo-aerial-photographs-s1.3.4": {
-  "q": "What is the method for placing a feature on an oblique photograph by its zone?",
+  "q": "What is the method for placing a feature using the nine-area grid on a photograph?",
   "a": "Draw the grid lightly in pencil, or fold the picture into thirds in your head, find the feature, then state its zone.",
   "d": [
    "Draw the grid lightly in pencil, or fold the picture into quarters in your head, find the feature, then state its zone.",
-   "Draw the grid lightly in pencil, or fold the picture into halves in your head, find the feature, then state its zone.",
-   "Draw the grid lightly in pencil, or fold the picture into fifths in your head, find the feature, then state its zone."
+   "Draw the grid firmly in pen, or fold the picture into thirds in your head, find the feature, then state its zone.",
+   "Draw the grid firmly in pen, or fold the picture into quarters in your head, find the feature, then state its zone."
   ]
  },
  "geo-aerial-photographs-s1.3.5": {
@@ -57,9 +57,9 @@
   "q": "How do you tell a sports pitch from a running track on an aerial photograph?",
   "a": "Sports pitch: a rectangle with lines and goalposts. Running track: an oval with lanes.",
   "d": [
-   "Sports pitch: a rectangle with lanes. Running track: an oval with lanes.",
-   "Sports pitch: an oval with lines and goalposts. Running track: an oval with lanes.",
-   "Sports pitch: a rectangle with lines and goalposts. Running track: a rectangle with lanes."
+   "Sports pitch: a rectangle with lanes. Running track: an oval with lines and goalposts.",
+   "Sports pitch: an oval with lines and goalposts. Running track: a rectangle with lanes.",
+   "Sports pitch: an oval with lanes. Running track: a rectangle with lines and goalposts."
   ]
  },
  "geo-aerial-photographs-s1.10.0": {
@@ -67,8 +67,8 @@
   "a": "Absolute location is a grid reference read from the OS map; relative location is a nine-area zone or a position beside other features.",
   "d": [
    "Absolute location is a grid reference read from the OS map; relative location is a distance measured from the edge of the photograph.",
-   "Absolute location is a position beside other features; relative location is a grid reference read from the OS map.",
-   "Absolute location is a distance measured from the edge of the photograph; relative location is a nine-area zone or a position beside other features."
+   "Absolute location is a latitude and longitude read from the OS map; relative location is a nine-area zone or a position beside other features.",
+   "Absolute location is a latitude and longitude read from the OS map; relative location is a distance measured from the edge of the photograph."
   ]
  },
  "geo-aerial-photographs-s1.10.3": {
@@ -76,8 +76,8 @@
   "a": "Trace it on the photograph, find the same route on the map, and read its number (N, R or M) or name from the map.",
   "d": [
    "Trace it on the photograph, find the same route on the map, and read its number (N, R or S) or name from the map.",
-   "Trace it on the photograph, find the same route on the map, and read its number (N, S or T) or name from the map.",
-   "Trace it on the photograph, find the same route on the map, and read its number (M, S or T) or name from the map."
+   "Trace it on the map, find the same route on the photograph, and read its number (N, R or M) or name from the photograph.",
+   "Trace it on the map, find the same route on the photograph, and read its number (N, R or S) or name from the photograph."
   ]
  },
  "geo-aerial-photographs-s1.14.0": {
@@ -93,18 +93,18 @@
   "q": "What size does the exam usually ask a sketch map to be, and what share of the photograph's area is that?",
   "a": "Half the length and half the breadth, so the sketch has a quarter of the photograph's area.",
   "d": [
-   "A third of the length and a third of the breadth, so the sketch has a ninth of the photograph's area.",
-   "Two-thirds of the length and two-thirds of the breadth, so the sketch has four-ninths of the photograph's area.",
-   "Three-quarters of the length and three-quarters of the breadth, so the sketch has nine-sixteenths of the photograph's area."
+   "Half the length and half the breadth, so the sketch has half of the photograph's area.",
+   "A third of the length and a third of the breadth, so the sketch has a quarter of the photograph's area.",
+   "A third of the length and a third of the breadth, so the sketch has half of the photograph's area."
   ]
  },
  "geo-aerial-photographs-s1.14.2": {
   "q": "What should you do before drawing the frame of a sketch map?",
   "a": "Measure the photograph and calculate the sketch size before drawing.",
   "d": [
-   "Trace the photograph and calculate the sketch size before drawing the frame.",
-   "Measure the photograph, draw the frame, then calculate its size.",
-   "Count the features on the photograph and calculate the sketch size before drawing the frame."
+   "Measure the photograph and estimate the sketch size by eye before drawing.",
+   "Measure the answer page and calculate the sketch size before drawing.",
+   "Measure the answer page and estimate the sketch size by eye before drawing."
   ]
  },
  "geo-aerial-photographs-s1.15.0": {
@@ -117,12 +117,12 @@
   ]
  },
  "geo-aerial-photographs-s1.15.1": {
-  "q": "How must features on a sketch map be labelled, what else must the sketch have, and what does an unlabelled feature score?",
+  "q": "How must features on a sketch map be labelled, what else is needed, and what does an unlabelled feature score?",
   "a": "Label every feature on or beside it, or in a key, and give the sketch a title; an unlabelled feature scores nothing.",
   "d": [
-   "Label every feature on or beside it, or in a key, and give the sketch a title; an unlabelled feature loses half the marks.",
-   "Label every feature on or beside it, or in a key, and give the sketch a date; an unlabelled feature scores nothing.",
-   "Label every feature on or beside it, or in a key, and give the sketch a north arrow; an unlabelled feature scores nothing."
+   "Label every feature in a key at the side only, and leave the sketch without a title; an unlabelled feature scores nothing.",
+   "Label every feature in a key at the side only, and give the sketch a title; an unlabelled feature loses half the marks.",
+   "Label every feature on or beside it, or in a key, and leave the sketch without a title; an unlabelled feature loses half the marks."
   ]
  },
  "geo-aerial-photographs-s1.16.2": {
@@ -138,18 +138,18 @@
   "q": "What was Ireland's corporation tax rate on trading profits from which year, and why does it matter to industry?",
   "a": "12.5% from 2003, which is a main reason multinationals choose to locate in Ireland.",
   "d": [
-   "15% from 2003, which is a main reason multinationals choose to locate in Ireland.",
-   "12.5% from 1999, which is a main reason multinationals choose to locate in Ireland.",
-   "12.5% from 2003, which is a main reason Irish firms trade without exchange-rate costs."
+   "15% from 1999, which is a main reason multinationals choose to locate in Ireland.",
+   "15% from 2003, which is a main reason Irish firms trade without exchange-rate costs.",
+   "12.5% from 1999, which is a main reason Irish firms trade without exchange-rate costs."
   ]
  },
  "geo-economic-activities-s1.5.b": {
   "q": "What is corporation tax, and what effect does Ireland's low rate of it have on multinationals?",
   "a": "It is the tax a company pays on its profits, and Ireland's low rate draws multinational companies to set up there.",
   "d": [
-   "It is the tax a company pays on the goods it sells, and Ireland's low rate draws multinational companies to set up there.",
    "It is the tax a company pays on its profits, and Ireland's low rate shields Irish-owned firms from foreign competition.",
-   "It is the tax a worker pays on their wages, and Ireland's low rate draws multinational companies to set up there."
+   "It is the tax a company pays on the goods it sells, and Ireland's low rate draws multinational companies to set up there.",
+   "It is the tax a company pays on the goods it sells, and Ireland's low rate shields Irish-owned firms from foreign competition."
   ]
  },
  "geo-economic-activities-s1.19.0": {
@@ -157,17 +157,17 @@
   "a": "Investment by foreign companies that set up or expand plants and offices in Ireland.",
   "d": [
    "Investment by foreign companies that buy shares in Irish firms without opening plants or offices.",
-   "Investment by Irish companies that set up or expand plants and offices abroad.",
-   "Investment by foreign companies that set up or expand schools and hospitals in Ireland."
+   "Investment by Irish companies that set up or expand plants and offices in Ireland.",
+   "Investment by Irish companies that buy shares in foreign firms without opening plants or offices."
   ]
  },
  "geo-economic-activities-s1.23.4": {
   "q": "When did the UK leave the EU, when did the transition end, and what did Brexit change for Irish industry?",
   "a": "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020, changing trade, supply chains and access to the UK market.",
   "d": [
-   "The UK left the EU on 29 March 2019 and the transition ended on 31 December 2020, changing trade, supply chains and access to the UK market.",
-   "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2021, changing trade, supply chains and access to the UK market.",
-   "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020, changing trade, supply chains and access to the Irish market."
+   "The UK left the EU on 29 March 2019 and the transition ended on 31 December 2021, changing trade, supply chains and access to the UK market.",
+   "The UK left the EU on 29 March 2019 and the transition ended on 31 December 2020, ending Ireland's access to the Single Market and the euro.",
+   "The UK left the EU on 31 January 2020 and the transition ended on 31 December 2021, ending Ireland's access to the Single Market and the euro."
   ]
  },
  "geo-economic-activities-s1.25.1": {
@@ -183,9 +183,9 @@
   "q": "Which airport, with how many passengers a year, and which kind of connectivity link the Dublin region to the world?",
   "a": "Dublin Airport, with over 30 million passengers a year, and fibre connectivity link the region to the world.",
   "d": [
-   "Shannon Airport, with over 30 million passengers a year, and fibre connectivity link the region to the world.",
-   "Dublin Airport, with over 3 million passengers a year, and fibre connectivity link the region to the world.",
-   "Dublin Airport, with over 30 million passengers a year, and satellite connectivity link the region to the world."
+   "Shannon Airport, with over 3 million passengers a year, and fibre connectivity link the region to the world.",
+   "Shannon Airport, with over 30 million passengers a year, and motorway connectivity link the region to the world.",
+   "Dublin Airport, with over 3 million passengers a year, and motorway connectivity link the region to the world."
   ]
  },
  "geo-economic-activities-s1.36.2": {
@@ -219,9 +219,9 @@
   "q": "What is Dublin's status, and what does it have the most of, that draws visitors to the east coast?",
   "a": "Dublin is the capital, with the most attractions, hotels and events.",
   "d": [
-   "Cork is the second city, with the most attractions, hotels and events.",
+   "Dublin is the capital, with the most mountains, lakes and national parks.",
    "Dublin is the oldest city, with the most attractions, hotels and events.",
-   "Dublin is the capital, with the most factories, hotels and events."
+   "Dublin is the oldest city, with the most mountains, lakes and national parks."
   ]
  }
 }

@@ -12,9 +12,9 @@
   "q": "How are models usually built in physics, from where do they start and how are they finished?",
   "a": "Start from observation, propose a relationship, then return to the data to test it.",
   "d": [
-   "Start from observation, propose a relationship, then accept it once it fits one data point.",
+   "Start from observation, propose a relationship, then treat it as proven once written down.",
    "Start from a known law, propose a relationship, then return to the data to test it.",
-   "Start from a known law, propose a relationship, then accept it once it fits one data point."
+   "Start from a known law, propose a relationship, then treat it as proven once written down."
   ]
  },
  "phy1-s5.2.0": {
@@ -59,7 +59,7 @@
   "d": [
    "It appears in the model, so a heavy rocket needs a greater escape velocity than a light one.",
    "It appears in the model, so a heavy rocket needs a smaller escape velocity than a light one.",
-   "It appears in the model, so a heavy and a light rocket have escape velocities that differ."
+   "It does not appear in the model, but the rocket's shape does, so heavy and light rockets differ in escape velocity."
   ]
  },
  "phy1-s5.2.6": {
@@ -75,9 +75,9 @@
   "q": "What is a model for, and what is the quickest way to use one?",
   "a": "It lets you predict, explain and choose between options, and proportional reasoning is the quickest way to use it.",
   "d": [
-   "It lets you predict, explain and choose between options, and trial and error is the quickest way to use it.",
-   "It lets you skip measuring the actual system, and proportional reasoning is the quickest way to use it.",
-   "It lets you skip measuring the actual system, and trial and error is the quickest way to use it."
+   "It lets you predict, explain and choose between options, and drawing a graph is the quickest way to use it.",
+   "It lets you measure, record and repeat experiments, and proportional reasoning is the quickest way to use it.",
+   "It lets you measure, record and repeat experiments, and drawing a graph is the quickest way to use it."
   ]
  },
  "phy1-s5.3.0": {
@@ -99,12 +99,12 @@
   ]
  },
  "phy1-s5.3.2": {
-  "q": "In the particle model of heat, hotter objects' particles have more energy on average. What does the model say about particle motion, and about forces between particles?",
-  "a": "Matter is particles in constant motion, and the simple version ignores forces between particles.",
+  "q": "What does the particle model of heat say about particle motion, the energy of hotter objects and forces between particles?",
+  "a": "Matter is particles in constant motion, hotter particles have more energy on average, and the simple version ignores forces between particles.",
   "d": [
-   "Matter is particles in constant motion, and the simple version treats forces between particles as dominant.",
-   "Matter is particles at rest until heated, and the simple version ignores forces between particles.",
-   "Matter is particles at rest until heated, and the simple version treats forces between particles as dominant."
+   "Matter is particles in constant motion, hotter particles have less energy on average, and the simple version treats forces between particles as dominant.",
+   "Matter is particles at rest until heated, hotter particles have more energy on average, and the simple version treats forces between particles as dominant.",
+   "Matter is particles at rest until heated, hotter particles have less energy on average, and the simple version ignores forces between particles."
   ]
  },
  "phy1-s5.3.3": {
@@ -120,9 +120,9 @@
   "q": "For each course model, which four things should you know?",
   "a": "What it represents, its key assumption, one thing it predicts and one limit.",
   "d": [
-   "What it represents, its key assumption, one thing it predicts and one example.",
-   "What it represents, its key assumption, one thing it predicts and one equation.",
-   "What it represents, its key assumption, one thing it predicts and one measurement."
+   "What it represents, its key assumption, one thing it predicts and one unit.",
+   "Who proposed it, its key assumption, one thing it predicts and one limit.",
+   "Who proposed it, its key assumption, one thing it predicts and one unit."
   ]
  },
  "phy1-s5.4.0": {
@@ -183,9 +183,9 @@
   "q": "What does 'verify' mean in physics, and when is a model supported?",
   "a": "To give evidence to support the truth of a statement; a model is supported when its predictions agree with measurements.",
   "d": [
-   "To give evidence to support the truth of a statement; a model is supported when its assumptions are simple to state.",
+   "To give evidence to support the truth of a statement; a model is supported when its assumptions agree with the textbook.",
    "To calculate the value of a quantity from a formula; a model is supported when its predictions agree with measurements.",
-   "To calculate the value of a quantity from a formula; a model is supported when its assumptions are simple to state."
+   "To calculate the value of a quantity from a formula; a model is supported when its assumptions agree with the textbook."
   ]
  },
  "phy1-s5.5.1": {
@@ -201,9 +201,9 @@
   "q": "What is the second step in verifying a model?",
   "a": "Collect data under controlled conditions.",
   "d": [
-   "Collect data under uncontrolled conditions.",
-   "Collect data after comparing with the prediction.",
-   "Collect data by calculating from a formula."
+   "Collect data under varied conditions.",
+   "Collect data under extreme conditions.",
+   "Collect data under random conditions."
   ]
  },
  "phy1-s5.5.3": {
@@ -211,17 +211,17 @@
   "a": "Compare the data with the prediction, and decide whether the difference is within the uncertainty.",
   "d": [
    "Compare the data with the prediction, and decide whether the difference is equal to zero.",
-   "Compare the data with the previous experiment, and decide whether the difference is within the uncertainty.",
-   "Compare the data with the previous experiment, and decide whether the difference is equal to zero."
+   "Compare the highest value with the lowest value, and decide whether the difference is within the uncertainty.",
+   "Compare the highest value with the lowest value, and decide whether the difference is equal to zero."
   ]
  },
  "phy1-s5.5.b": {
   "q": "What does it mean to verify a model, and which three actions does it involve?",
   "a": "To give evidence to support its truth by predicting, measuring and comparing.",
   "d": [
-   "To give evidence to support its truth by predicting, measuring and repeating.",
-   "To give a proof of its truth by predicting, measuring and comparing.",
-   "To give a proof of its truth by predicting, measuring and repeating."
+   "To give evidence to support its truth by assuming, calculating and publishing.",
+   "To give a proof of its truth beyond doubt by predicting, measuring and comparing.",
+   "To give a proof of its truth beyond doubt by assuming, calculating and publishing."
   ]
  }
 }

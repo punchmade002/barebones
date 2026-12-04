@@ -4,8 +4,8 @@
   "a": "A testable explanation built from scientific theory, which must be possible to show false.",
   "d": [
    "A testable explanation built from scientific theory, which must be possible to show true.",
-   "A testable explanation built from a guess, which must be possible to show false.",
-   "A testable explanation built from a guess, which must be possible to show true."
+   "A testable explanation built from a chance observation, which must be possible to show false.",
+   "A testable explanation built from a chance observation, which must be possible to show true."
   ]
  },
  "phy1-s2.3.0": {
@@ -21,18 +21,18 @@
   "q": "What should an investigative log contain?",
   "a": "Dated notes of ideas, decisions, readings, sources and changes of plan.",
   "d": [
-   "Dated notes of final results, conclusions, graphs and percentage uncertainties.",
-   "Dated copies of the final report and the teacher's feedback.",
-   "Dated copies of the lab rules, the risk assessment and the marks awarded."
+   "Undated notes of ideas, decisions, readings, sources and changes of plan.",
+   "Dated notes of final results, conclusions, graphs, errors and percentage uncertainties.",
+   "Undated notes of final results, conclusions, graphs, errors and percentage uncertainties."
   ]
  },
  "phy1-s3.3.0": {
-  "q": "Random error shows as unpredictable scatter above and below the true value. What is a typical cause of it?",
-  "a": "Judging when a reading is at its maximum.",
+  "q": "How does random error affect readings, and what is a typical cause of it?",
+  "a": "Unpredictable scatter above and below the true value, caused by judging when a reading is at its maximum.",
   "d": [
-   "A zero error on the instrument used to read.",
-   "A consistent parallax error when reading.",
-   "Friction not allowed for in the apparatus."
+   "Unpredictable scatter above and below the true value, caused by a zero error on an instrument.",
+   "A consistent shift of all readings in one direction, caused by judging when a reading is at its maximum.",
+   "A consistent shift of all readings in one direction, caused by a zero error on an instrument."
   ]
  },
  "phy1-s3.3.2": {
@@ -45,21 +45,21 @@
   ]
  },
  "phy1-s3.4.5": {
-  "q": "A full answer on a source of error gives the source. What else should it include?",
-  "a": "Whether it is random or systematic, whether the result is too high or too low, and how to reduce it.",
+  "q": "What four things should a full answer on a source of error include?",
+  "a": "The source, whether it is random or systematic, whether the result is too high or too low, and how to reduce it.",
   "d": [
-   "Whether it is random or systematic, whether the result is too high or too low, and its percentage uncertainty.",
-   "Whether it is human or instrumental, whether the result is too high or too low, and how to reduce it.",
-   "Whether it is random or systematic, the units of the measured quantity, and how to reduce it."
+   "The source, whether it is random or systematic, the size of the percentage uncertainty, and how to repeat it.",
+   "The source, whether it is human or instrumental, whether the result is too high or too low, and how to repeat it.",
+   "The source, whether it is human or instrumental, the size of the percentage uncertainty, and how to reduce it."
   ]
  },
  "phy1-s3.6.0": {
-  "q": "A results table must have a title. What goes in each column heading?",
-  "a": "The quantity and unit, for example t/s.",
+  "q": "What must a results table have, and what goes in each column heading?",
+  "a": "A title, with the quantity and unit in each column heading, for example t/s.",
   "d": [
-   "The quantity alone, for example time.",
-   "The unit alone, for example seconds.",
-   "The quantity and unit after each reading."
+   "A title, with the quantity in each column heading and the unit written after every reading.",
+   "No title, with the quantity and unit in each column heading, for example t/s.",
+   "No title, with the quantity in each column heading and the unit written after every reading."
   ]
  },
  "phy1-s3.8.0": {
@@ -84,18 +84,18 @@
   "q": "What does a straight line through the origin show, and what happens to y when x doubles?",
   "a": "y is directly proportional to x (y = mx), so doubling x doubles y.",
   "d": [
-   "y is inversely proportional to x (y = m/x), so doubling x halves y.",
-   "y is proportional to x² (y = mx²), so doubling x quadruples y.",
-   "y is proportional to √x (y = m√x), so doubling x multiplies y by √2."
+   "y is directly proportional to x (y = mx), so doubling x quadruples y.",
+   "y is proportional to x² (y = mx²), so doubling x doubles y.",
+   "y is proportional to x² (y = mx²), so doubling x quadruples y."
   ]
  },
  "phy1-s3.9.4": {
-  "q": "Using (y₂ − y₁) ÷ (x₂ − x₁), which two points should you use for the gradient, and what is its unit?",
-  "a": "Two points far apart on the line of best fit, with unit of y divided by unit of x.",
+  "q": "How do you find the gradient of a graph, and what is its unit?",
+  "a": "Two points far apart on the line of best fit; (y₂ − y₁) ÷ (x₂ − x₁); unit of y divided by unit of x.",
   "d": [
-   "Two plotted data points close together, with unit of y divided by unit of x.",
-   "Two points far apart on the line of best fit, with unit of y multiplied by unit of x.",
-   "Two plotted data points close together, with unit of y multiplied by unit of x."
+   "Two plotted data points close together; (x₂ − x₁) ÷ (y₂ − y₁); unit of y divided by unit of x.",
+   "Two plotted data points close together; (y₂ − y₁) ÷ (x₂ − x₁); unit of y multiplied by unit of x.",
+   "Two points far apart on the line of best fit; (x₂ − x₁) ÷ (y₂ − y₁); unit of y multiplied by unit of x."
   ]
  },
  "phy1-s3.10.0": {
@@ -117,12 +117,12 @@
   ]
  },
  "phy1-s5.0.0": {
-  "q": "A model is a simplified representation of a complex system. In what forms can it be expressed?",
-  "a": "Words, diagrams, numbers, graphs and equations.",
+  "q": "What is a model in physics, and in what forms can it be expressed?",
+  "a": "A simplified representation of a complex system, expressed in words, diagrams, numbers, graphs and equations.",
   "d": [
-   "Equations, tables of numbers and symbols.",
-   "Words, diagrams, numbers and graphs, but not equations.",
-   "Words, diagrams and sketches, but not numbers or graphs."
+   "A simplified representation of a complex system, expressed only in equations, tables of numbers and symbols.",
+   "An exact copy of a complex system, expressed in words, diagrams, numbers, graphs and equations.",
+   "An exact copy of a complex system, expressed only in equations, tables of numbers and symbols."
   ]
  },
  "phy1-s5.0.1": {
@@ -136,11 +136,11 @@
  },
  "phy1-s5.0.2": {
   "q": "Where is a model valid, and what is the role of stating its assumptions and range?",
-  "a": "It is valid where its assumptions hold, so stating the assumptions and range of validity is part of using it.",
+  "a": "It is valid only where its assumptions hold, so stating the assumptions and range of validity is part of using it.",
   "d": [
-   "It is valid wherever its equations give a number, so stating the assumptions and range of validity is optional.",
-   "It is valid in every case of the system, so stating the assumptions and range of validity is needed when it fails.",
-   "It is valid wherever its equations give a number, so stating the assumptions and range of validity is needed when it fails."
+   "It is valid only where its assumptions hold, so stating the assumptions and range of validity is needed only when it fails.",
+   "It is valid wherever it has been tested once, so stating the assumptions and range of validity is part of using it.",
+   "It is valid wherever it has been tested once, so stating the assumptions and range of validity is needed only when it fails."
   ]
  },
  "phy1-s5.0.3": {
@@ -174,18 +174,18 @@
   "q": "Why do physicists work with models, and what do models keep?",
   "a": "Real systems are too complicated to describe completely, so models keep what matters for the question and leave out the rest.",
   "d": [
-   "Real systems are too variable to repeat exactly, so models keep every detail and need no assumptions at all.",
-   "Real systems are too costly to measure, so models keep what is easiest to measure and leave out the rest.",
-   "Real systems are too sensitive to test, so models keep the first measured value and leave out the rest."
+   "Real systems are too complicated to describe completely, so models keep every measurable detail and leave out the assumptions.",
+   "Real systems are too small to observe directly, so models keep what matters for the question and leave out the rest.",
+   "Real systems are too small to observe directly, so models keep every measurable detail and leave out the assumptions."
   ]
  },
  "phy1-s5.1.0": {
   "q": "What is the first step in generating a physics model?",
-  "a": "Observe the system and its behaviour.",
+  "a": "Observe a system.",
   "d": [
-   "Identify the quantities that matter.",
-   "Make simplifying assumptions about it.",
-   "Propose a relationship between quantities."
+   "Propose a relationship.",
+   "Make assumptions.",
+   "Test a prediction."
   ]
  },
  "phy1-s5.1.1": {
@@ -193,17 +193,17 @@
   "a": "Identify the quantities that matter.",
   "d": [
    "Propose a relationship between quantities.",
-   "Make simplifying assumptions about it.",
-   "Make a prediction from the quantities."
+   "Make simplifying assumptions.",
+   "Test predictions against the data."
   ]
  },
  "phy1-s5.1.2": {
-  "q": "In generating a model, which step immediately follows identifying the quantities that matter?",
-  "a": "Make simplifying assumptions about the system.",
+  "q": "In generating a model, what step comes after identifying the quantities and before proposing a relationship?",
+  "a": "Make simplifying assumptions.",
   "d": [
-   "Propose a relationship between the quantities.",
-   "Make a prediction from the quantities.",
-   "Observe the system once more carefully."
+   "Observe the system again.",
+   "Make a prediction.",
+   "Test the prediction."
   ]
  },
  "phy1-s5.1.3": {
@@ -219,9 +219,9 @@
   "q": "What is the final step in generating a model?",
   "a": "Use it to make a prediction, then test the prediction against data.",
   "d": [
-   "Use it to make a prediction, then test the assumptions against data.",
-   "Use it to make a prediction, then accept it as a proven law.",
-   "Use it to make a prediction, then discuss it without any data."
+   "Use it to make a prediction, then adjust the data to fit the prediction.",
+   "Use it to make an assumption, then test the assumption against data.",
+   "Use it to make an assumption, then adjust the data to fit the assumption."
   ]
  }
 }

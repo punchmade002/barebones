@@ -4,26 +4,26 @@
   "a": "High taxes can push activity out of the official system and into the hidden economy.",
   "d": [
    "High taxes can pull activity into the official system and out of the hidden economy.",
-   "High taxes can have no effect on activity in the official system or the hidden economy.",
-   "High taxes can push workers into more hours in the official system, which raises tax revenue."
+   "Low taxes can push activity out of the official system and into the hidden economy.",
+   "Low taxes can pull activity into the official system and out of the hidden economy."
   ]
  },
  "econ12-s4.5.2": {
-  "q": "Given that the tax base matters, why does a high tax rate not always raise more government revenue?",
-  "a": "A high rate can cut the activity taxed.",
+  "q": "Why does a high tax rate not always raise more government revenue, and what does that show matters?",
+  "a": "A high rate can cut the activity taxed, so the tax base matters.",
   "d": [
-   "A high rate can leave the activity unchanged.",
-   "A high rate can raise the activity taxed.",
-   "A high rate can double the activity taxed."
+   "A high rate can cut the activity taxed, so only the rate matters.",
+   "A high rate can raise the activity taxed, so the tax base matters.",
+   "A high rate can raise the activity taxed, so only the rate matters."
   ]
  },
  "econ12-s4.5.3": {
-  "q": "Broadening the tax base spreads the burden and may allow lower rates. What does broadening involve, and how does the SEC describe Ireland's base?",
-  "a": "Fewer reliefs and exemptions; the SEC describes Ireland's base as narrow.",
+  "q": "What does broadening the tax base involve and achieve, and how does the SEC describe Ireland's base?",
+  "a": "Fewer reliefs and exemptions spread the burden and may allow lower rates; the SEC describes Ireland's base as narrow.",
   "d": [
-   "Fewer reliefs and exemptions; the SEC describes Ireland's base as broad.",
-   "More reliefs and exemptions; the SEC describes Ireland's base as narrow.",
-   "More reliefs and exemptions; the SEC describes Ireland's base as broad."
+   "Fewer reliefs and exemptions spread the burden and may force higher rates; the SEC describes Ireland's base as broad.",
+   "More reliefs and exemptions spread the burden and may allow lower rates; the SEC describes Ireland's base as broad.",
+   "More reliefs and exemptions spread the burden and may force higher rates; the SEC describes Ireland's base as narrow."
   ]
  },
  "econ12-s4.5.4": {
@@ -72,21 +72,21 @@
   ]
  },
  "econ12-s4.6.3": {
-  "q": "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls. What are the sample Gini figures before and after?",
-  "a": "The Gini falls from 0.40 to 0.30.",
+  "q": "How do tax and transfers change inequality, and what do the sample Gini figures show?",
+  "a": "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.40 to 0.30.",
   "d": [
-   "The Gini falls from 0.40 to 0.20.",
-   "The Gini falls from 0.50 to 0.30.",
-   "The Gini falls from 0.40 to 0.35."
+   "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.40 to 0.20.",
+   "Progressive taxes raise low incomes and transfers take more from the rich, so the Gini falls, in the sample from 0.40 to 0.30.",
+   "Progressive taxes raise low incomes and transfers take more from the rich, so the Gini falls, in the sample from 0.40 to 0.20."
   ]
  },
  "econ12-s4.6.4": {
-  "q": "What can the Gini be compared before and after, and what do income share ratios compare?",
+  "q": "What can the Gini be compared before and after, and what are income share ratios?",
   "a": "Before and after tax and transfers; income share ratios compare the share of income of the top and bottom groups.",
   "d": [
+   "Before and after tax and transfers; income share ratios compare the average income with the median income.",
    "Before and after inflation and interest; income share ratios compare the share of income of the top and bottom groups.",
-   "Before and after tax and transfers; income share ratios compare the share of wealth of the top and bottom groups.",
-   "Before and after inflation and interest; income share ratios compare the share of wealth of the top and bottom groups."
+   "Before and after inflation and interest; income share ratios compare the average income with the median income."
   ]
  },
  "econ12-s4.6.b": {
@@ -99,7 +99,7 @@
   ]
  },
  "econ12-s4.7.0": {
-  "q": "How does this income tax work: what applies to higher bands, and who gets tax credits?",
+  "q": "How does a progressive income tax work: what applies to higher bands and who gets tax credits?",
   "a": "Higher rates on higher bands and tax credits for low earners.",
   "d": [
    "Higher rates on higher bands and tax credits for high earners.",
@@ -117,21 +117,21 @@
   ]
  },
  "econ12-s4.7.2": {
-  "q": "Which taxes reach those with assets?",
-  "a": "Capital gains, inheritance and property taxes.",
+  "q": "Which taxes target wealth and capital, and whom do they reach?",
+  "a": "Capital gains, inheritance and property taxes, which reach those with assets.",
   "d": [
-   "VAT, excise duty, carbon and sugar taxes.",
-   "Income tax, PRSI, USC and wage levies.",
-   "Corporation tax, excise duty and carbon taxes."
+   "Capital gains, inheritance and property taxes, which reach those on the lowest incomes.",
+   "VAT, excise duty and carbon taxes, which reach those with assets.",
+   "VAT, excise duty and carbon taxes, which reach those on the lowest incomes."
   ]
  },
  "econ12-s4.7.3": {
-  "q": "On what should a government spend revenue to help low-income households, given that targeted supports use less money than universal ones and do more for equality?",
-  "a": "On transfers and public services such as welfare, health and education.",
+  "q": "How can revenue be spent to help low-income households, and how do targeted supports compare with universal ones?",
+  "a": "On transfers and public services such as welfare, health and education; targeted supports use less money and do more for equality.",
   "d": [
-   "On defence and public services such as debt interest, foreign aid and roads.",
-   "On tax cuts and public services such as defence, debt interest and roads.",
-   "On subsidies for luxury goods and public services such as roads and prisons."
+   "On transfers and public services such as welfare, health and education; targeted supports use more money and do less for equality.",
+   "On transfers and public services such as defence, debt interest and foreign aid; targeted supports use less money and do more for equality.",
+   "On transfers and public services such as defence, debt interest and foreign aid; targeted supports use more money and do less for equality."
   ]
  },
  "econ12-s4.7.4": {
@@ -139,8 +139,8 @@
   "a": "Tax credits and a tax-free threshold.",
   "d": [
    "Tax credits and a higher top rate.",
-   "Tax credits and a higher standard rate.",
-   "A higher top rate and a higher standard rate."
+   "A narrower standard-rate band and a tax-free threshold.",
+   "A narrower standard-rate band and a higher top rate."
   ]
  },
  "econ12-s4.7.5": {
@@ -156,18 +156,18 @@
   "q": "What two things can a government use to narrow the gap between rich and poor, and how far can each tool go?",
   "a": "The design of taxes and the way it spends the revenue; each tool has a limit.",
   "d": [
-   "The design of taxes and the way it spends the revenue; each tool works without limits.",
+   "The design of taxes and the way it spends the revenue; each tool can fully close the gap.",
    "The design of taxes and the way it borrows; each tool has a limit.",
-   "The design of taxes and the way it borrows; each tool works without limits."
+   "The design of taxes and the way it borrows; each tool can fully close the gap."
   ]
  },
  "econ12-s4.8.0": {
   "q": "Which Irish taxes are progressive and which regressive, and which three taxes does revenue depend on?",
   "a": "Income tax is progressive and VAT is regressive; revenue depends on income tax, VAT and corporation tax.",
   "d": [
-   "Income tax is progressive and VAT is regressive; revenue depends on income tax, VAT and carbon tax.",
-   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and corporation tax.",
-   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and carbon tax."
+   "Income tax is progressive and VAT is progressive; revenue depends on income tax, VAT and carbon tax.",
+   "Income tax is regressive and VAT is regressive; revenue depends on income tax, VAT and carbon tax.",
+   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and corporation tax."
   ]
  },
  "econ12-s4.8.1": {

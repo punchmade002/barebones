@@ -13,8 +13,8 @@
   "a": "Over half of the country now, up from about a fifth in the late 1980s.",
   "d": [
    "Over half of the country now, up from about a tenth in the late 1980s.",
-   "About a third of the country now, up from about a fifth in the late 1980s.",
-   "About a third of the country now, up from about a tenth in the late 1980s."
+   "Over a third of the country now, up from about a fifth in the late 1980s.",
+   "Over a third of the country now, up from about a tenth in the late 1980s."
   ]
  },
  "geo-option-global-interdependence-s4.12.4": {
@@ -54,12 +54,12 @@
   ]
  },
  "geo-option-global-interdependence-s4.13.2": {
-  "q": "In 2021 Costa Rica won the first Earthshot Prize in the Protect and Restore Nature category. What was it awarded for?",
-  "a": "For its forest recovery.",
+  "q": "Which prize did Costa Rica win in 2021, in which category, and for what achievement?",
+  "a": "The first Earthshot Prize, in the Protect and Restore Nature category, for its forest recovery.",
   "d": [
-   "For its coral reef protection.",
-   "For its wildlife corridors.",
-   "For its marine reserves."
+   "The first Earthshot Prize, in the Protect and Restore Nature category, for its renewable electricity.",
+   "The first Earthshot Prize, in the Clean Our Air category, for its forest recovery.",
+   "The first Earthshot Prize, in the Clean Our Air category, for its renewable electricity."
   ]
  },
  "geo-option-global-interdependence-s4.14.0": {
@@ -77,7 +77,7 @@
   "d": [
    "Tourism puts pressure on hydroelectric supply.",
    "Tourism puts pressure on cattle pasture.",
-   "Tourism puts pressure on road networks."
+   "Tourism puts pressure on education spending."
   ]
  },
  "geo-option-global-interdependence-s4.14.b": {
@@ -96,21 +96,21 @@
   "skip": true
  },
  "geo-option-global-interdependence-s4.16.0": {
-  "q": "What are the prices of raw products such as coffee and cocoa like, and what share of the final price do small farmers receive?",
-  "a": "Low and unstable, and small farmers receive a tiny share of the final price.",
+  "q": "What is the problem with commodity prices for farmers, and what share of the final price do small farmers get?",
+  "a": "Prices of raw products such as coffee and cocoa are low and unstable, and small farmers receive a tiny share of the final price.",
   "d": [
-   "Low and unstable, and small farmers receive a large share of the final price.",
-   "High but unstable, and small farmers receive a tiny share of the final price.",
-   "High but unstable, and small farmers receive a large share of the final price."
+   "Prices of raw products such as coffee and cocoa are low and unstable, and small farmers receive a fair share of the final price.",
+   "Prices of raw products such as coffee and cocoa are high but unstable, and small farmers receive a tiny share of the final price.",
+   "Prices of raw products such as coffee and cocoa are high but unstable, and small farmers receive a fair share of the final price."
   ]
  },
  "geo-option-global-interdependence-s4.16.1": {
-  "q": "Middlemen take what share of the value of farmers' crops?",
-  "a": "A large share of the value of crops.",
+  "q": "Who takes what share of the value of farmers’ crops?",
+  "a": "Middlemen take a large share of the value of crops.",
   "d": [
-   "A small share of the value of crops.",
-   "A modest share of the value of crops.",
-   "A negligible share of the value of crops."
+   "Middlemen take only a small share of the value of crops.",
+   "Co-operatives take a large share of the value of crops.",
+   "Co-operatives take only a small share of the value of crops."
   ]
  },
  "geo-option-global-interdependence-s4.16.2": {
@@ -154,8 +154,8 @@
   "a": "Fairtrade International coordinates the Fairtrade Mark, the certification label on products.",
   "d": [
    "Fairtrade International coordinates the Fairtrade Mark, the minimum price paid for products.",
-   "Bord Bia coordinates the Fairtrade Mark, the certification label on products.",
-   "Bord Bia coordinates the Fairtrade Mark, the minimum price paid for products."
+   "Max Havelaar coordinates the Fairtrade Mark, the certification label on products.",
+   "Max Havelaar coordinates the Fairtrade Mark, the minimum price paid for products."
   ]
  },
  "geo-option-global-interdependence-s4.17.3": {
@@ -171,12 +171,12 @@
   "skip": true
  },
  "geo-option-global-interdependence-s4.18.0": {
-  "q": "The Fairtrade Minimum Price is a floor. What does it cover?",
-  "a": "The cost of sustainable production.",
+  "q": "What is the Fairtrade Minimum Price, and what does it cover?",
+  "a": "A floor that covers the cost of sustainable production.",
   "d": [
-   "The cost of transporting the crop.",
-   "The cost of processing the crop.",
-   "The cost of marketing the product."
+   "A floor that covers the cost of transporting the crop.",
+   "A cap that covers the cost of sustainable production.",
+   "A cap that covers the cost of transporting the crop."
   ]
  },
  "geo-option-global-interdependence-s4.18.1": {
@@ -193,8 +193,8 @@
   "a": "An extra sum paid to the co-operative, spent on projects the members choose democratically.",
   "d": [
    "An extra sum paid to the co-operative, spent on projects the buyer chooses.",
-   "A levy paid to the co-operative, spent on projects the members choose democratically.",
-   "A levy paid to the co-operative, spent on projects the buyer chooses."
+   "A loan lent to the co-operative, spent on projects the members choose democratically.",
+   "A loan lent to the co-operative, spent on projects the buyer chooses."
   ]
  },
  "geo-option-global-interdependence-s4.18.3": {

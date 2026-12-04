@@ -1,47 +1,47 @@
 {
  "hom-food-preservation-s9.3.0": {
-  "q": "What should be done with cooked food before packing it for the freezer, since warm food raises the freezer's temperature?",
-  "a": "Cool it completely before packing.",
+  "q": "What should be done with cooked food before it is packed for the freezer, and why?",
+  "a": "Cool it completely, because warm food raises the temperature of the freezer.",
   "d": [
-   "Cool it slightly before packing.",
-   "Pack it straight from the oven.",
-   "Put it straight into the freezer."
+   "Cool it completely, because warm food makes the bags tear when sealed.",
+   "Cool it only slightly, because warm food raises the temperature of the freezer.",
+   "Cool it only slightly, because warm food makes the bags tear when sealed."
   ]
  },
  "hom-food-preservation-s9.3.1": {
   "q": "How is fruit such as strawberries open-frozen, and why is it done this way?",
   "a": "Spread them in a single layer on a tray, so the pieces do not stick together.",
   "d": [
-   "Pile them in a deep rigid container, so the pieces keep their colour.",
-   "Blanch them for two minutes, so the pieces stay whole and separate.",
-   "Spread them in a single layer on a tray, so the pieces freeze slowly and gently."
+   "Spread them in a single layer on a tray, so the pieces keep their colour.",
+   "Pile them in a deep rigid container, so the pieces do not stick together.",
+   "Pile them in a deep rigid container, so the pieces keep their colour."
   ]
  },
  "hom-food-preservation-s9.3.2": {
-  "q": "What packaging should usable family-sized freezer portions be kept in, so that only what is needed is thawed?",
-  "a": "Strong moisture- and vapour-proof bags or rigid containers.",
+  "q": "What portion size and packaging should be used for freezer packs, and why?",
+  "a": "Usable family-sized portions in strong moisture- and vapour-proof bags or rigid containers, so only what is needed is thawed.",
   "d": [
-   "Thin paper wrapping or cardboard cartons, which are not sealed.",
-   "Thin plastic bags that are left open at the top to breathe.",
-   "Open dishes covered loosely with a cloth or a sheet of foil."
+   "Usable family-sized portions in thin paper wrapping or cartons, so only what is needed is thawed.",
+   "One large bulk pack in strong moisture- and vapour-proof bags or rigid containers, so the whole pack is thawed at once.",
+   "One large bulk pack in thin paper wrapping or cartons, so the whole pack is thawed at once."
   ]
  },
  "hom-food-preservation-s9.3.3": {
   "q": "Why is headspace left in rigid freezer containers?",
-  "a": "Liquids expand on freezing.",
+  "a": "Because liquids expand on freezing.",
   "d": [
-   "Liquids contract on freezing.",
-   "Liquids evaporate on freezing.",
-   "Air insulates the food."
+   "Because liquids contract on freezing.",
+   "Because air insulates the food.",
+   "Because steam escapes during freezing."
   ]
  },
  "hom-food-preservation-s9.3.4": {
   "q": "What should be done about the air in freezer bags, and how should the bags be closed?",
   "a": "Remove the air, then seal securely with ties or heat sealing.",
   "d": [
-   "Leave some air in, then seal securely with ties or heat sealing.",
-   "Remove the air, then tie the top loosely with string.",
-   "Leave some air in, then tie the top loosely with string."
+   "Remove the air, then fold the top over loosely without sealing.",
+   "Leave some air in as cushioning, then seal securely with ties or heat sealing.",
+   "Leave some air in as cushioning, then fold the top over loosely without sealing."
   ]
  },
  "hom-food-preservation-s9.3.5": {
@@ -57,9 +57,9 @@
   "q": "What does good packing do for food in the freezer?",
   "a": "Stops the food drying out and picking up flavours, and makes it easy to use later.",
   "d": [
-   "Stops the food drying out and picking up flavours, and makes it hard to use later.",
-   "Lets the food dry out and pick up flavours, and makes it easy to use later.",
-   "Lets the food dry out and pick up flavours, and makes it hard to use later."
+   "Stops the food drying out and changing colour, and makes it easy to use later.",
+   "Stops the food thawing unevenly and picking up flavours, and makes it easy to use later.",
+   "Stops the food thawing unevenly and changing colour, and makes it easy to use later."
   ]
  },
  "hom-food-preservation-s9.4.0": {
@@ -94,7 +94,7 @@
   "a": "About −25 °C, so it freezes quickly.",
   "d": [
    "About −18 °C, so it freezes quickly.",
-   "About −12 °C, so it freezes quickly.",
+   "About −40 °C, so it freezes quickly.",
    "About −10 °C, so it freezes quickly."
   ]
  },
@@ -103,17 +103,17 @@
   "a": "At −18 °C or colder.",
   "d": [
    "At −12 °C or colder.",
-   "At −10 °C or colder.",
-   "At −5 °C or colder."
+   "At −18 °C or warmer.",
+   "At −12 °C or warmer."
   ]
  },
  "hom-food-preservation-s9.4.b": {
-  "q": "Fast-freezing takes food to about what temperature, and at what temperature should frozen food then be stored?",
+  "q": "What are the two temperatures that matter in home freezing, the fast-freeze figure and the storage figure?",
   "a": "Fast-freeze about −25 °C, then storage at −18 °C or colder.",
   "d": [
    "Fast-freeze about −25 °C, then storage at −12 °C or colder.",
-   "Fast-freeze about −10 °C, then storage at −18 °C or colder.",
-   "Fast-freeze about −10 °C, then storage at −12 °C or colder."
+   "Fast-freeze about −40 °C, then storage at −18 °C or colder.",
+   "Fast-freeze about −40 °C, then storage at −12 °C or colder."
   ]
  },
  "hom-food-preservation-s9.5.0": {
@@ -138,9 +138,9 @@
   "q": "What does slow freezing do to the texture of food, and why?",
   "a": "It softens the food, because large ice crystals damage its structure.",
   "d": [
-   "It toughens the food, because water evaporates from its surface.",
-   "It toughens the food, because it draws moisture out of its cells.",
-   "It toughens the food, because the cells shrink as the water dries out."
+   "It softens the food, because water evaporates from its surface.",
+   "It toughens the food, because large ice crystals damage its structure.",
+   "It toughens the food, because water evaporates from its surface."
   ]
  },
  "hom-food-preservation-s9.5.b": {
@@ -149,7 +149,7 @@
   "d": [
    "It is one of the weakest methods for keeping food quality close to the fresh product.",
    "It is only an average method for keeping food quality close to the fresh product.",
-   "It is one of the most harmful methods for keeping food quality close to the fresh product."
+   "It is a fairly poor method for keeping food quality close to the fresh product."
   ]
  },
  "hom-food-preservation-s9.6.0": {
@@ -180,21 +180,21 @@
   ]
  },
  "hom-food-preservation-s9.6.3": {
-  "q": "Avoiding overloaded sockets, trailing flexes and wet hands near electrical appliances, what does this prevent?",
-  "a": "To prevent electric shock and fire.",
+  "q": "What should be avoided near electrical appliances, and what does this prevent?",
+  "a": "Overloaded sockets, trailing flexes and wet hands, to prevent electric shock and fire.",
   "d": [
-   "To prevent scalds and bruises.",
-   "To prevent food going off quickly.",
-   "To prevent freezer burn and cuts."
+   "Overloaded sockets, trailing flexes and wet hands, to prevent scalds and cuts.",
+   "Unplugged appliances, short flexes and dry hands, to prevent electric shock and fire.",
+   "Unplugged appliances, short flexes and dry hands, to prevent scalds and cuts."
   ]
  },
  "hom-food-preservation-s9.6.4": {
-  "q": "How should raw and cooked foods be handled during preparation, to prevent cross-contamination?",
-  "a": "Keep them separate and clean surfaces between tasks.",
+  "q": "How should raw and cooked foods be handled during preparation, and what does this prevent?",
+  "a": "Keep them separate and clean surfaces between tasks, to prevent cross-contamination.",
   "d": [
-   "Keep them together and clean surfaces between tasks.",
-   "Keep them separate and clean surfaces at the end.",
-   "Keep them together and clean surfaces at the end."
+   "Keep them separate and clean surfaces between tasks, to prevent freezer burn.",
+   "Keep them together and clean surfaces at the end, to prevent cross-contamination.",
+   "Keep them together and clean surfaces at the end, to prevent freezer burn."
   ]
  },
  "hom-food-preservation-s9.6.b": {
@@ -210,9 +210,9 @@
   "q": "What does heating jam fruit to about 100 °C do?",
   "a": "It destroys the micro-organisms and enzymes in the fruit.",
   "d": [
-   "It destroys the pectin and acid in the fruit mixture.",
+   "It destroys the pectin and acid in the fruit.",
    "It draws water out of the micro-organisms in the fruit.",
-   "It makes the fruit rise to the top of the pan."
+   "It destroys the sugar and flavour in the fruit."
   ]
  },
  "hom-food-preservation-s9.7.1": {

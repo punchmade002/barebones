@@ -18,12 +18,12 @@
   ]
  },
  "geo-urban-s3.9.1": {
-  "q": "Cars, motorways and online shopping widen hinterlands. Why?",
-  "a": "Because people can reach a town from further away.",
+  "q": "How do cars, motorways and online shopping change hinterlands, and why?",
+  "a": "Hinterlands widen, because people can reach a town from further away.",
   "d": [
-   "Because people are forced to shop nearby.",
-   "Because towns are built closer together than before.",
-   "Because people shop in their own village more easily."
+   "Hinterlands narrow, because people can shop in their own village more easily.",
+   "Hinterlands widen, because towns are built closer together than before.",
+   "Hinterlands narrow, because towns are built closer together than before."
   ]
  },
  "geo-urban-s3.10.0": {
@@ -39,9 +39,9 @@
   "q": "In central place theory, what does threshold mean and what is it measured in?",
   "a": "The minimum number of customers needed to keep a service in business, counted as a number of people.",
   "d": [
-   "The maximum distance people will travel to obtain a service, measured as a distance.",
-   "The maximum number of customers a service can serve, counted as a number of people.",
-   "The minimum distance people must live from a service to keep it going, measured as a distance."
+   "The maximum number of customers a service can handle before it must close, counted as a number of people.",
+   "The minimum distance customers must live from a service to keep it in business, measured as a distance.",
+   "The maximum distance people will travel to reach a service before it loses business, measured as a distance."
   ]
  },
  "geo-urban-s3.10.2": {
@@ -49,26 +49,26 @@
   "a": "The maximum distance people will travel to obtain a service, measured as a distance.",
   "d": [
    "The minimum distance people must travel to obtain a service, measured as a distance.",
-   "The maximum number of people who will use a service, measured as a number of people.",
-   "The minimum number of people needed to keep a service open, measured as a number of people."
+   "The maximum number of people a service can serve at once, counted as a number of people.",
+   "The minimum number of people needed to keep a service open, counted as a number of people."
   ]
  },
  "geo-urban-s3.11.0": {
   "q": "What does Christaller assume about the shape of the land, and what does that mean for movement?",
   "a": "A flat, uniform plain (the same in every direction), so nothing blocks movement.",
   "d": [
-   "A gently sloping plain (higher towards the centre), so slopes slow movement in every direction.",
-   "A hilly plain (broken by valleys and ridges), so movement is slower in some directions.",
-   "A coastal plain (broken by rivers and estuaries), so movement is easier along the rivers."
+   "A gently sloping plain (higher towards the centre), so nothing blocks movement.",
+   "A flat, uniform plain (the same in every direction), so movement is slower in some directions.",
+   "A gently sloping plain (higher towards the centre), so movement is slower in some directions."
   ]
  },
  "geo-urban-s3.11.1": {
   "q": "What does Christaller assume about population and purchasing power, and what follows for demand?",
   "a": "An evenly spread population with equal purchasing power, so demand is the same everywhere.",
   "d": [
-   "An evenly spread population with higher purchasing power in towns, so demand is higher in towns.",
-   "A population clustered in towns with equal purchasing power, so demand peaks in towns.",
-   "A population clustered in towns with higher purchasing power, so demand is concentrated in towns."
+   "An evenly spread population with higher purchasing power in towns, so demand peaks in centres.",
+   "A population clustered in towns with equal purchasing power, so demand peaks in centres.",
+   "A population clustered in towns with higher purchasing power, so demand is the same everywhere."
   ]
  },
  "geo-urban-s3.12.0": {
@@ -84,18 +84,18 @@
   "q": "What hierarchy of centres does central place theory predict for the number and spacing of low-order and high-order centres?",
   "a": "Many small, closely spaced low-order centres, and fewer, more widely spaced high-order centres.",
   "d": [
-   "Many small, closely spaced low-order centres, and fewer, more closely spaced high-order centres.",
-   "Many small, widely spaced low-order centres, and fewer, more widely spaced high-order centres.",
-   "Many large, closely spaced low-order centres, and fewer, more widely spaced high-order centres."
+   "Many small, widely spaced low-order centres, and fewer, more closely spaced high-order centres.",
+   "Few small, closely spaced low-order centres, and many, more widely spaced high-order centres.",
+   "Few small, widely spaced low-order centres, and many, more closely spaced high-order centres."
   ]
  },
  "geo-urban-s3.12.2": {
   "q": "Which goods does a higher-order centre supply in central place theory, and what does that mean for a city compared with a village?",
   "a": "It also supplies all the lower-order goods, so a city has everything a village has.",
   "d": [
-   "It supplies higher-order goods, not lower-order ones, so a city has fewer goods than a village.",
-   "It supplies none of the lower-order goods, so a village has everything a city has.",
-   "It also supplies all the lower-order goods, so a village has more goods than a city."
+   "It also supplies all the lower-order goods, so a village has everything a city has.",
+   "It supplies only the higher-order goods, so a city has everything a village has.",
+   "It supplies only the higher-order goods, so a village has everything a city has."
   ]
  },
  "geo-urban-s3.13.0": {
@@ -130,17 +130,17 @@
   "a": "A Norman town founded by the de Burgo family in the 13th century.",
   "d": [
    "A Norman town founded by the de Burgo family in the 15th century.",
-   "A Norman town founded by the Blake family in the 13th century.",
-   "A Norman town founded by the Blake family in the 15th century."
+   "A Norman town founded by the Tribes of Galway in the 13th century.",
+   "A Norman town founded by the Tribes of Galway in the 15th century."
   ]
  },
  "geo-urban-s3.17.4": {
-  "q": "Galway surrendered in 1652, and a long decline followed. Which forces did it surrender to?",
-  "a": "Cromwellian forces, the army of the English Parliament.",
+  "q": "To whom did Galway surrender in 1652, and what followed for the town?",
+  "a": "Galway surrendered to Cromwellian forces in 1652, and a long decline followed.",
   "d": [
-   "Williamite forces, the army of King William of Orange.",
-   "Jacobite forces, the army of the exiled King James.",
-   "French forces, the army of King Louis XIV of France."
+   "Galway surrendered to Williamite forces in 1652, and a long decline followed.",
+   "Galway surrendered to Cromwellian forces in 1584, and a long decline followed.",
+   "Galway surrendered to Williamite forces in 1584, and a long decline followed."
   ]
  },
  "geo-urban-s3.18.0": {
@@ -165,9 +165,9 @@
   "q": "Which industry is Galway now a centre of, and which multinationals are examples?",
   "a": "Medical devices, with multinationals such as Medtronic and Boston Scientific.",
   "d": [
-   "Pharmaceuticals, with multinationals such as Pfizer and Novartis.",
-   "Software, with multinationals such as Microsoft and Oracle.",
-   "Car manufacturing, with multinationals such as Ford and Toyota."
+   "Medical devices, with multinationals such as Pfizer and Intel.",
+   "Pharmaceuticals, with multinationals such as Medtronic and Boston Scientific.",
+   "Pharmaceuticals, with multinationals such as Pfizer and Intel."
   ]
  },
  "geo-urban-s3.18.6": {
@@ -180,7 +180,7 @@
   ]
  },
  "geo-urban-s3.23.0": {
-  "q": "Which reason for urban growth is shown by a bridging point or an island?",
+  "q": "Which reason for urban growth is shown by a bridging point, island, estuary or harbour?",
   "a": "Site and situation factors",
   "d": [
    "Route focus and port",
@@ -189,7 +189,7 @@
   ]
  },
  "geo-urban-s3.23.1": {
-  "q": "Which reason for urban growth explains a town that funnels people and goods in from land, rivers or the sea?",
+  "q": "Which reason for urban growth is shown by a town that gathers traffic from roads, rivers or the sea?",
   "a": "Route focus and port",
   "d": [
    "Site and situation factors",
@@ -198,7 +198,7 @@
   ]
  },
  "geo-urban-s3.23.2": {
-  "q": "Which reason for urban growth explains a town that hosts national or regional government offices?",
+  "q": "Which reason for urban growth is shown by a national capital, a regional capital or a merged council?",
   "a": "Administrative role and status",
   "d": [
    "Site and situation factors",

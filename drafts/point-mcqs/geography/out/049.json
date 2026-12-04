@@ -27,7 +27,7 @@
   ]
  },
  "geo-rivers-s4.13.3": {
-  "q": "How do dams work as hard engineering flood control?",
+  "q": "How do dams and reservoirs work as hard engineering flood control?",
   "a": "They hold floodwater back by storing it in a reservoir.",
   "d": [
    "They protect towns with flood walls and removable barriers.",
@@ -39,9 +39,9 @@
   "q": "What does dredging and deepening a channel do, and what is the downside?",
   "a": "It increases channel capacity, but the flow is faster and downstream flooding can increase.",
   "d": [
-   "It increases channel capacity, but the flow is faster and downstream erosion can decrease.",
-   "It increases channel capacity, but the flow is slower and downstream flooding can decrease.",
-   "It increases channel capacity, but the flow is slower and downstream erosion can increase."
+   "It increases channel capacity, but the flow is faster and downstream flooding can decrease.",
+   "It increases channel capacity, but the flow is slower and downstream flooding can increase.",
+   "It increases channel capacity, but the flow is slower and downstream flooding can decrease."
   ]
  },
  "geo-rivers-s4.14.4": {
@@ -49,8 +49,8 @@
   "a": "Natural flooding and floodplain deposition continue.",
   "d": [
    "Natural flooding and floodplain deposition stop.",
-   "Natural flooding is replaced by flood walls.",
-   "Floodplain deposition is replaced by dredging."
+   "Natural flooding continues but floodplain deposition stops.",
+   "Floodplain deposition continues but natural flooding stops."
   ]
  },
  "geo-rivers-s4.16.2": {
@@ -63,16 +63,16 @@
   ]
  },
  "geo-rivers-s4.16.3": {
-  "q": "What do Mississippi levees do to flood silt reaching the delta, which contributes to the loss of Louisiana's coastal wetlands?",
-  "a": "They stop flood silt reaching the delta.",
+  "q": "What do Mississippi levees do to flood silt reaching the delta, and what does this contribute to?",
+  "a": "They stop flood silt reaching the delta, which contributes to the loss of Louisiana's coastal wetlands.",
   "d": [
-   "They spread flood silt across farmland.",
-   "They dredge flood silt out of the river.",
-   "They turn flood silt into farmland soil."
+   "They stop flood silt reaching the delta, which contributes to the growth of Louisiana's coastal wetlands.",
+   "They increase flood silt reaching the delta, which contributes to the loss of Louisiana's coastal wetlands.",
+   "They increase flood silt reaching the delta, which contributes to the growth of Louisiana's coastal wetlands."
   ]
  },
  "geo-rocks-weathering-s1.0.1": {
-  "q": "Which set of forces destroys rock, and through which processes?",
+  "q": "Which set of forces destroys rock at the earth's surface, and through which processes?",
   "a": "Exogenic (external) forces, through weathering and erosion.",
   "d": [
    "Exogenic (external) forces, through deposition and lithification.",
@@ -93,18 +93,18 @@
   "q": "What is plutonic (intrusive) igneous rock, and how large are its crystals?",
   "a": "Igneous rock that cools slowly deep in the crust, so its crystals are large.",
   "d": [
-   "Igneous rock that cools slowly deep in the crust, so its crystals are small.",
+   "Igneous rock that cools slowly at the surface, so its crystals are small.",
    "Igneous rock that cools quickly deep in the crust, so its crystals are small.",
-   "Igneous rock that cools quickly deep in the crust, so its crystals are large."
+   "Igneous rock that cools quickly at the surface, so its crystals are large."
   ]
  },
  "geo-rocks-weathering-s1.3.2": {
   "q": "What is volcanic (extrusive) igneous rock, and how large are its crystals?",
   "a": "Lava that cools quickly at the surface, so its crystals are small.",
   "d": [
+   "Magma that cools quickly deep in the crust, so its crystals are large.",
    "Lava that cools slowly at the surface, so its crystals are large.",
-   "Lava that cools quickly at the surface, so its crystals are large.",
-   "Lava that cools slowly at the surface, so its crystals are small."
+   "Magma that cools slowly deep in the crust, so its crystals are small."
   ]
  },
  "geo-rocks-weathering-s1.4.0": {
@@ -139,7 +139,7 @@
   "a": "Horizontal surfaces separating one layer from the next.",
   "d": [
    "Vertical cracks that cut through the layers.",
-   "Horizontal surfaces separating the grains within one layer.",
+   "Horizontal cracks that cut through the layers.",
    "Vertical surfaces separating one layer from the next."
   ]
  },
@@ -192,8 +192,8 @@
   "q": "Which rock becomes quartzite, and what type of rock is the parent of quartzite?",
   "a": "Sandstone becomes quartzite, so the parent of quartzite is a sedimentary rock.",
   "d": [
-   "Shale becomes quartzite, so the parent of quartzite is a sedimentary rock.",
-   "Granite becomes quartzite, so the parent of quartzite is an igneous rock.",
+   "Sandstone becomes quartzite, so the parent of quartzite is an igneous rock.",
+   "Limestone becomes quartzite, so the parent of quartzite is a sedimentary rock.",
    "Limestone becomes quartzite, so the parent of quartzite is an igneous rock."
   ]
  },
@@ -211,17 +211,17 @@
   "a": "Speckled, with large interlocking crystals, because it cooled slowly underground.",
   "d": [
    "Dark and fine-grained, because it cooled quickly at the surface.",
-   "Gritty grains, often reddish or buff, because it is cemented sand laid down in beds.",
-   "Pale grey with fossils, because it is made from shells and skeletons."
+   "Speckled, with large interlocking crystals, because it cooled quickly at the surface.",
+   "Dark and fine-grained, because it cooled slowly underground."
   ]
  },
  "geo-rocks-weathering-s1.15.1": {
   "q": "What does basalt look like and why, and what may it form at the Giant's Causeway?",
   "a": "Dark and fine-grained because it cooled quickly; it may form columns, as at the Giant's Causeway.",
   "d": [
-   "Gritty grains, often reddish or buff, because it is cemented sand; it may form layered beds, as at the Giant's Causeway.",
-   "Speckled with large crystals because it cooled slowly; it may form layered beds, as at the Giant's Causeway.",
-   "Pale grey, with fossils, because it is made of shells; it may form layered beds, as at the Giant's Causeway."
+   "Dark and fine-grained because it cooled slowly; it may form layered beds, as at the Giant's Causeway.",
+   "Speckled with large crystals because it cooled quickly; it may form layered beds, as at the Giant's Causeway.",
+   "Speckled with large crystals because it cooled slowly; it may form columns, as at the Giant's Causeway."
   ]
  }
 }

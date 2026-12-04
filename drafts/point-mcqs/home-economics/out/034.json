@@ -66,9 +66,9 @@
   "q": "What does MABS also teach households, and what is the aim of teaching it?",
   "a": "Money-management skills, so households can manage their budgets themselves in future.",
   "d": [
-   "Investment skills, so households can manage their savings themselves in future.",
-   "Negotiation skills, so households can manage their debts themselves in future.",
-   "Cooking skills, so households can cut their food costs themselves in future."
+   "Money-management skills, so households can rely on MABS to manage their budgets in future.",
+   "Investment skills, so households can manage their budgets themselves in future.",
+   "Investment skills, so households can rely on MABS to manage their budgets in future."
   ]
  },
  "hom-personal-finance-s2.6.b": {
@@ -90,12 +90,12 @@
   ]
  },
  "hom-personal-finance-s5.5.0": {
-  "q": "Life assurance pays a lump sum to the insured person's family or beneficiary, either during the policy term or after it. When does it pay out?",
-  "a": "On the insured person's death.",
+  "q": "Who does life assurance pay a lump sum to, and when does it pay?",
+  "a": "A lump sum to the insured person's family or beneficiary on death, either during the policy term or after it.",
   "d": [
-   "On the insured person's retirement.",
-   "On the insured person's diagnosis.",
-   "On the insured person's 65th birthday."
+   "A lump sum to the insured person's family or beneficiary on retirement, either during the policy term or after it.",
+   "A lump sum to the insured person's employer on death, either during the policy term or after it.",
+   "A lump sum to the insured person's employer on retirement, either during the policy term or after it."
   ]
  },
  "hom-personal-finance-s5.5.1": {
@@ -108,12 +108,12 @@
   ]
  },
  "hom-personal-finance-s5.5.3": {
-  "q": "When does endowment assurance pay a sum, and what does it combine cover with?",
+  "q": "When does endowment assurance pay a sum, and what two things does it combine?",
   "a": "A sum at the end of a set term or on earlier death, combining cover with saving.",
   "d": [
-   "A sum at the end of a set term or on earlier death, combining cover with a pension.",
-   "A sum on death, whenever it occurs during a person's life, combining cover with saving.",
-   "A sum on death, whenever it occurs during a person's life, combining cover with a pension."
+   "A sum at the end of a set term or on earlier death, combining cover with borrowing.",
+   "A sum only on death, whenever it occurs during a person's life, combining cover with saving.",
+   "A sum only on death, whenever it occurs during a person's life, combining cover with borrowing."
   ]
  },
  "hom-proteins-s8.0.3": {
@@ -126,12 +126,12 @@
   ]
  },
  "hom-proteins-s8.3.0": {
-  "q": "Amino acids cannot be stored as protein, so surplus amino acids are carried to which organ?",
-  "a": "The liver, for deamination.",
+  "q": "Why are surplus amino acids not kept as protein, and which organ are they carried to?",
+  "a": "Amino acids cannot be stored as protein, so surplus amino acids are carried to the liver.",
   "d": [
-   "The kidneys, for filtration.",
-   "The pancreas, for enzyme release.",
-   "The stomach, for digestion."
+   "Amino acids cannot be stored as protein, so surplus amino acids are carried to the kidneys.",
+   "Amino acids cannot be excreted as protein, so surplus amino acids are carried to the liver.",
+   "Amino acids cannot be excreted as protein, so surplus amino acids are carried to the kidneys."
   ]
  },
  "hom-sociological-concepts-s1.2.0": {
@@ -147,9 +147,9 @@
   "q": "What is socialisation, and what could a child not do without it?",
   "a": "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not use language or form relationships.",
   "d": [
-   "The childhood process of learning the norms, values, roles and skills of society; without it a child could not use language or form relationships.",
-   "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not attend school or follow its rules.",
-   "The childhood process of learning the norms, values, roles and skills of society; without it a child could not attend school or follow its rules."
+   "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not attend school or earn a living.",
+   "The childhood-only process of learning the norms, values, roles and skills of society; without it a child could not use language or form relationships.",
+   "The childhood-only process of learning the norms, values, roles and skills of society; without it a child could not attend school or earn a living."
   ]
  },
  "hom-sociological-concepts-s4.0.0": {
@@ -171,21 +171,21 @@
   ]
  },
  "hom-sociological-concepts-s4.0.2": {
-  "q": "A school is an organisation within one social institution, not the institution itself. Which institution does it belong to?",
-  "a": "The institution of education.",
+  "q": "Is a school an institution or an organisation within one, and which institution does it belong to?",
+  "a": "A school is an organisation within the institution of education, not the institution itself.",
   "d": [
-   "The institution of religion.",
-   "The institution of the family.",
-   "The institution of the economy."
+   "A school is an organisation within the institution of government, not the institution itself.",
+   "A school is the institution of education itself, not an organisation within the institution.",
+   "A school is the institution of government itself, not an organisation within the institution."
   ]
  },
  "hom-sociological-concepts-s4.0.3": {
-  "q": "Institutions last across generations while individual groups come and go. What is each institution an agent of?",
-  "a": "Each institution is an agent of socialisation.",
+  "q": "How long do institutions last compared with groups, and what is each institution an agent of?",
+  "a": "They last across generations while individual groups come and go, and each is an agent of socialisation.",
   "d": [
-   "Each institution is an agent of economic growth.",
-   "Each institution is an agent of social mobility.",
-   "Each institution is an agent of political change."
+   "They last across generations while individual groups come and go, and each is an agent of economic growth.",
+   "They last only one generation while individual groups stay constant, and each is an agent of socialisation.",
+   "They last only one generation while individual groups stay constant, and each is an agent of economic growth."
   ]
  },
  "hom-sociological-concepts-s4.0.4": {

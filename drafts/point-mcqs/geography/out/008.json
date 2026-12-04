@@ -1,11 +1,11 @@
 {
  "geo-mapwork-s1.14.1": {
-  "q": "M is motorway and N is national road (primary and secondary routes). What does the map road letter R stand for?",
-  "a": "R is regional road.",
+  "q": "What do the map road letters M, N and R stand for?",
+  "a": "M is motorway, N is national road (primary and secondary routes), R is regional road.",
   "d": [
-   "R is rural road.",
-   "R is radial road.",
-   "R is ring road."
+   "M is motorway, N is national road (primary and secondary routes), R is rural road.",
+   "M is motorway, N is national route (primary and secondary roads), R is regional road.",
+   "M is motorway, N is national route (primary and secondary roads), R is rural road."
   ]
  },
  "geo-mapwork-s1.14.2": {
@@ -54,12 +54,12 @@
   ]
  },
  "geo-mapwork-s1.16.3": {
-  "q": "A river is drawn as a line along its entire course. How are the coastline and the broad rivers and lakes drawn?",
-  "a": "A firm coastline, and broad rivers and lakes as outlined shapes.",
+  "q": "How are a coastline, a river and broad rivers or lakes drawn on a sketch map?",
+  "a": "A firm coastline, a river as a line along its entire course, and broad rivers and lakes as outlined shapes.",
   "d": [
-   "A faint pencil coastline, and broad rivers and lakes as outlined shapes.",
-   "A firm coastline, and broad rivers and lakes as dotted lines.",
-   "A faint pencil coastline, and broad rivers and lakes as dotted lines."
+   "A firm coastline, a river as a shaded band along its entire course, and broad rivers and lakes as single lines.",
+   "A faint pencil coastline, a river as a line along its entire course, and broad rivers and lakes as single lines.",
+   "A faint pencil coastline, a river as a shaded band along its entire course, and broad rivers and lakes as outlined shapes."
   ]
  },
  "geo-mapwork-s1.16.4": {
@@ -72,12 +72,12 @@
   ]
  },
  "geo-mapwork-s1.16.5": {
-  "q": "Following the 300 m contour accurately round every part of the area asked for, what do 'entire area' and 'in the south-west' mean?",
-  "a": "'Entire area' means all of it, and 'in the south-west' means only that part.",
+  "q": "How do you draw 'land above 300 m' on a sketch map, and what do 'entire area' and 'in the south-west' mean?",
+  "a": "Follow the 300 m contour accurately round every part of the area asked for; 'entire area' means all of it, and 'in the south-west' means only that part.",
   "d": [
-   "'Entire area' means only the main part, and 'in the south-west' means only that part.",
-   "'Entire area' means all of it, and 'in the south-west' means that part and the centre.",
-   "'Entire area' means only the main part, and 'in the south-west' means that part and the centre."
+   "Follow the 300 m contour accurately round every part of the area asked for; 'entire area' means only the main part, and 'in the south-west' means that part and the centre.",
+   "Follow the 300 m contour roughly round only the main summit; 'entire area' means all of it, and 'in the south-west' means that part and the centre.",
+   "Follow the 300 m contour roughly round only the main summit; 'entire area' means only the main part, and 'in the south-west' means only that part."
   ]
  },
  "geo-mapwork-s1.16.6": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-mapwork-s1.17.4": {
-  "q": "In the Rivertown sketch, the area above 300 m at Slievenagh is drawn following its 300 m contour round the summit triangulation pillar. How is it drawn, and at what grid reference is the pillar?",
-  "a": "A shaded closed shape, with the pillar at R 240 405.",
+  "q": "In the Rivertown sketch, how is the area above 300 m at Slievenagh drawn, and what does it surround?",
+  "a": "A shaded closed shape following the 300 m contour round the summit triangulation pillar at R 240 405.",
   "d": [
-   "A single line, with the pillar at R 240 405.",
-   "A shaded closed shape, with the pillar at R 272 445.",
-   "A single line, with the pillar at R 272 445."
+   "A shaded closed shape following the 200 m contour round the summit triangulation pillar at R 272 445.",
+   "A single line following the 300 m contour round the summit triangulation pillar at R 272 445.",
+   "A single line following the 200 m contour round the summit triangulation pillar at R 240 405."
   ]
  },
  "geo-mapwork-s1.18.1": {
@@ -130,8 +130,8 @@
   "a": "Sharp contour Vs pointing upstream, with the river running along the valley floor.",
   "d": [
    "Sharp contour Vs pointing downstream, with the river running along the valley floor.",
-   "Sharp contour Vs pointing upstream, with the river running up the valley sides.",
-   "Sharp contour Vs pointing downstream, with the river running up the valley sides."
+   "Rounded contour Us pointing upstream, with the river running along the valley floor.",
+   "Rounded contour Us pointing downstream, with the river running along the valley floor."
   ]
  },
  "geo-mapwork-s1.19.1": {
@@ -148,17 +148,17 @@
   "a": "The point where a tributary joins the main river, seen as a Y-shaped junction of blue lines.",
   "d": [
    "The point where a river enters the sea, seen as a Y-shaped junction of blue lines.",
-   "The point where a tributary joins the main river, seen as a T-shaped junction of blue lines.",
-   "The point where a river enters the sea, seen as a T-shaped junction of blue lines."
+   "The point where a tributary joins the main river, seen as a tight loop of blue line.",
+   "The point where a river enters the sea, seen as a tight loop of blue line."
   ]
  },
  "geo-mapwork-s1.20.0": {
-  "q": "A corrie is an armchair-shaped hollow. How do its contours lie on the map?",
-  "a": "Close on three sides and open downhill.",
+  "q": "What shape is a corrie on the map, and how do its contours lie?",
+  "a": "An armchair-shaped hollow, with contours close on three sides and open downhill.",
   "d": [
-   "Close on two sides and open downhill.",
-   "Close on three sides and open uphill.",
-   "Close on two sides and open uphill."
+   "A broad U-shaped trough, with contours close on three sides and open downhill.",
+   "An armchair-shaped hollow, with contours close on three sides and open uphill.",
+   "A broad U-shaped trough, with contours close on three sides and open uphill."
   ]
  },
  "geo-mapwork-s1.20.1": {
@@ -174,9 +174,9 @@
   "q": "Which contour spacing shows flat land, and why does it suit a development site?",
   "a": "Widely spaced contours, because it is cheaper and easier to build on.",
   "d": [
-   "Closely spaced contours, because steep ground drains rainwater quickly.",
-   "Closely spaced contours, because steep ground keeps buildings dry.",
-   "Widely spaced contours, because it lies on a floodplain, where land is cheap."
+   "Closely spaced contours, because it is cheaper and easier to build on.",
+   "Widely spaced contours, because it gives better views for tourists.",
+   "Closely spaced contours, because it gives better views for tourists."
   ]
  },
  "geo-option-atmosphere-ocean-s1.0.1": {
@@ -192,9 +192,9 @@
   "q": "What holds the atmosphere to the earth, and how does its density vary with height?",
   "a": "Gravity holds the atmosphere, so it is densest at the surface and thins rapidly with height.",
   "d": [
-   "The earth's rotation holds the atmosphere, so it is densest at the surface and thins rapidly with height.",
-   "Gravity holds the atmosphere, so it is densest at the surface and thins gradually with height.",
-   "Magnetism holds the atmosphere, so it is densest at the surface and thins rapidly with height."
+   "Gravity holds the atmosphere, so it is densest near the tropopause and thins gradually with height.",
+   "The earth's rotation holds the atmosphere, so it is densest at the surface and thins gradually with height.",
+   "The earth's rotation holds the atmosphere, so it is densest near the tropopause and thins rapidly with height."
   ]
  },
  "geo-option-atmosphere-ocean-s1.5.1": {
@@ -210,9 +210,9 @@
   "q": "At what average rate does temperature fall with height in the troposphere, and why?",
   "a": "About 6.5 °C per 1,000 m, because the air is heated from below by the ground.",
   "d": [
-   "About 6.5 °C per 100 m, because the air is heated from below by the ground.",
-   "About 1.5 °C per 1,000 m, because the air is heated directly by the sun.",
-   "About 1.5 °C per 100 m, because the air is heated directly by the sun."
+   "About 6.5 °C per 100 m, because the air is heated from above by the sun.",
+   "About 1.5 °C per 1,000 m, because the air is heated from above by the sun.",
+   "About 1.5 °C per 100 m, because the air is heated from below by the ground."
   ]
  },
  "geo-option-atmosphere-ocean-s1.11.0": {

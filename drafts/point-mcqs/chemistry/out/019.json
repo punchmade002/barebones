@@ -3,9 +3,9 @@
   "q": "Using collision theory, why does a higher reactant concentration increase the rate of reaction?",
   "a": "The particles collide more often, so there are more effective collisions per second and the rate increases.",
   "d": [
+   "The particles collide more often, so a greater fraction of collisions are effective and the rate increases.",
    "The particles collide with more energy, so there are more effective collisions per second and the rate increases.",
-   "The particles collide with more energy, so a greater fraction of collisions are effective and the rate increases.",
-   "The particles collide less often, so there are fewer effective collisions per second and the rate decreases."
+   "The particles collide with more energy, so a greater fraction of collisions are effective and the rate increases."
   ]
  },
  "chem17-s1.8.2": {
@@ -13,48 +13,48 @@
   "a": "Rate is directly proportional to concentration, giving a straight line through the origin on a rate against concentration graph.",
   "d": [
    "Rate is directly proportional to concentration, giving a straight line starting above the origin on a rate against concentration graph.",
-   "Rate is inversely proportional to concentration, giving a curve that falls on a rate against concentration graph.",
-   "Rate is not related to concentration, giving a horizontal line on a rate against concentration graph."
+   "Rate is inversely proportional to concentration, giving a straight line through the origin on a rate against concentration graph.",
+   "Rate is inversely proportional to concentration, giving a straight line starting above the origin on a rate against concentration graph."
   ]
  },
  "chem17-s1.8.b": {
-  "q": "According to collision theory, why does increasing concentration increase the rate?",
-  "a": "More particles in the same space means more chances to collide.",
+  "q": "Which is the first factor that collision theory explains, and what reason does it give?",
+  "a": "Concentration: more particles in the same space means more chances to collide.",
   "d": [
-   "Fewer particles in the same space means more chances to collide.",
-   "More particles in the same space means fewer chances to collide.",
-   "More particles in the same space means the particles have more energy."
+   "Concentration: a larger exposed surface means more chances to collide.",
+   "Surface area: more particles in the same space means more chances to collide.",
+   "Surface area: a larger exposed surface means more chances to collide."
   ]
  },
  "chem17-s1.9.0": {
   "q": "Why can particles buried inside a lump of solid not react straight away?",
   "a": "Only particles at the surface can collide with the other reactant, so buried particles cannot react until the surface is used up.",
   "d": [
+   "Only particles at the surface can collide with the other reactant, so buried particles cannot react until a catalyst is added.",
    "Only particles at the surface have enough energy to react, so buried particles cannot react until the surface is used up.",
-   "Only particles at the surface can collide with the other reactant, so buried particles cannot react until the solid is melted.",
-   "Only particles inside a lump can collide with the other reactant, so surface particles cannot react until the lump is used up."
+   "Only particles at the surface have enough energy to react, so buried particles cannot react until a catalyst is added."
   ]
  },
  "chem17-s1.9.1": {
   "q": "What does breaking a solid into a powder do for the same mass, and why does the rate change?",
   "a": "It increases the surface area exposed, so there are more collisions per second and the rate increases.",
   "d": [
-   "It decreases the surface area exposed, so there are fewer collisions per second and the rate decreases.",
-   "It leaves the surface area exposed unchanged, so there are the same collisions per second and the rate does not change.",
-   "It increases the surface area exposed, so the solid has a lower activation energy and the rate increases."
+   "It increases the surface area exposed, so there is a lower activation energy and the rate increases.",
+   "It increases the energy of the particles, so there are more collisions per second and the rate increases.",
+   "It increases the energy of the particles, so there is a lower activation energy and the rate increases."
   ]
  },
  "chem17-s1.9.2": {
-  "q": "Why does powdered calcium carbonate react faster with hydrochloric acid than the same mass of marble chips?",
-  "a": "Because it exposes a larger surface area.",
+  "q": "Which reacts faster with hydrochloric acid, powdered calcium carbonate or the same mass of marble chips, and why?",
+  "a": "Powdered calcium carbonate reacts faster than the same mass of marble chips, because it exposes a larger surface area.",
   "d": [
-   "Because it contains more particles.",
-   "Because it has a lower activation energy.",
-   "Because it is at a higher temperature."
+   "Powdered calcium carbonate reacts faster than the same mass of marble chips, because it contains more particles.",
+   "Marble chips react faster than the same mass of powdered calcium carbonate, because they expose a larger surface area.",
+   "Marble chips react faster than the same mass of powdered calcium carbonate, because they contain more particles."
   ]
  },
  "chem17-s1.9.3": {
-  "q": "Why can a combustible powder spread in air burn fast enough to cause a dust explosion?",
+  "q": "Why can a very fine combustible powder spread in air burn fast enough to cause a dust explosion?",
   "a": "It has an enormous surface area, so it burns so fast that it explodes.",
   "d": [
    "It has a very low activation energy, so it burns so fast that it explodes.",
@@ -75,18 +75,18 @@
   "q": "Which part of a solid can react, and what does cutting it into smaller pieces do?",
   "a": "Only the outside can react, and cutting it into smaller pieces exposes more of it without adding any more substance.",
   "d": [
-   "Only the outside can react, and cutting it into smaller pieces exposes less of it without removing any substance.",
+   "Only the outside can react, and cutting it into smaller pieces exposes more of it by increasing the mass of the solid.",
    "Only the inside can react, and cutting it into smaller pieces exposes more of it without adding any more substance.",
-   "Only the inside can react, and cutting it into smaller pieces exposes less of it without removing any substance."
+   "Only the inside can react, and cutting it into smaller pieces exposes more of it by increasing the mass of the solid."
   ]
  },
  "chem17-s1.10.0": {
   "q": "What is the effect of raising the temperature on the rate of reactions in general?",
   "a": "It increases the rate of almost all reactions.",
   "d": [
-   "It increases the rate of about half of all reactions.",
-   "It increases the rate of almost no reactions.",
-   "It increases the rate of a small number of reactions."
+   "It decreases the rate of almost all reactions.",
+   "It has no effect on the rate of almost all reactions.",
+   "It increases the rate of about half of all reactions."
   ]
  },
  "chem17-s1.10.1": {
@@ -99,25 +99,25 @@
   ]
  },
  "chem17-s1.10.2": {
-  "q": "What does a higher temperature do to the particles' energy and movement, and what effect does that have on their collisions?",
+  "q": "What does a higher temperature do to the particles' energy and movement, and how does that change their collisions?",
   "a": "Particles have more kinetic energy and move faster, so they collide more often.",
   "d": [
    "Particles have more kinetic energy and move faster, so each collision needs less activation energy.",
-   "Particles have more kinetic energy and move faster, so fewer have enough energy to react.",
-   "Particles have more kinetic energy and move faster, so each collision needs more activation energy."
+   "Particles are packed closer together and move faster, so they collide more often.",
+   "Particles are packed closer together and move faster, so each collision needs less activation energy."
   ]
  },
  "chem17-s1.10.3": {
-  "q": "What does a higher temperature do to the collisions that makes them more likely to be effective?",
+  "q": "What is Reason 2, the more important one, that a higher temperature speeds up a reaction?",
   "a": "A much greater fraction of collisions have energy at or above the activation energy, so a greater fraction are effective.",
   "d": [
    "A much greater fraction of collisions have energy at or above the activation energy, so the particles collide more often.",
-   "The activation energy falls much lower for the same collisions, so a greater fraction are effective.",
+   "The activation energy falls much lower for the same collisions, so a greater fraction of collisions are effective.",
    "The activation energy falls much lower for the same collisions, so the particles collide much more often than before."
   ]
  },
  "chem17-s1.10.5": {
-  "q": "What does raising the temperature do to the activation energy, and what does it change?",
+  "q": "What does raising the temperature do to the activation energy, and what does it change instead?",
   "a": "It does not change the activation energy; it changes how many particles have enough energy to overcome it.",
   "d": [
    "It does not change the activation energy; it changes the pathway the reaction takes to overcome it.",
@@ -130,8 +130,8 @@
   "a": "Two reasons, and one matters far more than the other.",
   "d": [
    "Two reasons, and both matter about equally.",
-   "Three reasons, and all matter about equally.",
-   "Four reasons, and one matters far more than the others."
+   "Three reasons, and one matters far more than the other.",
+   "Three reasons, and both matter about equally."
   ]
  },
  "chem17-s1.11.0": {
@@ -139,8 +139,8 @@
   "a": "A skewed hump starting at the origin, with a long tail to the right.",
   "d": [
    "A skewed hump starting at the origin, with a long tail to the left.",
-   "A symmetrical bell peaking at the origin, with equal tails on each side.",
-   "A straight line starting at the origin, rising steadily to the right."
+   "A skewed hump starting high on the vertical axis, with a long tail to the right.",
+   "A skewed hump starting high on the vertical axis, with a long tail to the left."
   ]
  },
  "chem17-s1.11.1": {
@@ -148,17 +148,17 @@
   "a": "The number of particles with enough energy to react.",
   "d": [
    "The number of particles with too little energy to react.",
-   "The number of particles with the most kinetic energy.",
-   "The number of particles with the same energy as Ea."
+   "The total number of particles in the whole sample.",
+   "The mean kinetic energy of the particles at that temperature."
   ]
  },
  "chem17-s1.11.b": {
-  "q": "Particles in a sample have a range of energies. What does this show about the effect of a small temperature rise?",
-  "a": "It shows why a small temperature rise has a large effect.",
+  "q": "What does a graph of how particle energies are spread show about a small temperature rise?",
+  "a": "The particles have a range of energies, which shows why a small temperature rise has a large effect.",
   "d": [
-   "It shows why a small temperature rise has a small effect.",
-   "It shows why a small temperature rise has no effect.",
-   "It shows why a small temperature rise has a delayed effect."
+   "The particles have a range of energies, which shows why a small temperature rise has only a small effect.",
+   "The particles all have the same energy, which shows why a small temperature rise has a large effect.",
+   "The particles all have the same energy, which shows why a small temperature rise has only a small effect."
   ]
  },
  "chem17-s1.12.0": {
@@ -174,9 +174,9 @@
   "q": "How does a catalyst increase the rate, in terms of pathway and collisions?",
   "a": "It provides an alternative pathway with a lower activation energy, so a greater fraction of collisions are effective.",
   "d": [
+   "It provides an alternative pathway with a lower activation energy, so there are more particles per unit volume.",
    "It gives the particles more kinetic energy along the same pathway, so a greater fraction of collisions are effective.",
-   "It raises the temperature of the mixture along the same pathway, so a greater fraction of collisions are effective.",
-   "It is used up as the reaction runs, which leaves a greater fraction of collisions effective."
+   "It gives the particles more kinetic energy along the same pathway, so there are more particles per unit volume."
   ]
  },
  "chem17-s1.12.2": {
@@ -202,17 +202,17 @@
   "a": "It squeezes the same number of molecules into a smaller volume, the same as increasing concentration.",
   "d": [
    "It squeezes the same number of molecules into a smaller volume, the same as increasing temperature.",
-   "It squeezes the same number of molecules into a smaller volume, the same as lowering concentration.",
-   "It squeezes the same number of molecules into a smaller volume, the same as increasing the activation energy."
+   "It speeds up the same number of molecules in the same volume, the same as increasing concentration.",
+   "It speeds up the same number of molecules in the same volume, the same as increasing temperature."
   ]
  },
  "chem17-s1.13.1": {
   "q": "When the pressure of reacting gases rises, what happens to the molecules and to the rate?",
   "a": "The molecules collide more often, so the rate increases.",
   "d": [
+   "The molecules collide more often, so the activation energy falls.",
    "The molecules move much faster, so the rate increases.",
-   "The molecules collide more often, so the rate stays the same.",
-   "The molecules spread further apart, so the rate decreases."
+   "The molecules move much faster, so the activation energy falls."
   ]
  },
  "chem17-s1.13.2": {
@@ -220,8 +220,8 @@
   "a": "Only reactions with a gaseous reactant; it has almost no effect on reactions in solution or between solids.",
   "d": [
    "Only reactions with a gaseous product; it has almost no effect on reactions in solution or between solids.",
-   "Only reactions with a gaseous reactant; it has almost no effect on reactions between gases.",
-   "Only reactions with a gaseous product; it has almost no effect on reactions between gases."
+   "Only reactions with a gaseous reactant; it has almost no effect on reactions with a catalyst or between solids.",
+   "Only reactions with a gaseous product; it has almost no effect on reactions with a catalyst or between solids."
   ]
  }
 }

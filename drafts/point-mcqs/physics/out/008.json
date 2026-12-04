@@ -13,8 +13,8 @@
   "a": "Both are measured between the ray and the normal.",
   "d": [
    "Both are measured between the ray and the surface.",
-   "Both are measured between the normal and the surface.",
-   "Both are measured between the ray and the boundary."
+   "Both are measured between the incident ray and the reflected ray.",
+   "Incidence is measured from the normal and reflection from the surface."
   ]
  },
  "phy12-s3.2.3": {
@@ -67,8 +67,8 @@
   "a": "It is not bent and goes straight on, with only its speed changing.",
   "d": [
    "It is not bent and goes straight on, with only its frequency changing.",
-   "It is bent and turns sideways, with only its speed changing.",
-   "It is bent and turns sideways, with only its frequency changing."
+   "It is bent sharply and turns sideways, with only its speed changing.",
+   "It is bent sharply and turns sideways, with only its frequency changing."
   ]
  },
  "phy13-s1.0.5": {
@@ -102,27 +102,27 @@
   "q": "What happens to the frequency of light at a boundary between media, why, and what changes instead?",
   "a": "The frequency does not change, because the source sets it. Only the speed and the wavelength change.",
   "d": [
+   "The frequency does not change, because the medium sets it. Only the speed and the wavelength change.",
    "The frequency does not change, because the source sets it. Only the speed changes and the wavelength stays the same.",
-   "The frequency does not change, because the source sets it. Only the wavelength changes and the speed stays the same.",
-   "The frequency does not change, because the source sets it. Only the speed and the direction change, not the wavelength."
+   "The frequency does not change, because the medium sets it. Only the speed changes and the wavelength stays the same."
   ]
  },
  "phy13-s1.1.1": {
   "q": "Using v = fλ with f constant, how does the wavelength in the denser medium compare with air, and why?",
   "a": "A drop in speed gives a shorter wavelength in the denser medium, so the wavelength in air is longer than in glass.",
   "d": [
-   "A drop in speed gives a longer wavelength in the denser medium, so the wavelength in air is shorter than in glass.",
-   "A drop in speed gives the same wavelength in the denser medium, so the wavelength in air is the same as in glass.",
-   "A rise in speed gives a shorter wavelength in the denser medium, so the wavelength in air is longer than in glass."
+   "A rise in speed gives a shorter wavelength in the denser medium, so the wavelength in air is longer than in glass.",
+   "A drop in speed gives a shorter wavelength in the denser medium, so the wavelength in air is shorter than in glass.",
+   "A rise in speed gives a shorter wavelength in the denser medium, so the wavelength in air is shorter than in glass."
   ]
  },
  "phy13-s1.1.2": {
   "q": "How are wavefronts spaced in the slower medium, and why?",
   "a": "Closer together, because each wavelength is shorter there.",
   "d": [
-   "Further apart, because each wavelength is longer there.",
-   "The same spacing, because the wavelength is the same there.",
-   "Closer together, because the frequency is higher there."
+   "Closer together, because each wavelength is longer there.",
+   "Further apart, because each wavelength is shorter there.",
+   "Further apart, because each wavelength is longer there."
   ]
  },
  "phy13-s1.1.b": {
@@ -138,9 +138,9 @@
   "q": "Why does a straw or pencil look bent where it enters water?",
   "a": "The light from the part under water bends as it leaves the water.",
   "d": [
-   "The light from the part under water is reflected as it leaves the water.",
-   "The light from the part in the air bends as it enters the water.",
-   "The light from the part in the air is reflected as it enters the water."
+   "The light from the part above water bends as it leaves the water.",
+   "The light from the part under water bends as it enters the water.",
+   "The light from the part above water bends as it enters the water."
   ]
  },
  "phy13-s1.2.1": {
@@ -148,17 +148,17 @@
   "a": "Rays from the bottom bend away from the normal as they leave the water.",
   "d": [
    "Rays from the bottom bend towards the normal as they leave the water.",
-   "Rays from the bottom are reflected back into the water at the surface.",
-   "Rays from the bottom travel in a straight line as they leave the water."
+   "Rays from the bottom bend away from the normal as they enter the water.",
+   "Rays from the bottom bend towards the normal as they enter the water."
   ]
  },
  "phy13-s1.2.2": {
   "q": "Why do objects seen through a glass block look shifted sideways?",
   "a": "The ray is bent when it enters the block and bent back when it leaves.",
   "d": [
-   "The ray is bent when it enters the block and bent further when it leaves.",
-   "The ray is not bent when it enters the block but bent when it leaves.",
-   "The ray is bent when it enters the block but not when it leaves."
+   "The ray is bent when it enters the block and reflected back when it leaves.",
+   "The ray is reflected when it enters the block and bent back when it leaves.",
+   "The ray is reflected when it enters the block and reflected back when it leaves."
   ]
  },
  "phy13-s1.2.b": {
@@ -171,9 +171,9 @@
   "q": "How are sin i and sin r related, and when is sin i / sin r constant?",
   "a": "sin i ∝ sin r, so sin i / sin r is a constant for a given pair of media and a given colour of light.",
   "d": [
+   "i ∝ r, so i / r is a constant for a given pair of media and a given colour of light.",
    "sin i ∝ sin r, so sin i / sin r is a constant for a given angle of incidence and any colour of light.",
-   "sin i ∝ sin r, so sin i / sin r is a constant for a given pair of media and any colour of light.",
-   "sin i ∝ sin r, so sin i / sin r is a constant for any pair of media and a given colour of light."
+   "i ∝ r, so i / r is a constant for a given angle of incidence and any colour of light."
   ]
  },
  "phy13-s1.3.2": {
@@ -181,8 +181,8 @@
   "a": "n = sin i / sin r. It has no unit because it is a ratio of two sines.",
   "d": [
    "n = sin r / sin i. It has no unit because it is a ratio of two sines.",
-   "n = sin i / sin r. It is in m/s because it compares two speeds.",
-   "n = sin i × sin r. It has no unit because it is a product of two sines."
+   "n = sin i / sin r. It is measured in degrees because it is built from two angles.",
+   "n = sin r / sin i. It is measured in degrees because it is built from two angles."
   ]
  },
  "phy13-s1.3.3": {

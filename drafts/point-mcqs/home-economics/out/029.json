@@ -1,29 +1,29 @@
 {
  "hom-meal-planning-s1.1.0": {
-  "q": "Low awareness of nutrition leads to poorer choices. Which knowledge steers people, and towards which products?",
-  "a": "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products.",
+  "q": "How does nutritional awareness shape food choices, and what does low awareness lead to?",
+  "a": "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products; low awareness leads to poorer choices.",
   "d": [
-   "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products.",
-   "Knowledge of healthy eating guidelines and food labels steers people to higher-fat, higher-sugar, lower-fibre products.",
-   "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, higher-sugar, lower-fibre products."
+   "Knowledge of healthy eating guidelines and food labels steers people to lower-fat, lower-sugar, higher-fibre products; low awareness has little effect on what people buy.",
+   "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products; low awareness leads to poorer choices.",
+   "Knowledge of healthy eating guidelines and food labels steers people to lower-salt, higher-protein, lower-fibre products; low awareness has little effect on what people buy."
   ]
  },
  "hom-meal-planning-s1.1.4": {
   "q": "How does having a higher income affect food choices?",
   "a": "Income sets the budget, so people with more money buy expensive foods more often, eat out and meet foreign foods on holidays.",
   "d": [
+   "Income sets the budget, so people with more money buy expensive foods more often, eat at home and rely on seasonal local produce.",
    "Income sets the budget, so people with more money buy own brands and special offers more often, eat out and meet foreign foods on holidays.",
-   "Income sets the budget, so people with more money buy expensive foods more often, eat at home and meet foreign foods on holidays.",
-   "Income sets the budget, so people with more money buy own brands and special offers more often, eat at home and meet foreign foods on holidays."
+   "Income sets the budget, so people with more money buy own brands and special offers more often, eat at home and rely on seasonal local produce."
   ]
  },
  "hom-meal-planning-s1.1.5": {
   "q": "What do people on low incomes tend to buy, including which protein foods?",
   "a": "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as pulses, eggs and tinned fish.",
   "d": [
-   "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as chicken, cheese and fresh fish.",
+   "They tend to buy cheaper, more processed foods, own brands and special offers, with protein such as steak, fresh salmon and lamb.",
    "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as pulses, eggs and tinned fish.",
-   "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as chicken, cheese and fresh fish."
+   "They tend to buy fresh organic foods, branded goods and full-price lines, with protein such as steak, fresh salmon and lamb."
   ]
  },
  "hom-meal-planning-s1.1.b": {
@@ -33,27 +33,27 @@
   "q": "How do lack of time or cooking skill affect food choices, and what do busy households choose?",
   "a": "Lack of time or cooking skill increases the use of ready meals and takeaways, so busy households choose food that is quick to prepare.",
   "d": [
-   "Lack of time or cooking skill reduces the use of ready meals and takeaways, so busy households choose food that takes longer to prepare.",
-   "Lack of time or cooking skill increases the use of home baking and fresh seasonal cooking, so busy households choose food made from scratch.",
-   "Lack of time or cooking skill reduces the use of ready meals and takeaways, so busy households choose food made from scratch."
+   "Lack of time or cooking skill increases home baking and fresh seasonal cooking, so busy households choose food made from scratch.",
+   "Lack of storage space or kitchen equipment increases the use of ready meals and takeaways, so busy households choose food that is quick to prepare.",
+   "Lack of storage space or kitchen equipment increases home baking and fresh seasonal cooking, so busy households choose food made from scratch."
   ]
  },
  "hom-meal-planning-s1.2.1": {
-  "q": "Eating food away from home covers restaurants, cafés, hotels, takeaways, delicatessens and pub food. Why are more people doing it?",
-  "a": "Because they have more money and choice, less time and less cooking skill.",
+  "q": "What does eating food away from home cover, and why are more people doing it?",
+  "a": "It covers restaurants, cafés, hotels, takeaways, delicatessens and pub food, because people have more money and choice, less time and less cooking skill.",
   "d": [
-   "Because they have less money and choice, more time and more cooking skill.",
-   "Because they have more money and choice, more time and more cooking skill.",
-   "Because they have less money and choice, less time and less cooking skill."
+   "It covers restaurants, cafés, hotels, takeaways, delicatessens and pub food, because people have less money and choice, more time and more cooking skill.",
+   "It covers restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets, because people have more money and choice, less time and less cooking skill.",
+   "It covers restaurants, cafés, hotels, takeaways, supermarkets and farmers' markets, because people have less money and choice, more time and more cooking skill."
   ]
  },
  "hom-meal-planning-s1.2.2": {
-  "q": "People choose less fat, salt and sugar and more fibre for health reasons. Which influence on food choice is this an example of?",
-  "a": "It is an example of nutritional awareness at work.",
+  "q": "What do people choose for health and wellbeing, and which factor is this an example of?",
+  "a": "People choose less fat, salt and sugar and more fibre for health reasons, which is an example of nutritional awareness at work.",
   "d": [
-   "It is an example of food availability at work.",
-   "It is an example of eating patterns at work.",
-   "It is an example of personal values at work."
+   "People choose less fat, salt and sugar and more fibre for health reasons, which is an example of health status at work.",
+   "People choose less salt and sugar and more protein and calcium for health reasons, which is an example of nutritional awareness at work.",
+   "People choose less salt and sugar and more protein and calcium for health reasons, which is an example of health status at work."
   ]
  },
  "hom-meal-planning-s1.2.3": {
@@ -90,21 +90,21 @@
   "q": "Which two eating trends are recent in Ireland, and what do they reflect?",
   "a": "Intermittent fasting and plant-based eating, reflecting people's interest in health.",
   "d": [
-   "Intermittent fasting and plant-based eating, reflecting people's interest in body image.",
+   "Intermittent fasting and plant-based eating, reflecting people's lack of time to cook.",
    "Home baking and family dinners, reflecting people's interest in health.",
-   "Home baking and family dinners, reflecting people's interest in body image."
+   "Home baking and family dinners, reflecting people's lack of time to cook."
   ]
  },
  "hom-meal-planning-s1.3.b": {
   "skip": true
  },
  "hom-meal-planning-s1.4.1": {
-  "q": "Besides nutrition, cost, allergies, processing and a portion size suited to a small child, what else do parents weigh up when choosing food for a pre-school child?",
-  "a": "Ease of handling, packaging and labelling, and family habits.",
+  "q": "Besides nutrition, cost, allergies and processing, what else do parents weigh up when choosing food for a pre-school child?",
+  "a": "Portion size suited to a small child, ease of handling, packaging and labelling, and family habits.",
   "d": [
-   "Advertising and social media, pocket money and brand loyalty.",
-   "Peer pressure and teenage independence, and pocket money choices.",
-   "Price promotions and loyalty cards, and eating out at restaurants."
+   "Portion size suited to a small child, advertising and social media, and pocket money.",
+   "Portion size suited to an average adult, ease of handling, packaging and labelling, and pocket money.",
+   "Portion size suited to an average adult, advertising and social media, and family habits."
   ]
  },
  "hom-meal-planning-s1.4.2": {
@@ -160,8 +160,8 @@
   "a": "Through foods linked with cultures and religious restrictions, plus travel, television, immigration and multicultural influences.",
   "d": [
    "Through foods linked with cultures and religious restrictions, plus pocket money, part-time work, peer groups and social media.",
-   "Through foods linked with diet trends and body image, plus travel, television, immigration and multicultural influences.",
-   "Through foods linked with diet trends and body image, plus pocket money, part-time work, peer groups and social media."
+   "Through food ranges set by school canteens and vending machines, plus travel, television, immigration and multicultural influences.",
+   "Through food ranges set by school canteens and vending machines, plus pocket money, part-time work, peer groups and social media."
   ]
  },
  "hom-meal-planning-s1.5.b": {
@@ -171,27 +171,27 @@
   "q": "What do the food choices of post-primary students depend on?",
   "a": "Personal preference, cost, nutritional awareness, advertising and peers.",
   "d": [
-   "Parental choice, cost, nutritional awareness, advertising and peers.",
-   "Personal preference, cost, family size, advertising and peers.",
-   "Parental choice, cost, family size, advertising and peers."
+   "Personal preference, cost, religious restrictions, television and travel.",
+   "Parental choice, availability, nutritional awareness, television and travel.",
+   "Parental choice, availability, religious restrictions, advertising and peers."
   ]
  },
  "hom-meal-planning-s1.6.1": {
-  "q": "Besides taste, cost and peers, which other factors also affect students' food choices?",
+  "q": "Besides taste, cost and peers, which health and lifestyle factors also affect students' food choices?",
   "a": "Health status and allergies, and activity level.",
   "d": [
-   "Parental choice and family size, and shop layout.",
-   "Brand loyalty and shop layout, and family size.",
-   "Parental choice and brand loyalty, and family size."
+   "Health status and allergies, and family size.",
+   "Marketing and brand loyalty, and activity level.",
+   "Marketing and brand loyalty, and family size."
   ]
  },
  "hom-meal-planning-s1.6.3": {
-  "q": "What limits students living away or on a budget, so that they tend to choose quick, cheap foods?",
-  "a": "Limited time, money and cooking skill.",
+  "q": "What limits students living away or on a budget, and what foods do they tend to choose?",
+  "a": "Limited time, money and cooking skill, so they tend to choose quick, cheap foods.",
   "d": [
-   "Pressure from peers, advertising and allergies.",
-   "Strict parental rules and fixed school hours.",
-   "Peer pressure, advertising and parental choice."
+   "Limited time, money and cooking skill, so they tend to choose fresh, seasonal foods.",
+   "Pressure from peers, advertising and allergies, so they tend to choose quick, cheap foods.",
+   "Pressure from peers, advertising and allergies, so they tend to choose fresh, seasonal foods."
   ]
  }
 }

@@ -3,18 +3,18 @@
   "q": "What kind of particles are leptons, and how do they differ from quarks?",
   "a": "Leptons are fundamental matter particles, and unlike quarks they can exist on their own.",
   "d": [
+   "Leptons are fundamental matter particles, and like quarks they are never found on their own.",
    "Leptons are composite matter particles, and unlike quarks they can exist on their own.",
-   "Leptons are fundamental matter particles, and unlike quarks they feel the strong force.",
-   "Leptons are composite matter particles, and unlike quarks they feel the strong force."
+   "Leptons are composite matter particles, and like quarks they are never found on their own."
   ]
  },
  "phy26-s2.4.0": {
-  "q": "Given that hadrons are not fundamental, what is a hadron, and does it feel the strong force?",
-  "a": "Any particle made of quarks; hadrons feel the strong force.",
+  "q": "What is a hadron, does it feel the strong force, and is it a fundamental particle?",
+  "a": "Any particle made of quarks; hadrons feel the strong force and are not fundamental.",
   "d": [
-   "Any particle made of quarks; hadrons do not feel the strong force.",
-   "Any particle made of protons and neutrons; hadrons feel the strong force.",
-   "Any particle made of protons and neutrons; hadrons do not feel the strong force."
+   "Any particle made of exactly three quarks; hadrons do not feel the strong force and are not fundamental.",
+   "Any particle made of quarks; hadrons do not feel the strong force and are fundamental.",
+   "Any particle made of exactly three quarks; hadrons feel the strong force and are fundamental."
   ]
  },
  "phy26-s2.4.1": {
@@ -63,12 +63,12 @@
   ]
  },
  "phy26-s2.5.2": {
-  "q": "The antineutron is one anti-up and two anti-down quarks. What quarks make up the antiproton?",
-  "a": "Two anti-up and one anti-down quark.",
+  "q": "Which quarks make up an antiproton and an antineutron?",
+  "a": "An antiproton is two anti-up and one anti-down quark; an antineutron is one anti-up and two anti-down quarks.",
   "d": [
-   "One anti-up and two anti-down quarks.",
-   "Two anti-up and two anti-down quarks.",
-   "Two anti-up and one anti-strange quark."
+   "An antiproton is two anti-up and one anti-down quark; an antineutron is two anti-up and one anti-down quark.",
+   "An antiproton is one anti-up and two anti-down quarks; an antineutron is one anti-up and two anti-down quarks.",
+   "An antiproton is one anti-up and two anti-down quarks; an antineutron is two anti-up and one anti-down quark."
   ]
  },
  "phy26-s2.5.3": {
@@ -90,12 +90,12 @@
   ]
  },
  "phy26-s2.5.5": {
-  "q": "Antimatter was predicted in 1928, and Anderson found the positron in 1932. Who predicted antimatter?",
-  "a": "Dirac, from his theory of the electron.",
+  "q": "Who predicted antimatter, and in which years was it predicted and then found as the positron?",
+  "a": "Dirac predicted antimatter in 1928, and Anderson found the positron in 1932.",
   "d": [
-   "Pauli, from his theory of the neutrino.",
-   "Heisenberg, from his theory of the atom.",
-   "Schrödinger, from his theory of waves."
+   "Dirac predicted antimatter in 1932, and Anderson found the positron in 1928.",
+   "Pauli predicted antimatter in 1928, and Anderson found the positron in 1932.",
+   "Pauli predicted antimatter in 1932, and Anderson found the positron in 1928."
   ]
  },
  "phy26-s2.5.6": {
@@ -135,12 +135,12 @@
   ]
  },
  "phy26-s2.6.2": {
-  "q": "The electromagnetic force acts between charged particles and holds electrons in atoms. What are its range and the law it follows?",
-  "a": "It has infinite range and follows the inverse square law.",
+  "q": "Which particles does the electromagnetic force act between, what does it hold in atoms, and what are its range and law?",
+  "a": "It acts between charged particles and holds electrons in atoms; it has infinite range and follows the inverse square law.",
   "d": [
-   "It has infinite range and follows the inverse cube law.",
-   "It has very short range and follows the inverse square law.",
-   "It has very short range and follows the inverse cube law."
+   "It acts between charged particles and holds electrons in atoms; it has infinite range and follows the inverse cube law.",
+   "It acts between charged particles and holds electrons in atoms; it has very short range and follows the inverse square law.",
+   "It acts between charged particles and holds electrons in atoms; it has very short range and follows the inverse cube law."
   ]
  },
  "phy26-s2.6.b": {
@@ -194,7 +194,7 @@
   "d": [
    "Particles exchange some of their charge, and that exchange is the force.",
    "Particles exchange some of their mass, and that exchange is the force.",
-   "Particles pull across empty space, and that pull is the force."
+   "Particles exchange a packet of heat, and that exchange is the force."
   ]
  },
  "phy26-s2.8.0": {
@@ -202,17 +202,17 @@
   "a": "It works for repulsion, as the skaters are pushed apart, but it does not explain attraction.",
   "d": [
    "It works for attraction, as the skaters are pulled together, but it does not explain repulsion.",
-   "It works for repulsion, as the skaters are pushed apart, but it does not explain how the skaters throw the ball.",
-   "It works for attraction, as the skaters are pulled together, but it does not explain how the skaters throw the ball."
+   "It works for repulsion, as the skaters are pushed apart, and it also explains attraction.",
+   "It works for attraction, as the skaters are pulled together, and it also explains repulsion."
   ]
  },
  "phy26-s2.8.b": {
   "q": "What does a Feynman-type diagram record, and what is true of both it and the simple exchange picture?",
   "a": "It records what happens in a collision or decay, and both pictures are models with limits.",
   "d": [
-   "It records what happens in a collision or decay, and both pictures are proven facts, not models.",
+   "It records what happens in a collision or decay, and both pictures are exact descriptions with no limits.",
    "It records the force field around a particle, and both pictures are models with limits.",
-   "It records the force field around a particle, and both pictures are proven facts, not models."
+   "It records the force field around a particle, and both pictures are exact descriptions with no limits."
   ]
  },
  "phy26-s2.9.0": {
