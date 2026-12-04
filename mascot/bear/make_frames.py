@@ -95,17 +95,17 @@ def eye(g, x, y, happy):
 def climber(by, paw_y, foot_y, happy=False, sparkle=None):
     """Hugging the trunk. by: head top row. paw_y: row his arm wraps the trunk at. foot_y: row his feet grip."""
     g = blank()
-    bx = TRUNK - 17
+    bx = TRUNK - 12   # body pressed against (slightly over) the trunk so short limbs still reach
     # far leg and the far paw curling round the back edge of the trunk
-    limb(g, [(bx + 8, by + 20), (TRUNK - 1, foot_y - 2)], end=3)
+    limb(g, [(bx + 8, by + 20), (bx + 14, foot_y - 2)], end=3)
     limb(g, [(TRUNK + 9, paw_y - 4), (TRUNK + 9, paw_y - 3)], end=2)
     stamp(g, BODY, bx, by + 10)
     stamp(g, HEAD, bx, by)
     eye(g, bx + 6, by + 7, happy)
     # near leg: short and tucked, foot pressed flat on the trunk
-    limb(g, [(bx + 9, by + 21), (bx + 12, max(foot_y, by + 21) + 1), (TRUNK, foot_y)], end=3, pad=[(TRUNK + 2, foot_y), (TRUNK + 2, foot_y + 1)])
+    limb(g, [(bx + 9, by + 21), (bx + 11, max(foot_y, by + 21) + 1), (bx + 16, foot_y)], end=3, pad=[(bx + 18, foot_y), (bx + 18, foot_y + 1)])
     # near arm wrapped right across the front of the trunk
-    limb(g, [(bx + 9, by + 13), (TRUNK + 1, paw_y), (TRUNK + 7, paw_y - 1)], end=3, pad=[(TRUNK + 9, paw_y - 1), (TRUNK + 9, paw_y)], w=3)
+    limb(g, [(bx + 10, by + 13), (bx + 19, paw_y - 1)], end=3, pad=[(bx + 21, paw_y - 1), (bx + 21, paw_y)], w=3)
     if sparkle:
         sparkles(g, sparkle)
     return g
@@ -169,10 +169,10 @@ def cheerer(fist, hop, happy=True, sparkle=False):
 
 
 cheer = [
-    cheerer([(31, 18), (31, 15)], 0),
-    cheerer([(31, 16), (31, 9)], 2, sparkle=True),
-    cheerer([(31, 16), (31, 8)], 2, sparkle=True),
-    cheerer([(31, 18), (31, 14)], 0),
+    cheerer([(30, 19), (31, 17)], 0),
+    cheerer([(31, 18), (31, 13)], 2, sparkle=True),
+    cheerer([(31, 18), (31, 12)], 2, sparkle=True),
+    cheerer([(30, 19), (31, 16)], 0),
 ]
 
 NEW = {'climb': (climb, 14), 'climbjoy': (climbjoy, 4), 'climbcheer': (climbcheer, 8), 'cheer': (cheer, 8)}
