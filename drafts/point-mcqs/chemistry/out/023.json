@@ -3,27 +3,27 @@
   "q": "What is the equilibrium concentration of H₂ from 0.100 mol in the 2.00 L flask, and why must it be calculated?",
   "a": "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc needs concentrations, not moles.",
   "d": [
-   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc needs partial pressures, not moles.",
-   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc needs mole fractions, not moles.",
-   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc needs activities, not moles."
+   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc needs initial concentrations, not equilibrium ones.",
+   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because the moles of a gas change with temperature but its concentration does not.",
+   "[H₂] = 0.100 mol ÷ 2.00 L = 0.0500 mol L⁻¹, because Kc measures how fast H₂ reacts, which needs concentration."
   ]
  },
  "chem18-s1.9.2": {
   "q": "What is the equilibrium concentration of I₂ from 0.150 mol in the 2.00 L flask, and how is it worked out?",
   "a": "[I₂] = 0.150 mol ÷ 2.00 L = 0.0750 mol L⁻¹.",
   "d": [
-   "[I₂] = 0.150 mol × 2.00 L = 0.300 mol L⁻¹.",
-   "[I₂] = 0.150 mol ÷ 2.00 L = 0.750 mol L⁻¹.",
-   "[I₂] = 0.150 mol ÷ 2.00 L = 0.00750 mol L⁻¹."
+   "[I₂] = (0.100 + 0.150) mol ÷ 2.00 L = 0.125 mol L⁻¹.",
+   "[I₂] = 2 × 0.150 mol ÷ 2.00 L = 0.150 mol L⁻¹.",
+   "[I₂] = 0.150 mol ÷ 2.00 L ÷ 2 = 0.0375 mol L⁻¹."
   ]
  },
  "chem18-s1.9.3": {
   "q": "What is the equilibrium concentration of HI from 0.840 mol in the 2.00 L flask, and how is it worked out?",
   "a": "[HI] = 0.840 mol ÷ 2.00 L = 0.420 mol L⁻¹.",
   "d": [
-   "[HI] = 0.840 mol ÷ 2.00 L = 0.0420 mol L⁻¹.",
+   "[HI] = 0.840 mol ÷ 2.00 L ÷ 2 = 0.210 mol L⁻¹.",
    "[HI] = 2 × 0.840 mol ÷ 2.00 L = 0.840 mol L⁻¹.",
-   "[HI] = 0.840 mol × 2.00 L = 1.68 mol L⁻¹."
+   "[HI] = (0.100 + 0.150 + 0.840) mol ÷ 2.00 L = 0.545 mol L⁻¹."
   ]
  },
  "chem18-s1.9.4": {
@@ -39,9 +39,9 @@
   "q": "In Problem 1, where every equilibrium amount is given, what is done to each amount before substituting into Kc?",
   "a": "Convert each equilibrium amount into a concentration, then substitute it into the Kc expression.",
   "d": [
-   "Convert each equilibrium amount into a mass, then substitute it into the Kc expression.",
-   "Convert each equilibrium amount into a mole ratio, then substitute it into the Kc expression.",
-   "Convert each equilibrium amount into a partial pressure, then substitute it into the Kc expression."
+   "Convert each equilibrium amount into a mole fraction, then substitute it into the Kc expression.",
+   "Convert each equilibrium amount into a percentage of the total moles present, then substitute it into the Kc expression.",
+   "Convert each equilibrium amount into a mass in grams, then substitute it into the Kc expression."
   ]
  },
  "chem18-s1.10.0": {
@@ -67,8 +67,8 @@
   "a": "N₂ = 2.00 − 0.600 = 1.40 mol; H₂ = 6.00 − 1.80 = 4.20 mol; NH₃ = 1.20 mol.",
   "d": [
    "N₂ = 2.00 − 0.600 = 1.40 mol; H₂ = 6.00 − 3.60 = 2.40 mol; NH₃ = 1.20 mol.",
-   "N₂ = 2.00 − 1.20 = 0.80 mol; H₂ = 6.00 − 3.60 = 2.40 mol; NH₃ = 1.20 mol.",
-   "N₂ = 2.00 + 0.600 = 2.60 mol; H₂ = 6.00 + 1.80 = 7.80 mol; NH₃ = 1.20 mol."
+   "N₂ = 2.00 − 1.20 = 0.80 mol; H₂ = 6.00 − 1.80 = 4.20 mol; NH₃ = 1.20 mol.",
+   "N₂ = 2.00 − 1.20 = 0.80 mol; H₂ = 6.00 − 3.60 = 2.40 mol; NH₃ = 1.20 mol."
   ]
  },
  "chem18-s1.10.3": {
@@ -121,17 +121,17 @@
   "a": "n = mass ÷ M = 41.7 g ÷ 208.5 g mol⁻¹ = 0.200 mol.",
   "d": [
    "n = M ÷ mass = 208.5 g mol⁻¹ ÷ 41.7 g = 5.00 mol.",
-   "n = mass × M = 41.7 g × 208.5 g mol⁻¹ = 8690 mol.",
-   "n = mass ÷ (2 × M) = 41.7 g ÷ 417 g mol⁻¹ = 0.100 mol."
+   "n = mass ÷ M = 41.7 g ÷ 137.5 g mol⁻¹ = 0.303 mol.",
+   "n = M ÷ mass = 137.5 g mol⁻¹ ÷ 41.7 g = 3.30 mol."
   ]
  },
  "chem18-s1.11.3": {
   "q": "How many moles of the 0.200 mol PCl₅ dissociate at 40.0%, and what amount is the percentage applied to?",
   "a": "Moles dissociated = 0.0800 mol, because the percentage applies to the starting amount.",
   "d": [
-   "Moles dissociated = 0.120 mol, because the percentage applies to the amount that stays undissociated.",
-   "Moles dissociated = 0.0480 mol, because the percentage applies to the equilibrium amount.",
-   "Moles dissociated = 8.00 mol, because the percentage is multiplied by the starting amount without dividing by 100."
+   "Moles dissociated = 0.0480 mol, because the percentage applies to the equilibrium amount of PCl₅.",
+   "Moles dissociated = 0.120 mol, because 40.0% is the amount left undissociated.",
+   "Moles dissociated = 0.0400 mol, because the percentage applies to the starting amount shared between the two products."
   ]
  },
  "chem18-s1.11.4": {
@@ -139,8 +139,8 @@
   "a": "PCl₅ = 0.120 mol; PCl₃ = 0.0800 mol; Cl₂ = 0.0800 mol, because each PCl₅ that dissociates gives one PCl₃ and one Cl₂.",
   "d": [
    "PCl₅ = 0.0800 mol; PCl₃ = 0.120 mol; Cl₂ = 0.120 mol, because each PCl₅ that dissociates gives one PCl₃ and one Cl₂.",
-   "PCl₅ = 0.200 mol; PCl₃ = 0.0800 mol; Cl₂ = 0.0800 mol, because each PCl₅ that dissociates gives one PCl₃ and one Cl₂.",
-   "PCl₅ = 0.120 mol; PCl₃ = 0.0800 mol; Cl₂ = 0.160 mol, because each PCl₅ that dissociates gives one PCl₃ and two Cl₂."
+   "PCl₅ = 0.120 mol; PCl₃ = 0.160 mol; Cl₂ = 0.0800 mol, because each PCl₅ that dissociates gives two PCl₃ and one Cl₂.",
+   "PCl₅ = 0.0800 mol; PCl₃ = 0.120 mol; Cl₂ = 0.240 mol, because each PCl₅ that dissociates gives one PCl₃ and two Cl₂."
   ]
  },
  "chem18-s1.11.5": {
@@ -158,7 +158,7 @@
   "d": [
    "Kc = (0.0160 × 0.0160) ÷ 0.0240 = 0.0107 L mol⁻¹.",
    "Kc = (0.0160 × 0.0160) ÷ 0.0240 = 0.0107 with no units.",
-   "Kc = (0.0160 + 0.0160) ÷ 0.0240 = 1.33 mol L⁻¹."
+   "Kc = (0.0800 × 0.0800) ÷ 0.120 = 0.0533 with no units."
   ]
  },
  "chem18-s1.11.b": {
@@ -167,7 +167,7 @@
   "d": [
    "The starting amount is a concentration, and the percentage dissociated is the percentage of the starting compound that has split up into products.",
    "The starting amount is a mass, and the percentage dissociated is the percentage of the starting compound that is left unchanged at equilibrium.",
-   "The starting amount is a concentration, and the percentage dissociated is the percentage of the equilibrium mixture that is products."
+   "The starting amount is a concentration, and the percentage dissociated is the percentage of the starting compound that is left unchanged at equilibrium."
   ]
  },
  "chem18-s1.12.0": {
@@ -185,7 +185,7 @@
   "d": [
    "The acid and the ethanol are each (1.00 + x) mol, and the ester and the water are each x mol; the volume cancels.",
    "The acid and the ethanol are each (1.00 − x) mol, and the ester and the water are each x mol; the volume is still needed.",
-   "The acid and the ethanol are each 1.00 mol, and the ester and the water are each x mol; the volume is still needed."
+   "The acid and the ethanol are each (1.00 + x) mol, and the ester and the water are each x mol; the volume is still needed."
   ]
  },
  "chem18-s1.12.2": {
@@ -201,9 +201,9 @@
   "q": "What equation results from taking the square root of both sides of x² ÷ (1.00 − x)² = 4.00?",
   "a": "x ÷ (1.00 − x) = 2.00.",
   "d": [
-   "x ÷ (1.00 − x) = 16.0.",
    "x ÷ (1.00 − x) = 4.00.",
-   "x ÷ (1.00 − x) = 0.500."
+   "x² ÷ (1.00 − x) = 2.00.",
+   "x ÷ (1.00 − x)² = 2.00."
   ]
  },
  "chem18-s1.12.4": {
@@ -211,8 +211,8 @@
   "a": "x = 2.00 − 2.00x, so 3.00x = 2.00 and x = 0.667 mol of ester.",
   "d": [
    "x = 2.00 − x, so 2.00x = 2.00 and x = 1.00 mol of ester.",
-   "x = 2.00 − 2.00x, so 4.00x = 2.00 and x = 0.500 mol of ester.",
-   "x = 1.00 − 2.00x, so 3.00x = 1.00 and x = 0.333 mol of ester."
+   "x = 4.00 − 4.00x, so 5.00x = 4.00 and x = 0.800 mol of ester.",
+   "x = 0.500 − 0.500x, so 1.50x = 0.500 and x = 0.333 mol of ester."
   ]
  },
  "chem18-s1.12.5": {

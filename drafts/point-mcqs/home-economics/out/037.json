@@ -3,72 +3,72 @@
   "q": "What are unemployment black spots, and how long do they keep high unemployment?",
   "a": "Areas that lost their main employer, such as a factory closure, and keep high unemployment for many years.",
   "d": [
-   "Areas that lost their main employer, such as a factory closure, but recover to low unemployment within a year or two.",
-   "Areas with seasonal employers, such as hotels closing for winter, and keep high unemployment for many years.",
-   "Areas with seasonal employers, such as hotels closing for winter, but recover to low unemployment within a year or two."
+   "Areas with a fast-growing population, such as new commuter estates, and keep high unemployment for many years.",
+   "Areas with too few trained workers, such as places with poor schools, and keep high unemployment for many years.",
+   "Areas hit by one bad harvest, such as farming parishes, and keep high unemployment for many years."
   ]
  },
  "hom-unemployment-poverty-s2.0.5": {
   "q": "When a local firm closes, where do the job losses spread, and why does this add to unemployment?",
   "a": "Job losses spread to suppliers, shops and services that depended on the workers' spending, adding to unemployment.",
   "d": [
-   "Job losses spread to suppliers, shops and services that depended on the firm's tax payments, adding to unemployment.",
-   "Job losses spread to other large employers in the region that depended on the workers' spending, adding to unemployment.",
-   "Job losses spread to other large employers in the region that depended on the firm's tax payments, adding to unemployment."
+   "Job losses spread to the firm's competitors in the area that depended on its customers, adding to unemployment.",
+   "Job losses spread to local councils and state agencies that depended on the firm's rates, adding to unemployment.",
+   "Job losses spread to builders and estate agents in neighbouring counties that depended on the workers' mortgages, adding to unemployment."
   ]
  },
  "hom-unemployment-poverty-s2.0.6": {
   "q": "What is outward migration (rural depopulation), and what happens to local services and jobs afterwards?",
   "a": "Young and skilled people leave rural areas to find work; shops, schools, post offices and services then close, so fewer local jobs remain.",
   "d": [
-   "Young and skilled people leave rural areas to find work; shops, schools, post offices and services then stay open but cut hours, so fewer local jobs remain.",
-   "Older and low-skilled workers leave rural areas to find work; shops, schools, post offices and services then close, so fewer local jobs remain.",
-   "Older and low-skilled workers leave rural areas to find work; shops, schools, post offices and services then stay open but cut hours, so fewer local jobs remain."
+   "Older and retired people leave rural areas to find healthcare; shops, schools, post offices and services then close, so fewer local jobs remain.",
+   "Unskilled and long-term unemployed people leave rural areas to find work; shops, schools, post offices and services then close, so fewer local jobs remain.",
+   "Families with young children leave rural areas to find better schools; shops, post offices and services then close, so fewer local jobs remain."
   ]
  },
  "hom-unemployment-poverty-s2.0.7": {
   "q": "In what way is rural depopulation both a cause and a result of unemployment?",
   "a": "People leave because there is no work, and their leaving removes more jobs from the area.",
   "d": [
-   "People leave because there is no work, and their leaving lowers local rents in the area.",
-   "People leave because rents are too high, and their leaving removes more jobs from the area.",
-   "People leave because rents are too high, and their leaving lowers local rents in the area."
+   "People leave because there is no work, and their leaving raises wages for those who remain in the area.",
+   "People leave because of poor transport, and their leaving removes more jobs from the area.",
+   "People leave because of poor transport, and their leaving raises wages for those who remain in the area."
   ]
  },
  "hom-unemployment-poverty-s2.0.b": {
-  "q": "What do seasonal and geographical unemployment come from, rather than from the workers themselves?",
+  "q": "What do seasonal and geographical unemployment come from?",
   "a": "They come from when and where work is available: some jobs exist only at certain times of year, and some regions have far fewer jobs than others.",
   "d": [
-   "They come from when and where work is available: some jobs exist only on fixed-term contracts, and some regions have far fewer jobs than others.",
-   "They come from when and where work is available: some jobs exist only at certain times of year, and some regions have far fewer workers than others.",
-   "They come from when and where work is available: some jobs exist only on fixed-term contracts, and some regions have far fewer workers than others."
+   "They come from workers' qualifications: some workers have skills needed only at certain times of year, and some regions have far fewer trained workers than others.",
+   "They come from government policy: some jobs exist only while schemes run for set periods, and some regions receive far less funding than others.",
+   "They come from changes in technology: some jobs are replaced by machines at certain times of year, and some regions have far fewer factories than others."
   ]
  },
  "hom-unemployment-poverty-s2.1.1": {
   "q": "Why do workers with out-of-date skills struggle to find new work, and who is hit hardest?",
   "a": "Their skills no longer match industry needs and retraining is hard, particularly for older workers and those with few qualifications.",
   "d": [
-   "Their skills no longer match industry needs and retraining is hard, particularly for young workers and those with degrees.",
-   "Too few vacancies exist in their region and moving is costly, particularly for older workers and those with few qualifications.",
-   "Too few vacancies exist in their region and moving is costly, particularly for young workers and those with degrees."
+   "Their skills no longer match industry needs and retraining is hard, particularly for part-time workers and those with young children.",
+   "Their skills no longer match industry needs and retraining is hard, particularly for self-employed workers and those with large mortgages.",
+   "Their skills no longer match industry needs and retraining is hard, particularly for workers in rural areas and those in the public sector."
   ]
  },
  "hom-unemployment-poverty-s2.1.3": {
   "q": "How can globalisation (the global economy) remove jobs from Ireland?",
   "a": "Manufacturers may relocate production to countries with lower labour costs, removing jobs from Ireland.",
   "d": [
-   "Manufacturers may relocate production to countries with higher labour costs, removing jobs from Ireland.",
-   "Manufacturers may relocate head offices to countries with lower labour costs, removing jobs from Ireland.",
-   "Manufacturers may relocate head offices to countries with higher labour costs, removing jobs from Ireland."
+   "Manufacturers may relocate production to countries with warmer climates, removing jobs from Ireland.",
+   "Manufacturers may relocate production to countries with larger home markets, removing jobs from Ireland.",
+   "Manufacturers may relocate production to countries closer to their raw materials, removing jobs from Ireland."
   ]
  },
  "hom-unemployment-poverty-s2.1.4": {
   "q": "How does a world recession cut jobs in Ireland, and why is Ireland exposed to it?",
   "a": "It cuts demand for Irish exports, because Ireland is an open economy that depends on world trade and foreign investment.",
   "d": [
-   "It cuts demand for Irish exports, because Ireland is a closed economy that depends on home trade and local investment.",
-   "It raises the price of imported materials, because Ireland is an open economy that depends on world trade and foreign investment.",
-   "It raises the price of imported materials, because Ireland is a closed economy that depends on home trade and local investment."
+   "It cuts demand for Irish exports, because Ireland is a small economy that depends mainly on tourism and farm output.",
+   "It raises the cost of Irish exports, because Ireland is an open economy that depends on world trade and foreign investment.",
+   "It cuts government grants to firms, because Ireland is an open economy that depends on EU funds and local investment."
   ]
  },
  "hom-unemployment-poverty-s2.1.b": {
@@ -84,36 +84,36 @@
   "q": "How does a recession lead to job losses, when was it the main cause of rising unemployment, and what reverses it?",
   "a": "Consumer spending falls, so firms reduce production and make workers redundant; it was the main cause of rising unemployment after 2008, and economic growth reverses it.",
   "d": [
-   "Consumer spending falls, so firms reduce production and make workers redundant; it was the main cause of rising unemployment after 2008, and lower taxes reverse it.",
-   "Consumer spending falls, so firms reduce production and make workers redundant; it was the main cause of rising unemployment after 1990, and economic growth reverses it.",
-   "Consumer spending falls, so firms reduce production and make workers redundant; it was the main cause of rising unemployment after 1990, and lower taxes reverse it."
+   "Consumer spending falls, so firms reduce production and make workers redundant; it was the main cause of rising unemployment after 2008, and higher interest rates reverse it.",
+   "Consumer spending falls, so firms move production abroad and make workers redundant; it was the main cause of rising unemployment after 2008, and economic growth reverses it.",
+   "Consumer spending falls, so firms move production abroad and make workers redundant; it was the main cause of rising unemployment after 2008, and higher interest rates reverse it."
   ]
  },
  "hom-unemployment-poverty-s2.2.1": {
   "q": "What effect do cheaper imported goods have on Irish-made products and the firms producing them?",
   "a": "They reduce demand for Irish-made products, and the firms producing them cut jobs.",
   "d": [
-   "They reduce demand for Irish-made products, and the firms producing them raise prices.",
-   "They reduce the supply of Irish raw materials, and the firms producing them cut jobs.",
-   "They reduce the supply of Irish raw materials, and the firms producing them raise prices."
+   "They reduce demand for Irish-made products, and the firms producing them cut wages but keep all their staff.",
+   "They reduce demand for Irish-made products, and the firms producing them receive higher state grants.",
+   "They reduce demand for Irish-made products, and the firms producing them export more instead."
   ]
  },
  "hom-unemployment-poverty-s2.2.2": {
   "q": "How do online shopping from abroad and cheaper foreign holidays affect Irish businesses?",
   "a": "They move spending away from Irish shops and tourism businesses, so those businesses lose sales and jobs.",
   "d": [
-   "They move spending away from Irish shops and tourism businesses, so those businesses cut prices and wages.",
-   "They move spending away from Irish farms and manufacturing businesses, so those businesses lose sales and jobs.",
-   "They move spending away from Irish farms and manufacturing businesses, so those businesses cut prices and wages."
+   "They move spending away from Irish builders and property businesses, so those businesses lose sales and jobs.",
+   "They move spending away from Irish banks and insurance businesses, so those businesses lose sales and jobs.",
+   "They move spending away from Irish telecoms and utility businesses, so those businesses lose sales and jobs."
   ]
  },
  "hom-unemployment-poverty-s2.2.3": {
   "q": "How does unemployment create a downward spiral in local shops and services?",
   "a": "It reduces household income, which reduces spending further and causes more job losses in local shops and services.",
   "d": [
-   "It reduces household income, which raises saving further and causes more job losses in local shops and services.",
-   "It reduces household income, which reduces spending further and causes more job losses in large exporting firms.",
-   "It reduces household income, which raises saving further and causes more job losses in large exporting firms."
+   "It reduces household income, which reduces spending further and causes more job losses in large multinational firms.",
+   "It reduces household income, which reduces savings further and causes more job losses in banks and credit unions.",
+   "It reduces household income, which reduces spending further and causes more job losses in the construction industry."
   ]
  },
  "hom-unemployment-poverty-s2.2.4": {
@@ -121,44 +121,44 @@
   "a": "They reduce competitiveness against rivals abroad, leading to lost sales and job losses; they are one factor, not the only cause.",
   "d": [
    "They reduce competitiveness against rivals abroad, leading to lost sales and job losses; they are the main factor, ahead of recession.",
-   "They reduce firms' access to credit, leading to lost investment and job losses; they are one factor, not the only cause.",
-   "They reduce firms' access to credit, leading to lost investment and job losses; they are the main factor, ahead of recession."
+   "They reduce competitiveness against rivals abroad, leading to lost sales and job losses; they matter in the tourism sector.",
+   "They reduce competitiveness against rivals abroad, leading to lost sales and job losses; they are the sole cause in most industries."
   ]
  },
  "hom-unemployment-poverty-s2.2.b": {
   "q": "Why do firms hire workers, and why does unemployment rise when demand falls?",
   "a": "Firms hire workers to meet demand for what they sell; unemployment rises when demand falls, because firms cut output and staff.",
   "d": [
-   "Firms hire workers to meet demand for what they sell; unemployment rises when demand falls, because firms cut prices and wages.",
-   "Firms hire workers to match their wage budget; unemployment rises when demand falls, because firms cut output and staff.",
-   "Firms hire workers to match their wage budget; unemployment rises when demand falls, because firms cut prices and wages."
+   "Firms hire workers to meet demand for what they sell; unemployment rises when demand falls, because workers choose to leave and look for better pay.",
+   "Firms hire workers to match wage levels set by trade unions; unemployment rises when demand falls, because firms cut output and staff.",
+   "Firms hire workers to match wage levels set by trade unions; unemployment rises when demand falls, because workers choose to leave and look for better pay."
   ]
  },
  "hom-unemployment-poverty-s2.3.1": {
-  "q": "When does residual unemployment persist, and what does that mean for the effect of economic growth?",
+  "q": "What happens to residual unemployment during economic growth, and what does that mean for the effect of growth?",
   "a": "It persists even during economic growth, so growth alone does not bring unemployment to zero.",
   "d": [
-   "It persists even during economic growth, so growth alone does not reduce unemployment at all.",
-   "It persists only during a recession, so growth alone does not bring unemployment to zero.",
-   "It persists only during a recession, so growth alone does not reduce unemployment at all."
+   "It falls away during economic growth, so growth alone brings unemployment to zero.",
+   "It rises during economic growth, so growth alone brings more unemployment.",
+   "It lasts only a few months during growth, so growth alone ends it within a year."
   ]
  },
  "hom-unemployment-poverty-s2.3.2": {
   "q": "Who make up much of the residual unemployed group, and why are they hard to employ?",
   "a": "Long-term unemployed people, because time out of work makes employers less willing to hire them.",
   "d": [
-   "Long-term unemployed people, because they turn down the low-paid work that employers offer them.",
-   "Seasonal workers, because time out of work makes employers less willing to hire them.",
-   "Seasonal workers, because they turn down the low-paid work that employers offer them."
+   "People moving between jobs, because they spend a short time searching for a better vacancy.",
+   "Recent school leavers, because lack of work experience makes employers less willing to hire them.",
+   "People made redundant in a recession, because firms hire younger and cheaper replacements."
   ]
  },
  "hom-unemployment-poverty-s2.3.b": {
   "q": "What is residual unemployment, and when does it occur?",
   "a": "The hard core of people who stay out of work even when the economy is growing and vacancies exist.",
   "d": [
-   "The hard core of people who stay out of work only when the economy is in recession and vacancies are scarce.",
-   "People moving between jobs for a short time even when the economy is growing and vacancies exist.",
-   "People moving between jobs for a short time only when the economy is in recession and vacancies are scarce."
+   "People who lose their jobs when firms close in a recession and find work again when the economy recovers.",
+   "People who are out of work for part of each year and return when the busy season starts.",
+   "People who are between jobs for a short time while moving from one employer to another."
   ]
  },
  "hom-unemployment-poverty-s2.4.0": {
@@ -174,45 +174,45 @@
   "q": "What work barriers do asylum seekers face, and what do refugees and migrants face?",
   "a": "Asylum seekers may face restrictions on the right to work while their application is decided; refugees and migrants may face language barriers and non-recognition of foreign qualifications.",
   "d": [
-   "Asylum seekers may face restrictions on the right to work while their application is decided; refugees and migrants may face access and transport barriers and employers' mistrust.",
-   "Asylum seekers may face employers' doubts about their ability to work while their application is decided; refugees and migrants may face language barriers and non-recognition of foreign qualifications.",
-   "Asylum seekers may face employers' doubts about their ability to work while their application is decided; refugees and migrants may face access and transport barriers and employers' mistrust."
+   "Asylum seekers may face a ban on all study and training while their application is decided; refugees and migrants may face language barriers and non-recognition of foreign qualifications.",
+   "Asylum seekers may face restrictions on the right to work while their application is decided; refugees and migrants may face unfamiliar tax systems and long commutes.",
+   "Asylum seekers may face a ban on all study and training while their application is decided; refugees and migrants may face unfamiliar tax systems and long commutes."
   ]
  },
  "hom-unemployment-poverty-s2.4.2": {
   "q": "Why may people with disabilities or long-term ill health be excluded from work, and what else keeps them out?",
   "a": "Employers doubt their ability to do the work, and access and transport barriers can also keep them out.",
   "d": [
-   "Employers doubt their ability to do the work, and lack of an address or hygiene facilities can also keep them out.",
-   "Employers prefer younger staff, and access and transport barriers can also keep them out.",
-   "Employers prefer younger staff, and lack of an address or hygiene facilities can also keep them out."
+   "Employers doubt their ability to do the work, and a legal ban on working while claiming a disability payment can also keep them out.",
+   "Employers must pay them above the minimum wage, and access and transport barriers can also keep them out.",
+   "Employers must pay them above the minimum wage, and a legal ban on working while claiming a disability payment can also keep them out."
   ]
  },
  "hom-unemployment-poverty-s2.4.3": {
   "q": "What do homeless people lack that makes applying for and keeping a job very difficult?",
   "a": "They lack an address, clothing or hygiene facilities, which makes applying for and keeping a job very difficult.",
   "d": [
-   "They lack the right to work, a valid visa or recognised foreign qualifications, which makes applying for and keeping a job very difficult.",
-   "They lack access, transport or employers' confidence in their ability, which makes applying for and keeping a job very difficult.",
-   "They lack a clean record, fluent English or employers' trust, which makes applying for and keeping a job very difficult."
+   "They lack an address, clothing or hygiene facilities, which makes applying for a job difficult but keeping one easy.",
+   "They lack an address, clothing or hygiene facilities, which makes keeping a job difficult but applying for one easy.",
+   "They lack an address, clothing or hygiene facilities, which means employers offer them seasonal contracts."
   ]
  },
  "hom-unemployment-poverty-s2.4.4": {
   "q": "What barrier do people with criminal records face when looking for work?",
   "a": "They face employers' mistrust when applying for jobs.",
   "d": [
-   "They face a legal restriction on the right to work.",
-   "They face language barriers when applying for jobs.",
-   "They face access and transport barriers when applying."
+   "They face employers' doubts about their qualifications when applying for jobs.",
+   "They face a compulsory reporting period that limits their working hours.",
+   "They face employers' fears about their poor attendance when applying for jobs."
   ]
  },
  "hom-unemployment-poverty-s2.4.5": {
   "q": "What do homeless people, people with criminal records and early school leavers face from employers, and what may early school leavers lack?",
   "a": "Employers who are unaware of their abilities; early school leavers may lack qualifications and literacy.",
   "d": [
-   "Employers who are unaware of their abilities; early school leavers may lack an address and hygiene facilities.",
-   "Employers who assume they will leave soon; early school leavers may lack qualifications and literacy.",
-   "Employers who assume they will leave soon; early school leavers may lack an address and hygiene facilities."
+   "Employers who recruit mainly from overseas; early school leavers may lack qualifications and literacy.",
+   "Employers who are unaware of their abilities; early school leavers may lack fluency in English and recognised foreign qualifications.",
+   "Employers who recruit mainly from overseas; early school leavers may lack fluency in English and recognised foreign qualifications."
   ]
  },
  "hom-unemployment-poverty-s2.4.6": {

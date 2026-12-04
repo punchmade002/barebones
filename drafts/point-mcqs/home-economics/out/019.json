@@ -3,18 +3,18 @@
   "q": "What should be done with cooked food before it is packed for the freezer, and why?",
   "a": "Cool it completely, because warm food raises the temperature of the freezer.",
   "d": [
-   "Cool it completely, because warm food makes the bags tear when sealed.",
-   "Cool it only slightly, because warm food raises the temperature of the freezer.",
-   "Cool it only slightly, because warm food makes the bags tear when sealed."
+   "Reheat it until piping hot, so that any bacteria are destroyed before freezing.",
+   "Freeze it while still warm, so that it freezes faster and keeps its flavour.",
+   "Add extra seasoning, because freezing dulls the flavour."
   ]
  },
  "hom-food-preservation-s9.3.1": {
   "q": "How is fruit such as strawberries open-frozen, and why is it done this way?",
   "a": "Spread them in a single layer on a tray, so the pieces do not stick together.",
   "d": [
-   "Spread them in a single layer on a tray, so the pieces keep their colour.",
-   "Pile them in a deep rigid container, so the pieces do not stick together.",
-   "Pile them in a deep rigid container, so the pieces keep their colour."
+   "Spread them in a single layer on a tray, so the pieces freeze slowly and evenly.",
+   "Toss them in sugar in a rigid container, so the pieces keep their colour.",
+   "Blanch them briefly and pack them in bags, so the pieces keep their colour."
   ]
  },
  "hom-food-preservation-s9.3.2": {
@@ -22,8 +22,8 @@
   "a": "Usable family-sized portions in strong moisture- and vapour-proof bags or rigid containers, so only what is needed is thawed.",
   "d": [
    "Usable family-sized portions in thin paper wrapping or cartons, so only what is needed is thawed.",
-   "One large bulk pack in strong moisture- and vapour-proof bags or rigid containers, so the whole pack is thawed at once.",
-   "One large bulk pack in thin paper wrapping or cartons, so the whole pack is thawed at once."
+   "One large bulk pack in strong moisture- and vapour-proof bags or rigid containers, so the food stays frozen for longer.",
+   "One large bulk pack in thin paper wrapping or cartons, so the food stays frozen for longer."
   ]
  },
  "hom-food-preservation-s9.3.3": {
@@ -39,9 +39,9 @@
   "q": "What should be done about the air in freezer bags, and how should the bags be closed?",
   "a": "Remove the air, then seal securely with ties or heat sealing.",
   "d": [
-   "Remove the air, then fold the top over loosely without sealing.",
+   "Remove the air, then close with a loose knot or a paper clip.",
    "Leave some air in as cushioning, then seal securely with ties or heat sealing.",
-   "Leave some air in as cushioning, then fold the top over loosely without sealing."
+   "Leave some air in as cushioning, then close with a loose knot or a paper clip."
   ]
  },
  "hom-food-preservation-s9.3.5": {
@@ -57,18 +57,18 @@
   "q": "What does good packing do for food in the freezer?",
   "a": "Stops the food drying out and picking up flavours, and makes it easy to use later.",
   "d": [
-   "Stops the food drying out and changing colour, and makes it easy to use later.",
    "Stops the food thawing unevenly and picking up flavours, and makes it easy to use later.",
-   "Stops the food thawing unevenly and changing colour, and makes it easy to use later."
+   "Stops the food drying out and picking up flavours, and makes it cheaper to store.",
+   "Stops the food thawing unevenly and picking up flavours, and makes it cheaper to store."
   ]
  },
  "hom-food-preservation-s9.4.0": {
   "q": "When should the freezer be switched to its fast-freeze setting before adding food, and why?",
   "a": "3–4 hours before adding food, so the freezer is as cold as possible when the food goes in.",
   "d": [
-   "3–4 hours before adding food, so the freezer has defrosted fully when the food goes in.",
+   "3–4 hours before adding food, so the freezer has settled at its storage temperature when the food goes in.",
    "30 minutes before adding food, so the freezer is as cold as possible when the food goes in.",
-   "30 minutes before adding food, so the freezer has defrosted fully when the food goes in."
+   "12 hours before adding food, so the freezer has settled at its storage temperature when the food goes in."
   ]
  },
  "hom-food-preservation-s9.4.1": {
@@ -94,8 +94,8 @@
   "a": "About −25 °C, so it freezes quickly.",
   "d": [
    "About −18 °C, so it freezes quickly.",
-   "About −40 °C, so it freezes quickly.",
-   "About −10 °C, so it freezes quickly."
+   "About −12 °C, so it freezes quickly.",
+   "About −8 °C, so it freezes quickly."
   ]
  },
  "hom-food-preservation-s9.4.4": {
@@ -103,17 +103,17 @@
   "a": "At −18 °C or colder.",
   "d": [
    "At −12 °C or colder.",
-   "At −18 °C or warmer.",
-   "At −12 °C or warmer."
+   "At −8 °C or colder.",
+   "At −5 °C or colder."
   ]
  },
  "hom-food-preservation-s9.4.b": {
   "q": "What are the two temperatures that matter in home freezing, the fast-freeze figure and the storage figure?",
   "a": "Fast-freeze about −25 °C, then storage at −18 °C or colder.",
   "d": [
-   "Fast-freeze about −25 °C, then storage at −12 °C or colder.",
-   "Fast-freeze about −40 °C, then storage at −18 °C or colder.",
-   "Fast-freeze about −40 °C, then storage at −12 °C or colder."
+   "Fast-freeze about −25 °C, then storage at −10 °C or colder.",
+   "Fast-freeze about −15 °C, then storage at −18 °C or colder.",
+   "Fast-freeze about −15 °C, then storage at −10 °C or colder."
   ]
  },
  "hom-food-preservation-s9.5.0": {
@@ -138,63 +138,63 @@
   "q": "What does slow freezing do to the texture of food, and why?",
   "a": "It softens the food, because large ice crystals damage its structure.",
   "d": [
-   "It softens the food, because water evaporates from its surface.",
-   "It toughens the food, because large ice crystals damage its structure.",
-   "It toughens the food, because water evaporates from its surface."
+   "It toughens the food, because tiny ice crystals shrink its structure.",
+   "It leaves the food firm, because small ice crystals stay inside its cells.",
+   "It dries the food, because ice crystals pull moisture out of its surface."
   ]
  },
  "hom-food-preservation-s9.5.b": {
   "q": "How good is freezing at keeping food quality close to the fresh product, compared with other methods?",
   "a": "It is one of the best methods for keeping food quality close to the fresh product.",
   "d": [
-   "It is one of the weakest methods for keeping food quality close to the fresh product.",
-   "It is only an average method for keeping food quality close to the fresh product.",
-   "It is a fairly poor method for keeping food quality close to the fresh product."
+   "It is an average method for keeping food quality close to the fresh product, like drying or canning.",
+   "It is a poor method for keeping food quality close to the fresh product, because freezing destroys most nutrients.",
+   "It is a good method for keeping the quality of fruit close to fresh, but not meat or fish."
   ]
  },
  "hom-food-preservation-s9.6.0": {
   "q": "How should knives, graters and food processors be used safely, and what does this avoid?",
   "a": "Cut away from the body, use the guard on the grater and keep fingers clear of the blades, so that cuts are avoided.",
   "d": [
-   "Cut away from the body, use the guard on the grater and keep fingers clear of the blades, so that scalds are avoided.",
-   "Cut away from the body, use the guard on the grater and push food down with the fingertips, so that cuts are avoided.",
-   "Cut away from the body, use the guard on the grater and push food down with the fingertips, so that scalds are avoided."
+   "Cut towards the body, use the guard on the grater and push food down with the fingertips, so that cuts are avoided.",
+   "Cut away from the body, take the guard off the grater and push food down with the fingertips, so that cuts are avoided.",
+   "Cut towards the body, take the guard off the grater and keep fingers clear of the blades, so that cuts are avoided."
   ]
  },
  "hom-food-preservation-s9.6.1": {
   "q": "What hygiene steps stop bacteria and hair getting into food when preparing it for the freezer?",
   "a": "Wash hands before preparation, cover any cuts with a dressing and tie back long hair.",
   "d": [
-   "Wash hands after preparation, cover any cuts with a dressing and tie back long hair.",
-   "Wash hands before preparation, leave small cuts uncovered to heal and tie back long hair.",
-   "Wash hands after preparation, leave small cuts uncovered to heal and tie back long hair."
+   "Rinse hands under cold water before preparation, cover any cuts with a dressing and tie back long hair.",
+   "Wash hands before preparation, rub any cuts with antiseptic cream and comb long hair before starting.",
+   "Rinse hands under cold water before preparation, rub any cuts with antiseptic cream and comb long hair before starting."
   ]
  },
  "hom-food-preservation-s9.6.2": {
   "q": "How should the blanching pan be handled so that nobody is scalded?",
   "a": "Use oven gloves, turn the pan handles inward and do not overfill the pan.",
   "d": [
-   "Use oven gloves, turn the pan handles outward and do not overfill the pan.",
-   "Use oven gloves, turn the pan handles inward and fill the pan to the brim.",
-   "Use oven gloves, turn the pan handles outward and fill the pan to the brim."
+   "Use a damp tea towel, turn the pan handles inward and do not overfill the pan.",
+   "Use oven gloves, leave pan handles pointing out and do not overfill the pan.",
+   "Use a damp tea towel, leave pan handles pointing out and do not overfill the pan."
   ]
  },
  "hom-food-preservation-s9.6.3": {
   "q": "What should be avoided near electrical appliances, and what does this prevent?",
   "a": "Overloaded sockets, trailing flexes and wet hands, to prevent electric shock and fire.",
   "d": [
-   "Overloaded sockets, trailing flexes and wet hands, to prevent scalds and cuts.",
-   "Unplugged appliances, short flexes and dry hands, to prevent electric shock and fire.",
-   "Unplugged appliances, short flexes and dry hands, to prevent scalds and cuts."
+   "Overloaded sockets, trailing flexes and wet hands, to prevent power cuts and damaged appliances.",
+   "Appliances left plugged in, long flexes and steamy rooms, to prevent electric shock and fire.",
+   "Appliances left plugged in, long flexes and steamy rooms, to prevent power cuts and damaged appliances."
   ]
  },
  "hom-food-preservation-s9.6.4": {
   "q": "How should raw and cooked foods be handled during preparation, and what does this prevent?",
   "a": "Keep them separate and clean surfaces between tasks, to prevent cross-contamination.",
   "d": [
-   "Keep them separate and clean surfaces between tasks, to prevent freezer burn.",
-   "Keep them together and clean surfaces at the end, to prevent cross-contamination.",
-   "Keep them together and clean surfaces at the end, to prevent freezer burn."
+   "Keep them separate and clean surfaces once at the end, to prevent cross-contamination.",
+   "Keep them on one board and wipe the board between tasks, to prevent cross-contamination.",
+   "Keep them on one board and clean surfaces once at the end, to prevent cross-contamination."
   ]
  },
  "hom-food-preservation-s9.6.b": {
@@ -212,7 +212,7 @@
   "d": [
    "It destroys the pectin and acid in the fruit.",
    "It draws water out of the micro-organisms in the fruit.",
-   "It destroys the sugar and flavour in the fruit."
+   "It stops sugar crystallising in the fruit."
   ]
  },
  "hom-food-preservation-s9.7.1": {

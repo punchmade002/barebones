@@ -5,7 +5,7 @@
   "d": [
    "Kc increases: the concentrations change, and the new equilibrium mixture gives a larger value of Kc.",
    "Kc decreases: the concentrations change, and the new equilibrium mixture gives a smaller value of Kc.",
-   "Kc is unchanged: the concentrations stay fixed, because the new equilibrium mixture is identical to the old one."
+   "Kc is inverted: the concentrations change, and the new equilibrium mixture gives the reciprocal of Kc."
   ]
  },
  "chem18-s1.6.3": {
@@ -14,7 +14,7 @@
   "d": [
    "It speeds up the forward reaction more than the reverse, so equilibrium is reached sooner with more product present.",
    "It speeds up the reverse reaction more than the forward, so equilibrium is reached sooner with more reactant present.",
-   "It speeds up the forward and reverse reactions equally, so equilibrium is reached later with the same composition."
+   "It slows the forward reaction more than the reverse, so equilibrium is reached later with more reactant present."
   ]
  },
  "chem18-s1.6.4": {
@@ -39,9 +39,9 @@
   "q": "What does a Kc that rises with temperature tell you about the forward reaction, and what does a falling Kc tell you?",
   "a": "If Kc rises with temperature the forward reaction is endothermic, so heating favours products; if Kc falls with temperature it is exothermic, so heating favours reactants.",
   "d": [
-   "If Kc rises with temperature the forward reaction is exothermic, so heating favours reactants; if Kc falls with temperature it is endothermic, so heating favours products.",
+   "If Kc rises with temperature the forward reaction is exothermic, so heating favours products; if Kc falls with temperature it is endothermic, so heating favours reactants.",
    "If Kc rises with temperature the forward reaction is faster than the reverse, so heating favours products; if Kc falls with temperature it is slower, so heating favours reactants.",
-   "If Kc rises with temperature the forward reaction is reversible, so heating favours products; if Kc falls with temperature it is irreversible, so heating favours reactants."
+   "If Kc rises with temperature the forward reaction makes more gas molecules, so heating favours products; if Kc falls with temperature it makes fewer, so heating favours reactants."
   ]
  },
  "chem18-s1.6.b": {
@@ -66,8 +66,8 @@
   "q": "What does a Kc near 1 mean, and how much ester forms from 1 mol each of ethanoic acid and ethanol when Kc ≈ 4?",
   "a": "Appreciable amounts of both reactants and products are present; about two-thirds of a mole of ester forms.",
   "d": [
-   "Mainly products are present at equilibrium; about two-thirds of a mole of ester forms.",
-   "Appreciable amounts of both reactants and products are present; about one-third of a mole of ester forms.",
+   "Mainly reactants are present at equilibrium; about one-third of a mole of ester forms.",
+   "Mainly products are present at equilibrium; about nine-tenths of a mole of ester forms.",
    "Exactly equal amounts of reactants and products are present; about one-half of a mole of ester forms."
   ]
  },
@@ -144,12 +144,12 @@
   ]
  },
  "chem18-s1.8.1": {
-  "q": "In a Kc calculation, how are masses converted to moles, and in what units is M given?",
+  "q": "In a Kc calculation, how are masses converted to moles, and what is M?",
   "a": "Convert any masses to moles using n = mass ÷ M, where M is the molar mass in g mol⁻¹.",
   "d": [
-   "Convert any masses to moles using n = M ÷ mass, where M is the molar mass in g mol⁻¹.",
-   "Convert any masses to moles using n = mass ÷ M, where M is the molar mass in kg mol⁻¹.",
-   "Convert any masses to moles using n = mass × M, where M is the molar mass in g L⁻¹."
+   "Convert any masses to moles using n = mass ÷ V, where V is the molar volume of a gas, 24 L mol⁻¹.",
+   "Convert any masses to moles using n = mass × 6.02 × 10²³ ÷ M, where M is the molar mass in g mol⁻¹.",
+   "Convert any masses to moles using n = mass ÷ M, where M is the average of the atomic masses in g mol⁻¹."
   ]
  },
  "chem18-s1.8.2": {
@@ -166,8 +166,8 @@
   "a": "Divide by the volume in litres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI.",
   "d": [
    "Divide by the volume in litres; moles can be used directly when there are fewer moles of product, as in N₂ + 3H₂ ⇌ 2NH₃.",
-   "Divide by the volume in litres; moles can be used directly when there are more moles of product, as in PCl₅ ⇌ PCl₃ + Cl₂.",
-   "Divide by the volume in millilitres; moles can be used directly when the total moles are equal on each side, as in H₂ + I₂ ⇌ 2HI."
+   "Divide by the volume in millilitres; moles can be used directly when there are more moles of product, as in PCl₅ ⇌ PCl₃ + Cl₂.",
+   "Divide by the volume in millilitres; moles can be used directly when every species is a gas, as in 2H₂ + O₂ ⇌ 2H₂O."
   ]
  },
  "chem18-s1.8.4": {
@@ -185,34 +185,34 @@
   "d": [
    "Let x be the starting amount of a reactant, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x.",
    "Let x be the amount that reacts, write each starting amount in terms of x, substitute into the Kc expression and solve for x.",
-   "Let x be the volume of the flask in litres, write each equilibrium amount in terms of x, substitute into the Kc expression and solve for x."
+   "Let x be the starting amount of a reactant, write each starting amount in terms of x, substitute into the Kc expression and solve for x."
   ]
  },
  "chem18-s1.8.6": {
   "q": "How do you solve for x when both sides are perfect squares, and when they are not?",
   "a": "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
   "d": [
-   "Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
-   "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a.",
-   "Square both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ a."
+   "Take the logarithm of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² − 4ac)) ÷ 2a.",
+   "Take the square root of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² + 4ac)) ÷ 2a.",
+   "Take the logarithm of both sides; otherwise rearrange into a quadratic and use x = (−b ± √(b² + 4ac)) ÷ 2a."
   ]
  },
  "chem18-s1.8.7": {
   "q": "Which root of the quadratic should you choose, and what limit does that put on x?",
   "a": "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the starting amount of a reactant.",
   "d": [
-   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x must be larger than the starting amount of a reactant.",
-   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the equilibrium amount of a product.",
-   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the volume of the flask in litres."
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed half the starting amount of a reactant.",
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed the value of Kc.",
+   "Choose the root that makes physical sense: no equilibrium amount can be negative, so x cannot exceed 1.00 mol."
   ]
  },
  "chem18-s1.8.b": {
-  "q": "The routine for Kc calculations is the same every time. What keeps its steps in order?",
+  "q": "What do you work through to keep the steps of a Kc calculation in order?",
   "a": "Working through a table of amounts keeps the steps in order.",
   "d": [
-   "Plotting a graph of concentrations against time keeps the steps in order.",
-   "Listing the atomic masses of every element keeps the steps in order.",
-   "Drawing an energy profile diagram for the reaction keeps the steps in order."
+   "Working through a table of concentrations against time keeps the steps in order.",
+   "Working through a table of Kc values at different temperatures keeps the steps in order.",
+   "Working through a table of rate constants for each step keeps the steps in order."
   ]
  },
  "chem18-s1.9.0": {

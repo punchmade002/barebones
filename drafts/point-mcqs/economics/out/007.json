@@ -3,45 +3,45 @@
   "q": "Where does a free market settle price and quantity, and what may the government do about that outcome?",
   "a": "Where demand equals supply; the government may judge that outcome wrong and has a set of tools to change it.",
   "d": [
-   "Where demand equals supply; the government may judge that outcome wrong but can only ask firms to change it.",
-   "Where producers choose the price; the government may judge that outcome wrong and has a set of tools to change it.",
-   "Where producers choose the price; the government may judge that outcome wrong but can only ask firms to change it."
+   "Where demand equals supply; the government may judge that outcome wrong and has a set of tools that change price but not quantity.",
+   "Where the price just covers average cost; the government may judge that outcome wrong and has a set of tools that change costs but not demand.",
+   "Where marginal cost equals marginal revenue; the government may judge that outcome wrong and has a set of tools that change quantity but not price."
   ]
  },
  "econ7-s2.1.0": {
   "q": "What is a direct tax charged on, how is it paid, and which taxes are examples?",
   "a": "Charged on income and wealth, paid directly by the person or firm to Revenue, such as PAYE and capital gains tax.",
   "d": [
-   "Charged on spending on goods and services, collected by the seller and passed to the State, such as PAYE and capital gains tax.",
-   "Charged on spending on goods and services, paid directly by the person or firm to Revenue, such as VAT and excise duty.",
-   "Charged on income and wealth, collected by the seller and passed to the State, such as VAT and excise duty."
+   "Charged on goods crossing the border, paid directly by the importer to Revenue, such as customs duties and import VAT.",
+   "Charged on the sale of goods, paid directly by the seller to Revenue, such as excise duty and VAT.",
+   "Charged on the use of public services, paid directly by the user to the State, such as refuse charges and motorway tolls."
   ]
  },
  "econ7-s2.1.1": {
   "q": "What is an indirect tax charged on, how is it collected, and which taxes are examples?",
   "a": "Charged on spending on goods and services, collected by the seller and passed to the State, such as VAT and excise duty.",
   "d": [
-   "Charged on income and wealth, paid directly by the person or firm to Revenue, such as VAT and excise duty.",
-   "Charged on income and wealth, collected by the seller and passed to the State, such as PAYE and capital gains tax.",
-   "Charged on spending on goods and services, paid directly by the person or firm to Revenue, such as PAYE and capital gains tax."
+   "Charged on firms' profits, paid directly by the firm to Revenue, such as corporation tax and capital gains tax.",
+   "Charged on property owned, collected by the local authority and passed to the State, such as property tax and stamp duty.",
+   "Charged on income and wealth, collected by the employer and passed to the State, such as PAYE and capital gains tax."
   ]
  },
  "econ7-s2.1.2": {
-  "q": "What is a specific (unit) tax, and which products is excise duty charged this way on?",
+  "q": "What is a specific tax, and which products is excise duty charged this way on?",
   "a": "A fixed amount per unit sold; excise duty is charged this way on alcohol, tobacco and petrol.",
   "d": [
-   "A percentage of the price; excise duty is charged this way on alcohol, tobacco and petrol.",
-   "A fixed amount per unit sold; excise duty is charged this way on food, clothing and footwear.",
-   "A percentage of the price; excise duty is charged this way on food, clothing and footwear."
+   "A fixed amount per firm in the market; excise duty is charged this way on cars, jewellery and furniture.",
+   "A fixed amount per unit sold; excise duty is charged this way on electricity, gas and water.",
+   "A fixed amount per firm in the market; excise duty is charged this way on electricity, gas and water."
   ]
  },
  "econ7-s2.1.3": {
   "q": "What is an ad valorem tax, and what does a 10% tax do to the price of a €50 item?",
   "a": "A percentage of the price, such as VAT; a 10% tax adds €5, so the price becomes €55.",
   "d": [
-   "A fixed amount per unit sold, such as excise duty; a 10% tax adds €5, so the price becomes €55.",
-   "A percentage of the price, such as VAT; a 10% tax adds €10, so the price becomes €60.",
-   "A fixed amount per unit sold, such as excise duty; a 10% tax adds €10, so the price becomes €60."
+   "A percentage of the cost of production, such as excise duty; a 10% tax adds €5, so the price becomes €55.",
+   "A percentage of the price, such as excise duty; a 10% tax adds €5.50, so the price becomes €55.50.",
+   "A percentage of the cost of production, such as VAT; a 10% tax adds €5.50, so the price becomes €55.50."
   ]
  },
  "econ7-s2.1.b": {
@@ -54,7 +54,7 @@
   ]
  },
  "econ7-s2.2.0": {
-  "q": "How does an indirect tax charged on sellers affect the supply and demand curves?",
+  "q": "How does an indirect tax affect the supply and demand curves?",
   "a": "The supply curve shifts upwards (to the left) by the tax per unit; the demand curve does not shift.",
   "d": [
    "The demand curve shifts downwards (to the left) by the tax per unit; the supply curve does not shift.",
@@ -66,81 +66,81 @@
   "q": "After an indirect tax, how does the price rise at the new equilibrium compare with the tax, and why?",
   "a": "Price is higher and quantity is lower; the price rises by less than the tax, because some buyers drop out as the price rises.",
   "d": [
-   "Price is higher and quantity is lower; the price rises by more than the tax, because some buyers drop out as the price rises.",
-   "Price is higher and quantity is lower; the price rises by less than the tax, because some sellers drop out as the price rises.",
-   "Price is higher and quantity is lower; the price rises by more than the tax, because some sellers drop out as the price rises."
+   "Price is higher and quantity is lower; the price rises by more than the tax, because sellers add a profit margin on top of it.",
+   "Price is higher and quantity is unchanged; the price rises by the full tax, because buyers keep buying at the higher price.",
+   "Price is lower and quantity is lower; the price falls by less than the tax, because demand shifts to the left."
   ]
  },
  "econ7-s2.2.2": {
   "q": "What do impact and incidence of a tax mean?",
   "a": "Impact is who the tax is first charged on, the seller; incidence is who finally bears it, shared by consumer and producer.",
   "d": [
-   "Impact is who the tax is first charged on, the consumer; incidence is who finally bears it, shared by consumer and producer.",
-   "Impact is who the tax is first charged on, the seller; incidence is who first hands it to the State, shared by consumer and producer.",
-   "Impact is who the tax is first charged on, the consumer; incidence is who first hands it to the State, shared by consumer and producer."
+   "Impact is who finally bears the tax, the consumer; incidence is who the tax is first charged on, the seller.",
+   "Impact is who the tax is first charged on, the seller; incidence is how much revenue the State collects from it.",
+   "Impact is the rise in price caused by the tax; incidence is the fall in quantity caused by it."
   ]
  },
  "econ7-s2.2.3": {
   "q": "After an indirect tax, who pays the price rise, what happens to the producer's revenue per unit, and who pays the tax?",
   "a": "The consumer pays the price rise; the producer's revenue per unit falls; together they pay the whole tax.",
   "d": [
-   "The producer pays the price rise; the producer's revenue per unit is unchanged; together they pay the whole tax.",
-   "The producer pays the price rise; the producer's revenue per unit falls; together they pay just part of the tax.",
-   "The consumer pays the price rise; the producer's revenue per unit is unchanged; together they pay just part of the tax."
+   "The consumer pays the price rise; the producer's revenue per unit is unchanged; the consumer pays the whole tax.",
+   "The consumer pays the price rise; the producer's revenue per unit rises; together they pay the whole tax.",
+   "The consumer pays the price rise; the producer's revenue per unit is unchanged; together they pay the whole tax."
   ]
  },
  "econ7-s2.2.b": {
   "q": "How does a tax charged on sellers affect their costs of production?",
   "a": "It is an extra cost of production for every unit they sell, which moves the market.",
   "d": [
-   "It is a lower cost of production for every unit they sell, which moves the market.",
-   "It is an extra cost of production for the first unit they sell only, which moves the market.",
-   "It is a lower cost of production for the first unit they sell only, which moves the market."
+   "It is an extra fixed cost of production, the same whatever quantity they sell, which moves the market.",
+   "It is a cost passed straight to the buyer, which leaves the market unchanged.",
+   "It is an extra cost of production for each new firm entering the market, which moves the market."
   ]
  },
  "econ7-s2.3.0": {
-  "q": "How does the elasticity of demand compared with supply decide how much of an indirect tax the consumer bears, and why?",
+  "q": "What decides how much of an indirect tax the consumer bears, and why?",
   "a": "The less elastic demand is compared with supply, the more the consumer bears, because buyers keep buying at the higher price.",
   "d": [
-   "The more elastic demand is compared with supply, the more the consumer bears, because buyers cut back at the higher price.",
-   "The more elastic demand is compared with supply, the more the producer bears, because buyers keep buying at the higher price.",
-   "The less elastic demand is compared with supply, the more the producer bears, because buyers cut back at the higher price."
+   "The more elastic supply is compared with demand, the more the producer bears, because sellers can quickly switch to other goods.",
+   "The larger the tax compared with the price, the more the consumer bears, because sellers must raise prices to cover it.",
+   "The more inelastic supply is compared with demand, the more the consumer bears, because sellers cannot change their output."
   ]
  },
  "econ7-s2.3.1": {
   "q": "Who bears more of an indirect tax where supply is relatively inelastic, and who bears most for cigarettes and alcohol?",
   "a": "The producer bears more where supply is relatively inelastic; for cigarettes and alcohol demand is inelastic, so the consumer bears most.",
   "d": [
-   "The consumer bears more where supply is relatively inelastic; for cigarettes and alcohol demand is inelastic, so the consumer bears most.",
+   "The consumer bears more where supply is relatively inelastic; for cigarettes and alcohol demand is inelastic, so the producer bears most.",
    "The producer bears more where supply is relatively inelastic; for cigarettes and alcohol demand is elastic, so the producer bears most.",
-   "The consumer bears more where supply is relatively inelastic; for cigarettes and alcohol demand is elastic, so the producer bears most."
+   "The producer bears more where supply is relatively elastic; for cigarettes and alcohol demand is elastic, so the consumer bears most."
   ]
  },
  "econ7-s2.3.2": {
   "q": "How is the revenue from an indirect tax calculated, and what shows it on the diagram?",
   "a": "Tax per unit multiplied by the quantity sold after the tax; it is the rectangle between the two prices.",
   "d": [
-   "Tax per unit multiplied by the quantity sold before the tax; it is the rectangle between the two prices.",
-   "Tax per unit multiplied by the quantity sold after the tax; it is the triangle between the two curves.",
-   "Tax per unit multiplied by the quantity sold before the tax; it is the triangle between the two curves."
+   "The rise in price multiplied by the quantity sold after the tax; it is the rectangle between the two prices.",
+   "Tax per unit multiplied by the fall in quantity caused by the tax; it is the rectangle between the two quantities.",
+   "The new price multiplied by the quantity sold after the tax; it is the rectangle under the new price."
   ]
  },
  "econ7-s2.3.3": {
   "q": "When is indirect tax revenue greater, why, and how is a €3 tax with 40 units sold after it worked out?",
   "a": "When demand is inelastic, because quantity falls by less; €3 × 40 units = €120.",
   "d": [
-   "When demand is elastic, because quantity falls by more; €3 × 40 units = €120.",
-   "When demand is inelastic, because quantity falls by less; €3 × 50 units (quantity before the tax) = €150.",
-   "When demand is elastic, because quantity falls by more; €3 × 50 units (quantity before the tax) = €150."
+   "When demand is elastic, because the price rise is passed on in full; €3 × 40 units = €120.",
+   "When demand is inelastic, because quantity falls by less; €3 × 40 units, halved between buyer and seller = €60.",
+   "When demand is elastic, because the price rise is passed on in full; €3 × 40 units, halved between buyer and seller = €60."
   ]
  },
  "econ7-s2.3.4": {
   "q": "What does a tax on a good with inelastic demand achieve, compared with a tax on a good with elastic demand?",
   "a": "A tax on inelastic demand raises revenue but changes behaviour little; a tax on elastic demand changes behaviour more but raises less revenue.",
   "d": [
-   "A tax on inelastic demand raises little revenue and changes behaviour little; a tax on elastic demand changes behaviour more but raises less revenue.",
-   "A tax on inelastic demand raises revenue but changes behaviour little; a tax on elastic demand raises more revenue and changes behaviour more.",
-   "A tax on inelastic demand raises little revenue and changes behaviour little; a tax on elastic demand raises more revenue and changes behaviour more."
+   "A tax on inelastic demand changes behaviour a lot but raises little revenue; a tax on elastic demand raises revenue but changes behaviour little.",
+   "A tax on inelastic demand raises revenue and changes behaviour a lot; a tax on elastic demand changes behaviour little but raises less revenue.",
+   "A tax on inelastic demand raises revenue but changes behaviour little; a tax on elastic demand changes behaviour less but raises more revenue."
   ]
  },
  "econ7-s2.3.b": {
@@ -148,7 +148,7 @@
   "a": "It is not fixed; it depends on how responsive buyers and sellers are to a price change.",
   "d": [
    "It is not fixed; it depends on how much profit sellers make before the tax is charged.",
-   "It is not fixed; it depends on who the tax is first charged on, the seller.",
+   "It is not fixed; it depends on whether the tax is a specific tax or an ad valorem tax.",
    "It is not fixed; it depends on how much revenue the State wants to raise from the tax."
   ]
  },
@@ -156,9 +156,9 @@
   "q": "Why do indirect taxes have a low collection cost, and why are they hard to avoid?",
   "a": "Sellers collect the tax, so collection costs are low; it is built into the price, so it is hard to avoid.",
   "d": [
-   "Buyers pay it directly to Revenue, so collection costs are low; it is built into the price, so it is hard to avoid.",
-   "Sellers collect the tax, so collection costs are low; it is deducted from pay, so it is hard to avoid.",
-   "Buyers pay it directly to Revenue, so collection costs are low; it is deducted from pay, so it is hard to avoid."
+   "Banks collect the tax, so collection costs are low; it is deducted from the seller's profit, so it is hard to avoid.",
+   "Employers collect the tax, so collection costs are low; it is built into the price, so it is hard to avoid.",
+   "The customs service collects the tax, so collection costs are low; it is applied at the border, so it is hard to avoid."
   ]
  },
  "econ7-s2.4.1": {
@@ -174,27 +174,27 @@
   "q": "How can indirect taxes change consumption, which taxes aim to do it, and what stabilising role do they play?",
   "a": "They make the private cost match the social cost, as the sugar tax and carbon tax aim to do, and act as a built-in stabiliser.",
   "d": [
-   "They make the social cost match the private cost, as VAT and customs duties aim to do, and act as a built-in stabiliser.",
-   "They make the social cost match the private cost, as the sugar tax and carbon tax aim to do, and act as a discretionary stimulus.",
-   "They make the private cost match the social cost, as VAT and customs duties aim to do, and act as a discretionary stimulus."
+   "They make the social benefit match the private benefit, as the sugar tax and carbon tax aim to do, and act as a discretionary stimulus.",
+   "They make the private cost match the social cost, as the sugar tax and carbon tax aim to do, and act as a discretionary stimulus.",
+   "They make the social benefit match the private benefit, as the sugar tax and carbon tax aim to do, and act as a built-in stabiliser."
   ]
  },
  "econ7-s2.4.3": {
-  "q": "What is a disadvantage of indirect taxes for prices, and what may follow from it?",
+  "q": "What is a disadvantage of indirect taxes, and what may follow from it?",
   "a": "They raise prices, so they add to inflation and may lead to wage demands.",
   "d": [
-   "They raise prices, so they add to deflation and may lead to wage demands.",
-   "They raise prices, so they add to inflation and may lead to wage cuts.",
-   "They raise prices, so they add to deflation and may lead to wage cuts."
+   "They reduce take-home pay, so they discourage work and may lead to workers emigrating.",
+   "They are paid directly to Revenue, so they are hard to collect and may lead to tax evasion.",
+   "They fall on spending, so they take a larger share of high incomes and may lead to demands for lower income tax."
   ]
  },
  "econ7-s2.4.4": {
   "q": "Why are indirect taxes regressive?",
   "a": "They take a larger share of a low income, because low-income households spend more of their income on necessities.",
   "d": [
-   "They take a larger share of a low income, because low-income households spend more of their income on luxuries.",
-   "They take a larger share of a high income, because high-income households spend more of their income on necessities.",
-   "They take a larger share of a high income, because high-income households spend more of their income on luxuries."
+   "They take a larger share of a low income, because low-income households pay a higher rate than high-income households.",
+   "They take a larger share of a high income, because high-income households buy more taxed goods in total.",
+   "They take the same share of every income, because all households pay the same rate on what they spend."
   ]
  },
  "econ7-s2.4.5": {
@@ -211,17 +211,17 @@
   "a": "Governments rely heavily on them; they have costs as well as benefits, so give one of each, with the reason.",
   "d": [
    "Governments rely little on them; they have costs as well as benefits, so give one of each, with the reason.",
-   "Governments rely heavily on them; they have costs as well as benefits, so give one benefit only, with the reason.",
-   "Governments rely little on them; they have costs as well as benefits, so give one benefit only, with the reason."
+   "Governments rely heavily on them; they have costs as well as benefits, so give one of each, without the reason.",
+   "Governments rely little on them; they have costs as well as benefits, so give one of each, with a diagram."
   ]
  },
  "econ7-s2.5.4": {
   "q": "What three effects does a tax on firms using plastic packaging have?",
   "a": "It makes polluters pay, discourages use and raises revenue that can fund recycling.",
   "d": [
-   "It makes taxpayers pay, discourages imports and raises revenue that can fund recycling.",
+   "It makes consumers pay, discourages use and raises revenue that can fund recycling.",
    "It makes taxpayers pay, discourages use and raises revenue that can fund income tax cuts.",
-   "It makes polluters pay, discourages imports and raises revenue that can fund income tax cuts."
+   "It makes consumers pay, discourages use and raises revenue that can fund income tax cuts."
   ]
  }
 }

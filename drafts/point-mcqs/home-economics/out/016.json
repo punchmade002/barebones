@@ -13,7 +13,7 @@
   "a": "It is stored as adipose tissue, an energy reserve, which is why high-fat diets contribute strongly to weight gain.",
   "d": [
    "It is stored as muscle tissue, an energy reserve, which is why high-fat diets contribute strongly to weight gain.",
-   "It is stored as bone tissue, an energy reserve, which is why high-fat diets contribute strongly to weight gain.",
+   "It is stored as skin tissue, an energy reserve, which is why high-fat diets contribute strongly to weight gain.",
    "It is stored as liver tissue, an energy reserve, which is why high-fat diets contribute strongly to weight gain."
   ]
  },
@@ -22,8 +22,8 @@
   "a": "Butter, oils, fatty meat, nuts, cheese and oily fish.",
   "d": [
    "Butter, oils, fatty meat, nuts, cheese and white fish.",
-   "Butter, oils, lean meat, nuts, cheese and oily fish.",
-   "Butter, oils, lean meat, nuts, cheese and white fish."
+   "Butter, oils, fatty meat, nuts, cheese and skimmed milk.",
+   "Butter, oils, fatty meat, nuts, cheese and chicken breast."
   ]
  },
  "hom-energy-nutrition-s3.5.b": {
@@ -31,26 +31,26 @@
   "a": "It packs far more energy into each gram, even when it is a smaller part of the food's weight, and it is the second largest source of energy.",
   "d": [
    "It packs far more energy into each gram, even when it is a smaller part of the food's weight, and it is the largest source of energy.",
-   "It is eaten in far larger amounts than other nutrients, with about the same energy in each gram, and it is the second largest source of energy.",
-   "It is eaten in far larger amounts than other nutrients, with about the same energy in each gram, and it is the largest source of energy."
+   "It is absorbed faster than the other nutrients, so it supplies energy more quickly, and it is the second largest source of energy.",
+   "It is absorbed faster than the other nutrients, so it supplies energy more quickly, and it is the largest source of energy."
   ]
  },
  "hom-energy-nutrition-s3.6.0": {
   "q": "What is protein made of, and what does the body mainly use it for?",
   "a": "Protein is made of amino acids; the body uses it mainly for growth and repair of tissue, but it can also supply energy.",
   "d": [
-   "Protein is made of amino acids; the body uses it mainly for energy, but it can also supply growth and repair of tissue.",
-   "Protein is made of fatty acids; the body uses it mainly for growth and repair of tissue, but it can also supply energy.",
-   "Protein is made of fatty acids; the body uses it mainly for energy, but it can also supply growth and repair of tissue."
+   "Protein is made of amino acids; the body uses it mainly for insulation and protection, but it can also supply energy.",
+   "Protein is made of glucose units; the body uses it mainly for growth and repair of tissue, but it can also supply energy.",
+   "Protein is made of glucose units; the body uses it mainly for insulation and protection, but it can also supply energy."
   ]
  },
  "hom-energy-nutrition-s3.6.1": {
   "q": "Is surplus protein stored in the body, and what happens to it?",
   "a": "It is not stored as protein; it is broken down and used for energy or converted to fat.",
   "d": [
-   "It is not stored as protein; it is broken down and used for energy or converted to carbohydrate.",
+   "It is not stored as protein; it is broken down and used for energy or converted to extra muscle.",
    "It is stored as protein; it is broken down later and used for energy or converted to fat.",
-   "It is stored as protein; it is broken down later and used for energy or converted to carbohydrate."
+   "It is stored as protein; it is broken down later and used for energy or converted to extra muscle."
   ]
  },
  "hom-energy-nutrition-s3.6.2": {
@@ -58,80 +58,80 @@
   "a": "Protein is used for energy, at the expense of its building role.",
   "d": [
    "Protein is used for energy, with no effect on its building role.",
-   "Protein is stored as fat, at the expense of its building role.",
-   "Protein is stored as fat, with no effect on its building role."
+   "Protein is used for insulation, at the expense of its building role.",
+   "Protein is used for insulation, with no effect on its building role."
   ]
  },
  "hom-energy-nutrition-s3.6.4": {
   "q": "Why is protein not a major energy source in a healthy diet, and how does its energy per gram compare?",
   "a": "Its value per gram is close to that of carbohydrate, but it is eaten in smaller amounts.",
   "d": [
-   "Its value per gram is close to that of carbohydrate, but it is eaten in larger amounts.",
+   "Its value per gram is close to that of carbohydrate, but most of it is lost in cooking.",
    "Its value per gram is close to that of fat, but it is eaten in smaller amounts.",
-   "Its value per gram is close to that of fat, but it is eaten in larger amounts."
+   "Its value per gram is close to that of fat, but most of it is lost in cooking."
   ]
  },
  "hom-energy-nutrition-s3.6.b": {
   "q": "Is energy the main job of protein, and how much does it contribute to the energy in the diet?",
   "a": "Protein can supply energy, but this is not its main job; it makes the smallest contribution to the energy in the diet.",
   "d": [
-   "Protein can supply energy, but this is not its main job; it makes the largest contribution to the energy in the diet.",
    "Protein can supply energy, but this is not its main job; it makes the second largest contribution to the energy in the diet.",
-   "Protein can supply energy, but this is not its main job; it makes the same contribution as carbohydrate to the energy in the diet."
+   "Protein can supply energy, but this is not its main job; it makes the same contribution as carbohydrate to the energy in the diet.",
+   "Protein can supply energy, but this is not its main job; it makes the same contribution as fat to the energy in the diet."
   ]
  },
  "hom-energy-nutrition-s3.7.0": {
   "q": "What is energy density, and which foods are the most energy-dense?",
   "a": "Energy per gram of a food; foods rich in fat and sugar are the most energy-dense.",
   "d": [
-   "Energy per gram of a food; foods rich in fibre and water are the most energy-dense.",
    "Energy per portion of a food; foods rich in fat and sugar are the most energy-dense.",
-   "Energy per portion of a food; foods rich in fibre and water are the most energy-dense."
+   "Energy per gram of a food; foods rich in starch and protein are the most energy-dense.",
+   "Energy per portion of a food; foods rich in starch and protein are the most energy-dense."
   ]
  },
  "hom-energy-nutrition-s3.7.1": {
-  "q": "Which foods are a better choice than empty kilocalories, and how does their energy per gram compare?",
+  "q": "Which foods are a better choice than empty kilocalories, and what is special about the nutrients they give?",
   "a": "Wholegrain starchy foods, fruit, vegetables and lean protein, which give nutrients with less energy per gram.",
   "d": [
-   "Wholegrain starchy foods, fruit, vegetables and lean protein, which give nutrients with more energy per gram.",
-   "Refined starchy foods, biscuits, soft drinks and fatty protein, which give nutrients with less energy per gram.",
-   "Refined starchy foods, biscuits, soft drinks and fatty protein, which give nutrients with more energy per gram."
+   "Wholegrain starchy foods, fruit, vegetables and lean protein, which give nutrients with less water per gram.",
+   "Wholegrain starchy foods, fruit, vegetables and lean protein, which give nutrients with more fat per gram.",
+   "Wholegrain starchy foods, fruit, vegetables and lean protein, which give nutrients with more added sugar per gram."
   ]
  },
  "hom-energy-nutrition-s3.7.2": {
   "q": "Where should most energy come from according to healthy eating guidelines, and which sources should supply less?",
   "a": "Most from starchy foods, preferably wholegrain, with less from fat, especially saturated fat, and less from added sugars.",
   "d": [
-   "Most from starchy foods, preferably wholegrain, with less from fat, especially unsaturated fat, and less from added sugars.",
-   "Most from starchy foods, preferably refined, with less from fat, especially saturated fat, and less from added sugars.",
-   "Most from starchy foods, preferably refined, with less from fat, especially unsaturated fat, and less from added sugars."
+   "Most from starchy foods, preferably wholegrain, with less from fat, especially monounsaturated fat, and less from added sugars.",
+   "Most from starchy foods, preferably fortified, with less from fat, especially saturated fat, and less from added sugars.",
+   "Most from starchy foods, preferably fortified, with less from fat, especially monounsaturated fat, and less from added sugars."
   ]
  },
  "hom-energy-nutrition-s3.7.3": {
   "q": "How does the energy mix of the typical Irish diet compare with the guidelines, and which sources are involved?",
   "a": "More of its energy comes from saturated fat and from added sugar in drinks and processed foods than the guidelines recommend.",
   "d": [
-   "Less of its energy comes from saturated fat and from added sugar in drinks and processed foods than the guidelines recommend.",
    "More of its energy comes from protein and from natural sugar in fruit and vegetables than the guidelines recommend.",
-   "Less of its energy comes from protein and from natural sugar in fruit and vegetables than the guidelines recommend."
+   "More of its energy comes from unsaturated fat and from starch in wholegrain foods than the guidelines recommend.",
+   "More of its energy comes from protein and from starch in wholegrain foods than the guidelines recommend."
   ]
  },
  "hom-energy-nutrition-s3.7.b": {
   "q": "What two things decide how much a nutrient contributes to the energy in a diet?",
   "a": "How much of it is eaten and how much energy each gram of the food carries.",
   "d": [
-   "How much of it is eaten and how much water each gram of the food holds.",
-   "How much of it is stored in the body and how much energy each gram of the food carries.",
-   "How much of it is stored in the body and how much water each gram of the food holds."
+   "How much of it is eaten and how much fibre each gram of the food holds.",
+   "How much of it is cooked and how much energy each gram of the food carries.",
+   "How much of it is cooked and how much fibre each gram of the food holds."
   ]
  },
  "hom-energy-nutrition-s5.1.6": {
   "q": "How did eating out and takeaways change in Ireland, and what introduced new dishes and ethnic foods?",
   "a": "They became more frequent; holidays abroad, immigration and television cooking introduced new dishes and ethnic foods.",
   "d": [
-   "They became less frequent; holidays abroad, immigration and television cooking introduced new dishes and ethnic foods.",
-   "They became more frequent; rationing, emigration and school meals introduced new dishes and ethnic foods.",
-   "They became less frequent; rationing, emigration and school meals introduced new dishes and ethnic foods."
+   "They became more frequent; rising incomes, refrigerators and supermarket own brands introduced new dishes and ethnic foods.",
+   "They became more frequent; farmers' markets, cookery classes and school meals introduced new dishes and ethnic foods.",
+   "They became more frequent; advertising, shift work and convenience foods introduced new dishes and ethnic foods."
   ]
  },
  "hom-food-additives-s2.0.5": {
@@ -139,17 +139,17 @@
   "a": "A wax coating makes the board waterproof, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
   "d": [
    "A wax coating makes the board waterproof, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled.",
-   "A plastic coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
-   "A plastic coating makes the board airtight, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled."
+   "A wax coating makes the board heat-resistant, so they are cheap, lightweight, printable and heat-sealable; they are recyclable or biodegradable according to the scheme.",
+   "A wax coating makes the board heat-resistant, so they are cheap, lightweight, printable and heat-sealable; they are mostly non-biodegradable and cannot be recycled."
   ]
  },
  "hom-food-additives-s2.0.b": {
   "q": "How many main materials is food packaging made from, and what makes each one suit certain foods?",
   "a": "Six main materials, and each one suits certain foods because of its properties.",
   "d": [
-   "Six main materials, and each one suits certain foods because of its price.",
+   "Six main materials, and each one suits certain foods because of its colour.",
    "Four main materials, and each one suits certain foods because of its properties.",
-   "Four main materials, and each one suits certain foods because of its price."
+   "Four main materials, and each one suits certain foods because of its colour."
   ]
  },
  "hom-food-additives-s2.1.0": {
@@ -157,71 +157,71 @@
   "a": "So it survives handling and transport and the food arrives undamaged.",
   "d": [
    "So it survives handling and transport and the food stays fresh for longer.",
-   "So it survives heating in the pack and the food arrives undamaged.",
-   "So it survives heating in the pack and the food stays fresh for longer."
+   "So it survives repeated opening and resealing and the food arrives undamaged.",
+   "So it survives repeated opening and resealing and the food stays fresh for longer."
   ]
  },
  "hom-food-additives-s2.1.1": {
-  "q": "What barrier property must a pack have, and what does it stop happening to the food?",
+  "q": "Which barrier property do the notes say a pack must have, and what does it stop happening to the food?",
   "a": "It must be airtight or moisture- and vapour-proof, so the food does not dry out, go soft or spoil.",
   "d": [
-   "It must be airtight or moisture- and vapour-proof, so the food does not melt, crack or lose colour.",
-   "It must be heat-resistant or shock-absorbing, so the food does not dry out, go soft or spoil.",
-   "It must be heat-resistant or shock-absorbing, so the food does not melt, crack or lose colour."
+   "It must be light-proof or opaque, so the food does not lose colour, go rancid or lose vitamins.",
+   "It must be germ-proof or tamper-evident, so the food does not become contaminated, tampered with or unsafe.",
+   "It must be heat-proof or fire-resistant, so the food does not melt, scorch or burn."
   ]
  },
  "hom-food-additives-s2.1.2": {
-  "q": "What must packaging not do to the food, and what smell quality follows from this?",
+  "q": "What must packaging not do to the food, and what quality follows from this?",
   "a": "It must be hygienic and safe, and must not react with or taint the food, so it should be odourless.",
   "d": [
-   "It must be hygienic and safe, and must not react with or taint the food, so it should be transparent.",
-   "It must be hygienic and safe, and must not absorb or soften the food, so it should be odourless.",
-   "It must be hygienic and safe, and must not absorb or soften the food, so it should be transparent."
+   "It must be hygienic and safe, and must not hide or distort the food, so it should be transparent.",
+   "It must be hygienic and safe, and must not melt or crack with the food, so it should be heat-resistant.",
+   "It must be hygienic and safe, and must not leak or spill the food, so it should be airtight."
   ]
  },
  "hom-food-additives-s2.1.3": {
-  "q": "What opening feature should a pack have, and how does that help the consumer?",
+  "q": "What should a pack be easy to do, besides open, and how does that help the consumer?",
   "a": "It should be easy to open and, where needed, easy to reseal, so the consumer can use it a little at a time.",
   "d": [
-   "It should be easy to open and, where needed, easy to reseal, so the consumer can carry it home more easily.",
-   "It should be easy to open and, where needed, easy to recycle, so the consumer can use it a little at a time.",
-   "It should be easy to open and, where needed, easy to recycle, so the consumer can carry it home more easily."
+   "It should be easy to open and, where needed, easy to tear, so the consumer can open it without tools or scissors.",
+   "It should be easy to open and, where needed, easy to recycle, so the consumer can dispose of it without waste.",
+   "It should be easy to open and, where needed, easy to carry, so the consumer can bring it home more easily."
   ]
  },
  "hom-food-additives-s2.1.4": {
-  "q": "Which size and storage qualities should a pack have, and what do they make easier?",
+  "q": "Which size and weight qualities should a pack have, and what do they make easier?",
   "a": "It should be lightweight, stackable and easy to store, which makes it cheaper to transport and easier to shelve.",
   "d": [
-   "It should be lightweight, stackable and easy to store, which makes it safer to heat and easier to label.",
-   "It should be heat-resistant, printable and easy to store, which makes it cheaper to transport and easier to shelve.",
-   "It should be heat-resistant, printable and easy to store, which makes it safer to heat and easier to label."
+   "It should be compact, flexible and easy to open, which makes it cheaper to print and easier to recycle.",
+   "It should be large, rigid and eye-catching, which makes it cheaper to produce and easier to advertise.",
+   "It should be sturdy, thick and tamper-proof, which makes it safer to handle and harder to damage."
   ]
  },
  "hom-food-additives-s2.1.5": {
-  "q": "When must a pack be heat resistant, and why must it be printable?",
+  "q": "What two further qualities should a pack have, and when or why are they needed?",
   "a": "It should be heat resistant where the food is heated in the pack, and printable so that labels can be applied.",
   "d": [
    "It should be heat resistant where the food is heated in the pack, and recyclable so that it can be reused.",
-   "It should be freeze resistant where the food is frozen in the pack, and printable so that labels can be applied.",
-   "It should be freeze resistant where the food is frozen in the pack, and recyclable so that it can be reused."
+   "It should be light resistant where the food is displayed in a shop window, and printable so that labels can be applied.",
+   "It should be light resistant where the food is displayed in a shop window, and recyclable so that it can be reused."
   ]
  },
  "hom-food-additives-s2.1.6": {
-  "q": "What appeal quality and what cost quality should a pack have?",
+  "q": "Which appeal quality and which production quality should a good pack have?",
   "a": "It should be attractive to the consumer and economical to produce.",
   "d": [
-   "It should be attractive to the consumer and costly to produce.",
-   "It should be plain and neutral to the consumer and economical to produce.",
-   "It should be plain and neutral to the consumer and costly to produce."
+   "It should be attractive to the consumer and quick to produce.",
+   "It should be familiar to the consumer and economical to produce.",
+   "It should be familiar to the consumer and quick to produce."
   ]
  },
  "hom-food-additives-s2.1.b": {
   "q": "What does a pack have to do, and what decides which of its qualities matter most?",
   "a": "It has to do a job for the food inside it, and which qualities matter most depends on the food.",
   "d": [
-   "It has to do a job for the food inside it, and which qualities matter most depends on the brand.",
-   "It has to do a job for the shop selling it, and which qualities matter most depends on the food.",
-   "It has to do a job for the shop selling it, and which qualities matter most depends on the brand."
+   "It has to do a job for the food inside it, and which qualities matter most depends on the size of the pack.",
+   "It has to do a job for the food inside it, and which qualities matter most depends on the cost of the pack.",
+   "It has to do a job for the food inside it, and which qualities matter most depends on the retailer's shelf display."
   ]
  }
 }

@@ -9,12 +9,12 @@
   ]
  },
  "hom-housing-s2.4.6": {
-  "q": "Besides the main mortgage types, which public lender's mortgages and loans are also accepted as types of home finance?",
+  "q": "Besides the main mortgage types, whose mortgages and loans are also accepted as types of home finance?",
   "a": "Local authority mortgages and loans are also accepted as types of home finance.",
   "d": [
-   "Approved housing body mortgages and loans are also accepted as types of home finance.",
-   "Co-operative society mortgages and loans are also accepted as types of home finance.",
-   "Cost rental mortgages and loans are also accepted as types of home finance."
+   "Employer mortgages and loans are also accepted as types of home finance.",
+   "Revenue Commissioners mortgages and loans are also accepted as types of home finance.",
+   "Insurance company mortgages and loans are also accepted as types of home finance."
   ]
  },
  "hom-housing-s2.4.b": {
@@ -27,21 +27,21 @@
   ]
  },
  "hom-housing-s2.5.0": {
-  "q": "What does a fixed rate do to mortgage repayments, and what does the buyer lose if rates fall?",
+  "q": "What does a fixed rate do to mortgage repayments, and how does the buyer fare if rates fall?",
   "a": "Repayments stay the same for an agreed number of years, protecting the buyer from rises, but the buyer misses out if rates fall.",
   "d": [
-   "Repayments stay the same for an agreed number of years, protecting the buyer from rises, and the buyer also benefits if rates fall.",
+   "Repayments stay the same for an agreed number of years, protecting the buyer from rises, and the buyer can switch to a lower rate free of charge if rates fall.",
    "Repayments stay the same for the whole term of the loan, protecting the buyer from rises, but the buyer misses out if rates fall.",
-   "Repayments stay the same for the whole term of the loan, protecting the buyer from rises, and the buyer also benefits if rates fall."
+   "Repayments stay the same for the whole term of the loan, protecting the buyer from rises, and the buyer can switch to a lower rate free of charge if rates fall."
   ]
  },
  "hom-housing-s2.5.1": {
   "q": "How do variable-rate repayments respond when rates change, and what does that mean for the borrower?",
   "a": "Repayments rise when rates rise and fall when rates fall, so there is risk for the borrower.",
   "d": [
-   "Repayments rise when rates rise and fall when rates fall, so the borrower is protected from rises.",
-   "Repayments fall when rates rise and rise when rates fall, so there is risk for the borrower.",
-   "Repayments fall when rates rise and rise when rates fall, so the borrower is protected from rises."
+   "Repayments rise when rates rise but stay the same when rates fall, so the lender gains from rate changes.",
+   "Repayments stay the same until the lender reviews its rate once a year, so the borrower can plan with certainty.",
+   "Repayments rise when rates rise and fall when rates fall, so the lender carries the risk, not the borrower."
   ]
  },
  "hom-housing-s2.5.2": {
@@ -57,126 +57,126 @@
   "q": "How does a fixed rate often compare with the variable rate at the start, and why?",
   "a": "It is often higher, because the lender takes on the risk of rate changes.",
   "d": [
-   "It is often higher, because the borrower takes on the risk of rate changes.",
-   "It is often lower, because the lender takes on the risk of rate changes.",
-   "It is often lower, because the borrower takes on the risk of rate changes."
+   "It is often lower, because the borrower agrees to a longer commitment.",
+   "It is often the same, because the lender follows the ECB rate in both cases.",
+   "It is often higher, because the lender charges extra for early repayment."
   ]
  },
  "hom-housing-s2.5.4": {
   "q": "What effect does a longer loan term have on repayments and on total interest?",
   "a": "Smaller repayments but more interest in total.",
   "d": [
-   "Larger repayments but more interest in total.",
-   "Smaller repayments but less interest in total.",
-   "Larger repayments but less interest in total."
+   "Smaller repayments and the same interest in total.",
+   "Smaller repayments and less interest in total.",
+   "Larger repayments and less interest in total."
   ]
  },
  "hom-housing-s2.5.5": {
   "q": "What effect does a shorter loan term have on repayments and on total interest paid?",
   "a": "Higher repayments but less interest paid in total.",
   "d": [
-   "Higher repayments and more interest paid in total.",
-   "Lower repayments but less interest paid in total.",
-   "Lower repayments and more interest paid in total."
+   "Lower repayments and more interest paid in total.",
+   "Lower repayments and the same interest paid in total.",
+   "Higher repayments and the same interest paid in total."
   ]
  },
  "hom-housing-s2.5.b": {
   "q": "What is interest on a mortgage, and what can the borrower choose about it?",
   "a": "Interest is the cost of borrowing, so the rate decides what is paid each month and in total; the borrower can choose how the rate behaves and how long the loan lasts.",
   "d": [
-   "Interest is the cost of borrowing, so the rate decides what is paid each month and in total; the rate is set by the lender, so the borrower can choose only how long the loan lasts.",
-   "Interest is the part of each repayment that reduces the capital, so the rate decides what is paid each month and in total; the borrower can choose how the rate behaves and how long the loan lasts.",
-   "Interest is the part of each repayment that reduces the capital, so the rate decides what is paid each month and in total; the rate is set by the lender, so the borrower can choose only how long the loan lasts."
+   "Interest is the cost of borrowing, so the rate decides what is paid each month and in total; the borrower can choose how the rate behaves, but the lender sets how long the loan lasts.",
+   "Interest is the cost of borrowing, so the rate decides what is paid each month and in total; the lender sets how the rate behaves, and the borrower can choose how long the loan lasts.",
+   "Interest is the cost of borrowing, so the rate decides what is paid each month and in total; the borrower can choose the rate directly, and the lender sets how long the loan lasts."
   ]
  },
  "hom-housing-s4.0.1": {
   "q": "What bathroom provision does a larger family need, and what is a hot-press used for?",
   "a": "More than one bathroom, and a hot-press (an airing cupboard for the hot water tank and linen) helps with laundry.",
   "d": [
-   "More than one bathroom, and a hot-press (a ventilated larder for dry food and tins) helps with meal storage.",
-   "One large bathroom with a separate toilet, and a hot-press (an airing cupboard for the hot water tank and linen) helps with laundry.",
-   "One large bathroom with a separate toilet, and a hot-press (a ventilated larder for dry food and tins) helps with meal storage."
+   "More than one bathroom, and a hot-press (a heated cabinet for keeping cooked meals warm) helps with meal serving.",
+   "One large family bathroom, and a hot-press (an airing cupboard for the hot water tank and linen) helps with laundry.",
+   "One large family bathroom, and a hot-press (a heated cabinet for keeping cooked meals warm) helps with meal serving."
   ]
  },
  "hom-housing-s4.0.3": {
   "q": "What should a family home be close to, and what does this cut for school-going children and working parents?",
   "a": "Schools, childcare, shops, parks and public transport, which cuts the time and cost of daily journeys.",
   "d": [
-   "Schools, childcare, shops, parks and public transport, which cuts the cost of heating and insurance.",
-   "Schools, childcare, cinemas, restaurants, nightclubs and motorways, which cuts the time and cost of daily journeys.",
-   "Schools, childcare, cinemas, restaurants, nightclubs and motorways, which cuts the cost of heating and insurance."
+   "Schools, childcare, shops, parks and public transport, which cuts noise and traffic outside the home.",
+   "Schools, childcare, shops, parks and public transport, which cuts the price of the home.",
+   "Schools, childcare, shops, parks and public transport, which cuts the rates and taxes paid on the home."
   ]
  },
  "hom-housing-s4.0.4": {
   "q": "What accommodation do single people usually need, where should it be, and what should it offer?",
   "a": "Smaller, affordable accommodation such as an apartment or bedsit, because they have one income; close to work, college or public transport, with privacy, security and space for study.",
   "d": [
-   "Smaller, affordable accommodation such as an apartment or bedsit, because they have one income; close to family and shops, with a garden, a garage and space for visitors.",
-   "Larger, family-sized accommodation such as a semi-detached house, because they plan to start a family; close to work, college or public transport, with a garden, a garage and space for visitors.",
-   "Larger, family-sized accommodation such as a semi-detached house, because they plan to start a family; close to family and shops, with privacy, security and space for study."
+   "Smaller, affordable accommodation such as an apartment or bedsit, because they have one income; close to family and shops, with privacy, security and space for study.",
+   "Smaller, affordable accommodation such as an apartment or bedsit, because they have one income; close to work, college or public transport, with a lift, a concierge and space for visitors.",
+   "Smaller, affordable accommodation such as an apartment or bedsit, because they have one income; close to family and shops, with a lift, a concierge and space for visitors."
   ]
  },
  "hom-housing-s4.0.b": {
   "q": "Why can a home that suits one household be unworkable for another, and what should an exam answer say about each requirement?",
   "a": "Each group needs its own mix of space, location, access and services, and an answer should say who each requirement serves and why.",
   "d": [
-   "Each group needs its own mix of space, location, access and services, and an answer should say which requirement costs most and how to pay for it.",
+   "Each group needs its own mix of space, location, access and services, and an answer should name each requirement and give a house type that has it.",
    "Each group needs its own mix of size, price, age and style, and an answer should say who each requirement serves and why.",
-   "Each group needs its own mix of size, price, age and style, and an answer should say which requirement costs most and how to pay for it."
+   "Each group needs its own mix of size, price, age and style, and an answer should name each requirement and give a house type that has it."
   ]
  },
  "hom-housing-s4.1.3": {
   "q": "What adaptations help a person with a hearing disability, and what helps a person with a sight disability?",
   "a": "For hearing, flashing lights linked to the doorbell and alarms; for sight, audible or tactile alarms and good lighting.",
   "d": [
-   "For hearing, flashing lights linked to the doorbell and alarms; for sight, flashing lights and brightly coloured walls.",
-   "For hearing, louder doorbells and audible alarms; for sight, audible or tactile alarms and good lighting.",
-   "For hearing, louder doorbells and audible alarms; for sight, flashing lights and brightly coloured walls."
+   "For hearing, flashing lights linked to the doorbell and alarms; for sight, tinted windows and dimmed lighting.",
+   "For hearing, a talking doorbell and voice alarms; for sight, audible or tactile alarms and good lighting.",
+   "For hearing, a talking doorbell and voice alarms; for sight, tinted windows and dimmed lighting."
   ]
  },
  "hom-housing-s4.1.b": {
   "q": "Why must the home itself be adapted for older people and people with disabilities?",
   "a": "Because stairs, steps and standard fittings can make an ordinary house unsafe or unusable.",
   "d": [
-   "Because stairs, steps and standard fittings can make an ordinary house expensive to heat or insure.",
-   "Because large gardens, long driveways and standard locks can make an ordinary house unsafe or unusable.",
-   "Because large gardens, long driveways and standard locks can make an ordinary house expensive to heat or insure."
+   "Because an ordinary house is usually too small for a wheelchair or a carer to live in.",
+   "Because planning rules require every home with an older occupant to be adapted.",
+   "Because lenders refuse mortgages on ordinary houses for older people or people with disabilities."
   ]
  },
  "hom-housing-s4.2.0": {
   "q": "What should emergency accommodation for homeless people be, and what should it provide?",
   "a": "Hostels or emergency bed and breakfast accommodation, ideally regular rather than a nightly queue for a bed, with washing and laundry facilities, safe storage and a communal space to reduce isolation.",
   "d": [
-   "Hostels or emergency bed and breakfast accommodation, ideally rotating nightly rather than a regular bed, with canteen meals, a curfew and private rooms with no communal areas.",
-   "Rent-assisted private flats or local authority housing, ideally regular rather than a nightly queue for a bed, with canteen meals, a curfew and private rooms with no communal areas.",
-   "Rent-assisted private flats or local authority housing, ideally rotating nightly rather than a regular bed, with washing and laundry facilities, safe storage and a communal space to reduce isolation."
+   "Hostels or emergency bed and breakfast accommodation, ideally regular rather than a nightly queue for a bed, with free meals, a strict curfew and a support worker on every floor.",
+   "Rent-assisted private flats or local authority housing, ideally regular rather than a nightly queue for a bed, with washing and laundry facilities, safe storage and a communal space to reduce isolation.",
+   "Rent-assisted private flats or local authority housing, ideally regular rather than a nightly queue for a bed, with free meals, a strict curfew and a support worker on every floor."
   ]
  },
  "hom-housing-s4.2.1": {
   "q": "After emergency shelter, what is the next step for homeless people, and where does it lead?",
   "a": "Rent-assisted private accommodation or local authority housing, and then a permanent home with support.",
   "d": [
-   "Rent-assisted private accommodation or local authority housing, and then private renting without support.",
-   "Hostels or emergency bed and breakfast accommodation, and then a permanent home with support.",
-   "Hostels or emergency bed and breakfast accommodation, and then private renting without support."
+   "Rent-assisted private accommodation or local authority housing, and then a mortgage to buy a home.",
+   "Temporary stays with family or friends, and then a permanent home with support.",
+   "Temporary stays with family or friends, and then a mortgage to buy a home."
   ]
  },
  "hom-housing-s4.2.2": {
   "q": "What sites exist for Travellers who live in mobile homes or caravans, and what do they provide?",
   "a": "Serviced halting sites, which have water and other services.",
   "d": [
-   "Serviced halting sites, which have a warden and emergency call alarms.",
-   "Sheltered housing sites, which have water and other services.",
-   "Sheltered housing sites, which have a warden and emergency call alarms."
+   "Serviced halting sites, which have a shop and a launderette on site.",
+   "Holiday caravan parks, which have water and other services.",
+   "Holiday caravan parks, which have a shop and a launderette on site."
   ]
  },
  "hom-housing-s4.2.b": {
   "q": "What do homeless people first need, and what is the aim after that?",
   "a": "Somewhere safe to stay tonight, and the aim is then a permanent home with support.",
   "d": [
-   "Somewhere safe to stay tonight, and the aim is then a long-term hostel place with support.",
-   "Help finding work and an income, and the aim is then a permanent home with support.",
-   "Help finding work and an income, and the aim is then a long-term hostel place with support."
+   "Somewhere safe to stay tonight, and the aim is then private rented accommodation without support.",
+   "A hot meal and a medical check-up, and the aim is then a permanent home with support.",
+   "A hot meal and a medical check-up, and the aim is then private rented accommodation without support."
   ]
  },
  "hom-housing-s4.3.0": {
@@ -192,9 +192,9 @@
   "q": "What do local authorities consider when allocating housing, and who is often given priority?",
   "a": "Household size, income, current accommodation, age and disability; families, people with disabilities and older people are often given priority.",
   "d": [
-   "Household size, income, current accommodation, age and disability; single people and young adults are often given priority.",
    "Employment history, credit rating, savings and place of work; families, people with disabilities and older people are often given priority.",
-   "Employment history, credit rating, savings and place of work; single people and young adults are often given priority."
+   "Mortgage approval, deposit saved, credit history and employment; families, people with disabilities and older people are often given priority.",
+   "Household size, mortgage approval, savings and place of work; families, people with disabilities and older people are often given priority."
   ]
  },
  "hom-housing-s4.3.2": {
@@ -202,26 +202,26 @@
   "a": "Approved housing bodies, which are non-profit voluntary organisations; the tenant's landlord is the approved housing body.",
   "d": [
    "Approved housing bodies, which are non-profit voluntary organisations; the tenant's landlord is the local authority.",
-   "Approved housing bodies, which are profit-making private companies; the tenant's landlord is the approved housing body.",
-   "Approved housing bodies, which are profit-making private companies; the tenant's landlord is the local authority."
+   "Credit unions, which are non-profit savings co-operatives; the tenant's landlord is the credit union.",
+   "Local authority housing departments, which are elected councils; the tenant's landlord is the local authority."
   ]
  },
  "hom-housing-s4.3.3": {
   "q": "How is co-operative housing built and run, and how may a local authority help?",
   "a": "A group of members pool the costs of the site, builder and solicitor and run it non-profit; the local authority may provide a low-cost site for members on its waiting list.",
   "d": [
-   "A group of members pool the costs of the site, builder and solicitor and run it non-profit; the local authority may provide a free site for any group of first-time buyers.",
-   "A private developer pays the costs of the site, builder and solicitor and sells at market price; the local authority may provide a low-cost site for members on its waiting list.",
-   "A private developer pays the costs of the site, builder and solicitor and sells at market price; the local authority may provide a free site for any group of first-time buyers."
+   "A group of members pool the costs of the site, builder and solicitor and run it non-profit; the local authority may pay the builder's and solicitor's costs in full.",
+   "A group of members form a company to build homes and sell them for profit; the local authority may provide a low-cost site for members on its waiting list.",
+   "A group of members form a company to build homes and sell them for profit; the local authority may pay the builder's and solicitor's costs in full."
   ]
  },
  "hom-housing-s4.3.5": {
   "q": "What is cost rental, and which households is it for?",
   "a": "Homes let at a rent based on cost rather than profit, for households above social housing income limits.",
   "d": [
-   "Homes let at a rent based on cost rather than profit, for households below social housing income limits.",
-   "Homes let at a subsidised rent set by the local authority, for households above social housing income limits.",
-   "Homes let at a subsidised rent set by the local authority, for households below social housing income limits."
+   "Homes let at a rent based on cost rather than profit, for households on the local authority waiting list.",
+   "Homes let at a rent based on the tenant's income, for households above social housing income limits.",
+   "Homes let at half the market rent, for households on the local authority waiting list."
   ]
  }
 }

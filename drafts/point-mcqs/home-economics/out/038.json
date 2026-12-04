@@ -3,18 +3,18 @@
   "q": "What do residents of unemployment black spots face locally, and what may they need to do to find work?",
   "a": "They face few local vacancies and may need to travel or move to find work.",
   "d": [
-   "They face few local vacancies and may need to wait for firms to open nearby.",
-   "They face many local vacancies and may need to travel or move to find work.",
-   "They face many local vacancies and may need to wait for firms to open nearby."
+   "They face few local vacancies and may need to wait for firms to reopen before they can find work.",
+   "They face few local vacancies and may need to accept lower pay from local employers to find work.",
+   "They face few local vacancies and may need to take up seasonal work in tourism to find work."
   ]
  },
  "hom-unemployment-poverty-s2.4.b": {
-  "q": "How do the barriers facing some groups relate to the general demand for labour, and how do the reasons differ between groups?",
+  "q": "How do the barriers facing some groups relate to the general demand for labour?",
   "a": "They face barriers in addition to the general level of demand for labour, and each group has its own typical reason for higher unemployment.",
   "d": [
-   "They face barriers in addition to the general level of demand for labour, and all groups share one main reason for higher unemployment.",
-   "They face barriers instead of the general level of demand for labour, and each group has its own typical reason for higher unemployment.",
-   "They face barriers instead of the general level of demand for labour, and all groups share one main reason for higher unemployment."
+   "They face barriers that vanish once the general level of demand for labour rises, and each group has its own typical reason for higher unemployment.",
+   "They face barriers in addition to the general level of demand for labour, and most come from their own reluctance to look for work.",
+   "They face barriers that come mainly from the general level of demand for labour, and a few groups have their own typical reason for higher unemployment."
   ]
  },
  "hom-vitamins-minerals-s1.4.3": {
@@ -30,18 +30,18 @@
   "q": "What are minerals, can the body make them, and what jobs do they do in the body?",
   "a": "Inorganic elements that the body cannot make, so they must come from food; they build body structures, regulate processes and form parts of enzymes and hormones.",
   "d": [
-   "Organic compounds that the liver makes slowly, so food tops them up; they build body structures, regulate processes and form parts of enzymes and hormones.",
-   "Organic compounds that the body cannot make, so they must come from food; they supply energy, store fat and form parts of vitamins and proteins.",
-   "Inorganic elements that the liver makes slowly, so food tops them up; they supply energy, store fat and form parts of vitamins and proteins."
+   "Organic compounds that the body cannot make, so they must come from food; they build body structures, regulate processes and form parts of enzymes and hormones.",
+   "Inorganic elements that the body cannot make, so they must come from food; they supply energy, store fat and form parts of vitamins and proteins.",
+   "Organic compounds that the body cannot make, so they must come from food; they supply energy, store fat and form parts of vitamins and proteins."
   ]
  },
  "hom-vitamins-minerals-s4.0.2": {
-  "q": "Does cooking destroy minerals, and why, and how can minerals still be lost?",
+  "q": "What happens to minerals when food is cooked, and why?",
   "a": "Minerals are not destroyed by cooking, because they are elements, but they can be lost in cooking water, for example when boiling vegetables in a lot of water.",
   "d": [
-   "Minerals are not destroyed by cooking, because they are elements, but they can be lost to the air, for example when roasting vegetables at a high heat.",
-   "Minerals are mostly destroyed by cooking, because they are sensitive to heat, but they can also be lost in cooking water, for example when boiling vegetables in a lot of water.",
-   "Minerals are mostly destroyed by cooking, because they are sensitive to heat, and they can also be lost to the air, for example when roasting vegetables at a high heat."
+   "Minerals are not destroyed by cooking, because they are elements, but they can be lost as steam, for example when steaming vegetables for a long time.",
+   "Minerals are destroyed by cooking, because heat breaks down their structure, but boiling vegetables in a lot of water preserves them.",
+   "Minerals are destroyed by cooking, because they are sensitive to heat, so they are lost most when frying vegetables at a high heat."
   ]
  },
  "hom-vitamins-minerals-s4.0.3": {
@@ -57,9 +57,9 @@
   "q": "What does phosphorus do, which foods supply it, and how common is deficiency?",
   "a": "Works with calcium to harden bones and teeth and forms part of ATP and cell membranes; found in milk, cheese, meat and nuts, and deficiency is rare.",
   "d": [
+   "Works with calcium to harden bones and teeth and forms part of ATP and cell membranes; found in bananas, potatoes, oranges and nuts, and deficiency is common.",
    "Works with vitamin C to harden bones and teeth and forms part of haemoglobin and myoglobin; found in milk, cheese, meat and nuts, and deficiency is rare.",
-   "Works with vitamin C to harden bones and teeth and forms part of ATP and cell membranes; found in milk, cheese, meat and nuts, and deficiency is common.",
-   "Works with calcium to harden bones and teeth and forms part of haemoglobin and myoglobin; found in milk, cheese, meat and nuts, and deficiency is common."
+   "Works with vitamin C to harden bones and teeth and forms part of haemoglobin and myoglobin; found in bananas, potatoes, oranges and nuts, and deficiency is common."
   ]
  },
  "hom-vitamins-minerals-s4.0.b": {
@@ -72,66 +72,66 @@
   ]
  },
  "hom-vitamins-minerals-s4.1.0": {
-  "q": "Which foods are the richest dietary sources of calcium, and why do they matter?",
+  "q": "Which dairy foods are the richest dietary sources of calcium?",
   "a": "Milk, cheese and yoghurt, so dairy foods matter for bone health.",
   "d": [
-   "Milk, cheese and cream, so dairy foods matter for bone health.",
-   "Milk, yoghurt and butter, so dairy foods matter for bone health.",
-   "Cheese, butter and cream, so dairy foods matter for bone health."
+   "Milk, cream and butter, so dairy foods matter for bone health.",
+   "Cheese, butter and ice cream, so dairy foods matter for bone health.",
+   "Yoghurt, cream and ice cream, so dairy foods matter for bone health."
   ]
  },
  "hom-vitamins-minerals-s4.1.2": {
   "q": "What does calcium work with in bones and teeth, and what do they form?",
   "a": "Calcium works with phosphorus to form mineral salts that give bones and teeth their hardness.",
   "d": [
-   "Calcium works with phosphorus to form protein fibres that give bones and teeth their flexibility.",
-   "Calcium works with magnesium to form mineral salts that give bones and teeth their hardness.",
-   "Calcium works with magnesium to form protein fibres that give bones and teeth their flexibility."
+   "Calcium works with sodium to form mineral salts that give bones and teeth their hardness.",
+   "Calcium works with phosphorus to form mineral salts that help bones and teeth absorb vitamin D.",
+   "Calcium works with sodium to form mineral salts that help bones and teeth absorb vitamin D."
   ]
  },
  "hom-vitamins-minerals-s4.1.b": {
   "q": "What else does calcium do besides building the skeleton, and why do some groups need more of it?",
   "a": "It also keeps blood, muscles and nerves working; bone is built in childhood and lost in later life, so some groups need more.",
   "d": [
-   "It also keeps skin, hair and eyes healthy; bone is built in childhood and lost in later life, so some groups need more.",
-   "It also keeps blood, muscles and nerves working; bone is lost in childhood and built in later life, so some groups need more.",
-   "It also keeps skin, hair and eyes healthy; bone is lost in childhood and built in later life, so some groups need more."
+   "It also keeps the lungs, liver and kidneys working; bone is built in childhood and lost in later life, so some groups need more.",
+   "It also keeps blood, muscles and nerves working; bone is built in teenage years and lost through illness, so some groups need more.",
+   "It also keeps the lungs, liver and kidneys working; bone is built in teenage years and lost through illness, so some groups need more."
   ]
  },
  "hom-vitamins-minerals-s4.2.2": {
   "q": "Iron is an essential part of which protein, and what does that protein do?",
   "a": "Haemoglobin, the red protein in red blood cells, which carries oxygen from the lungs around the body to all cells.",
   "d": [
-   "Haemoglobin, the red protein in red blood cells, which stores energy in the liver and releases it to all cells.",
    "Albumin, the pale protein in blood plasma, which carries oxygen from the lungs around the body to all cells.",
-   "Albumin, the pale protein in blood plasma, which stores energy in the liver and releases it to all cells."
+   "Haemoglobin, the red protein in red blood cells, which clots blood and seals wounds throughout the body.",
+   "Insulin, the protein hormone made in the pancreas, which moves sugar from the blood into all cells."
   ]
  },
  "hom-vitamins-minerals-s4.2.b": {
-  "q": "What is iron needed for, what follows from a shortage, and how does the form of iron matter?",
+  "q": "What is iron needed for, what follows from a shortage, and how do its forms differ?",
   "a": "It is needed to carry oxygen, so a shortage leaves the whole body short of energy; it comes in two forms, and the form decides how easily it is absorbed.",
   "d": [
-   "It is needed to carry oxygen, so a shortage leaves the whole body short of energy; it comes in one form, and vitamin D decides how easily it is absorbed.",
-   "It is needed to build bone, so a shortage leaves the whole body prone to fractures; it comes in two forms, and the form decides how easily it is absorbed.",
-   "It is needed to build bone, so a shortage leaves the whole body prone to fractures; it comes in one form, and vitamin D decides how easily it is absorbed."
+   "It is needed to clot blood, so a shortage leaves the whole body prone to bruising; it comes in two forms, and the form decides how easily it is absorbed.",
+   "It is needed to carry oxygen, so a shortage leaves the whole body short of energy; it comes in two forms, and the form decides how much is destroyed by cooking.",
+   "It is needed to clot blood, so a shortage leaves the whole body prone to bruising; it comes in two forms, and the form decides how much is destroyed by cooking."
   ]
  },
  "hom-vitamins-minerals-s4.3.2": {
-  "q": "What is special about the roles of iron, zinc and iodine, and which of them are set out in the blocks that follow?",
+  "q": "What is special about the roles of iron, zinc and iodine, and which two are set out in more detail in the blocks that follow?",
   "a": "Each plays a specific role that the other minerals cannot replace, and zinc and iodine are set out in the blocks that follow.",
   "d": [
-   "Each plays a specific role that the other minerals cannot replace, and zinc and fluoride are set out in the blocks that follow.",
-   "Each plays a shared role that the other minerals can also provide, and zinc and iodine are set out in the blocks that follow.",
-   "Each plays a shared role that the other minerals can also provide, and zinc and fluoride are set out in the blocks that follow."
+   "Each plays a specific role that the other minerals cannot replace, and iron and zinc are set out in the blocks that follow.",
+   "Each plays a specific role that is needed in large amounts, and zinc and iodine are set out in the blocks that follow.",
+   "Each plays a specific role that is needed in large amounts, and iron and iodine are set out in the blocks that follow."
   ]
  },
  "hom-vitamins-minerals-s4.3.b": {
   "q": "How much of the trace minerals does the body need, and how unique is each one's job?",
   "a": "They are needed in only tiny amounts, yet the body cannot do without them; each has a job that no other mineral can do.",
   "d": [
-   "They are needed in only tiny amounts, yet the body cannot do without them; each shares a job that other minerals can also do.",
-   "They are needed in large amounts, so the body stores plenty of them; each has a job that no other mineral can do.",
-   "They are needed in large amounts, so the body stores plenty of them; each shares a job that other minerals can also do."
+   "They are needed in only tiny amounts, so a shortage rarely matters; each has a job that no other mineral can do.",
+   "They are needed in only tiny amounts, yet the body cannot do without them; each shares its job with the major minerals.",
+   "They are needed in only tiny amounts, so a shortage rarely matters; each shares its job with the major minerals."
   ]
  },
  "hom-vitamins-minerals-s4.4.1": {
@@ -148,8 +148,8 @@
   "a": "It supports wound healing and a healthy immune system, because new cells must be made to repair the wound.",
   "d": [
    "It supports wound healing and a healthy immune system, because extra oxygen must be sent to the wound.",
-   "It supports blood clotting and strong bones, because new cells must be made to repair the wound.",
-   "It supports blood clotting and strong bones, because extra oxygen must be sent to the wound."
+   "It supports wound healing and a healthy immune system, because blood must clot quickly to seal the wound.",
+   "It supports wound healing and a healthy immune system, because extra calcium must be laid down around the wound."
   ]
  },
  "hom-vitamins-minerals-s4.4.3": {
@@ -184,8 +184,8 @@
   "a": "Goitre, a swelling of the thyroid gland in the neck, as the gland works harder to make more thyroxine.",
   "d": [
    "Goitre, a swelling of the thyroid gland in the neck, as the gland stores up unused thyroxine.",
-   "Oedema, a swelling of the tissues in the legs, as the gland works harder to make more thyroxine.",
-   "Oedema, a swelling of the tissues in the legs, as the gland stores up unused thyroxine."
+   "Goitre, a swelling of the thyroid gland in the neck, as the gland fills with iodine it cannot use.",
+   "Goitre, a swelling of the thyroid gland in the neck, as the gland is inflamed by infection."
   ]
  },
  "hom-vitamins-minerals-s4.5.b": {
@@ -207,12 +207,12 @@
   ]
  },
  "hom-vitamins-minerals-s4.6.2": {
-  "q": "What is potassium needed for in nerves and muscles, and what does a shortage cause?",
+  "q": "What is potassium needed for, and what does a shortage of it cause?",
   "a": "Potassium is needed to transmit nerve impulses and for muscle contraction, including the heartbeat, so a shortage causes cramps.",
   "d": [
-   "Potassium is needed to transmit nerve impulses and for muscle contraction, including the heartbeat, so a shortage causes anaemia.",
-   "Potassium is needed to build bone and for blood clotting, including at wounds, so a shortage causes cramps.",
-   "Potassium is needed to build bone and for blood clotting, including at wounds, so a shortage causes anaemia."
+   "Potassium is needed to build bone and teeth and for blood clotting, including at wounds, so a shortage causes rickets.",
+   "Potassium is needed to make haemoglobin and carry oxygen in the blood, including to muscles, so a shortage causes anaemia.",
+   "Potassium is needed to make thyroxine and control the rate of metabolism, including growth, so a shortage causes goitre."
   ]
  },
  "hom-vitamins-minerals-s4.6.3": {

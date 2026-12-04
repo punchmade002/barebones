@@ -12,9 +12,9 @@
   "q": "In clouds colder than 0 °C, how do supercooled droplets and ice crystals interact, and how does the precipitation end up at the ground?",
   "a": "Ice crystals grow at the droplets' expense as vapour is deposited on the crystals, then fall as snow that melts into rain below the freezing level.",
   "d": [
-   "Ice crystals grow at the droplets' expense as vapour is deposited on the crystals, then fall as snow that freezes into hail below the freezing level.",
-   "Droplets grow at the ice crystals' expense as vapour is deposited on the droplets, then fall as snow that melts into rain below the freezing level.",
-   "Droplets grow at the ice crystals' expense as vapour is deposited on the droplets, then fall as snow that freezes into hail below the freezing level."
+   "Droplets and ice crystals grow equally as vapour is deposited on both, then fall as snow that melts into rain below the freezing level.",
+   "Ice crystals grow at the droplets' expense as vapour is deposited on the crystals, then fall as hail that melts into rain below the freezing level.",
+   "Droplets grow at the ice crystals' expense as vapour condenses on the droplets, then fall as drizzle that freezes into sleet below the freezing level."
   ]
  },
  "geo-option-atmosphere-ocean-s3.24.1": {
@@ -30,9 +30,9 @@
   "q": "In clouds that are never cold enough for ice, how do the droplets grow?",
   "a": "By colliding with each other and merging into larger droplets.",
   "d": [
-   "By vapour being deposited on them as ice crystals.",
-   "By being carried repeatedly above the freezing level.",
-   "By ice crystals growing at their expense and then melting."
+   "By absorbing dust and sea salt particles from the air as they rise.",
+   "By being lifted repeatedly to colder air where vapour condenses on them.",
+   "By drawing in more water vapour as the surrounding air warms."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.0": {
@@ -40,8 +40,8 @@
   "a": "The ground is heated strongly, warming the air above it.",
   "d": [
    "The sea is heated strongly, evaporating water into the air above it.",
-   "The ground is cooled strongly, chilling the air above it.",
-   "The upper atmosphere is heated strongly, warming the air below it."
+   "Warm, moist air is forced up over high ground, cooling as it rises.",
+   "Cumulus clouds form, releasing latent heat into the air above them."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.1": {
@@ -54,7 +54,7 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.2": {
-  "q": "In convectional rainfall, what happens when the rising air cools to its limit, and which clouds form?",
+  "q": "In convectional rainfall, at what point does cloud form in the rising air, and which clouds form?",
   "a": "When it reaches dew point, cumulus and then cumulonimbus clouds form.",
   "d": [
    "When it reaches freezing point, cumulus and then cumulonimbus clouds form.",
@@ -67,8 +67,8 @@
   "a": "Heavy showers, often with thunder, usually in the afternoon, because that is when the ground is hottest.",
   "d": [
    "Heavy showers, often with thunder, usually at night, because that is when the air is most humid.",
-   "Steady drizzle, often with fog, usually in the afternoon, because that is when the ground is hottest.",
-   "Steady drizzle, often with fog, usually at night, because that is when the air is most humid."
+   "Steady drizzle, often with fog, usually at dawn, because that is when the air is coolest.",
+   "Long spells of steady rain, often with strong winds, usually in the evening, because that is when fronts arrive."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.4": {
@@ -76,8 +76,8 @@
   "a": "The equatorial belt every day, and Irish summer afternoons occasionally, especially inland.",
   "d": [
    "The equatorial belt every day, and Irish winter mornings occasionally, especially on west coasts.",
-   "The tropical savanna belt every summer, and Irish summer afternoons occasionally, especially inland.",
-   "The tropical savanna belt every summer, and Irish winter mornings occasionally, especially on west coasts."
+   "The mid-latitude westerly belt every day, and Irish summer afternoons occasionally, especially inland.",
+   "The polar regions every winter, and Irish spring mornings occasionally, especially on west coasts."
   ]
  },
  "geo-option-atmosphere-ocean-s3.27.b": {
@@ -85,44 +85,44 @@
   "a": "Air heated from below that rises; it is the daily rain of the equator.",
   "d": [
    "Air heated from below that rises; it is the daily rain of the mid-latitudes.",
-   "Air forced up over high ground; it is the daily rain of the equator.",
-   "Air forced up over high ground; it is the daily rain of the mid-latitudes."
+   "Air heated from below that rises; it is the daily rain of the hot deserts.",
+   "Warm air gliding over cold air; it is the daily rain of the equator."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.0": {
   "q": "What is the first step in the formation of relief rainfall?",
   "a": "Moist air from the sea is forced to rise over a mountain barrier.",
   "d": [
-   "Moist air from the sea is heated and rises over a warm plain.",
-   "Dry air from the land is forced to rise over a mountain barrier.",
-   "Dry air from the land is heated and rises over a warm plain."
+   "Moist air from the sea is forced to rise over a mass of cold air.",
+   "Moist air from the sea is heated by the ground and rises in a column.",
+   "Moist air from the sea is drawn in where two wind streams meet and rise."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.1": {
-  "q": "In relief rainfall, what happens to the rising air, and on which slope does the heavy rain fall?",
+  "q": "In relief rainfall, what happens to the rising air, and what rain does it give on which slope?",
   "a": "It cools, condenses and gives heavy rain on the windward slope, the side facing the wind.",
   "d": [
    "It cools, condenses and gives heavy rain on the leeward slope, the side sheltered from the wind.",
-   "It warms, evaporates and gives dry air on the windward slope, the side facing the wind.",
-   "It warms, evaporates and gives dry air on the leeward slope, the side sheltered from the wind."
+   "It cools, condenses and gives light drizzle on the windward slope, the side facing the wind.",
+   "It cools, condenses and gives light drizzle on the leeward slope, the side sheltered from the wind."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.2": {
   "q": "In relief rainfall, what happens to the air on the leeward side, and what results?",
   "a": "On the leeward side the air descends, is compressed and warms, so clouds evaporate and a rain shadow results.",
   "d": [
-   "On the leeward side the air descends, is compressed and warms, so clouds thicken and a second wet zone results.",
-   "On the leeward side the air rises, expands and cools, so clouds evaporate and a rain shadow results.",
-   "On the leeward side the air rises, expands and cools, so clouds thicken and a second wet zone results."
+   "On the leeward side the air rises, expands and cools, so clouds thicken and a second wet zone results.",
+   "On the leeward side the air descends, is compressed and cools, so clouds condense and heavy drizzle results.",
+   "On the leeward side the air stalls, is trapped and stays cool, so clouds linger and a fog belt results."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.4": {
-  "q": "Which type of rain do Ireland's west coast mountains receive, and what causes it?",
+  "q": "Which type of rain do Ireland's west coast mountains receive because of their height, and what causes it?",
   "a": "Relief rain, caused by moist air forced up over the mountains.",
   "d": [
-   "Convectional rain, caused by moist air heated and rising from the ground.",
-   "Convergence rain, caused by moist air streams meeting and rising together.",
-   "Rain shadow rain, caused by moist air sinking down the sheltered side."
+   "Convectional rain, caused by moist air heated by the ground and rising.",
+   "Convergence rain, caused by moist air streams meeting over the mountains.",
+   "Frontal rain, caused by warm and cold air masses meeting at a boundary."
   ]
  },
  "geo-option-atmosphere-ocean-s3.28.5": {
@@ -139,8 +139,8 @@
   "a": "Moist air forced up over mountains, leaving a wet windward side and a dry leeward side.",
   "d": [
    "Moist air forced up over mountains, leaving a dry windward side and a wet leeward side.",
-   "Moist air heated from below and rising, leaving a wet windward side and a dry leeward side.",
-   "Moist air heated from below and rising, leaving a dry windward side and a wet leeward side."
+   "Moist air forced up over mountains, leaving a wet windward side and an equally wet leeward side.",
+   "Moist air forced up over mountains, leaving a dry windward side and an equally dry leeward side."
   ]
  },
  "geo-option-atmosphere-ocean-s3.29.0": {
@@ -148,8 +148,8 @@
   "a": "At the warm front, warm tropical air rises over cold polar air, giving gentle ascent and long, steady rain.",
   "d": [
    "At the warm front, warm tropical air rises over cold polar air, giving sharp ascent and short, heavy showers.",
-   "At the warm front, cold polar air rises over warm tropical air, giving gentle ascent and long, steady rain.",
-   "At the warm front, cold polar air rises over warm tropical air, giving sharp ascent and short, heavy showers."
+   "At the warm front, warm tropical air rises over cold polar air, giving gentle ascent and brief, light drizzle.",
+   "At the warm front, warm tropical air rises over cold polar air, giving moderate ascent and heavy thundery downpours."
   ]
  },
  "geo-option-atmosphere-ocean-s3.29.1": {
@@ -167,34 +167,34 @@
   "d": [
    "Relief rain, from moist air rising over the western mountains.",
    "Convectional rain, from the ground heating on summer afternoons.",
-   "Convergence rain, from trade winds meeting along the ITCZ."
+   "Convergence rain, from Atlantic air streams meeting over the midlands."
   ]
  },
  "geo-option-atmosphere-ocean-s3.29.b": {
   "q": "Where does frontal rain fall, and how important is it in Ireland?",
   "a": "Where warm air meets cold air in a depression, a low-pressure system; it is Ireland's main source of rain.",
   "d": [
+   "Where warm air meets cold air in a depression, a low-pressure system; it is a minor source of rain in Ireland.",
    "Where warm air meets cold air in an anticyclone, a high-pressure system; it is Ireland's main source of rain.",
-   "Where air is heated from below in a depression, a low-pressure system; it is Ireland's main source of rain.",
-   "Where air is heated from below in an anticyclone, a high-pressure system; it is Ireland's main source of rain."
+   "Where warm air meets cold air in an anticyclone, a high-pressure system; it is a minor source of rain in Ireland."
   ]
  },
  "geo-option-atmosphere-ocean-s3.30.0": {
   "q": "What happens where air streams meet, and which trade wind example gives heavy rain?",
   "a": "Air streams meeting are forced to rise, as where the trade winds converge at the ITCZ.",
   "d": [
-   "Air streams meeting are forced to rise, as where the trade winds diverge at the subtropical highs.",
-   "Air streams meeting are forced to sink, as where the trade winds converge at the ITCZ.",
-   "Air streams meeting are forced to sink, as where the trade winds diverge at the subtropical highs."
+   "Air streams meeting are forced to rise, as where the trade winds converge at the subtropical highs.",
+   "Air streams meeting are forced to rise, as where the trade winds converge at the Tropic of Capricorn.",
+   "Air streams meeting are forced to rise, as where the trade winds converge at the polar front."
   ]
  },
  "geo-option-atmosphere-ocean-s3.31.0": {
   "q": "For the equatorial belt, give its latitudes, its rainfall pattern and the yearly total at Manaus, Brazil.",
   "a": "About 0-10°, rain all year, with Manaus in the central Amazon receiving about 2,300 mm a year.",
   "d": [
-   "About 10-20°, rain all year, with Manaus in the central Amazon receiving about 1,300 mm a year.",
+   "About 0-5°, rain all year, with Manaus in the central Amazon receiving about 1,300 mm a year.",
    "About 0-10°, rain in summer only, with Manaus in the central Amazon receiving about 1,300 mm a year.",
-   "About 10-20°, rain in summer only, with Manaus in the central Amazon receiving about 2,300 mm a year."
+   "About 0-5°, rain in summer only, with Manaus in the central Amazon receiving about 2,300 mm a year."
   ]
  },
  "geo-option-atmosphere-ocean-s3.31.1": {
@@ -210,9 +210,9 @@
   "q": "At what latitudes are the subtropical high-pressure belts, and why are they so dry?",
   "a": "About 20-30°, very low rainfall and hot deserts, from sinking, warming, stable air and clear skies.",
   "d": [
-   "About 40-50°, very low rainfall and hot deserts, from sinking, warming, stable air and clear skies.",
-   "About 20-30°, very low rainfall and hot deserts, from rising, cooling, unstable air and cloudy skies.",
-   "About 40-50°, very low rainfall and hot deserts, from rising, cooling, unstable air and cloudy skies."
+   "About 10-20°, very low rainfall and hot deserts, from sinking, warming, stable air and clear skies.",
+   "About 30-40°, very low rainfall and hot deserts, from sinking, warming, stable air and clear skies.",
+   "About 40-50°, very low rainfall and hot deserts, from sinking, warming, stable air and clear skies."
   ]
  },
  "geo-option-atmosphere-ocean-s3.31.3": {

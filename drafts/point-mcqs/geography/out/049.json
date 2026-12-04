@@ -3,45 +3,45 @@
   "q": "What happens to the river bed below the Aswan High Dam, and why?",
   "a": "It is scoured, because the clear water has spare energy to erode.",
   "d": [
-   "It is scoured, because the silt-laden water has spare energy to erode.",
-   "It is built up, because the clear water has little energy to carry load.",
-   "It is built up, because the silt-laden water has little energy to carry load."
+   "It is built up, because the slowed water drops its load there.",
+   "It is unchanged, because the dam's water has no energy to erode or deposit.",
+   "It is scoured, because the sediment-rich water has extra abrasive power."
   ]
  },
  "geo-rivers-s4.13.0": {
   "q": "What do embankments and levees do to the river, and what problem does this create over time?",
   "a": "They confine flow to the channel, so deposition raises the bed and the banks must be raised again.",
   "d": [
-   "They confine flow to the channel, so erosion deepens the bed and the banks must be raised again.",
-   "They confine flow to the channel, so deposition raises the bed and the floodplain is enriched with silt.",
-   "They confine flow to the channel, so erosion deepens the bed and the floodplain is enriched with silt."
+   "They speed up flow in the channel, so erosion deepens the bed and the banks must be strengthened.",
+   "They slow flow in the channel, so deposition raises the floodplain and the river must be dredged.",
+   "They divert flow away from the channel, so erosion widens the valley and the banks must be moved back."
   ]
  },
  "geo-rivers-s4.13.1": {
   "q": "What are the drawbacks of embankments and levees for the floodplain and when they fail?",
   "a": "The floodplain gets no silt, and failure gives sudden, severe floods.",
   "d": [
-   "The floodplain gets no silt, and failure gives slow, minor floods.",
-   "The floodplain gets extra silt, and failure gives sudden, severe floods.",
-   "The floodplain gets extra silt, and failure gives slow, minor floods."
+   "The floodplain loses its wetlands, and failure gives sudden, severe floods.",
+   "The floodplain gets no silt, and failure gives slow, widespread floods.",
+   "The floodplain loses its wetlands, and failure gives slow, widespread floods."
   ]
  },
  "geo-rivers-s4.13.3": {
   "q": "How do dams and reservoirs work as hard engineering flood control?",
   "a": "They hold floodwater back by storing it in a reservoir.",
   "d": [
-   "They protect towns with flood walls and removable barriers.",
-   "They confine floodwater to the channel with raised banks.",
-   "They carry floodwater away by deepening the channel."
+   "They hold floodwater back by storing it in a washland on the floodplain.",
+   "They carry floodwater away by releasing it from a reservoir straight into the sea.",
+   "They hold floodwater back by storing it in the soil of an upstream forest."
   ]
  },
  "geo-rivers-s4.13.4": {
   "q": "What does dredging and deepening a channel do, and what is the downside?",
   "a": "It increases channel capacity, but the flow is faster and downstream flooding can increase.",
   "d": [
-   "It increases channel capacity, but the flow is faster and downstream flooding can decrease.",
-   "It increases channel capacity, but the flow is slower and downstream flooding can increase.",
-   "It increases channel capacity, but the flow is slower and downstream flooding can decrease."
+   "It increases channel capacity, but the flow is slower and sediment quickly refills the channel.",
+   "It increases channel capacity, but the flow is faster and upstream flooding can increase.",
+   "It increases channel capacity, but the flow is slower and upstream flooding can increase."
   ]
  },
  "geo-rivers-s4.14.4": {
@@ -66,54 +66,54 @@
   "q": "What do Mississippi levees do to flood silt reaching the delta, and what does this contribute to?",
   "a": "They stop flood silt reaching the delta, which contributes to the loss of Louisiana's coastal wetlands.",
   "d": [
-   "They stop flood silt reaching the delta, which contributes to the growth of Louisiana's coastal wetlands.",
-   "They increase flood silt reaching the delta, which contributes to the loss of Louisiana's coastal wetlands.",
-   "They increase flood silt reaching the delta, which contributes to the growth of Louisiana's coastal wetlands."
+   "They increase flood silt reaching the delta, which contributes to the growth of Louisiana's coastal wetlands.",
+   "They hold flood silt on the upper floodplain, which contributes to the growth of the upper Mississippi's wetlands.",
+   "They carry flood silt faster to the delta, which contributes to the loss of Louisiana's coastal wetlands."
   ]
  },
  "geo-rocks-weathering-s1.0.1": {
   "q": "Which set of forces destroys rock at the earth's surface, and through which processes?",
   "a": "Exogenic (external) forces, through weathering and erosion.",
   "d": [
-   "Exogenic (external) forces, through deposition and lithification.",
-   "Endogenic (internal) forces, through weathering and erosion.",
-   "Endogenic (internal) forces, through deposition and lithification."
+   "Metamorphic forces, through heat and pressure.",
+   "Tectonic forces, through folding and faulting.",
+   "Volcanic forces, through eruption and lava flow."
   ]
  },
  "geo-rocks-weathering-s1.3.0": {
   "q": "How does cooling rate affect crystal size in igneous rock, and why?",
   "a": "Slow cooling gives large crystals because they have time to grow, and fast cooling gives small ones.",
   "d": [
-   "Slow cooling gives large crystals because they form under more pressure, and fast cooling gives small ones.",
-   "Fast cooling gives large crystals because they have time to grow, and slow cooling gives small ones.",
-   "Fast cooling gives large crystals because they form under more pressure, and slow cooling gives small ones."
+   "Fast cooling gives large crystals because the minerals are squeezed together under pressure, and slow cooling gives small ones.",
+   "Slow cooling gives small crystals because the minerals separate out before they can join up, and fast cooling gives large ones.",
+   "Slow cooling gives large crystals because the rock is under more pressure deep down, and fast cooling gives small ones."
   ]
  },
  "geo-rocks-weathering-s1.3.1": {
-  "q": "What is plutonic (intrusive) igneous rock, and how large are its crystals?",
+  "q": "What is plutonic igneous rock, and how large are its crystals?",
   "a": "Igneous rock that cools slowly deep in the crust, so its crystals are large.",
   "d": [
-   "Igneous rock that cools slowly at the surface, so its crystals are small.",
-   "Igneous rock that cools quickly deep in the crust, so its crystals are small.",
-   "Igneous rock that cools quickly at the surface, so its crystals are large."
+   "Igneous rock that cools quickly at the surface, so its crystals are small.",
+   "Igneous rock that cools slowly at the surface in thick lava flows, so its crystals are large.",
+   "Igneous rock that cools quickly deep in the crust, so its crystals are small."
   ]
  },
  "geo-rocks-weathering-s1.3.2": {
-  "q": "What is volcanic (extrusive) igneous rock, and how large are its crystals?",
+  "q": "What is volcanic igneous rock, and how large are its crystals?",
   "a": "Lava that cools quickly at the surface, so its crystals are small.",
   "d": [
-   "Magma that cools quickly deep in the crust, so its crystals are large.",
+   "Magma that cools slowly deep in the crust, so its crystals are large.",
    "Lava that cools slowly at the surface, so its crystals are large.",
-   "Magma that cools slowly deep in the crust, so its crystals are small."
+   "Magma that cools quickly deep in the crust, so its crystals are small."
   ]
  },
  "geo-rocks-weathering-s1.4.0": {
-  "q": "Which crystals make up granite, and what does their visible size show about how the magma cooled?",
+  "q": "Which crystals make up granite, and what does their size show about how the magma cooled?",
   "a": "Quartz, feldspar and mica, large enough to see because the magma cooled slowly.",
   "d": [
-   "Quartz, feldspar and mica, too small to see because the magma cooled quickly.",
-   "Quartz, calcite and clay, large enough to see because the magma cooled slowly.",
-   "Quartz, calcite and clay, too small to see because the magma cooled quickly."
+   "Quartz, feldspar and mica, small enough to need a microscope because the magma cooled quickly.",
+   "Quartz, calcite and mica, large enough to see because the magma cooled slowly.",
+   "Quartz, calcite and mica, small enough to need a microscope because the magma cooled quickly."
   ]
  },
  "geo-rocks-weathering-s1.5.0": {
@@ -139,7 +139,7 @@
   "a": "Horizontal surfaces separating one layer from the next.",
   "d": [
    "Vertical cracks that cut through the layers.",
-   "Horizontal cracks that cut through the layers.",
+   "Horizontal bands of fossils within each layer.",
    "Vertical surfaces separating one layer from the next."
   ]
  },
@@ -147,9 +147,9 @@
   "q": "What are clastic sedimentary rocks made of, and which rocks form from which material?",
   "a": "Broken fragments: sandstone from sand, and shale from mud and clay.",
   "d": [
-   "Broken fragments: sandstone from mud and clay, and shale from sand.",
-   "Remains of living things: sandstone from sand, and shale from mud and clay.",
-   "Remains of living things: sandstone from mud and clay, and shale from sand."
+   "Broken fragments: sandstone from sand, and shale from the shells and skeletons of sea creatures.",
+   "Broken fragments: sandstone from sand, and shale from compressed plant remains.",
+   "Broken fragments: sandstone from sand, and shale from volcanic ash."
   ]
  },
  "geo-rocks-weathering-s1.8.1": {
@@ -157,8 +157,8 @@
   "a": "Remains of living things: limestone from the shells and skeletons of sea creatures, and coal from plant remains that accumulated in swamps.",
   "d": [
    "Remains of living things: limestone from plant remains that accumulated in swamps, and coal from the shells and skeletons of sea creatures.",
-   "Minerals that came out of solution: limestone from the shells and skeletons of sea creatures, and coal from plant remains that accumulated in swamps.",
-   "Minerals that came out of solution: limestone from plant remains that accumulated in swamps, and coal from the shells and skeletons of sea creatures."
+   "Remains of living things: limestone from fish bones that settled in lakes, and coal from algae that settled on the deep sea floor.",
+   "Remains of living things: limestone from algae that settled on the deep sea floor, and coal from fish bones that settled in lakes."
   ]
  },
  "geo-rocks-weathering-s1.9.0": {
@@ -180,21 +180,21 @@
   ]
  },
  "geo-rocks-weathering-s1.12.0": {
-  "q": "What does limestone become when metamorphosed, and what colour and quarry location does Connemara marble have?",
+  "q": "What does limestone become when metamorphosed, and what colour and quarry location does Ireland's best-known marble have?",
   "a": "Limestone becomes marble; Connemara marble is green and is quarried in Connemara, Co. Galway.",
   "d": [
-   "Limestone becomes marble; Connemara marble is white and is quarried on Valentia Island, Co. Kerry.",
-   "Limestone becomes quartzite; Connemara marble is green and is quarried on Valentia Island, Co. Kerry.",
-   "Limestone becomes quartzite; Connemara marble is white and is quarried in Connemara, Co. Galway."
+   "Limestone becomes marble; Connemara marble is white and is quarried in Connemara, Co. Galway.",
+   "Limestone becomes marble; Connemara marble is black and is quarried in Connemara, Co. Galway.",
+   "Limestone becomes marble; Connemara marble is pink and is quarried in Connemara, Co. Galway."
   ]
  },
  "geo-rocks-weathering-s1.12.1": {
   "q": "Which rock becomes quartzite, and what type of rock is the parent of quartzite?",
   "a": "Sandstone becomes quartzite, so the parent of quartzite is a sedimentary rock.",
   "d": [
-   "Sandstone becomes quartzite, so the parent of quartzite is an igneous rock.",
-   "Limestone becomes quartzite, so the parent of quartzite is a sedimentary rock.",
-   "Limestone becomes quartzite, so the parent of quartzite is an igneous rock."
+   "Granite becomes quartzite, so the parent of quartzite is an igneous rock.",
+   "Basalt becomes quartzite, so the parent of quartzite is an igneous rock.",
+   "Slate becomes quartzite, so the parent of quartzite is a metamorphic rock."
   ]
  },
  "geo-rocks-weathering-s1.12.2": {
@@ -211,17 +211,17 @@
   "a": "Speckled, with large interlocking crystals, because it cooled slowly underground.",
   "d": [
    "Dark and fine-grained, because it cooled quickly at the surface.",
-   "Speckled, with large interlocking crystals, because it cooled quickly at the surface.",
-   "Dark and fine-grained, because it cooled slowly underground."
+   "Smooth and glassy, with no visible crystals, because it cooled almost instantly at the surface.",
+   "Banded, with crystals in wavy layers, because heat and pressure squeezed it underground."
   ]
  },
  "geo-rocks-weathering-s1.15.1": {
   "q": "What does basalt look like and why, and what may it form at the Giant's Causeway?",
   "a": "Dark and fine-grained because it cooled quickly; it may form columns, as at the Giant's Causeway.",
   "d": [
-   "Dark and fine-grained because it cooled slowly; it may form layered beds, as at the Giant's Causeway.",
-   "Speckled with large crystals because it cooled quickly; it may form layered beds, as at the Giant's Causeway.",
-   "Speckled with large crystals because it cooled slowly; it may form columns, as at the Giant's Causeway."
+   "Dark and fine-grained because it cooled quickly; it may form rounded domes, as at the Giant's Causeway.",
+   "Speckled with large crystals because it cooled slowly; it may form columns, as at the Giant's Causeway.",
+   "Speckled with large crystals because it cooled slowly; it may form rounded domes, as at the Giant's Causeway."
   ]
  }
 }

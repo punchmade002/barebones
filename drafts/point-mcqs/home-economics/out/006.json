@@ -3,180 +3,180 @@
   "q": "How does a household on a tight budget respond to its income limit when shopping?",
   "a": "It compares unit prices, buys own-brand and bulk items, and delays non-essential purchases.",
   "d": [
-   "It compares unit prices, buys branded and small-pack items, and buys non-essential items on credit.",
-   "It compares brand names, buys own-brand and bulk items, and buys non-essential items on credit.",
-   "It compares brand names, buys branded and small-pack items, and delays non-essential purchases."
+   "It compares loyalty-card points, buys branded and small-pack items, and delays non-essential purchases.",
+   "It compares unit prices, buys branded and small-pack items, and brings forward non-essential purchases ahead of price rises.",
+   "It compares loyalty-card points, buys own-brand and bulk items, and brings forward non-essential purchases ahead of price rises."
   ]
  },
  "hom-consumer-rights-s1.0.1": {
   "q": "What is disposable income, and what does it decide?",
   "a": "Money left after tax and essential bills, deciding how much is free for discretionary spending such as eating out.",
   "d": [
-   "Money left after tax and essential bills, deciding how much must go on essential spending such as heating.",
-   "Money left after tax only, deciding how much is free for discretionary spending such as eating out.",
-   "Money left after tax only, deciding how much must go on essential spending such as heating."
+   "Total household income before tax is taken, deciding how much a household can afford in mortgage repayments.",
+   "Money left after tax and savings, deciding how much is free for essential spending such as heating.",
+   "Money received from benefits and allowances, deciding how much a household can claim in state support."
   ]
  },
  "hom-consumer-rights-s1.0.2": {
   "q": "How do households typically change what they buy when income rises, and when it falls?",
   "a": "When income rises they trade up to branded or higher-quality goods; when it falls they trade down to cheaper alternatives.",
   "d": [
-   "When income rises they trade up to branded or higher-quality goods; when it falls they cut essentials before luxuries.",
-   "When income rises they trade down to own-brand goods; when it falls they trade down to cheaper alternatives.",
-   "When income rises they trade down to own-brand goods; when it falls they cut essentials before luxuries."
+   "When income rises they trade up to branded or higher-quality goods; when it falls they keep buying the same goods and use savings.",
+   "When income rises they keep buying the same goods in larger quantities; when it falls they trade down to cheaper alternatives.",
+   "When income rises they keep buying the same goods in larger quantities; when it falls they keep buying the same goods and use savings."
   ]
  },
  "hom-consumer-rights-s1.0.3": {
   "q": "In what order are essential needs and luxury wants bought, and which are cut first when income falls?",
   "a": "Essentials such as food, heating and shelter are bought first, and luxury wants are the first to be cut when income falls.",
   "d": [
-   "Essentials such as food, heating and shelter are bought first, and the cheapest essentials are the first to be cut when income falls.",
-   "Luxury wants such as eating out are bought first, and luxury wants are the first to be cut when income falls.",
-   "Luxury wants such as eating out are bought first, and the cheapest essentials are the first to be cut when income falls."
+   "Essentials such as food, heating and shelter are bought first, and heating bills are the first to be cut when income falls.",
+   "Essentials such as food, heating and shelter are bought first, and food spending is the first to be cut when income falls.",
+   "Essentials such as food, heating and shelter are bought first, and the household's savings are the first to be cut when income falls."
   ]
  },
  "hom-consumer-rights-s1.0.4": {
   "q": "What guides a needs-based decision, and what is a wants-based decision more open to?",
   "a": "A needs-based decision is guided by necessity and income; a wants-based decision is more open to advertising and impulse buying.",
   "d": [
-   "A needs-based decision is guided by necessity and income; a wants-based decision is more open to unit-price comparison and budgeting.",
-   "A needs-based decision is guided by brand loyalty and peer trends; a wants-based decision is more open to advertising and impulse buying.",
-   "A needs-based decision is guided by brand loyalty and peer trends; a wants-based decision is more open to unit-price comparison and budgeting."
+   "A needs-based decision is guided by necessity and income; a wants-based decision is more open to product reviews and price comparison websites.",
+   "A needs-based decision is guided by necessity and available time; a wants-based decision is more open to advertising and impulse buying.",
+   "A needs-based decision is guided by necessity and available time; a wants-based decision is more open to product reviews and price comparison websites."
   ]
  },
  "hom-consumer-rights-s1.0.5": {
   "q": "How can credit and easy-pay arrangements affect spending, and how does the debt they create affect later choice?",
   "a": "They allow spending above current income, and the debt reduces future choice because part of later income is already committed.",
   "d": [
-   "They allow spending above current income, and the debt increases future choice because the goods are already owned.",
-   "They limit spending to current savings, and the debt reduces future choice because part of later income is already committed.",
-   "They limit spending to current savings, and the debt increases future choice because the goods are already owned."
+   "They allow spending above current income, and the debt reduces future choice because goods bought on credit lose their value quickly.",
+   "They allow spending above current income, and the debt reduces future choice because the lender decides which goods the household buys next.",
+   "They allow spending above current income, and the debt reduces future choice because a poor credit rating makes shops refuse to sell to the household."
   ]
  },
  "hom-consumer-rights-s1.0.b": {
   "q": "What does every purchase start with, and what does income decide besides setting the limit?",
   "a": "How much a household can spend; income sets the limit and also decides whether it buys needs or merely wants.",
   "d": [
-   "How much a household can spend; income sets the limit and also decides whether it shops in-store or online.",
-   "What a household needs most; income sets the limit and also decides whether it buys needs or merely wants.",
-   "What a household needs most; income sets the limit and also decides whether it shops in-store or online."
+   "How much a household can spend; income sets the limit and also decides how often it shops at discount stores.",
+   "Which product a household prefers; income sets the limit and also decides whether it buys needs or merely wants.",
+   "Which product a household prefers; income sets the limit and also decides how often it shops at discount stores."
   ]
  },
  "hom-consumer-rights-s1.1.0": {
   "q": "Which four things make up values and lifestyle, as factors that influence what is bought?",
   "a": "Health, convenience, ethical concerns, and cultural or religious practice.",
   "d": [
-   "Health, convenience, peer pressure, and family size.",
-   "Diets, price, ethical concerns, and cultural or religious practice.",
-   "Diets, price, peer pressure, and family size."
+   "Special diets, price, ethical concerns, and peer influence from friends.",
+   "Health, price, advertising exposure, and peer influence from friends.",
+   "Special diets, convenience, advertising exposure, and cultural or religious practice."
   ]
  },
  "hom-consumer-rights-s1.1.1": {
-  "q": "How does household composition affect choice, and what decides which goods are suitable?",
+  "q": "How does household composition affect choice, and which features of a household decide which goods are suitable?",
   "a": "It narrows choice, as family size, life-cycle stage and special diets such as coeliac or an allergy decide which goods suit.",
   "d": [
-   "It narrows choice, as income level, brand loyalty, peer pressure, advertising exposure and trends decide which goods suit.",
-   "It widens choice, as family size, life-cycle stage and special diets such as coeliac or an allergy decide which goods suit.",
-   "It widens choice, as income level, brand loyalty, peer pressure, advertising exposure and trends decide which goods suit."
+   "It narrows choice, as household income, savings level and credit rating decide which goods suit.",
+   "It narrows choice, as the home's size, location and number of nearby shops decide which goods suit.",
+   "It narrows choice, as the household's brand loyalty, favourite shops and past purchases decide which goods suit."
   ]
  },
  "hom-consumer-rights-s1.1.2": {
-  "q": "What do busy households turn to under time pressure, and why?",
+  "q": "What are busy households pushed towards when shopping and eating, and why?",
   "a": "Convenience foods, takeaway meals and online shopping, because these save time.",
   "d": [
-   "Convenience foods, takeaway meals and online shopping, because these cost less.",
-   "Own-brand goods, bulk buying and local shops, because these save time.",
-   "Own-brand goods, bulk buying and local shops, because these cost less."
+   "Own-brand goods, bulk buying and weekly meal plans, because these keep the weekly food bill down.",
+   "Fresh local produce, home baking and market shopping, because these give better quality and taste.",
+   "Convenience foods, takeaway meals and online shopping, because these reduce food waste."
   ]
  },
  "hom-consumer-rights-s1.1.3": {
   "q": "Which four sources of outside influence from other people affect what a consumer chooses?",
   "a": "Word of mouth, sales staff, peers and current trends.",
   "d": [
-   "Word of mouth, sales staff, own-brand labels and disposable income.",
-   "Credit offers, life-cycle stage, peers and current trends.",
-   "Credit offers, life-cycle stage, own-brand labels and disposable income."
+   "Celebrity endorsers, shop owners, peers and neighbours' purchases.",
+   "Word of mouth, shop owners, food bloggers and neighbours' purchases.",
+   "Celebrity endorsers, sales staff, food bloggers and current trends."
   ]
  },
  "hom-consumer-rights-s1.1.5": {
   "q": "Which modern factor linked to a product or its packaging do some consumers weigh when choosing?",
   "a": "The environmental impact of the product or its packaging.",
   "d": [
-   "The delivery cost of the product or its packaging.",
-   "The advertising cost of the product or its packaging.",
-   "The retailer's profit margin on the product or its packaging."
+   "The nutritional labelling of the product or its packaging.",
+   "The country of origin of the product or its packaging.",
+   "The size and shape of the product or its packaging."
   ]
  },
  "hom-consumer-rights-s1.1.6": {
   "q": "What is impulse buying, what triggers it, and what causes it?",
   "a": "An unplanned purchase triggered by a display, an offer or a checkout item, caused by advertising, values and income working together.",
   "d": [
-   "An unplanned purchase triggered by a shopping list, a receipt or a loyalty card, caused by income acting on its own.",
-   "A planned purchase triggered by a display, an offer or a checkout item, caused by income acting on its own.",
-   "A planned purchase triggered by a shopping list, a receipt or a loyalty card, caused by advertising, values and income working together."
+   "An unplanned purchase triggered by a display, an offer or a checkout item, caused by price acting on its own.",
+   "An unplanned purchase triggered by a friend's comment, a review or a recommendation, caused by advertising, values and income working together.",
+   "An unplanned purchase triggered by a friend's comment, a review or a recommendation, caused by price acting on its own."
   ]
  },
  "hom-consumer-rights-s1.1.b": {
   "q": "Beyond money, what do choices reflect, and what do buyers do for a large purchase such as a washing machine?",
   "a": "Who the buyer is, who influences them and what the product offers; buyers weigh several of these together.",
   "d": [
-   "Who the buyer is, who influences them and what the product offers; buyers focus on the single most important one.",
-   "Where the buyer lives, how often they shop and what the shop charges; buyers weigh several of these together.",
-   "Where the buyer lives, how often they shop and what the shop charges; buyers focus on the single most important one."
+   "Who the buyer is, who influences them and what the product offers; buyers rank them and choose by the single most important one.",
+   "Where the buyer lives, how often they shop and which shops are nearby; buyers weigh several of these together.",
+   "Where the buyer lives, how often they shop and which shops are nearby; buyers rank them and choose by the single most important one."
   ]
  },
  "hom-consumer-rights-s1.2.0": {
   "q": "What is a brand, and what does it do for a product?",
   "a": "A name, logo or design that identifies a manufacturer's product and distinguishes it from competing goods.",
   "d": [
-   "A name, logo or design that identifies a retailer's product and guarantees it costs less than competing goods.",
-   "A barcode, label or price tag that identifies a manufacturer's product and guarantees it costs less than competing goods.",
-   "A barcode, label or price tag that identifies a retailer's product and distinguishes it from competing goods."
+   "A name, logo or design that identifies a retailer's product and separates it from competing shops.",
+   "A slogan, jingle or advert that identifies a manufacturer's product and distinguishes it from competing goods.",
+   "A slogan, jingle or advert that identifies a retailer's product and separates it from competing shops."
   ]
  },
  "hom-consumer-rights-s1.2.1": {
   "q": "Who makes branded goods, how are they usually advertised, and how does their price compare with equivalent goods?",
   "a": "Made by a manufacturer and usually advertised nationally, so they tend to cost more than equivalent goods.",
   "d": [
-   "Made by a manufacturer and usually advertised in store only, so they tend to cost less than equivalent goods.",
-   "Made by a retailer and usually advertised nationally, so they tend to cost less than equivalent goods.",
-   "Made by a retailer and usually advertised in store only, so they tend to cost more than equivalent goods."
+   "Made by a retailer and usually advertised in store, so they tend to cost less than equivalent goods.",
+   "Made by a manufacturer and usually sold mainly through one chain, so they tend to cost less than equivalent goods.",
+   "Made by a wholesaler and usually advertised through trade magazines, so they tend to cost less than equivalent goods."
   ]
  },
  "hom-consumer-rights-s1.2.2": {
   "q": "Under whose name are own-brand goods sold, and why are they often cheaper?",
   "a": "The retailer's own name; they are often cheaper because the retailer avoids the cost of national advertising.",
   "d": [
-   "The retailer's own name; they are often cheaper because the retailer avoids the cost of storing stock.",
-   "The manufacturer's name; they are often cheaper because the retailer avoids the cost of national advertising.",
-   "The manufacturer's name; they are often cheaper because the retailer avoids the cost of storing stock."
+   "The retailer's own name; they are often cheaper because the retailer uses cheaper packaging and labels.",
+   "The wholesaler's name; they are often cheaper because the retailer avoids the cost of national advertising.",
+   "The wholesaler's name; they are often cheaper because the retailer uses cheaper packaging and labels."
   ]
  },
  "hom-consumer-rights-s1.2.3": {
   "q": "What is brand loyalty, and what does it save the shopper?",
   "a": "Habitual repeat buying of one brand, which saves the shopper the effort of comparing alternatives.",
   "d": [
-   "Habitual repeat buying of one brand, which guarantees the shopper a lower price.",
-   "Buying only own-brand goods from one retailer, which saves the shopper the effort of comparing alternatives.",
-   "Buying only own-brand goods from one retailer, which guarantees the shopper a lower price."
+   "Habitual repeat buying of one brand, which earns the shopper a discount on every future purchase.",
+   "Buying one retailer's own-brand goods each week, which saves the shopper the effort of comparing alternatives.",
+   "Buying one retailer's own-brand goods each week, which earns the shopper a discount on every future purchase."
   ]
  },
  "hom-consumer-rights-s1.2.b": {
   "q": "How do shoppers often choose, what are the two main kinds of product on the shelf, and how do they differ?",
   "a": "By name rather than comparing every product; the two kinds, brands and own-brand goods, differ in price and in how they are promoted.",
   "d": [
-   "By name rather than comparing every product; the two kinds, brands and imported goods, differ in quality and in where they are sold.",
-   "By comparing unit prices of every product; the two kinds, brands and own-brand goods, differ in quality and in where they are sold.",
-   "By comparing unit prices of every product; the two kinds, brands and imported goods, differ in price and in how they are promoted."
+   "By name rather than comparing every product; the two kinds, brands and own-brand goods, differ in quality and in where they are sold.",
+   "By staff advice rather than comparing every product; the two kinds, brands and own-brand goods, differ in price and in how they are promoted.",
+   "By staff advice rather than comparing every product; the two kinds, brands and own-brand goods, differ in quality and in where they are sold."
   ]
  },
  "hom-consumer-rights-s1.3.0": {
   "q": "What does advertising do for new products, and what does it build in consumers?",
   "a": "It makes people aware of new products and builds brand loyalty, so consumers ask for the product by name.",
   "d": [
-   "It makes people aware of new products and builds price sensitivity, so consumers compare unit prices before buying.",
-   "It lowers the price of new products and builds brand loyalty, so consumers ask for the product by name.",
-   "It lowers the price of new products and builds price sensitivity, so consumers compare unit prices before buying."
+   "It makes people aware of new products and builds shop loyalty, so that consumers return to the same retailer for every purchase.",
+   "It makes people aware of new products and builds price awareness, so that consumers compare the cost of rival brands.",
+   "It makes people aware of new products and builds seasonal demand, so that consumers buy the product in the same month each year."
   ]
  },
  "hom-consumer-rights-s1.3.1": {
@@ -192,36 +192,36 @@
   "q": "Which media does advertising use?",
   "a": "Television, radio, print, outdoor billboards, websites, social media, and sponsorship of sport and events.",
   "d": [
-   "Television, radio, print, guarantee cards, bank statements, delivery notes, and exchange slips at the till.",
-   "Television, radio, shop receipts, outdoor billboards, websites, social media, and exchange slips at the till.",
-   "Television, radio, shop receipts, guarantee cards, bank statements, delivery notes, and sponsorship of sport and events."
+   "Television, radio, shelf displays, store layout, websites, social media, and sponsorship of sport and events.",
+   "Television, radio, print, store layout, websites, social media, and checkout offer displays.",
+   "Television, radio, shelf displays, outdoor billboards, websites, social media, and checkout offer displays."
   ]
  },
  "hom-consumer-rights-s1.3.3": {
   "q": "What does celebrity endorsement do for a product?",
   "a": "It transfers the image or popularity of a well-known person to the product.",
   "d": [
-   "It transfers the image or popularity of the product to a well-known person.",
-   "It transfers the quality guarantee of a well-known person to the product.",
-   "It transfers the quality guarantee of the product to a well-known person."
+   "It transfers the expertise or qualifications of a professional to the product.",
+   "It transfers the image or reputation of a well-known brand to the product.",
+   "It shares the cost of advertising between the company and a well-known person."
   ]
  },
  "hom-consumer-rights-s1.3.4": {
   "q": "What is product differentiation in advertising?",
   "a": "Advertising highlights a feature, such as a special ingredient, that sets one brand apart from similar goods.",
   "d": [
-   "Advertising highlights a feature, such as a special ingredient, that links one brand with a famous person.",
-   "Advertising highlights a discount, such as a multibuy offer, that sets one brand apart from similar goods.",
-   "Advertising highlights a discount, such as a multibuy offer, that links one brand with a famous person."
+   "Advertising highlights a discount, such as a multibuy offer, that makes one brand cheaper than similar goods.",
+   "Advertising highlights a celebrity, such as a sports star, that makes one brand more popular with young people.",
+   "Advertising highlights a guarantee, such as a money-back offer, that makes one brand safer to buy than similar goods."
   ]
  },
  "hom-consumer-rights-s1.3.5": {
   "q": "What can advertising make people feel about products, and what buying behaviour can it encourage?",
   "a": "It can make people feel they need products they cannot afford, and it can encourage impulse buying and the use of credit.",
   "d": [
-   "It can make people feel they need products they cannot afford, and it can encourage unit-price comparison and saving.",
-   "It can make people feel they need products they already own, and it can encourage impulse buying and the use of credit.",
-   "It can make people feel they need products they already own, and it can encourage unit-price comparison and saving."
+   "It can make people feel they need products they cannot afford, and it can encourage regular shopping trips and the use of loyalty cards.",
+   "It can make people feel they need more products than their friends have, and it can encourage impulse buying and the use of credit.",
+   "It can make people feel they need more products than their friends have, and it can encourage regular shopping trips and the use of loyalty cards."
   ]
  }
 }

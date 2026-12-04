@@ -3,18 +3,18 @@
   "q": "What does it mean for demand to be inelastic, in terms of the size of PED and the quantity response?",
   "a": "The size of PED is less than 1, so quantity demanded changes by a smaller percentage than price.",
   "d": [
-   "The size of PED is greater than 1, so quantity demanded changes by a smaller percentage than price.",
-   "The size of PED is less than 1, so quantity demanded changes by a larger percentage than price.",
-   "The size of PED is greater than 1, so quantity demanded changes by a larger percentage than price."
+   "The size of PED is greater than 1, so quantity demanded changes by a larger percentage than price.",
+   "The size of PED equals 1, so quantity demanded changes by the same percentage as price.",
+   "The size of PED is less than 0, so quantity demanded falls when price rises."
   ]
  },
  "econ6-s2.0.0": {
-  "q": "What is the cost of production, and what does it include beyond payments for factors of production?",
+  "q": "How is the cost of production defined?",
   "a": "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the return the owner could have earned elsewhere.",
   "d": [
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, but excluding the return the owner could have earned elsewhere.",
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and sales revenue, plus the return the owner could have earned elsewhere.",
-   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and sales revenue, but excluding the return the owner could have earned elsewhere."
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the profit the firm expects to earn.",
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the interest the firm earns on its savings.",
+   "The payment a firm must make to use factors of production, such as wages, rent, raw materials and interest, plus the revenue lost on goods that go unsold."
   ]
  },
  "econ6-s2.0.1": {
@@ -22,25 +22,25 @@
   "a": "Costs that do not change as output changes and must be paid even if nothing is produced, such as rent, insurance, loan repayments and depreciation of equipment.",
   "d": [
    "Costs that do not change as output changes but are paid only once production starts, such as rent, insurance, loan repayments and depreciation of equipment.",
-   "Costs that do not change as output changes and must be paid even if nothing is produced, such as rent, insurance, packaging and fuel.",
-   "Costs that do not change as output changes but are paid only once production starts, such as rent, insurance, packaging and fuel."
+   "Costs that do not change as output changes but are paid only when the goods are sold, such as rent, insurance, loan repayments and depreciation of equipment.",
+   "Costs that do not change as output changes but are paid only if the firm makes a profit, such as rent, insurance, loan repayments and depreciation of equipment."
   ]
  },
  "econ6-s2.0.2": {
   "q": "What defines a variable cost, and which costs are examples?",
   "a": "Costs that change directly with output, so the more is produced, the more they cost in total, such as raw materials, packaging, fuel and payment processing fees.",
   "d": [
-   "Costs that change directly with output, so the more is produced, the less they cost in total, such as raw materials, packaging, fuel and payment processing fees.",
-   "Costs that change directly with output, so the more is produced, the more they cost in total, such as rent, insurance, fuel and payment processing fees.",
-   "Costs that change directly with output, so the more is produced, the less they cost in total, such as rent, insurance, fuel and payment processing fees."
+   "Costs that change directly with output, so the more is produced, the more each unit costs on average, such as raw materials, packaging, fuel and payment processing fees.",
+   "Costs that change directly with output, so the more is produced, the less each unit costs on average, such as raw materials, packaging, fuel and payment processing fees.",
+   "Costs that change directly with price, so the higher the price, the more they cost in total, such as raw materials, packaging, fuel and payment processing fees."
   ]
  },
  "econ6-s2.0.3": {
   "q": "How are salaried wages, hourly wages and electricity usually classified as costs?",
   "a": "Salaried wages are fixed in the short run, wages by the hour are variable, and electricity is mostly variable.",
   "d": [
-   "Salaried wages are variable in the short run, wages by the hour are variable, and electricity is mostly fixed.",
    "Salaried wages are fixed in the short run, wages by the hour are fixed, and electricity is mostly fixed.",
+   "Salaried wages are variable in the short run, wages by the hour are variable, and electricity is mostly fixed.",
    "Salaried wages are variable in the short run, wages by the hour are fixed, and electricity is mostly variable."
   ]
  },
@@ -48,9 +48,9 @@
   "q": "How are costs classified for a surf school and for an Irish farm?",
   "a": "Surf school: rent, insurance and equipment loan repayments are fixed, instructor pay per lesson and fuel are variable. Farm: land rent and loan repayments are fixed, feed and fertiliser are variable.",
   "d": [
-   "Surf school: instructor pay per lesson and fuel are fixed, rent, insurance and equipment loan repayments are variable. Farm: land rent and loan repayments are fixed, feed and fertiliser are variable.",
-   "Surf school: rent, insurance and equipment loan repayments are fixed, instructor pay per lesson and fuel are variable. Farm: feed and fertiliser are fixed, land rent and loan repayments are variable.",
-   "Surf school: instructor pay per lesson and fuel are fixed, rent, insurance and equipment loan repayments are variable. Farm: feed and fertiliser are fixed, land rent and loan repayments are variable."
+   "Surf school: rent and insurance are fixed, equipment loan repayments, instructor pay per lesson and fuel are variable. Farm: land rent and loan repayments are fixed, feed and fertiliser are variable.",
+   "Surf school: rent, insurance and equipment loan repayments are fixed, instructor pay per lesson and fuel are variable. Farm: land rent and fertiliser are fixed, feed and loan repayments are variable.",
+   "Surf school: rent, insurance, equipment loan repayments and fuel are fixed, instructor pay per lesson is variable. Farm: land rent, loan repayments and feed are fixed, fertiliser is variable."
   ]
  },
  "econ6-s2.0.5": {
@@ -66,117 +66,117 @@
   "q": "What are a firm's costs, and what is the first step in every cost question?",
   "a": "What the firm must pay to use factors of production; first, sort costs into those that change with output and those that do not.",
   "d": [
-   "What the firm must pay to use factors of production; first, work out the average cost of each unit of output produced.",
-   "What the firm must pay in taxes to the government; first, sort costs into those that change with output and those that do not.",
-   "What the firm must pay in taxes to the government; first, work out the average cost of each unit of output produced."
+   "What the firm must pay its workers in wages; first, sort costs into those that change with output and those that do not.",
+   "What the firm must pay to use factors of production; first, work out the average cost of each unit of output.",
+   "What the firm must pay its workers in wages; first, work out the average cost of each unit of output."
   ]
  },
  "econ6-s2.1.0": {
-  "q": "How does total fixed cost (TFC) behave as output changes, including at zero output?",
+  "q": "What shape does the TFC curve take as output changes, including at zero output?",
   "a": "TFC is the sum of fixed costs and is constant at every output, including zero.",
   "d": [
-   "TFC is the sum of fixed costs and is zero at zero output, then rises with output.",
-   "TFC is the sum of fixed costs and falls as output rises, becoming zero at high output.",
-   "TFC is the sum of fixed costs and is constant at positive outputs but zero at zero output."
+   "TFC is the sum of fixed costs and is constant at positive outputs but is zero at zero output.",
+   "TFC is the sum of fixed costs and is constant in the long run but changes with output in the short run.",
+   "TFC is the sum of fixed costs and rises in steps as each new worker is hired."
   ]
  },
  "econ6-s2.1.1": {
   "q": "How does total variable cost (TVC) behave at zero output and as output rises?",
   "a": "TVC is the sum of variable costs. It is zero at zero output and rises with output.",
   "d": [
-   "TVC is the sum of variable costs. It is constant at every output, including zero.",
    "TVC is the sum of variable costs. It equals TFC at zero output and rises with output.",
-   "TVC is the sum of variable costs. It is zero at zero output and falls as output rises."
+   "TVC is the sum of variable costs. It is zero at zero output and rises, first faster and then more slowly.",
+   "TVC is the sum of variable costs. It is zero at zero output and rises at a constant rate, as a straight line."
   ]
  },
  "econ6-s2.1.2": {
   "q": "What is the equation for total cost, and what does TC equal at zero output?",
   "a": "TC = TFC + TVC, so at zero output TC equals TFC.",
   "d": [
-   "TC = TFC + TVC, so at zero output TC equals TVC.",
-   "TC = TVC − TFC, so at zero output TC equals TFC.",
-   "TC = TVC − TFC, so at zero output TC equals TVC."
+   "TC = TFC × TVC, so at zero output TC equals zero.",
+   "TC = AFC + AVC, so at zero output TC equals AFC.",
+   "TC = TFC + MC, so at zero output TC equals MC."
   ]
  },
  "econ6-s2.1.b": {
   "q": "What do total costs add up, and how many totals are there?",
   "a": "All the money a firm spends at a given output; there are three totals, linked by one equation.",
   "d": [
-   "All the money a firm earns at a given output; there are three totals, linked by one equation.",
-   "All the money a firm spends at a given output; there are two totals, linked by one equation.",
-   "All the money a firm earns at a given output; there are two totals, linked by one equation."
+   "All the money a firm spends on wages at a given output; there are three totals, linked by two equations.",
+   "All the money a firm spends at a given output; there are four totals, linked by two equations.",
+   "All the money a firm spends over a year; there are four totals, linked by one equation."
   ]
  },
  "econ6-s2.2.0": {
   "q": "How is average fixed cost (AFC) calculated, and what happens to it as output rises?",
   "a": "AFC = TFC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it never reaches zero.",
   "d": [
-   "AFC = TVC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it never reaches zero.",
-   "AFC = TFC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it reaches zero at high output.",
-   "AFC = TVC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it reaches zero at high output."
+   "AFC = TC ÷ Q. It falls as output rises, because the same cost is spread over more units, and it never reaches zero.",
+   "AFC = TC ÷ Q. It falls as output rises, then rises again once diminishing returns set in, and it never reaches zero.",
+   "AFC = TFC ÷ Q. It stays constant as output rises, because fixed costs do not change, and it never reaches zero."
   ]
  },
  "econ6-s2.2.1": {
   "q": "How is average variable cost (AVC) calculated, and what shape does it usually take as output rises?",
   "a": "AVC = TVC ÷ Q. It usually falls and then rises.",
   "d": [
-   "AVC = TFC ÷ Q. It usually falls and then rises.",
-   "AVC = TVC ÷ Q. It usually rises and then falls.",
-   "AVC = TFC ÷ Q. It usually rises and then falls."
+   "AVC = TC ÷ Q. It usually falls and then rises.",
+   "AVC = TVC ÷ Q. It usually keeps falling and never rises.",
+   "AVC = ΔTVC ÷ ΔQ. It usually rises and then falls."
   ]
  },
  "econ6-s2.2.2": {
   "q": "How is average (total) cost AC calculated, and what does it equal in terms of AFC and AVC?",
   "a": "AC = TC ÷ Q, which equals AFC + AVC.",
   "d": [
-   "AC = TVC ÷ Q, which equals AFC + AVC.",
-   "AC = TC ÷ Q, which equals AVC − AFC.",
-   "AC = TVC ÷ Q, which equals AVC − AFC."
+   "AC = TC ÷ Q, which equals MC + AFC.",
+   "AC = ΔTC ÷ ΔQ, which equals MC.",
+   "AC = TVC ÷ Q, which equals AVC."
   ]
  },
  "econ6-s2.2.3": {
   "q": "What is the gap between the AC and AVC curves, how does it change with output, and which curve bottoms out first?",
   "a": "The gap equals AFC and gets smaller as output rises, so AVC reaches its lowest point at a smaller output than AC.",
   "d": [
-   "The gap equals AFC and gets smaller as output rises, so AC reaches its lowest point at a smaller output than AVC.",
-   "The gap equals AFC and gets larger as output rises, so AVC reaches its lowest point at a smaller output than AC.",
-   "The gap equals AFC and gets larger as output rises, so AC reaches its lowest point at a smaller output than AVC."
+   "The gap equals TFC and stays constant as output rises, so AVC and AC reach their lowest points at the same output.",
+   "The gap equals MC and gets larger as output rises, so AC reaches its lowest point at a smaller output than AVC.",
+   "The gap equals AFC and gets larger as output rises, so AVC reaches its lowest point at a larger output than AC."
   ]
  },
  "econ6-s2.2.b": {
-  "q": "What do average costs divide totals by, and what do they tell the firm to compare with price?",
+  "q": "What do average costs divide totals by, and what does the firm do with the result?",
   "a": "They divide totals by output, giving the cost of each unit on average, which the firm compares with the price.",
   "d": [
-   "They divide totals by workers employed, giving the cost of each unit on average, which the firm compares with the price.",
-   "They divide totals by output, giving the cost of each unit on average, which the firm compares with its fixed costs.",
-   "They divide totals by workers employed, giving the cost of each unit on average, which the firm compares with its fixed costs."
+   "They divide totals by output, giving the cost of each unit on average, which the firm compares with last year's cost per unit.",
+   "They divide totals by revenue, giving cost as a share of each sale, which the firm compares with its profit target.",
+   "They divide totals by workers, giving the cost of each worker on average, which the firm compares with output per worker."
   ]
  },
  "econ6-s2.3.0": {
   "q": "How is marginal cost (MC) defined and calculated in a one-unit table?",
   "a": "The addition to total cost from one more unit: MC = ΔTC ÷ ΔQ, worked as the new TC minus the old TC.",
   "d": [
-   "The addition to total cost from one more unit: MC = TC ÷ Q, worked as the new TC minus the old TC.",
-   "The addition to total cost from one more unit: MC = ΔTC ÷ ΔQ, worked as the old TC minus the new TC.",
-   "The addition to total cost from one more unit: MC = TC ÷ Q, worked as the old TC minus the new TC."
+   "The cost of the average unit produced: MC = TC ÷ Q, worked as the total cost divided by output.",
+   "The addition to total revenue from one more unit sold: MC = ΔTR ÷ ΔQ, worked as the new TR minus the old TR.",
+   "The fall in average cost from one more unit: MC = ΔAC ÷ ΔQ, worked as the old AC minus the new AC."
   ]
  },
  "econ6-s2.3.1": {
   "q": "Is MC the same worked from TC or from TVC, and why?",
   "a": "MC is the same worked from TC or TVC, because fixed costs do not change as output changes.",
   "d": [
-   "MC is the same worked from TC or TVC, because fixed costs rise with each extra unit.",
-   "MC is larger worked from TC than from TVC, because fixed costs do not change as output changes.",
-   "MC is larger worked from TC than from TVC, because fixed costs rise with each extra unit."
+   "MC is larger worked from TC than from TVC, because fixed costs add to the cost of every extra unit.",
+   "MC is smaller worked from TC than from TVC, because fixed costs are shared over more units.",
+   "MC is the same worked from TC or TVC, because total variable cost equals total cost at every output."
   ]
  },
  "econ6-s2.3.2": {
-  "q": "Output rises by more than one unit between two rows of a cost table. How is the cost per unit found?",
+  "q": "Output rises by more than one unit between two rows of a cost table. How is the marginal cost per unit found?",
   "a": "Divide the change in TC by the change in output to get the cost per unit.",
   "d": [
-   "Divide the new TC by the new output to get the cost per unit.",
-   "Multiply the change in TC by the change in output to get the cost per unit.",
-   "Divide the change in TC by the number of rows to get the cost per unit."
+   "Divide the change in TC by the new level of output to get the cost per unit.",
+   "Divide the change in output by the change in TC to get the cost per unit.",
+   "Divide the change in TVC by the old level of output to get the cost per unit."
   ]
  },
  "econ6-s2.3.3": {
@@ -189,20 +189,20 @@
   ]
  },
  "econ6-s2.3.4": {
-  "q": "In the sample data (MC of 40, 30, 20, 26, 34, 50 for 1 to 6 units), how is MC worked at Q = 4, and what is it?",
+  "q": "In the sample cost table, how is MC worked at Q = 4, and what is it?",
   "a": "At Q = 4, MC = 176 − 150 = €26, the new TC minus the old TC.",
   "d": [
-   "At Q = 4, MC = 176 − 130 = €46, the new TC minus the old TC.",
+   "At Q = 4, MC = 150 − 130 = €20, the new TC minus the old TC.",
    "At Q = 4, MC = 210 − 176 = €34, the new TC minus the old TC.",
-   "At Q = 4, MC = 150 − 130 = €20, the new TC minus the old TC."
+   "At Q = 4, MC = 176 ÷ 4 = €44, the total cost divided by output."
   ]
  },
  "econ6-s2.3.5": {
-  "q": "Why does a digital service such as streaming have very low marginal cost, and what are its fixed costs like?",
+  "q": "What are the fixed costs and marginal cost of a digital service such as streaming, and why?",
   "a": "It has high fixed costs but almost zero marginal cost per extra user, because the service is delivered automatically.",
   "d": [
-   "It has low fixed costs but almost zero marginal cost per extra user, because the service is delivered automatically.",
-   "It has high fixed costs but high marginal cost per extra user, because each user needs extra staff to serve.",
+   "It has high fixed costs and high marginal cost per extra user, because each stream needs extra server capacity.",
+   "It has low fixed costs and low marginal cost per extra user, because the service runs on rented equipment.",
    "It has low fixed costs but high marginal cost per extra user, because each user needs extra staff to serve."
   ]
  },
@@ -219,9 +219,9 @@
   "q": "How does AC respond when MC is below it, above it and equal to it?",
   "a": "AC falls when MC is below it, rises when MC is above it, and is at its minimum when MC equals it.",
   "d": [
-   "AC rises when MC is below it, falls when MC is above it, and is at its minimum when MC equals it.",
-   "AC falls when MC is below it, falls when MC is above it, and is at its maximum when MC equals it.",
-   "AC rises when MC is below it, rises when MC is above it, and is at its maximum when MC equals it."
+   "AC falls when MC is below it, rises when MC is above it, and is at its minimum when MC is at its own minimum.",
+   "AC falls when MC is falling, rises when MC is rising, and is at its minimum when MC is at its lowest.",
+   "AC falls when MC is below AVC, rises when MC is above AVC, and is at its minimum when MC equals AVC."
   ]
  }
 }

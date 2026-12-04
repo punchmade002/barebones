@@ -3,9 +3,9 @@
   "q": "In Irish soils, how do precipitation and evapotranspiration compare, and which way does the water move?",
   "a": "Precipitation exceeds evapotranspiration, so water moves down and leaches the soil, as in Ireland.",
   "d": [
-   "Precipitation exceeds evapotranspiration, so water moves up and leaves salts at the surface, as in Ireland.",
-   "Evaporation exceeds precipitation, so water moves down and leaches the soil, as in Ireland.",
-   "Evaporation exceeds precipitation, so water moves up and leaves salts at the surface, as in Ireland."
+   "Evapotranspiration exceeds precipitation, so water moves up and leaves salts at the surface, as in Ireland.",
+   "Precipitation matches evapotranspiration, so water stays put and the soil is unchanged, as in Ireland.",
+   "Precipitation exceeds evapotranspiration, so water moves sideways and erodes the soil, as in Ireland."
   ]
  },
  "geo-option-geoecology-s1.9.1": {
@@ -13,26 +13,26 @@
   "a": "Capillary action raises water to the surface and leaves salts and lime there, as in deserts and grasslands.",
   "d": [
    "Capillary action raises water to the surface and leaves iron and humus there, as in deserts and grasslands.",
-   "Capillary action draws water down below the roots and leaves salts and lime there, as in deserts and grasslands.",
-   "Capillary action draws water down below the roots and leaves iron and humus there, as in deserts and grasslands."
+   "Capillary action raises water to the surface and leaves clay and quartz there, as in deserts and grasslands.",
+   "Capillary action raises water to the surface and leaves carbon and nitrogen there, as in deserts and grasslands."
   ]
  },
  "geo-option-geoecology-s1.9.2": {
-  "q": "What does too much water do to the soil pores, and what is the resulting grey soil called and how does it look?",
+  "q": "What does too much water do to the soil pores, and what does the soil of waterlogged ground look like?",
   "a": "It fills all the pores and causes waterlogging, which leads to gleying, the grey, rusty-mottled soil of waterlogged ground.",
   "d": [
-   "It fills all the pores and causes waterlogging, which leads to gleying, the bright red, uniform soil of waterlogged ground.",
-   "It fills only the largest pores and causes waterlogging, which leads to gleying, the grey, rusty-mottled soil of waterlogged ground.",
-   "It fills only the largest pores and causes waterlogging, which leads to gleying, the bright red, uniform soil of waterlogged ground."
+   "It fills all the pores and causes waterlogging, which leads to gleying, the dark brown, crumbly soil of waterlogged ground.",
+   "It fills all the pores and causes waterlogging, which leads to gleying, the pale yellow, sandy soil of waterlogged ground.",
+   "It fills all the pores and causes waterlogging, which leads to gleying, the bright red, uniform soil of waterlogged ground."
   ]
  },
  "geo-option-geoecology-s1.10.3": {
-  "q": "How fast do poorly aerated, anaerobic soils decompose organic matter, and what builds up as a result?",
+  "q": "What builds up where poorly aerated, anaerobic soils decompose organic matter slowly?",
   "a": "They decompose slowly, so organic matter builds up as peat.",
   "d": [
    "They decompose slowly, so organic matter builds up as mull humus.",
-   "They decompose rapidly, so organic matter builds up as peat.",
-   "They decompose rapidly, so organic matter builds up as mull humus."
+   "They decompose slowly, so organic matter builds up as rich brown loam.",
+   "They decompose slowly, so organic matter builds up as fertile chernozem."
   ]
  },
  "geo-option-geoecology-s1.14.0": {
@@ -48,117 +48,117 @@
   "q": "What is soil structure, and why can two soils of the same texture behave very differently?",
   "a": "The way particles are grouped into clumps called peds; two soils of the same texture behave differently if their peds differ.",
   "d": [
-   "The way particles are grouped into clumps called peds; two soils of the same texture behave differently if their colour differs.",
-   "The way particles are sorted into layers called horizons; two soils of the same texture behave differently if their peds differ.",
-   "The way particles are sorted into layers called horizons; two soils of the same texture behave differently if their colour differs."
+   "The way particles are sorted into layers called horizons; two soils of the same texture behave differently if their horizons differ.",
+   "The way organic matter is mixed into the soil, called humification; two soils of the same texture behave differently if their humus differs.",
+   "The way clay particles are bonded into films called colloids; two soils of the same texture behave differently if their colloids differ."
   ]
  },
  "geo-option-geoecology-s1.15.2": {
-  "q": "What do compaction by machinery and trampling by livestock on wet ground do to peds and pores, and what is the trampling called in Ireland?",
+  "q": "Compaction by machinery and trampling by livestock on wet ground destroy peds and close up the pores. What is the trampling called in Ireland?",
   "a": "They destroy peds and close up the pores; trampling by livestock on wet ground is called poaching in Ireland.",
   "d": [
-   "They break up peds and open up the pores; trampling by livestock on wet ground is called poaching in Ireland.",
-   "They destroy peds and close up the pores; trampling by livestock on wet ground is called leaching in Ireland.",
-   "They break up peds and open up the pores; trampling by livestock on wet ground is called leaching in Ireland."
+   "They destroy peds and close up the pores; trampling by livestock on wet ground is called puddling in Ireland.",
+   "They destroy peds and close up the pores; trampling by livestock on wet ground is called scalping in Ireland.",
+   "They destroy peds and close up the pores; trampling by livestock on wet ground is called rutting in Ireland."
   ]
  },
  "geo-option-geoecology-s1.19.0": {
-  "q": "What does pH measure, what scale does it use, and which value is neutral?",
+  "q": "On what scale is pH measured, and which value is neutral?",
   "a": "Acidity or alkalinity, on a scale of 0 to 14, with 7 neutral.",
   "d": [
-   "Acidity or alkalinity, on a scale of 0 to 14, with 5 neutral.",
-   "Acidity or alkalinity, on a scale of 0 to 10, with 7 neutral.",
-   "Acidity or alkalinity, on a scale of 0 to 10, with 5 neutral."
+   "Acidity or alkalinity, on a scale of 0 to 10, with 5 neutral.",
+   "Acidity or alkalinity, on a scale of 0 to 100, with 50 neutral.",
+   "Acidity or alkalinity, on a scale of 0 to 20, with 10 neutral."
   ]
  },
  "geo-option-geoecology-s2.2.1": {
   "q": "What is the A horizon made of, and why is it dark?",
   "a": "Dark topsoil, with humus mixed with minerals, dark because of the humus.",
   "d": [
-   "Dark topsoil, with humus mixed with minerals, dark because of the iron.",
-   "Dark topsoil, with loose litter and few minerals, dark because of the humus.",
-   "Dark topsoil, with loose litter and few minerals, dark because of the iron."
+   "Dark topsoil, with iron mixed with clay, dark because of the iron.",
+   "Dark topsoil, with loose litter mixed with sand, dark because of the litter.",
+   "Dark topsoil, with manganese mixed with silt, dark because of the manganese."
   ]
  },
  "geo-option-geoecology-s2.2.2": {
-  "q": "What does eluvial mean for the E horizon, where is it found, and why is it pale?",
+  "q": "Where is the E horizon found, and why is it pale?",
   "a": "Eluvial (material washed out of it), a pale layer found in leached soils such as podzols, because leaching has stripped its colour.",
   "d": [
    "Eluvial (material washed out of it), a pale layer found in waterlogged soils such as gleys, because waterlogging has stripped its colour.",
-   "Illuvial (material washed into it), a pale layer found in leached soils such as podzols, because leaching has stripped its colour.",
-   "Illuvial (material washed into it), a pale layer found in waterlogged soils such as gleys, because waterlogging has stripped its colour."
+   "Eluvial (material washed out of it), a pale layer found in calcified soils such as chernozems, because calcification has stripped its colour.",
+   "Eluvial (material washed out of it), a pale layer found in eroded soils such as lithosols, because erosion has stripped its colour."
   ]
  },
  "geo-option-geoecology-s2.2.3": {
   "q": "What type of layer is the B horizon, and what accumulates in it?",
   "a": "Illuvial subsoil, where material is washed into it and washed-down iron, aluminium, clay or humus accumulate.",
   "d": [
-   "Illuvial subsoil, where material is washed into it and washed-down quartz sand, leaf litter or bedrock fragments accumulate.",
+   "Eluvial subsoil, where material is washed out of it and iron, aluminium, clay or humus are lost.",
    "Illuvial topsoil, where material is washed into it and washed-down iron, aluminium, clay or humus accumulate.",
-   "Illuvial topsoil, where material is washed into it and washed-down quartz sand, leaf litter or bedrock fragments accumulate."
+   "Eluvial topsoil, where material is washed out of it and iron, aluminium, clay or humus are lost."
   ]
  },
  "geo-option-geoecology-s2.4.0": {
-  "q": "How is soil erosion defined, in terms of which soil layer is lost and the rate of loss compared with soil formation?",
+  "q": "What is soil erosion, and how does its rate compare with soil formation?",
   "a": "The removal of soil, especially topsoil, faster than it forms.",
   "d": [
    "The removal of soil, especially topsoil, slower than it forms.",
-   "The removal of soil, especially subsoil, faster than it forms.",
-   "The removal of soil, especially subsoil, slower than it forms."
+   "The leaching of soil, especially topsoil, faster than it forms.",
+   "The leaching of soil, especially topsoil, slower than it forms."
   ]
  },
  "geo-option-geoecology-s2.4.1": {
   "q": "What are the three forms of erosion by water, and what does each one do?",
   "a": "Rain-splash knocks soil particles loose, sheet wash carries soil away in a thin sheet of water, and rills and gullies are small and large channels cut into the soil.",
   "d": [
-   "Rain-splash carries soil away in a thin sheet of water, sheet wash knocks soil particles loose, and rills and gullies are small and large channels cut into the soil.",
-   "Rain-splash knocks soil particles loose, sheet wash carries soil away in a thin sheet of water, and rills and gullies are small and large heaps of soil dumped on the surface.",
-   "Rain-splash carries soil away in a thin sheet of water, sheet wash knocks soil particles loose, and rills and gullies are small and large heaps of soil dumped on the surface."
+   "Rain-splash knocks soil particles loose, sheet wash carries soil away in a thin sheet of water, and rills and gullies are large and small channels cut into the soil.",
+   "Rain-splash washes soil particles down through the pores, sheet wash carries soil away in a thin sheet of water, and rills and gullies are small and large channels cut into the soil.",
+   "Rain-splash washes soil particles down through the pores, sheet wash carries soil away in a thin sheet of water, and rills and gullies are large and small channels cut into the soil."
   ]
  },
  "geo-option-geoecology-s2.4.2": {
-  "q": "What is erosion by wind called, and which kind of soil does the wind lift the particles away from?",
+  "q": "What is erosion by wind called?",
   "a": "Deflation, in which the wind lifts the particles away from dry, loose, bare soil.",
   "d": [
-   "Deflation, in which the wind lifts the particles away from wet, compact, grassy soil.",
    "Abrasion, in which the wind lifts the particles away from dry, loose, bare soil.",
-   "Abrasion, in which the wind lifts the particles away from wet, compact, grassy soil."
+   "Attrition, in which the wind lifts the particles away from dry, loose, bare soil.",
+   "Corrosion, in which the wind lifts the particles away from dry, loose, bare soil."
   ]
  },
  "geo-option-geoecology-s2.4.3": {
   "q": "How do natural geological erosion and accelerated erosion differ, and what causes the accelerated kind?",
   "a": "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the removal of vegetation, which no longer protects the soil.",
   "d": [
-   "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil.",
-   "Natural geological erosion is rapid and exceeds soil formation; accelerated erosion follows the removal of vegetation, which no longer protects the soil.",
-   "Natural geological erosion is rapid and exceeds soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil."
+   "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the loss of earthworms, which no longer bind the soil.",
+   "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the removal of bedrock, which no longer shelters the soil.",
+   "Natural geological erosion is slow and balanced by soil formation; accelerated erosion follows the loss of nutrients, which no longer bind the soil."
   ]
  },
  "geo-option-geoecology-s2.4.4": {
-  "q": "What does erosion do to the soil profile, which horizon does it remove, and what does it expose?",
+  "q": "Erosion thins the profile and removes the humus-rich A horizon and its nutrients. What does it expose?",
   "a": "Erosion thins the profile, removes the humus-rich A horizon and its nutrients, and exposes infertile subsoil.",
   "d": [
-   "Erosion thickens the profile, removes the clay-rich B horizon and its minerals, and exposes infertile subsoil.",
-   "Erosion thins the profile, removes the clay-rich B horizon and its minerals, and exposes nutrient-rich subsoil.",
-   "Erosion thickens the profile, removes the humus-rich A horizon and its nutrients, and exposes nutrient-rich subsoil."
+   "Erosion thins the profile, removes the humus-rich A horizon and its nutrients, and exposes nutrient-rich subsoil.",
+   "Erosion thins the profile, removes the humus-rich A horizon and its nutrients, and exposes a hard iron pan.",
+   "Erosion thins the profile, removes the humus-rich A horizon and its nutrients, and exposes waterlogged peat."
   ]
  },
  "geo-option-geoecology-s2.4.5": {
-  "q": "Which two soil properties does erosion worsen, and what are redeposited river-laid and wind-blown materials called?",
+  "q": "Erosion worsens structure and water retention. What are its redeposited river-laid and wind-blown materials called?",
   "a": "Structure and water retention; river-laid deposits are called alluvium and fine wind-blown silt is called loess.",
   "d": [
-   "Structure and water retention; river-laid deposits are called loess and fine wind-blown silt is called alluvium.",
-   "Colour and pH; river-laid deposits are called alluvium and fine wind-blown silt is called loess.",
-   "Colour and pH; river-laid deposits are called loess and fine wind-blown silt is called alluvium."
+   "Structure and water retention; river-laid deposits are called till and fine wind-blown silt is called loess.",
+   "Structure and water retention; river-laid deposits are called alluvium and fine wind-blown silt is called marl.",
+   "Structure and water retention; river-laid deposits are called till and fine wind-blown silt is called marl."
   ]
  },
  "geo-option-geoecology-s2.5.1": {
   "q": "What does leaching water dissolve from the soil, and where does it carry it?",
   "a": "It dissolves soluble minerals and nutrient bases (calcium, magnesium, potassium and sodium) and carries them to lower horizons or into groundwater.",
   "d": [
-   "It dissolves soluble minerals and nutrient bases (calcium, magnesium, potassium and sodium) and carries them to the surface or into the atmosphere.",
-   "It dissolves insoluble minerals and coarse grains (quartz, feldspar, mica and clay) and carries them to lower horizons or into groundwater.",
-   "It dissolves insoluble minerals and coarse grains (quartz, feldspar, mica and clay) and carries them to the surface or into the atmosphere."
+   "It dissolves soluble minerals and nutrient bases (calcium, magnesium, potassium and sodium) and carries them to neighbouring fields or into river channels.",
+   "It dissolves soluble minerals and nutrient bases (calcium, magnesium, potassium and sodium) and carries them to the upper horizons or into the root zone.",
+   "It dissolves soluble minerals and nutrient bases (calcium, magnesium, potassium and sodium) and carries them to the surface, where they form a crust."
   ]
  },
  "geo-option-geoecology-s2.5.3": {
@@ -166,17 +166,17 @@
   "a": "Leaching is common in Ireland's wet climate; mild leaching gives brown earths, and intense leaching gives podzols.",
   "d": [
    "Leaching is common in Ireland's wet climate; mild leaching gives podzols, and intense leaching gives brown earths.",
-   "Leaching is common in hot desert climates; mild leaching gives brown earths, and intense leaching gives podzols.",
-   "Leaching is common in hot desert climates; mild leaching gives podzols, and intense leaching gives brown earths."
+   "Leaching is common in continental grassland climates; mild leaching gives brown earths, and intense leaching gives podzols.",
+   "Leaching is common in continental grassland climates; mild leaching gives podzols, and intense leaching gives brown earths."
   ]
  },
  "geo-option-geoecology-s2.5.b": {
-  "q": "What is leaching in heavy rain, and how does it change the acidity and fertility of the soil?",
+  "q": "What is leaching in heavy rain, and what does it do to the soil's acidity?",
   "a": "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more acid and less fertile.",
   "d": [
-   "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more acid and more fertile.",
    "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more alkaline and less fertile.",
-   "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more alkaline and more fertile."
+   "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more saline and less fertile.",
+   "Water carries nutrients out of the upper soil; this washing is leaching, and it makes soil more waterlogged and less fertile."
   ]
  },
  "geo-option-geoecology-s2.7.1": {
@@ -184,12 +184,12 @@
   "a": "Acid litter releases organic acids into percolating water, meaning water seeping down through the soil.",
   "d": [
    "Acid litter releases mineral salts into percolating water, meaning water seeping down through the soil.",
-   "Parent rock releases organic acids into percolating water, meaning water seeping down through the soil.",
-   "Parent rock releases mineral salts into percolating water, meaning water seeping down through the soil."
+   "Acid rain releases mineral acids into percolating water, meaning water seeping down through the soil.",
+   "Acid rain releases mineral salts into percolating water, meaning water seeping down through the soil."
   ]
  },
  "geo-option-geoecology-s2.7.2": {
-  "q": "In the second step of podzolisation, what do the acids combine with, by what process, and what else is carried down?",
+  "q": "In the second step of podzolisation, what do the acids combine with, and by what process?",
   "a": "The acids combine with iron and aluminium by chelation, and carry them down, along with bases and humus.",
   "d": [
    "The acids combine with iron and aluminium by hydrolysis, and carry them down, along with bases and humus.",
@@ -201,27 +201,27 @@
   "q": "In the third step of podzolisation, what does the A/E horizon become, and why?",
   "a": "It is left as a bleached, ash-grey, sandy layer of quartz, because the coloured minerals have been removed.",
   "d": [
-   "It is left as a bleached, ash-grey, sandy layer of quartz, because iron and humus have been added.",
-   "It is left as a dark reddish-brown, clay layer, because the coloured minerals have been removed.",
-   "It is left as a dark reddish-brown, clay layer, because iron and humus have been added."
+   "It is left as a dark reddish-brown, clayey layer of iron, because the coloured minerals have been added.",
+   "It is left as a pale yellow, silty layer of lime, because calcium carbonate has been deposited.",
+   "It is left as a dark brown, peaty layer of humus, because organic acids have accumulated."
   ]
  },
  "geo-option-geoecology-s2.7.4": {
-  "q": "In the fourth step of podzolisation, what is deposited in the B horizon, and what colour does it turn?",
+  "q": "In the fourth step of podzolisation, in which horizon are iron, aluminium and humus deposited?",
   "a": "Iron, aluminium and humus are deposited in the B horizon, which turns dark reddish-brown.",
   "d": [
-   "Iron, aluminium and humus are deposited in the B horizon, which turns bleached ash-grey.",
-   "Quartz, calcium and silt are deposited in the B horizon, which turns dark reddish-brown.",
-   "Quartz, calcium and silt are deposited in the B horizon, which turns bleached ash-grey."
+   "Iron, aluminium and humus are deposited in the A horizon, which turns dark reddish-brown.",
+   "Iron, aluminium and humus are deposited in the C horizon, which turns dark reddish-brown.",
+   "Iron, aluminium and humus are deposited in the O horizon, which turns dark reddish-brown."
   ]
  },
  "geo-option-geoecology-s2.7.5": {
   "q": "What may form in the B horizon of a podzol, and how does it affect drainage, roots, water and peat?",
   "a": "A thin, hard iron pan may form; it blocks drainage and roots, so water lies above it and peat may form on top.",
   "d": [
-   "A thin, hard iron pan may form; it lets water and roots through, so water drains below it and the soil dries out above.",
    "A thick, soft clay layer may form; it blocks drainage and roots, so water lies above it and peat may form on top.",
-   "A thick, soft clay layer may form; it lets water and roots through, so water drains below it and the soil dries out above."
+   "A thin, hard lime crust may form; it blocks drainage and roots, so water lies above it and peat may form on top.",
+   "A thick, sticky humus layer may form; it blocks drainage and roots, so water lies above it and peat may form on top."
   ]
  }
 }

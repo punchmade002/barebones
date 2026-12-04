@@ -3,9 +3,9 @@
   "q": "Which kinds of multinationals do universities and technological universities supply graduates to?",
   "a": "Multinationals in pharmaceuticals, medical devices and information technology.",
   "d": [
-   "Multinationals in pharmaceuticals, food processing and tourism.",
-   "Multinationals in medical devices, banking and construction.",
-   "Multinationals in information technology, textiles and mining."
+   "Multinationals in pharmaceuticals, banking and tourism.",
+   "Multinationals in medical devices, banking and tourism.",
+   "Multinationals in food processing, banking and tourism."
   ]
  },
  "geo-economic-development-s1.15.2": {
@@ -21,27 +21,27 @@
   "q": "What did colonies send to the colonial power and buy from it, and what role did that give the colony?",
   "a": "They sent cheap raw materials such as cotton, sugar, rubber and minerals and bought its manufactured goods, so they were suppliers and markets, not manufacturers.",
   "d": [
-   "They sent cheap raw materials such as cotton, sugar, rubber and minerals and bought its manufactured goods, so they were manufacturers and exporters, not markets.",
-   "They sent processed goods such as cloth, refined sugar, tyres and steel and bought its raw materials, so they were manufacturers and exporters, not markets.",
-   "They sent processed goods such as cloth, refined sugar, tyres and steel and bought its raw materials, so they were suppliers and markets, not manufacturers."
+   "They sent processed goods such as cloth, refined sugar, tyres and steel and bought its raw materials, so they were manufacturers and exporters, not importers.",
+   "They sent finished machinery such as locomotives, ships, looms and turbines and bought its raw cotton, so they were industrial leaders and buyers, not suppliers.",
+   "They sent surplus food such as wheat, rice, beef and butter and bought its farm machinery, so they were food producers and farm markets, not industrial suppliers."
   ]
  },
  "geo-economic-development-s3.0.5": {
   "q": "What happened to local colonial industries that competed with imports, and what did the colony lose as a result?",
   "a": "They were destroyed by the cheap imports, so the colony lost its own manufacturing.",
   "d": [
-   "They were destroyed by the cheap imports, so the colony lost its own raw materials.",
-   "They were merged into larger colonial firms, so the colony lost its own manufacturing.",
-   "They were merged into larger colonial firms, so the colony lost its own raw materials."
+   "They were protected by colonial tariffs, so the colony kept its own manufacturing.",
+   "They were bought out by foreign firms, so the colony lost its own ownership of industry.",
+   "They were closed by local strikes, so the colony lost its own skilled workers."
   ]
  },
  "geo-economic-development-s3.0.7": {
   "q": "What replaced what in colonial farming, and what is growing mainly one crop called?",
   "a": "Food crops were replaced by cash crops grown for sale and export, a pattern called monoculture.",
   "d": [
-   "Food crops were replaced by cash crops grown for sale and export, a pattern called polyculture.",
-   "Cash crops were replaced by food crops grown for local use, a pattern called monoculture.",
-   "Cash crops were replaced by food crops grown for local use, a pattern called polyculture."
+   "Food crops were replaced by livestock herds raised for meat and hides, a pattern called ranching.",
+   "Cash crops were replaced by food crops grown for local use, a pattern called subsistence farming.",
+   "Pasture was replaced by crops grown for local sale, a pattern called mixed farming."
   ]
  },
  "geo-economic-development-s3.0.b": {
@@ -57,9 +57,9 @@
   "q": "Where did colonial railways and roads run, why, and what did that mean for movement between regions?",
   "a": "They ran from the interior to the ports to export raw materials, so movement between regions stayed poor.",
   "d": [
-   "They ran from the interior to the ports to export raw materials, so movement improved mainly between coastal cities.",
-   "They ran from the ports to the interior to distribute imported goods, so movement between regions stayed poor.",
-   "They ran from the ports to the interior to distribute imported goods, so movement improved mainly between coastal cities."
+   "They ran between the main inland cities to link regions, so movement between regions became easy.",
+   "They ran along the coast between the ports to carry passengers, so movement between coastal towns became easy.",
+   "They ran from the interior to the capital to collect taxes, so movement between regions improved greatly."
   ]
  },
  "geo-economic-development-s3.3.2": {
@@ -75,9 +75,9 @@
   "q": "On what date did India gain independence from Britain, and what happened to the territory then?",
   "a": "On 15 August 1947, when British rule ended and India was partitioned into separate states.",
   "d": [
-   "On 15 August 1947, when British rule continued in name and India stayed one united state.",
+   "On 15 August 1947, when British rule ended and India stayed one united state.",
    "On 26 January 1950, when British rule ended and India was partitioned into separate states.",
-   "On 26 January 1950, when British rule continued in name and India stayed one united state."
+   "On 26 January 1950, when British rule ended and India stayed one united state."
   ]
  },
  "geo-economic-development-s3.4.0": {
@@ -102,9 +102,9 @@
   "q": "How did British rule change India's economy, and what is the loss of an economy's industry called?",
   "a": "India moved from being a major manufacturer to a supplier of raw materials, which is called deindustrialisation.",
   "d": [
-   "India moved from being a major manufacturer to a supplier of raw materials, which is called industrialisation.",
-   "India moved from being a major supplier of raw materials to a manufacturer, which is called deindustrialisation.",
-   "India moved from being a major supplier of raw materials to a manufacturer, which is called industrialisation."
+   "India moved from being a major supplier of raw materials to a manufacturer, which is called industrialisation.",
+   "India moved from being a major farming economy to a service economy, which is called tertiarisation.",
+   "India moved from being a major rural economy to an urban one, which is called urbanisation."
   ]
  },
  "geo-economic-development-s3.5.2": {
@@ -129,9 +129,9 @@
   "q": "What effect did British land taxes and the flow of money to Britain have on India's farmers and on the country?",
   "a": "Indian farmers were left poor and the country was left vulnerable to famine.",
   "d": [
-   "Indian farmers were left poor and the country was left closed to foreign trade.",
-   "Indian farmers were pushed into the cities and the country was left vulnerable to famine.",
-   "Indian farmers were pushed into the cities and the country was left closed to foreign trade."
+   "Indian farmers were left landless and the country was left dependent on food imports.",
+   "Indian farmers were left with higher incomes and the country was left with a larger middle class.",
+   "Indian farmers were pushed onto smaller plots and the country was left with a surplus of food."
   ]
  },
  "geo-economic-development-s3.6.1": {
@@ -139,8 +139,8 @@
   "a": "To carry raw materials to the ports of Bombay and Calcutta and to move troops, serving exports and control.",
   "d": [
    "To carry raw materials to the ports of Madras and Cochin and to move troops, serving exports and control.",
-   "To carry raw materials to the ports of Bombay and Calcutta and to link towns for passengers, serving local trade and travel.",
-   "To carry raw materials to the ports of Madras and Cochin and to link towns for passengers, serving local trade and travel."
+   "To carry raw materials to the ports of Bombay and Calcutta and to carry coal to Indian mills, serving exports and local industry.",
+   "To carry raw materials to the ports of Madras and Cochin and to carry coal to Indian mills, serving exports and local industry."
   ]
  },
  "geo-economic-development-s3.7.2": {
@@ -192,18 +192,18 @@
   "q": "How does extra CO2 from burning fossil fuels change the atmosphere, and what does it cause?",
   "a": "It traps heat in the atmosphere, enhancing the greenhouse effect and causing global warming.",
   "d": [
-   "It traps heat in the atmosphere, enhancing the greenhouse effect and causing smog.",
-   "It thins the ozone layer, enhancing ultraviolet radiation and causing global warming.",
-   "It thins the ozone layer, enhancing ultraviolet radiation and causing smog."
+   "It thins the ozone layer, enhancing ultraviolet radiation and causing skin cancer.",
+   "It reacts with sunlight and fumes, enhancing photochemical reactions and causing smog.",
+   "It dissolves in rainwater, enhancing acidity and causing forest dieback."
   ]
  },
  "geo-economic-environment-s2.4.1": {
   "q": "What acids do SO2 and NOx form in water vapour, and how do they fall to the ground?",
   "a": "Sulphuric and nitric acids, which fall as wet deposition in rain or as dry deposition of acidic particles and gases.",
   "d": [
-   "Carbonic and hydrochloric acids, which fall as wet deposition in rain or as dry deposition of acidic particles and gases.",
-   "Sulphuric and nitric acids, which fall as dry deposition in rain or as wet deposition of acidic particles and gases.",
-   "Carbonic and hydrochloric acids, which fall as dry deposition in rain or as wet deposition of acidic particles and gases."
+   "Sulphurous and carbonic acids, which fall as wet deposition in rain or as dry deposition of acidic particles and gases.",
+   "Nitrous and hydrochloric acids, which fall as wet deposition in rain or as dry deposition of acidic particles and gases.",
+   "Carbonic and phosphoric acids, which fall as wet deposition in rain or as dry deposition of acidic particles and gases."
   ]
  },
  "geo-economic-environment-s2.5.1": {

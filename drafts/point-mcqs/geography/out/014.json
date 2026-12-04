@@ -1,20 +1,20 @@
 {
  "geo-option-culture-identity-s2.2.2": {
-  "q": "What is the Organisation internationale de la Francophonie, and what does it show about a colonial language?",
+  "q": "Founded in 1970, an international organisation links states that share a colonial language: which language, and what does it show?",
   "a": "Founded in 1970, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
   "d": [
-   "Founded in 1970, it links English-speaking states, showing how a colonial language can keep a group of countries connected.",
-   "Founded in 1990, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
-   "Founded in 1990, it links English-speaking states, showing how a colonial language can keep a group of countries connected."
+   "Founded in 1970, it links Spanish-speaking states, showing how a colonial language can keep a group of countries connected.",
+   "Founded in 1970, it links French-speaking states, showing how a colonial language can leave a group of countries divided.",
+   "Founded in 1970, it links Spanish-speaking states, showing how a colonial language can leave a group of countries divided."
   ]
  },
  "geo-option-culture-identity-s2.2.b": {
   "q": "How does power affect which languages spread, and what happens to smaller languages?",
   "a": "The language of the rulers or the wealthy tends to spread, and smaller languages lose ground.",
   "d": [
-   "The language of the rulers or the wealthy tends to spread, and smaller languages gain ground.",
-   "The language of the rulers or the wealthy tends to fade, and smaller languages lose ground.",
-   "The language of the rulers or the wealthy tends to fade, and smaller languages gain ground."
+   "The language of the rulers or the wealthy tends to spread, and smaller languages hold their ground.",
+   "The language of the oldest residents tends to spread, and smaller languages lose ground.",
+   "The language of the oldest residents tends to spread, and smaller languages hold their ground."
   ]
  },
  "geo-option-culture-identity-s2.3.0": {
@@ -30,27 +30,27 @@
   "q": "Which older Irish names do Clonmel, Kilkenny, Dundalk and Ennis come from?",
   "a": "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
   "d": [
-   "Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
-   "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún.",
-   "Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún."
+   "Clonmel from Cluain Mara, Kilkenny from Cill Chainnigh, Dundalk from Dún Dealbhna and Ennis from Inis.",
+   "Clonmel from Cluain Meala, Kilkenny from Cill Choinnigh, Dundalk from Dún Dealbhna and Ennis from Inis.",
+   "Clonmel from Cluain Mara, Kilkenny from Cill Choinnigh, Dundalk from Dún Dealgan and Ennis from Inis."
   ]
  },
  "geo-option-culture-identity-s2.3.b": {
   "q": "What do place names preserve about language, and what does reading them let you trace?",
   "a": "They preserve the language once spoken in an area long after it was replaced, so they trace its linguistic history.",
   "d": [
-   "They preserve the language once spoken in an area long after it was replaced, so they trace its farming history.",
-   "They preserve the language once spoken in an area only while it is still spoken, so they trace its linguistic history.",
-   "They preserve the language once spoken in an area only while it is still spoken, so they trace its farming history."
+   "They preserve the language once spoken in an area briefly after it was replaced, so they trace its linguistic history.",
+   "They preserve the language once spoken in an area long after it was replaced, so they trace its political history.",
+   "They preserve the language once spoken in an area briefly after it was replaced, so they trace its political history."
   ]
  },
  "geo-option-culture-identity-s2.4.0": {
   "q": "How can language affect the unity of a state, and which country shows a language border dividing it?",
   "a": "A shared national language can unite a state, but language borders can divide it, as in Belgium.",
   "d": [
-   "A shared national language can unite a state, but language borders can divide it, as in Canada.",
-   "A shared national language can divide a state, but language borders can unite it, as in Belgium.",
-   "A shared national language can divide a state, but language borders can unite it, as in Canada."
+   "A shared national language can unite a state, but language borders can divide it, as in France.",
+   "A shared national language can unite a state, but language borders can divide it, as in Portugal.",
+   "A shared national language can unite a state, but language borders can divide it, as in Japan."
   ]
  },
  "geo-option-culture-identity-s2.4.1": {
@@ -84,18 +84,18 @@
   "q": "What is a language family, and how is it divided?",
   "a": "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains languages.",
   "d": [
-   "A set of languages descended from a common ancestor; each family divides into languages, and each language contains branches.",
-   "A set of languages spoken in a common region; each family divides into branches, and each branch contains languages.",
-   "A set of languages spoken in a common region; each family divides into languages, and each language contains branches."
+   "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains dialects.",
+   "A set of languages that share a writing system; each family divides into branches, and each branch contains languages.",
+   "A set of languages that share a writing system; each family divides into branches, and each branch contains dialects."
   ]
  },
  "geo-option-culture-identity-s2.5.1": {
   "q": "What is a dialect, and how does its size compare with a language?",
   "a": "A regional variety of a single language, so it is smaller than a language.",
   "d": [
-   "A regional variety of a whole language family, so it is larger than a language.",
-   "A written standard of a single language, so it is smaller than a language.",
-   "A written standard of a whole language family, so it is larger than a language."
+   "A set of related languages from one ancestor, so it is larger than a language.",
+   "A group of languages within one branch, so it is larger than a language.",
+   "A distinct language spoken in one region, so it is equal in size to a language."
   ]
  },
  "geo-option-culture-identity-s2.5.2": {
@@ -111,9 +111,9 @@
   "q": "On what basis are languages grouped into families, and what does that grouping show?",
   "a": "By descent from a common ancestor, which shows how languages that look different are related.",
   "d": [
-   "By number of speakers, which shows how widely each language is used across the world.",
-   "By region of the world, which shows where each language is spoken today.",
-   "By alphabet and writing system, which shows how languages that look different are related."
+   "By shared vocabulary borrowed from neighbours, which shows how far languages have influenced each other.",
+   "By the countries where they are official, which shows how states have shaped their languages.",
+   "By date of first written record, which shows how old each language is."
   ]
  },
  "geo-option-culture-identity-s2.6.0": {
@@ -126,12 +126,12 @@
   ]
  },
  "geo-option-culture-identity-s2.6.1": {
-  "q": "Which languages are listed in the Sino-Tibetan family?",
+  "q": "Which languages are listed with Mandarin and the other Chinese languages in one world language family?",
   "a": "Mandarin and other Chinese languages, Tibetan and Burmese.",
   "d": [
-   "Mandarin and other Chinese languages, Tibetan and Tamil.",
-   "Mandarin and other Chinese languages, Malay and Burmese.",
-   "Mandarin and other Chinese languages, Malay and Tamil."
+   "Mandarin and other Chinese languages, Korean and Japanese.",
+   "Mandarin and other Chinese languages, Vietnamese and Thai.",
+   "Mandarin and other Chinese languages, Hindi and Bengali."
   ]
  },
  "geo-option-culture-identity-s2.6.2": {
@@ -219,9 +219,9 @@
   "q": "Which holy book is Arabic the language of, and where is it an official language?",
   "a": "The Qur'an; it is official in over 20 states of the Middle East and North Africa.",
   "d": [
-   "The Torah; it is official in over 20 states of sub-Saharan Africa.",
-   "The Qur'an; it is official in about 5 states of sub-Saharan Africa.",
-   "The Torah; it is official in about 5 states of the Middle East and North Africa."
+   "The Qur'an; it is official in about 5 states of the Middle East and North Africa.",
+   "The Qur'an; it is official in over 20 states of sub-Saharan Africa.",
+   "The Qur'an; it is official in about 5 states of sub-Saharan Africa."
   ]
  }
 }

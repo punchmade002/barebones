@@ -4,53 +4,53 @@
   "a": "Vaccines and antibiotics, medicines that kill bacteria, which prevent or cure diseases that once killed many people.",
   "d": [
    "Vaccines and antibiotics, medicines that kill viruses, which prevent or cure diseases that once killed many people.",
-   "Vaccines and antibiotics, medicines that kill bacteria, which treat injuries that once disabled many people.",
-   "Vaccines and antibiotics, medicines that kill viruses, which treat injuries that once disabled many people."
+   "Vaccines and antibiotics, medicines that kill bacteria, which prevent or cure diseases that mainly affect infants.",
+   "Vaccines and antibiotics, medicines that boost the immune system, which prevent or cure diseases that once killed many people."
   ]
  },
  "geo-population-migration-s1.33.1": {
-  "q": "Which four factors affect death rates because clean water, enough food and access to care help people survive?",
+  "q": "Which four factors affect death rates, and why?",
   "a": "Sanitation, diet, income and health services, because clean water, enough food and access to care all help people survive.",
   "d": [
-   "Sanitation, diet, income and health services, because clean air, enough housing and access to jobs all help people survive.",
-   "Sanitation, diet, climate and religion, because clean water, enough food and access to care all help people survive.",
-   "Sanitation, diet, climate and religion, because clean air, enough housing and access to jobs all help people survive."
+   "Contraception, marriage age, women's education and religion, because they decide how many children are born.",
+   "Rainfall, relief, soils and rivers, because physical conditions decide where people can live.",
+   "Housing, jobs, taxes and transport, because they decide how many people can afford to live in an area."
   ]
  },
  "geo-population-migration-s1.34.0": {
   "q": "How does falling fertility change a population pyramid, and why?",
   "a": "Falling fertility narrows the base of the pyramid, because fewer children are born.",
   "d": [
-   "Falling fertility narrows the base of the pyramid, because fewer people survive into old age.",
-   "Falling fertility narrows the top of the pyramid, because fewer children are born.",
-   "Falling fertility narrows the top of the pyramid, because fewer people survive into old age."
+   "Falling fertility narrows the middle of the pyramid, because fewer adults reach working age.",
+   "Falling fertility widens the middle of the pyramid, because more adults delay having children.",
+   "Falling fertility narrows the base of the pyramid, because more children die in infancy."
   ]
  },
  "geo-population-migration-s1.34.1": {
   "q": "How does rising life expectancy change a population pyramid, and why?",
   "a": "Rising life expectancy widens the top of the pyramid, because more people survive into old age.",
   "d": [
-   "Rising life expectancy widens the top of the pyramid, because more children are born.",
-   "Rising life expectancy widens the base of the pyramid, because more people survive into old age.",
-   "Rising life expectancy widens the base of the pyramid, because more children are born."
+   "Rising life expectancy widens the base of the pyramid, because women live to have more children.",
+   "Rising life expectancy narrows the top of the pyramid, because retirees move abroad.",
+   "Rising life expectancy widens the top of the pyramid, because more older people migrate in."
   ]
  },
  "geo-population-migration-s1.34.2": {
   "q": "What overall effect do falling fertility and rising life expectancy have on a population's age profile?",
   "a": "The result is an older population with a higher median age.",
   "d": [
-   "The result is a younger population with a lower median age.",
-   "The result is an older population with a lower median age.",
-   "The result is a younger population with a higher median age."
+   "The result is an older population with a higher young dependency ratio.",
+   "The result is a population that is ageing more slowly, with a stable median age.",
+   "The result is an older population with a higher birth rate."
   ]
  },
  "geo-population-migration-s1.35.4": {
   "q": "How does better nutrition help raise life expectancy in a country such as Niger?",
   "a": "Better nutrition, so people are stronger against disease.",
   "d": [
-   "Better nutrition, so people avoid bites from mosquitoes.",
-   "Better nutrition, so water-borne disease is stopped.",
-   "Better nutrition, so killer diseases are prevented."
+   "Better nutrition, so people can work longer hours on farms.",
+   "Better nutrition, so mothers give birth to more babies each year.",
+   "Better nutrition, so fewer people need to migrate to cities."
   ]
  },
  "geo-population-migration-s1.37.1": {
@@ -93,9 +93,9 @@
   "q": "What kept Irish fertility high into the 1970s?",
   "a": "Strong Catholic influence, large families as the norm and little access to contraception.",
   "d": [
-   "Strong Catholic influence, late marriage as the norm and easy access to contraception.",
-   "Weak Catholic influence, large families as the norm and easy access to contraception.",
-   "Weak Catholic influence, late marriage as the norm and little access to contraception."
+   "Strong Catholic influence, early marriage as the norm and high infant mortality.",
+   "Strong Protestant influence, large families as the norm and high infant mortality.",
+   "Strong Protestant influence, early marriage as the norm and little access to contraception."
   ]
  },
  "geo-population-migration-s1.39.1": {
@@ -129,18 +129,18 @@
   "q": "When and by whom was free secondary education introduced in Ireland, and which related change lowered fertility?",
   "a": "Free secondary education, introduced in 1967 by Donogh O'Malley, and more women in third-level education.",
   "d": [
-   "Free secondary education, introduced in 1967 by Seán Lemass, and more women in third-level education.",
-   "Free secondary education, introduced in 1957 by Donogh O'Malley, and more women in third-level education.",
-   "Free secondary education, introduced in 1957 by Seán Lemass, and more women in third-level education."
+   "Free secondary education, introduced in 1967 by Seán Lemass, and more women in domestic service.",
+   "Free secondary education, introduced in 1957 by Donogh O'Malley, and more women in farm work.",
+   "Free secondary education, introduced in 1977 by Seán Lemass, and more women in third-level education."
   ]
  },
  "geo-population-migration-s1.40.1": {
-  "q": "What did the marriage bar require of women in the public service, and when was it removed?",
+  "q": "What rule limited women's employment in the Irish public service, and when was it removed?",
   "a": "It forced women in the public service to resign on marriage, and was removed in 1973.",
   "d": [
-   "It forced women in the public service to resign on marriage, and was removed in 1985.",
-   "It forced women in the public service to resign on having a child, and was removed in 1973.",
-   "It forced women in the public service to resign on having a child, and was removed in 1985."
+   "It limited women in the public service to part-time hours, and was removed in 1985.",
+   "It barred women in the public service from promotion above clerical grades, and was removed in 1973.",
+   "It forced women in the public service to resign on marriage, and was removed in 1985."
   ]
  },
  "geo-population-migration-s1.40.2": {
@@ -156,18 +156,18 @@
   "q": "Which changes in women's work and in the timing of marriage and births helped lower Irish fertility?",
   "a": "More women in paid employment, later marriage and later first births.",
   "d": [
-   "More women in paid employment, earlier marriage and earlier first births.",
-   "Fewer women in paid employment, later marriage and earlier first births.",
-   "Fewer women in paid employment, earlier marriage and later first births."
+   "More women in farm work, later marriage and later first births.",
+   "More women in paid employment, steady marriage ages and steady first births.",
+   "More women in farm work, steady marriage ages and steady first births."
   ]
  },
  "geo-population-migration-s1.40.4": {
-  "q": "Which change in religion's influence, and which household costs, helped lower Irish fertility?",
+  "q": "Which social change and which household costs helped lower Irish fertility?",
   "a": "Secularisation, so religion had less influence on daily choices, and the cost of housing and childcare.",
   "d": [
    "Secularisation, so religion had less influence on daily choices, and the cost of food and fuel.",
-   "Urbanisation, so cities had more influence on daily choices, and the cost of housing and childcare.",
-   "Urbanisation, so cities had more influence on daily choices, and the cost of food and fuel."
+   "Clericalism, so the Church had more influence on daily choices, and the cost of housing and childcare.",
+   "Clericalism, so the Church had more influence on daily choices, and the cost of food and fuel."
   ]
  },
  "geo-population-migration-s1.41.0": {
@@ -184,17 +184,17 @@
   "a": "About 3 per 1,000 live births.",
   "d": [
    "About 13 per 1,000 live births.",
-   "About 3 per 10,000 live births.",
-   "About 8 per 1,000 live births."
+   "About 8 per 1,000 live births.",
+   "About 22 per 1,000 live births."
   ]
  },
  "geo-population-migration-s1.41.b": {
   "q": "How have life expectancy and infant mortality changed in Ireland?",
   "a": "Life expectancy rose and infant mortality fell to very low levels.",
   "d": [
-   "Life expectancy rose and infant mortality rose to very high levels.",
-   "Life expectancy fell and infant mortality fell to very low levels.",
-   "Life expectancy fell and infant mortality rose to very high levels."
+   "Life expectancy rose, but infant mortality stayed at about the same level.",
+   "Life expectancy stayed the same, but infant mortality fell to very low levels.",
+   "Life expectancy rose, while infant mortality fell only to moderate levels."
   ]
  },
  "geo-population-migration-s1.43.0": {

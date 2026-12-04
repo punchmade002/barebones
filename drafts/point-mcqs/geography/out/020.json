@@ -9,60 +9,60 @@
   ]
  },
  "geo-option-culture-identity-s2.32.0": {
-  "q": "On a bar chart of languages by age group, how do you identify the age group that speaks the language most?",
+  "q": "On a bar chart of languages by age group, how do you identify which age group speaks the language most?",
   "a": "Find the tallest bar to identify the age group that speaks the language most.",
   "d": [
-   "Find the shortest bar to identify the age group that speaks the language most.",
-   "Find the widest bar to identify the age group that speaks the language most.",
-   "Find the first bar on the left to identify the age group that speaks the language most."
+   "Find the age group where all languages' bars combined are tallest to identify the age group that speaks the language most.",
+   "Find the oldest age group to identify the age group that speaks the language most.",
+   "Find the tallest bar in the youngest age group to identify the age group that speaks the language most."
   ]
  },
  "geo-option-culture-identity-s2.32.1": {
-  "q": "On a bar chart of languages by age group, how do you find one language's combined share across the groups?",
+  "q": "On a bar chart of languages by age group, how do you work out one language's overall use across the groups?",
   "a": "Add the percentages for that language across the groups to find its combined share.",
   "d": [
-   "Average the percentages for that language across the groups to find its combined share.",
-   "Multiply the percentages for that language across the groups to find its combined share.",
-   "Take the highest percentage for that language across the groups to find its combined share."
+   "Add the percentages for that language across the groups, then divide by two, to find its combined share.",
+   "Subtract the lowest percentage from the highest percentage for that language across the groups to find its combined share.",
+   "Add the percentages for all languages in one group to find that language's combined share."
   ]
  },
  "geo-option-culture-identity-s2.32.2": {
   "q": "Which age group should a promotion idea for Irish target, and what should it link the language to?",
   "a": "The group where the chart shows the lowest use, linking the language to jobs, travel or culture.",
   "d": [
-   "The group where the chart shows the lowest use, linking the language to history, politics or religion.",
-   "The group where the chart shows the highest use, linking the language to jobs, travel or culture.",
-   "The group where the chart shows the highest use, linking the language to history, politics or religion."
+   "The group where the chart shows the lowest use, linking the language to exam points, grants or school rules.",
+   "The group with the most people, linking the language to jobs, travel or culture.",
+   "The group with the most people, linking the language to exam points, grants or school rules."
   ]
  },
  "geo-option-culture-identity-s2.32.3": {
   "q": "What advantages of speaking another language do the notes list for jobs, for movement and for understanding?",
   "a": "Access to jobs with multinational companies, to travel, and to understanding another culture.",
   "d": [
-   "Access to jobs with local councils, to travel, and to better exam results.",
-   "Access to jobs with local councils, to lower taxes, and to understanding another culture.",
-   "Access to jobs with multinational companies, to lower taxes, and to better exam results."
+   "Access to jobs with local councils, to travel, and to understanding another culture.",
+   "Access to jobs with multinational companies, to travel, and to understanding another economy.",
+   "Access to jobs with local councils, to relocation grants, and to understanding another economy."
   ]
  },
  "geo-option-culture-identity-s2.32.b": {
   "skip": true
  },
  "geo-option-culture-identity-s3.0.0": {
-  "q": "What does religion shape that helps it mark group identity more strongly than nationality, and what is a moral code?",
+  "q": "What does religion shape that helps it mark group identity more strongly than nationality, and what does the last item mean?",
   "a": "Beliefs, values and moral codes, meaning the rules about right and wrong.",
   "d": [
-   "Beliefs, values and moral codes, meaning the rules about law and punishment.",
-   "Traditions, habits and legal codes, meaning the rules about right and wrong.",
-   "Traditions, habits and legal codes, meaning the rules about law and punishment."
+   "Beliefs, values and sacred texts, meaning the books that hold a religion's teachings.",
+   "Beliefs, values and rituals, meaning the ceremonies performed at worship.",
+   "Beliefs, values and customs, meaning the habits passed down in families."
   ]
  },
  "geo-option-culture-identity-s3.0.1": {
   "q": "Which built features in the landscape let a place's religion be read from what is built there?",
   "a": "Churches, mosques, temples, synagogues, holy wells, wayside shrines and cemeteries.",
   "d": [
-   "Churches, mosques, temples, synagogues, castles, harbours, courthouses and cemeteries.",
-   "Churches, mosques, temples, synagogues, holy wells, courthouses and railway stations.",
-   "Churches, mosques, temples, synagogues, castles, wayside shrines and market squares."
+   "Churches, mosques, temples, synagogues, war memorials, ring forts and market squares.",
+   "Churches, mosques, temples, synagogues, castle keeps, wayside signposts and burial mounds.",
+   "Churches, mosques, temples, synagogues, town halls, stone bridges and monuments to kings."
   ]
  },
  "geo-option-culture-identity-s3.0.2": {
@@ -78,9 +78,9 @@
   "q": "Which festivals show religion shaping the calendar, and what else does religion shape?",
   "a": "Christmas, Easter, Eid, Diwali and Yom Kippur, and it also shapes names, education and law.",
   "d": [
-   "Christmas, Easter, Eid, Diwali and Yom Kippur, and it also shapes currency, tariffs and borders.",
-   "Christmas, Easter, Eid, Black Friday and Mother's Day, and it also shapes names, education and law.",
-   "Christmas, Easter, Eid, Black Friday and Mother's Day, and it also shapes currency, tariffs and borders."
+   "Christmas, Easter, Eid, Diwali and Yom Kippur, and it also shapes names, education and taxation.",
+   "Christmas, Easter, Eid, May Day and New Year's Eve, and it also shapes names, education and law.",
+   "Christmas, Easter, Eid, May Day and New Year's Eve, and it also shapes names, education and taxation."
   ]
  },
  "geo-option-culture-identity-s3.0.4": {
@@ -111,12 +111,12 @@
   ]
  },
  "geo-option-culture-identity-s3.2.0": {
-  "q": "How are religious practice and church influence changing, and in which places?",
+  "q": "How are religious practice and church influence changing in Europe?",
   "a": "Declining in much of Europe, including Ireland and France.",
   "d": [
-   "Declining in much of Asia, including Indonesia and India.",
    "Growing in much of Europe, including Ireland and France.",
-   "Growing in much of Asia, including Indonesia and India."
+   "Stable in much of Europe, including Ireland and France.",
+   "Declining in much of Europe, though growing in Ireland and France."
   ]
  },
  "geo-option-culture-identity-s3.2.b": {
@@ -124,8 +124,8 @@
   "a": "The decline of religion's role in public life and personal practice, with an uneven trend across the world.",
   "d": [
    "The decline of religion's role in public life and personal practice, with an even trend across the world.",
-   "The growth of religion's role in public life and personal practice, with an uneven trend across the world.",
-   "The growth of religion's role in public life and personal practice, with an even trend across the world."
+   "The loss of a state's official religion through reform and revolution, with an uneven trend across the world.",
+   "The loss of a state's official religion through reform and revolution, with an even trend across the world."
   ]
  },
  "geo-option-culture-identity-s3.3.0": {
@@ -150,9 +150,9 @@
   "q": "How many religiously unaffiliated people were there in 2020, what share of the world, and who are they?",
   "a": "About 1.9 billion, about 24% of the world, and people with no religion, not a religion in themselves.",
   "d": [
-   "About 1.9 billion, about 15% of the world, and a single religion in itself with shared beliefs.",
-   "About 1.2 billion, about 24% of the world, and a single religion in itself with shared beliefs.",
-   "About 1.2 billion, about 15% of the world, and people with no religion, not a religion in themselves."
+   "About 1.2 billion, about 15% of the world, and people with no religion, not a religion in themselves.",
+   "About 1.9 billion, about 24% of the world, and followers of many small faiths grouped together, not people with no religion.",
+   "About 2 billion, about 26% of the world, and followers of many small faiths grouped together, not people with no religion."
   ]
  },
  "geo-option-culture-identity-s3.3.4": {
@@ -168,9 +168,9 @@
   "q": "Where and when was Islam founded, and where did the Hijra of 622, which begins the Islamic calendar, go?",
   "a": "Founded in Mecca in the early 7th century; the Hijra to Medina in 622 begins the Islamic calendar.",
   "d": [
-   "Founded in Mecca in the early 8th century; the Hijra to Baghdad in 622 begins the Islamic calendar.",
-   "Founded in Jerusalem in the early 7th century; the Hijra to Baghdad in 622 begins the Islamic calendar.",
-   "Founded in Jerusalem in the early 8th century; the Hijra to Medina in 622 begins the Islamic calendar."
+   "Founded in Mecca in the early 7th century; the Hijra to Damascus in 622 begins the Islamic calendar.",
+   "Founded in Jerusalem in the early 7th century; the Hijra to Medina in 622 begins the Islamic calendar.",
+   "Founded in Jerusalem in the early 7th century; the Hijra to Damascus in 622 begins the Islamic calendar."
   ]
  },
  "geo-option-culture-identity-s3.4.4": {

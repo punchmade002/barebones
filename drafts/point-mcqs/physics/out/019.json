@@ -4,8 +4,8 @@
   "a": "A labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.",
   "d": [
    "A labelled diagram, the substitution with V = IR, the current or p.d. relationship, then the final formula.",
-   "The final formula, the current or p.d. relationship, the substitution with V = IR, then a labelled diagram.",
-   "The final formula, the substitution with V = IR, the current or p.d. relationship, then a labelled diagram."
+   "The current or p.d. relationship, the substitution with V = IR, a labelled diagram, then the final formula.",
+   "A labelled diagram, the current or p.d. relationship, the final formula, then the substitution with V = IR."
   ]
  },
  "phy19-s3.3.b": {
@@ -13,8 +13,8 @@
   "a": "Start from conservation of charge, conservation of energy and V = IR. The steps give R = R₁ + R₂.",
   "d": [
    "Start from conservation of charge, conservation of energy and V = IR. The steps give 1/R = 1/R₁ + 1/R₂.",
-   "Start from conservation of charge, conservation of momentum and V = IR. The steps give R = R₁ + R₂.",
-   "Start from conservation of charge, conservation of momentum and V = IR. The steps give 1/R = 1/R₁ + 1/R₂."
+   "Start from conservation of charge, conservation of energy and Q = It. The steps give R = R₁ + R₂.",
+   "Start from conservation of charge, conservation of energy and Q = It. The steps give 1/R = 1/R₁ + 1/R₂."
   ]
  },
  "phy19-s3.4.0": {
@@ -22,8 +22,8 @@
   "a": "Draw two resistors R₁ and R₂ in parallel across a supply, showing the currents I₁ and I₂ in the branches and I in the main wire.",
   "d": [
    "Draw two resistors R₁ and R₂ in parallel across a supply, showing the p.d.s V₁ and V₂ in the branches and V in the main wire.",
-   "Draw two resistors R₁ and R₂ in series across a supply, showing the currents I₁ and I₂ in the resistors and I in the main wire.",
-   "Draw two resistors R₁ and R₂ in series across a supply, showing the p.d.s V₁ and V₂ in the resistors and V in the main wire."
+   "Draw two resistors R₁ and R₂ in parallel across a supply, showing the resistances R₁ and R₂ in the branches and R in the main wire.",
+   "Draw two resistors R₁ and R₂ in parallel across a supply, showing the charges Q₁ and Q₂ in the branches and Q in the main wire."
   ]
  },
  "phy19-s3.4.1": {
@@ -39,36 +39,36 @@
   "q": "Which relationship is applied to each branch and to the whole combination in step 3 of the parallel derivation?",
   "a": "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.",
   "d": [
-   "Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination, I = V/R.",
-   "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/(R₁ + R₂).",
-   "Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination, I = V/(R₁ + R₂)."
+   "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V²/R.",
+   "Use I = V/R for each: I₁ = V₁/R₁ and I₂ = V₂/R₂. For the combination, I = (V₁ + V₂)/R.",
+   "Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R, with I = I₁ = I₂."
   ]
  },
  "phy19-s3.4.3": {
-  "q": "After putting I₁ = V/R₁ and I₂ = V/R₂ into I = I₁ + I₂, what equation results in the parallel derivation?",
+  "q": "What equation results at step 4 of the parallel derivation?",
   "a": "V/R = V/R₁ + V/R₂.",
   "d": [
-   "R = V/R₁ + V/R₂.",
-   "R/V = R₁/V + R₂/V.",
-   "V/R = V/(R₁ + R₂)."
+   "IR = IR₁ + IR₂.",
+   "V/R = V/(R₁ + R₂).",
+   "I/R = I/R₁ + I/R₂."
   ]
  },
  "phy19-s3.4.4": {
   "q": "What is the final step of the parallel derivation, and how does the result extend to three resistors?",
   "a": "Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
   "d": [
-   "Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/(R₁ + R₂ + R₃).",
-   "Divide by V: R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
-   "Divide by V: R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/(R₁ + R₂ + R₃)."
+   "Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.",
+   "Divide by V: R = R₁R₂/(R₁ + R₂). For three resistors, R = R₁R₂R₃/(R₁ + R₂ + R₃).",
+   "Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = (1/R₁ + 1/R₂ + 1/R₃)/3."
   ]
  },
  "phy19-s3.4.b": {
-  "q": "How does the parallel derivation differ from the series one in what is shared, what divides, and which relationship is used?",
+  "q": "In the parallel derivation, which quantity is common to both branches, which one divides, and which relation is used?",
   "a": "The p.d. is shared and the current divides, so use I = V/R this time.",
   "d": [
-   "The p.d. is shared and the current divides, so use V = IR this time.",
-   "The current is shared and the p.d. divides, so use I = V/R this time.",
-   "The current is shared and the p.d. divides, so use V = IR this time."
+   "The p.d. is shared and the current divides, so use P = IV this time.",
+   "The current is shared and the p.d. divides, so use P = IV this time.",
+   "The current is shared and the p.d. divides, so use Q = It this time."
   ]
  },
  "phy19-s3.5.0": {
@@ -93,45 +93,45 @@
   "q": "What is the method for finding the equivalent resistance of a network containing both series and parallel parts?",
   "a": "Work from the inside out: replace each parallel group by its equivalent resistance, then add the series resistances.",
   "d": [
-   "Work from the inside out: add the series resistances, then replace each parallel group by its equivalent resistance.",
    "Work from the outside in: replace each parallel group by its equivalent resistance, then add the series resistances.",
-   "Work from the outside in: add the series resistances, then replace each parallel group by its equivalent resistance."
+   "Work from the inside out: replace each series group by its equivalent resistance, then add the parallel resistances.",
+   "Work from the outside in: replace each series group by its equivalent resistance, then add the parallel resistances."
   ]
  },
  "phy19-s3.5.3": {
-  "q": "What unit step must you do before adding resistances given in kΩ?",
+  "q": "How should resistances given in a mix of kΩ and Ω be handled in a calculation?",
   "a": "Convert kΩ to Ω before adding.",
   "d": [
-   "Convert kΩ to Ω after adding.",
-   "Convert kΩ to Ω only for parallel groups.",
-   "Convert kΩ to Ω only for series groups."
+   "Divide kΩ by 1000 before adding.",
+   "Multiply Ω by 1000 before adding.",
+   "Add as given, then convert the total."
   ]
  },
  "phy19-s3.5.4": {
   "q": "For a 5 Ω and a 20 Ω resistor, what are the series and the parallel equivalent resistances?",
   "a": "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω.",
   "d": [
-   "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 0.25 Ω.",
-   "Series: R = 20 − 5 = 15 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω.",
-   "Series: R = 20 − 5 = 15 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 0.25 Ω."
+   "Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 2/25, so R = 12.5 Ω.",
+   "Series: R = 5 × 20 = 100 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω.",
+   "Series: R = 5 × 20 = 100 Ω. Parallel: 1/R = 1/5 + 1/20 = 2/25, so R = 12.5 Ω."
   ]
  },
  "phy19-s3.5.5": {
   "q": "With 10 V across a parallel 5 Ω and 20 Ω pair, what is the total current and how does the check on R go?",
   "a": "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.",
   "d": [
-   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 1.5 A, and the check R = 10/1.5 = 6.7 Ω agrees.",
    "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 2.5/10 = 0.25 Ω agrees.",
-   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 1.5 A, and the check R = 1.5/10 = 0.15 Ω agrees."
+   "Each branch carries I = 10/25 = 0.40 A, the same current. The total is 0.40 A, and the check R = 10/0.40 = 25 Ω agrees.",
+   "I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is the average, 1.25 A, and the check R = 10/1.25 = 8.0 Ω agrees."
   ]
  },
  "phy19-s3.5.6": {
   "q": "What is the equivalent resistance of 4 Ω, 6 Ω and 12 Ω in parallel, and how does it compare with 4 Ω?",
   "a": "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.",
   "d": [
-   "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 0.50 Ω, smaller than 4 Ω.",
-   "1/R = 1/4 + 1/6 + 1/12 = 3/22, so R = 7.3 Ω, larger than 4 Ω.",
-   "1/R = 1/4 + 1/6 + 1/12 = 3/22, so R = 0.14 Ω, smaller than 4 Ω."
+   "The average gives R = (4 + 6 + 12)/3 = 7.3 Ω, larger than 4 Ω.",
+   "Product over sum gives R = 4 × 6 × 12/(4 + 6 + 12) = 13 Ω, larger than 4 Ω.",
+   "1/R = 4 + 6 + 12 = 22, so R = 1/22 = 0.045 Ω, smaller than 4 Ω."
   ]
  },
  "phy19-s3.5.7": {
@@ -144,7 +144,7 @@
   ]
  },
  "phy19-s3.5.b": {
-  "q": "What is equivalent resistance, and how does the method for finding it vary between series and parallel?",
+  "q": "What is equivalent resistance, and is the method for finding it the same for series and parallel arrangements?",
   "a": "The single resistance that would do the same job as a whole group; the method is different for series and parallel.",
   "d": [
    "The single resistance that would do the same job as a whole group; the method is the same for series and parallel.",
@@ -165,54 +165,54 @@
   "q": "With 0.20 A through 10 Ω and 20 Ω in series across 6.0 V, what are V₁ across the 10 Ω and V₂ across the 20 Ω, and which resistor takes the larger share?",
   "a": "V₁ = 2.0 V and V₂ = 4.0 V, adding to the 6.0 V supply; the larger resistor takes the larger share.",
   "d": [
-   "V₁ = 2.0 V and V₂ = 4.0 V, adding to the 6.0 V supply; the smaller resistor takes the larger share.",
-   "V₁ = 4.0 V and V₂ = 2.0 V, adding to the 6.0 V supply; the larger resistor takes the larger share.",
-   "V₁ = 4.0 V and V₂ = 2.0 V, adding to the 6.0 V supply; the smaller resistor takes the larger share."
+   "V₁ = 3.0 V and V₂ = 3.0 V, adding to the 6.0 V supply; the two resistors take equal shares.",
+   "V₁ = 4.0 V and V₂ = 2.0 V, adding to the 6.0 V supply; the smaller resistor takes the larger share.",
+   "V₁ = 6.0 V and V₂ = 6.0 V, each equal to the supply; the p.d. is the same across each resistor."
   ]
  },
  "phy19-s3.6.2": {
   "q": "For 6 Ω and 12 Ω in parallel across 12 V, what are the branch currents and the total current?",
   "a": "I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.",
   "d": [
-   "I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 1.5 A.",
-   "I₁ = 6/12 = 0.50 A and I₂ = 12/12 = 1.0 A, so I = 1.5 A.",
-   "I₁ = 6/12 = 0.50 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A."
+   "I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 1.5 A, the mean.",
+   "I₁ = 12/18 = 0.67 A and I₂ = 12/18 = 0.67 A, so I = 0.67 A.",
+   "I₁ = 6/6 = 1.0 A and I₂ = 6/12 = 0.50 A, so I = 1.5 A."
   ]
  },
  "phy19-s3.6.3": {
-  "q": "For 6 Ω and 12 Ω in parallel carrying 3.0 A from 12 V, what is R, how is it checked, and how does it compare?",
+  "q": "For 6 Ω and 12 Ω in parallel across 12 V, what is the equivalent resistance, how is it checked, and how does it compare with the resistors?",
   "a": "R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.",
   "d": [
-   "R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is between the two resistors.",
-   "R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is larger than both resistors.",
-   "R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is equal to the smaller resistor."
+   "R = 6 + 12 = 18 Ω, which agrees with 12/0.67 = 18 Ω, and it is larger than both resistors.",
+   "R = (6 + 12)/2 = 9.0 Ω, which agrees with 12/1.33 = 9.0 Ω, and it is between the two resistors.",
+   "R = 12 − 6 = 6.0 Ω, which agrees with 12/2.0 = 6.0 Ω, and it is equal to the smaller resistor."
   ]
  },
  "phy19-s3.6.b": {
-  "q": "Once you know the total resistance of a circuit, what do the series and parallel rules then let you find?",
+  "q": "Once you know the total resistance of a circuit, which two quantities do the series and parallel rules then give for each part?",
   "a": "The rules give the current and the p.d. in each part, and two short examples show the pattern.",
   "d": [
-   "The rules give the current and the energy in each part, and two short examples show the pattern.",
-   "The rules give the power and the p.d. in each part, and two short examples show the pattern.",
-   "The rules give the power and the energy in each part, and two short examples show the pattern."
+   "The rules give the emf and the internal resistance in each part, and two short examples show the pattern.",
+   "The rules give the resistance and the resistivity in each part, and two short examples show the pattern.",
+   "The rules give the temperature and the resistivity in each part, and two short examples show the pattern."
   ]
  },
  "phy19-s3.7.0": {
   "q": "What are the first three steps for solving a mixed network, ending with the total current?",
   "a": "1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.",
   "d": [
-   "1. Add the series resistances to get the total R. 2. Replace the parallel groups by single resistors. 3. Find the total current I = V/R.",
-   "1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = R/V.",
-   "1. Add the series resistances to get the total R. 2. Replace the parallel groups by single resistors. 3. Find the total current I = R/V."
+   "1. Replace the series parts by single resistors. 2. Add the parallel resistances to get the total R. 3. Find the total current I = V/R.",
+   "1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R₁ using the first resistor.",
+   "1. Replace the series parts by single resistors. 2. Add the parallel resistances to get the total R. 3. Find the total current I = V/R₁ using the first resistor."
   ]
  },
  "phy19-s3.7.1": {
   "q": "What are steps 4 to 6 of the mixed network method for finding p.d.s, branch currents and a check?",
   "a": "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.",
   "d": [
-   "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using the supply p.d. 6. Check the branch currents add to the total.",
    "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents are all equal.",
-   "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using the supply p.d. 6. Check the branch currents are all equal."
+   "4. Find the p.d. across each series part with V = IR, and across a parallel group by adding the p.d.s of its branches. 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.",
+   "4. Find the p.d. across each series part with V = IR, and across a parallel group by adding the p.d.s of its branches. 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents are all equal."
   ]
  },
  "phy19-s3.7.2": {

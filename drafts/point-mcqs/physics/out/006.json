@@ -3,9 +3,9 @@
   "q": "What does the experiment part of the investigation involve you doing, from hypothesis to conclusions?",
   "a": "Generate a hypothesis, plan and design the experiment, carry it out and gather primary data, analyse the data, and form conclusions.",
   "d": [
-   "Generate a hypothesis, plan and design the experiment, carry it out and gather secondary data, analyse the data, and form conclusions.",
    "Receive a hypothesis, plan and design the experiment, carry it out and gather primary data, analyse the data, and form conclusions.",
-   "Receive a hypothesis, plan and design the experiment, carry it out and gather secondary data, analyse the data, and form conclusions."
+   "Generate a hypothesis, follow the class experiment, carry it out and gather primary data, analyse the data, and form conclusions.",
+   "Receive a hypothesis, follow the class experiment, carry it out and gather primary data, analyse the data, and form conclusions."
   ]
  },
  "phy1-s6.2.2": {
@@ -40,8 +40,8 @@
   "a": "Give an authentic account of how the work unfolded and say how the process might be revised; the aim is to learn from the process, not only the final product.",
   "d": [
    "Give an idealised account of how the work unfolded and say how the process might be revised; the aim is to learn from the process, not only the final product.",
-   "Give an authentic account of how the work unfolded and say how the process might be revised; the aim is to present the final product, not the process.",
-   "Give an idealised account of how the work unfolded and say how the process might be revised; the aim is to present the final product, not the process."
+   "Give an authentic account of how the work unfolded and list the equipment you used; the aim is to show the work went as planned, not the process.",
+   "Give an idealised account of how the work unfolded and list the equipment you used; the aim is to show the work went as planned, not the process."
   ]
  },
  "phy1-s6.2.b": {
@@ -49,35 +49,35 @@
   "a": "Two linked parts, research and experiment, plus the report that brings them together; it is not only an experiment.",
   "d": [
    "Two separate parts, research and experiment, plus the report that compares them; it is not only an experiment.",
-   "Two linked parts, research and experiment, plus the report that brings them together; it is judged on the experiment alone.",
-   "Two separate parts, research and experiment, plus the report that compares them; it is judged on the experiment alone."
+   "Two linked parts, research and experiment, plus the report that brings them together; it is an experiment, with the research done afterwards.",
+   "Two separate parts, research and experiment, plus the report that compares them; it is an experiment, with the research done afterwards."
   ]
  },
  "phy1-s6.3.0": {
   "q": "What marks high achievement in knowledge and understanding?",
   "a": "Engage thoroughly with the concepts, describe clearly the purpose of the investigation, and describe the physical phenomena accurately using appropriate means.",
   "d": [
-   "Engage thoroughly with the concepts, describe only briefly the purpose of the investigation, and describe the physical phenomena in general terms using appropriate means.",
-   "Engage in a limited way with the concepts, describe clearly the purpose of the investigation, and describe the physical phenomena in general terms using appropriate means.",
-   "Engage in a limited way with the concepts, describe only briefly the purpose of the investigation, and describe the physical phenomena accurately using appropriate means."
+   "Engage thoroughly with the concepts, state clearly the testable hypothesis, and describe the real-world links accurately using appropriate means.",
+   "Use a large number of varied sources, describe clearly the purpose of the investigation, and describe the real-world links accurately using appropriate means.",
+   "Use a large number of varied sources, state clearly the testable hypothesis, and describe the physical phenomena accurately using appropriate means."
   ]
  },
  "phy1-s6.3.1": {
   "q": "How do the moderate and low levels of knowledge and understanding differ?",
   "a": "At a moderate level you engage with the concepts and describe the purpose and the phenomena; at a low level there is limited engagement and little attempt to outline the phenomena.",
   "d": [
-   "At a moderate level you engage with the concepts and describe the phenomena but not the purpose; at a low level there is limited engagement and little attempt to outline the phenomena.",
-   "At a moderate level you engage with the concepts and describe the purpose and the phenomena; at a low level there is thorough engagement but little attempt to describe the purpose.",
-   "At a moderate level you engage with the concepts and describe the phenomena but not the purpose; at a low level there is thorough engagement but little attempt to describe the purpose."
+   "At a moderate level you engage with the concepts and describe the phenomena but not the purpose; at a low level there is limited engagement and little attempt to state the purpose.",
+   "At a moderate level there is limited engagement and little attempt to outline the phenomena; at a low level you engage with the concepts and describe the purpose and the phenomena.",
+   "At a moderate level you describe the purpose and the phenomena without engaging with the concepts; at a low level there is limited engagement and little attempt to state the purpose."
   ]
  },
  "phy1-s6.3.2": {
   "q": "In the investigating area, what marks high achievement for sources and for the hypothesis?",
   "a": "A large number of varied, balanced and referenced sources and, where appropriate, a testable hypothesis underpinned by physics theory.",
   "d": [
-   "A number of balanced, mostly referenced sources and, where appropriate, a testable hypothesis underpinned by physics theory.",
+   "A large number of sources chosen to support the conclusion and, where appropriate, a testable hypothesis underpinned by physics theory.",
    "A large number of varied, balanced and referenced sources and, where appropriate, a testable hypothesis taken from a class experiment.",
-   "A number of balanced, mostly referenced sources and, where appropriate, a testable hypothesis taken from a class experiment."
+   "A large number of sources chosen to support the conclusion and, where appropriate, a testable hypothesis taken from a class experiment."
   ]
  },
  "phy1-s6.3.4": {
@@ -103,8 +103,8 @@
   "a": "You design an investigation leading to high-quality data presentation and analysis, and include new directions or approaches at your own initiative as the work progresses.",
   "d": [
    "You design an investigation leading to high-quality data presentation and analysis, and include new directions or approaches at your teacher's suggestion as the work progresses.",
-   "You design an investigation leading to a large volume of data and routine analysis, and include new directions or approaches at your own initiative as the work progresses.",
-   "You design an investigation leading to a large volume of data and routine analysis, and include new directions or approaches at your teacher's suggestion as the work progresses."
+   "You design an investigation leading to good-quality data presentation and analysis, and include minor extensions or alterations to the plan as the work progresses.",
+   "You design an investigation leading to good-quality data presentation and analysis, and include new directions or approaches at your teacher's suggestion as the work progresses."
   ]
  },
  "phy1-s6.4.1": {
@@ -120,27 +120,27 @@
   "q": "In the relating-to-society area, what does 'real-world' mean?",
   "a": "The broader issue the topic relates to, such as energy, the environment, health or technology, not just the equipment you used.",
   "d": [
-   "The equipment and methods the topic relies on, such as sensors, meters or data loggers, not just the wider issue.",
-   "The place of the topic in the syllabus, such as mechanics, waves, electricity or optics, not just the equipment you used.",
-   "The theory behind the topic, such as formulae, laws, definitions and units, not just the equipment you used."
+   "The real-life setting where you took your measurements, such as the lab or school hall, not just the equipment you used.",
+   "The history of the topic, such as who discovered it and when, not just the equipment you used.",
+   "The careers that use the topic, such as engineering, medicine or teaching, not just the equipment you used."
   ]
  },
  "phy1-s6.4.4": {
   "q": "Which set lists signs of low achievement to avoid, covering sources, errors and conclusions?",
   "a": "No thought about the reliability of sources, no identified sources of error, and limited or no conclusions.",
   "d": [
-   "No thought about the reliability of sources, a full list of identified sources of error, and cautious, justified conclusions.",
-   "Careful checking of the reliability of sources, no identified sources of error, and cautious, justified conclusions.",
-   "Careful checking of the reliability of sources, a full list of identified sources of error, and limited or no conclusions."
+   "No thought about the reliability of sources, errors named but not discussed, and conclusions that repeat the hypothesis.",
+   "Few sources used, no identified sources of error, and conclusions that repeat the hypothesis.",
+   "Few sources used, errors named but not discussed, and limited or no conclusions."
   ]
  },
  "phy1-s6.4.b": {
   "q": "What do the communicating and relating-to-society areas reward, and why learn the signs of low achievement?",
   "a": "They reward how you present the work and how far you look beyond the experiment; learn the signs of low achievement to avoid them.",
   "d": [
-   "They reward how you present the work and how closely you follow the class experiment; learn the signs of low achievement to avoid them.",
-   "They reward how much data you collect and how far you look beyond the experiment; learn the signs of low achievement to avoid them.",
-   "They reward how much data you collect and how closely you follow the class experiment; learn the signs of low achievement to avoid them."
+   "They reward how much data you collect and how closely you follow the class experiment; learn the signs of low achievement to check other students' reports.",
+   "They reward how long your report is and how many sources you cite; learn the signs of low achievement to estimate your final grade.",
+   "They reward how much data you collect and how closely you follow the class experiment; learn the signs of low achievement to estimate your final grade."
   ]
  },
  "phy1-s6.5.0": {
@@ -149,7 +149,7 @@
   "d": [
    "The notes on error and how to analyse data.",
    "The notes on questions, hypotheses and designing investigations.",
-   "The notes on units, dimensions and orders of magnitude."
+   "The notes on measuring instruments, equipment and safety."
   ]
  },
  "phy1-s6.5.1": {
@@ -158,7 +158,7 @@
   "d": [
    "The notes on how science works and science in society.",
    "The notes on error and how to analyse data.",
-   "The notes on units, dimensions and orders of magnitude."
+   "The notes on research, sources and evaluating bias."
   ]
  },
  "phy1-s6.5.2": {
@@ -174,18 +174,18 @@
   "q": "Where are correct units, prefixes, significant figures and checking an answer is reasonable taught?",
   "a": "The notes on units, dimensions and orders of magnitude.",
   "d": [
-   "The notes on how science works and science in society.",
-   "The notes on questions, hypotheses and designing investigations.",
-   "The notes on error and how to analyse data."
+   "The notes on error and how to analyse data.",
+   "The notes on measuring instruments, scales and calibration.",
+   "The notes on equipment, variables and fair design."
   ]
  },
  "phy1-s6.5.5": {
   "q": "Where is relating to society, through economic, social, sustainability and ethical considerations, taught?",
   "a": "The notes on how science works and science in society.",
   "d": [
-   "The notes on error and how to analyse data.",
    "The notes on questions, hypotheses and designing investigations.",
-   "The notes on units, dimensions and orders of magnitude."
+   "The notes on communicating findings and integrity in reports.",
+   "The notes on safety, equipment and risk in experiments."
   ]
  },
  "phy1-s6.5.6": {
@@ -210,9 +210,9 @@
   "q": "What habit should you adopt with the investigative log, and when should you record your reasons?",
   "a": "Start early and keep the log up to date, writing down why each decision was made as you make it.",
   "d": [
-   "Start early and keep the log up to date, writing down why each decision was made when you write the report.",
-   "Start after planning and keep the log up to date, writing down why each decision was made as you make it.",
-   "Start after planning and keep the log up to date, writing down why each decision was made when you write the report."
+   "Start after planning and write the log at the end, writing down why each decision was made when you write the report.",
+   "Start after the first experiment and copy the log up neatly, writing down why each decision was made as you review the results.",
+   "Start after planning and keep the log up to date, writing down only the final choices without the reasons behind them."
   ]
  },
  "phy1-s6.6.5": {

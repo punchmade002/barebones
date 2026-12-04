@@ -1,20 +1,20 @@
 {
  "phy18-s2.9.3": {
-  "q": "In the field pattern investigation, what do the seeds do once the supply is switched on, and what does that show?",
+  "q": "In the investigation, what do the seeds do once the supply is switched on, and what does that let you see?",
   "a": "The seeds line up along the field lines, so the pattern becomes visible.",
   "d": [
-   "The seeds line up along the field lines, so the field strength can be read off.",
-   "The seeds gather around the electrodes, so the pattern becomes visible.",
-   "The seeds gather around the electrodes, so the field strength can be read off."
+   "The seeds line up along the field lines, so the direction of the field can be seen.",
+   "The seeds gather around the electrodes, so the charged regions become visible.",
+   "The seeds line up along the equipotential lines, so the potential pattern becomes visible."
   ]
  },
  "phy18-s2.9.4": {
-  "q": "What do different shaped electrodes do to the seed pattern, and which way do the field lines run?",
+  "q": "How does electrode shape relate to the seed pattern, and which way do the field lines run?",
   "a": "Different shaped electrodes give different patterns, and the lines run from the positive electrode to the negative one.",
   "d": [
    "Different shaped electrodes give different patterns, and the lines run from the negative electrode to the positive one.",
-   "Different shaped electrodes give the same pattern, and the lines run from the positive electrode to the negative one.",
-   "Different shaped electrodes give the same pattern, and the lines run from the negative electrode to the positive one."
+   "Different shaped electrodes give the same pattern at a different strength, and the lines run from the positive electrode to the negative one.",
+   "Different shaped electrodes give the same pattern at a different strength, and the lines run from the negative electrode to the positive one."
   ]
  },
  "phy18-s2.9.5": {
@@ -31,8 +31,8 @@
   "a": "Small insulating grains line up along the field lines in an oil bath, showing the shape of the field between the electrodes.",
   "d": [
    "Small conducting grains line up along the field lines in an oil bath, showing the shape of the field between the electrodes.",
-   "Small insulating grains line up across the field lines in an oil bath, showing the shape of the field between the electrodes.",
-   "Small conducting grains line up across the field lines in an oil bath, showing the shape of the field between the electrodes."
+   "Small insulating grains clump at the positive electrode in an oil bath, showing the size of the charge on the electrodes.",
+   "Small insulating grains line up along the field lines in an oil bath, showing the direction of current between the electrodes."
   ]
  },
  "phy18-s2.10.0": {
@@ -48,9 +48,9 @@
   "q": "What is the volt in terms of other units, and what does 1 V mean for the work done on a charge?",
   "a": "The volt is a joule per coulomb (1 V = 1 J C⁻¹): 1 joule of work is done moving 1 coulomb of charge.",
   "d": [
-   "The volt is a coulomb per joule (1 V = 1 C J⁻¹): 1 coulomb of charge is moved by 1 joule of work.",
-   "The volt is a joule per second (1 V = 1 J s⁻¹): 1 joule of work is done in 1 second.",
-   "The volt is a joule per ampere (1 V = 1 J A⁻¹): 1 joule of work is done per 1 ampere of current."
+   "The volt is a coulomb per joule (1 V = 1 C J⁻¹): 1 coulomb of charge is moved when 1 joule of work is done.",
+   "The volt is a watt per coulomb (1 V = 1 W C⁻¹): 1 watt of power is used moving 1 coulomb of charge.",
+   "The volt is a joule per electron (1 V = 1 J e⁻¹): 1 joule of work is done moving 1 electron of charge."
   ]
  },
  "phy18-s2.10.2": {
@@ -58,8 +58,8 @@
   "a": "Against the field work is done on it and it goes to a higher potential; along the field the field does the work and it goes to a lower potential.",
   "d": [
    "Against the field work is done on it and it goes to a lower potential; along the field the field does the work and it goes to a higher potential.",
-   "Against the field work is done on it and it goes to a higher potential; along the field the field does the work and it goes to a higher potential.",
-   "Against the field work is done on it and it goes to a lower potential; along the field the field does the work and it goes to a lower potential."
+   "Against the field the field does the work and it goes to a lower potential; along the field work is done on it and it goes to a higher potential.",
+   "Against the field the field does the work and it goes to a higher potential; along the field work is done on it and it goes to a lower potential."
   ]
  },
  "phy18-s2.10.3": {
@@ -72,21 +72,21 @@
   ]
  },
  "phy18-s2.10.4": {
-  "q": "In a uniform field between parallel plates, how does potential change across the gap, and which plate is at the higher potential?",
+  "q": "In a uniform field between parallel plates, how does potential change across the gap, and where is the potential highest?",
   "a": "The potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.",
   "d": [
-   "The potential rises from the positive plate to the negative plate, so the negative plate is at the higher potential.",
-   "The potential stays constant from the positive plate to the negative plate, so both plates are at the same potential.",
-   "The potential falls from the negative plate to the positive plate, so the negative plate is at the higher potential."
+   "The potential falls from the negative plate to the positive plate, so the negative plate is at the higher potential.",
+   "The potential rises then falls across the gap, so the midpoint between the plates is at the higher potential.",
+   "The potential falls then rises across the gap, so both plates are at a higher potential than the midpoint."
   ]
  },
  "phy18-s2.10.5": {
   "q": "How does raising a mass against gravity compare with moving a charge in an electric field, and what is higher potential like?",
   "a": "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the field gives it electric potential energy; higher potential is like greater height.",
   "d": [
-   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge along the field gives it electric potential energy; higher potential is like greater height.",
-   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the field gives it electric potential energy; higher potential is like lower height.",
-   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge along the field gives it electric potential energy; higher potential is like lower height."
+   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the field gives it electric potential energy; higher potential is like greater mass.",
+   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the field gives it electric potential energy; higher potential is like greater speed.",
+   "Raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the field gives it electric potential energy; higher potential is like greater depth."
   ]
  },
  "phy18-s2.10.6": {
@@ -99,21 +99,21 @@
   ]
  },
  "phy18-s2.10.b": {
-  "q": "What does moving a charge through a field involve, what is it compared to, and what does potential difference measure?",
+  "q": "What does moving a charge through a field involve, and what does potential difference measure?",
   "a": "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit charge.",
   "d": [
    "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit time.",
-   "It takes work or releases it, just as stretching a spring does; potential difference measures energy per unit charge.",
-   "It takes work or releases it, just as stretching a spring does; potential difference measures energy per unit time."
+   "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit distance.",
+   "It takes work or releases it, just as lifting a mass in gravity does; potential difference measures energy per unit mass."
   ]
  },
  "phy18-s2.11.0": {
   "q": "What is the Higher Level formula for potential difference, what are the units of W and q, and how is it rearranged?",
   "a": "V = W/q, with W in joules and q in coulombs; rearranged, W = qV and q = W/V.",
   "d": [
-   "V = W/q, with W in joules and q in coulombs; rearranged, W = V/q and q = WV.",
-   "V = W/q, with W in coulombs and q in joules; rearranged, W = qV and q = W/V.",
-   "V = W/q, with W in coulombs and q in joules; rearranged, W = V/q and q = WV."
+   "V = q/W, with W in joules and q in coulombs; rearranged, q = WV and W = q/V.",
+   "V = Wq, with W in joules and q in coulombs; rearranged, W = V/q and q = V/W.",
+   "V = W/q, with W in newtons and q in amperes; rearranged, W = qV and q = W/V."
   ]
  },
  "phy18-s2.11.1": {
@@ -122,7 +122,7 @@
   "d": [
    "V = Wq = 0.60 × 0.20 = 0.12 V.",
    "V = q/W = 0.20/0.60 = 0.33 V.",
-   "V = W/q = 0.60/0.020 = 30 V."
+   "V = W/q² = 0.60/0.040 = 15 V."
   ]
  },
  "phy18-s2.11.2": {
@@ -131,7 +131,7 @@
   "d": [
    "W = qV = 12 mJ; equally, 12 mJ for 3.0 µC gives 4.0 kV.",
    "W = q/V = 0.75 µJ; equally, 0.75 µJ for 3.0 µC gives 0.25 V.",
-   "W = q + V = 7.0 µJ; equally, 7.0 µJ for 3.0 µC gives 2.3 V."
+   "W = qV = 1.2 µJ; equally, 1.2 µJ for 3.0 µC gives 0.40 V."
   ]
  },
  "phy18-s2.11.b": {
@@ -139,8 +139,8 @@
   "a": "At Higher Level the definition is written as a formula, used to find the work done on a charge or the potential difference between two points.",
   "d": [
    "At Ordinary Level the definition is written as a formula, used to find the work done on a charge or the potential difference between two points.",
-   "At Higher Level the definition is written as a formula, used to find the current in a wire or the resistance between two points.",
-   "At Ordinary Level the definition is written as a formula, used to find the current in a wire or the resistance between two points."
+   "At Higher Level the definition is written as a formula, used to find the force on a charge or the field strength between two points.",
+   "At Ordinary Level the definition is written as a formula, used to find the force on a charge or the field strength between two points."
   ]
  },
  "phy19-s1.0.0": {
@@ -157,17 +157,17 @@
   "a": "The rate of flow of charge, I = q/t, with I in amperes, q in coulombs and t in seconds.",
   "d": [
    "The rate of flow of charge, I = q/t, with I in amperes, q in coulombs and t in minutes.",
-   "The rate of flow of charge, I = t/q, with I in amperes, q in coulombs and t in seconds.",
-   "The rate of flow of charge, I = t/q, with I in amperes, q in coulombs and t in minutes."
+   "The energy carried per unit charge, I = W/q, with I in amperes, W in joules and q in coulombs.",
+   "The rate of flow of energy, I = W/t, with I in amperes, W in joules and t in seconds."
   ]
  },
  "phy19-s1.3.0": {
-  "q": "What is potential difference between two points in a circuit, and what is its formula?",
+  "q": "What is potential difference in a circuit, and what is its formula?",
   "a": "The work done (energy transferred) per unit charge moving between two points in a circuit: V = W/q.",
   "d": [
    "The work done (energy transferred) per unit charge moving round the whole circuit: V = W/q.",
    "The work done (energy transferred) per unit time between two points in a circuit: V = W/t.",
-   "The work done (energy transferred) per unit time moving round the whole circuit: V = W/t."
+   "The work done (energy transferred) per unit current between two points in a circuit: V = W/I."
   ]
  },
  "phy19-s1.4.0": {
@@ -184,8 +184,8 @@
   "a": "Both are energy per unit charge, measured in volts: emf is energy given to each coulomb by the source, p.d. is energy taken by a component.",
   "d": [
    "Both are energy per unit charge, measured in volts: emf is energy taken from each coulomb by a component, p.d. is energy given by the source.",
-   "Both are energy per unit time, measured in watts: emf is energy given to each coulomb by the source, p.d. is energy taken by a component.",
-   "Both are energy per unit time, measured in watts: emf is energy taken from each coulomb by a component, p.d. is energy given by the source."
+   "Both are energy per unit charge, measured in joules: emf is energy given to each coulomb by the source, p.d. is energy taken by a component.",
+   "Both are energy per unit charge, measured in volts: emf is energy lost from each coulomb in the connecting wires, p.d. is energy taken by a component."
   ]
  },
  "phy19-s1.4.3": {
@@ -201,27 +201,27 @@
   "q": "Which circle symbols are used for an ammeter, a voltmeter and an ohmmeter?",
   "a": "Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.",
   "d": [
-   "Ammeter: a circle with V. Voltmeter: a circle with A. Ohmmeter: a circle with Ω.",
-   "Ammeter: a circle with A. Voltmeter: a circle with Ω. Ohmmeter: a circle with V.",
-   "Ammeter: a circle with Ω. Voltmeter: a circle with A. Ohmmeter: a circle with V."
+   "Ammeter: a circle with V. Voltmeter: a circle with A. Ohmmeter: a circle with a cross.",
+   "Ammeter: a circle with V. Voltmeter: a circle with a cross. Ohmmeter: a circle with A.",
+   "Ammeter: a circle with G. Voltmeter: a circle with A. Ohmmeter: a circle with V."
   ]
  },
  "phy19-s1.7.1": {
   "q": "What does a switch do in a circuit, and what happens when it is open?",
   "a": "It opens or closes the circuit; an open switch breaks the circuit, so no current flows.",
   "d": [
-   "It opens or closes the circuit; an open switch short-circuits the component, so a larger current flows.",
-   "It raises or lowers the current; an open switch breaks the circuit, so no current flows.",
-   "It raises or lowers the current; an open switch short-circuits the component, so a larger current flows."
+   "It reverses the current in the circuit; an open switch sends the current backwards, so it flows the other way.",
+   "It adjusts the size of the current; an open switch gives a very high resistance, so only a small current flows.",
+   "It supplies the emf; an open switch halves the emf, so the current halves."
   ]
  },
  "phy19-s1.7.4": {
-  "q": "What does a variable resistor (rheostat) change, and how is it connected to adjust the current?",
+  "q": "What does a variable resistor (rheostat) do, and how is it connected to use it?",
   "a": "Its resistance can be changed, so it changes the current; use it in series with the component to adjust the current.",
   "d": [
    "Its resistance can be changed, so it changes the current; use it in parallel with the component to adjust the current.",
    "Its resistance can be changed, so it changes the emf; use it in series with the component to adjust the emf.",
-   "Its resistance can be changed, so it changes the emf; use it in parallel with the component to adjust the emf."
+   "Its resistance is fixed, so it limits the current; use it in parallel with the component to set the current."
   ]
  }
 }

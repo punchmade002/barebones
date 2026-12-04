@@ -3,54 +3,54 @@
   "q": "What must planners link new land-use zones to, and what happens if they do not?",
   "a": "Link them to public transport, or the zones generate car journeys and congestion.",
   "d": [
-   "Link them to the motorway network, or the zones generate car journeys and congestion.",
-   "Link them to public transport, or the zones generate empty buildings and falling rents.",
-   "Link them to the motorway network, or the zones generate empty buildings and falling rents."
+   "Link them to the water supply, or the zones generate pollution and flooding.",
+   "Link them to existing schools, or the zones generate overcrowding and long waiting lists.",
+   "Link them to the electricity grid, or the zones generate blackouts and rising bills."
   ]
  },
  "geo-urban-s4.12.0": {
   "q": "Where is accessibility greatest in a city, and what is the point of highest land value called?",
   "a": "At the centre, where competition for sites is fiercest, at the peak land value intersection (PLVI).",
   "d": [
-   "At the centre, where competition for sites is fiercest, at the bid-rent threshold point (BRTP).",
-   "At ring-road junctions, where competition for sites is fiercest, at the peak land value intersection (PLVI).",
-   "At ring-road junctions, where competition for sites is fiercest, at the bid-rent threshold point (BRTP)."
+   "At ring-road junctions, where traffic is heaviest, at the central rent maximum (CRM).",
+   "Along main roads out of the city, where traffic is heaviest, at the prime rent intersection (PRI).",
+   "At suburban centres, where space is most limited, at the bid-rent threshold point (BRTP)."
   ]
  },
  "geo-urban-s4.12.1": {
   "q": "How do land values change with distance from the city centre, and why?",
   "a": "Land values fall with distance, because each step outwards means less accessibility.",
   "d": [
-   "Land values fall with distance, because each step outwards means fewer planning restrictions.",
-   "Land values rise with distance, because each step outwards means more available space.",
-   "Land values rise with distance, because each step outwards means cheaper construction."
+   "Land values rise with distance, because each step outwards means a more attractive environment.",
+   "Land values stay the same with distance, because each step outwards means equal access to services.",
+   "Land values peak halfway out, because each step outwards means more space and more services."
   ]
  },
  "geo-urban-s4.12.b": {
   "q": "Who put forward bid-rent theory and when, and what does bid-rent mean?",
   "a": "William Alonso in 1964; bid-rent is the most a user can afford to pay for a plot of land.",
   "d": [
-   "William Alonso in 1964; bid-rent is the lowest rent a landowner will accept for a plot of land.",
-   "Ernest Burgess in 1925; bid-rent is the most a user can afford to pay for a plot of land.",
-   "Ernest Burgess in 1925; bid-rent is the lowest rent a landowner will accept for a plot of land."
+   "Homer Hoyt in 1939; bid-rent is the rent a landowner actually charges for a plot of land.",
+   "Walter Christaller in 1933; bid-rent is the average rent paid across a city for a plot of land.",
+   "Ernest Burgess in 1925; bid-rent is the rent set by the council for a plot of land."
   ]
  },
  "geo-urban-s4.13.2": {
   "q": "What is gentrification, and what does it do to prices and existing residents?",
   "a": "Better-off people move into and renovate a poorer inner-city area, raising prices and displacing lower-income residents.",
   "d": [
-   "Better-off people move into and renovate a poorer inner-city area, lowering prices and attracting more social housing.",
-   "Lower-income people move out of a wealthy suburban area into the inner city, raising prices and displacing existing residents.",
-   "Lower-income people move out of a wealthy suburban area into the inner city, lowering prices and attracting more social housing."
+   "Councils buy and renovate a poorer inner-city area, keeping prices low and rehousing existing residents.",
+   "Developers clear a poorer inner-city area completely, rebuilding it as offices and displacing all residents.",
+   "Better-off people move out of a wealthy inner-city area, lowering prices and attracting lower-income residents."
   ]
  },
  "geo-urban-s4.14.2": {
-  "q": "Which Dublin area shows gentrification, and where is Google's European headquarters, known as 'Silicon Docks'?",
+  "q": "Which Dublin area shows gentrification, and where in it is Google's European headquarters?",
   "a": "The Docklands, with Google's European headquarters at Grand Canal Dock, known as 'Silicon Docks'.",
   "d": [
-   "The Docklands, with Google's European headquarters at Ballsbridge, known as 'Silicon Docks'.",
-   "Ballymun, with Google's European headquarters at Grand Canal Dock, known as 'Silicon Docks'.",
-   "Ballymun, with Google's European headquarters at Ballsbridge, known as 'Silicon Docks'."
+   "Temple Bar, with Google's European headquarters at Dame Street, known as 'Silicon Quarter'.",
+   "Smithfield, with Google's European headquarters at the Old Jameson Distillery, known as 'Silicon Yard'.",
+   "Dundrum, with Google's European headquarters at the Town Centre, known as 'Silicon Village'."
   ]
  },
  "geo-urban-s4.15.5": {
@@ -63,66 +63,66 @@
   ]
  },
  "geo-urban-s4.17.4": {
-  "q": "What do compact growth and brownfield targets in the National Planning Framework aim to do?",
+  "q": "What do the growth targets in the National Planning Framework aim to do?",
   "a": "Build on land within existing settlements, rather than spreading outwards onto new land.",
   "d": [
-   "Build on undeveloped land at the edge of cities, rather than reusing old urban land.",
-   "Build new towns away from existing cities, rather than adding to the built-up area.",
-   "Protect rings of open land around cities, rather than allowing building near the centre."
+   "Build on greenfield land at the edge of settlements, rather than reusing land within them.",
+   "Move growth into new towns beyond the commuter belt, rather than adding to existing settlements.",
+   "Protect rings of green belt around cities, rather than allowing building within existing settlements."
   ]
  },
  "geo-volcanoes-earthquakes-s2.0.2": {
   "q": "In the earthquake cycle, what happens when stress exceeds the strength of the rock?",
   "a": "The rock fractures or slips suddenly along a fault, a crack in the crust along which rock can move.",
   "d": [
-   "The rock fractures or slips suddenly along a fold, a bend in the crust along which rock can flex.",
-   "The rock bends or flexes slowly along a fault, a crack in the crust along which rock can move.",
-   "The rock bends or flexes slowly along a fold, a bend in the crust along which rock can flex."
+   "The rock melts and rises suddenly along a vent, an opening in the crust along which magma can move.",
+   "The rock is eroded and slides suddenly down a slope, a tilted surface of the crust along which material can move.",
+   "The plates stop moving suddenly along a boundary, the line in the crust along which plates can meet."
   ]
  },
  "geo-volcanoes-earthquakes-s2.1.0": {
   "q": "What is the focus (hypocentre) of an earthquake, and where is it found?",
   "a": "The point where the rupture begins, inside the crust, so it is always underground.",
   "d": [
-   "The point where the rupture begins, on the surface, so it is always visible.",
-   "The point where shaking is usually strongest, inside the crust, so it is always underground.",
-   "The point where shaking is usually strongest, on the surface, so it is always visible."
+   "The point where shaking is usually strongest, on the surface, so it is always above ground.",
+   "The point where the fault line reaches the surface, along the crack, so it is always visible.",
+   "The point where seismic waves finally die out, far from the fault, so it is always at the surface."
   ]
  },
  "geo-volcanoes-earthquakes-s2.1.1": {
   "q": "What is the epicentre of an earthquake, and how strong is the shaking there?",
   "a": "The point on the surface directly above the focus, where shaking is usually strongest.",
   "d": [
-   "The point on the surface directly above the focus, where shaking is usually weakest.",
-   "The point in the crust directly below the focus, where shaking is usually strongest.",
-   "The point in the crust directly below the focus, where shaking is usually weakest."
+   "The point on the surface where the fault line ends, where shaking is usually strongest.",
+   "The point on the surface farthest from the focus, where shaking is usually weakest.",
+   "The point on the surface where seismic waves are first recorded, where shaking is usually weakest."
   ]
  },
  "geo-volcanoes-earthquakes-s2.1.3": {
   "q": "What are seismic (shock) waves, where do they start and which way do they spread?",
   "a": "Waves of energy spreading out from the focus in all directions.",
   "d": [
-   "Waves of energy spreading out from the focus along the fault only.",
    "Waves of energy spreading out from the epicentre in all directions.",
-   "Waves of energy spreading out from the epicentre along the fault only."
+   "Waves of energy spreading out from the fault line in two opposite directions.",
+   "Waves of energy spreading out from the epicentre across the surface in rings."
   ]
  },
  "geo-volcanoes-earthquakes-s5.0.0": {
   "q": "Which structures does compression produce, and at what kind of plate movement does it occur?",
   "a": "Folds and reverse or thrust faults, where plates converge, meaning move towards each other.",
   "d": [
-   "Folds and reverse or thrust faults, where plates diverge, meaning move away from each other.",
-   "Tear or strike-slip faults, where plates converge, meaning move towards each other.",
-   "Tear or strike-slip faults, where plates diverge, meaning move away from each other."
+   "Normal faults, where plates diverge, meaning move away from each other.",
+   "Tear or strike-slip faults, where plates slide past each other, meaning move side by side.",
+   "Folds and normal faults, where plates slide past each other, meaning move side by side."
   ]
  },
  "geo-volcanoes-earthquakes-s5.0.1": {
   "q": "Which structures does tension produce, and at what kind of plate movement does it occur?",
   "a": "Normal faults, where plates diverge, meaning move away from each other.",
   "d": [
-   "Normal faults, where plates converge, meaning move towards each other.",
-   "Tear or strike-slip faults, where plates diverge, meaning move away from each other.",
-   "Tear or strike-slip faults, where plates converge, meaning move towards each other."
+   "Folds and reverse or thrust faults, where plates converge, meaning move towards each other.",
+   "Tear or strike-slip faults, where plates slide past each other, meaning move side by side.",
+   "Reverse or thrust faults, where plates slide past each other, meaning move side by side."
   ]
  },
  "geo-volcanoes-earthquakes-s5.14.b": {
@@ -131,7 +131,7 @@
   "d": [
    "The fault produced when the crust is pushed together by compression.",
    "The fault produced when the crust is slid sideways by shearing.",
-   "The fault produced when the crust is bent slowly into arches by folding."
+   "The fault produced when the crust is lifted upwards by rising magma."
   ]
  },
  "geo-weather-climate-s1.2.2": {
@@ -153,12 +153,12 @@
   ]
  },
  "geo-weather-climate-s1.5.0": {
-  "q": "How is wind direction named, and what does a westerly blow from?",
+  "q": "How is wind direction named on a weather chart, and what does a westerly mean?",
   "a": "By the direction it blows from, so a westerly blows from the west.",
   "d": [
    "By the direction it blows towards, so a westerly blows towards the west.",
-   "By the direction of the nearest isobar, so a westerly blows along an isobar.",
-   "By the direction of the nearest coast, so a westerly blows from the west coast."
+   "By the direction of the nearest low pressure centre, so a westerly blows towards a low in the west.",
+   "By the direction of the warmer air, so a westerly blows from warm air in the west."
   ]
  },
  "geo-weather-climate-s1.5.5": {
@@ -175,26 +175,26 @@
   "a": "From the direction it blows from, and its strength follows the spacing of the isobars.",
   "d": [
    "From the direction it blows towards, and its strength follows the spacing of the isobars.",
-   "From the direction it blows from, and its strength follows the number of fronts on the chart.",
-   "From the direction it blows towards, and its strength follows the number of fronts on the chart."
+   "From the direction it blows from, and its strength follows the temperature of the air.",
+   "From the direction it blows towards, and its strength follows the temperature of the air."
   ]
  },
  "geo-weather-climate-s1.6.0": {
   "q": "How is a warm front drawn on a weather chart, and what weather does it bring?",
   "a": "Semicircles (red); warm air rises gently over cold air, bringing long steady rain, then rising temperature.",
   "d": [
-   "Semicircles (red); warm air rises gently over cold air, bringing short heavy showers, then falling temperature.",
-   "Triangles (blue); warm air rises gently over cold air, bringing long steady rain, then rising temperature.",
-   "Triangles (blue); warm air rises gently over cold air, bringing short heavy showers, then falling temperature."
+   "Triangles (blue); cold air undercuts warm air, bringing short heavy showers, then falling temperature.",
+   "Triangles and semicircles alternating (purple); warm air is lifted off the ground, bringing cloud and rain, then clearing.",
+   "Triangles and semicircles on opposite sides (green); the fronts barely move, bringing days of drizzle, then little change."
   ]
  },
  "geo-weather-climate-s1.6.1": {
   "q": "How is a cold front drawn on a weather chart, and what weather does it bring?",
   "a": "Triangles (blue); cold air undercuts warm air, bringing short heavy showers, then falling temperature.",
   "d": [
-   "Triangles (blue); cold air undercuts warm air, bringing long steady rain, then rising temperature.",
-   "Semicircles (red); cold air undercuts warm air, bringing short heavy showers, then falling temperature.",
-   "Semicircles (red); cold air undercuts warm air, bringing long steady rain, then rising temperature."
+   "Semicircles (red); warm air rises gently over cold air, bringing long steady rain, then rising temperature.",
+   "Triangles and semicircles alternating (purple); a cold front catches a warm front, bringing cloud and rain, then clearing.",
+   "Triangles and semicircles on opposite sides (green); the fronts barely move, bringing days of drizzle, then little change."
   ]
  },
  "geo-weather-climate-s1.6.2": {
@@ -202,8 +202,8 @@
   "a": "Triangles and semicircles alternating on the same side (purple); a cold front catches up with a warm front.",
   "d": [
    "Triangles and semicircles alternating on the same side (purple); a warm front catches up with a cold front.",
-   "Triangles and semicircles on opposite sides (green); a cold front catches up with a warm front.",
-   "Triangles and semicircles on opposite sides (green); a warm front catches up with a cold front."
+   "Triangles and semicircles on opposite sides (red and blue); two cold fronts merge over the sea.",
+   "Triangles and semicircles on opposite sides (red and blue); a warm front stalls beside a cold front."
   ]
  },
  "geo-weather-climate-s1.6.b": {
@@ -219,9 +219,9 @@
   "q": "What does the UV index measure, and which WHO category covers readings of 8 to 10?",
   "a": "The strength of the sun's ultraviolet radiation; 8 to 10 is Very high.",
   "d": [
-   "The strength of the sun's ultraviolet radiation; 8 to 10 is High.",
-   "The strength of the sun's infrared heat; 8 to 10 is Very high.",
-   "The strength of the sun's infrared heat; 8 to 10 is High."
+   "The amount of heat reaching the ground; 8 to 10 is High.",
+   "The number of hours of bright sunshine; 8 to 10 is Moderate.",
+   "The amount of cloud cover blocking the sun; 8 to 10 is Extreme."
   ]
  }
 }

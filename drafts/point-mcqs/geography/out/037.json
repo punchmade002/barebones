@@ -3,9 +3,9 @@
   "q": "What are the earth's concentric layers, in order from the outside in?",
   "a": "The crust, the mantle, the outer core and the inner core, like the rings of an onion.",
   "d": [
-   "The crust, the outer core, the mantle and the inner core, like the rings of an onion.",
-   "The mantle, the crust, the outer core and the inner core, like the rings of an onion.",
-   "The mantle, the outer core, the crust and the inner core, like the rings of an onion."
+   "The crust, the upper mantle, the lower mantle and the core, like the rings of an onion.",
+   "The crust, the mantle, the inner core and the outer core, like the rings of an onion.",
+   "The crust, the lithosphere, the mantle and the core, like the rings of an onion."
   ]
  },
  "geo-plate-tectonics-s1.1.0": {
@@ -13,8 +13,8 @@
   "a": "About 30–70 km thick, and thickest under high mountain ranges.",
   "d": [
    "About 5–10 km thick, and thickest under high mountain ranges.",
-   "About 30–70 km thick, and thickest under the deep ocean trenches.",
-   "About 5–10 km thick, and thickest under the deep ocean trenches."
+   "About 30–70 km thick, and thickest under broad lowland plains.",
+   "About 5–10 km thick, and thickest under broad lowland plains."
   ]
  },
  "geo-plate-tectonics-s1.1.1": {
@@ -39,8 +39,8 @@
   "q": "How do continental and oceanic crust compare in thickness and density?",
   "a": "Continental crust is thicker but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
   "d": [
-   "Continental crust is thicker but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³).",
-   "Continental crust is thinner but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
+   "Continental crust is thicker and denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³).",
+   "Continental crust is thinner and less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
    "Continental crust is thinner but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³)."
   ]
  },
@@ -48,9 +48,9 @@
   "q": "What is a discontinuity in the structure of the earth?",
   "a": "A sharp boundary between two layers of the earth, where the material changes.",
   "d": [
-   "A gradual transition between two layers of the earth, where the material changes.",
    "A sharp boundary between two plates of the crust, where the material changes.",
-   "A gradual transition between two plates of the crust, where the material changes."
+   "A deep fracture within a single layer of the earth, where the rock moves.",
+   "A sharp change in temperature within a single layer of the earth, where the rock melts."
   ]
  },
  "geo-plate-tectonics-s1.2.1": {
@@ -84,45 +84,45 @@
   "q": "Which list gives the smaller plates named in the notes, as opposed to the seven major plates?",
   "a": "Nazca, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia.",
   "d": [
-   "Nazca, Eurasian, Caribbean, Juan de Fuca, Philippine, Arabian and African.",
-   "Nazca, Eurasian, Caribbean, Antarctic, Philippine, Arabian and Scotia.",
-   "Nazca, Cocos, Caribbean, Antarctic, Philippine, Arabian and African."
+   "Nazca, Hawaiian, Caribbean, Aleutian, Philippine, Persian and Fiji.",
+   "Nazca, Hawaiian, Mariana, Juan de Fuca, Tasman, Arabian and Scotia.",
+   "Nazca, Cocos, Mariana, Aleutian, Tasman, Persian and Fiji."
   ]
  },
  "geo-plate-tectonics-s3.0.0": {
   "q": "At a constructive (divergent) boundary, how do the plates move, what happens to the crust, and why?",
   "a": "Plates move apart and crust is created, because magma fills the gap.",
   "d": [
-   "Plates move apart and crust is destroyed, because one plate sinks into the mantle.",
-   "Plates move together and crust is created, because magma fills the gap.",
-   "Plates move together and crust is destroyed, because one plate sinks into the mantle."
+   "Plates move apart and crust is created, because sediment piles up in the gap.",
+   "Plates move apart and crust is created, because the plates melt where they pull away.",
+   "Plates move apart and crust is created, because the plate edges crumple up to fill the gap."
   ]
  },
  "geo-plate-tectonics-s3.0.1": {
   "q": "At a destructive (convergent) boundary, how do the plates move, and what happens to the crust?",
   "a": "Plates move together and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
   "d": [
-   "Plates move apart and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
-   "Plates move together and crust is created, because magma fills the gap, or modified where two continental plates collide.",
-   "Plates move apart and crust is created, because magma fills the gap, or modified where two continental plates collide."
+   "Plates move together and crust is destroyed, because the plates are eroded away by waves, or modified where two continental plates collide.",
+   "Plates move together and crust is destroyed, because it melts as the plates scrape past each other, or modified where two continental plates collide.",
+   "Plates move together and crust is destroyed, because both plates sink into the mantle together, or modified where two continental plates collide."
   ]
  },
  "geo-plate-tectonics-s3.0.2": {
-  "q": "At a passive (conservative or transform) boundary, how do the plates move, and what happens to crust and magma?",
+  "q": "At a passive boundary, how do the plates move, and what happens to crust and magma?",
   "a": "Plates slide past each other and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
   "d": [
-   "Plates slide past each other and crust is recycled, meaning it is both created and destroyed, so magma is involved.",
-   "Plates move together and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
-   "Plates move together and crust is recycled, meaning it is both created and destroyed, so magma is involved."
+   "Plates move apart and crust is created, meaning new rock forms in the gap, so magma is involved.",
+   "Plates move together and crust is destroyed, meaning old rock sinks and melts, so magma is involved.",
+   "Plates slide past each other and crust is crumpled, meaning it is folded into mountains, so no magma is involved."
   ]
  },
  "geo-plate-tectonics-s3.0.b": {
   "q": "In what three ways can plates meet at a boundary?",
   "a": "They move apart, move together or slide past each other.",
   "d": [
-   "They rise upward, move together or rotate around each other.",
-   "They move apart, sink downward or rotate around each other.",
-   "They rise upward, sink downward or slide past each other."
+   "They move apart, move together or split into smaller plates.",
+   "They move apart, ride up over each other or merge into one plate.",
+   "They move apart, slide past each other or stay locked together."
   ]
  },
  "geo-plate-tectonics-s3.1.0": {
@@ -138,9 +138,9 @@
   "q": "In the second step at a constructive boundary, what happens to pressure as the plates separate, and what is the result?",
   "a": "Pressure drops as the plates separate, so the mantle partly melts, producing magma (molten rock).",
   "d": [
-   "Pressure rises as the plates separate, so the mantle partly melts, producing magma (molten rock).",
-   "Pressure drops as the plates separate, so the mantle cools and hardens, producing solid rock.",
-   "Pressure rises as the plates separate, so the mantle cools and hardens, producing solid rock."
+   "Pressure drops as the plates separate, so the mantle expands upward, producing a dome of solid rock.",
+   "Pressure drops as the plates separate, so the mantle cools and shrinks, producing thinner rock.",
+   "Pressure drops as the plates separate, so seawater floods in, producing a layer of sediment."
   ]
  },
  "geo-plate-tectonics-s3.1.2": {
@@ -156,9 +156,9 @@
   "q": "What are the three steps at a constructive boundary, in order, ending in new crust?",
   "a": "Convection currents carry plates apart, pressure drops so the mantle partly melts, and magma rises and cools into new basaltic crust.",
   "d": [
-   "Convection currents carry plates apart, pressure rises so the mantle fully melts, and magma sinks and cools into new granitic crust.",
-   "Convection currents push plates together, pressure drops so the mantle partly melts, and magma sinks and cools into new granitic crust.",
-   "Convection currents push plates together, pressure rises so the mantle fully melts, and magma rises and cools into new basaltic crust."
+   "Convection currents carry plates apart, pressure drops so the mantle fully melts, and magma rises and cools into new granitic crust.",
+   "Convection currents carry plates apart, pressure drops so the mantle partly melts, and magma rises and hardens into new sedimentary crust.",
+   "Convection currents carry plates apart, pressure drops so the crust partly melts, and magma rises and cools into new granitic crust."
   ]
  },
  "geo-plate-tectonics-s3.2.0": {
@@ -174,9 +174,9 @@
   "q": "How do transform faults relate to a mid-ocean ridge, and what is the result?",
   "a": "Transform faults cut across the ridge, so it is offset in sections.",
   "d": [
-   "Transform faults run along the ridge, so it is offset in sections.",
    "Transform faults cut across the ridge, so it is lifted into separate islands.",
-   "Transform faults run along the ridge, so it is lifted into separate islands."
+   "Transform faults run along the ridge, so it is widened into a broad plateau.",
+   "Transform faults run beneath the ridge, so it is tilted into a series of steps."
   ]
  },
  "geo-plate-tectonics-s3.2.2": {
@@ -210,18 +210,18 @@
   "q": "What is a mid-ocean ridge, how does it form, and what type of boundary is it the main oceanic example of?",
   "a": "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a constructive boundary.",
   "d": [
-   "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a destructive boundary.",
-   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a constructive boundary.",
-   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a destructive boundary."
+   "A deep underwater trench cut into old crust where plates collide under the ocean; the main oceanic example of a destructive boundary.",
+   "A broad underwater plain built from sediment where plates separate under the ocean; the main oceanic example of a constructive boundary.",
+   "A long underwater mountain chain built from folded sediment where plates slide past each other; the main oceanic example of a passive boundary."
   ]
  },
  "geo-plate-tectonics-s3.3.0": {
   "q": "What happens to the crust where a continent starts to split, and what forms?",
   "a": "The crust stretches and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
   "d": [
-   "The crust stretches and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby.",
-   "The crust is compressed and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
-   "The crust is compressed and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby."
+   "The crust stretches and a block is pushed up between parallel faults to form a horst mountain, with volcanoes nearby.",
+   "The crust cools and a block sinks into the mantle to form an ocean trench, with earthquakes nearby.",
+   "The crust stretches and a block rises along a single fault to form a plateau, with volcanoes nearby."
   ]
  }
 }

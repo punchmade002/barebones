@@ -4,8 +4,8 @@
   "a": "Reliance on one or two raw materials or farm products whose prices are low and unstable.",
   "d": [
    "Reliance on one or two manufactured goods whose prices are low and unstable.",
-   "Reliance on one or two raw materials or farm products whose prices are high and stable.",
-   "Reliance on one or two manufactured goods whose prices are high and stable."
+   "Reliance on one or two services such as tourism whose prices are low and unstable.",
+   "Reliance on one or two imported foods whose prices are low and unstable."
   ]
  },
  "geo-option-global-interdependence-s1.10.2": {
@@ -13,8 +13,8 @@
   "a": "Rich countries tax processed goods more heavily than raw materials, and subsidise their own producers, which undercuts producers elsewhere.",
   "d": [
    "Rich countries tax raw materials more heavily than processed goods, and subsidise their own producers, which undercuts producers elsewhere.",
-   "Rich countries tax processed goods more heavily than raw materials, and subsidise foreign producers, which undercuts producers at home.",
-   "Rich countries tax raw materials more heavily than processed goods, and subsidise foreign producers, which undercuts producers at home."
+   "Rich countries tax processed goods more heavily than raw materials, and tax their own producers, which helps producers elsewhere.",
+   "Rich countries tax raw materials more heavily than processed goods, and tax their own producers, which helps producers elsewhere."
   ]
  },
  "geo-option-global-interdependence-s1.11.1": {
@@ -27,48 +27,48 @@
   ]
  },
  "geo-option-global-interdependence-s1.14.2": {
-  "q": "Which writer's Small Is Beautiful (1973) argued for a particular kind of technology, and what kind was it?",
+  "q": "Which writer argued in 1973 for a particular kind of technology, and what kind was it?",
   "a": "E. F. Schumacher, for small-scale, appropriate technology that local people can afford, use and repair.",
   "d": [
-   "E. F. Schumacher, for large-scale, high technology that local experts can design, run and export.",
-   "W. W. Rostow, for small-scale, appropriate technology that local people can afford, use and repair.",
-   "W. W. Rostow, for large-scale, high technology that local experts can design, run and export."
+   "Andre Gunder Frank, for small-scale, appropriate technology that local people can afford, use and repair.",
+   "E. F. Schumacher, for large-scale, high technology that national planners can design, fund and export.",
+   "W. W. Rostow, for large-scale, high technology that national planners can design, fund and export."
   ]
  },
  "geo-option-global-interdependence-s1.16.0": {
   "q": "What does bottom-up (grassroots) development put at its centre, in contrast to top-down projects?",
   "a": "Local participation, member-owned co-operatives, NGOs and women's groups.",
   "d": [
-   "Central planning, multinational firms, NGOs and women's groups.",
-   "Central planning, member-owned co-operatives, NGOs and government ministries.",
-   "Local participation, multinational firms, NGOs and government ministries."
+   "Expert-led planning, member-owned co-operatives, trade unions and political parties.",
+   "Expert-led planning, state-owned enterprises, NGOs and women's groups.",
+   "Local participation, state-owned enterprises, trade unions and political parties."
   ]
  },
  "geo-option-global-interdependence-s3.9.5": {
   "q": "What is the difference between tied aid and untied aid?",
   "a": "Tied aid must be spent on goods or services from the donor country; untied aid can be spent anywhere.",
   "d": [
-   "Tied aid must be spent on goods or services from the recipient country; untied aid can be spent anywhere.",
-   "Tied aid must be spent on goods or services from the donor country; untied aid can be spent only through the UN.",
-   "Tied aid must be spent on goods or services from the recipient country; untied aid can be spent only through the UN."
+   "Tied aid must be repaid to the donor country; untied aid is a grant that need not be repaid.",
+   "Tied aid is given by governments directly; untied aid is pooled through the EU and UN agencies.",
+   "Tied aid is given after emergencies; untied aid is given for long-term projects."
   ]
  },
  "geo-option-global-interdependence-s3.11.1": {
   "q": "How do schools, clinics, wells and vaccination programmes help the people who receive aid?",
   "a": "They improve health and education, which means people can work and earn more.",
   "d": [
-   "They supply emergency food and shelter, which means people can work and earn more.",
-   "They improve health and education, which means people can export more raw materials.",
-   "They supply emergency food and shelter, which means people can export more raw materials."
+   "They supply emergency food and shelter, which means lives are saved after disasters.",
+   "They improve roads and power supplies, which means goods and workers can move more easily.",
+   "They lower food prices, which means people can save more."
   ]
  },
  "geo-option-global-interdependence-s3.12.0": {
   "q": "How does tied aid benefit the donor country, and why?",
   "a": "It returns money to donor firms, because the recipient must buy goods and services from the donor country.",
   "d": [
-   "It returns money to donor taxpayers, because the recipient must buy goods and services from the donor country.",
-   "It returns money to donor firms, because the recipient must repay the aid with interest to the donor country.",
-   "It returns money to donor taxpayers, because the recipient must repay the aid with interest to the donor country."
+   "It returns money to the donor government, because the recipient must repay the aid with interest.",
+   "It buys political influence, because the recipient must support the donor in international votes.",
+   "It strengthens the donor's currency, because the recipient must hold its savings in the donor's banks."
   ]
  },
  "geo-option-global-interdependence-s3.15.2": {
@@ -76,8 +76,8 @@
   "a": "Untied aid, so recipients are free to spend it anywhere.",
   "d": [
    "Tied aid, so recipients must spend it on Irish goods.",
-   "Untied aid, so recipients must spend it through the EU.",
-   "Tied aid, so recipients must spend it through the EU."
+   "Conditional aid, so recipients must adopt Irish laws to receive it.",
+   "Loan aid, so recipients repay it with interest to Ireland."
   ]
  },
  "geo-option-global-interdependence-s4.0.0": {
@@ -85,8 +85,8 @@
   "a": "Environmental, economic and social, because gains in one at the expense of the others do not count as sustainable.",
   "d": [
    "Environmental, economic and political, because gains in one at the expense of the others do not count as sustainable.",
-   "Environmental, economic and social, because growth in the economic pillar must come first and the others follow.",
-   "Environmental, economic and political, because growth in the economic pillar must come first and the others follow."
+   "Environmental, economic and social, because each pillar must receive an equal share of government funding.",
+   "Environmental, cultural and political, because each pillar must receive an equal share of government funding."
   ]
  },
  "geo-option-global-interdependence-s4.0.b": {
@@ -129,63 +129,63 @@
   "q": "What two facts about resources show that they cannot support unlimited use?",
   "a": "They are finite, a fixed amount, and they are being overused.",
   "d": [
-   "They are finite, a fixed amount, and they are mostly owned by rich countries.",
-   "They are abundant, a large surplus, and they are being overused.",
-   "They are abundant, a large surplus, and they are mostly owned by rich countries."
+   "They are costly to extract, requiring heavy investment, and they are being overused.",
+   "They are finite, a fixed amount, and they are priced too cheaply.",
+   "They are costly to extract, requiring heavy investment, and they are priced too cheaply."
   ]
  },
  "geo-option-global-interdependence-s4.2.2": {
   "q": "Who suffers first when resources are degraded, and why?",
   "a": "The poorest people, because they depend most directly on land, water and fuel and have least to fall back on.",
   "d": [
-   "Industrial firms, because they depend most directly on land, water and fuel and have least to fall back on.",
-   "The poorest people, because they own most of the land, water and fuel and have most to lose.",
-   "Industrial firms, because they own most of the land, water and fuel and have most to lose."
+   "Industrial firms, because they depend most directly on land, water and fuel and have the most to lose.",
+   "The poorest people, because they live closest to mines and factories and so face the highest costs.",
+   "Industrial firms, because they use the most land, water and fuel and so face the highest costs."
   ]
  },
  "geo-option-global-interdependence-s4.2.3": {
-  "q": "Why can growth that destroys the resources it depends on not last?",
+  "q": "Why can growth that damages what it depends on not last?",
   "a": "Because the base of that growth is used up.",
   "d": [
-   "Because the demand for that growth is used up.",
-   "Because the workforce for that growth is used up.",
-   "Because the profit from that growth is used up."
+   "Because the demand for that growth falls away.",
+   "Because the workers for that growth move away.",
+   "Because the finance for that growth is withdrawn."
   ]
  },
  "geo-option-global-interdependence-s4.2.b": {
   "q": "What does the case for making sustainability a priority rest on?",
   "a": "The fact that today's growth can undermine tomorrow's.",
   "d": [
-   "The fact that tomorrow's growth can undermine today's.",
-   "The fact that today's growth can fund tomorrow's.",
-   "The fact that today's technology can replace tomorrow's."
+   "The fact that today's growth can be matched by tomorrow's.",
+   "The fact that today's aid can be withdrawn by tomorrow's governments.",
+   "The fact that today's inequality can be ended by tomorrow's growth."
   ]
  },
  "geo-option-global-interdependence-s4.3.0": {
   "q": "Why is the sustainable development model vague, and what does that allow firms and governments to do?",
   "a": "Nobody can say exactly what counts as sustainable, so firms and governments can claim sustainability without real change.",
   "d": [
-   "The definition is so strict that almost nothing counts as sustainable, so firms and governments can claim sustainability without real change.",
-   "Nobody can say exactly what counts as sustainable, so only governments can claim sustainability after making real change.",
-   "The definition is so strict that almost nothing counts as sustainable, so only governments can claim sustainability after real change."
+   "The pillars conflict with each other, so firms and governments can choose the pillar that suits them.",
+   "The definition changes every few years, so firms and governments can claim sustainability by using an older version.",
+   "The costs of change fall unequally, so firms and governments can pass those costs to poorer countries."
   ]
  },
  "geo-option-global-interdependence-s4.3.2": {
   "q": "What do poorer countries argue is unfair about being asked to follow sustainable development?",
   "a": "Rich countries grew without limits and now ask poorer countries to slow down.",
   "d": [
-   "Rich countries grew within strict limits and now ask poorer countries to slow down.",
    "Rich countries grew without limits and now ask poorer countries to stop exporting raw materials.",
-   "Rich countries grew within strict limits and now ask poorer countries to stop exporting raw materials."
+   "Rich countries grew without limits and now ask poorer countries to pay for their emissions.",
+   "Rich countries grew with cheap colonial labour and now ask poorer countries to repay old debts."
   ]
  },
  "geo-option-global-interdependence-s4.3.b": {
   "q": "How widely is the sustainable development model accepted, and how easy is it to apply?",
   "a": "It is widely accepted, but hard to apply.",
   "d": [
-   "It is only partly accepted, but hard to apply.",
-   "It is widely accepted, and simple to apply.",
-   "It is only partly accepted, and simple to apply."
+   "It is widely criticised, but easy to apply.",
+   "It is widely accepted, but limited to rich countries.",
+   "It is accepted by few governments, but easy to measure."
   ]
  },
  "geo-option-global-interdependence-s4.5.0": {
@@ -193,8 +193,8 @@
   "a": "No faster than they regenerate, a rate called the sustainable yield.",
   "d": [
    "No faster than they regenerate, a rate called the carrying capacity.",
-   "No faster than they are recycled, a rate called the sustainable yield.",
-   "No faster than they are recycled, a rate called the carrying capacity."
+   "No faster than they are discovered, a rate called the sustainable yield.",
+   "No faster than they are discovered, a rate called the replacement rate."
   ]
  },
  "geo-option-global-interdependence-s4.5.1": {
@@ -202,26 +202,26 @@
   "a": "They should be used efficiently and replaced by alternatives where possible.",
   "d": [
    "They should be used at the sustainable yield and replaced by alternatives where possible.",
-   "They should be used efficiently and left untouched until alternatives run out.",
-   "They should be used at the sustainable yield and left untouched until alternatives run out."
+   "They should be used efficiently and stockpiled for future generations where possible.",
+   "They should be used locally first and replaced by imports where possible."
   ]
  },
  "geo-option-global-interdependence-s4.5.2": {
   "q": "What should be done with waste, and what does that achieve?",
   "a": "Reduce, reuse and recycle it, so fewer resources are taken and less waste is dumped.",
   "d": [
-   "Reduce, repair and replace it, so fewer resources are taken and less waste is dumped.",
+   "Reduce, reuse and incinerate it, so fewer resources are taken and less waste is dumped.",
    "Reduce, reuse and recycle it, so fewer resources are taken and less waste is exported.",
-   "Reduce, repair and replace it, so fewer resources are taken and less waste is exported."
+   "Reduce, reuse and incinerate it, so less energy is used and less waste is exported."
   ]
  },
  "geo-option-global-interdependence-s4.5.3": {
   "q": "What does biodiversity mean, in the principle that it should be protected?",
   "a": "The variety of living things.",
   "d": [
-   "The total mass of living things.",
-   "The variety of renewable resources.",
-   "The range of climates on Earth."
+   "The total number of living things.",
+   "The rate at which living things reproduce.",
+   "The variety of soil types in an area."
   ]
  }
 }

@@ -3,36 +3,36 @@
   "q": "In the sample data (9.9 Ω and 22.1 Ω measured separately), what are the predicted and measured series totals, and how far apart are they?",
   "a": "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
   "d": [
-   "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 6%.",
-   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
-   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 6%."
+   "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 0.2%.",
+   "Predicted 31.8 Ω, measured 32.0 Ω, a difference of 0.6%.",
+   "Predicted 32.0 Ω, measured 31.2 Ω, a difference of 2.5%."
   ]
  },
  "phy19-s3.11.2": {
   "q": "For the 10 Ω and 22 Ω resistors in parallel, what are the predicted and measured totals, and how far apart are they?",
   "a": "Predicted 6.9 Ω (10 × 22/32), measured 6.8 Ω, a difference of 1.1%.",
   "d": [
-   "Predicted 6.9 Ω (10 × 22/32), measured 6.8 Ω, a difference of 11%.",
-   "Predicted 32.0 Ω (10 + 22), measured 6.8 Ω, a difference of 1.1%.",
-   "Predicted 32.0 Ω (10 + 22), measured 6.8 Ω, a difference of 11%."
+   "Predicted 6.9 Ω (10 × 22/32), measured 7.0 Ω, a difference of 1.4%.",
+   "Predicted 0.15 Ω (1/10 + 1/22), measured 6.8 Ω, a difference of 98%.",
+   "Predicted 6.9 Ω (10 × 22/32), measured 6.2 Ω, a difference of 10%."
   ]
  },
  "phy19-s3.11.3": {
   "q": "What do differences within the quoted tolerance show about the formulae, and what does a systematic difference suggest?",
   "a": "The data support the formulae; a systematic difference suggests contact resistance or meter error.",
   "d": [
-   "The data support the formulae; a systematic difference suggests random scatter in the readings.",
-   "The data contradict the formulae; a systematic difference suggests contact resistance or meter error.",
-   "The data contradict the formulae; a systematic difference suggests random scatter in the readings."
+   "The data are inconclusive; a systematic difference suggests contact resistance or meter error.",
+   "The data support the formulae; a systematic difference suggests the formulae need correcting.",
+   "The data support the formulae; a systematic difference suggests the supply p.d. was too low."
   ]
  },
  "phy19-s3.11.b": {
   "q": "With secondary data for resistors in series and parallel, what do you calculate from the formula, and what do you compare it with?",
   "a": "Work out the totals the formula predicts, then see how far the measured totals are from them.",
   "d": [
-   "Work out the totals the formula predicts, then see how far the labelled resistor values are from them.",
-   "Work out the totals the formula predicts, then see how far the measured currents are from them.",
-   "Work out the totals the formula predicts, then see how far the measured individual resistances are from them."
+   "Work out the mean of the measured totals, then see how far each measured total is from that mean.",
+   "Work out the totals the formula predicts, then see how far the predicted series total is from the predicted parallel total.",
+   "Work out the percentage tolerance of each resistor, then see how far the measured totals are from the labelled values."
   ]
  },
  "phy26-s1.0.0": {
@@ -72,12 +72,12 @@
   ]
  },
  "phy26-s2.0.3": {
-  "q": "In the standard model summary chart, which particles sit in the fermions (matter) block and which in the bosons (forces) block?",
+  "q": "In the standard model summary chart, where do the quarks, the leptons and the force carriers sit?",
   "a": "Six quarks and six leptons are in the fermions block; the force carriers are in the bosons block.",
   "d": [
-   "Six quarks and six leptons are in the bosons block; the force carriers are in the fermions block.",
-   "Six quarks and three leptons are in the fermions block; the force carriers are in the bosons block.",
-   "Six quarks and three leptons are in the bosons block; the force carriers are in the fermions block."
+   "Six quarks are in the fermions block; six leptons and the force carriers are in the bosons block.",
+   "Six quarks and three leptons are in the fermions block; the neutrinos and force carriers are in the bosons block.",
+   "Six quarks and six leptons are in the bosons block; the force carriers are in the fermions block."
   ]
  },
  "phy26-s2.0.b": {
@@ -93,9 +93,9 @@
   "q": "What steps show how a model works in particle physics?",
   "a": "Predict a particle or effect, test it in an experiment, and revise the model if the evidence disagrees.",
   "d": [
-   "Test a particle or effect in an experiment, predict it from the model, and revise the model if the evidence disagrees.",
-   "Predict a particle or effect, test it in an experiment, and keep the model unchanged if the evidence disagrees.",
-   "Test a particle or effect in an experiment, predict it from the model, and keep the model unchanged if the evidence disagrees."
+   "Predict a particle or effect, test it in an experiment, and discard the model entirely if the evidence disagrees.",
+   "Predict a particle or effect, test it in an experiment, and revise the experiment if the evidence disagrees.",
+   "Predict a particle or effect, test it in an experiment, and treat the model as proven once the evidence agrees."
   ]
  },
  "phy26-s2.1.1": {
@@ -108,12 +108,12 @@
   ]
  },
  "phy26-s2.1.2": {
-  "q": "Which fundamental force is not part of the standard model, showing that the model is incomplete?",
+  "q": "What is left out of the standard model, which shows that it is incomplete?",
   "a": "Gravity is not included, so the model is incomplete.",
   "d": [
-   "The strong force is not included, so the model is incomplete.",
-   "The weak force is not included, so the model is incomplete.",
-   "The electromagnetic force is not included, so the model is incomplete."
+   "Neutrinos are not included, so the model is incomplete.",
+   "Antimatter is not included, so the model is incomplete.",
+   "The weak force is not included, so the model is incomplete."
   ]
  },
  "phy26-s2.1.3": {
@@ -129,9 +129,9 @@
   "q": "Is the standard model finished, and what does the way it has changed show?",
   "a": "It is not finished: it has changed as new evidence appeared, showing how scientists build and test models.",
   "d": [
-   "It is now finished: it has changed as new evidence appeared, showing how scientists build and test models.",
-   "It is not finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built.",
-   "It is now finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built."
+   "It is not finished: it has changed as new evidence appeared, showing that scientists abandon a model whenever one result disagrees.",
+   "It is finished: it has explained every observation, showing how scientists prove models correct.",
+   "It is not finished: it has changed as new theories appeared, showing how scientists build models from ideas alone."
   ]
  },
  "phy26-s2.2.0": {
@@ -201,9 +201,9 @@
   "q": "Name the six leptons and say how they pair up.",
   "a": "The electron and the electron neutrino, the muon and the muon neutrino, and the tau and the tau neutrino.",
   "d": [
-   "The electron and the muon neutrino, the muon and the tau neutrino, and the tau and the electron neutrino.",
-   "The electron and the muon, the electron neutrino and the muon neutrino, and the tau and the tau neutrino.",
-   "The electron and the tau neutrino, the muon and the electron neutrino, and the tau and the muon neutrino."
+   "The electron and the positron, the muon and the antimuon, and the tau and the antitau.",
+   "The electron and the electron neutrino, the muon and the tau, and the muon neutrino and the tau neutrino.",
+   "The electron and the tau, the muon and the muon neutrino, and the electron neutrino and the tau neutrino."
   ]
  },
  "phy26-s2.3.1": {

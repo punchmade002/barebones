@@ -3,27 +3,27 @@
   "q": "When does a river deposit its load, and in which places does this happen?",
   "a": "When velocity falls, such as on entering a lake or the sea, on the inside of a bend, or on a gentler gradient.",
   "d": [
-   "When velocity falls, such as on entering a lake or the sea, on the outside of a bend, or on a steeper gradient.",
-   "When velocity rises, such as on entering a lake or the sea, on the inside of a bend, or on a gentler gradient.",
-   "When velocity rises, such as on entering a lake or the sea, on the outside of a bend, or on a steeper gradient."
+   "When velocity rises, such as in a narrow gorge, on the outside of a bend, or on a steeper gradient.",
+   "When discharge rises, such as after heavy rain, in the upper course, or on a steeper gradient.",
+   "When the load shrinks, such as below a tributary, in the upper course, or in a narrow gorge."
   ]
  },
  "geo-rivers-s1.5.2": {
   "q": "In what order does a river deposit its load, and how does this differ from glacial till?",
   "a": "Heavier material is dropped first and the finest last, so deposits are sorted by size; glacial till is unsorted and angular.",
   "d": [
-   "Heavier material is dropped first and the finest last, so deposits are sorted by size; glacial till is sorted and rounded.",
    "The finest material is dropped first and the heaviest last, so deposits are sorted by size; glacial till is unsorted and angular.",
-   "The finest material is dropped first and the heaviest last, so deposits are sorted by size; glacial till is sorted and rounded."
+   "Heavier material is dropped first and the finest last, so deposits are sorted by size; glacial till is unsorted and rounded.",
+   "The finest material is dropped first and the heaviest last, so deposits are sorted by size; glacial till is unsorted and rounded."
   ]
  },
  "geo-rivers-s1.10.3": {
   "q": "What happens to meander bends as lateral erosion continues, and what eventually separates them?",
   "a": "The bends become more pronounced, until only a narrow neck of land separates them.",
   "d": [
-   "The bends become more pronounced, until only a broad ridge of land separates them.",
-   "The bends become less pronounced, until only a narrow neck of land separates them.",
-   "The bends become less pronounced, until only a broad ridge of land separates them."
+   "The bends become more pronounced, until a wide bar of gravel separates them.",
+   "The bends become straighter, until only a low ridge of rock separates them.",
+   "The bends become wider and shallower, until only a point bar separates them."
   ]
  },
  "geo-rivers-s1.10.b": {
@@ -31,17 +31,17 @@
   "a": "A looping bend in a river, formed by both erosion and deposition, so it is classified under both.",
   "d": [
    "A looping bend in a river, formed by erosion alone, so it is classified as an erosional landform.",
-   "A straight steep section of a river, formed by both erosion and deposition, so it is classified under both.",
-   "A straight steep section of a river, formed by erosion alone, so it is classified as an erosional landform."
+   "A looping bend in a river, formed by deposition alone, so it is classified as a depositional landform.",
+   "A looping bend in a river, formed by transport alone, so it is classified as a transport landform."
   ]
  },
  "geo-rivers-s1.11.0": {
   "q": "What does the river do during a flood to begin forming an oxbow lake?",
   "a": "It cuts through the neck of a meander and takes the straighter, shorter course.",
   "d": [
-   "It cuts through the neck of a meander and takes the longer, more winding course.",
-   "It deposits silt across the neck of a meander and takes the straighter, shorter course.",
-   "It deposits silt across the neck of a meander and takes the longer, more winding course."
+   "It erodes the outer bank of the meander and takes a longer, more winding course.",
+   "It floods over the point bar and takes a wider, shallower course.",
+   "It slows and drops its load at the neck of a meander, creating a broader loop."
   ]
  },
  "geo-rivers-s1.11.1": {
@@ -49,8 +49,8 @@
   "a": "Deposition seals off the old bend, so the water left behind forms a crescent-shaped oxbow lake.",
   "d": [
    "Deposition seals off the old bend, so the water left behind forms a circular oxbow lake.",
-   "Erosion seals off the old bend, so the water left behind forms a crescent-shaped oxbow lake.",
-   "Erosion seals off the old bend, so the water left behind forms a circular oxbow lake."
+   "Deposition seals off the old bend, so the water left behind forms a crescent-shaped meander scar.",
+   "Deposition seals off the old bend, so the water left behind forms a long, narrow oxbow lake."
   ]
  },
  "geo-rivers-s1.12.1": {
@@ -66,9 +66,9 @@
   "q": "Where is the coarsest material dropped when a river floods, and what is the effect of each flood?",
   "a": "Right beside the channel, because the water slows as soon as it leaves it, so each flood raises the banks a little.",
   "d": [
-   "Right beside the channel, because the water slows as soon as it leaves it, so each flood deepens the channel a little.",
-   "At the far edge of the valley, because the water slows as soon as it leaves it, so each flood raises the banks a little.",
-   "At the far edge of the valley, because the water slows as soon as it leaves it, so each flood deepens the channel a little."
+   "At the far edge of the valley, because the water carries it furthest before slowing, so each flood widens the floodplain a little.",
+   "In the middle of the floodplain, because the water drops everything at once, so each flood evens out the floodplain a little.",
+   "In the river bed, because the water drains straight back into the channel, so each flood narrows the channel a little."
   ]
  },
  "geo-rivers-s1.12.4": {
@@ -76,8 +76,8 @@
   "a": "Natural embankments called levees, while the river bed itself may rise above the level of the floodplain.",
   "d": [
    "Natural embankments called levees, while the river bed itself may sink below the level of the floodplain.",
-   "Natural hollows called meander scars, while the river bed itself may rise above the level of the floodplain.",
-   "Natural hollows called meander scars, while the river bed itself may sink below the level of the floodplain."
+   "Natural embankments called levees, while the river bed itself may stay level with the floodplain permanently.",
+   "Natural embankments called levees, while the river bed itself may be scoured down into bedrock."
   ]
  },
  "geo-rivers-s1.13.0": {
@@ -102,9 +102,9 @@
   "q": "What type of landform is a delta, where is it found, and when does it build up?",
   "a": "A landform of deposition at a river mouth, building up when the river drops its load faster than the sea can remove it.",
   "d": [
-   "A landform of deposition at a river mouth, building up when the river drops its load more slowly than the sea can remove it.",
-   "A landform of deposition at a river source, building up when the river drops its load faster than the sea can remove it.",
-   "A landform of deposition at a river source, building up when the river drops its load more slowly than the sea can remove it."
+   "A landform of erosion on a coastal headland, forming when waves wear it back faster than the rock can resist.",
+   "A landform of deposition at a river confluence, building up when the tributary drops its load faster than the main river can remove it.",
+   "A landform of erosion at a river meander, forming when the river cuts into the bank faster than the bed can deepen."
   ]
  },
  "geo-rivers-s2.1.b": {
@@ -120,54 +120,54 @@
   "q": "What happens to velocity in a dam's reservoir, and what does the river then do with its load?",
   "a": "Velocity falls to near zero, so the river deposits its load of sand, silt and stones there.",
   "d": [
-   "Velocity falls to near zero, so the river erodes the reservoir bed and picks up more load there.",
-   "Velocity rises sharply, so the river deposits its load of sand, silt and stones there.",
-   "Velocity rises sharply, so the river erodes the reservoir bed and picks up more load there."
+   "Velocity stays steady, so the river carries its load of sand, silt and stones through the reservoir.",
+   "Velocity falls only slightly, so the river drops its stones but carries on transporting sand and silt.",
+   "Velocity falls to near zero, so the river deposits only its finest silt, carrying the stones to the dam."
   ]
  },
  "geo-rivers-s4.2.1": {
-  "q": "What process slowly fills a reservoir with sediment, and what does it reduce?",
+  "q": "A reservoir behind a dam gradually fills up with deposited material. What is this process called, and what does it reduce?",
   "a": "Sedimentation, which slowly reduces the reservoir's capacity to hold water.",
   "d": [
-   "Sedimentation, which slowly reduces the reservoir's discharge through the dam.",
    "Saltation, which slowly reduces the reservoir's capacity to hold water.",
-   "Saltation, which slowly reduces the reservoir's discharge through the dam."
+   "Attrition, which slowly reduces the reservoir's capacity to hold water.",
+   "Abrasion, which slowly reduces the reservoir's capacity to hold water."
   ]
  },
  "geo-rivers-s4.2.2": {
-  "q": "What landform can build where a river enters a reservoir, and why does it build there?",
+  "q": "What landform can develop where a river enters a reservoir, and why does it develop there?",
   "a": "A delta, because the flow slows there and drops its load.",
   "d": [
-   "A delta, because the flow speeds up there and erodes the bed.",
-   "A gorge, because the flow slows there and drops its load.",
-   "A gorge, because the flow speeds up there and erodes the bed."
+   "A gorge, because the flow speeds up there and erodes the bed.",
+   "A meander, because the flow slows there and swings from side to side.",
+   "A plunge pool, because the flow speeds up there and cuts into the bed."
   ]
  },
  "geo-rivers-s4.3.0": {
   "q": "Why does water released from a dam erode the bed and banks below it, and what is this called?",
   "a": "It is clear of sediment, so it has spare energy to erode; this is called clear-water erosion.",
   "d": [
-   "It is clear of sediment, so it has spare energy to erode; this is called hydraulic action.",
-   "It is full of sediment, so it has extra abrasive power to erode; this is called clear-water erosion.",
-   "It is full of sediment, so it has extra abrasive power to erode; this is called hydraulic action."
+   "It is full of sediment, so it has extra abrasive power to erode; this is called abrasion.",
+   "It is released at high pressure, so it has extra force to erode; this is called hydraulic action.",
+   "It flows faster through the turbines, so it has extra speed to erode; this is called cavitation."
   ]
  },
  "geo-rivers-s4.3.2": {
   "q": "How does a dam change discharge downstream, and what happens to natural floods and low flows?",
   "a": "Discharge is regulated, so natural floods and low flows are evened out.",
   "d": [
-   "Discharge is regulated, so natural floods and low flows are made more extreme.",
-   "Discharge is greatly increased, so natural floods and low flows are evened out.",
-   "Discharge is greatly increased, so natural floods and low flows are made more extreme."
+   "Discharge is made erratic, so natural floods and low flows become more extreme.",
+   "Discharge is permanently raised, so natural floods and low flows are replaced by constant high water.",
+   "Discharge is released in pulses, so natural floods are replaced by artificial surges each day."
   ]
  },
  "geo-rivers-s4.3.3": {
   "q": "What does less flooding do to deposition on the floodplain below a dam, and why?",
   "a": "Less deposition, because floodwater is what normally lays down silt there.",
   "d": [
-   "More deposition, because floodwater is what normally washes silt away there.",
-   "Less deposition, because floodwater is what normally washes silt away there.",
-   "More deposition, because floodwater is what normally lays down silt there."
+   "More deposition, because slower, calmer water drops more silt on the floodplain.",
+   "No change in deposition, because silt reaches the floodplain from the river bed instead.",
+   "More deposition, because floodwater is what normally erodes the floodplain's silt away."
   ]
  },
  "geo-rivers-s4.4.1": {
@@ -184,8 +184,8 @@
   "a": "Most of the Shannon's water is diverted into the headrace canal to the power station.",
   "d": [
    "Most of the Shannon's water is diverted into the tailrace canal to Lough Derg.",
-   "Most of the Shannon's water is lost to evaporation from the headrace canal to Ardnacrusha.",
-   "Most of the Shannon's water is abstracted for the drinking supply of Limerick city."
+   "Most of the Shannon's water is diverted into a ship canal to the Atlantic at Foynes.",
+   "Most of the Shannon's water is held back at Parteen Weir to raise the level of Lough Ree."
   ]
  },
  "geo-rivers-s4.4.b": {
@@ -211,17 +211,17 @@
   "a": "Flood control, year-round irrigation allowing more than one crop a year, hydro-electricity and protection from drought.",
   "d": [
    "Flood control, year-round irrigation allowing more than one crop a year, natural silt for fields and protection from drought.",
-   "Flood control, year-round irrigation allowing only one crop a year, hydro-electricity and protection from drought.",
-   "Flood control, year-round irrigation allowing only one crop a year, natural silt for fields and protection from drought."
+   "Flood control, year-round irrigation allowing more than one crop a year, hydro-electricity and a larger Nile delta.",
+   "Flood control, year-round irrigation allowing more than one crop a year, natural silt for fields and a larger Nile delta."
   ]
  },
  "geo-rivers-s4.7.0": {
   "q": "What happens to silt at Lake Nasser, and what do downstream farmers rely on instead of natural silt?",
   "a": "Silt is trapped in the lake, so farmers downstream rely on artificial fertilisers instead of natural silt.",
   "d": [
-   "Silt is trapped in the lake, so farmers downstream rely on extra irrigation canals instead of natural silt.",
-   "Silt is carried past the dam, so farmers downstream rely on artificial fertilisers instead of natural silt.",
-   "Silt is carried past the dam, so farmers downstream rely on extra irrigation canals instead of natural silt."
+   "Silt is washed out of the lake each year, so farmers downstream still rely on natural silt.",
+   "Silt is trapped in the lake, so farmers downstream rely on imported grain instead of natural silt.",
+   "Silt is dredged from the lake, so farmers downstream rely on trucked-in sediment instead of natural silt."
   ]
  }
 }

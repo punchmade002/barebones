@@ -1,6 +1,6 @@
 {
  "geo-plate-tectonics-s3.3.1": {
-  "q": "At the East African Rift Valley, which plate is splitting apart, and which volcano in Tanzania is associated with it?",
+  "q": "At the East African Rift Valley, which plate is splitting apart, and which volcano is associated with it?",
   "a": "The African plate is splitting apart; Mount Kilimanjaro, Tanzania, is a volcano associated with it.",
   "d": [
    "The African plate is splitting apart; Mount Etna, Italy, is a volcano associated with it.",
@@ -13,35 +13,35 @@
   "a": "The sea floods in and a new ocean begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
   "d": [
    "The sea floods in and a new ocean begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage.",
-   "The crust folds up and a new mountain chain begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
-   "The crust folds up and a new mountain chain begins; the Mediterranean Sea, between Africa and the Eurasian plate, is at this stage."
+   "The rift fills with lava and a new volcanic plateau begins; the Red Sea, between Africa and the Arabian plate, is at this stage.",
+   "The rift fills with lava and a new volcanic plateau begins; the Persian Gulf, between Arabia and the Eurasian plate, is at this stage."
   ]
  },
  "geo-plate-tectonics-s3.5.0": {
   "q": "Where oceanic and continental crust meet, which crust is denser, and which plate is forced down into the mantle?",
   "a": "Oceanic crust is denser than continental crust, so where the two meet the oceanic plate is forced down into the mantle.",
   "d": [
-   "Oceanic crust is denser than continental crust, so where the two meet the oceanic plate is pushed up over the continental plate.",
    "Continental crust is denser than oceanic crust, so where the two meet the continental plate is forced down into the mantle.",
-   "Continental crust is denser than oceanic crust, so where the two meet the oceanic plate is pushed up over the continental plate."
+   "Oceanic crust is thicker than continental crust, so where the two meet the oceanic plate is forced down into the mantle.",
+   "Continental crust is hotter than oceanic crust, so where the two meet the continental plate is forced down into the mantle."
   ]
  },
  "geo-plate-tectonics-s3.5.1": {
   "q": "What is the process of one converging plate sinking into the mantle called, and what is the zone where it sinks called?",
   "a": "This process is subduction, and the zone where the plate sinks is the subduction zone.",
   "d": [
-   "This process is subduction, and the zone where the plate sinks is the collision zone.",
-   "This process is convection, and the zone where the plate sinks is the subduction zone.",
-   "This process is convection, and the zone where the plate sinks is the collision zone."
+   "This process is obduction, and the zone where the plate sinks is the obduction zone.",
+   "This process is convection, and the zone where the plate sinks is the convection zone.",
+   "This process is accretion, and the zone where the plate sinks is the accretion zone."
   ]
  },
  "geo-plate-tectonics-s3.5.2": {
   "q": "How is crust destroyed at a destructive boundary once a plate has been forced down?",
   "a": "Crust is destroyed as the subducting plate melts in the hot mantle.",
   "d": [
-   "Crust is destroyed as the subducting plate hardens in the cold mantle.",
-   "Crust is destroyed as the subducting plate is crumpled up into fold mountains.",
-   "Crust is destroyed as the subducting plate breaks apart along a transform fault."
+   "Crust is destroyed as the subducting plate is ground to powder against the continent.",
+   "Crust is destroyed as the subducting plate is dissolved by seawater in the trench.",
+   "Crust is destroyed as the subducting plate is scraped off and added to the continent."
   ]
  },
  "geo-plate-tectonics-s3.5.3": {
@@ -57,16 +57,16 @@
   "q": "Where does an ocean trench form when oceanic and continental plates converge, and why does it form there?",
   "a": "An ocean trench forms where the oceanic plate bends down, because the plate is forced into the mantle.",
   "d": [
-   "An ocean trench forms where the oceanic plate bends down, because magma wells up beneath it.",
    "An ocean trench forms where the continental plate bends down, because the plate is forced into the mantle.",
-   "An ocean trench forms where the continental plate bends down, because magma wells up beneath it."
+   "An ocean trench forms where the oceanic plate bends down, because the weight of the volcanoes above presses it down.",
+   "An ocean trench forms where the continental plate bends down, because the weight of the fold mountains presses it down."
   ]
  },
  "geo-plate-tectonics-s3.6.1": {
   "q": "At an ocean-continent boundary, what happens to sea-floor sediments on the subducting plate, and what landform results?",
   "a": "Sediments are scraped off the subducting plate and crumpled against the continent into fold mountains.",
   "d": [
-   "Sediments are scraped off the subducting plate and piled up against the continent into a chain of volcanoes.",
+   "Sediments are scraped off the subducting plate and stretched along the coast into a coastal plain.",
    "Sediments are scraped off the subducting plate and spread across the ocean floor into an island arc.",
    "Sediments are scraped off the subducting plate and dropped between parallel faults into a rift valley."
   ]
@@ -102,9 +102,9 @@
   "q": "When two oceanic plates converge, which plate subducts beneath the other, and why?",
   "a": "The older, denser oceanic plate subducts beneath the other, because denser crust sinks more easily.",
   "d": [
-   "The older, denser oceanic plate subducts beneath the other, because faster plates are pushed under more easily.",
-   "The larger, faster oceanic plate subducts beneath the other, because denser crust sinks more easily.",
-   "The larger, faster oceanic plate subducts beneath the other, because faster plates are pushed under more easily."
+   "The younger, hotter oceanic plate subducts beneath the other, because hotter crust bends more easily.",
+   "The larger, faster oceanic plate subducts beneath the other, because faster plates are pushed under more easily.",
+   "The thicker, stronger oceanic plate subducts beneath the other, because thicker crust sinks more easily."
   ]
  },
  "geo-plate-tectonics-s3.7.1": {
@@ -117,12 +117,12 @@
   ]
  },
  "geo-plate-tectonics-s3.8.0": {
-  "q": "Why does the crust between two colliding continental plates form high fold mountains, and what happens to it?",
+  "q": "What happens to the crust between two continental plates that meet, and why?",
   "a": "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
   "d": [
-   "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley.",
-   "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is crushed, folded and pushed up into high fold mountains.",
-   "Both plates are too dense to subduct, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley."
+   "One plate is pulled beneath the other, so the crust between them, including sediments from the ocean that once separated them, is melted, erupted and built up into a chain of volcanoes.",
+   "Both plates are pulled apart by convection, so the crust between them, including sediments from the ocean that once separated them, is stretched, faulted and dropped into a deep rift valley.",
+   "Both plates are too light to subduct, so the crust between them, including sediments from the ocean that once separated them, is sheared, offset and ground sideways along a long fault."
   ]
  },
  "geo-plate-tectonics-s3.8.1": {
@@ -147,9 +147,9 @@
   "q": "What magnitude did the Tōhoku, Japan, earthquake of 11 March 2011 have, how many did its tsunami kill, and which nuclear disaster did it cause?",
   "a": "Magnitude 9.0; its tsunami killed about 18,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster.",
   "d": [
-   "Magnitude 9.0; its tsunami killed about 230,000 people (dead and missing) and caused the Chernobyl nuclear disaster.",
-   "Magnitude 9.1; its tsunami killed about 18,000 people (dead and missing) and caused the Chernobyl nuclear disaster.",
-   "Magnitude 9.1; its tsunami killed about 230,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster."
+   "Magnitude 9.0; its tsunami killed about 230,000 people (dead and missing) and caused the Tokaimura nuclear disaster.",
+   "Magnitude 8.1; its tsunami killed about 18,000 people (dead and missing) and caused the Tokaimura nuclear disaster.",
+   "Magnitude 8.1; its tsunami killed about 230,000 people (dead and missing) and caused the Fukushima Daiichi nuclear disaster."
   ]
  },
  "geo-plate-tectonics-s3.9.4": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-plate-tectonics-s3.10.0": {
-  "q": "Why do earthquakes happen at a transform boundary, and how is the stress released?",
+  "q": "At a transform boundary, why does stress build up, and how is it released?",
   "a": "Friction locks the plates until stress builds up, and the stress is released suddenly as an earthquake.",
   "d": [
    "Friction locks the plates until stress builds up, and the stress is released slowly as a volcanic eruption.",
-   "Gravity pulls the plates apart until stress builds up, and the stress is released suddenly as an earthquake.",
-   "Gravity pulls the plates apart until stress builds up, and the stress is released slowly as a volcanic eruption."
+   "Magma pushes the plates apart until stress builds up, and the stress is released suddenly as an earthquake.",
+   "Magma pushes the plates apart until stress builds up, and the stress is released slowly as a volcanic eruption."
   ]
  },
  "geo-plate-tectonics-s3.12.2": {
@@ -192,9 +192,9 @@
   "q": "Which boundary types make up the Pacific Ring of Fire, and where does the belt lie?",
   "a": "The Pacific Ring of Fire is the belt of destructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
   "d": [
-   "The Pacific Ring of Fire is the belt of destructive and some transform boundaries through the interior of the Pacific plate and its neighbours.",
    "The Pacific Ring of Fire is the belt of constructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
-   "The Pacific Ring of Fire is the belt of constructive and some transform boundaries through the interior of the Pacific plate and its neighbours."
+   "The Pacific Ring of Fire is the belt of destructive and some transform boundaries around the edge of the Eurasian plate and its neighbours.",
+   "The Pacific Ring of Fire is the belt of constructive and some transform boundaries around the edge of the Eurasian plate and its neighbours."
   ]
  },
  "geo-plate-tectonics-s3.13.1": {
@@ -207,11 +207,11 @@
   ]
  },
  "geo-plate-tectonics-s3.13.2": {
-  "q": "Along which boundaries do belts of earthquakes, volcanoes and fold mountains form, and why do they form there?",
+  "q": "Where do belts of earthquakes, volcanoes and fold mountains form, and why do they form there?",
   "a": "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because plates interact there.",
   "d": [
    "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because the mantle is thinnest there.",
-   "Plate interiors, shields, basins and hot spots are the places where these belts form, because plates interact there.",
+   "Coastlines, river valleys, continental shelves and ice margins are the places where these belts form, because the sea meets the land there.",
    "Plate interiors, shields, basins and hot spots are the places where these belts form, because the mantle is thinnest there."
   ]
  },

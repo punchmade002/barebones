@@ -13,8 +13,8 @@
   "a": "Over half of the country now, up from about a fifth in the late 1980s.",
   "d": [
    "Over half of the country now, up from about a tenth in the late 1980s.",
-   "Over a third of the country now, up from about a fifth in the late 1980s.",
-   "Over a third of the country now, up from about a tenth in the late 1980s."
+   "Under a third of the country now, up from about a fifth in the late 1980s.",
+   "Under a third of the country now, up from about a tenth in the late 1980s."
   ]
  },
  "geo-option-global-interdependence-s4.12.4": {
@@ -27,12 +27,12 @@
   ]
  },
  "geo-option-global-interdependence-s4.12.5": {
-  "q": "How important is ecotourism to Costa Rica’s foreign income, and what does it give forests?",
+  "q": "How important is ecotourism to Costa Rica’s foreign income, and what effect does it have on forests?",
   "a": "One of the largest sources of foreign income, giving forests an economic value.",
   "d": [
-   "One of the largest sources of foreign income, giving forests a legal protection.",
-   "A minor source of foreign income, giving forests an economic value.",
-   "A minor source of foreign income, giving forests a legal protection."
+   "A minor source of foreign income, leaving forests with little economic value.",
+   "A declining source of foreign income, leaving forests worth more cleared for cattle.",
+   "One of the largest sources of foreign income, mainly paid to cattle ranchers."
   ]
  },
  "geo-option-global-interdependence-s4.13.0": {
@@ -40,8 +40,8 @@
   "a": "Almost all from renewables, mainly hydroelectric with geothermal and wind, dipping to about 95% in 2023 when drought cut hydropower.",
   "d": [
    "Almost all from renewables, mainly hydroelectric with geothermal and wind, dipping to about 85% in 2023 when drought cut hydropower.",
-   "Almost all from renewables, mainly geothermal with hydroelectric and wind, dipping to about 95% in 2023 when drought cut hydropower.",
-   "Almost all from renewables, mainly geothermal with hydroelectric and wind, dipping to about 85% in 2023 when drought cut hydropower."
+   "Almost all from renewables, mainly wind with hydroelectric and geothermal, dipping to about 95% in 2023 when calm weather cut wind output.",
+   "Almost all from renewables, mainly geothermal with hydroelectric and wind, dipping to about 85% in 2023 when maintenance cut geothermal output."
   ]
  },
  "geo-option-global-interdependence-s4.13.1": {
@@ -57,18 +57,18 @@
   "q": "Which prize did Costa Rica win in 2021, in which category, and for what achievement?",
   "a": "The first Earthshot Prize, in the Protect and Restore Nature category, for its forest recovery.",
   "d": [
-   "The first Earthshot Prize, in the Protect and Restore Nature category, for its renewable electricity.",
-   "The first Earthshot Prize, in the Clean Our Air category, for its forest recovery.",
-   "The first Earthshot Prize, in the Clean Our Air category, for its renewable electricity."
+   "The first Earthshot Prize, in the Fix Our Climate category, for its renewable electricity.",
+   "The first Earthshot Prize, in the Revive Our Oceans category, for its marine reserves.",
+   "The first Earthshot Prize, in the Build a Waste-Free World category, for its plastic reduction."
   ]
  },
  "geo-option-global-interdependence-s4.14.0": {
   "q": "What fuel does Costa Rican transport mainly run on, and what does this show?",
   "a": "Transport still runs mainly on imported oil, so it has not left fossil fuels behind.",
   "d": [
-   "Transport still runs mainly on imported oil, so renewable power is out of reach.",
-   "Transport still runs mainly on imported coal, so it has not left fossil fuels behind.",
-   "Transport still runs mainly on imported coal, so renewable power is out of reach."
+   "Transport now runs mainly on biofuels grown locally, so it has left fossil fuels behind.",
+   "Transport now runs mainly on hydroelectric power, so it has left fossil fuels behind.",
+   "Transport still runs mainly on imported natural gas, so it has not left fossil fuels behind."
   ]
  },
  "geo-option-global-interdependence-s4.14.1": {
@@ -77,7 +77,7 @@
   "d": [
    "Tourism puts pressure on hydroelectric supply.",
    "Tourism puts pressure on cattle pasture.",
-   "Tourism puts pressure on education spending."
+   "Tourism puts pressure on coffee and banana exports."
   ]
  },
  "geo-option-global-interdependence-s4.14.b": {
@@ -96,21 +96,21 @@
   "skip": true
  },
  "geo-option-global-interdependence-s4.16.0": {
-  "q": "What is the problem with commodity prices for farmers, and what share of the final price do small farmers get?",
+  "q": "What is true of commodity prices for farmers, and what share of the final price do small farmers get?",
   "a": "Prices of raw products such as coffee and cocoa are low and unstable, and small farmers receive a tiny share of the final price.",
   "d": [
-   "Prices of raw products such as coffee and cocoa are low and unstable, and small farmers receive a fair share of the final price.",
-   "Prices of raw products such as coffee and cocoa are high but unstable, and small farmers receive a tiny share of the final price.",
-   "Prices of raw products such as coffee and cocoa are high but unstable, and small farmers receive a fair share of the final price."
+   "Prices of raw products such as coffee and cocoa are low but stable, and small farmers receive a tiny share of the final price.",
+   "Prices of raw products such as coffee and cocoa are low and unstable, and small farmers receive about half of the final price.",
+   "Prices of raw products such as coffee and cocoa are low but stable, and small farmers receive about half of the final price."
   ]
  },
  "geo-option-global-interdependence-s4.16.1": {
-  "q": "Who takes what share of the value of farmers’ crops?",
+  "q": "What do middlemen between farmers and buyers take, and how much?",
   "a": "Middlemen take a large share of the value of crops.",
   "d": [
-   "Middlemen take only a small share of the value of crops.",
-   "Co-operatives take a large share of the value of crops.",
-   "Co-operatives take only a small share of the value of crops."
+   "Middlemen take a small share of the value of crops.",
+   "Middlemen take a large share of the cost of inputs such as seed and fertiliser.",
+   "Middlemen take a small share of the cost of inputs such as seed and fertiliser."
   ]
  },
  "geo-option-global-interdependence-s4.16.2": {
@@ -123,12 +123,12 @@
   ]
  },
  "geo-option-global-interdependence-s4.16.4": {
-  "q": "What is tariff escalation, and how are coffee beans and roasted coffee taxed on entering rich markets?",
+  "q": "What is tariff escalation, and how does it affect trade in coffee beans and roasted coffee?",
   "a": "Import taxes rise with processing: beans enter rich markets with low tariffs, but roasted, processed coffee faces higher ones.",
   "d": [
-   "Import taxes rise with processing: beans enter rich markets with low tariffs, but roasted, processed coffee faces lower ones.",
-   "Import taxes rise with processing: beans enter rich markets with high tariffs, but roasted, processed coffee faces higher ones.",
-   "Import taxes rise with processing: beans enter rich markets with high tariffs, but roasted, processed coffee faces lower ones."
+   "Import taxes fall with processing: beans enter rich markets with high tariffs, but roasted, processed coffee faces lower ones.",
+   "Export taxes rise with processing: beans leave poor countries with low duties, but roasted, processed coffee faces higher ones.",
+   "Export quotas fall with processing: beans leave poor countries with tight limits, but roasted, processed coffee faces looser ones."
   ]
  },
  "geo-option-global-interdependence-s4.16.5": {
@@ -144,18 +144,18 @@
   "q": "How is fair trade defined, and what does it seek in international trade?",
   "a": "A trading partnership based on dialogue, transparency and respect that seeks greater equity (fairness) in international trade.",
   "d": [
-   "A trading partnership based on dialogue, transparency and respect that seeks lower prices for consumers in international trade.",
-   "A trading partnership based on competition, efficiency and regulation that seeks greater equity (fairness) in international trade.",
-   "A trading partnership based on competition, efficiency and regulation that seeks lower prices for consumers in international trade."
+   "A trading partnership based on dialogue, transparency and respect that seeks fewer tariffs and open markets in international trade.",
+   "A trading partnership based on charity, aid and goodwill that seeks greater equity (fairness) in international trade.",
+   "A trading partnership based on charity, aid and goodwill that seeks fewer tariffs and open markets in international trade."
   ]
  },
  "geo-option-global-interdependence-s4.17.2": {
   "q": "Which body coordinates the Fairtrade Mark, and what is the Mark?",
   "a": "Fairtrade International coordinates the Fairtrade Mark, the certification label on products.",
   "d": [
-   "Fairtrade International coordinates the Fairtrade Mark, the minimum price paid for products.",
-   "Max Havelaar coordinates the Fairtrade Mark, the certification label on products.",
-   "Max Havelaar coordinates the Fairtrade Mark, the minimum price paid for products."
+   "The World Fair Trade Organization coordinates the Fairtrade Mark, the certification label on products.",
+   "Fairtrade International coordinates the Fairtrade Mark, the code of conduct signed by retailers.",
+   "The World Fair Trade Organization coordinates the Fairtrade Mark, the code of conduct signed by retailers."
   ]
  },
  "geo-option-global-interdependence-s4.17.3": {
@@ -175,8 +175,8 @@
   "a": "A floor that covers the cost of sustainable production.",
   "d": [
    "A floor that covers the cost of transporting the crop.",
-   "A cap that covers the cost of sustainable production.",
-   "A cap that covers the cost of transporting the crop."
+   "A fixed price that covers the cost of sustainable production.",
+   "A fixed price that covers the cost of transporting the crop."
   ]
  },
  "geo-option-global-interdependence-s4.18.1": {
@@ -192,18 +192,18 @@
   "q": "What is the Fairtrade Premium, and who decides how it is spent?",
   "a": "An extra sum paid to the co-operative, spent on projects the members choose democratically.",
   "d": [
-   "An extra sum paid to the co-operative, spent on projects the buyer chooses.",
-   "A loan lent to the co-operative, spent on projects the members choose democratically.",
-   "A loan lent to the co-operative, spent on projects the buyer chooses."
+   "An extra sum paid to the co-operative, spent on projects the Fairtrade International board chooses.",
+   "An extra sum paid to each farmer, spent as each farmer chooses.",
+   "An extra sum paid to the buyer’s charity, spent on projects the buyer chooses."
   ]
  },
  "geo-option-global-interdependence-s4.18.3": {
-  "q": "When do Fairtrade long-term contracts and pre-finance give producers credit, and who do they avoid debt to?",
+  "q": "What do Fairtrade long-term contracts and pre-finance give producers, and what does that help them avoid?",
   "a": "Credit before the harvest, so producers are not forced into debt to middlemen.",
   "d": [
-   "Credit before the harvest, so producers are not forced into debt to the co-operative.",
-   "Credit after the harvest, so producers are not forced into debt to middlemen.",
-   "Credit after the harvest, so producers are not forced into debt to the co-operative."
+   "Credit before the harvest, so producers are not forced into debt to banks.",
+   "Insurance payments after a failed harvest, so producers are not forced into debt to middlemen.",
+   "Insurance payments after a failed harvest, so producers are not forced into debt to banks."
   ]
  }
 }

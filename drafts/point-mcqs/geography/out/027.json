@@ -3,81 +3,81 @@
   "q": "What are the human causes of desertification, and how does poorly managed irrigation cause salinisation?",
   "a": "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
   "d": [
+   "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where acids build up in the soil as irrigation water drains away.",
    "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away.",
-   "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
-   "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away."
+   "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where clay builds up in the soil as irrigation water evaporates."
   ]
  },
  "geo-option-geoecology-s3.5.4": {
-  "q": "How do human pressure and drought usually act together to cause desertification?",
+  "q": "How do human pressure and natural events usually act together to cause desertification?",
   "a": "Human pressure leaves the soil bare, then drought and storms remove it.",
   "d": [
-   "Human pressure leaves the soil bare, then overgrazing and ploughing remove it.",
-   "Human pressure leaves the soil bare, then irrigation and flooding remove it.",
-   "Human pressure leaves the soil bare, then fuelwood cutting and settlement remove it."
+   "Human pressure leaves the soil bare, then heavy rain and flooding remove it.",
+   "Drought dries out the soil, then human pressure and overgrazing remove it.",
+   "Storms strip the soil bare, then human pressure and settlement remove it."
   ]
  },
  "geo-option-geoecology-s3.5.b": {
   "q": "What is desertification really about, and what causes it?",
   "a": "Land losing its productive soil, through natural and human causes that usually work together.",
   "d": [
-   "Land losing its productive soil, through human causes alone, with climate playing little part.",
-   "Sand dunes advancing from an existing desert, through natural and human causes that usually work together.",
-   "Sand dunes advancing from an existing desert, through human causes alone, with climate playing little part."
+   "Land losing its productive soil, mainly through human causes, with climate playing a small part.",
+   "Land losing its productive soil, through natural and human causes that usually act separately.",
+   "Sand dunes advancing from an existing desert, through natural and human causes that usually work together."
   ]
  },
  "geo-option-geoecology-s3.6.0": {
   "q": "Which soil loss does desertification cause, and why does it lower fertility?",
   "a": "Loss of topsoil and humus, lowering fertility, because the nutrient-rich surface layer is the part removed.",
   "d": [
-   "Loss of topsoil and humus, lowering fertility, because the nutrients are locked away in surface salt crusts.",
    "Loss of subsoil and clay, lowering fertility, because the nutrient-rich deeper layer is the part removed.",
-   "Loss of subsoil and clay, lowering fertility, because the nutrients are locked away in surface salt crusts."
+   "Loss of subsoil and clay, lowering fertility, because the nutrients are washed down below the reach of roots.",
+   "Loss of leaf litter and shrubs, lowering fertility, because the plant cover is the part removed."
   ]
  },
  "geo-option-geoecology-s3.6.1": {
-  "q": "How does surface crusting affect rainfall on desertified land, and what happens to water retention?",
+  "q": "What does surface crusting do to rain on desertified land, and what is the knock-on effect?",
   "a": "Rain runs off rather than soaking in, and water retention is reduced.",
   "d": [
-   "Rain runs off rather than soaking in, and water retention is increased.",
-   "Rain soaks in rather than running off, and water retention is reduced.",
-   "Rain soaks in rather than running off, and water retention is increased."
+   "Rain soaks in rather than running off, and water retention is increased.",
+   "Rain runs off rather than soaking in, and soil erosion is reduced.",
+   "Rain soaks in rather than running off, and salt build-up is reduced."
   ]
  },
  "geo-option-geoecology-s3.6.2": {
   "q": "Why is there wind-blown sand and dust on desertified land?",
   "a": "Bare, dry soil has nothing to hold its particles down.",
   "d": [
-   "Bare, dry soil has too much salt to hold its particles together.",
-   "Crusted, compacted soil has too little water to hold its particles down.",
-   "Dry, sandy soil has no nutrients to hold its particles down."
+   "Strong, steady winds have enough force to lift even vegetated, damp soil.",
+   "Hot, dry air has too little moisture to keep dust particles settled.",
+   "Sandy, dry soil has particles too light to settle."
   ]
  },
  "geo-option-geoecology-s3.6.3": {
   "q": "Where do salt crusts form on desertified land, and what can happen to the ground in extreme cases?",
   "a": "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes bare and sterile.",
   "d": [
-   "Where overgrazing is heavy (compaction); in extreme cases the ground becomes bare and sterile.",
-   "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes flooded and boggy.",
-   "Where overgrazing is heavy (compaction); in extreme cases the ground becomes flooded and boggy."
+   "Where cattle are heavily grazed (compaction); in extreme cases the ground becomes hard and impossible to plough.",
+   "Where fertiliser is overused (acidification); in extreme cases the ground becomes thin and stony.",
+   "Where forests are cleared (leaching); in extreme cases the ground becomes cracked and waterproof."
   ]
  },
  "geo-option-geoecology-s3.6.4": {
   "q": "What are the effects of desertification on the people who live there?",
   "a": "Falling yields, food shortages and famine, loss of livestock, and migration to cities and abroad.",
   "d": [
-   "Falling yields, food surpluses and lower prices, loss of livestock, and migration from cities to farms.",
-   "Falling yields, food surpluses and lower prices, growth of livestock herds, and migration to cities and abroad.",
-   "Falling yields, food shortages and famine, growth of livestock herds, and migration from cities to farms."
+   "Falling yields, rising food prices and unemployment, loss of crops, and migration to nearby villages.",
+   "Stable yields, food shortages and famine, loss of livestock, and migration to nearby villages.",
+   "Falling yields, food shortages and famine, higher export earnings, and government resettlement schemes."
   ]
  },
  "geo-option-geoecology-s3.6.b": {
   "q": "What does desertified land lose, and what happens to the people who farm it?",
   "a": "It loses the qualities that make soil useful, and the people who farm it lose their living.",
   "d": [
-   "It loses the qualities that make soil useful, and the people who farm it shift to cash crops.",
-   "It keeps its fertility but loses its water, and the people who farm it lose their living.",
-   "It keeps its fertility but loses its water, and the people who farm it shift to cash crops."
+   "It loses the qualities that make soil useful, and the people who farm it receive higher prices for scarce crops.",
+   "It loses its surface vegetation but keeps its topsoil, and the people who farm it lose their living.",
+   "It loses the qualities that make soil useful, and the people who farm it are bought out by foreign farmers."
   ]
  },
  "geo-option-geoecology-s3.7.0": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-option-geoecology-s3.7.2": {
-  "q": "How reliable is Sahel rainfall from year to year, and what can a run of dry years do?",
+  "q": "What is Sahel rainfall like from year to year, and what can follow from it?",
   "a": "Highly unreliable, so a run of dry years can strip the plant cover.",
   "d": [
-   "Highly unreliable, so a run of dry years can salinise the soil.",
-   "Fairly steady but low, so a run of dry years can strip the plant cover.",
-   "Fairly steady but low, so a run of dry years can salinise the soil."
+   "Reliable each year, so heavy grazing can strip the plant cover.",
+   "Highly unreliable, so a run of wet years can build up salt crusts.",
+   "Reliable each year, so a run of cool years can slow the plant growth."
   ]
  },
  "geo-option-geoecology-s3.7.b": {
@@ -112,35 +112,35 @@
   "a": "The Sahel, whose climate explains why its soils are so vulnerable.",
   "d": [
    "The Sahara, whose climate explains why its soils are so vulnerable.",
-   "The Sahel, whose heavy irrigation explains why its soils are so vulnerable.",
-   "The Sahara, whose heavy irrigation explains why its soils are so vulnerable."
+   "The Sahel, whose river dams explain why its soils are so vulnerable.",
+   "The Kalahari, whose sandy geology explains why its soils are so vulnerable."
   ]
  },
  "geo-option-geoecology-s3.8.0": {
   "q": "How did population growth in the Sahel add pressure on the land?",
   "a": "More livestock concentrated around wells and boreholes, shorter fallow periods, more cash crops and more fuelwood cutting.",
   "d": [
-   "More livestock concentrated around rivers and lakes, longer fallow periods, more cash crops and more fuelwood cutting.",
-   "More livestock concentrated around rivers and lakes, shorter fallow periods, fewer cash crops and more fuelwood cutting.",
-   "More livestock concentrated around wells and boreholes, longer fallow periods, fewer cash crops and more fuelwood cutting."
+   "More livestock concentrated around mountain springs, shorter fallow periods, more cash crops and more fuelwood cutting.",
+   "More livestock concentrated around roadsides, shorter fallow periods, more irrigated rice and more fuelwood cutting.",
+   "More livestock concentrated around river crossings, shorter fallow periods, more food imports and more charcoal burning."
   ]
  },
  "geo-option-geoecology-s3.8.1": {
   "q": "Which cash crops took the best land in the Sahel, and where were food crops and herders pushed?",
   "a": "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto marginal land.",
   "d": [
+   "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto land beside the main roads.",
    "Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto marginal land.",
-   "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto irrigated floodplains.",
-   "Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto irrigated floodplains."
+   "Rice in Senegal and sugar cane took the best land, pushing food crops and herders onto protected national parks."
   ]
  },
  "geo-option-geoecology-s3.8.2": {
   "q": "How did the changing movements of nomadic Sahel herders affect grazing around their camps?",
   "a": "They became more settled, so the land around their camps was grazed continuously.",
   "d": [
-   "They became more settled, so the land around their camps was grazed only seasonally.",
-   "They moved more widely, so the land around their camps was grazed continuously.",
-   "They moved more widely, so the land around their camps was grazed only seasonally."
+   "They moved more widely, so the land around their camps was left to recover.",
+   "They switched to hunting, so the land around their camps was left untouched.",
+   "They moved in larger herds, so the land around their camps was grazed in the dry season."
   ]
  },
  "geo-option-geoecology-s3.8.3": {
@@ -156,9 +156,9 @@
   "q": "How did human pressure and drought combine in the Sahel?",
   "a": "People left the soil bare, then drought and heavy rain removed it.",
   "d": [
-   "People left the soil bare, then livestock and ploughing removed it.",
-   "People left the soil bare, then irrigation and salt crusts removed it.",
-   "People left the soil bare, then rising groundwater and flooding removed it."
+   "People ploughed the soil deeply, then drought and heavy rain removed it.",
+   "People left the soil bare, then drought and locust swarms removed it.",
+   "Drought left the soil bare, then people and heavy rain removed it."
   ]
  },
  "geo-option-geoecology-s3.9.1": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-option-geoecology-s3.9.b": {
-  "q": "What does the Sahel case study show about desertification?",
+  "q": "What two aspects of desertification does the Sahel case study illustrate?",
   "a": "The soil damage of desertification and its effect on water supply.",
   "d": [
-   "The soil damage of desertification and its effect on crop prices.",
-   "The loss of biodiversity from desertification and its effect on water supply.",
-   "The loss of biodiversity from desertification and its effect on crop prices."
+   "The soil damage of desertification and its effect on forest cover.",
+   "The causes of desertification in rich countries and its effect on water supply.",
+   "The role of tectonic activity in desertification and its effect on soil acidity."
   ]
  },
  "geo-option-geoecology-s3.10.0": {
@@ -210,9 +210,9 @@
   "q": "Why have governments tried to respond to desertification together rather than separately?",
   "a": "Because desertification crosses borders, so governments have tried to respond together.",
   "d": [
-   "Because desertification is driven by global trade, so governments have tried to respond together.",
-   "Because desertification mostly harms wealthy countries, so governments have tried to respond together.",
-   "Because desertification follows coastlines and rivers, so governments have tried to respond together."
+   "Because desertification is mainly caused by industrial emissions, so governments have tried to respond together.",
+   "Because desertification is spread mainly by migrating livestock, so governments have tried to respond together.",
+   "Because desertification was first recognised only in the 1990s, so governments have tried to respond together."
   ]
  },
  "geo-option-geoecology-s3.11.0": {

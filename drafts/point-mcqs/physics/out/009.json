@@ -3,18 +3,18 @@
   "q": "For light going from glass to air, which formula finds r, and how does the ray bend? Give the worked result for n = 1.5, i = 30°.",
   "a": "Use sin r = n sin i, because the ratio is inverted: sin r = 0.75 and r = 48.6°, so the ray bends away from the normal.",
   "d": [
-   "Use sin r = n sin i, because the ratio is inverted: sin r = 0.75 and r = 48.6°, so the ray bends towards the normal.",
-   "Use sin r = sin i / n, because the ratio is inverted: sin r = 0.33 and r = 19.5°, so the ray bends away from the normal.",
-   "Use sin r = sin i / n, because the ratio is inverted: sin r = 0.33 and r = 19.5°, so the ray bends towards the normal."
+   "Use sin r = sin i / n, because the ratio is not inverted: sin r = 0.33 and r = 19.5°, so the ray bends towards the normal.",
+   "Use r = n i, because the angles are proportional: r = 45° and the ray bends away from the normal.",
+   "Use r = i / n, because the angles are proportional: r = 20° and the ray bends towards the normal."
   ]
  },
  "phy13-s1.4.b": {
-  "q": "In refraction calculations, which calculator mode and key turn a sine back into an angle?",
+  "q": "Which calculator mode and key should you use to find an angle in refraction calculations?",
   "a": "Set the calculator to degree mode and use the sin⁻¹ key.",
   "d": [
-   "Set the calculator to degree mode and use the sin key.",
    "Set the calculator to radian mode and use the sin⁻¹ key.",
-   "Set the calculator to radian mode and use the sin key."
+   "Set the calculator to degree mode and use the tan⁻¹ key.",
+   "Set the calculator to radian mode and use the cos⁻¹ key."
   ]
  },
  "phy13-s1.5.0": {
@@ -23,16 +23,16 @@
   "d": [
    "It emerges parallel to its original direction but along the same line.",
    "It emerges bent away from its original direction but shifted sideways.",
-   "It emerges bent away from its original direction but along the same line."
+   "It emerges bent towards the normal of the block and shifted sideways."
   ]
  },
  "phy13-s1.5.1": {
   "q": "Why does a ray leaving a parallel-sided glass block emerge parallel to the incident ray?",
   "a": "The angle inside the block at the second face equals r, so the bending at the first face is undone at the second.",
   "d": [
-   "The angle inside the block at the second face equals r, so the bending at the first face is doubled at the second.",
    "The angle inside the block at the second face equals i, so the bending at the first face is undone at the second.",
-   "The angle inside the block at the second face equals i, so the bending at the first face is doubled at the second."
+   "The angle inside the block at the second face equals r, so the bending at the first face is repeated in the same direction at the second.",
+   "The angle inside the block at the second face equals 90° − r, so the bending at the first face is undone at the second."
   ]
  },
  "phy13-s1.5.2": {
@@ -54,12 +54,12 @@
   ]
  },
  "phy13-s1.6.0": {
-  "q": "How is n written using the speed of light, and which medium does c₁ refer to?",
+  "q": "How can the refractive index n be written as a ratio for light crossing a boundary, and which medium does the first quantity refer to?",
   "a": "n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.",
   "d": [
    "n = c₁/c₂, where c₁ is the speed of light in the second medium (the one the light enters) and c₂ is the speed in the first.",
-   "n = c₂/c₁, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.",
-   "n = c₂/c₁, where c₁ is the speed of light in the second medium (the one the light enters) and c₂ is the speed in the first."
+   "n = f₁/f₂, where f₁ is the frequency of the light in the first medium (the one the light comes from) and f₂ is the frequency in the second.",
+   "n = λ₂/λ₁, where λ₁ is the wavelength of the light in the first medium (the one the light comes from) and λ₂ is the wavelength in the second."
   ]
  },
  "phy13-s1.6.1": {
@@ -81,48 +81,48 @@
   ]
  },
  "phy13-s1.6.4": {
-  "q": "Using c₂ = c/n with c = 3.0 × 10⁸ m s⁻¹, what are the speeds of light in water (1.33), glass (1.5) and diamond (2.42)?",
+  "q": "Taking c = 3.0 × 10⁸ m s⁻¹, what are the speeds of light in water (n = 1.33), glass (n = 1.5) and diamond (n = 2.42)?",
   "a": "Water 2.26 × 10⁸ m s⁻¹; glass 2.0 × 10⁸ m s⁻¹; diamond 1.24 × 10⁸ m s⁻¹.",
   "d": [
-   "Water 1.24 × 10⁸ m s⁻¹; glass 2.0 × 10⁸ m s⁻¹; diamond 2.26 × 10⁸ m s⁻¹.",
-   "Water 1.24 × 10⁸ m s⁻¹; glass 1.5 × 10⁸ m s⁻¹; diamond 2.26 × 10⁸ m s⁻¹.",
-   "Water 2.26 × 10⁸ m s⁻¹; glass 1.5 × 10⁸ m s⁻¹; diamond 1.24 × 10⁸ m s⁻¹."
+   "Water 1.70 × 10⁸ m s⁻¹; glass 1.33 × 10⁸ m s⁻¹; diamond 0.51 × 10⁸ m s⁻¹.",
+   "Water 1.29 × 10⁸ m s⁻¹; glass 1.2 × 10⁸ m s⁻¹; diamond 0.88 × 10⁸ m s⁻¹.",
+   "Water 2.60 × 10⁸ m s⁻¹; glass 2.45 × 10⁸ m s⁻¹; diamond 1.93 × 10⁸ m s⁻¹."
   ]
  },
  "phy13-s1.6.b": {
   "q": "How can n be written in terms of how fast light travels, and what does a larger n do to the light?",
   "a": "n = c₁/c₂, the speed in the first medium over the speed in the second, and a larger n slows light down more.",
   "d": [
-   "n = c₁/c₂, the speed in the first medium over the speed in the second, and a larger n speeds light up more.",
-   "n = c₂/c₁, the speed in the second medium over the speed in the first, and a larger n slows light down more.",
-   "n = c₂/c₁, the speed in the second medium over the speed in the first, and a larger n speeds light up more."
+   "n = c₂/c₁, the speed in the second medium over the speed in the first, and a larger n speeds light up more.",
+   "n = c₁/c₂, the speed in the first medium over the speed in the second, and a larger n changes its frequency more.",
+   "n = c₂/c₁, the speed in the second medium over the speed in the first, and a larger n changes its frequency more."
   ]
  },
  "phy13-s1.7.0": {
   "q": "Going from a denser to a less dense medium, which way does the ray bend, and how do r and i change until r reaches 90°?",
   "a": "It bends away from the normal; as i increases, r increases faster, and r reaches 90° at one particular angle of incidence.",
   "d": [
-   "It bends away from the normal; as i increases, r increases more slowly, and r reaches 90° at one particular angle of incidence.",
-   "It bends towards the normal; as i increases, r increases faster, and r reaches 90° at one particular angle of incidence.",
-   "It bends towards the normal; as i increases, r increases more slowly, and r reaches 90° at one particular angle of incidence."
+   "It bends away from the normal; as i increases, r increases faster, and r reaches 90° only when i reaches 90°.",
+   "It bends towards the normal; as i increases, r increases more slowly, and r stays below i at every angle of incidence.",
+   "It does not bend; as i increases, r increases at the same rate, and r reaches 90° when i reaches 90°."
   ]
  },
  "phy13-s1.7.1": {
   "q": "What is the critical angle C, and what does the refracted ray do at that angle?",
   "a": "The angle of incidence in the denser medium for which the angle of refraction is 90°; the refracted ray travels along the boundary.",
   "d": [
-   "The angle of incidence in the denser medium for which the angle of refraction is 90°; the refracted ray travels along the normal.",
    "The angle of incidence in the less dense medium for which the angle of refraction is 90°; the refracted ray travels along the boundary.",
-   "The angle of incidence in the less dense medium for which the angle of refraction is 90°; the refracted ray travels along the normal."
+   "The angle of incidence in the denser medium for which the angle of refraction is 0°; the refracted ray travels along the normal.",
+   "The angle of refraction in the denser medium for which the angle of incidence is 90°; the incident ray travels along the boundary."
   ]
  },
  "phy13-s1.7.2": {
   "q": "When does total internal reflection happen, and what happens to the light?",
   "a": "When the angle of incidence in the denser medium is greater than C; all the light is reflected back into the denser medium, obeying i = r.",
   "d": [
-   "When the angle of incidence in the denser medium is greater than C; most of the light is reflected back, with a weak refracted ray, obeying i = r.",
    "When the angle of incidence in the denser medium is less than C; all the light is reflected back into the denser medium, obeying i = r.",
-   "When the angle of incidence in the denser medium is less than C; most of the light is reflected back, with a weak refracted ray, obeying i = r."
+   "When the angle of incidence in the denser medium is greater than C; all the light is reflected back into the denser medium, obeying r = 90° − i.",
+   "When the angle of incidence in the denser medium is less than C; all the light is reflected back into the denser medium, obeying r = 90° − i."
   ]
  },
  "phy13-s1.7.4": {
@@ -139,8 +139,8 @@
   "a": "Because r is always smaller than i that way, so there is no critical angle.",
   "d": [
    "Because r is always larger than i that way, so there is no critical angle.",
-   "Because r is always smaller than i that way, so the critical angle is very large.",
-   "Because r is always larger than i that way, so the critical angle is very large."
+   "Because the light is always bent away from the normal that way, so there is no critical angle.",
+   "Because the light always travels faster in glass than in air, so there is no critical angle."
   ]
  },
  "phy13-s1.7.6": {
@@ -174,9 +174,9 @@
   "q": "What do optical fibres use to guide light, and along what?",
   "a": "They use TIR to guide light along a thin strand of glass.",
   "d": [
-   "They use mirror reflection to guide light along a thin strand of glass.",
-   "They use TIR to guide light along a thick slab of glass.",
-   "They use mirror reflection to guide light along a thick slab of glass."
+   "They use refraction to guide light along a thin strand of glass.",
+   "They use TIR to guide light along a thin strand of copper.",
+   "They use refraction to guide light along a thin strand of copper."
   ]
  },
  "phy13-s1.8.1": {
@@ -193,26 +193,26 @@
   "a": "An air bubble, or a bright underwater surface seen from below.",
   "d": [
    "An air bubble, or a bright underwater surface seen from above.",
-   "A pencil that looks bent, or a bright underwater surface seen from below.",
-   "A pencil that looks bent, or a bright underwater surface seen from above."
+   "A glass marble, or a bright underwater surface seen from below.",
+   "A glass marble, or a bright underwater surface seen from above."
   ]
  },
  "phy13-s1.8.4": {
   "q": "A lamp under water sends rays in all directions. Which rays leave the surface, and what shape does the light from above take?",
   "a": "Rays reaching the surface at less than C leave and rays at more than C are reflected back down, so the light comes out of a circular disc.",
   "d": [
-   "Rays reaching the surface at more than C leave and rays at less than C are reflected back down, so the light comes out of a circular disc.",
-   "Rays reaching the surface at less than C leave and rays at more than C are reflected back down, so the light comes out of a bright ring.",
-   "Rays reaching the surface at more than C leave and rays at less than C are reflected back down, so the light comes out of a bright ring."
+   "Rays reaching the surface at more than C leave and rays at less than C are reflected back down, so the light comes out of a bright ring.",
+   "Rays reaching the surface at less than C leave and rays at more than C are absorbed by the water, so the light comes out of a circular disc.",
+   "Rays reaching the surface at more than C leave and rays at less than C are absorbed by the water, so the light comes out of a bright ring."
   ]
  },
  "phy13-s1.8.5": {
   "q": "What does a diver looking up from under water see in the window and around it?",
   "a": "A bright circular window with the outside world, surrounded by a dark region which is a mirror of the pool.",
   "d": [
-   "A bright circular window with the pool floor, surrounded by a dark region which is a mirror of the pool.",
-   "A bright circular window with the outside world, surrounded by a bright region which is a clear view of the pool wall.",
-   "A bright circular window with the pool floor, surrounded by a bright region which is a clear view of the pool wall."
+   "A bright circular window with the outside world, surrounded by a dark region where the water absorbs all the light.",
+   "A bright circular window with the outside world, surrounded by a bright region which is a mirror of the pool.",
+   "A bright circular window with the outside world, surrounded by a dark region which is a clear view of the pool wall."
   ]
  },
  "phy13-s1.9.0": {

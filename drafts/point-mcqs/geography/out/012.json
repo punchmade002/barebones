@@ -3,18 +3,18 @@
   "q": "What rain do the mid-latitudes (about 40-60°) get, from what source, where is it wettest, and how does it change inland?",
   "a": "Moderate to heavy rain from depressions in the westerlies, wettest on west coasts facing onshore winds such as Ireland, decreasing into continental interiors.",
   "d": [
-   "Moderate to heavy rain from depressions in the westerlies, wettest on east coasts sheltered from onshore winds such as Ireland, increasing into continental interiors.",
-   "Moderate to heavy rain from convection under the trade winds, wettest on west coasts facing onshore winds such as Ireland, increasing into continental interiors.",
-   "Moderate to heavy rain from convection under the trade winds, wettest on east coasts sheltered from onshore winds such as Ireland, decreasing into continental interiors."
+   "Moderate to heavy rain from convection in the westerlies, wettest on west coasts facing onshore winds such as Ireland, decreasing into continental interiors.",
+   "Moderate to heavy rain from depressions in the westerlies, wettest on west coasts facing onshore winds such as Ireland, remaining steady into continental interiors.",
+   "Moderate to heavy rain from convection in the westerlies, wettest on west coasts facing onshore winds such as Ireland, remaining steady into continental interiors."
   ]
  },
  "geo-option-atmosphere-ocean-s3.31.5": {
   "q": "Why is polar precipitation very low, and which continent is the driest?",
   "a": "Very low, since cold air holds little vapour and sinking air lies under the polar high pressure; Antarctica is the driest continent, a cold desert.",
   "d": [
-   "Very low, since cold air holds little vapour and rising air lies under the polar low pressure; Australia is the driest continent, a hot desert.",
-   "Very low, since warm air holds little vapour and sinking air lies under the polar high pressure; Australia is the driest continent, a hot desert.",
-   "Very low, since warm air holds little vapour and rising air lies under the polar low pressure; Antarctica is the driest continent, a cold desert."
+   "Very low, since cold air holds little vapour and sinking air lies under the polar high pressure; Australia is the driest continent, a hot desert.",
+   "Very low, since the poles lie far from any ocean and strong winds blow the moisture away; Antarctica is the driest continent, a cold desert.",
+   "Very low, since the poles lie far from any ocean and strong winds blow the moisture away; Australia is the driest continent, a hot desert."
   ]
  },
  "geo-option-atmosphere-ocean-s3.31.b": {
@@ -36,30 +36,30 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.32.1": {
-  "q": "Why are continental interiors dry, according to the distance-from-the-sea factor?",
+  "q": "Why are continental interiors dry?",
   "a": "They lie far from the moisture of the oceans, so little water vapour reaches them.",
   "d": [
-   "They lie too close to mountains that force air to rise, so little water vapour reaches them.",
-   "They lie close to cold ocean currents that chill the air, so little water vapour reaches them.",
-   "They lie in the path of onshore winds that dry the air, so little water vapour reaches them."
+   "They lie too far from the equator for the sun to evaporate water, so little water vapour reaches them.",
+   "They lie at too high an altitude for clouds to form, so little water vapour reaches them.",
+   "They lie where winds usually blow from the poles, so little water vapour reaches them."
   ]
  },
  "geo-option-atmosphere-ocean-s3.32.3": {
   "q": "How do warm and cold ocean currents affect the coasts they wash, in terms of moisture, stability, rain and fog?",
   "a": "Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is rare though fog is common.",
   "d": [
-   "Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is common though fog is rare.",
-   "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is rare though fog is common.",
-   "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is common though fog is rare."
+   "Warm currents add moisture and instability; cold currents chill the air and make it unstable, so rain is heavy though fog is rare.",
+   "Warm currents add moisture and instability; cold currents add moisture and cloud, so rain is heavy though fog is rare.",
+   "Warm currents add moisture and instability; cold currents have no effect on the air, so rain is moderate and fog is rare."
   ]
  },
  "geo-option-atmosphere-ocean-s3.32.4": {
   "q": "What causes the seasonal migration of the world's rain belts, and in which directions do the belts shift?",
   "a": "The pressure belts move north and south with the overhead sun, shifting the rain belts with them.",
   "d": [
-   "The pressure belts move east and west with the prevailing winds, shifting the rain belts with them.",
-   "The ocean currents move north and south with the prevailing winds, shifting the rain belts with them.",
-   "The ocean currents move east and west with the overhead sun, shifting the rain belts with them."
+   "The pressure belts move north and south with the prevailing winds, shifting the rain belts with them.",
+   "The ocean currents move north and south with the overhead sun, shifting the rain belts with them.",
+   "The ocean currents move north and south with the prevailing winds, shifting the rain belts with them."
   ]
  },
  "geo-option-atmosphere-ocean-s3.33.1": {
@@ -120,9 +120,9 @@
   "q": "What are the four causes of Ireland's wet west and drier east: winds, depressions, relief and rain shadow?",
   "a": "Prevailing south-westerly winds, Atlantic depressions reaching the west first, relief uplift on the western mountains, and the rain shadow in the east.",
   "d": [
-   "Prevailing south-westerly winds, Atlantic depressions reaching the east first, relief uplift on the eastern hills, and the rain shadow in the east.",
-   "Prevailing north-easterly winds, Atlantic depressions reaching the west first, relief uplift on the eastern hills, and the rain shadow in the west.",
-   "Prevailing north-easterly winds, Atlantic depressions reaching the east first, relief uplift on the western mountains, and the rain shadow in the west."
+   "Prevailing north-westerly winds, Atlantic depressions reaching the west first, relief uplift on the western mountains, and the rain shadow in the east.",
+   "Prevailing south-westerly winds, Atlantic depressions reaching the whole island at once, relief uplift on the western mountains, and the rain shadow in the east.",
+   "Prevailing north-westerly winds, Atlantic depressions reaching the whole island at once, relief uplift on the western mountains, and the rain shadow in the east."
   ]
  },
  "geo-option-atmosphere-ocean-s3.35.0": {
@@ -135,12 +135,12 @@
   ]
  },
  "geo-option-atmosphere-ocean-s3.35.1": {
-  "q": "In low-rainfall areas such as the Sahel, how much does rainfall vary from year to year, and which risk is greatest?",
+  "q": "How much does rainfall vary from year to year in low-rainfall areas such as the Sahel, and where is drought risk greatest?",
   "a": "It varies greatly from year to year, so drought risk is greatest there.",
   "d": [
-   "It varies greatly from year to year, so flood risk is greatest there.",
-   "It varies little from year to year, so drought risk is greatest there.",
-   "It varies little from year to year, so flood risk is greatest there."
+   "It varies greatly from year to year, so drought risk is greatest in wetter areas.",
+   "It varies little from year to year, so drought risk is smallest there.",
+   "It varies little from year to year, so drought risk is greatest in wetter areas."
   ]
  },
  "geo-option-atmosphere-ocean-s3.36.0": {
@@ -156,9 +156,9 @@
   "q": "How does the monsoon regime bring India's seasons, and what kind of wind is the monsoon?",
   "a": "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a seasonal wind, reverses.",
   "d": [
-   "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a daily sea breeze, reverses.",
    "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a seasonal wind, reverses.",
-   "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a daily sea breeze, reverses."
+   "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a permanent wind belt, shifts.",
+   "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a permanent wind belt, shifts."
   ]
  },
  "geo-option-atmosphere-ocean-s3.36.3": {
@@ -186,9 +186,9 @@
   "q": "Between which pressure belts do the westerlies blow, and from which direction in each hemisphere?",
   "a": "From the subtropical highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
   "d": [
-   "From the subtropical highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere.",
-   "From the polar highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
-   "From the polar highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere."
+   "From the subtropical highs towards the equatorial low: north-easterly in the northern hemisphere and south-easterly in the southern hemisphere.",
+   "From the polar highs towards the subpolar lows: north-easterly in the northern hemisphere and south-easterly in the southern hemisphere.",
+   "From the equatorial low towards the subtropical highs: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere."
   ]
  },
  "geo-option-atmosphere-ocean-s4.17.0": {
@@ -204,9 +204,9 @@
   "q": "How long is pressure low in the equatorial trough, which winds meet there, and what winds result?",
   "a": "Permanently low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light and variable.",
   "d": [
-   "Permanently low in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are strong and steady.",
-   "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are strong and steady.",
-   "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are light and variable."
+   "Seasonally low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light and variable.",
+   "Permanently low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light but steady and easterly.",
+   "Seasonally low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light but steady and easterly."
   ]
  },
  "geo-option-atmosphere-ocean-s5.8.1": {

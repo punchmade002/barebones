@@ -3,9 +3,9 @@
   "q": "On a 1:50 000 map, how many cm make 1 km, and what real area does a 2 cm × 2 cm grid square cover?",
   "a": "2 cm = 1 km, so a 2 cm × 2 cm grid square is 1 km × 1 km = 1 km².",
   "d": [
-   "2 cm = 1 km, so a 2 cm × 2 cm grid square is 2 km × 2 km = 4 km².",
-   "1 cm = 1 km, so a 2 cm × 2 cm grid square is 1 km × 1 km = 1 km².",
-   "1 cm = 1 km, so a 2 cm × 2 cm grid square is 2 km × 2 km = 4 km²."
+   "4 cm = 1 km, so a 2 cm × 2 cm grid square is 0.5 km × 0.5 km = 0.25 km².",
+   "5 cm = 1 km, so a 2 cm × 2 cm grid square is 0.4 km × 0.4 km = 0.16 km².",
+   "10 cm = 1 km, so a 2 cm × 2 cm grid square is 0.2 km × 0.2 km = 0.04 km²."
   ]
  },
  "geo-mapwork-s1.1.1": {
@@ -21,9 +21,9 @@
   "q": "What are northings on an OS map: which lines, where are they numbered, which way do they increase, and when are they read?",
   "a": "Northings are the horizontal lines, numbered up the sides and increasing northward; read them second.",
   "d": [
-   "Northings are the horizontal lines, numbered up the sides and increasing northward; read them first.",
-   "Northings are the vertical lines, numbered along the top and bottom and increasing eastward; read them second.",
-   "Northings are the vertical lines, numbered along the top and bottom and increasing eastward; read them first."
+   "Northings are the horizontal lines, numbered up the sides and increasing northward; read them first, before the eastings.",
+   "Northings are the horizontal lines, numbered up the sides and increasing northward; read them before the sub-zone letter.",
+   "Northings are the horizontal lines, numbered up the sides and increasing northward; read them after the sub-zone letter but before the eastings."
   ]
  },
  "geo-mapwork-s1.1.4": {
@@ -31,8 +31,8 @@
   "a": "A whole 1 km square, named by the easting and northing of its bottom-left (south-west) corner.",
   "d": [
    "A whole 1 km square, named by the easting and northing of its top-right (north-east) corner.",
-   "A single point to the nearest 100 m, named by the easting and northing of its bottom-left (south-west) corner.",
-   "A single point to the nearest 100 m, named by the easting and northing of its top-right (north-east) corner."
+   "A whole 1 km square, named by the easting and northing of its top-left (north-west) corner.",
+   "A whole 1 km square, named by the easting and northing of its bottom-right (south-east) corner."
   ]
  },
  "geo-mapwork-s1.1.5": {
@@ -48,13 +48,13 @@
   "q": "What is a grid reference, and what does each of the two types, four-figure and six-figure, name?",
   "a": "A short code pinning a place on the map: a four-figure reference names a whole square, a six-figure reference names a point inside it.",
   "d": [
-   "A short code pinning a place on the map: a four-figure reference names a point inside a square, a six-figure reference names a whole square.",
-   "A short code giving the height of a place on the map: a four-figure reference names a whole square, a six-figure reference names a point inside it.",
-   "A short code giving the height of a place on the map: a four-figure reference names a point inside a square, a six-figure reference names a whole square."
+   "A short code pinning a place on the map: a four-figure reference names a whole square, a six-figure reference names a whole sub-zone.",
+   "A short code pinning a place on the map: a four-figure reference names a whole sub-zone, a six-figure reference names a point inside it.",
+   "A short code pinning a place on the map: a four-figure reference names a whole sub-zone, a six-figure reference names a whole square."
   ]
  },
  "geo-mapwork-s1.2.2": {
-  "q": "In the Rivertown example, which number is read first for the River Dallow bridge at R 268 441, and what is at R 280 436?",
+  "q": "In the Rivertown example, which figure of the six-figure reference for the River Dallow bridge is read first, and what is at R 280 436?",
   "a": "The easting 268 is read first; the feature at R 280 436 is a motte (a Norman earth mound).",
   "d": [
    "The easting 268 is read first; the feature at R 280 436 is a ringfort (an early earth fort).",
@@ -63,12 +63,12 @@
   ]
  },
  "geo-mapwork-s1.2.5": {
-  "q": "When an exam names a feature and asks where on the map it is, what kind of location answer is wanted?",
+  "q": "When an exam names a feature and asks which part of the map it is in, what kind of answer is wanted?",
   "a": "Which area of the map it lies in, such as the north-west or south-east.",
   "d": [
    "Which 100 km sub-zone of the Irish Grid it lies in, such as R or S.",
-   "Its height above sea level, read from the nearest contour, such as 120 m.",
-   "Its distance in km from the map's centre, read against the scale bar, such as 3.5 km."
+   "Which county it lies in, such as Cork or Kerry.",
+   "Which townland or parish it lies in, such as Ballyhaise or Kilmore."
   ]
  },
  "geo-mapwork-s1.5.2": {
@@ -76,35 +76,35 @@
   "a": "Mark the start on the straight edge, pivot the strip at each bend and mark as you go, then straighten it and measure against the scale bar.",
   "d": [
    "Mark the start on the straight edge, pivot the strip at each bend and mark as you go, then straighten it and count the grid squares it crosses.",
-   "Mark the start on the straight edge, keep the strip straight between bends and mark at the end, then measure against the scale bar.",
-   "Mark the start on the straight edge, keep the strip straight between bends and mark at the end, then count the grid squares it crosses."
+   "Mark the start on the straight edge, pivot the strip at each grid line and mark as you go, then straighten it and measure against the scale bar.",
+   "Mark the start on the straight edge, pivot the strip at each grid line and mark as you go, then straighten it and count the grid squares it crosses."
   ]
  },
  "geo-mapwork-s1.5.3": {
   "q": "Where must you start and stop when measuring a distance on the map, and why?",
   "a": "Exactly at the points named, such as a junction or a roundabout, so that the length is not too long or too short.",
   "d": [
-   "Exactly at the points named, such as a junction or a roundabout, so that the answer comes out in whole kilometres.",
-   "At the nearest grid lines to the points named, such as a junction or a roundabout, so that the length is not too long or too short.",
-   "At the nearest grid lines to the points named, such as a junction or a roundabout, so that the answer comes out in whole kilometres."
+   "At the nearest grid lines to the points named, such as a junction or a roundabout, so that the length can be counted in whole squares.",
+   "Slightly beyond the points named, such as a junction or a roundabout, so that the full width of each feature is included.",
+   "At the nearest scale-bar marks to the points named, such as a junction or a roundabout, so that the length reads in whole kilometres."
   ]
  },
  "geo-mapwork-s1.5.b": {
   "q": "What do distance questions ask for, and how do straight-line and curved distances differ in how they are measured?",
   "a": "A length in km between two points: straight-line is measured directly, while curved distance has to follow the bends of a road, railway, river or walk.",
   "d": [
-   "A length in km between two points: straight-line follows the grid lines, while curved distance is measured directly from end to end of a road, railway, river or walk.",
-   "A length in m between two points: straight-line is measured directly, while curved distance has to follow the bends of a road, railway, river or walk.",
-   "A length in m between two points: straight-line follows the grid lines, while curved distance is measured directly from end to end of a road, railway, river or walk."
+   "A length in km between two points: straight-line is measured directly, while curved distance is taken as 1.5 times the straight-line length.",
+   "A length in miles between two points: straight-line is measured directly, while curved distance has to follow the bends of a road, railway, river or walk.",
+   "A length in miles between two points: straight-line is measured directly, while curved distance is taken as 1.5 times the straight-line length."
   ]
  },
  "geo-mapwork-s1.6.0": {
   "q": "How do you find the area of a rectangular part of the map, and what is each 1 km square worth?",
   "a": "Multiply the kilometres east–west by the kilometres north–south; each 1 km square is 1 km².",
   "d": [
-   "Multiply the kilometres east–west by the kilometres north–south; each 1 km square is 2 km².",
-   "Add the kilometres east–west to the kilometres north–south; each 1 km square is 1 km².",
-   "Add the kilometres east–west to the kilometres north–south; each 1 km square is 2 km²."
+   "Multiply the kilometres east–west by the kilometres north–south, then halve it; each 1 km square is 1 km².",
+   "Add the kilometres east–west to the kilometres north–south, then double it; each 1 km square is 1 km².",
+   "Square the kilometres along the longer side; each 1 km square is 1 km²."
   ]
  },
  "geo-mapwork-s1.6.1": {
@@ -126,30 +126,30 @@
   ]
  },
  "geo-mapwork-s1.7.0": {
-  "q": "Which north is the top of the OS map, and how many in-between points do the sixteen compass points add to the basic eight?",
+  "q": "Which north is the top of the OS map, and what do the sixteen compass points add to the eight basic points?",
   "a": "Grid north; sixteen points add eight in-between points, such as NNE and ENE, to the eight.",
   "d": [
-   "Grid north; sixteen points add four in-between points, such as NNE and ENE, to the eight.",
    "Magnetic north; sixteen points add eight in-between points, such as NNE and ENE, to the eight.",
-   "Magnetic north; sixteen points add four in-between points, such as NNE and ENE, to the eight."
+   "Grid north; sixteen points add eight diagonal points, such as NE and SW, to the eight.",
+   "Magnetic north; sixteen points add eight diagonal points, such as NE and SW, to the eight."
   ]
  },
  "geo-mapwork-s1.7.1": {
   "q": "What is the method for reading the direction of travel between two points on the map?",
   "a": "Draw a line from the start point to the destination, imagine a compass centred on the start, and read the direction of travel.",
   "d": [
-   "Draw a line from the destination back to the start point, imagine a compass centred on the start, and read the direction of travel.",
-   "Draw a line from the start point to the destination, imagine a compass centred on the destination, and read the direction of travel.",
-   "Draw a line from the destination back to the start point, imagine a compass centred on the destination, and read the direction of travel."
+   "Draw a line from the start point to the destination, imagine a compass centred on the start, and read the direction as a bearing in degrees.",
+   "Draw a line from the destination back to the start point, imagine a compass centred on the destination, and read the direction of travel.",
+   "Draw a line from the start point to the destination, imagine a compass centred on the middle of the map, and read the direction of travel."
   ]
  },
  "geo-mapwork-s1.7.5": {
-  "q": "In the Rivertown example, in which direction is the summit pillar from the bridge, and which way does the River Dallow flow?",
+  "q": "In the Rivertown example, in which direction is the summit pillar at R 240 405 from the bridge at R 268 441, and which way does the River Dallow flow?",
   "a": "South-west, since it is 2.8 km west and 3.6 km south; the River Dallow flows towards the north-east.",
   "d": [
    "South-west, since it is 2.8 km west and 3.6 km south; the River Dallow flows towards the south-west.",
-   "North-west, since it is 2.8 km west and 3.6 km north; the River Dallow flows towards the north-east.",
-   "North-west, since it is 2.8 km west and 3.6 km north; the River Dallow flows towards the south-west."
+   "South-west, since it is 2.8 km west and 3.6 km south; the River Dallow flows towards the north-west.",
+   "South-west, since it is 2.8 km west and 3.6 km south; the River Dallow flows towards the south-east."
   ]
  },
  "geo-mapwork-s1.8.0": {
@@ -157,17 +157,17 @@
   "a": "Places of equal height above sea level; the vertical interval is 10 m, and some contours are numbered with their height.",
   "d": [
    "Places of equal height above sea level; the vertical interval is 20 m, and some contours are numbered with their height.",
-   "Places of equal steepness of slope; the vertical interval is 10 m, and some contours are numbered with their height.",
-   "Places of equal steepness of slope; the vertical interval is 20 m, and some contours are numbered with their height."
+   "Places of equal height above the valley floor; the vertical interval is 10 m, and some contours are numbered with their height.",
+   "Places of equal height above the valley floor; the vertical interval is 20 m, and some contours are numbered with their height."
   ]
  },
  "geo-mapwork-s1.8.1": {
   "q": "How do spot heights, triangulation pillars and layer colouring show height on the OS map?",
   "a": "Spot heights are dots giving height in metres; pillars are survey points with their height; layer colouring uses colour bands for ranges of height.",
   "d": [
-   "Spot heights are dots giving height in metres; pillars are survey points with their height; layer colouring uses colour bands for ranges of slope.",
    "Spot heights are dots giving height in feet; pillars are survey points with their height; layer colouring uses colour bands for ranges of height.",
-   "Spot heights are dots giving height in feet; pillars are survey points with their height; layer colouring uses colour bands for ranges of slope."
+   "Spot heights are dots giving height in metres; pillars are survey points with their name; layer colouring uses colour bands for ranges of height.",
+   "Spot heights are dots giving height in feet; pillars are survey points with their name; layer colouring uses colour bands for ranges of height."
   ]
  },
  "geo-mapwork-s1.8.2": {
@@ -189,12 +189,12 @@
   ]
  },
  "geo-mapwork-s1.9.1": {
-  "q": "How are contours spaced on an even slope, and what does that mean for the gradient?",
+  "q": "What is the contour pattern of an even slope, and what does it mean for the gradient?",
   "a": "Evenly spaced from top to bottom, so the gradient stays constant all the way down, as on a straight ramp.",
   "d": [
-   "Close together near the top and wide apart near the bottom, so the gradient eases off below, as on a curved bowl.",
-   "Wide apart near the top and close together near the bottom, so the gradient steepens below, as on a rounded dome.",
-   "Alternately close and wide apart down the slope, so the gradient keeps changing all the way down, as on a stepped terrace."
+   "Evenly spaced from top to bottom, so the gradient stays constant all the way down, as on a rounded dome.",
+   "Evenly spaced from top to bottom, so the gradient stays constant all the way down, as on a curved bowl.",
+   "Evenly spaced from top to bottom, so the gradient stays constant all the way down, as on a stepped terrace."
   ]
  },
  "geo-mapwork-s1.9.b": {
@@ -202,26 +202,26 @@
   "a": "Spacing shows how steep the ground is, and the pattern of spacing gives the shape of the slope, so you can name its slope type.",
   "d": [
    "Spacing shows how high the ground is, and the pattern of spacing gives the shape of the slope, so you can name its slope type.",
-   "Spacing shows how steep the ground is, and the pattern of spacing gives the direction the slope faces, so you can name its aspect.",
-   "Spacing shows how high the ground is, and the pattern of spacing gives the direction the slope faces, so you can name its aspect."
+   "Spacing shows how steep the ground is, and the pattern of spacing gives the total height of the slope, so you can state its relief.",
+   "Spacing shows how high the ground is, and the pattern of spacing gives the total height of the slope, so you can state its relief."
   ]
  },
  "geo-mapwork-s1.10.0": {
-  "q": "What contour pattern marks a valley, which way does it point, and what lies along its floor?",
+  "q": "How do contours show a valley: what shapes do they form, which way do they point, and what lies along the valley?",
   "a": "V or U shapes pointing upstream, towards higher ground where the river rises, with a river along the floor.",
   "d": [
    "V or U shapes pointing downstream, towards lower ground where the river reaches the sea, with a river along the floor.",
-   "Straight parallel lines running upstream, towards higher ground where the river rises, with a river along the floor.",
-   "Straight parallel lines running downstream, towards lower ground where the river reaches the sea, with a river along the floor."
+   "V shapes pointing downhill, towards lower ground where water runs off either side, with a ridge of land along the middle.",
+   "Elongated loops running along the crest, towards higher ground where the river rises, with a ridge along the top."
   ]
  },
  "geo-mapwork-s1.13.5": {
   "q": "How do you identify the land use or forestry type at a given point on the OS map?",
   "a": "Read it from the map symbol at that point, using the legend to name it.",
   "d": [
-   "Read it from the height of the contour at that point, using the layer colouring to name it.",
-   "Read it from the colour of the road beside that point, using the scale bar to name it.",
-   "Read it from the spacing of contours at that point, using the grid lines to name it."
+   "Read it from the printed place name at that point, using the legend to name it.",
+   "Read it from the map symbol at that point, using the grid reference to name it.",
+   "Read it from the printed place name at that point, using the grid reference to name it."
   ]
  }
 }

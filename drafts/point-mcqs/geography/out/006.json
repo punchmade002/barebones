@@ -1,11 +1,11 @@
 {
  "geo-glaciation-s2.6.b": {
-  "q": "On an emergent coast, how is the land moving relative to sea level, and where do former shore features stand?",
+  "q": "After the ice melts, how does the land move relative to sea level on some coasts, and where do former shore features end up?",
   "a": "The land rises relative to sea level, and former shore features stand above the present tide reach.",
   "d": [
-   "The land rises relative to sea level, and former shore features lie below the present low tide.",
-   "The land falls relative to sea level, and former shore features stand above the present tide reach.",
-   "The land falls relative to sea level, and former shore features lie below the present low tide."
+   "The land sinks relative to sea level, and former shore features lie below the present low tide.",
+   "The land sinks relative to sea level, and former shore features are buried by newly deposited sand and shingle.",
+   "The land rises relative to sea level, and former shore features are worn away by the present waves."
   ]
  },
  "geo-glaciation-s2.9.0": {
@@ -21,27 +21,27 @@
   "q": "After a fall in base level, what is a river terrace, and where does it sit relative to the channel?",
   "a": "The old valley floor is left as a step above the new, lowered channel.",
   "d": [
-   "The old valley wall is left as a step above the new, widened floodplain.",
-   "The old valley floor is left as a step below the new, widened floodplain.",
-   "The old valley wall is left as a step below the new, lowered channel."
+   "The old meander bend is left as a crescent lake beside the new, straightened channel.",
+   "The old valley wall is left as a cliff above the new, widened floodplain.",
+   "The old delta is left as a mound at the mouth of the new, lowered channel."
   ]
  },
  "geo-glaciation-s2.9.b": {
   "q": "What change in base level gives a river renewed erosive power, what causes it, and what is the renewal called?",
   "a": "A fall in base level, caused by the land rising relative to the sea, gives renewed erosive power, called rejuvenation.",
   "d": [
-   "A rise in base level, caused by the land rising relative to the sea, gives renewed erosive power, called aggradation.",
-   "A fall in base level, caused by the land sinking relative to the sea, gives renewed erosive power, called aggradation.",
-   "A rise in base level, caused by the land sinking relative to the sea, gives renewed erosive power, called rejuvenation."
+   "A rise in base level, caused by the land sinking relative to the sea, gives renewed erosive power, called rejuvenation.",
+   "A fall in base level, caused by the land rising relative to the sea, gives renewed erosive power, called aggradation.",
+   "A rise in base level, caused by the land sinking relative to the sea, gives renewed erosive power, called aggradation."
   ]
  },
  "geo-graph-skills-s1.0.0": {
   "q": "Which items should you check on a figure before reading any value from it, because each changes what a number means?",
   "a": "Check the title, both axis labels, the key, the units, the years shown and the source line.",
   "d": [
-   "Check the title, both axis labels, the key, the gridline spacing, the years shown and the highest value.",
-   "Check the title, both axis labels, the key, the units, the bar colours and the highest value.",
-   "Check the title, both axis labels, the key, the gridline spacing, the bar colours and the source line."
+   "Check the title, both axis labels, the key, the gridline spacing, the page number and the author's name.",
+   "Check the title, both axis labels, the key, the bar widths, the figure number and the font size.",
+   "Check the title, both axis labels, the key, the category order, the shading style and the page layout."
   ]
  },
  "geo-graph-skills-s1.0.2": {
@@ -49,71 +49,71 @@
   "a": "Find the row and the column and read the cell where they meet, then check the totals row to see whether the number is a part or the whole.",
   "d": [
    "Find the row and the column and read the cell where they meet, then check the header row to see whether the number is a part or the whole.",
-   "Find the row and the column and read the last cell in the row, then check the totals row to see whether the number is a part or the whole.",
-   "Find the row and the column and read the last cell in the row, then check the header row to see whether the number is a part or the whole."
+   "Find the row and the column and read the cell where they meet, then check the source line to see whether the number is a part or the whole.",
+   "Find the row and the column and read the cell where they meet, then check the shading of the cell to see whether the number is a part or the whole."
   ]
  },
  "geo-graph-skills-s1.0.4": {
   "q": "How do you find the highest and lowest values in a figure, and how do you build a ranking?",
   "a": "Scan every value, because the extreme can sit in the middle, and list the values from largest to smallest for a ranking.",
   "d": [
-   "Scan every value, because the extreme can sit in the middle, and list the values from smallest to largest for a ranking.",
-   "Check just the first and last values, because the extremes sit at the ends, and list the values from largest to smallest for a ranking.",
-   "Check just the first and last values, because the extremes sit at the ends, and list the values from smallest to largest for a ranking."
+   "Scan every value, because the extreme can sit in the middle, and list the values in alphabetical order for a ranking.",
+   "Scan the first few values, because the extreme usually sits near the start, and list the values from largest to smallest for a ranking.",
+   "Scan the first few values, because the extreme usually sits near the start, and list the values in alphabetical order for a ranking."
   ]
  },
  "geo-graph-skills-s1.0.5": {
-  "q": "How do you count how many bars or points are above an average line?",
+  "q": "How do you count how many items on a chart beat the average marked by a line?",
   "a": "Count the bars or points whose tops lie above the line.",
   "d": [
-   "Count the bars or points whose tops lie below the line.",
-   "Count the bars or points whose tops touch the line.",
-   "Count the bars or points whose tops lie closest to the line."
+   "Count the bars or points whose tops lie above the middle gridline of the axis.",
+   "Count the bars or points whose tops lie above the first bar or point.",
+   "Count the bars or points whose tops lie above the bar next to the line."
   ]
  },
  "geo-graph-skills-s1.3.0": {
-  "q": "What do the six town populations (18, 32, 25, 41, 12, 29) add up to, and in what unit?",
+  "q": "How do you find the total of the six town populations (18, 32, 25, 41, 12, 29), and what is it?",
   "a": "Add every value: 18 + 32 + 25 + 41 + 12 + 29 = 157 thousand.",
   "d": [
-   "Add every value: 18 + 32 + 25 + 41 + 12 + 29 = 175 thousand.",
-   "Add every value: 18 + 32 + 25 + 41 + 12 + 29 = 157 million.",
-   "Add every value: 18 + 32 + 25 + 41 + 12 + 29 = 175 million."
+   "Add the highest and lowest values: 41 + 12 = 53 thousand.",
+   "Multiply the median by 6: 27 × 6 = 162 thousand.",
+   "Add all but the largest: 18 + 32 + 25 + 12 + 29 = 116 thousand."
   ]
  },
  "geo-graph-skills-s1.3.1": {
-  "q": "What is the difference between Town B (32) and Town C (25), which town is larger, and how is it found?",
+  "q": "What is the difference between Town B's and Town C's populations, which town is larger, and how is it found?",
   "a": "Town B is larger, exceeding Town C by 7 thousand, found by subtracting 25 from 32.",
   "d": [
-   "Town B is larger, exceeding Town C by 57 thousand, found by adding 25 to 32.",
-   "Town C is larger, exceeding Town B by 7 thousand, found by subtracting 32 from 25.",
-   "Town C is larger, exceeding Town B by 57 thousand, found by adding 32 to 25."
+   "Town B is larger, exceeding Town C by 1.3 times, found by dividing 32 by 25.",
+   "Town B is larger, exceeding Town C by 9 thousand, found by subtracting 23 from 32.",
+   "Town B is larger, exceeding Town C by 8 thousand, found by subtracting 24 from 32."
   ]
  },
  "geo-graph-skills-s1.3.2": {
-  "q": "How is the mean of the six town populations found from their total of 157, and what is it to one decimal place?",
+  "q": "How is the mean of the six town populations found, and what is it to one decimal place?",
   "a": "Divide the total, 157, by the number of values, 6, to get 26.2 thousand.",
   "d": [
-   "Divide the total, 157, by the number of values, 6, to get 27 thousand.",
-   "Divide the sum of the middle two values, 54, by 2, to get 26.2 thousand.",
-   "Divide the sum of the middle two values, 54, by 2, to get 27 thousand."
+   "Divide the sum of the middle two values, 54, by 2, to get 27 thousand.",
+   "Divide the total, 157, by the number of values less one, 5, to get 31.4 thousand.",
+   "Divide the largest value, 41, by the number of values, 6, to get 6.8 thousand."
   ]
  },
  "geo-graph-skills-s1.4.0": {
   "q": "How do you work out Town D's percentage share of the six towns (41 out of a total of 157), and what is it?",
   "a": "Divide Town D's 41 by the total, 157, and multiply by 100, giving 26.1%.",
   "d": [
-   "Divide Town D's 41 by the total, 157, and multiply by 1,000, giving 261%.",
-   "Divide Town D's 41 by the number of towns, 6, and multiply by 100, giving 683%.",
-   "Divide Town D's 41 by the number of towns, 6, and multiply by 1,000, giving 6,833%."
+   "Divide Town D's 41 by the total plus Town D, 198, and multiply by 100, giving 20.7%.",
+   "Divide Town D's 41 by the other five towns' total, 116, and multiply by 100, giving 35.3%.",
+   "Subtract Town D's 41 from the total, 157, divide by 157 and multiply by 100, giving 73.9%."
   ]
  },
  "geo-graph-skills-s1.4.5": {
   "q": "How do you find a missing value X in a pie chart, a percentage table or a stacked bar?",
   "a": "The parts add to 100% or a stated total, so X equals the total minus the sum of the known parts.",
   "d": [
-   "The parts add to 100% or a stated total, so X equals the sum of the known parts minus the total.",
-   "The parts add to 100% or a stated total, so X equals the total divided by the number of known parts.",
-   "The parts add to 100% or a stated total, so X equals the total minus the largest of the known parts."
+   "The parts are all equal in size, so X equals the total divided by the number of parts.",
+   "The parts cluster around an average, so X equals the mean of the known parts.",
+   "The parts follow a steady pattern, so X equals the next value in that pattern."
   ]
  },
  "geo-graph-skills-s1.6.0": {
@@ -153,16 +153,16 @@
   ]
  },
  "geo-graph-skills-s1.9.2": {
-  "q": "How is a compound (stacked) bar chart built, and what does the top of the whole bar show?",
+  "q": "How is a compound bar chart built, and what does the top of the whole bar show?",
   "a": "Each bar is split into components, and the top of the whole bar is the total.",
   "d": [
-   "Each bar is split into components, and the top of the whole bar is the mean.",
-   "Each category has bars side by side, and the top of the tallest bar is the total.",
-   "Each category has bars side by side, and the top of the tallest bar is the mean."
+   "Each category has bars side by side, and the top of the tallest bar is the maximum.",
+   "Each bar is split into components, and the top of the whole bar is the largest component.",
+   "Each bar shows one category, and the top of the whole bar is the mean of all the categories."
   ]
  },
  "geo-graph-skills-s2.5.5": {
-  "q": "How do governments use population figures to help disadvantaged areas and to plan development?",
+  "q": "How do governments use census figures to target resources and to plan development?",
   "a": "They target resources at disadvantaged areas, which the figures help to identify, and plan regional and county development.",
   "d": [
    "They target resources at the fastest-growing areas, which the figures help to identify, and plan regional and county development.",
@@ -174,27 +174,27 @@
   "q": "What causes local imbalances in sex structure, and what example is given?",
   "a": "Migration, for example young women moving to cities for work.",
   "d": [
-   "Migration, for example young women moving to rural areas for work.",
-   "Migration, for example young men moving to cities for work.",
-   "Migration, for example young men moving to rural areas for work."
+   "Birth rates, for example more boys being born in rural areas.",
+   "Life expectancy, for example men living longer than women in cities.",
+   "Housing patterns, for example more women renting flats in city centres."
   ]
  },
  "geo-graph-skills-s2.11.2": {
-  "q": "How is the percentage of the population in an age group calculated?",
+  "q": "How is the percentage of people in an age group calculated?",
   "a": "People in the group ÷ the total population × 100.",
   "d": [
-   "People in the group ÷ the total population × 1,000.",
-   "People in the group ÷ all the other age groups × 100.",
-   "People in the group ÷ all the other age groups × 1,000."
+   "People in the group ÷ the number of age groups × 100.",
+   "People in the group ÷ the area in km² × 100.",
+   "People in the group ÷ the largest age group × 100."
   ]
  },
  "geo-graph-skills-s2.14.1": {
-  "q": "What does rural decline in remote areas bring, and why?",
+  "q": "How does the population of remote rural areas change, and why?",
   "a": "A falling population, an ageing population and more single-person households, because younger people tend to leave.",
   "d": [
-   "A rising population, an ageing population and more large-family households, because young families tend to move in.",
-   "A falling population, a younger population and more large-family households, because younger people tend to leave.",
-   "A rising population, a younger population and more single-person households, because young families tend to move in."
+   "A rising population, a younger population and more large-family households, because young families tend to move in.",
+   "A rising population, an ageing population and more single-person households, because retired people tend to move in.",
+   "A falling population, a younger population and more large-family households, because older people tend to leave."
   ]
  },
  "geo-mapwork-s1.0.0": {
@@ -207,21 +207,21 @@
   ]
  },
  "geo-mapwork-s1.0.2": {
-  "q": "What does a ratio scale of 1:50 000 mean, and what does 1 cm on the map stand for on the ground?",
+  "q": "What does the ratio scale of the Discovery Series exam map mean, and what does 1 cm on the map stand for on the ground?",
   "a": "1 unit on the map equals 50 000 of the same units on the ground, so 1 cm stands for 50 000 cm.",
   "d": [
-   "1 unit on the map equals 5 000 of the same units on the ground, so 1 cm stands for 5 000 cm.",
-   "1 unit on the map equals 500 000 of the same units on the ground, so 1 cm stands for 500 000 cm.",
-   "1 unit on the map equals 500 of the same units on the ground, so 1 cm stands for 500 cm."
+   "1 unit on the map equals 25 000 of the same units on the ground, so 1 cm stands for 25 000 cm.",
+   "1 unit on the map equals 100 000 of the same units on the ground, so 1 cm stands for 100 000 cm.",
+   "1 unit on the map equals 10 000 of the same units on the ground, so 1 cm stands for 10 000 cm."
   ]
  },
  "geo-mapwork-s1.0.3": {
-  "q": "How do a linear scale and a statement scale such as '2 cm to 1 km' relate to each other?",
+  "q": "How do a linear scale and a statement scale relate to each other?",
   "a": "They express the same scale in different forms, the linear scale as a printed bar and the statement scale in words.",
   "d": [
-   "They express the same scale in different forms, the linear scale in words and the statement scale as a printed bar.",
-   "They express different scales on the same map, the linear scale as a printed bar and the statement scale in words.",
-   "They express different scales on the same map, the linear scale in words and the statement scale as a printed bar."
+   "They express the same scale in different forms, the linear scale as a ratio and the statement scale as a printed bar.",
+   "They express the same scale in different forms, the linear scale in words and the statement scale as a ratio.",
+   "They express the same scale in different forms, the linear scale as a set of grid squares and the statement scale in words."
   ]
  }
 }

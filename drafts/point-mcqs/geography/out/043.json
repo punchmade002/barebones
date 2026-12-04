@@ -30,9 +30,9 @@
   "q": "How did contraceptive technology change birth rates, and why?",
   "a": "It lowered birth rates, because couples could choose family size.",
   "d": [
-   "It raised birth rates, because couples could choose family size.",
-   "It lowered birth rates, because the state set family size.",
-   "It raised birth rates, because the state set family size."
+   "It lowered birth rates, because it raised the average age of marriage.",
+   "It had little effect on birth rates, because couples already chose family size by other means.",
+   "It lowered birth rates, because it cut infant mortality and so the need for extra children."
   ]
  },
  "geo-population-migration-s2.13.5": {
@@ -84,9 +84,9 @@
   "q": "Which three food-related effects can too many people for the land cause?",
   "a": "Food shortages, malnutrition and famine.",
   "d": [
-   "Food shortages, obesity and soil erosion.",
-   "Food surpluses, malnutrition and soil erosion.",
-   "Food surpluses, obesity and famine."
+   "Food shortages, malnutrition and rising food exports.",
+   "Food hoarding, food waste and famine.",
+   "Food hoarding, malnutrition and falling crop imports."
   ]
  },
  "geo-population-migration-s2.17.2": {
@@ -102,54 +102,54 @@
   "q": "What are the economic effects when there are too many people for the jobs available?",
   "a": "Unemployment and underemployment, with poverty and low incomes.",
   "d": [
-   "Unemployment and underemployment, with rising wages and high savings.",
-   "Labour shortages and skilled migration, with poverty and low incomes.",
-   "Labour shortages and skilled migration, with rising wages and high savings."
+   "Unemployment and underemployment, with rising crime and falling school attendance.",
+   "Unemployment and underemployment, with high exports and low debt.",
+   "Unemployment and rural depopulation, with poverty and low incomes."
   ]
  },
  "geo-population-migration-s2.18.1": {
   "q": "Which services come under pressure from rapid population growth, and why?",
   "a": "Schools, hospitals, housing, water and sanitation, because these cannot expand as fast as the population.",
   "d": [
-   "Schools, hospitals, housing, water and sanitation, because tax income falls faster than the population grows.",
-   "Schools, hospitals, roads, electricity and broadband, because these cannot expand as fast as the population.",
-   "Schools, hospitals, roads, electricity and broadband, because tax income falls faster than the population grows."
+   "Schools, hospitals, housing, water and sanitation, because governments cut their funding as the population rises.",
+   "Schools, hospitals, police, courts and prisons, because these cannot expand as fast as the population.",
+   "Schools, hospitals, police, courts and prisons, because governments cut their funding as the population rises."
   ]
  },
  "geo-population-migration-s2.20.0": {
   "q": "Where do savings go when population grows rapidly, and what is lost as a result?",
   "a": "Savings go on feeding and educating more people rather than investment, so there is less money for factories and infrastructure.",
   "d": [
-   "Savings go on feeding and educating more people rather than investment, so there is less money for exports and foreign aid.",
-   "Savings go on repaying foreign debt rather than investment, so there is less money for factories and infrastructure.",
-   "Savings go on repaying foreign debt rather than investment, so there is less money for exports and foreign aid."
+   "Savings go on feeding and educating more people rather than investment, so there is less money for tax cuts and consumer goods.",
+   "Savings go on military spending rather than investment, so there is less money for factories and infrastructure.",
+   "Savings go on military spending rather than investment, so there is less money for tax cuts and consumer goods."
   ]
  },
  "geo-population-migration-s2.20.2": {
   "q": "How does rapid population growth affect jobs and the environment?",
   "a": "Jobs cannot keep up with population growth, and the environment is degraded.",
   "d": [
-   "Jobs cannot keep up with population growth, and the environment is protected.",
-   "Wages rise faster than population growth, and the environment is degraded.",
-   "Wages rise faster than population growth, and the environment is protected."
+   "Jobs cannot keep up with population growth, and the environment is unaffected.",
+   "Jobs keep pace with population growth, and the environment is degraded.",
+   "Jobs keep pace with population growth, and the environment is unaffected."
   ]
  },
  "geo-population-migration-s2.20.3": {
-  "q": "What trap keeps families and countries poor, and what drives it?",
+  "q": "Which trap keeps families and countries poor, and what drives it?",
   "a": "The 'poverty trap' of high fertility keeps families and countries poor.",
   "d": [
    "The 'poverty trap' of rural-urban migration keeps families and countries poor.",
-   "The 'debt trap' of high fertility keeps families and countries poor.",
-   "The 'debt trap' of rural-urban migration keeps families and countries poor."
+   "The 'debt trap' of foreign loans keeps families and countries poor.",
+   "The 'debt trap' of falling export prices keeps families and countries poor."
   ]
  },
  "geo-population-migration-s3.0.1": {
   "q": "Define emigration and immigration, and say how net migration is worked out and when it is positive.",
   "a": "Emigration is leaving a country and immigration is arriving; net migration is immigrants minus emigrants, positive when more arrive than leave.",
   "d": [
+   "Emigration is arriving in a country and immigration is leaving; net migration is emigrants minus immigrants, positive when more arrive than leave.",
    "Emigration is leaving a country and immigration is arriving; net migration is emigrants minus immigrants, positive when more leave than arrive.",
-   "Emigration is arriving in a country and immigration is leaving; net migration is immigrants minus emigrants, positive when more arrive than leave.",
-   "Emigration is arriving in a country and immigration is leaving; net migration is emigrants minus immigrants, positive when more leave than arrive."
+   "Emigration is arriving in a country and immigration is leaving; net migration is immigrants minus emigrants, positive when more leave than arrive."
   ]
  },
  "geo-population-migration-s3.20.b": {
@@ -192,36 +192,36 @@
   "q": "Which EU states carry an unequal burden from large numbers of asylum seekers, and why under the Dublin rule?",
   "a": "Frontier states, because the Dublin rule makes them handle the claims of people who first enter the EU there.",
   "d": [
-   "Frontier states, because the Dublin rule makes them handle the claims of people who ask for the highest benefits.",
+   "Frontier states, because the Dublin rule makes them handle the claims of people who were refused in other EU states.",
    "Wealthy northern states, because the Dublin rule makes them handle the claims of people who first enter the EU there.",
-   "Wealthy northern states, because the Dublin rule makes them handle the claims of people who ask for the highest benefits."
+   "Wealthy northern states, because the Dublin rule makes them handle the claims of people who were refused in other EU states."
   ]
  },
  "geo-region-concept-s1.1.2": {
-  "q": "How is a peripheral region defined using multiple indices, and which criteria does it combine?",
+  "q": "How is a peripheral region defined, and which criteria does it use?",
   "a": "Multiple indices: a peripheral region is defined by income, unemployment and out-migration together.",
   "d": [
-   "Multiple indices: a peripheral region is defined by language, religion and customs together.",
-   "Single indices: a peripheral region is defined by income, unemployment and out-migration separately.",
-   "Single indices: a peripheral region is defined by language, religion and customs separately."
+   "Single index: a peripheral region is defined by income per head measured on its own.",
+   "Multiple indices: a peripheral region is defined by population density, farm size and language together.",
+   "Single index: a peripheral region is defined by population density measured on its own."
   ]
  },
  "geo-region-concept-s1.8.b": {
   "q": "What does geomorphology study, and what produces the distinctive landscape of a geomorphological region?",
   "a": "Geomorphology is the study of landforms and how they formed; its regions have landscapes produced by the same rock type, structure or landforming processes.",
   "d": [
-   "Geomorphology is the study of landforms and how they formed; its regions have landscapes produced by the same climate, vegetation or soil type.",
-   "Geomorphology is the study of climates and how they change; its regions have landscapes produced by the same rock type, structure or landforming processes.",
-   "Geomorphology is the study of climates and how they change; its regions have landscapes produced by the same climate, vegetation or soil type."
+   "Geomorphology is the study of climates and how they change; its regions have landscapes produced by the same temperature, rainfall or wind patterns.",
+   "Geomorphology is the study of soils and how they formed; its regions have landscapes produced by the same soil type, vegetation or drainage.",
+   "Geomorphology is the study of people and how they settle; its regions have landscapes produced by the same culture, language or farming system."
   ]
  },
  "geo-region-concept-s2.0.3": {
   "q": "What does it mean to call a region an administrative region?",
   "a": "An administrative region is one involved in governing the functions and organisation of an area.",
   "d": [
-   "An administrative region is one defined by the landforms and landscape processes found across an area.",
-   "An administrative region is one united by the shared language and customs of the people in an area.",
-   "An administrative region is one defined by a single index of income measured across an area."
+   "An administrative region is one involved in managing the economy and trade of an area.",
+   "An administrative region is one involved in defending the borders and security of an area.",
+   "An administrative region is one involved in developing the tourism and heritage of an area."
   ]
  }
 }

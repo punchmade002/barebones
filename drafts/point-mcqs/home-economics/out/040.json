@@ -1,11 +1,11 @@
 {
  "hom-vitamins-minerals-s5.4.1": {
-  "q": "Which vitamin, the one that helps iron absorption by converting non-haem iron to its ferrous form, also aids calcium absorption?",
+  "q": "Besides vitamin D, which vitamin also aids the absorption of calcium?",
   "a": "Vitamin C",
   "d": [
    "Vitamin A",
-   "Vitamin E",
-   "Vitamin K"
+   "Vitamin K",
+   "Vitamin B12"
   ]
  },
  "hom-vitamins-minerals-s5.4.2": {
@@ -13,17 +13,17 @@
   "a": "It stimulates production of a calcium-binding protein in the lining of the small intestine, so more calcium crosses into the blood.",
   "d": [
    "It stimulates production of a calcium-binding protein in the lining of the stomach, so more calcium crosses into the blood.",
-   "It stimulates production of a calcium-splitting enzyme in the lining of the small intestine, so more calcium crosses into the blood.",
-   "It stimulates production of a calcium-splitting enzyme in the lining of the stomach, so more calcium crosses into the blood."
+   "It stimulates production of a calcium-binding protein in the lining of the large intestine, so more calcium crosses into the blood.",
+   "It stimulates production of the hormone calcitonin in the thyroid gland, so more calcium crosses into the blood."
   ]
  },
  "hom-vitamins-minerals-s5.4.3": {
-  "q": "What does vitamin D do for phosphorus absorption, what must phosphorus be balanced with, and what does it do for bone?",
+  "q": "Besides calcium, which mineral's absorption does vitamin D increase, what must it be balanced with, and what does vitamin D help lay down in bone?",
   "a": "It increases absorption of phosphorus, which must be in a balanced ratio with calcium, and helps lay down calcium in bone.",
   "d": [
-   "It increases absorption of phosphorus, which must be in a balanced ratio with calcium, and helps lay down calcium in muscle.",
-   "It increases absorption of iron, which must be in a balanced ratio with zinc, and helps lay down calcium in bone.",
-   "It increases absorption of iron, which must be in a balanced ratio with zinc, and helps lay down calcium in muscle."
+   "It increases absorption of zinc, which must be in a balanced ratio with calcium, and helps lay down calcium in bone.",
+   "It increases absorption of zinc, which must be in a balanced ratio with iron, and helps lay down calcium in bone.",
+   "It increases absorption of phosphorus, which must be in a balanced ratio with iron, and helps lay down calcium in bone."
   ]
  },
  "hom-vitamins-minerals-s5.4.4": {
@@ -39,9 +39,9 @@
   "q": "Which vitamin is mainly linked to iron absorption, and which is mainly linked to calcium absorption?",
   "a": "Vitamin C is linked to iron and vitamin D is linked to calcium.",
   "d": [
-   "Vitamin C is linked to iron and vitamin A is linked to calcium.",
-   "Vitamin D is linked to iron and vitamin D is linked to calcium.",
-   "Vitamin D is linked to iron and vitamin A is linked to calcium."
+   "Vitamin D is linked to iron and vitamin C is linked to calcium.",
+   "Vitamin A is linked to iron and vitamin K is linked to calcium.",
+   "Vitamin D is linked to iron and vitamin K is linked to calcium."
   ]
  },
  "hom-vitamins-minerals-s5.5.0": {
@@ -54,12 +54,12 @@
   ]
  },
  "hom-vitamins-minerals-s5.5.1": {
-  "q": "Which sugar in milk improves calcium absorption, helping make milk, cheese and yoghurt good calcium sources?",
+  "q": "Which substance in milk improves calcium absorption, helping make milk, cheese and yoghurt good calcium sources?",
   "a": "Lactose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
   "d": [
-   "Maltose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
-   "Sucrose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
-   "Fructose improves calcium absorption, so milk, cheese and yoghurt are good calcium sources."
+   "Milk fat improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
+   "Riboflavin improves calcium absorption, so milk, cheese and yoghurt are good calcium sources.",
+   "Iodine improves calcium absorption, so milk, cheese and yoghurt are good calcium sources."
   ]
  },
  "hom-vitamins-minerals-s5.5.2": {
@@ -75,9 +75,9 @@
   "q": "How does adequate protein aid calcium absorption?",
   "a": "Its amino acids combine with calcium to make it more soluble, aiding absorption.",
   "d": [
-   "Its fatty acids combine with calcium to make it more soluble, aiding absorption.",
-   "Its amino acids combine with calcium to make it easier to store in bone.",
-   "Its fatty acids combine with calcium to make it easier to store in bone."
+   "Its amino acids stimulate the gut wall to make more calcium-binding protein, aiding absorption.",
+   "Its amino acids combine with vitamin D to carry it into the blood, aiding absorption.",
+   "Its amino acids release calcium that is bound to phytates in the gut, aiding absorption."
   ]
  },
  "hom-vitamins-minerals-s5.5.4": {
@@ -111,18 +111,18 @@
   "q": "How does excess dietary fibre reduce calcium absorption?",
   "a": "It binds calcium and speeds it through the gut.",
   "d": [
-   "It binds calcium and increases its loss in urine.",
    "It forms insoluble soaps with calcium and speeds it through the gut.",
-   "It forms insoluble soaps with calcium and increases its loss in urine."
+   "It binds calcium and makes the gut contents more alkaline.",
+   "It forms insoluble soaps with calcium and makes the gut contents more alkaline."
   ]
  },
  "hom-vitamins-minerals-s5.6.1": {
-  "q": "How does excess fat in the diet reduce calcium absorption, and what does it form?",
+  "q": "How does excess fat in the diet reduce calcium absorption?",
   "a": "It binds calcium in the intestine, forming insoluble calcium soaps with fatty acids.",
   "d": [
-   "It binds calcium in the intestine, forming insoluble calcium oxalate with fatty acids.",
-   "It speeds calcium through the intestine, forming insoluble calcium soaps with fatty acids.",
-   "It speeds calcium through the intestine, forming insoluble calcium oxalate with fatty acids."
+   "It coats the wall of the intestine, blocking calcium from crossing into the blood.",
+   "It stimulates extra bile that makes the intestine more alkaline, so calcium stays insoluble.",
+   "It binds vitamin D in the intestine, forming complexes so less calcium crosses over."
   ]
  },
  "hom-vitamins-minerals-s5.6.2": {
@@ -153,11 +153,11 @@
   ]
  },
  "hom-vitamins-minerals-s5.6.5": {
-  "q": "What do smoking and nicotine reduce, in terms of calcium and bone?",
+  "q": "What do smoking and nicotine reduce?",
   "a": "They reduce calcium absorption and bone density.",
   "d": [
+   "They reduce iron absorption and red blood cell count.",
    "They reduce calcium absorption and muscle mass.",
-   "They reduce vitamin D absorption and bone density.",
    "They reduce vitamin D absorption and muscle mass."
   ]
  },
@@ -167,16 +167,16 @@
   "d": [
    "Their excess sugar binds calcium into insoluble salts.",
    "Their acid destroys vitamin D before it is absorbed.",
-   "Their fizz speeds calcium through the gut too quickly."
+   "Their carbon dioxide slows calcium uptake in the gut wall."
   ]
  },
  "hom-vitamins-minerals-s5.6.b": {
   "q": "What two kinds of calcium inhibitor are there, and how should you write about them in answers?",
   "a": "Some lower calcium absorbed from the gut and others increase calcium lost from the body, so name the mechanism.",
   "d": [
-   "Some lower calcium absorbed from the gut and others increase calcium lost from the body, so list the foods involved.",
+   "Some lower calcium absorbed from the gut and others increase calcium lost from the body, so write 'inhibits calcium' for both.",
    "Some lower calcium absorbed from the gut and others lower vitamin D made in the skin, so name the mechanism.",
-   "Some lower calcium absorbed from the gut and others lower vitamin D made in the skin, so list the foods involved."
+   "Some lower calcium absorbed from the gut and others lower vitamin D made in the skin, so write 'inhibits calcium' for both."
   ]
  },
  "hom-vitamins-minerals-s5.7.0": {
@@ -184,17 +184,17 @@
   "a": "It forms insoluble calcium phytate, which passes out in the faeces; found in bran, wholemeal, pulses, nuts and seeds.",
   "d": [
    "It forms insoluble calcium phytate, which passes out in the urine; found in spinach, rhubarb and other leafy vegetables.",
-   "It forms insoluble calcium oxalate, which passes out in the faeces; found in bran, wholemeal, pulses, nuts and seeds.",
-   "It forms insoluble calcium oxalate, which passes out in the urine; found in spinach, rhubarb and other leafy vegetables."
+   "It forms insoluble calcium phytate, which is broken down later in the large intestine; found in meat, fish, eggs and milk.",
+   "It forms insoluble calcium phytate, which passes out in the urine; found in bran, wholemeal, pulses, nuts and seeds."
   ]
  },
  "hom-vitamins-minerals-s5.7.1": {
   "q": "What breaks phytate down, and how does this affect leavened versus unleavened wholemeal bread?",
   "a": "Yeast and soaking, using the enzyme phytase, so leavened wholemeal bread is less affected than unleavened.",
   "d": [
-   "Yeast and soaking, using the enzyme phytase, so unleavened wholemeal bread is less affected than leavened.",
    "Yeast and soaking, using the enzyme amylase, so leavened wholemeal bread is less affected than unleavened.",
-   "Yeast and soaking, using the enzyme amylase, so unleavened wholemeal bread is less affected than leavened."
+   "Heat and salt, using the enzyme amylase, so leavened and unleavened wholemeal bread are affected equally.",
+   "Heat and salt, using the enzyme phytase, so unleavened wholemeal bread is less affected than leavened."
   ]
  },
  "hom-vitamins-minerals-s5.7.2": {
@@ -219,9 +219,9 @@
   "q": "When are phytates and oxalates most damaging to calcium absorption?",
   "a": "Eaten in large amounts at the same meal as calcium-rich foods, and when the diet is otherwise low in calcium.",
   "d": [
-   "Eaten in large amounts at the same meal as calcium-rich foods, and when the diet is otherwise high in calcium.",
-   "Eaten in small amounts hours apart from calcium-rich foods, and when the diet is otherwise low in calcium.",
-   "Eaten in small amounts hours apart from calcium-rich foods, and when the diet is otherwise high in calcium."
+   "Eaten in large amounts at the same meal as vitamin C-rich foods, and when the diet is otherwise low in calcium.",
+   "Eaten in large amounts at the same meal as calcium-rich foods, and when the diet is otherwise high in protein.",
+   "Eaten in large amounts at the same meal as vitamin C-rich foods, and when the diet is otherwise high in protein."
   ]
  }
 }

@@ -21,21 +21,21 @@
   "skip": true
  },
  "hist-ire1-s1.0.2": {
-  "q": "What did the Union do to the Churches of England and Ireland, and what share of Irish people were Catholic?",
+  "q": "What did the Union do about the established church, and what share of Irish people were Catholic?",
   "a": "It joined the Church of England and the Church of Ireland as one established church, while Catholics were about four-fifths of the people.",
   "d": [
-   "It joined the Church of England and the Church of Ireland as one established church, while Catholics were about two-thirds of the people.",
-   "It joined the Church of Ireland and the Presbyterian Church as one established church, while Catholics were about four-fifths of the people.",
-   "It joined the Church of Ireland and the Presbyterian Church as one established church, while Catholics were about two-thirds of the people."
+   "It kept the Church of Ireland as a separate established church under Irish control, while Catholics were about two-thirds of the people.",
+   "It disestablished the Church of Ireland and left Ireland with no state church, while Catholics were about three-quarters of the people.",
+   "It made the Catholic Church co-established beside the Church of Ireland, while Catholics were about nine-tenths of the people."
   ]
  },
  "hist-ire1-s1.0.b": {
   "q": "When did the Act of Union take effect, and from where was Ireland governed afterwards?",
   "a": "From 1 January 1801, Ireland was governed from Westminster and Dublin Castle, the seat of a separate Irish executive.",
   "d": [
-   "From 1 January 1801, Ireland was governed from Westminster and the Four Courts, the seat of a separate Irish executive.",
    "From 1 January 1803, Ireland was governed from Westminster and Dublin Castle, the seat of a separate Irish executive.",
-   "From 1 January 1803, Ireland was governed from Westminster and the Four Courts, the seat of a separate Irish executive."
+   "From 1 January 1801, Ireland was governed from Westminster and Dublin Castle, the seat of a separate Irish parliament.",
+   "From 1 January 1802, Ireland was governed from Westminster and Dublin Castle, the seat of a separate Irish parliament."
   ]
  },
  "hist-ire1-s1.3.0": {
@@ -57,12 +57,12 @@
   ]
  },
  "hist-ire1-s1.5.b": {
-  "q": "Why was the Clare election of 1828 the turning point for the government?",
+  "q": "What did the Clare election of 1828 show, and what effect did this have on the government?",
   "a": "It showed that Catholics could win seats in Parliament that they were forbidden to take, which forced the government to decide.",
   "d": [
-   "It showed that Catholics could win seats in Parliament that they were forbidden to take, which let the government delay a decision.",
-   "It showed that Catholics could win seats in Parliament only once the oath had been dropped, which forced the government to decide.",
-   "It showed that Catholics could win seats in Parliament only once the oath had been dropped, which let the government delay a decision."
+   "It showed that Catholic tenants would back O'Connell only where their landlords allowed it, which forced the government to decide.",
+   "It showed that Catholics could win seats in Parliament that they were forbidden to take, which forced the government to dissolve Parliament.",
+   "It showed that Catholics could not win seats in Parliament without Protestant votes, which forced the government to decide."
   ]
  },
  "hist-ire1-s2.0.0": {
@@ -105,9 +105,9 @@
   "q": "How large was tithe, who paid it in money, and whose clergy did it support?",
   "a": "About a tenth of agricultural produce, paid in money by the occupiers of land to support the clergy of the Church of Ireland.",
   "d": [
-   "About a tenth of agricultural produce, paid in money by the landlords of land to support the clergy of the Catholic Church.",
-   "About a fifth of agricultural produce, paid in money by the occupiers of land to support the clergy of the Catholic Church.",
-   "About a fifth of agricultural produce, paid in money by the landlords of land to support the clergy of the Church of Ireland."
+   "About a tenth of agricultural produce, paid in money by the owners of land to support the clergy of the Presbyterian Church.",
+   "About a tenth of the rent, paid in money by the occupiers of land to support the clergy of the Presbyterian Church.",
+   "About a tenth of the rent, paid in money by the owners of land to support the clergy of the Church of Ireland."
   ]
  },
  "hist-ire1-s2.3.1": {
@@ -120,12 +120,12 @@
   ]
  },
  "hist-ire1-s2.3.2": {
-  "q": "What was the limit of the tithe settlement, and when was the Church of Ireland finally disestablished?",
+  "q": "How was tithe settled, and when was the Church of Ireland finally disestablished?",
   "a": "Tithe was moved into rent rather than abolished, and the Church of Ireland stayed established until the Irish Church Act of 1869 (in effect 1871).",
   "d": [
    "Tithe was moved into rent rather than abolished, and the Church of Ireland stayed established until the Irish Church Act of 1886 (in effect 1888).",
-   "Tithe was abolished and replaced by a state grant, and the Church of Ireland stayed established until the Irish Church Act of 1869 (in effect 1871).",
-   "Tithe was abolished and replaced by a state grant, and the Church of Ireland stayed established until the Irish Church Act of 1886 (in effect 1888)."
+   "Tithe was cut by a quarter but still collected directly from tenants, and the Church of Ireland stayed established until the Irish Church Act of 1869 (in effect 1871).",
+   "Tithe was cut by a quarter but still collected directly from tenants, and the Church of Ireland stayed established until the Irish Church Act of 1886 (in effect 1888)."
   ]
  },
  "hist-ire1-s2.4.1": {
@@ -150,9 +150,9 @@
   "q": "Into how many unions did the Irish Poor Law Act of 1838 divide Ireland, and who ran each workhouse?",
   "a": "130 unions, each workhouse run by a board of guardians elected by ratepayers, with local magistrates sitting ex officio.",
   "d": [
-   "130 unions, each workhouse run by a board of guardians appointed by Dublin Castle, with local landlords sitting ex officio.",
+   "130 unions, each workhouse run by a board of guardians appointed by Dublin Castle, with local magistrates sitting ex officio.",
    "160 unions, each workhouse run by a board of guardians elected by ratepayers, with local magistrates sitting ex officio.",
-   "160 unions, each workhouse run by a board of guardians appointed by Dublin Castle, with local landlords sitting ex officio."
+   "160 unions, each workhouse run by a board of guardians appointed by Dublin Castle, with local magistrates sitting ex officio."
   ]
  },
  "hist-ire1-s2.7.0": {
@@ -169,8 +169,8 @@
   "a": "A cultural nation, based on shared history, culture and ideally the Irish language, that included Protestants as well as Catholics.",
   "d": [
    "A cultural nation, based on shared history, culture and ideally the English language, that included Protestants as well as Catholics.",
-   "A cultural nation, based on shared history, culture and ideally the Irish language, that included Catholics but excluded Protestants.",
-   "A cultural nation, based on shared history, culture and ideally the English language, that included Catholics but excluded Protestants."
+   "A religious nation, based on shared faith, history and ideally the Irish language, that excluded Protestants from full membership.",
+   "A religious nation, based on shared faith, history and ideally the English language, that excluded Protestants from full membership."
   ]
  },
  "hist-ire1-s2.7.b": {

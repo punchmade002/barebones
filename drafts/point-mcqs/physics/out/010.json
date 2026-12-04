@@ -4,8 +4,8 @@
   "a": "Light goes from the denser material to air, and at the critical angle i = C and r = 90°.",
   "d": [
    "Light goes from the denser material to air, and at the critical angle i = 90° and r = C.",
-   "Light goes from air to the denser material, and at the critical angle i = C and r = 90°.",
-   "Light goes from air to the denser material, and at the critical angle i = 90° and r = C."
+   "Light goes from the denser material to air, and at the critical angle i = C and r = 0°.",
+   "Light goes from the denser material to air, and at the critical angle i = C and r = C."
   ]
  },
  "phy13-s1.9.2": {
@@ -21,18 +21,18 @@
   "q": "What does step 3 of the critical angle derivation substitute, and what does it conclude about n?",
   "a": "Substitute to get sin 90° / sin C = n, and since sin 90° = 1, n = 1/sin C.",
   "d": [
-   "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = 1/sin C.",
-   "Substitute to get sin 90° / sin C = n, and since sin 90° = 1, n = sin C.",
-   "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = sin C."
+   "Substitute to get sin C / sin 90° = n, and since sin 90° = 1, n = sin C.",
+   "Substitute to get sin 90° / sin C = 1/n, and since sin 90° = 1, n = sin C.",
+   "Substitute to get sin 90° + sin C = n, and since sin 90° = 1, n = 1 + sin C."
   ]
  },
  "phy13-s1.9.4": {
   "q": "What are the critical angles of water (n = 1.33), glass (n = 1.5) and diamond (n = 2.42)?",
   "a": "Water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.",
   "d": [
-   "Water (n = 1.33) 41.8°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°.",
-   "Water (n = 1.33) 41.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 48.8°.",
-   "Water (n = 1.33) 24.4°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 41.8°."
+   "Water (n = 1.33) 41.8°; glass (n = 1.5) 48.8°; diamond (n = 2.42) 24.4°.",
+   "Water (n = 1.33) 24.4°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 48.8°.",
+   "Water (n = 1.33) 41.8°; glass (n = 1.5) 24.4°; diamond (n = 2.42) 48.8°."
   ]
  },
  "phy13-s1.9.7": {
@@ -48,9 +48,9 @@
   "q": "Which law, and which substitution into it, gives the formula that links the critical angle C and n?",
   "a": "Putting r = 90° into the law of refraction gives a formula that links C and n.",
   "d": [
-   "Putting i = 90° into the law of refraction gives a formula that links C and n.",
+   "Putting r = 0° into the law of refraction gives a formula that links C and n.",
    "Putting r = 90° into the law of reflection gives a formula that links C and n.",
-   "Putting i = 90° into the law of reflection gives a formula that links C and n."
+   "Putting r = 0° into the law of reflection gives a formula that links C and n."
   ]
  },
  "phy13-s1.10.0": {
@@ -58,8 +58,8 @@
   "a": "Rays reaching the surface at exactly C make the edge of the disc, so r = d tan C, where d is the depth of the lamp.",
   "d": [
    "Rays reaching the surface at exactly C make the edge of the disc, so r = d sin C, where d is the depth of the lamp.",
-   "Rays reaching the surface at 90° make the edge of the disc, so r = d tan C, where d is the depth of the lamp.",
-   "Rays reaching the surface at 90° make the edge of the disc, so r = d sin C, where d is the depth of the lamp."
+   "Rays reaching the surface at exactly C make the edge of the disc, so r = d ÷ tan C, where d is the depth of the lamp.",
+   "Rays reaching the surface at exactly C make the edge of the disc, so r = d cos C, where d is the depth of the lamp."
   ]
  },
  "phy13-s1.10.1": {
@@ -75,27 +75,27 @@
   "q": "For the lamp 2.0 m under water with C = 48.8°, how is the radius of the disc of light calculated, and what is it?",
   "a": "Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.",
   "d": [
-   "Radius of the disc = 2.0 × sin 41.8° = 2.0 × 0.67 = 1.33 m.",
+   "Radius of the disc = 2.0 × sin 48.8° = 2.0 × 0.75 = 1.50 m.",
    "Radius of the disc = 2.0 ÷ tan 48.8° = 2.0 ÷ 1.14 = 1.75 m.",
-   "Radius of the disc = 2.0 ÷ sin 41.8° = 2.0 ÷ 0.67 = 2.99 m."
+   "Radius of the disc = 2.0 × cos 48.8° = 2.0 × 0.66 = 1.32 m."
   ]
  },
  "phy13-s1.10.4": {
   "q": "How does the circular window a diver sees in the same pool compare with the disc of light from the underwater lamp?",
   "a": "The diver's circular window in the same pool is the same disc, reversed.",
   "d": [
-   "The diver's circular window in the same pool is the same disc, doubled.",
    "The diver's circular window in the same pool is a wider disc, reversed.",
-   "The diver's circular window in the same pool is a wider disc, doubled."
+   "The diver's circular window in the same pool is a narrower disc, reversed.",
+   "The diver's circular window in the same pool is a ring, reversed."
   ]
  },
  "phy13-s1.10.b": {
   "q": "Relative to C, at what angle do rays escaping from an underwater lamp strike the surface, and what does that set?",
   "a": "The rays that escape from a lamp under water all strike the surface at less than C, which sets the size of the bright disc.",
   "d": [
-   "The rays that escape from a lamp under water all strike the surface at less than C, which sets the brightness of the bright disc.",
    "The rays that escape from a lamp under water all strike the surface at more than C, which sets the size of the bright disc.",
-   "The rays that escape from a lamp under water all strike the surface at more than C, which sets the brightness of the bright disc."
+   "The rays that escape from a lamp under water all strike the surface at less than half of C, which sets the size of the bright disc.",
+   "The rays that escape from a lamp under water all strike the surface at exactly C, which sets the size of the bright disc."
   ]
  },
  "phy13-s1.11.0": {
@@ -112,26 +112,26 @@
   "a": "Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).",
   "d": [
    "Controlled: the block (the same material and colour of light), the angle of incidence, and the wavelength (the same ray box or laser).",
-   "Controlled: the block (the same material and colour of light), the point of incidence, and the angle of refraction (the same protractor).",
-   "Controlled: the block (the same material and colour of light), the angle of incidence, and the angle of refraction (the same protractor)."
+   "Controlled: the block (the same material and colour of light), the angle of refraction, and the wavelength (the same ray box or laser).",
+   "Controlled: the block (the same material and colour of light), the value of n calculated, and the wavelength (the same ray box or laser)."
   ]
  },
  "phy13-s1.11.3": {
   "q": "What are the first two steps of the investigation verifying the law of refraction?",
   "a": "1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
   "d": [
-   "1. Place the block on the paper and draw round it. 2. Draw the normal at one corner of the block and mark the point of incidence.",
-   "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
-   "1. Hold the block above the paper and draw its shadow. 2. Draw the normal at one corner of the block and mark the point of incidence."
+   "1. Place the block on the paper and draw round it. 2. Draw a line parallel to one long side and mark the point of incidence.",
+   "1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the emergent point.",
+   "1. Place the block on the paper and draw round it. 2. Draw a line parallel to one long side and mark the emergent point."
   ]
  },
  "phy13-s1.11.6": {
   "q": "In step 7 of the refraction investigation, how many values of i are used, how is n tabulated, and what is the safety point?",
   "a": "Repeat for at least six values of i, with n = sin i / sin r in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
   "d": [
-   "Repeat for at least three values of i, with n = sin r / sin i in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
-   "Repeat for at least three values of i, with n = sin i / sin r in the table. Safety: a glass block gets hot, and never look into a laser beam.",
-   "Repeat for at least six values of i, with n = sin r / sin i in the table. Safety: a glass block gets hot, and never look into a laser beam."
+   "Repeat for at least three values of i, with n = sin i / sin r in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
+   "Repeat for at least six values of i, with n = sin r / sin i in the table. Safety: a ray box lamp gets hot, and never look into a laser beam.",
+   "Repeat for at least three values of i, with n = sin r / sin i in the table. Safety: a ray box lamp gets hot, and never look into a laser beam."
   ]
  },
  "phy13-s1.11.b": {
@@ -139,8 +139,8 @@
   "a": "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.",
   "d": [
    "To test whether i is proportional to r for light going from air into a transparent block, and to find n for the block's material.",
-   "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find the wavelength of the light.",
-   "To test whether i is proportional to r for light going from air into a transparent block, and to find the wavelength of the light."
+   "To test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the air above the block.",
+   "To test whether i is proportional to r for light going from air into a transparent block, and to find n for the air above the block."
   ]
  },
  "phy13-s1.12.0": {
@@ -148,8 +148,8 @@
   "a": "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying sin i ∝ sin r. The gradient is n.",
   "d": [
    "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying sin i ∝ sin r. The gradient is 1/n.",
-   "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is n.",
-   "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, verifying i ∝ r. The gradient is 1/n."
+   "Plot sin r on the y-axis against sin i on the x-axis. The points lie on a straight line through the origin, verifying sin r ∝ sin i. The gradient is n.",
+   "Plot sin r on the y-axis against sin i on the x-axis. The points lie on a straight line through the origin, verifying sin r ∝ sin i. The gradient is n²."
   ]
  },
  "phy13-s1.12.2": {
@@ -167,7 +167,7 @@
   "d": [
    "(0.656 − 0.174) ÷ (0.985 − 0.259) = 0.482 ÷ 0.726 = 0.66.",
    "(0.985 − 0.174) ÷ (0.656 − 0.259) = 0.811 ÷ 0.397 = 2.04.",
-   "(0.985 − 0.259) × (0.656 − 0.174) = 0.726 × 0.482 = 0.35."
+   "(0.985 − 0.259) ÷ (0.985 − 0.174) = 0.726 ÷ 0.811 = 0.90."
   ]
  },
  "phy13-s1.12.b": {
@@ -183,36 +183,36 @@
   "q": "What apparatus is used in the investigation of the critical angle and total internal reflection?",
   "a": "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
   "d": [
-   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a protractor.",
-   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a ruler.",
-   "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a ruler."
+   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
+   "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a protractor.",
+   "Apparatus: a rectangular (brick-shaped) glass or Perspex block, a ray box with a triple slit (or a laser), a sheet of paper, and a protractor."
   ]
  },
  "phy13-s1.13.1": {
-  "q": "In step 1 of the critical angle investigation, how is the block placed and what is marked on the paper?",
+  "q": "In step 1 of the critical angle investigation, with the block's flat face towards you, what do you draw and mark on the paper?",
   "a": "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the flat face and the normal there.",
   "d": [
-   "Place the block on paper with its curved face towards you, draw round it, and mark the centre of the flat face and the normal there.",
    "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the curved face and the normal there.",
-   "Place the block on paper with its curved face towards you, draw round it, and mark the centre of the curved face and the normal there."
+   "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the flat face and a parallel line there.",
+   "Place the block on paper with its flat face towards you, draw round it, and mark the centre of the curved face and a parallel line there."
   ]
  },
  "phy13-s1.13.2": {
   "q": "In step 2 of the critical angle investigation, how is the narrow ray sent in, and what happens at the curved surface?",
   "a": "Send a narrow ray along a radius towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
   "d": [
-   "Send a narrow ray along a chord towards the centre of the flat face; it enters the curved surface along the normal and is not bent there.",
-   "Send a narrow ray along a radius towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
-   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there."
+   "Send a narrow ray along a chord towards the centre of the flat face; it meets the curved surface at an angle and is bent towards the normal there.",
+   "Send a narrow ray along a radius towards the middle of the curved surface; it enters the curved surface along the normal and is not bent there.",
+   "Send a narrow ray along a chord towards the edge of the flat face; it meets the curved surface at an angle and is bent towards the normal there."
   ]
  },
  "phy13-s1.13.3": {
   "q": "In step 3 of the critical angle investigation, how is i changed at the flat face, and until what happens?",
   "a": "Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
   "d": [
-   "Decrease the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
    "Increase the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°).",
-   "Decrease the angle of incidence i at the flat face until the refracted ray just travels along the normal (r = 0°)."
+   "Increase the angle of incidence i at the flat face until the reflected ray just skims along the flat face (r = 90°).",
+   "Increase the angle of incidence i at the flat face until the incident ray just skims along the flat face (i = 90°)."
   ]
  },
  "phy13-s1.13.4": {
@@ -220,8 +220,8 @@
   "a": "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.",
   "d": [
    "Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is C.",
-   "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is the angle of refraction.",
-   "Mark the incident ray, remove the block and measure the angle between the incident ray and the flat face. This is the angle of refraction."
+   "Mark the incident ray, remove the block and measure the angle between the incident ray and the reflected ray. This is C.",
+   "Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is 90° − C."
   ]
  }
 }

@@ -3,9 +3,9 @@
   "q": "How do you work out a total from weather data, and what is an example of it?",
   "a": "Add all the recorded values together, for example rainfall over three days or three months.",
   "d": [
-   "Divide the values by how many there are, for example rainfall over three days or three months.",
-   "Subtract the lowest value from the highest, for example rainfall over three days or three months.",
-   "Add the highest and lowest values then halve, for example rainfall over three days or three months."
+   "Add the highest and lowest values then halve, for example mean daily temperature.",
+   "Subtract the lowest value from the highest, for example the temperature range over one day.",
+   "Divide the sum by the number of values, for example average rainfall over three months."
   ]
  }
 }

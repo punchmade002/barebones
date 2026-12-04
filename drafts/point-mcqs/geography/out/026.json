@@ -3,9 +3,9 @@
   "q": "What is monoculture, and what does it do to nutrients and pests?",
   "a": "One crop grown year after year, which takes the same nutrients each time and encourages pests.",
   "d": [
-   "One crop grown year after year, which takes different nutrients each time and encourages weeds.",
-   "Two crops grown in alternate years, which takes the same nutrients each time and encourages pests.",
-   "Two crops grown in alternate years, which takes different nutrients each time and encourages weeds."
+   "One crop grown year after year, which returns the same nutrients each time and discourages pests.",
+   "One crop grown year after year, which takes the same nutrients each time and discourages pests.",
+   "One crop grown year after year, which returns the same nutrients each time and encourages pests."
   ]
  },
  "geo-option-geoecology-s3.1.4": {
@@ -13,8 +13,8 @@
   "a": "Growing cash crops and shortening fallow periods.",
   "d": [
    "Growing cash crops and lengthening fallow periods.",
-   "Planting shelter belts and shortening fallow periods.",
-   "Planting shelter belts and lengthening fallow periods."
+   "Growing subsistence crops and lengthening fallow periods.",
+   "Growing cash crops and shortening growing seasons."
   ]
  },
  "geo-option-geoecology-s3.1.b": {
@@ -22,8 +22,8 @@
   "a": "Farmers take more from the soil than they give back, changing its nutrients, humus, structure and water-holding ability in a series of steps.",
   "d": [
    "Farmers take more from the soil than they give back, changing its nutrients, pH, salinity and temperature in a single step.",
-   "Farmers give back more to the soil than they take, changing its nutrients, humus, structure and water-holding ability in a series of steps.",
-   "Farmers give back more to the soil than they take, changing its nutrients, pH, salinity and temperature in a single step."
+   "Farmers take more from the soil than they give back, changing its nutrients, pH, salinity and temperature in a series of steps.",
+   "Farmers take more from the soil than they give back, changing its nutrients, humus, structure and water-holding ability in a single step."
   ]
  },
  "geo-option-geoecology-s3.2.0": {
@@ -49,21 +49,21 @@
   "a": "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to leave.",
   "d": [
    "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to switch to cattle.",
-   "Heavy rains washed the bare, loose soil away in huge floods, and many farming families were forced to leave.",
-   "Heavy rains washed the bare, loose soil away in huge floods, and many farming families were forced to switch to cattle."
+   "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to join cooperatives.",
+   "Strong winds blew the bare, dry soil away in huge dust storms, and many farming families were forced to abandon wheat for cotton."
   ]
  },
  "geo-option-geoecology-s3.2.4": {
   "q": "What was the response to the Dust Bowl: which body was set up, when, and which measures did it promote?",
   "a": "The US Soil Conservation Service was set up in 1935, promoting shelter belts of trees, contour ploughing and crop rotation.",
   "d": [
-   "The US Soil Conservation Service was set up in 1935, promoting irrigation canals, heavy fertiliser use and monoculture.",
    "The US Soil Conservation Service was set up in 1945, promoting shelter belts of trees, contour ploughing and crop rotation.",
-   "The US Soil Conservation Service was set up in 1945, promoting irrigation canals, heavy fertiliser use and monoculture."
+   "The US Soil Conservation Service was set up in 1925, promoting shelter belts of trees, contour ploughing and crop rotation.",
+   "The US Soil Conservation Service was set up in 1955, promoting shelter belts of trees, contour ploughing and crop rotation."
   ]
  },
  "geo-option-geoecology-s3.2.b": {
-  "q": "What does the Dust Bowl show can strip away a whole region's soil?",
+  "q": "In the 1930s Great Plains case study, which sequence of events stripped away a whole region's soil?",
   "a": "Ploughing up natural vegetation, followed by drought, can strip away a whole region's soil.",
   "d": [
    "Ploughing up natural vegetation, followed by flooding, can strip away a whole region's soil.",
@@ -85,35 +85,35 @@
   "a": "Vegetation is eaten down and roots die, so the soil is exposed to rain-splash and wind.",
   "d": [
    "Vegetation is eaten down and roots die, so the soil is exposed to frost heave and leaching.",
-   "Vegetation is eaten down but roots spread deeper, so the soil is still exposed to rain-splash and wind.",
-   "Vegetation is eaten down but roots spread deeper, so the soil is still exposed to frost heave and leaching."
+   "Vegetation is eaten down and roots die, so the soil is exposed to waterlogging and salinisation.",
+   "Vegetation is eaten down and roots die, so the soil is exposed to chemical weathering and deposition."
   ]
  },
  "geo-option-geoecology-s3.3.2": {
   "q": "What does trampling do to soil, what is it called on wet Irish ground, and how does it affect water?",
   "a": "It compacts the soil, is called poaching on wet Irish ground, and reduces infiltration while increasing runoff.",
   "d": [
-   "It compacts the soil, is called leaching on wet Irish ground, and increases infiltration while reducing runoff.",
-   "It loosens the soil, is called poaching on wet Irish ground, and increases infiltration while reducing runoff.",
-   "It loosens the soil, is called leaching on wet Irish ground, and reduces infiltration while increasing runoff."
+   "It compacts the soil, is called leaching on wet Irish ground, and reduces infiltration while increasing runoff.",
+   "It loosens the soil, is called slumping on wet Irish ground, and increases infiltration while reducing runoff.",
+   "It loosens the soil, is called poaching on wet Irish ground, and increases infiltration while reducing runoff."
   ]
  },
  "geo-option-geoecology-s3.3.3": {
-  "q": "What do sheet, rill and gully erosion wash away in turn, what do they remove, and what does less litter mean?",
+  "q": "In what order does erosion on overgrazed ground wash material away, what does it remove, and what does less litter mean?",
   "a": "A thin layer, then small channels, then deep channels, removing topsoil and humus; less litter means less humus.",
   "d": [
-   "A thin layer, then small channels, then deep channels, removing subsoil and bedrock; less litter means more humus.",
-   "Deep channels, then small channels, then a thin layer, removing topsoil and humus; less litter means more humus.",
-   "Deep channels, then small channels, then a thin layer, removing subsoil and bedrock; less litter means less humus."
+   "A thin layer, then small channels, then deep channels, removing topsoil and humus; less litter means less moisture.",
+   "A thin layer, then small channels, then deep channels, removing subsoil and clay; less litter means less humus.",
+   "Deep channels, then small channels, then a thin layer, removing topsoil and humus; less litter means less humus."
   ]
  },
  "geo-option-geoecology-s3.3.4": {
   "q": "On peat, why do bare surfaces erode quickly?",
   "a": "Loose, light peat is easily washed and blown away.",
   "d": [
-   "Loose, light peat is easily dissolved and leached downward.",
-   "Dense, heavy peat is easily washed and blown away.",
-   "Dense, heavy peat is easily dissolved and leached downward."
+   "Acidic, nutrient-poor peat is easily washed and blown away.",
+   "Dense, sticky peat is easily washed and blown away.",
+   "Fibrous, water-holding peat is easily washed and blown away."
   ]
  },
  "geo-option-geoecology-s3.3.5": {
@@ -130,71 +130,71 @@
   "a": "It removes the plant cover that protects the soil, and animals add a second problem by trampling the ground.",
   "d": [
    "It removes the plant cover that protects the soil, and animals add a second problem by fouling the ground with dung.",
-   "It leaches the minerals that feed the soil, and animals add a second problem by trampling the ground.",
-   "It leaches the minerals that feed the soil, and animals add a second problem by fouling the ground with dung."
+   "It removes the plant cover that protects the soil, and animals add a second problem by burrowing into the ground.",
+   "It adds too much nitrogen to the soil, and animals add a second problem by trampling the ground."
   ]
  },
  "geo-option-geoecology-s3.4.0": {
   "q": "Why did sheep numbers rise sharply on west of Ireland hill commonage, and from when?",
   "a": "From the 1980s, EU (CAP) headage payments paid farmers per animal.",
   "d": [
-   "From the 1980s, EU (CAP) headage payments paid farmers per hectare.",
    "From the 1990s, EU (CAP) headage payments paid farmers per animal.",
-   "From the 1990s, EU (CAP) headage payments paid farmers per hectare."
+   "From the 1980s, EU (CAP) area payments paid farmers per hectare.",
+   "From the 1970s, EU (CAP) intervention payments paid farmers per kilo of lamb."
   ]
  },
  "geo-option-geoecology-s3.4.1": {
-  "q": "Which areas were affected by overgrazing of hill commonage: the Galway area and the mountains of which three counties?",
+  "q": "Which areas were affected by overgrazing of hill commonage?",
   "a": "Connemara, Co. Galway, and the mountains of Co. Mayo, Co. Donegal and Co. Kerry.",
   "d": [
-   "The Golden Vale, Co. Limerick, and the mountains of Co. Mayo, Co. Donegal and Co. Kerry.",
-   "Connemara, Co. Galway, and the plains of Co. Louth, Co. Meath and Co. Kildare.",
-   "The Golden Vale, Co. Limerick, and the plains of Co. Louth, Co. Meath and Co. Kildare."
+   "The Wicklow Mountains, Co. Wicklow, and the mountains of Co. Mayo, Co. Donegal and Co. Kerry.",
+   "Connemara, Co. Galway, and the mountains of Co. Tipperary, Co. Waterford and Co. Wexford.",
+   "The Wicklow Mountains, Co. Wicklow, and the mountains of Co. Tipperary, Co. Waterford and Co. Wexford."
   ]
  },
  "geo-option-geoecology-s3.4.2": {
-  "q": "What did overgrazing do to the heather, grass and blanket peat of Irish hills, and what did it send into rivers?",
+  "q": "What did overgrazing do to the heather, grass and blanket peat of Irish hills, and what was the effect on water?",
   "a": "It stripped heather and grass, exposed and eroded blanket peat, and sent silt into rivers.",
   "d": [
    "It stripped heather and grass, compacted and drained blanket peat, and sent nitrates into groundwater.",
    "It stripped heather and gorse, exposed and eroded blanket peat, and sent nitrates into groundwater.",
-   "It stripped heather and gorse, compacted and drained blanket peat, and sent silt into rivers."
+   "It stripped heather and grass, exposed and eroded blanket peat, and sent nitrates into groundwater."
   ]
  },
  "geo-option-geoecology-s3.4.3": {
   "q": "Why did silt from the overgrazed hills harm salmon and trout?",
   "a": "It smothers the gravel where the fish lay eggs, damaging their spawning grounds.",
   "d": [
-   "It washes away the gravel where the fish lay eggs, damaging their spawning grounds.",
    "It smothers the weed beds where the fish feed, damaging their feeding grounds.",
-   "It washes away the weed beds where the fish feed, damaging their feeding grounds."
+   "It blocks the weirs on the rivers where the fish migrate, damaging their migration routes.",
+   "It warms the shallow pools where the fish shelter, damaging their nursery areas."
   ]
  },
  "geo-option-geoecology-s3.4.4": {
   "q": "How did the response to overgrazing on Irish commonage change payments, and what did Commonage Framework Plans set?",
   "a": "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 2000s set lower stocking rates.",
   "d": [
-   "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 1990s set higher stocking rates.",
-   "Payments changed from per-area to per-head, and Commonage Framework Plans from the early 2000s set higher stocking rates.",
-   "Payments changed from per-area to per-head, and Commonage Framework Plans from the early 1990s set lower stocking rates."
+   "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 1990s set lower stocking rates.",
+   "Payments changed from per-head to per-area, and Commonage Framework Plans from the early 2000s set minimum stocking rates.",
+   "Payments changed from per-head to per-area, and Commonage Framework Plans from the late 1980s set lower stocking rates."
   ]
  },
  "geo-option-geoecology-s3.4.5": {
   "q": "What was REPS, when was it introduced, and what did it pay farmers to do?",
   "a": "The Rural Environment Protection Scheme, introduced in 1994, paid farmers to farm in environmentally friendly ways.",
   "d": [
-   "The Rural Environment Protection Scheme, introduced in 1994, paid farmers per head of sheep kept on hill commonage.",
    "The Rural Environment Protection Scheme, introduced in 2004, paid farmers to farm in environmentally friendly ways.",
-   "The Rural Environment Protection Scheme, introduced in 2004, paid farmers per head of sheep kept on hill commonage."
+   "The Rural Environment Protection Scheme, introduced in 1984, paid farmers to retire from farming and plant forests.",
+   "The Rural Environment Protection Scheme, introduced in 2004, paid farmers to retire from farming and plant forests."
   ]
  },
  "geo-option-geoecology-s3.4.b": {
   "q": "What caused overgrazing of Irish hills, and what is commonage?",
   "a": "A change in farm payments, not a change in the land; commonage is hill land that farmers use together for grazing.",
   "d": [
-   "A change in farm payments, not a change in the land; commonage is hill land that the State rents out for forestry.",
    "A change in rainfall, not a change in farm payments; commonage is hill land that farmers use together for grazing.",
-   "A change in rainfall, not a change in farm payments; commonage is hill land that the State rents out for forestry."
+   "A change in farm payments, not a change in the land; commonage is hill land that one landowner leases to a single farmer for grazing.",
+   "A change in rainfall, not a change in farm payments; commonage is hill land that one landowner leases to a single farmer for grazing."
   ]
  },
  "geo-option-geoecology-s3.5.0": {
@@ -202,26 +202,26 @@
   "a": "Land degradation in arid, semi-arid and dry sub-humid areas, resulting from climatic variations and human activities.",
   "d": [
    "Land degradation in arid, semi-arid and dry sub-humid areas, resulting from human activities rather than from climatic variations.",
-   "Land degradation in humid, temperate and cold sub-polar areas, resulting from climatic variations and human activities.",
-   "Land degradation in humid, temperate and cold sub-polar areas, resulting from human activities rather than from climatic variations."
+   "Land degradation in hyper-arid desert interiors, resulting from human activities rather than from climatic variations.",
+   "Land degradation in arid, semi-arid and dry sub-humid areas, resulting from climatic variations rather than from human activities."
   ]
  },
  "geo-option-geoecology-s3.5.1": {
   "q": "What is desertification, and what is it not?",
   "a": "The degradation of land on desert margins, not the advance of sand dunes from an existing desert.",
   "d": [
-   "The degradation of land in the centre of deserts, not the advance of sand dunes from an existing desert.",
    "The advance of sand dunes from an existing desert, not the degradation of land on desert margins.",
-   "The advance of sand dunes from an existing desert, not the degradation of land in the centre of deserts."
+   "The permanent drying up of lakes and rivers, not the degradation of land on desert margins.",
+   "The advance of sand dunes from an existing desert, not the permanent drying up of lakes and rivers."
   ]
  },
  "geo-option-geoecology-s3.5.2": {
   "q": "What are the physical causes of desertification?",
   "a": "Drought, unreliable rainfall, high temperatures and evaporation.",
   "d": [
-   "Drought, unreliable rainfall, salinisation and fuelwood cutting.",
-   "Overgrazing, population growth, high temperatures and evaporation.",
-   "Overcropping, population growth, salinisation and fuelwood cutting."
+   "Heavy rainfall, flooding, low temperatures and condensation.",
+   "Earthquakes, volcanic eruptions, sea-level rise and glaciation.",
+   "Drought, unreliable rainfall, earthquakes and volcanic eruptions."
   ]
  }
 }

@@ -3,58 +3,58 @@
   "q": "What does sandstone look like in a photo, and why is it layered?",
   "a": "Gritty grains, often reddish or buff, and layered, because it is made of cemented sand laid down in beds.",
   "d": [
-   "Gritty grains, often reddish or buff, and layered, because it is made of crushed shells laid down in beds.",
-   "Smooth fine grains, often dark grey or black, and layered, because it is made of cemented sand laid down in beds.",
-   "Smooth fine grains, often dark grey or black, and layered, because it is made of crushed shells laid down in beds."
+   "Gritty grains, often reddish or buff, and layered, because heat and pressure squeezed it into bands underground.",
+   "Gritty grains, often reddish or buff, and layered, because successive lava flows cooled one on top of another.",
+   "Gritty grains, often reddish or buff, and layered, because minerals came out of seawater as it evaporated layer by layer."
   ]
  },
  "geo-rocks-weathering-s1.15.3": {
   "q": "What does limestone look like in a photo, and why may it show fossils?",
   "a": "Pale grey, and it may show fossils, because it is made from shells and skeletons.",
   "d": [
-   "Pale grey, and it may show fossils, because it is made from cemented sand grains.",
-   "Dark and fine-grained, and it may show fossils, because it is made from shells and skeletons.",
-   "Dark and fine-grained, and it may show fossils, because it is made from cemented sand grains."
+   "Black and shiny, and it may show fossils, because it is made from plant remains that built up in swamps.",
+   "Dark grey and smooth, and it may show fossils, because it is made from mud and clay laid down in still water.",
+   "Reddish or buff, and it may show fossils, because it is made from cemented sand laid down in beds."
   ]
  },
  "geo-rocks-weathering-s3.0.3": {
-  "q": "What does physical (mechanical) weathering do to rock, and what does it leave unchanged?",
+  "q": "What does physical weathering do to a rock, and what happens to its minerals?",
   "a": "It breaks rock into smaller pieces without changing the minerals the rock is made of.",
   "d": [
    "It breaks rock into smaller pieces and changes the minerals the rock is made of.",
-   "It dissolves rock in water without changing the minerals the rock is made of.",
-   "It dissolves rock in water and changes the minerals the rock is made of."
+   "It carries rock away as small pieces without changing the minerals the rock is made of.",
+   "It carries rock away as small pieces and changes the minerals the rock is made of."
   ]
  },
  "geo-rocks-weathering-s3.0.4": {
   "q": "What does chemical weathering do to the minerals in a rock, and what is the result for the rock?",
   "a": "It changes or dissolves the minerals in the rock, so the rock itself is altered, not just broken.",
   "d": [
-   "It changes or dissolves the minerals in the rock, so the rock itself is carried away, not just broken.",
-   "It cracks and splits the minerals in the rock, so the rock itself is altered, not just broken.",
-   "It cracks and splits the minerals in the rock, so the rock itself is carried away, not just broken."
+   "It changes or dissolves the minerals in the rock, so the rock itself is strengthened, not just broken.",
+   "It cracks and splits the minerals in the rock, so the rock itself is broken apart, not altered.",
+   "It wears the minerals in the rock away by friction, so the rock itself is carried off, not just broken."
   ]
  },
  "geo-rocks-weathering-s3.1.0": {
   "q": "What is the first stage of freeze-thaw action?",
   "a": "Water enters cracks and joints in the rock.",
   "d": [
-   "The water freezes and widens the crack.",
-   "The ice thaws and water seeps deeper.",
-   "Angular fragments split off the rock face."
+   "Plant roots grow into cracks and joints in the rock.",
+   "Frost forms on the rock surface and flakes it off.",
+   "Rainwater dissolves minerals along the surface of the rock."
   ]
  },
  "geo-rocks-weathering-s3.1.1": {
   "q": "In freeze-thaw action, what happens to the water at night, and what does that do to the crack?",
   "a": "It freezes and expands by about 9%, which widens the crack.",
   "d": [
+   "It freezes and expands by about 19%, which widens the crack.",
    "It freezes and expands by about 90%, which widens the crack.",
-   "It freezes and contracts by about 9%, which narrows the crack.",
-   "It freezes and contracts by about 90%, which narrows the crack."
+   "It freezes and expands by about 3%, which widens the crack."
   ]
  },
  "geo-rocks-weathering-s3.1.2": {
-  "q": "In freeze-thaw action, what happens to the ice by day, and where does the water go?",
+  "q": "In freeze-thaw action, where does the thawed water go by day?",
   "a": "The ice thaws, and the water seeps deeper into the crack.",
   "d": [
    "The ice thaws, and the water drains out of the crack.",
@@ -75,9 +75,9 @@
   "q": "Where is freeze-thaw most effective, and which Irish location shows it active?",
   "a": "On upland Irish mountains, high mountains and periglacial areas; it is active on summits such as Carrauntoohil, Co. Kerry.",
   "d": [
-   "On upland Irish mountains, high mountains and periglacial areas; it is active on the Burren plateau, Co. Clare.",
-   "On upland Irish mountains, high mountains and periglacial areas; it is active on the Shannon Callows, Co. Offaly.",
-   "On upland Irish mountains, high mountains and periglacial areas; it is active on the Giant's Causeway coast, Co. Antrim."
+   "On Irish lowland plains, river valleys and sheltered coasts; it is active on lowlands such as the Shannon Callows, Co. Offaly.",
+   "On Irish coastal cliffs, sea stacks and wave-cut platforms; it is active on coasts such as the Giant's Causeway coast, Co. Antrim.",
+   "On Irish bogs, flat wetlands and low-lying farmland; it is active on lowlands such as the Bog of Allen, Co. Offaly."
   ]
  },
  "geo-rocks-weathering-s3.1.5": {
@@ -90,12 +90,12 @@
   ]
  },
  "geo-rocks-weathering-s3.1.b": {
-  "q": "What type of weathering is freeze-thaw action (frost shattering), and what conditions does it need?",
+  "q": "What type of weathering is freeze-thaw action, and what conditions does it need?",
   "a": "A physical process that needs temperatures crossing 0 °C often, plus water and jointed rock.",
   "d": [
-   "A physical process that needs temperatures staying below 0 °C, plus water and unjointed rock.",
-   "A chemical process that needs temperatures crossing 0 °C often, plus water and unjointed rock.",
-   "A chemical process that needs temperatures staying below 0 °C, plus water and jointed rock."
+   "A physical process that needs temperatures crossing 30 °C often, plus water and jointed rock.",
+   "A physical process that needs temperatures crossing 0 °C often, plus water and unjointed rock.",
+   "A physical process that needs temperatures crossing 30 °C often, plus water and unjointed rock."
   ]
  },
  "geo-rocks-weathering-s3.2.0": {
@@ -111,45 +111,45 @@
   "q": "In exfoliation, what does the outer layer of rock do by day and at night, and why more than the interior?",
   "a": "It heats and expands by day, then cools and contracts at night, more than the interior, because rock conducts heat poorly.",
   "d": [
-   "It heats and expands by day, then cools and contracts at night, more than the interior, because rock conducts heat well.",
-   "It cools and contracts by day, then heats and expands at night, more than the interior, because rock conducts heat poorly.",
-   "It cools and contracts by day, then heats and expands at night, more than the interior, because rock conducts heat well."
+   "It heats and expands by day, then cools and contracts at night, more than the interior, because the outer layer is softer than the interior.",
+   "It heats and expands by day, then cools and contracts at night, more than the interior, because moisture in the outer layer evaporates quickly.",
+   "It heats and expands by day, then cools and contracts at night, more than the interior, because wind blowing across the outer layer cools it."
   ]
  },
  "geo-rocks-weathering-s3.2.2": {
   "q": "Once stress builds up in exfoliation, what happens to the outer rock, and what is left?",
   "a": "Curved outer sheets peel off like the layers of an onion, leaving rounded boulders.",
   "d": [
-   "Curved outer sheets peel off like the layers of an onion, leaving jagged peaks.",
-   "Angular outer fragments split off like the pieces of a jigsaw, leaving rounded boulders.",
-   "Angular outer fragments split off like the pieces of a jigsaw, leaving jagged peaks."
+   "Individual grains loosen and fall away like crumbs from a loaf, leaving gravelly sand.",
+   "Angular outer fragments split off like the pieces of a jigsaw, leaving a pile of scree.",
+   "Large blocks drop off like slices of a cake, leaving flat-topped pillars."
   ]
  },
  "geo-rocks-weathering-s3.2.4": {
   "q": "How does granular disintegration work on granite, and what does it leave behind?",
   "a": "Dark and light minerals in granite heat and expand at different rates, so individual grains loosen and fall away, leaving gravelly sand.",
   "d": [
-   "Dark and light minerals in granite heat and expand at different rates, so individual grains loosen and fall away, leaving kaolin clay.",
+   "Dark and light minerals in granite heat and expand at different rates, so individual grains loosen and fall away, leaving fine silt.",
    "Dark and light minerals in granite absorb water and swell at different rates, so individual grains loosen and fall away, leaving gravelly sand.",
-   "Dark and light minerals in granite absorb water and swell at different rates, so individual grains loosen and fall away, leaving kaolin clay."
+   "Dark and light minerals in granite absorb water and swell at different rates, so individual grains loosen and fall away, leaving fine silt."
   ]
  },
  "geo-rocks-weathering-s3.2.b": {
-  "q": "What type of weathering are exfoliation and granular disintegration, and what is the heating and cooling process called?",
+  "q": "What type of weathering are exfoliation and granular disintegration, and what is the process that drives them called?",
   "a": "Physical weathering driven by heating and cooling between hot days and cold nights, called insolation.",
   "d": [
    "Physical weathering driven by freezing and thawing between cold nights and warm days, called frost shattering.",
    "Chemical weathering driven by heating and cooling between hot days and cold nights, called insolation.",
-   "Chemical weathering driven by freezing and thawing between cold nights and warm days, called frost shattering."
+   "Chemical weathering driven by water reacting with minerals between wet nights and dry days, called hydrolysis."
   ]
  },
  "geo-rocks-weathering-s3.5.0": {
-  "q": "How does carbonation begin: what does rainwater absorb, and what weak acid does it form?",
+  "q": "What does natural rainwater absorb from the air and soil to start dissolving limestone, and what weak acid does it form?",
   "a": "Rainwater absorbs carbon dioxide from the air and soil to form weak carbonic acid.",
   "d": [
-   "Rainwater absorbs carbon dioxide from the air and soil to form weak sulphuric acid.",
-   "Rainwater absorbs oxygen from the air and soil to form weak carbonic acid.",
-   "Rainwater absorbs oxygen from the air and soil to form weak sulphuric acid."
+   "Rainwater absorbs nitrogen from the air and soil to form weak nitric acid.",
+   "Rainwater absorbs chlorine from the air and soil to form weak hydrochloric acid.",
+   "Rainwater absorbs hydrogen from the air and soil to form weak hydrofluoric acid."
   ]
  },
  "geo-rocks-weathering-s3.5.1": {
@@ -162,12 +162,12 @@
   ]
  },
  "geo-rocks-weathering-s3.5.2": {
-  "q": "What is the word equation for the carbonation of limestone?",
+  "q": "What is the word equation for the main reaction that dissolves limestone in the Burren?",
   "a": "Calcium carbonate + water + carbon dioxide gives calcium bicarbonate.",
   "d": [
-   "Calcium carbonate + water + oxygen gives calcium bicarbonate.",
-   "Calcium carbonate + water + carbon dioxide gives calcium oxide.",
-   "Calcium carbonate + water + oxygen gives calcium oxide."
+   "Calcium carbonate + water + oxygen gives calcium oxide.",
+   "Calcium carbonate + water + nitrogen gives calcium nitrate.",
+   "Calcium carbonate + water + chlorine gives calcium chloride."
   ]
  },
  "geo-rocks-weathering-s3.5.3": {
@@ -180,16 +180,16 @@
   ]
  },
  "geo-rocks-weathering-s3.5.b": {
-  "q": "What type of weathering is carbonation of limestone, and where in the rock does it work?",
+  "q": "How does carbonation weather limestone, and where in the rock does it work?",
   "a": "Chemical weathering that dissolves limestone and works along joints and bedding planes.",
   "d": [
    "Chemical weathering that dissolves limestone and works along the surface grains of the rock.",
-   "Physical weathering that shatters limestone and works along joints and bedding planes.",
-   "Physical weathering that shatters limestone and works along the surface grains of the rock."
+   "Chemical weathering that swells limestone with absorbed water and works along joints and bedding planes.",
+   "Chemical weathering that swells limestone with absorbed water and works along the surface grains of the rock."
   ]
  },
  "geo-rocks-weathering-s3.6.b": {
-  "q": "What do hydrolysis, oxidation, hydration and solution have in common, and why are they chemical weathering?",
+  "q": "What do hydrolysis, oxidation, hydration and solution have in common, and what type of weathering does that make them?",
   "a": "Each works on different minerals and changes or dissolves the mineral, so each is chemical weathering.",
   "d": [
    "Each works on the same mineral and changes or dissolves the mineral, so each is chemical weathering.",
@@ -201,27 +201,27 @@
   "q": "Which climates favour freeze-thaw, and which favour exfoliation and salt crystallisation?",
   "a": "Cold climates with temperatures around freezing favour freeze-thaw, and hot deserts favour exfoliation and salt crystallisation.",
   "d": [
-   "Cold climates with temperatures around freezing favour freeze-thaw, and humid tropical forests favour exfoliation and salt crystallisation.",
-   "Warm, wet climates with temperatures around 20 °C favour freeze-thaw, and hot deserts favour exfoliation and salt crystallisation.",
-   "Warm, wet climates with temperatures around 20 °C favour freeze-thaw, and humid tropical forests favour exfoliation and salt crystallisation."
+   "Very cold climates with temperatures always far below freezing favour freeze-thaw, and hot deserts favour exfoliation and salt crystallisation.",
+   "Cold climates with temperatures around freezing favour freeze-thaw, and warm, humid coastal climates favour exfoliation and salt crystallisation.",
+   "Very cold climates with temperatures always far below freezing favour freeze-thaw, and warm, humid coastal climates favour exfoliation and salt crystallisation."
   ]
  },
  "geo-rocks-weathering-s3.9.b": {
   "q": "In what two ways does temperature matter for weathering, and what decides the type of weathering that results?",
   "a": "As a trigger through expansion and contraction, and as a control on chemical reaction rates; the temperature pattern of the place decides the type.",
   "d": [
-   "As a trigger through expansion and contraction, and as a control on chemical reaction rates; the height of the place above sea level decides the type.",
-   "As a trigger through expansion and contraction, and as a control on the speed of erosion; the temperature pattern of the place decides the type.",
-   "As a trigger through expansion and contraction, and as a control on the speed of erosion; the height of the place above sea level decides the type."
+   "As a trigger through expansion and contraction, and as a control on chemical reaction rates; the rock type of the place decides the type.",
+   "As a trigger through expansion and contraction, and as a control on how fast plants break up rock; the temperature pattern of the place decides the type.",
+   "As a trigger through expansion and contraction, and as a control on how fast plants break up rock; the rock type of the place decides the type."
   ]
  },
  "geo-rocks-weathering-s4.0.0": {
   "q": "What is limestone made of, and what compound does carbonation form from it?",
   "a": "Limestone is calcium carbonate, CaCO3, which dissolves in weak acid; carbonic acid forms soluble calcium bicarbonate, Ca(HCO3)2.",
   "d": [
-   "Limestone is calcium carbonate, CaCO3, which dissolves in weak acid; carbonic acid forms insoluble calcium oxide, CaO.",
+   "Limestone is calcium carbonate, CaCO3, which dissolves in weak acid; carbonic acid forms soluble calcium hydroxide, Ca(OH)2.",
    "Limestone is calcium sulphate, CaSO4, which dissolves in weak acid; carbonic acid forms soluble calcium bicarbonate, Ca(HCO3)2.",
-   "Limestone is calcium sulphate, CaSO4, which dissolves in weak acid; carbonic acid forms insoluble calcium oxide, CaO."
+   "Limestone is calcium sulphate, CaSO4, which dissolves in weak acid; carbonic acid forms soluble calcium hydroxide, Ca(OH)2."
   ]
  }
 }

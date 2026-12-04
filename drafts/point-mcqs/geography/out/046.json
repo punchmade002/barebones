@@ -21,12 +21,12 @@
   ]
  },
  "geo-region-concept-s4.9.1": {
-  "q": "How does secondary activity differ between core and peripheral regions, including how peripheral factories are often supported?",
+  "q": "How does secondary activity differ between core and peripheral regions?",
   "a": "Concentrations of manufacturing and multinational investment in the core; few, small and often grant-aided factories in the periphery.",
   "d": [
-   "Concentrations of manufacturing and multinational investment in the core; few, small and often state-owned factories in the periphery.",
-   "Few, small and often grant-aided factories in the core; concentrations of manufacturing and multinational investment in the periphery.",
-   "Few, small and often state-owned factories in the core; concentrations of manufacturing and multinational investment in the periphery."
+   "Concentrations of manufacturing and multinational investment in the periphery; few, small and often grant-aided factories in the core.",
+   "Concentrations of manufacturing and multinational investment in the core; large, state-owned heavy industries in the periphery.",
+   "Concentrations of manufacturing and multinational investment in the periphery; large, state-owned heavy industries in the core."
   ]
  },
  "geo-region-concept-s4.9.2": {
@@ -42,9 +42,9 @@
   "q": "What is the clearest difference between core and peripheral regions, and how should the two be compared?",
   "a": "The kind of work people do, compared sector by sector: primary, secondary and tertiary.",
   "d": [
-   "The kind of work people do, compared county by county: urban, suburban and rural.",
-   "The amount of money people earn, compared sector by sector: primary, secondary and tertiary.",
-   "The amount of money people earn, compared county by county: urban, suburban and rural."
+   "The amount of money people earn, compared income group by income group: low, middle and high.",
+   "The age of the population, compared age group by age group: young, adult and elderly.",
+   "The type of housing people live in, compared by settlement type: urban, suburban and rural."
   ]
  },
  "geo-region-continental-s1.11.1": {
@@ -87,53 +87,53 @@
   "q": "Which minerals does the Chota Nagpur Plateau mostly hold, and which industry is based on them?",
   "a": "It holds most of India's coal and iron ore, so it is the basis of the steel industry.",
   "d": [
-   "It holds most of India's coal and iron ore, so it is the basis of the textile industry.",
-   "It holds most of India's bauxite and copper ore, so it is the basis of the steel industry.",
-   "It holds most of India's bauxite and copper ore, so it is the basis of the textile industry."
+   "It holds most of India's oil and natural gas, so it is the basis of the petrochemical industry.",
+   "It holds most of India's gold and diamonds, so it is the basis of the jewellery industry.",
+   "It holds most of India's salt and gypsum, so it is the basis of the chemical industry."
   ]
  },
  "geo-region-continental-s1.54.3": {
   "q": "When and where was the Tata Iron and Steel Company, India's first large steel works, founded, and on what was it sited?",
   "a": "Founded in 1907 at Jamshedpur, Jharkhand, sited on Chota Nagpur coal and iron ore.",
   "d": [
-   "Founded in 1947 at Bhilai, Chhattisgarh, sited on Chota Nagpur coal and iron ore.",
-   "Founded in 1907 at Bhilai, Chhattisgarh, sited on Deccan Traps coal and basalt.",
-   "Founded in 1947 at Jamshedpur, Jharkhand, sited on Deccan Traps coal and basalt."
+   "Founded in 1907 at Bhilai, Chhattisgarh, sited on Western Ghats iron ore and hydroelectric power.",
+   "Founded in 1927 at Jamshedpur, Jharkhand, sited on Western Ghats iron ore and hydroelectric power.",
+   "Founded in 1927 at Bhilai, Chhattisgarh, sited on Chota Nagpur coal and iron ore."
   ]
  },
  "geo-region-continental-s1.55.2": {
   "q": "How were imports treated during state-led industrialisation, and what did that mean for Indian firms?",
   "a": "Imports were protected from foreign competition, so Indian firms were sheltered from rivals.",
   "d": [
-   "Imports were protected from foreign competition, so Indian firms were forced to cut costs.",
    "Imports were opened to foreign competition, so Indian firms were forced to cut costs.",
-   "Imports were taxed heavily to fund welfare, so Indian firms were sheltered from rivals."
+   "Imports were subsidised to help consumers, so Indian firms were pushed out of the market.",
+   "Imports were freely licensed to foreign investors, so Indian firms were bought by multinationals."
   ]
  },
  "geo-region-continental-s1.55.3": {
-  "q": "What did the Licence Raj require of factory owners, and what effect did it have on industry?",
+  "q": "What did the system of state controls on industry between 1947 and 1991 require of factory owners, and what effect did it have?",
   "a": "Permits to start or expand a factory, which made industry inefficient.",
   "d": [
-   "Permits to start or expand a factory, which made industry dependent on foreign aid.",
-   "Foreign partners to start or expand a factory, which made industry inefficient.",
-   "Foreign partners to start or expand a factory, which made industry dependent on foreign aid."
+   "Foreign partners to start or expand a factory, which made industry dependent on foreign technology.",
+   "A share of profits paid to the state, which made industry reluctant to expand.",
+   "Approval from each village council, which made industry slow to modernise."
   ]
  },
  "geo-region-continental-s1.56.1": {
-  "q": "What three changes did India make to licences, tariffs and foreign investment in 1991, and what could firms then do?",
+  "q": "What was India's approach to licences, tariffs and foreign investment in 1991, and what could firms then do?",
   "a": "Most licences were removed, tariffs were cut and India opened to foreign investment, so firms could grow and compete.",
   "d": [
-   "Most licences were kept, tariffs were raised and India opened to foreign investment, so firms could grow and compete.",
-   "Most licences were removed, tariffs were raised and India restricted foreign investment, so firms could grow and compete.",
-   "Most licences were kept, tariffs were cut and India restricted foreign investment, so firms could grow and compete."
+   "Most licences were kept, tariffs were cut and India opened to foreign investment, so firms could import cheaply but not expand freely.",
+   "Most licences were removed, tariffs were raised and India restricted foreign investment, so firms could expand but only for the home market.",
+   "Most licences were kept, tariffs were raised and India restricted foreign investment, so firms stayed protected from rivals."
   ]
  },
  "geo-region-continental-s1.57.0": {
-  "q": "When was the Make in India policy launched, and what was it meant to attract firms to do?",
+  "q": "When did India launch its flagship campaign to attract investment, and what did it want firms to do?",
   "a": "Launched in 2014 to attract firms to make goods in India.",
   "d": [
-   "Launched in 2014 to attract firms to export services from India.",
-   "Launched in 2005 to attract firms to make goods in India.",
+   "Launched in 2005 to attract firms to set up export zones in India.",
+   "Launched in 2020 to attract firms to move their regional headquarters to India.",
    "Launched in 2005 to attract firms to export services from India."
   ]
  },
@@ -147,7 +147,7 @@
   ]
  },
  "geo-region-continental-s1.57.2": {
-  "q": "When did Production-Linked Incentive schemes begin, what do they pay, and for which products?",
+  "q": "When did India's targeted incentive schemes for selected industries begin, what form do they take, and for which products?",
   "a": "From 2020, they pay subsidies per unit produced for electronics, cars and pharmaceuticals.",
   "d": [
    "From 2005, they pay subsidies per unit produced for jute, tea and cement.",
@@ -169,44 +169,44 @@
   "a": "A reason a factory is sited in one place; raw materials were decisive for India's oldest industries.",
   "d": [
    "A reason a factory is sited in one place; cheap labour was decisive for India's oldest industries.",
-   "A permit that lets a factory be sited in one place; raw materials were decisive for India's oldest industries.",
-   "A permit that lets a factory be sited in one place; cheap labour was decisive for India's oldest industries."
+   "A count of the factories sited in one place; cheap labour was decisive for India's oldest industries.",
+   "A count of the factories sited in one place; government incentives were decisive for India's oldest industries."
   ]
  },
  "geo-region-continental-s1.62.0": {
-  "q": "How has government policy changed where industry locates in India, in the licensing era and now?",
+  "q": "How has government policy shaped where industry locates in India, in the past and now?",
   "a": "Licensing shaped where firms could expand, and incentive schemes now steer firms to chosen sites.",
   "d": [
-   "Licensing shaped where firms could expand, and market forces alone now steer firms to chosen sites.",
-   "Import quotas shaped where firms could expand, and incentive schemes now steer firms to chosen sites.",
-   "Import quotas shaped where firms could expand, and market forces alone now steer firms to chosen sites."
+   "Licensing shaped where firms could expand, and natural resources alone now steer firms to the best sites.",
+   "Land-reform laws shaped where firms could expand, and incentive schemes now steer firms to chosen sites.",
+   "Land-reform laws shaped where firms could expand, and natural resources alone now steer firms to the best sites."
   ]
  },
  "geo-region-continental-s1.63.3": {
-  "q": "Which named manufacturing region includes Jamshedpur?",
+  "q": "Which named manufacturing region is based on the coal and iron ore of eastern India's uplands?",
   "a": "The Chota Nagpur and Damodar valley region, around Jamshedpur.",
   "d": [
-   "The Hooghly belt, around Kolkata in the east.",
-   "The Mumbai–Pune region, on the west coast.",
-   "The Ahmedabad–Vadodara region of Gujarat, in the west."
+   "The Hooghly belt and delta jute region, around Kolkata.",
+   "The Mumbai-Pune and Konkan coast region, around Mumbai.",
+   "The Ahmedabad-Vadodara and Gujarat plain region, around Ahmedabad."
   ]
  },
  "geo-region-continental-s1.64.4": {
   "q": "In India's electronics assembly, which firm assembles which product, and where?",
   "a": "Foxconn assembles Apple iPhones at Sriperumbudur, near Chennai.",
   "d": [
-   "Hyundai assembles Apple iPhones at Manesar, in Haryana.",
-   "Foxconn assembles Sony televisions at Manesar, in Haryana.",
-   "Hyundai assembles Sony televisions at Sriperumbudur, near Chennai."
+   "Samsung assembles Apple iPhones at Noida, in Uttar Pradesh.",
+   "Foxconn assembles Sony televisions at Noida, in Uttar Pradesh.",
+   "Samsung assembles Sony televisions at Sriperumbudur, near Chennai."
   ]
  },
  "geo-region-continental-s1.66.b": {
   "q": "Which sector now dominates the Indian economy, and which activities does it include?",
   "a": "Tertiary activities (services such as IT, tourism and transport) now dominate the Indian economy.",
   "d": [
-   "Tertiary activities (services such as IT, tourism and transport) dominated the Indian economy before 1991.",
    "Secondary activities (industries such as steel, cars and textiles) now dominate the Indian economy.",
-   "Secondary activities (industries such as steel, cars and textiles) dominated the Indian economy before 1991."
+   "Primary activities (farming, forestry and fishing) now dominate the Indian economy.",
+   "Secondary activities (industries such as cement, chemicals and shipbuilding) now dominate the Indian economy."
   ]
  },
  "geo-region-continental-s1.69.0": {

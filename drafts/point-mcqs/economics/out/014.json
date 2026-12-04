@@ -3,27 +3,27 @@
   "q": "What hidden economy effect can taxation have, and which kind of tax rate causes it?",
   "a": "High taxes can push activity out of the official system and into the hidden economy.",
   "d": [
-   "High taxes can pull activity into the official system and out of the hidden economy.",
-   "Low taxes can push activity out of the official system and into the hidden economy.",
-   "Low taxes can pull activity into the official system and out of the hidden economy."
+   "Generous tax credits can push activity out of the official system and into the hidden economy.",
+   "High taxes can push activity out of the official system and into the voluntary sector.",
+   "Generous tax credits can push activity out of the official system and into the voluntary sector."
   ]
  },
  "econ12-s4.5.2": {
   "q": "Why does a high tax rate not always raise more government revenue, and what does that show matters?",
   "a": "A high rate can cut the activity taxed, so the tax base matters.",
   "d": [
-   "A high rate can cut the activity taxed, so only the rate matters.",
-   "A high rate can raise the activity taxed, so the tax base matters.",
-   "A high rate can raise the activity taxed, so only the rate matters."
+   "A high rate can cut the activity taxed, so the level of tax credits matters.",
+   "A high rate can cut the activity taxed, so the speed of tax collection matters.",
+   "A high rate can cut the activity taxed, so the number of tax bands matters."
   ]
  },
  "econ12-s4.5.3": {
   "q": "What does broadening the tax base involve and achieve, and how does the SEC describe Ireland's base?",
   "a": "Fewer reliefs and exemptions spread the burden and may allow lower rates; the SEC describes Ireland's base as narrow.",
   "d": [
-   "Fewer reliefs and exemptions spread the burden and may force higher rates; the SEC describes Ireland's base as broad.",
-   "More reliefs and exemptions spread the burden and may allow lower rates; the SEC describes Ireland's base as broad.",
-   "More reliefs and exemptions spread the burden and may force higher rates; the SEC describes Ireland's base as narrow."
+   "Fewer reliefs and exemptions spread the burden and may allow lower rates; the SEC describes Ireland's base as broad.",
+   "Fewer reliefs and exemptions make revenue less stable and may allow lower rates; the SEC describes Ireland's base as narrow.",
+   "Fewer reliefs and exemptions make revenue less stable and may allow lower rates; the SEC describes Ireland's base as broad."
   ]
  },
  "econ12-s4.5.4": {
@@ -39,9 +39,9 @@
   "q": "How much does the size of the tax base matter compared with the rate, and what does this make governments do?",
   "a": "The tax base matters as much as the rate, so governments think hard about which taxes to rely on.",
   "d": [
-   "The tax base matters as much as the rate, so governments rely on whichever single tax has the highest rate.",
-   "The tax base matters less than the rate, so governments think hard about which taxes to rely on.",
-   "The tax base matters less than the rate, so governments rely on whichever single tax has the highest rate."
+   "The tax base matters less than the rate, so governments concentrate on adjusting rates rather than choosing taxes.",
+   "The tax base matters less than the rate, so governments spread revenue evenly across every available tax.",
+   "The tax base matters as much as the rate, so governments set the same rate on every tax they use."
   ]
  },
  "econ12-s4.6.0": {
@@ -54,39 +54,39 @@
   ]
  },
  "econ12-s4.6.1": {
-  "q": "What does the Lorenz curve plot on each axis, and what does a curve bowing further below the 45° line show?",
+  "q": "Which cumulative shares does the Lorenz curve plot, in 'vertical against horizontal' order, and what does a curve bowing further below the 45° line show?",
   "a": "Cumulative share of income against cumulative share of households, poorest to richest; the further it bows below the 45° line, the greater the inequality.",
   "d": [
-   "Cumulative share of households against cumulative share of income, poorest to richest; the further it bows below the 45° line, the greater the inequality.",
+   "Cumulative share of income against cumulative share of households, richest to poorest; the further it bows below the 45° line, the greater the inequality.",
    "Cumulative share of income against cumulative share of households, poorest to richest; the further it bows below the 45° line, the lower the inequality.",
-   "Cumulative share of households against cumulative share of income, poorest to richest; the further it bows below the 45° line, the lower the inequality."
+   "Cumulative share of income against cumulative share of households, richest to poorest; the further it bows below the 45° line, the lower the inequality."
   ]
  },
  "econ12-s4.6.2": {
-  "q": "How is the Gini coefficient measured, and what does a lower value show about a country?",
+  "q": "How is the Gini coefficient measured, and what does the size of the value show about a country?",
   "a": "The area between the line of equality and the Lorenz curve as a fraction of the area under the line of equality; a lower value means a more equal country.",
   "d": [
+   "The area under the Lorenz curve as a fraction of the area under the line of equality; a higher value means a more equal country.",
    "The area between the line of equality and the Lorenz curve as a fraction of the area under the Lorenz curve; a lower value means a more equal country.",
-   "The area between the line of equality and the Lorenz curve as a fraction of the area under the line of equality; a lower value means a more unequal country.",
-   "The area between the line of equality and the Lorenz curve as a fraction of the area under the Lorenz curve; a lower value means a more unequal country."
+   "The area between the line of equality and the Lorenz curve as a fraction of the total area of the diagram; a lower value means a more equal country."
   ]
  },
  "econ12-s4.6.3": {
   "q": "How do tax and transfers change inequality, and what do the sample Gini figures show?",
   "a": "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.40 to 0.30.",
   "d": [
-   "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.40 to 0.20.",
-   "Progressive taxes raise low incomes and transfers take more from the rich, so the Gini falls, in the sample from 0.40 to 0.30.",
-   "Progressive taxes raise low incomes and transfers take more from the rich, so the Gini falls, in the sample from 0.40 to 0.20."
+   "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.50 to 0.20.",
+   "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.35 to 0.25.",
+   "Progressive taxes take more from the rich and transfers raise low incomes, so the Gini falls, in the sample from 0.45 to 0.40."
   ]
  },
  "econ12-s4.6.4": {
   "q": "What can the Gini be compared before and after, and what are income share ratios?",
   "a": "Before and after tax and transfers; income share ratios compare the share of income of the top and bottom groups.",
   "d": [
-   "Before and after tax and transfers; income share ratios compare the average income with the median income.",
-   "Before and after inflation and interest; income share ratios compare the share of income of the top and bottom groups.",
-   "Before and after inflation and interest; income share ratios compare the average income with the median income."
+   "Before and after tax and transfers; income share ratios compare the share of wealth held by the top and bottom groups.",
+   "Between urban and rural households; income share ratios compare the share of income of men and women.",
+   "Between urban and rural households; income share ratios compare the share of wealth held by the top and bottom groups."
   ]
  },
  "econ12-s4.6.b": {
@@ -94,44 +94,44 @@
   "a": "Tax is judged partly by its effect on inequality; the Lorenz curve shows it in a diagram and the Gini coefficient in a number.",
   "d": [
    "Tax is judged partly by its effect on inequality; the Lorenz curve shows it in a number and the Gini coefficient in a diagram.",
-   "Tax is judged only by the revenue it raises; the Lorenz curve shows it in a diagram and the Gini coefficient in a number.",
-   "Tax is judged only by the revenue it raises; the Lorenz curve shows it in a number and the Gini coefficient in a diagram."
+   "Tax is judged partly by its effect on inequality; the Lorenz curve shows it in a table and the Gini coefficient in a diagram.",
+   "Tax is judged partly by its effect on inequality; the Lorenz curve and the Gini coefficient both show it in a diagram."
   ]
  },
  "econ12-s4.7.0": {
-  "q": "How does a progressive income tax work: what applies to higher bands and who gets tax credits?",
+  "q": "In Irish income tax, which bands take higher rates and who gets tax credits?",
   "a": "Higher rates on higher bands and tax credits for low earners.",
   "d": [
-   "Higher rates on higher bands and tax credits for high earners.",
-   "A flat rate on every band and tax credits for low earners.",
-   "A flat rate on every band and tax credits for high earners."
+   "Higher rates on lower bands and tax credits for low earners.",
+   "Higher rates on higher bands and tax credits for large companies.",
+   "Higher rates on lower bands and tax credits for large companies."
   ]
  },
  "econ12-s4.7.1": {
   "q": "How can a government cut the burden of regressive taxes on low incomes, and which goods does the SEC list as zero-rated?",
   "a": "Apply a lower or zero rate to necessities such as basic foods; the SEC lists milk and bread.",
   "d": [
-   "Apply a lower or zero rate to necessities such as basic foods; the SEC lists petrol and cigarettes.",
-   "Apply a lower or zero rate to luxuries such as designer goods; the SEC lists milk and bread.",
-   "Apply a lower or zero rate to luxuries such as designer goods; the SEC lists petrol and cigarettes."
+   "Apply a lower or zero rate to necessities such as basic foods; the SEC lists eggs and cheese.",
+   "Apply a lower or zero rate to necessities such as basic foods; the SEC lists rice and potatoes.",
+   "Apply a lower or zero rate to necessities such as basic foods; the SEC lists butter and tea."
   ]
  },
  "econ12-s4.7.2": {
   "q": "Which taxes target wealth and capital, and whom do they reach?",
   "a": "Capital gains, inheritance and property taxes, which reach those with assets.",
   "d": [
-   "Capital gains, inheritance and property taxes, which reach those on the lowest incomes.",
-   "VAT, excise duty and carbon taxes, which reach those with assets.",
-   "VAT, excise duty and carbon taxes, which reach those on the lowest incomes."
+   "Income tax, USC and PRSI, which reach those earning wages and salaries.",
+   "VAT, excise duty and carbon taxes, which reach those who spend on goods.",
+   "Corporation tax, payroll tax and employer PRSI, which reach those who employ staff."
   ]
  },
  "econ12-s4.7.3": {
   "q": "How can revenue be spent to help low-income households, and how do targeted supports compare with universal ones?",
   "a": "On transfers and public services such as welfare, health and education; targeted supports use less money and do more for equality.",
   "d": [
-   "On transfers and public services such as welfare, health and education; targeted supports use more money and do less for equality.",
-   "On transfers and public services such as defence, debt interest and foreign aid; targeted supports use less money and do more for equality.",
-   "On transfers and public services such as defence, debt interest and foreign aid; targeted supports use more money and do less for equality."
+   "On transfers and public services such as welfare, health and education; targeted supports use more money and do more for equality.",
+   "On transfers and public services such as welfare, health and education; targeted supports use less money but do less for equality.",
+   "On transfers and public services such as welfare, health and education; targeted supports use more money but do less for equality."
   ]
  },
  "econ12-s4.7.4": {
@@ -144,66 +144,66 @@
   ]
  },
  "econ12-s4.7.5": {
-  "q": "What limits the use of tax to narrow inequality: very high rates, indirect taxes, and the causes of inequality?",
+  "q": "What do the notes say about very high rates, indirect taxes, and taxes alone as tools against inequality?",
   "a": "Very high rates cut incentives and may push activity into the hidden economy; indirect taxes are hard to make progressive; taxes alone do not address causes such as education and skills.",
   "d": [
-   "Very high rates cut incentives and may push activity into the hidden economy; indirect taxes are easy to make progressive; taxes alone fully remove causes such as education and skills.",
-   "Very high rates boost incentives and may bring activity out of the hidden economy; indirect taxes are hard to make progressive; taxes alone fully remove causes such as education and skills.",
-   "Very high rates boost incentives and may bring activity out of the hidden economy; indirect taxes are easy to make progressive; taxes alone do not address causes such as education and skills."
+   "Very high rates cut incentives and may push activity into the hidden economy; indirect taxes are simple to make progressive; taxes alone are enough to address causes such as education and skills.",
+   "Very high rates raise incentives to work and may draw firms and the rich in from abroad; indirect taxes are hard to make progressive; taxes alone are enough to address causes such as education and skills.",
+   "Very high rates raise incentives to work and may draw firms and the rich in from abroad; indirect taxes are simple to make progressive; taxes alone do not address causes such as education and skills."
   ]
  },
  "econ12-s4.7.b": {
   "q": "What two things can a government use to narrow the gap between rich and poor, and how far can each tool go?",
   "a": "The design of taxes and the way it spends the revenue; each tool has a limit.",
   "d": [
-   "The design of taxes and the way it spends the revenue; each tool can fully close the gap.",
-   "The design of taxes and the way it borrows; each tool has a limit.",
-   "The design of taxes and the way it borrows; each tool can fully close the gap."
+   "The design of taxes and the way it spends the revenue; each tool works best when used on its own.",
+   "The design of taxes and the way it sets interest rates; each tool has a limit.",
+   "The design of taxes and the way it sets interest rates; each tool works best when used on its own."
   ]
  },
  "econ12-s4.8.0": {
   "q": "Which Irish taxes are progressive and which regressive, and which three taxes does revenue depend on?",
   "a": "Income tax is progressive and VAT is regressive; revenue depends on income tax, VAT and corporation tax.",
   "d": [
-   "Income tax is progressive and VAT is progressive; revenue depends on income tax, VAT and carbon tax.",
-   "Income tax is regressive and VAT is regressive; revenue depends on income tax, VAT and carbon tax.",
-   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and corporation tax."
+   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and corporation tax.",
+   "Income tax is progressive and VAT is regressive; revenue depends on income tax, VAT and capital gains tax.",
+   "Income tax is regressive and VAT is progressive; revenue depends on income tax, VAT and carbon tax."
   ]
  },
  "econ12-s4.8.1": {
   "q": "Who pays a very large share of Irish income tax and corporation tax, and what risk does this create?",
   "a": "A small number of employees and multinationals; revenue is concentrated and exposed to the decisions of a few firms.",
   "d": [
-   "A small number of employees and multinationals; revenue is spread widely and shielded from the decisions of any one firm.",
-   "Most small businesses and farmers; revenue is concentrated and exposed to the decisions of a few firms.",
-   "Most small businesses and farmers; revenue is spread widely and shielded from the decisions of any one firm."
+   "Large numbers of ordinary employees and small firms; revenue is sensitive to wage growth and rising inflation.",
+   "A small number of farmers and landlords; revenue is exposed to weather and swings in property prices.",
+   "A small number of banks and insurance firms; revenue is exposed to interest rates and financial crises."
   ]
  },
  "econ12-s4.8.3": {
   "q": "How can Ireland reduce its tax-mix risks: what to do with the base, which sources to use, and what are the benefits?",
   "a": "Broaden the tax base and use more stable sources, such as property and carbon taxes, for stability, sustainability, fairness and efficiency.",
   "d": [
-   "Broaden the tax base and use more stable sources, such as corporation and income taxes, for growth, simplicity, speed and efficiency.",
-   "Keep the tax base narrow and use more volatile sources, such as property and carbon taxes, for growth, simplicity, speed and efficiency.",
-   "Keep the tax base narrow and use more volatile sources, such as corporation and income taxes, for stability, sustainability, fairness and efficiency."
+   "Narrow the tax base and rely on a few large taxpayers, such as multinationals, for simplicity, speed, low cost and efficiency.",
+   "Cut the corporation tax rate and attract more multinationals, such as tech and pharma firms, for growth, jobs, investment and revenue.",
+   "Raise the top income tax rate and use more income-based sources, such as USC and PRSI, for fairness, simplicity, growth and efficiency."
   ]
  },
  "econ12-s4.8.4": {
   "q": "What trade-off does any tax change involve, and what does the judgement of it depend on?",
   "a": "A trade-off between equity (fairness), efficiency (incentives) and revenue; the judgement depends on aims and Ireland's reliance on FDI.",
   "d": [
-   "A trade-off between equity (incentives), efficiency (fairness) and revenue; the judgement depends on aims and Ireland's reliance on FDI.",
-   "A trade-off between equity (fairness), efficiency (incentives) and revenue; the judgement depends on aims and Ireland's reliance on tourism.",
-   "A trade-off between equity (incentives), efficiency (fairness) and revenue; the judgement depends on aims and Ireland's reliance on tourism."
+   "A trade-off between equity (fairness), simplicity (ease of use) and revenue; the judgement depends on aims and Ireland's reliance on FDI.",
+   "A trade-off between equity (fairness), efficiency (incentives) and revenue; the judgement depends on aims and Ireland's reliance on agriculture.",
+   "A trade-off between equity (fairness), simplicity (ease of use) and revenue; the judgement depends on aims and Ireland's reliance on agriculture."
   ]
  },
  "econ12-s4.8.b": {
   "q": "How is Ireland's tax system described, and what does a debate on the tax mix weigh?",
   "a": "Progressive in income tax but dependent on a few sources; the tax mix debate weighs fairness, efficiency and revenue.",
   "d": [
-   "Progressive in income tax but spread across many sources; the tax mix debate weighs inflation, employment and exports.",
-   "Regressive in income tax but dependent on a few sources; the tax mix debate weighs inflation, employment and exports.",
-   "Regressive in income tax but spread across many sources; the tax mix debate weighs fairness, efficiency and revenue."
+   "Progressive in income tax but dependent on a few sources; the tax mix debate weighs growth, employment and exports.",
+   "Regressive in income tax and spread across many sources; the tax mix debate weighs fairness, efficiency and revenue.",
+   "Regressive in income tax and spread across many sources; the tax mix debate weighs growth, employment and exports."
   ]
  }
 }

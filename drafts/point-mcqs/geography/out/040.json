@@ -30,45 +30,45 @@
   "q": "How is density calculated, and what happens to it when people are added to an area that does not grow?",
   "a": "Density is population divided by area, so it rises when people are added to an area that does not grow.",
   "d": [
-   "Density is population multiplied by area, so it rises when people are added to an area that does not grow.",
-   "Density is population divided by area, so it falls when people are added to an area that does not grow.",
-   "Density is population multiplied by area, so it falls when people are added to an area that does not grow."
+   "Density is area divided by population, so it falls when people are added to an area that does not grow.",
+   "Density is total births divided by area, so it rises when more births are added to an area that does not grow.",
+   "Density is population change divided by area, so it rises when more people are added to an area that does not grow."
   ]
  },
  "geo-population-migration-s1.15.0": {
   "q": "In DTM stage 1, what are the birth and death rates, and why is it called stationary?",
   "a": "Birth rate high, death rate high, little growth; 'stationary' means the population stays roughly the same size because births and deaths nearly cancel out.",
   "d": [
-   "Birth rate high, death rate high, little growth; 'stationary' means the population stays roughly the same size because migration in and out nearly cancels out.",
-   "Birth rate high, death rate low, little growth; 'stationary' means the population stays roughly the same size because births and deaths nearly cancel out.",
-   "Birth rate high, death rate low, little growth; 'stationary' means the population stays roughly the same size because migration in and out nearly cancels out."
+   "Birth rate low, death rate low, little growth; 'stationary' means the population stays roughly the same size because births and deaths nearly cancel out.",
+   "Birth rate high, death rate high, little growth; 'stationary' means the population does not move between regions because people rarely migrate.",
+   "Birth rate low, death rate low, little growth; 'stationary' means the population stays in the same places because few people migrate."
   ]
  },
  "geo-population-migration-s1.16.0": {
   "q": "In DTM stage 2, which rate falls most, and how fast does the population grow?",
   "a": "Birth rate high; death rate falling rapidly, and the death rate falls most in this stage; growth is rapid because many more people are born than die.",
   "d": [
-   "Birth rate high; death rate falling rapidly, and the death rate falls most in this stage; growth is slow because births and deaths nearly cancel out.",
-   "Death rate high; birth rate falling rapidly, and the birth rate falls most in this stage; growth is rapid because many more people are born than die.",
-   "Death rate high; birth rate falling rapidly, and the birth rate falls most in this stage; growth is slow because births and deaths nearly cancel out."
+   "Death rate low; birth rate falling rapidly, and the birth rate falls most in this stage; growth is slowing because the gap between births and deaths narrows.",
+   "Birth rate high; death rate high and steady, and neither rate falls much in this stage; growth is slow because births and deaths nearly cancel out.",
+   "Birth rate high; death rate rising rapidly, and the death rate rises most in this stage; growth is slowing because deaths catch up with births."
   ]
  },
  "geo-population-migration-s1.17.0": {
   "q": "What happens to the birth and death rates in DTM stage 3, and why does growth slow?",
   "a": "Birth rate falling; death rate low; growth slows because births are no longer far above deaths.",
   "d": [
-   "Birth rate falling; death rate low; growth slows because deaths rise to match births.",
-   "Death rate falling; birth rate low; growth slows because births are no longer far above deaths.",
-   "Death rate falling; birth rate low; growth slows because deaths rise to match births."
+   "Birth rate falling; death rate low; growth slows because more people emigrate.",
+   "Birth rate falling; death rate rising; growth slows because births are no longer far above deaths.",
+   "Birth rate high; death rate low; growth is very rapid because births are far above deaths."
   ]
  },
  "geo-population-migration-s1.18.0": {
   "q": "What are the birth rate, death rate and growth in DTM stage 4?",
   "a": "Birth rate low, death rate low, and little growth.",
   "d": [
-   "Birth rate low, death rate high, and rapid growth.",
-   "Birth rate high, death rate low, and rapid growth.",
-   "Birth rate high, death rate high, and little growth."
+   "Birth rate falling, death rate low, and slowing growth.",
+   "Birth rate high, death rate falling, and rapid growth.",
+   "Birth rate low, death rate rising, and population decline."
   ]
  },
  "geo-population-migration-s1.18.1": {
@@ -129,9 +129,9 @@
   "q": "Why does wide availability of contraception lower the birth rate?",
   "a": "Methods of preventing pregnancy are widely available, so couples can choose their family size.",
   "d": [
-   "Methods of preventing pregnancy are widely available, so governments can set their family size.",
-   "Methods of preventing disease are widely available, so couples can choose their family size.",
-   "Methods of preventing disease are widely available, so governments can set their family size."
+   "Methods of preventing pregnancy are widely available, so fewer infants die and parents need fewer children.",
+   "Methods of preventing pregnancy are widely available, so couples marry later.",
+   "Methods of preventing pregnancy are widely available, so more women gain paid work."
   ]
  },
  "geo-population-migration-s1.25.0": {
@@ -165,63 +165,63 @@
   "q": "How are the young dependency ratio and the old-age dependency ratio calculated?",
   "a": "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
   "d": [
-   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ total population × 100.",
-   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
-   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ total population × 100."
+   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 60 and over ÷ people aged 15-64 × 100.",
+   "Young: people aged 0-18 ÷ people aged 19-64 × 100. Old-age: people aged 65 and over ÷ people aged 19-64 × 100.",
+   "Young: people aged 0-14 ÷ people aged 15-59 × 100. Old-age: people aged 70 and over ÷ people aged 15-59 × 100."
   ]
  },
  "geo-population-migration-s1.29.1": {
   "q": "Why do rural areas often have a higher share of dependants than cities?",
   "a": "Young working adults migrate to cities for jobs and college, so rural areas are left with older people and sometimes children.",
   "d": [
-   "Young working adults migrate to cities for hospitals and pensions, so rural areas are left with older people and sometimes children.",
-   "Older people migrate to cities for jobs and college, so rural areas are left with young working adults and sometimes children.",
-   "Older people migrate to cities for hospitals and pensions, so rural areas are left with young working adults and sometimes children."
+   "Young working adults migrate to rural areas for cheaper housing, so cities are left with older people and sometimes children.",
+   "Children migrate to cities for jobs and college, so rural areas are left with older people and working adults.",
+   "Older people migrate to rural areas for cheaper housing, so rural areas gain more working adults and fewer children."
   ]
  },
  "geo-population-migration-s1.30.0": {
   "q": "What does an ageing population do to pension costs, and why?",
   "a": "Higher pension costs, because more people claim pensions for longer.",
   "d": [
-   "Higher pension costs, because pensions are claimed at a later age.",
-   "Lower pension costs, because more people claim pensions for longer.",
-   "Lower pension costs, because pensions are claimed at a later age."
+   "Higher pension costs, because the State pension age has been lowered.",
+   "Higher pension costs, because more people claim pensions who have never worked.",
+   "Higher pension costs, because more workers claim pensions while still employed."
   ]
  },
  "geo-population-migration-s1.30.1": {
   "q": "What does an ageing population do to demand for services, and why?",
   "a": "More demand for health care, nursing homes and carers, because older people need more care.",
   "d": [
-   "More demand for health care, nursing homes and carers, because older people earn lower wages.",
-   "More demand for schools, childcare and teachers, because older people need more care.",
-   "More demand for schools, childcare and teachers, because older people earn lower wages."
+   "More demand for adult education, retraining and careers advice, because older people must change jobs more often.",
+   "More demand for new housing estates, schools and roads, because older people tend to move to growing suburbs.",
+   "More demand for public transport, taxis and delivery drivers, because older people cannot afford cars."
   ]
  },
  "geo-population-migration-s1.30.2": {
   "q": "What happens to the tax base as the population ages, and why?",
   "a": "A smaller tax base (the pool of workers paying tax) from fewer workers.",
   "d": [
-   "A smaller tax base (the pool of people claiming benefits) from fewer workers.",
-   "A larger tax base (the pool of workers paying tax) from more older taxpayers.",
-   "A larger tax base (the pool of people claiming benefits) from more older taxpayers."
+   "A smaller tax base (the pool of workers paying tax) from lower tax rates.",
+   "A larger tax base (the pool of workers paying tax) from workers living longer.",
+   "A larger tax base (the pool of workers paying tax) from more older taxpayers."
   ]
  },
  "geo-population-migration-s1.30.b": {
   "q": "What happens when the old-age dependency ratio rises?",
   "a": "There are more people to support and fewer workers to pay for it.",
   "d": [
-   "There are fewer people to support and more workers to pay for it.",
-   "There are more people to support and more workers to pay for it.",
-   "There are fewer people to support and fewer workers to pay for it."
+   "There are more children to support and fewer workers to pay for it.",
+   "There are more people to support and fewer jobs to pay for it.",
+   "There are more people to support and lower wages to pay for it."
   ]
  },
  "geo-population-migration-s1.32.2": {
-  "q": "Which factor affects birth rates through ideas of a normal family size, and why?",
+  "q": "How do religion and culture affect birth rates?",
   "a": "Religion and culture, because beliefs and traditions shape ideas of a normal family size.",
   "d": [
-   "Religion and culture, because laws and taxes set the allowed family size.",
-   "Income and economic development, because beliefs and traditions shape ideas of a normal family size.",
-   "Income and economic development, because laws and taxes set the allowed family size."
+   "Religion and culture, because the State uses them to set a legal limit on children.",
+   "Religion and culture, because they decide how many women work outside the home.",
+   "Religion and culture, because they raise or lower infant mortality."
   ]
  }
 }

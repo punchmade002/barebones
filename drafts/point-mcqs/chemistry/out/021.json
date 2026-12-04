@@ -3,9 +3,9 @@
   "q": "What equilibrium does a fizzy drink in a closed bottle contain, and what happens once the bottle is opened?",
   "a": "CO₂(g) ⇌ CO₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat.",
   "d": [
-   "CO₂(g) ⇌ CO₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, more gas is absorbed and the drink stays fizzy.",
-   "CO₂(g) ⇌ CO₂(s) is at equilibrium, with gas above the drink and solid CO₂ in it; once opened, the gas escapes and the drink goes flat.",
-   "CO₂(g) ⇌ CO₂(s) is at equilibrium, with gas above the drink and solid CO₂ in it; once opened, more gas is absorbed and the drink stays fizzy."
+   "O₂(g) ⇌ O₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat.",
+   "N₂(g) ⇌ N₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat.",
+   "H₂(g) ⇌ H₂(aq) is at equilibrium, with gas above the drink and dissolved in it; once opened, the gas escapes and the drink goes flat."
   ]
  },
  "chem18-s1.2.b": {
@@ -18,12 +18,12 @@
   ]
  },
  "chem18-s1.3.0": {
-  "q": "At the start, when only reactants are present, what are the forward and reverse rates, and why?",
+  "q": "What are the forward and reverse rates at the very start, when the reactants are first mixed, and why?",
   "a": "The forward rate is high and the reverse rate is zero, because there are no products yet to react back.",
   "d": [
-   "The forward rate is high and the reverse rate is zero, because the reactants are still being mixed together.",
-   "The forward rate is low and the reverse rate is zero, because there are no products yet to react back.",
-   "The forward rate is low and the reverse rate is zero, because the reactants are still being mixed together."
+   "Both rates are high, because the reactants form products and the products re-form reactants at once.",
+   "Both rates are zero, because the reactants need time to start reacting together.",
+   "The forward rate is low and the reverse rate is zero, because the reactants are not yet concentrated enough."
   ]
  },
  "chem18-s1.3.1": {
@@ -49,35 +49,35 @@
   "a": "Both reach the same equilibrium mixture, because equilibrium can be approached from either direction.",
   "d": [
    "Each reaches a different equilibrium mixture, because the starting amounts of each substance differ.",
-   "Only the H₂ and I₂ start reaches equilibrium, because HI cannot break down again.",
-   "Neither reaches equilibrium, because both starts need a catalyst to react in a sealed flask."
+   "Both reach equilibrium, but the HI start ends with more HI, because it begins with HI already formed.",
+   "Both reach equilibrium, but the H₂ and I₂ start ends with more H₂ and I₂, because it begins with more reactant."
   ]
  },
  "chem18-s1.3.4": {
   "q": "On a concentration-time graph for N₂ + 3H₂ ⇌ 2NH₃ starting from N₂ and H₂, how do the curves behave, and why?",
   "a": "The reactant curves fall and the NH₃ curve rises from zero, each changing quickly at first because the reactants are most concentrated then.",
   "d": [
-   "The reactant curves fall and the NH₃ curve rises from zero, each changing slowly at first because the reactants are least concentrated then.",
-   "The reactant curves rise and the NH₃ curve falls to zero, each changing quickly at first because the reactants are most concentrated then.",
-   "The reactant curves rise and the NH₃ curve falls to zero, each changing slowly at first because the reactants are least concentrated then."
+   "The reactant curves fall and the NH₃ curve rises from zero, each changing slowly at first because the reaction needs time to start.",
+   "The reactant curves fall and the NH₃ curve rises from zero, each changing at a steady rate because the reactants are used up evenly.",
+   "The reactant curves fall and the NH₃ curve rises from zero, each changing fastest at the end because the products are most concentrated then."
   ]
  },
  "chem18-s1.3.6": {
-  "q": "On a rate-time graph for a reversible reaction, how do the forward-rate and reverse-rate curves behave?",
+  "q": "On a rate-time graph for a reversible reaction that starts with only reactants, how do the forward-rate and reverse-rate curves behave?",
   "a": "The forward-rate curve falls and the reverse-rate curve rises from zero until they meet, then continue as one horizontal line at equilibrium.",
   "d": [
    "The forward-rate curve falls and the reverse-rate curve rises from zero until they meet, then both drop to zero at equilibrium.",
-   "The forward-rate curve rises from zero and the reverse-rate curve falls until they meet, then continue as one horizontal line at equilibrium.",
-   "The forward-rate curve rises from zero and the reverse-rate curve falls until they meet, then both drop to zero at equilibrium."
+   "The forward-rate curve falls and the reverse-rate curve rises from zero until they meet, then both keep rising together at equilibrium.",
+   "The forward-rate curve falls and the reverse-rate curve rises from zero until they cross, then swap places and keep moving apart at equilibrium."
   ]
  },
  "chem18-s1.3.b": {
   "q": "Is equilibrium reached instantly, and how do the forward and reverse rates behave on the way there?",
   "a": "No: the two rates start far apart and move towards each other until they meet.",
   "d": [
-   "No: the two rates start far apart and move away from each other until the reactants run out.",
-   "No: the two rates start equal and move away from each other until the reactants run out.",
-   "No: the two rates start equal and stay equal while the reactants are used up."
+   "No: the two rates start equal and both fall steadily until they reach zero.",
+   "No: the two rates start at zero and both rise steadily until the reactants run out.",
+   "No: the two rates start far apart and the reverse rate rises until it overtakes the forward rate."
   ]
  },
  "chem18-s1.4.0": {
@@ -111,9 +111,9 @@
   "q": "What is the Kc expression for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
   "a": "Kc = [NH₃]² ÷ [N₂][H₂]³. The 3 in front of H₂ becomes the power 3.",
   "d": [
-   "Kc = [NH₃]² ÷ [N₂][H₂]. The 3 in front of H₂ is left out of the power.",
-   "Kc = [NH₃] ÷ [N₂][H₂]³. The 3 in front of H₂ becomes the power 3.",
-   "Kc = [NH₃] ÷ [N₂][H₂]. The 3 in front of H₂ is left out of the power."
+   "Kc = [N₂] × 3[H₂] ÷ [NH₃]². The 3 in front of H₂ becomes a multiplier.",
+   "Kc = [NH₃]² ÷ ([N₂] + 3[H₂]). The 3 in front of H₂ becomes a multiplier.",
+   "Kc = ([N₂] + [H₂]³) ÷ [NH₃]². The 3 in front of H₂ becomes the power 3."
   ]
  },
  "chem18-s1.4.4": {
@@ -130,17 +130,17 @@
   "a": "Kc = [PCl₃][Cl₂] ÷ [PCl₅].",
   "d": [
    "Kc = [PCl₅] ÷ [PCl₃][Cl₂].",
-   "Kc = [PCl₃][Cl₂] ÷ [PCl₅]².",
-   "Kc = [PCl₅]² ÷ [PCl₃][Cl₂]."
+   "Kc = ([PCl₃] + [Cl₂]) ÷ [PCl₅].",
+   "Kc = [PCl₅] ÷ ([PCl₃] + [Cl₂])."
   ]
  },
  "chem18-s1.4.6": {
   "q": "What is Kc for esterification, CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, and is water included?",
   "a": "Kc = [CH₃COOC₂H₅][H₂O] ÷ [CH₃COOH][C₂H₅OH]; water is included because it is a product, not the solvent.",
   "d": [
-   "Kc = [CH₃COOC₂H₅] ÷ [CH₃COOH][C₂H₅OH]; water is left out because it is the solvent, not a product.",
    "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅][H₂O]; water is included because it is a product, not the solvent.",
-   "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅]; water is left out because it is the solvent, not a product."
+   "Kc = [CH₃COOC₂H₅] ÷ [CH₃COOH][C₂H₅OH]; water is left out because it is the solvent in the mixture.",
+   "Kc = [CH₃COOH][C₂H₅OH] ÷ [CH₃COOC₂H₅]; water is left out because it is the solvent in the mixture."
   ]
  },
  "chem18-s1.4.7": {
@@ -148,8 +148,8 @@
   "a": "Kc = [FeSCN²⁺] ÷ [Fe³⁺][SCN⁻].",
   "d": [
    "Kc = [Fe³⁺][SCN⁻] ÷ [FeSCN²⁺].",
-   "Kc = [FeSCN²⁺] ÷ [Fe³⁺]²[SCN⁻].",
-   "Kc = [Fe³⁺][SCN⁻] ÷ [FeSCN²⁺]²."
+   "Kc = [FeSCN²⁺] ÷ ([Fe³⁺] + [SCN⁻]).",
+   "Kc = ([Fe³⁺] + [SCN⁻]) ÷ [FeSCN²⁺]."
   ]
  },
  "chem18-s1.4.b": {
@@ -157,8 +157,8 @@
   "a": "They always fit one fixed pattern, and that pattern is a number, the equilibrium constant Kc.",
   "d": [
    "They always fit one fixed pattern, and that pattern is a number, the rate constant k.",
-   "They depend on the starting amounts of each substance, and that variation is a number, the equilibrium constant Kc.",
-   "They depend on the starting amounts of each substance, and that variation is a number, the rate constant k."
+   "They always fit one fixed pattern, and that pattern is a number, the reaction quotient Q.",
+   "They always fit one fixed pattern, and that pattern is a number, the gas constant R."
   ]
  },
  "chem18-s1.5.0": {
@@ -167,52 +167,52 @@
   "d": [
    "Substitute mol for each concentration in the Kc expression and cancel.",
    "Substitute g L⁻¹ for each concentration in the Kc expression and cancel.",
-   "Substitute s⁻¹ for each concentration in the Kc expression and cancel."
+   "Substitute mol L⁻¹ s⁻¹ for each concentration in the Kc expression and cancel."
   ]
  },
  "chem18-s1.5.1": {
-  "q": "When does Kc have no units, as for H₂ + I₂ ⇌ 2HI or esterification?",
+  "q": "Under what condition does Kc have no units?",
   "a": "When the total of the powers is the same on top and bottom, the units cancel.",
   "d": [
-   "When the total of the powers is greater on top than on the bottom, the units cancel.",
-   "When the total of the powers is smaller on top than on the bottom, the units cancel.",
-   "When the same number of different formulas is on top and bottom, the units cancel."
+   "When the same number of different formulas is on top and bottom, the units cancel.",
+   "When the coefficients in the equation are all equal to one, the units cancel.",
+   "When the concentrations are measured at room temperature, the units cancel."
   ]
  },
  "chem18-s1.5.2": {
   "q": "What are the units of Kc for N₂ + 3H₂ ⇌ 2NH₃, and why?",
   "a": "L² mol⁻², because there are fewer powers on top than on the bottom.",
   "d": [
-   "L² mol⁻², because there are more powers on top than on the bottom.",
-   "mol² L⁻², because there are fewer powers on top than on the bottom.",
-   "mol² L⁻², because there are more powers on top than on the bottom."
+   "mol² L⁻², because there are more powers on top than on the bottom.",
+   "mol L⁻¹, because there are more powers on top than on the bottom.",
+   "no units, because there are equal powers on top and on the bottom."
   ]
  },
  "chem18-s1.5.3": {
   "q": "What are the units of Kc for PCl₅ ⇌ PCl₃ + Cl₂, and how do they come out?",
   "a": "mol L⁻¹, from (mol L⁻¹)² ÷ (mol L⁻¹).",
   "d": [
-   "mol L⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)².",
-   "L mol⁻¹, from (mol L⁻¹)² ÷ (mol L⁻¹).",
-   "L mol⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)²."
+   "L mol⁻¹, from (mol L⁻¹) ÷ (mol L⁻¹)².",
+   "no units, from (mol L⁻¹)² ÷ (mol L⁻¹)².",
+   "L² mol⁻², from (mol L⁻¹) ÷ (mol L⁻¹)³."
   ]
  },
  "chem18-s1.5.b": {
   "q": "Why does whether Kc has units depend on the reaction?",
   "a": "Kc is a ratio of concentrations, so it depends on how many concentrations are on top and on the bottom.",
   "d": [
-   "Kc is a ratio of concentrations, so it depends on the volume of the container in which the equilibrium forms.",
-   "Kc is a ratio of rates, so it depends on how many rates are on top and on the bottom.",
-   "Kc is a ratio of rates, so it depends on the volume of the container in which the equilibrium forms."
+   "Kc is a ratio of concentrations, so it depends on how many different substances are in the equation.",
+   "Kc is a ratio of concentrations, so it depends on whether the reaction is exothermic or endothermic.",
+   "Kc is a ratio of concentrations, so it depends on how fast the reaction reaches equilibrium."
   ]
  },
  "chem18-s1.6.0": {
   "q": "Which factor changes the value of Kc, and what must a value of Kc be quoted with?",
   "a": "Only temperature changes Kc, so a value of Kc must always be quoted with its temperature.",
   "d": [
-   "Only temperature changes Kc, so a value of Kc must always be quoted with its pressure.",
-   "Only concentration changes Kc, so a value of Kc must always be quoted with its temperature.",
-   "Only concentration changes Kc, so a value of Kc must always be quoted with its pressure."
+   "Only pressure changes Kc, so a value of Kc must always be quoted with its pressure.",
+   "Only concentration changes Kc, so a value of Kc must always be quoted with its concentrations.",
+   "Only a catalyst changes Kc, so a value of Kc must always be quoted with its catalyst."
   ]
  },
  "chem18-s1.6.1": {

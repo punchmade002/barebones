@@ -21,9 +21,9 @@
   "q": "How have the size and living arrangements of Irish households changed, and why?",
   "a": "Households are smaller and more people live alone, for example because families are smaller and people live longer.",
   "d": [
-   "Households are smaller and more people live alone, for example because people marry younger and life expectancy is falling.",
-   "Households are larger and fewer people live alone, for example because families are smaller and people live longer.",
-   "Households are larger and fewer people live alone, for example because people marry younger and life expectancy is falling."
+   "Households are larger and fewer people live alone, for example because families are larger and people marry younger.",
+   "Households are about the same size and about as many people live alone, for example because families are smaller but adult children stay at home longer.",
+   "Households are larger and fewer people live alone, for example because immigrants share homes and people marry younger."
   ]
  },
  "geo-population-migration-s1.45.1": {
@@ -57,9 +57,9 @@
   "q": "Is the thinly populated Sahel overpopulated or underpopulated, and why?",
   "a": "Overpopulated though thinly populated, because its fragile resources, drought and poverty cannot support its people.",
   "d": [
-   "Overpopulated though thinly populated, because its resources go unused when too few people are there to develop them.",
-   "Underpopulated as it is thinly populated, because its fragile resources, drought and poverty cannot support its people.",
-   "Underpopulated as it is thinly populated, because its resources go unused when too few people are there to develop them."
+   "Underpopulated as it is thinly populated, because its large area has plentiful resources that go unused.",
+   "Underpopulated though drought-prone, because its few people cannot develop its farmland and minerals.",
+   "Optimally populated as it is thinly populated, because its low density gives each person plenty of land."
   ]
  },
  "geo-population-migration-s2.0.6": {
@@ -75,18 +75,18 @@
   "q": "Which factors cut what the land of the Sahel can support?",
   "a": "Desertification, drought, overgrazing, fuelwood cutting and the shrinking of Lake Chad.",
   "d": [
-   "Desertification, drought, overgrazing, deep mining and the growth of Lake Chad.",
-   "Desertification, heavy flooding, overgrazing, fuelwood cutting and the growth of Lake Chad.",
-   "Desertification, heavy flooding, overgrazing, deep mining and the shrinking of Lake Chad."
+   "Desertification, drought, overgrazing, deep mining and the shrinking of Lake Chad.",
+   "Desertification, heavy flooding, overgrazing, fuelwood cutting and the shrinking of Lake Chad.",
+   "Desertification, drought, overuse of fertiliser, deep mining and rising sea levels at the coast."
   ]
  },
  "geo-population-migration-s2.2.1": {
   "q": "By how much has Lake Chad shrunk since the 1960s, and what caused it?",
   "a": "By about 90%, because of irrigation demand and drought.",
   "d": [
-   "By about 90%, because of overfishing and heavy flooding.",
    "By about 50%, because of irrigation demand and drought.",
-   "By about 50%, because of overfishing and heavy flooding."
+   "By about 90%, because of dam building and soil erosion.",
+   "By about 50%, because of dam building and soil erosion."
   ]
  },
  "geo-population-migration-s2.2.2": {
@@ -102,9 +102,9 @@
   "q": "What happens to the same population where its resources are not developed, are degraded or shrink?",
   "a": "It becomes too many, because the number its resources can support has fallen.",
   "d": [
-   "It becomes too few, because the number its resources can support has risen.",
-   "It reaches the optimum, because the number its resources can support has risen.",
-   "It keeps the same balance, because the number its resources can support has not changed."
+   "It becomes too many, because the number of people grows faster than its resources.",
+   "It becomes too few, because the number of workers it needs has fallen.",
+   "It stays in balance, because the number its resources can support is unaffected by their quality."
   ]
  },
  "geo-population-migration-s2.4.0": {
@@ -129,36 +129,36 @@
   "q": "Which social and cultural factors raise family size and so population growth against resources?",
   "a": "Religion and attitudes to contraception, the status and education of women, early marriage, preference for sons, children as farm labour and old-age security, and the prestige of large families.",
   "d": [
-   "Religion and attitudes to contraception, the status and education of women, early marriage, preference for daughters, children as farm labour and old-age security, and the prestige of small families.",
-   "Religion and attitudes to contraception, the status and education of women, late marriage, preference for sons, children as farm labour and old-age security, and the prestige of small families.",
-   "Religion and attitudes to contraception, the status and education of women, late marriage, preference for daughters, children as farm labour and old-age security, and the prestige of large families."
+   "Religion and attitudes to contraception, the status and education of women, arranged marriage, preference for sons, children as a source of tax credits and housing grants, and the prestige of large families.",
+   "Religion and attitudes to contraception, the status and education of women, early marriage, preference for sons, children as a source of tax credits and housing grants, and the prestige of large landholdings.",
+   "Religion and attitudes to contraception, the status and education of women, arranged marriage, preference for sons, children as farm labour and old-age security, and the prestige of large landholdings."
   ]
  },
  "geo-population-migration-s2.7.0": {
-  "q": "Why does the common early marriage of girls in Niger raise fertility?",
+  "q": "What effect does the common early marriage of girls in Niger have on women's childbearing?",
   "a": "Women start having children young and have more of them over their lives.",
   "d": [
-   "Women start having children young and have fewer of them over their lives.",
-   "Women start having children late and have more of them over their lives.",
-   "Women start having children late and have fewer of them over their lives."
+   "Women start having children young but have fewer of them over their lives.",
+   "Women start having children young and have the same number as women who marry late.",
+   "Women start having children young and have fewer of them because they spend more years in work."
   ]
  },
  "geo-population-migration-s2.7.1": {
   "q": "What effect does Niger's low female literacy have on women?",
   "a": "It limits women's choices and their use of family planning.",
   "d": [
-   "It limits women's choices but raises their use of family planning.",
-   "It widens women's choices but limits their use of family planning.",
-   "It widens women's choices and raises their use of family planning."
+   "It limits women's choices but has little effect on their use of family planning.",
+   "It limits women's choices but raises their use of family planning through radio campaigns.",
+   "It limits women's choices and so lowers the number of children they want."
   ]
  },
  "geo-population-migration-s2.7.2": {
   "q": "What cultural reason makes people in Niger want many children?",
   "a": "Large families carry prestige, so having many children raises a family's standing.",
   "d": [
-   "Small families carry prestige, so having few children raises a family's standing.",
-   "Large families carry stigma, so having many children lowers a family's standing.",
-   "Small families carry stigma, so having few children lowers a family's standing."
+   "Large families carry state grants, so having many children raises a family's income.",
+   "Large families carry political power, so having many children raises a family's vote in village decisions.",
+   "Large families carry safety, so having many children lowers a family's risk of conflict."
   ]
  },
  "geo-population-migration-s2.7.3": {
@@ -201,9 +201,9 @@
   "q": "Why do low-income countries have high birth rates?",
   "a": "Children are economic assets, infant mortality is high so parents have extra children, and there are no pensions, so children support parents in old age.",
   "d": [
-   "Children are economic assets, contraception is banned so parents have extra children, and there are no schools, so children care for parents in old age.",
-   "Children are status symbols, infant mortality is high so parents have extra children, and there are no schools, so children care for parents in old age.",
-   "Children are status symbols, contraception is banned so parents have extra children, and there are no pensions, so children support parents in old age."
+   "Children are economic assets, contraception is banned so parents have extra children, and there are no pensions, so children support parents in old age.",
+   "Children are status symbols, infant mortality is high so parents have extra children, and there is no free healthcare, so children pay for treatment in old age.",
+   "Children are status symbols, contraception is banned so parents have extra children, and there is no free healthcare, so children pay for treatment in old age."
   ]
  },
  "geo-population-migration-s2.10.2": {
@@ -219,9 +219,9 @@
   "q": "How did medical technology cause the 20th-century population explosion, and in which DTM stage?",
   "a": "Vaccines, antibiotics and clean water cut death rates far faster than birth rates fell, which is DTM stage 2.",
   "d": [
+   "Vaccines, antibiotics and clean water cut death rates far faster than birth rates fell, which is DTM stage 1.",
    "Vaccines, antibiotics and clean water cut death rates far faster than birth rates fell, which is DTM stage 3.",
-   "Vaccines, antibiotics and clean water cut birth rates far faster than death rates fell, which is DTM stage 2.",
-   "Vaccines, antibiotics and clean water cut birth rates far faster than death rates fell, which is DTM stage 3."
+   "Vaccines, antibiotics and clean water cut death rates far faster than birth rates fell, which is DTM stage 4."
   ]
  }
 }

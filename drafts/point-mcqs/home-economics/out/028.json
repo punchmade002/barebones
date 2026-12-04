@@ -4,8 +4,8 @@
   "a": "Polyunsaturated fatty acids that the body cannot manufacture, or cannot make in enough quantity, so they must be obtained from food.",
   "d": [
    "Saturated fatty acids that the body cannot manufacture, or cannot make in enough quantity, so they must be obtained from food.",
-   "Polyunsaturated fatty acids that the body makes from excess carbohydrate, or makes in large quantity, so they need not come from food.",
-   "Saturated fatty acids that the body makes from excess carbohydrate, or makes in large quantity, so they need not come from food."
+   "Polyunsaturated fatty acids that the body can make but breaks down quickly, so they must be topped up from food.",
+   "Saturated fatty acids that the body can make but breaks down quickly, so they must be topped up from food."
   ]
  },
  "hom-lipids-s1.3.1": {
@@ -21,18 +21,18 @@
   "q": "How do examiners treat arachidonic acid, and what does the body strictly form it from?",
   "a": "Examiners count it as essential, although strictly the body forms it only from linoleic acid, when enough linoleic acid is eaten.",
   "d": [
-   "Examiners count it as essential, although strictly the body forms it only from linolenic acid, when enough linolenic acid is eaten.",
-   "Examiners count it as essential, although strictly the body forms it only from linoleic acid, when enough protein is eaten.",
-   "Examiners count it as essential, although strictly the body forms it only from linolenic acid, when enough protein is eaten."
+   "Examiners count it as essential, although strictly the body forms it only from oleic acid, when enough oleic acid is eaten.",
+   "Examiners count it as non-essential, since strictly the body forms it only from linoleic acid, when enough linoleic acid is eaten.",
+   "Examiners count it as non-essential, since strictly the body forms it only from oleic acid, when enough oleic acid is eaten."
   ]
  },
  "hom-lipids-s1.3.4": {
   "q": "What does the body use essential fatty acids to make, and what do these compounds regulate?",
   "a": "Prostaglandins, hormone-like compounds that regulate blood clotting, blood pressure and inflammation.",
   "d": [
-   "Prostaglandins, hormone-like compounds that regulate bone growth, blood sugar and appetite.",
-   "Steroid hormones, hormone-like compounds that regulate blood clotting, blood pressure and inflammation.",
-   "Steroid hormones, hormone-like compounds that regulate bone growth, blood sugar and appetite."
+   "Bile salts, digestive compounds that regulate fat absorption, bile flow and gut movement.",
+   "Enzymes, protein catalysts that regulate fat digestion, protein digestion and carbohydrate breakdown.",
+   "Vitamins, organic compounds that regulate bone growth, vision and wound healing."
   ]
  },
  "hom-lipids-s1.3.b": {
@@ -40,8 +40,8 @@
   "a": "A few fatty acids cannot be made by the body; these essential ones are polyunsaturated and must come from food.",
   "d": [
    "A few fatty acids cannot be made by the body; these essential ones are saturated and must come from food.",
-   "A few fatty acids cannot be made by the body; these essential ones are polyunsaturated and must come from stored body fat.",
-   "A few fatty acids cannot be made by the body; these essential ones are saturated and must come from stored body fat."
+   "A few fatty acids cannot be made by the body; these essential ones are polyunsaturated and must come from animal fats.",
+   "A few fatty acids cannot be made by the body; these essential ones are saturated and must come from animal fats."
   ]
  },
  "hom-lipids-s1.4.1": {
@@ -75,18 +75,18 @@
   "q": "How are some eggs and milk enriched with omega-3, and which supplement is also accepted as a source?",
   "a": "By changing the diet of the hens or cows, and fish-oil supplements are also accepted.",
   "d": [
-   "By injecting the hens or cows with extra fish oil, and fish-oil supplements are also accepted.",
    "By changing the diet of the hens or cows, and evening primrose oil supplements are also accepted.",
-   "By injecting the hens or cows with extra fish oil, and evening primrose oil supplements are also accepted."
+   "By genetically modifying the hens or cows, and fish-oil supplements are also accepted.",
+   "By genetically modifying the hens or cows, and evening primrose oil supplements are also accepted."
   ]
  },
  "hom-lipids-s1.4.b": {
   "q": "What are omega-3 fatty acids, and why is it worth learning their food sources by name?",
   "a": "A family of essential polyunsaturated fats with several health benefits, found in a limited range of foods, so the sources should be learned by name.",
   "d": [
-   "A family of non-essential saturated fats with several health benefits, found in a limited range of foods, so the sources should be learned by name.",
-   "A family of non-essential polyunsaturated fats with several health benefits, found in most everyday foods, so the sources need not be learned by name.",
-   "A family of essential saturated fats with several health benefits, found in most everyday foods, so the sources need not be learned by name."
+   "A family of non-essential saturated fats with several health benefits, found mainly in processed foods, so the labels should be checked for them.",
+   "A family of non-essential polyunsaturated fats with several health benefits, found in most fruits and vegetables, so the sources are easy to find.",
+   "A family of essential saturated fats with several health benefits, found mainly in dairy foods, so milk should be chosen for them."
   ]
  },
  "hom-lipids-s1.5.0": {
@@ -102,18 +102,18 @@
   "q": "What does HDL do with cholesterol, and where does it take it?",
   "a": "It carries cholesterol away from the tissues to the liver, for removal from the body.",
   "d": [
-   "It carries cholesterol from the liver to the tissues, for removal from the body.",
-   "It carries cholesterol away from the tissues to the liver, for deposit on the artery walls.",
-   "It carries cholesterol from the liver to the tissues, for deposit on the artery walls."
+   "It carries cholesterol from the liver to the tissues, for use in building cell membranes.",
+   "It carries cholesterol from the liver to the fat cells, for storage as an energy reserve.",
+   "It carries cholesterol from the gut to the muscles, for use as a quick source of energy."
   ]
  },
  "hom-lipids-s1.5.3": {
   "q": "What do saturated fatty acids do to blood cholesterol, and which disease risk rises as a result?",
   "a": "They raise LDL cholesterol, increasing the risk of coronary heart disease (CHD).",
   "d": [
-   "They raise HDL cholesterol, increasing the risk of coronary heart disease (CHD).",
-   "They raise LDL cholesterol, increasing the risk of anaemia.",
-   "They raise HDL cholesterol, increasing the risk of anaemia."
+   "They raise HDL cholesterol, increasing the risk of osteoporosis.",
+   "They raise LDL cholesterol, increasing the risk of diverticular disease.",
+   "They raise HDL cholesterol, increasing the risk of kidney stones."
   ]
  },
  "hom-lipids-s1.5.4": {
@@ -138,9 +138,9 @@
   "q": "What does the type of fatty acid in the diet affect, and why does the balance of saturated, unsaturated and trans fats matter?",
   "a": "It affects the amount of cholesterol carried in the blood, so the balance of these fats matters for the heart.",
   "d": [
-   "It affects the amount of cholesterol carried in the blood, so the balance of these fats matters for digestion.",
-   "It affects the amount of energy absorbed from the gut, so the balance of these fats matters for the heart.",
-   "It affects the amount of energy absorbed from the gut, so the balance of these fats matters for digestion."
+   "It affects the amount of calcium carried in the blood, so the balance of these fats matters for the bones.",
+   "It affects the amount of iron absorbed from the gut, so the balance of these fats matters for anaemia.",
+   "It affects the amount of water lost in the urine, so the balance of these fats matters for the kidneys."
   ]
  },
  "hom-lipids-s5.0.1": {
@@ -156,18 +156,18 @@
   "q": "How does culture shape food choices?",
   "a": "The shared customs and traditions of a group decide which foods are normal, acceptable or celebratory, and some foods are linked with a country or festival.",
   "d": [
-   "The personal tastes of each individual decide which foods are normal, acceptable or celebratory, and some foods are linked with a country or festival.",
-   "The shared customs and traditions of a group decide which foods are normal, acceptable or celebratory, and some foods are linked with an income level or age.",
-   "The personal tastes of each individual decide which foods are normal, acceptable or celebratory, and some foods are linked with an income level or age."
+   "The shared customs and traditions of a group decide which foods are normal, acceptable or celebratory, and some foods are linked with a particular supermarket or brand.",
+   "The cooking skills of each household decide which foods are normal, acceptable or celebratory, and some foods are linked with a country or festival.",
+   "The cooking skills of each household decide which foods are normal, acceptable or celebratory, and some foods are linked with a particular supermarket or brand."
   ]
  },
  "hom-meal-planning-s1.0.1": {
   "q": "What spreads foods from one culture to another, and what is the result for what people eat?",
   "a": "Travel, television and immigration spread foods between cultures, so people often eat dishes that did not belong to their own country's tradition.",
   "d": [
-   "Travel, television and immigration spread foods between cultures, so people mostly keep to dishes that belong to their own country's tradition.",
-   "Religion, income and food labelling spread foods between cultures, so people often eat dishes that did not belong to their own country's tradition.",
-   "Religion, income and food labelling spread foods between cultures, so people mostly keep to dishes that belong to their own country's tradition."
+   "Travel, television and immigration spread foods between cultures, so traditional dishes go out of use within a generation.",
+   "Taxes, tariffs and farm quotas spread foods between cultures, so people often eat dishes that did not belong to their own country's tradition.",
+   "Taxes, tariffs and farm quotas spread foods between cultures, so traditional dishes go out of use within a generation."
   ]
  },
  "hom-meal-planning-s1.0.2": {
@@ -183,18 +183,18 @@
   "q": "Which habits make up eating patterns as a factor shaping what is bought and eaten?",
   "a": "The number and timing of meals, snacking, eating out and whether the family eats together.",
   "d": [
-   "The brand and price of foods, snacking, reading food labels and whether the family eats together.",
-   "The brand and price of foods, snacking, eating out and whether the family has a large garden.",
-   "The number and timing of meals, snacking, reading food labels and whether the family has a large garden."
+   "The number and timing of meals, reading food labels, growing vegetables at home and following a special diet.",
+   "The distance to the nearest supermarket, snacking, growing vegetables at home and following a special diet.",
+   "The distance to the nearest supermarket, reading food labels, eating out and following a special diet."
   ]
  },
  "hom-meal-planning-s1.0.4": {
   "q": "Why do irregular family routines change what is bought and cooked?",
   "a": "People who eat at different times tend to rely on quick foods rather than a shared cooked meal.",
   "d": [
-   "People who follow a vegetarian diet tend to rely on quick foods rather than a shared cooked meal.",
-   "People who eat at different times tend to rely on a shared cooked meal rather than quick foods.",
-   "People who follow a vegetarian diet tend to rely on a shared cooked meal rather than quick foods."
+   "People who eat at different times tend to cook separate fresh meals for each person rather than rely on quick foods.",
+   "People who live close to a large supermarket tend to rely on quick foods rather than a shared cooked meal.",
+   "People who live close to a large supermarket tend to cook separate fresh meals for each person rather than rely on quick foods."
   ]
  },
  "hom-meal-planning-s1.0.5": {
@@ -202,26 +202,26 @@
   "a": "Taste, smell, appearance, texture and temperature, and unfamiliar flavours are often refused at first.",
   "d": [
    "Taste, smell, appearance, texture and temperature, and unfamiliar flavours are usually accepted at once.",
-   "Taste, smell, appearance, price and packaging, and unfamiliar flavours are often refused at first.",
-   "Taste, smell, appearance, price and packaging, and unfamiliar flavours are usually accepted at once."
+   "Taste, smell, appearance, nutrient content and calorie count, and unfamiliar flavours are often refused at first.",
+   "Taste, smell, appearance, nutrient content and calorie count, and unfamiliar flavours are usually accepted at once."
   ]
  },
  "hom-meal-planning-s1.0.6": {
   "q": "Which early food exposure shapes preferences, and what do children who grow up on it often do later?",
   "a": "Early exposure to fatty, salty and sugary food shapes preferences, so children who grow up on these often keep choosing them.",
   "d": [
-   "Early exposure to fatty, salty and sugary food shapes preferences, so children who grow up on these usually lose the taste for them.",
-   "Early exposure to spicy and bitter food shapes preferences, so children who grow up on these often keep choosing them.",
-   "Early exposure to spicy and bitter food shapes preferences, so children who grow up on these usually lose the taste for them."
+   "Early exposure to fatty, salty and sugary food shapes preferences, so children who grow up on these tend to dislike them as adults.",
+   "Early exposure to fatty, salty and sugary food shapes preferences, so children who grow up on these soon refuse most other foods.",
+   "Early exposure to fatty, salty and sugary food shapes preferences, so children who grow up on these mostly choose them at parties."
   ]
  },
  "hom-meal-planning-s1.0.b": {
   "q": "What produces a food choice, and how can each influence be handled in an answer?",
   "a": "A food choice results from several pressures acting together, and each can be named and explained on its own, with an example.",
   "d": [
-   "A food choice results from one main pressure acting alone, and that pressure can be named and explained on its own, with an example.",
-   "A food choice results from several pressures acting together, and they can only be named briefly, without any example.",
-   "A food choice results from one main pressure acting alone, and that pressure can only be named briefly, without any example."
+   "A food choice results from several pressures acting together, and each should be named briefly in a list, with no explanation or example.",
+   "A food choice results from several pressures acting one at a time, and each can be named and explained on its own, with an example.",
+   "A food choice results from several pressures acting one at a time, and each should be named briefly in a list, with no explanation or example."
   ]
  }
 }

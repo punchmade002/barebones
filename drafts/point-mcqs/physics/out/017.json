@@ -12,17 +12,17 @@
   "q": "Why is nichrome used for heating elements, in terms of its resistivity and the wire's resistance?",
   "a": "Its resistivity is high, so a wire of reasonable length has a large resistance.",
   "d": [
-   "Its resistivity is high, so a wire of reasonable length carries a large current.",
-   "Its resistivity is low, so a wire of reasonable length has a large resistance.",
-   "Its resistivity is low, so a wire of reasonable length carries a large current."
+   "Its resistivity is low, so a wire of reasonable length loses little energy as heat.",
+   "Its resistivity is low, so a wire of reasonable length has a small resistance and a large current flows.",
+   "Its resistivity is about the same as copper's, so a wire of reasonable length has a similar resistance."
   ]
  },
  "phy19-s2.8.2": {
   "q": "Which wire gives a large resistance from a metal, in terms of length, thickness and resistivity?",
   "a": "Use a long, thin wire of high-resistivity material.",
   "d": [
-   "Use a long, thick wire of low-resistivity material.",
-   "Use a short, thin wire of low-resistivity material.",
+   "Use a short, thin wire of high-resistivity material.",
+   "Use a long, thick wire of high-resistivity material.",
    "Use a short, thick wire of high-resistivity material."
   ]
  },
@@ -30,18 +30,18 @@
   "q": "What kind of wire carries current with little loss: its length, thickness and material's resistivity?",
   "a": "Use a short, thick wire of low-resistivity material.",
   "d": [
-   "Use a short, thin wire of high-resistivity material.",
-   "Use a long, thick wire of high-resistivity material.",
-   "Use a long, thin wire of low-resistivity material."
+   "Use a long, thin wire of low-resistivity material.",
+   "Use a long, thick wire of low-resistivity material.",
+   "Use a short, thin wire of low-resistivity material."
   ]
  },
  "phy19-s2.8.b": {
   "q": "How do resistivities compare between different materials, and what do engineers choose to suit the job?",
   "a": "They differ greatly between materials, so engineers choose a material and shape to suit the job.",
   "d": [
-   "They differ greatly between materials, so engineers choose a shape and temperature to suit the job.",
-   "They differ little between materials, so engineers choose a material and shape to suit the job.",
-   "They differ little between materials, so engineers choose a shape and temperature to suit the job."
+   "They are almost the same for every metal, so engineers choose the length and area to suit the job.",
+   "They differ greatly between pieces of the same material, so engineers choose the length and temperature to suit the job.",
+   "They differ greatly between materials, so engineers choose a material and a voltage to suit the job."
   ]
  },
  "phy19-s2.9.0": {
@@ -49,44 +49,44 @@
   "a": "The resistance increases as the temperature increases.",
   "d": [
    "The resistance decreases as the temperature increases.",
-   "The resistance is unchanged as the temperature increases.",
-   "The resistance falls then rises as the temperature increases."
+   "The resistance falls then rises as the temperature increases.",
+   "The resistance increases in direct proportion to the temperature in °C."
   ]
  },
  "phy19-s2.9.2": {
   "q": "What does a graph of R against θ in °C look like for a metal over a modest range?",
   "a": "A straight line with a positive gradient, whose R-axis intercept is the resistance at 0 °C.",
   "d": [
-   "A straight line with a negative gradient, whose R-axis intercept is the resistance at 100 °C.",
-   "A curved line with a positive gradient, whose R-axis intercept is the resistance at 100 °C.",
-   "A curved line with a negative gradient, whose R-axis intercept is the resistance at 0 °C."
+   "A straight line with a positive gradient, whose R-axis intercept is the resistance at 0 K.",
+   "A curved line with a positive gradient, whose R-axis intercept is the resistance at 0 °C.",
+   "A curved line with a positive gradient, whose R-axis intercept is the resistance at 0 K."
   ]
  },
  "phy19-s2.9.4": {
   "q": "What does the gradient of the R against θ graph represent, and what is its unit?",
   "a": "The rate of change of resistance with temperature, in Ω °C⁻¹.",
   "d": [
-   "The rate of change of resistance with temperature, in Ω °C.",
-   "The resistance at 0 °C, in Ω °C⁻¹.",
-   "The resistance at 0 °C, in Ω °C."
+   "The ratio of resistance to temperature, R/θ, in Ω °C⁻¹.",
+   "The rate of change of temperature with resistance, in °C Ω⁻¹.",
+   "The resistivity of the metal wire at a given temperature, in Ω m."
   ]
  },
  "phy19-s2.9.5": {
   "q": "How do you read R at 0 °C from the R against θ graph, and how far may you extend the line and how do you describe it?",
   "a": "Read R at 0 °C from the intercept, and extend the line only a little beyond the data, saying it is an estimate.",
   "d": [
-   "Read R at 0 °C from the intercept, and extend the line well beyond the data, saying it is exact.",
-   "Read R at 0 °C from the gradient, and extend the line only a little beyond the data, saying it is an estimate.",
-   "Read R at 0 °C from the gradient, and extend the line well beyond the data, saying it is exact."
+   "Read R at 0 °C from the intercept, and extend the line well beyond the data, saying it is reliable.",
+   "Read R at 0 °C where the line meets the θ axis, and extend the line only a little beyond the data, saying it is an estimate.",
+   "Read R at 0 °C where the line meets the θ axis, and extend the line well beyond the data, saying it is reliable."
   ]
  },
  "phy19-s2.9.7": {
   "q": "How is the R against θ diagram drawn, and what does the triangle on the line mark?",
   "a": "A straight line sloping up from a positive intercept on the R axis, with a triangle marking the gradient ΔR/Δθ.",
   "d": [
-   "A straight line sloping down from a positive intercept on the R axis, with a triangle marking the gradient Δθ/ΔR.",
-   "A straight line sloping up from the origin of the axes, with a triangle marking the gradient Δθ/ΔR.",
-   "A straight line sloping down from the origin of the axes, with a triangle marking the gradient ΔR/Δθ."
+   "A straight line sloping up from a positive intercept on the R axis, with a triangle marking the ratio R/θ.",
+   "A straight line sloping up from the origin of the axes, with a triangle marking the gradient ΔR/Δθ.",
+   "A straight line sloping up from the origin of the axes, with a triangle marking the ratio R/θ."
   ]
  },
  "phy19-s2.9.b": {
@@ -94,16 +94,16 @@
   "a": "It changes as the wire warms, so Ohm's law needs a constant temperature.",
   "d": [
    "It changes as the wire warms, so Ohm's law needs a constant current.",
-   "It stays fixed as the wire warms, so Ohm's law needs a constant temperature.",
-   "It stays fixed as the wire warms, so Ohm's law needs a constant current."
+   "It changes as the wire warms, so Ohm's law needs a constant p.d.",
+   "It changes as the wire warms, so Ohm's law needs a constant power."
   ]
  },
  "phy19-s2.10.0": {
   "q": "What question does the resistance and temperature investigation set out to answer?",
   "a": "How does the resistance of a metallic conductor change as its temperature changes?",
   "d": [
-   "How does the resistance of a metallic conductor change as its length changes?",
-   "How does the resistance of a metallic conductor change as its current changes?",
+   "How does the resistance of a semiconductor change as its temperature changes?",
+   "How does the current in a metallic conductor change as its temperature changes?",
    "How does the temperature of a metallic conductor change as its resistance changes?"
   ]
  },
@@ -111,54 +111,54 @@
   "q": "In the resistance and temperature investigation, what wire coil, resistance meter and fixed-temperature reference does the apparatus include?",
   "a": "An insulated metal wire coil, an ohmmeter, and ice for a 0 °C reading.",
   "d": [
-   "An insulated metal wire coil, a voltmeter, and boiling water for a 100 °C reading.",
-   "A bare metal wire coil, an ohmmeter, and boiling water for a 100 °C reading.",
-   "A bare metal wire coil, a voltmeter, and ice for a 0 °C reading."
+   "A bare metal wire coil, an ohmmeter, and ice for a 0 °C reading.",
+   "An insulated metal wire coil, an ohmmeter, and boiling water for a 100 °C reading.",
+   "A bare metal wire coil, an ohmmeter, and boiling water for a 100 °C reading."
   ]
  },
  "phy19-s2.10.2": {
   "q": "In the resistance and temperature investigation, which are the independent and dependent variables?",
   "a": "Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.",
   "d": [
-   "Independent variable: the temperature θ, set by the bath. Dependent variable: the current I.",
-   "Independent variable: the length L, set by the coil. Dependent variable: the resistance R.",
-   "Independent variable: the length L, set by the coil. Dependent variable: the current I."
+   "Independent variable: the resistance R, read from the ohmmeter. Dependent variable: the temperature θ.",
+   "Independent variable: the time t, set by the heat source. Dependent variable: the resistance R.",
+   "Independent variable: the temperature θ, set by the bath. Dependent variable: the resistivity ρ."
   ]
  },
  "phy19-s2.10.3": {
   "q": "Which variables are kept controlled in the resistance and temperature investigation?",
   "a": "The wire (its length, area and material) and the same ohmmeter and range.",
   "d": [
-   "The wire (its length, area and material) and the same heat source and setting.",
-   "The wire (its length, area and current) and the same ohmmeter and range.",
-   "The wire (its length, area and current) and the same heat source and setting."
+   "The wire (its length, area and material) and the same bath temperature each time.",
+   "The wire (its length, area and material) and the same resistance each time.",
+   "The wire's temperature and resistance, and the same ohmmeter and range."
   ]
  },
  "phy19-s2.10.4": {
-  "q": "What is the alternative way to measure R in this investigation, and why must the current be small?",
+  "q": "What is the alternative way to measure R in this investigation, and how is the current chosen?",
   "a": "An ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil.",
   "d": [
-   "An ammeter and voltmeter with R = V/I, using a large current to heat the coil evenly.",
    "An ammeter and voltmeter with R = I/V, using a small current to avoid heating the coil.",
-   "An ammeter and voltmeter with R = I/V, using a large current to heat the coil evenly."
+   "An ammeter and voltmeter with R = V/I, using a large current to give a clearer reading.",
+   "An ammeter and voltmeter with R = I/V, using a large current to give a clearer reading."
   ]
  },
  "phy19-s2.10.5": {
   "q": "In the apparatus diagram, where are the coil and thermometer, and where do the coil's leads go?",
   "a": "The coil and thermometer both in the water, with leads from the coil's two ends to an ohmmeter outside.",
   "d": [
-   "The coil and thermometer both in the water, with leads from the coil's two ends to a power supply outside.",
-   "The coil in the water and the thermometer in the air, with leads from the coil's two ends to an ohmmeter outside.",
-   "The coil in the water and the thermometer in the air, with leads from the coil's two ends to a power supply outside."
+   "The coil in the water and the thermometer against the outside of the beaker, with leads from the coil's two ends to an ohmmeter outside.",
+   "The coil and thermometer both in the water, with a lead from one end of the coil to an ohmmeter outside.",
+   "The coil in the water and the thermometer against the outside of the beaker, with a lead from one end of the coil to an ohmmeter outside."
   ]
  },
  "phy19-s2.10.b": {
   "q": "What is the aim of the resistance and temperature investigation, and what does the water bath let you do?",
   "a": "To find how a metal conductor's resistance changes with temperature; a water bath lets you change the temperature slowly.",
   "d": [
-   "To find how a metal conductor's resistance changes with temperature; a water bath lets you change the temperature quickly.",
-   "To find how a metal conductor's resistance changes with length; a water bath lets you change the temperature slowly.",
-   "To find how a metal conductor's resistance changes with length; a water bath lets you change the temperature quickly."
+   "To find how a metal conductor's resistance changes with temperature; a water bath lets you change the temperature at once.",
+   "To find how a metal conductor's resistivity changes with temperature; a water bath lets you change the temperature slowly.",
+   "To find how a metal conductor's resistivity changes with temperature; a water bath lets you change the temperature at once."
   ]
  },
  "phy19-s2.11.0": {
@@ -166,26 +166,26 @@
   "a": "Connect the coil to the ohmmeter, put it and the thermometer in the water, then read R and θ starting at 0 °C using ice and water.",
   "d": [
    "Connect the coil to the ohmmeter, put it and the thermometer in the water, then read R and θ starting at 100 °C using boiling water.",
-   "Connect the coil to a power supply, put it and the thermometer in the water, then read R and θ starting at 0 °C using ice and water.",
-   "Connect the coil to a power supply, put it and the thermometer in the water, then read R and θ starting at 100 °C using boiling water."
+   "Connect the coil to the ohmmeter, put it and the thermometer in the water, then read R and θ starting at room temperature using tap water.",
+   "Connect the coil to the ohmmeter, put it and the thermometer in the water, then read R and θ starting at −10 °C using a salt and ice mixture."
   ]
  },
  "phy19-s2.11.3": {
   "q": "What safety steps are given for the hot bath and the electrical coil in the resistance and temperature investigation?",
   "a": "Wear goggles and keep leads clear of the heat source; insulate the coil and use a low voltage.",
   "d": [
-   "Wear goggles and keep leads clear of the heat source; leave the coil bare and use a high voltage.",
-   "Wear goggles and rest leads on the heat source; insulate the coil and use a low voltage.",
-   "Wear goggles and rest leads on the heat source; leave the coil bare and use a high voltage."
+   "Wear goggles and tape leads to the hot beaker; insulate the coil and use a low voltage.",
+   "Wear goggles and keep leads clear of the heat source; leave the coil bare for faster heating and use a low voltage.",
+   "Wear goggles and tape leads to the hot beaker; leave the coil bare for faster heating and use a low voltage."
   ]
  },
  "phy19-s2.11.b": {
   "q": "At what temperature do the readings start, and what must be true of the coil and water for each reading?",
   "a": "They run from 0 °C upwards, with the coil and the water at the same temperature for each reading.",
   "d": [
-   "They run from 0 °C upwards, with the water and the room at the same temperature for each reading.",
-   "They run from 100 °C downwards, with the coil and the water at the same temperature for each reading.",
-   "They run from 100 °C downwards, with the water and the room at the same temperature for each reading."
+   "They run from room temperature upwards, with the coil and the water at the same temperature for each reading.",
+   "They run from 0 °C upwards, with the water a few degrees hotter than the coil for each reading.",
+   "They run from room temperature upwards, with the water a few degrees hotter than the coil for each reading."
   ]
  },
  "phy19-s2.12.0": {
@@ -193,12 +193,12 @@
   "a": "Plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.",
   "d": [
    "Plot R against θ, join each pair of points and decide whether the relationship is a straight line.",
-   "Plot R against 1/θ, draw the best-fit line and decide whether the relationship is a straight line.",
-   "Plot R against 1/θ, join each pair of points and decide whether the relationship is a straight line."
+   "Plot R against θ, draw the best-fit line and decide whether the line passes through the origin.",
+   "Plot R against θ, join each pair of points and decide whether the line passes through the origin."
   ]
  },
  "phy19-s2.12.1": {
-  "q": "Which points do you use to find the gradient from the best-fit line, and in what unit do you give it?",
+  "q": "From the best-fit line of R against θ, which points do you use to find the gradient, and in what unit do you give it?",
   "a": "Use two points far apart on the line, not table points that are off the line, and give it in Ω °C⁻¹.",
   "d": [
    "Use two points far apart on the line, not table points that are off the line, and give it in °C Ω⁻¹.",
@@ -207,21 +207,21 @@
   ]
  },
  "phy19-s2.12.b": {
-  "q": "With a table of readings, what do you plot, what do you find from it, and where do you read values?",
+  "q": "With a table of θ and R readings for a metal, what do you do to find the gradient and read values?",
   "a": "Plot the graph, find the gradient and read values from the line.",
   "d": [
-   "Plot the graph, find the area under the line and read values from the table.",
-   "Draw a bar chart, find the gradient and read values from the table.",
-   "Draw a bar chart, find the area under the line and read values from the line."
+   "Plot the graph, find the gradient and read values from the table.",
+   "Plot the graph, divide mean R by mean θ and read values from the line.",
+   "Plot the graph, divide mean R by mean θ and read values from the table."
   ]
  },
  "phy19-s3.0.0": {
   "q": "How are components connected in a series circuit, and how many routes does the charge have?",
   "a": "One after another in a single path, so there is only one route for the charge.",
   "d": [
-   "One after another in a single path, so there is a separate route through each component.",
-   "Side by side in separate branches, so there is only one route for the charge.",
-   "Side by side in separate branches, so there is a separate route through each component."
+   "Side by side in separate branches, so there is a choice of routes for the charge.",
+   "In a closed loop with a branch around each component, so the charge may bypass any one component.",
+   "Joined in pairs, with each pair side by side, so the charge has two routes through the circuit."
   ]
  }
 }

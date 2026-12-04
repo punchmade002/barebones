@@ -39,9 +39,9 @@
   "q": "With demand and supply written as equations, how do you find the equilibrium price and quantity in each case?",
   "a": "Set Qd equal to Qs and solve for P, then put P back in either equation to find Q.",
   "d": [
-   "Set Qd equal to Qs and solve for P, then divide P by Qd to find Q.",
-   "Add Qd and Qs together and solve for P, then put P back in either equation to find Q.",
-   "Add Qd and Qs together and solve for P, then divide P by Qd to find Q."
+   "Set Qd equal to zero and solve for P, then put P back in the supply equation to find Q.",
+   "Set Qs equal to zero and solve for P, then put P back in the demand equation to find Q.",
+   "Set the slopes of Qd and Qs equal and solve for P, then put P back in either equation to find Q."
   ]
  },
  "econ4-s2.4.b": {
@@ -57,9 +57,9 @@
   "q": "When demand and supply both shift at the same time, what can be predicted for certain about price and quantity?",
   "a": "One of price and quantity can be predicted for certain, but the other depends on which shift is bigger.",
   "d": [
-   "One of price and quantity can be predicted for certain, but the other depends on which shift comes first.",
-   "Both price and quantity can be predicted for certain, but their size depends on which shift is bigger.",
-   "Both price and quantity can be predicted for certain, but their size depends on which shift comes first."
+   "Both price and quantity can be predicted for certain, because the larger shift decides each.",
+   "Neither price nor quantity can be predicted for certain, because it depends on which shift is bigger.",
+   "Only quantity can be predicted for certain, and price depends on which shift is bigger."
   ]
  },
  "econ4-s2.6.0": {
@@ -84,9 +84,9 @@
   "q": "Which bodies publish Irish data on prices and consumers, on credit and housing finance, and on energy?",
   "a": "The CSO for prices and consumers, the Central Bank of Ireland for credit and housing finance, and SEAI for energy.",
   "d": [
-   "The Central Bank of Ireland for prices and consumers, SEAI for credit and housing finance, and the ESRI for energy.",
-   "SEAI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy.",
-   "The ESRI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy."
+   "The ESRI for prices and consumers, the Department of Finance for credit and housing finance, and EirGrid for energy.",
+   "The CCPC for prices and consumers, the NTMA for credit and housing finance, and the CRU for energy.",
+   "Revenue for prices and consumers, the Housing Agency for credit and housing finance, and the EPA for energy."
   ]
  },
  "econ4-s2.6.3": {
@@ -99,12 +99,12 @@
   ]
  },
  "econ4-s2.7.0": {
-  "q": "How do automation and better production methods affect cost per unit, and what happens in the market?",
+  "q": "What happens to cost per unit and to the market when automation and better production methods are adopted?",
   "a": "They lower the cost per unit and shift supply right, so price falls and quantity rises.",
   "d": [
    "They lower the cost per unit and shift demand right, so price and quantity both rise.",
    "They raise the cost per unit and shift supply left, so price rises and quantity falls.",
-   "They raise the cost per unit and shift demand left, so price and quantity both fall."
+   "They leave the cost per unit unchanged and shift demand right, so price and quantity both rise."
   ]
  },
  "econ4-s2.7.1": {
@@ -117,21 +117,21 @@
   ]
  },
  "econ4-s2.7.2": {
-  "q": "How does price transparency in e-commerce affect competition and prices, and what do consumers gain?",
+  "q": "How does easy price comparison in e-commerce affect competition and prices, and what is the effect on consumers?",
   "a": "Markets become more competitive and prices closer together, and consumers gain wider choice and lower search costs.",
   "d": [
-   "Markets become more competitive and prices closer together, but consumers face wider choice and higher search costs.",
-   "Markets become less competitive and prices further apart, and consumers gain wider choice and lower search costs.",
-   "Markets become less competitive and prices further apart, but consumers face wider choice and higher search costs."
+   "Markets become more competitive and prices closer together, and consumers gain lower prices and a narrower choice.",
+   "Markets become less competitive and prices further apart, and consumers gain a narrower choice and higher search costs.",
+   "Markets become more competitive and prices closer together, and consumers gain wider choice and greater data privacy."
   ]
  },
  "econ4-s2.7.3": {
   "q": "What are network effects in platform markets, and what can they lead to?",
   "a": "The platform is more valuable as more people use it, which can lead to a few dominant firms.",
   "d": [
-   "The platform is more valuable as more people use it, which can lead to many small competing firms.",
-   "The platform is more valuable as its fees fall, which can lead to a few dominant firms.",
-   "The platform is more valuable as its fees fall, which can lead to many small competing firms."
+   "The platform is more valuable as more firms copy it, which can lead to more firms entering the market.",
+   "The platform is more valuable as it adds more features, which can lead to a few dominant firms.",
+   "The platform is more valuable as it becomes cheaper to run, which can lead to firms charging lower fees."
   ]
  },
  "econ4-s2.8.0": {
@@ -147,54 +147,54 @@
   "q": "What do consumers gain from new technology, and what do firms that adopt it gain?",
   "a": "Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.",
   "d": [
-   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from fewer competitors.",
-   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from lower costs.",
-   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from fewer competitors."
+   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from higher prices.",
+   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from fewer regulations.",
+   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from a bigger workforce."
   ]
  },
  "econ4-s2.8.2": {
   "q": "Which groups can lose out when a new technology spreads through a market?",
   "a": "Workers whose skills are replaced, and small firms without the capital to adopt, can lose.",
   "d": [
-   "Workers whose skills are replaced, and firms that adopt it for lower costs, can lose.",
-   "Workers with higher or different skills, and small firms without the capital to adopt, can lose.",
-   "Workers with higher or different skills, and firms that adopt it for lower costs, can lose."
+   "Workers with higher or different skills, and large firms with the capital to adopt, can lose.",
+   "Consumers who buy cheaper goods, and small firms without the capital to adopt, can lose.",
+   "Consumers who gain wider choice, and large firms that already adopted it, can lose."
   ]
  },
  "econ4-s2.8.3": {
   "q": "What concerns do digital markets raise, and which Irish body enforces competition and consumer law?",
   "a": "Concerns about competition, data and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
   "d": [
+   "Concerns about competition, data and consumer protection, and in Ireland the Data Protection Commission enforces competition and consumer law.",
    "Concerns about competition, data and consumer protection, and in Ireland the Central Bank enforces competition and consumer law.",
-   "Concerns about competition, interest rates and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
-   "Concerns about competition, interest rates and consumer protection, and in Ireland the Central Bank enforces competition and consumer law."
+   "Concerns about competition, data and consumer protection, and in Ireland ComReg enforces competition and consumer law."
   ]
  },
  "econ4-s2.8.b": {
-  "q": "Technology does not help everyone equally, so how should you examine its effect on a market?",
+  "q": "How should you examine the effect of a new technology on a market?",
   "a": "Weigh the gains against the losses, then say what the outcome depends on.",
   "d": [
-   "Weigh the gains against the losses, then state one definite outcome for everyone.",
-   "List only the gains for consumers, then say what the outcome depends on.",
-   "List only the gains for consumers, then state one definite outcome for everyone."
+   "Describe the main technology used, then say what the outcome depends on.",
+   "Calculate the change in output, then say how the government should respond.",
+   "Compare the technology with older methods, then give one definite outcome."
   ]
  },
  "econ5-s2.0.0": {
   "q": "In general terms, what does elasticity measure?",
   "a": "How responsive one variable is to a change in another.",
   "d": [
-   "How steeply one variable falls as another variable rises.",
-   "How much one variable changes in total over a period of time.",
-   "How closely one good's price matches another good's price."
+   "How steady one variable stays when another is held fixed.",
+   "How large one variable is compared with another variable.",
+   "How quickly one variable adjusts after a change in another."
   ]
  },
  "econ5-s2.0.1": {
-  "q": "What responds to what when price elasticity of demand (PED) is measured?",
+  "q": "What responds to what when PED is measured?",
   "a": "PED measures how responsive the quantity demanded of a good is to a change in its price.",
   "d": [
-   "PED measures how responsive the quantity supplied of a good is to a change in its price.",
-   "PED measures how responsive the quantity demanded of a good is to a change in consumers' income.",
-   "PED measures how responsive the quantity supplied of a good is to a change in consumers' income."
+   "PED measures how responsive the price of a good is to a change in the quantity demanded.",
+   "PED measures how responsive the quantity demanded of a good is to a change in the price of another good.",
+   "PED measures how responsive a firm's total revenue is to a change in its price."
   ]
  },
  "econ5-s2.0.2": {
@@ -219,9 +219,9 @@
   "q": "What three things does technology change in a market, and how can many of these effects be shown?",
   "a": "What is produced, how cheaply, and how buyers and sellers meet, shown as shifts of the curves.",
   "d": [
-   "What is produced, how cheaply, and how buyers and sellers meet, shown as movements along the curves.",
-   "What is taxed, how heavily, and how buyers and sellers are regulated, shown as shifts of the curves.",
-   "What is taxed, how heavily, and how buyers and sellers are regulated, shown as movements along the curves."
+   "What is produced, how cheaply, and how buyers and sellers pay, shown as movements along the curves.",
+   "What is imported, how quickly, and how buyers and sellers pay, shown as shifts of the curves.",
+   "What is advertised, how widely, and how buyers and sellers meet, shown as movements along the curves."
   ]
  }
 }

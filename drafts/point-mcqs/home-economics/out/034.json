@@ -3,18 +3,18 @@
   "q": "How should the sample budget percentages be treated, and what should they be adjusted to?",
   "a": "A planning guide for this sample, not a rule, adjusted to the family's actual fixed costs.",
   "d": [
-   "A planning guide for this sample, not a rule, adjusted to the family's actual savings targets.",
-   "A required rule for every household, not a guide, adjusted to the family's actual fixed costs.",
-   "A required rule for every household, not a guide, adjusted to the family's actual savings targets."
+   "A planning guide for this sample, not a rule, adjusted to the national average spending.",
+   "A planning guide for this sample, not a rule, adjusted to the family's actual holiday plans.",
+   "A planning guide for this sample, not a rule, adjusted to the lender's actual requirements."
   ]
  },
  "hom-personal-finance-s2.5.7": {
   "q": "What happens to a budget's spending when income is lower, and what does a higher income allow?",
   "a": "Essentials come first while discretionary spending and savings shrink; a higher income allows more savings.",
   "d": [
-   "Essentials come first while discretionary spending and savings shrink; a higher income allows more borrowing.",
-   "Savings come first while essentials and housing costs shrink; a higher income allows more savings.",
-   "Savings come first while essentials and housing costs shrink; a higher income allows more borrowing."
+   "Essentials come first while discretionary spending and savings shrink; a higher income means all headings must grow equally.",
+   "Every heading shrinks by the same percentage; a higher income allows more savings.",
+   "Every heading shrinks by the same percentage; a higher income means all headings must grow equally."
   ]
  },
  "hom-personal-finance-s2.5.b": {
@@ -45,30 +45,30 @@
   ]
  },
  "hom-personal-finance-s2.6.2": {
-  "q": "Who does MABS negotiate with on behalf of households in debt?",
+  "q": "Which group does MABS negotiate with for the households it helps?",
   "a": "Lenders, including moneylenders and mortgage lenders, on behalf of households in debt.",
   "d": [
-   "Employers, including the debtor's own employer and trade unions, on behalf of households in debt.",
-   "Courts, including the District Court and Circuit Court, on behalf of households in debt.",
-   "Charities, including housing charities and voluntary bodies, on behalf of households in debt."
+   "Credit bureaus, including the Central Credit Register and rating agencies, on behalf of households in debt.",
+   "Regulators, including the Central Bank and the Competition Authority, on behalf of households in debt.",
+   "Employers, including the debtor's own employer and its payroll department, on behalf of households in debt."
   ]
  },
  "hom-personal-finance-s2.6.4": {
-  "q": "What does MABS advise on about borrowing, and where does it point households for cheaper credit?",
+  "q": "What does MABS advise on, and where does it point households for cheaper credit?",
   "a": "Financial products and interest rates, pointing to cheaper sources of credit such as credit unions.",
   "d": [
-   "Financial products and interest rates, pointing to cheaper sources of credit such as store cards.",
-   "Insurance policies and exchange rates, pointing to cheaper sources of credit such as credit unions.",
-   "Insurance policies and exchange rates, pointing to cheaper sources of credit such as store cards."
+   "Financial products and interest rates, pointing to cheaper sources of credit such as moneylenders.",
+   "Investment products and share prices, pointing to cheaper sources of credit such as credit unions.",
+   "Investment products and share prices, pointing to cheaper sources of credit such as moneylenders."
   ]
  },
  "hom-personal-finance-s2.6.5": {
   "q": "What does MABS also teach households, and what is the aim of teaching it?",
   "a": "Money-management skills, so households can manage their budgets themselves in future.",
   "d": [
-   "Money-management skills, so households can rely on MABS to manage their budgets in future.",
-   "Investment skills, so households can manage their budgets themselves in future.",
-   "Investment skills, so households can rely on MABS to manage their budgets in future."
+   "Money-management skills, so households can later apply to MABS for a loan.",
+   "Investment skills, so households can grow their savings quickly in future.",
+   "Business skills, so households can set up their own business in future."
   ]
  },
  "hom-personal-finance-s2.6.b": {
@@ -84,9 +84,9 @@
   "q": "What does credit mean for a household, and what usually comes with it?",
   "a": "Obtaining goods, services or money now and paying later, usually with interest or charges.",
   "d": [
-   "Obtaining goods, services or money now and paying later, usually without interest or charges.",
-   "Paying now for goods, services or money received later, usually with interest or charges.",
-   "Paying now for goods, services or money received later, usually without interest or charges."
+   "Saving money now and using it later, usually with interest paid to the saver.",
+   "Receiving goods, services or money now as a gift, usually with no repayment due later.",
+   "Swapping goods, services or money now for others later, usually without interest or charges."
   ]
  },
  "hom-personal-finance-s5.5.0": {
@@ -94,16 +94,16 @@
   "a": "A lump sum to the insured person's family or beneficiary on death, either during the policy term or after it.",
   "d": [
    "A lump sum to the insured person's family or beneficiary on retirement, either during the policy term or after it.",
-   "A lump sum to the insured person's employer on death, either during the policy term or after it.",
-   "A lump sum to the insured person's employer on retirement, either during the policy term or after it."
+   "A lump sum to the insured person's family or beneficiary on serious illness, either during the policy term or after it.",
+   "A lump sum to the insured person's family or beneficiary on redundancy, either during the policy term or after it."
   ]
  },
  "hom-personal-finance-s5.5.1": {
   "q": "What period does term assurance cover, when does it pay out, and how does its cost compare?",
   "a": "Covers a set period, pays only if death occurs within it, and is generally the cheapest type.",
   "d": [
-   "Covers a set period, pays only if death occurs within it, and is generally the dearest type.",
-   "Covers a set period, pays out whether the insured survives or dies, and is generally the cheapest type.",
+   "Covers the whole of life, pays whenever death occurs, and is generally the dearest type.",
+   "Covers a set period, pays out at the end if the insured survives, and is generally the dearest type.",
    "Covers a set period, pays out whether the insured survives or dies, and is generally the dearest type."
   ]
  },
@@ -111,18 +111,18 @@
   "q": "When does endowment assurance pay a sum, and what two things does it combine?",
   "a": "A sum at the end of a set term or on earlier death, combining cover with saving.",
   "d": [
-   "A sum at the end of a set term or on earlier death, combining cover with borrowing.",
-   "A sum only on death, whenever it occurs during a person's life, combining cover with saving.",
-   "A sum only on death, whenever it occurs during a person's life, combining cover with borrowing."
+   "A sum at the end of a set term or on earlier illness, combining cover with saving.",
+   "A sum on death whenever it occurs in a person's life, combining cover with saving.",
+   "A sum if the insured survives to the end of a set term, combining cover with saving."
   ]
  },
  "hom-proteins-s8.0.3": {
   "q": "When is protein used for energy, and why does the body then burn it?",
   "a": "When carbohydrate and fat intake is too low to meet energy needs, because the body then burns protein as fuel.",
   "d": [
-   "When fibre and water intake is too low to meet energy needs, because the body then burns protein as fuel.",
-   "When vitamin and mineral intake is too low to meet energy needs, because the body then burns protein as fuel.",
-   "When water and salt intake is too low to meet energy needs, because the body then burns protein as fuel."
+   "When the body is growing fastest and needs more building material, because the body then burns protein as fuel.",
+   "When carbohydrate and fat intake is too high for energy needs, because the body then burns protein as fuel.",
+   "When protein is eaten late in the day and digested slowly, because the body then burns protein as fuel."
   ]
  },
  "hom-proteins-s8.3.0": {
@@ -130,26 +130,26 @@
   "a": "Amino acids cannot be stored as protein, so surplus amino acids are carried to the liver.",
   "d": [
    "Amino acids cannot be stored as protein, so surplus amino acids are carried to the kidneys.",
-   "Amino acids cannot be excreted as protein, so surplus amino acids are carried to the liver.",
-   "Amino acids cannot be excreted as protein, so surplus amino acids are carried to the kidneys."
+   "Amino acids cannot be stored as protein, so surplus amino acids are carried to the pancreas.",
+   "Amino acids cannot be stored as protein, so surplus amino acids are carried to the small intestine."
   ]
  },
  "hom-sociological-concepts-s1.2.0": {
   "q": "What is a norm, is it mostly written or unwritten, and what is the standard example?",
   "a": "An accepted, expected way of behaving in a situation; a mostly unwritten rule, with forming a queue as the standard example.",
   "d": [
-   "An accepted, expected way of behaving in a situation; a mostly unwritten rule, with obeying a speed limit as the standard example.",
-   "An accepted, expected way of behaving in a situation; a mostly written rule, with forming a queue as the standard example.",
-   "An accepted, expected way of behaving in a situation; a mostly written rule, with obeying a speed limit as the standard example."
+   "A formal rule set down by law; a mostly written rule, with obeying a speed limit as the standard example.",
+   "A traditional way of marking special occasions; a mostly unwritten rule, with a birthday celebration as the standard example.",
+   "A shared belief about what is important in life; a mostly unwritten rule, with respect for family as the standard example."
   ]
  },
  "hom-sociological-concepts-s3.3.b": {
   "q": "What is socialisation, and what could a child not do without it?",
   "a": "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not use language or form relationships.",
   "d": [
-   "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not attend school or earn a living.",
+   "The lifelong process of learning the norms, values, roles and skills of society; without it a child could not grow physically or stay healthy.",
    "The childhood-only process of learning the norms, values, roles and skills of society; without it a child could not use language or form relationships.",
-   "The childhood-only process of learning the norms, values, roles and skills of society; without it a child could not attend school or earn a living."
+   "The childhood-only process of learning the norms, values, roles and skills of society; without it a child could not grow physically or stay healthy."
   ]
  },
  "hom-sociological-concepts-s4.0.0": {
@@ -174,9 +174,9 @@
   "q": "Is a school an institution or an organisation within one, and which institution does it belong to?",
   "a": "A school is an organisation within the institution of education, not the institution itself.",
   "d": [
-   "A school is an organisation within the institution of government, not the institution itself.",
-   "A school is the institution of education itself, not an organisation within the institution.",
-   "A school is the institution of government itself, not an organisation within the institution."
+   "A school is an organisation within the institution of religion, not the institution itself.",
+   "A school is an organisation within the institution of the family, not the institution itself.",
+   "A school is an organisation within the institution of the economy, not the institution itself."
   ]
  },
  "hom-sociological-concepts-s4.0.3": {
@@ -184,17 +184,17 @@
   "a": "They last across generations while individual groups come and go, and each is an agent of socialisation.",
   "d": [
    "They last across generations while individual groups come and go, and each is an agent of economic growth.",
-   "They last only one generation while individual groups stay constant, and each is an agent of socialisation.",
-   "They last only one generation while individual groups stay constant, and each is an agent of economic growth."
+   "They last for one lifetime while individual groups come and go, and each is an agent of socialisation.",
+   "They last for one lifetime while individual groups come and go, and each is an agent of economic growth."
   ]
  },
  "hom-sociological-concepts-s4.0.4": {
   "q": "How are institutions connected, what does the economy affect, and what does education prepare people for?",
   "a": "They are linked, so what happens in one affects the others: the economy affects family life, and education prepares people for work.",
   "d": [
-   "They are linked, so what happens in one affects the others: the economy affects religion, and education prepares people for work.",
-   "They are linked, so what happens in one affects the others: the economy affects family life, and education prepares people for marriage.",
-   "They are linked, so what happens in one affects the others: the economy affects religion, and education prepares people for marriage."
+   "They are unrelated, so what happens in one leaves the others unchanged: the economy is separate from family life, and education is separate from work.",
+   "They are linked, so what happens in one affects the others: the economy affects family life, and education prepares people for parenthood.",
+   "They are linked, so what happens in one affects the others: the economy affects family life, and religion prepares people for work."
   ]
  },
  "hom-sociological-concepts-s4.0.5": {
@@ -210,18 +210,18 @@
   "q": "What is a manifest function of an institution, and what is the school example?",
   "a": "An intended and recognised result of an institution, such as a school's function of educating young people.",
   "d": [
-   "An intended and recognised result of an institution, such as a school's function of supervising children while parents work.",
-   "An unintended and often hidden result of an institution, such as a school's function of educating young people.",
-   "An unintended and often hidden result of an institution, such as a school's function of supervising children while parents work."
+   "A rule set out by law for an institution, such as a school's duty to follow the curriculum.",
+   "A harmful or disruptive result of an institution, such as a school's function of causing stress for pupils.",
+   "A shared value of an institution's members, such as a school's commitment to fairness between pupils."
   ]
  },
  "hom-sociological-concepts-s4.0.7": {
   "q": "What is a latent function of an institution, and what is the school example?",
   "a": "An unintended and often hidden result, such as a school providing supervised care for children while parents are at work.",
   "d": [
-   "An intended and recognised result, such as a school providing supervised care for children while parents are at work.",
-   "An unintended and often hidden result, such as a school providing lessons for young people during the school day.",
-   "An intended and recognised result, such as a school providing lessons for young people during the school day."
+   "A harmful and disruptive result, such as a school causing exam stress for pupils.",
+   "A rule set out by law, such as a school following the curriculum set by the State.",
+   "A value shared by an institution's members, such as a school promoting fairness between pupils."
   ]
  }
 }

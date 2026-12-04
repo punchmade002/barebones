@@ -3,9 +3,9 @@
   "q": "What health problems does smog cause, and why does it harm people?",
   "a": "Bronchitis, asthma, heart and lung disease, and extra deaths, because the smoke and fine particles are breathed in.",
   "d": [
-   "Bronchitis, asthma, heart and lung disease, and extra deaths, because the smoke and fine particles are swallowed in drinking water.",
-   "Skin cancer, cataracts, kidney disease, and extra deaths, because the smoke and fine particles are breathed in.",
-   "Skin cancer, cataracts, kidney disease, and extra deaths, because the smoke and fine particles are swallowed in drinking water."
+   "Skin cancer, cataracts, immune damage, and extra deaths, because the smoke and fine particles thin the ozone layer.",
+   "Bronchitis, asthma, heart and lung disease, and extra deaths, because the smoke and fine particles are swallowed with contaminated food.",
+   "Cholera, typhoid, dysentery, and extra deaths, because the smoke and fine particles contaminate drinking water."
   ]
  },
  "geo-economic-environment-s2.8.0": {
@@ -21,18 +21,18 @@
   "q": "What causes landscape damage from fossil fuels, and what does it do to the land?",
   "a": "Coal mining and peat cutting, which scar and strip the land.",
   "d": [
-   "Coal mining and peat cutting, which warm and pollute river water.",
-   "Oil spills and power station cooling, which scar and strip the land.",
-   "Oil spills and power station cooling, which warm and pollute river water."
+   "Oil spills and tanker traffic, which scar and strip the land.",
+   "Power station cooling and river dredging, which scar and strip the land.",
+   "Smog and temperature inversions, which scar and strip the land."
   ]
  },
  "geo-economic-environment-s2.9.2": {
   "q": "What causes thermal pollution of rivers, and how does the water differ when it is returned?",
   "a": "Cooling water from power stations, returned to the river warmer than it was taken.",
   "d": [
-   "Cooling water from power stations, returned to the river cooler than it was taken.",
-   "Ballast water from oil tankers, returned to the river warmer than it was taken.",
-   "Ballast water from oil tankers, returned to the river cooler than it was taken."
+   "Drainage water from coal mines, returned to the river warmer than it was taken.",
+   "Wash water from peat harvesting, returned to the river warmer than it was taken.",
+   "Surface run-off from tarmac roads, returned to the river warmer than it was taken."
   ]
  },
  "geo-economic-environment-s2.10.2": {
@@ -48,9 +48,9 @@
   "q": "Why is the supply from renewables secure, and which natural sources will not run out?",
   "a": "Renewables are inexhaustible, so supply is secure: the sun, wind, water and tides will not run out.",
   "d": [
-   "Renewables are inexhaustible, so supply is secure: the sun, wind, water and uranium will not run out.",
-   "Renewables are kept in deep reserves, so supply is secure: the sun, wind, water and tides will not run out.",
-   "Renewables are kept in deep reserves, so supply is secure: the sun, wind, water and uranium will not run out."
+   "Renewables are inexhaustible, so supply is secure: the sun, wind, water and peat will not run out.",
+   "Renewables are cheap to run, so supply is secure: the sun, wind, water and peat will not rise in price.",
+   "Renewables are imported cheaply, so supply is secure: the sun, wind, water and tides will not run out."
   ]
  },
  "geo-economic-environment-s2.18.1": {
@@ -66,27 +66,27 @@
   "q": "What makes an energy source renewable, and which sources do the general advantages apply to?",
   "a": "Sources that are naturally replaced, covering wind, hydro, solar, wave, tidal and geothermal power.",
   "d": [
-   "Sources that are naturally replaced, covering wind, hydro, solar, wave, nuclear and gas power.",
-   "Sources that are recycled from waste, covering wind, hydro, solar, wave, tidal and geothermal power.",
-   "Sources that are recycled from waste, covering wind, hydro, solar, wave, nuclear and gas power."
+   "Sources that release no carbon dioxide, covering wind, hydro, solar, wave, tidal and nuclear power.",
+   "Sources that are found within Ireland, covering wind, hydro, solar, wave, tidal and peat power.",
+   "Sources that are used up slowly, covering wind, hydro, solar, wave, tidal and gas power."
   ]
  },
  "geo-economic-environment-s2.20.0": {
   "q": "How much of its energy did Ireland import in the early 2020s, at what yearly cost, and what do renewables reduce?",
   "a": "About three-quarters, costing billions of euro a year; renewables reduce the import bill and exposure to price shocks.",
   "d": [
-   "About three-quarters, costing millions of euro a year; renewables reduce the import bill and exposure to price shocks.",
-   "About one-third, costing billions of euro a year; renewables reduce the import bill and exposure to price shocks.",
-   "About one-third, costing millions of euro a year; renewables reduce the import bill and exposure to price shocks."
+   "About half, costing millions of euro a year; renewables raise the import bill and exposure to price shocks.",
+   "About one-third, costing hundreds of millions of euro a year; renewables reduce the import bill but leave exposure to price shocks unchanged.",
+   "About one-fifth, costing tens of millions of euro a year; renewables reduce exposure to price shocks and the cost of exporting."
   ]
  },
  "geo-economic-environment-s2.20.4": {
-  "q": "Which kind of company does Ireland's green power attract because it wants renewable electricity?",
+  "q": "Which kind of company wants Ireland's renewable electricity, so that green power brings a benefit to the economy?",
   "a": "Multinational companies that want renewable electricity.",
   "d": [
-   "Small family-run shops that want renewable electricity.",
-   "Semi-state peat companies that want renewable electricity.",
-   "Domestic farming co-operatives that want renewable electricity."
+   "Small local businesses that want renewable electricity.",
+   "State-owned transport companies that want renewable electricity.",
+   "Agricultural co-operatives that want renewable electricity."
   ]
  },
  "geo-economic-eu-s3.0.0": {
@@ -102,126 +102,126 @@
   "q": "How does glacial abrasion work, what is it compared to, and what does it produce?",
   "a": "Rock fragments frozen into the ice base scrape and polish the bedrock, like sandpaper on wood, producing striations, polished rock and rock flour.",
   "d": [
-   "Meltwater freezing in joints tears blocks from the bedrock, like a crowbar levering stone, producing striations, polished rock and rock flour.",
-   "Meltwater freezing in joints tears blocks from the bedrock, like sandpaper on wood, producing jagged faces, loose blocks and angular debris.",
-   "Rock fragments frozen into the ice base scrape and polish the bedrock, like a crowbar levering stone, producing jagged faces, loose blocks and angular debris."
+   "Meltwater freezing in joints tears blocks from the bedrock, like a crowbar levering stone, producing jagged faces, loose blocks and angular debris.",
+   "Water freezing in cracks above the ice splits off fragments, like a wedge splitting a log, producing scree, shattered rock and angular debris.",
+   "Snow patches soften and wear the hillside, like a sponge wiping a table, producing shallow hollows, wet slopes and rounded rock."
   ]
  },
  "geo-glaciation-s1.7.1": {
   "q": "In corrie formation, what does the rotating glacier do once the snow has turned to ice?",
   "a": "The rotating glacier plucks and abrades the back wall and floor, deepening the hollow and steepening the back wall.",
   "d": [
-   "The rotating glacier freezes and thaws the rim and lip, deepening the hollow and steepening the back wall.",
-   "The rotating glacier freezes and thaws the back wall and floor, filling the hollow and softening the back wall.",
-   "The rotating glacier plucks and abrades the rim and lip, filling the hollow and softening the back wall."
+   "The rotating glacier plucks and abrades the lip and rim, wearing down the lip and flattening the outer slope.",
+   "The rotating glacier deposits till on the back wall and floor, shallowing the hollow and burying the back wall.",
+   "The rotating glacier freezes and thaws the surrounding ridges, sharpening the ridges and steepening their outer faces."
   ]
  },
  "geo-glaciation-s1.7.2": {
   "q": "What shape does corrie erosion leave, what is the rock lip called, and why does it form?",
   "a": "A bowl with a steep back wall and a rock lip called the threshold, because the ice erodes the floor more deeply than the rim.",
   "d": [
-   "A bowl with a steep back wall and a rock lip called the arete, because the ice erodes the rim more deeply than the floor.",
-   "A bowl with a gentle back wall and a rock lip called the arete, because the ice erodes the floor more deeply than the rim.",
-   "A bowl with a gentle back wall and a rock lip called the threshold, because the ice erodes the rim more deeply than the floor."
+   "A bowl with a gentle back wall and a rock ridge called the arete, because two corries cut back towards each other.",
+   "A bowl with a steep back wall and a rock mound called the moraine, because the ice dumps its load at the lower edge.",
+   "A bowl with a gentle back wall and a rock notch called the col, because the ice erodes the rim more deeply than the floor."
   ]
  },
  "geo-glaciation-s1.7.3": {
   "q": "When corrie ice melts, where does water collect, why, and what is the lake called?",
   "a": "Water collects behind the lip, because the lip dams the hollow, forming a lake called a tarn.",
   "d": [
-   "Water collects beyond the lip, because a moraine dams the hollow, forming a lake called a tarn.",
-   "Water collects beyond the lip, because the lip dams the hollow, forming a lake called a ribbon lake.",
-   "Water collects behind the lip, because a moraine dams the hollow, forming a lake called a ribbon lake."
+   "Water collects behind the lip, because the lip dams the hollow, forming a lake called a ribbon lake.",
+   "Water collects behind a terminal moraine, because the moraine dams the valley, forming a lake called a paternoster lake.",
+   "Water collects in a deep pit, because buried ice blocks melt out, forming a lake called a kettle lake."
   ]
  },
  "geo-glaciation-s1.7.b": {
   "q": "What is a corrie, where does a mountain glacier start in it, and how is it linked to the valleys below?",
   "a": "An armchair-shaped hollow where a mountain glacier begins; its ice feeds the valley glaciers below.",
   "d": [
-   "A pyramid-shaped peak where a mountain glacier ends; its ice feeds the valley glaciers below.",
-   "A pyramid-shaped peak where a mountain glacier begins; its meltwater feeds the valley rivers below.",
-   "An armchair-shaped hollow where a mountain glacier ends; its meltwater feeds the valley rivers below."
+   "A pyramid-shaped peak where a mountain glacier begins; its ice is cut off from the valley glaciers below.",
+   "A knife-edge ridge where a mountain glacier begins; its meltwater feeds the valley rivers below.",
+   "An armchair-shaped hollow where a mountain glacier begins; its ice is cut off from the valley glaciers below."
   ]
  },
  "geo-glaciation-s1.9.3": {
   "q": "What is the finished glaciated valley like, why is it U-shaped, and what else is it called?",
   "a": "A broad, flat-floored trough with steep sides, U-shaped because the ice cuts down and sideways at once; also called a glacial trough.",
   "d": [
-   "A broad, flat-floored trough with gently sloping sides, U-shaped because the ice cuts only downwards; also called a glacial trough.",
-   "A broad, flat-floored trough with gently sloping sides, U-shaped because the ice cuts down and sideways at once; also called a hanging valley.",
-   "A broad, flat-floored trough with steep sides, U-shaped because the ice cuts only downwards; also called a hanging valley."
+   "A broad, flat-floored trough with steep sides, U-shaped because the ice cuts down and sideways at once; also called a hanging valley.",
+   "A broad, flat-floored trough with steep sides, U-shaped because meltwater cuts sideways after the ice has melted; also called a glacial trough.",
+   "A broad, flat-floored trough with steep sides, U-shaped because meltwater cuts sideways after the ice has melted; also called a hanging valley."
   ]
  },
  "geo-glaciation-s1.12.b": {
   "q": "What is a fjord, what floods it, and under what condition does it form?",
   "a": "A glaciated coastal valley flooded by the sea after the ice melted, formed only where the glacier cut the floor below sea level.",
   "d": [
-   "A glaciated inland valley flooded by meltwater after the ice melted, formed only where the glacier cut the floor below sea level.",
-   "A glaciated inland valley flooded by the sea after the ice melted, formed only where the glacier cut the floor above sea level.",
-   "A glaciated coastal valley flooded by meltwater after the ice melted, formed only where the glacier cut the floor above sea level."
+   "A river-cut coastal valley flooded by the sea after the ice melted, formed only where the river cut the floor below sea level.",
+   "A glaciated coastal valley left dry by falling sea level after the ice melted, formed only where the glacier cut the floor above sea level.",
+   "A glaciated inland valley filled by meltwater after the ice melted, formed only where the glacier cut the floor into a rock basin."
   ]
  },
  "geo-glaciation-s1.13.4": {
   "q": "What are striations, what cuts them, and what do they show?",
   "a": "Fine parallel scratches cut into bedrock by rock fragments held in the base of the ice, showing the direction of ice flow.",
   "d": [
-   "Deep curved grooves cut into bedrock by meltwater freezing in joints under the ice, showing the direction of ice flow.",
    "Deep curved grooves cut into bedrock by rock fragments held in the base of the ice, showing how thick the ice was.",
-   "Fine parallel scratches cut into bedrock by meltwater freezing in joints under the ice, showing how thick the ice was."
+   "Fine parallel scratches cut into bedrock by rock fragments held in the base of the ice, showing how thick the ice was.",
+   "Deep curved grooves cut into bedrock by rock fragments held in the base of the ice, showing the direction of ice flow."
   ]
  },
  "geo-glaciation-s1.15.0": {
   "q": "How is till (boulder clay) described in sorting, layering and grain shape, and what deposits it?",
   "a": "Unsorted, unlayered, angular material ranging from clay to boulders, deposited directly by ice.",
   "d": [
-   "Sorted, layered, rounded material ranging from clay to boulders, deposited directly by ice.",
-   "Sorted, layered, angular material ranging from clay to boulders, deposited directly by meltwater.",
-   "Unsorted, unlayered, rounded material ranging from clay to boulders, deposited directly by meltwater."
+   "Unsorted, unlayered, rounded material ranging from clay to boulders, deposited directly by ice.",
+   "Unsorted, unlayered, angular material ranging from clay to boulders, deposited by meltwater streams.",
+   "Unsorted, unlayered, rounded material ranging from clay to boulders, deposited by meltwater streams."
   ]
  },
  "geo-glaciation-s1.16.0": {
   "q": "Where does a lateral moraine lie, and what is it built from?",
   "a": "A ridge of till along the side of a glacier, built from debris falling from the valley walls, such as frost-shattered rock.",
   "d": [
-   "A ridge of till down the middle of a glacier, built from debris falling from the valley walls, such as frost-shattered rock.",
-   "A ridge of till along the side of a glacier, built from debris scraped from the glacier floor, such as ground rock flour.",
-   "A ridge of till down the middle of a glacier, built from debris scraped from the glacier floor, such as ground rock flour."
+   "A ridge of till down the middle of a glacier, built from two lateral moraines merging where glaciers join, such as shattered valley-wall rock.",
+   "An arc-shaped ridge of till at the snout, built from debris dumped where the ice stays still, such as ground rock flour.",
+   "A sheet of till spread beneath a glacier, built from debris scraped from the glacier floor, such as ground rock flour."
   ]
  },
  "geo-glaciation-s2.2.0": {
   "q": "What causes isostatic depression, and what happens to the crust?",
   "a": "The weight of an ice sheet presses the crust down into the mantle, as a heavy load pushes a floating block lower in water.",
   "d": [
-   "The melting of an ice sheet presses the crust down into the mantle, as a heavy load pushes a floating block lower in water.",
-   "The weight of an ice sheet lifts the crust up from the mantle, as a lightened load lets a floating block rise in water.",
-   "The melting of an ice sheet lifts the crust up from the mantle, as a lightened load lets a floating block rise in water."
+   "The erosion beneath an ice sheet thins the crust so it sinks into the mantle, as a worn block floats lower in water.",
+   "The sliding of an ice sheet drags the crust sideways across the mantle, as a pushed block moves across water.",
+   "The cold beneath an ice sheet shrinks the crust and pulls it down, as a chilled block contracts in water."
   ]
  },
  "geo-glaciation-s2.2.1": {
   "q": "What is isostatic rebound: what triggers it, and how does the crust respond?",
   "a": "When the ice melts and the load is removed, the crust slowly rises.",
   "d": [
-   "When the ice melts and sea level rises, the crust slowly sinks.",
-   "When the ice melts and sea level rises, the crust quickly rises.",
-   "When the ice melts and the load is removed, the crust quickly sinks."
+   "When the ice melts and the load is removed, the crust quickly rises.",
+   "When the ice melts and the sea floods the land, the crust slowly rises.",
+   "When the ice melts and the mantle hardens, the crust quickly rises."
   ]
  },
  "geo-glaciation-s2.6.0": {
   "q": "What process forms a raised beach, and which former shore features does it leave above present high tide?",
   "a": "Isostatic uplift leaves a former beach, its cliffs and its rock platform above present high tide.",
   "d": [
-   "A rise in sea level leaves a former beach, its cliffs and its rock platform above present high tide.",
-   "Isostatic uplift leaves a former beach, its sand dunes and its river delta above present high tide.",
-   "A rise in sea level leaves a former beach, its sand dunes and its river delta above present high tide."
+   "Storm-wave erosion leaves a former beach, its cliffs and its rock platform above present high tide.",
+   "Longshore drift leaves a former beach, its sand dunes and its spit above present high tide.",
+   "River flooding leaves a former beach, its levees and its floodplain above present high tide."
   ]
  },
  "geo-glaciation-s2.6.1": {
-  "q": "What does an old steep slope behind a raised beach mark on an emergent coast, and why is it now inland?",
+  "q": "What does an old steep slope set back from the present shore mark, and why is it now inland?",
   "a": "The former sea cliffs, left inland because isostatic uplift raised the land.",
   "d": [
-   "The former rock platform, left inland because isostatic uplift raised the land.",
    "The former sea cliffs, left inland because waves deposited shingle seaward.",
-   "The former rock platform, left inland because waves deposited shingle seaward."
+   "A former river terrace, left inland because the river cut downwards.",
+   "A former dune ridge, left inland because sand blew landward."
   ]
  }
 }

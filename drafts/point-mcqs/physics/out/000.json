@@ -3,45 +3,45 @@
   "q": "How is scientific knowledge built, and what do theories and models do with it?",
   "a": "Built from checkable evidence; theories and models then explain that evidence and can be tested against new evidence.",
   "d": [
-   "Built from checkable evidence; theories and models then explain that evidence and are proved final by new evidence.",
-   "Built from expert consensus; theories and models then explain that evidence and can be tested against new evidence.",
-   "Built from expert consensus; theories and models then explain that evidence and are proved final by new evidence."
+   "Built from private measurements held by one laboratory; theories and models then explain those results and are proved final once published.",
+   "Built from the recollections of experienced observers; theories and models then explain those accounts and are replaced when a famous scientist objects.",
+   "Built from logical argument alone; theories and models then explain that argument and cannot be tested against new evidence."
   ]
  },
  "phy1-s1.0.1": {
   "q": "What is an observation, and what is a theory?",
   "a": "An observation is what is measured or seen; a theory is a well-tested explanation of why, not a guess.",
   "d": [
-   "An observation is what is measured or seen; a theory is an untested explanation of why, much like a guess.",
-   "An observation is what a model predicts; a theory is a well-tested explanation of why, not a guess.",
-   "An observation is what a model predicts; a theory is an untested explanation of why, much like a guess."
+   "An observation is what a scientist concludes from data; a theory is an equation-based pattern with no explanation of why.",
+   "An observation is what most scientists agree on; a theory is a hypothesis that one experiment has supported.",
+   "An observation is what is repeated until it is accepted; a theory is a prediction that has come true once."
   ]
  },
  "phy1-s1.0.2": {
   "q": "How does a scientific law differ from a theory or model?",
   "a": "A law states a pattern, usually as an equation like F = ma, while a theory or model explains why the pattern holds.",
   "d": [
-   "A law states a pattern, usually as an equation like F = ma, while a theory or model only restates that pattern in words.",
-   "A law is a proved theory, usually written as an equation like F = ma, while a theory or model explains why the pattern holds.",
-   "A law is a proved theory, usually written as an equation like F = ma, while a theory or model only restates that pattern in words."
+   "A law explains why a pattern holds, as with F = ma, while a theory or model states that pattern as an equation.",
+   "A law is a theory tested so often that it is certain, like F = ma, while a theory or model is still only a guess.",
+   "A law covers a single experiment, like F = ma, while a theory or model covers every experiment ever done."
   ]
  },
  "phy1-s1.0.3": {
-  "q": "Is scientific knowledge fixed, and what does 'tentative' mean for it?",
+  "q": "How reliable and how fixed is scientific knowledge, and does being tentative make it weak?",
   "a": "It is reliable but open to revision when new evidence appears, and tentative does not mean weak.",
   "d": [
-   "It is reliable but open to revision when new evidence appears, and tentative means the idea is weak.",
-   "It is reliable and fixed once a theory is accepted, and tentative does not mean weak.",
-   "It is reliable and fixed once a theory is accepted, and tentative means the idea is weak."
+   "It is reliable and permanent once a theory is accepted, and tentative means the idea is weak.",
+   "It is reliable only until the next theory appears, and tentative means the idea is untested.",
+   "It is unreliable because it keeps changing, and tentative means the idea is a guess."
   ]
  },
  "phy1-s1.0.4": {
   "q": "What must a scientific statement be, and what follows for a claim that nothing could contradict?",
   "a": "It must be testable, meaning some possible observation could show it is wrong; a claim nothing could contradict is not scientific.",
   "d": [
-   "It must be testable, meaning some possible observation could show it is wrong; a claim nothing could contradict is the strongest kind.",
-   "It must be proven, meaning some observation has already shown it is right; a claim nothing could contradict is not scientific.",
-   "It must be proven, meaning some observation has already shown it is right; a claim nothing could contradict is the strongest kind."
+   "It must be proven, meaning observations have already shown it is right; a claim nothing could contradict has simply not yet been tested.",
+   "It must be widely accepted, meaning most scientists agree it is right; a claim nothing could contradict is scientific once enough agree.",
+   "It must be simple, meaning it can be stated in one sentence; a claim nothing could contradict is scientific if it is simple."
   ]
  },
  "phy1-s1.0.5": {
@@ -57,9 +57,9 @@
   "q": "What is science a way of building, from what, and why does knowing its limits matter?",
   "a": "A way of building knowledge about the physical world from evidence; knowing its limits helps you judge any claim that says 'science shows'.",
   "d": [
-   "A way of building knowledge about the physical world from evidence; knowing its limits means you can accept any claim that says 'science shows'.",
-   "A way of building knowledge about the physical world from expert opinion; knowing its limits helps you judge any claim that says 'science shows'.",
-   "A way of building knowledge about the physical world from expert opinion; knowing its limits means you can accept any claim that says 'science shows'."
+   "A way of building knowledge about the physical world from expert opinion; knowing its limits helps you decide which scientists to believe.",
+   "A way of building knowledge about the physical world from mathematical reasoning; knowing its limits helps you predict which experiments will succeed.",
+   "A way of building knowledge about the physical world from tradition; knowing its limits helps you avoid questions science has already settled."
   ]
  },
  "phy1-s1.1.0": {
@@ -72,21 +72,21 @@
   ]
  },
  "phy1-s1.1.1": {
-  "q": "When are scientific ideas modified or abandoned, and where can the new evidence come from?",
+  "q": "New experimental evidence that does not fit an idea makes scientists modify or abandon it. Where can that new evidence come from?",
   "a": "They are modified or abandoned when new experimental evidence does not fit them; such evidence can come from better instruments as well as new theories.",
   "d": [
    "They are modified or abandoned when new experimental evidence does not fit them; such evidence can come from new theories rather than from better instruments.",
-   "They are modified or abandoned when a newer idea gains more supporters; such support can come from better instruments as well as new theories.",
-   "They are modified or abandoned when a newer idea gains more supporters; such support can come from new theories rather than from better instruments."
+   "They are modified or abandoned when new experimental evidence does not fit them; such evidence can come from better instruments rather than from new theories.",
+   "They are modified or abandoned when new experimental evidence does not fit them; such evidence can come from the original scientist's own repeats rather than from new instruments or theories."
   ]
  },
  "phy1-s1.1.2": {
   "q": "Where does Newtonian mechanics break down, and which model is better there?",
   "a": "Near the speed of light (3.0 × 10⁸ m s⁻¹ in a vacuum) and at the subatomic scale, where quantum mechanics is the better model.",
   "d": [
-   "Near the speed of light (3.0 × 10⁶ m s⁻¹ in a vacuum) and at the subatomic scale, where quantum mechanics is the better model.",
-   "Near the speed of light (3.0 × 10⁸ m s⁻¹ in a vacuum) and at the subatomic scale, where wave optics is the better model.",
-   "Near the speed of light (3.0 × 10⁶ m s⁻¹ in a vacuum) and at the subatomic scale, where wave optics is the better model."
+   "Near the speed of light (3.0 × 10⁶ m s⁻¹ in a vacuum) and at the subatomic scale, where wave optics is the better model.",
+   "Near the speed of light (3.0 × 10¹⁰ m s⁻¹ in a vacuum) and at the subatomic scale, where thermodynamics is the better model.",
+   "Near the speed of light (3.0 × 10⁵ m s⁻¹ in a vacuum) and at the subatomic scale, where fluid mechanics is the better model."
   ]
  },
  "phy1-s1.1.3": {
@@ -111,27 +111,27 @@
   "q": "Who usually contributes to a scientific idea, and how common is a single 'eureka' moment?",
   "a": "Several scientists often contribute to one idea, credit is shared over many years, and a single 'eureka' moment is rare.",
   "d": [
-   "Several scientists often contribute to one idea, credit is shared over many years, and a single 'eureka' moment is typical.",
-   "One scientist usually produces an idea alone, credit goes to that person at once, and a single 'eureka' moment is rare.",
-   "One scientist usually produces an idea alone, credit goes to that person at once, and a single 'eureka' moment is typical."
+   "One scientist usually produces an idea alone, credit goes to that person at once, and a single 'eureka' moment is typical.",
+   "Teams of scientists usually produce an idea within months, credit is shared equally at once, and a single 'eureka' moment is rare.",
+   "A pair of rivals usually produce an idea, credit goes to whoever publishes first, and a single 'eureka' moment is typical."
   ]
  },
  "phy1-s1.1.b": {
   "q": "How do scientific ideas change over time, and what is the path usually like?",
   "a": "They change as evidence builds up, along a path that is rarely a straight line and rarely the work of one person.",
   "d": [
-   "They change as evidence builds up, along a path that is usually a straight line and usually the work of one person.",
-   "They change suddenly when one decisive experiment is done, along a path that is rarely a straight line and rarely the work of one person.",
-   "They change suddenly when one decisive experiment is done, along a path that is usually a straight line and usually the work of one person."
+   "They change as evidence builds up, along a path that is usually a straight line and rarely the work of one person.",
+   "They change as evidence builds up, along a path that is rarely a straight line and usually the work of one person.",
+   "They change as evidence builds up, along a path that is usually a straight line and usually the work of one person."
   ]
  },
  "phy1-s1.2.0": {
-  "q": "What did Thomson's 'plum pudding' atom contain, when were these particles discovered, and where were they placed?",
+  "q": "In Thomson's model of the atom, which particles did it contain, when were they discovered, and where were they placed?",
   "a": "Electrons, which were discovered in 1897, placed inside a positive sphere.",
   "d": [
-   "Electrons, which were discovered in 1911, placed inside a positive sphere.",
-   "Electrons, which were discovered in 1897, orbiting a small, dense nucleus.",
-   "Electrons, which were discovered in 1911, orbiting a small, dense nucleus."
+   "Electrons, which were discovered in 1911, orbiting a small, dense nucleus.",
+   "Electrons, which were discovered in 1913, in fixed energy levels.",
+   "Electrons, which were discovered in 1926, described by probability not position."
   ]
  },
  "phy1-s1.2.2": {
@@ -156,9 +156,9 @@
   "q": "How does the specification describe the standard model of particle physics, and what does that make it?",
   "a": "As 'forever being updated': a current model that is still being tested and extended.",
   "d": [
-   "As 'forever being updated': an older model that has since been replaced and is no longer tested.",
-   "As 'largely settled': a current model that is still being tested and extended.",
-   "As 'largely settled': an older model that has since been replaced and is no longer tested."
+   "As 'largely complete': a current model that is no longer being tested or extended.",
+   "As 'now obsolete': an older model that has been replaced by a newer theory.",
+   "As 'purely mathematical': a theoretical model that cannot be tested by experiment."
   ]
  },
  "phy1-s1.2.5": {
@@ -174,18 +174,18 @@
   "q": "In the changing atomic model, what did each new step do with the earlier model's ideas?",
   "a": "Each step kept what the evidence supported and replaced what it did not.",
   "d": [
-   "Each step kept what the evidence supported and replaced the whole earlier model.",
-   "Each step kept what most scientists believed and replaced what they did not.",
-   "Each step kept what most scientists believed and replaced the whole earlier model."
+   "Each step kept what had been peer reviewed and replaced what had not.",
+   "Each step kept the simplest ideas and replaced the more complicated ones.",
+   "Each step kept the mathematics of the old model and replaced the experiments behind it."
   ]
  },
  "phy1-s1.3.0": {
   "q": "What does openness mean in science, and why do scientists do it?",
   "a": "Scientists publish their methods and data so that others can examine, repeat and challenge them.",
   "d": [
-   "Scientists publish their methods and data so that others can cite, praise and apply them.",
-   "Scientists publish their conclusions so that others can examine, repeat and challenge them.",
-   "Scientists publish their conclusions so that others can cite, praise and apply them."
+   "Scientists share their methods and data privately so that trusted colleagues can examine, repeat and challenge them.",
+   "Scientists publish their conclusions and a summary so that others can accept, quote and build on them.",
+   "Scientists publish their methods and data so that others can rank, grade and fund their research."
   ]
  },
  "phy1-s1.3.1": {
@@ -193,35 +193,35 @@
   "a": "Agreed terms, units and formats, so that results have the same meaning everywhere.",
   "d": [
    "Agreed terms, units and formats, so that results can be published more quickly.",
-   "Each country's own terms, units and formats, so that results have the same meaning everywhere.",
-   "Each country's own terms, units and formats, so that results can be published more quickly."
+   "Each journal's preferred terms, units and formats, so that results are easier to check.",
+   "Simple everyday words instead of technical terms, so that results can be understood by the public."
   ]
  },
  "phy1-s1.3.2": {
   "q": "What do international conventions such as the SI system allow, and when does the name Système International date from?",
   "a": "Scientists in any country can compare measurements directly; the name Système International dates from 1960.",
   "d": [
-   "Scientists in any country can compare measurements directly; the name Système International dates from 1860.",
-   "Scientists in any country can read each other's papers for free; the name Système International dates from 1960.",
-   "Scientists in any country can read each other's papers for free; the name Système International dates from 1860."
+   "Scientists in any country can measure to the same precision; the name Système International dates from 1860.",
+   "Scientists in any country can trust each other's results without checking them; the name Système International dates from 1914.",
+   "Scientists in any country can publish in one shared language; the name Système International dates from 1989."
   ]
  },
  "phy1-s1.3.3": {
-  "q": "Who checks a result in peer review before publication, and does this guarantee the paper is correct?",
+  "q": "Who checks a result before a scientific journal publishes it, and does this guarantee the paper is correct?",
   "a": "Independent experts check the methods, evidence and conclusions before publication, which catches mistakes but does not guarantee a paper is correct.",
   "d": [
-   "Independent experts check the methods, evidence and conclusions before publication, which catches mistakes and guarantees a paper is correct.",
-   "Editors of the journal check the methods, evidence and conclusions before publication, which catches mistakes but does not guarantee a paper is correct.",
-   "Editors of the journal check the methods, evidence and conclusions before publication, which catches mistakes and guarantees a paper is correct."
+   "The authors' own colleagues check the methods, evidence and conclusions before publication, which removes every error so a paper is certain to be correct.",
+   "A government agency checks the methods, evidence and conclusions before publication, which ranks the paper but does not catch mistakes.",
+   "The journal's editors check the spelling, layout and style before publication, which polishes a paper but says nothing about whether it is correct."
   ]
  },
  "phy1-s1.3.4": {
   "q": "What is reproducibility in science, and how is a result treated if it cannot be reproduced?",
   "a": "Others with different equipment and in different places get the same result from the published method; a result that cannot be reproduced is not accepted as established.",
   "d": [
-   "Others with different equipment and in different places get the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed.",
-   "The original scientists with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is not accepted as established.",
-   "The original scientists with the same equipment in the same place get the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed."
+   "A second team in the same laboratory with the same equipment gets the same result from the published method; a result that cannot be reproduced is still accepted once peer reviewed.",
+   "Others re-analyse the same data and reach the same conclusion by the published method; a result that cannot be reproduced is accepted if its authors are well known.",
+   "Other scientists read the published method and agree it sounds reasonable; a result that cannot be reproduced is accepted as established but marked tentative."
   ]
  }
 }

@@ -31,35 +31,35 @@
   "a": "To test whether the current through a resistor is directly proportional to the p.d. across it, at constant temperature.",
   "d": [
    "To test whether the current through a resistor is inversely proportional to the p.d. across it, at constant temperature.",
-   "To test whether the current through a resistor is directly proportional to the p.d. across it, at constant current.",
-   "To test whether the current through a resistor is inversely proportional to the p.d. across it, at constant current."
+   "To test whether the current through a resistor is directly proportional to the p.d. across it, at constant power.",
+   "To test whether the resistance of a resistor is directly proportional to the p.d. across it, at constant temperature."
   ]
  },
  "phy19-s2.4.2": {
-  "q": "Which graph of I against V verifies Ohm's law for a resistor?",
+  "q": "How is the graph of I against V plotted for a resistor, and what does a straight line through the origin show?",
   "a": "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a straight line through the origin shows I ∝ V.",
   "d": [
-   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a straight line with a positive intercept on the I axis shows I ∝ V.",
-   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a curve that flattens at higher V shows I ∝ V.",
-   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a curve that gets steeper at higher V shows I ∝ V."
+   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a straight line through the origin shows I ∝ V².",
+   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a straight line through the origin shows I ∝ 1/V.",
+   "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line; a straight line through the origin shows R ∝ V."
   ]
  },
  "phy19-s2.4.3": {
   "q": "What does the gradient of the I against V graph give for the resistor, and how is the result checked?",
   "a": "The gradient is 1/R, so R = 1/gradient; compare this with the value on the resistor or with an ohmmeter reading.",
   "d": [
-   "The gradient is 1/R, so R = 1/gradient; compare this with the p.d. marked on the supply or with a voltmeter reading.",
    "The gradient is R, so R = gradient; compare this with the value on the resistor or with an ohmmeter reading.",
-   "The gradient is R, so R = gradient; compare this with the p.d. marked on the supply or with a voltmeter reading."
+   "The area under the graph is 1/R, so R = 1/area; compare this with the value on the resistor or with an ohmmeter reading.",
+   "The intercept is 1/R, so R = 1/intercept; compare this with the value on the resistor or with an ohmmeter reading."
   ]
  },
  "phy19-s2.4.4": {
   "q": "What safety precautions apply when verifying Ohm's law with a resistor?",
   "a": "Use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.",
   "d": [
-   "Use a low voltage, go slightly above the current rating of the resistor, leave the supply on while changing the circuit, and remember the resistor can get warm.",
-   "Use a high voltage, don't exceed the current rating of the resistor, leave the supply on while changing the circuit, and remember the resistor can get warm.",
-   "Use a high voltage, go slightly above the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm."
+   "Use a low voltage, don't exceed the power rating of the supply, keep the supply off while changing the circuit, and remember the resistor can get warm.",
+   "Use a low voltage, don't exceed the power rating of the supply, leave the supply on a low setting while changing the circuit, and remember the supply can get warm.",
+   "Use a low voltage, don't exceed the current rating of the ammeter, leave the supply on a low setting while changing the circuit, and remember the supply can get warm."
   ]
  },
  "phy19-s2.4.6": {
@@ -67,17 +67,17 @@
   "a": "The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor.",
   "d": [
    "The voltmeter takes a very small current, so the ammeter reading is very slightly less than the current in the resistor.",
-   "The voltmeter takes a very small current, so the ammeter reading is much more than the current in the resistor.",
-   "The voltmeter takes a very small current, so the ammeter reading is much less than the current in the resistor."
+   "The voltmeter takes a very small current, so the ammeter reading is the same as the current in the resistor.",
+   "The voltmeter takes a very small current, so the ammeter reading differs by a small random amount from the current in the resistor."
   ]
  },
  "phy19-s2.4.b": {
   "q": "How are the readings taken in the Ohm's law investigation, and what is the evidence for the conclusion?",
   "a": "The readings are taken in equal steps and plotted; the shape of the graph is the evidence for the conclusion.",
   "d": [
-   "The readings are taken in equal steps and plotted; the size of the largest current is the evidence for the conclusion.",
+   "The readings are taken in equal steps and plotted; the gradient of the graph is the evidence for the conclusion.",
    "The readings are taken in steps that double each time and plotted; the shape of the graph is the evidence for the conclusion.",
-   "The readings are taken in steps that double each time and plotted; the size of the largest current is the evidence for the conclusion."
+   "The readings are taken in random steps and plotted; the average of the readings is the evidence for the conclusion."
   ]
  },
  "phy19-s2.5.0": {
@@ -85,17 +85,17 @@
   "a": "Check the units and the claimed temperature, because Ohm's law only holds at constant temperature.",
   "d": [
    "Check the units and the claimed temperature, because Ohm's law only holds at low currents.",
-   "Check the units and the number of readings, because Ohm's law only holds at constant temperature.",
-   "Check the units and the number of readings, because Ohm's law only holds at low currents."
+   "Check the units and the claimed length of wire, because Ohm's law only holds for short wires.",
+   "Check the units and the claimed material, because Ohm's law only holds for metals."
   ]
  },
  "phy19-s2.5.1": {
   "q": "How can you tell from secondary readings of V and I whether a conductor is ohmic?",
   "a": "Work out V/I for each row: if it is constant, within the scatter, the conductor is ohmic; or plot I against V and look for a straight line through the origin.",
   "d": [
-   "Work out V/I for each row: if it is constant, within the scatter, the conductor is ohmic; or plot I against V and look for a curve through the origin.",
-   "Work out V times I for each row: if it is constant, within the scatter, the conductor is ohmic; or plot I against V and look for a straight line through the origin.",
-   "Work out V times I for each row: if it is constant, within the scatter, the conductor is ohmic; or plot I against V and look for a curve through the origin."
+   "Work out V/I for each row: if it rises steadily, the conductor is ohmic; or plot I against V and look for a curve that flattens.",
+   "Work out V × I for each row: if it is constant, within the scatter, the conductor is ohmic; or plot I against V and look for a curve that falls.",
+   "Work out V/I for each row: if it is constant, within the scatter, the conductor is non-ohmic; or plot I against V and look for a curve through the origin."
   ]
  },
  "phy19-s2.5.4": {
@@ -138,63 +138,63 @@
   "q": "How is resistivity ρ found from R, l and A, and what is its unit?",
   "a": "ρ = RA/l, a constant that depends only on the material at a given temperature, measured in ohm metres (Ω m).",
   "d": [
-   "ρ = RA/l, a constant that depends only on the material at a given temperature, measured in ohms per metre (Ω m⁻¹).",
-   "ρ = Rl/A, a constant that depends only on the material at a given temperature, measured in ohm metres (Ω m).",
-   "ρ = Rl/A, a constant that depends only on the material at a given temperature, measured in ohms per metre (Ω m⁻¹)."
+   "ρ = Rl/A, a constant that depends only on the material at a given temperature, measured in ohms per metre (Ω m⁻¹).",
+   "ρ = R/(lA), a constant that depends only on the material at a given temperature, measured in ohms per cubic metre (Ω m⁻³).",
+   "ρ = RlA, a constant that depends only on the material at a given temperature, measured in ohm cubic metres (Ω m³)."
   ]
  },
  "phy19-s2.6.3": {
-  "q": "How do resistance and resistivity differ, and what do a short thick and a long thin copper wire show?",
+  "q": "Which statement correctly compares resistance and resistivity, and what do a short thick and a long thin copper wire show?",
   "a": "Resistance describes a piece of wire and changes with length and area; resistivity describes the material and does not. The two copper wires have the same resistivity but different resistances.",
   "d": [
-   "Resistance describes a piece of wire and changes with length and area; resistivity describes the material and does not. The two copper wires have the same resistance but different resistivities.",
-   "Resistivity describes a piece of wire and changes with length and area; resistance describes the material and does not. The two copper wires have the same resistivity but different resistances.",
-   "Resistivity describes a piece of wire and changes with length and area; resistance describes the material and does not. The two copper wires have the same resistance but different resistivities."
+   "Resistance describes the material and changes with temperature only; resistivity describes a piece of wire and changes with length and area. The two copper wires have the same resistance but different resistivities.",
+   "Resistance and resistivity both describe a piece of wire and both change with length and area. The two copper wires have different resistivities and different resistances.",
+   "Resistance and resistivity both describe the material and neither changes with size or shape. The two copper wires have the same resistivity and the same resistance."
   ]
  },
  "phy19-s2.6.4": {
   "q": "How does resistivity compare for a good conductor and for an insulator?",
   "a": "A good conductor has a low resistivity, and an insulator has a very high resistivity.",
   "d": [
-   "A good conductor has a high resistivity, and an insulator has a very low resistivity.",
-   "A good conductor has a low resistivity, and an insulator has a very low resistivity.",
-   "A good conductor has a high resistivity, and an insulator has a very high resistivity."
+   "A good conductor has a low resistivity that rises with the length of the wire, and an insulator has a very high resistivity.",
+   "A good conductor has a low resistivity, and an insulator has a very high resistivity that falls as the wire gets thicker.",
+   "A good conductor has a low resistivity that falls as the wire gets thicker, and an insulator has a very high resistivity."
   ]
  },
  "phy19-s2.6.5": {
   "q": "Which proportionality does a rheostat work on, and what does sliding its contact change?",
   "a": "A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit.",
   "d": [
-   "A rheostat works on R ∝ l: sliding the contact changes the cross-sectional area of wire in the circuit.",
-   "A rheostat works on R ∝ 1/A: sliding the contact changes the length of wire in the circuit.",
-   "A rheostat works on R ∝ 1/A: sliding the contact changes the cross-sectional area of wire in the circuit."
+   "A rheostat works on R ∝ 1/A: sliding the contact changes the cross-sectional area of wire in the circuit.",
+   "A rheostat works on R ∝ 1/l: sliding the contact changes the length of wire in the circuit.",
+   "A rheostat works on R ∝ l²: sliding the contact changes the length of wire in the circuit."
   ]
  },
  "phy19-s2.6.b": {
-  "q": "Can two wires of the same metal have different resistances, and which of resistance and resistivity depends on size and shape?",
+  "q": "What do two wires of the same metal show about resistance and resistivity?",
   "a": "Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.",
   "d": [
-   "Two wires of the same metal can have very different resistances. Resistivity depends on the size and shape of the piece, and resistance is the property of the material itself.",
-   "Two wires of the same metal have the same resistances. Resistivity depends on the size and shape of the piece, and resistance is the property of the material itself.",
-   "Two wires of the same metal have the same resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself."
+   "Two wires of the same metal can have very different resistivities. Resistivity depends on the size and shape of the piece, and resistance is the property of the material itself.",
+   "Two wires of the same metal can have very different resistances. Both resistance and resistivity depend on the size and shape of the piece, and each also depends on the material.",
+   "Two wires of the same metal have the same resistance. Resistance is the property of the material itself, and resistivity depends on the size and shape of the piece."
   ]
  },
  "phy19-s2.7.0": {
   "q": "What is the area of a round wire in terms of r and d, and how do mm² and mm convert to metres?",
   "a": "A = πr² = πd²/4, with r or d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.",
   "d": [
-   "A = πr² = πd²/4, with r or d in metres. 1 mm² = 10⁻³ m² and 1 mm = 10⁻⁶ m.",
    "A = 2πr = πd, with r or d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.",
-   "A = 2πr = πd, with r or d in metres. 1 mm² = 10⁻³ m² and 1 mm = 10⁻⁶ m."
+   "A = πr² = πd²/4, with r or d in metres. 1 mm² = 10⁻⁴ m² and 1 mm = 10⁻² m.",
+   "A = 2πr = πd, with r or d in metres. 1 mm² = 10⁻⁴ m² and 1 mm = 10⁻² m."
   ]
  },
  "phy19-s2.7.1": {
   "q": "How are a thin wire's diameter and length measured for a resistivity calculation, and how should the wire be held?",
   "a": "Measure the diameter with a micrometer screw gauge or digital callipers and the length with a metre stick, with the wire taut and no kinks.",
   "d": [
-   "Measure the diameter with a micrometer screw gauge or digital callipers and the length with a micrometer screw gauge, with the wire coiled up and kinked.",
-   "Measure the diameter with a ruler or a metre stick and the length with a metre stick, with the wire coiled up and kinked.",
-   "Measure the diameter with a ruler or a metre stick and the length with a micrometer screw gauge, with the wire taut and no kinks."
+   "Measure the diameter with a ruler held against the wire and the length with a metre stick, with the wire taut and no kinks.",
+   "Measure the diameter with a micrometer screw gauge or digital callipers and the length with a metre stick, with the wire slightly slack so it is not stretched.",
+   "Measure the diameter with a ruler held against the wire and the length with a metre stick, with the wire slightly slack so it is not stretched."
   ]
  },
  "phy19-s2.7.3": {
@@ -210,18 +210,18 @@
   "q": "What resistance does a 10 m copper wire of area 1.5 × 10⁻⁶ m² have, with ρ = 1.7 × 10⁻⁸ Ω m?",
   "a": "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω.",
   "d": [
-   "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 1.1 Ω.",
-   "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.011 Ω.",
-   "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 11 Ω."
+   "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻³ = 1.1 × 10⁻⁴ Ω.",
+   "R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁹ = 1.1 × 10² Ω.",
+   "R = 1.7 × 10⁻⁸ × 1.5 × 10⁻⁶/10 = 2.6 × 10⁻¹⁵ Ω."
   ]
  },
  "phy19-s2.7.b": {
   "q": "Why does a small change in a wire's diameter change its resistance so much, and what must you take care with?",
   "a": "Area depends on the radius squared, so a small change in the diameter makes a big change in resistance; take care with the area and its units.",
   "d": [
-   "Area depends on the radius squared, so a small change in the diameter makes only a small change in resistance; take care with the area and its units.",
-   "Area depends on the radius itself, so a small change in the diameter makes a big change in resistance; take care with the area and its units.",
-   "Area depends on the radius itself, so a small change in the diameter makes only a small change in resistance; take care with the area and its units."
+   "Length depends on the diameter squared, so a small change in the diameter makes a big change in resistance; take care with the length and its units.",
+   "Resistivity depends on the diameter squared, so a small change in the diameter makes a big change in resistance; take care with the resistivity and its units.",
+   "Area depends on the radius cubed, so a small change in the diameter makes a big change in resistance; take care with the area and its units."
   ]
  }
 }

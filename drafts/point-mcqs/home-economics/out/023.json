@@ -3,54 +3,54 @@
   "q": "What is a mortgage and how is it repaid, and what is interest in this context?",
   "a": "A long-term loan to buy property, repaid in regular monthly instalments over many years; interest is the cost of borrowing the money.",
   "d": [
-   "A long-term loan to buy property, repaid in regular monthly instalments over many years; interest is the tax paid on the purchase.",
-   "A short-term loan to buy property, repaid in one lump sum after a few years; interest is the cost of borrowing the money.",
-   "A short-term loan to buy property, repaid in one lump sum after a few years; interest is the tax paid on the purchase."
+   "A long-term loan to buy property, repaid in regular monthly instalments over many years; interest is the amount of the loan still owed.",
+   "A long-term loan to buy property, repaid in one lump sum when the house is sold; interest is the cost of borrowing the money.",
+   "A long-term loan to buy property, repaid in one lump sum when the house is sold; interest is the amount of the loan still owed."
   ]
  },
  "hom-housing-s2.0.5": {
   "q": "What does it mean that a mortgage is secured, and what is it called when the lender enforces this after missed repayments?",
   "a": "It is secured on the house itself, so the lender can take possession and sell it to recover the loan; this is called repossession.",
   "d": [
-   "It is secured on the house itself, so the lender can take possession and sell it to recover the loan; this is called arrears.",
-   "It is secured on the borrower's savings, so the lender can seize them and use the money to recover the loan; this is called repossession.",
-   "It is secured on the borrower's savings, so the lender can seize them and use the money to recover the loan; this is called arrears."
+   "It is secured on the house itself, so the lender can take possession and sell it to recover the loan; this is called default.",
+   "It is secured on the borrower's savings, so the lender can seize them and use the money to recover the loan; this is called a lien.",
+   "It is secured on the borrower's wages, so the lender can deduct them each month to recover the loan; this is called attachment of earnings."
   ]
  },
  "hom-housing-s2.0.b": {
   "q": "Why do most buyers borrow, and how is the amount they must borrow worked out?",
   "a": "Few buyers can pay from savings alone; the amount borrowed is the purchase price minus the deposit, plus any buying costs the buyer cannot pay from savings.",
   "d": [
-   "Few buyers can pay from savings alone; the amount borrowed is the purchase price plus the deposit, minus any buying costs the buyer cannot pay from savings.",
-   "Lenders require every buyer to take a mortgage; the amount borrowed is the purchase price minus the deposit, plus any buying costs the buyer cannot pay from savings.",
-   "Lenders require every buyer to take a mortgage; the amount borrowed is the purchase price plus the deposit, minus any buying costs the buyer cannot pay from savings."
+   "Few buyers can pay from savings alone; the amount borrowed is the purchase price minus the deposit, ignoring any buying costs.",
+   "Most buyers prefer to keep savings for furnishing; the amount borrowed is the purchase price minus the deposit, plus any buying costs the buyer cannot pay from savings.",
+   "Most buyers prefer to keep savings for furnishing; the amount borrowed is the full purchase price, plus any buying costs the buyer cannot pay from savings."
   ]
  },
  "hom-housing-s2.1.0": {
   "q": "Where do a buyer's own savings rank among the sources of finance for a home, and what do they make up?",
   "a": "They are the first source of finance, and they make up the deposit that lenders require before they will lend the balance.",
   "d": [
-   "They are the first source of finance, and they cover the survey fees that lenders require before they will lend the balance.",
    "They are the main source of finance, and they make up the deposit that lenders require before they will lend the balance.",
-   "They are the main source of finance, and they cover the survey fees that lenders require before they will lend the balance."
+   "They are the last source of finance, and they cover the stamp duty that lenders require before they will lend the balance.",
+   "They are the first source of finance, and they pay the first year of repayments that lenders require in advance."
   ]
  },
  "hom-housing-s2.1.1": {
   "q": "Which source is the main source of finance for buying a home, and why?",
   "a": "A mortgage from a bank or other lending institution, because it provides the large sum that savings cannot cover.",
   "d": [
-   "A mortgage from a bank or other lending institution, because it provides the smaller top-up that helps with the deposit.",
-   "A loan from a credit union or a local authority, because it provides the large sum that savings cannot cover.",
-   "A loan from a credit union or a local authority, because it provides the smaller top-up that helps with the deposit."
+   "A mortgage from a bank or other lending institution, because it is the quickest and cheapest source to arrange.",
+   "A local authority home loan, because it provides the large sum that savings cannot cover.",
+   "A local authority home loan, because it is the quickest and cheapest source to arrange."
   ]
  },
  "hom-housing-s2.1.2": {
   "q": "What backs a local authority home loan, and who is it for?",
   "a": "A government-backed loan for people who qualify but cannot get a commercial loan.",
   "d": [
-   "A government-backed loan for earners who want a lower rate than commercial loans.",
-   "A credit union-backed loan for people who qualify but cannot get a commercial loan.",
-   "A credit union-backed loan for earners who want a lower rate than commercial loans."
+   "A government-backed loan for first-time buyers who want a lower rate than commercial loans.",
+   "A government-backed loan for people who already own a home and want to trade up.",
+   "A government-backed loan for average earners who want a longer term than commercial loans."
   ]
  },
  "hom-housing-s2.1.4": {
@@ -58,8 +58,8 @@
   "a": "It can be a gift or a loan, and it is often used towards the deposit.",
   "d": [
    "It can be a gift or a loan, and it is often used towards the monthly mortgage instalments.",
-   "It can be a State grant or a loan, and it is often used towards the deposit.",
-   "It can be a State grant or a loan, and it is often used towards the monthly mortgage instalments."
+   "It can be a gift or a loan, and it is often used towards mortgage protection premiums.",
+   "It can be a gift or a loan, and it is often used towards furnishing the new home."
   ]
  },
  "hom-housing-s2.1.b": {
@@ -67,8 +67,8 @@
   "a": "They usually combine several sources: some money is the buyer's own, some is borrowed from a lender, and some comes from the State or family.",
   "d": [
    "They usually combine several sources: some money is the buyer's own, some is borrowed from a lender, and some comes from an employer or insurer.",
-   "They usually rely on one source at a time: either the buyer's own money, or a loan from a lender, or help from the State or family.",
-   "They usually rely on one source at a time: either the buyer's own money, or a loan from a lender, or help from an employer or insurer."
+   "They usually combine several sources: some money is the buyer's own, some is borrowed from a lender, and some comes from the builder or estate agent.",
+   "They usually combine several sources: some money is the buyer's own, some is borrowed from a lender, and some comes from a charity or the buyer's landlord."
   ]
  },
  "hom-housing-s2.2.0": {
@@ -84,9 +84,9 @@
   "q": "What does the loan-to-value limit cap, and how must the buyer cover the rest of the price?",
   "a": "The loan cannot exceed a set share of the property's value, so the buyer must provide the balance as a deposit.",
   "d": [
-   "The loan cannot exceed a set share of the property's value, so the buyer must pay the balance as stamp duty.",
-   "The loan cannot exceed a set share of the applicant's gross income, so the buyer must provide the balance as a deposit.",
-   "The loan cannot exceed a set share of the applicant's gross income, so the buyer must pay the balance as stamp duty."
+   "The loan cannot exceed a set share of the property's value, so the buyer must take out a second mortgage for the balance.",
+   "The loan cannot exceed a set share of the property's value, so the buyer must pay the balance to the lender as a one-off arrangement fee.",
+   "The loan cannot exceed a set share of the property's value, so the buyer must repay the balance as extra interest over the term."
   ]
  },
  "hom-housing-s2.2.2": {
@@ -94,17 +94,17 @@
   "a": "The applicant must be in stable, continuous work, and the self-employed supply accounts instead.",
   "d": [
    "The applicant must be in stable, continuous work, and the self-employed supply a P60 instead.",
-   "The applicant must have worked for one employer for ten years, and the self-employed supply accounts instead.",
-   "The applicant must have worked for one employer for ten years, and the self-employed supply a P60 instead."
+   "The applicant must be in stable, continuous work, and the self-employed supply payslips instead.",
+   "The applicant must be in stable, continuous work, and the self-employed supply a business plan instead."
   ]
  },
  "hom-housing-s2.2.5": {
   "q": "How is the term of a mortgage treated for an older applicant, and why?",
   "a": "An older applicant is usually offered a shorter term, so the loan ends before retirement.",
   "d": [
-   "An older applicant is usually offered a shorter term, so the monthly repayments stay smaller.",
-   "An older applicant is usually offered a longer term, so the loan ends before retirement.",
-   "An older applicant is usually offered a longer term, so the monthly repayments stay smaller."
+   "An older applicant is usually offered a longer term, so the monthly repayments stay smaller.",
+   "An older applicant is usually offered the same term as everyone else, so the lender treats all applicants equally.",
+   "An older applicant is usually offered a longer term, so the loan is repaid from a retirement lump sum."
   ]
  },
  "hom-housing-s2.2.7": {
@@ -120,9 +120,9 @@
   "q": "What does a lender assess before approving a mortgage, and who do the conditions protect?",
   "a": "Whether the applicant can repay the loan and whether the property is a suitable security; the conditions protect the lender.",
   "d": [
-   "Whether the applicant can repay the loan and whether the property is a suitable security; the conditions protect the borrower.",
-   "Whether the applicant is a first-time buyer and whether the property is a suitable security; the conditions protect the lender.",
-   "Whether the applicant is a first-time buyer and whether the property is a suitable security; the conditions protect the borrower."
+   "Whether the applicant can repay the loan and whether the property is a suitable security; the conditions protect the State.",
+   "Whether the applicant can repay the loan and whether the property is a suitable security; the conditions protect the insurer.",
+   "Whether the applicant can repay the loan and whether the property is a suitable security; the conditions protect the seller."
   ]
  },
  "hom-housing-s2.3.0": {
@@ -135,30 +135,30 @@
   ]
  },
  "hom-housing-s2.3.1": {
-  "q": "What happens to the mortgage if the borrower dies during the term, and what is the result for the family?",
+  "q": "With mortgage protection in place, what happens to the mortgage if the borrower dies during the term, and what is the result for the family?",
   "a": "The insurer repays the outstanding mortgage balance to the lender, so the family keeps the home.",
   "d": [
-   "The insurer repays the outstanding mortgage balance to the lender, so the family must sell the home.",
-   "The lender writes off the outstanding balance itself, so the family keeps the home.",
-   "The lender writes off the outstanding balance itself, so the family must sell the home."
+   "The mortgage passes to the borrower's family, so the family must keep up the repayments to keep the home.",
+   "The State repays the outstanding mortgage balance to the lender, so the family keeps the home.",
+   "The insurer repays only the interest owed to the lender, so the family must clear the capital to keep the home."
   ]
  },
  "hom-housing-s2.3.2": {
   "q": "Without mortgage protection cover, where does the remaining debt fall when the borrower dies, and what might that force?",
   "a": "The remaining debt falls on the borrower's family, who could be forced to sell the home.",
   "d": [
-   "The remaining debt falls on the borrower's family, who could be forced to take out a second mortgage.",
-   "The remaining debt falls on the borrower's family, who could be forced to cash in their pensions early.",
-   "The remaining debt falls on the borrower's family, who could be forced to repay the whole loan within a year."
+   "The remaining debt falls on the borrower's employer, who could be forced to pay it from the pension scheme.",
+   "The remaining debt falls on the lender, who could be forced to sell the home at a loss.",
+   "The remaining debt falls on the local authority, who could be forced to take over the home."
   ]
  },
  "hom-housing-s2.3.5": {
   "q": "Where may a borrower buy mortgage protection, and can the lender force the borrower to buy it from the lender?",
   "a": "From the lender's group scheme, an insurer or a broker; the borrower cannot be forced to buy it from the lender.",
   "d": [
-   "From the lender's group scheme, an insurer or a broker; the lender can insist it is bought through them.",
-   "From a credit union, a solicitor or an estate agent; the borrower cannot be forced to buy it from the lender.",
-   "From a credit union, a solicitor or an estate agent; the lender can insist it is bought through them."
+   "From the lender's group scheme, an insurer or a broker; the borrower must pay the lender a fee to use anyone else.",
+   "From the lender's group scheme, an insurer or a broker; the borrower must use the lender's scheme for the first five years.",
+   "From the lender's group scheme, the borrower's employer or a solicitor; the borrower cannot be forced to buy it from the lender."
   ]
  },
  "hom-housing-s2.3.7": {
@@ -174,18 +174,18 @@
   "q": "Which mortgage type needs no separate protection policy, and why?",
   "a": "An endowment mortgage, because its life assurance policy already covers the loan.",
   "d": [
-   "An endowment mortgage, because only interest is paid, so no capital is owed.",
-   "A tracker mortgage, because its life assurance policy already covers the loan.",
-   "A tracker mortgage, because only interest is paid, so no capital is owed."
+   "An annuity mortgage, because each repayment includes a built-in death benefit.",
+   "A pension-linked mortgage, because the pension scheme pays out the loan on death.",
+   "A tracker mortgage, because the lender's insurance already covers the loan."
   ]
  },
  "hom-housing-s2.3.b": {
   "q": "What risk makes mortgage protection necessary, and what does the policy protect?",
   "a": "The borrower could die before the large debt is repaid; the policy protects the lender's loan and the borrower's family.",
   "d": [
-   "The borrower could die before the large debt is repaid; the policy protects the house from fire and flood damage.",
    "The borrower could lose their job before the large debt is repaid; the policy protects the lender's loan and the borrower's family.",
-   "The borrower could lose their job before the large debt is repaid; the policy protects the house from fire and flood damage."
+   "The borrower could die before the large debt is repaid; the policy protects the borrower's savings and the lender's profits.",
+   "The interest rate could rise before the large debt is repaid; the policy protects the lender's loan and the borrower's family."
   ]
  },
  "hom-housing-s2.4.0": {
@@ -210,9 +210,9 @@
   "q": "How is a pension-linked mortgage repaid, and why was it popular with self-employed people?",
   "a": "The loan is repaid from the pension lump sum on retirement, and it was popular with the self-employed for tax relief on pension contributions.",
   "d": [
-   "The loan is repaid from the pension lump sum on retirement, and it was popular with the self-employed for a low rate tied to the ECB.",
-   "The loan is repaid from the maturing life assurance policy, and it was popular with the self-employed for tax relief on pension contributions.",
-   "The loan is repaid from the maturing life assurance policy, and it was popular with the self-employed for a low rate tied to the ECB."
+   "The loan is repaid from a maturing life assurance policy on retirement, and it was popular with the self-employed for the bonus paid on the policy.",
+   "The loan is repaid from the pension lump sum on retirement, and it was popular with the self-employed for needing no mortgage protection.",
+   "The loan is repaid from the buyer's savings account on retirement, and it was popular with the self-employed for tax relief on savings interest."
   ]
  },
  "hom-housing-s2.4.4": {
@@ -220,8 +220,8 @@
   "a": "The borrower pays only the interest for a period, so the capital is still owed at the end; it is rarely offered.",
   "d": [
    "The borrower pays only the interest for a period, so the capital is still owed at the end; it is the most common type.",
-   "The borrower pays interest and capital together for a period, so the amount owed falls over time; it is rarely offered.",
-   "The borrower pays interest and capital together for a period, so the amount owed falls over time; it is the most common type."
+   "The borrower pays only the interest for a period, so the capital is cancelled at the end; it is rarely offered.",
+   "The borrower pays only the interest for a period, so the capital is cancelled at the end; it is the most common type."
   ]
  }
 }

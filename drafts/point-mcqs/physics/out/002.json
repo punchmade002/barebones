@@ -3,18 +3,18 @@
   "q": "In recognising bias, what does confirmation bias involve?",
   "a": "Favouring evidence that fits what you already believe about the topic.",
   "d": [
-   "Using a sample that is not representative of the whole group.",
-   "Letting those who paid for the work shape what is reported.",
-   "Favouring evidence that comes from the source you read most recently."
+   "Favouring evidence that comes from the most recent source you read.",
+   "Favouring evidence that was produced by the biggest research team.",
+   "Favouring evidence that is easiest to display on a graph."
   ]
  },
  "phy1-s1.7.3": {
   "q": "In recognising bias, what does sampling bias involve?",
   "a": "Using a sample that is not representative of the whole group.",
   "d": [
-   "Letting a sponsor who gains from the result shape what is reported.",
-   "Choosing only the results that support the view you hold.",
-   "Drawing a graph whose scale exaggerates the change in the data."
+   "Using a sample that was measured with a different instrument each time.",
+   "Using a sample that was tested twice and then averaged.",
+   "Using a sample that costs more than the study's budget allows."
   ]
  },
  "phy1-s1.7.4": {
@@ -30,17 +30,17 @@
   "q": "How can you reduce your own bias when gathering evidence?",
   "a": "Use several independent sources, include sources that disagree, and record all the evidence, not only what supports your view.",
   "d": [
-   "Use one trusted source, include sources that disagree, and record all the evidence, not only what supports your view.",
-   "Use several independent sources, include sources that disagree, and record the strongest evidence, not everything you found.",
-   "Use one trusted source, include sources that disagree, and record the strongest evidence, not everything you found."
+   "Use sources recommended by a teacher, include sources that agree, and record the evidence that best supports your view.",
+   "Use sources written by one author, avoid sources that disagree, and record only the evidence that you can explain.",
+   "Use the most recent source, include sources you already know, and record the strongest evidence on your topic."
   ]
  },
  "phy1-s1.7.b": {
   "q": "What does bias do to evidence?",
   "a": "It bends the evidence towards a conclusion that was chosen in advance.",
   "d": [
-   "It bends the evidence towards a conclusion that follows from the data collected.",
-   "It weakens the evidence until no firm conclusion can be drawn at all.",
+   "It bends the evidence towards a conclusion that most scientists favour.",
+   "It adds random error that makes the results scatter unpredictably.",
    "It removes the evidence that is hard to measure from the final record."
   ]
  },
@@ -48,18 +48,18 @@
   "q": "When evaluating a media-based argument about science, what steps should you take?",
   "a": "Separate the claim from the evidence, check the evidence really supports the claim, and check the original source if one is named.",
   "d": [
-   "Separate the claim from the evidence, check the evidence really supports the claim, and trust the source if one is named.",
-   "Combine the claim and evidence into one summary, check the evidence really supports the claim, and check the original source if one is named.",
-   "Combine the claim and evidence into one summary, check the evidence really supports the claim, and trust the source if one is named."
+   "Count how many experts are quoted, check the evidence is recent, and check the original source if one is named.",
+   "Count how many experts are quoted, check the evidence really supports the claim, and check how often the story has been shared.",
+   "Separate the claim from the evidence, check the evidence is recent, and check how often the story has been shared."
   ]
  },
  "phy1-s1.8.1": {
   "q": "Which four warning signs should you look for when checking a media argument about science?",
   "a": "Correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given without context.",
   "d": [
-   "Causation presented as correlation, an unrepresentative sample, a missing comparison, and a number given without context.",
-   "Correlation presented as cause, an oversized sample, a missing comparison, and a number given without context.",
-   "Causation presented as correlation, an oversized sample, a missing comparison, and a number given without context."
+   "Correlation presented as cause, a study done in one lab, a surprising result, and a number given without context.",
+   "Correlation presented as cause, a study done in one lab, a missing comparison, and a figure given as a percentage.",
+   "Correlation presented as cause, an unrepresentative sample, a surprising result, and a figure given as a percentage."
   ]
  },
  "phy1-s1.8.2": {
@@ -67,8 +67,8 @@
   "a": "Two quantities rising together does not show that one causes the other; a controlled experiment or a mechanism is needed.",
   "d": [
    "Two quantities rising together does not show that one causes the other; a larger sample or a trend line is needed.",
-   "Two quantities rising together does not show that they are related; a controlled experiment or a mechanism is needed.",
-   "Two quantities rising together does not show that they are related; a larger sample or a trend line is needed."
+   "Two quantities rising together does not show that one causes the other; a repeat survey or a more precise instrument is needed.",
+   "Two quantities rising together does not show that one causes the other; a second correlation or a longer time period is needed."
   ]
  },
  "phy1-s1.8.3": {
@@ -76,38 +76,38 @@
   "a": "They can overstate the evidence; the original paper often states the limits.",
   "d": [
    "They can overstate the evidence; the press release often states the limits.",
-   "They can understate the evidence; the original paper often states the limits.",
-   "They can understate the evidence; the press release often states the limits."
+   "They can overstate the evidence; the article's opening paragraph often states the limits.",
+   "They can overstate the evidence; the university's news page often states the limits."
   ]
  },
  "phy1-s1.8.4": {
   "q": "What are the typical features of pseudoscience?",
   "a": "It tends to be untestable, relies on anecdotes or authority instead of evidence, and avoids peer review.",
   "d": [
-   "It tends to be untestable, relies on anecdotes or authority instead of evidence, and welcomes peer review.",
-   "It tends to be untestable, relies on controlled experiments instead of anecdotes or authority, and avoids peer review.",
-   "It tends to be untestable, relies on controlled experiments instead of anecdotes or authority, and welcomes peer review."
+   "It tends to be too new to test, relies on one famous experiment instead of anecdotes or authority, and avoids peer review.",
+   "It tends to be too new to test, relies on anecdotes or authority instead of evidence, and welcomes peer review.",
+   "It tends to be untestable, relies on one famous experiment instead of anecdotes or authority, and welcomes peer review."
   ]
  },
  "phy1-s1.8.5": {
   "skip": true
  },
  "phy1-s1.8.7": {
-  "q": "A site claims houses with solar panels use 40% less electricity. Which two further questions should you ask?",
+  "q": "A site claims houses with solar panels use 40% less electricity. Which two questions should you ask about the evidence?",
   "a": "Whether the houses were otherwise similar, and whether the figure was measured or estimated.",
   "d": [
-   "Whether the panels were all made by one company, and whether the figure was measured or estimated.",
-   "Whether the houses were otherwise similar, and whether the figure was quoted in kilowatt-hours or euro.",
-   "Whether the panels were all made by one company, and whether the figure was quoted in kilowatt-hours or euro."
+   "Whether the panels were all installed in the same year, and whether the figure was measured or estimated.",
+   "Whether the houses were otherwise similar, and whether the figure was shown in a graph or a table.",
+   "Whether the panels were all installed in the same year, and whether the figure was shown in a graph or a table."
   ]
  },
  "phy1-s1.8.b": {
   "q": "What does taking a media claim about science apart into claim and evidence show?",
   "a": "Whether the argument in the story or advert holds up.",
   "d": [
-   "Whether the story or advert was written by a qualified scientist.",
-   "Whether the claim in the story or advert will be widely shared.",
-   "Whether the story or advert is recent enough to be reliable."
+   "Whether the story or advert was written to sell something.",
+   "Whether the claim in the story or advert has been made before.",
+   "Whether the topic of the story or advert matters to most readers."
   ]
  },
  "phy1-s1.9.0": {
@@ -151,53 +151,53 @@
   "a": "A clear claim, evidence, balance and references; balance means including a drawback or limit, not only the benefits.",
   "d": [
    "A clear claim, evidence, balance and a glossary; balance means including a drawback or limit, not only the benefits.",
-   "A clear claim, evidence, balance and references; balance means including a second example, not only the first one.",
-   "A clear claim, evidence, balance and a glossary; balance means including a second example, not only the first one."
+   "A clear claim, evidence, balance and references; balance means including both words and diagrams, not only one.",
+   "A clear claim, evidence, balance and a glossary; balance means including both words and diagrams, not only one."
   ]
  },
  "phy1-s1.9.b": {
   "q": "What should a good answer about a scientist's contribution cover?",
   "a": "The work done and the consequences, both good and bad.",
   "d": [
-   "The work done and the consequences, but only the good.",
-   "The life story and the consequences, both good and bad.",
-   "The life story and the consequences, but only the good."
+   "The scientist's background and the consequences, both good and bad.",
+   "The work done and the effect on the scientist's own reputation.",
+   "The scientist's background and the effect on their own reputation."
   ]
  },
  "phy1-s1.10.0": {
   "q": "In weighing a technology, what does the economic consideration cover, and what is an example?",
   "a": "Cost and who pays, for example the cost of generating electricity.",
   "d": [
-   "Cost and who pays, for example access to medical imaging.",
-   "Effects on the environment and future generations, for example the cost of generating electricity.",
-   "Effects on the environment and future generations, for example access to medical imaging."
+   "Effects on people and communities, for example access to medical imaging.",
+   "Effects on the environment, for example carbon emissions of power stations.",
+   "Right and wrong in its use, for example who owns the data it collects."
   ]
  },
  "phy1-s1.10.1": {
   "q": "In weighing a technology, what does the social consideration cover, and what is an example?",
   "a": "Effects on people and communities, for example access to medical imaging.",
   "d": [
-   "Effects on people and communities, for example the cost of generating electricity.",
-   "Right and wrong in how it is used, for example access to medical imaging.",
-   "Right and wrong in how it is used, for example the cost of generating electricity."
+   "Cost and who pays, for example the cost of generating electricity.",
+   "Effects on the environment, for example carbon emissions of power stations.",
+   "Right and wrong in its use, for example whether it may be used for weapons."
   ]
  },
  "phy1-s1.10.2": {
   "q": "In weighing a technology, what does the sustainability consideration cover, and what is an example?",
   "a": "Effects on the environment and on future generations, for example carbon emissions of power stations.",
   "d": [
-   "Effects on the environment and on future generations, for example access to medical imaging.",
-   "Cost and who pays, for example carbon emissions of power stations.",
-   "Cost and who pays, for example access to medical imaging."
+   "Cost and who pays, now and in the future, for example the cost of generating electricity at power stations.",
+   "Effects on people and communities, for example access to medical imaging in small towns and villages.",
+   "Right and wrong in how it is used, for example who owns the data a technology collects."
   ]
  },
  "phy1-s1.10.3": {
   "q": "In weighing a technology, what does the ethical consideration cover, and what are examples?",
   "a": "Right and wrong in how a technology is used, for example who owns the data it collects, or whether it may be used for weapons.",
   "d": [
-   "Right and wrong in how a technology is used, for example how much it costs to run, or how many people can reach it.",
-   "Effects on people and communities, for example who owns the data it collects, or whether it may be used for weapons.",
-   "Effects on people and communities, for example how much it costs to run, or how many people can reach it."
+   "Cost and who pays for a technology, for example the cost of generating electricity, or who funds a power station.",
+   "Effects on people and communities, for example access to medical imaging, or how many people can reach a hospital.",
+   "Effects on the environment and on future generations, for example carbon emissions of power stations, or how long fuel will last."
   ]
  },
  "phy1-s1.10.4": {

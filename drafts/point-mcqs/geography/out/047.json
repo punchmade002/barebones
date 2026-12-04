@@ -1,10 +1,10 @@
 {
  "geo-region-continental-s1.69.1": {
-  "q": "Which cities does India's Golden Triangle link, and which of them is the 'Pink City' of Rajasthan?",
+  "q": "Which cities does India's Golden Triangle link, and which one of those cities is the 'Pink City' of Rajasthan?",
   "a": "Delhi, Agra and Jaipur; Jaipur is the 'Pink City' of Rajasthan.",
   "d": [
-   "Delhi, Agra and Jaipur; Jodhpur is the 'Pink City' of Rajasthan.",
-   "Delhi, Agra and Jodhpur; Jaipur is the 'Pink City' of Rajasthan.",
+   "Delhi, Jaipur and Jodhpur; Jodhpur is the 'Pink City' of Rajasthan.",
+   "Delhi, Agra and Udaipur; Udaipur is the 'Pink City' of Rajasthan.",
    "Delhi, Agra and Jodhpur; Jodhpur is the 'Pink City' of Rajasthan."
   ]
  },
@@ -13,17 +13,17 @@
   "a": "Its royal history.",
   "d": [
    "Its colonial history.",
-   "Its farming history.",
-   "Its Portuguese history."
+   "Its religious history.",
+   "Its trading history."
   ]
  },
  "geo-region-continental-s1.70.1": {
   "q": "Which park is India's first national park (1936), and which UNESCO park is known for the one-horned rhinoceros?",
   "a": "Jim Corbett is the first national park; Kaziranga is the rhinoceros site.",
   "d": [
-   "Jim Corbett is the first national park; Ranthambore is the rhinoceros site.",
-   "Kaziranga is the first national park; Kaziranga is the rhinoceros site.",
-   "Kaziranga is the first national park; Ranthambore is the rhinoceros site."
+   "Ranthambore is the first national park; Kanha is the rhinoceros site.",
+   "Kanha is the first national park; Ranthambore is the rhinoceros site.",
+   "Ranthambore is the first national park; Jim Corbett is the rhinoceros site."
   ]
  },
  "geo-region-continental-s1.70.2": {
@@ -49,35 +49,35 @@
   "a": "Mughal and Hindu monuments, religion and festivals.",
   "d": [
    "Mughal and Hindu monuments, language and sport.",
-   "Mughal and Buddhist monuments, religion and festivals.",
-   "Mughal and Buddhist monuments, language and sport."
+   "Mughal and Hindu monuments, religion and nightlife.",
+   "Mughal and Hindu monuments, shopping and sport."
   ]
  },
  "geo-region-continental-s1.71.1": {
   "q": "What range of physical landscapes draws visitors to India, from the coast to the mountains?",
   "a": "Varied landscapes, from beaches and backwaters to the Himalayas.",
   "d": [
-   "Varied landscapes, from beaches and backwaters to the Andes.",
-   "Varied landscapes, from fjords and tundra to the Himalayas.",
-   "Varied landscapes, from fjords and tundra to the Andes."
+   "Varied landscapes, from beaches and backwaters to the Alps.",
+   "Varied landscapes, from beaches and backwaters to the Urals.",
+   "Varied landscapes, from beaches and backwaters to the Atlas Mountains."
   ]
  },
  "geo-region-continental-s1.71.2": {
-  "q": "When is India's tourist-friendly winter, what is it like, and who does it suit?",
+  "q": "When is India's tourist-friendly season, what is the weather like, and who does it suit?",
   "a": "October to March, warm and dry, suiting visitors escaping the European cold.",
   "d": [
-   "June to September, warm and dry, suiting visitors escaping the European cold.",
-   "October to March, hot and wet, suiting visitors escaping the European cold.",
-   "June to September, hot and wet, suiting visitors escaping the European cold."
+   "June to September, warm and wet, suiting visitors who enjoy monsoon scenery.",
+   "April to June, hot and dry, suiting visitors seeking beach heat.",
+   "July to September, cool and dry, suiting visitors escaping the European heat."
   ]
  },
  "geo-region-continental-s1.71.3": {
-  "q": "Which cost-related reason draws visitors to India?",
+  "q": "Which price-related factor is listed among the reasons tourists choose India?",
   "a": "Low costs for travellers.",
   "d": [
-   "Low fares on flights from Europe.",
-   "Low taxes on foreign visitors.",
-   "Low prices for imported goods."
+   "Free visas for all nationalities.",
+   "Free entry to all heritage sites.",
+   "Low taxes on duty-free goods."
   ]
  },
  "geo-region-continental-s1.71.4": {
@@ -85,8 +85,8 @@
   "a": "Spiritual tourism, yoga, Ayurveda and medical tourism.",
   "d": [
    "Spiritual tourism, tai chi, Ayurveda and medical tourism.",
-   "Spiritual tourism, yoga, Ayurveda and wine tourism.",
-   "Spiritual tourism, tai chi, Ayurveda and wine tourism."
+   "Spiritual tourism, yoga, acupuncture and medical tourism.",
+   "Spiritual tourism, tai chi, acupuncture and medical tourism."
   ]
  },
  "geo-region-continental-s1.72.0": {
@@ -117,12 +117,12 @@
   ]
  },
  "geo-region-continental-s1.72.3": {
-  "q": "Which airline leads the low-cost carriers that have improved access to India, and what is its status?",
+  "q": "Which airline leads the low-cost carriers that have improved access to India, and how is it described?",
   "a": "IndiGo, India's largest airline.",
   "d": [
-   "Air India, India's largest airline.",
-   "SpiceJet, India's largest airline.",
-   "Vistara, India's largest airline."
+   "Air India, India's oldest airline.",
+   "SpiceJet, India's first low-cost airline.",
+   "Vistara, India's premium full-service airline."
   ]
  },
  "geo-region-continental-s1.72.4": {
@@ -147,9 +147,9 @@
   "q": "What has air pollution done to the Taj Mahal, and what has the Supreme Court restricted around it?",
   "a": "It has discoloured the white marble; polluting industry around it was restricted.",
   "d": [
-   "It has discoloured the white marble; tourist coaches around it were restricted.",
-   "It has cracked the foundations; polluting industry around it was restricted.",
-   "It has cracked the foundations; tourist coaches around it were restricted."
+   "It has blackened the red sandstone gateway; polluting industry around it was restricted.",
+   "It has discoloured the white marble; farming and irrigation around it was restricted.",
+   "It has blackened the red sandstone gateway; farming and irrigation around it was restricted."
   ]
  },
  "geo-region-continental-s1.102.2": {
@@ -166,8 +166,8 @@
   "a": "A smaller river that flows into a larger river, adding its water to it.",
   "d": [
    "A smaller river that branches off a larger river, taking water from it.",
-   "A larger river that flows into a smaller river, adding its water to it.",
-   "A larger river that branches off a smaller river, taking water from it."
+   "The point where two rivers meet, adding their water together.",
+   "The end of a river where it enters the sea, adding its water to the ocean."
   ]
  },
  "geo-rivers-s1.0.3": {
@@ -183,9 +183,9 @@
   "q": "How does a river's gradient change from source to mouth, and what shape does that give the long profile?",
   "a": "Steep near the source and gentle near the mouth, making the profile concave.",
   "d": [
-   "Gentle near the source and steep near the mouth, making the profile concave.",
    "Steep near the source and gentle near the mouth, making the profile convex.",
-   "Gentle near the source and steep near the mouth, making the profile convex."
+   "Steep near the source and gentle near the mouth, making the profile straight.",
+   "Steep near the source and gentle near the mouth, making the profile stepped."
   ]
  },
  "geo-rivers-s1.2.0": {
@@ -211,8 +211,8 @@
   "a": "Vertical erosion, deepening the bed, so valleys are cut downwards.",
   "d": [
    "Lateral erosion, widening the valley, so valleys are cut sideways.",
-   "Vertical erosion, deepening the bed, so valleys become wide.",
-   "Lateral erosion, widening the valley, so valleys are cut downwards."
+   "Deposition, building up the bed, so valleys are filled upwards.",
+   "Chemical erosion, dissolving the banks, so valleys are cut inwards."
   ]
  },
  "geo-rivers-s1.2.4": {

@@ -3,9 +3,9 @@
   "q": "What transport advantage helps east-coast visitors reach other places easily, and from which city does it radiate?",
   "a": "Good motorway and rail links radiate from Dublin, so visitors can reach other places easily.",
   "d": [
-   "Good motorway and rail links radiate from Cork, so visitors can reach other places easily.",
-   "Good motorway and ferry links radiate from Dublin, so visitors can reach other places easily.",
-   "Good motorway and ferry links radiate from Cork, so visitors can reach other places easily."
+   "Good motorway and rail links radiate from Drogheda, so visitors can reach other places easily.",
+   "Good motorway and rail links radiate from Wexford, so visitors can reach other places easily.",
+   "Good motorway and rail links radiate from Dundalk, so visitors can reach other places easily."
   ]
  },
  "geo-economic-activities-s1.41.1": {
@@ -31,8 +31,8 @@
   "a": "Negative: erosion on the Carrauntoohil paths and litter on popular trails.",
   "d": [
    "Negative: erosion on the Carrauntoohil paths and forest fires on popular trails.",
-   "Negative: flooding on the Carrauntoohil paths and litter on popular trails.",
-   "Negative: flooding on the Carrauntoohil paths and forest fires on popular trails."
+   "Negative: traffic congestion on the Carrauntoohil paths and litter on popular trails.",
+   "Negative: traffic congestion on the Carrauntoohil paths and forest fires on popular trails."
   ]
  },
  "geo-economic-activities-s1.58.1": {
@@ -48,72 +48,72 @@
   "q": "What defines a bulk-reducing industry, where does its plant locate, and which examples fit?",
   "a": "The raw material loses weight in processing, so the plant locates near the raw material. Examples: alumina refining, dairy processing.",
   "d": [
-   "The raw material loses weight in processing, so the plant locates near the market. Examples: brewing, soft drinks bottling.",
-   "The product gains weight in processing, so the plant locates near the raw material. Examples: brewing, soft drinks bottling.",
-   "The product gains weight in processing, so the plant locates near the market. Examples: alumina refining, dairy processing."
+   "The raw material loses weight in processing, so the plant locates near the raw material. Examples: brewing, soft drinks bottling.",
+   "The raw material loses weight in processing, so the plant locates near the raw material. Examples: bakeries, brewing.",
+   "The raw material loses weight in processing, so the plant locates near the raw material. Examples: bakeries, soft drinks bottling."
   ]
  },
  "geo-economic-activities-s2.0.1": {
   "q": "What defines a bulk-gaining industry, where does its plant locate, and which examples fit?",
   "a": "The product gains weight in production, so the plant locates near the market. Examples: brewing, soft drinks bottling.",
   "d": [
-   "The product gains weight in production, so the plant locates near the raw material. Examples: alumina refining, dairy processing.",
-   "The raw material loses weight in production, so the plant locates near the market. Examples: alumina refining, dairy processing.",
-   "The raw material loses weight in production, so the plant locates near the raw material. Examples: brewing, soft drinks bottling."
+   "The product gains weight in production, so the plant locates near the market. Examples: alumina refining, dairy processing.",
+   "The product gains weight in production, so the plant locates near the market. Examples: fish processing, mining.",
+   "The product gains weight in production, so the plant locates near the market. Examples: dairy processing, mining."
   ]
  },
  "geo-economic-activities-s2.0.b": {
   "q": "What is the least-cost principle of industrial location, who set it out and when, and what does it depend on?",
   "a": "Firms locate where total transport costs are lowest, as Alfred Weber set out in 1909, depending on whether processing makes materials lighter or heavier.",
   "d": [
-   "Firms locate where total transport costs are lowest, as Walter Christaller set out in 1933, depending on the size of the market they serve.",
-   "Firms locate where total labour costs are lowest, as Alfred Weber set out in 1909, depending on the size of the market they serve.",
-   "Firms locate where total labour costs are lowest, as Walter Christaller set out in 1933, depending on whether processing makes materials lighter or heavier."
+   "Firms locate where total transport costs are lowest, as Alfred Weber set out in 1933, depending on whether processing makes materials lighter or heavier.",
+   "Firms locate where total transport costs are lowest, as Walter Christaller set out in 1909, depending on whether processing makes materials lighter or heavier.",
+   "Firms locate where total transport costs are lowest, as Walter Christaller set out in 1933, depending on whether processing makes materials lighter or heavier."
   ]
  },
  "geo-economic-activities-s2.1.0": {
   "q": "What is a footloose industry, and what does that allow it to do?",
   "a": "One that is not tied to a raw material or a market, so it is free to choose its location.",
   "d": [
-   "One that is not tied to a workforce or a grant, so it is free to choose its location.",
-   "One that is not tied to a raw material or a market, so it locates beside the nearest port.",
-   "One that is not tied to a workforce or a grant, so it locates beside the nearest port."
+   "One that is tied to a raw material or a market, so it must locate close to it.",
+   "One that is tied to a skilled workforce or a grant, so it must locate where they are.",
+   "One that moves from site to site every few years, so it can follow the cheapest rents."
   ]
  },
  "geo-economic-activities-s2.1.2": {
   "q": "In location terms, what are a company's headquarters (HQ) and its research and development (R&D)?",
   "a": "HQ is the head office where a company's main decisions are made; R&D is the work of designing new products and processes.",
   "d": [
-   "HQ is the head office where a company's main decisions are made; R&D is the work of marketing new products abroad.",
-   "HQ is the main factory where a company's products are made; R&D is the work of designing new products and processes.",
-   "HQ is the main factory where a company's products are made; R&D is the work of marketing new products abroad."
+   "HQ is the head office where a company's main decisions are made; R&D is the work of testing finished goods before they are shipped.",
+   "HQ is the registered office where a company's accounts are filed; R&D is the work of designing new products and processes.",
+   "HQ is the registered office where a company's accounts are filed; R&D is the work of testing finished goods before they are shipped."
   ]
  },
  "geo-economic-activities-s2.1.3": {
   "q": "How do a greenfield site and a brownfield site differ as locations for a new plant?",
   "a": "Greenfield is undeveloped land on which a new plant is built; brownfield is land already built on, often a former industrial site.",
   "d": [
-   "Greenfield is undeveloped land on which a new plant is built; brownfield is protected land set aside as a nature reserve.",
-   "Greenfield is land set aside as a public park in a city centre; brownfield is land already built on, often a former industrial site.",
-   "Greenfield is land set aside as a public park in a city centre; brownfield is protected land set aside as a nature reserve."
+   "Greenfield is land already built on, often a former industrial site; brownfield is undeveloped land on which a new plant is built.",
+   "Greenfield is undeveloped land on which a new plant is built; brownfield is land owned by the state and leased to firms.",
+   "Greenfield is land owned by the state and leased to firms; brownfield is land already built on, often a former industrial site."
   ]
  },
  "geo-economic-activities-s2.1.4": {
   "q": "What is an industrial estate or business park, and what is already in place there?",
   "a": "A serviced area of land set aside for firms, with roads and utilities already in place.",
   "d": [
-   "A serviced area of land set aside for firms, with shops and schools already in place.",
-   "A serviced area of land set aside for housing, with roads and utilities already in place.",
-   "A serviced area of land set aside for housing, with shops and schools already in place."
+   "A serviced area of land set aside for firms, with planning permission and grants already in place.",
+   "A serviced area of land set aside for one large multinational, with roads and utilities already in place.",
+   "A serviced area of land set aside for one large multinational, with planning permission and grants already in place."
   ]
  },
  "geo-economic-activities-s2.1.5": {
   "q": "What is a cluster (agglomeration) of firms, and what do the firms in it share?",
   "a": "Firms in the same or related industries grouped together, sharing skills, suppliers and research.",
   "d": [
-   "Firms in the same or related industries grouped together, sharing land, taxes and grants.",
-   "Firms in unrelated industries grouped together, sharing skills, suppliers and research.",
-   "Firms in unrelated industries grouped together, sharing land, taxes and grants."
+   "Firms in the same or related industries grouped together, sharing a head office, a brand and profits.",
+   "Firms owned by the same parent company grouped together, sharing skills, suppliers and research.",
+   "Firms owned by the same parent company grouped together, sharing a head office, a brand and profits."
   ]
  },
  "geo-economic-activities-s2.1.7": {
@@ -129,9 +129,9 @@
   "q": "How do weight-losing raw materials affect where processing locates, and what does that keep down?",
   "a": "Weight-losing raw materials pull processing towards their source or a port where they arrive, which keeps the cost of moving heavy loads down.",
   "d": [
-   "Weight-losing raw materials pull processing towards the market or an airport where they arrive, which keeps wage costs down.",
-   "Light, high-value raw materials pull processing towards their source or a port where they arrive, which keeps wage costs down.",
-   "Light, high-value raw materials pull processing towards the market or an airport where they arrive, which keeps the cost of moving heavy loads down."
+   "Weight-losing raw materials pull processing towards the market or an airport near customers, which keeps the cost of delivering finished goods down.",
+   "Weight-losing raw materials pull processing towards areas of cheap labour or a town with a large workforce, which keeps wage costs down.",
+   "Weight-losing raw materials pull processing towards a motorway junction or a business park, which keeps the cost of renting premises down."
   ]
  },
  "geo-economic-activities-s2.2.1": {
@@ -156,9 +156,9 @@
   "q": "What do high-technology and service firms seek in a location, and what does standardised assembly seek?",
   "a": "High-technology and service firms seek graduates because their work needs advanced skills; standardised assembly seeks low wages.",
   "d": [
-   "High-technology and service firms seek graduates because their work needs advanced skills; standardised assembly seeks skilled technicians.",
-   "High-technology and service firms seek cheap land because their work needs large sites; standardised assembly seeks low wages.",
-   "High-technology and service firms seek cheap land because their work needs large sites; standardised assembly seeks skilled technicians."
+   "High-technology and service firms seek graduates because their work needs advanced skills; standardised assembly seeks graduates.",
+   "High-technology and service firms seek low wages because their work is routine; standardised assembly seeks low wages.",
+   "High-technology and service firms seek low wages because their work is routine; standardised assembly seeks graduates."
   ]
  },
  "geo-economic-activities-s2.3.0": {
@@ -174,9 +174,9 @@
   "q": "Which goods suit air freight from airports, and why can they afford it?",
   "a": "Light, high-value, time-sensitive goods such as pharmaceuticals, medical devices and microchips, because their high price can bear the high cost of air transport.",
   "d": [
-   "Light, high-value, time-sensitive goods such as pharmaceuticals, medical devices and microchips, because air freight is the cheapest way to move them over long distances.",
-   "Heavy, high-value, bulky goods such as cars, machine tools and ship engines, because their high price can bear the high cost of air transport.",
-   "Heavy, high-value, bulky goods such as cars, machine tools and ship engines, because air freight is the cheapest way to move them over long distances."
+   "Light, high-value, time-sensitive goods such as pharmaceuticals, medical devices and microchips, because airlines carry them at a discount to encourage exports.",
+   "Light, high-value, time-sensitive goods such as pharmaceuticals, medical devices and microchips, because their low weight means air transport costs no more than road.",
+   "Light, high-value, time-sensitive goods such as pharmaceuticals, medical devices and microchips, because air freight for exporters is paid for by the government."
   ]
  },
  "geo-economic-activities-s2.3.5": {
@@ -192,9 +192,9 @@
   "q": "What is each freight mode best at: road, rail, sea and air?",
   "a": "Road offers door-to-door flexibility over short and medium distances; rail carries heavy loads on fixed routes; sea is the cheapest way to move bulk over long distances; air is the fastest but the most expensive.",
   "d": [
-   "Rail offers door-to-door flexibility over short and medium distances; road carries heavy loads on fixed routes; sea is the cheapest way to move bulk over long distances; air is the fastest but the most expensive.",
-   "Road offers door-to-door flexibility over short and medium distances; rail carries heavy loads on fixed routes; air is the cheapest way to move bulk over long distances; sea is the fastest but the most expensive.",
-   "Rail offers door-to-door flexibility over short and medium distances; road carries heavy loads on fixed routes; air is the cheapest way to move bulk over long distances; sea is the fastest but the most expensive."
+   "Road offers door-to-door flexibility over long distances between countries; rail carries heavy loads on fixed routes; sea is the cheapest way to move bulk over long distances; air is the fastest but the most expensive.",
+   "Road offers door-to-door flexibility over short and medium distances; rail carries heavy loads on fixed routes; sea is the cheapest way to move small parcels over medium distances; air is the fastest but the most expensive.",
+   "Road offers door-to-door flexibility over long distances between countries; rail carries heavy loads on fixed routes; sea is the cheapest way to move small parcels over medium distances; air is the fastest but the most expensive."
   ]
  },
  "geo-economic-activities-s2.3.7": {
@@ -202,17 +202,17 @@
   "a": "Broadband and fibre matter most for services; one environmental challenge of air transport is its CO2 emissions.",
   "d": [
    "Motorways and rail matter most for services; one environmental challenge of air transport is its CO2 emissions.",
-   "Broadband and fibre matter most for services; one environmental challenge of air transport is its oil spills at sea.",
-   "Motorways and rail matter most for services; one environmental challenge of air transport is its oil spills at sea."
+   "Broadband and fibre matter most for services; one environmental challenge of air transport is its ballast water spreading invasive species.",
+   "Motorways and rail matter most for services; one environmental challenge of air transport is its ballast water spreading invasive species."
   ]
  },
  "geo-economic-activities-s2.3.b": {
   "q": "Which three things decide how products reach customers and inputs reach firms, and which two qualities of delivery do they set?",
   "a": "Markets, transport links and communications decide how cheaply and quickly products reach customers and inputs arrive.",
   "d": [
-   "Markets, transport links and communications decide how safely and reliably products reach customers and inputs arrive.",
-   "Labour, energy and raw materials decide how cheaply and quickly products reach customers and inputs arrive.",
-   "Labour, energy and raw materials decide how safely and reliably products reach customers and inputs arrive."
+   "Markets, transport links and communications decide how cheaply and how safely products reach customers and inputs arrive.",
+   "Capital, government and EU policy decide how cheaply and quickly products reach customers and inputs arrive.",
+   "Capital, government and EU policy decide how cheaply and how safely products reach customers and inputs arrive."
   ]
  },
  "geo-economic-activities-s2.4.1": {

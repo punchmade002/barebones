@@ -3,18 +3,18 @@
   "q": "How do disability, illness or addiction affect a household's income and its spending needs?",
   "a": "They reduce earning capacity and raise household costs, so income falls while spending needs rise.",
   "d": [
-   "They reduce earning capacity and cut household costs, so income falls while spending needs fall.",
-   "They raise earning capacity and raise household costs, so income rises while spending needs rise.",
-   "They raise earning capacity and cut household costs, so income rises while spending needs fall."
+   "They reduce earning capacity but free up time for cheaper home cooking, so income falls while spending needs fall.",
+   "They qualify the household for State aid and raise tax credits, so income rises while spending needs stay level.",
+   "They reduce earning capacity and shift costs to the State, so income falls while spending needs stay level."
   ]
  },
  "hom-personal-finance-s1.2.b": {
   "q": "Two households have similar jobs but very different incomes. Which factors shape this, and what do they affect?",
   "a": "Age, gender, social class, culture and employment pattern shape how much a household earns and what it must spend.",
   "d": [
+   "Age, gender, social class, culture and employment pattern shape how much a household inherits and how much it can borrow.",
    "Age, gender, religion, location and housing type shape how much a household earns and what it must spend.",
-   "Age, gender, social class, culture and employment pattern shape how much tax a household pays and what it can save.",
-   "Age, gender, religion, location and housing type shape how much tax a household pays and what it can save."
+   "Age, gender, religion, location and housing type shape how much a household inherits and how much it can borrow."
   ]
  },
  "hom-personal-finance-s1.3.0": {
@@ -30,9 +30,9 @@
   "q": "What is net income, and how does it relate to gross income?",
   "a": "Take-home pay: gross income after deductions have been made.",
   "d": [
-   "Take-home pay: gross income before deductions have been made.",
-   "Total earnings: gross income after deductions have been made.",
-   "Total earnings: gross income before deductions have been made."
+   "Take-home pay: gross income after bonuses have been added.",
+   "Basic pay: gross income after deductions have been made.",
+   "Basic pay: gross income after bonuses have been added."
   ]
  },
  "hom-personal-finance-s1.3.2": {
@@ -40,35 +40,35 @@
   "a": "PAYE, PRSI and USC; the law requires them, so the employee cannot choose to avoid them.",
   "d": [
    "PAYE, PRSI and AVCs; the law requires them, so the employee cannot choose to avoid them.",
-   "PAYE, PRSI and USC; the employer requires them, so the employee cannot choose to avoid them.",
-   "PAYE, PRSI and AVCs; the employer requires them, so the employee cannot choose to avoid them."
+   "PAYE, USC and health insurance; the law requires them, so the employee cannot choose to avoid them.",
+   "PRSI, USC and union subscriptions; the law requires them, so the employee cannot choose to avoid them."
   ]
  },
  "hom-personal-finance-s1.3.4": {
   "q": "Which income are household budgets planned from, and why?",
   "a": "Net income, because it is the money a household actually has to spend and save.",
   "d": [
-   "Gross income, because it is the money a household actually has to spend and save.",
-   "Net income, because it is the pay the employer uses to work out its own costs.",
-   "Gross income, because it is the pay the employer uses to work out its own costs."
+   "Gross income, because it is the full amount the household has earned.",
+   "Gross income, because it is the larger figure and gives more room to plan.",
+   "Basic pay, because it is the amount that stays steady each month."
   ]
  },
  "hom-personal-finance-s1.3.b": {
   "q": "Why does the pay a person earns differ from the pay they take home, and why does the difference matter?",
   "a": "Deductions are taken off first, and knowing which figure is which matters for exams and household planning.",
   "d": [
-   "Deductions are taken off first, and knowing which figure is which matters for tax returns and employer payroll.",
-   "Tax credits are paid out first, and knowing which figure is which matters for exams and household planning.",
-   "Tax credits are paid out first, and knowing which figure is which matters for tax returns and employer payroll."
+   "Deductions are taken off first, and knowing which figure is which matters for employer payroll and company accounts.",
+   "Overtime and bonuses are paid later, and knowing which figure is which matters for exams and household planning.",
+   "Overtime and bonuses are paid later, and knowing which figure is which matters for employer payroll and company accounts."
   ]
  },
  "hom-personal-finance-s1.4.0": {
   "q": "What is PAYE, who deducts it and where does it go, and how does it change as income rises?",
   "a": "Income tax deducted by the employer from each pay and paid to Revenue; it rises with income through a standard rate and a higher rate.",
   "d": [
-   "Income tax deducted by the employer once a year and paid to the Department of Social Protection; it rises with income through a standard rate and a higher rate.",
-   "Income tax deducted by the employer once a year and paid to Revenue; it stays the same at every income through a single flat rate.",
-   "Income tax deducted by the employer from each pay and paid to the Department of Social Protection; it stays the same at every income through a single flat rate."
+   "Income tax deducted by the employer from each pay and paid to Revenue; it rises with income through bands, each with its own rate.",
+   "Income tax deducted by the employer from each pay and paid to the Department of Social Protection; it rises through a standard rate and a higher rate.",
+   "Income tax deducted by the employer from each pay and paid to the Department of Social Protection; it rises through bands, each with its own rate."
   ]
  },
  "hom-personal-finance-s1.4.1": {
@@ -93,9 +93,9 @@
   "q": "What is USC, what is it charged on, how do its rates work, and how does it relate to income tax?",
   "a": "A compulsory charge on gross income, at rates that rise in bands as income rises; it is separate from income tax.",
   "d": [
-   "A compulsory charge on net income, at a single flat rate whatever the income; it is separate from income tax.",
-   "A compulsory charge on net income, at rates that rise in bands as income rises; it is part of income tax.",
-   "A compulsory charge on gross income, at a single flat rate whatever the income; it is part of income tax."
+   "A compulsory charge on net income, at rates that rise in bands as income rises; it is separate from income tax.",
+   "A compulsory charge on gross income, at rates that rise in bands as income rises; it is part of income tax.",
+   "A compulsory charge on net income, at rates that rise in bands as income rises; it is part of income tax."
   ]
  },
  "hom-personal-finance-s1.4.6": {
@@ -103,53 +103,53 @@
   "a": "Employees whose gross income is below a set threshold.",
   "d": [
    "Employees whose net income is below a set threshold.",
-   "Employees whose gross income is above a set threshold.",
-   "Employees whose net income is above a set threshold."
+   "Employees whose tax credits are above a set threshold.",
+   "Employees whose PRSI contributions are above a set threshold."
   ]
  },
  "hom-personal-finance-s1.4.b": {
   "q": "How do the three compulsory deductions differ from one another, and what do they do between them?",
   "a": "Each works differently and pays for something different, and between them they take money from gross pay for the State.",
   "d": [
-   "Each works differently and pays for something different, and between them they take money from net pay for the employer.",
-   "All work the same way and pay for the same thing, and between them they take money from gross pay for the State.",
-   "All work the same way and pay for the same thing, and between them they take money from net pay for the employer."
+   "Each works differently but all pay for public services, and between them they take money from gross pay for the State.",
+   "Each works differently and pays for something different, and between them they take money from gross pay for the employee's own pension.",
+   "Each works differently but all pay for public services, and between them they take money from gross pay for the employee's own pension."
   ]
  },
  "hom-personal-finance-s1.5.0": {
   "q": "What does a tax credit do, and which credits are given as examples?",
   "a": "It reduces the amount of income tax a person has to pay, such as the personal credit and the employee (PAYE) credit.",
   "d": [
-   "It reduces the amount of income tax a person has to pay, such as the standard rate cut-off and the USC threshold.",
-   "It reduces the income a person's tax is worked out on, such as the personal credit and the employee (PAYE) credit.",
-   "It reduces the income a person's tax is worked out on, such as the standard rate cut-off and the USC threshold."
+   "It reduces the amount of income tax a person has to pay, such as the USC credit and the pension credit.",
+   "It reduces the gross income a person's tax is worked out on, such as the personal credit and the employee (PAYE) credit.",
+   "It reduces the gross income a person's tax is worked out on, such as the USC credit and the pension credit."
   ]
  },
  "hom-personal-finance-s1.5.2": {
   "q": "Who works out the employee's credits and standard rate cut-off point, and what is the cut-off point?",
   "a": "Revenue works them out; the cut-off point is the income up to which the lower rate applies, and the employer uses them for PAYE.",
   "d": [
-   "Revenue works them out; the cut-off point is the income above which USC is charged, and the employer uses them for PAYE.",
-   "The employee works them out; the cut-off point is the income up to which the lower rate applies, and the employer uses them for PAYE.",
-   "The employee works them out; the cut-off point is the income above which USC is charged, and the employer uses them for PAYE."
+   "Revenue works them out; the cut-off point is the income at which all tax credits are used up, and the employer uses them for PAYE.",
+   "The Department of Social Protection works them out; the cut-off point is the income up to which the lower rate applies, and the employer uses them for PAYE.",
+   "The Department of Social Protection works them out; the cut-off point is the income at which all tax credits are used up, and the employer uses them for PAYE."
   ]
  },
  "hom-personal-finance-s1.5.3": {
   "q": "Do tax credits reduce a person's USC, and how is USC charged?",
   "a": "No, they do not reduce it, because USC is charged separately on gross income.",
   "d": [
-   "No, they do not reduce it, because USC is worked out as part of the income tax calculation.",
+   "Yes, they reduce it, because USC is worked out on income after the credits are taken off.",
    "Yes, they reduce it, because USC is worked out as part of the income tax calculation.",
-   "Yes, they reduce it, because USC is charged separately on net income."
+   "No, they do not reduce it, because USC is charged after the PAYE bill has been paid."
   ]
  },
  "hom-personal-finance-s1.5.b": {
   "q": "What does a tax credit lower, and what is a credit worth compared with tax saved?",
   "a": "It lowers the tax bill itself, so it is worth the same as an equal amount of tax saved.",
   "d": [
-   "It lowers the pay the tax is worked out on, so it is worth the same as an equal amount of tax saved.",
-   "It lowers the tax bill itself, so it is worth only the standard rate percentage of that amount.",
-   "It lowers the pay the tax is worked out on, so it is worth only the standard rate percentage of that amount."
+   "It lowers the pay the tax is worked out on, so it is worth that amount multiplied by the tax rate.",
+   "It lowers the USC bill itself, so it is worth the same as an equal amount of USC saved.",
+   "It lowers the tax rate itself, so it is worth a fixed percentage of the tax bill."
   ]
  },
  "hom-personal-finance-s1.6.0": {
@@ -165,9 +165,9 @@
   "q": "Which list gives examples of social insurance payments?",
   "a": "Jobseeker's Benefit, Illness Benefit, Maternity Benefit, Carer's Benefit and the contributory State pension.",
   "d": [
-   "Jobseeker's Benefit, Illness Benefit, Maternity Benefit, Carer's Allowance and the non-contributory State pension.",
    "Jobseeker's Allowance, Disability Allowance, Maternity Benefit, Carer's Benefit and the contributory State pension.",
-   "Jobseeker's Allowance, Disability Allowance, Maternity Benefit, Carer's Allowance and the non-contributory State pension."
+   "Jobseeker's Allowance, Illness Benefit, Maternity Benefit, Carer's Allowance and the contributory State pension.",
+   "Jobseeker's Benefit, Disability Allowance, Maternity Benefit, Carer's Allowance and the contributory State pension."
   ]
  },
  "hom-personal-finance-s1.6.2": {
@@ -183,9 +183,9 @@
   "q": "Which payments are social assistance examples, and which is the PRSI-based alternative to Carer's Allowance?",
   "a": "Jobseeker's Allowance, Disability Allowance, Carer's Allowance and the non-contributory State pension; Carer's Benefit is the PRSI-based alternative.",
   "d": [
-   "Jobseeker's Allowance, Disability Allowance, Carer's Allowance and the non-contributory State pension; Illness Benefit is the PRSI-based alternative.",
-   "Jobseeker's Benefit, Disability Allowance, Carer's Benefit and the contributory State pension; Carer's Benefit is the PRSI-based alternative.",
-   "Jobseeker's Benefit, Disability Allowance, Carer's Benefit and the contributory State pension; Illness Benefit is the PRSI-based alternative."
+   "Jobseeker's Benefit, Illness Benefit, Carer's Allowance and the non-contributory State pension; Carer's Benefit is the PRSI-based alternative.",
+   "Jobseeker's Benefit, Disability Allowance, Carer's Allowance and the non-contributory State pension; Carer's Support Grant is the PRSI-based alternative.",
+   "Jobseeker's Allowance, Illness Benefit, Carer's Allowance and the non-contributory State pension; Carer's Support Grant is the PRSI-based alternative."
   ]
  },
  "hom-personal-finance-s1.6.4": {
@@ -193,17 +193,17 @@
   "a": "It assesses the claimant's income and capital, usually including a partner's, and the payment is reduced or refused as means rise above the limit.",
   "d": [
    "It assesses the claimant's income only, not including a partner's, and the payment is reduced or refused as means rise above the limit.",
-   "It assesses the claimant's income and capital, usually including a partner's, and the payment is capped at a fixed amount whatever the claimant's means.",
-   "It assesses the claimant's income only, not including a partner's, and the payment is capped at a fixed amount whatever the claimant's means."
+   "It assesses the claimant's income and capital, usually including a partner's, and the payment is reduced or refused as the PRSI record falls below the limit.",
+   "It assesses the claimant's income only, not including a partner's, and the payment is reduced or refused as the PRSI record falls below the limit."
   ]
  },
  "hom-personal-finance-s1.6.b": {
   "q": "In what two ways does the State pay welfare, and how does the second kind differ from the first?",
   "a": "One is earned through PRSI contributions; the other is paid from taxes to people who do not qualify for the first, and it checks their means.",
   "d": [
-   "One is earned through PRSI contributions; the other is paid from taxes to every resident, and it ignores their means.",
-   "One is earned through tax credits; the other is paid from taxes to people who do not qualify for the first, and it ignores their means.",
-   "One is earned through tax credits; the other is paid from taxes to every resident, and it checks their means."
+   "One is earned through PRSI contributions; the other is paid from employers' contributions to people who do not qualify for the first, and it checks their means.",
+   "One is earned through tax credits; the other is paid from taxes to people who do not qualify for the first, and it checks their means.",
+   "One is earned through tax credits; the other is paid from employers' contributions to people who do not qualify for the first, and it checks their means."
   ]
  },
  "hom-personal-finance-s1.7.0": {
@@ -211,7 +211,7 @@
   "a": "A monthly universal payment for each qualifying child; it is not means tested and does not depend on PRSI contributions.",
   "d": [
    "A monthly payment for each child of a low-paid family; it is means tested and depends on PRSI contributions.",
-   "A weekly universal payment for each qualifying child; it is not means tested but depends on PRSI contributions.",
+   "A weekly payment for each child of a PRSI-paying parent; it is not means tested but depends on PRSI contributions.",
    "A weekly payment for each child of a low-paid family; it is means tested but does not depend on PRSI contributions."
   ]
  },
@@ -220,8 +220,8 @@
   "a": "It is means tested and paid to people whose means cannot meet their basic needs or those of their dependants.",
   "d": [
    "It is means tested and paid to employees on low pay who have children, against a family-size income limit.",
-   "It is based on PRSI contributions and paid to people whose means cannot meet their basic needs or their dependants'.",
-   "It is based on PRSI contributions and paid to employees on low pay who have children, against a family-size income limit."
+   "It is based on PRSI contributions and paid to people who have lost their job and have a full contribution record.",
+   "It is universal and paid to parents of each qualifying child, without a means test or contribution record."
   ]
  }
 }

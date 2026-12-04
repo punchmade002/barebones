@@ -39,9 +39,9 @@
   "q": "Which type of rain is most common in Ireland's climate, and how do amounts change across the country, and why?",
   "a": "Most is frontal rain, with relief rain on west-facing mountains; amounts fall from west to east because the air has already lost moisture.",
   "d": [
-   "Most is frontal rain, with relief rain on west-facing mountains; amounts fall from east to west because the air has already gained moisture.",
+   "Most is frontal rain, with relief rain on west-facing mountains; amounts fall from west to east because the air has already been warmed over the land.",
    "Most is convectional rain, with relief rain on west-facing mountains; amounts fall from west to east because the air has already lost moisture.",
-   "Most is convectional rain, with relief rain on west-facing mountains; amounts fall from east to west because the air has already gained moisture."
+   "Most is convectional rain, with relief rain on west-facing mountains; amounts fall from west to east because the air has already been warmed over the land."
   ]
  },
  "geo-option-atmosphere-ocean-s5.9.4": {
@@ -57,9 +57,9 @@
   "q": "Which prevailing winds affect the cool temperate oceanic climate, and what air do they bring off the Atlantic?",
   "a": "Prevailing south-westerly winds bring maritime air, mild and moist, off the Atlantic.",
   "d": [
-   "Prevailing south-westerly winds bring maritime air, cold and dry, off the Atlantic.",
-   "Prevailing north-easterly winds bring maritime air, mild and moist, off the Atlantic.",
-   "Prevailing north-easterly winds bring maritime air, cold and dry, off the Atlantic."
+   "Prevailing northerly winds bring maritime air, cold and moist, off the Atlantic.",
+   "Prevailing south-westerly winds bring maritime air, cold and moist, off the Atlantic.",
+   "Prevailing northerly winds bring maritime air, mild and moist, off the Atlantic."
   ]
  },
  "geo-option-atmosphere-ocean-s5.10.1": {
@@ -75,18 +75,18 @@
   "q": "How does the sea affect the seasons in the cool temperate oceanic climate, and with what result?",
   "a": "It heats and cools slowly, so winters are not very cold and summers are not hot.",
   "d": [
-   "It heats and cools slowly, so winters are not very cold but summers are very hot.",
-   "It heats and cools quickly, so winters are not very cold and summers are not hot.",
-   "It heats and cools quickly, so winters are not very cold but summers are very hot."
+   "It heats slowly but cools quickly, so winters are very cold and summers are not hot.",
+   "It heats quickly but cools slowly, so winters are mild and summers are warm and sunny.",
+   "It heats and cools at the same rate as land, so winters are cold and summers are warm."
   ]
  },
  "geo-option-atmosphere-ocean-s5.10.5": {
   "q": "What happens to the oceanic influence as you move east across Europe, and what climate does it grade into?",
   "a": "It weakens because the sea is further away, grading into the continental climate of central and eastern Europe.",
   "d": [
-   "It weakens because the sea is further away, grading into the Mediterranean climate of southern Europe.",
-   "It weakens because the westerlies are weaker, grading into the continental climate of central and eastern Europe.",
-   "It weakens because the westerlies are weaker, grading into the Mediterranean climate of southern Europe."
+   "It weakens because the sea is further away, grading into the tundra climate of northern Russia.",
+   "It weakens because the westerlies reverse into easterlies, grading into the continental climate of central and eastern Europe.",
+   "It weakens because the westerlies reverse into easterlies, grading into the tundra climate of northern Russia."
   ]
  },
  "geo-option-atmosphere-ocean-s5.11.b": {
@@ -102,9 +102,9 @@
   "q": "How does continentality change the annual temperature range from coast to interior, and how do Ireland and Verkhoyansk compare?",
   "a": "Continentality increases the annual range: Ireland's is about 10 °C, while Verkhoyansk's is over 60 °C.",
   "d": [
-   "Continentality increases the annual range: Ireland's is over 60 °C, while Verkhoyansk's is about 10 °C.",
-   "Continentality decreases the annual range: Ireland's is about 10 °C, while Verkhoyansk's is over 60 °C.",
-   "Continentality decreases the annual range: Ireland's is over 60 °C, while Verkhoyansk's is about 10 °C."
+   "Continentality increases the annual range: Ireland's is about 10 °C, while Verkhoyansk's is about 30 °C.",
+   "Continentality increases the annual range: Ireland's is about 20 °C, while Verkhoyansk's is over 60 °C.",
+   "Continentality increases the annual range: Ireland's is about 20 °C, while Verkhoyansk's is about 30 °C."
   ]
  },
  "geo-option-atmosphere-ocean-s5.26.1": {
@@ -113,60 +113,60 @@
   "d": [
    "About 0.5–0.6 °C.",
    "About 2.1–2.2 °C.",
-   "About 11–12 °C."
+   "About 3.1–3.2 °C."
   ]
  },
  "geo-option-culture-identity-s2.0.0": {
   "q": "Why does losing a language mean losing part of a group's culture?",
   "a": "Because it carries the group's history, literature, songs, place names and ways of thinking.",
   "d": [
-   "Because it carries the group's laws, borders, taxes, trade routes and ways of governing.",
-   "Because it carries the group's census records, voting rules, maps, flags and ways of counting.",
-   "Because it carries the group's armies, treaties, currencies, capitals and ways of fighting."
+   "Because it carries the group's farming methods, diet, tools, crops and ways of farming.",
+   "Because it carries the group's soil types, climate, landforms, rivers and ways of farming.",
+   "Because it carries the group's religion, clothing, food, dances and ways of dressing."
   ]
  },
  "geo-option-culture-identity-s2.0.1": {
   "q": "Why does language mark who belongs to a cultural group?",
   "a": "Sharing a language means sharing a way of speaking and thinking that outsiders do not have.",
   "d": [
-   "Sharing a language means sharing a legal system and a tax record that outsiders do not have.",
-   "Sharing a language means sharing a homeland border and a national flag that outsiders do not have.",
-   "Sharing a language means sharing a trade network and an army that outsiders do not have."
+   "Sharing a language means sharing a way of dressing and cooking that outsiders do not have.",
+   "Sharing a language means sharing a set of religious beliefs and festivals that outsiders do not have.",
+   "Sharing a language means sharing a style of building and farming that outsiders do not have."
   ]
  },
  "geo-option-culture-identity-s2.0.2": {
   "q": "What is language easy to map from, and what is it therefore used to define?",
   "a": "It is easy to map from census questions on language, so it is used to define cultural regions.",
   "d": [
-   "It is easy to map from census questions on language, so it is used to define political boundaries.",
-   "It is easy to map from land-use surveys of farms, so it is used to define cultural regions.",
-   "It is easy to map from land-use surveys of farms, so it is used to define political boundaries."
+   "It is easy to map from census questions on language, so it is used to define trade zones.",
+   "It is easy to map from school enrolment records, so it is used to define cultural regions.",
+   "It is easy to map from school enrolment records, so it is used to define trade zones."
   ]
  },
  "geo-option-culture-identity-s2.0.b": {
   "q": "What is a cultural indicator, and why is language one of the strongest?",
   "a": "A feature that helps identify and map a cultural group; language is strong because it is part of identity and easy to measure.",
   "d": [
-   "A feature that helps identify and map a cultural group; language is strong because it is part of government and easy to translate.",
-   "A feature that helps rank and tax a cultural group; language is strong because it is part of identity and easy to measure.",
-   "A feature that helps rank and tax a cultural group; language is strong because it is part of government and easy to translate."
+   "A feature that helps identify and map a cultural group; language is strong because it is passed down in families and easy to teach.",
+   "A feature that helps protect and fund a cultural group; language is strong because it is part of identity and easy to measure.",
+   "A feature that helps protect and fund a cultural group; language is strong because it is passed down in families and easy to teach."
   ]
  },
  "geo-option-culture-identity-s2.1.0": {
   "q": "Why were many nation states built around a single language?",
   "a": "Because a common language helps unite the population.",
   "d": [
-   "Because a common language helps the state keep its regions distinct.",
-   "Because a common language helps the state separate its social classes.",
-   "Because a common language helps the state separate minorities from the majority."
+   "Because a common language helps the state trade abroad.",
+   "Because a common language helps the state collect taxes.",
+   "Because a common language helps the state expand overseas."
   ]
  },
  "geo-option-culture-identity-s2.1.1": {
-  "q": "When was the Gaelic League founded, by whom, and what did it lead?",
+  "q": "When was the Gaelic League founded, by whom, and what revival did it lead?",
   "a": "Founded in 1893 by Douglas Hyde and Eoin MacNeill, it led a language revival that fed the Irish independence movement.",
   "d": [
-   "Founded in 1893 by Patrick Pearse and Michael Collins, it led a language revival that fed the Irish independence movement.",
-   "Founded in 1913 by Douglas Hyde and Eoin MacNeill, it led a language revival that fed the Irish independence movement.",
+   "Founded in 1913 by Douglas Hyde and Eoin MacNeill, it led a sports revival that fed the Irish independence movement.",
+   "Founded in 1893 by Patrick Pearse and Michael Collins, it led a sports revival that fed the Irish independence movement.",
    "Founded in 1913 by Patrick Pearse and Michael Collins, it led a language revival that fed the Irish independence movement."
   ]
  },
@@ -201,9 +201,9 @@
   "q": "What is nationalism, and how have governments used language because of it?",
   "a": "The belief that a people with a shared culture should govern themselves; governments promoted a language to build a nation or suppressed one to weaken a group.",
   "d": [
-   "The belief that a people with a shared culture should govern themselves; governments promoted a language to weaken a group or suppressed one to build a nation.",
    "The belief that a strong state should rule its neighbours; governments promoted a language to build a nation or suppressed one to weaken a group.",
-   "The belief that a strong state should rule its neighbours; governments promoted a language to weaken a group or suppressed one to build a nation."
+   "The belief that all peoples should share one world government; governments promoted a language to build a nation or suppressed one to weaken a group.",
+   "The belief that a state should be ruled by its richest citizens; governments promoted a language to build a nation or suppressed one to weaken a group."
   ]
  },
  "geo-option-culture-identity-s2.2.0": {

@@ -3,9 +3,9 @@
   "q": "What do the map road letters M, N and R stand for?",
   "a": "M is motorway, N is national road (primary and secondary routes), R is regional road.",
   "d": [
-   "M is motorway, N is national road (primary and secondary routes), R is rural road.",
-   "M is motorway, N is national route (primary and secondary roads), R is regional road.",
-   "M is motorway, N is national route (primary and secondary roads), R is rural road."
+   "M is main road, N is national road (primary and secondary routes), R is rural road.",
+   "M is motorway, N is county road (local and link routes), R is rural road.",
+   "M is main road, N is county road (local and link routes), R is regional road."
   ]
  },
  "geo-mapwork-s1.14.2": {
@@ -13,8 +13,8 @@
   "a": "Coniferous plantation has pointed tree symbols, deciduous woodland has rounded tree symbols, and mixed woodland has both.",
   "d": [
    "Coniferous plantation has rounded tree symbols, deciduous woodland has pointed tree symbols, and mixed woodland has both.",
-   "Coniferous plantation has pointed tree symbols, deciduous woodland has rounded tree symbols, and mixed woodland has a plain green tint.",
-   "Coniferous plantation has rounded tree symbols, deciduous woodland has pointed tree symbols, and mixed woodland has a plain green tint."
+   "Coniferous plantation has pointed tree symbols, deciduous woodland has rounded tree symbols, and mixed woodland has pointed symbols with a darker tint.",
+   "Coniferous plantation has rounded tree symbols, deciduous woodland has pointed tree symbols, and mixed woodland has small cross symbols."
   ]
  },
  "geo-mapwork-s1.15.1": {
@@ -36,7 +36,7 @@
   ]
  },
  "geo-mapwork-s1.16.1": {
-  "q": "How do you size and draw the frame of a half-scale sketch map?",
+  "q": "How do you size and draw the frame of a Higher sketch map?",
   "a": "Measure the extract or count squares, so each 2 cm square becomes 1 cm, and draw a frame with four ruled sides.",
   "d": [
    "Measure the extract or count squares, so each 2 cm square becomes 0.5 cm, and draw a frame with four ruled sides.",
@@ -57,27 +57,27 @@
   "q": "How are a coastline, a river and broad rivers or lakes drawn on a sketch map?",
   "a": "A firm coastline, a river as a line along its entire course, and broad rivers and lakes as outlined shapes.",
   "d": [
-   "A firm coastline, a river as a shaded band along its entire course, and broad rivers and lakes as single lines.",
-   "A faint pencil coastline, a river as a line along its entire course, and broad rivers and lakes as single lines.",
-   "A faint pencil coastline, a river as a shaded band along its entire course, and broad rivers and lakes as outlined shapes."
+   "A dotted coastline, a river as a line along its entire course, and broad rivers and lakes as outlined shapes.",
+   "A firm coastline, a river as a shaded band along its entire course, and broad rivers and lakes as outlined shapes.",
+   "A dotted coastline, a river as a shaded band along its entire course, and broad rivers and lakes as outlined shapes."
   ]
  },
  "geo-mapwork-s1.16.4": {
   "q": "How are roads and railways, areas, and point features drawn on a sketch map?",
   "a": "Roads and railways as lines along their entire route, areas such as plantations as shaded closed shapes, and point features such as viewpoints as a symbol or dot.",
   "d": [
-   "Roads and railways as lines along their entire route, areas such as plantations as a single dot, and point features such as viewpoints as a long ruled line.",
-   "Roads and railways as marks at their two ends, areas such as plantations as shaded closed shapes, and point features such as viewpoints as a long ruled line.",
-   "Roads and railways as marks at their two ends, areas such as plantations as a single dot, and point features such as viewpoints as a symbol or dot."
+   "Roads and railways as lines along their entire route, areas such as plantations as open unshaded outlines, and point features such as viewpoints as a symbol or dot.",
+   "Roads and railways as straight lines between their two ends, areas such as plantations as shaded closed shapes, and point features such as viewpoints as a symbol or dot.",
+   "Roads and railways as straight lines between their two ends, areas such as plantations as open unshaded outlines, and point features such as viewpoints as a symbol or dot."
   ]
  },
  "geo-mapwork-s1.16.5": {
   "q": "How do you draw 'land above 300 m' on a sketch map, and what do 'entire area' and 'in the south-west' mean?",
   "a": "Follow the 300 m contour accurately round every part of the area asked for; 'entire area' means all of it, and 'in the south-west' means only that part.",
   "d": [
-   "Follow the 300 m contour accurately round every part of the area asked for; 'entire area' means only the main part, and 'in the south-west' means that part and the centre.",
-   "Follow the 300 m contour roughly round only the main summit; 'entire area' means all of it, and 'in the south-west' means that part and the centre.",
-   "Follow the 300 m contour roughly round only the main summit; 'entire area' means only the main part, and 'in the south-west' means only that part."
+   "Join the 300 m spot heights with straight lines round every part of the area asked for; 'entire area' means all of it, and 'in the south-west' means only that part.",
+   "Follow the 300 m contour accurately round every part of the area asked for; 'entire area' means all of it, and 'in the south-west' means that part and everything touching it.",
+   "Join the 300 m spot heights with straight lines round every part of the area asked for; 'entire area' means all of it, and 'in the south-west' means that part and everything touching it."
   ]
  },
  "geo-mapwork-s1.16.6": {
@@ -99,12 +99,12 @@
   ]
  },
  "geo-mapwork-s1.17.4": {
-  "q": "In the Rivertown sketch, how is the area above 300 m at Slievenagh drawn, and what does it surround?",
+  "q": "In the Rivertown sketch, how is the high-ground area at Slievenagh drawn, and what does it surround?",
   "a": "A shaded closed shape following the 300 m contour round the summit triangulation pillar at R 240 405.",
   "d": [
-   "A shaded closed shape following the 200 m contour round the summit triangulation pillar at R 272 445.",
-   "A single line following the 300 m contour round the summit triangulation pillar at R 272 445.",
-   "A single line following the 200 m contour round the summit triangulation pillar at R 240 405."
+   "A shaded closed shape following the 400 m contour round the summit triangulation pillar at R 240 405.",
+   "A shaded closed shape following the 300 m contour round the summit triangulation pillar at R 272 445.",
+   "A shaded closed shape following the 400 m contour round the summit triangulation pillar at R 272 445."
   ]
  },
  "geo-mapwork-s1.18.1": {
@@ -126,12 +126,12 @@
   ]
  },
  "geo-mapwork-s1.19.0": {
-  "q": "How does a V-shaped valley appear when read from contours, and where does the river run?",
+  "q": "How does an upland river valley appear when read from contours, and where does the river run?",
   "a": "Sharp contour Vs pointing upstream, with the river running along the valley floor.",
   "d": [
    "Sharp contour Vs pointing downstream, with the river running along the valley floor.",
-   "Rounded contour Us pointing upstream, with the river running along the valley floor.",
-   "Rounded contour Us pointing downstream, with the river running along the valley floor."
+   "Widely spaced contour curves pointing upstream, with the river running along the valley floor.",
+   "Widely spaced contour curves pointing downstream, with the river running along the valley floor."
   ]
  },
  "geo-mapwork-s1.19.1": {
@@ -147,18 +147,18 @@
   "q": "What is a confluence on a map, and how does it appear?",
   "a": "The point where a tributary joins the main river, seen as a Y-shaped junction of blue lines.",
   "d": [
-   "The point where a river enters the sea, seen as a Y-shaped junction of blue lines.",
-   "The point where a tributary joins the main river, seen as a tight loop of blue line.",
-   "The point where a river enters the sea, seen as a tight loop of blue line."
+   "The point where a river enters the sea, seen as a widening funnel of blue.",
+   "The point where a river leaves a lake, seen as a thin blue line running out of a blue shape.",
+   "The point where two lakes join, seen as a narrow blue neck between two blue shapes."
   ]
  },
  "geo-mapwork-s1.20.0": {
   "q": "What shape is a corrie on the map, and how do its contours lie?",
   "a": "An armchair-shaped hollow, with contours close on three sides and open downhill.",
   "d": [
-   "A broad U-shaped trough, with contours close on three sides and open downhill.",
    "An armchair-shaped hollow, with contours close on three sides and open uphill.",
-   "A broad U-shaped trough, with contours close on three sides and open uphill."
+   "A narrow knife-edge ridge, with contours close on two sides and open at both ends.",
+   "A broad U-shaped trough, with contours close on two sides and open down the valley."
   ]
  },
  "geo-mapwork-s1.20.1": {
@@ -175,8 +175,8 @@
   "a": "Widely spaced contours, because it is cheaper and easier to build on.",
   "d": [
    "Closely spaced contours, because it is cheaper and easier to build on.",
-   "Widely spaced contours, because it gives better views for tourists.",
-   "Closely spaced contours, because it gives better views for tourists."
+   "Widely spaced contours, because it drains better than sloping ground.",
+   "Closely spaced contours, because it drains better than flat ground."
   ]
  },
  "geo-option-atmosphere-ocean-s1.0.1": {
@@ -192,9 +192,9 @@
   "q": "What holds the atmosphere to the earth, and how does its density vary with height?",
   "a": "Gravity holds the atmosphere, so it is densest at the surface and thins rapidly with height.",
   "d": [
-   "Gravity holds the atmosphere, so it is densest near the tropopause and thins gradually with height.",
-   "The earth's rotation holds the atmosphere, so it is densest at the surface and thins gradually with height.",
-   "The earth's rotation holds the atmosphere, so it is densest near the tropopause and thins rapidly with height."
+   "The earth's rotation holds the atmosphere, so it is densest at the surface and thins rapidly with height.",
+   "The earth's magnetic field holds the atmosphere, so it is densest at the surface and thins rapidly with height.",
+   "Gravity holds the atmosphere, so it is densest at the surface and stays almost constant up to about 50 km."
   ]
  },
  "geo-option-atmosphere-ocean-s1.5.1": {
@@ -210,9 +210,9 @@
   "q": "At what average rate does temperature fall with height in the troposphere, and why?",
   "a": "About 6.5 °C per 1,000 m, because the air is heated from below by the ground.",
   "d": [
-   "About 6.5 °C per 100 m, because the air is heated from above by the sun.",
-   "About 1.5 °C per 1,000 m, because the air is heated from above by the sun.",
-   "About 1.5 °C per 100 m, because the air is heated from below by the ground."
+   "About 3.5 °C per 1,000 m, because the air is thinner and holds less heat.",
+   "About 12 °C per 1,000 m, because the sun's rays weaken with height.",
+   "About 1.5 °C per 1,000 m, because the air is heated from below by the ground."
   ]
  },
  "geo-option-atmosphere-ocean-s1.11.0": {

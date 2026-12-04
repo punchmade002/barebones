@@ -3,9 +3,9 @@
   "q": "Why are plants called producers, and how do animals, including people, get their carbohydrate?",
   "a": "Plants make their own food; animals get carbohydrate by eating plants, or animals that ate plants.",
   "d": [
-   "Plants make their own food; animals get carbohydrate by making it in their own cells from fat.",
-   "Plants absorb ready-made food from the soil; animals get carbohydrate by eating plants, or animals that ate plants.",
-   "Plants absorb ready-made food from the soil; animals get carbohydrate by making it in their own cells from fat."
+   "Plants make their own food; animals get carbohydrate by converting the protein they eat into glucose.",
+   "Plants make their own food; animals get carbohydrate by taking in glucose from the air as they breathe.",
+   "Plants make their own food; animals get carbohydrate by making it from carbon dioxide and water using sunlight."
   ]
  },
  "hom-carbohydrates-s1.0.1": {
@@ -39,18 +39,18 @@
   "q": "Where in leaf cells is chlorophyll found, and which light does it mainly absorb?",
   "a": "It is the green pigment in the chloroplasts of leaf cells and mainly absorbs red and blue light.",
   "d": [
-   "It is the green pigment in the chloroplasts of leaf cells and mainly absorbs green and yellow light.",
-   "It is the green pigment in the mitochondria of leaf cells and mainly absorbs red and blue light.",
-   "It is the green pigment in the mitochondria of leaf cells and mainly absorbs green and yellow light."
+   "It is the green pigment in the chloroplasts of leaf cells and mainly absorbs orange and yellow light.",
+   "It is the green pigment in the vacuoles of leaf cells and mainly absorbs red and blue light.",
+   "It is the green pigment in the vacuoles of leaf cells and mainly absorbs orange and yellow light."
   ]
  },
  "hom-carbohydrates-s1.0.6": {
-  "q": "Does chlorophyll reflect or absorb green light, and what colour do leaves therefore look?",
+  "q": "How does chlorophyll treat green light compared with other colours, and what is the result for the leaf?",
   "a": "It reflects green light rather than absorbing it, so leaves look green.",
   "d": [
-   "It reflects green light rather than absorbing it, so leaves look yellow.",
-   "It absorbs green light rather than reflecting it, so leaves look green.",
-   "It absorbs green light rather than reflecting it, so leaves look yellow."
+   "It absorbs green light rather than reflecting it, so green light drives most photosynthesis.",
+   "It reflects red and blue light rather than absorbing them, so leaves look purple.",
+   "It absorbs all colours of light equally, so leaves look black."
   ]
  },
  "hom-carbohydrates-s1.0.7": {
@@ -102,27 +102,27 @@
   "q": "How does the oxygen made in photosynthesis leave the leaf, and what does the plant do with some of it?",
   "a": "Oxygen diffuses out through the stomata, and some is used in the plant's own respiration.",
   "d": [
-   "Oxygen diffuses out through the stomata, and some is used in the plant's own photosynthesis.",
+   "Oxygen diffuses out through the stomata, and some is used in building the plant's own starch.",
    "Oxygen diffuses out through the xylem, and some is used in the plant's own respiration.",
-   "Oxygen diffuses out through the xylem, and some is used in the plant's own photosynthesis."
+   "Oxygen diffuses out through the xylem, and some is used in building the plant's own starch."
   ]
  },
  "hom-carbohydrates-s1.1.4": {
   "q": "Why do plants not simply breathe in carbon dioxide by day and oxygen by night?",
   "a": "Respiration goes on in plant cells all the time, day and night, whereas photosynthesis needs light.",
   "d": [
-   "Respiration goes on in plant cells all the time, day and night, whereas photosynthesis needs oxygen.",
-   "Respiration goes on in plant cells mainly at night, whereas photosynthesis needs light.",
-   "Respiration goes on in plant cells mainly at night, whereas photosynthesis needs oxygen."
+   "Photosynthesis goes on in plant cells all the time, day and night, whereas respiration needs light.",
+   "Respiration slows to a stop in plant cells at night, whereas photosynthesis needs light.",
+   "Respiration goes on in plant cells all the time, day and night, whereas photosynthesis needs a supply of oxygen."
   ]
  },
  "hom-carbohydrates-s1.1.b": {
-  "q": "A leaf needs carbon dioxide, water and light to make glucose. By which route does the oxygen it makes leave?",
+  "q": "A leaf gets carbon dioxide, water and light by separate routes. Which of these routes does the oxygen it makes also use to leave?",
   "a": "It leaves by the same route carbon dioxide arrives, through the stomata.",
   "d": [
    "It leaves by the same route water arrives, through the xylem.",
    "It leaves by the same route sucrose travels, through the phloem.",
-   "It leaves by the same route light arrives, through the upper epidermis."
+   "It leaves by the same route water enters the plant, through the root hairs."
   ]
  },
  "hom-carbohydrates-s1.2.0": {
@@ -147,9 +147,9 @@
   "q": "Why can starch be stored in large amounts in a plant cell?",
   "a": "It is insoluble, so it does not affect the water balance of the cell.",
   "d": [
-   "It is soluble, so it does not affect the water balance of the cell.",
-   "It is insoluble, so it is easily carried in the phloem to other cells.",
-   "It is soluble, so it is easily carried in the phloem to other cells."
+   "It is a small molecule, so it takes up very little room in the cell.",
+   "It is soluble, so it dissolves in the cell sap and is easy to release.",
+   "It is tasteless, so animals leave the stored food in the cell alone."
   ]
  },
  "hom-carbohydrates-s1.2.3": {
@@ -184,8 +184,8 @@
   "a": "Plants make glucose by photosynthesis and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
   "d": [
    "Plants make glucose by respiration and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
-   "Plants make glucose by photosynthesis and break it into smaller sugars, so every sugar, starch and fibre was first made by a plant.",
-   "Plants make glucose by respiration and break it into smaller sugars, so every sugar, starch and fibre was first made by a plant."
+   "Plants make glucose by digestion and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant.",
+   "Plants make glucose by fermentation and join it into larger carbohydrates, so every sugar, starch and fibre was first made by a plant."
   ]
  },
  "hom-carbohydrates-s1.3.1": {
@@ -193,8 +193,8 @@
   "a": "Plant foods supply it directly, and animal foods supply it indirectly because animal feed is plant material.",
   "d": [
    "Plant foods supply it directly, and animal foods supply it indirectly because animals make it from their own fat.",
-   "Plant foods supply it indirectly, and animal foods supply it directly because animal feed is plant material.",
-   "Plant foods supply it indirectly, and animal foods supply it directly because animals make it from their own fat."
+   "Plant foods supply it directly, and animal foods supply it indirectly because animals make it from the protein they eat.",
+   "Plant foods supply it directly, and animal foods supply it indirectly because animals make it from carbon dioxide and water."
   ]
  },
  "hom-carbohydrates-s1.3.2": {
@@ -202,8 +202,8 @@
   "a": "It is made by the animal from glucose; it is not made by plants.",
   "d": [
    "It is made by the animal from fat; it is not made by plants.",
-   "It is made by plants from glucose; it is not made by the animal.",
-   "It is made by plants from fat; it is not made by the animal."
+   "It is made by the animal from protein; it is not made by plants.",
+   "It is made by the animal from starch; it is not made by plants."
   ]
  },
  "hom-carbohydrates-s1.3.3": {
@@ -219,9 +219,9 @@
   "q": "Which gas does photosynthesis release for people to use, and what does aerobic respiration mean?",
   "a": "Oxygen is released, and people use it in aerobic respiration, which is respiration using oxygen.",
   "d": [
-   "Oxygen is released, and people use it in aerobic respiration, which is respiration without oxygen.",
-   "Carbon dioxide is released, and people use it in aerobic respiration, which is respiration using oxygen.",
-   "Carbon dioxide is released, and people use it in aerobic respiration, which is respiration without oxygen."
+   "Oxygen is released, and people use it in aerobic respiration, which is breathing air in and out.",
+   "Nitrogen is released, and people use it in aerobic respiration, which is respiration using nitrogen.",
+   "Water vapour is released, and people use it in aerobic respiration, which is respiration using water."
   ]
  }
 }

@@ -21,9 +21,9 @@
   "q": "Once the grams of each nutrient are multiplied by their energy values, what do you do with the three results, and what does it give?",
   "a": "Add the three results to give the total energy value of the food.",
   "d": [
-   "Add the three results to give the energy value per gram of the food.",
-   "Multiply the three results together to give the total energy value of the food.",
-   "Multiply the three results together to give the energy value per gram of the food."
+   "Add the three results, then divide by three to give the average energy value.",
+   "Add the three results, then divide by 100 to give the total energy value.",
+   "Add only protein and carbohydrate results to give the total energy value."
   ]
  },
  "hom-energy-nutrition-s3.1.3": {
@@ -39,9 +39,9 @@
   "q": "A table gives values per 100 g but the portion is 150 g. How do you scale each per-100 g value?",
   "a": "Multiply each per-100 g value by 150 divided by 100, which is 1.5.",
   "d": [
-   "Multiply each per-100 g value by 100 divided by 150, which is about 0.67.",
-   "Multiply each per-100 g value by 150 divided by 10, which is 15.",
-   "Multiply each per-100 g value by 150 minus 100, which is 50."
+   "Divide each per-100 g value by 150 divided by 100, which is 1.5.",
+   "Add 150 divided by 100, which is 1.5, to each per-100 g value.",
+   "Multiply each per-100 g value by 100 divided by 150, which is about 0.67."
   ]
  },
  "hom-energy-nutrition-s3.1.5": {
@@ -75,9 +75,9 @@
   "q": "For the sample food with 12 g protein, 60 g carbohydrate and 8 g fat, what is the total in kJ and about how many kcal?",
   "a": "A total of 1460 kJ, which is about 348 kcal.",
   "d": [
-   "A total of 1460 kJ, which is about 6132 kcal.",
-   "A total of 1510 kJ, which is about 348 kcal.",
-   "A total of 1510 kJ, which is about 6132 kcal."
+   "A total of 1510 kJ, which is about 360 kcal.",
+   "A total of 1164 kJ, which is about 277 kcal.",
+   "A total of 1320 kJ, which is about 314 kcal."
   ]
  },
  "hom-energy-nutrition-s3.2.2": {
@@ -93,81 +93,81 @@
   "q": "For the second sample food with 20 g protein, 50 g carbohydrate and 10 g fat, what is the total in kJ and about how many kcal?",
   "a": "A total of 1510 kJ, which is about 360 kcal.",
   "d": [
-   "A total of 1510 kJ, which is about 6342 kcal.",
-   "A total of 1460 kJ, which is about 360 kcal.",
-   "A total of 1460 kJ, which is about 6342 kcal."
+   "A total of 1460 kJ, which is about 348 kcal.",
+   "A total of 1140 kJ, which is about 271 kcal.",
+   "A total of 1350 kJ, which is about 321 kcal."
   ]
  },
  "hom-energy-nutrition-s3.2.4": {
   "q": "How do you find a nutrient's percentage contribution to energy, and what share does fat give in the 1460 kJ sample (fat 296 kJ)?",
   "a": "Divide the nutrient's energy by the total, then multiply by 100; fat gives about 20 per cent.",
   "d": [
-   "Divide the nutrient's energy by the total, then divide by 100; fat gives about 20 per cent.",
-   "Divide the nutrient's energy by the total, then multiply by 100; fat gives about 40 per cent.",
-   "Divide the nutrient's energy by the total, then divide by 100; fat gives about 40 per cent."
+   "Divide the nutrient's grams by the total grams, then multiply by 100; fat gives about 10 per cent.",
+   "Divide the nutrient's energy by the other nutrients' energy, then multiply by 100; fat gives about 25 per cent.",
+   "Divide the nutrient's energy per gram by the total per gram, then multiply by 100; fat gives about 53 per cent."
   ]
  },
  "hom-energy-nutrition-s3.2.b": {
-  "q": "Why are the sample figures worked through in the notes, and what kind of foods are they?",
+  "q": "Why are the figures worked through in the notes, and what do the foods represent?",
   "a": "They show where the marks are: each multiplication, the total and the unit. The foods are invented samples.",
   "d": [
-   "They show where the marks are: each multiplication, the total and the unit. The foods are real named products.",
-   "They show where the marks are: each food name, the total and the percentage. The foods are invented samples.",
-   "They show where the marks are: each food name, the total and the percentage. The foods are real named products."
+   "They show where the marks are: each multiplication, the total and the unit. The foods are averages from food composition tables.",
+   "They show where the marks are: each multiplication, the total and the unit. The foods are real products with figures copied from labels.",
+   "They show where the marks are: each multiplication, the total and the unit. The foods are typical Irish meals from past papers."
   ]
  },
  "hom-energy-nutrition-s3.3.0": {
   "q": "How do you rank foods by energy value from a table of composition per 100 g?",
   "a": "Calculate the kJ for each food using the method, then put them in order and name the highest and the lowest.",
   "d": [
-   "Calculate the kJ for each food using the method, then add them together and give the average for the group.",
    "Compare the grams of fat in each food, then put them in order and name the highest and the lowest.",
-   "Compare the grams of fat in each food, then add them together and give the average for the group."
+   "Add up the grams of all the nutrients in each food, then put them in order and name the highest and the lowest.",
+   "Compare the grams of carbohydrate in each food, then put them in order and name the highest and the lowest."
   ]
  },
  "hom-energy-nutrition-s3.3.1": {
   "q": "In a food data comparison, what does a high-fibre food help, and why?",
   "a": "It helps bowel health, because fibre adds bulk and keeps waste moving through the gut.",
   "d": [
-   "It helps bowel health, because fibre is digested slowly and releases energy steadily through the gut.",
-   "It helps bone health, because fibre adds bulk and keeps waste moving through the gut.",
-   "It helps bone health, because fibre is digested slowly and releases energy steadily through the gut."
+   "It helps tooth health, because fibre is chewy and scrubs plaque from the teeth.",
+   "It helps muscle growth, because fibre supplies amino acids and repairs tissue in the gut.",
+   "It helps blood health, because fibre contains iron and helps make red blood cells."
   ]
  },
  "hom-energy-nutrition-s3.3.2": {
   "q": "Why is a high-fat food a disadvantage on a low-fat diet?",
   "a": "Fat has the most energy per gram and contributes to weight gain.",
   "d": [
-   "Fat has the most energy per gram and raises blood sugar quickly.",
-   "Fat has the same energy per gram as carbohydrate and contributes to weight gain.",
-   "Fat has the same energy per gram as carbohydrate and raises blood sugar quickly."
+   "Fat has less energy per gram than carbohydrate and contributes to weight gain.",
+   "Fat has the most energy per gram and stops the body absorbing calcium.",
+   "Fat has less energy per gram than carbohydrate and stops the body absorbing calcium."
   ]
  },
  "hom-energy-nutrition-s3.3.3": {
   "q": "What useful role does a high-carbohydrate food play when you comment on food data?",
   "a": "It is a good source of energy for the body.",
   "d": [
-   "It is a good source of material for growth and repair.",
-   "It is a good source of calcium for strong bones.",
-   "It is a good source of fat-soluble vitamins."
+   "It is a good source of protein for the body.",
+   "It is a good source of omega-3 oils for the body.",
+   "It is a good source of vitamin D for the body."
   ]
  },
  "hom-energy-nutrition-s3.3.4": {
   "q": "In a Section B data question comparing breads, what do you have to do, in order?",
   "a": "Calculate the energy values, rank the breads, then comment on how suitable each bread is for a given diet.",
   "d": [
-   "Calculate the energy values, rank the breads, then comment on how long each bread keeps on the shelf.",
+   "Calculate the energy values, rank the breads, then comment on how suitable each bread is for a given budget.",
    "Calculate the cost per slice, rank the breads, then comment on how suitable each bread is for a given diet.",
-   "Calculate the cost per slice, rank the breads, then comment on how long each bread keeps on the shelf."
+   "Calculate the cost per slice, rank the breads, then comment on how suitable each bread is for a given budget."
   ]
  },
  "hom-energy-nutrition-s3.3.b": {
   "q": "What do Section B data questions give you, and what must you do besides the sum?",
   "a": "A table of composition per 100 g for several foods; you must also say what the figures mean for a diet.",
   "d": [
-   "A table of composition per 100 g for several foods; you must also say how the foods should be cooked.",
-   "A table of composition per 50 g for several foods; you must also say what the figures mean for a diet.",
-   "A table of composition per 50 g for several foods; you must also say how the foods should be cooked."
+   "A table of composition per 100 g for several foods; you must also say what the figures mean for a recipe.",
+   "A table of composition per portion for several foods; you must also say what the figures mean for a diet.",
+   "A table of composition per portion for several foods; you must also say what the figures mean for a recipe."
   ]
  },
  "hom-energy-nutrition-s3.4.0": {
@@ -175,8 +175,8 @@
   "a": "They are digested to glucose, and any not needed straight away is stored as glycogen in the liver and muscles.",
   "d": [
    "They are digested to glucose, and any not needed straight away is stored as starch in the liver and muscles.",
-   "They are digested to amino acids, and any not needed straight away is stored as glycogen in the liver and muscles.",
-   "They are digested to amino acids, and any not needed straight away is stored as starch in the liver and muscles."
+   "They are digested to glycerol, and any not needed straight away is stored as glycogen in the liver and muscles.",
+   "They are digested to glycerol, and any not needed straight away is stored as starch in the liver and muscles."
   ]
  },
  "hom-energy-nutrition-s3.4.1": {
@@ -184,44 +184,44 @@
   "a": "Bread, potatoes, rice and pasta, which give carbohydrate together with fibre, vitamins and minerals.",
   "d": [
    "Bread, potatoes, rice and pasta, which give carbohydrate together with extra fat and salt.",
-   "Cakes, biscuits, sweets and sweet drinks, which give carbohydrate together with fibre, vitamins and minerals.",
-   "Cakes, biscuits, sweets and sweet drinks, which give carbohydrate together with extra fat and salt."
+   "Bread, potatoes, rice and pasta, which give carbohydrate together with little else besides empty kilocalories.",
+   "Bread, potatoes, rice and pasta, which give carbohydrate together with extra cholesterol and saturated fat."
   ]
  },
  "hom-energy-nutrition-s3.4.2": {
   "q": "What do sugary foods and drinks supply alongside their carbohydrate, and what kind of kilocalories are they a source of?",
   "a": "Carbohydrate with little nutrition, so they are a source of empty kilocalories.",
   "d": [
-   "Carbohydrate with little nutrition, so they are a source of slow-release kilocalories.",
-   "Carbohydrate with plenty of fibre, so they are a source of empty kilocalories.",
-   "Carbohydrate with plenty of fibre, so they are a source of slow-release kilocalories."
+   "Carbohydrate with some fibre, so they are a source of filling kilocalories.",
+   "Carbohydrate with plenty of vitamins, so they are a source of nutritious kilocalories.",
+   "Carbohydrate with extra protein, so they are a source of body-building kilocalories."
   ]
  },
  "hom-energy-nutrition-s3.4.3": {
   "q": "What do healthy eating guidelines say about where most energy should come from, which type, and what to limit?",
   "a": "Most energy from starchy foods, preferably wholegrain, with less from added sugars.",
   "d": [
-   "Most energy from starchy foods, preferably refined, with less from added salt.",
-   "Most energy from protein foods, preferably wholegrain, with less from added salt.",
-   "Most energy from protein foods, preferably refined, with less from added sugars."
+   "Most energy from fruit and vegetables, preferably raw, with less from natural sugars.",
+   "Most energy from fats and oils, preferably unsaturated, with less from starchy foods.",
+   "Most energy from dairy foods, preferably low-fat, with less from protein foods."
   ]
  },
  "hom-energy-nutrition-s3.4.b": {
   "q": "What share of the diet's energy does carbohydrate supply, and how is it described as an energy source?",
   "a": "The largest share, and it is the body's main and most readily available energy source.",
   "d": [
-   "The largest share, and it is the body's backup and least readily available energy source.",
-   "The second largest share, and it is the body's main and most readily available energy source.",
-   "The second largest share, and it is the body's backup and least readily available energy source."
+   "The second largest share, and it is the body's reserve and slowest-releasing energy source.",
+   "The smallest share, and it is the body's emergency and last-resort energy source.",
+   "A negligible share, and it is the body's optional and rarely used energy source."
   ]
  },
  "hom-energy-nutrition-s3.5.0": {
   "q": "What are fats and oils, which type is most common among them, and what are they made of?",
   "a": "Lipids, mostly triglycerides, made of glycerol and fatty acids.",
   "d": [
-   "Lipids, mostly triglycerides, made of glucose and amino acids.",
-   "Lipids, mostly polypeptides, made of glycerol and fatty acids.",
-   "Lipids, mostly polypeptides, made of glucose and amino acids."
+   "Lipids, mostly waxes, made of glycerol and fatty acids.",
+   "Lipids, mostly triglycerides, made of glycerol and glucose.",
+   "Lipids, mostly waxes, made of glycerol and glucose."
   ]
  }
 }

@@ -27,21 +27,21 @@
   ]
  },
  "hom-vitamins-minerals-s4.7.7": {
-  "q": "How common is sodium deficiency, what symptoms does it cause, and what can bring it on?",
+  "q": "What symptoms does sodium deficiency cause, and what can bring it on?",
   "a": "Uncommon, but it causes muscle cramps, headache, nausea and confusion. It can follow heavy sweating, vomiting or diarrhoea.",
   "d": [
-   "Uncommon, but it causes muscle cramps, headache, nausea and confusion. It can follow eating processed food, constipation or fasting.",
-   "Uncommon, but it causes bone pain, rashes, night blindness and confusion. It can follow heavy sweating, vomiting or diarrhoea.",
-   "Uncommon, but it causes bone pain, rashes, night blindness and confusion. It can follow eating processed food, constipation or fasting."
+   "Uncommon, but it causes muscle cramps, headache, nausea and confusion. It can follow a long fast, eating too much fibre or drinking too little water.",
+   "Uncommon, but it causes thirst, high blood pressure, swelling and confusion. It can follow heavy lifting, cold weather or a high protein diet.",
+   "Uncommon, but it causes tiredness, weight gain, dry skin and confusion. It can follow a long fast, eating too much fibre or drinking too little water."
   ]
  },
  "hom-vitamins-minerals-s4.7.b": {
   "q": "What is the sodium problem in Ireland, and which compound supplies most of the sodium we eat?",
   "a": "Eating too much of it, not too little; most comes from salt, which is sodium chloride.",
   "d": [
-   "Eating too much of it, not too little; most comes from salt, which is potassium chloride.",
+   "Eating too much of it, not too little; most comes from salt, which is sodium bicarbonate.",
    "Eating too little of it, not too much; most comes from salt, which is sodium chloride.",
-   "Eating too little of it, not too much; most comes from salt, which is potassium chloride."
+   "Eating too little of it, not too much; most comes from salt, which is sodium bicarbonate."
   ]
  },
  "hom-vitamins-minerals-s5.0.0": {
@@ -49,8 +49,8 @@
   "a": "In the duodenum, the first part of the small intestine, where the factors that help or block absorption act.",
   "d": [
    "In the ileum, the last part of the small intestine, where the factors that help or block absorption act.",
-   "In the duodenum, the first part of the small intestine, where surplus iron is stored as ferritin.",
-   "In the ileum, the last part of the small intestine, where surplus iron is stored as ferritin."
+   "In the jejunum, the middle part of the small intestine, where the factors that help or block absorption act.",
+   "In the colon, the large intestine, where the factors that help or block absorption act."
   ]
  },
  "hom-vitamins-minerals-s5.0.1": {
@@ -93,9 +93,9 @@
   "q": "What chemical form is non-haem iron in, and how does that affect its absorption?",
   "a": "Ferric (Fe³⁺), not very soluble, so it must be reduced to ferrous before absorption; it is poorly absorbed and strongly affected by other foods.",
   "d": [
-   "Ferrous (Fe²⁺), not very soluble, so it must be oxidised to ferric before absorption; it is poorly absorbed and strongly affected by other foods.",
-   "Ferric (Fe³⁺), not very soluble, so it must be reduced to ferrous before absorption; it is well absorbed and largely unaffected by other foods.",
-   "Ferrous (Fe²⁺), not very soluble, so it must be oxidised to ferric before absorption; it is well absorbed and largely unaffected by other foods."
+   "Ferrous (Fe²⁺), already soluble, so it needs no conversion before absorption; it is well absorbed and largely unaffected by other foods.",
+   "Ferric (Fe³⁺), not very soluble, so it must be reduced to ferrous before absorption; it is poorly absorbed but largely unaffected by other foods.",
+   "Ferrous (Fe²⁺), already soluble, so it needs no conversion before absorption; it is poorly absorbed because other foods in the meal bind it."
   ]
  },
  "hom-vitamins-minerals-s5.1.4": {
@@ -112,8 +112,8 @@
   "a": "Two forms, which the body treats very differently; the form a food contains decides how much iron you get from it.",
   "d": [
    "Three forms, which the body treats very differently; the form a food contains decides how much iron you get from it.",
-   "Two forms, which the body treats very differently; the total iron a food contains decides how much iron you get from it.",
-   "Three forms, which the body treats very differently; the total iron a food contains decides how much iron you get from it."
+   "Two forms, which the body absorbs equally well; the total iron a food contains decides how much iron you get from it.",
+   "Three forms, which the body absorbs equally well; the total iron a food contains decides how much iron you get from it."
   ]
  },
  "hom-vitamins-minerals-s5.2.0": {
@@ -121,17 +121,17 @@
   "a": "Vitamin C, a reducing agent that changes ferric iron to the soluble ferrous form and keeps it soluble.",
   "d": [
    "Vitamin D, a reducing agent that changes ferric iron to the soluble ferrous form and keeps it soluble.",
-   "Vitamin C, an oxidising agent that changes ferrous iron to the insoluble ferric form and keeps it insoluble.",
-   "Vitamin D, an oxidising agent that changes ferrous iron to the insoluble ferric form and keeps it insoluble."
+   "Vitamin C, a carrier protein that picks up ferric iron in the gut and delivers it to the liver.",
+   "Vitamin D, a carrier protein that picks up ferric iron in the gut and delivers it to the liver."
   ]
  },
  "hom-vitamins-minerals-s5.2.1": {
-  "q": "Which stomach secretion helps convert ferric iron to ferrous iron, and how does iron absorption change for people taking antacids?",
+  "q": "Which stomach secretion helps convert ferric iron to ferrous iron, and who therefore absorbs less iron?",
   "a": "Hydrochloric acid; people with low stomach acid or who take antacids absorb less iron.",
   "d": [
-   "Pepsin; people with low stomach acid or who take antacids absorb less iron.",
-   "Hydrochloric acid; people with low stomach acid or who take antacids absorb more iron.",
-   "Pepsin; people with low stomach acid or who take antacids absorb more iron."
+   "Pepsin; people with low pepsin or who eat very little protein absorb less iron.",
+   "Intrinsic factor; people with low intrinsic factor or a damaged stomach lining absorb less iron.",
+   "Mucus; people who make less mucus or who have a thin stomach lining absorb less iron."
   ]
  },
  "hom-vitamins-minerals-s5.2.2": {
@@ -139,8 +139,8 @@
   "a": "It increases absorption, for example a glass of orange juice with lentils.",
   "d": [
    "It decreases absorption, for example a glass of orange juice with lentils.",
-   "It increases absorption, for example a cup of strong tea with lentils.",
-   "It decreases absorption, for example a cup of strong tea with lentils."
+   "It has no effect on absorption, for example peppers with a bean dish.",
+   "It decreases absorption, for example broccoli served with meat."
   ]
  },
  "hom-vitamins-minerals-s5.2.3": {
@@ -148,17 +148,17 @@
   "a": "They raise it, and the body absorbs more iron when its stores are low.",
   "d": [
    "They lower it, and the body absorbs more iron when its stores are low.",
-   "They raise it, and the body absorbs more iron when its stores are high.",
-   "They lower it, and the body absorbs more iron when its stores are high."
+   "They raise it, and the body absorbs more iron when stomach acid is low.",
+   "They lower it, and the body absorbs more iron when stomach acid is low."
   ]
  },
  "hom-vitamins-minerals-s5.2.b": {
   "q": "Why do the other things in a meal matter so much for non-haem iron, and how do some of them help?",
   "a": "Non-haem iron is poorly absorbed, so other foods make a large difference; some turn ferric iron into the soluble ferrous form.",
   "d": [
-   "Non-haem iron is well absorbed, so other foods make a small difference; some turn ferric iron into the soluble ferrous form.",
-   "Non-haem iron is poorly absorbed, so other foods make a large difference; some turn ferrous iron into the insoluble ferric form.",
-   "Non-haem iron is well absorbed, so other foods make a small difference; some turn ferrous iron into the insoluble ferric form."
+   "Non-haem iron is poorly absorbed, so other foods make a large difference; some release iron from ferritin stored in the liver.",
+   "Non-haem iron is poorly absorbed, so other foods make a large difference; some turn ferrous iron into the soluble ferric form.",
+   "Non-haem iron is poorly absorbed, so other foods make a large difference; some coat the iron in fat so it can cross the gut wall."
   ]
  },
  "hom-vitamins-minerals-s5.3.0": {
@@ -166,8 +166,8 @@
   "a": "Tannins bind iron into an insoluble compound, so leave a gap between these drinks and an iron-rich meal.",
   "d": [
    "Phytates bind iron into an insoluble compound, so leave a gap between these drinks and an iron-rich meal.",
-   "Tannins bind iron into an insoluble compound, so drink these alongside an iron-rich meal to dilute it.",
-   "Phytates bind iron into an insoluble compound, so drink these alongside an iron-rich meal to dilute it."
+   "Oxalates bind iron into an insoluble compound, so leave a gap between these drinks and an iron-rich meal.",
+   "Caffeine binds iron into an insoluble compound, so leave a gap between these drinks and an iron-rich meal."
   ]
  },
  "hom-vitamins-minerals-s5.3.1": {
@@ -175,8 +175,8 @@
   "a": "Phytates; soaking, sprouting, yeast fermentation and cooking pulses reduce them.",
   "d": [
    "Oxalates; soaking, sprouting, yeast fermentation and cooking pulses reduce them.",
-   "Phytates; milling, freezing, adding salt and eating pulses raw reduce them.",
-   "Oxalates; milling, freezing, adding salt and eating pulses raw reduce them."
+   "Phytates; freezing, drying, adding salt and storing pulses reduce them.",
+   "Oxalates; freezing, drying, adding salt and storing pulses reduce them."
   ]
  },
  "hom-vitamins-minerals-s5.3.2": {
@@ -184,35 +184,35 @@
   "a": "Oxalates bind iron, so spinach is a poor iron source despite its reputation.",
   "d": [
    "Tannins bind iron, so spinach is a poor iron source despite its reputation.",
-   "Oxalates bind iron, yet spinach remains a rich iron source, as its reputation says.",
-   "Tannins bind iron, yet spinach remains a rich iron source, as its reputation says."
+   "Nitrates bind iron, so spinach is a poor iron source despite its reputation.",
+   "Chlorophyll binds iron, so spinach is a poor iron source despite its reputation."
   ]
  },
  "hom-vitamins-minerals-s5.3.3": {
   "q": "What does excess dietary fibre do to minerals in the gut, and what is the result?",
   "a": "It carries minerals through the gut and binds them, so less is absorbed.",
   "d": [
-   "It carries minerals through the gut and binds them, so more is absorbed.",
-   "It breaks minerals down in the gut and frees them, so less is absorbed.",
-   "It breaks minerals down in the gut and frees them, so more is absorbed."
+   "It coats the gut wall and blocks minerals from crossing it, so less is absorbed.",
+   "It makes the gut contents more acidic and turns minerals insoluble, so less is absorbed.",
+   "It draws water into the gut and dilutes minerals past the point of uptake, so less is absorbed."
   ]
  },
  "hom-vitamins-minerals-s5.3.4": {
   "q": "Which mineral from dairy products or supplements affects iron absorption, and how, when taken in the same meal?",
   "a": "Calcium, which competes with iron for absorption when taken in the same meal.",
   "d": [
-   "Potassium, which competes with iron for absorption when taken in the same meal.",
-   "Calcium, which boosts iron absorption like vitamin C when taken in the same meal.",
-   "Potassium, which boosts iron absorption like vitamin C when taken in the same meal."
+   "Iodine, which boosts iron absorption like vitamin C when taken in the same meal.",
+   "Iodine, which has no effect on iron absorption when taken in the same meal.",
+   "Calcium, which boosts iron absorption like vitamin C when taken in the same meal."
   ]
  },
  "hom-vitamins-minerals-s5.3.b": {
-  "q": "What do several substances in everyday foods and drinks do to iron in the gut, and what does that mean for an iron-rich-looking meal?",
+  "q": "What do several substances in everyday foods and drinks do to iron in the gut, and what does that mean for a meal that contains plenty of iron?",
   "a": "They bind iron in the gut into forms the body cannot absorb, so an iron-rich-looking meal may deliver little.",
   "d": [
-   "They bind iron in the gut into forms the body cannot absorb, so an iron-rich-looking meal may deliver plenty.",
-   "They free iron in the gut into forms the body absorbs easily, so an iron-rich-looking meal may deliver little.",
-   "They free iron in the gut into forms the body absorbs easily, so an iron-rich-looking meal may deliver plenty."
+   "They turn iron in the gut into the ferrous form, which the body cannot absorb, so the meal may deliver little.",
+   "They carry iron out of the gut in the bile, so a meal that contains plenty of iron may deliver little.",
+   "They bind iron in the gut into forms the body absorbs slowly, so the meal delivers its iron over many hours."
   ]
  },
  "hom-vitamins-minerals-s5.4.0": {
