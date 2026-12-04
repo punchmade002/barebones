@@ -63,12 +63,12 @@
   ]
  },
  "econ12-s4.6.2": {
-  "q": "How is the Gini coefficient measured, and what does the size of the value show about a country?",
+  "q": "How is the Gini coefficient measured, and what does a lower value show about a country?",
   "a": "The area between the line of equality and the Lorenz curve as a fraction of the area under the line of equality; a lower value means a more equal country.",
   "d": [
-   "The area under the Lorenz curve as a fraction of the area under the line of equality; a higher value means a more equal country.",
    "The area between the line of equality and the Lorenz curve as a fraction of the area under the Lorenz curve; a lower value means a more equal country.",
-   "The area between the line of equality and the Lorenz curve as a fraction of the total area of the diagram; a lower value means a more equal country."
+   "The area between the line of equality and the Lorenz curve as a fraction of the area under the line of equality; a lower value means a more unequal country.",
+   "The area between the line of equality and the Lorenz curve as a fraction of the area under the Lorenz curve; a lower value means a more unequal country."
   ]
  },
  "econ12-s4.6.3": {
