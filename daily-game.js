@@ -187,6 +187,45 @@
     { s: 'Art', q: 'Name a colour on the 12-part colour wheel.', a: [
       ['red', 1], ['blue', 1], ['yellow', 1], ['green', 1], ['orange', 2], ['purple', 2, ['violet']], ['red-orange', 3, ['vermilion']], ['yellow-orange', 3, ['amber']],
       ['yellow-green', 3, ['chartreuse', 'lime']], ['blue-green', 3, ['teal', 'turquoise']], ['blue-violet', 4, ['blue-purple', 'indigo']], ['red-violet', 4, ['red-purple', 'magenta']]] },
+    // ---------------------------------------------------------------- PE (more)
+    { s: 'PE', q: 'Name a sport (or discipline) at the Paris 2024 Olympics.', a: [
+      ['athletics', 1, ['track and field', 'running', 'sprinting']], ['swimming', 1], ['football', 1, ['soccer']], ['boxing', 1], ['basketball', 1], ['tennis', 1],
+      ['gymnastics', 1, ['artistic gymnastics']], ['rugby sevens', 2, ['rugby', 'rugby 7s']], ['hockey', 2, ['field hockey']], ['rowing', 2], ['cycling', 2, ['road cycling', 'track cycling']],
+      ['diving', 2], ['volleyball', 2], ['beach volleyball', 2], ['golf', 2], ['sailing', 2], ['judo', 2], ['badminton', 2], ['table tennis', 2, ['ping pong']],
+      ['fencing', 3], ['archery', 3], ['equestrian', 3, ['horse riding', 'showjumping', 'dressage', 'eventing']], ['canoeing', 3, ['canoe sprint', 'kayaking', 'kayak']],
+      ['canoe slalom', 4], ['handball', 3], ['shooting', 3], ['weightlifting', 3], ['wrestling', 3], ['taekwondo', 3], ['triathlon', 3], ['water polo', 3],
+      ['skateboarding', 3], ['surfing', 3], ['sport climbing', 3, ['climbing']], ['BMX', 3, ['bmx racing', 'bmx freestyle']], ['mountain biking', 3, ['mountain bike']],
+      ['trampoline', 3, ['trampolining']], ['rhythmic gymnastics', 4], ['breaking', 3, ['breakdancing', 'breakdance']], ['modern pentathlon', 4, ['pentathlon']],
+      ['artistic swimming', 4, ['synchronised swimming', 'synchronized swimming']], ['marathon swimming', 4, ['open water swimming']], ['3x3 basketball', 4, ['3 on 3 basketball']]] },
+    { s: 'PE', q: 'Name a sport played under the GAA or its sister associations.', a: [
+      ['Gaelic football', 1, ['football', 'gaa football']], ['hurling', 1], ['camogie', 2], ['ladies\' football', 2, ['ladies gaelic football']], ['handball', 3, ['gaelic handball']],
+      ['rounders', 4, ['gaelic rounders']]] },
+    { s: 'PE', q: 'Name a county that has won the All-Ireland Senior Football Championship.', a: [
+      ['Kerry', 1], ['Dublin', 1], ['Tyrone', 2], ['Mayo', 2], ['Galway', 2], ['Donegal', 2], ['Armagh', 2], ['Cork', 2], ['Meath', 2], ['Down', 3], ['Offaly', 3],
+      ['Kildare', 3], ['Derry', 3], ['Cavan', 3], ['Wexford', 4], ['Tipperary', 4], ['Louth', 4], ['Roscommon', 4], ['Limerick', 4]] },
+    { s: 'PE', q: 'Name a county that has won the All-Ireland Senior Hurling Championship.', a: [
+      ['Kilkenny', 1], ['Cork', 1], ['Tipperary', 1], ['Limerick', 1], ['Clare', 2], ['Galway', 2], ['Wexford', 2], ['Waterford', 3], ['Offaly', 3], ['Dublin', 4],
+      ['London', 4], ['Laois', 4], ['Kerry', 4]] },
+    { s: 'PE', q: 'Name a muscle in the quadriceps or hamstring group.', a: [
+      ['rectus femoris', 1], ['biceps femoris', 1], ['vastus lateralis', 2], ['vastus medialis', 2], ['semitendinosus', 3], ['semimembranosus', 3], ['vastus intermedius', 4]] },
+    { s: 'PE', q: 'Name a type of synovial joint.', a: [
+      ['ball and socket', 1, ['ball and socket joint']], ['hinge', 1, ['hinge joint']], ['pivot', 2, ['pivot joint']], ['gliding', 3, ['plane', 'gliding joint', 'plane joint']],
+      ['saddle', 3, ['saddle joint']], ['condyloid', 4, ['ellipsoid', 'condyloid joint', 'ellipsoidal']]] },
+    { s: 'PE', q: 'Name a movement that can happen at a joint.', a: [
+      ['flexion', 1], ['extension', 1], ['abduction', 2], ['adduction', 2], ['rotation', 2, ['medial rotation', 'lateral rotation', 'internal rotation', 'external rotation']],
+      ['circumduction', 3], ['hyperextension', 3], ['pronation', 3], ['supination', 3], ['dorsiflexion', 3, ['dorsi flexion']], ['plantar flexion', 3, ['plantarflexion']],
+      ['inversion', 4], ['eversion', 4], ['lateral flexion', 4], ['elevation', 4], ['depression', 4], ['protraction', 4], ['retraction', 4], ['opposition', 4],
+      ['horizontal abduction', 4], ['horizontal adduction', 4]] },
+    { s: 'PE', q: 'Name a type of muscle contraction.', a: [
+      ['isotonic', 1], ['isometric', 1], ['concentric', 2], ['eccentric', 2], ['isokinetic', 4]] },
+    { s: 'PE', q: 'Name a city that has hosted the Summer Olympics.', a: [
+      ['London', 1], ['Paris', 1], ['Tokyo', 1], ['Beijing', 1], ['Los Angeles', 2, ['la']], ['Athens', 2], ['Sydney', 2], ['Rio de Janeiro', 2, ['rio']],
+      ['Barcelona', 2], ['Atlanta', 3], ['Moscow', 3], ['Seoul', 3], ['Berlin', 3], ['Rome', 3], ['Mexico City', 3], ['Munich', 3], ['Montreal', 3],
+      ['Amsterdam', 4], ['Stockholm', 4], ['Helsinki', 4], ['Melbourne', 4], ['Antwerp', 4], ['St Louis', 4, ['saint louis']]] },
+    { s: 'PE', q: 'Name a country that has won the men\'s FIFA World Cup.', a: [
+      ['Brazil', 1], ['Argentina', 1], ['Germany', 1, ['west germany']], ['France', 1], ['Italy', 2], ['Spain', 2], ['England', 3], ['Uruguay', 4]] },
+    { s: 'PE', q: 'Name a team in the men\'s Six Nations rugby championship.', a: [
+      ['Ireland', 1], ['England', 1], ['France', 1], ['Wales', 2], ['Scotland', 2], ['Italy', 3]] },
     // ---------------------------------------------------------------- Languages
     { s: 'French', q: 'Name a month in French.', a: [
       ['janvier', 1], ['décembre', 1, ['decembre']], ['juillet', 1], ['mai', 2], ['juin', 2], ['mars', 2], ['avril', 2], ['août', 2, ['aout']], ['février', 3, ['fevrier']],
