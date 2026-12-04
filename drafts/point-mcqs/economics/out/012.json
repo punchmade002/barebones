@@ -57,9 +57,9 @@
   "q": "What does raising taxes do to close a deficit, and what are its costs?",
   "a": "It raises revenue, but it reduces disposable income and demand, and may harm incentives and competitiveness.",
   "d": [
-   "It raises revenue, but it reduces business investment and demand, and may harm incentives and competitiveness.",
-   "It raises revenue, but it reduces disposable income and demand, and may force the government to sell state assets.",
-   "It raises revenue, but it reduces business investment and demand, and may force the government to sell state assets."
+   "It raises revenue, but it reduces disposable income and demand, and may add to the national debt and interest payments.",
+   "It raises revenue, but it cuts public services and demand, and may harm incentives and competitiveness.",
+   "It raises revenue, but it cuts public services and demand, and may add to the national debt and interest payments."
   ]
  },
  "econ12-s1.5.1": {
@@ -112,8 +112,8 @@
   "a": "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
   "d": [
    "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on the size of the national debt.",
-   "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on how much the government can borrow abroad.",
-   "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on the rate of economic growth."
+   "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
+   "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on the size of the national debt."
   ]
  },
  "econ12-s1.6.0": {
@@ -156,9 +156,9 @@
   "q": "What is the benefit of using a surplus to raise spending on services, and what is the risk?",
   "a": "It meets needs, but permanent spending increases may not be affordable if the surplus ends.",
   "d": [
-   "It meets needs, but one-off spending increases may not be affordable if the surplus ends.",
-   "It meets needs, but permanent spending increases may not be affordable if inflation rises.",
-   "It meets needs, but one-off spending increases may not be affordable if inflation rises."
+   "It meets needs, but permanent spending increases may raise interest payments on the debt if the surplus ends.",
+   "It cuts the debt ratio, but permanent spending increases may not be affordable if the surplus ends.",
+   "It cuts the debt ratio, but permanent spending increases may raise interest payments on the debt if the surplus ends."
   ]
  },
  "econ12-s1.6.5": {
@@ -184,17 +184,17 @@
   "a": "Revenue exceeds spending; it is not automatically good news, as what matters is what the money is used for.",
   "d": [
    "Revenue exceeds spending; it is not automatically good news, as what matters is how large the surplus is.",
-   "Revenue exceeds spending; it is not automatically good news, as what matters is how long the surplus lasts.",
-   "Revenue exceeds spending; it is not automatically good news, as what matters is the level of the debt ratio."
+   "Spending exceeds revenue; it is not automatically good news, as what matters is what the money is used for.",
+   "Spending exceeds revenue; it is not automatically good news, as what matters is how large the surplus is."
   ]
  },
  "econ12-s1.7.0": {
   "q": "What does a balanced budget mean for the deficit, the surplus and the debt?",
   "a": "Revenue equals expenditure, so there is no deficit and no surplus, and the debt does not change.",
   "d": [
-   "Revenue equals expenditure, so there is no deficit and no surplus, and the debt rises by the interest owed.",
    "Revenue equals current spending, so there is no deficit and no surplus, and the debt does not change.",
-   "Revenue equals current spending, so there is no deficit and no surplus, and the debt rises by the interest owed."
+   "Revenue equals expenditure, so there is no deficit and no surplus, and the debt falls each year.",
+   "Revenue equals current spending, so there is no deficit and no surplus, and the debt falls each year."
   ]
  },
  "econ12-s1.7.1": {

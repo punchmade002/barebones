@@ -210,9 +210,9 @@
   "q": "How many ways are there to measure the total resistance, what are they, and what are they compared with?",
   "a": "Two ways: an ohmmeter and measuring V and I; both are compared with the value the formula predicts.",
   "d": [
-   "Two ways: an ohmmeter and measuring V and I; both are compared with each other to pick the better method.",
-   "Two ways: an ohmmeter and a Wheatstone bridge; both are compared with the value the formula predicts.",
-   "Two ways: an ohmmeter and a Wheatstone bridge; both are compared with each other to pick the better method."
+   "Two ways: an ohmmeter and measuring V and I; both are compared with the labelled value of each resistor.",
+   "Two ways: an ohmmeter and measuring V and power; both are compared with the value the formula predicts.",
+   "Two ways: an ohmmeter and measuring V and power; both are compared with the labelled value of each resistor."
   ]
  },
  "phy19-s3.11.0": {

@@ -3,9 +3,9 @@
   "q": "What must planners link new land-use zones to, and what happens if they do not?",
   "a": "Link them to public transport, or the zones generate car journeys and congestion.",
   "d": [
-   "Link them to the water supply, or the zones generate pollution and flooding.",
-   "Link them to existing schools, or the zones generate overcrowding and long waiting lists.",
-   "Link them to the electricity grid, or the zones generate blackouts and rising bills."
+   "Link them to the motorway network, or the zones generate car journeys and congestion.",
+   "Link them to public transport, or the zones generate empty buildings and falling rents.",
+   "Link them to the motorway network, or the zones generate empty buildings and falling rents."
   ]
  },
  "geo-urban-s4.12.0": {
@@ -102,9 +102,9 @@
   "q": "What are seismic (shock) waves, where do they start and which way do they spread?",
   "a": "Waves of energy spreading out from the focus in all directions.",
   "d": [
+   "Waves of energy spreading out from the focus along the fault only.",
    "Waves of energy spreading out from the epicentre in all directions.",
-   "Waves of energy spreading out from the fault line in two opposite directions.",
-   "Waves of energy spreading out from the epicentre across the surface in rings."
+   "Waves of energy spreading out from the epicentre along the fault only."
   ]
  },
  "geo-volcanoes-earthquakes-s5.0.0": {

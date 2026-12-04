@@ -129,9 +129,9 @@
   "q": "How does gradient (slope angle) affect mass movement, and which movements suit gentle and steep slopes?",
   "a": "The steeper the slope, the greater the downslope pull of gravity and the faster the movement; gentle slopes favour creep, steep slopes favour falls and slides.",
   "d": [
-   "The steeper the slope, the greater the downslope pull of gravity and the faster the movement; gentle slopes favour slides, steep slopes favour falls and flows.",
-   "The steeper the slope, the greater the downslope pull of gravity and the faster the movement; gentle slopes favour flows, steep slopes favour falls and slides.",
-   "The steeper the slope, the greater the downslope pull of gravity and the faster the movement; gentle slopes favour flows, steep slopes favour slides and flows."
+   "The steeper the slope, the weaker the downslope pull of gravity and the slower the movement; gentle slopes favour creep, steep slopes favour falls and slides.",
+   "The steeper the slope, the greater the downslope pull of gravity and the faster the movement; gentle slopes favour falls and slides, steep slopes favour creep.",
+   "The steeper the slope, the weaker the downslope pull of gravity and the slower the movement; gentle slopes favour falls and slides, steep slopes favour creep."
   ]
  },
  "geo-rocks-weathering-s5.8.1": {
@@ -171,12 +171,12 @@
   ]
  },
  "geo-urban-s3.0.3": {
-  "q": "What type of site do Waterford and Galway show, and what is it?",
+  "q": "What is a sheltered harbour or estuary head site, and which two Irish towns are examples?",
   "a": "The inner end of a river mouth where it widens to the sea, as at Waterford, on the Suir estuary, and Galway, at the Corrib mouth.",
   "d": [
-   "The lowest point where a river can be bridged, as at Waterford, on the Suir estuary, and Galway, at the Corrib mouth.",
-   "An island in a river that gives natural protection from water on all sides, as at Waterford, on the Suir estuary, and Galway, at the Corrib mouth.",
-   "A place where several roads meet and gather traffic from many directions, as at Waterford, on the Suir estuary, and Galway, at the Corrib mouth."
+   "The inner end of a river mouth where it widens to the sea, as at Limerick, on the Suir estuary, and Athlone, at the Corrib mouth.",
+   "The point where two rivers join just before reaching the sea, as at Waterford, on the Suir estuary, and Galway, at the Corrib mouth.",
+   "The point where two rivers join just before reaching the sea, as at Limerick, on the Suir estuary, and Athlone, at the Corrib mouth."
   ]
  },
  "geo-urban-s3.0.5": {

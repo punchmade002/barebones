@@ -76,8 +76,8 @@
   "a": "A town labour force and services: schools, hospital and housing.",
   "d": [
    "A town labour force and services: banks, shops and a cinema.",
-   "A town labour force and services: hotels, pubs and a stadium.",
-   "A town labour force and services: tourist office, museum and park."
+   "A rural labour force and services: schools, hospital and housing.",
+   "A rural labour force and services: banks, shops and a cinema."
   ]
  },
  "geo-economic-activities-s2.30.b": {
@@ -129,9 +129,9 @@
   "q": "Which nearby services and access does a hotel need, and why?",
   "a": "Nearby town services and road access, so guests and staff can reach the hotel.",
   "d": [
-   "Nearby port services and ferry access, so guests and staff can reach the hotel.",
-   "Nearby village shops and footpath access, so guests and staff can reach the hotel.",
-   "Nearby airport services and rail access, so guests and staff can reach the hotel."
+   "Nearby town services and road access, so food and laundry can be delivered.",
+   "Nearby airport services and rail access, so guests and staff can reach the hotel.",
+   "Nearby airport services and rail access, so food and laundry can be delivered."
   ]
  },
  "geo-economic-activities-s2.32.3": {
@@ -156,9 +156,9 @@
   "q": "Which kind of area is a reason against a site, and what problem is likely there?",
   "a": "A protected or scenic area, where planning conflict is likely.",
   "d": [
-   "A quarry or mining area, where subsidence is likely.",
-   "A coastal area, where salt corrosion is likely.",
-   "A farming area, where crop damage is likely."
+   "A protected or scenic area, where soil erosion is likely.",
+   "A quarry or mining area, where planning conflict is likely.",
+   "A quarry or mining area, where soil erosion is likely."
   ]
  },
  "geo-economic-activities-s2.33.3": {

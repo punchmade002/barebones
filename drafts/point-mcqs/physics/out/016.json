@@ -57,9 +57,9 @@
   "q": "What safety precautions apply when verifying Ohm's law with a resistor?",
   "a": "Use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.",
   "d": [
-   "Use a low voltage, don't exceed the power rating of the supply, keep the supply off while changing the circuit, and remember the resistor can get warm.",
-   "Use a low voltage, don't exceed the power rating of the supply, leave the supply on a low setting while changing the circuit, and remember the supply can get warm.",
-   "Use a low voltage, don't exceed the current rating of the ammeter, leave the supply on a low setting while changing the circuit, and remember the supply can get warm."
+   "Use a low voltage, go slightly above the current rating of the resistor, leave the supply on while changing the circuit, and remember the resistor can get warm.",
+   "Use a high voltage, don't exceed the current rating of the resistor, leave the supply on while changing the circuit, and remember the resistor can get warm.",
+   "Use a high voltage, go slightly above the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm."
   ]
  },
  "phy19-s2.4.6": {

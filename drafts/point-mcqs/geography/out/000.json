@@ -9,12 +9,12 @@
   ]
  },
  "geo-aerial-photographs-s1.3.0": {
-  "q": "Which three strips give the across-term of the nine-area grid on an oblique photograph, and what do they divide it into?",
+  "q": "Which three strips run across an oblique photograph in the nine-area grid, and what do they divide it into?",
   "a": "Left, centre and right, so every feature falls in one of three columns.",
   "d": [
-   "Foreground, middleground and background, so every feature falls in one of three depth zones.",
-   "Left, centre and right, so every feature falls in one of nine squares.",
-   "Foreground, middleground and background, so every feature falls in one of nine squares."
+   "Left, centre and right, so every feature falls in one of three rows.",
+   "Foreground, middleground and background, so every feature falls in one of three columns.",
+   "Foreground, middleground and background, so every feature falls in one of three rows."
   ]
  },
  "geo-aerial-photographs-s1.3.1": {
@@ -75,9 +75,9 @@
   "q": "How do you name a road or river seen on an aerial photograph, and which road letters carry numbers?",
   "a": "Trace it on the photograph, find the same route on the map, and read its number (N, R or M) or name from the map.",
   "d": [
-   "Trace it on the photograph, find the same route on the map, and read its number (A, B or M) or name from the map.",
-   "Trace it on the photograph, find the same route on a road atlas, and read its number (N, R or M) or name from the atlas.",
-   "Trace it on the photograph, find the same route on a road atlas, and read its number (A, B or M) or name from the atlas."
+   "Trace it on the photograph, find the same route on the map, and read its number (N, R or S) or name from the map.",
+   "Trace it on the map, find the same route on the photograph, and read its number (N, R or M) or name from the photograph.",
+   "Trace it on the map, find the same route on the photograph, and read its number (N, R or S) or name from the photograph."
   ]
  },
  "geo-aerial-photographs-s1.14.0": {
@@ -219,9 +219,9 @@
   "q": "What is Dublin's status, and what does it have the most of, that draws visitors to the east coast?",
   "a": "Dublin is the capital, with the most attractions, hotels and events.",
   "d": [
+   "Dublin is the capital, with the most mountains, lakes and national parks.",
    "Dublin is the oldest city, with the most attractions, hotels and events.",
-   "Dublin is the largest county, with the most attractions, hotels and events.",
-   "Dublin is the main fishing port, with the most attractions, hotels and events."
+   "Dublin is the oldest city, with the most mountains, lakes and national parks."
   ]
  }
 }

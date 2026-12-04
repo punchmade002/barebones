@@ -66,9 +66,9 @@
   "q": "When a measurement contradicts a model's prediction, how is the model changed?",
   "a": "It is revised, by removing an assumption or adding a term, or else replaced.",
   "d": [
-   "It is revised, by adding an assumption or removing a term, or else replaced.",
-   "It is revised, by removing an assumption or adding a term, or else left unchanged until more data arrive.",
-   "It is revised, by adding an assumption or removing a term, or else left unchanged until more data arrive."
+   "It is revised, by changing the data or adding a term, or else replaced.",
+   "It is revised, by removing an assumption or adding a term, or else the measurement is discarded.",
+   "It is revised, by changing the data or adding a term, or else the measurement is discarded."
   ]
  },
  "phy1-s5.8.1": {
@@ -184,8 +184,8 @@
   "a": "It includes stimulus material that sets a context for the investigation.",
   "d": [
    "It includes a list of approved experiments that sets a context for the investigation.",
-   "It includes a reading list of textbook chapters that sets a context for the investigation.",
-   "It includes a table of data to be analysed that sets a context for the investigation."
+   "It includes a sample student report that sets a context for the investigation.",
+   "It includes a set of worked solutions that sets a context for the investigation."
   ]
  },
  "phy1-s6.1.2": {

@@ -138,9 +138,9 @@
   "q": "What is the method for reading the direction of travel between two points on the map?",
   "a": "Draw a line from the start point to the destination, imagine a compass centred on the start, and read the direction of travel.",
   "d": [
-   "Draw a line from the start point to the destination, imagine a compass centred on the start, and read the direction as a bearing in degrees.",
-   "Draw a line from the destination back to the start point, imagine a compass centred on the destination, and read the direction of travel.",
-   "Draw a line from the start point to the destination, imagine a compass centred on the middle of the map, and read the direction of travel."
+   "Draw a line from the destination back to the start point, imagine a compass centred on the start, and read the direction of travel.",
+   "Draw a line from the start point to the destination, imagine a compass centred on the destination, and read the direction of travel.",
+   "Draw a line from the destination back to the start point, imagine a compass centred on the destination, and read the direction of travel."
   ]
  },
  "geo-mapwork-s1.7.5": {

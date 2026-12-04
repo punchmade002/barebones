@@ -129,9 +129,9 @@
   "q": "In terms of energy per coulomb, what happens around a series loop, and how do the p.d.s relate to the emf?",
   "a": "Each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s), so the p.d.s add up to the emf: V = V₁ + V₂ + V₃.",
   "d": [
-   "Each coulomb gains energy from the source (the emf) and gives the same amount up in every component (the p.d.s), so the p.d.s are equal: V₁ = V₂ = V₃.",
-   "Each coulomb gains energy from the source (the emf) and gives up part of it in the components (the p.d.s), so the p.d.s add up to less than the emf: V > V₁ + V₂ + V₃.",
-   "Each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s), so the emf is the average of the p.d.s: V = (V₁ + V₂ + V₃)/3."
+   "Each coulomb gains energy from the components (the p.d.s) and gives it up in the source (the emf), so the p.d.s add up to the emf: V = V₁ + V₂ + V₃.",
+   "Each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s), so each p.d. equals the emf: V = V₁ = V₂ = V₃.",
+   "Each coulomb gains energy from the components (the p.d.s) and gives it up in the source (the emf), so each p.d. equals the emf: V = V₁ = V₂ = V₃."
   ]
  },
  "phy19-s3.2.2": {

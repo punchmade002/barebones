@@ -165,9 +165,9 @@
   "q": "How are the young dependency ratio and the old-age dependency ratio calculated?",
   "a": "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
   "d": [
-   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 60 and over ÷ people aged 15-64 × 100.",
-   "Young: people aged 0-18 ÷ people aged 19-64 × 100. Old-age: people aged 65 and over ÷ people aged 19-64 × 100.",
-   "Young: people aged 0-14 ÷ people aged 15-59 × 100. Old-age: people aged 70 and over ÷ people aged 15-59 × 100."
+   "Young: people aged 0-14 ÷ people aged 15-64 × 100. Old-age: people aged 65 and over ÷ total population × 100.",
+   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ people aged 15-64 × 100.",
+   "Young: people aged 0-14 ÷ total population × 100. Old-age: people aged 65 and over ÷ total population × 100."
   ]
  },
  "geo-population-migration-s1.29.1": {
@@ -216,12 +216,12 @@
   ]
  },
  "geo-population-migration-s1.32.2": {
-  "q": "How do religion and culture affect birth rates?",
+  "q": "Which factor affects birth rates through ideas of a normal family size, and why?",
   "a": "Religion and culture, because beliefs and traditions shape ideas of a normal family size.",
   "d": [
-   "Religion and culture, because the State uses them to set a legal limit on children.",
-   "Religion and culture, because they decide how many women work outside the home.",
-   "Religion and culture, because they raise or lower infant mortality."
+   "Religion and culture, because laws and taxes set the allowed family size.",
+   "Income and economic development, because beliefs and traditions shape ideas of a normal family size.",
+   "Income and economic development, because laws and taxes set the allowed family size."
   ]
  }
 }
