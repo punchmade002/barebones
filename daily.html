@@ -389,6 +389,7 @@
 
     var tick = 0;
     function draw() {
+      if (!back.width || !back.height) return; // opened in a zero-size tab; the resize handler rebuilds
       ctx.drawImage(back, 0, 0);
       clouds.forEach(function (cl) { drawCloud(cl); if (!still) { cl.x += cl.v; if (cl.x > L.W) cl.x = -cl.w; } });
       birds.forEach(function (b) {
