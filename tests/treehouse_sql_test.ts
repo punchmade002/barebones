@@ -2,7 +2,7 @@ import { PGlite } from "npm:@electric-sql/pglite@0.2";
 // Runs supabase/treehouse.sql in an in-memory Postgres; auth.uid() reads a session setting so tests can switch user.
 const S = new URL("../supabase/", import.meta.url).pathname;
 
-Deno.test("treehouse leaderboard: one score a day, top five, your place", async () => {
+Deno.test("treehouse leaderboard: one score a day, one board for every subject, your place", async () => {
   const db = new PGlite();
   await db.exec(`
     create role anon; create role authenticated; create role service_role;
@@ -30,7 +30,8 @@ Deno.test("treehouse leaderboard: one score a day, top five, your place", async 
   ok(await fails(`select public.submit_treehouse_score('${today}', 'Biology', 100)`), "guests can't post scores");
 
   const scores = [300, 120, 480, 90, 600, 250, 410];
-  for (let n = 0; n < scores.length; n++) { await as(ids[n]); ok(await submit("Biology", scores[n]) === true, `user${n} saved`); }
+  const subjects = ["Biology", "Maths", "Biology", "Biology", "Maths", "French", "Biology"];
+  for (let n = 0; n < scores.length; n++) { await as(ids[n]); ok(await submit(subjects[n], scores[n]) === true, `user${n} saved`); }
   await as(ids[0]);
   ok(await submit("Biology", 600) === false, "a second score the same day is ignored");
   ok(await submit("Maths", 600) === false, "once a day across subjects too");
@@ -42,10 +43,10 @@ Deno.test("treehouse leaderboard: one score a day, top five, your place", async 
   await as(ids[3]); // 90 points, last of seven
   const b = await board("Biology");
   ok(JSON.stringify(b.top.map((r: any) => r.score)) === "[600,480,410,300,250]", "top five, highest first: " + JSON.stringify(b.top));
-  ok(b.top[0].username === "user4" && b.top[0].place === 1, "names and places");
-  ok(b.players === 7, "seven players");
-  ok(b.me.place === 7 && b.me.score === 90 && b.me.username === "user3", "your own place: " + JSON.stringify(b.me));
-  ok((await board("Maths")).players === 0, "boards are per subject");
+  ok(b.top[0].username === "user4" && b.top[0].place === 1 && b.top[0].subject === "Maths", "names, places and subjects");
+  ok(b.players === 7, "seven players across all subjects");
+  ok(b.me.place === 7 && b.me.score === 90 && b.me.username === "user3" && b.me.subject === "Biology", "your own place: " + JSON.stringify(b.me));
+  ok(JSON.stringify(await board("Maths")) === JSON.stringify(b), "the subject asked for doesn't matter: one board");
 
   await as("");
   const g = await board("Biology", 400);

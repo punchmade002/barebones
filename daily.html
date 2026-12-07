@@ -139,6 +139,7 @@
     .board li span:first-child { font: 400 12px 'Silkscreen', monospace; min-width: 2.4em; }
     .board li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .board li.me { color: var(--brand); }
+    .board li .bsub { font: 400 10px 'Silkscreen', monospace; letter-spacing: .04em; opacity: .7; white-space: nowrap; }
     .board li.gap { opacity: .5; font-size: 16px; }
     .board p { font-size: 19px; margin: 8px 0 0; }
     .board a { color: var(--ink); }
@@ -195,7 +196,7 @@
     var KEY = 'bb-treehouse-' + DAYKEY;
     var DAY = G.dayNumber(today);
     var SUBJ_KEY = 'bb-treehouse-subject';
-    var subject = null;                     // one subject a day; its players share a leaderboard
+    var subject = null;                     // one subject a day; every subject shares one leaderboard
     try { subject = localStorage.getItem(SUBJ_KEY); } catch (e) {}
     if (G.SUBJECTS.indexOf(subject) < 0) subject = null;
     var QS = [];
@@ -698,7 +699,7 @@
           return '<i title="Q' + (k + 1) + ': ' + (a.skipped ? 'Skipped' : G.TIER_NAMES[a.tier]) + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
         }).join('') + '</div>' +
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
-        '<div class="board" id="board" aria-live="polite"><b>Today\'s ' + esc(state.subject) + ' board</b><p>Loading…</p></div>' +
+        '<div class="board" id="board" aria-live="polite"><b>Today\'s board · all subjects</b><p>Loading…</p></div>' +
         '<p class="next" id="countdown"></p>' +
         '<div class="actions"><a class="quiet" id="done" href="' + esc(document.getElementById('back').getAttribute('href')) + '">Back to studying</a></div>';
       document.getElementById('done').focus({ preventScroll: true });
@@ -725,7 +726,7 @@
     }
     function loadBoard() {
       var el = document.getElementById('board'), pts = total();
-      var head = '<b>Today\'s ' + esc(state.subject) + ' board</b>';
+      var head = '<b>Today\'s board · all subjects</b>';
       function say(html) { if (el.isConnected) el.innerHTML = head + html; }
       if (!Auth || !Auth.configured) return say('<p>The leaderboard is offline right now.</p>');
       Auth.ready().then(function (session) {
@@ -735,13 +736,12 @@
       }).catch(function () { say('<p>Couldn\'t reach the leaderboard. Your climb is saved on this device.</p>'); });
     }
     function boardHtml(b, signedIn, pts) {
-      var me = b.me, rows = b.top.map(function (r) {
-        var mine = me && r.place === me.place && r.username === me.username;
-        return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span><span>' + r.score + '</span></li>';
-      });
-      if (me && !b.top.some(function (r) { return r.username === me.username; })) {
-        rows.push('<li class="gap"><span>…</span></li><li class="me"><span>#' + me.place + '</span><span>' + esc(me.username) + ' (you)</span><span>' + me.score + '</span></li>');
+      function row(r, mine) {
+        return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span>' +
+          (r.subject ? '<span class="bsub">' + esc(r.subject) + '</span>' : '') + '<span>' + r.score + '</span></li>';
       }
+      var me = b.me, rows = b.top.map(function (r) { return row(r, me && r.place === me.place && r.username === me.username); });
+      if (me && !b.top.some(function (r) { return r.username === me.username; })) rows.push('<li class="gap"><span>…</span></li>' + row(me, true));
       var list = rows.length ? '<ol>' + rows.join('') + '</ol>' : '<p>Nobody\'s on the board yet.</p>';
       if (me) return list + '<p>You\'re #' + me.place + ' of ' + b.players + (state.posted === 'already' && me.score !== pts ? ' (your first climb today counts)' : '') + '.</p>';
       if (signedIn) return list;
