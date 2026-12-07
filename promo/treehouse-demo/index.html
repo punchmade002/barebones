@@ -21,10 +21,10 @@
       #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
       .shot { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; image-rendering: pixelated; }
 
-      /* The real bear sprite sheet: 40px frames drawn at 9x, the game's 3 CSS px x the 3x upscale */
-      #bear {
-        position: absolute; left: 378px; top: 684px; width: 360px; height: 360px; z-index: 5;
-        background: url(assets/bear-sheet.png) 0 -2160px / 5760px 4320px no-repeat; image-rendering: pixelated;
+      /* The real bear sprite sheet: 40px frames drawn at 12x (the full-height world's 4 CSS px x the 3x upscale) */
+      .bear {
+        position: absolute; left: 288px; top: 908px; width: 480px; height: 480px; z-index: 5;
+        background: url(assets/bear-sheet.png) 0 -2880px / 7680px 5760px no-repeat; image-rendering: pixelated;
       }
 
       /* Captions: a pixel-cut paper sign like the game's panel, centred on x = 540 */
@@ -38,18 +38,18 @@
       }
       .sign b { color: var(--brand); font-weight: 700; }
 
-      /* Dark ground under the tree, holding the logo (covers the game's own panel) */
-      .ground { position: absolute; left: 0; right: 0; top: 1035px; bottom: 0; z-index: 9; background: var(--dusk); box-shadow: inset 0 8px 0 0 var(--ink); }
-      .brand { position: absolute; left: 540px; top: 1110px; z-index: 10; width: 940px; translate: -50% 0; text-align: center; }
-      /* One-colour cream logo, hard pixel outline and a plum drop: no black/orange pairing */
-      .brand h1 {
-        font: 400 196px/.8 'Jersey 10', monospace; color: var(--paper); letter-spacing: .01em;
+      /* Logo stands on the grass below the bear's feet (ground line y 1292): cream, ink pixel outline and drop, no box */
+      .brand { position: absolute; left: 540px; top: 1318px; z-index: 10; width: 940px; translate: -50% 0; text-align: center; }
+      .brand h1, .brand p {
+        color: var(--paper);
         text-shadow: 6px 0 0 var(--ink), -6px 0 0 var(--ink), 0 6px 0 var(--ink), 0 -6px 0 var(--ink),
           6px 6px 0 var(--ink), -6px 6px 0 var(--ink), 6px -6px 0 var(--ink), -6px -6px 0 var(--ink),
-          0 18px 0 var(--plum), 6px 18px 0 var(--plum), -6px 18px 0 var(--plum);
+          0 14px 0 var(--ink), 6px 14px 0 var(--ink), -6px 14px 0 var(--ink);
       }
-      .brand p { font: 700 42px/1.2 'Silkscreen', monospace; text-transform: uppercase; color: var(--paper); margin-top: 40px; }
-      .brand .url { font: 700 58px/1 'Silkscreen', monospace; color: var(--gold); margin-top: 22px; }
+      .brand h1 { font: 400 170px/.8 'Jersey 10', monospace; letter-spacing: .01em; }
+      .brand p { font: 700 38px/1.15 'Silkscreen', monospace; text-transform: uppercase; margin-top: 26px; }
+      .brand .url { font-size: 50px; color: var(--gold); margin-top: 14px; }
+      #cap-top { top: 640px; }
 
       #px { position: absolute; inset: 0; z-index: 20; image-rendering: pixelated; }
     </style>
@@ -57,23 +57,22 @@
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="9.9" data-width="1080" data-height="1920">
       <!-- 1. Opener: the real game's ground (bear hidden, record.py ground) with the sprite asleep, then startled awake -->
-      <img id="open-bg" class="shot clip" src="assets/ground.png" data-start="0" data-duration="2.1" data-track-index="0" />
-      <div id="bear" class="clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
-      <div id="open-ground" class="ground clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
+      <img id="open-bg" class="shot clip" src="assets/ground-tall.png" data-start="0" data-duration="2.1" data-track-index="0" />
+      <div id="bear" class="bear clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
       <div id="open-brand" class="brand clip" data-start="0" data-duration="2.1" data-track-index="1"><h1>Treehouse</h1></div>
 
       <!-- 2-4. Real Treehouse footage (record.py), 360x640 upscaled 3x nearest-neighbour -->
       <video id="rare" class="shot clip" src="assets/game.mp4" muted data-start="2.1" data-duration="2.5" data-media-start="9.2" data-track-index="0"></video>
       <video id="top" class="shot clip" src="assets/game.mp4" muted data-start="4.6" data-duration="2.4" data-media-start="28.8" data-track-index="0"></video>
-      <video id="end" class="shot clip" src="assets/game.mp4" muted data-start="7.0" data-duration="2.9" data-media-start="32.0" data-track-index="0"></video>
 
       <!-- Captions -->
       <div id="cap-wake" class="sign clip" data-start="1.25" data-duration="0.85" data-track-index="2">New tree<br><b>today</b>!</div>
       <div id="cap-rare" class="sign clip" data-start="2.2" data-duration="2.4" data-track-index="2">Rarer answer,<br><b>higher climb</b></div>
-      <div id="cap-top" class="sign clip" data-start="4.7" data-duration="2.3" data-track-index="2">Reach the<br><b>treehouse</b></div>
+      <div id="cap-top" class="sign clip" data-start="5.75" data-duration="1.25" data-track-index="2">Reach the<br><b>treehouse</b></div>
 
       <!-- End card -->
-      <div id="end-ground" class="ground clip" data-start="7.0" data-duration="2.9" data-track-index="1"></div>
+      <img id="end-bg" class="shot clip" src="assets/ground-tall.png" data-start="7.0" data-duration="2.9" data-track-index="0" />
+      <div id="bear-end" class="bear clip" data-start="7.0" data-duration="2.9" data-track-index="1"></div>
       <div id="end-brand" class="brand clip" data-start="7.0" data-duration="2.9" data-track-index="2" data-layout-allow-safe-zone>
         <h1>Treehouse</h1>
         <p>A new tree every day</p>
@@ -88,7 +87,7 @@
       <audio id="sfx-cut1" src="assets/window-close.wav" data-start="1.9" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
       <audio id="sfx-rare" src="assets/success.wav" data-start="3.15" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
       <audio id="sfx-cut2" src="assets/window-close.wav" data-start="4.4" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-top" src="assets/stamp.wav" data-start="5.8" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
+      <audio id="sfx-top" src="assets/stamp.wav" data-start="5.75" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
       <audio id="sfx-cut3" src="assets/window-close.wav" data-start="6.8" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
       <audio id="sfx-end" src="assets/drop.wav" data-start="7.35" data-duration="0.17" data-volume="0.5" data-track-index="3"></audio>
     </div>
@@ -96,10 +95,13 @@
       const tl = gsap.timeline({ paused: true });
 
       // Bear: 'sleep' (row 6, 12 frames at 6 fps) until 1.2 s, then 'surprise' (row 7, 6 frames at 8 fps, holds on the last).
-      const bear = document.getElementById('bear'), F = 360;
-      const frame = (row, col, t) => tl.set(bear, { backgroundPosition: `${-col * F}px ${-row * F}px` }, t);
-      for (let i = 0; i < 8; i++) frame(6, i, i / 6);
-      for (let i = 0; i < 6; i++) frame(7, i, 1.2 + i / 8);
+      const F = 480;
+      const frame = (el, row, col, t) => tl.set(el, { backgroundPosition: `${-col * F}px ${-row * F}px` }, t);
+      const bear = document.getElementById('bear'), bearEnd = document.getElementById('bear-end');
+      for (let i = 0; i < 8; i++) frame(bear, 6, i, i / 6);
+      for (let i = 0; i < 6; i++) frame(bear, 7, i, 1.2 + i / 8);
+      // End card: 'wave' (row 5, 8 frames at 8 fps), looping.
+      for (let i = 0; i < 23; i++) frame(bearEnd, 5, i % 8, 7.0 + i / 8);
 
       // Captions pop in on a stepped scale, like a sprite: 3 frames, no easing curve.
       document.querySelectorAll('.sign').forEach(el => {
@@ -107,7 +109,7 @@
       });
       // End card: the logo drops in in pixel steps, then the lines below it.
       const eb = document.getElementById('end-brand');
-      tl.fromTo(eb.querySelector('h1'), { y: -260 }, { y: 0, duration: 0.25, ease: 'steps(5)' }, 7.1);
+      tl.fromTo(eb.querySelector('h1'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.1);
       eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.3 + i * 0.12));
 
       // Pixel dissolve: 18x32 cells of 60 px fill in a fixed scattered order, then empty again.
