@@ -55,13 +55,25 @@
   $("signin").addEventListener("submit", async (e) => {
     e.preventDefault();
     $("err").textContent = "";
+    const email = $("email").value.trim().toLowerCase();
+    // Apple Passwords often saved the bare bones username at sign-up; sign-in needs the email.
+    if (!email.includes("@")) {
+      $("err").textContent = `“${$("email").value.trim()}” looks like your username. Use the email on your account — and in Apple Passwords, change this login's username to that email so it fills in right next time.`;
+      $("email").focus();
+      return;
+    }
+    const button = e.submitter;
+    if (button) button.disabled = true;
     try {
-      const { error } = await client.auth.signInWithPassword({ email: $("email").value.trim().toLowerCase(), password: $("password").value });
+      const { error } = await client.auth.signInWithPassword({ email, password: $("password").value });
       if (error) throw error;
       await load();
     } catch (error) {
-      $("err").textContent = /admin/i.test(error.message) ? "This account isn't an admin." : error.message;
-      if (/admin/i.test(error.message)) client.auth.signOut();
+      const admin = /admin/i.test(error.message);
+      $("err").textContent = admin ? "This account isn't an admin." : /invalid login/i.test(error.message) ? "Wrong email or password." : error.message;
+      if (admin) client.auth.signOut();
+    } finally {
+      if (button) button.disabled = false;
     }
   });
   $("demo").addEventListener("click", () => {
