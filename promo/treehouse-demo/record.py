@@ -1,6 +1,6 @@
 """Films a real Treehouse round for the demo reel.
 
-    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|ground ...]
+    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|top|ground ...]
 
 Serves the checkout itself (no dev server), renders at 360x640 CSS px with DPR 1, then
 upscales 3x nearest-neighbour to 1080x1920 so every pixel, text included, is a hard 3x3 block.
@@ -85,32 +85,50 @@ async def game_act(page):
     await page.wait_for_timeout(2500)
 
 
+# Opener and end card show the game's world at full height: no panel, no back sign, no altimeter.
+FULL_WORLD = '<style>#panel, #back, #altimeter { display: none !important; } #scene { position: fixed !important; height: 100svh !important; }</style>'
+
+
+async def world_page(page, state_js):
+    """daily.html with the world filling the screen and today's saved state set by `state_js` (gets G, returns the state)."""
+    async def full(route):
+        r = await route.fetch()
+        await route.fulfill(response=r, body=(await r.text()).replace('</head>', FULL_WORLD + '</head>'))
+    await page.route('**/auth.js*', lambda r: r.fulfill(content_type='application/javascript', body=AUTH_STUB))
+    await page.route('**/daily.html*', full)
+    await page.goto(f'{BASE}/daily.html')
+    await page.evaluate("""js => { const G = DAILY_GAME, qs = G.questionsFor(new Date(), 'Chemistry');
+      localStorage.setItem('bb-treehouse-' + G.dayKey(new Date()), JSON.stringify(eval(js)(G, qs))); }""", state_js)
+    await page.reload()
+    await page.wait_for_load_state('networkidle')
+    await page.wait_for_timeout(1500)
+
+
 async def ground_still():
     """The opener's backdrop: the ground at the foot of the tree with the bear hidden, plus where he stands."""
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         page = await browser.new_page(viewport=VIEW, device_scale_factor=1)
-        await game_setup(page)
-        intro = await page.evaluate("document.getElementById('panel').innerHTML")
-        await page.locator('.subj[data-s="Chemistry"]').click()
-        await page.locator('#start').click()
-        await page.evaluate('scrollTo(0, 0)')
-        await page.wait_for_timeout(3000)   # camera glides down to the ground
-        box = await page.evaluate("""intro => {
-          document.getElementById('panel').innerHTML = intro;   // the welcome sign, not question 1
-          const b = document.getElementById('bear'), r = b.getBoundingClientRect();
-          b.style.visibility = 'hidden'; document.getElementById('altimeter').style.visibility = 'hidden';
-          return { x: r.x, y: r.y, w: r.width, h: r.height, t: getComputedStyle(b.firstElementChild || b).transform };
-        }""", intro)
-        await page.evaluate('scrollTo(0, 0)')
-        await page.wait_for_timeout(300)
+        await world_page(page, "(G, qs) => ({ answers: [], started: true, day: G.dayKey(new Date()), subject: 'Chemistry', qs })")
+        box = await page.evaluate("""() => { const b = document.getElementById('bear'), r = b.getBoundingClientRect();
+          b.style.visibility = 'hidden'; return { x: r.x, y: r.y, w: r.width, h: r.height }; }""")
+        await page.wait_for_timeout(200)
         await page.screenshot(path=str(OUT / 'ground-small.png'))
         await browser.close()
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(OUT / 'ground-small.png'), '-vf', 'scale=1080:1920:flags=neighbor', str(OUT / 'ground.png')], check=True)
     print('bear box (CSS px, x3 for output):', box)
 
 
-CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act)}
+async def top_setup(page):
+    await world_page(page, """(G, qs) => ({ started: true, done: true, day: G.dayKey(new Date()), subject: 'Chemistry', qs,
+      answers: qs.map(() => ({ input: 'x', idx: 0, typo: false, tier: 4, pts: 120 })) })""")
+
+
+async def top_act(page):
+    await page.wait_for_timeout(3500)   # he waves from the treehouse
+
+
+CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act), 'top': (top_setup, top_act)}
 
 
 async def capture(name):
