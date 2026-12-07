@@ -240,6 +240,10 @@ const els = {
   openUsageStats: document.getElementById("openUsageStats"),
   usageStatsCount: document.getElementById("usageStatsCount"),
   profileMenuUsage: document.getElementById("profileMenuUsage"),
+  profileMenuThemes: document.getElementById("profileMenuThemes"),
+  themePicker: document.getElementById("themePicker"),
+  themeHint: document.getElementById("themeHint"),
+  themeValue: document.getElementById("themeValue"),
   usageSummary: document.getElementById("usageSummary"),
   usageStatsList: document.getElementById("usageStatsList"),
   feedbackReplyModal: document.getElementById("feedbackReplyModal"),
@@ -414,6 +418,14 @@ function bindEvents() {
     showOnboarding(user, { editing: true });
   });
   els.closeSubjectChoices.addEventListener("click", () => showProfilePane("main"));
+  document.getElementById("openThemes").addEventListener("click", () => showProfilePane("themes"));
+  els.themePicker.addEventListener("change", (event) => {
+    const user = getCurrentUser();
+    if (!user || !hasPaidPlan(user)) return;
+    user.theme = event.target.value;
+    persist();
+    renderThemePicker();
+  });
   bindFeedback();
   bindUsageStats();
   els.closeAccountDetails.addEventListener("click", hideAuthPanel);
@@ -542,6 +554,7 @@ function showProfilePane(pane) {
     feedback: els.profileMenuFeedback,
     inbox: els.profileMenuInbox,
     usage: els.profileMenuUsage,
+    themes: els.profileMenuThemes,
   };
   const active = panes[pane] ? pane : "main";
   Object.entries(panes).forEach(([name, el]) => el.classList.toggle("hidden", name !== active));
@@ -1809,6 +1822,7 @@ function serializeStudyUser(user) {
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
     english: user?.english, // English picks, own quotes and learned quotes (english.js)
+    theme: user?.theme, // applied only while a Scholar/Master plan is active (renderThemePicker)
   };
 }
 
@@ -1900,6 +1914,7 @@ function renderAll() {
   renderAccountIdentity();
   renderAvatarPicker();
   renderSubjectPicker();
+  renderThemePicker();
   renderSubjectPage();
   renderSubjectOverview();
   renderOutcomePicker();
@@ -1977,6 +1992,46 @@ function renderSubjectPicker() {
       renderAll();
     });
   });
+}
+
+/* ── Themes ───────────────────────────────────
+   A Scholar/Master perk. The pick is kept on the user (so it syncs) but only
+   applied while the plan is active; localStorage caches it for app.html's
+   early paint. Colours live in styles.css under html[data-theme]. */
+const THEMES = [
+  { id: "default", label: "Classic", bg: "#EDEBE6", accent: "#fa4c06" },
+  { id: "dark", label: "Dark", bg: "oklch(0.17 0.006 60)", accent: "#fa4c06" },
+  { id: "mono", label: "White & grey", bg: "oklch(0.995 0 0)", accent: "oklch(0.55 0 0)" },
+  { id: "pink", label: "Pink", bg: "oklch(0.958 0.016 350)", accent: "oklch(0.62 0.21 355)" },
+];
+
+// shortcut: assumes Stripe product keys start with the plan name ("scholar…", "master…"); update when the webhook lands
+function hasPaidPlan(user) {
+  return (user?.entitlements || []).some((e) =>
+    /^(scholar|master)/.test(e.product_key || "") && ["active", "trialing"].includes(e.status));
+}
+
+function renderThemePicker() {
+  const user = getCurrentUser();
+  const paid = hasPaidPlan(user);
+  const current = THEMES.find((t) => t.id === (paid && user.theme)) || THEMES[0];
+  if (current.id === "default") {
+    delete document.documentElement.dataset.theme;
+    localStorage.removeItem("bb_theme");
+  } else {
+    document.documentElement.dataset.theme = current.id;
+    localStorage.setItem("bb_theme", current.id);
+  }
+  els.themeValue.textContent = paid ? current.label : "Scholar";
+  els.themeHint.textContent = paid
+    ? "Pick how barebones looks on this account."
+    : "Themes come with Scholar and Master.";
+  els.themePicker.innerHTML = THEMES.map((t) => `
+    <label class="subject-setting theme-option">
+      <span class="theme-swatch" style="--sw-bg: ${t.bg}; --sw-accent: ${t.accent}" aria-hidden="true"></span>
+      <span class="subject-setting-text"><span class="subject-setting-name">${t.label}</span></span>
+      <input type="radio" name="theme" value="${t.id}" ${t.id === current.id ? "checked" : ""} ${paid ? "" : "disabled"} />
+    </label>`).join("");
 }
 
 function renderAccount() {
