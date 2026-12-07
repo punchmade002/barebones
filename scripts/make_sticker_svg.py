@@ -52,5 +52,19 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
 </svg>
 '''
 OUT.write_text(svg)
+
+# Print PDF: page is exactly the sticker, no cut line drawn (the printer's die cut does the edge and corners).
+from reportlab.lib.colors import HexColor
+from reportlab.lib.units import mm
+from reportlab.pdfgen import canvas
+
+pdf = canvas.Canvas(str(OUT.with_suffix('.pdf')), pagesize=(W * mm, H * mm))
+pdf.setTitle(f'barebones sticker, {W} x {H} mm')
+pdf.setFillColor(HexColor(ORANGE))
+for top in (pad_y, pad_y + logo_h + GAP):
+    for x, y, w, h in dots:
+        px, py, pw, ph = pad_x + (x - x0) * scale, top + (y - y0) * scale, w * scale, h * scale
+        pdf.roundRect(px * mm, (H - py - ph) * mm, pw * mm, ph * mm, rx * mm, stroke=0, fill=1)  # PDF y runs upward
+pdf.save()
 print(f'{n} dots, wordmark {LOGO_W} x {logo_h:.1f} mm, side padding {pad_x:.1f} mm, '
       f'top/bottom padding {pad_y:.1f} mm, gap {GAP} mm -> {OUT.relative_to(ROOT)}', file=sys.stderr)
