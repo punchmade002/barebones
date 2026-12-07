@@ -2,8 +2,10 @@
 
 Usage: python3 scripts/seo_notes_triage.py <gsc_full_window.json> <gsc_pre_drop_window.json> [out.csv]
 Each JSON is a get_search_console_performance export with dimensions ['page'].
+Optional drafts/seo/index-status.tsv (url, coverageState, lastCrawlTime from URL inspection) splits
+zero-impression pages into never-crawled and truly indexed-but-unwanted.
 """
-import csv, glob, html, json, re, subprocess, sys
+import csv, glob, html, json, os, re, subprocess, sys
 
 FULL, PRE = sys.argv[1], sys.argv[2]
 OUT = sys.argv[3] if len(sys.argv) > 3 else 'drafts/seo/notes-triage.csv'
@@ -35,7 +37,14 @@ def published_dates():
     return dates
 
 
-def bucket(depth, full, pre, published):
+def index_status(path='drafts/seo/index-status.tsv'):
+    if not os.path.exists(path):
+        return {}
+    rows = list(csv.reader(open(path), delimiter='\t'))[1:]
+    return {r[0]: (r[1], r[2] if len(r) > 2 else '') for r in rows}
+
+
+def bucket(depth, full, pre, published, status):
     if published > JUDGED_BEFORE:
         return 'too-new'  # missed the pre-drop window; no fair data yet
     if depth < 4:
@@ -44,10 +53,15 @@ def bucket(depth, full, pre, published):
         return 'improve'
     if full['impressions'] > 0:
         return 'keep'
+    state, crawled = status
+    if state in ('Discovered - currently not indexed', 'URL is unknown to Google'):
+        return 'not-crawled'  # Google never fetched it, so noindex would change nothing
+    if state == 'Submitted and indexed' and crawled[:10] > JUDGED_BEFORE:
+        return 'too-new'  # only just indexed
     return 'noindex-candidate'
 
 
-full, pre, dates = load(FULL), load(PRE), published_dates()
+full, pre, dates, statuses = load(FULL), load(PRE), published_dates(), index_status()
 zero = {'clicks': 0, 'impressions': 0, 'position': None}
 rows = []
 for path in sorted(glob.glob('leaving-cert-*/**/index.html', recursive=True)):
@@ -55,8 +69,10 @@ for path in sorted(glob.glob('leaving-cert-*/**/index.html', recursive=True)):
     depth = path.count('/') + 1
     f, p = full.get(url, zero), pre.get(url, zero)
     published = dates.get(path, '?')
+    status = statuses.get(url, ('', ''))
     rows.append({
-        'bucket': bucket(depth, f, p, published),
+        'bucket': bucket(depth, f, p, published, status),
+        'index_status': status[0],
         'published': published,
         'subject': path.split('/')[0].replace('leaving-cert-', ''),
         'url': url,
@@ -65,7 +81,7 @@ for path in sorted(glob.glob('leaving-cert-*/**/index.html', recursive=True)):
         'month_clicks': f['clicks'], 'month_impressions': f['impressions'], 'month_position': f['position'],
     })
 
-order = {'improve': 0, 'keep-hub': 1, 'keep': 2, 'too-new': 3, 'noindex-candidate': 4}
+order = {'improve': 0, 'keep-hub': 1, 'keep': 2, 'too-new': 3, 'not-crawled': 4, 'noindex-candidate': 5}
 rows.sort(key=lambda r: (order[r['bucket']], -r['pre_impressions'], r['url']))
 unmatched = set(full) - {r['url'] for r in rows}
 assert len(unmatched) < 20, f'too many GSC URLs not found in repo: {sorted(unmatched)[:5]}'
