@@ -66,9 +66,9 @@ test("aliases score as their answer", () => {
   assert.equal(named(q("Name a country in the EU."), "Holland"), "Netherlands");
 });
 
-test("typos cost 10; wrong answers, number and numeral near-misses are wrong", () => {
+test("typos score in full; wrong answers, number and numeral near-misses are wrong", () => {
   const r = G.score(q("Name a halogen."), "astatin");
-  assert.deepEqual([r.typo, r.pts], [true, G.TIER_POINTS[r.tier] - 10]);
+  assert.deepEqual([r.typo, r.pts], [true, G.TIER_POINTS[r.tier]]);
   const wrong = G.TIER_POINTS[0];
   assert.equal(G.score(q("Name a noble gas."), "oxygen").pts, wrong);
   assert.equal(G.score(q("Name a prime number under 100."), "57").pts, wrong);

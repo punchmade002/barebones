@@ -4,6 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Treehouse · daily Leaving Cert game · barebones</title>
+  <meta name="description" content="Five Leaving Cert questions a day. Rare answers climb the bear higher. Free, no account needed." />
+  <meta name="theme-color" content="#2b1630" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="barebones" />
+  <meta property="og:url" content="https://barebones.ie/daily.html" />
+  <meta property="og:title" content="Treehouse: the daily Leaving Cert game" />
+  <meta property="og:description" content="Five questions a day. Rare answers climb the bear higher. Free, no account needed." />
+  <meta property="og:image" content="https://barebones.ie/mascot/treehouse-world.png" />
+  <meta property="og:image:width" content="500" />
+  <meta property="og:image:height" content="352" />
+  <meta property="og:image:alt" content="A pixel bear at the foot of a tall tree with a treehouse at the top" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://barebones.ie/mascot/treehouse-world.png" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -96,6 +109,9 @@
     button.go:disabled { background: #c9b8a6; box-shadow: inset 0 -5px 0 0 #a8978a, inset 0 0 0 3px var(--ink); cursor: default; }
     button.go:focus-visible, a.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
     .hint { font-size: 18px; opacity: .65; margin: 10px 0 0; }
+    .clock { height: 10px; margin-top: 12px; box-shadow: inset 0 0 0 2px var(--ink); padding: 2px; }
+    .clock i { display: block; height: 100%; background: var(--t1); }
+    .clock i.low { background: var(--brand); }
 
     .verdict { font-family: 'Silkscreen', monospace; font-size: 30px; line-height: 1; margin: 16px 0 6px; }
     .verdict small { font-size: 23px; margin-left: 8px; color: var(--ink); }
@@ -129,7 +145,7 @@
     /* Phones: the scene becomes a band across the top, the sign sits on the earth below it. */
     @media (max-width: 720px) {
       body { overflow: auto; }
-      #scene { position: relative; height: 56svh; }
+      #scene { position: relative; height: 56vh; height: 56svh; }
       #panel {
         position: relative; left: auto; top: auto; transform: none; width: auto; margin: -14px 10px 16px;
         max-height: none; overflow: visible;
@@ -162,7 +178,7 @@
   <script src="./auth-config.js?v=1"></script>
   <script src="./auth.js?v=13"></script>
   <script src="mascot/bear/bear-mascot.js"></script>
-  <script src="daily-game.js"></script>
+  <script src="daily-game.js?v=2"></script>
   <script>
   (function () {
     var G = DAILY_GAME;
@@ -558,6 +574,7 @@
           '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
           '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
           '<li><b>−' + -G.TIER_POINTS[0] + '</b><span>Wrong answer, he slides back down a bit</span></li>' +
+          '<li><b>' + SECONDS + 's</b><span>to answer each one, or it\'s skipped</span></li>' +
           '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
         '</ul>' +
         subjectPicker() +
@@ -597,8 +614,10 @@
       return !!el;
     }
 
+    var SECONDS = 15, clock = null;
     function renderQuestion() {
       var i = state.answers.length, q = QS[i];
+      if (state.askedFor !== i) { state.askedFor = i; state.askedAt = Date.now(); save(); }
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p style="margin:14px 0 0"><span class="chip">' + esc(q.s) + '</span></p>' +
         '<p class="question" id="qtext">' + esc(q.q) + '</p>' +
@@ -607,8 +626,18 @@
           '<input type="text" id="ans" placeholder="One answer" maxlength="60" spellcheck="false" autocapitalize="off" aria-describedby="qtext" />' +
           '<button class="go" type="submit" id="send" disabled>Climb</button>' +
         '</form>' +
-        '<p class="hint">Small typos still count, minus 10.</p>';
+        '<div class="clock" aria-hidden="true"><i id="clockbar"></i></div>' +
+        '<p class="hint"><span id="clocks" role="timer"></span> · Small typos still count.</p>';
       var input = document.getElementById('ans'), send = document.getElementById('send');
+      var bar = document.getElementById('clockbar'), secs = document.getElementById('clocks');
+      function tickClock() {
+        var left = Math.max(0, SECONDS * 1000 - (Date.now() - state.askedAt));
+        bar.style.width = (left / (SECONDS * 10)) + '%';
+        bar.classList.toggle('low', left <= 5000);
+        secs.textContent = Math.ceil(left / 1000) + 's left';
+        if (!left) submit(null);
+      }
+      clearInterval(clock); clock = setInterval(tickClock, 100); tickClock();
       input.oninput = function () { send.disabled = !input.value.trim(); };
       document.getElementById('f').onsubmit = function (e) {
         e.preventDefault();
@@ -618,16 +647,19 @@
       input.focus({ preventScroll: true });
     }
 
+    // text null = the clock ran out: skipped, no points either way
     function submit(text) {
-      var q = QS[state.answers.length], r = G.score(q, text), before = total();
-      state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
+      clearInterval(clock);
+      var q = QS[state.answers.length], before = total();
+      var r = text === null ? { idx: -1, typo: false, tier: 0, pts: 0 } : G.score(q, text);
+      state.answers.push({ input: text || '', idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts, skipped: text === null || undefined });
       if (state.answers.length === QS.length) {
         state.done = true;
         try { localStorage.setItem(PENDING, JSON.stringify({ day: state.day, subject: state.subject, score: total() })); } catch (e) {}
       }
       save();
       if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
-      else miss(total() - before);
+      else if (text !== null) miss(total() - before);
       renderResult();
     }
 
@@ -639,10 +671,10 @@
       var change = totalAfter(i + 1) - totalAfter(i);   // a wrong answer on the ground costs nothing
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p class="question" style="font-size:26px;margin:12px 0 0">' + esc(q.q) + '</p>' +
-        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
-        '<p class="said">' + (a.idx < 0
+        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + (a.skipped ? 'Time\'s up' : G.TIER_NAMES[a.tier]) + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
+        '<p class="said">' + (a.skipped ? 'No answer in ' + SECONDS + ' seconds, so this one\'s skipped.' : a.idx < 0
           ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.' + (change < 0 ? ' He slips down a little.' : '')
-          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '. ' + CHEERS[a.tier])) + '</p>' +
+          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b>. ' + CHEERS[a.tier] : '. ' + CHEERS[a.tier])) + '</p>' +
         (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
         '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
       var next = document.getElementById('next');
@@ -656,13 +688,13 @@
       panel.innerHTML = eyebrow('Today\'s climb · ' + esc(state.subject)) +
         '<h1 style="font-size:44px;line-height:1.05">' + head + '</h1>' +
         '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
-          return '<i title="Q' + (k + 1) + ': ' + G.TIER_NAMES[a.tier] + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
+          return '<i title="Q' + (k + 1) + ': ' + (a.skipped ? 'Skipped' : G.TIER_NAMES[a.tier]) + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
         }).join('') + '</div>' +
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
         '<div class="board" id="board" aria-live="polite"><b>Today\'s ' + esc(state.subject) + ' board</b><p>Loading…</p></div>' +
         '<p class="next" id="countdown"></p>' +
-        '<div class="actions"><a class="quiet" id="back" href="app.html">Back to studying</a></div>';
-      document.getElementById('back').focus({ preventScroll: true });
+        '<div class="actions"><a class="quiet" id="done" href="' + esc(document.getElementById('back').getAttribute('href')) + '">Back to studying</a></div>';
+      document.getElementById('done').focus({ preventScroll: true });
       countdown();
       loadBoard();
     }

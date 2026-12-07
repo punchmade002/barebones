@@ -463,7 +463,6 @@
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
   // Rare answers climb much further than common ones; a wrong answer (tier 0) slides him back a little.
   var TIER_POINTS = [-20, 20, 50, 90, 120];
-  var TYPO_PENALTY = 10;
   var TREEHOUSE_AT = 370;      // points needed to reach the top: 3 rare + 2 uncommon answers
   var PER_DAY = 5;
   var LAUNCH = Date.UTC(2026, 11, 4);
@@ -523,7 +522,7 @@
     var m = match(question, input);
     if (!m) return { idx: -1, typo: false, tier: 0, pts: TIER_POINTS[0] };
     var tier = question.a[m.idx][1];
-    return { idx: m.idx, typo: m.typo, tier: tier, pts: Math.max(0, TIER_POINTS[tier] - (m.typo ? TYPO_PENALTY : 0)) };
+    return { idx: m.idx, typo: m.typo, tier: tier, pts: TIER_POINTS[tier] };
   }
 
   // Height in points after a run of answers. He can't slide below the ground, so a wrong first answer costs nothing.
