@@ -253,24 +253,99 @@ footer.site { padding: 56px 0 40px; font-size: 15px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ================= Treehouse daily game button (header) ================= */
+/* The game's own button (daily.html): orange, ink outline, bevel, Jersey 10, notched pixel corners. */
 .btn-tree {
-  min-height: 40px; padding: 0 14px 0 5px; gap: 8px; font-size: 15px; border-radius: 999px;
-  background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink);
+  min-height: 40px; padding: 0 14px 3px 6px; gap: 8px; border-radius: 0;
+  background: #fff1dc; color: #2a1712;       /* the game's cream panel, so it stands off the orange hero */
+  font: 400 23px/1 "Jersey 10", "Courier New", monospace; letter-spacing: 0.02em; white-space: nowrap;
+  box-shadow: inset 0 -5px 0 0 #e9cfa9, inset 0 0 0 3px #2a1712;
+  clip-path: polygon(0 3px, 3px 3px, 3px 0, calc(100% - 3px) 0, calc(100% - 3px) 3px, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 3px calc(100% - 3px), 0 calc(100% - 3px));
+  transition: transform 120ms steps(2), filter 120ms;
 }
-.top-inner > .btn-tree { margin-left: auto; }
-.btn-tree:hover { background: oklch(0.97 0.02 70); }
+.top-inner > .btn-tree { margin-left: auto; margin-right: 8px; }
+.btn-tree:hover { background: #fff8ec; transform: translateY(-2px); }
+.btn-tree:active { transform: translateY(1px); box-shadow: inset 0 0 0 3px #2a1712; }
 .treehouse-badge {
-  position: relative; width: 30px; height: 30px; border-radius: 50%;
+  position: relative; width: 28px; height: 28px; margin-bottom: -3px;
   display: grid; place-items: center;
   background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
+  box-shadow: inset 0 0 0 2px #2a1712;
 }
-.treehouse-badge svg { display: block; width: 20px; height: 20px; margin-top: 3px; transform-origin: 50% 100%; transition: transform 260ms var(--ease); }
-.btn-tree:hover .treehouse-badge svg { transform: rotate(-5deg); }
-.treehouse-dot { position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%; background: #fa4c06; box-shadow: 0 0 0 2px var(--paper); }
+.treehouse-badge svg { display: block; width: 20px; height: 20px; margin-top: 3px; }
+.treehouse-dot { position: absolute; top: 2px; right: 2px; width: 6px; height: 6px; background: #ffe08a; box-shadow: 0 0 0 1px #2a1712; }
 .btn-tree.is-done .treehouse-dot { display: none; }
+.treehouse-tick { display: none; flex: none; margin-bottom: -2px; filter: drop-shadow(1px 0 0 #2a1712) drop-shadow(-1px 0 0 #2a1712) drop-shadow(0 1px 0 #2a1712) drop-shadow(0 -1px 0 #2a1712); }
+.btn-tree.is-done .treehouse-tick { display: block; }
+.treehouse-played { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn-tree:not(.is-done) .treehouse-played { display: none; }
 /* Phones: the logo and both account buttons keep the top row; Treehouse gets its own row beneath. */
 @media (max-width: 560px) {
   .top-inner { flex-wrap: wrap; height: auto; padding: 12px 0 4px; row-gap: 10px; }
-  .top-inner > .btn-tree { order: 3; flex-basis: 100%; margin-left: 0; justify-content: center; min-height: 44px; }
+  .top-inner > .btn-tree { order: 3; flex-basis: 100%; margin: 0; justify-content: center; min-height: 46px; }
 }
-@media (prefers-reduced-motion: reduce) { .treehouse-badge svg { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .btn-tree { transition: none; } }
+
+/* ================= Treehouse: a pixel window into the daily game ================= */
+/* The world is the game's own canvas (500x352 game pixels), scaled with nearest-neighbour so every pixel stays square. */
+.tw { padding: 40px 0 8px; }
+@media (min-width: 960px) { .tw { padding: 64px 0 16px; } }
+.tw .wrap { position: relative; max-width: calc(1000px + 2 * var(--gutter) + 32px); }
+.tw-frame {
+  --notch: polygon(0 6px, 6px 6px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 6px, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 6px calc(100% - 6px), 0 calc(100% - 6px));
+  position: relative; padding: 16px; background: #2a1712; clip-path: var(--notch);
+}
+.tw-frame::before { /* cream inner frame, like the game's panels */
+  content: ""; position: absolute; inset: 4px; background: #fff1dc; box-shadow: inset 0 -5px 0 0 #e9cfa9; clip-path: var(--notch);
+}
+.tw-window {
+  position: relative; aspect-ratio: 500 / 352; overflow: hidden; background: #2b1630;
+  box-shadow: 0 0 0 3px #2a1712;
+}
+.tw-world { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+/* Waving bear on the treehouse deck: sprite sheet row 5 (wave), 8 frames of 40x40 */
+.tw-bear {
+  position: absolute; left: 63.2%; top: 9.943%; width: 8%; height: 11.364%;
+  background: url("mascot/bear/bear-sheet.png") 0 calc(5 / 11 * 100%) / 1600% 1200% no-repeat;
+  image-rendering: pixelated;
+  animation: tw-wave 1s steps(8) infinite;
+}
+@keyframes tw-wave { to { background-position-x: calc(8 / 15 * 100%); } }
+.tw-copy { position: absolute; left: calc(var(--gutter) + 5%); top: 9%; width: 40%; color: #fff1dc; }
+.tw-title {
+  font: 400 clamp(44px, 7vw, 76px)/0.9 "Jersey 10", "Courier New", monospace; letter-spacing: 0.02em; color: #fff1dc;
+  text-shadow: 3px 0 0 #2a1712, -3px 0 0 #2a1712, 0 3px 0 #2a1712, 0 -3px 0 #2a1712, 3px 3px 0 #2a1712;
+}
+.tw-sub { margin: 14px 0 22px; font: 400 clamp(19px, 2.2vw, 24px)/1.25 "Jersey 10", "Courier New", monospace; letter-spacing: 0.02em; text-shadow: 2px 2px 0 #2a1712; max-width: 30ch; }
+.tw-play {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 12px 20px 16px; background: var(--orange); color: #fff6d6; text-decoration: none;
+  font: 400 30px/1 "Jersey 10", "Courier New", monospace; letter-spacing: 0.02em; white-space: nowrap;
+  box-shadow: inset 0 -6px 0 0 #b83400, inset 0 0 0 4px #2a1712;
+  clip-path: polygon(0 4px, 4px 4px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px));
+  transition: transform 120ms steps(2), filter 120ms;
+}
+.tw-play:hover { filter: brightness(1.08); transform: translateY(-3px); }
+.tw-play:active { transform: translateY(1px); box-shadow: inset 0 0 0 4px #2a1712; }
+.tw-play:focus-visible { outline: 3px dashed #fff1dc; outline-offset: 4px; }
+.tw-play .treehouse-tick { width: 24px; height: 16px; }
+.tw-play.is-done .treehouse-tick { display: block; }
+.tw-play:not(.is-done) .treehouse-played { display: none; }
+/* Window sill: a cream ledge a little wider than the frame */
+.tw-sill {
+  height: 24px; margin: 0 -14px; background: #fff1dc;
+  box-shadow: inset 0 0 0 4px #2a1712, inset 0 -8px 0 0 #e9cfa9;
+  clip-path: polygon(0 4px, 4px 4px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% 100%, 0 100%);
+}
+/* Phones: the window stays a clean picture and the words sit underneath */
+@media (max-width: 699px) {
+  .tw-copy { position: static; width: auto; color: var(--ink); margin-top: 22px; }
+  .tw-title { color: var(--ink); text-shadow: none; }
+  .tw-sub { text-shadow: none; color: var(--ink-2); }
+  .tw-play { width: 100%; justify-content: center; }
+  .tw-frame { padding: 10px; }
+  .tw-sill { margin: 0 -6px; height: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tw-bear { animation: none; }
+  .tw-play { transition: none; }
+}

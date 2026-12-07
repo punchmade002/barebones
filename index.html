@@ -67,8 +67,8 @@
 <meta name="apple-mobile-web-app-title" content="barebones" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="home.css?v=17" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Hanken+Grotesk:wght@400;500;600;700&family=Jersey+10&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="home.css?v=22" />
 <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -84,8 +84,8 @@
       <a class="brand" href="#top" aria-label="barebones home">
         <img src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="1240" height="210" />
       </a>
-      <a class="btn btn-tree" id="treehouseLink" href="daily.html"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span><span class="treehouse-play">Play </span>Treehouse</span></a>
-      <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done)document.getElementById('treehouseLink').classList.add('is-done')}catch(e){}</script>
+      <a class="btn btn-tree" id="treehouseLink" data-treehouse href="daily.html"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label">Play Treehouse</span><svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
+      <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done)document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('[data-treehouse]').forEach(function(a){a.classList.add('is-done')})})}catch(e){}</script>
       <nav class="top-links" aria-label="Main">
         <a class="btn btn-quiet auth-out" href="app.html#signin">Sign in</a>
         <a class="btn btn-ink auth-out" href="app.html#signup" data-track="cta_nav">Start free</a>
@@ -105,6 +105,24 @@
 </section>
 
 <main>
+<!-- ================= Treehouse: a window into the daily game ================= -->
+<section class="tw" aria-labelledby="twTitle">
+  <div class="wrap">
+    <div class="tw-frame">
+      <div class="tw-window">
+        <img class="tw-world" src="mascot/treehouse-world.png" width="500" height="352" alt="The Treehouse game: a pixel-art bear waves from a treehouse at the top of a tall tree, over plains at sunset." loading="lazy" />
+        <span class="tw-bear" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="tw-sill" aria-hidden="true"></div>
+    <div class="tw-copy">
+      <h2 class="tw-title" id="twTitle">Treehouse</h2>
+      <p class="tw-sub">The daily Leaving Cert game. Five questions, one answer each. The rarer your answer, the higher the bear climbs.</p>
+      <a class="tw-play" data-treehouse href="daily.html" data-track="treehouse_window">Play Treehouse<svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= notes: the most-read part of the app ================= -->
 <section class="notes" id="notes">
   <div class="wrap">

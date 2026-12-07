@@ -8013,59 +8013,71 @@ body { height: 100vh; height: 100dvh; }
   .tour, .tour *, .tour-hole { animation: none !important; transition: none !important; }
 }
 
-/* ── Treehouse daily game pill, top right ─────── */
+/* ── Treehouse daily game: pixel button beside the logo ── */
+/* Styled like the game's own buttons (daily.html): orange, ink outline, bevel, Jersey 10, notched corners. */
 .treehouse-link {
-  height: 46px;
+  position: fixed;
+  top: 0.95rem;
+  left: calc(1.1rem + 189px + 1rem); /* the 32px-tall wordmark is 189px wide */
+  z-index: 20;
+  height: 40px;
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  padding: 0 1rem 0 0.45rem;
-  border-radius: 999px;
-  background: var(--panel);
-  color: var(--ink);
-  border: 1.5px solid var(--line);
-  box-shadow: var(--s1);
-  font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: -0.01em;
+  gap: 8px;
+  padding: 0 14px 3px 6px;
+  background: #fa4c06;
+  color: #fff6d6;
+  font: 400 23px/1 'Jersey 10', 'Courier New', monospace;
+  letter-spacing: 0.02em;
   white-space: nowrap;
   text-decoration: none;
-  transition: transform var(--t) var(--ease), border-color var(--t) var(--ease), box-shadow var(--t) var(--ease);
+  box-shadow: inset 0 -5px 0 0 #b83400, inset 0 0 0 3px #2a1712;
+  clip-path: polygon(0 3px, 3px 3px, 3px 0, calc(100% - 3px) 0, calc(100% - 3px) 3px, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 3px calc(100% - 3px), 0 calc(100% - 3px));
+  transition: transform 120ms steps(2), filter 120ms;
 }
-.treehouse-link:hover { transform: translateY(-1px); border-color: var(--accent-light); box-shadow: var(--s2); }
-.treehouse-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.treehouse-link:hover { filter: brightness(1.08); transform: translateY(-2px); }
+.treehouse-link:active { transform: translateY(1px); box-shadow: inset 0 0 0 3px #2a1712; }
+.treehouse-link:focus-visible { outline: 3px dashed #2a1712; outline-offset: 3px; }
 .treehouse-badge {
   position: relative;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
+  width: 28px;
+  height: 28px;
   display: grid;
   place-items: center;
-  /* a slice of the game's sunset */
+  margin-bottom: -3px;
+  /* a square slice of the game's sunset */
   background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
-  box-shadow: inset 0 0 0 2px rgba(42, 23, 18, 0.85);
+  box-shadow: inset 0 0 0 2px #2a1712;
 }
-.treehouse-badge svg { display: block; margin-top: 3px; transform-origin: 50% 100%; transition: transform 260ms var(--ease); }
-.treehouse-link:hover .treehouse-badge svg { transform: rotate(-5deg); }
-/* Orange dot until today's tree is climbed */
+.treehouse-badge svg { display: block; width: 20px; height: 20px; margin-top: 3px; }
+/* Yellow pixel until today's tree is climbed */
 .treehouse-dot {
   position: absolute;
-  top: -1px;
-  right: -1px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #fa4c06;
-  box-shadow: 0 0 0 2px var(--panel);
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  background: #ffe08a;
+  box-shadow: 0 0 0 1px #2a1712;
 }
 .treehouse-link.is-done .treehouse-dot { display: none; }
-@media (max-width: 480px) {
-  .treehouse-play { display: none; }
-  .treehouse-link { padding-right: 0.8rem; }
+/* Played today: a pixel tick after the label, and the yellow pixel goes */
+.treehouse-tick { display: none; flex: none; margin-bottom: -2px; filter: drop-shadow(1px 0 0 #2a1712) drop-shadow(-1px 0 0 #2a1712) drop-shadow(0 1px 0 #2a1712) drop-shadow(0 -1px 0 #2a1712); }
+.treehouse-link.is-done .treehouse-tick { display: block; }
+.treehouse-played { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.treehouse-link:not(.is-done) .treehouse-played { display: none; }
+body.auth-open .treehouse-link { display: none; }
+/* Phones: the bar also holds the timer, so the button keeps just its pixel badge */
+@media (max-width: 640px) {
+  .treehouse-link { top: 0.55rem; left: calc(1rem + 130px + 0.6rem); height: 38px; padding: 0 6px 3px; }
+  .treehouse-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* a running timer stretches left across this spot */
+  body:has(#timerActive:not(.hidden)) .treehouse-link { display: none; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .treehouse-link, .treehouse-badge svg { transition: none; }
+@media (max-width: 380px) {
+  .treehouse-link { left: calc(1rem + 106px + 0.5rem); }
 }
+@media (prefers-reduced-motion: reduce) { .treehouse-link { transition: none; } }
 
 /* "Play today's Treehouse" in the sign-in card, for visitors without an account */
 .auth-treehouse {
