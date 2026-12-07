@@ -384,17 +384,11 @@
     if (error) throw error;
   }
 
-  async function recordUsage(entries, sessions) {
+  async function recordUsage(entries) {
+    if (!entries?.length) return;
     const authClient = requireClient();
-    if (entries?.length) {
-      const { error } = await authClient.rpc("record_usage", { entries });
-      if (error) throw error;
-    }
-    if (sessions?.length) {
-      const { error } = await authClient.rpc("record_sessions", { sessions });
-      // Before analytics.sql is run the function is missing; visits just aren't kept.
-      if (error && error.code !== "PGRST202") throw error;
-    }
+    const { error } = await authClient.rpc("record_usage", { entries });
+    if (error) throw error;
   }
 
   // The signed-in student's own rows from sinceDay ("YYYY-MM-DD") on: [{ day, subject, seconds }].
