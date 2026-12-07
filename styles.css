@@ -8083,6 +8083,15 @@ body.auth-open .treehouse-link { display: none; }
   .treehouse-link { top: calc(1.05rem + 7.7px - 19px); left: calc(1rem + 90px + 12px); } /* 18px-tall wordmark */
 }
 @media (prefers-reduced-motion: reduce) { .treehouse-link { transition: none; } }
+/* The dashboard has its own copy opposite "Hi, name": one line of that heading tall, right edge over "Chapter progress" */
+body:has(#dashboard:not(.hidden)) #treehouseLink { display: none; }
+.treehouse-link.dash-treehouse { position: static; height: clamp(2rem, 4.2vw, 3rem); }
+.dash-treehouse .treehouse-label { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+@media (max-width: 640px) {
+  .treehouse-link.dash-treehouse { gap: 6px; padding: 0 9px 3px 4px; font-size: 21px; }
+  .dash-treehouse .treehouse-badge { width: 24px; height: 24px; margin-bottom: -3px; }
+  .dash-treehouse .treehouse-badge svg { width: 18px; height: 18px; margin-top: 3px; }
+}
 
 /* "Play today's Treehouse" in the sign-in card, for visitors without an account */
 .auth-treehouse {

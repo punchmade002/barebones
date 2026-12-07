@@ -197,6 +197,7 @@ function renderDashboard() {
   els.dashboard.innerHTML = `
     <header class="dash-head">
       <h1>Hi, ${escapeHtml(user.displayName || user.username)}</h1>
+      ${treehouseButtonHtml()}
       <p>${percent}% of your course learned · ${plural(tests, "test")} passed</p>
     </header>
     <section class="dash-subjects" aria-labelledby="dashSubjectsTitle">
@@ -207,6 +208,16 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
+}
+
+// Today's Treehouse, opposite the greeting; gone once today's tree is climbed (daily.html saves bb-treehouse-<Dublin day>)
+function treehouseButtonHtml() {
+  try {
+    const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" }).format(new Date());
+    if (JSON.parse(localStorage.getItem(`bb-treehouse-${day}`) || "null")?.done) return "";
+  } catch { /* unreadable storage: show the button */ }
+  const badge = document.querySelector("#treehouseLink .treehouse-badge")?.outerHTML || "";
+  return `<a class="treehouse-link dash-treehouse" href="daily.html" title="Today's Treehouse: the daily game">${badge}<span class="treehouse-label">Play Treehouse</span></a>`;
 }
 
 // The Study time card: every subject on the dashboard, one subject on its own page

@@ -410,7 +410,8 @@ html:not(.bb-section-link) .page-shell .shell-section { display: none; }
   letter-spacing: -0.045em;
 }
 
-.dash-head p { margin: 0.5rem 0 0; color: var(--ink-2); }
+.dash-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; align-items: start; }
+.dash-head p { grid-column: 1 / -1; margin: 0.5rem 0 0; color: var(--ink-2); }
 
 .dash-block-head {
   display: flex;
