@@ -204,6 +204,93 @@
     return data;
   }
 
+  // Google's own button (Google Identity Services) signs in on barebones.ie itself, so Google's
+  // popup names barebones.ie instead of the Supabase project address the redirect flow shows.
+  const googleClientId = String(config.googleClientId || "").trim();
+  let googleIdentity = null;
+  let googleInitialized = false;
+
+  function loadGoogleIdentity() {
+    googleIdentity ||= new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "https://accounts.google.com/gsi/client";
+      script.async = true;
+      script.onload = () => (window.google?.accounts?.id ? resolve(window.google.accounts.id) : reject(new Error("Google sign-in did not load.")));
+      script.onerror = () => {
+        googleIdentity = null;
+        reject(new Error("Google sign-in did not load."));
+      };
+      document.head.appendChild(script);
+    });
+    return googleIdentity;
+  }
+
+  async function sha256Hex(text) {
+    const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  // Draws Google's button into container. Rejects if Google can't load (blocked script, no client ID),
+  // so the caller can keep the redirect button instead.
+  async function renderGoogleButton(container, { width, onError }) {
+    if (!googleClientId) throw new Error("Google sign-in is not configured.");
+    const gid = await loadGoogleIdentity();
+    if (!googleInitialized) {
+      // Google puts the hash in the ID token; Supabase checks it against the raw value, so a stolen token can't be replayed.
+      const rawNonce = Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
+      gid.initialize({
+        client_id: googleClientId,
+        nonce: await sha256Hex(rawNonce),
+        callback: async ({ credential }) => {
+          try {
+            const { error } = await requireClient().auth.signInWithIdToken({ provider: "google", token: credential, nonce: rawNonce });
+            if (error) throw error;
+          } catch (error) {
+            onError?.(error);
+          }
+        },
+      });
+      googleInitialized = true;
+    }
+    gid.renderButton(container, {
+      type: "standard",
+      theme: "outline",
+      size: "large",
+      text: "continue_with",
+      shape: "rectangular",
+      logo_alignment: "center",
+      width,
+    });
+  }
+
+  // Google sign-ups start with a temporary 'user-<id>' username (supabase/google-signin.sql),
+  // longer than the 24 characters anyone can choose.
+  function needsUsername(profile) {
+    return String(profile?.username || "").length > 24;
+  }
+
+  async function chooseUsername({ username, marketingOptIn = false }) {
+    const authClient = requireClient();
+    const normalized = normalizeUsername(username);
+    // Consent first (same record an email sign-up stores), so no account gets a username without it.
+    const { error: metaError } = await authClient.auth.updateUser({
+      data: {
+        username: normalized,
+        terms_version: TERMS_VERSION,
+        terms_accepted_at: new Date().toISOString(),
+        marketing_opt_in: Boolean(marketingOptIn),
+      },
+    });
+    if (metaError) throw metaError;
+    const { error } = await authClient.rpc("choose_username", { new_username: normalized });
+    if (error?.code === "23505") {
+      const taken = new Error("That username is already taken.");
+      taken.code = "username_taken";
+      throw taken;
+    }
+    if (error) throw error;
+  }
+
   async function signOut() {
     const authClient = requireClient();
     const { error } = await authClient.auth.signOut();
@@ -476,6 +563,10 @@
     resendConfirmation,
     urlAuthError,
     signIn,
+    renderGoogleButton,
+    loadGoogleIdentity,
+    needsUsername,
+    chooseUsername,
     signOut,
     sendPasswordReset,
     updatePassword,

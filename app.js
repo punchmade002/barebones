@@ -4,6 +4,7 @@ const pendingAuthEmailKey = "bb_pending_auth_email";
 // Kept in memory only (never stored), so "Verified" can sign in a student who confirmed on another
 // device. Confirming in another tab of this browser signs this tab in by itself (SIGNED_IN event).
 let pendingSignUpPassword = "";
+let googleButtonState = ""; // "", "loading", "ready", "failed". Top of file: showAuthMode can run before later lets initialise
 const legacyBackupKeyPrefix = "bb-legacy-account-backup-v1:";
 const legacyAccountPriority = ["gabriel"];
 const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
@@ -184,6 +185,11 @@ const els = {
   authTitle: document.getElementById("authTitle"),
   authIntro: document.getElementById("authIntro"),
   authTabs: document.getElementById("authTabs"),
+  oauthOptions: document.getElementById("oauthOptions"),
+  googleButtonSlot: document.getElementById("googleButtonSlot"),
+  chooseUsernameForm: document.getElementById("chooseUsernameForm"),
+  chooseUsername: document.getElementById("chooseUsername"),
+  chooseUsernameSignOut: document.getElementById("chooseUsernameSignOut"),
   showSignIn: document.getElementById("showSignIn"),
   showSignUp: document.getElementById("showSignUp"),
   signInForm: document.getElementById("signInForm"),
@@ -443,6 +449,8 @@ function bindEvents() {
   els.resendConfirmation.addEventListener("click", handleResendConfirmation);
   els.checkEmailPanel.addEventListener("submit", handleCheckEmailVerified);
   els.checkEmailRestart.addEventListener("click", () => showAuthMode("signup"));
+  els.chooseUsernameForm.addEventListener("submit", handleChooseUsername);
+  els.chooseUsernameSignOut.addEventListener("click", () => accountAuth.signOut().catch(console.error));
   els.legacySetupForm.addEventListener("submit", handleLegacySetup);
   els.legacySignIn.addEventListener("click", () => {
     showExistingAccountSignIn(els.legacyEmail.value);
@@ -1189,6 +1197,45 @@ async function handleSignUp(event) {
   });
 }
 
+// Google's own button only: the redirect sign-in made Google show the Supabase project address.
+// Google blocks sign-in inside app browsers (Instagram, TikTok, Facebook), so the option isn't offered there.
+const isInAppBrowser = /Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent);
+function mountGoogleButton() {
+  if (googleButtonState || !accountAuth?.configured || isInAppBrowser) return;
+  googleButtonState = "loading";
+  accountAuth
+    .loadGoogleIdentity()
+    .then(() => {
+      // Show the row before Google draws into it: drawn while hidden, the button comes out narrow
+      googleButtonState = "ready";
+      els.oauthOptions.classList.toggle("hidden", els.authTabs.classList.contains("hidden"));
+      return accountAuth.renderGoogleButton(els.googleButtonSlot, {
+        width: Math.min(400, Math.round(els.authTabs.offsetWidth) || 320),
+        onError: (error) => {
+          console.error(error);
+          setAuthStatus(friendlyAuthError(error), "error");
+        },
+      });
+    })
+    .catch((error) => {
+      googleButtonState = "failed";
+      els.oauthOptions.classList.add("hidden");
+      console.warn("Google sign-in unavailable; email only", error);
+    });
+}
+
+async function handleChooseUsername(event) {
+  event.preventDefault();
+  if (!els.chooseUsernameForm.reportValidity()) return;
+  await runAuthAction(els.chooseUsernameForm, async () => {
+    await accountAuth.chooseUsername({
+      username: els.chooseUsername.value,
+      marketingOptIn: document.getElementById("chooseUsernameMarketing").checked,
+    });
+    await activateAuthenticatedSession(accountAuth.getSession());
+  });
+}
+
 async function handleCheckEmailVerified(event) {
   event.preventDefault();
   const email = localStorage.getItem(pendingAuthEmailKey) || "";
@@ -1324,6 +1371,7 @@ function showAuthMode(mode) {
     "new-password": els.newPasswordForm,
     details: els.accountDetails,
     "check-email": els.checkEmailPanel,
+    "choose-username": els.chooseUsernameForm,
   };
   if (mode !== "check-email") pendingSignUpPassword = "";
   Object.values(forms).forEach((form) => form.classList.add("hidden"));
@@ -1332,6 +1380,8 @@ function showAuthMode(mode) {
   document.body.classList.add("auth-open");
   setAuthBackgroundInert(true);
   els.authTabs.classList.toggle("hidden", !["signin", "signup"].includes(mode));
+  els.oauthOptions.classList.toggle("hidden", !["signin", "signup"].includes(mode) || googleButtonState !== "ready");
+  if (["signin", "signup"].includes(mode)) mountGoogleButton();
   els.showSignIn.classList.toggle("active", mode === "signin");
   els.showSignIn.setAttribute("aria-selected", String(mode === "signin"));
   els.showSignUp.classList.toggle("active", mode === "signup");
@@ -1371,6 +1421,9 @@ function showAuthMode(mode) {
     els.authTitle.textContent = "Your account.";
     els.authIntro.textContent = "The details connected to this study profile.";
     renderAccount();
+  } else if (mode === "choose-username") {
+    els.authTitle.textContent = "Pick a username.";
+    els.authIntro.textContent = "One last step: choose how you’ll appear in the app.";
   } else if (mode === "check-email") {
     els.authTitle.textContent = "Please check your email.";
     els.authIntro.textContent = "";
@@ -1399,6 +1452,7 @@ function showAuthMode(mode) {
     forgot: els.forgotEmail,
     "new-password": els.newPassword,
     "check-email": els.checkEmailPanel.querySelector("[type='submit']"),
+    "choose-username": els.chooseUsername,
   }[mode];
   window.setTimeout(() => focusTarget?.focus(), 40);
 }
@@ -1575,6 +1629,11 @@ async function activateAuthenticatedSession(session, options = {}) {
     const snapshot = await accountAuth.getAccountSnapshot();
     if (!snapshot?.profile?.username) {
       throw new Error("Your account profile could not be loaded.");
+    }
+    // A new Google account has only a temporary username; handleChooseUsername comes back here.
+    if (accountAuth.needsUsername(snapshot.profile)) {
+      showAuthMode("choose-username");
+      return;
     }
 
     const username = accountAuth.normalizeUsername(snapshot.profile.username);

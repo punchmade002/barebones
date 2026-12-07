@@ -27,11 +27,11 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=149" />
+    <link rel="stylesheet" href="./styles.css?v=151" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=15" />
-    <link rel="stylesheet" href="./layout.css?v=36" />
+    <link rel="stylesheet" href="./layout.css?v=41" />
     <link rel="stylesheet" href="./tilt.css?v=4" />
     <script>
       (function () {
@@ -172,6 +172,11 @@
               <button id="showSignUp" class="auth-tab" type="button" role="tab" aria-selected="false">Make a new account</button>
             </div>
 
+            <div id="oauthOptions" class="auth-oauth hidden">
+              <div id="googleButtonSlot" class="auth-google-slot"></div>
+              <p class="auth-divider"><span>or with email</span></p>
+            </div>
+
             <form id="signInForm" class="auth-form" novalidate>
               <label for="signInEmail">Email</label>
               <input id="signInEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
@@ -230,6 +235,22 @@
             <form id="checkEmailPanel" class="auth-form hidden" novalidate>
               <p class="auth-intro">We’ve sent a confirmation link to <strong id="checkEmailAddress"></strong>. Open it, then come back here and press Verified. Can’t find it? Check your spam or junk folder.</p>
               <button class="button-primary auth-submit" type="submit">Verified</button>
+            </form>
+
+            <form id="chooseUsernameForm" class="auth-form hidden" novalidate>
+              <label for="chooseUsername">Username</label>
+              <input id="chooseUsername" name="username" type="text" autocomplete="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_\-]+" placeholder="How you’ll appear in the app" required />
+              <p class="field-hint">3–24 characters. Letters, numbers, _ and - only.</p>
+              <label class="auth-consent" for="chooseUsernameTerms">
+                <input id="chooseUsernameTerms" name="terms" type="checkbox" required />
+                <span>I’m 16 or older (or my parent or guardian has agreed), and I agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+              </label>
+              <label class="auth-consent" for="chooseUsernameMarketing">
+                <input id="chooseUsernameMarketing" name="marketing" type="checkbox" />
+                <span>Email me study tips and barebones news (optional, unsubscribe any time).</span>
+              </label>
+              <button class="button-primary auth-submit" type="submit">Start studying</button>
+              <button id="chooseUsernameSignOut" class="auth-text-button" type="button">Not you? Sign out</button>
             </form>
 
             <form id="legacySetupForm" class="auth-form hidden" novalidate>
@@ -571,8 +592,8 @@
     <script defer src="./maths-content.js?v=1"></script>
     <script defer src="./exam-questions-db.js?v=4"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script defer src="./auth-config.js?v=1"></script>
-    <script defer src="./auth.js?v=9"></script>
+    <script defer src="./auth-config.js?v=2"></script>
+    <script defer src="./auth.js?v=13"></script>
     <script defer src="./usage-tracker.js?v=1"></script>
     <!-- Paper guides, one per subject: pipeline/exam-info/<subject>.json rendered by pipeline/exam_info.py -->
     <script defer src="./biology-exam-info.js?v=1"></script>
@@ -603,7 +624,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=19"></script>
-    <script defer src="./app.js?v=179"></script>
+    <script defer src="./app.js?v=181"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
