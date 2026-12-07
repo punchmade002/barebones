@@ -1,6 +1,6 @@
 """Films a real Treehouse round for the demo reel.
 
-    python3 promo/treehouse-demo/record.py <master-checkout> [app|game ...]
+    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game ...]
 
 Serves the checkout itself (no dev server), renders at 360x640 CSS px with DPR 1, then
 upscales 3x nearest-neighbour to 1080x1920 so every pixel, text included, is a hard 3x3 block.
@@ -35,15 +35,15 @@ def serve():
     threading.Thread(target=srv.serve_forever, daemon=True).start()
 
 
-async def app_setup(page):
-    await page.goto(f'{BASE}/app.html?preview=test')
+async def landing_setup(page):
+    await page.goto(f'{BASE}/index.html')
     await page.wait_for_load_state('networkidle')
     await page.wait_for_timeout(1200)
 
 
-async def app_act(page):
+async def landing_act(page):
     await page.wait_for_timeout(1400)
-    link = page.locator('#treehouseLink')
+    link = page.locator('a.btn-tree:visible')
     await link.hover()
     await page.wait_for_timeout(500)
     await link.click()
@@ -85,7 +85,7 @@ async def game_act(page):
     await page.wait_for_timeout(2500)
 
 
-CLIPS = {'app': (app_setup, app_act), 'game': (game_setup, game_act)}
+CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act)}
 
 
 async def capture(name):
