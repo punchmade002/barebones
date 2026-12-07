@@ -532,8 +532,7 @@ html:not(.bb-section-link) .page-shell .shell-section { display: none; }
   width: 70%;
   max-width: 6rem;
   border-radius: 6px 6px 0 0;
-  /* orange-600: the brand orange is under 3:1 against the white card */
-  background: #EA580C;
+  background: var(--accent-deep);
 }
 
 .study-plot.is-dense .study-bar { border-radius: 2px 2px 0 0; }

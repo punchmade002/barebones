@@ -695,8 +695,8 @@
   translate: -0.25em -0.7em;
 }
 
-.pv-textbox:hover { border-color: rgba(250, 76, 6, 0.35); }
-.pv-textbox:focus { border-color: var(--accent); background: rgba(255, 255, 255, 0.85); }
+.pv-textbox:hover { border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.pv-textbox:focus { border-color: var(--accent); background: color-mix(in srgb, var(--panel) 85%, transparent); }
 
 /* Move drags a zoomed page around, and drags text boxes; clicking a box still edits it */
 .paper-viewer[data-tool="view"] .pv-stage.can-pan { cursor: grab; }
