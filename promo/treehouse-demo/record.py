@@ -1,6 +1,6 @@
 """Films a real Treehouse round for the demo reel.
 
-    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|top|ground ...]
+    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|ground ...]
 
 Serves the checkout itself (no dev server), renders at 360x640 CSS px with DPR 1, then
 upscales 3x nearest-neighbour to 1080x1920 so every pixel, text included, is a hard 3x3 block.
@@ -119,16 +119,7 @@ async def ground_still():
     print('bear box (CSS px, x3 for output):', box)
 
 
-async def top_setup(page):
-    await world_page(page, """(G, qs) => ({ started: true, done: true, day: G.dayKey(new Date()), subject: 'Chemistry', qs,
-      answers: qs.map(() => ({ input: 'x', idx: 0, typo: false, tier: 4, pts: 120 })) })""")
-
-
-async def top_act(page):
-    await page.wait_for_timeout(3500)   # he waves from the treehouse
-
-
-CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act), 'top': (top_setup, top_act)}
+CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act)}
 
 
 async def capture(name):
