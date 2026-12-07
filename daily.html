@@ -41,13 +41,26 @@
       clip-path: polygon(0 4px, 4px 4px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px));
     }
 
+    /* ---------------------------------------------------------------- back: a small paper sign, always on screen */
+    #back {
+      position: fixed; z-index: 5; top: 16px; left: max(5vw, 24px);
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 9px 12px;
+      font: 400 22px/1 'Jersey 10', monospace; color: var(--ink); text-decoration: none; background: var(--paper);
+      box-shadow: inset 0 0 0 3px var(--ink), inset 0 -5px 0 0 var(--paper-2);
+      clip-path: polygon(0 3px, 3px 3px, 3px 0, calc(100% - 3px) 0, calc(100% - 3px) 3px, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 3px calc(100% - 3px), 0 calc(100% - 3px));
+    }
+    #back:hover { color: var(--brand); }
+    #back:active { transform: translateY(1px); }
+    #back:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
+
     /* ---------------------------------------------------------------- panel: a pixel-cut paper sign */
     #panel {
-      position: fixed; left: max(5vw, 24px); top: 50%; transform: translateY(-50%);
+      /* centred in the space under the back sign */
+      position: fixed; left: max(5vw, 24px); top: calc(50% + 30px); transform: translateY(-50%);
       width: min(430px, 42vw); background: var(--paper); padding: 26px 26px 24px;
       clip-path: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px, 100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%, 8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px));
       box-shadow: inset 0 0 0 4px var(--ink), inset 0 -10px 0 0 var(--paper-2);
-      max-height: calc(100vh - 32px); overflow-y: auto;
+      max-height: calc(100vh - 92px); overflow-y: auto;
     }
     .eyebrow { font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; display: flex; justify-content: space-between; gap: 12px; opacity: .78; }
     h1 { font-size: 60px; line-height: .95; margin: 10px 0 6px; font-weight: 700; letter-spacing: -.01em; }
@@ -123,6 +136,7 @@
         padding: 22px 18px 20px;
       }
       h1 { font-size: 49px; }
+      #back { top: 10px; left: 10px; font-size: 20px; }
       .question { font-size: 30px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -131,6 +145,9 @@
   </style>
 </head>
 <body>
+  <!-- Back to wherever they came in from: the landing page links here with ?from=home, everything else is the app -->
+  <a id="back" href="app.html"><svg viewBox="0 0 7 7" width="14" height="14" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z"/></svg>Back</a>
+  <script>if (new URLSearchParams(location.search).get('from') === 'home') { var b = document.getElementById('back'); b.href = './'; b.title = 'Back to the home page'; } else document.getElementById('back').title = 'Back to barebones';</script>
   <div id="scene" aria-hidden="true">
     <div id="world">
       <canvas id="sky"></canvas>
