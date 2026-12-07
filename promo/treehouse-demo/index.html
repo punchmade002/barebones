@@ -48,8 +48,17 @@
       }
       .brand h1 { font: 400 170px/.8 'Jersey 10', monospace; letter-spacing: .01em; }
       .brand p { font: 700 38px/1.15 'Silkscreen', monospace; text-transform: uppercase; margin-top: 26px; }
-      .brand .url { font-size: 50px; color: var(--gold); margin-top: 14px; }
-      #cap-top { top: 640px; }
+      .brand .url { color: var(--gold); margin-top: 14px; }
+      #cap-top { top: 700px; }
+      #cap-free { top: 650px; }
+      .brand p.tag { font-size: 32px; }
+      .brand .url { font-size: 44px; }
+
+      /* barebones homepage as a pixel-framed phone screen, kept inside the Reels safe area */
+      #home { position: absolute; left: 108px; top: 250px; width: 864px; height: 1536px; z-index: 4; image-rendering: pixelated;
+        box-shadow: 0 0 0 12px var(--ink), 0 24px 0 12px var(--ink); }
+      /* Tap on "Play Treehouse" (button centre x 540, y 450): a pixel pointer, tip at its top-left */
+      #pointer { position: absolute; left: 540px; top: 450px; width: 110px; height: 170px; z-index: 7; transform-origin: 0 0; }
 
       #px { position: absolute; inset: 0; z-index: 20; image-rendering: pixelated; }
     </style>
@@ -57,66 +66,83 @@
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="9.9" data-width="1080" data-height="1920">
       <!-- 1. Opener: the real game's ground (bear hidden, record.py ground) with the sprite asleep, then startled awake -->
-      <img id="open-bg" class="shot clip" src="assets/ground-tall.png" data-start="0" data-duration="2.1" data-track-index="0" />
-      <div id="bear" class="bear clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
-      <div id="open-brand" class="brand clip" data-start="0" data-duration="2.1" data-track-index="1"><h1>Treehouse</h1></div>
+      <img id="open-bg" class="shot clip" src="assets/ground-tall.png" data-start="0" data-duration="2.2" data-track-index="0" />
+      <div id="bear" class="bear clip" data-start="0" data-duration="2.2" data-track-index="1"></div>
+      <div id="open-brand" class="brand clip" data-start="0" data-duration="2.2" data-track-index="1"><h1>Treehouse</h1></div>
 
-      <!-- 2-4. Real Treehouse footage (record.py), 360x640 upscaled 3x nearest-neighbour -->
-      <video id="rare" class="shot clip" src="assets/game.mp4" muted data-start="2.1" data-duration="2.5" data-media-start="9.3" data-track-index="0"></video>
-      <video id="top" class="shot clip" src="assets/game.mp4" muted data-start="4.6" data-duration="2.4" data-media-start="29.05" data-track-index="0"></video>
+      <!-- 2. It lives on barebones: the real homepage, tapping Play Treehouse -->
+      <img id="home-bg" class="shot clip" src="assets/ground-tall.png" data-start="2.2" data-duration="1.65" data-track-index="0" />
+      <video id="home" class="clip" src="assets/landing.mp4" muted data-start="2.2" data-duration="1.65" data-media-start="0.75" data-track-index="1"></video>
+      <svg id="pointer" class="clip" data-start="2.5" data-duration="1.35" data-track-index="2" viewBox="0 0 11 17" shape-rendering="crispEdges"></svg>
+
+      <!-- 3-4. Real Treehouse footage (record.py, filmed at DPR 3) -->
+      <video id="rare" class="shot clip" src="assets/game.mp4" muted data-start="3.85" data-duration="2.15" data-media-start="9.6" data-track-index="0"></video>
+      <video id="top" class="shot clip" src="assets/game.mp4" muted data-start="6.0" data-duration="1.6" data-media-start="29.3" data-track-index="0"></video>
 
       <!-- Captions -->
-      <div id="cap-wake" class="sign clip" data-start="1.25" data-duration="0.85" data-track-index="2">New tree<br><b>today</b>!</div>
-      <div id="cap-rare" class="sign clip" data-start="2.2" data-duration="2.4" data-track-index="2">Rarer answer,<br><b>higher climb</b></div>
-      <div id="cap-top" class="sign clip" data-start="5.75" data-duration="1.25" data-track-index="2">Reach the<br><b>treehouse</b></div>
+      <div id="cap-wake" class="sign clip" data-start="0.95" data-duration="1.25" data-track-index="2">Test your<br><b>Leaving Cert</b><br>knowledge</div>
+      <div id="cap-free" class="sign clip" data-start="2.3" data-duration="1.55" data-track-index="2">Free on<br><b>barebones</b></div>
+      <div id="cap-rare" class="sign clip" data-start="3.95" data-duration="2.05" data-track-index="2">Rarer answer,<br><b>higher climb</b></div>
+      <div id="cap-top" class="sign clip" data-start="6.1" data-duration="1.5" data-track-index="2">Reach the<br><b>treehouse</b></div>
 
       <!-- End card -->
-      <img id="end-bg" class="shot clip" src="assets/ground-tall.png" data-start="7.0" data-duration="2.9" data-track-index="0" />
-      <div id="bear-end" class="bear clip" data-start="7.0" data-duration="2.9" data-track-index="1"></div>
-      <div id="end-brand" class="brand clip" data-start="7.0" data-duration="2.9" data-track-index="2" data-layout-allow-safe-zone>
+      <img id="end-bg" class="shot clip" src="assets/ground-tall.png" data-start="7.6" data-duration="2.3" data-track-index="0" />
+      <div id="bear-end" class="bear clip" data-start="7.6" data-duration="2.3" data-track-index="1"></div>
+      <div id="end-brand" class="brand clip" data-start="7.6" data-duration="2.3" data-track-index="2" data-layout-allow-safe-zone>
         <h1>Treehouse</h1>
-        <p>A new tree every day</p>
-        <p class="url">barebones.ie</p>
+        <p class="tag">The daily Leaving Cert game</p>
+        <p class="url">Free on barebones.ie</p>
       </div>
 
       <!-- Pixel-block dissolve between shots -->
       <canvas id="px" data-layout-allow-overflow width="18" height="32" style="width:1080px;height:1920px"></canvas>
 
       <!-- Sound: motion SFX only -->
-      <audio id="sfx-wake" src="assets/drop.wav" data-start="1.2" data-duration="0.17" data-volume="0.6" data-track-index="3"></audio>
-      <audio id="sfx-cut1" src="assets/window-close.wav" data-start="1.9" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-rare" src="assets/success.wav" data-start="3.15" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
-      <audio id="sfx-cut2" src="assets/window-close.wav" data-start="4.4" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-top" src="assets/stamp.wav" data-start="5.75" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
-      <audio id="sfx-cut3" src="assets/window-close.wav" data-start="6.8" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-end" src="assets/drop.wav" data-start="7.35" data-duration="0.17" data-volume="0.5" data-track-index="3"></audio>
+      <audio id="sfx-wake" src="assets/drop.wav" data-start="0.9" data-duration="0.17" data-volume="0.6" data-track-index="3"></audio>
+      <audio id="sfx-cut1" src="assets/window-close.wav" data-start="2.0" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-tap" src="assets/tick.wav" data-start="3.62" data-duration="0.2" data-volume="0.7" data-track-index="3"></audio>
+      <audio id="sfx-cut2" src="assets/window-close.wav" data-start="3.7" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-rare" src="assets/success.wav" data-start="4.6" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
+      <audio id="sfx-cut3" src="assets/window-close.wav" data-start="5.85" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-top" src="assets/stamp.wav" data-start="6.9" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
+      <audio id="sfx-cut4" src="assets/window-close.wav" data-start="7.45" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-end" src="assets/drop.wav" data-start="7.7" data-duration="0.17" data-volume="0.5" data-track-index="3"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });
 
-      // Bear: 'sleep' (row 6, 12 frames at 6 fps) until 1.2 s, then 'surprise' (row 7, 6 frames at 8 fps, holds on the last).
+      // Bear: 'sleep' (row 6, 6 fps) until 0.9 s, then 'surprise' (row 7, 6 frames at 8 fps, holds on the "!").
       const F = 480;
       const frame = (el, row, col, t) => tl.set(el, { backgroundPosition: `${-col * F}px ${-row * F}px` }, t);
       const bear = document.getElementById('bear'), bearEnd = document.getElementById('bear-end');
-      for (let i = 0; i < 8; i++) frame(bear, 6, i, i / 6);
-      for (let i = 0; i < 6; i++) frame(bear, 7, i, 1.2 + i / 8);
+      for (let i = 0; i < 6; i++) frame(bear, 6, i, i / 6);
+      for (let i = 0; i < 6; i++) frame(bear, 7, i, 0.9 + i / 8);
       // End card: 'wave' (row 5, 8 frames at 8 fps), looping.
-      for (let i = 0; i < 23; i++) frame(bearEnd, 5, i % 8, 7.0 + i / 8);
+      for (let i = 0; i < 19; i++) frame(bearEnd, 5, i % 8, 7.6 + i / 8);
 
       // Captions pop in on a stepped scale, like a sprite: 3 frames, no easing curve.
       document.querySelectorAll('.sign').forEach(el => {
         tl.fromTo(el, { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, +el.dataset.start);
       });
-      // End card: the logo drops in in pixel steps, then the lines below it.
+      // Pointer: a classic pixel arrow (1 = ink, 2 = paper), tip at its top-left corner.
+      const ARROW = ['1', '11', '121', '1221', '12221', '122221', '1222221', '12222221', '122222221', '1222222221',
+        '12222211111', '1221221', '121 1221', '11  1221', '1    1221', '     1221', '      11'];
+      document.getElementById('pointer').innerHTML = ARROW.map((row, y) => [...row].map((c, x) =>
+        c === ' ' ? '' : `<rect x="${x}" y="${y}" width="1" height="1" fill="${c === '1' ? '#2a1712' : '#fff1dc'}"/>`).join('')).join('');
+      // It glides in from the right, under the button bar and clear of the caption, then clicks.
+      tl.fromTo('#pointer', { x: 330, y: 90 }, { x: 0, y: 0, duration: 0.6, ease: 'steps(8)' }, 2.6);
+      tl.to('#pointer', { scale: 0.8, duration: 0.06, ease: 'steps(1)' }, 3.6);
+      tl.to('#pointer', { scale: 1, duration: 0.06, ease: 'steps(1)' }, 3.72);
+      // End card: the logo pops, then the lines below it.
       const eb = document.getElementById('end-brand');
-      tl.fromTo(eb.querySelector('h1'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.1);
-      eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.3 + i * 0.12));
+      tl.fromTo(eb.querySelector('h1'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.7);
+      eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.72 + i * 0.06));
 
       // Pixel dissolve: 18x32 cells of 60 px fill in a fixed scattered order, then empty again.
       const cv = document.getElementById('px'), cx = cv.getContext('2d');
       const N = 18 * 32, rank = [];
       for (let i = 0; i < N; i++) rank.push((i * 337 + 101) % N);  // 337 is coprime with 576: a fixed scatter
-      const cuts = [2.1, 4.6, 7.0].map(t => ({ t, p: 0 }));
+      const cuts = [2.2, 3.85, 6.0, 7.6].map(t => ({ t, p: 0 }));
       function draw() {
         cx.clearRect(0, 0, 18, 32);
         cx.fillStyle = '#2b1630';

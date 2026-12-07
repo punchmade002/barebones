@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "077af920-3916-43a0-8da1-6f6130522367",
-  "currentRevision": "38f98f52-3631-45de-b4bb-304d4a93ba22",
+  "currentRevision": "ddefd762-af76-4da9-99f8-710c9e9004f3",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -25,8 +25,8 @@
       "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/a7/a77faa8015acf8d5ba2e56abfd17d9c29340e34f73729185549aacd3c05f515a"
     },
     "assets/landing.mp4": {
-      "hash": "57f3beacfe6d5b30bcc255e30ccf9c7898df445a423ce0211eeb73030e15ae4b",
-      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/57/57f3beacfe6d5b30bcc255e30ccf9c7898df445a423ce0211eeb73030e15ae4b"
+      "hash": "983c0da424d5bab3a83d52e10a4b2ae2c6fd954e22df64c509f3a640e6bed4b6",
+      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/98/983c0da424d5bab3a83d52e10a4b2ae2c6fd954e22df64c509f3a640e6bed4b6"
     },
     "assets/stamp.wav": {
       "hash": "6180450b86dc143f02017068a737a0928225b2aa93546952d6f6d06e979ecce1",
@@ -49,8 +49,8 @@
       "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "bba1c9c7a0216860554b17310f2b5d783ff50e773e6ae02399d6c5865c88c364",
-      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/bb/bba1c9c7a0216860554b17310f2b5d783ff50e773e6ae02399d6c5865c88c364"
+      "hash": "2b9630d60d9bdb1e098640ea5b782624da00815b41c17b70dbd230c5e7fd9a23",
+      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/2b/2b9630d60d9bdb1e098640ea5b782624da00815b41c17b70dbd230c5e7fd9a23"
     },
     "meta.json": {
       "hash": "2f661063f1469e113f459f93b616041f8849b364d218f40d33af23b3450fb543",
@@ -61,8 +61,8 @@
       "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/ff/ff42510339d0f3265a82e12cbed637beaba795066cd968910c32cb2b7ddbe2be"
     },
     "record.py": {
-      "hash": "cc46b6ff7e0580692e97ae701db84e2d9b2f7140437afde98e3c4c634e200063",
-      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/cc/cc46b6ff7e0580692e97ae701db84e2d9b2f7140437afde98e3c4c634e200063"
+      "hash": "108787f7548863e2721507cac18bbc93eb8f58ee169fe0a28ae7358877ea3e22",
+      "content": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/10/108787f7548863e2721507cac18bbc93eb8f58ee169fe0a28ae7358877ea3e22"
     },
     "assets/game.mp4": {
       "hash": "9e81606241bb941a93e9b025224a241d21dd0e4fab19b33591a7aeb9a2c4d916",
@@ -230,12 +230,65 @@
           "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/cc/cc46b6ff7e0580692e97ae701db84e2d9b2f7140437afde98e3c4c634e200063"
         }
       }
+    },
+    "d3d8aa39-cbff-47dd-b540-035329c2de92": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796649784532,
+      "endedAt": 1796649784537,
+      "files": {
+        "assets/landing.mp4": {
+          "before": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/57/57f3beacfe6d5b30bcc255e30ccf9c7898df445a423ce0211eeb73030e15ae4b",
+          "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/98/983c0da424d5bab3a83d52e10a4b2ae2c6fd954e22df64c509f3a640e6bed4b6"
+        },
+        "index.html": {
+          "before": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/bb/bba1c9c7a0216860554b17310f2b5d783ff50e773e6ae02399d6c5865c88c364",
+          "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/94/94dc594499fbd5748be0cbf872f0755b067bfb45d158b8df884676e4643284e4"
+        },
+        "record.py": {
+          "before": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/cc/cc46b6ff7e0580692e97ae701db84e2d9b2f7140437afde98e3c4c634e200063",
+          "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/10/108787f7548863e2721507cac18bbc93eb8f58ee169fe0a28ae7358877ea3e22"
+        }
+      }
+    },
+    "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796649819848,
+      "endedAt": 1796649819848,
+      "files": {
+        "index.html": {
+          "before": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/94/94dc594499fbd5748be0cbf872f0755b067bfb45d158b8df884676e4643284e4",
+          "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/ec/ecfc033d000e9427de567a1309c5e292de1da299e8db6c4526ce5b5bb11ee8b5"
+        }
+      }
+    },
+    "ddefd762-af76-4da9-99f8-710c9e9004f3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796649847943,
+      "endedAt": 1796649847944,
+      "files": {
+        "index.html": {
+          "before": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/ec/ecfc033d000e9427de567a1309c5e292de1da299e8db6c4526ce5b5bb11ee8b5",
+          "after": "/Users/gabrielwhelan/.cache/hyperframes/history/077af920-3916-43a0-8da1-6f6130522367/blobs/2b/2b9630d60d9bdb1e098640ea5b782624da00815b41c17b70dbd230c5e7fd9a23"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": null,
-      "id": "294cd352-7cb1-44e3-92f8-46821d62b728"
+      "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+      "id": "91cdff0b-083d-421e-b861-59520cfe67d9"
     },
     "revisions": {
       "4d9b23b9-4846-472a-848d-cc556ffeee19": [
@@ -427,6 +480,80 @@
           "status": "cleaned",
           "cleanedAfterRender": "efbe3a7b-975f-4d02-8a9a-a6df7fa3540f"
         }
+      ],
+      "d3d8aa39-cbff-47dd-b540-035329c2de92": [
+        {
+          "id": "4a504867-76d1-4a46-899e-88cb474fca7a",
+          "scope": "project",
+          "report": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/checks/4a504867-76d1-4a46-899e-88cb474fca7a.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796649787996,
+          "contentHash": "740058a322c393ab98a9c7f3f5c57da87f31d31ff281bb1c20d60a19f45f88af",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4": [
+        {
+          "id": "91cdff0b-083d-421e-b861-59520cfe67d9",
+          "scope": "project",
+          "report": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/checks/91cdff0b-083d-421e-b861-59520cfe67d9.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796649822510,
+          "contentHash": "8805c59a7e134b89e8531b071c2433d9c87a302eae32ce33015dea9a4d95ba34",
+          "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+          "inputFingerprint": "bcc05a802332f940adc5ef0e37cac894e2619c578f6b3bdaaa8ec84202c9e893",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
       ]
     },
     "unversioned": [
@@ -468,7 +595,10 @@
     ]
   },
   "snapshots": {
-    "latest": null,
+    "latest": {
+      "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+      "id": "9dc46e28-10ae-43b3-a9f6-797105660556-3"
+    },
     "revisions": {
       "4d9b23b9-4846-472a-848d-cc556ffeee19": [
         {
@@ -1253,6 +1383,250 @@
           "attribution": "recorded-revision",
           "status": "cleaned",
           "cleanedAfterRender": "efbe3a7b-975f-4d02-8a9a-a6df7fa3540f"
+        }
+      ],
+      "d3d8aa39-cbff-47dd-b540-035329c2de92": [
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-0",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "2b1f908542b9ac616087ef930d8f4c8f27d9efa68ee941dbdfdef9e39a7b3b95",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-1",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-01-at-1.5s.png",
+          "time": 1.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "e6b1fabd858af071941faa178c101f7af8ce5725263b22f638c590cc77eccfc9",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-2",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-02-at-2.8s.png",
+          "time": 2.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "0396cee8be855b9eb20203c21f6f4170fdbe8887f3f77898575fc30b97ea9e77",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-3",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-03-at-3.7s.png",
+          "time": 3.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "fe8347eec40c7e0874a6d045b45bf2a756ddf0ec40bf1d4f17155fc88648599d",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-4",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-04-at-4.9s.png",
+          "time": 4.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "50c633bebc184f67d5a0b4fe1d03829d0d31099b28c9e3b15e9a33092f9b7d91",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-5",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-05-at-6.95s.png",
+          "time": 6.95,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "629817ccd98d9731e76f4010b877ec9fbb2c9c6438cc555065dcaac7314352c1",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-6",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-06-at-8.5s.png",
+          "time": 8.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "4d4c78bba9d2cfcc04c92fa8108771d1972136316878985ff8ec60df85bd0ac9",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a0378f5b-d425-4c10-b2d6-ffa83069c065-7",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/9b767128-226e-4f42-81dc-dc1a12913ddc/frame-07-at-9.65s.png",
+          "time": 9.65,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649792203,
+          "contentHash": "33a6e31a52ea6fe7a8e94f75a29591d6d387ee5885a232856869bed978c4401d",
+          "revision": "d3d8aa39-cbff-47dd-b540-035329c2de92",
+          "inputFingerprint": "91a69d55313631c80e2b125f479a572d03fea39e0a85e42839e83f341e408bfc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4": [
+        {
+          "scope": "full",
+          "id": "9dc46e28-10ae-43b3-a9f6-797105660556-0",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/ebea4c36-4c1c-43da-a2e6-2c0a0083fa6d/frame-00-at-2.9s.png",
+          "time": 2.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649826304,
+          "contentHash": "38878b6910044ae0b83f1f0ac6678497eefd4732e3c58846daa5b92aff2aa3a6",
+          "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+          "inputFingerprint": "bcc05a802332f940adc5ef0e37cac894e2619c578f6b3bdaaa8ec84202c9e893",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "9dc46e28-10ae-43b3-a9f6-797105660556-1",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/ebea4c36-4c1c-43da-a2e6-2c0a0083fa6d/frame-01-at-3.4s.png",
+          "time": 3.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649826304,
+          "contentHash": "4f2c97d01ab8c3c23bd86f28d02521c37d3a5cff5319e50654cb5a508ec5bf42",
+          "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+          "inputFingerprint": "bcc05a802332f940adc5ef0e37cac894e2619c578f6b3bdaaa8ec84202c9e893",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "9dc46e28-10ae-43b3-a9f6-797105660556-2",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/ebea4c36-4c1c-43da-a2e6-2c0a0083fa6d/frame-02-at-3.66s.png",
+          "time": 3.66,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649826304,
+          "contentHash": "c8dc9a39b8a9a77c971dd83d59317d227f151f350c908922d88e2d7c4055abda",
+          "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+          "inputFingerprint": "bcc05a802332f940adc5ef0e37cac894e2619c578f6b3bdaaa8ec84202c9e893",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "9dc46e28-10ae-43b3-a9f6-797105660556-3",
+          "image": "/Users/gabrielwhelan/barebones/promo/treehouse-demo/.hyperframes/artifacts/snapshots/ebea4c36-4c1c-43da-a2e6-2c0a0083fa6d/frame-03-at-9.65s.png",
+          "time": 9.65,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796649826304,
+          "contentHash": "33a6e31a52ea6fe7a8e94f75a29591d6d387ee5885a232856869bed978c4401d",
+          "revision": "fb2ef6c2-620c-43ab-8b62-d4aae44efeb4",
+          "inputFingerprint": "bcc05a802332f940adc5ef0e37cac894e2619c578f6b3bdaaa8ec84202c9e893",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
         }
       ]
     },
