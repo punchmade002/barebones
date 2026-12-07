@@ -104,16 +104,33 @@ function examCounts(subject: string): Map<string, number> {
   return counts;
 }
 
+// Last commit date per content file. File mtimes change with every checkout, which made
+// dateModified and sitemap lastmod jump around between machines.
+function commitDates(subject: string): Map<string, Date> {
+  const out = new Deno.Command("git", {
+    args: ["log", "--format=@%cI", "--name-only", "--", `content/${subject}`], cwd: ROOT,
+  }).outputSync();
+  const dates = new Map<string, Date>();
+  let day: Date | null = null;
+  for (const line of new TextDecoder().decode(out.stdout).split("\n")) {
+    if (line.startsWith("@")) day = new Date(line.slice(1));
+    else if (line && day && !dates.has(line)) dates.set(line, day); // newest first
+  }
+  return dates;
+}
+
 function readEntries(subject: string): Map<string, Entry & { mtime: Date }> {
   const entries = new Map<string, Entry & { mtime: Date }>();
   const dir = `${ROOT}content/${subject}`;
+  const committed = commitDates(subject);
   for (const file of Deno.readDirSync(dir)) {
     if (!file.name.endsWith(".json")) continue;
     const path = `${dir}/${file.name}`;
     try {
       const data = JSON.parse(Deno.readTextFileSync(path)) as Entry;
       if (!Array.isArray(data.notes) || !data.notes.length) continue;
-      entries.set(data.loId, { ...data, mtime: Deno.statSync(path).mtime ?? new Date() });
+      const mtime = committed.get(`content/${subject}/${file.name}`) ?? Deno.statSync(path).mtime ?? new Date();
+      entries.set(data.loId, { ...data, mtime });
     } catch (err) {
       console.warn(`skipping ${subject}/${file.name}: ${(err as Error).message}`);
     }
@@ -406,7 +423,7 @@ function chapterCtaText(subject: Subject, ch: Chapter): string {
 
 // ---------------------------------------------------------------- pages
 
-function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subject[], links: Map<string, string>): string {
+function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subject[], links: Map<string, string>, related: Sub[] = []): string {
   const sub = ch.subs[i];
   const prev = ch.subs[i - 1];
   const next = ch.subs[i + 1];
@@ -472,6 +489,13 @@ function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subj
     </section>`
     : "";
 
+  const relatedHtml = related.length
+    ? `    <nav class="np-more" aria-label="Related notes">
+      <h2 class="np-label">Related ${esc(subject.name)} notes</h2>
+      <ul>${related.map((r) => `<li><a href="${r.url}">${esc(r.title)}</a></li>`).join("")}</ul>
+    </nav>`
+    : "";
+
   const pager = `<nav class="np-pager" aria-label="Next and previous">
       ${prev ? `<a class="prev" href="${prev.url}"><span>Previous</span>${esc(prev.title)}</a>` : `<a class="prev" href="${ch.url}"><span>Chapter</span>${esc(ch.title)}</a>`}
       ${next ? `<a class="next" href="${next.url}"><span>Next</span>${esc(next.title)}</a>` : nextChapterLink(subject, ch)}
@@ -504,6 +528,7 @@ function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subj
 ${blockHtml}
 ${terms}
 ${questions}
+${relatedHtml}
     ${pager}
     </article>
     ${side}
@@ -710,6 +735,19 @@ function main(): void {
   write(HUB_SLUG, hubPage(subjects));
   sitemap.push({ url: `/${HUB_SLUG}/`, modified: latest(subjects.flatMap((s) => s.chapters.flatMap((c) => c.subs.map((x) => x.mtime)))) });
 
+  // Hand-picked by scripts/seo_related_links.py: links from strong pages to ones Google hasn't crawled.
+  const relatedFile = `${ROOT}content/seo-related.json`;
+  let relatedPaths: Record<string, string[]> = {};
+  try {
+    relatedPaths = JSON.parse(Deno.readTextFileSync(relatedFile));
+  } catch (err) {
+    if (!(err instanceof Deno.errors.NotFound)) throw err;
+  }
+  const byUrl = new Map(subjects.flatMap((s) => s.chapters.flatMap((c) => c.subs.map((x) => [x.url, x] as const))));
+  for (const [src, targets] of Object.entries(relatedPaths)) {
+    for (const url of [src, ...targets]) if (!byUrl.has(url)) console.warn(`seo-related.json: no page at ${url}`);
+  }
+
   let count = 1;
   for (const subject of subjects) {
     const links = new Map<string, string>();
@@ -723,7 +761,8 @@ function main(): void {
       sitemap.push({ url: ch.url, modified: latest(ch.subs.map((s) => s.mtime)) });
       count++;
       ch.subs.forEach((sub, i) => {
-        write(sub.path, subsectionPage(subject, ch, i, subjects, links));
+        const related = (relatedPaths[sub.url] || []).flatMap((u) => byUrl.get(u) ?? []);
+        write(sub.path, subsectionPage(subject, ch, i, subjects, links, related));
         sitemap.push({ url: sub.url, modified: sub.mtime });
         count++;
       });
