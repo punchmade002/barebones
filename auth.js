@@ -423,7 +423,34 @@
     return data || [];
   }
 
+  // Treehouse daily game (supabase/treehouse.sql). Returns true if the score was saved, false if this
+  // account already has a score for that day.
+  async function submitTreehouseScore(day, subject, score) {
+    const authClient = requireClient();
+    const { data, error } = await authClient.rpc("submit_treehouse_score", {
+      play_day: day,
+      play_subject: subject,
+      play_score: score,
+    });
+    if (error) throw error;
+    return data;
+  }
+
+  // { top: [{ place, username, score }], players, me: { place, username, score } | null, guest_place }
+  async function treehouseLeaderboard(day, subject, guestScore = null) {
+    const authClient = requireClient();
+    const { data, error } = await authClient.rpc("treehouse_leaderboard", {
+      play_day: day,
+      play_subject: subject,
+      guest_score: guestScore,
+    });
+    if (error) throw error;
+    return data;
+  }
+
   window.BarebonesAuth = {
+    submitTreehouseScore,
+    treehouseLeaderboard,
     recordUsage,
     myUsage,
     adminUsageStats,

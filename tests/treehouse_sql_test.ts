@@ -1,0 +1,57 @@
+import { PGlite } from "npm:@electric-sql/pglite@0.2";
+// Runs supabase/treehouse.sql in an in-memory Postgres; auth.uid() reads a session setting so tests can switch user.
+const S = new URL("../supabase/", import.meta.url).pathname;
+
+Deno.test("treehouse leaderboard: one score a day, top five, your place", async () => {
+  const db = new PGlite();
+  await db.exec(`
+    create role anon; create role authenticated; create role service_role;
+    create schema auth;
+    create table auth.users (id uuid primary key default gen_random_uuid(), email text,
+      email_confirmed_at timestamptz, created_at timestamptz default now(), raw_user_meta_data jsonb);
+    create function auth.uid() returns uuid language sql as $$ select nullif(current_setting('test.uid', true), '')::uuid $$;`);
+  for (const f of ["schema.sql", "signup-fixes.sql", "treehouse.sql", "treehouse.sql"]) await db.exec(await Deno.readTextFile(S + f));
+  const ok = (c: boolean, m: string) => { if (!c) throw new Error(m); };
+  const fails = async (sql: string) => { try { await db.exec(sql); return false; } catch { return true; } };
+  const today = (await db.query<any>(`select ((now() at time zone 'Europe/Dublin')::date)::text as d`)).rows[0].d;
+
+  const ids: string[] = [];
+  for (let n = 0; n < 8; n++) {
+    await db.exec(`insert into auth.users (email, raw_user_meta_data) values ('u${n}@x.ie', '{"username":"user${n}"}')`);
+    ids.push((await db.query<any>(`select id from public.profiles where username='user${n}'`)).rows[0].id);
+  }
+  const as = (uid: string) => db.exec(`select set_config('test.uid', '${uid}', false)`);
+  const submit = async (subject: string, score: number, day = today) =>
+    (await db.query<any>(`select public.submit_treehouse_score('${day}', '${subject}', ${score}) as saved`)).rows[0].saved;
+  const board = async (subject: string, guest: number | null = null) =>
+    (await db.query<any>(`select public.treehouse_leaderboard('${today}', '${subject}', ${guest ?? "null"}) as b`)).rows[0].b;
+
+  await as("");
+  ok(await fails(`select public.submit_treehouse_score('${today}', 'Biology', 100)`), "guests can't post scores");
+
+  const scores = [300, 120, 480, 90, 600, 250, 410];
+  for (let n = 0; n < scores.length; n++) { await as(ids[n]); ok(await submit("Biology", scores[n]) === true, `user${n} saved`); }
+  await as(ids[0]);
+  ok(await submit("Biology", 600) === false, "a second score the same day is ignored");
+  ok(await submit("Maths", 600) === false, "once a day across subjects too");
+  ok(await fails(`select public.submit_treehouse_score('${today}'::date - 2, 'Biology', 100)`), "old days are closed");
+  ok(await fails(`select public.submit_treehouse_score('${today}'::date + 1, 'Biology', 100)`), "future days are closed");
+  await as(ids[7]);
+  ok(await fails(`select public.submit_treehouse_score('${today}', 'Biology', 601)`), "over 600 rejected");
+
+  await as(ids[3]); // 90 points, last of seven
+  const b = await board("Biology");
+  ok(JSON.stringify(b.top.map((r: any) => r.score)) === "[600,480,410,300,250]", "top five, highest first: " + JSON.stringify(b.top));
+  ok(b.top[0].username === "user4" && b.top[0].place === 1, "names and places");
+  ok(b.players === 7, "seven players");
+  ok(b.me.place === 7 && b.me.score === 90 && b.me.username === "user3", "your own place: " + JSON.stringify(b.me));
+  ok((await board("Maths")).players === 0, "boards are per subject");
+
+  await as("");
+  const g = await board("Biology", 400);
+  ok(g.me === null && g.guest_place === 4, "a guest's 400 would be 4th: " + JSON.stringify(g));
+  await db.exec(`grant usage on schema public to anon`);
+  await db.exec(`set role anon`);
+  ok(await fails(`select * from public.treehouse_scores`), "browsers can't read the raw table (user ids stay private)");
+  await db.exec(`reset role`);
+});

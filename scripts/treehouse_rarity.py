@@ -46,6 +46,14 @@ HAND = {
     'Name an SI prefix (like kilo- or milli-).',
     'Name a British monarch who reigned at any point since 1900.',
     'Name someone who has been First Minister of Northern Ireland.',
+    'Name a blood group (ABO and Rhesus together, like A+).',
+    'Name a pencil grade from 9H to 9B.',
+    'Name a flavour of quark.',
+    "Name an evangelist, or an evangelist's symbol, shown in the Book of Kells.",
+    'Name a character in Romeo and Juliet.',
+    'Name a character in Othello.',
+    'Name a member of the Bennet family in Pride and Prejudice.',
+    'Name someone who signed the Anglo-Irish Treaty of 1921.',
 }
 # What to look up for each answer: a template (or several, summed) per question.
 TEMPLATE = {
@@ -54,6 +62,9 @@ TEMPLATE = {
     'Name a county in Ulster.': ['County {}'],
     'Name one of the five oceans.': ['{} Ocean'],
     'Name a city that has hosted the Summer Olympics.': ['{} Olympics'],
+    'Name one of the five Great Lakes of North America.': ['Lake {}'],
+    'Name one of the 12 cranial nerves.': ['{} nerve'],
+    'Name a region of the vertebral column.': ['{} vertebrae'],
     'Name a type of synovial joint.': ['{} joint'],
     'Name a type of muscle contraction.': ['{} contraction'],
     'Name one of the 14 allergens food businesses must declare.': ['{} allergy'],
@@ -72,7 +83,7 @@ OVERRIDE = {
     'Michael D. Higgins': None, 'Catherine Connolly': None, 'Leo Varadkar': None, 'Simon Harris': None,
     'Micheál Martin': None, 'Joe Biden': None, 'Donald Trump': None,
     'Enda Kenny': None, 'Paris': None,  # Paris: its Games were 2024
-    'Pericles': None, 'Mercury': None,  # the statesman, the element
+    'Pericles': None, 'Mercury': None, 'Shirley': None,  # the statesman, the element
     # allergy lookups read better singular
     'peanuts': 'peanut', 'eggs': 'egg', 'tree nuts': 'nut', 'molluscs': 'shellfish',
     'crustaceans': 'crustacean', 'sulphites': 'sulfite', 'soya': 'soy', 'cereals containing gluten': 'gluten',
@@ -166,7 +177,7 @@ def rewrite(bank, tiers, dry):
     src = GAME.read_text()
     pos, changed = 0, 0
     for qi, q in enumerate(bank):
-        pos = src.index(json.dumps(q['q'], ensure_ascii=False)[1:-1].replace("'", "\\'"), pos)
+        pos = src.index("'" + q['q'].replace("'", "\\'") + "'", pos)  # the JS literal, quotes and all
         for i, (name, tier, *_r) in enumerate(q['a']):
             lit = "['" + name.replace("'", "\\'") + "', "
             pos = src.index(lit, pos) + len(lit)

@@ -96,6 +96,16 @@
     .next { font-family: 'Silkscreen', monospace; font-size: 12px; opacity: .72; margin: 16px 0 0; }
     a.quiet { color: var(--ink); font-size: 20px; }
     .actions { display: flex; align-items: center; gap: 18px; margin-top: 4px; }
+    .board { margin: 14px 0 4px; padding: 10px 12px 12px; background: var(--paper-2); }
+    .board > b { font: 400 12px 'Silkscreen', monospace; letter-spacing: .06em; opacity: .75; display: block; margin-bottom: 6px; }
+    .board ol { list-style: none; margin: 0; padding: 0; }
+    .board li { display: flex; gap: 10px; align-items: baseline; font-size: 21px; line-height: 1.35; }
+    .board li span:first-child { font: 400 12px 'Silkscreen', monospace; min-width: 2.4em; }
+    .board li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .board li.me { color: var(--brand); }
+    .board li.gap { opacity: .5; font-size: 16px; }
+    .board p { font-size: 19px; margin: 8px 0 0; }
+    .board a { color: var(--ink); }
 
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
@@ -127,39 +137,38 @@
 
   <main id="panel" aria-live="polite"></main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./auth-config.js?v=1"></script>
+  <script src="./auth.js?v=10"></script>
   <script src="mascot/bear/bear-mascot.js"></script>
   <script src="daily-game.js"></script>
   <script>
   (function () {
     var G = DAILY_GAME;
+    var Auth = window.BarebonesAuth;
     var today = new Date();
-    var KEY = 'bb-treehouse-' + G.dayKey(today);
+    var DAYKEY = G.dayKey(today);           // Dublin date: everyone changes over at Irish midnight
+    var KEY = 'bb-treehouse-' + DAYKEY;
     var DAY = G.dayNumber(today);
-    var SUBJ_KEY = 'bb-treehouse-subjects';
-    var picked = null;                      // chosen subjects; null means all of them
-    try { picked = JSON.parse(localStorage.getItem(SUBJ_KEY)); } catch (e) {}
-    if (Array.isArray(picked)) picked = picked.filter(function (x) { return G.SUBJECTS.indexOf(x) >= 0; });
-    if (!Array.isArray(picked) || !picked.length) picked = null;
-    var seen, QS;                           // question indices asked so far this visit, and the current five
-    var round = 0;                          // 0 is the daily; replays count up and aren't saved
-    function deal(idx) { seen = idx; QS = idx.map(function (i) { return G.BANK[i]; }); }
+    var SUBJ_KEY = 'bb-treehouse-subject';
+    var subject = null;                     // one subject a day; its players share a leaderboard
+    try { subject = localStorage.getItem(SUBJ_KEY); } catch (e) {}
+    if (G.SUBJECTS.indexOf(subject) < 0) subject = null;
+    var QS = [];
+    function deal(idx) { QS = idx.map(function (i) { return G.BANK[i]; }); }
     var TREE_METRES = 10;
     var TIER_COLOURS = ['var(--t0)', 'var(--t1)', 'var(--t2)', 'var(--t3)', 'var(--t4)'];
     var POP_COLOURS = ['#e8dccf', '#c9f07a', '#7ae0ff', '#ff8ae6', '#ffb37a'];
     var CHEERS = ['', 'Solid. The one everyone reaches for.', 'Nice, off the beaten track.', 'Sharp pick!', 'Nobody thinks of that one!'];
     var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // Once a day: today's run is kept on this device, and the leaderboard keeps one score per account per day.
     var state;
-    // ?replay wipes today's run (handy for testing; the game is client-side so this gives nothing away).
-    if (/[?&]replay\b/.test(location.search)) {
-      try { localStorage.removeItem(KEY); } catch (e) {}
-      history.replaceState(null, '', location.pathname);
-    }
     try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-    if (!state || !Array.isArray(state.answers)) state = { answers: [], started: false };
-    // A started daily keeps its questions even if the subject choice changes afterwards.
-    deal(Array.isArray(state.qs) ? state.qs : G.questionsFor(today, picked));
-    function save() { if (!round) try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    if (!state || !Array.isArray(state.answers) || (state.started && !state.subject)) state = { answers: [], started: false };
+    if (state.started) { subject = state.subject; deal(state.qs); }
+    else if (subject) deal(G.questionsFor(today, subject));
+    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
     function totalAfter(n) { return G.climbTotal(state.answers.slice(0, n).map(function (a) { return a.pts; })); }
     function total() { return totalAfter(state.answers.length); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
@@ -518,12 +527,12 @@
     // ================================================================ game UI
     var panel = document.getElementById('panel');
     function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); }
-    function eyebrow(left) { return '<div class="eyebrow"><span>' + left + '</span><span>' + (round ? 'Replay ' + round : 'Day ' + DAY) + '</span></div>'; }
+    function eyebrow(left) { return '<div class="eyebrow"><span>' + left + '</span><span>Day ' + DAY + '</span></div>'; }
 
     function renderIntro() {
       panel.innerHTML = eyebrow('Daily game') +
         '<h1>Tree<span>house</span></h1>' +
-        '<p class="lede">Five questions. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
+        '<p class="lede">Five questions from your subject, once a day. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
         '<ul class="rules">' +
           '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
           '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
@@ -531,38 +540,30 @@
           '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
         '</ul>' +
         subjectPicker() +
-        '<button class="go" id="start" type="button"' + (enough() ? '' : ' disabled') + '>Start climbing</button>';
-      wirePicker(function () { deal(G.questionsFor(today, picked)); });
-      document.getElementById('start').onclick = function () { state.started = true; state.qs = seen; save(); play('idle'); render(); };
+        '<button class="go" id="start" type="button"' + (subject ? '' : ' disabled') + '>' + (subject ? 'Start climbing' : 'Pick a subject') + '</button>';
+      wirePicker();
+      document.getElementById('start').onclick = function () {
+        var idx = G.questionsFor(today, subject);
+        state = { answers: [], started: true, day: DAYKEY, subject: subject, qs: idx };
+        deal(idx); save(); play('idle'); render();
+      };
       if (!refocus()) document.getElementById('start').focus();
     }
 
-    // ---------------------------------------------------------------- subject picker
-    // "All" is on by default. Tapping a subject while All is on picks just that one; after that taps add or remove.
-    function enough() { return G.countFor(picked) >= G.PER_DAY; }
+    // ---------------------------------------------------------------- subject picker (one subject)
     function subjectPicker() {
-      var chip = function (label, on, s) {
-        return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + on + '">' + esc(label) +
-          (s ? '<small>' + G.countFor([s]) + '</small>' : '') + '</button>';
-      };
-      return '<div class="subjects" role="group" aria-label="Subjects to ask about"><b>' + (round || state.done ? 'Next round from' : 'Questions from') + '</b>' +
-        chip('All', !picked, '') + G.SUBJECTS.map(function (s) { return chip(s, !!picked && picked.indexOf(s) >= 0, s); }).join('') +
-        (enough() ? '' : '<p class="hint" style="width:100%;margin:2px 0 0">Pick a few more: these subjects have only ' + G.countFor(picked) + ' questions between them.</p>') +
-        '</div>';
+      return '<div class="subjects" role="group" aria-label="Your subject"><b>Your subject</b>' +
+        G.SUBJECTS.map(function (s) {
+          return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + (s === subject) + '">' + esc(s) + '</button>';
+        }).join('') + '</div>';
     }
     var focusSubject = null;
-    function wirePicker(onChange) {
+    function wirePicker() {
       Array.prototype.forEach.call(panel.querySelectorAll('.subj'), function (btn) {
         btn.onclick = function () {
-          var s = btn.getAttribute('data-s');
-          if (!s) picked = null;
-          else if (!picked) picked = [s];
-          else if (picked.indexOf(s) >= 0) picked = picked.filter(function (x) { return x !== s; });
-          else picked = picked.concat(s);
-          if (picked && !picked.length) picked = null;
-          try { picked ? localStorage.setItem(SUBJ_KEY, JSON.stringify(picked)) : localStorage.removeItem(SUBJ_KEY); } catch (e) {}
-          focusSubject = s;
-          if (onChange) onChange();
+          subject = btn.getAttribute('data-s');
+          try { localStorage.setItem(SUBJ_KEY, subject); } catch (e) {}
+          focusSubject = subject;
           render();
         };
       });
@@ -628,37 +629,64 @@
     function renderEnd() {
       var pts = total(), f = climbFraction();
       var head = f >= 1 ? 'He made it to the <span>treehouse</span>!' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
-      panel.innerHTML = eyebrow(round ? 'Replay climb' : 'Today\'s climb') +
+      panel.innerHTML = eyebrow('Today\'s climb · ' + esc(state.subject)) +
         '<h1 style="font-size:44px;line-height:1.05">' + head + '</h1>' +
         '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
           return '<i title="Q' + (k + 1) + ': ' + G.TIER_NAMES[a.tier] + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
         }).join('') + '</div>' +
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
+        '<div class="board" id="board" aria-live="polite"><b>Today\'s ' + esc(state.subject) + ' board</b><p>Loading…</p></div>' +
         '<p class="next" id="countdown"></p>' +
-        subjectPicker() +
-        '<div class="actions"><button class="go" id="again" type="button"' + (enough() ? '' : ' disabled') + '>Play again</button><a class="quiet" href="app.html">Back to studying</a></div>' +
-        '<p class="hint">Every replay deals five new questions.</p>';
-      wirePicker(null);
-      document.getElementById('again').onclick = replay;
-      if (!refocus()) document.getElementById('again').focus({ preventScroll: true });
+        '<div class="actions"><a class="quiet" id="back" href="app.html">Back to studying</a></div>';
+      document.getElementById('back').focus({ preventScroll: true });
       countdown();
+      loadBoard();
     }
 
-    function replay() {
-      var idx = G.randomRound(seen, Math.random, picked);
-      var asked = seen;
-      deal(idx); seen = asked.concat(idx);
-      round++;
-      state = { answers: [], started: true };
-      B.react = 0;
-      settle(); stepCamera(false);
-      render();
+    // ---------------------------------------------------------------- leaderboard
+    // Signed-in players post their score once (the server keeps the first per day); guests see where they'd place.
+    function loadBoard() {
+      var el = document.getElementById('board'), pts = total();
+      var head = '<b>Today\'s ' + esc(state.subject) + ' board</b>';
+      function say(html) { if (el.isConnected) el.innerHTML = head + html; }
+      if (!Auth || !Auth.configured) return say('<p>The leaderboard is offline right now.</p>');
+      Auth.ready().then(function (session) {
+        var post = session && !state.posted
+          ? Auth.submitTreehouseScore(state.day, state.subject, pts).then(function (saved) { state.posted = saved ? 'saved' : 'already'; save(); })
+          : Promise.resolve();
+        return post.then(function () { return Auth.treehouseLeaderboard(state.day, state.subject, session ? null : pts); })
+          .then(function (b) { say(boardHtml(b, !!session, pts)); });
+      }).catch(function () { say('<p>Couldn\'t reach the leaderboard. Your climb is saved on this device.</p>'); });
+    }
+    function boardHtml(b, signedIn, pts) {
+      var me = b.me, rows = b.top.map(function (r) {
+        var mine = me && r.place === me.place && r.username === me.username;
+        return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span><span>' + r.score + '</span></li>';
+      });
+      if (me && !b.top.some(function (r) { return r.username === me.username; })) {
+        rows.push('<li class="gap"><span>…</span></li><li class="me"><span>#' + me.place + '</span><span>' + esc(me.username) + ' (you)</span><span>' + me.score + '</span></li>');
+      }
+      var list = rows.length ? '<ol>' + rows.join('') + '</ol>' : '<p>Nobody\'s on the board yet.</p>';
+      if (me) return list + '<p>You\'re #' + me.place + ' of ' + b.players + (state.posted === 'already' && me.score !== pts ? ' (your first climb today counts)' : '') + '.</p>';
+      if (signedIn) return list;
+      return list + '<p>Your ' + pts + ' would be #' + b.guest_place + ' of ' + (b.players + 1) + '. <a href="app.html">Sign in</a> to get on the board.</p>';
     }
 
+    // ---------------------------------------------------------------- midnight changeover
+    // At Irish midnight a fresh tree appears: straight away if today's game hasn't started, after the
+    // finish screen if it has, and never in the middle of a climb.
     function countdown() {
-      var el = document.getElementById('countdown'); if (!el) return;
-      var now = new Date(), mid = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-      var m = Math.ceil((mid - now) / 60000);
+      var el = document.getElementById('countdown');
+      if (G.dayKey(new Date()) !== DAYKEY) {
+        if (!state.started) return location.reload();
+        if (state.done && el && !el.querySelector('button')) {
+          el.innerHTML = 'A new tree is ready. <button class="subj" type="button" id="fresh">Play today\'s</button>';
+          document.getElementById('fresh').onclick = function () { location.reload(); };
+        }
+        return;
+      }
+      if (!el) return;
+      var m = Math.ceil(G.msToNextDay(new Date()) / 60000);
       el.textContent = 'New tree in ' + Math.floor(m / 60) + 'h ' + (m % 60) + 'm';
     }
 
@@ -678,7 +706,8 @@
     build();
     render();
     setInterval(function () { tick++; stepBear(); stepCamera(false); if (!still || tick % 600 === 0) draw(); }, 1000 / 14);
-    setInterval(countdown, 30000);
+    setInterval(countdown, 15000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) countdown(); });
     var resizeT;
     addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(build, 120); });
   })();

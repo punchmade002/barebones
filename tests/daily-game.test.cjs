@@ -77,25 +77,67 @@ test("typos cost 10; wrong answers, number and numeral near-misses are wrong", (
   assert.equal(G.score(q("Name a noble gas."), "").tier, 0);
 });
 
-test("every day gets five different questions and days don't overlap", () => {
-  const d1 = G.questionsFor(new Date(2026, 11, 4));
-  const d2 = G.questionsFor(new Date(2026, 11, 5));
-  assert.equal(new Set(d1).size, G.PER_DAY);
-  assert.equal(d1.filter((i) => d2.includes(i)).length, 0);
-  assert.equal(G.dayNumber(new Date(2026, 11, 4)), 1);
+test("each subject gets five different questions a day, and the next day moves on", () => {
+  for (const subject of G.SUBJECTS) {
+    const d1 = G.questionsFor(new Date("2026-12-08T12:00:00Z"), subject);
+    const d2 = G.questionsFor(new Date("2026-12-09T12:00:00Z"), subject);
+    assert.equal(new Set(d1).size, G.PER_DAY, subject);
+    assert.ok(d1.every((i) => G.BANK[i].s === subject), `${subject} got another subject's question`);
+    assert.notDeepEqual(d1, d2, subject);
+    const pool = G.BANK.filter((q) => q.s === subject).length;
+    // No repeats between consecutive days while the subject has enough questions.
+    assert.equal(d1.filter((i) => d2.includes(i)).length, Math.max(0, 2 * G.PER_DAY - pool), subject);
+  }
 });
 
-test("replay rounds give five fresh questions, then recycle once the bank runs out", () => {
-  const seen = G.questionsFor(new Date(2026, 11, 4));
-  const r = G.randomRound(seen);
-  assert.equal(new Set(r).size, G.PER_DAY);
-  assert.equal(r.filter((i) => seen.includes(i)).length, 0);
-  const all = G.BANK.map((_, i) => i);
-  assert.equal(G.randomRound(all).length, G.PER_DAY);
+test("days change over at midnight in Ireland, not at the player's midnight", () => {
+  // 23:59:59 and 00:00:00 Irish time in winter (GMT) and summer (IST, UTC+1).
+  assert.equal(G.dayKey(new Date("2026-12-07T23:59:59Z")), "2026-12-07");
+  assert.equal(G.dayKey(new Date("2026-12-08T00:00:00Z")), "2026-12-08");
+  assert.equal(G.dayKey(new Date("2027-06-01T22:59:59Z")), "2027-06-01");
+  assert.equal(G.dayKey(new Date("2027-06-01T23:00:00Z")), "2027-06-02");
+  assert.equal(G.msToNextDay(new Date("2026-12-07T23:59:00Z")), 60000);
+  assert.equal(G.msToNextDay(new Date("2027-06-01T22:00:00Z")), 3600000);
+  assert.equal(G.dayNumber(new Date("2026-12-04T12:00:00Z")), 1);
+  const late = G.questionsFor(new Date("2026-12-08T23:59:00Z"), "Biology");
+  const early = G.questionsFor(new Date("2026-12-09T00:01:00Z"), "Biology");
+  assert.notDeepEqual(late, early, "a new game at midnight");
+});
+
+test("the next three days are frozen in the schedule and every scheduled game is playable", () => {
+  for (const day of ["2026-12-08", "2026-12-09", "2026-12-10"]) {
+    assert.ok(G.SCHEDULE[day], `${day} is not scheduled`);
+    for (const subject of G.SUBJECTS) {
+      const texts = G.SCHEDULE[day][subject];
+      assert.equal(new Set(texts).size, G.PER_DAY, `${day} ${subject}`);
+      const idx = G.questionsFor(new Date(day + "T12:00:00Z"), subject);
+      assert.deepEqual(idx.map((i) => G.BANK[i].q), texts);
+      assert.ok(idx.every((i) => G.BANK[i].s === subject));
+    }
+  }
+});
+
+test("scheduled questions accept the answers the audit found", () => {
+  const ok = (text, input, expected) => assert.equal(named(q(text), input), expected, `${text}: "${input}"`);
+  ok("Name a country that borders mainland France, in French.", "l'Espagne", "Espagne");
+  ok("Name a country that borders mainland France, in French.", "la Suisse", "Suisse");
+  ok("Name a Spanish definite or indefinite article.", "la", "la");
+  ok("Name a Spanish definite or indefinite article.", "el", "el");
+  ok("Name a blood group (ABO and Rhesus together, like A+).", "O-", "O-");
+  ok("Name a blood group (ABO and Rhesus together, like A+).", "o +ve", "O+");
+  ok("Name a blood group (ABO and Rhesus together, like A+).", "AB negative", "AB-");
+  ok("Name a bone in the human arm, hand, leg or foot.", "sesamoid", "sesamoid bones");
+  ok("Name a stage of the cell cycle or of mitosis.", "mitosis", "M phase");
+  ok("Name a British monarch who reigned at any point since 1900.", "Elizabeth", "Elizabeth II");
+  ok("Name a character in Othello.", "the moor", "Othello");
+  ok("Name a multiple of ten from 20 to 100, in French.", "septante", "septante");
+  ok("Name a Spanish possessive adjective (like mi or nuestro).", "mío", "mío");
+  assert.equal(G.score(q("Name one of the 11 organ systems of the human body."), "skin").tier, 0, "skin is an organ, not a system");
 });
 
 test("every question has a closed, complete-looking answer set", () => {
-  assert.ok(G.BANK.length >= 50, `only ${G.BANK.length} questions`);
+  assert.ok(G.BANK.length >= 130, `only ${G.BANK.length} questions`);
+  for (const subject of G.SUBJECTS) assert.ok(G.BANK.filter((x) => x.s === subject).length >= 6, `${subject} has too few questions`);
   for (const item of G.BANK) {
     for (const ans of item.a) assert.ok([1, 2, 3, 4].includes(ans[1]), `${item.q}: bad tier on ${ans[0]}`);
     assert.ok(item.a.length >= 5, `${item.q} has ${item.a.length} answers`);
@@ -120,20 +162,4 @@ test("no two answers in a question share a match key", () => {
       seen.set(k, i);
     }));
   }
-});
-
-test("picking subjects limits the daily and replay questions to them", () => {
-  const picked = ["Geography", "History"];
-  const day = G.questionsFor(new Date(2026, 11, 4), picked);
-  assert.equal(new Set(day).size, G.PER_DAY);
-  assert.ok(day.every((i) => picked.includes(G.BANK[i].s)));
-  assert.notDeepEqual(G.questionsFor(new Date(2026, 11, 5), picked), day);
-  for (let n = 0; n < 6; n++) {
-    const r = G.randomRound(day, Math.random, picked);
-    assert.equal(new Set(r).size, G.PER_DAY);
-    assert.ok(r.every((i) => picked.includes(G.BANK[i].s)));
-  }
-  assert.equal(G.countFor(picked), G.BANK.filter((q) => picked.includes(q.s)).length);
-  assert.equal(G.countFor(null), G.BANK.length);
-  assert.ok(G.SUBJECTS.length >= 10);
 });

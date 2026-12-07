@@ -15,9 +15,9 @@
       ['digestive system', 1, ['digestive']], ['respiratory system', 2, ['respiratory']], ['circulatory system', 2, ['circulatory', 'cardiovascular system', 'cardiovascular']],
       ['nervous system', 1, ['nervous']], ['skeletal system', 3, ['skeletal']], ['muscular system', 3, ['muscular']], ['reproductive system', 2, ['reproductive']],
       ['excretory system', 4, ['excretory', 'urinary system', 'urinary', 'renal system']], ['endocrine system', 3, ['endocrine', 'hormonal system']],
-      ['immune system', 1, ['immune', 'lymphatic system', 'lymphatic']], ['integumentary system', 4, ['integumentary', 'skin']]] },
+      ['immune system', 1, ['immune', 'lymphatic system', 'lymphatic']], ['integumentary system', 4, ['integumentary']]] },
     { s: 'Biology', q: 'Name an endocrine gland in the human body.', a: [
-      ['pituitary gland', 1, ['pituitary']], ['thyroid gland', 1, ['thyroid']], ['adrenal gland', 1, ['adrenal', 'adrenals']], ['pancreas', 2, ['islets of langerhans']],
+      ['pituitary gland', 1, ['pituitary', 'anterior pituitary', 'posterior pituitary', 'hypophysis']], ['thyroid gland', 1, ['thyroid']], ['adrenal gland', 1, ['adrenal', 'adrenals', 'adrenal cortex', 'adrenal medulla', 'suprarenal gland']], ['pancreas', 2, ['islets of langerhans']],
       ['ovary', 2, ['ovaries']], ['testis', 3, ['testes', 'testicles', 'testicle']], ['hypothalamus', 3], ['pineal gland', 4, ['pineal']], ['parathyroid gland', 3, ['parathyroid']],
       ['thymus', 4, ['thymus gland']], ['placenta', 2]] },
     { s: 'Biology', q: 'Name a nitrogenous base found in DNA or RNA.', a: [
@@ -26,19 +26,19 @@
       ['Animalia', 1, ['animals', 'animal']], ['Plantae', 1, ['plants', 'plant']], ['Fungi', 2, ['fungus']], ['Protista', 3, ['protists', 'protoctista']],
       ['Monera', 4, ['prokaryotae', 'prokaryotes', 'bacteria']]] },
     { s: 'Biology', q: 'Name a bone in the human arm, hand, leg or foot.', a: [
-      ['femur', 1], ['humerus', 1], ['tibia', 1], ['radius', 2], ['ulna', 1], ['fibula', 2], ['patella', 1, ['kneecap']], ['phalanges', 2, ['phalanx']],
-      ['carpals', 4, ['carpal']], ['metacarpals', 4, ['metacarpal']], ['tarsals', 4, ['tarsal']], ['metatarsals', 3, ['metatarsal']],
-      ['calcaneus', 2, ['heel bone']], ['talus', 2], ['navicular', 3], ['cuboid', 3], ['cuneiform', 1, ['medial cuneiform', 'intermediate cuneiform', 'lateral cuneiform']],
-      ['scaphoid', 2], ['lunate', 3], ['triquetrum', 4], ['pisiform', 4], ['trapezium', 3], ['trapezoid', 2], ['capitate', 3], ['hamate', 4]] },
+      ['femur', 1, ['thigh bone']], ['humerus', 1], ['tibia', 1, ['shin bone']], ['radius', 2], ['ulna', 1], ['fibula', 1], ['patella', 1, ['kneecap']], ['phalanges', 2, ['phalanx']],
+      ['carpals', 4, ['carpal']], ['metacarpals', 3, ['metacarpal']], ['tarsals', 4, ['tarsal']], ['metatarsals', 3, ['metatarsal']],
+      ['calcaneus', 2, ['heel bone']], ['talus', 2, ['astragalus', 'ankle bone']], ['navicular', 2], ['cuboid', 3], ['cuneiform', 1, ['medial cuneiform', 'intermediate cuneiform', 'lateral cuneiform']],
+      ['scaphoid', 2], ['lunate', 3], ['triquetrum', 4, ['triquetral']], ['pisiform', 4], ['trapezium', 3], ['trapezoid', 2], ['capitate', 3], ['hamate', 4, ['unciform']], ['sesamoid bones', 4, ['sesamoid']]] },
     // ---------------------------------------------------------------- Chemistry
     { s: 'Chemistry', q: 'Name one of the first 20 elements of the periodic table.', a: [
       ['hydrogen', 1], ['oxygen', 1], ['carbon', 1], ['helium', 3], ['nitrogen', 2], ['sodium', 1], ['lithium', 3], ['neon', 4], ['calcium', 1], ['magnesium', 2],
       ['chlorine', 3], ['potassium', 2], ['fluorine', 4], ['argon', 4], ['sulfur', 2, ['sulphur']], ['aluminium', 3, ['aluminum']], ['silicon', 2], ['phosphorus', 3],
       ['beryllium', 4], ['boron', 4]] },
     { s: 'Chemistry', q: 'Name a noble gas.', a: [
-      ['helium', 1], ['neon', 1], ['argon', 2], ['krypton', 3], ['xenon', 3], ['radon', 2], ['oganesson', 4]] },
+      ['helium', 1], ['neon', 1], ['argon', 2], ['krypton', 3], ['xenon', 3], ['radon', 2], ['oganesson', 4, ['ununoctium']]] },
     { s: 'Chemistry', q: 'Name a halogen.', a: [
-      ['chlorine', 1], ['fluorine', 2], ['bromine', 3], ['iodine', 1], ['astatine', 3], ['tennessine', 4]] },
+      ['chlorine', 1], ['fluorine', 2], ['bromine', 3], ['iodine', 1], ['astatine', 3], ['tennessine', 4, ['ununseptium']]] },
     { s: 'Chemistry', q: 'Name an alkali metal (Group 1).', a: [
       ['sodium', 1], ['potassium', 1], ['lithium', 2], ['rubidium', 3], ['caesium', 3, ['cesium']], ['francium', 4]] },
     { s: 'Chemistry', q: 'Name an alkaline earth metal (Group 2).', a: [
@@ -58,8 +58,8 @@
     { s: 'Physics', q: 'Name one of the seven SI base units.', a: [
       ['metre', 1, ['meter']], ['kilogram', 1], ['second', 1], ['ampere', 2, ['amp']], ['kelvin', 2], ['mole', 3], ['candela', 4]] },
     { s: 'Physics', q: 'Name a region of the electromagnetic spectrum.', a: [
-      ['visible light', 2, ['light', 'visible']], ['X-rays', 4], ['ultraviolet', 1, ['uv']], ['radio waves', 3, ['radio']], ['microwaves', 2],
-      ['infrared', 1, ['ir']], ['gamma rays', 3, ['gamma']]] },
+      ['visible light', 2, ['light', 'visible']], ['X-rays', 4], ['ultraviolet', 1, ['uv', 'ultraviolet light', 'ultraviolet radiation']], ['radio waves', 3, ['radio']], ['microwaves', 2],
+      ['infrared', 1, ['ir', 'infrared light', 'infrared radiation']], ['gamma rays', 3, ['gamma']]] },
     { s: 'Physics', q: 'Name a planet in our solar system.', a: [
       ['Mars', 1], ['Jupiter', 2], ['Earth', 1], ['Saturn', 3], ['Venus', 2], ['Mercury', 2], ['Neptune', 3], ['Uranus', 4]] },
     { s: 'Physics', q: 'Name a fundamental particle in the Standard Model.', a: [
@@ -83,48 +83,48 @@
       ['Dublin', 1], ['Cork', 1], ['Galway', 2], ['Belfast', 1], ['Limerick', 2], ['Waterford', 3], ['Derry', 2, ['londonderry']], ['Kilkenny', 3],
       ['Armagh', 3], ['Newry', 4], ['Lisburn', 4], ['Bangor', 4]] },
     { s: 'Geography', q: 'Name a country in the EU.', a: [
-      ['France', 1], ['Germany', 1], ['Spain', 1], ['Italy', 1], ['Ireland', 1], ['Portugal', 2], ['Belgium', 2], ['Netherlands', 1, ['holland']],
+      ['France', 1], ['Germany', 1], ['Spain', 1], ['Italy', 1], ['Ireland', 1, ['republic of ireland']], ['Portugal', 2], ['Belgium', 2], ['Netherlands', 1, ['holland']],
       ['Poland', 2], ['Greece', 1], ['Austria', 2], ['Sweden', 2], ['Denmark', 2], ['Finland', 3], ['Czechia', 3, ['czech republic']], ['Hungary', 2], ['Romania', 3],
       ['Croatia', 3], ['Luxembourg', 3], ['Bulgaria', 3], ['Slovakia', 4], ['Slovenia', 4], ['Lithuania', 4], ['Latvia', 4], ['Estonia', 4], ['Cyprus', 3], ['Malta', 4]] },
     { s: 'Geography', q: 'Name the capital city of an EU country.', a: [
       ['Paris', 1], ['Berlin', 1], ['Madrid', 2], ['Rome', 1, ['roma']], ['Dublin', 1], ['Lisbon', 3, ['lisboa']], ['Brussels', 1, ['bruxelles']], ['Amsterdam', 1],
-      ['Vienna', 1, ['wien']], ['Athens', 1], ['Copenhagen', 2], ['Stockholm', 2], ['Warsaw', 2, ['warszawa']], ['Prague', 2, ['praha']], ['Budapest', 3],
-      ['Helsinki', 3], ['Luxembourg', 2, ['luxembourg city']], ['Bucharest', 3], ['Zagreb', 3], ['Sofia', 3], ['Valletta', 4], ['Nicosia', 4], ['Bratislava', 4],
+      ['Vienna', 1, ['wien']], ['Athens', 1, ['athina']], ['Copenhagen', 2, ['kobenhavn']], ['Stockholm', 2], ['Warsaw', 2, ['warszawa']], ['Prague', 2, ['praha']], ['Budapest', 3],
+      ['Helsinki', 3], ['Luxembourg', 2, ['luxembourg city']], ['Bucharest', 3, ['bucuresti']], ['Zagreb', 3], ['Sofia', 3], ['Valletta', 4], ['Nicosia', 4], ['Bratislava', 4],
       ['Ljubljana', 4], ['Vilnius', 4], ['Riga', 3], ['Tallinn', 4]] },
     { s: 'Geography', q: 'Name a country that borders Germany.', a: [
       ['France', 1], ['Poland', 1], ['Austria', 2], ['Netherlands', 1, ['holland']], ['Belgium', 3], ['Switzerland', 2], ['Denmark', 3], ['Czechia', 4, ['czech republic']],
       ['Luxembourg', 4]] },
     { s: 'Geography', q: 'Name a country in South America.', a: [
       ['Brazil', 1], ['Argentina', 1], ['Chile', 1], ['Peru', 2], ['Colombia', 2], ['Venezuela', 2], ['Ecuador', 3], ['Bolivia', 3], ['Uruguay', 3], ['Paraguay', 4],
-      ['Guyana', 4], ['Suriname', 4]] },
+      ['Guyana', 4], ['Suriname', 4, ['surinam']]] },
     { s: 'Geography', q: 'Name a continent.', a: [
       ['Europe', 1], ['Asia', 2], ['Africa', 1], ['North America', 3], ['South America', 3], ['Australia', 2, ['oceania', 'australasia']], ['Antarctica', 4]] },
     { s: 'Geography', q: 'Name one of the five oceans.', a: [
       ['Atlantic', 2, ['atlantic ocean']], ['Pacific', 1, ['pacific ocean']], ['Indian', 1, ['indian ocean']], ['Arctic', 3, ['arctic ocean']],
       ['Southern', 4, ['southern ocean', 'antarctic ocean', 'antarctic']]] },
     { s: 'Geography', q: 'Name a country in the G7.', a: [
-      ['USA', 1, ['united states', 'america', 'us']], ['UK', 4, ['united kingdom', 'britain', 'great britain']], ['Germany', 2], ['France', 1], ['Japan', 3],
+      ['USA', 1, ['united states', 'america', 'us', 'united states of america']], ['UK', 4, ['united kingdom', 'britain', 'great britain']], ['Germany', 2], ['France', 1], ['Japan', 3],
       ['Italy', 3], ['Canada', 2]] },
     // ---------------------------------------------------------------- History
     { s: 'History', q: 'Name a signatory of the 1916 Proclamation.', a: [
-      ['Patrick Pearse', 1, ['pearse', 'padraig pearse', 'p h pearse']], ['James Connolly', 1, ['connolly']],
+      ['Patrick Pearse', 1, ['pearse', 'padraig pearse', 'p h pearse', 'padraic pearse', 'patrick henry pearse']], ['James Connolly', 1, ['connolly']],
       ['Thomas Clarke', 2, ['tom clarke', 'clarke']], ['Joseph Plunkett', 3, ['plunkett', 'joseph mary plunkett']],
-      ['Seán Mac Diarmada', 4, ['mac diarmada', 'sean mcdermott', 'mcdermott']], ['Thomas MacDonagh', 2, ['macdonagh']], ['Éamonn Ceannt', 3, ['ceannt']]] },
+      ['Seán Mac Diarmada', 4, ['mac diarmada', 'sean mcdermott', 'mcdermott']], ['Thomas MacDonagh', 2, ['macdonagh', 'tomas macdonagh']], ['Éamonn Ceannt', 3, ['ceannt', 'eamonn kent', 'edward kent']]] },
     { s: 'History', q: 'Name someone who has been Taoiseach.', a: [
       ['Leo Varadkar', 1, ['varadkar']], ['Micheál Martin', 1, ['martin']], ['Enda Kenny', 1, ['kenny']], ['Simon Harris', 1, ['harris']],
-      ['Bertie Ahern', 1, ['ahern']], ['Éamon de Valera', 2, ['de valera', 'dev']], ['Seán Lemass', 3, ['lemass']], ['Jack Lynch', 1, ['lynch']],
-      ['Garret FitzGerald', 2, ['fitzgerald']], ['Charles Haughey', 1, ['haughey']], ['Albert Reynolds', 2, ['reynolds']], ['Brian Cowen', 3, ['cowen']],
+      ['Bertie Ahern', 1, ['ahern']], ['Éamon de Valera', 2, ['de valera', 'dev']], ['Seán Lemass', 3, ['lemass']], ['Jack Lynch', 1, ['lynch', 'john lynch']],
+      ['Garret FitzGerald', 2, ['fitzgerald']], ['Charles Haughey', 1, ['haughey', 'charlie haughey']], ['Albert Reynolds', 2, ['reynolds']], ['Brian Cowen', 3, ['cowen']],
       ['John Bruton', 3, ['bruton']], ['Liam Cosgrave', 4, ['cosgrave']], ['John A. Costello', 4, ['costello', 'john costello']]] },
     { s: 'History', q: 'Name someone who has been President of Ireland.', a: [
-      ['Michael D. Higgins', 1, ['michael d higgins', 'higgins']], ['Mary Robinson', 1, ['robinson']], ['Mary McAleese', 3, ['mcaleese']],
-      ['Catherine Connolly', 2, ['connolly']], ['Éamon de Valera', 2, ['de valera', 'dev']], ['Douglas Hyde', 1, ['hyde']], ['Patrick Hillery', 3, ['hillery', 'paddy hillery']],
+      ['Michael D. Higgins', 1, ['michael d higgins', 'higgins', 'michael higgins']], ['Mary Robinson', 1, ['robinson']], ['Mary McAleese', 3, ['mcaleese']],
+      ['Catherine Connolly', 2, ['connolly']], ['Éamon de Valera', 2, ['de valera', 'dev']], ['Douglas Hyde', 1, ['hyde', 'dubhghlas de hide', 'de hide']], ['Patrick Hillery', 3, ['hillery', 'paddy hillery', 'padraig hillery']],
       ['Erskine Childers', 2, ['erskine h childers', 'childers']], ['Seán T. O\'Kelly', 4, ['sean t okelly', 'okelly']], ['Cearbhall Ó Dálaigh', 4, ['o dalaigh', 'cearbhall o dalaigh']]] },
     { s: 'History', q: 'Name someone who has been President of the United States.', a: [
-      ['Donald Trump', 1, ['trump']], ['Joe Biden', 1, ['biden']], ['Barack Obama', 1, ['obama']], ['Abraham Lincoln', 1, ['lincoln']], ['George Washington', 1, ['washington']],
-      ['John F. Kennedy', 1, ['jfk', 'kennedy', 'john kennedy']], ['George W. Bush', 1, ['bush', 'george bush']], ['Bill Clinton', 1, ['clinton']], ['Ronald Reagan', 1, ['reagan']],
+      ['Donald Trump', 1, ['trump']], ['Joe Biden', 1, ['biden']], ['Barack Obama', 1, ['obama']], ['Abraham Lincoln', 1, ['lincoln', 'abe lincoln']], ['George Washington', 1, ['washington']],
+      ['John F. Kennedy', 1, ['jfk', 'kennedy', 'john kennedy']], ['George W. Bush', 1, ['bush', 'george bush', 'george bush junior', 'bush junior']], ['Bill Clinton', 1, ['clinton', 'william clinton', 'william jefferson clinton']], ['Ronald Reagan', 1, ['reagan']],
       ['Franklin D. Roosevelt', 2, ['fdr', 'franklin roosevelt', 'roosevelt']], ['Richard Nixon', 2, ['nixon']], ['Thomas Jefferson', 1, ['jefferson']],
-      ['Theodore Roosevelt', 1, ['teddy roosevelt']], ['Jimmy Carter', 2, ['carter']], ['Harry Truman', 2, ['truman']], ['Dwight Eisenhower', 3, ['eisenhower', 'ike']],
-      ['Lyndon B. Johnson', 2, ['lbj', 'lyndon johnson', 'johnson']], ['George H. W. Bush', 2, ['bush senior', 'george hw bush']], ['Gerald Ford', 3, ['ford']],
+      ['Theodore Roosevelt', 1, ['teddy roosevelt']], ['Jimmy Carter', 2, ['carter', 'james earl carter']], ['Harry Truman', 2, ['truman']], ['Dwight Eisenhower', 3, ['eisenhower', 'ike']],
+      ['Lyndon B. Johnson', 2, ['lbj', 'lyndon johnson', 'johnson']], ['George H. W. Bush', 2, ['bush senior', 'george hw bush', 'george bush senior']], ['Gerald Ford', 3, ['ford']],
       ['Woodrow Wilson', 1, ['wilson']], ['John Adams', 2, ['adams']], ['James Madison', 1, ['madison']], ['James Monroe', 3, ['monroe']], ['Andrew Jackson', 2, ['jackson']],
       ['Ulysses S. Grant', 2, ['grant', 'ulysses grant']], ['Herbert Hoover', 2, ['hoover']], ['Calvin Coolidge', 3, ['coolidge']], ['William McKinley', 3, ['mckinley']],
       ['John Quincy Adams', 2], ['James K. Polk', 4, ['polk', 'james polk']], ['Andrew Johnson', 3], ['Chester A. Arthur', 4, ['chester arthur', 'arthur']],
@@ -135,21 +135,21 @@
     { s: 'History', q: 'Name one of the six founding members of the EEC (1957).', a: [
       ['France', 1], ['West Germany', 1, ['germany']], ['Italy', 1], ['Belgium', 3], ['Netherlands', 2, ['holland']], ['Luxembourg', 4]] },
     { s: 'History', q: 'Name a permanent member of the UN Security Council.', a: [
-      ['USA', 1, ['united states', 'america', 'us']], ['Russia', 3, ['russian federation', 'soviet union', 'ussr']], ['China', 1], ['UK', 4, ['united kingdom', 'britain', 'great britain']],
+      ['USA', 1, ['united states', 'america', 'us']], ['Russia', 3, ['russian federation', 'soviet union', 'ussr']], ['China', 1, ['peoples republic of china', 'prc']], ['UK', 4, ['united kingdom', 'britain', 'great britain']],
       ['France', 2]] },
     { s: 'History', q: 'Name a Tudor monarch of England.', a: [
-      ['Henry VIII', 1, ['henry the eighth', 'henry 8']], ['Elizabeth I', 1, ['elizabeth the first', 'elizabeth 1', 'elizabeth']], ['Mary I', 3, ['mary the first', 'mary 1', 'bloody mary', 'mary']],
-      ['Henry VII', 2, ['henry the seventh', 'henry 7']], ['Edward VI', 3, ['edward the sixth', 'edward 6']], ['Lady Jane Grey', 4, ['jane grey']]] },
+      ['Henry VIII', 1, ['henry the eighth', 'henry 8', 'henry the 8th']], ['Elizabeth I', 1, ['elizabeth the first', 'elizabeth 1', 'elizabeth', 'queen elizabeth i', 'elizabeth tudor']], ['Mary I', 3, ['mary the first', 'mary 1', 'bloody mary', 'mary', 'mary tudor']],
+      ['Henry VII', 2, ['henry the seventh', 'henry 7', 'henry tudor', 'henry the 7th']], ['Edward VI', 3, ['edward the sixth', 'edward 6', 'edward the 6th']], ['Lady Jane Grey', 4, ['jane grey']]] },
     // ---------------------------------------------------------------- English
     { s: 'English', q: 'Name a play by Shakespeare.', a: [
       ['Macbeth', 1], ['Romeo and Juliet', 1], ['Hamlet', 1], ['King Lear', 1, ['lear']], ['Othello', 1], ['A Midsummer Night\'s Dream', 3, ['midsummer nights dream']],
       ['The Tempest', 1], ['Julius Caesar', 1], ['Twelfth Night', 2], ['The Merchant of Venice', 2], ['Much Ado About Nothing', 3], ['As You Like It', 3],
-      ['The Taming of the Shrew', 3], ['Richard III', 2, ['richard the third']], ['Henry V', 2, ['henry the fifth']], ['Antony and Cleopatra', 3], ['Coriolanus', 2],
-      ['Titus Andronicus', 4], ['The Winter\'s Tale', 3], ['Henry IV', 1, ['henry the fourth', 'henry iv part 1', 'henry iv part 2']],
-      ['Henry VI', 2, ['henry the sixth', 'henry vi part 1', 'henry vi part 2', 'henry vi part 3']], ['Henry VIII', 1, ['henry the eighth']],
-      ['Richard II', 2, ['richard the second']], ['King John', 2], ['Measure for Measure', 3], ['All\'s Well That Ends Well', 4], ['The Comedy of Errors', 4],
+      ['The Taming of the Shrew', 3], ['Richard III', 2, ['richard the third', 'richard 3']], ['Henry V', 2, ['henry the fifth', 'henry 5']], ['Antony and Cleopatra', 3], ['Coriolanus', 2],
+      ['Titus Andronicus', 4], ['The Winter\'s Tale', 3], ['Henry IV', 1, ['henry the fourth', 'henry iv part 1', 'henry iv part 2', 'henry 4']],
+      ['Henry VI', 2, ['henry the sixth', 'henry vi part 1', 'henry vi part 2', 'henry vi part 3', 'henry 6']], ['Henry VIII', 1, ['henry the eighth', 'henry 8']],
+      ['Richard II', 2, ['richard the second', 'richard 2']], ['King John', 2], ['Measure for Measure', 3], ['All\'s Well That Ends Well', 4], ['The Comedy of Errors', 4],
       ['The Two Gentlemen of Verona', 4], ['Love\'s Labour\'s Lost', 4], ['The Merry Wives of Windsor', 4], ['Troilus and Cressida', 3], ['Timon of Athens', 4],
-      ['Pericles', 4], ['Cymbeline', 3], ['The Two Noble Kinsmen', 4], ['Edward III', 2]] },
+      ['Pericles', 4, ['pericles prince of tyre']], ['Cymbeline', 3], ['The Two Noble Kinsmen', 4], ['Edward III', 2]] },
     // ---------------------------------------------------------------- Maths
     { s: 'Maths', q: 'Name a prime number under 100.', a: [
       ['2', 1], ['3', 1], ['5', 1], ['7', 1], ['11', 1], ['13', 1], ['17', 1], ['19', 2], ['23', 2], ['29', 2], ['31', 2], ['37', 2], ['41', 2], ['43', 3], ['47', 3],
@@ -164,7 +164,7 @@
     { s: 'Maths', q: 'Name a Fibonacci number under 1000.', a: [
       ['1', 1], ['2', 1], ['3', 1], ['5', 1], ['8', 2], ['13', 2], ['21', 2], ['34', 3], ['55', 3], ['89', 3], ['144', 3], ['0', 2], ['233', 4], ['377', 4], ['610', 4], ['987', 4]] },
     { s: 'Maths', q: 'Name a regular polygon with 12 or fewer sides.', a: [
-      ['square', 1], ['equilateral triangle', 2, ['triangle']], ['hexagon', 1, ['regular hexagon']], ['pentagon', 1, ['regular pentagon']], ['octagon', 2, ['regular octagon']],
+      ['square', 1, ['regular quadrilateral']], ['equilateral triangle', 2, ['triangle', 'regular triangle']], ['hexagon', 1, ['regular hexagon']], ['pentagon', 1, ['regular pentagon']], ['octagon', 2, ['regular octagon']],
       ['decagon', 3], ['heptagon', 3, ['septagon']], ['nonagon', 4, ['enneagon']], ['dodecagon', 3], ['hendecagon', 4, ['undecagon']]] },
     { s: 'Maths', q: 'Name one of the five Platonic solids.', a: [
       ['cube', 1, ['hexahedron']], ['tetrahedron', 1], ['octahedron', 2], ['dodecahedron', 4], ['icosahedron', 3]] },
@@ -172,33 +172,33 @@
       ['sine', 1, ['sin']], ['cosine', 2, ['cos']], ['tangent', 1, ['tan']], ['secant', 3, ['sec']], ['cosecant', 4, ['cosec', 'csc']], ['cotangent', 3, ['cot']]] },
     // ---------------------------------------------------------------- Home Ec, PE, Art
     { s: 'Home Economics', q: 'Name one of the 14 allergens food businesses must declare.', a: [
-      ['peanuts', 1, ['peanut']], ['milk', 1, ['dairy', 'lactose']], ['eggs', 1, ['egg']], ['gluten', 2, ['cereals containing gluten', 'wheat']], ['tree nuts', 1, ['nuts']],
-      ['fish', 3], ['shellfish', 2, ['crustaceans', 'crustacean']], ['soya', 3, ['soy', 'soybeans']], ['sesame', 3, ['sesame seeds']], ['molluscs', 2, ['mollusc']],
-      ['mustard', 4], ['celery', 4], ['sulphites', 3, ['sulfites', 'sulphur dioxide', 'sulfur dioxide']], ['lupin', 4]] },
+      ['peanuts', 1, ['peanut']], ['milk', 1, ['dairy']], ['eggs', 1, ['egg']], ['gluten', 2, ['cereals containing gluten', 'wheat', 'rye', 'barley', 'oats', 'spelt']], ['tree nuts', 1, ['nuts', 'almonds', 'hazelnuts', 'walnuts', 'cashews', 'pecans', 'brazil nuts', 'pistachios', 'macadamia nuts']],
+      ['fish', 3], ['shellfish', 2, ['crustaceans', 'crustacean']], ['soya', 3, ['soy', 'soybeans', 'soya beans', 'soybean']], ['sesame', 3, ['sesame seeds']], ['molluscs', 2, ['mollusc']],
+      ['mustard', 4], ['celery', 4, ['celeriac']], ['sulphites', 3, ['sulfites', 'sulphur dioxide', 'sulfur dioxide']], ['lupin', 4, ['lupine']]] },
     { s: 'Home Economics', q: 'Name one of the 13 vitamins.', a: [
-      ['vitamin C', 1, ['c', 'ascorbic acid']], ['vitamin D', 1, ['d']], ['vitamin A', 1, ['a', 'retinol']], ['vitamin B12', 3, ['b12', 'cobalamin']],
-      ['vitamin E', 2, ['e']], ['vitamin K', 2, ['k']], ['folate', 1, ['folic acid', 'vitamin b9', 'b9']], ['thiamine', 3, ['vitamin b1', 'b1', 'thiamin']],
-      ['riboflavin', 4, ['vitamin b2', 'b2']], ['niacin', 3, ['vitamin b3', 'b3']], ['vitamin B6', 4, ['b6', 'pyridoxine']], ['biotin', 2, ['vitamin b7', 'b7']],
+      ['vitamin C', 1, ['c', 'ascorbic acid']], ['vitamin D', 1, ['d', 'calciferol', 'cholecalciferol', 'ergocalciferol']], ['vitamin A', 1, ['a', 'retinol']], ['vitamin B12', 3, ['b12', 'cobalamin', 'cyanocobalamin']],
+      ['vitamin E', 2, ['e', 'tocopherol']], ['vitamin K', 2, ['k', 'phylloquinone', 'menaquinone']], ['folate', 1, ['folic acid', 'vitamin b9', 'b9', 'folacin']], ['thiamine', 3, ['vitamin b1', 'b1', 'thiamin']],
+      ['riboflavin', 4, ['vitamin b2', 'b2']], ['niacin', 3, ['vitamin b3', 'b3', 'nicotinic acid', 'nicotinamide']], ['vitamin B6', 4, ['b6', 'pyridoxine']], ['biotin', 2, ['vitamin b7', 'b7', 'vitamin h']],
       ['pantothenic acid', 4, ['vitamin b5', 'b5']]] },
     { s: 'PE', q: 'Name one of the 11 components of fitness.', a: [
       ['speed', 1], ['strength', 1, ['muscular strength']], ['flexibility', 1], ['agility', 2], ['balance', 2], ['power', 2], ['coordination', 2, ['co-ordination']],
-      ['cardiovascular endurance', 2, ['aerobic endurance', 'cardiorespiratory endurance', 'stamina', 'endurance']], ['muscular endurance', 3], ['reaction time', 3],
+      ['cardiovascular endurance', 2, ['aerobic endurance', 'cardiorespiratory endurance', 'stamina', 'endurance', 'cardiovascular fitness', 'cardiorespiratory fitness', 'aerobic fitness']], ['muscular endurance', 3], ['reaction time', 3],
       ['body composition', 4]] },
     { s: 'Art', q: 'Name a colour on the 12-part colour wheel.', a: [
-      ['red', 1], ['blue', 1], ['yellow', 2], ['green', 1], ['orange', 2], ['purple', 2, ['violet']], ['red-orange', 3, ['vermilion']], ['yellow-orange', 4, ['amber']],
-      ['yellow-green', 3, ['chartreuse', 'lime']], ['blue-green', 3, ['teal', 'turquoise']], ['blue-violet', 4, ['blue-purple', 'indigo']], ['red-violet', 4, ['red-purple', 'magenta']]] },
+      ['red', 1], ['blue', 1], ['yellow', 2], ['green', 1], ['orange', 2], ['purple', 2, ['violet']], ['red-orange', 3, ['vermilion', 'orange-red']], ['yellow-orange', 4, ['amber', 'orange-yellow']],
+      ['yellow-green', 3, ['chartreuse', 'lime', 'green-yellow']], ['blue-green', 3, ['teal', 'turquoise', 'green-blue']], ['blue-violet', 4, ['blue-purple', 'indigo', 'violet-blue', 'purple-blue']], ['red-violet', 4, ['red-purple', 'magenta', 'violet-red', 'purple-red']]] },
     // ---------------------------------------------------------------- PE (more)
     { s: 'PE', q: 'Name a sport (or discipline) at the Paris 2024 Olympics.', a: [
       ['athletics', 2, ['track and field', 'running', 'sprinting']], ['swimming', 1], ['football', 1, ['soccer']], ['boxing', 1], ['basketball', 1], ['tennis', 1],
       ['gymnastics', 2, ['artistic gymnastics']], ['rugby sevens', 4, ['rugby', 'rugby 7s']], ['hockey', 1, ['field hockey']], ['rowing', 2], ['cycling', 1, ['road cycling', 'track cycling']],
       ['diving', 1], ['volleyball', 2], ['beach volleyball', 3], ['golf', 1], ['sailing', 1], ['judo', 2], ['badminton', 2], ['table tennis', 3, ['ping pong']],
       ['fencing', 3], ['archery', 2], ['equestrian', 2, ['horse riding', 'showjumping', 'dressage', 'eventing']], ['canoeing', 2, ['canoe sprint', 'kayaking', 'kayak']],
-      ['canoe slalom', 4], ['handball', 4], ['shooting', 3], ['weightlifting', 3], ['wrestling', 1], ['taekwondo', 3], ['triathlon', 3], ['water polo', 3],
+      ['canoe slalom', 4, ['kayak slalom']], ['handball', 4], ['shooting', 3], ['weightlifting', 3], ['wrestling', 1], ['taekwondo', 3], ['triathlon', 3], ['water polo', 3],
       ['skateboarding', 3], ['surfing', 2], ['sport climbing', 4, ['climbing']], ['BMX', 3, ['bmx racing', 'bmx freestyle']], ['mountain biking', 3, ['mountain bike']],
       ['trampoline', 3, ['trampolining']], ['rhythmic gymnastics', 4], ['breaking', 4, ['breakdancing', 'breakdance']], ['modern pentathlon', 4, ['pentathlon']],
-      ['artistic swimming', 4, ['synchronised swimming', 'synchronized swimming']], ['marathon swimming', 4, ['open water swimming']], ['3x3 basketball', 4, ['3 on 3 basketball']]] },
+      ['artistic swimming', 4, ['synchronised swimming', 'synchronized swimming']], ['marathon swimming', 4, ['open water swimming']], ['3x3 basketball', 4, ['3 on 3 basketball', '3x3']]] },
     { s: 'PE', q: 'Name a sport played under the GAA or its sister associations.', a: [
-      ['Gaelic football', 1, ['football', 'gaa football']], ['hurling', 1], ['camogie', 2], ['ladies\' football', 2, ['ladies gaelic football']], ['handball', 3, ['gaelic handball']],
+      ['Gaelic football', 1, ['football', 'gaa football']], ['hurling', 1], ['camogie', 2], ['ladies\' football', 2, ['ladies gaelic football', 'womens gaelic football', 'womens football']], ['handball', 3, ['gaelic handball']],
       ['rounders', 4, ['gaelic rounders']]] },
     { s: 'PE', q: 'Name a county that has won the All-Ireland Senior Football Championship.', a: [
       ['Kerry', 1], ['Dublin', 1], ['Tyrone', 2], ['Mayo', 2], ['Galway', 2], ['Donegal', 2], ['Armagh', 2], ['Cork', 2], ['Meath', 2], ['Down', 3], ['Offaly', 3],
@@ -215,13 +215,13 @@
       ['flexion', 1], ['extension', 1], ['abduction', 2], ['adduction', 2], ['rotation', 2, ['medial rotation', 'lateral rotation', 'internal rotation', 'external rotation']],
       ['circumduction', 3], ['hyperextension', 3], ['pronation', 3], ['supination', 3], ['dorsiflexion', 3, ['dorsi flexion']], ['plantar flexion', 3, ['plantarflexion']],
       ['inversion', 4], ['eversion', 4], ['lateral flexion', 4], ['elevation', 4], ['depression', 4], ['protraction', 4], ['retraction', 4], ['opposition', 4],
-      ['horizontal abduction', 4], ['horizontal adduction', 4]] },
+      ['horizontal abduction', 4], ['horizontal adduction', 4], ['horizontal flexion', 4], ['horizontal extension', 4], ['radial deviation', 4], ['ulnar deviation', 4]] },
     { s: 'PE', q: 'Name a type of muscle contraction.', a: [
-      ['isotonic', 3], ['isometric', 1], ['concentric', 2], ['eccentric', 1], ['isokinetic', 4]] },
+      ['isotonic', 3, ['isotonic contraction']], ['isometric', 1, ['isometric contraction']], ['concentric', 2, ['concentric contraction']], ['eccentric', 1, ['eccentric contraction']], ['isokinetic', 4, ['isokinetic contraction']]] },
     { s: 'PE', q: 'Name a city that has hosted the Summer Olympics.', a: [
       ['London', 1], ['Paris', 1], ['Tokyo', 2], ['Beijing', 1], ['Los Angeles', 2, ['la']], ['Athens', 2], ['Sydney', 1], ['Rio de Janeiro', 4, ['rio']],
-      ['Barcelona', 3], ['Atlanta', 2], ['Moscow', 2], ['Seoul', 1], ['Berlin', 1], ['Rome', 3], ['Mexico City', 3], ['Munich', 1], ['Montreal', 3],
-      ['Amsterdam', 4], ['Stockholm', 4], ['Helsinki', 3], ['Melbourne', 3], ['Antwerp', 4], ['St Louis', 4, ['saint louis']]] },
+      ['Barcelona', 3], ['Atlanta', 2], ['Moscow', 2], ['Seoul', 1], ['Berlin', 1], ['Rome', 3, ['roma']], ['Mexico City', 3], ['Munich', 1, ['munchen']], ['Montreal', 3],
+      ['Amsterdam', 4], ['Stockholm', 4], ['Helsinki', 3], ['Melbourne', 3], ['Antwerp', 4, ['antwerpen']], ['St Louis', 4, ['saint louis']]] },
     { s: 'PE', q: 'Name a country that has won the men\'s FIFA World Cup.', a: [
       ['Brazil', 1], ['Argentina', 1], ['Germany', 1, ['west germany']], ['France', 1], ['Italy', 2], ['Spain', 2], ['England', 3], ['Uruguay', 4]] },
     { s: 'PE', q: 'Name a team in the men\'s Six Nations rugby championship.', a: [
@@ -229,26 +229,26 @@
     // ---------------------------------------------------------------- Biology (more)
     { s: 'Biology', q: 'Name one of the four chambers or four valves of the human heart.', a: [
       ['left ventricle', 1], ['right ventricle', 2], ['left atrium', 3, ['left auricle']], ['right atrium', 2, ['right auricle']],
-      ['tricuspid valve', 3, ['tricuspid']], ['bicuspid valve', 4, ['mitral valve', 'bicuspid', 'mitral']], ['aortic valve', 1, ['aortic semilunar valve']],
+      ['tricuspid valve', 3, ['tricuspid', 'right atrioventricular valve', 'right av valve']], ['bicuspid valve', 4, ['mitral valve', 'bicuspid', 'mitral', 'left atrioventricular valve', 'left av valve']], ['aortic valve', 1, ['aortic semilunar valve']],
       ['pulmonary valve', 4, ['pulmonary semilunar valve', 'pulmonic valve']]] },
     { s: 'Biology', q: 'Name a stage of the cell cycle or of mitosis.', a: [
-      ['prophase', 2], ['metaphase', 1], ['anaphase', 2], ['telophase', 3], ['interphase', 1], ['cytokinesis', 2], ['prometaphase', 3],
-      ['G1 phase', 3, ['g1', 'gap 1']], ['S phase', 1, ['synthesis phase']], ['G2 phase', 4, ['g2', 'gap 2']], ['G0 phase', 4, ['g0']]] },
+      ['prophase', 2], ['metaphase', 1], ['anaphase', 2], ['telophase', 3], ['interphase', 1], ['cytokinesis', 2], ['prometaphase', 4],
+      ['G1 phase', 3, ['g1', 'gap 1', 'gap 1 phase']], ['S phase', 1, ['synthesis phase']], ['G2 phase', 4, ['g2', 'gap 2', 'gap 2 phase']], ['G0 phase', 4, ['g0', 'gap 0 phase']], ['M phase', 3, ['mitosis', 'mitotic phase']]] },
     { s: 'Biology', q: 'Name a component of blood (including the types of white blood cell).', a: [
-      ['plasma', 1], ['red blood cells', 2, ['erythrocytes', 'red cells', 'rbc']], ['white blood cells', 3, ['leucocytes', 'leukocytes', 'white cells', 'wbc']],
-      ['platelets', 1, ['thrombocytes']], ['lymphocytes', 1], ['phagocytes', 4], ['neutrophils', 2], ['monocytes', 3], ['eosinophils', 3], ['basophils', 4]] },
+      ['plasma', 1], ['red blood cells', 2, ['erythrocytes', 'red cells', 'rbc', 'red blood corpuscles', 'red corpuscles']], ['white blood cells', 3, ['leucocytes', 'leukocytes', 'white cells', 'wbc', 'white blood corpuscles', 'white corpuscles']],
+      ['platelets', 1, ['thrombocytes']], ['lymphocytes', 1, ['t cells', 'b cells', 't lymphocytes', 'b lymphocytes']], ['phagocytes', 3], ['neutrophils', 2], ['monocytes', 2], ['eosinophils', 3], ['basophils', 4], ['granulocytes', 4], ['agranulocytes', 4]] },
     { s: 'Biology', q: 'Name a hormone released by the pituitary gland.', a: [
-      ['growth hormone', 1, ['gh', 'somatotropin']], ['FSH', 3, ['follicle stimulating hormone']], ['LH', 1, ['luteinising hormone', 'luteinizing hormone']],
-      ['ADH', 3, ['antidiuretic hormone', 'vasopressin']], ['TSH', 2, ['thyroid stimulating hormone', 'thyrotropin']], ['prolactin', 3], ['oxytocin', 1],
-      ['ACTH', 2, ['adrenocorticotropic hormone', 'corticotropin']], ['MSH', 4, ['melanocyte stimulating hormone']], ['beta-endorphin', 4, ['endorphin', 'endorphins', 'beta endorphin']]] },
+      ['growth hormone', 1, ['gh', 'somatotropin', 'hgh', 'human growth hormone', 'somatotrophin']], ['FSH', 3, ['follicle stimulating hormone']], ['LH', 1, ['luteinising hormone', 'luteinizing hormone', 'icsh', 'interstitial cell stimulating hormone']],
+      ['ADH', 3, ['antidiuretic hormone', 'vasopressin', 'arginine vasopressin']], ['TSH', 2, ['thyroid stimulating hormone', 'thyrotropin', 'thyrotrophin']], ['prolactin', 3], ['oxytocin', 1],
+      ['ACTH', 2, ['adrenocorticotropic hormone', 'corticotropin', 'corticotrophin', 'adrenocorticotrophic hormone']], ['MSH', 4, ['melanocyte stimulating hormone']], ['beta-endorphin', 4, ['endorphin', 'endorphins', 'beta endorphin']]] },
     // ---------------------------------------------------------------- Physics (more)
     { s: 'Physics', q: 'Name a type of radioactive decay.', a: [
-      ['alpha decay', 1, ['alpha', 'alpha emission']], ['beta decay', 1, ['beta', 'beta minus', 'beta emission']], ['gamma decay', 1, ['gamma', 'gamma emission']],
-      ['positron emission', 3, ['beta plus', 'beta plus decay']], ['electron capture', 3, ['k capture']], ['neutron emission', 3], ['proton emission', 4],
-      ['spontaneous fission', 4], ['cluster decay', 4], ['internal conversion', 4]] },
+      ['alpha decay', 1, ['alpha', 'alpha emission', 'alpha radiation', 'alpha particle emission']], ['beta decay', 1, ['beta', 'beta minus', 'beta emission', 'beta minus decay', 'beta radiation']], ['gamma decay', 1, ['gamma', 'gamma emission', 'gamma radiation']],
+      ['positron emission', 3, ['beta plus', 'beta plus decay', 'positron decay']], ['electron capture', 3, ['k capture']], ['neutron emission', 3], ['proton emission', 4],
+      ['spontaneous fission', 4], ['cluster decay', 4], ['internal conversion', 4], ['double beta decay', 4]] },
     { s: 'Physics', q: 'Name one of the 22 SI derived units with a special name.', a: [
       ['newton', 1], ['joule', 1], ['watt', 1], ['volt', 1], ['hertz', 2], ['pascal', 2], ['ohm', 2], ['coulomb', 2], ['tesla', 3], ['farad', 3], ['weber', 3], ['henry', 3],
-      ['becquerel', 3], ['degree Celsius', 3, ['celsius', 'degrees celsius']], ['radian', 3], ['siemens', 4], ['lumen', 4], ['lux', 4], ['gray', 4], ['sievert', 4],
+      ['becquerel', 3], ['degree Celsius', 3, ['celsius', 'degrees celsius', '°C']], ['radian', 3], ['siemens', 4], ['lumen', 4], ['lux', 4], ['gray', 4], ['sievert', 4],
       ['steradian', 4], ['katal', 4]] },
     { s: 'Physics', q: 'Name an SI prefix (like kilo- or milli-).', a: [
       ['kilo', 1], ['milli', 1], ['centi', 1], ['mega', 1], ['micro', 1], ['nano', 2], ['giga', 2], ['deci', 2], ['tera', 2], ['pico', 3], ['hecto', 3], ['deca', 3, ['deka']],
@@ -262,11 +262,11 @@
       ['Poland', 1], ['Hungary', 1], ['Czechia', 2, ['czech republic']], ['Lithuania', 2], ['Latvia', 4], ['Estonia', 3], ['Slovakia', 4], ['Slovenia', 3],
       ['Malta', 3], ['Cyprus', 1]] },
     { s: 'History', q: 'Name a British monarch who reigned at any point since 1900.', a: [
-      ['Elizabeth II', 1, ['elizabeth the second', 'queen elizabeth ii', 'queen elizabeth']], ['Charles III', 1, ['charles the third', 'king charles iii', 'king charles']],
-      ['George VI', 2, ['george the sixth']], ['Victoria', 2, ['queen victoria']], ['George V', 3, ['george the fifth']], ['Edward VIII', 3, ['edward the eighth']],
-      ['Edward VII', 4, ['edward the seventh']]] },
+      ['Elizabeth II', 1, ['elizabeth the second', 'queen elizabeth ii', 'queen elizabeth', 'elizabeth', 'elizabeth 2']], ['Charles III', 1, ['charles the third', 'king charles iii', 'king charles', 'charles', 'charles 3']],
+      ['George VI', 2, ['george the sixth', 'george 6']], ['Victoria', 2, ['queen victoria']], ['George V', 3, ['george the fifth', 'george 5']], ['Edward VIII', 3, ['edward the eighth', 'edward 8']],
+      ['Edward VII', 4, ['edward the seventh', 'edward 7']]] },
     { s: 'History', q: 'Name a country in the Triple Entente or the Triple Alliance before World War I.', a: [
-      ['Germany', 1], ['Britain', 2, ['uk', 'united kingdom', 'great britain', 'england']], ['France', 1], ['Russia', 3], ['Austria-Hungary', 4, ['austria hungary', 'austria']],
+      ['Germany', 1, ['german empire']], ['Britain', 2, ['uk', 'united kingdom', 'great britain', 'england']], ['France', 1], ['Russia', 3, ['russian empire']], ['Austria-Hungary', 4, ['austria hungary', 'austria', 'austro-hungarian empire', 'austro-hungary']],
       ['Italy', 3]] },
     { s: 'History', q: 'Name someone who has been First Minister of Northern Ireland.', a: [
       ['Arlene Foster', 1, ['foster']], ['Michelle O\'Neill', 1, ['oneill', 'michelle oneill']], ['Ian Paisley', 1, ['paisley']], ['David Trimble', 2, ['trimble']],
@@ -280,52 +280,52 @@
       ['56', 1], ['63', 2], ['70', 1], ['77', 2], ['84', 3], ['91', 4], ['98', 3]] },
     // ---------------------------------------------------------------- English (more)
     { s: 'English', q: 'Name a character in Macbeth.', a: [
-      ['Macbeth', 1], ['Lady Macbeth', 1], ['Banquo', 1], ['Duncan', 1, ['king duncan']], ['Macduff', 2], ['the witches', 2, ['witches', 'weird sisters', 'three witches']],
-      ['Malcolm', 2], ['Fleance', 2], ['Donalbain', 3], ['Lady Macduff', 3], ['Ross', 3], ['Lennox', 3], ['Hecate', 3], ['the Porter', 3, ['porter']], ['Siward', 4],
+      ['Macbeth', 1], ['Lady Macbeth', 1], ['Banquo', 1, ['banquos ghost', 'ghost of banquo']], ['Duncan', 1, ['king duncan']], ['Macduff', 2], ['the witches', 2, ['witches', 'weird sisters', 'three witches', 'first witch', 'second witch', 'third witch', 'witch']],
+      ['Malcolm', 2], ['Fleance', 2], ['Donalbain', 3], ['Lady Macduff', 3], ['Ross', 3], ['Lennox', 3], ['Hecate', 3], ['the Porter', 3, ['porter']], ['Siward', 4, ['old siward']],
       ['Young Siward', 4], ['Seyton', 4], ['Angus', 4], ['Menteith', 4], ['Caithness', 4], ['Macduff\'s son', 4, ['young macduff']], ['the Doctor', 4, ['doctor']],
-      ['the Gentlewoman', 4, ['gentlewoman']], ['the murderers', 4, ['murderers', 'murderer']], ['the Old Man', 4, ['old man']], ['the Captain', 4, ['captain', 'sergeant', 'bloody sergeant']], ['the Apparitions', 4, ['apparitions', 'apparition']]] },
+      ['the Gentlewoman', 4, ['gentlewoman']], ['the murderers', 4, ['murderers', 'murderer']], ['the Old Man', 4, ['old man']], ['the Captain', 4, ['captain', 'sergeant', 'bloody sergeant']], ['the Apparitions', 4, ['apparitions', 'apparition']], ['the Messenger', 4, ['messenger']], ['the Servants', 4, ['servant']]] },
     { s: 'English', q: 'Name a character in Hamlet.', a: [
-      ['Hamlet', 1, ['prince hamlet']], ['Ophelia', 1], ['Claudius', 1], ['Gertrude', 1], ['Polonius', 2], ['Laertes', 2], ['Horatio', 2], ['the Ghost', 2, ['ghost', 'king hamlet', 'old hamlet']],
+      ['Hamlet', 1, ['prince hamlet']], ['Ophelia', 1], ['Claudius', 1, ['king claudius']], ['Gertrude', 1, ['queen gertrude']], ['Polonius', 2], ['Laertes', 2], ['Horatio', 2], ['the Ghost', 2, ['ghost', 'king hamlet', 'old hamlet']],
       ['Rosencrantz', 3], ['Guildenstern', 3], ['Fortinbras', 3], ['Yorick', 3], ['Osric', 4], ['Marcellus', 4], ['Bernardo', 4, ['barnardo']], ['Francisco', 4],
-      ['Reynaldo', 4], ['Voltemand', 4, ['voltimand']], ['Cornelius', 4], ['the Gravediggers', 4, ['gravedigger', 'gravediggers']], ['the Player King', 4, ['player king', 'players']], ['the Player Queen', 4, ['player queen']], ['Lucianus', 4]] },
+      ['Reynaldo', 4], ['Voltemand', 4, ['voltimand']], ['Cornelius', 4], ['the Gravediggers', 4, ['gravedigger', 'gravediggers', 'first gravedigger', 'second gravedigger', 'clown']], ['the Player King', 4, ['player king', 'players']], ['the Player Queen', 4, ['player queen']], ['Lucianus', 4], ['the Priest', 4, ['priest', 'doctor of divinity']], ['the Sailors', 4, ['sailor']], ['the Messenger', 4, ['messenger']], ['the Norwegian Captain', 4, ['captain']], ['the English Ambassadors', 4, ['ambassador', 'english ambassador']]] },
     { s: 'English', q: 'Name a novel by Jane Austen.', a: [
       ['Pride and Prejudice', 1], ['Emma', 1], ['Sense and Sensibility', 1], ['Persuasion', 2], ['Mansfield Park', 3], ['Northanger Abbey', 3],
       ['Lady Susan', 4], ['Sanditon', 4], ['The Watsons', 4]] },
     { s: 'English', q: 'Name a novel or Christmas book by Charles Dickens.', a: [
       ['Oliver Twist', 1], ['A Christmas Carol', 1], ['Great Expectations', 1], ['A Tale of Two Cities', 2], ['David Copperfield', 1], ['Bleak House', 1],
-      ['Hard Times', 2], ['Little Dorrit', 2], ['Nicholas Nickleby', 2], ['The Pickwick Papers', 2, ['pickwick papers']], ['The Old Curiosity Shop', 3],
+      ['Hard Times', 2], ['Little Dorrit', 2], ['Nicholas Nickleby', 2], ['The Pickwick Papers', 2, ['pickwick papers', 'posthumous papers of the pickwick club']], ['The Old Curiosity Shop', 3],
       ['Our Mutual Friend', 2], ['Dombey and Son', 3], ['Martin Chuzzlewit', 3], ['Barnaby Rudge', 3], ['The Mystery of Edwin Drood', 4, ['edwin drood']],
       ['The Chimes', 4], ['The Cricket on the Hearth', 4], ['The Battle of Life', 3], ['The Haunted Man', 4, ['the haunted man and the ghosts bargain']], ['No Thoroughfare', 4]] },
     // ---------------------------------------------------------------- Home Economics (more)
     { s: 'Home Economics', q: 'Name one of the main nutrient groups in food.', a: [
-      ['protein', 1], ['carbohydrate', 1, ['carbs', 'carbohydrates']], ['fat', 1, ['lipids', 'fats']], ['vitamins', 2, ['vitamin']], ['minerals', 2, ['mineral']],
-      ['water', 3], ['fibre', 3, ['fiber', 'dietary fibre', 'nsp']]] },
+      ['protein', 1], ['carbohydrate', 1, ['carbs', 'carbohydrates']], ['fat', 1, ['lipids', 'fats', 'lipid']], ['vitamins', 2, ['vitamin']], ['minerals', 2, ['mineral']],
+      ['water', 3], ['fibre', 3, ['fiber', 'dietary fibre', 'nsp', 'roughage']]] },
     { s: 'Home Economics', q: 'Name a shelf of the Irish food pyramid.', a: [
-      ['fruit and vegetables', 1, ['vegetables salad and fruit', 'fruit', 'vegetables', 'fruit and veg']],
-      ['wholemeal cereals, breads, potatoes, pasta and rice', 1, ['cereals', 'bread', 'breads', 'potatoes', 'carbohydrates', 'wholemeal cereals']],
-      ['milk, yogurt and cheese', 2, ['dairy', 'milk', 'cheese', 'yoghurt', 'yogurt']],
-      ['meat, poultry, fish, eggs, beans and nuts', 2, ['meat', 'protein', 'fish', 'eggs', 'meat fish and eggs']],
-      ['fats, spreads and oils', 3, ['fats', 'oils', 'spreads']], ['foods high in fat, sugar and salt', 3, ['treats', 'top shelf', 'sweets', 'high fat sugar and salt']]] },
+      ['fruit and vegetables', 1, ['vegetables salad and fruit', 'fruit', 'vegetables', 'fruit and veg', 'fruit vegetables and salad']],
+      ['wholemeal cereals, breads, potatoes, pasta and rice', 1, ['cereals', 'bread', 'breads', 'potatoes', 'carbohydrates', 'wholemeal cereals', 'cereals and breads', 'wholemeal cereals and breads', 'starchy foods']],
+      ['milk, yogurt and cheese', 2, ['dairy', 'milk', 'cheese', 'yoghurt', 'yogurt', 'milk and dairy', 'dairy foods']],
+      ['meat, poultry, fish, eggs, beans and nuts', 2, ['meat', 'protein', 'fish', 'eggs', 'meat fish and eggs', 'meat fish and poultry']],
+      ['fats, spreads and oils', 3, ['fats', 'oils', 'spreads', 'fats and oils', 'oils and spreads']], ['foods high in fat, sugar and salt', 3, ['treats', 'top shelf', 'sweets', 'high fat sugar and salt', 'foods and drinks high in fat sugar and salt', 'high in fat sugar and salt', 'junk food']]] },
     { s: 'Home Economics', q: 'Name one of the nine essential amino acids.', a: [
       ['lysine', 1], ['leucine', 2], ['tryptophan', 1], ['valine', 4], ['methionine', 1], ['phenylalanine', 2], ['isoleucine', 4], ['threonine', 3], ['histidine', 3]] },
     // ---------------------------------------------------------------- Art (more)
     { s: 'Art', q: 'Name one of the seven elements of art.', a: [
       ['colour', 1, ['color']], ['line', 1], ['shape', 1], ['texture', 2], ['form', 2], ['space', 3], ['value', 4, ['tone']]] },
     { s: 'Art', q: 'Name one of the Seven Wonders of the Ancient World.', a: [
-      ['Great Pyramid of Giza', 2, ['pyramids', 'pyramid of giza', 'great pyramid', 'pyramids of giza']], ['Hanging Gardens of Babylon', 1, ['hanging gardens']],
-      ['Colossus of Rhodes', 1, ['colossus']], ['Lighthouse of Alexandria', 4, ['pharos of alexandria', 'pharos']], ['Statue of Zeus at Olympia', 3, ['statue of zeus']],
-      ['Temple of Artemis at Ephesus', 2, ['temple of artemis']], ['Mausoleum at Halicarnassus', 3, ['mausoleum of halicarnassus', 'mausoleum']]] },
+      ['Great Pyramid of Giza', 2, ['pyramids', 'pyramid of giza', 'great pyramid', 'pyramids of giza', 'pyramid of khufu', 'great pyramid of khufu']], ['Hanging Gardens of Babylon', 1, ['hanging gardens']],
+      ['Colossus of Rhodes', 1, ['colossus']], ['Lighthouse of Alexandria', 4, ['pharos of alexandria', 'pharos', 'pharos lighthouse', 'lighthouse of pharos']], ['Statue of Zeus at Olympia', 3, ['statue of zeus']],
+      ['Temple of Artemis at Ephesus', 2, ['temple of artemis', 'temple of diana']], ['Mausoleum at Halicarnassus', 3, ['mausoleum of halicarnassus', 'mausoleum', 'mausoleum of mausolus']]] },
     // ---------------------------------------------------------------- French (more)
     { s: 'French', q: 'Name a multiple of ten from 20 to 100, in French.', a: [
-      ['vingt', 1], ['trente', 1], ['cent', 1], ['quarante', 3], ['cinquante', 2], ['soixante', 2], ['soixante-dix', 3], ['quatre-vingts', 4, ['quatre-vingt']],
-      ['quatre-vingt-dix', 4]] },
+      ['vingt', 1], ['trente', 1], ['cent', 1], ['quarante', 2], ['cinquante', 2], ['soixante', 2], ['soixante-dix', 3], ['quatre-vingts', 4, ['quatre-vingt']],
+      ['quatre-vingt-dix', 4], ['septante', 3], ['huitante', 4, ['octante']], ['nonante', 3]] },
     { s: 'French', q: 'Name a country that borders mainland France, in French.', a: [
       ['Espagne', 2, ['spain']], ['Allemagne', 1, ['germany']], ['Italie', 1, ['italy']], ['Belgique', 3, ['belgium']], ['Suisse', 2, ['switzerland']],
       ['Luxembourg', 3], ['Andorre', 4, ['andorra']], ['Monaco', 4]] },
     { s: 'French', q: 'Name one of the 13 regions of metropolitan France.', a: [
-      ['Île-de-France', 1, ['ile de france']], ['Bretagne', 1, ['brittany']], ['Normandie', 1, ['normandy']], ['Provence-Alpes-Côte d\'Azur', 1, ['provence', 'paca', 'cote dazur']],
+      ['Île-de-France', 1, ['ile de france']], ['Bretagne', 1, ['brittany']], ['Normandie', 1, ['normandy']], ['Provence-Alpes-Côte d\'Azur', 1, ['provence', 'paca']],
       ['Corse', 2, ['corsica']], ['Occitanie', 2], ['Nouvelle-Aquitaine', 2, ['aquitaine']], ['Auvergne-Rhône-Alpes', 2, ['auvergne rhone alpes', 'rhone alpes', 'auvergne']],
-      ['Grand Est', 3], ['Hauts-de-France', 3], ['Pays de la Loire', 3], ['Centre-Val de Loire', 3, ['centre val de loire']], ['Bourgogne-Franche-Comté', 4, ['bourgogne franche comte', 'burgundy']]] },
+      ['Grand Est', 3], ['Hauts-de-France', 3], ['Pays de la Loire', 3, ['pays de loire']], ['Centre-Val de Loire', 3, ['centre val de loire', 'centre']], ['Bourgogne-Franche-Comté', 4, ['bourgogne franche comte', 'burgundy']]] },
     { s: 'French', q: 'Name a French subject pronoun.', a: [
       ['je', 1], ['tu', 4], ['il', 1], ['elle', 1], ['nous', 2], ['vous', 3], ['ils', 3], ['elles', 4], ['on', 2]] },
     // ---------------------------------------------------------------- Irish (more)
@@ -345,15 +345,99 @@
       ['é', 2, ['e']], ['í', 2, ['i']], ['iad', 2], ['thú', 3, ['thu']], ['thusa', 4], ['eisean', 4], ['ise', 4], ['iadsan', 4]] },
     // ---------------------------------------------------------------- Spanish (more)
     { s: 'Spanish', q: 'Name a number from 1 to 15 in Spanish.', a: [
-      ['uno', 1], ['dos', 1], ['tres', 1], ['cuatro', 1], ['cinco', 2], ['seis', 2], ['siete', 2], ['ocho', 3], ['nueve', 3], ['diez', 2], ['once', 4], ['doce', 3],
+      ['uno', 1, ['un', 'una']], ['dos', 1], ['tres', 1], ['cuatro', 1], ['cinco', 2], ['seis', 2], ['siete', 2], ['ocho', 3], ['nueve', 3], ['diez', 2], ['once', 4], ['doce', 3],
       ['trece', 4], ['catorce', 4], ['quince', 3]] },
     { s: 'Spanish', q: 'Name a country where Spanish is an official language.', a: [
       ['Spain', 1, ['espana']], ['Mexico', 1, ['mejico']], ['Argentina', 1], ['Colombia', 2], ['Peru', 2], ['Chile', 1], ['Cuba', 1], ['Venezuela', 2],
       ['Ecuador', 3], ['Bolivia', 3], ['Uruguay', 3], ['Paraguay', 4], ['Costa Rica', 3], ['Panama', 2], ['Dominican Republic', 4, ['republica dominicana']],
       ['Guatemala', 2], ['Honduras', 4], ['El Salvador', 4], ['Nicaragua', 3], ['Equatorial Guinea', 4, ['guinea ecuatorial']]] },
     { s: 'Spanish', q: 'Name a Spanish subject pronoun.', a: [
-      ['yo', 1], ['tú', 2, ['tu']], ['él', 1, ['el']], ['ella', 1], ['usted', 3], ['nosotros', 2], ['vosotros', 4], ['ellos', 2], ['ellas', 3], ['ustedes', 3],
-      ['nosotras', 4], ['vosotras', 4]] },
+      ['yo', 1], ['tú', 2, ['tu']], ['él', 1, ['el']], ['ella', 1], ['usted', 2, ['ud', 'vd']], ['nosotros', 2], ['vosotros', 4], ['ellos', 1], ['ellas', 3], ['ustedes', 3, ['uds', 'vds']],
+      ['nosotras', 4], ['vosotras', 4], ['vos', 3]] },
+    // ---------------------------------------------------------------- Top-up for the daily schedule (Dec 2026)
+    { s: 'Biology', q: 'Name a blood group (ABO and Rhesus together, like A+).', a: [
+      ['O+', 1, ['o positive', 'o pos', 'o rhesus positive']], ['A+', 1, ['a positive', 'a pos', 'a rhesus positive']], ['B+', 2, ['b positive', 'b pos', 'b rhesus positive']], ['AB+', 2, ['ab positive', 'ab pos', 'ab rhesus positive']],
+      ['O-', 2, ['o negative', 'o neg', 'o rhesus negative']], ['A-', 3, ['a negative', 'a neg', 'a rhesus negative']], ['B-', 3, ['b negative', 'b neg', 'b rhesus negative']], ['AB-', 4, ['ab negative', 'ab neg', 'ab rhesus negative']]] },
+    { s: 'Biology', q: 'Name a region of the vertebral column.', a: [
+      ['cervical', 1, ['cervical vertebrae', 'neck']], ['thoracic', 2, ['thoracic vertebrae', 'dorsal', 'dorsal vertebrae']], ['lumbar', 1, ['lumbar vertebrae']],
+      ['sacral', 3, ['sacrum', 'sacral vertebrae']], ['coccygeal', 4, ['coccyx', 'coccygeal vertebrae', 'tailbone']]] },
+    { s: 'Biology', q: 'Name one of the 12 cranial nerves.', a: [
+      ['olfactory', 3, ['olfactory nerve', 'cn i']], ['optic', 1, ['optic nerve', 'cn ii']], ['oculomotor', 2, ['oculomotor nerve']], ['trochlear', 4, ['trochlear nerve']],
+      ['trigeminal', 2, ['trigeminal nerve']], ['abducens', 4, ['abducens nerve', 'abducent']], ['facial', 1, ['facial nerve']], ['vestibulocochlear', 4, ['vestibulocochlear nerve', 'auditory nerve', 'acoustic nerve', 'cochlear nerve', 'vestibular nerve', 'statoacoustic nerve']],
+      ['glossopharyngeal', 3, ['glossopharyngeal nerve']], ['vagus', 1, ['vagus nerve']], ['accessory', 2, ['accessory nerve', 'spinal accessory', 'spinal accessory nerve']], ['hypoglossal', 3, ['hypoglossal nerve']]] },
+    { s: 'Chemistry', q: 'Name a lanthanide (lanthanum to lutetium).', a: [
+      ['lanthanum', 1], ['cerium', 1], ['praseodymium', 4], ['neodymium', 2], ['promethium', 4], ['samarium', 2], ['europium', 2], ['gadolinium', 1],
+      ['terbium', 3], ['dysprosium', 3], ['holmium', 3], ['erbium', 1], ['thulium', 4], ['ytterbium', 2], ['lutetium', 3]] },
+    { s: 'Chemistry', q: 'Name a Group 16 element (the oxygen group).', a: [
+      ['oxygen', 1], ['sulfur', 1, ['sulphur']], ['selenium', 2], ['tellurium', 3], ['polonium', 3], ['livermorium', 4, ['ununhexium']]] },
+    { s: 'Physics', q: 'Name a moon of Mars, or one of Jupiter\'s four Galilean moons.', a: [
+      ['Io', 1], ['Europa', 1], ['Ganymede', 2], ['Callisto', 3], ['Phobos', 3], ['Deimos', 4]] },
+    { s: 'Physics', q: 'Name a flavour of quark.', a: [
+      ['up', 1, ['up quark']], ['down', 1, ['down quark']], ['strange', 2, ['strange quark']], ['charm', 2, ['charm quark']],
+      ['top', 3, ['top quark', 'truth']], ['bottom', 3, ['bottom quark', 'beauty']]] },
+    { s: 'Geography', q: 'Name one of the five Great Lakes of North America.', a: [
+      ['Superior', 2, ['lake superior']], ['Michigan', 1, ['lake michigan']], ['Huron', 4, ['lake huron']], ['Erie', 1, ['lake erie']], ['Ontario', 3, ['lake ontario']]] },
+    { s: 'Geography', q: 'Name a Canadian province or territory.', a: [
+      ['Ontario', 1], ['Quebec', 1], ['British Columbia', 1, ['bc']], ['Alberta', 1], ['Nova Scotia', 2], ['Manitoba', 2], ['Saskatchewan', 3], ['New Brunswick', 2],
+      ['Newfoundland and Labrador', 4, ['newfoundland']], ['Prince Edward Island', 3, ['pei']], ['Yukon', 3], ['Northwest Territories', 4, ['nwt']], ['Nunavut', 4]] },
+    { s: 'History', q: 'Name one of the six wives of Henry VIII.', a: [
+      ['Anne Boleyn', 1, ['boleyn']], ['Catherine of Aragon', 1, ['katherine of aragon', 'aragon']], ['Jane Seymour', 2, ['seymour']], ['Anne of Cleves', 3, ['cleves', 'anna of cleves']],
+      ['Catherine Howard', 4, ['katherine howard', 'kathryn howard', 'howard']], ['Catherine Parr', 3, ['katherine parr', 'kateryn parr', 'parr']]] },
+    { s: 'History', q: 'Name someone who signed the Anglo-Irish Treaty of 1921.', a: [
+      ['Michael Collins', 1, ['collins']], ['Arthur Griffith', 1, ['griffith']], ['David Lloyd George', 2, ['lloyd george']], ['Winston Churchill', 2, ['churchill']],
+      ['Robert Barton', 3, ['barton']], ['Eamonn Duggan', 3, ['eamon duggan', 'duggan']], ['George Gavan Duffy', 3, ['gavan duffy', 'duffy']], ['Austen Chamberlain', 3, ['chamberlain', 'austen']],
+      ['Lord Birkenhead', 4, ['birkenhead', 'f e smith', 'frederick edwin smith']], ['Laming Worthington-Evans', 4, ['worthington evans', 'worthington-evans']],
+      ['Hamar Greenwood', 4, ['greenwood']], ['Gordon Hewart', 4, ['hewart']]] },
+    { s: 'English', q: 'Name a character in Romeo and Juliet.', a: [
+      ['Romeo', 1, ['romeo montague']], ['Juliet', 1, ['juliet capulet']], ['Mercutio', 1], ['Tybalt', 1], ['the Nurse', 2, ['nurse']], ['Friar Laurence', 2, ['friar lawrence', 'friar', 'laurence', 'lawrence']], ['Benvolio', 2],
+      ['Lord Capulet', 2, ['capulet', 'old capulet']], ['Lady Capulet', 3], ['Paris', 2, ['count paris']], ['Lord Montague', 3, ['montague']], ['Lady Montague', 3],
+      ['Prince Escalus', 3, ['prince', 'escalus']], ['Balthasar', 4, ['balthazar']], ['Friar John', 4], ['Sampson', 4], ['Gregory', 4], ['Peter', 4],
+      ['Abram', 4], ['the Apothecary', 4, ['apothecary']], ['Rosaline', 4], ['the Chorus', 4, ['chorus']], ['the Page', 4, ['page']], ['the Watchmen', 4, ['watchman', 'watch']], ['the Servants', 4, ['servant']], ['the Musicians', 4, ['musician']], ['the Citizens', 4, ['citizen']], ['Capulet\'s Cousin', 4, ['cousin capulet', 'old capulet cousin']]] },
+    { s: 'English', q: 'Name a character in Othello.', a: [
+      ['Othello', 1, ['the moor']], ['Iago', 1], ['Desdemona', 1], ['Cassio', 2, ['michael cassio']], ['Emilia', 2], ['Roderigo', 2], ['Brabantio', 3], ['Bianca', 3],
+      ['Lodovico', 4], ['Gratiano', 4], ['Montano', 4], ['the Duke of Venice', 4, ['duke of venice', 'duke']], ['the Clown', 4, ['clown']], ['the Messenger', 4, ['messenger']], ['the Sailor', 4, ['sailor']], ['the Herald', 4, ['herald']], ['the Senators', 4, ['senator']], ['the Officers', 4, ['officer']]] },
+    { s: 'English', q: 'Name a member of the Bennet family in Pride and Prejudice.', a: [
+      ['Elizabeth', 1, ['elizabeth bennet', 'lizzy', 'eliza', 'lizzie', 'lizzy bennet', 'eliza bennet']], ['Jane', 1, ['jane bennet']], ['Mr Bennet', 2, ['mr. bennet']], ['Mrs Bennet', 2, ['mrs. bennet']],
+      ['Lydia', 2, ['lydia bennet']], ['Mary', 3, ['mary bennet']], ['Kitty', 3, ['catherine', 'kitty bennet', 'catherine bennet']]] },
+    { s: 'English', q: 'Name a novel or novella by George Orwell.', a: [
+      ['Nineteen Eighty-Four', 4, ['1984', 'nineteen eighty four']], ['Animal Farm', 1], ['Burmese Days', 2], ['Keep the Aspidistra Flying', 3, ['aspidistra']], ['Coming Up for Air', 1],
+      ['A Clergyman\'s Daughter', 3, ['clergymans daughter']]] },
+    { s: 'English', q: 'Name a novel by one of the Brontë sisters.', a: [
+      ['Jane Eyre', 1], ['Wuthering Heights', 2], ['Agnes Grey', 4], ['The Tenant of Wildfell Hall', 3, ['tenant of wildfell hall']], ['Villette', 3],
+      ['Shirley', 4], ['The Professor', 1]] },
+    { s: 'Home Economics', q: 'Name a water-soluble vitamin.', a: [
+      ['vitamin C', 1, ['c', 'ascorbic acid']], ['vitamin B12', 1, ['b12', 'cobalamin', 'cyanocobalamin']], ['vitamin B1', 2, ['b1', 'thiamine', 'thiamin']],
+      ['vitamin B2', 2, ['b2', 'riboflavin']], ['vitamin B3', 3, ['b3', 'niacin', 'nicotinic acid', 'nicotinamide']], ['vitamin B6', 1, ['b6', 'pyridoxine']],
+      ['vitamin B9', 4, ['b9', 'folate', 'folic acid', 'folacin']], ['vitamin B5', 3, ['b5', 'pantothenic acid']], ['vitamin B7', 4, ['b7', 'biotin', 'vitamin h']]] },
+    { s: 'Art', q: 'Name a pencil grade from 9H to 9B.', a: [
+      ['HB', 1], ['2B', 1], ['4B', 1], ['6B', 2], ['B', 2], ['H', 2], ['2H', 2], ['F', 3], ['3B', 3], ['5B', 3], ['8B', 3], ['4H', 3], ['3H', 3],
+      ['7B', 4], ['9B', 4], ['5H', 4], ['6H', 4], ['7H', 4], ['8H', 4], ['9H', 4]] },
+    { s: 'Art', q: 'Name an evangelist, or an evangelist\'s symbol, shown in the Book of Kells.', a: [
+      ['Matthew', 1, ['saint matthew', 'st matthew']], ['Mark', 1, ['saint mark', 'st mark']], ['Luke', 1, ['saint luke', 'st luke']], ['John', 1, ['saint john', 'st john']],
+      ['man', 3, ['angel', 'winged man']], ['lion', 2, ['winged lion']], ['calf', 3, ['ox', 'bull', 'winged calf', 'winged ox', 'winged bull']], ['eagle', 2]] },
+    { s: 'Art', q: 'Name a founding member of the Pre-Raphaelite Brotherhood.', a: [
+      ['Dante Gabriel Rossetti', 1, ['rossetti', 'dante rossetti', 'gabriel rossetti', 'd g rossetti']], ['John Everett Millais', 1, ['millais', 'john millais']], ['William Holman Hunt', 2, ['holman hunt', 'hunt', 'william hunt']],
+      ['William Michael Rossetti', 2, ['william rossetti', 'w m rossetti']], ['James Collinson', 3, ['collinson']], ['Frederic George Stephens', 4, ['stephens', 'f g stephens', 'frederick george stephens', 'frederick stephens', 'frederic stephens']], ['Thomas Woolner', 3, ['woolner']]] },
+    { s: 'French', q: 'Name a French possessive adjective (like mon or leur).', a: [
+      ['mon', 2], ['ma', 2], ['mes', 3], ['ton', 3], ['ta', 4], ['tes', 4], ['son', 1], ['sa', 1], ['ses', 1], ['notre', 2], ['nos', 3], ['votre', 3], ['vos', 4], ['leur', 1], ['leurs', 2]] },
+    { s: 'French', q: 'Name one of the DR & MRS P. VANDERTRAMP verbs (they take être in the passé composé).', a: [
+      ['aller', 1], ['venir', 1], ['arriver', 3], ['partir', 1], ['entrer', 2], ['sortir', 2], ['monter', 3], ['descendre', 4], ['naître', 4, ['naitre']], ['mourir', 3],
+      ['tomber', 3], ['rester', 2], ['retourner', 4], ['rentrer', 4], ['devenir', 1], ['revenir', 2], ['passer', 1]] },
+    { s: 'Irish', q: 'Name a form of the preposition "ag" with a pronoun (like agam).', a: [
+      ['agam', 1], ['agat', 1], ['aige', 2], ['aici', 2], ['againn', 2], ['agaibh', 3], ['acu', 3]] },
+    { s: 'Irish', q: 'Name a form of the preposition "ar" with a pronoun (like orm).', a: [
+      ['orm', 1], ['ort', 1], ['air', 2], ['uirthi', 3], ['orainn', 2], ['oraibh', 3], ['orthu', 3]] },
+    { s: 'Irish', q: 'Name a form of the preposition "le" with a pronoun (like liom).', a: [
+      ['liom', 1], ['leat', 1], ['leis', 2], ['léi', 3, ['lei']], ['linn', 2], ['libh', 3], ['leo', 3]] },
+    { s: 'Spanish', q: 'Name a Spanish possessive adjective (like mi or nuestro).', a: [
+      ['mi', 1], ['mis', 1], ['tu', 1], ['tus', 2], ['su', 1], ['sus', 1], ['nuestro', 1], ['nuestra', 1], ['nuestros', 2], ['nuestras', 2],
+      ['vuestro', 3], ['vuestra', 3], ['vuestros', 3], ['vuestras', 4], ['mío', 2, ['mio']], ['mía', 3, ['mia']], ['míos', 3, ['mios']], ['mías', 4, ['mias']], ['tuyo', 3], ['tuya', 4], ['tuyos', 4], ['tuyas', 4], ['suyo', 2], ['suya', 2], ['suyos', 3], ['suyas', 4]] },
+    { s: 'Spanish', q: 'Name a Spanish definite or indefinite article.', a: [
+      ['el', 1], ['la', 1], ['los', 1], ['las', 2], ['un', 2], ['una', 3], ['unos', 4], ['unas', 4], ['lo', 3]] },
+    { s: 'Spanish', q: 'Name the capital city of a country where Spanish is an official language.', a: [
+      ['Madrid', 1], ['Mexico City', 4, ['ciudad de mexico', 'mexico df', 'cdmx']], ['Buenos Aires', 1], ['Lima', 1], ['Santiago', 1, ['santiago de chile']], ['Bogotá', 1, ['bogota']], ['Havana', 4, ['la habana', 'habana']],
+      ['Caracas', 2], ['Quito', 2], ['Montevideo', 2], ['La Paz', 1], ['Sucre', 3], ['Asunción', 3, ['asuncion']], ['San José', 2, ['san jose']], ['Panama City', 4, ['ciudad de panama', 'panama']],
+      ['Santo Domingo', 2, ['santo domingo de guzman']], ['Guatemala City', 4, ['ciudad de guatemala']], ['Tegucigalpa', 3], ['San Salvador', 3], ['Managua', 3], ['Malabo', 4], ['Ciudad de la Paz', 3, ['oyala']]] },
     // ---------------------------------------------------------------- Languages
     { s: 'French', q: 'Name a month in French.', a: [
       ['janvier', 2], ['décembre', 2, ['decembre']], ['juillet', 2], ['mai', 1], ['juin', 1], ['mars', 1], ['avril', 3], ['août', 4, ['aout']], ['février', 4, ['fevrier']],
@@ -361,14 +445,14 @@
     { s: 'French', q: 'Name a day of the week in French.', a: [
       ['lundi', 2], ['samedi', 1], ['dimanche', 1], ['vendredi', 2], ['mardi', 3], ['mercredi', 4], ['jeudi', 3]] },
     { s: 'French', q: 'Name a number from 1 to 20, in French.', a: [
-      ['un', 1], ['deux', 1], ['trois', 1], ['dix', 2], ['cinq', 1], ['quatre', 1], ['six', 2], ['vingt', 2], ['sept', 2], ['huit', 2], ['neuf', 3], ['onze', 3],
+      ['un', 1, ['une']], ['deux', 1], ['trois', 1], ['dix', 2], ['cinq', 1], ['quatre', 1], ['six', 2], ['vingt', 2], ['sept', 2], ['huit', 2], ['neuf', 3], ['onze', 3],
       ['douze', 3], ['treize', 4], ['quinze', 3], ['seize', 3], ['quatorze', 4], ['dix-sept', 4], ['dix-huit', 4], ['dix-neuf', 4]] },
     { s: 'Irish', q: 'Name a month in Irish.', a: [
-      ['Eanáir', 1, ['eanair']], ['Márta', 1, ['marta']], ['Nollaig', 1, ['mi na nollag']], ['Bealtaine', 2], ['Samhain', 2, ['mi na samhna']], ['Lúnasa', 2, ['lunasa']],
-      ['Feabhra', 3], ['Aibreán', 3, ['aibrean']], ['Meitheamh', 3], ['Iúil', 3, ['iuil']], ['Meán Fómhair', 4, ['mean fomhair']], ['Deireadh Fómhair', 4, ['deireadh fomhair']]] },
+      ['Eanáir', 1, ['eanair', 'mi eanair']], ['Márta', 1, ['marta', 'mi mharta']], ['Nollaig', 1, ['mi na nollag']], ['Bealtaine', 2, ['mi na bealtaine']], ['Samhain', 2, ['mi na samhna']], ['Lúnasa', 2, ['lunasa']],
+      ['Feabhra', 3, ['mi feabhra', 'mi na feabhra']], ['Aibreán', 3, ['aibrean']], ['Meitheamh', 3, ['mi an mheithimh']], ['Iúil', 3, ['iuil']], ['Meán Fómhair', 4, ['mean fomhair']], ['Deireadh Fómhair', 4, ['deireadh fomhair']]] },
     { s: 'Irish', q: 'Name a day of the week in Irish.', a: [
-      ['Dé Luain', 1, ['de luain', 'luan']], ['Dé hAoine', 1, ['de haoine', 'aoine']], ['Dé Sathairn', 2, ['de sathairn', 'satharn']], ['Dé Domhnaigh', 2, ['de domhnaigh', 'domhnach']],
-      ['Dé Máirt', 2, ['de mairt', 'mairt']], ['Dé Céadaoin', 3, ['de ceadaoin', 'ceadaoin']], ['Déardaoin', 3, ['deardaoin']]] },
+      ['Dé Luain', 1, ['de luain', 'luan', 'luain']], ['Dé hAoine', 1, ['de haoine', 'aoine', 'haoine']], ['Dé Sathairn', 2, ['de sathairn', 'satharn', 'sathairn']], ['Dé Domhnaigh', 2, ['de domhnaigh', 'domhnach', 'domhnaigh']],
+      ['Dé Máirt', 2, ['de mairt', 'mairt']], ['Dé Céadaoin', 3, ['de ceadaoin', 'ceadaoin']], ['Déardaoin', 3, ['deardaoin', 'de deardaoin', 'dardaoin']]] },
     { s: 'Spanish', q: 'Name a month in Spanish.', a: [
       ['enero', 2], ['diciembre', 1], ['mayo', 1], ['julio', 1], ['junio', 2], ['marzo', 3], ['abril', 3], ['agosto', 4], ['febrero', 4], ['septiembre', 4, ['setiembre']],
       ['octubre', 2], ['noviembre', 3]] },
@@ -387,10 +471,17 @@
   // 'The Cell Walls!' -> 'cellwall'. Plurals, accents, articles and spacing never cost points.
   // In the language subjects a final s means something (elle/elles, ella/ellas), so plurals aren't folded there.
   var LANGUAGES = ['French', 'Irish', 'Spanish'];
-  function keyFor(question, s) { return key(s, LANGUAGES.indexOf(question.s) >= 0); }
+  // French and Spanish answers may come with their article: "l'Espagne", "la Suisse", "El Salvador".
+  var FOREIGN_ARTICLE = /^\s*(l['’]\s*|(le|la|les|el|los|las)\s+)(?=\S)/i;
+  function keyFor(question, s) {
+    if (question.s === 'French' || question.s === 'Spanish') s = String(s).replace(FOREIGN_ARTICLE, '');
+    return key(s, LANGUAGES.indexOf(question.s) >= 0);
+  }
 
   function key(s, keepPlurals) {
     return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+      // Blood groups: "O-" and "O+" would both strip to "o".
+      .replace(/^\s*(ab|a|b|o)\s*([+-])\s*(ve)?\s*$/, function (_, g, sign) { return g + (sign === '+' ? ' positive' : ' negative'); })
       .replace(/&/g, ' and ').replace(/[^a-z0-9 ]+/g, ' ').trim()
       .replace(/^(the|a|an) /, '')
       .split(/\s+/).map(function (w) { return !keepPlurals && w.length > 3 && /[^su]s$/.test(w) ? w.slice(0, -1) : w; })
@@ -440,11 +531,16 @@
     return pts.reduce(function (s, p) { return Math.max(0, s + p); }, 0);
   }
 
-  function dayKey(d) {
-    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-  }
-  function dayNumber(d) {
-    return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - LAUNCH) / 864e5) + 1;
+  // Days run on Irish time, so everyone's tree changes over at midnight in Dublin and shares one leaderboard day.
+  var DUBLIN = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Dublin', year: 'numeric', month: '2-digit', day: '2-digit' });
+  var DUBLIN_CLOCK = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Dublin', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
+  function dayKey(d) { return DUBLIN.format(d); }                     // '2026-12-07'
+  function utcDay(key) { var p = key.split('-'); return Date.UTC(+p[0], p[1] - 1, +p[2]); }
+  function dayNumber(d) { return Math.round((utcDay(dayKey(d)) - LAUNCH) / 864e5) + 1; }
+  // Milliseconds until the next Dublin midnight.
+  function msToNextDay(d) {
+    var t = DUBLIN_CLOCK.format(d).split(':');
+    return ((24 - t[0]) * 3600 - t[1] * 60 - t[2]) * 1000 - d.getMilliseconds();
   }
 
   function rng(seed) {
@@ -462,33 +558,408 @@
     for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = o[i]; o[i] = o[j]; o[j] = t; }
     return o;
   })();
-  // Subjects in bank order, and how many questions each has.
   var SUBJECTS = [];
   BANK.forEach(function (q) { if (SUBJECTS.indexOf(q.s) < 0) SUBJECTS.push(q.s); });
-  function inSubjects(subjects) {
-    return function (i) { return !subjects || subjects.indexOf(BANK[i].s) >= 0; };
-  }
-  function countFor(subjects) { return BANK.filter(function (_, i) { return inSubjects(subjects)(i); }).length; }
 
-  // The day's questions: the next five from the fixed shuffle, among the chosen subjects (all if none given).
-  function questionsFor(d, subjects) {
-    var order = ORDER.filter(inSubjects(subjects)), n = dayNumber(d), out = [];
-    for (var i = 0; i < Math.min(PER_DAY, order.length); i++) out.push(order[(((n - 1) * PER_DAY + i) % order.length + order.length) % order.length]);
+  // Each subject walks its own slice of the fixed shuffle, five a day from ROTATION_START, so nothing repeats
+  // until that subject's questions run out. Days in SCHEDULE are frozen copies of this, so adding questions to
+  // the bank can't change a game that's already published. Extend it with: node scripts/treehouse_schedule.cjs
+  var ROTATION_START = '2026-12-07';
+  function rotation(day, subject) {
+    var order = ORDER.filter(function (i) { return BANK[i].s === subject; }), out = [];
+    var n = Math.round((utcDay(day) - utcDay(ROTATION_START)) / 864e5);
+    for (var i = 0; i < Math.min(PER_DAY, order.length); i++) out.push(order[((n * PER_DAY + i) % order.length + order.length) % order.length]);
     return out;
   }
+  // SCHEDULE:start
+  var SCHEDULE = {
+    '2026-12-07': {
+      'Biology': [
+        'Name one of the 20 amino acids that make up human proteins.',
+        'Name a hormone released by the pituitary gland.',
+        'Name a blood group (ABO and Rhesus together, like A+).',
+        'Name a bone in the human arm, hand, leg or foot.',
+        'Name an endocrine gland in the human body.',
+      ],
+      'Chemistry': [
+        'Name a noble gas.',
+        'Name an element whose chemical symbol is a single letter.',
+        'Name a Group 16 element (the oxygen group).',
+        'Name an element that exists as diatomic molecules.',
+        'Name one of the first ten alkanes.',
+      ],
+      'Physics': [
+        'Name a moon of Mars, or one of Jupiter\'s four Galilean moons.',
+        'Name a type of radioactive decay.',
+        'Name a primary or secondary colour of light.',
+        'Name an SI prefix (like kilo- or milli-).',
+        'Name one of the 22 SI derived units with a special name.',
+      ],
+      'Geography': [
+        'Name a country that borders Germany.',
+        'Name a county on the island of Ireland.',
+        'Name a county in Ulster.',
+        'Name a country in the EU.',
+        'Name one of the five Great Lakes of North America.',
+      ],
+      'History': [
+        'Name one of the six wives of Henry VIII.',
+        'Name a signatory of the 1916 Proclamation.',
+        'Name a British monarch who reigned at any point since 1900.',
+        'Name someone who has been First Minister of Northern Ireland.',
+        'Name someone who has been President of Ireland.',
+      ],
+      'English': [
+        'Name a novel or novella by George Orwell.',
+        'Name a character in Macbeth.',
+        'Name a novel or Christmas book by Charles Dickens.',
+        'Name a novel by Jane Austen.',
+        'Name a character in Hamlet.',
+      ],
+      'Maths': [
+        'Name a Fibonacci number under 1000.',
+        'Name a regular polygon with 12 or fewer sides.',
+        'Name a factor of 360.',
+        'Name a square number between 1 and 200.',
+        'Name a prime number under 100.',
+      ],
+      'Home Economics': [
+        'Name a water-soluble vitamin.',
+        'Name a shelf of the Irish food pyramid.',
+        'Name one of the main nutrient groups in food.',
+        'Name one of the 14 allergens food businesses must declare.',
+        'Name one of the 13 vitamins.',
+      ],
+      'PE': [
+        'Name a team in the men\'s Six Nations rugby championship.',
+        'Name a county that has won the All-Ireland Senior Football Championship.',
+        'Name one of the 11 components of fitness.',
+        'Name a type of muscle contraction.',
+        'Name a county that has won the All-Ireland Senior Hurling Championship.',
+      ],
+      'Art': [
+        'Name one of the Seven Wonders of the Ancient World.',
+        'Name a founding member of the Pre-Raphaelite Brotherhood.',
+        'Name a colour on the 12-part colour wheel.',
+        'Name one of the seven elements of art.',
+        'Name a pencil grade from 9H to 9B.',
+      ],
+      'French': [
+        'Name a country that borders mainland France, in French.',
+        'Name a number from 1 to 20, in French.',
+        'Name a French subject pronoun.',
+        'Name a French possessive adjective (like mon or leur).',
+        'Name one of the DR & MRS P. VANDERTRAMP verbs (they take être in the passé composé).',
+      ],
+      'Irish': [
+        'Name a number from 1 to 10 in Irish (counting).',
+        'Name a county of Ireland by its Irish name.',
+        'Name a form of the preposition "ag" with a pronoun (like agam).',
+        'Name a day of the week in Irish.',
+        'Name a personal pronoun in Irish.',
+      ],
+      'Spanish': [
+        'Name a month in Spanish.',
+        'Name the capital city of a country where Spanish is an official language.',
+        'Name a Spanish possessive adjective (like mi or nuestro).',
+        'Name a number from 1 to 15 in Spanish.',
+        'Name a country where Spanish is an official language.',
+      ],
+    },
+    '2026-12-08': {
+      'Biology': [
+        'Name a region of the vertebral column.',
+        'Name one of the 12 cranial nerves.',
+        'Name one of the five kingdoms of living things.',
+        'Name a nitrogenous base found in DNA or RNA.',
+        'Name one of the 11 organ systems of the human body.',
+      ],
+      'Chemistry': [
+        'Name an alkaline earth metal (Group 2).',
+        'Name a lanthanide (lanthanum to lutetium).',
+        'Name an element whose symbol doesn\'t start with the first letter of its English name.',
+        'Name a transition metal in the first row (scandium to zinc).',
+        'Name an alkali metal (Group 1).',
+      ],
+      'Physics': [
+        'Name a region of the electromagnetic spectrum.',
+        'Name a fundamental particle in the Standard Model.',
+        'Name a colour of the rainbow.',
+        'Name one of the seven SI base units.',
+        'Name a planet in our solar system.',
+      ],
+      'Geography': [
+        'Name a country in South America.',
+        'Name a county in Leinster.',
+        'Name one of the five oceans.',
+        'Name a city on the island of Ireland.',
+        'Name the capital city of an EU country.',
+      ],
+      'History': [
+        'Name a Tudor monarch of England.',
+        'Name one of the ten countries that joined the EU in 2004.',
+        'Name a country in the Triple Entente or the Triple Alliance before World War I.',
+        'Name one of the six founding members of the EEC (1957).',
+        'Name a permanent member of the UN Security Council.',
+      ],
+      'English': [
+        'Name a character in Romeo and Juliet.',
+        'Name a novel by one of the Brontë sisters.',
+        'Name a play by Shakespeare.',
+        'Name a member of the Bennet family in Pride and Prejudice.',
+        'Name a character in Othello.',
+      ],
+      'Maths': [
+        'Name a power of 2 from 1 to 1024.',
+        'Name a multiple of 7 between 50 and 100.',
+        'Name one of the five Platonic solids.',
+        'Name one of the six trigonometric functions.',
+        'Name a cube number under 1000.',
+      ],
+      'Home Economics': [
+        'Name one of the nine essential amino acids.',
+        'Name a water-soluble vitamin.',
+        'Name a shelf of the Irish food pyramid.',
+        'Name one of the main nutrient groups in food.',
+        'Name one of the 14 allergens food businesses must declare.',
+      ],
+      'PE': [
+        'Name a muscle in the quadriceps or hamstring group.',
+        'Name a sport (or discipline) at the Paris 2024 Olympics.',
+        'Name a country that has won the men\'s FIFA World Cup.',
+        'Name a city that has hosted the Summer Olympics.',
+        'Name a type of synovial joint.',
+      ],
+      'Art': [
+        'Name an evangelist, or an evangelist\'s symbol, shown in the Book of Kells.',
+        'Name one of the Seven Wonders of the Ancient World.',
+        'Name a founding member of the Pre-Raphaelite Brotherhood.',
+        'Name a colour on the 12-part colour wheel.',
+        'Name one of the seven elements of art.',
+      ],
+      'French': [
+        'Name a multiple of ten from 20 to 100, in French.',
+        'Name one of the 13 regions of metropolitan France.',
+        'Name a day of the week in French.',
+        'Name a month in French.',
+        'Name a country that borders mainland France, in French.',
+      ],
+      'Irish': [
+        'Name a form of the preposition "le" with a pronoun (like liom).',
+        'Name a form of the preposition "ar" with a pronoun (like orm).',
+        'Name a month in Irish.',
+        'Name a number from 1 to 10 in Irish (counting).',
+        'Name a county of Ireland by its Irish name.',
+      ],
+      'Spanish': [
+        'Name a Spanish definite or indefinite article.',
+        'Name a day of the week in Spanish.',
+        'Name a Spanish subject pronoun.',
+        'Name a month in Spanish.',
+        'Name the capital city of a country where Spanish is an official language.',
+      ],
+    },
+    '2026-12-09': {
+      'Biology': [
+        'Name a stage of the cell cycle or of mitosis.',
+        'Name a component of blood (including the types of white blood cell).',
+        'Name one of the four chambers or four valves of the human heart.',
+        'Name one of the 20 amino acids that make up human proteins.',
+        'Name a hormone released by the pituitary gland.',
+      ],
+      'Chemistry': [
+        'Name one of the first 20 elements of the periodic table.',
+        'Name a halogen.',
+        'Name a noble gas.',
+        'Name an element whose chemical symbol is a single letter.',
+        'Name a Group 16 element (the oxygen group).',
+      ],
+      'Physics': [
+        'Name one of the five officially recognised dwarf planets.',
+        'Name a flavour of quark.',
+        'Name a moon of Mars, or one of Jupiter\'s four Galilean moons.',
+        'Name a type of radioactive decay.',
+        'Name a primary or secondary colour of light.',
+      ],
+      'Geography': [
+        'Name a Canadian province or territory.',
+        'Name a country in the G7.',
+        'Name a continent.',
+        'Name a country that borders Germany.',
+        'Name a county on the island of Ireland.',
+      ],
+      'History': [
+        'Name someone who has been President of the United States.',
+        'Name someone who signed the Anglo-Irish Treaty of 1921.',
+        'Name someone who has been Taoiseach.',
+        'Name one of the six wives of Henry VIII.',
+        'Name a signatory of the 1916 Proclamation.',
+      ],
+      'English': [
+        'Name a novel or novella by George Orwell.',
+        'Name a character in Macbeth.',
+        'Name a novel or Christmas book by Charles Dickens.',
+        'Name a novel by Jane Austen.',
+        'Name a character in Hamlet.',
+      ],
+      'Maths': [
+        'Name a triangular number under 100.',
+        'Name a Fibonacci number under 1000.',
+        'Name a regular polygon with 12 or fewer sides.',
+        'Name a factor of 360.',
+        'Name a square number between 1 and 200.',
+      ],
+      'Home Economics': [
+        'Name one of the 13 vitamins.',
+        'Name one of the nine essential amino acids.',
+        'Name a water-soluble vitamin.',
+        'Name a shelf of the Irish food pyramid.',
+        'Name one of the main nutrient groups in food.',
+      ],
+      'PE': [
+        'Name a sport played under the GAA or its sister associations.',
+        'Name a movement that can happen at a joint.',
+        'Name a team in the men\'s Six Nations rugby championship.',
+        'Name a county that has won the All-Ireland Senior Football Championship.',
+        'Name one of the 11 components of fitness.',
+      ],
+      'Art': [
+        'Name a pencil grade from 9H to 9B.',
+        'Name an evangelist, or an evangelist\'s symbol, shown in the Book of Kells.',
+        'Name one of the Seven Wonders of the Ancient World.',
+        'Name a founding member of the Pre-Raphaelite Brotherhood.',
+        'Name a colour on the 12-part colour wheel.',
+      ],
+      'French': [
+        'Name a number from 1 to 20, in French.',
+        'Name a French subject pronoun.',
+        'Name a French possessive adjective (like mon or leur).',
+        'Name one of the DR & MRS P. VANDERTRAMP verbs (they take être in the passé composé).',
+        'Name a multiple of ten from 20 to 100, in French.',
+      ],
+      'Irish': [
+        'Name a form of the preposition "ag" with a pronoun (like agam).',
+        'Name a day of the week in Irish.',
+        'Name a personal pronoun in Irish.',
+        'Name a form of the preposition "le" with a pronoun (like liom).',
+        'Name a form of the preposition "ar" with a pronoun (like orm).',
+      ],
+      'Spanish': [
+        'Name a Spanish possessive adjective (like mi or nuestro).',
+        'Name a number from 1 to 15 in Spanish.',
+        'Name a country where Spanish is an official language.',
+        'Name a Spanish definite or indefinite article.',
+        'Name a day of the week in Spanish.',
+      ],
+    },
+    '2026-12-10': {
+      'Biology': [
+        'Name a blood group (ABO and Rhesus together, like A+).',
+        'Name a bone in the human arm, hand, leg or foot.',
+        'Name an endocrine gland in the human body.',
+        'Name a region of the vertebral column.',
+        'Name one of the 12 cranial nerves.',
+      ],
+      'Chemistry': [
+        'Name an element that exists as diatomic molecules.',
+        'Name one of the first ten alkanes.',
+        'Name an alkaline earth metal (Group 2).',
+        'Name a lanthanide (lanthanum to lutetium).',
+        'Name an element whose symbol doesn\'t start with the first letter of its English name.',
+      ],
+      'Physics': [
+        'Name an SI prefix (like kilo- or milli-).',
+        'Name one of the 22 SI derived units with a special name.',
+        'Name a region of the electromagnetic spectrum.',
+        'Name a fundamental particle in the Standard Model.',
+        'Name a colour of the rainbow.',
+      ],
+      'Geography': [
+        'Name a county in Ulster.',
+        'Name a country in the EU.',
+        'Name one of the five Great Lakes of North America.',
+        'Name a country in South America.',
+        'Name a county in Leinster.',
+      ],
+      'History': [
+        'Name a British monarch who reigned at any point since 1900.',
+        'Name someone who has been First Minister of Northern Ireland.',
+        'Name someone who has been President of Ireland.',
+        'Name a Tudor monarch of England.',
+        'Name one of the ten countries that joined the EU in 2004.',
+      ],
+      'English': [
+        'Name a character in Romeo and Juliet.',
+        'Name a novel by one of the Brontë sisters.',
+        'Name a play by Shakespeare.',
+        'Name a member of the Bennet family in Pride and Prejudice.',
+        'Name a character in Othello.',
+      ],
+      'Maths': [
+        'Name a prime number under 100.',
+        'Name a power of 2 from 1 to 1024.',
+        'Name a multiple of 7 between 50 and 100.',
+        'Name one of the five Platonic solids.',
+        'Name one of the six trigonometric functions.',
+      ],
+      'Home Economics': [
+        'Name one of the 14 allergens food businesses must declare.',
+        'Name one of the 13 vitamins.',
+        'Name one of the nine essential amino acids.',
+        'Name a water-soluble vitamin.',
+        'Name a shelf of the Irish food pyramid.',
+      ],
+      'PE': [
+        'Name a type of muscle contraction.',
+        'Name a county that has won the All-Ireland Senior Hurling Championship.',
+        'Name a muscle in the quadriceps or hamstring group.',
+        'Name a sport (or discipline) at the Paris 2024 Olympics.',
+        'Name a country that has won the men\'s FIFA World Cup.',
+      ],
+      'Art': [
+        'Name one of the seven elements of art.',
+        'Name a pencil grade from 9H to 9B.',
+        'Name an evangelist, or an evangelist\'s symbol, shown in the Book of Kells.',
+        'Name one of the Seven Wonders of the Ancient World.',
+        'Name a founding member of the Pre-Raphaelite Brotherhood.',
+      ],
+      'French': [
+        'Name one of the 13 regions of metropolitan France.',
+        'Name a day of the week in French.',
+        'Name a month in French.',
+        'Name a country that borders mainland France, in French.',
+        'Name a number from 1 to 20, in French.',
+      ],
+      'Irish': [
+        'Name a month in Irish.',
+        'Name a number from 1 to 10 in Irish (counting).',
+        'Name a county of Ireland by its Irish name.',
+        'Name a form of the preposition "ag" with a pronoun (like agam).',
+        'Name a day of the week in Irish.',
+      ],
+      'Spanish': [
+        'Name a Spanish subject pronoun.',
+        'Name a month in Spanish.',
+        'Name the capital city of a country where Spanish is an official language.',
+        'Name a Spanish possessive adjective (like mi or nuestro).',
+        'Name a number from 1 to 15 in Spanish.',
+      ],
+    },
+  };
+  // SCHEDULE:end
 
-  // A replay round: five random questions from the chosen subjects, avoiding the ones in `seen` until they run out.
-  function randomRound(seen, random, subjects) {
-    random = random || Math.random;
-    var allowed = BANK.map(function (_, i) { return i; }).filter(inSubjects(subjects));
-    var pool = allowed.filter(function (i) { return seen.indexOf(i) < 0; });
-    if (pool.length < PER_DAY) pool = allowed.slice();
-    for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(random() * (i + 1)); var x = pool[i]; pool[i] = pool[j]; pool[j] = x; }
-    return pool.slice(0, PER_DAY);
+  // The day's five questions (bank indices) for one subject.
+  function questionsFor(d, subject) {
+    var day = dayKey(d), fixed = SCHEDULE[day] && SCHEDULE[day][subject];
+    if (!fixed) return rotation(day, subject);
+    return fixed.map(function (text) {
+      for (var i = 0; i < BANK.length; i++) if (BANK[i].q === text) return i;
+      throw new Error('Scheduled question not in the bank: ' + text);
+    });
   }
 
   global.DAILY_GAME = {
-    BANK: BANK, SUBJECTS: SUBJECTS, countFor: countFor, TIER_NAMES: TIER_NAMES, TIER_POINTS: TIER_POINTS, TREEHOUSE_AT: TREEHOUSE_AT, PER_DAY: PER_DAY,
-    key: key, keyFor: keyFor, match: match, score: score, climbTotal: climbTotal, dayKey: dayKey, dayNumber: dayNumber, questionsFor: questionsFor, randomRound: randomRound, rng: rng
+    BANK: BANK, SUBJECTS: SUBJECTS, SCHEDULE: SCHEDULE, TIER_NAMES: TIER_NAMES, TIER_POINTS: TIER_POINTS, TREEHOUSE_AT: TREEHOUSE_AT, PER_DAY: PER_DAY,
+    key: key, keyFor: keyFor, match: match, score: score, climbTotal: climbTotal, dayKey: dayKey, dayNumber: dayNumber, msToNextDay: msToNextDay, rotation: rotation, questionsFor: questionsFor, rng: rng
   };
 })(typeof window !== 'undefined' ? window : globalThis);
