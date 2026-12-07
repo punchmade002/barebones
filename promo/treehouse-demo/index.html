@@ -60,7 +60,6 @@
       /* Tap on "Play Treehouse" (button centre x 540, y 450): a pixel pointer, tip at its top-left */
       #pointer { position: absolute; left: 540px; top: 450px; width: 110px; height: 170px; z-index: 7; transform-origin: 0 0; }
 
-      #px { position: absolute; inset: 0; z-index: 20; image-rendering: pixelated; }
     </style>
   </head>
   <body>
@@ -72,7 +71,7 @@
 
       <!-- 2. It lives on barebones: the real homepage, tapping Play Treehouse -->
       <img id="home-bg" class="shot clip" src="assets/ground-tall.png" data-start="2.2" data-duration="1.65" data-track-index="0" />
-      <video id="home" class="clip" src="assets/landing.mp4" muted data-start="2.2" data-duration="1.65" data-media-start="0.75" data-track-index="1"></video>
+      <video id="home" class="clip" src="assets/landing.mp4" muted data-start="2.2" data-duration="1.65" data-media-start="0.6" data-track-index="1"></video>
       <svg id="pointer" class="clip" data-start="2.5" data-duration="1.35" data-track-index="2" viewBox="0 0 11 17" shape-rendering="crispEdges"></svg>
 
       <!-- 3-4. Real Treehouse footage (record.py, filmed at DPR 3) -->
@@ -93,9 +92,6 @@
         <p class="tag">The daily Leaving Cert game</p>
         <p class="url">Free on barebones.ie</p>
       </div>
-
-      <!-- Pixel-block dissolve between shots -->
-      <canvas id="px" data-layout-allow-overflow width="18" height="32" style="width:1080px;height:1920px"></canvas>
 
       <!-- Sound: motion SFX only -->
       <audio id="sfx-wake" src="assets/drop.wav" data-start="0.9" data-duration="0.17" data-volume="0.6" data-track-index="3"></audio>
@@ -137,20 +133,6 @@
       const eb = document.getElementById('end-brand');
       tl.fromTo(eb.querySelector('h1'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.7);
       eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.72 + i * 0.06));
-
-      // Pixel dissolve: 18x32 cells of 60 px fill in a fixed scattered order, then empty again.
-      const cv = document.getElementById('px'), cx = cv.getContext('2d');
-      const N = 18 * 32, rank = [];
-      for (let i = 0; i < N; i++) rank.push((i * 337 + 101) % N);  // 337 is coprime with 576: a fixed scatter
-      const cuts = [2.2, 3.85, 6.0, 7.6].map(t => ({ t, p: 0 }));
-      function draw() {
-        cx.clearRect(0, 0, 18, 32);
-        cx.fillStyle = '#2b1630';
-        for (let i = 0; i < N; i++) {
-          if (cuts.some(c => (c.p <= 1 ? rank[i] < c.p * N : rank[i] >= (c.p - 1) * N))) cx.fillRect(i % 18, (i / 18) | 0, 1, 1);
-        }
-      }
-      cuts.forEach(c => tl.fromTo(c, { p: 0 }, { p: 2, duration: 0.3, ease: 'none', onUpdate: draw }, c.t - 0.15));
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
