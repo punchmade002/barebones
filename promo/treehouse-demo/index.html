@@ -13,11 +13,19 @@
         --paper-2: #ffe2bd;
         --brand: #fa4c06;
         --dusk: #2b1630;
+        --plum: #7a2843;
+        --gold: #ffc46a;
       }
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--dusk); }
       #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
       .shot { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; image-rendering: pixelated; }
+
+      /* The real bear sprite sheet: 40px frames drawn at 9x, the game's 3 CSS px x the 3x upscale */
+      #bear {
+        position: absolute; left: 378px; top: 684px; width: 360px; height: 360px; z-index: 5;
+        background: url(assets/bear-sheet.png) 0 -2160px / 5760px 4320px no-repeat; image-rendering: pixelated;
+      }
 
       /* Captions: a pixel-cut paper sign like the game's panel, centred on x = 540 */
       .sign {
@@ -29,96 +37,84 @@
         clip-path: polygon(0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px, 100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px));
       }
       .sign b { color: var(--brand); font-weight: 700; }
-      .sign.mid { top: 700px; }
-      .sign.low { top: 500px; max-width: 800px; }
 
-      /* End card: a big sign over the game's own panel */
-      #endsign {
-        position: absolute; left: 540px; top: 1090px; z-index: 10; width: 800px; translate: -50% 0;
-        padding: 44px 40px 52px; background: var(--paper); color: var(--ink); text-align: center;
-        box-shadow: inset 0 0 0 8px var(--ink), inset 0 -20px 0 0 var(--paper-2);
-        clip-path: polygon(0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px, 100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px));
+      /* Dark ground under the tree, holding the logo (covers the game's own panel) */
+      .ground { position: absolute; left: 0; right: 0; top: 1035px; bottom: 0; z-index: 9; background: var(--dusk); box-shadow: inset 0 8px 0 0 var(--ink); }
+      .brand { position: absolute; left: 540px; top: 1110px; z-index: 10; width: 940px; translate: -50% 0; text-align: center; }
+      /* One-colour cream logo, hard pixel outline and a plum drop: no black/orange pairing */
+      .brand h1 {
+        font: 400 196px/.8 'Jersey 10', monospace; color: var(--paper); letter-spacing: .01em;
+        text-shadow: 6px 0 0 var(--ink), -6px 0 0 var(--ink), 0 6px 0 var(--ink), 0 -6px 0 var(--ink),
+          6px 6px 0 var(--ink), -6px 6px 0 var(--ink), 6px -6px 0 var(--ink), -6px -6px 0 var(--ink),
+          0 18px 0 var(--plum), 6px 18px 0 var(--plum), -6px 18px 0 var(--plum);
       }
-      #endsign h1 { font: 400 190px/.8 'Jersey 10', monospace; letter-spacing: -.01em; }
-      #endsign h1 span { color: var(--brand); }
-      #endsign p { font: 700 40px/1.2 'Silkscreen', monospace; text-transform: uppercase; margin-top: 22px; }
-      #endsign .url {
-        display: inline-block; margin-top: 30px; padding: 16px 30px 20px; background: var(--brand); color: #fff6d6;
-        font: 700 52px/1 'Silkscreen', monospace; box-shadow: inset 0 0 0 6px var(--ink), inset 0 -10px 0 0 #c43a04;
-      }
+      .brand p { font: 700 42px/1.2 'Silkscreen', monospace; text-transform: uppercase; color: var(--paper); margin-top: 40px; }
+      .brand .url { font: 700 58px/1 'Silkscreen', monospace; color: var(--gold); margin-top: 22px; }
 
-      #endground { position: absolute; left: 0; right: 0; top: 1035px; bottom: 0; z-index: 9; background: var(--dusk); box-shadow: inset 0 8px 0 0 var(--ink); }
       #px { position: absolute; inset: 0; z-index: 20; image-rendering: pixelated; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="24.5" data-width="1080" data-height="1920">
-      <!-- Shots: real Treehouse footage (record.py), 360x640 upscaled 3x nearest-neighbour -->
-      <video id="a" class="shot clip" src="assets/game.mp4" muted data-start="0" data-duration="4" data-media-start="2.0" data-track-index="0"></video>
-      <video id="b" class="shot clip" src="assets/game.mp4" muted data-start="4" data-duration="4.5" data-media-start="8.8" data-track-index="0"></video>
-      <video id="c" class="shot clip" src="assets/game.mp4" muted data-start="8.5" data-duration="3" data-media-start="15.0" data-track-index="0"></video>
-      <video id="d" class="shot clip" src="assets/game.mp4" muted data-start="11.5" data-duration="4" data-media-start="28.0" data-track-index="0"></video>
-      <video id="e" class="shot clip" src="assets/game.mp4" muted data-start="15.5" data-duration="3" data-media-start="36.6" data-track-index="0"></video>
-      <video id="f" class="shot clip" src="assets/landing.mp4" muted data-start="18.5" data-duration="2.8" data-media-start="0.3" data-track-index="0"></video>
-      <video id="g" class="shot clip" src="assets/game.mp4" muted data-start="21.3" data-duration="3.2" data-media-start="32.0" data-track-index="0"></video>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="9.9" data-width="1080" data-height="1920">
+      <!-- 1. Opener: the real game's ground (bear hidden, record.py ground) with the sprite asleep, then startled awake -->
+      <img id="open-bg" class="shot clip" src="assets/ground.png" data-start="0" data-duration="2.1" data-track-index="0" />
+      <div id="bear" class="clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
+      <div id="open-ground" class="ground clip" data-start="0" data-duration="2.1" data-track-index="1"></div>
+      <div id="open-brand" class="brand clip" data-start="0" data-duration="2.1" data-track-index="1"><h1>Treehouse</h1></div>
+
+      <!-- 2-4. Real Treehouse footage (record.py), 360x640 upscaled 3x nearest-neighbour -->
+      <video id="rare" class="shot clip" src="assets/game.mp4" muted data-start="2.1" data-duration="2.5" data-media-start="9.2" data-track-index="0"></video>
+      <video id="top" class="shot clip" src="assets/game.mp4" muted data-start="4.6" data-duration="2.4" data-media-start="28.8" data-track-index="0"></video>
+      <video id="end" class="shot clip" src="assets/game.mp4" muted data-start="7.0" data-duration="2.9" data-media-start="32.0" data-track-index="0"></video>
 
       <!-- Captions -->
-      <div id="cap-01" class="sign clip" data-start="0.1" data-duration="0.95" data-track-index="1">Name a<br>noble gas.</div>
-      <div id="cap-02" class="sign clip" data-start="1.05" data-duration="0.95" data-track-index="1">Bet you said<br><b>helium</b>.</div>
-      <div id="cap-03" class="sign clip" data-start="2.0" data-duration="2.0" data-track-index="1">Everyone says it.<br><b>+20</b></div>
-      <div id="cap-04" class="sign clip" data-start="4.1" data-duration="1.3" data-track-index="1">Now say one<br><b>nobody</b> thinks of</div>
-      <div id="cap-05" class="sign clip" data-start="5.45" data-duration="3.05" data-track-index="1"><b>+120</b>.<br>Up he goes.</div>
-      <div id="cap-06" class="sign clip" data-start="8.6" data-duration="2.9" data-track-index="1">Rarer answer,<br><b>higher climb</b></div>
-      <div id="cap-07" class="sign clip" data-start="11.6" data-duration="1.9" data-track-index="1">5 questions<br>a day</div>
-      <div id="cap-08" class="sign clip" data-start="13.5" data-duration="2" data-track-index="1">Reach the<br><b>treehouse</b></div>
-      <div id="cap-09" class="sign mid clip" data-start="15.6" data-duration="2.9" data-track-index="1">Top today's<br><b>leaderboard</b></div>
-      <div id="cap-10" class="sign low clip" data-start="18.6" data-duration="2.7" data-track-index="1">Play it free<br>on <b>barebones</b></div>
-      <div id="endground" class="clip" data-start="21.3" data-duration="3.2" data-track-index="1"></div>
-      <div id="endsign" class="clip" data-layout-allow-safe-zone data-start="21.4" data-duration="3.1" data-track-index="1">
-        <h1>Tree<span>house</span></h1>
+      <div id="cap-wake" class="sign clip" data-start="1.25" data-duration="0.85" data-track-index="2">New tree<br><b>today</b>!</div>
+      <div id="cap-rare" class="sign clip" data-start="2.2" data-duration="2.4" data-track-index="2">Rarer answer,<br><b>higher climb</b></div>
+      <div id="cap-top" class="sign clip" data-start="4.7" data-duration="2.3" data-track-index="2">Reach the<br><b>treehouse</b></div>
+
+      <!-- End card -->
+      <div id="end-ground" class="ground clip" data-start="7.0" data-duration="2.9" data-track-index="1"></div>
+      <div id="end-brand" class="brand clip" data-start="7.0" data-duration="2.9" data-track-index="2" data-layout-allow-safe-zone>
+        <h1>Treehouse</h1>
         <p>A new tree every day</p>
-        <div class="url">barebones.ie</div>
+        <p class="url">barebones.ie</p>
       </div>
 
       <!-- Pixel-block dissolve between shots -->
       <canvas id="px" data-layout-allow-overflow width="18" height="32" style="width:1080px;height:1920px"></canvas>
 
       <!-- Sound: motion SFX only -->
-      <audio id="sfx-01" src="assets/drop.wav" data-start="0.1" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-02" src="assets/drop.wav" data-start="1.05" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-04" src="assets/drop.wav" data-start="2.0" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-05" src="assets/window-close.wav" data-start="3.8" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-06" src="assets/drop.wav" data-start="4.1" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-07" src="assets/success.wav" data-start="5.45" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
-      <audio id="sfx-08" src="assets/window-close.wav" data-start="8.3" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-09" src="assets/drop.wav" data-start="8.6" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-10" src="assets/success.wav" data-start="10.25" data-duration="0.65" data-volume="0.5" data-track-index="3"></audio>
-      <audio id="sfx-11" src="assets/window-close.wav" data-start="11.3" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-12" src="assets/drop.wav" data-start="11.6" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-13" src="assets/stamp.wav" data-start="13.5" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
-      <audio id="sfx-14" src="assets/window-close.wav" data-start="15.3" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-15" src="assets/drop.wav" data-start="15.6" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-16" src="assets/window-close.wav" data-start="18.3" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-17" src="assets/drop.wav" data-start="18.6" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-18" src="assets/window-close.wav" data-start="21.1" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
-      <audio id="sfx-19" src="assets/stamp.wav" data-start="21.4" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
+      <audio id="sfx-wake" src="assets/drop.wav" data-start="1.2" data-duration="0.17" data-volume="0.6" data-track-index="3"></audio>
+      <audio id="sfx-cut1" src="assets/window-close.wav" data-start="1.9" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-rare" src="assets/success.wav" data-start="3.15" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
+      <audio id="sfx-cut2" src="assets/window-close.wav" data-start="4.4" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-top" src="assets/stamp.wav" data-start="5.8" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
+      <audio id="sfx-cut3" src="assets/window-close.wav" data-start="6.8" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
+      <audio id="sfx-end" src="assets/drop.wav" data-start="7.35" data-duration="0.17" data-volume="0.5" data-track-index="3"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });
+
+      // Bear: 'sleep' (row 6, 12 frames at 6 fps) until 1.2 s, then 'surprise' (row 7, 6 frames at 8 fps, holds on the last).
+      const bear = document.getElementById('bear'), F = 360;
+      const frame = (row, col, t) => tl.set(bear, { backgroundPosition: `${-col * F}px ${-row * F}px` }, t);
+      for (let i = 0; i < 8; i++) frame(6, i, i / 6);
+      for (let i = 0; i < 6; i++) frame(7, i, 1.2 + i / 8);
 
       // Captions pop in on a stepped scale, like a sprite: 3 frames, no easing curve.
       document.querySelectorAll('.sign').forEach(el => {
         tl.fromTo(el, { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, +el.dataset.start);
       });
-      const end = document.getElementById('endsign');
-      tl.fromTo(end, { y: 700 }, { y: 0, duration: 0.25, ease: 'steps(5)' }, 21.4);
-      tl.fromTo(end.querySelector('.url'), { scale: 0.6 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 21.9);
+      // End card: the logo drops in in pixel steps, then the lines below it.
+      const eb = document.getElementById('end-brand');
+      tl.fromTo(eb.querySelector('h1'), { y: -260 }, { y: 0, duration: 0.25, ease: 'steps(5)' }, 7.1);
+      eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.3 + i * 0.12));
 
-      // Pixel dissolve: 18x32 cells of 60 px fill in a fixed shuffled order, then empty again.
+      // Pixel dissolve: 18x32 cells of 60 px fill in a fixed scattered order, then empty again.
       const cv = document.getElementById('px'), cx = cv.getContext('2d');
       const N = 18 * 32, rank = [];
-      for (let i = 0; i < N; i++) rank.push(((i * 337 + 101) % N));  // 337 is coprime with 576: a fixed scatter
-      const cuts = [4, 8.5, 11.5, 15.5, 18.5, 21.3].map(t => ({ t, p: 0 }));
+      for (let i = 0; i < N; i++) rank.push((i * 337 + 101) % N);  // 337 is coprime with 576: a fixed scatter
+      const cuts = [2.1, 4.6, 7.0].map(t => ({ t, p: 0 }));
       function draw() {
         cx.clearRect(0, 0, 18, 32);
         cx.fillStyle = '#2b1630';
@@ -126,7 +122,7 @@
           if (cuts.some(c => (c.p <= 1 ? rank[i] < c.p * N : rank[i] >= (c.p - 1) * N))) cx.fillRect(i % 18, (i / 18) | 0, 1, 1);
         }
       }
-      cuts.forEach(c => tl.fromTo(c, { p: 0 }, { p: 2, duration: 0.36, ease: 'none', onUpdate: draw }, c.t - 0.18));
+      cuts.forEach(c => tl.fromTo(c, { p: 0 }, { p: 2, duration: 0.3, ease: 'none', onUpdate: draw }, c.t - 0.15));
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
