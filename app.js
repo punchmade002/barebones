@@ -857,7 +857,7 @@ function startUsageTracking() {
   if (!accountAuth?.configured || !window.BarebonesUsage) return;
   usageTracker = window.BarebonesUsage.startUsageTracker({
     getContext: currentUsageContext,
-    send: (entries) => accountAuth.recordUsage(entries),
+    send: (entries, sessions) => accountAuth.recordUsage(entries, sessions),
   });
 }
 

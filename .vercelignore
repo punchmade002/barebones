@@ -17,6 +17,8 @@ tests/
 graphify-out/
 tmp/
 supabase/
+# Admin stats dashboard: run locally only, never deployed
+admin-stats/
 
 # Source material the JS data files are built from (not loaded by the site)
 content/

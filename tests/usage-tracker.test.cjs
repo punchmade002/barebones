@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { createUsageTracker, localDay, TICK_MS, FLUSH_MS, IDLE_MS } = require("../usage-tracker.js");
+const { createUsageTracker, localDay, TICK_MS, FLUSH_MS, IDLE_MS, SESSION_GAP_MS } = require("../usage-tracker.js");
 
 function memoryStorage() {
   const map = new Map();
@@ -15,6 +15,7 @@ function memoryStorage() {
 function harness({ context, visible = true, sendImpl } = {}) {
   let clock = new Date(2026, 10, 9, 10, 0, 0).getTime();
   const sent = [];
+  const sentSessions = [];
   const state = {
     context: context || { userId: "u1", subject: "biology", screen: "learn" },
     visible,
@@ -22,7 +23,7 @@ function harness({ context, visible = true, sendImpl } = {}) {
   const storage = memoryStorage();
   const tracker = createUsageTracker({
     getContext: () => state.context,
-    send: sendImpl || (async (entries) => { sent.push(entries); }),
+    send: sendImpl || (async (entries, sessions) => { sent.push(entries); sentSessions.push(sessions); }),
     storage,
     now: () => clock,
     isVisible: () => state.visible,
@@ -31,6 +32,7 @@ function harness({ context, visible = true, sendImpl } = {}) {
     tracker,
     state,
     sent,
+    sentSessions,
     storage,
     advance(ms) { clock += ms; },
     step(n = 1) {
@@ -120,4 +122,27 @@ test("ignores contexts with unsafe subject or screen ids", () => {
   const h = harness({ context: { userId: "u1", subject: "Bio logy", screen: "learn" } });
   h.step(3);
   assert.equal(h.pendingSeconds(), 0);
+});
+
+test("groups active time into visits split by a 30 minute gap, and drops sent visits once closed", async () => {
+  const h = harness();
+  h.step(4);
+  h.state.context = { userId: "u1", subject: "biology", screen: "test" };
+  h.step(2);
+  let visits = Object.values(h.tracker.readSessions("u1"));
+  assert.equal(visits.length, 1);
+  assert.equal(visits[0].seconds, 30);
+  assert.deepEqual(visits[0].screens, ["learn", "test"]);
+
+  h.advance(SESSION_GAP_MS + 1);
+  h.tracker.markInput();
+  h.tracker.tick(); // long gap: not counted, just resets the tick clock
+  h.step(2);
+  visits = Object.values(h.tracker.readSessions("u1"));
+  assert.equal(visits.length, 2);
+
+  await h.tracker.flush();
+  assert.equal(h.sentSessions.at(-1).length, 2);
+  // The first visit has ended and was sent; only the open one is kept.
+  assert.equal(Object.keys(h.tracker.readSessions("u1")).length, 1);
 });
