@@ -49,6 +49,9 @@
         // /app/<subject>/ pages are public previews, so they never bounce to the landing page
         var isSubjectPage = location.pathname.indexOf('/app/') === 0;
         if (isLoggedIn || hasAuthSession) document.documentElement.classList.add('bb-signed-in');
+        // Cached by app.js only while a Scholar/Master plan is active; painted early to avoid a flash
+        var theme = localStorage.getItem('bb_theme');
+        if (theme) document.documentElement.dataset.theme = theme;
         // A subject page opened on a section (#flashcards…) shows placeholder rows, not its tiles, until app.js draws it
         if (location.hash.length > 1) document.documentElement.classList.add('bb-section-link');
         if (!isLoggedIn && !hasAuthSession && !isSubjectPage && !isLocalMathsPreview && location.hash !== '#signin' && location.hash !== '#signup' && !isAuthCallback && !sessionStorage.getItem('bb_seen_landing')) {
@@ -101,6 +104,11 @@
             <span id="studyPlanValue" class="profile-row-value"></span>
             <span class="profile-row-chevron" aria-hidden="true">›</span>
           </button>
+          <button id="openThemes" class="profile-row" type="button">
+            <span class="profile-row-label">Theme</span>
+            <span id="themeValue" class="profile-row-value"></span>
+            <span class="profile-row-chevron" aria-hidden="true">›</span>
+          </button>
           <a class="profile-row profile-row-quiet profile-row-link" href="privacy.html" target="_blank" rel="noopener">
             <span class="profile-row-label">Privacy policy</span>
             <span class="profile-row-chevron" aria-hidden="true">↗</span>
@@ -116,6 +124,14 @@
           </div>
           <p class="profile-pane-hint">Turn off anything you are not studying. It disappears from the sidebar and stops counting toward your progress.</p>
           <div id="subjectPicker" class="subject-picker" aria-label="Selected subjects"></div>
+        </div>
+        <div id="profileMenuThemes" class="profile-pane hidden">
+          <div class="profile-pane-head">
+            <button class="profile-pane-back" type="button" data-profile-back aria-label="Back to account">‹</button>
+            <span>Theme</span>
+          </div>
+          <p id="themeHint" class="profile-pane-hint"></p>
+          <div id="themePicker" class="subject-picker" role="radiogroup" aria-label="Theme"></div>
         </div>
         <div id="profileMenuFeedback" class="profile-pane hidden">
           <div class="profile-pane-head">
@@ -625,7 +641,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=20"></script>
-    <script defer src="./app.js?v=181"></script>
+    <script defer src="./app.js?v=182"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
