@@ -650,6 +650,13 @@ async function refreshFeedbackAdmin() {
   }
   els.openFeedbackInbox.classList.toggle("hidden", !isFeedbackAdmin);
   els.openUsageStats.classList.toggle("hidden", !isFeedbackAdmin);
+  // Kept on the local user so the next load paints an admin's theme before this check returns
+  const user = getCurrentUser();
+  if (user && Boolean(user.isAdmin) !== isFeedbackAdmin) {
+    user.isAdmin = isFeedbackAdmin;
+    persist({ sync: false });
+  }
+  renderThemePicker();
   if (!isFeedbackAdmin) {
     feedbackInboxItems = [];
     els.feedbackInboxCount.textContent = "";
@@ -2005,9 +2012,10 @@ const THEMES = [
   { id: "pink", label: "Pink", bg: "oklch(0.958 0.016 350)", accent: "oklch(0.62 0.21 355)" },
 ];
 
+// Admins (public.admins, the same check as User stats) get themes without a plan.
 // shortcut: assumes Stripe product keys start with the plan name ("scholar…", "master…"); update when the webhook lands
 function hasPaidPlan(user) {
-  return (user?.entitlements || []).some((e) =>
+  return Boolean(user?.isAdmin) || (user?.entitlements || []).some((e) =>
     /^(scholar|master)/.test(e.product_key || "") && ["active", "trialing"].includes(e.status));
 }
 
