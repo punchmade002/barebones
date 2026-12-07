@@ -29,11 +29,12 @@
         clip-path: polygon(0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px, 100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px));
       }
       .sign b { color: var(--brand); font-weight: 700; }
-      .sign.low { top: 860px; max-width: 800px; }
+      .sign.mid { top: 700px; }
+      .sign.low { top: 500px; max-width: 800px; }
 
       /* End card: a big sign over the game's own panel */
       #endsign {
-        position: absolute; left: 540px; top: 900px; z-index: 10; width: 800px; translate: -50% 0;
+        position: absolute; left: 540px; top: 1090px; z-index: 10; width: 800px; translate: -50% 0;
         padding: 44px 40px 52px; background: var(--paper); color: var(--ink); text-align: center;
         box-shadow: inset 0 0 0 8px var(--ink), inset 0 -20px 0 0 var(--paper-2);
         clip-path: polygon(0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px, 100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px));
@@ -46,6 +47,7 @@
         font: 700 52px/1 'Silkscreen', monospace; box-shadow: inset 0 0 0 6px var(--ink), inset 0 -10px 0 0 #c43a04;
       }
 
+      #endground { position: absolute; left: 0; right: 0; top: 1035px; bottom: 0; z-index: 9; background: var(--dusk); box-shadow: inset 0 8px 0 0 var(--ink); }
       #px { position: absolute; inset: 0; z-index: 20; image-rendering: pixelated; }
     </style>
   </head>
@@ -61,16 +63,17 @@
       <video id="g" class="shot clip" src="assets/game.mp4" muted data-start="21.3" data-duration="3.2" data-media-start="32.0" data-track-index="0"></video>
 
       <!-- Captions -->
-      <div id="cap-01" class="sign clip" data-start="0.1" data-duration="1.4" data-track-index="1">Name a<br>noble gas.</div>
-      <div id="cap-02" class="sign clip" data-start="1.5" data-duration="1.2" data-track-index="1">Bet you said<br><b>helium</b>.</div>
-      <div id="cap-03" class="sign clip" data-start="2.7" data-duration="1.3" data-track-index="1">Everyone says it.<br><b>+20</b></div>
+      <div id="cap-01" class="sign clip" data-start="0.1" data-duration="0.95" data-track-index="1">Name a<br>noble gas.</div>
+      <div id="cap-02" class="sign clip" data-start="1.05" data-duration="0.95" data-track-index="1">Bet you said<br><b>helium</b>.</div>
+      <div id="cap-03" class="sign clip" data-start="2.0" data-duration="2.0" data-track-index="1">Everyone says it.<br><b>+20</b></div>
       <div id="cap-04" class="sign clip" data-start="4.1" data-duration="1.3" data-track-index="1">Now say one<br><b>nobody</b> thinks of</div>
       <div id="cap-05" class="sign clip" data-start="5.45" data-duration="3.05" data-track-index="1"><b>+120</b>.<br>Up he goes.</div>
       <div id="cap-06" class="sign clip" data-start="8.6" data-duration="2.9" data-track-index="1">Rarer answer,<br><b>higher climb</b></div>
       <div id="cap-07" class="sign clip" data-start="11.6" data-duration="1.9" data-track-index="1">5 questions<br>a day</div>
       <div id="cap-08" class="sign clip" data-start="13.5" data-duration="2" data-track-index="1">Reach the<br><b>treehouse</b></div>
-      <div id="cap-09" class="sign clip" data-start="15.6" data-duration="2.9" data-track-index="1">Top today's<br><b>leaderboard</b></div>
+      <div id="cap-09" class="sign mid clip" data-start="15.6" data-duration="2.9" data-track-index="1">Top today's<br><b>leaderboard</b></div>
       <div id="cap-10" class="sign low clip" data-start="18.6" data-duration="2.7" data-track-index="1">Play it free<br>on <b>barebones</b></div>
+      <div id="endground" class="clip" data-start="21.3" data-duration="3.2" data-track-index="1"></div>
       <div id="endsign" class="clip" data-layout-allow-safe-zone data-start="21.4" data-duration="3.1" data-track-index="1">
         <h1>Tree<span>house</span></h1>
         <p>A new tree every day</p>
@@ -82,9 +85,8 @@
 
       <!-- Sound: motion SFX only -->
       <audio id="sfx-01" src="assets/drop.wav" data-start="0.1" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-02" src="assets/drop.wav" data-start="1.5" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
-      <audio id="sfx-03" src="assets/tick.wav" data-start="2.5" data-duration="0.2" data-volume="0.6" data-track-index="3"></audio>
-      <audio id="sfx-04" src="assets/drop.wav" data-start="2.7" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx-02" src="assets/drop.wav" data-start="1.05" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx-04" src="assets/drop.wav" data-start="2.0" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
       <audio id="sfx-05" src="assets/window-close.wav" data-start="3.8" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
       <audio id="sfx-06" src="assets/drop.wav" data-start="4.1" data-duration="0.17" data-volume="0.5" data-track-index="2"></audio>
       <audio id="sfx-07" src="assets/success.wav" data-start="5.45" data-duration="0.65" data-volume="0.6" data-track-index="3"></audio>
