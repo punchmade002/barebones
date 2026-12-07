@@ -57,8 +57,21 @@ def pick(q, want):
     return sorted(q['a'], key=lambda a: (abs(a[1] - want), -a[1]))[0][0]
 
 
+# Film-only trim: the answer card drops its "rarer picks" box, Next button and hint line so it fits the phone screen whole,
+# and the paper panel runs to the bottom edge.
+COMPACT = '<style>.rarer, #next, .hint { display: none !important; } #panel { min-height: calc(44svh + 14px); margin-bottom: 0 !important; }</style>'
+
+
+async def inject(page, css):
+    async def add(route):
+        r = await route.fetch()
+        await route.fulfill(response=r, body=(await r.text()).replace('</head>', css + '</head>'))
+    await page.route('**/daily.html*', add)
+
+
 async def game_setup(page):
     await page.route('**/auth.js*', lambda r: r.fulfill(content_type='application/javascript', body=AUTH_STUB))
+    await inject(page, COMPACT)
     await page.goto(f'{BASE}/daily.html')
     await page.wait_for_load_state('networkidle')
     await page.wait_for_timeout(1500)
@@ -79,7 +92,7 @@ async def game_act(page):
         await page.keyboard.press('Enter')
         print(f'Q{i + 1}', qs[i]['q'], '->', pick(qs[i], want))
         await page.wait_for_timeout(4200 if i < 4 else 6000)
-        await page.locator('#next').click()
+        await page.evaluate("document.getElementById('next').click()")   # hidden for the film
         await page.evaluate('scrollTo(0, 0)')
     await page.wait_for_timeout(1500)
     await page.mouse.wheel(0, 260)   # bring the board into view
@@ -92,11 +105,8 @@ FULL_WORLD = '<style>#panel, #back, #altimeter { display: none !important; } #sc
 
 async def world_page(page, state_js):
     """daily.html with the world filling the screen and today's saved state set by `state_js` (gets G, returns the state)."""
-    async def full(route):
-        r = await route.fetch()
-        await route.fulfill(response=r, body=(await r.text()).replace('</head>', FULL_WORLD + '</head>'))
     await page.route('**/auth.js*', lambda r: r.fulfill(content_type='application/javascript', body=AUTH_STUB))
-    await page.route('**/daily.html*', full)
+    await inject(page, FULL_WORLD)
     await page.goto(f'{BASE}/daily.html')
     await page.evaluate("""js => { const G = DAILY_GAME, qs = G.questionsFor(new Date(), 'Chemistry');
       localStorage.setItem('bb-treehouse-' + G.dayKey(new Date()), JSON.stringify(eval(js)(G, qs))); }""", state_js)
