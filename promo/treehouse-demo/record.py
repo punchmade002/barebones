@@ -1,6 +1,6 @@
 """Films a real Treehouse round for the demo reel.
 
-    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game ...]
+    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|ground ...]
 
 Serves the checkout itself (no dev server), renders at 360x640 CSS px with DPR 1, then
 upscales 3x nearest-neighbour to 1080x1920 so every pixel, text included, is a hard 3x3 block.
@@ -85,6 +85,31 @@ async def game_act(page):
     await page.wait_for_timeout(2500)
 
 
+async def ground_still():
+    """The opener's backdrop: the ground at the foot of the tree with the bear hidden, plus where he stands."""
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
+        page = await browser.new_page(viewport=VIEW, device_scale_factor=1)
+        await game_setup(page)
+        intro = await page.evaluate("document.getElementById('panel').innerHTML")
+        await page.locator('.subj[data-s="Chemistry"]').click()
+        await page.locator('#start').click()
+        await page.evaluate('scrollTo(0, 0)')
+        await page.wait_for_timeout(3000)   # camera glides down to the ground
+        box = await page.evaluate("""intro => {
+          document.getElementById('panel').innerHTML = intro;   // the welcome sign, not question 1
+          const b = document.getElementById('bear'), r = b.getBoundingClientRect();
+          b.style.visibility = 'hidden'; document.getElementById('altimeter').style.visibility = 'hidden';
+          return { x: r.x, y: r.y, w: r.width, h: r.height, t: getComputedStyle(b.firstElementChild || b).transform };
+        }""", intro)
+        await page.evaluate('scrollTo(0, 0)')
+        await page.wait_for_timeout(300)
+        await page.screenshot(path=str(OUT / 'ground-small.png'))
+        await browser.close()
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(OUT / 'ground-small.png'), '-vf', 'scale=1080:1920:flags=neighbor', str(OUT / 'ground.png')], check=True)
+    print('bear box (CSS px, x3 for output):', box)
+
+
 CLIPS = {'landing': (landing_setup, landing_act), 'game': (game_setup, game_act)}
 
 
@@ -134,5 +159,5 @@ def record(name):
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     serve()
-    for n in sys.argv[2:] or CLIPS:
-        record(n)
+    for n in sys.argv[2:] or [*CLIPS, 'ground']:
+        asyncio.run(ground_still()) if n == 'ground' else record(n)
