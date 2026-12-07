@@ -8085,6 +8085,8 @@ body.auth-open .treehouse-link { display: none; }
 @media (prefers-reduced-motion: reduce) { .treehouse-link { transition: none; } }
 /* The dashboard has its own copy opposite "Hi, name": one line of that heading tall, right edge over "Chapter progress" */
 body:has(#dashboard:not(.hidden)) #treehouseLink { display: none; }
+/* Never inside a subject: the game lives on the dashboard */
+body[data-subject] #treehouseLink { display: none; }
 .treehouse-link.dash-treehouse { position: static; height: clamp(2rem, 4.2vw, 3rem); }
 .dash-treehouse .treehouse-label { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
 @media (max-width: 640px) {
