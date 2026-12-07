@@ -5,6 +5,8 @@
   const ACTIVATION_SECONDS = 600; // 10 minutes of study…
   const ACTIVATION_DAYS = 7; // …within the first week
   const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  // shortcut: used only when a plan row has no mrr_cents (monthly list prices); remove once the webhook always sets it.
+  const PRICE_GUESS_CENTS = { scholar: 1299, master: 2999 };
 
   const pad = (n) => String(n).padStart(2, "0");
   const localDay = (ms) => {
@@ -183,9 +185,28 @@
     raw.plans.forEach(([uid, product, status]) => {
       if (status === "active" || status === "trialing") {
         inc(planCounts, `${product} · ${status}`);
-        payers.add(uid);
+        if (status === "active") payers.add(uid); // trials aren't paying yet
       }
     });
+
+    // ── Accounts and revenue over time ──
+    const dayOf = (iso) => (iso ? dayNum(localDay(Date.parse(iso))) : null);
+    const paid = raw.plans.map(([, product, status, created, updated, mrrCents]) => {
+      const key = Object.keys(PRICE_GUESS_CENTS).find((k) => String(product).startsWith(k));
+      const guess = /annual|year/.test(product) ? 0 : PRICE_GUESS_CENTS[key] || 0;
+      const ended = status === "canceled" || status === "expired";
+      return {
+        start: dayOf(created) ?? -Infinity,
+        // A cancelled plan stopped paying when its row last changed.
+        end: ended ? dayOf(updated) ?? -Infinity : Infinity,
+        cents: status === "trialing" ? 0 : mrrCents ?? guess,
+        trial: status === "trialing",
+      };
+    });
+    const mrrOn = (d) => paid.reduce((n, p) => (p.start <= d && d < p.end ? n + p.cents : n), 0) / 100;
+    const usersOn = (d) => all.filter((u) => u.join <= d).length;
+    const growth = daily.map((p) => ({ day: p.day, users: usersOn(p.day), mrr: mrrOn(p.day) }));
+    const payingNow = paid.filter((p) => p.cents > 0 && p.start <= today && today < p.end).length;
 
     // ── Leaderboard ──
     const visitCount = (u) => u.visits.filter(inRange).length;
@@ -215,8 +236,11 @@
         screensPerVisit: median(screensPerVisit),
         activation: pct(activated.length, signups.length), activated: activated.length,
         payers: payers.size, conversion: pct(payers.size, all.length),
+        usersBefore: rangeDays ? usersOn(from - 1) : null,
+        mrr: mrrOn(today), mrrBefore: rangeDays ? mrrOn(from - 1) : null,
+        payingNow, trialing: paid.filter((p) => p.trial && p.end === Infinity).length,
       },
-      daily, retention, cohortRows, visitBins, hourGrid, devices, deviceSecs,
+      daily, growth, retention, cohortRows, visitBins, hourGrid, devices, deviceSecs,
       subjects: [...subjectSecs].map(([k, v]) => ({ key: k, secs: v, users: subjectUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
       screens: [...screenSecs].map(([k, v]) => ({ key: k, secs: v, users: screenUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
       lifecycle, slipping, activeDaysDist, subjectsPerUser, planCounts, top,

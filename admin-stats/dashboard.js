@@ -24,6 +24,7 @@
   // ── Formatting ──
   const nf = new Intl.NumberFormat("en-IE", { notation: "compact", maximumFractionDigits: 1 });
   const num = (n) => (n == null ? "—" : n < 10000 ? Math.round(n).toLocaleString("en-IE") : nf.format(n));
+  const eur = (n) => new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR", notation: n >= 10000 ? "compact" : "standard", maximumFractionDigits: n >= 1000 || Number.isInteger(n) ? 0 : 2 }).format(n);
   const pct = (r, d = 0) => (r == null ? "—" : `${(r * 100).toFixed(d)}%`);
   const dur = (s) => {
     if (!s) return "0m";
@@ -85,7 +86,7 @@
   function render() {
     const m = M.compute(raw, Number(range));
     const t = m.totals;
-    const prevLabel = `vs previous ${m.span} days`;
+    const prevLabel = m.ranged ? `vs previous ${m.span} days` : "since launch";
     const app = $("app");
     app.innerHTML = `
       <header class="top reveal">
@@ -100,6 +101,22 @@
           <span class="stamp">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</span>
         </div>
       </header>
+      <section class="hero reveal">
+        <div class="grid">
+          <div class="card hero-card">
+            <div class="kicker">Users</div>
+            <div class="hero-num">${num(t.users)}</div>
+            <div class="sub">${m.ranged ? `${delta(t.users, t.usersBefore)} +${num(t.users - t.usersBefore)} in the last ${m.span} days` : "accounts, all time"}</div>
+            ${lineChart(m.growth, [{ key: "users", name: "Accounts", color: "var(--s1)" }], { cols: 6, tip: (p) => `${num(p.users)} accounts` })}
+          </div>
+          <div class="card hero-card">
+            <div class="kicker">Revenue · monthly run rate</div>
+            <div class="hero-num">${eur(t.mrr)}</div>
+            <div class="sub">${m.ranged ? `${delta(t.mrr, t.mrrBefore)} ` : ""}${eur(t.mrr * 12)} a year · ${num(t.payingNow)} paying · ${num(t.trialing)} on trial</div>
+            ${lineChart(m.growth, [{ key: "mrr", name: "Run rate", color: "var(--s2)" }], { cols: 6, fmt: eur, minTop: 50, tip: (p) => `${eur(p.mrr)} a month` })}
+          </div>
+        </div>
+      </section>
       <div class="insights reveal">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
 
       ${chapter("01", "Pulse", `
@@ -117,7 +134,7 @@
 
       ${chapter("02", "Growth", `
         <div class="grid">
-          ${card("w8", "Active students and sign-ups per day", "Students who studied each day, against new accounts.", lineChart(m))}
+          ${card("w8", "Active students and sign-ups per day", "Students who studied each day, against new accounts.", lineChart(m.daily, [{ key: "dau", name: "Active students", color: "var(--s1)" }, { key: "signups", name: "Sign-ups", color: "var(--s2)" }], { tip: (p) => `${p.dau} active · ${p.signups} sign-ups` }))}
           ${card("w4", "Who's who today", "Every account, by how it's been behaving.", lifecycle(m))}
         </div>`)}
 
@@ -201,33 +218,34 @@
     return out.length ? out : ["No activity recorded yet. Usage appears here once students study."];
   }
 
-  function lineChart(m) {
-    const pts = m.daily;
+  // series: [{ key, name, color }]; one series gets no legend (the card title names it).
+  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip }) {
     if (!pts.length) return empty();
     const vw = $("app").clientWidth || 1200;
-    // Match the card's real width so text isn't scaled: full width on small screens, 8 of 12 columns otherwise.
-    const W = Math.max(280, vw < 900 ? vw - 60 : ((vw - 56) * 8) / 12 - 58), H = 240, L = 34, R = 12, T = 10, B = 24;
-    const max = Math.max(4, ...pts.map((p) => Math.max(p.dau, p.signups)));
+    // Match the card's real width so text isn't scaled: full width on small screens, `cols` of 12 otherwise.
+    const L = fmt === num ? 34 : 50;
+    const W = Math.max(280, vw < 900 ? vw - 60 : ((vw - 56) * cols) / 12 - 58), H = 240, R = 12, T = 10, B = 24;
+    const max = Math.max(minTop, ...pts.flatMap((p) => series.map((s) => p[s.key])));
     const step = niceStep(max);
     const top = Math.ceil(max / step) * step;
     const x = (i) => L + (pts.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (pts.length - 1));
     const y = (v) => T + (H - T - B) * (1 - v / top);
     const path = (key) => pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p[key]).toFixed(1)}`).join("");
     let grid = "";
-    for (let v = 0; v <= top; v += step) grid += `<line class="gl" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${num(v)}</text>`;
-    const every = Math.ceil(pts.length / 8);
+    for (let v = 0; v <= top; v += step) grid += `<line class="gl" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
+    const every = Math.ceil(pts.length / (vw < 600 ? 4 : 8));
     const xl = pts.map((p, i) => ((i % every === 0 && pts.length - 1 - i >= every / 2) || i === pts.length - 1 ? `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${date(p.day)}</text>` : "")).join("");
     const bw = (W - L - R) / Math.max(1, pts.length - 1);
-    const hits = pts.map((p, i) => `<g class="g" data-tip="${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${p.dau} active · ${p.signups} sign-ups"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
+    const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
     const last = pts.length - 1;
-    const end = (key, c) => `<circle cx="${x(last)}" cy="${y(pts[last][key])}" r="4" fill="${c}" stroke="var(--panel)" stroke-width="2"/>`;
-    return `<div class="legend"><span><i class="ln" style="background:var(--s1)"></i>Active students</span><span><i class="ln" style="background:var(--s2)"></i>Sign-ups</span></div>
+    const first = series[0];
+    const legend = series.length > 1 ? `<div class="legend">${series.map((s) => `<span><i class="ln" style="background:${s.color}"></i>${s.name}</span>`).join("")}</div>` : "";
+    return `${legend}
       <svg class="line" viewBox="0 0 ${W} ${H}">
         ${grid}${xl}
-        <path d="${path("dau")}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="var(--s1)" opacity=".1"/>
-        <path d="${path("dau")}" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-        <path d="${path("signups")}" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-        ${end("dau", "var(--s1)")}${end("signups", "var(--s2)")}${hits}
+        <path d="${path(first.key)}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="${first.color}" opacity=".1"/>
+        ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`).join("")}
+        ${series.map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
       </svg>`;
   }
 
@@ -374,7 +392,12 @@
       const keen = rnd();
       const mine = subjects.filter(() => rnd() < 0.35).slice(0, 1 + Math.floor(keen * 5));
       if (!mine.length) mine.push(subjects[Math.floor(rnd() * 3)]);
-      if (rnd() < 0.08) plans.push([id, rnd() < 0.7 ? "scholar" : "master", rnd() < 0.8 ? "active" : "trialing"]);
+      if (rnd() < 0.12) {
+        const start = joined + Math.floor(rnd() * 20) * 86400000;
+        const status = rnd() < 0.7 ? "active" : rnd() < 0.5 ? "trialing" : "canceled";
+        const end = status === "canceled" ? Math.min(now, start + Math.floor(rnd() * 60) * 86400000) : start;
+        if (start < now) plans.push([id, rnd() < 0.7 ? "scholar" : "master", status, new Date(start).toISOString(), new Date(end).toISOString(), null]);
+      }
       for (let t = joined; t < now; t += 86400000) {
         const age = (t - joined) / 86400000;
         const p = age < 1 ? 0.85 : keen * 0.6 * Math.exp(-age / (10 + keen * 60));

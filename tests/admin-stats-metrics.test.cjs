@@ -19,7 +19,11 @@ const raw = {
     ["b", ago(20), "biology", "learn", 120], // not activated, never returns
   ],
   sessions: [["a", iso(1), 600, "mobile", ["learn"]], ["a", iso(12), 300, "desktop", ["test-session"]]],
-  plans: [["a", "scholar", "active"], ["b", "scholar", "canceled"]],
+  plans: [
+    ["a", "scholar", "active", iso(15), iso(15), null], // no mrr_cents: falls back to the Scholar list price
+    ["b", "master", "canceled", iso(18), iso(10), 2999], // paid from day 18 ago until day 10 ago
+    ["c", "master", "trialing", iso(2), iso(2), 2999], // trials add nothing yet
+  ],
 };
 
 test("counts actives, time, visits and payers in the range", () => {
@@ -49,4 +53,15 @@ test("a 7 day range compares with the 7 days before it", () => {
   assert.equal(m.totals.prevActive, 1); // ann on day 12
   assert.equal(m.daily.length, 7);
   assert.equal(m.lifecycle.new.length, 1);
+});
+
+test("users are cumulative and revenue is the monthly run rate on each day", () => {
+  const m = compute(raw, 30, NOW);
+  assert.equal(m.growth.at(-1).users, 3);
+  assert.equal(m.growth.find((g) => g.day === m.today - 21).users, 0);
+  assert.equal(m.totals.mrr, 12.99);
+  assert.equal(m.growth.find((g) => g.day === m.today - 12).mrr, 12.99 + 29.99);
+  assert.equal(m.totals.payingNow, 1);
+  assert.equal(m.totals.trialing, 1);
+  assert.equal(compute(raw, 7, NOW).totals.mrrBefore, 12.99);
 });

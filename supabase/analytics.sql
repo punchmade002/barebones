@@ -24,6 +24,13 @@ create index if not exists usage_sessions_user_idx on public.usage_sessions (use
 alter table public.usage_sessions enable row level security;
 revoke all on public.usage_sessions from anon, authenticated;
 
+-- Revenue: the run-rate chart needs to know when each paid plan started and
+-- what it is worth per month. The Stripe webhook that writes entitlements
+-- should set mrr_cents: the monthly price, or an annual price / 12 (1299 for
+-- Scholar monthly). Trials count as 0 until they convert.
+alter table public.entitlements add column if not exists created_at timestamptz not null default now();
+alter table public.entitlements add column if not exists mrr_cents integer check (mrr_cents is null or mrr_cents >= 0);
+
 -- sessions: [{"id":"<uuid>","start":<ms>,"last":<ms>,"seconds":312,"device":"mobile","screens":["learn","test"]}, ...]
 create or replace function public.record_sessions(sessions jsonb)
 returns void
@@ -88,7 +95,7 @@ $$;
 --   users:    [id, username, joined_at]
 --   usage:    [user_id, day, subject, screen, seconds]
 --   sessions: [user_id, started_at, seconds, device, screens]
---   plans:    [user_id, product_key, status]
+--   plans:    [user_id, product_key, status, created_at, updated_at, mrr_cents]
 -- shortcut: returns raw rows and the dashboard aggregates them; fine to ~200k
 -- usage rows, past that move the sums into SQL.
 create or replace function public.admin_analytics()
@@ -108,7 +115,7 @@ begin
     'users', coalesce((select jsonb_agg(jsonb_build_array(p.id, p.username, p.created_at)) from public.profiles p), '[]'),
     'usage', coalesce((select jsonb_agg(jsonb_build_array(t.user_id, t.day, t.subject, t.screen, t.seconds)) from public.usage_time t), '[]'),
     'sessions', coalesce((select jsonb_agg(jsonb_build_array(s.user_id, s.started_at, s.seconds, s.device, s.screens)) from public.usage_sessions s), '[]'),
-    'plans', coalesce((select jsonb_agg(jsonb_build_array(e.user_id, e.product_key, e.status)) from public.entitlements e), '[]')
+    'plans', coalesce((select jsonb_agg(jsonb_build_array(e.user_id, e.product_key, e.status, e.created_at, e.updated_at, e.mrr_cents)) from public.entitlements e), '[]')
   );
 end;
 $$;

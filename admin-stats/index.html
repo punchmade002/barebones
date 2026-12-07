@@ -58,6 +58,11 @@
     .stamp { font-size: .8rem; color: var(--muted); }
     .demo-flag { background: var(--accent); color: #fff; font-weight: 700; font-size: .72rem; letter-spacing: .1em; padding: 3px 9px; border-radius: 4px; }
 
+    .hero { margin-top: 22px; }
+    .hero-card { grid-column: span 6; padding: 20px 22px 18px; }
+    @media (max-width: 900px) { .hero-card { grid-column: span 12; } }
+    .hero-num { font: 400 clamp(2.6rem, 5vw, 3.6rem)/1 var(--serif); letter-spacing: -.03em; margin: 8px 0 6px; font-variant-numeric: tabular-nums; }
+    .hero-card .sub { font-size: .85rem; color: var(--muted); margin-bottom: 14px; }
     .insights { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; margin: 22px 0 8px; border-bottom: 1px solid var(--line); }
     .insight { padding: 4px 18px 18px 0; font: 300 1.15rem/1.35 var(--serif); color: var(--ink-2); }
     .insight b { font-weight: 600; color: var(--ink); }
