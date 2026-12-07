@@ -1026,6 +1026,19 @@ function renderUsageStats() {
   }).join("");
 }
 
+// A guest who finishes Treehouse (daily.html) leaves their score in localStorage. Signing up or in
+// sends them back to the game, which posts it to the leaderboard and shows where they placed.
+function treehouseScoreWaiting() {
+  try {
+    const pending = JSON.parse(localStorage.getItem("bb-treehouse-pending") || "null");
+    const dublin = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" });
+    const open = [dublin.format(new Date()), dublin.format(new Date(Date.now() - 864e5))]; // the server takes today or yesterday
+    return pending && open.includes(pending.day) ? pending : null;
+  } catch {
+    return null;
+  }
+}
+
 async function initializeAccounts() {
   const requestedMode = window.location.hash === "#signup" ? "signup" : "signin";
 
@@ -1371,6 +1384,13 @@ function showAuthMode(mode) {
     els.authTitle.textContent = "Welcome back.";
     els.authIntro.textContent = "Sign in to keep your progress safe and available on every device.";
   }
+  const climb = (mode === "signup" || mode === "signin") && treehouseScoreWaiting();
+  // Visitors without an account can still play the daily game; hide it once they're here to save a score.
+  document.getElementById("authTreehouse")?.classList.toggle("hidden", !["signin", "signup"].includes(mode) || Boolean(climb));
+  if (climb) {
+    els.authTitle.textContent = "Save your climb.";
+    els.authIntro.textContent = `${mode === "signup" ? "Make an account" : "Sign in"} to put your ${climb.score} points on today's ${climb.subject} Treehouse board.`;
+  }
 
   const focusTarget = {
     signin: els.signInEmail,
@@ -1593,6 +1613,10 @@ async function activateAuthenticatedSession(session, options = {}) {
         .catch((error) => console.error("Could not sync study progress", error));
       renderAll();
       hideAuthPanel();
+      if (treehouseScoreWaiting()) {
+        window.location.href = "daily.html"; // onboarding waits for their next visit to the app
+        return;
+      }
 
       refreshFeedbackAdmin();
       if (needsOnboarding(merged, snapshot)) {

@@ -74,14 +74,14 @@
       box-shadow: inset 0 0 0 3px var(--ink), inset 3px 3px 0 3px #e9d2b2;
     }
     input[type=text]:focus { box-shadow: inset 0 0 0 3px var(--brand), inset 3px 3px 0 3px #ffd2b8; }
-    button.go {
+    button.go, a.go {
       font: 600 23px 'Jersey 10', monospace; color: #fff; background: var(--brand); border: 0; cursor: pointer;
       padding: 12px 18px 14px; box-shadow: inset 0 -5px 0 0 #b83400, inset 0 0 0 3px var(--ink);
     }
-    button.go:hover { filter: brightness(1.06); }
+    button.go:hover, a.go:hover { filter: brightness(1.06); }
     button.go:active { box-shadow: inset 0 0 0 3px var(--ink); transform: translateY(2px); }
     button.go:disabled { background: #c9b8a6; box-shadow: inset 0 -5px 0 0 #a8978a, inset 0 0 0 3px var(--ink); cursor: default; }
-    button.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
+    button.go:focus-visible, a.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
     .hint { font-size: 18px; opacity: .65; margin: 10px 0 0; }
 
     .verdict { font-family: 'Silkscreen', monospace; font-size: 30px; line-height: 1; margin: 16px 0 6px; }
@@ -106,6 +106,10 @@
     .board li.gap { opacity: .5; font-size: 16px; }
     .board p { font-size: 19px; margin: 8px 0 0; }
     .board a { color: var(--ink); }
+    a.go { display: inline-block; text-decoration: none; color: #fff6d6; }
+    .board .save { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 12px; }
+    .board .save a.go { font-size: 22px; padding: 9px 14px 11px; }
+    .board .save a:not(.go) { font-size: 19px; }
 
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
@@ -600,7 +604,10 @@
     function submit(text) {
       var q = QS[state.answers.length], r = G.score(q, text), before = total();
       state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
-      if (state.answers.length === QS.length) state.done = true;
+      if (state.answers.length === QS.length) {
+        state.done = true;
+        try { localStorage.setItem(PENDING, JSON.stringify({ day: state.day, subject: state.subject, score: total() })); } catch (e) {}
+      }
       save();
       if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
       else miss(total() - before);
@@ -645,16 +652,29 @@
 
     // ---------------------------------------------------------------- leaderboard
     // Signed-in players post their score once (the server keeps the first per day); guests see where they'd place.
+    // A finished climb waits in PENDING until someone is signed in to post it. A guest who signs up or in
+    // afterwards is sent back here by app.js, and the score goes up then (even if midnight has passed).
+    var PENDING = 'bb-treehouse-pending';
+    function flushPending(session) {
+      var p = null;
+      try { p = JSON.parse(localStorage.getItem(PENDING)); } catch (e) {}
+      if (!session || !p) return Promise.resolve();
+      return Auth.submitTreehouseScore(p.day, p.subject, p.score).then(function (saved) {
+        if (p.day === DAYKEY) { state.posted = saved ? 'saved' : 'already'; save(); }
+        localStorage.removeItem(PENDING);
+      }, function (err) {
+        if (/closed/i.test(err && err.message)) localStorage.removeItem(PENDING); // that day's board has shut
+        else throw err;
+      });
+    }
     function loadBoard() {
       var el = document.getElementById('board'), pts = total();
       var head = '<b>Today\'s ' + esc(state.subject) + ' board</b>';
       function say(html) { if (el.isConnected) el.innerHTML = head + html; }
       if (!Auth || !Auth.configured) return say('<p>The leaderboard is offline right now.</p>');
       Auth.ready().then(function (session) {
-        var post = session && !state.posted
-          ? Auth.submitTreehouseScore(state.day, state.subject, pts).then(function (saved) { state.posted = saved ? 'saved' : 'already'; save(); })
-          : Promise.resolve();
-        return post.then(function () { return Auth.treehouseLeaderboard(state.day, state.subject, session ? null : pts); })
+        return flushPending(session)
+          .then(function () { return Auth.treehouseLeaderboard(state.day, state.subject, session ? null : pts); })
           .then(function (b) { say(boardHtml(b, !!session, pts)); });
       }).catch(function () { say('<p>Couldn\'t reach the leaderboard. Your climb is saved on this device.</p>'); });
     }
@@ -669,7 +689,8 @@
       var list = rows.length ? '<ol>' + rows.join('') + '</ol>' : '<p>Nobody\'s on the board yet.</p>';
       if (me) return list + '<p>You\'re #' + me.place + ' of ' + b.players + (state.posted === 'already' && me.score !== pts ? ' (your first climb today counts)' : '') + '.</p>';
       if (signedIn) return list;
-      return list + '<p>Your ' + pts + ' would be #' + b.guest_place + ' of ' + (b.players + 1) + '. <a href="app.html">Sign in</a> to get on the board.</p>';
+      return list + '<p>Your ' + pts + ' would be #' + b.guest_place + ' of ' + (b.players + 1) + '. Add your name to keep it.</p>' +
+        '<div class="save"><a class="go" href="app.html#signup">Save my score</a><a href="app.html#signin">I have an account</a></div>';
     }
 
     // ---------------------------------------------------------------- midnight changeover
@@ -705,6 +726,7 @@
     }
     build();
     render();
+    if (!state.done && Auth && Auth.configured) Auth.ready().then(flushPending).catch(function () {});
     setInterval(function () { tick++; stepBear(); stepCamera(false); if (!still || tick % 600 === 0) draw(); }, 1000 / 14);
     setInterval(countdown, 15000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) countdown(); });

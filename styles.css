@@ -7998,3 +7998,79 @@ body { height: 100vh; height: 100dvh; }
 @media (prefers-reduced-motion: reduce) {
   .tour, .tour *, .tour-hole { animation: none !important; transition: none !important; }
 }
+
+/* ── Treehouse daily game pill, top right ─────── */
+.treehouse-link {
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0 1rem 0 0.45rem;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--s1);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: transform var(--t) var(--ease), border-color var(--t) var(--ease), box-shadow var(--t) var(--ease);
+}
+.treehouse-link:hover { transform: translateY(-1px); border-color: var(--accent-light); box-shadow: var(--s2); }
+.treehouse-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.treehouse-badge {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  /* a slice of the game's sunset */
+  background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
+  box-shadow: inset 0 0 0 2px rgba(42, 23, 18, 0.85);
+}
+.treehouse-badge svg { display: block; margin-top: 3px; transform-origin: 50% 100%; transition: transform 260ms var(--ease); }
+.treehouse-link:hover .treehouse-badge svg { transform: rotate(-5deg); }
+/* Orange dot until today's tree is climbed */
+.treehouse-dot {
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fa4c06;
+  box-shadow: 0 0 0 2px var(--panel);
+}
+.treehouse-link.is-done .treehouse-dot { display: none; }
+@media (max-width: 480px) {
+  .treehouse-play { display: none; }
+  .treehouse-link { padding-right: 0.8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .treehouse-link, .treehouse-badge svg { transition: none; }
+}
+
+/* "Play today's Treehouse" in the sign-in card, for visitors without an account */
+.auth-treehouse {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.1rem 0 0.2rem;
+  padding: 0.7rem 0.9rem 0.7rem 0.7rem;
+  border-radius: var(--r-lg, 14px);
+  border: 1.5px dashed var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color var(--t) var(--ease), background-color var(--t) var(--ease);
+}
+.auth-treehouse:hover { border-color: var(--accent-light); background: var(--panel); }
+.auth-treehouse:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.auth-treehouse > span:nth-child(2) { flex: 1; min-width: 0; }
+.auth-treehouse b { display: block; font-size: 0.95rem; }
+.auth-treehouse small { display: block; font-size: 0.82rem; opacity: 0.7; margin-top: 0.1rem; }
+.auth-treehouse-go { font-weight: 700; color: var(--accent); transition: transform var(--t) var(--ease); }
+.auth-treehouse:hover .auth-treehouse-go { transform: translateX(3px); }
+.auth-treehouse.hidden { display: none; }

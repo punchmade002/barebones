@@ -251,3 +251,26 @@ footer.site { padding: 56px 0 40px; font-size: 15px; }
   html { scroll-behavior: auto; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ================= Treehouse daily game button (header) ================= */
+.btn-tree {
+  min-height: 40px; padding: 0 14px 0 5px; gap: 8px; font-size: 15px; border-radius: 999px;
+  background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink);
+}
+.top-inner > .btn-tree { margin-left: auto; }
+.btn-tree:hover { background: oklch(0.97 0.02 70); }
+.treehouse-badge {
+  position: relative; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
+}
+.treehouse-badge svg { display: block; width: 20px; height: 20px; margin-top: 3px; transform-origin: 50% 100%; transition: transform 260ms var(--ease); }
+.btn-tree:hover .treehouse-badge svg { transform: rotate(-5deg); }
+.treehouse-dot { position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%; background: #fa4c06; box-shadow: 0 0 0 2px var(--paper); }
+.btn-tree.is-done .treehouse-dot { display: none; }
+/* Phones: the logo and both account buttons keep the top row; Treehouse gets its own row beneath. */
+@media (max-width: 560px) {
+  .top-inner { flex-wrap: wrap; height: auto; padding: 12px 0 4px; row-gap: 10px; }
+  .top-inner > .btn-tree { order: 3; flex-basis: 100%; margin-left: 0; justify-content: center; min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { .treehouse-badge svg { transition: none; } }

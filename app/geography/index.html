@@ -27,7 +27,7 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=147" />
+    <link rel="stylesheet" href="./styles.css?v=149" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=15" />
@@ -67,9 +67,8 @@
       <img src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
     </a>
     <div class="profile-avatar-wrap">
-      <a class="calc-link" href="daily.html" aria-label="Treehouse, the daily game" title="Daily game">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M9 21h6"/><path d="M6 11h12l-6-7z"/><path d="M9.5 11v3h5v-3"/></svg>
-      </a>
+      <a class="treehouse-link" id="treehouseLink" href="daily.html" title="Today's Treehouse: the daily game"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label"><span class="treehouse-play">Play </span>Treehouse</span></a>
+      <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done)document.getElementById('treehouseLink').classList.add('is-done')}catch(e){}</script>
       <a class="calc-link" href="leaving-cert-points-calculator/" aria-label="CAO points calculator" title="Points calculator">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.6 13.4h.01M12 13.4h.01M15.4 13.4h.01M8.6 17h.01M12 17h.01M15.4 17h.01" stroke-width="2.6"/></svg>
       </a>
@@ -303,6 +302,7 @@
             <p id="accountStatus" class="auth-status" role="status" aria-live="polite"></p>
             <button id="checkEmailRestart" class="auth-text-button is-outlined hidden" type="button">Wrong email? Start again</button>
             <button id="resendConfirmation" class="auth-text-button is-outlined hidden" type="button">Didn’t get the email? Send it again</button>
+            <a class="auth-treehouse" id="authTreehouse" href="daily.html"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg></span><span><b>Play today's Treehouse</b><small>No account needed. Save your score after.</small></span><span class="auth-treehouse-go" aria-hidden="true">→</span></a>
             <p class="auth-privacy">Your password is never stored by barebones. Authentication is encrypted and your study data is protected per account.</p>
             <a class="auth-privacy-link" href="privacy.html" target="_blank" rel="noopener">Privacy policy<span aria-hidden="true">↗</span></a>
           </div>
@@ -633,7 +633,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=19"></script>
-    <script defer src="./app.js?v=177"></script>
+    <script defer src="./app.js?v=179"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
