@@ -1,12 +1,12 @@
 """Films a real Treehouse round for the demo reel.
 
-    python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|ground ...]
+    python3 promo/treehouse-demo/record.py <master-checkout, e.g. a git worktree of master> [landing|game|ground ...]
 
 Serves the checkout itself (no dev server) and renders at 360x640 CSS px with DPR 3, so the game's
 pixel art stays blocky (its canvas is drawn pixelated) while its text is drawn sharp at 1080x1920.
 Clips land in promo/treehouse-demo/assets/ (gitignored).
 """
-import asyncio, base64, functools, http.server, shutil, subprocess, sys, tempfile, threading
+import asyncio, functools, http.server, shutil, subprocess, sys, tempfile, threading, time
 from pathlib import Path
 
 from playwright.async_api import async_playwright
@@ -130,17 +130,20 @@ async def capture(name):
         browser = await p.chromium.launch()
         page = await browser.new_page(viewport=VIEW, device_scale_factor=DPR)
         await setup(page)
-        cdp = await page.context.new_cdp_session(page)
+        # Headless Chromium's CDP screencast ignores DPR (frames come back 360x640), so film with
+        # back-to-back full-DPR screenshots instead (~50 ms each, faster than the game's 14 fps redraw).
+        filming = True
 
-        def on_frame(ev):
-            frames.append((ev['metadata']['timestamp'], ev['data']))
-            asyncio.ensure_future(cdp.send('Page.screencastFrameAck', {'sessionId': ev['sessionId']}))
+        async def film():
+            while filming:
+                t = time.monotonic()
+                frames.append((t, await page.screenshot(type='png', animations='allow', caret='initial')))
 
-        cdp.on('Page.screencastFrame', on_frame)
-        await cdp.send('Page.startScreencast', {'format': 'png', 'maxWidth': VIEW['width'] * DPR, 'maxHeight': VIEW['height'] * DPR})
+        camera = asyncio.ensure_future(film())
         await page.wait_for_timeout(300)
         await act(page)
-        await cdp.send('Page.stopScreencast')
+        filming = False
+        await camera
         await browser.close()
     return frames
 
@@ -148,12 +151,12 @@ async def capture(name):
 def record(name):
     frames = asyncio.run(capture(name))
     assert len(frames) > 2, f'{name}: only {len(frames)} frames captured'
-    # Screencast sends frames on repaint only, so each frame keeps its real on-screen duration.
+    # Each frame keeps its real on-screen duration.
     tmp = Path(tempfile.mkdtemp())
     lines = []
     for i, (ts, data) in enumerate(frames):
         f = tmp / f'{i:05d}.png'
-        f.write_bytes(base64.b64decode(data))
+        f.write_bytes(data)
         dur = (frames[i + 1][0] - ts) if i + 1 < len(frames) else 0.5
         lines += [f"file '{f}'", f'duration {max(dur, 0.001):.4f}']
     lines.append(f"file '{tmp / f'{len(frames) - 1:05d}.png'}'")
