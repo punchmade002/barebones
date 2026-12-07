@@ -54,6 +54,17 @@
       .brand p.tag { font-size: 32px; }
       .brand .url { font-size: 44px; }
 
+      /* End-card logo: the word sits on an orange pixel plate; a slanted pixel shine sweeps across it */
+      #end-brand { top: 1296px; }
+      #end-brand p.tag { margin-top: 18px; }
+      .plate { position: relative; display: inline-block; padding: 20px 46px 30px; }
+      .plate > i, .shine-clip { position: absolute; clip-path: polygon(0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px, 100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px)); }
+      .plate-ink { inset: 0; background: var(--ink); }
+      .plate-fill { inset: 8px; background: var(--brand); box-shadow: inset 0 8px 0 0 #ff8a4a, inset 0 -12px 0 0 #c43a04; }
+      .shine-clip { inset: 8px; overflow: hidden; }
+      .shine { position: absolute; left: 0; top: 0; width: 216px; height: 180px; }
+      .plate h1 { position: relative; }
+
       /* barebones homepage as a pixel-framed phone screen, kept inside the Reels safe area */
       #home { position: absolute; left: 108px; top: 250px; width: 864px; height: 1536px; z-index: 4; image-rendering: pixelated;
         box-shadow: 0 0 0 12px var(--ink), 0 24px 0 12px var(--ink); }
@@ -79,7 +90,7 @@
       <video id="top" class="shot clip" src="assets/game.mp4" muted data-start="6.0" data-duration="1.6" data-media-start="29.0" data-track-index="0"></video>
 
       <!-- Captions -->
-      <div id="cap-wake" class="sign clip" data-start="0.95" data-duration="1.25" data-track-index="2">Test your<br><b>Leaving Cert</b><br>knowledge</div>
+      <div id="cap-wake" class="sign clip" data-start="0.7" data-duration="1.5" data-track-index="2">Test your<br><b>Leaving Cert</b><br>knowledge</div>
       <div id="cap-free" class="sign clip" data-start="2.3" data-duration="1.55" data-track-index="2">Free on<br><b>barebones</b></div>
       <div id="cap-rare" class="sign clip" data-start="3.95" data-duration="2.05" data-track-index="2">Rarer answer,<br><b>higher climb</b></div>
       <div id="cap-top" class="sign clip" data-start="6.1" data-duration="1.5" data-track-index="2">Reach the<br><b>treehouse</b></div>
@@ -88,7 +99,11 @@
       <img id="end-bg" class="shot clip" src="assets/ground-tall.png" data-start="7.6" data-duration="2.3" data-track-index="0" />
       <div id="bear-end" class="bear clip" data-start="7.6" data-duration="2.3" data-track-index="1"></div>
       <div id="end-brand" class="brand clip" data-start="7.6" data-duration="2.3" data-track-index="2" data-layout-allow-safe-zone>
-        <h1>Treehouse</h1>
+        <div class="plate">
+          <i class="plate-ink"></i><i class="plate-fill"></i>
+          <div class="shine-clip"><svg class="shine" viewBox="0 0 36 30" shape-rendering="crispEdges"></svg></div>
+          <h1>Treehouse</h1>
+        </div>
         <p class="tag">The daily Leaving Cert game</p>
         <p class="url">Free on barebones.ie</p>
       </div>
@@ -103,6 +118,8 @@
       <audio id="sfx-top" src="assets/stamp.wav" data-start="6.9" data-duration="0.65" data-volume="0.55" data-track-index="3"></audio>
       <audio id="sfx-cut4" src="assets/window-close.wav" data-start="7.45" data-duration="0.65" data-volume="0.45" data-track-index="4"></audio>
       <audio id="sfx-end" src="assets/drop.wav" data-start="7.7" data-duration="0.17" data-volume="0.5" data-track-index="3"></audio>
+      <audio id="sfx-shine1" src="assets/success.wav" data-start="7.95" data-duration="0.65" data-volume="0.35" data-track-index="4"></audio>
+      <audio id="sfx-shine2" src="assets/success.wav" data-start="8.95" data-duration="0.65" data-volume="0.3" data-track-index="4"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });
@@ -131,7 +148,21 @@
       tl.to('#pointer', { scale: 1, duration: 0.06, ease: 'steps(1)' }, 3.72);
       // End card: the logo pops, then the lines below it.
       const eb = document.getElementById('end-brand');
-      tl.fromTo(eb.querySelector('h1'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.7);
+      tl.fromTo(eb.querySelector('.plate'), { scale: 0.55 }, { scale: 1, duration: 0.12, ease: 'steps(3)' }, 7.7);
+      // Shine: a wide and a thin band, slanted one 6 px pixel right for every two rows up, drawn as pixel rects.
+      const shine = eb.querySelector('.shine'), rows = [];
+      for (let r = 0; r < 30; r++) {
+        const x = (29 - r) >> 1;
+        rows.push(`<rect x="${x}" y="${r}" width="11" height="1" fill="#ffe2bd"/><rect x="${x + 15}" y="${r}" width="4" height="1" fill="#fff1dc"/>`);
+      }
+      shine.innerHTML = rows.join('');
+      // Two sweeps left to right in pixel steps; the plate flashes bright as each one finishes.
+      const fill = eb.querySelector('.plate-fill');
+      [7.95, 8.95].forEach(t => {
+        tl.fromTo(shine, { x: -230 }, { x: 760, duration: 0.55, ease: 'steps(16)' }, t);
+        tl.set(fill, { backgroundColor: '#ff7a33' }, t + 0.55);
+        tl.set(fill, { backgroundColor: '#fa4c06' }, t + 0.63);
+      });
       eb.querySelectorAll('p').forEach((p, i) => tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 7.72 + i * 0.06));
 
       window.__timelines = window.__timelines || {};
