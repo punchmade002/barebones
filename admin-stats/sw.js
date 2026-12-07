@@ -1,7 +1,7 @@
 /* Keeps the app shell (page, scripts, icons) so it opens instantly and offline.
    Network first, so a new version shows as soon as you're online. Student data
    from Supabase is never cached here. */
-const CACHE = "field-notes-v1";
+const CACHE = "analytics-v1";
 const SHELL = ["./", "./index.html", "./metrics.js", "./dashboard.js", "./manifest.webmanifest", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {

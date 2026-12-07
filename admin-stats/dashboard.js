@@ -92,7 +92,7 @@
       <header class="top reveal">
         <div>
           <div class="kicker">bare bones · user stats ${demo ? '<span class="demo-flag">DEMO DATA</span>' : ""}</div>
-          <h1>Field <em>notes</em></h1>
+          <h1>Analytics<em>.</em></h1>
         </div>
         <div class="controls">
           <div class="seg" role="group" aria-label="Date range">${RANGES.map(([v, l]) => `<button data-range="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
