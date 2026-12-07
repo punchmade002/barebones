@@ -96,6 +96,7 @@
         <div class="controls">
           <div class="seg" role="group" aria-label="Date range">${RANGES.map(([v, l]) => `<button data-range="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
           <button class="btn" id="refresh">${demo ? "Sign in" : "Refresh"}</button>
+          ${demo ? "" : '<button class="btn" id="signout">Sign out</button>'}
           <span class="stamp">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</span>
         </div>
       </header>
@@ -161,6 +162,12 @@
       localStorage.setItem("bb-stats-range", range);
       render();
     }));
+    $("signout")?.addEventListener("click", async () => {
+      await client.auth.signOut();
+      raw = null;
+      $("app").hidden = true;
+      $("gate").hidden = false;
+    });
     $("refresh").addEventListener("click", () => {
       if (demo) { $("app").hidden = true; $("gate").hidden = false; return; }
       load().catch((e) => alert(e.message));
@@ -197,7 +204,9 @@
   function lineChart(m) {
     const pts = m.daily;
     if (!pts.length) return empty();
-    const W = Math.max(320, ($("app").clientWidth || 1200) * 0.62), H = 240, L = 34, R = 12, T = 10, B = 24;
+    const vw = $("app").clientWidth || 1200;
+    // Match the card's real width so text isn't scaled: full width on small screens, 8 of 12 columns otherwise.
+    const W = Math.max(280, vw < 900 ? vw - 60 : ((vw - 56) * 8) / 12 - 58), H = 240, L = 34, R = 12, T = 10, B = 24;
     const max = Math.max(4, ...pts.map((p) => Math.max(p.dau, p.signups)));
     const step = niceStep(max);
     const top = Math.ceil(max / step) * step;
@@ -299,7 +308,7 @@
     if (!max) return empty("No visits recorded yet.");
     const head = `<div></div>${Array.from({ length: 24 }, (_, h) => `<div class="cl">${h % 3 === 0 ? h : ""}</div>`).join("")}`;
     const rows = m.hourGrid.map((row, d) => `<div class="rl">${M.WEEKDAYS[d]}</div>${row.map((v, h) => `<div class="cell" style="background:${seq(v / max)}" data-tip="${M.WEEKDAYS[d]} ${h}:00–${h + 1}:00\n${v} visits"></div>`).join("")}`).join("");
-    return `<div class="heat" style="grid-template-columns:auto repeat(24,1fr)">${head}${rows}</div>
+    return `<div class="scroll"><div class="heat hours" style="grid-template-columns:auto repeat(24,minmax(0,1fr))">${head}${rows}</div></div>
       <div class="scale">Fewer<span class="ramp"></span>More visits</div>`;
   }
 
@@ -312,14 +321,14 @@
     if (!m.cohortRows.length) return empty("No sign-ups yet.");
     const head = `<div class="rl">Joined</div><div class="cl">Size</div>${Array.from({ length: 12 }, (_, k) => `<div class="cl">W${k}</div>`).join("")}`;
     const rows = m.cohortRows.map((c) => `<div class="rl">${date(c.week)}</div><div class="cl" style="align-self:center">${c.size}</div>${c.weeks.map((w, k) => (w == null ? "<div></div>" : `<div class="cell short" style="background:${seq(w.rate)};color:${w.rate > 0.55 ? "var(--panel)" : "var(--ink-2)"}" data-tip="Week of ${date(c.week)} · week ${k}\n${w.n} of ${c.size} studied (${pct(w.rate)})">${pct(w.rate)}</div>`)).join("")}`).join("");
-    return `<div class="heat" style="grid-template-columns:auto auto repeat(12,1fr)">${head}${rows}</div>`;
+    return `<div class="scroll"><div class="heat" style="grid-template-columns:auto auto repeat(12,1fr)">${head}${rows}</div></div>`;
   }
 
   function leaderboard(m) {
     if (!m.top.length) return empty();
-    return `<table><thead><tr><th>Student</th><th>Joined</th><th class="n">Time</th><th class="n">Days</th><th class="n">Visits</th><th>Favourite</th><th>Last seen</th></tr></thead><tbody>
+    return `<div class="scroll"><table><thead><tr><th>Student</th><th>Joined</th><th class="n">Time</th><th class="n">Days</th><th class="n">Visits</th><th>Favourite</th><th>Last seen</th></tr></thead><tbody>
       ${m.top.map((u) => `<tr><td>${esc(u.name)}${u.paid ? '<span class="pill">PAID</span>' : ""}</td><td>${date(u.join)}</td><td class="n">${dur(u.secs)}</td><td class="n">${u.days}</td><td class="n">${u.visits || "—"}</td><td>${esc(title(u.fav))}</td><td>${m.today - u.last === 0 ? "today" : `${m.today - u.last}d ago`}</td></tr>`).join("")}
-    </tbody></table>`;
+    </tbody></table></div>`;
   }
 
   function slipping(m) {

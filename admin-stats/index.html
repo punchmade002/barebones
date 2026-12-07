@@ -2,7 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Field notes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#edebe6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)" />
   <meta name="robots" content="noindex, nofollow" />
   <title>bare bones · field notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -115,7 +124,7 @@
     .segbar { display: flex; gap: 2px; height: 22px; margin: 6px 0 12px; }
     .segbar div { min-width: 3px; }
     .segbar div:first-child { border-radius: 4px 0 0 4px; } .segbar div:last-child { border-radius: 0 4px 4px 0; }
-    .seglist { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px 18px; font-size: .82rem; }
+    .seglist { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px 18px; font-size: .82rem; }
     .seglist b { display: block; font: 500 1.4rem/1.1 var(--serif); }
     .seglist span { color: var(--muted); }
 
@@ -142,6 +151,25 @@
     .gate .primary { background: var(--ink); color: var(--panel); border: 0; flex: 1; }
     .err { color: var(--bad); font-size: .85rem; min-height: 1.2em; margin: 10px 0 0; }
 
+    .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .scroll > .heat { min-width: 640px; }
+    .scroll > .heat.hours { min-width: 0; } /* no text in cells, so 24 columns fit a phone */
+    .heat.hours .cell { aspect-ratio: auto; min-height: 0; height: clamp(16px, 3vw, 30px); }
+    .scroll > table { min-width: 560px; }
+    .wrap { padding-top: max(32px, env(safe-area-inset-top)); padding-left: max(28px, env(safe-area-inset-left)); padding-right: max(28px, env(safe-area-inset-right)); }
+    @media (max-width: 640px) {
+      .wrap { padding: max(18px, env(safe-area-inset-top)) 14px 60px; }
+      header.top { align-items: start; }
+      .controls { width: 100%; }
+      .seg { width: 100%; } .seg button { flex: 1; padding: 7px 6px; }
+      .kpis { grid-template-columns: repeat(2, 1fr); }
+      .kpi { padding: 12px 14px; } .kpi .value { font-size: 1.6rem; }
+      .card { padding: 14px 14px 16px; }
+      .insight { font-size: 1.02rem; padding-right: 0; }
+      .big-trio b { font-size: 1.9rem; }
+      .chapter > h2 { font-size: 1.45rem; }
+      section.chapter { margin-top: 32px; }
+    }
     .reveal { animation: rise .5s cubic-bezier(.2,.7,.2,1) both; }
     @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
     @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
@@ -167,7 +195,15 @@
   <div id="tip" role="tooltip"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="../auth-config.js"></script>
+  <script>
+    // Same public values as the main site's auth-config.js. The publishable key is
+    // meant to be public; admin_analytics() checks admin rights on the server.
+    window.BAREBONES_AUTH_CONFIG = {
+      supabaseUrl: "https://xzncacwvwaxqcwwtpqql.supabase.co",
+      supabasePublishableKey: "sb_publishable_B-1baqgz5mxNq_Rd5hEM9w_XoWoV_Yx",
+    };
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
   <script src="./metrics.js"></script>
   <script src="./dashboard.js"></script>
 </body>
