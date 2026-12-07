@@ -2,8 +2,8 @@
 
     python3 promo/treehouse-demo/record.py <master-checkout> [landing|game|ground ...]
 
-Serves the checkout itself (no dev server), renders at 360x640 CSS px with DPR 1, then
-upscales 3x nearest-neighbour to 1080x1920 so every pixel, text included, is a hard 3x3 block.
+Serves the checkout itself (no dev server) and renders at 360x640 CSS px with DPR 3, so the game's
+pixel art stays blocky (its canvas is drawn pixelated) while its text is drawn sharp at 1080x1920.
 Clips land in promo/treehouse-demo/assets/ (gitignored).
 """
 import asyncio, base64, functools, http.server, shutil, subprocess, sys, tempfile, threading
@@ -16,6 +16,7 @@ OUT = Path(__file__).parent / 'assets'
 PORT = 8792
 BASE = f'http://127.0.0.1:{PORT}'
 VIEW = {'width': 360, 'height': 640}
+DPR = 3
 
 # Guest leaderboard for the film: demo names only, so no real player's username ends up in an ad.
 AUTH_STUB = """window.BarebonesAuth = {
@@ -108,7 +109,7 @@ async def ground_still():
     """The opener's backdrop: the ground at the foot of the tree with the bear hidden, plus where he stands."""
     async with async_playwright() as p:
         browser = await p.chromium.launch()
-        page = await browser.new_page(viewport=VIEW, device_scale_factor=1)
+        page = await browser.new_page(viewport=VIEW, device_scale_factor=DPR)
         await world_page(page, "(G, qs) => ({ answers: [], started: true, day: G.dayKey(new Date()), subject: 'Chemistry', qs })")
         box = await page.evaluate("""() => { const b = document.getElementById('bear'), r = b.getBoundingClientRect();
           b.style.visibility = 'hidden'; return { x: r.x, y: r.y, w: r.width, h: r.height }; }""")
@@ -127,7 +128,7 @@ async def capture(name):
     frames = []
     async with async_playwright() as p:
         browser = await p.chromium.launch()
-        page = await browser.new_page(viewport=VIEW, device_scale_factor=1)
+        page = await browser.new_page(viewport=VIEW, device_scale_factor=DPR)
         await setup(page)
         cdp = await page.context.new_cdp_session(page)
 
@@ -136,7 +137,7 @@ async def capture(name):
             asyncio.ensure_future(cdp.send('Page.screencastFrameAck', {'sessionId': ev['sessionId']}))
 
         cdp.on('Page.screencastFrame', on_frame)
-        await cdp.send('Page.startScreencast', {'format': 'png', 'maxWidth': VIEW['width'], 'maxHeight': VIEW['height']})
+        await cdp.send('Page.startScreencast', {'format': 'png', 'maxWidth': VIEW['width'] * DPR, 'maxHeight': VIEW['height'] * DPR})
         await page.wait_for_timeout(300)
         await act(page)
         await cdp.send('Page.stopScreencast')
