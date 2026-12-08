@@ -4,6 +4,8 @@ import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider
 import {Reel01} from './Reel01';
 import {Reel02} from './Reel02';
 import {Reel02b} from './Reel02b';
+import {Reel03, REEL03_FRAMES} from './Reel03';
+import {Reel04, REEL04_FRAMES} from './Reel04';
 import {V1, V1_FRAMES} from './v1/Reel';
 import {V2, V2_FRAMES} from './v2/Reel';
 import {V3, V3_FRAMES} from './v3/Reel';
@@ -15,6 +17,8 @@ const Root = () => (
   <>
     <Composition id="Reel01" component={Reel01} durationInFrames={538} fps={30} width={1080} height={1920} />
     <Composition id="Reel02" component={Reel02} durationInFrames={482} fps={30} width={1080} height={1920} />
+    <Composition id="Reel03" component={Reel03} durationInFrames={REEL03_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Reel04" component={Reel04} durationInFrames={REEL04_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel02b" component={Reel02b} durationInFrames={482} fps={30} width={1080} height={1920} />
     <Folder name="Reel02-variants">
       <Composition id="V1" component={V1} durationInFrames={V1_FRAMES} fps={30} width={1080} height={1920} />

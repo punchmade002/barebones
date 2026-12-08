@@ -1,0 +1,148 @@
+// Pieces shared by Reels 03 and 04 (see REEL_RULES.md). Layout for these takes: the face sits lower than in
+// Reel 02 (chin ≈ y 1020–1080 after the FRAME lift below), so captions sit at the very bottom of the safe area
+// (y 1500–1590) and the feature window fills the gap between chin and captions: x 140–940, y 1110–1480.
+import {Video} from '@remotion/media';
+import React from 'react';
+import {AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {clamp, fontFamily, out, Sfx, snap} from './Graphics';
+
+export const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
+// Lifts the face ~110 px: zoom 1.15 from the top edge, then shift up by exactly the extra height so no edge shows.
+export const FRAME = {filter: TAN, scale: 1.15, transformOrigin: '50% 0%', translate: '0 -288px'} as const;
+export const CAPTIONS_PLACE = {position: 'absolute', left: 0, right: 0, bottom: 330} as const;
+
+const BOX = {left: 140, top: 1110, width: 800, height: 370} as const;
+
+// One pop-up card on the centre line; snaps up in 6 frames, drops away in 4.
+const Card: React.FC<{readonly length: number; readonly children: React.ReactNode; readonly bg?: string}> = ({length, children, bg = '#EDEBE6'}) => {
+	const f = useCurrentFrame();
+	const inP = interpolate(f, [0, 6], [0, 1], {...clamp, easing: snap});
+	const outP = interpolate(f, [length - 4, length], [0, 1], {...clamp, easing: out});
+	return (
+		<>
+			<div
+				style={{
+					position: 'absolute',
+					...BOX,
+					borderRadius: 28,
+					overflow: 'hidden',
+					background: bg,
+					border: '5px solid #EDEBE6',
+					boxShadow: '0 24px 60px rgba(0,0,0,0.45)',
+					opacity: inP * (1 - outP),
+					translate: `0 ${(1 - inP) * 140 + outP * 60}px`,
+					scale: 0.7 + 0.3 * inP,
+				}}
+			>
+				{children}
+			</div>
+			<Sfx at={0} src="drop" volume={0.35} />
+		</>
+	);
+};
+
+// A live app clip (1080×1920) in the window: fy = the clip's y pixel to centre on, z = zoom (1 = native size).
+export const FeatureClip: React.FC<{readonly at: number; readonly length: number; readonly src: string; readonly from?: number; readonly fy: number; readonly z?: number}> = ({
+	at,
+	length,
+	src,
+	from = 0,
+	fy,
+	z = 1,
+}) => (
+	<Sequence from={at} durationInFrames={length} name={src}>
+		<Card length={length}>
+			<Video
+				src={staticFile(`clips/${src}.mp4`)}
+				trimBefore={Math.round(from * 30)}
+				muted
+				style={{position: 'absolute', width: 1080 * z, height: 1920 * z, left: (BOX.width - 1080 * z) / 2, top: BOX.height / 2 - fy * z}}
+			/>
+		</Card>
+	</Sequence>
+);
+
+// English quote learner: the blank fills with the missing word (Othello, Act 1 Scene 1).
+export const QuoteCard: React.FC<{readonly at: number; readonly length: number}> = ({at, length}) => (
+	<Sequence from={at} durationInFrames={length} name="Quote card">
+		<Card length={length}>
+			<QuoteInner />
+		</Card>
+	</Sequence>
+);
+const QuoteInner = () => {
+	const f = useCurrentFrame();
+	const fill = interpolate(f, [12, 18], [0, 1], {...clamp, easing: snap});
+	return (
+		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', fontFamily, textAlign: 'center', gap: 18}}>
+			<div style={{fontWeight: 800, fontSize: 34, color: '#fa4c06', letterSpacing: '0.08em'}}>OTHELLO · IAGO</div>
+			<div style={{fontWeight: 900, fontSize: 70, color: '#1A1916', lineHeight: 1.1, whiteSpace: 'nowrap'}}>
+				“I am not{' '}
+				<span style={{display: 'inline-block', minWidth: 190, borderBottom: '6px solid #1A1916', color: '#fa4c06'}}>
+					<span style={{display: 'inline-block', opacity: fill, translate: `0 ${(1 - fill) * 30}px`}}>what</span>
+				</span>{' '}
+				I am.”
+			</div>
+			<Sfx at={12} src="tick" volume={0.5} />
+		</AbsoluteFill>
+	);
+};
+
+// "Free": a price that drops to €0, with the URL.
+export const ZeroCard: React.FC<{readonly at: number; readonly length: number}> = ({at, length}) => (
+	<Sequence from={at} durationInFrames={length} name="€0 card">
+		<Card length={length} bg="#1A1916">
+			<ZeroInner />
+		</Card>
+	</Sequence>
+);
+const ZeroInner = () => {
+	const f = useCurrentFrame();
+	const slam = interpolate(f, [6, 11], [1.5, 1], {...clamp, easing: out});
+	return (
+		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', fontFamily, gap: 6}}>
+			<div style={{fontWeight: 900, fontSize: 190, lineHeight: 1, color: '#fa4c06', scale: f < 6 ? 0 : slam}}>€0</div>
+			<div style={{fontWeight: 800, fontSize: 44, color: '#EDEBE6'}}>barebones.ie</div>
+			<Sfx at={6} src="stamp" volume={0.45} />
+		</AbsoluteFill>
+	);
+};
+
+// Full-screen beat: the Studyclix logo slams onto public-domain Castle Bravo test footage (1954, US gov).
+export const StudyclixNuke: React.FC<{readonly length: number}> = ({length}) => {
+	const f = useCurrentFrame();
+	const flash = interpolate(f, [0, 5], [1, 0], clamp);
+	const slam = interpolate(f, [3, 9], [2.2, 1], {...clamp, easing: out});
+	// Shake decays over ~20 frames; translation only (no rotation, see rules).
+	const amp = interpolate(f, [9, 30], [26, 0], clamp);
+	const dx = Math.sin(f * 2.7) * amp;
+	const dy = Math.cos(f * 3.3) * amp;
+	return (
+		<AbsoluteFill style={{backgroundColor: '#000'}}>
+			<Video src={staticFile('ext/bravo.mp4')} playbackRate={2} muted style={{width: '100%', height: '100%', objectFit: 'cover', scale: 1 + f * 0.004}} />
+			<Img
+				src={staticFile('ext/studyclix.svg')}
+				style={{
+					position: 'absolute',
+					left: 120,
+					top: 770,
+					width: 840,
+					opacity: f < 3 ? 0 : 1,
+					scale: slam,
+					translate: `${dx}px ${dy}px`,
+					filter: 'drop-shadow(0 10px 30px rgba(0,0,0,0.7))',
+				}}
+			/>
+			<AbsoluteFill style={{backgroundColor: '#fff', opacity: flash}} />
+			<Sfx at={0} src="success" volume={0.55} />
+			<Sfx at={3} src="stamp" volume={0.6} />
+			<Sequence from={length - 2} layout="none">
+				<Sfx at={0} src="window-close" volume={0.3} />
+			</Sequence>
+		</AbsoluteFill>
+	);
+};
+
+// [word, start s, end s, page break after?] in source seconds → BrandCaptions input.
+export const words = (ws: ReadonlyArray<readonly [string, number, number, boolean?]>) =>
+	ws.map(([w, s, e, br]) => ({text: ` ${w}`, startMs: Math.round(s * 1000), endMs: Math.round(e * 1000), timestampMs: null, confidence: null, ...(br ? {pageBreakAfter: true} : {})}));
