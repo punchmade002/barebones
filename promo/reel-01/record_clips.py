@@ -229,7 +229,20 @@ async def collapse_act(page):
     await tap(page, page.locator('.crunch-reveal:visible'), 1900)  # faded points vanish, "Crunch Mode hid 75% of this page"
 
 
+async def maths_setup(page):
+    # standalone page: no app user to seed
+    await page.goto(f'{BASE}/maths-learn.html?skill=alg-fractions-add')
+    await page.wait_for_load_state('networkidle')
+
+
+async def maths_act(page):
+    await page.wait_for_timeout(900)
+    await scroll(page, 900, 2200)
+    await page.wait_for_timeout(700)
+
+
 CLIPS = {
+    'maths': (maths_setup, maths_act),
     'grade': (grade_setup, grade_act),
     'faded': (faded_setup, faded_act),
     'collapse': (collapse_setup, collapse_act),
