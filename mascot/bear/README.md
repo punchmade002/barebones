@@ -11,6 +11,7 @@ A pixel-art bear in an orange scarf who lives on top of the chat bar. There are 
 | `bear-sheet.png` / `bear-sheet@4x.png` | Sprite sheet: one row per animation, 40×40 px cells (160×160 at 4x) |
 | `bear-sheet.json` | Row, frame count and fps for each animation in the sheet |
 | `gifs/bear-*.gif` | Animated previews of each state, at 4x, with transparency |
+| `tools/add_frames.py` | Draws rows 8+ (plead to tomb) and writes them into the sheet, the 4x sheet, the JSON, the JS and the gifs. Run `python3 mascot/bear/tools/add_frames.py`; it rebuilds from rows 0-7, so rerunning is safe. `tools/clap.json` holds the hand-drawn clap poses |
 
 ## States
 
