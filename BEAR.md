@@ -471,8 +471,10 @@ Proposed weights (check against measured cost before launch):
   sleeps when the app's idle, jumps on a correct answer.
 - **Click him to open the chat window.** The chat knows which subject and chapter
   is on screen.
-- **New art needed:** the wide-eyed "Promise?" pose. It's not in `bear-sheet.png`
-  yet.
+- **Art for the Promise and missed-session screens** is in the sheet (2026-12-08):
+  `plead` (3 hold stages), `clap`, `sad`, `cry`, `dead`, `ko`, `ghost`, and the
+  `cloud` and `tomb` props. Mockups: `mascot/bear/promise-mockup.html`,
+  `mascot/bear/missed-mockup.html`.
 
 ### Quality
 

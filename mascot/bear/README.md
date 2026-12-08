@@ -23,6 +23,15 @@ A pixel-art bear in an orange scarf who lives on top of the chat bar. There are 
 | `wave` | 8 | Waves |
 | `sleep` | 12 | Naps with little Zs floating up |
 | `surprise` | 6 | Jumps with a "!" (plays once, then holds) |
+| `plead` | 3 | Looks up with eyes that widen and well up, one frame per stage of the Promise hold (plays once; use `still('plead', i)`) |
+| `clap` | 16 | Short-armed happy claps: three claps and a little hop, on a 2-second loop |
+| `sad` | 1 | Looks down, sad brows, small frown (one missed session) |
+| `cry` | 4 | Big wet eyes, tears running down (two missed) |
+| `dead` | 1 | Crosses for eyes, tongue out, still standing (three missed) |
+| `ko` | 1 | The same, lying flat on his side, head to the left |
+| `ghost` | 1 | Pale, semi-transparent ghost with a halo; float it up out of `ko` (the GIF preview loses the fade) |
+
+Props, drawn in the same 40×40 cells but not poses: `cloud` (6 frames, a rain cloud for over his head) and `tomb` (a headstone reading RIP, grass on row 32).
 
 Each frame is 40×40 sprite pixels. **Row 32 sits on the top edge of the chat bar**, and nothing is drawn below it.
 
@@ -61,5 +70,6 @@ The bar needs `overflow: visible`, because he stands above it. If the bar's `pos
 var bear = new BearMascot(document.querySelector('.somewhere'), { scale: 4, anim: 'idle' });
 bear.play('sleep');
 bear.setFlip(true);   // face left
+bear.still('plead', 2);   // hold one frame
 bear.destroy();
 ```

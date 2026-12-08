@@ -46,6 +46,56 @@
       "frames": 6,
       "fps": 8,
       "loop": false
+    },
+    "plead": {
+      "row": 8,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "note": "Promise hold: show frame 0, 1, 2 as the hold fills"
+    },
+    "clap": {
+      "row": 9,
+      "frames": 16,
+      "fps": 8
+    },
+    "sad": {
+      "row": 10,
+      "frames": 1,
+      "fps": 1
+    },
+    "cry": {
+      "row": 11,
+      "frames": 4,
+      "fps": 3
+    },
+    "dead": {
+      "row": 12,
+      "frames": 1,
+      "fps": 1
+    },
+    "ko": {
+      "row": 13,
+      "frames": 1,
+      "fps": 1
+    },
+    "ghost": {
+      "row": 14,
+      "frames": 1,
+      "fps": 1,
+      "note": "semi-transparent: draw it floating up from 'ko'"
+    },
+    "cloud": {
+      "row": 15,
+      "frames": 6,
+      "fps": 8,
+      "prop": true
+    },
+    "tomb": {
+      "row": 16,
+      "frames": 1,
+      "fps": 1,
+      "prop": true
     }
   }
 }
