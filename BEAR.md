@@ -204,24 +204,31 @@ and pushes a subject), `tests/kb.test.ts` (SQL tests on PGlite).
 - **Chunk size: one notes block** (heading + paragraph + points + exam tip). A
   point alone is too thin to search, and a subsection is too long to send. Each
   block lists its Crunch point ids, so a point id still finds its block.
-- **Kinds and sources** (Biology: 8,877 chunks, about 4.7 MB of text):
+- **Kinds and sources** (Biology: 9,007 chunks, about 4.7 MB of text):
 
 | Kind | Count | One chunk is | Source |
 |---|---|---|---|
 | `note` | 1,662 | a notes block | `content/biology/*.json` |
 | `flashcard` | 1,778 | a key term + definition | same files, `keyTerms` |
-| `practice` | 483 | a written question + model answer | same files, `questions` |
+| `practice` | 607 | a written question + model answer | same files, `questions` (483), plus each chapter's "Chapter review" questions from the app's JS (124) |
 | `exam` | 3,881 | a past-paper part: wording, marks, scheme points, the app's model answer | rebuild state + `biology-exam-questions.js` |
 | `mcq` | 1,053 | a point-MCQ + its answer | `biology-point-mcqs.js` |
-| `exam-guide` | 20 | an exam-day or per-question tip | `biology-exam-info.js` |
+| `exam-guide` | 26 | an exam-day tip, the exam-day timeline, a per-question tip, or a part of the coursework guide | `biology-exam-info.js`, `aac-guides.js` |
 | `strategy`, `app` | 0 | the playbook and `BEAR_APP.md`, once written | |
 
 - **Exam parts** come from the exam-bank rebuild state, which is git-ignored and
   lives only in the main checkout, so the import runs from there. Parts are
   filed under the subsections their Crunch exam tags point at, else the app's
-  notes refs, else the syllabus refs. Parts that are off the current course say
-  so in their text ("Not on the current course."), 395 of them. 384 parts have
-  no model answer because the app marks them as a notes gap.
+  notes refs, else the outcome ids in the rebuild state; only 7 parts (all old
+  course) end up with no subsection. 300 parts are off the current course: their
+  title says "(old course)", the line under the header says "Not on the current
+  course.", and search and section lookups leave them out unless asked
+  (`old_course`). The off-course flag comes from the app's bank, so Bear agrees
+  with the app and Crunch. 384 parts have no model answer because the app marks
+  them as a notes gap.
+- **Crunch values per point**: each note chunk carries its points' Crunch levels
+  in `meta.levels`, and each MCQ its own in `meta.level`, for weighing weakness
+  × value on the server.
 - **Keyword search** (`kb_search`): Postgres full-text search, no embeddings.
   Chunks with every search word rank first, then chunks with any of them.
   Excluded words ("-word") are ignored. About 10 ms over all of Biology. It
@@ -229,10 +236,12 @@ and pushes a subject), `tests/kb.test.ts` (SQL tests on PGlite).
   sentences are noisier, so Bear should search with keywords, not paste the
   question.
 - **Section lookup** (`kb_section`): everything under a chapter, subsection,
-  point or chunk id. Notes come first, then flashcards, practice, quick checks
-  and exam parts. At most 200 rows come back, with a `total`. A whole chapter
-  with every kind is several hundred rows, so `get_section` should pass kinds or
-  use a subsection.
+  point or chunk id. An exam part tagged to subsections in two chapters shows
+  under both. Notes come first, then flashcards, practice, quick checks and exam
+  parts. At most 200 rows come back, with a `total`, and `skip` pages through
+  the rest. A whole chapter with every kind runs to tens of thousands of
+  tokens, so `get_section` (step 2) should default to notes and ask for other
+  kinds explicitly.
 - **Import and sync**: `python3 scripts/kb_import.py biology --push` upserts only
   chunks whose hash changed, then deletes the subject's chunks the import no
   longer produces. It refuses to delete everything, and stops before deleting
@@ -473,6 +482,38 @@ Proposed weights (check against measured cost before launch):
   (user_id, rating, question, answer, created_at), readable by admins via
   `public.is_admin()`. Not `public.feedback`, which is the student reply inbox.
 
+### Learning data, pooled and anonymised (added 2026-12-08)
+
+Every answer in the app is a data point about how students learn. Pooled across
+all students, it shows which points the whole cohort fails and which wrong ideas
+they hold: a misconception map from real data, and a strong asset for investors.
+Collect as much as possible from launch, built so it is anonymous from the start.
+
+- **Anonymous event pool from day one**: a table `answer_events` with **no
+  user id**: item id, point id, option chosen, right/wrong, diagnosed error type
+  and root-cause point, level (HL/OL), subject, exam year, week, app version.
+  Written by the Edge Function, which drops the user before saving. No free
+  text: written answers contribute only their diagnosis, never their words.
+- **Per-student history stays in the account data** (per-point scores, the
+  profile), which is personal data. Statistics computed from it (learning
+  curves, what study patterns go with improvement) are published or shown only
+  for groups of at least a minimum size, so no student can be singled out.
+- **Outcomes, opt-in later**: the most valuable link is practice against real
+  results. In August, students can choose to share their Leaving Cert grades.
+  Optional, asked separately, never a condition of using the app.
+- **Uses**: misconception and exam-error chunks for Bear; which points to
+  re-teach or re-write; difficulty for each question; Crunch weights; investor
+  and partner reporting in aggregate.
+- **Not for sale.** `privacy.html` promises "we don't sell your data". Pooled
+  statistics aren't personal data, but the pitch is the data as a product
+  advantage, not something sold.
+- **Before collecting**: the step that makes data anonymous is itself
+  processing of personal data, so it needs a legal basis (legitimate interest,
+  with a written assessment) and a line in `privacy.html`. Large-scale processing
+  of children's data calls for a DPIA under the Data Protection Commission's
+  guidance for child-oriented services. Have a solicitor check this before the
+  data is pitched to investors.
+
 ### Privacy (ships with Bear)
 
 Many students are under 18, so Bear keeps as little as possible. These defaults
@@ -489,6 +530,10 @@ can be changed, but something must be set before launch.
   the student, deleted with the account, and never holds wellbeing or health
   details. `privacy.html` gets a line under *What we collect*: *Bear's notes on
   how you study (goals, what helps you learn), which you can see and delete.*
+- **Learning data** (see above): `privacy.html` gets a line under *Why we use
+  it*: *To improve barebones and understand how students learn: our legitimate
+  interest. We turn test answers into anonymous statistics that can't identify
+  you.* The grades opt-in, when built, gets its own consent line.
 - **Under-16s.** `privacy.html` already requires a parent or guardian to agree
   before an under-16 creates an account. That covers the whole service, Bear
   included; the Bear line below makes it explicit.
@@ -554,3 +599,5 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
   Master fair-use cap.
 - **Profile condensing.** Which model condenses an over-long profile, and how
   often. Should parents or teachers ever see it? (Not for now.)
+- **Minimum group size** for statistics from account data (e.g. 20 students),
+  and whether `answer_events` needs coarser fields while numbers are small.
