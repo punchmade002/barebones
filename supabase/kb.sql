@@ -20,7 +20,6 @@ create table if not exists public.kb_chunks (
   body text not null,
   meta jsonb not null default '{}'::jsonb,
   hash text not null,
-  updated_at timestamptz not null default now(),
   -- Titles weigh more than body text when ranking keyword matches.
   fts tsvector generated always as (
     setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
@@ -36,8 +35,7 @@ create index if not exists kb_chunks_points_idx on public.kb_chunks using gin (p
 create table if not exists public.kb_maps (
   subject text primary key check (subject ~ '^[a-z0-9-]{1,40}$'),
   map jsonb not null,
-  prompt text not null,
-  updated_at timestamptz not null default now()
+  prompt text not null
 );
 
 alter table public.kb_chunks enable row level security;
@@ -60,10 +58,13 @@ language sql
 stable
 set search_path = ''
 as $$
-  with query as (
-    select websearch_to_tsquery('english', q) as all_words,
-           -- websearch_to_tsquery joins words with &; swapping to | matches any of them.
-           replace(websearch_to_tsquery('english', q)::text, ' & ', ' | ')::tsquery as any_word
+  -- Excluded words ("-word") are dropped: in the any-word query they would become
+  -- "or not word", which matches almost everything. Bear searches for things, not around them.
+  with cleaned as (
+    select websearch_to_tsquery('english', regexp_replace(coalesce(q, ''), '(^|\s)-\S*', '\1', 'g')) as all_words
+  ), query as (
+    -- websearch_to_tsquery joins words with &; swapping to | matches any of them.
+    select all_words, replace(all_words::text, ' & ', ' | ')::tsquery as any_word from cleaned
   )
   select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta,
          -- Normalisation 32 keeps ts_rank_cd below 1, so the +1 for matching every word always wins.
@@ -77,24 +78,28 @@ as $$
 $$;
 
 -- Everything filed under one id: a chapter (bio13), a subsection (bio13-s3), a point
--- (bio13-s3.2.4) or a chunk id, in note order.
+-- (bio13-s3.2.4) or a chunk id. Notes first in note order, then flashcards, practice,
+-- quick checks and exam parts. A chapter with every kind runs to hundreds of rows, so
+-- at most 200 come back and `total` says how many matched: pass kinds to narrow it.
 create or replace function public.kb_section(
   ref text,
   subj text,
   kinds text[] default null
 )
 returns table (id text, kind text, chapter_id text, subsection_ids text[], point_ids text[],
-               title text, body text, meta jsonb)
+               title text, body text, meta jsonb, total integer)
 language sql
 stable
 set search_path = ''
 as $$
-  select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta
+  select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta,
+         (count(*) over ())::integer
   from public.kb_chunks c
   where c.subject = subj
     and (kinds is null or c.kind = any(kinds))
     and (c.id = ref or c.chapter_id = ref or ref = any(c.subsection_ids) or ref = any(c.point_ids))
-  order by c.ord, c.id
+  order by array_position(array['note', 'flashcard', 'practice', 'mcq', 'exam', 'exam-guide', 'strategy', 'app'], c.kind),
+           c.ord, c.id
   limit 200;
 $$;
 

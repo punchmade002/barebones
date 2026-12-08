@@ -33,6 +33,8 @@ Deno.test("search puts chunks with every word first, then any word", async () =>
   const ids = r.rows.map((x) => x.id);
   assert(ids[0] === "bio13-s1.0", `all-words chunk first, got ${ids}`);
   assert(ids.includes("bio13-s3.0") && ids.includes("bio13-s1.k0"), `any-word chunks still found, got ${ids}`);
+  const neg = await pg.query<{ id: string }>(`select id from public.kb_search('catalyst -enzyme', 'biology')`);
+  assert(neg.rows.length === 2, `"-word" is ignored, not turned into "or not word": ${neg.rows.map((x) => x.id)}`);
   const none = await pg.query(`select id from public.kb_search('the', 'biology')`);
   assert(none.rows.length === 0, "a stopword-only query finds nothing rather than failing");
 });
@@ -49,7 +51,9 @@ Deno.test("section finds by chapter, subsection, point or id, in note order", as
   const pg = await db();
   const ids = async (ref: string) =>
     (await pg.query<{ id: string }>(`select id from public.kb_section($1, 'biology')`, [ref])).rows.map((x) => x.id);
-  assert(JSON.stringify(await ids("bio13")) === JSON.stringify(["bio13-s1.0", "bio13-s1.k0", "bio13-s3.0"]), "chapter in ord order");
+  assert(JSON.stringify(await ids("bio13")) === JSON.stringify(["bio13-s1.0", "bio13-s3.0", "bio13-s1.k0"]), "notes first, then flashcards");
+  const t = await pg.query<{ total: number }>(`select total from public.kb_section('bio13', 'biology', array['note'])`);
+  assert(t.rows.length === 2 && t.rows[0].total === 2, "total counts every match");
   assert(JSON.stringify(await ids("bio13-s1")) === JSON.stringify(["bio13-s1.0", "bio13-s1.k0"]), "subsection");
   assert(JSON.stringify(await ids("bio13-s1.0.0")) === JSON.stringify(["bio13-s1.0"]), "point id finds its block");
 });

@@ -24,8 +24,11 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
+
+SUBSECTION_ID = re.compile(r"[a-z]+[a-z-]*\d+-s\d+")
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -95,7 +98,9 @@ def exam_chunks(subject, bank, states, tags, refs):
             points = sorted({pid for tl, groups in tags.get(qid, {}).items() if label.startswith(tl)
                              for g in groups for pid in g["of"]})
             app = models.get(label, {})
-            subsections = sorted({pid.rsplit(".", 2)[0] for pid in points}) or sorted(set(app.get("notesRefs") or [])) \
+            # Some bank notesRefs are placeholders like "question", so keep only real subsection ids.
+            notes_refs = {r for r in app.get("notesRefs") or [] if SUBSECTION_ID.fullmatch(r)}
+            subsections = sorted({pid.rsplit(".", 2)[0] for pid in points}) or sorted(notes_refs) \
                 or sorted({sid for ref in p.get("loIds", []) for sid in refs.get(ref, [])})
             lines = [f"LC {subject.capitalize()} {level} {q['year']}, Question {q['questionNumber']} {label} ({p.get('marks', 0)} marks)",
                      f"Q: {p['text']}"]
@@ -106,7 +111,7 @@ def exam_chunks(subject, bank, states, tags, refs):
             if p.get("offSpec"):
                 lines.append("Not on the current course.")
             # The bank files a whole question under one chapter; a part's own tags are more precise.
-            chapter = subsections[0].rsplit("-s", 1)[0] if subsections else q.get("chapterId")
+            chapter = subsections[0].rsplit("-s", 1)[0] if subsections else (q.get("chapterId") or None)
             out.append(chunk(subject, f"{qid}.{part_slug(label)}", "exam", chapter, subsections, points,
                              100_000 + k, f"{q['year']} {level} Q{q['questionNumber']} {label}", "\n".join(lines),
                              {"question": qid, "year": q["year"], "level": q["level"], "marks": p.get("marks", 0),
@@ -203,8 +208,11 @@ def rest(url, key, method, path, body=None, prefer=None):
     if prefer:
         headers["Prefer"] = prefer
     data = json.dumps(body).encode() if body is not None else None
-    with urlopen(Request(f"{url.rstrip('/')}/rest/v1/{path}", data=data, method=method, headers=headers), timeout=60) as r:
-        raw = r.read()
+    try:
+        with urlopen(Request(f"{url.rstrip('/')}/rest/v1/{path}", data=data, method=method, headers=headers), timeout=60) as r:
+            raw = r.read()
+    except HTTPError as e:  # PostgREST's JSON body says what went wrong; the status line alone doesn't
+        raise SystemExit(f"{method} {path.split('?')[0]} failed: {e.code} {e.read().decode()[:500]}")
     return json.loads(raw) if raw else None
 
 
@@ -234,7 +242,7 @@ def self_test():
     assert a["hash"] == chunk("biology", "x", "note", "bio1", ["bio1-s1"], [], 0, "T", "body ")["hash"]  # body is stripped
     assert a["hash"] != chunk("biology", "x", "note", "bio1", ["bio1-s1"], [], 0, "T", "body2")["hash"]
     bank = {"s-pp-2024-higher-q1": {"level": "higher", "year": 2024, "questionNumber": 1, "chapterId": "c1",
-                                     "parts": [{"label": "(a)(i)", "model": "M"}]}}
+                                     "parts": [{"label": "(a)(i)", "model": "M"}, {"label": "(b)", "notesRefs": ["question"]}]}}
     states = {"s-pp-2024-higher-q1": {"parts": [{"label": "(a)(i)", "text": "Q?", "marks": 3, "schemePoints": ["P"], "loIds": ["1.1"]},
                                                 {"label": "(b)", "text": "Q2?", "marks": 6, "loIds": ["1.1"], "offSpec": True}]}}
     tags = {"s-pp-2024-higher-q1": {"(a)": [{"k": 1, "of": ["c1-s2.0.3"]}]}}
