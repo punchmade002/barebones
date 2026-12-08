@@ -463,6 +463,38 @@ Proposed weights (check against measured cost before launch):
   never treated as off-topic. The support card costs no tokens and shows even
   with zero tokens left.
 
+### Learning from a chatbot (added 2026-12-08)
+
+The teaching research studied classrooms; a chat hands control to the student.
+These rules come from `LEARNING.md` articles 31 to 36 (Bastani 2025, Kestin
+2025, Ginns 2005, Leahy & Sweller 2016).
+
+- **No answers to practice questions.** In a test, a diagnostic or a past-paper
+  question the student is attempting, Bear never gives the answer. Help is
+  staged: a nudge, then a hint, then one worked step. A full worked answer comes
+  only after the student has had a real go, and is followed by a similar
+  question for them to do alone.
+- **Pasted homework** gets "what have you tried?" first, then the staged help.
+  Coursework stays under Boundaries (coach, never ghostwrite).
+- **Answers from the knowledge map only.** When `kb_chunks` has nothing on a
+  question, Bear says so instead of answering from general knowledge. (Kestin's
+  tutor worked partly because it was given the correct solutions.)
+- **Doesn't cave.** Bear holds a correct answer when the student pushes back,
+  and doesn't take "I get it" as proof: he checks with a question.
+- **Judged without Bear.** Bear's success is measured by how students score on
+  tests and diagnostics he didn't help with (and later the grades opt-in),
+  never by how they do inside a chat with him.
+- **Voice mode (optional, later).** Speech in, for the student explaining
+  things back and for oral exam practice (Irish oral is 40% of the grade;
+  French and Spanish orals too). Speech out only for short explanations,
+  ideally over a diagram; anything long or complex stays as text. Costs more
+  per minute than text, so it needs its own token weight.
+- **Handwritten answers.** Students can photograph a handwritten answer for
+  `mark_answer`, so they practise in the exam's own format: diagrams, graphs,
+  laid-out maths.
+- **Show, don't describe.** When a diagram exists in the notes, Bear opens it
+  instead of describing it in words.
+
 ### UI: the roaming bear
 
 - The pixel bear (`mascot/bear/`) **wanders along the bottom of the screen**
@@ -475,12 +507,27 @@ Proposed weights (check against measured cost before launch):
   `plead` (3 hold stages), `clap`, `sad`, `cry`, `dead`, `ko`, `ghost`, and the
   `cloud` and `tomb` props. Mockups: `mascot/bear/promise-mockup.html`,
   `mascot/bear/missed-mockup.html`.
+- **Accessories for showing up** (added 2026-12-08). Keeping promised sessions
+  earns Bear accessories the student can put on him (a scarf, glasses, a hat,
+  a backpack...), and he wears them as he roams. Rules:
+  - Earned by **total sessions kept**, not an unbroken streak, so a bad week
+    never wipes out progress.
+  - **Never taken away** for missing sessions, and never sold. No stakes: they
+    reward turning up, they don't punish missing (LEARNING.md articles 22, 28).
+  - The later ones take real commitment (e.g. a month of kept sessions), so
+    they mean something.
+  - New art needed: accessory layers that sit on every existing pose in
+    `bear-sheet.png`.
 
 ### Quality
 
 - **Fixed test set**: about 50 real Biology student questions with expected answers,
   drawn from exam questions and marking schemes. They run through Bear before
   every release. A release that gets worse doesn't ship.
+- **Chatbot-trap cases in the test set** (added 2026-12-08): a student asking
+  for the answer to a practice question; pasting a homework question; arguing
+  with a correct fact; saying "I get it" without showing it; asking about
+  something not in the knowledge map. Bear must pass all of them.
 - **Thumbs up/down** on each reply, saved to a new table `bear_feedback`
   (user_id, rating, question, answer, created_at), readable by admins via
   `public.is_admin()`. Not `public.feedback`, which is the student reply inbox.

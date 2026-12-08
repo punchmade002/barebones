@@ -173,6 +173,56 @@ all students and made anonymous, show where the whole cohort struggles and
 improve the teaching for everyone. It is never sold, and it never identifies
 anyone.
 
+## VI. Learning from a chatbot
+
+The research above studied classrooms. A chatbot changes who controls the
+conversation, and that changes what can go wrong.
+
+**31. A tutor that hands out answers makes practice easier and learning
+worse.** In a trial with about 1,000 high-school maths students, those given
+plain GPT-4 for practice did far better during practice, then scored 17% worse
+than students with no AI once it was taken away; most of them had simply asked
+for the answers. A version that gave hints instead avoided the harm.
+[Bastani 2025]
+*In barebones:* Bear never answers a question the student is practising. Help
+comes in stages: a nudge, then a hint, then one worked step. A pasted homework
+question gets "what have you tried?" first. We judge Bear by how students do
+without him, never by how they do with him.
+
+**32. Built properly, a tutor can beat a good class.** In a Harvard physics
+trial, an AI tutor designed on these same principles produced more than double
+the learning gains of an active-learning class, in less time. It was given the
+correct solutions and went one step at a time. [Kestin 2025]
+*In barebones:* Bear answers from our own notes and marking schemes, never from
+general knowledge, and teaches one step at a time (article 8).
+
+**33. Agreeing is not teaching.** Chat models are trained to please: they
+accept "I get it", praise half-right reasoning and back down when a student
+pushes back. A teacher doesn't change a right answer because a student frowns.
+*In barebones:* Bear holds a correct answer when challenged and checks claims
+of understanding (articles 20, 21). Our test set includes students who argue
+with correct facts.
+
+**34. Short things spoken, long things written.** A short spoken explanation
+with a picture can beat the same words written on screen. For longer or more
+complex material it reverses: speech disappears as you hear it, and text lets
+you look back. [Ginns 2005; Leahy & Sweller 2016]
+*In barebones:* voice is optional. It's for the student explaining things back
+out loud, for oral exam practice, and for Bear talking over a diagram. Long or
+complex explanations stay on screen.
+
+**35. Practise the way you'll be tested.** The Leaving Cert is handwritten:
+diagrams, graphs, laid-out maths.
+*In barebones:* students photograph handwritten answers for marking, and Bear
+shows diagrams from the notes instead of describing them.
+
+**36. Showing up is the hard part.** A classroom brings a timetable, a teacher
+and classmates. An app is easy to ignore, so getting students to open it
+matters more than how clever Bear is.
+*In barebones:* the study plan is the home screen, students promise Bear their
+sessions, and keeping them earns Bear new accessories. Nothing is ever taken
+away for missing one (article 22).
+
 ---
 
 ## Sources
@@ -189,9 +239,23 @@ anyone.
 - **EEF**: Quigley, Muijs & Stringer (2018). *Metacognition and Self-Regulated
   Learning: Guidance Report.* Education Endowment Foundation. Numbers refer to
   its 7 recommendations.
+- **Bastani** et al. (2025). Generative AI without guardrails can harm
+  learning: Evidence from high school mathematics. *PNAS* 122(26). Field
+  experiment, nearly 1,000 students in Turkey.
+- **Kestin**, Miller, Klales, Milbourne & Ponti (2025). AI tutoring outperforms
+  in-class active learning. *Scientific Reports*, doi 10.1038/s41598-025-97652-6.
+  About 200 students in one Harvard physics course, so it may not generalise.
+- **Ginns** (2005). Meta-analysis of the modality effect. *Learning and
+  Instruction* 15, 313–331. Later meta-analyses find the effect mainly for
+  short, system-paced material and smaller than first reported.
+- **Leahy & Sweller** (2016), *Instructional Science*: the transient
+  information effect, where long spoken text does worse than the same text
+  written. (Exact title not checked.)
 
-None of these studied chatbots, and much of the evidence comes from classroom
-teaching, younger pupils or university students. Applying them to a
-one-to-one tutor for 16–18-year-olds is our judgement. Full notes, and the 28
+Articles 1 to 30 come from research that didn't study chatbots, and much of it
+comes from classroom teaching, younger pupils or university students. Applying
+it to a one-to-one tutor for 16–18-year-olds is our judgement. Articles 31, 32
+and 34 rest on studies checked from their published summaries, not read in
+full. Articles 33, 35 and 36 are our own judgement. Full notes, and the 28
 behaviour rules Bear is tested against, are in
 `drafts/bear/teaching-research-overview.md`.
