@@ -4,15 +4,15 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {CAPTIONS_PLACE, FeatureClip, FRAME, StudyclixNuke, words, ZeroCard} from './Features';
+import {CAPTIONS_PLACE, FeatureClip, FRAME, FULL, StudyclixNuke, words, ZeroCard} from './Features';
 
 const NUKE = 54;
-export const REEL03_FRAMES = 99 + NUKE + 75 + 290;
+export const REEL03_FRAMES = 88 + NUKE + 69 + 274;
 
 export const Reel03 = () => (
 	<AbsoluteFill style={{backgroundColor: '#1A1916'}}>
 		<TransitionSeries name="Shots">
-			<TransitionSeries.Sequence name="Mission" trimBefore={210} durationInFrames={99}>
+			<TransitionSeries.Sequence name="Mission" trimBefore={213} durationInFrames={88}>
 				<Video name="Mission footage" src={staticFile('take03.mp4')} style={FRAME} />
 				<BrandCaptions
 					name="Mission captions"
@@ -20,33 +20,33 @@ export const Reel03 = () => (
 					captions={words([
 						['I’m', 7.09, 7.34], ['on', 7.34, 7.57], ['a', 7.57, 7.79], ['mission', 7.79, 8.52, true],
 						['to', 8.52, 8.82], ['kill', 8.82, 9.14, true],
-						['Studyclix.', 9.14, 10.3, true],
+						['Studyclix.', 9.14, 10.03, true],
 					])}
 				/>
 			</TransitionSeries.Sequence>
 			<TransitionSeries.Sequence name="Nuke" durationInFrames={NUKE}>
 				<StudyclixNuke length={NUKE} />
 			</TransitionSeries.Sequence>
-			<TransitionSeries.Sequence name="Built" trimBefore={314} durationInFrames={75}>
+			<TransitionSeries.Sequence name="Built" trimBefore={315} durationInFrames={69}>
 				<Video name="Built footage" src={staticFile('take03.mp4')} style={FRAME} />
-				<FeatureClip at={318} length={71} src="landing" fy={1000} z={0.75} />
+				<FeatureClip box={FULL} at={316} length={68} src="landing" />
 				<BrandCaptions
 					name="Built captions"
 					style={CAPTIONS_PLACE}
 					captions={words([
-						['So', 10.47, 10.61], ['I', 10.61, 10.65], ['built', 10.65, 10.92, true],
+						['So', 10.5, 10.61], ['I', 10.61, 10.65], ['built', 10.65, 10.92, true],
 						['their', 10.92, 11.23], ['whole', 11.23, 11.58], ['site', 11.58, 11.81, true],
-						['and', 11.81, 12.04], ['made', 12.04, 12.45], ['it', 12.45, 12.54], ['free.', 12.54, 12.97, true],
+						['and', 11.81, 12.04], ['made', 12.04, 12.45], ['it', 12.45, 12.54], ['free.', 12.54, 12.8, true],
 					])}
 				/>
 			</TransitionSeries.Sequence>
-			<TransitionSeries.Sequence name="Features" trimBefore={122} durationInFrames={290}>
+			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={274}>
 				<Video name="Features footage" src={staticFile('take04.mp4')} style={FRAME} />
-				<FeatureClip at={124} length={64} src="flashcards" from={1.0} fy={1250} />
-				<FeatureClip at={188} length={48} src="home" from={0.8} fy={850} z={0.9} />
-				<FeatureClip at={236} length={67} src="exam" from={4.5} fy={900} z={0.9} />
-				<FeatureClip at={303} length={45} src="progress" from={2.0} fy={520} z={0.9} />
-				<ZeroCard at={349} length={63} />
+				<FeatureClip box={FULL} at={124} length={64} src="flashcards" from={1.0} />
+				<FeatureClip box={FULL} at={188} length={48} src="home" from={0.8} />
+				<FeatureClip box={FULL} at={236} length={67} src="exam" from={4.5} />
+				<FeatureClip box={FULL} at={303} length={45} src="progress" from={2.0} />
+				<ZeroCard box={FULL} at={349} length={48} />
 				<BrandCaptions
 					name="Features captions"
 					style={CAPTIONS_PLACE}
@@ -57,7 +57,7 @@ export const Reel03 = () => (
 						['and', 8.83, 9.04], ['marking', 9.04, 9.52, true], ['scheme,', 9.52, 10.09, true],
 						['and', 10.09, 10.28], ['so', 10.28, 10.48], ['much', 10.48, 10.89], ['more.', 10.89, 11.5, true],
 						['Free', 11.64, 11.8], ['until', 11.8, 12.25, true],
-						['a', 12.25, 12.34], ['thousand', 12.34, 13.04, true], ['users.', 13.04, 13.7, true],
+						['a', 12.25, 12.34], ['thousand', 12.34, 13.04, true], ['users.', 13.04, 13.23, true],
 					])}
 				/>
 			</TransitionSeries.Sequence>

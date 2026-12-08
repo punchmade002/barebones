@@ -1,7 +1,8 @@
 // Pieces shared by Reels 03 and 04 (see REEL_RULES.md). Layout for these takes: the face sits lower than in
 // Reel 02 (chin ≈ y 1020–1080 after the FRAME lift below), so captions sit at the very bottom of the safe area
-// (y 1500–1590) and the feature window fills the gap between chin and captions: x 140–940, y 1110–1480.
-import {Video} from '@remotion/media';
+// (y 1500–1590). Graphics take a box: FULL = the whole screen (Reel 03), BIG = a wide card under the chin
+// whose edges may run into Instagram's dead zones (Reel 04; the user OK'd that, the centre stays clear).
+import {Audio, Video} from '@remotion/media';
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {clamp, fontFamily, out, Sfx, snap} from './Graphics';
@@ -11,10 +12,15 @@ export const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
 export const FRAME = {filter: TAN, scale: 1.15, transformOrigin: '50% 0%', translate: '0 -288px'} as const;
 export const CAPTIONS_PLACE = {position: 'absolute', left: 0, right: 0, bottom: 330} as const;
 
-const BOX = {left: 140, top: 1110, width: 800, height: 370} as const;
+type Box = {readonly left: number; readonly top: number; readonly width: number; readonly height: number};
+export const FULL: Box = {left: 0, top: 0, width: 1080, height: 1920};
+export const BIG: Box = {left: 40, top: 1075, width: 1000, height: 830};
+// Height of the part of a box above the caption pill (captions start at y ≈ 1490): key content goes here.
+const clearH = (box: Box) => Math.min(box.height, 1490 - box.top);
 
 // One pop-up card on the centre line; snaps up in 6 frames, drops away in 4.
-const Card: React.FC<{readonly length: number; readonly children: React.ReactNode; readonly bg?: string}> = ({length, children, bg = '#EDEBE6'}) => {
+const Card: React.FC<{readonly box: Box; readonly length: number; readonly children: React.ReactNode; readonly bg?: string}> = ({box, length, children, bg = '#EDEBE6'}) => {
+	const full = box.width === 1080;
 	const f = useCurrentFrame();
 	const inP = interpolate(f, [0, 6], [0, 1], {...clamp, easing: snap});
 	const outP = interpolate(f, [length - 4, length], [0, 1], {...clamp, easing: out});
@@ -23,15 +29,15 @@ const Card: React.FC<{readonly length: number; readonly children: React.ReactNod
 			<div
 				style={{
 					position: 'absolute',
-					...BOX,
-					borderRadius: 28,
+					...box,
+					borderRadius: full ? 0 : 28,
 					overflow: 'hidden',
 					background: bg,
-					border: '5px solid #EDEBE6',
-					boxShadow: '0 24px 60px rgba(0,0,0,0.45)',
+					border: full ? undefined : '5px solid #EDEBE6',
+					boxShadow: full ? undefined : '0 24px 60px rgba(0,0,0,0.45)',
 					opacity: inP * (1 - outP),
 					translate: `0 ${(1 - inP) * 140 + outP * 60}px`,
-					scale: 0.7 + 0.3 * inP,
+					scale: (full ? 0.9 : 0.7) + (full ? 0.1 : 0.3) * inP,
 				}}
 			>
 				{children}
@@ -42,31 +48,34 @@ const Card: React.FC<{readonly length: number; readonly children: React.ReactNod
 };
 
 // A live app clip (1080×1920) in the window: fy = the clip's y pixel to centre on, z = zoom (1 = native size).
-export const FeatureClip: React.FC<{readonly at: number; readonly length: number; readonly src: string; readonly from?: number; readonly fy: number; readonly z?: number}> = ({
+export const FeatureClip: React.FC<{readonly at: number; readonly length: number; readonly src: string; readonly from?: number; readonly fy?: number; readonly z?: number; readonly box: Box}> = ({
+	box,
 	at,
 	length,
 	src,
 	from = 0,
-	fy,
+	fy = 960,
 	z = 1,
 }) => (
 	<Sequence from={at} durationInFrames={length} name={src}>
-		<Card length={length}>
+		<Card box={box} length={length}>
 			<Video
 				src={staticFile(`clips/${src}.mp4`)}
 				trimBefore={Math.round(from * 30)}
 				muted
-				style={{position: 'absolute', width: 1080 * z, height: 1920 * z, left: (BOX.width - 1080 * z) / 2, top: BOX.height / 2 - fy * z}}
+				style={{position: 'absolute', width: 1080 * z, height: 1920 * z, left: (box.width - 1080 * z) / 2, top: Math.min(0, Math.max(box.height - 1920 * z, clearH(box) / 2 - fy * z))}}
 			/>
 		</Card>
 	</Sequence>
 );
 
 // English quote learner: the blank fills with the missing word (Othello, Act 1 Scene 1).
-export const QuoteCard: React.FC<{readonly at: number; readonly length: number}> = ({at, length}) => (
+export const QuoteCard: React.FC<{readonly at: number; readonly length: number; readonly box: Box}> = ({at, length, box}) => (
 	<Sequence from={at} durationInFrames={length} name="Quote card">
-		<Card length={length}>
-			<QuoteInner />
+		<Card box={box} length={length}>
+			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: clearH(box)}}>
+				<QuoteInner />
+			</div>
 		</Card>
 	</Sequence>
 );
@@ -89,20 +98,20 @@ const QuoteInner = () => {
 };
 
 // "Free": a price that drops to €0, with the URL.
-export const ZeroCard: React.FC<{readonly at: number; readonly length: number}> = ({at, length}) => (
+export const ZeroCard: React.FC<{readonly at: number; readonly length: number; readonly box: Box}> = ({at, length, box}) => (
 	<Sequence from={at} durationInFrames={length} name="€0 card">
-		<Card length={length} bg="#1A1916">
-			<ZeroInner />
+		<Card box={box} length={length} bg="#1A1916">
+			<ZeroInner k={box.width / 800} />
 		</Card>
 	</Sequence>
 );
-const ZeroInner = () => {
+const ZeroInner: React.FC<{readonly k: number}> = ({k}) => {
 	const f = useCurrentFrame();
 	const slam = interpolate(f, [6, 11], [1.5, 1], {...clamp, easing: out});
 	return (
 		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', fontFamily, gap: 6}}>
-			<div style={{fontWeight: 900, fontSize: 190, lineHeight: 1, color: '#fa4c06', scale: f < 6 ? 0 : slam}}>€0</div>
-			<div style={{fontWeight: 800, fontSize: 44, color: '#EDEBE6'}}>barebones.ie</div>
+			<div style={{fontWeight: 900, fontSize: 190 * k, lineHeight: 1, color: '#fa4c06', scale: f < 6 ? 0 : slam}}>€0</div>
+			<div style={{fontWeight: 800, fontSize: 44 * k, color: '#EDEBE6'}}>barebones.ie</div>
 			<Sfx at={6} src="stamp" volume={0.45} />
 		</AbsoluteFill>
 	);
@@ -134,7 +143,7 @@ export const StudyclixNuke: React.FC<{readonly length: number}> = ({length}) => 
 				}}
 			/>
 			<AbsoluteFill style={{backgroundColor: '#fff', opacity: flash}} />
-			<Sfx at={0} src="success" volume={0.55} />
+			<Audio src={staticFile('sfx-mixkit/explosion.wav')} volume={(t) => 0.75 * interpolate(t, [length - 12, length - 1], [1, 0], clamp)} />
 			<Sfx at={3} src="stamp" volume={0.6} />
 			<Sequence from={length - 2} layout="none">
 				<Sfx at={0} src="window-close" volume={0.3} />

@@ -4,23 +4,23 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {CAPTIONS_PLACE, FeatureClip, FRAME, QuoteCard, words} from './Features';
+import {BIG, CAPTIONS_PLACE, FeatureClip, FRAME, QuoteCard, words} from './Features';
 
-export const REEL04_FRAMES = 445 + 50;
+export const REEL04_FRAMES = 442 + 38;
 
 export const Reel04 = () => (
 	<AbsoluteFill style={{backgroundColor: '#1A1916'}}>
 		<TransitionSeries name="Shots">
-			<TransitionSeries.Sequence name="One breath" trimBefore={89} durationInFrames={445}>
+			<TransitionSeries.Sequence name="One breath" trimBefore={92} durationInFrames={442}>
 				<Video name="Breath footage" src={staticFile('take06.mp4')} style={FRAME} />
-				<FeatureClip at={91} length={44} src="landing" fy={1000} z={0.75} />
-				<FeatureClip at={135} length={63} src="flashcards" from={1.0} fy={1250} />
-				<FeatureClip at={198} length={97} src="exam" from={3} fy={900} z={0.9} />
-				<FeatureClip at={295} length={40} src="subject" from={3} fy={760} />
-				<FeatureClip at={335} length={34} src="home" from={0.8} fy={850} z={0.9} />
-				<FeatureClip at={369} length={64} src="maths" from={2.6} fy={1100} z={0.85} />
-				<QuoteCard at={433} length={37} />
-				<FeatureClip at={470} length={36} src="progress" from={2.0} fy={520} z={0.9} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={92} length={43} src="landing" fy={1000} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={135} length={63} src="flashcards" from={1.0} fy={1250} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={198} length={97} src="exam" from={3} fy={900} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={295} length={40} src="subject" from={3} fy={760} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={335} length={34} src="home" from={0.8} fy={850} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={369} length={64} src="maths" from={2.6} fy={1100} />
+				<QuoteCard box={BIG} at={433} length={37} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={470} length={36} src="progress" from={2.0} fy={520} />
 				<BrandCaptions
 					name="Breath captions"
 					style={CAPTIONS_PLACE}
@@ -41,14 +41,14 @@ export const Reel04 = () => (
 					])}
 				/>
 			</TransitionSeries.Sequence>
-			<TransitionSeries.Sequence name="Free" trimBefore={629} durationInFrames={50}>
+			<TransitionSeries.Sequence name="Free" trimBefore={629} durationInFrames={38}>
 				<Video name="Free footage" src={staticFile('take06.mp4')} style={FRAME} />
 				<BrandCaptions
 					name="Free captions"
 					style={CAPTIONS_PLACE}
 					captions={words([
 						['Free', 21.07, 21.09], ['until', 21.09, 21.32, true],
-						['a', 21.32, 21.36], ['thousand', 21.36, 21.74, true], ['users.', 21.74, 22.63, true],
+						['a', 21.32, 21.36], ['thousand', 21.36, 21.74, true], ['users.', 21.74, 22.23, true],
 					])}
 				/>
 			</TransitionSeries.Sequence>
