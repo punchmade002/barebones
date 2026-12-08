@@ -1,0 +1,123 @@
+-- Bear's knowledge map (BEAR.md). Run this in the Supabase SQL editor. Safe to re-run.
+--
+-- kb_chunks holds every piece of course content Bear can read: note blocks, flashcards,
+-- practice questions, exam question parts (with scheme and model answer), point-MCQs and
+-- exam-guide tips, organised subject -> chapter -> subsection -> point. kb_maps holds one
+-- condensed course map per subject, which goes in Bear's prompt.
+-- scripts/kb_import.py fills both from the app's content. Only the server reads them
+-- (the bear-chat Edge Function, with the service role); browsers get no access.
+
+create table if not exists public.kb_chunks (
+  id text primary key,
+  subject text not null check (subject ~ '^[a-z0-9-]{1,40}$'),
+  kind text not null check (kind in
+    ('note', 'flashcard', 'practice', 'exam', 'mcq', 'exam-guide', 'strategy', 'app')),
+  chapter_id text,
+  subsection_ids text[] not null default '{}',
+  point_ids text[] not null default '{}',
+  ord integer not null default 0,
+  title text not null default '',
+  body text not null,
+  meta jsonb not null default '{}'::jsonb,
+  hash text not null,
+  updated_at timestamptz not null default now(),
+  -- Titles weigh more than body text when ranking keyword matches.
+  fts tsvector generated always as (
+    setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
+    setweight(to_tsvector('english', body), 'B')
+  ) stored
+);
+
+create index if not exists kb_chunks_fts_idx on public.kb_chunks using gin (fts);
+create index if not exists kb_chunks_subject_chapter_idx on public.kb_chunks (subject, chapter_id);
+create index if not exists kb_chunks_subsections_idx on public.kb_chunks using gin (subsection_ids);
+create index if not exists kb_chunks_points_idx on public.kb_chunks using gin (point_ids);
+
+create table if not exists public.kb_maps (
+  subject text primary key check (subject ~ '^[a-z0-9-]{1,40}$'),
+  map jsonb not null,
+  prompt text not null,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.kb_chunks enable row level security;
+alter table public.kb_maps enable row level security;
+-- No policies: only the service role (which bypasses RLS) reads or writes.
+revoke all on public.kb_chunks from anon, authenticated;
+revoke all on public.kb_maps from anon, authenticated;
+
+-- Keyword search. Chunks containing every search word come first, then chunks with
+-- any of them, so a long, vague question still finds something.
+create or replace function public.kb_search(
+  q text,
+  subj text,
+  kinds text[] default null,
+  n integer default 8
+)
+returns table (id text, kind text, chapter_id text, subsection_ids text[], point_ids text[],
+               title text, body text, meta jsonb, rank real)
+language sql
+stable
+set search_path = ''
+as $$
+  with query as (
+    select websearch_to_tsquery('english', q) as all_words,
+           -- websearch_to_tsquery joins words with &; swapping to | matches any of them.
+           replace(websearch_to_tsquery('english', q)::text, ' & ', ' | ')::tsquery as any_word
+  )
+  select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta,
+         (ts_rank_cd(c.fts, query.any_word) + case when c.fts @@ query.all_words then 1 else 0 end)::real
+  from public.kb_chunks c, query
+  where c.subject = subj
+    and (kinds is null or c.kind = any(kinds))
+    and c.fts @@ query.any_word
+  order by 9 desc, c.id
+  limit least(greatest(coalesce(n, 8), 1), 30);
+$$;
+
+-- Everything filed under one id: a chapter (bio13), a subsection (bio13-s3), a point
+-- (bio13-s3.2.4) or a chunk id, in note order.
+create or replace function public.kb_section(
+  ref text,
+  subj text,
+  kinds text[] default null
+)
+returns table (id text, kind text, chapter_id text, subsection_ids text[], point_ids text[],
+               title text, body text, meta jsonb)
+language sql
+stable
+set search_path = ''
+as $$
+  select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta
+  from public.kb_chunks c
+  where c.subject = subj
+    and (kinds is null or c.kind = any(kinds))
+    and (c.id = ref or c.chapter_id = ref or ref = any(c.subsection_ids) or ref = any(c.point_ids))
+  order by c.ord, c.id
+  limit 200;
+$$;
+
+-- After an import, delete the subject's chunks the import no longer produced.
+create or replace function public.kb_prune(subj text, keep text[])
+returns integer
+language plpgsql
+set search_path = ''
+as $$
+declare
+  removed integer;
+begin
+  if keep is null or cardinality(keep) = 0 then
+    raise exception 'kb_prune: refusing to delete every chunk of %', subj;
+  end if;
+  delete from public.kb_chunks c where c.subject = subj and not (c.id = any(keep));
+  get diagnostics removed = row_count;
+  return removed;
+end;
+$$;
+
+revoke all on function public.kb_search(text, text, text[], integer) from public, anon, authenticated;
+revoke all on function public.kb_section(text, text, text[]) from public, anon, authenticated;
+revoke all on function public.kb_prune(text, text[]) from public, anon, authenticated;
+grant execute on function public.kb_search(text, text, text[], integer) to service_role;
+grant execute on function public.kb_section(text, text, text[]) to service_role;
+grant execute on function public.kb_prune(text, text[]) to service_role;
