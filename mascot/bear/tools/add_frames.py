@@ -154,12 +154,9 @@ def ghost():
         v = min(1, max(0, (v * 1.75 - 0.5) * 0.75 + 0.5))         # brightness(1.75) contrast(0.75)
         t = (y + 0.5) / 40                                          # mask: solid to 55%, gone by 96%
         a = 0.85 * min(1, max(0, (0.96 - t) / 0.41))
-        # four alpha steps keep the frame data small; a 2x2 ordered dither between steps hides the bands
-        a4 = a * 4
-        a = (int(a4) + (a4 - int(a4) > (0.125, 0.625, 0.875, 0.375)[(y % 2) * 2 + x % 2])) / 4
-        if a > 0:
+        if a > 0.02:                                                # exact alpha per row: a smooth fade, no bands
             n = round(v * 255)
-            p[(x, y)] = (n, n, round(min(255, n * 1.04)), round(a * 255))
+            p[(x, y)] = (n, n, round(min(255, n * 1.04)), min(254, round(a * 255)))
     HALO, HL = (255, 207, 90, 255), (255, 236, 170, 255)
     for x in range(16, 24):
         p[(x, 1)] = HALO; p[(x, 3)] = HALO
@@ -209,7 +206,7 @@ def tomb():
     for x in range(5, 17): p[(x, 15)] = SHADE
     for x in range(22):
         p[(x, 22)] = GRASS2 if x % 3 else GRASS; p[(x, 23)] = GRASS
-    for x in (1, 5, 9, 14, 18, 20): p[(x, 21)] = GRASS2
+    for x in (1, 5, 9, 12, 16, 20): p[(x, 21)] = GRASS2       # mirrored about the stone's centre
     ox, oy = 9, 32 - 23                                     # grass bottom on the ground row
     return {(x + ox, y + oy): hexrgb(c) for (x, y), c in p.items()}
 
