@@ -7,7 +7,10 @@ Reads the app's own content and turns it into chunks for public.kb_chunks (supab
 - exam: one per past-paper question part: the paper's wording, marks and scheme points from the
   exam-bank rebuild state, plus the app's model answer. The app only shows exam questions as images,
   so their text comes from pipeline/_data/rebuild/<subject>/state (git-ignored, main checkout only).
-- mcq: one per point-MCQ (question + correct answer).  exam-guide: exam-day and per-section tips.
+- mcq: one per point-MCQ (question + correct answer).  exam-guide: exam-day and per-section tips,
+  and the coursework (AAC) guide.  practice also takes each chapter's "Chapter review" questions,
+  which only exist in the app's JS (read with node).
+Note chunks carry each point's Crunch level in meta.levels; mcq chunks carry theirs in meta.level.
 It also builds the condensed course map (kb_maps) that goes in Bear's prompt.
 
     python3 scripts/kb_import.py biology                  # build and print counts
@@ -21,14 +24,13 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
-
-SUBSECTION_ID = re.compile(r"[a-z]+[a-z-]*\d+-s\d+")
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -57,22 +59,27 @@ def chunk(subject, id, kind, chapter, subsections, points, ord, title, body, met
     return c
 
 
-def note_chunks(subject, files):
-    """note / flashcard / practice chunks from content/<subject>/*.json, plus {subsection: title}."""
+def note_chunks(subject, files, levels):
+    """note / flashcard / practice chunks from content/<subject>/*.json, plus {subsection: title} and
+    {exam loId: [subsections]}. Exam loIds are mostly subsection ids, sometimes syllabus refs."""
     out, titles, refs = [], {}, defaultdict(list)
     for order, path in enumerate(files):
         d = json.loads(path.read_text())
         sid, chapter = d["loId"], d["chapterId"]
         titles[sid] = d["subsection"]
         refs[d.get("syllabusRef", "")].append(sid)
+        refs[sid].append(sid)
+        sub_levels = levels.get(sid, {})
         base = order * 1000  # keeps subsections in file order inside a chapter
         for i, block in enumerate(d["notes"]):
             points = [(f"{sid}.{i}.b", block.get("b", ""))] + [(f"{sid}.{i}.{j}", p) for j, p in enumerate(block.get("points", []))]
             points = [(pid, t) for pid, t in points if t.strip()]
             body = "\n".join([block.get("b", "")] + [f"- {p}" for p in block.get("points", [])]
                              + ([f"Exam tip: {block['tip']}"] if block.get("tip") else []))
+            # Crunch level per point: the paper % at which it's first needed (lower = more valuable).
+            point_levels = {pid: sub_levels[pid.split(".", 1)[1]][0] for pid, _ in points if pid.split(".", 1)[1] in sub_levels}
             out.append(chunk(subject, f"{sid}.{i}", "note", chapter, [sid], [pid for pid, _ in points], base + i,
-                             f"{d['subsection']}: {block.get('h', '')}", body))
+                             f"{d['subsection']}: {block.get('h', '')}", body, {"levels": point_levels} if point_levels else None))
         for k, term in enumerate(d.get("keyTerms", [])):
             out.append(chunk(subject, f"{sid}.k{k}", "flashcard", chapter, [sid], [], base + 500 + k,
                              term["term"], term["definition"]))
@@ -83,10 +90,10 @@ def note_chunks(subject, files):
     return out, titles, refs
 
 
-def exam_chunks(subject, bank, states, tags, refs):
+def exam_chunks(subject, bank, states, tags, refs, titles):
     """One chunk per past-paper question part that is in the app's bank."""
     out = []
-    for qid, q in bank.items():
+    for qi, (qid, q) in enumerate(bank.items()):
         state = states.get(qid)
         if state is None:
             raise SystemExit(f"{qid} is in the app but has no rebuild state; refusing a partial import")
@@ -94,38 +101,75 @@ def exam_chunks(subject, bank, states, tags, refs):
         level = q["level"].capitalize()
         for k, p in enumerate(state["parts"]):
             label = p["label"]
-            # Crunch exam tags are per top-level part ("(a)"), so "(a)(ii)" takes the tags of "(a)".
-            points = sorted({pid for tl, groups in tags.get(qid, {}).items() if label.startswith(tl)
-                             for g in groups for pid in g["of"]})
+            # Crunch tags parts by their exact label, as crunch_map.py does.
+            points = sorted({pid for g in tags.get(qid, {}).get(label, []) for pid in g["of"]})
             app = models.get(label, {})
             # Some bank notesRefs are placeholders like "question", so keep only real subsection ids.
-            notes_refs = {r for r in app.get("notesRefs") or [] if SUBSECTION_ID.fullmatch(r)}
+            notes_refs = {r for r in app.get("notesRefs") or [] if r in titles}
             subsections = sorted({pid.rsplit(".", 2)[0] for pid in points}) or sorted(notes_refs) \
                 or sorted({sid for ref in p.get("loIds", []) for sid in refs.get(ref, [])})
-            lines = [f"LC {subject.capitalize()} {level} {q['year']}, Question {q['questionNumber']} {label} ({p.get('marks', 0)} marks)",
-                     f"Q: {p['text']}"]
+            # The app and Crunch go by the bank's off-course flag; the rebuild state's disagrees on ~100 parts.
+            off = bool(app.get("offSpec", p.get("offSpec")))
+            lines = [f"LC {subject.capitalize()} {level} {q['year']}, Question {q['questionNumber']} {label} ({p.get('marks', 0)} marks)"]
+            if off:
+                lines.append("Not on the current course.")
+            lines.append(f"Q: {p['text']}")
             if p.get("schemePoints"):
                 lines.append("Marking scheme: " + "; ".join(p["schemePoints"]) + (f" ({p['fullMarksRule']})" if p.get("fullMarksRule") else ""))
             if app.get("model"):
                 lines.append(f"Model answer: {app['model']}")
-            if p.get("offSpec"):
-                lines.append("Not on the current course.")
             # The bank files a whole question under one chapter; a part's own tags are more precise.
             chapter = subsections[0].rsplit("-s", 1)[0] if subsections else (q.get("chapterId") or None)
             out.append(chunk(subject, f"{qid}.{part_slug(label)}", "exam", chapter, subsections, points,
-                             100_000 + k, f"{q['year']} {level} Q{q['questionNumber']} {label}", "\n".join(lines),
-                             {"question": qid, "year": q["year"], "level": q["level"], "marks": p.get("marks", 0),
-                              "offSpec": bool(p.get("offSpec"))}))
+                             100_000 + qi * 100 + k, f"{q['year']} {level} Q{q['questionNumber']} {label}" + (" (old course)" if off else ""),
+                             "\n".join(lines),
+                             {"question": qid, "year": q["year"], "level": q["level"], "marks": p.get("marks", 0), "offSpec": off}))
     return out
 
 
 def mcq_chunks(subject, mcqs, titles):
-    return [chunk(subject, f"{pid}.mcq", "mcq", m["c"], [pid.rsplit(".", 2)[0]], [pid], 200_000,
-                  f"{titles.get(pid.rsplit('.', 2)[0], '')}: quick check", f"Q: {m['q']}\nAnswer: {m['a']}")
+    def ord(pid):  # block then point, so 11 sorts after 2
+        block, point = pid.rsplit(".", 2)[1:]
+        return 200_000 + int(block) * 100 + (int(point) if point.isdigit() else 99)
+    return [chunk(subject, f"{pid}.mcq", "mcq", m["c"], [pid.rsplit(".", 2)[0]], [pid], ord(pid),
+                  f"{titles.get(pid.rsplit('.', 2)[0], '')}: quick check", f"Q: {m['q']}\nAnswer: {m['a']}",
+                  {"level": m.get("lv")})
             for pid, m in mcqs.items()]
 
 
-def guide_chunks(subject, info):
+def review_chunks(subject, chapter_titles):
+    """Practice chunks for each chapter's "Chapter review" questions (outcome ids like bio13-1).
+    They live only in the app's JS, merged in the order subject-packs.js loads it."""
+    packs = (ROOT / "subject-packs.js").read_text()
+    m = re.search(rf"\b{re.escape(subject)}: \[(.*?)\]", packs, re.S)
+    files = ["data.js"] + (re.findall(r'"\./([^"?]+)', m.group(1)) if m else [])
+    js = ("const vm=require('vm'),fs=require('fs');const files=JSON.parse(process.argv[1]);"
+          "const ctx={};ctx.window=ctx;vm.createContext(ctx);"
+          "vm.runInContext(files.map(f=>fs.readFileSync(f,'utf8')).join('\\n;\\n')+';globalThis.__CD=COURSE_DATA;',ctx);"
+          "const out={};for(const c of ctx.__CD.chapters.filter(c=>c.subject===process.argv[2]))"
+          "for(const lo of c.learningOutcomes||[])if(!/-s\\d+$/.test(lo.id)&&(lo.questions||[]).length)"
+          "out[lo.id]={chapter:c.id,questions:lo.questions};console.log(JSON.stringify(out));")
+    raw = subprocess.run(["node", "-e", js, json.dumps(files), subject], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    out = []
+    for lo, d in json.loads(raw).items():
+        for k, q in enumerate(d["questions"]):
+            out.append(chunk(subject, f"{lo}.q{k}", "practice", d["chapter"], [], [], 900 + k,
+                             f"{chapter_titles.get(d['chapter'], d['chapter'])}: chapter review question",
+                             f"Q ({q.get('marks', '?')} marks): {q.get('prompt', '')}\nModel answer: {q.get('model', '')}",
+                             {"marks": q.get("marks")}))
+    return out
+
+
+def text_of(v):
+    """Strings as they are, lists as '- item' lines, anything else as JSON."""
+    if isinstance(v, (str, int, float)):
+        return str(v)
+    if isinstance(v, list):
+        return "\n".join(f"- {text_of(x)}" if not isinstance(x, list) else "- " + ": ".join(map(str, x)) for x in v)
+    return json.dumps(v, ensure_ascii=False)
+
+
+def guide_chunks(subject, info, aac):
     out, n = [], 0
 
     def add(title, body):
@@ -136,11 +180,22 @@ def guide_chunks(subject, info):
     day = info.get("examDay", {})
     if day:
         add("Exam day", "\n".join([day.get("task", "")] + [f"{a}: {b}" for a, b in day.get("facts", [])] + [day.get("end", "")]))
+        if day.get("timeline"):
+            add("Exam day timeline", "\n".join(f"{t.get('start', '')} ({t.get('minutes', '?')} min) {t.get('label', '')}: {t.get('detail', '')}"
+                                                for t in day["timeline"]))
     for s in info.get("sections", []):
         for key, text in (s.get("tips") or {}).items():
-            add(f"{s['name']}: {key}", text if isinstance(text, str) else json.dumps(text, ensure_ascii=False))
+            add(f"{s['name']}: {key}", text_of(text))
         for t in s.get("questionTypes", []):
-            add(f"{s['name']}: {t.get('name', '')}", "\n".join(f"{k}: {v}" for k, v in t.items() if k != "name" and isinstance(v, (str, int))))
+            add(f"{s['name']}: {t.get('name', '')}", "\n".join(f"{k}: {text_of(v)}" for k, v in t.items() if k not in ("name", "color")))
+    if aac:  # the coursework guide (e.g. the Biology in Practice Investigation, 40%)
+        brief = aac.get("brief") or {}
+        add(f"{aac['title']} ({aac.get('weight', '')}, {aac.get('marks', '')} marks)",
+            "\n".join([aac.get("summary") or "", brief.get("task", "")] + [f"{a}: {b}" for a, b in brief.get("facts", [])]))
+        for st in aac.get("stages", []):
+            body = [f"{st.get('marks', '')} marks. {st.get('marksNote', '')}", "Checklist:", text_of(st.get("checklist", []))]
+            body += [f"{g.get('h', '')}\n{text_of(g.get('points', []))}" for g in st.get("guide", [])]
+            add(f"{aac['title']}: {st['name']}", "\n".join(body))
     return out
 
 
@@ -171,16 +226,18 @@ def course_map(subject, chapters, titles, crunch, info):
         lines.append(f"{ch['id']} {ch['title']}")
         for s in ch["subsections"]:
             value = f", needed from {s['level']}%" if s["level"] is not None else ""
-            lines.append(f"  {s['id']} {s['title']} ({s['minutes']} min{value})")
+            # Subsections with no Crunch points (e.g. acronym lists) get no minutes rather than "0 min".
+            lines.append(f"  {s['id']} {s['title']}" + (f" ({s['minutes']} min{value})" if s["points"] else ""))
     return m, "\n".join(lines)
 
 
 def build(subject, rebuild):
     files = sorted((ROOT / "content" / subject).glob("*.json"), key=lambda p: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", p.stem)])
-    chunks, titles, refs = note_chunks(subject, files)
+    crunch = js_payload(ROOT / f"{subject}-crunch.js", f'["{subject}"] = ')
+    chunks, titles, refs = note_chunks(subject, files, crunch.get("levels", {}))
     index = js_payload(ROOT / "subject-index.js", "window.SUBJECT_INDEX = ")
     chapters = index[subject]["chapters"]
-    crunch = js_payload(ROOT / f"{subject}-crunch.js", f'["{subject}"] = ')
+    chunks += review_chunks(subject, {c["id"]: c["title"] for c in chapters})
     info = js_payload(ROOT / f"{subject}-exam-info.js", f'["{subject}"] = ')
     bank_path = ROOT / f"{subject}-exam-questions.js"
     text = bank_path.read_text()
@@ -191,11 +248,12 @@ def build(subject, rebuild):
     states = {f"{subject}-pp-{p.stem}": json.loads(p.read_text()) for p in state_dir.glob("*.json") if ".scan" not in p.name}
     tags_path = ROOT / "content" / "crunch" / f"{subject}-exam-tags.json"
     tags = json.loads(tags_path.read_text()) if tags_path.exists() else {}
-    chunks += exam_chunks(subject, bank, states, tags, refs)
+    chunks += exam_chunks(subject, bank, states, tags, refs, titles)
     mcq_path = ROOT / f"{subject}-point-mcqs.js"
     if mcq_path.exists():
         chunks += mcq_chunks(subject, js_payload(mcq_path, f'["{subject}"] = '), titles)
-    chunks += guide_chunks(subject, info)
+    aac = js_payload(ROOT / "aac-guides.js", "window.AAC_GUIDES = ").get(subject)
+    chunks += guide_chunks(subject, info, aac)
     ids = [c["id"] for c in chunks]
     dupes = {i for i in ids if ids.count(i) > 1} if len(set(ids)) != len(ids) else set()
     assert not dupes, f"duplicate chunk ids: {sorted(dupes)[:5]}"
