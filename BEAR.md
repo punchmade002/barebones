@@ -172,7 +172,8 @@ so plans and marking feedback sound like the same bear.
    scheme points, marks) comes from the exam-bank rebuild state
    (`pipeline/_data/rebuild/<subject>/state`), the same source as the AI marker
    package (`scripts/build_marking_package.py` on apimarker).
-2. **Study strategy.** A hand-written playbook in your voice: general methods
+2. **Study strategy.** `LEARNING.md` (barebones' constitution on learning,
+   always in the prompt) plus a hand-written playbook in your voice: general methods
    (spaced repetition, retrieval practice, past papers, Crunch) and a short
    strategy per subject. Plus a **curated research facts list**: real findings,
    each with its source. Bear quotes stats only from this list, never invented
@@ -581,7 +582,9 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
 
 ## Still to write (your voice, not generated)
 
-- **Study-strategy playbook**: general methods + a page per subject.
+- **Study-strategy playbook**: a page per subject. The general methods are
+  `LEARNING.md` (drafted 2026-12-08, 30 articles: what barebones believes about
+  learning, from Rosenshine, Dunlosky and the EEF); edit it into your voice.
 - **Research facts list**: each stat with its source, checked by hand.
 - **`BEAR_APP.md`**: features, how to reach them, what each plan includes, known
   gaps, and Bear's line on each gap.
