@@ -43,14 +43,21 @@ alter table public.kb_maps enable row level security;
 -- No policies: only the service role (which bypasses RLS) reads or writes.
 revoke all on public.kb_chunks from anon, authenticated;
 revoke all on public.kb_maps from anon, authenticated;
+grant select, insert, update, delete on public.kb_chunks, public.kb_maps to service_role;
+
+-- Signatures changed while this was being built; drop old versions so a re-run doesn't leave overloads.
+drop function if exists public.kb_search(text, text, text[], integer);
+drop function if exists public.kb_section(text, text, text[]);
 
 -- Keyword search. Chunks containing every search word come first, then chunks with
--- any of them, so a long, vague question still finds something.
+-- any of them, so a long, vague question still finds something. Past-paper parts that
+-- are off the current course are left out unless old_course is true.
 create or replace function public.kb_search(
   q text,
   subj text,
   kinds text[] default null,
-  n integer default 8
+  n integer default 8,
+  old_course boolean default false
 )
 returns table (id text, kind text, chapter_id text, subsection_ids text[], point_ids text[],
                title text, body text, meta jsonb, rank real)
@@ -72,6 +79,7 @@ as $$
   from public.kb_chunks c, query
   where c.subject = subj
     and (kinds is null or c.kind = any(kinds))
+    and (old_course or not coalesce((c.meta->>'offSpec')::boolean, false))
     and c.fts @@ query.any_word
   order by 9 desc, c.id
   limit least(greatest(coalesce(n, 8), 1), 30);
@@ -80,11 +88,14 @@ $$;
 -- Everything filed under one id: a chapter (bio13), a subsection (bio13-s3), a point
 -- (bio13-s3.2.4) or a chunk id. Notes first in note order, then flashcards, practice,
 -- quick checks and exam parts. A chapter with every kind runs to hundreds of rows, so
--- at most 200 come back and `total` says how many matched: pass kinds to narrow it.
+-- at most 200 come back and `total` says how many matched: pass kinds to narrow it, or
+-- page with skip. An exam part tagged to several chapters shows under each of them.
 create or replace function public.kb_section(
   ref text,
   subj text,
-  kinds text[] default null
+  kinds text[] default null,
+  skip integer default 0,
+  old_course boolean default false
 )
 returns table (id text, kind text, chapter_id text, subsection_ids text[], point_ids text[],
                title text, body text, meta jsonb, total integer)
@@ -97,9 +108,13 @@ as $$
   from public.kb_chunks c
   where c.subject = subj
     and (kinds is null or c.kind = any(kinds))
-    and (c.id = ref or c.chapter_id = ref or ref = any(c.subsection_ids) or ref = any(c.point_ids))
+    and (old_course or not coalesce((c.meta->>'offSpec')::boolean, false))
+    and (c.id = ref or c.chapter_id = ref or ref = any(c.subsection_ids) or ref = any(c.point_ids)
+         -- chapter ids have no LIKE wildcards, and 'bio1-s%' doesn't match 'bio13-s1'
+         or exists (select 1 from unnest(c.subsection_ids) s where s like ref || '-s%'))
   order by array_position(array['note', 'flashcard', 'practice', 'mcq', 'exam', 'exam-guide', 'strategy', 'app'], c.kind),
            c.ord, c.id
+  offset greatest(coalesce(skip, 0), 0)
   limit 200;
 $$;
 
@@ -121,9 +136,9 @@ begin
 end;
 $$;
 
-revoke all on function public.kb_search(text, text, text[], integer) from public, anon, authenticated;
-revoke all on function public.kb_section(text, text, text[]) from public, anon, authenticated;
+revoke all on function public.kb_search(text, text, text[], integer, boolean) from public, anon, authenticated;
+revoke all on function public.kb_section(text, text, text[], integer, boolean) from public, anon, authenticated;
 revoke all on function public.kb_prune(text, text[]) from public, anon, authenticated;
-grant execute on function public.kb_search(text, text, text[], integer) to service_role;
-grant execute on function public.kb_section(text, text, text[]) to service_role;
+grant execute on function public.kb_search(text, text, text[], integer, boolean) to service_role;
+grant execute on function public.kb_section(text, text, text[], integer, boolean) to service_role;
 grant execute on function public.kb_prune(text, text[]) to service_role;

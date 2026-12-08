@@ -389,6 +389,27 @@ students, so the app decides. Opening the app to studying what you promised is
   gets diagnostics, per-point scores and Bear Q&A at first. Other subjects get
   chapter-level sessions until their knowledge map is built.
 
+### School-year calendar (added 2026-12-08)
+
+The plan follows the year the way a teacher does, so it never plans in a vacuum.
+Bear knows, per subject the student takes:
+
+- **Coursework, orals and practicals**: already researched with 2027 dates,
+  sources and conflicts in `content/aac/research/<subject>.json` (`keyDates`).
+  Their `mistakes` lists also feed the "how students go wrong" layer.
+- **The written exams**: the SEC timetable, added once it's published.
+- **The year's rhythm**: mocks (usually February, set by each school), Easter
+  orals, the point where new learning stops and revision takes over (roughly
+  after the mocks, earlier for subjects with heavy coursework), and the June
+  exams.
+- **The student's own dates, asked during the get-to-know-you chat**: their
+  school's mock dates and the school's internal coursework deadlines, which are
+  often earlier than the SEC's. Saved in the Bear profile.
+
+Plan rules: coursework and oral deadlines block out time in the weeks before
+them; no new topics in the last weeks before an exam, only retrieval and past
+papers; after the mocks, the mock results reset the per-point priorities.
+
 ### Tokens and limits
 
 Tokens are **weighted by action**, so they track real cost.

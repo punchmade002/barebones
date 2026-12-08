@@ -300,25 +300,35 @@ def self_test():
     assert a["hash"] == chunk("biology", "x", "note", "bio1", ["bio1-s1"], [], 0, "T", "body ")["hash"]  # body is stripped
     assert a["hash"] != chunk("biology", "x", "note", "bio1", ["bio1-s1"], [], 0, "T", "body2")["hash"]
     bank = {"s-pp-2024-higher-q1": {"level": "higher", "year": 2024, "questionNumber": 1, "chapterId": "c1",
-                                     "parts": [{"label": "(a)(i)", "model": "M"}, {"label": "(b)", "notesRefs": ["question"]}]}}
-    states = {"s-pp-2024-higher-q1": {"parts": [{"label": "(a)(i)", "text": "Q?", "marks": 3, "schemePoints": ["P"], "loIds": ["1.1"]},
-                                                {"label": "(b)", "text": "Q2?", "marks": 6, "loIds": ["1.1"], "offSpec": True}]}}
-    tags = {"s-pp-2024-higher-q1": {"(a)": [{"k": 1, "of": ["c1-s2.0.3"]}]}}
-    ea, eb = exam_chunks("s", bank, states, tags, {"1.1": ["c1-s1"]})
+                                     "parts": [{"label": "(a)(i)", "model": "M"}, {"label": "(a)(ii)", "offSpec": False},
+                                               {"label": "(b)", "notesRefs": ["question"], "offSpec": True}]}}
+    states = {"s-pp-2024-higher-q1": {"parts": [
+        {"label": "(a)(i)", "text": "Q?", "marks": 3, "schemePoints": ["P"], "loIds": ["1.1"]},
+        {"label": "(a)(ii)", "text": "Q3?", "marks": 3, "loIds": ["c1-s3"], "offSpec": True},  # bank says on-course
+        {"label": "(b)", "text": "Q2?", "marks": 6, "loIds": ["1.1"]}]}}
+    tags = {"s-pp-2024-higher-q1": {"(a)(i)": [{"k": 1, "of": ["c1-s2.0.3"]}], "(a)": [{"k": 1, "of": ["c9-s9.0.0"]}]}}
+    refs, titles = {"1.1": ["c1-s1"], "c1-s3": ["c1-s3"]}, {"c1-s1": "", "c1-s2": "", "c1-s3": ""}
+    ea, ea2, eb = exam_chunks("s", bank, states, tags, refs, titles)
     assert ea["id"] == "s-pp-2024-higher-q1.a.i" and ea["point_ids"] == ["c1-s2.0.3"] and ea["subsection_ids"] == ["c1-s2"]
+    assert ea2["point_ids"] == [] and ea2["subsection_ids"] == ["c1-s3"], "tags match exact labels; loIds may be subsection ids"
+    assert "Not on the current course." not in ea2["body"] and not ea2["meta"]["offSpec"], "the bank's off-course flag wins"
     assert ea["chapter_id"] == "c1" and eb["chapter_id"] == "c1"
     assert "Model answer: M" in ea["body"] and "Marking scheme: P" in ea["body"]
-    assert eb["subsection_ids"] == ["c1-s1"] and eb["point_ids"] == [] and "Not on the current course." in eb["body"]
+    assert eb["subsection_ids"] == ["c1-s1"] and eb["body"].splitlines()[1] == "Not on the current course." and eb["title"].endswith("(old course)")
+    assert ea["ord"] < ea2["ord"] < eb["ord"]
     try:
-        exam_chunks("s", bank, {}, tags, {})
+        exam_chunks("s", bank, {}, tags, refs, titles)
         raise AssertionError("a missing state must stop the import")
     except SystemExit:
         pass
+    assert text_of(["a", ["k", "v"]]) == "- a\n- k: v" and text_of("x") == "x"
     m, prompt = course_map("s", [{"id": "c1", "title": "1. One"}], {"c1-s1": "Sub"},
                            {"levels": {"c1-s1": {"0.b": [80.4, 1.2], "0.0": [41.6, 0.9]}}}, {"sections": []})
     sub = m["chapters"][0]["subsections"][0]
     assert sub == {"id": "c1-s1", "title": "Sub", "points": 2, "minutes": 2, "level": 42}, sub
     assert "c1-s1 Sub (2 min, needed from 42%)" in prompt
+    _, prompt = course_map("s", [{"id": "c1", "title": "1. One"}], {"c1-s1": "Acronyms"}, {"levels": {}}, {"sections": []})
+    assert prompt.endswith("  c1-s1 Acronyms"), "no '0 min' for subsections without Crunch points"
     print("self-test ok")
 
 
