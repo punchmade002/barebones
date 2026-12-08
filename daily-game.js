@@ -98,7 +98,7 @@
       ['Brazil', 1], ['Argentina', 1], ['Chile', 1], ['Peru', 2], ['Colombia', 2], ['Venezuela', 2], ['Ecuador', 3], ['Bolivia', 3], ['Uruguay', 3], ['Paraguay', 4],
       ['Guyana', 4], ['Suriname', 4, ['surinam']]] },
     { s: 'Geography', q: 'Name a continent.', a: [
-      ['Europe', 1], ['Asia', 2], ['Africa', 1], ['North America', 3], ['South America', 3], ['Australia', 2, ['oceania', 'australasia']], ['Antarctica', 4]] },
+      ['Europe', 1], ['Asia', 2], ['Africa', 1], ['North America', 3], ['South America', 3], ['Australia', 2, ['oceania', 'australasia']], ['Antarctica', 4, ['Antarctic']]] },
     { s: 'Geography', q: 'Name one of the five oceans.', a: [
       ['Atlantic', 2, ['atlantic ocean']], ['Pacific', 1, ['pacific ocean']], ['Indian', 1, ['indian ocean']], ['Arctic', 3, ['arctic ocean']],
       ['Southern', 4, ['southern ocean', 'antarctic ocean', 'antarctic']]] },
@@ -487,32 +487,44 @@
       .join('');
   }
 
-  function distance(a, b) {
-    var prev = [], cur, i, j;
-    for (j = 0; j <= b.length; j++) prev[j] = j;
+  // Typing slips between two keys: a letter added, dropped, changed, or two neighbours swapped ("nitorgen") each count as one.
+  // sub is what a changed letter costs (short words pass 2: one changed letter turns line into sine).
+  function distance(a, b, sub) {
+    sub = sub || 1;
+    var d = [], i, j;
+    for (i = 0; i <= a.length; i++) { d[i] = [i]; }
+    for (j = 0; j <= b.length; j++) d[0][j] = j;
     for (i = 1; i <= a.length; i++) {
-      cur = [i];
       for (j = 1; j <= b.length; j++) {
-        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : sub));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
       }
-      prev = cur;
     }
-    return prev[b.length];
+    return d[a.length][b.length];
+  }
+  // How many slips still snap to an answer, by the answer's length: "neeon" is neon, "nitorgen" nitrogen, "argn" argon.
+  function slipsAllowed(f) { return f.length >= 9 ? 2 : f.length >= 4 ? 1 : 0; }
+  var ORDINAL = /\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)\b/i;
+  function ordinal(s) { var m = String(s).match(ORDINAL); return m && m[1].toLowerCase(); }
+  // Every answer in the bank, by key: typing one of these is naming that thing, never a slip for something else.
+  var KNOWN = null;
+  function known() {
+    if (!KNOWN) { KNOWN = {}; BANK.forEach(function (q) { q.a.forEach(function (a) { [a[0]].concat(a[2] || []).forEach(function (f) { KNOWN[key(f)] = 1; }); }); }); }
+    return KNOWN;
   }
 
-  // Returns { idx, typo } for the best-matching answer, or null.
+  // Returns { idx, typo } for the nearest accepted answer within slipsAllowed, or null if it's something else.
   function match(question, input) {
     var k = keyFor(question, input);
     if (!k) return null;
-    var best = null;
+    var best = null, realThing = known()[key(input)], typedOrdinal = ordinal(input);
     question.a.forEach(function (ans, idx) {
       [ans[0]].concat(ans[2] || []).forEach(function (form) {
         var f = keyFor(question, form);
-        // Numbers and regnal numerals must be exact: 13 isn't a typo of 31, nor Henry VI of Henry VII.
-        var exact = /\d/.test(f) || /\s[ivx]+$/i.test(form);
-        var d = f === k ? 0 : exact ? Infinity : distance(f, k);
-        var allowed = f.length >= 9 ? 2 : f.length >= 5 ? 1 : 0;
-        if (d <= allowed && (!best || d < best.d || (d === best.d && ans[1] > question.a[best.idx][1]))) best = { idx: idx, d: d };
+        // Numbers, regnal numerals and ordinals must be exact: 13 isn't a typo of 31, nor Henry VI of Henry VII or "the fifth".
+        var exact = realThing || /\d/.test(f + k) || /\s[ivx]+$/i.test(form) || (typedOrdinal && typedOrdinal !== ordinal(form));
+        var d = f === k ? 0 : exact ? Infinity : distance(f, k, f.length < 5 ? 2 : 1);
+        if (d <= slipsAllowed(f) && (!best || d < best.d || (d === best.d && ans[1] > question.a[best.idx][1]))) best = { idx: idx, d: d };
       });
     });
     return best && { idx: best.idx, typo: best.d > 0 };

@@ -77,6 +77,19 @@ test("typos score in full; wrong answers, number and numeral near-misses are wro
   assert.equal(G.score(q("Name a noble gas."), "").tier, 0);
 });
 
+test("slips snap to the nearest answer; real things that are something else don't", () => {
+  const gas = q("Name a noble gas.");
+  for (const s of ["neeon", "noen", "nen", "krpyton", "argn"]) assert.notEqual(named(gas, s), undefined, s);
+  assert.equal(named(q("Name one of the six trigonometric functions."), "tangnet"), "tangent");
+  assert.equal(named(q("Name a Tudor monarch of England."), "henry the eigth"), "Henry VIII");
+  // a different real answer is never a slip, however close
+  assert.equal(G.match(q("Name a country in the EU."), "Australia"), null);
+  assert.equal(G.match(q("Name a nitrogenous base found in DNA or RNA."), "tyrosine"), null);
+  assert.equal(G.match(q("Name one of the six trigonometric functions."), "line"), null);
+  assert.equal(G.match(q("Name an alkali metal (Group 1)."), "uranium"), null);
+  assert.equal(G.match(q("Name a Tudor monarch of England."), "henry the fifth"), null);
+});
+
 test("each subject gets five different questions a day, and the next day moves on", () => {
   for (const subject of G.SUBJECTS) {
     const d1 = G.questionsFor(new Date("2026-12-08T12:00:00Z"), subject);
