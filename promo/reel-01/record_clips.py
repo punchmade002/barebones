@@ -56,6 +56,17 @@ SCROLL = """async ([dy, ms]) => {
 }"""
 
 
+# Action clips show each tap: an orange ring blooms where the "finger" lands.
+TAP_FX = """addEventListener('pointerdown', e => {
+  const d = document.createElement('div');
+  d.style.cssText = `position:fixed;left:${e.clientX}px;top:${e.clientY}px;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;
+    border:4px solid #fa4c06;background:rgba(250,76,6,.25);z-index:2147483647;pointer-events:none;transition:transform .45s ease-out,opacity .45s ease-out`;
+  document.body.appendChild(d);
+  requestAnimationFrame(() => { d.style.transform = 'scale(5)'; d.style.opacity = '0'; });
+  setTimeout(() => d.remove(), 600);
+}, true);"""
+
+
 async def open_page(page, path):
     await page.goto(f'{BASE}/{path}')
     await page.wait_for_load_state('networkidle')
@@ -241,7 +252,70 @@ async def maths_act(page):
     await page.wait_for_timeout(700)
 
 
+async def act_start_act(page):
+    await page.wait_for_timeout(500)
+    await tap(page, page.locator('a[data-track="cta_hero"]'), 1300)
+
+
+async def act_learned_act(page):
+    await page.wait_for_timeout(400)
+    await tap(page, page.locator('#flipCard'), 900)
+    await tap(page, page.locator('#markLearned'), 900)
+
+
+async def act_subject_setup(page):
+    await open_page(page, 'app.html?preview=test')
+
+
+async def act_subject_act(page):
+    await page.wait_for_timeout(400)
+    await tap(page, page.locator('a, button, [role=button], .subject-card').filter(has_text='Biology').first, 1400)
+
+
+async def act_answer_setup(page):
+    await open_page(page, 'app/biology/?preview=test#exam')
+    await tap(page, page.get_by_text('By chapter', exact=True), 800)  # exam opens on Full papers now
+    await tap(page, page.get_by_text('14. Photosynthesis'), 900)
+    await tap(page, page.get_by_text('2025 HL C Q13'), 1200)
+    btn = page.locator('button:visible', has_text='Show model answer').first
+    await btn.scroll_into_view_if_needed()
+    await page.evaluate(SCROLL, [260, 1])  # question text above, button in the lower half
+
+
+async def act_answer_act(page):
+    await page.wait_for_timeout(400)
+    await tap(page, page.locator('button:visible', has_text='Show model answer'), 1100)
+    await tap(page, page.locator('button:visible', has_text='Show marking scheme'), 1100)
+
+
+async def act_grade_setup(page):
+    await open_page(page, 'app/biology/?preview=test')
+    await tap(page, page.locator('[data-crunch-go]'), 900)
+    await page.locator('#crunchCut').scroll_into_view_if_needed()
+    await page.evaluate(SCROLL, [120, 1])
+
+
+async def act_grade_act(page):
+    # A real drag on the "% less study" slider (30% -> 75%) so the tap ring and readout both move.
+    await page.wait_for_timeout(400)
+    box = await page.locator('#crunchCut').bounding_box()
+    y = box['y'] + box['height'] / 2
+    x = lambda v: box['x'] + box['width'] * v / 90
+    await page.mouse.move(x(30), y)
+    await page.mouse.down()
+    for v in range(30, 76, 3):
+        await page.mouse.move(x(v), y)
+        await page.wait_for_timeout(45)
+    await page.mouse.up()
+    await page.wait_for_timeout(1000)
+
+
 CLIPS = {
+    'act-start': (landing_setup, act_start_act),
+    'act-learned': (flashcards_setup, act_learned_act),
+    'act-subject': (act_subject_setup, act_subject_act),
+    'act-answer': (act_answer_setup, act_answer_act),
+    'act-grade': (act_grade_setup, act_grade_act),
     'maths': (maths_setup, maths_act),
     'grade': (grade_setup, grade_act),
     'faded': (faded_setup, faded_act),
@@ -264,6 +338,7 @@ async def capture(name):
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         page = await browser.new_page(viewport=VIEW, device_scale_factor=2.5)
+        await page.add_init_script(TAP_FX)
         await setup(page)
         # CDP screencast gives full-DPR frames; Playwright's own recorder is CSS-pixel and blurry at 1080p.
         cdp = await page.context.new_cdp_session(page)

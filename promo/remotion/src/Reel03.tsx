@@ -4,9 +4,9 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {CAPTIONS_PLACE, FeatureClip, FRAME, FULL, StudyclixNuke, words, ZeroCard} from './Features';
+import {BIG, CAPTIONS_PLACE, FeatureClip, FRAME, FULL, StudyclixNuke, words, ZeroOverFace} from './Features';
 
-const NUKE = 54;
+const NUKE = 36;
 export const REEL03_FRAMES = 88 + NUKE + 69 + 274;
 
 export const Reel03 = () => (
@@ -29,7 +29,7 @@ export const Reel03 = () => (
 			</TransitionSeries.Sequence>
 			<TransitionSeries.Sequence name="Built" trimBefore={315} durationInFrames={69}>
 				<Video name="Built footage" src={staticFile('take03.mp4')} style={FRAME} />
-				<FeatureClip box={FULL} at={316} length={68} src="landing" />
+				<FeatureClip box={FULL} at={316} length={68} src="act-start" />
 				<BrandCaptions
 					name="Built captions"
 					style={CAPTIONS_PLACE}
@@ -42,11 +42,11 @@ export const Reel03 = () => (
 			</TransitionSeries.Sequence>
 			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={274}>
 				<Video name="Features footage" src={staticFile('take04.mp4')} style={FRAME} />
-				<FeatureClip box={FULL} at={124} length={64} src="flashcards" from={1.0} />
-				<FeatureClip box={FULL} at={188} length={48} src="home" from={0.8} />
-				<FeatureClip box={FULL} at={236} length={67} src="exam" from={4.5} />
-				<FeatureClip box={FULL} at={303} length={45} src="progress" from={2.0} />
-				<ZeroCard box={FULL} at={349} length={48} />
+				<FeatureClip box={BIG} z={1000 / 1080} at={124} length={64} src="act-learned" fy={1480} />
+				<FeatureClip box={FULL} at={188} length={48} src="act-subject" />
+				<FeatureClip box={BIG} z={1000 / 1080} at={236} length={67} src="act-answer" from={0.6} fy={1050} />
+				<FeatureClip box={FULL} at={303} length={45} src="act-grade" from={0.2} />
+				<ZeroOverFace at={349} length={48} />
 				<BrandCaptions
 					name="Features captions"
 					style={CAPTIONS_PLACE}

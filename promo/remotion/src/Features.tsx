@@ -117,18 +117,25 @@ const ZeroInner: React.FC<{readonly k: number}> = ({k}) => {
 	);
 };
 
-// Full-screen beat: the Studyclix logo slams onto public-domain Castle Bravo test footage (1954, US gov).
+// Full-screen beat on public-domain Castle Bravo footage (1954, US gov): the Studyclix logo lands on the calm horizon
+// (the dim frame just before the fireball), then the detonation flash swallows it.
+const PRE = 10;
 export const StudyclixNuke: React.FC<{readonly length: number}> = ({length}) => {
 	const f = useCurrentFrame();
-	const flash = interpolate(f, [0, 5], [1, 0], clamp);
-	const slam = interpolate(f, [3, 9], [2.2, 1], {...clamp, easing: out});
-	// Shake decays over ~20 frames; translation only (no rotation, see rules).
-	const amp = interpolate(f, [9, 30], [26, 0], clamp);
-	const dx = Math.sin(f * 2.7) * amp;
-	const dy = Math.cos(f * 3.3) * amp;
+	const land = interpolate(f, [0, 5], [1.7, 1], {...clamp, easing: out});
+	const flash = interpolate(f, [PRE, PRE + 1, PRE + 9], [0, 1, 0], clamp);
+	const burn = interpolate(f, [PRE, PRE + 4], [0, 1], clamp);
+	// Blast shake decays to nothing; translation only (no rotation, see rules).
+	const amp = interpolate(f, [PRE, length], [34, 0], clamp);
+	const shake = f < PRE ? '0 0' : `${Math.sin(f * 2.7) * amp}px ${Math.cos(f * 3.3) * amp}px`;
 	return (
-		<AbsoluteFill style={{backgroundColor: '#000'}}>
-			<Video src={staticFile('ext/bravo.mp4')} playbackRate={2} muted style={{width: '100%', height: '100%', objectFit: 'cover', scale: 1 + f * 0.004}} />
+		<AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
+			<AbsoluteFill style={{translate: shake, scale: 1.06}}>
+				<Img src={staticFile('ext/bravo-pre.png')} style={{width: '100%', height: '100%', filter: 'brightness(0.8)'}} />
+				<Sequence from={PRE} layout="none">
+					<Video src={staticFile('ext/bravo.mp4')} trimBefore={18} playbackRate={2} muted style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', scale: 1 + (f - PRE) * 0.005}} />
+				</Sequence>
+			</AbsoluteFill>
 			<Img
 				src={staticFile('ext/studyclix.svg')}
 				style={{
@@ -136,18 +143,34 @@ export const StudyclixNuke: React.FC<{readonly length: number}> = ({length}) => 
 					left: 120,
 					top: 770,
 					width: 840,
-					opacity: f < 3 ? 0 : 1,
-					scale: slam,
-					translate: `${dx}px ${dy}px`,
-					filter: 'drop-shadow(0 10px 30px rgba(0,0,0,0.7))',
+					scale: land + burn * 0.25,
+					opacity: 1 - burn,
+					filter: `brightness(${1 + burn * 5}) drop-shadow(0 10px 30px rgba(0,0,0,${0.7 * (1 - burn)}))`,
 				}}
 			/>
 			<AbsoluteFill style={{backgroundColor: '#fff', opacity: flash}} />
-			<Audio src={staticFile('sfx-mixkit/explosion.wav')} volume={(t) => 0.75 * interpolate(t, [length - 12, length - 1], [1, 0], clamp)} />
-			<Sfx at={3} src="stamp" volume={0.6} />
-			<Sequence from={length - 2} layout="none">
-				<Sfx at={0} src="window-close" volume={0.3} />
+			<Sfx at={0} src="stamp" volume={0.6} />
+			<Sequence from={PRE} layout="none">
+				<Audio src={staticFile('sfx-mixkit/explosion-blown.wav')} volume={(t) => interpolate(t, [length - PRE - 6, length - PRE - 1], [1, 0], clamp)} />
 			</Sequence>
+		</AbsoluteFill>
+	);
+};
+
+// "Free": a huge €0 slammed straight over the face (user asked for it there, no card).
+export const ZeroOverFace: React.FC<{readonly at: number; readonly length: number}> = ({at, length}) => (
+	<Sequence from={at} durationInFrames={length} name="€0 over face">
+		<ZeroBig length={length} />
+	</Sequence>
+);
+const ZeroBig: React.FC<{readonly length: number}> = ({length}) => {
+	const f = useCurrentFrame();
+	const slam = interpolate(f, [0, 5], [1.8, 1], {...clamp, easing: out});
+	const gone = interpolate(f, [length - 4, length], [1, 0], clamp);
+	return (
+		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 380}}>
+			<div style={{fontFamily, fontWeight: 900, fontSize: 470, lineHeight: 1, letterSpacing: '-0.04em', color: '#fa4c06', scale: slam, opacity: gone, textShadow: '0 12px 0 #1A1916, 0 30px 60px rgba(0,0,0,0.6)', WebkitTextStroke: '10px #1A1916', paintOrder: 'stroke fill'}}>€0</div>
+			<Sfx at={0} src="stamp" volume={0.6} />
 		</AbsoluteFill>
 	);
 };
