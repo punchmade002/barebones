@@ -210,12 +210,8 @@ function renderDashboard() {
     ${studyTimeBlockHtml()}`;
 }
 
-// Today's Treehouse, opposite the greeting; gone once today's tree is climbed (daily.html saves bb-treehouse-<Dublin day>)
+// Today's Treehouse, opposite the greeting. Always there: every subject can be climbed once a day.
 function treehouseButtonHtml() {
-  try {
-    const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" }).format(new Date());
-    if (JSON.parse(localStorage.getItem(`bb-treehouse-${day}`) || "null")?.done) return "";
-  } catch { /* unreadable storage: show the button */ }
   const badge = document.querySelector("#treehouseLink .treehouse-badge")?.outerHTML || "";
   return `<a class="treehouse-link dash-treehouse" href="daily.html" title="Today's Treehouse: the daily game">${badge}<span class="treehouse-label">Play Treehouse</span></a>`;
 }
