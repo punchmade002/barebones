@@ -66,7 +66,8 @@ as $$
            replace(websearch_to_tsquery('english', q)::text, ' & ', ' | ')::tsquery as any_word
   )
   select c.id, c.kind, c.chapter_id, c.subsection_ids, c.point_ids, c.title, c.body, c.meta,
-         (ts_rank_cd(c.fts, query.any_word) + case when c.fts @@ query.all_words then 1 else 0 end)::real
+         -- Normalisation 32 keeps ts_rank_cd below 1, so the +1 for matching every word always wins.
+         (ts_rank_cd(c.fts, query.any_word, 32) + case when c.fts @@ query.all_words then 1 else 0 end)::real
   from public.kb_chunks c, query
   where c.subject = subj
     and (kinds is null or c.kind = any(kinds))
