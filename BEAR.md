@@ -162,7 +162,7 @@ so plans and marking feedback sound like the same bear.
 
 ## Decided
 
-### What Bear knows (three layers)
+### What Bear knows (four layers)
 
 1. **Subject library.** Everything already in the app: notes, exam questions,
    marking schemes, Crunch points, point-MCQs, flashcards and written test
@@ -180,8 +180,16 @@ so plans and marking feedback sound like the same bear.
 3. **App knowledge.** A hand-kept `BEAR_APP.md`: every feature, how to reach it,
    what each plan includes, and the known gaps. Bear admits flaws but stays the
    app's advocate: "No Irish notes yet. We're making sure they're perfect first."
+4. **How students go wrong** (added 2026-12-08). What a teacher knows beyond the
+   content: per point, the common misconceptions, the prerequisite points it
+   depends on (Crunch dependencies are the start of this), and where marks are
+   lost in the exam. Sources: the SEC **Chief Examiner's Reports** (published
+   every few years per subject, not yearly), the point-MCQ distractor diagnoses
+   (see Root-cause diagnosis), and later the anonymised pool of what all students
+   get wrong in the app. Stored in `kb_chunks` as kinds `misconception` and
+   `exam-error`, keyed to point ids.
 
-**Scraped web data** (a scraper is planned) is research input only. Agents use it
+**Scraped web data** (Firecrawl, self-hosted at `~/firecrawl`) is research input only. Agents use it
 to fill gaps in the notes and playbook, you review, and it enters the library as
 your own content. Bear never shows or quotes scraped pages.
 
@@ -288,6 +296,69 @@ Bear's tools run in two places:
   its Crunch level (the paper % at which the point is first needed; lower = more
   valuable). Weak and low-level comes first.
 
+### Root-cause diagnosis of wrong answers (added 2026-12-08)
+
+Every wrong answer in a test is diagnosed for its **root cause**: what the
+student was missing, which is often not the fact the question asked for. A
+wrong answer on osmosis can come from not understanding diffusion or
+concentration.
+
+- **What a diagnosis says:** the error type, the **root-cause point id** (may be
+  a prerequisite, not the question's own point), one line of why, and a
+  confidence. Error types, each with a different response:
+  - *didn't know it*: re-teach the point
+  - *misconception*: confront the wrong idea directly, with the question that exposes it
+  - *knew it, couldn't recall*: more spaced retrieval, no re-teaching
+  - *exam technique*: knew it, but didn't write what the scheme rewards
+  - *slip*: careless; only counts if it keeps happening
+- **Point-MCQs: diagnosed once, offline.** Each wrong option is a fixed
+  near-miss, so each option gets its diagnosis when the MCQ is written
+  (`scripts/point_mcqs.py`, same subscription-agent workflow, stored next to `d`).
+  At test time it's a lookup: no model call, no tokens.
+- **Written answers: diagnosed while marking.** `mark_answer` already sends the
+  answer to Sonnet, so the diagnosis is part of the same call's output.
+- **Flashcards** are self-graded with no answer text, so a miss counts as
+  *couldn't recall* for the card's subsection. Nothing to diagnose.
+- **Evidence before action.** One diagnosis is a hypothesis. A root cause
+  changes the plan or the profile only once **two or more** wrong answers point
+  to it. A failed prerequisite's score drops too, not just the asked point's.
+- **Uses:** Bear's next explanation goes after the root cause; the plan
+  schedules weak prerequisites before the points that depend on them; repeated
+  root causes go into the Bear profile.
+- **Needs:** point-level prerequisite links (from Crunch dependencies) and the
+  misconception layer (Chief Examiner's Reports) to diagnose well.
+
+### Bear profile (added 2026-12-08)
+
+Each student has a **Bear profile** alongside the study data already saved:
+what a good teacher would remember about them. Always in Bear's prompt, so it
+stays short (about 1–2k tokens).
+
+- **Worked out from data, not written by the model:** best and worst subjects,
+  weakest chapters, mix of error types, which root causes keep coming up,
+  sessions kept vs missed. Rebuilt by query from per-point scores and
+  diagnoses, so it can't drift from the facts.
+- **Written by Bear:** short dated notes, each marked *said by the student* or
+  *inferred from N answers*:
+  - **Priorities:** CAO course or points target, which subjects matter most
+    and why, subjects they've decided to Crunch.
+  - **What works for them:** explanation styles that landed (analogy, worked
+    example, diagram), and what didn't.
+  - **Habits:** e.g. "loses marks by giving one point where the scheme wants
+    two", "rushes long questions".
+- **Updated at the end of a session or test** by the model already in use
+  (Haiku), which proposes added or changed notes. When the profile goes over its
+  length cap, it is condensed.
+- **Notes are about learning, never character.** No labels like "lazy" or
+  "weak student"; inferences are phrased as working guesses. Health, wellbeing,
+  family and anything said in a support-card chat is **never** written to the
+  profile.
+- **The student can see and edit it**: a "What Bear knows about you" page,
+  where any note or the whole profile can be deleted.
+- **Storage:** a new table `bear_profiles` (user_id, notes jsonb, updated_at);
+  the data-derived part is computed on read. Written only by the Edge Function,
+  like the token counters.
+
 ### Study plan: the home screen
 
 **The plan is the first thing the student sees.** Too much free choice is bad for
@@ -393,6 +464,10 @@ can be changed, but something must be set before launch.
   not stored past the chat and are never used for testing or review.
 - **Test set questions** taken from real chats have names and personal details
   stripped first.
+- **Bear profile** is kept while the account exists, visible and deletable by
+  the student, deleted with the account, and never holds wellbeing or health
+  details. `privacy.html` gets a line under *What we collect*: *Bear's notes on
+  how you study (goals, what helps you learn), which you can see and delete.*
 - **Under-16s.** `privacy.html` already requires a parent or guardian to agree
   before an under-16 creates an account. That covers the whole service, Bear
   included; the Bear line below makes it explicit.
@@ -428,6 +503,9 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
    window.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
    per-point results, wire the exam-part Crunch tags into test items.
+   Root-cause diagnosis (distractor diagnoses in `point_mcqs.py`, diagnosis in
+   `mark_answer`) and the Bear profile. Misconception and exam-error chunks
+   from the Chief Examiner's Reports.
 4. **Study plan home**: get-to-know-you chat (days and times), Promise screen,
    plan as home screen, one-click start, missed-session catch-up.
 5. **Roaming bear**: free-roaming mascot, element interactions, click-to-chat.
@@ -453,3 +531,5 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
   nudge notifications?
 - **Real cost per message** once built, to confirm the token weights and the
   Master fair-use cap.
+- **Profile condensing.** Which model condenses an over-long profile, and how
+  often. Should parents or teachers ever see it? (Not for now.)
