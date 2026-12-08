@@ -513,13 +513,39 @@
     return KNOWN;
   }
 
+  // Words the question already says are implied in the answer, so "renal" is enough for "renal system" when the
+  // question asks for an organ system. Only lowercase question words count: in "a character in Macbeth" the name
+  // is part of the answer (Lady Macbeth is not "lady"). A short form that is already another answer is skipped.
+  var FILLER = /^(a|an|the|of|in|on|or|and|to|by|for|from|with|its|their|name|one|that|which|who|has|have|been|is|are|at|as|any|like|this|some|each|up|make|found|together)$/;
+  function words(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9 ]+/g, ' ').trim().split(/\s+/).filter(Boolean); }
+  function stem(w) { w = w.toLowerCase(); return w.length > 3 && /[^su]s$/.test(w) ? w.slice(0, -1) : w; }
+  function shortForms(question) {
+    if (question._short) return question._short;
+    var implied = {}, taken = {};
+    words(question.q).forEach(function (w) { if (/^[a-z]+$/.test(w) && !FILLER.test(w)) implied[stem(w)] = 1; });
+    question.a.forEach(function (a, i) { [a[0]].concat(a[2] || []).forEach(function (f) { taken[keyFor(question, f)] = i; }); });
+    question._short = question.a.map(function (a, i) {
+      var out = [];
+      [a[0]].concat(a[2] || []).forEach(function (f) {
+        var ws = words(f), core = ws.filter(function (w) { return !implied[stem(w)]; });
+        if (!core.length || core.length === ws.length) return;
+        var k = keyFor(question, core.join(' '));
+        if (k in taken) return;
+        taken[k] = i; out.push(core.join(' '));
+      });
+      return out;
+    });
+    return question._short;
+  }
+
   // Returns { idx, typo } for the nearest accepted answer within slipsAllowed, or null if it's something else.
   function match(question, input) {
     var k = keyFor(question, input);
     if (!k) return null;
     var best = null, realThing = known()[key(input)], typedOrdinal = ordinal(input);
+    var short = shortForms(question);
     question.a.forEach(function (ans, idx) {
-      [ans[0]].concat(ans[2] || []).forEach(function (form) {
+      [ans[0]].concat(ans[2] || [], short[idx]).forEach(function (form) {
         var f = keyFor(question, form);
         // Numbers, regnal numerals and ordinals must be exact: 13 isn't a typo of 31, nor Henry VI of Henry VII or "the fifth".
         var exact = realThing || /\d/.test(f + k) || /\s[ivx]+$/i.test(form) || (typedOrdinal && typedOrdinal !== ordinal(form));

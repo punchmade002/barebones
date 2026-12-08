@@ -90,6 +90,16 @@ test("slips snap to the nearest answer; real things that are something else don'
   assert.equal(G.match(q("Name a Tudor monarch of England."), "henry the fifth"), null);
 });
 
+test("words the question already says can be left off; names in the question can't", () => {
+  const sys = q("Name one of the 11 organ systems of the human body.");
+  assert.equal(named(sys, "renal"), "excretory system");
+  assert.equal(named(sys, "hormonal"), "endocrine system");
+  assert.equal(named(q("Name one of the 20 amino acids that make up human proteins."), "aspartic"), "aspartic acid");
+  assert.equal(named(q("Name a hormone released by the pituitary gland."), "growth"), "growth hormone");
+  assert.equal(G.match(q("Name a character in Macbeth."), "lady"), null);
+  assert.equal(G.match(q("Name a member of the Bennet family in Pride and Prejudice."), "mr"), null);
+});
+
 test("each subject gets five different questions a day, and the next day moves on", () => {
   for (const subject of G.SUBJECTS) {
     const d1 = G.questionsFor(new Date("2026-12-08T12:00:00Z"), subject);
