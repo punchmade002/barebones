@@ -29,3 +29,8 @@ promo/remotion/out/
 promo/remotion/public/take*.mp4
 promo/remotion/public/sfx-mixkit/*.wav
 pipeline/resources/english/gutenberg/
+
+# raw phone takes (face footage, public repo)
+promo/reels raw/
+promo/**/*.MOV
+promo/**/*.mov
