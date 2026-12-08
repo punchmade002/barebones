@@ -5285,8 +5285,7 @@ body.onboarding-open .timer-widget {
 }
 
 .ob-body.is-static .ob-tile,
-.ob-body.is-static .ob-level-row,
-.ob-body.is-static .ob-day {
+.ob-body.is-static .ob-level-row {
   animation: none;
 }
 
@@ -5298,9 +5297,7 @@ body.onboarding-open .timer-widget {
 }
 
 .ob-tile:focus-visible,
-.ob-day:focus-visible,
 .ob-switch:focus-visible,
-.ob-preset:focus-visible,
 .ob-next:focus-visible,
 .ob-back:focus-visible,
 .ob-start:focus-visible {
@@ -5498,97 +5495,6 @@ body.onboarding-open .timer-widget {
 .ob-switch:not(.is-ordinary) .ob-switch-h,
 .ob-switch.is-ordinary .ob-switch-o {
   color: #fff;
-}
-
-/* Days */
-.ob-days {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 0.6rem;
-}
-
-.ob-day {
-  min-width: 0;
-  padding: 0;
-  display: grid;
-  place-items: center;
-  align-content: center;
-  gap: 0.1rem;
-  aspect-ratio: 1;
-  border: 1.5px solid var(--line);
-  border-radius: 50%;
-  background: var(--panel);
-  color: var(--ink-2);
-  font: inherit;
-  cursor: pointer;
-  transition: background 0.3s var(--ease), border-color 0.3s var(--ease),
-    color 0.3s var(--ease), transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s var(--ease);
-  animation: ob-pop-in 0.5s var(--ease) both;
-  animation-delay: calc(0.1s + var(--i, 0) * 0.04s);
-}
-
-.ob-day:hover {
-  border-color: var(--accent-light);
-  transform: translateY(-3px);
-}
-
-.ob-day-letter {
-  font-size: 1.35rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
-.ob-day-name {
-  font-size: 0.66rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  transition: color 0.3s var(--ease);
-}
-
-.ob-day.is-on {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: #fff;
-  transform: scale(1.06);
-  box-shadow: var(--so);
-}
-
-.ob-day.is-on .ob-day-name {
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.ob-presets {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.ob-preset {
-  width: auto;
-  padding: 0.42rem 0.95rem;
-  border: 1.5px solid var(--line);
-  border-radius: var(--r-full);
-  background: var(--panel);
-  color: var(--ink-2);
-  font: inherit;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all var(--t) var(--ease);
-}
-
-.ob-preset:hover {
-  border-color: var(--accent-light);
-  background: var(--accent-xlight);
-  color: var(--accent-strong);
-}
-
-.ob-preset.is-on {
-  border-color: var(--accent);
-  background: var(--accent-xlight);
-  color: var(--accent-strong);
 }
 
 /* Footer */
@@ -5838,15 +5744,6 @@ body.onboarding-open .timer-widget {
   }
   .ob-rail-label {
     display: none;
-  }
-  .ob-days {
-    gap: 0.3rem;
-  }
-  .ob-day-name {
-    display: none;
-  }
-  .ob-day-letter {
-    font-size: 1.05rem;
   }
   .ob-foot {
     gap: 0.5rem;

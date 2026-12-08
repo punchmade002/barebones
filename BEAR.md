@@ -158,9 +158,11 @@ students, so the app decides. Opening the app to studying what you promised is
 **one click**.
 
 - **Bear gets to know the student.** He starts from the onboarding answers
-  (year, subjects, levels, study days, priority subject in
-  `study_states.onboarding`) and only asks in chat for target results and **when
-  they're free** (times of day), then confirms.
+  (year, subjects, levels, priority subject in `study_states.onboarding`) and
+  asks in chat for target results and **when they're free**: which days and what
+  times. Onboarding no longer asks for study days (step removed 2026-12-08);
+  the planner owns the schedule. Older accounts may still have a `studyDays`
+  field from onboarding, which the planner ignores.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what
@@ -170,6 +172,10 @@ students, so the app decides. Opening the app to studying what you promised is
 - **Sessions are varied, effective, targeted**: mixed activity types (notes,
   flashcards, exam Qs, marking) across subjects, weighted by weakness × value,
   never three hours of one thing.
+- **Missed sessions.** When a student comes back after missing sessions, Bear
+  lists what they missed and asks which ones they want to do now, and whether to
+  add extra study to make up for the rest. Nothing is silently rescheduled or
+  dropped; the student picks.
 - **All subjects from launch, deep for Biology.** The plan allocates time
   across every subject the student takes, using Crunch + exam-info. Only Biology
   gets diagnostics, per-point scores and Bear Q&A at first. Other subjects get
@@ -238,6 +244,41 @@ Proposed weights (check against measured cost before launch):
   (user_id, rating, question, answer, created_at), readable by admins via
   `public.is_admin()`. Not `public.feedback`, which is the student reply inbox.
 
+### Privacy (ships with Bear)
+
+Many students are under 18, so Bear keeps as little as possible. These defaults
+can be changed, but something must be set before launch.
+
+- **Chat transcripts** are deleted after **30 days**.
+- **`bear_feedback` rows** (rating + question + answer) are deleted after **90
+  days**, not kept for the life of the account like feedback messages.
+- **Wellbeing conversations** (anything that triggered the support card) are
+  not stored past the chat and are never used for testing or review.
+- **Test set questions** taken from real chats have names and personal details
+  stripped first.
+- **Under-16s.** `privacy.html` already requires a parent or guardian to agree
+  before an under-16 creates an account. That covers the whole service, Bear
+  included; the Bear line below makes it explicit.
+
+`privacy.html` changes, applied **the day Bear goes live**, not before. The
+policy must not describe processing that isn't happening yet, and it promises to
+announce important changes in the app or by email before they apply.
+- **Who we share it with**: add *Anthropic: runs Bear, our study chatbot. Your
+  messages and the study data Bear needs to answer are sent to Anthropic, which
+  doesn't use them to train its models.* Plus the transfer basis for the US
+  (check Anthropic's current data processing terms and transfer mechanism at
+  launch). Confirm the no-training line against Anthropic's commercial terms
+  at launch too.
+- **What we collect**: add *Bear chats: messages you send Bear and its replies,
+  and any thumbs up/down you give.*
+- **What we collect**: the line saying no special category data is collected
+  needs a caveat. Students may mention health or wellbeing to Bear; say those
+  chats aren't stored.
+- **How long we keep it**: add *Bear chats: 30 days. Bear ratings: 90 days.
+  Chats about wellbeing: not stored.*
+- **Students under 16**: add *This includes chatting with Bear.*
+- Bump **Last updated**, and show an in-app notice before the change applies.
+
 ### Pilot and build order
 
 Biology first, then subject by subject, like the notes and exam-bank rebuilds.
@@ -250,8 +291,8 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
    window.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
    per-point results, wire the exam-part Crunch tags into test items.
-4. **Study plan home**: get-to-know-you chat, Promise screen, plan as home screen,
-   one-click start.
+4. **Study plan home**: get-to-know-you chat (days and times), Promise screen,
+   plan as home screen, one-click start, missed-session catch-up.
 5. **Roaming bear**: free-roaming mascot, element interactions, click-to-chat.
 6. **Tokens**: action-weighted metering, plan limits, pricing copy update.
 7. **Next subjects**: import each subject's content into `kb_chunks` and extend
@@ -271,13 +312,8 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
 - **Plan storage.** Where the plan lives (table vs `study_states`) and how the
   home screen reads it offline.
 - **Chunk size** for `kb_chunks`: per point, per block, or per subsection.
-- **Missed sessions.** Does Bear reschedule a skipped session or a "busy
-  Thursday", and what does he do when promises are broken repeatedly (tone,
-  nudge notifications?)
-- **Chat privacy.** Before launch: add Anthropic (and the US transfer basis) to
-  `privacy.html`; set a short retention period for transcripts, and the same
-  short retention for `bear_feedback` rows; don't store or reuse wellbeing
-  conversations; strip personal details from student questions used in the test
-  set; make sure the under-16 parental consent covers Bear chat.
+- **Repeatedly broken promises.** Missed sessions get the catch-up question
+  (see Study plan). What changes when it keeps happening: tone, a smaller plan,
+  nudge notifications?
 - **Real cost per message** once built, to confirm the token weights and the
   Master fair-use cap.

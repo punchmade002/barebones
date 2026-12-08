@@ -15,7 +15,6 @@
     arrowLeft: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
     arrowRight: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
     target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
-    calendar: '<rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
     layers: '<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
     stack: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/>',
     cap: '<path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
@@ -27,27 +26,10 @@
     { id: "6th", label: "6th Year", icon: "summit" },
   ];
 
-  const DAYS = [
-    { id: "mon", short: "M", label: "Monday" },
-    { id: "tue", short: "T", label: "Tuesday" },
-    { id: "wed", short: "W", label: "Wednesday" },
-    { id: "thu", short: "T", label: "Thursday" },
-    { id: "fri", short: "F", label: "Friday" },
-    { id: "sat", short: "S", label: "Saturday" },
-    { id: "sun", short: "S", label: "Sunday" },
-  ];
-
-  const DAY_PRESETS = [
-    { id: "weekdays", label: "Weekdays", days: ["mon", "tue", "wed", "thu", "fri"] },
-    { id: "weekends", label: "Weekends", days: ["sat", "sun"] },
-    { id: "everyday", label: "Every day", days: DAYS.map((d) => d.id) },
-  ];
-
   const STEPS = [
     { id: "year", kicker: "Year", icon: "cap" },
     { id: "subjects", kicker: "Subjects", icon: "stack" },
     { id: "levels", kicker: "Levels", icon: "layers" },
-    { id: "days", kicker: "Study days", icon: "calendar" },
   ];
 
   // The subjects with full study tools (flashcards, notes, exam questions); the tour runs on one of these.
@@ -77,7 +59,6 @@
       year: initial.year || "",
       subjects: Array.isArray(initial.subjects) ? [...initial.subjects] : [],
       levels: { ...(initial.levels || {}) },
-      studyDays: Array.isArray(initial.studyDays) ? [...initial.studyDays] : [],
     };
     // Teachers aren't in a school year, so they never see that question.
     const steps = STEPS.filter((s) => !(teacher && s.id === "year"));
@@ -137,7 +118,6 @@
       if (id === "year") return Boolean(answers.year);
       if (id === "subjects") return answers.subjects.length > 0;
       if (id === "levels") return true;
-      if (id === "days") return answers.studyDays.length > 0;
       return true;
     }
 
@@ -149,7 +129,6 @@
         year: `${welcome}What <em>year</em> are you in?`,
         subjects: `${welcome}Which <em>subjects</em> are you taking?`,
         levels: `Which <em>level</em> for each?`,
-        days: `Which <em>days</em> will you study?`,
       }[id];
     }
 
@@ -158,7 +137,6 @@
         year: editing ? "Update anything that's changed." : "We'll pace your study around where you are.",
         subjects: "Pick every one you sit. You can change this later.",
         levels: "Everything starts at Higher. Tap to switch to Ordinary.",
-        days: "Choose the days that work. Little and often wins.",
       }[id];
     }
 
@@ -208,25 +186,6 @@
         </div>`;
       }
 
-      if (id === "days") {
-        const set = new Set(answers.studyDays);
-        return `<div class="ob-days" role="group" aria-label="Study days">
-          ${DAYS.map((d, i) => `
-            <button type="button" class="ob-day ${set.has(d.id) ? "is-on" : ""}" data-day="${d.id}"
-              aria-pressed="${set.has(d.id)}" aria-label="${d.label}" style="--i:${i}">
-              <span class="ob-day-letter">${d.short}</span>
-              <span class="ob-day-name">${d.label.slice(0, 3)}</span>
-            </button>`).join("")}
-        </div>
-        <div class="ob-presets">
-          ${DAY_PRESETS.map((p) => {
-            const active = p.days.length === set.size && p.days.every((d) => set.has(d));
-            return `<button type="button" class="ob-preset ${active ? "is-on" : ""}" data-preset="${p.id}">${p.label}</button>`;
-          }).join("")}
-        </div>
-        <p class="ob-meta"><span class="ob-meta-num">${set.size}</span> day${set.size === 1 ? "" : "s"} a week</p>`;
-      }
-
       return "";
     }
 
@@ -266,7 +225,7 @@
       panel.style.setProperty("--dir", direction);
       stage.appendChild(panel);
       renderFooter();
-      const focusable = panel.querySelector(".is-on, .ob-tile, .ob-switch, .ob-day");
+      const focusable = panel.querySelector(".is-on, .ob-tile, .ob-switch");
       window.setTimeout(() => focusable?.focus({ preventScroll: true }), animate ? 260 : 0);
     }
 
@@ -276,7 +235,7 @@
       if (!panel) return;
       const body = panel.querySelector(".ob-body");
       const active = document.activeElement;
-      const key = active && ["year", "subject", "level", "day", "preset"]
+      const key = active && ["year", "subject", "level"]
         .map((k) => active.dataset?.[k] ? `[data-${k}="${active.dataset[k]}"]` : "")
         .find(Boolean);
       body.innerHTML = bodyFor(steps[stepIndex].id);
@@ -306,7 +265,6 @@
         year: answers.year,
         subjects: [...answers.subjects],
         levels,
-        studyDays: DAYS.map((d) => d.id).filter((d) => answers.studyDays.includes(d)),
         prioritySubject: tourSubject(),
         // Only a new account goes on to the tour; editing the plan just saves it
         ...(!editing && { startSubject: tourSubject() }),
@@ -317,7 +275,6 @@
 
     function showDone(result) {
       const priority = subjectById(result.prioritySubject);
-      const dayNames = DAYS.filter((d) => result.studyDays.includes(d.id)).map((d) => d.label.slice(0, 3));
       const year = YEARS.find((y) => y.id === result.year);
       root.classList.add("is-done");
       stage.innerHTML = `
@@ -331,8 +288,7 @@
           <div class="ob-summary">
             ${year ? `<span class="ob-chip" style="--i:0">${icon(year.icon)}${escapeText(year.label)}</span>` : ""}
             <span class="ob-chip" style="--i:1">${icon("stack")}${result.subjects.length} subject${result.subjects.length === 1 ? "" : "s"}</span>
-            <span class="ob-chip" style="--i:2">${icon("calendar")}${escapeText(dayNames.join(" · "))}</span>
-            <span class="ob-chip ob-chip-hot" style="--i:3">${icon(priority?.id || "target")}${escapeText(priority?.title || "")} first</span>
+            <span class="ob-chip ob-chip-hot" style="--i:2">${icon(priority?.id || "target")}${escapeText(priority?.title || "")} first</span>
           </div>
           <button type="button" class="ob-start" data-ob-start><span>${editing ? "Back to studying" : result.startSubject ? `Show me ${escapeText(subjectById(result.startSubject)?.title || "")}` : "Start studying"}</span>${icon("arrowRight")}</button>
         </div>`;
@@ -396,18 +352,6 @@
         const name = subjectById(id)?.title || id;
         t.setAttribute("aria-label", `${name}: ${ordinary ? "Ordinary" : "Higher"} level`);
         return;
-      }
-      if (t.dataset.day) {
-        const id = t.dataset.day;
-        answers.studyDays = answers.studyDays.includes(id)
-          ? answers.studyDays.filter((d) => d !== id)
-          : [...answers.studyDays, id];
-        return refreshStep();
-      }
-      if (t.dataset.preset) {
-        const preset = DAY_PRESETS.find((p) => p.id === t.dataset.preset);
-        if (preset) answers.studyDays = [...preset.days];
-        return refreshStep();
       }
     });
 
