@@ -193,10 +193,11 @@
     var Auth = window.BarebonesAuth;
     var today = new Date();
     var DAYKEY = G.dayKey(today);           // Dublin date: everyone changes over at Irish midnight
-    var KEY = 'bb-treehouse-' + DAYKEY;
+    var DONE_KEY = 'bb-treehouse-' + DAYKEY;   // {done:true} once any subject is climbed today (the app and landing page read it)
+    function runKey(s) { return 'bb-treehouse-' + DAYKEY + '-' + s; }
     var DAY = G.dayNumber(today);
     var SUBJ_KEY = 'bb-treehouse-subject';
-    var subject = null;                     // one subject a day; every subject shares one leaderboard
+    var subject = null;                     // every subject once a day; all subjects share one leaderboard
     try { subject = localStorage.getItem(SUBJ_KEY); } catch (e) {}
     if (G.SUBJECTS.indexOf(subject) < 0) subject = null;
     var QS = [];
@@ -207,13 +208,35 @@
     var CHEERS = ['', 'Solid. The one everyone reaches for.', 'Nice, off the beaten track.', 'Sharp pick!', 'Nobody thinks of that one!'];
     var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // Once a day: today's run is kept on this device, and the leaderboard keeps one score per account per day.
+    // Each subject once a day: each subject's run is kept on this device, and the leaderboard keeps one score
+    // per account per subject per day.
+    function load(s) {
+      try { var r = JSON.parse(localStorage.getItem(runKey(s))); if (r && Array.isArray(r.answers)) return r; } catch (e) {}
+      return null;
+    }
+    // Before 2026-12-08 a day held a single run: file it under its subject.
+    try {
+      var old = JSON.parse(localStorage.getItem(DONE_KEY));
+      if (old && old.subject && Array.isArray(old.answers) && !load(old.subject)) {
+        localStorage.setItem(runKey(old.subject), JSON.stringify(old));
+        subject = old.subject;
+      }
+    } catch (e) {}
     var state;
-    try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-    if (!state || !Array.isArray(state.answers) || (state.started && !state.subject)) state = { answers: [], started: false };
-    if (state.started) { subject = state.subject; deal(state.qs); }
-    else if (subject) deal(G.questionsFor(today, subject));
-    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    function pick(s) {
+      subject = s;
+      state = (s && load(s)) || { answers: [], started: false };
+      if (state.started) deal(state.qs); else if (s) deal(G.questionsFor(today, s));
+    }
+    // A climb left half-way picks up first; otherwise the subject picked last time.
+    pick(G.SUBJECTS.filter(function (s) { var r = load(s); return r && r.started && !r.done; })[0] || subject);
+    function save() {
+      try {
+        localStorage.setItem(runKey(state.subject), JSON.stringify(state));
+        if (state.done) localStorage.setItem(DONE_KEY, JSON.stringify({ done: true }));
+      } catch (e) {}
+    }
+    function played(s) { var r = load(s); return r && r.done ? G.climbTotal(r.answers.map(function (a) { return a.pts; })) : null; }
     function totalAfter(n) { return G.climbTotal(state.answers.slice(0, n).map(function (a) { return a.pts; })); }
     function total() { return totalAfter(state.answers.length); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
@@ -577,7 +600,7 @@
     function renderIntro() {
       panel.innerHTML = eyebrow('Daily game') +
         '<h1 class="logo">Treehouse</h1>' +
-        '<p class="lede">Five questions from your subject, once a day. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
+        '<p class="lede">Five questions a subject, and every subject once a day. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
         '<ul class="rules">' +
           '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
           '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
@@ -598,18 +621,21 @@
 
     // ---------------------------------------------------------------- subject picker (one subject)
     function subjectPicker() {
-      return '<div class="subjects" role="group" aria-label="Your subject"><b>Your subject</b>' +
+      return '<div class="subjects" role="group" aria-label="Pick a subject"><b>Pick a subject</b>' +
         G.SUBJECTS.map(function (s) {
-          return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + (s === subject) + '">' + esc(s) + '</button>';
+          var pts = played(s);
+          return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + (s === subject) + '"' +
+            (pts === null ? '' : ' title="Climbed today: ' + pts + ' points"') + '>' + esc(s) + (pts === null ? '' : '<small>✓ ' + pts + '</small>') + '</button>';
         }).join('') + '</div>';
     }
     var focusSubject = null;
     function wirePicker() {
       Array.prototype.forEach.call(panel.querySelectorAll('.subj'), function (btn) {
         btn.onclick = function () {
-          subject = btn.getAttribute('data-s');
+          pick(btn.getAttribute('data-s'));
           try { localStorage.setItem(SUBJ_KEY, subject); } catch (e) {}
-          focusSubject = subject;
+          focusSubject = state.done ? null : subject;   // a climbed subject opens its finish screen
+          settle(); stepCamera(true); draw();
           render();
         };
       });
@@ -663,7 +689,10 @@
       state.answers.push({ input: text || '', idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts, skipped: text === null || undefined });
       if (state.answers.length === QS.length) {
         state.done = true;
-        try { localStorage.setItem(PENDING, JSON.stringify({ day: state.day, subject: state.subject, score: total() })); } catch (e) {}
+        try {
+          localStorage.setItem(PENDING, JSON.stringify(pendingList().filter(function (p) { return !(p.day === state.day && p.subject === state.subject); })
+            .concat({ day: state.day, subject: state.subject, score: total() })));
+        } catch (e) {}
       }
       save();
       if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
@@ -692,6 +721,7 @@
 
     function renderEnd() {
       var pts = total(), f = climbFraction();
+      var left = G.SUBJECTS.some(function (s) { return played(s) === null; });
       var head = f >= 1 ? 'He made it to the <span>treehouse</span>!' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
       panel.innerHTML = eyebrow('Today\'s climb · ' + esc(state.subject)) +
         '<h1 style="font-size:44px;line-height:1.05">' + head + '</h1>' +
@@ -701,8 +731,10 @@
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
         '<div class="board" id="board" aria-live="polite"><b>Today\'s board · all subjects</b><p>Loading…</p></div>' +
         '<p class="next" id="countdown"></p>' +
-        '<div class="actions"><a class="quiet" id="done" href="' + esc(document.getElementById('back').getAttribute('href')) + '">Back to studying</a></div>';
-      document.getElementById('done').focus({ preventScroll: true });
+        '<div class="actions">' + (left ? '<button class="go" id="another" type="button">Play another subject</button>' : '') +
+          '<a class="quiet" id="done" href="' + esc(document.getElementById('back').getAttribute('href')) + '">Back to studying</a></div>';
+      if (left) document.getElementById('another').onclick = function () { pick(null); settle(); stepCamera(true); draw(); render(); };
+      document.getElementById(left ? 'another' : 'done').focus({ preventScroll: true });
       countdown();
       loadBoard();
     }
@@ -711,17 +743,23 @@
     // Signed-in players post their score once (the server keeps the first per day); guests see where they'd place.
     // A finished climb waits in PENDING until someone is signed in to post it. A guest who signs up or in
     // afterwards is sent back here by app.js, and the score goes up then (even if midnight has passed).
+    // PENDING is a list of climbs, one per subject (it was a single climb before 2026-12-08).
     var PENDING = 'bb-treehouse-pending';
+    function pendingList() {
+      try { return [].concat(JSON.parse(localStorage.getItem(PENDING)) || []).filter(function (p) { return p && p.day && p.subject; }); } catch (e) { return []; }
+    }
     function flushPending(session) {
-      var p = null;
-      try { p = JSON.parse(localStorage.getItem(PENDING)); } catch (e) {}
-      if (!session || !p) return Promise.resolve();
-      return Auth.submitTreehouseScore(p.day, p.subject, p.score).then(function (saved) {
-        if (p.day === DAYKEY) { state.posted = saved ? 'saved' : 'already'; save(); }
+      var list = pendingList();
+      if (!session || !list.length) return Promise.resolve();
+      return Promise.all(list.map(function (p) {
+        return Auth.submitTreehouseScore(p.day, p.subject, p.score).then(function (saved) {
+          if (p.day === DAYKEY && p.subject === state.subject) { state.posted = saved ? 'saved' : 'already'; save(); }
+          return true;
+        }, function (err) { return /closed/i.test(err && err.message); });   // that day's board has shut: drop it
+      })).then(function (sent) {
+        var keep = list.filter(function (p, i) { return !sent[i]; });
+        if (keep.length) { localStorage.setItem(PENDING, JSON.stringify(keep)); throw new Error('offline'); }
         localStorage.removeItem(PENDING);
-      }, function (err) {
-        if (/closed/i.test(err && err.message)) localStorage.removeItem(PENDING); // that day's board has shut
-        else throw err;
       });
     }
     function loadBoard() {
@@ -740,10 +778,10 @@
         return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span>' +
           (r.subject ? '<span class="bsub">' + esc(r.subject) + '</span>' : '') + '<span>' + r.score + '</span></li>';
       }
-      var me = b.me, rows = b.top.map(function (r) { return row(r, me && r.place === me.place && r.username === me.username); });
+      var me = b.me, rows = b.top.map(function (r) { return row(r, me && r.username === me.username); });
       if (me && !b.top.some(function (r) { return r.username === me.username; })) rows.push('<li class="gap"><span>…</span></li>' + row(me, true));
       var list = rows.length ? '<ol>' + rows.join('') + '</ol>' : '<p>Nobody\'s on the board yet.</p>';
-      if (me) return list + '<p>You\'re #' + me.place + ' of ' + b.players + (state.posted === 'already' && me.score !== pts ? ' (your first climb today counts)' : '') + '.</p>';
+      if (me) return list + '<p>Your best climb today is #' + me.place + ' of ' + b.players + (state.posted === 'already' ? ' (each subject\'s first climb today counts)' : '') + '.</p>';
       if (signedIn) return list;
       return list + '<p>Your ' + pts + ' would be #' + b.guest_place + ' of ' + (b.players + 1) + '. Add your name to keep it.</p>' +
         '<div class="save"><a class="go" href="app.html#signup">Save my score</a><a href="app.html#signin">I have an account</a></div>';

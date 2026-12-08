@@ -1058,10 +1058,11 @@ function renderUsageStats() {
 // sends them back to the game, which posts it to the leaderboard and shows where they placed.
 function treehouseScoreWaiting() {
   try {
-    const pending = JSON.parse(localStorage.getItem("bb-treehouse-pending") || "null");
+    // A list of climbs, one per subject (a single climb before 2026-12-08)
     const dublin = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" });
     const open = [dublin.format(new Date()), dublin.format(new Date(Date.now() - 864e5))]; // the server takes today or yesterday
-    return pending && open.includes(pending.day) ? pending : null;
+    const climbs = [].concat(JSON.parse(localStorage.getItem("bb-treehouse-pending") || "null") || []).filter((p) => p && open.includes(p.day));
+    return climbs.length ? { count: climbs.length, score: climbs[0].score } : null;
   } catch {
     return null;
   }
@@ -1462,7 +1463,7 @@ function showAuthMode(mode) {
   document.getElementById("authTreehouse")?.classList.toggle("hidden", !["signin", "signup"].includes(mode) || Boolean(climb));
   if (climb) {
     els.authTitle.textContent = "Save your climb.";
-    els.authIntro.textContent = `${mode === "signup" ? "Make an account" : "Sign in"} to put your ${climb.score} points on today's ${climb.subject} Treehouse board.`;
+    els.authIntro.textContent = `${mode === "signup" ? "Make an account" : "Sign in"} to put ${climb.count > 1 ? `your ${climb.count} climbs` : `your ${climb.score} points`} on today's Treehouse board.`;
   }
 
   const focusTarget = {
