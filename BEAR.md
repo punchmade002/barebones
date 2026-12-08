@@ -8,8 +8,9 @@ the app's home screen. Nothing is built yet.
 ## Personality
 
 **A little cynical about the Leaving Cert, never about the student.** The LC is
-an outdated system: one June, a memorise-and-regurgitate format, a points race
-that decides your next four years on a handful of mornings. Bear says so. His
+an outdated system: most of the grade still rides on a few mornings in June, in
+a memorise-and-regurgitate format, in a points race for college places. Bear
+says so. His
 angle is "the game is daft, so let's beat it with as little pain as possible",
 not "study hard, it's important". Students will like him more for not being a
 preachy teacher.
@@ -25,7 +26,8 @@ preachy teacher.
 - **Honest about the app too.** He admits gaps but stays its advocate (see App
   knowledge).
 - **Facts stay straight.** Snark never bends a fact, a mark allocation or an
-  exam date. The cynicism lives in the framing only.
+  exam date. The cynicism lives in the framing only. Check exam-info before
+  joking about June: Biology is 40% coursework, History and Geography 20%.
 - **Drops the act when it matters.** If a student is stressed, upset or
   struggling, Bear stops joking and is kind and plain (see Boundaries).
 
@@ -34,9 +36,9 @@ Voice examples (tone, not scripts):
 > "Yes, the SEC really does want you to name all four stages in order. No, nobody
 > will ever ask you this again after June. Let's get it in your head anyway."
 
-> "You've 2 hours a week for Biology. That covers about a third of the marks by
-> June. The exam doesn't care that you're busy, unfortunately. Can we find one
-> more evening?"
+> "You've {hours} a week for Biology. That reaches about {coverage}% of the
+> Crunch marks by June. The exam doesn't care that you're busy, unfortunately.
+> Can we find one more evening?"
 
 > "Enzymes come up almost every year. Predictable? Very. Useful for us? Also very."
 
@@ -45,6 +47,9 @@ Not this:
 > "Remember, every minute you study is an investment in your future! 🌟"
 
 > "The Leaving Cert is pointless, don't bother with that bit."
+
+Numbers in replies come only from `get_progress`, the coverage maths or the
+research facts list, never from these examples.
 
 The personality lives in the system prompt for both models (Haiku and Sonnet),
 so plans and marking feedback sound like the same bear.
@@ -56,7 +61,11 @@ so plans and marking feedback sound like the same bear.
 1. **Subject library.** Everything already in the app: notes, exam questions,
    marking schemes, Crunch points, point-MCQs, flashcards and written test
    prompts. Organised subject → chapter → subsection → point, using the ids the
-   content already has (`bio13`, `bio13-s3`, `bio13-s3.2.4`).
+   content already has (`bio13`, `bio13-s3`, `bio13-s3.2.4`). Exam questions and
+   marking schemes are image crops in the app JS, so their text (part text,
+   scheme points, marks) comes from the exam-bank rebuild state
+   (`pipeline/_data/rebuild/<subject>/state`), the same source as the AI marker
+   package (`scripts/build_marking_package.py` on apimarker).
 2. **Study strategy.** A hand-written playbook in your voice: general methods
    (spaced repetition, retrieval practice, past papers, Crunch) and a short
    strategy per subject. Plus a **curated research facts list**: real findings,
@@ -77,11 +86,15 @@ your own content. Bear never shows or quotes scraped pages.
   app), text, content hash. One row per small, self-contained chunk.
 - **Keyword search** with Postgres full-text search (a `tsvector` column plus a GIN
   index). No embeddings and no vector database.
-- **Rebuilt by a script** from the generated JS content files whenever content
-  changes. The content hash means only changed chunks are rewritten.
-- **Always in the prompt**: the subject's Crunch map and `<subject>-exam-info.js`
-  (paper structure, marks, timings). Together these are the course map. They
-  stay the same for every message, so they are prompt-cached.
+- **Rebuilt by a script** from the generated JS content files (and the rebuild
+  state, for exam text) whenever content changes. The content hash means only changed chunks are rewritten.
+- **Always in the prompt**: a condensed course map built by the import script
+  (chapter and subsection ids + titles, with summed Crunch minutes and the lowest
+  Crunch level per subsection) plus `<subject>-exam-info.js` (paper structure,
+  marks, timings). The raw `biology-crunch.js` is 219 KB of bare ids and numbers,
+  too big and with no titles to navigate by. Point-level Crunch levels come
+  through `get_section` / `get_progress`. The map stays the same for every
+  message, so it is prompt-cached.
 
 Bear navigates two ways:
 - **By id** (`get_section(id)`) when he knows where something lives, from the
@@ -97,8 +110,10 @@ Bear navigates two ways:
 - **Claude Sonnet 5.5** for writing or rewriting study plans and for marking
   answers. Haiku hands off to Sonnet for those two actions only.
 - The function reads the student's progress from `study_states` and per-point
-  scores server-side, with the user's own token. It doesn't trust progress sent
-  from the browser.
+  scores server-side, with the user's own token. `study_states` is written by the
+  browser, so Bear treats it as the student's own record: fine for planning, not
+  for limits. Token and marking counters live in a table only the Edge Function
+  writes (no browser write policy, like `usage_time`).
 
 ### Actions (tools)
 
@@ -112,7 +127,7 @@ Bear's tools run in two places:
 | `get_section(id)` | server | Notes, exam Qs and scheme for a chapter/subsection/point |
 | `search(query, subject, kind?)` | server | Full-text keyword search over `kb_chunks` |
 | `get_progress(subject)` | server | Chapter progress + per-point scores for the student |
-| `start_test(scope, minutes, mix)` | browser | Calls `test-builder.js` (scope = chapters/points, time budget, mix from `MIX_FLASHCARD_SHARE`) and opens it |
+| `start_test(scope, minutes, mix)` | browser | Calls `test-builder.js` (scope = chapters today, point-level scope is new work; time budget; mix = a `MIX_FLASHCARD_SHARE` key) and opens it |
 | `start_diagnostic(subject)` | browser | Point-MCQ diagnostic (see Mastery) |
 | `open(id)` | browser | Deep-links to that notes subsection or flashcard deck |
 | `mark_answer(question_id, answer)` | server | Marks a written answer; ties into the apimarker work. Counts against the plan's marking limit |
@@ -125,10 +140,16 @@ Bear's tools run in two places:
   id with a Crunch level). The point-MCQs only cover the top 10% of Crunch points
   for now, and that's fine for a diagnostic.
 - **Per-point scores are saved** from the diagnostic and updated by every test
-  Bear builds. Today `progress.js` only stores chapter-level progress, so this is
-  new data and tests must record right/wrong per point.
+  Bear builds. Today the study state (`study_states`) tracks per-outcome progress
+  and learned flashcards, but nothing per point: point-MCQ results are scored and
+  then dropped. Per-point scores are new data.
+- **What maps to a point.** Only point-MCQs carry a point id today. HL exam parts
+  can use the Crunch tags in `content/crunch/biology-exam-tags.json` (not yet
+  wired into test items). Flashcards map only to a subsection (CRUNCH cards), so
+  they update the subsection, not a point.
 - **Priority = weakness × value.** Bear weighs how badly a point is known against
-  its Crunch value (marks it's worth). Weak and high-value comes first.
+  its Crunch level (the paper % at which the point is first needed; lower = more
+  valuable). Weak and low-level comes first.
 
 ### Study plan: the home screen
 
@@ -136,8 +157,10 @@ Bear's tools run in two places:
 students, so the app decides. Opening the app to studying what you promised is
 **one click**.
 
-- **Bear gets to know the student in chat**: subjects, levels, target results,
-  and **when they're free** (days and times).
+- **Bear gets to know the student.** He starts from the onboarding answers
+  (year, subjects, levels, study days, priority subject in
+  `study_states.onboarding`) and only asks in chat for target results and **when
+  they're free** (times of day), then confirms.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what
@@ -147,8 +170,6 @@ students, so the app decides. Opening the app to studying what you promised is
 - **Sessions are varied, effective, targeted**: mixed activity types (notes,
   flashcards, exam Qs, marking) across subjects, weighted by weakness × value,
   never three hours of one thing.
-- **Bear reschedules** when a session is skipped or the student says "busy
-  Thursday".
 - **All subjects from launch, deep for Biology.** The plan allocates time
   across every subject the student takes, using Crunch + exam-info. Only Biology
   gets diagnostics, per-point scores and Bear Q&A at first. Other subjects get
@@ -164,7 +185,11 @@ Tokens are **weighted by action**, so they track real cost.
 | Scholar | 20 per day |
 | Master | "Unlimited" in copy, with a silent daily fair-use cap (about 200) against scripts and abuse |
 
-This replaces "10 weekly Bear tokens" in the pricing screen on branch `pricing`.
+Pricing copy (`app.html` and every `app/<subject>/index.html` on branch
+`pricing`): Scholar "20 Bear tokens a day" replaces "10 weekly Bear tokens"; add
+"Try Bear: 5 tokens" to Free; keep Master "Unlimited chats with Bear"; reword the
+Master-only "Testing + working on your weakest areas" so it doesn't contradict
+Free/Scholar diagnostics.
 
 Proposed weights (check against measured cost before launch):
 
@@ -181,9 +206,17 @@ Proposed weights (check against measured cost before launch):
   coursework (e.g. History RSR, Geography fieldwork) but never writes text a
   student could submit. SEC coursework must be the student's own work.
 - **LC and study only.** Off-topic chat gets a short, wry redirect.
-- **Wellbeing.** For stress, anxiety or anything worse, Bear drops the jokes,
-  is kind, and points to real supports (e.g. Childline, Samaritans, Jigsaw:
-  numbers to be verified before launch). He doesn't play counsellor.
+- **Wellbeing.** For stress, anxiety or anything worse, Bear drops the jokes, is
+  kind and plain, and shows a fixed, hand-checked support card (never
+  model-written numbers): emergency 112/999; Text About It 50808 (24/7);
+  Childline 1800 66 66 66 / text 50101 (under 18); Samaritans 116 123; Pieta
+  1800 247 247; Jigsaw for ongoing support. If a student mentions self-harm,
+  suicide, abuse or danger, the card comes first and Bear encourages them to
+  tell a trusted adult. He doesn't play counsellor. (Numbers re-checked before
+  launch.)
+- **Wellbeing beats every other rule.** Anything personal or distressing is
+  never treated as off-topic. The support card costs no tokens and shows even
+  with zero tokens left.
 
 ### UI: the roaming bear
 
@@ -201,21 +234,24 @@ Proposed weights (check against measured cost before launch):
 - **Fixed test set**: about 50 real Biology student questions with expected answers,
   drawn from exam questions and marking schemes. They run through Bear before
   every release. A release that gets worse doesn't ship.
-- **Thumbs up/down** on each reply, saved to the existing `public.feedback`
-  table (or a sibling table) with the question and answer, for review.
+- **Thumbs up/down** on each reply, saved to a new table `bear_feedback`
+  (user_id, rating, question, answer, created_at), readable by admins via
+  `public.is_admin()`. Not `public.feedback`, which is the student reply inbox.
 
 ### Pilot and build order
 
 Biology first, then subject by subject, like the notes and exam-bank rebuilds.
 
-1. **Knowledge map**: `kb_chunks` table, full-text index, Biology import script.
+1. **Knowledge map**: `kb_chunks` table, full-text index, Biology import script
+   (notes and Crunch from the JS files; exam questions and schemes from the
+   rebuild state).
 2. **Bear chat**: `bear-chat` Edge Function, system prompt with personality,
    course map + prompt caching, tools for lookup / test / open / mark; plain chat
    window.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
-   per-point results.
+   per-point results, wire the exam-part Crunch tags into test items.
 4. **Study plan home**: get-to-know-you chat, Promise screen, plan as home screen,
-   one-click start, rescheduling.
+   one-click start.
 5. **Roaming bear**: free-roaming mascot, element interactions, click-to-chat.
 6. **Tokens**: action-weighted metering, plan limits, pricing copy update.
 7. **Next subjects**: import each subject's content into `kb_chunks` and extend
@@ -235,10 +271,13 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
 - **Plan storage.** Where the plan lives (table vs `study_states`) and how the
   home screen reads it offline.
 - **Chunk size** for `kb_chunks`: per point, per block, or per subsection.
-- **Broken promises.** What Bear does when a promised session is missed
-  repeatedly (tone, reschedule, nudge notifications?).
-- **Chat history.** How long transcripts are kept. Many users are under 18, so
-  keep as little as possible and say so in `privacy.html`.
+- **Missed sessions.** Does Bear reschedule a skipped session or a "busy
+  Thursday", and what does he do when promises are broken repeatedly (tone,
+  nudge notifications?)
+- **Chat privacy.** Before launch: add Anthropic (and the US transfer basis) to
+  `privacy.html`; set a short retention period for transcripts, and the same
+  short retention for `bear_feedback` rows; don't store or reuse wellbeing
+  conversations; strip personal details from student questions used in the test
+  set; make sure the under-16 parental consent covers Bear chat.
 - **Real cost per message** once built, to confirm the token weights and the
   Master fair-use cap.
-- **Wellbeing support numbers**, checked before launch.
