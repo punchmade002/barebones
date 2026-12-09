@@ -8,7 +8,7 @@ const context = { console };
 context.window = context;
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "planner.js"), "utf8"), context);
-const { shape, tipFor, hours } = context.BarebonesPlanner;
+const { shape, tipFor, hours, weeksToJune } = context.BarebonesPlanner;
 
 const answers = (over = {}) => ({
   subjects: [
@@ -96,6 +96,28 @@ test("Bear's tips react to answers and never use em dashes", () => {
   for (const id of ["now", "goal", "days", "time", "periods", "short", "scope", "done"]) {
     assert.ok(!tipFor(id, answers()).text.includes("—"), id);
   }
+});
+
+test("weeks to June follow the school year", () => {
+  const today = new Date(2026, 11, 9);
+  assert.equal(weeksToJune("6th", today), 25); // 2 June 2027
+  assert.equal(weeksToJune("5th", today), 77);
+  assert.equal(weeksToJune("6th", new Date(2027, 7, 30)), 39); // a new school year: June 2028
+  assert.equal(weeksToJune("6th", new Date(2027, 5, 20)), 0); // exams over
+});
+
+test("too few weeks to June is flagged with the weekly time that would get there", () => {
+  // goal work: biology 350 + maths 60 = 410 min; 390 min a week
+  const ok = shape(answers({ weeksLeft: 25 }));
+  assert.equal(ok.weeksNeeded, 2);
+  assert.ok(ok.rules.some((r) => r.tag === "June"));
+  assert.ok(!ok.warnings.length);
+  const tight = shape(answers({ weeksLeft: 25, days: { mon: 30 }, studyPeriods: { has: false, slots: [] }, crunch: {
+    biology: { b1: [3000, 2000, 1500, 1000, 600, 400, 200, 100], b2: [3000, 2500, 2000, 1500, 1000, 500, 200, 100] } } }));
+  const w = tight.warnings.find((x) => x.tight);
+  assert.equal(tight.weeksNeeded, 117); // 3500 min at 30 a week
+  assert.match(w.text, /about 58h 20m of learning \(not counting Maths and Irish yet\)/);
+  assert.match(w.text, /that's 117 weeks, and there are 25 to June\. About 2h 30m a week would get there\./);
 });
 
 test("times read as hours and minutes, never decimals", () => {

@@ -6172,8 +6172,19 @@ body.onboarding-open .timer-widget {
   text-align: center;
   text-wrap: balance;
 }
+.pr-nudge {
+  width: 100%;
+  margin: 1rem 0 0;
+  padding: 0.75rem 0.9rem;
+  border: 1px dashed var(--accent-light);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--ink-2);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
 /* everything else steps back while he pleads */
-.pr-kicker, .pr-title, .pr-line, .pr-week, .pr-text { filter: opacity(calc(1 - var(--fill) * 0.6)); }
+.pr-kicker, .pr-title, .pr-line, .pr-nudge, .pr-week, .pr-text { filter: opacity(calc(1 - var(--fill) * 0.6)); }
 .pr-week, .pr-start {
   width: 100%;
   margin-top: 1.3rem;

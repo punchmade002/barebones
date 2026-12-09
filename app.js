@@ -1704,6 +1704,7 @@ function showPlanner(user, then, { editing = false } = {}) {
   window.BarebonesPlanner.open({
     subjects: SUBJECTS.filter((s) => ids.includes(s.id)).map((s) => ({ id: s.id, title: s.title, level: levels[s.id] || "higher",
       chapters: (s.chapters || []).map((c) => ({ id: c.id, title: c.title })) })),
+    year: user.onboarding?.year || "6th", // teachers have no year: plan to this June
     initial: user.planIntake || {},
     editing,
     onComplete(result) {

@@ -389,7 +389,9 @@ students, so the app decides. Opening the app to studying what you promised is
   the Crunch study minutes of the kept chapters' points the goal grade needs,
   from `crunch-chapters.js` built by `scripts/crunch_chapters.js`; subjects
   with no Crunch yet get the average; the rules with their LEARNING.md
-  articles) are saved in
+  articles; and the weeks-to-June check: goal hours ÷ weekly hours against
+  the weeks left, with the weekly time that would get there. 2 June stands in
+  for the exam start until the SEC timetable is out) are saved in
   `planIntake`; `write_plan` starts from that. Scope is per subject: "Study
   everything" or "Skip some", which opens that subject's chapters to tap off
   (subjects with no chapter list skip whole). After the week summary comes the

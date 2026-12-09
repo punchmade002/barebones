@@ -102,6 +102,14 @@
   const isOut = (a, s) => keptShare(a, s) === 0;
   const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
+  // Whole weeks from `today` to the student's June exams. shortcut: the Leaving Cert starts in the first week of
+  // June; 2 June stands in for it until the SEC timetable is published (BEAR.md, School-year calendar).
+  function weeksToJune(year, today = new Date()) {
+    const june = today.getMonth() >= 6 ? today.getFullYear() + 1 : today.getFullYear(); // this school year's June
+    const exam = new Date(june + ({ "5th": 1, ty: 2 }[year] || 0), 5, 2);
+    return Math.max(0, Math.floor(Math.round((exam - today) / 864e5) / 7)); // whole days first: the clocks change in March
+  }
+
   // The plan's outline. Pure, so tests/planner.test.cjs can check it.
   function shape(a) {
     const included = a.subjects.filter((s) => !isOut(a, s));
@@ -147,7 +155,21 @@
     if (!deepMinutes) warnings.push({ article: 6, text: "No long sessions yet, so new topics have nowhere to go. Add a day or a study period." });
     else if (daysUsed && daysUsed <= 2 && !slots.length) warnings.push({ article: 6, text: `All your time is on ${daysUsed === 1 ? "one day" : "two days"}. Spread out, the same hours stick better.` });
 
-    return { deepMinutes, shortMinutes, blocks, daysUsed, bySubject, rules, warnings };
+    // Weeks to June: does this week, repeated, cover what the goals need before the exams? Only subjects with
+    // Crunch study times count, and only the first time through; reviews come on top of that.
+    const counted = bySubject.filter((s) => s.goalMinutes != null);
+    const goalMinutes = counted.reduce((t, s) => t + s.goalMinutes, 0);
+    const weeksNeeded = deepMinutes && goalMinutes ? Math.ceil(goalMinutes / deepMinutes) : null;
+    const weeksLeft = a.weeksLeft ?? null;
+    if (weeksNeeded && weeksLeft && weeksNeeded <= weeksLeft) {
+      rules.push({ tag: "June", text: `${weeksNeeded} weeks of learning for your goals, ${weeksLeft} weeks to June. The rest goes on review and past papers.` });
+    } else if (weeksNeeded && weeksLeft) {
+      const perWeek = Math.ceil(goalMinutes / weeksLeft / 15) * 15;
+      const uncounted = bySubject.filter((s) => s.goalMinutes == null).map((s) => s.title);
+      warnings.push({ article: 4, tight: true, text: `Your goals need about ${hours(goalMinutes)} of learning${uncounted.length ? ` (not counting ${list(uncounted)} yet)` : ""}. At ${hours(deepMinutes)} a week that's ${weeksNeeded} weeks, and there are ${weeksLeft} to June. About ${hours(perWeek)} a week would get there.` });
+    }
+
+    return { deepMinutes, shortMinutes, blocks, daysUsed, bySubject, rules, warnings, goalMinutes, weeksNeeded, weeksLeft };
   }
 
   // Bear's tip for a step, reacting to the answers so far. Short, sourced in LEARNING.md, no em dashes.
@@ -209,10 +231,12 @@
   }
 
   // subjects: [{ id, title, level }] from onboarding. initial: a saved planIntake to edit.
-  function open({ subjects, initial = {}, editing = false, onComplete }) {
+  // year: onboarding's school year ("ty", "5th", "6th"), for the weeks to June.
+  function open({ subjects, year = "6th", initial = {}, editing = false, onComplete }) {
     document.getElementById("plannerScreen")?.remove();
 
     const a = {
+      weeksLeft: weeksToJune(year),
       subjects,
       now: { ...(initial.now || {}) },
       goal: { ...(initial.goal || {}) },
@@ -535,6 +559,7 @@
         </div>
         <h2 class="pr-title" id="prTitle">Promise<span>?</span></h2>
         <p class="pr-line">${esc(line)}</p>
+        ${p.warnings.map((w) => `<p class="pr-nudge">${esc(w.text)}</p>`).join("")}
         <section class="pr-week" aria-label="Your study week">
           <div class="pr-days">${DAYS.map(([d, l]) => {
             const home = a.days[d] || 0, school = schoolOn(d);
@@ -716,5 +741,5 @@
     return { close: () => close(null) };
   }
 
-  window.BarebonesPlanner = { open, shape, tipFor, hours };
+  window.BarebonesPlanner = { open, shape, tipFor, hours, weeksToJune };
 })();
