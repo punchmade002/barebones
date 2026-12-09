@@ -386,7 +386,9 @@ students, so the app decides. Opening the app to studying what you promised is
   subject left out). Bear gives a tip on every screen that reacts to the
   answers, and each tip becomes a plan rule. The answers and the outline
   (`shape()`: weekly minutes, 45-minute blocks, time per subject weighted by
-  the Crunch study minutes of the kept chapters' points the goal grade needs,
+  the Crunch study minutes of the kept chapters' points the goal grade needs
+  minus those their current grade already covers ("Not sure" = the national
+  median grade from grade-stats.js),
   from `crunch-chapters.js` built by `scripts/crunch_chapters.js`; subjects
   with no Crunch yet get the average; the rules with their LEARNING.md
   articles; and the weeks-to-June check: goal hours ÷ weekly hours against

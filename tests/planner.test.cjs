@@ -7,8 +7,9 @@ const vm = require("node:vm");
 const context = { console };
 context.window = context;
 vm.createContext(context);
+vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "grade-stats.js"), "utf8"), context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "planner.js"), "utf8"), context);
-const { shape, tipFor, hours, weeksToJune } = context.BarebonesPlanner;
+const { shape, tipFor, hours, weeksToJune, medianGrade } = context.BarebonesPlanner;
 
 const answers = (over = {}) => ({
   subjects: [
@@ -40,14 +41,14 @@ test("weekly minutes count days, each study period and the commute", () => {
   assert.equal(p.blocks, 2 + 2 + 3 + 1 + 2); // 60/45, 90/45, 120/45 rounded up, then a 40m and an 80m double period
 });
 
-test("time follows the Crunch work each goal needs; a subject with no Crunch gets the average", () => {
+test("time follows the climb from the current grade to the goal; a subject with no Crunch gets the average", () => {
   const p = shape(answers());
   const by = Object.fromEntries(p.bySubject.map((s) => [s.id, s]));
-  assert.equal(by.biology.goalMinutes, 150 + 200); // H2 goal
+  assert.equal(by.biology.goalMinutes, (150 - 40) + (200 - 50)); // H5 now, H2 goal
   assert.equal(by.biology.allMinutes, 600);
-  assert.equal(by.maths.goalMinutes, 60); // H3 goal
+  assert.equal(by.maths.goalMinutes, 6); // already at the H3 goal: a tenth of its 60 minutes as review
   assert.equal(by.irish.goalMinutes, null);
-  assert.deepEqual(p.bySubject.map((s) => s.id), ["biology", "irish", "maths"]); // irish = (350 + 60) / 2
+  assert.deepEqual(p.bySubject.map((s) => s.id), ["biology", "irish", "maths"]); // irish = (260 + 6) / 2
   assert.ok(p.rules.some((r) => r.tag === "Your goals" && r.text.startsWith("Biology")));
 });
 
@@ -60,12 +61,20 @@ test("skipped chapters shrink a subject's time; skipping all of it leaves it out
   const full = shape(answers()).bySubject.find((s) => s.id === "biology").minutes;
   const half = shape(answers({ skipped: { biology: ["b2"] } }));
   const bio = half.bySubject.find((s) => s.id === "biology");
-  assert.equal(bio.goalMinutes, 150);
+  assert.equal(bio.goalMinutes, 110);
   assert.ok(bio.minutes < full);
   assert.ok(half.rules.some((r) => r.text === "Left out: 1 chapter of Biology."));
   const out = shape(answers({ skipped: { biology: ["b1", "b2"], irish: ["*"] } }));
   assert.deepEqual(out.bySubject.map((s) => s.id), ["maths"]);
   assert.ok(out.rules.some((r) => r.text === "Left out: all of Biology and all of Irish."));
+});
+
+test("Not sure counts as the national median grade, or H5 when there are no figures", () => {
+  assert.equal(medianGrade({ id: "biology", title: "Biology", level: "higher" }), 4); // 13.1 + 16 + 14.6 + 14.2 > 50
+  assert.equal(medianGrade({ id: "maths", title: "Maths", level: "higher" }) > 0, true); // looked up as Mathematics
+  assert.equal(medianGrade({ id: "x", title: "Nothing", level: "higher" }), 5);
+  const unsure = shape(answers({ now: { biology: 0 }, typical: { biology: 4 } }));
+  assert.equal(unsure.bySubject.find((s) => s.id === "biology").goalMinutes, (150 - 60) + (200 - 100));
 });
 
 test("with no Crunch data at all, subjects share evenly", () => {
@@ -107,17 +116,17 @@ test("weeks to June follow the school year", () => {
 });
 
 test("too few weeks to June is flagged with the weekly time that would get there", () => {
-  // goal work: biology 350 + maths 60 = 410 min; 390 min a week
+  // the climb: biology 260 + maths 6 = 266 min; 390 min a week
   const ok = shape(answers({ weeksLeft: 25 }));
-  assert.equal(ok.weeksNeeded, 2);
+  assert.equal(ok.weeksNeeded, 1);
   assert.ok(ok.rules.some((r) => r.tag === "June"));
   assert.ok(!ok.warnings.length);
   const tight = shape(answers({ weeksLeft: 25, days: { mon: 30 }, studyPeriods: { has: false, slots: [] }, crunch: {
     biology: { b1: [3000, 2000, 1500, 1000, 600, 400, 200, 100], b2: [3000, 2500, 2000, 1500, 1000, 500, 200, 100] } } }));
   const w = tight.warnings.find((x) => x.tight);
-  assert.equal(tight.weeksNeeded, 117); // 3500 min at 30 a week
-  assert.match(w.text, /about 58h 20m of learning \(not counting Maths and Irish yet\)/);
-  assert.match(w.text, /that's 117 weeks, and there are 25 to June\. About 2h 30m a week would get there\./);
+  assert.equal(tight.weeksNeeded, 87); // (1500 - 400) + (2000 - 500) = 2600 min at 30 a week
+  assert.match(w.text, /about 43h 20m of learning \(not counting Maths and Irish yet\)/);
+  assert.match(w.text, /that's 87 weeks, and there are 25 to June\. About 1h 45m a week would get there\./);
 });
 
 test("times read as hours and minutes, never decimals", () => {

@@ -1,4 +1,5 @@
-// Bear chat endpoint (BEAR.md step 2): POST { subject, messages: [{ role, content }] } → { reply, usage }.
+// Bear chat endpoint (BEAR.md step 2): POST { subject, messages: [{ role, content }] } → { reply, support, usage }.
+// support: true means Bear asked for the support card (bear-chat.js shows the fixed, checked one).
 // Admins only until tokens and limits exist (step 6): the caller's session must pass public.is_admin()
 // (supabase/feedback.sql). The browser keeps the conversation and sends it each time; nothing is stored.
 // The knowledge map (supabase/kb.sql) is read with the service role; the student's progress with their own token.
@@ -139,14 +140,15 @@ async function handle(req: Request): Promise<Response> {
       const rows = await rest("study_states?select=data", anonKey(), token); // row-level security: only their own row
       return progressText(rows[0]?.data || null, map.map, subject);
     };
+    let support = false;
     const rpc = (fn: string, args: Record<string, unknown>) => rest(`rpc/${fn}`, serviceKey(), serviceKey(), args);
     const result = await runChat(
       messages,
       (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last),
-      (name, args) => runTool(name, args, { subject, rpc, progress }),
+      (name, args) => runTool(name, args, { subject, rpc, progress, support: () => support = true }),
     );
     console.log("bear-chat", subject, `steps=${result.steps}`, JSON.stringify(result.usage)); // real cost per message (BEAR.md open question)
-    return reply(200, { reply: result.reply, usage: result.usage });
+    return reply(200, { reply: result.reply, support, usage: result.usage });
   } catch (error) {
     console.error("bear-chat", subject, error);
     return reply(502, { error: "bear_failed" });

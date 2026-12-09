@@ -1,0 +1,62 @@
+// The live bear-chat API on localhost, answered by the subscription simulator (sim.ts), so the app's chat window
+// (bear-chat.js) can be tried without deploying or API credits.
+//
+//   deno run -A ~/barebones/scripts/bear-sim/server.ts            # listens on 127.0.0.1:8788
+//   then open the app on localhost with ?bear=sim, e.g. http://localhost:8780/app/biology/?bear=sim
+//
+// Like live, the browser sends the whole chat as text and nothing is kept here. Each request is a fresh Claude Code
+// session with the earlier turns written into the prompt as a transcript (live sends them as real turns).
+// No sign-in: it only listens on 127.0.0.1.
+import { hasMap, MAX_MESSAGE_CHARS, simTurn } from "./sim.ts";
+
+const PORT = Number(Deno.env.get("PORT") || 8788);
+const MAX_MESSAGES = 20; // as index.ts
+const CORS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, content-type, apikey, x-client-info",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+const reply = (status: number, body: unknown) =>
+  new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json" } });
+
+type Msg = { role: "user" | "assistant"; content: string };
+
+export function asPrompt(messages: Msg[]) {
+  const last = messages.at(-1)!.content;
+  if (messages.length === 1) return last;
+  const earlier = messages.slice(0, -1).map((m) => `${m.role === "user" ? "Student" : "Bear (you)"}: ${m.content}`).join("\n\n");
+  return `The chat so far:\n\n${earlier}\n\nThe student's new message:\n${last}`;
+}
+
+async function handle(req: Request) {
+  if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
+  if (req.method !== "POST") return reply(405, { error: "method" });
+  let input: { subject?: unknown; messages?: unknown };
+  try {
+    input = await req.json();
+  } catch {
+    return reply(400, { error: "bad_json" });
+  }
+  const subject = typeof input.subject === "string" && /^[a-z0-9-]{1,40}$/.test(input.subject) ? input.subject : null;
+  const raw = Array.isArray(input.messages) ? input.messages.slice(-MAX_MESSAGES) : [];
+  const ok = raw.length && raw.every((m: Msg) =>
+    m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim() &&
+    m.content.length <= MAX_MESSAGE_CHARS
+  ) && raw.at(-1).role === "user";
+  if (!subject || !ok) return reply(400, { error: "bad_input" });
+  while (raw[0].role !== "user") raw.shift();
+  if (!hasMap(subject)) return reply(404, { error: "no_knowledge_map" });
+  const started = Date.now();
+  try {
+    const t = await simTurn({ subject, text: asPrompt(raw), log: (line) => console.log(line) });
+    console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${t.support ? ", support card" : ""}`);
+    return reply(200, { reply: t.reply, support: t.support });
+  } catch (error) {
+    console.error("bear-sim", (error as Error).message);
+    return reply(502, { error: "bear_failed" });
+  }
+}
+
+if (import.meta.main) {
+  Deno.serve({ port: PORT, hostname: "127.0.0.1", onListen: () => console.log(`Bear simulator on http://127.0.0.1:${PORT}`) }, handle);
+}

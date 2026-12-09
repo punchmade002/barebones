@@ -41,6 +41,9 @@ Deno.test("search and get_section return chunks with ids; get_section defaults t
   const paged = await runTool("get_section", { id: "bio13", skip: 1 }, ctx);
   assert(paged.startsWith("[bio13-s1.1]"), paged);
   assert(await runTool("search", { keywords: "photosynthesis" }, ctx) === "Nothing found.", "no match says so");
+  let shown = false;
+  await runTool("show_support_card", {}, { ...ctx, support: () => shown = true });
+  assert(shown, "the support tool raises the flag the app shows the card on");
   let threw = false;
   await runTool("get_section", { id: "x'; drop table" }, ctx).catch(() => threw = true);
   assert(threw, "odd ids are refused before they reach SQL");

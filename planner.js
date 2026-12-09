@@ -79,18 +79,35 @@
   // Crunch work left in a subject (crunch-chapters.js): minutes of the kept chapters' points the goal grade needs
   // (Crunch value decides which points), and minutes of everything kept. null when the subject has no Crunch yet.
   const crunchKey = (s) => (s.id === "maths" && s.level === "ordinary" ? "maths-ordinary" : s.id);
+  // Only the climb counts: what the goal needs minus what their current grade already covers. "Not sure" stands for
+  // the national median grade (a.typical). shortcut: assumes everything below their grade is known; per-point
+  // diagnostics replace that once Bear has them.
   function workOf(a, s) {
     const data = a.crunch?.[crunchKey(s)];
     if (!data) return null;
     const skipped = a.skipped[s.id] || [];
+    const need = (row, g) => (g >= 8 ? 0 : row[g]);
     const g = a.goal[s.id] || 3;
-    let goal = 0, all = 0;
+    const now = a.now[s.id] || a.typical?.[s.id] || 5;
+    let goal = 0, climb = 0, all = 0;
     for (const [chapter, row] of Object.entries(data)) {
       if (skipped.includes(chapter)) continue;
       all += row[0];
-      goal += g >= 8 ? 0 : row[g];
+      goal += need(row, g);
+      climb += Math.max(0, need(row, g) - need(row, now));
     }
-    return { goal, all };
+    // Already at the goal: a tenth of it still comes back as review, so the subject keeps a slot.
+    return { goal: Math.max(climb, Math.round(goal / 10)), all };
+  }
+
+  // The national median grade for a subject and level (grade-stats.js, SEC figures); H5/O5 if there are none.
+  const STATS_NAME = { maths: "Mathematics", pe: "Physical Education" };
+  function medianGrade(s) {
+    const p = window.BB_GRADE_STATS?.subjects?.[STATS_NAME[s.id] || s.title]?.[s.level === "ordinary" ? "O" : "H"]?.p;
+    if (!p) return 5;
+    let total = 0;
+    for (let i = 0; i < 8; i++) if ((total += p[i]) >= 50) return i + 1;
+    return 8;
   }
 
   // How much of a subject is still in after skips: 1 = all, 0 = left out. Subjects with no chapter list skip whole ("*").
@@ -176,7 +193,7 @@
   function tipFor(id, a) {
     const subjectsNamed = (ids) => list(a.subjects.filter((s) => ids.includes(s.id)).map((s) => s.title));
     if (id === "now") {
-      if (a.subjects.some((s) => a.now[s.id] === 0)) return { anim: "idle", text: "Not sure is a fine answer. Your first few tests will tell us both." };
+      if (a.subjects.some((s) => a.now[s.id] === 0)) return { anim: "idle", text: "Not sure is a fine answer. Until your first tests, I'll assume you're where most students are." };
       return { anim: "read", text: "Honest beats hopeful. Most students misjudge what they know, and I can only plan for the student who's actually here." };
     }
     if (id === "goal") {
@@ -298,6 +315,7 @@
     const tipText = root.querySelector(".pl-bear-text span");
     const sprite = root.querySelector(".pl-bear-sprite");
     loadScript("./crunch-chapters.js?v=1", "CRUNCH_CHAPTERS").then(() => { a.crunch = window.CRUNCH_CHAPTERS || null; });
+    loadScript("./grade-stats.js?v=1", "BB_GRADE_STATS").then(() => { a.typical = Object.fromEntries(subjects.map((s) => [s.id, medianGrade(s)])); });
     loadScript("./mascot/bear/bear-mascot.js", "BearMascot").then(() => {
       if (!window.BearMascot || !root.isConnected) return;
       bear = new window.BearMascot(sprite, { scale: 2, anim: "idle" });
@@ -741,5 +759,5 @@
     return { close: () => close(null) };
   }
 
-  window.BarebonesPlanner = { open, shape, tipFor, hours, weeksToJune };
+  window.BarebonesPlanner = { open, shape, tipFor, hours, weeksToJune, medianGrade };
 })();

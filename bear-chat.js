@@ -1,0 +1,265 @@
+(function () {
+  "use strict";
+
+  // Bear's chat window (BEAR.md step 2): a launcher on subject pages that have a knowledge map, opening a plain chat
+  // panel that talks to the bear-chat Edge Function. Admins only until tokens and limits exist; app.js calls
+  // BarebonesBear.setAccess(isAdmin) once it knows. The browser keeps the chat (sessionStorage) and sends it each time.
+  // Local testing on the Claude subscription: run scripts/bear-sim/server.ts and open a subject page with ?bear=sim.
+
+  const SUBJECTS = { biology: "Biology" }; // subjects whose knowledge map is loaded (scripts/kb_import.py)
+  const SIM_URL = "http://127.0.0.1:8788";
+  const MAX_CHARS = 4000; // as the function
+  const MAX_SENT = 20;
+  const local = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const simMode = local && new URLSearchParams(location.search).get("bear") === "sim";
+  const subject = document.body.dataset.subject || "";
+  const storeKey = `bb_bear_chat_${subject}`;
+
+  // Fixed and hand-checked, never written by the model (BEAR.md Boundaries). Re-check every number before launch.
+  // Checked on the services' own sites 2026-12-09: Childline call line, Samaritans, Pieta (call and text), Jigsaw.
+  // Not yet confirmed there: Text About It (site down), Childline's text number, 112/999.
+  const SUPPORT = [
+    { name: "Emergency", detail: "If you're in danger or might hurt yourself now", call: "112", label: "112 or 999" },
+    { name: "Text About It", detail: "Text HELLO, any time, free", text: "50808", textBody: "HELLO", label: "50808" },
+    { name: "Childline", detail: "Under 18, any time, free", call: "1800666666", text: "50101", label: "1800 66 66 66 · text 50101" },
+    { name: "Samaritans", detail: "Any time, free", call: "116123", label: "116 123" },
+    { name: "Pieta", detail: "Self-harm or suicidal thoughts, any time", call: "1800247247", text: "51444", textBody: "HELP", label: "1800 247 247 · text HELP to 51444" },
+    { name: "Jigsaw", detail: "Ongoing support for 12 to 25 year olds", href: "https://jigsaw.ie/", label: "jigsaw.ie" },
+  ];
+  // Shown before any model call, so it works with no tokens left and if Bear is down. Errs towards showing.
+  const DISTRESS = /suicid|kill (my ?self|me)|end (it all|my life)|want(ed)? to die|better off dead|self[- ]?harm|hurt(ing)? my ?self|cut(ting)? my ?self|don'?t want to (be here|live|exist)|no point (in )?living|abus(e|ed|ing)|not safe at home|hits? me|being hurt/i;
+
+  const ICON = {
+    close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    send: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
+    fresh: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+    heart: '<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/>',
+  };
+  const svg = (name) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const paragraphs = (text) => text.trim().split(/\n{2,}/).map((p) => `<p>${esc(p).replace(/\n/g, "<br>")}</p>`).join("");
+
+  let launcher = null;
+  let panel = null;
+  let buddy = null;
+  let busy = false;
+  let items = load(); // { role: "user" | "assistant" | "card", content? }
+  let els = {};
+
+  function load() {
+    try {
+      return JSON.parse(sessionStorage.getItem(storeKey) || "[]");
+    } catch {
+      return [];
+    }
+  }
+  const save = () => sessionStorage.setItem(storeKey, JSON.stringify(items));
+
+  const assets = new Map();
+  function asset(url) {
+    if (!assets.has(url)) {
+      assets.set(url, new Promise((resolve, reject) => {
+        const css = url.endsWith(".css");
+        const el = document.createElement(css ? "link" : "script");
+        if (css) { el.rel = "stylesheet"; el.href = url; } else { el.src = url; }
+        el.onload = resolve;
+        el.onerror = () => { assets.delete(url); reject(new Error(`Could not load ${url}`)); };
+        document.head.appendChild(el);
+      }));
+    }
+    return assets.get(url);
+  }
+
+  function setAccess(admin) {
+    const allowed = (Boolean(admin) || simMode) && Boolean(SUBJECTS[subject]);
+    if (allowed && !launcher) mount();
+    if (!allowed && launcher) unmount();
+  }
+
+  async function mount() {
+    launcher = document.createElement("button");
+    launcher.type = "button";
+    launcher.className = "bear-launch";
+    launcher.setAttribute("aria-haspopup", "dialog");
+    launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
+    launcher.addEventListener("click", open);
+    try {
+      await Promise.all([asset("./bear-chat.css?v=1"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+    } catch (error) {
+      console.warn("Bear chat", error);
+      launcher = null;
+      return;
+    }
+    if (!launcher) return; // access was withdrawn while loading
+    document.body.appendChild(launcher);
+    if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
+  }
+
+  function unmount() {
+    close();
+    panel?.remove();
+    buddy?.destroy();
+    launcher?.remove();
+    launcher = panel = buddy = null;
+  }
+
+  function build() {
+    panel = document.createElement("section");
+    panel.className = "bear-panel";
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-label", "Chat with Bear");
+    panel.innerHTML = `
+      <header class="bear-head">
+        <div class="bear-title">
+          <h2>Bear</h2>
+          <p>${esc(SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
+        </div>
+        <button type="button" class="bear-icon-btn" data-act="support" title="Support numbers" aria-label="Show support numbers">${svg("heart")}</button>
+        <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
+        <button type="button" class="bear-icon-btn" data-act="close" title="Close" aria-label="Close chat">${svg("close")}</button>
+      </header>
+      <div class="bear-log" aria-live="polite"></div>
+      <form class="bear-bar">
+        <label class="sr-only" for="bearInput">Message Bear</label>
+        <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="Ask about ${esc(SUBJECTS[subject])}…"></textarea>
+        <button type="submit" class="bear-send" aria-label="Send">${svg("send")}</button>
+      </form>`;
+    document.body.appendChild(panel);
+    els = {
+      log: panel.querySelector(".bear-log"),
+      form: panel.querySelector(".bear-bar"),
+      input: panel.querySelector(".bear-input"),
+      send: panel.querySelector(".bear-send"),
+    };
+    panel.addEventListener("click", (e) => {
+      const act = e.target.closest("[data-act]")?.dataset.act;
+      if (act === "close") close();
+      if (act === "fresh") { items = []; save(); render(); els.input.focus(); }
+      if (act === "support") { items.push({ role: "card" }); save(); render(); }
+      if (act === "retry") request();
+      const starter = e.target.closest("[data-starter]");
+      if (starter) send(starter.dataset.starter);
+    });
+    panel.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+    els.form.addEventListener("submit", (e) => { e.preventDefault(); send(els.input.value); });
+    els.input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(els.input.value); }
+    });
+    els.input.addEventListener("input", grow);
+    if (window.BearMascot) buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale: 2, label: "Poke Bear" });
+    render();
+  }
+
+  function open() {
+    if (!panel) build();
+    panel.hidden = false;
+    launcher.hidden = true;
+    requestAnimationFrame(() => { panel.classList.add("is-open"); scrollDown(); els.input.focus(); });
+  }
+
+  function close() {
+    if (!panel || panel.hidden) return;
+    panel.classList.remove("is-open");
+    panel.hidden = true;
+    if (launcher) { launcher.hidden = false; launcher.focus(); }
+  }
+
+  function grow() {
+    els.input.style.height = "auto";
+    els.input.style.height = `${Math.min(els.input.scrollHeight, 160)}px`;
+  }
+
+  function supportCard() {
+    const rows = SUPPORT.map((s) => {
+      const actions = [
+        s.call && `<a class="bear-support-act" href="tel:${s.call}">Call</a>`,
+        s.text && `<a class="bear-support-act" href="sms:${s.text}${s.textBody ? `?&body=${encodeURIComponent(s.textBody)}` : ""}">Text</a>`,
+        s.href && `<a class="bear-support-act" href="${s.href}" target="_blank" rel="noopener">Visit</a>`,
+      ].filter(Boolean).join("");
+      return `<li><div><strong>${esc(s.name)}</strong> <span class="bear-support-num">${esc(s.label)}</span><br><span class="bear-support-detail">${esc(s.detail)}</span></div><div class="bear-support-acts">${actions}</div></li>`;
+    }).join("");
+    return `<aside class="bear-support" aria-label="Support numbers"><h3>Talk to someone</h3>
+      <p>You don't have to be in a crisis to use these. A parent, teacher or school counsellor can help too.</p><ul>${rows}</ul></aside>`;
+  }
+
+  function render(pending = false, error = "") {
+    if (!panel) return;
+    const html = items.map((m) => {
+      if (m.role === "card") return supportCard();
+      if (m.role === "user") return `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`;
+      return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${m.support ? supportCard() : ""}`;
+    }).join("");
+    const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
+      <div class="bear-starters">${["Explain osmosis simply", "What should I study next?", "What does the marking scheme want for enzymes?"]
+        .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>`;
+    const status = pending ? `<p class="bear-status">Bear is looking it up…</p>`
+      : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
+    els.log.innerHTML = empty + html + status;
+    els.send.disabled = busy;
+    scrollDown();
+  }
+  const scrollDown = () => { if (els.log) els.log.scrollTop = els.log.scrollHeight; };
+
+  function send(raw) {
+    const text = String(raw || "").trim();
+    if (!text || busy) return;
+    if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
+    items.push({ role: "user", content: text });
+    if (DISTRESS.test(text)) items.push({ role: "card" }); // the card comes first, before Bear answers
+    save();
+    els.input.value = "";
+    grow();
+    request();
+  }
+
+  async function request() {
+    if (busy) return;
+    busy = true;
+    buddy?.thinking();
+    render(true);
+    const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
+      .map(({ role, content }) => ({ role, content })).slice(-MAX_SENT);
+    let error = "";
+    try {
+      const res = await fetch(simMode ? SIM_URL : endpoint(), {
+        method: "POST",
+        headers: await headers(),
+        body: JSON.stringify({ subject, messages }),
+        signal: AbortSignal.timeout(90_000),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status });
+      // A card already shown for this message (keyword check) isn't repeated.
+      items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card" });
+      save();
+    } catch (e) {
+      error = e.status === 401 ? "Sign in to talk to Bear."
+        : e.status === 403 ? "Bear is only open to admins for now."
+        : simMode && !e.status ? "The local simulator isn't running (scripts/bear-sim/server.ts)."
+        : "Bear couldn't answer just now.";
+    }
+    busy = false;
+    buddy?.answered();
+    render(false, error);
+  }
+
+  function endpoint() {
+    const base = String(window.BAREBONES_AUTH_CONFIG?.supabaseUrl || "").replace(/\/$/, "");
+    return `${base}/functions/v1/bear-chat`;
+  }
+
+  async function headers() {
+    const h = { "Content-Type": "application/json" };
+    if (simMode) return h;
+    const auth = window.BarebonesAuth;
+    await auth?.ready?.();
+    const token = auth?.getSession?.()?.access_token;
+    if (token) h.Authorization = `Bearer ${token}`;
+    const key = window.BAREBONES_AUTH_CONFIG?.supabasePublishableKey;
+    if (key) h.apikey = key;
+    return h;
+  }
+
+  window.BarebonesBear = { setAccess };
+  if (simMode) setAccess(false);
+})();

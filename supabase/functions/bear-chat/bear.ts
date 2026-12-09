@@ -69,6 +69,13 @@ export const TOOLS = [
       "study. Any number you tell the student about their progress must come from here.",
     input_schema: { type: "object", properties: {}, additionalProperties: false },
   },
+  {
+    name: "show_support_card",
+    description: "Show the app's support card: fixed, checked Irish helplines (emergency, text and phone lines). Use it " +
+      "whenever a student is stressed, anxious, low or in distress, and first, before anything else, if they mention " +
+      "self-harm, suicide, abuse or being in danger. Never write phone numbers yourself: this card has them.",
+    input_schema: { type: "object", properties: {}, additionalProperties: false },
+  },
 ];
 
 export function formatRows(rows: Row[], skip = 0): string {
@@ -91,7 +98,7 @@ export function formatRows(rows: Row[], skip = 0): string {
 export async function runTool(
   name: string,
   input: Record<string, unknown>,
-  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string> },
+  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void },
 ): Promise<string> {
   const kinds = Array.isArray(input.kinds) ? input.kinds.filter((k) => KINDS.includes(k as string)) : [];
   if (name === "search") {
@@ -106,6 +113,10 @@ export async function runTool(
     return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: false }), skip);
   }
   if (name === "get_progress") return await ctx.progress();
+  if (name === "show_support_card") {
+    ctx.support?.();
+    return "The support card is showing under your reply. Don't repeat its numbers.";
+  }
   throw new Error(`no tool called ${name}`);
 }
 
