@@ -42,6 +42,8 @@
     close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
     send: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
     fresh: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+    expand: '<path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/>',
+    shrink: '<path d="M4 14h6v6"/><path d="M20 10h-6V4"/><path d="m14 10 7-7"/><path d="m3 21 7-7"/>',
   };
   const svg = (name) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -93,7 +95,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=3"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=4"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -126,6 +128,7 @@
           <h2>Bear</h2>
           <p>${esc(SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
         </div>
+        <button type="button" class="bear-icon-btn bear-full-btn" data-act="full"></button>
         <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
         <button type="button" class="bear-icon-btn" data-act="close" title="Close" aria-label="Close chat">${svg("close")}</button>
       </header>
@@ -147,6 +150,7 @@
     panel.addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
       if (act === "close") close();
+      if (act === "full") setFull(!panel.classList.contains("is-full"));
       if (act === "fresh") { gen++; items = []; save(); render(); els.input.focus(); }
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
       if (act === "retry") { request(); els.input.focus(); }
@@ -159,8 +163,19 @@
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(els.input.value); }
     });
     els.input.addEventListener("input", grow);
+    setFull(localStorage.getItem("bb_bear_full") === "1");
     if (window.BearMascot) buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale: 2, label: "Poke Bear" });
     render();
+  }
+
+  function setFull(on) {
+    panel.classList.toggle("is-full", on);
+    const btn = panel.querySelector(".bear-full-btn");
+    btn.innerHTML = svg(on ? "shrink" : "expand");
+    btn.title = on ? "Exit full screen" : "Full screen";
+    btn.setAttribute("aria-label", btn.title);
+    try { localStorage.setItem("bb_bear_full", on ? "1" : "0"); } catch { /* private mode */ }
+    scrollDown();
   }
 
   function open() {
