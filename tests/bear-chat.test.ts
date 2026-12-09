@@ -109,7 +109,7 @@ Deno.test("Bear reads the goals and the week from the planner", () => {
     onboarding: { levels: { maths: "ordinary" } },
     planIntake: { now: { biology: 5 }, goal: { biology: 2, maths: 3 },
       outline: { bySubject: [{ id: "biology", title: "Biology", minutes: 190 }, { id: "maths", title: "Maths", minutes: 120 }] } },
-    studyPlan: { from: "2026-12-07", to: "2026-12-13", done: { b: "2026-12-07" }, moved: { c: "2026-12-09" }, last: { done: 5, planned: 8 }, sessions: [
+    studyPlan: { from: "2026-12-07", to: "2026-12-13", marks: { b: { done: "2026-12-07" }, c: { moved: "2026-12-09" } }, last: { done: 5, planned: 8 }, sessions: [
       { id: "a", date: "2026-12-07", subjectTitle: "Biology", title: "Enzymes", minutes: 45, kind: "learn", when: "Evening" },
       { id: "b", date: "2026-12-07", subjectTitle: "Maths", title: "Algebra", minutes: 45, kind: "learn", when: "Evening" },
       { id: "c", date: "2026-12-08", subjectTitle: "Maths", title: "Calculus", minutes: 30, kind: "learn" },

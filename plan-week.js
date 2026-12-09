@@ -14,9 +14,9 @@
   // - Topics: marks first. Chapters the goal grade needs that the current grade doesn't already cover, the ones even
   //   the lowest grades need ahead of the rest (crunch-chapters.js). A chapter part-studied comes first.
   // - Spacing: chapters first studied about one and three weeks ago come back as the warm-up of a session.
-  // - Tracking: only sessions the student ticks count (plan.done). What they studied, when, and what each subject is
+  // - Tracking: only sessions the student ticks count (plan.marks). What they studied, when, and what each subject is
   //   owed come from those, so a missed session's chapter simply stays in the queue. Nothing is moved without the
-  //   student choosing it (plan.moved, "Do it today"; plan.skipped, "Skip"), BEAR.md "Missed sessions".
+  //   student choosing it ("Do it today", "Skip"), BEAR.md "Missed sessions".
 
   const BLOCK = 45;
   const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"]; // Date#getDay order
@@ -90,6 +90,20 @@
     return steps;
   }
 
+  // One record per session: { done?: day, skipped?: true, moved?: day, steps?: [step numbers], at: ms }. at is when it
+  // last changed, so two devices merge per session with the newest winning, and an untick sticks (mergeMarks).
+  const markOf = (plan, id) => plan?.marks?.[id] || {};
+  function setMark(plan, id, change, now = Date.now()) {
+    const next = { ...markOf(plan, id), ...change, at: now };
+    for (const k of Object.keys(next)) if (next[k] == null || next[k] === false) delete next[k];
+    plan.marks = { ...(plan.marks || {}), [id]: next };
+  }
+  function mergeMarks(a = {}, b = {}) {
+    const out = { ...a };
+    for (const [id, m] of Object.entries(b)) if (!out[id] || (m.at || 0) > (out[id].at || 0)) out[id] = m;
+    return out;
+  }
+
   // What the student has actually done by the end of a plan: its starting point (plan.base) plus the sessions they
   // ticked. studied = minutes per "subject:chapter"; first = the day each was first studied, for spacing.
   function progressAfter(plan) {
@@ -98,7 +112,7 @@
     const first = { ...(base.first || {}) };
     const reviewed = [...(base.reviewed || [])];
     for (const s of plan?.sessions || []) {
-      const day = plan.done?.[s.id];
+      const day = markOf(plan, s.id).done;
       if (!day) continue;
       if (s.kind === "learn") {
         for (const c of s.chapters || []) {
@@ -116,7 +130,7 @@
   // weeks' worth so a long gap can't swamp the next week.
   function owedAfter(plan) {
     const doneMinutes = {};
-    for (const s of plan?.sessions || []) if (plan.done?.[s.id]) doneMinutes[s.subject] = (doneMinutes[s.subject] || 0) + s.minutes;
+    for (const s of plan?.sessions || []) if (markOf(plan, s.id).done) doneMinutes[s.subject] = (doneMinutes[s.subject] || 0) + s.minutes;
     const owed = {};
     for (const [id, want] of Object.entries(plan?.base?.want || {})) {
       const left = Math.min(want - (doneMinutes[id] || 0), plan.base.cap?.[id] ?? want);
@@ -128,14 +142,15 @@
   // done, skipped, missed (its day is past), today or upcoming. A missed session the student moved ("Do it today")
   // counts on its new day.
   function statusOf(plan, s, today) {
-    if (plan?.done?.[s.id]) return "done";
-    if (plan?.skipped?.[s.id]) return "skipped";
-    const day = plan?.moved?.[s.id] || s.date;
+    const m = markOf(plan, s.id);
+    if (m.done) return "done";
+    if (m.skipped) return "skipped";
+    const day = m.moved || s.date;
     return day < today ? "missed" : day === today ? "today" : "upcoming";
   }
   const missedSessions = (plan, today) => (plan?.sessions || []).filter((s) => statusOf(plan, s, today) === "missed");
   // Today's list: sessions planned for today and catch-ups moved to today, done ones included.
-  const sessionsOn = (plan, day) => (plan?.sessions || []).filter((s) => (plan.moved?.[s.id] || s.date) === day);
+  const sessionsOn = (plan, day) => (plan?.sessions || []).filter((s) => (markOf(plan, s.id).moved || s.date) === day);
 
   /**
    * One week of sessions.
@@ -163,6 +178,9 @@
     const finished = tracked && previous.to < startIso;
     const prog = tracked ? progressAfter(previous) : { studied: {}, first: {}, reviewed: [] };
     const owedBefore = !tracked ? {} : finished ? owedAfter(previous) : previous.base.owed || {};
+    // Rebuilt mid-week: today's home time already spent on ticked sessions isn't planned again.
+    const spentToday = tracked && !finished ? (previous.sessions || [])
+      .filter((s) => markOf(previous, s.id).done === startIso && s.kind !== "exam").reduce((t, s) => t + s.minutes, 0) : 0;
 
     // Blocks in time order: study periods (in school) before home blocks on the same day.
     const blocks = [];
@@ -171,7 +189,8 @@
       for (const p of (intake.studyPeriods?.slots || []).filter((s) => s.day === day)) {
         blocks.push({ date: iso(date), day, minutes: p.minutes, kind: "exam", when: `Study period, ${p.start}` });
       }
-      for (const m of blocksOf(intake.days?.[day] || 0)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });
+      const home = Math.max(0, (intake.days?.[day] || 0) - (iso(date) === startIso ? spentToday : 0));
+      for (const m of blocksOf(home)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });
     }
 
     // Subjects by how far behind their weekly minutes they are, counting what they're owed, so a subject that lost out
@@ -220,15 +239,23 @@
     const titleOf = (subjectId, chapterId) => byId[subjectId]?.chapters?.find((c) => c.id === chapterId)?.title || chapterId;
 
     const sessions = [];
+    // Ids from content, not position: two devices building the same week get the same ids (their ticks merge), and a
+    // rebuilt week can't hand an old session's id, or the session bar, to a different session.
+    const idCount = {};
+    const idFor = (date, subject, kind, chapter) => {
+      const k = `${date}-${subject}-${kind}-${chapter || "x"}`;
+      idCount[k] = (idCount[k] || 0) + 1;
+      return idCount[k] > 1 ? `${k}-${idCount[k]}` : k;
+    };
     const lastTopic = {};
     const coveredThisWeek = {};
     for (const b of blocks.filter((x) => x.subject)) {
       const subject = byId[b.subject];
-      const base = { id: `${b.date}-${sessions.length}`, date: b.date, day: b.day, subject: subject.id, subjectTitle: subject.title, minutes: b.minutes, when: b.when };
+      const base = { date: b.date, day: b.day, subject: subject.id, subjectTitle: subject.title, minutes: b.minutes, when: b.when };
       if (b.kind === "exam") {
         const covered = coveredThisWeek[subject.id] || studiedChapters(subject.id).slice(-3);
         const topic = covered.length ? covered.map((id) => titleOf(subject.id, id)).join(", ") : queues[subject.id]?.[0]?.title;
-        sessions.push({ ...base, kind: "exam", chapters: [...covered],
+        sessions.push({ ...base, id: idFor(b.date, subject.id, "exam", covered[0]), kind: "exam", chapters: [...covered],
           title: topic ? `Exam practice: ${topic}` : "Exam practice",
           steps: [{ minutes: b.minutes, text: subject.exam
             ? `Timed past exam questions${topic ? ` on ${topic}` : ""}, written by hand. Mark them with the scheme before you leave.`
@@ -238,7 +265,7 @@
       if (!subject.chapters?.length) {
         // shortcut: subjects with no chapter list (English) get one open session; give them real topics when their
         // course has a chapter list Bear can plan from.
-        sessions.push({ ...base, kind: "practice", chapters: [], title: "Carry on with your course",
+        sessions.push({ ...base, id: idFor(b.date, subject.id, "practice"), kind: "practice", chapters: [], title: "Carry on with your course",
           steps: [{ minutes: b.minutes, text: subject.exam
             ? "Pick up where you left off in the app, then one past exam question by hand."
             : "Pick up where you left off in the app, then one practice question by hand." }] });
@@ -256,13 +283,13 @@
       if (!item) {
         // Nothing left to learn for the goal: the block goes on review and exam questions.
         const on = review ? titleOf(subject.id, review) : "your weakest chapters";
-        sessions.push({ ...base, kind: "review", chapters: review ? [review] : [], review, reviewKey: use?.key || null,
+        sessions.push({ ...base, id: idFor(b.date, subject.id, "review", review), kind: "review", chapters: review ? [review] : [], review, reviewKey: use?.key || null,
           title: review ? `Review: ${on}` : "Review and exam questions",
           steps: [{ minutes: b.minutes, text: subject.exam ? `Past exam questions on ${on}, marked with the scheme.` : `Practice questions on ${on}.` }] });
         continue;
       }
       const continuing = lastTopic[subject.id] === item.title || item.before > 0;
-      sessions.push({ ...base, kind: "learn", chapters: [item.id], review, reviewKey: use?.key || null,
+      sessions.push({ ...base, id: idFor(b.date, subject.id, "learn", item.id), kind: "learn", chapters: [item.id], review, reviewKey: use?.key || null,
         title: `${item.title}${continuing ? " (continued)" : ""}`,
         steps: learnSteps(b.minutes, item.title, warmup && warmup !== item.title ? warmup : null, subject.exam) });
       (coveredThisWeek[subject.id] ||= []).includes(item.id) || coveredThisWeek[subject.id].push(item.id);
@@ -285,10 +312,10 @@
 
     const totals = {};
     for (const s of sessions) totals[s.subject] = (totals[s.subject] || 0) + s.minutes;
-    const ticked = (plan) => (plan.sessions || []).filter((s) => plan.done?.[s.id]).length;
+    const ticked = (plan) => (plan.sessions || []).filter((s) => markOf(plan, s.id).done).length;
 
     return {
-      version: 2,
+      version: 3,
       from: iso(dates[0]),
       to: iso(dates[6]),
       createdAt: new Date().toISOString(),
@@ -304,13 +331,10 @@
         want,
         cap: Object.fromEntries(targets.map((s) => [s.id, s.minutes * 2])),
       },
-      done: {}, // session id -> the day it was ticked
-      skipped: {}, // session id -> true: the student let a missed one go
-      moved: {}, // session id -> the day a missed one was moved to ("Do it today")
-      checked: {}, // session id -> ticked step numbers (the in-session checklist)
+      marks: {}, // session id -> { done, skipped, moved, steps, at } (setMark)
       last: finished ? { done: ticked(previous), planned: previous.sessions.length } : previous?.last || null,
     };
   }
 
-  window.BarebonesPlan = { buildWeek, blocksOf, queueFor, progressAfter, owedAfter, statusOf, missedSessions, sessionsOn };
+  window.BarebonesPlan = { buildWeek, blocksOf, queueFor, progressAfter, owedAfter, statusOf, missedSessions, sessionsOn, markOf, setMark, mergeMarks };
 })();

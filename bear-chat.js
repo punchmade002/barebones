@@ -95,7 +95,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=5"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=6"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -111,6 +111,7 @@
     gen++;
     items = [];
     sessionStorage.removeItem(storeKey); // the next person signed in on this tab mustn't see it
+    phone.removeEventListener("change", sizeBuddy);
     panel?.remove();
     buddy?.destroy();
     launcher?.remove();
@@ -167,17 +168,21 @@
     // Poked: he gets more indignant each time, in a speech bubble over his head.
     els.form.addEventListener("click", (e) => { const bear = e.target.closest(".bear-mascot"); if (bear) poked(bear); });
     setFull(localStorage.getItem("bb_bear_full") === "1");
+    phone.addEventListener("change", sizeBuddy); // a rotated phone or a narrowed window
     render();
   }
 
   // Bigger in full screen, where there's room; phones are always full screen, so they keep the pocket size.
+  const phone = matchMedia("(max-width: 640px)");
   function sizeBuddy() {
     if (!window.BearMascot) return;
-    const scale = panel.classList.contains("is-full") && !matchMedia("(max-width: 640px)").matches ? 5 : 2.5;
+    if (!panel) return; // signed out (unmount) while the media query fired
+    const scale = panel.classList.contains("is-full") && !phone.matches ? 5 : 2.5;
     if (buddy?.scale === scale) return;
     buddy?.destroy();
     buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale, label: "Poke Bear" });
     buddy.scale = scale;
+    if (busy) buddy.thinking(); // the new bear keeps writing while an answer is on its way
   }
 
   const POKES = ["Hey!", "I'm working here.", "That's my ear.", "Do you poke your teachers too?", "Rude.",
@@ -188,7 +193,8 @@
     const line = POKES[pokes++ % POKES.length];
     bear.querySelector(".bear-poke")?.remove();
     const bubble = document.createElement("span");
-    bubble.className = "bear-poke";
+    // Past the middle of the bar the bubble opens to his left, so the panel edge can't clip it.
+    bubble.className = `bear-poke${bear.offsetLeft + bear.offsetWidth / 2 > els.form.clientWidth / 2 ? " is-left" : ""}`;
     bubble.setAttribute("aria-hidden", "true"); // read out through the live region below instead
     bubble.textContent = line;
     bear.appendChild(bubble);

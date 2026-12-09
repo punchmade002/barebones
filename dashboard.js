@@ -217,7 +217,8 @@ const TICK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const planToday = () => window.BarebonesUsage.localDay(Date.now());
 const planLength = (m) => (m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m}m`);
 const planDayName = (iso) => PLAN_DAY.format(new Date(`${iso}T12:00`));
-const currentPlan = (user = getCurrentUser()) => (user?.planIntake && user.studyPlan?.version === 2 ? user.studyPlan : null);
+const currentPlan = (user = getCurrentUser()) => (user?.planIntake && user.studyPlan?.version === 3 ? user.studyPlan : null);
+const planMark = (plan, id) => window.BarebonesPlan.markOf(plan, id);
 
 // A session opens its subject on the right section; ?session= starts the in-session bar there (renderSessionBar).
 function planHref(s) {
@@ -235,11 +236,11 @@ function planBlockHtml(user) {
   const missed = P.missedSessions(plan, today);
   const later = [...new Set(plan.sessions.map((s) => s.date))].filter((d) => d > today);
   const onTheGo = plan.onTheGo?.find((g) => g.date === today);
-  const doneCount = plan.sessions.filter((s) => plan.done[s.id]).length;
-  const left = todays.filter((s) => !plan.done[s.id]).reduce((t, s) => t + s.minutes, 0);
+  const doneCount = plan.sessions.filter((s) => planMark(plan, s.id).done).length;
+  const left = todays.filter((s) => !planMark(plan, s.id).done).reduce((t, s) => t + s.minutes, 0);
 
   const sessionHtml = (s) => {
-    const done = Boolean(plan.done[s.id]);
+    const done = Boolean(planMark(plan, s.id).done);
     const catchUp = s.date !== today;
     return `
     <li class="plan-session${done ? " is-done" : ""}">
@@ -263,7 +264,7 @@ function planBlockHtml(user) {
       <p>No guilt. Pick any to do today. Skipped ones aren't lost: what you didn't cover comes back in next week's plan.</p>
       <ul>${missed.map((s) => `
         <li>
-          <span><b>${planDayName(plan.moved[s.id] || s.date)}</b> ${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${planLength(s.minutes)})</span>
+          <span><b>${planDayName(planMark(plan, s.id).moved || s.date)}</b> ${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${planLength(s.minutes)})</span>
           <span class="plan-missed-acts">
             <button type="button" class="plan-chip is-main" onclick="planMove('${s.id}')">Do it today</button>
             <button type="button" class="plan-chip" onclick="planSkip('${s.id}')">Skip</button>
@@ -293,18 +294,19 @@ function planBlockHtml(user) {
     </section>`;
 }
 
-// Every change to the plan's ticks goes through here: saved (and synced) like the rest of the study data.
+// Every change to the plan's ticks goes through here: one timestamped mark per session (setMark), saved and synced
+// like the rest of the study data.
 function changePlan(fn, { rerender = true } = {}) {
   const plan = currentPlan();
   if (!plan) return;
-  fn(plan, planToday());
+  fn((id, change) => window.BarebonesPlan.setMark(plan, id, change), planToday(), plan);
   persist();
   if (rerender) renderAll();
 }
-function planTick(id) { changePlan((p, today) => { if (p.done[id]) delete p.done[id]; else p.done[id] = today; }); }
-function planMove(id) { changePlan((p, today) => { p.moved[id] = today; }); }
-function planSkip(id) { changePlan((p) => { p.skipped[id] = true; }); }
-function planSkipAll() { changePlan((p, today) => window.BarebonesPlan.missedSessions(p, today).forEach((s) => { p.skipped[s.id] = true; })); }
+function planTick(id) { changePlan((mark, today, p) => mark(id, { done: planMark(p, id).done ? null : today })); }
+function planMove(id) { changePlan((mark, today) => mark(id, { moved: today })); }
+function planSkip(id) { changePlan((mark) => mark(id, { skipped: true })); }
+function planSkipAll() { changePlan((mark, today, p) => window.BarebonesPlan.missedSessions(p, today).forEach((s) => mark(s.id, { skipped: true }))); }
 
 // ── The in-session bar: opened from a plan session, it rides along on the subject page with the steps as a
 // checklist and a timer. Ticking every step, or Finished, marks the session done. Kept in this tab only.
@@ -314,7 +316,7 @@ function activeSession() {
   const plan = currentPlan();
   const a = JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null");
   const s = a && plan?.sessions.find((x) => x.id === a.id);
-  return s && !plan.done[s.id] ? { s, plan, startedAt: a.startedAt } : null;
+  return s && !planMark(plan, s.id).done ? { s, plan, startedAt: a.startedAt } : null;
 }
 
 (function startSessionFromLink() {
@@ -344,19 +346,19 @@ function renderSessionBar() {
       const cur = activeSession();
       if (!cur || Number.isNaN(i)) return;
       const all = cur.s.steps.length;
-      changePlan((p, today) => {
-        const set = new Set(p.checked[cur.s.id] || []);
+      changePlan((mark, today, p) => {
+        const set = new Set(planMark(p, cur.s.id).steps || []);
         e.target.checked ? set.add(i) : set.delete(i);
-        p.checked[cur.s.id] = [...set].sort((x, y) => x - y);
-        if (set.size === all) p.done[cur.s.id] = today; // every step ticked: the session is done
+        // every step ticked: the session is done
+        mark(cur.s.id, { steps: [...set].sort((x, y) => x - y), ...(set.size === all && { done: today }) });
       }, { rerender: false });
-      if (currentPlan()?.done[cur.s.id]) finishSession(true);
+      if (planMark(currentPlan(), cur.s.id).done) finishSession(true);
     });
     document.body.appendChild(bar);
   }
   const { s, plan } = a;
   const open = bar.classList.contains("is-open");
-  const checked = plan.checked[s.id] || [];
+  const checked = planMark(plan, s.id).steps || [];
   bar.innerHTML = `
     <button type="button" class="plan-bar-pill" aria-expanded="${open}" aria-controls="planBarCard" onclick="toggleSessionBar()">
       <span class="plan-bar-dot" aria-hidden="true"></span>
@@ -391,7 +393,7 @@ function toggleSessionBar() {
 function finishSession(alreadyDone = false) {
   const a = activeSession() || { s: { id: JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null")?.id } };
   sessionStorage.removeItem(SESSION_KEY);
-  if (!alreadyDone && a.s?.id) changePlan((p, today) => { p.done[a.s.id] = today; });
+  if (!alreadyDone && a.s?.id) changePlan((mark, today) => mark(a.s.id, { done: today }));
   else renderAll();
 }
 function leaveSession() {

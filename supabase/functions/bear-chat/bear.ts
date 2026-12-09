@@ -24,7 +24,7 @@ export type StudyData = {
   studyPlan?: {
     from: string; to: string;
     sessions: { id: string; date: string; subjectTitle: string; title: string; minutes: number; kind: string; when?: string }[];
-    done?: Record<string, string>; skipped?: Record<string, boolean>; moved?: Record<string, string>;
+    marks?: Record<string, { done?: string; skipped?: boolean; moved?: string }>; // plan-week.js setMark
     last?: { done: number; planned: number } | null;
   } | null;
 };
@@ -42,12 +42,13 @@ export function planText(data: StudyData, today = irishToday()): string {
     .map((s) => `${s.title} ${grade(s.id, intake.now?.[s.id])} to ${grade(s.id, intake.goal?.[s.id])}, ${s.minutes}`).join("; ")];
   if (!plan?.sessions?.length) return lines.join("\n");
   const status = (s: (typeof plan.sessions)[number]) => {
-    if (plan.done?.[s.id]) return "done";
-    if (plan.skipped?.[s.id]) return "skipped";
-    const day = plan.moved?.[s.id] || s.date;
-    return day < today ? "MISSED" : plan.moved?.[s.id] ? "catch-up today" : day === today ? "today" : "";
+    const m = plan.marks?.[s.id] || {};
+    if (m.done) return "done";
+    if (m.skipped) return "skipped";
+    const day = m.moved || s.date;
+    return day < today ? "MISSED" : m.moved ? (day === today ? "catch-up today" : `moved to ${day}`) : day === today ? "today" : "";
   };
-  const done = plan.sessions.filter((s) => plan.done?.[s.id]).length;
+  const done = plan.sessions.filter((s) => plan.marks?.[s.id]?.done).length;
   const missed = plan.sessions.filter((s) => status(s) === "MISSED").length;
   lines.push(`This week's plan, ${plan.from} to ${plan.to}; today is ${today}. ${done} of ${plan.sessions.length} done` +
     `${missed ? `, ${missed} missed and not yet picked (do today or skip, on the home screen)` : ""}.` +

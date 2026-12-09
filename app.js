@@ -1734,8 +1734,11 @@ function showPlanner(user, then, { editing = false } = {}) {
 function ensureStudyPlan(user) {
   const intake = user?.planIntake;
   if (!intake?.outline?.bySubject || !window.BarebonesPlan) return false;
+  // A signed-in account waits for its synced study data: a week built from this device's copy alone would miss
+  // sessions ticked on another device, and those ticks are what the new week is built from.
+  if (user.authUserId && activeAuthUserId !== user.authUserId) return false;
   const old = user.studyPlan;
-  if (old?.version === 2 && old.intakeAt === intake.completedAt && old.to >= window.BarebonesUsage.localDay(Date.now())) return false;
+  if (old?.version === 3 && old.intakeAt === intake.completedAt && old.to >= window.BarebonesUsage.localDay(Date.now())) return false;
   const levels = user.onboarding?.levels || {};
   const plan = window.BarebonesPlan.buildWeek({
     intake,
@@ -1919,13 +1922,11 @@ function newestPlan(local, remote) {
     .sort((x, y) => (y.completedAt || "").localeCompare(x.completedAt || ""))[0] || null;
   const plans = [local.studyPlan, remote.studyPlan].filter((p) => p && planIntake && p.intakeAt === planIntake.completedAt)
     .sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""));
-  const studyPlan = plans[0] || null;
-  // The same week on both devices: keep the ticks from both (a session ticked on the phone stays ticked here).
-  if (plans[1]?.createdAt === studyPlan?.createdAt) {
-    for (const key of ["done", "skipped", "moved"]) studyPlan[key] = { ...(plans[1][key] || {}), ...(studyPlan[key] || {}) };
-    for (const [id, steps] of Object.entries(plans[1].checked || {})) {
-      studyPlan.checked = { ...(studyPlan.checked || {}), [id]: [...new Set([...(studyPlan.checked?.[id] || []), ...steps])].sort((x, y) => x - y) };
-    }
+  const studyPlan = plans[0] ? { ...plans[0] } : null;
+  // The same week on both devices (ids come from content, so they match): each session keeps its newest mark, so a
+  // tick on the phone shows here and an untick here doesn't come back from the phone.
+  if (plans[1] && plans[1].from === studyPlan.from && window.BarebonesPlan) {
+    studyPlan.marks = window.BarebonesPlan.mergeMarks(studyPlan.marks, plans[1].marks);
   }
   return { planIntake, studyPlan };
 }
