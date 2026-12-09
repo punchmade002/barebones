@@ -1,7 +1,7 @@
 // Bear chat logic (supabase/functions/bear-chat/bear.ts): tools against the real kb.sql on PGlite, the loop with a fake model.
 //     deno test -A tests/bear-chat.test.ts
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Block, LOST, MAX_STEPS, dropRefused, type Msg, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
+import { type Block, LOST, MAX_STEPS, dropRefused, irishToday, type Msg, planCram, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
 
 const assert = (ok: unknown, msg: string) => { if (!ok) throw new Error(msg); };
 const assertEquals = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)}\n!==\n${JSON.stringify(b)}`);
@@ -109,17 +109,22 @@ Deno.test("Bear reads the goals and the week from the planner", () => {
     onboarding: { levels: { maths: "ordinary" } },
     planIntake: { now: { biology: 5 }, goal: { biology: 2, maths: 3 },
       outline: { bySubject: [{ id: "biology", title: "Biology", minutes: 190 }, { id: "maths", title: "Maths", minutes: 120 }] } },
-    studyPlan: { from: "2026-12-07", to: "2026-12-13", sessions: [
-      { date: "2026-12-07", subjectTitle: "Biology", title: "Enzymes", minutes: 45, kind: "learn", when: "Evening" },
-      { date: "2026-12-10", subjectTitle: "Biology", title: "Exam practice", minutes: 40, kind: "exam", when: "Study period, 11:20" },
+    studyPlan: { from: "2026-12-07", to: "2026-12-13", done: { b: "2026-12-07" }, moved: { c: "2026-12-09" }, last: { done: 5, planned: 8 }, sessions: [
+      { id: "a", date: "2026-12-07", subjectTitle: "Biology", title: "Enzymes", minutes: 45, kind: "learn", when: "Evening" },
+      { id: "b", date: "2026-12-07", subjectTitle: "Maths", title: "Algebra", minutes: 45, kind: "learn", when: "Evening" },
+      { id: "c", date: "2026-12-08", subjectTitle: "Maths", title: "Calculus", minutes: 30, kind: "learn" },
+      { id: "d", date: "2026-12-10", subjectTitle: "Biology", title: "Exam practice", minutes: 40, kind: "exam", when: "Study period, 11:20" },
     ] },
-  });
+  }, "2026-12-09");
   assertEquals(text.split("\n"), [
     "Goals (now, goal, minutes a week): Biology H5 to H2, 190; Maths not sure to O3, 120",
-    "This week's plan, 2026-12-07 to 2026-12-13 (which sessions were done isn't tracked yet):",
-    "2026-12-07 Mon: Biology: Enzymes, 45m, evening",
+    "This week's plan, 2026-12-07 to 2026-12-13; today is 2026-12-09. 1 of 4 done, 1 missed and not yet picked (do today or skip, on the home screen). Last week: 5 of 8 done.",
+    "2026-12-07 Mon: Biology: Enzymes, 45m, evening [MISSED]; Maths: Algebra, 45m, evening [done]",
+    "2026-12-08 Tue: Maths: Calculus, 30m [catch-up today]",
     "2026-12-10 Thu: Biology: Exam practice, 40m, study period, 11:20",
   ]);
+  assertEquals(irishToday(new Date("2026-12-09T23:30:00Z")), "2026-12-09"); // Dublin is UTC in winter
+  assertEquals(irishToday(new Date("2026-06-09T23:30:00Z")), "2026-06-10"); // and UTC+1 in summer
 });
 
 Deno.test("a refused exchange is dropped, the turns still alternate, and a pasted refusal can't hang it", () => {
@@ -129,4 +134,23 @@ Deno.test("a refused exchange is dropped, the turns still alternate, and a paste
   assertEquals(dropRefused([u(REFUSED)]), [u(REFUSED)]); // a student pasting the line is just a message
   assertEquals(dropRefused([a("hello"), u("q")]), [u("q")]);
   assertEquals(dropRefused([a("hello")]), null);
+});
+
+Deno.test("a cram plan fits the time: the most valuable points across everything, time kept for recall", () => {
+  const map = { chapters: [
+    { id: "c1", title: "Cells", subsections: [
+      { id: "c1-s1", title: "Membranes", minutes: 40, level: 30, cram: [[30, 20], [60, 20]] as [number, number][] },
+      { id: "c1-s2", title: "Organelles", minutes: 60, level: 80, cram: [[80, 60]] as [number, number][] },
+      { id: "c1-s3", title: "Acronyms" },
+    ] },
+    { id: "c2", title: "Enzymes", subsections: [{ id: "c2-s1", title: "Active site", minutes: 30, level: 10, cram: [[10, 15], [45, 15]] as [number, number][] }] },
+  ] };
+  const text = planCram(map, ["c1", "c2"], 90); // 30 kept for recall, 60 to learn
+  assert(text.includes("A full first pass would be 130 min"), text);
+  assert(text.indexOf("c2-s1 Active site: 30 of 30 min") < text.indexOf("c1-s1 Membranes: 20 of 40 min"), `value order: ${text}`);
+  assert(text.includes("aim for about 45%"), `cut-off: ${text}`);
+  assert(/Then 40 min: notes closed/.test(text), `30 recall + 10 unspent: ${text}`);
+  assert(/Left out entirely[^]*c1-s2/.test(text), text);
+  assert(planCram(map, ["c2"], 120).includes("All of it fits"), "plenty of time: no cram");
+  assert(planCram(map, ["nope"], 60).startsWith("None of those ids"), "unknown ids");
 });

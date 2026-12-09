@@ -12,8 +12,11 @@
   // - Subjects: each block goes to the subject furthest behind its weekly minutes from the intake outline, never the
   //   same subject twice in a row on one day.
   // - Topics: marks first. Chapters the goal grade needs that the current grade doesn't already cover, the ones even
-  //   the lowest grades need ahead of the rest (crunch-chapters.js). Each subject carries on where last week stopped.
-  // - Spacing: chapters first learned about one and three weeks ago come back as the warm-up of a session.
+  //   the lowest grades need ahead of the rest (crunch-chapters.js). A chapter part-studied comes first.
+  // - Spacing: chapters first studied about one and three weeks ago come back as the warm-up of a session.
+  // - Tracking: only sessions the student ticks count (plan.done). What they studied, when, and what each subject is
+  //   owed come from those, so a missed session's chapter simply stays in the queue. Nothing is moved without the
+  //   student choosing it (plan.moved, "Do it today"; plan.skipped, "Skip"), BEAR.md "Missed sessions".
 
   const BLOCK = 45;
   const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"]; // Date#getDay order
@@ -87,13 +90,60 @@
     return steps;
   }
 
+  // What the student has actually done by the end of a plan: its starting point (plan.base) plus the sessions they
+  // ticked. studied = minutes per "subject:chapter"; first = the day each was first studied, for spacing.
+  function progressAfter(plan) {
+    const base = plan?.base || {};
+    const studied = { ...(base.studied || {}) };
+    const first = { ...(base.first || {}) };
+    const reviewed = [...(base.reviewed || [])];
+    for (const s of plan?.sessions || []) {
+      const day = plan.done?.[s.id];
+      if (!day) continue;
+      if (s.kind === "learn") {
+        for (const c of s.chapters || []) {
+          const k = `${s.subject}:${c}`;
+          studied[k] = (studied[k] || 0) + s.minutes;
+          if (!first[k] || day < first[k]) first[k] = day;
+        }
+      }
+      if (s.reviewKey) reviewed.push({ key: s.reviewKey, date: day });
+    }
+    return { studied, first, reviewed };
+  }
+
+  // What each subject is still owed after a plan: what it wanted minus the minutes actually done, capped at two
+  // weeks' worth so a long gap can't swamp the next week.
+  function owedAfter(plan) {
+    const doneMinutes = {};
+    for (const s of plan?.sessions || []) if (plan.done?.[s.id]) doneMinutes[s.subject] = (doneMinutes[s.subject] || 0) + s.minutes;
+    const owed = {};
+    for (const [id, want] of Object.entries(plan?.base?.want || {})) {
+      const left = Math.min(want - (doneMinutes[id] || 0), plan.base.cap?.[id] ?? want);
+      if (left > 0) owed[id] = left;
+    }
+    return owed;
+  }
+
+  // done, skipped, missed (its day is past), today or upcoming. A missed session the student moved ("Do it today")
+  // counts on its new day.
+  function statusOf(plan, s, today) {
+    if (plan?.done?.[s.id]) return "done";
+    if (plan?.skipped?.[s.id]) return "skipped";
+    const day = plan?.moved?.[s.id] || s.date;
+    return day < today ? "missed" : day === today ? "today" : "upcoming";
+  }
+  const missedSessions = (plan, today) => (plan?.sessions || []).filter((s) => statusOf(plan, s, today) === "missed");
+  // Today's list: sessions planned for today and catch-ups moved to today, done ones included.
+  const sessionsOn = (plan, day) => (plan?.sessions || []).filter((s) => (plan.moved?.[s.id] || s.date) === day);
+
   /**
    * One week of sessions.
    * @param o.intake    planIntake from planner.js (days, studyPeriods, short, commuteMinutes, bestTime, now, goal, skipped, outline)
    * @param o.subjects  [{ id, title, level, chapters: [{ id, title }], exam: boolean }]
    * @param o.crunch    window.CRUNCH_CHAPTERS
    * @param o.done      chapter ids already learned (from progress)
-   * @param o.previous  last week's plan, to carry on from and to space reviews
+   * @param o.previous  the plan this one replaces: what was ticked in it is what counts
    * @param o.today     Date the week starts on
    */
   function buildWeek({ intake, subjects, crunch, done = [], previous = null, today = new Date() }) {
@@ -101,13 +151,18 @@
     // Calendar days, not 24-hour steps: the day the clocks go back is 25 hours long.
     const dates = Array.from({ length: 7 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
     const startIso = iso(start);
-    // A rebuild mid-week (the planner answers changed) keeps only what is already behind the student: what the old
-    // week still had ahead isn't learned, and its end-of-week cursor and balance don't apply yet.
-    const finished = Boolean(previous && previous.to < startIso);
     const outline = intake.outline || {};
     const targets = (outline.bySubject || []).filter((s) => s.minutes > 0);
     const byId = Object.fromEntries(subjects.map((s) => [s.id, s]));
     const when = WHEN[intake.bestTime] || "";
+
+    // Where the student really is: what they ticked in the plan this replaces (plans from before tracking have no
+    // base and start fresh). A rebuild mid-week (the planner answers changed) counts the ticks so far, but the old
+    // week isn't over, so it doesn't settle what each subject is owed yet.
+    const tracked = Boolean(previous?.base);
+    const finished = tracked && previous.to < startIso;
+    const prog = tracked ? progressAfter(previous) : { studied: {}, first: {}, reviewed: [] };
+    const owedBefore = !tracked ? {} : finished ? owedAfter(previous) : previous.base.owed || {};
 
     // Blocks in time order: study periods (in school) before home blocks on the same day.
     const blocks = [];
@@ -119,9 +174,8 @@
       for (const m of blocksOf(intake.days?.[day] || 0)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });
     }
 
-    // Subjects by how far behind their weekly minutes they are, counting what last week owed them, so a subject that
-    // lost out on a short week comes first next week instead of losing out every week.
-    const owedBefore = finished ? previous.owed || {} : {};
+    // Subjects by how far behind their weekly minutes they are, counting what they're owed, so a subject that lost out
+    // on a short week (or was missed) comes first next week instead of losing out every week.
     const want = Object.fromEntries(targets.map((s) => [s.id, s.minutes + (owedBefore[s.id] || 0)]));
     const given = Object.fromEntries(targets.map((s) => [s.id, 0]));
     let lastDate = "", lastSubject = "";
@@ -137,42 +191,32 @@
       lastSubject = pick.id;
     }
 
-    // Topics: carry on from last week's cursor, then down the marks-first queue.
-    const carry = finished ? previous.carry || {} : {};
-    const ahead = new Set((previous?.sessions || []).filter((x) => x.date >= startIso && x.kind === "learn")
-      .flatMap((x) => (x.chapters || []).map((c) => `${x.subject}:${c}`)));
-    const history = (previous?.history || []).filter((h) => h.date < startIso && !ahead.has(`${h.subject}:${h.chapter}`));
+    // Topics: what each subject still needs, minus what's been studied; a part-studied chapter carries on first.
     const queues = {};
     for (const s of targets) {
       const subject = byId[s.id];
       if (!subject) continue;
-      const learned = new Set([...done, ...history.filter((h) => h.subject === s.id).map((h) => h.chapter)]);
-      const q = queueFor(subject, intake, crunch, [...learned].filter((id) => id !== carry[s.id]?.chapter));
-      const c = carry[s.id];
-      if (c) {
-        const i = q.findIndex((x) => x.id === c.chapter);
-        if (i >= 0) q.unshift({ ...q.splice(i, 1)[0], minutes: c.left });
-      }
-      queues[s.id] = q;
+      queues[s.id] = queueFor(subject, intake, crunch, done)
+        .map((c) => ({ ...c, before: prog.studied[`${s.id}:${c.id}`] || 0 }))
+        .map((c) => ({ ...c, minutes: c.minutes - c.before }))
+        .filter((c) => c.minutes > 0)
+        .sort((x, y) => (y.before > 0) - (x.before > 0)); // stable: marks order otherwise
     }
-    const firstLearned = (subject) => {
-      const seen = {};
-      for (const h of history) if (h.subject === subject && !seen[h.chapter]) seen[h.chapter] = h.date;
-      return seen;
-    };
-    // Due for spacing on a date: first learned 6-8 or 20-22 days before. Each comes back once per window; the windows
-    // cross week ends, so the reviews already planned are kept on the plan (only those already behind the student).
-    const reviewedLog = (previous?.reviewed || []).filter((r) => r.date < startIso);
-    const reviewed = new Set(reviewedLog.map((r) => r.key));
+    const firstStudied = (subject) => Object.fromEntries(Object.entries(prog.first)
+      .filter(([k]) => k.startsWith(`${subject}:`)).map(([k, d]) => [k.slice(subject.length + 1), d]));
+    const studiedChapters = (subject) => Object.entries(firstStudied(subject)).sort((x, y) => x[1].localeCompare(y[1])).map(([c]) => c);
+
+    // Due for spacing on a date: first studied 6-8 or 20-22 days before. Each comes back once per window: once done,
+    // or once already planned this week.
+    const reviewed = new Set(prog.reviewed.map((r) => r.key));
     function dueReview(subject, date) {
-      for (const [chapter, first] of Object.entries(firstLearned(subject))) {
+      for (const [chapter, first] of Object.entries(firstStudied(subject))) {
         const gap = daysBetween(first, date);
         const key = `${subject}:${chapter}:${gap > 14 ? 3 : 1}`;
         if (((gap >= 6 && gap <= 8) || (gap >= 20 && gap <= 22)) && !reviewed.has(key)) return { chapter, key };
       }
       return null;
     }
-    const useReview = (due, date) => { reviewed.add(due.key); reviewedLog.push({ key: due.key, date }); return due.chapter; };
     const titleOf = (subjectId, chapterId) => byId[subjectId]?.chapters?.find((c) => c.id === chapterId)?.title || chapterId;
 
     const sessions = [];
@@ -182,9 +226,9 @@
       const subject = byId[b.subject];
       const base = { id: `${b.date}-${sessions.length}`, date: b.date, day: b.day, subject: subject.id, subjectTitle: subject.title, minutes: b.minutes, when: b.when };
       if (b.kind === "exam") {
-        const covered = coveredThisWeek[subject.id] || history.filter((h) => h.subject === subject.id).map((h) => h.chapter).slice(-3);
+        const covered = coveredThisWeek[subject.id] || studiedChapters(subject.id).slice(-3);
         const topic = covered.length ? covered.map((id) => titleOf(subject.id, id)).join(", ") : queues[subject.id]?.[0]?.title;
-        sessions.push({ ...base, kind: "exam", chapters: covered,
+        sessions.push({ ...base, kind: "exam", chapters: [...covered],
           title: topic ? `Exam practice: ${topic}` : "Exam practice",
           steps: [{ minutes: b.minutes, text: subject.exam
             ? `Timed past exam questions${topic ? ` on ${topic}` : ""}, written by hand. Mark them with the scheme before you leave.`
@@ -194,7 +238,7 @@
       if (!subject.chapters?.length) {
         // shortcut: subjects with no chapter list (English) get one open session; give them real topics when their
         // course has a chapter list Bear can plan from.
-        sessions.push({ ...base, kind: "practice", chapters: [], review: null, title: "Carry on with your course",
+        sessions.push({ ...base, kind: "practice", chapters: [], title: "Carry on with your course",
           steps: [{ minutes: b.minutes, text: subject.exam
             ? "Pick up where you left off in the app, then one past exam question by hand."
             : "Pick up where you left off in the app, then one practice question by hand." }] });
@@ -203,23 +247,24 @@
       const q = queues[subject.id] || [];
       const item = q[0];
       const due = dueReview(subject.id, b.date);
-      // A review is only spent where it happens: a review block, or the warm-up of a lesson long enough to have one
+      // A review only goes where it can happen: a review block, or the warm-up of a lesson long enough to have one
       // (learnSteps) on a different chapter. Otherwise a later block takes it.
-      const review = due && (!item || (b.minutes >= 30 && due.chapter !== item.id)) ? useReview(due, b.date) : null;
+      const use = due && (!item || (b.minutes >= 30 && due.chapter !== item.id)) ? due : null;
+      if (use) reviewed.add(use.key);
+      const review = use?.chapter || null;
       const warmup = review ? titleOf(subject.id, review) : lastTopic[subject.id] || null;
       if (!item) {
         // Nothing left to learn for the goal: the block goes on review and exam questions.
         const on = review ? titleOf(subject.id, review) : "your weakest chapters";
-        sessions.push({ ...base, kind: "review", chapters: review ? [review] : [], review: review || null,
+        sessions.push({ ...base, kind: "review", chapters: review ? [review] : [], review, reviewKey: use?.key || null,
           title: review ? `Review: ${on}` : "Review and exam questions",
           steps: [{ minutes: b.minutes, text: subject.exam ? `Past exam questions on ${on}, marked with the scheme.` : `Practice questions on ${on}.` }] });
         continue;
       }
-      const continuing = lastTopic[subject.id] === item.title || carry[subject.id]?.chapter === item.id;
-      sessions.push({ ...base, kind: "learn", chapters: [item.id], review: review || null,
+      const continuing = lastTopic[subject.id] === item.title || item.before > 0;
+      sessions.push({ ...base, kind: "learn", chapters: [item.id], review, reviewKey: use?.key || null,
         title: `${item.title}${continuing ? " (continued)" : ""}`,
         steps: learnSteps(b.minutes, item.title, warmup && warmup !== item.title ? warmup : null, subject.exam) });
-      if (!history.some((h) => h.subject === subject.id && h.chapter === item.id)) history.push({ subject: subject.id, chapter: item.id, date: b.date });
       (coveredThisWeek[subject.id] ||= []).includes(item.id) || coveredThisWeek[subject.id].push(item.id);
       lastTopic[subject.id] = item.title;
       item.minutes -= b.minutes;
@@ -238,32 +283,34 @@
       }
     }
 
-    // Where each subject stops, for next week.
-    const nextCarry = {};
-    for (const [id, q] of Object.entries(queues)) if (q[0] && q[0].minutes > 0 && sessions.some((s) => s.subject === id && s.chapters?.includes(q[0].id))) nextCarry[id] = { chapter: q[0].id, left: q[0].minutes };
     const totals = {};
     for (const s of sessions) totals[s.subject] = (totals[s.subject] || 0) + s.minutes;
-    // What each subject is still owed, capped at two weeks' worth so a long gap can't swamp the next week.
-    const owed = {};
-    for (const s of targets) {
-      const left = Math.min(want[s.id] - (given[s.id] || 0), s.minutes * 2);
-      if (left > 0) owed[s.id] = left;
-    }
+    const ticked = (plan) => (plan.sessions || []).filter((s) => plan.done?.[s.id]).length;
 
     return {
-      version: 1,
+      version: 2,
       from: iso(dates[0]),
       to: iso(dates[6]),
       createdAt: new Date().toISOString(),
       sessions,
       onTheGo,
       totals,
-      carry: nextCarry,
-      owed,
-      history: history.slice(-200), // first-learned dates, for spacing; capped so study_states stays small
-      reviewed: reviewedLog.slice(-200),
+      // Where the student stood when this week was made; progressAfter adds this week's ticks to it.
+      base: {
+        studied: prog.studied,
+        first: prog.first,
+        reviewed: prog.reviewed.slice(-200), // capped so study_states stays small
+        owed: owedBefore,
+        want,
+        cap: Object.fromEntries(targets.map((s) => [s.id, s.minutes * 2])),
+      },
+      done: {}, // session id -> the day it was ticked
+      skipped: {}, // session id -> true: the student let a missed one go
+      moved: {}, // session id -> the day a missed one was moved to ("Do it today")
+      checked: {}, // session id -> ticked step numbers (the in-session checklist)
+      last: finished ? { done: ticked(previous), planned: previous.sessions.length } : previous?.last || null,
     };
   }
 
-  window.BarebonesPlan = { buildWeek, blocksOf, queueFor };
+  window.BarebonesPlan = { buildWeek, blocksOf, queueFor, progressAfter, owedAfter, statusOf, missedSessions, sessionsOn };
 })();

@@ -415,8 +415,21 @@ students, so the app decides. Opening the app to studying what you promised is
   out or the answers change. The home screen shows Today first (each session one tap
   from its subject, steps under "What to do") then the rest of the week. Bear reads goals
   and the week through `get_progress` (`planText` in bear.ts) and answers "what's next"
-  from it. Not yet: tracking which sessions were done, the missed-session check, Bear
-  editing the plan in chat (`write_plan`), mock and coursework dates.
+  from it. Not yet: Bear editing the plan in chat (`write_plan`), mock and coursework dates.
+- **Session tracking (2026-12-09).** Only ticked sessions count (`studyPlan.done`): what was
+  studied, when (spacing), and what each subject is owed all come from ticks, so a missed
+  chapter stays queued and nothing moves unless the student picks it. Home screen: a tick on
+  each session, a "Missed" block with Do it today / Skip per session (skipped work returns in
+  next week's plan), "N of M done this week" and last week's count. Opening a session starts
+  the session bar on the subject page: the steps as a checklist, a timer, Finished; ticking
+  every step marks it done. Ticks merge across devices. Bear sees each session's status
+  (`planText`) and asks about missed ones without guilt.
+- **Cramming (2026-12-09, user's decision; LEARNING.md 7).** Course-map minutes are a full
+  first pass, never a requirement. Bear says once why spacing wins, then helps cram well:
+  `plan_cram` (code) picks the points worth most marks across the chapters asked for until
+  the time runs out, keeps a third for recall and exam questions, says what's dropped and the
+  grade the cram covers; then recall over rereading, sleep over an all-nighter, and a spaced
+  review afterwards.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what

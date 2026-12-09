@@ -1735,7 +1735,7 @@ function ensureStudyPlan(user) {
   const intake = user?.planIntake;
   if (!intake?.outline?.bySubject || !window.BarebonesPlan) return false;
   const old = user.studyPlan;
-  if (old && old.intakeAt === intake.completedAt && old.to >= window.BarebonesUsage.localDay(Date.now())) return false;
+  if (old?.version === 2 && old.intakeAt === intake.completedAt && old.to >= window.BarebonesUsage.localDay(Date.now())) return false;
   const levels = user.onboarding?.levels || {};
   const plan = window.BarebonesPlan.buildWeek({
     intake,
@@ -1917,8 +1917,16 @@ function mergeEnglish(local, remote) {
 function newestPlan(local, remote) {
   const planIntake = [local.planIntake, remote.planIntake].filter(Boolean)
     .sort((x, y) => (y.completedAt || "").localeCompare(x.completedAt || ""))[0] || null;
-  const studyPlan = [local.studyPlan, remote.studyPlan].filter((p) => p && planIntake && p.intakeAt === planIntake.completedAt)
-    .sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""))[0] || null;
+  const plans = [local.studyPlan, remote.studyPlan].filter((p) => p && planIntake && p.intakeAt === planIntake.completedAt)
+    .sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""));
+  const studyPlan = plans[0] || null;
+  // The same week on both devices: keep the ticks from both (a session ticked on the phone stays ticked here).
+  if (plans[1]?.createdAt === studyPlan?.createdAt) {
+    for (const key of ["done", "skipped", "moved"]) studyPlan[key] = { ...(plans[1][key] || {}), ...(studyPlan[key] || {}) };
+    for (const [id, steps] of Object.entries(plans[1].checked || {})) {
+      studyPlan.checked = { ...(studyPlan.checked || {}), [id]: [...new Set([...(studyPlan.checked?.[id] || []), ...steps])].sort((x, y) => x - y) };
+    }
+  }
   return { planIntake, studyPlan };
 }
 
@@ -2031,6 +2039,7 @@ function renderAll() {
   renderAvatarPicker();
   renderSubjectPicker();
   renderThemePicker();
+  renderSessionBar(); // the plan session in progress, if one was opened (dashboard.js)
   renderSubjectPage();
   renderSubjectOverview();
   renderOutcomePicker();

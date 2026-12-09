@@ -202,7 +202,7 @@ def guide_chunks(subject, info, aac):
 def course_map(subject, chapters, titles, crunch, info):
     """The map in Bear's prompt: chapters and subsections with ids, plus each subsection's Crunch
     value (the lowest paper % at which any of its points is needed; lower = more valuable) and
-    study minutes. Point-level values stay in the database."""
+    study minutes. Point-level [level, minutes] pairs go in the map's data (not the prompt) for plan_cram."""
     levels = crunch.get("levels", {})
     m = {"subject": subject, "aac": crunch.get("aac"),
          "exam": {k: info.get(k) for k in ("totalMarks", "totalMinutes", "timingNote")}
@@ -215,10 +215,11 @@ def course_map(subject, chapters, titles, crunch, info):
                 pts = levels.get(sid, {})
                 subs.append({"id": sid, "title": title, "points": len(pts),
                              "minutes": round(sum(v[1] for v in pts.values())),
-                             "level": round(min(v[0] for v in pts.values())) if pts else None})
+                             "level": round(min(v[0] for v in pts.values())) if pts else None,
+                             "cram": sorted([round(v[0], 1), round(v[1], 1)] for v in pts.values())})
         if subs:
             m["chapters"].append({"id": ch["id"], "title": ch["title"], "subsections": subs})
-    lines = [f"COURSE MAP: {subject}. Each subsection: id, title, study minutes, and 'needed from X%' = the lowest",
+    lines = [f"COURSE MAP: {subject}. Each subsection: id, title, study minutes (a full first pass, not a requirement), and 'needed from X%' = the lowest",
              "written-paper grade at which any of its points is needed (lower = more valuable). Use ids with get_section.",
              f"Exam: {info.get('timingNote', '')}"]
     lines += [f"- {s['name']}: {s['marks']} marks, {s['minutes']} min" for s in m["exam"]["sections"]]
@@ -328,7 +329,7 @@ def self_test():
     m, prompt = course_map("s", [{"id": "c1", "title": "1. One"}], {"c1-s1": "Sub"},
                            {"levels": {"c1-s1": {"0.b": [80.4, 1.2], "0.0": [41.6, 0.9]}}}, {"sections": []})
     sub = m["chapters"][0]["subsections"][0]
-    assert sub == {"id": "c1-s1", "title": "Sub", "points": 2, "minutes": 2, "level": 42}, sub
+    assert sub == {"id": "c1-s1", "title": "Sub", "points": 2, "minutes": 2, "level": 42, "cram": [[41.6, 0.9], [80.4, 1.2]]}, sub
     assert "c1-s1 Sub (2 min, needed from 42%)" in prompt
     _, prompt = course_map("s", [{"id": "c1", "title": "1. One"}], {"c1-s1": "Acronyms"}, {"levels": {}}, {"sections": []})
     assert prompt.endswith("  c1-s1 Acronyms"), "no '0 min' for subsections without Crunch points"

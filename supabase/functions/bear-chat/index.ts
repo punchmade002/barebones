@@ -145,7 +145,7 @@ async function handle(req: Request): Promise<Response> {
     const result = await runChat(
       messages,
       (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last),
-      (name, args) => runTool(name, args, { subject, rpc, progress, support: () => support = true }),
+      (name, args) => runTool(name, args, { subject, rpc, progress, map: map.map, support: () => support = true }),
     );
     console.log("bear-chat", subject, `steps=${result.steps}`, JSON.stringify(result.usage)); // real cost per message (BEAR.md open question)
     return reply(200, { reply: result.reply, support, usage: result.usage });

@@ -313,6 +313,7 @@
     const nextBtn = root.querySelector("[data-ob-next]");
     const backBtn = root.querySelector("[data-ob-back]");
     const tipText = root.querySelector(".pl-bear-text span");
+    const bubble = root.querySelector(".pl-bear-text");
     const sprite = root.querySelector(".pl-bear-sprite");
     loadScript("./crunch-chapters.js?v=1", "CRUNCH_CHAPTERS").then(() => { a.crunch = window.CRUNCH_CHAPTERS || null; });
     loadScript("./grade-stats.js?v=1", "BB_GRADE_STATS").then(() => { a.typical = Object.fromEntries(subjects.map((s) => [s.id, medianGrade(s)])); });
@@ -329,9 +330,9 @@
       const tip = tipFor(stepId(), a);
       if (tipText.textContent !== tip.text) {
         tipText.textContent = tip.text;
-        tipText.classList.remove("is-new");
-        void tipText.offsetWidth; // restart the fade
-        tipText.classList.add("is-new");
+        bubble.classList.remove("is-new");
+        void bubble.offsetWidth; // restart the pop
+        bubble.classList.add("is-new");
       }
       bear?.play(tip.anim);
     }

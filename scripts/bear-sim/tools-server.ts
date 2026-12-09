@@ -32,6 +32,7 @@ const rpc = (fn: string, args: Record<string, unknown>) => {
 const ctx = {
   subject,
   rpc,
+  map,
   progress: () => Promise.resolve(progressText(progressPath ? JSON.parse(Deno.readTextFileSync(progressPath)) : null, map, subject)),
 };
 

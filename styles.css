@@ -5966,40 +5966,62 @@ body.onboarding-open .timer-widget {
 .pl-chapter.is-off .ob-icon { color: var(--accent); }
 
 /* Bear's tip: he sits on the card's top edge like he does on the chat bar */
+/* Bear's tip: a speech bubble from the bear, popping in each time it changes */
 .pl-bear {
   display: grid;
   grid-template-columns: 80px 1fr;
   align-items: end;
-  gap: 0.9rem;
-  padding: 0 1rem 0 0.5rem;
-  border: 1.5px dashed var(--accent-light);
-  border-radius: var(--r-lg);
-  background: var(--accent-xxlight);
+  gap: 0.75rem;
 }
 .pl-bear-sprite {
   width: 80px;
   height: 80px;
-  margin-top: -22px;
   image-rendering: pixelated;
 }
 .pl-bear-sprite svg { display: block; width: 80px; height: 80px; }
 .pl-bear-text {
-  margin: 0;
-  padding: 0.8rem 0;
-  align-self: center;
-  color: var(--ink-2);
+  position: relative;
+  margin: 0 0 1.4rem;
+  padding: 0.75rem 1rem 0.8rem;
+  border: 1.5px solid var(--accent-light);
+  border-radius: var(--r-lg);
+  background: var(--panel);
+  box-shadow: var(--s2);
+  color: var(--ink);
   font-size: 0.92rem;
   line-height: 1.45;
+  transform-origin: 0 100%;
+}
+/* The tail, pointing down-left at the bear's mouth: a turned square sharing the bubble's border */
+.pl-bear-text::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  bottom: 14px;
+  width: 14px;
+  height: 14px;
+  border-left: 1.5px solid var(--accent-light);
+  border-bottom: 1.5px solid var(--accent-light);
+  background: var(--panel);
+  transform: rotate(45deg) skew(8deg, 8deg);
 }
 .pl-bear-text b {
   display: block;
+  margin-bottom: 0.1rem;
   color: var(--accent-strong);
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.pl-bear-text .is-new { animation: pl-tip-in 0.35s var(--ease) both; }
-@keyframes pl-tip-in { from { opacity: 0; transform: translateY(4px); } }
+.pl-bear-text.is-new { animation: pl-tip-pop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+@keyframes pl-tip-pop {
+  from { opacity: 0; transform: scale(0.82) translateY(6px); }
+  60% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-bear-text.is-new { animation: pl-tip-fade 0.2s ease both; }
+  @keyframes pl-tip-fade { from { opacity: 0; } }
+}
 
 /* The week summary */
 .pl-done { gap: 0.9rem; }

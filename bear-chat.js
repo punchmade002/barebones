@@ -95,7 +95,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=4"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=5"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -164,13 +164,42 @@
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(els.input.value); }
     });
     els.input.addEventListener("input", grow);
+    // Poked: he gets more indignant each time, in a speech bubble over his head.
+    els.form.addEventListener("click", (e) => { const bear = e.target.closest(".bear-mascot"); if (bear) poked(bear); });
     setFull(localStorage.getItem("bb_bear_full") === "1");
-    if (window.BearMascot) buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale: 2, label: "Poke Bear" });
     render();
+  }
+
+  // Bigger in full screen, where there's room; phones are always full screen, so they keep the pocket size.
+  function sizeBuddy() {
+    if (!window.BearMascot) return;
+    const scale = panel.classList.contains("is-full") && !matchMedia("(max-width: 640px)").matches ? 5 : 2.5;
+    if (buddy?.scale === scale) return;
+    buddy?.destroy();
+    buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale, label: "Poke Bear" });
+    buddy.scale = scale;
+  }
+
+  const POKES = ["Hey!", "I'm working here.", "That's my ear.", "Do you poke your teachers too?", "Rude.",
+    "I bruise easily, you know.", "Poke your notes instead. They need it more.", "Still here. Still a bear.",
+    "One more and I'm putting Irish verbs on your plan.", "Fine. I'm ignoring you now."];
+  let pokes = 0, pokeTimer = 0;
+  function poked(bear) {
+    const line = POKES[pokes++ % POKES.length];
+    bear.querySelector(".bear-poke")?.remove();
+    const bubble = document.createElement("span");
+    bubble.className = "bear-poke";
+    bubble.setAttribute("aria-hidden", "true"); // read out through the live region below instead
+    bubble.textContent = line;
+    bear.appendChild(bubble);
+    els.say.textContent = `Bear: ${line}`;
+    clearTimeout(pokeTimer);
+    pokeTimer = setTimeout(() => bubble.remove(), 2600);
   }
 
   function setFull(on) {
     panel.classList.toggle("is-full", on);
+    sizeBuddy();
     const btn = panel.querySelector(".bear-full-btn");
     btn.innerHTML = svg(on ? "shrink" : "expand");
     btn.title = on ? "Exit full screen" : "Full screen";

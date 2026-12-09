@@ -6,7 +6,7 @@ import { LOST, MAX_STEPS, MODEL, REFUSED } from "../../supabase/functions/bear-c
 const ROOT = decodeURIComponent(new URL("../../", import.meta.url).pathname);
 export const DATA = `${ROOT}pipeline/_data/kb`;
 export const MAX_MESSAGE_CHARS = 4000; // as index.ts
-const TOOL_NAMES = ["search", "get_section", "get_progress", "show_support_card"].map((n) => `mcp__bear__${n}`);
+const TOOL_NAMES = ["search", "get_section", "get_progress", "show_support_card", "plan_cram"].map((n) => `mcp__bear__${n}`);
 
 // Outside any git repo, or Claude Code loads that repo's auto-memory. Fixed path: --resume finds sessions by folder.
 const cwd = `${(Deno.env.get("TMPDIR") || "/tmp").replace(/\/$/, "")}/bear-sim-cwd`;

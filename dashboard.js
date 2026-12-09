@@ -210,52 +210,193 @@ function renderDashboard() {
     ${studyTimeBlockHtml()}`;
 }
 
-// Bear's week (plan-week.js): today's sessions first, each one tap from its subject, then the rest of the week.
+// Bear's week (plan-week.js): today's sessions first, each one tap from its subject and one tap to tick, then any
+// missed ones to pick from (BEAR.md "Missed sessions": nothing moves unless the student picks it), then the rest.
 const PLAN_DAY = new Intl.DateTimeFormat("en-IE", { weekday: "short" });
+const TICK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+const planToday = () => window.BarebonesUsage.localDay(Date.now());
+const planLength = (m) => (m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m}m`);
+const planDayName = (iso) => PLAN_DAY.format(new Date(`${iso}T12:00`));
+const currentPlan = (user = getCurrentUser()) => (user?.planIntake && user.studyPlan?.version === 2 ? user.studyPlan : null);
+
+// A session opens its subject on the right section; ?session= starts the in-session bar there (renderSessionBar).
+function planHref(s) {
+  const want = s.kind === "learn" ? "notes" : sectionsFor(s.subject).includes("exam") ? "exam" : "tests";
+  const sim = new URLSearchParams(location.search).get("bear") === "sim" ? "&bear=sim" : "";
+  return `app/${s.subject}/?session=${encodeURIComponent(s.id)}${sim}${sectionsFor(s.subject).includes(want) ? `#${want}` : ""}`;
+}
+
 function planBlockHtml(user) {
-  const plan = user.studyPlan;
-  if (!user.planIntake) return "";
-  const today = window.BarebonesUsage.localDay(Date.now());
+  const plan = currentPlan(user);
+  const today = planToday();
   if (!plan || plan.to < today) return ""; // renderAll builds the new week first; this is only a guard
-  const dayName = (iso) => PLAN_DAY.format(new Date(`${iso}T12:00`));
-  const target = (s) => {
-    const want = s.kind === "learn" ? "notes" : sectionsFor(s.subject).includes("exam") ? "exam" : "tests";
-    return `app/${s.subject}/${sectionsFor(s.subject).includes(want) ? `#${want}` : ""}`;
-  };
-  const length = (m) => (m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m}m`);
-  const todays = plan.sessions.filter((s) => s.date === today);
+  const P = window.BarebonesPlan;
+  const todays = P.sessionsOn(plan, today);
+  const missed = P.missedSessions(plan, today);
   const later = [...new Set(plan.sessions.map((s) => s.date))].filter((d) => d > today);
   const onTheGo = plan.onTheGo?.find((g) => g.date === today);
+  const doneCount = plan.sessions.filter((s) => plan.done[s.id]).length;
+  const left = todays.filter((s) => !plan.done[s.id]).reduce((t, s) => t + s.minutes, 0);
 
-  const sessionHtml = (s) => `
-    <li class="plan-session">
-      <a class="plan-go" href="${target(s)}">
-        <span class="plan-subject">${iconHtml(s.subject)}${escapeHtml(s.subjectTitle)}</span>
+  const sessionHtml = (s) => {
+    const done = Boolean(plan.done[s.id]);
+    const catchUp = s.date !== today;
+    return `
+    <li class="plan-session${done ? " is-done" : ""}">
+      <a class="plan-go" href="${planHref(s)}">
+        <span class="plan-subject">${iconHtml(s.subject)}${escapeHtml(s.subjectTitle)}${catchUp ? '<em class="plan-tag">Catch-up</em>' : ""}</span>
         <strong class="plan-title">${escapeHtml(s.title)}</strong>
-        <span class="plan-meta">${[length(s.minutes), s.when].filter(Boolean).map(escapeHtml).join(" · ")}</span>
+        <span class="plan-meta">${[planLength(s.minutes), catchUp ? `from ${planDayName(s.date)}` : s.when].filter(Boolean).map(escapeHtml).join(" · ")}</span>
       </a>
+      <button type="button" class="plan-tick" aria-pressed="${done}" onclick="planTick('${s.id}')"
+        aria-label="${done ? "Done. Tap to undo" : "Mark done"}: ${escapeHtml(s.subjectTitle)}, ${escapeHtml(s.title)}">${TICK_ICON}</button>
       <details class="plan-steps">
         <summary>What to do</summary>
         <ol>${s.steps.map((x) => `<li><span>${x.minutes}m</span>${escapeHtml(x.text)}</li>`).join("")}</ol>
       </details>
     </li>`;
+  };
+
+  const missedHtml = missed.length ? `
+    <div class="plan-missed" role="group" aria-labelledby="planMissedTitle">
+      <h3 id="planMissedTitle">Missed ${missed.length === 1 ? "one" : missed.length}</h3>
+      <p>No guilt. Pick any to do today. Skipped ones aren't lost: what you didn't cover comes back in next week's plan.</p>
+      <ul>${missed.map((s) => `
+        <li>
+          <span><b>${planDayName(plan.moved[s.id] || s.date)}</b> ${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${planLength(s.minutes)})</span>
+          <span class="plan-missed-acts">
+            <button type="button" class="plan-chip is-main" onclick="planMove('${s.id}')">Do it today</button>
+            <button type="button" class="plan-chip" onclick="planSkip('${s.id}')">Skip</button>
+          </span>
+        </li>`).join("")}
+      </ul>
+      ${missed.length > 1 ? '<button type="button" class="dash-text-button" onclick="planSkipAll()">Skip all</button>' : ""}
+    </div>` : "";
 
   return `
     <section class="dash-block dash-plan" aria-labelledby="dashPlanTitle">
       <div class="dash-block-head">
         <h2 id="dashPlanTitle">Today</h2>
-        ${todays.length ? `<span class="plan-total">${length(todays.reduce((t, s) => t + s.minutes, 0))}</span>` : ""}
+        <span class="plan-total">${doneCount} of ${plan.sessions.length} done this week${left ? ` · ${planLength(left)} left today` : ""}</span>
       </div>
       ${todays.length ? `<ol class="plan-today">${todays.map(sessionHtml).join("")}</ol>`
-        : `<p class="dash-empty">Nothing planned today.${later[0] ? ` Next up ${dayName(later[0])}.` : ""}</p>`}
+        : `<p class="dash-empty">Nothing planned today.${later[0] ? ` Next up ${planDayName(later[0])}.` : ""}</p>`}
       ${onTheGo ? `<p class="plan-onthego">${escapeHtml(onTheGo.text)}</p>` : ""}
+      ${missedHtml}
       ${later.length ? `
         <h3 class="plan-later-head">Rest of the week</h3>
         <ul class="plan-later">${later.map((d) => `
-          <li><b>${dayName(d)}</b><span>${plan.sessions.filter((s) => s.date === d)
-            .map((s) => `${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${length(s.minutes)})`).join(" · ")}</span></li>`).join("")}
+          <li><b>${planDayName(d)}</b><span>${plan.sessions.filter((s) => s.date === d)
+            .map((s) => `${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${planLength(s.minutes)})`).join(" · ")}</span></li>`).join("")}
         </ul>` : ""}
+      ${plan.last ? `<p class="plan-last">Last week: ${plan.last.done} of ${plan.last.planned} sessions done.</p>` : ""}
     </section>`;
+}
+
+// Every change to the plan's ticks goes through here: saved (and synced) like the rest of the study data.
+function changePlan(fn, { rerender = true } = {}) {
+  const plan = currentPlan();
+  if (!plan) return;
+  fn(plan, planToday());
+  persist();
+  if (rerender) renderAll();
+}
+function planTick(id) { changePlan((p, today) => { if (p.done[id]) delete p.done[id]; else p.done[id] = today; }); }
+function planMove(id) { changePlan((p, today) => { p.moved[id] = today; }); }
+function planSkip(id) { changePlan((p) => { p.skipped[id] = true; }); }
+function planSkipAll() { changePlan((p, today) => window.BarebonesPlan.missedSessions(p, today).forEach((s) => { p.skipped[s.id] = true; })); }
+
+// ── The in-session bar: opened from a plan session, it rides along on the subject page with the steps as a
+// checklist and a timer. Ticking every step, or Finished, marks the session done. Kept in this tab only.
+const SESSION_KEY = "bb_plan_session";
+let sessionClock = 0;
+function activeSession() {
+  const plan = currentPlan();
+  const a = JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null");
+  const s = a && plan?.sessions.find((x) => x.id === a.id);
+  return s && !plan.done[s.id] ? { s, plan, startedAt: a.startedAt } : null;
+}
+
+(function startSessionFromLink() {
+  if (typeof location === "undefined") return; // node tests load this file without a page
+  const q = new URLSearchParams(location.search);
+  const id = q.get("session");
+  if (!id) return;
+  if (JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null")?.id !== id) {
+    sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id, startedAt: Date.now() }));
+  }
+  q.delete("session"); // a reload or a shared link shouldn't restart it
+  history.replaceState(history.state, "", `${location.pathname}${q.size ? `?${q}` : ""}${location.hash}`);
+})();
+
+function renderSessionBar() {
+  const a = activeSession();
+  let bar = document.getElementById("planSessionBar");
+  window.clearInterval(sessionClock);
+  if (!a) return bar?.remove();
+  if (!bar) {
+    bar = document.createElement("aside");
+    bar.id = "planSessionBar";
+    bar.className = "plan-bar";
+    bar.setAttribute("aria-label", "Study session");
+    bar.addEventListener("change", (e) => {
+      const i = Number(e.target.dataset.step);
+      const cur = activeSession();
+      if (!cur || Number.isNaN(i)) return;
+      const all = cur.s.steps.length;
+      changePlan((p, today) => {
+        const set = new Set(p.checked[cur.s.id] || []);
+        e.target.checked ? set.add(i) : set.delete(i);
+        p.checked[cur.s.id] = [...set].sort((x, y) => x - y);
+        if (set.size === all) p.done[cur.s.id] = today; // every step ticked: the session is done
+      }, { rerender: false });
+      if (currentPlan()?.done[cur.s.id]) finishSession(true);
+    });
+    document.body.appendChild(bar);
+  }
+  const { s, plan } = a;
+  const open = bar.classList.contains("is-open");
+  const checked = plan.checked[s.id] || [];
+  bar.innerHTML = `
+    <button type="button" class="plan-bar-pill" aria-expanded="${open}" aria-controls="planBarCard" onclick="toggleSessionBar()">
+      <span class="plan-bar-dot" aria-hidden="true"></span>
+      <span class="plan-bar-title">${escapeHtml(s.title)}</span>
+      <span class="plan-bar-time" data-plan-time></span>
+    </button>
+    <div class="plan-bar-card" id="planBarCard"${open ? "" : " hidden"}>
+      <p class="plan-bar-kicker">${escapeHtml(s.subjectTitle)} · ${planLength(s.minutes)} session</p>
+      <ol class="plan-bar-steps">${s.steps.map((x, i) => `
+        <li><label><input type="checkbox" data-step="${i}"${checked.includes(i) ? " checked" : ""} />
+          <span><b>${x.minutes}m</b> ${escapeHtml(x.text)}</span></label></li>`).join("")}
+      </ol>
+      <div class="plan-bar-actions">
+        <button type="button" class="plan-chip is-main" onclick="finishSession()">Finished</button>
+        <button type="button" class="plan-chip" onclick="leaveSession()">Stop for now</button>
+      </div>
+    </div>`;
+  const clock = bar.querySelector("[data-plan-time]");
+  const tick = () => {
+    const sec = Math.max(0, Math.floor((Date.now() - a.startedAt) / 1000));
+    clock.textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")} / ${s.minutes}:00`;
+  };
+  tick();
+  sessionClock = window.setInterval(tick, 1000);
+}
+function toggleSessionBar() {
+  const bar = document.getElementById("planSessionBar");
+  const open = bar.classList.toggle("is-open");
+  bar.querySelector(".plan-bar-pill").setAttribute("aria-expanded", open);
+  bar.querySelector(".plan-bar-card").hidden = !open;
+}
+function finishSession(alreadyDone = false) {
+  const a = activeSession() || { s: { id: JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null")?.id } };
+  sessionStorage.removeItem(SESSION_KEY);
+  if (!alreadyDone && a.s?.id) changePlan((p, today) => { p.done[a.s.id] = today; });
+  else renderAll();
+}
+function leaveSession() {
+  sessionStorage.removeItem(SESSION_KEY);
+  renderSessionBar();
 }
 
 // The Study time card: every subject on the dashboard, one subject on its own page

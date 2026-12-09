@@ -11,7 +11,10 @@ const context = { console };
 context.window = context;
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "plan-week.js"), "utf8"), context);
-const { buildWeek, blocksOf, queueFor } = context.BarebonesPlan;
+const { buildWeek, blocksOf, queueFor, progressAfter, owedAfter, statusOf, missedSessions, sessionsOn } = context.BarebonesPlan;
+// The student does every session on its day (tracking counts only ticked sessions).
+const tickAll = (plan) => { for (const s of plan.sessions) plan.done[s.id] = s.date; return plan; };
+const week = (previous, d, over = {}) => tickAll(buildWeek({ intake: intake(over), subjects, crunch, previous, today: new Date(2026, 11, d) }));
 
 // [total, minutes needed for H1..H7]: b3 is needed even at H7, b1 only from H4 up, b2 never past H1.
 const crunch = {
@@ -97,10 +100,11 @@ test("sessions are recall first, then notes, flashcards and an exam question, ad
 });
 
 test("next week carries on, and chapters come back for spaced review", () => {
-  const week1 = buildWeek({ intake: intake(), subjects, crunch, today: MONDAY });
-  const week2 = buildWeek({ intake: intake(), subjects, crunch, previous: week1, today: new Date(2026, 11, 14) });
-  const learned1 = new Set(week1.sessions.flatMap((s) => (s.kind === "learn" ? s.chapters : [])));
-  const finished = [...learned1].filter((id) => !Object.values(week1.carry).some((c) => c.chapter === id));
+  const week1 = week(null, 7);
+  const week2 = week(week1, 14);
+  const studied = progressAfter(week1).studied;
+  const finished = queueFor(subjects[0], intake(), crunch, []).filter((c) => studied[`biology:${c.id}`] >= c.minutes).map((c) => c.id);
+  assert.ok(finished.length, "week one finishes a chapter");
   for (const id of finished) {
     assert.ok(!week2.sessions.some((s) => s.kind === "learn" && s.chapters.includes(id) && !s.title.includes("continued")),
       `${id} isn't taught again from scratch`);
@@ -111,8 +115,8 @@ test("next week carries on, and chapters come back for spaced review", () => {
   const review = week2.sessions.find((s) => s.kind === "review" && s.review);
   assert.equal(review.title, "Review: Enzymes", "goal chapters all learned: the block reviews one by name");
   // Three weeks on, it comes back again.
-  const week3 = buildWeek({ intake: intake(), subjects, crunch, previous: week2, today: new Date(2026, 11, 21) });
-  const week4 = buildWeek({ intake: intake(), subjects, crunch, previous: week3, today: new Date(2026, 11, 28) });
+  const week3 = week(week2, 21);
+  const week4 = week(week3, 28);
   const first = week1.sessions.find((s) => s.kind === "learn").chapters[0];
   assert.ok(week4.sessions.some((s) => s.review === first), `${first} is reviewed again three weeks later`);
 });
@@ -142,7 +146,7 @@ test("a subject that loses out on a short week comes first the next week", () =>
   let plan = null;
   const seen = new Set();
   for (let w = 0; w < 3; w++) {
-    plan = buildWeek({ intake: short, subjects: four, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) });
+    plan = tickAll(buildWeek({ intake: short, subjects: four, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) }));
     Object.keys(plan.totals).forEach((id) => seen.add(id));
   }
   assert.deepEqual([...seen].sort(), ["a", "b", "c", "d"], "every subject gets time within two weeks");
@@ -154,7 +158,7 @@ test("a spaced review isn't repeated across the week end, or spent where it can'
   let plan = null;
   const reviews = [];
   for (let w = 0; w < 4; w++) {
-    plan = buildWeek({ intake: sunMon, subjects, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) });
+    plan = tickAll(buildWeek({ intake: sunMon, subjects, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) }));
     for (const s of plan.sessions) if (s.review) reviews.push(`${s.review}@${s.date}`);
   }
   const once = reviews.map((r) => r.split("@")[0]);
@@ -163,24 +167,56 @@ test("a spaced review isn't repeated across the week end, or spent where it can'
 
   // 25-minute blocks have no warm-up, so a review can't ride on a lesson: it waits for a block that can hold it.
   const tiny = intake({ days: { mon: 25, wed: 25, sat: 25 }, studyPeriods: { has: false, slots: [] } });
-  const w1 = buildWeek({ intake: tiny, subjects, crunch, today: MONDAY });
+  const w1 = tickAll(buildWeek({ intake: tiny, subjects, crunch, today: MONDAY }));
   const w2 = buildWeek({ intake: tiny, subjects, crunch, previous: w1, today: new Date(2026, 11, 14) });
   for (const s of w2.sessions.filter((x) => x.review)) {
     assert.ok(s.kind === "review" || /Warm-up: close the notes/.test(s.steps[0].text), `${s.date} ${s.title}: review ${s.review} isn't in its steps`);
   }
 });
 
-test("changing the planner mid-week doesn't skip the chapters the old week still had ahead", () => {
+test("changing the planner mid-week keeps what was done and re-plans the rest", () => {
   const plain = [{ id: "biology", title: "Biology", level: "higher", exam: true,
     chapters: ["c0", "c1", "c2", "c3", "c4", "c5"].map((id) => ({ id, title: id.toUpperCase() })) }];
   const bioOnly = intake({ days: { mon: 90, wed: 90, sat: 90 }, studyPeriods: { has: false, slots: [] },
     outline: { bySubject: [{ id: "biology", title: "Biology", minutes: 270 }] } });
-  const week = buildWeek({ intake: bioOnly, subjects: plain, crunch: {}, today: MONDAY });
-  const learnedMonday = week.sessions.filter((s) => s.date === "2026-12-07").flatMap((s) => s.chapters);
-  const ahead = week.sessions.filter((s) => s.date > "2026-12-07").flatMap((s) => s.chapters);
-  const again = buildWeek({ intake: { ...bioOnly, completedAt: "later" }, subjects: plain, crunch: {}, previous: week, today: new Date(2026, 11, 8) });
-  const planned = new Set(again.sessions.flatMap((s) => s.chapters));
-  for (const c of ahead.filter((c) => !learnedMonday.includes(c))) assert.ok(planned.has(c), `${c} is still planned after the rebuild`);
-  assert.ok(!again.sessions.some((s) => s.kind === "learn" && learnedMonday.includes(s.chapters[0]) && !ahead.includes(s.chapters[0])),
-    "Monday's finished chapter isn't taught again");
+  const old = buildWeek({ intake: bioOnly, subjects: plain, crunch: {}, today: MONDAY });
+  for (const s of old.sessions.filter((x) => x.date === "2026-12-07")) old.done[s.id] = s.date; // Monday done (c0, 90m)
+  const again = buildWeek({ intake: { ...bioOnly, completedAt: "later" }, subjects: plain, crunch: {}, previous: old, today: new Date(2026, 11, 8) });
+  assert.equal(again.base.studied["biology:c0"], 90);
+  assert.ok(!again.sessions.some((s) => s.chapters.includes("c0")), "c0 (90m, done Monday) isn't taught again");
+  assert.equal(again.sessions[0].chapters[0], "c1", "the rest of the old week is planned again, from c1");
+});
+
+test("a missed session's chapter stays in the queue; nothing is moved unless the student picks it", () => {
+  const w1 = buildWeek({ intake: intake(), subjects, crunch, today: MONDAY });
+  const first = w1.sessions.find((s) => s.subject === "biology" && s.kind === "learn"); // Enzymes, Monday
+  // Wednesday: Monday's sessions weren't ticked.
+  assert.equal(statusOf(w1, first, "2026-12-09"), "missed");
+  assert.equal(missedSessions(w1, "2026-12-09").length, w1.sessions.filter((s) => s.date < "2026-12-09").length);
+  // Do it today: it joins Wednesday's list and isn't missed any more.
+  w1.moved[first.id] = "2026-12-09";
+  assert.equal(statusOf(w1, first, "2026-12-09"), "today");
+  assert.ok(sessionsOn(w1, "2026-12-09").some((s) => s.id === first.id));
+  w1.done[first.id] = "2026-12-09";
+  assert.equal(statusOf(w1, first, "2026-12-09"), "done");
+  // Skip: gone from the missed list, but the chapter isn't counted as studied.
+  const other = w1.sessions.find((s) => s.date === "2026-12-07" && s.id !== first.id);
+  w1.skipped[other.id] = true;
+  assert.ok(!missedSessions(w1, "2026-12-09").some((s) => s.id === other.id));
+  assert.equal(progressAfter(w1).studied[`${other.subject}:${other.chapters[0]}`] || 0, 0);
+  // Next week: Enzymes counts (done, on Wednesday); Algebra (skipped) comes back.
+  const w2 = buildWeek({ intake: intake(), subjects, crunch, previous: w1, today: new Date(2026, 11, 14) });
+  assert.equal(w2.base.first["biology:b3"], "2026-12-09", "spacing counts from the day it was actually done");
+  assert.ok(w2.sessions.some((s) => s.subject === "maths" && s.chapters.includes("m1")), "Algebra is planned again");
+  assert.equal(JSON.stringify(w2.last), JSON.stringify({ done: 1, planned: w1.sessions.length }));
+});
+
+test("a subject that's missed is owed its time next week; one that was done isn't", () => {
+  const w1 = buildWeek({ intake: intake(), subjects, crunch, today: MONDAY });
+  for (const s of w1.sessions) if (s.subject === "biology") w1.done[s.id] = s.date;
+  const owed = owedAfter(w1);
+  assert.equal(owed.biology, undefined, `biology done: ${JSON.stringify(owed)}`);
+  assert.equal(owed.maths, 120, "maths missed: its 120 minutes are owed");
+  const w2 = buildWeek({ intake: intake(), subjects, crunch, previous: w1, today: new Date(2026, 11, 14) });
+  assert.ok(w2.totals.maths > w1.totals.maths, `maths gets more next week (${w1.totals.maths} -> ${w2.totals.maths})`);
 });

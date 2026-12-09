@@ -459,7 +459,116 @@ html:not(.bb-section-link) .page-shell .shell-section { display: none; }
   padding: 0;
   list-style: none;
 }
-.plan-session { display: grid; align-content: start; gap: 0.35rem; }
+.plan-session { position: relative; display: grid; align-content: start; gap: 0.35rem; }
+.plan-go { padding-right: 3.4rem; } /* room for the tick */
+.plan-tick {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: transparent;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
+}
+.plan-tick svg { width: 1.15rem; height: 1.15rem; }
+.plan-tick:hover { border-color: var(--accent); color: var(--accent-light); transform: none; }
+.plan-tick[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; animation: plan-ticked 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+@keyframes plan-ticked { from { transform: scale(0.7); } }
+.plan-session.is-done .plan-go { border-left-color: var(--line); background: var(--panel-2); }
+.plan-session.is-done .plan-title { color: var(--ink-2); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.plan-tag {
+  margin-left: auto;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--r-full);
+  background: var(--accent-xlight);
+  color: var(--accent-strong);
+  font-style: normal;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.plan-missed {
+  margin-top: 1.1rem;
+  padding: 1rem 1.1rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--panel-2);
+}
+.plan-missed h3 { margin: 0; font-size: 0.95rem; font-weight: 750; }
+.plan-missed p { margin: 0.25rem 0 0.75rem; color: var(--ink-2); font-size: 0.88rem; }
+.plan-missed ul { display: grid; gap: 0.55rem; margin: 0 0 0.6rem; padding: 0; list-style: none; }
+.plan-missed li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.8rem; font-size: 0.88rem; }
+.plan-missed li b { margin-right: 0.3rem; }
+.plan-missed-acts { display: flex; gap: 0.4rem; }
+.plan-chip {
+  width: auto;
+  padding: 0.35rem 0.8rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+.plan-chip:hover { border-color: var(--accent-light); transform: none; }
+.plan-chip.is-main { border-color: var(--accent); background: var(--accent); color: #fff; }
+.plan-chip.is-main:hover { background: var(--accent-strong); }
+.plan-last { margin: 1rem 0 0; color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+
+/* The in-session bar (renderSessionBar): bottom-left, clear of Bear's launcher on the right */
+.plan-bar {
+  position: fixed;
+  left: max(1rem, env(safe-area-inset-left));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 105;
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  max-width: min(24rem, calc(100vw - 7rem));
+}
+body.test-open .plan-bar { display: none; }
+.plan-bar-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: auto;
+  max-width: 100%;
+  padding: 0.55rem 0.95rem;
+  border: 1.5px solid var(--accent-light);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  box-shadow: var(--s2);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.plan-bar-pill:hover { transform: none; border-color: var(--accent); }
+.plan-bar-dot { width: 0.55rem; height: 0.55rem; flex: none; border-radius: 50%; background: var(--accent); animation: plan-live 1.8s ease-in-out infinite; }
+@keyframes plan-live { 50% { opacity: 0.35; } }
+.plan-bar-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.plan-bar-time { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.plan-bar-card {
+  order: -1; /* opens upwards, above the pill */
+  width: min(24rem, calc(100vw - 2rem));
+  padding: 1rem 1.1rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-xl);
+  background: var(--panel);
+  box-shadow: var(--s3);
+}
+.plan-bar-kicker { margin: 0 0 0.6rem; color: var(--ink-2); font-size: 0.8rem; font-weight: 650; }
+.plan-bar-steps { display: grid; gap: 0.5rem; margin: 0 0 0.9rem; padding: 0; list-style: none; font-size: 0.88rem; }
+.plan-bar-steps label { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem; align-items: start; cursor: pointer; }
+.plan-bar-steps input { width: 1.1rem; height: 1.1rem; margin: 0.1rem 0 0; accent-color: var(--accent); }
+.plan-bar-steps input:checked + span { color: var(--muted); text-decoration: line-through; }
+.plan-bar-steps b { margin-right: 0.25rem; font-variant-numeric: tabular-nums; }
+.plan-bar-actions { display: flex; gap: 0.5rem; }
+@media (prefers-reduced-motion: reduce) { .plan-bar-dot, .plan-tick[aria-pressed="true"] { animation: none; } }
 .plan-go {
   display: grid;
   gap: 0.4rem;

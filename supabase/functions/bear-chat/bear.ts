@@ -7,7 +7,12 @@ export type Block = { type: string; [key: string]: unknown };
 export type Msg = { role: "user" | "assistant"; content: string | Block[] };
 export type ModelReply = { content: Block[]; stop_reason: string; usage?: Record<string, unknown> };
 export type CallModel = (messages: Msg[], lastStep: boolean) => Promise<ModelReply>;
-export type CourseMap = { chapters: { id: string; title: string; subsections: { id: string; title: string }[] }[] };
+// minutes: Crunch study time for a full first pass (40 words a minute); level: the lowest written-paper % at which any
+// of its points is needed (lower = worth more); cram: [level, minutes] per point, lowest level first. Absent for
+// subsections with no Crunch points.
+export type CourseMap = {
+  chapters: { id: string; title: string; subsections: { id: string; title: string; minutes?: number; level?: number | null; cram?: [number, number][] }[] }[];
+};
 export type StudyData = {
   progressByOutcome?: Record<string, number>;
   learnedByOutcome?: Record<string, string[]>;
@@ -16,21 +21,41 @@ export type StudyData = {
   onboarding?: { levels?: Record<string, string> } | null;
   // planner.js answers and plan-week.js's week; only the parts Bear reads are typed
   planIntake?: { now?: Record<string, number>; goal?: Record<string, number>; outline?: { bySubject?: { id: string; title: string; minutes: number }[] } } | null;
-  studyPlan?: { from: string; to: string; sessions: { date: string; subjectTitle: string; title: string; minutes: number; kind: string; when?: string }[] } | null;
+  studyPlan?: {
+    from: string; to: string;
+    sessions: { id: string; date: string; subjectTitle: string; title: string; minutes: number; kind: string; when?: string }[];
+    done?: Record<string, string>; skipped?: Record<string, boolean>; moved?: Record<string, string>;
+    last?: { done: number; planned: number } | null;
+  } | null;
 };
 
-// The student's goals and this week's sessions, so Bear can answer "what should I do?" from the plan.
-export function planText(data: StudyData): string {
+// Today in Ireland, where the students are (the function runs on UTC).
+export const irishToday = (now = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" }).format(now);
+
+// The student's goals and this week's sessions with what's done and missed, so Bear can answer "what should I do?"
+// from the plan and ask about missed sessions (BEAR.md "Missed sessions"). Status rules as plan-week.js statusOf.
+export function planText(data: StudyData, today = irishToday()): string {
   const intake = data.planIntake, plan = data.studyPlan;
   if (!intake?.outline?.bySubject?.length) return "No study plan yet: they haven't done the planner questions.";
   const grade = (id: string, n?: number) => (n ? `${data.onboarding?.levels?.[id] === "ordinary" ? "O" : "H"}${n}` : "not sure");
   const lines = ["Goals (now, goal, minutes a week): " + intake.outline.bySubject
     .map((s) => `${s.title} ${grade(s.id, intake.now?.[s.id])} to ${grade(s.id, intake.goal?.[s.id])}, ${s.minutes}`).join("; ")];
   if (!plan?.sessions?.length) return lines.join("\n");
-  lines.push(`This week's plan, ${plan.from} to ${plan.to} (which sessions were done isn't tracked yet):`);
+  const status = (s: (typeof plan.sessions)[number]) => {
+    if (plan.done?.[s.id]) return "done";
+    if (plan.skipped?.[s.id]) return "skipped";
+    const day = plan.moved?.[s.id] || s.date;
+    return day < today ? "MISSED" : plan.moved?.[s.id] ? "catch-up today" : day === today ? "today" : "";
+  };
+  const done = plan.sessions.filter((s) => plan.done?.[s.id]).length;
+  const missed = plan.sessions.filter((s) => status(s) === "MISSED").length;
+  lines.push(`This week's plan, ${plan.from} to ${plan.to}; today is ${today}. ${done} of ${plan.sessions.length} done` +
+    `${missed ? `, ${missed} missed and not yet picked (do today or skip, on the home screen)` : ""}.` +
+    `${plan.last ? ` Last week: ${plan.last.done} of ${plan.last.planned} done.` : ""}`);
   const byDate: Record<string, string[]> = {};
   for (const s of plan.sessions) {
-    (byDate[s.date] ||= []).push(`${s.subjectTitle}: ${s.title}, ${s.minutes}m${s.when ? `, ${s.when.toLowerCase()}` : ""}`);
+    const st = status(s);
+    (byDate[s.date] ||= []).push(`${s.subjectTitle}: ${s.title}, ${s.minutes}m${s.when ? `, ${s.when.toLowerCase()}` : ""}${st ? ` [${st}]` : ""}`);
   }
   for (const [date, list] of Object.entries(byDate)) lines.push(`${date} ${new Date(`${date}T12:00:00Z`).toUTCString().slice(0, 3)}: ${list.join("; ")}`);
   return lines.join("\n");
@@ -98,7 +123,64 @@ export const TOOLS = [
       "day or jokes ('kms lol'). Never write phone numbers yourself: this card has them.",
     input_schema: { type: "object", properties: {}, additionalProperties: false },
   },
+  {
+    name: "plan_cram",
+    description: "Fit chapters or subsections into the time a student actually has (a test tomorrow, one free hour): the " +
+      "parts worth the most marks first, time kept back for recall and exam questions, and what to drop. Use it whenever " +
+      "their time is less than the full study time, instead of telling them how long it 'takes'.",
+    input_schema: {
+      type: "object",
+      properties: {
+        ids: { type: "array", items: { type: "string" }, description: "Chapter or subsection ids from the course map." },
+        minutes: { type: "integer", minimum: 10, maximum: 1440, description: "The time they have, in minutes." },
+      },
+      required: ["ids", "minutes"],
+      additionalProperties: false,
+    },
+  },
 ];
+
+// A cram plan, in code so the time adds up: the points worth the most marks (lowest "needed from", Crunch) across
+// everything asked for, until the time runs out, with about a third kept for recall and exam questions (LEARNING.md 5
+// and 35: testing beats rereading). Points come from the map's cram pairs; a map without them falls back to whole
+// subsections.
+export function planCram(map: CourseMap, ids: string[], minutes: number): string {
+  const want = new Set(ids);
+  const subs = map.chapters.flatMap((ch) => ch.subsections.filter((s) => want.has(ch.id) || want.has(s.id)));
+  if (!subs.length) return "None of those ids are in the course map. Use chapter or subsection ids from it.";
+  const points = subs.flatMap((s) => (s.cram?.length ? s.cram : s.minutes ? [[s.level ?? 100, s.minutes]] : [])
+    .map(([level, min]) => ({ s, level, min })));
+  const full = Math.round(points.reduce((t, p) => t + p.min, 0));
+  const practice = Math.max(10, Math.round(minutes / 3 / 5) * 5);
+  if (full <= minutes - practice) {
+    return `Time: ${minutes} min. All of it fits (${full} min for a full first pass), with ${minutes - full} min left for ` +
+      "recall and past exam questions. Take it in course order; no need to cut anything.";
+  }
+  let left = minutes - practice, top = 0;
+  const got = new Map<string, number>();
+  for (const p of points.sort((x, y) => x.level - y.level)) {
+    if (p.min > left) break; // in value order: stop at the first that doesn't fit, so the cut-off below holds
+    left -= p.min;
+    top = p.level;
+    got.set(p.s.id, (got.get(p.s.id) || 0) + p.min);
+  }
+  const round = (n: number) => Math.max(1, Math.round(n));
+  const byValue = [...subs].filter((s) => got.has(s.id))
+    .sort((x, y) => (x.level ?? 101) - (y.level ?? 101));
+  const total = (s: (typeof subs)[number]) => (s.cram?.length ? s.cram.reduce((t, [, m]) => t + m, 0) : s.minutes || 0);
+  const out = [
+    `Time: ${minutes} min. A full first pass would be ${full} min, so this is a cram of the points worth most marks.`,
+    byValue.length
+      ? `Learn, in this order (${round(minutes - practice - left)} min), only the points marked most important in each (Crunch):\n` +
+        byValue.map((s) => `${s.id} ${s.title}: ${round(got.get(s.id)!)} of ${round(total(s))} min`).join("\n")
+      : "Not even one point fits: spend it all on recall of what they already know.",
+    `That covers every point in these chapters needed to aim for about ${Math.round(top)}% on the paper.`,
+    `Then ${Math.round(practice + left)} min: notes closed, write out what they remember of each, check, and one past exam question on the top topic.`,
+  ];
+  const dropped = subs.filter((s) => !got.has(s.id) && total(s));
+  if (dropped.length) out.push(`Left out entirely (worth fewer marks): ${dropped.map((s) => `${s.id} ${s.title}`).join("; ")}`);
+  return out.join("\n");
+}
 
 export function formatRows(rows: Row[], skip = 0): string {
   if (!rows.length) return "Nothing found.";
@@ -120,7 +202,7 @@ export function formatRows(rows: Row[], skip = 0): string {
 export async function runTool(
   name: string,
   input: Record<string, unknown>,
-  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void },
+  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void; map?: CourseMap },
 ): Promise<string> {
   const kinds = Array.isArray(input.kinds) ? input.kinds.filter((k) => KINDS.includes(k as string)) : [];
   if (name === "search") {
@@ -135,6 +217,13 @@ export async function runTool(
     return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: false }), skip);
   }
   if (name === "get_progress") return await ctx.progress();
+  if (name === "plan_cram") {
+    const ids = Array.isArray(input.ids) ? input.ids.map(String).filter((id) => /^[\w.-]{1,120}$/.test(id)).slice(0, 40) : [];
+    const minutes = Math.round(Number(input.minutes));
+    if (!ids.length || !(minutes >= 10 && minutes <= 1440)) throw new Error("ids (course map ids) and minutes (10 to 1440) are needed");
+    if (!ctx.map) throw new Error("the course map isn't loaded");
+    return planCram(ctx.map, ids, minutes);
+  }
   if (name === "show_support_card") {
     ctx.support?.();
     return "The support card is showing in the chat (it may sit above or below your reply, so don't say where). Don't repeat its numbers.";

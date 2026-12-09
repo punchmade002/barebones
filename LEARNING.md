@@ -58,8 +58,12 @@ back in weekly and monthly reviews.
 effective; spacing and mixing feel slow and hard, and work better. Students
 judge this badly, and being told why helps more than feedback alone. [Dunlosky;
 EEF 6]
-*In barebones:* when a student wants to cram, Bear explains why spacing wins,
-then helps them schedule it.
+*In barebones:* when a student wants to cram, Bear says once why spacing wins,
+then respects their call. If they still want to, or must (a test tomorrow), he
+helps them cram well: the points worth most marks first, fitted to the time they
+have (plan_cram), recall and exam questions over rereading, sleep over an
+all-nighter, and a spaced review afterwards so it sticks. Study minutes are a
+full first pass, never a requirement. (User's decision, 2026-12-09.)
 
 **8. Memory has a small front door.** Working memory holds only a little at
 once, so new material comes in small steps with practice after each.
