@@ -23,8 +23,6 @@
     moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
     shuffle: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>',
     lunch: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
-    door: '<path d="M13 4h3a2 2 0 0 1 2 2v14M2 20h3M13 20h9M10 12v.01"/><path d="M13 4.6v16.2a1 1 0 0 1-1.2 1L5 20V5.6a2 2 0 0 1 1.5-1.9l4-1A2 2 0 0 1 13 4.6Z"/>',
-    hourglass: '<path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"/>',
   };
 
   const DAYS = [["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["sat", "Sat"], ["sun", "Sun"]];
@@ -40,15 +38,17 @@
   const SHORT = [
     { id: "commute", label: "Bus or train", hint: "Or a lift", icon: "bus" },
     { id: "lunch", label: "Lunch break", hint: "Part of it", icon: "lunch" },
-    { id: "frees", label: "Free classes", hint: "When a teacher's out", icon: "door" },
     { id: "before", label: "Before school", hint: "Early arrivals", icon: "sunrise" },
-    { id: "waiting", label: "Waiting around", hint: "Training, lifts, queues", icon: "hourglass" },
   ];
   const COMMUTE = [10, 20, 30, 45];
   const BLOCK = 45; // longest single-subject block (BEAR.md: never three hours of one thing)
   const SCHOOL_DAYS = DAYS.slice(0, 5);
   const PERIOD_LENGTHS = [35, 40, 45, 60, 80]; // 80 = a double period
-  const GRADES = [1, 2, 3, 4, 5, 6, 7, 8];
+  const MAX_PERIODS = 10;
+  // CAO points (points-calculator.js has the full scale and the rules): best six count, +25 for Higher Maths H6 or above.
+  const CAO = { higher: [100, 88, 77, 66, 56, 46, 37, 0], ordinary: [56, 46, 37, 28, 20, 12, 0, 0] };
+  const COUNTED = 6;
+  const MAX_POINTS = 625;
 
   const STEPS = [
     { id: "now", kicker: "Now", icon: "gauge" },
@@ -109,6 +109,74 @@
     for (let i = 0; i < 8; i++) if ((total += p[i]) >= 50) return i + 1;
     return 8;
   }
+
+  // % of the subject's candidates nationally who got grade g or better; null with no figures.
+  function topShare(s, g) {
+    const p = window.BB_GRADE_STATS?.subjects?.[STATS_NAME[s.id] || s.title]?.[s.level === "ordinary" ? "O" : "H"]?.p;
+    return p ? p.slice(0, g).reduce((x, y) => x + y, 0) : null;
+  }
+  const caoPoints = (s, g) => {
+    const level = s.level === "ordinary" ? "ordinary" : "higher";
+    return (CAO[level][g - 1] || 0) + (s.id === "maths" && level === "higher" && g <= 6 ? 25 : 0);
+  };
+  // CAO points for a set of grades: the best six, bonus included.
+  const pointsOf = (subjects, grades) => subjects.map((s) => (grades[s.id] ? caoPoints(s, grades[s.id]) : 0))
+    .sort((x, y) => y - x).slice(0, COUNTED).reduce((x, y) => x + y, 0);
+
+  // The least-effort goals that reach `target` points. Effort is how much rarer the goal is than where they are:
+  // ln(share of students at their grade or better / share at the goal or better), so a climb most students make is
+  // cheap and one into the top few percent is dear. now: { id: grade } with every subject filled in.
+  // Returns { goal, points, counted: ids, reached }; when the target is out of reach, every subject aims for a 1.
+  // shortcut: no figures for a subject means every grade counts as equally common (12.5% each).
+  function goalsForPoints(subjects, now, target) {
+    const share = (s, g) => Math.max(0.1, topShare(s, g) ?? g * 12.5);
+    const cost = (s, g) => (g >= now[s.id] ? 0 : Math.log(share(s, now[s.id]) / share(s, g)));
+    target = Math.max(0, Math.min(MAX_POINTS, Math.round(target)));
+    // best[k][p]: least effort with k subjects counted for at least p points (p capped at target).
+    const empty = () => Array.from({ length: COUNTED + 1 }, () => new Array(target + 1).fill(Infinity));
+    let best = empty();
+    best[0][0] = 0;
+    const steps = [];
+    for (const s of subjects) {
+      const next = empty();
+      const from = Array.from({ length: COUNTED + 1 }, () => new Array(target + 1).fill(null));
+      for (let k = 0; k <= COUNTED; k++) for (let p = 0; p <= target; p++) {
+        const c = best[k][p];
+        if (c === Infinity) continue;
+        if (c < next[k][p]) { next[k][p] = c; from[k][p] = { k, p, g: 0 }; } // not counted: stays where it is
+        if (k === COUNTED) continue;
+        for (let g = 1; g <= now[s.id]; g++) {
+          const q = Math.min(target, p + caoPoints(s, g));
+          const v = c + cost(s, g);
+          if (v < next[k + 1][q] - 1e-9) { next[k + 1][q] = v; from[k + 1][q] = { k, p, g }; }
+        }
+      }
+      steps.push(from);
+      best = next;
+    }
+    let k = -1;
+    for (let j = 0; j <= COUNTED; j++) if (best[j][target] < (k < 0 ? Infinity : best[k][target])) k = j;
+    if (k < 0) {
+      const goal = Object.fromEntries(subjects.map((s) => [s.id, 1]));
+      return { goal, points: pointsOf(subjects, goal), counted: [], reached: false };
+    }
+    const goal = {}, counted = [];
+    let p = target;
+    for (let i = subjects.length - 1; i >= 0; i--) {
+      const f = steps[i][k][p];
+      const s = subjects[i];
+      goal[s.id] = f.g || now[s.id];
+      if (f.g) counted.push(s.id);
+      k = f.k;
+      p = f.p;
+    }
+    return { goal, points: pointsOf(subjects, goal), counted, reached: true };
+  }
+
+  // Study periods are asked as how many and how long, so they're spread Mon to Fri with no start time.
+  // shortcut: the real timetable days are unknown; ask for them if sessions ever need to land on the right day.
+  const spreadPeriods = (count, minutes) => Array.from({ length: count }, (_, i) =>
+    ({ day: SCHOOL_DAYS[Math.floor((i * SCHOOL_DAYS.length) / count)][0], start: "", minutes }));
 
   // How much of a subject is still in after skips: 1 = all, 0 = left out. Subjects with no chapter list skip whole ("*").
   const keptShare = (a, s) => {
@@ -197,6 +265,9 @@
       return { anim: "read", text: "Honest beats hopeful. Most students misjudge what they know, and I can only plan for the student who's actually here." };
     }
     if (id === "goal") {
+      const plan = a.goalMode === "points" ? a.pointsPlan : null;
+      if (plan && !plan.reached) return { anim: "sad", text: `Your subjects top out at ${plan.points} points, so I've aimed every one at a 1. Try a lower target.` };
+      if (plan) return { anim: "write", text: "Your best six count. I aimed for the grades most students already reach, so each climb is as small as it can be." };
       const big = a.subjects.filter((s) => !isOut(a, s) && a.now[s.id] && a.now[s.id] - a.goal[s.id] >= 3);
       if (big.length) return { anim: "surprise", text: `${subjectsNamed(big.map((s) => s.id))}: that's a big climb. Doable. I'll put the time where the marks are.` };
       return { anim: "write", text: "Goals decide where the time goes. The bigger the gap, the more of your week a subject gets." };
@@ -216,7 +287,6 @@
       return { anim: "idle", text: "Pick the time you'll actually keep, not the one you wish you'd keep." };
     }
     if (id === "periods") {
-      if (a.studyPeriods.has && a.studyPeriods.slots.some((p) => !p.start)) return { anim: "read", text: "Put in when each one starts. Then the session's ready before you sit down." };
       if (a.studyPeriods.has === true) return { anim: "write", text: "Study periods are the closest you get to exam conditions: a desk, quiet, a clock. That's where your handwritten exam questions go." };
       if (a.studyPeriods.has === false) return { anim: "idle", text: "No study periods. Fine, we'll find that time elsewhere." };
       return { anim: "read", text: "This one matters. A study period is the best slot in most students' week." };
@@ -259,9 +329,16 @@
       goal: { ...(initial.goal || {}) },
       days: { ...(initial.days || {}) },
       bestTime: initial.bestTime || "",
-      studyPeriods: { has: initial.studyPeriods?.has ?? null, slots: (initial.studyPeriods?.slots || []).map((p) => ({ ...p })) },
+      studyPeriods: {
+        has: initial.studyPeriods?.has ?? null,
+        slots: (initial.studyPeriods?.slots || []).map((p) => ({ ...p })),
+        count: initial.studyPeriods?.count ?? initial.studyPeriods?.slots?.length ?? 0,
+        minutes: initial.studyPeriods?.minutes ?? initial.studyPeriods?.slots?.[0]?.minutes ?? 40,
+      },
+      goalMode: initial.pointsTarget ? "points" : "grades",
+      points: initial.pointsTarget || 0,
       crunch: window.CRUNCH_CHAPTERS || null,
-      short: [...(initial.short || [])],
+      short: (initial.short || []).filter((id) => SHORT.some((s) => s.id === id)),
       commuteMinutes: initial.commuteMinutes || 20,
       skipped: Object.fromEntries(Object.entries(initial.skipped || {}).filter(([id]) => subjects.some((s) => s.id === id))),
     };
