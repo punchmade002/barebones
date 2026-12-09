@@ -64,7 +64,12 @@ async function callModel(system: string, courseMapPrompt: string, messages: Msg[
     tools: TOOLS,
     tool_choice: { type: lastStep ? "none" : "auto" },
     // Tools + personality + course map are the same on every message, so they're cached together.
-    system: [{ type: "text", text: system }, { type: "text", text: courseMapPrompt, cache_control: { type: "ephemeral" } }],
+    system: [
+      { type: "text", text: system },
+      { type: "text", text: courseMapPrompt, cache_control: { type: "ephemeral" } },
+      // After the cached blocks, so the daily change doesn't re-write the cache. Bear needs it for exam countdowns.
+      { type: "text", text: `Today is ${new Date().toISOString().slice(0, 10)}.` },
+    ],
     cache_control: { type: "ephemeral" }, // and the conversation so far, for the next tool step
     messages,
   });

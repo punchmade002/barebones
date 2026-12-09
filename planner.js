@@ -28,6 +28,7 @@
   };
 
   const DAYS = [["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["sat", "Sat"], ["sun", "Sun"]];
+  const FULL_DAY = { mon: "Monday", tue: "Tuesday", wed: "Wednesday", thu: "Thursday", fri: "Friday", sat: "Saturday", sun: "Sunday" };
   const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1h 30m"], [120, "2h"], [180, "3h+"]];
   const TIMES = [
     { id: "morning", label: "Early morning", hint: "Before school", icon: "sunrise" },
@@ -479,7 +480,7 @@
       const first = p.bySubject[0];
       const line = p.warnings.length
         ? "I can work with this, but I'd be lying if I said it was enough."
-        : `${list(daysOn.map(([, l]) => l))}${time && time.id !== "any" ? `, ${time.label.toLowerCase()}` : ""}${a.studyPeriods.has ? ", plus your study periods" : ""}. I plan every session.`;
+        : `${list(daysOn.map(([d]) => FULL_DAY[d]))}${{ morning: " mornings", afternoon: " after school", evening: " evenings", night: " nights" }[a.bestTime] || ""}${a.studyPeriods.has ? ", plus your study periods" : ""}. I plan every session.`;
       const HEART = '<svg viewBox="0 0 7 6" shape-rendering="crispEdges"><path fill="#fa4c06" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h7v2h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/></svg>';
       const STAR = '<svg viewBox="0 0 5 5" shape-rendering="crispEdges"><path fill="#ffb04a" d="M2 0h1v5h-1zM0 2h5v1h-5z"/><path fill="#fff" d="M2 2h1v1h-1z"/></svg>';
 
@@ -579,7 +580,7 @@
           view.querySelector(".pr-line").textContent = "I'll have every session ready. You just turn up.";
           view.querySelector(".pr-week").outerHTML = `<section class="pr-start" aria-labelledby="prStart">
             <h3 id="prStart">Will we start now?</h3>
-            ${first ? `<p>First up: <b>${esc(first.title)}</b>, where you've the most to gain.</p>` : ""}
+            ${first ? `<p>First up: <b>${esc(first.title)}</b>${first.gap > (p.bySubject[1]?.gap ?? -1) ? ", where you've the most to gain" : ""}.</p>` : ""}
           </section>`;
           view.querySelector(".pr-actions").innerHTML = `
             <button type="button" class="pr-hold pr-go" data-pr-start><span>Start now</span>${icon("arrowRight")}</button>

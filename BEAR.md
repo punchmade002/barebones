@@ -387,7 +387,11 @@ students, so the app decides. Opening the app to studying what you promised is
   answers, and each tip becomes a plan rule. The answers and the outline
   (`shape()`: weekly minutes, 45-minute blocks, time per subject weighted by
   the gap to the goal, the rules with their LEARNING.md articles) are saved in
-  `planIntake`; `write_plan` starts from that. Bear still asks in chat for mock
+  `planIntake`; `write_plan` starts from that. Scope is per subject: "Study
+  everything" or "Skip some", which opens that subject's chapters to tap off
+  (subjects with no chapter list skip whole). After the week summary comes the
+  Promise screen (below), then "Will we start now?": Start now opens the first
+  planned subject, Later goes to the home screen. Bear still asks in chat for mock
   and coursework dates. Onboarding no longer asks for study days (step removed 2026-12-08);
   the planner owns the schedule. Older accounts may still have a `studyDays`
   field from onboarding, which the planner ignores.
