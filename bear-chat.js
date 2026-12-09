@@ -175,7 +175,7 @@
       if (act === "close") close();
       if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
-      if (act === "fresh") { gen++; items = []; save(); render(); els.input.focus(); }
+      if (act === "fresh") { gen++; items = []; queued = []; save(); render(); els.input.focus(); } // nothing old sent into it
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
       if (act === "retry") { request(); els.input.focus(); }
       const starter = e.target.closest("[data-starter]");

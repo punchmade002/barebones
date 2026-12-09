@@ -326,7 +326,7 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
   if (over > 0 && lastRead && lastRead.minutes > over) {
     lastRead.minutes -= over;
     total -= over;
-    lastRead.text = lastRead.text.replace(/for \d+ min/, `for ${lastRead.minutes} min`); // a cram step says its time
+    lastRead.text = lastRead.text.replace(/^(.*)for \d+ min/, `$1for ${lastRead.minutes} min`); // the last one: a title may say "for 30 min"
   }
   const chapters = [...new Set(keptSubs.map((s) => s.chapter.title))];
   return { title: `${chapters.length > 2 ? `${chapters.slice(0, 2).join(", ")} and more` : chapters.join(" and ")} (about ${total} min)`, steps: kept, dropped };

@@ -4447,7 +4447,8 @@ function loadExamAreas(subjectId) {
       if (subjectSection === "exam" && selectedSubjectId === subjectId) renderExamSection();
       return areas;
     })
-    .catch((error) => { console.error(error); delete examAreasLoading[subjectId]; return null; });
+    // A failure is tried again on a later look, at most once a minute (opened from file:// it always fails).
+    .catch((error) => { console.error(error); setTimeout(() => delete examAreasLoading[subjectId], 60000); return null; });
 }
 window.loadExamAreas = loadExamAreas;
 const examAreasFor = (group, src) => EXAM_AREAS[group.subject]?.[src];
