@@ -115,7 +115,7 @@ export async function runTool(
   if (name === "get_progress") return await ctx.progress();
   if (name === "show_support_card") {
     ctx.support?.();
-    return "The support card is showing under your reply. Don't repeat its numbers.";
+    return "The support card is showing in the chat (it may sit above or below your reply, so don't say where). Don't repeat its numbers.";
   }
   throw new Error(`no tool called ${name}`);
 }

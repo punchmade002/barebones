@@ -642,8 +642,11 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
    stored), the system prompt, and the `search` / `get_section` / `get_progress`
    tools (`tests/bear-chat.test.ts`). `scripts/bear-sim/chat.ts` runs the same Bear
    locally on a Claude subscription (Claude Code + the knowledge map on PGlite), for
-   testing without API credits; its header lists how it differs from live. Still to do: bans checker, `mark_answer`,
-   browser actions (`start_test`, `open`), support card, chat window.
+   testing without API credits; its header lists how it differs from live. The chat window (`bear-chat.js` / `bear-chat.css`, admins on Biology only) and
+   the fixed support card are in (2026-12-09): the card shows at once on distress words
+   (no model call, no tokens) and when Bear calls `show_support_card`. Try it locally with
+   `scripts/bear-sim/server.ts` and `?bear=sim`. Still to do: bans checker, `mark_answer`,
+   browser actions (`start_test`, `open`); re-check the card's numbers before launch.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
    per-point results, wire the exam-part Crunch tags into test items.
    Root-cause diagnosis (distractor diagnoses in `point_mcqs.py`, diagnosis in

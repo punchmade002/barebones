@@ -1,5 +1,8 @@
 /* Bear's chat window (bear-chat.js). Loaded on demand, only for people who can use Bear. Tokens from styles.css. */
 
+/* styles.css gives every button width: 100% */
+.bear-launch, .bear-starter, .bear-status button, .bear-bar .bear-mascot { width: auto; }
+
 .bear-launch {
   position: fixed;
   right: 1.25rem;
