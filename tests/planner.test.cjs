@@ -8,7 +8,7 @@ const context = { console };
 context.window = context;
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "planner.js"), "utf8"), context);
-const { shape, tipFor } = context.BarebonesPlanner;
+const { shape, tipFor, hours } = context.BarebonesPlanner;
 
 const answers = (over = {}) => ({
   subjects: [
@@ -71,4 +71,12 @@ test("Bear's tips react to answers and never use em dashes", () => {
   for (const id of ["now", "goal", "days", "time", "periods", "short", "scope", "done"]) {
     assert.ok(!tipFor(id, answers()).text.includes("—"), id);
   }
+});
+
+test("times read as hours and minutes, never decimals", () => {
+  assert.equal(hours(550), "9h 10m");
+  assert.equal(hours(390), "6h 30m");
+  assert.equal(hours(240), "4h");
+  assert.equal(hours(45), "45m");
+  assert.equal(hours(0), "0m");
 });

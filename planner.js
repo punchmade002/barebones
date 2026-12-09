@@ -28,7 +28,7 @@
   };
 
   const DAYS = [["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["sat", "Sat"], ["sun", "Sun"]];
-  const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1.5h"], [120, "2h"], [180, "3h+"]];
+  const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1h 30m"], [120, "2h"], [180, "3h+"]];
   const TIMES = [
     { id: "morning", label: "Early morning", hint: "Before school", icon: "sunrise" },
     { id: "afternoon", label: "After school", hint: "Bag down, straight in", icon: "sun" },
@@ -61,7 +61,12 @@
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const reducedMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const grade = (s, n) => (n ? `${s.level === "ordinary" ? "O" : "H"}${n}` : "?");
-  const hours = (min) => { const h = Math.round(min / 6) / 10; return `${h % 1 ? h.toFixed(1) : h}h`; };
+  // Always whole hours and minutes, e.g. "6h 30m", never "6.5h".
+  const hours = (min) => {
+    const m = Math.round(min / 5) * 5;
+    const h = Math.floor(m / 60);
+    return [h && `${h}h`, m % 60 && `${m % 60}m`].filter(Boolean).join(" ") || "0m";
+  };
   const list = (names) => names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
 
   function icon(name) {
@@ -149,6 +154,7 @@
     }
     if (id === "scope") {
       const skipped = a.subjects.filter((s) => a.exempt.includes(s.id)).map((s) => s.id);
+      if (a.skipSome && !skipped.length) return { anim: "idle", text: "Tap the ones to leave out. Everything else stays in." };
       if (skipped.length) return { anim: "sad", text: `Leaving out ${subjectsNamed(skipped)}. Your call. If it comes back, it starts with the points worth the most marks.` };
       return { anim: "read", text: "Everything goes in, most marks first. If time runs out, what's left over is what mattered least." };
     }
@@ -181,6 +187,7 @@
       commuteMinutes: initial.commuteMinutes || 20,
       exempt: (initial.exempt || []).filter((id) => subjects.some((s) => s.id === id)),
     };
+    a.skipSome = a.exempt.length > 0; // "Study everything" is the default
     const goalTouched = new Set(Object.keys(a.goal));
     // A goal they haven't set yet sits one grade above where they are (H3 if they're not sure).
     const defaultGoals = () => subjects.forEach((s) => {
@@ -273,7 +280,7 @@
       time: "For the longer sessions.",
       periods: "Timetabled classes where you just study.",
       short: "Five or ten minutes is plenty for flashcards. Pick all that apply.",
-      scope: "Everything, most marks first. Leave out any subject you don't want planned.",
+      scope: "Bear plans the points worth the most marks first.",
     };
 
     function gradeRows(kind) {
@@ -334,16 +341,19 @@
           </div></div>` : ""}`;
       }
       if (id === "scope") {
-        return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
-          const off = a.exempt.includes(s.id);
-          return `<div class="ob-level-row pl-row ${off ? "is-off" : ""}" style="--i:${i}">
-            <span class="ob-level-icon">${icon(s.id)}</span>
-            <span class="ob-level-name">${esc(s.title)}<small>${off ? "Not planned" : "Everything, most marks first"}</small></span>
-            <button type="button" class="ob-switch pl-scope ${off ? "is-ordinary" : ""}" data-scope="${s.id}" role="switch" aria-checked="${!off}" aria-label="Plan ${esc(s.title)}">
-              <span class="ob-switch-thumb"></span><span class="ob-switch-opt ob-switch-h">Plan it</span><span class="ob-switch-opt ob-switch-o">Leave out</span>
-            </button>
-          </div>`;
-        }).join("")}</div>`;
+        return `${tiles([{ id: "all", label: "Study everything", hint: "Every subject, most marks first", icon: "layers" },
+          { id: "some", label: "Skip some", hint: "Pick subjects to leave out", icon: "close" }],
+          (v) => (v === "some") === a.skipSome, "data-scopemode", "pl-tiles-2")}
+          ${a.skipSome ? `<p class="ob-meta">Tap the subjects to skip.</p>
+          <div class="ob-grid ob-grid-subjects pl-skip" role="group" aria-label="Subjects to skip">${subjects.map((s, i) => {
+            const off = a.exempt.includes(s.id);
+            return `<button type="button" class="ob-tile ob-tile-subject ${off ? "is-on" : ""}" data-scope="${s.id}" aria-pressed="${off}" style="--i:${i}">
+              <span class="ob-tile-icon">${icon(s.id)}</span>
+              <span class="ob-tile-label">${esc(s.title)}</span>
+              <span class="pl-tile-hint">${off ? "Skipping" : "In the plan"}</span>
+              <span class="ob-tick">${icon("close")}</span>
+            </button>`;
+          }).join("")}</div>` : ""}`;
       }
       return "";
     }
@@ -403,7 +413,7 @@
       const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
       if (!body) return;
       const active = document.activeElement;
-      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "scope", "per"]
+      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "scopemode", "scope", "per"]
         .map((k) => (active?.dataset?.[k] != null ? `[data-${k}="${active.dataset[k]}"]${active.dataset.v != null ? `[data-v="${active.dataset.v}"]` : ""}` : ""))
         .find(Boolean);
       body.innerHTML = bodyFor(stepId());
@@ -471,6 +481,7 @@
       else if (d.per) a.studyPeriods.perWeek = Math.min(15, Math.max(1, a.studyPeriods.perWeek + Number(d.per)));
       else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
       else if (d.commute) a.commuteMinutes = Number(d.commute);
+      else if (d.scopemode) { a.skipSome = d.scopemode === "some"; if (!a.skipSome) a.exempt = []; }
       else if (d.scope) a.exempt = a.exempt.includes(d.scope) ? a.exempt.filter((s) => s !== d.scope) : [...a.exempt, d.scope];
       else return;
       refresh();
@@ -481,5 +492,5 @@
     return { close: () => close(null) };
   }
 
-  window.BarebonesPlanner = { open, shape, tipFor };
+  window.BarebonesPlanner = { open, shape, tipFor, hours };
 })();

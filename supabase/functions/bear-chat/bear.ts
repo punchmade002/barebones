@@ -15,6 +15,7 @@ export type StudyData = {
   testHistory?: { at?: number; subjectId?: string; label?: string; percent?: number }[];
 };
 
+export const MODEL = "claude-haiku-5-5"; // the bear-sim simulator (scripts/bear-sim) uses this too
 const KINDS = ["note", "flashcard", "practice", "exam", "mcq", "exam-guide"];
 const MAX_TOOL_CHARS = 12000; // about 3k tokens per lookup: a whole chapter would be tens of thousands
 export const MAX_STEPS = 5; // model calls per student message; the last one may not use tools

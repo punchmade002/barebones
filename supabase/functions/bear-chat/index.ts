@@ -8,9 +8,8 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
 
-const MODEL = "claude-haiku-5-5";
 const MAX_MESSAGES = 20; // older turns are dropped
 const MAX_MESSAGE_CHARS = 4000;
 const env = (name: string) => Deno.env.get(name) || "";
