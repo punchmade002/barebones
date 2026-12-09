@@ -7,7 +7,7 @@
 // Like live, the browser sends the whole chat as text and nothing is kept here. Each request is a fresh Claude Code
 // session with the earlier turns written into the prompt as a transcript (live sends them as real turns).
 // No sign-in: it only listens on 127.0.0.1.
-import { dropRefused, MARK_MODEL } from "../../supabase/functions/bear-chat/bear.ts";
+import { dropRefused, MARK_MODEL, NOTE_ALLOWANCE } from "../../supabase/functions/bear-chat/bear.ts";
 import { hasMap, MAX_MESSAGE_CHARS, simTurn } from "./sim.ts";
 
 const PORT = Number(Deno.env.get("PORT") || 8788);
@@ -48,7 +48,7 @@ async function handle(req: Request) {
   const raw = Array.isArray(input.messages) ? input.messages.slice(-MAX_MESSAGES) : [];
   const ok = raw.length && raw.every((m: Msg) =>
     m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim() &&
-    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS : MAX_REPLY_CHARS)
+    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS + NOTE_ALLOWANCE : MAX_REPLY_CHARS)
   ) && raw.at(-1).role === "user";
   const kept = ok ? dropRefused(raw as Msg[]) : null; // as index.ts
   if (!subject || !kept) return reply(400, { error: "bad_input" });

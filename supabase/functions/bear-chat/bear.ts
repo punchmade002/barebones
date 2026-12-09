@@ -209,9 +209,11 @@ export const TOOLS = [
 // What the chat window draws under Bear's reply: a checklist he wrote, or a chart the browser draws from the student's
 // own data (bear-chat.js), so the numbers are never the model's. readExtra checks the tool input; the simulator reuses it.
 export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" }
-  | { type: "guide"; title: string; steps: GuideStep[] }
+  | { type: "guide"; title: string; steps: GuideStep[]; dropped?: string[] }
   | { type: "guide_review"; chapter: string; outcome: string; title: string; points: string[]; example: boolean };
 export const MAX_EXTRAS = 3; // per reply
+export const GUIDE_TAG = "[Guided study, step"; // bear-chat.js tags each message sent during a lesson with this
+export const NOTE_ALLOWANCE = 1500; // room on a student message for that tag and marking notes (bear-chat.js caps them)
 export function readExtra(name: string, input: Record<string, unknown>, map?: CourseMap): Extra | null {
   if (name === "start_guided_study") {
     if (!map) throw new Error("no course map loaded");
@@ -250,13 +252,16 @@ export type GuideStep = {
   outcome?: string; outcomes?: string[]; title: string;
 };
 export const RECALL_MIN = 3, CARDS_MIN = 4, EXAM_MIN = 10, TEST_MIN = 10, MAX_GUIDE_STEPS = 40;
-export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { title: string; steps: GuideStep[] } | string {
+export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { title: string; steps: GuideStep[]; dropped: string[] } | string {
   let subs = subsFor(map, ids);
   if (!subs.length) return "None of those ids are in the course map. Use chapter or subsection ids from it.";
-  // Studied in the order asked for: chapter by chapter as the ids name them, course order inside a chapter.
-  const rank = (id: string) => { const i = ids.findIndex((x) => x === id); return i < 0 ? Infinity : i; };
-  subs = subs.map((s, i) => ({ s, i, r: Math.min(rank(s.id), rank(s.chapter.id)) })).sort((a, b) => a.r - b.r || a.i - b.i).map((x) => x.s);
-  const fullRead = (s: Sub) => s.minutes || 10;
+  // Chapter by chapter, in the order the ids first name each chapter; course order inside a chapter (so a chapter is
+  // studied in one go and gets one exam question).
+  const rank = (id: string) => { const i = ids.indexOf(id); return i < 0 ? Infinity : i; };
+  const chRank = new Map<string, number>();
+  for (const s of subs) chRank.set(s.chapter.id, Math.min(chRank.get(s.chapter.id) ?? Infinity, rank(s.id), rank(s.chapter.id)));
+  subs = subs.map((s, i) => ({ s, i })).sort((a, b) => chRank.get(a.s.chapter.id)! - chRank.get(b.s.chapter.id)! || a.i - b.i).map((x) => x.s);
+  const fullRead = (s: Sub) => Math.max(1, Math.round(s.minutes || 10));
   // With a time limit everything counts against it: the end test, and per subsection its reading, recall and cards.
   // Points go in value order (Crunch levels, as plan_cram); a subsection's first point brings its recall and cards.
   const testMin = !minutes ? TEST_MIN : minutes >= 20 ? Math.min(TEST_MIN, Math.max(5, Math.round(minutes * 0.15))) : 0;
@@ -281,37 +286,46 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
     }
   }
   if (!subs.length) return "Not even one subsection's key points fit that time. Suggest recall of what they already know, or more time.";
-  const steps: GuideStep[] = [];
   const round = (n: number) => Math.max(1, Math.round(n));
-  subs.forEach((s, i) => {
+  // One block per subsection (and its chapter's exam question), so the step cap never cuts a subsection in half.
+  const blocks = subs.map((s, i) => {
     const base = { chapter: s.chapter.id, outcome: s.id, title: s.title };
     // The exact thing to do, since the student makes no choices (bear-chat.js shows it beside the notes, cards or question).
     const readMin = round(read?.get(s.id) ?? fullRead(s));
-    steps.push({ ...base, kind: "read", minutes: readMin, text: cram
-      ? `Read the ${s.title} notes from the top for ${readMin} min. Read each definition twice; stop when the time's up. Then press Done.`
-      : `Read the ${s.title} notes from top to bottom. Read each definition twice, it's what the exam asks for. Then press Done.` });
-    steps.push({ ...base, kind: "recall", minutes: RECALL_MIN,
-      text: `Notes closed. Type everything you remember about ${s.title} below: definitions, examples, anything. Don't look back. Send it and I'll mark it.` });
-    steps.push({ ...base, kind: "cards", minutes: CARDS_MIN,
-      text: `Go through every ${s.title} card. Say the answer before you turn it over, then mark whether you got it. Press Done after the last card.` });
+    const block: GuideStep[] = [
+      { ...base, kind: "read", minutes: readMin, text: cram
+        ? `Read the ${s.title} notes from the top for ${readMin} min. Read each definition twice; stop when the time's up. Then press Done.`
+        : `Read the ${s.title} notes from top to bottom. Read each definition twice, it's what the exam asks for. Then press Done.` },
+      { ...base, kind: "recall", minutes: RECALL_MIN,
+        text: `Notes closed. Type everything you remember about ${s.title} below: definitions, examples, anything. Don't look back. Send it and I'll mark it.` },
+      { ...base, kind: "cards", minutes: CARDS_MIN,
+        text: `Go through every ${s.title} card. Say the answer before you turn it over, then mark whether you got it. Press Done after the last card.` },
+    ];
     // A past-paper question closes each chapter, when there's time left for it.
     if (subs[i + 1]?.chapter.id !== s.chapter.id && (!minutes || left >= EXAM_MIN)) {
       left -= EXAM_MIN;
-      steps.push({ kind: "exam", chapter: s.chapter.id, title: s.chapter.title, minutes: EXAM_MIN,
-        text: `Answer the highlighted past-paper question on paper. Then open its marking scheme, mark yourself, and press Done.` });
+      block.push({ kind: "exam", chapter: s.chapter.id, title: s.chapter.title, minutes: EXAM_MIN,
+        text: "Type your answers into the spaces on the highlighted past-paper question, then press Mark it. I'll mark it against the marking scheme." });
     }
+    return { s, block };
   });
-  const chapters = [...new Set(subs.map((s) => s.chapter.title))];
-  // shortcut: long requests are cut at MAX_GUIDE_STEPS, the rest left for another session; split by chapter if it bites.
-  const kept = steps.slice(0, MAX_GUIDE_STEPS - 1);
+  const kept: GuideStep[] = [], keptSubs: typeof subs = [], dropped: string[] = [];
+  for (const { s, block } of blocks) {
+    if (!dropped.length && kept.length + block.length <= MAX_GUIDE_STEPS - 1) { kept.push(...block); keptSubs.push(s); }
+    else dropped.push(`${s.id} ${s.title}`);
+  }
   // Last, a short test on just what was studied: the score says how much of the session's goal they've got.
-  const studied = [...new Set(kept.flatMap((x) => (x.outcome ? [x.outcome] : [])))];
   if (testMin) {
-    kept.push({ kind: "test", chapter: subs[0].chapter.id, outcomes: studied, title: "End test", minutes: testMin,
+    kept.push({ kind: "test", chapter: keptSubs[0].chapter.id, outcomes: keptSubs.map((s) => s.id), title: "End test", minutes: testMin,
       text: `A ${testMin}-minute test on everything from this lesson. It starts now; answer every question.` });
   }
-  const total = kept.reduce((t, x) => t + x.minutes, 0);
-  return { title: `${chapters.length > 2 ? `${chapters.slice(0, 2).join(", ")} and more` : chapters.join(" and ")} (about ${total} min)`, steps: kept };
+  // Rounding each step can tip the total over their time: take the difference off the last reading.
+  let total = kept.reduce((t, x) => t + x.minutes, 0);
+  const over = minutes ? total - minutes : 0;
+  const lastRead = kept.findLast((x) => x.kind === "read");
+  if (over > 0 && lastRead && lastRead.minutes > over) { lastRead.minutes -= over; total -= over; }
+  const chapters = [...new Set(keptSubs.map((s) => s.chapter.title))];
+  return { title: `${chapters.length > 2 ? `${chapters.slice(0, 2).join(", ")} and more` : chapters.join(" and ")} (about ${total} min)`, steps: kept, dropped };
 }
 
 // A cram plan, in code so the time adds up: the points worth the most marks (lowest "needed from", Crunch) across
@@ -389,7 +403,7 @@ export function formatRows(rows: Row[], skip = 0): string {
 export async function runTool(
   name: string,
   input: Record<string, unknown>,
-  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void; map?: CourseMap; show?: (e: Extra) => boolean },
+  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void; map?: CourseMap; show?: (e: Extra) => boolean; guiding?: boolean },
 ): Promise<string> {
   const kinds = Array.isArray(input.kinds) ? input.kinds.filter((k) => KINDS.includes(k as string)) : [];
   if (name === "search") {
@@ -401,14 +415,18 @@ export async function runTool(
     const ref = String(input.id ?? "");
     if (!/^[\w.-]{1,120}$/.test(ref)) throw new Error("id must be an id from the course map or a result");
     const skip = Math.max(0, Math.floor(Number(input.skip) || 0));
-    return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: false }), skip);
+    // A past-paper question asked for by its id (marking what the student typed) comes whole, off-course parts too.
+    return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: /-pp-/.test(ref) }), skip);
   }
   if (name === "get_progress") return await ctx.progress();
   const extra = readExtra(name, input, ctx.map);
   if (extra) {
+    if (extra.type === "guide_review" && ctx.guiding === false) return "No guided study is running, so there's nothing to add to. Just explain what they missed.";
     if (ctx.show && !ctx.show(extra)) return `Not shown: ${MAX_EXTRAS} per reply at most.`;
     if (extra.type === "guide") {
-      return `Guided study started, shown under your reply: ${extra.title}, ${extra.steps.length} steps. The app opens each ` +
+      const cut = (extra as { dropped?: string[] }).dropped?.length
+        ? ` Too much for one lesson, so these are left for the next one: ${(extra as { dropped: string[] }).dropped.join("; ")}. Tell them.` : "";
+      return `Guided study started, shown under your reply: ${extra.title}, ${extra.steps.length} steps.${cut} The app opens each ` +
         "place and moves on when they press Done; at recall steps they write in the chat and you check it. Say one short " +
         "line to get them going; don't list the steps.\nSteps:\n" + extra.steps.map((s, i) => `${i + 1}. ${s.text} (${s.minutes} min)`).join("\n");
     }

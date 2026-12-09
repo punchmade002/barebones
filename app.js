@@ -3038,6 +3038,8 @@ function getTestPool(subject, chapters) {
   // study end test (startOutcomeTest) uses chapters cut down to the subsections studied
   const level = getCurrentUser()?.onboarding?.levels?.[subject.id] || "";
   const key = `${subject.id}|${level}|${chapters.map((c) => `${c.id}:${c.learningOutcomes.map((lo) => lo.id).join("+")}`).join(",")}`;
+  // A chapter cut down to some subsections (startOutcomeTest) keeps only their point questions; whole chapters keep all.
+  const cut = new Set(chapters.filter((c) => c.learningOutcomes.length < (subject.chapters.find((x) => x.id === c.id)?.learningOutcomes.length ?? 0)).map((c) => c.id));
   const outcomeIds = new Set(chapters.flatMap((c) => c.learningOutcomes.map((lo) => lo.id)));
   const points = window.POINT_MCQS?.[subject.id];
   if (!testPoolCache.has(key)) {
@@ -3050,7 +3052,7 @@ function getTestPool(subject, chapters) {
       authoredFor: authoredQuestionsForChapter,
       prompts: window.FLASHCARD_TEST_PROMPTS || {},
       // Point questions on these subsections only (a whole chapter keeps all of its own).
-      pointMcqs: points && Object.fromEntries(Object.entries(points).filter(([, q]) => !q.o || outcomeIds.has(q.o))),
+      pointMcqs: points && (cut.size ? Object.fromEntries(Object.entries(points).filter(([, q]) => !cut.has(q.c) || !q.o || outcomeIds.has(q.o))) : points),
     }));
   }
   return testPoolCache.get(key);
@@ -3404,10 +3406,14 @@ function closeTestDropdown(refocus) {
 // the student's saved test settings left alone. saveTestResult tells Bear the score (bb:test-saved).
 function startOutcomeTest(outcomeIds, minutes = 10) {
   const subject = SUBJECTS.find((s) => s.id === selectedSubjectId);
-  if (!subject || !window.TestBuilder) return loadTestKit().then(() => startOutcomeTest(outcomeIds, minutes));
+  if (!subject) return;
+  const again = () => startOutcomeTest(outcomeIds, minutes);
+  // The chapters are cut from the full subject data: the index alone holds a card per subsection.
+  if (!subjectPackReady(subject.id)) return requestSubjectPack(subject.id).then(again, (error) => console.error(error));
+  if (!examPackReady(subject.id)) return requestExamPack(subject.id).then(again, (error) => console.error(error));
+  if (!window.TestBuilder) return loadTestKit().then(again, (error) => console.error(error));
   if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
-    return loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch(() => { (window.POINT_MCQS ||= {})[subject.id] = {}; })
-      .then(() => startOutcomeTest(outcomeIds, minutes));
+    return loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch(() => { (window.POINT_MCQS ||= {})[subject.id] = {}; }).then(again);
   }
   const ids = new Set(outcomeIds);
   const chapters = subject.chapters.map((ch) => ({ ...ch, learningOutcomes: (ch.learningOutcomes || []).filter((lo) => ids.has(lo.id)) }))
@@ -3416,7 +3422,7 @@ function startOutcomeTest(outcomeIds, minutes = 10) {
   startTest(null, { subject, chapters, label: "Guided study: end test", minutes, mix: "flashcards", guided: true });
 }
 
-function startTest(retestItems, only) {
+function startTest(retestItems, only = retestItems ? activeTest?.only : undefined) {
   if (!getCurrentUser()) return;
   // Tests draw on the subject's notes, flashcards and questions: wait for them first.
   if (!subjectPackReady(selectedSubjectId)) {
@@ -3456,7 +3462,8 @@ function startTest(retestItems, only) {
     timeUp: false,
     confirmQuit: false,
     clock: null,
-    guided: Boolean(only?.guided || (retestItems && activeTest?.guided)),
+    only, // a guided end test's scope, kept for its retest
+    guided: Boolean(only?.guided),
   };
   els.testScreen.classList.remove("hidden");
   document.body.classList.add("test-open");
@@ -4422,6 +4429,87 @@ function isOffSpecExamGroup(group) {
   return parts.length > 0 && parts.every((part) => part.offSpec);
 }
 
+// ── Typing on the paper ──
+// scripts/exam_answer_areas.py finds the printed answer lines and boxes in each cropped question image; a text box sits
+// over each, its line height taken from the ruled lines so the writing lands on them, and the text shrinks to fit the
+// space the paper gives. Questions answered in a separate booklet (no lines printed) get a box per part under the
+// image instead. Answers stay in this browser; Bear marks them (bear-chat.js markExam, via examAnswersFor).
+const EXAM_AREAS = {}; // subject -> { imagePath: { ar, a: [{x, y, w, h, lh}] } }, or null when it has none
+const EXAM_ANSWERS_KEY = "bb_exam_answers";
+const examAnswers = (() => { try { return JSON.parse(localStorage.getItem(EXAM_ANSWERS_KEY) || "{}"); } catch { return {}; } })();
+function loadExamAreas(subjectId) {
+  if (subjectId in EXAM_AREAS) return null;
+  EXAM_AREAS[subjectId] = null;
+  return fetch(`exam-images/${subjectId}/answer-areas.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    .then((areas) => { EXAM_AREAS[subjectId] = areas; return areas; });
+}
+const examAreasFor = (group, src) => EXAM_AREAS[group.subject]?.[src];
+const examHasAreas = (group) => (group.images || []).some((src) => examAreasFor(group, src));
+
+function examTypeLayerHtml(group, src) {
+  const info = examAreasFor(group, src);
+  if (!info) return "";
+  const pct = (n) => `${(n * 100).toFixed(2)}%`;
+  return `<div class="exam-type-layer" style="--ar:${info.ar}">${info.a.map((a, k) => {
+    const key = `${src}#${k}`;
+    return `<textarea class="exam-type" data-answer="${escapeHtml(key)}" spellcheck="true" aria-label="Your answer, space ${k + 1}"
+      style="left:${pct(a.x)};top:${pct(a.y)};width:${pct(a.w)};height:${pct(a.h)};--lh:${a.lh}">${escapeHtml(examAnswers[key] || "")}</textarea>`;
+  }).join("")}</div>`;
+}
+
+// The space on the paper is the limit: smaller text until it fits (more on each printed line), then closer lines too
+// (two lines on one rule), and back up as it's deleted. Hidden boxes can't be measured, so they wait.
+function fitExamAnswer(box) {
+  if (!box.offsetParent) return;
+  const over = () => box.scrollHeight > box.clientHeight + 1;
+  let fit = 1, lfit = 1;
+  box.style.setProperty("--fit", fit);
+  box.style.setProperty("--lfit", lfit);
+  while (over() && fit > 0.7) box.style.setProperty("--fit", (fit = Math.round((fit - 0.05) * 100) / 100));
+  while (over() && lfit > 0.5) {
+    lfit = Math.round((lfit - 0.05) * 100) / 100;
+    box.style.setProperty("--lfit", lfit);
+    box.style.setProperty("--fit", (fit = Math.min(fit, lfit + 0.1)));
+  }
+}
+function saveExamAnswer(box) {
+  const key = box.dataset.answer;
+  if (box.value.trim()) examAnswers[key] = box.value; else delete examAnswers[key];
+  try { localStorage.setItem(EXAM_ANSWERS_KEY, JSON.stringify(examAnswers)); } catch { /* full: still on screen */ }
+}
+document.addEventListener("input", (e) => {
+  const box = e.target.closest?.("[data-answer]");
+  if (!box) return;
+  saveExamAnswer(box);
+  if (box.classList.contains("exam-type")) fitExamAnswer(box);
+});
+
+// No lines on the paper (Section C, answered in the booklet): a box per part, sized by its marks.
+function examOwnAnswersHtml(group) {
+  const parts = group.parts || [];
+  if (!parts.length) return "";
+  return `<div class="exam-own-answers"><p class="exam-answer-label">Your answers</p>${parts.map((part, i) => {
+    const key = `${group.id}#p${i}`;
+    return `<label class="exam-own-part"><span class="exam-own-head"><b>${escapeHtml(part.label || `Part ${i + 1}`)}</b>${part.marks ? ` · ${part.marks} mark${part.marks === 1 ? "" : "s"}` : ""}</span>
+      <textarea class="exam-own" data-answer="${escapeHtml(key)}" rows="${Math.min(10, Math.max(2, Math.round((part.marks || 6) / 3)))}" spellcheck="true">${escapeHtml(examAnswers[key] || "")}</textarea></label>`;
+  }).join("")}</div>`;
+}
+
+// What the student typed for a question, in the order printed, for Bear to mark.
+function examAnswersFor(groupId) {
+  const group = getExamQuestionsForChapter(getSelectedChapter() || {}).find((g) => g.id === groupId)
+    || SUBJECTS.find((s) => s.id === selectedSubjectId)?.chapters.flatMap((c) => getExamQuestionsForChapter(c)).find((g) => g.id === groupId);
+  if (!group) return null;
+  const byArea = examHasAreas(group);
+  const answers = byArea
+    ? (group.images || []).flatMap((src) => (examAreasFor(group, src)?.a || []).map((_, k) => examAnswers[`${src}#${k}`] || ""))
+      .map((text, k) => ({ label: `Space ${k + 1}`, text }))
+    : (group.parts || []).map((part, i) => ({ label: part.label || `Part ${i + 1}`, text: examAnswers[`${group.id}#p${i}`] || "" }));
+  const total = group.totalMarks || (group.parts || []).reduce((t, p) => t + (p.marks || 0), 0);
+  return { id: group.id, source: compactExamSource(group), total, byArea, answers };
+}
+window.examAnswersFor = examAnswersFor;
+
 // Rebuilt banks show the question exactly as printed on the paper (cropped from the PDF),
 // so students read the stem, data and figures the way they will in the exam.
 function renderExamPaperImages(group) {
@@ -4430,9 +4518,12 @@ function renderExamPaperImages(group) {
   const scale = getExamPaperScale();
   return `<div class="exam-paper">${group.images.map((src, i) => `
     <div class="exam-paper-sheet" style="--paper-scale: ${scale}%">
-      <button type="button" class="exam-paper-page" onclick="openDiagramModal('${escapeHtml(src)}')" aria-label="Enlarge page ${i + 1} of ${group.images.length}">
-        <img src="${escapeHtml(src)}" alt="${escapeHtml(`${where} as printed on the paper${group.images.length > 1 ? `, page ${i + 1} of ${group.images.length}` : ""}`)}" loading="lazy" />
-      </button>
+      <div class="exam-paper-frame"${examAreasFor(group, src) ? ` style="aspect-ratio: 1 / ${examAreasFor(group, src).ar}"` : ""}>
+        <button type="button" class="exam-paper-page" onclick="openDiagramModal('${escapeHtml(src)}')" aria-label="Enlarge page ${i + 1} of ${group.images.length}">
+          <img src="${escapeHtml(src)}" alt="${escapeHtml(`${where} as printed on the paper${group.images.length > 1 ? `, page ${i + 1} of ${group.images.length}` : ""}`)}" loading="lazy" />
+        </button>
+        ${examTypeLayerHtml(group, src)}
+      </div>
       <input type="range" class="exam-paper-size" min="${EXAM_PAPER_SCALE_MIN}" max="100" step="5" value="${scale}" oninput="setExamPaperScale(this)" aria-label="Page size" aria-valuetext="${scale}%" title="Page size" />
     </div>`).join("")}
   </div>`;
@@ -4556,9 +4647,12 @@ function renderExamSection() {
 
   const disclaimer = getExamDisclaimer(selectedSubjectId);
 
+  // The answer spaces arrive once per subject; the questions are drawn again with them.
+  loadExamAreas(selectedSubjectId)?.then((areas) => { if (areas && subjectSection === "exam") renderExamSection(); });
   els.examContainer.innerHTML = disclaimer + examGroups.map(examGroupHtml).join("") + offSpecToggle;
 
   bindExamAccordions(els.examContainer);
+  els.examContainer.querySelectorAll(".exam-type").forEach((box) => { if (box.value) fitExamAnswer(box); });
 
   typesetMath(els.examContainer);
 }
@@ -4610,7 +4704,9 @@ function examCropAnswersHtml(group, key) {
           ${part.model || part.workedSolution ? examAnswerBodyHtml(group, part, `${key}-p${pIdx}`) : ""}
         </div>`).join("")}
     </div>` : "";
-  const bar = answerBtn || schemeBtn ? `<div class="exam-answer-bar">${answerBtn}${schemeBtn}</div>` : "";
+  // Bear marks what they typed (only where Bear is on: bear-chat.js sets body.bear-on).
+  const markBtn = `<button type="button" class="button-primary exam-mark-btn" data-mark-exam="${escapeHtml(group.id)}">Mark my answers</button>`;
+  const bar = `<div class="exam-answer-bar">${markBtn}${answerBtn}${schemeBtn}</div>`;
   return `${bar}${answers}${scheme}`;
 }
 
@@ -4670,6 +4766,7 @@ function examGroupHtml(group) {
         <div class="exam-group-body" id="${escapeHtml(bodyId)}">
           ${contextBox}
           ${renderExamPaperImages(group)}
+          ${cropped && !examHasAreas(group) ? examOwnAnswersHtml(group) : ""}
           ${cropped ? examCropAnswersHtml(group, group.id) : parts + examSchemeBarHtml(group, group.id)}
           ${appliesToBlock}
         </div>

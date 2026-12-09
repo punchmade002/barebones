@@ -2504,10 +2504,43 @@ details[open] > summary::before { transform: rotate(90deg); }
   gap: 0.5rem;
 }
 
-.exam-paper-sheet .exam-paper-page {
+.exam-paper-sheet .exam-paper-frame {
   width: var(--paper-scale, 100%);
   justify-self: center;
 }
+
+/* Typing on the paper (app.js examTypeLayerHtml): a box over each printed answer space. Sizes come from the image's
+   width (container units), so the writing sits on the printed lines at any page size. */
+.exam-paper-frame { position: relative; container-type: inline-size; }
+.exam-type-layer { position: absolute; inset: 1px; pointer-events: none; }
+.exam-type {
+  --line: calc(var(--lh) * var(--ar) * 100cqw);
+  position: absolute;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0 0.6cqw;
+  border: 0;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+  color: #1d3a8f; /* pen blue on the paper, in light and dark themes alike: the paper stays white */
+  font: inherit;
+  font-size: calc(min(var(--line) * 0.55, 2cqw) * var(--fit, 1)); /* the paper's own print size */
+  line-height: calc(var(--line) * var(--lfit, 1));
+  resize: none;
+  overflow: hidden;
+  pointer-events: auto;
+  cursor: text;
+}
+.exam-type:hover { background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.exam-type:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: rgba(255, 255, 255, 0.55); }
+.exam-own-answers { display: grid; gap: 0.7rem; margin: 0.9rem 0 0.4rem; }
+.exam-own-part { display: grid; gap: 0.3rem; }
+.exam-own-head { font-size: 0.85rem; color: var(--muted); }
+.exam-own-head b { color: var(--ink); }
+.exam-own { width: 100%; box-sizing: border-box; padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: var(--r-xs); background: var(--panel); color: var(--ink); font: inherit; line-height: 1.5; resize: vertical; }
+.exam-own:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.exam-mark-btn { display: none; width: auto; }
+body.bear-on .exam-mark-btn { display: inline-flex; }
 
 .exam-paper-size {
   position: sticky;

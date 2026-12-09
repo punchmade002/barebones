@@ -10,7 +10,7 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, dropRefused, type Extra, MARK_MODEL, MAX_EXTRAS, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, dropRefused, type Extra, GUIDE_TAG, MARK_MODEL, NOTE_ALLOWANCE, MAX_EXTRAS, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
 
 const MAX_MESSAGES = 20; // older turns are dropped
 const MAX_MESSAGE_CHARS = 4000; // a student message
@@ -98,7 +98,7 @@ function readMessages(raw: unknown): Msg[] | null {
   const msgs = raw.slice(-MAX_MESSAGES);
   const ok = msgs.every((m) =>
     m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim() &&
-    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS : MAX_REPLY_CHARS)
+    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS + NOTE_ALLOWANCE : MAX_REPLY_CHARS)
   );
   if (!ok || msgs.at(-1).role !== "user") return null;
   return dropRefused(msgs.map((m) => ({ role: m.role, content: m.content })));
@@ -149,6 +149,7 @@ async function handle(req: Request): Promise<Response> {
       // shortcut: mark is the browser's word (an admin pilot); give it a per-user cap before Bear opens to students.
       (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last, input.mark === true ? MARK_MODEL : MODEL),
       (name, args) => runTool(name, args, { subject, rpc, progress, map: map.map, support: () => support = true,
+        guiding: String(messages.findLast((m) => m.role === "user")?.content ?? "").includes(GUIDE_TAG),
         show: (e) => extras.length < MAX_EXTRAS && Boolean(extras.push(e)) }),
     );
     console.log("bear-chat", subject, `steps=${result.steps}`, JSON.stringify(result.usage)); // real cost per message (BEAR.md open question)

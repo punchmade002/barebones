@@ -14,12 +14,16 @@ async function kb() {
     ["bio13-s1.0", "note", "bio13", ["bio13-s1"], 0, "Enzymes as catalysts", "Enzymes are biological catalysts."],
     ["bio13-s1.1", "note", "bio13", ["bio13-s1"], 1, "Active site", "The substrate fits the active site."],
     ["bio13-s1.k0", "flashcard", "bio13", ["bio13-s1"], 500, "Catalyst", "A substance that speeds up a reaction."],
+    ["biology-pp-2015-higher-q7.a.i", "exam", "bio13", ["bio13-s1"], 0, "2015 Higher Q7 (a)(i)", "Marking scheme: DNA and protein"],
+    ["biology-pp-2015-higher-q7.b", "exam", "bio13", ["bio13-s1"], 1, "2015 Higher Q7 (b)", "Marking scheme: salt clumps the DNA"],
+    ["biology-pp-2015-higher-q70.a", "exam", "bio13", ["bio13-s1"], 2, "Not this one", "Marking scheme: other"],
+    ["biology-pp-2015-higher-q7.c", "exam", "bio13", ["bio13-s1"], 3, "2015 Higher Q7 (c)", "Off the course now"],
   ];
   for (const [id, kind, ch, subs, ord, title, body] of rows) {
     await pg.query(
-      `insert into public.kb_chunks (id, subject, kind, chapter_id, subsection_ids, ord, title, body, hash)
-       values ($1, 'biology', $2, $3, $4, $5, $6, $7, 'h')`,
-      [id, kind, ch, subs, ord, title, body],
+      `insert into public.kb_chunks (id, subject, kind, chapter_id, subsection_ids, ord, title, body, hash, meta)
+       values ($1, 'biology', $2, $3, $4, $5, $6, $7, 'h', $8)`,
+      [id, kind, ch, subs, ord, title, body, { offSpec: id.endsWith("q7.c") }],
     );
   }
   // Named arguments, the way PostgREST calls /rpc/<fn>.
@@ -45,6 +49,10 @@ Deno.test("search and get_section return chunks with ids; get_section defaults t
   let shown = false;
   await runTool("show_support_card", {}, { ...ctx, support: () => shown = true });
   assert(shown, "the support tool raises the flag the app shows the card on");
+  // A whole exam question by its id (Bear marking typed answers): every part, and not q70's.
+  const q = await runTool("get_section", { id: "biology-pp-2015-higher-q7", kinds: ["exam"] }, ctx);
+  assert(q.includes("q7.a.i") && q.includes("q7.b]") && q.includes("q7.c]") && !q.includes("q70"), q);
+  assert(!(await runTool("get_section", { id: "bio13", kinds: ["exam"] }, ctx)).includes("q7.c]"), "a chapter leaves off-course parts out");
   let threw = false;
   await runTool("get_section", { id: "x'; drop table" }, ctx).catch(() => threw = true);
   assert(threw, "odd ids are refused before they reach SQL");
@@ -201,6 +209,24 @@ Deno.test("guided study: read, recall, cards per subsection, an exam question pe
   assertEquals(lots.steps.map((s) => s.kind), ["read", "recall", "cards", "exam", "test"]);
   assert(lots.steps[0].text.includes("top to bottom"), "nothing cut: the whole subsection");
   assert(typeof guideSteps(map, ["nope"]) === "string", "unknown ids");
+  // Interleaved ids still study a chapter in one go, with one exam question.
+  const mixed = guideSteps(map, ["c1-s1", "c2-s1", "c1-s2"]);
+  if (typeof mixed === "string") throw new Error(mixed);
+  assertEquals(mixed.steps.filter((s) => s.kind === "exam").map((s) => s.chapter), ["c1", "c2"]);
+  // A course too big for one lesson is cut at a whole subsection, and what's left is named.
+  const big = { chapters: Array.from({ length: 8 }, (_, c) => ({ id: `k${c}`, title: `K${c}`,
+    subsections: Array.from({ length: 3 }, (_, i) => ({ id: `k${c}-s${i}`, title: `S${i}`, minutes: 5 })) })) };
+  const cut = guideSteps(big, ["k0", "k1", "k2", "k3", "k4", "k5", "k6", "k7"]);
+  if (typeof cut === "string") throw new Error(cut);
+  assert(cut.steps.length <= 40 && cut.dropped.length > 0, `${cut.steps.length} steps`);
+  const lastTaught = cut.steps.at(-2)!;
+  assert(lastTaught.kind === "exam" || lastTaught.kind === "cards", `ends on a whole subsection: ${lastTaught.kind}`);
+  assertEquals(cut.steps.at(-1)!.outcomes!.length, new Set(cut.steps.filter((s) => s.kind === "read").map((s) => s.outcome)).size);
+  // Rounded step minutes never add up past their time.
+  for (const m of [17, 23, 31, 44, 59, 75]) {
+    const g2 = guideSteps(map, ["c1", "c2"], m);
+    if (typeof g2 !== "string") assert(g2.steps.reduce((t, s) => t + s.minutes, 0) <= m, `${m} min`);
+  }
   const r = readExtra("guide_review", { outcome: "c1-s2", points: ["ribosomes"], example: true }, map);
   assertEquals(r, { type: "guide_review", chapter: "c1", outcome: "c1-s2", title: "Organelles", points: ["ribosomes"], example: true });
 });

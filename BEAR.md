@@ -436,8 +436,31 @@ students, so the app decides. Opening the app to studying what you promised is
   cards learned per chapter) that bear-chat.js draws from the student's own saved data, so
   Bear never writes chart numbers. At most 3 per reply. What was shown goes back to Bear as a
   note in his earlier turn (`[Checklist shown: …]`, ticks marked), so follow-ups work.
-  Next, if wanted: highlighting a question on an exam page (crop boxes already exist), then
-  marking up a photo of the student's answer (vision, Sonnet; accuracy is the risk).
+  Next, if wanted: marking up a photo of the student's answer (vision, Sonnet; accuracy is
+  the risk).
+- **Guided study (2026-12-09).** The student says what and how long; `start_guided_study`
+  builds the lesson in code (bear.ts `guideSteps`): per subsection read, recall (Bear
+  marks), cards; a past-paper question per chapter if time allows; a short end test on just
+  what was studied. Everything fits the minutes (Crunch value order when short); too much
+  for one lesson is cut at whole subsections and Bear names what's left. bear-chat.js
+  drives the app itself (opens the notes, closes them for recall, opens the deck, picks
+  and highlights the question, starts the test) with a coach card that says exactly what
+  to do, a lesson clock and a step clock. The student only presses Done or answers.
+  `guide_review` adds a step on what they got wrong (only while a lesson runs).
+- **Sonnet marks, Haiku talks.** Requests with `mark: true` (recall answers, typed exam
+  answers) go to `claude-sonnet-5-5`; everything else stays on Haiku. About 20x the
+  per-token price, so only marking.
+- **Typing on the paper (2026-12-09).** `scripts/exam_answer_areas.py <subject>` finds the
+  printed answer lines and boxes in the cropped question images
+  (`exam-images/<subject>/answer-areas.json`: labelled rows like "Name:" or "1." split into
+  their own spaces, drawing boxes, tables and leader lines left out). The exam view puts a
+  text box over each, the text on the printed lines at the paper's print size, shrinking
+  to fit the space given. No lines on the paper (Section C) → a box per part. Answers stay
+  in localStorage (`bb_exam_answers`). **Mark my answers** (and **Mark it** on a lesson's
+  exam step) sends them to Bear on Sonnet with the question id; `get_section(<question
+  id>, ["exam"])` returns every part's scheme (kb.sql prefix match, off-course parts
+  included) and he marks part by part with the total. Run the script for each subject as
+  its exam bank is built; audit a sample with `--show`.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what

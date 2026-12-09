@@ -111,7 +111,9 @@ as $$
     and (old_course or not coalesce((c.meta->>'offSpec')::boolean, false))
     and (c.id = ref or c.chapter_id = ref or ref = any(c.subsection_ids) or ref = any(c.point_ids)
          -- chapter ids have no LIKE wildcards, and 'bio1-s%' doesn't match 'bio13-s1'
-         or exists (select 1 from unnest(c.subsection_ids) s where s like ref || '-s%'))
+         or exists (select 1 from unnest(c.subsection_ids) s where s like ref || '-s%')
+         -- a whole exam question: its parts are <question id>.a.i, .b ... (Bear marks typed answers against them)
+         or (c.kind = 'exam' and starts_with(c.id, ref || '.')))
   order by array_position(array['note', 'flashcard', 'practice', 'mcq', 'exam', 'exam-guide', 'strategy', 'app'], c.kind),
            c.ord, c.id
   offset greatest(coalesce(skip, 0), 0)

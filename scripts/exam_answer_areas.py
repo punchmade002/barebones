@@ -5,8 +5,8 @@ over each one and the student types onto the paper (bear-chat.js / app.js exam v
     python3 scripts/exam_answer_areas.py biology --show 2015/higher-q7-1.webp   # draws the areas to the scratch file
     python3 scripts/exam_answer_areas.py --self-test
 
-An area is {x, y, w, h, lh} in fractions of the image (lh: the gap between ruled lines, so typed text sits on them),
-in reading order. Only lines with blank paper around them count: table rules have text between them and graph grids
+Each image: {"ar": height / width, "a": [areas]}. An area is {x, y, w, h, lh} in fractions of the image (lh: the gap
+between ruled lines, so typed text sits on them), in reading order. Only lines with blank paper around them count: table rules have text between them and graph grids
 have lines across them, and both are left alone. Marking-scheme images (*-ms-*) are skipped.
 """
 import json
@@ -21,6 +21,7 @@ DARK = 140          # grey level below which a pixel is ink
 MIN_LINE = 0.10     # a rule is at least this share of the image width
 GAP = 4             # dashes or underscores up to this many pixels apart are one line
 BLANK = 0.004       # ink share at most this, for the paper between rules to count as empty
+LABEL = 0.3         # a row's label ("Name:", "1.", "X:") sits in the first part of the row
 
 
 def runs(row, min_len):
@@ -64,13 +65,38 @@ def blank(ink, y0, y1, x0, x1, pad=3):
     return part.size == 0 or part.mean() <= BLANK
 
 
+def row_kind(ink, y0, y1, x0, x1, w):
+    """What a ruled row holds: ("blank",), ("label", where writing starts) for "Name:", "1.", "X:" in its first part,
+    ("margin",) for a part label just left of the box ("(b)"), or ("stem",) for question text running from the margin
+    into the row (no writing goes there)."""
+    inside = ink[y0 + 3:y1 - 3, x0 + 6:x0 + int(LABEL * (x1 - x0))]
+    outside = ink[y0 + 3:y1 - 3, max(0, x0 - int(0.12 * w)):max(0, x0 - 4)]
+    has_in = inside.size and inside.mean() > BLANK
+    has_out = outside.size and outside.mean() > BLANK
+    if has_in and has_out:
+        return ("stem",)
+    if has_in:
+        return ("label", x0 + 6 + int(np.flatnonzero(inside.any(axis=0))[-1]) + 1 + 6)
+    return ("margin",) if has_out else ("blank",)
+
+
+def touches(ink, y, x0, x1):
+    """A rule whose ends run into other ink is part of a drawing (a label's leader line, a diagram), not an answer line."""
+    h, w = ink.shape
+    ends = (ink[max(0, y - 3):y + 4, max(0, x0 - 5):max(0, x0 - 1)], ink[max(0, y - 3):y + 4, min(w, x1 + 1):min(w, x1 + 5)],
+            # or something meets its last pixels from above or below
+            ink[max(0, y - 7):max(0, y - 2), x0:x0 + 4], ink[y + 3:y + 8, x0:x0 + 4],
+            ink[max(0, y - 7):max(0, y - 2), max(0, x1 - 4):x1], ink[y + 3:y + 8, max(0, x1 - 4):x1])
+    return any(e.size and e.any() for e in ends)
+
+
 def crossed(ink, y0, y1, x0, x1):
-    """Lines running down through an area (a graph grid or table), beyond the two sides of a box."""
-    part = ink[y0:y1, x0 + 6:x1 - 6]
+    """A line running down through an area (a table's cells, a graph grid), past where row labels sit; a box's two
+    sides don't count."""
+    part = ink[y0:y1, x0 + int(LABEL * (x1 - x0)):x1 - 6]
     if part.shape[0] < 8:
         return False
-    cols = part.mean(axis=0) > 0.8
-    return int(np.count_nonzero(np.diff(cols.astype(int)) == 1)) > 1
+    return bool((part.mean(axis=0) > 0.8).any())
 
 
 def areas(path):
@@ -93,15 +119,39 @@ def areas(path):
             if gap > 2 * one:
                 break
             even = len(group) < 2 or abs(gap - (ly - lines[group[-2]][0])) <= 0.35 * gap
-            if abs(a0 - x0) < 10 and abs(a1 - x1) < 10 and gap >= 0.5 * one and even and blank(ink, ly, yj, x0, x1):
+            if abs(a0 - x0) < 10 and abs(a1 - x1) < 10 and gap >= 0.5 * one and even and \
+                    blank(ink, ly, yj, x0 + int(LABEL * (x1 - x0)), x1):
                 group.append(j)
         ys = [lines[k][0] for k in group]
         if len(group) > 1:
             if crossed(ink, ys[0], ys[-1], x0, x1):
                 continue
-            gaps = np.diff(ys)
             used.update(group)
-            out.append({"x": x0, "y": ys[0], "w": x1 - x0, "h": ys[-1] - ys[0], "lh": float(np.median(gaps))})
+            # A labelled row starts an answer ("1." "2.", "Name:" "Function:"); blank rows under it carry it on; a row
+            # the question's own text runs into is skipped.
+            gap = int(np.median(np.diff(ys)))
+            margin = ink[max(0, ys[0] - gap):ys[0] - 2, max(0, x0 - int(0.12 * w)):max(0, x0 - 4)]
+            if margin.size and margin.mean() > BLANK and row_kind(ink, ys[0], ys[1], x0, x1, w)[0] == "margin":
+                # Older papers: a line per answer with its "(i)" "(ii)" in the margin, written on, not a ruled box.
+                for y in ys:
+                    out.append({"x": x0, "y": y - gap, "w": x1 - x0, "h": gap, "lh": float(gap)})
+                continue
+            cur = None
+            for a, b in zip(ys, ys[1:]):
+                kind = row_kind(ink, a, b, x0, x1, w)
+                if kind[0] == "blank" and cur:
+                    cur["h"] = b - cur["y"]
+                    continue
+                if cur:
+                    out.append(cur)
+                cur = None
+                if kind[0] == "stem":
+                    continue
+                left = kind[1] if kind[0] == "label" else x0
+                if x1 - left > 0.05 * w:
+                    cur = {"x": left, "y": a, "w": x1 - left, "h": b - a, "lh": float(b - a)}
+            if cur:
+                out.append(cur)
             continue
         # a single rule: the writing goes on it, so the paper just above it must be empty
         top = y - 2
@@ -109,6 +159,8 @@ def areas(path):
             top -= 1
         if y - top < 0.6 * one:
             continue  # text or a table cell sits on it: not an answer line
+        if touches(ink, y, x0, x1):
+            continue
         # The bottom of a drawing box: its sides rise from the rule's ends. You can't type a diagram, so it's left alone.
         # Its top, likewise, with the sides going down.
         if any(side.size and (side[:, x0:x0 + 4].all(axis=0).any() or side[:, x1 - 4:x1].all(axis=0).any())
@@ -120,7 +172,8 @@ def areas(path):
         if below.size and below.all(axis=0).any():
             continue
         used.add(i)
-        out.append({"x": x0, "y": y - one, "w": x1 - x0, "h": one, "lh": float(one)})
+        top = max(0, y - one)  # a rule near the crop's top edge gets what room there is
+        out.append({"x": x0, "y": top, "w": x1 - x0, "h": y - top, "lh": float(y - top)})
     out.sort(key=lambda a: (a["y"], a["x"]))
     return [{k: round(float(v) / (w if k in ("x", "w") else h), 4) for k, v in a.items()} for a in out]
 
@@ -150,6 +203,7 @@ def self_test():
     for x in (100, 500, 899):
         a[400:481, x] = 0
     a[700, 100:900] = 0; a[790, 100:900] = 0; a[700:791, 100] = 0; a[700:791, 899] = 0  # a drawing box: too tall to rule
+    a[540, 60:300] = 0; a[541, 60:300] = 0; a[530:552, 300] = 0                # a leader line into a drawing
     a[415:425, 150:300] = 0; a[455:465, 150:300] = 0
     p = Path("/tmp/_exam_areas_test.png")
     Image.fromarray(a).save(p)
@@ -176,10 +230,11 @@ def main(argv):
             continue
         got = areas(path)
         if got:
-            found[path.relative_to(ROOT).as_posix()] = got
+            w, h = Image.open(path).size
+            found[path.relative_to(ROOT).as_posix()] = {"ar": round(h / w, 4), "a": got}
     dest = base / "answer-areas.json"
     dest.write_text(json.dumps(found, separators=(",", ":")))
-    print(f"{subject}: {len(found)} images with answer areas, {sum(map(len, found.values()))} areas -> {dest.relative_to(ROOT)}")
+    print(f"{subject}: {len(found)} images with answer areas, {sum(len(v["a"]) for v in found.values())} areas -> {dest.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

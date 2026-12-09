@@ -100,7 +100,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=15"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=17"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -108,6 +108,7 @@
     }
     if (!launcher) return; // access was withdrawn while loading
     document.body.appendChild(launcher);
+    document.body.classList.add("bear-on"); // the exam view's "Mark my answers" shows (app.js examCropAnswersHtml)
     if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
     renderGuide(); // a guided session carries on after a reload
   }
@@ -128,6 +129,13 @@
     buddy?.destroy();
     launcher?.remove();
     launcher = panel = buddy = null;
+    // The next person on this tab doesn't get this lesson.
+    guide = null;
+    saveGuide();
+    afterTest = false;
+    queued = [];
+    document.body.classList.remove("bear-on");
+    document.body.style.removeProperty("--coach-room");
   }
 
   function build() {
@@ -346,7 +354,8 @@
       <p class="bear-guide-count">Step ${guide.at + 1} of ${guide.steps.length}</p>
       <p class="bear-guide-text">${esc(x.text)}</p>
       <div class="bear-guide-actions">
-        ${x.kind === "test" ? "" : '<button type="button" class="bear-guide-done" data-guide="done">Done</button>'}
+        ${x.kind === "exam" && x.question ? `<button type="button" class="bear-guide-done" data-guide="mark">Mark it</button>` : ""}
+        ${x.kind === "test" ? "" : `<button type="button" class="${x.kind === "exam" && x.question ? "bear-guide-link" : "bear-guide-done"}" data-guide="done" data-at="${guide.at}">Done</button>`}
         ${back && (inCoach || x.kind !== "test") ? `<button type="button" class="bear-guide-link" data-guide="go">${back}</button>` : ""}
         ${inCoach ? '<button type="button" class="bear-guide-link" data-guide="ask">Ask Bear</button>' : ""}
       </div>`;
@@ -418,7 +427,7 @@
     if (x.kind === "recall" || x.kind === "example") {
       window.closeFullNotes?.();
       open();
-      if (x.kind === "example") send(`Show me a worked example on ${x.title}.`);
+      if (x.kind === "example") send(`Show me a worked example on ${x.title}.`, guideNote(), true);
       else { els.input.placeholder = `What do you remember about ${x.title}?`; els.input.focus(); }
       return;
     }
@@ -445,6 +454,12 @@
     const group = body.closest(".exam-group") || body;
     document.querySelectorAll(".bear-picked").forEach((g) => g.classList.remove("bear-picked"));
     group.classList.add("bear-picked");
+    const x = step();
+    if (x?.kind === "exam") { // marked against this question's own scheme (markExam), and Bear is told which it is
+      x.question = body.id.slice("exam-body-".length);
+      saveGuide();
+      renderGuide(); // its Mark it button
+    }
     group.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
 
@@ -466,13 +481,15 @@
     goStep(step()); // Bear takes them to the next place, the end test included
   }
 
+  // Marking during a lesson keeps the lesson's tag, so guide_review can add steps (bear.ts GUIDE_TAG).
+  const GUIDE_TAG_NOTE = "[Guided study, step: marking the exam question]";
   // What Bear is told about where the student is, on each message they send during guided study.
   function guideNote() {
     const x = step();
     if (!x) return null;
     const where = `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: ${x.text}`;
     if (x.kind === "recall") return { note: `${where} This message is what they remember of ${x.title} (${x.outcome}) with the notes closed: check it.]`, mark: true };
-    if (x.kind === "exam") return { note: `${where} If this is their answer, mark it against the marking scheme.]`, mark: true };
+    if (x.kind === "exam") return { note: `${where} The question is ${x.question || "the first in the chapter's exam view"}.]` };
     return { note: `${where}]` };
   }
 
@@ -488,16 +505,47 @@
     renderGuide();
     afterTest = true;
     send(`I got ${percent}% on the end test.`, { note: `[Guided study finished after ${took} min. End test on ${studied.join(", ")}: ${percent}%. ` +
-      "Tell them in a few lines how much of what they set out to learn that is, what to go back over, and offer to plan the next session.]" });
+      "Tell them in a few lines how much of what they set out to learn that is, what to go back over, and offer to plan the next session.]" }, true);
   });
-  document.addEventListener("bb:test-closed", () => { if (afterTest && launcher) { afterTest = false; open(); } });
+  // "New test" closes the screen and opens another straight after: only reopen if no test is showing then.
+  document.addEventListener("bb:test-closed", () => setTimeout(() => {
+    if (afterTest && launcher && !document.body.classList.contains("test-open")) { afterTest = false; open(); }
+  }));
+
+  // Bear marks a past-paper question the student typed on (app.js examAnswersFor), on Sonnet, against its own scheme.
+  function markExam(id) {
+    const q = window.examAnswersFor?.(id);
+    if (!q || !launcher) return;
+    open();
+    const filled = q.answers.filter((a) => a.text.trim());
+    if (!filled.length) return render(false, "Type your answers into the spaces on the paper first, then press Mark it.");
+    let body = "";
+    for (const a of filled) {
+      const line = `\n${a.label}: ${a.text.trim().replace(/\s+/g, " ").slice(0, 700)}`;
+      if (body.length + line.length > MAX_CHARS - 120) break;
+      body += line;
+    }
+    send(`Mark my answers to ${q.source}.${body}`, {
+      note: `[Marking: exam question ${q.id} (${q.source}), ${q.total} marks. get_section with id "${q.id}" and kinds ["exam"] ` +
+        "gives every part's marking scheme. " + (q.byArea ? "The spaces are numbered in the order printed on the paper, part by part: match them to the parts in that order. " : "") +
+        `Give the marks for each part and the total out of ${q.total}, and say exactly what lost each mark, in the marking scheme's words.]` +
+        (guide ? ` ${GUIDE_TAG_NOTE}` : ""),
+      mark: true,
+    }, true);
+  }
+  document.addEventListener("click", (e) => {
+    const id = e.target.closest?.("[data-mark-exam]")?.dataset.markExam;
+    if (id) markExam(id);
+  });
 
   document.addEventListener("click", (e) => {
     const act = e.target.closest?.("[data-guide]")?.dataset.guide;
     if (!act || !guide) return;
     if (act === "stop") { guide = null; saveGuide(); renderGuide(); }
     if (act === "go") goStep(step());
-    if (act === "done") advance();
+    // The Done pressed must be this step's: a double-click can't skip the next one.
+    if (act === "done" && Number(e.target.closest("[data-at]")?.dataset.at) === guide.at) advance();
+    if (act === "mark" && step().question) markExam(step().question);
     if (act === "ask") open();
   });
 
@@ -588,10 +636,14 @@
   // A card already shown for this text since the student's last message (pressed Enter while Bear was answering).
   const cardFor = (text) => items.slice(items.findLastIndex((x) => x.role === "user") + 1).some((x) => x.role === "card" && x.for === text);
 
-  function send(raw, extra = guide ? guideNote() : null) {
+  // Messages the lesson sends for the student (a worked example, the end test's score, marking) wait for a pending reply.
+  let queued = [];
+  function send(raw, extra = guide ? guideNote() : null, auto = false) {
     const text = String(raw || "").trim();
     if (!text || !launcher) return;
     if (!panel) { build(); panel.hidden = true; } // the end test's score can arrive before the chat was opened on this page
+    if (busy && auto) { queued.push([text, extra]); return; }
+    if (extra?.note) extra = { ...extra, note: extra.note.slice(0, 1200) }; // within the server's allowance (bear.ts NOTE_ALLOWANCE)
     if (busy) {
       // The card can't wait for the pending answer; the text stays in the box to send after.
       if (distressed(text) && !cardFor(text)) { items.push({ role: "card", for: text }); save(); render(true); }
@@ -652,6 +704,7 @@
     if (!launcher) return; // signed out while waiting
     buddy?.answered();
     render(false, mine === gen ? error : "");
+    if (queued.length) { const [text, extra] = queued.shift(); send(text, extra, true); }
   }
 
   function endpoint() {

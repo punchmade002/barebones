@@ -354,8 +354,9 @@ body.test-open .bear-launch { display: none; }
 .bear-coach-card { flex: 1; min-width: 0; box-shadow: var(--s3, 0 12px 32px rgba(0, 0, 0, .18)); position: relative; }
 .bear-coach-card::before { content: ""; position: absolute; left: -7px; bottom: 22px; width: 12px; height: 12px; background: var(--panel); border-left: 1px solid var(--accent-light); border-bottom: 1px solid var(--accent-light); transform: rotate(45deg); }
 body.bear-guiding .bear-launch { display: none; }
-body.bear-guiding { padding-bottom: var(--coach-room, 0px); }
-body.bear-guiding #fullNotesScreen .full-notes-body { padding-bottom: var(--coach-room, 0px); }
+/* The page's scroll areas (body itself doesn't scroll) end with room to scroll their last lines clear of the coach,
+   without shrinking what's on screen beside it. */
+body.bear-guiding :is(.workbench, #fullNotesScreen .full-notes-body)::after { content: ""; display: block; height: var(--coach-room, 0px); }
 body.test-open .bear-coach { display: none; }
 .bear-picked { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
 .bear-added { align-self: flex-start; font-size: 0.85rem; }
