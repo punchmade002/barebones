@@ -44,7 +44,7 @@ const courseMap = (subject: string) => {
 
 export type Turn = { reply: string; support: boolean; extras: Extra[]; session: string | null };
 
-export async function simTurn(o: { subject: string; text: string; session?: string | null; progress?: string | null; model?: string; log?: (line: string) => void }): Promise<Turn> {
+export async function simTurn(o: { subject: string; text: string; session?: string | null; progress?: string | null; model?: string; guiding?: boolean; log?: (line: string) => void }): Promise<Turn> {
   const log = o.log || ((line: string) => console.error(line));
   Deno.mkdirSync(cwd, { recursive: true });
   const mcp = {
@@ -52,7 +52,7 @@ export async function simTurn(o: { subject: string; text: string; session?: stri
       bear: {
         command: "deno",
         args: ["run", "-A", `${ROOT}scripts/bear-sim/tools-server.ts`],
-        env: { BEAR_SUBJECT: o.subject, ...(o.progress ? { BEAR_PROGRESS: Deno.realPathSync(o.progress) } : {}) },
+        env: { BEAR_SUBJECT: o.subject, BEAR_GUIDING: o.guiding ? "1" : "0", ...(o.progress ? { BEAR_PROGRESS: Deno.realPathSync(o.progress) } : {}) },
       },
     },
   };
@@ -101,7 +101,7 @@ export async function simTurn(o: { subject: string; text: string; session?: stri
         if (block.name === "mcp__bear__show_support_card") support = true;
         try { // the tools server checks the same input and tells Bear; here it's only collected, as live does
           const e = readExtra(String(block.name).replace("mcp__bear__", ""), (block.input || {}) as Record<string, unknown>, courseMap(o.subject));
-          if (e && extras.length < MAX_EXTRAS) extras.push(e);
+          if (e && extras.length < MAX_EXTRAS && !(e.type === "guide_review" && !o.guiding)) extras.push(e); // as runTool refuses it
         } catch { /* bad input: the tools server returns the error to Bear */ }
         log(`  → ${String(block.name).replace("mcp__bear__", "")} ${JSON.stringify(block.input)}`);
       }

@@ -460,8 +460,18 @@
       saveGuide();
       renderGuide(); // its Mark it button
     }
+    pickedAt = Date.now();
     group.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
+  // The exam view is drawn again when its answer spaces arrive: put the highlight back (and the scroll, if just picked).
+  let pickedAt = 0;
+  document.addEventListener("bb:exam-rendered", () => {
+    const id = guide && step()?.kind === "exam" && step().question;
+    const group = id && document.getElementById(`exam-body-${id}`)?.closest(".exam-group");
+    if (!group) return;
+    group.classList.add("bear-picked");
+    if (Date.now() - pickedAt < 4000) group.scrollIntoView({ block: "start" });
+  });
 
   function advance() {
     if (!guide) return;
@@ -513,25 +523,38 @@
   }));
 
   // Bear marks a past-paper question the student typed on (app.js examAnswersFor), on Sonnet, against its own scheme.
-  function markExam(id) {
+  async function markExam(id) {
+    if (!launcher) return;
+    // The answer spaces and the question have to be loaded to read what was typed (Mark it can come after a reload).
+    await Promise.all([window.loadExamAreas?.(subject),
+      window.examPackReady && !window.examPackReady(subject) ? window.requestExamPack?.(subject) : null]);
     const q = window.examAnswersFor?.(id);
     if (!q || !launcher) return;
     open();
-    const filled = q.answers.filter((a) => a.text.trim());
+    const filled = q.answers.filter((a) => a.text.trim()).map((a) => ({ label: a.label, text: a.text.trim().replace(/\s+/g, " ") }));
     if (!filled.length) return render(false, "Type your answers into the spaces on the paper first, then press Mark it.");
-    let body = "";
-    for (const a of filled) {
-      const line = `\n${a.label}: ${a.text.trim().replace(/\s+/g, " ").slice(0, 700)}`;
-      if (body.length + line.length > MAX_CHARS - 120) break;
-      body += line;
-    }
+    const { texts, cut } = shareOut(filled, MAX_CHARS - 60 - `Mark my answers to ${q.source}.`.length);
+    const body = filled.map((a, i) => `\n${a.label}: ${texts[i]}`).join("");
     send(`Mark my answers to ${q.source}.${body}`, {
       note: `[Marking: exam question ${q.id} (${q.source}), ${q.total} marks. get_section with id "${q.id}" and kinds ["exam"] ` +
         "gives every part's marking scheme. " + (q.byArea ? "The spaces are numbered in the order printed on the paper, part by part: match them to the parts in that order. " : "") +
-        `Give the marks for each part and the total out of ${q.total}, and say exactly what lost each mark, in the marking scheme's words.]` +
+        `Give the marks for each part and the total out of ${q.total}, and say exactly what lost each mark, in the marking scheme's words.` +
+        (cut.length ? ` ${cut.join(", ")} ${cut.length === 1 ? "was" : "were"} too long for one message and end at "…": mark what's there, don't take marks off for the missing end, and tell them it was cut.` : "") + "]" +
         (guide ? ` ${GUIDE_TAG_NOTE}` : ""),
       mark: true,
     }, true);
+  }
+  // Every answer gets a fair share of one message: short ones whole, the long ones cut to what's left, never dropped.
+  function shareOut(answers, budget) {
+    let left = budget - answers.reduce((t, a) => t + a.label.length + 3, 0), n = answers.length;
+    const texts = [], cut = [];
+    for (const i of [...answers.keys()].sort((a, b) => answers[a].text.length - answers[b].text.length)) {
+      const share = Math.max(40, Math.floor(left / n--)), text = answers[i].text;
+      texts[i] = text.length <= share ? text : `${text.slice(0, share - 1)}…`;
+      if (texts[i] !== text) cut.push(answers[i].label);
+      left -= texts[i].length;
+    }
+    return { texts, cut };
   }
   document.addEventListener("click", (e) => {
     const id = e.target.closest?.("[data-mark-exam]")?.dataset.markExam;
@@ -544,7 +567,8 @@
     if (act === "stop") { guide = null; saveGuide(); renderGuide(); }
     if (act === "go") goStep(step());
     // The Done pressed must be this step's: a double-click can't skip the next one.
-    if (act === "done" && Number(e.target.closest("[data-at]")?.dataset.at) === guide.at) advance();
+    // The Done pressed must be this step's, and not a double-click's second click (it lands on the next step's Done).
+    if (act === "done" && e.detail <= 1 && Number(e.target.closest("[data-at]")?.dataset.at) === guide.at) advance();
     if (act === "mark" && step().question) markExam(step().question);
     if (act === "ask") open();
   });
@@ -654,8 +678,7 @@
     if (els.input.dataset.ph) els.input.placeholder = els.input.dataset.ph; // a recall step's prompt goes once it's answered
     if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
-    els.input.value = "";
-    grow();
+    if (!auto) { els.input.value = ""; grow(); } // a message sent for them leaves what they're typing alone
     request();
   }
 
@@ -704,7 +727,8 @@
     if (!launcher) return; // signed out while waiting
     buddy?.answered();
     render(false, mine === gen ? error : "");
-    if (queued.length) { const [text, extra] = queued.shift(); send(text, extra, true); }
+    // Next queued message only after a reply: after an error the student's Try again comes first.
+    if (!error && queued.length) { const [text, extra] = queued.shift(); send(text, extra, true); }
   }
 
   function endpoint() {

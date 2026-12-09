@@ -36,6 +36,7 @@ const ctx = {
   progress: () => Promise.resolve(progressText(progressPath ? JSON.parse(Deno.readTextFileSync(progressPath)) : null, map, subject)),
   // One process per reply (claude -p starts it), so this counts per reply, as index.ts does: past the cap Bear hears so.
   show: (() => { let n = 0; return () => ++n <= MAX_EXTRAS; })(),
+  guiding: Deno.env.get("BEAR_GUIDING") === "1", // set by server.ts from the last message, as index.ts works it out
 };
 
 // MCP over stdio: one JSON-RPC message per line.

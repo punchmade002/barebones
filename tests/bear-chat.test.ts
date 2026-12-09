@@ -225,7 +225,11 @@ Deno.test("guided study: read, recall, cards per subsection, an exam question pe
   // Rounded step minutes never add up past their time.
   for (const m of [17, 23, 31, 44, 59, 75]) {
     const g2 = guideSteps(map, ["c1", "c2"], m);
-    if (typeof g2 !== "string") assert(g2.steps.reduce((t, s) => t + s.minutes, 0) <= m, `${m} min`);
+    if (typeof g2 !== "string") {
+      assert(g2.steps.reduce((t, s) => t + s.minutes, 0) <= m, `${m} min`);
+      // a cram step's text says the minutes it has
+      for (const s of g2.steps) if (/for \d+ min/.test(s.text)) assert(s.text.includes(`for ${s.minutes} min`), s.text);
+    }
   }
   const r = readExtra("guide_review", { outcome: "c1-s2", points: ["ribosomes"], example: true }, map);
   assertEquals(r, { type: "guide_review", chapter: "c1", outcome: "c1-s2", title: "Organelles", points: ["ribosomes"], example: true });

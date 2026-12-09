@@ -3410,7 +3410,8 @@ function startOutcomeTest(outcomeIds, minutes = 10) {
   const again = () => startOutcomeTest(outcomeIds, minutes);
   // The chapters are cut from the full subject data: the index alone holds a card per subsection.
   if (!subjectPackReady(subject.id)) return requestSubjectPack(subject.id).then(again, (error) => console.error(error));
-  if (!examPackReady(subject.id)) return requestExamPack(subject.id).then(again, (error) => console.error(error));
+  // requestExamPack resolves even when the pack fails: go on only if it's really there, or this would try forever.
+  if (!examPackReady(subject.id)) return requestExamPack(subject.id).then(() => { if (examPackReady(subject.id)) again(); }, (error) => console.error(error));
   if (!window.TestBuilder) return loadTestKit().then(again, (error) => console.error(error));
   if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
     return loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch(() => { (window.POINT_MCQS ||= {})[subject.id] = {}; }).then(again);
@@ -3432,7 +3433,7 @@ function startTest(retestItems, only = retestItems ? activeTest?.only : undefine
   }
   // Tests draw on past-paper questions, so wait for the subject's bank first.
   if (!examPackReady(selectedSubjectId)) {
-    requestExamPack(selectedSubjectId).then(() => startTest(retestItems, only));
+    requestExamPack(selectedSubjectId).then(() => { if (examPackReady(selectedSubjectId)) startTest(retestItems, only); });
     return;
   }
   const settings = only ? { ...getTestSettings(), minutes: only.minutes, mix: only.mix } : getTestSettings();
@@ -4433,27 +4434,49 @@ function isOffSpecExamGroup(group) {
 // scripts/exam_answer_areas.py finds the printed answer lines and boxes in each cropped question image; a text box sits
 // over each, its line height taken from the ruled lines so the writing lands on them, and the text shrinks to fit the
 // space the paper gives. Questions answered in a separate booklet (no lines printed) get a box per part under the
-// image instead. Answers stay in this browser; Bear marks them (bear-chat.js markExam, via examAnswersFor).
-const EXAM_AREAS = {}; // subject -> { imagePath: { ar, a: [{x, y, w, h, lh}] } }, or null when it has none
-const EXAM_ANSWERS_KEY = "bb_exam_answers";
-const examAnswers = (() => { try { return JSON.parse(localStorage.getItem(EXAM_ANSWERS_KEY) || "{}"); } catch { return {}; } })();
+// image instead. Answers stay in this browser, per account; Bear marks them (bear-chat.js markExam, via examAnswersFor).
+const EXAM_AREAS = {}; // subject -> { imagePath: { ar, a: [{x, y, w, h, lh}] } } ({} when the subject has none)
+const examAreasLoading = {};
+// Once per subject; a network failure is forgotten so the next look tries again. When they arrive, the exam view
+// is drawn again with the spaces on.
 function loadExamAreas(subjectId) {
-  if (subjectId in EXAM_AREAS) return null;
-  EXAM_AREAS[subjectId] = null;
-  return fetch(`exam-images/${subjectId}/answer-areas.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
-    .then((areas) => { EXAM_AREAS[subjectId] = areas; return areas; });
+  return examAreasLoading[subjectId] ||= fetch(`exam-images/${subjectId}/answer-areas.json`)
+    .then((r) => (r.ok ? r.json() : r.status === 404 ? {} : Promise.reject(new Error(`answer areas: ${r.status}`))))
+    .then((areas) => {
+      EXAM_AREAS[subjectId] = areas;
+      if (subjectSection === "exam" && selectedSubjectId === subjectId) renderExamSection();
+      return areas;
+    })
+    .catch((error) => { console.error(error); delete examAreasLoading[subjectId]; return null; });
 }
+window.loadExamAreas = loadExamAreas;
 const examAreasFor = (group, src) => EXAM_AREAS[group.subject]?.[src];
-const examHasAreas = (group) => (group.images || []).some((src) => examAreasFor(group, src));
+// The spaces found on the paper are trusted only when they cover the question: on every page, and at least one for
+// every two parts. A stray one (a diagram's edge on a booklet question) would otherwise hide the per-part boxes.
+const examHasAreas = (group) => Boolean(group.images?.length) && group.images.every((src) => examAreasFor(group, src))
+  && group.images.reduce((n, src) => n + examAreasFor(group, src).a.length, 0) >= (group.parts?.length || 0) / 2;
+
+const EXAM_ANSWERS_KEY = "bb_exam_answers";
+let examAnswersCache = { user: null, data: {} };
+// Kept per account, so someone else signing in on this browser doesn't see (or get marked on) these.
+function examAnswersData() {
+  const user = state.session.currentUser || "";
+  if (examAnswersCache.user !== user) {
+    let data = {};
+    try { data = JSON.parse(localStorage.getItem(`${EXAM_ANSWERS_KEY}:${user}`) || "{}"); } catch { /* corrupt: start again */ }
+    examAnswersCache = { user, data };
+  }
+  return examAnswersCache.data;
+}
 
 function examTypeLayerHtml(group, src) {
   const info = examAreasFor(group, src);
-  if (!info) return "";
+  if (!info || !examHasAreas(group)) return "";
   const pct = (n) => `${(n * 100).toFixed(2)}%`;
   return `<div class="exam-type-layer" style="--ar:${info.ar}">${info.a.map((a, k) => {
     const key = `${src}#${k}`;
     return `<textarea class="exam-type" data-answer="${escapeHtml(key)}" spellcheck="true" aria-label="Your answer, space ${k + 1}"
-      style="left:${pct(a.x)};top:${pct(a.y)};width:${pct(a.w)};height:${pct(a.h)};--lh:${a.lh}">${escapeHtml(examAnswers[key] || "")}</textarea>`;
+      style="left:${pct(a.x)};top:${pct(a.y)};width:${pct(a.w)};height:${pct(a.h)};--lh:${a.lh}">${escapeHtml(examAnswersData()[key] || "")}</textarea>`;
   }).join("")}</div>`;
 }
 
@@ -4473,9 +4496,9 @@ function fitExamAnswer(box) {
   }
 }
 function saveExamAnswer(box) {
-  const key = box.dataset.answer;
-  if (box.value.trim()) examAnswers[key] = box.value; else delete examAnswers[key];
-  try { localStorage.setItem(EXAM_ANSWERS_KEY, JSON.stringify(examAnswers)); } catch { /* full: still on screen */ }
+  const key = box.dataset.answer, answers = examAnswersData();
+  if (box.value.trim()) answers[key] = box.value; else delete answers[key];
+  try { localStorage.setItem(`${EXAM_ANSWERS_KEY}:${examAnswersCache.user}`, JSON.stringify(answers)); } catch { /* full: still on screen */ }
 }
 document.addEventListener("input", (e) => {
   const box = e.target.closest?.("[data-answer]");
@@ -4491,7 +4514,7 @@ function examOwnAnswersHtml(group) {
   return `<div class="exam-own-answers"><p class="exam-answer-label">Your answers</p>${parts.map((part, i) => {
     const key = `${group.id}#p${i}`;
     return `<label class="exam-own-part"><span class="exam-own-head"><b>${escapeHtml(part.label || `Part ${i + 1}`)}</b>${part.marks ? ` · ${part.marks} mark${part.marks === 1 ? "" : "s"}` : ""}</span>
-      <textarea class="exam-own" data-answer="${escapeHtml(key)}" rows="${Math.min(10, Math.max(2, Math.round((part.marks || 6) / 3)))}" spellcheck="true">${escapeHtml(examAnswers[key] || "")}</textarea></label>`;
+      <textarea class="exam-own" data-answer="${escapeHtml(key)}" rows="${Math.min(10, Math.max(2, Math.round((part.marks || 6) / 3)))}" spellcheck="true">${escapeHtml(examAnswersData()[key] || "")}</textarea></label>`;
   }).join("")}</div>`;
 }
 
@@ -4500,11 +4523,12 @@ function examAnswersFor(groupId) {
   const group = getExamQuestionsForChapter(getSelectedChapter() || {}).find((g) => g.id === groupId)
     || SUBJECTS.find((s) => s.id === selectedSubjectId)?.chapters.flatMap((c) => getExamQuestionsForChapter(c)).find((g) => g.id === groupId);
   if (!group) return null;
-  const byArea = examHasAreas(group);
-  const answers = byArea
-    ? (group.images || []).flatMap((src) => (examAreasFor(group, src)?.a || []).map((_, k) => examAnswers[`${src}#${k}`] || ""))
-      .map((text, k) => ({ label: `Space ${k + 1}`, text }))
-    : (group.parts || []).map((part, i) => ({ label: part.label || `Part ${i + 1}`, text: examAnswers[`${group.id}#p${i}`] || "" }));
+  const byArea = examHasAreas(group), saved = examAnswersData();
+  // Both kinds, whichever is on screen now: answers typed before the spaces loaded (or while they couldn't) still count.
+  const spaces = (group.images || []).flatMap((src) => (examAreasFor(group, src)?.a || []).map((_, k) => saved[`${src}#${k}`] || ""))
+    .map((text, k) => ({ label: `Space ${k + 1}`, text }));
+  const parts = (group.parts || []).map((part, i) => ({ label: part.label || `Part ${i + 1}`, text: saved[`${group.id}#p${i}`] || "" }));
+  const answers = byArea ? [...spaces, ...parts.filter((a) => a.text.trim())] : [...parts, ...spaces.filter((a) => a.text.trim())];
   const total = group.totalMarks || (group.parts || []).reduce((t, p) => t + (p.marks || 0), 0);
   return { id: group.id, source: compactExamSource(group), total, byArea, answers };
 }
@@ -4648,11 +4672,12 @@ function renderExamSection() {
   const disclaimer = getExamDisclaimer(selectedSubjectId);
 
   // The answer spaces arrive once per subject; the questions are drawn again with them.
-  loadExamAreas(selectedSubjectId)?.then((areas) => { if (areas && subjectSection === "exam") renderExamSection(); });
+  if (!(selectedSubjectId in EXAM_AREAS)) loadExamAreas(selectedSubjectId);
   els.examContainer.innerHTML = disclaimer + examGroups.map(examGroupHtml).join("") + offSpecToggle;
 
   bindExamAccordions(els.examContainer);
   els.examContainer.querySelectorAll(".exam-type").forEach((box) => { if (box.value) fitExamAnswer(box); });
+  document.dispatchEvent(new CustomEvent("bb:exam-rendered")); // bear-chat.js puts back its highlighted question
 
   typesetMath(els.examContainer);
 }

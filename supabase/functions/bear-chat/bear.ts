@@ -323,7 +323,11 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
   let total = kept.reduce((t, x) => t + x.minutes, 0);
   const over = minutes ? total - minutes : 0;
   const lastRead = kept.findLast((x) => x.kind === "read");
-  if (over > 0 && lastRead && lastRead.minutes > over) { lastRead.minutes -= over; total -= over; }
+  if (over > 0 && lastRead && lastRead.minutes > over) {
+    lastRead.minutes -= over;
+    total -= over;
+    lastRead.text = lastRead.text.replace(/for \d+ min/, `for ${lastRead.minutes} min`); // a cram step says its time
+  }
   const chapters = [...new Set(keptSubs.map((s) => s.chapter.title))];
   return { title: `${chapters.length > 2 ? `${chapters.slice(0, 2).join(", ")} and more` : chapters.join(" and ")} (about ${total} min)`, steps: kept, dropped };
 }
