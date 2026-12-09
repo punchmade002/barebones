@@ -22,7 +22,7 @@
   const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"]; // Date#getDay order
   const SCHOOL = ["mon", "tue", "wed", "thu", "fri"];
   const WHEN = { morning: "Morning", afternoon: "After school", evening: "Evening", night: "Late evening", any: "" };
-  const SHORT_LABEL = { commute: "On the bus", lunch: "At lunch", frees: "In a free class", before: "Before school", waiting: "While you wait" };
+  const SHORT_LABEL = { commute: "On the bus", lunch: "At lunch", before: "Before school" };
   const DEFAULT_CHAPTER_MINUTES = 90; // subjects with no Crunch study times yet
   const DAY_MS = 864e5; // daysBetween only: it rounds, so a 23- or 25-hour day still counts as one
 
@@ -187,7 +187,7 @@
     for (const date of dates) {
       const day = DAYS[date.getDay()];
       for (const p of (intake.studyPeriods?.slots || []).filter((s) => s.day === day)) {
-        blocks.push({ date: iso(date), day, minutes: p.minutes, kind: "exam", when: `Study period, ${p.start}` });
+        blocks.push({ date: iso(date), day, minutes: p.minutes, kind: "exam", when: p.start ? `Study period, ${p.start}` : "Study period" });
       }
       const home = Math.max(0, (intake.days?.[day] || 0) - (iso(date) === startIso ? spentToday : 0));
       for (const m of blocksOf(home)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });

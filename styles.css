@@ -5852,9 +5852,6 @@ body.onboarding-open .timer-widget {
 .pl-chip:active { transform: scale(0.94); }
 .pl-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* The climb from now to the goal reads as one orange run */
-.pl-chip.is-climb { border-color: var(--accent-light); background: var(--accent-xlight); color: var(--accent-strong); }
-.pl-chip.is-now { border-style: dashed; border-color: var(--accent-3); color: var(--accent-strong); }
 .pl-chip.is-on {
   border-color: var(--accent);
   background: var(--accent);
@@ -5862,6 +5859,98 @@ body.onboarding-open .timer-widget {
   box-shadow: 0 0 0 3px var(--accent-xlight);
 }
 
+.pl-chip:disabled { opacity: 0.4; cursor: default; transform: none; }
+
+/* Grade sliders: H8 on the left to H1 on the right. --v is the grade's place on the track, --n where they are now;
+   the track fills light up to now and solid orange for the climb. --thumb is the thumb, which the fill has to allow for. */
+.pl-grade { grid-template-columns: auto minmax(6.5rem, 9rem) 1fr auto; }
+.pl-slide {
+  --thumb: 22px;
+  --at: calc(var(--thumb) / 2 + var(--v) * (100% - var(--thumb)));
+  --now: calc(var(--thumb) / 2 + var(--n) * (100% - var(--thumb)));
+  display: grid;
+  grid-template-columns: 1fr 5.2rem;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 0;
+}
+.pl-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.pl-range:active { cursor: grabbing; }
+.pl-range:focus { outline: none; }
+.pl-range::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: var(--r-full);
+  background: linear-gradient(to right, var(--accent) 0 var(--at), var(--panel-3) var(--at));
+}
+.pl-range::-moz-range-track {
+  height: 8px;
+  border-radius: var(--r-full);
+  background: linear-gradient(to right, var(--accent) 0 var(--at), var(--panel-3) var(--at));
+}
+.has-now .pl-range::-webkit-slider-runnable-track {
+  background:
+    linear-gradient(to right, transparent calc(var(--now) - 1.5px), var(--accent-strong) calc(var(--now) - 1.5px) calc(var(--now) + 1.5px), transparent calc(var(--now) + 1.5px)),
+    linear-gradient(to right, var(--accent-xlight) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
+}
+.has-now .pl-range::-moz-range-track {
+  background:
+    linear-gradient(to right, transparent calc(var(--now) - 1.5px), var(--accent-strong) calc(var(--now) - 1.5px) calc(var(--now) + 1.5px), transparent calc(var(--now) + 1.5px)),
+    linear-gradient(to right, var(--accent-xlight) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
+}
+.pl-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: calc((8px - var(--thumb)) / 2);
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  background: var(--panel);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  transition: transform 0.15s var(--ease);
+}
+.pl-range::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--thumb);
+  height: var(--thumb);
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  background: var(--panel);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+}
+.pl-range:active::-webkit-slider-thumb { transform: scale(1.12); }
+.pl-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px var(--accent); }
+.pl-range:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px var(--accent); }
+/* Not sure: the thumb waits at the national median, hollow, with no fill */
+.is-unsure .pl-range::-webkit-slider-runnable-track { background: var(--panel-3); }
+.is-unsure .pl-range::-moz-range-track { background: var(--panel-3); }
+.is-unsure .pl-range::-webkit-slider-thumb { border-style: dashed; border-color: var(--accent-3); }
+.is-unsure .pl-range::-moz-range-thumb { border-style: dashed; border-color: var(--accent-3); }
+
+.pl-grade-out { display: grid; justify-items: end; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.pl-grade-out b { color: var(--ink); font-size: 1.05rem; font-weight: 750; letter-spacing: -0.01em; }
+.pl-grade-out small { color: var(--muted); font-size: 0.72rem; font-weight: 600; white-space: nowrap; }
+.is-unsure .pl-grade-out b { color: var(--muted); }
+
+/* Goals: by grade or by a points target */
+.pl-mode { justify-content: flex-start; margin-bottom: 0.7rem; }
+.pl-points { margin-bottom: 0.6rem; }
+.pl-points-in { width: 6.5rem; height: 40px; font-size: 1.15rem; text-align: center; font-variant-numeric: tabular-nums; }
+.pl-route { grid-template-columns: auto 1fr auto; }
+.pl-points-out .pl-add { margin-top: 0.4rem; }
+.pl-step { width: 36px; height: 36px; font-size: 1.1rem; line-height: 1; }
 .pl-day { grid-template-columns: 3.2rem 1fr; }
 .pl-chip.is-on.is-zero { border-color: var(--line); background: var(--panel-3); color: var(--muted); box-shadow: none; }
 .pl-day-name { font-weight: 700; letter-spacing: -0.01em; }
@@ -5904,23 +5993,8 @@ body.onboarding-open .timer-widget {
   text-align: right;
 }
 
-/* Study periods: one card per period, with its day, start time and length */
+/* Study periods: how many and how long */
 .pl-periods { display: grid; gap: 0.5rem; }
-.pl-period {
-  display: grid;
-  gap: 0.45rem;
-  padding: 0.7rem 0.85rem 0.8rem;
-  border: 1.5px solid var(--line);
-  border-radius: var(--r-md);
-  background: var(--panel);
-  animation: ob-slide-row 0.4s var(--ease) both;
-  animation-delay: calc(var(--i) * 0.05s);
-}
-.pl-period-top { display: flex; align-items: center; justify-content: space-between; }
-.pl-period-top b { font-size: 0.9rem; }
-.pl-period-line { display: grid; grid-template-columns: 5rem 1fr; align-items: center; gap: 0.6rem; }
-.pl-period-line > span { color: var(--muted); font-size: 0.82rem; font-weight: 600; }
-.pl-period-line .pl-chips { justify-content: flex-start; }
 .pl-time {
   justify-self: start;
   width: auto;
@@ -5934,21 +6008,6 @@ body.onboarding-open .timer-widget {
   font-weight: 650;
 }
 .pl-time:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
-.pl-time:invalid { border-color: var(--accent-light); background: var(--accent-xxlight); }
-.pl-remove {
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  padding: 0;
-  border: 0;
-  border-radius: var(--r-full);
-  background: none;
-  color: var(--muted);
-  cursor: pointer;
-}
-.pl-remove:hover { background: var(--panel-2); color: var(--ink); }
-.pl-remove .ob-icon { width: 16px; height: 16px; }
 .pl-add {
   justify-self: start;
   width: auto;
@@ -6139,8 +6198,9 @@ body.onboarding-open .timer-widget {
   .pl-row { grid-template-columns: auto 1fr; }
   .pl-row .pl-chips { grid-column: 1 / -1; justify-content: flex-start; }
   .pl-day { grid-template-columns: 1fr; }
-  .pl-chips-grades { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; }
-  .pl-chips-grades .pl-chip-wide { grid-column: 1 / -1; }
+  .pl-grade { grid-template-columns: auto 1fr auto; }
+  .pl-grade .pl-unsure { grid-row: 1; grid-column: 3; }
+  .pl-slide { grid-column: 1 / -1; }
   .pl-day .pl-chips { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 100%; }
   .pl-chip { min-width: 0; padding: 0 0.2rem; }
   .pl-stats { grid-template-columns: 1fr 1fr 1fr; }

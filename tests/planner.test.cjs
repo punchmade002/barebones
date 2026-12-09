@@ -9,7 +9,7 @@ context.window = context;
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "grade-stats.js"), "utf8"), context);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "..", "planner.js"), "utf8"), context);
-const { shape, tipFor, hours, weeksToJune, medianGrade } = context.BarebonesPlanner;
+const { shape, tipFor, hours, weeksToJune, medianGrade, goalsForPoints, pointsOf, spreadPeriods } = context.BarebonesPlanner;
 
 const answers = (over = {}) => ({
   subjects: [
@@ -101,7 +101,7 @@ test("rules follow the answers", () => {
 test("Bear's tips react to answers and never use em dashes", () => {
   assert.match(tipFor("days", answers({ days: { sat: 180 } })).text, /Two long days/);
   assert.match(tipFor("goal", answers()).text, /^Biology: that's a big climb/);
-  assert.match(tipFor("periods", answers({ studyPeriods: { has: true, slots: [{ day: "mon", start: "", minutes: 40 }] } })).text, /when each one starts/);
+  assert.match(tipFor("periods", answers({ studyPeriods: { has: true, slots: [{ day: "mon", start: "", minutes: 40 }] } })).text, /exam conditions/);
   for (const id of ["now", "goal", "days", "time", "periods", "short", "scope", "done"]) {
     assert.ok(!tipFor(id, answers()).text.includes("—"), id);
   }
@@ -135,4 +135,68 @@ test("times read as hours and minutes, never decimals", () => {
   assert.equal(hours(240), "4h");
   assert.equal(hours(45), "45m");
   assert.equal(hours(0), "0m");
+});
+
+test("CAO points: best six, with the Higher Maths bonus from H6 up", () => {
+  const subs = ["a", "b", "c", "d", "e", "f", "g"].map((id) => ({ id, level: "higher" }));
+  assert.equal(pointsOf(subs, { a: 1, b: 1, c: 1, d: 1, e: 1, f: 1, g: 8 }), 600);
+  assert.equal(pointsOf(subs, { a: 3, b: 3, c: 3, d: 3, e: 3, f: 3, g: 1 }), 100 + 5 * 77);
+  assert.equal(pointsOf([{ id: "maths", level: "higher" }], { maths: 6 }), 46 + 25);
+  assert.equal(pointsOf([{ id: "maths", level: "higher" }], { maths: 7 }), 37);
+  assert.equal(pointsOf([{ id: "maths", level: "ordinary" }], { maths: 1 }), 56);
+});
+
+// Every combination of goals at or above where they are now, cheapest first, as a check on the solver.
+const STATS = context.BB_GRADE_STATS.subjects;
+const share = (s, g) => Math.max(0.1, STATS[s.stat][s.level === "ordinary" ? "O" : "H"].p.slice(0, g).reduce((x, y) => x + y, 0));
+const effort = (subs, now, goal) => subs.reduce((t, s) => t + Math.log(share(s, now[s.id]) / share(s, goal[s.id])), 0);
+function cheapest(subs, now, target) {
+  let best = Infinity;
+  const goal = {};
+  (function walk(i) {
+    if (i === subs.length) {
+      if (pointsOf(subs, goal) >= target) best = Math.min(best, effort(subs, now, goal));
+      return;
+    }
+    for (let g = 1; g <= now[subs[i].id]; g++) { goal[subs[i].id] = g; walk(i + 1); }
+  })(0);
+  return best;
+}
+
+test("a points target gets the least-effort goals, judged by how many students reach each grade", () => {
+  const subs = [
+    { id: "english", title: "English", level: "higher" }, { id: "irish", title: "Irish", level: "ordinary" },
+    { id: "maths", title: "Mathematics", level: "higher" }, { id: "biology", title: "Biology", level: "higher" },
+    { id: "art", title: "Art", level: "higher" }, { id: "history", title: "History", level: "higher" },
+    { id: "business", title: "Business", level: "higher" },
+  ].map((s) => ({ ...s, stat: s.title }));
+  const now = { english: 5, irish: 4, maths: 6, biology: 5, art: 5, history: 6, business: 5 };
+  for (const target of [300, 380, 450, 520]) {
+    const r = goalsForPoints(subs, now, target);
+    assert.ok(r.reached, `${target} is reachable`);
+    assert.ok(r.points >= target, `${target}: got ${r.points}`);
+    assert.ok(subs.every((s) => r.goal[s.id] >= 1 && r.goal[s.id] <= now[s.id]), "never below where they are");
+    assert.ok(r.counted.length <= 6);
+    assert.ok(Math.abs(effort(subs, now, r.goal) - cheapest(subs, now, target)) < 1e-9, `${target} is the cheapest route`);
+  }
+  // Already there: nothing has to move.
+  const easy = goalsForPoints(subs, now, 200);
+  assert.deepEqual({ ...easy.goal }, now);
+});
+
+test("a points target out of reach aims every subject at a 1 and says so", () => {
+  const subs = [{ id: "irish", title: "Irish", level: "ordinary" }, { id: "biology", title: "Biology", level: "higher" }];
+  const r = goalsForPoints(subs, { irish: 4, biology: 5 }, 400);
+  assert.equal(r.reached, false);
+  assert.deepEqual({ ...r.goal }, { irish: 1, biology: 1 });
+  assert.equal(r.points, 156);
+  assert.match(tipFor("goal", { ...answers(), goalMode: "points", pointsPlan: r }).text, /top out at 156 points/);
+});
+
+test("study periods are asked as a count and a length, then spread across the school week", () => {
+  assert.deepEqual([...spreadPeriods(3, 40).map((p) => p.day)], ["mon", "tue", "thu"]);
+  assert.deepEqual([...spreadPeriods(5, 40).map((p) => p.day)], ["mon", "tue", "wed", "thu", "fri"]);
+  assert.equal(spreadPeriods(7, 80).length, 7);
+  assert.ok(spreadPeriods(7, 80).every((p) => p.minutes === 80 && p.start === ""));
+  assert.equal(shape(answers({ days: {}, studyPeriods: { has: true, slots: spreadPeriods(4, 35) } })).deepMinutes, 140);
 });

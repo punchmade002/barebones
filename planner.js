@@ -332,7 +332,6 @@
       studyPeriods: {
         has: initial.studyPeriods?.has ?? null,
         slots: (initial.studyPeriods?.slots || []).map((p) => ({ ...p })),
-        count: initial.studyPeriods?.count ?? initial.studyPeriods?.slots?.length ?? 0,
         minutes: initial.studyPeriods?.minutes ?? initial.studyPeriods?.slots?.[0]?.minutes ?? 40,
       },
       goalMode: initial.pointsTarget ? "points" : "grades",
@@ -349,6 +348,19 @@
       if (!goalTouched.has(s.id)) a.goal[s.id] = a.now[s.id] ? Math.max(1, a.now[s.id] - 1) : 3;
     });
     defaultGoals();
+    // A "Not sure" subject counts as the national median grade.
+    const nowOf = (s) => a.now[s.id] || medianGrade(s);
+    const kept = () => subjects.filter((s) => !isOut(a, s));
+    function solvePoints() {
+      a.pointsPlan = goalsForPoints(kept(), Object.fromEntries(kept().map((s) => [s.id, nowOf(s)])), a.points);
+      Object.assign(a.goal, a.pointsPlan.goal);
+      kept().forEach((s) => goalTouched.add(s.id));
+    }
+    function setPeriods(count, minutes) {
+      const sp = a.studyPeriods;
+      sp.minutes = minutes;
+      sp.slots = spreadPeriods(Math.max(1, Math.min(MAX_PERIODS, count)), minutes);
+    }
 
     let stepIndex = 0;
     let direction = 1;
@@ -417,7 +429,7 @@
     function isValid(id) {
       if (id === "days") return DAYS.some(([d]) => a.days[d] > 0) || a.studyPeriods.has === true;
       if (id === "time") return Boolean(a.bestTime);
-      if (id === "periods") return a.studyPeriods.has === false || (a.studyPeriods.has === true && a.studyPeriods.slots.length > 0 && a.studyPeriods.slots.every((p) => p.start));
+      if (id === "periods") return a.studyPeriods.has === false || (a.studyPeriods.has === true && a.studyPeriods.slots.length > 0);
       if (id === "scope") return subjects.some((s) => !isOut(a, s));
       return true;
     }
@@ -432,29 +444,83 @@
       scope: "What should the plan <em>cover</em>?",
     };
     const subs = {
-      now: "Your latest result in each: a test, a mock or your best guess.",
-      goal: "The grade you're aiming for in June.",
+      now: "Slide to your latest result in each: a test, a mock or your best guess.",
+      goal: "The grades you're aiming for in June, or just the points you need.",
       days: "Roughly how long on each day, outside school.",
       time: "For the longer sessions.",
-      periods: "Timetabled classes where you just study.",
+      periods: "Timetabled classes where you just study. How many a week, and how long each one is.",
       short: "Five or ten minutes is plenty for flashcards. Pick all that apply.",
       scope: "Bear plans the points worth the most marks first. Skip any chapters you don't sit.",
     };
 
+    // Grades run H8 to H1 left to right, so a better grade sits further right.
+    const pos = (g) => (8 - g) / 7;
+    // How common a grade is nationally (this grade or better): "Top 13%" for strong grades, "73% reach this" for the rest.
+    function gradeLabel(s, g) {
+      const top = topShare(s, g);
+      if (top == null) return "";
+      return top <= 50 ? `Top ${Math.max(1, Math.round(top))}%` : `${Math.round(top)}% reach this`;
+    }
+    const gradeText = (s, g) => [grade(s, g), gradeLabel(s, g) && `${gradeLabel(s, g)} nationally`].filter(Boolean).join(", ");
+    const outHtml = (s, g, unsure) => (unsure ? `<b>?</b><small>Most get ${grade(s, g)}</small>` : `<b>${grade(s, g)}</b><small>${gradeLabel(s, g)}</small>`);
+
     function gradeRows(kind) {
       return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
-        const picked = a[kind][s.id];
-        const now = a.now[s.id];
-        return `<div class="ob-level-row pl-row ${isOut(a, s) ? "is-off" : ""}" style="--i:${i}">
+        const unsure = kind === "now" && !a.now[s.id];
+        const g = a[kind][s.id] || nowOf(s);
+        const now = kind === "goal" ? a.now[s.id] : 0;
+        return `<div class="ob-level-row pl-row pl-grade ${isOut(a, s) ? "is-off" : ""} ${unsure ? "is-unsure" : ""} ${now ? "has-now" : ""}" style="--i:${i}">
           <span class="ob-level-icon">${icon(s.id)}</span>
-          <span class="ob-level-name">${esc(s.title)}${kind === "goal" && now ? `<small>now ${grade(s, now)}</small>` : ""}</span>
-          <div class="pl-chips pl-chips-grades" role="radiogroup" aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}">
-            ${GRADES.map((g) => `<button type="button" class="pl-chip ${picked === g ? "is-on" : ""} ${kind === "goal" && now === g ? "is-now" : ""} ${kind === "goal" && now && g < now && g >= picked ? "is-climb" : ""}"
-              role="radio" aria-checked="${picked === g}" data-${kind}="${s.id}" data-v="${g}">${grade(s, g)}</button>`).join("")}
-            ${kind === "now" ? `<button type="button" class="pl-chip pl-chip-wide ${picked === 0 ? "is-on" : ""}" role="radio" aria-checked="${picked === 0}" data-now="${s.id}" data-v="0">Not sure</button>` : ""}
+          <span class="ob-level-name">${esc(s.title)}${now ? `<small>now ${grade(s, now)}</small>` : ""}</span>
+          <div class="pl-slide" style="--v:${pos(g)};--n:${now ? pos(now) : 0}">
+            <input type="range" class="pl-range" min="1" max="8" step="1" value="${9 - g}" data-${kind}="${s.id}"
+              aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}" aria-valuetext="${unsure ? "Not sure" : gradeText(s, g)}" />
+            <output class="pl-grade-out">${outHtml(s, g, unsure)}</output>
           </div>
+          ${kind === "now" ? `<button type="button" class="pl-chip pl-chip-wide pl-unsure ${unsure ? "is-on" : ""}" aria-pressed="${unsure}" data-unsure="${s.id}">Not sure</button>` : ""}
         </div>`;
       }).join("")}</div>`;
+    }
+
+    // Dragging a slider updates its row in place; re-rendering would drop the drag.
+    function moveSlider(input) {
+      const kind = input.dataset.now ? "now" : "goal";
+      const s = subjects.find((x) => x.id === input.dataset[kind]);
+      const g = 9 - Number(input.value);
+      a[kind][s.id] = g;
+      if (kind === "now") defaultGoals();
+      else goalTouched.add(s.id);
+      const row = input.closest(".pl-grade");
+      row.classList.remove("is-unsure");
+      row.querySelector("[data-unsure]")?.classList.remove("is-on");
+      row.querySelector("[data-unsure]")?.setAttribute("aria-pressed", "false");
+      input.parentElement.style.setProperty("--v", pos(g));
+      input.setAttribute("aria-valuetext", gradeText(s, g));
+      row.querySelector(".pl-grade-out").innerHTML = outHtml(s, g, false);
+      const total = root.querySelector("[data-total]");
+      if (total) total.textContent = pointsOf(kept(), a.goal);
+      renderFoot();
+    }
+
+    const goalModes = () => `<div class="pl-chips pl-mode" role="radiogroup" aria-label="Set your goals by">
+      ${[["grades", "Grade by grade"], ["points", "A points target"]].map(([v, l]) => `<button type="button" class="pl-chip pl-chip-wide ${a.goalMode === v ? "is-on" : ""}" role="radio" aria-checked="${a.goalMode === v}" data-goalmode="${v}">${l}</button>`).join("")}
+    </div>`;
+
+    // The points route: each subject's goal, and whether it's one of the six that count.
+    function pointsOut() {
+      const plan = a.pointsPlan;
+      return `<div class="ob-levels pl-rows">${kept().map((s, i) => {
+        const now = nowOf(s), g = plan.goal[s.id], counts = plan.counted.includes(s.id);
+        const from = a.now[s.id] ? grade(s, now) : `about ${grade(s, now)}`;
+        const how = !plan.reached ? `From ${from}` : !counts ? "Not in your best six" : g < now ? `${from} to ${grade(s, g)}` : `Keep your ${grade(s, g)}`;
+        return `<div class="ob-level-row pl-row pl-route ${plan.reached && !counts ? "is-off" : ""}" style="--i:${i}">
+          <span class="ob-level-icon">${icon(s.id)}</span>
+          <span class="ob-level-name">${esc(s.title)}<small>${how}</small></span>
+          <span class="pl-grade-out"><b>${grade(s, g)}</b><small>${gradeLabel(s, g)}</small></span>
+        </div>`;
+      }).join("")}</div>
+      <p class="ob-meta"><span class="ob-meta-num">${plan.points}</span> points from these grades</p>
+      <button type="button" class="pl-add" data-goalmode="grades">Adjust grade by grade</button>`;
     }
 
     function tiles(items, isOn, attr, cls = "") {
@@ -468,7 +534,18 @@
     }
 
     function bodyFor(id) {
-      if (id === "now" || id === "goal") return gradeRows(id);
+      if (id === "now") return gradeRows("now");
+      if (id === "goal") {
+        if (a.goalMode === "grades") {
+          return `${goalModes()}${gradeRows("goal")}
+            <p class="ob-meta"><span class="ob-meta-num" data-total>${pointsOf(kept(), a.goal)}</span> CAO points from your best six</p>`;
+        }
+        solvePoints(); // the route follows their current grades, which may have changed since
+        return `${goalModes()}
+          <label class="pl-stepper pl-points"><span>Points you need</span>
+            <input type="number" class="pl-time pl-points-in" inputmode="numeric" min="0" max="${MAX_POINTS}" step="5" value="${a.points}" data-points /></label>
+          <div class="pl-points-out">${pointsOut()}</div>`;
+      }
       if (id === "days") {
         const total = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
         return `<div class="ob-levels pl-rows">${DAYS.map(([d, label], i) => `
@@ -482,22 +559,20 @@
       }
       if (id === "time") return tiles(TIMES, (t) => a.bestTime === t, "data-time", "pl-tiles-5");
       if (id === "periods") {
-        const has = a.studyPeriods.has;
+        const sp = a.studyPeriods;
+        const n = sp.slots.length;
         return `${tiles([{ id: "yes", label: "Yes", hint: "I have study periods", icon: "school" }, { id: "no", label: "No", hint: "Not on my timetable", icon: "close" }],
-          (v) => (v === "yes" ? has === true : has === false), "data-periods", "pl-tiles-2")}
-          ${has ? `<div class="pl-periods">${a.studyPeriods.slots.map((p, i) => `
-            <div class="pl-period" role="group" aria-label="Study period ${i + 1}" style="--i:${i}">
-              <div class="pl-period-top"><b>Study period ${i + 1}</b>
-                <button type="button" class="pl-remove" data-premove="${i}" aria-label="Remove study period ${i + 1}">${icon("close")}</button></div>
-              <div class="pl-period-line"><span>Day</span><div class="pl-chips" role="radiogroup" aria-label="Day">
-                ${SCHOOL_DAYS.map(([d, l]) => `<button type="button" class="pl-chip pl-chip-wide ${p.day === d ? "is-on" : ""}" role="radio" aria-checked="${p.day === d}" data-pday="${i}" data-v="${d}">${l}</button>`).join("")}
-              </div></div>
-              <div class="pl-period-line"><span>Starts at</span><input type="time" class="pl-time" step="300" value="${esc(p.start)}" data-pstart="${i}" aria-label="Study period ${i + 1} start time" required /></div>
-              <div class="pl-period-line"><span>Length</span><div class="pl-chips" role="radiogroup" aria-label="Length">
-                ${PERIOD_LENGTHS.map((m) => `<button type="button" class="pl-chip pl-chip-wide ${p.minutes === m ? "is-on" : ""}" role="radio" aria-checked="${p.minutes === m}" data-plen="${i}" data-v="${m}">${hours(m)}</button>`).join("")}
-              </div></div>
-            </div>`).join("")}
-            <button type="button" class="pl-add" data-padd>+ Add a study period</button>
+          (v) => (v === "yes" ? sp.has === true : sp.has === false), "data-periods", "pl-tiles-2")}
+          ${sp.has ? `<div class="pl-periods">
+            <div class="pl-stepper"><span>How many a week</span>
+              <button type="button" class="pl-chip pl-step" data-pcount="-1" aria-label="One fewer study period" ${n <= 1 ? "disabled" : ""}>&minus;</button>
+              <b class="ob-meta-num" aria-live="polite">${n}</b>
+              <button type="button" class="pl-chip pl-step" data-pcount="1" aria-label="One more study period" ${n >= MAX_PERIODS ? "disabled" : ""}>+</button>
+            </div>
+            <div class="pl-stepper"><span>How long is each</span><div class="pl-chips" role="radiogroup" aria-label="Length of each study period">
+              ${PERIOD_LENGTHS.map((m) => `<button type="button" class="pl-chip pl-chip-wide ${sp.minutes === m ? "is-on" : ""}" role="radio" aria-checked="${sp.minutes === m}" data-plen="${m}">${hours(m)}</button>`).join("")}
+            </div></div>
+            <p class="ob-meta"><span class="ob-meta-num">${hours(sp.slots.reduce((t, p) => t + p.minutes, 0))}</span> a week in school</p>
           </div>` : ""}`;
       }
       if (id === "short") {
@@ -585,7 +660,7 @@
       const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
       if (!body) return;
       const active = document.activeElement;
-      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "mode", "chapter", "pday", "plen"]
+      const key = ["now", "goal", "unsure", "goalmode", "day", "time", "periods", "pcount", "plen", "short", "commute", "mode", "chapter"]
         .map((k) => (active?.dataset?.[k] != null ? `[data-${k}="${active.dataset[k]}"]${active.dataset.v != null ? `[data-v="${active.dataset.v}"]` : ""}` : ""))
         .find(Boolean);
       body.innerHTML = bodyFor(stepId());
@@ -610,7 +685,11 @@
         goal: { ...a.goal },
         days: Object.fromEntries(DAYS.map(([d]) => [d, a.days[d] || 0])),
         bestTime: a.bestTime,
-        studyPeriods: { has: a.studyPeriods.has, slots: a.studyPeriods.has ? a.studyPeriods.slots.map((p) => ({ ...p })) : [] }, // {day, start "HH:MM", minutes}
+        // slots: {day, start "HH:MM" or "", minutes}; count and minutes are what they answered
+        studyPeriods: a.studyPeriods.has
+          ? { has: true, count: a.studyPeriods.slots.length, minutes: a.studyPeriods.minutes, slots: a.studyPeriods.slots.map((p) => ({ ...p })) }
+          : { has: a.studyPeriods.has, slots: [] },
+        pointsTarget: a.goalMode === "points" ? a.points : null,
         short: [...a.short],
         commuteMinutes: a.short.includes("commute") ? a.commuteMinutes : 0,
         skipped: Object.fromEntries(Object.entries(a.skipped).filter(([, ids]) => ids.length)), // chapter ids, or "*" for a whole subject
@@ -794,21 +873,18 @@
       if (d.obNext != null) return go(1);
       if (d.obBack != null) return go(-1);
 
-      if (d.now) { a.now[d.now] = Number(d.v); defaultGoals(); }
-      else if (d.goal) { a.goal[d.goal] = Number(d.v); goalTouched.add(d.goal); }
+      if (d.unsure) { a.now[d.unsure] = 0; defaultGoals(); }
+      else if (d.goalmode) {
+        a.goalMode = d.goalmode;
+        if (d.goalmode === "points" && !a.points) a.points = Math.round(pointsOf(kept(), a.goal) / 5) * 5;
+      }
       else if (d.day) a.days[d.day] = Number(d.v);
       else if (d.time) a.bestTime = d.time;
       else if (d.periods) {
         a.studyPeriods.has = d.periods === "yes";
-        if (a.studyPeriods.has && !a.studyPeriods.slots.length) a.studyPeriods.slots.push({ day: "mon", start: "", minutes: 40 });
-      } else if (d.pday) a.studyPeriods.slots[d.pday].day = d.v;
-      else if (d.plen) a.studyPeriods.slots[d.plen].minutes = Number(d.v);
-      else if (d.premove) a.studyPeriods.slots.splice(Number(d.premove), 1);
-      else if (d.padd != null) {
-        const last = a.studyPeriods.slots[a.studyPeriods.slots.length - 1];
-        const next = SCHOOL_DAYS[(SCHOOL_DAYS.findIndex(([x]) => x === last?.day) + 1) % SCHOOL_DAYS.length][0];
-        a.studyPeriods.slots.push({ day: next, start: last?.start || "", minutes: last?.minutes || 40 });
-      }
+        if (a.studyPeriods.has && !a.studyPeriods.slots.length) setPeriods(1, a.studyPeriods.minutes);
+      } else if (d.pcount) setPeriods(a.studyPeriods.slots.length + Number(d.pcount), a.studyPeriods.minutes);
+      else if (d.plen) setPeriods(a.studyPeriods.slots.length, Number(d.plen));
       else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
       else if (d.commute) a.commuteMinutes = Number(d.commute);
       else if (d.mode) {
@@ -823,11 +899,16 @@
       refresh();
     });
 
-    // Typed start times update in place, without re-rendering under the cursor.
+    // Sliders and the points box update in place, without re-rendering under the pointer or the cursor.
     root.addEventListener("input", (event) => {
-      const i = event.target.dataset?.pstart;
-      if (i == null) return;
-      a.studyPeriods.slots[i].start = event.target.value;
+      const t = event.target;
+      if (t.dataset?.now || t.dataset?.goal) return moveSlider(t);
+      if (t.dataset?.points == null) return;
+      a.points = Math.max(0, Math.min(MAX_POINTS, Number(t.value) || 0));
+      solvePoints();
+      const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
+      body.classList.add("is-static");
+      body.querySelector(".pl-points-out").innerHTML = pointsOut();
       renderFoot();
     });
 
@@ -836,5 +917,5 @@
     return { close: () => close(null) };
   }
 
-  window.BarebonesPlanner = { open, shape, tipFor, hours, weeksToJune, medianGrade };
+  window.BarebonesPlanner = { open, shape, tipFor, hours, weeksToJune, medianGrade, goalsForPoints, pointsOf, spreadPeriods };
 })();

@@ -72,6 +72,8 @@ test("study periods are timed exam practice; short gaps are flashcards on school
   const period = plan.sessions.find((s) => s.date === "2026-12-10");
   assert.equal(period.kind, "exam");
   assert.match(period.when, /Study period, 11:20/);
+  const unscheduled = buildWeek({ intake: intake({ studyPeriods: { has: true, slots: [{ day: "thu", start: "", minutes: 40 }] } }), subjects, crunch, today: MONDAY });
+  assert.equal(unscheduled.sessions.find((s) => s.kind === "exam").when, "Study period");
   assert.match(period.steps[0].text, /by hand/);
   assert.equal(plan.onTheGo.length, 5, "Mon to Fri");
   assert.match(plan.onTheGo[0].text, /^On the bus: flashcards on /);
