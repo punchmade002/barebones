@@ -1737,21 +1737,13 @@ function ensureStudyPlan(user) {
     intake,
     subjects: SUBJECTS.filter((s) => intake.outline.bySubject.some((b) => b.id === s.id)).map((s) => ({
       id: s.id, title: s.title, level: levels[s.id] || "higher", exam: sectionsFor(s.id).includes("exam"),
-      chapters: (s.chapters || []).map((c) => ({ id: c.id, title: c.title })) })),
+      chapters: (s.chapters || []).map((c) => ({ id: c.id, title: c.title.replace(/^\d+\.\s*/, "") })) })), // "24. Plant Reproduction"
     crunch: window.CRUNCH_CHAPTERS || null,
     previous: old || null,
     today: new Date(),
   });
   user.studyPlan = { ...plan, intakeAt: intake.completedAt };
   return true;
-}
-
-// The dashboard asks for this when it finds last week's plan; the new week is saved once.
-function refreshStudyPlan() {
-  const user = getCurrentUser();
-  if (!ensureStudyPlan(user)) return;
-  if (!isLocalPlannerPreview) persist();
-  renderAll();
 }
 
 // The local Bear simulator (?bear=sim) starts like a new student would once Bear is live: the planner first, so
@@ -2014,6 +2006,8 @@ function triggerLoginAnimation(name) {
 }
 
 function renderAll() {
+  // A new week of Bear's plan when the last one has run out, on any page, so Bear never reads an old week
+  if (ensureStudyPlan(getCurrentUser()) && !isLocalPlannerPreview) persist();
   if (openedSubjects.has(selectedSubjectId)) {
     requestSubjectPack(selectedSubjectId).catch((error) => console.error(error));
     requestExamPack(selectedSubjectId);

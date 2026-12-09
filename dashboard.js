@@ -216,10 +216,7 @@ function planBlockHtml(user) {
   const plan = user.studyPlan;
   if (!user.planIntake) return "";
   const today = window.BarebonesUsage.localDay(Date.now());
-  if (!plan || plan.to < today || plan.intakeAt !== user.planIntake.completedAt) {
-    setTimeout(refreshStudyPlan); // last week's, or the answers changed: build this week after this render
-    return "";
-  }
+  if (!plan || plan.to < today) return ""; // renderAll builds the new week first; this is only a guard
   const dayName = (iso) => PLAN_DAY.format(new Date(`${iso}T12:00`));
   const target = (s) => {
     const want = s.kind === "learn" ? "notes" : sectionsFor(s.subject).includes("exam") ? "exam" : "tests";

@@ -181,6 +181,15 @@
             : `Timed practice questions${topic ? ` on ${topic}` : ""}, written by hand, then checked.` }] });
         continue;
       }
+      if (!subject.chapters?.length) {
+        // shortcut: subjects with no chapter list (English) get one open session; give them real topics when their
+        // course has a chapter list Bear can plan from.
+        sessions.push({ ...base, kind: "practice", chapters: [], review: null, title: "Carry on with your course",
+          steps: [{ minutes: b.minutes, text: subject.exam
+            ? "Pick up where you left off in the app, then one past exam question by hand."
+            : "Pick up where you left off in the app, then one practice question by hand." }] });
+        continue;
+      }
       const q = queues[subject.id] || [];
       const item = q[0];
       const review = dueReview(subject.id, b.date);

@@ -402,6 +402,21 @@ students, so the app decides. Opening the app to studying what you promised is
   and coursework dates. Onboarding no longer asks for study days (step removed 2026-12-08);
   the planner owns the schedule. Older accounts may still have a `studyDays`
   field from onboarding, which the planner ignores.
+- **The week (built 2026-12-09, `plan-week.js`).** Plain code, not the model: the time
+  maths and rules have to hold exactly. `buildWeek` fills the next seven days from
+  `planIntake`: free days split into blocks of at most 45 minutes, each to the subject
+  furthest behind its weekly minutes (never the same one twice in a row), topics marks
+  first (chapters even low grades need come first, Crunch minutes from `crunch-chapters.js`,
+  numbers stripped from titles), study periods are timed exam practice, short gaps are
+  flashcards, chapters return as a warm-up or review one and three weeks after first
+  learned, and each subject carries on next week where it stopped. Subjects with no
+  chapter list (English) get an open "carry on with your course" session for now. Saved
+  as `studyPlan` on the study state; `renderAll` builds a new week when the old one runs
+  out or the answers change. The home screen shows Today first (each session one tap
+  from its subject, steps under "What to do") then the rest of the week. Bear reads goals
+  and the week through `get_progress` (`planText` in bear.ts) and answers "what's next"
+  from it. Not yet: tracking which sessions were done, the missed-session check, Bear
+  editing the plan in chat (`write_plan`), mock and coursework dates.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what
@@ -647,7 +662,9 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
    when a student is really struggling, at once on crisis words (no model call, no tokens;
    jokey hyperbole like "kms lol" left to Bear) or when Bear calls `show_support_card`.
    Ordinary exam stress gets kindness, not the card. Try it locally with
-   `deno run -A ~/barebones/scripts/bear-sim/server.ts` and `/app/biology/?bear=sim`. Still to do: bans checker, `mark_answer`,
+   `deno run -A ~/barebones/scripts/bear-sim/server.ts` and `/app/biology/?bear=sim`. Signed out,
+   `?bear=sim` uses a test student kept in that tab only, who starts with the planner
+   questions like a new student; "Change my study plan" in the chat reopens them. Still to do: bans checker, `mark_answer`,
    browser actions (`start_test`, `open`); re-check the card's numbers before launch.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
    per-point results, wire the exam-part Crunch tags into test items.
