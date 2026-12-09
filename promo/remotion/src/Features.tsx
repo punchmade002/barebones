@@ -314,7 +314,7 @@ const Point: React.FC<{readonly at: number; readonly length: number; readonly bo
 	</Sequence>
 );
 
-// "The Leaving Cert cheat code": the wordmark lands, "Start studying free" is tapped and unlocks.
+// "The Leaving Cert cheat code": the real logo (public/brand/logo-wordmark.png) lands, "Start studying free" is tapped and unlocks.
 // chips: the site's main sections pop in under the wordmark ("their whole site"), from that frame on. tap = frame the button is pressed.
 const SECTIONS = ['Flashcards', 'Notes', 'Past papers', 'Marking schemes'];
 export const StartDemo: React.FC<{readonly at: number; readonly length: number; readonly box: Box; readonly tap?: number; readonly chips?: number}> = ({tap = 22, chips, ...p}) => (
@@ -330,7 +330,7 @@ const StartInner: React.FC<{readonly box: Box; readonly tap: number; readonly ch
 	const btnAt = chips === undefined ? 8 : chips + 4 * SECTIONS.length;
 	return (
 		<Stage box={box} gap={34}>
-			<div style={{fontWeight: 900, fontSize: 150, lineHeight: 1, letterSpacing: '-0.03em', color: '#fa4c06', scale: land}}>barebones</div>
+			<Img src={staticFile('brand/logo-wordmark.png')} style={{width: 760, scale: land}} />
 			{chips === undefined ? null : (
 				<div style={{width: 760, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 16}}>
 					{SECTIONS.map((s, i) => (
