@@ -199,6 +199,7 @@ function renderDashboard() {
       <h1>Hi, ${escapeHtml(user.displayName || user.username)}</h1>
       <p>${percent}% of your course learned · ${plural(tests, "test")} passed</p>
     </header>
+    ${planBlockHtml(user)}
     <section class="dash-subjects" aria-labelledby="dashSubjectsTitle">
       <div class="dash-block-head">
         <h2 id="dashSubjectsTitle">Your subjects</h2>
@@ -207,6 +208,57 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
+}
+
+// Bear's week (plan-week.js): today's sessions first, each one tap from its subject, then the rest of the week.
+const PLAN_DAY = new Intl.DateTimeFormat("en-IE", { weekday: "short" });
+function planBlockHtml(user) {
+  const plan = user.studyPlan;
+  if (!user.planIntake) return "";
+  const today = window.BarebonesUsage.localDay(Date.now());
+  if (!plan || plan.to < today || plan.intakeAt !== user.planIntake.completedAt) {
+    setTimeout(refreshStudyPlan); // last week's, or the answers changed: build this week after this render
+    return "";
+  }
+  const dayName = (iso) => PLAN_DAY.format(new Date(`${iso}T12:00`));
+  const target = (s) => {
+    const want = s.kind === "learn" ? "notes" : sectionsFor(s.subject).includes("exam") ? "exam" : "tests";
+    return `app/${s.subject}/${sectionsFor(s.subject).includes(want) ? `#${want}` : ""}`;
+  };
+  const length = (m) => (m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m}m`);
+  const todays = plan.sessions.filter((s) => s.date === today);
+  const later = [...new Set(plan.sessions.map((s) => s.date))].filter((d) => d > today);
+  const onTheGo = plan.onTheGo?.find((g) => g.date === today);
+
+  const sessionHtml = (s) => `
+    <li class="plan-session">
+      <a class="plan-go" href="${target(s)}">
+        <span class="plan-subject">${iconHtml(s.subject)}${escapeHtml(s.subjectTitle)}</span>
+        <strong class="plan-title">${escapeHtml(s.title)}</strong>
+        <span class="plan-meta">${[length(s.minutes), s.when].filter(Boolean).map(escapeHtml).join(" · ")}</span>
+      </a>
+      <details class="plan-steps">
+        <summary>What to do</summary>
+        <ol>${s.steps.map((x) => `<li><span>${x.minutes}m</span>${escapeHtml(x.text)}</li>`).join("")}</ol>
+      </details>
+    </li>`;
+
+  return `
+    <section class="dash-block dash-plan" aria-labelledby="dashPlanTitle">
+      <div class="dash-block-head">
+        <h2 id="dashPlanTitle">Today</h2>
+        ${todays.length ? `<span class="plan-total">${length(todays.reduce((t, s) => t + s.minutes, 0))}</span>` : ""}
+      </div>
+      ${todays.length ? `<ol class="plan-today">${todays.map(sessionHtml).join("")}</ol>`
+        : `<p class="dash-empty">Nothing planned today.${later[0] ? ` Next up ${dayName(later[0])}.` : ""}</p>`}
+      ${onTheGo ? `<p class="plan-onthego">${escapeHtml(onTheGo.text)}</p>` : ""}
+      ${later.length ? `
+        <h3 class="plan-later-head">Rest of the week</h3>
+        <ul class="plan-later">${later.map((d) => `
+          <li><b>${dayName(d)}</b><span>${plan.sessions.filter((s) => s.date === d)
+            .map((s) => `${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${length(s.minutes)})`).join(" · ")}</span></li>`).join("")}
+        </ul>` : ""}
+    </section>`;
 }
 
 // The Study time card: every subject on the dashboard, one subject on its own page

@@ -664,6 +664,7 @@ async function refreshFeedbackAdmin() {
   els.openFeedbackInbox.classList.toggle("hidden", !isFeedbackAdmin);
   els.openUsageStats.classList.toggle("hidden", !isFeedbackAdmin);
   window.BarebonesBear?.setAccess(isFeedbackAdmin); // Bear chat is admin-only until token limits exist
+  if (window.BarebonesBear?.simMode && getCurrentUser() && !getCurrentUser().planIntake && !document.getElementById("plannerScreen")) openStudyPlanner();
   // Kept on the local user so the next load paints an admin's theme before this check returns
   const user = getCurrentUser();
   if (user && Boolean(user.isAdmin) !== isFeedbackAdmin) {
@@ -1712,12 +1713,52 @@ function showPlanner(user, then, { editing = false } = {}) {
     onComplete(result) {
       if (result) {
         user.planIntake = result;
+        ensureStudyPlan(user);
         if (!isLocalPlannerPreview) persist();
+        renderAll();
       }
       then?.(result);
     },
   });
 }
+
+// Bear's week (plan-week.js), from the planner answers: a new one when the week runs out or the answers change.
+// Returns true when it built one. shortcut: assumes last week's sessions were done; Bear's missed-session check
+// (BEAR.md, Study plan) replaces that.
+function ensureStudyPlan(user) {
+  const intake = user?.planIntake;
+  if (!intake?.outline?.bySubject || !window.BarebonesPlan) return false;
+  const old = user.studyPlan;
+  if (old && old.intakeAt === intake.completedAt && old.to >= window.BarebonesUsage.localDay(Date.now())) return false;
+  const levels = user.onboarding?.levels || {};
+  const plan = window.BarebonesPlan.buildWeek({
+    intake,
+    subjects: SUBJECTS.filter((s) => intake.outline.bySubject.some((b) => b.id === s.id)).map((s) => ({
+      id: s.id, title: s.title, level: levels[s.id] || "higher", exam: sectionsFor(s.id).includes("exam"),
+      chapters: (s.chapters || []).map((c) => ({ id: c.id, title: c.title })) })),
+    crunch: window.CRUNCH_CHAPTERS || null,
+    previous: old || null,
+    today: new Date(),
+  });
+  user.studyPlan = { ...plan, intakeAt: intake.completedAt };
+  return true;
+}
+
+// The dashboard asks for this when it finds last week's plan; the new week is saved once.
+function refreshStudyPlan() {
+  const user = getCurrentUser();
+  if (!ensureStudyPlan(user)) return;
+  if (!isLocalPlannerPreview) persist();
+  renderAll();
+}
+
+// The local Bear simulator (?bear=sim) starts like a new student would once Bear is live: the planner first, so
+// Bear has a plan to talk about. "Change my study plan" in his chat opens it again.
+function openStudyPlanner() {
+  const user = getCurrentUser();
+  if (user) showPlanner(user, null, { editing: Boolean(user.planIntake) });
+}
+window.openStudyPlanner = openStudyPlanner;
 
 // The questionnaire's last answer: open that subject's page, where tour.js walks through its sections.
 // The study data is saved first so the answers survive the page change.
@@ -1842,6 +1883,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
     planIntake: local.planIntake || remote.planIntake || null,
+    studyPlan: [local.studyPlan, remote.studyPlan].filter(Boolean).sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""))[0] || null,
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
   };
@@ -1866,6 +1908,7 @@ function serializeStudyUser(user) {
     disabledSubjects: Array.isArray(user?.disabledSubjects) ? user.disabledSubjects : [],
     onboarding: user?.onboarding || null,
     planIntake: user?.planIntake || null, // study-planner answers + outline (planner.js)
+    studyPlan: user?.studyPlan || null, // this week's sessions, built from planIntake (plan-week.js)
     ownCards: user?.ownCards, // left out until the first card, so an empty device can't wipe the synced ones
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)

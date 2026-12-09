@@ -449,6 +449,47 @@ html:not(.bb-section-link) .page-shell .shell-section { display: none; }
 
 .dash-empty { margin: 0; color: var(--ink-2); }
 
+/* Bear's week (planBlockHtml) */
+.plan-total { color: var(--ink-2); font-size: 0.85rem; font-weight: 650; }
+.plan-today {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.plan-session { display: grid; align-content: start; gap: 0.35rem; }
+.plan-go {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1rem 1.1rem;
+  border: 1.5px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--r-lg);
+  background: var(--panel);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.plan-go:hover { border-color: var(--accent-light); border-left-color: var(--accent); box-shadow: var(--s2); transform: translateY(-2px); }
+.plan-go:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.plan-subject { display: flex; align-items: center; gap: 0.5rem; color: var(--ink-2); font-size: 0.8rem; font-weight: 650; }
+.plan-subject .tile-icon { width: 1.7rem; height: 1.7rem; }
+.plan-title { font-size: 1.05rem; font-weight: 750; line-height: 1.25; }
+.plan-meta { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.plan-steps summary { width: fit-content; padding: 0.2rem 0.1rem; color: var(--accent-strong); font-size: 0.8rem; font-weight: 650; cursor: pointer; }
+.plan-steps ol { display: grid; gap: 0.45rem; margin: 0.4rem 0 0; padding: 0; list-style: none; font-size: 0.85rem; color: var(--ink-2); }
+.plan-steps li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.5rem; }
+.plan-steps li span { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+.plan-onthego { margin: 0.85rem 0 0; color: var(--ink-2); font-size: 0.9rem; }
+.plan-later-head { margin: 1.25rem 0 0.5rem; font-size: 0.85rem; font-weight: 700; color: var(--ink-2); }
+.plan-later { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; font-size: 0.88rem; }
+.plan-later li { display: grid; grid-template-columns: 2.8rem 1fr; gap: 0.5rem; }
+.plan-later b { font-weight: 700; }
+.plan-later span { color: var(--ink-2); }
+@media (prefers-reduced-motion: reduce) { .plan-go, .plan-go:hover { transition: none; transform: none; } }
+
 .dash-range {
   display: inline-flex;
   gap: 0.2rem;

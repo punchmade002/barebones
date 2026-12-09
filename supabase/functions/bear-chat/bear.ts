@@ -13,7 +13,28 @@ export type StudyData = {
   learnedByOutcome?: Record<string, string[]>;
   viewedNotesByChapter?: Record<string, boolean>;
   testHistory?: { at?: number; subjectId?: string; label?: string; percent?: number }[];
+  onboarding?: { levels?: Record<string, string> } | null;
+  // planner.js answers and plan-week.js's week; only the parts Bear reads are typed
+  planIntake?: { now?: Record<string, number>; goal?: Record<string, number>; outline?: { bySubject?: { id: string; title: string; minutes: number }[] } } | null;
+  studyPlan?: { from: string; to: string; sessions: { date: string; subjectTitle: string; title: string; minutes: number; kind: string; when?: string }[] } | null;
 };
+
+// The student's goals and this week's sessions, so Bear can answer "what should I do?" from the plan.
+export function planText(data: StudyData): string {
+  const intake = data.planIntake, plan = data.studyPlan;
+  if (!intake?.outline?.bySubject?.length) return "No study plan yet: they haven't done the planner questions.";
+  const grade = (id: string, n?: number) => (n ? `${data.onboarding?.levels?.[id] === "ordinary" ? "O" : "H"}${n}` : "not sure");
+  const lines = ["Goals (now, goal, minutes a week): " + intake.outline.bySubject
+    .map((s) => `${s.title} ${grade(s.id, intake.now?.[s.id])} to ${grade(s.id, intake.goal?.[s.id])}, ${s.minutes}`).join("; ")];
+  if (!plan?.sessions?.length) return lines.join("\n");
+  lines.push(`This week's plan, ${plan.from} to ${plan.to} (which sessions were done isn't tracked yet):`);
+  const byDate: Record<string, string[]> = {};
+  for (const s of plan.sessions) {
+    (byDate[s.date] ||= []).push(`${s.subjectTitle}: ${s.title}, ${s.minutes}m${s.when ? `, ${s.when.toLowerCase()}` : ""}`);
+  }
+  for (const [date, list] of Object.entries(byDate)) lines.push(`${date} ${new Date(`${date}T12:00:00Z`).toUTCString().slice(0, 3)}: ${list.join("; ")}`);
+  return lines.join("\n");
+}
 
 export const MODEL = "claude-haiku-5-5"; // the bear-sim simulator (scripts/bear-sim) uses this too
 const KINDS = ["note", "flashcard", "practice", "exam", "mcq", "exam-guide"];
@@ -140,6 +161,7 @@ export function progressText(data: StudyData | null, map: CourseMap, subject: st
   lines.push(tests.length
     ? "Last tests: " + tests.map((t) => `${new Date(t.at || 0).toISOString().slice(0, 10)} ${t.label || "test"} ${t.percent ?? "?"}%`).join("; ")
     : "No tests taken in this subject.");
+  lines.push(planText(data));
   return lines.join("\n");
 }
 

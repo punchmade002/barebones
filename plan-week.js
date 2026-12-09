@@ -1,0 +1,239 @@
+(function () {
+  "use strict";
+
+  // Bear's weekly plan (BEAR.md "Study plan", write_plan): turns the planner intake (planIntake, planner.js) into the
+  // next seven days of sessions. Plain code, no model and no tokens: the time maths and the rules have to hold exactly,
+  // so code does them, the way the marker's code does the adding up. Bear reads the result (get_progress,
+  // progressText in bear.ts) and talks it through. Pure functions, so tests/plan-week.test.cjs can check them.
+  //
+  // How a week is filled:
+  // - Time: each free day splits into blocks of at most 45 minutes (Mixing rule). School study periods are timed exam
+  //   practice. Short gaps (bus, lunch...) get on-the-go flashcards, outside the blocks.
+  // - Subjects: each block goes to the subject furthest behind its weekly minutes from the intake outline, never the
+  //   same subject twice in a row on one day.
+  // - Topics: marks first. Chapters the goal grade needs that the current grade doesn't already cover, the ones even
+  //   the lowest grades need ahead of the rest (crunch-chapters.js). Each subject carries on where last week stopped.
+  // - Spacing: chapters first learned about one and three weeks ago come back as the warm-up of a session.
+
+  const BLOCK = 45;
+  const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"]; // Date#getDay order
+  const SCHOOL = ["mon", "tue", "wed", "thu", "fri"];
+  const WHEN = { morning: "Morning", afternoon: "After school", evening: "Evening", night: "Late evening", any: "" };
+  const SHORT_LABEL = { commute: "On the bus", lunch: "At lunch", frees: "In a free class", before: "Before school", waiting: "While you wait" };
+  const DEFAULT_CHAPTER_MINUTES = 90; // subjects with no Crunch study times yet
+  const DAY_MS = 864e5;
+
+  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const parse = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+  const daysBetween = (a, b) => Math.round((parse(b) - parse(a)) / DAY_MS);
+  const round5 = (n) => Math.max(5, Math.round(n / 5) * 5);
+
+  // 90 → 45+45, 120 → 45+45+30, 60 → 30+30 (two subjects beat one 60), 30 → 30.
+  function blocksOf(minutes) {
+    const out = [];
+    let left = minutes;
+    while (left > 0) {
+      const take = left <= BLOCK ? left : left - BLOCK >= 20 ? BLOCK : round5(left / 2);
+      out.push(take);
+      left -= take;
+    }
+    return out;
+  }
+
+  // Lowest-grade need first: a chapter even an H7 needs outranks one only an H1 needs (row = [total, H1..H7 minutes]).
+  const essential = (row) => row.slice(1).reverse();
+  const before = (x, y) => {
+    const a = essential(x), b = essential(y);
+    for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return b[i] - a[i];
+    return 0;
+  };
+
+  // The chapters a subject still has to learn, in order, with the minutes each needs.
+  function queueFor(subject, intake, crunch, done) {
+    const skipped = intake.skipped?.[subject.id] || [];
+    if (skipped.includes("*")) return [];
+    const chapters = (subject.chapters || []).filter((c) => !skipped.includes(c.id) && !done.includes(c.id));
+    const rows = crunch?.[subject.id === "maths" && subject.level === "ordinary" ? "maths-ordinary" : subject.id];
+    if (!rows) return chapters.map((c) => ({ id: c.id, title: c.title, minutes: DEFAULT_CHAPTER_MINUTES }));
+    const need = (row, g) => (g >= 8 ? 0 : row[g] || 0);
+    const goal = intake.goal?.[subject.id] || 3;
+    const now = intake.now?.[subject.id] || intake.typical?.[subject.id] || 5;
+    const climbing = chapters
+      .filter((c) => rows[c.id])
+      .map((c) => ({ id: c.id, title: c.title, row: rows[c.id], minutes: Math.max(0, need(rows[c.id], goal) - need(rows[c.id], now)) }))
+      .filter((c) => c.minutes > 0)
+      .sort((x, y) => before(x.row, y.row));
+    return climbing.map(({ id, title, minutes }) => ({ id, title, minutes: round5(minutes) }));
+  }
+
+  // What happens inside a session. LEARNING.md: recall before re-reading (art. 5), spacing (6), exam practice by hand (35).
+  function learnSteps(minutes, chapterTitle, warmup, exam) {
+    const steps = [];
+    let left = minutes;
+    const warm = minutes >= 30 ? 5 : 0;
+    if (warm) {
+      steps.push({ minutes: warm, text: warmup
+        ? `Warm-up: close the notes and write what you remember about ${warmup}, then check.`
+        : "Warm-up: write down three things you already know about this topic." });
+      left -= warm;
+    }
+    const check = minutes >= 40 ? 10 : 0;
+    const cards = minutes >= 25 ? 10 : 0;
+    steps.push({ minutes: left - cards - check, text: `Read the notes on ${chapterTitle}.` });
+    if (cards) steps.push({ minutes: cards, text: `Flashcards on ${chapterTitle}, until every card is right once.` });
+    if (check) steps.push({ minutes: check, text: exam
+      ? `One past exam question on ${chapterTitle}, answered by hand, then marked with the scheme.`
+      : `One practice question on ${chapterTitle}, answered by hand, then checked.` });
+    return steps;
+  }
+
+  /**
+   * One week of sessions.
+   * @param o.intake    planIntake from planner.js (days, studyPeriods, short, commuteMinutes, bestTime, now, goal, skipped, outline)
+   * @param o.subjects  [{ id, title, level, chapters: [{ id, title }], exam: boolean }]
+   * @param o.crunch    window.CRUNCH_CHAPTERS
+   * @param o.done      chapter ids already learned (from progress)
+   * @param o.previous  last week's plan, to carry on from and to space reviews
+   * @param o.today     Date the week starts on
+   */
+  function buildWeek({ intake, subjects, crunch, done = [], previous = null, today = new Date() }) {
+    const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    const dates = Array.from({ length: 7 }, (_, i) => new Date(start.getTime() + i * DAY_MS));
+    const outline = intake.outline || {};
+    const targets = (outline.bySubject || []).filter((s) => s.minutes > 0);
+    const byId = Object.fromEntries(subjects.map((s) => [s.id, s]));
+    const when = WHEN[intake.bestTime] || "";
+
+    // Blocks in time order: study periods (in school) before home blocks on the same day.
+    const blocks = [];
+    for (const date of dates) {
+      const day = DAYS[date.getDay()];
+      for (const p of (intake.studyPeriods?.slots || []).filter((s) => s.day === day)) {
+        blocks.push({ date: iso(date), day, minutes: p.minutes, kind: "exam", when: `Study period, ${p.start}` });
+      }
+      for (const m of blocksOf(intake.days?.[day] || 0)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });
+    }
+
+    // Subjects by how far behind their weekly minutes they are.
+    const given = Object.fromEntries(targets.map((s) => [s.id, 0]));
+    let lastDate = "", lastSubject = "";
+    for (const b of blocks) {
+      if (b.date !== lastDate) lastSubject = "";
+      const pick = targets
+        .filter((s) => byId[s.id] && (s.id !== lastSubject || targets.length === 1))
+        .sort((x, y) => (y.minutes - given[y.id]) - (x.minutes - given[x.id]))[0];
+      if (!pick) continue;
+      b.subject = pick.id;
+      given[pick.id] += b.minutes;
+      lastDate = b.date;
+      lastSubject = pick.id;
+    }
+
+    // Topics: carry on from last week's cursor, then down the marks-first queue.
+    const carry = previous?.carry || {};
+    const history = [...(previous?.history || [])];
+    const queues = {};
+    for (const s of targets) {
+      const subject = byId[s.id];
+      if (!subject) continue;
+      const learned = new Set([...done, ...history.filter((h) => h.subject === s.id).map((h) => h.chapter)]);
+      const q = queueFor(subject, intake, crunch, [...learned].filter((id) => id !== carry[s.id]?.chapter));
+      const c = carry[s.id];
+      if (c) {
+        const i = q.findIndex((x) => x.id === c.chapter);
+        if (i >= 0) q.unshift({ ...q.splice(i, 1)[0], minutes: c.left });
+      }
+      queues[s.id] = q;
+    }
+    const firstLearned = (subject) => {
+      const seen = {};
+      for (const h of history) if (h.subject === subject && !seen[h.chapter]) seen[h.chapter] = h.date;
+      return seen;
+    };
+    // Due for spacing on a date: first learned 6-8 or 20-22 days before. Each comes back once per window.
+    const reviewed = new Set();
+    function dueReview(subject, date) {
+      for (const [chapter, first] of Object.entries(firstLearned(subject))) {
+        const gap = daysBetween(first, date);
+        const key = `${subject}:${chapter}:${gap > 14 ? 3 : 1}`;
+        if (((gap >= 6 && gap <= 8) || (gap >= 20 && gap <= 22)) && !reviewed.has(key)) {
+          reviewed.add(key);
+          return chapter;
+        }
+      }
+      return null;
+    }
+    const titleOf = (subjectId, chapterId) => byId[subjectId]?.chapters?.find((c) => c.id === chapterId)?.title || chapterId;
+
+    const sessions = [];
+    const lastTopic = {};
+    const coveredThisWeek = {};
+    for (const b of blocks.filter((x) => x.subject)) {
+      const subject = byId[b.subject];
+      const base = { id: `${b.date}-${sessions.length}`, date: b.date, day: b.day, subject: subject.id, subjectTitle: subject.title, minutes: b.minutes, when: b.when };
+      if (b.kind === "exam") {
+        const covered = coveredThisWeek[subject.id] || history.filter((h) => h.subject === subject.id).map((h) => h.chapter).slice(-3);
+        const topic = covered.length ? covered.map((id) => titleOf(subject.id, id)).join(", ") : queues[subject.id]?.[0]?.title;
+        sessions.push({ ...base, kind: "exam", chapters: covered,
+          title: topic ? `Exam practice: ${topic}` : "Exam practice",
+          steps: [{ minutes: b.minutes, text: subject.exam
+            ? `Timed past exam questions${topic ? ` on ${topic}` : ""}, written by hand. Mark them with the scheme before you leave.`
+            : `Timed practice questions${topic ? ` on ${topic}` : ""}, written by hand, then checked.` }] });
+        continue;
+      }
+      const q = queues[subject.id] || [];
+      const item = q[0];
+      const review = dueReview(subject.id, b.date);
+      const warmup = review ? titleOf(subject.id, review) : lastTopic[subject.id] || null;
+      if (!item) {
+        // Nothing left to learn for the goal: the block goes on review and exam questions.
+        const on = review ? titleOf(subject.id, review) : "your weakest chapters";
+        sessions.push({ ...base, kind: "review", chapters: review ? [review] : [], review: review || null,
+          title: review ? `Review: ${on}` : "Review and exam questions",
+          steps: [{ minutes: b.minutes, text: subject.exam ? `Past exam questions on ${on}, marked with the scheme.` : `Practice questions on ${on}.` }] });
+        continue;
+      }
+      const continuing = lastTopic[subject.id] === item.title || carry[subject.id]?.chapter === item.id;
+      sessions.push({ ...base, kind: "learn", chapters: [item.id], review: review || null,
+        title: `${item.title}${continuing ? " (continued)" : ""}`,
+        steps: learnSteps(b.minutes, item.title, warmup && warmup !== item.title ? warmup : null, subject.exam) });
+      if (!history.some((h) => h.subject === subject.id && h.chapter === item.id)) history.push({ subject: subject.id, chapter: item.id, date: b.date });
+      (coveredThisWeek[subject.id] ||= []).includes(item.id) || coveredThisWeek[subject.id].push(item.id);
+      lastTopic[subject.id] = item.title;
+      item.minutes -= b.minutes;
+      if (item.minutes <= 0) q.shift();
+    }
+
+    // Short gaps: flashcards on what the week covers, school days only.
+    const onTheGo = [];
+    const shortLabel = (intake.short || []).map((id) => SHORT_LABEL[id]).filter(Boolean)[0];
+    if (shortLabel) {
+      for (const date of dates.filter((d) => SCHOOL.includes(DAYS[d.getDay()]))) {
+        const recent = sessions.filter((s) => s.kind === "learn" && s.date <= iso(date)).at(-1);
+        onTheGo.push({ date: iso(date), text: recent
+          ? `${shortLabel}: flashcards on ${recent.title.replace(/ \(continued\)$/, "")} (${recent.subjectTitle}).`
+          : `${shortLabel}: flashcards from any subject you've started.` });
+      }
+    }
+
+    // Where each subject stops, for next week.
+    const nextCarry = {};
+    for (const [id, q] of Object.entries(queues)) if (q[0] && q[0].minutes > 0 && sessions.some((s) => s.subject === id && s.chapters?.includes(q[0].id))) nextCarry[id] = { chapter: q[0].id, left: q[0].minutes };
+    const totals = {};
+    for (const s of sessions) totals[s.subject] = (totals[s.subject] || 0) + s.minutes;
+
+    return {
+      version: 1,
+      from: iso(dates[0]),
+      to: iso(dates[6]),
+      createdAt: new Date().toISOString(),
+      sessions,
+      onTheGo,
+      totals,
+      carry: nextCarry,
+      history: history.slice(-200), // first-learned dates, for spacing; capped so study_states stays small
+    };
+  }
+
+  window.BarebonesPlan = { buildWeek, blocksOf, queueFor };
+})();
