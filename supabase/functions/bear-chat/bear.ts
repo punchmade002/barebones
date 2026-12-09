@@ -63,6 +63,9 @@ export function planText(data: StudyData, today = irishToday()): string {
 }
 
 export const MODEL = "claude-haiku-5-5"; // the bear-sim simulator (scripts/bear-sim) uses this too
+// Marking what a student wrote (guided study's recall and exam steps) is where accuracy matters most: Sonnet, about 20x
+// Haiku's price per token, only for those messages (the request's mark flag, bear-chat.js).
+export const MARK_MODEL = "claude-sonnet-5-5";
 const KINDS = ["note", "flashcard", "practice", "exam", "mcq", "exam-guide"];
 const MAX_TOOL_CHARS = 12000; // about 3k tokens per lookup: a whole chapter would be tens of thousands
 export const MAX_STEPS = 5; // model calls per student message; the last one may not use tools
@@ -153,6 +156,40 @@ export const TOOLS = [
     },
   },
   {
+    name: "start_guided_study",
+    description: "Walk the student through studying now, one step at a time inside the app: read a subsection's notes, " +
+      "close them and write what they remember in the chat (you check it), do its flashcards, then one past-paper " +
+      "question per chapter. The app opens each place for them and moves on when they press Done. Use it whenever " +
+      "they want to study now ('let's do it', 'walk me through it', 'help me revise X tonight'), instead of a checklist. " +
+      "Pass minutes when their time is short: it then keeps the parts worth most marks, as plan_cram does.",
+    input_schema: {
+      type: "object",
+      properties: {
+        ids: { type: "array", items: { type: "string" }, minItems: 1, description: "Chapter or subsection ids from the course map, in the order to study them." },
+        minutes: { type: "integer", minimum: 10, maximum: 600, description: "The time they have, if limited." },
+      },
+      required: ["ids"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "guide_review",
+    description: "During guided study, after you've checked their recall or exam answer: add steps straight after the " +
+      "current one for what they got wrong, before they move on. They re-read just those points in the notes; with " +
+      "example true, you then walk them through a worked example (a practice question and its model answer from " +
+      "get_section) and give them a similar one to try. Use it only when they missed something that matters.",
+    input_schema: {
+      type: "object",
+      properties: {
+        outcome: { type: "string", description: "The subsection id they were checked on." },
+        points: { type: "array", items: { type: "string" }, minItems: 1, maxItems: 5, description: "What to go back over, a few words each." },
+        example: { type: "boolean", description: "Also walk them through a worked example." },
+      },
+      required: ["outcome", "points"],
+      additionalProperties: false,
+    },
+  },
+  {
     name: "plan_cram",
     description: "Fit chapters or subsections into the time a student actually has (a test tomorrow, one free hour): the " +
       "parts worth the most marks first, time kept back for recall and exam questions, and what to drop. Use it whenever " +
@@ -171,10 +208,28 @@ export const TOOLS = [
 
 // What the chat window draws under Bear's reply: a checklist he wrote, or a chart the browser draws from the student's
 // own data (bear-chat.js), so the numbers are never the model's. readExtra checks the tool input; the simulator reuses it.
-export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" };
+export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" }
+  | { type: "guide"; title: string; steps: GuideStep[] }
+  | { type: "guide_review"; chapter: string; outcome: string; title: string; points: string[]; example: boolean };
 export const MAX_EXTRAS = 3; // per reply
-export function readExtra(name: string, input: Record<string, unknown>): Extra | null {
+export function readExtra(name: string, input: Record<string, unknown>, map?: CourseMap): Extra | null {
+  if (name === "start_guided_study") {
+    if (!map) throw new Error("no course map loaded");
+    const ids = (Array.isArray(input.ids) ? input.ids : []).map(String);
+    const minutes = Number(input.minutes) || undefined;
+    const g = guideSteps(map, ids, minutes && Math.min(600, Math.max(10, minutes)));
+    if (typeof g === "string") throw new Error(g);
+    return { type: "guide", ...g };
+  }
   const text = (v: unknown, max: number) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+  if (name === "guide_review") {
+    const outcome = String(input.outcome ?? "");
+    const ch = map?.chapters.find((c) => c.subsections.some((s) => s.id === outcome));
+    if (!ch) throw new Error("outcome must be a subsection id from the course map");
+    const points = (Array.isArray(input.points) ? input.points : []).map((p) => String(p).replace(/\s+/g, " ").trim().slice(0, 100)).filter(Boolean).slice(0, 5);
+    if (!points.length) throw new Error("say which points to go back over");
+    return { type: "guide_review", chapter: ch.id, outcome, title: ch.subsections.find((s) => s.id === outcome)!.title, points, example: input.example === true };
+  }
   if (name === "show_checklist") {
     const items = (Array.isArray(input.items) ? input.items : []).map((i) => text(i, 140)).filter(Boolean).slice(0, 10);
     if (items.length < 2) throw new Error("a checklist needs at least two items");
@@ -188,29 +243,113 @@ export function readExtra(name: string, input: Record<string, unknown>): Extra |
   return null;
 }
 
+// Guided study: the steps the chat window walks the student through (bear-chat.js), built here so the time adds up.
+// Per subsection: read its notes, recall it in the chat (Bear checks), its flashcards; per chapter, one exam question.
+export type GuideStep = {
+  kind: "read" | "recall" | "cards" | "exam" | "example" | "test"; text: string; minutes: number; chapter: string;
+  outcome?: string; outcomes?: string[]; title: string;
+};
+export const RECALL_MIN = 3, CARDS_MIN = 4, EXAM_MIN = 10, TEST_MIN = 10, MAX_GUIDE_STEPS = 40;
+export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { title: string; steps: GuideStep[] } | string {
+  let subs = subsFor(map, ids);
+  if (!subs.length) return "None of those ids are in the course map. Use chapter or subsection ids from it.";
+  // Studied in the order asked for: chapter by chapter as the ids name them, course order inside a chapter.
+  const rank = (id: string) => { const i = ids.findIndex((x) => x === id); return i < 0 ? Infinity : i; };
+  subs = subs.map((s, i) => ({ s, i, r: Math.min(rank(s.id), rank(s.chapter.id)) })).sort((a, b) => a.r - b.r || a.i - b.i).map((x) => x.s);
+  const fullRead = (s: Sub) => s.minutes || 10;
+  // With a time limit everything counts against it: the end test, and per subsection its reading, recall and cards.
+  // Points go in value order (Crunch levels, as plan_cram); a subsection's first point brings its recall and cards.
+  const testMin = !minutes ? TEST_MIN : minutes >= 20 ? Math.min(TEST_MIN, Math.max(5, Math.round(minutes * 0.15))) : 0;
+  let read: Map<string, number> | null = null, left = 0, cram = false;
+  if (minutes) {
+    const needed = subs.reduce((t, s) => t + fullRead(s) + RECALL_MIN + CARDS_MIN, 0) + testMin;
+    left = minutes - testMin;
+    read = new Map();
+    if (needed <= minutes) {
+      for (const s of subs) read.set(s.id, fullRead(s));
+      left = minutes - needed;
+    } else {
+      cram = true;
+      const points = subs.flatMap((s) => (s.cram?.length ? s.cram : [[s.level ?? 100, fullRead(s)]]).map(([level, min]) => ({ s, level, min })));
+      for (const p of points.sort((x, y) => x.level - y.level)) {
+        const cost = p.min + (read.has(p.s.id) ? 0 : RECALL_MIN + CARDS_MIN);
+        if (cost > left) break; // stop at the first that doesn't fit, so everything above the cut-off is in
+        left -= cost;
+        read.set(p.s.id, (read.get(p.s.id) || 0) + p.min);
+      }
+      subs = subs.filter((s) => read!.has(s.id));
+    }
+  }
+  if (!subs.length) return "Not even one subsection's key points fit that time. Suggest recall of what they already know, or more time.";
+  const steps: GuideStep[] = [];
+  const round = (n: number) => Math.max(1, Math.round(n));
+  subs.forEach((s, i) => {
+    const base = { chapter: s.chapter.id, outcome: s.id, title: s.title };
+    // The exact thing to do, since the student makes no choices (bear-chat.js shows it beside the notes, cards or question).
+    const readMin = round(read?.get(s.id) ?? fullRead(s));
+    steps.push({ ...base, kind: "read", minutes: readMin, text: cram
+      ? `Read the ${s.title} notes from the top for ${readMin} min. Read each definition twice; stop when the time's up. Then press Done.`
+      : `Read the ${s.title} notes from top to bottom. Read each definition twice, it's what the exam asks for. Then press Done.` });
+    steps.push({ ...base, kind: "recall", minutes: RECALL_MIN,
+      text: `Notes closed. Type everything you remember about ${s.title} below: definitions, examples, anything. Don't look back. Send it and I'll mark it.` });
+    steps.push({ ...base, kind: "cards", minutes: CARDS_MIN,
+      text: `Go through every ${s.title} card. Say the answer before you turn it over, then mark whether you got it. Press Done after the last card.` });
+    // A past-paper question closes each chapter, when there's time left for it.
+    if (subs[i + 1]?.chapter.id !== s.chapter.id && (!minutes || left >= EXAM_MIN)) {
+      left -= EXAM_MIN;
+      steps.push({ kind: "exam", chapter: s.chapter.id, title: s.chapter.title, minutes: EXAM_MIN,
+        text: `Answer the highlighted past-paper question on paper. Then open its marking scheme, mark yourself, and press Done.` });
+    }
+  });
+  const chapters = [...new Set(subs.map((s) => s.chapter.title))];
+  // shortcut: long requests are cut at MAX_GUIDE_STEPS, the rest left for another session; split by chapter if it bites.
+  const kept = steps.slice(0, MAX_GUIDE_STEPS - 1);
+  // Last, a short test on just what was studied: the score says how much of the session's goal they've got.
+  const studied = [...new Set(kept.flatMap((x) => (x.outcome ? [x.outcome] : [])))];
+  if (testMin) {
+    kept.push({ kind: "test", chapter: subs[0].chapter.id, outcomes: studied, title: "End test", minutes: testMin,
+      text: `A ${testMin}-minute test on everything from this lesson. It starts now; answer every question.` });
+  }
+  const total = kept.reduce((t, x) => t + x.minutes, 0);
+  return { title: `${chapters.length > 2 ? `${chapters.slice(0, 2).join(", ")} and more` : chapters.join(" and ")} (about ${total} min)`, steps: kept };
+}
+
 // A cram plan, in code so the time adds up: the points worth the most marks (lowest "needed from", Crunch) across
 // everything asked for, until the time runs out, with about a third kept for recall and exam questions (LEARNING.md 5
 // and 35: testing beats rereading). Points come from the map's cram pairs; a map without them falls back to whole
 // subsections.
-export function planCram(map: CourseMap, ids: string[], minutes: number): string {
+type Sub = CourseMap["chapters"][number]["subsections"][number];
+const subsFor = (map: CourseMap, ids: string[]) => {
   const want = new Set(ids);
-  const subs = map.chapters.flatMap((ch) => ch.subsections.filter((s) => want.has(ch.id) || want.has(s.id)));
-  if (!subs.length) return "None of those ids are in the course map. Use chapter or subsection ids from it.";
+  return map.chapters.flatMap((ch) => ch.subsections.filter((s) => want.has(ch.id) || want.has(s.id)).map((s) => ({ ...s, chapter: ch })));
+};
+// Which subsections' points fit the time, most-valuable first (Crunch levels): shared by plan_cram and guided study.
+function cramPick(subs: Sub[], minutes: number) {
   const points = subs.flatMap((s) => (s.cram?.length ? s.cram : s.minutes ? [[s.level ?? 100, s.minutes]] : [])
     .map(([level, min]) => ({ s, level, min })));
   const full = Math.round(points.reduce((t, p) => t + p.min, 0));
   const practice = Math.max(10, Math.round(minutes / 3 / 5) * 5);
-  if (full <= minutes - practice) {
-    return `Time: ${minutes} min. All of it fits (${full} min for a full first pass), with ${minutes - full} min left for ` +
-      "recall and past exam questions. Take it in course order; no need to cut anything.";
-  }
   let left = minutes - practice, top = 0;
   const got = new Map<string, number>();
-  for (const p of points.sort((x, y) => x.level - y.level)) {
-    if (p.min > left) break; // in value order: stop at the first that doesn't fit, so the cut-off below holds
-    left -= p.min;
-    top = p.level;
-    got.set(p.s.id, (got.get(p.s.id) || 0) + p.min);
+  const fits = full <= minutes - practice;
+  if (!fits) {
+    for (const p of points.sort((x, y) => x.level - y.level)) {
+      if (p.min > left) break; // in value order: stop at the first that doesn't fit, so the cut-off below holds
+      left -= p.min;
+      top = p.level;
+      got.set(p.s.id, (got.get(p.s.id) || 0) + p.min);
+    }
+  }
+  return { full, practice, left, top, got, fits };
+}
+
+export function planCram(map: CourseMap, ids: string[], minutes: number): string {
+  const subs = subsFor(map, ids);
+  if (!subs.length) return "None of those ids are in the course map. Use chapter or subsection ids from it.";
+  const { full, practice, left, top, got, fits } = cramPick(subs, minutes);
+  if (fits) {
+    return `Time: ${minutes} min. All of it fits (${full} min for a full first pass), with ${minutes - full} min left for ` +
+      "recall and past exam questions. Take it in course order; no need to cut anything.";
   }
   const round = (n: number) => Math.max(1, Math.round(n));
   const byValue = [...subs].filter((s) => got.has(s.id))
@@ -265,12 +404,22 @@ export async function runTool(
     return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: false }), skip);
   }
   if (name === "get_progress") return await ctx.progress();
-  const extra = readExtra(name, input);
+  const extra = readExtra(name, input, ctx.map);
   if (extra) {
     if (ctx.show && !ctx.show(extra)) return `Not shown: ${MAX_EXTRAS} per reply at most.`;
+    if (extra.type === "guide") {
+      return `Guided study started, shown under your reply: ${extra.title}, ${extra.steps.length} steps. The app opens each ` +
+        "place and moves on when they press Done; at recall steps they write in the chat and you check it. Say one short " +
+        "line to get them going; don't list the steps.\nSteps:\n" + extra.steps.map((s, i) => `${i + 1}. ${s.text} (${s.minutes} min)`).join("\n");
+    }
+    if (extra.type === "guide_review") {
+      return `Added after the current step: going back over ${extra.points.join("; ")} in the notes` +
+        (extra.example ? ", then a worked example from you." : ".") + " Your reply still gives the marking itself: what " +
+        "they got right, then what was missing or wrong, explained in the notes' words. End with one line on the added step.";
+    }
     return extra.type === "checklist"
-      ? "The checklist is showing in the chat with tick boxes. Don't write its steps again; a line to introduce it is enough."
-      : "The chart is showing in the chat. Don't read all its numbers out; say what stands out, if anything.";
+      ? "The checklist is showing under your reply, with tick boxes. Don't write its steps again; a line to introduce it is enough."
+      : "The chart is showing under your reply. Don't read all its numbers out; say what stands out, if anything.";
   }
   if (name === "plan_cram") {
     const ids = Array.isArray(input.ids) ? input.ids.map(String).filter((id) => /^[\w.-]{1,120}$/.test(id)).slice(0, 40) : [];

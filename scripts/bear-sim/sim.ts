@@ -1,12 +1,12 @@
 // One Bear turn on your Claude subscription through Claude Code, shared by chat.ts (terminal) and server.ts (the app's
 // chat window on localhost). Same model, system prompt, course map and tools as the live bear-chat function; the
 // knowledge map runs on PGlite (tools-server.ts). See chat.ts for how this differs from live.
-import { type Extra, LOST, MAX_EXTRAS, MAX_STEPS, MODEL, readExtra, REFUSED } from "../../supabase/functions/bear-chat/bear.ts";
+import { type CourseMap, type Extra, LOST, MAX_EXTRAS, MAX_STEPS, MODEL, readExtra, REFUSED } from "../../supabase/functions/bear-chat/bear.ts";
 
 const ROOT = decodeURIComponent(new URL("../../", import.meta.url).pathname);
 export const DATA = `${ROOT}pipeline/_data/kb`;
 export const MAX_MESSAGE_CHARS = 4000; // as index.ts
-const TOOL_NAMES = ["search", "get_section", "get_progress", "show_support_card", "plan_cram", "show_checklist", "show_chart"].map((n) => `mcp__bear__${n}`);
+const TOOL_NAMES = ["search", "get_section", "get_progress", "show_support_card", "plan_cram", "show_checklist", "show_chart", "start_guided_study", "guide_review"].map((n) => `mcp__bear__${n}`);
 
 // Outside any git repo, or Claude Code loads that repo's auto-memory. Fixed path: --resume finds sessions by folder.
 const cwd = `${(Deno.env.get("TMPDIR") || "/tmp").replace(/\/$/, "")}/bear-sim-cwd`;
@@ -35,6 +35,12 @@ function systemFile(subject: string) {
       JSON.parse(Deno.readTextFileSync(`${DATA}/${subject}-map.json`)).prompt);
   return file;
 }
+
+const maps = new Map<string, CourseMap>();
+const courseMap = (subject: string) => {
+  if (!maps.has(subject)) maps.set(subject, JSON.parse(Deno.readTextFileSync(`${DATA}/${subject}-map.json`)).map);
+  return maps.get(subject)!;
+};
 
 export type Turn = { reply: string; support: boolean; extras: Extra[]; session: string | null };
 
@@ -94,7 +100,7 @@ export async function simTurn(o: { subject: string; text: string; session?: stri
         if (block.type !== "tool_use") continue;
         if (block.name === "mcp__bear__show_support_card") support = true;
         try { // the tools server checks the same input and tells Bear; here it's only collected, as live does
-          const e = readExtra(String(block.name).replace("mcp__bear__", ""), (block.input || {}) as Record<string, unknown>);
+          const e = readExtra(String(block.name).replace("mcp__bear__", ""), (block.input || {}) as Record<string, unknown>, courseMap(o.subject));
           if (e && extras.length < MAX_EXTRAS) extras.push(e);
         } catch { /* bad input: the tools server returns the error to Bear */ }
         log(`  → ${String(block.name).replace("mcp__bear__", "")} ${JSON.stringify(block.input)}`);

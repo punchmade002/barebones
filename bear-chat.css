@@ -92,8 +92,7 @@ body.test-open .bear-launch { display: none; }
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
-  /* Bottom room for the bear standing on the input bar */
-  padding: 1.1rem 1.25rem 6.5rem; /* the pocket bear is scale 2.5: 80px above the bar */
+  padding: 1.1rem 1.25rem;
   overflow-y: auto;
   overscroll-behavior: contain;
 }
@@ -177,6 +176,7 @@ body.test-open .bear-launch { display: none; }
 .bear-support-act:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 2px; }
 
 .bear-bar {
+  margin-top: var(--bear-room, 70px); /* Bear stands here, on the bar: nothing scrolls behind him (sizeBuddy sets it) */
   display: flex;
   align-items: flex-end;
   gap: 0.5rem;
@@ -228,7 +228,7 @@ body.test-open .bear-launch { display: none; }
   border-radius: 0;
 }
 /* Full screen Bear is scale 5 (sizeBuddy): 32 sprite rows stand above the bar, 160px, so the log keeps clear of him */
-@media (min-width: 641px) { .bear-panel.is-full .bear-log { padding-bottom: 11rem; } } /* phones keep the pocket bear */
+
 .bear-panel.is-full .bear-head,
 .bear-panel.is-full .bear-log,
 .bear-panel.is-full .bear-bar { padding-inline: max(1.25rem, calc((100% - 46rem) / 2)); }
@@ -328,3 +328,41 @@ body.test-open .bear-launch { display: none; }
 .bear-extra-table summary { cursor: pointer; }
 .bear-extra-table table { width: 100%; margin-top: 0.4rem; border-collapse: collapse; }
 .bear-extra-table th, .bear-extra-table td { text-align: left; padding: 0.2rem 0.3rem; border-bottom: 1px solid var(--line); }
+
+/* Guided study: the lesson card, at the top of the chat or, with the chat closed, as Bear's coach card beside the
+   notes, cards or question (bear-chat.js guideHtml). */
+.bear-guide { background: var(--panel); border: 1px solid var(--accent-light); border-radius: 16px; padding: 0.7rem 0.85rem 0.8rem; color: var(--ink); }
+.bear-guide-slot:not(:empty) { padding: 0.6rem 0.85rem; border-bottom: 1px solid var(--line); }
+.bear-guide-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.bear-guide-clock { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bear-guide-clock b { color: var(--ink); font-weight: 600; }
+.bear-guide-clock .is-over b { color: var(--accent); }
+.bear-guide-x { display: grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; margin: -0.35rem -0.4rem 0 0; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; }
+.bear-guide-x svg { width: 0.9rem; height: 0.9rem; }
+.bear-guide-x:hover { background: var(--panel-2); color: var(--ink); }
+.bear-guide-count { margin: 0.35rem 0 0; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.bear-guide-text { margin: 0.2rem 0 0.7rem; font-size: 0.98rem; line-height: 1.45; }
+.bear-guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.9rem; }
+.bear-guide-actions button, .bear-guide-x { width: auto; flex: none; } /* the app styles bare buttons full width */
+.bear-guide-done { min-height: 2.4rem; padding: 0 1.4rem; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+.bear-guide-link { min-height: 2.4rem; padding: 0 0.2rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.84rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.bear-guide-link:hover { color: var(--ink); }
+.bear-guide-done:focus-visible, .bear-guide-link:focus-visible, .bear-guide-x:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+/* The coach: Bear standing beside his card, over whatever the lesson has open. The launcher hides meanwhile. */
+.bear-coach { position: fixed; right: 1.25rem; bottom: calc(1.25rem + env(safe-area-inset-bottom)); z-index: 112; display: flex; align-items: flex-end; gap: 0.4rem; width: min(25rem, calc(100vw - 2.5rem)); }
+.bear-coach-sprite { flex: none; width: 64px; height: 64px; }
+.bear-coach-card { flex: 1; min-width: 0; box-shadow: var(--s3, 0 12px 32px rgba(0, 0, 0, .18)); position: relative; }
+.bear-coach-card::before { content: ""; position: absolute; left: -7px; bottom: 22px; width: 12px; height: 12px; background: var(--panel); border-left: 1px solid var(--accent-light); border-bottom: 1px solid var(--accent-light); transform: rotate(45deg); }
+body.bear-guiding .bear-launch { display: none; }
+body.bear-guiding { padding-bottom: var(--coach-room, 0px); }
+body.bear-guiding #fullNotesScreen .full-notes-body { padding-bottom: var(--coach-room, 0px); }
+body.test-open .bear-coach { display: none; }
+.bear-picked { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
+.bear-added { align-self: flex-start; font-size: 0.85rem; }
+@media (max-width: 640px) {
+  .bear-coach { right: 0.5rem; left: 0.5rem; width: auto; bottom: calc(0.5rem + env(safe-area-inset-bottom)); }
+  .bear-coach-sprite { width: 48px; height: 48px; }
+  .bear-coach-card { padding: 0.55rem 0.7rem 0.6rem; }
+  .bear-coach .bear-guide-text { font-size: 0.92rem; margin-bottom: 0.45rem; }
+  .bear-coach .bear-guide-done { min-height: 2.2rem; padding: 0 1.1rem; }
+}

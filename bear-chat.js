@@ -100,7 +100,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=9"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=15"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -109,6 +109,7 @@
     if (!launcher) return; // access was withdrawn while loading
     document.body.appendChild(launcher);
     if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
+    renderGuide(); // a guided session carries on after a reload
   }
 
   function unmount() {
@@ -117,6 +118,12 @@
     items = [];
     sessionStorage.removeItem(storeKey); // the next person signed in on this tab mustn't see it
     phone.removeEventListener("change", sizeBuddy);
+    coachBuddy?.destroy?.();
+    pill?.remove();
+    pill = coachBuddy = null;
+    clearInterval(ticker);
+    ticker = null;
+    document.body.classList.remove("bear-guiding");
     panel?.remove();
     buddy?.destroy();
     launcher?.remove();
@@ -138,6 +145,7 @@
         <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
         <button type="button" class="bear-icon-btn" data-act="close" title="Close" aria-label="Close chat">${svg("close")}</button>
       </header>
+      <div class="bear-guide-slot"></div>
       <div class="bear-log"></div>
       <p class="sr-only" aria-live="polite" data-bear-say></p>
       <form class="bear-bar">
@@ -147,6 +155,7 @@
       </form>`;
     document.body.appendChild(panel);
     els = {
+      slot: panel.querySelector(".bear-guide-slot"),
       log: panel.querySelector(".bear-log"),
       form: panel.querySelector(".bear-bar"),
       input: panel.querySelector(".bear-input"),
@@ -193,6 +202,7 @@
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(els.input.value); }
     });
     els.input.addEventListener("input", grow);
+    els.input.dataset.ph = els.input.placeholder;
     // Poked: he gets more indignant each time, in a speech bubble over his head.
     els.form.addEventListener("click", (e) => { const bear = e.target.closest(".bear-mascot"); if (bear) poked(bear); });
     setFull(localStorage.getItem("bb_bear_full") === "1");
@@ -205,7 +215,9 @@
   function sizeBuddy() {
     if (!window.BearMascot) return;
     if (!panel) return; // signed out (unmount) while the media query fired
-    const scale = panel.classList.contains("is-full") && !phone.matches ? 5 : 2.5;
+    const scale = panel.classList.contains("is-full") && !phone.matches ? 4 : 2;
+    // His own strip above the bar (bear-chat.css --bear-room): the chat ends above it, so he never covers any text.
+    panel.style.setProperty("--bear-room", `${32 * scale + 6}px`); // 32 sprite pixels stand above the bar (bear-mascot.js GROUND)
     if (buddy?.scale === scale) return;
     buddy?.destroy();
     buddy = window.BearMascot.onChatBar({ bar: els.form, input: els.input, scale, label: "Poke Bear" });
@@ -246,6 +258,7 @@
     if (!panel) build();
     panel.hidden = false;
     launcher.hidden = true;
+    renderGuide();
     requestAnimationFrame(() => { panel.classList.add("is-open"); scrollDown(); els.input.focus(); });
   }
 
@@ -254,6 +267,7 @@
     panel.classList.remove("is-open");
     panel.hidden = true;
     if (launcher) { launcher.hidden = false; launcher.focus(); }
+    renderGuide();
   }
 
   function grow() {
@@ -277,13 +291,215 @@
   // ── Checklists and charts (show_checklist / show_chart, Extra in bear.ts) ──
   // A checklist is Bear's text with tick boxes the student keeps; a chart is drawn here from the student's own saved
   // data each time the chat renders, so its numbers are never the model's.
+  const ID = /^[a-z0-9-]{1,40}$/;
+  const okStep = (x) => x && ["read", "recall", "cards", "exam", "example", "test"].includes(x.kind) && typeof x.text === "string" &&
+    typeof x.title === "string" && ID.test(x.chapter) && (x.outcome == null || ID.test(x.outcome)) &&
+    (x.outcomes == null || (Array.isArray(x.outcomes) && x.outcomes.every((o) => ID.test(o)))) && Number.isFinite(x.minutes);
   const okExtra = (e) => e?.type === "checklist" ? typeof e.title === "string" && Array.isArray(e.items) && e.items.every((i) => typeof i === "string")
-    : e?.type === "chart" && ["scores", "week", "chapters"].includes(e.chart);
-  const extrasHtml = (m, at) => (m.extras || []).filter(okExtra).map((e, k) => (e.type === "checklist" ? checklistHtml(e, at, k) : chartHtml(e.chart))).join("");
+    : e?.type === "chart" ? ["scores", "week", "chapters"].includes(e.chart)
+    : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
+    : e?.type === "guide_review" && ID.test(e.chapter) && ID.test(e.outcome) && typeof e.title === "string" &&
+      Array.isArray(e.points) && e.points.every((x) => typeof x === "string");
+  const extrasHtml = (m, at) => (m.extras || []).filter(okExtra).map((e, k) => e.type === "checklist" ? checklistHtml(e, at, k)
+    : e.type === "chart" ? chartHtml(e.chart)
+    : e.type === "guide" ? `<div class="bear-extra"><p class="bear-extra-title">Guided study: ${esc(e.title)}</p><p class="bear-extra-note">${e.steps.length} steps. I'll take you to each one; press Done to move on.</p></div>`
+    : `<p class="bear-extra-note bear-added">Added next: ${esc(e.points.join("; "))}${e.example ? ", then a worked example" : ""}.</p>`).join("");
 
   // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
-  const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => (e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
-    : `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`)).join("");
+  const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
+    : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
+    : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
+    : `\n[Review added for ${e.outcome}: ${e.points.join("; ")}]`).join("");
+
+  // ── Guided study (start_guided_study / guide_review, bear.ts guideSteps) ──
+  // One step at a time: the card in the chat (or the pill when it's closed) takes the student to the place in the app,
+  // and Done moves on and goes to the next place. Kept for the tab, so it survives a reload.
+  const guideKey = `bb_bear_guide_${subject}`;
+  let guide = (() => {
+    try {
+      const g = JSON.parse(sessionStorage.getItem(guideKey) || "null");
+      return g && okExtra({ ...g, type: "guide" }) && Number.isInteger(g.at) && g.at >= 0 && g.at < g.steps.length &&
+        Number.isFinite(g.startedAt) && Number.isFinite(g.stepAt) ? g : null;
+    } catch { return null; }
+  })();
+  let pill = null;
+  const saveGuide = () => (guide ? sessionStorage.setItem(guideKey, JSON.stringify(guide)) : sessionStorage.removeItem(guideKey));
+  const step = () => guide?.steps[guide.at];
+  // The lesson clock: total time, and time on this step against its minutes (the coach card and the chat's card).
+  const mmss = (ms) => { const t = Math.max(0, Math.floor(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };
+  let ticker = null;
+  function tick() {
+    if (!guide) return;
+    const now = Date.now(), on = now - guide.stepAt;
+    for (const el of document.querySelectorAll("[data-clock=lesson]")) el.textContent = mmss(now - guide.startedAt);
+    for (const el of document.querySelectorAll("[data-clock=step]")) el.textContent = mmss(on);
+    for (const el of document.querySelectorAll("[data-clock-step]")) el.classList.toggle("is-over", on > step().minutes * 60_000);
+  }
+
+  function guideHtml(inCoach) {
+    const x = step();
+    const back = { read: "Back to notes", cards: "Back to cards", exam: "Back to question", test: "Start the test" }[x.kind];
+    return `<div class="bear-guide-head">
+        <span class="bear-guide-clock">Lesson <b data-clock="lesson">0:00</b><span aria-hidden="true"> · </span><span data-clock-step>this step <b data-clock="step">0:00</b> of ${Math.round(x.minutes)}:00</span></span>
+        <button type="button" class="bear-guide-x" data-guide="stop" aria-label="End the lesson" title="End the lesson">${svg("close")}</button>
+      </div>
+      <p class="bear-guide-count">Step ${guide.at + 1} of ${guide.steps.length}</p>
+      <p class="bear-guide-text">${esc(x.text)}</p>
+      <div class="bear-guide-actions">
+        ${x.kind === "test" ? "" : '<button type="button" class="bear-guide-done" data-guide="done">Done</button>'}
+        ${back && (inCoach || x.kind !== "test") ? `<button type="button" class="bear-guide-link" data-guide="go">${back}</button>` : ""}
+        ${inCoach ? '<button type="button" class="bear-guide-link" data-guide="ask">Ask Bear</button>' : ""}
+      </div>`;
+  }
+
+  // Bear stays on screen through the lesson: in the chat, the card sits at the top; with the chat closed (reading notes,
+  // doing cards), he's in the coach card beside them, saying exactly what to do.
+  let coachBuddy = null, said = "";
+  function renderGuide() {
+    if (els?.slot) els.slot.innerHTML = guide ? `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>` : "";
+    const showCoach = Boolean(guide && launcher && (!panel || panel.hidden));
+    document.body.classList.toggle("bear-guiding", showCoach);
+    if (guide && !ticker) ticker = setInterval(tick, 1000);
+    if (!guide && ticker) { clearInterval(ticker); ticker = null; }
+    if (!showCoach) {
+      document.body.style.removeProperty("--coach-room");
+      coachBuddy?.destroy?.();
+      pill?.remove();
+      pill = coachBuddy = null;
+      said = "";
+      return;
+    }
+    if (!pill) {
+      pill = document.createElement("aside");
+      pill.className = "bear-coach";
+      pill.setAttribute("aria-label", "Your lesson with Bear");
+      pill.innerHTML = `<span class="bear-coach-sprite" aria-hidden="true"></span><div class="bear-guide bear-coach-card"></div>
+        <p class="sr-only" aria-live="polite" data-coach-say></p>`;
+      document.body.appendChild(pill);
+      if (window.BearMascot) coachBuddy = new window.BearMascot(pill.querySelector(".bear-coach-sprite"), { scale: 1.6, anim: "idle" });
+    }
+    pill.querySelector(".bear-coach-card").innerHTML = guideHtml(true);
+    if (said !== step().text) pill.querySelector("[data-coach-say]").textContent = said = step().text; // read out once per step
+    tick();
+    // Room under the page and the notes to scroll their last lines clear of the card (bear-chat.css --coach-room).
+    document.body.style.setProperty("--coach-room", `${pill.offsetHeight + 24}px`);
+  }
+
+  function startGuide(e) {
+    const now = Date.now();
+    guide = { title: e.title, steps: e.steps, at: 0, startedAt: now, stepAt: now };
+    saveGuide();
+    renderGuide();
+    // No choices to make: a moment to read Bear's line, then he takes them to the first place.
+    const mine = guide;
+    setTimeout(() => { if (guide === mine && mine.at === 0) goStep(step()); }, 1500);
+  }
+
+  function insertReview(e) {
+    if (!guide) return;
+    const add = [{ kind: "read", chapter: e.chapter, outcome: e.outcome, title: e.title, minutes: 3,
+      text: `Go back over these in the ${e.title} notes: ${e.points.join("; ")}.` }];
+    if (e.example) add.push({ kind: "example", chapter: e.chapter, outcome: e.outcome, title: e.title, minutes: 5,
+      text: `A worked example on ${e.title}, then one like it for you to try.` });
+    guide.steps.splice(guide.at + 1, 0, ...add);
+    saveGuide();
+    renderGuide();
+  }
+
+  // Bear's course map names a subsection bio13-s1; the app's outcome for it is bio13-s1-core. Exact match first.
+  function appOutcome(chapter, sub) {
+    const los = (typeof SUBJECTS !== "undefined" ? SUBJECTS.find((c) => c.id === subject) : null)
+      ?.chapters.find((c) => c.id === chapter)?.learningOutcomes || [];
+    return (los.find((lo) => lo.id === sub) || los.find((lo) => lo.id.startsWith(`${sub}-`)))?.id || sub;
+  }
+
+  // Takes the student to the step's place. App functions are app.js globals (classic scripts share them).
+  function goStep(x) {
+    if (x.kind === "recall" || x.kind === "example") {
+      window.closeFullNotes?.();
+      open();
+      if (x.kind === "example") send(`Show me a worked example on ${x.title}.`);
+      else { els.input.placeholder = `What do you remember about ${x.title}?`; els.input.focus(); }
+      return;
+    }
+    close();
+    window.closeFullNotes?.();
+    if (x.kind === "test") {
+      const chapterOf = (o) => guide.steps.find((y) => y.outcome === o)?.chapter || x.chapter;
+      return window.startOutcomeTest?.((x.outcomes || []).map((o) => appOutcome(chapterOf(o), o)), x.minutes);
+    }
+    const hash = { read: "#notes", cards: "#flashcards", exam: "#exam" }[x.kind];
+    const then = () => {
+      if (x.kind === "read") window.openChapterNotes?.(x.chapter, appOutcome(x.chapter, x.outcome));
+      if (x.kind === "cards") window.openOutcomeFromOverview?.(x.chapter, appOutcome(x.chapter, x.outcome));
+      if (x.kind === "exam") { window.setExamView?.("chapter"); window.selectChapterFromOverview?.(x.chapter); pickExam(); }
+    };
+    if (location.hash === hash) then();
+    else { addEventListener("hashchange", () => setTimeout(then), { once: true }); location.hash = hash; }
+  }
+
+  // Bear picks the question: the first one the chapter view shows (already filtered to their level), highlighted.
+  function pickExam(tries = 0) {
+    const body = document.querySelector('[id^="exam-body-"]');
+    if (!body) { if (tries < 50) setTimeout(() => pickExam(tries + 1), 200); return; } // the exam bank may still be loading
+    const group = body.closest(".exam-group") || body;
+    document.querySelectorAll(".bear-picked").forEach((g) => g.classList.remove("bear-picked"));
+    group.classList.add("bear-picked");
+    group.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
+  function advance() {
+    if (!guide) return;
+    if (step().kind === "test" || guide.at + 1 >= guide.steps.length) {
+      guide = null;
+      saveGuide();
+      items.push({ role: "assistant", content: "That's the session done. Want me to plan the next one?" });
+      save();
+      open();
+      render();
+      return;
+    }
+    guide.at++;
+    guide.stepAt = Date.now();
+    saveGuide();
+    renderGuide();
+    goStep(step()); // Bear takes them to the next place, the end test included
+  }
+
+  // What Bear is told about where the student is, on each message they send during guided study.
+  function guideNote() {
+    const x = step();
+    if (!x) return null;
+    const where = `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: ${x.text}`;
+    if (x.kind === "recall") return { note: `${where} This message is what they remember of ${x.title} (${x.outcome}) with the notes closed: check it.]`, mark: true };
+    if (x.kind === "exam") return { note: `${where} If this is their answer, mark it against the marking scheme.]`, mark: true };
+    return { note: `${where}]` };
+  }
+
+  // The end test's score comes back here (app.js saveTestResult); Bear says what it means once the test screen closes.
+  let afterTest = false;
+  document.addEventListener("bb:test-saved", (e) => {
+    if (!guide || step()?.kind !== "test" || !e.detail?.guided || !launcher) return;
+    const studied = [...new Set(guide.steps.filter((x) => x.outcome).map((x) => x.title))];
+    const percent = Number(e.detail.percent) || 0;
+    const took = Math.round((Date.now() - guide.startedAt) / 60000);
+    guide = null;
+    saveGuide();
+    renderGuide();
+    afterTest = true;
+    send(`I got ${percent}% on the end test.`, { note: `[Guided study finished after ${took} min. End test on ${studied.join(", ")}: ${percent}%. ` +
+      "Tell them in a few lines how much of what they set out to learn that is, what to go back over, and offer to plan the next session.]" });
+  });
+  document.addEventListener("bb:test-closed", () => { if (afterTest && launcher) { afterTest = false; open(); } });
+
+  document.addEventListener("click", (e) => {
+    const act = e.target.closest?.("[data-guide]")?.dataset.guide;
+    if (!act || !guide) return;
+    if (act === "stop") { guide = null; saveGuide(); renderGuide(); }
+    if (act === "go") goStep(step());
+    if (act === "done") advance();
+    if (act === "ask") open();
+  });
 
   function checklistHtml(e, at, k) {
     const done = new Set(e.done || []);
@@ -364,6 +580,7 @@
     els.say.textContent = pending ? "Bear is looking it up." : error ? error
       : last?.role === "assistant" ? last.content + (last.support ? " Support numbers are shown below." : "")
       : last?.role === "card" ? "Support numbers are shown." : "";
+    renderGuide();
     scrollDown();
   }
   const scrollDown = () => { if (els.log) els.log.scrollTop = els.log.scrollHeight; };
@@ -371,16 +588,18 @@
   // A card already shown for this text since the student's last message (pressed Enter while Bear was answering).
   const cardFor = (text) => items.slice(items.findLastIndex((x) => x.role === "user") + 1).some((x) => x.role === "card" && x.for === text);
 
-  function send(raw) {
+  function send(raw, extra = guide ? guideNote() : null) {
     const text = String(raw || "").trim();
-    if (!text) return;
+    if (!text || !launcher) return;
+    if (!panel) { build(); panel.hidden = true; } // the end test's score can arrive before the chat was opened on this page
     if (busy) {
       // The card can't wait for the pending answer; the text stays in the box to send after.
       if (distressed(text) && !cardFor(text)) { items.push({ role: "card", for: text }); save(); render(true); }
       return;
     }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
-    items.push({ role: "user", content: text });
+    items.push({ role: "user", content: text, ...(extra?.note && { note: extra.note }), ...(extra?.mark && { mark: true }) });
+    if (els.input.dataset.ph) els.input.placeholder = els.input.dataset.ph; // a recall step's prompt goes once it's answered
     if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
     els.input.value = "";
@@ -395,14 +614,16 @@
     buddy?.thinking();
     render(true);
     const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
-      .map(({ role, content, extras }) => ({ role, content: content + shownNote(extras) })).slice(-MAX_SENT);
+      .map(({ role, content, extras, note }) => ({ role, content: content + shownNote(extras) + (note ? `\n${note}` : "") })).slice(-MAX_SENT);
+    // Marking what they wrote goes to Sonnet (bear.ts MARK_MODEL); everything else stays on Haiku.
+    const mark = items.findLast((m) => m.role === "user")?.mark === true;
     let error = "";
     try {
       const res = await fetch(simMode ? SIM_URL : endpoint(), {
         method: "POST",
         headers: await headers(),
         // The simulator has no database: it gets the study data here (live reads it from study_states).
-        body: JSON.stringify({ subject, messages, ...(simMode && { progress: window.serializeStudyUser?.(window.getCurrentUser?.()) }) }),
+        body: JSON.stringify({ subject, messages, ...(mark && { mark: true }), ...(simMode && { progress: window.serializeStudyUser?.(window.getCurrentUser?.()) }) }),
         signal: AbortSignal.timeout(90_000),
       });
       const body = await res.json().catch(() => ({}));
@@ -412,6 +633,10 @@
         items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card",
           extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra).slice(0, 3) });
         save();
+        for (const e of items.at(-1).extras) {
+          if (e.type === "guide") startGuide(e);
+          if (e.type === "guide_review") insertReview(e);
+        }
       }
     } catch (e) {
       error = e.status === 401 ? "Sign in to talk to Bear."

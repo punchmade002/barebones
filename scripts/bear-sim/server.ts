@@ -7,7 +7,7 @@
 // Like live, the browser sends the whole chat as text and nothing is kept here. Each request is a fresh Claude Code
 // session with the earlier turns written into the prompt as a transcript (live sends them as real turns).
 // No sign-in: it only listens on 127.0.0.1.
-import { dropRefused } from "../../supabase/functions/bear-chat/bear.ts";
+import { dropRefused, MARK_MODEL } from "../../supabase/functions/bear-chat/bear.ts";
 import { hasMap, MAX_MESSAGE_CHARS, simTurn } from "./sim.ts";
 
 const PORT = Number(Deno.env.get("PORT") || 8788);
@@ -38,7 +38,7 @@ async function handle(req: Request) {
     new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
   if (req.method !== "POST") return reply(405, { error: "method" });
-  let input: { subject?: unknown; messages?: unknown; progress?: unknown };
+  let input: { subject?: unknown; messages?: unknown; progress?: unknown; mark?: unknown };
   try {
     input = await req.json();
   } catch {
@@ -58,8 +58,8 @@ async function handle(req: Request) {
   const progress = input.progress && typeof input.progress === "object" ? await Deno.makeTempFile({ suffix: ".json" }) : null;
   if (progress) await Deno.writeTextFile(progress, JSON.stringify(input.progress));
   try {
-    const t = await simTurn({ subject, text: asPrompt(kept), progress, log: (line) => console.log(line) });
-    console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${t.support ? ", support card" : ""}`);
+    const t = await simTurn({ subject, text: asPrompt(kept), progress, model: input.mark === true ? MARK_MODEL : undefined, log: (line) => console.log(line) });
+    console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${input.mark === true ? ", marked on Sonnet" : ""}${t.support ? ", support card" : ""}`);
     return reply(200, { reply: t.reply, support: t.support, extras: t.extras });
   } catch (error) {
     console.error("bear-sim", (error as Error).message);

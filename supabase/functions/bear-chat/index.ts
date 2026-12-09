@@ -10,7 +10,7 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, dropRefused, type Extra, MAX_EXTRAS, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, dropRefused, type Extra, MARK_MODEL, MAX_EXTRAS, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
 
 const MAX_MESSAGES = 20; // older turns are dropped
 const MAX_MESSAGE_CHARS = 4000; // a student message
@@ -59,9 +59,9 @@ async function courseMap(subject: string) {
   return maps.get(subject) || null;
 }
 
-async function callModel(system: string, courseMapPrompt: string, messages: Msg[], lastStep: boolean) {
+async function callModel(system: string, courseMapPrompt: string, messages: Msg[], lastStep: boolean, model = MODEL) {
   const body = JSON.stringify({
-    model: MODEL,
+    model,
     max_tokens: 8000,
     output_config: { effort: "low" }, // chat: low effort holds quality and keeps replies quick
     tools: TOOLS,
@@ -123,7 +123,7 @@ async function handle(req: Request): Promise<Response> {
     if (who === "not-admin") return reply(403, { error: "admins_only" });
   }
 
-  let input: { subject?: unknown; messages?: unknown };
+  let input: { subject?: unknown; messages?: unknown; mark?: unknown };
   try {
     input = await req.json();
   } catch {
@@ -146,7 +146,8 @@ async function handle(req: Request): Promise<Response> {
     const rpc = (fn: string, args: Record<string, unknown>) => rest(`rpc/${fn}`, serviceKey(), serviceKey(), args);
     const result = await runChat(
       messages,
-      (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last),
+      // shortcut: mark is the browser's word (an admin pilot); give it a per-user cap before Bear opens to students.
+      (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last, input.mark === true ? MARK_MODEL : MODEL),
       (name, args) => runTool(name, args, { subject, rpc, progress, map: map.map, support: () => support = true,
         show: (e) => extras.length < MAX_EXTRAS && Boolean(extras.push(e)) }),
     );

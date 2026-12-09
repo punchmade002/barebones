@@ -3034,9 +3034,12 @@ function getTestScope(settings = getTestSettings()) {
 }
 
 function getTestPool(subject, chapters) {
-  // the level is in the key because the pool's exam questions are filtered by it
+  // the level is in the key because the pool's exam questions are filtered by it; the outcomes, because a guided
+  // study end test (startOutcomeTest) uses chapters cut down to the subsections studied
   const level = getCurrentUser()?.onboarding?.levels?.[subject.id] || "";
-  const key = `${subject.id}|${level}|${chapters.map((c) => c.id).join(",")}`;
+  const key = `${subject.id}|${level}|${chapters.map((c) => `${c.id}:${c.learningOutcomes.map((lo) => lo.id).join("+")}`).join(",")}`;
+  const outcomeIds = new Set(chapters.flatMap((c) => c.learningOutcomes.map((lo) => lo.id)));
+  const points = window.POINT_MCQS?.[subject.id];
   if (!testPoolCache.has(key)) {
     testPoolCache.set(key, TestBuilder.buildPool({
       subjectId: subject.id,
@@ -3046,7 +3049,8 @@ function getTestPool(subject, chapters) {
       examGroupsFor: getExamQuestionsForChapter,
       authoredFor: authoredQuestionsForChapter,
       prompts: window.FLASHCARD_TEST_PROMPTS || {},
-      pointMcqs: window.POINT_MCQS?.[subject.id],
+      // Point questions on these subsections only (a whole chapter keeps all of its own).
+      pointMcqs: points && Object.fromEntries(Object.entries(points).filter(([, q]) => !q.o || outcomeIds.has(q.o))),
     }));
   }
   return testPoolCache.get(key);
@@ -3396,21 +3400,37 @@ function closeTestDropdown(refocus) {
 
 // ── Running a test ──
 
-function startTest(retestItems) {
+// Bear's guided study ends with a short test on just the subsections studied: chapters cut down to those outcomes,
+// the student's saved test settings left alone. saveTestResult tells Bear the score (bb:test-saved).
+function startOutcomeTest(outcomeIds, minutes = 10) {
+  const subject = SUBJECTS.find((s) => s.id === selectedSubjectId);
+  if (!subject || !window.TestBuilder) return loadTestKit().then(() => startOutcomeTest(outcomeIds, minutes));
+  if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
+    return loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch(() => { (window.POINT_MCQS ||= {})[subject.id] = {}; })
+      .then(() => startOutcomeTest(outcomeIds, minutes));
+  }
+  const ids = new Set(outcomeIds);
+  const chapters = subject.chapters.map((ch) => ({ ...ch, learningOutcomes: (ch.learningOutcomes || []).filter((lo) => ids.has(lo.id)) }))
+    .filter((ch) => ch.learningOutcomes.length);
+  if (!chapters.length) return;
+  startTest(null, { subject, chapters, label: "Guided study: end test", minutes, mix: "flashcards", guided: true });
+}
+
+function startTest(retestItems, only) {
   if (!getCurrentUser()) return;
   // Tests draw on the subject's notes, flashcards and questions: wait for them first.
   if (!subjectPackReady(selectedSubjectId)) {
     openSubjectData(selectedSubjectId);
-    requestSubjectPack(selectedSubjectId).then(() => startTest(retestItems), (error) => console.error(error));
+    requestSubjectPack(selectedSubjectId).then(() => startTest(retestItems, only), (error) => console.error(error));
     return;
   }
   // Tests draw on past-paper questions, so wait for the subject's bank first.
   if (!examPackReady(selectedSubjectId)) {
-    requestExamPack(selectedSubjectId).then(() => startTest(retestItems));
+    requestExamPack(selectedSubjectId).then(() => startTest(retestItems, only));
     return;
   }
-  const settings = getTestSettings();
-  const scope = getTestScope(settings);
+  const settings = only ? { ...getTestSettings(), minutes: only.minutes, mix: only.mix } : getTestSettings();
+  const scope = only || getTestScope(settings);
   if (!scope.subject || !scope.chapters.length) return;
   const pool = getTestPool(scope.subject, scope.chapters);
   const test = retestItems
@@ -3436,6 +3456,7 @@ function startTest(retestItems) {
     timeUp: false,
     confirmQuit: false,
     clock: null,
+    guided: Boolean(only?.guided || (retestItems && activeTest?.guided)),
   };
   els.testScreen.classList.remove("hidden");
   document.body.classList.add("test-open");
@@ -3769,6 +3790,7 @@ function closeTestScreen() {
   els.testScreen.innerHTML = "";
   document.body.classList.remove("test-open");
   renderTestOverview();
+  document.dispatchEvent(new CustomEvent("bb:test-closed")); // Bear's guided study talks about the score after this
 }
 
 // ── Marking ──
@@ -4048,6 +4070,7 @@ function saveTestResult() {
   }
   // The preview profile is throwaway; saving it would surface as a legacy account.
   if (!isLocalTestPreview) persist();
+  document.dispatchEvent(new CustomEvent("bb:test-saved", { detail: { percent: summary.percent, label: activeTest.label, guided: activeTest.guided } }));
   activeTest.phase = "results";
   activeTest.summary = summary;
   activeTest.newlyLearned = newlyLearned;

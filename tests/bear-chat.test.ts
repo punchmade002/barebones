@@ -1,7 +1,7 @@
 // Bear chat logic (supabase/functions/bear-chat/bear.ts): tools against the real kb.sql on PGlite, the loop with a fake model.
 //     deno test -A tests/bear-chat.test.ts
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Block, LOST, MAX_STEPS, dropRefused, irishToday, type Msg, planCram, planText, readExtra, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
+import { type Block, LOST, MAX_STEPS, dropRefused, guideSteps, irishToday, type Msg, planCram, planText, readExtra, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
 
 const assert = (ok: unknown, msg: string) => { if (!ok) throw new Error(msg); };
 const assertEquals = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)}\n!==\n${JSON.stringify(b)}`);
@@ -170,4 +170,37 @@ Deno.test("checklists and charts are checked, capped, and drawn by the app", asy
   for (let i = 0; i < 4; i++) await runTool("show_chart", { chart: "week" }, ctx);
   assertEquals(shown.length, 3);
   assert((await runTool("show_chart", { chart: "week" }, ctx)).startsWith("Not shown"), "the 4th is refused to Bear");
+});
+
+Deno.test("guided study: read, recall, cards per subsection, an exam question per chapter, then an end test", () => {
+  const map = { chapters: [
+    { id: "c1", title: "Cells", subsections: [
+      { id: "c1-s1", title: "Membranes", minutes: 40, level: 30, cram: [[30, 20], [60, 20]] as [number, number][] },
+      { id: "c1-s2", title: "Organelles", minutes: 60, level: 80, cram: [[80, 60]] as [number, number][] },
+    ] },
+    { id: "c2", title: "Enzymes", subsections: [{ id: "c2-s1", title: "Active site", minutes: 30, level: 10, cram: [[10, 15], [45, 15]] as [number, number][] }] },
+  ] };
+  const g = guideSteps(map, ["c2", "c1"]);
+  if (typeof g === "string") throw new Error(g);
+  assertEquals(g.steps.map((s) => `${s.kind}:${s.outcome || s.chapter}`), [
+    "read:c2-s1", "recall:c2-s1", "cards:c2-s1", "exam:c2", // asked for c2 first
+    "read:c1-s1", "recall:c1-s1", "cards:c1-s1", "read:c1-s2", "recall:c1-s2", "cards:c1-s2", "exam:c1", "test:c2",
+  ]);
+  assertEquals(g.steps.at(-1)!.outcomes, ["c2-s1", "c1-s1", "c1-s2"]);
+  // 60 min: 9 for the end test, 51 left. Value order: c2-s1's first point (15 + 7 recall and cards), c1-s1's (20 + 7),
+  // then c2-s1's second (15) doesn't fit in the 2 left. No room for an exam question.
+  const cram = guideSteps(map, ["c1", "c2"], 60);
+  if (typeof cram === "string") throw new Error(cram);
+  assertEquals(cram.steps.map((s) => `${s.kind}:${s.outcome || s.chapter}:${s.minutes}`), [
+    "read:c1-s1:20", "recall:c1-s1:3", "cards:c1-s1:4", "read:c2-s1:15", "recall:c2-s1:3", "cards:c2-s1:4", "test:c1:9",
+  ]);
+  assert(cram.title.includes("about 58 min"), cram.title);
+  assert(cram.steps[0].text.includes("for 20 min"), "a cram says how long to read for");
+  const lots = guideSteps(map, ["c2"], 120); // 30 + 7 + 10 test = 47, so the full notes and an exam question fit
+  if (typeof lots === "string") throw new Error(lots);
+  assertEquals(lots.steps.map((s) => s.kind), ["read", "recall", "cards", "exam", "test"]);
+  assert(lots.steps[0].text.includes("top to bottom"), "nothing cut: the whole subsection");
+  assert(typeof guideSteps(map, ["nope"]) === "string", "unknown ids");
+  const r = readExtra("guide_review", { outcome: "c1-s2", points: ["ribosomes"], example: true }, map);
+  assertEquals(r, { type: "guide_review", chapter: "c1", outcome: "c1-s2", title: "Organelles", points: ["ribosomes"], example: true });
 });

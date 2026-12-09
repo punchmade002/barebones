@@ -49,7 +49,10 @@ async function turn(text: string) {
   const t = await simTurn({ subject, text, session, progress, model });
   if (t.session) Deno.writeTextFileSync(sessionFile, session = t.session); // only after a turn that worked
   return t.reply + (t.support ? "\n[support card shown]" : "") +
-    t.extras.map((e) => (e.type === "chart" ? `\n[chart: ${e.chart}]` : `\n[checklist: ${e.title}]\n${e.items.map((i) => `  [ ] ${i}`).join("\n")}`)).join("");
+    t.extras.map((e) => e.type === "chart" ? `\n[chart: ${e.chart}]`
+      : e.type === "checklist" ? `\n[checklist: ${e.title}]\n${e.items.map((i) => `  [ ] ${i}`).join("\n")}`
+      : e.type === "guide" ? `\n[guided study: ${e.title}]\n${e.steps.map((x, i) => `  ${i + 1}. ${x.text}`).join("\n")}`
+      : `\n[review added: ${e.points.join("; ")}${e.example ? " + worked example" : ""}]`).join("");
 }
 
 if (message) {
