@@ -616,7 +616,11 @@ Biology first, then subject by subject, like the notes and exam-bank rebuilds.
    from the JS files; exam questions and schemes from the rebuild state).
 2. **Bear chat**: `bear-chat` Edge Function, system prompt with personality,
    course map + prompt caching, tools for lookup / test / open / mark; plain chat
-   window.
+   window. *Started 2026-12-09:* `supabase/functions/bear-chat/` has the
+   function (admins only via `is_admin()`, browser sends the conversation, nothing
+   stored), the system prompt, and the `search` / `get_section` / `get_progress`
+   tools (`tests/bear-chat.test.ts`). Still to do: bans checker, `mark_answer`,
+   browser actions (`start_test`, `open`), support card, chat window.
 3. **Mastery**: point-MCQ diagnostic, per-point score storage, tests record
    per-point results, wire the exam-part Crunch tags into test items.
    Root-cause diagnosis (distractor diagnoses in `point_mcqs.py`, diagnosis in
