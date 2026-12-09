@@ -1,0 +1,226 @@
+/* Bear's chat window (bear-chat.js). Loaded on demand, only for people who can use Bear. Tokens from styles.css. */
+
+.bear-launch {
+  position: fixed;
+  right: 1.25rem;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  z-index: 110;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 1.05rem 0.35rem 0.45rem;
+  font: 600 0.9rem/1 var(--font);
+  color: var(--ink);
+  background: var(--panel);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  box-shadow: var(--s2);
+  cursor: pointer;
+  transition: transform var(--t) var(--ease), border-color var(--t) var(--ease), box-shadow var(--t) var(--ease);
+}
+.bear-launch:hover { transform: translateY(-2px); border-color: var(--accent-light); box-shadow: var(--s3); }
+.bear-launch:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 3px; }
+.bear-launch[hidden] { display: none; }
+.bear-launch-sprite {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--accent-xlight);
+}
+
+.bear-panel {
+  position: fixed;
+  right: 1.25rem;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  z-index: 115;
+  display: flex;
+  flex-direction: column;
+  width: min(26rem, calc(100vw - 2.5rem));
+  height: min(40rem, calc(100dvh - 2.5rem));
+  background: var(--panel);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-xl);
+  box-shadow: var(--s3);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  transform-origin: bottom right;
+  transition: opacity 0.24s var(--ease), transform 0.24s var(--ease);
+}
+.bear-panel.is-open { opacity: 1; transform: none; }
+.bear-panel[hidden] { display: none; }
+
+.bear-head {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.85rem 0.75rem 0.85rem 1.25rem;
+  border-bottom: 1.5px solid var(--line);
+}
+.bear-title { flex: 1; min-width: 0; }
+.bear-title h2 { margin: 0; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; color: var(--ink); }
+.bear-title p { margin: 0.1rem 0 0; font-size: 0.78rem; color: var(--muted); }
+.bear-icon-btn {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  color: var(--ink-2);
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background var(--t) var(--ease), color var(--t) var(--ease);
+}
+.bear-icon-btn:hover { background: var(--accent-xlight); color: var(--accent-strong); }
+.bear-icon-btn:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 1px; }
+
+.bear-log {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  /* Bottom room for the bear standing on the input bar */
+  padding: 1.1rem 1.25rem 5.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.bear-msg { max-width: 92%; font-size: 0.95rem; line-height: 1.55; overflow-wrap: anywhere; }
+.bear-msg p { margin: 0; }
+.bear-msg p + p { margin-top: 0.6rem; }
+.bear-msg.from-bear { align-self: flex-start; color: var(--ink-2); }
+.bear-msg.from-student {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 0.55rem 0.85rem;
+  color: var(--ink);
+  background: var(--accent-xlight);
+  border-radius: var(--r-md) var(--r-md) var(--r-xs) var(--r-md);
+}
+
+.bear-empty p { margin: 0 0 0.85rem; font-size: 0.95rem; line-height: 1.55; color: var(--ink-2); }
+.bear-starters { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.bear-starter {
+  padding: 0.35rem 0.75rem;
+  font: 500 0.82rem/1.3 var(--font);
+  color: var(--accent-strong);
+  text-align: left;
+  background: var(--accent-xxlight);
+  border: 1.5px solid var(--accent-light);
+  border-radius: var(--r-full);
+  cursor: pointer;
+  transition: background var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+.bear-starter:hover { background: var(--accent-xlight); border-color: var(--accent-edge); }
+
+.bear-status { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.bear-status.is-error { color: var(--danger); }
+.bear-status button {
+  margin-left: 0.35rem;
+  padding: 0;
+  font: 600 0.85rem var(--font);
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* The support card is deliberately calm: no orange, no jokes, plain rows a phone can dial. */
+.bear-support {
+  padding: 1rem 1rem 0.5rem;
+  color: var(--ink);
+  background: var(--panel-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-lg);
+}
+.bear-support h3 { margin: 0 0 0.25rem; font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; }
+.bear-support > p { margin: 0 0 0.5rem; font-size: 0.85rem; line-height: 1.45; color: var(--ink-2); }
+.bear-support ul { margin: 0; padding: 0; list-style: none; }
+.bear-support li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  border-top: 1px solid var(--line);
+}
+.bear-support-num { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.bear-support-detail { font-size: 0.8rem; color: var(--muted); }
+.bear-support-acts { display: flex; flex-shrink: 0; gap: 0.35rem; }
+.bear-support-act {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--panel);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+}
+.bear-support-act:hover { border-color: var(--ink-2); }
+.bear-support-act:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 2px; }
+
+.bear-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: var(--panel);
+  border-top: 1.5px solid var(--line);
+}
+.bear-input {
+  flex: 1;
+  min-height: 2.75rem;
+  max-height: 10rem;
+  padding: 0.65rem 0.85rem;
+  font: 400 16px/1.4 var(--font); /* 16px so iOS doesn't zoom on focus */
+  color: var(--ink);
+  resize: none;
+  background: var(--panel-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease);
+}
+.bear-input:focus { outline: none; background: var(--panel); border-color: var(--accent-light); }
+.bear-input::placeholder { color: var(--muted); }
+.bear-send {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: var(--r-md);
+  box-shadow: var(--so);
+  cursor: pointer;
+  transition: background var(--t) var(--ease), transform var(--t) var(--ease);
+}
+.bear-send:hover:not(:disabled) { background: var(--accent-strong); transform: translateY(-1px); }
+.bear-send:disabled { opacity: 0.5; cursor: default; box-shadow: none; }
+.bear-send:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 640px) {
+  .bear-panel {
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+  }
+  .bear-bar { padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bear-launch, .bear-panel { transition: none; }
+}

@@ -663,6 +663,7 @@ async function refreshFeedbackAdmin() {
   }
   els.openFeedbackInbox.classList.toggle("hidden", !isFeedbackAdmin);
   els.openUsageStats.classList.toggle("hidden", !isFeedbackAdmin);
+  window.BarebonesBear?.setAccess(isFeedbackAdmin); // Bear chat is admin-only until token limits exist
   // Kept on the local user so the next load paints an admin's theme before this check returns
   const user = getCurrentUser();
   if (user && Boolean(user.isAdmin) !== isFeedbackAdmin) {

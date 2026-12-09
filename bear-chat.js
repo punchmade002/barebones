@@ -59,7 +59,7 @@
   function asset(url) {
     if (!assets.has(url)) {
       assets.set(url, new Promise((resolve, reject) => {
-        const css = url.endsWith(".css");
+        const css = url.split("?")[0].endsWith(".css");
         const el = document.createElement(css ? "link" : "script");
         if (css) { el.rel = "stylesheet"; el.href = url; } else { el.src = url; }
         el.onload = resolve;

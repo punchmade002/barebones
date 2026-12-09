@@ -291,10 +291,10 @@
             <img class="ob-logo" src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
             ${editing ? `<button type="button" class="ob-close" data-ob-close aria-label="Close without saving">${icon("close")}</button>` : ""}
           </div>
-          <ol class="ob-rail" aria-label="Planner progress">
-            ${STEPS.map((s, i) => `<li class="ob-rail-step" data-rail="${i}"><span class="ob-rail-dot">${icon(s.icon)}</span><span class="ob-rail-label">${s.kicker}</span></li>`).join("")}
-          </ol>
-          <div class="ob-rail-track" aria-hidden="true"><span class="ob-rail-fill"></span></div>
+          <div class="pl-progress" role="progressbar" aria-label="Planner progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="pl-progress-track"><span class="ob-rail-fill"></span></div>
+            <b class="pl-progress-num">0%</b>
+          </div>
         </header>
         <div class="ob-stage"></div>
         <aside class="pl-bear" aria-live="polite">
@@ -477,11 +477,10 @@
       backBtn.tabIndex = stepIndex === 0 ? -1 : 0;
       nextBtn.disabled = !isDone() && !isValid(stepId());
       nextBtn.querySelector("span").textContent = isDone() ? "Looks right" : stepIndex === STEPS.length - 1 ? "See my week" : "Continue";
-      root.querySelector(".ob-rail-fill").style.setProperty("--p", String(Math.min(1, stepIndex / (STEPS.length - 1))));
-      root.querySelectorAll(".ob-rail-step").forEach((el, i) => {
-        el.classList.toggle("is-done", i < stepIndex);
-        el.classList.toggle("is-current", i === stepIndex);
-      });
+      const pct = Math.round((Math.min(stepIndex, STEPS.length) / STEPS.length) * 100); // the summary is 100%
+      root.querySelector(".ob-rail-fill").style.setProperty("--p", String(pct / 100));
+      root.querySelector(".pl-progress").setAttribute("aria-valuenow", String(pct));
+      root.querySelector(".pl-progress-num").textContent = `${pct}%`;
       setTip();
     }
 
