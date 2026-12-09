@@ -376,9 +376,19 @@ students, so the app decides. Opening the app to studying what you promised is
 **one click**.
 
 - **Bear gets to know the student.** He starts from the onboarding answers
-  (year, subjects, levels, priority subject in `study_states.onboarding`) and
-  asks in chat for target results and **when they're free**: which days and what
-  times. Onboarding no longer asks for study days (step removed 2026-12-08);
+  (year, subjects, levels, priority subject in `study_states.onboarding`). Then
+  the **planner intake** (`planner.js`, added 2026-12-09; shown after onboarding
+  once `BEAR_LIVE` is on in app.js; preview with `?preview=planner`) asks, one
+  screen each: current grade and goal per subject, minutes free on each day,
+  favourite time of day, school study periods (a distinct question, with how
+  many a week), short gaps (bus or train, lunch, free classes, before school,
+  waiting around), and scope (everything, most Crunch marks first, with any
+  subject left out). Bear gives a tip on every screen that reacts to the
+  answers, and each tip becomes a plan rule. The answers and the outline
+  (`shape()`: weekly minutes, 45-minute blocks, time per subject weighted by
+  the gap to the goal, the rules with their LEARNING.md articles) are saved in
+  `planIntake`; `write_plan` starts from that. Bear still asks in chat for mock
+  and coursework dates. Onboarding no longer asks for study days (step removed 2026-12-08);
   the planner owns the schedule. Older accounts may still have a `studyDays`
   field from onboarding, which the planner ignores.
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide

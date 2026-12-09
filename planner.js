@@ -28,7 +28,7 @@
   };
 
   const DAYS = [["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["sat", "Sat"], ["sun", "Sun"]];
-  const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1½h"], [120, "2h"], [180, "3h+"]];
+  const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1.5h"], [120, "2h"], [180, "3h+"]];
   const TIMES = [
     { id: "morning", label: "Early morning", hint: "Before school", icon: "sunrise" },
     { id: "afternoon", label: "After school", hint: "Bag down, straight in", icon: "sun" },
@@ -283,7 +283,7 @@
         return `<div class="ob-level-row pl-row ${a.exempt.includes(s.id) ? "is-off" : ""}" style="--i:${i}">
           <span class="ob-level-icon">${icon(s.id)}</span>
           <span class="ob-level-name">${esc(s.title)}${kind === "goal" && now ? `<small>now ${grade(s, now)}</small>` : ""}</span>
-          <div class="pl-chips" role="radiogroup" aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}">
+          <div class="pl-chips pl-chips-grades" role="radiogroup" aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}">
             ${GRADES.map((g) => `<button type="button" class="pl-chip ${picked === g ? "is-on" : ""} ${kind === "goal" && now === g ? "is-now" : ""} ${kind === "goal" && now && g < now && g >= picked ? "is-climb" : ""}"
               role="radio" aria-checked="${picked === g}" data-${kind}="${s.id}" data-v="${g}">${grade(s, g)}</button>`).join("")}
             ${kind === "now" ? `<button type="button" class="pl-chip pl-chip-wide ${picked === 0 ? "is-on" : ""}" role="radio" aria-checked="${picked === 0}" data-now="${s.id}" data-v="0">Not sure</button>` : ""}
@@ -310,7 +310,7 @@
           <div class="ob-level-row pl-row pl-day ${a.days[d] ? "" : "is-off"}" style="--i:${i}">
             <span class="pl-day-name">${label}</span>
             <div class="pl-chips" role="radiogroup" aria-label="${label}">
-              ${DURATIONS.map(([m, l]) => `<button type="button" class="pl-chip pl-chip-wide ${(a.days[d] || 0) === m ? "is-on" : ""}" role="radio" aria-checked="${(a.days[d] || 0) === m}" data-day="${d}" data-v="${m}">${l}</button>`).join("")}
+              ${DURATIONS.map(([m, l]) => `<button type="button" class="pl-chip pl-chip-wide ${(a.days[d] || 0) === m ? "is-on" : ""} ${m ? "" : "is-zero"}" role="radio" aria-checked="${(a.days[d] || 0) === m}" data-day="${d}" data-v="${m}">${l}</button>`).join("")}
             </div>
           </div>`).join("")}</div>
           <p class="ob-meta"><span class="ob-meta-num">${hours(total)}</span> a week</p>`;

@@ -5798,6 +5798,7 @@ body.onboarding-open .timer-widget {
 }
 
 .pl-chip {
+  width: auto;
   min-width: 34px;
   height: 32px;
   padding: 0 0.4rem;
@@ -5828,6 +5829,7 @@ body.onboarding-open .timer-widget {
 }
 
 .pl-day { grid-template-columns: 3.2rem 1fr; }
+.pl-chip.is-on.is-zero { border-color: var(--line); background: var(--panel-3); color: var(--muted); box-shadow: none; }
 .pl-day-name { font-weight: 700; letter-spacing: -0.01em; }
 
 .pl-tiles { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
@@ -5850,6 +5852,10 @@ body.onboarding-open .timer-widget {
 .pl-stepper > span { margin-right: auto; }
 .pl-stepper .ob-meta-num { min-width: 2ch; text-align: center; font-size: 1.2rem; }
 .pl-step-btn {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  line-height: 1;
   width: 34px;
   height: 34px;
   border: 1.5px solid var(--line);
@@ -5982,6 +5988,10 @@ body.onboarding-open .timer-widget {
   .pl-row { grid-template-columns: auto 1fr; }
   .pl-row .pl-chips { grid-column: 1 / -1; justify-content: flex-start; }
   .pl-day { grid-template-columns: 1fr; }
+  .pl-chips-grades { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; }
+  .pl-chips-grades .pl-chip-wide { grid-column: 1 / -1; }
+  .pl-day .pl-chips { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 100%; }
+  .pl-chip { min-width: 0; padding: 0 0.2rem; }
   .pl-stats { grid-template-columns: 1fr 1fr 1fr; }
   .pl-stats b { font-size: 1.3rem; }
   .pl-bars li { grid-template-columns: 5.5rem 1fr 2.6rem; }
