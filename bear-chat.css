@@ -126,6 +126,20 @@ body.test-open .bear-launch { display: none; }
 
 .bear-status { margin: 0; font-size: 0.85rem; color: var(--muted); }
 .bear-status.is-error { color: var(--danger); }
+/* Bear at work (bear-chat.js THINKING): a pencil writing, and the line shimmering like ink drying. */
+.bear-status.is-thinking { display: flex; align-items: center; gap: 0.45rem; }
+.bear-pencil { display: inline-block; color: var(--accent); font-size: 1rem; transform-origin: 20% 80%; animation: bear-write 0.9s ease-in-out infinite; }
+.bear-status [data-think] {
+  background: linear-gradient(100deg, var(--muted) 35%, var(--accent-strong, var(--accent)) 50%, var(--muted) 65%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: bear-shimmer 2.4s linear infinite;
+}
+@keyframes bear-write { 0%, 100% { transform: translateX(0) rotate(0); } 50% { transform: translateX(3px) rotate(-12deg); } }
+@keyframes bear-shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .bear-pencil, .bear-status [data-think] { animation: none; }
+  .bear-status [data-think] { color: var(--muted); background: none; }
+}
 .bear-status button {
   margin-left: 0.35rem;
   padding: 0;

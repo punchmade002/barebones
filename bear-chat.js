@@ -100,7 +100,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=17"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=18"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -114,6 +114,7 @@
   }
 
   function unmount() {
+    thinking(false);
     close();
     gen++;
     items = [];
@@ -525,12 +526,15 @@
   // Bear marks a past-paper question the student typed on (app.js examAnswersFor), on Sonnet, against its own scheme.
   async function markExam(id) {
     if (!launcher) return;
-    // The answer spaces and the question have to be loaded to read what was typed (Mark it can come after a reload).
+    // The answer spaces and the question have to be loaded to read what was typed (Mark it can come after a reload);
+    // Bear looks busy meanwhile, so the button doesn't seem dead.
+    open();
+    if (!busy) render(true);
     await Promise.all([window.loadExamAreas?.(subject),
       window.examPackReady && !window.examPackReady(subject) ? window.requestExamPack?.(subject) : null]);
     const q = window.examAnswersFor?.(id);
-    if (!q || !launcher) return;
-    open();
+    if (!launcher) return;
+    if (!q) return render(busy, busy ? "" : "That question couldn't be loaded just now. Try Mark it again in a moment.");
     const filled = q.answers.filter((a) => a.text.trim()).map((a) => ({ label: a.label, text: a.text.trim().replace(/\s+/g, " ") }));
     if (!filled.length) return render(false, "Type your answers into the spaces on the paper first, then press Mark it.");
     const { texts, cut } = shareOut(filled, MAX_CHARS - 60 - `Mark my answers to ${q.source}.`.length);
@@ -632,8 +636,33 @@
         ${tests.map((t) => `<tr><td>${esc(day(t))}</td><td>${esc(t.label || "Test")}</td><td>${t.percent}%</td></tr>`).join("")}</tbody></table></details></div>`;
   }
 
+  // What Bear's doing while an answer is on its way: a line from the Leaving Cert every couple of seconds, from a
+  // random start so it isn't the same opener each time. Screen readers hear one plain line, not each change.
+  const THINKING = [
+    "Consulting the marking scheme…", "Reading the question twice…", "Underlining the command word…",
+    "Flicking through past papers…", "Checking the Chief Examiner's report…", "Counting up the marks…",
+    "Sharpening the HB pencil…", "Highlighting the key terms…", "Drawing a labelled diagram…",
+    "Peeking at the log tables…", "Asking the superintendent for more paper…", "Filling in the answer book…",
+    "Writing it out in full sentences…", "Making a mind map…", "Shuffling the flashcards…",
+    "Revising in the study hall…", "Working out the H1 answer…", "Showing all the workings…",
+    "Leaving a line between answers…", "Doing the sums for the CAO points…",
+  ];
+  let thinkAt = 0, thinkTimer = 0;
+  function thinking(on) {
+    if (!on) { clearInterval(thinkTimer); thinkTimer = 0; return; }
+    if (thinkTimer) return;
+    thinkAt = Math.floor(Math.random() * THINKING.length);
+    thinkTimer = setInterval(() => {
+      const line = els.log?.querySelector("[data-think]");
+      if (!line) return thinking(false);
+      thinkAt = (thinkAt + 1) % THINKING.length;
+      line.textContent = THINKING[thinkAt];
+    }, 2400);
+  }
+
   function render(pending = false, error = "") {
     if (!panel) return;
+    thinking(pending); // first, so the opening line is the random one
     const html = items.map((m, at) => {
       if (m.role === "card") return supportCard();
       if (m.role === "user") return `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`;
@@ -643,7 +672,7 @@
       <div class="bear-starters">${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
-    const status = pending ? `<p class="bear-status">Bear is looking it up…</p>`
+    const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
     els.log.innerHTML = empty + html + status;
     els.send.disabled = busy;
