@@ -71,3 +71,4 @@ for await (const chunk of Deno.stdin.readable.pipeThrough(new TextDecoderStream(
     }
   }
 }
+Deno.exit(0); // PGlite would otherwise keep the process alive for seconds after Claude Code hangs up
