@@ -179,6 +179,11 @@ test("a points target gets the least-effort goals, judged by how many students r
     assert.ok(r.counted.length <= 6);
     assert.ok(Math.abs(effort(subs, now, r.goal) - cheapest(subs, now, target)) < 1e-9, `${target} is the cheapest route`);
   }
+  // A low target: nothing moves, and the six that count are the real best six, Maths and its bonus included.
+  const low = goalsForPoints(subs, { english: 3, irish: 3, maths: 3, biology: 3, art: 3, history: 3, business: 3 }, 300);
+  assert.equal(low.counted.length, 6);
+  assert.ok(low.counted.includes("maths"));
+  assert.ok(!low.counted.includes("irish"), "an O3 is the weakest");
   // Already there: nothing has to move.
   const easy = goalsForPoints(subs, now, 200);
   assert.deepEqual({ ...easy.goal }, now);

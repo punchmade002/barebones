@@ -379,10 +379,15 @@ students, so the app decides. Opening the app to studying what you promised is
   (year, subjects, levels, priority subject in `study_states.onboarding`). Then
   the **planner intake** (`planner.js`, added 2026-12-09; shown after onboarding
   once `BEAR_LIVE` is on in app.js; preview with `?preview=planner`) asks, one
-  screen each: current grade and goal per subject, minutes free on each day,
-  favourite time of day, school study periods (a distinct question; each one
-  gets its day, start time and length), short gaps (bus or train, lunch, free classes, before school,
-  waiting around), and scope (everything, most Crunch marks first, with any
+  screen each: current grade and goal per subject (grade sliders, H8 to H1,
+  with "Not sure" on the current grade; the goal screen can take a CAO points
+  target instead, saved as `pointsTarget`: `goalsForPoints()` picks the goals
+  that reach it from the best six with least effort, effort being how much
+  rarer the goal grade is than the current one nationally, from grade-stats.js),
+  minutes free on each day,
+  favourite time of day, school study periods (a distinct question: how many a
+  week and how long each; they're spread Mon to Fri with no start time), short
+  gaps (bus or train, lunch, before school), and scope (everything, most Crunch marks first, with any
   subject left out). Bear gives a tip on every screen that reacts to the
   answers, and each tip becomes a plan rule. The answers and the outline
   (`shape()`: weekly minutes, 45-minute blocks, time per subject weighted by

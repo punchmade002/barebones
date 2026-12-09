@@ -160,16 +160,17 @@
       const goal = Object.fromEntries(subjects.map((s) => [s.id, 1]));
       return { goal, points: pointsOf(subjects, goal), counted: [], reached: false };
     }
-    const goal = {}, counted = [];
+    const goal = {};
     let p = target;
     for (let i = subjects.length - 1; i >= 0; i--) {
       const f = steps[i][k][p];
       const s = subjects[i];
       goal[s.id] = f.g || now[s.id];
-      if (f.g) counted.push(s.id);
       k = f.k;
       p = f.p;
     }
+    // The six that count are the best six of the goals, not the DP's path (a subject that sits out can still score).
+    const counted = [...subjects].sort((x, y) => caoPoints(y, goal[y.id]) - caoPoints(x, goal[x.id])).slice(0, COUNTED).map((s) => s.id);
     return { goal, points: pointsOf(subjects, goal), counted, reached: true };
   }
 
@@ -343,6 +344,7 @@
     };
     a.skipSome = Object.keys(a.skipped); // subjects on "Skip some"; "Study everything" is the default
     const goalTouched = new Set(Object.keys(a.goal));
+    let handGoals = null; // their grade-by-grade goals, kept while they look at a points target
     // A goal they haven't set yet sits one grade above where they are (H3 if they're not sure).
     const defaultGoals = () => subjects.forEach((s) => {
       if (!goalTouched.has(s.id)) a.goal[s.id] = a.now[s.id] ? Math.max(1, a.now[s.id] - 1) : 3;
@@ -405,7 +407,10 @@
     const bubble = root.querySelector(".pl-bear-text");
     const sprite = root.querySelector(".pl-bear-sprite");
     loadScript("./crunch-chapters.js?v=1", "CRUNCH_CHAPTERS").then(() => { a.crunch = window.CRUNCH_CHAPTERS || null; });
-    loadScript("./grade-stats.js?v=1", "BB_GRADE_STATS").then(() => { a.typical = Object.fromEntries(subjects.map((s) => [s.id, medianGrade(s)])); });
+    loadScript("./grade-stats.js?v=1", "BB_GRADE_STATS").then(() => {
+      a.typical = Object.fromEntries(subjects.map((s) => [s.id, medianGrade(s)]));
+      if (root.isConnected && !isDone()) refresh(); // the "Not sure" medians and the Top x% labels need the figures
+    });
     loadScript("./mascot/bear/bear-mascot.js", "BearMascot").then(() => {
       if (!window.BearMascot || !root.isConnected) return;
       bear = new window.BearMascot(sprite, { scale: 2, anim: "idle" });
@@ -430,6 +435,7 @@
       if (id === "days") return DAYS.some(([d]) => a.days[d] > 0) || a.studyPeriods.has === true;
       if (id === "time") return Boolean(a.bestTime);
       if (id === "periods") return a.studyPeriods.has === false || (a.studyPeriods.has === true && a.studyPeriods.slots.length > 0);
+      if (id === "goal") return a.goalMode !== "points" || a.points > 0;
       if (id === "scope") return subjects.some((s) => !isOut(a, s));
       return true;
     }
@@ -520,7 +526,7 @@
         </div>`;
       }).join("")}</div>
       <p class="ob-meta"><span class="ob-meta-num">${plan.points}</span> points from these grades</p>
-      <button type="button" class="pl-add" data-goalmode="grades">Adjust grade by grade</button>`;
+      <button type="button" class="pl-add" data-goalmode="grades" data-keep>Adjust grade by grade</button>`;
     }
 
     function tiles(items, isOn, attr, cls = "") {
@@ -565,9 +571,9 @@
           (v) => (v === "yes" ? sp.has === true : sp.has === false), "data-periods", "pl-tiles-2")}
           ${sp.has ? `<div class="pl-periods">
             <div class="pl-stepper"><span>How many a week</span>
-              <button type="button" class="pl-chip pl-step" data-pcount="-1" aria-label="One fewer study period" ${n <= 1 ? "disabled" : ""}>&minus;</button>
+              <button type="button" class="pl-chip pl-step" data-pcount="-1" aria-label="One fewer study period, ${n} now" aria-disabled="${n <= 1}">&minus;</button>
               <b class="ob-meta-num" aria-live="polite">${n}</b>
-              <button type="button" class="pl-chip pl-step" data-pcount="1" aria-label="One more study period" ${n >= MAX_PERIODS ? "disabled" : ""}>+</button>
+              <button type="button" class="pl-chip pl-step" data-pcount="1" aria-label="One more study period, ${n} now" aria-disabled="${n >= MAX_PERIODS}">+</button>
             </div>
             <div class="pl-stepper"><span>How long is each</span><div class="pl-chips" role="radiogroup" aria-label="Length of each study period">
               ${PERIOD_LENGTHS.map((m) => `<button type="button" class="pl-chip pl-chip-wide ${sp.minutes === m ? "is-on" : ""}" role="radio" aria-checked="${sp.minutes === m}" data-plen="${m}">${hours(m)}</button>`).join("")}
@@ -680,6 +686,7 @@
     }
 
     function finish() {
+      if (a.goalMode === "points") solvePoints(); // scope may have dropped a subject since the goal step
       const result = {
         now: { ...a.now },
         goal: { ...a.goal },
@@ -866,6 +873,8 @@
     }
 
     root.addEventListener("click", (event) => {
+      // A tap on a "Not sure" slider without moving it still means "this one".
+      if (event.target.matches?.(".pl-range[data-now]") && !a.now[event.target.dataset.now]) return moveSlider(event.target);
       const t = event.target.closest("button");
       if (!t || !root.contains(t)) return;
       const d = t.dataset;
@@ -873,10 +882,20 @@
       if (d.obNext != null) return go(1);
       if (d.obBack != null) return go(-1);
 
-      if (d.unsure) { a.now[d.unsure] = 0; defaultGoals(); }
-      else if (d.goalmode) {
+      if (d.unsure) {
+        // A toggle: off sets the grade the thumb is showing (the median), so they can then slide from there.
+        a.now[d.unsure] = a.now[d.unsure] ? 0 : medianGrade(subjects.find((s) => s.id === d.unsure));
+        defaultGoals();
+      } else if (d.goalmode) {
+        if (d.goalmode === "points" && a.goalMode !== "points") {
+          handGoals = { goal: { ...a.goal }, touched: new Set(goalTouched) }; // the route mustn't cost them their own goals
+          if (!a.points) a.points = Math.round(pointsOf(kept(), a.goal) / 5) * 5;
+        } else if (d.goalmode === "grades" && a.goalMode === "points" && d.keep == null && handGoals) {
+          Object.assign(a.goal, handGoals.goal);
+          goalTouched.clear();
+          handGoals.touched.forEach((id) => goalTouched.add(id));
+        }
         a.goalMode = d.goalmode;
-        if (d.goalmode === "points" && !a.points) a.points = Math.round(pointsOf(kept(), a.goal) / 5) * 5;
       }
       else if (d.day) a.days[d.day] = Number(d.v);
       else if (d.time) a.bestTime = d.time;
@@ -887,13 +906,16 @@
       else if (d.plen) setPeriods(a.studyPeriods.slots.length, Number(d.plen));
       else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
       else if (d.commute) a.commuteMinutes = Number(d.commute);
-      else if (d.mode) {
-        a.skipSome = a.skipSome.filter((id) => id !== d.mode);
-        if (d.v === "some") a.skipSome.push(d.mode);
-        else delete a.skipped[d.mode]; // back to everything
-      } else if (d.chapter) {
-        const cur = a.skipped[d.chapter] || [];
-        a.skipped[d.chapter] = cur.includes(d.v) ? cur.filter((id) => id !== d.v) : [...cur, d.v];
+      else if (d.mode || d.chapter) {
+        if (d.mode) {
+          a.skipSome = a.skipSome.filter((id) => id !== d.mode);
+          if (d.v === "some") a.skipSome.push(d.mode);
+          else delete a.skipped[d.mode]; // back to everything
+        } else {
+          const cur = a.skipped[d.chapter] || [];
+          a.skipped[d.chapter] = cur.includes(d.v) ? cur.filter((id) => id !== d.v) : [...cur, d.v];
+        }
+        if (a.goalMode === "points") solvePoints(); // the target now falls on the subjects still in
       }
       else return;
       refresh();
@@ -904,7 +926,9 @@
       const t = event.target;
       if (t.dataset?.now || t.dataset?.goal) return moveSlider(t);
       if (t.dataset?.points == null) return;
-      a.points = Math.max(0, Math.min(MAX_POINTS, Number(t.value) || 0));
+      if (t.value === "") { a.points = 0; return renderFoot(); } // mid-edit: keep the last route on screen
+      a.points = Math.max(0, Math.min(MAX_POINTS, Math.round(Number(t.value) || 0)));
+      if (Number(t.value) > MAX_POINTS) t.value = a.points;
       solvePoints();
       const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
       body.classList.add("is-static");

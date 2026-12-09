@@ -5859,7 +5859,7 @@ body.onboarding-open .timer-widget {
   box-shadow: 0 0 0 3px var(--accent-xlight);
 }
 
-.pl-chip:disabled { opacity: 0.4; cursor: default; transform: none; }
+.pl-chip:disabled, .pl-chip[aria-disabled="true"] { opacity: 0.4; cursor: default; transform: none; }
 
 /* Grade sliders: H8 on the left to H1 on the right. --v is the grade's place on the track, --n where they are now;
    the track fills light up to now and solid orange for the climb. --thumb is the thumb, which the fill has to allow for. */
@@ -5889,7 +5889,7 @@ body.onboarding-open .timer-widget {
   touch-action: pan-y;
 }
 .pl-range:active { cursor: grabbing; }
-.pl-range:focus { outline: none; }
+.pl-range:focus { outline: none; border: 0; box-shadow: none; } /* the thumb shows focus instead */
 .pl-range::-webkit-slider-runnable-track {
   height: 8px;
   border-radius: var(--r-full);
@@ -5903,12 +5903,12 @@ body.onboarding-open .timer-widget {
 .has-now .pl-range::-webkit-slider-runnable-track {
   background:
     linear-gradient(to right, transparent calc(var(--now) - 1.5px), var(--accent-strong) calc(var(--now) - 1.5px) calc(var(--now) + 1.5px), transparent calc(var(--now) + 1.5px)),
-    linear-gradient(to right, var(--accent-xlight) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
+    linear-gradient(to right, color-mix(in oklch, var(--accent) 30%, var(--panel-3)) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
 }
 .has-now .pl-range::-moz-range-track {
   background:
     linear-gradient(to right, transparent calc(var(--now) - 1.5px), var(--accent-strong) calc(var(--now) - 1.5px) calc(var(--now) + 1.5px), transparent calc(var(--now) + 1.5px)),
-    linear-gradient(to right, var(--accent-xlight) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
+    linear-gradient(to right, color-mix(in oklch, var(--accent) 30%, var(--panel-3)) 0 var(--now), var(--accent) var(--now) var(--at), var(--panel-3) var(--at));
 }
 .pl-range::-webkit-slider-thumb {
   -webkit-appearance: none;
@@ -5947,7 +5947,7 @@ body.onboarding-open .timer-widget {
 /* Goals: by grade or by a points target */
 .pl-mode { justify-content: flex-start; margin-bottom: 0.7rem; }
 .pl-points { margin-bottom: 0.6rem; }
-.pl-points-in { width: 6.5rem; height: 40px; font-size: 1.15rem; text-align: center; font-variant-numeric: tabular-nums; }
+.pl-time.pl-points-in { width: 6.5rem; height: 40px; font-size: 1.15rem; text-align: center; font-variant-numeric: tabular-nums; }
 .pl-route { grid-template-columns: auto 1fr auto; }
 .pl-points-out .pl-add { margin-top: 0.4rem; }
 .pl-step { width: 36px; height: 36px; font-size: 1.1rem; line-height: 1; }
@@ -6201,6 +6201,7 @@ body.onboarding-open .timer-widget {
   .pl-grade { grid-template-columns: auto 1fr auto; }
   .pl-grade .pl-unsure { grid-row: 1; grid-column: 3; }
   .pl-slide { grid-column: 1 / -1; }
+  .pl-route { grid-template-columns: auto 1fr auto; }
   .pl-day .pl-chips { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 100%; }
   .pl-chip { min-width: 0; padding: 0 0.2rem; }
   .pl-stats { grid-template-columns: 1fr 1fr 1fr; }
