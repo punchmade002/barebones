@@ -292,9 +292,16 @@ const PartRow: React.FC<{readonly label: string; readonly marks: number; readonl
 
 
 // Shared layout for the custom points: content centred in the part of the box above the captions.
-const Stage: React.FC<{readonly box: Box; readonly children: React.ReactNode; readonly gap?: number}> = ({box, children, gap = 20}) => (
-	<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: clearH(box), display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap, fontFamily, color: '#1A1916'}}>{children}</div>
-);
+// Full screen (Reel 03's every-second point): centred between Instagram's top bar (y 240) and the captions, 1.2× bigger (≤ 1000 px wide).
+const Stage: React.FC<{readonly box: Box; readonly children: React.ReactNode; readonly gap?: number}> = ({box, children, gap = 20}) => {
+	const full = box.width === 1080;
+	const top = full ? 240 : 0;
+	return (
+		<div style={{position: 'absolute', left: 0, right: 0, top, height: clearH(box) - top, display: 'flex', justifyContent: 'center', alignItems: 'center', fontFamily, color: '#1A1916'}}>
+			<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap, scale: full ? 1.2 : 1}}>{children}</div>
+		</div>
+	);
+};
 const Eyebrow: React.FC<{readonly children: React.ReactNode}> = ({children}) => (
 	<div style={{fontWeight: 800, fontSize: 34, letterSpacing: '0.08em', color: '#fa4c06'}}>{children}</div>
 );
@@ -308,24 +315,39 @@ const Point: React.FC<{readonly at: number; readonly length: number; readonly bo
 );
 
 // "The Leaving Cert cheat code": the wordmark lands, "Start studying free" is tapped and unlocks.
-export const StartDemo: React.FC<{readonly at: number; readonly length: number; readonly box: Box}> = (p) => (
+// chips: the site's main sections pop in under the wordmark ("their whole site"), from that frame on. tap = frame the button is pressed.
+const SECTIONS = ['Flashcards', 'Notes', 'Past papers', 'Marking schemes'];
+export const StartDemo: React.FC<{readonly at: number; readonly length: number; readonly box: Box; readonly tap?: number; readonly chips?: number}> = ({tap = 22, chips, ...p}) => (
 	<Point {...p} name="Start demo">
-		<StartInner box={p.box} />
+		<StartInner box={p.box} tap={tap} chips={chips} />
 	</Point>
 );
-const StartInner: React.FC<{readonly box: Box}> = ({box}) => {
+const StartInner: React.FC<{readonly box: Box; readonly tap: number; readonly chips?: number}> = ({box, tap, chips}) => {
 	const f = useCurrentFrame();
 	const land = interpolate(f, [0, 6], [1.5, 1], {...clamp, easing: out});
-	const tapped = f >= 22;
-	const press = interpolate(f, [20, 22, 25], [1, 0.92, 1], clamp);
+	const tapped = f >= tap;
+	const press = interpolate(f, [tap - 2, tap, tap + 3], [1, 0.92, 1], clamp);
+	const btnAt = chips === undefined ? 8 : chips + 4 * SECTIONS.length;
 	return (
 		<Stage box={box} gap={34}>
 			<div style={{fontWeight: 900, fontSize: 150, lineHeight: 1, letterSpacing: '-0.03em', color: '#fa4c06', scale: land}}>barebones</div>
-			<div style={{padding: '26px 54px', borderRadius: 22, background: tapped ? '#fa4c06' : '#1A1916', color: '#EDEBE6', fontWeight: 900, fontSize: 50, scale: press * (0.6 + 0.4 * pop(f, 8)), opacity: pop(f, 8)}}>
+			{chips === undefined ? null : (
+				<div style={{width: 760, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 16}}>
+					{SECTIONS.map((s, i) => (
+						<div key={s} style={{padding: '12px 26px', borderRadius: 999, border: '4px solid #1A1916', fontWeight: 800, fontSize: 38, scale: 0.6 + 0.4 * pop(f, chips + i * 4), opacity: pop(f, chips + i * 4)}}>
+							{s}
+							<Sfx at={chips + i * 4} src="tick" volume={0.3} />
+						</div>
+					))}
+				</div>
+			)}
+			<div style={{position: 'relative', padding: '26px 54px', borderRadius: 22, background: tapped ? '#fa4c06' : '#1A1916', color: '#EDEBE6', fontWeight: 900, fontSize: 50, scale: press * (0.6 + 0.4 * pop(f, btnAt)), opacity: pop(f, btnAt)}}>
 				{tapped ? '✓ Unlocked' : 'Start studying free'}
+				<div style={{position: 'absolute', left: '50%', top: '50%'}}>
+					<Ripple x={0} y={0} at={tap - 2} />
+				</div>
 			</div>
-			<Ripple x={box.width / 2} y={clearH(box) / 2 + 95} at={20} />
-			<Sfx at={22} src="stamp" volume={0.35} />
+			<Sfx at={tap} src="stamp" volume={0.35} />
 		</Stage>
 	);
 };

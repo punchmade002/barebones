@@ -4,7 +4,7 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {BIG, CAPTIONS_PLACE, FeatureClip, FlashcardDemo, FRAME, FULL, MarkingDemo, StudyclixNuke, words, ZeroOverFace} from './Features';
+import {BIG, CAPTIONS_PLACE, FlashcardDemo, FRAME, FULL, MarkingDemo, NotesDemo, StartDemo, StudyclixNuke, words, ZeroOverFace} from './Features';
 
 const NUKE = 30;
 export const REEL03_FRAMES = 88 + NUKE + 69 + 179 + 49;
@@ -29,7 +29,7 @@ export const Reel03 = () => (
 			</TransitionSeries.Sequence>
 			<TransitionSeries.Sequence name="Built" trimBefore={315} durationInFrames={69}>
 				<Video name="Built footage" src={staticFile('take03.mp4')} style={FRAME} />
-				<FeatureClip box={FULL} at={316} length={68} src="act-start" />
+				<StartDemo box={FULL} at={316} length={68} chips={20} tap={60} /> {/* chips on "their whole site", tap on "free" */}
 				<BrandCaptions
 					name="Built captions"
 					style={CAPTIONS_PLACE}
@@ -43,7 +43,7 @@ export const Reel03 = () => (
 			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={179}>
 				<Video name="Features footage" src={staticFile('take04.mp4')} style={FRAME} />
 				<FlashcardDemo box={BIG} at={124} length={64} />
-				<FeatureClip box={FULL} at={188} length={48} src="act-subject" />
+				<NotesDemo box={FULL} at={188} length={48} flick={18} /> {/* subjects flick on "10 subjects" */}
 				<MarkingDemo box={BIG} at={236} length={67} />
 				<BrandCaptions
 					name="Features captions"
