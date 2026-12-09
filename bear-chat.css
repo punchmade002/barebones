@@ -2,6 +2,11 @@
 
 /* styles.css gives every button width: 100% */
 .bear-launch, .bear-starter, .bear-status button, .bear-bar .bear-mascot { width: auto; }
+/* The walking bear's button is 80px square; only his drawn pixels take taps, not the empty corners over the log. */
+.bear-bar .bear-mascot { pointer-events: none; }
+.bear-bar .bear-mascot path, .bear-bar .bear-mascot rect { pointer-events: visiblePainted; }
+/* Not during a test: it would cover Next/Finish, and Bear shouldn't be one tap away mid-test. */
+body.test-open .bear-launch { display: none; }
 
 .bear-launch {
   position: fixed;
@@ -156,7 +161,7 @@
   border-top: 1px solid var(--line);
 }
 .bear-support-num { font-variant-numeric: tabular-nums; color: var(--ink-2); }
-.bear-support-detail { font-size: 0.8rem; color: var(--muted); }
+.bear-support-detail { font-size: 0.8rem; color: var(--ink-2); } /* --muted is under 4.5:1 on --panel-2 */
 .bear-support-acts { display: flex; flex-shrink: 0; gap: 0.35rem; }
 .bear-support-act {
   padding: 0.3rem 0.7rem;
@@ -222,6 +227,9 @@
     border-radius: 0;
   }
   .bear-bar { padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); }
+  /* Just the bear on phones, so it fits beside the study controls; the label stays for screen readers. */
+  .bear-launch { padding: 0.35rem; }
+  .bear-launch > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 
 @media (prefers-reduced-motion: reduce) {

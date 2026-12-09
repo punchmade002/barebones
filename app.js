@@ -680,6 +680,7 @@ async function refreshFeedbackAdmin() {
 }
 
 function resetFeedbackState() {
+  window.BarebonesBear?.setAccess(false); // signed out: no Bear, and his chat is cleared
   isFeedbackAdmin = false;
   feedbackInboxItems = [];
   pendingFeedbackReplyIds = [];

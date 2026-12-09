@@ -72,8 +72,9 @@ export const TOOLS = [
   {
     name: "show_support_card",
     description: "Show the app's support card: fixed, checked Irish helplines (emergency, text and phone lines). Use it " +
-      "whenever a student is stressed, anxious, low or in distress, and first, before anything else, if they mention " +
-      "self-harm, suicide, abuse or being in danger. Never write phone numbers yourself: this card has them.",
+      "only when a student is really struggling: first, before anything else, if they mention self-harm, suicide, abuse " +
+      "or being in danger, and when distress or low mood goes beyond ordinary exam stress. Not for exam nerves, a bad " +
+      "day or jokes ('kms lol'). Never write phone numbers yourself: this card has them.",
     input_schema: { type: "object", properties: {}, additionalProperties: false },
   },
 ];

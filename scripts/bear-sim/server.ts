@@ -7,17 +7,19 @@
 // Like live, the browser sends the whole chat as text and nothing is kept here. Each request is a fresh Claude Code
 // session with the earlier turns written into the prompt as a transcript (live sends them as real turns).
 // No sign-in: it only listens on 127.0.0.1.
+import { REFUSED } from "../../supabase/functions/bear-chat/bear.ts";
 import { hasMap, MAX_MESSAGE_CHARS, simTurn } from "./sim.ts";
 
 const PORT = Number(Deno.env.get("PORT") || 8788);
 const MAX_MESSAGES = 20; // as index.ts
+const MAX_REPLY_CHARS = 40_000; // as index.ts
+// Only pages on this machine: without it any website open in the browser could start a turn on your subscription.
+const LOCAL = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 const CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, content-type, apikey, x-client-info",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
-const reply = (status: number, body: unknown) =>
-  new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json" } });
 
 type Msg = { role: "user" | "assistant"; content: string };
 
@@ -29,7 +31,12 @@ export function asPrompt(messages: Msg[]) {
 }
 
 async function handle(req: Request) {
-  if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
+  const origin = req.headers.get("origin");
+  if (origin && !LOCAL.test(origin)) return new Response(null, { status: 403 }); // no Origin: curl, not a web page
+  const cors = { ...CORS, "Access-Control-Allow-Origin": origin || "*", Vary: "Origin" };
+  const reply = (status: number, body: unknown) =>
+    new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+  if (req.method === "OPTIONS") return new Response(null, { headers: cors });
   if (req.method !== "POST") return reply(405, { error: "method" });
   let input: { subject?: unknown; messages?: unknown };
   try {
@@ -41,14 +48,15 @@ async function handle(req: Request) {
   const raw = Array.isArray(input.messages) ? input.messages.slice(-MAX_MESSAGES) : [];
   const ok = raw.length && raw.every((m: Msg) =>
     m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim() &&
-    m.content.length <= MAX_MESSAGE_CHARS
+    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS : MAX_REPLY_CHARS)
   ) && raw.at(-1).role === "user";
   if (!subject || !ok) return reply(400, { error: "bad_input" });
-  while (raw[0].role !== "user") raw.shift();
+  const kept = raw.filter((m: Msg, i: number) => m.content !== REFUSED && raw[i + 1]?.content !== REFUSED); // as index.ts
+  while (kept[0]?.role !== "user") kept.shift();
   if (!hasMap(subject)) return reply(404, { error: "no_knowledge_map" });
   const started = Date.now();
   try {
-    const t = await simTurn({ subject, text: asPrompt(raw), log: (line) => console.log(line) });
+    const t = await simTurn({ subject, text: asPrompt(kept), log: (line) => console.log(line) });
     console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${t.support ? ", support card" : ""}`);
     return reply(200, { reply: t.reply, support: t.support });
   } catch (error) {

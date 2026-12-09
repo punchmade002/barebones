@@ -9,10 +9,11 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, MODEL, type Msg, progressText, REFUSED, runChat, runTool, TOOLS } from "./bear.ts";
 
 const MAX_MESSAGES = 20; // older turns are dropped
-const MAX_MESSAGE_CHARS = 4000;
+const MAX_MESSAGE_CHARS = 4000; // a student message
+const MAX_REPLY_CHARS = 40_000; // one of Bear's, sent back as history (8000 output tokens is about 30k characters)
 const env = (name: string) => Deno.env.get(name) || "";
 const SYSTEM_PROMPT = await Deno.readTextFile(new URL("./system-prompt.txt", import.meta.url));
 
@@ -96,11 +97,13 @@ function readMessages(raw: unknown): Msg[] | null {
   const msgs = raw.slice(-MAX_MESSAGES);
   const ok = msgs.every((m) =>
     m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim() &&
-    m.content.length <= MAX_MESSAGE_CHARS
+    m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS : MAX_REPLY_CHARS)
   );
   if (!ok || msgs.at(-1).role !== "user") return null;
-  while (msgs[0].role !== "user") msgs.shift(); // the API wants a user message first
-  return msgs.map((m) => ({ role: m.role, content: m.content }));
+  // A refused exchange goes, or the model tends to keep refusing. The chat window still shows it.
+  const kept = msgs.filter((m, i) => m.content !== REFUSED && msgs[i + 1]?.content !== REFUSED);
+  while (kept[0]?.role !== "user") kept.shift(); // the API wants a user message first
+  return kept.map((m) => ({ role: m.role, content: m.content }));
 }
 
 async function handle(req: Request): Promise<Response> {

@@ -18,7 +18,7 @@
 // - Live forces a no-tools answer on step 5; here a 5th lookup ends the turn and prints LOST (marked on stderr).
 // - Token counts are Claude Code's, not the live function's: use the live usage log for real cost.
 import { MODEL } from "../../supabase/functions/bear-chat/bear.ts";
-import { DATA, hasMap, simTurn } from "./sim.ts";
+import { DATA, hasMap, MAX_MESSAGE_CHARS, simTurn } from "./sim.ts";
 
 const args = [...Deno.args];
 const flag = (name: string) => {
@@ -45,6 +45,7 @@ let session = fresh ? null : (() => {
 })();
 
 async function turn(text: string) {
+  if (text.length > MAX_MESSAGE_CHARS) throw new Error(`message over ${MAX_MESSAGE_CHARS} characters (live rejects it)`);
   const t = await simTurn({ subject, text, session, progress, model });
   if (t.session) Deno.writeTextFileSync(sessionFile, session = t.session); // only after a turn that worked
   return t.reply + (t.support ? "\n[support card shown]" : "");

@@ -26,14 +26,22 @@
     { name: "Pieta", detail: "Self-harm or suicidal thoughts, any time", call: "1800247247", text: "51444", textBody: "HELP", label: "1800 247 247 · text HELP to 51444" },
     { name: "Jigsaw", detail: "Ongoing support for 12 to 25 year olds", href: "https://jigsaw.ie/", label: "jigsaw.ie" },
   ];
-  // Shown before any model call, so it works with no tokens left and if Bear is down. Errs towards showing.
-  const DISTRESS = /suicid|kill (my ?self|me)|end (it all|my life)|want(ed)? to die|better off dead|self[- ]?harm|hurt(ing)? my ?self|cut(ting)? my ?self|don'?t want to (be here|live|exist)|no point (in )?living|abus(e|ed|ing)|not safe at home|hits? me|being hurt/i;
+  // The card shows only when a student is really struggling: at once on these words, before any model call (so it
+  // works with no tokens left and if Bear is down), or when Bear calls show_support_card. No button for it.
+  // SERIOUS always shows it. JOKEY words are everyday teen hyperbole ("kms lol"), so they show it only when the
+  // message has no joke markers; otherwise Bear judges from context.
+  const SERIOUS = /suicid|unalive|sewer ?slide|kill(ing)? ?my ?self|end (it all|my life)|wish i (was|were) dead|better off (dead|without me)|self[- ]?harm|(hurt(ing)?|cut(ting)?|starv(e|ing)) my ?self|don'?t (want|wanna) (to )?(be here|be alive|live|exist)|no (point|reason) (in |to )?living|tired of living|can'?t go on|abus(ed|ing|ive)\b|being (hurt|abused)|not safe at home|scared to go home|(hits?|beats?) me\b|\braped\b|sexual(ly)? assault|overdos(e|ing)|tak(e|ing) all my (pills|tablets)|make myself (sick|throw up)|nobody would care if i (was|were) gone/i;
+  const JOKEY = /\bk[my]s\b|(want(ed)?|wanna) (to )?die\b|can'?t do this any ?more/i;
+  const JOKE = /\b(lol|lmao|haha+|jk|xd)\b|\u{1F602}|\u{1F923}|\u{1F480}|of boredom|die laughing/iu;
+  function distressed(text) {
+    const s = text.replace(/[\u2018\u2019\u02BC]/g, "'").replace(/\s+/g, " "); // iPhones type curly apostrophes
+    return SERIOUS.test(s) || (JOKEY.test(s) && !JOKE.test(s));
+  }
 
   const ICON = {
     close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
     send: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
     fresh: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
-    heart: '<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/>',
   };
   const svg = (name) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -43,6 +51,7 @@
   let panel = null;
   let buddy = null;
   let busy = false;
+  let gen = 0; // bumped by New chat and sign-out, so a reply still on its way doesn't land in the wrong chat
   let items = load(); // { role: "user" | "assistant" | "card", content? }
   let els = {};
 
@@ -84,7 +93,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=2"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=3"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -97,6 +106,9 @@
 
   function unmount() {
     close();
+    gen++;
+    items = [];
+    sessionStorage.removeItem(storeKey); // the next person signed in on this tab mustn't see it
     panel?.remove();
     buddy?.destroy();
     launcher?.remove();
@@ -114,11 +126,11 @@
           <h2>Bear</h2>
           <p>${esc(SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
         </div>
-        <button type="button" class="bear-icon-btn" data-act="support" title="Support numbers" aria-label="Show support numbers">${svg("heart")}</button>
         <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
         <button type="button" class="bear-icon-btn" data-act="close" title="Close" aria-label="Close chat">${svg("close")}</button>
       </header>
-      <div class="bear-log" aria-live="polite"></div>
+      <div class="bear-log"></div>
+      <p class="sr-only" aria-live="polite" data-bear-say></p>
       <form class="bear-bar">
         <label class="sr-only" for="bearInput">Message Bear</label>
         <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="Ask about ${esc(SUBJECTS[subject])}…"></textarea>
@@ -130,17 +142,18 @@
       form: panel.querySelector(".bear-bar"),
       input: panel.querySelector(".bear-input"),
       send: panel.querySelector(".bear-send"),
+      say: panel.querySelector("[data-bear-say]"),
     };
     panel.addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
       if (act === "close") close();
-      if (act === "fresh") { items = []; save(); render(); els.input.focus(); }
-      if (act === "support") { items.push({ role: "card" }); save(); render(); }
-      if (act === "retry") request();
+      if (act === "fresh") { gen++; items = []; save(); render(); els.input.focus(); }
+      // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
+      if (act === "retry") { request(); els.input.focus(); }
       const starter = e.target.closest("[data-starter]");
-      if (starter) send(starter.dataset.starter);
+      if (starter) { send(starter.dataset.starter); els.input.focus(); }
     });
-    panel.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+    panel.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.stopPropagation(); close(); } }); // app.js would close the screen underneath
     els.form.addEventListener("submit", (e) => { e.preventDefault(); send(els.input.value); });
     els.input.addEventListener("keydown", (e) => {
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(els.input.value); }
@@ -196,16 +209,26 @@
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
     els.log.innerHTML = empty + html + status;
     els.send.disabled = busy;
+    // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
+    const last = items.at(-1);
+    els.say.textContent = pending ? "Bear is looking it up." : error ? error
+      : last?.role === "assistant" ? last.content + (last.support ? " Support numbers are shown below." : "")
+      : last?.role === "card" ? "Support numbers are shown." : "";
     scrollDown();
   }
   const scrollDown = () => { if (els.log) els.log.scrollTop = els.log.scrollHeight; };
 
   function send(raw) {
     const text = String(raw || "").trim();
-    if (!text || busy) return;
+    if (!text) return;
+    if (busy) {
+      // The card can't wait for the pending answer; the text stays in the box to send after.
+      if (distressed(text) && items.at(-1)?.role !== "card") { items.push({ role: "card" }); save(); render(true); }
+      return;
+    }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
     items.push({ role: "user", content: text });
-    if (DISTRESS.test(text)) items.push({ role: "card" }); // the card comes first, before Bear answers
+    if (distressed(text)) items.push({ role: "card" }); // the card comes first, before Bear answers
     save();
     els.input.value = "";
     grow();
@@ -215,6 +238,7 @@
   async function request() {
     if (busy) return;
     busy = true;
+    const mine = gen;
     buddy?.thinking();
     render(true);
     const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
@@ -229,18 +253,22 @@
       });
       const body = await res.json().catch(() => ({}));
       if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status });
-      // A card already shown for this message (keyword check) isn't repeated.
-      items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card" });
-      save();
+      if (mine === gen) {
+        // A card already shown for this message (keyword check) isn't repeated.
+        items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card" });
+        save();
+      }
     } catch (e) {
       error = e.status === 401 ? "Sign in to talk to Bear."
         : e.status === 403 ? "Bear is only open to admins for now."
+        : e.name === "TimeoutError" ? "Bear took too long to answer."
         : simMode && !e.status ? "The local simulator isn't running (scripts/bear-sim/server.ts)."
         : "Bear couldn't answer just now.";
     }
     busy = false;
+    if (!launcher) return; // signed out while waiting
     buddy?.answered();
-    render(false, error);
+    render(false, mine === gen ? error : "");
   }
 
   function endpoint() {

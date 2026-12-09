@@ -40,7 +40,6 @@ export type Turn = { reply: string; support: boolean; session: string | null };
 
 export async function simTurn(o: { subject: string; text: string; session?: string | null; progress?: string | null; model?: string; log?: (line: string) => void }): Promise<Turn> {
   const log = o.log || ((line: string) => console.error(line));
-  if (o.text.length > MAX_MESSAGE_CHARS) throw new Error(`message over ${MAX_MESSAGE_CHARS} characters (live rejects it)`);
   Deno.mkdirSync(cwd, { recursive: true });
   const mcp = {
     mcpServers: {
