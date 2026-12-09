@@ -119,7 +119,7 @@ const ZeroInner: React.FC<{readonly k: number}> = ({k}) => {
 
 // Full-screen beat on public-domain Castle Bravo footage (1954, US gov): the Studyclix logo lands on the calm horizon
 // (the dim frame just before the fireball), then the detonation flash swallows it.
-const PRE = 10;
+const PRE = 8;
 export const StudyclixNuke: React.FC<{readonly length: number}> = ({length}) => {
 	const f = useCurrentFrame();
 	const land = interpolate(f, [0, 5], [1.7, 1], {...clamp, easing: out});
@@ -172,6 +172,117 @@ const ZeroBig: React.FC<{readonly length: number}> = ({length}) => {
 			<div style={{fontFamily, fontWeight: 900, fontSize: 470, lineHeight: 1, letterSpacing: '-0.04em', color: '#fa4c06', scale: slam, opacity: gone, textShadow: '0 12px 0 #1A1916, 0 30px 60px rgba(0,0,0,0.6)', WebkitTextStroke: '10px #1A1916', paintOrder: 'stroke fill'}}>€0</div>
 			<Sfx at={0} src="stamp" volume={0.6} />
 		</AbsoluteFill>
+	);
+};
+
+// A tap marker: the same orange ring the recorded clips show.
+const Ripple: React.FC<{readonly x: number; readonly y: number; readonly at: number}> = ({x, y, at}) => {
+	const f = useCurrentFrame() - at;
+	if (f < 0 || f > 12) return null;
+	const p = interpolate(f, [0, 12], [0, 1], {...clamp, easing: out});
+	return <div style={{position: 'absolute', left: x - 40, top: y - 40, width: 80, height: 80, borderRadius: '50%', border: '6px solid #fa4c06', background: 'rgba(250,76,6,0.2)', scale: 0.4 + p * 1.4, opacity: 1 - p}} />;
+};
+
+// Real Biology key terms (biology-notes.js, bio5-s1).
+const CARDS = [
+	{term: 'Organism', def: 'An individual living thing.'},
+	{term: 'Metabolism', def: 'The sum of all the chemical reactions in an organism, each controlled by an enzyme.'},
+];
+const CYCLE = 31;
+
+// Flashcards: tap to reveal, tap ✓ to mark learned, the card flies off and the next one lands.
+export const FlashcardDemo: React.FC<{readonly at: number; readonly length: number; readonly box: Box}> = ({at, length, box}) => (
+	<Sequence from={at} durationInFrames={length} name="Flashcard demo">
+		<Card box={box} length={length}>
+			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: clearH(box)}}>
+				{CARDS.map((c, i) => (
+					<Sequence key={c.term} from={i * CYCLE} layout="none">
+						<FlashCard term={c.term} def={c.def} last={i === CARDS.length - 1} w={box.width} h={clearH(box)} />
+					</Sequence>
+				))}
+			</div>
+		</Card>
+	</Sequence>
+);
+const FlashCard: React.FC<{readonly term: string; readonly def: string; readonly last: boolean; readonly w: number; readonly h: number}> = ({term, def, last, w, h}) => {
+	const f = useCurrentFrame();
+	const cw = 780;
+	const ch = Math.min(310, h - 50);
+	const cx = (w - cw) / 2;
+	const cy = (h - ch) / 2;
+	const enter = interpolate(f, [0, 6], [1, 0], {...clamp, easing: out});
+	const leave = last ? 0 : interpolate(f, [CYCLE - 5, CYCLE], [0, 1], {...clamp, easing: out});
+	const termOut = interpolate(f, [7, 10], [0, 1], clamp); // term leaves first, then the answer lands
+	const flip = interpolate(f, [10, 14], [0, 1], {...clamp, easing: out});
+	const learned = interpolate(f, [21, 26], [0, 1], {...clamp, easing: snap});
+	return (
+		<>
+			<div
+				style={{
+					position: 'absolute',
+					left: cx,
+					top: cy,
+					width: cw,
+					height: ch,
+					background: '#fff',
+					border: '5px solid #1A1916',
+					borderRadius: 30,
+					overflow: 'hidden',
+					translate: `${enter * w - leave * w * 1.1}px 0`,
+					fontFamily,
+					textAlign: 'center',
+				}}
+			>
+				<div style={{position: 'absolute', top: 22, left: 30, fontWeight: 800, fontSize: 26, letterSpacing: '0.08em', color: '#fa4c06'}}>BIOLOGY · KEY TERM</div>
+				<div style={{position: 'absolute', top: 18, right: 22, padding: '6px 16px', borderRadius: 999, background: '#fa4c06', color: '#fff', fontWeight: 900, fontSize: 26, scale: learned, opacity: learned}}>✓ LEARNED</div>
+				<div style={{position: 'absolute', inset: '60px 40px 20px', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+					<div style={{position: 'absolute', fontWeight: 900, fontSize: 96, textTransform: 'uppercase', color: '#1A1916', opacity: 1 - termOut, translate: `0 ${-termOut * 40}px`}}>{term}</div>
+					<div style={{fontWeight: 800, fontSize: def.length > 40 ? 40 : 56, lineHeight: 1.15, color: '#1A1916', opacity: flip, translate: `0 ${(1 - flip) * 40}px`}}>{def}</div>
+				</div>
+			</div>
+			<Ripple x={w / 2} y={h / 2 + 20} at={7} />
+			<Ripple x={cx + cw - 110} y={cy + 38} at={21} />
+			<Sfx at={7} src="tick" volume={0.5} />
+			<Sfx at={21} src="drop" volume={0.45} />
+			{last ? null : <Sfx at={CYCLE - 5} src="window-close" volume={0.3} />}
+		</>
+	);
+};
+
+// Real model answers for LC Biology 2021 Higher Level Q13 (biology-exam-questions.js); the question itself is a paper image.
+const PARTS = [
+	{label: '(a)(i)', marks: 3, text: 'Metabolism is all the chemical reactions in a cell (or organism).'},
+	{label: '(a)(ii)', marks: 6, text: 'C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (+ energy)'},
+];
+
+// Marking scheme: each model answer writes itself out, then its full marks stamp on.
+export const MarkingDemo: React.FC<{readonly at: number; readonly length: number; readonly box: Box}> = ({at, length, box}) => (
+	<Sequence from={at} durationInFrames={length} name="Marking scheme demo">
+		<Card box={box} length={length}>
+			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: clearH(box), display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 22, fontFamily}}>
+				<div style={{fontWeight: 800, fontSize: 28, letterSpacing: '0.08em', color: '#fa4c06'}}>2021 · HIGHER LEVEL · Q13 · MARKING SCHEME</div>
+				{PARTS.map((p, i) => (
+					<PartRow key={p.label} {...p} start={4 + Math.round(i * length * 0.45)} type={Math.round(length * 0.28)} />
+				))}
+			</div>
+		</Card>
+	</Sequence>
+);
+const PartRow: React.FC<{readonly label: string; readonly marks: number; readonly text: string; readonly start: number; readonly type: number}> = ({label, marks, text, start, type}) => {
+	const f = useCurrentFrame();
+	const shown = Math.round(interpolate(f, [start, start + type], [0, text.length], clamp));
+	const stampAt = start + type + 3;
+	const stamp = interpolate(f, [stampAt, stampAt + 5], [1.6, 1], {...clamp, easing: out});
+	const rowIn = interpolate(f, [start - 4, start], [0, 1], clamp);
+	return (
+		<div style={{width: 880, display: 'flex', alignItems: 'center', gap: 22, opacity: rowIn}}>
+			<div style={{width: 140, flexShrink: 0, textAlign: 'center', padding: '10px 0', borderRadius: 14, background: '#1A1916', color: '#EDEBE6', fontWeight: 900, fontSize: 30}}>{label}</div>
+			<div style={{flex: 1, height: 84, display: 'flex', alignItems: 'center', fontWeight: 700, fontSize: 36, lineHeight: 1.15, color: '#1A1916'}}>{text.slice(0, shown)}</div>
+			<div style={{width: 120, flexShrink: 0, textAlign: 'center', padding: '12px 0', borderRadius: 16, background: '#fa4c06', color: '#fff', fontWeight: 900, fontSize: 34, opacity: f >= stampAt ? 1 : 0, scale: stamp}}>
+				{marks}/{marks}
+			</div>
+			<Sfx at={stampAt} src="stamp" volume={0.4} />
+		</div>
 	);
 };
 

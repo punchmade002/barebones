@@ -4,9 +4,9 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {BIG, CAPTIONS_PLACE, FeatureClip, FRAME, FULL, StudyclixNuke, words, ZeroOverFace} from './Features';
+import {BIG, CAPTIONS_PLACE, FeatureClip, FlashcardDemo, FRAME, FULL, MarkingDemo, StudyclixNuke, words, ZeroOverFace} from './Features';
 
-const NUKE = 36;
+const NUKE = 30;
 export const REEL03_FRAMES = 88 + NUKE + 69 + 274;
 
 export const Reel03 = () => (
@@ -42,9 +42,9 @@ export const Reel03 = () => (
 			</TransitionSeries.Sequence>
 			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={274}>
 				<Video name="Features footage" src={staticFile('take04.mp4')} style={FRAME} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={124} length={64} src="act-learned" fy={1480} />
+				<FlashcardDemo box={BIG} at={124} length={64} />
 				<FeatureClip box={FULL} at={188} length={48} src="act-subject" />
-				<FeatureClip box={BIG} z={1000 / 1080} at={236} length={67} src="act-answer" from={0.6} fy={1050} />
+				<MarkingDemo box={BIG} at={236} length={67} />
 				<FeatureClip box={FULL} at={303} length={45} src="act-grade" from={0.2} />
 				<ZeroOverFace at={349} length={48} />
 				<BrandCaptions

@@ -310,7 +310,40 @@ async def act_grade_act(page):
     await page.wait_for_timeout(1000)
 
 
+async def act_notes_setup(page):
+    await open_page(page, 'app/biology/?preview=test#notes')
+
+
+async def act_notes_act(page):
+    await page.wait_for_timeout(300)
+    await tap(page, page.get_by_text('13. Enzymes'), 600)
+    await tap(page, page.get_by_text('Enzymes as catalysts'), 1300)
+
+
+async def act_maths_setup(page):
+    await page.goto(f'{BASE}/maths-skill.html')  # standalone page: no app user to seed
+    await page.wait_for_load_state('networkidle')
+
+
+async def act_maths_act(page):
+    await page.wait_for_timeout(300)
+    await tap(page, page.get_by_text('Algebra - Expressions & Factorising'), 600)
+    await tap(page, page.get_by_text('Add/subtract algebraic fractions'), 1500)
+
+
+async def act_progress_setup(page):
+    await open_page(page, 'app.html?preview=test')
+
+
+async def act_progress_act(page):
+    await page.wait_for_timeout(300)
+    await tap(page, page.get_by_text('Chapter progress'), 1500)
+
+
 CLIPS = {
+    'act-notes': (act_notes_setup, act_notes_act),
+    'act-maths': (act_maths_setup, act_maths_act),
+    'act-progress': (act_progress_setup, act_progress_act),
     'act-start': (landing_setup, act_start_act),
     'act-learned': (flashcards_setup, act_learned_act),
     'act-subject': (act_subject_setup, act_subject_act),
