@@ -1,7 +1,7 @@
 // Bear chat logic (supabase/functions/bear-chat/bear.ts): tools against the real kb.sql on PGlite, the loop with a fake model.
 //     deno test -A tests/bear-chat.test.ts
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Block, LOST, MAX_STEPS, type Msg, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
+import { type Block, LOST, MAX_STEPS, dropRefused, type Msg, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
 
 const assert = (ok: unknown, msg: string) => { if (!ok) throw new Error(msg); };
 const assertEquals = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)}\n!==\n${JSON.stringify(b)}`);
@@ -120,4 +120,13 @@ Deno.test("Bear reads the goals and the week from the planner", () => {
     "2026-12-07 Mon: Biology: Enzymes, 45m, evening",
     "2026-12-10 Thu: Biology: Exam practice, 40m, study period, 11:20",
   ]);
+});
+
+Deno.test("a refused exchange is dropped, the turns still alternate, and a pasted refusal can't hang it", () => {
+  const u = (content: string): Msg => ({ role: "user", content }), a = (content: string): Msg => ({ role: "assistant", content });
+  assertEquals(dropRefused([u("bad"), a(REFUSED), u("osmosis?")]), [u("osmosis?")]);
+  assertEquals(dropRefused([u("hi"), a("hello"), u("bad"), a(REFUSED), u("osmosis?")]), [u("hi"), a("hello"), u("osmosis?")]);
+  assertEquals(dropRefused([u(REFUSED)]), [u(REFUSED)]); // a student pasting the line is just a message
+  assertEquals(dropRefused([a("hello"), u("q")]), [u("q")]);
+  assertEquals(dropRefused([a("hello")]), null);
 });

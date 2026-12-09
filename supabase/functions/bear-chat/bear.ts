@@ -165,6 +165,16 @@ export function progressText(data: StudyData | null, map: CourseMap, subject: st
   return lines.join("\n");
 }
 
+// A refused exchange is left out of what the model sees (it tends to keep refusing); the chat window still shows it.
+// Only Bear's refusal and the student message just before it go, so the turns still alternate. null when nothing
+// usable is left, or the last message isn't the student's.
+export function dropRefused<T extends { role: string; content: unknown }>(msgs: T[]): T[] | null {
+  const refused = (m?: T) => m?.role === "assistant" && m.content === REFUSED;
+  const kept = msgs.filter((m, i) => !refused(m) && !(m.role === "user" && refused(msgs[i + 1])));
+  while (kept.length && kept[0].role !== "user") kept.shift(); // the API wants a student message first
+  return kept.length && kept[kept.length - 1].role === "user" ? kept : null;
+}
+
 const textOf = (content: Block[]) => content.filter((b) => b.type === "text").map((b) => b.text as string).join("").trim();
 
 // One student message: call the model, run any tools it asks for, repeat until it answers.

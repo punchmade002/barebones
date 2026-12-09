@@ -664,7 +664,9 @@ async function refreshFeedbackAdmin() {
   els.openFeedbackInbox.classList.toggle("hidden", !isFeedbackAdmin);
   els.openUsageStats.classList.toggle("hidden", !isFeedbackAdmin);
   window.BarebonesBear?.setAccess(isFeedbackAdmin); // Bear chat is admin-only until token limits exist
-  if (window.BarebonesBear?.simMode && getCurrentUser() && !getCurrentUser().planIntake && !document.getElementById("plannerScreen")) openStudyPlanner();
+  // A new account does onboarding first; its onComplete opens the planner in sim mode.
+  const simUser = window.BarebonesBear?.simMode && getCurrentUser();
+  if (simUser && !simUser.planIntake && !needsOnboarding(simUser, authSnapshot) && !document.getElementById("plannerScreen")) openStudyPlanner();
   // Kept on the local user so the next load paints an admin's theme before this check returns
   const user = getCurrentUser();
   if (user && Boolean(user.isAdmin) !== isFeedbackAdmin) {
@@ -1612,6 +1614,8 @@ async function activateAuthenticatedSession(session, options = {}) {
     merged.isTeacher = meta.role === "teacher";
 
     if (existingKey && existingKey !== username) delete state.usersByName[existingKey];
+    // The simulator's test student goes once someone really signs in, or sign-out would offer to "secure" it
+    for (const [name, u] of Object.entries(state.usersByName)) if (u?.bearSim) delete state.usersByName[name];
     state.usersByName[username] = merged;
     state.session.currentUser = username;
     activeAuthUserId = session.user.id;
@@ -1693,7 +1697,7 @@ function showOnboarding(user, { editing = false } = {}) {
       if (!isLocalOnboardingPreview) persist();
       renderAll();
       // "Start now" on the Promise screen opens their first planned subject; "Later" leaves them on the home screen.
-      if (!editing && BEAR_LIVE) {
+      if (!editing && (BEAR_LIVE || window.BarebonesBear?.simMode)) {
         return showPlanner(current, (plan) => plan?.startNow && startSubjectTour(current, plan.firstSubject || result.startSubject));
       }
       if (!editing && result.startSubject) return startSubjectTour(current, result.startSubject);
@@ -1802,7 +1806,7 @@ function findLocalUsername(username) {
 
 function getLegacyProfileNames() {
   return Object.keys(state.usersByName)
-    .filter((name) => !state.usersByName[name]?.authUserId)
+    .filter((name) => !state.usersByName[name]?.authUserId && !state.usersByName[name]?.bearSim)
     .sort((a, b) => {
       const aPriority = legacyAccountPriority.indexOf(a.toLowerCase());
       const bPriority = legacyAccountPriority.indexOf(b.toLowerCase());
@@ -1892,8 +1896,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       ? [...(local.disabledSubjects || [])]
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
-    planIntake: local.planIntake || remote.planIntake || null,
-    studyPlan: [local.studyPlan, remote.studyPlan].filter(Boolean).sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""))[0] || null,
+    ...newestPlan(local, remote),
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
   };
@@ -1907,6 +1910,16 @@ function mergeEnglish(local, remote) {
   const quotes = new Map([...(remote.quotes || []), ...(local.quotes || [])].map((q) => [q.id, q]));
   return { ...remote, ...local, quotes: [...quotes.values()], learned: { ...(remote.learned || {}), ...(local.learned || {}) },
     texts: { ...(remote.texts || {}), ...(local.texts || {}) } };
+}
+
+// The newest planner answers win (a device with older ones mustn't overwrite them), with the newest week built
+// from those answers; a week from other answers is dropped and renderAll builds a fresh one.
+function newestPlan(local, remote) {
+  const planIntake = [local.planIntake, remote.planIntake].filter(Boolean)
+    .sort((x, y) => (y.completedAt || "").localeCompare(x.completedAt || ""))[0] || null;
+  const studyPlan = [local.studyPlan, remote.studyPlan].filter((p) => p && planIntake && p.intakeAt === planIntake.completedAt)
+    .sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""))[0] || null;
+  return { planIntake, studyPlan };
 }
 
 function serializeStudyUser(user) {

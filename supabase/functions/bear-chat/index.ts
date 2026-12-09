@@ -9,7 +9,7 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, MODEL, type Msg, progressText, REFUSED, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, MODEL, type Msg, dropRefused, progressText, runChat, runTool, TOOLS } from "./bear.ts";
 
 const MAX_MESSAGES = 20; // older turns are dropped
 const MAX_MESSAGE_CHARS = 4000; // a student message
@@ -100,10 +100,7 @@ function readMessages(raw: unknown): Msg[] | null {
     m.content.length <= (m.role === "user" ? MAX_MESSAGE_CHARS : MAX_REPLY_CHARS)
   );
   if (!ok || msgs.at(-1).role !== "user") return null;
-  // A refused exchange goes, or the model tends to keep refusing. The chat window still shows it.
-  const kept = msgs.filter((m, i) => m.content !== REFUSED && msgs[i + 1]?.content !== REFUSED);
-  while (kept[0]?.role !== "user") kept.shift(); // the API wants a user message first
-  return kept.map((m) => ({ role: m.role, content: m.content }));
+  return dropRefused(msgs.map((m) => ({ role: m.role, content: m.content })));
 }
 
 async function handle(req: Request): Promise<Response> {

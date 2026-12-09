@@ -30,7 +30,7 @@
   // works with no tokens left and if Bear is down), or when Bear calls show_support_card. No button for it.
   // SERIOUS always shows it. JOKEY words are everyday teen hyperbole ("kms lol"), so they show it only when the
   // message has no joke markers; otherwise Bear judges from context.
-  const SERIOUS = /suicid|unalive|sewer ?slide|kill(ing)? ?my ?self|end (it all|my life)|wish i (was|were) dead|better off (dead|without me)|self[- ]?harm|(hurt(ing)?|cut(ting)?|starv(e|ing)) my ?self|don'?t (want|wanna) (to )?(be here|be alive|live|exist)|no (point|reason) (in |to )?living|tired of living|can'?t go on|abus(ed|ing|ive)\b|being (hurt|abused)|not safe at home|scared to go home|(hits?|beats?) me\b|\braped\b|sexual(ly)? assault|overdos(e|ing)|tak(e|ing) all my (pills|tablets)|make myself (sick|throw up)|nobody would care if i (was|were) gone/i;
+  const SERIOUS = /suicid|unalive|sewer ?slide|kill(ing)? ?my ?self|end (it all|my life)|wish i (was|were) dead|better off (dead|without me)|self[- ]?harm|(hurt(ing)?|cut(ting)?|starv(e|ing)) my ?self|don'?t (want|wanna) (to )?(be here|be alive|live|exist)|no (point|reason) (in |to )?living|tired of living|can'?t go on|abus(ed|ing|ive)\b|being (hurt|abused)|not safe at home|scared to go home|\b(he|she|they|dad|mum|mom|ma|da|my \w+) (hits?|beats?|kicks?|punche?s) me\b|\braped\b|sexual(ly)? assault|\b(i('?ll| will|'?m going to|'?m gonna| want to| wanna| might)|thinking (of|about)) (take an? |taking an? )?overdos(e|ing)|\b(took|taken) an overdose|tak(e|ing) all my (pills|tablets)|make myself (sick|throw up)|nobody would care if i (was|were) gone/i;
   const JOKEY = /\bk[my]s\b|(want(ed)?|wanna) (to )?die\b|can'?t do this any ?more/i;
   const JOKE = /\b(lol|lmao|haha+|jk|xd)\b|\u{1F602}|\u{1F923}|\u{1F480}|of boredom|die laughing/iu;
   function distressed(text) {
@@ -235,17 +235,20 @@
   }
   const scrollDown = () => { if (els.log) els.log.scrollTop = els.log.scrollHeight; };
 
+  // A card already shown for this text since the student's last message (pressed Enter while Bear was answering).
+  const cardFor = (text) => items.slice(items.findLastIndex((x) => x.role === "user") + 1).some((x) => x.role === "card" && x.for === text);
+
   function send(raw) {
     const text = String(raw || "").trim();
     if (!text) return;
     if (busy) {
       // The card can't wait for the pending answer; the text stays in the box to send after.
-      if (distressed(text) && items.at(-1)?.role !== "card") { items.push({ role: "card" }); save(); render(true); }
+      if (distressed(text) && !cardFor(text)) { items.push({ role: "card", for: text }); save(); render(true); }
       return;
     }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
     items.push({ role: "user", content: text });
-    if (distressed(text)) items.push({ role: "card" }); // the card comes first, before Bear answers
+    if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
     els.input.value = "";
     grow();
