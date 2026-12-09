@@ -11,6 +11,9 @@
   // A long gap between ticks means the machine slept or the tab was frozen.
   const MAX_TICK_MS = TICK_MS * 3;
   const STORAGE_PREFIX = "bb-usage-pending-v1:";
+  const SESSION_PREFIX = "bb-usage-sessions-v1:";
+  // A new visit starts after this long without active time.
+  const SESSION_GAP_MS = 30 * 60 * 1000;
   const SLUG = /^[a-z0-9-]{1,40}$/;
 
   function localDay(time) {
@@ -22,7 +25,9 @@
   function createUsageTracker(options) {
     const {
       getContext, // () => { userId, subject, screen } | null (null = don't count)
-      send, // async (entries) => void
+      send, // async (entries, sessions) => void
+      getDevice = () => "desktop",
+      newId = () => crypto.randomUUID(),
       storage = safeStorage(),
       now = () => Date.now(),
       isVisible = () => typeof document === "undefined" || document.visibilityState === "visible",
@@ -33,23 +38,42 @@
     let lastFlush = now();
     let flushing = null;
 
-    function storageKey(userId) {
-      return STORAGE_PREFIX + userId;
-    }
-
-    function readPending(userId) {
+    function readPending(userId, prefix = STORAGE_PREFIX) {
       try {
-        const parsed = JSON.parse(storage.getItem(storageKey(userId)) || "{}");
+        const parsed = JSON.parse(storage.getItem(prefix + userId) || "{}");
         return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
       } catch (error) {
         return {};
       }
     }
 
-    function writePending(userId, pending) {
+    function readSessions(userId) {
+      return readPending(userId, SESSION_PREFIX);
+    }
+
+    function writeSessions(userId, sessions) {
+      writePending(userId, sessions, SESSION_PREFIX);
+    }
+
+    // Visits: { id: { start, last, seconds, device, screens } }, re-sent whole until closed.
+    function addToSession(userId, t, seconds, screen) {
+      const sessions = readSessions(userId);
+      let current = Object.entries(sessions).sort((a, b) => b[1].last - a[1].last)[0];
+      if (!current || t - current[1].last > SESSION_GAP_MS) {
+        current = [newId(), { start: t - seconds * 1000, last: t, seconds: 0, device: getDevice(), screens: [] }];
+      }
+      const session = current[1];
+      session.seconds += seconds;
+      session.last = t;
+      if (!session.screens.includes(screen) && session.screens.length < 20) session.screens.push(screen);
+      sessions[current[0]] = session;
+      writeSessions(userId, sessions);
+    }
+
+    function writePending(userId, pending, prefix = STORAGE_PREFIX) {
       try {
-        if (Object.keys(pending).length) storage.setItem(storageKey(userId), JSON.stringify(pending));
-        else storage.removeItem(storageKey(userId));
+        if (Object.keys(pending).length) storage.setItem(prefix + userId, JSON.stringify(pending));
+        else storage.removeItem(prefix + userId);
       } catch (error) {
         // Storage full or blocked: the time is simply not kept.
       }
@@ -72,6 +96,7 @@
       const key = `${localDay(t)}|${context.subject}|${context.screen}`;
       pending[key] = (Number(pending[key]) || 0) + elapsed / 1000;
       writePending(context.userId, pending);
+      addToSession(context.userId, t, elapsed / 1000, context.screen);
 
       if (t - lastFlush >= FLUSH_MS) flush();
     }
@@ -89,11 +114,21 @@
         const [day, subject, screen] = key.split("|");
         entries.push({ day, subject, screen, seconds });
       });
-      if (!entries.length) return;
+      const sessions = Object.entries(readSessions(userId))
+        .slice(-50)
+        .map(([id, s]) => ({ id, ...s, seconds: Math.floor(s.seconds) }))
+        .filter((s) => s.seconds >= 1);
+      if (!entries.length && !sessions.length) return;
 
       flushing = (async () => {
         try {
-          await send(entries.slice(0, 200));
+          await send(entries.slice(0, 200), sessions);
+          // Visits that have ended are now stored in full; drop them here.
+          const openSessions = readSessions(userId);
+          sessions.forEach(({ id, last }) => {
+            if (now() - last > SESSION_GAP_MS && openSessions[id]?.last === last) delete openSessions[id];
+          });
+          writeSessions(userId, openSessions);
           // Subtract what was sent; time added while the request was in
           // flight stays pending.
           const latest = readPending(userId);
@@ -113,7 +148,7 @@
       return flushing;
     }
 
-    return { tick, flush, markInput, readPending };
+    return { tick, flush, markInput, readPending, readSessions };
   }
 
   function safeStorage() {
@@ -129,8 +164,14 @@
     }
   }
 
+  function deviceType() {
+    const coarse = window.matchMedia?.("(pointer: coarse)").matches;
+    if (!coarse) return "desktop";
+    return Math.min(screen.width, screen.height) < 600 ? "mobile" : "tablet";
+  }
+
   function startUsageTracker(options) {
-    const tracker = createUsageTracker(options);
+    const tracker = createUsageTracker({ getDevice: deviceType, ...options });
     ["pointerdown", "keydown", "wheel", "touchstart", "scroll"].forEach((type) => {
       window.addEventListener(type, tracker.markInput, { passive: true, capture: true });
     });
@@ -143,7 +184,7 @@
     return tracker;
   }
 
-  const api = { createUsageTracker, startUsageTracker, localDay, TICK_MS, FLUSH_MS, IDLE_MS };
+  const api = { createUsageTracker, startUsageTracker, localDay, TICK_MS, FLUSH_MS, IDLE_MS, SESSION_GAP_MS };
   if (typeof window !== "undefined") window.BarebonesUsage = api;
   if (typeof module !== "undefined") module.exports = api;
 })();
