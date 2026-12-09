@@ -258,6 +258,9 @@ def build(subject, rebuild):
     dupes = {i for i in ids if ids.count(i) > 1} if len(set(ids)) != len(ids) else set()
     assert not dupes, f"duplicate chunk ids: {sorted(dupes)[:5]}"
     m, prompt = course_map(subject, chapters, titles, crunch, info)
+    if aac:  # always in the prompt: Bear must know this year's brief before helping with coursework
+        facts = "; ".join(f"{k}: {v}" for k, v in (aac.get("brief") or {}).get("facts", []))
+        prompt += f"\nCoursework: {aac['title']} ({aac.get('weight', '')}). {aac.get('summary', '')}" + (f" {facts}." if facts else "")
     return chunks, m, prompt
 
 

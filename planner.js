@@ -46,7 +46,8 @@
   ];
   const COMMUTE = [10, 20, 30, 45];
   const BLOCK = 45; // longest single-subject block (BEAR.md: never three hours of one thing)
-  const PERIOD = 40; // a typical class period
+  const SCHOOL_DAYS = DAYS.slice(0, 5);
+  const PERIOD_LENGTHS = [35, 40, 45, 60, 80]; // 80 = a double period
   const GRADES = [1, 2, 3, 4, 5, 6, 7, 8];
 
   const STEPS = [
@@ -75,8 +76,22 @@
     return `<svg class="ob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
   }
 
-  // Unknown current grade counts as a one-grade climb, so the subject still gets its share.
-  const gapOf = (a, id) => (a.now[id] && a.goal[id] ? Math.max(0, a.now[id] - a.goal[id]) : 1);
+  // Crunch work left in a subject (crunch-chapters.js): minutes of the kept chapters' points the goal grade needs
+  // (Crunch value decides which points), and minutes of everything kept. null when the subject has no Crunch yet.
+  const crunchKey = (s) => (s.id === "maths" && s.level === "ordinary" ? "maths-ordinary" : s.id);
+  function workOf(a, s) {
+    const data = a.crunch?.[crunchKey(s)];
+    if (!data) return null;
+    const skipped = a.skipped[s.id] || [];
+    const g = a.goal[s.id] || 3;
+    let goal = 0, all = 0;
+    for (const [chapter, row] of Object.entries(data)) {
+      if (skipped.includes(chapter)) continue;
+      all += row[0];
+      goal += g >= 8 ? 0 : row[g];
+    }
+    return { goal, all };
+  }
 
   // How much of a subject is still in after skips: 1 = all, 0 = left out. Subjects with no chapter list skip whole ("*").
   const keptShare = (a, s) => {
@@ -91,27 +106,34 @@
   function shape(a) {
     const included = a.subjects.filter((s) => !isOut(a, s));
     const dayMinutes = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
-    const periodMinutes = a.studyPeriods.has ? a.studyPeriods.perWeek * PERIOD : 0;
+    const slots = a.studyPeriods.has ? a.studyPeriods.slots : [];
+    const periodMinutes = slots.reduce((t, p) => t + p.minutes, 0);
     const deepMinutes = dayMinutes + periodMinutes;
     const shortMinutes = a.short.includes("commute") ? a.commuteMinutes * 2 * 5 : 0; // there and back, school days
-    // shortcut: every chapter counts the same; weight by Crunch study minutes once write_plan exists.
-    const weights = included.map((s) => (1 + gapOf(a, s.id)) * keptShare(a, s));
-    const total = weights.reduce((x, y) => x + y, 0) || 1;
+    // Time follows the Crunch work each goal needs. shortcut: subjects with no Crunch yet (languages, Art, CS) get
+    // the average of the others, scaled by chapters kept; give them real study minutes when their Crunch is built.
+    const work = included.map((s) => workOf(a, s));
+    const known = work.filter(Boolean).map((w) => w.goal);
+    const average = known.length ? known.reduce((x, y) => x + y, 0) / known.length : 1;
+    let weights = included.map((s, i) => (work[i] ? work[i].goal : average * keptShare(a, s)));
+    if (!weights.some((w) => w > 0)) weights = included.map(() => 1); // every goal already met: share evenly
+    const total = weights.reduce((x, y) => x + y, 0);
     const bySubject = included
-      .map((s, i) => ({ id: s.id, title: s.title, gap: gapOf(a, s.id), minutes: Math.round((deepMinutes * weights[i]) / total / 5) * 5 }))
+      .map((s, i) => ({ id: s.id, title: s.title, goalMinutes: work[i]?.goal ?? null, allMinutes: work[i]?.all ?? null,
+        minutes: Math.round((deepMinutes * weights[i]) / total / 5) * 5 }))
       .sort((x, y) => y.minutes - x.minutes);
     const daysUsed = DAYS.filter(([d]) => a.days[d] > 0).length;
-    const blocks = DAYS.reduce((n, [d]) => n + Math.ceil((a.days[d] || 0) / BLOCK), 0) + (a.studyPeriods.has ? a.studyPeriods.perWeek : 0);
+    const blocks = DAYS.reduce((n, [d]) => n + Math.ceil((a.days[d] || 0) / BLOCK), 0) + slots.reduce((n, p) => n + Math.ceil(p.minutes / BLOCK), 0);
 
     // Each rule names the LEARNING.md article behind it, for write_plan and for Bear to explain.
     const rules = [];
     const time = TIMES.find((t) => t.id === a.bestTime);
-    if (included.length) rules.push({ tag: "Marks first", article: 2, text: "Everything you kept, in order of marks: what you need for a lower grade comes before what only a top grade needs." });
+    if (included.length) rules.push({ tag: "Marks first", article: 2, text: "Everything you kept, in order of marks: what your goal needs comes first, then the rest." });
     const top = bySubject[0];
-    if (top && top.gap > 1) rules.push({ tag: "Your goals", text: `${top.title} gets the most time: it's your biggest climb.` });
+    if (top && bySubject[1] && top.minutes > bySubject[1].minutes) rules.push({ tag: "Your goals", text: `${top.title} gets the most time: it has the most to learn for your goal.` });
     rules.push({ tag: "Mixing", article: 11, text: `No more than ${BLOCK} minutes on one subject, then a different one.` });
     rules.push({ tag: "Spacing", article: 6, text: "Every topic comes back a few days later, then a few weeks later." });
-    if (a.studyPeriods.has) rules.push({ tag: "Exam practice", article: 35, text: "Study periods are for timed exam questions, written by hand." });
+    if (slots.length) rules.push({ tag: "Exam practice", article: 35, text: "Study periods are for timed exam questions, written by hand." });
     if (a.short.length) {
       const names = SHORT.filter((s) => a.short.includes(s.id)).map((s) => s.label.toLowerCase());
       rules.push({ tag: "Recall", article: 5, text: `${list(names).replace(/^./, (c) => c.toUpperCase())}: flashcards and quick questions, never new notes.` });
@@ -123,7 +145,7 @@
 
     const warnings = [];
     if (!deepMinutes) warnings.push({ article: 6, text: "No long sessions yet, so new topics have nowhere to go. Add a day or a study period." });
-    else if (daysUsed && daysUsed <= 2 && !a.studyPeriods.has) warnings.push({ article: 6, text: `All your time is on ${daysUsed === 1 ? "one day" : "two days"}. Spread out, the same hours stick better.` });
+    else if (daysUsed && daysUsed <= 2 && !slots.length) warnings.push({ article: 6, text: `All your time is on ${daysUsed === 1 ? "one day" : "two days"}. Spread out, the same hours stick better.` });
 
     return { deepMinutes, shortMinutes, blocks, daysUsed, bySubject, rules, warnings };
   }
@@ -137,7 +159,7 @@
     }
     if (id === "goal") {
       const big = a.subjects.filter((s) => !isOut(a, s) && a.now[s.id] && a.now[s.id] - a.goal[s.id] >= 3);
-      if (big.length) return { anim: "surprise", text: `${subjectsNamed(big.map((s) => s.id))}: that's a big climb. Doable. It'll also get the biggest share of your week.` };
+      if (big.length) return { anim: "surprise", text: `${subjectsNamed(big.map((s) => s.id))}: that's a big climb. Doable. I'll put the time where the marks are.` };
       return { anim: "write", text: "Goals decide where the time goes. The bigger the gap, the more of your week a subject gets." };
     }
     if (id === "days") {
@@ -155,6 +177,7 @@
       return { anim: "idle", text: "Pick the time you'll actually keep, not the one you wish you'd keep." };
     }
     if (id === "periods") {
+      if (a.studyPeriods.has && a.studyPeriods.slots.some((p) => !p.start)) return { anim: "read", text: "Put in when each one starts. Then the session's ready before you sit down." };
       if (a.studyPeriods.has === true) return { anim: "write", text: "Study periods are the closest you get to exam conditions: a desk, quiet, a clock. That's where your handwritten exam questions go." };
       if (a.studyPeriods.has === false) return { anim: "idle", text: "No study periods. Fine, we'll find that time elsewhere." };
       return { anim: "read", text: "This one matters. A study period is the best slot in most students' week." };
@@ -174,12 +197,12 @@
     return { anim: "clap", text: "That's the shape of it. Next I fill in the sessions, and you promise to turn up." };
   }
 
-  // The pixel bear is a big script (every frame inlined), so it loads only when the planner opens.
-  function loadBear() {
-    if (window.BearMascot) return Promise.resolve();
+  // The pixel bear (every frame inlined) and the Crunch summary load only when the planner opens.
+  function loadScript(src, global) {
+    if (window[global]) return Promise.resolve();
     return new Promise((resolve) => {
       const s = document.createElement("script");
-      s.src = "./mascot/bear/bear-mascot.js";
+      s.src = src;
       s.onload = s.onerror = () => resolve();
       document.head.appendChild(s);
     });
@@ -195,7 +218,8 @@
       goal: { ...(initial.goal || {}) },
       days: { ...(initial.days || {}) },
       bestTime: initial.bestTime || "",
-      studyPeriods: { has: initial.studyPeriods?.has ?? null, perWeek: initial.studyPeriods?.perWeek || 3 },
+      studyPeriods: { has: initial.studyPeriods?.has ?? null, slots: (initial.studyPeriods?.slots || []).map((p) => ({ ...p })) },
+      crunch: window.CRUNCH_CHAPTERS || null,
       short: [...(initial.short || [])],
       commuteMinutes: initial.commuteMinutes || 20,
       skipped: Object.fromEntries(Object.entries(initial.skipped || {}).filter(([id]) => subjects.some((s) => s.id === id))),
@@ -249,7 +273,8 @@
     const backBtn = root.querySelector("[data-ob-back]");
     const tipText = root.querySelector(".pl-bear-text span");
     const sprite = root.querySelector(".pl-bear-sprite");
-    loadBear().then(() => {
+    loadScript("./crunch-chapters.js?v=1", "CRUNCH_CHAPTERS").then(() => { a.crunch = window.CRUNCH_CHAPTERS || null; });
+    loadScript("./mascot/bear/bear-mascot.js", "BearMascot").then(() => {
       if (!window.BearMascot || !root.isConnected) return;
       bear = new window.BearMascot(sprite, { scale: 2, anim: "idle" });
       setTip();
@@ -272,7 +297,7 @@
     function isValid(id) {
       if (id === "days") return DAYS.some(([d]) => a.days[d] > 0) || a.studyPeriods.has === true;
       if (id === "time") return Boolean(a.bestTime);
-      if (id === "periods") return a.studyPeriods.has !== null;
+      if (id === "periods") return a.studyPeriods.has === false || (a.studyPeriods.has === true && a.studyPeriods.slots.length > 0 && a.studyPeriods.slots.every((p) => p.start));
       if (id === "scope") return subjects.some((s) => !isOut(a, s));
       return true;
     }
@@ -340,11 +365,19 @@
         const has = a.studyPeriods.has;
         return `${tiles([{ id: "yes", label: "Yes", hint: "I have study periods", icon: "school" }, { id: "no", label: "No", hint: "Not on my timetable", icon: "close" }],
           (v) => (v === "yes" ? has === true : has === false), "data-periods", "pl-tiles-2")}
-          ${has ? `<div class="pl-stepper" role="group" aria-label="Study periods a week">
-            <span>How many a week?</span>
-            <button type="button" class="pl-step-btn" data-per="-1" aria-label="One fewer">−</button>
-            <b class="ob-meta-num">${a.studyPeriods.perWeek}</b>
-            <button type="button" class="pl-step-btn" data-per="1" aria-label="One more">+</button>
+          ${has ? `<div class="pl-periods">${a.studyPeriods.slots.map((p, i) => `
+            <div class="pl-period" role="group" aria-label="Study period ${i + 1}" style="--i:${i}">
+              <div class="pl-period-top"><b>Study period ${i + 1}</b>
+                <button type="button" class="pl-remove" data-premove="${i}" aria-label="Remove study period ${i + 1}">${icon("close")}</button></div>
+              <div class="pl-period-line"><span>Day</span><div class="pl-chips" role="radiogroup" aria-label="Day">
+                ${SCHOOL_DAYS.map(([d, l]) => `<button type="button" class="pl-chip pl-chip-wide ${p.day === d ? "is-on" : ""}" role="radio" aria-checked="${p.day === d}" data-pday="${i}" data-v="${d}">${l}</button>`).join("")}
+              </div></div>
+              <div class="pl-period-line"><span>Starts at</span><input type="time" class="pl-time" step="300" value="${esc(p.start)}" data-pstart="${i}" aria-label="Study period ${i + 1} start time" required /></div>
+              <div class="pl-period-line"><span>Length</span><div class="pl-chips" role="radiogroup" aria-label="Length">
+                ${PERIOD_LENGTHS.map((m) => `<button type="button" class="pl-chip pl-chip-wide ${p.minutes === m ? "is-on" : ""}" role="radio" aria-checked="${p.minutes === m}" data-plen="${i}" data-v="${m}">${hours(m)}</button>`).join("")}
+              </div></div>
+            </div>`).join("")}
+            <button type="button" class="pl-add" data-padd>+ Add a study period</button>
           </div>` : ""}`;
       }
       if (id === "short") {
@@ -391,7 +424,7 @@
         </div>
         ${p.warnings.map((w) => `<p class="pl-warn">${esc(w.text)}</p>`).join("")}
         ${p.bySubject.length ? `<ol class="pl-bars">${p.bySubject.map((s, i) => `
-          <li style="--i:${i};--w:${s.minutes / max}"><span>${esc(s.title)}</span><i></i><b>${hours(s.minutes)}</b></li>`).join("")}</ol>` : ""}
+          <li style="--i:${i};--w:${s.minutes / max}"><span>${esc(s.title)}${s.goalMinutes != null ? `<small>${hours(s.goalMinutes)} to your goal</small>` : ""}</span><i></i><b>${hours(s.minutes)}</b></li>`).join("")}</ol>` : ""}
         <h3 class="pl-rules-title">How Bear shaped it</h3>
         <ul class="pl-rules">${p.rules.map((r, i) => `<li style="--i:${i}"><span class="pl-tag">${esc(r.tag)}</span>${esc(r.text)}</li>`).join("")}</ul>
       </div>`;
@@ -433,7 +466,7 @@
       const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
       if (!body) return;
       const active = document.activeElement;
-      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "mode", "chapter", "per"]
+      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "mode", "chapter", "pday", "plen"]
         .map((k) => (active?.dataset?.[k] != null ? `[data-${k}="${active.dataset[k]}"]${active.dataset.v != null ? `[data-v="${active.dataset.v}"]` : ""}` : ""))
         .find(Boolean);
       body.innerHTML = bodyFor(stepId());
@@ -458,7 +491,7 @@
         goal: { ...a.goal },
         days: Object.fromEntries(DAYS.map(([d]) => [d, a.days[d] || 0])),
         bestTime: a.bestTime,
-        studyPeriods: { has: a.studyPeriods.has, perWeek: a.studyPeriods.has ? a.studyPeriods.perWeek : 0 },
+        studyPeriods: { has: a.studyPeriods.has, slots: a.studyPeriods.has ? a.studyPeriods.slots.map((p) => ({ ...p })) : [] }, // {day, start "HH:MM", minutes}
         short: [...a.short],
         commuteMinutes: a.short.includes("commute") ? a.commuteMinutes : 0,
         skipped: Object.fromEntries(Object.entries(a.skipped).filter(([, ids]) => ids.length)), // chapter ids, or "*" for a whole subject
@@ -476,7 +509,9 @@
       const frame = root.querySelector(".ob-frame");
       const time = TIMES.find((t) => t.id === a.bestTime);
       const daysOn = DAYS.filter(([d]) => a.days[d] > 0);
-      const sessions = daysOn.length + (a.studyPeriods.has ? a.studyPeriods.perWeek : 0);
+      const slots = a.studyPeriods.has ? a.studyPeriods.slots : [];
+      const schoolOn = (d) => slots.filter((x) => x.day === d).reduce((t, x) => t + x.minutes, 0);
+      const sessions = daysOn.length + slots.length;
       const first = p.bySubject[0];
       const line = p.warnings.length
         ? "I can work with this, but I'd be lying if I said it was enough."
@@ -501,8 +536,12 @@
         <h2 class="pr-title" id="prTitle">Promise<span>?</span></h2>
         <p class="pr-line">${esc(line)}</p>
         <section class="pr-week" aria-label="Your study week">
-          <div class="pr-days">${DAYS.map(([d, l]) => `<div class="pr-day"><b>${l[0]}</b><div class="pr-slot ${a.days[d] ? "on" : ""}" ${a.days[d] ? `aria-label="${l} ${hours(a.days[d])}"` : ""}>${a.days[d] ? `<span>${hours(a.days[d])}</span>` : ""}</div></div>`).join("")}</div>
-          <div class="pr-total"><span>${plural(sessions, "session")} a week${a.studyPeriods.has ? `, ${a.studyPeriods.perWeek} in school` : ""}</span><strong>${hours(p.deepMinutes)}</strong></div>
+          <div class="pr-days">${DAYS.map(([d, l]) => {
+            const home = a.days[d] || 0, school = schoolOn(d);
+            return `<div class="pr-day"><b>${l[0]}</b><div class="pr-slot ${home || school ? "on" : ""}" ${home || school ? `aria-label="${l}: ${[home && `${hours(home)} at home`, school && `${hours(school)} at school`].filter(Boolean).join(", ")}"` : ""}>
+              ${home ? `<span>${hours(home)}</span>` : ""}${school ? `<i>${hours(school)} school</i>` : ""}</div></div>`;
+          }).join("")}</div>
+          <div class="pr-total"><span>${plural(sessions, "session")} a week${slots.length ? `, ${slots.length} in school` : ""}</span><strong>${hours(p.deepMinutes)}</strong></div>
         </section>
         <div class="pr-actions">
           <div class="pr-hold-wrap">
@@ -580,7 +619,7 @@
           view.querySelector(".pr-line").textContent = "I'll have every session ready. You just turn up.";
           view.querySelector(".pr-week").outerHTML = `<section class="pr-start" aria-labelledby="prStart">
             <h3 id="prStart">Will we start now?</h3>
-            ${first ? `<p>First up: <b>${esc(first.title)}</b>${first.gap > (p.bySubject[1]?.gap ?? -1) ? ", where you've the most to gain" : ""}.</p>` : ""}
+            ${first ? `<p>First up: <b>${esc(first.title)}</b>${first.minutes > (p.bySubject[1]?.minutes ?? -1) ? ", where your goal needs the most work" : ""}.</p>` : ""}
           </section>`;
           view.querySelector(".pr-actions").innerHTML = `
             <button type="button" class="pr-hold pr-go" data-pr-start><span>Start now</span>${icon("arrowRight")}</button>
@@ -639,8 +678,17 @@
       else if (d.goal) { a.goal[d.goal] = Number(d.v); goalTouched.add(d.goal); }
       else if (d.day) a.days[d.day] = Number(d.v);
       else if (d.time) a.bestTime = d.time;
-      else if (d.periods) a.studyPeriods.has = d.periods === "yes";
-      else if (d.per) a.studyPeriods.perWeek = Math.min(15, Math.max(1, a.studyPeriods.perWeek + Number(d.per)));
+      else if (d.periods) {
+        a.studyPeriods.has = d.periods === "yes";
+        if (a.studyPeriods.has && !a.studyPeriods.slots.length) a.studyPeriods.slots.push({ day: "mon", start: "", minutes: 40 });
+      } else if (d.pday) a.studyPeriods.slots[d.pday].day = d.v;
+      else if (d.plen) a.studyPeriods.slots[d.plen].minutes = Number(d.v);
+      else if (d.premove) a.studyPeriods.slots.splice(Number(d.premove), 1);
+      else if (d.padd != null) {
+        const last = a.studyPeriods.slots[a.studyPeriods.slots.length - 1];
+        const next = SCHOOL_DAYS[(SCHOOL_DAYS.findIndex(([x]) => x === last?.day) + 1) % SCHOOL_DAYS.length][0];
+        a.studyPeriods.slots.push({ day: next, start: last?.start || "", minutes: last?.minutes || 40 });
+      }
       else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
       else if (d.commute) a.commuteMinutes = Number(d.commute);
       else if (d.mode) {
@@ -653,6 +701,14 @@
       }
       else return;
       refresh();
+    });
+
+    // Typed start times update in place, without re-rendering under the cursor.
+    root.addEventListener("input", (event) => {
+      const i = event.target.dataset?.pstart;
+      if (i == null) return;
+      a.studyPeriods.slots[i].start = event.target.value;
+      renderFoot();
     });
 
     document.addEventListener("keydown", onKey);

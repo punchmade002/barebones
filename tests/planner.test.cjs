@@ -20,43 +20,63 @@ const answers = (over = {}) => ({
   goal: { biology: 2, maths: 3, irish: 3 },
   days: { mon: 60, wed: 90, sat: 120 },
   bestTime: "evening",
-  studyPeriods: { has: true, perWeek: 2 },
+  studyPeriods: { has: true, slots: [{ day: "mon", start: "11:20", minutes: 40 }, { day: "thu", start: "09:00", minutes: 80 }] },
   short: ["commute", "lunch"],
   commuteMinutes: 20,
   skipped: {},
+  // [total, minutes needed for grade 1..7] per chapter, as crunch-chapters.js has it
+  crunch: {
+    biology: { b1: [300, 200, 150, 100, 60, 40, 20, 10], b2: [300, 250, 200, 150, 100, 50, 20, 10] },
+    maths: { m1: [200, 100, 80, 60, 40, 20, 10, 0] },
+  },
   ...over,
 });
 
-test("weekly minutes count days, study periods and the commute", () => {
+test("weekly minutes count days, each study period and the commute", () => {
   const p = shape(answers());
-  assert.equal(p.deepMinutes, 270 + 2 * 40);
+  assert.equal(p.deepMinutes, 270 + 40 + 80);
   assert.equal(p.shortMinutes, 20 * 2 * 5);
   assert.equal(p.daysUsed, 3);
-  assert.equal(p.blocks, 2 + 2 + 3 + 2); // 60/45, 90/45, 120/45 rounded up, plus 2 periods
+  assert.equal(p.blocks, 2 + 2 + 3 + 1 + 2); // 60/45, 90/45, 120/45 rounded up, then a 40m and an 80m double period
 });
 
-test("the biggest climb gets the most time; an unknown grade still gets a share", () => {
+test("time follows the Crunch work each goal needs; a subject with no Crunch gets the average", () => {
   const p = shape(answers());
-  assert.deepEqual(p.bySubject.map((s) => s.id), ["biology", "irish", "maths"]);
-  assert.equal(p.bySubject[0].gap, 3);
-  assert.equal(p.bySubject.find((s) => s.id === "irish").gap, 1);
+  const by = Object.fromEntries(p.bySubject.map((s) => [s.id, s]));
+  assert.equal(by.biology.goalMinutes, 150 + 200); // H2 goal
+  assert.equal(by.biology.allMinutes, 600);
+  assert.equal(by.maths.goalMinutes, 60); // H3 goal
+  assert.equal(by.irish.goalMinutes, null);
+  assert.deepEqual(p.bySubject.map((s) => s.id), ["biology", "irish", "maths"]); // irish = (350 + 60) / 2
   assert.ok(p.rules.some((r) => r.tag === "Your goals" && r.text.startsWith("Biology")));
+});
+
+test("a higher goal needs more of the course, so more time", () => {
+  const share = (goal) => shape(answers({ goal: { biology: goal, maths: 3, irish: 3 } })).bySubject.find((s) => s.id === "biology").minutes;
+  assert.ok(share(1) > share(4));
 });
 
 test("skipped chapters shrink a subject's time; skipping all of it leaves it out", () => {
   const full = shape(answers()).bySubject.find((s) => s.id === "biology").minutes;
   const half = shape(answers({ skipped: { biology: ["b2"] } }));
-  assert.ok(half.bySubject.find((s) => s.id === "biology").minutes < full);
+  const bio = half.bySubject.find((s) => s.id === "biology");
+  assert.equal(bio.goalMinutes, 150);
+  assert.ok(bio.minutes < full);
   assert.ok(half.rules.some((r) => r.text === "Left out: 1 chapter of Biology."));
   const out = shape(answers({ skipped: { biology: ["b1", "b2"], irish: ["*"] } }));
   assert.deepEqual(out.bySubject.map((s) => s.id), ["maths"]);
   assert.ok(out.rules.some((r) => r.text === "Left out: all of Biology and all of Irish."));
 });
 
+test("with no Crunch data at all, subjects share evenly", () => {
+  const p = shape(answers({ crunch: null }));
+  assert.equal(new Set(p.bySubject.map((s) => s.minutes)).size, 1);
+});
+
 test("time bunched into two days is flagged; no long time at all is flagged", () => {
-  const bunched = shape(answers({ days: { sat: 180, sun: 180 }, studyPeriods: { has: false, perWeek: 0 } }));
+  const bunched = shape(answers({ days: { sat: 180, sun: 180 }, studyPeriods: { has: false, slots: [] } }));
   assert.equal(bunched.warnings.length, 1);
-  const none = shape(answers({ days: {}, studyPeriods: { has: false, perWeek: 0 } }));
+  const none = shape(answers({ days: {}, studyPeriods: { has: false, slots: [] } }));
   assert.equal(none.deepMinutes, 0);
   assert.match(none.warnings[0].text, /No long sessions/);
 });
@@ -64,7 +84,7 @@ test("time bunched into two days is flagged; no long time at all is flagged", ()
 test("rules follow the answers", () => {
   const tags = (a) => shape(answers(a)).rules.map((r) => r.tag);
   assert.ok(tags({}).includes("Exam practice"));
-  assert.ok(!tags({ studyPeriods: { has: false, perWeek: 0 } }).includes("Exam practice"));
+  assert.ok(!tags({ studyPeriods: { has: false, slots: [] } }).includes("Exam practice"));
   assert.ok(!tags({ short: [] }).includes("Recall"));
   assert.ok(!tags({ bestTime: "any" }).includes("Habit"));
 });
@@ -72,6 +92,7 @@ test("rules follow the answers", () => {
 test("Bear's tips react to answers and never use em dashes", () => {
   assert.match(tipFor("days", answers({ days: { sat: 180 } })).text, /Two long days/);
   assert.match(tipFor("goal", answers()).text, /^Biology: that's a big climb/);
+  assert.match(tipFor("periods", answers({ studyPeriods: { has: true, slots: [{ day: "mon", start: "", minutes: 40 }] } })).text, /when each one starts/);
   for (const id of ["now", "goal", "days", "time", "periods", "short", "scope", "done"]) {
     assert.ok(!tipFor(id, answers()).text.includes("—"), id);
   }

@@ -380,13 +380,16 @@ students, so the app decides. Opening the app to studying what you promised is
   the **planner intake** (`planner.js`, added 2026-12-09; shown after onboarding
   once `BEAR_LIVE` is on in app.js; preview with `?preview=planner`) asks, one
   screen each: current grade and goal per subject, minutes free on each day,
-  favourite time of day, school study periods (a distinct question, with how
-  many a week), short gaps (bus or train, lunch, free classes, before school,
+  favourite time of day, school study periods (a distinct question; each one
+  gets its day, start time and length), short gaps (bus or train, lunch, free classes, before school,
   waiting around), and scope (everything, most Crunch marks first, with any
   subject left out). Bear gives a tip on every screen that reacts to the
   answers, and each tip becomes a plan rule. The answers and the outline
   (`shape()`: weekly minutes, 45-minute blocks, time per subject weighted by
-  the gap to the goal, the rules with their LEARNING.md articles) are saved in
+  the Crunch study minutes of the kept chapters' points the goal grade needs,
+  from `crunch-chapters.js` built by `scripts/crunch_chapters.js`; subjects
+  with no Crunch yet get the average; the rules with their LEARNING.md
+  articles) are saved in
   `planIntake`; `write_plan` starts from that. Scope is per subject: "Study
   everything" or "Skip some", which opens that subject's chapters to tap off
   (subjects with no chapter list skip whole). After the week summary comes the

@@ -5852,23 +5852,65 @@ body.onboarding-open .timer-widget {
 }
 .pl-stepper > span { margin-right: auto; }
 .pl-stepper .ob-meta-num { min-width: 2ch; text-align: center; font-size: 1.2rem; }
-.pl-step-btn {
+/* Study periods: one card per period, with its day, start time and length */
+.pl-periods { display: grid; gap: 0.5rem; }
+.pl-period {
   display: grid;
-  place-items: center;
-  padding: 0;
-  line-height: 1;
-  width: 34px;
-  height: 34px;
+  gap: 0.45rem;
+  padding: 0.7rem 0.85rem 0.8rem;
   border: 1.5px solid var(--line);
-  border-radius: var(--r-full);
-  background: var(--panel-2);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  animation: ob-slide-row 0.4s var(--ease) both;
+  animation-delay: calc(var(--i) * 0.05s);
+}
+.pl-period-top { display: flex; align-items: center; justify-content: space-between; }
+.pl-period-top b { font-size: 0.9rem; }
+.pl-period-line { display: grid; grid-template-columns: 5rem 1fr; align-items: center; gap: 0.6rem; }
+.pl-period-line > span { color: var(--muted); font-size: 0.82rem; font-weight: 600; }
+.pl-period-line .pl-chips { justify-content: flex-start; }
+.pl-time {
+  justify-self: start;
+  width: auto;
+  height: 34px;
+  padding: 0 0.6rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-xs);
+  background: var(--panel);
   color: var(--ink);
   font: inherit;
-  font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: 650;
+}
+.pl-time:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.pl-time:invalid { border-color: var(--accent-light); background: var(--accent-xxlight); }
+.pl-remove {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-full);
+  background: none;
+  color: var(--muted);
   cursor: pointer;
 }
-.pl-step-btn:hover { border-color: var(--accent); color: var(--accent-strong); }
+.pl-remove:hover { background: var(--panel-2); color: var(--ink); }
+.pl-remove .ob-icon { width: 16px; height: 16px; }
+.pl-add {
+  justify-self: start;
+  width: auto;
+  padding: 0.5rem 0.9rem;
+  border: 1.5px dashed var(--accent-light);
+  border-radius: var(--r-full);
+  background: var(--accent-xxlight);
+  color: var(--accent-strong);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.pl-add:hover { border-color: var(--accent); }
 
 .pl-screen .ob-next { white-space: nowrap; }
 
@@ -5975,7 +6017,7 @@ body.onboarding-open .timer-widget {
 .pl-bars { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
 .pl-bars li {
   display: grid;
-  grid-template-columns: 7.5rem 1fr 4.5rem;
+  grid-template-columns: 9rem 1fr 4.5rem;
   align-items: center;
   gap: 0.7rem;
   font-size: 0.88rem;
@@ -5990,6 +6032,8 @@ body.onboarding-open .timer-widget {
   animation: pl-bar-grow 0.7s var(--ease) both;
   animation-delay: calc(0.25s + var(--i) * 0.06s);
 }
+.pl-bars span { display: grid; line-height: 1.2; }
+.pl-bars small { color: var(--muted); font-size: 0.72rem; font-weight: 500; }
 .pl-bars b { white-space: nowrap; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 @keyframes pl-bar-grow { from { transform: scaleX(0); } }
 
@@ -6152,6 +6196,7 @@ body.onboarding-open .timer-widget {
   text-align: center;
 }
 .pr-slot.on { background: var(--accent-xlight); box-shadow: inset 0 0 0 1.5px var(--accent-light); }
+.pr-slot i { display: block; color: var(--muted); font-size: 0.6rem; font-style: normal; font-weight: 600; line-height: 1.15; }
 .pr-slot span { color: var(--accent-strong); font-size: 0.72rem; font-weight: 700; line-height: 1.15; }
 .pr-total { display: flex; justify-content: space-between; margin-top: 0.7rem; color: var(--muted); font-size: 0.8rem; }
 .pr-total strong { color: var(--ink); }
