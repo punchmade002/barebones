@@ -11,6 +11,11 @@ const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.
 // Localhost-only: ?preview=onboarding opens the first-run questionnaire without an account.
 const isLocalOnboardingPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
   && new URLSearchParams(window.location.search).get("preview") === "onboarding";
+// Localhost-only: ?preview=planner opens the study-planner intake (planner.js) with a sample student.
+const isLocalPlannerPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+  && new URLSearchParams(window.location.search).get("preview") === "planner";
+// New accounts go on from onboarding to the planner intake once Bear's study plan is live (BEAR.md).
+const BEAR_LIVE = false;
 // Localhost-only: ?preview=tour is a playable demo of sign-up → questionnaire → subject tour
 // (tour.js). Nothing reaches Supabase or localStorage; the demo user rides in sessionStorage.
 const isLocalTourPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
@@ -387,6 +392,14 @@ if (isLocalOnboardingPreview) {
   const previewUsername = "onboarding-preview";
   state.usersByName[previewUsername] = createEmptyStudyUser(previewUsername);
   state.session.currentUser = previewUsername;
+}
+
+if (isLocalPlannerPreview) {
+  const user = createEmptyStudyUser("planner-preview");
+  user.onboarding = { year: "6th", subjects: ["biology", "maths", "english", "irish", "geography"],
+    levels: { biology: "higher", maths: "higher", english: "higher", irish: "ordinary", geography: "higher" } };
+  state.usersByName[user.username] = user;
+  state.session.currentUser = user.username;
 }
 
 if (isLocalTourPreview) {
@@ -1674,8 +1687,27 @@ function showOnboarding(user, { editing = false } = {}) {
       // The preview profile is throwaway; saving it would surface as a legacy account.
       if (!isLocalOnboardingPreview) persist();
       renderAll();
+      if (!editing && BEAR_LIVE) return showPlanner(current, () => startSubjectTour(current, result.startSubject));
       if (!editing && result.startSubject) return startSubjectTour(current, result.startSubject);
       if (!editing) window.setTimeout(() => triggerLoginAnimation(welcomeName(current)), 420);
+    },
+  });
+}
+
+// The planner intake: scores, goals, free time and scope, for Bear's study plan (planner.js).
+function showPlanner(user, then, { editing = false } = {}) {
+  const levels = user.onboarding?.levels || {};
+  const ids = user.onboarding?.subjects || getEnabledSubjectIds(user);
+  window.BarebonesPlanner.open({
+    subjects: SUBJECTS.filter((s) => ids.includes(s.id)).map((s) => ({ id: s.id, title: s.title, level: levels[s.id] || "higher" })),
+    initial: user.planIntake || {},
+    editing,
+    onComplete(result) {
+      if (result) {
+        user.planIntake = result;
+        if (!isLocalPlannerPreview) persist();
+      }
+      then?.(result);
     },
   });
 }
@@ -1802,6 +1834,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       ? [...(local.disabledSubjects || [])]
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
+    planIntake: local.planIntake || remote.planIntake || null,
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
   };
@@ -1825,6 +1858,7 @@ function serializeStudyUser(user) {
     learnedByOutcome: user?.learnedByOutcome || {},
     disabledSubjects: Array.isArray(user?.disabledSubjects) ? user.disabledSubjects : [],
     onboarding: user?.onboarding || null,
+    planIntake: user?.planIntake || null, // study-planner answers + outline (planner.js)
     ownCards: user?.ownCards, // left out until the first card, so an empty device can't wipe the synced ones
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
@@ -6852,6 +6886,8 @@ if (PAGE_SUBJECT) {
 }
 if (isLocalOnboardingPreview) {
   showOnboarding(getCurrentUser());
+} else if (isLocalPlannerPreview) {
+  showPlanner(getCurrentUser(), (result) => console.log("planIntake", result));
 } else if (isLocalTourPreview) {
   if (!PAGE_SUBJECT) showAuthMode("signup");
 } else if (isLocalTestPreview) {

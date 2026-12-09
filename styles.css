@@ -5776,6 +5776,218 @@ body.onboarding-open .timer-widget {
   }
 }
 
+/* ── Study-planner intake (planner.js) — builds on the onboarding frame ── */
+.pl-rows { gap: 0.45rem; }
+
+.pl-row { grid-template-columns: auto minmax(7.5rem, 1fr) auto; }
+.pl-row.is-off { background: var(--panel-2); }
+.pl-row.is-off .ob-level-name { color: var(--muted); }
+
+.pl-row .ob-level-name { display: grid; line-height: 1.2; }
+.pl-row .ob-level-name small {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.pl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.pl-chip {
+  min-width: 34px;
+  height: 32px;
+  padding: 0 0.4rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-xs);
+  background: var(--panel);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease), color var(--t) var(--ease), transform 0.2s var(--ease);
+}
+.pl-chip-wide { padding: 0 0.6rem; }
+.pl-chip:hover { border-color: var(--accent-light); background: var(--accent-xxlight); }
+.pl-chip:active { transform: scale(0.94); }
+.pl-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* The climb from now to the goal reads as one orange run */
+.pl-chip.is-climb { border-color: var(--accent-light); background: var(--accent-xlight); color: var(--accent-strong); }
+.pl-chip.is-now { border-style: dashed; border-color: var(--accent-3); color: var(--accent-strong); }
+.pl-chip.is-on {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 0 3px var(--accent-xlight);
+}
+
+.pl-day { grid-template-columns: 3.2rem 1fr; }
+.pl-day-name { font-weight: 700; letter-spacing: -0.01em; }
+
+.pl-tiles { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
+.pl-tiles-2 { grid-template-columns: repeat(2, 1fr); }
+.pl-tile-hint { color: var(--muted); font-size: 0.78rem; line-height: 1.25; }
+
+.pl-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--ink-2);
+  font-weight: 600;
+  animation: ob-slide-row 0.4s var(--ease) both;
+}
+.pl-stepper > span { margin-right: auto; }
+.pl-stepper .ob-meta-num { min-width: 2ch; text-align: center; font-size: 1.2rem; }
+.pl-step-btn {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel-2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pl-step-btn:hover { border-color: var(--accent); color: var(--accent-strong); }
+
+.pl-scope.is-ordinary .ob-switch-thumb { background: var(--panel-3); }
+
+/* Bear's tip: he sits on the card's top edge like he does on the chat bar */
+.pl-bear {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: end;
+  gap: 0.9rem;
+  padding: 0 1rem 0 0.5rem;
+  border: 1.5px dashed var(--accent-light);
+  border-radius: var(--r-lg);
+  background: var(--accent-xxlight);
+}
+.pl-bear-sprite {
+  width: 80px;
+  height: 80px;
+  margin-top: -22px;
+  image-rendering: pixelated;
+}
+.pl-bear-sprite svg { display: block; width: 80px; height: 80px; }
+.pl-bear-text {
+  margin: 0;
+  padding: 0.8rem 0;
+  align-self: center;
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.pl-bear-text b {
+  display: block;
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pl-bear-text .is-new { animation: pl-tip-in 0.35s var(--ease) both; }
+@keyframes pl-tip-in { from { opacity: 0; transform: translateY(4px); } }
+
+/* The week summary */
+.pl-done { gap: 0.9rem; }
+.pl-done .ob-sub { margin-bottom: 0; }
+.pl-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+.pl-stats > div {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  animation: ob-pop-in 0.5s var(--ease) both;
+  animation-delay: calc(0.1s + var(--i) * 0.07s);
+}
+.pl-stats b { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
+.pl-stats > div:first-child b { color: var(--accent); }
+.pl-stats span { color: var(--muted); font-size: 0.8rem; }
+
+.pl-warn {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  border-radius: var(--r-xs);
+  background: var(--accent-xlight);
+  color: var(--accent-dark);
+  font-size: 0.9rem;
+}
+
+.pl-bars { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+.pl-bars li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr 3rem;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.pl-bars i {
+  height: 10px;
+  border-radius: var(--r-full);
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  transform-origin: left;
+  transform: scaleX(var(--w));
+  animation: pl-bar-grow 0.7s var(--ease) both;
+  animation-delay: calc(0.25s + var(--i) * 0.06s);
+}
+.pl-bars b { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+@keyframes pl-bar-grow { from { transform: scaleX(0); } }
+
+.pl-rules-title { margin: 0.3rem 0 0; font-size: 0.95rem; letter-spacing: -0.01em; }
+.pl-rules { display: grid; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+.pl-rules li {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  align-items: baseline;
+  gap: 0.7rem;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  animation: ob-slide-row 0.45s var(--ease) both;
+  animation-delay: calc(0.4s + var(--i) * 0.05s);
+}
+.pl-tag {
+  justify-self: start;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--r-full);
+  background: var(--accent-xlight);
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .pl-row { grid-template-columns: auto 1fr; }
+  .pl-row .pl-chips { grid-column: 1 / -1; justify-content: flex-start; }
+  .pl-day { grid-template-columns: 1fr; }
+  .pl-stats { grid-template-columns: 1fr 1fr 1fr; }
+  .pl-stats b { font-size: 1.3rem; }
+  .pl-bars li { grid-template-columns: 5.5rem 1fr 2.6rem; }
+  .pl-rules li { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
 /* ── Subsection picker — full workbench grid shown when a chapter opens ── */
 /* The chapter heading lines up with the subject heading above it */
 #subjectWorkbench.picker-mode { padding-inline: 0; }

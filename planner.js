@@ -1,0 +1,485 @@
+(function () {
+  "use strict";
+
+  // Study-planner intake: what Bear needs before he writes a plan (BEAR.md "Study plan").
+  // Same frame and classes as onboarding.js; app.js supplies the subjects and saves the answers.
+  // shape() turns the answers into the plan's outline and the rules Bear's tips added; write_plan fills in sessions.
+
+  const GLYPHS = {
+    check: '<polyline points="20 6 9 17 4 12"/>',
+    close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    arrowLeft: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
+    arrowRight: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+    gauge: '<path d="M12 14 16 9"/><path d="M3.3 18a10 10 0 1 1 17.4 0Z"/>',
+    target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+    calendar: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+    school: '<path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
+    bus: '<rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 18v3M16 18v3"/><circle cx="8" cy="14.5" r=".5"/><circle cx="16" cy="14.5" r=".5"/>',
+    layers: '<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+    sunrise: '<path d="M12 2v6M4.9 10.9l1.4 1.4M2 18h20M19.1 10.9l-1.4 1.4M16 18a4 4 0 0 0-8 0"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    sunset: '<path d="M12 10V2M4.9 10.9l1.4 1.4M2 18h20M19.1 10.9l-1.4 1.4M16 18a4 4 0 0 0-8 0"/><path d="m16 6-4 4-4-4"/>',
+    moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+    shuffle: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>',
+    lunch: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+    door: '<path d="M13 4h3a2 2 0 0 1 2 2v14M2 20h3M13 20h9M10 12v.01"/><path d="M13 4.6v16.2a1 1 0 0 1-1.2 1L5 20V5.6a2 2 0 0 1 1.5-1.9l4-1A2 2 0 0 1 13 4.6Z"/>',
+    hourglass: '<path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"/>',
+  };
+
+  const DAYS = [["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["sat", "Sat"], ["sun", "Sun"]];
+  const DURATIONS = [[0, "Off"], [30, "30m"], [60, "1h"], [90, "1½h"], [120, "2h"], [180, "3h+"]];
+  const TIMES = [
+    { id: "morning", label: "Early morning", hint: "Before school", icon: "sunrise" },
+    { id: "afternoon", label: "After school", hint: "Bag down, straight in", icon: "sun" },
+    { id: "evening", label: "Evening", hint: "After dinner", icon: "sunset" },
+    { id: "night", label: "Late night", hint: "When it's quiet", icon: "moon" },
+    { id: "any", label: "No favourite", hint: "Whenever suits", icon: "shuffle" },
+  ];
+  const SHORT = [
+    { id: "commute", label: "Bus or train", hint: "Or a lift", icon: "bus" },
+    { id: "lunch", label: "Lunch break", hint: "Part of it", icon: "lunch" },
+    { id: "frees", label: "Free classes", hint: "When a teacher's out", icon: "door" },
+    { id: "before", label: "Before school", hint: "Early arrivals", icon: "sunrise" },
+    { id: "waiting", label: "Waiting around", hint: "Training, lifts, queues", icon: "hourglass" },
+  ];
+  const COMMUTE = [10, 20, 30, 45];
+  const BLOCK = 45; // longest single-subject block (BEAR.md: never three hours of one thing)
+  const PERIOD = 40; // a typical class period
+  const GRADES = [1, 2, 3, 4, 5, 6, 7, 8];
+
+  const STEPS = [
+    { id: "now", kicker: "Now", icon: "gauge" },
+    { id: "goal", kicker: "Goals", icon: "target" },
+    { id: "days", kicker: "Days", icon: "calendar" },
+    { id: "time", kicker: "Time", icon: "clock" },
+    { id: "periods", kicker: "School", icon: "school" },
+    { id: "short", kicker: "Short", icon: "bus" },
+    { id: "scope", kicker: "Scope", icon: "layers" },
+  ];
+
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const reducedMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  const grade = (s, n) => (n ? `${s.level === "ordinary" ? "O" : "H"}${n}` : "?");
+  const hours = (min) => { const h = Math.round(min / 6) / 10; return `${h % 1 ? h.toFixed(1) : h}h`; };
+  const list = (names) => names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+
+  function icon(name) {
+    const body = GLYPHS[name] || (typeof ICONS !== "undefined" && ICONS[name]) || GLYPHS.layers;
+    return `<svg class="ob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+  }
+
+  // Unknown current grade counts as a one-grade climb, so the subject still gets its share.
+  const gapOf = (a, id) => (a.now[id] && a.goal[id] ? Math.max(0, a.now[id] - a.goal[id]) : 1);
+
+  // The plan's outline. Pure, so tests/planner.test.cjs can check it.
+  function shape(a) {
+    const included = a.subjects.filter((s) => !a.exempt.includes(s.id));
+    const dayMinutes = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
+    const periodMinutes = a.studyPeriods.has ? a.studyPeriods.perWeek * PERIOD : 0;
+    const deepMinutes = dayMinutes + periodMinutes;
+    const shortMinutes = a.short.includes("commute") ? a.commuteMinutes * 2 * 5 : 0; // there and back, school days
+    const weights = included.map((s) => 1 + gapOf(a, s.id));
+    const total = weights.reduce((x, y) => x + y, 0) || 1;
+    const bySubject = included
+      .map((s, i) => ({ id: s.id, title: s.title, gap: gapOf(a, s.id), minutes: Math.round((deepMinutes * weights[i]) / total / 5) * 5 }))
+      .sort((x, y) => y.minutes - x.minutes);
+    const daysUsed = DAYS.filter(([d]) => a.days[d] > 0).length;
+    const blocks = DAYS.reduce((n, [d]) => n + Math.ceil((a.days[d] || 0) / BLOCK), 0) + (a.studyPeriods.has ? a.studyPeriods.perWeek : 0);
+
+    // Each rule names the LEARNING.md article behind it, for write_plan and for Bear to explain.
+    const rules = [];
+    const time = TIMES.find((t) => t.id === a.bestTime);
+    if (included.length) rules.push({ tag: "Marks first", article: 2, text: "All of every subject, in order of marks: what you need for a lower grade comes before what only a top grade needs." });
+    const top = bySubject[0];
+    if (top && top.gap > 1) rules.push({ tag: "Your goals", text: `${top.title} gets the most time: it's your biggest climb.` });
+    rules.push({ tag: "Mixing", article: 11, text: `No more than ${BLOCK} minutes on one subject, then a different one.` });
+    rules.push({ tag: "Spacing", article: 6, text: "Every topic comes back a few days later, then a few weeks later." });
+    if (a.studyPeriods.has) rules.push({ tag: "Exam practice", article: 35, text: "Study periods are for timed exam questions, written by hand." });
+    if (a.short.length) {
+      const names = SHORT.filter((s) => a.short.includes(s.id)).map((s) => s.label.toLowerCase());
+      rules.push({ tag: "Recall", article: 5, text: `${list(names).replace(/^./, (c) => c.toUpperCase())}: flashcards and quick questions, never new notes.` });
+    }
+    if (time && time.id !== "any") rules.push({ tag: "Habit", article: 36, text: `Long sessions go in the ${time.id === "afternoon" ? "afternoon" : time.label.toLowerCase()}, at the same time each day.` });
+    const skipped = a.subjects.filter((s) => a.exempt.includes(s.id)).map((s) => s.title);
+    if (skipped.length) rules.push({ tag: "Your call", text: `Left out for now: ${list(skipped)}.` });
+
+    const warnings = [];
+    if (!deepMinutes) warnings.push({ article: 6, text: "No long sessions yet, so new topics have nowhere to go. Add a day or a study period." });
+    else if (daysUsed && daysUsed <= 2 && !a.studyPeriods.has) warnings.push({ article: 6, text: `All your time is on ${daysUsed === 1 ? "one day" : "two days"}. Spread out, the same hours stick better.` });
+
+    return { deepMinutes, shortMinutes, blocks, daysUsed, bySubject, rules, warnings };
+  }
+
+  // Bear's tip for a step, reacting to the answers so far. Short, sourced in LEARNING.md, no em dashes.
+  function tipFor(id, a) {
+    const subjectsNamed = (ids) => list(a.subjects.filter((s) => ids.includes(s.id)).map((s) => s.title));
+    if (id === "now") {
+      if (a.subjects.some((s) => a.now[s.id] === 0)) return { anim: "idle", text: "Not sure is a fine answer. Your first few tests will tell us both." };
+      return { anim: "read", text: "Honest beats hopeful. Most students misjudge what they know, and I can only plan for the student who's actually here." };
+    }
+    if (id === "goal") {
+      const big = a.subjects.filter((s) => !a.exempt.includes(s.id) && a.now[s.id] && a.now[s.id] - a.goal[s.id] >= 3);
+      if (big.length) return { anim: "surprise", text: `${subjectsNamed(big.map((s) => s.id))}: that's a big climb. Doable. It'll also get the biggest share of your week.` };
+      return { anim: "write", text: "Goals decide where the time goes. The bigger the gap, the more of your week a subject gets." };
+    }
+    if (id === "days") {
+      const used = DAYS.filter(([d]) => a.days[d] > 0).length;
+      const mins = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
+      if (!used) return { anim: "idle", text: "Pick the days you can give me. Thirty minutes counts." };
+      if (used <= 2) return { anim: "sad", text: "Two long days lose to five short ones. Spread the same hours out and more of it sticks." };
+      if (mins >= 1200) return { anim: "surprise", text: "That's a lot on top of school. A smaller plan you keep beats a bigger one you drop." };
+      return { anim: "clap", text: "Good. Short sessions most days beat a marathon on Sunday." };
+    }
+    if (id === "time") {
+      if (a.bestTime === "night") return { anim: "sleep", text: "Night owl. Fine. Same time every night, though, so it's a habit and not a decision." };
+      if (a.bestTime === "any") return { anim: "idle", text: "Then I'll pick, and keep it the same each day. One less thing to decide." };
+      if (a.bestTime) return { anim: "wave", text: "Noted. Same time each day means you never have to decide to start." };
+      return { anim: "idle", text: "Pick the time you'll actually keep, not the one you wish you'd keep." };
+    }
+    if (id === "periods") {
+      if (a.studyPeriods.has === true) return { anim: "write", text: "Study periods are the closest you get to exam conditions: a desk, quiet, a clock. That's where your handwritten exam questions go." };
+      if (a.studyPeriods.has === false) return { anim: "idle", text: "No study periods. Fine, we'll find that time elsewhere." };
+      return { anim: "read", text: "This one matters. A study period is the best slot in most students' week." };
+    }
+    if (id === "short") {
+      if (a.short.includes("commute")) return { anim: "clap", text: "Ten minutes of flashcards on the bus does more than an hour of rereading. Pulling it out of memory is what makes it stick." };
+      if (a.short.length) return { anim: "wave", text: "Small gaps add up. They get quick recall, never new notes." };
+      return { anim: "idle", text: "None? Fair enough. If a bus ride turns up, tell me." };
+    }
+    if (id === "scope") {
+      const skipped = a.subjects.filter((s) => a.exempt.includes(s.id)).map((s) => s.id);
+      if (skipped.length) return { anim: "sad", text: `Leaving out ${subjectsNamed(skipped)}. Your call. If it comes back, it starts with the points worth the most marks.` };
+      return { anim: "read", text: "Everything goes in, most marks first. If time runs out, what's left over is what mattered least." };
+    }
+    return { anim: "clap", text: "That's the shape of it. Next I fill in the sessions, and you promise to turn up." };
+  }
+
+  // The pixel bear is a big script (every frame inlined), so it loads only when the planner opens.
+  function loadBear() {
+    if (window.BearMascot) return Promise.resolve();
+    return new Promise((resolve) => {
+      const s = document.createElement("script");
+      s.src = "./mascot/bear/bear-mascot.js";
+      s.onload = s.onerror = () => resolve();
+      document.head.appendChild(s);
+    });
+  }
+
+  // subjects: [{ id, title, level }] from onboarding. initial: a saved planIntake to edit.
+  function open({ subjects, initial = {}, editing = false, onComplete }) {
+    document.getElementById("plannerScreen")?.remove();
+
+    const a = {
+      subjects,
+      now: { ...(initial.now || {}) },
+      goal: { ...(initial.goal || {}) },
+      days: { ...(initial.days || {}) },
+      bestTime: initial.bestTime || "",
+      studyPeriods: { has: initial.studyPeriods?.has ?? null, perWeek: initial.studyPeriods?.perWeek || 3 },
+      short: [...(initial.short || [])],
+      commuteMinutes: initial.commuteMinutes || 20,
+      exempt: (initial.exempt || []).filter((id) => subjects.some((s) => s.id === id)),
+    };
+    const goalTouched = new Set(Object.keys(a.goal));
+    // A goal they haven't set yet sits one grade above where they are (H3 if they're not sure).
+    const defaultGoals = () => subjects.forEach((s) => {
+      if (!goalTouched.has(s.id)) a.goal[s.id] = a.now[s.id] ? Math.max(1, a.now[s.id] - 1) : 3;
+    });
+    defaultGoals();
+
+    let stepIndex = 0;
+    let direction = 1;
+    let bear = null;
+
+    const root = document.createElement("section");
+    root.id = "plannerScreen";
+    root.className = "ob-screen pl-screen";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "obTitle");
+    root.innerHTML = `
+      <div class="ob-aura" aria-hidden="true"><span class="ob-blob ob-blob-a"></span><span class="ob-blob ob-blob-b"></span><span class="ob-blob ob-blob-c"></span></div>
+      <div class="ob-frame" style="--steps:${STEPS.length}">
+        <header class="ob-head">
+          <div class="ob-head-top">
+            <img class="ob-logo" src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+            ${editing ? `<button type="button" class="ob-close" data-ob-close aria-label="Close without saving">${icon("close")}</button>` : ""}
+          </div>
+          <ol class="ob-rail" aria-label="Planner progress">
+            ${STEPS.map((s, i) => `<li class="ob-rail-step" data-rail="${i}"><span class="ob-rail-dot">${icon(s.icon)}</span><span class="ob-rail-label">${s.kicker}</span></li>`).join("")}
+          </ol>
+          <div class="ob-rail-track" aria-hidden="true"><span class="ob-rail-fill"></span></div>
+        </header>
+        <div class="ob-stage"></div>
+        <aside class="pl-bear" aria-live="polite">
+          <span class="pl-bear-sprite" aria-hidden="true"></span>
+          <p class="pl-bear-text"><b>Bear</b><span></span></p>
+        </aside>
+        <footer class="ob-foot">
+          <button type="button" class="ob-back" data-ob-back>${icon("arrowLeft")}<span>Back</span></button>
+          <button type="button" class="ob-next" data-ob-next><span>Continue</span>${icon("arrowRight")}</button>
+        </footer>
+      </div>`;
+    document.body.appendChild(root);
+    document.body.classList.add("onboarding-open");
+
+    const stage = root.querySelector(".ob-stage");
+    const nextBtn = root.querySelector("[data-ob-next]");
+    const backBtn = root.querySelector("[data-ob-back]");
+    const tipText = root.querySelector(".pl-bear-text span");
+    const sprite = root.querySelector(".pl-bear-sprite");
+    loadBear().then(() => {
+      if (!window.BearMascot || !root.isConnected) return;
+      bear = new window.BearMascot(sprite, { scale: 2, anim: "idle" });
+      setTip();
+    });
+
+    const isDone = () => stepIndex >= STEPS.length;
+    const stepId = () => (isDone() ? "done" : STEPS[stepIndex].id);
+
+    function setTip() {
+      const tip = tipFor(stepId(), a);
+      if (tipText.textContent !== tip.text) {
+        tipText.textContent = tip.text;
+        tipText.classList.remove("is-new");
+        void tipText.offsetWidth; // restart the fade
+        tipText.classList.add("is-new");
+      }
+      bear?.play(tip.anim);
+    }
+
+    function isValid(id) {
+      if (id === "days") return DAYS.some(([d]) => a.days[d] > 0) || a.studyPeriods.has === true;
+      if (id === "time") return Boolean(a.bestTime);
+      if (id === "periods") return a.studyPeriods.has !== null;
+      if (id === "scope") return a.exempt.length < subjects.length;
+      return true;
+    }
+
+    const titles = {
+      now: "Where are you <em>now</em>?",
+      goal: "Where do you want to <em>be</em>?",
+      days: "Which days can you <em>study</em>?",
+      time: "When do you study <em>best</em>?",
+      periods: "Do you have <em>study periods</em> in school?",
+      short: "Any <em>short</em> gaps in your day?",
+      scope: "What should the plan <em>cover</em>?",
+    };
+    const subs = {
+      now: "Your latest result in each: a test, a mock or your best guess.",
+      goal: "The grade you're aiming for in June.",
+      days: "Roughly how long on each day, outside school.",
+      time: "For the longer sessions.",
+      periods: "Timetabled classes where you just study.",
+      short: "Five or ten minutes is plenty for flashcards. Pick all that apply.",
+      scope: "Everything, most marks first. Leave out any subject you don't want planned.",
+    };
+
+    function gradeRows(kind) {
+      return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
+        const picked = a[kind][s.id];
+        const now = a.now[s.id];
+        return `<div class="ob-level-row pl-row ${a.exempt.includes(s.id) ? "is-off" : ""}" style="--i:${i}">
+          <span class="ob-level-icon">${icon(s.id)}</span>
+          <span class="ob-level-name">${esc(s.title)}${kind === "goal" && now ? `<small>now ${grade(s, now)}</small>` : ""}</span>
+          <div class="pl-chips" role="radiogroup" aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}">
+            ${GRADES.map((g) => `<button type="button" class="pl-chip ${picked === g ? "is-on" : ""} ${kind === "goal" && now === g ? "is-now" : ""} ${kind === "goal" && now && g < now && g >= picked ? "is-climb" : ""}"
+              role="radio" aria-checked="${picked === g}" data-${kind}="${s.id}" data-v="${g}">${grade(s, g)}</button>`).join("")}
+            ${kind === "now" ? `<button type="button" class="pl-chip pl-chip-wide ${picked === 0 ? "is-on" : ""}" role="radio" aria-checked="${picked === 0}" data-now="${s.id}" data-v="0">Not sure</button>` : ""}
+          </div>
+        </div>`;
+      }).join("")}</div>`;
+    }
+
+    function tiles(items, isOn, attr, cls = "") {
+      return `<div class="ob-grid pl-tiles ${cls}">${items.map((t, i) => `
+        <button type="button" class="ob-tile ${isOn(t.id) ? "is-on" : ""}" ${attr}="${t.id}" aria-pressed="${isOn(t.id)}" style="--i:${i}">
+          <span class="ob-tile-icon">${icon(t.icon)}</span>
+          <span class="ob-tile-label">${esc(t.label)}</span>
+          ${t.hint ? `<span class="pl-tile-hint">${esc(t.hint)}</span>` : ""}
+          <span class="ob-tick">${icon("check")}</span>
+        </button>`).join("")}</div>`;
+    }
+
+    function bodyFor(id) {
+      if (id === "now" || id === "goal") return gradeRows(id);
+      if (id === "days") {
+        const total = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
+        return `<div class="ob-levels pl-rows">${DAYS.map(([d, label], i) => `
+          <div class="ob-level-row pl-row pl-day ${a.days[d] ? "" : "is-off"}" style="--i:${i}">
+            <span class="pl-day-name">${label}</span>
+            <div class="pl-chips" role="radiogroup" aria-label="${label}">
+              ${DURATIONS.map(([m, l]) => `<button type="button" class="pl-chip pl-chip-wide ${(a.days[d] || 0) === m ? "is-on" : ""}" role="radio" aria-checked="${(a.days[d] || 0) === m}" data-day="${d}" data-v="${m}">${l}</button>`).join("")}
+            </div>
+          </div>`).join("")}</div>
+          <p class="ob-meta"><span class="ob-meta-num">${hours(total)}</span> a week</p>`;
+      }
+      if (id === "time") return tiles(TIMES, (t) => a.bestTime === t, "data-time", "pl-tiles-5");
+      if (id === "periods") {
+        const has = a.studyPeriods.has;
+        return `${tiles([{ id: "yes", label: "Yes", hint: "I have study periods", icon: "school" }, { id: "no", label: "No", hint: "Not on my timetable", icon: "close" }],
+          (v) => (v === "yes" ? has === true : has === false), "data-periods", "pl-tiles-2")}
+          ${has ? `<div class="pl-stepper" role="group" aria-label="Study periods a week">
+            <span>How many a week?</span>
+            <button type="button" class="pl-step-btn" data-per="-1" aria-label="One fewer">−</button>
+            <b class="ob-meta-num">${a.studyPeriods.perWeek}</b>
+            <button type="button" class="pl-step-btn" data-per="1" aria-label="One more">+</button>
+          </div>` : ""}`;
+      }
+      if (id === "short") {
+        return `${tiles(SHORT, (v) => a.short.includes(v), "data-short", "pl-tiles-5")}
+          ${a.short.includes("commute") ? `<div class="pl-stepper"><span>The trip, one way</span><div class="pl-chips" role="radiogroup" aria-label="Trip length">
+            ${COMMUTE.map((m) => `<button type="button" class="pl-chip pl-chip-wide ${a.commuteMinutes === m ? "is-on" : ""}" role="radio" aria-checked="${a.commuteMinutes === m}" data-commute="${m}">${m === 45 ? "45m+" : `${m}m`}</button>`).join("")}
+          </div></div>` : ""}`;
+      }
+      if (id === "scope") {
+        return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
+          const off = a.exempt.includes(s.id);
+          return `<div class="ob-level-row pl-row ${off ? "is-off" : ""}" style="--i:${i}">
+            <span class="ob-level-icon">${icon(s.id)}</span>
+            <span class="ob-level-name">${esc(s.title)}<small>${off ? "Not planned" : "Everything, most marks first"}</small></span>
+            <button type="button" class="ob-switch pl-scope ${off ? "is-ordinary" : ""}" data-scope="${s.id}" role="switch" aria-checked="${!off}" aria-label="Plan ${esc(s.title)}">
+              <span class="ob-switch-thumb"></span><span class="ob-switch-opt ob-switch-h">Plan it</span><span class="ob-switch-opt ob-switch-o">Leave out</span>
+            </button>
+          </div>`;
+        }).join("")}</div>`;
+      }
+      return "";
+    }
+
+    function summary() {
+      const p = shape(a);
+      const max = Math.max(1, ...p.bySubject.map((s) => s.minutes));
+      return `<div class="ob-panel pl-done">
+        <h2 id="obTitle" class="ob-title">Here's your <em>week.</em></h2>
+        <p class="ob-sub">The shape of the plan. Bear fills in the sessions next.</p>
+        <div class="pl-stats">
+          <div style="--i:0"><b>${hours(p.deepMinutes)}</b><span>long sessions</span></div>
+          <div style="--i:1"><b>${p.blocks}</b><span>blocks of ${BLOCK} min or less</span></div>
+          <div style="--i:2"><b>${hours(p.shortMinutes)}</b><span>on the go</span></div>
+        </div>
+        ${p.warnings.map((w) => `<p class="pl-warn">${esc(w.text)}</p>`).join("")}
+        ${p.bySubject.length ? `<ol class="pl-bars">${p.bySubject.map((s, i) => `
+          <li style="--i:${i};--w:${s.minutes / max}"><span>${esc(s.title)}</span><i></i><b>${hours(s.minutes)}</b></li>`).join("")}</ol>` : ""}
+        <h3 class="pl-rules-title">How Bear shaped it</h3>
+        <ul class="pl-rules">${p.rules.map((r, i) => `<li style="--i:${i}"><span class="pl-tag">${esc(r.tag)}</span>${esc(r.text)}</li>`).join("")}</ul>
+      </div>`;
+    }
+
+    function renderFoot() {
+      backBtn.classList.toggle("is-hidden", stepIndex === 0);
+      backBtn.tabIndex = stepIndex === 0 ? -1 : 0;
+      nextBtn.disabled = !isDone() && !isValid(stepId());
+      nextBtn.querySelector("span").textContent = isDone() ? "Looks right" : stepIndex === STEPS.length - 1 ? "See my week" : "Continue";
+      root.querySelector(".ob-rail-fill").style.setProperty("--p", String(Math.min(1, stepIndex / (STEPS.length - 1))));
+      root.querySelectorAll(".ob-rail-step").forEach((el, i) => {
+        el.classList.toggle("is-done", i < stepIndex);
+        el.classList.toggle("is-current", i === stepIndex);
+      });
+      setTip();
+    }
+
+    function render({ animate = true } = {}) {
+      const id = stepId();
+      const wrap = document.createElement("div");
+      wrap.innerHTML = id === "done" ? summary()
+        : `<div class="ob-panel" data-step="${id}"><h2 id="obTitle" class="ob-title">${titles[id]}</h2><p class="ob-sub">${subs[id]}</p><div class="ob-body">${bodyFor(id)}</div></div>`;
+      const panel = wrap.firstElementChild;
+      const old = stage.querySelector(".ob-panel:not(.is-leaving)");
+      if (old && animate && !reducedMotion()) {
+        old.classList.add("is-leaving");
+        old.style.setProperty("--dir", direction);
+        window.setTimeout(() => old.remove(), 340);
+      } else old?.remove();
+      panel.style.setProperty("--dir", direction);
+      stage.appendChild(panel);
+      renderFoot();
+      window.setTimeout(() => panel.querySelector(".is-on, button")?.focus({ preventScroll: true }), animate ? 260 : 0);
+    }
+
+    // Re-render the current step's body in place, keeping focus on the same control.
+    function refresh() {
+      const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
+      if (!body) return;
+      const active = document.activeElement;
+      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "scope", "per"]
+        .map((k) => (active?.dataset?.[k] != null ? `[data-${k}="${active.dataset[k]}"]${active.dataset.v != null ? `[data-v="${active.dataset.v}"]` : ""}` : ""))
+        .find(Boolean);
+      body.innerHTML = bodyFor(stepId());
+      body.classList.add("is-static");
+      if (key) body.querySelector(key)?.focus({ preventScroll: true });
+      renderFoot();
+    }
+
+    function go(delta) {
+      if (delta > 0 && !isDone() && !isValid(stepId())) return;
+      if (delta > 0 && isDone()) return finish();
+      const target = stepIndex + delta;
+      if (target < 0) return;
+      direction = delta > 0 ? 1 : -1;
+      stepIndex = target;
+      render();
+    }
+
+    function finish() {
+      const result = {
+        now: { ...a.now },
+        goal: { ...a.goal },
+        days: Object.fromEntries(DAYS.map(([d]) => [d, a.days[d] || 0])),
+        bestTime: a.bestTime,
+        studyPeriods: { has: a.studyPeriods.has, perWeek: a.studyPeriods.has ? a.studyPeriods.perWeek : 0 },
+        short: [...a.short],
+        commuteMinutes: a.short.includes("commute") ? a.commuteMinutes : 0,
+        exempt: [...a.exempt],
+        outline: shape(a), // what write_plan starts from
+        completedAt: new Date().toISOString(),
+      };
+      close(result);
+    }
+
+    function close(result) {
+      root.classList.add("is-exiting");
+      const done = () => {
+        bear?.destroy();
+        root.remove();
+        document.body.classList.remove("onboarding-open");
+        document.removeEventListener("keydown", onKey);
+      };
+      if (reducedMotion()) done();
+      else window.setTimeout(done, 520);
+      onComplete?.(result);
+    }
+
+    function onKey(event) {
+      if (editing && event.key === "Escape") { event.preventDefault(); close(null); }
+    }
+
+    root.addEventListener("click", (event) => {
+      const t = event.target.closest("button");
+      if (!t || !root.contains(t)) return;
+      const d = t.dataset;
+      if (d.obClose != null) return close(null);
+      if (d.obNext != null) return go(1);
+      if (d.obBack != null) return go(-1);
+
+      if (d.now) { a.now[d.now] = Number(d.v); defaultGoals(); }
+      else if (d.goal) { a.goal[d.goal] = Number(d.v); goalTouched.add(d.goal); }
+      else if (d.day) a.days[d.day] = Number(d.v);
+      else if (d.time) a.bestTime = d.time;
+      else if (d.periods) a.studyPeriods.has = d.periods === "yes";
+      else if (d.per) a.studyPeriods.perWeek = Math.min(15, Math.max(1, a.studyPeriods.perWeek + Number(d.per)));
+      else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
+      else if (d.commute) a.commuteMinutes = Number(d.commute);
+      else if (d.scope) a.exempt = a.exempt.includes(d.scope) ? a.exempt.filter((s) => s !== d.scope) : [...a.exempt, d.scope];
+      else return;
+      refresh();
+    });
+
+    document.addEventListener("keydown", onKey);
+    render({ animate: false });
+    return { close: () => close(null) };
+  }
+
+  window.BarebonesPlanner = { open, shape, tipFor };
+})();
