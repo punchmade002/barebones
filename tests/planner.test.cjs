@@ -12,7 +12,7 @@ const { shape, tipFor, hours } = context.BarebonesPlanner;
 
 const answers = (over = {}) => ({
   subjects: [
-    { id: "biology", title: "Biology", level: "higher" },
+    { id: "biology", title: "Biology", level: "higher", chapters: [{ id: "b1", title: "Cells" }, { id: "b2", title: "Ecology" }] },
     { id: "maths", title: "Maths", level: "higher" },
     { id: "irish", title: "Irish", level: "ordinary" },
   ],
@@ -23,7 +23,7 @@ const answers = (over = {}) => ({
   studyPeriods: { has: true, perWeek: 2 },
   short: ["commute", "lunch"],
   commuteMinutes: 20,
-  exempt: [],
+  skipped: {},
   ...over,
 });
 
@@ -43,10 +43,14 @@ test("the biggest climb gets the most time; an unknown grade still gets a share"
   assert.ok(p.rules.some((r) => r.tag === "Your goals" && r.text.startsWith("Biology")));
 });
 
-test("exempt subjects get no time and are named", () => {
-  const p = shape(answers({ exempt: ["biology"] }));
-  assert.ok(!p.bySubject.some((s) => s.id === "biology"));
-  assert.ok(p.rules.some((r) => r.text === "Left out for now: Biology."));
+test("skipped chapters shrink a subject's time; skipping all of it leaves it out", () => {
+  const full = shape(answers()).bySubject.find((s) => s.id === "biology").minutes;
+  const half = shape(answers({ skipped: { biology: ["b2"] } }));
+  assert.ok(half.bySubject.find((s) => s.id === "biology").minutes < full);
+  assert.ok(half.rules.some((r) => r.text === "Left out: 1 chapter of Biology."));
+  const out = shape(answers({ skipped: { biology: ["b1", "b2"], irish: ["*"] } }));
+  assert.deepEqual(out.bySubject.map((s) => s.id), ["maths"]);
+  assert.ok(out.rules.some((r) => r.text === "Left out: all of Biology and all of Irish."));
 });
 
 test("time bunched into two days is flagged; no long time at all is flagged", () => {

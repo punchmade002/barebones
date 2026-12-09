@@ -5872,10 +5872,37 @@ body.onboarding-open .timer-widget {
 
 .pl-screen .ob-next { white-space: nowrap; }
 
-/* Skipped subjects read as "out", not "picked" */
-.pl-skip .ob-tile.is-on { border-color: var(--line); background: var(--panel-2); box-shadow: none; }
-.pl-skip .ob-tile.is-on .ob-tile-label { color: var(--muted); text-decoration: line-through; }
-.pl-skip .ob-tile.is-on .ob-tile-icon { background: var(--panel-3); color: var(--muted); }
+/* Per-subject scope: chapters to skip open under the subject */
+.pl-chapters {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 4px;
+  padding-top: 0.35rem;
+}
+.pl-chapter {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  width: auto;
+  padding: 0.45rem 0.6rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-xs);
+  background: var(--panel);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+.pl-chapter:hover { border-color: var(--accent-light); }
+.pl-chapter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pl-chapter .ob-icon { flex: none; width: 14px; height: 14px; margin-top: 1px; color: var(--success); }
+.pl-chapter.is-off { background: var(--panel-2); color: var(--muted); text-decoration: line-through; }
+.pl-chapter.is-off .ob-icon { color: var(--accent); }
 
 /* Bear's tip: he sits on the card's top edge like he does on the chat bar */
 .pl-bear {

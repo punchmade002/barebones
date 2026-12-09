@@ -77,14 +77,24 @@
   // Unknown current grade counts as a one-grade climb, so the subject still gets its share.
   const gapOf = (a, id) => (a.now[id] && a.goal[id] ? Math.max(0, a.now[id] - a.goal[id]) : 1);
 
+  // How much of a subject is still in after skips: 1 = all, 0 = left out. Subjects with no chapter list skip whole ("*").
+  const keptShare = (a, s) => {
+    const skipped = a.skipped[s.id] || [];
+    if (!s.chapters?.length) return skipped.includes("*") ? 0 : 1;
+    return 1 - s.chapters.filter((c) => skipped.includes(c.id)).length / s.chapters.length;
+  };
+  const isOut = (a, s) => keptShare(a, s) === 0;
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
   // The plan's outline. Pure, so tests/planner.test.cjs can check it.
   function shape(a) {
-    const included = a.subjects.filter((s) => !a.exempt.includes(s.id));
+    const included = a.subjects.filter((s) => !isOut(a, s));
     const dayMinutes = DAYS.reduce((t, [d]) => t + (a.days[d] || 0), 0);
     const periodMinutes = a.studyPeriods.has ? a.studyPeriods.perWeek * PERIOD : 0;
     const deepMinutes = dayMinutes + periodMinutes;
     const shortMinutes = a.short.includes("commute") ? a.commuteMinutes * 2 * 5 : 0; // there and back, school days
-    const weights = included.map((s) => 1 + gapOf(a, s.id));
+    // shortcut: every chapter counts the same; weight by Crunch study minutes once write_plan exists.
+    const weights = included.map((s) => (1 + gapOf(a, s.id)) * keptShare(a, s));
     const total = weights.reduce((x, y) => x + y, 0) || 1;
     const bySubject = included
       .map((s, i) => ({ id: s.id, title: s.title, gap: gapOf(a, s.id), minutes: Math.round((deepMinutes * weights[i]) / total / 5) * 5 }))
@@ -95,7 +105,7 @@
     // Each rule names the LEARNING.md article behind it, for write_plan and for Bear to explain.
     const rules = [];
     const time = TIMES.find((t) => t.id === a.bestTime);
-    if (included.length) rules.push({ tag: "Marks first", article: 2, text: "All of every subject, in order of marks: what you need for a lower grade comes before what only a top grade needs." });
+    if (included.length) rules.push({ tag: "Marks first", article: 2, text: "Everything you kept, in order of marks: what you need for a lower grade comes before what only a top grade needs." });
     const top = bySubject[0];
     if (top && top.gap > 1) rules.push({ tag: "Your goals", text: `${top.title} gets the most time: it's your biggest climb.` });
     rules.push({ tag: "Mixing", article: 11, text: `No more than ${BLOCK} minutes on one subject, then a different one.` });
@@ -106,8 +116,9 @@
       rules.push({ tag: "Recall", article: 5, text: `${list(names).replace(/^./, (c) => c.toUpperCase())}: flashcards and quick questions, never new notes.` });
     }
     if (time && time.id !== "any") rules.push({ tag: "Habit", article: 36, text: `Long sessions go in the ${time.id === "afternoon" ? "afternoon" : time.label.toLowerCase()}, at the same time each day.` });
-    const skipped = a.subjects.filter((s) => a.exempt.includes(s.id)).map((s) => s.title);
-    if (skipped.length) rules.push({ tag: "Your call", text: `Left out for now: ${list(skipped)}.` });
+    const skipped = a.subjects.filter((s) => keptShare(a, s) < 1)
+      .map((s) => (isOut(a, s) ? `all of ${s.title}` : `${plural(a.skipped[s.id].filter((id) => s.chapters.some((c) => c.id === id)).length, "chapter")} of ${s.title}`));
+    if (skipped.length) rules.push({ tag: "Your call", text: `Left out: ${list(skipped)}.` });
 
     const warnings = [];
     if (!deepMinutes) warnings.push({ article: 6, text: "No long sessions yet, so new topics have nowhere to go. Add a day or a study period." });
@@ -124,7 +135,7 @@
       return { anim: "read", text: "Honest beats hopeful. Most students misjudge what they know, and I can only plan for the student who's actually here." };
     }
     if (id === "goal") {
-      const big = a.subjects.filter((s) => !a.exempt.includes(s.id) && a.now[s.id] && a.now[s.id] - a.goal[s.id] >= 3);
+      const big = a.subjects.filter((s) => !isOut(a, s) && a.now[s.id] && a.now[s.id] - a.goal[s.id] >= 3);
       if (big.length) return { anim: "surprise", text: `${subjectsNamed(big.map((s) => s.id))}: that's a big climb. Doable. It'll also get the biggest share of your week.` };
       return { anim: "write", text: "Goals decide where the time goes. The bigger the gap, the more of your week a subject gets." };
     }
@@ -153,9 +164,10 @@
       return { anim: "idle", text: "None? Fair enough. If a bus ride turns up, tell me." };
     }
     if (id === "scope") {
-      const skipped = a.subjects.filter((s) => a.exempt.includes(s.id)).map((s) => s.id);
-      if (a.skipSome && !skipped.length) return { anim: "idle", text: "Tap the ones to leave out. Everything else stays in." };
-      if (skipped.length) return { anim: "sad", text: `Leaving out ${subjectsNamed(skipped)}. Your call. If it comes back, it starts with the points worth the most marks.` };
+      const picking = a.subjects.filter((s) => a.skipSome?.includes(s.id) && keptShare(a, s) === 1).map((s) => s.id);
+      const cut = a.subjects.filter((s) => keptShare(a, s) < 1).map((s) => s.id);
+      if (picking.length) return { anim: "idle", text: `Tap what to skip in ${subjectsNamed(picking)}. Everything else stays in.` };
+      if (cut.length) return { anim: "sad", text: `Skipping parts of ${subjectsNamed(cut)}. Your call. What's left still goes most marks first.` };
       return { anim: "read", text: "Everything goes in, most marks first. If time runs out, what's left over is what mattered least." };
     }
     return { anim: "clap", text: "That's the shape of it. Next I fill in the sessions, and you promise to turn up." };
@@ -185,9 +197,9 @@
       studyPeriods: { has: initial.studyPeriods?.has ?? null, perWeek: initial.studyPeriods?.perWeek || 3 },
       short: [...(initial.short || [])],
       commuteMinutes: initial.commuteMinutes || 20,
-      exempt: (initial.exempt || []).filter((id) => subjects.some((s) => s.id === id)),
+      skipped: Object.fromEntries(Object.entries(initial.skipped || {}).filter(([id]) => subjects.some((s) => s.id === id))),
     };
-    a.skipSome = a.exempt.length > 0; // "Study everything" is the default
+    a.skipSome = Object.keys(a.skipped); // subjects on "Skip some"; "Study everything" is the default
     const goalTouched = new Set(Object.keys(a.goal));
     // A goal they haven't set yet sits one grade above where they are (H3 if they're not sure).
     const defaultGoals = () => subjects.forEach((s) => {
@@ -260,7 +272,7 @@
       if (id === "days") return DAYS.some(([d]) => a.days[d] > 0) || a.studyPeriods.has === true;
       if (id === "time") return Boolean(a.bestTime);
       if (id === "periods") return a.studyPeriods.has !== null;
-      if (id === "scope") return a.exempt.length < subjects.length;
+      if (id === "scope") return subjects.some((s) => !isOut(a, s));
       return true;
     }
 
@@ -280,14 +292,14 @@
       time: "For the longer sessions.",
       periods: "Timetabled classes where you just study.",
       short: "Five or ten minutes is plenty for flashcards. Pick all that apply.",
-      scope: "Bear plans the points worth the most marks first.",
+      scope: "Bear plans the points worth the most marks first. Skip any chapters you don't sit.",
     };
 
     function gradeRows(kind) {
       return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
         const picked = a[kind][s.id];
         const now = a.now[s.id];
-        return `<div class="ob-level-row pl-row ${a.exempt.includes(s.id) ? "is-off" : ""}" style="--i:${i}">
+        return `<div class="ob-level-row pl-row ${isOut(a, s) ? "is-off" : ""}" style="--i:${i}">
           <span class="ob-level-icon">${icon(s.id)}</span>
           <span class="ob-level-name">${esc(s.title)}${kind === "goal" && now ? `<small>now ${grade(s, now)}</small>` : ""}</span>
           <div class="pl-chips pl-chips-grades" role="radiogroup" aria-label="${esc(s.title)} ${kind === "now" ? "current grade" : "goal grade"}">
@@ -341,19 +353,26 @@
           </div></div>` : ""}`;
       }
       if (id === "scope") {
-        return `${tiles([{ id: "all", label: "Study everything", hint: "Every subject, most marks first", icon: "layers" },
-          { id: "some", label: "Skip some", hint: "Pick subjects to leave out", icon: "close" }],
-          (v) => (v === "some") === a.skipSome, "data-scopemode", "pl-tiles-2")}
-          ${a.skipSome ? `<p class="ob-meta">Tap the subjects to skip.</p>
-          <div class="ob-grid ob-grid-subjects pl-skip" role="group" aria-label="Subjects to skip">${subjects.map((s, i) => {
-            const off = a.exempt.includes(s.id);
-            return `<button type="button" class="ob-tile ob-tile-subject ${off ? "is-on" : ""}" data-scope="${s.id}" aria-pressed="${off}" style="--i:${i}">
-              <span class="ob-tile-icon">${icon(s.id)}</span>
-              <span class="ob-tile-label">${esc(s.title)}</span>
-              <span class="pl-tile-hint">${off ? "Skipping" : "In the plan"}</span>
-              <span class="ob-tick">${icon("close")}</span>
-            </button>`;
-          }).join("")}</div>` : ""}`;
+        return `<div class="ob-levels pl-rows">${subjects.map((s, i) => {
+          const some = a.skipSome.includes(s.id);
+          const kept = keptShare(a, s);
+          const skipped = a.skipped[s.id] || [];
+          const items = s.chapters?.length ? s.chapters : [{ id: "*", title: `All of ${s.title}` }];
+          const count = items.filter((c) => skipped.includes(c.id)).length;
+          const status = kept === 0 ? "Not in the plan" : count ? `Skipping ${count} of ${plural(items.length, "chapter")}` : some ? "Tap what to skip" : "Everything, most marks first";
+          return `<div class="ob-level-row pl-row ${kept === 0 ? "is-off" : ""}" style="--i:${i}">
+            <span class="ob-level-icon">${icon(s.id)}</span>
+            <span class="ob-level-name">${esc(s.title)}<small>${status}</small></span>
+            <div class="pl-chips" role="radiogroup" aria-label="${esc(s.title)}">
+              <button type="button" class="pl-chip pl-chip-wide ${some ? "" : "is-on"}" role="radio" aria-checked="${!some}" data-mode="${s.id}" data-v="all">Study everything</button>
+              <button type="button" class="pl-chip pl-chip-wide ${some ? "is-on" : ""}" role="radio" aria-checked="${some}" data-mode="${s.id}" data-v="some">Skip some</button>
+            </div>
+            ${some ? `<div class="pl-chapters" role="group" aria-label="${esc(s.title)}: chapters to skip">${items.map((c) => {
+              const off = skipped.includes(c.id);
+              return `<button type="button" class="pl-chapter ${off ? "is-off" : ""}" aria-pressed="${off}" data-chapter="${s.id}" data-v="${esc(c.id)}">${icon(off ? "close" : "check")}<span>${esc(c.title)}</span></button>`;
+            }).join("")}</div>` : ""}
+          </div>`;
+        }).join("")}</div>`;
       }
       return "";
     }
@@ -413,7 +432,7 @@
       const body = stage.querySelector(".ob-panel:not(.is-leaving) .ob-body");
       if (!body) return;
       const active = document.activeElement;
-      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "scopemode", "scope", "per"]
+      const key = ["now", "goal", "day", "time", "periods", "short", "commute", "mode", "chapter", "per"]
         .map((k) => (active?.dataset?.[k] != null ? `[data-${k}="${active.dataset[k]}"]${active.dataset.v != null ? `[data-v="${active.dataset.v}"]` : ""}` : ""))
         .find(Boolean);
       body.innerHTML = bodyFor(stepId());
@@ -441,7 +460,8 @@
         studyPeriods: { has: a.studyPeriods.has, perWeek: a.studyPeriods.has ? a.studyPeriods.perWeek : 0 },
         short: [...a.short],
         commuteMinutes: a.short.includes("commute") ? a.commuteMinutes : 0,
-        exempt: [...a.exempt],
+        skipped: Object.fromEntries(Object.entries(a.skipped).filter(([, ids]) => ids.length)), // chapter ids, or "*" for a whole subject
+        exempt: subjects.filter((s) => isOut(a, s)).map((s) => s.id),
         outline: shape(a), // what write_plan starts from
         completedAt: new Date().toISOString(),
       };
@@ -481,8 +501,14 @@
       else if (d.per) a.studyPeriods.perWeek = Math.min(15, Math.max(1, a.studyPeriods.perWeek + Number(d.per)));
       else if (d.short) a.short = a.short.includes(d.short) ? a.short.filter((s) => s !== d.short) : SHORT.map((s) => s.id).filter((s) => s === d.short || a.short.includes(s));
       else if (d.commute) a.commuteMinutes = Number(d.commute);
-      else if (d.scopemode) { a.skipSome = d.scopemode === "some"; if (!a.skipSome) a.exempt = []; }
-      else if (d.scope) a.exempt = a.exempt.includes(d.scope) ? a.exempt.filter((s) => s !== d.scope) : [...a.exempt, d.scope];
+      else if (d.mode) {
+        a.skipSome = a.skipSome.filter((id) => id !== d.mode);
+        if (d.v === "some") a.skipSome.push(d.mode);
+        else delete a.skipped[d.mode]; // back to everything
+      } else if (d.chapter) {
+        const cur = a.skipped[d.chapter] || [];
+        a.skipped[d.chapter] = cur.includes(d.v) ? cur.filter((id) => id !== d.v) : [...cur, d.v];
+      }
       else return;
       refresh();
     });

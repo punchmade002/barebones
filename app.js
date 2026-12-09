@@ -1699,7 +1699,8 @@ function showPlanner(user, then, { editing = false } = {}) {
   const levels = user.onboarding?.levels || {};
   const ids = user.onboarding?.subjects || getEnabledSubjectIds(user);
   window.BarebonesPlanner.open({
-    subjects: SUBJECTS.filter((s) => ids.includes(s.id)).map((s) => ({ id: s.id, title: s.title, level: levels[s.id] || "higher" })),
+    subjects: SUBJECTS.filter((s) => ids.includes(s.id)).map((s) => ({ id: s.id, title: s.title, level: levels[s.id] || "higher",
+      chapters: (s.chapters || []).map((c) => ({ id: c.id, title: c.title })) })),
     initial: user.planIntake || {},
     editing,
     onComplete(result) {
