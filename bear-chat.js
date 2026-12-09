@@ -281,6 +281,10 @@
     : e?.type === "chart" && ["scores", "week", "chapters"].includes(e.chart);
   const extrasHtml = (m, at) => (m.extras || []).filter(okExtra).map((e, k) => (e.type === "checklist" ? checklistHtml(e, at, k) : chartHtml(e.chart))).join("");
 
+  // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
+  const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => (e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
+    : `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`)).join("");
+
   function checklistHtml(e, at, k) {
     const done = new Set(e.done || []);
     return `<div class="bear-extra bear-list"><p class="bear-extra-title">${esc(e.title)}</p>${e.items.map((t, i) =>
@@ -391,7 +395,7 @@
     buddy?.thinking();
     render(true);
     const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
-      .map(({ role, content }) => ({ role, content })).slice(-MAX_SENT);
+      .map(({ role, content, extras }) => ({ role, content: content + shownNote(extras) })).slice(-MAX_SENT);
     let error = "";
     try {
       const res = await fetch(simMode ? SIM_URL : endpoint(), {
@@ -402,7 +406,7 @@
         signal: AbortSignal.timeout(90_000),
       });
       const body = await res.json().catch(() => ({}));
-      if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status });
+      if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status, code: body.error });
       if (mine === gen) {
         // A card already shown for this message (keyword check) isn't repeated.
         items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card",
@@ -414,8 +418,9 @@
         : e.status === 403 ? "Bear is only open to admins for now."
         : e.name === "TimeoutError" ? "Bear took too long to answer."
         : simMode && !e.status ? "The local simulator isn't running (scripts/bear-sim/server.ts)."
+        : simMode ? `The simulator hit an error (${e.code || e.status}). Its terminal says why.`
         // On this machine the live function usually isn't deployed: say how to test instead.
-        : local && !simMode ? "Bear isn't deployed yet. To try him here, add ?bear=sim to the address."
+        : local && (!e.status || e.status === 404) ? "Bear isn't deployed yet. To try him here, add ?bear=sim to the address."
         : "Bear couldn't answer just now.";
     }
     busy = false;

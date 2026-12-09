@@ -430,6 +430,14 @@ students, so the app decides. Opening the app to studying what you promised is
   the time runs out, keeps a third for recall and exam questions, says what's dropped and the
   grade the cram covers; then recall over rereading, sleep over an all-nighter, and a spaced
   review afterwards.
+- **Checklists and charts (2026-12-09).** `show_checklist` puts steps the student will do
+  in the chat with tick boxes (kept with the chat); `show_chart` shows one of three charts
+  (`scores` test results over time, `week` minutes done vs planned per subject, `chapters`
+  cards learned per chapter) that bear-chat.js draws from the student's own saved data, so
+  Bear never writes chart numbers. At most 3 per reply. What was shown goes back to Bear as a
+  note in his earlier turn (`[Checklist shown: …]`, ticks marked), so follow-ups work.
+  Next, if wanted: highlighting a question on an exam page (crop boxes already exist), then
+  marking up a photo of the student's answer (vision, Sonnet; accuracy is the risk).
 - **The Promise screen.** Once a schedule is agreed, a full-screen bear goes wide
   eyed and cute and asks **"Promise?"**. The student commits to those times.
 - **Too little time?** If the hours are too low or too spread out, Bear says what

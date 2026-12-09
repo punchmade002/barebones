@@ -4,7 +4,7 @@
 //     python3 scripts/kb_import.py biology --out pipeline/_data/kb
 // Env: BEAR_SUBJECT (default biology), BEAR_PROGRESS (optional path to a study-state JSON, as saved in study_states.data).
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Row, progressText, runTool, TOOLS } from "../../supabase/functions/bear-chat/bear.ts";
+import { MAX_EXTRAS, type Row, progressText, runTool, TOOLS } from "../../supabase/functions/bear-chat/bear.ts";
 
 const ROOT = new URL("../../", import.meta.url);
 const subject = Deno.env.get("BEAR_SUBJECT") || "biology";
@@ -34,6 +34,8 @@ const ctx = {
   rpc,
   map,
   progress: () => Promise.resolve(progressText(progressPath ? JSON.parse(Deno.readTextFileSync(progressPath)) : null, map, subject)),
+  // One process per reply (claude -p starts it), so this counts per reply, as index.ts does: past the cap Bear hears so.
+  show: (() => { let n = 0; return () => ++n <= MAX_EXTRAS; })(),
 };
 
 // MCP over stdio: one JSON-RPC message per line.
