@@ -9,7 +9,7 @@
 // Bear's reply goes to stdout; his lookups, token usage and any errors go to stderr.
 // Differences from live, so read results with these in mind:
 // - Claude Code adds its own framing: an environment block, today's date, the model's name, a token budget reminder,
-//   and some tool-use guidance. Tools are named mcp__bear__search etc. Your settings, hooks, plugins, CLAUDE.md and
+//   your account email (from the login itself), and some tool-use guidance. Tools are named mcp__bear__search etc. Your settings, hooks, plugins, CLAUDE.md and
 //   memory are kept out (empty folder outside any repo, scrubbed environment, auto-memory off).
 // - A continued chat carries Bear's earlier lookups and isn't cut to 20 messages; live sends only the text of the
 //   chat. For a faithful test of one question, use --new.
