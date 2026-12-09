@@ -150,6 +150,7 @@
     panel.addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
       if (act === "close") close();
+      if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
       if (act === "fresh") { gen++; items = []; save(); render(); els.input.focus(); }
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
@@ -218,8 +219,9 @@
       return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${m.support ? supportCard() : ""}`;
     }).join("");
     const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
-      <div class="bear-starters">${["Explain osmosis simply", "What should I study next?", "What does the marking scheme want for enzymes?"]
-        .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>`;
+      <div class="bear-starters">${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
+        .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
+        ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
     const status = pending ? `<p class="bear-status">Bear is looking it up…</p>`
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
     els.log.innerHTML = empty + html + status;
@@ -263,7 +265,8 @@
       const res = await fetch(simMode ? SIM_URL : endpoint(), {
         method: "POST",
         headers: await headers(),
-        body: JSON.stringify({ subject, messages }),
+        // The simulator has no database: it gets the study data here (live reads it from study_states).
+        body: JSON.stringify({ subject, messages, ...(simMode && { progress: window.serializeStudyUser?.(window.getCurrentUser?.()) }) }),
         signal: AbortSignal.timeout(90_000),
       });
       const body = await res.json().catch(() => ({}));
@@ -303,6 +306,6 @@
     return h;
   }
 
-  window.BarebonesBear = { setAccess };
+  window.BarebonesBear = { setAccess, simMode };
   if (simMode) setAccess(false);
 })();

@@ -38,7 +38,7 @@ async function handle(req: Request) {
     new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
   if (req.method !== "POST") return reply(405, { error: "method" });
-  let input: { subject?: unknown; messages?: unknown };
+  let input: { subject?: unknown; messages?: unknown; progress?: unknown };
   try {
     input = await req.json();
   } catch {
@@ -55,13 +55,18 @@ async function handle(req: Request) {
   while (kept[0]?.role !== "user") kept.shift();
   if (!hasMap(subject)) return reply(404, { error: "no_knowledge_map" });
   const started = Date.now();
+  // The page's study data (live reads it from study_states). Not checked: it's your own browser.
+  const progress = input.progress && typeof input.progress === "object" ? await Deno.makeTempFile({ suffix: ".json" }) : null;
+  if (progress) await Deno.writeTextFile(progress, JSON.stringify(input.progress));
   try {
-    const t = await simTurn({ subject, text: asPrompt(kept), log: (line) => console.log(line) });
+    const t = await simTurn({ subject, text: asPrompt(kept), progress, log: (line) => console.log(line) });
     console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${t.support ? ", support card" : ""}`);
     return reply(200, { reply: t.reply, support: t.support });
   } catch (error) {
     console.error("bear-sim", (error as Error).message);
     return reply(502, { error: "bear_failed" });
+  } finally {
+    if (progress) await Deno.remove(progress).catch(() => {});
   }
 }
 

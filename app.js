@@ -1090,7 +1090,9 @@ async function initializeAccounts() {
       const pendingProfileExists = legacyProfiles.some(
         (name) => accountAuth.normalizeUsername(name) === pendingUsername
       );
-      if (pendingUsername && pendingProfileExists) {
+      if (window.BarebonesBear?.simMode) {
+        startBearSimStudent();
+      } else if (pendingUsername && pendingProfileExists) {
         showExistingAccountSignIn();
       } else if ((legacyUser && !legacyUser.authUserId) || legacyProfiles.length) {
         showAuthMode("legacy");
@@ -1759,6 +1761,22 @@ function openStudyPlanner() {
   if (user) showPlanner(user, null, { editing: Boolean(user.planIntake) });
 }
 window.openStudyPlanner = openStudyPlanner;
+
+// The simulator signed out: a test student kept in this tab only (persist), so the planner and Bear can be tried
+// without an account. Signing in replaces them.
+function startBearSimStudent() {
+  const saved = JSON.parse(sessionStorage.getItem("bb_bear_sim_user") || "null");
+  const user = saved || Object.assign(createEmptyStudyUser("bear-sim"), {
+    displayName: "Test student",
+    bearSim: true,
+    onboarding: { year: "6th", subjects: ["biology", "maths", "english", "geography"],
+      levels: { biology: "higher", maths: "higher", english: "higher", geography: "higher" } },
+  });
+  state.usersByName[user.username] = user;
+  state.session.currentUser = user.username;
+  renderAll();
+  if (!user.planIntake) openStudyPlanner();
+}
 
 // The questionnaire's last answer: open that subject's page, where tour.js walks through its sections.
 // The study data is saved first so the answers survive the page change.
@@ -6271,13 +6289,15 @@ function loadState() {
 }
 
 function persist(options = {}) {
-  // The demo must not leave an account behind: its user lives in this tab only
-  if (isLocalTourPreview) {
+  // The demo and the Bear simulator's test student must not leave an account behind: they live in this tab only
+  const tabOnly = isLocalTourPreview ? "bb_tour_user" : getCurrentUser()?.bearSim ? "bb_bear_sim_user" : "";
+  if (tabOnly) {
     const demo = getCurrentUser();
-    if (demo) sessionStorage.setItem("bb_tour_user", JSON.stringify(demo));
+    if (demo) sessionStorage.setItem(tabOnly, JSON.stringify(demo));
     return;
   }
-  localStorage.setItem(storageKey, JSON.stringify(state));
+  const usersByName = Object.fromEntries(Object.entries(state.usersByName).filter(([, u]) => !u?.bearSim));
+  localStorage.setItem(storageKey, JSON.stringify({ ...state, usersByName }));
   if (options.sync !== false) scheduleRemoteStudySave();
 }
 

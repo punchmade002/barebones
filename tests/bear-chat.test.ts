@@ -1,9 +1,10 @@
 // Bear chat logic (supabase/functions/bear-chat/bear.ts): tools against the real kb.sql on PGlite, the loop with a fake model.
 //     deno test -A tests/bear-chat.test.ts
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Block, LOST, MAX_STEPS, type Msg, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
+import { type Block, LOST, MAX_STEPS, type Msg, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
 
 const assert = (ok: unknown, msg: string) => { if (!ok) throw new Error(msg); };
+const assertEquals = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)}\n!==\n${JSON.stringify(b)}`);
 
 async function kb() {
   const pg = new PGlite();
@@ -100,4 +101,23 @@ Deno.test("last step forbids tools; refusals and empty replies get fixed text", 
   assert(looping.reply === LOST, looping.reply);
   const refused = await runChat(user, () => Promise.resolve({ stop_reason: "refusal", content: [] }), () => Promise.resolve(""));
   assert(refused.reply === REFUSED, refused.reply);
+});
+
+Deno.test("Bear reads the goals and the week from the planner", () => {
+  assertEquals(planText({}), "No study plan yet: they haven't done the planner questions.");
+  const text = planText({
+    onboarding: { levels: { maths: "ordinary" } },
+    planIntake: { now: { biology: 5 }, goal: { biology: 2, maths: 3 },
+      outline: { bySubject: [{ id: "biology", title: "Biology", minutes: 190 }, { id: "maths", title: "Maths", minutes: 120 }] } },
+    studyPlan: { from: "2026-12-07", to: "2026-12-13", sessions: [
+      { date: "2026-12-07", subjectTitle: "Biology", title: "Enzymes", minutes: 45, kind: "learn", when: "Evening" },
+      { date: "2026-12-10", subjectTitle: "Biology", title: "Exam practice", minutes: 40, kind: "exam", when: "Study period, 11:20" },
+    ] },
+  });
+  assertEquals(text.split("\n"), [
+    "Goals (now, goal, minutes a week): Biology H5 to H2, 190; Maths not sure to O3, 120",
+    "This week's plan, 2026-12-07 to 2026-12-13 (which sessions were done isn't tracked yet):",
+    "2026-12-07 Mon: Biology: Enzymes, 45m, evening",
+    "2026-12-10 Thu: Biology: Exam practice, 40m, study period, 11:20",
+  ]);
 });
