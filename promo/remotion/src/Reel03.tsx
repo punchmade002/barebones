@@ -7,7 +7,7 @@ import {BrandCaptions} from './BrandCaptions';
 import {BIG, CAPTIONS_PLACE, FeatureClip, FlashcardDemo, FRAME, FULL, MarkingDemo, StudyclixNuke, words, ZeroOverFace} from './Features';
 
 const NUKE = 30;
-export const REEL03_FRAMES = 88 + NUKE + 69 + 274;
+export const REEL03_FRAMES = 88 + NUKE + 69 + 179 + 49;
 
 export const Reel03 = () => (
 	<AbsoluteFill style={{backgroundColor: '#1A1916'}}>
@@ -40,13 +40,11 @@ export const Reel03 = () => (
 					])}
 				/>
 			</TransitionSeries.Sequence>
-			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={274}>
+			<TransitionSeries.Sequence name="Features" trimBefore={123} durationInFrames={179}>
 				<Video name="Features footage" src={staticFile('take04.mp4')} style={FRAME} />
 				<FlashcardDemo box={BIG} at={124} length={64} />
 				<FeatureClip box={FULL} at={188} length={48} src="act-subject" />
 				<MarkingDemo box={BIG} at={236} length={67} />
-				<FeatureClip box={FULL} at={303} length={45} src="act-grade" from={0.2} />
-				<ZeroOverFace at={349} length={48} />
 				<BrandCaptions
 					name="Features captions"
 					style={CAPTIONS_PLACE}
@@ -55,7 +53,16 @@ export const Reel03 = () => (
 						['every', 6.25, 6.47], ['note', 6.47, 6.74, true], ['on', 6.74, 6.87], ['10', 6.87, 7.28], ['subjects,', 7.28, 7.85, true],
 						['every', 7.85, 8.2], ['past', 8.2, 8.48], ['paper', 8.48, 8.83, true],
 						['and', 8.83, 9.04], ['marking', 9.04, 9.52, true], ['scheme,', 9.52, 10.09, true],
-						['and', 10.09, 10.28], ['so', 10.28, 10.48], ['much', 10.48, 10.89], ['more.', 10.89, 11.5, true],
+					])}
+				/>
+			</TransitionSeries.Sequence>
+			<TransitionSeries.Sequence name="Free" trimBefore={348} durationInFrames={49}>
+				<Video name="Free footage" src={staticFile('take04.mp4')} style={FRAME} />
+				<ZeroOverFace at={349} length={31} /> {/* gone before the head dips on "thousand" (≈12.6 s), so the mouth stays clear */}
+				<BrandCaptions
+					name="Free captions"
+					style={CAPTIONS_PLACE}
+					captions={words([
 						['Free', 11.64, 11.8], ['until', 11.8, 12.25, true],
 						['a', 12.25, 12.34], ['thousand', 12.34, 13.04, true], ['users.', 13.04, 13.23, true],
 					])}

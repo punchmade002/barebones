@@ -1,3 +1,4 @@
+import {BROLL, BROLL_BOX} from './Features';
 import {Composition, Folder, registerRoot} from 'remotion';
 import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
 import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider} from './Graphics02';
@@ -35,6 +36,11 @@ const Root = () => (
     <Folder name="Graphics02">
       {([['GrindsBill', GrindsBill, 80], ['Ranking', Ranking, 123], ['CutLine', CutLine, 50], ['TargetSlider', TargetSlider, 66], ['NotesVanish', NotesVanish, 82], ['FreeUntilFriday', FreeUntilFriday, 81]] as const).map(([id, C, d]) => (
         <Composition key={id} id={id} component={C} durationInFrames={d} fps={30} width={1080} height={1920} defaultProps={{style: {backgroundColor: '#3a3631'}}} />
+      ))}
+    </Folder>
+    <Folder name="Broll">
+      {BROLL.map(([id, C, d]) => (
+        <Composition key={id} id={`Broll-${id}`} component={() => <C at={0} length={d} box={BROLL_BOX} />} durationInFrames={d} fps={30} width={1080} height={700} />
       ))}
     </Folder>
     <Folder name="Graphics">

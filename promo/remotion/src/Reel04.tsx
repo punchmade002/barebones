@@ -4,7 +4,7 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
-import {BIG, CAPTIONS_PLACE, FeatureClip, FlashcardDemo, FRAME, MarkingDemo, QuoteCard, words} from './Features';
+import {BIG, CAPTIONS_PLACE, FlashcardDemo, FRAME, GuidesDemo, MarkingDemo, MathsDemo, NotesDemo, ProgressDemo, QuoteCard, StartDemo, words} from './Features';
 
 export const REEL04_FRAMES = 442 + 38;
 
@@ -13,14 +13,14 @@ export const Reel04 = () => (
 		<TransitionSeries name="Shots">
 			<TransitionSeries.Sequence name="One breath" trimBefore={92} durationInFrames={442}>
 				<Video name="Breath footage" src={staticFile('take06.mp4')} style={FRAME} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={92} length={43} src="act-start" fy={1250} />
+				<StartDemo box={BIG} at={92} length={43} />
 				<FlashcardDemo box={BIG} at={135} length={63} />
 				<MarkingDemo box={BIG} at={198} length={97} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={295} length={40} src="act-subject" from={0.9} fy={1300} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={335} length={34} src="act-notes" from={0.6} fy={760} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={369} length={64} src="act-maths" from={0.3} fy={850} />
+				<GuidesDemo box={BIG} at={295} length={40} />
+				<NotesDemo box={BIG} at={335} length={34} />
+				<MathsDemo box={BIG} at={369} length={64} />
 				<QuoteCard box={BIG} at={433} length={37} />
-				<FeatureClip box={BIG} z={1000 / 1080} at={470} length={36} src="act-progress" fy={700} />
+				<ProgressDemo box={BIG} at={470} length={36} />
 				<BrandCaptions
 					name="Breath captions"
 					style={CAPTIONS_PLACE}
