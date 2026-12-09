@@ -6,6 +6,7 @@ import {Audio, Video} from '@remotion/media';
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {clamp, fontFamily, out, Sfx, snap} from './Graphics';
+import {Wordmark} from './Wordmark';
 
 export const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
 // Lifts the face ~110 px: zoom 1.15 from the top edge, then shift up by exactly the extra height so no edge shows.
@@ -111,7 +112,7 @@ const ZeroInner: React.FC<{readonly k: number}> = ({k}) => {
 	return (
 		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', fontFamily, gap: 6}}>
 			<div style={{fontWeight: 900, fontSize: 190 * k, lineHeight: 1, color: '#fa4c06', scale: f < 6 ? 0 : slam}}>€0</div>
-			<div style={{fontWeight: 800, fontSize: 44 * k, color: '#EDEBE6'}}>barebones.ie</div>
+			<Wordmark width={330 * k} color="#EDEBE6" />
 			<Sfx at={6} src="stamp" volume={0.45} />
 		</AbsoluteFill>
 	);

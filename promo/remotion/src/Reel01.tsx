@@ -6,6 +6,7 @@ import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, Interactive, Track, interpolate, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
 import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
+import {Wordmark} from './Wordmark';
 
 const {fontFamily} = loadFont('normal', {weights: ['900'], subsets: ['latin']});
 
@@ -140,9 +141,9 @@ export const Reel01 = () => {
           <Audio name="End chime" src={staticFile('sfx-mixkit/success.wav')} from={637} volume={0.4} />
           <Interactive.Div
             name="End tag"
-            style={{position: 'absolute', left: 0, right: 0, top: 1200, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}
+            style={{position: 'absolute', left: 0, right: 0, top: 1200, display: 'flex', justifyContent: 'center'}}
           >
-            <span style={{background: '#fa4c06', padding: '0.1em 0.45em', borderRadius: 14}}>barebones.ie</span>
+            <Wordmark width={520} style={{filter: 'drop-shadow(0 4px 14px rgba(0,0,0,0.55))'}} />
           </Interactive.Div>
           <BrandCaptions
             name="Send to a friend captions"

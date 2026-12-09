@@ -5,6 +5,7 @@ import {Easing, Interactive, interpolate, useCurrentFrame} from 'remotion';
 import React from 'react';
 import {CrunchBanner, Sfx, clamp, fontFamily, out, snap, stamp} from './Graphics';
 import {RANKED, SHUFFLED, VALUE} from './Graphics02';
+import {Wordmark} from './Wordmark';
 
 const INK = '#1A1916';
 const ORANGE = '#fa4c06';
@@ -163,7 +164,7 @@ const FullFreeInner: React.FC = () => {
 					scale: interpolate(frame, [50, 56], [0.6, 1], {...clamp, easing: snap, output: 'perceptual-scale'}),
 				}}
 			>
-				<div style={{fontFamily, fontWeight: 900, fontSize: 92, lineHeight: 1, color: '#ffffff', backgroundColor: ORANGE, borderRadius: 20, padding: '10px 36px 16px'}}>barebones.ie</div>
+				<Wordmark width={640} />
 			</div>
 			{[6, 8, 9, 10, 11].map((f) => (
 				<Sfx key={f} at={f} src="tick" volume={0.3} />

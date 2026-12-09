@@ -6,6 +6,7 @@ import {Easing, Sequence, interpolate, useCurrentFrame} from 'remotion';
 import {CrunchWord} from '../CrunchWord';
 import {Sfx as BaseSfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, SHUFFLED, VALUE} from '../Graphics02';
+import {Wordmark} from '../Wordmark';
 
 // Quieter than the shared mix so voice + effects stay under 0 dBFS.
 const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({volume, ...r}) => <BaseSfx {...r} volume={volume * 0.55} />;
@@ -256,8 +257,8 @@ export const Free: React.FC = () => (
 				<Line y={280} size={300} color={ORANGE} style={pop(f, 2)}>FREE</Line>
 				<Line y={610} size={80} color={BONE} style={{letterSpacing: '0.08em', ...pop(f, 4)}}>UNTIL NEXT</Line>
 				<Rise text="FRIDAY" at={25} y={700} size={200} color={BONE} />
-				<div style={{position: 'absolute', left: 140, width: 800, top: 905, height: 88, borderRadius: 18, backgroundColor: ORANGE, display: 'flex', alignItems: 'center', justifyContent: 'center', ...pop(f, 40)}}>
-					<div style={{fontFamily, fontWeight: 900, fontSize: 74, lineHeight: 1, color: INK, letterSpacing: '-0.02em', whiteSpace: 'nowrap'}}>barebones.ie</div>
+				<div style={{position: 'absolute', left: 140, width: 800, top: 905, height: 88, display: 'flex', alignItems: 'center', justifyContent: 'center', ...pop(f, 40)}}>
+					<Wordmark width={560} color={BONE} />
 				</div>
 				<Sfx at={2} src="stamp" volume={0.45} />
 				<Sfx at={25} src="drop" volume={0.4} />

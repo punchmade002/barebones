@@ -7,6 +7,7 @@ import {AbsoluteFill, Easing, Sequence, interpolate, staticFile, useCurrentFrame
 import {CrunchWord} from '../CrunchWord';
 import {Sfx as BaseSfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, VALUE, SHUFFLED} from '../Graphics02';
+import {Wordmark} from '../Wordmark';
 
 const INK = '#1A1916';
 const BONE = '#EDEBE6';
@@ -270,7 +271,7 @@ const Free: React.FC = () => {
 					<div style={{backgroundColor: ORANGE, color: BONE, fontFamily, fontWeight: 900, fontSize: 26, textAlign: 'center', padding: '10px 0'}}>SIGN UP BEFORE</div>
 					<div style={{fontFamily, fontWeight: 900, fontSize: 70, lineHeight: 1, textAlign: 'center', color: INK, padding: '20px 0 26px'}}>FRIDAY</div>
 				</div>
-				<Tag f={f} at={50} top={226} size={64}>barebones.ie</Tag>
+				<Tag f={f} at={50} top={226} size={64} bg="transparent"><Wordmark width={420} /></Tag>
 			</Panel>
 			<Sfx at={4} src="drop" volume={0.3} />
 			{[2, 4, 6, 8, 10].map((x) => <Sfx key={x} at={x} src="tick" volume={0.2} />)}

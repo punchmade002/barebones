@@ -6,6 +6,7 @@ import {Easing, interpolate, interpolateColors, useCurrentFrame} from 'remotion'
 import {CrunchWord} from '../CrunchWord';
 import {Sfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, SHUFFLED, VALUE} from '../Graphics02';
+import {Wordmark} from '../Wordmark';
 
 const INK = '#1A1916';
 const BONE = '#EDEBE6';
@@ -187,7 +188,7 @@ export const Canvas: React.FC = () => {
 					<div style={{...label(60, BONE), backgroundColor: INK, borderRadius: 14, padding: '8px 24px 12px'}}>UNTIL FRIDAY</div>
 				</div>
 				<div style={abs({left: 0, width: 800, top: 448, display: 'flex', justifyContent: 'center', ...pop(S6 + 50)})}>
-					<div style={{...label(76, '#ffffff'), backgroundColor: ORANGE, borderRadius: 16, padding: '8px 30px 14px'}}>barebones.ie</div>
+					<Wordmark width={480} />
 				</div>
 			</div>
 

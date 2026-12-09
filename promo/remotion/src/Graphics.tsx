@@ -7,6 +7,7 @@ import {loadFont} from '@remotion/google-fonts/Archivo';
 import {Audio} from '@remotion/media';
 import React from 'react';
 import {Easing, Img, Interactive, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {Wordmark} from './Wordmark';
 
 export const {fontFamily} = loadFont('normal', {weights: ['600', '800', '900'], subsets: ['latin']});
 
@@ -236,7 +237,7 @@ export const FreeOfferInner: React.FC<FreeOfferTiming> = ({freeAt = 28, fridayAt
 							scale: interpolate(frame, [urlAt, urlAt + 6], [0.6, 1], {...clamp, easing: snap, output: 'perceptual-scale'}),
 						}}
 					>
-						<div style={{fontFamily, fontWeight: 900, fontSize: 64, lineHeight: 1, color: '#ffffff', backgroundColor: '#fa4c06', borderRadius: 16, padding: '10px 30px 14px'}}>barebones.ie</div>
+						<Wordmark width={460} />
 					</div>
 					<Sfx at={urlAt} src="window-open" volume={0.35} />
 				</>

@@ -9,6 +9,7 @@ import {BrandCaptions} from '../BrandCaptions';
 import {CrunchWord} from '../CrunchWord';
 import {Sfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, SHUFFLED, VALUE} from '../Graphics02';
+import {Wordmark} from '../Wordmark';
 
 const INK = '#1A1916';
 const BONE = '#EDEBE6';
@@ -270,7 +271,7 @@ const Free: React.FC = () => {
 				<div style={{backgroundColor: ORANGE, color: '#fff', fontFamily, fontWeight: 900, fontSize: 40, textAlign: 'center', padding: '10px 0 12px', textTransform: 'uppercase'}}>Free until</div>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 100, lineHeight: 1, textAlign: 'center', color: INK, padding: '30px 0 0', textTransform: 'uppercase', letterSpacing: '-0.02em'}}>Next Friday</div>
 			</div>
-			<Pill style={{top: 866, ...pop(f, 451, 7) as object}} size={96}>barebones.ie</Pill>
+			<div style={{position: 'absolute', left: 0, right: 0, top: 866, display: 'flex', justifyContent: 'center', ...pop(f, 451, 7) as object}}><Wordmark width={620} /></div>
 			<Sfx at={405} src="drop" volume={0.45} />
 			<Sfx at={413} src="stamp" volume={0.5} />
 			<Sfx at={430} src="drop" volume={0.5} />
