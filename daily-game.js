@@ -665,7 +665,214 @@
       ['an chéad', 1, ['chead', 'cead']], ['an dara', 1, ['dara']], ['an tríú', 2, ['triu']], ['an ceathrú', 2, ['ceathru']], ['an cúigiú', 3, ['cuigiu']], ['an deichiú', 3, ['deichiu']],
       ['an séú', 4, ['seu']], ['an seachtú', 4, ['seachtu']], ['an t-ochtú', 4, ['ochtu']], ['an naoú', 4, ['naou']]] },
     { s: 'Irish', q: 'Name a county with an official Gaeltacht area.', a: [
-      ['Galway', 1, ['gaillimh', 'contae na gaillimhe']], ['Donegal', 1, ['dun na ngall']], ['Kerry', 2, ['ciarrai']], ['Mayo', 2, ['maigh eo']], ['Cork', 3, ['corcaigh']], ['Waterford', 4, ['port lairge']], ['Meath', 4, ['an mhi']]] }
+      ['Galway', 1, ['gaillimh', 'contae na gaillimhe']], ['Donegal', 1, ['dun na ngall']], ['Kerry', 2, ['ciarrai']], ['Mayo', 2, ['maigh eo']], ['Cork', 3, ['corcaigh']], ['Waterford', 4, ['port lairge']], ['Meath', 4, ['an mhi']]] },
+    // Added 2026-12-09 (written by Sonnet, checked by scratchpad check-qs.cjs): 11-15 each for the other eight subjects.
+    { s: 'Biology', q: 'Name one of the eight main taxonomic ranks.', a: [
+      ['kingdom', 1], ['species', 1], ['genus', 2], ['family', 2], ['class', 2], ['phylum', 3, ['division']], ['order', 3], ['domain', 4]] },
+    { s: 'Biology', q: 'Name a plant hormone.', a: [
+      ['auxin', 1], ['gibberellin', 2, ['gibberellic acid']], ['cytokinin', 2], ['ethylene', 3, ['ethene']], ['abscisic acid', 3, ['aba']], ['florigen', 4], ['brassinosteroid', 4], ['jasmonic acid', 4], ['salicylic acid', 4], ['strigolactone', 4]] },
+    { s: 'Biology', q: 'Name a part of a flower.', a: [
+      ['petal', 1], ['stamen', 1], ['sepal', 2], ['anther', 2], ['stigma', 2], ['ovary', 2], ['carpel', 3, ['pistil']], ['ovule', 3], ['style', 3], ['filament', 3], ['receptacle', 4], ['calyx', 4], ['corolla', 4], ['nectary', 4], ['peduncle', 4]] },
+    { s: 'Biology', q: 'Name a part of a leaf.', a: [
+      ['vein', 1], ['stoma', 1, ['stomata']], ['guard cell', 2], ['cuticle', 2], ['xylem', 2], ['phloem', 2], ['chloroplast', 2], ['upper epidermis', 3, ['epidermis']], ['lower epidermis', 3], ['palisade mesophyll', 3, ['palisade layer', 'palisade cell', 'palisade']], ['spongy mesophyll', 3, ['spongy layer', 'spongy cell']], ['mesophyll', 3], ['midrib', 4], ['petiole', 4, ['leaf stalk']], ['blade', 4, ['lamina']], ['air space', 4]] },
+    { s: 'Biology', q: 'Name one of the five types of blood vessel.', a: [
+      ['artery', 1], ['vein', 1], ['capillary', 2], ['arteriole', 4], ['venule', 4]] },
+    { s: 'Biology', q: 'Name a part of the human eye.', a: [
+      ['pupil', 1], ['iris', 1], ['retina', 1], ['lens', 2], ['cornea', 2], ['sclera', 2, ['white of the eye']], ['optic nerve', 3], ['aqueous humour', 3, ['aqueous humor']], ['vitreous humour', 3, ['vitreous humor', 'vitreous body']], ['choroid', 3], ['rod', 3, ['rod cell']], ['cone', 3, ['cone cell']], ['ciliary muscle', 4], ['suspensory ligament', 4], ['fovea', 4, ['macula', 'yellow spot']], ['blind spot', 4, ['optic disc']], ['conjunctiva', 4]] },
+    { s: 'Biology', q: 'Name a part of the kidney or of the nephron inside it.', a: [
+      ['cortex', 2], ['medulla', 2], ['renal pelvis', 3, ['pelvis']], ['renal pyramid', 4], ['ureter', 2], ['renal artery', 2], ['renal vein', 2], ['glomerulus', 1], ['Bowman\'s capsule', 2, ['bowmans capsule', 'glomerular capsule']], ['proximal convoluted tubule', 3, ['pct', 'proximal tubule']], ['loop of Henle', 2, ['henles loop', 'henle\'s loop']], ['distal convoluted tubule', 3, ['dct', 'distal tubule']], ['collecting duct', 3], ['afferent arteriole', 4], ['efferent arteriole', 4]] },
+    { s: 'Biology', q: 'Name a part of the human respiratory system.', a: [
+      ['lung', 1], ['trachea', 1, ['windpipe']], ['nose', 1, ['nasal cavity']], ['mouth', 2], ['alveolus', 2, ['alveoli']], ['bronchus', 2, ['bronchi']], ['diaphragm', 2], ['larynx', 3, ['voice box']], ['pharynx', 3, ['throat']], ['bronchiole', 3], ['rib', 3, ['rib cage']], ['epiglottis', 4], ['pleura', 4, ['pleural membrane']], ['intercostal muscle', 4], ['cilia', 4]] },
+    { s: 'Biology', q: 'Name a part of the human male reproductive system.', a: [
+      ['testis', 1, ['testes', 'testicle']], ['penis', 1], ['scrotum', 1], ['urethra', 2], ['prostate gland', 2, ['prostate']], ['sperm duct', 2, ['vas deferens']], ['epididymis', 3], ['seminal vesicle', 3], ['glans', 4], ['foreskin', 4], ['bulbourethral gland', 4, ['cowper\'s gland', 'cowpers gland']], ['seminiferous tubule', 4], ['interstitial cell', 4, ['leydig cell']]] },
+    { s: 'Biology', q: 'Name a part of the human digestive system.', a: [
+      ['mouth', 1], ['stomach', 1], ['small intestine', 1, ['small bowel']], ['large intestine', 1, ['large bowel']], ['liver', 2], ['pancreas', 2], ['oesophagus', 2, ['esophagus', 'gullet']], ['tongue', 2], ['tooth', 2], ['gall bladder', 3, ['gallbladder']], ['rectum', 3], ['anus', 3], ['salivary gland', 3], ['duodenum', 3], ['colon', 3], ['ileum', 4], ['jejunum', 4], ['appendix', 4], ['caecum', 4, ['cecum']], ['pharynx', 4], ['bile duct', 4], ['villus', 4]] },
+    { s: 'Biology', q: 'Name a part of a neuron.', a: [
+      ['axon', 1], ['dendrite', 1], ['cell body', 1, ['soma', 'perikaryon']], ['nucleus', 2], ['myelin sheath', 2, ['myelin']], ['synapse', 2], ['Schwann cell', 3], ['node of Ranvier', 3], ['axon terminal', 3, ['synaptic knob', 'terminal button', 'synaptic terminal']], ['axon hillock', 4], ['Nissl body', 4, ['nissl granule']], ['neurilemma', 4]] },
+    { s: 'Chemistry', q: 'Name one of the seven classic strong acids.', a: [
+      ['hydrochloric acid', 1, ['hcl', 'hydrochloric', 'hydrogen chloride']], ['sulphuric acid', 1, ['sulfuric acid', 'h2so4', 'sulphuric', 'sulfuric']], ['nitric acid', 1, ['hno3', 'nitric']], ['hydrobromic acid', 2, ['hbr', 'hydrobromic']], ['hydroiodic acid', 3, ['hi', 'hydroiodic']], ['perchloric acid', 4, ['hclo4', 'perchloric']], ['chloric acid', 4, ['hclo3', 'chloric']]] },
+    { s: 'Chemistry', q: 'Name an allotrope of carbon.', a: [
+      ['diamond', 1], ['graphite', 1], ['graphene', 2], ['fullerene', 3, ['buckminsterfullerene', 'buckyball', 'c60']], ['carbon nanotube', 3, ['nanotube', 'cnt']], ['amorphous carbon', 4, ['charcoal', 'soot', 'carbon black']], ['lonsdaleite', 4, ['hexagonal diamond']], ['carbyne', 4], ['glassy carbon', 4]] },
+    { s: 'Chemistry', q: 'Name a metalloid.', a: [
+      ['silicon', 1, ['si']], ['arsenic', 2, ['as']], ['boron', 2, ['b']], ['germanium', 3, ['ge']], ['antimony', 3, ['sb']], ['tellurium', 4, ['te']], ['polonium', 4, ['po']], ['astatine', 4, ['at']], ['selenium', 4, ['se']]] },
+    { s: 'Chemistry', q: 'Name a Group 14 element (the carbon group).', a: [
+      ['carbon', 1, ['c']], ['silicon', 1, ['si']], ['tin', 2, ['sn']], ['lead', 2, ['pb']], ['germanium', 3, ['ge']], ['flerovium', 4, ['fl']]] },
+    { s: 'Chemistry', q: 'Name a Group 15 element (the nitrogen group).', a: [
+      ['nitrogen', 1, ['n']], ['phosphorus', 1, ['p']], ['arsenic', 2, ['as']], ['antimony', 3, ['sb']], ['bismuth', 3, ['bi']], ['moscovium', 4, ['mc']]] },
+    { s: 'Chemistry', q: 'Name a Group 13 element (the boron group).', a: [
+      ['aluminium', 1, ['al', 'aluminum']], ['boron', 2, ['b']], ['gallium', 2, ['ga']], ['indium', 3, ['in']], ['thallium', 3, ['tl']], ['nihonium', 4, ['nh']]] },
+    { s: 'Chemistry', q: 'Name a precious metal.', a: [
+      ['gold', 1, ['au']], ['silver', 1, ['ag']], ['platinum', 2, ['pt']], ['palladium', 3, ['pd']], ['rhodium', 3, ['rh']], ['iridium', 4, ['ir']], ['osmium', 4, ['os']], ['ruthenium', 4, ['ru']]] },
+    { s: 'Chemistry', q: 'Name an element named after a scientist or other famous person.', a: [
+      ['einsteinium', 1, ['es']], ['curium', 1, ['cm']], ['mendelevium', 2, ['md']], ['nobelium', 2], ['bohrium', 2, ['bh']], ['rutherfordium', 3, ['rf']], ['fermium', 3, ['fm']], ['seaborgium', 3, ['sg']], ['meitnerium', 3, ['mt']], ['lawrencium', 3, ['lr']], ['roentgenium', 4, ['rg']], ['copernicium', 4, ['cn']], ['flerovium', 4, ['fl']], ['oganesson', 4, ['og']], ['gadolinium', 4, ['gd']], ['samarium', 4, ['sm']]] },
+    { s: 'Chemistry', q: 'Name a fraction obtained from crude oil.', a: [
+      ['petrol', 1, ['gasoline']], ['diesel', 1, ['gas oil', 'diesel oil']], ['kerosene', 2, ['paraffin', 'jet fuel']], ['bitumen', 2, ['asphalt', 'tar']], ['refinery gas', 3, ['lpg', 'liquefied petroleum gas']], ['naphtha', 3], ['fuel oil', 3, ['heavy fuel oil']], ['lubricating oil', 4, ['lubricant', 'lube oil']], ['wax', 4, ['paraffin wax']], ['residue', 4]] },
+    { s: 'Chemistry', q: 'Name a greenhouse gas.', a: [
+      ['carbon dioxide', 1, ['co2']], ['methane', 1, ['ch4']], ['water vapour', 2, ['water vapor']], ['nitrous oxide', 2, ['n2o', 'laughing gas']], ['ozone', 3, ['o3']], ['CFC', 3, ['chlorofluorocarbon']], ['hydrofluorocarbon', 4, ['hfc']], ['sulphur hexafluoride', 4, ['sf6', 'sulfur hexafluoride']], ['nitrogen trifluoride', 4, ['nf3']], ['perfluorocarbon', 4, ['pfc']]] },
+    { s: 'Chemistry', q: 'Name a homologous series (family) of organic compounds.', a: [
+      ['alkane', 1], ['alkene', 1], ['alcohol', 1, ['alkanol', 'hydroxyl']], ['alkyne', 2], ['carboxylic acid', 2, ['alkanoic acid', 'carboxyl']], ['ester', 2], ['aldehyde', 3, ['alkanal']], ['ketone', 3, ['alkanone']], ['amine', 3], ['amide', 4], ['ether', 4], ['haloalkane', 4, ['halogenoalkane', 'alkyl halide']], ['nitrile', 4], ['acyl chloride', 4], ['arene', 4, ['aromatic']], ['cycloalkane', 4], ['phenol', 4], ['thiol', 4]] },
+    { s: 'Chemistry', q: 'Name an actinide (actinium to lawrencium).', a: [
+      ['uranium', 1, ['u']], ['plutonium', 1, ['pu']], ['thorium', 2, ['th']], ['americium', 2, ['am']], ['neptunium', 3, ['np']], ['curium', 3, ['cm']], ['californium', 3, ['cf']], ['einsteinium', 3, ['es']], ['mendelevium', 3, ['md']], ['actinium', 4, ['ac']], ['protactinium', 4, ['pa']], ['berkelium', 4, ['bk']], ['fermium', 4, ['fm']], ['nobelium', 4], ['lawrencium', 4, ['lr']]] },
+    { s: 'Physics', q: 'Name a form of energy.', a: [
+      ['kinetic', 1], ['potential', 1, ['gravitational potential', 'gpe']], ['thermal', 1, ['heat']], ['chemical', 2], ['electrical', 2, ['electric']], ['light', 2, ['radiant']], ['sound', 2], ['nuclear', 3], ['elastic', 3, ['strain']], ['magnetic', 4], ['mechanical', 4]] },
+    { s: 'Physics', q: 'Name a renewable energy source.', a: [
+      ['solar', 1, ['sun', 'solar power', 'photovoltaic']], ['wind', 1], ['hydroelectric', 2, ['hydro', 'hydropower']], ['tidal', 2], ['wave', 2], ['geothermal', 3], ['biomass', 3], ['biofuel', 4], ['biogas', 4], ['ocean thermal', 4, ['otec']]] },
+    { s: 'Physics', q: 'Name one of the six classic simple machines.', a: [
+      ['lever', 1], ['pulley', 1], ['wheel and axle', 2, ['wheel & axle']], ['inclined plane', 2, ['ramp', 'slope']], ['wedge', 3], ['screw', 3]] },
+    { s: 'Physics', q: 'Name a gas law.', a: [
+      ['Boyle\'s law', 1, ['boyle', 'boyles law']], ['Charles\'s law', 2, ['charles', 'charles law']], ['pressure law', 2, ['gay-lussac\'s law', 'gay-lussac', 'gay lussac', 'amontons\'s law', 'amontons law']], ['ideal gas law', 2, ['ideal gas equation', 'pv=nrt']], ['combined gas law', 3], ['Avogadro\'s law', 3, ['avogadro', 'avogadros law']], ['Dalton\'s law', 4, ['dalton', 'daltons law', 'law of partial pressures']], ['Graham\'s law', 4, ['graham', 'grahams law']], ['Henry\'s law', 4, ['henry', 'henrys law']]] },
+    { s: 'Physics', q: 'Name a temperature scale.', a: [
+      ['Celsius', 1, ['centigrade']], ['Fahrenheit', 1], ['Kelvin', 2], ['Rankine', 3], ['Réaumur', 4, ['reaumur']], ['Delisle', 4], ['Newton', 4], ['Rømer', 4, ['romer', 'roemer']]] },
+    { s: 'Physics', q: 'Name a phase of the Moon.', a: [
+      ['full moon', 1, ['full']], ['new moon', 1, ['new']], ['crescent', 2, ['waxing crescent', 'waning crescent']], ['gibbous', 3, ['waxing gibbous', 'waning gibbous']], ['first quarter', 3, ['half moon', 'quarter moon', 'quarter']], ['last quarter', 4, ['third quarter']]] },
+    { s: 'Physics', q: 'Name a quantity in the SUVAT equations of motion.', a: [
+      ['acceleration', 1, ['a']], ['time', 1, ['t']], ['displacement', 2, ['s', 'distance']], ['final velocity', 2, ['v', 'velocity']], ['initial velocity', 3, ['u']]] },
+    { s: 'Physics', q: 'Name a unit of energy.', a: [
+      ['joule', 1, ['j']], ['calorie', 1, ['cal']], ['kilocalorie', 2, ['kcal']], ['kilowatt-hour', 2, ['kwh', 'kilowatt hour']], ['electronvolt', 3, ['ev', 'electron volt']], ['BTU', 3, ['british thermal unit']], ['watt-hour', 3, ['wh', 'watt hour']], ['erg', 4], ['therm', 4], ['foot-pound', 4, ['foot pound', 'ft lb']], ['newton metre', 4, ['newton-metre', 'newton meter']], ['ton of TNT', 4, ['tnt']]] },
+    { s: 'Physics', q: 'Name an astronaut who has walked on the Moon.', a: [
+      ['Neil Armstrong', 1, ['armstrong']], ['Buzz Aldrin', 1, ['aldrin']], ['Alan Shepard', 2, ['shepard']], ['Gene Cernan', 2, ['cernan', 'eugene cernan']], ['Pete Conrad', 3, ['conrad', 'charles conrad']], ['Alan Bean', 3, ['bean']], ['David Scott', 3, ['scott', 'dave scott']], ['Harrison Schmitt', 3, ['schmitt', 'jack schmitt']], ['Edgar Mitchell', 4, ['mitchell']], ['James Irwin', 4, ['irwin', 'jim irwin']], ['John Young', 4, ['young']], ['Charles Duke', 4, ['duke']]] },
+    { s: 'Physics', q: 'Name a type of seismic wave.', a: [
+      ['P wave', 1, ['p-wave', 'primary wave', 'primary']], ['S wave', 2, ['s-wave', 'secondary wave', 'secondary']], ['surface wave', 3, ['l wave']], ['Love wave', 3], ['Rayleigh wave', 4], ['body wave', 4]] },
+    { s: 'Physics', q: 'Name a change of state.', a: [
+      ['melting', 1], ['freezing', 1], ['boiling', 1], ['evaporation', 1], ['condensation', 1], ['sublimation', 2], ['vaporisation', 2, ['vaporization', 'vapourisation']], ['deposition', 3, ['desublimation', 'resublimation']], ['solidification', 3], ['liquefaction', 3], ['fusion', 4], ['ionisation', 4, ['ionization']], ['recombination', 4]] },
+    { s: 'Maths', q: 'Name one of the seven letters used in Roman numerals.', a: [
+      ['X', 1], ['I', 1], ['V', 2], ['C', 2], ['M', 2], ['L', 3], ['D', 4]] },
+    { s: 'Maths', q: 'Name a letter of the Greek alphabet.', a: [
+      ['alpha', 1], ['beta', 1], ['gamma', 1], ['delta', 1], ['theta', 1], ['pi', 1], ['sigma', 1], ['omega', 1], ['epsilon', 2], ['lambda', 2, ['lamda']], ['mu', 2], ['rho', 2], ['phi', 2], ['kappa', 3], ['nu', 3], ['tau', 3], ['chi', 3], ['psi', 3], ['zeta', 4], ['eta', 4], ['iota', 4], ['xi', 4, ['ksi']], ['omicron', 4], ['upsilon', 4]] },
+    { s: 'Maths', q: 'Name a statistic for the centre or spread of data.', a: [
+      ['mean', 1, ['average']], ['median', 1], ['mode', 1], ['range', 1], ['standard deviation', 2, ['sd', 'std dev']], ['interquartile range', 3, ['iqr']], ['variance', 3], ['quartile', 3], ['midrange', 4], ['mean absolute deviation', 4, ['mad']], ['coefficient of variation', 4]] },
+    { s: 'Maths', q: 'Name a type of quadrilateral.', a: [
+      ['square', 1], ['rectangle', 1, ['oblong']], ['parallelogram', 2], ['rhombus', 2], ['kite', 2], ['trapezium', 3, ['trapezoid']], ['cyclic quadrilateral', 4], ['isosceles trapezium', 4], ['rhomboid', 4], ['arrowhead', 4, ['dart', 'concave kite']]] },
+    { s: 'Maths', q: 'Name a type of triangle.', a: [
+      ['equilateral', 1], ['isosceles', 1], ['scalene', 1], ['right-angled', 1, ['right', 'right angled', 'right triangle']], ['acute', 2, ['acute-angled']], ['obtuse', 2, ['obtuse-angled']], ['oblique', 3], ['isosceles right', 3, ['right isosceles']], ['Heronian', 4], ['Egyptian', 4], ['golden triangle', 4]] },
+    { s: 'Maths', q: 'Name a type of angle, by its size.', a: [
+      ['acute', 1], ['obtuse', 1], ['right', 1, ['right angle']], ['straight', 2, ['straight angle']], ['reflex', 2], ['full', 3, ['full angle', 'complete angle', 'round angle', 'perigon', 'full turn']], ['zero', 4, ['zero angle']], ['oblique', 4]] },
+    { s: 'Maths', q: 'Name one of the standard sets of numbers.', a: [
+      ['natural numbers', 1, ['natural', 'counting numbers']], ['integers', 1, ['integer']], ['rational numbers', 2, ['rational']], ['real numbers', 2, ['real']], ['irrational numbers', 3, ['irrational']], ['complex numbers', 3, ['complex']], ['whole numbers', 3, ['whole']], ['prime numbers', 4, ['primes']], ['imaginary numbers', 4, ['imaginary']], ['transcendental numbers', 4, ['transcendental']]] },
+    { s: 'Maths', q: 'Name a unit for measuring angles.', a: [
+      ['degree', 1], ['radian', 1], ['turn', 2, ['revolution', 'rotation', 'full turn']], ['gradian', 3, ['grad', 'gon']], ['quadrant', 3], ['arcminute', 4, ['minute of arc', 'arc minute']], ['arcsecond', 4, ['second of arc', 'arc second']], ['mil', 4, ['milliradian']], ['binary degree', 4, ['brad']]] },
+    { s: 'Maths', q: 'Name a part of a circle.', a: [
+      ['radius', 1], ['diameter', 1], ['circumference', 1], ['centre', 1, ['center']], ['chord', 2], ['arc', 2], ['sector', 2], ['tangent', 2], ['segment', 3], ['secant', 3], ['semicircle', 3], ['quadrant', 4], ['sagitta', 4]] },
+    { s: 'Maths', q: 'Name one of the seven Millennium Prize Problems.', a: [
+      ['P versus NP', 1, ['p vs np', 'p=np', 'p np']], ['Riemann hypothesis', 1, ['riemann']], ['Poincaré conjecture', 2, ['poincare conjecture', 'poincare']], ['Navier-Stokes', 3, ['navier stokes']], ['Birch and Swinnerton-Dyer conjecture', 4, ['bsd', 'birch and swinnerton dyer']], ['Hodge conjecture', 4, ['hodge']], ['Yang-Mills', 4, ['yang mills']]] },
+    { s: 'Maths', q: 'Name a transformation of the plane.', a: [
+      ['translation', 1], ['reflection', 1, ['axial symmetry', 'mirror']], ['rotation', 1], ['enlargement', 2, ['dilation', 'scaling']], ['central symmetry', 3, ['point reflection', 'point symmetry']], ['glide reflection', 4], ['shear', 4], ['stretch', 4], ['inversion', 4]] },
+    { s: 'Maths', q: 'Name a centre of a triangle.', a: [
+      ['centroid', 1, ['centre of gravity', 'center of gravity']], ['circumcentre', 2, ['circumcenter']], ['incentre', 2, ['incenter']], ['orthocentre', 3, ['orthocenter']], ['excentre', 4, ['excenter']], ['nine-point centre', 4, ['nine point centre', 'nine-point center']], ['Fermat point', 4], ['symmedian point', 4, ['lemoine point']], ['Gergonne point', 4], ['Nagel point', 4]] },
+    { s: 'Geography', q: 'Name a county in Munster.', a: [
+      ['Cork', 1, ['corcaigh']], ['Kerry', 1, ['ciarraí']], ['Limerick', 2, ['luimneach']], ['Waterford', 2, ['port lairge']], ['Clare', 3, ['an clár']], ['Tipperary', 3, ['tiobraid árann']]] },
+    { s: 'Geography', q: 'Name a county in Connacht.', a: [
+      ['Galway', 1, ['gaillimh']], ['Mayo', 1, ['maigh eo']], ['Sligo', 2, ['sligeach']], ['Roscommon', 3, ['ros comáin']], ['Leitrim', 4, ['liatroim']]] },
+    { s: 'Geography', q: 'Name a country that borders France.', a: [
+      ['Spain', 1], ['Germany', 1], ['Italy', 1], ['Belgium', 2], ['Switzerland', 2], ['Luxembourg', 3], ['Andorra', 3], ['Monaco', 3], ['Brazil', 4], ['Suriname', 4], ['Netherlands', 4]] },
+    { s: 'Geography', q: 'Name a country that borders Austria.', a: [
+      ['Germany', 1], ['Italy', 1], ['Switzerland', 2], ['Czechia', 2, ['czech republic']], ['Hungary', 2], ['Slovakia', 3], ['Slovenia', 3], ['Liechtenstein', 3]] },
+    { s: 'Geography', q: 'Name one of the five main layers of the atmosphere.', a: [
+      ['Troposphere', 1], ['Stratosphere', 1], ['Mesosphere', 2], ['Thermosphere', 3], ['Exosphere', 4]] },
+    { s: 'Geography', q: 'Name a Nordic country.', a: [
+      ['Sweden', 1], ['Norway', 1], ['Denmark', 1], ['Finland', 2], ['Iceland', 3], ['Greenland', 4], ['Faroe Islands', 4, ['faroes']]] },
+    { s: 'Geography', q: 'Name a country that borders Switzerland.', a: [
+      ['Germany', 1], ['France', 1], ['Italy', 2], ['Austria', 2], ['Liechtenstein', 3]] },
+    { s: 'Geography', q: 'Name a country with a Mediterranean coastline.', a: [
+      ['Italy', 1], ['Spain', 1], ['France', 1], ['Greece', 1], ['Turkey', 2, ['türkiye']], ['Egypt', 2], ['Malta', 2], ['Cyprus', 2], ['Croatia', 2], ['Israel', 3], ['Morocco', 3], ['Tunisia', 3], ['Libya', 3], ['Algeria', 3], ['Lebanon', 3], ['Albania', 3], ['Slovenia', 3], ['Syria', 3], ['Monaco', 4], ['Montenegro', 4], ['Bosnia and Herzegovina', 4, ['bosnia']], ['Palestine', 4]] },
+    { s: 'Geography', q: 'Name a state or territory of Australia.', a: [
+      ['New South Wales', 1], ['Victoria', 1], ['Queensland', 1], ['Western Australia', 2], ['Tasmania', 2], ['South Australia', 2], ['Northern Territory', 3], ['Australian Capital Territory', 3, ['act']]] },
+    { s: 'Geography', q: 'Name a landlocked country in Europe.', a: [
+      ['Switzerland', 1], ['Austria', 1], ['Czechia', 2, ['czech republic']], ['Hungary', 2], ['Slovakia', 2], ['Luxembourg', 2], ['Serbia', 3], ['Belarus', 3], ['Liechtenstein', 3], ['Andorra', 3], ['San Marino', 3], ['Vatican City', 3, ['vatican', 'holy see']], ['Moldova', 4], ['North Macedonia', 4, ['macedonia']], ['Kosovo', 4], ['Armenia', 4], ['Azerbaijan', 4], ['Kazakhstan', 4]] },
+    { s: 'Geography', q: 'Name a country in Central America.', a: [
+      ['Panama', 1], ['Costa Rica', 1], ['Guatemala', 2], ['Honduras', 2], ['Nicaragua', 2], ['Belize', 3], ['El Salvador', 3]] },
+    { s: 'Geography', q: 'Name a country that borders China.', a: [
+      ['India', 1], ['Russia', 1], ['Mongolia', 2], ['Vietnam', 2], ['Nepal', 2], ['Pakistan', 2], ['North Korea', 2], ['Kazakhstan', 3], ['Afghanistan', 3], ['Myanmar', 3, ['burma']], ['Laos', 3], ['Bhutan', 3], ['Kyrgyzstan', 4], ['Tajikistan', 4]] },
+    { s: 'Geography', q: 'Name a country that borders Russia.', a: [
+      ['Ukraine', 1], ['Belarus', 1], ['China', 1], ['Finland', 2], ['Kazakhstan', 2], ['Poland', 2], ['Norway', 3], ['Estonia', 3], ['Latvia', 3], ['Lithuania', 3], ['Georgia', 3], ['Mongolia', 3], ['Azerbaijan', 4], ['North Korea', 4]] },
+    { s: 'Geography', q: 'Name a country that borders Poland.', a: [
+      ['Germany', 1], ['Ukraine', 1], ['Czechia', 2, ['czech republic']], ['Slovakia', 2], ['Lithuania', 2], ['Belarus', 3], ['Russia', 3]] },
+    { s: 'Geography', q: 'Name a country that borders Italy.', a: [
+      ['France', 1], ['Switzerland', 1], ['Austria', 2], ['Slovenia', 2], ['San Marino', 3], ['Vatican City', 3, ['vatican', 'holy see']]] },
+    { s: 'History', q: 'Name one of the 15 republics of the Soviet Union.', a: [
+      ['Russia', 1], ['Ukraine', 1], ['Belarus', 2, ['byelorussia', 'belorussia']], ['Kazakhstan', 2], ['Georgia', 2], ['Lithuania', 2], ['Latvia', 2], ['Estonia', 2], ['Armenia', 3], ['Azerbaijan', 3], ['Uzbekistan', 3], ['Moldova', 3, ['moldavia']], ['Turkmenistan', 4], ['Tajikistan', 4], ['Kyrgyzstan', 4, ['kirghizia']]] },
+    { s: 'History', q: 'Name a member of the Warsaw Pact.', a: [
+      ['Soviet Union', 1, ['ussr', 'russia']], ['East Germany', 1, ['gdr']], ['Poland', 1], ['Czechoslovakia', 2], ['Hungary', 2], ['Romania', 3], ['Bulgaria', 3], ['Albania', 4]] },
+    { s: 'History', q: 'Name one of the 12 founding members of NATO (1949).', a: [
+      ['United States', 1, ['usa', 'america']], ['United Kingdom', 1, ['uk', 'britain']], ['France', 1], ['Canada', 2], ['Italy', 2], ['Belgium', 2], ['Netherlands', 3], ['Norway', 3], ['Denmark', 3], ['Portugal', 3], ['Luxembourg', 4], ['Iceland', 4]] },
+    { s: 'History', q: 'Name someone who has been Chancellor of West Germany or Germany since 1945.', a: [
+      ['Angela Merkel', 1, ['merkel']], ['Helmut Kohl', 1, ['kohl']], ['Konrad Adenauer', 2, ['adenauer']], ['Willy Brandt', 2, ['brandt']], ['Olaf Scholz', 2, ['scholz']], ['Helmut Schmidt', 3, ['schmidt']], ['Gerhard Schröder', 3, ['schroder']], ['Friedrich Merz', 3, ['merz']], ['Ludwig Erhard', 4, ['erhard']], ['Kurt Georg Kiesinger', 4, ['kiesinger']]] },
+    { s: 'History', q: 'Name one of the five D-Day landing beaches.', a: [
+      ['Omaha', 1], ['Utah', 2], ['Gold', 3], ['Juno', 3], ['Sword', 3]] },
+    { s: 'History', q: 'Name a country that has tested a nuclear weapon.', a: [
+      ['United States', 1, ['usa', 'america']], ['Russia', 1, ['soviet union', 'ussr']], ['North Korea', 2], ['United Kingdom', 2, ['uk', 'britain']], ['France', 2], ['China', 2], ['India', 3], ['Pakistan', 3]] },
+    { s: 'History', q: 'Name one of the original 13 American colonies.', a: [
+      ['Virginia', 1], ['Massachusetts', 1], ['New York', 1], ['Pennsylvania', 2], ['Georgia', 2], ['New Jersey', 2], ['Connecticut', 3], ['Maryland', 3], ['North Carolina', 3], ['South Carolina', 3], ['Rhode Island', 3], ['Delaware', 4], ['New Hampshire', 4]] },
+    { s: 'History', q: 'Name a leader of the Soviet Union.', a: [
+      ['Stalin', 1], ['Lenin', 1], ['Gorbachev', 1], ['Khrushchev', 2], ['Brezhnev', 2], ['Andropov', 3], ['Chernenko', 4], ['Malenkov', 4]] },
+    { s: 'History', q: 'Name a country that was once part of Yugoslavia.', a: [
+      ['Serbia', 1], ['Croatia', 1], ['Slovenia', 2], ['Bosnia and Herzegovina', 2, ['bosnia']], ['Montenegro', 3], ['North Macedonia', 3, ['macedonia']], ['Kosovo', 4]] },
+    { s: 'History', q: 'Name one of the 11 US states that formed the Confederacy.', a: [
+      ['Texas', 1], ['Virginia', 1], ['Georgia', 2], ['Florida', 2], ['South Carolina', 2], ['Alabama', 2], ['Mississippi', 2], ['Louisiana', 3], ['Tennessee', 3], ['North Carolina', 3], ['Arkansas', 3]] },
+    { s: 'History', q: 'Name someone who has been President of the European Commission.', a: [
+      ['Ursula von der Leyen', 1, ['von der leyen']], ['Jean-Claude Juncker', 2, ['juncker']], ['José Manuel Barroso', 2, ['barroso']], ['Jacques Delors', 2, ['delors']], ['Romano Prodi', 3, ['prodi']], ['Jacques Santer', 3, ['santer']], ['Roy Jenkins', 3, ['jenkins']], ['Gaston Thorn', 4, ['thorn']], ['François-Xavier Ortoli', 4, ['ortoli']], ['Franco Malfatti', 4, ['malfatti']], ['Sicco Mansholt', 4, ['mansholt']], ['Jean Rey', 4], ['Walter Hallstein', 4, ['hallstein']]] },
+    { s: 'History', q: 'Name someone who has been Secretary-General of the United Nations.', a: [
+      ['António Guterres', 1, ['guterres']], ['Kofi Annan', 1, ['annan']], ['Ban Ki-moon', 2, ['ban']], ['Boutros Boutros-Ghali', 3, ['boutros-ghali', 'boutros']], ['Kurt Waldheim', 3, ['waldheim']], ['Dag Hammarskjöld', 3, ['hammarskjold']], ['U Thant', 3, ['thant']], ['Javier Pérez de Cuéllar', 4, ['perez de cuellar']], ['Trygve Lie', 4]] },
+    { s: 'History', q: 'Name an Irish winner of the Nobel Peace Prize.', a: [
+      ['John Hume', 1, ['hume']], ['David Trimble', 2, ['trimble']], ['Seán MacBride', 3, ['macbride']], ['Betty Williams', 3], ['Mairead Maguire', 4, ['maguire', 'mairead corrigan', 'corrigan']]] },
+    { s: 'History', q: 'Name one of the Seven Hills of Rome.', a: [
+      ['Palatine', 1], ['Capitoline', 2], ['Aventine', 2], ['Quirinal', 3], ['Viminal', 3], ['Esquiline', 3], ['Caelian', 4]] },
+    { s: 'History', q: 'Name one of the seven Anglo-Saxon kingdoms of England.', a: [
+      ['Wessex', 1], ['Mercia', 1], ['Northumbria', 2], ['Kent', 2], ['East Anglia', 3], ['Essex', 3], ['Sussex', 4]] },
+    { s: 'English', q: 'Name one of the seven main Harry Potter novels.', a: [
+      ['Philosopher\'s Stone', 1, ['sorcerer\'s stone']], ['Chamber of Secrets', 1], ['Prisoner of Azkaban', 2, ['azkaban']], ['Goblet of Fire', 2], ['Half-Blood Prince', 3], ['Order of the Phoenix', 3], ['Deathly Hallows', 3]] },
+    { s: 'English', q: 'Name one of the seven Chronicles of Narnia books.', a: [
+      ['The Lion, the Witch and the Wardrobe', 1, ['wardrobe', 'lion witch wardrobe']], ['Prince Caspian', 2], ['The Voyage of the Dawn Treader', 2, ['dawn treader']], ['The Silver Chair', 3], ['The Horse and His Boy', 3], ['The Magician\'s Nephew', 3], ['The Last Battle', 4]] },
+    { s: 'English', q: 'Name one of the nine members of the Fellowship of the Ring.', a: [
+      ['Frodo', 1], ['Gandalf', 1], ['Aragorn', 1], ['Legolas', 2], ['Gimli', 2], ['Samwise Gamgee', 2, ['sam', 'gamgee']], ['Merry', 3, ['meriadoc', 'brandybuck']], ['Pippin', 3, ['peregrin', 'took']], ['Boromir', 3]] },
+    { s: 'English', q: 'Name someone who has been Poet Laureate of the UK since 1900.', a: [
+      ['Ted Hughes', 1, ['hughes']], ['Carol Ann Duffy', 1, ['duffy']], ['John Betjeman', 2, ['betjeman']], ['Simon Armitage', 2, ['armitage']], ['Andrew Motion', 2, ['motion']], ['John Masefield', 3, ['masefield']], ['Cecil Day-Lewis', 3, ['day-lewis', 'day lewis']], ['Robert Bridges', 4, ['bridges']], ['Alfred Austin', 4, ['austin']]] },
+    { s: 'English', q: 'Name a major English Romantic poet.', a: [
+      ['William Wordsworth', 1, ['wordsworth']], ['John Keats', 1, ['keats']], ['Samuel Taylor Coleridge', 2, ['coleridge']], ['Percy Bysshe Shelley', 2, ['shelley']], ['Lord Byron', 2, ['byron']], ['William Blake', 3, ['blake']], ['Robert Southey', 4, ['southey']], ['John Clare', 4, ['clare']]] },
+    { s: 'English', q: 'Name a James Bond novel or story collection by Ian Fleming.', a: [
+      ['Casino Royale', 1], ['Goldfinger', 1], ['Dr. No', 2, ['dr no']], ['Thunderball', 2], ['From Russia with Love', 2], ['Live and Let Die', 2], ['Moonraker', 3], ['Diamonds Are Forever', 3], ['You Only Live Twice', 3], ['On Her Majesty\'s Secret Service', 3], ['The Man with the Golden Gun', 3], ['The Spy Who Loved Me', 4], ['For Your Eyes Only', 4], ['Octopussy and The Living Daylights', 4, ['octopussy']]] },
+    { s: 'English', q: 'Name a play by Oscar Wilde.', a: [
+      ['The Importance of Being Earnest', 1, ['earnest']], ['An Ideal Husband', 2], ['Lady Windermere\'s Fan', 2], ['A Woman of No Importance', 3], ['Salome', 3], ['Vera', 4], ['The Duchess of Padua', 4], ['A Florentine Tragedy', 4], ['La Sainte Courtisane', 4]] },
+    { s: 'English', q: 'Name a novel by F. Scott Fitzgerald.', a: [
+      ['The Great Gatsby', 1, ['gatsby']], ['Tender Is the Night', 2], ['This Side of Paradise', 2], ['The Beautiful and Damned', 3], ['The Last Tycoon', 3]] },
+    { s: 'English', q: 'Name a part of speech.', a: [
+      ['Noun', 1], ['Verb', 1], ['Adjective', 1], ['Adverb', 2], ['Pronoun', 2], ['Preposition', 2], ['Conjunction', 3], ['Interjection', 3], ['Determiner', 4], ['Article', 4]] },
+    { s: 'English', q: 'Name one of the Famous Five in Enid Blyton\'s books.', a: [
+      ['George', 1, ['georgina']], ['Timmy', 1], ['Julian', 2], ['Anne', 3], ['Dick', 3]] },
+    { s: 'English', q: 'Name one of the Seven Dwarfs in Disney\'s Snow White.', a: [
+      ['Grumpy', 1], ['Dopey', 1], ['Happy', 2], ['Sleepy', 2], ['Sneezy', 3], ['Doc', 3], ['Bashful', 4]] },
+    { s: 'English', q: 'Name one of Santa\'s nine famous reindeer.', a: [
+      ['Rudolph', 1], ['Prancer', 2], ['Dasher', 2], ['Dancer', 2], ['Vixen', 3], ['Comet', 3], ['Cupid', 3], ['Donner', 4, ['donder']], ['Blitzen', 4]] },
+    { s: 'English', q: 'Name a novel by George Eliot.', a: [
+      ['Middlemarch', 1], ['Silas Marner', 2], ['The Mill on the Floss', 2], ['Adam Bede', 2], ['Daniel Deronda', 3], ['Romola', 4], ['Felix Holt, the Radical', 4, ['felix holt']]] },
+    { s: 'English', q: 'Name a novel by Virginia Woolf.', a: [
+      ['Mrs Dalloway', 1], ['To the Lighthouse', 1], ['Orlando', 2], ['The Waves', 2], ['Jacob\'s Room', 3], ['The Years', 3], ['Between the Acts', 3], ['The Voyage Out', 4], ['Night and Day', 4], ['Flush', 4]] },
+    { s: 'English', q: 'Name a James Joyce book (novel, stories, play or poems).', a: [
+      ['Ulysses', 1], ['Dubliners', 1], ['A Portrait of the Artist as a Young Man', 2, ['portrait']], ['Finnegans Wake', 2], ['Stephen Hero', 3], ['Chamber Music', 3], ['Exiles', 3], ['Pomes Penyeach', 4], ['Giacomo Joyce', 4]] },
+    { s: 'PE', q: 'Name a position on a GAA team.', a: [
+      ['Goalkeeper', 1, ['goalie']], ['Full-back', 1], ['Full-forward', 1], ['Corner-back', 2], ['Corner-forward', 2], ['Midfielder', 2, ['midfield']], ['Centre-back', 3], ['Centre-forward', 3], ['Half-back', 3], ['Half-forward', 3], ['Wing-back', 4], ['Wing-forward', 4]] },
+    { s: 'PE', q: 'Name a position in rugby union.', a: [
+      ['Fly-half', 1, ['out-half', 'stand-off']], ['Prop', 1], ['Hooker', 2], ['Scrum-half', 2], ['Lock', 2, ['second row']], ['Winger', 2, ['wing']], ['Full-back', 2], ['Centre', 3], ['Flanker', 3, ['openside', 'blindside']], ['Number eight', 4, ['no 8']]] },
+    { s: 'PE', q: 'Name an event in the decathlon.', a: [
+      ['100 metres', 1, ['100m']], ['Long jump', 1], ['Shot put', 2], ['High jump', 2], ['Pole vault', 2], ['Javelin', 2], ['Discus', 3], ['400 metres', 3, ['400m']], ['1500 metres', 3, ['1500m']], ['110 metres hurdles', 4, ['110m hurdles']]] },
+    { s: 'PE', q: 'Name a colour on the Olympic flag.', a: [
+      ['Blue', 1], ['Red', 1], ['Yellow', 2], ['Green', 3], ['Black', 3], ['White', 4]] },
+    { s: 'PE', q: 'Name a colour of ball in snooker.', a: [
+      ['Red', 1], ['Black', 1], ['Yellow', 2], ['Green', 2], ['Blue', 2], ['Pink', 2], ['Brown', 3], ['White', 3]] },
+    { s: 'PE', q: 'Name an athletics field event at the Olympics.', a: [
+      ['High jump', 1], ['Long jump', 1], ['Javelin', 1], ['Shot put', 1], ['Discus', 2], ['Pole vault', 2], ['Triple jump', 2], ['Hammer throw', 3, ['hammer']]] },
+    { s: 'PE', q: 'Name a position in basketball.', a: [
+      ['Point guard', 1], ['Centre', 2], ['Shooting guard', 2], ['Small forward', 3], ['Power forward', 3]] },
+    { s: 'PE', q: 'Name an apparatus in artistic gymnastics.', a: [
+      ['Floor', 1], ['Vault', 1], ['Balance beam', 1], ['Rings', 2], ['Pommel horse', 2], ['Parallel bars', 2], ['Uneven bars', 3, ['asymmetric bars']], ['High bar', 4, ['horizontal bar']]] },
+    { s: 'PE', q: 'Name a sport at the Winter Olympics.', a: [
+      ['Alpine skiing', 1, ['skiing', 'downhill', 'slalom']], ['Ice hockey', 1], ['Figure skating', 1], ['Snowboarding', 1], ['Curling', 2], ['Bobsleigh', 2, ['bobsled']], ['Speed skating', 2], ['Ski jumping', 2], ['Luge', 2], ['Biathlon', 3], ['Cross-country skiing', 3, ['cross country']], ['Skeleton', 3], ['Freestyle skiing', 3], ['Nordic combined', 4], ['Short track', 4], ['Ski mountaineering', 4]] },
+    { s: 'PE', q: 'Name a city that has hosted the Winter Olympics.', a: [
+      ['Beijing', 1], ['Sochi', 1], ['Vancouver', 1], ['Salt Lake City', 2], ['Turin', 2, ['torino']], ['Calgary', 2], ['Sarajevo', 2], ['Milan', 2, ['milano']], ['Innsbruck', 3], ['Lillehammer', 3], ['Nagano', 3], ['Pyeongchang', 3], ['Sapporo', 3], ['Albertville', 3], ['Lake Placid', 3], ['Oslo', 3], ['Grenoble', 4], ['Chamonix', 4], ['St. Moritz', 4, ['st moritz', 'saint moritz']], ['Garmisch-Partenkirchen', 4, ['garmisch']], ['Cortina d\'Ampezzo', 4, ['cortina']], ['Squaw Valley', 4, ['olympic valley']]] },
+    { s: 'PE', q: 'Name a classification of bone by shape.', a: [
+      ['Long', 1], ['Flat', 1], ['Short', 2], ['Irregular', 3], ['Sesamoid', 4]] },
+    { s: 'PE', q: 'Name a golf term for a score on a hole.', a: [
+      ['Par', 1], ['Birdie', 1], ['Eagle', 1], ['Bogey', 2], ['Albatross', 3, ['double eagle']], ['Double bogey', 3], ['Hole in one', 3, ['ace']], ['Triple bogey', 4], ['Condor', 4]] }
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
@@ -1192,53 +1399,53 @@
     },
     '2026-12-11': {
       'Biology': [
-        'Name a bone in the human arm, hand, leg or foot.',
-        'Name a stage of the cell cycle or of mitosis.',
-        'Name one of the five kingdoms of living things.',
-        'Name a component of blood (including the types of white blood cell).',
-        'Name a region of the vertebral column.',
+        'Name a part of the human eye.',
+        'Name a part of a flower.',
+        'Name a part of a leaf.',
+        'Name a part of the human respiratory system.',
+        'Name a part of a neuron.',
       ],
       'Chemistry': [
-        'Name a lanthanide (lanthanum to lutetium).',
-        'Name an alkali metal (Group 1).',
-        'Name an alkaline earth metal (Group 2).',
-        'Name an element whose symbol doesn\'t start with the first letter of its English name.',
-        'Name an element that exists as diatomic molecules.',
+        'Name a precious metal.',
+        'Name a Group 15 element (the nitrogen group).',
+        'Name a Group 14 element (the carbon group).',
+        'Name a fraction obtained from crude oil.',
+        'Name an allotrope of carbon.',
       ],
       'Physics': [
-        'Name a moon of Mars, or one of Jupiter\'s four Galilean moons.',
-        'Name one of the 22 SI derived units with a special name.',
-        'Name a type of radioactive decay.',
-        'Name one of the five officially recognised dwarf planets.',
-        'Name one of the seven SI base units.',
+        'Name a phase of the Moon.',
+        'Name one of the six classic simple machines.',
+        'Name a gas law.',
+        'Name a unit of energy.',
+        'Name a change of state.',
       ],
       'Geography': [
-        'Name one of the five oceans.',
-        'Name a continent.',
-        'Name a county on the island of Ireland.',
-        'Name a Canadian province or territory.',
-        'Name a county in Ulster.',
+        'Name a landlocked country in Europe.',
+        'Name a country that borders Italy.',
+        'Name a country that borders Switzerland.',
+        'Name a state or territory of Australia.',
+        'Name one of the five main layers of the atmosphere.',
       ],
       'History': [
-        'Name a British monarch who reigned at any point since 1900.',
-        'Name someone who has been President of the United States.',
-        'Name a permanent member of the UN Security Council.',
-        'Name a Tudor monarch of England.',
-        'Name someone who has been Taoiseach.',
+        'Name one of the 11 US states that formed the Confederacy.',
+        'Name one of the seven Anglo-Saxon kingdoms of England.',
+        'Name one of the original 13 American colonies.',
+        'Name a country that was once part of Yugoslavia.',
+        'Name one of the five D-Day landing beaches.',
       ],
       'English': [
-        'Name a novel or Christmas book by Charles Dickens.',
-        'Name a character in Macbeth.',
-        'Name a novel by one of the Brontë sisters.',
-        'Name a play by Shakespeare.',
-        'Name a novel by Jane Austen.',
+        'Name one of the Famous Five in Enid Blyton\'s books.',
+        'Name a James Joyce book (novel, stories, play or poems).',
+        'Name a play by Oscar Wilde.',
+        'Name a part of speech.',
+        'Name a major English Romantic poet.',
       ],
       'Maths': [
-        'Name one of the five Platonic solids.',
-        'Name one of the six trigonometric functions.',
-        'Name a regular polygon with 12 or fewer sides.',
-        'Name a multiple of 7 between 50 and 100.',
-        'Name a Fibonacci number under 1000.',
+        'Name one of the standard sets of numbers.',
+        'Name a type of triangle.',
+        'Name a type of quadrilateral.',
+        'Name a part of a circle.',
+        'Name a letter of the Greek alphabet.',
       ],
       'Home Economics': [
         'Name a white fish.',
@@ -1248,11 +1455,11 @@
         'Name a trace element the body needs.',
       ],
       'PE': [
-        'Name a city that has hosted the Summer Olympics.',
-        'Name a team in the men\'s Six Nations rugby championship.',
-        'Name a type of synovial joint.',
-        'Name one of the 11 components of fitness.',
-        'Name a type of muscle contraction.',
+        'Name a position in basketball.',
+        'Name a colour of ball in snooker.',
+        'Name a colour on the Olympic flag.',
+        'Name a sport at the Winter Olympics.',
+        'Name a position in rugby union.',
       ],
       'Art': [
         'Name an Impressionist painter.',
@@ -1285,53 +1492,53 @@
     },
     '2026-12-12': {
       'Biology': [
-        'Name an endocrine gland in the human body.',
-        'Name one of the four chambers or four valves of the human heart.',
-        'Name a nitrogenous base found in DNA or RNA.',
-        'Name a hormone released by the pituitary gland.',
-        'Name one of the 11 organ systems of the human body.',
+        'Name one of the five types of blood vessel.',
+        'Name a part of the kidney or of the nephron inside it.',
+        'Name a plant hormone.',
+        'Name one of the eight main taxonomic ranks.',
+        'Name a part of the human male reproductive system.',
       ],
       'Chemistry': [
-        'Name a Group 16 element (the oxygen group).',
-        'Name one of the first ten alkanes.',
-        'Name a noble gas.',
-        'Name an element whose chemical symbol is a single letter.',
-        'Name a halogen.',
+        'Name an actinide (actinium to lawrencium).',
+        'Name a Group 13 element (the boron group).',
+        'Name an element named after a scientist or other famous person.',
+        'Name a metalloid.',
+        'Name one of the seven classic strong acids.',
       ],
       'Physics': [
-        'Name a flavour of quark.',
-        'Name a planet in our solar system.',
-        'Name a fundamental particle in the Standard Model.',
-        'Name an SI prefix (like kilo- or milli-).',
-        'Name a region of the electromagnetic spectrum.',
+        'Name a temperature scale.',
+        'Name a quantity in the SUVAT equations of motion.',
+        'Name a renewable energy source.',
+        'Name a form of energy.',
+        'Name an astronaut who has walked on the Moon.',
       ],
       'Geography': [
-        'Name a country in the EU.',
-        'Name a country that borders Germany.',
-        'Name the capital city of an EU country.',
-        'Name a country in South America.',
-        'Name a country in the G7.',
+        'Name a Nordic country.',
+        'Name a country that borders Austria.',
+        'Name a country that borders Poland.',
+        'Name a county in Munster.',
+        'Name a country with a Mediterranean coastline.',
       ],
       'History': [
-        'Name a signatory of the 1916 Proclamation.',
-        'Name one of the ten countries that joined the EU in 2004.',
-        'Name someone who has been President of Ireland.',
-        'Name one of the six wives of Henry VIII.',
-        'Name someone who signed the Anglo-Irish Treaty of 1921.',
+        'Name a country that has tested a nuclear weapon.',
+        'Name someone who has been Chancellor of West Germany or Germany since 1945.',
+        'Name one of the Seven Hills of Rome.',
+        'Name one of the 15 republics of the Soviet Union.',
+        'Name a leader of the Soviet Union.',
       ],
       'English': [
-        'Name a novel or novella by George Orwell.',
-        'Name a character in Romeo and Juliet.',
-        'Name a character in Hamlet.',
-        'Name a member of the Bennet family in Pride and Prejudice.',
-        'Name a character in Othello.',
+        'Name a James Bond novel or story collection by Ian Fleming.',
+        'Name someone who has been Poet Laureate of the UK since 1900.',
+        'Name a novel by Virginia Woolf.',
+        'Name one of the seven main Harry Potter novels.',
+        'Name a novel by F. Scott Fitzgerald.',
       ],
       'Maths': [
-        'Name a prime number under 100.',
-        'Name a factor of 360.',
-        'Name a square number between 1 and 200.',
-        'Name a power of 2 from 1 to 1024.',
-        'Name a triangular number under 100.',
+        'Name a centre of a triangle.',
+        'Name a type of angle, by its size.',
+        'Name a unit for measuring angles.',
+        'Name a statistic for the centre or spread of data.',
+        'Name one of the seven letters used in Roman numerals.',
       ],
       'Home Economics': [
         'Name one of the seven major minerals the body needs.',
@@ -1341,11 +1548,11 @@
         'Name a polysaccharide found in food or the body.',
       ],
       'PE': [
-        'Name a county that has won the All-Ireland Senior Football Championship.',
-        'Name a country that has won the men\'s FIFA World Cup.',
-        'Name a movement that can happen at a joint.',
-        'Name a muscle in the quadriceps or hamstring group.',
-        'Name a sport (or discipline) at the Paris 2024 Olympics.',
+        'Name a golf term for a score on a hole.',
+        'Name an athletics field event at the Olympics.',
+        'Name an apparatus in artistic gymnastics.',
+        'Name an event in the decathlon.',
+        'Name a position on a GAA team.',
       ],
       'Art': [
         'Name a Post-Impressionist painter.',
