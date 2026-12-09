@@ -298,3 +298,33 @@ body.test-open .bear-launch { display: none; }
   .bear-poke { animation: bear-poke-fade 2.6s linear both; }
   @keyframes bear-poke-fade { 0%, 90% { opacity: 1; } 100% { opacity: 0; } }
 }
+
+/* Checklists and charts under Bear's reply (bear-chat.js extrasHtml). One hue: the accent on its own light track. */
+.bear-extra { align-self: stretch; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-lg, 14px); padding: 0.75rem 0.85rem; font-size: 0.9rem; color: var(--ink-2); }
+.bear-extra-title { margin: 0 0 0.5rem; font-weight: 600; color: var(--ink); }
+.bear-extra-note { margin: 0; color: var(--muted); }
+.bear-list label { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.3rem 0; cursor: pointer; line-height: 1.4; }
+.bear-list input { flex: none; width: 1.05rem; height: 1.05rem; margin: 0.1rem 0 0; accent-color: var(--accent); }
+.bear-list input:checked + span { text-decoration: line-through; color: var(--muted); }
+.bear-meters { display: grid; gap: 0.45rem; }
+.bear-meters.is-long { max-height: 17rem; overflow-y: auto; padding-right: 0.3rem; }
+.bear-meter { display: grid; grid-template-columns: minmax(0, 9rem) 1fr auto; gap: 0.6rem; align-items: center; }
+.bear-meter-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bear-meter-track { height: 8px; border-radius: 4px; background: var(--accent-xlight); overflow: hidden; }
+.bear-meter-track span { display: block; height: 100%; border-radius: 0 4px 4px 0; background: var(--accent); }
+.bear-meter-figure { min-width: 6.2em; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.82rem; }
+@media (max-width: 380px) { .bear-meter { grid-template-columns: 1fr auto; } .bear-meter-track { grid-column: 1 / -1; grid-row: 2; } }
+.bear-plot { position: relative; }
+.bear-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bear-plot .grid { stroke: var(--line); stroke-width: 1; }
+.bear-plot .tick { fill: var(--muted); font-size: 9px; }
+.bear-plot .end { fill: var(--ink); font-size: 10px; font-weight: 600; }
+.bear-plot .line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.bear-plot .dot { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
+.bear-plot .hit { fill: transparent; cursor: default; outline: none; }
+.bear-plot .hit:focus-visible { stroke: var(--ink); stroke-width: 1.5; }
+.bear-tip { position: absolute; transform: translate(-50%, calc(-100% - 6px)); margin: 0; padding: 0.3rem 0.5rem; border-radius: 8px; background: var(--ink); color: var(--panel); font-size: 0.78rem; white-space: nowrap; pointer-events: none; }
+.bear-extra-table { margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); }
+.bear-extra-table summary { cursor: pointer; }
+.bear-extra-table table { width: 100%; margin-top: 0.4rem; border-collapse: collapse; }
+.bear-extra-table th, .bear-extra-table td { text-align: left; padding: 0.2rem 0.3rem; border-bottom: 1px solid var(--line); }

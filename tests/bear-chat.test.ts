@@ -1,7 +1,7 @@
 // Bear chat logic (supabase/functions/bear-chat/bear.ts): tools against the real kb.sql on PGlite, the loop with a fake model.
 //     deno test -A tests/bear-chat.test.ts
 import { PGlite } from "npm:@electric-sql/pglite";
-import { type Block, LOST, MAX_STEPS, dropRefused, irishToday, type Msg, planCram, planText, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
+import { type Block, LOST, MAX_STEPS, dropRefused, irishToday, type Msg, planCram, planText, readExtra, progressText, REFUSED, type Row, runChat, runTool } from "../supabase/functions/bear-chat/bear.ts";
 
 const assert = (ok: unknown, msg: string) => { if (!ok) throw new Error(msg); };
 const assertEquals = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)}\n!==\n${JSON.stringify(b)}`);
@@ -153,4 +153,21 @@ Deno.test("a cram plan fits the time: the most valuable points across everything
   assert(/Left out entirely[^]*c1-s2/.test(text), text);
   assert(planCram(map, ["c2"], 120).includes("All of it fits"), "plenty of time: no cram");
   assert(planCram(map, ["nope"], 60).startsWith("None of those ids"), "unknown ids");
+});
+
+Deno.test("checklists and charts are checked, capped, and drawn by the app", async () => {
+  assertEquals(readExtra("show_checklist", { title: "  Tonight\n", items: ["Read notes", " ", "Flashcards", 7] }),
+    { type: "checklist", title: "Tonight", items: ["Read notes", "Flashcards", "7"] });
+  let threw = false;
+  try { readExtra("show_checklist", { title: "x", items: ["only one"] }); } catch { threw = true; }
+  assert(threw, "a one-item checklist is refused");
+  threw = false;
+  try { readExtra("show_chart", { chart: "pie" }); } catch { threw = true; }
+  assert(threw, "only the app's three charts");
+  assertEquals(readExtra("search", { keywords: "x" }), null);
+  const shown: unknown[] = [];
+  const ctx = { subject: "biology", rpc: () => Promise.resolve([]), progress: () => Promise.resolve(""), show: (e: unknown) => shown.length < 3 && Boolean(shown.push(e)) };
+  for (let i = 0; i < 4; i++) await runTool("show_chart", { chart: "week" }, ctx);
+  assertEquals(shown.length, 3);
+  assert((await runTool("show_chart", { chart: "week" }, ctx)).startsWith("Not shown"), "the 4th is refused to Bear");
 });

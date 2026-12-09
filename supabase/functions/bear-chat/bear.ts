@@ -125,6 +125,34 @@ export const TOOLS = [
     input_schema: { type: "object", properties: {}, additionalProperties: false },
   },
   {
+    name: "show_checklist",
+    description: "Show a checklist the student can tick off in the chat: steps they'll actually do, in order (a revision " +
+      "routine, how to answer a question type, what to bring to an exam). Not for facts or explanations. The steps go " +
+      "here instead of in your reply; one line of reply to introduce it is enough.",
+    input_schema: {
+      type: "object",
+      properties: {
+        title: { type: "string", description: "Short, e.g. 'Tonight: enzymes'." },
+        items: { type: "array", items: { type: "string" }, minItems: 2, maxItems: 10, description: "One action each, under 140 characters." },
+      },
+      required: ["title", "items"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "show_chart",
+    description: "Show one of the app's charts in the chat, drawn from the student's own saved data (never numbers you " +
+      "write): 'scores' = their test results in this subject over time; 'week' = this week's plan, minutes done against " +
+      "planned per subject; 'chapters' = how far they are through each chapter of this subject. Use it when they ask how " +
+      "they're doing or how their week is going. Call get_progress too if you'll talk about the numbers.",
+    input_schema: {
+      type: "object",
+      properties: { chart: { type: "string", enum: ["scores", "week", "chapters"] } },
+      required: ["chart"],
+      additionalProperties: false,
+    },
+  },
+  {
     name: "plan_cram",
     description: "Fit chapters or subsections into the time a student actually has (a test tomorrow, one free hour): the " +
       "parts worth the most marks first, time kept back for recall and exam questions, and what to drop. Use it whenever " +
@@ -140,6 +168,25 @@ export const TOOLS = [
     },
   },
 ];
+
+// What the chat window draws under Bear's reply: a checklist he wrote, or a chart the browser draws from the student's
+// own data (bear-chat.js), so the numbers are never the model's. readExtra checks the tool input; the simulator reuses it.
+export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" };
+export const MAX_EXTRAS = 3; // per reply
+export function readExtra(name: string, input: Record<string, unknown>): Extra | null {
+  const text = (v: unknown, max: number) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+  if (name === "show_checklist") {
+    const items = (Array.isArray(input.items) ? input.items : []).map((i) => text(i, 140)).filter(Boolean).slice(0, 10);
+    if (items.length < 2) throw new Error("a checklist needs at least two items");
+    return { type: "checklist", title: text(input.title, 80) || "Checklist", items };
+  }
+  if (name === "show_chart") {
+    const chart = String(input.chart);
+    if (chart !== "scores" && chart !== "week" && chart !== "chapters") throw new Error("chart must be scores, week or chapters");
+    return { type: "chart", chart };
+  }
+  return null;
+}
 
 // A cram plan, in code so the time adds up: the points worth the most marks (lowest "needed from", Crunch) across
 // everything asked for, until the time runs out, with about a third kept for recall and exam questions (LEARNING.md 5
@@ -203,7 +250,7 @@ export function formatRows(rows: Row[], skip = 0): string {
 export async function runTool(
   name: string,
   input: Record<string, unknown>,
-  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void; map?: CourseMap },
+  ctx: { subject: string; rpc: Rpc; progress: () => Promise<string>; support?: () => void; map?: CourseMap; show?: (e: Extra) => boolean },
 ): Promise<string> {
   const kinds = Array.isArray(input.kinds) ? input.kinds.filter((k) => KINDS.includes(k as string)) : [];
   if (name === "search") {
@@ -218,6 +265,13 @@ export async function runTool(
     return formatRows(await ctx.rpc("kb_section", { ref, subj: ctx.subject, kinds: kinds.length ? kinds : ["note"], skip, old_course: false }), skip);
   }
   if (name === "get_progress") return await ctx.progress();
+  const extra = readExtra(name, input);
+  if (extra) {
+    if (ctx.show && !ctx.show(extra)) return `Not shown: ${MAX_EXTRAS} per reply at most.`;
+    return extra.type === "checklist"
+      ? "The checklist is showing in the chat with tick boxes. Don't write its steps again; a line to introduce it is enough."
+      : "The chart is showing in the chat. Don't read all its numbers out; say what stands out, if anything.";
+  }
   if (name === "plan_cram") {
     const ids = Array.isArray(input.ids) ? input.ids.map(String).filter((id) => /^[\w.-]{1,120}$/.test(id)).slice(0, 40) : [];
     const minutes = Math.round(Number(input.minutes));

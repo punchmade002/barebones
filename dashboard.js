@@ -223,8 +223,7 @@ const planMark = (plan, id) => window.BarebonesPlan.markOf(plan, id);
 // A session opens its subject on the right section; ?session= starts the in-session bar there (renderSessionBar).
 function planHref(s) {
   const want = s.kind === "learn" ? "notes" : sectionsFor(s.subject).includes("exam") ? "exam" : "tests";
-  const sim = new URLSearchParams(location.search).get("bear") === "sim" ? "&bear=sim" : "";
-  return `app/${s.subject}/?session=${encodeURIComponent(s.id)}${sim}${sectionsFor(s.subject).includes(want) ? `#${want}` : ""}`;
+  return `app/${s.subject}/?session=${encodeURIComponent(s.id)}${sectionsFor(s.subject).includes(want) ? `#${want}` : ""}`;
 }
 
 function planBlockHtml(user) {

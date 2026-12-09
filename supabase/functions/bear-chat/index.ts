@@ -1,4 +1,5 @@
-// Bear chat endpoint (BEAR.md step 2): POST { subject, messages: [{ role, content }] } → { reply, support, usage }.
+// Bear chat endpoint (BEAR.md step 2): POST { subject, messages: [{ role, content }] } → { reply, support, extras, usage }.
+// extras: checklists and charts to draw under the reply (Extra in bear.ts).
 // support: true means Bear asked for the support card (bear-chat.js shows the fixed, checked one).
 // Admins only until tokens and limits exist (step 6): the caller's session must pass public.is_admin()
 // (supabase/feedback.sql). The browser keeps the conversation and sends it each time; nothing is stored.
@@ -9,7 +10,7 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/bear-chat/index.ts
 // BEAR_DEV=1 skips the sign-in and admin checks, and only for requests addressed to localhost.
 
-import { type CourseMap, MODEL, type Msg, dropRefused, progressText, runChat, runTool, TOOLS } from "./bear.ts";
+import { type CourseMap, dropRefused, type Extra, MAX_EXTRAS, MODEL, type Msg, progressText, runChat, runTool, TOOLS } from "./bear.ts";
 
 const MAX_MESSAGES = 20; // older turns are dropped
 const MAX_MESSAGE_CHARS = 4000; // a student message
@@ -141,14 +142,16 @@ async function handle(req: Request): Promise<Response> {
       return progressText(rows[0]?.data || null, map.map, subject);
     };
     let support = false;
+    const extras: Extra[] = [];
     const rpc = (fn: string, args: Record<string, unknown>) => rest(`rpc/${fn}`, serviceKey(), serviceKey(), args);
     const result = await runChat(
       messages,
       (msgs, last) => callModel(SYSTEM_PROMPT, map.prompt, msgs, last),
-      (name, args) => runTool(name, args, { subject, rpc, progress, map: map.map, support: () => support = true }),
+      (name, args) => runTool(name, args, { subject, rpc, progress, map: map.map, support: () => support = true,
+        show: (e) => extras.length < MAX_EXTRAS && Boolean(extras.push(e)) }),
     );
     console.log("bear-chat", subject, `steps=${result.steps}`, JSON.stringify(result.usage)); // real cost per message (BEAR.md open question)
-    return reply(200, { reply: result.reply, support, usage: result.usage });
+    return reply(200, { reply: result.reply, support, extras, usage: result.usage });
   } catch (error) {
     console.error("bear-chat", subject, error);
     return reply(502, { error: "bear_failed" });

@@ -6,12 +6,17 @@
   // BarebonesBear.setAccess(isAdmin) once it knows. The browser keeps the chat (sessionStorage) and sends it each time.
   // Local testing on the Claude subscription: run scripts/bear-sim/server.ts and open a subject page with ?bear=sim.
 
-  const SUBJECTS = { biology: "Biology" }; // subjects whose knowledge map is loaded (scripts/kb_import.py)
+  const KB_SUBJECTS = { biology: "Biology" }; // subjects whose knowledge map is loaded (scripts/kb_import.py)
   const SIM_URL = "http://127.0.0.1:8788";
   const MAX_CHARS = 4000; // as the function
   const MAX_SENT = 20;
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
-  const simMode = local && new URLSearchParams(location.search).get("bear") === "sim";
+  // ?bear=sim turns the simulator on for the rest of this tab (links inside the app drop the query); ?bear=live turns
+  // it off again.
+  const bearParam = new URLSearchParams(location.search).get("bear");
+  if (local && bearParam === "sim") sessionStorage.setItem("bb_bear_sim", "1");
+  if (bearParam === "live") sessionStorage.removeItem("bb_bear_sim");
+  const simMode = local && sessionStorage.getItem("bb_bear_sim") === "1";
   const subject = document.body.dataset.subject || "";
   const storeKey = `bb_bear_chat_${subject}`;
 
@@ -82,7 +87,7 @@
   }
 
   function setAccess(admin) {
-    const allowed = (Boolean(admin) || simMode) && Boolean(SUBJECTS[subject]);
+    const allowed = (Boolean(admin) || simMode) && Boolean(KB_SUBJECTS[subject]);
     if (allowed && !launcher) mount();
     if (!allowed && launcher) unmount();
   }
@@ -95,7 +100,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=6"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=9"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -127,7 +132,7 @@
       <header class="bear-head">
         <div class="bear-title">
           <h2>Bear</h2>
-          <p>${esc(SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
+          <p>${esc(KB_SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
         </div>
         <button type="button" class="bear-icon-btn bear-full-btn" data-act="full"></button>
         <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
@@ -137,7 +142,7 @@
       <p class="sr-only" aria-live="polite" data-bear-say></p>
       <form class="bear-bar">
         <label class="sr-only" for="bearInput">Message Bear</label>
-        <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="Ask about ${esc(SUBJECTS[subject])}…"></textarea>
+        <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="Ask about ${esc(KB_SUBJECTS[subject])}…"></textarea>
         <button type="submit" class="bear-send" aria-label="Send">${svg("send")}</button>
       </form>`;
     document.body.appendChild(panel);
@@ -159,6 +164,29 @@
       const starter = e.target.closest("[data-starter]");
       if (starter) { send(starter.dataset.starter); els.input.focus(); }
     });
+    // A ticked checklist step is kept with the chat; no re-render, so focus stays on the box.
+    panel.addEventListener("change", (e) => {
+      const [at, k, i] = (e.target.dataset.tick || "").split(".").map(Number);
+      const list = items[at]?.extras?.[k];
+      if (!list || !Number.isInteger(i)) return;
+      const done = new Set(list.done || []);
+      e.target.checked ? done.add(i) : done.delete(i);
+      list.done = [...done].sort((a, b) => a - b);
+      save();
+    });
+    // Score chart: the hovered or focused point's value, date and test (also in the table under it).
+    const tip = (e, show) => {
+      const hit = e.target.closest?.("[data-tip]");
+      if (!hit) return;
+      const box = hit.closest(".bear-plot").querySelector(".bear-tip");
+      box.hidden = !show;
+      if (!show) return;
+      box.textContent = hit.dataset.tip;
+      const plot = hit.closest(".bear-plot").getBoundingClientRect(), r = hit.getBoundingClientRect();
+      box.style.left = `${Math.min(Math.max(r.left + r.width / 2 - plot.left, 40), plot.width - 40)}px`;
+      box.style.top = `${r.top - plot.top}px`;
+    };
+    for (const [type, show] of [["pointerover", true], ["focusin", true], ["pointerout", false], ["focusout", false]]) panel.addEventListener(type, (e) => tip(e, show));
     panel.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.stopPropagation(); close(); } }); // app.js would close the screen underneath
     els.form.addEventListener("submit", (e) => { e.preventDefault(); send(els.input.value); });
     els.input.addEventListener("keydown", (e) => {
@@ -246,14 +274,80 @@
       <p>You don't have to be in a crisis to use these. A parent, teacher or school counsellor can help too.</p><ul>${rows}</ul></aside>`;
   }
 
+  // ── Checklists and charts (show_checklist / show_chart, Extra in bear.ts) ──
+  // A checklist is Bear's text with tick boxes the student keeps; a chart is drawn here from the student's own saved
+  // data each time the chat renders, so its numbers are never the model's.
+  const okExtra = (e) => e?.type === "checklist" ? typeof e.title === "string" && Array.isArray(e.items) && e.items.every((i) => typeof i === "string")
+    : e?.type === "chart" && ["scores", "week", "chapters"].includes(e.chart);
+  const extrasHtml = (m, at) => (m.extras || []).filter(okExtra).map((e, k) => (e.type === "checklist" ? checklistHtml(e, at, k) : chartHtml(e.chart))).join("");
+
+  function checklistHtml(e, at, k) {
+    const done = new Set(e.done || []);
+    return `<div class="bear-extra bear-list"><p class="bear-extra-title">${esc(e.title)}</p>${e.items.map((t, i) =>
+      `<label><input type="checkbox" data-tick="${at}.${k}.${i}"${done.has(i) ? " checked" : ""}><span>${esc(t)}</span></label>`).join("")}</div>`;
+  }
+
+  // A meter list: one row per name, its bar against its own whole, and the figure in words.
+  const meters = (title, rows, note = "") => `<div class="bear-extra bear-chart"><p class="bear-extra-title">${esc(title)}</p>${note}
+    <div class="bear-meters${rows.length > 8 ? " is-long" : ""}">${rows.map((r) => `<div class="bear-meter">
+      <span class="bear-meter-name">${esc(r.name)}</span>
+      <span class="bear-meter-track"><span style="width:${Math.round(Math.min(1, r.total ? r.value / r.total : 0) * 100)}%"></span></span>
+      <span class="bear-meter-figure">${esc(r.figure)}</span></div>`).join("")}</div></div>`;
+  const emptyChart = (title, text) => `<div class="bear-extra bear-chart"><p class="bear-extra-title">${esc(title)}</p><p class="bear-extra-note">${esc(text)}</p></div>`;
+
+  function chartHtml(kind) {
+    const user = window.getCurrentUser?.();
+    const course = typeof SUBJECTS !== "undefined" ? SUBJECTS.find((x) => x.id === subject) : null; // app.js
+    const name = KB_SUBJECTS[subject];
+    if (kind === "week") {
+      const plan = user?.studyPlan, P = window.BarebonesPlan;
+      if (!plan?.sessions?.length || !P) return emptyChart("This week", "No study plan yet. Ask me to set one up.");
+      const by = {};
+      for (const s of plan.sessions) {
+        const r = by[s.subject] ||= { name: s.subjectTitle, value: 0, total: 0 };
+        r.total += s.minutes;
+        if (P.markOf(plan, s.id).done) r.value += s.minutes;
+      }
+      return meters("This week: minutes done", Object.values(by).map((r) => ({ ...r, figure: `${r.value} of ${r.total} min` })));
+    }
+    if (kind === "chapters") {
+      if (!course || typeof subjectStats !== "function") return emptyChart(`${name} chapters`, "Chapter progress isn't available on this page.");
+      const st = subjectStats(course, user);
+      return meters(`${name}: ${st.pct}% of the cards learned`, st.chStats.filter((c) => c.total).map((c) => ({
+        name: c.ch.title.replace(/^\d+\.\s*/, ""), value: c.earned, total: c.total, figure: `${c.earned}/${c.total}` })));
+    }
+    // scores: their test results in this subject, oldest first (a line needs two)
+    const tests = (user?.testHistory || []).filter((t) => t.subjectId === subject && Number.isFinite(t.percent))
+      .sort((a, b) => a.at - b.at).slice(-10);
+    const title = `${name} test scores`;
+    if (!tests.length) return emptyChart(title, `No ${name} tests yet. Try one from Tests.`);
+    if (tests.length === 1) return emptyChart(title, `One test so far: ${tests[0].percent}%. Another one and I can show the trend.`);
+    const day = (t) => new Date(t.at).toLocaleDateString("en-IE", { day: "numeric", month: "short" });
+    const W = 300, H = 120, L = 28, R = 34, T = 10, B = 20;
+    const x = (i) => L + (i * (W - L - R)) / (tests.length - 1), y = (v) => T + ((100 - v) * (H - T - B)) / 100;
+    const last = tests.at(-1);
+    return `<div class="bear-extra bear-chart"><p class="bear-extra-title">${esc(title)}</p>
+      <div class="bear-plot"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${title}: ${tests.map((t) => `${t.percent}%`).join(", ")}`)}">
+        ${[0, 50, 100].map((v) => `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text class="tick" x="${L - 6}" y="${y(v) + 3}" text-anchor="end">${v}</text>`).join("")}
+        <polyline class="line" points="${tests.map((t, i) => `${x(i)},${y(t.percent)}`).join(" ")}"/>
+        ${tests.map((t, i) => `<circle class="dot" cx="${x(i)}" cy="${y(t.percent)}" r="4"/>
+          <circle class="hit" cx="${x(i)}" cy="${y(t.percent)}" r="12" tabindex="0" data-tip="${esc(`${t.percent}% · ${day(t)}${t.label ? ` · ${t.label}` : ""}`)}"/>`).join("")}
+        <text class="end" x="${x(tests.length - 1) + 8}" y="${y(last.percent) + 4}">${last.percent}%</text>
+        <text class="tick" x="${L}" y="${H - 4}">${esc(day(tests[0]))}</text>
+        <text class="tick" x="${W - R}" y="${H - 4}" text-anchor="end">${esc(day(last))}</text>
+      </svg><p class="bear-tip" hidden></p></div>
+      <details class="bear-extra-table"><summary>As a table</summary><table><thead><tr><th>Date</th><th>Test</th><th>Score</th></tr></thead><tbody>
+        ${tests.map((t) => `<tr><td>${esc(day(t))}</td><td>${esc(t.label || "Test")}</td><td>${t.percent}%</td></tr>`).join("")}</tbody></table></details></div>`;
+  }
+
   function render(pending = false, error = "") {
     if (!panel) return;
-    const html = items.map((m) => {
+    const html = items.map((m, at) => {
       if (m.role === "card") return supportCard();
       if (m.role === "user") return `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`;
-      return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${m.support ? supportCard() : ""}`;
+      return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
     }).join("");
-    const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
+    const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
       <div class="bear-starters">${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
@@ -311,7 +405,8 @@
       if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status });
       if (mine === gen) {
         // A card already shown for this message (keyword check) isn't repeated.
-        items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card" });
+        items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card",
+          extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra).slice(0, 3) });
         save();
       }
     } catch (e) {
@@ -319,6 +414,8 @@
         : e.status === 403 ? "Bear is only open to admins for now."
         : e.name === "TimeoutError" ? "Bear took too long to answer."
         : simMode && !e.status ? "The local simulator isn't running (scripts/bear-sim/server.ts)."
+        // On this machine the live function usually isn't deployed: say how to test instead.
+        : local && !simMode ? "Bear isn't deployed yet. To try him here, add ?bear=sim to the address."
         : "Bear couldn't answer just now.";
     }
     busy = false;

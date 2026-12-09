@@ -45,7 +45,7 @@
           location.hash === '#reset-password';
         var isLocalMathsPreview = (location.hostname === 'localhost' || location.hostname === '127.0.0.1') &&
           (['maths', 'onboarding', 'planner', 'test', 'tour'].indexOf(new URLSearchParams(location.search).get('preview')) !== -1 ||
-            new URLSearchParams(location.search).get('bear') === 'sim'); // the Bear simulator's test student
+            new URLSearchParams(location.search).get('bear') === 'sim' || sessionStorage.getItem('bb_bear_sim') === '1'); // the Bear simulator's test student
         var hasAuthSession = localStorage.getItem('bb_has_auth_session') === '1';
         // /app/<subject>/ pages are public previews, so they never bounce to the landing page
         var isSubjectPage = location.pathname.indexOf('/app/') === 0;
@@ -649,9 +649,9 @@
     <script defer src="./subject-index.js?v=8"></script>
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
-    <script defer src="./dashboard.js?v=22"></script>
+    <script defer src="./dashboard.js?v=23"></script>
     <!-- Bear chat (BEAR.md step 2): admins only; app.js calls BarebonesBear.setAccess -->
-    <script defer src="./bear-chat.js?v=5"></script>
+    <script defer src="./bear-chat.js?v=8"></script>
     <script defer src="./app.js?v=186"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>

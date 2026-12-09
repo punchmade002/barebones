@@ -60,7 +60,7 @@ async function handle(req: Request) {
   try {
     const t = await simTurn({ subject, text: asPrompt(kept), progress, log: (line) => console.log(line) });
     console.log(`  ${subject}: ${((Date.now() - started) / 1000).toFixed(1)} s${t.support ? ", support card" : ""}`);
-    return reply(200, { reply: t.reply, support: t.support });
+    return reply(200, { reply: t.reply, support: t.support, extras: t.extras });
   } catch (error) {
     console.error("bear-sim", (error as Error).message);
     return reply(502, { error: "bear_failed" });
