@@ -21,7 +21,7 @@
   const WHEN = { morning: "Morning", afternoon: "After school", evening: "Evening", night: "Late evening", any: "" };
   const SHORT_LABEL = { commute: "On the bus", lunch: "At lunch", frees: "In a free class", before: "Before school", waiting: "While you wait" };
   const DEFAULT_CHAPTER_MINUTES = 90; // subjects with no Crunch study times yet
-  const DAY_MS = 864e5;
+  const DAY_MS = 864e5; // daysBetween only: it rounds, so a 23- or 25-hour day still counts as one
 
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const parse = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
@@ -98,7 +98,12 @@
    */
   function buildWeek({ intake, subjects, crunch, done = [], previous = null, today = new Date() }) {
     const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-    const dates = Array.from({ length: 7 }, (_, i) => new Date(start.getTime() + i * DAY_MS));
+    // Calendar days, not 24-hour steps: the day the clocks go back is 25 hours long.
+    const dates = Array.from({ length: 7 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
+    const startIso = iso(start);
+    // A rebuild mid-week (the planner answers changed) keeps only what is already behind the student: what the old
+    // week still had ahead isn't learned, and its end-of-week cursor and balance don't apply yet.
+    const finished = Boolean(previous && previous.to < startIso);
     const outline = intake.outline || {};
     const targets = (outline.bySubject || []).filter((s) => s.minutes > 0);
     const byId = Object.fromEntries(subjects.map((s) => [s.id, s]));
@@ -114,14 +119,17 @@
       for (const m of blocksOf(intake.days?.[day] || 0)) blocks.push({ date: iso(date), day, minutes: m, kind: "learn", when });
     }
 
-    // Subjects by how far behind their weekly minutes they are.
+    // Subjects by how far behind their weekly minutes they are, counting what last week owed them, so a subject that
+    // lost out on a short week comes first next week instead of losing out every week.
+    const owedBefore = finished ? previous.owed || {} : {};
+    const want = Object.fromEntries(targets.map((s) => [s.id, s.minutes + (owedBefore[s.id] || 0)]));
     const given = Object.fromEntries(targets.map((s) => [s.id, 0]));
     let lastDate = "", lastSubject = "";
     for (const b of blocks) {
       if (b.date !== lastDate) lastSubject = "";
       const pick = targets
         .filter((s) => byId[s.id] && (s.id !== lastSubject || targets.length === 1))
-        .sort((x, y) => (y.minutes - given[y.id]) - (x.minutes - given[x.id]))[0];
+        .sort((x, y) => (want[y.id] - given[y.id]) - (want[x.id] - given[x.id]))[0];
       if (!pick) continue;
       b.subject = pick.id;
       given[pick.id] += b.minutes;
@@ -130,8 +138,10 @@
     }
 
     // Topics: carry on from last week's cursor, then down the marks-first queue.
-    const carry = previous?.carry || {};
-    const history = [...(previous?.history || [])];
+    const carry = finished ? previous.carry || {} : {};
+    const ahead = new Set((previous?.sessions || []).filter((x) => x.date >= startIso && x.kind === "learn")
+      .flatMap((x) => (x.chapters || []).map((c) => `${x.subject}:${c}`)));
+    const history = (previous?.history || []).filter((h) => h.date < startIso && !ahead.has(`${h.subject}:${h.chapter}`));
     const queues = {};
     for (const s of targets) {
       const subject = byId[s.id];
@@ -150,19 +160,19 @@
       for (const h of history) if (h.subject === subject && !seen[h.chapter]) seen[h.chapter] = h.date;
       return seen;
     };
-    // Due for spacing on a date: first learned 6-8 or 20-22 days before. Each comes back once per window.
-    const reviewed = new Set();
+    // Due for spacing on a date: first learned 6-8 or 20-22 days before. Each comes back once per window; the windows
+    // cross week ends, so the reviews already planned are kept on the plan (only those already behind the student).
+    const reviewedLog = (previous?.reviewed || []).filter((r) => r.date < startIso);
+    const reviewed = new Set(reviewedLog.map((r) => r.key));
     function dueReview(subject, date) {
       for (const [chapter, first] of Object.entries(firstLearned(subject))) {
         const gap = daysBetween(first, date);
         const key = `${subject}:${chapter}:${gap > 14 ? 3 : 1}`;
-        if (((gap >= 6 && gap <= 8) || (gap >= 20 && gap <= 22)) && !reviewed.has(key)) {
-          reviewed.add(key);
-          return chapter;
-        }
+        if (((gap >= 6 && gap <= 8) || (gap >= 20 && gap <= 22)) && !reviewed.has(key)) return { chapter, key };
       }
       return null;
     }
+    const useReview = (due, date) => { reviewed.add(due.key); reviewedLog.push({ key: due.key, date }); return due.chapter; };
     const titleOf = (subjectId, chapterId) => byId[subjectId]?.chapters?.find((c) => c.id === chapterId)?.title || chapterId;
 
     const sessions = [];
@@ -192,7 +202,10 @@
       }
       const q = queues[subject.id] || [];
       const item = q[0];
-      const review = dueReview(subject.id, b.date);
+      const due = dueReview(subject.id, b.date);
+      // A review is only spent where it happens: a review block, or the warm-up of a lesson long enough to have one
+      // (learnSteps) on a different chapter. Otherwise a later block takes it.
+      const review = due && (!item || (b.minutes >= 30 && due.chapter !== item.id)) ? useReview(due, b.date) : null;
       const warmup = review ? titleOf(subject.id, review) : lastTopic[subject.id] || null;
       if (!item) {
         // Nothing left to learn for the goal: the block goes on review and exam questions.
@@ -230,6 +243,12 @@
     for (const [id, q] of Object.entries(queues)) if (q[0] && q[0].minutes > 0 && sessions.some((s) => s.subject === id && s.chapters?.includes(q[0].id))) nextCarry[id] = { chapter: q[0].id, left: q[0].minutes };
     const totals = {};
     for (const s of sessions) totals[s.subject] = (totals[s.subject] || 0) + s.minutes;
+    // What each subject is still owed, capped at two weeks' worth so a long gap can't swamp the next week.
+    const owed = {};
+    for (const s of targets) {
+      const left = Math.min(want[s.id] - (given[s.id] || 0), s.minutes * 2);
+      if (left > 0) owed[s.id] = left;
+    }
 
     return {
       version: 1,
@@ -240,7 +259,9 @@
       onTheGo,
       totals,
       carry: nextCarry,
+      owed,
       history: history.slice(-200), // first-learned dates, for spacing; capped so study_states stays small
+      reviewed: reviewedLog.slice(-200),
     };
   }
 

@@ -1,5 +1,6 @@
 // Bear's weekly plan builder (plan-week.js).
 //     node --test tests/plan-week.test.cjs
+process.env.TZ = "Europe/Dublin"; // Irish students; the October clock change is one of the cases below
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -121,4 +122,65 @@ test("skipped chapters, left-out subjects and done chapters stay out", () => {
   assert.ok(!plan.sessions.some((s) => s.chapters?.includes("b3")));
   assert.ok(!plan.sessions.some((s) => s.chapters?.includes("m1")));
   assert.deepEqual([...queueFor(subjects[0], intake({ skipped: { biology: ["*"] } }), crunch, [])], []);
+});
+
+test("the week has seven different days across the October clock change", () => {
+  const every = { mon: 60, tue: 60, wed: 60, thu: 60, fri: 60, sat: 60, sun: 60 };
+  for (const day of [23, 24, 25]) { // Fri, Sat, Sun 25 Oct 2026 (the clocks go back that Sunday)
+    const plan = buildWeek({ intake: intake({ days: every, studyPeriods: { has: false, slots: [] } }), subjects, crunch, today: new Date(2026, 9, day) });
+    const dates = [...new Set(plan.sessions.map((s) => s.date))];
+    assert.equal(dates.length, 7, `week from ${day} Oct: ${dates}`);
+    assert.equal(plan.to, `2026-10-${day + 6}`);
+    for (const d of dates) assert.equal(plan.sessions.filter((s) => s.date === d).reduce((t, s) => t + s.minutes, 0), 60, d);
+  }
+});
+
+test("a subject that loses out on a short week comes first the next week", () => {
+  const four = ["a", "b", "c", "d"].map((id) => ({ id, title: id.toUpperCase(), level: "higher", exam: true, chapters: [{ id: `${id}1`, title: `${id} one` }] }));
+  const short = intake({ days: { mon: 90 }, studyPeriods: { has: false, slots: [] },
+    outline: { bySubject: four.map((s) => ({ id: s.id, title: s.title, minutes: 25 })) } });
+  let plan = null;
+  const seen = new Set();
+  for (let w = 0; w < 3; w++) {
+    plan = buildWeek({ intake: short, subjects: four, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) });
+    Object.keys(plan.totals).forEach((id) => seen.add(id));
+  }
+  assert.deepEqual([...seen].sort(), ["a", "b", "c", "d"], "every subject gets time within two weeks");
+});
+
+test("a spaced review isn't repeated across the week end, or spent where it can't happen", () => {
+  const sunMon = intake({ days: { mon: 45, sun: 45 }, studyPeriods: { has: false, slots: [] },
+    outline: { bySubject: [{ id: "maths", title: "Maths", minutes: 90 }] } });
+  let plan = null;
+  const reviews = [];
+  for (let w = 0; w < 4; w++) {
+    plan = buildWeek({ intake: sunMon, subjects, crunch: {}, previous: plan, today: new Date(2026, 11, 7 + 7 * w) });
+    for (const s of plan.sessions) if (s.review) reviews.push(`${s.review}@${s.date}`);
+  }
+  const once = reviews.map((r) => r.split("@")[0]);
+  assert.ok(once.filter((c) => c === "m1").length <= 2, `m1 comes back at most twice (1 and 3 weeks): ${reviews}`);
+  assert.ok(once.includes("m1"), `m1 is reviewed: ${reviews}`);
+
+  // 25-minute blocks have no warm-up, so a review can't ride on a lesson: it waits for a block that can hold it.
+  const tiny = intake({ days: { mon: 25, wed: 25, sat: 25 }, studyPeriods: { has: false, slots: [] } });
+  const w1 = buildWeek({ intake: tiny, subjects, crunch, today: MONDAY });
+  const w2 = buildWeek({ intake: tiny, subjects, crunch, previous: w1, today: new Date(2026, 11, 14) });
+  for (const s of w2.sessions.filter((x) => x.review)) {
+    assert.ok(s.kind === "review" || /Warm-up: close the notes/.test(s.steps[0].text), `${s.date} ${s.title}: review ${s.review} isn't in its steps`);
+  }
+});
+
+test("changing the planner mid-week doesn't skip the chapters the old week still had ahead", () => {
+  const plain = [{ id: "biology", title: "Biology", level: "higher", exam: true,
+    chapters: ["c0", "c1", "c2", "c3", "c4", "c5"].map((id) => ({ id, title: id.toUpperCase() })) }];
+  const bioOnly = intake({ days: { mon: 90, wed: 90, sat: 90 }, studyPeriods: { has: false, slots: [] },
+    outline: { bySubject: [{ id: "biology", title: "Biology", minutes: 270 }] } });
+  const week = buildWeek({ intake: bioOnly, subjects: plain, crunch: {}, today: MONDAY });
+  const learnedMonday = week.sessions.filter((s) => s.date === "2026-12-07").flatMap((s) => s.chapters);
+  const ahead = week.sessions.filter((s) => s.date > "2026-12-07").flatMap((s) => s.chapters);
+  const again = buildWeek({ intake: { ...bioOnly, completedAt: "later" }, subjects: plain, crunch: {}, previous: week, today: new Date(2026, 11, 8) });
+  const planned = new Set(again.sessions.flatMap((s) => s.chapters));
+  for (const c of ahead.filter((c) => !learnedMonday.includes(c))) assert.ok(planned.has(c), `${c} is still planned after the rebuild`);
+  assert.ok(!again.sessions.some((s) => s.kind === "learn" && learnedMonday.includes(s.chapters[0]) && !ahead.includes(s.chapters[0])),
+    "Monday's finished chapter isn't taught again");
 });
