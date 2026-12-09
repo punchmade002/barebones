@@ -465,7 +465,148 @@
         outline: shape(a), // what write_plan starts from
         completedAt: new Date().toISOString(),
       };
-      close(result);
+      showPromise(result);
+    }
+
+    // The Promise screen (mascot/bear/promise-mockup.html): hold to promise, Bear's eyes widen, then he claps
+    // and asks "Will we start now?". startNow tells app.js to open the first subject straight away.
+    function showPromise(result) {
+      const p = result.outline;
+      const frame = root.querySelector(".ob-frame");
+      const time = TIMES.find((t) => t.id === a.bestTime);
+      const daysOn = DAYS.filter(([d]) => a.days[d] > 0);
+      const sessions = daysOn.length + (a.studyPeriods.has ? a.studyPeriods.perWeek : 0);
+      const first = p.bySubject[0];
+      const line = p.warnings.length
+        ? "I can work with this, but I'd be lying if I said it was enough."
+        : `${list(daysOn.map(([, l]) => l))}${time && time.id !== "any" ? `, ${time.label.toLowerCase()}` : ""}${a.studyPeriods.has ? ", plus your study periods" : ""}. I plan every session.`;
+      const HEART = '<svg viewBox="0 0 7 6" shape-rendering="crispEdges"><path fill="#fa4c06" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h7v2h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/></svg>';
+      const STAR = '<svg viewBox="0 0 5 5" shape-rendering="crispEdges"><path fill="#ffb04a" d="M2 0h1v5h-1zM0 2h5v1h-5z"/><path fill="#fff" d="M2 2h1v1h-1z"/></svg>';
+
+      frame.style.display = "none"; // .ob-frame sets display, so the hidden attribute wouldn't stick
+      const view = document.createElement("div");
+      view.className = "pr-screen";
+      view.setAttribute("aria-labelledby", "prTitle");
+      view.innerHTML = `
+        <div class="pr-flash"></div>
+        <p class="pr-kicker">Your week with Bear</p>
+        <div class="pr-stage">
+          <div class="pr-glow"></div>
+          ${[[-112, -62, 0.12], [104, -78, 0.24], [-96, 24, 0.36], [118, 8, 0.48], [-58, -118, 0.6], [64, -124, 0.68], [-130, -14, 0.78], [132, -36, 0.86]]
+            .map(([x, y, t], i) => `<i class="pr-star" style="--x:${x}px;--y:${y}px;--t:${t};--d:${i * 130}ms">${STAR}</i>`).join("")}
+          <div class="pr-bear"></div>
+          <div class="pr-hearts"></div>
+        </div>
+        <h2 class="pr-title" id="prTitle">Promise<span>?</span></h2>
+        <p class="pr-line">${esc(line)}</p>
+        <section class="pr-week" aria-label="Your study week">
+          <div class="pr-days">${DAYS.map(([d, l]) => `<div class="pr-day"><b>${l[0]}</b><div class="pr-slot ${a.days[d] ? "on" : ""}" ${a.days[d] ? `aria-label="${l} ${hours(a.days[d])}"` : ""}>${a.days[d] ? `<span>${hours(a.days[d])}</span>` : ""}</div></div>`).join("")}</div>
+          <div class="pr-total"><span>${plural(sessions, "session")} a week${a.studyPeriods.has ? `, ${a.studyPeriods.perWeek} in school` : ""}</span><strong>${hours(p.deepMinutes)}</strong></div>
+        </section>
+        <div class="pr-actions">
+          <div class="pr-hold-wrap">
+            <button type="button" class="pr-hold" aria-describedby="prHint"><span>Hold to promise</span></button>
+            <div class="pr-ring"></div>
+          </div>
+          <span id="prHint" hidden>Press and hold for about two seconds</span>
+          <button type="button" class="pr-text" data-pr-change>Change the times</button>
+        </div>`;
+      root.appendChild(view);
+
+      let promiseBear = null;
+      const bearEl = view.querySelector(".pr-bear");
+      if (window.BearMascot) { promiseBear = new window.BearMascot(bearEl, { scale: 5 }); promiseBear.still("plead", 0); }
+      const hold = view.querySelector(".pr-hold");
+      const label = hold.querySelector("span");
+      window.setTimeout(() => hold.focus({ preventScroll: true }), 300);
+
+      // Press and hold: the longer it's held the more hopeful he gets; letting go drains it.
+      const HOLD_MS = 1800;
+      let level = 0, start = 0, raf = 0, holding = false, eyes = -1, promised = false;
+      const setFill = (v) => {
+        view.style.setProperty("--fill", v);
+        const e = v >= 0.7 ? 2 : v >= 0.34 ? 1 : 0;
+        if (e === eyes) return;
+        eyes = e;
+        promiseBear?.still("plead", e);
+        label.textContent = ["Hold to promise", "Keep holding", "Almost"][e];
+      };
+      const tick = (now) => {
+        const dt = now - start;
+        start = now;
+        level = Math.min(1, Math.max(0, level + (holding ? dt / HOLD_MS : -dt / 450)));
+        setFill(level);
+        if (level >= 1) return celebrate();
+        if (holding || level > 0) raf = requestAnimationFrame(tick);
+      };
+      const down = (e) => {
+        if (promised || (e.type === "keydown" && (e.repeat || (e.key !== " " && e.key !== "Enter")))) return;
+        e.preventDefault();
+        holding = true;
+        view.classList.add("is-holding");
+        cancelAnimationFrame(raf);
+        start = performance.now();
+        raf = requestAnimationFrame(tick);
+      };
+      const up = () => {
+        if (!holding) return;
+        holding = false;
+        view.classList.remove("is-holding");
+        cancelAnimationFrame(raf);
+        start = performance.now();
+        raf = requestAnimationFrame(tick);
+      };
+      hold.addEventListener("pointerdown", down);
+      hold.addEventListener("keydown", down);
+      ["pointerup", "pointerleave", "pointercancel", "keyup", "blur"].forEach((t) => hold.addEventListener(t, up));
+      hold.addEventListener("contextmenu", (e) => e.preventDefault());
+
+      // The button pops, he cheers, then asks whether to start straight away.
+      function celebrate() {
+        promised = true;
+        holding = false;
+        view.classList.remove("is-holding");
+        view.classList.add("is-pop");
+        navigator.vibrate?.([12, 40, 70]);
+        view.querySelector(".pr-hearts").innerHTML = [-46, -22, 0, 24, 48, -8]
+          .map((x, i) => `<i class="pr-heart" style="--x:${x}px;--d:${300 + i * 110}ms">${HEART}</i>`).join("");
+        window.setTimeout(() => {
+          view.classList.add("is-done");
+          view.style.setProperty("--fill", 0);
+          promiseBear?.play("clap");
+          view.querySelector(".pr-kicker").textContent = "Locked in";
+          view.querySelector(".pr-title").innerHTML = "Deal<span>.</span>";
+          view.querySelector(".pr-line").textContent = "I'll have every session ready. You just turn up.";
+          view.querySelector(".pr-week").outerHTML = `<section class="pr-start" aria-labelledby="prStart">
+            <h3 id="prStart">Will we start now?</h3>
+            ${first ? `<p>First up: <b>${esc(first.title)}</b>, where you've the most to gain.</p>` : ""}
+          </section>`;
+          view.querySelector(".pr-actions").innerHTML = `
+            <button type="button" class="pr-hold pr-go" data-pr-start><span>Start now</span>${icon("arrowRight")}</button>
+            <button type="button" class="pr-text" data-pr-later>Later</button>`;
+          view.querySelector("[data-pr-start]").focus({ preventScroll: true });
+        }, 300);
+        window.setTimeout(() => view.classList.remove("is-pop"), 950);
+      }
+
+      view.addEventListener("click", (event) => {
+        const t = event.target.closest("button");
+        if (!t) return;
+        event.stopPropagation();
+        if (t.dataset.prChange != null) {
+          cancelAnimationFrame(raf);
+          promiseBear?.destroy();
+          view.remove();
+          frame.style.display = "";
+          stepIndex = STEPS.findIndex((st) => st.id === "days");
+          direction = -1;
+          return render();
+        }
+        if (t.dataset.prStart != null || t.dataset.prLater != null) {
+          promiseBear?.destroy();
+          close({ ...result, promisedAt: new Date().toISOString(), startNow: t.dataset.prStart != null, firstSubject: first?.id || "" });
+        }
+      });
     }
 
     function close(result) {

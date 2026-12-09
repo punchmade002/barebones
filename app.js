@@ -1687,7 +1687,10 @@ function showOnboarding(user, { editing = false } = {}) {
       // The preview profile is throwaway; saving it would surface as a legacy account.
       if (!isLocalOnboardingPreview) persist();
       renderAll();
-      if (!editing && BEAR_LIVE) return showPlanner(current, () => startSubjectTour(current, result.startSubject));
+      // "Start now" on the Promise screen opens their first planned subject; "Later" leaves them on the home screen.
+      if (!editing && BEAR_LIVE) {
+        return showPlanner(current, (plan) => plan?.startNow && startSubjectTour(current, plan.firstSubject || result.startSubject));
+      }
       if (!editing && result.startSubject) return startSubjectTour(current, result.startSubject);
       if (!editing) window.setTimeout(() => triggerLoginAnimation(welcomeName(current)), 420);
     },
