@@ -179,7 +179,10 @@ function renderPapersArchive(failed = false) {
 
   // A pick redraws the archive and its search with the menu still open, focus back on the option
   const menu = body.querySelector(".papers-filter-wrap");
-  menu.addEventListener("toggle", () => { papersState.filterOpen = menu.open; });
+  menu.addEventListener("toggle", () => {
+    papersState.filterOpen = menu.open;
+    if (!menu.open) menu.classList.remove("is-settled"); // so it expands again next time it opens
+  });
   body.querySelectorAll("[data-filter]").forEach((button) => {
     button.addEventListener("click", () => {
       const { filter, value } = button.dataset;
@@ -210,7 +213,7 @@ function filterMenuHtml(levels) {
     .map((l) => option("level", l, l === "all" ? "All levels" : LEVEL_NAMES[l] || l)).join("");
   const kindOptions = SEARCH_KINDS.map(([k, label]) => option("kind", k, label)).join("");
   return `
-    <details class="papers-filter-wrap"${papersState.filterOpen ? " open" : ""}>
+    <details class="papers-filter-wrap${papersState.filterOpen ? " is-settled" : ""}"${papersState.filterOpen ? " open" : ""}>
       <summary class="papers-filter-button">${FUNNEL_ICON}<span>Filter</span>${on ? `<span class="papers-filter-badge" aria-label="${on} on">${on}</span>` : ""}</summary>
       <div class="papers-filter-menu">
         <p class="papers-filter-title" id="papersLevelTitle">Level</p>
