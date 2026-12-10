@@ -26,7 +26,7 @@ const PAPER_TOOLS = {
   text: { size: 0.022, colors: ["#1A1916", "#DC2626", "#2563EB"] },
 };
 
-const papersState = { subjectId: "", level: "all", query: "" };
+const papersState = { subjectId: "", level: "all", query: "", kind: "all" };
 const viewer = {
   paper: null,
   doc: null,
@@ -98,7 +98,7 @@ function oldCourseTag() {
 
 function openExamPapers(subjectId) {
   if (!hasExamPapers(subjectId)) return;
-  if (papersState.subjectId !== subjectId) Object.assign(papersState, { level: "all", query: "" });
+  if (papersState.subjectId !== subjectId) Object.assign(papersState, { level: "all", query: "", kind: "all" });
   papersState.subjectId = subjectId;
   renderPapersArchive();
   if (!paperList(subjectId)) {
@@ -168,6 +168,11 @@ function renderPapersArchive(failed = false) {
       <div class="papers-filters" role="group" aria-label="Level">${filters}</div>
       <input class="papers-search" type="search" placeholder="Search every paper for a word…"
         aria-label="Search the papers" value="${escapeHtml(papersState.query)}" />
+      <div class="papers-filters papers-kinds" role="group" aria-label="Search in">
+        ${SEARCH_KINDS.map(([kind, label]) => `
+          <button class="papers-filter${papersState.kind === kind ? " is-active" : ""}" type="button"
+            data-kind="${kind}" aria-pressed="${papersState.kind === kind}">${label}</button>`).join("")}
+      </div>
       <span class="papers-count">${shown.filter((p) => p.kind === "papers").length} papers · ${years.length} years</span>
     </div>
     <div class="papers-results" aria-live="polite"></div>
@@ -178,6 +183,17 @@ function renderPapersArchive(failed = false) {
     papersState.query = event.target.value;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => renderPaperSearch(shown), 250);
+  });
+  // Only the results redraw, so the search box keeps its focus and text
+  body.querySelectorAll("[data-kind]").forEach((button) => {
+    button.addEventListener("click", () => {
+      papersState.kind = button.dataset.kind;
+      body.querySelectorAll("[data-kind]").forEach((b) => {
+        b.classList.toggle("is-active", b === button);
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      renderPaperSearch(shown);
+    });
   });
   renderPaperSearch(shown);
 
@@ -216,6 +232,8 @@ function loadPaperText(subjectId) {
 }
 
 const SEARCH_SHOWN = 200;
+// What a search looks through: every file, only the papers, or only the marking schemes (papers.js "kind")
+const SEARCH_KINDS = [["all", "Everything"], ["papers", "Exam papers"], ["scheme", "Marking schemes"]];
 const ROMAN = /^(?:i{1,3}|iv|vi{0,3}|ix|x)$/i;
 const PART_MAX = 1500; // past this a "part" is really a passage or a scheme page with no labels
 
@@ -308,10 +326,11 @@ async function renderPaperSearch(papers) {
   // The student kept typing or changed subject while the text loaded
   if (subjectId !== papersState.subjectId || query !== papersState.query.trim()) return;
 
-  const { hits, re } = findInPapers(papers, texts, query);
+  const kind = papersState.kind;
+  const { hits, re } = findInPapers(papers.filter((p) => kind === "all" || p.kind === kind), texts, query);
   const inPapers = new Set(hits.map((hit) => hit.paper)).size;
   if (!hits.length) {
-    results.innerHTML = `<p class="papers-status">“${escapeHtml(query)}” isn’t in any of these papers.</p>`;
+    results.innerHTML = `<p class="papers-status">“${escapeHtml(query)}” isn’t in any of these ${kind === "scheme" ? "marking schemes" : "papers"}.</p>`;
     return;
   }
   let lastPaper = null;

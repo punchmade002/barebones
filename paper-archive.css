@@ -941,6 +941,9 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
 .papers-search::placeholder { color: var(--muted); }
 .papers-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
 
+/* Where to search only matters once there's a search */
+#papersBody:not(.is-searching) .papers-kinds { display: none; }
+
 /* While a search is showing, the year-by-year archive steps aside */
 #papersBody.is-searching .papers-browse { display: none; }
 
