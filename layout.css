@@ -41,6 +41,14 @@
 
 /* A subject page scrolls as one page, heading and all; only Back (in the top bar) stays put */
 body[data-subject] .subject-area { overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
+/* The scroll box clips shadows at its edge, so it gets a gutter of room (for Back's shadow), pulled out by the
+   same amount so the page doesn't move */
+body[data-subject] .subject-area {
+  --gutter: 12px;
+  width: calc(min(1180px, 100%) + 2 * var(--gutter));
+  margin: calc(-1 * var(--gutter)) max(calc(-1 * var(--gutter)), calc((100% - 1180px) / 2 - var(--gutter))) 0;
+  padding: var(--gutter) var(--gutter) 0;
+}
 body[data-subject] .subject-area > :is(.dashboard, .section-panel, .guide-inline, #subjectWorkbench) { flex: none; min-height: auto; overflow: visible; }
 
 /* ── Subject header ─────────────────────────── */
@@ -48,7 +56,7 @@ body[data-subject] .subject-area > :is(.dashboard, .section-panel, .guide-inline
    Inside a section it goes to the tiles, on the tiles to your subjects. */
 .subject-back {
   position: sticky;
-  top: 0;
+  top: 0; /* sticky counts from inside the scroll box's padding (the gutter), so its shadow stays in view */
   z-index: 5;
   flex: none;
   align-self: flex-start;
