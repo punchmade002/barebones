@@ -8169,22 +8169,25 @@ body { height: 100vh; height: 100dvh; }
   .tour, .tour *, .tour-hole { animation: none !important; transition: none !important; }
 }
 
-/* ── Treehouse daily game: pixel button beside the logo ── */
-/* Styled like the game's own buttons (daily.html): orange, ink outline, bevel, Jersey 10, notched corners. */
+/* ── Treehouse daily game: pixel button in the top bar, between the timer and the calculator ── */
+/* Styled like the game's own buttons (daily.html): orange, ink outline, bevel, Jersey 10, notched corners.
+   A fixed width, so the timer (positioned separately, .timer-widget) knows how far left to sit. */
+:root { --tree-w: 132px; --back-w: 96px; }
+/* The slot left of the calculator holds Treehouse, or Back (layout.css) inside a subject; the timer sits left of it */
+body { --bar-slot: var(--tree-w); }
+body[data-subject] { --bar-slot: var(--back-w); }
 .treehouse-link {
-  position: fixed;
-  /* Centred on the wordmark letters (1rem down, 32px tall, 5:1) and 18px to its right */
-  top: calc(1rem + 13.6px - 23px); /* the letters sit 2.4px above the PNG centre */
-  left: calc(1.1rem + 160px + 18px);
-  z-index: 20;
-  height: 46px;
+  flex: none;
+  width: var(--tree-w);
+  height: 46px; /* the timer and calculator buttons' height */
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 0 16px 4px 7px;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 10px 4px 6px;
   background: var(--accent);
   color: #fff6d6;
-  font: 400 27px/1 'Jersey 10', 'Courier New', monospace;
+  font: 400 24px/1 'Jersey 10', 'Courier New', monospace;
   letter-spacing: 0.02em;
   white-space: nowrap;
   text-decoration: none;
@@ -8197,8 +8200,8 @@ body { height: 100vh; height: 100dvh; }
 .treehouse-link:focus-visible { outline: 3px dashed #2a1712; outline-offset: 3px; }
 .treehouse-badge {
   position: relative;
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   display: grid;
   place-items: center;
   margin-bottom: -4px;
@@ -8206,7 +8209,7 @@ body { height: 100vh; height: 100dvh; }
   background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
   box-shadow: inset 0 0 0 2px #2a1712;
 }
-.treehouse-badge svg { display: block; width: 24px; height: 24px; margin-top: 4px; }
+.treehouse-badge svg { display: block; width: 22px; height: 22px; margin-top: 4px; }
 .treehouse-link .treehouse-tick { width: 21px; height: 14px; }
 /* Yellow pixel until today's tree is climbed */
 .treehouse-dot {
@@ -8225,31 +8228,23 @@ body { height: 100vh; height: 100dvh; }
 .treehouse-played { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .treehouse-link:not(.is-done) .treehouse-played { display: none; }
 body.auth-open .treehouse-link { display: none; }
-/* Phones: the bar also holds the timer, so the button keeps just its pixel badge */
+/* Never inside a subject: the game lives on the dashboard */
+body[data-subject] #treehouseLink { display: none; }
+body .timer-widget { right: calc(1.25rem + 46px + 0.6rem + 46px + 0.6rem + var(--bar-slot) + 0.6rem); }
+/* Phones: the bar is tight, so the button keeps just its pixel badge, at the 38px button height */
 @media (max-width: 640px) {
-  /* the wordmark is 22px tall here (1.05rem down), 110px wide */
-  .treehouse-link { top: calc(1.05rem + 9.4px - 19px); left: calc(1rem + 110px + 12px); height: 38px; padding: 0 6px 3px; gap: 8px; }
+  :root { --tree-w: 38px; --back-w: 80px; }
+  .treehouse-link { height: 38px; padding: 0 0 3px; }
   .treehouse-badge { width: 28px; height: 28px; margin-bottom: -3px; }
   .treehouse-badge svg { width: 20px; height: 20px; margin-top: 3px; }
   .treehouse-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  /* a running timer stretches left across this spot */
+  body .timer-widget { right: calc(1rem + 38px + 0.5rem + 38px + 0.5rem + var(--bar-slot) + 0.5rem); }
+  /* a running timer stretches left towards the logo: the button steps aside to give it the room */
   body:has(#timerActive:not(.hidden)) .treehouse-link { display: none; }
-}
-@media (max-width: 380px) {
-  .treehouse-link { top: calc(1.05rem + 7.7px - 19px); left: calc(1rem + 90px + 12px); } /* 18px-tall wordmark */
+  body:has(#timerActive:not(.hidden)) { --back-w: 38px; } /* Back keeps just its arrow (layout.css) */
+  body:not([data-subject]):has(#timerActive:not(.hidden)) .timer-widget { right: calc(1rem + 38px + 0.5rem + 38px + 0.5rem); }
 }
 @media (prefers-reduced-motion: reduce) { .treehouse-link { transition: none; } }
-/* The dashboard has its own copy opposite "Hi, name": one line of that heading tall, right edge over "Chapter progress" */
-body:has(#dashboard:not(.hidden)) #treehouseLink { display: none; }
-/* Never inside a subject: the game lives on the dashboard */
-body[data-subject] #treehouseLink { display: none; }
-.treehouse-link.dash-treehouse { position: static; height: clamp(2rem, 4.2vw, 3rem); }
-.dash-treehouse .treehouse-label { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
-@media (max-width: 640px) {
-  .treehouse-link.dash-treehouse { gap: 6px; padding: 0 9px 3px 4px; font-size: 21px; }
-  .dash-treehouse .treehouse-badge { width: 24px; height: 24px; margin-bottom: -3px; }
-  .dash-treehouse .treehouse-badge svg { width: 18px; height: 18px; margin-top: 3px; }
-}
 
 /* "Play today's Treehouse" in the sign-in card, for visitors without an account */
 .auth-treehouse {

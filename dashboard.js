@@ -199,7 +199,6 @@ function renderDashboard() {
     <header class="dash-head">
       <h1>Hi, ${escapeHtml(user.displayName || user.username)}</h1>
       ${loginStreakHtml(user)}
-      ${treehouseButtonHtml()}
       <p>${percent}% of your course learned · ${plural(tests, "test")} passed</p>
     </header>
     <section class="dash-subjects" aria-labelledby="dashSubjectsTitle">
@@ -224,12 +223,6 @@ function loginStreakHtml(user) {
 function replayStreakBear() {
   const user = getCurrentUser();
   window.BarebonesStreakBear.show(user.loginStreak, window.BarebonesStreak.current(user.loginStreak, window.BarebonesUsage.localDay(Date.now())));
-}
-
-// Today's Treehouse, opposite the greeting. Always there: every subject can be climbed once a day.
-function treehouseButtonHtml() {
-  const badge = document.querySelector("#treehouseLink .treehouse-badge")?.outerHTML || "";
-  return `<a class="treehouse-link dash-treehouse" href="daily.html" title="Today's Treehouse: the daily game">${badge}<span class="treehouse-label">Play Treehouse</span></a>`;
 }
 
 // The Study time card: every subject on the dashboard, one subject on its own page

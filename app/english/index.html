@@ -27,11 +27,11 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=159" />
+    <link rel="stylesheet" href="./styles.css?v=161" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=23" />
-    <link rel="stylesheet" href="./layout.css?v=48" />
+    <link rel="stylesheet" href="./layout.css?v=51" />
     <link rel="stylesheet" href="./tilt.css?v=5" />
     <script>
       (function () {
@@ -69,9 +69,9 @@
     <a class="brand-mark" href="app.html" aria-label="Your subjects">
       <img src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
     </a>
-    <a class="treehouse-link" id="treehouseLink" href="daily.html" title="Today's Treehouse: the daily game"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label">Play Treehouse</span><svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
-    <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done){var l=document.getElementById('treehouseLink');l.classList.add('is-done');l.title='Today\'s Treehouse is done. A new tree at midnight.'}}catch(e){}</script>
     <div class="profile-avatar-wrap">
+      <a class="treehouse-link" id="treehouseLink" href="daily.html" title="Today's Treehouse: the daily game"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label">Treehouse</span><svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
+      <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done){var l=document.getElementById('treehouseLink');l.classList.add('is-done');l.title='Today\'s Treehouse is done. A new tree at midnight.'}}catch(e){}</script>
       <a class="calc-link" href="leaving-cert-points-calculator/" aria-label="CAO points calculator" title="Points calculator">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.6 13.4h.01M12 13.4h.01M15.4 13.4h.01M8.6 17h.01M12 17h.01M15.4 17h.01" stroke-width="2.6"/></svg>
       </a>
@@ -345,9 +345,9 @@
           </div>
         </section>
         <section class="subject-area" id="subjectArea">
-          <a class="subject-back" href="app.html"><span aria-hidden="true">←</span> <span class="subject-back-label">Subjects</span></a>
+          <a class="subject-back" href="app.html"><span aria-hidden="true">←</span> Back</a>
           <header class="subject-head">
-            <h1><a class="subject-head-back" href="app.html"><span class="sr-only">Leaving Cert </span>English</a></h1>
+            <h1><span class="sr-only">Leaving Cert </span>English</h1>
             <p id="subjectSectionTitle" class="subject-section-title"></p>
           </header>
           <div id="dashboard" class="dashboard hidden"></div>
@@ -643,8 +643,8 @@
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./login-streak.js?v=1"></script>
     <script defer src="./streak-bear.js?v=3"></script>
-    <script defer src="./dashboard.js?v=27"></script>
-    <script defer src="./app.js?v=194"></script>
+    <script defer src="./dashboard.js?v=28"></script>
+    <script defer src="./app.js?v=196"></script>
     <script defer src="./paper-archive.js?v=36"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>

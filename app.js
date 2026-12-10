@@ -2385,6 +2385,7 @@ function enterSection() {
   if (isAacSection(subjectSection)) openAacGuide(PAGE_SUBJECT, subjectSection);
   if (subjectSection && subjectSection !== "crunch") openSubjectData(PAGE_SUBJECT);
   renderAll();
+  els.subjectArea.scrollTop = 0;
   els.subjectArea.querySelectorAll(".section-panel, .workbench, .guide-inline").forEach((el) => { el.scrollTop = 0; });
 }
 
@@ -2432,9 +2433,8 @@ function renderSubjectPage() {
   document.getElementById("examBreakdownModal").classList.toggle("hidden", subjectSection !== "guide" && !isAacSection(subjectSection));
   area.dataset.section = subjectSection || "home";
   area.dataset.examView = subjectSection === "exam" && !locked ? examView : "";
-  // The back button (and the subject heading, which goes to the same place): inside a section it steps back
-  // to the subject's tiles, on the tiles back to your subjects
-  document.querySelectorAll(".subject-head-back, .subject-back").forEach((back) => {
+  // The back button: inside a section it steps back to the subject's tiles, on the tiles back to your subjects
+  document.querySelectorAll(".subject-back").forEach((back) => {
     back.title = subjectSection ? `Back to ${PAGE_SUBJECT_DATA.title}` : "Back to your subjects";
     // Same path and query, empty hash: a hash change, not a reload
     back.setAttribute("href", subjectSection ? `${location.pathname}${location.search}#` : "app.html");
@@ -2443,8 +2443,6 @@ function renderSubjectPage() {
       back.addEventListener("click", stepBackFromHeading);
     }
   });
-  const backLabel = document.querySelector(".subject-back-label");
-  if (backLabel) backLabel.textContent = subjectSection ? PAGE_SUBJECT_DATA.title : "Subjects";
   // The guides carry their own big title, so they skip the subheading (it's empty, so CSS hides it)
   const ownTitle = subjectSection === "guide" || isAacSection(subjectSection);
   if (els.subjectSectionTitle) els.subjectSectionTitle.textContent = ownTitle ? "" : sectionLabel(PAGE_SUBJECT, subjectSection);
