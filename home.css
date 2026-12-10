@@ -252,24 +252,6 @@ footer.site { padding: 56px 0 40px; font-size: 15px; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ---------- pixel clusters in the side gutters beside the section headings (groq-style) ----------
-   Drawn as an SVG mask so the colour stays on --orange. Only where the gutter is wide enough
-   to keep them clear of the text. */
-@media (min-width: 1280px) {
-  .notes, .features { position: relative; }
-  .notes::before, .notes::after, .features::before, .features::after {
-    content: ""; position: absolute; width: 60px; height: 84px;
-    background: var(--orange); pointer-events: none;
-    -webkit-mask: var(--px) no-repeat; mask: var(--px) no-repeat;
-  }
-  .notes::before, .features::before { left: max(8px, calc(50% - var(--maxw) / 2 - 48px)); }
-  .notes::after, .features::after { right: max(8px, calc(50% - var(--maxw) / 2 - 48px)); }
-  .notes::before { top: 84px;
-    --px: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='84'%3E%3Crect x='48' y='0' width='12' height='12'/%3E%3Cpath d='M0 24h12v12h-12zM1.5 25.5v9h9v-9zM4 28h4v4h-4z' fill-rule='evenodd'/%3E%3Crect x='24' y='36' width='12' height='12'/%3E%3Crect x='36' y='36' width='12' height='12'/%3E%3Crect x='36' y='48' width='12' height='12'/%3E%3Crect x='48' y='48' width='12' height='12'/%3E%3Crect x='0' y='72' width='12' height='12'/%3E%3C/svg%3E"); }
-  .notes::after { top: 120px;
-    --px: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='84'%3E%3Crect x='0' y='0' width='12' height='12'/%3E%3Crect x='12' y='0' width='12' height='12'/%3E%3Crect x='12' y='12' width='12' height='12'/%3E%3Cpath d='M48 36h12v12h-12zM49.5 37.5v9h9v-9zM52 40h4v4h-4z' fill-rule='evenodd'/%3E%3Crect x='24' y='48' width='12' height='12'/%3E%3Crect x='12' y='72' width='12' height='12'/%3E%3C/svg%3E"); }
-  .features::before { top: 60px;
-    --px: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='72'%3E%3Crect x='36' y='0' width='12' height='12'/%3E%3Cpath d='M12 24h12v12h-12zM13.5 25.5v9h9v-9zM16 28h4v4h-4z' fill-rule='evenodd'/%3E%3Crect x='36' y='24' width='12' height='12'/%3E%3Crect x='48' y='24' width='12' height='12'/%3E%3Crect x='36' y='36' width='12' height='12'/%3E%3Crect x='0' y='60' width='12' height='12'/%3E%3C/svg%3E"); }
-  .features::after { top: 36px;
-    --px: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='72'%3E%3Cpath d='M0 0h12v12h-12zM1.5 1.5v9h9v-9zM4 4h4v4h-4z' fill-rule='evenodd'/%3E%3Crect x='0' y='24' width='12' height='12'/%3E%3Crect x='0' y='36' width='12' height='12'/%3E%3Crect x='12' y='36' width='12' height='12'/%3E%3Crect x='48' y='36' width='12' height='12'/%3E%3Cpath d='M36 60h12v12h-12zM37.5 61.5v9h9v-9zM40 64h4v4h-4z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
-}
+/* ---------- pixel field in the side gutters below the hero (home-pixels.js draws it) ----------
+   Fixed to the viewport and drawn only beside the text column; the hero and .note sit above it. */
+.px-field { position: fixed; inset: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none; }
