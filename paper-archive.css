@@ -131,28 +131,94 @@
   margin-bottom: 1rem;
 }
 
-.papers-filters {
+/* The funnel button and the menu it opens (filterMenuHtml) */
+.papers-filter-wrap { position: relative; }
+.papers-filter-button {
   display: inline-flex;
-  gap: 0.2rem;
-  padding: 0.25rem;
-  border: 1.5px solid var(--line);
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.95rem 0.5rem 0.8rem;
+  border: 1px solid var(--line);
   border-radius: var(--r-full);
-  background: var(--panel-2);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+.papers-filter-button::-webkit-details-marker { display: none; }
+.papers-filter-button svg { width: 1rem; height: 1rem; }
+.papers-filter-button:hover,
+.papers-filter-wrap[open] .papers-filter-button { border-color: var(--accent-edge); color: var(--accent-strong); }
+.papers-filter-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.papers-filter-badge {
+  display: grid;
+  place-items: center;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  padding: 0 0.3rem;
+  border-radius: var(--r-full);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.papers-filter {
-  width: auto;
-  padding: 0.4rem 0.95rem;
-  border: 0;
-  border-radius: var(--r-full);
-  background: none;
+.papers-filter-menu {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 0;
+  z-index: 30;
+  display: grid;
+  gap: 0.35rem;
+  width: max-content;
+  min-width: 230px;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  box-shadow: 0 14px 40px rgb(0 0 0 / 0.14);
+}
+.papers-filter-title {
+  margin: 0.35rem 0.4rem 0;
   color: var(--muted);
-  font-size: 0.82rem;
-  font-weight: 650;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
-
-.papers-filter:hover { color: var(--ink); }
-.papers-filter.is-active { background: var(--panel); color: var(--ink); box-shadow: var(--s1); }
+.papers-filter-title:first-child { margin-top: 0; }
+.papers-filter-options { display: grid; gap: 0.1rem; }
+.papers-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+}
+/* A radio-style dot: filled for the option that's on */
+.papers-option::before {
+  content: "";
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+}
+.papers-option:hover { background: var(--panel-2); color: var(--ink); }
+.papers-option[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+.papers-option[aria-pressed="true"]::before { border-color: var(--accent); background: var(--accent); box-shadow: inset 0 0 0 2px var(--panel); }
+.papers-option:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .papers-count {
   margin-left: auto;
@@ -940,9 +1006,6 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
 }
 .papers-search::placeholder { color: var(--muted); }
 .papers-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-
-/* Where to search only matters once there's a search */
-#papersBody:not(.is-searching) .papers-kinds { display: none; }
 
 /* While a search is showing, the year-by-year archive steps aside */
 #papersBody.is-searching .papers-browse { display: none; }
