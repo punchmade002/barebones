@@ -40,31 +40,24 @@
 .subject-area > .dashboard::-webkit-scrollbar { display: none; }
 
 /* ── Subject header ─────────────────────────── */
-/* Always in reach: it sticks to the top of the screen as the page scrolls */
+/* Plain text, no pill: one quiet way back ("← Subjects", or "← Biology" inside a section) */
 .subject-back {
-  position: sticky;
-  top: 0.75rem;
-  z-index: 40;
   flex: none;
   align-self: flex-start;
   justify-self: start;
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.4rem;
   width: max-content;
   margin-bottom: 0.5rem;
-  padding: 0.4rem 0.95rem 0.4rem 0.7rem;
-  border: 1px solid var(--line);
-  border-radius: var(--r-full);
-  background: var(--panel);
-  box-shadow: var(--s1);
-  color: var(--ink);
+  padding: 0.3rem 0;
+  color: var(--muted);
   font-size: 0.9rem;
   font-weight: 700;
   text-decoration: none;
 }
-.subject-back span[aria-hidden] { font-size: 1.3rem; line-height: 0.8; margin-top: -0.1rem; }
-.subject-back:hover { border-color: var(--accent-edge); color: var(--accent-strong); }
+.subject-back span[aria-hidden] { font-size: 1.05rem; line-height: 1; }
+.subject-back:hover { color: var(--accent-strong); }
 .subject-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .subject-head {

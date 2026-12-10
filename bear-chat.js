@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=23"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=24"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -219,7 +219,7 @@
     els.input.dataset.ph = els.input.placeholder;
     // Poked: he gets more indignant each time, in a speech bubble over his head.
     els.form.addEventListener("click", (e) => { const bear = e.target.closest(".bear-mascot"); if (bear) poked(bear); });
-    setFull(localStorage.getItem("bb_bear_full") === "1");
+    setFull(Boolean(guide));
     phone.addEventListener("change", sizeBuddy); // a rotated phone or a narrowed window
     render();
   }
@@ -264,7 +264,6 @@
     btn.innerHTML = svg(on ? "shrink" : "expand");
     btn.title = on ? "Exit full screen" : "Full screen";
     btn.setAttribute("aria-label", btn.title);
-    try { localStorage.setItem("bb_bear_full", on ? "1" : "0"); } catch { /* private mode */ }
     scrollDown();
   }
 
@@ -373,6 +372,9 @@
     // Lesson mode: the app pared down to what the step needs, with Back as the one way out (bear-chat.css body.bear-lesson).
     const inLesson = Boolean(guide && launcher);
     document.body.classList.toggle("bear-lesson", inLesson);
+    // Bear sets the size: a lesson is full screen, a quick question a window. The button still toggles in between.
+    if (panel && inLesson !== wasLesson) setFull(inLesson);
+    wasLesson = inLesson;
     if (inLesson && !leaveBtn) {
       leaveBtn = document.createElement("button");
       leaveBtn.type = "button";
@@ -417,7 +419,7 @@
   }
 
   // Back asks first: a lesson stopped by a stray tap is a lesson lost.
-  let leaveBtn = null, stopAsk = null, stopBuddy = null;
+  let leaveBtn = null, stopAsk = null, stopBuddy = null, wasLesson = false;
   // Escape on the question means Keep going: the dialog cancels itself, but app.js and the paper viewer mustn't also
   // close what's under it. Capture on window runs before theirs; no preventDefault, so the dialog still closes.
   addEventListener("keydown", (e) => { if (e.key === "Escape" && stopAsk?.open) e.stopPropagation(); }, true);
@@ -490,7 +492,17 @@
       window.closeFullNotes?.();
       open();
       if (x.kind === "example") send(`Show me a worked example on ${x.title}.`, guideNote(), true);
-      else { els.input.placeholder = `What do you remember about ${x.title}?`; els.input.focus(); }
+      else {
+        // Bear asks specific questions on what they just read (system-prompt.txt), once per step: never "everything you remember".
+        if (!x.asked) {
+          x.asked = true;
+          saveGuide();
+          send(`Quiz me on ${x.title}.`, { note: `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: recall on ${x.title} (${x.outcome}). ` +
+            "Ask your recall questions now; don't mark anything yet.]" }, true);
+        }
+        els.input.placeholder = "Your answers, from memory";
+        els.input.focus();
+      }
       return;
     }
     close();
@@ -560,7 +572,7 @@
     const x = step();
     if (!x) return null;
     const where = `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: ${x.text}`;
-    if (x.kind === "recall") return { note: `${where} This message is what they remember of ${x.title} (${x.outcome}) with the notes closed: check it.]`, mark: true };
+    if (x.kind === "recall") return { note: `${where} This message is their answers, notes closed, to your recall questions on ${x.title} (${x.outcome}): mark each one.]`, mark: true };
     if (x.kind === "exam") return { note: `${where} The question is ${x.question || "the first in the chapter's exam view"}.]` };
     return { note: `${where}]` };
   }
@@ -634,7 +646,7 @@
     // The Done pressed must be this step's, and not a double-click's second click (it lands on the next step's Done).
     if (act === "done" && e.detail <= 1 && Number(e.target.closest("[data-at]")?.dataset.at) === guide.at) advance();
     if (act === "mark" && step().question) markExam(step().question);
-    if (act === "ask") open();
+    if (act === "ask") step()?.kind === "recall" ? goStep(step()) : open(); // a recall step (after a reload) still gets its questions
   });
 
   function checklistHtml(e, at, k) {

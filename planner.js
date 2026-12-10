@@ -625,10 +625,58 @@
         </div>
         ${p.warnings.map((w) => `<p class="pl-warn">${esc(w.text)}</p>`).join("")}
         ${p.bySubject.length ? `<ol class="pl-bars">${p.bySubject.map((s, i) => `
-          <li style="--i:${i};--w:${s.minutes / max}"><span>${esc(s.title)}${s.goalMinutes != null ? `<small>${hours(s.goalMinutes)} to your goal</small>` : ""}</span><i></i><b>${hours(s.minutes)}</b></li>`).join("")}</ol>` : ""}
-        <h3 class="pl-rules-title">How Bear shaped it</h3>
-        <ul class="pl-rules">${p.rules.map((r, i) => `<li style="--i:${i}"><span class="pl-tag">${esc(r.tag)}</span>${esc(r.text)}</li>`).join("")}</ul>
+          <li style="--i:${i};--w:${s.minutes / max}"><span>${esc(s.title)}</span><i></i><b>${hours(s.minutes)}</b></li>`).join("")}</ol>` : ""}
+        ${weekTable(p)}
       </div>`;
+    }
+
+    // The week day by day, and what each day's time goes on: from the same builder as the real plan (plan-week.js),
+    // so the split is the one they'll get. Without it, days show their time and no subjects.
+    let week = null;
+    function weekTable(p) {
+      week = Object.fromEntries(DAYS.map(([d]) => [d, { total: 0, subjects: [] }]));
+      const slots = a.studyPeriods.has ? a.studyPeriods.slots : [];
+      for (const [d] of DAYS) week[d].total = (a.days[d] || 0) + slots.filter((x) => x.day === d).reduce((t, x) => t + x.minutes, 0);
+      try {
+        const plan = window.BarebonesPlan?.buildWeek({ intake: { ...a, outline: p }, subjects, crunch: a.crunch || {}, today: new Date() });
+        const by = {};
+        for (const x of plan?.sessions || []) (by[x.day] ||= {})[x.subjectTitle] = (by[x.day][x.subjectTitle] || 0) + x.minutes;
+        for (const [d] of DAYS) week[d].subjects = Object.entries(by[d] || {}).sort((x, y) => y[1] - x[1]);
+      } catch (error) {
+        console.warn("Planner week", error);
+      }
+      const max = Math.max(1, ...DAYS.map(([d]) => week[d].total));
+      return `<section class="pl-week" aria-labelledby="plWeekTitle">
+        <h3 id="plWeekTitle" class="pl-week-title">Day by day</h3>
+        <div class="pl-week-days">${DAYS.map(([d, l], i) => {
+          const t = week[d].total;
+          return `<button type="button" class="pl-wday ${t ? "" : "is-off"}" data-wday="${d}" aria-pressed="false" aria-controls="plWeekDetail"
+            aria-label="${FULL_DAY[d]}: ${t ? hours(t) : "no study"}" style="--i:${i};--h:${t / max}">
+            <span class="pl-wday-bar" aria-hidden="true"><i></i></span><b>${t ? hours(t) : "Off"}</b><span>${l}</span></button>`;
+        }).join("")}</div>
+        <div id="plWeekDetail" class="pl-week-detail" aria-live="polite">${dayDetail(null)}</div>
+      </section>`;
+    }
+    function dayDetail(d) {
+      if (!d) return `<p class="pl-week-hint">${window.matchMedia?.("(hover: hover)").matches ? "Hover over" : "Tap"} a day to see what it goes on.</p>`;
+      const day = week[d];
+      if (!day.total) return `<p class="pl-week-hint"><b>${FULL_DAY[d]}</b>: a day off.</p>`;
+      if (!day.subjects.length) return `<p class="pl-week-hint"><b>${FULL_DAY[d]}</b>: ${hours(day.total)}. Bear picks the subjects when he fills in the sessions.</p>`;
+      return `<p class="pl-week-day"><b>${FULL_DAY[d]}</b><span>${hours(day.total)}</span></p>
+        <ul class="pl-week-subjects">${day.subjects.map(([title, m]) => `<li style="--w:${m / day.total}"><span>${esc(title)}</span><i aria-hidden="true"></i><b>${hours(m)}</b></li>`).join("")}</ul>`;
+    }
+    // Hover (or focus) shows a day; a tap or click pins it, and a second tap on the same day unpins.
+    let pinned = null;
+    function showDay(d, pin) {
+      if (pin) pinned = pinned === d ? null : d;
+      const show = pin ? pinned : d || pinned;
+      const box = root.querySelector("#plWeekDetail");
+      if (!box) return;
+      box.innerHTML = dayDetail(show);
+      root.querySelectorAll("[data-wday]").forEach((b) => {
+        b.classList.toggle("is-on", b.dataset.wday === show);
+        b.setAttribute("aria-pressed", String(b.dataset.wday === pinned));
+      });
     }
 
     function renderFoot() {
@@ -879,6 +927,7 @@
       if (!t || !root.contains(t)) return;
       const d = t.dataset;
       if (d.obClose != null) return close(null);
+      if (d.wday) return showDay(d.wday, true);
       if (d.obNext != null) return go(1);
       if (d.obBack != null) return go(-1);
 
@@ -920,6 +969,15 @@
       else return;
       refresh();
     });
+
+    root.addEventListener("pointerover", (e) => {
+      const b = e.target.closest?.("[data-wday]");
+      if (b && e.pointerType === "mouse") showDay(b.dataset.wday);
+    });
+    root.addEventListener("pointerout", (e) => {
+      if (e.pointerType === "mouse" && e.target.closest?.(".pl-week-days") && !e.relatedTarget?.closest?.(".pl-week-days")) showDay(null);
+    });
+    root.addEventListener("focusin", (e) => { if (e.target.dataset?.wday) showDay(e.target.dataset.wday); });
 
     // Sliders and the points box update in place, without re-rendering under the pointer or the cursor.
     root.addEventListener("input", (event) => {

@@ -6170,29 +6170,49 @@ body.onboarding-open .timer-widget {
 .pl-bars b { white-space: nowrap; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 @keyframes pl-bar-grow { from { transform: scaleX(0); } }
 
-.pl-rules-title { margin: 0.3rem 0 0; font-size: 0.95rem; letter-spacing: -0.01em; }
-.pl-rules { display: grid; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
-.pl-rules li {
+/* Day by day: each day's study time as a column; hover, focus or tap shows what subjects it goes on */
+.pl-week { display: grid; gap: 0.6rem; }
+.pl-week-title { margin: 0.3rem 0 0; font-size: 0.95rem; letter-spacing: -0.01em; }
+.pl-week-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.4rem; }
+.pl-wday {
   display: grid;
-  grid-template-columns: 7rem 1fr;
-  align-items: baseline;
-  gap: 0.7rem;
+  justify-items: center;
+  gap: 0.3rem;
+  width: auto;
+  padding: 0.6rem 0.2rem 0.5rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
   color: var(--ink-2);
-  font-size: 0.9rem;
-  line-height: 1.4;
-  animation: ob-slide-row 0.45s var(--ease) both;
-  animation-delay: calc(0.4s + var(--i) * 0.05s);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease), box-shadow var(--t) var(--ease);
+  animation: ob-pop-in 0.5s var(--ease) both;
+  animation-delay: calc(0.25s + var(--i) * 0.04s);
 }
-.pl-tag {
-  justify-self: start;
-  padding: 0.15rem 0.55rem;
-  border-radius: var(--r-full);
-  background: var(--accent-xlight);
-  color: var(--accent-strong);
-  font-size: 0.72rem;
-  font-weight: 700;
-  white-space: nowrap;
+.pl-wday-bar { position: relative; display: block; width: 12px; height: 64px; border-radius: 4px; background: var(--panel-3); overflow: hidden; }
+.pl-wday-bar i { position: absolute; inset: auto 0 0; height: calc(var(--h) * 100%); border-radius: 4px; background: linear-gradient(0deg, var(--accent-2), var(--accent)); }
+.pl-wday b { color: var(--ink); font-size: 0.8rem; font-weight: 750; font-variant-numeric: tabular-nums; text-align: center; line-height: 1.15; }
+.pl-wday > span:last-child { color: var(--muted); font-size: 0.72rem; font-weight: 650; }
+.pl-wday.is-off b { color: var(--muted); font-weight: 600; }
+.pl-wday:hover, .pl-wday.is-on { border-color: var(--accent); background: var(--accent-xxlight); }
+.pl-wday[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--accent-xlight); }
+.pl-wday:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pl-week-detail {
+  min-height: 5.6rem;
+  padding: 0.75rem 0.9rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
 }
+.pl-week-hint { margin: 0; color: var(--muted); font-size: 0.88rem; }
+.pl-week-hint b { color: var(--ink); }
+.pl-week-day { display: flex; justify-content: space-between; margin: 0 0 0.5rem; font-size: 0.9rem; }
+.pl-week-day span { color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
+.pl-week-subjects { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; }
+.pl-week-subjects li { display: grid; grid-template-columns: 8rem 1fr 3.6rem; align-items: center; gap: 0.6rem; font-size: 0.85rem; font-weight: 600; }
+.pl-week-subjects i { height: 8px; width: calc(var(--w) * 100%); min-width: 4px; border-radius: 4px; background: var(--accent); }
+.pl-week-subjects b { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 @media (max-width: 640px) {
   .pl-row { grid-template-columns: auto 1fr; }
@@ -6207,7 +6227,11 @@ body.onboarding-open .timer-widget {
   .pl-stats { grid-template-columns: 1fr 1fr 1fr; }
   .pl-stats b { font-size: 1.3rem; }
   .pl-bars li { grid-template-columns: 5.5rem 1fr 4rem; }
-  .pl-rules li { grid-template-columns: 1fr; gap: 0.2rem; }
+  .pl-week-days { gap: 0.25rem; }
+  .pl-wday { padding-inline: 0.1rem; }
+  .pl-wday-bar { height: 48px; }
+  .pl-wday b { font-size: 0.68rem; }
+  .pl-week-subjects li { grid-template-columns: 6rem 1fr 3.2rem; }
 }
 
 /* ── Promise screen (planner.js showPromise), ported from mascot/bear/promise-mockup.html ── */

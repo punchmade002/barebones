@@ -2479,7 +2479,7 @@ function renderSubjectPage() {
     }
   });
   const backLabel = document.querySelector(".subject-back-label");
-  if (backLabel) backLabel.textContent = subjectSection ? PAGE_SUBJECT_DATA.title : "Your subjects";
+  if (backLabel) backLabel.textContent = subjectSection ? PAGE_SUBJECT_DATA.title : "Subjects";
   // The guides carry their own big title, so they skip the subheading (it's empty, so CSS hides it)
   const ownTitle = subjectSection === "guide" || isAacSection(subjectSection);
   if (els.subjectSectionTitle) els.subjectSectionTitle.textContent = ownTitle ? "" : sectionLabel(PAGE_SUBJECT, subjectSection);

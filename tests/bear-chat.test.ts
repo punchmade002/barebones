@@ -195,9 +195,16 @@ Deno.test("guided study: read, recall, cards per subsection, an exam question pe
     "read:c1-s1", "recall:c1-s1", "cards:c1-s1", "read:c1-s2", "recall:c1-s2", "cards:c1-s2", "exam:c1", "test:c2",
   ]);
   assertEquals(g.steps.at(-1)!.outcomes, ["c2-s1", "c1-s1", "c1-s2"]);
-  // 60 min: 9 for the end test, 51 left. Value order: c2-s1's first point (15 + 7 recall and cards), c1-s1's (20 + 7),
-  // then c2-s1's second (15) doesn't fit in the 2 left. No room for an exam question.
-  const cram = guideSteps(map, ["c1", "c2"], 60);
+  // A whole chapter starts at its first subsection, whatever its marks: 60 min is 9 for the end test and 51 left, all
+  // of c1-s1 (40 + 7 recall and cards) fits, c1-s2 (67) doesn't, and c2's high-value point isn't jumped to.
+  const learn = guideSteps(map, ["c1", "c2"], 60);
+  if (typeof learn === "string") throw new Error(learn);
+  assertEquals(learn.steps.map((s) => `${s.kind}:${s.outcome || s.chapter}:${s.minutes}`), [
+    "read:c1-s1:40", "recall:c1-s1:3", "cards:c1-s1:4", "test:c1:9",
+  ]);
+  // Subsections named one by one keep the most-marks-first cut. 51 left: c2-s1's first point (15 + 7 recall and
+  // cards), c1-s1's (20 + 7), then c2-s1's second (15) doesn't fit in the 2 left. No room for an exam question.
+  const cram = guideSteps(map, ["c1-s1", "c1-s2", "c2-s1"], 60);
   if (typeof cram === "string") throw new Error(cram);
   assertEquals(cram.steps.map((s) => `${s.kind}:${s.outcome || s.chapter}:${s.minutes}`), [
     "read:c1-s1:20", "recall:c1-s1:3", "cards:c1-s1:4", "read:c2-s1:15", "recall:c2-s1:3", "cards:c2-s1:4", "test:c1:9",

@@ -399,7 +399,12 @@ students, so the app decides. Opening the app to studying what you promised is
   articles; and the weeks-to-June check: goal hours ÷ weekly hours against
   the weeks left, with the weekly time that would get there. 2 June stands in
   for the exam start until the SEC timetable is out) are saved in
-  `planIntake`; `write_plan` starts from that. Scope is per subject: "Study
+  `planIntake`; `write_plan` starts from that. The week summary screen (2026-12-10)
+  shows the totals, each subject's hours a week (no "to your goal" totals) and a **Day
+  by day** table: a column per day with its study time; hovering a day (tapping on
+  phones, a second tap unpins) shows which subjects that day's time goes on, from the
+  same `buildWeek` the real plan uses. The rules aren't listed on screen any more
+  ("How Bear shaped it" removed); they still go to Bear in the outline. Scope is per subject: "Study
   everything" or "Skip some", which opens that subject's chapters to tap off
   (subjects with no chapter list skip whole). After the week summary comes the
   Promise screen (below), then "Will we start now?": Start now opens the first
@@ -446,8 +451,31 @@ students, so the app decides. Opening the app to studying what you promised is
 - **Guided study (2026-12-09).** The student says what and how long; `start_guided_study`
   builds the lesson in code (bear.ts `guideSteps`): per subsection read, recall (Bear
   marks), cards; a past-paper question per chapter if time allows; a short end test on just
-  what was studied. Everything fits the minutes (Crunch value order when short); too much
-  for one lesson is cut at whole subsections and Bear names what's left. bear-chat.js
+  what was studied. Everything fits the minutes; too much for one lesson is cut at whole
+  subsections and Bear names what's left.
+  - **A chapter starts from the beginning (2026-12-10).** Asked to learn a chapter, Bear
+    passes the chapter id, never a pick of its subsections, and the lesson starts at its
+    first subsection: the later ones build on its concepts. When time is short a chapter
+    goes in course order as far as the time allows. Only subsections named on their own
+    (revising osmosis) keep the Crunch most-marks-first cut.
+  - **Recall is specific questions (2026-12-10).** Never "type everything you remember":
+    the exam never asks it and it tests nothing. At a recall step bear-chat.js sends "Quiz
+    me on …" once; Bear reads the subsection (`get_section`) and asks 2 to 4 short numbered
+    questions on what they just read (a definition, a step in a process, a named example,
+    a cause and effect), without the answers. The student's reply is marked per question
+    on Sonnet.
+  - **Lesson mode (2026-12-10).** While a lesson runs (`body.bear-lesson`) the page is the
+    same parts with the distractions hidden: no logo, avatar, timer, Ask Bear, subject
+    heading or back link, section tabs, breadcrumbs, card list, notes arrows or Close,
+    chat suggestions, and only the picked exam question. One fixed **Back** is the only
+    way out (the coach card's X is gone); it asks "Are you sure you want to stop now?"
+    (step N of M, Keep going is the default, Escape or a tap outside keeps going). The
+    end test keeps its own Quit, so Back hides there. The question's own "Mark my
+    answers" hides too: the coach card's Mark it does that.
+  - **Bear sets the chat's size (2026-12-10).** Full screen while a lesson runs (its
+    recall and example steps, and the reply that starts it), a window for a quick
+    question. It switches when a lesson starts or ends; the full screen button still
+    works in between. No longer remembered between visits (`bb_bear_full` dropped). bear-chat.js
   drives the app itself (opens the notes, closes them for recall, opens the deck, picks
   and highlights the question, starts the test) with a coach card that says exactly what
   to do, a lesson clock and a step clock. The student only presses Done or answers.

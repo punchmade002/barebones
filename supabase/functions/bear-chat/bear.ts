@@ -161,7 +161,9 @@ export const TOOLS = [
       "close them and write what they remember in the chat (you check it), do its flashcards, then one past-paper " +
       "question per chapter. The app opens each place for them and moves on when they press Done. Use it whenever " +
       "they want to study now ('let's do it', 'walk me through it', 'help me revise X tonight'), instead of a checklist. " +
-      "Pass minutes when their time is short: it then keeps the parts worth most marks, as plan_cram does.",
+      "To learn a chapter, pass the chapter id, not a pick of its subsections: it starts at the chapter's first subsection, " +
+      "since the later ones build on it. Pass minutes when their time is short: a chapter then goes from its start as far " +
+      "as the time allows; subsections named on their own keep the parts worth most marks, as plan_cram does.",
     input_schema: {
       type: "object",
       properties: {
@@ -275,8 +277,13 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
       left = minutes - needed;
     } else {
       cram = true;
-      const points = subs.flatMap((s) => (s.cram?.length ? s.cram : [[s.level ?? 100, fullRead(s)]]).map(([level, min]) => ({ s, level, min })));
-      for (const p of points.sort((x, y) => x.level - y.level)) {
+      // A whole chapter is learned from its first subsection on, whole subsections in course order: the later ones
+      // build on the early concepts. Subsections named on their own keep the most-marks-first cut, after it.
+      const whole = (s: Sub & { chapter: { id: string } }) => ids.includes(s.chapter.id);
+      const points = subs.flatMap((s, i) => whole(s)
+        ? [{ s, order: [0, i], min: fullRead(s) }]
+        : (s.cram?.length ? s.cram : [[s.level ?? 100, fullRead(s)]]).map(([level, min]) => ({ s, order: [1, level], min })));
+      for (const p of points.sort((x, y) => x.order[0] - y.order[0] || x.order[1] - y.order[1])) {
         const cost = p.min + (read.has(p.s.id) ? 0 : RECALL_MIN + CARDS_MIN);
         if (cost > left) break; // stop at the first that doesn't fit, so everything above the cut-off is in
         left -= cost;
@@ -297,7 +304,7 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
         ? `Read the ${s.title} notes from the top for ${readMin} min. Read each definition twice; stop when the time's up. Then press Done.`
         : `Read the ${s.title} notes from top to bottom. Read each definition twice, it's what the exam asks for. Then press Done.` },
       { ...base, kind: "recall", minutes: RECALL_MIN,
-        text: `Notes closed. Type everything you remember about ${s.title} below: definitions, examples, anything. Don't look back. Send it and I'll mark it.` },
+        text: `Notes closed. Answer my questions on ${s.title} below from memory, then send them and I'll mark them.` },
       { ...base, kind: "cards", minutes: CARDS_MIN,
         text: `Go through every ${s.title} card. Say the answer before you turn it over, then mark whether you got it. Press Done after the last card.` },
     ];
@@ -431,7 +438,7 @@ export async function runTool(
       const cut = (extra as { dropped?: string[] }).dropped?.length
         ? ` Too much for one lesson, so these are left for the next one: ${(extra as { dropped: string[] }).dropped.join("; ")}. Tell them.` : "";
       return `Guided study started, shown under your reply: ${extra.title}, ${extra.steps.length} steps.${cut} The app opens each ` +
-        "place and moves on when they press Done; at recall steps they write in the chat and you check it. Say one short " +
+        "place and moves on when they press Done; at recall steps you ask them a few specific questions in the chat and mark their answers. Say one short " +
         "line to get them going; don't list the steps.\nSteps:\n" + extra.steps.map((s, i) => `${i + 1}. ${s.text} (${s.minutes} min)`).join("\n");
     }
     if (extra.type === "guide_review") {
