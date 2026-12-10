@@ -68,7 +68,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Hanken+Grotesk:wght@400;500;600;700&family=Jersey+10&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="home.css?v=22" />
+<link rel="stylesheet" href="home.css?v=24" />
 <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -105,6 +105,17 @@
 </section>
 
 <main>
+<!-- ================= what's inside, in numbers: the buffer under the orange hero ================= -->
+<section class="stats" aria-label="What's inside">
+  <div class="wrap">
+    <ul class="stats-row">
+      <li><span class="stat-px" aria-hidden="true"><i></i></span><strong class="stat-num">25,000+</strong><span class="stat-label">Model answers</span><p>Real past paper questions, each answered to the marking scheme.</p></li>
+      <li><span class="stat-px" aria-hidden="true"><i></i><i></i></span><strong class="stat-num">60,000+</strong><span class="stat-label">Notes</span><p>Bullet points covering every topic, cut to what the exam asks.</p></li>
+      <li><span class="stat-px" aria-hidden="true"><i></i><i></i><i></i></span><strong class="stat-num">19,000+</strong><span class="stat-label">Flashcards</span><p>Each one tests a single exact point from the notes.</p></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ================= Treehouse: a window into the daily game ================= -->
 <section class="tw" aria-labelledby="twTitle">
   <div class="wrap">
@@ -364,6 +375,7 @@
 
 <script src="design_handoff_barebones_landing/pixelfont.js"></script>
 <script src="home-hero.js?v=6"></script>
+<script src="home-pixels.js?v=3"></script>
 <script>
   (function () {
     function track(name) { try { window.va('event', { name: name }); } catch (e) {} }
