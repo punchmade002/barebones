@@ -142,7 +142,7 @@ html:not(.bb-signed-in) .auth-in { display: none !important; }
 .note-more:hover { color: var(--orange-ink); }
 .all-notes { margin-top: 24px; }
 
-/* ================= features: one clickable row each ================= */
+/* ================= features: one row each, opened by click or by scrolling ================= */
 .features { padding: 24px 0 0; }
 @media (min-width: 960px) { .features { padding: 40px 0 0; } }
 .section.faq-section { padding-top: 32px; }
@@ -175,6 +175,10 @@ html:not(.bb-signed-in) .auth-in { display: none !important; }
   .feat-body { grid-template-columns: minmax(0, 540px) 1fr; gap: 56px; align-items: center; padding-bottom: 44px; }
 }
 .feat[open] .feat-visual { animation: rise 420ms var(--ease) both; }
+/* scroll plateau (home-features.js): the list pins mid-screen while each feature opens in turn;
+   rows are sized so the list fits on one screen with any feature open */
+.features.plateau .wrap { position: sticky; }
+.features.plateau .feat summary { font-size: var(--feat-font, 40px); padding: 0.3em 0; }   /* JS sizes rows to fit */
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
 
 /* the small, honest pieces of the app shown in each row */
