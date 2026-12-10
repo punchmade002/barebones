@@ -872,7 +872,189 @@
     { s: 'PE', q: 'Name a classification of bone by shape.', a: [
       ['Long', 1], ['Flat', 1], ['Short', 2], ['Irregular', 3], ['Sesamoid', 4]] },
     { s: 'PE', q: 'Name a golf term for a score on a hole.', a: [
-      ['Par', 1], ['Birdie', 1], ['Eagle', 1], ['Bogey', 2], ['Albatross', 3, ['double eagle']], ['Double bogey', 3], ['Hole in one', 3, ['ace']], ['Triple bogey', 4], ['Condor', 4]] }
+      ['Par', 1], ['Birdie', 1], ['Eagle', 1], ['Bogey', 2], ['Albatross', 3, ['double eagle']], ['Double bogey', 3], ['Hole in one', 3, ['ace']], ['Triple bogey', 4], ['Condor', 4]] },
+{ s: 'Biology', q: 'Name an organelle or structure found inside a plant or animal cell.', a: [
+  ['nucleus', 1], ['mitochondrion', 1, ['mitochondria']], ['cell membrane', 1, ['plasma membrane']], ['cytoplasm', 1], ['ribosome', 1], ['chloroplast', 1], ['cell wall', 2], ['endoplasmic reticulum', 2, ['ER']], ['Golgi apparatus', 2, ['Golgi body', 'Golgi']], ['vacuole', 2], ['lysosome', 2], ['nucleolus', 3], ['centriole', 3], ['cytoskeleton', 3], ['nuclear envelope', 3, ['nuclear membrane']], ['vesicle', 3], ['peroxisome', 4]] },
+{ s: 'Biology', q: 'Name an enzyme involved in digestion in humans.', a: [
+  ['amylase', 1, ['salivary amylase', 'pancreatic amylase']], ['pepsin', 1], ['lipase', 1], ['trypsin', 2], ['protease', 2], ['maltase', 2], ['lactase', 2], ['sucrase', 3], ['peptidase', 3], ['chymotrypsin', 3], ['carboxypeptidase', 4], ['nuclease', 4], ['rennin', 4, ['chymosin']], ['enterokinase', 4]] },
+{ s: 'Biology', q: 'Name a part of the human ear.', a: [
+  ['pinna', 1, ['auricle']], ['eardrum', 1, ['tympanic membrane', 'tympanum']], ['cochlea', 1], ['ear canal', 2, ['auditory canal']], ['ossicles', 2], ['malleus', 2, ['hammer']], ['incus', 2, ['anvil']], ['stapes', 2, ['stirrup']], ['semicircular canals', 3], ['oval window', 3], ['round window', 3], ['Eustachian tube', 3, ['auditory tube']], ['auditory nerve', 3, ['cochlear nerve']], ['vestibule', 4], ['organ of Corti', 4], ['saccule', 4], ['utricle', 4]] },
+{ s: 'Biology', q: 'Name a part of the human female reproductive system.', a: [
+  ['ovary', 1], ['uterus', 1, ['womb']], ['vagina', 1], ['fallopian tube', 1, ['oviduct', 'uterine tube']], ['cervix', 2], ['endometrium', 2], ['vulva', 3], ['follicle', 3, ['Graafian follicle']], ['corpus luteum', 3], ['fimbriae', 4], ['myometrium', 4]] },
+{ s: 'Biology', q: 'Name a part of the human brain.', a: [
+  ['cerebrum', 1], ['cerebellum', 1], ['medulla oblongata', 1, ['medulla']], ['hypothalamus', 2], ['cerebral cortex', 2, ['cortex']], ['brain stem', 2, ['brainstem']], ['thalamus', 3], ['pituitary gland', 3, ['pituitary']], ['corpus callosum', 3], ['pons', 3], ['midbrain', 3], ['frontal lobe', 3], ['temporal lobe', 3], ['parietal lobe', 4], ['occipital lobe', 4], ['hippocampus', 4], ['amygdala', 4]] },
+{ s: 'Biology', q: 'Name a part of the human skin.', a: [
+  ['epidermis', 1], ['dermis', 1], ['hair follicle', 1], ['sweat gland', 1, ['sudoriferous gland']], ['sebaceous gland', 2], ['hypodermis', 2, ['subcutaneous layer', 'subcutaneous fat']], ['capillary', 2, ['blood capillary', 'blood vessel']], ['erector pili muscle', 3, ['arrector pili']], ['sensory receptor', 3, ['touch receptor']], ['stratum corneum', 3], ['melanocyte', 3], ['sweat pore', 3], ['germinative layer', 4, ['Malpighian layer', 'stratum germinativum']], ['Pacinian corpuscle', 4], ['Meissner\'s corpuscle', 4]] },
+{ s: 'Biology', q: 'Name a piece of equipment used in ecological fieldwork.', a: [
+  ['quadrat', 1], ['pitfall trap', 1], ['sweep net', 2], ['thermometer', 2], ['light meter', 2, ['lux meter']], ['beating tray', 2], ['Tullgren funnel', 3], ['pooter', 3], ['kite net', 3], ['anemometer', 3], ['pH meter', 3], ['soil auger', 4], ['Secchi disc', 4], ['tape measure', 4], ['flow meter', 4]] },
+{ s: 'Biology', q: 'Name a part of the lymphatic system.', a: [
+  ['lymph node', 1, ['lymph gland']], ['spleen', 1], ['thymus', 1], ['tonsils', 2], ['bone marrow', 2], ['lymph vessel', 2, ['lymphatic vessel']], ['lymph', 2], ['appendix', 3], ['adenoids', 3], ['Peyer\'s patches', 4], ['lacteal', 4]] },
+{ s: 'Biology', q: 'Name a part of a seed.', a: [
+  ['testa', 1, ['seed coat']], ['cotyledon', 1, ['seed leaf']], ['embryo', 1], ['radicle', 1], ['plumule', 2], ['endosperm', 2], ['micropyle', 3], ['hilum', 3], ['epicotyl', 4], ['hypocotyl', 4]] },
+{ s: 'Biology', q: 'Name a part of a bacterial cell.', a: [
+  ['cell wall', 1], ['cell membrane', 1, ['plasma membrane']], ['cytoplasm', 1], ['ribosome', 2], ['plasmid', 2], ['flagellum', 2], ['capsule', 3], ['nucleoid', 3], ['pilus', 3, ['fimbriae', 'pili']], ['slime layer', 4], ['mesosome', 4]] },
+{ s: 'Chemistry', q: 'Name a piece of apparatus used in a chemistry laboratory.', a: [
+  ['beaker', 1], ['test tube', 1], ['conical flask', 1, ['Erlenmeyer flask']], ['Bunsen burner', 1], ['measuring cylinder', 2], ['burette', 2], ['pipette', 2], ['funnel', 2], ['tripod', 2], ['volumetric flask', 2], ['gauze', 3, ['wire gauze']], ['crucible', 3], ['condenser', 3, ['Liebig condenser']], ['evaporating dish', 3], ['retort stand', 3, ['clamp stand']], ['wash bottle', 4], ['thistle funnel', 4], ['desiccator', 4], ['pipeclay triangle', 4], ['round-bottomed flask', 4]] },
+{ s: 'Chemistry', q: 'Name a type of chemical bond or intermolecular force.', a: [
+  ['ionic bond', 1, ['ionic']], ['covalent bond', 1, ['covalent']], ['metallic bond', 2, ['metallic']], ['hydrogen bond', 2, ['hydrogen bonding']], ['van der Waals force', 2, ['van der Waals', 'London dispersion force', 'dispersion force']], ['dipole-dipole', 3, ['dipole-dipole force']], ['dative bond', 3, ['coordinate bond', 'dative covalent bond']], ['polar covalent bond', 3], ['double bond', 3], ['triple bond', 3], ['sigma bond', 4], ['pi bond', 4]] },
+{ s: 'Chemistry', q: 'Name an acid-base indicator.', a: [
+  ['litmus', 1], ['universal indicator', 1], ['phenolphthalein', 1], ['methyl orange', 1], ['bromothymol blue', 2], ['methyl red', 2], ['bromophenol blue', 3], ['thymol blue', 3], ['phenol red', 3], ['methyl yellow', 4], ['congo red', 4], ['cresol red', 4]] },
+{ s: 'Chemistry', q: 'Name a technique for separating mixtures.', a: [
+  ['filtration', 1], ['distillation', 1], ['evaporation', 1], ['chromatography', 1], ['crystallisation', 2, ['crystallization']], ['fractional distillation', 2], ['decantation', 3], ['magnetic separation', 3, ['magnetism', 'using a magnet']], ['solvent extraction', 3], ['sieving', 3], ['sublimation', 4], ['centrifugation', 4], ['separating funnel', 4], ['steam distillation', 4]] },
+{ s: 'Chemistry', q: 'Name a common alloy.', a: [
+  ['brass', 1], ['bronze', 1], ['steel', 1], ['solder', 2], ['stainless steel', 2], ['pewter', 2], ['cast iron', 3], ['amalgam', 3], ['sterling silver', 3], ['nichrome', 3], ['duralumin', 4], ['invar', 4], ['electrum', 4], ['white gold', 4]] },
+{ s: 'Chemistry', q: 'Name an instrumental technique used in chemical analysis.', a: [
+  ['mass spectrometry', 1, ['mass spectroscopy']], ['infrared spectroscopy', 1, ['IR spectroscopy', 'infra-red spectroscopy']], ['NMR spectroscopy', 2, ['NMR', 'nuclear magnetic resonance']], ['UV-visible spectroscopy', 2, ['UV spectroscopy', 'UV-vis spectroscopy']], ['gas chromatography', 2], ['atomic absorption spectroscopy', 3, ['AAS']], ['HPLC', 3, ['high performance liquid chromatography']], ['colorimetry', 3, ['colourimetry']], ['X-ray crystallography', 4], ['flame photometry', 4], ['thin layer chromatography', 3, ['TLC']], ['paper chromatography', 2]] },
+{ s: 'Chemistry', q: 'Name a polymer or plastic.', a: [
+  ['polythene', 1, ['polyethylene', 'polyethene']], ['PVC', 1, ['polyvinyl chloride']], ['polystyrene', 1], ['nylon', 1], ['polypropylene', 2], ['Teflon', 2, ['PTFE']], ['rubber', 2], ['polyester', 2], ['Perspex', 3, ['acrylic', 'PMMA']], ['Bakelite', 3], ['Kevlar', 3], ['polyurethane', 3], ['Lycra', 4, ['spandex']], ['Terylene', 4], ['neoprene', 4]] },
+{ s: 'Chemistry', q: 'Name an ore of a metal.', a: [
+  ['bauxite', 1], ['haematite', 1, ['hematite']], ['galena', 2], ['malachite', 2], ['magnetite', 2], ['cassiterite', 3], ['cinnabar', 3], ['sphalerite', 3, ['zinc blende']], ['chalcopyrite', 3], ['rutile', 4], ['pitchblende', 4, ['uraninite']], ['siderite', 4], ['chalcocite', 4]] },
+{ s: 'Physics', q: 'Name a component used in an electric circuit.', a: [
+  ['resistor', 1], ['bulb', 1, ['lamp', 'light bulb']], ['battery', 1, ['cell']], ['switch', 1], ['ammeter', 2], ['voltmeter', 2], ['fuse', 2], ['capacitor', 2], ['diode', 2], ['variable resistor', 3, ['rheostat', 'potentiometer']], ['LED', 3, ['light emitting diode']], ['thermistor', 3], ['LDR', 3, ['light dependent resistor']], ['transistor', 4], ['inductor', 4], ['relay', 4], ['transformer', 4]] },
+{ s: 'Physics', q: 'Name a force studied in mechanics.', a: [
+  ['weight', 1, ['gravity', 'gravitational force']], ['friction', 1], ['tension', 2], ['normal reaction', 2, ['normal force', 'reaction force']], ['air resistance', 2, ['drag']], ['upthrust', 2, ['buoyancy', 'buoyant force']], ['centripetal force', 3], ['applied force', 3], ['electrostatic force', 3, ['electric force', 'Coulomb force']], ['magnetic force', 3], ['thrust', 3], ['spring force', 4, ['elastic force']], ['viscous drag', 4], ['nuclear force', 4, ['strong force']]] },
+{ s: 'Physics', q: 'Name an instrument used to measure a physical quantity.', a: [
+  ['thermometer', 1], ['ruler', 1, ['metre stick', 'metre rule']], ['stopwatch', 1], ['ammeter', 2], ['voltmeter', 2], ['balance', 2, ['scales']], ['barometer', 2], ['micrometer', 3, ['screw gauge']], ['vernier calipers', 3, ['vernier caliper', 'callipers']], ['multimeter', 3], ['galvanometer', 3], ['oscilloscope', 3], ['Geiger counter', 3, ['Geiger-Muller tube', 'Geiger Muller counter']], ['hydrometer', 4], ['anemometer', 4], ['manometer', 4], ['spectrometer', 4]] },
+{ s: 'Physics', q: 'Name a wave phenomenon.', a: [
+  ['reflection', 1], ['refraction', 1], ['diffraction', 2], ['interference', 2], ['dispersion', 3], ['total internal reflection', 3], ['polarisation', 3, ['polarization']], ['Doppler effect', 3], ['resonance', 3], ['superposition', 4], ['standing waves', 4, ['stationary waves']], ['absorption', 4], ['scattering', 4], ['beats', 4]] },
+{ s: 'Physics', q: 'Name a vector quantity.', a: [
+  ['force', 1], ['velocity', 1], ['displacement', 1], ['acceleration', 1], ['weight', 2], ['momentum', 2], ['impulse', 3], ['electric field strength', 3], ['gravitational field strength', 3], ['magnetic flux density', 3, ['magnetic field']], ['torque', 4, ['moment']], ['angular velocity', 4], ['electric field', 4]] },
+{ s: 'Physics', q: 'Name a part of an electric motor or generator.', a: [
+  ['coil', 1, ['armature']], ['magnet', 1], ['commutator', 2, ['split ring commutator', 'split ring']], ['brushes', 2, ['carbon brushes']], ['slip rings', 3], ['axle', 3, ['shaft']], ['pole pieces', 4], ['field coil', 4], ['iron core', 3]] },
+{ s: 'Physics', q: 'Name a stage in the life cycle of a star.', a: [
+  ['nebula', 1], ['main sequence', 2], ['red giant', 2], ['supernova', 2], ['white dwarf', 2], ['black hole', 2], ['protostar', 3], ['neutron star', 3], ['red supergiant', 3], ['planetary nebula', 4], ['brown dwarf', 4], ['black dwarf', 4]] },
+{ s: 'Physics', q: 'Name a layer or feature of the Sun.', a: [
+  ['core', 1], ['corona', 1], ['photosphere', 2], ['chromosphere', 2], ['sunspot', 2], ['convective zone', 3, ['convection zone']], ['radiative zone', 3], ['solar flare', 3], ['prominence', 3], ['solar wind', 4], ['granule', 4, ['granulation']], ['coronal mass ejection', 4]] },
+{ s: 'Physics', q: 'Name a type of lens or mirror.', a: [
+  ['plane mirror', 1], ['convex lens', 1, ['converging lens']], ['concave lens', 1, ['diverging lens']], ['concave mirror', 2, ['converging mirror']], ['convex mirror', 2, ['diverging mirror']], ['parabolic mirror', 3], ['plano-convex lens', 4], ['Fresnel lens', 4], ['cylindrical lens', 4], ['bifocal lens', 4]] },
+{ s: 'Maths', q: 'Name a type of function or graph.', a: [
+  ['linear', 1, ['straight line']], ['quadratic', 1], ['cubic', 2], ['exponential', 2], ['logarithmic', 2, ['log']], ['trigonometric', 2, ['sine', 'cosine', 'tangent']], ['polynomial', 3], ['constant', 3], ['modulus', 3, ['absolute value']], ['reciprocal', 3], ['quartic', 4], ['rational', 4], ['step', 4], ['hyperbolic', 4]] },
+{ s: 'Maths', q: 'Name a way of displaying statistical data.', a: [
+  ['bar chart', 1, ['bar graph']], ['pie chart', 1], ['histogram', 1], ['line graph', 2, ['line plot']], ['scatter plot', 2, ['scatter graph', 'scatter diagram']], ['stem and leaf plot', 2, ['stem and leaf diagram', 'stem-and-leaf']], ['pictogram', 3], ['box plot', 3, ['box and whisker plot', 'boxplot']], ['frequency polygon', 3], ['ogive', 3, ['cumulative frequency curve']], ['dot plot', 4], ['frequency table', 4], ['trend line', 4]] },
+{ s: 'Maths', q: 'Name a sampling method.', a: [
+  ['random sampling', 1, ['random', 'simple random sampling']], ['stratified sampling', 2, ['stratified']], ['systematic sampling', 2, ['systematic']], ['cluster sampling', 3, ['cluster']], ['quota sampling', 3, ['quota']], ['convenience sampling', 3, ['convenience']], ['snowball sampling', 4, ['snowball']], ['census', 4], ['voluntary response sampling', 4]] },
+{ s: 'Maths', q: 'Name a unit of length.', a: [
+  ['metre', 1, ['meter', 'm']], ['centimetre', 1, ['centimeter', 'cm']], ['kilometre', 1, ['kilometer', 'km']], ['millimetre', 1, ['millimeter', 'mm']], ['mile', 2], ['inch', 2], ['foot', 2, ['feet', 'ft']], ['yard', 2], ['nautical mile', 3], ['micrometre', 3, ['micron']], ['nanometre', 4], ['fathom', 4], ['furlong', 4], ['light year', 4]] },
+{ s: 'Maths', q: 'Name a term used in set theory.', a: [
+  ['union', 1], ['intersection', 1], ['complement', 2], ['subset', 2], ['element', 2, ['member']], ['empty set', 2, ['null set']], ['universal set', 2], ['set difference', 3, ['difference']], ['disjoint', 3], ['cardinality', 3], ['proper subset', 3], ['Venn diagram', 3], ['power set', 4], ['cartesian product', 4]] },
+{ s: 'Maths', q: 'Name a pair of angles formed when a line crosses two parallel lines, or on a straight line.', a: [
+  ['alternate angles', 1], ['corresponding angles', 1], ['vertically opposite angles', 1], ['co-interior angles', 2, ['allied angles', 'interior angles']], ['supplementary angles', 2], ['complementary angles', 2], ['adjacent angles', 3], ['angles on a straight line', 3], ['angles at a point', 3], ['exterior angles', 4]] },
+{ s: 'Maths', q: 'Name a rule or method used in differentiation.', a: [
+  ['product rule', 1], ['quotient rule', 1], ['chain rule', 1], ['first principles', 2], ['power rule', 2], ['sum rule', 3, ['difference rule', 'sum and difference rule']], ['constant rule', 3], ['constant multiple rule', 4], ['implicit differentiation', 4], ['logarithmic differentiation', 4]] },
+{ s: 'Maths', q: 'Name a three-dimensional solid.', a: [
+  ['cube', 1], ['cuboid', 1, ['rectangular prism']], ['sphere', 1], ['cylinder', 1], ['cone', 1], ['pyramid', 2], ['prism', 2], ['hemisphere', 2], ['tetrahedron', 3], ['octahedron', 3], ['dodecahedron', 3], ['icosahedron', 3], ['triangular prism', 3], ['frustum', 4], ['torus', 4], ['ellipsoid', 4]] },
+{ s: 'Maths', q: 'Name a type of event in probability.', a: [
+  ['independent', 1, ['independent events']], ['mutually exclusive', 1], ['dependent', 2, ['dependent events']], ['complementary', 2, ['complementary events']], ['certain', 2, ['certain event']], ['impossible', 2, ['impossible event']], ['equally likely', 3], ['conditional', 3, ['conditional event']], ['exhaustive', 4], ['compound', 4, ['compound event']], ['simple', 4, ['simple event']]] },
+{ s: 'Geography', q: 'Name a type of cloud.', a: [
+  ['cumulus', 1], ['cumulonimbus', 1], ['cirrus', 1], ['stratus', 1], ['nimbostratus', 2], ['altocumulus', 2], ['altostratus', 2], ['stratocumulus', 3], ['cirrostratus', 3], ['cirrocumulus', 4]] },
+{ s: 'Geography', q: 'Name a landform created by glacial erosion.', a: [
+  ['corrie', 1, ['cirque', 'cwm']], ['u-shaped valley', 1, ['glacial trough', 'u shaped valley']], ['arete', 2], ['pyramidal peak', 2, ['horn']], ['ribbon lake', 2], ['hanging valley', 2], ['tarn', 3], ['truncated spur', 3, ['truncation spur']], ['fjord', 3, ['fiord']], ['roche moutonnee', 4], ['crag and tail', 4]] },
+{ s: 'Geography', q: 'Name a landform created by glacial deposition.', a: [
+  ['drumlin', 1], ['moraine', 1], ['esker', 1], ['erratic', 2, ['glacial erratic']], ['outwash plain', 3], ['kame', 3], ['kettle hole', 3, ['kettle lake', 'kettle']], ['till plain', 4]] },
+{ s: 'Geography', q: 'Name a metamorphic rock.', a: [
+  ['marble', 1], ['slate', 1], ['quartzite', 2], ['schist', 2], ['gneiss', 3], ['phyllite', 4], ['hornfels', 4]] },
+{ s: 'Geography', q: 'Name a type of mass movement.', a: [
+  ['landslide', 1], ['mudflow', 1], ['avalanche', 2], ['rockfall', 2], ['soil creep', 3, ['creep']], ['slump', 3], ['solifluction', 4], ['rotational slip', 4]] },
+{ s: 'Geography', q: 'Name a source of renewable energy.', a: [
+  ['solar', 1, ['solar power', 'solar energy']], ['wind', 1, ['wind power', 'wind energy']], ['hydroelectric', 1, ['hydro', 'hydropower', 'hydroelectric power']], ['wave', 2, ['wave power', 'wave energy']], ['tidal', 2, ['tidal power', 'tidal energy']], ['geothermal', 2], ['biomass', 3], ['biofuel', 3, ['biogas']]] },
+{ s: 'History', q: 'Name a British Prime Minister who served between 1945 and 1997.', a: [
+  ['Churchill', 1, ['Winston Churchill']], ['Thatcher', 1, ['Margaret Thatcher']], ['Attlee', 2, ['Clement Attlee']], ['Wilson', 2, ['Harold Wilson']], ['Heath', 2, ['Edward Heath', 'Ted Heath']], ['Macmillan', 2, ['Harold Macmillan']], ['Major', 3, ['John Major']], ['Callaghan', 3, ['James Callaghan', 'Jim Callaghan']], ['Eden', 3, ['Anthony Eden']], ['Douglas-Home', 4, ['Alec Douglas-Home', 'Douglas Home', 'Alec Douglas Home']]] },
+{ s: 'History', q: 'Name a Young Irelander.', a: [
+  ['Thomas Davis', 1, ['Davis']], ['John Mitchel', 1, ['Mitchel']], ['William Smith O\'Brien', 1, ['Smith O\'Brien']], ['Thomas Francis Meagher', 2, ['Meagher']], ['Charles Gavan Duffy', 2, ['Gavan Duffy', 'Duffy']], ['John Blake Dillon', 3, ['Blake Dillon']], ['Thomas D\'Arcy McGee', 3, ['D\'Arcy McGee']], ['James Fintan Lalor', 4, ['Fintan Lalor', 'Lalor']], ['John Martin', 4]] },
+{ s: 'History', q: 'Name a Nazi concentration or extermination camp.', a: [
+  ['Auschwitz', 1, ['Auschwitz-Birkenau', 'Birkenau']], ['Dachau', 1], ['Belsen', 2, ['Bergen-Belsen']], ['Buchenwald', 2], ['Treblinka', 2], ['Sachsenhausen', 3], ['Ravensbruck', 3], ['Mauthausen', 3], ['Sobibor', 3], ['Belzec', 4], ['Chelmno', 4], ['Majdanek', 4], ['Theresienstadt', 4]] },
+{ s: 'History', q: 'Name a European country that stayed neutral during World War II.', a: [
+  ['Ireland', 1], ['Switzerland', 1], ['Sweden', 1], ['Spain', 2], ['Portugal', 2], ['Turkey', 3], ['Liechtenstein', 4], ['Andorra', 4], ['Vatican City', 4, ['Vatican', 'Holy See']]] },
+{ s: 'History', q: 'Name a member of the Tripartite Pact (Axis alliance) during World War II.', a: [
+  ['Germany', 1], ['Italy', 1], ['Japan', 1], ['Hungary', 2], ['Romania', 2], ['Bulgaria', 3], ['Slovakia', 3], ['Croatia', 4], ['Yugoslavia', 4]] },
+{ s: 'English', q: 'Name a figure of speech or poetic device.', a: [
+  ['simile', 1], ['metaphor', 1], ['personification', 1], ['alliteration', 1], ['onomatopoeia', 1], ['hyperbole', 2], ['imagery', 2], ['irony', 2], ['assonance', 2], ['symbolism', 2, ['symbol']], ['oxymoron', 2], ['repetition', 2], ['enjambment', 3], ['juxtaposition', 3], ['paradox', 3], ['consonance', 3], ['anaphora', 4], ['apostrophe', 4], ['metonymy', 4], ['euphemism', 3]] },
+{ s: 'English', q: 'Name a character in King Lear.', a: [
+  ['Lear', 1, ['King Lear']], ['Cordelia', 1], ['Goneril', 1], ['Regan', 1], ['Edmund', 2], ['Edgar', 2], ['Gloucester', 2, ['Earl of Gloucester']], ['Fool', 2, ['the Fool']], ['Kent', 3, ['Earl of Kent']], ['Albany', 3, ['Duke of Albany']], ['Cornwall', 3, ['Duke of Cornwall']], ['Oswald', 4], ['Burgundy', 4, ['Duke of Burgundy']], ['King of France', 4, ['France']]] },
+{ s: 'English', q: 'Name a collection of poetry by Seamus Heaney.', a: [
+  ['Death of a Naturalist', 1], ['North', 1], ['Door into the Dark', 2], ['Wintering Out', 2], ['Field Work', 2], ['Station Island', 2], ['Seeing Things', 3], ['The Spirit Level', 3, ['Spirit Level']], ['The Haw Lantern', 3, ['Haw Lantern']], ['Electric Light', 4], ['District and Circle', 4], ['Human Chain', 4]] },
+{ s: 'English', q: 'Name a punctuation mark.', a: [
+  ['full stop', 1, ['period']], ['comma', 1], ['question mark', 1], ['exclamation mark', 1, ['exclamation point']], ['apostrophe', 1], ['colon', 2], ['semicolon', 2, ['semi-colon']], ['hyphen', 2], ['dash', 2], ['brackets', 2, ['parentheses']], ['quotation marks', 2, ['inverted commas', 'speech marks', 'quotation mark']], ['ellipsis', 3], ['slash', 4, ['forward slash', 'oblique']]] },
+{ s: 'English', q: 'Name a play by J.M. Synge.', a: [
+  ['The Playboy of the Western World', 1, ['Playboy of the Western World', 'Playboy']], ['Riders to the Sea', 1], ['In the Shadow of the Glen', 2, ['Shadow of the Glen']], ['The Well of the Saints', 3, ['Well of the Saints']], ['The Tinker\'s Wedding', 3, ['Tinker\'s Wedding']], ['Deirdre of the Sorrows', 4]] },
+{ s: 'English', q: 'Name a type of noun.', a: [
+  ['common', 1, ['common noun']], ['proper', 1, ['proper noun']], ['abstract', 2, ['abstract noun']], ['collective', 2, ['collective noun']], ['concrete', 3, ['concrete noun']], ['compound', 3, ['compound noun']], ['countable', 4, ['countable noun', 'count noun']], ['uncountable', 4, ['uncountable noun', 'mass noun']]] },
+{ s: 'English', q: 'Name a play by Brian Friel.', a: [
+  ['Dancing at Lughnasa', 1], ['Translations', 1], ['Philadelphia, Here I Come!', 2, ['Philadelphia Here I Come']], ['Faith Healer', 2], ['Aristocrats', 3], ['Making History', 3], ['Molly Sweeney', 3], ['The Freedom of the City', 3, ['Freedom of the City']], ['Volunteers', 4], ['Lovers', 4], ['The Gentle Island', 4, ['Gentle Island']], ['The Home Place', 4, ['Home Place']], ['Give Me Your Answer, Do!', 4, ['Give Me Your Answer Do']]] },
+{ s: 'PE', q: 'Name a competitive swimming stroke.', a: [
+  ['freestyle', 1, ['front crawl', 'crawl']], ['backstroke', 1, ['back crawl']], ['breaststroke', 1], ['butterfly', 1], ['individual medley', 3, ['medley']]] },
+{ s: 'PE', q: 'Name one of the main nutrient groups in the diet.', a: [
+  ['carbohydrate', 1, ['carbs']], ['protein', 1], ['fat', 1, ['lipid', 'fats']], ['vitamins', 2, ['vitamin']], ['minerals', 2, ['mineral']], ['water', 2], ['fibre', 3, ['fiber']]] },
+{ s: 'PE', q: 'Name a bone of the lower limb.', a: [
+  ['femur', 1, ['thigh bone']], ['tibia', 1, ['shin bone']], ['fibula', 2], ['patella', 2, ['kneecap']], ['tarsals', 3, ['tarsal']], ['metatarsals', 3, ['metatarsal']], ['phalanges', 3, ['phalanx']], ['calcaneus', 4, ['heel bone']], ['talus', 4]] },
+{ s: 'PE', q: 'Name a chamber or major blood vessel of the heart.', a: [
+  ['right atrium', 1], ['left atrium', 1], ['right ventricle', 1], ['left ventricle', 1], ['aorta', 1], ['vena cava', 2], ['pulmonary artery', 2], ['pulmonary vein', 2]] },
+{ s: 'PE', q: 'Name a method of fitness training.', a: [
+  ['circuit training', 1, ['circuit']], ['interval training', 1, ['interval']], ['continuous training', 1, ['continuous']], ['fartlek', 2, ['fartlek training']], ['weight training', 2, ['weights', 'resistance training']], ['plyometrics', 3, ['plyometric training']], ['cross training', 3], ['flexibility training', 3, ['stretching']], ['altitude training', 4]] },
+{ s: 'PE', q: 'Name a track event in athletics.', a: [
+  ['100m', 1, ['100 metres', '100 meters', '100m sprint']], ['200m', 1, ['200 metres', '200 meters']], ['400m', 1, ['400 metres', '400 meters']], ['800m', 1, ['800 metres', '800 meters']], ['1500m', 2, ['1500 metres', '1500 meters']], ['5000m', 2, ['5000 metres', '5000 meters']], ['10000m', 2, ['10000 metres', '10000 meters']], ['marathon', 2], ['relay', 2, ['4x100m', '4x400m']], ['hurdles', 2, ['110m hurdles', '100m hurdles', '400m hurdles']], ['steeplechase', 3, ['3000m steeplechase']], ['race walk', 4, ['racewalking', 'race walking']]] },
+{ s: 'PE', q: 'Name a position in soccer.', a: [
+  ['goalkeeper', 1, ['keeper']], ['striker', 1, ['centre forward', 'center forward']], ['centre back', 2, ['center back', 'centre half', 'central defender']], ['full back', 2, ['fullback']], ['winger', 2, ['wide midfielder']], ['centre midfielder', 2, ['central midfielder', 'center midfielder']], ['defensive midfielder', 3, ['holding midfielder']], ['attacking midfielder', 3], ['wing back', 3, ['wingback']], ['sweeper', 4, ['libero']]] },
+{ s: 'PE', q: 'Name a principle of training.', a: [
+  ['overload', 1], ['specificity', 1], ['progression', 2], ['reversibility', 2], ['frequency', 2], ['intensity', 3], ['tedium', 3], ['individual differences', 4]] },
+{ s: 'Home Economics', q: 'Name a type of pastry.', a: [
+  ['shortcrust', 1], ['puff', 1], ['flaky', 2], ['choux', 2], ['rough puff', 2], ['filo', 3, ['phyllo']], ['hot water crust', 4, ['hot water']], ['suet', 4], ['sweet shortcrust', 4]] },
+{ s: 'Home Economics', q: 'Name an organ or gland involved in human digestion.', a: [
+  ['stomach', 1], ['mouth', 1], ['small intestine', 1], ['large intestine', 1], ['oesophagus', 2, ['esophagus', 'gullet']], ['liver', 2], ['pancreas', 2], ['gall bladder', 3, ['gallbladder']], ['salivary gland', 3], ['rectum', 3], ['anus', 4], ['duodenum', 4], ['ileum', 4], ['colon', 4]] },
+{ s: 'Home Economics', q: 'Name a hand sewing stitch.', a: [
+  ['running stitch', 1, ['running']], ['back stitch', 1, ['backstitch']], ['tacking', 1, ['tacking stitch', 'basting']], ['hemming', 2, ['hemming stitch']], ['blanket stitch', 2], ['slip stitch', 2], ['overcasting', 3, ['overcast stitch', 'overcast']], ['whip stitch', 3, ['whipping']], ['cross stitch', 3], ['herringbone stitch', 4, ['herringbone']], ['french knot', 4], ['chain stitch', 4]] },
+{ s: 'Home Economics', q: 'Name a method of payment available to consumers.', a: [
+  ['cash', 1], ['debit card', 1], ['credit card', 1], ['cheque', 2, ['check']], ['direct debit', 2], ['standing order', 2], ['bank transfer', 3, ['credit transfer', 'electronic transfer']], ['store card', 3], ['contactless', 3], ['gift voucher', 4, ['voucher', 'gift card']], ['hire purchase', 4], ['paypal', 4]] },
+{ s: 'Home Economics', q: 'Name a type of food additive.', a: [
+  ['preservative', 1], ['colouring', 1, ['colour', 'colourant']], ['sweetener', 2], ['flavouring', 2, ['flavour']], ['emulsifier', 2], ['antioxidant', 3], ['stabiliser', 3], ['thickener', 3], ['flavour enhancer', 3], ['acidity regulator', 4, ['acid']], ['raising agent', 4], ['anticaking agent', 4], ['humectant', 4], ['gelling agent', 4]] },
+{ s: 'Art', q: 'Name a Renaissance artist.', a: [
+  ['leonardo da vinci', 1, ['leonardo', 'da vinci']], ['michelangelo', 1], ['raphael', 1], ['botticelli', 2], ['titian', 2], ['donatello', 2], ['giotto', 3], ['brunelleschi', 3], ['masaccio', 3], ['bellini', 3], ['giorgione', 4], ['piero della francesca', 4], ['ghiberti', 4], ['fra angelico', 4], ['durer', 4, ['albrecht durer']]] },
+{ s: 'Art', q: 'Name a Fauvist artist.', a: [
+  ['henri matisse', 1, ['matisse']], ['andre derain', 2, ['derain']], ['maurice de vlaminck', 2, ['vlaminck']], ['georges braque', 3, ['braque']], ['raoul dufy', 3, ['dufy']], ['georges rouault', 4, ['rouault']], ['albert marquet', 4, ['marquet']], ['kees van dongen', 4, ['van dongen']], ['henri manguin', 4, ['manguin']]] },
+{ s: 'Art', q: 'Name a painting by Leonardo da Vinci.', a: [
+  ['mona lisa', 1, ['la gioconda']], ['the last supper', 1, ['last supper']], ['lady with an ermine', 2], ['virgin of the rocks', 2, ['madonna of the rocks']], ['salvator mundi', 3], ['the annunciation', 3, ['annunciation']], ['adoration of the magi', 3], ['ginevra de benci', 4], ['la belle ferronniere', 4], ['saint john the baptist', 4, ['st john the baptist', 'john the baptist']], ['benois madonna', 4], ['the baptism of christ', 4, ['baptism of christ']]] },
+{ s: 'Art', q: 'Name an Abstract Expressionist painter.', a: [
+  ['jackson pollock', 1, ['pollock']], ['mark rothko', 1, ['rothko']], ['willem de kooning', 2, ['de kooning']], ['franz kline', 3, ['kline']], ['barnett newman', 3, ['newman']], ['robert motherwell', 3, ['motherwell']], ['clyfford still', 4, ['still']], ['lee krasner', 4, ['krasner']], ['helen frankenthaler', 4, ['frankenthaler']], ['arshile gorky', 4, ['gorky']]] },
+{ s: 'Art', q: 'Name one of Michelangelo\'s sculptures.', a: [
+  ['david', 1], ['pieta', 1, ['the pieta']], ['moses', 2], ['bacchus', 3], ['dying slave', 3], ['rebellious slave', 3], ['madonna of bruges', 3, ['bruges madonna']], ['rondanini pieta', 4], ['risen christ', 4], ['battle of the centaurs', 4], ['madonna of the steps', 4], ['night', 4], ['day', 4], ['dawn', 4], ['dusk', 4]] },
+{ s: 'Art', q: 'Name a drawing or shading technique.', a: [
+  ['hatching', 1], ['cross hatching', 1, ['crosshatching']], ['shading', 1], ['blending', 2], ['stippling', 2], ['contour drawing', 3, ['contour']], ['scribbling', 3], ['smudging', 3], ['scumbling', 4], ['tonal shading', 4, ['tone']], ['gesture drawing', 4], ['blind contour', 4], ['sgraffito', 4]] },
+{ s: 'French', q: 'Name a vegetable in French.', a: [
+  ['carotte', 1], ['pomme de terre', 1], ['oignon', 1], ['tomate', 1], ['haricot', 2, ['haricot vert']], ['champignon', 2], ['chou', 2], ['laitue', 2, ['salade']], ['petit pois', 2], ['concombre', 3], ['poireau', 3], ['ail', 3], ['courgette', 3], ['chou-fleur', 3], ['epinards', 4, ['épinard']], ['aubergine', 4], ['poivron', 4], ['radis', 4]] },
+{ s: 'French', q: 'Name an item of clothing in French.', a: [
+  ['pantalon', 1], ['robe', 1], ['jupe', 1], ['chemise', 1], ['pull', 2], ['veste', 2], ['manteau', 2], ['chaussures', 2], ['chaussettes', 2], ['cravate', 3], ['bottes', 3], ['gants', 3], ['echarpe', 3], ['casquette', 3], ['maillot de bain', 4], ['ceinture', 4], ['imperméable', 4], ['bonnet', 4]] },
+{ s: 'French', q: 'Name a farm animal in French.', a: [
+  ['vache', 1], ['cochon', 1], ['mouton', 1], ['poule', 1], ['cheval', 1], ['chèvre', 2], ['canard', 2], ['âne', 2], ['coq', 2], ['lapin', 3], ['dinde', 3], ['oie', 3], ['taureau', 4], ['agneau', 4], ['veau', 4], ['poussin', 4]] },
+{ s: 'French', q: 'Name a type of shop in French.', a: [
+  ['boulangerie', 1], ['pharmacie', 1], ['supermarché', 1], ['boucherie', 2], ['pâtisserie', 2], ['épicerie', 2], ['librairie', 2], ['poissonnerie', 3], ['charcuterie', 3], ['tabac', 3], ['fromagerie', 3], ['quincaillerie', 4], ['papeterie', 4], ['marchand de journaux', 4], ['bureau de poste', 4], ['fleuriste', 4]] },
+{ s: 'French', q: 'Name a French preposition of place.', a: [
+  ['dans', 1], ['sur', 1], ['sous', 1], ['devant', 1], ['derrière', 2], ['entre', 2], ['à côté de', 2], ['près de', 2], ['en face de', 3], ['chez', 3], ['loin de', 3], ['au-dessus de', 4], ['au-dessous de', 4], ['autour de', 4], ['au milieu de', 4]] },
+{ s: 'French', q: 'Name a sport in French.', a: [
+  ['football', 1], ['tennis', 1], ['natation', 1], ['rugby', 2], ['basket', 2, ['basketball', 'basket-ball']], ['judo', 2], ['cyclisme', 2], ['ski', 2], ['golf', 3], ['handball', 3], ['équitation', 3], ['athlétisme', 3], ['voile', 4], ['escrime', 4], ['aviron', 4], ['volley', 4]] },
+{ s: 'Irish', q: 'Name a multiple of ten from 10 to 100 in Irish.', a: [
+  ['deich', 1], ['fiche', 1], ['tríocha', 2], ['daichead', 2], ['caoga', 3], ['seasca', 3], ['seachtó', 3], ['ochtó', 4], ['nócha', 4], ['céad', 1]] },
+{ s: 'Irish', q: 'Name an item of clothing in Irish.', a: [
+  ['léine', 1], ['geansaí', 1], ['bríste', 1], ['sciorta', 1], ['hata', 2], ['bróg', 2, ['bróga']], ['stoca', 2, ['stocaí']], ['cóta', 2], ['gúna', 2], ['culaith', 3], ['carbhat', 3], ['casóg', 3], ['scairf', 3], ['caipín', 4], ['blús', 4], ['miotóg', 4], ['bríste gairid', 4]] },
+{ s: 'Irish', q: 'Name a farm animal in Irish.', a: [
+  ['bó', 1], ['capall', 1], ['caora', 1], ['muc', 1], ['gabhar', 2], ['asal', 2], ['cearc', 2], ['coileach', 2], ['lacha', 3], ['tarbh', 3], ['uan', 3], ['géadh', 4, ['gé']], ['laogh', 4], ['searrach', 4], ['banbh', 4]] },
+{ s: 'Irish', q: 'Name a form of the preposition "faoi" with a pronoun (like fúm).', a: [
+  ['fúm', 1], ['fút', 1], ['faoi', 1], ['fúithi', 2], ['fúinn', 2], ['fúibh', 3], ['fúthu', 3]] },
+{ s: 'Irish', q: 'Name a drink in Irish.', a: [
+  ['tae', 1], ['bainne', 1], ['uisce', 1], ['caife', 1], ['sú', 2, ['sú oráiste']], ['líomanáid', 2], ['beoir', 3], ['fíon', 3], ['cóla', 3], ['bainne géar', 4], ['uisce beatha', 4]] },
+{ s: 'Irish', q: 'Name a vegetable in Irish.', a: [
+  ['práta', 1, ['prátaí']], ['cairéad', 1, ['cairéid']], ['oinniún', 1, ['oinniúin']], ['cabáiste', 2], ['tomáta', 2, ['tomátaí']], ['leitís', 2], ['peasairí', 3, ['pónairí']], ['brocailí', 3], ['cóilis', 4]] },
+{ s: 'Spanish', q: 'Name a vegetable in Spanish.', a: [
+  ['patata', 1], ['zanahoria', 1], ['cebolla', 1], ['tomate', 1], ['lechuga', 2], ['guisantes', 2], ['pepino', 2], ['pimiento', 2], ['ajo', 3], ['coliflor', 3], ['champiñón', 3, ['champiñones']], ['judías verdes', 3], ['berenjena', 4], ['calabacín', 4], ['espinacas', 4], ['puerro', 4]] },
+{ s: 'Spanish', q: 'Name an item of clothing in Spanish.', a: [
+  ['camisa', 1], ['pantalones', 1], ['falda', 1], ['vestido', 1], ['zapatos', 2], ['calcetines', 2], ['chaqueta', 2], ['abrigo', 2], ['jersey', 2], ['corbata', 3], ['gorra', 3], ['botas', 3], ['bufanda', 3], ['guantes', 3], ['sombrero', 4], ['cinturón', 4], ['bañador', 4], ['impermeable', 4]] },
+{ s: 'Spanish', q: 'Name a sport in Spanish.', a: [
+  ['fútbol', 1], ['baloncesto', 1], ['tenis', 1], ['natación', 1], ['ciclismo', 2], ['balonmano', 2], ['atletismo', 2], ['golf', 2], ['esquí', 3], ['voleibol', 3], ['rugby', 3], ['equitación', 3], ['piragüismo', 4], ['esgrima', 4], ['remo', 4], ['vela', 4]] },
+{ s: 'Spanish', q: 'Name a Spanish preposition or phrase of place.', a: [
+  ['en', 1], ['sobre', 1], ['debajo de', 1], ['encima de', 1], ['delante de', 2], ['detrás de', 2], ['entre', 2], ['al lado de', 2], ['cerca de', 3], ['lejos de', 3], ['enfrente de', 3], ['bajo', 4], ['junto a', 4], ['alrededor de', 4], ['dentro de', 4], ['fuera de', 4]] },
+{ s: 'Spanish', q: 'Name a farm animal in Spanish.', a: [
+  ['vaca', 1], ['cerdo', 1], ['oveja', 1], ['gallina', 1], ['caballo', 1], ['cabra', 2], ['burro', 2], ['pato', 2], ['gallo', 2], ['conejo', 3], ['pavo', 3], ['ganso', 3], ['toro', 4], ['cordero', 4], ['ternero', 4], ['pollito', 4]] },
+{ s: 'Spanish', q: 'Name a type of shop in Spanish.', a: [
+  ['panadería', 1], ['carnicería', 1], ['farmacia', 1], ['supermercado', 1], ['pescadería', 2], ['frutería', 2], ['librería', 2], ['pastelería', 2], ['estanco', 3], ['zapatería', 3], ['mercado', 3], ['peluquería', 3], ['charcutería', 4], ['papelería', 4], ['floristería', 4], ['ferretería', 4]] }
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
@@ -1306,53 +1488,53 @@
     },
     '2026-12-10': {
       'Biology': [
-        'Name a blood group (ABO and Rhesus together, like A+).',
-        'Name a bone in the human arm, hand, leg or foot.',
-        'Name an endocrine gland in the human body.',
-        'Name a region of the vertebral column.',
-        'Name one of the 12 cranial nerves.',
+        'Name a part of the human brain.',
+        'Name a part of a bacterial cell.',
+        'Name a part of the human ear.',
+        'Name an organelle or structure found inside a plant or animal cell.',
+        'Name a part of the human digestive system.',
       ],
       'Chemistry': [
-        'Name an element that exists as diatomic molecules.',
-        'Name one of the first ten alkanes.',
-        'Name an alkaline earth metal (Group 2).',
-        'Name a lanthanide (lanthanum to lutetium).',
-        'Name an element whose symbol doesn\'t start with the first letter of its English name.',
+        'Name a homologous series (family) of organic compounds.',
+        'Name an instrumental technique used in chemical analysis.',
+        'Name an acid-base indicator.',
+        'Name a technique for separating mixtures.',
+        'Name a greenhouse gas.',
       ],
       'Physics': [
-        'Name an SI prefix (like kilo- or milli-).',
-        'Name one of the 22 SI derived units with a special name.',
-        'Name a region of the electromagnetic spectrum.',
-        'Name a fundamental particle in the Standard Model.',
-        'Name a colour of the rainbow.',
+        'Name a type of seismic wave.',
+        'Name a wave phenomenon.',
+        'Name a type of lens or mirror.',
+        'Name a vector quantity.',
+        'Name a stage in the life cycle of a star.',
       ],
       'Geography': [
-        'Name a county in Ulster.',
-        'Name a country in the EU.',
-        'Name one of the five Great Lakes of North America.',
-        'Name a country in South America.',
-        'Name a county in Leinster.',
+        'Name a country that borders France.',
+        'Name a county in Connacht.',
+        'Name a type of cloud.',
+        'Name a landform created by glacial erosion.',
+        'Name a country that borders China.',
       ],
       'History': [
-        'Name a British monarch who reigned at any point since 1900.',
-        'Name someone who has been First Minister of Northern Ireland.',
-        'Name someone who has been President of Ireland.',
-        'Name a Tudor monarch of England.',
-        'Name one of the ten countries that joined the EU in 2004.',
+        'Name a British Prime Minister who served between 1945 and 1997.',
+        'Name someone who has been Secretary-General of the United Nations.',
+        'Name a Nazi concentration or extermination camp.',
+        'Name someone who has been President of the European Commission.',
+        'Name a European country that stayed neutral during World War II.',
       ],
       'English': [
-        'Name a character in Romeo and Juliet.',
-        'Name a novel by one of the Brontë sisters.',
-        'Name a play by Shakespeare.',
-        'Name a member of the Bennet family in Pride and Prejudice.',
-        'Name a character in Othello.',
+        'Name a figure of speech or poetic device.',
+        'Name a play by Brian Friel.',
+        'Name a play by J.M. Synge.',
+        'Name a punctuation mark.',
+        'Name a type of noun.',
       ],
       'Maths': [
-        'Name a prime number under 100.',
-        'Name a power of 2 from 1 to 1024.',
-        'Name a multiple of 7 between 50 and 100.',
-        'Name one of the five Platonic solids.',
-        'Name one of the six trigonometric functions.',
+        'Name a unit of length.',
+        'Name a sampling method.',
+        'Name a term used in set theory.',
+        'Name a rule or method used in differentiation.',
+        'Name a type of event in probability.',
       ],
       'Home Economics': [
         'Name a moist method of cooking.',
@@ -1362,11 +1544,11 @@
         'Name a monosaccharide or disaccharide.',
       ],
       'PE': [
-        'Name a type of muscle contraction.',
-        'Name a county that has won the All-Ireland Senior Hurling Championship.',
-        'Name a muscle in the quadriceps or hamstring group.',
-        'Name a sport (or discipline) at the Paris 2024 Olympics.',
-        'Name a country that has won the men\'s FIFA World Cup.',
+        'Name a chamber or major blood vessel of the heart.',
+        'Name a bone of the lower limb.',
+        'Name a position in soccer.',
+        'Name a city that has hosted the Winter Olympics.',
+        'Name a method of fitness training.',
       ],
       'Art': [
         'Name a Cubist artist.',
@@ -1581,6 +1763,99 @@
         'Name a present-tense form of tener.',
         'Name a room in a house, in Spanish.',
         'Name a means of transport in Spanish.',
+      ],
+    },
+    '2026-12-13': {
+      'Biology': [
+        'Name a part of the lymphatic system.',
+        'Name an enzyme involved in digestion in humans.',
+        'Name a piece of equipment used in ecological fieldwork.',
+        'Name a part of the human skin.',
+        'Name a part of a seed.',
+      ],
+      'Chemistry': [
+        'Name a polymer or plastic.',
+        'Name an ore of a metal.',
+        'Name a type of chemical bond or intermolecular force.',
+        'Name a piece of apparatus used in a chemistry laboratory.',
+        'Name a common alloy.',
+      ],
+      'Physics': [
+        'Name a force studied in mechanics.',
+        'Name an instrument used to measure a physical quantity.',
+        'Name a part of an electric motor or generator.',
+        'Name a component used in an electric circuit.',
+        'Name a layer or feature of the Sun.',
+      ],
+      'Geography': [
+        'Name a type of mass movement.',
+        'Name a metamorphic rock.',
+        'Name a country that borders Russia.',
+        'Name a landform created by glacial deposition.',
+        'Name a source of renewable energy.',
+      ],
+      'History': [
+        'Name a member of the Warsaw Pact.',
+        'Name an Irish winner of the Nobel Peace Prize.',
+        'Name a Young Irelander.',
+        'Name one of the 12 founding members of NATO (1949).',
+        'Name a member of the Tripartite Pact (Axis alliance) during World War II.',
+      ],
+      'English': [
+        'Name a character in King Lear.',
+        'Name a novel by George Eliot.',
+        'Name one of the Seven Dwarfs in Disney\'s Snow White.',
+        'Name one of Santa\'s nine famous reindeer.',
+        'Name a collection of poetry by Seamus Heaney.',
+      ],
+      'Maths': [
+        'Name a transformation of the plane.',
+        'Name a three-dimensional solid.',
+        'Name a type of function or graph.',
+        'Name one of the seven Millennium Prize Problems.',
+        'Name a way of displaying statistical data.',
+      ],
+      'Home Economics': [
+        'Name a type of pastry.',
+        'Name a method of payment available to consumers.',
+        'Name an organ or gland involved in human digestion.',
+        'Name a hand sewing stitch.',
+        'Name a type of food additive.',
+      ],
+      'PE': [
+        'Name a track event in athletics.',
+        'Name a classification of bone by shape.',
+        'Name one of the main nutrient groups in the diet.',
+        'Name a competitive swimming stroke.',
+        'Name a principle of training.',
+      ],
+      'Art': [
+        'Name a Renaissance artist.',
+        'Name a drawing or shading technique.',
+        'Name an Abstract Expressionist painter.',
+        'Name a painting by Leonardo da Vinci.',
+        'Name one of Michelangelo\'s sculptures.',
+      ],
+      'French': [
+        'Name a French preposition of place.',
+        'Name an item of clothing in French.',
+        'Name a type of shop in French.',
+        'Name a vegetable in French.',
+        'Name a sport in French.',
+      ],
+      'Irish': [
+        'Name a vegetable in Irish.',
+        'Name an item of clothing in Irish.',
+        'Name a multiple of ten from 10 to 100 in Irish.',
+        'Name a farm animal in Irish.',
+        'Name a drink in Irish.',
+      ],
+      'Spanish': [
+        'Name a vegetable in Spanish.',
+        'Name a sport in Spanish.',
+        'Name a Spanish preposition or phrase of place.',
+        'Name a type of shop in Spanish.',
+        'Name a farm animal in Spanish.',
       ],
     },
   };
