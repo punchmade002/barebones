@@ -186,7 +186,6 @@
     el.innerHTML = `${houseSvg(own ? 136 : 112)}
       <div class="bear-house-panel">
         <strong>${title}</strong><span data-bh-detail>${esc(detail)}</span>
-        <em class="bh-tip">Tap the bear to say hi</em>
         ${own ? `<div class="bh-items" data-bh-items aria-label="Accessories"></div>
         <label class="bh-public"><input type="checkbox" data-bh-public /> Show me on the public leaderboard</label>
         <p class="bh-status" data-bh-status role="status" aria-live="polite"></p>` : ""}
@@ -208,7 +207,6 @@
       if (!me.bear || busy) return;
       busy = true;
       clearTimeout(timer);
-      el.querySelector(".bh-tip")?.remove();
       const r = REACTIONS[turn++ % REACTIONS.length];
       const n = me.bear.groups[r.anim].length;
       let i = 0;

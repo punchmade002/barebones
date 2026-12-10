@@ -965,7 +965,6 @@ details[open] > .usage-user-head::after { transform: rotate(90deg); }
 .bear-house-panel strong { font-size: 1.05rem; font-weight: 800; }
 .bear-house-panel span { font-size: 0.78rem; color: #fdb48a; }
 .bear-house-panel span:empty { display: none; }
-.bh-tip { font-size: 0.72rem; font-style: normal; color: #ffd27a; animation: bh-twinkle 2.4s ease-in-out infinite; }
 .bh-bear { cursor: pointer; outline: none; }
 .bh-bear:focus-visible { outline: 1px solid #ffd27a; }
 .bh-items { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.35rem; width: 100%; margin-top: 0.4rem; }
