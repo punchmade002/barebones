@@ -250,7 +250,6 @@ function planBlockHtml(user) {
   const todays = P.sessionsOn(plan, today);
   const missed = P.missedSessions(plan, today);
   const later = [...new Set(plan.sessions.map((s) => s.date))].filter((d) => d > today);
-  const onTheGo = plan.onTheGo?.find((g) => g.date === today);
   const doneCount = plan.sessions.filter((s) => planMark(plan, s.id).done).length;
   const left = todays.filter((s) => !planMark(plan, s.id).done).reduce((t, s) => t + s.minutes, 0);
 
@@ -297,14 +296,7 @@ function planBlockHtml(user) {
       </div>
       ${todays.length ? `<ol class="plan-today">${todays.map(sessionHtml).join("")}</ol>`
         : `<p class="dash-empty">Nothing planned today.${later[0] ? ` Next up ${planDayName(later[0])}.` : ""}</p>`}
-      ${onTheGo ? `<p class="plan-onthego">${escapeHtml(onTheGo.text)}</p>` : ""}
       ${missedHtml}
-      ${later.length ? `
-        <h3 class="plan-later-head">Rest of the week</h3>
-        <ul class="plan-later">${later.map((d) => `
-          <li><b>${planDayName(d)}</b><span>${plan.sessions.filter((s) => s.date === d)
-            .map((s) => `${escapeHtml(s.subjectTitle)}: ${escapeHtml(s.title)} (${planLength(s.minutes)})`).join(" · ")}</span></li>`).join("")}
-        </ul>` : ""}
       ${plan.last ? `<p class="plan-last">Last week: ${plan.last.done} of ${plan.last.planned} sessions done.</p>` : ""}
     </section>`;
 }
