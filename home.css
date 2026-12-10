@@ -175,10 +175,12 @@ html:not(.bb-signed-in) .auth-in { display: none !important; }
   .feat-body { grid-template-columns: minmax(0, 540px) 1fr; gap: 56px; align-items: center; padding-bottom: 44px; }
 }
 .feat[open] .feat-visual { animation: rise 420ms var(--ease) both; }
-/* scroll plateau (home-features.js): the list pins mid-screen while each feature opens in turn;
-   rows are sized so the list fits on one screen with any feature open */
-.features.plateau .wrap { position: sticky; }
-.features.plateau .feat summary { font-size: var(--feat-font, 40px); padding: 0.3em 0; }   /* JS sizes rows to fit */
+/* scroll plateau (home-features.js): the list pins to the screen and glides up as each
+   feature expands out of its heading; JS sets the shift and each body's height */
+.features.plateau .wrap { position: sticky; top: 0; overflow: clip; }
+.features.plateau .feat { transform: translateY(var(--shift, 0px)); will-change: transform; }
+.features.plateau .feat-body { box-sizing: border-box; overflow: hidden; }
+.features.plateau .feat[open] .feat-visual { animation: none; }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
 
 /* the small, honest pieces of the app shown in each row */
