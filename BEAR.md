@@ -468,7 +468,9 @@ students, so the app decides. Opening the app to studying what you promised is
     something wrong (recall, exam answer, question box, a guess in chat), Bear says what
     was wrong and why, re-teaches that point in two or three lines from the notes (aimed
     at their mistake, an example if it helps), then checks it took with one question box
-    worded differently. Right: move on. Still wrong, or a whole idea missing: then
+    worded differently. The marking and re-teach go in `ask_questions`' `marking` field,
+    drawn above the check question: tested 2026-12-10, Sonnet skipped the marking when
+    asked for it in prose and only a tool field got it written reliably. Right: move on. Still wrong, or a whole idea missing: then
     `guide_review` adds a notes step (in a lesson), or Bear points to that part of the
     notes. One fix-and-check per point, no loops. `guide_review` is the fallback, never
     the first response.
@@ -479,6 +481,13 @@ students, so the app decides. Opening the app to studying what you promised is
     numbers them with their questions, tags the message for marking (Sonnet), and locks
     the boxes ("Sent for marking"). Bear sees which boxes he showed and whether they've
     been answered.
+  - **Reply text beside a shown tool is kept (2026-12-10).** The reply used to be only
+    the model's final turn, so text written in the same turn as a tool call was lost.
+    Now text in a turn that calls a tool that shows something (`SHOWN_TOOLS`: question
+    boxes, checklist, chart, guided study, review, support card) is kept before the final
+    text (`runChat`, and the simulator the same way). Text beside lookups ("let me
+    check the notes") is still dropped. `BEAR_SIM_DEBUG=1` logs each turn's text in the
+    simulator.
   - **Lesson mode (2026-12-10).** While a lesson runs (`body.bear-lesson`) the page is the
     same parts with the distractions hidden: no logo, avatar, timer, Ask Bear, subject
     heading or back link, section tabs, breadcrumbs, card list, notes arrows or Close,

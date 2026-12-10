@@ -186,6 +186,8 @@ Deno.test("checklists and charts are checked, capped, and drawn by the app", asy
   // Question boxes: trimmed, capped at 5 questions of 200 characters, and at least one.
   const qs = readExtra("ask_questions", { questions: ["  What is an enzyme?\n", "", "x".repeat(300), "a", "b", "c", "d"] });
   assertEquals(qs, { type: "questions", title: "Your answers", questions: ["What is an enzyme?", "x".repeat(200), "a", "b", "c"] });
+  assertEquals(readExtra("ask_questions", { questions: ["Why?"], marking: "  Q1 right.\n\n\n\nQ2:   wrong,  it's never proven.\n" }),
+    { type: "questions", title: "Your answers", questions: ["Why?"], marking: "Q1 right.\n\nQ2: wrong, it's never proven." });
   let noQs = false;
   try { readExtra("ask_questions", { questions: [" "] }); } catch { noQs = true; }
   assert(noQs, "no questions is refused");

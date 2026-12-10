@@ -153,6 +153,9 @@ export const TOOLS = [
       type: "object",
       properties: {
         title: { type: "string", description: "Short, e.g. 'Enzymes: from memory'." },
+        marking: { type: "string", description: "Whenever these follow answers they sent: the marking, shown above the " +
+          "questions. Per answer, what they got right and what was wrong or missing and why (the marking scheme's words), " +
+          "then each wrong idea explained again in two or three plain lines. Leave out for fresh questions." },
         questions: { type: "array", items: { type: "string" }, minItems: 1, maxItems: 5, description: "One question each, under 200 characters." },
       },
       required: ["questions"],
@@ -229,7 +232,7 @@ export const TOOLS = [
 // What the chat window draws under Bear's reply: a checklist he wrote, or a chart the browser draws from the student's
 // own data (bear-chat.js), so the numbers are never the model's. readExtra checks the tool input; the simulator reuses it.
 export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" }
-  | { type: "questions"; title: string; questions: string[] }
+  | { type: "questions"; title: string; questions: string[]; marking?: string }
   | { type: "guide"; title: string; steps: GuideStep[]; dropped?: string[] }
   | { type: "guide_review"; chapter: string; outcome: string; title: string; points: string[]; example: boolean };
 export const MAX_EXTRAS = 3; // per reply
@@ -256,7 +259,8 @@ export function readExtra(name: string, input: Record<string, unknown>, map?: Co
   if (name === "ask_questions") {
     const questions = (Array.isArray(input.questions) ? input.questions : []).map((q) => text(q, 200)).filter(Boolean).slice(0, 5);
     if (!questions.length) throw new Error("ask at least one question");
-    return { type: "questions", title: text(input.title, 80) || "Your answers", questions };
+    const marking = String(input.marking ?? "").replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim().slice(0, 3000); // keeps its paragraphs
+    return { type: "questions", title: text(input.title, 80) || "Your answers", questions, ...(marking && { marking }) };
   }
   if (name === "show_checklist") {
     const items = (Array.isArray(input.items) ? input.items : []).map((i) => text(i, 140)).filter(Boolean).slice(0, 10);
@@ -471,10 +475,9 @@ export async function runTool(
         "they got right, then what was missing or wrong, explained in the notes' words. End with one line on the added step.";
     }
     if (extra.type === "questions") {
-      return "The questions are showing under your reply, each with an answer box and a Mark my answers button. What " +
-        "you wrote beside this call (the marking, the re-teach) is shown to them above the boxes, so don't repeat it. " +
-        "Don't write the questions out again or give their answers. If you've said nothing yet, one line to introduce " +
-        "them is enough; if you have, add nothing more.";
+      return "Done: " + (extra.marking ? "your marking and " : "") + "the questions are showing under your reply, each " +
+        "with an answer box and a Mark my answers button. Don't call ask_questions again for them, write them out, give " +
+        "their answers" + (extra.marking ? " or repeat the marking" : "") + ". One short line of reply is enough.";
     }
     return extra.type === "checklist"
       ? "The checklist is showing under your reply, with tick boxes. Don't write its steps again; a line to introduce it is enough."

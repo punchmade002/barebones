@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=25"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=26"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -319,7 +319,7 @@
     typeof x.title === "string" && ID.test(x.chapter) && (x.outcome == null || ID.test(x.outcome)) &&
     (x.outcomes == null || (Array.isArray(x.outcomes) && x.outcomes.every((o) => ID.test(o)))) && Number.isFinite(x.minutes);
   const okExtra = (e) => e?.type === "checklist" ? typeof e.title === "string" && Array.isArray(e.items) && e.items.every((i) => typeof i === "string")
-    : e?.type === "questions" ? typeof e.title === "string" && Array.isArray(e.questions) && e.questions.length > 0 &&
+    : e?.type === "questions" ? typeof e.title === "string" && (e.marking == null || typeof e.marking === "string") && Array.isArray(e.questions) && e.questions.length > 0 &&
       e.questions.length <= 5 && e.questions.every((q) => typeof q === "string")
     : e?.type === "chart" ? ["scores", "week", "chapters"].includes(e.chart)
     : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
@@ -334,7 +334,7 @@
   // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
   const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
     : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
-    : e.type === "questions" ? `\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent ? "" : "\n(not answered yet)"}]`
+    : e.type === "questions" ? `${e.marking ? `\n[Marking shown: ${e.marking}]` : ""}\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent ? "" : "\n(not answered yet)"}]`
     : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
     : `\n[Review added for ${e.outcome}: ${e.points.join("; ")}]`).join("");
 
@@ -665,7 +665,7 @@
   // Bear's questions (ask_questions), a box under each; Mark my answers sends them numbered, on Sonnet (mark: true).
   function questionsHtml(e, at, k) {
     const a = e.answers || [];
-    return `<div class="bear-extra bear-qs"><p class="bear-extra-title">${esc(e.title)}</p><ol>${e.questions.map((q, i) =>
+    return `<div class="bear-extra bear-qs">${e.marking ? `<div class="bear-q-marking">${paragraphs(e.marking)}</div>` : ""}<p class="bear-extra-title">${esc(e.title)}</p><ol>${e.questions.map((q, i) =>
       `<li><label for="bearQ${at}-${k}-${i}">${esc(q)}</label><textarea id="bearQ${at}-${k}-${i}" class="bear-q-box" rows="2" maxlength="500"
         data-qa="${at}.${k}.${i}"${e.sent ? " readonly" : ""} placeholder="${e.sent ? "Left blank" : "Your answer"}">${esc(a[i] || "")}</textarea></li>`).join("")}</ol>
       ${e.sent ? '<p class="bear-extra-note">Sent for marking.</p>'
@@ -843,7 +843,9 @@
       if (mine === gen) {
         // A card already shown for this message (keyword check) isn't repeated.
         items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card",
-          extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra).slice(0, 3) });
+          // the same thing shown twice in one reply (Bear repeating a call) is drawn once
+          extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra)
+            .filter((e, i, all) => all.findIndex((x) => JSON.stringify(x) === JSON.stringify(e)) === i).slice(0, 3) });
         save();
         for (const e of items.at(-1).extras) {
           if (e.type === "guide") startGuide(e);

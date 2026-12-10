@@ -101,6 +101,8 @@ export async function simTurn(o: { subject: string; text: string; session?: stri
         // As runChat: text in a turn that shows something stays in the reply (a turn can arrive over several events).
         const id = ev.message?.id || "";
         if (block.type === "text") (turns[id] ||= { text: "", shown: false }).text += block.text || "";
+        if (block.type === "text" && Deno.env.get("BEAR_SIM_DEBUG")) log(`  text[${id.slice(-6)}] ${JSON.stringify(block.text).slice(0, 200)}`);
+        if (block.type === "thinking" && Deno.env.get("BEAR_SIM_DEBUG")) log(`  thinking[${id.slice(-6)}] ${String(block.thinking).length} chars`);
         if (block.type === "tool_use" && SHOWN_TOOLS.has(String(block.name).replace("mcp__bear__", ""))) (turns[id] ||= { text: "", shown: false }).shown = true;
         if (block.type !== "tool_use") continue;
         if (block.name === "mcp__bear__show_support_card") support = true;
