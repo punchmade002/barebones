@@ -1,9 +1,9 @@
 // Homepage pixel field, ported from groq.com's prose-section field (same noise, numbers and
 // shapes). A slowly drifting 3D value-noise field fills 12px cells in the side gutters; some
 // cells get a dot, ring or nested square punched out in the page colour. The text column is
-// kept clear apart from a few strays. It is fixed to the viewport, behind the content, and
-// only shows over <main>. It freezes while the feature list is on screen and carries on at
-// the FAQ.
+// kept clear and the pixels gather towards the screen edges. It is fixed to the viewport,
+// behind the content, and only shows over <main>. It freezes while the feature list is on
+// screen and carries on at the FAQ.
 (function () {
   'use strict';
   var main = document.querySelector('main');
@@ -12,10 +12,10 @@
   var features = document.getElementById('features');
   var faq = document.querySelector('.faq-section');
 
-  // groq's parameters for this field (their defaults merged with { clearShape: 'column', centerClearFeather: 0.25 })
+  // groq's parameters for this field
   var P = {
     seed: 1337, cellSize: 12, islandNoiseScale: 0.16, islandThreshold: 0.24, noiseSpeed: 0.0027,
-    decorationNoiseScale: 0.4, centerClearFeather: 0.25, strokeWeight: 2,
+    decorationNoiseScale: 0.4, strokeWeight: 2,
     tinyDotSize: 0.13, smallCircleSize: 0.21, mediumCircleSize: 0.55, largeCircleSize: 0.75,
     strokedCircleSize: 0.56, nestedSquareSize: 0.7, nestedCircleSize: 0.41
   };
@@ -82,19 +82,17 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     // groq clears a fixed 384px half-column around its essay; here it's our text column
     var r = wrap.getBoundingClientRect(), cs = getComputedStyle(wrap);
-    clearHalf = (r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) / 2 + 8;
+    // + 8px gap + half a cell: cells are tested at their centre, so this keeps every cell clear
+    clearHalf = (r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) / 2 + 8 + P.cellSize / 2;
     draw();
   }
 
-  // 0 inside the text column, easing up to 1 towards the screen edges; 2% of column cells stray
-  function clearFactor(x, y) {
-    var half = W / 2, r = Math.min(clearHalf, 0.46 * W);
-    var c = Math.max(half - r, 1), h = Math.min(P.centerClearFeather * half, 0.6 * c);
-    var s = clamp((Math.abs(x - half) - r) / h, 0, 1);
-    if (s < 1) {
-      var n = 43758.5453 * Math.sin(127.1 * x + 311.7 * y);
-      if (n - Math.floor(n) < 0.02) s = 1;
-    }
+  // 0 over the text column (no strays), rising across most of the gutter so pixels gather
+  // towards the screen edges. groq eases in over a short feather and lets 2% stray into the column.
+  function clearFactor(x) {
+    var half = W / 2, c = half - clearHalf;
+    if (c <= 0) return 0;
+    var s = clamp((Math.abs(x - half) - clearHalf) / (0.75 * c), 0, 1);   // full strength in the outer quarter
     return s * s * (3 - 2 * s);
   }
 
@@ -115,7 +113,7 @@
     for (var gx = 0; gx < cols; gx++) for (var gy = 0; gy < rows; gy++) {
       var px = ox + gx * size, py = oy + gy * size;
       if (py + size <= m.top || py >= m.bottom) continue;          // only over <main>
-      var t = P.islandThreshold * clearFactor(px + size / 2, py + size / 2);
+      var t = P.islandThreshold * clearFactor(px + size / 2);
       if (t > 0 && noise(gx * P.islandNoiseScale, gy * P.islandNoiseScale, offset) < t) {
         cells.push({ px: px, py: py, cx: px + size / 2, cy: py + size / 2, type: decoration(gx, gy) });
       }
