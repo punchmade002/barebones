@@ -184,8 +184,9 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="./auth-config.js?v=1"></script>
-  <script src="./auth.js?v=13"></script>
+  <script src="./auth.js?v=14"></script>
   <script src="mascot/bear/bear-mascot.js"></script>
+  <script src="leaderboard.js?v=2"></script>
   <script src="daily-game.js?v=4"></script>
   <script>
   (function () {
@@ -811,10 +812,21 @@
       else renderQuestion();
     }
 
+    // Your bear's accessories from the leaderboard (leaderboard.js); dress() keeps them on through every pose
+    function wearOutfit() {
+      var LB = window.BarebonesLeaderboard;
+      if (!LB || !Auth || !Auth.configured || !Auth.rpc) return;
+      Auth.ready().then(function (session) {
+        return session ? Auth.rpc('points_leaderboard', { board: 'all' }) : null;
+      }).then(function (data) {
+        if (data && data.me && data.me.accessories && data.me.accessories.length) LB.dress(bear, data.me.accessories);
+      }).catch(function () {});   // no accessories is fine: he climbs as he is
+    }
+
     // ================================================================ go
     function build() {
       layout(); paintBack(); paintFront(); seedSky();
-      if (!bear) bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' });
+      if (!bear) { bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' }); wearOutfit(); }
       bear.setScale(L.s);
       settle(); stepCamera(true); draw();
     }

@@ -27,7 +27,7 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=159" />
+    <link rel="stylesheet" href="./styles.css?v=160" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=16" />
@@ -99,6 +99,14 @@
             <span id="usageStatsCount" class="profile-row-value"></span>
             <span class="profile-row-chevron" aria-hidden="true">›</span>
           </button>
+          <button id="openLeaderboard" class="profile-row" type="button">
+            <span class="profile-row-label">Leaderboard &amp; friends</span>
+            <span class="profile-row-chevron" aria-hidden="true">›</span>
+          </button>
+          <button id="openBear" class="profile-row" type="button">
+            <span class="profile-row-label">Your bear</span>
+            <span class="profile-row-chevron" aria-hidden="true">↗</span>
+          </button>
           <button id="openStudyPlan" class="profile-row" type="button">
             <span class="profile-row-label">Study plan</span>
             <span id="studyPlanValue" class="profile-row-value"></span>
@@ -168,6 +176,18 @@
           </div>
           <p id="usageSummary" class="usage-summary"></p>
           <div id="usageStatsList" class="inbox-list usage-list"></div>
+        </div>
+        <div id="profileMenuLeaderboard" class="profile-pane hidden">
+          <div class="profile-pane-head">
+            <button class="profile-pane-back" type="button" data-profile-back aria-label="Back to account">‹</button>
+            <span>Leaderboard</span>
+          </div>
+          <div class="inbox-filter usage-range" role="tablist" aria-label="Leaderboard">
+            <button class="inbox-filter-btn active" type="button" role="tab" aria-selected="true" data-lb-board="week">This week</button>
+            <button class="inbox-filter-btn" type="button" role="tab" aria-selected="false" data-lb-board="all">All time</button>
+            <button class="inbox-filter-btn" type="button" role="tab" aria-selected="false" data-lb-board="friends">Friends</button>
+          </div>
+          <div id="leaderboardList" class="inbox-list lb-list" aria-live="polite"></div>
         </div>
       </div>
     </div>
@@ -639,7 +659,7 @@
     <script defer src="./exam-questions-db.js?v=4"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script defer src="./auth-config.js?v=2"></script>
-    <script defer src="./auth.js?v=13"></script>
+    <script defer src="./auth.js?v=14"></script>
     <script defer src="./usage-tracker.js?v=1"></script>
     <!-- Paper guides, one per subject: pipeline/exam-info/<subject>.json rendered by pipeline/exam_info.py -->
     <script defer src="./biology-exam-info.js?v=1"></script>
@@ -670,7 +690,8 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=21"></script>
-    <script defer src="./app.js?v=184"></script>
+    <script defer src="./leaderboard.js?v=2"></script>
+    <script defer src="./app.js?v=185"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>

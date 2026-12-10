@@ -434,6 +434,7 @@ function bindEvents() {
   });
   bindFeedback();
   bindUsageStats();
+  bindLeaderboard();
   els.closeAccountDetails.addEventListener("click", hideAuthPanel);
   els.showSignIn.addEventListener("click", () => showAuthMode("signin"));
   els.closeAuth?.addEventListener("click", () => {
@@ -563,11 +564,12 @@ function showProfilePane(pane) {
     inbox: els.profileMenuInbox,
     usage: els.profileMenuUsage,
     themes: els.profileMenuThemes,
+    leaderboard: document.getElementById("profileMenuLeaderboard"),
   };
   const active = panes[pane] ? pane : "main";
   Object.entries(panes).forEach(([name, el]) => el.classList.toggle("hidden", name !== active));
   els.profileMenu.classList.toggle("profile-menu-wide", active === "subjects" || active === "feedback");
-  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox");
+  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox" || active === "leaderboard");
   els.profileMenu.classList.toggle("profile-menu-usage", active === "usage");
 }
 
@@ -886,6 +888,26 @@ function currentUsageContext() {
   if (els.examTab?.classList.contains("active")) return at("exam");
   if (els.testTab?.classList.contains("active")) return at("test");
   return at("learn");
+}
+
+// Leaderboard, friends and Bear's accessories (leaderboard.js, supabase/leaderboard.sql)
+function bindLeaderboard() {
+  const board = window.BarebonesLeaderboard;
+  if (!board || !accountAuth?.configured) {
+    document.getElementById("openLeaderboard").classList.add("hidden");
+    document.getElementById("openBear").classList.add("hidden");
+    return;
+  }
+  board.init({
+    auth: accountAuth,
+    getPoints: () => computeUserProgress(getCurrentUser()).earned,
+    unlocksAll: () => isFeedbackAdmin,
+  });
+  document.getElementById("openLeaderboard").addEventListener("click", () => {
+    showProfilePane("leaderboard");
+    board.showBoard();
+  });
+  document.getElementById("openBear").addEventListener("click", () => board.showBear()); // full-screen treehouse
 }
 
 function bindUsageStats() {
@@ -6292,6 +6314,7 @@ function scheduleRemoteStudySave() {
       .finally(() => {
         authSaveInFlight = null;
       });
+    window.BarebonesLeaderboard?.sendPoints();
   }, 500);
 }
 

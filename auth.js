@@ -535,7 +535,15 @@
     return data;
   }
 
+  // Leaderboard, friends and bear accessories (supabase/leaderboard.sql, leaderboard.js)
+  async function rpc(name, args) {
+    const { data, error } = await requireClient().rpc(name, args);
+    if (error) throw error;
+    return data;
+  }
+
   window.BarebonesAuth = {
+    rpc,
     submitTreehouseScore,
     treehouseLeaderboard,
     recordUsage,
