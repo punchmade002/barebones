@@ -26,7 +26,7 @@ const PAPER_TOOLS = {
   text: { size: 0.022, colors: ["#1A1916", "#DC2626", "#2563EB"] },
 };
 
-const papersState = { subjectId: "", level: "all" };
+const papersState = { subjectId: "", level: "all", query: "" };
 const viewer = {
   paper: null,
   doc: null,
@@ -98,7 +98,7 @@ function oldCourseTag() {
 
 function openExamPapers(subjectId) {
   if (!hasExamPapers(subjectId)) return;
-  if (papersState.subjectId !== subjectId) papersState.level = "all";
+  if (papersState.subjectId !== subjectId) Object.assign(papersState, { level: "all", query: "" });
   papersState.subjectId = subjectId;
   renderPapersArchive();
   if (!paperList(subjectId)) {
@@ -166,10 +166,20 @@ function renderPapersArchive(failed = false) {
   body.innerHTML = `
     <div class="papers-toolbar">
       <div class="papers-filters" role="group" aria-label="Level">${filters}</div>
+      <input class="papers-search" type="search" placeholder="Search every paper for a word…"
+        aria-label="Search the papers" value="${escapeHtml(papersState.query)}" />
       <span class="papers-count">${shown.filter((p) => p.kind === "papers").length} papers · ${years.length} years</span>
     </div>
-    ${note}
-    <div class="papers-years">${rows}</div>`;
+    <div class="papers-results" aria-live="polite"></div>
+    <div class="papers-browse">${note}<div class="papers-years">${rows}</div></div>`;
+
+  let searchTimer = 0;
+  body.querySelector(".papers-search").addEventListener("input", (event) => {
+    papersState.query = event.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => renderPaperSearch(shown), 250);
+  });
+  renderPaperSearch(shown);
 
   body.querySelectorAll("[data-level]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -180,6 +190,99 @@ function renderPapersArchive(failed = false) {
   body.querySelectorAll("[data-paper]").forEach((button) => {
     button.addEventListener("click", () => {
       openPaperViewer(archive.papers[Number(button.dataset.paper)]);
+    });
+  });
+}
+
+// ── Word search ──────────────────────────────────────────
+
+// exam-papers/<subject>/text.json (scripts/build_paper_search.py): each paper's text, page by page.
+// It shares papers.js's ?v= hash, which changes whenever the paper list does
+const paperTexts = {};
+
+function loadPaperText(subjectId) {
+  paperTexts[subjectId] ||= fetch(window.EXAM_PAPERS[subjectId].list.replace("papers.js", "text.json"))
+    .then((response) => {
+      if (!response.ok) throw new Error(`Search text ${response.status}`);
+      return response.json();
+    })
+    .catch((error) => {
+      delete paperTexts[subjectId];
+      throw error;
+    });
+  return paperTexts[subjectId];
+}
+
+const SEARCH_SHOWN = 200;
+
+// Every place `query` appears in `papers`, newest year first as the archive lists them
+function findInPapers(papers, texts, query) {
+  const re = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  const hits = [];
+  papers.forEach((paper) => {
+    (texts[paper.file] || []).forEach((text, i) => {
+      for (const m of text.matchAll(re)) {
+        hits.push({
+          paper,
+          page: i + 1,
+          before: text.slice(Math.max(0, m.index - 70), m.index),
+          match: m[0],
+          after: text.slice(m.index + m[0].length, m.index + m[0].length + 70),
+        });
+      }
+    });
+  });
+  return hits;
+}
+
+async function renderPaperSearch(papers) {
+  const results = document.querySelector("#papersBody .papers-results");
+  if (!results) return;
+  const subjectId = papersState.subjectId;
+  const query = papersState.query.trim();
+  results.closest("#papersBody").classList.toggle("is-searching", query.length >= 2);
+  if (query.length < 2) {
+    results.innerHTML = "";
+    return;
+  }
+  let texts;
+  try {
+    if (!paperTexts[subjectId]) results.innerHTML = `<p class="papers-status">Loading the papers’ text…</p>`;
+    texts = await loadPaperText(subjectId);
+  } catch (error) {
+    console.error(error);
+    results.innerHTML = `<p class="papers-status">Search couldn’t load. Check your connection and try again.</p>`;
+    return;
+  }
+  // The student kept typing or changed subject while the text loaded
+  if (subjectId !== papersState.subjectId || query !== papersState.query.trim()) return;
+
+  const hits = findInPapers(papers, texts, query);
+  const inPapers = new Set(hits.map((hit) => hit.paper)).size;
+  if (!hits.length) {
+    results.innerHTML = `<p class="papers-status">“${escapeHtml(query)}” isn’t in any of these papers.</p>`;
+    return;
+  }
+  let lastPaper = null;
+  const rows = hits.slice(0, SEARCH_SHOWN).map((hit, i) => {
+    const head = hit.paper === lastPaper ? "" : `
+      <h3 class="papers-hit-paper">${hit.paper.year} · ${LEVEL_NAMES[hit.paper.level] || hit.paper.level} · ${escapeHtml(hit.paper.label)}
+        ${hit.paper.oldCourse ? oldCourseTag() : ""}</h3>`;
+    lastPaper = hit.paper;
+    return `${head}
+      <button class="papers-hit" type="button" data-hit="${i}">
+        <span class="papers-hit-page">p. ${hit.page}</span>
+        <span class="papers-hit-text">…${escapeHtml(hit.before)}<mark>${escapeHtml(hit.match)}</mark>${escapeHtml(hit.after)}…</span>
+      </button>`;
+  }).join("");
+  const more = hits.length > SEARCH_SHOWN ? ` · showing the first ${SEARCH_SHOWN}` : "";
+  results.innerHTML = `
+    <p class="papers-hit-count">${plural(hits.length, "match", "matches")} in ${plural(inPapers, "paper")}${more}</p>
+    ${rows}`;
+  results.querySelectorAll("[data-hit]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const hit = hits[Number(button.dataset.hit)];
+      openPaperViewer(hit.paper, hit.page);
     });
   });
 }
@@ -405,7 +508,7 @@ function loadPdfJs() {
   return pdfjsLoading;
 }
 
-async function openPaperViewer(paper) {
+async function openPaperViewer(paper, startPage = 1) {
   const loadId = ++viewer.loadId;
   viewer.paper = paper;
   viewer.page = 1;
@@ -453,7 +556,7 @@ async function openPaperViewer(paper) {
     viewer.doc = doc;
     setPaperStatus("");
     await buildPageStrip();
-    showPaperPage(1);
+    showPaperPage(startPage);
     // Pick up markup saved from another device without blocking the paper itself
     pullPaperInk(paper.file).then((remoteInk) => {
       if (!remoteInk || loadId !== viewer.loadId) return;

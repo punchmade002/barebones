@@ -1902,6 +1902,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
     ...newestPlan(local, remote),
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
+    loginStreak: window.BarebonesStreak.merge(local.loginStreak, remote.loginStreak),
   };
 }
 
@@ -1946,6 +1947,7 @@ function serializeStudyUser(user) {
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
     english: user?.english, // English picks, own quotes and learned quotes (english.js)
     theme: user?.theme, // applied only while a Scholar/Master plan is active (renderThemePicker)
+    loginStreak: user?.loginStreak, // days in a row signed in (login-streak.js)
   };
 }
 
@@ -2030,6 +2032,8 @@ function triggerLoginAnimation(name) {
 function renderAll() {
   // A new week of Bear's plan when the last one has run out, on any page, so Bear never reads an old week
   if (ensureStudyPlan(getCurrentUser()) && !isLocalPlannerPreview) persist();
+  // Every render, so a tab left open past midnight still counts the new day
+  if (window.BarebonesStreak.markDay(getCurrentUser(), window.BarebonesUsage.localDay(Date.now()))) persist();
   if (openedSubjects.has(selectedSubjectId)) {
     requestSubjectPack(selectedSubjectId).catch((error) => console.error(error));
     requestExamPack(selectedSubjectId);

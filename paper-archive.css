@@ -924,3 +924,59 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
   .pv-foot.is-open,
   .pv-foot:has(:focus-visible) { --thumb-w: 40px; padding-block: 0.45rem; }
 }
+
+/* ── Word search ─────────────────────────────────────── */
+
+.papers-search {
+  flex: 1 1 220px;
+  max-width: 340px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+}
+.papers-search::placeholder { color: var(--muted); }
+.papers-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+
+/* While a search is showing, the year-by-year archive steps aside */
+#papersBody.is-searching .papers-browse { display: none; }
+
+.papers-hit-count {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.papers-hit-paper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.4rem 0 0.35rem;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+
+.papers-hit {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+}
+.papers-hit:hover, .papers-hit:focus-visible { background: var(--panel-2); }
+.papers-hit-page { color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
+.papers-hit mark { background: var(--highlight-orange-soft); color: var(--ink); border-radius: 3px; padding: 0 2px; }

@@ -197,6 +197,7 @@ function renderDashboard() {
   els.dashboard.innerHTML = `
     <header class="dash-head">
       <h1>Hi, ${escapeHtml(user.displayName || user.username)}</h1>
+      ${loginStreakHtml(user)}
       <p>${percent}% of your course learned · ${plural(tests, "test")} passed</p>
     </header>
     ${planBlockHtml(user)}
@@ -208,6 +209,16 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
+}
+
+// Days in a row signed in (login-streak.js), with the best run once it's been beaten
+function loginStreakHtml(user) {
+  const s = user.loginStreak;
+  const count = window.BarebonesStreak.current(s, window.BarebonesUsage.localDay(Date.now()));
+  if (!count) return "";
+  const best = s.best > count ? ` · best ${s.best}` : "";
+  return `<p class="dash-streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 3.2-1.2 5-2.7 6.8C7.8 10.6 6.5 12.4 6.5 15a5.5 5.5 0 0 0 11 0c0-2.3-1-4-2.2-5.4-.3 1.4-1 2.4-2 2.9.4-3.6-.4-7.6-1.3-10.5Z"/></svg>
+    <strong>${plural(count, "day")}</strong> in a row${best}</p>`;
 }
 
 // Bear's week (plan-week.js): today's sessions first, each one tap from its subject and one tap to tick, then any
