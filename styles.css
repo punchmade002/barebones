@@ -8172,7 +8172,7 @@ body { height: 100vh; height: 100dvh; }
 /* ── Treehouse daily game: pixel button in the top bar, between the calculator and the avatar ── */
 /* Styled like the game's own buttons (daily.html): orange, ink outline, bevel, Jersey 10, notched corners.
    A fixed width, so the timer (positioned separately, .timer-widget) knows how far left to sit. */
-:root { --tree-w: 132px; }
+:root { --tree-w: 172px; } /* its natural width (badge + label at 27px) plus a little room for font differences */
 .treehouse-link {
   flex: none;
   width: var(--tree-w);
@@ -8180,11 +8180,11 @@ body { height: 100vh; height: 100dvh; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 0 10px 4px 6px;
+  gap: 10px;
+  padding: 0 16px 4px 7px;
   background: var(--accent);
   color: #fff6d6;
-  font: 400 24px/1 'Jersey 10', 'Courier New', monospace;
+  font: 400 27px/1 'Jersey 10', 'Courier New', monospace;
   letter-spacing: 0.02em;
   white-space: nowrap;
   text-decoration: none;
@@ -8197,8 +8197,9 @@ body { height: 100vh; height: 100dvh; }
 .treehouse-link:focus-visible { outline: 3px dashed #2a1712; outline-offset: 3px; }
 .treehouse-badge {
   position: relative;
-  width: 30px;
-  height: 30px;
+  flex: none;
+  width: 32px;
+  height: 32px;
   display: grid;
   place-items: center;
   margin-bottom: -4px;
@@ -8206,7 +8207,7 @@ body { height: 100vh; height: 100dvh; }
   background: linear-gradient(180deg, #4a2340 0%, #c4523d 55%, #ffb37a 100%);
   box-shadow: inset 0 0 0 2px #2a1712;
 }
-.treehouse-badge svg { display: block; width: 22px; height: 22px; margin-top: 4px; }
+.treehouse-badge svg { display: block; width: 24px; height: 24px; margin-top: 4px; }
 .treehouse-link .treehouse-tick { width: 21px; height: 14px; }
 /* Yellow pixel until today's tree is climbed */
 .treehouse-dot {
