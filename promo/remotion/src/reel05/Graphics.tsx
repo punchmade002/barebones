@@ -1,4 +1,4 @@
-// Reel 05 graphics. One card on the centre line (x 140–940, y 1000–1470), above the captions (y ≈ 1490–1590).
+// Reel 05 graphics. One card on the centre line (x 140–940, y 1112–1582), below the captions (y 1000–1090).
 // Keyframes are frames from the card's start; the comments name the word each one lands on (global frame in brackets).
 import {Audio} from '@remotion/media';
 import React from 'react';
@@ -32,7 +32,7 @@ const Card: React.FC<{readonly length: number; readonly enter?: boolean; readonl
 		<>
 			<div
 				style={{
-					position: 'absolute', left: 140, top: 1000, width: 800, height: 470, overflow: 'hidden',
+					position: 'absolute', left: 140, top: 1112, width: 800, height: 470, overflow: 'hidden',
 					backgroundColor: BONE, border: `6px solid ${INK}`, borderRadius: 32, boxShadow: '0 30px 80px rgba(0,0,0,0.45)',
 					opacity: interpolate(f, [a, a + 2, b - 4, b], [0, 1, 1, 0], clamp),
 					scale: interpolate(f, [a, a + 6, b - 4, b], [0.7, 1, 1, 0.85], {...clamp, easing: snap, output: 'perceptual-scale'}),

@@ -4,7 +4,7 @@
 import {Video} from '@remotion/media';
 import {AbsoluteFill, interpolate, Sequence, Series, staticFile, useCurrentFrame} from 'remotion';
 import {BrandCaptions} from '../BrandCaptions';
-import {CAPTIONS_PLACE, TAN} from '../Features';
+import {TAN} from '../Features';
 import {clamp, out} from '../Graphics';
 import {Countdown, CrunchNotes, Highlighter, Important, Sfx, UsersCounter} from './Graphics';
 import timing from './timing.json';
@@ -37,6 +37,6 @@ export const Reel05 = () => (
 		{/* into the suit: whoosh peaks on the cut, impact on it */}
 		<Sfx at={SUIT - 12} src="sfx-reel05/whoosh" volume={0.35} />
 		<Sfx at={SUIT} src="sfx-reel05/impact" volume={0.5} />
-		<BrandCaptions name="Captions" style={CAPTIONS_PLACE} captions={timing.captions.map((c, i) => (i ? c : {...c, startMs: 0}))} />
+		<BrandCaptions name="Captions" style={{position: 'absolute', left: 0, right: 0, top: 1000}} captions={timing.captions.map((c, i) => (i ? c : {...c, startMs: 0}))} />
 	</AbsoluteFill>
 );
