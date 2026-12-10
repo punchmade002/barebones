@@ -800,5 +800,37 @@ window.EXAM_PAPER_LISTS["chemistry"] = [
   "label": "Marking scheme",
   "file": "exam-papers/chemistry/2002-ordinary-marking-scheme.pdf",
   "oldCourse": true
+ },
+ {
+  "year": 2001,
+  "level": "higher",
+  "kind": "papers",
+  "label": "Exam paper",
+  "file": "exam-papers/chemistry/2001-higher-exam-paper.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2001,
+  "level": "higher",
+  "kind": "scheme",
+  "label": "Marking scheme",
+  "file": "exam-papers/chemistry/2001-higher-marking-scheme.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2001,
+  "level": "ordinary",
+  "kind": "papers",
+  "label": "Exam paper",
+  "file": "exam-papers/chemistry/2001-ordinary-exam-paper.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2001,
+  "level": "ordinary",
+  "kind": "scheme",
+  "label": "Marking scheme",
+  "file": "exam-papers/chemistry/2001-ordinary-marking-scheme.pdf",
+  "oldCourse": true
  }
 ];

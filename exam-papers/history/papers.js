@@ -1040,5 +1040,37 @@ window.EXAM_PAPER_LISTS["history"] = [
   "label": "Later Modern \u00b7 Marking scheme",
   "file": "exam-papers/history/2006-ordinary-later-modern-marking-scheme.pdf",
   "oldCourse": false
+ },
+ {
+  "year": 2005,
+  "level": "higher",
+  "kind": "papers",
+  "label": "Exam paper",
+  "file": "exam-papers/history/2005-higher-exam-paper.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2005,
+  "level": "higher",
+  "kind": "scheme",
+  "label": "Marking scheme",
+  "file": "exam-papers/history/2005-higher-marking-scheme.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2005,
+  "level": "ordinary",
+  "kind": "papers",
+  "label": "Exam paper",
+  "file": "exam-papers/history/2005-ordinary-exam-paper.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2005,
+  "level": "ordinary",
+  "kind": "scheme",
+  "label": "Marking scheme",
+  "file": "exam-papers/history/2005-ordinary-marking-scheme.pdf",
+  "oldCourse": true
  }
 ];

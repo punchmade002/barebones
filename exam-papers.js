@@ -28,10 +28,10 @@ window.EXAM_PAPERS = {
   "chemistry": {
     "course": "2025 specification",
     "firstExamined": 2027,
-    "from": 2002,
+    "from": 2001,
     "to": 2026,
-    "papers": 50,
-    "list": "exam-papers/chemistry/papers.js?v=7e8e3d1d"
+    "papers": 52,
+    "list": "exam-papers/chemistry/papers.js?v=c92acb2e"
   },
   "construction-studies": {
     "course": "current syllabus",
@@ -76,10 +76,10 @@ window.EXAM_PAPERS = {
   "history": {
     "course": "current syllabus",
     "firstExamined": 2006,
-    "from": 2006,
+    "from": 2005,
     "to": 2026,
-    "papers": 82,
-    "list": "exam-papers/history/papers.js?v=47a88679"
+    "papers": 84,
+    "list": "exam-papers/history/papers.js?v=d632a7a2"
   },
   "home-economics": {
     "course": "current syllabus",
