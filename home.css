@@ -349,3 +349,9 @@ footer.site { padding: 56px 0 40px; font-size: 15px; }
   .tw-bear { animation: none; }
   .tw-play { transition: none; }
 }
+
+/* ---------- pixel field in the side gutters below the hero (home-pixels.js draws it) ----------
+   Fixed to the viewport and painted behind the content, like groq's; body isolates so the
+   negative z-index sits above body's background rather than under it. */
+body { isolation: isolate; }
+.px-field { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
