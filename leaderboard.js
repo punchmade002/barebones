@@ -270,6 +270,16 @@
     timer = setTimeout(blink, 1800);
   }
 
+  function sendPoints() {
+    const total = getPoints();
+    if (!auth || !Number.isFinite(total) || total === lastSent) return Promise.resolve();
+    lastSent = total;
+    return auth.rpc("record_points", { total }).catch((e) => {
+      if (!missing(e)) lastSent = null; // try again next save, unless the schema isn't there at all
+      console.warn("Could not save leaderboard points", e);
+    });
+  }
+
   // ── Boards ────────────────────────────────────
   async function showBoard(which = board) {
     board = which;

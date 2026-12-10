@@ -943,28 +943,59 @@ details[open] > .usage-user-head::after { transform: rotate(90deg); }
   inset: 0;
   z-index: 2000;
   background: #140c24;
-  cursor: zoom-out;
   animation: bh-in 0.45s var(--ease) both;
 }
 .bh-scene { display: block; width: 100%; height: 100%; animation: bh-settle 0.9s var(--ease) both; }
-.bear-house-caption {
+.bear-house-panel {
   position: absolute;
   left: 50%;
-  bottom: max(1.4rem, env(safe-area-inset-bottom));
+  bottom: max(1rem, env(safe-area-inset-bottom));
   transform: translateX(-50%);
+  width: min(560px, calc(100% - 1.5rem));
   display: grid;
   justify-items: center;
-  gap: 0.15rem;
-  padding: 0.6rem 1.2rem;
+  gap: 0.2rem;
+  padding: 0.65rem 0.75rem 0.7rem;
   color: #fff8f4;
   text-align: center;
-  white-space: nowrap;
-  background: rgba(20, 12, 36, 0.72);
+  background: rgba(20, 12, 36, 0.84);
   border: 2px solid #3e2016;
   box-shadow: 0 4px 0 #3e2016;
 }
-.bear-house-caption strong { font-size: 1.05rem; font-weight: 800; }
-.bear-house-caption span { font-size: 0.78rem; color: #fdb48a; }
+.bear-house-panel strong { font-size: 1.05rem; font-weight: 800; }
+.bear-house-panel span { font-size: 0.78rem; color: #fdb48a; }
+.bear-house-panel span:empty { display: none; }
+.bh-tip { font-size: 0.72rem; font-style: normal; color: #ffd27a; animation: bh-twinkle 2.4s ease-in-out infinite; }
+.bh-bear { cursor: pointer; outline: none; }
+.bh-bear:focus-visible { outline: 1px solid #ffd27a; }
+.bh-items { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.35rem; width: 100%; margin-top: 0.4rem; }
+.bh-item {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.2rem;
+  min-height: 4.3rem;
+  padding: 0.4rem 0.15rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff8f4;
+  background: #2b1630;
+  border: 2px solid #3e2016;
+  border-radius: 0;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.3);
+}
+.bh-item svg { display: block; }
+.bh-item:hover:not(:disabled) { border-color: #fda042; }
+.bh-item.is-on { background: #7a2843; border-color: #fa4c06; }
+.bh-item:disabled { cursor: not-allowed; opacity: 1; color: #9c8794; }
+.bh-item:disabled svg { filter: grayscale(1) brightness(0.5) opacity(0.45); }
+.bh-item small { font-size: 0.62rem; color: #9c8794; }
+.bh-item small::before { content: "🔒 "; }
+.bh-public { display: flex; align-items: center; gap: 0.45rem; margin-top: 0.35rem; font-size: 0.74rem; color: #fde0cc; cursor: pointer; }
+.bh-public input { width: 0.95rem; height: 0.95rem; accent-color: #fa4c06; }
+.bh-status { margin: 0; font-size: 0.72rem; color: #ff9e8f; }
+.bh-status:empty { display: none; }
 .bear-house-close {
   position: absolute;
   top: max(1rem, env(safe-area-inset-top));
