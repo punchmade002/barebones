@@ -8169,13 +8169,10 @@ body { height: 100vh; height: 100dvh; }
   .tour, .tour *, .tour-hole { animation: none !important; transition: none !important; }
 }
 
-/* ── Treehouse daily game: pixel button in the top bar, between the timer and the calculator ── */
+/* ── Treehouse daily game: pixel button in the top bar, between the calculator and the avatar ── */
 /* Styled like the game's own buttons (daily.html): orange, ink outline, bevel, Jersey 10, notched corners.
    A fixed width, so the timer (positioned separately, .timer-widget) knows how far left to sit. */
-:root { --tree-w: 132px; --back-w: 96px; }
-/* The slot left of the calculator holds Treehouse, or Back (layout.css) inside a subject; the timer sits left of it */
-body { --bar-slot: var(--tree-w); }
-body[data-subject] { --bar-slot: var(--back-w); }
+:root { --tree-w: 132px; }
 .treehouse-link {
   flex: none;
   width: var(--tree-w);
@@ -8230,18 +8227,17 @@ body[data-subject] { --bar-slot: var(--back-w); }
 body.auth-open .treehouse-link { display: none; }
 /* Never inside a subject: the game lives on the dashboard */
 body[data-subject] #treehouseLink { display: none; }
-body .timer-widget { right: calc(1.25rem + 46px + 0.6rem + 46px + 0.6rem + var(--bar-slot) + 0.6rem); }
+body:not([data-subject]) .timer-widget { right: calc(1.25rem + 46px + 0.6rem + 46px + 0.6rem + var(--tree-w) + 0.6rem); }
 /* Phones: the bar is tight, so the button keeps just its pixel badge, at the 38px button height */
 @media (max-width: 640px) {
-  :root { --tree-w: 38px; --back-w: 80px; }
+  :root { --tree-w: 38px; }
   .treehouse-link { height: 38px; padding: 0 0 3px; }
   .treehouse-badge { width: 28px; height: 28px; margin-bottom: -3px; }
   .treehouse-badge svg { width: 20px; height: 20px; margin-top: 3px; }
   .treehouse-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  body .timer-widget { right: calc(1rem + 38px + 0.5rem + 38px + 0.5rem + var(--bar-slot) + 0.5rem); }
+  body:not([data-subject]) .timer-widget { right: calc(1rem + 38px + 0.5rem + 38px + 0.5rem + var(--tree-w) + 0.5rem); }
   /* a running timer stretches left towards the logo: the button steps aside to give it the room */
   body:has(#timerActive:not(.hidden)) .treehouse-link { display: none; }
-  body:has(#timerActive:not(.hidden)) { --back-w: 38px; } /* Back keeps just its arrow (layout.css) */
   body:not([data-subject]):has(#timerActive:not(.hidden)) .timer-widget { right: calc(1rem + 38px + 0.5rem + 38px + 0.5rem); }
 }
 @media (prefers-reduced-motion: reduce) { .treehouse-link { transition: none; } }

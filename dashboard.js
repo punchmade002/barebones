@@ -209,7 +209,7 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
-  window.BarebonesStreakBear.maybeShow(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
+  if (els.dashboard.offsetParent) window.BarebonesStreakBear.maybeShow(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
 }
 
 // Days in a row signed in (login-streak.js): a pixel heart that calls Bear back with it (streak-bear.js)
