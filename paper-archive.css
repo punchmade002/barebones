@@ -980,5 +980,5 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
 .papers-hit:hover, .papers-hit:focus-visible { background: var(--panel-2); }
 .papers-hit-page { display: grid; align-content: start; gap: 0.2rem; color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
 .papers-hit-part { color: var(--accent-ink); font-size: 0.78rem; font-weight: 750; }
-.papers-hit-text { white-space: pre-line; }
+.papers-hit-text { min-width: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .papers-hit mark { background: var(--highlight-orange-soft); color: var(--ink); border-radius: 3px; padding: 0 2px; }
