@@ -209,16 +209,20 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
+  window.BarebonesStreakBear.maybeShow(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
 }
 
-// Days in a row signed in (login-streak.js), with the best run once it's been beaten
+// Days in a row signed in (login-streak.js): a pixel heart that calls Bear back with it (streak-bear.js)
 function loginStreakHtml(user) {
-  const s = user.loginStreak;
-  const count = window.BarebonesStreak.current(s, window.BarebonesUsage.localDay(Date.now()));
+  const count = window.BarebonesStreak.current(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
   if (!count) return "";
-  const best = s.best > count ? ` · best ${s.best}` : "";
-  return `<p class="dash-streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 3.2-1.2 5-2.7 6.8C7.8 10.6 6.5 12.4 6.5 15a5.5 5.5 0 0 0 11 0c0-2.3-1-4-2.2-5.4-.3 1.4-1 2.4-2 2.9.4-3.6-.4-7.6-1.3-10.5Z"/></svg>
-    <strong>${plural(count, "day")}</strong> in a row${best}</p>`;
+  return `<button class="dash-streak" type="button" onclick="replayStreakBear()" aria-label="${plural(count, "day")} in a row. Show Bear">
+    ${window.BarebonesStreakBear.heartSvg(count, "")}<span><strong>${plural(count, "day")}</strong> in a row</span></button>`;
+}
+
+function replayStreakBear() {
+  const user = getCurrentUser();
+  window.BarebonesStreakBear.show(user.loginStreak, window.BarebonesStreak.current(user.loginStreak, window.BarebonesUsage.localDay(Date.now())));
 }
 
 // Bear's week (plan-week.js): today's sessions first, each one tap from its subject and one tap to tick, then any
