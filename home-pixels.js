@@ -1,6 +1,9 @@
-// Homepage pixel field: orange pixels (solid, or outlined with a dot) that pop in, walk a
-// few cells and pop out again in the side gutters below the hero, like groq.com's field.
-// They freeze while the feature list is on screen and start again once the FAQ comes up.
+// Homepage pixel field, ported from groq.com's prose-section field (same noise, numbers and
+// shapes). A slowly drifting 3D value-noise field fills 12px cells in the side gutters; some
+// cells get a dot, ring or nested square punched out in the page colour. The text column is
+// kept clear apart from a few strays. It is fixed to the viewport, behind the content, and
+// only shows over <main>. It freezes while the feature list is on screen and carries on at
+// the FAQ.
 (function () {
   'use strict';
   var main = document.querySelector('main');
@@ -9,165 +12,174 @@
   var features = document.getElementById('features');
   var faq = document.querySelector('.faq-section');
 
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var CELL = 12;              // grid pitch, same as groq's
-  var CLEAR = 16;             // gap kept between pixels and the text column
-  var DENSITY = 1 / 11000;    // live clusters per px² of visible gutter
-  var MAX = 60;
-  // '#' solid pixel, 'o' outlined pixel with a centre dot
-  var SHAPES = ['#', '#', 'o', '##', '#/#', '##/.#', '#./##', '.#/#o', '##/##', '#../.##',
-    'o#', '#./.#', '###', '#/#/#', '.o/#.', '#.#'].map(function (s) {
-    var cells = [];
-    s.split('/').forEach(function (row, r) {
-      for (var c = 0; c < row.length; c++) if (row[c] !== '.') cells.push({ c: c, r: r, o: row[c] === 'o' });
-    });
-    return cells;
-  });
-  var DIRS = [[0, 1], [0, -1], [1, 0], [-1, 0]];
+  // groq's parameters for this field (their defaults merged with { clearShape: 'column', centerClearFeather: 0.25 })
+  var P = {
+    seed: 1337, cellSize: 12, islandNoiseScale: 0.16, islandThreshold: 0.24, noiseSpeed: 0.0027,
+    decorationNoiseScale: 0.4, centerClearFeather: 0.25, strokeWeight: 2,
+    tinyDotSize: 0.13, smallCircleSize: 0.21, mediumCircleSize: 0.55, largeCircleSize: 0.75,
+    strokedCircleSize: 0.56, nestedSquareSize: 0.7, nestedCircleSize: 0.41
+  };
+  // empty, tiny, small, medium, large, stroked, nested: running totals of 56/6/2/7/5/4/12
+  var TYPES = ['empty', 'tiny', 'small', 'medium', 'large', 'stroked', 'nested'];
+  var STEPS = [56, 62, 64, 71, 76, 80, 92], TOTAL = 92;
+  var CIRCLE = { tiny: P.tinyDotSize, small: P.smallCircleSize, medium: P.mediumCircleSize, large: P.largeCircleSize };
+  var FRAME = 1000 / 30;   // groq draws at 30fps
 
+  // ---------- groq's value noise: an LCG-filled lattice, 4 octaves, cosine fade ----------
+  var lattice = new Float64Array(4096);
+  (function () {
+    var state = Math.floor(Math.abs(P.seed)) % 0x100000000;
+    for (var k = 0; k < 4096; k++) {
+      state = (1664525 * state + 0x3c6ef35f) % 0x100000000;
+      lattice[k] = state / 0x100000000;
+    }
+  })();
+  function fade(t) { return 0.5 * (1 - Math.cos(t * Math.PI)); }
+  function noise(x, y, z) {
+    if (x < 0) x = -x; if (y < 0) y = -y; if (z < 0) z = -z;
+    var xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z);
+    var xf = x - xi, yf = y - yi, zf = z - zi, sum = 0, amp = 0.5;
+    for (var o = 0; o < 4; o++) {
+      var e = xi + (yi << 4) + (zi << 8), fx = fade(xf), fy = fade(yf);
+      var d = lattice[e & 4095];
+      d += fx * (lattice[(e + 1) & 4095] - d);
+      var u = lattice[(e + 16) & 4095];
+      u += fx * (lattice[(e + 17) & 4095] - u);
+      d += fy * (u - d);
+      e += 256;
+      u = lattice[e & 4095];
+      u += fx * (lattice[(e + 1) & 4095] - u);
+      var p = lattice[(e + 16) & 4095];
+      p += fx * (lattice[(e + 17) & 4095] - p);
+      u += fy * (p - u);
+      d += fade(zf) * (u - d);
+      sum += d * amp; amp *= 0.5;
+      xi <<= 1; yi <<= 1; zi <<= 1; xf *= 2; yf *= 2; zf *= 2;
+      if (xf >= 1) { xi++; xf--; }
+      if (yf >= 1) { yi++; yf--; }
+      if (zf >= 1) { zi++; zf--; }
+    }
+    return sum;
+  }
+  function clamp(v, a, b) { return Math.min(Math.max(v, a), b); }
+
+  // ---------- canvas ----------
   var canvas = document.createElement('canvas');
   canvas.className = 'px-field';
   canvas.setAttribute('aria-hidden', 'true');
   document.body.prepend(canvas);
   var ctx = canvas.getContext('2d');
-  var color = getComputedStyle(document.documentElement).getPropertyValue('--orange').trim() || '#fa4c06';
+  var css = getComputedStyle(document.documentElement);
+  var FILL = css.getPropertyValue('--orange').trim() || '#fa4c06';
+  var ISLAND = css.getPropertyValue('--bg').trim() || '#d6d4cf';
 
-  var W = 0, H = 0, dpr = 1, sides = [];   // sides: [{ c0, c1 }] usable grid columns, inclusive
-  var clusters = [], clock = 0, last = 0, raf = 0, nextSpawn = 0;
-
-  function rand(a, b) { return a + Math.random() * (b - a); }
+  var W = 0, H = 0, clearHalf = 0, offset = 0;
 
   function resize() {
-    var w = canvas.clientWidth, h = canvas.clientHeight, d = Math.min(2, window.devicePixelRatio || 1);
-    if (w === W && h === H && d === dpr) return;
-    W = w; H = h; dpr = d;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.clientWidth; H = canvas.clientHeight;
     canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // groq clears a fixed 384px half-column around its essay; here it's our text column
     var r = wrap.getBoundingClientRect(), cs = getComputedStyle(wrap);
-    var textL = r.left + parseFloat(cs.paddingLeft), textR = r.right - parseFloat(cs.paddingRight);
-    var lastCol = Math.floor(W / CELL) - 1;
-    sides = [
-      { c0: 0, c1: Math.floor((textL - CLEAR) / CELL) - 1 },
-      { c0: Math.ceil((textR + CLEAR) / CELL), c1: lastCol }
-    ].filter(function (s) { return s.c1 - s.c0 >= 1; });   // phones: no room, no pixels
-    clusters = [];
-    fill(!frozen());   // arriving mid-features: show them at once, since the clock is stopped
-    kick();
+    clearHalf = (r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) / 2 + 8;
+    draw();
   }
 
-  // The part of the viewport where main (not the orange bands) shows, in grid rows.
-  function visibleRows() {
-    var m = main.getBoundingClientRect();
-    return { r0: Math.max(0, Math.ceil(m.top / CELL)), r1: Math.min(Math.floor(H / CELL), Math.floor(m.bottom / CELL)) - 1 };
-  }
-
-  function target(rows) {
-    var cols = 0;
-    sides.forEach(function (s) { cols += s.c1 - s.c0 + 1; });
-    return Math.min(MAX, Math.round(cols * CELL * Math.max(0, rows.r1 - rows.r0 + 1) * CELL * DENSITY));
-  }
-
-  function taken() {
-    var set = {};
-    clusters.forEach(function (k) { k.cells.forEach(function (p) { set[p.c + ',' + p.r] = 1; }); });
-    return set;
-  }
-
-  // Fits in its gutter and keeps a one-cell gap from every other cluster.
-  function fits(cells, side, busy) {
-    for (var i = 0; i < cells.length; i++) {
-      var p = cells[i];
-      if (p.c < side.c0 || p.c > side.c1) return false;
-      for (var dc = -1; dc <= 1; dc++) for (var dr = -1; dr <= 1; dr++) if (busy[(p.c + dc) + ',' + (p.r + dr)]) return false;
+  // 0 inside the text column, easing up to 1 towards the screen edges; 2% of column cells stray
+  function clearFactor(x, y) {
+    var half = W / 2, r = Math.min(clearHalf, 0.46 * W);
+    var c = Math.max(half - r, 1), h = Math.min(P.centerClearFeather * half, 0.6 * c);
+    var s = clamp((Math.abs(x - half) - r) / h, 0, 1);
+    if (s < 1) {
+      var n = 43758.5453 * Math.sin(127.1 * x + 311.7 * y);
+      if (n - Math.floor(n) < 0.02) s = 1;
     }
-    return true;
+    return s * s * (3 - 2 * s);
   }
 
-  function spawn(rows, staggerStart) {
-    if (!sides.length || rows.r1 - rows.r0 < 3) return;
-    var busy = taken();
-    for (var tries = 0; tries < 10; tries++) {
-      var side = sides[Math.random() * sides.length | 0];
-      var shape = SHAPES[Math.random() * SHAPES.length | 0];
-      var c = Math.round(rand(side.c0, side.c1)), r = Math.round(rand(rows.r0, rows.r1));
-      var born = clock + (staggerStart ? rand(0, 1600) : 0), life = reduce ? Infinity : rand(1800, 5200);
-      var cells = shape.map(function (p, i) {
-        return { c: c + p.c, r: r + p.r, o: p.o || Math.random() < 0.12,
-          on: born + i * rand(50, 120), off: born + life + rand(0, 450) };
-      });
-      if (!fits(cells, side, busy)) continue;
-      var walker = !reduce && Math.random() < 0.45;
-      clusters.push({ cells: cells, side: side, dir: walker ? DIRS[Math.random() * 4 | 0] : null,
-        every: rand(180, 380), stepAt: born + rand(300, 700), end: born + life + 500 });
-      return;
-    }
-  }
-
-  function fill(stagger) {
-    var rows = visibleRows(), n = target(rows);
-    for (var i = clusters.length; i < n; i++) spawn(rows, stagger);
-  }
-
-  function step(k) {
-    var moved = k.cells.map(function (p) { return { c: p.c + k.dir[0], r: p.r + k.dir[1], o: p.o, on: p.on, off: p.off }; });
-    var others = {};
-    clusters.forEach(function (o) { if (o !== k) o.cells.forEach(function (p) { others[p.c + ',' + p.r] = 1; }); });
-    if (fits(moved, k.side, others)) k.cells = moved;
-    else k.dir = Math.random() < 0.5 ? DIRS[Math.random() * 4 | 0] : null;   // blocked: turn, or settle
-  }
-
-  function update() {
-    clusters = clusters.filter(function (k) { return k.end > clock; });
-    clusters.forEach(function (k) {
-      if (k.dir && clock >= k.stepAt) { step(k); k.stepAt = clock + k.every; }
-    });
-    var rows = visibleRows();
-    if (clock >= nextSpawn && clusters.length < target(rows)) { spawn(rows, false); nextSpawn = clock + rand(60, 160); }
+  function decoration(gx, gy) {
+    var n = noise((gx + 1000) * P.decorationNoiseScale, (gy + 1000) * P.decorationNoiseScale, offset);
+    var v = clamp((n - 0.2) / 0.6, 0, 1) * TOTAL;
+    for (var k = 0; k < STEPS.length; k++) if (v <= STEPS[k]) return TYPES[k];
+    return 'empty';
   }
 
   function draw() {
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
     var m = main.getBoundingClientRect();
     if (m.bottom <= 0 || m.top >= H) return;
+    var size = P.cellSize, cols = Math.ceil(W / size), rows = Math.ceil(H / size);
+    var ox = (W - cols * size) / 2, oy = (H - rows * size) / 2;   // grid centred, as groq's
+    var cells = [];
+    for (var gx = 0; gx < cols; gx++) for (var gy = 0; gy < rows; gy++) {
+      var px = ox + gx * size, py = oy + gy * size;
+      if (py + size <= m.top || py >= m.bottom) continue;          // only over <main>
+      var t = P.islandThreshold * clearFactor(px + size / 2, py + size / 2);
+      if (t > 0 && noise(gx * P.islandNoiseScale, gy * P.islandNoiseScale, offset) < t) {
+        cells.push({ px: px, py: py, cx: px + size / 2, cy: py + size / 2, type: decoration(gx, gy) });
+      }
+    }
     ctx.save();
     ctx.beginPath(); ctx.rect(0, m.top, W, m.bottom - m.top); ctx.clip();
-    ctx.fillStyle = color;
-    ctx.beginPath();
-    clusters.forEach(function (k) {
-      k.cells.forEach(function (p) {
-        if (clock < p.on || clock >= p.off) return;
-        var x = p.c * CELL, y = p.r * CELL;
-        ctx.rect(x, y, CELL, CELL);
-        if (p.o) { ctx.rect(x + 1.5, y + 1.5, CELL - 3, CELL - 3); ctx.rect(x + 4, y + 4, 4, 4); }   // even-odd: ring, hole, dot
-      });
+    ctx.fillStyle = FILL;
+    cells.forEach(function (c) { ctx.fillRect(c.px, c.py, size + 1, size + 1); });
+    ctx.fillStyle = ISLAND;
+    cells.forEach(function (c) {
+      var d = CIRCLE[c.type];
+      if (!d) return;
+      ctx.beginPath(); ctx.arc(c.cx, c.cy, size * d / 2, 0, 2 * Math.PI); ctx.fill();
     });
-    ctx.fill('evenodd');
+    ctx.strokeStyle = ISLAND; ctx.lineWidth = P.strokeWeight;
+    cells.forEach(function (c) {
+      if (c.type !== 'stroked') return;
+      ctx.beginPath(); ctx.arc(c.cx, c.cy, size * P.strokedCircleSize / 2, 0, 2 * Math.PI); ctx.stroke();
+    });
+    cells.forEach(function (c) {
+      if (c.type !== 'nested') return;
+      var q = size * P.nestedSquareSize;
+      ctx.fillStyle = ISLAND; ctx.fillRect(c.cx - q / 2, c.cy - q / 2, q, q);
+      ctx.beginPath(); ctx.arc(c.cx, c.cy, size * P.nestedCircleSize / 2, 0, 2 * Math.PI);
+      ctx.fillStyle = FILL; ctx.fill();
+    });
     ctx.restore();
   }
+
+  // ---------- running, pausing ----------
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  var raf = 0, last = 0;
 
   // Still while the feature list fills the screen; moving again once the FAQ comes up.
   function frozen() {
     if (!features || !faq) return false;
     return features.getBoundingClientRect().top < H * 0.6 && faq.getBoundingClientRect().top > H * 0.85;
   }
-  function inView() {
+  function running() {
     var m = main.getBoundingClientRect();
-    return m.bottom > 0 && m.top < H;
+    return !reduce.matches && !document.hidden && m.bottom > 0 && m.top < H && !frozen();
   }
 
-  function frame(now) {
+  function tick(now) {
     raf = 0;
-    var dt = Math.min(50, now - last); last = now;
-    var still = reduce || frozen() || !inView() || document.hidden;
-    if (!still) { clock += dt; update(); }
-    else if (reduce) fill(false);   // no motion: just keep the visible gutters filled
+    if (!running()) return;
+    raf = requestAnimationFrame(tick);
+    if (last && now - last < FRAME) return;
+    var dt = last ? now - last : FRAME;
+    last = now;
+    offset += P.noiseSpeed * (dt / (1000 / 60));
     draw();
-    if (!still) raf = requestAnimationFrame(frame);
   }
-  function kick() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+  function wake() {
+    if (raf) return;
+    if (running()) { last = 0; raf = requestAnimationFrame(tick); }
+    else draw();   // paused: still redraw so the edge at the orange bands follows the scroll
+  }
 
-  window.addEventListener('resize', resize);
-  window.addEventListener('scroll', kick, { passive: true });
-  document.addEventListener('visibilitychange', kick);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(canvas);
+  else window.addEventListener('resize', resize);
+  window.addEventListener('scroll', wake, { passive: true });
+  document.addEventListener('visibilitychange', wake);
+  reduce.addEventListener && reduce.addEventListener('change', wake);
   resize();
+  wake();
 })();
