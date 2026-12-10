@@ -49,7 +49,7 @@ function iconHtml(name) {
 // ── Subject page sections ──
 // scripts/subject-pages.cjs runs this file at build time to write each subject page's tiles
 // and placeholders into its HTML, so they show before the app's scripts have loaded.
-const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam", papers: "Exam papers", crunch: "Crunch Mode",
+const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam papers", papers: "Exam papers", crunch: "Crunch Mode",
   course: "Your course", quotes: "Quotes", questions: "Past questions" };
 // English is a personalised course (english.js): the student picks their texts and poets, then learns quotes
 // and works through the Paper 2 questions on them.
@@ -63,10 +63,11 @@ const PAPERS_ONLY_SUBJECTS = {
 // Maths has no flashcards or notes yet; it keeps its chapter → exam questions view.
 // One AAC section per coursework component in aac-guides.js (none for Maths).
 function sectionsFor(subjectId) {
-  const sections = subjectId === "english" ? ["guide", ...ENGLISH_SECTIONS, "papers"]
-    : subjectId in PAPERS_ONLY_SUBJECTS ? ["guide", "aac", "papers"]
-    : subjectId === "maths" ? ["guide", "aac", "exam"]
-    : ["guide", "aac", "flashcards", "notes", "tests", "exam"];
+  // Exam papers first, then the study tools, then the guides
+  const sections = subjectId === "english" ? ["papers", ...ENGLISH_SECTIONS, "guide"]
+    : subjectId in PAPERS_ONLY_SUBJECTS ? ["papers", "guide", "aac"]
+    : subjectId === "maths" ? ["exam", "guide", "aac"]
+    : ["exam", "notes", "flashcards", "tests", "guide", "aac"];
   return sections.flatMap((id) => (id === "aac" ? aacGuidesFor(subjectId).map((a) => a.section) : [id]));
 }
 // A subject with two coursework components (PE, Home Economics) has two guides: aac-guides.js

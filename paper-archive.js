@@ -197,11 +197,13 @@ function renderPapersArchive(failed = false) {
 // ── Word search ──────────────────────────────────────────
 
 // exam-papers/<subject>/text.json (scripts/build_paper_search.py): each paper's text, page by page.
-// It shares papers.js's ?v= hash, which changes whenever the paper list does
+// It shares papers.js's ?v= hash, which changes whenever the paper list does; bump PAPER_TEXT_FORMAT
+// when build_paper_search.py changes how the text is written
 const paperTexts = {};
+const PAPER_TEXT_FORMAT = 3;
 
 function loadPaperText(subjectId) {
-  paperTexts[subjectId] ||= fetch(window.EXAM_PAPERS[subjectId].list.replace("papers.js", "text.json"))
+  paperTexts[subjectId] ||= fetch(`${window.EXAM_PAPERS[subjectId].list.replace("papers.js", "text.json")}&f=${PAPER_TEXT_FORMAT}`)
     .then((response) => {
       if (!response.ok) throw new Error(`Search text ${response.status}`);
       return response.json();
@@ -214,25 +216,74 @@ function loadPaperText(subjectId) {
 }
 
 const SEARCH_SHOWN = 200;
+const ROMAN = /^(?:i{1,3}|iv|vi{0,3}|ix|x)$/i;
+const PART_MAX = 1500; // past this a "part" is really a passage or a scheme page with no labels
 
-// Every place `query` appears in `papers`, newest year first as the archive lists them
+// A line's question label, if it starts with one: "Question 7", "13. Examine…", "(b) Explain…", "2. (a) …", "(ii) …"
+function partLabel(line) {
+  const question = line.match(/^Question\s+(\d{1,2})\b/i);
+  if (question) return { num: question[1] };
+  const m = line.match(/^(?:Q\s?)?(?:(\d{1,2})\.?\s*(?=\()|(\d{1,2})\.\s+(?=\S))?(?:\(([a-z]|[ivx]{1,4})\))?/i);
+  const num = m[1] || m[2];
+  const sub = m[3];
+  if (!num && !sub) return null;
+  return { num, letter: sub && !ROMAN.test(sub) ? sub.toLowerCase() : undefined, roman: sub && ROMAN.test(sub) ? sub.toLowerCase() : undefined };
+}
+
+// The question part around line `at`: from the nearest label above to the next label below, with the
+// labels it sits under ("Q2 (b)(ii)"). Too long or unlabelled, it's the few lines around the match.
+function partAround(lines, labels, at) {
+  let start = at;
+  while (start > 0 && !labels[start]) start -= 1;
+  let end = at + 1;
+  while (end < lines.length && !labels[end]) end += 1;
+  if (!labels[start] || lines.slice(start, end).join("\n").length > PART_MAX) {
+    return { start: Math.max(0, at - 2), end: Math.min(lines.length, at + 3), name: "" };
+  }
+  const chain = {};
+  for (let i = start; i >= 0 && !chain.num; i -= 1) {
+    const label = labels[i];
+    if (!label) continue;
+    if (label.roman && !chain.roman && !chain.letter) chain.roman = label.roman;
+    if (label.letter && !chain.letter) chain.letter = label.letter;
+    if (label.num) chain.num = label.num;
+  }
+  const name = [chain.num && `Q${chain.num}`, [chain.letter, chain.roman].filter(Boolean).map((l) => `(${l})`).join("")]
+    .filter(Boolean).join(" ");
+  return { start, end, name };
+}
+
+// One result per question part that has `query` in it, newest year first as the archive lists them
 function findInPapers(papers, texts, query) {
-  const re = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  const pattern = query.split(/\s+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
+  const re = new RegExp(pattern, "gi");
   const hits = [];
   papers.forEach((paper) => {
     (texts[paper.file] || []).forEach((text, i) => {
-      for (const m of text.matchAll(re)) {
-        hits.push({
-          paper,
-          page: i + 1,
-          before: text.slice(Math.max(0, m.index - 70), m.index),
-          match: m[0],
-          after: text.slice(m.index + m[0].length, m.index + m[0].length + 70),
-        });
-      }
+      re.lastIndex = 0;
+      if (!re.test(text)) return;
+      re.lastIndex = 0; // matchAll below starts from wherever test() left off
+      const lines = text.split("\n");
+      const labels = lines.map(partLabel);
+      const seen = new Set();
+      lines.forEach((line, at) => {
+        // a match that starts on this line, even one running on to the next ("sustainable\ndevelopment")
+        const starts = [...`${line}\n${lines[at + 1] || ""}`.matchAll(re)].some((m) => m.index < line.length);
+        if (!starts) return;
+        const part = partAround(lines, labels, at);
+        if (seen.has(part.start)) return;
+        seen.add(part.start);
+        hits.push({ paper, page: i + 1, name: part.name, text: lines.slice(part.start, part.end).join("\n") });
+      });
     });
   });
-  return hits;
+  return { hits, re };
+}
+
+// The part's text with every match marked, each piece escaped
+function markMatches(text, re) {
+  const split = new RegExp(`(${re.source})`, "gi");
+  return text.split(split).map((piece, i) => (i % 2 ? `<mark>${escapeHtml(piece)}</mark>` : escapeHtml(piece))).join("");
 }
 
 async function renderPaperSearch(papers) {
@@ -257,7 +308,7 @@ async function renderPaperSearch(papers) {
   // The student kept typing or changed subject while the text loaded
   if (subjectId !== papersState.subjectId || query !== papersState.query.trim()) return;
 
-  const hits = findInPapers(papers, texts, query);
+  const { hits, re } = findInPapers(papers, texts, query);
   const inPapers = new Set(hits.map((hit) => hit.paper)).size;
   if (!hits.length) {
     results.innerHTML = `<p class="papers-status">“${escapeHtml(query)}” isn’t in any of these papers.</p>`;
@@ -271,13 +322,13 @@ async function renderPaperSearch(papers) {
     lastPaper = hit.paper;
     return `${head}
       <button class="papers-hit" type="button" data-hit="${i}">
-        <span class="papers-hit-page">p. ${hit.page}</span>
-        <span class="papers-hit-text">…${escapeHtml(hit.before)}<mark>${escapeHtml(hit.match)}</mark>${escapeHtml(hit.after)}…</span>
+        <span class="papers-hit-page">p. ${hit.page}${hit.name ? `<span class="papers-hit-part">${escapeHtml(hit.name)}</span>` : ""}</span>
+        <span class="papers-hit-text">${markMatches(hit.text, re)}</span>
       </button>`;
   }).join("");
   const more = hits.length > SEARCH_SHOWN ? ` · showing the first ${SEARCH_SHOWN}` : "";
   results.innerHTML = `
-    <p class="papers-hit-count">${plural(hits.length, "match", "matches")} in ${plural(inPapers, "paper")}${more}</p>
+    <p class="papers-hit-count">${plural(hits.length, "question part")} in ${plural(inPapers, "paper")}${more}</p>
     ${rows}`;
   results.querySelectorAll("[data-hit]").forEach((button) => {
     button.addEventListener("click", () => {

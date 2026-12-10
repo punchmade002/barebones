@@ -37,14 +37,19 @@ def page_texts(pdf: Path) -> list[str]:
     return [clean_page(p) for p in pages]
 
 
+# Page furniture that would otherwise end up inside a question part
+FOOTER = re.compile(r"^(Leaving Certi?ficate|Page \d+ of \d+$|This question continues|\d{1,3}$)", re.I)
+
+
 def clean_page(page: str) -> str:
     page = re.sub(r"(\w)-\n\s*(\w)", r"\1\2", page)  # "sustain-" / "able" over a line end
     page = re.sub(r"[\ue000-\uf8ff]", " ", page)       # symbol-font bullets and ticks show as boxes
     lines = (re.sub(r"[ \t]+", " ", line).strip() for line in page.split("\n"))
-    return "\n".join(line for line in lines if line)
+    return "\n".join(line for line in lines if line and not FOOTER.match(line))
 
 
-assert clean_page("  (a)   Explain   sustain-\n      able\n\n\n  (b)  Next\uf0d8") == "(a) Explain sustainable\n(b) Next"
+assert clean_page("  (a)   Explain   sustain-\n      able\n\n\n  (b)  Next\uf0d8\n Page 2 of 8\nLeaving Certificate 2026 29") \
+    == "(a) Explain sustainable\n(b) Next"
 
 
 def build(subject: str) -> None:

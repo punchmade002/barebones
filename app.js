@@ -2467,9 +2467,9 @@ function renderSubjectPage() {
   document.getElementById("examBreakdownModal").classList.toggle("hidden", subjectSection !== "guide" && !isAacSection(subjectSection));
   area.dataset.section = subjectSection || "home";
   area.dataset.examView = subjectSection === "exam" && !locked ? examView : "";
-  // The subject heading is the back link: inside a section it steps back to the subject's tiles
-  const back = document.querySelector(".subject-head-back");
-  if (back) {
+  // The back button (and the subject heading, which goes to the same place): inside a section it steps back
+  // to the subject's tiles, on the tiles back to your subjects
+  document.querySelectorAll(".subject-head-back, .subject-back").forEach((back) => {
     back.title = subjectSection ? `Back to ${PAGE_SUBJECT_DATA.title}` : "Back to your subjects";
     // Same path and query, empty hash: a hash change, not a reload
     back.setAttribute("href", subjectSection ? `${location.pathname}${location.search}#` : "app.html");
@@ -2477,7 +2477,9 @@ function renderSubjectPage() {
       back.dataset.wired = "1";
       back.addEventListener("click", stepBackFromHeading);
     }
-  }
+  });
+  const backLabel = document.querySelector(".subject-back-label");
+  if (backLabel) backLabel.textContent = subjectSection ? PAGE_SUBJECT_DATA.title : "Your subjects";
   // The guides carry their own big title, so they skip the subheading (it's empty, so CSS hides it)
   const ownTitle = subjectSection === "guide" || isAacSection(subjectSection);
   if (els.subjectSectionTitle) els.subjectSectionTitle.textContent = ownTitle ? "" : sectionLabel(PAGE_SUBJECT, subjectSection);
@@ -5497,6 +5499,7 @@ function renderFullNotesPage(step = 0) {
 
 function stepFullNotes(step) {
   if (!els.fullNotesScreen.classList.contains("is-paged")) return;
+  if (document.body.classList.contains("bear-lesson")) return; // Bear's lesson keeps them on its subsection (bear-chat.js)
   const outcomes = getSelectedChapter()?.learningOutcomes || [];
   const target = outcomes[outcomes.findIndex((lo) => lo.id === notesOutcomeId) + step];
   if (!target) return;

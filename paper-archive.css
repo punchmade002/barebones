@@ -963,7 +963,7 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
 
 .papers-hit {
   display: grid;
-  grid-template-columns: 3.2rem 1fr;
+  grid-template-columns: 4.6rem 1fr;
   gap: 0.75rem;
   width: 100%;
   padding: 0.6rem 0.75rem;
@@ -978,5 +978,7 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
   cursor: pointer;
 }
 .papers-hit:hover, .papers-hit:focus-visible { background: var(--panel-2); }
-.papers-hit-page { color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
+.papers-hit-page { display: grid; align-content: start; gap: 0.2rem; color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
+.papers-hit-part { color: var(--accent-ink); font-size: 0.78rem; font-weight: 750; }
+.papers-hit-text { white-space: pre-line; }
 .papers-hit mark { background: var(--highlight-orange-soft); color: var(--ink); border-radius: 3px; padding: 0 2px; }

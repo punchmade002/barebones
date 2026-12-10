@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=21"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=23"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -418,6 +418,9 @@
 
   // Back asks first: a lesson stopped by a stray tap is a lesson lost.
   let leaveBtn = null, stopAsk = null, stopBuddy = null;
+  // Escape on the question means Keep going: the dialog cancels itself, but app.js and the paper viewer mustn't also
+  // close what's under it. Capture on window runs before theirs; no preventDefault, so the dialog still closes.
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && stopAsk?.open) e.stopPropagation(); }, true);
   function askStop() {
     if (!guide) return;
     if (!stopAsk) {
@@ -450,7 +453,7 @@
     document.querySelectorAll(".bear-picked").forEach((g) => g.classList.remove("bear-picked"));
     window.closeFullNotes?.();
     renderGuide();
-    launcher?.focus(); // Back, which had focus, is gone
+    (panel && !panel.hidden ? els.input : launcher)?.focus(); // Back, which had focus, is gone
   }
 
   function startGuide(e) {

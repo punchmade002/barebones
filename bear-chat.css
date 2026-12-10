@@ -383,11 +383,11 @@ body.test-open .bear-coach { display: none; }
    the cards or the one picked question, and Bear's card. Navigation, account, timer and extras go; Back is the one
    way out and asks first (.bear-stop). The end test keeps its own Quit, so Back hides under it. */
 body.bear-lesson :is(.brand-mark, .profile-avatar-wrap, #timerWidget, .bear-launch, .subject-head, .exam-views,
-  .exam-guidance, .study-context-back, .workbench-nav, #outcomePicker, .study-card-tools, #flashcardList,
-  #hierarchyPanel, .notes-pager, .full-notes-actions, .exam-mark-btn) { display: none !important; } /* Bear's card has Mark it */
+  .exam-guidance, .study-context-back, .workbench-nav, .study-card-tools, #flashcardList,
+  #hierarchyPanel, .notes-pager, .notes-next-section, .full-notes-actions, .exam-mark-btn, .bear-empty) { display: none !important; } /* Bear's card has Mark it */
 body.bear-lesson #fullNotesTitle { visibility: hidden; } /* repeats the heading under it; its bar is where Back sits */
 body.bear-lesson #examContainer:has(.bear-picked) .exam-group:not(.bear-picked) { display: none; }
-.bear-lesson-back { position: fixed; top: calc(0.9rem + env(safe-area-inset-top)); left: 1rem; z-index: 115; display: inline-flex; align-items: center; gap: 0.35rem; width: auto; min-height: 2.5rem; padding: 0 1.05rem 0 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.9rem; font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); cursor: pointer; }
+.bear-lesson-back { position: fixed; top: calc(0.9rem + env(safe-area-inset-top)); left: 1rem; z-index: 116; display: inline-flex; align-items: center; gap: 0.35rem; width: auto; min-height: 2.5rem; padding: 0 1.05rem 0 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.9rem; font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); cursor: pointer; }
 .bear-lesson-back:hover { border-color: var(--ink); }
 .bear-lesson-back:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 body.test-open .bear-lesson-back { display: none; }
@@ -398,3 +398,6 @@ body.test-open .bear-lesson-back { display: none; }
 .bear-stop p { margin: 0.4rem 0 1.1rem; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
 .bear-stop-actions { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }
 .bear-stop-actions button { width: auto; }
+/* Over a full-screen chat (phones, or Full screen), Back sits in the top-left corner: the chat's title moves clear of it. */
+body.bear-lesson .bear-panel.is-full .bear-head { padding-left: max(7.5rem, calc((100% - 46rem) / 2)); }
+@media (max-width: 640px) { body.bear-lesson .bear-panel .bear-head { padding-left: 7.5rem; } }
