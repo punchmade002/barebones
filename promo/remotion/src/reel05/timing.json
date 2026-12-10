@@ -1,0 +1,492 @@
+{
+ "shots": [
+  {
+   "name": "A",
+   "take": "take08",
+   "trimBefore": 39,
+   "durationInFrames": 77,
+   "from": 0
+  },
+  {
+   "name": "B",
+   "take": "take08",
+   "trimBefore": 118,
+   "durationInFrames": 62,
+   "from": 77
+  },
+  {
+   "name": "C",
+   "take": "take07",
+   "trimBefore": 167,
+   "durationInFrames": 42,
+   "from": 139
+  },
+  {
+   "name": "D",
+   "take": "take07",
+   "trimBefore": 333,
+   "durationInFrames": 100,
+   "from": 181
+  },
+  {
+   "name": "E",
+   "take": "take07",
+   "trimBefore": 506,
+   "durationInFrames": 101,
+   "from": 281
+  },
+  {
+   "name": "F",
+   "take": "take07",
+   "trimBefore": 673,
+   "durationInFrames": 64,
+   "from": 382
+  },
+  {
+   "name": "G",
+   "take": "take07",
+   "trimBefore": 1028,
+   "durationInFrames": 51,
+   "from": 446
+  }
+ ],
+ "captions": [
+  {
+   "text": " The",
+   "startMs": 20,
+   "endMs": 320,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " Leaving",
+   "startMs": 320,
+   "endMs": 638,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " Cert",
+   "startMs": 638,
+   "endMs": 840,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " is",
+   "startMs": 840,
+   "endMs": 1061,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " in",
+   "startMs": 1061,
+   "endMs": 1282,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " 24",
+   "startMs": 1282,
+   "endMs": 1943,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " weeks.",
+   "startMs": 1943,
+   "endMs": 2567,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Put",
+   "startMs": 2583,
+   "endMs": 2742,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " that",
+   "startMs": 2742,
+   "endMs": 2920,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " highlighter",
+   "startMs": 2920,
+   "endMs": 3573,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " down",
+   "startMs": 3573,
+   "endMs": 3851,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " and",
+   "startMs": 3851,
+   "endMs": 3979,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " get",
+   "startMs": 3979,
+   "endMs": 4108,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " serious.",
+   "startMs": 4108,
+   "endMs": 4633,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Now",
+   "startMs": 4657,
+   "endMs": 4711,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " that",
+   "startMs": 4711,
+   "endMs": 4900,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " you've",
+   "startMs": 4900,
+   "endMs": 5171,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " gotten",
+   "startMs": 5171,
+   "endMs": 5455,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " serious,",
+   "startMs": 5455,
+   "endMs": 6033,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Learn",
+   "startMs": 6033,
+   "endMs": 6033,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " the",
+   "startMs": 6033,
+   "endMs": 6202,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " questions",
+   "startMs": 6202,
+   "endMs": 6738,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " that",
+   "startMs": 6738,
+   "endMs": 7065,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " actually",
+   "startMs": 7065,
+   "endMs": 7730,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " come",
+   "startMs": 7730,
+   "endMs": 7888,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " up",
+   "startMs": 7888,
+   "endMs": 7968,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " first",
+   "startMs": 7968,
+   "endMs": 8216,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " with",
+   "startMs": 8216,
+   "endMs": 8424,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Crunch",
+   "startMs": 8424,
+   "endMs": 8940,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " Mode.",
+   "startMs": 8940,
+   "endMs": 9367,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " It",
+   "startMs": 9410,
+   "endMs": 9648,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " grades",
+   "startMs": 9648,
+   "endMs": 9849,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " everything",
+   "startMs": 9849,
+   "endMs": 10471,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " on",
+   "startMs": 10471,
+   "endMs": 10589,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " the",
+   "startMs": 10589,
+   "endMs": 10772,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " course",
+   "startMs": 10772,
+   "endMs": 11184,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " by",
+   "startMs": 11184,
+   "endMs": 11294,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " how",
+   "startMs": 11294,
+   "endMs": 11458,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " likely",
+   "startMs": 11458,
+   "endMs": 11806,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " it",
+   "startMs": 11806,
+   "endMs": 11833,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " is",
+   "startMs": 11833,
+   "endMs": 11860,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " to",
+   "startMs": 11860,
+   "endMs": 12062,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " come",
+   "startMs": 12062,
+   "endMs": 12464,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " up.",
+   "startMs": 12464,
+   "endMs": 12733,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " then",
+   "startMs": 12760,
+   "endMs": 13012,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " hides",
+   "startMs": 13012,
+   "endMs": 13306,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " the",
+   "startMs": 13306,
+   "endMs": 13516,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " rest",
+   "startMs": 13516,
+   "endMs": 13767,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " so",
+   "startMs": 13767,
+   "endMs": 13935,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you",
+   "startMs": 13935,
+   "endMs": 14145,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " stay",
+   "startMs": 14145,
+   "endMs": 14397,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " focused.",
+   "startMs": 14397,
+   "endMs": 14867,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Free",
+   "startMs": 14900,
+   "endMs": 15149,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " now",
+   "startMs": 15149,
+   "endMs": 15356,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " until",
+   "startMs": 15356,
+   "endMs": 15646,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " a",
+   "startMs": 15646,
+   "endMs": 15771,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " thousand",
+   "startMs": 15771,
+   "endMs": 16185,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " users.",
+   "startMs": 16185,
+   "endMs": 16567,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  }
+ ],
+ "total": 497
+}
