@@ -102,8 +102,9 @@ test("words the question already says can be left off; names in the question can
 
 test("each subject gets five different questions a day, and the next day moves on", () => {
   for (const subject of G.SUBJECTS) {
-    const d1 = G.questionsFor(new Date("2026-12-08T12:00:00Z"), subject);
-    const d2 = G.questionsFor(new Date("2026-12-09T12:00:00Z"), subject);
+    // Days past the frozen SCHEDULE, so this tests the live rotation with today's bank.
+    const d1 = G.questionsFor(new Date("2027-01-04T12:00:00Z"), subject);
+    const d2 = G.questionsFor(new Date("2027-01-05T12:00:00Z"), subject);
     assert.equal(new Set(d1).size, G.PER_DAY, subject);
     assert.ok(d1.every((i) => G.BANK[i].s === subject), `${subject} got another subject's question`);
     assert.notDeepEqual(d1, d2, subject);

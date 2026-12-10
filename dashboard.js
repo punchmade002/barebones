@@ -49,7 +49,7 @@ function iconHtml(name) {
 // ── Subject page sections ──
 // scripts/subject-pages.cjs runs this file at build time to write each subject page's tiles
 // and placeholders into its HTML, so they show before the app's scripts have loaded.
-const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam", papers: "Exam papers", crunch: "Crunch Mode",
+const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam papers", papers: "Exam papers", crunch: "Crunch Mode",
   course: "Your course", quotes: "Quotes", questions: "Past questions" };
 // English is a personalised course (english.js): the student picks their texts and poets, then learns quotes
 // and works through the Paper 2 questions on them.
@@ -63,10 +63,11 @@ const PAPERS_ONLY_SUBJECTS = {
 // Maths has no flashcards or notes yet; it keeps its chapter → exam questions view.
 // One AAC section per coursework component in aac-guides.js (none for Maths).
 function sectionsFor(subjectId) {
-  const sections = subjectId === "english" ? ["guide", ...ENGLISH_SECTIONS, "papers"]
-    : subjectId in PAPERS_ONLY_SUBJECTS ? ["guide", "aac", "papers"]
-    : subjectId === "maths" ? ["guide", "aac", "exam"]
-    : ["guide", "aac", "flashcards", "notes", "tests", "exam"];
+  // Exam papers first, then the study tools, then the guides
+  const sections = subjectId === "english" ? ["papers", ...ENGLISH_SECTIONS, "guide"]
+    : subjectId in PAPERS_ONLY_SUBJECTS ? ["papers", "guide", "aac"]
+    : subjectId === "maths" ? ["exam", "guide", "aac"]
+    : ["exam", "notes", "flashcards", "tests", "guide", "aac"];
   return sections.flatMap((id) => (id === "aac" ? aacGuidesFor(subjectId).map((a) => a.section) : [id]));
 }
 // A subject with two coursework components (PE, Home Economics) has two guides: aac-guides.js
@@ -197,7 +198,7 @@ function renderDashboard() {
   els.dashboard.innerHTML = `
     <header class="dash-head">
       <h1>Hi, ${escapeHtml(user.displayName || user.username)}</h1>
-      ${treehouseButtonHtml()}
+      ${loginStreakHtml(user)}
       <p>${percent}% of your course learned · ${plural(tests, "test")} passed</p>
     </header>
     <section class="dash-subjects" aria-labelledby="dashSubjectsTitle">
@@ -208,12 +209,20 @@ function renderDashboard() {
       <ul class="dash-subject-grid">${subjectRows}</ul>
     </section>
     ${studyTimeBlockHtml()}`;
+  if (els.dashboard.offsetParent) window.BarebonesStreakBear.maybeShow(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
 }
 
-// Today's Treehouse, opposite the greeting. Always there: every subject can be climbed once a day.
-function treehouseButtonHtml() {
-  const badge = document.querySelector("#treehouseLink .treehouse-badge")?.outerHTML || "";
-  return `<a class="treehouse-link dash-treehouse" href="daily.html" title="Today's Treehouse: the daily game">${badge}<span class="treehouse-label">Play Treehouse</span></a>`;
+// Days in a row signed in (login-streak.js): a pixel heart that calls Bear back with it (streak-bear.js)
+function loginStreakHtml(user) {
+  const count = window.BarebonesStreak.current(user.loginStreak, window.BarebonesUsage.localDay(Date.now()));
+  if (!count) return "";
+  return `<button class="dash-streak" type="button" onclick="replayStreakBear()" aria-label="${plural(count, "day")} in a row. Show Bear">
+    ${window.BarebonesStreakBear.heartSvg(count, "")}<span><strong>${plural(count, "day")}</strong> in a row</span></button>`;
+}
+
+function replayStreakBear() {
+  const user = getCurrentUser();
+  window.BarebonesStreakBear.show(user.loginStreak, window.BarebonesStreak.current(user.loginStreak, window.BarebonesUsage.localDay(Date.now())));
 }
 
 // The Study time card: every subject on the dashboard, one subject on its own page

@@ -4,6 +4,11 @@
       "source": "/leaving-cert-geography/option-geoecology-soils-and-biomes/one-major-biome-in-detail(/?)",
       "destination": "/leaving-cert-geography/option-geoecology-soils-and-biomes/one-major-biome-in-detail-hot-desert-or-tropical-rainforest/",
       "permanent": true
+    },
+    {
+      "source": "/admin-stats/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

@@ -860,7 +860,7 @@ function startUsageTracking() {
   if (!accountAuth?.configured || !window.BarebonesUsage) return;
   usageTracker = window.BarebonesUsage.startUsageTracker({
     getContext: currentUsageContext,
-    send: (entries) => accountAuth.recordUsage(entries),
+    send: (entries, sessions) => accountAuth.recordUsage(entries, sessions),
   });
 }
 
@@ -1910,6 +1910,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
     onboarding: local.onboarding || remote.onboarding || null,
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
+    loginStreak: window.BarebonesStreak.merge(local.loginStreak, remote.loginStreak),
   };
 }
 
@@ -1936,6 +1937,7 @@ function serializeStudyUser(user) {
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
     english: user?.english, // English picks, own quotes and learned quotes (english.js)
     theme: user?.theme, // applied only while a Scholar/Master plan is active (renderThemePicker)
+    loginStreak: user?.loginStreak, // days in a row signed in (login-streak.js)
   };
 }
 
@@ -2018,6 +2020,8 @@ function triggerLoginAnimation(name) {
 }
 
 function renderAll() {
+  // Every render, so a tab left open past midnight still counts the new day
+  if (window.BarebonesStreak.markDay(getCurrentUser(), window.BarebonesUsage.localDay(Date.now()))) persist();
   if (openedSubjects.has(selectedSubjectId)) {
     requestSubjectPack(selectedSubjectId).catch((error) => console.error(error));
     requestExamPack(selectedSubjectId);
@@ -2403,6 +2407,7 @@ function enterSection() {
   if (isAacSection(subjectSection)) openAacGuide(PAGE_SUBJECT, subjectSection);
   if (subjectSection && subjectSection !== "crunch") openSubjectData(PAGE_SUBJECT);
   renderAll();
+  els.subjectArea.scrollTop = 0;
   els.subjectArea.querySelectorAll(".section-panel, .workbench, .guide-inline").forEach((el) => { el.scrollTop = 0; });
 }
 
@@ -2450,9 +2455,8 @@ function renderSubjectPage() {
   document.getElementById("examBreakdownModal").classList.toggle("hidden", subjectSection !== "guide" && !isAacSection(subjectSection));
   area.dataset.section = subjectSection || "home";
   area.dataset.examView = subjectSection === "exam" && !locked ? examView : "";
-  // The subject heading is the back link: inside a section it steps back to the subject's tiles
-  const back = document.querySelector(".subject-head-back");
-  if (back) {
+  // The back button: inside a section it steps back to the subject's tiles, on the tiles back to your subjects
+  document.querySelectorAll(".subject-back").forEach((back) => {
     back.title = subjectSection ? `Back to ${PAGE_SUBJECT_DATA.title}` : "Back to your subjects";
     // Same path and query, empty hash: a hash change, not a reload
     back.setAttribute("href", subjectSection ? `${location.pathname}${location.search}#` : "app.html");
@@ -2460,7 +2464,7 @@ function renderSubjectPage() {
       back.dataset.wired = "1";
       back.addEventListener("click", stepBackFromHeading);
     }
-  }
+  });
   // The guides carry their own big title, so they skip the subheading (it's empty, so CSS hides it)
   const ownTitle = subjectSection === "guide" || isAacSection(subjectSection);
   if (els.subjectSectionTitle) els.subjectSectionTitle.textContent = ownTitle ? "" : sectionLabel(PAGE_SUBJECT, subjectSection);

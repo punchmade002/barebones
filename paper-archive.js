@@ -26,7 +26,7 @@ const PAPER_TOOLS = {
   text: { size: 0.022, colors: ["#1A1916", "#DC2626", "#2563EB"] },
 };
 
-const papersState = { subjectId: "", level: "all" };
+const papersState = { subjectId: "", level: "all", query: "", kind: "all", filterOpen: false };
 const viewer = {
   paper: null,
   doc: null,
@@ -98,7 +98,7 @@ function oldCourseTag() {
 
 function openExamPapers(subjectId) {
   if (!hasExamPapers(subjectId)) return;
-  if (papersState.subjectId !== subjectId) papersState.level = "all";
+  if (papersState.subjectId !== subjectId) Object.assign(papersState, { level: "all", query: "", kind: "all", filterOpen: false });
   papersState.subjectId = subjectId;
   renderPapersArchive();
   if (!paperList(subjectId)) {
@@ -126,15 +126,11 @@ function renderPapersArchive(failed = false) {
   const archive = { ...summary, papers: list };
 
   const levels = [...new Set(archive.papers.map((p) => p.level))];
-  const shown = archive.papers.filter((p) => papersState.level === "all" || p.level === papersState.level || p.level === "common");
+  const { level: pickedLevel, kind } = papersState;
+  const shown = archive.papers.filter((p) => (pickedLevel === "all" || p.level === pickedLevel || p.level === "common")
+    && (kind === "all" || p.kind === kind));
   const years = [...new Set(shown.map((p) => p.year))];
-
-  // "Both levels" papers belong to every level, so they get no button of their own
-  const filters = ["all", ...levels.filter((level) => level !== "common")].map((level) => `
-    <button class="papers-filter${papersState.level === level ? " is-active" : ""}" type="button"
-      data-level="${level}" aria-pressed="${papersState.level === level}">
-      ${level === "all" ? "All levels" : LEVEL_NAMES[level] || level}
-    </button>`).join("");
+  const count = kind === "scheme" ? plural(shown.length, "marking scheme") : plural(shown.filter((p) => p.kind === "papers").length, "paper");
 
   const note = archive.papers.some((p) => p.oldCourse)
     ? `<p class="papers-note">${oldCourseTag()}
@@ -165,21 +161,225 @@ function renderPapersArchive(failed = false) {
   const body = document.getElementById("papersBody");
   body.innerHTML = `
     <div class="papers-toolbar">
-      <div class="papers-filters" role="group" aria-label="Level">${filters}</div>
-      <span class="papers-count">${shown.filter((p) => p.kind === "papers").length} papers · ${years.length} years</span>
+      <input class="papers-search" type="search" placeholder="Search every paper for a word…"
+        aria-label="Search the papers" value="${escapeHtml(papersState.query)}" />
+      ${filterMenuHtml(levels)}
+      <span class="papers-count">${count} · ${plural(years.length, "year")}</span>
     </div>
-    ${note}
-    <div class="papers-years">${rows}</div>`;
+    <div class="papers-results" aria-live="polite"></div>
+    <div class="papers-browse">${note}<div class="papers-years">${rows}</div></div>`;
 
-  body.querySelectorAll("[data-level]").forEach((button) => {
+  let searchTimer = 0;
+  body.querySelector(".papers-search").addEventListener("input", (event) => {
+    papersState.query = event.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => renderPaperSearch(shown), 250);
+  });
+  renderPaperSearch(shown);
+
+  // A pick redraws the archive and its search with the menu still open, focus back on the option
+  const menu = body.querySelector(".papers-filter-wrap");
+  menu.addEventListener("toggle", () => {
+    papersState.filterOpen = menu.open;
+    if (!menu.open) menu.classList.remove("is-settled"); // so it expands again next time it opens
+  });
+  body.querySelectorAll("[data-filter]").forEach((button) => {
     button.addEventListener("click", () => {
-      papersState.level = button.dataset.level;
+      const { filter, value } = button.dataset;
+      papersState[filter] = value;
       renderPapersArchive();
+      document.querySelector(`#papersBody [data-filter="${filter}"][data-value="${value}"]`)?.focus();
     });
   });
   body.querySelectorAll("[data-paper]").forEach((button) => {
     button.addEventListener("click", () => {
       openPaperViewer(archive.papers[Number(button.dataset.paper)]);
+    });
+  });
+}
+
+// The funnel button and its menu: which level, and papers, marking schemes or both. It filters the
+// year-by-year archive and the search alike; a number on the button says how many filters are on.
+const FUNNEL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg>';
+
+function filterMenuHtml(levels) {
+  const { level, kind } = papersState;
+  const on = (level !== "all") + (kind !== "all");
+  const option = (filter, value, label) => `
+    <button class="papers-option" type="button" data-filter="${filter}" data-value="${value}"
+      aria-pressed="${papersState[filter] === value}">${label}</button>`;
+  // "Both levels" papers belong to every level, so they get no option of their own
+  const levelOptions = ["all", ...levels.filter((l) => l !== "common")]
+    .map((l) => option("level", l, l === "all" ? "All levels" : LEVEL_NAMES[l] || l)).join("");
+  const kindOptions = SEARCH_KINDS.map(([k, label]) => option("kind", k, label)).join("");
+  return `
+    <details class="papers-filter-wrap${papersState.filterOpen ? " is-settled" : ""}"${papersState.filterOpen ? " open" : ""}>
+      <summary class="papers-filter-button">${FUNNEL_ICON}<span>Filter</span>${on ? `<span class="papers-filter-badge" aria-label="${on} on">${on}</span>` : ""}</summary>
+      <div class="papers-filter-menu">
+        <p class="papers-filter-title" id="papersLevelTitle">Level</p>
+        <div class="papers-filter-options" role="group" aria-labelledby="papersLevelTitle">${levelOptions}</div>
+        <p class="papers-filter-title" id="papersKindTitle">Show</p>
+        <div class="papers-filter-options" role="group" aria-labelledby="papersKindTitle">${kindOptions}</div>
+      </div>
+    </details>`;
+}
+
+// A click outside the menu or Escape closes it
+document.addEventListener("click", (event) => {
+  const menu = document.querySelector(".papers-filter-wrap[open]");
+  // a pick redraws the menu, leaving the clicked option detached: that isn't a click outside
+  if (menu && event.target.isConnected && !menu.contains(event.target)) menu.open = false;
+});
+document.addEventListener("keydown", (event) => {
+  const menu = document.querySelector(".papers-filter-wrap[open]");
+  if (event.key !== "Escape" || !menu) return;
+  menu.open = false;
+  menu.querySelector("summary").focus();
+});
+
+// ── Word search ──────────────────────────────────────────
+
+// exam-papers/<subject>/text.json (scripts/build_paper_search.py): each paper's text, page by page.
+// It shares papers.js's ?v= hash, which changes whenever the paper list does; bump PAPER_TEXT_FORMAT
+// when build_paper_search.py changes how the text is written
+const paperTexts = {};
+const PAPER_TEXT_FORMAT = 3;
+
+function loadPaperText(subjectId) {
+  paperTexts[subjectId] ||= fetch(`${window.EXAM_PAPERS[subjectId].list.replace("papers.js", "text.json")}&f=${PAPER_TEXT_FORMAT}`)
+    .then((response) => {
+      if (!response.ok) throw new Error(`Search text ${response.status}`);
+      return response.json();
+    })
+    .catch((error) => {
+      delete paperTexts[subjectId];
+      throw error;
+    });
+  return paperTexts[subjectId];
+}
+
+const SEARCH_SHOWN = 200;
+// Papers, marking schemes or both (papers.js "kind"), as the filter menu offers them
+const SEARCH_KINDS = [["all", "Papers and marking schemes"], ["papers", "Exam papers only"], ["scheme", "Marking schemes only"]];
+const ROMAN = /^(?:i{1,3}|iv|vi{0,3}|ix|x)$/i;
+const PART_MAX = 1500; // past this a "part" is really a passage or a scheme page with no labels
+
+// A line's question label, if it starts with one: "Question 7", "13. Examine…", "(b) Explain…", "2. (a) …", "(ii) …"
+function partLabel(line) {
+  const question = line.match(/^Question\s+(\d{1,2})\b/i);
+  if (question) return { num: question[1] };
+  const m = line.match(/^(?:Q\s?)?(?:(\d{1,2})\.?\s*(?=\()|(\d{1,2})\.\s+(?=\S))?(?:\(([a-z]|[ivx]{1,4})\))?/i);
+  const num = m[1] || m[2];
+  const sub = m[3];
+  if (!num && !sub) return null;
+  return { num, letter: sub && !ROMAN.test(sub) ? sub.toLowerCase() : undefined, roman: sub && ROMAN.test(sub) ? sub.toLowerCase() : undefined };
+}
+
+// The question part around line `at`: from the nearest label above to the next label below, with the
+// labels it sits under ("Q2 (b)(ii)"). Too long or unlabelled, it's the few lines around the match.
+function partAround(lines, labels, at) {
+  let start = at;
+  while (start > 0 && !labels[start]) start -= 1;
+  let end = at + 1;
+  while (end < lines.length && !labels[end]) end += 1;
+  if (!labels[start] || lines.slice(start, end).join("\n").length > PART_MAX) {
+    return { start: Math.max(0, at - 2), end: Math.min(lines.length, at + 3), name: "" };
+  }
+  const chain = {};
+  for (let i = start; i >= 0 && !chain.num; i -= 1) {
+    const label = labels[i];
+    if (!label) continue;
+    if (label.roman && !chain.roman && !chain.letter) chain.roman = label.roman;
+    if (label.letter && !chain.letter) chain.letter = label.letter;
+    if (label.num) chain.num = label.num;
+  }
+  const name = [chain.num && `Q${chain.num}`, [chain.letter, chain.roman].filter(Boolean).map((l) => `(${l})`).join("")]
+    .filter(Boolean).join(" ");
+  return { start, end, name };
+}
+
+// One result per question part that has `query` in it, newest year first as the archive lists them
+function findInPapers(papers, texts, query) {
+  const pattern = query.split(/\s+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
+  const re = new RegExp(pattern, "gi");
+  const hits = [];
+  papers.forEach((paper) => {
+    (texts[paper.file] || []).forEach((text, i) => {
+      re.lastIndex = 0;
+      if (!re.test(text)) return;
+      re.lastIndex = 0; // matchAll below starts from wherever test() left off
+      const lines = text.split("\n");
+      const labels = lines.map(partLabel);
+      const seen = new Set();
+      lines.forEach((line, at) => {
+        // a match that starts on this line, even one running on to the next ("sustainable\ndevelopment")
+        const starts = [...`${line}\n${lines[at + 1] || ""}`.matchAll(re)].some((m) => m.index < line.length);
+        if (!starts) return;
+        const part = partAround(lines, labels, at);
+        if (seen.has(part.start)) return;
+        seen.add(part.start);
+        hits.push({ paper, page: i + 1, name: part.name, text: lines.slice(part.start, part.end).join("\n") });
+      });
+    });
+  });
+  return { hits, re };
+}
+
+// The part's text with every match marked, each piece escaped
+function markMatches(text, re) {
+  const split = new RegExp(`(${re.source})`, "gi");
+  return text.split(split).map((piece, i) => (i % 2 ? `<mark>${escapeHtml(piece)}</mark>` : escapeHtml(piece))).join("");
+}
+
+async function renderPaperSearch(papers) {
+  const results = document.querySelector("#papersBody .papers-results");
+  if (!results) return;
+  const subjectId = papersState.subjectId;
+  const query = papersState.query.trim();
+  results.closest("#papersBody").classList.toggle("is-searching", query.length >= 2);
+  if (query.length < 2) {
+    results.innerHTML = "";
+    return;
+  }
+  let texts;
+  try {
+    if (!paperTexts[subjectId]) results.innerHTML = `<p class="papers-status">Loading the papers’ text…</p>`;
+    texts = await loadPaperText(subjectId);
+  } catch (error) {
+    console.error(error);
+    results.innerHTML = `<p class="papers-status">Search couldn’t load. Check your connection and try again.</p>`;
+    return;
+  }
+  // The student kept typing or changed subject while the text loaded
+  if (subjectId !== papersState.subjectId || query !== papersState.query.trim()) return;
+
+  const { kind } = papersState;
+  const { hits, re } = findInPapers(papers, texts, query); // already filtered by level and kind
+  const inPapers = new Set(hits.map((hit) => hit.paper)).size;
+  if (!hits.length) {
+    results.innerHTML = `<p class="papers-status">“${escapeHtml(query)}” isn’t in any of these ${kind === "scheme" ? "marking schemes" : "papers"}.</p>`;
+    return;
+  }
+  let lastPaper = null;
+  const rows = hits.slice(0, SEARCH_SHOWN).map((hit, i) => {
+    const head = hit.paper === lastPaper ? "" : `
+      <h3 class="papers-hit-paper">${hit.paper.year} · ${LEVEL_NAMES[hit.paper.level] || hit.paper.level} · ${escapeHtml(hit.paper.label)}
+        ${hit.paper.oldCourse ? oldCourseTag() : ""}</h3>`;
+    lastPaper = hit.paper;
+    return `${head}
+      <button class="papers-hit" type="button" data-hit="${i}">
+        <span class="papers-hit-page">p. ${hit.page}${hit.name ? `<span class="papers-hit-part">${escapeHtml(hit.name)}</span>` : ""}</span>
+        <span class="papers-hit-text">${markMatches(hit.text, re)}</span>
+      </button>`;
+  }).join("");
+  const more = hits.length > SEARCH_SHOWN ? ` · showing the first ${SEARCH_SHOWN}` : "";
+  results.innerHTML = `
+    <p class="papers-hit-count">${plural(hits.length, "question part")} in ${plural(inPapers, kind === "scheme" ? "marking scheme" : "paper")}${more}</p>
+    ${rows}`;
+  results.querySelectorAll("[data-hit]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const hit = hits[Number(button.dataset.hit)];
+      openPaperViewer(hit.paper, hit.page);
     });
   });
 }
@@ -405,7 +605,7 @@ function loadPdfJs() {
   return pdfjsLoading;
 }
 
-async function openPaperViewer(paper) {
+async function openPaperViewer(paper, startPage = 1) {
   const loadId = ++viewer.loadId;
   viewer.paper = paper;
   viewer.page = 1;
@@ -453,7 +653,7 @@ async function openPaperViewer(paper) {
     viewer.doc = doc;
     setPaperStatus("");
     await buildPageStrip();
-    showPaperPage(1);
+    showPaperPage(startPage);
     // Pick up markup saved from another device without blocking the paper itself
     pullPaperInk(paper.file).then((remoteInk) => {
       if (!remoteInk || loadId !== viewer.loadId) return;

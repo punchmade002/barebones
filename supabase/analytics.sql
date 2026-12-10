@@ -1,0 +1,126 @@
+-- Expanded user stats. Run in the Supabase SQL editor after usage.sql (it uses
+-- public.is_admin() from feedback.sql). Safe to re-run.
+--
+-- Adds visits (sessions) on top of usage_time, and one admin-only export that
+-- the stats dashboard (admin-stats/index.html, never deployed) reads.
+--
+-- A visit is a run of active time with no gap over 30 minutes. The browser
+-- keeps its running total and re-sends it; the server keeps the largest value,
+-- so re-sending is harmless.
+
+create table if not exists public.usage_sessions (
+  id uuid primary key,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  started_at timestamptz not null,
+  ended_at timestamptz not null,
+  seconds integer not null default 0 check (seconds >= 0 and seconds <= 43200),
+  device text not null default 'desktop' check (device in ('mobile', 'tablet', 'desktop')),
+  screens text[] not null default '{}'
+);
+
+create index if not exists usage_sessions_started_idx on public.usage_sessions (started_at);
+create index if not exists usage_sessions_user_idx on public.usage_sessions (user_id);
+
+alter table public.usage_sessions enable row level security;
+revoke all on public.usage_sessions from anon, authenticated;
+
+-- Revenue: the run-rate chart needs to know when each paid plan started and
+-- what it is worth per month. The Stripe webhook that writes entitlements
+-- should set mrr_cents: the monthly price, or an annual price / 12 (1299 for
+-- Scholar monthly). Trials count as 0 until they convert.
+alter table public.entitlements add column if not exists created_at timestamptz not null default now();
+alter table public.entitlements add column if not exists mrr_cents integer check (mrr_cents is null or mrr_cents >= 0);
+
+-- sessions: [{"id":"<uuid>","start":<ms>,"last":<ms>,"seconds":312,"device":"mobile","screens":["learn","test"]}, ...]
+create or replace function public.record_sessions(sessions jsonb)
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  author_id uuid := auth.uid();
+  s jsonb;
+  s_id uuid;
+  s_start timestamptz;
+  s_end timestamptz;
+  s_seconds integer;
+  s_device text;
+  s_screens text[];
+begin
+  if author_id is null then
+    raise exception 'Sign in to record usage.';
+  end if;
+  if sessions is null or jsonb_typeof(sessions) <> 'array' then
+    return;
+  end if;
+  if jsonb_array_length(sessions) > 50 then
+    raise exception 'Too many sessions in one call.';
+  end if;
+
+  for s in select value from jsonb_array_elements(sessions) loop
+    begin
+      s_id := (s->>'id')::uuid;
+      s_start := to_timestamp((s->>'start')::numeric / 1000);
+      s_end := to_timestamp((s->>'last')::numeric / 1000);
+      s_seconds := least(floor((s->>'seconds')::numeric)::integer, 43200);
+      s_screens := array(
+        select distinct x from jsonb_array_elements_text(coalesce(s->'screens', '[]'::jsonb)) x
+        where x ~ '^[a-z0-9-]{1,40}$' limit 20
+      );
+    exception when others then
+      continue;
+    end;
+    if s_id is null or s_seconds is null or s_seconds <= 0
+      or s_end < s_start
+      or s_end > now() + interval '1 day'
+      or s_start < now() - interval '30 days' then
+      continue;
+    end if;
+    s_device := case when s->>'device' in ('mobile', 'tablet', 'desktop') then s->>'device' else 'desktop' end;
+
+    insert into public.usage_sessions (id, user_id, started_at, ended_at, seconds, device, screens)
+    values (s_id, author_id, s_start, s_end, s_seconds, s_device, s_screens)
+    on conflict (id) do update
+      set ended_at = greatest(public.usage_sessions.ended_at, excluded.ended_at),
+          seconds = greatest(public.usage_sessions.seconds, excluded.seconds),
+          screens = array(select distinct unnest(public.usage_sessions.screens || excluded.screens))
+      -- Someone else's session id is left alone.
+      where public.usage_sessions.user_id = author_id;
+  end loop;
+end;
+$$;
+
+-- Everything the dashboard needs in one call, as compact arrays:
+--   users:    [id, username, joined_at]
+--   usage:    [user_id, day, subject, screen, seconds]
+--   sessions: [user_id, started_at, seconds, device, screens]
+--   plans:    [user_id, product_key, status, created_at, updated_at, mrr_cents]
+-- shortcut: returns raw rows and the dashboard aggregates them; fine to ~200k
+-- usage rows, past that move the sums into SQL.
+create or replace function public.admin_analytics()
+returns jsonb
+language plpgsql
+security definer
+set search_path = ''
+stable
+as $$
+begin
+  if not public.is_admin() then
+    raise exception 'Only admins can read analytics.';
+  end if;
+
+  return jsonb_build_object(
+    'generated_at', now(),
+    'users', coalesce((select jsonb_agg(jsonb_build_array(p.id, p.username, p.created_at)) from public.profiles p), '[]'),
+    'usage', coalesce((select jsonb_agg(jsonb_build_array(t.user_id, t.day, t.subject, t.screen, t.seconds)) from public.usage_time t), '[]'),
+    'sessions', coalesce((select jsonb_agg(jsonb_build_array(s.user_id, s.started_at, s.seconds, s.device, s.screens)) from public.usage_sessions s), '[]'),
+    'plans', coalesce((select jsonb_agg(jsonb_build_array(e.user_id, e.product_key, e.status, e.created_at, e.updated_at, e.mrr_cents)) from public.entitlements e), '[]')
+  );
+end;
+$$;
+
+revoke all on function public.record_sessions(jsonb) from public;
+revoke all on function public.admin_analytics() from public;
+grant execute on function public.record_sessions(jsonb) to authenticated;
+grant execute on function public.admin_analytics() to authenticated;
