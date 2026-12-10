@@ -1,7 +1,7 @@
 // One Bear turn on your Claude subscription through Claude Code, shared by chat.ts (terminal) and server.ts (the app's
 // chat window on localhost). Same model, system prompt, course map and tools as the live bear-chat function; the
 // knowledge map runs on PGlite (tools-server.ts). See chat.ts for how this differs from live.
-import { type CourseMap, type Extra, joinReply, LOST, MAX_EXTRAS, MAX_STEPS, MODEL, readExtra, REFUSED, SHOWN_TOOLS } from "../../supabase/functions/bear-chat/bear.ts";
+import { type CourseMap, type Extra, joinReply, LOST, MAX_EXTRAS, MAX_STEPS, MODEL, readExtra, REFUSED } from "../../supabase/functions/bear-chat/bear.ts";
 
 const ROOT = decodeURIComponent(new URL("../../", import.meta.url).pathname);
 export const DATA = `${ROOT}pipeline/_data/kb`;
@@ -103,12 +103,13 @@ export async function simTurn(o: { subject: string; text: string; session?: stri
         if (block.type === "text") (turns[id] ||= { text: "", shown: false }).text += block.text || "";
         if (block.type === "text" && Deno.env.get("BEAR_SIM_DEBUG")) log(`  text[${id.slice(-6)}] ${JSON.stringify(block.text).slice(0, 200)}`);
         if (block.type === "thinking" && Deno.env.get("BEAR_SIM_DEBUG")) log(`  thinking[${id.slice(-6)}] ${String(block.thinking).length} chars`);
-        if (block.type === "tool_use" && SHOWN_TOOLS.has(String(block.name).replace("mcp__bear__", ""))) (turns[id] ||= { text: "", shown: false }).shown = true;
         if (block.type !== "tool_use") continue;
-        if (block.name === "mcp__bear__show_support_card") support = true;
+        const turn = (turns[id] ||= { text: "", shown: false });
+        if (block.name === "mcp__bear__show_support_card") support = turn.shown = true;
         try { // the tools server checks the same input and tells Bear; here it's only collected, as live does
           const e = readExtra(String(block.name).replace("mcp__bear__", ""), (block.input || {}) as Record<string, unknown>, courseMap(o.subject));
-          if (e && extras.length < MAX_EXTRAS && !(e.type === "guide_review" && !o.guiding)) extras.push(e); // as runTool refuses it
+          // as runTool refuses it; the turn's text is kept only when something was shown, as runChat
+          if (e && extras.length < MAX_EXTRAS && !(e.type === "guide_review" && !o.guiding)) turn.shown = Boolean(extras.push(e));
         } catch { /* bad input: the tools server returns the error to Bear */ }
         log(`  → ${String(block.name).replace("mcp__bear__", "")} ${JSON.stringify(block.input)}`);
       }

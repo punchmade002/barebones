@@ -403,7 +403,8 @@ students, so the app decides. Opening the app to studying what you promised is
   shows the totals, each subject's hours a week (no "to your goal" totals) and a **Day
   by day** table: a column per day with its study time; hovering a day (tapping on
   phones, a second tap unpins) shows which subjects that day's time goes on, from the
-  same `buildWeek` the real plan uses. The rules aren't listed on screen any more
+  same `buildWeek` the real plan uses (a close preview: the real week also carries on
+  from last week's plan). The rules aren't listed on screen any more
   ("How Bear shaped it" removed); they still go to Bear in the outline. Scope is per subject: "Study
   everything" or "Skip some", which opens that subject's chapters to tap off
   (subjects with no chapter list skip whole). After the week summary comes the
@@ -463,7 +464,10 @@ students, so the app decides. Opening the app to studying what you promised is
     me on …" once; Bear reads the subsection (`get_section`) and asks 2 to 4 short
     questions on what they just read (a definition, a step in a process, a named example,
     a cause and effect) in question boxes, without the answers. The answers are marked
-    per question on Sonnet.
+    per question on Sonnet. "Quiz me" is sent again (on entering the step or Ask Bear)
+    until his question boxes are actually in the chat, so a New chat or a reload mid-
+    request doesn't leave the step without questions. Other chat messages on a recall
+    step aren't treated as answers: Bear answers them, on Haiku.
   - **Wrong answers are fixed on the spot (2026-12-10).** Anywhere a student gets
     something wrong (recall, exam answer, question box, a guess in chat), Bear says what
     was wrong and why, re-teaches that point in two or three lines from the notes (aimed
@@ -486,7 +490,8 @@ students, so the app decides. Opening the app to studying what you promised is
     Now text in a turn that calls a tool that shows something (`SHOWN_TOOLS`: question
     boxes, checklist, chart, guided study, review, support card) is kept before the final
     text (`runChat`, and the simulator the same way). Text beside lookups ("let me
-    check the notes") is still dropped. `BEAR_SIM_DEBUG=1` logs each turn's text in the
+    check the notes") is still dropped, and so is text beside a shown tool that failed
+    or was refused (refusals are errors now: "Not shown", review with no lesson). `BEAR_SIM_DEBUG=1` logs each turn's text in the
     simulator.
   - **Lesson mode (2026-12-10).** While a lesson runs (`body.bear-lesson`) the page is the
     same parts with the distractions hidden: no logo, avatar, timer, Ask Bear, subject

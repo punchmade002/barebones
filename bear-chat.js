@@ -332,9 +332,9 @@
     : `<p class="bear-extra-note bear-added">Added next: ${esc(e.points.join("; "))}${e.example ? ", then a worked example" : ""}.</p>`).join("");
 
   // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
-  const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
+  const shownNote = (extras, replied = false) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
     : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
-    : e.type === "questions" ? `${e.marking ? `\n[Marking shown: ${e.marking}]` : ""}\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent ? "" : "\n(not answered yet)"}]`
+    : e.type === "questions" ? `${e.marking ? `\n[Marking shown: ${e.marking}]` : ""}\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent || replied ? "" : "\n(not answered yet)"}]`
     : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
     : `\n[Review added for ${e.outcome}: ${e.points.join("; ")}]`).join("");
 
@@ -508,10 +508,12 @@
       if (x.kind === "example") send(`Show me a worked example on ${x.title}.`, guideNote(), true);
       else {
         // Bear asks specific questions on what they just read (system-prompt.txt), once per step: never "everything you remember".
-        if (!x.asked) {
-          x.asked = true;
-          saveGuide();
-          send(`Quiz me on ${x.title}.`, { note: `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: recall on ${x.title} (${x.outcome}). ` +
+        // Asked = his question boxes are in the chat after the request; a lost request (New chat, reload) asks again.
+        const ask = `Quiz me on ${x.title}.`;
+        const i = items.findLastIndex((m) => m.role === "user" && m.content === ask);
+        const arrived = i >= 0 && items.slice(i + 1).some((m) => m.extras?.some((e) => e.type === "questions"));
+        if (!arrived && !(busy && i >= 0 && i === items.length - 1)) { // not while that very ask is on its way
+          send(ask, { note: `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: recall on ${x.title} (${x.outcome}). ` +
             "Ask your recall questions now; don't mark anything yet.]" }, true);
         }
         els.input.focus();
@@ -585,7 +587,7 @@
     const x = step();
     if (!x) return null;
     const where = `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: ${x.text}`;
-    if (x.kind === "recall") return { note: `${where} This message is their answers, notes closed, to your recall questions on ${x.title} (${x.outcome}): mark each one.]`, mark: true };
+    if (x.kind === "recall") return { note: `${where} Recall on ${x.title} (${x.outcome}); their answers come from your question boxes. If this message is answers, mark them; otherwise just answer it.]` };
     if (x.kind === "exam") return { note: `${where} The question is ${x.question || "the first in the chapter's exam view"}.]` };
     return { note: `${where}]` };
   }
@@ -681,7 +683,7 @@
     const g = guide ? guideNote() : null;
     box.sent = true;
     save();
-    send(text, { note: `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`, mark: true });
+    send(text, { note: `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`, mark: true }, true); // auto: leaves the chat bar alone
     els.input.focus(); // the button that had focus is gone
   }
 
@@ -787,7 +789,9 @@
     // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
     const last = items.at(-1);
     els.say.textContent = pending ? "Bear is looking it up." : error ? error
-      : last?.role === "assistant" ? last.content + (last.support ? " Support numbers are shown below." : "")
+      : last?.role === "assistant" ? last.content + (last.extras || []).filter(okExtra).map((e) => e.type !== "questions" ? ""
+        : ` ${e.marking || ""} ${e.title}: ${e.questions.map((q, n) => `${n + 1}. ${q}`).join(" ")}${e.sent ? "" : " Answer boxes are below."}`).join("")
+        + (last.support ? " Support numbers are shown below." : "")
       : last?.role === "card" ? "Support numbers are shown." : "";
     renderGuide();
     scrollDown();
@@ -826,7 +830,7 @@
     buddy?.thinking();
     render(true);
     const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
-      .map(({ role, content, extras, note }) => ({ role, content: content + shownNote(extras) + (note ? `\n${note}` : "") })).slice(-MAX_SENT);
+      .map(({ role, content, extras, note }, n, all) => ({ role, content: content + shownNote(extras, n < all.length - 1) + (note ? `\n${note}` : "") })).slice(-MAX_SENT);
     // Marking what they wrote goes to Sonnet (bear.ts MARK_MODEL); everything else stays on Haiku.
     const mark = items.findLast((m) => m.role === "user")?.mark === true;
     let error = "";

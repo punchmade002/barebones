@@ -313,7 +313,12 @@ export function guideSteps(map: CourseMap, ids: string[], minutes?: number): { t
         : (s.cram?.length ? s.cram : [[s.level ?? 100, fullRead(s)]]).map(([level, min]) => ({ s, order: [1, level], min })));
       for (const p of points.sort((x, y) => x.order[0] - y.order[0] || x.order[1] - y.order[1])) {
         const cost = p.min + (read.has(p.s.id) ? 0 : RECALL_MIN + CARDS_MIN);
-        if (cost > left) break; // stop at the first that doesn't fit, so everything above the cut-off is in
+        if (cost > left) {
+          // A chapter in course order reads as far as the time goes: the subsection that doesn't fit gets what's left.
+          const part = left - RECALL_MIN - CARDS_MIN;
+          if (p.order[0] === 0 && !read.has(p.s.id) && part >= 5) { read.set(p.s.id, part); left = 0; }
+          break; // stop at the first that doesn't fit, so everything above the cut-off is in
+        }
         left -= cost;
         read.set(p.s.id, (read.get(p.s.id) || 0) + p.min);
       }
@@ -460,8 +465,9 @@ export async function runTool(
   if (name === "get_progress") return await ctx.progress();
   const extra = readExtra(name, input, ctx.map);
   if (extra) {
-    if (extra.type === "guide_review" && ctx.guiding === false) return "No guided study is running, so there's nothing to add to. Just explain what they missed.";
-    if (ctx.show && !ctx.show(extra)) return `Not shown: ${MAX_EXTRAS} per reply at most.`;
+    // Thrown, not returned: runChat keeps a turn's text only beside a shown tool that worked.
+    if (extra.type === "guide_review" && ctx.guiding === false) throw new Error("No guided study is running, so there's nothing to add to. Just explain what they missed.");
+    if (ctx.show && !ctx.show(extra)) throw new Error(`Not shown: ${MAX_EXTRAS} per reply at most.`);
     if (extra.type === "guide") {
       const cut = (extra as { dropped?: string[] }).dropped?.length
         ? ` Too much for one lesson, so these are left for the next one: ${(extra as { dropped: string[] }).dropped.join("; ")}. Tell them.` : "";
@@ -549,17 +555,15 @@ export async function runChat(history: Msg[], callModel: CallModel, tool: (name:
     // The whole reply goes back, thinking blocks included: the API checks they come back unchanged.
     messages.push({ role: "assistant", content: res.content });
     const calls = res.content.filter((b) => b.type === "tool_use");
-    if (calls.some((b) => SHOWN_TOOLS.has(b.name as string))) said.push(textOf(res.content));
     // Every result in one user message, failures included, so parallel calls keep working.
-    messages.push({
-      role: "user",
-      content: await Promise.all(calls.map(async (b) => {
-        try {
-          return { type: "tool_result", tool_use_id: b.id, content: await tool(b.name as string, (b.input || {}) as Record<string, unknown>) };
-        } catch (e) {
-          return { type: "tool_result", tool_use_id: b.id, content: String((e as Error)?.message || e), is_error: true };
-        }
-      })),
-    });
+    const results = await Promise.all(calls.map(async (b) => {
+      try {
+        return { type: "tool_result", tool_use_id: b.id, content: await tool(b.name as string, (b.input || {}) as Record<string, unknown>) };
+      } catch (e) {
+        return { type: "tool_result", tool_use_id: b.id, content: String((e as Error)?.message || e), is_error: true };
+      }
+    }));
+    if (calls.some((b, i) => SHOWN_TOOLS.has(b.name as string) && !results[i].is_error)) said.push(textOf(res.content));
+    messages.push({ role: "user", content: results });
   }
 }

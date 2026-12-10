@@ -6401,6 +6401,7 @@ body.onboarding-open .timer-widget {
 .pl-bars b { white-space: nowrap; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 @keyframes pl-bar-grow { from { transform: scaleX(0); } }
 
+.ob-title[tabindex="-1"]:focus { outline: none; } /* the week summary focuses its heading on open */
 /* Day by day: each day's study time as a column; hover, focus or tap shows what subjects it goes on */
 .pl-week { display: grid; gap: 0.6rem; }
 .pl-week-title { margin: 0.3rem 0 0; font-size: 0.95rem; letter-spacing: -0.01em; }

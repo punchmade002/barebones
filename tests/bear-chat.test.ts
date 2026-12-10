@@ -114,6 +114,12 @@ Deno.test("text beside a tool that shows something stays in the reply; text besi
     { stop_reason: "end_turn", content: [] },
   ];
   assertEquals((await runChat(user, () => Promise.resolve(quiet.shift()!), () => Promise.resolve("ok"))).reply, "Marked above."); // no closing text is fine
+  // A shown tool that failed or was refused doesn't keep its turn's text: the student never saw what it introduced.
+  const failed = [
+    { stop_reason: "tool_use", content: [{ type: "text", text: "Here's your checklist." }, { type: "tool_use", id: "d", name: "show_checklist", input: {} }] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Sorry, try again." }] },
+  ];
+  assertEquals((await runChat(user, () => Promise.resolve(failed.shift()!), () => Promise.reject(new Error("bad input")))).reply, "Sorry, try again.");
 });
 
 Deno.test("last step forbids tools; refusals and empty replies get fixed text", async () => {
@@ -200,9 +206,11 @@ Deno.test("checklists and charts are checked, capped, and drawn by the app", asy
   assertEquals(readExtra("search", { keywords: "x" }), null);
   const shown: unknown[] = [];
   const ctx = { subject: "biology", rpc: () => Promise.resolve([]), progress: () => Promise.resolve(""), show: (e: unknown) => shown.length < 3 && Boolean(shown.push(e)) };
-  for (let i = 0; i < 4; i++) await runTool("show_chart", { chart: "week" }, ctx);
+  for (let i = 0; i < 3; i++) await runTool("show_chart", { chart: "week" }, ctx);
   assertEquals(shown.length, 3);
-  assert((await runTool("show_chart", { chart: "week" }, ctx)).startsWith("Not shown"), "the 4th is refused to Bear");
+  let refusedFourth = "";
+  try { await runTool("show_chart", { chart: "week" }, ctx); } catch (e) { refusedFourth = String((e as Error).message); }
+  assert(refusedFourth.startsWith("Not shown"), "the 4th is refused to Bear, as an error so its text isn't kept");
 });
 
 Deno.test("guided study: read, recall, cards per subsection, an exam question per chapter, then an end test", () => {
@@ -236,6 +244,10 @@ Deno.test("guided study: read, recall, cards per subsection, an exam question pe
   ]);
   assert(cram.title.includes("about 58 min"), cram.title);
   assert(cram.steps[0].text.includes("for 20 min"), "a cram says how long to read for");
+  // The first subsection longer than the time still starts the lesson: it reads as far as the time goes.
+  const short = guideSteps(map, ["c1"], 30); // 5 for the test, 25 left: 18 reading, 3 recall, 4 cards
+  if (typeof short === "string") throw new Error(short);
+  assertEquals(short.steps.map((s) => `${s.kind}:${s.outcome || s.chapter}:${s.minutes}`), ["read:c1-s1:18", "recall:c1-s1:3", "cards:c1-s1:4", "test:c1:5"]);
   const lots = guideSteps(map, ["c2"], 120); // 30 + 7 + 10 test = 47, so the full notes and an exam question fit
   if (typeof lots === "string") throw new Error(lots);
   assertEquals(lots.steps.map((s) => s.kind), ["read", "recall", "cards", "exam", "test"]);

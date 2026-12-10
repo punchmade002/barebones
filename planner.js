@@ -616,7 +616,7 @@
       const p = shape(a);
       const max = Math.max(1, ...p.bySubject.map((s) => s.minutes));
       return `<div class="ob-panel pl-done">
-        <h2 id="obTitle" class="ob-title">Here's your <em>week.</em></h2>
+        <h2 id="obTitle" class="ob-title" tabindex="-1">Here's your <em>week.</em></h2>
         <p class="ob-sub">The shape of the plan. Bear fills in the sessions next.</p>
         <div class="pl-stats">
           <div style="--i:0"><b>${hours(p.deepMinutes)}</b><span>long sessions</span></div>
@@ -631,14 +631,15 @@
     }
 
     // The week day by day, and what each day's time goes on: from the same builder as the real plan (plan-week.js),
-    // so the split is the one they'll get. Without it, days show their time and no subjects.
-    let week = null;
+    // so it's a close preview (the real week also carries on from last week's plan). Without it, days show no subjects.
+    let week = null, pinned = null;
     function weekTable(p) {
       week = Object.fromEntries(DAYS.map(([d]) => [d, { total: 0, subjects: [] }]));
+      pinned = null; // a fresh summary starts unpinned, after Back and returning too
       const slots = a.studyPeriods.has ? a.studyPeriods.slots : [];
       for (const [d] of DAYS) week[d].total = (a.days[d] || 0) + slots.filter((x) => x.day === d).reduce((t, x) => t + x.minutes, 0);
       try {
-        const plan = window.BarebonesPlan?.buildWeek({ intake: { ...a, outline: p }, subjects, crunch: a.crunch || {}, today: new Date() });
+        const plan = window.BarebonesPlan?.buildWeek({ intake: { ...a, studyPeriods: { ...a.studyPeriods, slots }, outline: p }, subjects, crunch: a.crunch || {}, today: new Date() });
         const by = {};
         for (const x of plan?.sessions || []) (by[x.day] ||= {})[x.subjectTitle] = (by[x.day][x.subjectTitle] || 0) + x.minutes;
         for (const [d] of DAYS) week[d].subjects = Object.entries(by[d] || {}).sort((x, y) => y[1] - x[1]);
@@ -666,7 +667,6 @@
         <ul class="pl-week-subjects">${day.subjects.map(([title, m]) => `<li style="--w:${m / day.total}"><span>${esc(title)}</span><i aria-hidden="true"></i><b>${hours(m)}</b></li>`).join("")}</ul>`;
     }
     // Hover (or focus) shows a day; a tap or click pins it, and a second tap on the same day unpins.
-    let pinned = null;
     function showDay(d, pin) {
       if (pin) pinned = pinned === d ? null : d;
       const show = pin ? pinned : d || pinned;
@@ -706,7 +706,8 @@
       panel.style.setProperty("--dir", direction);
       stage.appendChild(panel);
       renderFoot();
-      window.setTimeout(() => panel.querySelector(".is-on, button")?.focus({ preventScroll: true }), animate ? 260 : 0);
+      // The summary opens on its heading: focusing Monday's button would open Monday before they've chosen a day.
+      window.setTimeout(() => (id === "done" ? panel.querySelector("#obTitle") : panel.querySelector(".is-on, button"))?.focus({ preventScroll: true }), animate ? 260 : 0);
     }
 
     // Re-render the current step's body in place, keeping focus on the same control.
