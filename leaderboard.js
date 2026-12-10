@@ -25,6 +25,7 @@
 
   let auth = null;
   let getPoints = () => 0;
+  let unlocksAll = () => false; // admins can try every accessory; their real points still go on the board
   let lastSent = null;
   let board = "week";
   let mine = { accessories: [], is_public: true }; // your bear, from the board's `me` row
@@ -196,12 +197,13 @@
 
   function renderBear() {
     const points = getPoints();
+    const unlockPoints = unlocksAll() ? Infinity : points;
     drawBear($("bearPreview"), mine.accessories, 3).catch(console.error);
-    const next = ACCESSORIES.find((a) => a.at > points);
+    const next = ACCESSORIES.find((a) => a.at > unlockPoints);
     $("bearHint").textContent = `You’ve learned ${plural(points, "point")}.` +
-      (next ? ` ${plural(next.at - points, "more point")} to unlock the ${next.name.toLowerCase()}.` : " Everything’s unlocked.");
+      (next ? ` ${plural(next.at - points, "more point")} to unlock the ${next.name.toLowerCase()}.` : unlocksAll() ? " Admin: everything’s unlocked." : " Everything’s unlocked.");
     $("bearItems").innerHTML = ACCESSORIES.map((a) => {
-      const locked = points < a.at;
+      const locked = unlockPoints < a.at;
       const on = mine.accessories.includes(a.id);
       return `<button class="bear-item${on ? " is-on" : ""}" type="button" data-item="${a.id}" aria-pressed="${on}" ${locked ? "disabled" : ""}>
         ${accessorySvg(a)}<span>${a.name}</span>${locked ? `<small>${a.at.toLocaleString()} pts</small>` : ""}</button>`;
@@ -229,6 +231,7 @@
   function init(options) {
     auth = options.auth;
     getPoints = options.getPoints;
+    unlocksAll = options.unlocksAll || unlocksAll;
     document.querySelectorAll("[data-lb-board]").forEach((b) => b.addEventListener("click", () => showBoard(b.dataset.lbBoard)));
     const list = $("leaderboardList");
     list.addEventListener("submit", (event) => {

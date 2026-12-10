@@ -909,7 +909,11 @@ function bindLeaderboard() {
     document.getElementById("openBear").classList.add("hidden");
     return;
   }
-  board.init({ auth: accountAuth, getPoints: () => computeUserProgress(getCurrentUser()).earned });
+  board.init({
+    auth: accountAuth,
+    getPoints: () => computeUserProgress(getCurrentUser()).earned,
+    unlocksAll: () => isFeedbackAdmin,
+  });
   document.getElementById("openLeaderboard").addEventListener("click", () => {
     showProfilePane("leaderboard");
     board.showBoard();
