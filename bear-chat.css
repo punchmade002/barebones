@@ -320,6 +320,26 @@ body.test-open .bear-launch { display: none; }
 .bear-list label { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.3rem 0; cursor: pointer; line-height: 1.4; }
 .bear-list input { flex: none; width: 1.05rem; height: 1.05rem; margin: 0.1rem 0 0; accent-color: var(--accent); }
 .bear-list input:checked + span { text-decoration: line-through; color: var(--muted); }
+/* Question boxes (ask_questions): a numbered question, its answer box under it, Mark my answers last */
+.bear-qs ol { display: grid; gap: 0.7rem; margin: 0 0 0.75rem; padding-left: 1.2rem; }
+.bear-qs li { display: grid; gap: 0.35rem; color: var(--ink); line-height: 1.4; }
+.bear-qs li::marker { color: var(--muted); font-weight: 600; }
+.bear-q-box {
+  width: 100%;
+  min-height: 2.6rem;
+  padding: 0.5rem 0.7rem;
+  font: 400 16px/1.4 var(--font); /* 16px so iOS doesn't zoom on focus */
+  color: var(--ink);
+  resize: vertical;
+  background: var(--panel-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease);
+}
+.bear-q-box:focus { outline: none; background: var(--panel); border-color: var(--accent-light); }
+.bear-q-box:focus-visible { box-shadow: 0 0 0 3px var(--accent-xlight); }
+.bear-q-box[readonly] { background: transparent; border-style: dashed; color: var(--ink-2); }
+.bear-q-send:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .bear-meters { display: grid; gap: 0.45rem; }
 .bear-meters.is-long { max-height: 17rem; overflow-y: auto; padding-right: 0.3rem; }
 .bear-meter { display: grid; grid-template-columns: minmax(0, 9rem) 1fr auto; gap: 0.6rem; align-items: center; }

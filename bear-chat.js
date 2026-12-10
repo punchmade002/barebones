@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=24"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=25"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -184,6 +184,8 @@
       if (act === "fresh") { gen++; items = []; queued = []; save(); render(); els.input.focus(); } // nothing old sent into it
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
       if (act === "retry") { request(); els.input.focus(); }
+      const qmark = e.target.closest("[data-qmark]");
+      if (qmark) sendAnswers(...qmark.dataset.qmark.split(".").map(Number));
       const starter = e.target.closest("[data-starter]");
       if (starter) { send(starter.dataset.starter); els.input.focus(); }
     });
@@ -195,6 +197,14 @@
       const done = new Set(list.done || []);
       e.target.checked ? done.add(i) : done.delete(i);
       list.done = [...done].sort((a, b) => a - b);
+      save();
+    });
+    // A question box's answer is kept with the chat as it's typed, so a reload or re-render doesn't lose it.
+    panel.addEventListener("input", (e) => {
+      const [at, k, i] = (e.target.dataset.qa || "").split(".").map(Number);
+      const box = items[at]?.extras?.[k];
+      if (box?.type !== "questions" || !Number.isInteger(i) || box.sent) return;
+      (box.answers ||= [])[i] = e.target.value;
       save();
     });
     // Score chart: the hovered or focused point's value, date and test (also in the table under it).
@@ -309,11 +319,14 @@
     typeof x.title === "string" && ID.test(x.chapter) && (x.outcome == null || ID.test(x.outcome)) &&
     (x.outcomes == null || (Array.isArray(x.outcomes) && x.outcomes.every((o) => ID.test(o)))) && Number.isFinite(x.minutes);
   const okExtra = (e) => e?.type === "checklist" ? typeof e.title === "string" && Array.isArray(e.items) && e.items.every((i) => typeof i === "string")
+    : e?.type === "questions" ? typeof e.title === "string" && Array.isArray(e.questions) && e.questions.length > 0 &&
+      e.questions.length <= 5 && e.questions.every((q) => typeof q === "string")
     : e?.type === "chart" ? ["scores", "week", "chapters"].includes(e.chart)
     : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
     : e?.type === "guide_review" && ID.test(e.chapter) && ID.test(e.outcome) && typeof e.title === "string" &&
       Array.isArray(e.points) && e.points.every((x) => typeof x === "string");
-  const extrasHtml = (m, at) => (m.extras || []).filter(okExtra).map((e, k) => e.type === "checklist" ? checklistHtml(e, at, k)
+  const extrasHtml = (m, at) => (m.extras || []).map((e, k) => !okExtra(e) ? "" : e.type === "checklist" ? checklistHtml(e, at, k)
+    : e.type === "questions" ? questionsHtml(e, at, k)
     : e.type === "chart" ? chartHtml(e.chart)
     : e.type === "guide" ? `<div class="bear-extra"><p class="bear-extra-title">Guided study: ${esc(e.title)}</p><p class="bear-extra-note">${e.steps.length} steps. I'll take you to each one; press Done to move on.</p></div>`
     : `<p class="bear-extra-note bear-added">Added next: ${esc(e.points.join("; "))}${e.example ? ", then a worked example" : ""}.</p>`).join("");
@@ -321,6 +334,7 @@
   // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
   const shownNote = (extras) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
     : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
+    : e.type === "questions" ? `\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent ? "" : "\n(not answered yet)"}]`
     : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
     : `\n[Review added for ${e.outcome}: ${e.points.join("; ")}]`).join("");
 
@@ -500,7 +514,6 @@
           send(`Quiz me on ${x.title}.`, { note: `[Guided study, step ${guide.at + 1} of ${guide.steps.length}: recall on ${x.title} (${x.outcome}). ` +
             "Ask your recall questions now; don't mark anything yet.]" }, true);
         }
-        els.input.placeholder = "Your answers, from memory";
         els.input.focus();
       }
       return;
@@ -648,6 +661,29 @@
     if (act === "mark" && step().question) markExam(step().question);
     if (act === "ask") step()?.kind === "recall" ? goStep(step()) : open(); // a recall step (after a reload) still gets its questions
   });
+
+  // Bear's questions (ask_questions), a box under each; Mark my answers sends them numbered, on Sonnet (mark: true).
+  function questionsHtml(e, at, k) {
+    const a = e.answers || [];
+    return `<div class="bear-extra bear-qs"><p class="bear-extra-title">${esc(e.title)}</p><ol>${e.questions.map((q, i) =>
+      `<li><label for="bearQ${at}-${k}-${i}">${esc(q)}</label><textarea id="bearQ${at}-${k}-${i}" class="bear-q-box" rows="2" maxlength="500"
+        data-qa="${at}.${k}.${i}"${e.sent ? " readonly" : ""} placeholder="${e.sent ? "Left blank" : "Your answer"}">${esc(a[i] || "")}</textarea></li>`).join("")}</ol>
+      ${e.sent ? '<p class="bear-extra-note">Sent for marking.</p>'
+        : `<button type="button" class="bear-guide-done bear-q-send" data-qmark="${at}.${k}">Mark my answers</button>`}</div>`;
+  }
+  function sendAnswers(at, k) {
+    const box = items[at]?.extras?.[k];
+    if (box?.type !== "questions" || box.sent || busy) return;
+    const a = box.answers || [];
+    if (!a.some((x) => x?.trim())) return panel.querySelector(`[data-qa="${at}.${k}.0"]`)?.focus();
+    const text = box.questions.map((q, i) => `${i + 1}. ${q}\n${a[i]?.trim() || "(left blank)"}`).join("\n\n");
+    if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten an answer?`); // 5 × (200 + 500) fits
+    const g = guide ? guideNote() : null;
+    box.sent = true;
+    save();
+    send(text, { note: `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`, mark: true });
+    els.input.focus(); // the button that had focus is gone
+  }
 
   function checklistHtml(e, at, k) {
     const done = new Set(e.done || []);

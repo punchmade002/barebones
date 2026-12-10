@@ -99,6 +99,23 @@ Deno.test("loop runs tools, sends every result back in one message, then answers
   assert(user.length === 1, "caller's history isn't mutated");
 });
 
+Deno.test("text beside a tool that shows something stays in the reply; text beside a lookup doesn't", async () => {
+  const replies = [
+    { stop_reason: "tool_use", content: [{ type: "text", text: "Let me check the notes." },
+      { type: "tool_use", id: "a", name: "get_section", input: { id: "c1-s1" } }] },
+    { stop_reason: "tool_use", content: [{ type: "text", text: "Q2 is wrong: evidence supports an idea, it never proves it." },
+      { type: "tool_use", id: "b", name: "ask_questions", input: { questions: ["Can a theory be proven?"] } }] },
+    { stop_reason: "end_turn", content: [{ type: "text", text: "Try the check below." }] },
+  ];
+  const out = await runChat(user, () => Promise.resolve(replies.shift()!), () => Promise.resolve("ok"));
+  assertEquals(out.reply, "Q2 is wrong: evidence supports an idea, it never proves it.\n\nTry the check below.");
+  const quiet = [
+    { stop_reason: "tool_use", content: [{ type: "text", text: "Marked above." }, { type: "tool_use", id: "c", name: "show_chart", input: { chart: "week" } }] },
+    { stop_reason: "end_turn", content: [] },
+  ];
+  assertEquals((await runChat(user, () => Promise.resolve(quiet.shift()!), () => Promise.resolve("ok"))).reply, "Marked above."); // no closing text is fine
+});
+
 Deno.test("last step forbids tools; refusals and empty replies get fixed text", async () => {
   const lastFlags: boolean[] = [];
   const looping = await runChat(user, (_m, last) => {
@@ -166,6 +183,12 @@ Deno.test("a cram plan fits the time: the most valuable points across everything
 Deno.test("checklists and charts are checked, capped, and drawn by the app", async () => {
   assertEquals(readExtra("show_checklist", { title: "  Tonight\n", items: ["Read notes", " ", "Flashcards", 7] }),
     { type: "checklist", title: "Tonight", items: ["Read notes", "Flashcards", "7"] });
+  // Question boxes: trimmed, capped at 5 questions of 200 characters, and at least one.
+  const qs = readExtra("ask_questions", { questions: ["  What is an enzyme?\n", "", "x".repeat(300), "a", "b", "c", "d"] });
+  assertEquals(qs, { type: "questions", title: "Your answers", questions: ["What is an enzyme?", "x".repeat(200), "a", "b", "c"] });
+  let noQs = false;
+  try { readExtra("ask_questions", { questions: [" "] }); } catch { noQs = true; }
+  assert(noQs, "no questions is refused");
   let threw = false;
   try { readExtra("show_checklist", { title: "x", items: ["only one"] }); } catch { threw = true; }
   assert(threw, "a one-item checklist is refused");

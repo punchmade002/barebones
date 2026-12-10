@@ -460,10 +460,25 @@ students, so the app decides. Opening the app to studying what you promised is
     (revising osmosis) keep the Crunch most-marks-first cut.
   - **Recall is specific questions (2026-12-10).** Never "type everything you remember":
     the exam never asks it and it tests nothing. At a recall step bear-chat.js sends "Quiz
-    me on …" once; Bear reads the subsection (`get_section`) and asks 2 to 4 short numbered
+    me on …" once; Bear reads the subsection (`get_section`) and asks 2 to 4 short
     questions on what they just read (a definition, a step in a process, a named example,
-    a cause and effect), without the answers. The student's reply is marked per question
-    on Sonnet.
+    a cause and effect) in question boxes, without the answers. The answers are marked
+    per question on Sonnet.
+  - **Wrong answers are fixed on the spot (2026-12-10).** Anywhere a student gets
+    something wrong (recall, exam answer, question box, a guess in chat), Bear says what
+    was wrong and why, re-teaches that point in two or three lines from the notes (aimed
+    at their mistake, an example if it helps), then checks it took with one question box
+    worded differently. Right: move on. Still wrong, or a whole idea missing: then
+    `guide_review` adds a notes step (in a lesson), or Bear points to that part of the
+    notes. One fix-and-check per point, no loops. `guide_review` is the fallback, never
+    the first response.
+  - **Question boxes (`ask_questions`, 2026-12-10).** Bear can put 1 to 5 questions (200
+    characters each) in the chat, an answer box under each (500 characters) and **Mark my
+    answers**. Used for recall, the check after a re-teach, and practice questions a
+    student asks for. Typed answers are kept with the chat as they're typed; sending
+    numbers them with their questions, tags the message for marking (Sonnet), and locks
+    the boxes ("Sent for marking"). Bear sees which boxes he showed and whether they've
+    been answered.
   - **Lesson mode (2026-12-10).** While a lesson runs (`body.bear-lesson`) the page is the
     same parts with the distractions hidden: no logo, avatar, timer, Ask Bear, subject
     heading or back link, section tabs, breadcrumbs, card list, notes arrows or Close,

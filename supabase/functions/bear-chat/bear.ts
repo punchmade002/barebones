@@ -143,6 +143,23 @@ export const TOOLS = [
     },
   },
   {
+    name: "ask_questions",
+    description: "Put questions in the chat with an answer box under each and a Mark my answers button: recall " +
+      "questions at a guided study recall step, the one quick check after you've re-taught something they got wrong, " +
+      "or a few practice questions they ask for. Short, specific questions on one thing each (a definition, a step in a " +
+      "process, a named example, a cause and effect), never 'everything you remember'. Their answers come back to you " +
+      "numbered, for marking. Don't write the questions or their answers in your reply.",
+    input_schema: {
+      type: "object",
+      properties: {
+        title: { type: "string", description: "Short, e.g. 'Enzymes: from memory'." },
+        questions: { type: "array", items: { type: "string" }, minItems: 1, maxItems: 5, description: "One question each, under 200 characters." },
+      },
+      required: ["questions"],
+      additionalProperties: false,
+    },
+  },
+  {
     name: "show_chart",
     description: "Show one of the app's charts in the chat, drawn from the student's own saved data (never numbers you " +
       "write): 'scores' = their test results in this subject over time; 'week' = this week's plan, minutes done against " +
@@ -176,10 +193,11 @@ export const TOOLS = [
   },
   {
     name: "guide_review",
-    description: "During guided study, after you've checked their recall or exam answer: add steps straight after the " +
-      "current one for what they got wrong, before they move on. They re-read just those points in the notes; with " +
+    description: "During guided study, only when explaining in the chat hasn't fixed it: after you've told them what " +
+      "was wrong, re-taught it and their check question is still wrong, or the gap is too big for a few lines (a whole " +
+      "idea missing). Adds steps straight after the current one: they re-read just those points in the notes; with " +
       "example true, you then walk them through a worked example (a practice question and its model answer from " +
-      "get_section) and give them a similar one to try. Use it only when they missed something that matters.",
+      "get_section) and give them a similar one to try.",
     input_schema: {
       type: "object",
       properties: {
@@ -211,6 +229,7 @@ export const TOOLS = [
 // What the chat window draws under Bear's reply: a checklist he wrote, or a chart the browser draws from the student's
 // own data (bear-chat.js), so the numbers are never the model's. readExtra checks the tool input; the simulator reuses it.
 export type Extra = { type: "checklist"; title: string; items: string[] } | { type: "chart"; chart: "scores" | "week" | "chapters" }
+  | { type: "questions"; title: string; questions: string[] }
   | { type: "guide"; title: string; steps: GuideStep[]; dropped?: string[] }
   | { type: "guide_review"; chapter: string; outcome: string; title: string; points: string[]; example: boolean };
 export const MAX_EXTRAS = 3; // per reply
@@ -233,6 +252,11 @@ export function readExtra(name: string, input: Record<string, unknown>, map?: Co
     const points = (Array.isArray(input.points) ? input.points : []).map((p) => String(p).replace(/\s+/g, " ").trim().slice(0, 100)).filter(Boolean).slice(0, 5);
     if (!points.length) throw new Error("say which points to go back over");
     return { type: "guide_review", chapter: ch.id, outcome, title: ch.subsections.find((s) => s.id === outcome)!.title, points, example: input.example === true };
+  }
+  if (name === "ask_questions") {
+    const questions = (Array.isArray(input.questions) ? input.questions : []).map((q) => text(q, 200)).filter(Boolean).slice(0, 5);
+    if (!questions.length) throw new Error("ask at least one question");
+    return { type: "questions", title: text(input.title, 80) || "Your answers", questions };
   }
   if (name === "show_checklist") {
     const items = (Array.isArray(input.items) ? input.items : []).map((i) => text(i, 140)).filter(Boolean).slice(0, 10);
@@ -446,6 +470,12 @@ export async function runTool(
         (extra.example ? ", then a worked example from you." : ".") + " Your reply still gives the marking itself: what " +
         "they got right, then what was missing or wrong, explained in the notes' words. End with one line on the added step.";
     }
+    if (extra.type === "questions") {
+      return "The questions are showing under your reply, each with an answer box and a Mark my answers button. What " +
+        "you wrote beside this call (the marking, the re-teach) is shown to them above the boxes, so don't repeat it. " +
+        "Don't write the questions out again or give their answers. If you've said nothing yet, one line to introduce " +
+        "them is enough; if you have, add nothing more.";
+    }
     return extra.type === "checklist"
       ? "The checklist is showing under your reply, with tick boxes. Don't write its steps again; a line to introduce it is enough."
       : "The chart is showing under your reply. Don't read all its numbers out; say what stands out, if anything.";
@@ -498,19 +528,25 @@ export function dropRefused<T extends { role: string; content: unknown }>(msgs: 
 }
 
 const textOf = (content: Block[]) => content.filter((b) => b.type === "text").map((b) => b.text as string).join("").trim();
+// Tools that put something under the reply. Text Bear writes in the same turn as one is meant for the student (the
+// marking above a check question), so it's kept in the reply; text beside a lookup ("let me check the notes") isn't.
+export const SHOWN_TOOLS = new Set(["show_checklist", "ask_questions", "show_chart", "start_guided_study", "guide_review", "show_support_card"]);
+export const joinReply = (said: string[]) => said.filter(Boolean).join("\n\n").slice(0, 30_000); // within index.ts MAX_REPLY_CHARS
 
 // One student message: call the model, run any tools it asks for, repeat until it answers.
 export async function runChat(history: Msg[], callModel: CallModel, tool: (name: string, input: Record<string, unknown>) => Promise<string>) {
   const messages = [...history];
   const usage: Record<string, number> = {};
+  const said: string[] = [];
   for (let step = 1; ; step++) {
     const res = await callModel(messages, step === MAX_STEPS);
     for (const [k, v] of Object.entries(res.usage || {})) if (typeof v === "number") usage[k] = (usage[k] || 0) + v;
     if (res.stop_reason === "refusal") return { reply: REFUSED, usage, steps: step };
-    if (res.stop_reason !== "tool_use" || step >= MAX_STEPS) return { reply: textOf(res.content) || LOST, usage, steps: step };
+    if (res.stop_reason !== "tool_use" || step >= MAX_STEPS) return { reply: joinReply([...said, textOf(res.content)]) || LOST, usage, steps: step };
     // The whole reply goes back, thinking blocks included: the API checks they come back unchanged.
     messages.push({ role: "assistant", content: res.content });
     const calls = res.content.filter((b) => b.type === "tool_use");
+    if (calls.some((b) => SHOWN_TOOLS.has(b.name as string))) said.push(textOf(res.content));
     // Every result in one user message, failures included, so parallel calls keep working.
     messages.push({
       role: "user",
