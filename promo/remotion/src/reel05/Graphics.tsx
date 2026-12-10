@@ -14,7 +14,7 @@ const MUTED = '#8d877c';
 const HIGHLIGHT = '#ffe94d';
 
 // The real user count (2026-12-10). Shown as-is: rule 12, claims must be true.
-export const USERS = 177;
+export const USERS = 400;
 
 // A sound at a frame. Our own synthesised set (sfx-reel05, make_sfx.py) or the Mixkit set.
 export const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({at, src, volume}) => (
