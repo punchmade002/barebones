@@ -58,20 +58,24 @@
     el.textContent = "";
     const bear = new window.BearMascot(el, { scale, anim: "idle" });
     bear.still("idle", 0);
-    const worn = (items || []).map((id) => BY_ID[id]).filter(Boolean);
-    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
-    g.innerHTML = worn.map(accessoryRects).join("");
-    bear.svg.appendChild(g);
-    if (worn.length) bear.svg.setAttribute("aria-label", `Bear wearing ${worn.map((a) => a.name.toLowerCase()).join(" and ")}`);
+    bear.outfit = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    bear.svg.appendChild(bear.outfit);
+    dress(bear, items);
     return bear;
+  }
+
+  function dress(bear, items) {
+    const worn = (items || []).map((id) => BY_ID[id]).filter(Boolean);
+    bear.outfit.innerHTML = worn.map(accessoryRects).join("");
+    bear.svg.setAttribute("aria-label", worn.length ? `Bear wearing ${worn.map((a) => a.name.toLowerCase()).join(" and ")}` : "Bear sitting");
   }
 
   // ── Bear at home: a full-screen pixel treehouse, in the Treehouse game's sunset colours ──
   // Drawn in sprite pixels around a 116×112 focus box; the sky and ground run far past it so any screen shape is filled.
-  function houseSvg() {
+  function houseSvg(focusHeight) {
     let seed = 11;
     const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-    const out = [];
+    const out = ['<g aria-hidden="true">'];
     const r = (col, x, y, w, h, extra = "") => out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${col}"${extra}/>`);
     const blob = (col, cx, cy, rad) => {
       for (let y = -rad; y <= rad; y++) { const hw = Math.round(Math.sqrt(rad * rad - y * y)); r(col, cx - hw, cy + y, hw * 2 + 1, 1); }
@@ -137,7 +141,7 @@
     r("#24140f", 93, 68, 5, 6); r("#f6f1e7", 94, 69, 3, 4); r("#fa4c06", 94, 70, 3, 1);
     r("#24140f", 98, 69, 2, 1); r("#24140f", 99, 70, 1, 2); r("#24140f", 98, 72, 2, 1);
     [[95, 66], [96, 64], [95, 62]].forEach(([x, y], i) => r("#f6f1e7", x, y, 1, 1, ` class="bh-steam" style="animation-delay:-${i * 0.7}s"`));
-    out.push(`<g class="bh-bear"></g>`); // Bear sits here (houseBear)
+    out.push(`</g><g class="bh-bear" tabindex="0" role="button" aria-label="Say hi to the bear"></g><g aria-hidden="true">`);
     // Fairy lights along the top of the room
     const LIGHTS = ["#ffd27a", "#ff8fb1", "#7fd1ff", "#b7f07a"];
     for (let x = 53; x < 107; x++) {
@@ -154,60 +158,116 @@
     // Leaves in front, and a few falling
     leaves(42, 84, 6); leaves(119, 86, 7);
     for (let i = 0; i < 6; i++) r(R() < 0.5 ? "#e0903a" : "#b0702e", Math.floor(20 + R() * 120), 10, 2, 1, anim("bh-leaf", 9 + R() * 6));
-    return `<svg class="bh-scene" viewBox="22 4 116 112" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges" aria-hidden="true">${out.join("")}</svg>`;
+    out.push("</g>");
+    return `<svg class="bh-scene" viewBox="22 4 116 ${focusHeight}" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges">${out.join("")}</svg>`;
   }
   const HOUSE_BEAR = { x: 60, y: 42 }; // sprite row 32 (his feet) on the rug at y 74
 
-  let closeHouse = null;
-  async function openHouse(name, items, detail) {
-    closeHouse?.();
+  // Tap reactions, in turn. The head stays where it sits in idle frame 0 except on the frames listed in
+  // `lift` (rows up), and the outfit is lifted with it so hats stay on.
+  const REACTIONS = [
+    { anim: "wave", frames: 16, lift: [] },
+    { anim: "clap", frames: 16, lift: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1] },
+    { anim: "surprise", frames: 6, lift: [0, 3, 2, 1], hold: 500 },
+  ];
+
+  let house = null; // the open treehouse: { el, bear, own, close }
+
+  // own: your bear, with the accessory picker; otherwise name + detail say whose it is
+  async function openHouse({ own = false, name = "", items = [], detail = "" }) {
+    house?.close();
     const back = document.activeElement;
+    const title = own ? "Your treehouse" : `${esc(name)}’s treehouse`;
     const el = document.createElement("div");
     el.className = "bear-house";
     el.setAttribute("role", "dialog");
     el.setAttribute("aria-modal", "true");
-    el.setAttribute("aria-label", name ? `${name}’s treehouse` : "Your treehouse");
-    el.innerHTML = `${houseSvg()}
-      <div class="bear-house-caption"><strong>${name ? `${esc(name)}’s treehouse` : "Your treehouse"}</strong>${detail ? `<span>${esc(detail)}</span>` : ""}</div>
+    el.setAttribute("aria-label", own ? "Your treehouse" : `${name}’s treehouse`);
+    el.innerHTML = `${houseSvg(own ? 136 : 112)}
+      <div class="bear-house-panel">
+        <strong>${title}</strong><span data-bh-detail>${esc(detail)}</span>
+        <em class="bh-tip">Tap the bear to say hi</em>
+        ${own ? `<div class="bh-items" data-bh-items aria-label="Accessories"></div>
+        <label class="bh-public"><input type="checkbox" data-bh-public /> Show me on the public leaderboard</label>
+        <p class="bh-status" data-bh-status role="status" aria-live="polite"></p>` : ""}
+      </div>
       <button class="bear-house-close" type="button" aria-label="Close the treehouse">×</button>`;
     document.body.appendChild(el);
+    const me = { el, bear: null, own, close };
+    house = me;
     let timer = null;
-    const onKey = (event) => {
-      if (event.key === "Escape") close();
-      if (event.key === "Tab") event.preventDefault(); // the close button is the only thing to focus
-    };
+    let turn = 0;
+    let busy = false;
+
+    // He's chilling: idle frame 6 is frame 0 with his eyes shut, so the outfit stays put while he blinks
+    function blink() {
+      me.bear.still("idle", 6);
+      timer = setTimeout(() => { me.bear.still("idle", 0); timer = setTimeout(blink, 2500 + Math.random() * 3500); }, 170);
+    }
+    function react() {
+      if (!me.bear || busy) return;
+      busy = true;
+      clearTimeout(timer);
+      el.querySelector(".bh-tip")?.remove();
+      const r = REACTIONS[turn++ % REACTIONS.length];
+      const n = me.bear.groups[r.anim].length;
+      let i = 0;
+      const step = () => {
+        if (i < r.frames) {
+          me.bear.still(r.anim, i % n);
+          me.bear.outfit.setAttribute("transform", `translate(0 ${-(r.lift[i % n] || 0)})`);
+          i++;
+          timer = setTimeout(step, 125);
+          return;
+        }
+        timer = setTimeout(() => {
+          me.bear.still("idle", 0);
+          me.bear.outfit.removeAttribute("transform");
+          busy = false;
+          timer = setTimeout(blink, 2500);
+        }, r.hold || 0);
+      };
+      step();
+    }
+    function onKey(event) {
+      if (event.key === "Escape") return close();
+      if ((event.key === "Enter" || event.key === " ") && event.target.closest?.(".bh-bear")) { event.preventDefault(); return react(); }
+      if (event.key !== "Tab") return;
+      const stops = [...el.querySelectorAll("button:not(:disabled), input, .bh-bear")];
+      const at = stops.indexOf(document.activeElement);
+      if (at === -1 || (event.shiftKey && at === 0) || (!event.shiftKey && at === stops.length - 1)) {
+        event.preventDefault();
+        stops[event.shiftKey ? stops.length - 1 : 0].focus();
+      }
+    }
     function close() {
       clearTimeout(timer);
       document.removeEventListener("keydown", onKey, true);
       el.remove();
-      closeHouse = null;
+      if (house === me) house = null;
       back?.focus?.();
     }
-    closeHouse = close;
-    // Clicks stay out of the page behind (the profile menu closes on outside clicks); a tap anywhere closes
-    el.addEventListener("click", (event) => { event.stopPropagation(); close(); });
+    // Clicks stay out of the page behind: the profile menu closes on outside clicks
+    el.addEventListener("click", (event) => {
+      event.stopPropagation();
+      if (event.target.closest(".bear-house-close")) return close();
+      if (event.target.closest(".bh-bear")) return react();
+      const item = event.target.closest("[data-item]");
+      if (item && !item.disabled) wear(item.dataset.item);
+    });
+    el.addEventListener("change", (event) => {
+      if (event.target.matches("[data-bh-public]")) saveBear({ ...mine, is_public: event.target.checked });
+    });
     document.addEventListener("keydown", onKey, true);
     el.querySelector(".bear-house-close").focus();
-    const bear = await drawBear(el.querySelector(".bh-bear"), items, 1);
-    if (closeHouse !== close) return;
+    if (own) renderPicker();
+    const bear = await drawBear(el.querySelector(".bh-bear"), own ? mine.accessories : items, 1);
+    if (house !== me) return;
+    me.bear = bear;
     bear.svg.setAttribute("x", HOUSE_BEAR.x);
     bear.svg.setAttribute("y", HOUSE_BEAR.y);
-    // He's chilling: idle frame 6 is frame 0 with his eyes shut, so accessories stay put while he blinks
-    const blink = () => {
-      bear.still("idle", 6);
-      timer = setTimeout(() => { bear.still("idle", 0); timer = setTimeout(blink, 2500 + Math.random() * 3500); }, 170);
-    };
+    if (own) dress(bear, mine.accessories); // in case the board's answer came in while the sprite loaded
     timer = setTimeout(blink, 1800);
-  }
-
-  function sendPoints() {
-    const total = getPoints();
-    if (!auth || !Number.isFinite(total) || total === lastSent) return Promise.resolve();
-    lastSent = total;
-    return auth.rpc("record_points", { total }).catch((e) => {
-      if (!missing(e)) lastSent = null; // try again next save, unless the schema isn't there at all
-      console.warn("Could not save leaderboard points", e);
-    });
   }
 
   // ── Boards ────────────────────────────────────
@@ -261,8 +321,8 @@
     list.querySelectorAll("[data-bear]").forEach((el) => {
       const p = order[el.dataset.bear];
       drawBear(el, p.accessories, p.place === 1 ? 2.4 : 2).catch(console.error);
-      el.addEventListener("click", () => openHouse(p.username, p.accessories,
-        `${ordinal(p.place)} ${which === "week" ? "this week" : "of all time"} · ${unit(p.points)}`).catch(console.error));
+      el.addEventListener("click", () => openHouse({ name: p.username, items: p.accessories,
+        detail: `${ordinal(p.place)} ${which === "week" ? "this week" : "of all time"} · ${unit(p.points)}` }).catch(console.error));
     });
   }
 
@@ -313,55 +373,62 @@
     }
   }
 
-  // ── Your bear ─────────────────────────────────
+  // ── Your bear: the treehouse with the accessory picker ──
   async function showBear() {
-    const status = $("bearStatus");
-    status.textContent = "";
-    $("bearPublic").checked = mine.is_public !== false;
-    renderBear();
+    openHouse({ own: true }).catch(console.error);
     try {
       await sendPoints();
       const data = await auth.rpc("points_leaderboard", { board: "all" });
       if (data?.me) mine = { accessories: data.me.accessories || [], is_public: data.me.is_public };
-      $("bearPublic").checked = mine.is_public !== false;
-      renderBear();
+      renderPicker();
     } catch (e) {
       console.error(e);
-      status.textContent = missing(e) ? failText(e) : "";
-      status.dataset.tone = "error";
+      setStatus(missing(e) ? failText(e) : "");
     }
   }
 
-  function renderBear() {
+  function setStatus(text) {
+    const status = house?.el.querySelector("[data-bh-status]");
+    if (status) status.textContent = text;
+  }
+
+  function renderPicker() {
+    if (!house?.own) return;
+    const el = house.el;
     const points = getPoints();
     const unlockPoints = unlocksAll() ? Infinity : points;
-    drawBear($("bearPreview"), mine.accessories, 3).catch(console.error);
     const next = ACCESSORIES.find((a) => a.at > unlockPoints);
-    $("bearHint").textContent = `You’ve learned ${plural(points, "point")}.` +
-      (next ? ` ${plural(next.at - points, "more point")} to unlock the ${next.name.toLowerCase()}.` : unlocksAll() ? " Admin: everything’s unlocked." : " Everything’s unlocked.");
-    $("bearItems").innerHTML = ACCESSORIES.map((a) => {
+    el.querySelector("[data-bh-detail]").textContent = `${plural(points, "point")} learned · ` +
+      (next ? `${plural(next.at - points, "more point")} to unlock the ${next.name.toLowerCase()}` : unlocksAll() ? "admin: everything’s unlocked" : "everything’s unlocked");
+    el.querySelector("[data-bh-items]").innerHTML = ACCESSORIES.map((a) => {
       const locked = unlockPoints < a.at;
       const on = mine.accessories.includes(a.id);
-      return `<button class="bear-item${on ? " is-on" : ""}" type="button" data-item="${a.id}" aria-pressed="${on}" ${locked ? "disabled" : ""}>
-        ${accessorySvg(a)}<span>${a.name}</span>${locked ? `<small>${a.at.toLocaleString()} pts</small>` : ""}</button>`;
+      return `<button class="bh-item${on ? " is-on" : ""}" type="button" data-item="${a.id}" aria-pressed="${on}" ${locked ? "disabled" : ""}>
+        ${accessorySvg(a)}<span>${a.name}</span>${locked ? `<small>${a.at.toLocaleString()}</small>` : ""}</button>`;
     }).join("");
+    el.querySelector("[data-bh-public]").checked = mine.is_public !== false;
+    if (house.bear) dress(house.bear, mine.accessories);
+  }
+
+  // One accessory per slot: a beanie replaces a crown; wearing it again takes it off
+  function wear(id) {
+    const item = BY_ID[id];
+    const others = mine.accessories.filter((x) => BY_ID[x] && BY_ID[x].slot !== item.slot);
+    saveBear({ ...mine, accessories: mine.accessories.includes(id) ? others : others.concat(id) });
   }
 
   async function saveBear(next) {
     const before = mine;
     mine = next;
-    renderBear();
-    const status = $("bearStatus");
-    status.textContent = "";
+    renderPicker();
+    setStatus("");
     try {
       await auth.rpc("set_bear", { items: next.accessories, show_public: next.is_public });
     } catch (e) {
       console.error(e);
       mine = before;
-      renderBear();
-      $("bearPublic").checked = mine.is_public !== false;
-      status.textContent = missing(e) ? failText(e) : `Couldn’t save. ${e.message}`;
-      status.dataset.tone = "error";
+      renderPicker();
+      setStatus(missing(e) ? failText(e) : `Couldn’t save. ${e.message}`);
     }
   }
 
@@ -384,15 +451,6 @@
       else if (b.dataset.remove) friendAction("friend_remove", b.dataset.remove, "");
       else if (b.dataset.unfriend && confirm(`Remove ${b.dataset.unfriend} from your friends?`)) friendAction("friend_remove", b.dataset.unfriend, "");
     });
-    $("bearItems").addEventListener("click", (event) => {
-      const b = event.target.closest("[data-item]");
-      if (!b || b.disabled) return;
-      const item = BY_ID[b.dataset.item];
-      const worn = mine.accessories.filter((id) => BY_ID[id] && BY_ID[id].slot !== item.slot);
-      saveBear({ ...mine, accessories: mine.accessories.includes(item.id) ? worn : worn.concat(item.id) });
-    });
-    $("bearPreview").addEventListener("click", () => openHouse(null, mine.accessories, plural(getPoints(), "point") + " learned").catch(console.error));
-    $("bearPublic").addEventListener("change", (event) => saveBear({ ...mine, is_public: event.target.checked }));
   }
 
   window.BarebonesLeaderboard = { init, sendPoints, showBoard: () => showBoard(), showBear, ACCESSORIES };

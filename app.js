@@ -570,12 +570,11 @@ function showProfilePane(pane) {
     usage: els.profileMenuUsage,
     themes: els.profileMenuThemes,
     leaderboard: document.getElementById("profileMenuLeaderboard"),
-    bear: document.getElementById("profileMenuBear"),
   };
   const active = panes[pane] ? pane : "main";
   Object.entries(panes).forEach(([name, el]) => el.classList.toggle("hidden", name !== active));
   els.profileMenu.classList.toggle("profile-menu-wide", active === "subjects" || active === "feedback");
-  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox" || active === "leaderboard" || active === "bear");
+  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox" || active === "leaderboard");
   els.profileMenu.classList.toggle("profile-menu-usage", active === "usage");
 }
 
@@ -918,10 +917,7 @@ function bindLeaderboard() {
     showProfilePane("leaderboard");
     board.showBoard();
   });
-  document.getElementById("openBear").addEventListener("click", () => {
-    showProfilePane("bear");
-    board.showBear();
-  });
+  document.getElementById("openBear").addEventListener("click", () => board.showBear()); // full-screen treehouse
 }
 
 function bindUsageStats() {
