@@ -12,10 +12,13 @@ function accessories() {
 
 test("every accessory is a rectangular grid of known colours inside Bear's 40×40 frame", () => {
   for (const a of accessories()) {
-    const width = a.px[0].length;
-    assert.ok(a.px.every((row) => row.length === width), `${a.id}: rows differ in length`);
-    for (const ch of a.px.join("")) assert.ok(ch === "." || ch === "a" || a.col[ch], `${a.id}: no colour for "${ch}"`);
-    assert.ok(a.x >= 0 && a.y >= 0 && a.x + width <= 40 && a.y + a.px.length <= 40, `${a.id}: outside the frame`);
+    assert.ok(a.side, `${a.id}: no side-on drawing for climbing`);
+    for (const [view, v] of [["front", a], ["side", { ...a, ...a.side, px: a.side?.px || a.px }]]) {
+      const width = v.px[0].length;
+      assert.ok(v.px.every((row) => row.length === width), `${a.id} ${view}: rows differ in length`);
+      for (const ch of v.px.join("")) assert.ok(ch === "." || ch === "a" || a.col[ch], `${a.id} ${view}: no colour for "${ch}"`);
+      assert.ok(v.x >= 0 && v.y >= 0 && v.x + width <= 40 && v.y + v.px.length <= 40, `${a.id} ${view}: outside the frame`);
+    }
     assert.match(a.id, /^[a-z-]{1,20}$/, "set_bear() in supabase/leaderboard.sql only accepts ids like this");
   }
 });

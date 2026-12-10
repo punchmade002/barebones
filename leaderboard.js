@@ -3,22 +3,29 @@
 (function () {
   // Pixel accessories, drawn over Bear's first idle frame (40×40, mascot/bear/bear-mascot.js) at (x, y).
   // One per slot; `at` is the all-time points that unlock it. "a" is Bear's own outline colour.
+  // `side` is the same accessory side-on, placed on climb frame 0 (px defaults to the front drawing).
   const ACCESSORIES = [
     { id: "flower", name: "Flower", slot: "ear", at: 10, x: 27, y: 3,
-      px: [".p.", "pyp", ".p."], col: { p: "#ff8fb1", y: "#ffd84a" } },
+      px: [".p.", "pyp", ".p."], col: { p: "#ff8fb1", y: "#ffd84a" },
+      side: { x: 21, y: 7 } }, // on his front ear
     { id: "beanie", name: "Beanie", slot: "head", at: 50, x: 14, y: 1,
       px: [".....aaa.....", "....awwwa....", "..aaarrraaa..", ".arrrrrrrrra.", ".arrrrrrrrra.", "akkkkkkkkkkka", "akkkkkkkkkkka", ".aaaaaaaaaaa."],
-      col: { r: "#3f6fd8", k: "#2c4fa3", w: "#f6f1e7" } },
+      col: { r: "#3f6fd8", k: "#2c4fa3", w: "#f6f1e7" },
+      side: { x: 12, y: 5, px: [".....aaa....", "....awwwa...", "..aaaawaaa..", ".arrrrrrrra.", "arrrrrrrrrra", "arrrrrrrrrra", "akkkkkkkkkka", "akkkkkkkkkka", ".aaaaaaaaaa."] } },
     { id: "shades", name: "Shades", slot: "face", at: 100, x: 14, y: 10,
-      px: [".aaaaaaaaaaaa.", "aaSssa..aSssaa", ".asssa..asssa.", "..aaa....aaa.."], col: { s: "#1c1c2a", S: "#6b7fa8" } },
+      px: [".aaaaaaaaaaaa.", "aaSssa..aSssaa", ".asssa..asssa.", "..aaa....aaa.."], col: { s: "#1c1c2a", S: "#6b7fa8" },
+      side: { x: 13, y: 15, px: [".....aaaaa", "aaaaaaSssa", ".....asssa", "......aaa."] } }, // one lens, arm back to his ear
     { id: "medal", name: "Medal", slot: "chest", at: 250, x: 17, y: 22,
-      px: [".r.r.", "..r..", ".aaa.", "aGgga", "aggga", ".aaa."], col: { r: "#d8343a", g: "#f2b53a", G: "#fff2b0" } },
+      px: [".r.r.", "..r..", ".aaa.", "aGgga", "aggga", ".aaa."], col: { r: "#d8343a", g: "#f2b53a", G: "#fff2b0" },
+      side: { x: 26, y: 24, px: [".rr.", "aGga", "agga", "agga", ".aa."] } }, // turned three-quarters on his belly, ribbon under his arm
     { id: "grad-cap", name: "Grad cap", slot: "head", at: 500, x: 11, y: 2,
       px: [".aaaaaaaaaaaaaaaaa.", "ammmmmmmmgmmmmmmmma", ".aaaammmmmmmmmaaa.g", "....ammmmmmmmma...g", "....ammmmmmmmma..gg", "....aaaaaaaaaaa...."],
-      col: { m: "#262636", g: "#f2c14e" } },
+      col: { m: "#262636", g: "#f2c14e" },
+      side: { x: 9, y: 7 } },
     { id: "crown", name: "Crown", slot: "head", at: 1000, x: 15, y: 1,
       px: [".a...a...a.", "aya.aya.aya", "ayyayyyayya", "ayyyyyyyyya", "ayryybyyrya", "aaaaaaaaaaa"],
-      col: { y: "#f5c542", r: "#e0393e", b: "#3a7be0" } },
+      col: { y: "#f5c542", r: "#e0393e", b: "#3a7be0" },
+      side: { x: 13, y: 6 } },
   ];
   const BY_ID = Object.fromEntries(ACCESSORIES.map((a) => [a.id, a]));
   const OUTLINE = "#24140f";
@@ -40,9 +47,11 @@
     ? "The leaderboard isn’t switched on yet. Run supabase/leaderboard.sql in the Supabase SQL editor."
     : `Couldn’t load it. ${esc(e?.message || "")}`;
 
-  function accessoryRects(item) {
-    return item.px.flatMap((row, dy) => [...row].map((ch, dx) => ch === "." ? "" :
-      `<rect x="${item.x + dx}" y="${item.y + dy}" width="1" height="1" fill="${ch === "a" ? OUTLINE : item.col[ch]}"/>`)).join("");
+  // view: the accessory itself (front) or item.side
+  function accessoryRects(item, view = item) {
+    const px = view.px || item.px;
+    return px.flatMap((row, dy) => [...row].map((ch, dx) => ch === "." ? "" :
+      `<rect x="${view.x + dx}" y="${view.y + dy}" width="1" height="1" fill="${ch === "a" ? OUTLINE : item.col[ch]}"/>`)).join("");
   }
 
   // Just the accessory, cropped to its own pixels (the picker buttons)
@@ -52,30 +61,27 @@
     return `<svg viewBox="${item.x} ${item.y} ${w} ${h}" width="${w * s}" height="${h * s}" shape-rendering="crispEdges" aria-hidden="true">${accessoryRects(item)}</svg>`;
   }
 
-  // Where the outfit sits on each frame, measured against idle frame 0 (where ACCESSORIES are drawn): rows down
-  // per frame (missing = 0). Climbing is side-on, so the head is 2 left and the face and chest face the trunk.
-  // A pose not listed here (walk, sleep…) hides the outfit rather than float it in the wrong place.
+  // Where the outfit sits on each frame: rows down per frame (missing = 0) from where it was drawn. Front poses
+  // are measured against idle frame 0; side-on climbing poses use each accessory's side art, measured against
+  // climb frame 0. A pose not listed (walk, sleep…) hides the outfit rather than float it in the wrong place.
   const POSES = {
     idle: [0, 0, 0, 1, 1, 0, 0, 0],
     wave: [],
     surprise: [0, -3, -2, -1, 0, 0],
     cheer: [0, -2, -2, 0],
-    climb: [4, 4, -1, -1],
-    climbjoy: [4, 4],
-    climbcheer: [4, 3, 2, 3],
   };
-  const SIDE_ON = { climb: 1, climbjoy: 1, climbcheer: 1 };
-  const SIDE_SHIFT = { head: -2, ear: -6 }; // columns; face and chest are hidden side-on
+  const SIDE_POSES = {
+    climb: [0, 0, -5, -5],
+    climbjoy: [0, 0],
+    climbcheer: [0, -1, -2, -1],
+  };
 
   function fitOutfit(bear, anim, i) {
-    const known = anim in POSES;
-    const side = anim in SIDE_ON;
-    const dy = known ? POSES[anim][i] || 0 : 0;
-    bear.outfit.querySelectorAll("[data-slot]").forEach((g) => {
-      const slot = g.dataset.slot;
-      const hidden = !known || (side && !(slot in SIDE_SHIFT));
-      g.style.display = hidden ? "none" : "";
-      g.setAttribute("transform", `translate(${side ? SIDE_SHIFT[slot] : 0} ${dy})`);
+    const view = anim in SIDE_POSES ? "side" : anim in POSES ? "front" : "";
+    const dy = view ? ((view === "side" ? SIDE_POSES : POSES)[anim][i] || 0) : 0;
+    bear.outfit.querySelectorAll("[data-view]").forEach((g) => {
+      g.style.display = g.dataset.view === view ? "" : "none";
+      g.setAttribute("transform", `translate(0 ${dy})`);
     });
   }
 
@@ -90,7 +96,7 @@
       bear.frame = Object.keys(bear.groups).flatMap((anim) => bear.groups[anim].map((g, i) => g === bear.current && [anim, i])).find(Boolean) || ["idle", 0];
     }
     const worn = (items || []).map((id) => BY_ID[id]).filter(Boolean);
-    bear.outfit.innerHTML = worn.map((a) => `<g data-slot="${a.slot}">${accessoryRects(a)}</g>`).join("");
+    bear.outfit.innerHTML = worn.map((a) => `<g data-view="front">${accessoryRects(a)}</g><g data-view="side">${accessoryRects(a, a.side)}</g>`).join("");
     fitOutfit(bear, bear.frame[0], bear.frame[1]);
   }
 
