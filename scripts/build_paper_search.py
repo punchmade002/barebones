@@ -5,6 +5,7 @@ Reads exam-papers/<subject>/papers.js (scripts/build_exam_papers.py) and runs pd
 PDF it lists, writing
 
   exam-papers/<subject>/text.json   {"<file>": ["page 1 text", "page 2 text", ...], ...}
+                                    one line per printed line, blank lines and runs of spaces dropped
 
 paper-archive.js fetches it the first time a student searches that subject's papers. Scanned
 papers with no text layer come out as empty pages and simply never match.
@@ -28,13 +29,22 @@ PAPERS = ROOT / "exam-papers"
 
 
 def page_texts(pdf: Path) -> list[str]:
-    out = subprocess.run(["pdftotext", "-enc", "UTF-8", str(pdf), "-"],
+    # -layout keeps each question part's label, "(a)" or "(ii)", at the start of its own line,
+    # which is how paper-archive.js finds the whole part around a match
+    out = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(pdf), "-"],
                          capture_output=True, text=True, check=False).stdout
-    # pdftotext ends each page with a form feed; join words split over a line end ("sustain-\nable")
     pages = out.split("\f")[:-1] or [out]
-    # Private-use characters are symbol-font bullets and ticks that show as boxes in a browser
-    return [re.sub(r"\s+", " ", re.sub(r"(\w)-\n(\w)|[\ue000-\uf8ff]", lambda m: m.group(1) + m.group(2) if m.group(1) else " ", p)).strip()
-            for p in pages]
+    return [clean_page(p) for p in pages]
+
+
+def clean_page(page: str) -> str:
+    page = re.sub(r"(\w)-\n\s*(\w)", r"\1\2", page)  # "sustain-" / "able" over a line end
+    page = re.sub(r"[\ue000-\uf8ff]", " ", page)       # symbol-font bullets and ticks show as boxes
+    lines = (re.sub(r"[ \t]+", " ", line).strip() for line in page.split("\n"))
+    return "\n".join(line for line in lines if line)
+
+
+assert clean_page("  (a)   Explain   sustain-\n      able\n\n\n  (b)  Next\uf0d8") == "(a) Explain sustainable\n(b) Next"
 
 
 def build(subject: str) -> None:

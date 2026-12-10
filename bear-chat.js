@@ -45,6 +45,7 @@
 
   const ICON = {
     close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    back: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
     send: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
     fresh: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
     expand: '<path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/>',
@@ -100,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=18"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=21"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -125,7 +126,11 @@
     pill = coachBuddy = null;
     clearInterval(ticker);
     ticker = null;
-    document.body.classList.remove("bear-guiding");
+    document.body.classList.remove("bear-guiding", "bear-lesson");
+    leaveBtn?.remove();
+    stopAsk?.remove();
+    stopBuddy?.destroy?.();
+    leaveBtn = stopAsk = stopBuddy = null;
     panel?.remove();
     buddy?.destroy();
     launcher?.remove();
@@ -350,7 +355,6 @@
     const back = { read: "Back to notes", cards: "Back to cards", exam: "Back to question", test: "Start the test" }[x.kind];
     return `<div class="bear-guide-head">
         <span class="bear-guide-clock">Lesson <b data-clock="lesson">0:00</b><span aria-hidden="true"> · </span><span data-clock-step>this step <b data-clock="step">0:00</b> of ${Math.round(x.minutes)}:00</span></span>
-        <button type="button" class="bear-guide-x" data-guide="stop" aria-label="End the lesson" title="End the lesson">${svg("close")}</button>
       </div>
       <p class="bear-guide-count">Step ${guide.at + 1} of ${guide.steps.length}</p>
       <p class="bear-guide-text">${esc(x.text)}</p>
@@ -366,6 +370,23 @@
   // doing cards), he's in the coach card beside them, saying exactly what to do.
   let coachBuddy = null, said = "";
   function renderGuide() {
+    // Lesson mode: the app pared down to what the step needs, with Back as the one way out (bear-chat.css body.bear-lesson).
+    const inLesson = Boolean(guide && launcher);
+    document.body.classList.toggle("bear-lesson", inLesson);
+    if (inLesson && !leaveBtn) {
+      leaveBtn = document.createElement("button");
+      leaveBtn.type = "button";
+      leaveBtn.className = "bear-lesson-back";
+      leaveBtn.setAttribute("aria-label", "Back, leave the lesson");
+      leaveBtn.innerHTML = `${svg("back")}<span>Back</span>`;
+      leaveBtn.addEventListener("click", askStop);
+      document.body.appendChild(leaveBtn);
+    }
+    if (!inLesson) {
+      leaveBtn?.remove();
+      leaveBtn = null;
+      if (stopAsk?.open) stopAsk.close();
+    }
     if (els?.slot) els.slot.innerHTML = guide ? `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>` : "";
     const showCoach = Boolean(guide && launcher && (!panel || panel.hidden));
     document.body.classList.toggle("bear-guiding", showCoach);
@@ -393,6 +414,43 @@
     tick();
     // Room under the page and the notes to scroll their last lines clear of the card (bear-chat.css --coach-room).
     document.body.style.setProperty("--coach-room", `${pill.offsetHeight + 24}px`);
+  }
+
+  // Back asks first: a lesson stopped by a stray tap is a lesson lost.
+  let leaveBtn = null, stopAsk = null, stopBuddy = null;
+  function askStop() {
+    if (!guide) return;
+    if (!stopAsk) {
+      stopAsk = document.createElement("dialog");
+      stopAsk.className = "bear-stop";
+      stopAsk.setAttribute("aria-labelledby", "bearStopTitle");
+      stopAsk.setAttribute("aria-describedby", "bearStopLeft");
+      stopAsk.innerHTML = `<span class="bear-stop-sprite" aria-hidden="true"></span>
+        <h2 id="bearStopTitle">Are you sure you want to stop now?</h2>
+        <p id="bearStopLeft"></p>
+        <div class="bear-stop-actions">
+          <button type="button" class="bear-guide-done" data-stop="keep" autofocus>Keep going</button>
+          <button type="button" class="bear-guide-link" data-stop="stop">Stop the lesson</button>
+        </div>`;
+      document.body.appendChild(stopAsk);
+      if (window.BearMascot) stopBuddy = new window.BearMascot(stopAsk.querySelector(".bear-stop-sprite"), { scale: 1.6, anim: "sad" });
+      stopAsk.addEventListener("click", (e) => {
+        const act = e.target.closest("[data-stop]")?.dataset.stop;
+        if (act === "keep" || e.target === stopAsk) stopAsk.close(); // a tap on the backdrop keeps going too
+        if (act === "stop") { stopAsk.close(); stopLesson(); }
+      });
+    }
+    const left = guide.steps.length - guide.at;
+    stopAsk.querySelector("#bearStopLeft").textContent = `You're on step ${guide.at + 1} of ${guide.steps.length}${left > 1 ? `, ${left - 1} to go after this one` : ", the last one"}.`;
+    stopAsk.showModal();
+  }
+  function stopLesson() {
+    guide = null;
+    saveGuide();
+    document.querySelectorAll(".bear-picked").forEach((g) => g.classList.remove("bear-picked"));
+    window.closeFullNotes?.();
+    renderGuide();
+    launcher?.focus(); // Back, which had focus, is gone
   }
 
   function startGuide(e) {
@@ -568,7 +626,6 @@
   document.addEventListener("click", (e) => {
     const act = e.target.closest?.("[data-guide]")?.dataset.guide;
     if (!act || !guide) return;
-    if (act === "stop") { guide = null; saveGuide(); renderGuide(); }
     if (act === "go") goStep(step());
     // The Done pressed must be this step's: a double-click can't skip the next one.
     // The Done pressed must be this step's, and not a double-click's second click (it lands on the next step's Done).

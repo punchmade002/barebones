@@ -351,17 +351,14 @@ body.test-open .bear-launch { display: none; }
 .bear-guide-clock { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .bear-guide-clock b { color: var(--ink); font-weight: 600; }
 .bear-guide-clock .is-over b { color: var(--accent); }
-.bear-guide-x { display: grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; margin: -0.35rem -0.4rem 0 0; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; }
-.bear-guide-x svg { width: 0.9rem; height: 0.9rem; }
-.bear-guide-x:hover { background: var(--panel-2); color: var(--ink); }
 .bear-guide-count { margin: 0.35rem 0 0; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
 .bear-guide-text { margin: 0.2rem 0 0.7rem; font-size: 0.98rem; line-height: 1.45; }
 .bear-guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.9rem; }
-.bear-guide-actions button, .bear-guide-x { width: auto; flex: none; } /* the app styles bare buttons full width */
+.bear-guide-actions button { width: auto; flex: none; } /* the app styles bare buttons full width */
 .bear-guide-done { min-height: 2.4rem; padding: 0 1.4rem; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
 .bear-guide-link { min-height: 2.4rem; padding: 0 0.2rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.84rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .bear-guide-link:hover { color: var(--ink); }
-.bear-guide-done:focus-visible, .bear-guide-link:focus-visible, .bear-guide-x:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.bear-guide-done:focus-visible, .bear-guide-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 /* The coach: Bear standing beside his card, over whatever the lesson has open. The launcher hides meanwhile. */
 .bear-coach { position: fixed; right: 1.25rem; bottom: calc(1.25rem + env(safe-area-inset-bottom)); z-index: 112; display: flex; align-items: flex-end; gap: 0.4rem; width: min(25rem, calc(100vw - 2.5rem)); }
 .bear-coach-sprite { flex: none; width: 64px; height: 64px; }
@@ -381,3 +378,23 @@ body.test-open .bear-coach { display: none; }
   .bear-coach .bear-guide-text { font-size: 0.92rem; margin-bottom: 0.45rem; }
   .bear-coach .bear-guide-done { min-height: 2.2rem; padding: 0 1.1rem; }
 }
+
+/* Lesson mode (bear-chat.js renderGuide): while a lesson runs, only what the step needs stays on screen: the notes,
+   the cards or the one picked question, and Bear's card. Navigation, account, timer and extras go; Back is the one
+   way out and asks first (.bear-stop). The end test keeps its own Quit, so Back hides under it. */
+body.bear-lesson :is(.brand-mark, .profile-avatar-wrap, #timerWidget, .bear-launch, .subject-head, .exam-views,
+  .exam-guidance, .study-context-back, .workbench-nav, #outcomePicker, .study-card-tools, #flashcardList,
+  #hierarchyPanel, .notes-pager, .full-notes-actions, .exam-mark-btn) { display: none !important; } /* Bear's card has Mark it */
+body.bear-lesson #fullNotesTitle { visibility: hidden; } /* repeats the heading under it; its bar is where Back sits */
+body.bear-lesson #examContainer:has(.bear-picked) .exam-group:not(.bear-picked) { display: none; }
+.bear-lesson-back { position: fixed; top: calc(0.9rem + env(safe-area-inset-top)); left: 1rem; z-index: 115; display: inline-flex; align-items: center; gap: 0.35rem; width: auto; min-height: 2.5rem; padding: 0 1.05rem 0 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.9rem; font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); cursor: pointer; }
+.bear-lesson-back:hover { border-color: var(--ink); }
+.bear-lesson-back:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+body.test-open .bear-lesson-back { display: none; }
+.bear-stop { width: min(22rem, calc(100vw - 2rem)); padding: 1.4rem 1.4rem 1.1rem; border: 0; border-radius: 20px; background: var(--panel); color: var(--ink); box-shadow: var(--s3, 0 12px 32px rgba(0, 0, 0, .18)); text-align: center; }
+.bear-stop::backdrop { background: rgba(20, 16, 12, .38); }
+.bear-stop-sprite { display: block; width: 64px; height: 64px; margin: 0 auto 0.5rem; }
+.bear-stop h2 { margin: 0; font-size: 1.15rem; line-height: 1.3; letter-spacing: -0.01em; }
+.bear-stop p { margin: 0.4rem 0 1.1rem; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+.bear-stop-actions { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }
+.bear-stop-actions button { width: auto; }
