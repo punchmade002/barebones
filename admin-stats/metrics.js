@@ -102,6 +102,7 @@
     const devices = new Map();
     const deviceSecs = new Map();
     const screensPerVisit = [];
+    const dayVisits = new Map(); // d -> [[seconds, screens]]
     raw.sessions.forEach(([uid, started, seconds, device, screens]) => {
       const t = Date.parse(started);
       const d = dayNum(localDay(t));
@@ -114,6 +115,7 @@
       inc(devices, device);
       inc(deviceSecs, device, seconds);
       screensPerVisit.push((screens || []).length);
+      (dayVisits.get(d) || dayVisits.set(d, []).get(d)).push([seconds, (screens || []).length]);
     });
     const visitBins = [
       ["< 1m", 0, 60], ["1–5m", 60, 300], ["5–15m", 300, 900], ["15–30m", 900, 1800],
@@ -147,6 +149,13 @@
         weeks.push({ n, rate: n / members.length });
       }
       return { week: w, size: members.length, weeks };
+    });
+
+    // Activation by sign-up week, counting only people whose first week is over.
+    const activationWeeks = [...cohorts.keys()].sort((a, b) => a - b).filter((w) => w + 6 >= from).map((w) => {
+      const done = cohorts.get(w).filter((u) => u.join + ACTIVATION_DAYS <= today);
+      const n = done.filter((u) => firstWeekSecs(u) >= ACTIVATION_SECONDS).length;
+      return { day: w, rate: done.length ? n / done.length : null, n, size: done.length };
     });
 
     // ── Lifecycle (as of today) ──
@@ -205,8 +214,41 @@
     });
     const mrrOn = (d) => paid.reduce((n, p) => (p.start <= d && d < p.end ? n + p.cents : n), 0) / 100;
     const usersOn = (d) => all.filter((u) => u.join <= d).length;
-    const growth = daily.map((p) => ({ day: p.day, users: usersOn(p.day), mrr: mrrOn(p.day) }));
-    const payingNow = paid.filter((p) => p.cents > 0 && p.start <= today && today < p.end).length;
+    const payingOn = (d) => paid.filter((p) => !p.trial && p.start <= d && d < p.end).length;
+    const payingNow = payingOn(today);
+
+    // ── Every tile's value on each day of the range (the expanded charts) ──
+    // Distinct students active in the n days up to each day.
+    const rolling = (n) => {
+      const c = new Map();
+      all.forEach((u) => {
+        const seen = new Set();
+        u.days.forEach((_, a) => { for (let d = a; d < a + n; d++) seen.add(d); });
+        seen.forEach((d) => inc(c, d));
+      });
+      return c;
+    };
+    const dauOn = rolling(1);
+    const wauOn = rolling(7);
+    const mauOn = rolling(30);
+    const history = daily.map((p) => {
+      const d = p.day;
+      const s = [...p.subjects.values()].reduce((a, b) => a + b, 0);
+      const v = dayVisits.get(d) || [];
+      let sum30 = 0;
+      for (let k = d - 29; k <= d; k++) sum30 += dauOn.get(k) || 0;
+      const mauD = mauOn.get(d) || 0;
+      return {
+        day: d, users: usersOn(d), signups: p.signups, dau: p.dau,
+        wau: wauOn.get(d) || 0, mau: mauD, stickiness: pct(sum30 / 30, mauD),
+        secs: s, perUserDay: p.dau ? s / p.dau : null,
+        paying: payingOn(d), mrr: mrrOn(d),
+        visits: v.length,
+        visitMedian: v.length ? median(v.map((x) => x[0])) : null,
+        visitMean: v.length ? v.reduce((a, x) => a + x[0], 0) / v.length : null,
+        screens: v.length ? median(v.map((x) => x[1])) : null,
+      };
+    });
 
     // ── Leaderboard ──
     const visitCount = (u) => u.visits.filter(inRange).length;
@@ -240,7 +282,7 @@
         mrr: mrrOn(today), mrrBefore: rangeDays ? mrrOn(from - 1) : null,
         payingNow, trialing: paid.filter((p) => p.trial && p.end === Infinity).length,
       },
-      daily, growth, retention, cohortRows, visitBins, hourGrid, devices, deviceSecs,
+      daily, history, activationWeeks, retention, cohortRows, visitBins, hourGrid, devices, deviceSecs,
       subjects: [...subjectSecs].map(([k, v]) => ({ key: k, secs: v, users: subjectUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
       screens: [...screenSecs].map(([k, v]) => ({ key: k, secs: v, users: screenUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
       lifecycle, slipping, activeDaysDist, subjectsPerUser, planCounts, top,

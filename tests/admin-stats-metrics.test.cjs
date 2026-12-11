@@ -57,11 +57,27 @@ test("a 7 day range compares with the 7 days before it", () => {
 
 test("users are cumulative and revenue is the monthly run rate on each day", () => {
   const m = compute(raw, 30, NOW);
-  assert.equal(m.growth.at(-1).users, 3);
-  assert.equal(m.growth.find((g) => g.day === m.today - 21).users, 0);
+  assert.equal(m.history.at(-1).users, 3);
+  assert.equal(m.history.find((g) => g.day === m.today - 21).users, 0);
   assert.equal(m.totals.mrr, 12.99);
-  assert.equal(m.growth.find((g) => g.day === m.today - 12).mrr, 12.99 + 29.99);
+  assert.equal(m.history.find((g) => g.day === m.today - 12).mrr, 12.99 + 29.99);
   assert.equal(m.totals.payingNow, 1);
   assert.equal(m.totals.trialing, 1);
   assert.equal(compute(raw, 7, NOW).totals.mrrBefore, 12.99);
+});
+
+test("every tile has a value on each day of the range for its expanded chart", () => {
+  const m = compute(raw, 30, NOW);
+  const on = (n) => m.history.find((g) => g.day === m.today - n);
+  assert.equal(m.history.length, 30);
+  assert.deepEqual([on(20).signups, on(20).dau, on(20).secs, on(20).perUserDay], [2, 2, 1020, 510]);
+  assert.equal(on(14).wau, 2); // both studied on day 20, inside the 7 days to day 14
+  assert.equal(on(13).wau, 0);
+  assert.equal(on(1).mau, 2); // bob's day 20 is still inside the 30 days to yesterday
+  assert.equal(on(12).paying, 2);
+  assert.deepEqual([on(1).visits, on(1).visitMedian, on(1).screens], [1, 600, 1]);
+  assert.equal(on(2).visitMedian, null); // no visits: a gap in the line, not a zero
+  // Ann and Bob's sign-up week is over and half activated; Cat's first week isn't.
+  const weeks = m.activationWeeks.filter((w) => w.size);
+  assert.deepEqual(weeks.map((w) => w.rate), [0.5]);
 });

@@ -31,7 +31,7 @@
     if (s < 60) return `${Math.round(s)}s`;
     if (s < 3600) return `${Math.round(s / 60)}m`;
     const h = s / 3600;
-    return h < 100 ? `${h.toFixed(1)}h` : `${num(h)}h`;
+    return h < 100 ? `${+h.toFixed(1)}h` : `${num(h)}h`;
   };
   const date = (d, opts = { day: "numeric", month: "short" }) => new Date(d * 86400000).toLocaleDateString("en-IE", { ...opts, timeZone: "UTC" });
   const title = (k) => (k === "pe" ? "PE" : k.replace(/-/g, " ").replace(/^\w/, (c) => c.toUpperCase()));
@@ -115,17 +115,17 @@
       </header>
       <section class="hero reveal">
         <div class="grid">
-          <div class="card hero-card">
+          <div class="card hero-card" data-metric="users" role="button" tabindex="0">
             <div class="kicker">Users</div>
             <div class="hero-num">${num(t.users)}</div>
             <div class="sub">${m.ranged ? `${delta(t.users, t.usersBefore)} +${num(t.users - t.usersBefore)} in the last ${m.span} days` : "accounts, all time"}</div>
-            ${lineChart(m.growth, [{ key: "users", name: "Accounts", color: "var(--s1)" }], { cols: 6, tip: (p) => `${num(p.users)} accounts` })}
+            ${lineChart(m.history, [{ key: "users", name: "Accounts", color: "var(--s1)" }], { cols: 6, tip: (p) => `${num(p.users)} accounts` })}
           </div>
-          <div class="card hero-card">
+          <div class="card hero-card" data-metric="mrr" role="button" tabindex="0">
             <div class="kicker">Revenue · monthly run rate</div>
             <div class="hero-num">${eur(t.mrr)}</div>
             <div class="sub">${m.ranged ? `${delta(t.mrr, t.mrrBefore)} ` : ""}${eur(t.mrr * 12)} a year · ${num(t.payingNow)} paying · ${num(t.trialing)} on trial</div>
-            ${lineChart(m.growth, [{ key: "mrr", name: "Run rate", color: "var(--s2)" }], { cols: 6, fmt: eur, minTop: 50, tip: (p) => `${eur(p.mrr)} a month` })}
+            ${lineChart(m.history, [{ key: "mrr", name: "Run rate", color: "var(--s2)" }], { cols: 6, fmt: eur, minTop: 50, tip: (p) => `${eur(p.mrr)} a month` })}
           </div>
         </div>
       </section>
@@ -133,15 +133,15 @@
 
       ${chapter("01", "Pulse", `
         <div class="kpis">
-          ${kpi("Total accounts", num(t.users), null, `${num(t.signups)} new this period`)}
-          ${kpi("New sign-ups", num(t.signups), delta(t.signups, t.prevSignups), prevLabel)}
-          ${kpi("Active students", num(t.active), delta(t.active, t.prevActive), "studied at least once")}
-          ${kpi("Study time", dur(t.secs), delta(t.secs, t.prevSecs), "active, tab in view")}
-          ${kpi("Daily / weekly / monthly", `${num(t.dau)}<small style="font-size:.5em;color:var(--muted)"> / ${num(t.wau)} / ${num(t.mau)}</small>`, null, "active today · 7d · 30d")}
-          ${kpi("Stickiness", pct(t.stickiness), null, "avg daily ÷ monthly actives")}
-          ${kpi("Study per active day", dur(t.perUserDay), null, "per student, on days they study")}
-          ${kpi("Activation", pct(t.activation), null, `${num(t.activated)} of ${num(t.signups)} did ${M.ACTIVATION_SECONDS / 60}m+ in week one`)}
-          ${kpi("Paying", num(t.payers), null, `${pct(t.conversion, 1)} of all accounts`)}
+          ${kpi("Total accounts", num(t.users), null, `${num(t.signups)} new this period`, "users")}
+          ${kpi("New sign-ups", num(t.signups), delta(t.signups, t.prevSignups), prevLabel, "signups")}
+          ${kpi("Active students", num(t.active), delta(t.active, t.prevActive), "studied at least once", "active")}
+          ${kpi("Study time", dur(t.secs), delta(t.secs, t.prevSecs), "active, tab in view", "secs")}
+          ${kpi("Daily / weekly / monthly", `${num(t.dau)}<small style="font-size:.5em;color:var(--muted)"> / ${num(t.wau)} / ${num(t.mau)}</small>`, null, "active today · 7d · 30d", "actives")}
+          ${kpi("Stickiness", pct(t.stickiness), null, "avg daily ÷ monthly actives", "stickiness")}
+          ${kpi("Study per active day", dur(t.perUserDay), null, "per student, on days they study", "perUserDay")}
+          ${kpi("Activation", pct(t.activation), null, `${num(t.activated)} of ${num(t.signups)} did ${M.ACTIVATION_SECONDS / 60}m+ in week one`, "activation")}
+          ${kpi("Paying", num(t.payers), null, `${pct(t.conversion, 1)} of all accounts`, "paying")}
         </div>`)}
 
       ${chapter("02", "Growth", `
@@ -161,10 +161,10 @@
 
       ${chapter("04", "Visits", `
         <div class="kpis" style="margin-bottom:16px">
-          ${kpi("Visits", num(t.visits), null, `${t.visitsPerUser == null ? "—" : t.visitsPerUser.toFixed(1)} per active student`)}
-          ${kpi("Median visit", dur(t.visitMedian), null, "half are shorter, half longer")}
-          ${kpi("Average visit", dur(t.visitMean), null, "pulled up by long sessions")}
-          ${kpi("Features per visit", t.visitMedian ? String(t.screensPerVisit) : "—", null, "median distinct screens")}
+          ${kpi("Visits", num(t.visits), null, `${t.visitsPerUser == null ? "—" : t.visitsPerUser.toFixed(1)} per active student`, "visits")}
+          ${kpi("Median visit", dur(t.visitMedian), null, "half are shorter, half longer", "visitMedian")}
+          ${kpi("Average visit", dur(t.visitMean), null, "pulled up by long sessions", "visitMean")}
+          ${kpi("Features per visit", t.visitMedian ? String(t.screensPerVisit) : "—", null, "median distinct screens", "screens")}
         </div>
         <div class="grid">
           ${card("", "How long visits last", "Active time per visit. A visit ends after 30 minutes away.", columns(m.visitBins, "visits"))}
@@ -203,10 +203,76 @@
     });
   }
 
+  // ── Expanded tiles: the same number, drawn over every day of the range ──
+  const ZOOM = {
+    users: { title: "Total accounts", desc: "Accounts that existed on each day.", lines: [["users", "Accounts"]] },
+    mrr: { title: "Revenue · monthly run rate", desc: "What running plans pay per month, on each day.", lines: [["mrr", "Run rate"]], fmt: eur, minTop: 50 },
+    signups: { title: "New sign-ups", desc: "New accounts each day.", lines: [["signups", "Sign-ups"]] },
+    active: { title: "Active students", desc: "Students who studied each day.", lines: [["dau", "Active"]] },
+    secs: { title: "Study time", desc: "Total study time each day.", lines: [["secs", "Study time"]], fmt: dur, minTop: 3600 },
+    actives: { title: "Daily, weekly and monthly actives", desc: "Students active that day, in the 7 days to it, and in the 30 days to it.", lines: [["dau", "Daily"], ["wau", "Weekly"], ["mau", "Monthly"]] },
+    stickiness: { title: "Stickiness", desc: "Average daily actives over the 30 days to each day, divided by monthly actives.", lines: [["stickiness", "Stickiness"]], fmt: pct, minTop: 0.2 },
+    perUserDay: { title: "Study per active day", desc: "Average study time for each student who studied that day.", lines: [["perUserDay", "Per student"]], fmt: dur, minTop: 600 },
+    activation: { title: "Activation", desc: `Share of each sign-up week who did ${M.ACTIVATION_SECONDS / 60}m+ in their first week. Only people whose first week is over count.`, lines: [["rate", "Activated"]], fmt: pct, minTop: 0.2, week: true, pts: (m) => m.activationWeeks, tip: (p) => (p.size ? `${pct(p.rate)} · ${p.n} of ${p.size}` : "No finished first weeks yet") },
+    paying: { title: "Paying", desc: "Paid plans running on each day. Trials don't count.", lines: [["paying", "Paying"]] },
+    visits: { title: "Visits", desc: "Visits started each day.", lines: [["visits", "Visits"]] },
+    visitMedian: { title: "Median visit", desc: "Middle visit length each day.", lines: [["visitMedian", "Median visit"]], fmt: dur, minTop: 300 },
+    visitMean: { title: "Average visit", desc: "Mean visit length each day.", lines: [["visitMean", "Average visit"]], fmt: dur, minTop: 300 },
+    screens: { title: "Features per visit", desc: "Median distinct screens per visit, each day.", lines: [["screens", "Features"]] },
+  };
+  const dlg = $("zoom");
+  let zoomKey = null;
+
+  function openZoom(key) {
+    const z = ZOOM[key];
+    const tile = $("app").querySelector(`[data-metric="${key}"]`);
+    if (!z || !tile) return;
+    zoomKey = key;
+    const m = M.compute(raw, Number(range));
+    const fmt = z.fmt || num;
+    const lines = z.lines.map(([k, name], i) => ({ key: k, name, color: `var(--s${i + 1})` }));
+    const width = Math.min(1100, innerWidth - 24) - 2 - (innerWidth < 640 ? 28 : 56);
+    // The header repeats the tile itself, so the big number always matches the dashboard.
+    const value = tile.querySelector(".value, .hero-num")?.innerHTML || "";
+    const sub = tile.querySelector(".sub")?.innerHTML || "";
+    $("zoom-body").innerHTML = `
+      <div class="zoom-head">
+        <div><div class="kicker">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</div><h2 id="zoom-title">${z.title}</h2></div>
+        <button class="btn" type="button" data-close>Close</button>
+      </div>
+      <div class="seg" role="group" aria-label="Date range">${RANGES.map(([v, l]) => `<button type="button" data-zrange="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
+      <div class="zoom-num">${value}</div>
+      <p class="sub">${sub}</p>
+      <p class="desc">${z.desc}</p>
+      ${lineChart(z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
+    if (!dlg.open) dlg.showModal();
+  }
+  dlg.addEventListener("click", (e) => {
+    if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();
+    const r = e.target.closest("[data-zrange]");
+    if (!r) return;
+    range = r.dataset.zrange;
+    localStorage.setItem("bb-stats-range", range);
+    render();
+    openZoom(zoomKey);
+  });
+  $("app").addEventListener("click", (e) => {
+    const el = e.target.closest("[data-metric]");
+    if (el) openZoom(el.dataset.metric);
+  });
+  $("app").addEventListener("keydown", (e) => {
+    const el = e.target.closest?.('[data-metric][role="button"]');
+    if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openZoom(el.dataset.metric); }
+  });
+
   // ── Pieces ──
   const chapter = (n, name, body) => `<section class="chapter reveal"><h2><span>${n}</span>${name}</h2>${body}</section>`;
   const card = (w, h, desc, body) => `<div class="card ${w}"><h3>${h}</h3><p class="desc">${desc}</p>${body}</div>`;
-  const kpi = (label, value, d, sub) => `<div class="kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${d ? `${d} ` : ""}${sub}</div></div>`;
+  // A tile with a key is a button that opens its chart over time (ZOOM).
+  const kpi = (label, value, d, sub, key) => {
+    const tag = key ? "button" : "div";
+    return `<${tag} class="kpi"${key ? ` data-metric="${key}" type="button"` : ""}><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${d ? `${d} ` : ""}${sub}</div></${tag}>`;
+  };
   function delta(now, prev) {
     if (prev == null) return "";
     if (!prev) return now ? `<span class="delta up">▲ new</span>` : "";
@@ -231,33 +297,37 @@
   }
 
   // series: [{ key, name, color }]; one series gets no legend (the card title names it).
-  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip }) {
+  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip, w, h = 240, week = false }) {
     if (!pts.length) return empty();
     const vw = $("app").clientWidth || 1200;
     // Match the card's real width so text isn't scaled: full width on small screens, `cols` of 12 otherwise.
     const L = fmt === num ? 34 : 50;
-    const W = Math.max(280, vw < 900 ? vw - 60 : ((vw - 56) * cols) / 12 - 58), H = 240, R = 12, T = 10, B = 24;
-    const max = Math.max(minTop, ...pts.flatMap((p) => series.map((s) => p[s.key])));
-    const step = niceStep(max);
+    const W = w || Math.max(280, vw < 900 ? vw - 60 : ((vw - 56) * cols) / 12 - 58), H = h, R = 12, T = 10, B = 24;
+    const max = Math.max(minTop, ...pts.flatMap((p) => series.map((s) => p[s.key] ?? 0)));
+    // Durations step in whole minutes or hours, not odd numbers of seconds.
+    const unit = fmt === dur ? (max >= 4 * 3600 ? 3600 : 60) : 1;
+    const step = niceStep(max / unit) * unit;
     const top = Math.ceil(max / step) * step;
     const x = (i) => L + (pts.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (pts.length - 1));
     const y = (v) => T + (H - T - B) * (1 - v / top);
-    const path = (key) => pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p[key]).toFixed(1)}`).join("");
+    // A null value breaks the line: a day with nothing to measure isn't a zero.
+    const path = (key) => pts.map((p, i) => (p[key] == null ? "" : `${i && pts[i - 1][key] != null ? "L" : "M"}${x(i).toFixed(1)},${y(p[key]).toFixed(1)}`)).join("");
+    const gapless = (key) => pts.every((p) => p[key] != null);
     let grid = "";
     for (let v = 0; v <= top; v += step) grid += `<line class="gl" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
     const every = Math.ceil(pts.length / (vw < 600 ? 4 : 8));
     const xl = pts.map((p, i) => ((i % every === 0 && pts.length - 1 - i >= every / 2) || i === pts.length - 1 ? `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${date(p.day)}</text>` : "")).join("");
     const bw = (W - L - R) / Math.max(1, pts.length - 1);
-    const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
+    const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${week ? "Week of " : ""}${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
     const last = pts.length - 1;
     const first = series[0];
     const legend = series.length > 1 ? `<div class="legend">${series.map((s) => `<span><i class="ln" style="background:${s.color}"></i>${s.name}</span>`).join("")}</div>` : "";
     return `${legend}
       <svg class="line" viewBox="0 0 ${W} ${H}">
         ${grid}${xl}
-        <path d="${path(first.key)}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="${first.color}" opacity=".1"/>
+        ${gapless(first.key) ? `<path d="${path(first.key)}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="${first.color}" opacity=".1"/>` : ""}
         ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`).join("")}
-        ${series.map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
+        ${series.filter((s) => pts[last][s.key] != null).map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
       </svg>`;
   }
 
@@ -378,6 +448,9 @@
   document.addEventListener("pointerover", (e) => {
     const el = e.target.closest?.("[data-tip]");
     if (!el) { tip.style.opacity = 0; return; }
+    // An open modal sits above everything else, so the tooltip has to live inside it.
+    const host = el.closest("dialog") || document.body;
+    if (tip.parentElement !== host) host.append(tip);
     tip.textContent = el.dataset.tip;
     tip.style.opacity = 1;
   });
@@ -387,7 +460,7 @@
     tip.style.top = `${e.clientY + 16}px`;
   });
   let resizeTimer;
-  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => raw && render(), 200); });
+  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (!raw) return; render(); if (dlg.open) openZoom(zoomKey); }, 200); });
 
   // ── Demo data: plausible fake students so the layout can be judged before real data exists ──
   function demoData() {
