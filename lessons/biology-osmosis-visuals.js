@@ -74,8 +74,8 @@
   function V3(frame) {
     const held = frame === 2;
     const arrows = held
-      ? `${A(136, 56, 186, 56, "arr big")}${A(184, 76, 140, 76, "arr")}`
-      : `${A(138, 54, 184, 54, "arr")}${A(184, 76, 138, 76, "arr")}`;
+      ? `${A(140, 61, 180, 61, "arr big")}${A(180, 71, 142, 71, "arr")}`
+      : `${A(142, 61, 178, 61, "arr")}${A(178, 71, 142, 71, "arr")}`;
     return svg(320, 168, held
       ? "Dilute and concentrated side by side with a membrane between. Sugar holds some water close: 8 free water molecules on the dilute side, 3 on the concentrated side. A big arrow shows more water crossing into the concentrated side than comes back."
       : "Dilute and concentrated side by side with a dashed membrane between. Water molecules cross both ways at random; sugar is too big to cross.", `
@@ -96,18 +96,18 @@
       `<rect class="liq conc" x="${R}" y="${lvlR}" width="${w}" height="${base - lvlR}"/>` +
       `<rect class="liq" x="${L}" y="${base}" width="${(R + w - L) / 2}" height="30"/>` +
       `<rect class="liq conc" x="${(L + R + w) / 2}" y="${base}" width="${(R + w - L) / 2}" height="30"/>`;
-    const outline = `<path class="tube" d="M${L},${top} V${base + 20} Q${L},${base + 30} ${L + 10},${base + 30} H${R + w - 10} Q${R + w},${base + 30} ${R + w},${base + 20} V${top} M${L + w},${top} V${base} H${R} V${top}"/>`;
+    const outline = `<path class="tube" d="M${L},${top} V${base + 30} H${R + w} V${top} M${L + w},${top} V${base} H${R} V${top}"/>`;
     const mid = (L + R + w) / 2;
-    const glyphs = W(L + 12, lvlL + 18) + W(L + 22, lvlL + 40) + S(L + 17, base - 20, 7) +
-      S(R + 11, lvlR + 22, 7) + W(R + 24, lvlR + 38) + S(R + 22, base - 22, 7) + S(R + 12, base + 2, 7) + W(L + 30, base + 15) + W(R + 6, base + 17);
+    const glyphs = W(L + 10, base - 38) + S(L + 23, base - 18, 7) +
+      S(R + 11, lvlR + 22, 7) + W(R + 24, lvlR + 40) + S(R + 22, base - 22, 7) + S(R + 12, base + 6, 7) + W(L + 30, base + 15) + W(R + 6, base + 22);
     return fill + glyphs + outline + `<line class="mem" x1="${mid}" y1="${base}" x2="${mid}" y2="${base + 30}"/>` +
       (after ? A(mid - 14, base + 15, mid + 16, base + 15, "arr big") + A(R + w + 10, lvlR + 2, R + w + 10, lvlR + 32, "arr-ink") : "");
   }
   const V4 = svg(320, 230, "A U-tube with a membrane across the bottom: dilute on the left, concentrated sugar on the right. At the start the levels are equal; an hour later the concentrated side has risen, and the weight of the raised liquid pushes back.", `
     ${T(75, 16, "At the start")}${T(245, 16, "An hour later")}
     ${utube(8, 70, 70, false)}${utube(172, 96, 44, true)}
-    ${T(25, 222, "dilute", "t m")}${T(125, 222, "conc.", "t m")}${T(189, 222, "dilute", "t m")}${T(289, 222, "conc.", "t m")}
-    ${T(160, 200, "membrane", "t m")}`);
+    ${T(25, 198, "dilute", "t m")}${T(121, 198, "concentrated", "t m")}${T(189, 198, "dilute", "t m")}${T(285, 198, "concentrated", "t m")}
+    ${T(160, 222, "dashed line: membrane · arrow: the raised liquid pushes back", "t m")}`);
 
   // A plant cell outline: wall (green), then a dashed membrane and vacuole that depend on its state.
   function plantCell(x, y, w, h, state) {
@@ -118,11 +118,9 @@
         `<path class="cyto mem-fill" d="M${cx - rx},${cy} C${cx - rx},${cy - ry - 6} ${cx + rx},${cy - ry + 4} ${cx + rx},${cy - 2} C${cx + rx + 2},${cy + ry} ${cx - rx + 4},${cy + ry + 4} ${cx - rx},${cy} Z"/>` +
         `<ellipse class="sap" cx="${cx}" cy="${cy}" rx="${rx - 10}" ry="${ry - 8}"/>`;
     }
-    const inset = state === "turgid" ? 4 : 9, vin = state === "turgid" ? 11 : 20;
-    const memPath = state === "turgid"
-      ? `<rect class="cyto mem-fill" x="${x + inset}" y="${y + inset}" width="${w - 2 * inset}" height="${h - 2 * inset}" rx="5"/>`
-      : `<path class="cyto mem-fill" d="M${x + inset},${y + inset + 6} Q${x + w / 2},${y + inset + 12} ${x + w - inset},${y + inset + 4} Q${x + w - inset - 6},${y + h / 2} ${x + w - inset},${y + h - inset - 4} Q${x + w / 2},${y + h - inset - 10} ${x + inset},${y + h - inset - 3} Q${x + inset + 6},${y + h / 2} ${x + inset},${y + inset + 6} Z"/>`;
-    return `${state === "turgid" ? "" : `<rect class="gap" x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}" rx="6"/>`}${wall}${memPath}` +
+    // Flaccid: the membrane is still against the wall, but the vacuole has shrunk and nothing presses outwards.
+    const vin = state === "turgid" ? 11 : 22;
+    return `${wall}<rect class="cyto mem-fill" x="${x + 4}" y="${y + 4}" width="${w - 8}" height="${h - 8}" rx="5"/>` +
       `<rect class="sap" x="${x + vin}" y="${y + vin}" width="${w - 2 * vin}" height="${h - 2 * vin}" rx="${state === "turgid" ? 8 : 12}"/>`;
   }
 
@@ -145,10 +143,10 @@
     ${A(286, 78, 314, 66, "arr")}${A(286, 92, 314, 104, "arr")}
     ${T(56, 152, "Turgid")}${T(160, 152, "Flaccid")}${T(264, 152, "Plasmolysed")}
     ${T(56, 168, "gained water", "t m")}${T(160, 168, "lost some", "t m")}${T(264, 168, "lost lots", "t m")}
-    <rect class="wall-key" x="14" y="186" width="16" height="8" rx="2"/>${T(36, 194, "wall", "t m", "start")}
-    <line class="mem" x1="74" y1="190" x2="96" y2="190"/>${T(100, 194, "membrane", "t m", "start")}
-    <rect class="sap" x="160" y="185" width="14" height="10" rx="3"/>${T(178, 194, "vacuole", "t m", "start")}
-    <rect class="gap" x="226" y="185" width="14" height="10" rx="3"/>${T(244, 194, "outside solution", "t m", "start")}`);
+    <rect class="wall-key" x="8" y="186" width="16" height="8" rx="2"/>${T(28, 194, "wall", "t m", "start")}
+    <line class="mem" x1="62" y1="190" x2="80" y2="190"/>${T(84, 194, "membrane", "t m", "start")}
+    <rect class="sap" x="142" y="185" width="14" height="10" rx="3"/>${T(160, 194, "vacuole", "t m", "start")}
+    <rect class="gap" x="208" y="185" width="14" height="10" rx="3"/>${T(226, 194, "outside solution", "t m", "start")}`);
 
   // V7: plant and animal cells in a more dilute and a more concentrated solution. Frame 1 hides the animal row.
   function animal(cx, cy, swollen) {
@@ -171,9 +169,9 @@
       ? "A grid. Plant cell in a more dilute solution: turgid, the wall pushes back. Plant cell in a more concentrated solution: plasmolysed. Animal cell in a more dilute solution: swells and may burst, no wall to push back. Animal cell in a more concentrated solution: shrinks."
       : "A grid. Plant cell in a more dilute solution: turgid. Plant cell in a more concentrated solution: plasmolysed. The animal cell row is hidden for you to predict.", `
       ${T(130, 16, "more dilute", "t")}${T(130, 30, "than the cell", "t m")}${T(258, 16, "more concentrated", "t")}${T(258, 30, "than the cell", "t m")}
-      ${T(36, 96, "Plant", "t")}${T(36, 206, "Animal", "t")}${T(36, 220, "(no wall)", "t m")}
-      ${plantCell(84, 42, 92, 96, "turgid")}${plantCell(212, 42, 92, 96, "plasmolysed")}
-      ${T(130, 148, "turgid: wall pushes back", "t m")}
+      ${T(36, 86, "Plant", "t")}${T(36, 206, "Animal", "t")}${T(36, 220, "(no wall)", "t m")}
+      ${plantCell(84, 40, 92, 84, "turgid")}${plantCell(212, 40, 92, 84, "plasmolysed")}
+      ${T(130, 140, "turgid: wall pushes back", "t m")}${T(258, 140, "plasmolysed", "t m")}
       ${shown ? `${animal(130, 196, true)}${animal(258, 196, false)}${T(130, 256, "swells, may burst", "t m")}${T(258, 256, "shrinks", "t m")}`
         : hidden(71) + hidden(199)}`);
   }
