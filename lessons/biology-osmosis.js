@@ -34,7 +34,7 @@
     ] } },
 
     // ── Teach A: why water moves ──
-    { id: "A0", part: 1, say: "Two kitchen facts. Limp celery left in a glass of cold water goes crisp within an hour. Sprinkle salt on cucumber slices and they go limp and end up sitting in a little puddle of water.", visual: { id: "osmosis-V1" },
+    { id: "A0", unscored: true, part: 1, say: "Two kitchen facts. Limp celery left in a glass of cold water goes crisp within an hour. Sprinkle salt on cucumber slices and they go limp and end up sitting in a little puddle of water.", visual: { id: "osmosis-V1" },
       task: { type: "type", prompt: "Which way did the water go in each one, and why do you think it went that way? A guess is fine.",
         note: "Hook, not marked. Water went into the celery and out of the cucumber. Don't teach osmosis yet and don't correct them fully: say what their answer shows they believe (e.g. 'water goes where there is more water', 'salt sucks water out') and that the next few minutes will test it. 2 lines." } },
     { id: "A1", part: 1, say: "Start with what concentrated means. A solution is something, here sugar, dissolved in water. These two boxes are the same size. The concentrated one has more sugar, so there's less room for water: it has fewer water molecules.\n\nSo concentrated always means concentrated in sugar (or salt), never \"lots of water\". A concentrated solution has a lower water concentration.", visual: { id: "osmosis-V2" },
@@ -134,7 +134,7 @@
         note: "Exam marking: 2021 HL Q17(d)(iii)-(iv), out of 12. The scheme: (iii) 3: 'Solution B has more solute (than A) or more concentrated (than A)'. (iv) 3+3+3: 'Osmosis' (3); 'from high to low water concentration' (3); 'across the selectively permeable membrane' or 'from inside the cell to outside' (3). 'Plasmolysis' does not earn the name mark: the process is osmosis. 'From dilute to concentrated solution' is not in the scheme, so don't award the direction mark for it; show the scheme's wording. Brackets in the scheme mark optional words: 'Solution B is more concentrated' gets the full 3 for (iii). Mark like an examiner, give the total out of 12, say what lost each mark." } },
 
     // ── Close ──
-    { id: "close", part: 2, say: "At the start, \"concentrated\" and \"which way does water go\" were guesses. Now you can explain it and write it the way the scheme pays.", task: { type: "type", prompt: "One last one, not marked: a wilted lettuce goes crisp in a bowl of cold water. Why, in one line?",
+    { id: "close", unscored: true, part: 2, say: "At the start, \"concentrated\" and \"which way does water go\" were guesses. Now you can explain it and write it the way the scheme pays.", task: { type: "type", prompt: "One last one, not marked: a wilted lettuce goes crisp in a bowl of cold water. Why, in one line?",
       note: "Close. Model: the water has a higher water concentration than the lettuce cells, so water enters by osmosis and they become turgid again. Reply in one or two lines, then say the lesson is done and that a quick re-check in a few days will make it stick." } },
   ];
 

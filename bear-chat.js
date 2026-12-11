@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=32"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=33"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -132,6 +132,8 @@
     stopAsk?.remove();
     stopBuddy?.destroy?.();
     leaveBtn = stopAsk = stopBuddy = null;
+    for (const b of mileBears) b.destroy?.(); // their timers outlive the panel
+    mileBears = [];
     panel?.remove();
     buddy?.destroy();
     launcher?.remove();
@@ -192,7 +194,8 @@
       const pick = e.target.closest("[data-choice]");
       if (pick) lessonPick(...pick.dataset.choice.split(".").map(Number));
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
-      if (act === "retry") { request(); els.input.focus(); }
+      if (act === "retry" && lessonFailed) { const id = lessonFailed; lessonFailed = ""; lessonStart(id); } // the lesson files, not a chat turn
+      else if (act === "retry") { request(); els.input.focus(); }
       const qmark = e.target.closest("[data-qmark]");
       if (qmark) sendAnswers(...qmark.dataset.qmark.split(".").map(Number));
       const starter = e.target.closest("[data-starter]");
@@ -688,7 +691,7 @@
   // student types at a step and marks the lesson's boxes (on Sonnet), told the step's aim and model answer. One step at
   // a time: Carry on moves on. Kept for the tab, so a reload carries on. Starts from a chip in an empty chat.
   const LESSONS = {
-    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=4", "./lessons/biology-osmosis.js?v=4"] },
+    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=6", "./lessons/biology-osmosis.js?v=5"] },
   };
   const lessonKey = `bb_bear_lesson_${subject}`;
   let lesson = (() => {
@@ -705,7 +708,8 @@
 
   async function lessonStart(id) {
     if (!LESSONS[id] || busy) return;
-    try { await lessonAssets(id); } catch { return render(false, "The lesson couldn't load. Try again in a moment."); }
+    try { await lessonAssets(id); } catch { lessonFailed = id; return render(false, "The lesson couldn't load."); }
+    lessonFailed = "";
     if (guide) { guide = null; saveGuide(); } // one at a time
     gen++;
     queued = [];
@@ -760,6 +764,7 @@
 
   function lessonNext() {
     if (!lesson || busy || lesson.wait !== "next") return;
+    if (!lessonStep()) return lessonAssets(lesson.id).then(() => render(), () => render(false, "The lesson couldn't load. Check your connection."));
     const now = Date.now(), x = lessonStep();
     lesson.times[x.id] = (lesson.times[x.id] || 0) + (now - lesson.stepAt);
     lesson.stepAt = now;
@@ -767,7 +772,7 @@
     if (lesson.back != null) { // in the redo round
       lesson.redo.shift();
       if (lesson.redo.length) lesson.at = lesson.redo[0];
-      else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; }
+      else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; lesson.missed = []; }
     } else if (steps[lesson.at + 1]?.redo && missed.length) { // the ones they missed, once more, before the exam question
       lesson.back = lesson.at + 1;
       lesson.redo = missed;
@@ -810,7 +815,7 @@
   function paintLessonBar(bump = false) {
     const slot = els?.slot, d = lessonData();
     if (!slot) return;
-    if (!lesson || !d) { slot.querySelector(".bl-head")?.remove(); return; }
+    if (!lesson || !d) { slot.innerHTML = ""; return; } // also clears a finished guided-study card
     let head = slot.querySelector(".bl-head");
     if (!head) {
       slot.innerHTML = `<div class="bear-guide bl-head" role="region" aria-label="Your lesson"><div class="bl-bar">
@@ -822,7 +827,8 @@
       head = slot.querySelector(".bl-head");
     }
     const parts = Math.max(...d.steps.map((x) => x.part || 1));
-    const pct = Math.round(((lesson.back ?? lesson.at) + (lesson.wait === "next" ? 1 : 0)) / d.steps.length * 100);
+    // In the redo round the bar holds where the lesson left off.
+    const pct = Math.round((lesson.back != null ? lesson.back : lesson.at + (lesson.wait === "next" ? 1 : 0)) / d.steps.length * 100);
     const fill = head.querySelector(".bl-fill"), bar = head.querySelector(".bl-progress");
     if (fill.style.width !== `${pct}%`) { fill.style.width = `${pct}%`; restart(fill, "is-moving"); }
     bar.setAttribute("aria-valuenow", pct);
@@ -833,7 +839,7 @@
     if (lesson.streak >= 2 && lesson.streak > was) restart(streak, "is-pop");
     countTo(head.querySelector(".bl-xp b"), lesson.xp);
     if (bump) restart(head.querySelector(".bl-xp"), "is-pop");
-    head.querySelector(".bl-sub").innerHTML = `${esc(d.title)} · part ${lessonStep()?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b>`;
+    head.querySelector(".bl-sub").innerHTML = `${esc(d.title)} · part ${d.steps[lesson.back ?? lesson.at]?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b>`;
   }
   // Play a one-shot animation class again.
   function restart(el, cls) { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
@@ -848,11 +854,12 @@
 
   // ── Rewards: XP for answering, a streak for right ones in a row, nothing taken away for a miss ──
   const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let fxKey = "", cheerTimer = 0, seenN = null, mileBears = [];
-  function award(verdict, xp) {
+  let fxKey = "", cheerTimer = 0, seenN = null, mileBears = [], lessonFailed = "";
+  // exact: XP already scaled to the marks they got (marked boxes), so a "nearly" isn't halved again.
+  function award(verdict, xp, exact = false) {
     if (!lesson || !verdict) return 0;
     lesson.asked++;
-    const got = verdict === "right" ? xp : verdict === "partly" ? Math.round(xp / 2) : 0;
+    const got = exact ? xp : verdict === "right" ? xp : verdict === "partly" ? Math.round(xp / 2) : 0;
     lesson.xp += got;
     lesson.right += verdict === "right" ? 1 : verdict === "partly" ? 0.5 : 0;
     if (verdict === "right") { lesson.streak++; lesson.best = Math.max(lesson.best, lesson.streak); }
@@ -901,13 +908,13 @@
   const PRAISE = { right: ["Nice one!", "Spot on!", "Exactly!", "That's it!"], partly: ["Nearly there"], not: ["Not yet"] };
   const MARK = { right: "M5 10.5l3.2 3.2L15 7", partly: "M5.5 10h9", not: "M6.5 6.5l7 7M13.5 6.5l-7 7" };
   const verdictHtml = (v, at) => !PRAISE[v] ? "" : `<span class="bl-verdict is-${v}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${MARK[v]}" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${PRAISE[v][at % PRAISE[v].length]}</span>`;
-  const scoreHtml = (sc) => `<div class="bl-score" role="img" aria-label="${sc.got} out of ${sc.of}"><svg class="bl-ring" viewBox="0 0 74 74" aria-hidden="true"><circle class="bg" cx="37" cy="37" r="30"/><circle class="fg" cx="37" cy="37" r="30" style="--off:${(188.5 * (1 - sc.got / sc.of)).toFixed(1)}"/></svg>
-    <span class="bl-score-num"><b data-count="${sc.got}">${sc.got}</b><small>/${sc.of}</small></span></div>`;
+  const scoreHtml = (sc) => `<div class="bl-score" role="img" aria-label="${Number(sc.got)} out of ${Number(sc.of)}"><svg class="bl-ring" viewBox="0 0 74 74" aria-hidden="true"><circle class="bg" cx="37" cy="37" r="30"/><circle class="fg" cx="37" cy="37" r="30" style="--off:${(188.5 * (1 - sc.got / sc.of)).toFixed(1)}"/></svg>
+    <span class="bl-score-num"><b data-count="${Number(sc.got)}">${Number(sc.got)}</b><small>/${Number(sc.of)}</small></span></div>`;
   const mileHtml = (m) => `<div class="bl-mile" role="status"><div class="bl-mile-bear" aria-hidden="true"></div><h3>${m.kind === "end" ? "Lesson complete!" : "Halfway there!"}</h3>
-    <div class="bl-stats"><div class="bl-stat xp"><span>Total XP</span><b data-count="${m.xp}">${m.xp}</b></div>
-    <div class="bl-stat acc"><span>Accuracy</span><b>${m.acc}%</b></div>
-    <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${m.kind === "end" ? m.mins : m.best}</b></div></div>
-    ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${m.best} right in a row.</p>` : ""}</div>`;
+    <div class="bl-stats"><div class="bl-stat xp"><span>Total XP</span><b data-count="${Number(m.xp)}">${Number(m.xp)}</b></div>
+    <div class="bl-stat acc"><span>Accuracy</span><b>${Number(m.acc)}%</b></div>
+    <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${Number(m.kind === "end" ? m.mins : m.best)}</b></div></div>
+    ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${Number(m.best)} right in a row.</p>` : ""}</div>`;
   // The biggest got/of in Bear's marking is the total (the parts come first, out of less).
   function bestScore(text) {
     let best = null;
@@ -1059,8 +1066,10 @@
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`
-      : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
-    const next = lesson?.wait === "next" && !pending && !error
+      : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>`
+      // A reload while Bear was answering a lesson step: nothing came back, so offer to send it again.
+      : lesson?.wait === "answer" && !busy && items.at(-1)?.role === "user" ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
+    const next = lesson?.wait === "next" && lessonData() && !pending && !error
       ? `<div class="bl-next"><button type="button" class="bear-guide-done" data-act="lesson-next">${esc(lessonStep()?.task.label || "Carry on")}</button></div>` : "";
     for (const b of mileBears) b.destroy?.();
     els.log.innerHTML = empty + html + status + next;
@@ -1141,7 +1150,8 @@
         if (lesson?.wait === "answer") {
           if (mark && (score = bestScore(reply))) verdict = score.got / score.of >= 0.9 ? "right" : score.got / score.of >= 0.4 ? "partly" : "not"; // a lost mark is "nearly"
           const x = lessonStep();
-          reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15) };
+          if (x?.unscored) verdict = score = null; // "a guess is fine": no badge, and the streak can't break
+          reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15, Boolean(score)) };
         } else verdict = null; // a side question: no badge
         // A card already shown for this message (keyword check) isn't repeated.
         items.push({ role: "assistant", content: reply, ...(verdict && { verdict }), ...(score && { score }), support: Boolean(body.support) && items.at(-1)?.role !== "card",
@@ -1169,7 +1179,11 @@
     if (!launcher) return; // signed out while waiting
     buddy?.answered();
     render(false, mine === gen ? error : "");
-    if (reward) celebrate(reward.verdict, reward.xp);
+    if (reward) {
+      // A long marking reply would leave the ring and badge above the fold: bring the top of the reply up first.
+      els.log?.querySelector(".bl-new .bl-score, .bl-new .bl-verdict")?.scrollIntoView({ block: "start" });
+      celebrate(reward.verdict, reward.xp);
+    }
     // Next queued message only after a reply: after an error the student's Try again comes first.
     if (!error && queued.length) { const [text, extra] = queued.shift(); send(text, extra, true); }
   }

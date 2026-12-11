@@ -105,7 +105,7 @@
     const outline = `<path class="tube" d="M${L},${top} V${base + 30} H${R + w} V${top} M${L + w},${top} V${base} H${R} V${top}"/>`;
     const mid = (L + R + w) / 2;
     const glyphs = W(L + 10, base - 38) + S(L + 23, base - 18, 7) +
-      S(R + 11, lvlR + 22, 7) + W(R + 24, lvlR + 40) + S(R + 22, base - 22, 7) + S(R + 12, base + 6, 7) + W(L + 30, base + 15) + W(R + 6, base + 22);
+      S(R + 11, Math.max(lvlR, 70) + 22, 7) + W(R + 24, Math.max(lvlR, 70) + 40) + S(R + 22, base - 22, 7) + S(R + 12, base + 6, 7) + W(L + 30, base + 15) + W(R + 6, base + 22);
     return fill + glyphs + outline + `<line class="mem" x1="${mid}" y1="${base}" x2="${mid}" y2="${base + 30}"/>` +
       (after ? A(mid - 14, base + 15, mid + 16, base + 15, "arr big") + A(R + w + 10, lvlR + 2, R + w + 10, lvlR + 32, "arr-ink") +
         M(mid - 22, base + 9, mid + 22, base + 9, 0, 2) + M(mid - 22, base + 21, mid + 22, base + 21, 1, 2) : M(mid - 20, base + 9, mid + 20, base + 9, 0, 2.4) + M(mid + 20, base + 21, mid - 20, base + 21, 1.2, 2.4));
