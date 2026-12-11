@@ -9,6 +9,29 @@ and 2024 HL Q5(b) are the true/false items described; all 14 point-MCQ ids and t
 the 2016 HL Q14(c)(i) scheme image shows 6 lines of 3 = **18 marks** (the bank stores (c)(i)2 as 3, a data error);
 the bio25-s1 notes tip "plasmolysis happens only in plant cells" contradicts bio25-s2 (microbes are plasmolysed).
 
+## Decisions (user, 2026-12-11)
+1. **Timing: fewer, bigger rounds.** The ~10 marked rounds become 5, each one `ask_questions` call:
+   - **R1 Opening check** (step 1, 3 boxes). Unchanged.
+   - **R2 Compare + direction** (after steps 2-3 are taught): the "than" comparison and the reversed-direction
+     3-part sentence, with the membrane folded into the sentence's third part. 2 boxes.
+   - **R3 Cell with a wall** (after steps 4-5): 2026 Q16(c)(iv) partly finished, how to restore plasmolysed
+     cells, a plant whose cells go flaccid. 3 boxes.
+   - **R4 Cell without a wall + application + solo** (after steps 6 and 8): animal cell in water, in concentrated
+     sugar, the preservation prompt, then the two solo boxes (the four-in-five gate). 5 boxes.
+   - **R5 The 2021 paper** (24 marks), then marking and fixes.
+   Cost of this: the teaching chunks between marked rounds are bigger than article 8's "a question after each
+   small step". Bear can still ask quick questions in chat between rounds, but only the rounds are marked.
+   About 5 Sonnet marking calls per lesson, plus one per fix.
+2. **Application: food preservation**, mechanism only, coursework guard written into the step.
+3. **Wording: the scheme's "more/less concentrated than the cell"** is what students write; hypotonic,
+   hypertonic and isotonic are named once as translations and not tested.
+4. **Weak diffusion: fix, then decide.** Fix on the spot; if the check passes, carry on and end on 2016
+   (18 marks); if it fails, the session becomes a diffusion lesson and osmosis moves to next time.
+5. **Extra papers:** 2026 HL Q16(c) is the guided practice (cell pictures); 2023 HL Q16(a) stays out of
+   lessons until the coursework is handed in (26 Feb 2027).
+
+The step-by-step outline below predates these decisions: where it differs, the decisions win.
+
 ## Approach
 This builds on the "worked" design, because it had the strongest article scores. The lesson works back from the 2021 HL Q17(d) scheme, which pays for eight 3-mark lines: turgid; turgor pressure or cell wall; "B has more solute than A"; osmosis named; high to low *water* concentration; across the selectively permeable membrane, or from inside the cell to outside; place in water; kills microbes or longer shelf life. Bear teaches the chain compare → direction → consequence one link at a time and warns about each link's traps before its check (art. 18). Help fades from worked example to partly finished to solo (art. 9). Each guided step rehearses a line of the ending (art. 13), and the guided items use the 2026 HL Q16(c) crop for picture practice. Every wrong answer anywhere, including on the paper, gets the settled fix.
 
