@@ -12,6 +12,8 @@ questions won't teach anyone anything"). This version is built around the teachi
 4. Weak diffusion: fix on the spot; if the check passes carry on and take the shorter ending, if it fails the
    session becomes a diffusion lesson and osmosis moves to next time.
 5. 2026 HL Q16(c) is the guided practice (its cell pictures); 2023 HL Q16(a) stays out until the coursework is in.
+6. **Visuals (2026-12-11): diagrams come forward for lessons; every lesson is as visual as is helpful.** Each
+   teaching block uses the visual that teaches it best, drawn for the lesson, not a text description.
 New in version 2: the exam ending shrinks from 24 marks to 12 so the teaching fits (see "Ending").
 
 ## Where the 35 minutes go
