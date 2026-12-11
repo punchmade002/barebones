@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=26"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=28"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -331,7 +331,7 @@
     : e?.type === "questions" ? typeof e.title === "string" && (e.marking == null || typeof e.marking === "string") && Array.isArray(e.questions) && e.questions.length > 0 &&
       e.questions.length <= 5 && e.questions.every((q) => typeof q === "string")
     : e?.type === "chart" ? ["scores", "week", "chapters"].includes(e.chart)
-    : e?.type === "visual" ? /^[a-z0-9-]{1,40}$/.test(e.id) && Number.isInteger(e.frame)
+    : e?.type === "visual" ? /^[A-Za-z0-9-]{1,40}$/.test(e.id) && Number.isInteger(e.frame)
     : e?.type === "img" ? typeof e.src === "string" && e.src.startsWith("./lessons/img/") && typeof e.alt === "string"
     : e?.type === "choices" ? Array.isArray(e.options) && e.options.length > 0 && e.options.every((o) => typeof o === "string")
     : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
@@ -683,6 +683,128 @@
     if (act === "ask") step()?.kind === "recall" ? goStep(step()) : open(); // a recall step (after a reload) still gets its questions
   });
 
+  // ── Lessons (lessons/*.js, drafts/lessons/) ──
+  // Bear's teaching is written in the lesson file and shown at once, with its pictures; the model only answers what the
+  // student types at a step and marks the lesson's boxes (on Sonnet), told the step's aim and model answer. One step at
+  // a time: Carry on moves on. Kept for the tab, so a reload carries on. Starts from a chip in an empty chat.
+  const LESSONS = {
+    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=1", "./lessons/biology-osmosis.js?v=1"] },
+  };
+  const lessonKey = `bb_bear_lesson_${subject}`;
+  let lesson = (() => {
+    try {
+      const l = JSON.parse(sessionStorage.getItem(lessonKey) || "null");
+      return l && LESSONS[l.id] && Number.isInteger(l.at) && Number.isFinite(l.startedAt) ? l : null;
+    } catch { return null; }
+  })();
+  const saveLesson = () => (lesson ? sessionStorage.setItem(lessonKey, JSON.stringify(lesson)) : sessionStorage.removeItem(lessonKey));
+  const lessonAssets = (id) => Promise.all(LESSONS[id].files.map(asset));
+  const lessonData = () => (lesson ? window.BEAR_LESSONS?.[lesson.id] : null);
+  const lessonStep = () => lessonData()?.steps[lesson.at];
+
+  async function lessonStart(id) {
+    if (!LESSONS[id] || busy) return;
+    try { await lessonAssets(id); } catch { return render(false, "The lesson couldn't load. Try again in a moment."); }
+    if (guide) { guide = null; saveGuide(); } // one at a time
+    gen++;
+    queued = [];
+    items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
+    const now = Date.now();
+    lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {} };
+    setFull(true);
+    lessonShow();
+  }
+
+  // Bear's lines for the step, its picture and what the student does next.
+  function lessonShow() {
+    const x = lessonStep(), t = x.task, extras = [];
+    if (x.visual) extras.push({ type: "visual", id: x.visual.id, frame: x.visual.frame || 1 });
+    if (x.img) extras.push({ type: "img", ...x.img });
+    if (t.type === "choice") extras.push({ type: "choices", title: t.prompt || "", options: t.options.map((o) => o.text), step: x.id });
+    if (t.type === "questions") extras.push({ type: "questions", title: t.title, questions: t.questions, lesson: x.id });
+    items.push({ role: "assistant", content: x.say, extras, step: true });
+    if (t.type === "type") items.push({ role: "assistant", content: t.prompt }); // the question after the picture
+    lesson.wait = { next: "next", choice: "choice", type: "type", questions: "boxes" }[t.type];
+    save();
+    saveLesson();
+    render();
+    // The step's start, not the end of the chat: Bear's words come before the picture and the question.
+    [...els.log.querySelectorAll(".bl-step")].at(-1)?.scrollIntoView({ block: "start" });
+    if (t.type === "type") els.input.focus();
+  }
+
+  // A tapped option gets its own written reply, no model call.
+  function lessonPick(at, k, i) {
+    const box = items[at]?.extras?.[k], x = lessonStep();
+    if (busy || !lesson || box?.type !== "choices" || box.picked != null || box.step !== x?.id) return;
+    const o = x.task.options[i];
+    if (!o) return;
+    box.picked = i;
+    items.push({ role: "user", content: o.text }, { role: "assistant", content: o.reply });
+    lesson.wait = "next";
+    save();
+    saveLesson();
+    render();
+  }
+
+  function lessonNext() {
+    if (!lesson || busy || lesson.wait !== "next") return;
+    const now = Date.now(), x = lessonStep();
+    lesson.times[x.id] = (lesson.times[x.id] || 0) + (now - lesson.stepAt);
+    lesson.at++;
+    lesson.stepAt = now;
+    if (lesson.at >= lessonData().steps.length) return lessonEnd(true);
+    lessonShow();
+  }
+
+  // Done: how long it took, overall and per half (time on each step, a break included, is in the console).
+  function lessonEnd(done) {
+    if (!lesson) return;
+    if (done) {
+      const steps = lessonData().steps, mins = (ms) => Math.max(1, Math.round(ms / 60000));
+      const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
+      console.table(Object.fromEntries(steps.map((x) => [x.id, { seconds: Math.round((lesson.times[x.id] || 0) / 1000) }])));
+      items.push({ role: "assistant", content: `That's the lesson done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
+    } else {
+      items.push({ role: "assistant", content: "Lesson stopped." });
+    }
+    lesson = null;
+    saveLesson();
+    save();
+    render();
+  }
+
+  // What Bear is told at a step: its aim and model answer when they're answering it, otherwise to keep it short.
+  function lessonNote(answering) {
+    const x = lessonStep();
+    if (!x) return "";
+    const where = `[Lesson: ${lessonData().title}, step ${x.id}.`;
+    return answering && x.task.note ? `${where} ${x.task.note} The app moves the lesson on, not you: don't start guided study or set other work.]`
+      : `${where} They're asking about this step: answer briefly, then they carry on.]`;
+  }
+
+  function lessonBarHtml() {
+    const d = lessonData();
+    if (!d) return "";
+    const parts = Math.max(...d.steps.map((x) => x.part || 1));
+    return `<div class="bear-guide bl-bar" role="region" aria-label="Your lesson">
+      <span class="bear-guide-clock">${esc(d.title)} · part ${lessonStep()?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b></span>
+      <span class="bl-progress" aria-hidden="true"><span style="width:${Math.round((lesson.at / d.steps.length) * 100)}%"></span></span>
+      <button type="button" class="bear-guide-link" data-act="lesson-stop">Stop</button></div>`;
+  }
+  setInterval(() => {
+    if (lesson) for (const el of document.querySelectorAll("[data-clock=bl]")) el.textContent = mmss(Date.now() - lesson.startedAt);
+  }, 1000);
+
+  function visualHtml(e) {
+    const v = window.BEAR_VISUALS?.[e.id]?.[e.frame];
+    return v ? `<figure class="bl-vis">${v.html}</figure>` : ""; // drawn in the lesson's own file, not by the model
+  }
+  function choicesHtml(e, at, k) {
+    return `<div class="bear-extra bl-choices">${e.title ? `<p class="bear-extra-title">${esc(e.title)}</p>` : ""}<div class="bl-options">${e.options.map((o, i) =>
+      `<button type="button" class="bl-option${e.picked === i ? " is-picked" : ""}" data-choice="${at}.${k}.${i}"${e.picked != null ? " disabled" : ""}>${esc(o)}</button>`).join("")}</div></div>`;
+  }
+
   // Bear's questions (ask_questions), a box under each; Mark my answers sends them numbered, on Sonnet (mark: true).
   function questionsHtml(e, at, k) {
     const a = e.answers || [];
@@ -797,7 +919,7 @@
     const html = items.map((m, at) => {
       if (m.role === "card") return supportCard();
       if (m.role === "user") return `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`;
-      return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
+      return `<div class="bear-msg from-bear${m.step ? " bl-step" : ""}">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
     }).join("");
     const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
       <div class="bear-starters">${Object.entries(LESSONS).filter(([, l]) => l.subject === subject)
