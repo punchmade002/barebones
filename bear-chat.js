@@ -112,6 +112,7 @@
     document.body.classList.add("bear-on"); // the exam view's "Mark my answers" shows (app.js examCropAnswersHtml)
     if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
     renderGuide(); // a guided session carries on after a reload
+    if (lesson) lessonAssets(lesson.id).then(() => render()).catch(() => {}); // and so does a lesson (its pictures)
   }
 
   function unmount() {
@@ -138,6 +139,8 @@
     // The next person on this tab doesn't get this lesson.
     guide = null;
     saveGuide();
+    lesson = null;
+    saveLesson();
     afterTest = false;
     queued = [];
     document.body.classList.remove("bear-on");
@@ -181,7 +184,13 @@
       if (act === "close") close();
       if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
-      if (act === "fresh") { gen++; items = []; queued = []; save(); render(); els.input.focus(); } // nothing old sent into it
+      if (act === "fresh") { gen++; items = []; queued = []; lesson = null; saveLesson(); save(); render(); els.input.focus(); } // nothing old sent into it
+      if (act === "lesson-next") lessonNext();
+      if (act === "lesson-stop" && confirm("Stop the lesson? You can start it again from a new chat.")) lessonEnd(false);
+      const begin = e.target.closest("[data-lesson-start]");
+      if (begin) lessonStart(begin.dataset.lessonStart);
+      const pick = e.target.closest("[data-choice]");
+      if (pick) lessonPick(...pick.dataset.choice.split(".").map(Number));
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
       if (act === "retry") { request(); els.input.focus(); }
       const qmark = e.target.closest("[data-qmark]");
@@ -322,17 +331,26 @@
     : e?.type === "questions" ? typeof e.title === "string" && (e.marking == null || typeof e.marking === "string") && Array.isArray(e.questions) && e.questions.length > 0 &&
       e.questions.length <= 5 && e.questions.every((q) => typeof q === "string")
     : e?.type === "chart" ? ["scores", "week", "chapters"].includes(e.chart)
+    : e?.type === "visual" ? /^[a-z0-9-]{1,40}$/.test(e.id) && Number.isInteger(e.frame)
+    : e?.type === "img" ? typeof e.src === "string" && e.src.startsWith("./lessons/img/") && typeof e.alt === "string"
+    : e?.type === "choices" ? Array.isArray(e.options) && e.options.length > 0 && e.options.every((o) => typeof o === "string")
     : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
     : e?.type === "guide_review" && ID.test(e.chapter) && ID.test(e.outcome) && typeof e.title === "string" &&
       Array.isArray(e.points) && e.points.every((x) => typeof x === "string");
   const extrasHtml = (m, at) => (m.extras || []).map((e, k) => !okExtra(e) ? "" : e.type === "checklist" ? checklistHtml(e, at, k)
     : e.type === "questions" ? questionsHtml(e, at, k)
     : e.type === "chart" ? chartHtml(e.chart)
+    : e.type === "visual" ? visualHtml(e)
+    : e.type === "img" ? `<figure class="bl-img"><img src="${esc(e.src)}" alt="${esc(e.alt)}" loading="lazy">${e.caption ? `<figcaption>${esc(e.caption)}</figcaption>` : ""}</figure>`
+    : e.type === "choices" ? choicesHtml(e, at, k)
     : e.type === "guide" ? `<div class="bear-extra"><p class="bear-extra-title">Guided study: ${esc(e.title)}</p><p class="bear-extra-note">${e.steps.length} steps. I'll take you to each one; press Done to move on.</p></div>`
     : `<p class="bear-extra-note bear-added">Added next: ${esc(e.points.join("; "))}${e.example ? ", then a worked example" : ""}.</p>`).join("");
 
   // What Bear showed goes back to him in his own earlier turn, so "what's step 4?" next time has an answer.
   const shownNote = (extras, replied = false) => (extras || []).filter(okExtra).map((e) => e.type === "chart" ? `\n[Chart shown: ${e.chart}]`
+    : e.type === "visual" ? `\n[Diagram shown: ${window.BEAR_VISUALS?.[e.id]?.[e.frame]?.desc || e.id}]`
+    : e.type === "img" ? `\n[Exam picture shown: ${e.alt}]`
+    : e.type === "choices" ? `\n[Options shown: ${e.options.join(" / ")}]`
     : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
     : e.type === "questions" ? `${e.marking ? `\n[Marking shown: ${e.marking}]` : ""}\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent || replied ? "" : "\n(not answered yet)"}]`
     : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
@@ -403,7 +421,7 @@
       leaveBtn = null;
       if (stopAsk?.open) stopAsk.close();
     }
-    if (els?.slot) els.slot.innerHTML = guide ? `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>` : "";
+    if (els?.slot) els.slot.innerHTML = guide ? `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>` : lessonBarHtml();
     const showCoach = Boolean(guide && launcher && (!panel || panel.hidden));
     document.body.classList.toggle("bear-guiding", showCoach);
     if (guide && !ticker) ticker = setInterval(tick, 1000);
@@ -473,6 +491,7 @@
   }
 
   function startGuide(e) {
+    if (lesson) lessonEnd(false); // one at a time
     const now = Date.now();
     guide = { title: e.title, steps: e.steps, at: 0, startedAt: now, stepAt: now };
     saveGuide();
@@ -680,9 +699,11 @@
     if (!a.some((x) => x?.trim())) return panel.querySelector(`[data-qa="${at}.${k}.0"]`)?.focus();
     const text = box.questions.map((q, i) => `${i + 1}. ${q}\n${a[i]?.trim() || "(left blank)"}`).join("\n\n");
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten an answer?`); // 5 × (200 + 500) fits
-    const g = guide ? guideNote() : null;
+    const g = guide ? guideNote() : box.lesson && lesson ? { note: lessonNote(true) } : null;
+    if (box.lesson && lesson) lesson.wait = "answer";
     box.sent = true;
     save();
+    saveLesson();
     send(text, { note: `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`, mark: true }, true); // auto: leaves the chat bar alone
     els.input.focus(); // the button that had focus is gone
   }
@@ -779,12 +800,16 @@
       return `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
     }).join("");
     const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
-      <div class="bear-starters">${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
+      <div class="bear-starters">${Object.entries(LESSONS).filter(([, l]) => l.subject === subject)
+        .map(([id, l]) => `<button type="button" class="bear-starter bl-start" data-lesson-start="${esc(id)}">Lesson: ${esc(l.title)}</button>`).join("")}${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
-    els.log.innerHTML = empty + html + status;
+    const next = lesson?.wait === "next" && !pending && !error
+      ? `<div class="bl-next"><button type="button" class="bear-guide-done" data-act="lesson-next">${esc(lessonStep()?.task.label || "Carry on")}</button></div>` : "";
+    els.log.innerHTML = empty + html + status + next;
+    if (lesson) els.input.placeholder = lesson.wait === "type" ? "Type your answer…" : els.input.dataset.ph;
     els.send.disabled = busy;
     // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
     const last = items.at(-1);
@@ -803,7 +828,7 @@
 
   // Messages the lesson sends for the student (a worked example, the end test's score, marking) wait for a pending reply.
   let queued = [];
-  function send(raw, extra = guide ? guideNote() : null, auto = false) {
+  function send(raw, extra = guide ? guideNote() : lesson ? { note: lessonNote(lesson.wait === "type") } : null, auto = false) {
     const text = String(raw || "").trim();
     if (!text || !launcher) return;
     if (!panel) { build(); panel.hidden = true; } // the end test's score can arrive before the chat was opened on this page
@@ -816,6 +841,7 @@
     }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
     items.push({ role: "user", content: text, ...(extra?.note && { note: extra.note }), ...(extra?.mark && { mark: true }) });
+    if (lesson?.wait === "type" && !auto) { lesson.wait = "answer"; saveLesson(); }
     if (els.input.dataset.ph) els.input.placeholder = els.input.dataset.ph; // a recall step's prompt goes once it's answered
     if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
@@ -829,8 +855,14 @@
     const mine = gen;
     buddy?.thinking();
     render(true);
-    const messages = items.filter((m) => m.role === "user" || m.role === "assistant")
-      .map(({ role, content, extras, note }, n, all) => ({ role, content: content + shownNote(extras, n < all.length - 1) + (note ? `\n${note}` : "") })).slice(-MAX_SENT);
+    const turns = [];
+    for (const m of items.filter((m) => m.role === "user" || m.role === "assistant")
+      .map(({ role, content, extras, note }, n, all) => ({ role, content: content + shownNote(extras, n < all.length - 1) + (note ? `\n${note}` : "") }))) {
+      if (turns.at(-1)?.role === m.role) turns.at(-1).content += `\n\n${m.content}`;
+      else turns.push(m);
+    }
+    const messages = turns.slice(-MAX_SENT);
+    while (messages[0]?.role === "assistant") messages.shift();
     // Marking what they wrote goes to Sonnet (bear.ts MARK_MODEL); everything else stays on Haiku.
     const mark = items.findLast((m) => m.role === "user")?.mark === true;
     let error = "";
@@ -851,6 +883,7 @@
           extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra)
             .filter((e, i, all) => all.findIndex((x) => JSON.stringify(x) === JSON.stringify(e)) === i).slice(0, 3) });
         save();
+        if (lesson?.wait === "answer") { lesson.wait = "next"; saveLesson(); } // Bear has answered the step: Carry on
         for (const e of items.at(-1).extras) {
           if (e.type === "guide") startGuide(e);
           if (e.type === "guide_review") insertReview(e);
