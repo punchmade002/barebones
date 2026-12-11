@@ -1,6 +1,7 @@
-// Feature list as a scroll plateau. The list pins to the screen and, as the reader keeps
-// scrolling, glides upwards while each feature in turn expands out of its heading and the
-// one before folds away, all driven by the scroll (eased a little). Then the page carries
+// Feature list as a scroll plateau, starting with the notes. The list pins to the screen and,
+// as the reader keeps scrolling, glides upwards while each feature in turn expands out of its
+// heading (picture rising in, words a beat behind, an orange line drawing along the row) and
+// the one before folds away upwards, all driven by the scroll (eased a little). Then the page carries
 // on to the FAQ. Clicking a feature scrolls to its step. Where a heading and its open
 // feature can't fit on screen together, it stays the plain click-to-open list.
 (function () {
@@ -34,26 +35,33 @@
   }
 
   function render(p) {
-    var y = 0, tops = [];
+    var y = 0, tops = [], pc = clamp(p, 0, feats.length - 1);
     feats.forEach(function (f, i) {
-      var o = openness(i, p), b = bodies[i];
+      var o = openness(i, pc), b = bodies[i];
+      var o2 = clamp((o - 0.35) / 0.65, 0, 1);     // the words trail the picture
+      var side = pc < i ? 1 : -1;                  // below: arriving; above: leaving upwards
       tops.push(y);
       y += rowH[i] + o * bodyH[i];
       if (f.open !== o > 0.001) f.open = o > 0.001;
       b.style.height = o * bodyH[i] + 'px';
       b.style.paddingTop = o * padT[i] + 'px';
       b.style.paddingBottom = o * padB[i] + 'px';
-      b.style.opacity = o;
+      f.style.setProperty('--o', o.toFixed(3));
+      f.style.setProperty('--off', ((1 - o) * side).toFixed(3));
+      f.style.setProperty('--off2', ((1 - o2) * side).toFixed(3));
+      f.style.setProperty('--fill', clamp(p - i + 0.5, 0, 1).toFixed(3));
     });
     // Glide one heading's height per step, so the next heading reaches the anchor line just
     // as its feature takes over. Earlier features have folded to 0 by then, so tops[k] holds
     // still and the list only ever moves up.
-    var k = Math.floor(p), fr = p - k;
+    var k = Math.floor(pc), fr = pc - k;
     var focus = tops[k] + (k + 1 < tops.length ? fr * rowH[k] : 0);
     wrap.style.setProperty('--shift', Math.min(0, anchor - focus) + 'px');
   }
 
-  function progress() { return clamp((window.scrollY - start) / step, 0, feats.length - 1); }
+  // Runs half a step either side of the features so the first line starts drawing on the
+  // way in and the last one finishes on the way out.
+  function progress() { return clamp((window.scrollY - start) / step, -0.5, feats.length - 0.5); }
 
   function tick() {
     raf = 0;
@@ -67,13 +75,14 @@
   function kick() { if (!raf) raf = requestAnimationFrame(tick); }
 
   function clearStyles() {
-    bodies.forEach(function (b) { b.style.height = b.style.paddingTop = b.style.paddingBottom = b.style.opacity = ''; });
+    bodies.forEach(function (b) { b.style.height = b.style.paddingTop = b.style.paddingBottom = ''; });
+    feats.forEach(function (f) { ['--o', '--off', '--off2', '--fill'].forEach(function (v) { f.style.removeProperty(v); }); });
     wrap.style.removeProperty('--shift');
     wrap.style.height = runway.style.height = '';
   }
 
   function layout() {
-    var keep = Math.round(shown);
+    var keep = clamp(Math.round(shown), 0, feats.length - 1);
     clearStyles();
     section.classList.add('plateau');
     feats.forEach(function (f) { f.removeAttribute('name'); });   // several open at once mid-fold
@@ -94,7 +103,7 @@
     }
     step = Math.round(Math.max(320, H * 0.55));
     wrap.style.height = H + 'px';
-    runway.style.height = (feats.length - 1) * step + Math.round(step * 0.6) + 'px';
+    runway.style.height = (feats.length - 0.5) * step + 'px';
     start = section.getBoundingClientRect().top + window.scrollY + (parseFloat(getComputedStyle(section).paddingTop) || 0);
     shown = target = progress();
     render(shown);

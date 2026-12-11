@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var main = document.querySelector('main');
-  var wrap = document.querySelector('#notes .wrap');   // full-width text column
+  var wrap = document.querySelector('#features .wrap');   // full-width text column
   if (!main || !wrap) return;
 
   // groq's parameters for this field
