@@ -18,13 +18,16 @@
     return `<line class="${cls}" x1="${x1}" y1="${y1}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}"/>` +
       `<polygon class="${cls}-h" points="${x2},${y2} ${(bx + px).toFixed(1)},${(by - py).toFixed(1)} ${(bx - px).toFixed(1)},${(by + py).toFixed(1)}"/>`;
   }
+  // A water molecule on the move (bear-chat.css .trav): from (x1, y1) to (x2, y2), again and again.
+  const M = (x1, y1, x2, y2, delay = 0, dur = 2.4) =>
+    `<circle class="w trav" cx="${x1}" cy="${y1}" r="5" style="--dx:${x2 - x1}px;--dy:${y2 - y1}px;animation-delay:${delay}s;animation-duration:${dur}s"/>`;
   const svg = (w, h, label, body) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg>`;
 
   // Ten places, 2 rows of 5, filled in order: w = water, s = sugar, h = water held by a sugar.
   function places(x0, y0, kinds) {
     return kinds.map((k, i) => {
       const x = x0 + (i % 5) * 26, y = y0 + Math.floor(i / 5) * 30;
-      return k === "s" ? S(x, y) : W(x, y, k === "h");
+      return (k === "s" ? S(x, y) : W(x, y, k === "h")).replace("/>", ` style="--i:${i}"/>`);
     }).join("");
   }
   const DILUTE = ["w", "w", "w", "w", "w", "w", "s", "w", "w", "w"]; // 9 water, 1 sugar
@@ -51,7 +54,7 @@
     const r = limp ? 22 : 25;
     let s = `<ellipse class="cuc-skin" cx="${x}" cy="${y}" rx="${r + 3}" ry="${limp ? 8 : 10}"/><ellipse class="cuc" cx="${x}" cy="${y - 2}" rx="${r}" ry="${limp ? 6 : 8}"/>`;
     if (!limp) for (const [dx, dy] of [[-10, -8], [4, -11], [12, -6], [-2, -5]]) s += `<rect class="salt" x="${x + dx}" y="${y + dy}" width="4" height="4"/>`;
-    else for (const [dx, dy] of [[-30, 6], [-18, 9], [24, 7], [33, 5], [6, 10]]) s += `<circle class="w" cx="${x + dx}" cy="${y + dy}" r="3.5"/>`;
+    else for (const [n, [dx, dy]] of [[-30, 6], [-18, 9], [24, 7], [33, 5], [6, 10]].entries()) s += `<circle class="w bead" cx="${x + dx}" cy="${y + dy}" r="3.5" style="--i:${n}"/>`;
     return s;
   }
   const V1 = svg(320, 170, "Limp celery in cold water goes crisp; salted cucumber slices go limp and sit in water.", `
@@ -84,6 +87,8 @@
       <line class="mem" x1="160" y1="28" x2="160" y2="104"/>
       ${places(28, 50, held ? DILUTE_HELD : DILUTE)}${places(188, 50, held ? CONC_HELD : CONC)}
       ${arrows}
+      ${held ? M(132, 61, 186, 61, 0) + M(132, 61, 186, 61, 0.6) + M(132, 61, 186, 61, 1.2) + M(132, 61, 186, 61, 1.8) + M(188, 71, 134, 71, 0.9)
+        : M(132, 61, 186, 61, 0) + M(132, 61, 186, 61, 1.2) + M(188, 71, 134, 71, 0.6) + M(188, 71, 134, 71, 1.8)}
       ${held ? `${T(85, 124, "free water: 8", "t")}${T(235, 124, "free water: 3", "t")}`
         : `${T(160, 124, "water crosses both ways · sugar can't get through", "t m")}`}
       ${legend(148, held ? `${W(262, 148, true)}${T(272, 152, "held", "t m", "start")}` : "")}`);
@@ -92,8 +97,9 @@
   // V4: a U-tube with a membrane across the bottom, at the start and an hour later.
   function utube(x0, lvlL, lvlR, after) {
     const L = x0, R = x0 + 96, w = 34, top = 30, base = 150;
-    const fill = `<rect class="liq" x="${L}" y="${lvlL}" width="${w}" height="${base - lvlL}"/>` +
-      `<rect class="liq conc" x="${R}" y="${lvlR}" width="${w}" height="${base - lvlR}"/>` +
+    // After: the levels move from equal (70) to where they end, so the student sees it happen (bear-chat.css .rise, .fall).
+    const fill = `<rect class="liq${after ? " fall" : ""}" x="${L}" y="${lvlL}" width="${w}" height="${base - lvlL}" style="--from:${((base - 70) / (base - lvlL)).toFixed(3)}"/>` +
+      `<rect class="liq conc${after ? " rise" : ""}" x="${R}" y="${lvlR}" width="${w}" height="${base - lvlR}" style="--from:${((base - 70) / (base - lvlR)).toFixed(3)}"/>` +
       `<rect class="liq" x="${L}" y="${base}" width="${(R + w - L) / 2}" height="30"/>` +
       `<rect class="liq conc" x="${(L + R + w) / 2}" y="${base}" width="${(R + w - L) / 2}" height="30"/>`;
     const outline = `<path class="tube" d="M${L},${top} V${base + 30} H${R + w} V${top} M${L + w},${top} V${base} H${R} V${top}"/>`;
@@ -101,39 +107,40 @@
     const glyphs = W(L + 10, base - 38) + S(L + 23, base - 18, 7) +
       S(R + 11, lvlR + 22, 7) + W(R + 24, lvlR + 40) + S(R + 22, base - 22, 7) + S(R + 12, base + 6, 7) + W(L + 30, base + 15) + W(R + 6, base + 22);
     return fill + glyphs + outline + `<line class="mem" x1="${mid}" y1="${base}" x2="${mid}" y2="${base + 30}"/>` +
-      (after ? A(mid - 14, base + 15, mid + 16, base + 15, "arr big") + A(R + w + 10, lvlR + 2, R + w + 10, lvlR + 32, "arr-ink") : "");
+      (after ? A(mid - 14, base + 15, mid + 16, base + 15, "arr big") + A(R + w + 10, lvlR + 2, R + w + 10, lvlR + 32, "arr-ink") +
+        M(mid - 22, base + 9, mid + 22, base + 9, 0, 2) + M(mid - 22, base + 21, mid + 22, base + 21, 1, 2) : M(mid - 20, base + 9, mid + 20, base + 9, 0, 2.4) + M(mid + 20, base + 21, mid - 20, base + 21, 1.2, 2.4));
   }
   const V4 = svg(320, 230, "A U-tube with a membrane across the bottom: dilute on the left, concentrated sugar on the right. At the start the levels are equal; an hour later the concentrated side has risen, and the weight of the raised liquid pushes back.", `
     ${T(75, 16, "At the start")}${T(245, 16, "An hour later")}
     ${utube(8, 70, 70, false)}${utube(172, 96, 44, true)}
     ${T(25, 198, "dilute", "t m")}${T(121, 198, "concentrated", "t m")}${T(189, 198, "dilute", "t m")}${T(285, 198, "concentrated", "t m")}
-    ${T(160, 222, "dashed line: membrane · arrow: the raised liquid pushes back", "t m")}`);
+    ${T(160, 222, "dashed: membrane · grey arrow: raised liquid pushes back", "t m")}`);
 
   // A plant cell outline: wall (green), then a dashed membrane and vacuole that depend on its state.
   function plantCell(x, y, w, h, state) {
     const wall = `<rect class="wall" x="${x}" y="${y}" width="${w}" height="${h}" rx="8"/>`;
     if (state === "plasmolysed") {
       const cx = x + w / 2, cy = y + h / 2, rx = w / 2 - 18, ry = h / 2 - 20;
-      return `<rect class="gap" x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}" rx="6"/>${wall}` +
+      return `<rect class="gap" x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}" rx="6"/>${wall}<g class="shrink">` +
         `<path class="cyto mem-fill" d="M${cx - rx},${cy} C${cx - rx},${cy - ry - 6} ${cx + rx},${cy - ry + 4} ${cx + rx},${cy - 2} C${cx + rx + 2},${cy + ry} ${cx - rx + 4},${cy + ry + 4} ${cx - rx},${cy} Z"/>` +
-        `<ellipse class="sap" cx="${cx}" cy="${cy}" rx="${rx - 10}" ry="${ry - 8}"/>`;
+        `<ellipse class="sap" cx="${cx}" cy="${cy}" rx="${rx - 10}" ry="${ry - 8}"/></g>`;
     }
     // Flaccid: the membrane is still against the wall, but the vacuole has shrunk and nothing presses outwards.
     const vin = state === "turgid" ? 11 : 22;
     return `${wall}<rect class="cyto mem-fill" x="${x + 4}" y="${y + 4}" width="${w - 8}" height="${h - 8}" rx="5"/>` +
-      `<rect class="sap" x="${x + vin}" y="${y + vin}" width="${w - 2 * vin}" height="${h - 2 * vin}" rx="${state === "turgid" ? 8 : 12}"/>`;
+      `<rect class="sap${state === "turgid" ? " swell" : ""}" x="${x + vin}" y="${y + vin}" width="${w - 2 * vin}" height="${h - 2 * vin}" rx="${state === "turgid" ? 8 : 12}"/>`;
   }
 
   // V5: a cell is a bag of solution.
-  const V5 = svg(320, 214, "A plant cell next to an outside solution. The cell membrane is the bag; inside it the cytoplasm and vacuole sap are water with sugar dissolved in them, a solution. The cell wall outside the membrane lets everything through.", `
+  const V5 = svg(320, 214, "A plant cell next to an outside solution with more sugar than the cell contents. The cell membrane is the bag; inside it the cytoplasm and vacuole sap are water with sugar dissolved in them, a solution. The cell wall outside the membrane lets everything through.", `
     <rect class="wall" x="14" y="20" width="160" height="128" rx="12"/><rect class="mesh" x="14" y="20" width="160" height="128" rx="12"/>
     <rect class="cyto mem-fill" x="22" y="28" width="144" height="112" rx="8"/>
     <rect class="sap" x="46" y="50" width="96" height="70" rx="12"/>
     ${W(34, 44)}${S(152, 46, 7)}${W(152, 128)}${W(70, 70)}${S(96, 76, 7)}${W(120, 70)}${W(84, 102)}${W(116, 100)}${S(34, 126, 7)}
     <rect class="box" x="200" y="20" width="110" height="128" rx="10"/>
-    ${W(222, 44)}${W(252, 40)}${W(284, 48)}${S(236, 72, 7)}${W(268, 74)}${W(220, 102)}${W(250, 106)}${W(290, 100)}${S(270, 128, 7)}${W(228, 132)}
+    ${W(222, 44)}${W(252, 40)}${W(284, 48)}${S(236, 72, 7)}${S(268, 74, 7)}${S(220, 102, 7)}${W(250, 106)}${S(290, 100, 7)}${S(270, 128, 7)}${W(228, 132)}
     ${T(94, 168, "cell membrane = the bag", "t")}${T(94, 184, "inside: water + sugars + salts", "t m")}
-    ${T(255, 168, "outside solution", "t")}${T(255, 184, "compare with the inside", "t m")}
+    ${T(255, 168, "outside solution", "t")}${T(255, 184, "more sugar than inside", "t m")}
     ${T(160, 206, "green wall outside the membrane: lets everything through", "t m")}`);
 
   // V6: one plant cell in three solutions.
@@ -141,6 +148,7 @@
     ${plantCell(10, 22, 92, 112, "turgid")}${plantCell(114, 22, 92, 112, "flaccid")}${plantCell(218, 22, 92, 112, "plasmolysed")}
     ${A(4, 60, 22, 60, "arr")}${A(4, 100, 22, 100, "arr")}
     ${A(286, 78, 314, 66, "arr")}${A(286, 92, 314, 104, "arr")}
+    ${M(0, 60, 26, 60, 0, 1.8)}${M(0, 100, 26, 100, 0.9, 1.8)}${M(282, 80, 312, 67, 0.4, 1.8)}${M(282, 90, 312, 103, 1.3, 1.8)}
     ${T(56, 152, "Turgid")}${T(160, 152, "Flaccid")}${T(264, 152, "Plasmolysed")}
     ${T(56, 168, "gained water", "t m")}${T(160, 168, "lost some", "t m")}${T(264, 168, "lost lots", "t m")}
     <rect class="wall-key" x="8" y="186" width="16" height="8" rx="2"/>${T(28, 194, "wall", "t m", "start")}
@@ -151,7 +159,7 @@
   // V7: plant and animal cells in a more dilute and a more concentrated solution. Frame 1 hides the animal row.
   function animal(cx, cy, swollen) {
     if (swollen) {
-      return `<circle class="cyto animal" cx="${cx}" cy="${cy}" r="30"/>` +
+      return `<circle class="cyto animal a-swell" cx="${cx}" cy="${cy}" r="30"/>` +
         `<path class="burst" d="M${cx + 22},${cy - 22} l7,-7 M${cx + 28},${cy - 12} l9,-3 M${cx + 14},${cy - 28} l3,-9"/>` +
         A(cx - 48, cy, cx - 32, cy, "arr") + A(cx, cy + 46, cx, cy + 32, "arr");
     }
@@ -160,7 +168,7 @@
       const a = (Math.PI * 2 * i) / 24, r = i % 2 ? 15 : 19;
       pts.push(`${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`);
     }
-    return `<polygon class="cyto animal" points="${pts.join(" ")}"/>` + A(cx + 22, cy, cx + 40, cy, "arr") + A(cx, cy + 22, cx, cy + 38, "arr");
+    return `<polygon class="cyto animal a-shrink" points="${pts.join(" ")}"/>` + A(cx + 22, cy, cx + 40, cy, "arr") + A(cx, cy + 22, cx, cy + 38, "arr");
   }
   function V7(frame) {
     const shown = frame === 2;
@@ -184,6 +192,7 @@
     <rect class="cyto mem-fill" x="124" y="70" width="72" height="30" rx="15"/>
     ${[[56, 36], [70, 128], [262, 40], [250, 126], [160, 30], [100, 134], [214, 132], [54, 86], [276, 86]].map(([x, y]) => `<rect class="salt" x="${x}" y="${y}" width="6" height="6"/>`).join("")}
     ${A(150, 85, 150, 40, "arr")}${A(176, 85, 186, 134, "arr")}${A(130, 85, 70, 70, "arr")}
+    ${M(150, 85, 150, 36, 0, 2)}${M(176, 85, 188, 138, 0.7, 2)}${M(130, 85, 66, 69, 1.4, 2)}
     ${T(160, 14, "strong salt solution: fewer free water molecules", "t m")}
     ${T(250, 82, "water", "t m")}${T(250, 96, "leaves", "t m")}`);
 

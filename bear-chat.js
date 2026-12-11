@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=28"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=32"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -421,7 +421,7 @@
       leaveBtn = null;
       if (stopAsk?.open) stopAsk.close();
     }
-    if (els?.slot) els.slot.innerHTML = guide ? `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>` : lessonBarHtml();
+    if (els?.slot) { if (guide) els.slot.innerHTML = `<div class="bear-guide" role="region" aria-label="Your lesson">${guideHtml(false)}</div>`; else paintLessonBar(); }
     const showCoach = Boolean(guide && launcher && (!panel || panel.hidden));
     document.body.classList.toggle("bear-guiding", showCoach);
     if (guide && !ticker) ticker = setInterval(tick, 1000);
@@ -688,13 +688,14 @@
   // student types at a step and marks the lesson's boxes (on Sonnet), told the step's aim and model answer. One step at
   // a time: Carry on moves on. Kept for the tab, so a reload carries on. Starts from a chip in an empty chat.
   const LESSONS = {
-    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=1", "./lessons/biology-osmosis.js?v=1"] },
+    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=4", "./lessons/biology-osmosis.js?v=4"] },
   };
   const lessonKey = `bb_bear_lesson_${subject}`;
   let lesson = (() => {
     try {
       const l = JSON.parse(sessionStorage.getItem(lessonKey) || "null");
-      return l && LESSONS[l.id] && Number.isInteger(l.at) && Number.isFinite(l.startedAt) ? l : null;
+      return l && LESSONS[l.id] && Number.isInteger(l.at) && Number.isFinite(l.startedAt)
+        ? { xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [], ...l } : null; // a lesson from before the rewards
     } catch { return null; }
   })();
   const saveLesson = () => (lesson ? sessionStorage.setItem(lessonKey, JSON.stringify(lesson)) : sessionStorage.removeItem(lessonKey));
@@ -710,19 +711,21 @@
     queued = [];
     items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
     const now = Date.now();
-    lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {} };
+    lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {}, xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [] };
+    seenN = 0; // all of it is new
     setFull(true);
     lessonShow();
   }
 
   // Bear's lines for the step, its picture and what the student does next.
   function lessonShow() {
-    const x = lessonStep(), t = x.task, extras = [];
+    const x = lessonStep(), t = x.task, extras = [], redo = lesson.back != null;
+    if (x.milestone && !redo) items.push({ role: "mile", kind: x.milestone, ...lessonStats() });
     if (x.visual) extras.push({ type: "visual", id: x.visual.id, frame: x.visual.frame || 1 });
     if (x.img) extras.push({ type: "img", ...x.img });
-    if (t.type === "choice") extras.push({ type: "choices", title: t.prompt || "", options: t.options.map((o) => o.text), step: x.id });
+    if (t.type === "choice") extras.push({ type: "choices", title: t.prompt || "", options: t.options.map((o) => o.text), step: x.id, answer: x.unscored ? -1 : t.options.findIndex((o) => o.right) }); // the opening check is never marked
     if (t.type === "questions") extras.push({ type: "questions", title: t.title, questions: t.questions, lesson: x.id });
-    items.push({ role: "assistant", content: x.say, extras, step: true });
+    items.push({ role: "assistant", content: redo ? "One you missed earlier. Second go:" : x.say, extras, step: true });
     if (t.type === "type") items.push({ role: "assistant", content: t.prompt }); // the question after the picture
     lesson.wait = { next: "next", choice: "choice", type: "type", questions: "boxes" }[t.type];
     save();
@@ -731,6 +734,7 @@
     // The step's start, not the end of the chat: Bear's words come before the picture and the question.
     [...els.log.querySelectorAll(".bl-step")].at(-1)?.scrollIntoView({ block: "start" });
     if (t.type === "type") els.input.focus();
+    if (x.milestone && !redo) confetti();
   }
 
   // A tapped option gets its own written reply, no model call.
@@ -740,20 +744,36 @@
     const o = x.task.options[i];
     if (!o) return;
     box.picked = i;
-    items.push({ role: "user", content: o.text }, { role: "assistant", content: o.reply });
+    // A prediction with no right option gets no verdict; a miss comes back before the exam question (Duolingo's review).
+    const verdict = box.answer >= 0 ? (i === box.answer ? "right" : "not") : null;
+    if (verdict === "not" && lesson.back == null) lesson.missed.push(x.id);
+    const xp = award(verdict, lesson.back != null ? 5 : 10);
+    items.push({ role: "user", content: o.text }, { role: "assistant", content: o.reply, ...(verdict && { verdict }) });
     lesson.wait = "next";
+    fxKey = `${at}.${k}`;
     save();
     saveLesson();
     render();
+    fxKey = "";
+    celebrate(verdict, xp);
   }
 
   function lessonNext() {
     if (!lesson || busy || lesson.wait !== "next") return;
     const now = Date.now(), x = lessonStep();
     lesson.times[x.id] = (lesson.times[x.id] || 0) + (now - lesson.stepAt);
-    lesson.at++;
     lesson.stepAt = now;
-    if (lesson.at >= lessonData().steps.length) return lessonEnd(true);
+    const steps = lessonData().steps, missed = (lesson.missed || []).map((id) => steps.findIndex((s) => s.id === id)).filter((n) => n >= 0);
+    if (lesson.back != null) { // in the redo round
+      lesson.redo.shift();
+      if (lesson.redo.length) lesson.at = lesson.redo[0];
+      else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; }
+    } else if (steps[lesson.at + 1]?.redo && missed.length) { // the ones they missed, once more, before the exam question
+      lesson.back = lesson.at + 1;
+      lesson.redo = missed;
+      lesson.at = missed[0];
+    } else lesson.at++;
+    if (lesson.at >= steps.length) return lessonEnd(true);
     lessonShow();
   }
 
@@ -764,7 +784,8 @@
       const steps = lessonData().steps, mins = (ms) => Math.max(1, Math.round(ms / 60000));
       const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
       console.table(Object.fromEntries(steps.map((x) => [x.id, { seconds: Math.round((lesson.times[x.id] || 0) / 1000) }])));
-      items.push({ role: "assistant", content: `That's the lesson done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
+      items.push({ role: "mile", kind: "end", ...lessonStats() },
+        { role: "assistant", content: `That's the lesson done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
     } else {
       items.push({ role: "assistant", content: "Lesson stopped." });
     }
@@ -772,6 +793,7 @@
     saveLesson();
     save();
     render();
+    if (done) confetti();
   }
 
   // What Bear is told at a step: its aim and model answer when they're answering it, otherwise to keep it short.
@@ -783,15 +805,119 @@
       : `${where} They're asking about this step: answer briefly, then they carry on.]`;
   }
 
-  function lessonBarHtml() {
-    const d = lessonData();
-    if (!d) return "";
+  // The bar stays put between renders, so the fill slides and the numbers count up (Duolingo's close / progress / XP row).
+  const FLAME = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg>';
+  function paintLessonBar(bump = false) {
+    const slot = els?.slot, d = lessonData();
+    if (!slot) return;
+    if (!lesson || !d) { slot.querySelector(".bl-head")?.remove(); return; }
+    let head = slot.querySelector(".bl-head");
+    if (!head) {
+      slot.innerHTML = `<div class="bear-guide bl-head" role="region" aria-label="Your lesson"><div class="bl-bar">
+        <button type="button" class="bl-x" data-act="lesson-stop" aria-label="Stop the lesson"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+        <span class="bl-progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100"><span class="bl-fill"></span></span>
+        <span class="bl-streak" hidden title="Right answers in a row">${FLAME}<b></b></span>
+        <span class="bl-xp" title="XP this lesson"><b>0</b> <small>XP</small></span></div>
+        <p class="bl-sub"></p></div>`;
+      head = slot.querySelector(".bl-head");
+    }
     const parts = Math.max(...d.steps.map((x) => x.part || 1));
-    return `<div class="bear-guide bl-bar" role="region" aria-label="Your lesson">
-      <span class="bear-guide-clock">${esc(d.title)} · part ${lessonStep()?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b></span>
-      <span class="bl-progress" aria-hidden="true"><span style="width:${Math.round((lesson.at / d.steps.length) * 100)}%"></span></span>
-      <button type="button" class="bear-guide-link" data-act="lesson-stop">Stop</button></div>`;
+    const pct = Math.round(((lesson.back ?? lesson.at) + (lesson.wait === "next" ? 1 : 0)) / d.steps.length * 100);
+    const fill = head.querySelector(".bl-fill"), bar = head.querySelector(".bl-progress");
+    if (fill.style.width !== `${pct}%`) { fill.style.width = `${pct}%`; restart(fill, "is-moving"); }
+    bar.setAttribute("aria-valuenow", pct);
+    fill.classList.toggle("on-fire", lesson.streak >= 3);
+    const streak = head.querySelector(".bl-streak"), was = Number(streak.querySelector("b").textContent) || 0;
+    streak.hidden = lesson.streak < 2;
+    streak.querySelector("b").textContent = lesson.streak;
+    if (lesson.streak >= 2 && lesson.streak > was) restart(streak, "is-pop");
+    countTo(head.querySelector(".bl-xp b"), lesson.xp);
+    if (bump) restart(head.querySelector(".bl-xp"), "is-pop");
+    head.querySelector(".bl-sub").innerHTML = `${esc(d.title)} · part ${lessonStep()?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b>`;
   }
+  // Play a one-shot animation class again.
+  function restart(el, cls) { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+  function countTo(el, to) {
+    if (!el) return;
+    const from = Number(el.textContent) || 0;
+    if (from === to || calm()) { el.textContent = to; return; }
+    const t0 = performance.now(), ms = 600;
+    const tick = (t) => { const k = Math.min(1, (t - t0) / ms); el.textContent = Math.round(from + (to - from) * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+
+  // ── Rewards: XP for answering, a streak for right ones in a row, nothing taken away for a miss ──
+  const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let fxKey = "", cheerTimer = 0, seenN = null, mileBears = [];
+  function award(verdict, xp) {
+    if (!lesson || !verdict) return 0;
+    lesson.asked++;
+    const got = verdict === "right" ? xp : verdict === "partly" ? Math.round(xp / 2) : 0;
+    lesson.xp += got;
+    lesson.right += verdict === "right" ? 1 : verdict === "partly" ? 0.5 : 0;
+    if (verdict === "right") { lesson.streak++; lesson.best = Math.max(lesson.best, lesson.streak); }
+    else if (verdict === "not") lesson.streak = 0;
+    return got;
+  }
+  const lessonStats = () => ({ xp: lesson.xp, acc: lesson.asked ? Math.round((lesson.right / lesson.asked) * 100) : 100,
+    best: lesson.best, mins: Math.max(1, Math.round((Date.now() - lesson.startedAt) / 60000)) });
+  // After the render: the badge just drawn gets the sparks and the +XP; Bear claps.
+  function celebrate(verdict, xp) {
+    paintLessonBar(xp > 0);
+    if (verdict !== "right" && verdict !== "partly") return;
+    if (verdict === "right") {
+      navigator.vibrate?.(30);
+      buddy?.bear?.play("clap");
+      clearTimeout(cheerTimer);
+      cheerTimer = setTimeout(() => buddy?.bear?.play("idle"), 1600);
+      restart(panel?.querySelector(".bear-mascot"), "bl-hop");
+    }
+    const badge = [...(els.log?.querySelectorAll(".bl-verdict") || [])].at(-1);
+    if (calm() || !badge) return;
+    const r = badge.getBoundingClientRect();
+    if (xp) burst("bl-float", 1, () => ({ left: `${r.right + 24}px`, top: `${r.top}px` }), `+${xp} XP`);
+    if (verdict === "right") burst("bl-spark", 16, (n) => {
+      const a = (n / 16) * Math.PI * 2, d = 40 + Math.random() * 40;
+      return { left: `${r.left + 14}px`, top: `${r.top + r.height / 2}px`, "--dx": `${Math.cos(a) * d}px`, "--dy": `${Math.sin(a) * d}px`, "--r": `${Math.random() * 360}deg` };
+    });
+  }
+  const SPARK = ["var(--accent)", "var(--success)", "#f59e0b", "#3b82f6", "#ec4899"];
+  function burst(cls, count, place, text = "", life = 1100) {
+    for (let n = 0; n < count; n++) {
+      const el = document.createElement("div");
+      el.className = cls;
+      el.setAttribute("aria-hidden", "true");
+      if (text) el.textContent = text; else el.style.background = SPARK[n % SPARK.length];
+      for (const [k, v] of Object.entries(place(n))) el.style.setProperty(k, v);
+      document.body.append(el);
+      setTimeout(() => el.remove(), life + 2600);
+    }
+  }
+  function confetti() {
+    if (calm()) return;
+    burst("bl-confetti", 80, () => ({ left: `${Math.random() * 100}vw`, "--dx": `${(Math.random() - 0.5) * 160}px`, "--r": `${(Math.random() - 0.5) * 1080}deg`,
+      "--t2": `${1.4 + Math.random() * 1.2}s`, "animation-delay": `${Math.random() * 0.5}s` }), "", 300);
+  }
+  const PRAISE = { right: ["Nice one!", "Spot on!", "Exactly!", "That's it!"], partly: ["Nearly there"], not: ["Not yet"] };
+  const MARK = { right: "M5 10.5l3.2 3.2L15 7", partly: "M5.5 10h9", not: "M6.5 6.5l7 7M13.5 6.5l-7 7" };
+  const verdictHtml = (v, at) => !PRAISE[v] ? "" : `<span class="bl-verdict is-${v}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${MARK[v]}" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${PRAISE[v][at % PRAISE[v].length]}</span>`;
+  const scoreHtml = (sc) => `<div class="bl-score" role="img" aria-label="${sc.got} out of ${sc.of}"><svg class="bl-ring" viewBox="0 0 74 74" aria-hidden="true"><circle class="bg" cx="37" cy="37" r="30"/><circle class="fg" cx="37" cy="37" r="30" style="--off:${(188.5 * (1 - sc.got / sc.of)).toFixed(1)}"/></svg>
+    <span class="bl-score-num"><b data-count="${sc.got}">${sc.got}</b><small>/${sc.of}</small></span></div>`;
+  const mileHtml = (m) => `<div class="bl-mile" role="status"><div class="bl-mile-bear" aria-hidden="true"></div><h3>${m.kind === "end" ? "Lesson complete!" : "Halfway there!"}</h3>
+    <div class="bl-stats"><div class="bl-stat xp"><span>Total XP</span><b data-count="${m.xp}">${m.xp}</b></div>
+    <div class="bl-stat acc"><span>Accuracy</span><b>${m.acc}%</b></div>
+    <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${m.kind === "end" ? m.mins : m.best}</b></div></div>
+    ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${m.best} right in a row.</p>` : ""}</div>`;
+  // The biggest got/of in Bear's marking is the total (the parts come first, out of less).
+  function bestScore(text) {
+    let best = null;
+    for (const [, g, o] of text.matchAll(/(\d{1,3})\s*\/\s*(\d{1,3})\b/g)) {
+      const got = Number(g), of = Number(o);
+      if (of > 0 && got <= of && (!best || of > best.of)) best = { got, of };
+    }
+    return best;
+  }
+
   setInterval(() => {
     if (lesson) for (const el of document.querySelectorAll("[data-clock=bl]")) el.textContent = mmss(Date.now() - lesson.startedAt);
   }, 1000);
@@ -800,9 +926,12 @@
     const v = window.BEAR_VISUALS?.[e.id]?.[e.frame];
     return v ? `<figure class="bl-vis">${v.html}</figure>` : ""; // drawn in the lesson's own file, not by the model
   }
+  // Picked and right: green. Picked and wrong: red, and the right one is outlined. No right answer (a prediction): orange.
+  const optClass = (e, i) => e.picked == null ? "" : !(e.answer >= 0) ? (e.picked === i ? " is-picked" : "")
+    : i === e.answer ? (e.picked === i ? " is-right" : " is-answer") : e.picked === i ? " is-wrong" : "";
   function choicesHtml(e, at, k) {
     return `<div class="bear-extra bl-choices">${e.title ? `<p class="bear-extra-title">${esc(e.title)}</p>` : ""}<div class="bl-options">${e.options.map((o, i) =>
-      `<button type="button" class="bl-option${e.picked === i ? " is-picked" : ""}" data-choice="${at}.${k}.${i}"${e.picked != null ? " disabled" : ""}>${esc(o)}</button>`).join("")}</div></div>`;
+      `<button type="button" class="bl-option${optClass(e, i)}${fxKey === `${at}.${k}` ? " fx" : ""}" data-choice="${at}.${k}.${i}"${e.picked != null ? " disabled" : ""}>${esc(o)}${e.picked != null && i === e.answer ? '<span class="bl-tick" aria-label="right answer">✓</span>' : ""}</button>`).join("")}</div></div>`;
   }
 
   // Bear's questions (ask_questions), a box under each; Mark my answers sends them numbered, on Sonnet (mark: true).
@@ -916,10 +1045,13 @@
   function render(pending = false, error = "") {
     if (!panel) return;
     thinking(pending); // first, so the opening line is the random one
+    const fresh = Math.min(seenN ?? items.length, items.length); // new since the last render: they arrive with motion
+    seenN = items.length;
     const html = items.map((m, at) => {
-      if (m.role === "card") return supportCard();
-      if (m.role === "user") return `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`;
-      return `<div class="bear-msg from-bear${m.step ? " bl-step" : ""}">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
+      const h = m.role === "card" ? supportCard() : m.role === "mile" ? mileHtml(m)
+        : m.role === "user" ? `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`
+        : `${m.score ? scoreHtml(m.score) : ""}${m.verdict ? verdictHtml(m.verdict, at) : ""}<div class="bear-msg from-bear${m.step ? " bl-step" : ""}">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
+      return at >= fresh ? `<div class="bl-new">${h}</div>` : h;
     }).join("");
     const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
       <div class="bear-starters">${Object.entries(LESSONS).filter(([, l]) => l.subject === subject)
@@ -930,7 +1062,10 @@
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>` : "";
     const next = lesson?.wait === "next" && !pending && !error
       ? `<div class="bl-next"><button type="button" class="bear-guide-done" data-act="lesson-next">${esc(lessonStep()?.task.label || "Carry on")}</button></div>` : "";
+    for (const b of mileBears) b.destroy?.();
     els.log.innerHTML = empty + html + status + next;
+    mileBears = [...els.log.querySelectorAll(".bl-mile-bear")].map((el) => window.BearMascot ? new window.BearMascot(el, { scale: 2, anim: "clap" }) : null).filter(Boolean);
+    for (const el of els.log.querySelectorAll(".bl-new [data-count]")) { el.textContent = "0"; setTimeout(() => countTo(el, Number(el.dataset.count)), 450); }
     if (lesson) els.input.placeholder = lesson.wait === "type" ? "Type your answer…" : els.input.dataset.ph;
     els.send.disabled = busy;
     // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
@@ -987,7 +1122,7 @@
     while (messages[0]?.role === "assistant") messages.shift();
     // Marking what they wrote goes to Sonnet (bear.ts MARK_MODEL); everything else stays on Haiku.
     const mark = items.findLast((m) => m.role === "user")?.mark === true;
-    let error = "";
+    let error = "", reward = null;
     try {
       const res = await fetch(simMode ? SIM_URL : endpoint(), {
         method: "POST",
@@ -999,8 +1134,17 @@
       const body = await res.json().catch(() => ({}));
       if (!res.ok) throw Object.assign(new Error(body.error || res.status), { status: res.status, code: body.error });
       if (mine === gen) {
+        // A lesson reply opens with Bear's verdict tag (system-prompt.txt LESSONS): it becomes a badge, and the XP.
+        let reply = String(body.reply || ""), verdict = null, score = null;
+        const tag = reply.match(/^\s*\[(right|partly|not yet)\]\s*/i);
+        if (tag) { reply = reply.slice(tag[0].length); verdict = { right: "right", partly: "partly", "not yet": "not" }[tag[1].toLowerCase()]; }
+        if (lesson?.wait === "answer") {
+          if (mark && (score = bestScore(reply))) verdict = score.got / score.of >= 0.9 ? "right" : score.got / score.of >= 0.4 ? "partly" : "not"; // a lost mark is "nearly"
+          const x = lessonStep();
+          reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15) };
+        } else verdict = null; // a side question: no badge
         // A card already shown for this message (keyword check) isn't repeated.
-        items.push({ role: "assistant", content: String(body.reply || ""), support: Boolean(body.support) && items.at(-1)?.role !== "card",
+        items.push({ role: "assistant", content: reply, ...(verdict && { verdict }), ...(score && { score }), support: Boolean(body.support) && items.at(-1)?.role !== "card",
           // the same thing shown twice in one reply (Bear repeating a call) is drawn once
           extras: (Array.isArray(body.extras) ? body.extras : []).filter(okExtra)
             .filter((e, i, all) => all.findIndex((x) => JSON.stringify(x) === JSON.stringify(e)) === i).slice(0, 3) });
@@ -1025,6 +1169,7 @@
     if (!launcher) return; // signed out while waiting
     buddy?.answered();
     render(false, mine === gen ? error : "");
+    if (reward) celebrate(reward.verdict, reward.xp);
     // Next queued message only after a reply: after an error the student's Try again comes first.
     if (!error && queued.length) { const [text, extra] = queued.shift(); send(text, extra, true); }
   }
