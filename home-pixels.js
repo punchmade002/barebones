@@ -2,15 +2,12 @@
 // shapes). A slowly drifting 3D value-noise field fills 12px cells in the side gutters; some
 // cells get a dot, ring or nested square punched out in the page colour. The text column is
 // kept clear and the pixels gather towards the screen edges. It is fixed to the viewport,
-// behind the content, and only shows over <main>. It freezes while the feature list is on
-// screen and carries on at the FAQ.
+// behind the content, and only shows over <main>.
 (function () {
   'use strict';
   var main = document.querySelector('main');
-  var wrap = document.querySelector('#notes .wrap');   // full-width text column
+  var wrap = document.querySelector('#features .wrap');   // full-width text column
   if (!main || !wrap) return;
-  var features = document.getElementById('features');
-  var faq = document.querySelector('.faq-section');
 
   // groq's parameters for this field
   var P = {
@@ -147,14 +144,9 @@
   var reduce = matchMedia('(prefers-reduced-motion: reduce)');
   var raf = 0, last = 0;
 
-  // Still while the feature list fills the screen; moving again once the FAQ comes up.
-  function frozen() {
-    if (!features || !faq) return false;
-    return features.getBoundingClientRect().top < H * 0.6 && faq.getBoundingClientRect().top > H * 0.85;
-  }
   function running() {
     var m = main.getBoundingClientRect();
-    return !reduce.matches && !document.hidden && m.bottom > 0 && m.top < H && !frozen();
+    return !reduce.matches && !document.hidden && m.bottom > 0 && m.top < H;
   }
 
   function tick(now) {
