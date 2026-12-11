@@ -424,3 +424,54 @@ body.test-open .bear-lesson-back { display: none; }
 /* Over a full-screen chat (phones, or Full screen), Back sits in the top-left corner: the chat's title moves clear of it. */
 body.bear-lesson .bear-panel.is-full .bear-head { padding-left: max(7.5rem, calc((100% - 46rem) / 2)); }
 @media (max-width: 640px) { body.bear-lesson .bear-panel .bear-head { padding-left: 7.5rem; } }
+
+/* ── Lessons (lessons/*.js, bear-chat.js lesson player) ── */
+/* Diagram colours: one symbol set for every lesson picture (lessons/biology-osmosis-visuals.js). */
+.bl-vis {
+  --bl-water: #2b7fd4; --bl-water-soft: #d6e7f8; --bl-sugar: var(--accent); --bl-wall: #5b8a2b;
+  --bl-sap: #cfe3f7; --bl-cyto: #f1f4e6; --bl-gap: #fde5d4; --bl-food: #efe3cf;
+  align-self: stretch; margin: 0; padding: 0.6rem 0.5rem 0.4rem; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-lg, 14px);
+}
+html[data-theme="dark"] .bl-vis {
+  --bl-water: #64aef2; --bl-water-soft: #1c3550; --bl-wall: #8fc25a; --bl-sap: #1e3a56; --bl-cyto: #262d1f; --bl-gap: #4a2b1a; --bl-food: #3a3226;
+}
+.bl-vis svg { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; font-family: inherit; }
+.bl-vis .w { fill: var(--bl-water); }
+.bl-vis .w.held { fill: var(--bl-water-soft); stroke: var(--bl-water); stroke-width: 1.5; }
+.bl-vis .s { fill: var(--bl-sugar); }
+.bl-vis .t { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.bl-vis .t.m { font-weight: 500; fill: var(--muted); font-size: 11px; }
+.bl-vis .t.q { font-size: 28px; fill: var(--muted); }
+.bl-vis .box { fill: var(--panel-2); stroke: var(--line); stroke-width: 1.5; }
+.bl-vis .mem { fill: none; stroke: var(--ink-2); stroke-width: 2; stroke-dasharray: 5 4; }
+.bl-vis .mem-fill { stroke: var(--ink-2); stroke-width: 2; stroke-dasharray: 5 4; }
+.bl-vis .cyto { fill: var(--bl-cyto); }
+.bl-vis .sap { fill: var(--bl-sap); }
+.bl-vis .gap { fill: var(--bl-gap); }
+.bl-vis .wall { fill: none; stroke: var(--bl-wall); stroke-width: 6; }
+.bl-vis .wall-key { fill: var(--bl-wall); }
+.bl-vis .mesh { fill: none; stroke: var(--panel); stroke-width: 2; stroke-dasharray: 2 5; }
+.bl-vis .animal { stroke: var(--ink-2); stroke-width: 2; stroke-dasharray: 5 4; }
+.bl-vis .burst { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
+.bl-vis .hide { fill: var(--panel-2); stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 6 5; }
+.bl-vis .liq { fill: var(--bl-sap); }
+.bl-vis .liq.conc { fill: var(--bl-gap); }
+.bl-vis .tube { fill: none; stroke: var(--ink-2); stroke-width: 2.5; stroke-linejoin: round; }
+.bl-vis .glass { fill: none; stroke: var(--muted); stroke-width: 2; }
+.bl-vis .water-fill { fill: var(--bl-sap); }
+.bl-vis .stalk { fill: none; stroke: var(--bl-wall); stroke-width: 7; stroke-linecap: round; }
+.bl-vis .leaf { fill: var(--bl-wall); }
+.bl-vis .cuc-skin { fill: var(--bl-wall); }
+.bl-vis .cuc { fill: #dfeec0; }
+html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
+.bl-vis .salt { fill: var(--panel); stroke: var(--muted); stroke-width: 1; }
+.bl-vis .food { fill: var(--bl-food); }
+.bl-vis .arr, .bl-vis .arr-ink { stroke: var(--bl-water); stroke-width: 2.5; stroke-linecap: round; }
+.bl-vis .arr-h { fill: var(--bl-water); }
+.bl-vis .arr.big { stroke-width: 5; }
+.bl-vis .arr.big-h { fill: var(--bl-water); }
+.bl-vis .arr-ink { stroke: var(--muted); }
+.bl-vis .arr-ink-h { fill: var(--muted); }
+.bl-img { align-self: stretch; margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg, 14px); padding: 0.5rem; }
+.bl-img img { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; }
+.bl-img figcaption, .bl-vis figcaption { margin-top: 0.35rem; font-size: 0.8rem; color: var(--muted); text-align: center; }

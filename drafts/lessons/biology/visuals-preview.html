@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osmosis lesson visuals</title>
+<link rel="stylesheet" href="../../../styles.css"><link rel="stylesheet" href="../../../bear-chat.css">
+<style>body{padding:1rem;max-width:460px;margin:auto;display:flex;flex-direction:column;gap:1rem;background:var(--bg)} h2{font-size:.9rem;margin:0}</style>
+</head><body>
+<p><button onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'':'dark'">Toggle dark</button></p>
+<div id="out" style="display:contents"></div>
+<script src="../../../lessons/biology-osmosis-visuals.js"></script>
+<script>
+for (const [k,v] of Object.entries(window.BEAR_VISUALS)) for (const f in v)
+  document.getElementById('out').insertAdjacentHTML('beforeend', `<h2>${k} frame ${f}</h2><figure class="bl-vis">${v[f].html}</figure>`);
+</script></body></html>
