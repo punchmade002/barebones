@@ -178,7 +178,7 @@
           ${controls()}
           <button class="btn" id="refresh">${demo ? "Sign in" : "Refresh"}</button>
           ${demo ? "" : '<button class="btn" id="signout">Sign out</button>'}
-          <span class="stamp">${periodLabel(m)}${m2 ? ` <span class="vs">vs ${periodLabel(m2)}</span>` : ""}</span>
+          <span class="stamp">${periodLabel(m)}${m2 ? ` <span class="vs">vs ${periodLabel(m2)}</span>` : ""}${m.today < M.dayNum(localDayOf(Date.now())) ? '<br><span class="vs">Saved study totals (cards, streaks, Crunch, English) are as they are today; their charts show the past.</span>' : ""}</span>
         </div>
       </header>
       <section class="live reveal" id="live" aria-live="polite"></section>
@@ -250,7 +250,7 @@
         </div>
         <div class="grid">
           ${card("", "Scores", "Tests by score.", columns(T.scores, "tests"))}
-          ${card("", "Tests by subject", "How many, and the average score.", hbars(T.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: r.avg == null ? "" : `avg ${Math.round(r.avg)}%`, color: subjectColor(r.key) }))))}
+          ${card("", "Tests by subject", "How many, and the average score.", hbars(T.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: r.avg == null ? "" : `avg ${Math.round(r.avg)}%`, color: subjectColor(r.key), vs: was(m2?.testStats.bySubject, r.key, r.value) }))))}
           ${card("", "Test length chosen", "Minutes students set for each test.", columns(T.lengths.map((r) => ({ label: r.key, value: r.value })), "tests"))}
           ${card("", "When tests happen", "Tests by hour finished, your local time.", columns(T.hours.map((v, h) => ({ label: h % 3 ? "" : String(h), value: v, full: `${h}:00` })), "tests"))}
         </div>
@@ -264,18 +264,18 @@
           ${kpi("Script errors", num(A.errors), null, `${num(A.errorStudents)} students hit one`, "errors")}
         </div>
         <div class="grid">
-          ${card("w8", "Most done", "Every tap, test and search, by how often it happened. The share is of students who used the app.", hbars(A.top.slice(0, 12).map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), note: `${pct(r.students / A.doers)} of students`, color: "var(--s4)" }))))}
+          ${card("w8", "Most done", "Every tap, test and search, by how often it happened. The share is of students who used the app.", hbars(A.top.slice(0, 12).map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), note: `${pct(r.students / A.doers)} of students`, color: "var(--s4)", vs: was(m2?.actions.top, r.key, r.value) }))))}
           ${card("w4", "Study funnel", "Students this period who got to each step.", hbars(A.funnel.map((r, i) => ({ label: r.label, value: r.value, text: num(r.value), note: i ? pct(r.value / (A.funnel[0].value || 1)) : "", color: "var(--s1)" })), A.funnel[0].value))}
-          ${card("w6", "Screens opened", "How often each screen was opened.", hbars(A.screens.map((r) => ({ label: screenName(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: "var(--s3)" }))))}
-          ${card("w6", "Actions by subject", "Everything students did, by the subject they were in.", hbars(A.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: subjectColor(r.key) }))))}
+          ${card("w6", "Screens opened", "How often each screen was opened.", hbars(A.screens.map((r) => ({ label: screenName(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: "var(--s3)", vs: was(m2?.actions.screens, r.key, r.value) }))))}
+          ${card("w6", "Actions by subject", "Everything students did, by the subject they were in.", hbars(A.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: subjectColor(r.key), vs: was(m2?.actions.bySubject, r.key, r.value) }))))}
           ${A.top.length > 12 ? card("w12", "Everything else", "The rest of the actions, least common last.", hbars(A.top.slice(12).map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: "var(--other)" })), A.top[0].value)) : ""}
         </div>`)}
 
       ${chapter("Where time goes", `
         <div class="grid">
           ${card("w12", "Study time per day, by subject", m.span > 45 ? "Weekly totals." : "Daily totals.", stacked(m))}
-          ${card("", "Subjects", "Total time, and how many students touched each.", hbars(m.subjects.map((s) => ({ label: title(s.key), value: s.secs, text: dur(s.secs), note: `${num(s.users)} students`, color: subjectColor(s.key) }))))}
-          ${card("", "Features", "Time on each part of the app.", hbars(m.screens.map((s) => ({ label: screenName(s.key), value: s.secs, text: dur(s.secs), note: `${num(s.users)} students`, color: "var(--s1)" }))))}
+          ${card("", "Subjects", "Total time, and how many students touched each.", hbars(m.subjects.map((s) => ({ label: title(s.key), value: s.secs, text: dur(s.secs), note: `${num(s.users)} students`, color: subjectColor(s.key), vs: was(m2?.subjects, s.key, s.secs, "secs") }))))}
+          ${card("", "Features", "Time on each part of the app.", hbars(m.screens.map((s) => ({ label: screenName(s.key), value: s.secs, text: dur(s.secs), note: `${num(s.users)} students`, color: "var(--s1)", vs: was(m2?.screens, s.key, s.secs, "secs") }))))}
           ${card("", "Feature reach", "Share of active students who used each part of the app.", hbars([...m.screens].sort((a, b) => b.users - a.users).map((s) => ({ label: screenName(s.key), value: s.users / (t.active || 1), text: pct(s.users / (t.active || 1)), color: "var(--s3)" })), 1))}
           ${card("", "Subjects per student", "How many subjects each active student studies.", columns(m.subjectsPerUser, "students"))}
         </div>`)}
@@ -346,7 +346,7 @@
           ${kpi("Friend requests waiting", num(C.pending), null, `${pct(C.acceptRate)} of requests accepted`, "requests")}
         </div>
         <div class="grid">
-          ${card("", "Treehouse, by subject", "Games played this period.", hbars(C.playsBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
+          ${card("", "Treehouse, by subject", "Games played this period.", hbars(C.playsBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key), vs: was(m2?.community.playsBySubject, r.key, r.value) }))))}
           ${card("", "Treehouse scores", "Games by score.", columns(C.scores, "games"))}
           ${card("", "Leaderboard points", "Players by points learned.", columns(C.pointsDist, "players"))}
           ${card("", "Bear accessories", "Most worn.", hbars(C.gear.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: "var(--s4)" }))))}
@@ -1053,13 +1053,15 @@
     return `<div class="legend">${legend}</div><div class="cols">${cols}</div><div class="xlabels">${xl}</div>`;
   }
 
+  // A breakdown row's change against the compared period (blank when nothing is compared).
+  const was = (list, key, now, field = "value") => (list ? delta(now, list.find((x) => x.key === key)?.[field] ?? 0) : "");
   function hbars(rows, maxValue) {
     if (!rows.length) return empty();
     const max = maxValue || Math.max(...rows.map((r) => r.value));
     return `<div class="hbars">${rows.slice(0, 12).map((r) => `
       <div class="name" title="${esc(r.label)}">${esc(r.label)}</div>
       <div class="track" data-tip="${esc(`${r.label}\n${r.text}${r.note ? ` · ${r.note}` : ""}`)}"><div class="bar" style="width:${(r.value / max) * 100}%;background:${r.color}"></div></div>
-      <div class="val">${r.text}${r.note ? `<small>${r.note}</small>` : ""}</div>`).join("")}</div>`;
+      <div class="val">${r.text}${r.note ? `<small>${r.note}</small>` : ""}${r.vs ? `<small>${r.vs}</small>` : ""}</div>`).join("")}</div>`;
   }
 
   function columns(bins, unit, xUnit = "") {
