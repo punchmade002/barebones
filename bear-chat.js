@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=36"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=37"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -204,6 +204,7 @@
       if (act === "fresh") { gen++; items = []; queued = []; lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
       if (act === "lesson-beat") lessonBeat();
+      if (act === "unfold") { showLessonChat = true; render(); }
       if (act === "lesson-check") lessonCheck();
       if (act === "lesson-ask") { panel.classList.toggle("bl-asking"); render(); (panel.classList.contains("bl-asking") ? els.input : els.log.querySelector(".ls-ask"))?.focus(); }
       if (act === "lesson-stop" && confirm("Stop the lesson? You can start it again from a new chat.")) lessonEnd(false);
@@ -741,6 +742,7 @@
     queued = [];
     items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
     const now = Date.now();
+    showLessonChat = false;
     lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {}, xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [] };
     seenN = 0; // all of it is new
     setFull(true);
@@ -886,7 +888,7 @@
 
   // ── Rewards: XP for answering, a streak for right ones in a row, nothing taken away for a miss ──
   const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let fxKey = "", cheerTimer = 0, seenN = null, mileBears = [], lessonFailed = "";
+  let fxKey = "", cheerTimer = 0, seenN = null, mileBears = [], lessonFailed = "", showLessonChat = false;
   // exact: XP already scaled to the marks they got (marked boxes), so a "nearly" isn't halved again.
   function award(verdict, xp, exact = false) {
     if (!lesson || !verdict) return 0;
@@ -1189,7 +1191,11 @@
     thinking(pending); // first, so the opening line is the random one
     const fresh = Math.min(seenN ?? items.length, items.length); // new since the last render: they arrive with motion
     seenN = items.length;
+    // After a lesson, its whole chat would be a wall of text above the end card: it folds away behind one button.
+    const endAt = items.findLastIndex((m) => m.role === "mile" && m.kind === "end");
+    const folded = !lesson && endAt > 0 && !showLessonChat;
     const html = items.map((m, at) => {
+      if (folded && at < endAt) return at === 0 ? `<button type="button" class="bl-unfold" data-act="unfold">Show the lesson's chat</button>` : "";
       const h = m.role === "card" ? supportCard() : m.role === "mile" ? mileHtml(m)
         : m.role === "user" ? `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`
         : `${m.score ? scoreHtml(m.score) : ""}${m.verdict ? verdictHtml(m.verdict, at) : ""}<div class="bear-msg from-bear${m.step ? " bl-step" : ""}">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
@@ -1221,7 +1227,7 @@
     }
     mileBears = [...els.log.querySelectorAll(".bl-mile-bear")].map((el) => window.BearMascot ? new window.BearMascot(el, { scale: 2, anim: "clap" }) : null).filter(Boolean);
     for (const el of els.log.querySelectorAll(".bl-new [data-count]")) { el.textContent = "0"; setTimeout(() => countTo(el, Number(el.dataset.count)), 450); }
-    if (lesson) els.input.placeholder = staged ? "Ask Bear about this step…" : els.input.dataset.ph; // answers go in the stage's box
+    if (els.input.dataset.ph) els.input.placeholder = staged ? "Ask Bear about this step…" : els.input.dataset.ph; // answers go in the stage's box
     els.send.disabled = busy;
     // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
     const last = items.at(-1);

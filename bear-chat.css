@@ -666,3 +666,6 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .ls-head { scroll-margin-top: 1rem; }
 .ls:has(.bl-mile) .ls-head .ls-bear { display: none; } /* the milestone card has its own Bear */
 .ls-check:disabled { opacity: 0.5; cursor: default; }
+.bl-unfold { align-self: center; padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.bl-unfold:hover { color: var(--ink); border-color: var(--ink-2); }
+.bl-unfold:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
