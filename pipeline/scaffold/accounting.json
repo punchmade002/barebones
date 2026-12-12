@@ -1,0 +1,119 @@
+{
+  "subject": "accounting",
+  "field": "Leaving Certificate Accounting — Higher and Ordinary Level",
+  "note": "Chapters mirror the app's acc1..acc28 (data.js, course-outlines/accounting.md). One syllabus throughout (first examined 1997, examined to June 2029). Tag each exam question to the single chapter it best fits; Q1 final accounts go to the chapter of the business type (acc10 sole trader, acc12 company, acc14 manufacturing, acc16 club, acc17 service firm, acc18 departmental, acc19 farm).",
+  "chapters": [
+    {
+      "id": "acc1",
+      "title": "The Conceptual Framework of Accounting"
+    },
+    {
+      "id": "acc2",
+      "title": "The Regulatory Framework of Accounting (HL)"
+    },
+    {
+      "id": "acc3",
+      "title": "Accounting Records and Double Entry"
+    },
+    {
+      "id": "acc4",
+      "title": "Accruals, Prepayments and Bad Debts"
+    },
+    {
+      "id": "acc5",
+      "title": "Depreciation and Revaluation of Fixed Assets"
+    },
+    {
+      "id": "acc6",
+      "title": "Bank Reconciliation Statements"
+    },
+    {
+      "id": "acc7",
+      "title": "Control Accounts"
+    },
+    {
+      "id": "acc8",
+      "title": "Correction of Errors and Suspense Accounts"
+    },
+    {
+      "id": "acc9",
+      "title": "Tabular Statements"
+    },
+    {
+      "id": "acc10",
+      "title": "Final Accounts of a Sole Trader"
+    },
+    {
+      "id": "acc11",
+      "title": "Company Capital, Reserves and Loans"
+    },
+    {
+      "id": "acc12",
+      "title": "Final Accounts of a Limited Company"
+    },
+    {
+      "id": "acc13",
+      "title": "Published Accounts and Annual Reports (HL)"
+    },
+    {
+      "id": "acc14",
+      "title": "Manufacturing Accounts"
+    },
+    {
+      "id": "acc15",
+      "title": "Stock: Valuation, Mark-up and Margin"
+    },
+    {
+      "id": "acc16",
+      "title": "Club Accounts"
+    },
+    {
+      "id": "acc17",
+      "title": "Accounts of Service Firms"
+    },
+    {
+      "id": "acc18",
+      "title": "Departmental Accounts"
+    },
+    {
+      "id": "acc19",
+      "title": "Farm Accounts"
+    },
+    {
+      "id": "acc20",
+      "title": "Incomplete Records"
+    },
+    {
+      "id": "acc21",
+      "title": "Cash Flow Statements"
+    },
+    {
+      "id": "acc22",
+      "title": "Interpretation of Accounts"
+    },
+    {
+      "id": "acc23",
+      "title": "Management Accounting and Cost Behaviour"
+    },
+    {
+      "id": "acc24",
+      "title": "Product Costing"
+    },
+    {
+      "id": "acc25",
+      "title": "Marginal Costing and Break-even Analysis"
+    },
+    {
+      "id": "acc26",
+      "title": "Budgets and the Master Budget"
+    },
+    {
+      "id": "acc27",
+      "title": "Cash Budgets"
+    },
+    {
+      "id": "acc28",
+      "title": "Flexible Budgets and Budgetary Control (HL)"
+    }
+  ]
+}

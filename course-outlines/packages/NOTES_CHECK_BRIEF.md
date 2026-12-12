@@ -17,6 +17,10 @@ For each file:
 5. **Level:** flag a "(Higher Level only)" heading on content the package doesn't mark [HL], or
    [HL] content that is not in such a block.
 6. **Pasted exam text:** flag question wording or past-paper figures copied in.
+7. **Tables (Accounting):** in each `table`, re-add every subtotal and total and flag any that
+   is wrong; flag an item on the wrong side of a ledger account or in the wrong section of a
+   statement. The table format itself (`|` rows, `---`/`===` rule rows, `**` totals) is correct;
+   do not flag it as markdown.
 
 Don't flag style, length or ordering.
 

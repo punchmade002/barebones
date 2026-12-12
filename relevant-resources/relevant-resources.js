@@ -66,6 +66,14 @@
       effectiveFrom: "September 2019; first examined 2021",
       status: "Current; examined in June 2027",
     },
+    accounting: {
+      title: "Leaving Certificate Accounting Syllabus",
+      path: "./relevant-resources/syllabi/accounting.pdf",
+      sourceUrl: "https://www.curriculumonline.ie/getmedia/1cc50fb4-90da-428c-83d4-df53c8f49dd9/SCSEC01_Accounting_syllabus_English.pdf",
+      documentType: "Syllabus",
+      effectiveFrom: "September 1995; first examined 1997",
+      status: "Current; examined to June 2029, a new specification no earlier than September 2027",
+    },
     "home-economics": {
       title: "Leaving Certificate Home Economics Scientific and Social Syllabus",
       path: "./relevant-resources/syllabi/home-economics.pdf",

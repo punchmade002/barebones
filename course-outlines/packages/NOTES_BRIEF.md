@@ -42,6 +42,9 @@ rejected, with a few words on why.
   of every question the package marks [HL] with "(Higher Level) ". Do the same for a fact card
   or key term whose text uses an [HL] formula.
 - Plain text only. No markdown, `$` or LaTeX.
+  Accounting only: lay out accounts, statements and budgets in a block's `table` field, in the
+  format in `course-outlines/NOTES_STANDARD.md` "Subject notes: accounting" (the one place `|`
+  rows, line breaks and `**` totals are allowed).
 - **Tips give advice, not claims about marking.** Write "Show the working", not "Marks are for
   the working". Write "Give a judgement", not "Examiners reward a judgement". Don't write
   "examiners expect", "scores badly" or "earns marks" unless the package's "What exams ask"

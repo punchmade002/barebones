@@ -80,6 +80,12 @@ const ECONOMICS_SUBJECT = {
   chapters: initialSubjectChapters("economics"),
 };
 
+const ACCOUNTING_SUBJECT = {
+  id: "accounting",
+  title: "Accounting",
+  chapters: initialSubjectChapters("accounting"),
+};
+
 const SUBJECTS = [
   BUSINESS_SUBJECT,
   PE_SUBJECT,
@@ -91,6 +97,7 @@ const SUBJECTS = [
   HISTORY_SUBJECT,
   PHYSICS_SUBJECT,
   ECONOMICS_SUBJECT,
+  ACCOUNTING_SUBJECT,
   // Papers only for now (dashboard.js); exam-papers.js loads first so we know which have an archive
   ...Object.entries(PAPERS_ONLY_SUBJECTS)
     .filter(([id]) => window.EXAM_PAPERS?.[id])
@@ -1971,7 +1978,7 @@ function loadTestKit() {
   return Promise.all([
     loadAsset("./flashcard-test-prompts.js?v=2"),
     loadAsset("./answer-marker.js?v=2"),
-  ]).then(() => loadAsset("./test-builder.js?v=5"));
+  ]).then(() => loadAsset("./test-builder.js?v=6"));
 }
 
 // Typeset $…$ maths inside node, fetching KaTeX first only if there is any
@@ -3917,7 +3924,7 @@ function renderTestReviewBody(item, response, result) {
       </div>`
     : `<div class="test-review-model">
         <span class="test-review-label">${item.groupId ? "Marking scheme answer" : "Model answer"}</span>
-        <div class="exam-answer-text">${item.groupId ? formatModelAnswer(item.model, item.subject) : formatAuthoredModel(item.model)}</div>
+        <div class="exam-answer-text">${item.groupId ? formatModelAnswer(item.model, item.subject) : formatAuthoredModel(item.model, { tables: item.subject === "accounting" })}</div>
         ${scheme}
       </div>`;
   return `
@@ -3973,12 +3980,16 @@ function markingSummary(auto) {
 
 // Hand-written outcome questions write model answers in light Markdown
 // (**bold** labels, one point per line); past-paper answers use formatModelAnswer.
-function formatAuthoredModel(text) {
+// With tables (Accounting), runs of "| … |" lines become ledger tables (account-table.js); only there,
+// because other subjects' answers have ASCII diagrams drawn with "|".
+function formatAuthoredModel(text, { tables = false } = {}) {
+  const paragraph = (line) => `<p class="model-srp">${escapeHtml(line).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`;
+  if (tables && window.AccountTable) return window.AccountTable.formatText(text, paragraph);
   return String(text || "")
     .split(/\n+/)
     .map((line) => line.trim())
     .filter(Boolean)
-    .map((line) => `<p class="model-srp">${escapeHtml(line).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`)
+    .map(paragraph)
     .join("");
 }
 
@@ -4477,6 +4488,11 @@ function getExamDisclaimer(subject) {
       tone: "info",
       status: "Check the year",
       body: "The current Economics specification was first examined in 2021. Papers from 2021 on match it; earlier papers were set on the previous syllabus, so some of their questions are off the course.",
+    },
+    accounting: {
+      tone: "info",
+      status: "Reliable",
+      body: "The Accounting syllabus has not changed since it was first examined in 1997, so every paper here matches the current course. In 2021 and 2022 the paper was cut to 300 marks, with one question from Section 2 instead of two.",
     },
     maths: {
       tone: "info",
@@ -5870,6 +5886,7 @@ function buildFullNotesHtml(chapter, outcome = null) {
               <div class="note-block${allCut ? " is-crunched" : ""}">
                 <h5>${escapeHtml(compactText(n.h || ""))}</h5>
                 ${showPara ? `<p${faded(para && !allCut)}>${escapeHtml(compactText(n.b))}</p>` : ""}
+                ${n.table && window.AccountTable ? window.AccountTable.renderTable(String(n.table).split("\n"), n.h) : ""}
                 ${shown.length
                   ? `<ul class="note-points">${shown
                       .map(([pt, c]) => `<li${faded(c && !allCut)}>${escapeHtml(compactText(pt))}</li>`)
@@ -6355,6 +6372,8 @@ function formatModelAnswer(rawText, subject) {
   if (!rawText) return '';
   // History and Physics answers are written one point (or calculation step) per line; sentence-splitting would merge them.
   if (subject === 'history' || subject === 'physics') return formatAuthoredModel(rawText);
+  // Accounting answers are tables (account-table.js) and workings, one per line.
+  if (subject === 'accounting') return formatAuthoredModel(rawText, { tables: true });
 
   // Match "Heading Text: " at the start of the string or immediately after a sentence-ending period
   const re = /([A-Z][A-Za-z0-9\s\-–—()\/&~]{1,60}?):\s+/g;

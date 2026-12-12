@@ -3449,6 +3449,62 @@ body.modal-open { overflow: hidden; }
   color: var(--ink-2);
 }
 
+/* ── Accounting tables (account-table.js): ledger accounts, final accounts, budgets ──
+   Set like an answer book: no boxes or stripes, figures in tabular numerals, and rules drawn
+   only under the figures a rule row marks. A wide table scrolls sideways as a whole: pinning the
+   labels would slide them over figures, and a half-hidden 144,000 reads as 44,000. */
+.acct-table {
+  max-width: 100%;
+  contain: inline-size; /* a wide table scrolls here instead of widening the grid or flex parent */
+  margin: 0.55rem 0 0.9rem 12px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  border-radius: var(--r-xs);
+}
+.acct-table:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.acct-table table {
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.acct-table th,
+.acct-table td {
+  padding: 0.28rem 0.7rem;
+  text-align: left;
+  vertical-align: bottom;
+}
+.acct-table th {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.acct-table th:first-child,
+.acct-table th.cr { color: var(--ink); font-weight: 700; }
+.acct-table td:first-child { min-width: 9.5rem; color: var(--ink-2); }
+.acct-table th:first-child,
+.acct-table td:first-child { padding-left: 0; }
+.acct-table .fig {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.acct-table .cr { border-left: 1px solid var(--line); padding-left: 0.9rem; }
+.acct-table td.rule-single { border-bottom: 1px solid var(--ink-2); }
+.acct-table td.rule-double { border-bottom: 3px double var(--ink); }
+.acct-table th.rule-single,
+.acct-table th.rule-double { border-bottom-color: var(--line); }
+.acct-table strong { font-weight: 700; color: var(--ink); }
+
+/* In notes the table sits at the block's reading size */
+.note-block .acct-table { margin-left: 0; }
+#fullNotesScreen .full-notes-body .acct-table { margin: 0.35rem 0 1rem; }
+#fullNotesScreen .full-notes-body .acct-table table { font-size: 0.98rem; }
+
 .applies-to-block {
   margin-top: 12px;
   padding: 10px 14px;
