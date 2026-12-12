@@ -20,7 +20,14 @@
 
   let raw = null;
   let demo = false;
-  let range = localStorage.getItem("bb-stats-range") || "30";
+  let range = localStorage.getItem("bb-stats-range") || "30"; // "7" | "30" | "90" | "0" (all time) | "custom"
+  const DAY_MS = 86400000;
+  let custom = (() => { try { return JSON.parse(localStorage.getItem("bb-stats-custom")); } catch { return null; } })()
+    || { from: localDayOf(Date.now() - 29 * DAY_MS), to: localDayOf(Date.now()) };
+  let cmp = localStorage.getItem("bb-stats-compare") || "prev"; // "none" | "prev" | "year" | "custom"
+  let cmpFrom = localStorage.getItem("bb-stats-compare-from") || localDayOf(Date.now() - 395 * DAY_MS);
+  let rawVersion = 0;
+  function localDayOf(ms) { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
   let subjectColor = () => "var(--other)";
 
   // ── Formatting ──
@@ -43,8 +50,14 @@
     return subject ? `${title(subject)} · ${rest.replace(/-/g, " ")}` : file;
   };
   const screenName = (k) => SCREENS[k] || title(k);
-  const ACTIONS = {};
-  const actionName = (k) => ACTIONS[k] || title(k);
+  const ACTIONS = {
+    "test-start": "Started a test", "retest-start": "Started a retest", "test-finish": "Finished a test",
+    "test-time-up": "Ran out of time in a test", "paper-search": "Searched exam papers", "paper-open-paper": "Opened an exam paper",
+    "paper-open-scheme": "Opened a marking scheme", "js-error": "Script errors", "tap-flip-card": "Flipped a card",
+    "tap-next-card": "Next card", "tap-prev-card": "Previous card", "tap-mark-learned": "Marked a card learned",
+  };
+  const actionName = (k) => ACTIONS[k]
+    || (k.startsWith("screen-") ? `Opened ${screenName(k.slice(7))}` : k.startsWith("tap-") ? `Tapped “${k.slice(4).replace(/-/g, " ")}”` : k.startsWith("form-") ? `Sent ${k.slice(5).replace(/-/g, " ")}` : title(k));
   const seq = (r) => (r <= 0 ? "var(--seq-0)" : `color-mix(in oklab, var(--seq-hi) ${Math.round(r * 100)}%, var(--seq-lo))`);
 
   // ── Auth ──
@@ -101,15 +114,17 @@
     const order = [...totals].sort((a, b) => b[1] - a[1]).map(([k]) => k);
     subjectColor = (k) => (order.indexOf(k) > -1 && order.indexOf(k) < SLOTS.length ? `var(${SLOTS[order.indexOf(k)]})` : "var(--other)");
     live = null;
+    rawVersion++;
     render();
     loadLive().catch(() => {});
   }
 
   // ── Render ──
   function render() {
-    const m = M.compute(raw, Number(range));
+    const { m, m2 } = models();
     const t = m.totals;
     chapterNo = 0;
+    const A = m.actions;
     const L = m.learn, T = m.testStats, P = m.people, H = m.habits, X = m.tools, C = m.community, S = m.support, PP = m.papers, $$ = m.money;
     const prevLabel = m.ranged ? `vs previous ${m.span} days` : "since launch";
     const app = $("app");
@@ -120,10 +135,10 @@
           <h1>Analytics<em>.</em></h1>
         </div>
         <div class="controls">
-          <div class="seg" role="group" aria-label="Date range">${RANGES.map(([v, l]) => `<button data-range="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
+          ${controls()}
           <button class="btn" id="refresh">${demo ? "Sign in" : "Refresh"}</button>
           ${demo ? "" : '<button class="btn" id="signout">Sign out</button>'}
-          <span class="stamp">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</span>
+          <span class="stamp">${periodLabel(m)}${m2 ? ` <span class="vs">vs ${periodLabel(m2)}</span>` : ""}</span>
         </div>
       </header>
       <section class="live reveal" id="live" aria-live="polite"></section>
@@ -132,25 +147,29 @@
           <div class="card hero-card" data-metric="users" role="button" tabindex="0">
             <div class="kicker">Users</div>
             <div class="hero-num">${num(t.users)}</div>
-            <div class="sub">${m.ranged ? `${delta(t.users, t.usersBefore)} +${num(t.users - t.usersBefore)} in the last ${m.span} days` : "accounts, all time"}</div>
+            <div class="sub">${m.ranged ? `${delta(t.users, m2 ? m2.totals.users : t.usersBefore)} +${num(t.users - t.usersBefore)} in the last ${m.span} days` : "accounts, all time"}</div>
             ${lineChart(m.history, [{ key: "users", name: "Accounts", color: "var(--s1)" }], { cols: 6, tip: (p) => `${num(p.users)} accounts` })}
           </div>
           <div class="card hero-card" data-metric="mrr" role="button" tabindex="0">
             <div class="kicker">Revenue · monthly run rate</div>
             <div class="hero-num">${eur(t.mrr)}</div>
-            <div class="sub">${m.ranged ? `${delta(t.mrr, t.mrrBefore)} ` : ""}${eur(t.mrr * 12)} a year · ${num(t.payingNow)} paying · ${num(t.trialing)} on trial</div>
+            <div class="sub">${m.ranged ? `${delta(t.mrr, m2 ? m2.totals.mrr : t.mrrBefore)} ` : ""}${eur(t.mrr * 12)} a year · ${num(t.payingNow)} paying · ${num(t.trialing)} on trial</div>
             ${lineChart(m.history, [{ key: "mrr", name: "Run rate", color: "var(--s2)" }], { cols: 6, fmt: eur, minTop: 50, tip: (p) => `${eur(p.mrr)} a month` })}
           </div>
         </div>
       </section>
       <div class="insights reveal">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
 
+      ${chapter("Everything over time", `<p class="lede">Every number on this page as a chart${m2 ? `, with the ${cmpName()} dashed (${periodLabel(m2)})` : ""}. Click one to open it big.</p>${wall()}`)}
+
+      ${chapter("Chart builder", `<p class="lede">Put any numbers on one chart, or side by side.</p><div id="builder"></div>`)}
+
       ${chapter("Pulse", `
         <div class="kpis">
           ${kpi("Total accounts", num(t.users), null, `${num(t.signups)} new this period`, "users")}
-          ${kpi("New sign-ups", num(t.signups), delta(t.signups, t.prevSignups), prevLabel, "signups")}
-          ${kpi("Active students", num(t.active), delta(t.active, t.prevActive), "studied at least once", "active")}
-          ${kpi("Study time", dur(t.secs), delta(t.secs, t.prevSecs), "active, tab in view", "secs")}
+          ${kpi("New sign-ups", num(t.signups), delta(t.signups, m2 ? m2.totals.signups : t.prevSignups), m2 ? `vs ${cmpName()}` : prevLabel, "signups")}
+          ${kpi("Active students", num(t.active), delta(t.active, m2 ? m2.totals.active : t.prevActive), "studied at least once", "active")}
+          ${kpi("Study time", dur(t.secs), delta(t.secs, m2 ? m2.totals.secs : t.prevSecs), "active, tab in view", "secs")}
           ${kpi("Daily / weekly / monthly", `${num(t.dau)}<small style="font-size:.5em;color:var(--muted)"> / ${num(t.wau)} / ${num(t.mau)}</small>`, null, "active today · 7d · 30d", "actives")}
           ${kpi("Stickiness", pct(t.stickiness), null, "avg daily ÷ monthly actives", "stickiness")}
           ${kpi("Study per active day", dur(t.perUserDay), null, "per student, on days they study", "perUserDay")}
@@ -196,6 +215,21 @@
           ${card("", "When tests happen", "Tests by hour finished, your local time.", columns(T.hours.map((v, h) => ({ label: h % 3 ? "" : String(h), value: v, full: `${h}:00` })), "tests"))}
         </div>
         <p class="footnote">Each student's last 30 tests are kept, so very active students' older tests drop out of these counts.</p>`)}
+
+      ${chapter("Actions", A.since == null ? `<div class="card">${empty("No actions recorded yet. They start once the site update and analytics.sql are both live.")}</div>` : `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Actions", num(A.total), null, `${num(A.doers)} students · ${A.perStudent == null ? "—" : num(A.perStudent)} each`, "actions")}
+          ${kpi("Screens opened", num(A.screens.reduce((a, r) => a + r.value, 0)), null, `${num(A.screens.length)} different screens`, "screenOpens")}
+          ${kpi("Kinds of action", num(A.kinds), null, `recorded since ${date(A.since)}`)}
+          ${kpi("Script errors", num(A.errors), null, `${num(A.errorStudents)} students hit one`, "errors")}
+        </div>
+        <div class="grid">
+          ${card("w8", "Most done", "Every tap, test and search, by how often it happened. The share is of students who used the app.", hbars(A.top.slice(0, 12).map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), note: `${pct(r.students / A.doers)} of students`, color: "var(--s4)" }))))}
+          ${card("w4", "Study funnel", "Students this period who got to each step.", hbars(A.funnel.map((r, i) => ({ label: r.label, value: r.value, text: num(r.value), note: i ? pct(r.value / (A.funnel[0].value || 1)) : "", color: "var(--s1)" })), A.funnel[0].value))}
+          ${card("w6", "Screens opened", "How often each screen was opened.", hbars(A.screens.map((r) => ({ label: screenName(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: "var(--s3)" }))))}
+          ${card("w6", "Actions by subject", "Everything students did, by the subject they were in.", hbars(A.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: subjectColor(r.key) }))))}
+          ${A.top.length > 12 ? card("w12", "Everything else", "The rest of the actions, least common last.", hbars(A.top.slice(12).map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), note: `${num(r.students)} students`, color: "var(--other)" })), A.top[0].value)) : ""}
+        </div>`)}
 
       ${chapter("Where time goes", `
         <div class="grid">
@@ -326,11 +360,6 @@
           ${card("w4", "Marked up, by subject", "Papers with markup in each subject.", hbars(PP.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
         </div>`)}
     `;
-    app.querySelectorAll("[data-range]").forEach((b) => b.addEventListener("click", () => {
-      range = b.dataset.range;
-      localStorage.setItem("bb-stats-range", range);
-      render();
-    }));
     $("signout")?.addEventListener("click", async () => {
       await client.auth.signOut();
       raw = null;
@@ -342,6 +371,7 @@
       load().catch((e) => alert(e.message));
     });
     renderLive();
+    renderBuilder();
   }
 
   // ── Live: who is studying right now (admin_live(), polled while the page is open) ──
@@ -422,6 +452,10 @@
 
   // ── Expanded tiles: the same number, drawn over every day of the range ──
   const ZOOM = {
+    actions: { title: "Actions", desc: "Everything students did each day, and how many did something.", lines: [["actions", "Actions"], ["doers", "Students"]] },
+    actionsEach: { title: "Actions per student", desc: "Average actions per student who used the app that day.", lines: [["perDoer", "Per student"]] },
+    screenOpens: { title: "Screens opened", desc: "Screens opened each day.", lines: [["screenOpens", "Opened"]] },
+    errors: { title: "Script errors", desc: "Script errors students hit each day. A spike after a release means something broke.", lines: [["errors", "Errors"]] },
     users: { title: "Total accounts", desc: "Accounts that existed on each day.", lines: [["users", "Accounts"]] },
     mrr: { title: "Revenue · monthly run rate", desc: "What running plans pay per month, on each day.", lines: [["mrr", "Run rate"]], fmt: eur, minTop: 50 },
     signups: { title: "New sign-ups", desc: "New accounts each day.", lines: [["signups", "Sign-ups"]] },
@@ -483,13 +517,19 @@
 
   function openZoom(key) {
     const z = ZOOM[key];
-    const tile = $("app").querySelector(`[data-metric="${key}"]`);
+    const tile = $("app").querySelector(`[data-metric="${key}"]:not(.mini)`) || $("app").querySelector(`[data-metric="${key}"]`);
     if (!z || !tile) return;
     zoomKey = key;
     profileId = null;
-    const m = M.compute(raw, Number(range));
+    const { m, m2, off } = models();
     const fmt = z.fmt || num;
-    const lines = z.lines.map(([k, name], i) => ({ key: k, name, color: `var(--s${i + 1})` }));
+    const base = z.lines.map(([k, name], i) => ({ key: k, name, color: `var(--s${i + 1})` }));
+    const pts = compared(z, m, m2, off);
+    const lines = m2 ? base.concat(base.map((l) => ({ ...l, key: `${l.key}__c`, name: `${l.name}, ${cmpName()}`, dash: true }))) : base;
+    const tipOf = (p) => {
+      const now = z.tip ? z.tip(p) : base.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n");
+      return m2 ? `${now}\n— ${p.cmpDay == null ? "nothing to compare" : `${date(p.cmpDay)}: ${base.map((l) => fmt(p[`${l.key}__c`])).join(" · ")}`}` : now;
+    };
     const width = Math.min(1100, innerWidth - 24) - 2 - (innerWidth < 640 ? 28 : 56);
     // The header repeats the tile itself, so the big number always matches the dashboard.
     const value = tile.querySelector(".value, .hero-num")?.innerHTML || "";
@@ -499,23 +539,18 @@
         <div><div class="kicker">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</div><h2 id="zoom-title">${z.title}</h2></div>
         <button class="btn" type="button" data-close>Close</button>
       </div>
-      <div class="seg" role="group" aria-label="Date range">${RANGES.map(([v, l]) => `<button type="button" data-zrange="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
+      <div class="controls">${controls()}</div>
       <div class="zoom-num">${value}</div>
       <p class="sub">${sub}</p>
       <p class="desc">${z.desc}</p>
       ${z.snap ? snapNote(m) : ""}
-      ${lineChart(z.snap ? m.snapSeries : z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
+      ${summaryRows(z, pts, base, fmt, m, m2)}
+      ${lineChart(pts, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: tipOf })}`;
     if (!dlg.open) dlg.showModal();
   }
   dlg.addEventListener("click", (e) => {
     if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();
     if (e.target.closest("[data-all]")) { profileAll = true; return openProfile(profileId); }
-    const r = e.target.closest("[data-zrange]");
-    if (!r) return;
-    range = r.dataset.zrange;
-    localStorage.setItem("bb-stats-range", range);
-    render();
-    openZoom(zoomKey);
   });
   $("app").addEventListener("click", (e) => {
     const user = e.target.closest("[data-user]");
@@ -537,6 +572,96 @@
     $("find-err").textContent = hit ? "" : q ? `No student called “${$("find-name").value.trim()}”.` : "";
     if (hit && q) openProfile(hit[0]);
   });
+
+  // ── Periods: any range, compared with any other ──
+  let cache = { key: null };
+  function period() {
+    if (range !== "custom") return { days: Number(range), end: Date.now() };
+    const a = M.dayNum(custom.from), b = M.dayNum(custom.to);
+    const lo = Math.min(a, b), hi = Math.max(a, b);
+    const [y, mo, d] = M.dayLabel(hi).split("-").map(Number);
+    return { days: hi - lo + 1, end: Math.min(Date.now(), new Date(y, mo - 1, d, 23, 59).getTime()) };
+  }
+  // How many days back the comparison period ends, or null for none.
+  function offsetFor(p) {
+    if (!p.days || cmp === "none") return null;
+    if (cmp === "prev") return p.days;
+    if (cmp === "year") return 364; // 52 weeks, so weekdays line up
+    const endDay = M.dayNum(localDayOf(p.end));
+    const off = endDay - (M.dayNum(cmpFrom) + p.days - 1);
+    return off > 0 ? off : null;
+  }
+  function models() {
+    const key = JSON.stringify([rawVersion, range, custom, cmp, cmpFrom, localDayOf(Date.now())]);
+    if (cache.key !== key) {
+      const p = period();
+      const off = offsetFor(p);
+      cache = { key, off, m: M.compute(raw, p.days, p.end), m2: off ? M.compute(raw, p.days, p.end - off * DAY_MS) : null };
+    }
+    return cache;
+  }
+  const periodLabel = (m) => (m.ranged ? `${date(m.from)} – ${date(m.today, { day: "numeric", month: "short", year: "numeric" })}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`);
+  const cmpName = () => ({ prev: "previous period", year: "a year before", custom: "compared period" })[cmp] || "";
+  const CMPS = [["none", "Nothing"], ["prev", "Previous period"], ["year", "Same time last year"], ["custom", "A period starting…"]];
+  function controls() {
+    return `<div class="seg" role="group" aria-label="Date range">${RANGES.concat([["custom", "Custom"]]).map(([v, l]) => `<button type="button" data-range="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
+      ${range === "custom" ? `<span class="dates"><input type="date" data-custom="from" value="${custom.from}" aria-label="From"> – <input type="date" data-custom="to" value="${custom.to}" aria-label="To"></span>` : ""}
+      <label class="cmp">Compare with <select data-cmp ${range === "0" ? "disabled" : ""}>${CMPS.map(([v, l]) => `<option value="${v}"${v === cmp ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+      ${cmp === "custom" && range !== "0" ? `<input type="date" data-cmp-from value="${cmpFrom}" aria-label="Compared period starts">` : ""}`;
+  }
+  function rerender() {
+    render();
+    if (dlg.open) (profileId ? openProfile(profileId) : openZoom(zoomKey));
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest?.("[data-range]");
+    if (!b || !raw) return;
+    range = b.dataset.range;
+    localStorage.setItem("bb-stats-range", range);
+    rerender();
+  });
+  document.addEventListener("change", (e) => {
+    const el = e.target;
+    if (!raw) return;
+    if (el.dataset.custom && el.value) { custom = { ...custom, [el.dataset.custom]: el.value }; localStorage.setItem("bb-stats-custom", JSON.stringify(custom)); }
+    else if (el.matches("[data-cmp]")) { cmp = el.value; localStorage.setItem("bb-stats-compare", cmp); }
+    else if (el.matches("[data-cmp-from]") && el.value) { cmpFrom = el.value; localStorage.setItem("bb-stats-compare-from", cmpFrom); }
+    else return;
+    rerender();
+  });
+
+  // A tile's daily points, with the compared period's values alongside as "<key>__c".
+  const seriesOf = (z, m) => (z.snap ? m.snapSeries : z.pts ? z.pts(m) : m.history);
+  function compared(z, m, m2, off) {
+    const pts = seriesOf(z, m);
+    if (!m2) return pts;
+    const pts2 = seriesOf(z, m2);
+    const byDay = new Map(pts2.map((p) => [p.day, p]));
+    return pts.map((p, i) => {
+      const q = byDay.get(p.day - off) || (z.week ? pts2[pts2.length - (pts.length - i)] : null);
+      const o = { ...p, cmpDay: q ? q.day : null };
+      z.lines.forEach(([k]) => { o[`${k}__c`] = q ? q[k] ?? null : null; });
+      return o;
+    });
+  }
+  // Running totals and levels are read at the end of the period; rates are averaged; counts add up.
+  const LAST = new Set(["users", "mrr", "paying", "wau", "mau", "arpu"]);
+  const MEAN = new Set(["stickiness", "perUserDay", "visitMedian", "visitMean", "screens", "testScore", "perDoer", "rate", "treeScore"]);
+  const aggOf = (z, key) => z.agg || (z.snap || LAST.has(key) ? "last" : MEAN.has(key) || (z.fmt && z.fmt !== num && z.fmt !== dur) ? "mean" : "sum");
+  function aggregate(pts, key, how) {
+    const v = pts.map((p) => p[key]).filter((x) => x != null);
+    if (!v.length) return null;
+    return how === "last" ? v[v.length - 1] : how === "mean" ? v.reduce((a, b) => a + b, 0) / v.length : v.reduce((a, b) => a + b, 0);
+  }
+  const AGG_WORD = { sum: "in total", mean: "on average", last: "at the end" };
+  function summaryRows(z, pts, base, fmt, m, m2) {
+    if (!m2) return "";
+    return `<div class="cmpsum">${base.map((l) => {
+      const how = aggOf(z, l.key);
+      const now = aggregate(pts, l.key, how), then = aggregate(pts, `${l.key}__c`, how);
+      return `<div><span class="muted">${esc(l.name)} ${AGG_WORD[how]}</span><b>${now == null ? "—" : fmt(now)}</b>${now != null && then != null ? delta(now, then) : ""}<span class="muted">vs ${then == null ? "—" : fmt(then)} ${periodLabel(m2)}</span></div>`;
+    }).join("")}</div>`;
+  }
 
   // ── One student's profile ──
   let profileId = null;
@@ -624,7 +749,17 @@
   const chapter = (name, body) => `<section class="chapter reveal"><h2><span>${String(++chapterNo).padStart(2, "0")}</span>${name}</h2>${body}</section>`;
   const card = (w, h, desc, body) => `<div class="card ${w}"><h3>${h}</h3><p class="desc">${desc}</p>${body}</div>`;
   // A tile with a key is a button that opens its chart over time (ZOOM).
+  // A tile with a chart also gets its change against the compared period, worked out from that chart.
+  function autoDelta(key) {
+    const z = ZOOM[key];
+    if (!z || !cache.m2) return "";
+    const pts = compared(z, cache.m, cache.m2, cache.off);
+    const k = z.lines[0][0], how = aggOf(z, k);
+    const now = aggregate(pts, k, how), then = aggregate(pts, `${k}__c`, how);
+    return now == null || then == null ? "" : delta(now, then);
+  }
   const kpi = (label, value, d, sub, key) => {
+    if (!d && key) d = autoDelta(key);
     const tag = key ? "button" : "div";
     return `<${tag} class="kpi"${key ? ` data-metric="${key}" type="button"` : ""}><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${d ? `${d} ` : ""}${sub}</div></${tag}>`;
   };
@@ -654,8 +789,9 @@
   }
 
   // series: [{ key, name, color }]; one series gets no legend (the card title names it).
-  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip, w, h = 240, week = false }) {
-    if (!pts.length) return empty();
+  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip, w, h = 240, week = false, bare = false }) {
+    if (!pts.length) return bare ? '<div class="mini-empty">No data yet</div>' : empty();
+    if (bare) return sparkline(pts, series, w, h, minTop);
     const vw = $("app").clientWidth || 1200;
     // Match the card's real width so text isn't scaled: full width on small screens, `cols` of 12 otherwise.
     const L = fmt === num ? 34 : 50;
@@ -678,15 +814,119 @@
     const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${week ? "Week of " : ""}${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
     const last = pts.length - 1;
     const first = series[0];
-    const legend = series.length > 1 ? `<div class="legend">${series.map((s) => `<span><i class="ln" style="background:${s.color}"></i>${s.name}</span>`).join("")}</div>` : "";
+    const legend = series.length > 1 ? `<div class="legend">${series.map((s) => `<span><i class="ln${s.dash ? " dash" : ""}" style="${s.dash ? `border-color:${s.color}` : `background:${s.color}`}"></i>${s.name}</span>`).join("")}</div>` : "";
     return `${legend}
       <svg class="line" viewBox="0 0 ${W} ${H}">
         ${grid}${xl}
         ${gapless(first.key) ? `<path d="${path(first.key)}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="${first.color}" opacity=".1"/>` : ""}
-        ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`).join("")}
-        ${series.filter((s) => pts[last][s.key] != null).map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
+        ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="${s.dash ? 1.6 : 2}"${s.dash ? ' stroke-dasharray="5 4" opacity=".75"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`).join("")}
+        ${series.filter((s) => !s.dash && pts[last][s.key] != null).map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
       </svg>`;
   }
+
+  // Just the lines: for the wall of small charts, where there's no room for axes.
+  function sparkline(pts, series, W, H, minTop) {
+    const vals = pts.flatMap((p) => series.map((s) => p[s.key])).filter((v) => v != null);
+    const top = Math.max(minTop > 1 ? 0 : minTop, ...vals) || 1;
+    const x = (i) => (pts.length === 1 ? W / 2 : (i * W) / (pts.length - 1));
+    const y = (v) => 3 + (H - 6) * (1 - v / top);
+    const path = (key) => pts.map((p, i) => (p[key] == null ? "" : `${i && pts[i - 1][key] != null ? "L" : "M"}${x(i).toFixed(1)},${y(p[key]).toFixed(1)}`)).join("");
+    return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+      ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="${s.dash ? 1.2 : 1.8}"${s.dash ? ' stroke-dasharray="3 3" opacity=".7"' : ""} vector-effect="non-scaling-stroke"/>`).join("")}</svg>`;
+  }
+
+  // ── The wall: every metric with a chart, small, grouped like the page ──
+  const WALL = [
+    ["Growth", ["users", "signups", "active", "actives", "stickiness", "secs", "perUserDay", "activation"]],
+    ["Visits", ["visits", "visitMedian", "visitMean", "screens"]],
+    ["Actions", ["actions", "actionsEach", "screenOpens", "errors"]],
+    ["Learning", ["ticked", "topicsDone", "mastered", "notes", "own"]],
+    ["Tests", ["tests", "testScore", "passRate", "cardAccuracy", "examRate", "timeUsed"]],
+    ["Habits", ["streaks", "weekStreaks", "avgStreak", "bestStreak"]],
+    ["Who they are", ["onboarded", "confirmed", "hiders"]],
+    ["Study tools", ["crunchers", "cutAvg", "englishPicks", "quotes"]],
+    ["Community", ["treehouse", "treeScore", "points", "publicRate", "dressed", "friendships", "requests"]],
+    ["Money", ["mrr", "paying", "arpu", "pastDue", "cancelled"]],
+    ["Feedback and papers", ["feedback", "feedbackOpen", "inked"]],
+  ];
+  function mini(key) {
+    const z = ZOOM[key];
+    if (!z) return "";
+    const { m, m2, off } = cache;
+    const fmt = z.fmt || num;
+    const pts = compared(z, m, m2, off);
+    const k = z.lines[0][0], how = aggOf(z, k);
+    const now = aggregate(pts, k, how), then = m2 ? aggregate(pts, `${k}__c`, how) : null;
+    const lines = [{ key: k, color: "var(--s1)" }].concat(m2 ? [{ key: `${k}__c`, color: "var(--muted)", dash: true }] : []);
+    return `<button type="button" class="mini" data-metric="${key}">
+      <span class="label">${esc(z.title)}</span>
+      <span class="value">${now == null ? "—" : fmt(now)}</span>
+      <span class="sub">${AGG_WORD[how]}${now != null && then != null ? ` ${delta(now, then)}` : ""}</span>
+      ${lineChart(pts, lines, { bare: true, w: 240, h: 54, minTop: z.minTop ?? 1 })}
+    </button>`;
+  }
+  const wall = () => WALL.map(([name, keys]) => `<h3 class="wall-h">${name}</h3><div class="wall">${keys.map(mini).join("")}</div>`).join("");
+
+  // ── Chart builder ──
+  let builder = (() => { try { return JSON.parse(localStorage.getItem("bb-stats-builder")); } catch { return null; } })()
+    || { picks: ["active|dau", "tests|tests", "secs|secs"], mode: "one" };
+  const PICKABLE = () => Object.entries(ZOOM).filter(([, z]) => !z.week)
+    .flatMap(([k, z]) => z.lines.map(([line, name]) => [`${k}|${line}`, z.lines.length > 1 ? `${z.title} · ${name}` : z.title]));
+  function renderBuilder() {
+    const box = $("builder");
+    if (!box) return;
+    const { m, m2, off } = cache;
+    const options = PICKABLE();
+    const picks = builder.picks.filter((p) => p && ZOOM[p.split("|")[0]]);
+    const selects = [0, 1, 2, 3].map((i) => `<select data-pick="${i}" aria-label="Number ${i + 1}"><option value="">${i ? "Add a number…" : "Pick a number…"}</option>${options.map(([v, l]) => `<option value="${v}"${builder.picks[i] === v ? " selected" : ""}>${esc(l)}</option>`).join("")}</select>`).join("");
+    const modes = `<div class="seg" role="group" aria-label="Layout">${[["one", "One chart"], ["each", "Side by side"]].map(([v, l]) => `<button type="button" data-bmode="${v}" aria-pressed="${builder.mode === v}">${l}</button>`).join("")}</div>`;
+    let body = "";
+    if (!picks.length) body = empty("Pick a number above.");
+    else if (builder.mode === "each") {
+      body = `<div class="grid">${picks.map((p, i) => {
+        const [zk, line] = p.split("|"), z = ZOOM[zk], fmt = z.fmt || num;
+        const pts = compared(z, m, m2, off);
+        const name = z.lines.find(([k]) => k === line)[1];
+        const lines = [{ key: line, name, color: `var(--s${i + 1})` }].concat(m2 ? [{ key: `${line}__c`, name: `${name}, ${cmpName()}`, color: `var(--s${i + 1})`, dash: true }] : []);
+        return `<div class="card w6"><h3>${esc(options.find(([v]) => v === p)[1])}</h3>${summaryRows({ ...z, lines: [[line, name]] }, pts, [{ key: line, name }], fmt, m, m2)}${lineChart(pts, lines, { cols: 6, h: 200, fmt, minTop: z.minTop ?? 4, tip: (q) => `${fmt(q[line])}${m2 ? `\n— ${q.cmpDay == null ? "nothing" : `${date(q.cmpDay)}: ${fmt(q[`${line}__c`])}`}` : ""}` })}</div>`;
+      }).join("")}</div>`;
+    } else {
+      // One chart: shared units plot as they are; mixed units are indexed so each line starts at 100.
+      const fmts = picks.map((p) => ZOOM[p.split("|")[0]].fmt || num);
+      const same = fmts.every((f) => f === fmts[0]);
+      const days = new Map();
+      for (let d = m.from; d <= m.today; d++) days.set(d, { day: d });
+      const series = [];
+      picks.forEach((p, i) => {
+        const [zk, line] = p.split("|"), z = ZOOM[zk];
+        const pts = compared(z, m, m2, off);
+        const base = same ? 1 : pts.map((q) => q[line]).find((v) => v) || null;
+        const scale = (v) => (v == null || base == null ? null : same ? v : (v / base) * 100);
+        pts.forEach((q) => { const o = days.get(q.day); if (o) { o[`v${i}`] = scale(q[line]); o[`v${i}__c`] = m2 ? scale(q[`${line}__c`]) : null; o[`r${i}`] = q[line]; o[`r${i}__c`] = q[`${line}__c`]; } });
+        const label = options.find(([v]) => v === p)[1];
+        series.push({ key: `v${i}`, name: label, color: `var(--s${i + 1})` });
+        if (m2) series.push({ key: `v${i}__c`, name: `${label}, ${cmpName()}`, color: `var(--s${i + 1})`, dash: true });
+      });
+      const pts = [...days.values()];
+      body = `<p class="desc">${same ? "Same units, so plotted as they are." : "Different units, so each line is indexed: its first day is 100."}${m2 ? " Dashed lines are the compared period." : ""}</p>
+        ${lineChart(pts, series, { cols: 12, h: 340, fmt: same ? fmts[0] : (v) => Math.round(v), minTop: same ? 4 : 120, tip: (q) => picks.map((p, i) => `${options.find(([v]) => v === p)[1]}: ${fmts[i](q[`r${i}`])}${m2 ? ` (then ${fmts[i](q[`r${i}__c`])})` : ""}`).join("\n") })}`;
+    }
+    box.innerHTML = `<div class="card w12 builder"><div class="builder-controls">${selects}${modes}</div>${body}</div>`;
+  }
+  document.addEventListener("change", (e) => {
+    const i = e.target.dataset?.pick;
+    if (i == null) return;
+    builder.picks[Number(i)] = e.target.value;
+    localStorage.setItem("bb-stats-builder", JSON.stringify(builder));
+    renderBuilder();
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest?.("[data-bmode]");
+    if (!b) return;
+    builder.mode = b.dataset.bmode;
+    localStorage.setItem("bb-stats-builder", JSON.stringify(builder));
+    renderBuilder();
+  });
 
   function niceStep(max) {
     const raw = max / 4;
@@ -826,7 +1066,8 @@
     const now = Date.now();
     const subjects = ["biology", "maths", "chemistry", "english", "geography", "business", "physics", "history", "economics", "pe"];
     const screens = ["learn", "test-session", "exam", "notes", "crunch", "papers", "progress", "subject-home"];
-    const users = [], usage = new Map(), sessions = [], plans = [];
+    const users = [], usage = new Map(), sessions = [], plans = [], events = new Map();
+    const act = (id, day, event, subject, n = 1) => { const k = `${id}|${day}|${event}|${subject}`; events.set(k, (events.get(k) || 0) + n); };
     // The same shapes admin_analytics() returns (supabase/analytics.sql), so the demo checks the layout.
     const study = [], tests = [], treehouse = [], players = [], friends = [], feedback = [], ink = [];
     const iso = (ms) => new Date(ms).toISOString();
@@ -871,6 +1112,15 @@
           used.forEach((s) => {
             const k = `${id}|${day}|${subject}|${s}`;
             usage.set(k, (usage.get(k) || 0) + Math.round(secs / used.length));
+            // Only the last ~10 weeks have actions, as if the counter shipped then
+            if (now - start.getTime() > 70 * 86400000) return;
+            act(id, day, `screen-${s}`, subject, 1 + Math.floor(rnd() * 2));
+            if (s === "learn") { const n = Math.round(secs / 20); act(id, day, "tap-flip-card", subject, n); act(id, day, "tap-next-card", subject, Math.round(n * 0.9)); if (rnd() < 0.6) act(id, day, "tap-mark-learned", subject, Math.ceil(n / 5)); }
+            if (s === "test-session") { act(id, day, "test-start", subject); if (rnd() < 0.8) act(id, day, rnd() < 0.85 ? "test-finish" : "test-time-up", subject); }
+            if (s === "paper-viewer") { act(id, day, "paper-open-paper", subject); if (rnd() < 0.4) act(id, day, "paper-open-scheme", subject); if (rnd() < 0.5) act(id, day, "paper-search", subject, 1 + Math.floor(rnd() * 3)); }
+            if (s === "notes") act(id, day, "tap-full-notes-next", subject, Math.ceil(secs / 90));
+            if (rnd() < 0.15) act(id, day, pick(["tap-tab-test", "tap-tab-learn", "tap-open-feedback", "tap-open-leaderboard", "tap-open-bear", "tap-minutes-20", "tap-minutes-45", "tap-lb-board-friends", "tap-tool-pen", "tap-open-themes"]), "general");
+            if (rnd() < 0.01) act(id, day, "js-error", "general");
           });
         }
       }
@@ -957,6 +1207,7 @@
     return {
       users, sessions, plans, study, tests, treehouse, players, friends, feedback, ink, snapshots,
       usage: [...usage].map(([k, v]) => [...k.split("|"), v]),
+      events: [...events].map(([k, v]) => [...k.split("|"), v]),
     };
   }
 })();

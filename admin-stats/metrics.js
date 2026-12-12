@@ -314,8 +314,8 @@
     const perDay = new Map(); // day -> counts for the expanded charts
     const bump = (d, key, by = 1) => {
       if (d == null || !inRange(d)) return;
-      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, passed: 0, right: 0, cards: 0, marks: 0, total: 0, ratios: [], treehouse: 0, treeScore: 0, friendRequests: 0, feedback: 0 }).get(d);
-      if (Array.isArray(o[key])) o[key].push(by); else o[key] += by;
+      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, passed: 0, right: 0, cards: 0, marks: 0, total: 0, ratios: [], treehouse: 0, treeScore: 0, friendRequests: 0, feedback: 0, actions: 0, errors: 0, screenOpens: 0, doers: new Set() }).get(d);
+      if (Array.isArray(o[key])) o[key].push(by); else if (o[key] instanceof Set) o[key].add(by); else o[key] += by;
     };
 
     // ── Topic -> subject (admin-stats/outcomes.js) ──
@@ -531,6 +531,42 @@
       bySubject: count(ink.map((i) => /exam-papers\/([^/]+)\//.exec(i.file)?.[1] || "other")),
     };
 
+    // ── Actions the site counts (usage_events): screens opened, taps, tests, searches, errors ──
+    const evAll = (raw.events || []).filter((r) => known(r[0])).map((r) => ({ id: r[0], day: dayNum(r[1]), event: String(r[2]), subject: r[3], n: num(r[4]) || 0 }));
+    const ev = evAll.filter((e) => inRange(e.day));
+    ev.forEach((e) => {
+      bump(e.day, "actions", e.n); bump(e.day, "doers", e.id);
+      if (e.event === "js-error") bump(e.day, "errors", e.n);
+      if (e.event.startsWith("screen-")) bump(e.day, "screenOpens", e.n);
+    });
+    const sumBy = (list, key) => {
+      const m = new Map(), who = new Map();
+      list.forEach((e) => { inc(m, key(e), e.n); (who.get(key(e)) || who.set(key(e), new Set()).get(key(e))).add(e.id); });
+      return [...m].map(([k, value]) => ({ key: k, value, students: who.get(k).size })).sort((a, b) => b.value - a.value);
+    };
+    const doers = new Set(ev.map((e) => e.id));
+    const did = (test) => new Set(ev.filter((e) => test(e.event)).map((e) => e.id)).size;
+    const isTap = (k) => !k.startsWith("screen-") && k !== "js-error";
+    const actions = {
+      total: ev.reduce((a, e) => a + e.n, 0),
+      doers: doers.size,
+      perStudent: pct(ev.reduce((a, e) => a + e.n, 0), doers.size),
+      top: sumBy(ev.filter((e) => isTap(e.event)), (e) => e.event),
+      screens: sumBy(ev.filter((e) => e.event.startsWith("screen-")), (e) => e.event.slice(7)),
+      bySubject: sumBy(ev.filter((e) => e.subject !== "general"), (e) => e.subject),
+      errors: ev.filter((e) => e.event === "js-error").reduce((a, e) => a + e.n, 0),
+      errorStudents: did((k) => k === "js-error"),
+      kinds: new Set(evAll.map((e) => e.event)).size,
+      since: evAll.length ? Math.min(...evAll.map((e) => e.day)) : null,
+      funnel: [
+        ["Used the app", doers.size],
+        ["Opened flashcards", did((k) => k === "screen-learn")],
+        ["Worked through cards", did((k) => /^tap-(flip-card|next-card|mark-learned)$/.test(k))],
+        ["Started a test", did((k) => k === "test-start" || k === "retest-start")],
+        ["Finished a test", did((k) => k === "test-finish" || k === "test-time-up")],
+      ].map(([label, value]) => ({ label, value })),
+    };
+
     // ── Money beyond the run rate ──
     const plans = raw.plans || [];
     const soon = nowMs + 30 * 86400000;
@@ -572,9 +608,11 @@
           timeUsed: o?.ratios.length ? median(o.ratios) : null,
           treehouse: o?.treehouse || 0, treeScore: o?.treehouse ? o.treeScore / o.treehouse : null,
           friendRequests: o?.friendRequests || 0, feedback: o?.feedback || 0,
+          actions: o?.actions || 0, errors: o?.errors || 0, screenOpens: o?.screenOpens || 0,
+          doers: o?.doers.size || 0, perDoer: o?.doers.size ? o.actions / o.doers.size : null,
         };
       },
-      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots, snapSeries },
+      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots, snapSeries, actions },
     };
   }
 

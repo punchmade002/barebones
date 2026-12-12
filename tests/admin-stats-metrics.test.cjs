@@ -180,3 +180,20 @@ test("a student's profile gathers their time, learning, tests and a timeline", (
   assert.ok(p.timeline.some((e) => e.kind === "friend" && /cat/.test(e.text)));
   assert.equal(profile(full, "nobody", NOW, outcomes), null);
 });
+
+test("actions: totals, top actions, screens, errors and the study funnel", () => {
+  const events = [
+    ["a", ago(1), "screen-learn", "biology", 3], ["a", ago(1), "tap-flip-card", "biology", 40],
+    ["a", ago(1), "test-start", "biology", 2], ["a", ago(1), "test-finish", "biology", 1],
+    ["b", ago(2), "screen-learn", "maths", 1], ["b", ago(2), "js-error", "general", 2],
+    ["c", ago(60), "tap-flip-card", "biology", 99], // outside the 30 days
+  ];
+  const m = compute({ ...full, events }, 30, NOW, outcomes);
+  assert.deepEqual([m.actions.total, m.actions.doers, m.actions.errors, m.actions.errorStudents], [49, 2, 2, 1]);
+  assert.deepEqual(m.actions.top[0], { key: "tap-flip-card", value: 40, students: 1 });
+  assert.deepEqual(m.actions.screens, [{ key: "learn", value: 4, students: 2 }]);
+  assert.deepEqual(m.actions.funnel.map((f) => f.value), [2, 2, 1, 1, 1]);
+  const on = (n) => m.history.find((g) => g.day === m.today - n);
+  assert.deepEqual([on(1).actions, on(1).doers, on(2).errors, on(2).screenOpens], [46, 1, 2, 1]);
+  assert.equal(compute(full, 30, NOW, outcomes).actions.since, null); // before the counter: nothing
+});

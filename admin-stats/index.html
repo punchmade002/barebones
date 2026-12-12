@@ -36,6 +36,27 @@
     h1 { font: 800 clamp(2.4rem, 5.5vw, 4.4rem)/.98 var(--display); letter-spacing: -.02em; text-transform: uppercase; margin: 6px 0 0; }
     h1 em { color: var(--accent); font-style: normal; }
     .controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .controls input[type="date"], .controls select { font: 500 .82rem var(--sans); padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); }
+    .controls .dates { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+    .controls .cmp { display: inline-flex; align-items: center; gap: 6px; font-size: .82rem; color: var(--muted); }
+    .stamp .vs { color: var(--muted); }
+    #zoom-body .controls { margin-bottom: 4px; }
+    .lede { margin: -4px 0 14px; color: var(--muted); font-size: .9rem; }
+    .wall-h { font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+    .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+    .mini { display: grid; gap: 2px; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 10px; cursor: pointer; min-width: 0; }
+    .mini:hover, .mini:focus-visible { border-color: var(--ink-2); }
+    .mini .label { font-size: .78rem; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mini .value { font: 800 1.35rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
+    .mini .sub { font-size: .72rem; color: var(--muted); }
+    svg.spark { width: 100%; height: 54px; display: block; margin-top: 6px; }
+    .mini-empty { height: 54px; display: grid; place-items: center; font-size: .72rem; color: var(--muted); }
+    .builder-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+    .builder-controls select { font: 500 .85rem var(--sans); padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); max-width: 260px; }
+    .cmpsum { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 0 0 14px; }
+    .cmpsum div { display: grid; gap: 2px; }
+    .cmpsum b { font: 800 1.5rem/1.1 var(--display); font-variant-numeric: tabular-nums; margin-right: 8px; display: inline; }
+    .cmpsum .muted { font-size: .78rem; color: var(--muted); }
     .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--panel); }
     .seg button, .btn { font: 600 .85rem var(--sans); border: 0; background: none; color: var(--ink-2); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
     .seg button[aria-pressed="true"] { background: var(--ink); color: var(--panel); }
@@ -77,6 +98,7 @@
     .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8rem; color: var(--ink-2); margin-bottom: 10px; }
     .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
     .legend i.ln { height: 3px; width: 14px; border-radius: 2px; vertical-align: 3px; }
+    .legend i.ln.dash { height: 0; border-top: 2px dashed; border-radius: 0; background: none; }
 
     /* line chart */
     svg.line { width: 100%; height: auto; display: block; overflow: visible; }
