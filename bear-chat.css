@@ -623,12 +623,12 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .ls-beat { color: var(--ink); font-size: 1.04rem; line-height: 1.6; transition: opacity 0.4s var(--ease, ease); }
 .ls-beat p { margin: 0; }
 .ls-beat p + p { margin-top: 0.6rem; }
-.ls-beat.is-read { opacity: 0.55; } /* what's been read steps back; the newest paragraph is the one to look at */
+.ls-beat.is-read { opacity: 0.7; } /* what's been read steps back; the newest paragraph is the one to look at */
 .ls-pic .bear-extra { margin: 0; }
 .ls-task { position: relative; margin-top: 0.4rem; padding: 1.5rem 1.1rem 1.1rem; border: 2px solid var(--accent-edge, var(--accent)); border-radius: 18px; background: var(--accent-xlight); box-shadow: 0 4px 0 var(--accent-edge, var(--accent)); }
-.ls-your { position: absolute; top: -0.75rem; left: 1rem; margin: 0; padding: 0.2rem 0.7rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.ls-your { position: absolute; top: -0.75rem; left: 1rem; margin: 0; padding: 0.2rem 0.7rem; border-radius: 999px; background: color-mix(in srgb, var(--accent) 80%, #000); color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 .ls-task .bear-extra { margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
-.ls-task .bear-extra-title, .ls-q { margin: 0 0 0.85rem; color: var(--ink); font-size: 1.08rem; font-weight: 650; line-height: 1.45; }
+.ls-task .bear-extra-title, .ls-q { white-space: pre-line; margin: 0 0 0.85rem; color: var(--ink); font-size: 1.08rem; font-weight: 650; line-height: 1.45; }
 .ls-answer { width: 100%; box-sizing: border-box; min-height: 5.5rem; padding: 0.75rem 0.85rem; border: 1.5px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; }
 .ls-answer:focus { outline: none; border-color: var(--accent); }
 .ls-check { margin-top: 0.7rem; width: 100%; min-height: 2.9rem; border: 0; border-radius: 12px; background: var(--ink); color: var(--panel); font: inherit; font-weight: 700; cursor: pointer; }
@@ -646,7 +646,7 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .ls .bear-msg { max-width: 100%; }
 .ls .bear-msg.from-student { align-self: flex-end; max-width: 85%; }
 .ls-foot { position: sticky; bottom: 0; z-index: 2; display: grid; gap: 0.35rem; margin-top: auto; padding: 1.1rem 0 calc(0.9rem + env(safe-area-inset-bottom)); background: linear-gradient(to bottom, transparent, var(--panel) 1.1rem); }
-.ls-go { width: 100%; min-height: 3.2rem; border: 0; border-radius: 14px; background: var(--accent); color: #fff; font: inherit; font-size: 1.02rem; font-weight: 700; letter-spacing: 0.01em; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 65%, #000); cursor: pointer; transition: transform 0.08s, box-shadow 0.08s; }
+.ls-go { width: 100%; min-height: 3.2rem; border: 0; border-radius: 14px; background: color-mix(in srgb, var(--accent) 80%, #000); color: #fff; font: inherit; font-size: 1.02rem; font-weight: 700; letter-spacing: 0.01em; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 65%, #000); cursor: pointer; transition: transform 0.08s, box-shadow 0.08s; }
 .ls-go:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 65%, #000); }
 .ls-go:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
 .ls-ask { justify-self: center; padding: 0.35rem 0.6rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
@@ -662,6 +662,7 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 @media (prefers-reduced-motion: reduce) {
   .ls-in, .ls-head.ls-in .ls-title, .ls-task.ls-in, .ls-go.ls-in { animation: none; }
 }
-.ls-beat, .ls-task, .ls-feedback, .ls-foot ~ * { scroll-margin-bottom: 7rem; } /* clear of the sticky Continue bar when scrolled to */
+.ls-beat, .ls-task, .ls-feedback, .ls-answer, .ls-check { scroll-margin-bottom: calc(7.75rem + env(safe-area-inset-bottom)); } /* clear of the sticky Continue bar when scrolled to */
 .ls-head { scroll-margin-top: 1rem; }
 .ls:has(.bl-mile) .ls-head .ls-bear { display: none; } /* the milestone card has its own Bear */
+.ls-check:disabled { opacity: 0.5; cursor: default; }

@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=35"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=36"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -124,8 +124,9 @@
     history.replaceState(history.state, "", url.pathname + url.search + url.hash);
     if (LESSONS[id]?.subject !== subject) return;
     open();
-    if (lesson?.id !== id) lessonStart(id);
-    else setFull(true); // carrying on: the lesson's full-screen view, as when it started
+    if (lesson?.id === id) return setFull(true); // carrying on: the lesson's full-screen view, as when it started
+    if ((items.length || guide || lesson) && !confirm(lesson ? "Stop your current lesson and start this one?" : "Start the lesson? Your chat with Bear will be cleared.")) return;
+    lessonStart(id);
   }
 
   function unmount() {
@@ -189,7 +190,7 @@
     document.body.appendChild(panel);
     els = {
       slot: panel.querySelector(".bear-guide-slot"),
-      log: panel.querySelector(".bear-log"),
+      log: Object.assign(panel.querySelector(".bear-log"), { tabIndex: -1 }), // focus's fallback on the stage
       form: panel.querySelector(".bear-bar"),
       input: panel.querySelector(".bear-input"),
       send: panel.querySelector(".bear-send"),
@@ -200,11 +201,11 @@
       if (act === "close") close();
       if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
-      if (act === "fresh") { gen++; items = []; queued = []; lesson = null; saveLesson(); save(); render(); els.input.focus(); } // nothing old sent into it
+      if (act === "fresh") { gen++; items = []; queued = []; lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
       if (act === "lesson-beat") lessonBeat();
       if (act === "lesson-check") lessonCheck();
-      if (act === "lesson-ask") { panel.classList.toggle("bl-asking"); render(); if (panel.classList.contains("bl-asking")) els.input.focus(); }
+      if (act === "lesson-ask") { panel.classList.toggle("bl-asking"); render(); (panel.classList.contains("bl-asking") ? els.input : els.log.querySelector(".ls-ask"))?.focus(); }
       if (act === "lesson-stop" && confirm("Stop the lesson? You can start it again from a new chat.")) lessonEnd(false);
       const begin = e.target.closest("[data-lesson-start]");
       if (begin) lessonStart(begin.dataset.lessonStart);
@@ -212,7 +213,7 @@
       if (pick) lessonPick(...pick.dataset.choice.split(".").map(Number));
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
       if (act === "retry" && lessonFailed) { const id = lessonFailed; lessonFailed = ""; lessonStart(id); } // the lesson files, not a chat turn
-      else if (act === "retry") { request(); els.input.focus(); }
+      else if (act === "retry") { request(); focusIn(); }
       const qmark = e.target.closest("[data-qmark]");
       if (qmark) sendAnswers(...qmark.dataset.qmark.split(".").map(Number));
       const starter = e.target.closest("[data-starter]");
@@ -307,12 +308,19 @@
     scrollDown();
   }
 
+  // The chat bar is hidden while a lesson is on the stage, so focus goes to the stage's own control instead.
+  function focusIn() {
+    if (!panel) return;
+    const staged = panel.classList.contains("bl-staged") && !panel.classList.contains("bl-asking");
+    (staged ? els.log.querySelector(".ls-answer, .bear-q-box:not([readonly]), .ls-go, .bl-option:not([disabled]), .ls-ask") || els.log : els.input).focus({ preventScroll: true });
+  }
+
   function open() {
     if (!panel) build();
     panel.hidden = false;
     launcher.hidden = true;
     renderGuide();
-    requestAnimationFrame(() => { panel.classList.add("is-open"); scrollDown(); els.input.focus(); });
+    requestAnimationFrame(() => { panel.classList.add("is-open"); scrollDown(); focusIn(); });
   }
 
   function close() {
@@ -726,7 +734,9 @@
     if (!LESSONS[id] || busy) return;
     try { await lessonAssets(id); } catch { lessonFailed = id; return render(false, "The lesson couldn't load."); }
     lessonFailed = "";
-    if (guide) { guide = null; saveGuide(); } // one at a time
+    if (guide) { guide = null; saveGuide(); renderGuide(); } // one at a time; its exit settles before full screen goes on
+    dropStageBear();
+    panel?.classList.remove("bl-asking");
     gen++;
     queued = [];
     items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
@@ -983,17 +993,17 @@
         : `<p class="ls-q">${esc(items[promptAt]?.content || t.prompt || "")}</p>${ansAt >= 0
           ? `<div class="ls-mine"><span>Your answer</span>${paragraphs(items[ansAt].content)}</div>`
           : `<label class="sr-only" for="lsAnswer">Your answer</label><textarea id="lsAnswer" class="ls-answer" rows="3" maxlength="${MAX_CHARS}" placeholder="Type your answer">${esc(lesson.draft || "")}</textarea>
-            <button type="button" class="ls-check" data-act="lesson-check">Check</button>`}`;
+            <button type="button" class="ls-check" data-act="lesson-check"${busy ? " disabled" : ""}>Check</button>`}`;
       task = `<section class="ls-task${inCls(fresh.task)}" aria-label="Your turn"><p class="ls-your">Your turn</p>${inner}</section>`;
     }
     const fb = reply ? `<section class="ls-feedback is-${reply.verdict || "info"}${inCls(fresh.fb)}">${reply.score ? scoreHtml(reply.score) : ""}${reply.verdict ? verdictHtml(reply.verdict, replyAt) : ""}
-      <div class="ls-fb-text">${paragraphs(reply.content)}</div>${extrasHtml(reply, replyAt)}</section>` : "";
+      <div class="ls-fb-text">${paragraphs(reply.content)}</div>${extrasHtml(reply, replyAt)}</section>${reply.support ? supportCard() : ""}` : "";
     // Anything else said at this step: questions asked from Ask Bear, and his answers.
     const skip = new Set([mileAt, stepAt, promptAt, ansAt, replyAt]);
     const aside = items.map((m, i) => i < from || skip.has(i) ? "" : m.role === "card" ? supportCard()
       : m.role === "user" ? `<div class="bear-msg from-student">${paragraphs(m.content)}</div>`
-      : m.role === "assistant" ? `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${extrasHtml(m, i)}` : "").join("");
-    const stuck = lesson.wait === "answer" && !busy && !pending && !error && items.at(-1)?.role === "user";
+      : m.role === "assistant" ? `<div class="bear-msg from-bear">${paragraphs(m.content)}</div>${extrasHtml(m, i)}${m.support ? supportCard() : ""}` : "").join("");
+    const stuck = lesson.wait === "answer" && !busy && !pending && !error && lastTurn() === "user";
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>`
       : stuck ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
@@ -1034,7 +1044,6 @@
     render();
     const smooth = calm() ? "auto" : "smooth";
     (els.log.querySelector(".ls-task.ls-in") || [...els.log.querySelectorAll(".ls-beat")].at(-1))?.scrollIntoView({ block: "nearest", behavior: smooth });
-    if (!els.log.querySelector(".ls-task.ls-in")) els.log.querySelector(".ls-foot")?.scrollIntoView({ block: "nearest", behavior: smooth });
   }
 
   // The biggest got/of in Bear's marking is the total (the parts come first, out of less).
@@ -1171,7 +1180,10 @@
     }, 2400);
   }
 
-  function render(pending = false, error = "") {
+  const lastTurn = () => items.findLast((m) => m.role === "user" || m.role === "assistant")?.role; // a support card isn't a turn
+
+  // pending defaults to busy: a re-render mid-request (Continue, the question box) keeps the thinking line.
+  function render(pending = busy, error = "") {
     if (!panel) return;
     thinking(pending); // first, so the opening line is the random one
     const fresh = Math.min(seenN ?? items.length, items.length); // new since the last render: they arrive with motion
@@ -1190,21 +1202,32 @@
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>`
       // A reload while Bear was answering a lesson step: nothing came back, so offer to send it again.
-      : lesson?.wait === "answer" && !busy && items.at(-1)?.role === "user" ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
+      : lesson?.wait === "answer" && !busy && lastTurn() === "user" ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
     const next = lesson?.wait === "next" && lessonData() && !pending && !error
       ? `<div class="bl-next"><button type="button" class="bear-guide-done" data-act="lesson-next">${esc(lessonStep()?.task.label || "Carry on")}</button></div>` : "";
     for (const b of mileBears) b.destroy?.();
     const staged = Boolean(lesson && lessonData() && lessonStep());
     panel.classList.toggle("bl-staged", staged);
+    const had = document.activeElement, hadIn = els.log.contains(had), hadId = hadIn && had.tagName === "TEXTAREA" ? had.id : "";
+    const sel = hadId ? [had.selectionStart, had.selectionEnd] : null;
     els.log.innerHTML = staged ? stageHtml(pending, error) : empty + html + status + next;
     if (staged) placeStageBear();
+    // The focused control was rebuilt: keep focus (and the cursor) in the panel, so Tab and Escape still work there.
+    if (hadIn && !els.log.contains(document.activeElement)) {
+      const box = hadId && document.getElementById(hadId);
+      if (box && !box.readOnly) { box.focus({ preventScroll: true }); box.setSelectionRange(...sel); }
+      else if (staged) focusIn();
+    }
     mileBears = [...els.log.querySelectorAll(".bl-mile-bear")].map((el) => window.BearMascot ? new window.BearMascot(el, { scale: 2, anim: "clap" }) : null).filter(Boolean);
     for (const el of els.log.querySelectorAll(".bl-new [data-count]")) { el.textContent = "0"; setTimeout(() => countTo(el, Number(el.dataset.count)), 450); }
-    if (lesson) els.input.placeholder = lesson.wait === "type" ? "Type your answer…" : els.input.dataset.ph;
+    if (lesson) els.input.placeholder = staged ? "Ask Bear about this step…" : els.input.dataset.ph; // answers go in the stage's box
     els.send.disabled = busy;
     // The log is rebuilt each time, so screen readers hear only this, not the whole chat again.
     const last = items.at(-1);
-    els.say.textContent = pending ? "Bear is looking it up." : error ? error
+    // On the stage, what just appeared: the new paragraph, the question card or Bear's feedback.
+    const fbIn = staged && els.log.querySelector(".ls-feedback.ls-in"), newIn = staged && els.log.querySelector(".ls-task.ls-in, .ls-beat.ls-in");
+    if (staged && !pending && !error && (fbIn || newIn)) els.say.textContent = (fbIn || newIn).textContent.replace(/\s+/g, " ").trim();
+    else els.say.textContent = pending ? "Bear is looking it up." : error ? error
       : last?.role === "assistant" ? last.content + (last.extras || []).filter(okExtra).map((e) => e.type !== "questions" ? ""
         : ` ${e.marking || ""} ${e.title}: ${e.questions.map((q, n) => `${n + 1}. ${q}`).join(" ")}${e.sent ? "" : " Answer boxes are below."}`).join("")
         + (last.support ? " Support numbers are shown below." : "")
@@ -1230,9 +1253,13 @@
       if (distressed(text) && !cardFor(text)) { items.push({ role: "card", for: text }); save(); render(true); }
       return;
     }
+    // An answer Bear never marked (a failed request or a reload) goes first, or the next reply would be taken as its marking.
+    if (!auto && lesson?.wait === "answer" && lastTurn() === "user") {
+      if (distressed(text) && !cardFor(text)) { items.push({ role: "card", for: text }); save(); }
+      return render(false, "Bear hasn't marked your answer yet. Press Try again first.");
+    }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
     items.push({ role: "user", content: text, ...(extra?.note && { note: extra.note }), ...(extra?.mark && { mark: true }) });
-    if (els.input.dataset.ph) els.input.placeholder = els.input.dataset.ph; // a recall step's prompt goes once it's answered
     if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
     if (!auto) { els.input.value = ""; grow(); } // a message sent for them leaves what they're typing alone
