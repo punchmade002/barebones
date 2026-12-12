@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { compute } = require("../admin-stats/metrics.js");
+const { compute, profile } = require("../admin-stats/metrics.js");
 
 // Noon on 2026-12-07 local time; days counted back from there.
 const NOW = new Date(2026, 11, 7, 12).getTime();
@@ -82,7 +82,6 @@ test("every tile has a value on each day of the range for its expanded chart", (
   assert.deepEqual(weeks.map((w) => w.rate), [0.5]);
 });
 
-test("learning, tests, people, habits and community from the study export", () => {
   const ms = (n, hour = 18) => Date.parse(iso(n, hour));
   const outcomes = { biology: [["bio-1", 10], ["bio-2", 10]], maths: [["m-1", 0], ["m-2", 0]] };
   const full = {
@@ -107,6 +106,7 @@ test("learning, tests, people, habits and community from the study export", () =
     ink: [["a", "LC003.pdf", iso(1)], ["b", "LC003.pdf", iso(9)], ["b", "LC004.pdf", iso(50)]],
     snapshots: [[ago(1), { cards: 4, streaks: 1 }], [ago(0), { cards: 6, streaks: 1 }]],
   };
+test("learning, tests, people, habits and community from the study export", () => {
   const m = compute(full, 30, NOW, outcomes);
 
   assert.deepEqual([m.learn.ticked, m.learn.topicsDone, m.learn.mastered, m.learn.levels], [4, 2, 1, [1, 0, 1]]);
@@ -163,3 +163,20 @@ test("an export from before the study data still works", () => {
   assert.deepEqual(m.snapshots, []);
 });
 
+
+test("a student's profile gathers their time, learning, tests and a timeline", () => {
+  const p = profile({ ...full, events: [["a", ago(1), "card-flip", "biology", 30], ["a", ago(0), "card-flip", "maths", 5], ["b", ago(0), "search", "general", 2]] }, "a", NOW, outcomes);
+  assert.equal(p.name, "ann");
+  assert.deepEqual([p.totals.secs, p.totals.days, p.totals.visits, p.totals.tests, p.totals.avgScore], [1800, 3, 2, 2, 65]);
+  assert.equal(p.totals.course, 0.7); // the same 70% the dashboard gives her
+  assert.deepEqual([p.totals.streak, p.totals.bestStreak, p.totals.plays, p.totals.bestScore, p.totals.points], [6, 9, 2, 300, 400]);
+  assert.deepEqual([p.totals.friends, p.totals.pendingFriends, p.totals.papers], [1, 1, 1]);
+  assert.equal(p.plan.product, "scholar");
+  assert.deepEqual(p.subjects.map((s) => s.key).slice(0, 2), ["biology", "maths"]);
+  assert.deepEqual(p.events, [{ key: "card-flip", value: 35 }]);
+  assert.equal(p.daily.length, 21); // sign-up day to today
+  assert.equal(p.timeline.find((e) => e.kind === "join").at, p.timeline.at(-1).at); // the oldest entry
+  assert.ok(p.timeline.every((e, k) => !k || p.timeline[k - 1].at >= e.at), "newest first");
+  assert.ok(p.timeline.some((e) => e.kind === "friend" && /cat/.test(e.text)));
+  assert.equal(profile(full, "nobody", NOW, outcomes), null);
+});

@@ -31,6 +31,102 @@ revoke all on public.usage_sessions from anon, authenticated;
 alter table public.entitlements add column if not exists created_at timestamptz not null default now();
 alter table public.entitlements add column if not exists mrr_cents integer check (mrr_cents is null or mrr_cents >= 0);
 
+-- Actions: how many times each student did each thing (opened a screen, flipped a card, searched,
+-- toggled Crunch...) per day and subject. Counts only: never what they typed or looked at.
+-- usage-tracker.js batches them in the browser and sends them through record_events about once a minute.
+create table if not exists public.usage_events (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  day date not null,
+  event text not null check (event ~ '^[a-z0-9-]{1,40}$'),
+  subject text not null check (subject ~ '^[a-z0-9-]{1,40}$'),
+  count integer not null default 0 check (count >= 0 and count <= 20000),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, day, event, subject)
+);
+create index if not exists usage_events_day_idx on public.usage_events (day);
+create index if not exists usage_events_updated_idx on public.usage_events (updated_at);
+alter table public.usage_events enable row level security;
+revoke all on public.usage_events from anon, authenticated;
+
+-- entries: [{"day":"2026-12-12","event":"card-flip","subject":"biology","count":14}, ...]
+create or replace function public.record_events(entries jsonb)
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  author_id uuid := auth.uid();
+  entry jsonb;
+  entry_day date;
+  entry_count integer;
+begin
+  if author_id is null then
+    raise exception 'Sign in to record events.';
+  end if;
+  if entries is null or jsonb_typeof(entries) <> 'array' then
+    return;
+  end if;
+  if jsonb_array_length(entries) > 200 then
+    raise exception 'Too many event entries in one call.';
+  end if;
+  for entry in select value from jsonb_array_elements(entries) loop
+    begin
+      entry_day := (entry->>'day')::date;
+      entry_count := floor((entry->>'count')::numeric)::integer;
+    exception when others then
+      continue;
+    end;
+    if entry_day is null
+      or entry_day > (now() at time zone 'utc')::date + 1
+      or entry_day < (now() at time zone 'utc')::date - 30
+      or entry_count is null or entry_count <= 0
+      or coalesce(entry->>'event', '') !~ '^[a-z0-9-]{1,40}$'
+      or coalesce(entry->>'subject', '') !~ '^[a-z0-9-]{1,40}$' then
+      continue;
+    end if;
+    -- Nobody does one thing more than a few thousand times a day; the cap keeps a bad client from inflating totals.
+    insert into public.usage_events (user_id, day, event, subject, count)
+    values (author_id, entry_day, entry->>'event', entry->>'subject', least(entry_count, 2000))
+    on conflict (user_id, day, event, subject) do update
+      set count = least(public.usage_events.count + excluded.count, 20000),
+          updated_at = now();
+  end loop;
+end;
+$$;
+
+-- Who is studying right now, for the dashboard's live view (polled every 20 seconds while open).
+-- A visit counts as live if the browser reported it in the last 3 minutes (it reports about once a minute).
+create or replace function public.admin_live()
+returns jsonb
+language plpgsql
+stable
+security definer
+set search_path = ''
+as $$
+begin
+  if not public.is_admin() then
+    raise exception 'Only admins can read analytics.';
+  end if;
+  return jsonb_build_object(
+    'now', now(),
+    -- [user, username, visit start, last report, seconds, device, screens, subject now, screen now]
+    'online', coalesce((select jsonb_agg(jsonb_build_array(s.user_id, p.username, s.started_at, s.ended_at, s.seconds, s.device, s.screens, cur.subject, cur.screen) order by s.ended_at desc)
+      from public.usage_sessions s
+      join public.profiles p on p.id = s.user_id
+      left join lateral (select t.subject, t.screen from public.usage_time t where t.user_id = s.user_id order by t.updated_at desc limit 1) cur on true
+      where s.ended_at > now() - interval '3 minutes'), '[]'),
+    -- Visits in the last 24 hours: [user, start, last report, seconds, device]
+    'recent', coalesce((select jsonb_agg(jsonb_build_array(user_id, started_at, ended_at, seconds, device))
+      from public.usage_sessions where ended_at > now() - interval '24 hours'), '[]'),
+    -- Actions reported in the last hour: [user, event, subject, count today, last report]
+    'actions', coalesce((select jsonb_agg(jsonb_build_array(user_id, event, subject, count, updated_at) order by updated_at desc)
+      from public.usage_events where updated_at > now() - interval '1 hour'), '[]'),
+    'signups', coalesce((select jsonb_agg(jsonb_build_array(id, username, created_at)) from public.profiles where created_at > now() - interval '24 hours'), '[]')
+  );
+end;
+$$;
+
 -- sessions: [{"id":"<uuid>","start":<ms>,"last":<ms>,"seconds":312,"device":"mobile","screens":["learn","test"]}, ...]
 create or replace function public.record_sessions(sessions jsonb)
 returns void
@@ -203,6 +299,7 @@ $$;
 --   friends:   [requester, addressee, accepted, created_at]
 --   feedback:  [user_id, status, created_at, addressed_at, reply_seen_at, message_length]
 --   ink:       [user_id, paper_file, updated_at]
+--   events:    [user_id, day, event, subject, count] (last 400 days)
 --   snapshots: [day, {totals}]
 -- Tables from other run-once files (treehouse, leaderboard, paper ink) come back empty if not created yet.
 -- shortcut: returns raw rows and the dashboard aggregates them; fine to ~200k
@@ -274,6 +371,10 @@ begin
       where jsonb_typeof(e) = 'object' and public.analytics_num(e->'at') is not null), '[]')
   );
 
+  -- Actions from the last 400 days: [user, day, event, subject, count]
+  result := result || jsonb_build_object('events', coalesce((select jsonb_agg(jsonb_build_array(user_id, day, event, subject, count))
+    from public.usage_events where day > current_date - 400), '[]'));
+
   if to_regclass('public.analytics_daily') is not null then
     result := result || jsonb_build_object('snapshots', coalesce((select jsonb_agg(jsonb_build_array(day, data) order by day) from public.analytics_daily), '[]'));
   end if;
@@ -309,6 +410,10 @@ end;
 $$;
 
 revoke all on function public.record_sessions(jsonb) from public;
+revoke all on function public.record_events(jsonb) from public;
+revoke all on function public.admin_live() from public;
+grant execute on function public.record_events(jsonb) to authenticated;
+grant execute on function public.admin_live() to authenticated;
 revoke all on function public.admin_analytics() from public;
 grant execute on function public.record_sessions(jsonb) to authenticated;
 grant execute on function public.admin_analytics() to authenticated;

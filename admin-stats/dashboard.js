@@ -43,6 +43,8 @@
     return subject ? `${title(subject)} · ${rest.replace(/-/g, " ")}` : file;
   };
   const screenName = (k) => SCREENS[k] || title(k);
+  const ACTIONS = {};
+  const actionName = (k) => ACTIONS[k] || title(k);
   const seq = (r) => (r <= 0 ? "var(--seq-0)" : `color-mix(in oklab, var(--seq-hi) ${Math.round(r * 100)}%, var(--seq-lo))`);
 
   // ── Auth ──
@@ -98,7 +100,9 @@
     raw.usage.forEach((r) => totals.set(r[2], (totals.get(r[2]) || 0) + r[4]));
     const order = [...totals].sort((a, b) => b[1] - a[1]).map(([k]) => k);
     subjectColor = (k) => (order.indexOf(k) > -1 && order.indexOf(k) < SLOTS.length ? `var(${SLOTS[order.indexOf(k)]})` : "var(--other)");
+    live = null;
     render();
+    loadLive().catch(() => {});
   }
 
   // ── Render ──
@@ -122,6 +126,7 @@
           <span class="stamp">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</span>
         </div>
       </header>
+      <section class="live reveal" id="live" aria-live="polite"></section>
       <section class="hero reveal">
         <div class="grid">
           <div class="card hero-card" data-metric="users" role="button" tabindex="0">
@@ -282,8 +287,15 @@
         </div>`)}
 
       ${chapter("People", `
+        <form class="find" id="find" role="search">
+          <label for="find-name">Look up a student</label>
+          <input id="find-name" list="find-list" placeholder="Username" autocomplete="off" spellcheck="false">
+          <datalist id="find-list">${raw.users.map((u) => `<option value="${esc(u[1])}">`).join("")}</datalist>
+          <button class="btn" type="submit">Open profile</button>
+          <span class="find-err" id="find-err" role="status"></span>
+        </form>
         <div class="grid">
-          ${card("w8", "Most dedicated", "Top students by study time this period.", leaderboard(m))}
+          ${card("w8", "Most dedicated", "Top students by study time this period. Click one for their profile.", leaderboard(m))}
           ${card("w4", "Slipping away", "Had a habit (3+ days in a month), quiet for 10+ days. Worth a nudge.", slipping(m))}
         </div>`)}
 
@@ -329,6 +341,83 @@
       if (demo) { $("app").hidden = true; $("gate").hidden = false; return; }
       load().catch((e) => alert(e.message));
     });
+    renderLive();
+  }
+
+  // ── Live: who is studying right now (admin_live(), polled while the page is open) ──
+  let live = null;
+  let liveError = "";
+  async function loadLive() {
+    if (!raw) return;
+    if (demo) live = demoLive();
+    else {
+      const { data, error } = await client.rpc("admin_live");
+      // Before analytics.sql is rerun the function doesn't exist yet.
+      liveError = error ? (error.code === "PGRST202" ? "Rerun supabase/analytics.sql to switch on the live view." : error.message) : "";
+      live = error ? null : data;
+    }
+    renderLive();
+  }
+  setInterval(() => { if (!document.hidden) loadLive().catch(() => {}); }, 20000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) loadLive().catch(() => {}); });
+
+  function renderLive() {
+    const box = $("live");
+    if (!box) return;
+    if (!live) {
+      box.innerHTML = `<div class="live-head"><span class="dot off"></span><b>Live</b><span class="muted">${esc(liveError || "Loading…")}</span></div>`;
+      return;
+    }
+    const now = Date.parse(live.now);
+    const since = (iso) => { const s = Math.max(0, Math.round((now - Date.parse(iso)) / 1000)); return s < 60 ? `${s}s ago` : `${Math.round(s / 60)}m ago`; };
+    const online = live.online || [];
+    const recent = live.recent || [];
+    const hourAgo = now - 3600000;
+    const lastHour = new Set(recent.filter((r) => Date.parse(r[2]) > hourAgo).map((r) => r[0])).size;
+    const day = new Set(recent.map((r) => r[0])).size;
+    const secs = recent.reduce((a, r) => a + r[3], 0);
+    // Visits started in each of the last 24 hours, oldest first
+    const hours = Array.from({ length: 24 }, (_, i) => {
+      const end = now - (23 - i) * 3600000;
+      const at = new Date(end);
+      return { label: i % 4 === 3 ? `${at.getHours()}:00` : "", full: `${at.getHours()}:00`, value: recent.filter((r) => { const t = Date.parse(r[1]); return t > end - 3600000 && t <= end; }).length };
+    });
+    const nameOf = new Map(raw.users.map((u) => [u[0], u[1]]));
+    const actions = (live.actions || []).slice(0, 12);
+    box.innerHTML = `
+      <div class="live-head"><span class="dot${online.length ? "" : " off"}"></span><b>${online.length ? `${online.length} studying now` : "Nobody studying right now"}</b><span class="muted">updates every 20 seconds · ${new Date(now).toLocaleTimeString("en-IE", { hour: "2-digit", minute: "2-digit", second: "2-digit" })}</span></div>
+      <div class="grid">
+        <div class="card w8"><h3>Online now</h3><p class="desc">Students whose app reported in the last 3 minutes, and where they are. Click one for their profile.</p>
+          ${online.length ? `<div class="scroll"><table><thead><tr><th>Student</th><th>Subject</th><th>Screen</th><th>Device</th><th class="n">This visit</th><th class="n">Seen</th></tr></thead><tbody>
+            ${online.map((r) => `<tr data-user="${esc(r[0])}" tabindex="0"><td>${esc(r[1])}</td><td>${r[7] ? `<i class="sw" style="background:${subjectColor(r[7])}"></i>${esc(title(r[7]))}` : "—"}</td><td>${esc(r[8] ? screenName(r[8]) : "—")}</td><td>${esc(r[5])}</td><td class="n">${dur(r[4])}</td><td class="n">${since(r[3])}</td></tr>`).join("")}
+          </tbody></table></div>` : empty("Nobody right now. The table fills itself as students open the app.")}</div>
+        <div class="card w4"><h3>Last 24 hours</h3><p class="desc">Visits by the hour they started.</p>
+          <div class="seglist" style="margin-bottom:14px">
+            <div><b>${num(lastHour)}</b><span>students this hour</span></div>
+            <div><b>${num(day)}</b><span>students today</span></div>
+            <div><b>${num(recent.length)}</b><span>visits</span></div>
+            <div><b>${dur(secs)}</b><span>studied</span></div>
+            <div><b>${num((live.signups || []).length)}</b><span>new accounts</span></div>
+          </div>
+          ${columns(hours, "visits")}</div>
+        ${actions.length ? `<div class="card w12"><h3>Just now</h3><p class="desc">Actions reported in the last hour, with each student's count for the day.</p>
+          <ol class="feed">${actions.map((a) => `<li data-user="${esc(a[0])}"><time>${since(a[4])}</time><b>${esc(nameOf.get(a[0]) || "someone")}</b><span>${esc(actionName(a[1]))}${a[2] !== "general" ? ` · ${esc(title(a[2]))}` : ""}</span><em>${num(a[3])} today</em></li>`).join("")}</ol></div>` : ""}
+      </div>`;
+  }
+
+  function demoLive() {
+    const now = Date.now();
+    const iso = (ms) => new Date(ms).toISOString();
+    const users = raw.users.slice(0, 40);
+    const pick = (i, list) => list[i % list.length];
+    const SUBJ = ["biology", "maths", "chemistry", "business", "geography", "english"];
+    const SCR = ["learn", "test-session", "notes", "paper-viewer", "exam", "crunch"];
+    const minute = Math.floor(now / 60000);
+    const online = users.slice(0, 3 + (minute % 4)).map((u, i) => [u[0], u[1], iso(now - (5 + i * 7) * 60000), iso(now - ((i * 23) % 150) * 1000), (5 + i * 7) * 60 - 30, pick(i, ["mobile", "desktop", "mobile", "tablet"]), [pick(i, SCR)], pick(i + minute, SUBJ), pick(i * 2 + minute, SCR)]);
+    const recent = users.map((u, i) => { const start = now - ((i * 37) % 1440) * 60000; return [u[0], iso(start), iso(start + ((i * 13) % 50 + 3) * 60000), ((i * 13) % 50 + 3) * 60, pick(i, ["mobile", "desktop"])]; });
+    const ACTS = ["card-flip", "view", "test-start", "test-finish", "paper-open", "search", "crunch-toggle", "notes-open"];
+    const actions = users.slice(0, 14).map((u, i) => [u[0], pick(i, ACTS), pick(i, SUBJ), 3 + ((i * 17) % 60), iso(now - i * 240000)]);
+    return { now: iso(now), online, recent, actions, signups: users.slice(0, 2).map((u) => [u[0], u[1], iso(now - 3600000)]) };
   }
 
   // ── Expanded tiles: the same number, drawn over every day of the range ──
@@ -397,6 +486,7 @@
     const tile = $("app").querySelector(`[data-metric="${key}"]`);
     if (!z || !tile) return;
     zoomKey = key;
+    profileId = null;
     const m = M.compute(raw, Number(range));
     const fmt = z.fmt || num;
     const lines = z.lines.map(([k, name], i) => ({ key: k, name, color: `var(--s${i + 1})` }));
@@ -419,6 +509,7 @@
   }
   dlg.addEventListener("click", (e) => {
     if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();
+    if (e.target.closest("[data-all]")) { profileAll = true; return openProfile(profileId); }
     const r = e.target.closest("[data-zrange]");
     if (!r) return;
     range = r.dataset.zrange;
@@ -427,13 +518,106 @@
     openZoom(zoomKey);
   });
   $("app").addEventListener("click", (e) => {
+    const user = e.target.closest("[data-user]");
+    if (user && raw.users.some((u) => u[0] === user.dataset.user)) return openProfile(user.dataset.user);
     const el = e.target.closest("[data-metric]");
     if (el) openZoom(el.dataset.metric);
   });
   $("app").addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const user = e.target.closest?.("tr[data-user]");
     const el = e.target.closest?.('[data-metric][role="button"]');
-    if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openZoom(el.dataset.metric); }
+    if (user) { e.preventDefault(); openProfile(user.dataset.user); } else if (el) { e.preventDefault(); openZoom(el.dataset.metric); }
   });
+  $("app").addEventListener("submit", (e) => {
+    if (e.target.id !== "find") return;
+    e.preventDefault();
+    const q = $("find-name").value.trim().toLowerCase();
+    const hit = raw.users.find((u) => String(u[1]).toLowerCase() === q) || raw.users.find((u) => String(u[1]).toLowerCase().startsWith(q));
+    $("find-err").textContent = hit ? "" : q ? `No student called “${$("find-name").value.trim()}”.` : "";
+    if (hit && q) openProfile(hit[0]);
+  });
+
+  // ── One student's profile ──
+  let profileId = null;
+  let profileAll = false;
+  const KIND = { join: "Joined", onboard: "Set up", visit: "Visit", test: "Test", game: "Game", friend: "Friends", feedback: "Feedback", paper: "Paper", plan: "Plan", signin: "Sign-in" };
+  const ago = (d, today) => (d == null ? "never" : today - d === 0 ? "today" : today - d === 1 ? "yesterday" : `${today - d} days ago`);
+  const clock = (ms) => new Date(ms).toLocaleString("en-IE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  const dayOf = (ms) => M.dayNum(M.localDay(ms));
+
+  function openProfile(id) {
+    const p = M.profile(raw, id);
+    if (!p) return;
+    if (profileId !== id) profileAll = false;
+    profileId = id;
+    const t = p.totals;
+    const width = Math.min(1100, innerWidth - 24) - 2 - (innerWidth < 640 ? 28 : 56);
+    const facts = [
+      `Joined ${date(p.join, { day: "numeric", month: "short", year: "numeric" })} (${ago(p.join, p.today)})`,
+      p.provider && `signs in with ${p.provider === "email" ? "email" : title(p.provider)}`,
+      p.confirmed === false && "email not confirmed",
+      p.about?.year && YEARS[p.about.year],
+      p.about?.theme && `${THEMES[p.about.theme] || title(p.about.theme)} theme`,
+      `last signed in ${p.lastSignIn ? clock(p.lastSignIn) : "never"}`,
+    ].filter(Boolean).join(" · ");
+    const planPill = p.plan ? `<span class="pill${p.plan.status === "active" ? "" : " soft"}">${esc(`${p.plan.product} · ${p.plan.status}`)}</span>` : "";
+    const chosen = p.about ? p.about.subjects.map((k) => `${title(k)}${p.about.ordinary.includes(k) ? " (Ordinary)" : ""}`).join(", ") : "";
+    const shown = profileAll ? p.timeline : p.timeline.slice(0, 80);
+    let lastDay = null;
+    const timeline = shown.map((e) => {
+      const d = dayOf(e.at);
+      const headRow = d !== lastDay ? `<li class="tl-day">${date(d, { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</li>` : "";
+      lastDay = d;
+      const extra = e.screens?.length ? `<small>${e.screens.map(screenName).map(esc).join(" → ")}</small>` : e.file ? `<small>${esc(paperName(e.file))}</small>` : "";
+      return `${headRow}<li class="tl tl-${e.kind}"><time>${e.dayOnly ? "" : new Date(e.at).toLocaleTimeString("en-IE", { hour: "2-digit", minute: "2-digit" })}</time><b>${KIND[e.kind] || e.kind}</b><span>${esc(e.text)}${extra}</span></li>`;
+    }).join("");
+    $("zoom-body").innerHTML = `
+      <div class="zoom-head">
+        <div><div class="kicker">Student profile</div><h2 id="zoom-title">${esc(p.name)}${planPill}</h2></div>
+        <button class="btn" type="button" data-close>Close</button>
+      </div>
+      <p class="sub">${esc(facts)}</p>
+      <div class="kpis" style="margin-top:16px">
+        ${kpi("Study time", dur(t.secs), null, `${dur(t.perDay)} a study day`)}
+        ${kpi("Days studied", num(t.days), null, `last ${ago(t.lastActive, p.today)}`)}
+        ${kpi("Visits", num(t.visits), null, p.devices.map((d) => `${num(d.value)} ${d.key}`).join(" · ") || "none recorded")}
+        ${kpi("Course learned", pct(t.course), null, `${num(t.ticked)} cards ticked off`)}
+        ${kpi("Topics", num(t.topicsDone), null, `passed · ${num(t.mastered)} mastered`)}
+        ${kpi("Tests", num(t.tests), null, t.avgScore == null ? "no scores yet" : `avg ${Math.round(t.avgScore)}% · ${pct(t.passRate)} passed`)}
+        ${kpi("Flashcard accuracy", pct(t.cardAccuracy), null, "in tests")}
+        ${kpi("Streak", `${num(t.streak)}d`, null, `best ${num(t.bestStreak)} days`)}
+        ${kpi("Notes", num(t.notes), null, "chapters opened")}
+        ${kpi("Own flashcards", num(t.own), null, "written by them")}
+        ${kpi("Treehouse", num(t.plays), null, t.bestScore == null ? "games played" : `games · best ${num(t.bestScore)}`)}
+        ${kpi("Points", t.points == null ? "—" : num(t.points), null, t.public == null ? "not on the board" : t.public ? "on the public board" : "kept private")}
+        ${kpi("Friends", num(t.friends), null, `${num(t.pendingFriends)} requests waiting`)}
+        ${kpi("Feedback", num(t.feedback), null, "messages sent")}
+        ${kpi("Papers", num(t.papers), null, "exam papers marked up")}
+      </div>
+      <div class="grid" style="margin-top:16px">
+        <div class="card w12"><h3>Study time each day</h3><p class="desc">Minutes of active study, ${p.daily.length < 90 ? "since they joined" : "last 90 days"}.</p>
+          ${lineChart(p.daily, [{ key: "mins", name: "Minutes", color: "var(--s1)" }], { w: width - 42, h: 200, fmt: (v) => `${Math.round(v)}m`, minTop: 10, tip: (q) => `${Math.round(q.mins)} min` })}</div>
+        ${card("w6", "Subjects", "Study time, and how much of each course they've learned.", hbars(p.subjects.map((r) => ({ label: title(r.key), value: r.secs, text: dur(r.secs), note: [r.course != null && `${pct(r.course)} learned`, r.tests && `${r.tests} tests${r.avg != null ? ` avg ${Math.round(r.avg)}%` : ""}`].filter(Boolean).join(" · "), color: subjectColor(r.key) }))))}
+        ${card("w6", "Screens", "Where their time goes.", hbars(p.screens.map((r) => ({ label: screenName(r.key), value: r.secs, text: dur(r.secs), color: "var(--s3)" }))))}
+        ${card("w6", "Time of day", "When their visits start.", columns(p.hours.map((v, h) => ({ label: h % 3 ? "" : `${h}`, full: `${h}:00`, value: v })), "visits"))}
+        ${p.scores.filter((x) => x.pct != null).length > 1
+          ? `<div class="card w6"><h3>Test scores</h3><p class="desc">Each test in order (their last 30 are kept).</p>${lineChart(p.scores.filter((x) => x.pct != null).map((x, i) => ({ ...x, i })), [{ key: "pct", name: "Score", color: "var(--s2)" }], { w: innerWidth < 900 ? width - 42 : width / 2 - 50, h: 200, fmt: (v) => `${Math.round(v)}%`, minTop: 100, tip: (q) => `${date(q.day)}: ${Math.round(q.pct)}%` })}</div>`
+          : card("w6", "Test scores", "Each test in order.", empty("Fewer than two scored tests."))}
+        ${p.events.length ? card("w6", "Actions", "Things they've done, counted by the site.", hbars(p.events.map((r) => ({ label: actionName(r.key), value: r.value, text: num(r.value), color: "var(--s4)" })))) : ""}
+        ${p.about ? card(p.events.length ? "w6" : "w12", "Set-up", "What they told the app.", `<dl class="facts">
+          <dt>Subjects</dt><dd>${esc(chosen) || "—"}</dd>
+          <dt>Hidden</dt><dd>${esc(p.about.hidden.map(title).join(", ")) || "none"}</dd>
+          <dt>Crunch</dt><dd>${esc(p.about.crunch.map((c) => `${title(c.key)}${c.cut != null ? ` (cut ${Math.round(c.cut)}%)` : ""}`).join(", ")) || "off"}</dd>
+          <dt>English</dt><dd>${p.about.english ? `${num(p.about.english[0])} texts and poets · ${num(p.about.english[1])} quotes, ${num(p.about.english[2])} learned` : "—"}</dd>
+          <dt>Bear</dt><dd>${esc(t.gear.join(", ")) || "no accessories"}</dd></dl>`) : ""}
+        <div class="card w12"><h3>Timeline</h3><p class="desc">${num(p.timeline.length)} things, newest first. Visits, tests, games, friends, feedback, papers and plans.</p>
+          <ol class="timeline">${timeline}</ol>
+          ${!profileAll && p.timeline.length > shown.length ? `<button class="btn" type="button" data-all>Show all ${num(p.timeline.length)}</button>` : ""}</div>
+      </div>`;
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+  }
 
   // ── Pieces ──
   let chapterNo = 0; // reset each render, so chapters number themselves in page order
@@ -600,14 +784,14 @@
   function leaderboard(m) {
     if (!m.top.length) return empty();
     return `<div class="scroll"><table><thead><tr><th>Student</th><th>Joined</th><th class="n">Time</th><th class="n">Days</th><th class="n">Visits</th><th class="n">Tests</th><th class="n">Course</th><th>Favourite</th><th>Last seen</th></tr></thead><tbody>
-      ${m.top.map((u) => `<tr><td>${esc(u.name)}${u.paid ? '<span class="pill">PAID</span>' : ""}</td><td>${date(u.join)}</td><td class="n">${dur(u.secs)}</td><td class="n">${u.days}</td><td class="n">${u.visits || "—"}</td><td class="n">${u.tests || "—"}</td><td class="n">${pct(u.course)}</td><td>${esc(title(u.fav))}</td><td>${m.today - u.last === 0 ? "today" : `${m.today - u.last}d ago`}</td></tr>`).join("")}
+      ${m.top.map((u) => `<tr data-user="${esc(u.id)}" tabindex="0"><td>${esc(u.name)}${u.paid ? '<span class="pill">PAID</span>' : ""}</td><td>${date(u.join)}</td><td class="n">${dur(u.secs)}</td><td class="n">${u.days}</td><td class="n">${u.visits || "—"}</td><td class="n">${u.tests || "—"}</td><td class="n">${pct(u.course)}</td><td>${esc(title(u.fav))}</td><td>${m.today - u.last === 0 ? "today" : `${m.today - u.last}d ago`}</td></tr>`).join("")}
     </tbody></table></div>`;
   }
 
   function slipping(m) {
     if (!m.slipping.length) return empty("Nobody — everyone with a habit is still studying.");
     return `<table><thead><tr><th>Student</th><th class="n">Quiet</th><th class="n">Days studied</th></tr></thead><tbody>
-      ${m.slipping.map((u) => `<tr><td>${esc(u.name)}</td><td class="n">${u.quiet}d</td><td class="n">${u.days}</td></tr>`).join("")}</tbody></table>`;
+      ${m.slipping.map((u) => `<tr data-user="${esc(u.id)}" tabindex="0"><td>${esc(u.name)}</td><td class="n">${u.quiet}d</td><td class="n">${u.days}</td></tr>`).join("")}</tbody></table>`;
   }
 
   function plans(m) {
@@ -633,7 +817,7 @@
     tip.style.top = `${e.clientY + 16}px`;
   });
   let resizeTimer;
-  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (!raw) return; render(); if (dlg.open) openZoom(zoomKey); }, 200); });
+  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (!raw) return; render(); if (dlg.open) (profileId ? openProfile(profileId) : openZoom(zoomKey)); }, 200); });
 
   // ── Demo data: plausible fake students so the layout can be judged before real data exists ──
   function demoData() {
