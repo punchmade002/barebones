@@ -32,13 +32,16 @@
     const today = dayNum(localDay(nowMs));
     const users = new Map();
     raw.users.forEach(([id, name, joined]) => {
+      // A period that ends in the past only knows the accounts that existed by then.
+      if (dayNum(localDay(Date.parse(joined))) > today) return;
       users.set(id, { id, name, join: dayNum(localDay(Date.parse(joined))), days: new Map(), subjects: new Map(), visits: [] });
     });
     const userFor = (id) => users.get(id);
 
+    // Nothing after the period's end counts, so a past period looks as it did then.
     raw.usage.forEach(([uid, day, subject, screen, seconds]) => {
       const u = userFor(uid);
-      if (u) inc(u.days, dayNum(day), seconds);
+      if (u && dayNum(day) <= today) inc(u.days, dayNum(day), seconds);
     });
 
     let first = today;
@@ -107,7 +110,7 @@
       const t = Date.parse(started);
       const d = dayNum(localDay(t));
       const u = userFor(uid);
-      if (u) u.visits.push(d);
+      if (u && d <= today) u.visits.push(d);
       if (!inRange(d)) return;
       visits.push(seconds);
       const at = new Date(t);

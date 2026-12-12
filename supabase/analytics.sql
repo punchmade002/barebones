@@ -85,6 +85,11 @@ begin
       or coalesce(entry->>'subject', '') !~ '^[a-z0-9-]{1,40}$' then
       continue;
     end if;
+    -- At most 300 different actions per student per day, so a bad client can't fill the table.
+    if not exists (select 1 from public.usage_events e where e.user_id = author_id and e.day = entry_day and e.event = entry->>'event' and e.subject = entry->>'subject')
+      and (select count(*) from public.usage_events e where e.user_id = author_id and e.day = entry_day) >= 300 then
+      continue;
+    end if;
     -- Nobody does one thing more than a few thousand times a day; the cap keeps a bad client from inflating totals.
     insert into public.usage_events (user_id, day, event, subject, count)
     values (author_id, entry_day, entry->>'event', entry->>'subject', least(entry_count, 2000))

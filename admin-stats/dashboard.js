@@ -147,7 +147,7 @@
           <div class="card hero-card" data-metric="users" role="button" tabindex="0">
             <div class="kicker">Users</div>
             <div class="hero-num">${num(t.users)}</div>
-            <div class="sub">${m.ranged ? `${delta(t.users, m2 ? m2.totals.users : t.usersBefore)} +${num(t.users - t.usersBefore)} in the last ${m.span} days` : "accounts, all time"}</div>
+            <div class="sub">${m.ranged ? `${delta(t.users, m2 ? m2.totals.users : t.usersBefore)} +${num(t.users - t.usersBefore)} ${range === "custom" ? "in this period" : `in the last ${m.span} days`}` : "accounts, all time"}</div>
             ${lineChart(m.history, [{ key: "users", name: "Accounts", color: "var(--s1)" }], { cols: 6, tip: (p) => `${num(p.users)} accounts` })}
           </div>
           <div class="card hero-card" data-metric="mrr" role="button" tabindex="0">
@@ -646,7 +646,7 @@
   }
   // Running totals and levels are read at the end of the period; rates are averaged; counts add up.
   const LAST = new Set(["users", "mrr", "paying", "wau", "mau", "arpu"]);
-  const MEAN = new Set(["stickiness", "perUserDay", "visitMedian", "visitMean", "screens", "testScore", "perDoer", "rate", "treeScore"]);
+  const MEAN = new Set(["dau", "doers", "stickiness", "perUserDay", "visitMedian", "visitMean", "screens", "testScore", "perDoer", "rate", "treeScore"]);
   const aggOf = (z, key) => z.agg || (z.snap || LAST.has(key) ? "last" : MEAN.has(key) || (z.fmt && z.fmt !== num && z.fmt !== dur) ? "mean" : "sum");
   function aggregate(pts, key, how) {
     const v = pts.map((p) => p[key]).filter((x) => x != null);

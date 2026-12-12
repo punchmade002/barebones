@@ -197,3 +197,15 @@ test("actions: totals, top actions, screens, errors and the study funnel", () =>
   assert.deepEqual([on(1).actions, on(1).doers, on(2).errors, on(2).screenOpens], [46, 1, 2, 1]);
   assert.equal(compute(full, 30, NOW, outcomes).actions.since, null); // before the counter: nothing
 });
+
+test("a period ending in the past leaves out accounts made after it", () => {
+  const m = compute(raw, 7, NOW - 5 * 86400000); // ends before cat signed up (3 days ago)
+  assert.equal(m.totals.users, 2);
+  assert.equal(m.history.at(-1).users, 2);
+});
+
+test("a past period ignores what students did after it", () => {
+  const m = compute(raw, 7, NOW - 5 * 86400000); // ann studied 1 day ago: after this period
+  assert.ok(m.slipping.every((u) => u.quiet >= 0));
+  assert.equal(m.top.length, 0); // nobody studied in the 7 days to 5 days ago
+});
