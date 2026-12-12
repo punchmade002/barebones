@@ -201,7 +201,7 @@
       </section>
       <div class="insights reveal">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
 
-      ${chapter("Everything over time", `<p class="lede">Every number on this page as a chart${m2 ? `, with the ${cmpName()} dashed (${periodLabel(m2)})` : ""}. Click one to open it big.</p>${wall()}`)}
+      ${chapter("Everything over time", `<p class="lede">Every number on this page as a chart${m2 ? `, with the ${cmpName()} dashed (${periodLabel(m2)})` : ""}. Click one to open it big.</p>${movers()}${wall()}`)}
 
       ${chapter("Chart builder", `<p class="lede">Put any numbers on one chart, or side by side.</p><div id="builder"></div>`)}
 
@@ -554,6 +554,15 @@
   };
   const dlg = $("zoom");
   let zoomKey = null;
+  let zoomCsv = null; // the open chart's numbers, for Download CSV
+  const lines0 = (base, m2) => [...base.map((l) => l.name), ...(m2 ? base.map((l) => `${l.name} (${cmpName()})`) : [])];
+  function downloadCsv({ name, rows }) {
+    const cell = (v) => (v == null ? "" : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+    const blob = new Blob([rows.map((r) => r.map(cell).join(",")).join("\n")], { type: "text/csv" });
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.csv` });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
 
   // Snapshot charts only go back to the first day the dashboard (or the daily job) recorded.
   const snapNote = (m) => (m.snapshots.length
@@ -562,7 +571,7 @@
 
   function openZoom(key) {
     const z = ZOOM[key];
-    const tile = $("app").querySelector(`[data-metric="${key}"]:not(.mini)`) || $("app").querySelector(`[data-metric="${key}"]`);
+    const tile = $("app").querySelector(`[data-metric="${key}"]:not(.mini):not(.mover)`) || $("app").querySelector(`.mini[data-metric="${key}"]`);
     if (!z || !tile) return;
     zoomKey = key;
     profileId = null;
@@ -570,6 +579,7 @@
     const fmt = z.fmt || num;
     const base = z.lines.map(([k, name], i) => ({ key: k, name, color: `var(--s${i + 1})` }));
     const pts = compared(z, m, m2, off);
+    zoomCsv = { name: z.title, rows: [["day", ...lines0(base, m2)], ...pts.map((p) => [M.localDay(p.day * 86400000 + 43200000), ...base.map((l) => p[l.key]), ...(m2 ? base.map((l) => p[`${l.key}__c`]) : [])])] };
     const lines = m2 ? base.concat(base.map((l) => ({ ...l, key: `${l.key}__c`, name: `${l.name}, ${cmpName()}`, dash: true }))) : base;
     const tipOf = (p) => {
       const now = z.tip ? z.tip(p) : base.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n");
@@ -582,7 +592,7 @@
     $("zoom-body").innerHTML = `
       <div class="zoom-head">
         <div><div class="kicker">${m.ranged ? `${date(m.from)} – ${date(m.today)}` : `Since ${date(m.from, { day: "numeric", month: "short", year: "numeric" })}`}</div><h2 id="zoom-title">${z.title}</h2></div>
-        <button class="btn" type="button" data-close>Close</button>
+        <span><button class="btn" type="button" data-csv>Download CSV</button> <button class="btn" type="button" data-close>Close</button></span>
       </div>
       <div class="controls">${controls()}</div>
       <div class="zoom-num">${value}</div>
@@ -595,6 +605,7 @@
   }
   dlg.addEventListener("click", (e) => {
     if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();
+    if (e.target.closest("[data-csv]") && zoomCsv) return downloadCsv(zoomCsv);
     if (e.target.closest("[data-all]")) { profileAll = true; return openProfile(profileId); }
   });
   $("app").addEventListener("click", (e) => {
@@ -956,6 +967,37 @@
       <span class="sub">${AGG_WORD[how]}${now != null && then != null ? ` ${delta(now, then)}` : ""}</span>
       ${lineChart(pts, lines, { bare: true, w: 240, h: 54, minTop: z.minTop ?? 1 })}
     </button>`;
+  }
+  // ── What changed: every wall number against the compared period, biggest moves first ──
+  // Numbers where going up is bad news are coloured the other way round.
+  const UP_IS_BAD = new Set(["errors", "pastDue", "cancelled", "feedbackOpen", "hiders"]);
+  function moverList(m, m2, off) {
+    return WALL.flatMap(([group, keys]) => keys.map((key) => {
+      const z = ZOOM[key];
+      if (!z || z.week) return null;
+      const k = z.lines[0][0], how = aggOf(z, k);
+      const pts = compared(z, m, m2, off);
+      const now = aggregate(pts, k, how), then = aggregate(pts, `${k}__c`, how);
+      // Skip what can't be compared, and counts too small for a percentage to mean anything.
+      if (now == null || then == null || then === 0) return null;
+      if ((z.fmt || num) === num && how !== "mean" && Math.max(now, then) < 10) return null;
+      return { key, group, title: z.title, now, then, r: (now - then) / then, fmt: z.fmt || num };
+    })).filter((x) => x && Math.abs(x.r) >= 0.05).sort((a, b) => Math.abs(b.r) - Math.abs(a.r));
+  }
+  function movers() {
+    const { m, m2, off } = cache;
+    if (!m2) return `<p class="muted">Pick a period to compare with (above) and the biggest changes are listed here.</p>`;
+    const list = moverList(m, m2, off);
+    if (!list.length) return `<div class="card movers">${empty("Nothing moved by 5% or more against the compared period.")}</div>`;
+    const row = (x) => {
+      const good = (x.r > 0) !== UP_IS_BAD.has(x.key);
+      return `<button type="button" class="mover" data-metric="${x.key}"><span class="label">${esc(x.title)}<small>${esc(x.group)}</small></span><span class="n">${x.fmt(x.then)} → <b>${x.fmt(x.now)}</b></span><span class="delta ${good ? "up" : "down"}">${x.r > 0 ? "▲" : "▼"} ${Math.abs(x.r * 100).toFixed(0)}%</span></button>`;
+    };
+    const ups = list.filter((x) => (x.r > 0) !== UP_IS_BAD.has(x.key)).slice(0, 6), downs = list.filter((x) => (x.r > 0) === UP_IS_BAD.has(x.key)).slice(0, 6);
+    return `<div class="grid movers-grid">
+      <div class="card w6"><h3>Getting better</h3><p class="desc">Against ${esc(periodLabel(m2))}, biggest first.</p>${ups.map(row).join("") || empty("Nothing improved by 5% or more.")}</div>
+      <div class="card w6"><h3>Getting worse</h3><p class="desc">Worth a look: click one to open its chart.</p>${downs.map(row).join("") || empty("Nothing got worse by 5% or more.")}</div>
+    </div>`;
   }
   const wall = () => WALL.map(([name, keys]) => `<h3 class="wall-h">${name}</h3><div class="wall">${keys.map(mini).join("")}</div>`).join("");
 
