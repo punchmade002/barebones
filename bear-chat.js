@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=33"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=35"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -217,6 +217,7 @@
     });
     // A question box's answer is kept with the chat as it's typed, so a reload or re-render doesn't lose it.
     panel.addEventListener("input", (e) => {
+      if (e.target.classList.contains("ls-answer") && lesson) { lesson.draft = e.target.value; saveLesson(); return; } // kept through re-renders and reloads
       const [at, k, i] = (e.target.dataset.qa || "").split(".").map(Number);
       const box = items[at]?.extras?.[k];
       if (box?.type !== "questions" || !Number.isInteger(i) || box.sent) return;
@@ -695,7 +696,7 @@
   // student types at a step and marks the lesson's boxes (on Sonnet), told the step's aim and model answer. One step at
   // a time: Carry on moves on. Kept for the tab, so a reload carries on. Starts from a chip in an empty chat.
   const LESSONS = {
-    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=6", "./lessons/biology-osmosis.js?v=5"] },
+    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=7", "./lessons/biology-osmosis.js?v=7"] },
   };
   const lessonKey = `bb_bear_lesson_${subject}`;
   let lesson = (() => {
@@ -941,6 +942,11 @@
     const replyAt = ansAt >= 0 ? items.findIndex((m, i) => i > ansAt && m.role === "assistant") : -1;
     const reply = items[replyAt];
     const beats = step.content.trim().split(/\n{2,}/);
+    // A choice step whose question ends what Bear says: that sentence moves into the card, apart from the teaching.
+    const ck = (step.extras || []).find((e) => e.type === "choices");
+    const qm = t.type === "choice" && ck && !ck.title ? beats.at(-1).match(/(^|[.!:]\s+)([^.!:]*\?)\s*$/) : null;
+    const ask = qm ? qm[2] : "";
+    if (qm) { const rest = beats.at(-1).slice(0, qm.index + qm[1].length).trim(); if (rest) beats[beats.length - 1] = rest; else beats.pop(); }
     const redo = lesson.back != null;
     const shown = Math.min(lesson.beat ?? beats.length - 1, beats.length - 1);
     const done = shown >= beats.length - 1;
@@ -953,15 +959,15 @@
 
     const part = x.part || 1, partName = d.parts?.[part];
     const head = `<header class="ls-head${inCls(fresh.step)}"><div class="ls-bear" aria-hidden="true"></div><div class="ls-titles">
-      <p class="ls-kicker">${redo ? "Second go" : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
+      <p class="ls-kicker">${redo ? "Review" : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
       <h2 class="ls-title">${esc(x.title || d.title)}</h2></div></header>`;
     const pics = extrasHtml({ extras: (step.extras || []).filter((e) => e.type === "visual" || e.type === "img") }, stepAt);
-    const body = beats.slice(0, shown + 1).map((b, i) => `<div class="ls-beat${i < shown ? " is-read" : ""}${inCls(fresh.step ? i === 0 : fresh.beat && i === shown)}">${paragraphs(b)}</div>${i === 0 && pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : ""}`).join("");
+    const body = (beats.length ? "" : pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : "") + beats.slice(0, shown + 1).map((b, i) => `<div class="ls-beat${i < shown ? " is-read" : ""}${inCls(fresh.step ? i === 0 : fresh.beat && i === shown)}">${paragraphs(b)}</div>${i === 0 && pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : ""}`).join("");
 
     let task = "";
     if (done && t.type !== "next") {
       const k = (step.extras || []).findIndex((e) => e.type === (t.type === "choice" ? "choices" : "questions"));
-      const inner = t.type === "choice" && k >= 0 ? choicesHtml(step.extras[k], stepAt, k)
+      const inner = t.type === "choice" && k >= 0 ? `${ask ? `<p class="ls-q">${esc(ask)}</p>` : ""}${choicesHtml(step.extras[k], stepAt, k)}`
         : t.type === "questions" && k >= 0 ? questionsHtml(step.extras[k], stepAt, k)
         : `<p class="ls-q">${esc(items[promptAt]?.content || t.prompt || "")}</p>${ansAt >= 0
           ? `<div class="ls-mine"><span>Your answer</span>${paragraphs(items[ansAt].content)}</div>`
@@ -983,7 +989,7 @@
     const go = !done ? `<button type="button" class="ls-go" data-act="lesson-beat">Continue</button>`
       : lesson.wait === "next" && !pending && !error ? `<button type="button" class="ls-go${inCls(fresh.fb || (fresh.task && t.type === "next"))}" data-act="lesson-next">${esc(t.label || "Continue")}</button>` : "";
     const asking = panel.classList.contains("bl-asking");
-    return `<div class="ls">${mileAt >= 0 ? mileHtml(items[mileAt]) : ""}${head}<div class="ls-body">${body}</div>${task}${fb}${aside}${status}
+    return `<div class="ls">${mileAt >= 0 ? (fresh.step ? `<div class="bl-new">${mileHtml(items[mileAt])}</div>` : mileHtml(items[mileAt])) : ""}${head}<div class="ls-body">${body}</div>${task}${fb}${aside}${status}
       <div class="ls-foot">${go}<button type="button" class="ls-ask" data-act="lesson-ask" aria-expanded="${asking}">${asking ? "Hide the question box" : "Ask Bear a question"}</button></div></div>`;
   }
   // Bear stands by the heading. The same sprite is moved in after each render, so his animation doesn't restart.

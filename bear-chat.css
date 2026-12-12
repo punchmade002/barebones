@@ -609,3 +609,59 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
   .bl-vis *, .bl-new > *, .bl-new *, .bl-option, .bl-fill, .bl-fill::after, .bl-streak, .bl-xp b, .bear-mascot.bl-hop { animation: none !important; transition: none !important; }
   .bl-vis .trav, .bl-spark, .bl-confetti, .bl-float { display: none; }
 }
+
+/* ── Lesson stage: one step on screen at a time (bear-chat.js stageHtml) ── */
+.bear-panel.bl-staged:not(.bl-asking) .bear-bar { display: none; } /* the chat bar and Bear's strip: back with "Ask Bear a question" */
+.bear-panel.bl-staged .bear-log { padding: 0; gap: 0; }
+.ls { display: flex; flex-direction: column; gap: 1.1rem; width: 100%; max-width: 40rem; min-height: 100%; margin: 0 auto; padding: 1.25rem 1.25rem 0; }
+.ls-head { display: flex; align-items: center; gap: 0.75rem; }
+.ls-bear { flex: none; width: 48px; height: 48px; display: grid; place-items: end center; }
+.ls-titles { min-width: 0; }
+.ls-kicker { margin: 0 0 0.15rem; color: var(--accent-strong, var(--accent)); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.ls-title { margin: 0; color: var(--ink); font-size: clamp(1.35rem, 5vw, 1.7rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
+.ls-body { display: grid; gap: 0.85rem; }
+.ls-beat { color: var(--ink); font-size: 1.04rem; line-height: 1.6; transition: opacity 0.4s var(--ease, ease); }
+.ls-beat p { margin: 0; }
+.ls-beat p + p { margin-top: 0.6rem; }
+.ls-beat.is-read { opacity: 0.55; } /* what's been read steps back; the newest paragraph is the one to look at */
+.ls-pic .bear-extra { margin: 0; }
+.ls-task { position: relative; margin-top: 0.4rem; padding: 1.5rem 1.1rem 1.1rem; border: 2px solid var(--accent-edge, var(--accent)); border-radius: 18px; background: var(--accent-xlight); box-shadow: 0 4px 0 var(--accent-edge, var(--accent)); }
+.ls-your { position: absolute; top: -0.75rem; left: 1rem; margin: 0; padding: 0.2rem 0.7rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.ls-task .bear-extra { margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+.ls-task .bear-extra-title, .ls-q { margin: 0 0 0.85rem; color: var(--ink); font-size: 1.08rem; font-weight: 650; line-height: 1.45; }
+.ls-answer { width: 100%; box-sizing: border-box; min-height: 5.5rem; padding: 0.75rem 0.85rem; border: 1.5px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; }
+.ls-answer:focus { outline: none; border-color: var(--accent); }
+.ls-check { margin-top: 0.7rem; width: 100%; min-height: 2.9rem; border: 0; border-radius: 12px; background: var(--ink); color: var(--panel); font: inherit; font-weight: 700; cursor: pointer; }
+.ls-check:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+.ls-mine { padding: 0.7rem 0.85rem; border-radius: 12px; background: var(--panel); color: var(--ink); line-height: 1.5; }
+.ls-mine span { display: block; margin-bottom: 0.25rem; color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.ls-mine p { margin: 0; }
+.ls-feedback { display: grid; gap: 0.6rem; padding: 1rem 1.1rem; border-radius: 16px; border-left: 5px solid var(--line); background: var(--panel-2); color: var(--ink); line-height: 1.55; }
+.ls-feedback.is-right { border-left-color: var(--success); background: color-mix(in srgb, var(--success) 10%, var(--panel)); }
+.ls-feedback.is-partly { border-left-color: #f59e0b; background: color-mix(in srgb, #f59e0b 10%, var(--panel)); }
+.ls-feedback.is-not { border-left-color: var(--danger); background: color-mix(in srgb, var(--danger) 8%, var(--panel)); }
+.ls-feedback .bl-verdict, .ls-feedback .bl-score { margin: 0; }
+.ls-fb-text p { margin: 0; }
+.ls-fb-text p + p { margin-top: 0.55rem; }
+.ls .bear-msg { max-width: 100%; }
+.ls .bear-msg.from-student { align-self: flex-end; max-width: 85%; }
+.ls-foot { position: sticky; bottom: 0; z-index: 2; display: grid; gap: 0.35rem; margin-top: auto; padding: 1.1rem 0 calc(0.9rem + env(safe-area-inset-bottom)); background: linear-gradient(to bottom, transparent, var(--panel) 1.1rem); }
+.ls-go { width: 100%; min-height: 3.2rem; border: 0; border-radius: 14px; background: var(--accent); color: #fff; font: inherit; font-size: 1.02rem; font-weight: 700; letter-spacing: 0.01em; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 65%, #000); cursor: pointer; transition: transform 0.08s, box-shadow 0.08s; }
+.ls-go:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 65%, #000); }
+.ls-go:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
+.ls-ask { justify-self: center; padding: 0.35rem 0.6rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.ls-ask:hover { color: var(--ink); }
+.ls-ask:focus-visible { outline: 2px solid var(--ink); }
+.ls-in { animation: ls-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ls-head.ls-in .ls-title { animation: ls-in 0.5s 0.05s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ls-pic.ls-in { animation-delay: 0.15s; }
+.ls-task.ls-in { animation: ls-pop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+.ls-go.ls-in { animation: ls-pop 0.45s 0.15s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+@keyframes ls-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes ls-pop { from { opacity: 0; transform: translateY(10px) scale(0.96); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .ls-in, .ls-head.ls-in .ls-title, .ls-task.ls-in, .ls-go.ls-in { animation: none; }
+}
+.ls-beat, .ls-task, .ls-feedback, .ls-foot ~ * { scroll-margin-bottom: 7rem; } /* clear of the sticky Continue bar when scrolled to */
+.ls-head { scroll-margin-top: 1rem; }
+.ls:has(.bl-mile) .ls-head .ls-bear { display: none; } /* the milestone card has its own Bear */
