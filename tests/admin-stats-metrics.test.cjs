@@ -142,6 +142,17 @@ test("learning, tests, people, habits and community from the study export", () =
   assert.deepEqual([m.support.total, m.support.open, m.support.replyHours, m.support.seenRate], [2, 1, 3, 1]);
   assert.deepEqual([m.papers.papers, m.papers.inkers, m.papers.recent, m.papers.top[0]], [3, 2, 2, { key: "LC003.pdf", value: 2 }]);
   assert.equal(m.snapshots.at(-1).cards, 6);
+  const yday = m.history.find((g) => g.day === m.today - 1);
+  assert.deepEqual([yday.passRate, yday.cardAccuracy, yday.examRate, yday.timeUsed], [0.5, 9 / 12, 0.6, 0.75]);
+  assert.equal(m.history.find((g) => g.day === m.today - 1).treeScore, 400); // 300 and 500
+});
+
+test("snapshot charts get one point per day, with gaps left empty", () => {
+  const m = compute({ ...raw, snapshots: [[ago(5), { cards: 1, streaks: 2, streak_days: 6 }], [ago(1), { cards: 3 }]] }, 30, NOW, {});
+  assert.equal(m.snapSeries.length, 6); // day 5 ago through today
+  assert.equal(m.snapSeries[0].avg_streak, 3);
+  assert.equal(m.snapSeries[1].cards, undefined); // nothing recorded 4 days ago
+  assert.equal(m.snapSeries[4].cards, 3);
 });
 
 test("an export from before the study data still works", () => {

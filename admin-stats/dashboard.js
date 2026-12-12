@@ -179,10 +179,10 @@
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("Tests taken", num(T.count), null, `${num(T.takers)} students · ${T.perTaker == null ? "—" : T.perTaker.toFixed(1)} each`, "tests")}
           ${kpi("Average score", T.avg == null ? "—" : `${Math.round(T.avg)}%`, null, "across every test this period", "testScore")}
-          ${kpi("Pass rate", pct(T.passRate), null, "scored 70% or more")}
-          ${kpi("Flashcard accuracy", pct(T.cardAccuracy), null, "flashcard questions right")}
-          ${kpi("Exam marks", pct(T.examRate), null, "of exam-question marks earned")}
-          ${kpi("Time used", pct(T.timeUsed), null, "median share of the time allowed")}
+          ${kpi("Pass rate", pct(T.passRate), null, "scored 70% or more", "passRate")}
+          ${kpi("Flashcard accuracy", pct(T.cardAccuracy), null, "flashcard questions right", "cardAccuracy")}
+          ${kpi("Exam marks", pct(T.examRate), null, "of exam-question marks earned", "examRate")}
+          ${kpi("Time used", pct(T.timeUsed), null, "median share of the time allowed", "timeUsed")}
         </div>
         <div class="grid">
           ${card("", "Scores", "Tests by score.", columns(T.scores, "tests"))}
@@ -217,9 +217,9 @@
       ${chapter("Habits", `
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("On a streak", num(H.live), null, "opened the app today or yesterday", "streaks")}
-          ${kpi("Week-long streaks", num(H.week), null, "7 days or more in a row")}
-          ${kpi("Average streak", H.avgLive == null ? "—" : `${H.avgLive.toFixed(1)}d`, null, "of students on a streak")}
-          ${kpi("Longest streak ever", `${num(H.best)}d`, null, "best run by any student")}
+          ${kpi("Week-long streaks", num(H.week), null, "7 days or more in a row", "weekStreaks")}
+          ${kpi("Average streak", H.avgLive == null ? "—" : `${H.avgLive.toFixed(1)}d`, null, "of students on a streak", "avgStreak")}
+          ${kpi("Longest streak ever", `${num(H.best)}d`, null, "best run by any student", "bestStreak")}
         </div>
         <div class="grid">
           ${card("", "Streaks running now", "Students on a streak, by days in a row.", columns(H.liveDist, "students", "days"))}
@@ -228,11 +228,11 @@
 
       ${chapter("Who they are", `
         <div class="kpis" style="margin-bottom:16px">
-          ${kpi("Answered sign-up questions", pct(P.onboarded / (P.studyRows || 1)), null, `${num(P.onboarded)} of ${num(P.studyRows)} students`)}
+          ${kpi("Answered sign-up questions", pct(P.onboarded / (P.studyRows || 1)), null, `${num(P.onboarded)} of ${num(P.studyRows)} students`, "onboarded")}
           ${kpi("Did it on day one", pct(P.onboardSameDay), null, "answered on the day they joined")}
           ${kpi("Subjects each", P.subjectsMedian == null ? "—" : String(P.subjectsMedian), null, "median subjects chosen")}
-          ${kpi("Email confirmed", P.confirmed == null ? "—" : pct(P.confirmed / (t.users || 1)), null, P.confirmed == null ? "rerun analytics.sql" : `${num(P.confirmed)} accounts`)}
-          ${kpi("Hid a subject", num(P.hiders), null, "turned at least one subject off")}
+          ${kpi("Email confirmed", P.confirmed == null ? "—" : pct(P.confirmed / (t.users || 1)), null, P.confirmed == null ? "rerun analytics.sql" : `${num(P.confirmed)} accounts`, "confirmed")}
+          ${kpi("Hid a subject", num(P.hiders), null, "turned at least one subject off", "hiders")}
         </div>
         <div class="grid">
           ${card("w4", "School year", "From the sign-up questions.", hbars(P.years.map((r) => ({ label: YEARS[r.key] || r.key, value: r.value, text: num(r.value), color: "var(--s1)" }))))}
@@ -247,9 +247,9 @@
       ${chapter("Study tools", `
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("Using Crunch", num(X.crunchers), null, "students with Crunch on somewhere", "crunchers")}
-          ${kpi("Average cut", X.cutAvg == null ? "—" : `${Math.round(X.cutAvg)}%`, null, "of the course crunched away")}
-          ${kpi("English picks", num(X.englishPicks), null, `texts and poets · ${num(X.englishUsers)} students`)}
-          ${kpi("Quotes added", num(X.quotes), null, `${num(X.quotesLearned)} learned`)}
+          ${kpi("Average cut", X.cutAvg == null ? "—" : `${Math.round(X.cutAvg)}%`, null, "of the course crunched away", "cutAvg")}
+          ${kpi("English picks", num(X.englishPicks), null, `texts and poets · ${num(X.englishUsers)} students`, "englishPicks")}
+          ${kpi("Quotes added", num(X.quotes), null, `${num(X.quotesLearned)} learned`, "quotes")}
         </div>
         <div class="grid">
           ${card("", "Crunch, by subject", "Students with Crunch switched on.", hbars(X.crunchBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
@@ -259,10 +259,10 @@
       ${chapter("Community", `
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("Treehouse plays", num(C.plays), null, `${num(C.players)} players · ${num(C.regulars)} on 3+ days`, "treehouse")}
-          ${kpi("Treehouse score", C.avgScore == null ? "—" : num(C.avgScore), null, "average, out of 600")}
+          ${kpi("Treehouse score", C.avgScore == null ? "—" : num(C.avgScore), null, "average, out of 600", "treeScore")}
           ${kpi("Leaderboard points", num(C.points), null, `${num(C.weekPoints)} this week`, "points")}
-          ${kpi("On the public board", pct(C.public / (C.boardPlayers || 1)), null, `${num(C.public)} of ${num(C.boardPlayers)} players`)}
-          ${kpi("Dressed bears", num(C.dressed), null, "wearing at least one accessory")}
+          ${kpi("On the public board", pct(C.public / (C.boardPlayers || 1)), null, `${num(C.public)} of ${num(C.boardPlayers)} players`, "publicRate")}
+          ${kpi("Dressed bears", num(C.dressed), null, "wearing at least one accessory", "dressed")}
           ${kpi("Friendships", num(C.friendships), null, `${num(C.withFriend)} students have a friend`, "friendships")}
           ${kpi("Friend requests waiting", num(C.pending), null, `${pct(C.acceptRate)} of requests accepted`, "requests")}
         </div>
@@ -290,12 +290,12 @@
       ${chapter("Money", `
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("Run rate", eur(t.mrr), null, `${eur(t.mrr * 12)} a year`, "mrr")}
-          ${kpi("Per paying student", $$.arpu == null ? "—" : eur($$.arpu), null, "monthly, on average")}
+          ${kpi("Per paying student", $$.arpu == null ? "—" : eur($$.arpu), null, "monthly, on average", "arpu")}
           ${kpi("Paying", num(t.payingNow), null, `${num(t.trialing)} on trial`, "paying")}
           ${kpi("Renewing soon", num($$.renewing), null, "paid plans renewing in 30 days")}
           ${kpi("Trials ending", num($$.trialEnding), null, "in the next 7 days")}
-          ${kpi("Payment problems", num($$.pastDue), null, "plans past due")}
-          ${kpi("Cancelled", num($$.cancelled), null, "plans ended, all time")}
+          ${kpi("Payment problems", num($$.pastDue), null, "plans past due", "pastDue")}
+          ${kpi("Cancelled", num($$.cancelled), null, "plans ended, all time", "cancelled")}
         </div>
         <div class="grid">
           ${card("w12", "Plans", "Active and trialing subscriptions.", plans(m))}
@@ -304,7 +304,7 @@
       ${chapter("Feedback and papers", `
         <div class="kpis">
           ${kpi("Feedback sent", num(S.inRange), null, `${num(S.total)} all time · ${num(S.senders)} students`, "feedback")}
-          ${kpi("Waiting for a reply", num(S.open), null, "open feedback")}
+          ${kpi("Waiting for a reply", num(S.open), null, "open feedback", "feedbackOpen")}
           ${kpi("Reply time", S.replyHours == null ? "—" : S.replyHours < 48 ? `${S.replyHours.toFixed(1)}h` : `${(S.replyHours / 24).toFixed(1)}d`, null, "median, sent to answered")}
           ${kpi("Replies read", pct(S.seenRate), null, "students who saw the answer")}
           ${kpi("Papers marked up", num(PP.papers), null, `${num(PP.inkers)} students · ${num(PP.recent)} touched this period`, "inked")}
@@ -355,14 +355,34 @@
     ticked: { title: "Flashcards ticked off", desc: "All flashcards students have ticked off, as it stood each day.", snap: true, lines: [["cards", "Cards"]] },
     topicsDone: { title: "Topics passed", desc: "Topics passed in a test at least once, as it stood each day.", snap: true, lines: [["topics", "Topics"]] },
     mastered: { title: "Topics mastered", desc: "Topics at the top level, as it stood each day.", snap: true, lines: [["mastered", "Mastered"]] },
-    notes: { title: "Notes chapters opened", desc: "Notes chapters students have opened, as it stood each day.", snap: true, lines: [["notes", "Chapters"]] },
-    own: { title: "Own flashcards", desc: "Flashcards students have written, as it stood each day.", snap: true, lines: [["own_cards", "Cards"]] },
+    notes: { title: "Notes chapters opened", desc: "Notes chapters opened, and students who read notes, as it stood each day.", snap: true, lines: [["notes", "Chapters"], ["note_readers", "Students"]] },
+    own: { title: "Own flashcards", desc: "Flashcards students have written, and the students writing them, as it stood each day.", snap: true, lines: [["own_cards", "Cards"], ["own_makers", "Students"]] },
     streaks: { title: "On a streak", desc: "Students on a login streak, and the days those streaks add up to.", snap: true, lines: [["streaks", "Students"], ["streak_days", "Streak days"]] },
     crunchers: { title: "Using Crunch", desc: "Students with Crunch switched on, each day.", snap: true, lines: [["crunchers", "Students"]] },
     points: { title: "Leaderboard points", desc: "Points learned across every player, each day.", snap: true, lines: [["points", "Points"]] },
     friendships: { title: "Friendships", desc: "Accepted friendships, as it stood each day.", snap: true, lines: [["friendships", "Friendships"]] },
     requests: { title: "Friend requests waiting", desc: "Requests not yet accepted, each day.", snap: true, lines: [["requests", "Waiting"]] },
-    inked: { title: "Papers marked up", desc: "Exam papers with a student's drawing or typing on them, each day.", snap: true, lines: [["inked", "Papers"]] },
+    inked: { title: "Papers marked up", desc: "Exam papers with markup, and the students who made it, each day.", snap: true, lines: [["inked", "Papers"], ["inkers", "Students"]] },
+    passRate: { title: "Pass rate", desc: "Share of each day's tests scoring 70% or more.", lines: [["passRate", "Passed"]], fmt: pct, minTop: 1 },
+    cardAccuracy: { title: "Flashcard accuracy", desc: "Share of flashcard questions answered right, each day.", lines: [["cardAccuracy", "Right"]], fmt: pct, minTop: 1 },
+    examRate: { title: "Exam marks", desc: "Share of exam-question marks earned, each day.", lines: [["examRate", "Marks"]], fmt: pct, minTop: 1 },
+    timeUsed: { title: "Time used", desc: "Median share of the time allowed that each day's tests took.", lines: [["timeUsed", "Time used"]], fmt: pct, minTop: 1 },
+    treeScore: { title: "Treehouse score", desc: "Average Treehouse score each day, out of 600.", lines: [["treeScore", "Average score"]], minTop: 100 },
+    arpu: { title: "Per paying student", desc: "Run rate divided by paying students, each day.", lines: [["arpu", "Per student"]], fmt: eur, minTop: 10 },
+    weekStreaks: { title: "Week-long streaks", desc: "Students on a streak of 7 days or more, each day.", snap: true, lines: [["week_streaks", "Students"]] },
+    avgStreak: { title: "Average streak", desc: "Average length of the streaks running, each day.", snap: true, lines: [["avg_streak", "Days"]], fmt: (v) => (v == null ? "—" : `${v.toFixed(1)}d`) },
+    bestStreak: { title: "Longest streak ever", desc: "The best run by any student, as it stood each day.", snap: true, lines: [["best_streak", "Days"]] },
+    onboarded: { title: "Answered sign-up questions", desc: "Share of students who had answered them, each day.", snap: true, lines: [["onboarded_rate", "Answered"]], fmt: pct, minTop: 1 },
+    confirmed: { title: "Email confirmed", desc: "Share of accounts with a confirmed email, each day.", snap: true, lines: [["confirmed_rate", "Confirmed"]], fmt: pct, minTop: 1 },
+    hiders: { title: "Hid a subject", desc: "Students with at least one subject turned off, each day.", snap: true, lines: [["hiders", "Students"]] },
+    cutAvg: { title: "Average cut", desc: "Average share cut by Crunch settings that are on, each day.", snap: true, lines: [["cut_avg", "Cut"]], fmt: (v) => (v == null ? "—" : `${Math.round(v)}%`), minTop: 50 },
+    englishPicks: { title: "English picks", desc: "Texts and poets chosen across all students, each day.", snap: true, lines: [["english_picks", "Picks"]] },
+    quotes: { title: "Quotes", desc: "English quotes added, and learned, each day.", snap: true, lines: [["quotes", "Added"], ["quotes_learned", "Learned"]] },
+    publicRate: { title: "On the public board", desc: "Share of leaderboard players shown publicly, each day.", snap: true, lines: [["public_rate", "Public"]], fmt: pct, minTop: 1 },
+    dressed: { title: "Dressed bears", desc: "Players whose bear wears an accessory, each day.", snap: true, lines: [["dressed", "Bears"]] },
+    pastDue: { title: "Payment problems", desc: "Plans past due, each day.", snap: true, lines: [["past_due", "Past due"]] },
+    cancelled: { title: "Cancelled", desc: "Plans ended, as it stood each day.", snap: true, lines: [["cancelled", "Cancelled"]] },
+    feedbackOpen: { title: "Waiting for a reply", desc: "Open feedback, each day.", snap: true, lines: [["feedback_open", "Open"]] },
   };
   const dlg = $("zoom");
   let zoomKey = null;
@@ -394,7 +414,7 @@
       <p class="sub">${sub}</p>
       <p class="desc">${z.desc}</p>
       ${z.snap ? snapNote(m) : ""}
-      ${lineChart(z.snap ? m.snapshots.filter((p) => !m.ranged || p.day >= m.from) : z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
+      ${lineChart(z.snap ? m.snapSeries : z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
     if (!dlg.open) dlg.showModal();
   }
   dlg.addEventListener("click", (e) => {
@@ -732,11 +752,23 @@
       tests_passed: total((r) => r[2]), points: players.reduce((a, p) => a + p[1], 0), players: players.length,
       public: players.filter((p) => p[4]).length, friendships: friends.filter((f) => f[2]).length,
       requests: friends.filter((f) => !f[2]).length, inked: ink.length,
+      week_streaks: study.filter((r) => r[13] && M.dayNum(M.localDay(now)) - M.dayNum(r[13][2]) <= 1 && r[13][0] >= 7).length,
+      best_streak: Math.max(0, ...study.map((r) => (r[13] ? r[13][1] : 0))),
+      note_readers: study.filter((r) => r[3] > 0).length, own_makers: study.filter((r) => Object.keys(r[9]).length).length,
+      hiders: study.filter((r) => r[8].length).length,
+      cut_avg: (() => { const c = study.flatMap((r) => Object.values(r[10]).filter(([on]) => on).map(([, cut]) => cut)); return c.length ? c.reduce((a, b) => a + b, 0) / c.length : null; })(),
+      english_picks: total((r) => (r[11] ? r[11][0] : 0)), quotes: total((r) => (r[11] ? r[11][1] : 0)), quotes_learned: total((r) => (r[11] ? r[11][2] : 0)),
+      accounts: users.length, confirmed: users.filter((u) => u[5]).length,
+      past_due: plans.filter((p) => p[2] === "past_due").length, cancelled: plans.filter((p) => p[2] === "canceled").length,
+      dressed: players.filter((p) => p[5].length).length, inkers: new Set(ink.map((i) => i[0])).size,
+      feedback_open: feedback.filter((f) => f[1] === "open").length,
     };
     const snapshots = [];
     for (let d = 44; d >= 0; d--) {
       const f = 1 - d / 70 + (rnd() - 0.5) * 0.02;
-      snapshots.push([M.localDay(now - d * DAYMS), Object.fromEntries(Object.entries(today).map(([k, v]) => [k, d ? Math.round(v * f) : v]))]);
+      // Rates and records don't scale with growth; counts do.
+      const steady = new Set(["cut_avg", "best_streak"]);
+      snapshots.push([M.localDay(now - d * DAYMS), Object.fromEntries(Object.entries(today).map(([k, v]) => [k, d && v != null && !steady.has(k) ? Math.round(v * f) : v]))]);
     }
     return {
       users, sessions, plans, study, tests, treehouse, players, friends, feedback, ink, snapshots,

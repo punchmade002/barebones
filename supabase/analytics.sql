@@ -145,18 +145,41 @@ begin
     -- A streak is alive if the student opened the app today or yesterday.
     'streaks', count(*) filter (where s.data->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' and s.data->'loginStreak'->>'last' >= to_char(today - 1, 'YYYY-MM-DD')),
     'streak_days', coalesce(sum(public.analytics_num(s.data->'loginStreak'->'count')) filter (where s.data->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' and s.data->'loginStreak'->>'last' >= to_char(today - 1, 'YYYY-MM-DD')), 0),
-    'tests_passed', coalesce(sum(public.analytics_num(s.data->'testsCompleted')), 0)
+    'week_streaks', count(*) filter (where s.data->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' and s.data->'loginStreak'->>'last' >= to_char(today - 1, 'YYYY-MM-DD') and public.analytics_num(s.data->'loginStreak'->'count') >= 7),
+    'best_streak', coalesce(max(public.analytics_num(s.data->'loginStreak'->'best')), 0),
+    'tests_passed', coalesce(sum(public.analytics_num(s.data->'testsCompleted')), 0),
+    'note_readers', count(*) filter (where public.analytics_len(s.data->'viewedNotesByChapter') > 0),
+    'own_makers', count(*) filter (where exists (select 1 from jsonb_each(public.analytics_obj(s.data->'ownCards')) o(k, v) where public.analytics_len(v) > 0)),
+    'hiders', count(*) filter (where public.analytics_len(s.data->'disabledSubjects') > 0),
+    'cut_avg', (select avg(public.analytics_num(v->'cut')) from public.study_states s2, jsonb_each(public.analytics_obj(s2.data->'crunch')) c(k, v) where v->'on' = 'true'::jsonb),
+    'english_picks', coalesce(sum(case when jsonb_typeof(s.data->'english') = 'object' then
+        (case when coalesce(s.data->'english'->>'single', '') <> '' then 1 else 0 end) + public.analytics_len(s.data->'english'->'poets') + public.analytics_len(s.data->'english'->'comparative') end), 0),
+    'quotes', coalesce(sum(case when jsonb_typeof(s.data->'english') = 'object' then public.analytics_len(s.data->'english'->'quotes') end), 0),
+    'quotes_learned', coalesce(sum(case when jsonb_typeof(s.data->'english') = 'object' then public.analytics_len(s.data->'english'->'learned') end), 0)
   ) into snap
   from public.study_states s;
 
+  snap := snap || (select jsonb_build_object(
+    'accounts', count(*),
+    'confirmed', count(*) filter (where a.email_confirmed_at is not null)
+  ) from public.profiles p left join auth.users a on a.id = p.id);
+  snap := snap || (select jsonb_build_object(
+    'past_due', count(*) filter (where status = 'past_due'),
+    'cancelled', count(*) filter (where status in ('canceled', 'expired'))
+  ) from public.entitlements);
+
   if to_regclass('public.leaderboard_players') is not null then
-    snap := snap || (select jsonb_build_object('points', coalesce(sum(points), 0), 'players', count(*), 'public', count(*) filter (where is_public)) from public.leaderboard_players);
+    snap := snap || (select jsonb_build_object('points', coalesce(sum(points), 0), 'players', count(*), 'public', count(*) filter (where is_public),
+      'dressed', count(*) filter (where cardinality(accessories) > 0)) from public.leaderboard_players);
   end if;
   if to_regclass('public.friendships') is not null then
     snap := snap || (select jsonb_build_object('friendships', count(*) filter (where accepted), 'requests', count(*) filter (where not accepted)) from public.friendships);
   end if;
   if to_regclass('public.paper_ink') is not null then
-    snap := snap || (select jsonb_build_object('inked', count(*)) from public.paper_ink);
+    snap := snap || (select jsonb_build_object('inked', count(*), 'inkers', count(distinct user_id)) from public.paper_ink);
+  end if;
+  if to_regclass('public.feedback') is not null then
+    snap := snap || (select jsonb_build_object('feedback_open', count(*) filter (where status = 'open')) from public.feedback);
   end if;
 
   insert into public.analytics_daily (day, data, at) values (today, snap, now())
@@ -198,7 +221,12 @@ begin
     raise exception 'Only admins can read analytics.';
   end if;
 
-  perform public.analytics_snapshot();
+  -- A snapshot that fails must never stop the dashboard loading.
+  begin
+    perform public.analytics_snapshot();
+  exception when others then
+    raise warning 'analytics_snapshot failed: %', sqlerrm;
+  end;
 
   result := jsonb_build_object(
     'generated_at', now(),
@@ -243,9 +271,12 @@ begin
         public.analytics_num(e->'exam'->'earned'), public.analytics_num(e->'exam'->'total')))
       from public.study_states s,
         jsonb_array_elements(case when jsonb_typeof(s.data->'testHistory') = 'array' then s.data->'testHistory' else '[]' end) e
-      where jsonb_typeof(e) = 'object' and public.analytics_num(e->'at') is not null), '[]'),
-    'snapshots', coalesce((select jsonb_agg(jsonb_build_array(day, data) order by day) from public.analytics_daily), '[]')
+      where jsonb_typeof(e) = 'object' and public.analytics_num(e->'at') is not null), '[]')
   );
+
+  if to_regclass('public.analytics_daily') is not null then
+    result := result || jsonb_build_object('snapshots', coalesce((select jsonb_agg(jsonb_build_array(day, data) order by day) from public.analytics_daily), '[]'));
+  end if;
 
   if to_regclass('public.treehouse_scores') is not null then
     result := result || jsonb_build_object('treehouse', coalesce((select jsonb_agg(jsonb_build_array(user_id, day, subject, score, created_at)) from public.treehouse_scores), '[]'));
@@ -266,12 +297,13 @@ begin
 end;
 $$;
 
--- Daily snapshot at 00:05 Irish time-ish (UTC), if pg_cron is switched on
--- (Database → Extensions → pg_cron). Without it, snapshots are taken whenever the dashboard loads.
+-- Daily snapshot near the end of the Irish day (22:55 UTC is 22:55 or 23:55 in Dublin), if pg_cron
+-- is switched on (Database → Extensions → pg_cron). Without it, snapshots are taken whenever the
+-- dashboard loads, and days nobody opens it are left as gaps.
 do $$
 begin
   if exists (select 1 from pg_extension where extname = 'pg_cron') then
-    perform cron.schedule('analytics-snapshot', '5 0 * * *', 'select public.analytics_snapshot()');
+    perform cron.schedule('analytics-snapshot', '55 22 * * *', 'select public.analytics_snapshot()');
   end if;
 end;
 $$;

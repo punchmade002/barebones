@@ -243,7 +243,7 @@
         day: d, users: usersOn(d), signups: p.signups, dau: p.dau,
         wau: wauOn.get(d) || 0, mau: mauD, stickiness: pct(sum30 / 30, mauD),
         secs: s, perUserDay: p.dau ? s / p.dau : null,
-        paying: payingOn(d), mrr: mrrOn(d),
+        paying: payingOn(d), mrr: mrrOn(d), arpu: payingOn(d) ? mrrOn(d) / payingOn(d) : null,
         visits: v.length,
         visitMedian: v.length ? median(v.map((x) => x[0])) : null,
         visitMean: v.length ? v.reduce((a, x) => a + x[0], 0) / v.length : null,
@@ -314,8 +314,8 @@
     const perDay = new Map(); // day -> counts for the expanded charts
     const bump = (d, key, by = 1) => {
       if (d == null || !inRange(d)) return;
-      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, treehouse: 0, friendRequests: 0, feedback: 0 }).get(d);
-      o[key] += by;
+      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, passed: 0, right: 0, cards: 0, marks: 0, total: 0, ratios: [], treehouse: 0, treeScore: 0, friendRequests: 0, feedback: 0 }).get(d);
+      if (Array.isArray(o[key])) o[key].push(by); else o[key] += by;
     };
 
     // ── Topic -> subject (admin-stats/outcomes.js) ──
@@ -389,7 +389,13 @@
     }));
     const tests = allTests.filter((t) => inRange(t.day));
     const testsBy = new Map();
-    tests.forEach((t) => { inc(testsBy, t.id); bump(t.day, "tests"); if (t.pct != null) { bump(t.day, "scored"); bump(t.day, "testPct", t.pct); } });
+    tests.forEach((t) => {
+      inc(testsBy, t.id);
+      bump(t.day, "tests");
+      if (t.pct != null) { bump(t.day, "scored"); bump(t.day, "testPct", t.pct); if (t.pct >= 70) bump(t.day, "passed"); }
+      bump(t.day, "right", t.right); bump(t.day, "cards", t.cards); bump(t.day, "marks", t.marks); bump(t.day, "total", t.total);
+      if (t.minutes && t.used != null) bump(t.day, "ratios", t.used / (t.minutes * 60));
+    });
     const scored = tests.filter((t) => t.pct != null);
     const bySubjectTests = new Map();
     tests.forEach((t) => { const k = t.subject || "other"; const o = bySubjectTests.get(k) || bySubjectTests.set(k, { n: 0, pct: [] }).get(k); o.n++; if (t.pct != null) o.pct.push(t.pct); });
@@ -474,7 +480,7 @@
     // ── Community: the Treehouse game, the points board and friends ──
     const plays = (raw.treehouse || []).filter((r) => known(r[0])).map((r) => ({ id: r[0], day: dayNum(r[1]), subject: r[2], score: num(r[3]) || 0 }));
     const inPlays = plays.filter((p) => inRange(p.day));
-    inPlays.forEach((p) => bump(p.day, "treehouse"));
+    inPlays.forEach((p) => { bump(p.day, "treehouse"); bump(p.day, "treeScore", p.score); });
     const playDays = new Map();
     inPlays.forEach((p) => (playDays.get(p.id) || playDays.set(p.id, new Set()).get(p.id)).add(p.day));
     const weekMonday = (() => { const d = new Date(nowMs); return dayNum(localDay(nowMs - ((d.getDay() + 6) % 7) * 86400000)); })();
@@ -538,14 +544,37 @@
 
     // ── Daily totals the server snapshots (cards, streaks, friends...): the only history they have ──
     const snapshots = (raw.snapshots || []).map(([day, data]) => ({ day: dayNum(day), ...data })).sort((a, b) => a.day - b.day);
+    // One point per day from the first snapshot, so a day nobody recorded is a gap, not squeezed out.
+    const snapAt = new Map(snapshots.map((p) => [p.day, p]));
+    const snapSeries = [];
+    if (snapshots.length) {
+      for (let d = Math.max(from, snapshots[0].day); d <= today; d++) {
+        const p = snapAt.get(d);
+        snapSeries.push(p ? {
+          ...p,
+          avg_streak: p.streaks ? p.streak_days / p.streaks : null,
+          onboarded_rate: pct(p.onboarded, p.students),
+          public_rate: pct(p.public, p.players),
+          confirmed_rate: pct(p.confirmed, p.accounts),
+        } : { day: d });
+      }
+    }
 
     return {
       testsBy, courseBy,
       byDay: (d) => {
         const o = perDay.get(d);
-        return { tests: o?.tests || 0, testScore: o?.scored ? o.testPct / o.scored : null, treehouse: o?.treehouse || 0, friendRequests: o?.friendRequests || 0, feedback: o?.feedback || 0 };
+        return {
+          tests: o?.tests || 0, testScore: o?.scored ? o.testPct / o.scored : null,
+          passRate: o?.scored ? o.passed / o.scored : null,
+          cardAccuracy: o?.cards ? o.right / o.cards : null,
+          examRate: o?.total ? o.marks / o.total : null,
+          timeUsed: o?.ratios.length ? median(o.ratios) : null,
+          treehouse: o?.treehouse || 0, treeScore: o?.treehouse ? o.treeScore / o.treehouse : null,
+          friendRequests: o?.friendRequests || 0, feedback: o?.feedback || 0,
+        };
       },
-      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots },
+      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots, snapSeries },
     };
   }
 
