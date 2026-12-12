@@ -28,7 +28,7 @@
   const pct = (a, b) => (b ? a / b : null);
   const inc = (map, key, by = 1) => map.set(key, (map.get(key) || 0) + by);
 
-  function compute(raw, rangeDays, nowMs = Date.now()) {
+  function compute(raw, rangeDays, nowMs = Date.now(), outcomes = (typeof window !== "undefined" && window.STATS_OUTCOMES) || {}) {
     const today = dayNum(localDay(nowMs));
     const users = new Map();
     raw.users.forEach(([id, name, joined]) => {
@@ -228,6 +228,7 @@
       });
       return c;
     };
+    const deep = more(raw, { all, users, from, today, inRange, nowMs, outcomes, mrr: mrrOn(today), payingNow });
     const dauOn = rolling(1);
     const wauOn = rolling(7);
     const mauOn = rolling(30);
@@ -247,6 +248,7 @@
         visitMedian: v.length ? median(v.map((x) => x[0])) : null,
         visitMean: v.length ? v.reduce((a, x) => a + x[0], 0) / v.length : null,
         screens: v.length ? median(v.map((x) => x[1])) : null,
+        ...deep.byDay(d),
       };
     });
 
@@ -256,7 +258,7 @@
       .map((u) => {
         const s = [...u.days].reduce((n, [d, v]) => (inRange(d) ? n + v : n), 0);
         const fav = [...u.subjects].sort((a, b) => b[1] - a[1])[0];
-        return { name: u.name, join: u.join, secs: s, days: daysIn(u, from, today), visits: visitCount(u), fav: fav?.[0] || "", last: lastDay(u), paid: payers.has(u.id) };
+        return { name: u.name, join: u.join, secs: s, days: daysIn(u, from, today), visits: visitCount(u), fav: fav?.[0] || "", last: lastDay(u), paid: payers.has(u.id), tests: deep.testsBy.get(u.id) || 0, course: deep.courseBy.get(u.id) ?? null };
       })
       .sort((a, b) => b.secs - a.secs)
       .slice(0, 25);
@@ -285,11 +287,269 @@
       daily, history, activationWeeks, retention, cohortRows, visitBins, hourGrid, devices, deviceSecs,
       subjects: [...subjectSecs].map(([k, v]) => ({ key: k, secs: v, users: subjectUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
       screens: [...screenSecs].map(([k, v]) => ({ key: k, secs: v, users: screenUsers.get(k).size })).sort((a, b) => b.secs - a.secs),
-      lifecycle, slipping, activeDaysDist, subjectsPerUser, planCounts, top,
+      lifecycle, slipping, activeDaysDist, subjectsPerUser, planCounts, top, ...deep.out,
     };
   }
 
-  const api = { compute, dayNum, dayLabel, localDay, median, WEEKDAYS, ACTIVATION_SECONDS, ACTIVATION_DAYS };
+  // Counts students into labelled ranges: edges [0, 1, 5] -> "0", "1–4", "5+".
+  const bins = (values, edges, fmt = (a, b) => (b === Infinity ? `${a}+` : b - a === 1 ? `${a}` : `${a}–${b - 1}`)) =>
+    edges.map((a, i) => {
+      const b = edges[i + 1] ?? Infinity;
+      return { label: fmt(a, b), value: values.filter((v) => v >= a && v < b).length };
+    });
+  const count = (list) => {
+    const m = new Map();
+    list.forEach((k) => k != null && inc(m, k));
+    return [...m].map(([key, value]) => ({ key, value })).sort((a, b) => b.value - a.value);
+  };
+  const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+  const num = (v) => (typeof v === "number" && Number.isFinite(v) ? v : null);
+
+  // Everything beyond time and visits: learning, tests, who students are, habits, the game,
+  // friends, feedback, paper markup and money. Every list is optional, so an older export still works.
+  function more(raw, { all, users, from, today, inRange, nowMs, outcomes, mrr, payingNow }) {
+    const known = (id) => users.has(id);
+    const dayOfMs = (ms) => (ms == null ? null : dayNum(localDay(ms)));
+    const dayOfIso = (iso) => (iso ? dayOfMs(Date.parse(iso)) : null);
+    const perDay = new Map(); // day -> counts for the expanded charts
+    const bump = (d, key, by = 1) => {
+      if (d == null || !inRange(d)) return;
+      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, treehouse: 0, friendRequests: 0, feedback: 0 }).get(d);
+      o[key] += by;
+    };
+
+    // ── Topic -> subject (admin-stats/outcomes.js) ──
+    const topicOf = new Map();
+    const subjectCards = new Map();
+    const subjectTopics = new Map();
+    Object.entries(outcomes).forEach(([subject, list]) => list.forEach(([id, cards]) => {
+      topicOf.set(id, { subject, cards });
+      inc(subjectCards, subject, cards);
+      inc(subjectTopics, subject);
+    }));
+
+    // ── Study state, one row per student ──
+    const study = (raw.study || []).filter((r) => known(r[0])).map((r) => ({
+      id: r[0], saved: r[1], passed: num(r[2]) || 0, notes: num(r[3]) || 0, year: r[4] || null,
+      subjects: r[5] || [], ordinary: r[6] || [], onboarded: r[7] ?? null, hidden: r[8] || [],
+      own: r[9] || {}, crunch: r[10] || {}, english: r[11] || null, theme: r[12] || null,
+      streak: r[13] || null, progress: r[14] || {},
+    }));
+
+    // Learning: cards ticked off, topics done (level 1+ counts every card in the topic, as the app does)
+    const courseBy = new Map();
+    const subjectPct = new Map(); // subject -> [% per student]
+    const levels = [0, 0, 0];
+    let ticked = 0, topicsDone = 0, mastered = 0;
+    study.forEach((st) => {
+      const earned = new Map();
+      Object.entries(st.progress).forEach(([id, [level, learned]]) => {
+        ticked += learned || 0;
+        if (level >= 1) { topicsDone++; levels[Math.min(3, level) - 1]++; }
+        if (level >= 3) mastered++;
+        const t = topicOf.get(id);
+        if (!t) return;
+        // Maths has no flashcards, so its topics are the unit.
+        const got = t.cards ? (level >= 1 ? t.cards : Math.min(learned || 0, t.cards)) : (level >= 1 ? 1 : 0);
+        inc(earned, t.subject, got);
+      });
+      const chosen = st.subjects.filter((k) => !st.hidden.includes(k) && subjectCards.has(k));
+      const mine = new Set([...chosen, ...[...earned.keys()].filter((k) => earned.get(k) > 0)]);
+      let e = 0, t = 0;
+      mine.forEach((k) => {
+        const total = subjectCards.get(k) || subjectTopics.get(k);
+        const p = (earned.get(k) || 0) / total;
+        (subjectPct.get(k) || subjectPct.set(k, []).get(k)).push(p);
+        if (subjectCards.get(k)) { e += earned.get(k) || 0; t += total; }
+      });
+      if (t) courseBy.set(st.id, e / t);
+    });
+    const coursePcts = [...courseBy.values()];
+    const ownCount = (st) => Object.values(st.own).reduce((a, [n]) => a + (n || 0), 0);
+    const ownBySubject = new Map();
+    study.forEach((st) => Object.entries(st.own).forEach(([k, [n]]) => n && inc(ownBySubject, k, n)));
+    const learn = {
+      ticked, topicsDone, mastered, levels,
+      notes: study.reduce((a, st) => a + st.notes, 0),
+      noteReaders: study.filter((st) => st.notes > 0).length,
+      own: study.reduce((a, st) => a + ownCount(st), 0),
+      ownMakers: study.filter((st) => ownCount(st) > 0).length,
+      ownLearned: study.reduce((a, st) => a + Object.values(st.own).reduce((x, [, l]) => x + (l || 0), 0), 0),
+      ownBySubject: [...ownBySubject].map(([key, value]) => ({ key, value })).sort((a, b) => b.value - a.value),
+      learners: coursePcts.filter((p) => p > 0).length,
+      courseMedian: coursePcts.length ? median(coursePcts) : null,
+      courseDist: bins(coursePcts.map((p) => p * 100), [0, 1, 5, 10, 25, 50], (a, b) => (b === Infinity ? `${a}%+` : a === 0 ? "<1%" : `${a}–${b}%`)),
+      bySubject: [...subjectPct].map(([key, ps]) => ({ key, pct: mean(ps), students: ps.length })).sort((a, b) => b.students - a.students),
+    };
+
+    // ── Tests (each student's last 30 are kept, so long-ago tests drop off) ──
+    const allTests = (raw.tests || []).filter((r) => known(r[0]) && num(r[1]) != null).map((r) => ({
+      id: r[0], day: dayOfMs(r[1]), hour: new Date(r[1]).getHours(), subject: r[2], minutes: num(r[3]), used: num(r[4]), pct: num(r[5]),
+      right: num(r[6]) || 0, cards: num(r[7]) || 0, marks: num(r[8]) || 0, total: num(r[9]) || 0,
+    }));
+    const tests = allTests.filter((t) => inRange(t.day));
+    const testsBy = new Map();
+    tests.forEach((t) => { inc(testsBy, t.id); bump(t.day, "tests"); if (t.pct != null) { bump(t.day, "scored"); bump(t.day, "testPct", t.pct); } });
+    const scored = tests.filter((t) => t.pct != null);
+    const bySubjectTests = new Map();
+    tests.forEach((t) => { const k = t.subject || "other"; const o = bySubjectTests.get(k) || bySubjectTests.set(k, { n: 0, pct: [] }).get(k); o.n++; if (t.pct != null) o.pct.push(t.pct); });
+    const testStats = {
+      count: tests.length, takers: testsBy.size,
+      avg: mean(scored.map((t) => t.pct)),
+      passRate: scored.length ? scored.filter((t) => t.pct >= 70).length / scored.length : null,
+      cardAccuracy: pct(tests.reduce((a, t) => a + t.right, 0), tests.reduce((a, t) => a + t.cards, 0)),
+      examRate: pct(tests.reduce((a, t) => a + t.marks, 0), tests.reduce((a, t) => a + t.total, 0)),
+      timeUsed: (() => { const r = tests.filter((t) => t.minutes && t.used != null).map((t) => t.used / (t.minutes * 60)); return r.length ? median(r) : null; })(),
+      perTaker: pct(tests.length, testsBy.size),
+      scores: bins(scored.map((t) => t.pct), [0, 40, 55, 70, 85], (a, b) => (b === Infinity ? `${a}%+` : `${a}–${b - 1}%`)),
+      lengths: count(tests.map((t) => (t.minutes ? `${t.minutes}m` : null))).sort((a, b) => parseInt(a.key) - parseInt(b.key)),
+      bySubject: [...bySubjectTests].map(([key, o]) => ({ key, value: o.n, avg: mean(o.pct) })).sort((a, b) => b.value - a.value),
+      hours: Array.from({ length: 24 }, (_, h) => tests.filter((t) => t.hour === h).length),
+    };
+
+    // ── Who students are (sign-up answers and account) ──
+    const userRows = raw.users.filter((u) => known(u[0]));
+    const onboarded = study.filter((st) => st.onboarded != null);
+    const joinOf = (id) => users.get(id).join;
+    const onboardDays = onboarded.map((st) => {
+      const at = typeof st.onboarded === "number" ? st.onboarded : Date.parse(st.onboarded);
+      return Number.isFinite(at) ? dayOfMs(at) - joinOf(st.id) : null;
+    }).filter((d) => d != null && d >= 0);
+    const levelBy = new Map();
+    study.forEach((st) => st.subjects.forEach((k) => {
+      const o = levelBy.get(k) || levelBy.set(k, { n: 0, ordinary: 0 }).get(k);
+      o.n++; if (st.ordinary.includes(k)) o.ordinary++;
+    }));
+    const signins = userRows.map((u) => (u[6] ? today - dayOfIso(u[6]) : null));
+    const people = {
+      studyRows: study.length,
+      onboarded: onboarded.length,
+      onboardSameDay: onboardDays.length ? onboardDays.filter((d) => d === 0).length / onboardDays.length : null,
+      years: count(study.map((st) => st.year)),
+      subjects: [...levelBy].map(([key, o]) => ({ key, value: o.n, ordinary: o.ordinary })).sort((a, b) => b.value - a.value),
+      subjectsEach: bins(onboarded.map((st) => st.subjects.length), [1, 2, 3, 4, 5, 6, 7, 8]),
+      subjectsMedian: onboarded.length ? median(onboarded.map((st) => st.subjects.length)) : null,
+      hidden: count(study.flatMap((st) => st.hidden)),
+      hiders: study.filter((st) => st.hidden.length).length,
+      themes: count(study.map((st) => st.theme || "default")),
+      providers: count(userRows.map((u) => (u.length > 4 ? u[4] || "email" : null))),
+      confirmed: userRows.some((u) => u.length > 5) ? userRows.filter((u) => u[5]).length : null,
+      lastSeen: userRows.some((u) => u.length > 6) ? [
+        { label: "Today", value: signins.filter((d) => d === 0).length },
+        { label: "1–7d", value: signins.filter((d) => d >= 1 && d <= 7).length },
+        { label: "8–30d", value: signins.filter((d) => d > 7 && d <= 30).length },
+        { label: "31–90d", value: signins.filter((d) => d > 30 && d <= 90).length },
+        { label: "90d+", value: signins.filter((d) => d > 90).length },
+        { label: "Never", value: signins.filter((d) => d == null).length },
+      ] : [],
+    };
+
+    // ── Habits: login streaks ──
+    const liveStreak = (st) => (st.streak && st.streak[2] && today - dayNum(st.streak[2]) <= 1 ? num(st.streak[0]) || 0 : 0);
+    const streakers = study.filter((st) => st.streak);
+    const live = streakers.map(liveStreak);
+    const habits = {
+      live: live.filter((n) => n > 0).length,
+      week: live.filter((n) => n >= 7).length,
+      avgLive: mean(live.filter((n) => n > 0)),
+      best: Math.max(0, ...streakers.map((st) => num(st.streak[1]) || 0)),
+      liveDist: bins(live.filter((n) => n > 0), [1, 2, 3, 5, 7, 14, 30]),
+      bestDist: bins(streakers.map((st) => num(st.streak[1]) || 0).filter((n) => n > 0), [1, 2, 3, 5, 7, 14, 30]),
+    };
+
+    // ── Crunch mode and English ──
+    const crunchOn = study.flatMap((st) => Object.entries(st.crunch).filter(([, [on]]) => on).map(([k, [, cut]]) => ({ k, cut: num(cut) })));
+    const english = study.filter((st) => st.english);
+    const tools = {
+      crunchers: new Set(study.filter((st) => Object.values(st.crunch).some(([on]) => on)).map((st) => st.id)).size,
+      crunchBySubject: count(crunchOn.map((c) => c.k)),
+      cutAvg: mean(crunchOn.map((c) => c.cut).filter((c) => c != null)),
+      cuts: bins(crunchOn.map((c) => c.cut).filter((c) => c != null), [0, 10, 20, 30, 40, 50, 60], (a, b) => (b === Infinity ? `${a}%+` : `${a}–${b - 1}%`)),
+      englishUsers: english.filter((st) => st.english[0] > 0).length,
+      englishPicks: english.reduce((a, st) => a + (st.english[0] || 0), 0),
+      quotes: english.reduce((a, st) => a + (st.english[1] || 0), 0),
+      quotesLearned: english.reduce((a, st) => a + (st.english[2] || 0), 0),
+    };
+
+    // ── Community: the Treehouse game, the points board and friends ──
+    const plays = (raw.treehouse || []).filter((r) => known(r[0])).map((r) => ({ id: r[0], day: dayNum(r[1]), subject: r[2], score: num(r[3]) || 0 }));
+    const inPlays = plays.filter((p) => inRange(p.day));
+    inPlays.forEach((p) => bump(p.day, "treehouse"));
+    const playDays = new Map();
+    inPlays.forEach((p) => (playDays.get(p.id) || playDays.set(p.id, new Set()).get(p.id)).add(p.day));
+    const weekMonday = (() => { const d = new Date(nowMs); return dayNum(localDay(nowMs - ((d.getDay() + 6) % 7) * 86400000)); })();
+    const players = (raw.players || []).filter((r) => known(r[0])).map((r) => ({ id: r[0], points: num(r[1]) || 0, week: r[2] ? dayNum(r[2]) : null, start: num(r[3]) || 0, public: Boolean(r[4]), gear: r[5] || [] }));
+    const friends = (raw.friends || []).filter((r) => known(r[0]) && known(r[1])).map((r) => ({ a: r[0], b: r[1], ok: Boolean(r[2]), day: dayOfIso(r[3]) }));
+    friends.forEach((f) => bump(f.day, "friendRequests"));
+    const friendCount = new Map();
+    friends.filter((f) => f.ok).forEach((f) => { inc(friendCount, f.a); inc(friendCount, f.b); });
+    const community = {
+      plays: inPlays.length, players: playDays.size,
+      regulars: [...playDays.values()].filter((s) => s.size >= 3).length,
+      avgScore: mean(inPlays.map((p) => p.score)),
+      playsBySubject: count(inPlays.map((p) => p.subject)),
+      scores: bins(inPlays.map((p) => p.score), [0, 100, 200, 300, 400, 500]),
+      boardPlayers: players.length,
+      public: players.filter((p) => p.public).length,
+      points: players.reduce((a, p) => a + p.points, 0),
+      weekPoints: players.reduce((a, p) => a + (p.week === weekMonday ? Math.max(0, p.points - p.start) : 0), 0),
+      pointsDist: bins(players.map((p) => p.points), [0, 1, 50, 100, 250, 500, 1000]),
+      gear: count(players.flatMap((p) => p.gear)),
+      dressed: players.filter((p) => p.gear.length).length,
+      friendships: friends.filter((f) => f.ok).length,
+      pending: friends.filter((f) => !f.ok).length,
+      withFriend: friendCount.size,
+      friendsEach: bins([...friendCount.values()], [1, 2, 3, 5, 10]),
+      acceptRate: pct(friends.filter((f) => f.ok).length, friends.length),
+    };
+
+    // ── Feedback (counts and timings only; the messages stay in the main app) ──
+    const fb = (raw.feedback || []).map((r) => ({ id: r[0], status: r[1], day: dayOfIso(r[2]), at: Date.parse(r[2]), done: r[3] ? Date.parse(r[3]) : null, seen: Boolean(r[4]), len: num(r[5]) || 0 }));
+    fb.forEach((f) => bump(f.day, "feedback"));
+    const replied = fb.filter((f) => f.done);
+    const support = {
+      inRange: fb.filter((f) => inRange(f.day)).length,
+      total: fb.length, open: fb.filter((f) => f.status === "open").length,
+      senders: new Set(fb.map((f) => f.id)).size,
+      replyHours: replied.length ? median(replied.map((f) => (f.done - f.at) / 3600000)) : null,
+      seenRate: pct(replied.filter((f) => f.seen).length, replied.length),
+      length: fb.length ? median(fb.map((f) => f.len)) : null,
+    };
+
+    // ── Exam paper markup ──
+    const ink = (raw.ink || []).filter((r) => known(r[0])).map((r) => ({ id: r[0], file: String(r[1] || ""), day: dayOfIso(r[2]) }));
+    const papers = {
+      papers: ink.length, inkers: new Set(ink.map((i) => i.id)).size,
+      recent: ink.filter((i) => inRange(i.day)).length,
+      top: count(ink.map((i) => i.file)).slice(0, 12),
+      bySubject: count(ink.map((i) => /exam-papers\/([^/]+)\//.exec(i.file)?.[1] || "other")),
+    };
+
+    // ── Money beyond the run rate ──
+    const plans = raw.plans || [];
+    const soon = nowMs + 30 * 86400000;
+    const money = {
+      arpu: payingNow ? mrr / payingNow : null,
+      pastDue: plans.filter((p) => p[2] === "past_due").length,
+      cancelled: plans.filter((p) => p[2] === "canceled" || p[2] === "expired").length,
+      renewing: plans.filter((p) => p[2] === "active" && p[6] && Date.parse(p[6]) >= nowMs && Date.parse(p[6]) <= soon).length,
+      trialEnding: plans.filter((p) => p[2] === "trialing" && p[6] && Date.parse(p[6]) >= nowMs && Date.parse(p[6]) <= nowMs + 7 * 86400000).length,
+    };
+
+    // ── Daily totals the server snapshots (cards, streaks, friends...): the only history they have ──
+    const snapshots = (raw.snapshots || []).map(([day, data]) => ({ day: dayNum(day), ...data })).sort((a, b) => a.day - b.day);
+
+    return {
+      testsBy, courseBy,
+      byDay: (d) => {
+        const o = perDay.get(d);
+        return { tests: o?.tests || 0, testScore: o?.scored ? o.testPct / o.scored : null, treehouse: o?.treehouse || 0, friendRequests: o?.friendRequests || 0, feedback: o?.feedback || 0 };
+      },
+      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots },
+    };
+  }
+
+  const api = { compute, bins, dayNum, dayLabel, localDay, median, WEEKDAYS, ACTIVATION_SECONDS, ACTIVATION_DAYS };
   if (typeof window !== "undefined") window.StatsMetrics = api;
   if (typeof module !== "undefined") module.exports = api;
 })();

@@ -91,11 +91,97 @@ begin
 end;
 $$;
 
--- Everything the dashboard needs in one call, as compact arrays:
---   users:    [id, username, joined_at]
---   usage:    [user_id, day, subject, screen, seconds]
---   sessions: [user_id, started_at, seconds, device, screens]
---   plans:    [user_id, product_key, status, created_at, updated_at, mrr_cents]
+-- Reading students' saved study state (study_states.data): students write that JSON
+-- themselves, so every value goes through these before use. Junk becomes null, never an error.
+create or replace function public.analytics_num(v jsonb)
+returns numeric
+language sql
+immutable
+as $$ select case when jsonb_typeof(v) = 'number' then (v #>> '{}')::numeric end $$;
+
+create or replace function public.analytics_len(v jsonb)
+returns integer
+language sql
+immutable
+as $$ select case jsonb_typeof(v) when 'array' then jsonb_array_length(v)
+  when 'object' then (select count(*)::integer from jsonb_object_keys(v)) else 0 end $$;
+
+create or replace function public.analytics_obj(v jsonb)
+returns jsonb
+language sql
+immutable
+as $$ select case when jsonb_typeof(v) = 'object' then v else '{}'::jsonb end $$;
+
+-- One row a day of totals that have no history of their own (cards learned, streaks,
+-- friends, points...), so the dashboard can chart them over time. Written by
+-- analytics_snapshot(): every time the dashboard loads, and daily by pg_cron if it's on.
+create table if not exists public.analytics_daily (
+  day date primary key,
+  data jsonb not null default '{}'::jsonb,
+  at timestamptz not null default now()
+);
+alter table public.analytics_daily enable row level security;
+revoke all on public.analytics_daily from anon, authenticated;
+
+create or replace function public.analytics_snapshot()
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  today date := (now() at time zone 'Europe/Dublin')::date;
+  snap jsonb;
+begin
+  select jsonb_build_object(
+    'students', count(*),
+    'onboarded', count(*) filter (where s.data->'onboarding' ? 'completedAt'),
+    'cards', coalesce(sum((select coalesce(sum(public.analytics_len(v)), 0) from jsonb_each(public.analytics_obj(s.data->'learnedByOutcome')) l(k, v) where k ~ '^[a-z0-9-]{1,60}$')), 0),
+    'topics', coalesce(sum((select count(*) from jsonb_each(public.analytics_obj(s.data->'progressByOutcome')) p(k, v) where k ~ '^[a-z0-9-]{1,60}$' and public.analytics_num(v) >= 1)), 0),
+    'mastered', coalesce(sum((select count(*) from jsonb_each(public.analytics_obj(s.data->'progressByOutcome')) p(k, v) where k ~ '^[a-z0-9-]{1,60}$' and public.analytics_num(v) >= 3)), 0),
+    'notes', coalesce(sum(public.analytics_len(s.data->'viewedNotesByChapter')), 0),
+    'own_cards', coalesce(sum((select coalesce(sum(public.analytics_len(v)), 0) from jsonb_each(public.analytics_obj(s.data->'ownCards')) o(k, v))), 0),
+    'crunchers', count(*) filter (where exists (select 1 from jsonb_each(public.analytics_obj(s.data->'crunch')) c(k, v) where v->'on' = 'true'::jsonb)),
+    -- A streak is alive if the student opened the app today or yesterday.
+    'streaks', count(*) filter (where s.data->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' and s.data->'loginStreak'->>'last' >= to_char(today - 1, 'YYYY-MM-DD')),
+    'streak_days', coalesce(sum(public.analytics_num(s.data->'loginStreak'->'count')) filter (where s.data->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' and s.data->'loginStreak'->>'last' >= to_char(today - 1, 'YYYY-MM-DD')), 0),
+    'tests_passed', coalesce(sum(public.analytics_num(s.data->'testsCompleted')), 0)
+  ) into snap
+  from public.study_states s;
+
+  if to_regclass('public.leaderboard_players') is not null then
+    snap := snap || (select jsonb_build_object('points', coalesce(sum(points), 0), 'players', count(*), 'public', count(*) filter (where is_public)) from public.leaderboard_players);
+  end if;
+  if to_regclass('public.friendships') is not null then
+    snap := snap || (select jsonb_build_object('friendships', count(*) filter (where accepted), 'requests', count(*) filter (where not accepted)) from public.friendships);
+  end if;
+  if to_regclass('public.paper_ink') is not null then
+    snap := snap || (select jsonb_build_object('inked', count(*)) from public.paper_ink);
+  end if;
+
+  insert into public.analytics_daily (day, data, at) values (today, snap, now())
+  on conflict (day) do update set data = excluded.data, at = excluded.at;
+end;
+$$;
+
+-- Everything the dashboard needs in one call, as compact arrays. No message text,
+-- emails, quotes or ink: counts, ids and dates only.
+--   users:     [id, username, joined_at, account_origin, sign_in_provider, email_confirmed, last_sign_in_at]
+--   usage:     [user_id, day, subject, screen, seconds]
+--   sessions:  [user_id, started_at, seconds, device, screens]
+--   plans:     [user_id, product_key, status, created_at, updated_at, mrr_cents, current_period_end]
+--   study:     [user_id, saved_at, tests_passed, notes_viewed, year, subjects, ordinary_subjects,
+--               onboarded_at, hidden_subjects, own_cards {subject: [cards, learned]},
+--               crunch {subject: [on, cut]}, english [picks, quotes, quotes_learned], theme,
+--               streak [count, best, last_day], progress {outcome: [level, cards_learned]}]
+--   tests:     [user_id, at_ms, subject, minutes, used_seconds, percent, cards_right, cards, exam_marks, exam_total]
+--   treehouse: [user_id, day, subject, score, played_at]
+--   players:   [user_id, points, week, week_start_points, is_public, accessories]
+--   friends:   [requester, addressee, accepted, created_at]
+--   feedback:  [user_id, status, created_at, addressed_at, reply_seen_at, message_length]
+--   ink:       [user_id, paper_file, updated_at]
+--   snapshots: [day, {totals}]
+-- Tables from other run-once files (treehouse, leaderboard, paper ink) come back empty if not created yet.
 -- shortcut: returns raw rows and the dashboard aggregates them; fine to ~200k
 -- usage rows, past that move the sums into SQL.
 create or replace function public.admin_analytics()
@@ -103,20 +189,90 @@ returns jsonb
 language plpgsql
 security definer
 set search_path = ''
-stable
 as $$
+declare
+  result jsonb;
+  id_ok constant text := '^[a-z0-9-]{1,60}$';
 begin
   if not public.is_admin() then
     raise exception 'Only admins can read analytics.';
   end if;
 
-  return jsonb_build_object(
+  perform public.analytics_snapshot();
+
+  result := jsonb_build_object(
     'generated_at', now(),
-    'users', coalesce((select jsonb_agg(jsonb_build_array(p.id, p.username, p.created_at)) from public.profiles p), '[]'),
+    'users', coalesce((select jsonb_agg(jsonb_build_array(p.id, p.username, p.created_at, p.account_origin,
+        a.raw_app_meta_data->>'provider', a.email_confirmed_at is not null, a.last_sign_in_at))
+      from public.profiles p left join auth.users a on a.id = p.id), '[]'),
     'usage', coalesce((select jsonb_agg(jsonb_build_array(t.user_id, t.day, t.subject, t.screen, t.seconds)) from public.usage_time t), '[]'),
     'sessions', coalesce((select jsonb_agg(jsonb_build_array(s.user_id, s.started_at, s.seconds, s.device, s.screens)) from public.usage_sessions s), '[]'),
-    'plans', coalesce((select jsonb_agg(jsonb_build_array(e.user_id, e.product_key, e.status, e.created_at, e.updated_at, e.mrr_cents)) from public.entitlements e), '[]')
+    'plans', coalesce((select jsonb_agg(jsonb_build_array(e.user_id, e.product_key, e.status, e.created_at, e.updated_at, e.mrr_cents, e.current_period_end)) from public.entitlements e), '[]'),
+    'study', coalesce((select jsonb_agg(jsonb_build_array(
+        s.user_id, s.updated_at,
+        public.analytics_num(d->'testsCompleted'),
+        public.analytics_len(d->'viewedNotesByChapter'),
+        case when d->'onboarding'->>'year' in ('ty', '5th', '6th') then d->'onboarding'->>'year' end,
+        (select coalesce(jsonb_agg(x), '[]') from jsonb_array_elements_text(case when jsonb_typeof(d->'onboarding'->'subjects') = 'array' then d->'onboarding'->'subjects' else '[]' end) x where x ~ id_ok),
+        (select coalesce(jsonb_agg(k), '[]') from jsonb_each_text(public.analytics_obj(d->'onboarding'->'levels')) l(k, v) where v = 'ordinary' and k ~ id_ok),
+        case when jsonb_typeof(d->'onboarding'->'completedAt') in ('string', 'number') then d->'onboarding'->'completedAt' end,
+        (select coalesce(jsonb_agg(x), '[]') from jsonb_array_elements_text(case when jsonb_typeof(d->'disabledSubjects') = 'array' then d->'disabledSubjects' else '[]' end) x where x ~ id_ok),
+        (select coalesce(jsonb_object_agg(k, jsonb_build_array(public.analytics_len(v),
+            (select count(*) from jsonb_array_elements(case when jsonb_typeof(v) = 'array' then v else '[]' end) c where c->'learned' = 'true'::jsonb))), '{}')
+          from jsonb_each(public.analytics_obj(d->'ownCards')) o(k, v) where k ~ id_ok),
+        (select coalesce(jsonb_object_agg(k, jsonb_build_array(v->'on' = 'true'::jsonb, public.analytics_num(v->'cut'))), '{}')
+          from jsonb_each(public.analytics_obj(d->'crunch')) c(k, v) where k ~ id_ok and jsonb_typeof(v) = 'object'),
+        case when jsonb_typeof(d->'english') = 'object' then jsonb_build_array(
+          (case when coalesce(d->'english'->>'single', '') <> '' then 1 else 0 end) + public.analytics_len(d->'english'->'poets') + public.analytics_len(d->'english'->'comparative'),
+          public.analytics_len(d->'english'->'quotes'), public.analytics_len(d->'english'->'learned')) end,
+        case when d->>'theme' ~ id_ok then d->>'theme' end,
+        case when jsonb_typeof(d->'loginStreak') = 'object' then jsonb_build_array(
+          public.analytics_num(d->'loginStreak'->'count'), public.analytics_num(d->'loginStreak'->'best'),
+          case when d->'loginStreak'->>'last' ~ '^\d{4}-\d{2}-\d{2}$' then d->'loginStreak'->>'last' end) end,
+        (select coalesce(jsonb_object_agg(k, jsonb_build_array(
+            coalesce(public.analytics_num(public.analytics_obj(d->'progressByOutcome')->k), 0),
+            public.analytics_len(public.analytics_obj(d->'learnedByOutcome')->k))), '{}')
+          from (select jsonb_object_keys(public.analytics_obj(d->'progressByOutcome')) k
+                union select jsonb_object_keys(public.analytics_obj(d->'learnedByOutcome'))) keys
+          where k ~ id_ok)
+      )) from public.study_states s, lateral (select s.data d) x), '[]'),
+    'tests', coalesce((select jsonb_agg(jsonb_build_array(s.user_id, public.analytics_num(e->'at'),
+        case when e->>'subjectId' ~ id_ok then e->>'subjectId' end,
+        public.analytics_num(e->'minutes'), public.analytics_num(e->'usedSeconds'), public.analytics_num(e->'percent'),
+        public.analytics_num(e->'flashcards'->'correct'), public.analytics_num(e->'flashcards'->'count'),
+        public.analytics_num(e->'exam'->'earned'), public.analytics_num(e->'exam'->'total')))
+      from public.study_states s,
+        jsonb_array_elements(case when jsonb_typeof(s.data->'testHistory') = 'array' then s.data->'testHistory' else '[]' end) e
+      where jsonb_typeof(e) = 'object' and public.analytics_num(e->'at') is not null), '[]'),
+    'snapshots', coalesce((select jsonb_agg(jsonb_build_array(day, data) order by day) from public.analytics_daily), '[]')
   );
+
+  if to_regclass('public.treehouse_scores') is not null then
+    result := result || jsonb_build_object('treehouse', coalesce((select jsonb_agg(jsonb_build_array(user_id, day, subject, score, created_at)) from public.treehouse_scores), '[]'));
+  end if;
+  if to_regclass('public.leaderboard_players') is not null then
+    result := result || jsonb_build_object('players', coalesce((select jsonb_agg(jsonb_build_array(user_id, points, week, week_start, is_public, accessories)) from public.leaderboard_players), '[]'));
+  end if;
+  if to_regclass('public.friendships') is not null then
+    result := result || jsonb_build_object('friends', coalesce((select jsonb_agg(jsonb_build_array(requester, addressee, accepted, created_at)) from public.friendships), '[]'));
+  end if;
+  if to_regclass('public.feedback') is not null then
+    result := result || jsonb_build_object('feedback', coalesce((select jsonb_agg(jsonb_build_array(user_id, status, created_at, addressed_at, reply_seen_at, char_length(message))) from public.feedback), '[]'));
+  end if;
+  if to_regclass('public.paper_ink') is not null then
+    result := result || jsonb_build_object('ink', coalesce((select jsonb_agg(jsonb_build_array(user_id, file, updated_at)) from public.paper_ink), '[]'));
+  end if;
+  return result;
+end;
+$$;
+
+-- Daily snapshot at 00:05 Irish time-ish (UTC), if pg_cron is switched on
+-- (Database → Extensions → pg_cron). Without it, snapshots are taken whenever the dashboard loads.
+do $$
+begin
+  if exists (select 1 from pg_extension where extname = 'pg_cron') then
+    perform cron.schedule('analytics-snapshot', '5 0 * * *', 'select public.analytics_snapshot()');
+  end if;
 end;
 $$;
 
@@ -124,3 +280,4 @@ revoke all on function public.record_sessions(jsonb) from public;
 revoke all on function public.admin_analytics() from public;
 grant execute on function public.record_sessions(jsonb) to authenticated;
 grant execute on function public.admin_analytics() to authenticated;
+revoke all on function public.analytics_snapshot() from public, anon, authenticated;

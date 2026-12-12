@@ -12,9 +12,20 @@ const {
   courseChapters,
   buildIndex,
   renderIndexFile,
+  buildOutcomes,
+  renderOutcomesFile,
 } = require("../scripts/subject-index.cjs");
 
 const packs = readPacks();
+
+test("admin-stats/outcomes.js is up to date, with every topic id in one subject (run: deno run -A scripts/build_subject_index.ts)", () => {
+  const outcomes = buildOutcomes();
+  const current = fs.readFileSync(path.join(ROOT, "admin-stats/outcomes.js"), "utf8");
+  assert.equal(current, renderOutcomesFile(outcomes));
+  // Students' progress is keyed by topic id alone, so a shared id would count in two subjects.
+  const ids = Object.values(outcomes).flat().map(([id]) => id);
+  assert.equal(new Set(ids).size, ids.length);
+});
 
 test("subject-index.js is up to date (run: deno run -A scripts/build_subject_index.ts)", () => {
   const current = fs.readFileSync(path.join(ROOT, "subject-index.js"), "utf8");

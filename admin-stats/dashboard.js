@@ -13,6 +13,8 @@
     "exam-breakdown": "Exam breakdown", papers: "Exam papers", "paper-viewer": "Reading a paper",
     progress: "Progress", onboarding: "Onboarding",
   };
+  const YEARS = { ty: "Transition Year", "5th": "5th Year", "6th": "6th Year" };
+  const THEMES = { default: "Classic", dark: "Dark", mono: "White & grey" };
   const RANGES = [["7", "7 days"], ["30", "30 days"], ["90", "90 days"], ["0", "All time"]];
   const SLOTS = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6", "--s7"];
 
@@ -35,6 +37,11 @@
   };
   const date = (d, opts = { day: "numeric", month: "short" }) => new Date(d * 86400000).toLocaleDateString("en-IE", { ...opts, timeZone: "UTC" });
   const title = (k) => (k === "pe" ? "PE" : k.replace(/-/g, " ").replace(/^\w/, (c) => c.toUpperCase()));
+  // "exam-papers/biology/2026-higher-section-c.pdf" -> "Biology · 2026 higher section c"
+  const paperName = (file) => {
+    const [, subject, rest] = /exam-papers\/([^/]+)\/(.+?)(\.pdf)?$/i.exec(file) || [];
+    return subject ? `${title(subject)} · ${rest.replace(/-/g, " ")}` : file;
+  };
   const screenName = (k) => SCREENS[k] || title(k);
   const seq = (r) => (r <= 0 ? "var(--seq-0)" : `color-mix(in oklab, var(--seq-hi) ${Math.round(r * 100)}%, var(--seq-lo))`);
 
@@ -98,6 +105,8 @@
   function render() {
     const m = M.compute(raw, Number(range));
     const t = m.totals;
+    chapterNo = 0;
+    const L = m.learn, T = m.testStats, P = m.people, H = m.habits, X = m.tools, C = m.community, S = m.support, PP = m.papers, $$ = m.money;
     const prevLabel = m.ranged ? `vs previous ${m.span} days` : "since launch";
     const app = $("app");
     app.innerHTML = `
@@ -131,7 +140,7 @@
       </section>
       <div class="insights reveal">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
 
-      ${chapter("01", "Pulse", `
+      ${chapter("Pulse", `
         <div class="kpis">
           ${kpi("Total accounts", num(t.users), null, `${num(t.signups)} new this period`, "users")}
           ${kpi("New sign-ups", num(t.signups), delta(t.signups, t.prevSignups), prevLabel, "signups")}
@@ -144,13 +153,46 @@
           ${kpi("Paying", num(t.payers), null, `${pct(t.conversion, 1)} of all accounts`, "paying")}
         </div>`)}
 
-      ${chapter("02", "Growth", `
+      ${chapter("Growth", `
         <div class="grid">
           ${card("w8", "Active students and sign-ups per day", "Students who studied each day, against new accounts.", lineChart(m.daily, [{ key: "dau", name: "Active students", color: "var(--s1)" }, { key: "signups", name: "Sign-ups", color: "var(--s2)" }], { tip: (p) => `${p.dau} active · ${p.signups} sign-ups` }))}
           ${card("w4", "Who's who today", "Every account, by how it's been behaving.", lifecycle(m))}
         </div>`)}
 
-      ${chapter("03", "Where time goes", `
+      ${chapter("Learning", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Course learned", pct(L.courseMedian), null, "median student, across their subjects")}
+          ${kpi("Flashcards ticked off", num(L.ticked), null, `${num(L.learners)} students have started`, "ticked")}
+          ${kpi("Topics passed", num(L.topicsDone), null, "topics passed in a test at least once", "topicsDone")}
+          ${kpi("Topics mastered", num(L.mastered), null, "passed three times, the top level", "mastered")}
+          ${kpi("Notes chapters opened", num(L.notes), null, `${num(L.noteReaders)} students read notes`, "notes")}
+          ${kpi("Own flashcards", num(L.own), null, `${num(L.ownMakers)} students made them · ${num(L.ownLearned)} learned`, "own")}
+        </div>
+        <div class="grid">
+          ${card("", "Course learned, by subject", "Average share of each subject learned, for students taking it.", hbars(L.bySubject.map((r) => ({ label: title(r.key), value: r.pct || 0, text: pct(r.pct), note: `${num(r.students)} students`, color: subjectColor(r.key) }))))}
+          ${card("", "How far students are", "Students by share of their course learned.", columns(L.courseDist, "students"))}
+          ${card("", "Topic levels", "Topics by how many times students have passed them in tests.", columns(L.levels.map((v, i) => ({ label: ["Passed once", "Twice", "Mastered"][i], value: v })), "topics"))}
+          ${card("", "Own flashcards, by subject", "Cards students wrote themselves.", hbars(L.ownBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
+        </div>`)}
+
+      ${chapter("Tests", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Tests taken", num(T.count), null, `${num(T.takers)} students · ${T.perTaker == null ? "—" : T.perTaker.toFixed(1)} each`, "tests")}
+          ${kpi("Average score", T.avg == null ? "—" : `${Math.round(T.avg)}%`, null, "across every test this period", "testScore")}
+          ${kpi("Pass rate", pct(T.passRate), null, "scored 70% or more")}
+          ${kpi("Flashcard accuracy", pct(T.cardAccuracy), null, "flashcard questions right")}
+          ${kpi("Exam marks", pct(T.examRate), null, "of exam-question marks earned")}
+          ${kpi("Time used", pct(T.timeUsed), null, "median share of the time allowed")}
+        </div>
+        <div class="grid">
+          ${card("", "Scores", "Tests by score.", columns(T.scores, "tests"))}
+          ${card("", "Tests by subject", "How many, and the average score.", hbars(T.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: r.avg == null ? "" : `avg ${Math.round(r.avg)}%`, color: subjectColor(r.key) }))))}
+          ${card("", "Test length chosen", "Minutes students set for each test.", columns(T.lengths.map((r) => ({ label: r.key, value: r.value })), "tests"))}
+          ${card("", "When tests happen", "Tests by hour finished, your local time.", columns(T.hours.map((v, h) => ({ label: h % 3 ? "" : String(h), value: v, full: `${h}:00` })), "tests"))}
+        </div>
+        <p class="footnote">Each student's last 30 tests are kept, so very active students' older tests drop out of these counts.</p>`)}
+
+      ${chapter("Where time goes", `
         <div class="grid">
           ${card("w12", "Study time per day, by subject", m.span > 45 ? "Weekly totals." : "Daily totals.", stacked(m))}
           ${card("", "Subjects", "Total time, and how many students touched each.", hbars(m.subjects.map((s) => ({ label: title(s.key), value: s.secs, text: dur(s.secs), note: `${num(s.users)} students`, color: subjectColor(s.key) }))))}
@@ -159,7 +201,7 @@
           ${card("", "Subjects per student", "How many subjects each active student studies.", columns(m.subjectsPerUser, "students"))}
         </div>`)}
 
-      ${chapter("04", "Visits", `
+      ${chapter("Visits", `
         <div class="kpis" style="margin-bottom:16px">
           ${kpi("Visits", num(t.visits), null, `${t.visitsPerUser == null ? "—" : t.visitsPerUser.toFixed(1)} per active student`, "visits")}
           ${kpi("Median visit", dur(t.visitMedian), null, "half are shorter, half longer", "visitMedian")}
@@ -172,18 +214,104 @@
           ${card("w12", "When students study", "Visits by start time, your local time.", hourHeat(m))}
         </div>`)}
 
-      ${chapter("05", "Retention", `
+      ${chapter("Habits", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("On a streak", num(H.live), null, "opened the app today or yesterday", "streaks")}
+          ${kpi("Week-long streaks", num(H.week), null, "7 days or more in a row")}
+          ${kpi("Average streak", H.avgLive == null ? "—" : `${H.avgLive.toFixed(1)}d`, null, "of students on a streak")}
+          ${kpi("Longest streak ever", `${num(H.best)}d`, null, "best run by any student")}
+        </div>
+        <div class="grid">
+          ${card("", "Streaks running now", "Students on a streak, by days in a row.", columns(H.liveDist, "students", "days"))}
+          ${card("", "Best streaks", "Each student's longest run.", columns(H.bestDist, "students", "days"))}
+        </div>`)}
+
+      ${chapter("Who they are", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Answered sign-up questions", pct(P.onboarded / (P.studyRows || 1)), null, `${num(P.onboarded)} of ${num(P.studyRows)} students`)}
+          ${kpi("Did it on day one", pct(P.onboardSameDay), null, "answered on the day they joined")}
+          ${kpi("Subjects each", P.subjectsMedian == null ? "—" : String(P.subjectsMedian), null, "median subjects chosen")}
+          ${kpi("Email confirmed", P.confirmed == null ? "—" : pct(P.confirmed / (t.users || 1)), null, P.confirmed == null ? "rerun analytics.sql" : `${num(P.confirmed)} accounts`)}
+          ${kpi("Hid a subject", num(P.hiders), null, "turned at least one subject off")}
+        </div>
+        <div class="grid">
+          ${card("w4", "School year", "From the sign-up questions.", hbars(P.years.map((r) => ({ label: YEARS[r.key] || r.key, value: r.value, text: num(r.value), color: "var(--s1)" }))))}
+          ${card("w8", "Subjects taken", "How many students chose each, and the share at Ordinary level.", hbars(P.subjects.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), note: `${pct(r.ordinary / r.value)} Ordinary`, color: subjectColor(r.key) }))))}
+          ${card("", "Subjects per student", "How many subjects each student chose.", columns(P.subjectsEach, "students", "subjects"))}
+          ${card("", "Last signed in", "Every account, by its most recent sign-in.", P.lastSeen.length ? columns(P.lastSeen, "accounts") : empty("Rerun analytics.sql to see sign-ins."))}
+          ${card("w4", "Sign-in method", "How accounts were made.", hbars(P.providers.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: "var(--s3)" }))))}
+          ${card("w4", "Themes", "Colour theme in use (paid plans).", hbars(P.themes.map((r) => ({ label: THEMES[r.key] || title(r.key), value: r.value, text: num(r.value), color: "var(--s7)" }))))}
+          ${card("w4", "Subjects hidden", "Subjects students turned off.", hbars(P.hidden.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: "var(--other)" }))))}
+        </div>`)}
+
+      ${chapter("Study tools", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Using Crunch", num(X.crunchers), null, "students with Crunch on somewhere", "crunchers")}
+          ${kpi("Average cut", X.cutAvg == null ? "—" : `${Math.round(X.cutAvg)}%`, null, "of the course crunched away")}
+          ${kpi("English picks", num(X.englishPicks), null, `texts and poets · ${num(X.englishUsers)} students`)}
+          ${kpi("Quotes added", num(X.quotes), null, `${num(X.quotesLearned)} learned`)}
+        </div>
+        <div class="grid">
+          ${card("", "Crunch, by subject", "Students with Crunch switched on.", hbars(X.crunchBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
+          ${card("", "How much they cut", "Crunch settings, by share cut.", columns(X.cuts, "subjects"))}
+        </div>`)}
+
+      ${chapter("Community", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Treehouse plays", num(C.plays), null, `${num(C.players)} players · ${num(C.regulars)} on 3+ days`, "treehouse")}
+          ${kpi("Treehouse score", C.avgScore == null ? "—" : num(C.avgScore), null, "average, out of 600")}
+          ${kpi("Leaderboard points", num(C.points), null, `${num(C.weekPoints)} this week`, "points")}
+          ${kpi("On the public board", pct(C.public / (C.boardPlayers || 1)), null, `${num(C.public)} of ${num(C.boardPlayers)} players`)}
+          ${kpi("Dressed bears", num(C.dressed), null, "wearing at least one accessory")}
+          ${kpi("Friendships", num(C.friendships), null, `${num(C.withFriend)} students have a friend`, "friendships")}
+          ${kpi("Friend requests waiting", num(C.pending), null, `${pct(C.acceptRate)} of requests accepted`, "requests")}
+        </div>
+        <div class="grid">
+          ${card("", "Treehouse, by subject", "Games played this period.", hbars(C.playsBySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
+          ${card("", "Treehouse scores", "Games by score.", columns(C.scores, "games"))}
+          ${card("", "Leaderboard points", "Players by points learned.", columns(C.pointsDist, "players"))}
+          ${card("", "Bear accessories", "Most worn.", hbars(C.gear.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: "var(--s4)" }))))}
+          ${card("", "Friends per student", "Students with at least one friend.", columns(C.friendsEach, "students", "friends"))}
+        </div>`)}
+
+      ${chapter("Retention", `
         <div class="grid">
           ${card("w4", "Do they come back?", "Share of all accounts that studied again after…", trio(m))}
           ${card("w8", "Study habits", "Active students by how many days they studied this period.", columns(m.activeDaysDist, "students", "days"))}
           ${card("w12", "Weekly cohorts", "Each row is a sign-up week. Cells show the share studying in each week after joining.", cohorts(m))}
         </div>`)}
 
-      ${chapter("06", "People", `
+      ${chapter("People", `
         <div class="grid">
           ${card("w8", "Most dedicated", "Top students by study time this period.", leaderboard(m))}
           ${card("w4", "Slipping away", "Had a habit (3+ days in a month), quiet for 10+ days. Worth a nudge.", slipping(m))}
+        </div>`)}
+
+      ${chapter("Money", `
+        <div class="kpis" style="margin-bottom:16px">
+          ${kpi("Run rate", eur(t.mrr), null, `${eur(t.mrr * 12)} a year`, "mrr")}
+          ${kpi("Per paying student", $$.arpu == null ? "—" : eur($$.arpu), null, "monthly, on average")}
+          ${kpi("Paying", num(t.payingNow), null, `${num(t.trialing)} on trial`, "paying")}
+          ${kpi("Renewing soon", num($$.renewing), null, "paid plans renewing in 30 days")}
+          ${kpi("Trials ending", num($$.trialEnding), null, "in the next 7 days")}
+          ${kpi("Payment problems", num($$.pastDue), null, "plans past due")}
+          ${kpi("Cancelled", num($$.cancelled), null, "plans ended, all time")}
+        </div>
+        <div class="grid">
           ${card("w12", "Plans", "Active and trialing subscriptions.", plans(m))}
+        </div>`)}
+
+      ${chapter("Feedback and papers", `
+        <div class="kpis">
+          ${kpi("Feedback sent", num(S.inRange), null, `${num(S.total)} all time · ${num(S.senders)} students`, "feedback")}
+          ${kpi("Waiting for a reply", num(S.open), null, "open feedback")}
+          ${kpi("Reply time", S.replyHours == null ? "—" : S.replyHours < 48 ? `${S.replyHours.toFixed(1)}h` : `${(S.replyHours / 24).toFixed(1)}d`, null, "median, sent to answered")}
+          ${kpi("Replies read", pct(S.seenRate), null, "students who saw the answer")}
+          ${kpi("Papers marked up", num(PP.papers), null, `${num(PP.inkers)} students · ${num(PP.recent)} touched this period`, "inked")}
+        </div>
+        <div class="grid" style="margin-top:16px">
+          ${card("w8", "Most marked-up papers", "Exam papers students have drawn or typed on.", hbars(PP.top.map((r) => ({ label: paperName(r.key), value: r.value, text: `${num(r.value)} students`, color: "var(--s2)" }))))}
+          ${card("w4", "Marked up, by subject", "Papers with markup in each subject.", hbars(PP.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
         </div>`)}
     `;
     app.querySelectorAll("[data-range]").forEach((b) => b.addEventListener("click", () => {
@@ -219,9 +347,30 @@
     visitMedian: { title: "Median visit", desc: "Middle visit length each day.", lines: [["visitMedian", "Median visit"]], fmt: dur, minTop: 300 },
     visitMean: { title: "Average visit", desc: "Mean visit length each day.", lines: [["visitMean", "Average visit"]], fmt: dur, minTop: 300 },
     screens: { title: "Features per visit", desc: "Median distinct screens per visit, each day.", lines: [["screens", "Features"]] },
+    tests: { title: "Tests taken", desc: "Tests finished each day.", lines: [["tests", "Tests"]] },
+    testScore: { title: "Average test score", desc: "Average score of the tests finished each day.", lines: [["testScore", "Average score"]], fmt: (v) => (v == null ? "—" : `${Math.round(v)}%`), minTop: 100 },
+    treehouse: { title: "Treehouse plays", desc: "Games of the daily Treehouse quiz played each day.", lines: [["treehouse", "Plays"]] },
+    feedback: { title: "Feedback sent", desc: "Feedback messages sent each day.", lines: [["feedback", "Messages"]] },
+    // Totals with no history of their own: drawn from the server's daily snapshot (analytics_daily).
+    ticked: { title: "Flashcards ticked off", desc: "All flashcards students have ticked off, as it stood each day.", snap: true, lines: [["cards", "Cards"]] },
+    topicsDone: { title: "Topics passed", desc: "Topics passed in a test at least once, as it stood each day.", snap: true, lines: [["topics", "Topics"]] },
+    mastered: { title: "Topics mastered", desc: "Topics at the top level, as it stood each day.", snap: true, lines: [["mastered", "Mastered"]] },
+    notes: { title: "Notes chapters opened", desc: "Notes chapters students have opened, as it stood each day.", snap: true, lines: [["notes", "Chapters"]] },
+    own: { title: "Own flashcards", desc: "Flashcards students have written, as it stood each day.", snap: true, lines: [["own_cards", "Cards"]] },
+    streaks: { title: "On a streak", desc: "Students on a login streak, and the days those streaks add up to.", snap: true, lines: [["streaks", "Students"], ["streak_days", "Streak days"]] },
+    crunchers: { title: "Using Crunch", desc: "Students with Crunch switched on, each day.", snap: true, lines: [["crunchers", "Students"]] },
+    points: { title: "Leaderboard points", desc: "Points learned across every player, each day.", snap: true, lines: [["points", "Points"]] },
+    friendships: { title: "Friendships", desc: "Accepted friendships, as it stood each day.", snap: true, lines: [["friendships", "Friendships"]] },
+    requests: { title: "Friend requests waiting", desc: "Requests not yet accepted, each day.", snap: true, lines: [["requests", "Waiting"]] },
+    inked: { title: "Papers marked up", desc: "Exam papers with a student's drawing or typing on them, each day.", snap: true, lines: [["inked", "Papers"]] },
   };
   const dlg = $("zoom");
   let zoomKey = null;
+
+  // Snapshot charts only go back to the first day the dashboard (or the daily job) recorded.
+  const snapNote = (m) => (m.snapshots.length
+    ? `<p class="desc">Recorded daily since ${date(m.snapshots[0].day, { day: "numeric", month: "short", year: "numeric" })}.</p>`
+    : `<p class="desc">History starts today: a snapshot is saved each time the dashboard loads.</p>`);
 
   function openZoom(key) {
     const z = ZOOM[key];
@@ -244,7 +393,8 @@
       <div class="zoom-num">${value}</div>
       <p class="sub">${sub}</p>
       <p class="desc">${z.desc}</p>
-      ${lineChart(z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
+      ${z.snap ? snapNote(m) : ""}
+      ${lineChart(z.snap ? m.snapshots.filter((p) => !m.ranged || p.day >= m.from) : z.pts ? z.pts(m) : m.history, lines, { w: width, h: innerWidth < 640 ? 260 : 380, fmt, minTop: z.minTop ?? 4, week: z.week, tip: z.tip || ((p) => lines.map((l) => `${l.name}: ${fmt(p[l.key])}`).join("\n")) })}`;
     if (!dlg.open) dlg.showModal();
   }
   dlg.addEventListener("click", (e) => {
@@ -266,7 +416,8 @@
   });
 
   // ── Pieces ──
-  const chapter = (n, name, body) => `<section class="chapter reveal"><h2><span>${n}</span>${name}</h2>${body}</section>`;
+  let chapterNo = 0; // reset each render, so chapters number themselves in page order
+  const chapter = (name, body) => `<section class="chapter reveal"><h2><span>${String(++chapterNo).padStart(2, "0")}</span>${name}</h2>${body}</section>`;
   const card = (w, h, desc, body) => `<div class="card ${w}"><h3>${h}</h3><p class="desc">${desc}</p>${body}</div>`;
   // A tile with a key is a button that opens its chart over time (ZOOM).
   const kpi = (label, value, d, sub, key) => {
@@ -291,6 +442,8 @@
     let best = [0, 0, -1];
     m.hourGrid.forEach((row, d) => row.forEach((v, h) => { if (v > best[2]) best = [d, h, v]; }));
     if (best[2] > 0) out.push(`Peak time is <b>${M.WEEKDAYS[best[0]]} around ${best[1]}:00</b>. Typical visit: ${dur(t.visitMedian)}.`);
+    if (m.learn.courseMedian != null) out.push(`The median student has learned <b>${pct(m.learn.courseMedian)}</b> of their course.`);
+    if (m.testStats.passRate != null) out.push(`<b>${pct(m.testStats.passRate)}</b> of tests are passed, averaging ${Math.round(m.testStats.avg)}%.`);
     const d7 = m.retention[1];
     if (d7.rate != null) out.push(`<b>${pct(d7.rate)}</b> of students come back after their first week.`);
     return out.length ? out : ["No activity recorded yet. Usage appears here once students study."];
@@ -378,7 +531,7 @@
     const max = Math.max(...bins.map((b) => b.value));
     if (!max) return empty();
     const total = bins.reduce((a, b) => a + b.value, 0);
-    return `<div class="cols">${bins.map((b) => `<div class="c" data-tip="${esc(`${b.label}${xUnit ? ` ${xUnit}` : ""}: ${num(b.value)} ${unit} (${pct(b.value / total)})`)}">
+    return `<div class="cols">${bins.map((b) => `<div class="c" data-tip="${esc(`${b.full || b.label}${xUnit ? ` ${xUnit}` : ""}: ${num(b.value)} ${unit} (${pct(b.value / total)})`)}">
       <div class="stack"><div style="height:${(b.value / max) * 140}px;background:var(--s1)"></div></div><div class="cap">${num(b.value)}</div></div>`).join("")}</div>
       <div class="xlabels">${bins.map((b) => `<span>${b.label}</span>`).join("")}</div>`;
   }
@@ -426,8 +579,8 @@
 
   function leaderboard(m) {
     if (!m.top.length) return empty();
-    return `<div class="scroll"><table><thead><tr><th>Student</th><th>Joined</th><th class="n">Time</th><th class="n">Days</th><th class="n">Visits</th><th>Favourite</th><th>Last seen</th></tr></thead><tbody>
-      ${m.top.map((u) => `<tr><td>${esc(u.name)}${u.paid ? '<span class="pill">PAID</span>' : ""}</td><td>${date(u.join)}</td><td class="n">${dur(u.secs)}</td><td class="n">${u.days}</td><td class="n">${u.visits || "—"}</td><td>${esc(title(u.fav))}</td><td>${m.today - u.last === 0 ? "today" : `${m.today - u.last}d ago`}</td></tr>`).join("")}
+    return `<div class="scroll"><table><thead><tr><th>Student</th><th>Joined</th><th class="n">Time</th><th class="n">Days</th><th class="n">Visits</th><th class="n">Tests</th><th class="n">Course</th><th>Favourite</th><th>Last seen</th></tr></thead><tbody>
+      ${m.top.map((u) => `<tr><td>${esc(u.name)}${u.paid ? '<span class="pill">PAID</span>' : ""}</td><td>${date(u.join)}</td><td class="n">${dur(u.secs)}</td><td class="n">${u.days}</td><td class="n">${u.visits || "—"}</td><td class="n">${u.tests || "—"}</td><td class="n">${pct(u.course)}</td><td>${esc(title(u.fav))}</td><td>${m.today - u.last === 0 ? "today" : `${m.today - u.last}d ago`}</td></tr>`).join("")}
     </tbody></table></div>`;
   }
 
@@ -470,6 +623,15 @@
     const subjects = ["biology", "maths", "chemistry", "english", "geography", "business", "physics", "history", "economics", "pe"];
     const screens = ["learn", "test-session", "exam", "notes", "crunch", "papers", "progress", "subject-home"];
     const users = [], usage = new Map(), sessions = [], plans = [];
+    // The same shapes admin_analytics() returns (supabase/analytics.sql), so the demo checks the layout.
+    const study = [], tests = [], treehouse = [], players = [], friends = [], feedback = [], ink = [];
+    const iso = (ms) => new Date(ms).toISOString();
+    const pick = (list) => list[Math.floor(rnd() * list.length)];
+    const O = window.STATS_OUTCOMES || {};
+    const GEAR = ["cap", "scarf", "glasses", "bowtie", "crown", "headphones", "backpack"];
+    const PAPERS = ["biology/2025-higher-sections-a-b", "biology/2024-higher-section-c", "maths/2025-higher-paper-1", "maths/2025-higher-paper-2", "chemistry/2025-higher-paper",
+      "geography/2024-higher-paper", "business/2025-higher-paper", "maths/2024-ordinary-paper-1"].map((f) => `exam-papers/${f}.pdf`);
+    const DAYMS = 86400000;
     for (let i = 0; i < 320; i++) {
       const joined = now - Math.floor(rnd() ** 0.7 * 120) * 86400000;
       const id = `demo-${i}`;
@@ -483,10 +645,13 @@
         const end = status === "canceled" ? Math.min(now, start + Math.floor(rnd() * 60) * 86400000) : start;
         if (start < now) plans.push([id, rnd() < 0.7 ? "scholar" : "master", status, new Date(start).toISOString(), new Date(end).toISOString(), null]);
       }
+      let activeDays = 0, lastActive = null;
       for (let t = joined; t < now; t += 86400000) {
         const age = (t - joined) / 86400000;
         const p = age < 1 ? 0.85 : keen * 0.6 * Math.exp(-age / (10 + keen * 60));
         if (rnd() > p) continue;
+        activeDays++;
+        lastActive = t;
         const visits = 1 + Math.floor(rnd() * 2.2 * keen);
         for (let v = 0; v < visits; v++) {
           const start = new Date(t);
@@ -505,9 +670,76 @@
           });
         }
       }
+
+      // Account, sign-up answers and everything saved in the study state
+      users[i].push("self_service", rnd() < 0.4 ? "google" : "email", rnd() < 0.9, lastActive ? iso(Math.min(now, lastActive + 3600000)) : null);
+      const onboarded = rnd() < 0.86;
+      const chosen = onboarded ? [...new Set([...mine, ...subjects.filter(() => rnd() < 0.15)])] : [];
+      const progress = {};
+      chosen.forEach((sub) => (O[sub] || []).forEach(([lo, cards]) => {
+        if (rnd() > Math.min(0.9, activeDays / 40) * 0.6) return;
+        const level = rnd() < 0.5 ? 0 : rnd() < 0.6 ? 1 : rnd() < 0.6 ? 2 : 3;
+        progress[lo] = [level, level ? 0 : Math.floor(rnd() * (cards || 1))];
+      }));
+      const own = {}, crunch = {};
+      if (rnd() < 0.25 * keen + 0.05) own[pick(chosen.length ? chosen : mine)] = [1 + Math.floor(rnd() * 30 * keen), Math.floor(rnd() * 10 * keen)];
+      chosen.forEach((sub) => { if (rnd() < 0.18) crunch[sub] = [rnd() < 0.75, 10 * (1 + Math.floor(rnd() * 6))]; });
+      const lastDay = lastActive ? M.localDay(lastActive) : null;
+      const streak = lastActive ? (() => { const count = 1 + Math.floor(rnd() * 14 * keen); return [count, count + Math.floor(rnd() * 10 * keen), lastDay]; })() : null;
+      study.push([id, iso(lastActive || joined), Math.floor(activeDays * keen), Math.floor(activeDays * rnd() * 1.5), onboarded ? pick(["5th", "6th", "6th", "6th", "ty"]) : null,
+        chosen, chosen.filter(() => rnd() < 0.25), onboarded ? iso(joined + (rnd() < 0.8 ? 0 : Math.floor(rnd() * 5) * DAYMS)) : null, rnd() < 0.1 ? [pick(subjects)] : [],
+        own, crunch, chosen.includes("english") ? [1 + Math.floor(rnd() * 4), Math.floor(rnd() * 12 * keen), Math.floor(rnd() * 6 * keen)] : null,
+        rnd() < 0.15 ? pick(["dark", "mono"]) : null, streak, progress]);
+      const testCount = Math.min(30, Math.floor(activeDays * keen * rnd()));
+      for (let k = 0; k < testCount; k++) {
+        const at = joined + rnd() * (Math.min(now, (lastActive || joined) + DAYMS) - joined);
+        const minutes = pick([10, 20, 20, 30, 45]);
+        const percent = Math.max(5, Math.min(100, Math.round(45 + keen * 35 + (rnd() - 0.5) * 40)));
+        const cardsAsked = 4 + Math.floor(rnd() * 10);
+        const examTotal = pick([0, 10, 20]);
+        tests.push([id, Math.round(at), pick(chosen.length ? chosen : mine), minutes, Math.round(minutes * 60 * (0.4 + rnd() * 0.65)), percent,
+          Math.round(cardsAsked * percent / 100), cardsAsked, Math.round(examTotal * percent / 100), examTotal]);
+      }
+      if (rnd() < 0.35) for (let d = 0; d < 40; d++) {
+        if (rnd() > 0.25 * keen + 0.03) continue;
+        const day = now - d * DAYMS;
+        if (day < joined) continue;
+        treehouse.push([id, M.localDay(day), pick(chosen.length ? chosen : mine), Math.round(rnd() * 120 * (1 + keen * 4)), iso(day)]);
+      }
+      if (activeDays) {
+        const points = Object.values(progress).reduce((a, [l, n]) => a + (l ? 20 : n), 0);
+        players.push([id, points, M.localDay(now - ((new Date(now).getDay() + 6) % 7) * DAYMS), Math.max(0, points - Math.floor(rnd() * 60 * keen)), rnd() < 0.85, GEAR.filter(() => rnd() < 0.12)]);
+      }
+      if (rnd() < 0.08) { const at = joined + rnd() * (now - joined); const done = rnd() < 0.7; feedback.push([id, done ? "addressed" : "open", iso(at), done ? iso(Math.min(now, at + rnd() * 3 * DAYMS)) : null, done && rnd() < 0.6 ? iso(now) : null, 20 + Math.floor(rnd() * 400)]); }
+      PAPERS.forEach((f) => { if (rnd() < 0.05 * keen) ink.push([id, f, iso(joined + rnd() * (now - joined))]); });
+    }
+    for (let k = 0; k < 140; k++) {
+      const a = `demo-${Math.floor(rnd() * 320)}`, b = `demo-${Math.floor(rnd() * 320)}`;
+      if (a !== b && !friends.some((f) => (f[0] === a && f[1] === b) || (f[0] === b && f[1] === a))) friends.push([a, b, rnd() < 0.78, iso(now - rnd() * 60 * DAYMS)]);
+    }
+    plans.forEach((p) => p.push(p[2] === "active" || p[2] === "trialing" ? iso(now + rnd() * (p[2] === "trialing" ? 3 : 30) * DAYMS) : null));
+    // Daily snapshots for the last 45 days, growing towards today's totals
+    const total = (f) => study.reduce((a, r) => a + f(r), 0);
+    const today = {
+      students: study.length, onboarded: study.filter((r) => r[7]).length,
+      cards: total((r) => Object.values(r[14]).reduce((a, [, n]) => a + n, 0)),
+      topics: total((r) => Object.values(r[14]).filter(([l]) => l >= 1).length),
+      mastered: total((r) => Object.values(r[14]).filter(([l]) => l >= 3).length),
+      notes: total((r) => r[3]), own_cards: total((r) => Object.values(r[9]).reduce((a, [n]) => a + n, 0)),
+      crunchers: study.filter((r) => Object.values(r[10]).some(([on]) => on)).length,
+      streaks: study.filter((r) => r[13] && M.dayNum(M.localDay(now)) - M.dayNum(r[13][2]) <= 1).length,
+      streak_days: total((r) => (r[13] && M.dayNum(M.localDay(now)) - M.dayNum(r[13][2]) <= 1 ? r[13][0] : 0)),
+      tests_passed: total((r) => r[2]), points: players.reduce((a, p) => a + p[1], 0), players: players.length,
+      public: players.filter((p) => p[4]).length, friendships: friends.filter((f) => f[2]).length,
+      requests: friends.filter((f) => !f[2]).length, inked: ink.length,
+    };
+    const snapshots = [];
+    for (let d = 44; d >= 0; d--) {
+      const f = 1 - d / 70 + (rnd() - 0.5) * 0.02;
+      snapshots.push([M.localDay(now - d * DAYMS), Object.fromEntries(Object.entries(today).map(([k, v]) => [k, d ? Math.round(v * f) : v]))]);
     }
     return {
-      users, sessions, plans,
+      users, sessions, plans, study, tests, treehouse, players, friends, feedback, ink, snapshots,
       usage: [...usage].map(([k, v]) => [...k.split("|"), v]),
     };
   }

@@ -81,3 +81,74 @@ test("every tile has a value on each day of the range for its expanded chart", (
   const weeks = m.activationWeeks.filter((w) => w.size);
   assert.deepEqual(weeks.map((w) => w.rate), [0.5]);
 });
+
+test("learning, tests, people, habits and community from the study export", () => {
+  const ms = (n, hour = 18) => Date.parse(iso(n, hour));
+  const outcomes = { biology: [["bio-1", 10], ["bio-2", 10]], maths: [["m-1", 0], ["m-2", 0]] };
+  const full = {
+    ...raw,
+    users: raw.users.map((u, i) => [...u, "self_service", i ? "google" : "email", i < 2, i < 2 ? iso(i * 3) : null]),
+    study: [
+      // ann: biology topic 1 done (all 10 cards) + 4 of topic 2 ticked; maths topic 1 done
+      ["a", iso(1), 2, 3, "6th", ["biology", "maths"], ["maths"], iso(20), ["pe"], { biology: [5, 2] }, { biology: [true, 40] }, [3, 2, 1], "dark", [6, 9, ago(0)],
+        { "bio-1": [1, 0], "bio-2": [0, 4], "m-1": [3, 0] }],
+      ["b", iso(1), 0, 0, "5th", ["biology"], [], null, [], {}, {}, null, null, [2, 2, ago(5)], {}],
+      ["ghost", iso(1), 9, 9, null, [], [], null, [], {}, {}, null, null, null, {}], // deleted account: ignored
+    ],
+    tests: [
+      ["a", ms(1), "biology", 20, 600, 80, 8, 10, 6, 10],
+      ["a", ms(1), "biology", 10, 600, 50, 1, 2, 0, 0],
+      ["b", ms(40), "biology", 20, 300, 90, 0, 0, 0, 0], // outside 30 days
+    ],
+    treehouse: [["a", ago(1), "biology", 300, iso(1)], ["a", ago(2), "maths", 100, iso(2)], ["b", ago(1), "biology", 500, iso(1)]],
+    players: [["a", 400, ago(0), 100, true, ["hat"]], ["b", 50, ago(14), 10, false, []]],
+    friends: [["a", "b", true, iso(3)], ["c", "a", false, iso(1)]],
+    feedback: [["b", "addressed", iso(3, 10), iso(3, 13), iso(2), 40], ["c", "open", iso(1), null, null, 10]],
+    ink: [["a", "LC003.pdf", iso(1)], ["b", "LC003.pdf", iso(9)], ["b", "LC004.pdf", iso(50)]],
+    snapshots: [[ago(1), { cards: 4, streaks: 1 }], [ago(0), { cards: 6, streaks: 1 }]],
+  };
+  const m = compute(full, 30, NOW, outcomes);
+
+  assert.deepEqual([m.learn.ticked, m.learn.topicsDone, m.learn.mastered, m.learn.levels], [4, 2, 1, [1, 0, 1]]);
+  // Ann: biology 10 + 4 of 20 cards = 70% (maths has no cards, so it's left out); bob chose biology, 0%.
+  assert.equal(m.learn.courseMedian, 0.35);
+  assert.equal(m.learn.learners, 1);
+  const bio = m.learn.bySubject.find((s) => s.key === "biology");
+  assert.deepEqual([bio.students, bio.pct], [2, 0.35]); // bob chose biology and has 0%
+  assert.equal(m.learn.bySubject.find((s) => s.key === "maths").pct, 0.5); // 1 of 2 topics
+  assert.deepEqual([m.learn.own, m.learn.ownLearned, m.learn.ownMakers, m.learn.notes], [5, 2, 1, 3]);
+
+  assert.deepEqual([m.testStats.count, m.testStats.takers, m.testStats.avg, m.testStats.passRate], [2, 1, 65, 0.5]);
+  assert.equal(m.testStats.cardAccuracy, 9 / 12);
+  assert.equal(m.testStats.examRate, 0.6);
+  assert.equal(m.history.find((g) => g.day === m.today - 1).tests, 2);
+  assert.equal(m.history.find((g) => g.day === m.today - 1).testScore, 65);
+  assert.equal(m.top.find((u) => u.name === "ann").tests, 2);
+
+  assert.deepEqual([m.people.studyRows, m.people.onboarded, m.people.onboardSameDay], [2, 1, 1]);
+  assert.deepEqual(m.people.subjects.find((s) => s.key === "maths"), { key: "maths", value: 1, ordinary: 1 });
+  assert.equal(m.people.confirmed, 2);
+  assert.deepEqual(m.people.providers.map((p) => [p.key, p.value]), [["google", 2], ["email", 1]]);
+  assert.deepEqual(m.people.lastSeen.map((b) => b.value), [1, 1, 0, 0, 0, 1]);
+
+  assert.deepEqual([m.habits.live, m.habits.best, m.habits.avgLive], [1, 9, 6]); // bob's streak ended 5 days ago
+
+  assert.deepEqual([m.tools.crunchers, m.tools.cutAvg, m.tools.englishUsers, m.tools.quotes], [1, 40, 1, 2]);
+
+  assert.deepEqual([m.community.plays, m.community.players, m.community.avgScore], [3, 2, 300]);
+  assert.equal(m.community.weekPoints, 300); // only ann's week is this week
+  assert.deepEqual([m.community.friendships, m.community.pending, m.community.withFriend], [1, 1, 2]);
+
+  assert.deepEqual([m.support.total, m.support.open, m.support.replyHours, m.support.seenRate], [2, 1, 3, 1]);
+  assert.deepEqual([m.papers.papers, m.papers.inkers, m.papers.recent, m.papers.top[0]], [3, 2, 2, { key: "LC003.pdf", value: 2 }]);
+  assert.equal(m.snapshots.at(-1).cards, 6);
+});
+
+test("an export from before the study data still works", () => {
+  const m = compute(raw, 30, NOW, {});
+  assert.equal(m.learn.ticked, 0);
+  assert.equal(m.testStats.count, 0);
+  assert.equal(m.people.confirmed, null); // older users rows have no sign-in details
+  assert.deepEqual(m.snapshots, []);
+});
+
