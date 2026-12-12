@@ -165,25 +165,25 @@
     postMarks = new Map();
     m.instagram.posts.forEach((p) => (postMarks.get(p.day) || postMarks.set(p.day, []).get(p.day)).push(p));
     chapterNo = 0;
+    chapters = [];
     const A = m.actions;
     const L = m.learn, T = m.testStats, P = m.people, H = m.habits, X = m.tools, C = m.community, S = m.support, PP = m.papers, $$ = m.money;
     const prevLabel = m.ranged ? `vs previous ${m.span} days` : "since launch";
     const app = $("app");
-    app.innerHTML = `
+    const body = `
       <header class="top reveal">
         <div>
           <div class="kicker">bare bones · user stats ${demo ? '<span class="demo-flag">DEMO DATA</span>' : ""}</div>
-          <h1>Analytics<em>.</em></h1>
+          <h1 id="view-title">Home<em>.</em></h1>
         </div>
         <div class="controls">
           ${controls()}
-          <button class="btn" id="refresh">${demo ? "Sign in" : "Refresh"}</button>
-          ${demo ? "" : '<button class="btn" id="signout">Sign out</button>'}
           <span class="stamp">${periodLabel(m)}${m2 ? ` <span class="vs">vs ${periodLabel(m2)}</span>` : ""}${m.today < M.dayNum(localDayOf(Date.now())) ? '<br><span class="vs">Saved study totals (cards, streaks, Crunch, English) are as they are today; their charts show the past.</span>' : ""}</span>
         </div>
       </header>
-      <section class="live reveal" id="live" aria-live="polite"></section>
-      <section class="hero reveal">
+      <section class="home reveal" id="home-tiles" data-view="home"></section>
+      <section class="live reveal" id="live" aria-live="polite" data-view="home"></section>
+      <section class="hero reveal" data-view="pulse">
         <div class="grid">
           <div class="card hero-card" data-metric="users" role="button" tabindex="0">
             <div class="kicker">Users</div>
@@ -199,7 +199,7 @@
           </div>
         </div>
       </section>
-      <div class="insights reveal">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
+      <div class="insights reveal" data-view="home">${insights(m).map((s) => `<div class="insight">${s}</div>`).join("")}</div>
 
       ${chapter("Everything over time", `<p class="lede">Every number on this page as a chart${m2 ? `, with the ${cmpName()} dashed (${periodLabel(m2)})` : ""}. Click one to open it big.</p>${movers()}${wall()}`)}
 
@@ -403,6 +403,23 @@
           ${card("w4", "Marked up, by subject", "Papers with markup in each subject.", hbars(PP.bySubject.map((r) => ({ label: title(r.key), value: r.value, text: num(r.value), color: subjectColor(r.key) }))))}
         </div>`)}
     `;
+    app.innerHTML = `<div class="shell">
+      <nav class="side" id="side" aria-label="Sections">
+        <a class="brand" href="#home">Analytics<em>.</em></a>
+        <button class="btn menu" type="button" id="menu" aria-expanded="false" aria-controls="side-links">Menu</button>
+        <div class="side-links" id="side-links">
+          <a href="#home" data-nav="home"><span>00</span>Home</a>
+          ${chapters.map((c, i) => `<a href="#${slug(c)}" data-nav="${slug(c)}"><span>${pad(i + 1)}</span>${c}</a>`).join("")}
+          <a href="#all" data-nav="all"><span>··</span>Everything</a>
+          <div class="side-foot">
+            <button class="btn" id="refresh">${demo ? "Sign in" : "Refresh"}</button>
+            ${demo ? "" : '<button class="btn" id="signout">Sign out</button>'}
+          </div>
+        </div>
+      </nav>
+      <div class="main wrap">${body}</div>
+    </div>`;
+    $("menu").addEventListener("click", () => setMenu(!$("side").classList.contains("open")));
     $("signout")?.addEventListener("click", async () => {
       await client.auth.signOut();
       raw = null;
@@ -415,7 +432,83 @@
     });
     renderLive();
     renderBuilder();
+    $("home-tiles").innerHTML = homeTiles();
+    applyView();
   }
+
+  // ── Sidebar views: one section at a time, named in the address (#growth), so back and bookmarks work ──
+  let view = location.hash.slice(1) || "home";
+  function setMenu(open) {
+    $("side")?.classList.toggle("open", open);
+    $("menu")?.setAttribute("aria-expanded", String(open));
+  }
+  function applyView() {
+    const app = $("app");
+    if (!raw || !app.querySelector(".shell")) return;
+    const names = new Map([["home", "Home"], ["all", "Everything"], ...chapters.map((c) => [slug(c), c])]);
+    if (!names.has(view)) view = "home";
+    app.querySelectorAll("[data-view]").forEach((el) => { el.hidden = view !== "all" && el.dataset.view !== view; });
+    app.classList.toggle("one-view", view !== "all");
+    app.querySelectorAll("[data-nav]").forEach((a) => (a.dataset.nav === view ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    $("view-title").innerHTML = `${esc(names.get(view))}<em>.</em>`;
+    document.title = `${names.get(view)} · bare bones analytics`;
+    setMenu(false);
+  }
+  addEventListener("hashchange", () => {
+    view = location.hash.slice(1) || "home";
+    applyView();
+    scrollTo(0, 0);
+  });
+
+  // ── Home: the tiles you pin, swap, move and remove (saved in this browser) ──
+  const HOME_DEFAULT = ["users", "signups", "active", "secs", "actions", "tests", "mrr", "followers"];
+  const HOME_MAX = 16;
+  let homeKeys = (() => { try { const v = JSON.parse(localStorage.getItem("bb-stats-home")); return Array.isArray(v) ? v : null; } catch { return null; } })() || HOME_DEFAULT.slice();
+  let homeEdit = false;
+  const saveHome = () => localStorage.setItem("bb-stats-home", JSON.stringify(homeKeys));
+  const tileOptions = (selected) => WALL.map(([group, keys]) => `<optgroup label="${esc(group)}">${keys.filter((k) => ZOOM[k]).map((k) => `<option value="${k}"${k === selected ? " selected" : ""}>${esc(ZOOM[k].title)}</option>`).join("")}</optgroup>`).join("");
+  function homeTiles() {
+    homeKeys = homeKeys.filter((k) => ZOOM[k]);
+    const last = homeKeys.length - 1;
+    const tiles = homeKeys.map((k, i) => `<div class="pin">
+      ${mini(k, { w: 320, h: 96 })}
+      ${homeEdit ? `<div class="pin-edit">
+        <select data-home-swap="${i}" aria-label="Replace ${esc(ZOOM[k].title)}">${tileOptions(k)}</select>
+        <button type="button" class="btn" data-home-move="${i}" data-by="-1" aria-label="Move ${esc(ZOOM[k].title)} earlier"${i ? "" : " disabled"}>←</button>
+        <button type="button" class="btn" data-home-move="${i}" data-by="1" aria-label="Move ${esc(ZOOM[k].title)} later"${i < last ? "" : " disabled"}>→</button>
+        <button type="button" class="btn" data-home-remove="${i}" aria-label="Remove ${esc(ZOOM[k].title)}">×</button>
+      </div>` : ""}
+    </div>`).join("");
+    const add = homeEdit && homeKeys.length < HOME_MAX
+      ? `<label class="pin-add"><span>Add a tile</span><select data-home-add><option value="">Choose a number…</option>${tileOptions()}</select></label>` : "";
+    return `<div class="home-head">
+        <p class="lede">${homeEdit ? "Swap, move or remove tiles. Changes save in this browser." : `Your numbers${cache.m2 ? `, against ${esc(periodLabel(cache.m2))}` : ""}. Click a tile to open it.`}</p>
+        <span>${homeEdit ? '<button class="btn" type="button" data-home-reset>Reset</button> ' : ""}<button class="btn edit" type="button" data-home-edit aria-pressed="${homeEdit}">${homeEdit ? "Done" : "Edit tiles"}</button></span>
+      </div>
+      ${homeKeys.length || homeEdit ? `<div class="pins">${tiles}${add}</div>` : empty("No tiles yet. Press Edit tiles to add some.")}`;
+  }
+  const paintHome = () => { saveHome(); $("home-tiles").innerHTML = homeTiles(); };
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest?.("[data-home-edit], [data-home-reset], [data-home-move], [data-home-remove]");
+    if (!t || !raw) return;
+    if (t.matches("[data-home-edit]")) homeEdit = !homeEdit;
+    else if (t.matches("[data-home-reset]")) homeKeys = HOME_DEFAULT.slice();
+    else if (t.matches("[data-home-remove]")) homeKeys.splice(+t.dataset.homeRemove, 1);
+    else {
+      const i = +t.dataset.homeMove, j = i + +t.dataset.by;
+      [homeKeys[i], homeKeys[j]] = [homeKeys[j], homeKeys[i]];
+    }
+    paintHome();
+    const again = document.querySelector(`[data-home-move="${t.dataset.homeMove}"][data-by="${t.dataset.by}"]`) || document.querySelector("[data-home-edit]");
+    again?.focus(); // keep the keyboard where it was after the redraw
+  });
+  document.addEventListener("change", (e) => {
+    const t = e.target;
+    if (!raw || !t.matches?.("[data-home-swap], [data-home-add]") || !ZOOM[t.value]) return;
+    if (t.matches("[data-home-swap]")) homeKeys[+t.dataset.homeSwap] = t.value;
+    else homeKeys.push(t.value);
+    paintHome();
+  });
 
   // ── Live: who is studying right now (admin_live(), polled while the page is open) ──
   let live = null;
@@ -844,7 +937,13 @@
 
   // ── Pieces ──
   let chapterNo = 0; // reset each render, so chapters number themselves in page order
-  const chapter = (name, body) => `<section class="chapter reveal"><h2><span>${String(++chapterNo).padStart(2, "0")}</span>${name}</h2>${body}</section>`;
+  let chapters = []; // their names, in order, for the sidebar
+  const pad = (n) => String(n).padStart(2, "0");
+  const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const chapter = (name, body) => {
+    chapters.push(name);
+    return `<section class="chapter reveal" data-view="${slug(name)}"><h2><span>${pad(++chapterNo)}</span>${name}</h2>${body}</section>`;
+  };
   const card = (w, h, desc, body) => `<div class="card ${w}"><h3>${h}</h3><p class="desc">${desc}</p>${body}</div>`;
   // A tile with a key is a button that opens its chart over time (ZOOM).
   // A tile with a chart also gets its change against the compared period, worked out from that chart.
@@ -861,11 +960,12 @@
     const tag = key ? "button" : "div";
     return `<${tag} class="kpi"${key ? ` data-metric="${key}" type="button"` : ""}><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${d ? `${d} ` : ""}${sub}</div></${tag}>`;
   };
-  function delta(now, prev) {
+  // upIsBad: errors, failed payments and the like, where a rise is coloured as bad news.
+  function delta(now, prev, upIsBad = false) {
     if (prev == null) return "";
-    if (!prev) return now ? `<span class="delta up">▲ new</span>` : "";
+    if (!prev) return now ? `<span class="delta ${upIsBad ? "down" : "up"}">▲ new</span>` : "";
     const r = (now - prev) / prev;
-    return `<span class="delta ${r >= 0 ? "up" : "down"}">${r >= 0 ? "▲" : "▼"} ${Math.abs(r * 100).toFixed(0)}%</span>`;
+    return `<span class="delta ${(r >= 0) !== upIsBad ? "up" : "down"}">${r >= 0 ? "▲" : "▼"} ${Math.abs(r * 100).toFixed(0)}%</span>`;
   }
   const empty = (msg = "No data for this period yet.") => `<p class="empty">${msg}</p>`;
 
@@ -952,7 +1052,7 @@
     ["Feedback and papers", ["feedback", "feedbackOpen", "inked"]],
     ["Instagram", ["followers", "posts"]],
   ];
-  function mini(key) {
+  function mini(key, { w = 240, h = 54 } = {}) {
     const z = ZOOM[key];
     if (!z) return "";
     const { m, m2, off } = cache;
@@ -964,8 +1064,8 @@
     return `<button type="button" class="mini" data-metric="${key}">
       <span class="label">${esc(z.title)}</span>
       <span class="value">${now == null ? "—" : fmt(now)}</span>
-      <span class="sub">${AGG_WORD[how]}${now != null && then != null ? ` ${delta(now, then)}` : ""}</span>
-      ${lineChart(pts, lines, { bare: true, w: 240, h: 54, minTop: z.minTop ?? 1 })}
+      <span class="sub">${AGG_WORD[how]}${now != null && then != null ? ` ${delta(now, then, UP_IS_BAD.has(key))}` : ""}</span>
+      ${lineChart(pts, lines, { bare: true, w, h, minTop: z.minTop ?? 1 })}
     </button>`;
   }
   // ── What changed: every wall number against the compared period, biggest moves first ──
