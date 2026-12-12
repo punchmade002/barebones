@@ -1,0 +1,110 @@
+{
+  "loId": "acc1-s1",
+  "chapterId": "acc1",
+  "subsection": "1. Purpose, users and qualities of accounting information",
+  "syllabusRef": "8.1",
+  "notes": [
+    {
+      "h": "Why accounting needs a conceptual framework",
+      "b": "Accounts are a message sent to people inside and outside a business. A message only works if the person receiving it understands it, so everyone has to prepare accounts using the same ideas, terms and rules.",
+      "points": [
+        "Accounts go to people outside the business as well as inside it. The NCCA guidelines put it this way: for communication to be effective, any message must be understood by the recipient. This is why accounting needs uniform practices (everyone following the same rules).",
+        "Without agreed rules, two businesses with the same transactions could report different profits. Sample data: two traders each buy goods for €5,000 and sell them for €8,000. One counts the sale when the order is taken and one only when cash is received.",
+        "If the cash has not been received by the year end, the first trader reports €8,000 sales and the second reports €0 sales, for the same year. Users could neither compare them nor trust them.",
+        "A conceptual framework is a set of agreed, linked ideas that guide how accounts are prepared and presented. It is a guide and a foundation for the detailed rules, not a list of entries.",
+        "It keeps practice consistent, so accounts are prepared the same way each time. It helps preparers choose a treatment when a new situation arises, and it helps users understand and rely on the accounts.",
+        "The framework is applied when records are kept (double entry, the system of recording every transaction twice) and when final accounts are prepared."
+      ],
+      "tip": "If asked why all businesses should use uniform accounting practices, give the communication reason, the comparison reason and the consistency reason, not just one."
+    },
+    {
+      "h": "Objectives of financial reporting and the elements of a framework",
+      "b": "A framework starts from a purpose. Financial reporting exists to give users information they can act on, and the framework is built from that purpose outwards.",
+      "points": [
+        "Financial reporting means producing financial statements, such as the Trading, Profit and Loss Account and the Balance Sheet, and reports from the business's records.",
+        "The main objective is to provide financial information about the business that is useful to its users when they make decisions. Information nobody can use in a decision has no purpose.",
+        "The information shows how the business performed (the profit or loss over a period) and its financial position (what it owns and owes at a date), so users can judge both.",
+        "Reporting is also a way for those running the business to be accountable, which means answering for how they used the owners' money and the business's resources.",
+        "The main elements of a framework are four: the objectives of financial reporting; the users of the information; the qualitative characteristics of the information; and the concepts, conventions and principles used to prepare it."
+      ],
+      "tip": "If asked to describe the main elements of a conceptual framework, name the four elements and say what each is. A list of entries or account headings does not answer the question."
+    },
+    {
+      "h": "The users of accounting information and what each wants",
+      "b": "Different people read the same accounts for different reasons. Each user is trying to make a decision, and the accounts help them make it.",
+      "points": [
+        "Owners (the proprietor of a sole trader, the shareholders of a company) want to know the profit made, whether their investment is safe and growing, and what return, such as drawings or dividends, they can take.",
+        "Lenders, such as banks and other lending institutions, want to know whether the business can pay the interest and repay the loan, and what security it has. They use this to decide whether to grant a loan.",
+        "Employees want to know about job security, whether the business can keep paying existing wages or afford a pay rise, prospects for promotion if it is expanding, and pension security.",
+        "Suppliers (trade creditors) want to know whether the business can pay for goods bought on credit, so they can decide whether it is safe to keep supplying it on credit.",
+        "Customers want to know the business is stable and will continue to trade, so that supply, guarantees and after-sales service continue.",
+        "The government, through the Revenue, uses the accounts to work out the tax due from the business.",
+        "Other users the exam has named are shareholders, directors, competitors and takeover bidders. Directors (managers) also use accounts to run the business.",
+        "Internal users (owner, managers, directors, employees) and external users (everyone else) both use accounts. External users cannot ask the business for more information, which is why the framework sets standards for the accounts."
+      ],
+      "tip": "Answer for the user the question names, and give that user's specific decisions. Don't write a rote list of everyone who reads accounts, and don't say a user \"wants profit\" and stop. There is more on users in Interpretation of Accounts."
+    },
+    {
+      "h": "Qualitative characteristics of accounting information",
+      "b": "Qualitative characteristics are the qualities that make accounting information useful to users. The syllabus names four, and these four are the required minimum.",
+      "points": [
+        "Relevance: the information helps users make decisions because it bears on the decision and is available in time to be of use. Information that arrives too late to affect the decision is not relevant.",
+        "Reliability: users can depend on the information because it is free from material error and bias and truly represents what it claims to, for example because it is supported by invoices and receipts and checked by double entry.",
+        "Reliability does not mean accurate to the cent. It means users can trust the figures. Relevance is different again: it is about usefulness for a decision, not trust in the figures.",
+        "Understandability: the information is presented clearly, with clear layouts, headings and labelled figures, so that a user with reasonable knowledge of business can understand it.",
+        "Comparability: users can compare this year with earlier years, and this business with other businesses, because the same concepts and methods are used consistently and disclosed. This is why the consistency concept matters.",
+        "The qualities can pull against each other, for example speed of reporting against certainty of the figures. Preparers aim for the best balance between them."
+      ],
+      "tip": "For each characteristic, give what it means and why it makes the information useful. Leaving out the key feature of a term is a common error."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Conceptual framework", "definition": "A set of agreed, linked ideas that guide how accounts are prepared and presented; it is a foundation for the detailed rules, not a list of entries." },
+    { "term": "Uniform accounting practices", "definition": "Everyone preparing accounts using the same ideas, terms and rules, so that users understand, trust and compare the accounts." },
+    { "term": "Financial reporting", "definition": "Producing financial statements, such as the Trading, Profit and Loss Account and the Balance Sheet, and reports from the business's records." },
+    { "term": "Objective of financial reporting", "definition": "To provide financial information about the business that is useful to its users when they make decisions." },
+    { "term": "Accountability", "definition": "Those running the business answering for how they have used the owners' money and the business's resources." },
+    { "term": "Qualitative characteristics", "definition": "The qualities that make accounting information useful to users; the syllabus names relevance, reliability, understandability and comparability." },
+    { "term": "Relevance", "definition": "The quality that information helps users make decisions because it bears on the decision and is available in time to be of use." },
+    { "term": "Reliability", "definition": "The quality that users can depend on the information because it is free from material error and bias and truly represents what it claims to." },
+    { "term": "Understandability", "definition": "The quality that information is presented clearly so that a user with reasonable knowledge of business can understand it." },
+    { "term": "Comparability", "definition": "The quality that users can compare this year with earlier years and this business with others, because the same methods are used consistently and disclosed." },
+    { "term": "Internal users", "definition": "Users inside the business, such as the owner, managers, directors and employees." },
+    { "term": "External users", "definition": "Users outside the business, such as lenders, suppliers, customers and the Revenue, who cannot ask the business for more information." }
+  ],
+  "factCards": [
+    { "term": "Four elements of a conceptual framework", "definition": "The objectives of financial reporting, the users of the information, the qualitative characteristics of the information, and the concepts, conventions and principles used to prepare it." },
+    { "term": "Four qualitative characteristics named in the syllabus", "definition": "Relevance, reliability, understandability and comparability." },
+    { "term": "Why would an employee want the accounts?", "definition": "Job security, whether wages can continue to be paid or a rise afforded, prospects for expansion and promotion, and pension security." },
+    { "term": "What do lenders want to know from the accounts?", "definition": "Whether the business can pay the interest and repay the loan, and what security it has; they decide whether to grant a loan." },
+    { "term": "What do suppliers (trade creditors) want to know?", "definition": "Whether the business can pay for goods bought on credit, so they can decide whether it is safe to keep supplying it on credit." },
+    { "term": "What do owners want to know from the accounts?", "definition": "The profit made, whether their investment is safe and growing, and what return (drawings or dividends) they can take." },
+    { "term": "Why does the Revenue use the accounts?", "definition": "To work out the tax due from the business." },
+    { "term": "Name other users the exam has named", "definition": "Shareholders, directors, competitors, lending institutions, trade creditors, the Revenue and takeover bidders." },
+    { "term": "Three reasons for uniform accounting practices", "definition": "Users must understand the message; businesses with the same transactions should report the same results so they can be compared and trusted; practice stays consistent and preparers know what to do in new situations." },
+    { "term": "Answering why the information is of interest to a user", "definition": "Name the user, then give two or more specific decisions that user makes with the accounts." },
+    { "term": "Two ways the information shows how a business is doing", "definition": "Performance (profit or loss over a period) and financial position (what it owns and owes at a date)." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Name three users of the financial statements of a limited company and state one thing each wants to know from the accounts.",
+      "model": "Owners (shareholders) want to know the profit made and whether their investment is safe and growing, so they can decide what return, such as dividends, to take. Lenders, such as banks, want to know whether the company can pay the interest and repay the loan, and what security it has, so they can decide whether to grant a loan. Employees want to know about job security, whether wages can continue to be paid or a rise afforded, and pension security."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain the term 'relevance' and the term 'comparability' as qualities of accounting information, and say why each helps a user.",
+      "model": "Relevance means the information bears on the decision a user has to make and is available in time to be of use. It helps a user because information that arrives too late to affect the decision is of no use. Comparability means users can compare this year with earlier years, and this business with other businesses, because the same concepts and methods are used consistently and disclosed. It helps a user because without uniform practice two businesses with the same transactions could report different profits, and users could not compare or trust them."
+    },
+    {
+      "marks": 6,
+      "prompt": "Describe the main elements which should be found in a conceptual framework of accounting.",
+      "model": "A conceptual framework is a set of agreed, linked ideas that guide how accounts are prepared and presented. It has four main elements. First, the objectives of financial reporting: to provide information useful to users when they make decisions. Second, the users of the information, such as owners, lenders and employees. Third, the qualitative characteristics of the information: relevance, reliability, understandability and comparability. Fourth, the concepts, conventions and principles applied in preparing the accounts."
+    },
+    {
+      "marks": 4,
+      "prompt": "Why is it important that all businesses use uniform accounting practices?",
+      "model": "Accounts are a message to people inside and outside the business, and for communication to be effective the recipient must understand the message, so everyone must use the same ideas, terms and rules. Without agreed rules, two businesses with the same transactions could report different profits, and users could not compare them or trust them. Uniform practice also keeps accounting consistent and helps users understand and rely on the accounts."
+    }
+  ]
+}

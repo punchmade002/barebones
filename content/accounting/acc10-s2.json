@@ -1,0 +1,239 @@
+{
+  "loId": "acc10-s2",
+  "chapterId": "acc10",
+  "subsection": "2. Year-end adjustments in the final accounts",
+  "syllabusRef": "8.4",
+  "notes": [
+    {
+      "h": "The idea behind every adjustment",
+      "b": "The trial balance shows cash paid and received, but profit has to be worked out for the period the money relates to. Year-end adjustments fix that gap, and each one must show up in two places.",
+      "points": [
+        "The accruals concept: income and expenses belong to the period they relate to, not the period in which cash is paid or received. This is why the trial balance needs adjusting before the final accounts are drawn up.",
+        "Every adjustment has two effects (dual aspect): one in the Trading Account or Profit and Loss Account, and one in the Balance Sheet (or in drawings and capital). If it appears in only one statement, the Balance Sheet will not balance.",
+        "Calculate each adjusted figure in a numbered working (W1, W2 …) from the trial balance figure and the note given, then use it in the statement.",
+        "Time apportionment: when a payment covers a period that runs past the year end, the part falling after the year end = payment × (months after the year end ÷ total months covered). It also works when the period is longer than 12 months."
+      ],
+      "tip": "When you make an adjustment in the Profit and Loss Account, make its matching entry in the Balance Sheet too. An adjustment shown in only one statement leaves the Balance Sheet out of balance."
+    },
+    {
+      "h": "Accrued and prepaid expenses",
+      "b": "Some expenses are used this year but not yet paid, and some are paid this year but belong partly to next year. Each changes the expense in the Profit and Loss Account and adds an item to the Balance Sheet.",
+      "points": [
+        "An accrued expense (expense due) was used or incurred this year but is not yet paid. Expense in the Profit and Loss Account = amount paid per trial balance + amount due. The amount due is a current liability, shown among creditors due within one year, for example \"wages due\".",
+        "A prepaid expense (prepayment) was paid this year for next year. Expense in the Profit and Loss Account = amount paid − amount prepaid. The prepayment is a current asset. A prepaid expense is therefore partly this year's cost and partly a current asset.",
+        "Time apportionment example: insurance for a full year ending 3 months after the year end means 3/12 of the premium is prepaid.",
+        "If the question also gives an accrual or prepayment brought forward from last year, it changes this year's expense: expense = paid + opening prepayment − closing prepayment + closing accrual − opening accrual. Use this only when last year's balances are given.",
+        "Stock of stationery (or other supplies) unused at the year end: expense in the Profit and Loss Account = trial balance figure − closing stock of stationery. The closing stock of stationery is a current asset in the Balance Sheet.",
+        "List accrued and prepaid items by name (\"wages due\", \"insurance prepaid\"), not lumped into creditors or debtors."
+      ],
+      "tip": "Work each prepayment and accrual out from the dates and the months covered, and don't leave one out."
+    },
+    {
+      "h": "Accrued income, income received in advance and loan interest",
+      "b": "The same timing idea applies to income and to loans. Income earned but not received is an asset, income received for next year is a liability, and loan interest is charged for the whole year even if it is not all paid.",
+      "points": [
+        "Income due (accrued income, for example commission earned but not yet received): income in the Profit and Loss Account = amount received + amount due. The amount due is a current asset.",
+        "Income received in advance (for example rent received for next year): income in the Profit and Loss Account = amount received − amount in advance. The amount in advance is a current liability, because the business owes the tenant the use of the property.",
+        "Loan interest for the year = loan × rate × fraction of the year the loan was held. Interest due = interest for the year − interest paid.",
+        "The full year's interest goes in the Profit and Loss Account, below operating profit in the SEC layout, not just the amount paid. The unpaid part is a current liability, and the loan itself is shown under \"financed by\"."
+      ],
+      "tip": "Calculate the full year's interest and then subtract what was paid to find the interest due."
+    },
+    {
+      "h": "Depreciation: meaning and methods",
+      "b": "Fixed assets wear out and lose value through use and time. Depreciation spreads that loss over the years the asset is used, and two methods are examined.",
+      "points": [
+        "Depreciation is the fall in value of a fixed asset through use and time. It applies to fixed assets only. A yearly charge is an expense in the Profit and Loss Account, and it is not a cash payment.",
+        "Straight-line method: the same percentage of cost each year, so the charge is the same each year.",
+        "Reducing balance method: a percentage of the net book value (cost − accumulated depreciation to date), so the charge falls each year.",
+        "To distinguish the two, compare them: straight line gives an equal charge each year and the asset's book value falls evenly; reducing balance gives a larger charge early and a smaller one later."
+      ],
+      "tip": "If asked to distinguish straight line from reducing balance, say how they differ; two separate definitions don't make a comparison."
+    },
+    {
+      "h": "Depreciation in the final accounts",
+      "b": "Once the charge is calculated, it has to go in the right place in both statements. The asset itself never leaves the cost column.",
+      "points": [
+        "In the Balance Sheet, accumulated depreciation = balance in the trial balance + this year's charge, and NBV = cost − accumulated depreciation. The asset stays at cost in the cost column.",
+        "Land is not depreciated. When the question separates land from buildings, depreciate only the buildings.",
+        "Depreciation of buildings and office equipment goes under Administration; depreciation of delivery vans goes under Selling and Distribution, as in the SEC schemes.",
+        "The purchase of a fixed asset is not an expense; only the depreciation is. An asset bought for use goes in the Balance Sheet at cost, not in purchases, which are goods bought for resale.",
+        "A trial balance may show an asset at its net book value with the cost given in brackets. Then accumulated depreciation to date = cost − the NBV shown, and the year's charge is added to it.",
+        "Example (sample data): equipment, cost 30,000, shown at 21,000, gives accumulated depreciation 9,000. A charge of 10% of cost is 3,000, so new accumulated depreciation is 12,000 and NBV is 18,000."
+      ],
+      "tip": "Use the rate and the base (cost or net book value) that the question gives, and add the charge to the old accumulated depreciation."
+    },
+    {
+      "h": "Bad debts and the provision for bad debts",
+      "b": "Some customers never pay. A debt that will not be paid is written off, and the business also sets aside an estimate for debts that may not be paid.",
+      "points": [
+        "A bad debt is a debt a customer will not pay. It is written off: it becomes an expense in the Profit and Loss Account and reduces debtors.",
+        "A provision for bad debts is an estimate (a percentage of debtors) of debts that may not be paid. Write off any further bad debts first, then calculate the provision on the new, lower debtors figure.",
+        "The Profit and Loss Account shows only the change in the provision, not the whole provision. An increase (new provision greater than the old) is an expense; a decrease is a gain. The SEC scheme listed a decrease among other operating income and an increase among Selling and Distribution expenses.",
+        "The Balance Sheet shows debtors (after write-offs) less the whole new provision.",
+        "Bad debts recovered: a debt written off earlier and later paid is income in the Profit and Loss Account. If the debtor pays part and agrees to pay the rest, the amount received goes to the bank and the unpaid rest goes back into debtors.",
+        "Illustration (sample data): a debt of 2,400 was written off last year; this year the debtor pays 900 and agrees to pay the other 1,500. Bank + 900, debtors + 1,500, and bad debts recovered (income) 2,400."
+      ],
+      "tip": "Only the change in the provision goes to the Profit and Loss Account; deduct the whole provision from debtors in the Balance Sheet."
+    },
+    {
+      "h": "Closing stock and stock valuation",
+      "b": "Closing stock is usually given in the question, but it may need correcting if some stock is damaged. Stock is always valued cautiously.",
+      "points": [
+        "Closing stock given in the question is deducted in the Trading Account and shown as a current asset.",
+        "Stock is valued at the lower of cost and net realisable value (NRV: the selling price less the costs of selling it). If damaged stock can only be sold for less than cost, replace its cost by its NRV, so closing stock falls by the difference.",
+        "The reason is prudence: a profit should not be recorded until a sale is made, but a loss is recognised as soon as it is expected. Stock valuation is linked to prudence in this way.",
+        "Use FIFO (first in, first out) only for stock calculations; the closing stock figure is given in Q1."
+      ],
+      "tip": "When asked about stock valuation, link it to prudence: record a likely loss now, but never a profit before the sale."
+    },
+    {
+      "h": "Goods and expenses taken for private use",
+      "b": "An owner sometimes takes stock or pays a private bill through the business. These are drawings, not business costs, and the accounts must move them out of the expenses.",
+      "points": [
+        "Goods the owner takes from the stock for private use: reduce purchases (or the cost of sales) by the cost of the goods and add the same amount to drawings. They are not a sale and not an expense.",
+        "Use cost, not selling price. If the question gives the retail price and a mark-up on cost, cost = retail price ÷ (1 + mark-up). Example (sample data): retail 1,200 at cost plus 20% gives cost 1,200 ÷ 1.2 = 1,000.",
+        "Private part of a business expense (for example private insurance): remove it from the expense in the Profit and Loss Account and add it to drawings. Work out any prepayment on the business part only, so the private part never becomes a current asset.",
+        "The amount transferred is added to the drawings in the trial balance, and the total is deducted in \"financed by\"."
+      ],
+      "tip": "Put the private part of an expense through drawings, not through business expenses, and work out the prepayment on the business part only."
+    },
+    {
+      "h": "Bank statement items",
+      "b": "The bank balance in the trial balance comes from the firm's own books. A bank statement can show things the firm has not yet recorded, and these need entering.",
+      "points": [
+        "Items on the statement missing from the firm's books (bank charges, interest charged, direct debits, a credit transfer received) must be entered. Change the bank balance and the matching account: bank charges are an expense; a credit transfer for a debt written off earlier is bad debts recovered.",
+        "Timing differences are already in the firm's own books and need no adjustment: a cheque issued but not yet presented, or a lodgement made but not yet on the statement. The Balance Sheet uses the corrected figure from the firm's books, not the figure on the statement.",
+        "A corrected bank balance on the debit side is a current asset; a credit balance (overdraft) is a current liability."
+      ],
+      "tip": "Bank charges and direct debits are adjustments; a cheque not yet presented or a lodgement not yet credited is not."
+    },
+    {
+      "h": "The adjustment checklist",
+      "b": "Q1 questions pile up adjustments in a list, and the easiest mistake is to miss one. Run through this checklist for every question and note the effect of each on both statements.",
+      "points": [
+        "Checklist, first part: (1) closing stock; (2) stock of stationery or supplies; (3) accrued expenses; (4) prepaid expenses; (5) income due; (6) income received in advance; (7) loan interest due; (8) depreciation (rate and base: cost or NBV).",
+        "Checklist, second part: (9) bad debts to write off; (10) provision for bad debts; (11) bad debts recovered; (12) goods taken by the owner; (13) private part of an expense; (14) bank statement items; (15) any split of an expense between sections.",
+        "Accrued expense: expense up, current liability. Prepaid expense: expense down, current asset. Income due: income up, current asset. Income in advance: income down, current liability.",
+        "Depreciation: expense, accumulated depreciation up. Bad debt written off: expense, debtors down. Provision change: expense or gain, provision deducted from debtors.",
+        "Closing stock: deducted in cost of sales, current asset. Goods for private use: purchases down, drawings up. Private expense: expense down, drawings up."
+      ]
+    },
+    {
+      "h": "Worked example: Trading, Profit and Loss Account with adjustments (sample data)",
+      "b": "Sean Kavanagh Supplies (sample data) has the year ended 31/10/2025 and ten adjustments: closing stock 22,000; wages due 1,200; private insurance 600 with business insurance covering the year to 31/01/2026; a bad debt of 1,000 and a 5% provision; depreciation; goods taken 800; loan interest; rent in advance 900; commission due 250; bank charges 120.",
+      "table": "| | € | € | € |\n| Sales | | | 250,000 |\n| Less sales returns | | | (4,000) |\n| | | | --- |\n| **Net sales** | | | **246,000** |\n| Opening stock | | 18,000 | |\n| Purchases | 140,000 | | |\n| Less goods taken by owner (W4) | (800) | | |\n| Less purchases returns | (3,000) | | |\n| | --- | | |\n| | | 136,200 | |\n| | | --- | |\n| Goods available for sale | | 154,200 | |\n| Less closing stock | | (22,000) | |\n| | | --- | |\n| Less cost of sales | | | 132,200 |\n| | | | --- |\n| **Gross profit** | | | **113,800** |\n| Less expenses | | | |\n| Administration | | | |\n| Wages (W1) | 37,200 | | |\n| Insurance (W2) | 3,150 | | |\n| General expenses (W9) | 5,620 | | |\n| Depreciation: buildings (W5) | 4,000 | | |\n| Depreciation: equipment (W5) | 1,800 | | |\n| | --- | | |\n| | | 51,770 | |\n| Selling and distribution | | | |\n| Advertising | 6,000 | | |\n| Bad debts (W6) | 1,700 | | |\n| Increase in provision for bad debts (W6) | 100 | | |\n| Depreciation: delivery van (W5) | 8,000 | | |\n| | --- | | |\n| | | 15,800 | |\n| | | --- | |\n| Total expenses | | | 67,570 |\n| | | | --- |\n| | | | 46,230 |\n| Add other income | | | |\n| Rent received (W8) | | 2,700 | |\n| Commission received (W8) | | 2,250 | |\n| Discount received | | 1,800 | |\n| | | --- | |\n| | | | 6,750 |\n| | | | --- |\n| **Operating profit** | | | **52,980** |\n| Less loan interest (W7) | | | (1,800) |\n| | | | --- |\n| **Net profit** | | | **51,180** |\n| Add profit and loss balance 01/11/2024 | | | 24,000 |\n| | | | --- |\n| **Profit and loss balance 31/10/2025** | | | **75,180** |\n| | | | === |",
+      "points": [
+        "W1, W9: wages 36,000 + 1,200 due = 37,200. Bank charges of 120 were not in the books, so general expenses become 5,500 + 120 = 5,620. The lodgement of 500 is a timing difference and needs no entry.",
+        "W2: insurance 4,800 − 600 private = 4,200 business. Prepaid 4,200 × 3 ÷ 12 = 1,050, so the expense is 4,200 − 1,050 = 3,150. The 600 goes to drawings.",
+        "W4: purchases 140,000 − 800 goods for private use = 139,200, shown as a deduction line. Cost of sales is 132,200 and gross profit 246,000 − 132,200 = 113,800.",
+        "W5: buildings 200,000 × 2% = 4,000; van 40,000 × 20% = 8,000; equipment (24,000 − 6,000) × 10% = 1,800. Buildings and equipment are Administration; the van is Selling and Distribution.",
+        "W6: bad debts 700 + 1,000 = 1,700. Debtors become 21,000 − 1,000 = 20,000, the provision is 20,000 × 5% = 1,000, and only the increase of 1,000 − 900 = 100 is an expense.",
+        "W8: rent received 3,600 − 900 = 2,700; commission 2,000 + 250 = 2,250. With discount received 1,800, other income totals 6,750.",
+        "W7: loan interest is 30,000 × 6% = 1,800 for the whole year, shown below operating profit. With 1,500 paid, 300 is due.",
+        "Totals: expenses 51,770 + 15,800 = 67,570; 113,800 − 67,570 = 46,230; add other income 6,750 = operating profit 52,980; less interest 1,800 = net profit 51,180. W10: adding the opening balance 24,000 gives a profit and loss balance of 75,180."
+      ]
+    },
+    {
+      "h": "Worked example: Balance Sheet with adjustments (sample data)",
+      "b": "This is the Balance Sheet of Sean Kavanagh Supplies as at 31/10/2025, using the figures worked out in the Profit and Loss Account. Every adjustment appears again here: as a current asset, a current liability, accumulated depreciation or drawings.",
+      "table": "| | Cost € | Acc dep € | NBV € |\n| Fixed assets | | | |\n| Buildings | 200,000 | 24,000 | 176,000 |\n| Delivery van | 40,000 | 24,000 | 16,000 |\n| Equipment | 24,000 | 7,800 | 16,200 |\n| | --- | --- | --- |\n| **Total fixed assets** | **264,000** | **55,800** | **208,200** |\n| | === | === | |\n| Current assets | | | |\n| Closing stock | | 22,000 | |\n| Debtors (W6) | 20,000 | | |\n| Less provision for bad debts | (1,000) | | |\n| | --- | | |\n| | | 19,000 | |\n| Insurance prepaid (W2) | | 1,050 | |\n| Commission due (W8) | | 250 | |\n| Bank (W9) | | 6,680 | |\n| | | --- | |\n| **Total current assets** | | **48,980** | |\n| Less current liabilities | | | |\n| Creditors | | (15,000) | |\n| Wages due (W1) | | (1,200) | |\n| Loan interest due (W7) | | (300) | |\n| Rent received in advance (W8) | | (900) | |\n| | | --- | |\n| Net current assets | | | 31,580 |\n| | | | --- |\n| **Net worth** | | | **239,780** |\n| | | | === |\n| Financed by | | | |\n| Creditors: amounts falling due after 1 year | | | |\n| Term loan | | | 30,000 |\n| Capital at 01/11/2024 | | 150,000 | |\n| Add profit and loss balance | | 75,180 | |\n| | | --- | |\n| | | 225,180 | |\n| Less drawings (W3) | | (15,400) | |\n| | | --- | |\n| Owner's capital at 31/10/2025 | | | 209,780 |\n| | | | --- |\n| **Total financed by** | | | **239,780** |\n| | | | === |",
+      "points": [
+        "Fixed assets: accumulated depreciation is the old balance plus the charge from W5, giving 24,000, 24,000 and 7,800. Total cost 264,000, accumulated depreciation 55,800, NBV 208,200.",
+        "Debtors 20,000 less the whole provision of 1,000 is 19,000. Add closing stock 22,000, insurance prepaid 1,050, commission due 250 and bank 6,680 (6,800 − 120 charges) to reach 48,980.",
+        "Current liabilities are creditors 15,000, wages due 1,200, loan interest due 300 and rent received in advance 900. Subtracting them from current assets of 48,980 leaves net current assets of 31,580.",
+        "Net worth here = total assets less current liabilities = 208,200 + 31,580 = 239,780.",
+        "W3: drawings are 14,000 + 600 (private insurance) + 800 (goods) = 15,400. Capital 150,000 + profit and loss balance 75,180 = 225,180, less drawings 15,400 = 209,780.",
+        "The owner's own stake is 209,780. A loan is owed to an outsider, so the owner's stake is the net worth line less the loan. Adding the term loan of 30,000 gives the financed-by total of 239,780, which equals net worth."
+      ]
+    },
+    {
+      "h": "Order of work and the balancing check",
+      "b": "Under exam conditions a fixed routine stops you missing adjustments and makes a missing figure easy to trace.",
+      "points": [
+        "1. Read the \"required\" and every adjustment. 2. Number each adjustment and write its working (W1, W2 …) as you tick it off the checklist. 3. Trading Account. 4. Profit and Loss Account. 5. Balance Sheet. 6. Check that net worth equals the financed-by total.",
+        "If the Balance Sheet does not balance, check that every adjustment appears in both statements, then drawings (including private items and goods), closing stock, the capital and profit and loss balance used, and the arithmetic.",
+        "If time is short, move on: the schemes give marks for each correct figure, so correct lines still score."
+      ],
+      "tip": "Leave an adjustment out of one statement and the Balance Sheet won't balance. Tick each one off the checklist and check it appears in both."
+    },
+    {
+      "h": "Presentation and workings",
+      "b": "A correct figure still needs a label that shows where it came from. Clear presentation and numbered workings make the accounts easy to follow and easy to mark.",
+      "points": [
+        "Presentation: a heading with the business name, \"for the year ended\" or \"as at\" and the date; column headings (€; cost, accumulated depreciation, net book value); deductions in brackets or marked \"less\"; and the Administration and Selling and Distribution headings. Each heading carries a mark in the schemes.",
+        "Show workings: a labelled working beside or after the accounts shows where a figure came from and gives marks for the method even if a figure is wrong. Where the question says \"show your workings\", the workings carry marks."
+      ],
+      "tip": "Label each working W1, W2 … and refer to it by number in the statement."
+    },
+    {
+      "h": "Time plan and the choice in Section 1",
+      "b": "Q1 is worth a large share of the paper, so it helps to know roughly how long each part should take. These times are a guide worked out from the marks, not an SEC figure.",
+      "points": [
+        "The paper is 3 hours for 400 marks, about 0.45 minutes per mark, so Q1 (120 marks) is about 54 minutes.",
+        "Ordinary Level: the Trading, Profit and Loss Account (80 marks) about 36 minutes and the Balance Sheet (40 marks) about 18 minutes.",
+        "Higher Level: the Trading, Profit and Loss Account (75 marks) about 34 minutes and the Balance Sheet (45 marks) about 20 minutes. Reading and workings are inside this time.",
+        "The choice in Section 1: Q1 alone (120 marks), or any two of Q2–4 (60 marks each). From 2021 Q1 is (A) or (B), and the sole trader question has been Q1A."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Accruals concept", "definition": "Income and expenses belong to the period they relate to, not the period in which cash is paid or received." },
+    { "term": "Accrued expense", "definition": "An expense used this year but not yet paid; added to the expense and shown as a current liability." },
+    { "term": "Prepaid expense", "definition": "An expense paid this year for next year; deducted from the expense and shown as a current asset." },
+    { "term": "Income due", "definition": "Income earned this year but not yet received; added to income and shown as a current asset." },
+    { "term": "Income received in advance", "definition": "Income received this year for next year; deducted from income and shown as a current liability." },
+    { "term": "Time apportionment", "definition": "Splitting a payment by months: the part after the year end = payment × months after the year end ÷ total months covered." },
+    { "term": "Depreciation", "definition": "The fall in value of a fixed asset through use and time; a yearly expense in the Profit and Loss Account that is not a cash payment." },
+    { "term": "Straight-line depreciation", "definition": "A method charging the same percentage of cost each year, so the charge is equal every year." },
+    { "term": "Reducing balance depreciation", "definition": "A method charging a percentage of the net book value each year, so the charge falls each year." },
+    { "term": "Accumulated depreciation", "definition": "The total depreciation charged on an asset to date: the old balance plus this year's charge." },
+    { "term": "Bad debt", "definition": "A debt a customer will not pay; written off as an expense, reducing debtors." },
+    { "term": "Provision for bad debts", "definition": "An estimate, as a percentage of debtors, of debts that may not be paid; only the change goes to the Profit and Loss Account." },
+    { "term": "Bad debts recovered", "definition": "A debt written off earlier that is later paid; it is income in the Profit and Loss Account." },
+    { "term": "Net realisable value", "definition": "The selling price of stock less the costs of selling it." },
+    { "term": "Prudence", "definition": "Record a loss as soon as it is expected, but never record a profit before the sale is made." }
+  ],
+  "factCards": [
+    { "term": "Accrued expense: Profit and Loss figure", "definition": "Expense = amount paid + amount due; the amount due is a current liability." },
+    { "term": "Prepaid expense: Profit and Loss figure", "definition": "Expense = amount paid − amount prepaid; the prepayment is a current asset." },
+    { "term": "Expense with opening and closing accruals and prepayments", "definition": "Expense = paid + opening prepayment − closing prepayment + closing accrual − opening accrual." },
+    { "term": "Stationery expense", "definition": "Stationery expense = trial balance figure − closing stock of stationery; the closing stock of stationery is a current asset." },
+    { "term": "Prepaid amount by time apportionment", "definition": "Prepaid = payment × months after the year end ÷ total months covered." },
+    { "term": "Income due and income in advance", "definition": "Income = received + due (due is a current asset); income = received − received in advance (in advance is a current liability)." },
+    { "term": "Loan interest: formulas", "definition": "Interest for the year = loan × rate × fraction of year; interest due = interest for the year − interest paid. The full year's interest goes in the Profit and Loss Account." },
+    { "term": "Depreciation: straight line and reducing balance formulas", "definition": "Straight line: depreciation = cost × rate. Reducing balance: depreciation = (cost − accumulated depreciation) × rate." },
+    { "term": "Asset shown at NBV with cost in brackets", "definition": "Accumulated depreciation to date = cost − the NBV shown; then add the year's charge to get the new accumulated depreciation." },
+    { "term": "Where does depreciation go in the Profit and Loss Account?", "definition": "Buildings and office equipment under Administration; delivery vans under Selling and Distribution. Land is not depreciated." },
+    { "term": "Provision for bad debts: method", "definition": "1. Write off further bad debts. 2. New provision = rate × remaining debtors. 3. Change = new provision − old provision. 4. Positive is an expense, negative a gain. 5. Deduct the whole new provision from debtors." },
+    { "term": "Goods taken by the owner: entries", "definition": "Reduce purchases by the cost of the goods and add the same amount to drawings. Cost = retail price ÷ (1 + mark-up)." },
+    { "term": "Private part of a business expense: entries", "definition": "Take the private part out of the expense and add it to drawings; work out any prepayment on the business part only." },
+    { "term": "Bank statement items: which need adjusting?", "definition": "Bank charges, interest charged, direct debits and credit transfers received need entering; an unpresented cheque or a lodgement not yet on the statement does not." },
+    { "term": "Stock valuation rule", "definition": "Stock is valued at the lower of cost and net realisable value, because of prudence." },
+    { "term": "Order of work for a Q1 final accounts question", "definition": "1. Read the required and every adjustment. 2. Write numbered workings. 3. Trading Account. 4. Profit and Loss Account. 5. Balance Sheet. 6. Check net worth equals financed by." },
+    { "term": "If the Balance Sheet does not balance: what to check", "definition": "That every adjustment is in both statements; drawings including private items and goods; closing stock; the capital and profit and loss balance used; the arithmetic." },
+    { "term": "Time per mark in the exam", "definition": "180 minutes ÷ 400 marks = 0.45 minutes per mark, so Q1 (120 marks) is about 54 minutes." }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "A business has these trial balance figures at 31/12/2025 (sample data): rent paid 9,000 (this includes 750 for January to March 2026, paid in advance); electricity paid 3,200 (400 is due at the year end); interest received 1,500 (200 is due and not yet received). Show how these appear in (a) the Profit and Loss Account, (b) the Balance Sheet.",
+      "model": "W1 Rent: 9,000 − 750 prepaid = 8,250.\nW2 Electricity: 3,200 + 400 due = 3,600.\nW3 Interest received: 1,500 + 200 due = 1,700.\n| | € |\n| Rent | 8,250 |\n| Electricity | 3,600 |\n| | --- |\n| **Total expenses** | **11,850** |\n| | === |\nIncome: interest received 1,500 + 200 = 1,700 (Profit and Loss Account, added with other income). Balance Sheet: current assets: rent prepaid 750 and interest due 200 (prepayments and accrued income 950); current liabilities: electricity due 400."
+    },
+    {
+      "marks": 12,
+      "prompt": "At 31/12/2025 (sample data) debtors are 40,000; the bad debts account has a balance of 600; the provision for bad debts has a balance of 1,300. A further debt of 2,000 is to be written off and the provision is to be 4% of the remaining debtors. Show the effect on (a) the Profit and Loss Account and (b) the Balance Sheet.",
+      "model": "W1 Debtors: 40,000 − 2,000 = 38,000.\nW2 Provision: 38,000 × 4% = 1,520.\nW3 Increase in provision: 1,520 − 1,300 = 220.\nW4 Bad debts: 600 + 2,000 = 2,600.\n| | € |\n| Bad debts | 2,600 |\n| Increase in provision for bad debts | 220 |\n| | --- |\n| **Total** | **2,820** |\n| | === |\nBalance Sheet:\n| | € | € |\n| Debtors | 38,000 | |\n| Less provision for bad debts | (1,520) | |\n| | --- | |\n| Debtors after provision | | 36,480 |"
+    },
+    {
+      "marks": 36,
+      "prompt": "(Ordinary-Level style.) From the trial balance of a sole trader at 31/03/2026 (sample data) and the notes, prepare the Trading, Profit and Loss Account for the year and the Balance Sheet. Debits: Stock 01/04/2025 6,000; Purchases 48,000; Sales returns 1,000; Wages 15,000; Insurance 2,400; Rent 4,200; Equipment at cost 20,000; Debtors 8,000; Bank 5,000; Drawings 7,000. Total 116,600. Credits: Sales 80,000; Purchases returns 800; Discount received 600; Accumulated depreciation: equipment 4,000; Provision for bad debts 300; Creditors 5,500; Capital 01/04/2025 25,400. Total 116,600. Notes: (i) closing stock 7,500; (ii) wages due 600; (iii) the insurance includes 400 for the owner's private insurance; the rest covers the year ended 30/06/2026; (iv) depreciation on equipment: 15% of cost; (v) provision for bad debts to be 5% of debtors; (vi) the owner took goods which cost 500 for private use, no entry made.",
+      "model": "W1 Wages: 15,000 + 600 = 15,600.\nW2 Insurance: 2,400 − 400 private = 2,000; prepaid 2,000 × 3 ÷ 12 = 500; expense 2,000 − 500 = 1,500.\nW3 Drawings: 7,000 + 400 + 500 = 7,900.\nW4 Purchases: 48,000 − 500 goods for private use = 47,500 (shown as a deduction line).\nW5 Depreciation: 20,000 × 15% = 3,000; accumulated 4,000 + 3,000 = 7,000.\nW6 Provision: 8,000 × 5% = 400; increase 400 − 300 = 100.\n| | € | € | € |\n| Sales | | | 80,000 |\n| Less sales returns | | | (1,000) |\n| | | | --- |\n| **Net sales** | | | **79,000** |\n| Opening stock | | 6,000 | |\n| Purchases | 48,000 | | |\n| Less goods taken by owner (W4) | (500) | | |\n| Less purchases returns | (800) | | |\n| | --- | | |\n| | | 46,700 | |\n| | | --- | |\n| Goods available for sale | | 52,700 | |\n| Less closing stock | | (7,500) | |\n| | | --- | |\n| Less cost of sales | | | 45,200 |\n| | | | --- |\n| **Gross profit** | | | **33,800** |\n| Less expenses | | | |\n| Administration | | | |\n| Wages (W1) | 15,600 | | |\n| Insurance (W2) | 1,500 | | |\n| Rent | 4,200 | | |\n| Depreciation: equipment (W5) | 3,000 | | |\n| | --- | | |\n| | | 24,300 | |\n| Selling and distribution | | | |\n| Increase in provision for bad debts (W6) | | 100 | |\n| | | --- | |\n| Total expenses | | | 24,400 |\n| | | | --- |\n| | | | 9,400 |\n| Add discount received | | | 600 |\n| | | | --- |\n| **Net profit** | | | **10,000** |\n| | | | === |\n| | Cost € | Acc dep € | NBV € |\n| Fixed assets | | | |\n| Equipment | 20,000 | 7,000 | 13,000 |\n| | === | === | |\n| Current assets | | | |\n| Closing stock | | 7,500 | |\n| Debtors | 8,000 | | |\n| Less provision for bad debts | (400) | | |\n| | --- | | |\n| | | 7,600 | |\n| Insurance prepaid (W2) | | 500 | |\n| Bank | | 5,000 | |\n| | | --- | |\n| **Total current assets** | | **20,600** | |\n| Less current liabilities | | | |\n| Creditors | | (5,500) | |\n| Wages due (W1) | | (600) | |\n| | | --- | |\n| Net current assets | | | 14,500 |\n| | | | --- |\n| **Net worth** | | | **27,500** |\n| | | | === |\n| Financed by | | | |\n| Capital at 01/04/2025 | | 25,400 | |\n| Add net profit | | 10,000 | |\n| | | --- | |\n| | | 35,400 | |\n| Less drawings (W3) | | (7,900) | |\n| | | --- | |\n| **Capital at 31/03/2026** | | | **27,500** |\n| | | | === |"
+    },
+    {
+      "marks": 6,
+      "prompt": "(a) Explain why the private part of a business insurance payment is not a business expense and where it is recorded. (b) Distinguish between the straight line and the reducing balance methods of depreciation.",
+      "model": "(a) The private part is the owner's own cost, a withdrawal and not a cost of earning profit. So it is taken out of the insurance expense and added to drawings, which reduce capital in the Balance Sheet. (b) Straight line charges the same percentage of cost each year, so the charge and the fall in book value are equal each year. Reducing balance charges a percentage of the net book value each year, so the charge is larger in the early years and smaller later."
+    }
+  ]
+}

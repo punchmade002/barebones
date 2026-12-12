@@ -3485,9 +3485,13 @@ body.modal-open { overflow: hidden; }
 }
 .acct-table th:first-child,
 .acct-table th.cr { color: var(--ink); font-weight: 700; }
-.acct-table td:first-child { min-width: 9.5rem; color: var(--ink-2); }
+/* Both label columns of a ledger get the same room, or the Cr side wraps a word a line */
+.acct-table td:first-child,
+.acct-table td.cr:not(.fig) { min-width: min(9.5rem, 27vw); color: var(--ink-2); }
 .acct-table th:first-child,
 .acct-table td:first-child { padding-left: 0; }
+.acct-table th:last-child,
+.acct-table td:last-child { padding-right: 0; }
 .acct-table .fig {
   text-align: right;
   white-space: nowrap;
@@ -3499,6 +3503,26 @@ body.modal-open { overflow: hidden; }
 .acct-table th.rule-single,
 .acct-table th.rule-double { border-bottom-color: var(--line); }
 .acct-table strong { font-weight: 700; color: var(--ink); }
+/* A table wider than the screen fades out at its right edge until it is scrolled to the end, so a
+   cut figure reads as "more this way". The fade runs on the table's own scroll timeline: a table
+   that fits has no timeline and no fade; browsers without scroll timelines just clip. */
+@property --acct-fade { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes acct-fade { from { --acct-fade: 2.5rem; } to { --acct-fade: 0px; } }
+@supports (animation-timeline: scroll()) {
+  .acct-table {
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--acct-fade)), transparent);
+    animation: acct-fade linear both;
+    animation-timeline: scroll(self inline);
+  }
+}
+/* On a phone a four-column ledger fits whole: a half-hidden figure must never show */
+@media (max-width: 480px) {
+  .acct-table th,
+  .acct-table td { padding-left: 0.4rem; padding-right: 0.4rem; }
+  .acct-table th:last-child,
+  .acct-table td:last-child { padding-right: 0; }
+  .acct-table .cr { padding-left: 0.55rem; }
+}
 
 /* In notes the table sits at the block's reading size */
 .note-block .acct-table { margin-left: 0; }

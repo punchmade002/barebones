@@ -1,0 +1,9 @@
+## acc12-s1
+- OK
+
+Checked: all notes blocks, tips, 16 key terms, 15 fact cards, the 3 worked examples and 4 practice-question model answers against `course-outlines/packages/accounting/acc12-s1.md`. Must-cover ids H1–H13, C1–C4, D1–D9, T1–T4, R1–R7, L1–L4 all have notes coverage. Re-added every P&L and appropriation chain with python3 (gross profit 320,000; operating profit 128,000; net profit before taxation 116,000; tax 29,000; net profit after taxation 87,000; retained profit 37,000; closing balance 100,000; WE3 closing balance 10,000; Larkfield and the 8-mark dividend question also reconcile). Recomputed creditors and reserves totals (94,000; 140,000). Each of the 8 notes tables is identical line-for-line to its package `table` fence. Side and section placement checked (interest and tax in the P&L, interim and preference dividends not creditors, proposed dividend and tax due as creditors).
+
+## acc12-s2
+- OK
+
+Checked: all notes blocks, tips, 14 key terms, 14 fact cards, the 2 worked examples (balance sheet, land and buildings, provision and reserve T-accounts, before and after extracts) and 4 practice-question model answers against `course-outlines/packages/accounting/acc12-s2.md`. Must-cover ids V1–V15, G1–G6, R1–R8, B1–B4 all have notes coverage. Re-added with python3: fixed assets NBV 650,000 (cost 758,000, accumulated depreciation 108,000); current assets 134,000; creditors 94,000; total net assets and capital employed both 690,000; revaluation reserve 248,000 (equal to new value minus NBV before); depreciation 2% × 480,000 = 9,600; after-revaluation total net assets 938,000 = capital employed 938,000. Ashgrove Ltd: total net assets and capital employed both 446,500. Revaluation question: reserve 214,000, depreciation 7,400. Each of the 11 notes tables is identical line-for-line to its package `table` fence. T-account sides checked (asset and reserve debits and credits, provision debit cleared, balances carried on the correct side).

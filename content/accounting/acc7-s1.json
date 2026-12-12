@@ -1,0 +1,309 @@
+{
+  "loId": "acc7-s1",
+  "chapterId": "acc7",
+  "subsection": "1. Debtors and creditors control accounts",
+  "syllabusRef": "8.3.3",
+  "notes": [
+    {
+      "h": "Why a business keeps control accounts",
+      "b": "As a business grows it has more customers who owe it money and more suppliers it owes money to. A control account gives the total owed in one place, so nobody has to add up hundreds of separate accounts.",
+      "points": [
+        "A control account is one total account for all the debtors (customers who owe the business money) or all the creditors (suppliers the business owes). It shows the total owed by customers, or the total owed to suppliers, in one place.",
+        "The debtors ledger control account is also called the sales ledger control account. The creditors ledger control account is also called the purchases ledger control account.",
+        "Each customer has an individual debtor account in the debtors ledger, and each supplier has a creditor account in the creditors ledger. A schedule is a list of those individual balances with a total at the bottom.",
+        "As the business expands, adding up many individual accounts becomes slow. The control account gives the total owed at once, so the information is available quickly and easily.",
+        "The control account balance is an independent check on the individual accounts. The two come from different sources, so if the schedule total equals the control account balance, the ledger is probably accurate.",
+        "If the two totals disagree, the control account narrows the search for errors to that one ledger, either the debtors ledger or the creditors ledger.",
+        "It can also provide credit sales or credit purchases when they are not recorded directly, for example in an incomplete records question. That calculation is taught again in the incomplete records chapter."
+      ],
+      "tip": "For a question on why a business prepares control accounts, give two or three separate reasons: a check on the accuracy of the ledgers, locating errors in one ledger, giving credit sales or purchases, and giving the total owed quickly."
+    },
+    {
+      "h": "Where the control account figures come from",
+      "b": "Every figure in a control account is a total taken from a book of first entry (the book where a transaction is first recorded). The totals are never found by adding up or analysing the individual accounts.",
+      "table": "| Item | Source book | Debtors control | Creditors control |\n| Opening balance | previous balances b/d | Debit side (a debit balance) or credit side (a credit balance) | Credit side (a credit balance) or debit side (a debit balance) |\n| Credit sales | sales day book total | Debit | not used |\n| Credit purchases | purchases day book total | not used | Credit |\n| Cheques and cash received from debtors | cash book | Credit | not used |\n| Payments to creditors | cash book | not used | Debit |\n| Discount allowed | cash book | Credit | not used |\n| Discount received | cash book | not used | Debit |\n| Sales returns (returns inwards) | sales returns book | Credit | not used |\n| Purchases returns (returns outwards) | purchases returns book | not used | Debit |\n| Bad debts written off | journal | Credit | not used |\n| Interest charged on overdue accounts | journal | Debit | not used |\n| Dishonoured cheques | cash book | Debit | not used |\n| Discount disallowed | journal | Debit (allowed discount refused) | Credit (received discount refused) |\n| Contra | journal | Credit | Debit |",
+      "points": [
+        "For the debtors control account the totals come from the sales day book (credit sales), the sales returns book, the cash book (money received, discount allowed, dishonoured cheques) and the general journal (bad debts, interest, contra).",
+        "For the creditors control account they come from the purchases day book (credit purchases), the purchases returns book, the cash book (payments, discount received) and the general journal (discount disallowed, contra).",
+        "Cash sales and cash purchases never go in a control account, because no debtor or creditor is created. Only credit transactions belong in it.",
+        "The books of first entry for the debtors control account are the sales book, the sales returns book, the general journal and the cash book. Learn this list, because it is asked directly."
+      ],
+      "tip": "Know which items belong in a control account and which do not. Cash sales and cash purchases never do, and each other item has one source book and one side."
+    },
+    {
+      "h": "Entries in the debtors control account",
+      "b": "The debtors control account is the total debtors account. To place any item, ask one question: does it increase or decrease what customers owe the business?",
+      "points": [
+        "Debit side: amounts that increase what customers owe. Credit side: amounts that reduce it. Do not memorise from an item's name alone, because the question about the effect on the customers' balances gives the side every time.",
+        "An opening debit balance (customers owe the business) goes on the debit side as balance b/d. Items that increase the debt are also debited: credit sales, interest charged on overdue accounts and dishonoured cheques.",
+        "A dishonoured cheque (a customer's cheque the bank refused to pay) is debited, because the customer owes the money again. Interest charged on an overdue account is debited, because it adds to what the customer owes.",
+        "Discount disallowed is debited. This is a discount the customer deducted but was not entitled to, so the customer owes that amount again.",
+        "A bad debt recovered (a debt written off earlier that is now paid) is first re-entered as a debtor, which is a debit. The payment is then credited like any other cheque received.",
+        "Credit side: cheques and cash received, discount allowed, sales returns (returns inwards) and bad debts written off. Each reduces what customers owe. The contra is also credited, as the contra block shows.",
+        "No item is both a debit and a credit in the same account. Pick the side by the effect on what customers owe, and never reverse an entry or treat a debtor item as a creditor item.",
+        "The closing balance is the balancing figure. The larger side's total goes on both sides and the difference is balance c/d on the smaller side, then brought down. Do not add up individual accounts to get it."
+      ],
+      "tip": "Before you enter an item, ask whether it increases or decreases what customers owe. This avoids putting items on the wrong side."
+    },
+    {
+      "h": "Worked example 1: the debtors control account with opening and closing debit and credit balances",
+      "b": "Sample data, month ended 31 January: balances at 1 January were debtors €48,200 (debit) and €350 (credit). During the month: credit sales €126,400; cheques received from debtors €118,900; discount allowed €2,150; sales returns €3,100; bad debts written off €1,250; interest charged on an overdue account €180; a cheque dishonoured €900; contra €1,600. At 31 January a customer's account has a credit balance of €420.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 48,200 | Balance b/d | 350 |\n| Credit sales | 126,400 | Bank (cheques received) | 118,900 |\n| Interest charged | 180 | Discount allowed | 2,150 |\n| Dishonoured cheque | 900 | Sales returns | 3,100 |\n| Balance c/d (credit balance) | 420 | Bad debts written off | 1,250 |\n| | | Contra | 1,600 |\n| | | Balance c/d | 48,750 |\n| | --- | | --- |\n| | **176,100** | | **176,100** |\n| | === | | === |\n| Balance b/d | 48,750 | Balance b/d | 420 |",
+      "points": [
+        "Opening balances: the €48,200 debit balance goes on the debit side and the €350 credit balance goes on the credit side. Each goes on its own side and the two are never netted against each other.",
+        "Debit side: credit sales, interest charged and the dishonoured cheque, because each increases what customers owe.",
+        "Credit side: bank, discount allowed, sales returns, bad debts written off and the contra, because each reduces what customers owe.",
+        "The closing credit balance of €420 goes on the debit side as balance c/d, because a closing balance is carried down on the opposite side from the one it will be brought down on.",
+        "W1: closing debit balance = total debit side (48,200 + 126,400 + 180 + 900 + 420 = 176,100) less the other credit items (350 + 118,900 + 2,150 + 3,100 + 1,250 + 1,600 = 127,350) = 48,750.",
+        "The balance c/d of €48,750 goes on the credit side. Both sides then total €176,100, and the two closing balances are brought down on the sides they belong to.",
+        "Balance Sheet: debtors of €48,750 are a current asset. The €420 credit balance is shown among the current liabilities (creditors), not netted off."
+      ],
+      "tip": "Opening balances on the wrong side is a common error. A debit balance goes on the debit side and a credit balance on the credit side."
+    },
+    {
+      "h": "Entries in the creditors control account",
+      "b": "The creditors control account is the mirror image of the debtors control account. The same question gives the side: does the item increase or decrease what the business owes its suppliers?",
+      "points": [
+        "Credit side: amounts that increase what the business owes. These are the opening credit balance (balance b/d), credit purchases and discount disallowed by a supplier.",
+        "Debit side: amounts that reduce what the business owes. These are payments by cheque or cash, discount received, purchases returns (returns outwards) and the contra.",
+        "The opening credit balance goes on the credit side. The closing credit balance is balance c/d on the debit side, then brought down on the credit side.",
+        "Discount allowed (to customers) belongs to the debtors control account. Discount received (from suppliers) belongs to the creditors control account, on the debit side.",
+        "Discount disallowed is a refused discount, so it goes only in the account of the party whose discount was refused. Do not put it in both control accounts."
+      ],
+      "tip": "Keep discount allowed, discount received and discount disallowed apart. Allowed goes in debtors control, received goes in creditors control, and disallowed goes only in the account of the party whose discount was refused."
+    },
+    {
+      "h": "Worked example 2: the creditors control account with opening and closing debit and credit balances",
+      "b": "Sample data, month ended 31 January: balances at 1 January were creditors €36,500 (credit) and €410 (debit, an overpayment). During the month: credit purchases €98,300; cheques paid to creditors €91,200; discount received €1,840; purchases returns €2,150; contra €1,600; discount disallowed by a supplier €290. At 31 January a supplier's account has a debit balance of €260.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 410 | Balance b/d | 36,500 |\n| Bank (cheques paid) | 91,200 | Credit purchases | 98,300 |\n| Discount received | 1,840 | Discount disallowed | 290 |\n| Purchases returns | 2,150 | Balance c/d (debit balance) | 260 |\n| Contra | 1,600 | | |\n| Balance c/d | 38,150 | | |\n| | --- | | --- |\n| | **135,350** | | **135,350** |\n| | === | | === |\n| Balance b/d | 260 | Balance b/d | 38,150 |",
+      "points": [
+        "Opening balances: the €36,500 credit balance goes on the credit side and the €410 debit balance (an overpayment to a supplier) goes on the debit side. Neither is netted off.",
+        "Credit side: credit purchases and discount disallowed, because each increases what the business owes.",
+        "Debit side: bank, discount received, purchases returns and the contra, because each reduces what the business owes.",
+        "The closing debit balance of €260 goes on the credit side as balance c/d, opposite the side it will be brought down on.",
+        "W1: closing credit balance = total credit side (36,500 + 98,300 + 290 + 260 = 135,350) less the other debit items (410 + 91,200 + 1,840 + 2,150 + 1,600 = 97,200) = 38,150.",
+        "Balance Sheet: creditors of €38,150 are a current liability. The €260 debit balance is shown among current assets, not netted off."
+      ]
+    },
+    {
+      "h": "Opening and closing debit and credit balances",
+      "b": "A control account can start and finish with a balance on each side at once. The cause is individual accounts that are in the opposite position to normal, and each side must be shown separately.",
+      "points": [
+        "A debtors control account normally has a debit balance, because customers owe the business. It can also have a credit balance when some customers have overpaid, paid in advance, or returned goods after paying.",
+        "A creditors control account normally has a credit balance, because the business owes suppliers. It can also have a debit balance when the business has overpaid a supplier, paid in advance, or returned goods after paying.",
+        "At the start, each balance goes on its own side: in the debtors account a debit balance on the debit side and a credit balance on the credit side.",
+        "At the end, each closing balance is carried down as balance c/d on the opposite side, then brought down on the side it started on. Never net a debit balance against a credit balance.",
+        "In the Balance Sheet, debtors control debit balances are debtors, a current asset, and its credit balances are shown as a current liability (creditors). Creditors control credit balances are current liabilities and its debit balances are current assets.",
+        "A credit balance in the debtors control account is not negative debtors, and a debit balance in the creditors control account is not negative creditors. Show each separately and do not net them."
+      ],
+      "tip": "Put an opening balance on the side that matches whether it is a debit or a credit balance. Placing a debit balance on the credit side, or the reverse, is a common mistake."
+    },
+    {
+      "h": "Finding credit sales and credit purchases",
+      "b": "Sometimes the question does not give credit sales or credit purchases. The control account can find them, because the closing balance and every other figure are known and the missing figure is what makes the account balance.",
+      "points": [
+        "To find credit sales, complete the debtors control account with every other figure, including the closing balance. Credit sales is the balancing figure on the debit side.",
+        "Credit sales = total of the credit side (cash received, discount allowed, returns, bad debts written off, closing balance) less the opening balance. Also deduct any other debit-side items, such as interest, if given.",
+        "Credit sales is a balancing figure on the debit side. Never add it to the credit side as well.",
+        "Cash sales are never in the control account, because they create no debtor. If cash sales are given, total sales = credit sales + cash sales, worked out outside the account.",
+        "Credit purchases are found the same way in the creditors control account, as the balancing figure on the credit side: total of the debit side less the opening balance."
+      ],
+      "tip": "Do not include cash sales in the control account, and do not count them again when working out total sales. A cash sale is never a credit sale."
+    },
+    {
+      "h": "Worked example 3: finding credit sales and total sales",
+      "b": "Sample data, year ended 31 December: debtors at 1 January €21,600; cheques and cash received from debtors €84,300; discount allowed €1,100; sales returns €2,400; bad debts written off €700; debtors at 31 December €19,800. Cash sales for the year were €15,000. Required: credit sales and total sales.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 21,600 | Bank | 84,300 |\n| Credit sales (balancing figure) | 86,700 | Discount allowed | 1,100 |\n| | | Sales returns | 2,400 |\n| | | Bad debts written off | 700 |\n| | | Balance c/d | 19,800 |\n| | --- | | --- |\n| | **108,300** | | **108,300** |\n| | === | | === |\n| Balance b/d | 19,800 | | |",
+      "points": [
+        "Enter the opening balance on the debit side and every known item and the closing balance on the credit side. Leave credit sales blank on the debit side.",
+        "W1: credit side total = 84,300 + 1,100 + 2,400 + 700 + 19,800 = 108,300. This is also the debit side total, because the account must balance.",
+        "W2: credit sales = 108,300 − 21,600 = 86,700, the balancing figure on the debit side.",
+        "W3: total sales = 86,700 + 15,000 = 101,700. The cash sales of €15,000 are added outside the control account, because they never go in it."
+      ]
+    },
+    {
+      "h": "Worked example 4: finding credit purchases",
+      "b": "Sample data, year ended 31 December: creditors at 1 January €15,400; cheques paid to creditors €52,600; discount received €900; purchases returns €1,300; creditors at 31 December €17,200. Required: credit purchases.",
+      "table": "| Dr | € | Cr | € |\n| Bank | 52,600 | Balance b/d | 15,400 |\n| Discount received | 900 | Credit purchases (balancing figure) | 56,600 |\n| Purchases returns | 1,300 | | |\n| Balance c/d | 17,200 | | |\n| | --- | | --- |\n| | **72,000** | | **72,000** |\n| | === | | === |\n| | | Balance b/d | 17,200 |",
+      "points": [
+        "Enter the opening balance on the credit side. Enter payments, discount received, purchases returns and the closing balance on the debit side.",
+        "W1: debit side total = 52,600 + 900 + 1,300 + 17,200 = 72,000. The credit side must also total 72,000.",
+        "W2: credit purchases = 72,000 − 15,400 = 56,600, the balancing figure on the credit side."
+      ]
+    },
+    {
+      "h": "Contra entries",
+      "b": "A contra happens when the same person is both a customer and a supplier. Rather than each side paying the other in full, the smaller debt is cancelled against the larger one.",
+      "points": [
+        "A contra arises when one person is both a customer and a supplier of the business, so that person has an account in the debtors ledger and another in the creditors ledger.",
+        "The smaller balance is set off against the larger: the business owes less and is owed less by the same amount. Only the balance left over is paid, in one direction.",
+        "In the control accounts, credit the debtors control account and debit the creditors control account with the contra amount. The journal entry is Dr Creditors control, Cr Debtors control.",
+        "In the individual accounts, credit the person's account in the debtors ledger and debit the person's account in the creditors ledger with the same amount.",
+        "A contra appears once in each control account, so it is never entered in only one. It is credited in debtors control and debited in creditors control, never the reverse."
+      ],
+      "tip": "For a question on how a contra arises, say that one person is both a customer and a supplier, and that the smaller balance is set off against the larger. Check that the entry is on the credit side in debtors control and the debit side in creditors control."
+    },
+    {
+      "h": "Worked example 5: the debtors control account with a contra",
+      "b": "Sample data: R. Kelly is a customer and also a supplier. At 1 January Kelly owes the business €1,600 and the business owes Kelly €2,300. They agree to set off €1,600. Debtors control: opening €30,000, credit sales €70,000, cheques received €64,000. This account takes the contra on the credit side.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 30,000 | Bank | 64,000 |\n| Credit sales | 70,000 | Contra | 1,600 |\n| | | Balance c/d | 34,400 |\n| | --- | | --- |\n| | **100,000** | | **100,000** |\n| | === | | === |\n| Balance b/d | 34,400 | | |",
+      "points": [
+        "The contra reduces what customers owe in total, because Kelly's debt to the business is cancelled. So it is credited in the debtors control account.",
+        "W1: debtors control c/d = 30,000 + 70,000 − 64,000 − 1,600 = 34,400."
+      ]
+    },
+    {
+      "h": "Worked example 5 continued: the creditors control account with a contra",
+      "b": "Using the same sample data: creditors control has opening €10,000, credit purchases €45,000, cheques paid €41,000, and the same €1,600 contra with R. Kelly. This account takes the contra on the debit side.",
+      "table": "| Dr | € | Cr | € |\n| Bank | 41,000 | Balance b/d | 10,000 |\n| Contra | 1,600 | Credit purchases | 45,000 |\n| Balance c/d | 12,400 | | |\n| | --- | | --- |\n| | **55,000** | | **55,000** |\n| | === | | === |\n| | | Balance b/d | 12,400 |",
+      "points": [
+        "The contra reduces what the business owes suppliers in total, because part of what it owed Kelly is cancelled. So it is debited in the creditors control account.",
+        "W2: creditors control c/d = 10,000 + 45,000 − 41,000 − 1,600 = 12,400."
+      ]
+    },
+    {
+      "h": "Worked example 5 continued: R. Kelly's account in the debtors ledger",
+      "b": "In the debtors ledger, Kelly owed the business €1,600. The contra clears this debt, so the account is credited with the contra.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 1,600 | Contra | 1,600 |\n| | --- | | --- |\n| | **1,600** | | **1,600** |\n| | === | | === |",
+      "points": [
+        "The account is credited with the contra, which matches the credit in the debtors control account.",
+        "The debt is cancelled in full, so no balance is left on this account."
+      ]
+    },
+    {
+      "h": "Worked example 5 continued: R. Kelly's account in the creditors ledger and the journal",
+      "b": "In the creditors ledger, the business owed Kelly €2,300. The contra cancels €1,600 of that, and the business pays the remaining €700.",
+      "table": "| Dr | € | Cr | € |\n| Contra | 1,600 | Balance b/d | 2,300 |\n| Bank (paid) | 700 | | |\n| | --- | | --- |\n| | **2,300** | | **2,300** |\n| | === | | === |",
+      "points": [
+        "The account is debited with the contra, which matches the debit in the creditors control account. The balance left is €700, paid by bank.",
+        "Journal: Dr Creditors ledger control €1,600; Cr Debtors ledger control €1,600; narration \"set-off, R. Kelly\".",
+        "The contra appears once in each control account and once in each of Kelly's two accounts."
+      ]
+    },
+    {
+      "h": "Reconciling the schedule with the control account (Higher Level only)",
+      "b": "Two totals should agree: the balance on the control account and the total of the schedule of debtors' (or creditors') balances. If they differ, there are errors, and the first job is to decide where each one sits.",
+      "points": [
+        "The two totals come from different sources: the control account from the totals in the books of first entry, and the schedule from the individual accounts. That is why agreement is a check.",
+        "If they differ, there are errors in the individual accounts, the schedule or the control account.",
+        "An error in the control account only, such as an item left out of the totals or a total over-added, adjusts the control account.",
+        "An error in an individual account or the schedule only, such as an item on the wrong side, a figure transposed or an account left out of the list, adjusts the schedule.",
+        "An error in both, such as a cash sale entered as a credit sale or a wrong figure used in both, adjusts both. A cash sale is never a credit sale."
+      ],
+      "tip": "Place each error before you adjust anything: control account only, schedule only, or both. Write a short note beside each item."
+    },
+    {
+      "h": "Adjusting the control account and the schedule (Higher Level only)",
+      "b": "Once each error is placed, you make two statements: the adjusted control account and the adjusted schedule. Both must end at the same figure.",
+      "points": [
+        "Adjusted control account: start with the original balance, add the debit-side corrections, deduct the credit-side corrections, and finish with balance c/d. Label each figure with its item or note number.",
+        "Adjusted schedule (reconciliation statement): start with \"Balance per schedule\", add or deduct each adjustment, and end with \"Balance per adjusted control account\". The two must agree.",
+        "To add or deduct, use the effect on the debtor's balance: a debit raises it and a credit lowers it. An item that should have increased what a customer owes is added. One that should have reduced it is deducted.",
+        "For a creditors schedule the rule is the reverse. An item that should have increased what is owed to a supplier is added, and one that should have reduced it is deducted.",
+        "An item left out of an individual account is added or deducted by its effect on that balance. A dishonoured cheque is debited to the customer again, so it is added."
+      ],
+      "tip": "Label every figure with its item and note number. Prepare the adjusted control account first and then the adjusted schedule. To decide whether to add or deduct, ask whether the customer owes more or less."
+    },
+    {
+      "h": "What control accounts cannot find (Higher Level only)",
+      "b": "A control account is a check, but not a perfect one. Some errors leave the control account and the schedule in agreement, so the check cannot see them.",
+      "points": [
+        "Errors such as an omission, an error of commission (entered in the wrong customer's account), a compensating error and an error of original entry (a wrong figure at first entry) leave both totals agreeing.",
+        "This is a limitation of control accounts. Both totals are wrong in the same way, or the mistake moves an amount between accounts, so the totals still agree.",
+        "The control account shows only that a mistake exists somewhere in a ledger. It does not say which individual account contains it."
+      ],
+      "tip": "If asked for one limitation, give one of these: errors such as omissions, commission, compensating errors and original entry errors are not shown, or the control account does not say which account holds a mistake."
+    },
+    {
+      "h": "Worked example 6: the adjusted debtors control account (Higher Level only)",
+      "b": "Sample data, 31 December: the debtors ledger control account shows a debit balance of €41,800 and the schedule of debtors' balances totals €41,550. Errors: (i) discount allowed €200 entered in the customer's account but not in the control account; (ii) interest €90 charged to a customer entered in the customer's account but not in the control account; (iii) sales returns €340 entered in the control account but left out of the customer's account; (iv) a balance of €1,360 written in the schedule as €1,630; (v) a cash sale of €480 entered as a credit sale, in the sales day book total and in a customer's account; (vi) a dishonoured cheque of €750 entered in the control account but not in the customer's account.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d (per control account) | 41,800 | Discount allowed (i) | 200 |\n| Interest charged (ii) | 90 | Cash sale entered as credit sale (v) | 480 |\n| | | Balance c/d (adjusted) | 41,210 |\n| | --- | | --- |\n| | **41,890** | | **41,890** |\n| | === | | === |\n| Balance b/d | 41,210 | | |",
+      "points": [
+        "Decide each error. Control account only: (i) and (ii). Schedule (customers' accounts) only: (iii), (iv) and (vi). Both: (v).",
+        "Item (i): the discount reduces what customers owe, so it is credited. Item (ii): the interest increases what customers owe, so it is debited. Item (v): the cash sale is removed from credit sales, so it is credited.",
+        "Items (iii), (iv) and (vi) are not in the control account, because the control account was right for them.",
+        "W1: adjusted control balance = 41,800 + 90 − 200 − 480 = 41,210."
+      ],
+      "tip": "Keep the labels (i), (ii) and so on on every figure in the adjusted account. Only items that are wrong in the control account go in it."
+    },
+    {
+      "h": "Worked example 6 continued: the adjusted schedule of debtors (Higher Level only)",
+      "b": "Using the same sample data, the schedule is adjusted for the errors that sit in the customers' accounts or the schedule: items (iii), (iv), (v) and (vi). Item (v) is wrong in both places.",
+      "table": "| | € | € |\n| Balance per schedule of debtors | | 41,550 |\n| Add: dishonoured cheque left out of customer's account (vi) | | 750 |\n| | | --- |\n| | | 42,300 |\n| Deduct: sales returns left out of customer's account (iii) | | (340) |\n| Deduct: balance over-stated in schedule (iv) | | (270) |\n| Deduct: cash sale entered as credit sale (v) | | (480) |\n| | | --- |\n| Balance per adjusted control account | | **41,210** |\n| | | === |",
+      "points": [
+        "Item (vi): the dishonoured cheque should have increased what the customer owes, so it is added.",
+        "Item (iii): the sales returns should have reduced what the customer owes, so they are deducted.",
+        "Item (iv): 1,630 − 1,360 = 270 too much, so deduct 270.",
+        "Item (v): the cash sale is removed from the customer's account, so it is deducted.",
+        "W2: adjusted schedule = 41,550 + 750 − 340 − 270 − 480 = 41,210. This equals the adjusted control account, so the two agree. A creditors schedule is reconciled the same way, using the reverse rules."
+      ]
+    },
+    {
+      "h": "What part (c) of a control account question asks",
+      "b": "A control account question often ends with a short written part. It asks for reasons, a named list or a short explanation, and each can be answered from the facts above.",
+      "points": [
+        "Two or three reasons for preparing control accounts: a check on the accuracy of the ledgers, which is comparing the control balance with the schedule total.",
+        "Another reason: it locates errors and narrows the search to one ledger.",
+        "Another reason: it gives credit sales or credit purchases when the books lack them, as in incomplete records.",
+        "Another reason: it gives the total owed by debtors or to creditors quickly, by balancing the account.",
+        "To name the books of first entry used for the debtors control account, give the sales book, sales returns book, general journal and cash book.",
+        "To explain how a contra may arise, say that one person is both a customer and a supplier of the business, so that person has a debtor account and a creditor account."
+      ],
+      "tip": "Give each reason as its own sentence, and name all four books of first entry for the debtors control account. If a question asks for a limitation, use the one in the Higher Level block."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Control account", "definition": "One total account for all the debtors or all the creditors, showing the total owed by customers or to suppliers in one place." },
+    { "term": "Debtors ledger control account", "definition": "The total account for all customers who owe the business money; also called the sales ledger control account." },
+    { "term": "Creditors ledger control account", "definition": "The total account for all suppliers the business owes; also called the purchases ledger control account." },
+    { "term": "Schedule of debtors or creditors", "definition": "A list of the individual debtors' or creditors' balances with a total, which should equal the control account balance." },
+    { "term": "Books of first entry", "definition": "The books where transactions are first recorded: the sales day book, sales returns book, purchases day book, purchases returns book, cash book and general journal." },
+    { "term": "Balance c/d", "definition": "The closing balance carried down on the smaller side of an account, then brought down on the opposite side as balance b/d." },
+    { "term": "Dishonoured cheque", "definition": "A customer's cheque that the bank refused to pay, so the customer owes the money again and the debtors control account is debited." },
+    { "term": "Discount disallowed", "definition": "A discount that was deducted but refused; it is debited in the debtors control account if a customer's discount was refused, and credited in the creditors control account if a supplier's was." },
+    { "term": "Contra entry", "definition": "A set-off of a debt owed to a person against a debt owed by the same person, who is both customer and supplier." },
+    { "term": "Credit sales", "definition": "Sales on credit, the total from the sales day book; found as the balancing figure on the debit side of the debtors control account when not given." },
+    { "term": "(Higher Level) Adjusted control account", "definition": "The control account started with its original balance, then corrected for the errors that sit in it, ending with the adjusted balance c/d." },
+    { "term": "(Higher Level) Reconciliation of the schedule", "definition": "A statement starting with the balance per schedule, adding or deducting each adjustment, and ending with the balance per adjusted control account." }
+  ],
+  "factCards": [
+    { "term": "Debtors control account: items on the debit side", "definition": "Balance b/d (a debit balance), credit sales, interest charged on overdue accounts, dishonoured cheques, discount disallowed and a bad debt recovered." },
+    { "term": "Debtors control account: items on the credit side", "definition": "Cheques and cash received, discount allowed, sales returns, bad debts written off and the contra." },
+    { "term": "Creditors control account: items on the credit side", "definition": "Balance b/d (a credit balance), credit purchases and discount disallowed by a supplier." },
+    { "term": "Creditors control account: items on the debit side", "definition": "Payments by cheque or cash, discount received, purchases returns and the contra." },
+    { "term": "Which control account takes which discount?", "definition": "Discount allowed goes in the debtors control account, discount received goes in the creditors control account, and discount disallowed goes only in the account of the party whose discount was refused." },
+    { "term": "Books of first entry for the debtors control account", "definition": "The sales book, the sales returns book, the general journal and the cash book." },
+    { "term": "Credit sales from a control account", "definition": "Credit sales = total of the credit side (cash received, discount allowed, returns, bad debts written off, closing balance) less the opening balance." },
+    { "term": "Total sales from credit sales", "definition": "Total sales = credit sales + cash sales. Cash sales are added outside the control account and never go in it." },
+    { "term": "Credit purchases from a control account", "definition": "Credit purchases = total of the debit side (payments, discount received, returns, closing balance) less the opening balance, the balancing figure on the credit side." },
+    { "term": "Contra entry: control accounts", "definition": "Credit the debtors control account and debit the creditors control account with the contra amount; the journal is Dr Creditors control, Cr Debtors control." },
+    { "term": "Contra entry: individual accounts", "definition": "Credit the person's account in the debtors ledger and debit the person's account in the creditors ledger with the same amount." },
+    { "term": "Balance Sheet presentation of control account balances", "definition": "Debit balances in the debtors control account are debtors (current asset); its credit balances are a current liability. Creditors control credit balances are creditors (current liabilities); its debit balances are current assets. Never net them." },
+    { "term": "Finding the closing balance", "definition": "Total the larger side, put the total on both sides and write the difference as balance c/d on the smaller side, then bring it down." },
+    { "term": "(Higher Level) Where each error goes", "definition": "An error in the control account only adjusts the control account; an error in an individual account or the schedule only adjusts the schedule; an error in both adjusts both." },
+    { "term": "(Higher Level) Add or deduct in the schedule", "definition": "An item that should have increased what a customer owes is added; one that should have reduced it is deducted. For a creditors schedule the rule is reversed." },
+    { "term": "(Higher Level) Errors a control account cannot find", "definition": "Omission, error of commission, compensating error and error of original entry leave the control account and the schedule in agreement." }
+  ],
+  "questions": [
+    {
+      "marks": 20,
+      "prompt": "At 1 January a business had debtors of €36,400 (debit balance) and €280 (credit balance). During January: credit sales €74,600; cheques received from debtors €70,250; discount allowed €1,310; sales returns €1,950; bad debts written off €640; dishonoured cheque €500. At 31 January a customer's account had a credit balance of €150. Prepare the debtors ledger control account for January. State where the credit balances appear in the Balance Sheet.",
+      "model": "| Dr | € | Cr | € |\n| Balance b/d | 36,400 | Balance b/d | 280 |\n| Credit sales | 74,600 | Bank | 70,250 |\n| Dishonoured cheque | 500 | Discount allowed | 1,310 |\n| Balance c/d (credit balance) | 150 | Sales returns | 1,950 |\n| | | Bad debts written off | 640 |\n| | | Balance c/d | 37,220 |\n| | --- | | --- |\n| | **111,650** | | **111,650** |\n| | === | | === |\n| Balance b/d | 37,220 | Balance b/d | 150 |\nW1: debit side = 36,400 + 74,600 + 500 + 150 = 111,650.\nW2: other credit items = 280 + 70,250 + 1,310 + 1,950 + 640 = 74,430.\nW3: closing balance = 111,650 − 74,430 = 37,220.\nBalance Sheet: debtors of €37,220 are a current asset. The €150 credit balance is shown with the current liabilities, not netted off."
+    },
+    {
+      "marks": 20,
+      "prompt": "At 1 January a business had creditors of €22,900 (credit balance) and €120 (debit balance). During January: credit purchases €58,700; cheques paid to creditors €54,300; discount received €1,060; purchases returns €1,480; contra €900; discount disallowed by a supplier €150. At 31 January a supplier's account had a debit balance of €75. Prepare the creditors ledger control account for January. Explain what the contra entry of €900 means and how it arises.",
+      "model": "| Dr | € | Cr | € |\n| Balance b/d | 120 | Balance b/d | 22,900 |\n| Bank | 54,300 | Credit purchases | 58,700 |\n| Discount received | 1,060 | Discount disallowed | 150 |\n| Purchases returns | 1,480 | Balance c/d (debit balance) | 75 |\n| Contra | 900 | | |\n| Balance c/d | 23,965 | | |\n| | --- | | --- |\n| | **81,825** | | **81,825** |\n| | === | | === |\n| Balance b/d | 75 | Balance b/d | 23,965 |\nW1: credit side = 22,900 + 58,700 + 150 + 75 = 81,825.\nW2: other debit items = 120 + 54,300 + 1,060 + 1,480 + 900 = 57,860.\nW3: closing balance = 81,825 − 57,860 = 23,965.\nContra: a person is both a customer and a supplier. €900 of what the business owes the supplier was set off against what they owe the business, so the creditors control account is debited and the debtors control account is credited by €900."
+    },
+    {
+      "marks": 15,
+      "prompt": "A business had debtors of €27,300 at 1 January and €25,100 at 31 December. During the year it received cheques and cash from debtors of €96,400, allowed discount of €1,850, had sales returns of €3,200 and wrote off bad debts of €900. Cash sales were €18,200. Calculate credit sales and total sales for the year using a debtors control account.",
+      "model": "| Dr | € | Cr | € |\n| Balance b/d | 27,300 | Bank | 96,400 |\n| Credit sales (balancing figure) | 100,150 | Discount allowed | 1,850 |\n| | | Sales returns | 3,200 |\n| | | Bad debts written off | 900 |\n| | | Balance c/d | 25,100 |\n| | --- | | --- |\n| | **127,450** | | **127,450** |\n| | === | | === |\n| Balance b/d | 25,100 | | |\nW1: credit side = 96,400 + 1,850 + 3,200 + 900 + 25,100 = 127,450.\nW2: credit sales = 127,450 − 27,300 = 100,150.\nW3: total sales = 100,150 + 18,200 = 118,350. The cash sales are added outside the control account."
+    },
+    {
+      "marks": 40,
+      "prompt": "(Higher Level) The debtors ledger control account shows a debit balance of €18,450 at 31 December. The schedule of debtors' balances totals €17,026. Errors: (i) a discount allowed of €120 was entered in the customer's account but not in the control account; (ii) the sales day book was over-added by €300; (iii) a customer's balance of €640 was left out of the schedule; (iv) a customer's account was debited with €95 for goods that should have been €59 (the control account has the right figure); (v) a dishonoured cheque of €400 was entered in the control account but not in the customer's account. (a) Prepare the adjusted debtors ledger control account. (b) Prepare the adjusted schedule of debtors, starting from the original total. (c) Give two reasons for preparing control accounts and one limitation.",
+      "model": "(a)\n| Dr | € | Cr | € |\n| Balance b/d (per control account) | 18,450 | Discount allowed (i) | 120 |\n| | | Sales day book over-added (ii) | 300 |\n| | | Balance c/d (adjusted) | 18,030 |\n| | --- | | --- |\n| | **18,450** | | **18,450** |\n| | === | | === |\n| Balance b/d | 18,030 | | |\nW1: adjusted control balance = 18,450 − 120 − 300 = 18,030.\n(b)\n| | € | € |\n| Balance per schedule of debtors | | 17,026 |\n| Add: customer's balance left out (iii) | | 640 |\n| Add: dishonoured cheque left out of customer's account (v) | | 400 |\n| | | --- |\n| | | 18,066 |\n| Deduct: debit over-stated (95 − 59) (iv) | | (36) |\n| | | --- |\n| Balance per adjusted control account | | **18,030** |\n| | | === |\nW2: adjusted schedule = 17,026 + 640 + 400 − 36 = 18,030, which agrees with the adjusted control account.\n(c) Reasons: it checks the accuracy of the ledgers, because the control balance is compared with the schedule total; it locates errors and narrows the search to one ledger. Limitation: errors such as omissions, errors of commission, compensating errors and errors of original entry leave the control account and the schedule in agreement, so the check does not show them."
+    }
+  ]
+}

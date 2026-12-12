@@ -63,7 +63,7 @@ const SUBJECTS = [
 
 // ---------------------------------------------------------------- data
 
-type Block = { h: string; b?: string; points?: string[] };
+type Block = { h: string; b?: string; points?: string[]; table?: string };
 type Term = { term: string; definition: string };
 type Question = { marks: number; prompt: string; model: string };
 type Entry = {
@@ -79,6 +79,14 @@ type Subject = (typeof SUBJECTS)[number] & { url: string; chapters: Chapter[] };
 
 // deno-lint-ignore no-explicit-any
 type Any = any;
+
+// Accounting blocks carry a ledger account or statement as a pipe table; the app's own parser
+// (account-table.js) renders it, so the public page shows the same layout as the app.
+const AccountTable: Any = (() => {
+  const module: Any = { exports: {} };
+  new Function("module", "window", Deno.readTextFileSync(`${ROOT}account-table.js`))(module, {});
+  return module.exports;
+})();
 
 function loadCourseData(): Any {
   const text = Deno.readTextFileSync(`${ROOT}data.js`);
@@ -450,7 +458,7 @@ function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subj
       ? `\n    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: ${plural(cardCount, "flashcard")} on ${esc(sub.title)} are waiting in the app.</div><a class="btn btn-dark" href="/app/${subject.id}/#signup" data-cta="nudge">Test yourself</a></aside>`
       : "";
     return `    <section class="np-block" id="${b.id}">
-      <h2>${esc(b.h)}</h2>${b.b ? `\n      <p class="np-lead">${inline(b.b, links, sub.url)}</p>` : ""}${points ? `\n      <ul>\n        ${points}\n      </ul>` : ""}
+      <h2>${esc(b.h)}</h2>${b.b ? `\n      <p class="np-lead">${inline(b.b, links, sub.url)}</p>` : ""}${b.table ? `\n      ${AccountTable.renderTable(b.table.split("\n"), b.h)}` : ""}${points ? `\n      <ul>\n        ${points}\n      </ul>` : ""}
     </section>${nudge}`;
   }).join("\n");
 

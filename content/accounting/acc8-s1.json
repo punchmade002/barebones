@@ -1,0 +1,222 @@
+{
+  "loId": "acc8-s1",
+  "chapterId": "acc8",
+  "subsection": "1. Errors, the journal and the suspense account",
+  "syllabusRef": "8.3.4",
+  "notes": [
+    {
+      "h": "The trial balance: what it tests and what it cannot show",
+      "b": "Before final accounts are prepared, a business checks that its double entry is accurate. The trial balance is that check, but it only catches some kinds of mistake, so a trial balance that agrees is not proof that the books are right.",
+      "points": [
+        "A trial balance is a list of every ledger account balance, with the debit balances in one column and the credit balances in the other. If the double entry has been done correctly, the two column totals are equal.",
+        "It tests the arithmetical accuracy of the double entry, because every debit entry should have a matching credit entry of the same amount. It is also the starting point for the Trading, Profit and Loss Account and the Balance Sheet.",
+        "Its limitation is that agreeing totals do not prove the books are correct. Some errors leave the two columns equal, so the trial balance cannot reveal them.",
+        "When the totals do not agree, there is at least one error that must be found and corrected before the final accounts can be relied on."
+      ],
+      "tip": "Don't write that agreeing totals mean the books are right. If asked about a trial balance, give its purpose (testing the accuracy of the double entry) and say that some errors are not revealed by it."
+    },
+    {
+      "h": "Errors that stop the trial balance agreeing",
+      "b": "Some errors put an unequal amount on the debit side and the credit side. The trial balance then fails to agree, which tells you there is a mistake to find.",
+      "table": "| Error type | Example | Trial balance agrees? |\n| Single-sided entry | Cheque of €300 for insurance credited to bank, no debit entered | No |\n| Wrong amount on one side | Debit to a debtor posted as €620, credit to sales posted as €602 | No |\n| Addition (casting) error | Sales returns book added up €400 too low and posted | No |\n| Balance not carried | Closing balance of an account not carried into the trial balance | No |\n| Amount on the wrong side | Rent received €500 debited instead of credited | No |",
+      "points": [
+        "A single-sided entry is a debit or a credit posted with no matching entry on the other side, so one column is short by that amount.",
+        "A wrong amount on one side is a different figure posted to the debit and to the credit, for example €620 to the debtor and €602 to sales. The columns differ by the gap between the figures.",
+        "An addition (casting) error is a book or account added up wrongly, so a wrong total is posted to only one side.",
+        "A balance not carried is an account balance left out of, or not carried correctly into, the trial balance or the next period, so one side is short.",
+        "An amount entered on the wrong side of an account, while its matching entry is on the right side, also stops the trial balance agreeing, because both entries now sit on the same side."
+      ],
+      "tip": "Learn the five errors that stop the trial balance agreeing as a list. In a question, check each error: if its debit and credit are not equal, it affects the trial balance."
+    },
+    {
+      "h": "Six errors that leave the trial balance agreeing",
+      "b": "Other errors put the same wrong amount on both sides, or leave out both sides together. The columns stay equal, so the trial balance cannot reveal these six errors.",
+      "table": "| Error type | Example | Trial balance agrees? |\n| Complete omission | Credit sale of €900 left out of both the sales and the debtor's account | Yes |\n| Commission | Credit sale to P. Doran posted to the account of P. Doyle | Yes |\n| Principle | Office equipment bought for €2,000 entered in Purchases | Yes |\n| Original entry | Invoice for €1,560 recorded as €1,650 in the book, posted as €1,650 to both accounts | Yes |\n| Compensating | Debtors account over-added by €100 and creditors account over-added by €100 | Yes |\n| Complete reversal | Cheque paid to a supplier debited to bank and credited to supplier | Yes |",
+      "points": [
+        "Error of complete omission: the whole transaction is left out, so both the debit and the credit are missing.",
+        "Error of commission: the right side, amount and class of account, but the wrong account, such as a credit sale to one debtor posted to a similarly named debtor.",
+        "Error of principle: the right side and amount, but the wrong class of account, such as equipment (an asset) entered in Purchases (an expense).",
+        "Error of original entry: a wrong figure is written in the book of first entry (the first book a transaction is recorded in) and then posted with that same wrong figure to both accounts.",
+        "Compensating errors: errors of equal value that cancel, such as a debit error and a credit error of the same size.",
+        "Complete reversal of entries: the correct accounts and amount, but the debit and credit sides are swapped.",
+        "These are corrected between two ledger accounts only. Only errors that stop the trial balance agreeing, whatever their type, pass through the suspense account."
+      ],
+      "tip": "Be ready to name the type of an error and say whether the trial balance agrees. Give a definition and a one-line example of each of the six."
+    },
+    {
+      "h": "Why a business needs a suspense account",
+      "b": "When the trial balance will not agree and the errors cannot be found at once, the business cannot wait before preparing its final accounts. A suspense account holds the difference so that the work can go ahead.",
+      "table": "| Trial balance as at 31/12/2025 | Dr | Cr |\n| Premises | 90,000 | |\n| Stock (opening) | 12,000 | |\n| Purchases | 41,000 | |\n| Debtors | 8,000 | |\n| Bank | 3,000 | |\n| Wages | 14,000 | |\n| Capital | | 100,000 |\n| Sales | | 63,000 |\n| Creditors | | 6,000 |\n| Suspense | 1,000 | |\n| | --- | --- |\n| | 169,000 | 169,000 |\n| | === | === |",
+      "points": [
+        "A suspense account is a temporary account that holds the difference between the two sides of the trial balance until the errors causing it are found.",
+        "It is needed so that the trial balance agrees and the final accounts can be prepared while the errors are still being traced.",
+        "The difference goes on whichever side makes the trial balance agree. If the debit total is bigger, credit the suspense account; if the credit total is bigger, debit it.",
+        "In the layout above (sample data, Corrib Tools), the debit column added up to €168,000 and the credit column to €169,000, so the €1,000 difference was entered as a debit in suspense.",
+        "The aim is to eliminate the suspense account. Once every error that caused the difference is corrected through it, its balance is nil. A suspense account that does not close means an error has been missed or mis-posted.",
+        "Until it is cleared, the suspense balance is included in a balance sheet or expense figure, for example 'Creditors (including suspense)'. It need not be a debit balance. When the errors are corrected, the suspense figure is taken out of that line again.",
+        "A full theory answer on the purpose of a suspense account has four points: it is used when a mistake stops the trial balance agreeing; the difference is entered in it so the trial balance agrees; the errors are corrected through it; its balance is then eliminated."
+      ],
+      "tip": "A one-line answer on the purpose of a suspense account is too thin. Say what it holds, why it is needed (the trial balance agrees and the final accounts can go on), that the errors are corrected through it and that it is then eliminated."
+    },
+    {
+      "h": "The general journal: layout and method of correcting an error",
+      "b": "Corrections do not belong in the cash book or the day books, so they are recorded in the general journal and then posted to the ledger. A fixed method makes each correction straightforward.",
+      "points": [
+        "The general journal is the book of original entry for items that belong in no other book, such as corrections. Each entry is posted to the ledger accounts it names, so the journal and the ledger are linked.",
+        "Each entry has: date, details (the account to be debited first, then 'To' the account to be credited), folio (the ledger page reference), debit and credit amounts, and a narrative beginning 'Being ...'.",
+        "Method for each error: (1) work out what was entered; (2) work out what should have been entered; (3) write the entry that turns (1) into (2).",
+        "Total debits equal total credits in every journal entry, so check this before moving on.",
+        "The narrative is required. It is one line saying what was wrong and what is being corrected, so write more than 'correction'.",
+        "An error that is one-sided or of a wrong amount uses the suspense account on one side of the correction, whatever its type. An error whose debit and credit are both right and equal is corrected between the two ledger accounts only."
+      ],
+      "tip": "Write a narrative on every journal entry and state what was wrong, for example 'Being correction of office equipment wrongly debited to purchases'. A narrative that only says 'correction' says too little."
+    },
+    {
+      "h": "Worked example: a journal of corrections",
+      "b": "Ardmore Tile Supplies (sample data): the trial balance failed to agree on 31/12/2025 and the debit column was €1,840 bigger, so €1,840 was entered as a credit in suspense. Eight errors are corrected below.",
+      "table": "| General journal | Dr | Cr |\n| (1) Suspense a/c Dr | 540 | |\n| To Sales a/c | | 540 |\n| Being correction of sales book total posted as €12,060 instead of €12,600 | | |\n| (2) Sales returns a/c Dr | 400 | |\n| To Suspense a/c | | 400 |\n| Being correction of sales returns book under-added by €400 | | |\n| (3) Suspense a/c Dr | 700 | |\n| To J. Byrne a/c | | 700 |\n| Being correction of cheque from J. Byrne debited in bank but not credited in his account | | |\n| (4) Suspense a/c Dr | 1,000 | |\n| To Rent received a/c | | 1,000 |\n| Being correction of rent received €500 entered on the debit side instead of the credit side | | |\n| (5) Office equipment a/c Dr | 2,000 | |\n| To Purchases a/c | | 2,000 |\n| Being correction of office equipment wrongly debited to purchases | | |\n| (6) Drawings a/c Dr | 250 | |\n| To Purchases a/c | | 250 |\n| Being goods taken by the owner for private use not entered | | |\n| (7) K. Doyle a/c Dr | 350 | |\n| To K. Dolan a/c | | 350 |\n| Being correction of credit sale to K. Doyle entered in K. Dolan's account | | |\n| (8) Advertising a/c Dr | 450 | |\n| To Advertising due a/c | | 450 |\n| Being advertising due at the year end not recorded | | |",
+      "points": [
+        "(1) The sales book total of €12,600 was posted to sales as €12,060, so the credit to sales is €540 short. Credit sales with the €540 and debit suspense.",
+        "(2) The sales returns book was under-added by €400, so too little was debited to sales returns. Debit sales returns and credit suspense.",
+        "(3) A €700 cheque from J. Byrne was debited in bank but not credited in his account. Credit his account and debit suspense.",
+        "(4) Rent received of €500 was debited instead of credited. Cancel the wrong debit and enter the right credit, so credit rent received with 2 × 500 = 1,000 and debit suspense.",
+        "(5) Office equipment bought by cheque for €2,000 was debited to purchases. Debit office equipment and credit purchases, with no suspense because both sides were €2,000.",
+        "(6) Goods of €250 taken by the owner for private use were not entered. Debit drawings and credit purchases.",
+        "(7) A credit sale of €350 to K. Doyle was debited to K. Dolan's account. Debit K. Doyle and credit K. Dolan.",
+        "(8) Advertising due of €450 at the year end was not recorded. Debit advertising and credit advertising due. Each entry's debits equal its credits (540, 400, 700, 1,000, 2,000, 250, 350 and 450 add to 5,690 on each side)."
+      ],
+      "tip": "After writing the entries, ask which ones use the suspense account. Here that is (1) to (4), the errors that stopped the trial balance agreeing. Entries (5) to (8) did not."
+    },
+    {
+      "h": "Rules for the common kinds of correction",
+      "b": "Most journal questions use the same few kinds of error. Each has a rule that gives the right entry, and a mistake that students often make.",
+      "points": [
+        "Wrong side (doubling up): when the right amount was posted to the wrong side, the correction is twice that amount on the correct side. The first half cancels the wrong entry and the second half makes the right one.",
+        "Omission: record the full transaction, both debit and credit. Interest received by cheque and not entered is Bank debit, Interest received credit.",
+        "Goods taken by the owner and not entered are Drawings debit, Purchases credit. Cash taken is Drawings debit, Cash credit, so these are not the same entry.",
+        "Goods or cash taken by the owner are drawings, and money or an asset put in by the owner is capital. Don't treat either as a business expense.",
+        "Error of principle: equipment bought but entered in Purchases is corrected by Equipment debit, Purchases credit. A fixed asset is not purchases of goods for resale, so a car lift or computer is never purchases.",
+        "Error of commission: the right amount and side, but the wrong account of the same type, such as a debtor's account. Correct it by debiting and crediting the two personal accounts.",
+        "Discount left out: cash discount allowed or received is recorded as discount, not as part of the debtor's or creditor's payment. A debtor who settles for less than he owed has been allowed discount."
+      ],
+      "tip": "When an accrued expense such as advertising due is not recorded, credit its own 'due' account. Don't confuse the creditors account with an expense account, or the correction hits the wrong account."
+    },
+    {
+      "h": "Worked example: a correction with VAT",
+      "b": "Where VAT is involved, separate the VAT from the net amount in the correction, using the VAT account. This example uses sample data and a sample VAT rate of 10%: equipment costing €3,000 plus VAT (€300) was bought on credit from Brannock Supplies.",
+      "table": "| General journal | Dr | Cr |\n| Equipment a/c Dr | 3,000 | |\n| VAT a/c Dr | 300 | |\n| Suspense a/c Dr | 300 | |\n| To Purchases a/c | | 3,300 |\n| To Brannock Supplies a/c | | 300 |\n| Being correction of equipment bought on credit, entered in purchases at the VAT-inclusive figure and credited to the supplier at the VAT-exclusive figure | | |",
+      "points": [
+        "The only entries made were a debit of €3,300 in the purchases account and a credit of €3,000 in Brannock Supplies' account. The debit side was €300 bigger, so €300 had been credited to suspense.",
+        "Equipment is debited with the €3,000 net cost and the VAT account with the €300 VAT. Equipment is a fixed asset, so it is not purchases.",
+        "Purchases is credited with the whole €3,300 wrongly debited, which removes the wrong entry.",
+        "Brannock Supplies is credited with a further €300, because the supplier's account was credited with €3,000 and the invoice total was €3,300.",
+        "The suspense debit of €300 clears the opening credit of €300. Check: debits 3,000 + 300 + 300 = 3,600 and credits 3,300 + 300 = 3,600."
+      ],
+      "tip": "Don't state a VAT rate as a fixed fact. Use the rate the question gives, split the invoice into net amount and VAT, and check that the debits equal the credits."
+    },
+    {
+      "h": "Opening and closing the suspense account",
+      "b": "The suspense account shows the errors being corrected one by one. Open it with the difference from the trial balance, post each correction to it, and it closes with nothing left.",
+      "table": "| Dr | € | Cr | € |\n| Sales (1) | 540 | Difference per trial balance | 1,840 |\n| J. Byrne (3) | 700 | Sales returns (2) | 400 |\n| Rent received (4) | 1,000 | | |\n| | --- | | --- |\n| | 2,240 | | 2,240 |\n| | === | | === |",
+      "points": [
+        "Open the account with the difference from the trial balance, on the side that made the trial balance agree. Here the debits had been bigger, so the €1,840 opens on the credit side.",
+        "Post the suspense side of each journal entry to the same side of the suspense account as in the journal, naming the other account. Suspense debits (1), (3) and (4) go on the debit side; the suspense credit (2) goes on the credit side.",
+        "Add both sides. Debits: 540 + 700 + 1,000 = 2,240. Credits: 1,840 + 400 = 2,240. The sides are equal, so the account closes with no balance and gets a double rule.",
+        "The suspense account has no closing balance because it is only a temporary account for the difference. Once the errors causing the difference are corrected through it, it is clear.",
+        "Only the errors that stopped the trial balance agreeing go through it. Here these are (1) to (4); (5) to (8) never appear.",
+        "Check: the difference should equal the net of the suspense lines. (1) credit 540 short, (3) a debit with no credit 700, (4) a debit instead of a credit 2 × 500 = 1,000, less (2) a debit 400 short: 540 + 700 + 1,000 − 400 = 1,840.",
+        "The effect of these corrections on net profit and the balance sheet is a separate step. There is more on this in Corrected net profit and balance sheet."
+      ],
+      "tip": "If the suspense account does not close, look for a missed error or an entry on the wrong side. Don't write the balance off to the Profit and Loss Account; clear it by correcting the errors."
+    },
+    {
+      "h": "Ledger effects: the sales account after the correction",
+      "b": "Posting a correction shows its effect on each account it names. In the sales account, the credit posting of €12,060 plus the correction of €540 gives the corrected figure of €12,600 (sample data, Ardmore Tile Supplies).",
+      "table": "| Dr | € | Cr | € |\n| Balance c/d | 12,600 | Sales book | 12,060 |\n| | | Suspense (correction) | 540 |\n| | --- | | --- |\n| | 12,600 | | 12,600 |\n| | === | | === |",
+      "points": [
+        "The account is an extract showing only the entries needed to see the effect of the correction.",
+        "The sales book total was posted as €12,060 instead of €12,600, so the correction of €540 is credited to sales. Its other side is the debit in the suspense account.",
+        "The two credits add to €12,600, which is the balance carried down. The corrected sales figure is therefore the figure the sales book should have given."
+      ]
+    },
+    {
+      "h": "Ledger effects: the rent received account after a wrong-side error",
+      "b": "A wrong-side error needs a double correction. In the rent received account, the wrong debit of €500 is cancelled and the right credit of €500 is entered (sample data, Ardmore Tile Supplies).",
+      "table": "| Dr | € | Cr | € |\n| Bank (wrong side) | 500 | Suspense (correction) | 1,000 |\n| Balance c/d | 500 | | |\n| | --- | | --- |\n| | 1,000 | | 1,000 |\n| | === | | === |",
+      "points": [
+        "The wrong debit of €500 stays on the debit side, because an entry made in error is not rubbed out. The correction goes on the credit side.",
+        "The correction of €1,000 is 2 × 500. The first €500 cancels the wrong debit and the second €500 makes the right credit.",
+        "The account ends with a credit balance of €500, which is the rent received that should have been recorded."
+      ]
+    },
+    {
+      "h": "Ledger effects: a debtor's account after a missing credit",
+      "b": "A debtor's account shows how a correction changes what a customer owes. J. Byrne owed €2,200, and a cheque for €700 from him had not been credited in his account (sample data, Ardmore Tile Supplies).",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 2,200 | Suspense (correction) | 700 |\n| | | Balance c/d | 1,500 |\n| | --- | | --- |\n| | 2,200 | | 2,200 |\n| | === | | === |",
+      "points": [
+        "The cheque had been debited in the bank account but nothing was credited to J. Byrne. The correction credits his account with €700, with the debit in the suspense account.",
+        "His debt falls from €2,200 to €1,500, which is the balance carried down. This is a debit balance because he still owes the business money.",
+        "This is a one-sided error, so the trial balance did not agree and the correction passes through suspense."
+      ]
+    },
+    {
+      "h": "Ledger effects: the purchases account after two corrections",
+      "b": "Two corrections reduce the purchases account. Its balance of €40,000 wrongly included €2,000 for office equipment and did not deduct €250 of goods taken by the owner (sample data, Ardmore Tile Supplies).",
+      "table": "| Dr | € | Cr | € |\n| Balance (before corrections) | 40,000 | Office equipment (5) | 2,000 |\n| | | Drawings (6) | 250 |\n| | | Balance c/d | 37,750 |\n| | --- | | --- |\n| | 40,000 | | 40,000 |\n| | === | | === |",
+      "points": [
+        "The equipment was a fixed asset, not purchases of goods for resale, so the correction credits purchases with €2,000.",
+        "The goods taken by the owner reduce the stock available for sale, so purchases is credited with €250 and drawings are debited.",
+        "The balance carried down is 40,000 − 2,000 − 250 = 37,750. Neither correction used the suspense account, because the debits and credits were both right."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Trial balance", "definition": "A list of every ledger account balance in a debit column and a credit column, whose totals should be equal if the double entry is correct." },
+    { "term": "Suspense account", "definition": "A temporary account that holds the difference between the two sides of the trial balance until the errors causing it are found and corrected." },
+    { "term": "Error of complete omission", "definition": "A transaction left out completely, so both the debit and the credit are missing and the trial balance still agrees." },
+    { "term": "Error of commission", "definition": "An entry with the right amount, side and class of account but posted to the wrong account, such as the wrong debtor; the trial balance still agrees." },
+    { "term": "Error of principle", "definition": "An entry with the right side and amount but in the wrong class of account, such as equipment entered in Purchases; the trial balance still agrees." },
+    { "term": "Error of original entry", "definition": "A wrong figure written in the book of first entry and posted with that same wrong figure to both accounts, so the trial balance still agrees." },
+    { "term": "Compensating errors", "definition": "Errors of equal value that cancel each other, such as a debit error and a credit error of the same size, so the trial balance still agrees." },
+    { "term": "Complete reversal of entries", "definition": "The correct accounts and amount, but with the debit and credit sides swapped; the trial balance still agrees." },
+    { "term": "Single-sided entry", "definition": "A debit or a credit posted with no matching entry on the other side, so the trial balance does not agree." },
+    { "term": "Addition (casting) error", "definition": "A book or account added up wrongly, which posts a wrong total to only one side, so the trial balance does not agree." },
+    { "term": "General journal", "definition": "The book of original entry for items that belong in no other book, such as corrections, each posted to the ledger accounts it names." },
+    { "term": "Narrative", "definition": "The line at the end of a journal entry, beginning 'Being ...', that says what was wrong and what is being corrected." },
+    { "term": "Doubling up", "definition": "The correction for the right amount posted to the wrong side: twice the amount on the correct side, with the first half cancelling the wrong entry." }
+  ],
+  "factCards": [
+    { "term": "Purpose of a trial balance", "definition": "To test the arithmetical accuracy of the double entry before the final accounts are prepared, because every debit should have a credit of the same amount." },
+    { "term": "Main limitation of the trial balance", "definition": "Agreeing totals do not prove the books are correct, because some errors leave the two columns equal." },
+    { "term": "Five errors that stop the trial balance agreeing", "definition": "Single-sided entry, wrong amount on one side, addition (casting) error, balance not carried, and an amount entered on the wrong side." },
+    { "term": "Six errors that leave the trial balance agreeing", "definition": "Complete omission, commission, principle, original entry, compensating errors and complete reversal of entries." },
+    { "term": "Which suspense side when the debit total is bigger?", "definition": "Credit the suspense account. If the credit total is bigger, debit it, so that the trial balance agrees." },
+    { "term": "Four points on the purpose of a suspense account", "definition": "It is used when a mistake stops the trial balance agreeing; the difference is entered in it so the trial balance agrees; the errors are corrected through it; its balance is then eliminated." },
+    { "term": "Why does the suspense account have no closing balance?", "definition": "It is a temporary account holding errors that stop the trial balance balancing, so once they are corrected through it, it is clear." },
+    { "term": "Three-step method for a correction", "definition": "Work out what was entered, work out what should have been entered, then write the entry that turns the first into the second." },
+    { "term": "How is the correction for a wrong-side error worked out?", "definition": "Use twice the amount on the correct side, because the first half cancels the wrong entry and the second half makes the right one." },
+    { "term": "Correction for equipment wrongly debited to purchases", "definition": "Debit the equipment account and credit the purchases account, because a fixed asset is not purchases of goods for resale." },
+    { "term": "Correction for goods taken by the owner and not entered", "definition": "Debit drawings and credit purchases. For cash taken, debit drawings and credit cash." },
+    { "term": "Correction for interest received by cheque and not entered", "definition": "Debit bank and credit interest received, recording the whole transaction." },
+    { "term": "Correction for a discount left out", "definition": "Record it as discount (for example debit discount allowed and credit the debtor), not as part of the debtor's payment." },
+    { "term": "Where does a suspense debit or credit go in the suspense account?", "definition": "On the same side as in the journal entry, naming the other account in the entry." },
+    { "term": "Check that the suspense account is right", "definition": "The difference on the trial balance equals the net of the suspense lines in the journal entries, and the account closes with equal totals." }
+  ],
+  "questions": [
+    {
+      "marks": 20,
+      "prompt": "Hartley Garden Centre (sample data). The trial balance failed to agree on 31/12/2025 and the difference was entered in a suspense account. The errors were: (i) the sales book total of €9,800 was posted to the sales account as €8,900; (ii) a computer costing €1,500 paid by cheque was debited to purchases; (iii) interest received of €300 by cheque was entered on the debit side of the interest received account (the bank entry was correct); (iv) €200 cash taken by the owner for private use was not entered; (v) T. Lane owed €1,200 and settled by cheque for €1,080, and the cheque was entered but the discount of €120 was not. Required: (a) journalise the corrections, with narratives (15 marks); (b) show the suspense account, which opened with a credit difference of €1,500 (5 marks).",
+      "model": "(a) Each entry has equal debits and credits, and each has a narrative.\n| General journal | Dr | Cr |\n| (i) Suspense a/c Dr | 900 | |\n| To Sales a/c | | 900 |\n| Being correction of sales book total posted as €8,900 instead of €9,800 | | |\n| (ii) Computer equipment a/c Dr | 1,500 | |\n| To Purchases a/c | | 1,500 |\n| Being correction of computer wrongly debited to purchases | | |\n| (iii) Suspense a/c Dr | 600 | |\n| To Interest received a/c | | 600 |\n| Being correction of interest received entered on the debit side instead of the credit side | | |\n| (iv) Drawings a/c Dr | 200 | |\n| To Cash a/c | | 200 |\n| Being cash taken by the owner for private use not entered | | |\n| (v) Discount allowed a/c Dr | 120 | |\n| To T. Lane a/c | | 120 |\n| Being discount allowed to T. Lane on settlement not recorded | | |\nW1 (iii): the wrong debit of 300 is cancelled and a credit of 300 entered: 2 × 300 = 600. W2 total of each side: debits 900 + 1,500 + 600 + 200 + 120 = 3,320 and credits 3,320.\n(b) The difference opened on the credit side because the debits had been bigger. W3 original difference: 900 (credit side short) + 600 (wrong side) = 1,500.\n| Dr | € | Cr | € |\n| Sales (i) | 900 | Difference per trial balance | 1,500 |\n| Interest received (iii) | 600 | | |\n| | --- | | --- |\n| | 1,500 | | 1,500 |\n| | === | | === |"
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline the purpose of a suspense account, and explain why it has no balance after the errors have been corrected.",
+      "model": "A suspense account is a temporary account that holds the difference between the two sides of the trial balance until the errors causing it are found. It is used when a mistake stops the trial balance agreeing. It is needed so that the trial balance agrees and the final accounts can be prepared while the errors are still being traced. If the debit total is bigger the suspense account is credited, and if the credit total is bigger it is debited. The errors are corrected through it, and its balance is then eliminated. It has no closing balance because it is only a temporary account for the difference, so once the errors causing the difference are corrected through it, it is clear."
+    },
+    {
+      "marks": 6,
+      "prompt": "State, for each of the following, whether the trial balance would agree, and name the type of error: (a) a sale to P. Doran entered in P. Doyle's account; (b) a payment of €300 for insurance credited to bank but with no debit entry; (c) a cheque paid to a supplier debited to bank and credited to the supplier; (d) an invoice for €1,560 entered in the book as €1,650 and posted at €1,650 to both accounts; (e) equipment entered in Purchases; (f) the sales returns book under-added.",
+      "model": "(a) Error of commission: the trial balance agrees, because the right amount and side were used in the wrong debtor's account. (b) Single-sided entry: the trial balance does not agree, because the credit has no matching debit. (c) Complete reversal of entries: the trial balance agrees, because the debit and credit sides were swapped. (d) Error of original entry: the trial balance agrees, because the same wrong figure was posted to both accounts. (e) Error of principle: the trial balance agrees, because the right side and amount went into the wrong class of account. (f) Addition (casting) error: the trial balance does not agree, because a wrong total was posted to one side only."
+    }
+  ]
+}

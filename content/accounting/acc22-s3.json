@@ -1,0 +1,222 @@
+{
+  "loId": "acc22-s3",
+  "chapterId": "acc22",
+  "subsection": "3. Interpreting ratios and writing reports",
+  "syllabusRef": "8.9",
+  "notes": [
+    {
+      "h": "How to write a comment on a ratio",
+      "b": "Calculating a ratio is only half the answer. A comment says what the figure means for the business and for the person reading the accounts, and it follows four steps.",
+      "points": [
+        "Step 1: state the ratio with its unit. Step 2: compare it with last year, a budget, another firm or a yardstick. Step 3: say what it means (better or worse, good or bad). Step 4: give a recommendation or conclusion for the user named in the question.",
+        "Give a trend and its meaning, not just \"it went up\" or \"it went down\". Say, for example, that it improved from X to Y, which is a positive trend because of a stated reason, and state the amount of the change.",
+        "Link the ratio to the user's interest: a lender wants safety of interest and capital, and a shareholder wants dividends and share value. End with a conclusion that answers the question asked.",
+        "Use a ratio calculated earlier in the same question as back-up (the acid test ratio for a liquidity comment, for example) rather than a different measure.",
+        "Yardsticks to use: the ideal acid test of 1 : 1 and current ratio of 2 : 1; low gearing, below 50% (fixed interest capital to capital employed) or 100% (to equity); the interest rate on debentures or a loan; the risk-free return, which the question states."
+      ],
+      "tip": "Saying a ratio increased or decreased is not enough; say whether that is better or worse for the company, and why. Finish with a conclusion for the user named in the question."
+    },
+    {
+      "h": "Commenting on profitability and efficiency",
+      "b": "Profitability asks whether the business makes a good return, and efficiency asks how well it uses its assets and staff. Each ratio below points to a different cause.",
+      "points": [
+        "A higher return on capital employed (ROCE) means more efficient use of the funds in the business. The business is profitable if ROCE is well above the return on a risk-free investment and above the interest rate on its debentures or on a proposed loan.",
+        "A fall in gross margin points to a lower selling price or a higher cost of sales. A fall in net margin with a steady gross margin points to higher expenses, so check expenses to sales to find which.",
+        "Do not comment on profitability using the gross margin alone, because it ignores the expenses between gross profit and net profit.",
+        "Asset-use ratios (sales to fixed assets, current assets and net current assets): the more sales per euro of assets, the more efficiently the assets are used. A low figure may point to idle or surplus assets.",
+        "Higher profit per employee and sales per employee mean more productive staff. Check them against pay and staff costs."
+      ],
+      "tip": "Compare ROCE with the risk-free return and the loan rate, and write a comment on the profitability of the company. Do not use the gross profit percentage alone."
+    },
+    {
+      "h": "Worked example: this year against last year",
+      "b": "The first step in a comment is a table that puts each ratio beside last year's and says better or worse. These are the sample company's ratios from calculating the ratios, with last year's ratios as a question would give them. All figures are sample data.",
+      "points": [
+        "Benchmarks for the sample: debenture interest rate 8%; return on a risk-free investment 3% (both stated in the question). The market price was €3.00 this year and €2.70 last year.",
+        "Return on capital employed, margins and expenses to sales are all worse. Profit is falling because expenses are rising as a share of sales.",
+        "Stock turnover and the debtors collection period are worse (slower). The creditors period has shortened, which means suppliers are being paid sooner.",
+        "The current ratio is at the ideal 2 : 1. The acid test ratio is worse but still above 1 : 1. Gearing is higher but still below 50%, and interest cover is lower but still very safe.",
+        "EPS is worse and DPS is unchanged, so dividend cover is lower and the payout is higher. A higher share price lowers the yield and lengthens the P/E."
+      ],
+      "table": "| Ratio | Last year | This year | Better or worse |\n| Return on capital employed | 19.80% | 17.39% | Worse |\n| Gross margin | 41.00% | 40.00% | Slightly worse |\n| Net margin | 16.00% | 14.00% | Worse |\n| Expenses to sales | 24.00% | 25.00% | Worse |\n| Stock turnover | 9 times | 8 times | Worse (slower) |\n| Debtors collection period | 35 days | 40 days | Worse (slower) |\n| Creditors collection period | 52 days | 45 days | Paying suppliers sooner |\n| Current ratio | 2.2 : 1 | 2 : 1 | Lower, at the ideal |\n| Acid test ratio | 1.45 : 1 | 1.22 : 1 | Worse, still above 1 : 1 |\n| Fixed interest capital to total capital | 18.00% | 21.74% | More debt, still lowly geared |\n| Interest cover | 18 times | 15 times | Lower, still very safe |\n| Earnings per share | 30 cent | 27.25 cent | Worse |\n| Dividend per share | 9 cent | 9 cent | Unchanged |\n| Dividend cover | 3.33 times | 3.03 times | Lower |\n| Dividend payout ratio | 30.00% | 33.03% | More paid out |\n| Dividend yield | 3.33% | 3.00% | Lower |\n| Price earnings ratio | 9.00 years | 11.01 years | Longer to recover |"
+    },
+    {
+      "h": "Worked example: comments on the table",
+      "b": "Each comment below uses the four steps: the ratio, the comparison, what it means, and a recommendation. The wording is sample wording, and a real answer must use the figures in the question.",
+      "points": [
+        "Profitability: The return on capital employed fell from 19.80% to 17.39%, a drop of 2.41 percentage points, so the company is using its funds less efficiently. It is still well above the 8% debenture interest and the 3% risk-free return, so the company is profitable.",
+        "Profitability, continued: The net margin fell from 16.00% to 14.00% and expenses to sales rose from 24.00% to 25.00%, so management should control its expenses.",
+        "Liquidity: The acid test ratio fell from 1.45 : 1 to 1.22 : 1. For every €1 owed in the short term the company has €1.22 in liquid assets, above the ideal 1 : 1. It can pay its short-term debts, but the trend is negative and should be watched.",
+        "Working capital: Debtors now take 40 days to pay instead of 35, and stock turnover has slowed from 9 to 8 times. The company should tighten credit control and reduce slow stock.",
+        "Gearing: Fixed interest capital to total capital rose from 18.00% to 21.74%, below 50%, so the company is still lowly geared. Interest cover is 15 times, down from 18 times, so interest is safely covered.",
+        "Shareholders: EPS fell from 30 cent to 27.25 cent but DPS stayed at 9 cent, so dividend cover fell from 3.33 to 3.03 times and more profit (33.03% instead of 30.00%) is paid out.",
+        "Shareholders, continued: The share price rose from €2.70 to €3.00, so the P/E rose from 9.00 to 11.01 years and the yield fell from 3.33% to 3.00%."
+      ]
+    },
+    {
+      "h": "Commenting on the management of working capital",
+      "b": "Working capital is the money tied up in stock, debtors and creditors. These ratios show how well management handles it, and each has a good direction and a limit.",
+      "points": [
+        "Stock turnover: a higher figure means stock is selling faster, less money is tied up and there is less risk of stock going out of date. A low or falling figure points to slow stock or overstocking.",
+        "Debtors collection period: a shorter period means customers pay sooner and cash comes in. A lengthening period is a weakness, with more risk of bad debts and less cash. Compare it with the credit terms the firm gives.",
+        "Creditors collection period: a longer period means free credit from suppliers, but too long risks losing credit terms and discounts and harming the firm's reputation. So a longer period is not simply good.",
+        "Compare the creditors period with the debtors period. If the firm collects faster than it pays, cash is easier.",
+        "Remedies for a weak working capital position: collect debts faster, reduce stock levels, negotiate longer credit from suppliers, or raise long-term funds."
+      ]
+    },
+    {
+      "h": "Liquidity, solvency and viability",
+      "b": "Liquidity is about paying bills soon, and solvency and viability are about surviving over the longer term. A comment must say which one the ratio measures.",
+      "points": [
+        "Liquidity is the ability to pay short-term debts when they fall due. The acid test ratio is the back-up for liquidity because it leaves out the stock that cannot be turned into cash quickly.",
+        "Comment pattern: for every €1 owed in the short term the firm has €x of liquid assets. Compare that with the ideal 1 : 1, then say what it means: no difficulty paying bills, or a liquidity problem.",
+        "A current ratio far above 2 : 1 may mean excess stock or idle cash, so a high figure is not automatically good. A current ratio below 2 : 1 with an acid test below 1 : 1 means a liquidity problem, which can force a company into bankruptcy.",
+        "Solvency is the ability to pay all debts, including long-term ones, over the longer term. Liquidity uses the current and acid test ratios, and solvency uses gearing and interest cover.",
+        "Viability is whether the business can continue, judged from profitability, liquidity and the capital structure together."
+      ],
+      "tip": "After calculating the acid test ratio, link it to short-term liquidity and say what it means; do not leave a basic comment. Learn the difference between liquidity and solvency."
+    },
+    {
+      "h": "Capital structure: gearing and interest cover",
+      "b": "Gearing shows how a business is financed in the long term. Debt must be paid back and its interest paid whatever the profit, so the amount of debt matters for risk.",
+      "points": [
+        "Gearing is the relationship between fixed interest capital (debentures, loans and preference shares) and total capital or equity. Below 50% (or 100% of equity) is lowly geared and above is highly geared. Low gearing is preferred.",
+        "A lowly geared company is not a weak one. Low gearing means less risk, not low profit.",
+        "Benefits of low gearing: less interest to pay, so more profit is available for investment elsewhere; shareholders are more likely to receive a dividend; more financial stability, with less effect from rises in interest rates; easier to borrow more; less risk of liquidation because interest cannot be paid.",
+        "Ways to reduce gearing: sell more ordinary shares; reduce or repay loans; increase reserves (retained profits); convert long-term debt to ordinary shares.",
+        "Interest cover says how many times the profit before interest covers the interest. A higher or rising figure means no problem paying interest, and a fall means less margin of safety.",
+        "For an Ordinary Level answer on gearing, name it, give the figure for each year, and say whether the firm is more or less dependent on loan finance."
+      ]
+    },
+    {
+      "h": "Testing a new loan: gearing and interest cover",
+      "b": "A new loan raises gearing and lowers interest cover. To judge a loan, recalculate both with the new loan added and compare the results with the yardsticks. All figures are sample data.",
+      "points": [
+        "Data: capital employed €1,000,000; fixed interest capital €380,000; profit before interest €126,000; interest €21,000; a €150,000 loan at 6%.",
+        "The loan is added to both fixed interest capital and capital employed. Gearing rises from 38.00% to 46.09%, still below 50% but much closer to it.",
+        "Interest on the loan is 150,000 × 6% = 9,000, so total interest is 21,000 + 9,000 = 30,000. Interest cover falls from 6 times to 4.2 times.",
+        "Then compare the loan interest rate with ROCE, because the loan only adds to profit if it earns more than it costs."
+      ],
+      "table": "| Step | Working | Result |\n| Gearing now | 380,000 ÷ 1,000,000 × 100 | 38.00% |\n| Gearing with the loan | (380,000 + 150,000) ÷ (1,000,000 + 150,000) × 100 | 46.09% |\n| Interest on the loan | 150,000 × 6% | 9,000 |\n| Total interest | 21,000 + 9,000 | 30,000 |\n| Interest cover now | 126,000 ÷ 21,000 | 6 times |\n| Interest cover with the loan | 126,000 ÷ 30,000 | 4.2 times |",
+      "tip": "When a loan is proposed, explain how granting it would affect gearing, interest cover and liquidity, and then state whether the company is profitable and liquid."
+    },
+    {
+      "h": "Investment ratios and the shareholder",
+      "b": "Shareholders want to know what their shares earn, what is paid out and what the shares cost. These points turn the investment ratios into comments.",
+      "points": [
+        "A rising EPS means the earnings of each ordinary share are growing. DPS shows the cash actually paid per share.",
+        "A dividend cover of 2 or more means the dividend is well covered by profit. A high payout leaves less retained profit for expansion and loan repayment, and a rising cover or falling payout means more profit retained.",
+        "Dividend yield is the return in dividends on the market price of a share. Compare it with the return on a risk-free investment. A rising share price lowers the yield if the dividend stays the same.",
+        "P/E is the years to recover the price of a share from earnings. A falling figure means the share is becoming cheaper to buy and the investment is recovered sooner, and a rising figure means the market is more confident (or the share is dearer).",
+        "A rise in the market value of the share indicates stock market confidence in the company.",
+        "A full comment on the company covers the trends, the sector (use what the question says about the industry and its prospects), the market value of the share, gearing and interest cover, the return to shareholders, and dividends and dividend cover."
+      ],
+      "tip": "Cover trends, the sector, market value, gearing and interest cover, return to shareholders, and dividends and cover. Use the figures in the question rather than a fixed answer learned by rote."
+    },
+    {
+      "h": "Overtrading",
+      "b": "A business can fail because it grows too fast, not only because it grows too slowly. Overtrading is expanding sales faster than the long-term capital can support.",
+      "points": [
+        "Overtrading means expanding sales faster than long-term capital can support. The growth is financed by short-term credit (an overdraft and creditors).",
+        "It is not \"making too much profit\". It is growing faster than the long-term finance allows.",
+        "Symptoms: falling liquidity (the acid test and current ratio falling), a rising overdraft, a lengthening creditors period, a lengthening debtors period or rising stock, and squeezed margins.",
+        "The cause is sales growth without enough long-term finance.",
+        "Remedies: raise long-term finance (issue shares or take a long-term loan), slow down growth, collect debts faster, reduce stock."
+      ]
+    },
+    {
+      "h": "Over-capitalisation",
+      "b": "The opposite problem is having more capital than the business needs. Money that is not working earns little, so the signs appear in the ratios.",
+      "points": [
+        "Over-capitalisation means more capital in the business than its activity needs, so some of it sits idle or earns little.",
+        "Symptoms: a very high current ratio (excess stock or cash), low stock turnover, low sales to asset ratios and low ROCE.",
+        "Remedies: use the surplus in profitable projects, repay loans, pay larger dividends, or reduce surplus stock."
+      ]
+    },
+    {
+      "h": "Writing a report: format and headings (Higher Level only)",
+      "b": "At Higher Level the long answer is a report to a named person, not a list of ratios. The format tells the reader who it is for, and the headings organise the findings.",
+      "points": [
+        "Report format: To, From, Date, Subject (title), then the findings under headings, then a conclusion with a recommendation, then the author's signature. The report is addressed to the user named in the question.",
+        "Headings: Performance (profitability, dividend policy); State of Affairs (liquidity, gearing, security, meaning whether the loan is secured on fixed assets); Prospects (sector); then the conclusion or advice. Include only what the user needs.",
+        "A report comments on both strengths and weaknesses: the company's trading operations (profitability and efficiency) and its financial management of working capital (stock, debtors, creditors, liquidity) and of long-term funds (gearing, interest cover, loans, capital).",
+        "Inter-period comparison: compare the company with its own past performance (the previous year's ratios) and with budgets. Inter-company comparison: compare with similar companies and with industry averages.",
+        "Prospects: use the sector facts in the question (the industry and its outlook), plus the market value trend. Do not add sector facts of your own."
+      ],
+      "tip": "Use the headings Performance, State of Affairs and Prospects, and finish with a conclusion that answers the question. Check who the report is for before you start."
+    },
+    {
+      "h": "Writing a report for the right user (Higher Level only)",
+      "b": "The same ratios are used in every report, but the choice and the conclusion change with the reader. The question names the user, and the report must be written for that user.",
+      "points": [
+        "A shareholder is told about dividends, cover, EPS, share value and prospects.",
+        "A debenture holder or lender is told about ROCE against the interest rate, interest cover, gearing and liquidity.",
+        "A person buying shares is told about P/E, yield, dividend cover and market value.",
+        "A report on a loan application says how the loan would change gearing and interest cover, whether the company is profitable and whether it is liquid. It recommends granting or refusing the loan (or granting with conditions) and says why.",
+        "The conclusion must answer the question. For example, the debenture holders would or would not be satisfied, or the lender should or should not grant the loan."
+      ],
+      "tip": "Check the user before writing: do not write for shareholders when the question names a prospective lender. Give advice and a conclusion, and make the points fit the figures in the question."
+    },
+    {
+      "h": "Worked example: a short report to a shareholder (Higher Level only)",
+      "b": "This is sample wording using the figures from the comparison table above. In an exam, add the sector facts given in the question and use the date from the question.",
+      "points": [
+        "To: Mr A. Shareholder. From: Accountant. Date: (date in the question). Subject: Performance, state of affairs and prospects of the company.",
+        "Performance. Return on capital employed fell from 19.80% to 17.39% but is well above the 3% return on a risk-free investment and the 8% debenture rate, so the company is profitable. Dividend per share is unchanged at 9 cent and is covered 3.03 times.",
+        "State of affairs. The acid test ratio is 1.22 : 1, above the ideal 1 : 1, so there is no liquidity problem, though it was 1.45 : 1 last year. Gearing rose from 18.00% to 21.74% (lowly geared) and interest cover is 15 times.",
+        "Prospects. The share price rose from €2.70 to €3.00, showing market confidence. (Add the sector facts given in the question.)",
+        "Conclusion. The shareholders should be reasonably satisfied: profit and dividend are safe, but profit and liquidity are weaker than last year and management should control costs and collect debts faster. Signed: Accountant."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Liquidity", "definition": "The ability of a business to pay its short-term debts when they fall due; the acid test ratio is the back-up for a liquidity comment." },
+    { "term": "Solvency", "definition": "The ability of a business to pay all its debts, including long-term ones, over the longer term; it is judged by gearing and interest cover." },
+    { "term": "Viability", "definition": "Whether the business can continue, judged from profitability, liquidity and the capital structure together." },
+    { "term": "Lowly geared", "definition": "Having fixed interest capital below 50% of capital employed (or below 100% of equity); low gearing is preferred because it means less risk." },
+    { "term": "Highly geared", "definition": "Having fixed interest capital above 50% of capital employed (or above 100% of equity), so more interest to pay and more risk." },
+    { "term": "Overtrading", "definition": "Expanding sales faster than long-term capital can support, with the growth financed by short-term credit such as an overdraft and creditors." },
+    { "term": "Over-capitalisation", "definition": "Having more capital in the business than its activity needs, so some of it sits idle or earns little." },
+    { "term": "Trend", "definition": "The direction of a ratio over time; a comment says whether it is an improvement, by how much, and why it matters." },
+    { "term": "Dividend cover", "definition": "How many times the earnings for ordinary shareholders cover the ordinary dividend; a cover of 2 or more means the dividend is well covered." },
+    { "term": "(Higher Level) Report", "definition": "A written answer addressed to the user named in the question, with To, From, Date, Subject, findings under headings, a conclusion with a recommendation, and a signature." }
+  ],
+  "factCards": [
+    { "term": "Four steps of a ratio comment", "definition": "State the ratio with its unit; compare it with last year, a budget, another firm or a yardstick; say what it means; give a recommendation or conclusion for the user." },
+    { "term": "Liquidity comment pattern", "definition": "For every €1 owed in the short term the firm has €x of liquid assets; compare with the ideal 1 : 1 and say whether the firm can pay its bills." },
+    { "term": "Signs of a liquidity problem", "definition": "A current ratio below 2 : 1 together with an acid test below 1 : 1, which can force a company into bankruptcy." },
+    { "term": "What a very high current ratio can mean", "definition": "A current ratio well above 2 : 1 may mean excess stock or idle cash." },
+    { "term": "Liquidity compared with solvency", "definition": "Liquidity is the ability to pay short-term debts and uses the current and acid test ratios; solvency is the ability to pay all debts over the longer term and uses gearing and interest cover." },
+    { "term": "Why a fall in gross margin or net margin happens", "definition": "A fall in gross margin points to a lower selling price or a higher cost of sales; a fall in net margin with steady gross margin points to higher expenses." },
+    { "term": "When a business is profitable (ROCE test)", "definition": "ROCE is well above the return on a risk-free investment and above the interest rate on its debentures or on a proposed loan." },
+    { "term": "Remedies for weak working capital", "definition": "Collect debts faster, reduce stock levels, negotiate longer credit from suppliers, or raise long-term funds." },
+    { "term": "Benefits of low gearing", "definition": "Less interest to pay; shareholders more likely to get a dividend; more stability when interest rates rise; easier to borrow more; less risk of liquidation." },
+    { "term": "Ways to reduce gearing", "definition": "Sell more ordinary shares, reduce or repay loans, increase reserves (retained profits), or convert long-term debt to ordinary shares." },
+    { "term": "Effect of a new loan on the ratios", "definition": "Gearing rises and interest cover falls; recalculate both with the loan added, then compare the loan rate with ROCE." },
+    { "term": "Symptoms of overtrading", "definition": "Falling acid test and current ratio, a rising overdraft, a lengthening creditors period, a lengthening debtors period or rising stock, and squeezed margins." },
+    { "term": "Remedies for overtrading", "definition": "Raise long-term finance (issue shares or take a long-term loan), slow down growth, collect debts faster, reduce stock." },
+    { "term": "Symptoms of over-capitalisation", "definition": "A very high current ratio (excess stock or cash), low stock turnover, low sales to asset ratios and low ROCE." },
+    { "term": "Remedies for over-capitalisation", "definition": "Use the surplus in profitable projects, repay loans, pay larger dividends, or reduce surplus stock." },
+    { "term": "What a full shareholder comment covers", "definition": "Trends, the sector, market value of the share, gearing and interest cover, return to shareholders, and dividends and dividend cover." },
+    { "term": "(Higher Level) Report format", "definition": "To, From, Date, Subject, then findings under headings, then a conclusion with a recommendation, then the author's signature." },
+    { "term": "(Higher Level) Report headings", "definition": "Performance (profitability, dividend policy); State of Affairs (liquidity, gearing, security); Prospects (sector); then the conclusion or advice." },
+    { "term": "(Higher Level) What to write for each user", "definition": "Shareholder: dividends, cover, EPS, share value, prospects. Lender or debenture holder: ROCE against the interest rate, interest cover, gearing, liquidity. Share buyer: P/E, yield, dividend cover, market value." }
+  ],
+  "questions": [
+    {
+      "marks": 20,
+      "prompt": "(a) The acid test ratio this year is 0.90 : 1; last year it was 1.10 : 1. Would the company have difficulty paying its short-term debts? (b) The return on capital employed this year is 11.00%; last year it was 9.00%. Return on a risk-free investment is 2%. Comment on the profitability of the company.",
+      "model": "(a) The acid test ratio is 0.90 : 1, below the ideal 1 : 1 and falling from 1.10 : 1. For every €1 owed in the short term the company has 90 cent in liquid assets, so it may have difficulty paying its short-term debts. It should collect debts faster or raise long-term finance.\n(b) ROCE rose by 2.00 percentage points, from 9.00% to 11.00%. This is an improvement and a positive trend. It is well above the 2% risk-free return, so the company is profitable and is making more efficient use of its funds."
+    },
+    {
+      "marks": 40,
+      "prompt": "(Higher Level) Write a report to the bank manager of a bank that has received an application for a €150,000 loan at 6% from a company; use the data to advise on whether the loan should be granted. Data (sample): capital employed €1,000,000; fixed interest capital €380,000; profit before interest €126,000; interest €21,000; assume profit before interest stays the same and the loan is added to both fixed interest capital and capital employed. Ratios, last year then this year: return on capital employed 10.80% then 12.60%; net margin 10.00% then 9.00%; acid test ratio 1.05 : 1 then 0.80 : 1; current ratio 1.70 : 1 then 1.40 : 1; debtors collection period 42 then 50 days; fixed interest capital to total capital 30.00% then 38.00%; interest cover 8 then 6 times. The return on a risk-free investment is 2%.",
+      "model": "To: The Bank Manager. From: Accountant. Date: (date in the question). Subject: Application for a loan of €150,000 at 6%.\nWorkings: W1 gearing with the loan = 530,000 ÷ 1,150,000 × 100 = 46.09%. W2 interest on the loan = 150,000 × 6% = 9,000; total interest = 21,000 + 9,000 = 30,000. W3 interest cover with the loan = 126,000 ÷ 30,000 = 4.2 times.\n| Ratio | Last year | This year | With the loan | Comment |\n| Return on capital employed | 10.80% | 12.60% | - | Improved; above the 6% loan rate and a 2% risk-free return |\n| Net margin | 10.00% | 9.00% | - | Slightly lower |\n| Acid test ratio | 1.05 : 1 | 0.80 : 1 | - | Below 1 : 1 and falling: liquidity problem |\n| Current ratio | 1.70 : 1 | 1.40 : 1 | - | Below 2 : 1 and falling |\n| Debtors collection period | 42 days | 50 days | - | Customers paying more slowly |\n| Fixed interest capital to total capital | 30.00% | 38.00% | 46.09% | Still below 50% but rising |\n| Interest cover | 8 times | 6 times | 4.2 times | Lower but interest still covered |\nProfitability: the company is profitable. ROCE rose from 10.80% to 12.60%, well above the 6% loan rate and the 2% risk-free return, though net margin is slightly lower.\nLiquidity: the company has a liquidity problem. The acid test ratio of 0.80 : 1 is below the ideal 1 : 1 and falling, and the current ratio of 1.40 : 1 is below 2 : 1. Debtors are taking 50 days instead of 42 to pay.\nGearing and interest cover: with the loan, gearing rises from 38.00% to 46.09%, still below 50% but rising, and interest cover falls from 6 to 4.2 times, so interest would still be covered.\nRecommendation: grant the loan on condition that debtors are collected faster, because the company is profitable and the loan rate is well below ROCE, but its liquidity is weak and gearing would approach 50%.\nSigned: Accountant."
+    },
+    {
+      "marks": 10,
+      "prompt": "A company's sales have grown by 60% this year with no new share capital or long-term loan. Its bank overdraft rose from €20,000 to €90,000, its acid test ratio fell from 1.20 : 1 to 0.50 : 1, its creditors collection period lengthened from 40 to 85 days and its debtors collection period from 30 to 55 days. Identify the problem, give its causes and suggest two remedies.",
+      "model": "The problem is overtrading: the company is expanding its sales faster than its long-term capital can support.\nThe cause is sales growth financed by short-term credit, the bank overdraft and suppliers' credit, rather than by long-term capital, because no new shares or long-term loan were raised. The symptoms are the acid test ratio falling to 0.50 : 1, the overdraft rising to €90,000 and the creditors and debtors periods lengthening.\nRemedies: issue shares or take a long-term loan to give the growth long-term finance, and collect debts faster. Slowing the growth would also help."
+    }
+  ]
+}

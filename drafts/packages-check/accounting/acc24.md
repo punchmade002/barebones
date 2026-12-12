@@ -1,0 +1,28 @@
+## acc24-s1
+- s1 §4, line 176 ("What exams ask", H 2016 / 2019 / 2026 bullet): "transfer two service departments on given percentages" conflicts with the 2026 scheme, which transfers on labour hours: "Apportion Service A   Labour hours   39,438 [2]   92,022 [2] (131,460)" and "Apportion Service B   Labour hours   29,592 [2]   69,048 [2] (98,640)" (pipeline/_data/rebuild/accounting/jobs/2026-higher-q8-scheme.txt, page 29). → For 2026, the transfer basis is labour hours (the split is 30% / 70%). 2016 and 2019 not checked. The notes should say the service overhead is transferred on the basis the question gives, and should not say "given percentages" for 2026.
+- s1 §4, lines 176, 177, 179, 180: figures taken from papers in "What exams ask": "price a job with a 20% margin" (176); "a margin of 25% (2018) or 20% (2021)" (177); "apportion a service department 75/25" (179); "a selling price with a 20% mark-up on cost" (180). Conflicts with CHECK_BRIEF.md step 5: "no figures from a paper". → Remove the figures and keep the topics only, e.g. "apportion a service department on a stated split"; "a job's selling price on a stated margin". (Lowest severity. The 2026 20% margin does appear in the scheme as "Profit 20%".)
+
+Checked, no problem:
+- Headers, syllabusRef 8.10, [8.10 I10] and [8.10 C4] wording, §1–§2 split, no [HL] tags (none needed; input file says none).
+- Recomputed in python3: K28 apportionment (depreciation 12,000 / 9,000 / 3,000; light and heat 8,000 / 6,000 / 2,000; maintenance 7,500 / 1,500; canteen 6,500 / 3,500; column totals 144,000 / 84,000 / 50,000 / 10,000); stores transfer 6,000 / 4,000; absorption rates 90,000 ÷ 5,000 = 18.00 and 54,000 ÷ 6,000 = 9.00.
+- Recomputed: FIFO issue to Job 101 (1,000 + 900 = 1,900; closing 150 kg at 6.00 = 900); job cost 9,400 prime cost, 1,890 overhead, 11,290 cost, 14,112.50 selling price, 2,822.50 profit; 11,290 × 1.25 = 14,112.50.
+- Recomputed: E5 (30,000 ÷ 12,000 = 2.50; 34 × 2.50 = 85.00); R4 (4.50 + 1.50 = 6.00; 10 × 6.00 = 60.00); E4 (6,250 ÷ 500 = 12.50); R5 (5.00; 7.50); R3 (rounding to 6.34 agrees with the 2026 scheme).
+- Practice questions: Kestrel 5.00 / 7.50, 3,265, 816.25, 4,081.25, 3,240; Hale apportionment totals 43,800 / 23,400 / 10,800 (sum 78,000), transfer 8,100 / 2,700, rates 17.30 / 6.00, job cost 10,632, selling price 13,290, profit 2,658; FIFO X 2,425 and 875.
+- Layout matches the 2026 scheme: apportionment table with Basis and Total columns; transfer table to nil; rate table by department; job cost sheet with 80% / 20% / 100%. Scheme definitions match: over- and under-absorption wording; labour hours for P2 and machine hours for P1.
+- CER attributions in both Traps sections match the input paragraphs (CER 2011 OL, 2011 HL, 2000 HL).
+- "Own traps" and J2 / J3 margin and mark-up formulas: correct.
+- Not verifiable from the sources given (not flagged): topics for H 2016, 2019 and O 2013 and O 2011 Q8 (outside the outline's 2015–2026 Exam line, but O 2011 Q8 is supported by the CER table as absorption costing).
+- Scheme note: pipeline/_data/rebuild/accounting/jobs/2024-ordinary-q8-scheme.txt is titled "Question 8- Marginal Costing", not absorption or job costing. It cannot confirm the Ordinary Level job-costing layout (K28), so that layout is unchecked against an Ordinary scheme. Its only overlap is the Sales / Variable cost / Contribution / Fixed cost / Profit order, which matches s2's variable-cost statement.
+
+## acc24-s2
+- s2 U5 (line 14): "Rows: overhead absorbed (show hours × rate in working), actual overhead incurred, a rule, then (under)/over absorbed." Layout order conflicts with the 2026 scheme, which lists "Actual overhead incurred" first and then "Overhead absorbed" (2026-higher-q8-scheme.txt, page 30). The worked example at lines 55–59 follows the package order. → Show actual overhead incurred first, then overhead absorbed (hours × rate), then the rule and (under)/over absorbed. The sign convention is unchanged. Low severity, order only.
+
+Checked, no problem:
+- Headers, syllabusRef 8.10, [8.10 I10] and [8.10 C4] wording, §3–§4 split, no [HL] tags.
+- Accounting verdicts on the two "(assumed)" items: V5 (line 24, "lower of cost and net realisable value") is correct (IAS 2 / SSAP 9 prudence; NRV = selling price less costs to sell). P1 (line 27, "Selling and administration costs are not included (they are period costs, charged to the period)") is correct: they are excluded from stock valuation and charged to the period. The s1 E5 administration overhead rate applies to job pricing only and does not contradict this.
+- Recomputed in python3: under/over absorption (P1 5,200 × 18 = 93,600, under 400; P2 6,300 × 9 = 56,700, over 1,700; net over 1,300; total absorbed 150,300 against 149,000); adjusted profit 38,000 + 1,300 = 39,300; FIFO closing stock (units 1,000 + 7,500 − 5,500 = 3,000; 2,500 × 7 + 500 × 6 = 20,500); trading account gross profit 29,000; absorption vs variable-cost profits 28,000 and 26,000 (difference 2,000 = 1,000 × 2.00).
+- Practice questions: Tern (over 1,300, under 500, net over 800, adjusted 25,800); Nolan (closing 1,600 units, 9,000; gross profit 20,800); Corran (cost 10.00 per unit; absorption profit 65,000 against variable 62,000; difference 3,000 = 1,500 × 2.00).
+- Layouts match the 2026 scheme's "Impact on Business" wording (U8) and the marginal costing statement layout in the 2024 Ordinary file.
+- CER attributions in the Traps section match the input paragraphs (CER 2000 HL, 2003 HL, 2006 HL, 2011 HL).
+- Section 4 has no figures from papers and no pasted question wording.
+- Not verifiable from the sources given (not flagged): H 2018 Q8(a), 2021 Q8(a) and the older 2000 / 2003 Q8 descriptions.

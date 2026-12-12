@@ -1,0 +1,2 @@
+## acc14-s1
+- Block "From the manufacturing account to the trading, profit and loss account", tip: "Keep administration and selling expenses in the profit and loss account, as the Chief Examiner's Report advised." Package line 270 records the 2011 HL Chief Examiner's Report only as noting the mistake "Misplacing manufacturing expenses and profit and loss expenses"; it does not record advice → change to "...; the Chief Examiner's Report (2011 HL) noted misplacing these as a mistake."

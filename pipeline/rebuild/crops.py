@@ -33,7 +33,7 @@ CROP_ZOOM = 2.0         # ~144 dpi: sharp on phones, small files
 PAGE_DPI = 110
 STOP_MARKERS = ('Answerbook for Section C', 'Acknowledg', 'Copyright notice', 'Blank Page',
                 'Start each question on a new page', 'Do not write on this page',
-                'There is no examination material on this page', 'Do not hand this question paper up',
+                'There is no examination', 'Do not hand this question paper up',
                 'supplied in a separate', 'is supplied separately',
                 'Questions for Section C are supplied separately', 'Space for extra work', 'Page for extra work',
                 'Indicate clearly the question number', 'PART TWO are supplied separately',
@@ -70,13 +70,15 @@ PHY_SECTION = re.compile(r'^SECTION\s+([AB])\s*\(')
 # that section is keyed 100+N (shown as N % 100), like Geography's Part Two.
 ECON_SECTION = re.compile(r'^SECTION\s+([AB])\s*\(\s*\d+\s*marks\s*\)', re.I)
 ECON_PART_B = 100
+# Accounting prints a centred "SECTION 1 (120 Marks)" header (sections 1-3) and "1." question anchors.
+ACC_SECTION = re.compile(r'^SECTION\s+([123])\s*\(', re.I)
 PHY_BANNER = re.compile(r'SECTION\s+[AB]\s*\([^)]*\)|Answer \w+ questions? from this section\.?|Each question carries \d+ marks\.?', re.I)
 
 
 def PHY_QUESTION_TEXT(text):
     """True if a Physics crop holds anything besides a section banner and its instructions."""
     return bool(re.search(r'[A-Za-z0-9]', PHY_BANNER.sub('', text)))
-FOOTER = re.compile(r'^(Page \d+ of \d+|\[OVER\]|Leaving Certificate Examination.*|Leaving Certificate,?\s*\d{4}.*|(Biology|Chemistry|Physical Education|Geography)\s*[–-].*[Ll]evel.*'
+FOOTER = re.compile(r'^(Page \d+ of \d+|\[OVER\]|Leaving Certificate Examination.*|Leaving Certificate,?\s*\d{4}.*|(Biology|Chemistry|Physical Education|Geography|Accounting)\s*[–-].*[Ll]evel.*'
                     r'|Sections? [ABC].*|\d{1,2})$')
 
 
@@ -349,10 +351,14 @@ def find_questions(paper):
         stop = stop_y(lines, footer)
         limit = min(stop if stop is not None else footer, footer)
         events = []
+        bold_at = {(round(l['bbox'][0]), round(l['bbox'][1])) for b in page.get_text('dict')['blocks']
+                   for l in b.get('lines', []) if l['spans'] and 'bold' in l['spans'][0]['font'].lower()} \
+            if SUBJECT == 'accounting' else set()
         for (x0, y0, _, _), text in lines:
             if y0 >= limit:
                 continue
-            s = SECTION.match(text) or (SUBJECT == 'physics' and PHY_SECTION.match(text)) or (econ_old and ECON_SECTION.match(text))
+            s = SECTION.match(text) or (SUBJECT == 'physics' and PHY_SECTION.match(text)) or (econ_old and ECON_SECTION.match(text)) \
+                or (SUBJECT == 'accounting' and ACC_SECTION.match(text))
             if econ_old and s:
                 in_b = s.group(1).upper() == 'B'
             if s and (x0 < 300 or SUBJECT == 'physics'):
@@ -383,6 +389,14 @@ def find_questions(paper):
             # A number with no full stop only counts if it is the next question (the 2022 OL
             # paper prints "12" without one); otherwise it is a table value or a label.
             # The 2015-2020 Economics papers always print "N."; a bare digit there is a diagram label.
+            if SUBJECT == 'accounting':
+                # Accounting's question numbers drift 35-87pt from page to page, and numbered
+                # sub-items ("1. Operating activities") sit near them: take only the next number, in bold
+                # (2022 HL prints "6" with no full stop; the numbered adjustments are not bold).
+                if a and x0 < 95 and num == last + 1 and (round(x0), round(y0)) in bold_at:
+                    events.append((y0, 'anchor', num))
+                    last = num
+                continue
             if a and x0 <= margin + ANCHOR_SLACK and (a.group(2) or (num == last + 1 and not econ_old)):
                 events.append((y0, 'anchor', num))
                 last = max(last, num)

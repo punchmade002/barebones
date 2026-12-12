@@ -43,6 +43,10 @@ SUBJECTS = {
     # Section A short questions (12.5-16.7 marks by year), Section B 75 marks each, both levels.
     'economics': {'prefix': 'econ', 'default_marks': {'A': 15, 'B': 75},
                   'paper': lambda section: ''},
+    # Accounting (1997 syllabus, examined to June 2029): Section 1 Q1 (120, (A) or (B) from 2021) or two
+    # of Q2-4 (60 each); Section 2 two of Q5-7 (100); Section 3 one of Q8-9 (80). Always set questionMarks.
+    'accounting': {'prefix': 'acc', 'default_marks': {'1': 120, '2': 100, '3': 80},
+                   'paper': lambda section: ''},
     # History (2003 syllabus, Later Modern paper only): q1 the documents-based question, q2-7
     # Ireland topics 1-6, q8-13 Europe topics 1-6; 100 marks each.
     'history': {'prefix': 'hist', 'default_marks': {'DBQ': 100, 'IRL': 100, 'EUR': 100},

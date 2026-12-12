@@ -269,3 +269,41 @@ body.np { --bg: #d6d4cf; background: var(--bg); }
   header.nav, .np-side, .np-cta-wrap, .np-nudge, footer.site, .np-pager { display: none; }
   .np-article { box-shadow: none; border: 0; padding: 0; }
 }
+
+/* ---------- accounting tables (account-table.js: ledger accounts, statements, budgets) ---------- */
+.np-block .acct-table {
+  max-width: 100%; contain: inline-size; overflow-x: auto; overscroll-behavior-x: contain;
+  scrollbar-width: thin; margin: 4px 0 18px;
+}
+.np-block .acct-table:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.np-block .acct-table table { border-collapse: collapse; font-size: 16px; line-height: 1.45; color: var(--ink); }
+.np-block .acct-table th, .np-block .acct-table td { padding: 5px 12px; text-align: left; vertical-align: bottom; }
+.np-block .acct-table th {
+  border-bottom: 1px solid var(--line); color: var(--ink-2); font-size: 14px; font-weight: 600; white-space: nowrap;
+}
+.np-block .acct-table th:first-child, .np-block .acct-table th.cr { color: var(--ink); font-weight: 700; }
+.np-block .acct-table td:first-child,
+.np-block .acct-table td.cr:not(.fig) { min-width: min(9.5em, 27vw); color: var(--ink-2); }
+.np-block .acct-table th:first-child, .np-block .acct-table td:first-child { padding-left: 0; }
+.np-block .acct-table th:last-child, .np-block .acct-table td:last-child { padding-right: 0; }
+.np-block .acct-table .fig { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+.np-block .acct-table .cr { border-left: 1px solid var(--line); padding-left: 14px; }
+.np-block .acct-table td.rule-single { border-bottom: 1px solid var(--ink-2); }
+.np-block .acct-table td.rule-double { border-bottom: 3px double var(--ink); }
+.np-block .acct-table th.rule-single, .np-block .acct-table th.rule-double { border-bottom-color: var(--line); }
+.np-block .acct-table strong { font-weight: 700; }
+/* As styles.css: a wider-than-screen table fades at its right edge until scrolled to the end */
+@property --acct-fade { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes acct-fade { from { --acct-fade: 2.5rem; } to { --acct-fade: 0px; } }
+@supports (animation-timeline: scroll()) {
+  .np-block .acct-table {
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--acct-fade)), transparent);
+    animation: acct-fade linear both;
+    animation-timeline: scroll(self inline);
+  }
+}
+@media (max-width: 480px) {
+  .np-block .acct-table th, .np-block .acct-table td { padding-left: 6px; padding-right: 6px; }
+  .np-block .acct-table th:last-child, .np-block .acct-table td:last-child { padding-right: 0; }
+  .np-block .acct-table .cr { padding-left: 9px; }
+}

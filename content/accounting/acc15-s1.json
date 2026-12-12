@@ -1,0 +1,167 @@
+{
+  "loId": "acc15-s1",
+  "chapterId": "acc15",
+  "subsection": "1. Stock valuation and its effect on profit",
+  "syllabusRef": "8.6.2",
+  "notes": [
+    {
+      "h": "How stock is valued",
+      "b": "Closing stock is the one figure in the final accounts that has to be judged, not just copied from the books. A single rule, the lower of cost and net realisable value, decides what figure goes in, and it exists so that profit is never overstated.",
+      "points": [
+        "Stock is goods bought for resale (or made for sale) and not yet sold at the year end. Closing stock is deducted in the Trading Account and shown as a current asset (something the business expects to turn into cash within a year) in the Balance Sheet.",
+        "The rule: stock is valued at the lower of cost and net realisable value (NRV). This follows the prudence concept: do not count a profit before it is made, and provide for a loss as soon as it is expected.",
+        "Cost is the purchase price plus the costs of bringing the stock to its present location and condition, for example carriage inwards (delivery to the business). Selling and distribution costs, such as carriage outwards and advertising, and reclaimable VAT are not part of cost.",
+        "Net realisable value (NRV) is the estimated selling price less any costs still to be incurred to complete the item and sell it, for example repairs, packing or commission.",
+        "Apply the rule item by item (or to each group of similar items), not to the stock as a whole: compare cost and NRV for each item, take the lower, then add up the values used. Never set a gain on one item against a loss on another.",
+        "Most stock is worth at least its cost, so it stays at cost. Only stock that is damaged, obsolete, out of fashion or in a falling market has an NRV below cost, and it must be written down to NRV, item by item. Stock is never written up above cost.",
+        "Why: valuing stock above what it can be sold for would overstate profit and the assets on the balance sheet.",
+        "Diagram: a table with the columns item, cost, NRV and value used, and a bold total for cost and for value used."
+      ],
+      "tip": "If asked to link stock valuation to prudence, say that an overvalued closing stock overstates profit, so stock is valued at the lower of cost and NRV."
+    },
+    {
+      "h": "Worked example: stock at the lower of cost and NRV",
+      "b": "This example values four products at 31/12/2025 (sample data). Product B is damaged, so its NRV is its selling price less the repair and selling cost.",
+      "table": "| Item | Cost € | NRV € | Value used € |\n| Product A | 4,000 | 5,200 | 4,000 |\n| Product B | 3,500 | 2,800 | 2,800 |\n| Product C | 6,000 | 6,900 | 6,000 |\n| Product D | 2,200 | 500 | 500 |\n| | --- | | --- |\n| **Total** | **15,700** | | **13,300** |\n| | === | | === |",
+      "points": [
+        "Product A cost 4,000 and is expected to sell for 5,200. Product C cost 6,000 and has an NRV of 6,900. Both stay at cost, because cost is the lower figure.",
+        "Product B cost 3,500 and is damaged. It could be sold for 3,600, but 800 must be spent repairing and selling it, so NRV is 3,600 − 800 = 2,800. NRV is lower, so it is used.",
+        "Product D cost 2,200, is out of fashion and has an NRV of 500, so it is written down to 500.",
+        "Closing stock is 13,300, not the total cost of 15,700. The write-down is 15,700 − 13,300 = 2,400.",
+        "The NRV column is not added: it is only used to pick the lower figure for each item."
+      ],
+      "tip": "Do not add up the NRV column and use it as the stock value, and do not write any item above cost. Pick the lower figure for each item, then add."
+    },
+    {
+      "h": "FIFO, the stock issue method",
+      "b": "When the same goods were bought at different prices, you need a rule for which units are left. FIFO (first in, first out) is the method used for this.",
+      "points": [
+        "FIFO assumes the oldest stock is sold first, so closing stock is made up of the most recent purchases and is valued at their prices.",
+        "Step 1: find the units in closing stock: opening units + units bought − units sold.",
+        "Step 2: take that many units from the latest purchase backwards, valuing each layer at its own cost. Work out the units first, because valuing before you know the units leads to FIFO being misapplied.",
+        "Cost of sales in the Trading Account then uses this closing stock: opening stock + purchases − closing stock.",
+        "In a period of rising prices FIFO gives a higher closing stock value, and so a higher profit, than selling the latest stock first would.",
+        "Average cost (weighted average) is the other method the exam accepts when asked for a method other than FIFO. FIFO is the one worked through with figures.",
+        "Diagram: a FIFO table with the columns layer, units, cost each and value, with a bold total of units and value."
+      ],
+      "tip": "Find the number of units in closing stock first, then value them from the latest purchase back. If asked to name a method other than FIFO, average cost is one you can give."
+    },
+    {
+      "h": "Worked example: FIFO closing stock",
+      "b": "A business had opening stock of 100 units at 5 each. It bought 200 units at 6 each, later bought 150 units at 7 each, and sold 280 units in the year (sample data).",
+      "table": "| Layer | Units | Cost each € | Value € |\n| Latest purchase | 150 | 7 | 1,050 |\n| Next latest purchase | 20 | 6 | 120 |\n| | | | --- |\n| **Closing stock** | **170** | | **1,170** |\n| | | | === |",
+      "points": [
+        "W1 Closing units = 100 + 200 + 150 − 280 = 170.",
+        "W2 Take the latest purchase first: all 150 units at 7 each, which is 1,050.",
+        "W3 The other 20 units come from the batch bought at 6, because the 100 opening units and the first 180 units of that batch were sold. 20 × 6 = 120.",
+        "Closing stock is 1,050 + 120 = 1,170."
+      ]
+    },
+    {
+      "h": "The effect of stock valuation on profit",
+      "b": "Closing stock is deducted in working out cost of sales, so a mistake in it flows straight into profit. It also appears in the Balance Sheet, so the same mistake is made twice.",
+      "points": [
+        "Cost of sales = opening stock + purchases − closing stock. Closing stock goes in with the opposite sign, so a higher closing stock gives a lower cost of sales and a higher gross profit.",
+        "Closing stock overvalued by an amount: gross profit and net profit are overstated by that same amount, and stock in the Balance Sheet, current assets, net worth and capital are overstated by the same amount.",
+        "Closing stock undervalued by an amount: gross profit and net profit are understated by that amount, and stock, current assets and capital are understated.",
+        "Next year: this year's closing stock is next year's opening stock. If it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount, all else equal. The error cancels over the two years, but both years' profits are wrong.",
+        "Others affected: the tax liability (profit overstated means too much tax, understated too little); the firm's standing for borrowing, because a bank lends on the profit and assets shown; and a company's share price.",
+        "Any ratio that uses stock, current assets or net profit is also wrong, such as gross profit percentage, net profit percentage, current ratio and stock turnover.",
+        "Overvaluing stock to show a better profit misleads owners, banks and the tax authorities. The lower-of-cost-and-NRV rule is there to prevent it.",
+        "Diagram: a before and after table showing closing stock, cost of sales, gross profit, net profit and stock in the Balance Sheet."
+      ],
+      "tip": "When asked about the implications of a wrong valuation, cover this year's profit, next year's profit, the Balance Sheet and the people who rely on the figures. Get gross profit in the Trading Account right, because a wrong closing stock makes it wrong."
+    },
+    {
+      "h": "Worked example: cost of sales with closing stock overvalued",
+      "b": "Opening stock is 10,000 and purchases are 70,000 (sample data). The correct closing stock is 15,000, but the business valued it at 18,000 because damaged goods which cost 5,000 and could be sold for only 2,000 were left in at cost, an overvaluation of 3,000.",
+      "table": "| | Correct € | Overvalued € |\n| Opening stock | 10,000 | 10,000 |\n| Purchases | 70,000 | 70,000 |\n| | --- | --- |\n| Goods available for sale | 80,000 | 80,000 |\n| Less closing stock | (15,000) | (18,000) |\n| | --- | --- |\n| **Cost of sales** | **65,000** | **62,000** |",
+      "points": [
+        "Goods available for sale are the same in both columns: 10,000 + 70,000 = 80,000.",
+        "The correct cost of sales is 80,000 − 15,000 = 65,000.",
+        "With the overvalued closing stock, cost of sales is 80,000 − 18,000 = 62,000, which is 3,000 too low."
+      ]
+    },
+    {
+      "h": "Worked example: profit with closing stock overvalued",
+      "b": "Sales are 120,000 and expenses are 25,000 (sample data). The cost of sales figures come from the correct and overvalued columns just worked out.",
+      "table": "| | Correct € | Overvalued € |\n| Sales | 120,000 | 120,000 |\n| Less cost of sales | (65,000) | (62,000) |\n| | --- | --- |\n| Gross profit | 55,000 | 58,000 |\n| Less expenses | (25,000) | (25,000) |\n| | --- | --- |\n| **Net profit** | **30,000** | **33,000** |\n| | === | === |",
+      "points": [
+        "Gross profit is overstated by 3,000 (58,000 against 55,000), and net profit is overstated by 3,000 (33,000 against 30,000).",
+        "Stock in the Balance Sheet is overstated by 3,000 (18,000 against 15,000), so net worth and capital are overstated by 3,000.",
+        "Next year the opening stock would be 18,000 instead of 15,000, so next year's cost of sales is 3,000 too high and next year's profit is 3,000 too low."
+      ]
+    },
+    {
+      "h": "Adjusting closing stock after the trial balance date",
+      "b": "A stock-take is often done a few days after (or before) the balance sheet date. The count gives the stock on the count date, so it must be adjusted back to the stock on the balance sheet date.",
+      "points": [
+        "Ask what happened between the two dates, and put yourself at the year end. Goods that were in stock at the year end but have left by the count date (sold, or returned to suppliers) are added back.",
+        "Goods in the count that were not in stock at the year end (bought, or returned by customers) are deducted. This is the method when the count is after the year end.",
+        "So, for a count after the year end: add goods sold (at cost) and goods returned to suppliers (at cost); less goods bought and received, and goods returned by customers (at cost).",
+        "If the count is before the year end, the movements run the other way round: add purchases and customers' returns between the count date and the year end, and deduct sales and returns to suppliers, at cost.",
+        "All movements are adjusted at cost, not selling price. Convert a sale to cost using the mark-up given: cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up.",
+        "With a margin given instead, cost = selling price × (1 − margin).",
+        "Layout: stock per stock-take; add; less; stock at year end. The adjusted figure is the closing stock for the Trading Account and Balance Sheet. The trial balance's purchases, sales and returns are not changed: they already cover the whole year.",
+        "Damaged or obsolete goods found at the count are valued by the lower of cost and NRV rule, not at cost or selling price."
+      ],
+      "tip": "Adjust the movements at cost, not selling price, and check the direction: for a count after the year end, add back what was sold and deduct what was bought. Do not add purchases when the count was after the year end."
+    },
+    {
+      "h": "Worked example: adjusting closing stock",
+      "b": "The year end is 31/12/2025 and the stock-take on 07/01/2026 gave 48,000 at cost (sample data). Between 01/01/2026 and 07/01/2026, goods were sold on credit for 6,250 at selling price (mark-up 25% on cost, so cost 6,250 ÷ 1.25 = 5,000), goods bought on credit and received on 03/01/2026 cost 4,200, goods returned to the supplier on 04/01/2026 cost 1,100, and goods returned by a customer on 05/01/2026 cost 750.",
+      "table": "| | € | € |\n| Stock per stock-take, 07/01/2026 | | 48,000 |\n| Add: goods sold 01/01 to 07/01, at cost | 5,000 | |\n| Add: goods returned to supplier, at cost | 1,100 | |\n| | --- | |\n| | | 6,100 |\n| Less: goods bought and received, at cost | 4,200 | |\n| Less: goods returned by customer, at cost | 750 | |\n| | --- | |\n| | | (4,950) |\n| | | --- |\n| **Stock at 31/12/2025** | | **49,150** |\n| | | === |",
+      "points": [
+        "The sale goes in at cost, 5,000, not at selling price, 6,250.",
+        "Add back the goods sold (5,000) and the goods returned to the supplier (1,100): they were in stock at the year end but had gone by the count. The total added is 6,100.",
+        "Deduct the goods bought and received (4,200) and the goods returned by the customer (750): they were not in stock at the year end. The total deducted is 4,950.",
+        "Check: 48,000 + 6,100 − 4,950 = 49,150."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Stock", "definition": "Goods bought for resale (or made for sale) and not yet sold at the year end." },
+    { "term": "Closing stock", "definition": "The stock at the year end, deducted in the Trading Account to find cost of sales and shown as a current asset in the Balance Sheet." },
+    { "term": "Cost (of stock)", "definition": "The purchase price plus the costs of bringing the stock to its present location and condition, such as carriage inwards, but not selling and distribution costs." },
+    { "term": "Net realisable value (NRV)", "definition": "The estimated selling price of an item less any costs still to be incurred to complete it and sell it." },
+    { "term": "Prudence concept", "definition": "Do not count a profit before it is made, and provide for a loss as soon as it is expected; it is why stock is valued at the lower of cost and NRV." },
+    { "term": "FIFO", "definition": "First in, first out: the oldest stock is assumed sold first, so closing stock is valued at the prices of the most recent purchases." },
+    { "term": "Cost of sales", "definition": "Opening stock + purchases − closing stock." },
+    { "term": "Stock-take", "definition": "A physical count of the stock, often done on a date other than the balance sheet date, so the figure may need adjusting to the year end." },
+    { "term": "Overvalued closing stock", "definition": "A closing stock figure that is too high, which makes gross profit, net profit, current assets and capital too high by the same amount." }
+  ],
+  "factCards": [
+    { "term": "Rule for valuing stock", "definition": "Stock is valued at the lower of cost and net realisable value, item by item, and is never written up above cost." },
+    { "term": "Net realisable value formula", "definition": "NRV = estimated selling price − costs still to be incurred to complete and sell the item." },
+    { "term": "What is not part of the cost of stock", "definition": "Selling and distribution costs such as carriage outwards and advertising, and VAT the business can reclaim." },
+    { "term": "FIFO: method steps", "definition": "Find the closing units (opening units + units bought − units sold), then take that many units from the latest purchase backwards, valuing each layer at its own cost." },
+    { "term": "Stock valuation method other than FIFO", "definition": "Average cost (weighted average) is another accepted method; FIFO is the one worked through with figures." },
+    { "term": "Effect of overvalued closing stock", "definition": "Cost of sales is too low, so gross profit and net profit are overstated by the same amount, and stock, current assets and capital are overstated." },
+    { "term": "Effect on next year's profit", "definition": "This year's closing stock is next year's opening stock, so if it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount." },
+    { "term": "People and figures affected by a wrong stock valuation", "definition": "The tax liability, a bank deciding whether to lend, the share price of a company, and ratios using stock, current assets or net profit, such as gross profit percentage, net profit percentage, current ratio and stock turnover." },
+    { "term": "Stock-take after the year end: adjustment", "definition": "Start with the stock-take figure, add goods sold and goods returned to suppliers since the year end, and deduct goods bought and goods returned by customers, all at cost." },
+    { "term": "Cost from a selling price with a mark-up", "definition": "Cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up; with a margin, cost = selling price × (1 − margin)." }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "Closing stock by item at 31/12/2026 (sample data): item P cost 2,400, NRV 3,000; item Q cost 1,800, NRV 1,200; item R cost 5,000, NRV 5,500; item S cost 900, NRV 400. Show the value of closing stock using the lower of cost and NRV.",
+      "model": "Stock is valued at the lower of cost and net realisable value (NRV), item by item, and never above cost. Items P and R stay at cost because cost is lower. Items Q and S are written down to NRV, because NRV is lower. The NRV column is not added.\n| Item | Cost € | NRV € | Value used € |\n| Item P | 2,400 | 3,000 | 2,400 |\n| Item Q | 1,800 | 1,200 | 1,200 |\n| Item R | 5,000 | 5,500 | 5,000 |\n| Item S | 900 | 400 | 400 |\n| | --- | | --- |\n| **Total** | **10,100** | | **9,000** |\n| | === | | === |"
+    },
+    {
+      "marks": 15,
+      "prompt": "The year end was 31/12/2026 and the stock-take on 06/01/2027 gave 36,500 at cost. Between 01/01 and 06/01: goods sold for 7,500 at selling price (mark-up 25% on cost); goods returned to a supplier cost 1,500; goods bought and received cost 2,800; goods returned by a customer, selling price 1,000 (same mark-up). Calculate stock at 31/12/2026.",
+      "model": "W1 Sale at cost: 7,500 ÷ 1.25 = 6,000.\nW2 Customer return at cost: 1,000 ÷ 1.25 = 800.\nW3 Add 6,000 + 1,500 = 7,500; less 2,800 + 800 = 3,600.\n| | € | € |\n| Stock per stock-take, 06/01/2027 | | 36,500 |\n| Add: goods sold, at cost (W1) | 6,000 | |\n| Add: goods returned to supplier, at cost | 1,500 | |\n| | --- | |\n| | | 7,500 |\n| Less: goods bought and received, at cost | 2,800 | |\n| Less: goods returned by customer, at cost (W2) | 800 | |\n| | --- | |\n| | | (3,600) |\n| | | --- |\n| **Stock at 31/12/2026** | | **40,400** |\n| | | === |"
+    },
+    {
+      "marks": 10,
+      "prompt": "A firm's stated gross profit is 40,000, net profit 18,000 and closing stock 14,000. It is found that the closing stock includes goods valued at 2,000 above their NRV. (a) Show the corrected figures. (b) Explain the effect on next year's profit. (c) State one other person affected.",
+      "model": "(a) Stock 14,000 − 2,000 = 12,000; gross profit 40,000 − 2,000 = 38,000; net profit 18,000 − 2,000 = 16,000.\n| | As stated € | Corrected € |\n| Closing stock | 14,000 | 12,000 |\n| Gross profit | 40,000 | 38,000 |\n| Net profit | 18,000 | 16,000 |\n(b) This year's closing stock is next year's opening stock, so next year's opening stock is 2,000 too high, cost of sales is 2,000 too high and next year's profit is 2,000 too low.\n(c) The bank, which lends on the profit and assets shown, is affected. The tax authority or shareholders would also be affected."
+    },
+    {
+      "marks": 10,
+      "prompt": "Opening stock 200 units at 4 each; purchases 300 units at 5 each, then 200 units at 6 each; sales 450 units. Calculate closing stock under FIFO, and explain why prudence leads to valuing stock at the lower of cost and NRV.",
+      "model": "W1 Closing units: 200 + 300 + 200 − 450 = 250.\nW2 Under FIFO the oldest stock is sold first, so take 200 units at 6 and then 50 units at 5.\n| Layer | Units | Cost each € | Value € |\n| Latest purchase | 200 | 6 | 1,200 |\n| Next latest purchase | 50 | 5 | 250 |\n| | | | --- |\n| **Closing stock** | **250** | | **1,450** |\n| | | | === |\nPrudence means not counting a profit before it is made. Valuing stock above what it can be sold for would overstate closing stock, and so overstate profit and the assets on the balance sheet, so stock is valued at the lower of cost and NRV."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "loId": "acc8-s2",
+  "chapterId": "acc8",
+  "subsection": "2. Corrected net profit and balance sheet",
+  "syllabusRef": "8.3.4",
+  "notes": [
+    {
+      "h": "Which errors change net profit and which change the balance sheet",
+      "b": "Once errors are corrected, the next question is what they did to the profit and to the balance sheet. The answer depends on the kind of account each correction touches.",
+      "table": "| Correction | Net profit | Assets | Liabilities | Capital |\n| (1) Sales book posted as €12,060 not €12,600 (Cr Sales 540) | +540 | none | suspense −540 | +540 (via profit) |\n| (2) Sales returns under-added (Dr Sales returns 400) | −400 | none | suspense +400 | −400 (via profit) |\n| (3) Cheque from J. Byrne not credited to him (Cr Debtor 700) | none | debtors −700 | suspense −700 | none |\n| (4) Rent received €500 on the debit side (Cr Rent received 1,000) | +1,000 | none | suspense −1,000 | +1,000 (via profit) |\n| (5) Equipment charged to purchases (Cr Purchases 2,000) | +2,000 | equipment +2,000 | none | +2,000 (via profit) |\n| (6) Goods taken by owner (Cr Purchases 250; Dr Drawings 250) | +250 | none | none | profit +250, drawings +250: no net change |\n| (7) Sale to K. Doyle entered in K. Dolan's account | none | none in total (one debtor +350, one −350) | none | none |\n| (8) Advertising due not recorded (Dr Advertising 450) | −450 | none | accruals +450 | −450 (via profit) |\n| Total | +2,940 | +1,300 | −1,390 | +2,690 |",
+      "points": [
+        "Capital items (assets, liabilities and capital) go in the Balance Sheet. Revenue items (sales, purchases, returns, expenses, income and discounts) go in the Trading, Profit and Loss Account.",
+        "Only revenue accounts affect net profit. If a correction debits or credits a revenue account, net profit changes. If it affects only real accounts (assets) or personal accounts (debtors, creditors, owner's capital and drawings), net profit does not change.",
+        "Corrections that involve real or personal accounts require an adjustment to the Balance Sheet.",
+        "An error of commission between two personal accounts changes neither net profit nor the total of debtors or creditors, so the Balance Sheet totals stay the same.",
+        "Goods taken by the owner are corrected by debiting Drawings, which reduces the owner's capital. Net profit changes only through the credit to Purchases, not through drawings.",
+        "The suspense account never affects net profit. A correction that goes through suspense changes net profit only through the other revenue account in the entry.",
+        "The table shows the effect of each correction from the previous subsection (sample data, Ardmore Tile Supplies). Liabilities and capital change by −1,390 + 2,690 = +1,300, the same as the change in assets."
+      ],
+      "tip": "If asked which kinds of errors change net profit and which change only the balance sheet, give one example of each. Say that goods taken by the owner raise profit through purchases but lower capital through drawings."
+    },
+    {
+      "h": "How to calculate the corrected net profit",
+      "b": "The corrected net profit starts from the profit as first calculated and adjusts it for each correction that touches a revenue account. A fixed rule tells you whether to add or deduct.",
+      "points": [
+        "Start from net profit as originally calculated, which is the figure given in the question.",
+        "If a correction debits a revenue account, deduct that amount. If it credits a revenue account, add it. A debit to an expense or a reduction of income lowers profit; a credit to income or a reduction of an expense raises it.",
+        "List each correction on its own line with the account name and the amount actually debited or credited to the revenue account. For a wrong-side error that amount is the doubled figure, such as 1,000 for rent received entered 500 on the wrong side.",
+        "Add the credits to revenue accounts, deduct the debits, and the result is the corrected net profit.",
+        "Leave out corrections that involve no revenue account, even though they appear in the journal. Examples are an error of commission between debtors, the equipment's debit side, drawings, and a credit to suspense.",
+        "Lay the answer out as a vertical statement: net profit as originally calculated, add, less, corrected net profit. Show a working for each amount."
+      ],
+      "tip": "Check the sign of each line from its journal entry: a debit to a revenue account is deducted and a credit is added. Don't put suspense, drawings or an asset in the statement, and for a wrong-side error use the whole doubled amount."
+    },
+    {
+      "h": "Worked example: statement of corrected net profit",
+      "b": "Ardmore Tile Supplies (sample data): net profit as per accounts is €31,000. The corrections are those from the previous subsection's worked journal, restated by the revenue account each one touches.",
+      "table": "| Statement of corrected net profit | € | € |\n| Net profit as originally calculated | | 31,000 |\n| Add: | | |\n| (1) Sales (book total under-posted) | 540 | |\n| (4) Rent received (wrong side, 2 × 500) | 1,000 | |\n| (5) Purchases (equipment charged to purchases) | 2,000 | |\n| (6) Purchases (goods taken by owner) | 250 | |\n| | --- | |\n| | | 3,790 |\n| Less: | | |\n| (2) Sales returns (under-added) | 400 | |\n| (8) Advertising (due not recorded) | 450 | |\n| | --- | |\n| | | (850) |\n| | | --- |\n| **Corrected net profit** | | **33,940** |\n| | | === |",
+      "points": [
+        "W1: the credits to revenue accounts are added: sales 540, rent received 1,000, and purchases 2,000 and 250. 540 + 1,000 + 2,000 + 250 = 3,790.",
+        "W2: the debits to revenue accounts are deducted: sales returns 400 and advertising 450. 400 + 450 = 850.",
+        "W3: 31,000 + 3,790 − 850 = 33,940, the corrected net profit.",
+        "Corrections (3) and (7) involve no revenue account, so they do not appear. The debits to suspense are not revenue either.",
+        "The purchases lines are credits because equipment is not an expense and goods taken by the owner are not a cost of the business. Removing them from purchases raises profit."
+      ],
+      "tip": "A wrong corrected net profit usually comes from adding or deducting the wrong amount. Recheck each line against its journal entry before adding up."
+    },
+    {
+      "h": "The original balance sheet that included suspense (Higher Level only)",
+      "b": "To prepare a corrected balance sheet you start from the balance sheet as first prepared. When the trial balance did not agree, the suspense balance was included in one of its lines, here the creditors.",
+      "table": "| Balance sheet as originally prepared | € | € | € |\n| Fixed assets | | | |\n| Premises | | 180,000 | |\n| Delivery vans | | 24,000 | |\n| Equipment | | 8,000 | |\n| | | --- | |\n| | | | 212,000 |\n| Current assets | | | |\n| Stock | 21,500 | | |\n| Debtors | 16,300 | | |\n| Bank | 5,900 | | |\n| | --- | | |\n| | | 43,700 | |\n| Less current liabilities | | | |\n| Creditors (including suspense) | | 19,200 | |\n| | | --- | |\n| Net current assets | | | 24,500 |\n| Total assets less current liabilities | | | 236,500 |\n| | | | --- |\n| | | | 236,500 |\n| | | | === |\n| Financed by | | | |\n| Capital | | 210,000 | |\n| Net profit | | 31,000 | |\n| | | --- | |\n| | | 241,000 | |\n| Less drawings | | (4,500) | |\n| | | --- | |\n| | | | 236,500 |\n| | | | === |",
+      "points": [
+        "The layout is a vertical balance sheet: fixed assets; current assets; less current liabilities; net current assets; total assets less current liabilities; then 'Financed by' with capital, net profit and less drawings.",
+        "In this sample data (Ardmore Tile Supplies, 31/12/2025) the suspense credit of €1,840 was included in the creditors figure, shown as 'Creditors (including suspense)'.",
+        "The two halves agree: total assets less current liabilities is 236,500, and the Financed by section is 241,000 − 4,500 = 236,500.",
+        "The exam balance sheet shows fixed assets in columns for cost, depreciation to date and net book value. The examples here show net book value only."
+      ],
+      "tip": "Check that the corrected balance sheet balances: the total assets less current liabilities must equal the Financed by total."
+    },
+    {
+      "h": "Working out the adjustments: before, adjustment, corrected (Higher Level only)",
+      "b": "Rather than redoing the whole balance sheet in your head, work out every line that changes in a small table. It keeps the figures tied to the corrections.",
+      "table": "| Line | Before | Adjustment | Corrected |\n| Equipment | 8,000 | +2,000 | 10,000 |\n| Debtors | 16,300 | (700) | 15,600 |\n| Creditors (including suspense) | 19,200 | (1,840) | 17,360 |\n| Advertising due | 0 | +450 | 450 |\n| Net profit | 31,000 | +2,940 | 33,940 |\n| Drawings | 4,500 | +250 | 4,750 |\n| Total assets less current liabilities (and Financed by total) | 236,500 | +2,690 | 239,190 |",
+      "points": [
+        "Use a working with three columns for every line that changes: before (as originally prepared), adjustment and corrected.",
+        "Equipment is 8,000 + 2,000, because an asset wrongly charged to purchases is added to the fixed assets.",
+        "Debtors are 16,300 − 700. The cheque not credited to a debtor reduces debtors, and the K. Doyle and K. Dolan correction nets to nil.",
+        "Creditors lose the 1,840 suspense credit, and advertising due of 450 is a new current liability.",
+        "Net profit rises by 2,940 and drawings by 250, so the Financed by total rises by 2,690. Check: 214,000 + 25,190 = 239,190 = 243,940 − 4,750."
+      ],
+      "tip": "Carry every correction that touches an asset, liability or capital line into the corrected balance sheet. Leaving some out is a common error."
+    },
+    {
+      "h": "Worked example: the corrected balance sheet (Higher Level only)",
+      "b": "The corrected balance sheet takes the original and applies each adjustment. Stock and bank are unchanged, and the capital stays at 210,000 because no capital was introduced in these errors (sample data, Ardmore Tile Supplies).",
+      "table": "| Corrected balance sheet | € | € | € |\n| Fixed assets | | | |\n| Premises | | 180,000 | |\n| Delivery vans | | 24,000 | |\n| Equipment | | 10,000 | |\n| | | --- | |\n| | | | 214,000 |\n| Current assets | | | |\n| Stock | 21,500 | | |\n| Debtors | 15,600 | | |\n| Bank | 5,900 | | |\n| | --- | | |\n| | | 43,000 | |\n| Less current liabilities | | | |\n| Creditors | 17,360 | | |\n| Advertising due | 450 | | |\n| | --- | | |\n| | | 17,810 | |\n| | | --- | |\n| Net current assets | | | 25,190 |\n| Total assets less current liabilities | | | 239,190 |\n| | | | --- |\n| | | | 239,190 |\n| | | | === |\n| Financed by | | | |\n| Capital | | 210,000 | |\n| Net profit (corrected) | | 33,940 | |\n| | | --- | |\n| | | 243,940 | |\n| Less drawings | | (4,750) | |\n| | | --- | |\n| | | | 239,190 |\n| | | | === |",
+      "points": [
+        "Fixed assets: equipment rises to 10,000, so the fixed assets total is 214,000.",
+        "Current assets: debtors fall to 15,600 and stock and bank are unchanged, because no correction touches them. Stock changes only if a correction affects the closing stock figure.",
+        "Current liabilities: the suspense is taken out of creditors, which fall to 17,360, and advertising due of 450 is added. The suspense line must not appear in the corrected balance sheet.",
+        "Financed by: the corrected net profit of 33,940 goes in, and the corrected drawings of 4,750 are deducted. Capital introduced by the owner would be added to the capital line.",
+        "The check: total assets less current liabilities (239,190) equals the Financed by total (239,190)."
+      ],
+      "tip": "Take the suspense balance out of the line it was included in. If it was a credit in creditors, deduct it; if it was a debit, add it back. Show drawings and capital in the corrected balance sheet too."
+    },
+    {
+      "h": "Prepayments, bad debts recovered and VAT in the corrected accounts (Higher Level only)",
+      "b": "Some corrections reach both the profit and the balance sheet through a new account. Each has a standard treatment that you apply to the statement and to the balance sheet.",
+      "points": [
+        "Prepayments: an expense paid in advance, such as rent prepaid, is a current asset, and the expense in the Profit and Loss Account is reduced by it. Don't take all of a rent or insurance payment as the expense when part is prepaid.",
+        "Accruals: an accrued expense, such as advertising due, is a current liability and increases the expense.",
+        "Bad debt recovered: when a debtor pays part of a debt previously written off and promises the balance, the full original debt is credited to the Profit and Loss Account as bad debts recovered. Debit bank with the amount received and the debtor with the balance, so debtors increase.",
+        "VAT: a VAT correction changes the VAT account, which is shown among current liabilities.",
+        "Rent is an expense. Failing to treat the unexpired part of rent as a prepayment (a current asset) is a mistake students make."
+      ],
+      "tip": "Carry each of these through twice: once into the statement of corrected net profit and once into the corrected balance sheet. Use any VAT rate the question gives, not a rate you remember."
+    },
+    {
+      "h": "Effects on net profit, net worth and capital employed (Higher Level only)",
+      "b": "Corrections change the owner's stake and the capital in the business. Two terms describe how the balance sheet total moves, and they follow from the corrected figures.",
+      "points": [
+        "Net worth is total assets less total liabilities, which is the owner's capital after profit and drawings. Capital employed is total assets less current liabilities.",
+        "With no long-term loan, as in this sample business, both equal the Financed by total. Both change by the corrected net profit change less the change in drawings.",
+        "In the example, net profit rises from 31,000 to 33,940 (+2,940) and drawings rise by 250, so net worth and capital employed rise from 236,500 to 239,190 (+2,690).",
+        "The effect on capital of goods taken by the owner that were not entered is nil. Profit rises by the amount credited to purchases, and drawings rise by the same amount."
+      ],
+      "tip": "For a theory part on the effect of a correction on capital employed or net worth, work out the change in corrected net profit, then deduct the change in drawings."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Corrected net profit", "definition": "Net profit as originally calculated, plus corrections that credit a revenue account and less corrections that debit a revenue account." },
+    { "term": "Revenue account", "definition": "An account for sales, purchases, returns, expenses, income or discounts, which goes in the Trading, Profit and Loss Account and so affects net profit." },
+    { "term": "Statement of corrected net profit", "definition": "A vertical statement that starts from net profit as originally calculated, adds and deducts the corrections to revenue accounts, and ends with the corrected net profit." },
+    { "term": "Drawings", "definition": "Goods or cash taken by the owner for private use, which reduce the owner's capital in the balance sheet and do not appear in the statement of corrected net profit." },
+    { "term": "Prepayment", "definition": "An expense paid in advance, such as rent prepaid, shown as a current asset, with the expense in the Profit and Loss Account reduced by it." },
+    { "term": "(Higher Level) Corrected balance sheet", "definition": "A vertical balance sheet with every correction carried into the assets, liabilities, corrected net profit and drawings, and with the suspense balance taken out." },
+    { "term": "(Higher Level) Bad debts recovered", "definition": "The full amount of a previously written-off debt that a debtor later pays in part, credited to the Profit and Loss Account." },
+    { "term": "(Higher Level) Net worth", "definition": "Total assets less total liabilities, which is the owner's capital after profit and drawings." },
+    { "term": "(Higher Level) Capital employed", "definition": "Total assets less current liabilities, which equals the Financed by total when there is no long-term loan." }
+  ],
+  "factCards": [
+    { "term": "Which accounts change net profit?", "definition": "Only revenue accounts. Corrections affecting only real or personal accounts do not change net profit but need a balance sheet adjustment." },
+    { "term": "Rule for adding or deducting in the statement of corrected net profit", "definition": "If a correction debits a revenue account, deduct the amount. If it credits a revenue account, add it." },
+    { "term": "Which amount is used for a wrong-side error in the statement?", "definition": "The whole doubled amount credited or debited to the revenue account, such as 1,000 for €500 entered on the wrong side." },
+    { "term": "Which corrections are left out of the statement of corrected net profit?", "definition": "Those with no revenue account: commission between debtors, the equipment's debit side, drawings, and a debit or credit to suspense." },
+    { "term": "Effect on net profit and capital of goods taken by the owner and not entered", "definition": "Net profit rises by the credit to Purchases and capital falls by the debit to Drawings, so there is no net change in capital." },
+    { "term": "Does the suspense account affect net profit?", "definition": "No. A correction through suspense changes net profit only through the other revenue account in the entry." },
+    { "term": "Layout of the statement of corrected net profit", "definition": "Net profit as originally calculated, add the credits to revenue accounts, less the debits to revenue accounts, giving the corrected net profit." },
+    { "term": "(Higher Level) Layout of the corrected balance sheet", "definition": "Fixed assets; current assets; less current liabilities; net current assets; total assets less current liabilities; Financed by capital plus corrected net profit less drawings." },
+    { "term": "(Higher Level) What to do with the suspense balance in the corrected balance sheet", "definition": "Take it out of the line it was included in: deduct a credit from creditors, or add a debit back. No suspense line remains." },
+    { "term": "(Higher Level) Treatment of a bad debt recovered", "definition": "Debit bank with the amount received and the debtor with the balance, and credit bad debts recovered with the full original debt." },
+    { "term": "(Higher Level) Treatment of rent paid in advance and advertising due", "definition": "Rent prepaid is a current asset and reduces the expense; advertising due is a current liability and increases the expense." },
+    { "term": "(Higher Level) Working for each balance sheet line that changes", "definition": "Use three columns: before (as originally prepared), adjustment and corrected." },
+    { "term": "(Higher Level) Change in net worth and capital employed", "definition": "The change in corrected net profit less the change in drawings, when there is no long-term loan." }
+  ],
+  "questions": [
+    {
+      "marks": 25,
+      "prompt": "Prepare a statement of corrected net profit for Fenlon Fabrics (sample data) if net profit as per accounts is €24,500. The trial balance failed to agree and the difference was entered in a suspense account. The errors were: (i) wages of €800 paid by cheque were entered as €80 in both the wages and bank accounts; (ii) the purchases returns book was over-added by €350; (iii) commission received of €260 by cheque was not entered; (iv) goods costing €420 taken by the owner for private use were not entered; (v) a credit sale of €640 to L. Moran was entered in L. Moore's account.",
+      "model": "Only corrections that debit or credit a revenue account are included: credits are added and debits are deducted.\n| Statement of corrected net profit | € | € |\n| Net profit as originally calculated | | 24,500 |\n| Add: | | |\n| (iii) Commission received | 260 | |\n| (iv) Purchases (goods taken by owner) | 420 | |\n| | --- | |\n| | | 680 |\n| Less: | | |\n| (i) Wages (800 − 80 = 720 under-recorded) | 720 | |\n| (ii) Purchases returns (over-added) | 350 | |\n| | --- | |\n| | | (1,070) |\n| | | --- |\n| **Corrected net profit** | | **24,110** |\n| | | === |\nW1 wages: Dr Wages 720, Cr Bank 720, a debit to a revenue account, so deduct. W2 purchases returns over-added: Dr Purchases returns 350, a debit to a revenue account, so deduct. W3 commission received omitted: Cr Commission received 260, so add. W4 owner's goods: Cr Purchases 420, so add. W5 error (v): debit L. Moran, credit L. Moore, with no revenue account, so no effect. W6 24,500 + 680 − 1,070 = 24,110."
+    },
+    {
+      "marks": 50,
+      "prompt": "(Higher Level) Linnet Electrical (sample data), 31/12/2025. The trial balance failed to agree and the difference was entered in a suspense account. The balance sheet as first prepared shows: premises 150,000; equipment 20,000; stock 18,000; debtors 14,000; bank 3,000; creditors (including suspense) 16,200; VAT 2,100; capital 165,000; net profit 28,000; drawings 6,300; total assets less current liabilities 186,700. The errors were: (i) K. Walsh, whose debt of €600 was written off as bad last year, paid €480 by cheque (80% of the debt) and promised the balance of €120, and no entry was made; (ii) a credit sale of €1,500 plus VAT at the sample rate of 10% to M. Costello was entered as €1,500 on the debit of M. Costello's account and €1,650 on the credit of the sales account; (iii) rent of €1,800 paid on 1/4/2025 for twelve months was all charged to the rent account; (iv) goods costing €300 taken by the owner for private use were not entered; (v) a cheque for €520 from J. Egan, a debtor, was debited in the bank account but not credited to him. Required: (a) journalise the corrections (20 marks); (b) show the suspense account (6 marks); (c) prepare the statement of corrected net profit (8 marks); (d) prepare the corrected balance sheet (16 marks).",
+      "model": "(a) Each entry has equal debits and credits: debits 480 + 120 + 150 + 150 + 450 + 300 + 520 = 2,170 and credits 600 + 150 + 150 + 450 + 300 + 520 = 2,170.\n| General journal | Dr | Cr |\n| (i) Bank a/c Dr | 480 | |\n| K. Walsh a/c Dr | 120 | |\n| To Bad debts recovered a/c | | 600 |\n| Being bad debt recovered: 80% received by cheque and balance due from K. Walsh | | |\n| (ii) M. Costello a/c Dr | 150 | |\n| Sales a/c Dr | 150 | |\n| To VAT a/c | | 150 |\n| To Suspense a/c | | 150 |\n| Being correction of credit sale of €1,500 plus VAT entered as €1,500 debit to the debtor and €1,650 credit to sales | | |\n| (iii) Rent prepaid a/c Dr | 450 | |\n| To Rent a/c | | 450 |\n| Being rent paid in advance for January to March 2026 not recorded | | |\n| (iv) Drawings a/c Dr | 300 | |\n| To Purchases a/c | | 300 |\n| Being goods taken by the owner for private use not entered | | |\n| (v) Suspense a/c Dr | 520 | |\n| To J. Egan a/c | | 520 |\n| Being cheque from J. Egan debited in bank but not credited in his account | | |\n(b) W1 opening difference: (ii) credit side 150 bigger and (v) debit with no credit 520 give debits bigger by 370, so a credit of 370 in suspense.\n| Dr | € | Cr | € |\n| J. Egan (v) | 520 | Difference per trial balance | 370 |\n| | | M. Costello and sales (ii) | 150 |\n| | --- | | --- |\n| | 520 | | 520 |\n| | === | | === |\n(c) The credits to revenue accounts are added and the debit is deducted. W8 net profit 28,000 + 1,350 − 150 = 29,200.\n| Statement of corrected net profit | € | € |\n| Net profit as originally calculated | | 28,000 |\n| Add: | | |\n| (i) Bad debts recovered | 600 | |\n| (iii) Rent (prepaid) | 450 | |\n| (iv) Purchases (goods taken by owner) | 300 | |\n| | --- | |\n| | | 1,350 |\n| Less: | | |\n| (ii) Sales (VAT credited to sales) | 150 | |\n| | --- | |\n| | | (150) |\n| | | --- |\n| **Corrected net profit** | | **29,200** |\n| | | === |\n(d) W2 debtors 14,000 + 120 (Walsh) + 150 (Costello, VAT) − 520 (Egan) = 13,750. W3 bank 3,000 + 480 = 3,480. W4 creditors 16,200 − 370 (suspense credit) = 15,830. W5 VAT 2,100 + 150 = 2,250. W6 rent prepaid 1,800 × 3/12 = 450. W7 drawings 6,300 + 300 = 6,600.\n| Corrected balance sheet | € | € | € |\n| Fixed assets | | | |\n| Premises | | 150,000 | |\n| Equipment | | 20,000 | |\n| | | --- | |\n| | | | 170,000 |\n| Current assets | | | |\n| Stock | 18,000 | | |\n| Debtors | 13,750 | | |\n| Bank | 3,480 | | |\n| Rent prepaid | 450 | | |\n| | --- | | |\n| | | 35,680 | |\n| Less current liabilities | | | |\n| Creditors | 15,830 | | |\n| VAT | 2,250 | | |\n| | --- | | |\n| | | 18,080 | |\n| | | --- | |\n| Net current assets | | | 17,600 |\n| Total assets less current liabilities | | | 187,600 |\n| | | | --- |\n| | | | 187,600 |\n| | | | === |\n| Financed by | | | |\n| Capital | | 165,000 | |\n| Net profit (corrected) | | 29,200 | |\n| | | --- | |\n| | | 194,200 | |\n| Less drawings | | (6,600) | |\n| | | --- | |\n| | | | 187,600 |\n| | | | === |"
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain which kinds of errors change the net profit and which change only the balance sheet. Give one example of each. State the effect on capital of goods taken by the owner that were not entered.",
+      "model": "Capital items (assets, liabilities and capital) go in the Balance Sheet, and revenue items (sales, purchases, returns, expenses, income and discounts) go in the Trading, Profit and Loss Account. Only errors whose correction debits or credits a revenue account change net profit. If the correction debits a revenue account, the amount is deducted, and if it credits one, it is added. For example, sales returns under-added are corrected by debiting sales returns, which reduces net profit. Corrections that involve only real or personal accounts change only the balance sheet. For example, a credit sale posted to the wrong debtor is an error of commission, which changes neither net profit nor the total of debtors. Goods taken by the owner and not entered are corrected by debiting drawings and crediting purchases. Net profit rises by the credit to purchases and drawings rise by the same amount, so the owner's capital shows no net change."
+    }
+  ]
+}

@@ -3924,7 +3924,7 @@ function renderTestReviewBody(item, response, result) {
       </div>`
     : `<div class="test-review-model">
         <span class="test-review-label">${item.groupId ? "Marking scheme answer" : "Model answer"}</span>
-        <div class="exam-answer-text">${item.groupId ? formatModelAnswer(item.model, item.subject) : formatAuthoredModel(item.model, { tables: item.subject === "accounting" })}</div>
+        <div class="exam-answer-text">${item.groupId ? formatModelAnswer(item.model, item.subject) : formatAuthoredModel(item.model, { tables: (item.subject || activeTest?.subjectId) === "accounting" })}</div>
         ${scheme}
       </div>`;
   return `

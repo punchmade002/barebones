@@ -1,0 +1,222 @@
+{
+  "loId": "acc21-s1",
+  "chapterId": "acc21",
+  "subsection": "1. Profit and cash; the reconciliation of operating profit",
+  "syllabusRef": "8.8",
+  "notes": [
+    {
+      "h": "Why cash flow statements matter",
+      "b": "A cash flow statement shows the cash that came into a business and went out of it during the year, grouped under standard headings. It is a statement of cash flows, not of profit, so it tells users something the Profit and Loss Account cannot.",
+      "points": [
+        "Companies are required to prepare one. Financial Reporting Standard 1 (FRS 1) requires it. A Financial Reporting Standard is a rule that must be applied to financial statements so they give a true and fair view and can be compared from year to year and between companies.",
+        "Purposes: it shows that profit does not always equal cash; it shows the cash inflows and outflows of the past year; it helps to predict future cash flows and to plan finances; it complies with legal requirements; it supports an application for a loan.",
+        "It also gives information to assess liquidity and solvency, which is why lenders and managers read it as well as the Profit and Loss Account.",
+        "Users can judge liquidity (the ability to pay short-term debts as they fall due), viability (whether the business can carry on) and financial adaptability (the ability to find cash to meet unexpected needs or take up opportunities).",
+        "Solvency is the ability of a company to pay all of its debts as they fall due, over the long term. A business is solvent if its total assets exceed its external (outside) liabilities, the amounts it owes to people outside the business.",
+        "The statement is built from figures in the Balance Sheet and the Profit and Loss Account, so those two statements are the sources you work from."
+      ],
+      "tip": "Higher Level part (b) questions ask you to outline the purposes of a cash flow statement, to explain the term solvency, or to say what a Financial Reporting Standard is. Be able to give each in your own words."
+    },
+    {
+      "h": "Cash, and why profit is not cash",
+      "b": "In a cash flow statement, cash has a narrow meaning, and it is not the same as profit. Profit counts what was earned and incurred in the year, but cash counts only money that actually moved.",
+      "points": [
+        "For the cash flow statement, cash means cash on hand plus deposits repayable on demand, less bank overdrafts. Cash equivalents are not required.",
+        "Profit is income earned less expenses incurred in the year (the accruals concept, which counts items when they are earned or incurred, not when cash moves). Cash is money actually received and paid.",
+        "Many items change profit without moving cash. Stock is bought but not yet sold, so cash is paid but there is no expense yet. Sales are made on credit, so profit is recorded but cash has not been received. Depreciation reduces profit, but no cash leaves.",
+        "Many cash movements do not change profit. Loan repayments and dividends reduce cash but are not expenses. Fixed assets bought reduce cash; only depreciation reaches the Profit and Loss Account. Tax paid can differ from the tax charged in that account.",
+        "A business can be profitable and still run short of cash, so that it cannot pay its bills, or make a loss and still have cash. This is why users need both statements.",
+        "The comparison table sets out what each measures, where it is shown, and how the two differ on depreciation, credit sales, the purchase of a fixed asset and the repayment of a loan."
+      ],
+      "table": "| | Profit | Cash |\n| What it measures | Income earned less expenses incurred in the year | Money actually received and paid in the year |\n| Where it is shown | Profit and Loss Account | Cash flow statement; bank balance in the Balance Sheet |\n| Depreciation | Reduces profit | No cash leaves |\n| Credit sales | Counted when the sale is made | Counted when the debtor pays |\n| Purchase of a fixed asset | Only the depreciation reduces profit | The full price is paid out |\n| Repayment of a loan | Not an expense | Cash leaves |",
+      "tip": "When asked why a profit does not bring a matching rise in cash, use the figures in the question: name the purchase of fixed assets, the dividends, the tax or the increase in stock, with its amount."
+    },
+    {
+      "h": "Items that do and do not involve the movement of cash",
+      "b": "Some items change the Profit and Loss Account without any cash moving. Each has to be spotted and then treated correctly in the reconciliation of operating profit, which is the step that turns profit into cash from trading.",
+      "points": [
+        "Items that do not involve cash: depreciation, profit or loss on the disposal of a fixed asset, provisions (for example the increase in the provision for bad debts), goodwill or a patent written off, revaluation of fixed assets, and transfers to reserves.",
+        "An expense that did not use cash is added back to operating profit, because it reduced profit but no cash left. Depreciation, loss on disposal, increase in provision for bad debts and amounts written off are added back.",
+        "A profit that did not bring in cash is deducted. A profit on disposal is deducted, because it increased profit but no cash came in from the gain itself.",
+        "The purchase of a fixed asset reduces cash but does not affect profit, because only its depreciation does. It is a cash outflow in the statement, not an adjustment in the reconciliation.",
+        "The cash received from selling an asset is a real cash inflow. It is not in the reconciliation, but is shown under capital expenditure and financial investment in the statement.",
+        "Transfers to reserves and revaluations involve no cash and are not in operating profit, so they do not appear in the statement at all."
+      ],
+      "table": "| Item | Does cash move? | Treatment in the reconciliation of operating profit |\n| Depreciation charge | No | Add back |\n| Loss on disposal of a fixed asset | No | Add back |\n| Profit on disposal of a fixed asset | No | Deduct |\n| Increase in provision for bad debts | No | Add back |\n| Patent or goodwill written off | No | Add back |\n| Transfer to reserves, revaluation of a fixed asset | No | Not in the statement (no cash and not in operating profit) |\n| Purchase of a fixed asset | Yes, outflow | Not in the reconciliation; shown in the statement |\n| Proceeds from sale of a fixed asset | Yes, inflow | Not in the reconciliation; shown in the statement |",
+      "tip": "Depreciation is added back because it reduced profit but not cash. It is not a source of cash, so never write that depreciation provides cash."
+    },
+    {
+      "h": "Finding the cost of machinery bought and sold",
+      "b": "To find the non-cash figures for the reconciliation you first need the movement on the fixed asset accounts. The machinery account shows the cost of machinery bought and sold during the year.",
+      "points": [
+        "Sample data: machinery at cost at the start of the year is €100,000. Machinery bought during the year by bank is €40,000. One machine that cost €20,000 was sold for €4,000 by bank, with €14,000 of depreciation provided on it.",
+        "The €40,000 bought is a cash outflow, so it goes in the statement and not in the reconciliation. Only the depreciation on it will reduce profit.",
+        "The machine sold is taken out of the account at its cost of €20,000, so €20,000 goes to the credit side as the cost of the machine sold, and the closing balance is €120,000.",
+        "The next two blocks use this data to find the depreciation charge and the loss on disposal."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 100,000 | Disposal (cost of machine sold) | 20,000 |\n| Bank (machine bought) | 40,000 | Balance c/d | 120,000 |\n| | --- | | --- |\n| | **140,000** | | **140,000** |\n| | === | | === |\n| Balance b/d | 120,000 | | |"
+    },
+    {
+      "h": "Finding the depreciation charge for the year",
+      "b": "The depreciation charge is not always given. You find it from the provision for depreciation account, which collects the depreciation provided on every asset.",
+      "points": [
+        "Depreciation charge for the year = closing provision for depreciation − opening provision + provision on assets sold.",
+        "Using the sample data, the provision was €38,000 at the start and €39,000 at the end, and €14,000 of it belonged to the machine sold. W1: depreciation charge = 39,000 − 38,000 + 14,000 = 15,000.",
+        "The provision on the machine sold is added back because that depreciation was removed from the account when the machine left. The €15,000 charge is the figure put in the account to balance it, and it goes to the Profit and Loss Account.",
+        "The €15,000 is a non-cash figure. It is added back in the reconciliation of operating profit."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Disposal (provision on machine sold) | 14,000 | Balance b/d | 38,000 |\n| Balance c/d | 39,000 | Profit and Loss (charge for the year) | 15,000 |\n| | --- | | --- |\n| | **53,000** | | **53,000** |\n| | === | | === |\n| | | Balance b/d | 39,000 |"
+    },
+    {
+      "h": "Finding the profit or loss on disposal",
+      "b": "The disposal account brings together the cost, the depreciation provided and the proceeds of the asset sold. What is left over is the profit or loss, which is a non-cash item.",
+      "points": [
+        "Profit or loss on disposal = proceeds − (cost − provision for depreciation on that asset). A loss means the proceeds are below net book value (cost less depreciation provided).",
+        "Using the sample data, the machine cost €20,000, had €14,000 of depreciation and sold for €4,000. W2: loss on disposal = 20,000 − 14,000 − 4,000 = 2,000.",
+        "The disposal account takes the cost on the debit side. The provision and the proceeds go on the credit side, and the balancing figure of €2,000 is the loss transferred to the Profit and Loss Account.",
+        "The €2,000 loss is added back in the reconciliation because it reduced profit but used no cash. The €4,000 proceeds are a real cash inflow shown under capital expenditure and financial investment."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Machinery (cost) | 20,000 | Provision for depreciation | 14,000 |\n| | | Bank (proceeds) | 4,000 |\n| | | Profit and Loss (loss on disposal) | 2,000 |\n| | --- | | --- |\n| | **20,000** | | **20,000** |\n| | === | | === |",
+      "tip": "A profit on disposal is deducted and a loss is added. The sale proceeds themselves are not in the reconciliation."
+    },
+    {
+      "h": "Sources of cash inflows and outflows",
+      "b": "Every cash flow is either an inflow (cash coming in) or an outflow (cash going out). Decide the direction first, because every later step depends on it.",
+      "points": [
+        "Inflows: profits (cash from operations), proceeds from the sale of fixed assets, issue of shares or introduction of capital, receipt of loans or debentures, and investment income received.",
+        "Outflows: losses, purchase of fixed assets, repayment of loans or debentures, interest paid, tax paid, dividends paid, and purchase of investments or government securities.",
+        "Decide first whether cash came in (an inflow, positive) or went out (an outflow, shown in brackets), then choose the heading.",
+        "Items that involve no cash, such as depreciation, provisions and revaluation, are not in the statement, because the statement lists only cash that moved."
+      ],
+      "tip": "Reason out the direction every time: did cash come in or go out? Do not learn which items appear, because a wrong direction gives the wrong sign, wrong subtotals and a wrong final change in cash."
+    },
+    {
+      "h": "The FRS 1 headings and what goes under each",
+      "b": "FRS 1 sorts every cash flow under a heading, so the statement reads in the same order each time. The Ordinary and Higher Level schemes print the same headings.",
+      "points": [
+        "The headings in order: operating activities; returns on investments and servicing of finance; taxation; capital expenditure and financial investment; equity dividends paid; management of liquid resources; financing.",
+        "Interest paid and investment income received go under returns on investments and servicing of finance.",
+        "Tax paid goes under taxation. Dividends paid to shareholders go under equity dividends paid.",
+        "The purchase and sale of fixed assets go under capital expenditure and financial investment. The teacher guidelines also use the name investing activities for this heading.",
+        "The purchase of government securities goes under management of liquid resources (liquid resources are investments that can quickly be turned into cash).",
+        "Shares issued (with the share premium) and debentures or loans issued or repaid go under financing."
+      ]
+    },
+    {
+      "h": "Classifying cash flows under their headings",
+      "b": "Each item is given its direction and its heading in one table. Use it as a pattern for any list of transactions.",
+      "points": [
+        "Cash from trading is an inflow if positive and sits under operating activities.",
+        "Interest paid on debentures is an outflow, and investment income received is an inflow. Both go under returns on investments and servicing of finance.",
+        "Both the purchase and the proceeds of a fixed asset sale go under capital expenditure and financial investment, but the purchase is an outflow and the sale an inflow.",
+        "Issuing shares or debentures is an inflow and repaying debentures is an outflow, and all three go under financing.",
+        "The depreciation charge moves no cash, so it is not in the statement. It is added back in the reconciliation."
+      ],
+      "table": "| Item | Inflow or outflow | FRS 1 heading |\n| Cash from trading (net cash from operations) | Inflow if positive | Operating activities |\n| Interest paid on debentures | Outflow | Returns on investments and servicing of finance |\n| Investment income received | Inflow | Returns on investments and servicing of finance |\n| Corporation tax paid | Outflow | Taxation |\n| Purchase of a fixed asset | Outflow | Capital expenditure and financial investment |\n| Proceeds from the sale of a fixed asset | Inflow | Capital expenditure and financial investment |\n| Dividends paid to ordinary shareholders | Outflow | Equity dividends paid |\n| Purchase of government securities | Outflow | Management of liquid resources |\n| Issue of ordinary shares (and share premium) | Inflow | Financing |\n| Issue of debentures | Inflow | Financing |\n| Repayment of debentures | Outflow | Financing |\n| Depreciation charge | No cash moves | Not in the statement (added back in the reconciliation) |"
+    },
+    {
+      "h": "How changes in working capital affect cash",
+      "b": "Stock, debtors and creditors move with trading, and their changes explain much of the gap between profit and cash. Here, working capital means these three items.",
+      "points": [
+        "An increase in stock reduces cash, because cash was spent on stock that has not been sold. A decrease in stock increases cash.",
+        "An increase in debtors reduces cash, because sales were recorded as profit but customers have not paid. A decrease in debtors increases cash, because customers paid what they owed from earlier.",
+        "An increase in creditors increases cash, because goods were received and expensed but cash has not yet gone out. A decrease in creditors reduces cash, because more was paid to suppliers than was bought on credit.",
+        "Find each movement by comparing the closing and opening Balance Sheet figures: closing − opening. Do not use the year's purchases or sales figure.",
+        "Memory check: assets up = cash down; liabilities up = cash up. Stock and debtors are assets, and creditors are a liability.",
+        "The bank balance and the bank overdraft are cash itself, so a change in them is not a working capital movement. It is the final answer of the whole statement."
+      ],
+      "table": "| | Start € | End € | Movement | Effect on cash |\n| Stock | 30,000 | 36,000 | Increase of 6,000 | Cash down 6,000 |\n| Debtors | 25,000 | 21,000 | Decrease of 4,000 | Cash up 4,000 |\n| Creditors | 18,000 | 23,000 | Increase of 5,000 | Cash up 5,000 |",
+      "tip": "A frequent slip is to reverse a sign. Test each line: assets up = cash down; liabilities up = cash up."
+    },
+    {
+      "h": "Layout and signs in the reconciliation of operating profit",
+      "b": "The reconciliation starts from operating profit and ends at the cash that trading actually produced. It shows why the two differ: the non-cash items and the working capital movements.",
+      "points": [
+        "Operating profit is the profit from trading before investment income, interest and tax, as given in the Profit and Loss Account extract. It is not net profit.",
+        "Layout, in one column and in this order: operating profit; add depreciation (and other non-cash expenses); add loss on disposal or deduct profit on disposal; then each working capital movement with its sign; then net cash inflow from operating activities.",
+        "Signs: increase in stock (bracketed, deduct); decrease in stock (add); increase in debtors (deduct); decrease in debtors (add); increase in creditors (add); decrease in creditors (deduct).",
+        "A bracket means a deduction and an unbracketed figure is added. The final figure is net cash inflow from operating activities, or an outflow if it is negative.",
+        "Patent written off, goodwill written off and an increase in the provision for bad debts are also added back. Show each as its own line, because every adjustment must be shown separately.",
+        "The notes to the cash flow statement are not required. The reconciliation figure is carried to the top of the statement, under operating activities.",
+        "Tax paid, interest paid and dividends paid are not in the reconciliation, because operating profit is before them. They have their own headings."
+      ],
+      "tip": "Decide the direction first, then write the figure, bracketed if it is an outflow."
+    },
+    {
+      "h": "Worked example: reconciliation with a loss on disposal",
+      "b": "Here the non-cash figures from the machinery workings and the working capital movements from the stock, debtors and creditors table are put together. Operating profit is €84,000, after charging depreciation and the loss on disposal.",
+      "points": [
+        "Start with operating profit of €84,000, then add depreciation of €15,000 and the loss on disposal of €2,000, because neither used cash.",
+        "Stock rose by 6,000, so deduct it (6,000). Debtors fell by 4,000, so add it. Creditors rose by 5,000, so add it.",
+        "Check: 84,000 + 15,000 + 2,000 = 101,000; − 6,000 = 95,000; + 4,000 = 99,000; + 5,000 = 104,000.",
+        "Cash from operations (104,000) is higher than operating profit (84,000) because depreciation and the loss did not use cash and creditors rose."
+      ],
+      "table": "| | € | € |\n| Operating profit | | 84,000 |\n| Add: Depreciation | | 15,000 |\n| Add: Loss on disposal of fixed asset | | 2,000 |\n| Increase in stock | | (6,000) |\n| Decrease in debtors | | 4,000 |\n| Increase in creditors | | 5,000 |\n| | | --- |\n| Net cash inflow from operating activities | | **104,000** |\n| | | === |"
+    },
+    {
+      "h": "Worked example: reconciliation with a profit on disposal and falling creditors",
+      "b": "This reconciliation has a profit on disposal and a fall in creditors, so more lines run the opposite way. Operating profit is €60,000, depreciation €12,000 and profit on disposal €1,500; stock decreased by €3,000, debtors increased by €7,000 and creditors decreased by €2,500.",
+      "points": [
+        "Add depreciation of 12,000, but deduct the profit on disposal of 1,500. It is a gain that is not cash, and the cash from the sale is shown under capital expenditure and financial investment.",
+        "Stock decreased, so add 3,000. Debtors increased, so deduct 7,000. Creditors decreased, so deduct 2,500.",
+        "Check: 60,000 + 12,000 = 72,000; − 1,500 = 70,500; + 3,000 = 73,500; − 7,000 = 66,500; − 2,500 = 64,000."
+      ],
+      "table": "| | € | € |\n| Operating profit | | 60,000 |\n| Add: Depreciation | | 12,000 |\n| Less: Profit on disposal of fixed asset | | (1,500) |\n| Decrease in stock | | 3,000 |\n| Increase in debtors | | (7,000) |\n| Decrease in creditors | | (2,500) |\n| | | --- |\n| Net cash inflow from operating activities | | **64,000** |\n| | | === |"
+    }
+  ],
+  "keyTerms": [
+    { "term": "Cash flow statement", "definition": "A statement of the cash that came into a business and went out of it during the year, grouped under FRS 1 headings." },
+    { "term": "Financial Reporting Standard", "definition": "A rule that must be applied to financial statements so they give a true and fair view and can be compared from year to year and between companies." },
+    { "term": "Cash (for the cash flow statement)", "definition": "Cash on hand plus deposits repayable on demand, less bank overdrafts." },
+    { "term": "Liquidity", "definition": "The ability of a business to pay its short-term debts as they fall due." },
+    { "term": "Solvency", "definition": "The ability of a company to pay all of its debts as they fall due; it is solvent if its total assets exceed its external liabilities." },
+    { "term": "Viability", "definition": "Whether a business can carry on." },
+    { "term": "Financial adaptability", "definition": "The ability of a business to find cash to meet unexpected needs or take up opportunities." },
+    { "term": "Operating profit", "definition": "The profit from trading before investment income, interest and tax, as given in the Profit and Loss Account extract." },
+    { "term": "Item not involving the movement of cash", "definition": "An item that changes the accounts but moves no cash, such as depreciation, profit or loss on disposal, provisions, goodwill or a patent written off, revaluation and transfers to reserves." },
+    { "term": "Reconciliation of operating profit", "definition": "A one-column statement that adjusts operating profit for non-cash items and working capital movements to give net cash inflow from operating activities." },
+    { "term": "Net cash inflow from operating activities", "definition": "The cash produced by trading, found by adjusting operating profit for non-cash items and changes in stock, debtors and creditors." },
+    { "term": "Working capital (in this chapter)", "definition": "Stock, debtors and creditors, the items that move with trading." }
+  ],
+  "factCards": [
+    { "term": "Depreciation charge for the year: formula", "definition": "Depreciation charge = closing provision for depreciation − opening provision + provision on assets sold." },
+    { "term": "Profit or loss on disposal: formula", "definition": "Profit or loss on disposal = proceeds − (cost − provision for depreciation on that asset); a loss means proceeds are below net book value." },
+    { "term": "How is depreciation treated in the reconciliation of operating profit?", "definition": "It is added back, because it reduced profit but no cash left; it is not a source of cash." },
+    { "term": "How is a loss on disposal treated in the reconciliation? And a profit?", "definition": "A loss is added back; a profit is deducted; the sale proceeds are not in the reconciliation." },
+    { "term": "Where do the sale proceeds of a fixed asset go in the cash flow statement?", "definition": "They are an inflow under capital expenditure and financial investment." },
+    { "term": "Effect of an increase in stock on cash", "definition": "Cash falls, because cash was spent on stock that has not been sold; deduct it in the reconciliation." },
+    { "term": "Effect of an increase in debtors on cash", "definition": "Cash falls, because sales were recorded as profit but customers have not paid; deduct it in the reconciliation." },
+    { "term": "Effect of an increase in creditors on cash", "definition": "Cash rises, because goods were received but cash has not yet gone out; add it in the reconciliation." },
+    { "term": "Memory check for working capital signs", "definition": "Assets up = cash down; liabilities up = cash up." },
+    { "term": "How to find each working capital movement", "definition": "Closing Balance Sheet figure minus opening Balance Sheet figure, never the year's purchases or sales." },
+    { "term": "The reconciliation of operating profit: order of lines", "definition": "Operating profit; add depreciation and other non-cash expenses; add loss or deduct profit on disposal; each working capital movement with its sign; net cash inflow from operating activities." },
+    { "term": "Which heading holds interest paid and investment income received?", "definition": "Returns on investments and servicing of finance." },
+    { "term": "Which heading holds tax paid? Dividends paid?", "definition": "Tax paid goes under taxation; dividends paid to shareholders go under equity dividends paid." },
+    { "term": "Which heading holds shares and debentures issued or repaid?", "definition": "Financing, with the share premium included with shares issued." },
+    { "term": "Which heading holds the purchase of government securities?", "definition": "Management of liquid resources, as an outflow." },
+    { "term": "Reasons why profit may rise without a similar rise in cash", "definition": "Stock bought but not yet sold; credit sales not yet paid; depreciation reduces profit but no cash leaves; loan repayments and dividends reduce cash but are not expenses; tax paid can differ from the tax charged; fixed assets bought reduce cash but only the depreciation reaches profit." },
+    { "term": "Purposes of a cash flow statement", "definition": "It shows profit does not always equal cash; shows the past year's inflows and outflows; helps predict future cash flows and plan finances; helps assess liquidity and solvency; complies with legal requirements; supports a loan application." }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Classify each of these under its FRS 1 heading and say whether it is an inflow or an outflow of cash, or involves no cash: (a) purchase of a delivery van; (b) proceeds from the sale of old machinery; (c) issue of ordinary shares; (d) repayment of debentures; (e) interest paid on debentures; (f) corporation tax paid; (g) dividends paid to ordinary shareholders; (h) the depreciation charge for the year.",
+      "model": "| Item | Inflow or outflow | FRS 1 heading |\n| (a) Purchase of a delivery van | Outflow | Capital expenditure and financial investment |\n| (b) Proceeds from the sale of old machinery | Inflow | Capital expenditure and financial investment |\n| (c) Issue of ordinary shares | Inflow | Financing |\n| (d) Repayment of debentures | Outflow | Financing |\n| (e) Interest paid on debentures | Outflow | Returns on investments and servicing of finance |\n| (f) Corporation tax paid | Outflow | Taxation |\n| (g) Dividends paid to ordinary shareholders | Outflow | Equity dividends paid |\n| (h) Depreciation charge | No cash moves | Not in the statement (added back in the reconciliation) |"
+    },
+    {
+      "marks": 12,
+      "prompt": "Sample data: operating profit €72,000; depreciation €9,000; profit on disposal of fixed assets €800; stock at the start €18,000, at the end €22,000; debtors at the start €14,000, at the end €11,000; creditors at the start €20,000, at the end €16,000. Prepare the reconciliation of operating profit to net cash inflow from operating activities.",
+      "model": "W1: stock increase 22,000 − 18,000 = 4,000. W2: debtors decrease 14,000 − 11,000 = 3,000. W3: creditors decrease 20,000 − 16,000 = 4,000.\n| | € | € |\n| Operating profit | | 72,000 |\n| Add: Depreciation | | 9,000 |\n| Less: Profit on disposal of fixed assets | | (800) |\n| Increase in stock | | (4,000) |\n| Decrease in debtors | | 3,000 |\n| Decrease in creditors | | (4,000) |\n| | | --- |\n| Net cash inflow from operating activities | | **75,200** |\n| | | === |"
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: provision for depreciation on machinery €20,000 at the start of the year and €26,000 at the end. A machine that cost €10,000, on which €6,000 depreciation had been provided, was sold during the year for €3,000. (a) Calculate the depreciation charge for the year and write up the provision for depreciation account. (b) Write up the disposal account and state the profit or loss on disposal. (c) Say how each of the two figures is treated in the reconciliation of operating profit.",
+      "model": "W1: charge = 26,000 − 20,000 + 6,000 = 12,000. W2: loss = 10,000 − 6,000 − 3,000 = 1,000.\nProvision for depreciation account:\n| Dr | € | Cr | € |\n| Disposal (provision on machine sold) | 6,000 | Balance b/d | 20,000 |\n| Balance c/d | 26,000 | Profit and Loss (charge for the year) | 12,000 |\n| | --- | | --- |\n| | **32,000** | | **32,000** |\n| | === | | === |\n| | | Balance b/d | 26,000 |\nDisposal account:\n| Dr | € | Cr | € |\n| Machinery (cost) | 10,000 | Provision for depreciation | 6,000 |\n| | | Bank (proceeds) | 3,000 |\n| | | Profit and Loss (loss on disposal) | 1,000 |\n| | --- | | --- |\n| | **10,000** | | **10,000** |\n| | === | | === |\n(c) The depreciation charge of €12,000 and the loss of €1,000 are both added to operating profit because neither used cash. The proceeds of €3,000 are an inflow under capital expenditure and financial investment."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: a company's operating profit rose to €95,000, yet its bank balance fell from €20,000 to €6,000. During the year the company bought machinery for €70,000, repaid a loan of €25,000, paid dividends of €30,000 and increased its stock by €15,000. (a) Explain why earning a profit does not always bring a matching rise in cash. (b) Use the figures to explain why the bank balance fell.",
+      "model": "(a) Profit is income earned less expenses incurred, while cash is money actually received and paid. Many items change profit without moving cash, such as depreciation, credit sales not yet paid and stock bought but not yet sold. Many cash movements do not change profit, such as loan repayments, dividends and the purchase of fixed assets. A business can therefore be profitable and still run short of cash. (b) The machinery purchase of €70,000 reduced cash but only the depreciation reaches profit; the loan repayment of €25,000 reduced cash and is not an expense; the dividends of €30,000 reduced cash but are paid out of profit already earned; the increase in stock of €15,000 used cash before the goods were sold."
+    }
+  ]
+}

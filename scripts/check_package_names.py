@@ -31,7 +31,7 @@ def main(subject: str, only: list[str]) -> None:
         own = package.read_text().lower()
         data = json.loads(path.read_text())
         text = " ".join(
-            [block.get("b", "") + " " + " ".join(block.get("points", [])) for block in data["notes"]]
+            [block.get("b", "") + " " + " ".join(block.get("points", [])) + " " + block.get("table", "") for block in data["notes"]]
             + [q["model"] for q in data.get("questions", [])]
         )
         found = {re.sub(r"^(The|A|An) ", "", w) for w in NAME.findall(text)} | set(NUMBER.findall(text))

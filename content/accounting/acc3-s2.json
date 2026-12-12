@@ -1,0 +1,199 @@
+{
+  "loId": "acc3-s2",
+  "chapterId": "acc3",
+  "subsection": "2. Capital and revenue; VAT, PAYE and PRSI",
+  "syllabusRef": "8.3.1, 8.11",
+  "notes": [
+    {
+      "h": "Capital and revenue expenditure",
+      "b": "Not all spending is treated the same way in the accounts. Spending on assets that last goes to the Balance Sheet, and spending that is used up this year is charged against this year's profit.",
+      "points": [
+        "Capital expenditure is spending on buying, improving or setting up a fixed asset (an item kept to use in the business for more than one year). It appears in the Balance Sheet as an asset. Examples: land or buildings, a delivery van, machinery, equipment.",
+        "Revenue expenditure is spending on the day-to-day running of the business, whose benefit is used up in the year. It is charged to the Profit and Loss Account (or the Trading Account). Examples: purchases of goods for resale, wages, rent, repairs, light and heat, insurance.",
+        "The test: will the benefit last for more than one year (capital) or be used up this year (revenue)? Does it create or improve a fixed asset (capital) or keep it working (revenue)?",
+        "The test is the benefit over time, not the size of the cost. Purchases of goods for resale are revenue expenditure even if the cost is large.",
+        "Recording rule: a capital item is debited to the asset account and shown in the Balance Sheet. A revenue item is debited to an expense account and shown in the Profit and Loss Account.",
+        "Capital expenditure is spending on assets. Don't mix it up with the owner's capital, which is the money the owner has put into the business."
+      ],
+      "tip": "If asked to distinguish capital from revenue expenditure, give both definitions and a point of contrast, such as the benefit lasting more than a year against being used up within the year, and one example of each. A definition of each alone is not a comparison."
+    },
+    {
+      "h": "Costs of bringing an asset into use, and capital and revenue receipts",
+      "b": "The cost of an asset is more than its purchase price, and receipts are classified in the same way as spending. Both points are tested by the same capital or revenue question.",
+      "points": [
+        "Costs needed to bring an asset into use are capital: the delivery cost of a machine and its installation are added to the cost of the machine. Repairs and maintenance to keep it working are revenue.",
+        "Example (sample data): a machine costs 9,000; delivery 600; installation 400; a repair after use 300. Capital: 9,000 + 600 + 400 = 10,000, added to the Machinery account. Revenue: 300, charged to Repairs.",
+        "Capital receipts are money received from the owner (capital introduced), from loans, or from selling a fixed asset.",
+        "Revenue receipts are income from running the business, such as sales, discount received, rent received and commission received.",
+        "Delivery and installation of an asset are capital, but repairs to the same asset are revenue, even though both concern the same machine."
+      ],
+      "tip": "Items kept for use in the business, such as a car lift or a delivery van, are fixed assets, not purchases. Debit the asset account, not Purchases."
+    },
+    {
+      "h": "The effect of capital and revenue errors on profit and the Balance Sheet",
+      "b": "If an item goes into the wrong category, the profit and the Balance Sheet are both wrong. The way to work out the direction is to ask what happens to expenses.",
+      "points": [
+        "Capital expenditure wrongly treated as revenue (charged as an expense): expenses are overstated, so net profit is understated. The asset is left out, so fixed assets, total assets and capital are understated by the same amount.",
+        "Revenue expenditure wrongly treated as capital (added to an asset): expenses are understated, so net profit is overstated. Fixed assets are overstated, so total assets and capital are overstated by the same amount.",
+        "The same logic applies to receipts: sale proceeds of a fixed asset treated as sales overstate profit.",
+        "In the example (sample data, depreciation ignored so the difference equals the amount of the error), opening capital is 50,000 with no liabilities, and the correct figures are net profit 40,000, total assets 90,000 and capital 90,000.",
+        "Case A: a van bought for 6,000 is wrongly charged to expenses. Profit is 40,000 − 6,000 = 34,000, assets are 90,000 − 6,000 = 84,000 (the van is missing), and capital is 84,000, so the Balance Sheet still balances.",
+        "Case B: repairs of 2,000 are wrongly added to the cost of equipment. Profit is 40,000 + 2,000 = 42,000 and assets are 90,000 + 2,000 = 92,000.",
+        "A mistake in one year also changes the next year's opening capital, so the Balance Sheet carries the error forward."
+      ],
+      "table": "| | Correct € | Case A: van expensed € | Case B: repairs capitalised € |\n| Net profit | 40,000 | 34,000 | 42,000 |\n| Total assets | 90,000 | 84,000 | 92,000 |\n| Capital (50,000 + net profit) | 90,000 | 84,000 | 92,000 |",
+      "tip": "Treating a capital item as revenue understates profit, and treating a revenue item as capital overstates it. Learn it by asking what happens to expenses."
+    },
+    {
+      "h": "Value-added tax (VAT)",
+      "b": "VAT is a tax collected by businesses for the State. The business only passes it on, so it is never part of the business's own income or expenses.",
+      "points": [
+        "VAT is a tax on the final consumer. It is added to the price at each stage. Each VAT-registered business collects VAT from its customers and pays it over to the Revenue Commissioners after deducting the VAT it has itself paid on its purchases.",
+        "The business is a collector, so VAT is not its expense or its income. This is why the Sales account is net of VAT.",
+        "Output VAT is VAT charged on sales. Input VAT is VAT paid on purchases of goods and services, including fixed assets bought for the business.",
+        "The VAT due to Revenue for the period = output VAT − input VAT. If output is greater, the business owes the difference. If input is greater, Revenue owes the business a refund.",
+        "VAT on the purchase of a fixed asset is input VAT. The asset is recorded at its cost excluding VAT, and the VAT is debited to the VAT account.",
+        "The rate in a question is given in the question. In examples here the rate is 20%, a sample rate and not a current rate."
+      ],
+      "tip": "VAT is never an expense or income in the Profit and Loss Account. It is a liability only when output VAT exceeds input VAT, and a refundable balance is an asset."
+    },
+    {
+      "h": "VAT in the day books and ledger",
+      "b": "The day books carry a VAT column, and the totals are posted to the VAT account. Sales and Purchases accounts show only the net figure, while personal accounts show the gross figure.",
+      "points": [
+        "The total of VAT in the sales day book is credited to the VAT account (output VAT). The total of VAT in the purchases day book is debited to the VAT account (input VAT).",
+        "The sales returns and purchases returns day books carry VAT too. VAT on sales returns is debited to the VAT account, because it reduces output VAT. VAT on purchases returns is credited, because it reduces input VAT.",
+        "Sales and Purchases accounts show only the net (VAT-exclusive) figure.",
+        "The customer's or supplier's account shows the gross (VAT-inclusive) figure, because that is the amount owed or due.",
+        "In accounting terms, the basic rules (SSAP 5) are that VAT is excluded from income and expense, it is accounted for as a debtor or creditor with Revenue, and the sales and purchases figures exclude it."
+      ],
+      "tip": "On a credit sale, give the gross figure to the debtor and split out the VAT. Sales returns reduce output VAT (debit the VAT account) and purchases returns reduce input VAT (credit it)."
+    },
+    {
+      "h": "The VAT account: an amount due to Revenue",
+      "b": "The VAT account collects all the VAT from the day books for a period. The balance tells you whether the business owes Revenue or is owed a refund.",
+      "points": [
+        "Debits are input VAT (purchases) and VAT on sales returns. Credits are output VAT (sales) and VAT on purchases returns.",
+        "The balance c/d is the amount due to Revenue (shown as a credit balance b/d) or refundable from Revenue (a debit balance b/d).",
+        "Example (sample data, 20% sample rate) for the quarter: VAT in the sales day book 5,400 (output); in the purchases day book 3,100 (input); on sales returns 200; on purchases returns 100.",
+        "Credits are 5,400 + 100 = 5,500 and debits are 3,100 + 200 = 3,300, so the balance is 5,500 − 3,300 = 2,200.",
+        "That 2,200 is owed to Revenue, so it is a credit balance b/d on 1 July."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Purchases day book (input VAT) | 3,100 | Sales day book (output VAT) | 5,400 |\n| Sales returns day book | 200 | Purchases returns day book | 100 |\n| Balance c/d | 2,200 | | |\n| | --- | | --- |\n| | **5,500** | | **5,500** |\n| | === | | === |\n| | | 1 Jul Balance b/d (due to Revenue) | 2,200 |"
+    },
+    {
+      "h": "The VAT account: a refund, and VAT in the Balance Sheet",
+      "b": "When a business has paid more VAT on its purchases than it has collected on its sales, Revenue owes it the difference. The Balance Sheet shows the balance either way.",
+      "points": [
+        "Example (sample data): output VAT 1,800; input VAT 2,500; no returns. Input 2,500 − output 1,800 = 700 refundable.",
+        "The refund is a debit balance b/d, so it is a current asset in the Balance Sheet.",
+        "VAT due to Revenue is a current liability (a creditor).",
+        "A VAT balance due is a credit balance b/d. A refund is a debit balance b/d."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Purchases day book (input VAT) | 2,500 | Sales day book (output VAT) | 1,800 |\n| | | Balance c/d | 700 |\n| | --- | | --- |\n| | **2,500** | | **2,500** |\n| | === | | === |\n| 1 Jul Balance b/d (refund due) | 700 | | |",
+      "tip": "Don't treat VAT as a liability every time. A balance owed to Revenue is a current liability, and a balance refundable is a current asset."
+    },
+    {
+      "h": "PAYE and PRSI",
+      "b": "When an employer pays wages, the law requires some of the pay to be held back and sent to Revenue. These statutory deductions are not the employer's money and not the employer's expense.",
+      "points": [
+        "PAYE (Pay As You Earn) is income tax that an employer deducts from an employee's pay and pays over to Revenue.",
+        "PRSI (Pay Related Social Insurance) is a social insurance contribution deducted from the employee's pay and paid to Revenue. These are statutory deductions, because the law requires them.",
+        "Net pay (the amount actually paid to the employee) = gross pay − PAYE − employee's PRSI. Gross pay is not net pay.",
+        "Papers also include USC (universal social charge) in the same account as PAYE, PRSI and USC. Treat it like PAYE.",
+        "The employer pays PRSI as well (employer's PRSI). It is an extra cost of employing people, so it is an expense of the employer, added to wages in the Profit and Loss Account.",
+        "The deductions are not the employer's money. The business holds them until it pays Revenue, so the amount unpaid at the year end is a creditor (a current liability) in the Balance Sheet, not an expense."
+      ],
+      "tip": "The PAYE and PRSI deducted from employees are not an expense of the employer, but the employer's PRSI is. Keep gross pay and net pay apart."
+    },
+    {
+      "h": "The wages account and the PAYE and PRSI account",
+      "b": "Two linked accounts show the money flows: the wages account splits the cost, and the PAYE and PRSI account collects what is owed to Revenue.",
+      "points": [
+        "Wages account: the debit side shows net pay paid (bank), the deductions (transferred to the PAYE and PRSI account) and employer's PRSI. The total wages cost (gross pay plus employer's PRSI) is transferred to the Profit and Loss Account on the credit side.",
+        "Example (sample data): gross pay for the month 10,000; PAYE 2,000; employee's PRSI 400. Net pay 10,000 − 2,000 − 400 = 7,600, paid by bank. Employer's PRSI 1,100 (sample amount).",
+        "Debits are 7,600 + 2,400 + 1,100 = 11,100, which is gross pay 10,000 plus employer's PRSI 1,100, and this is the wages cost credited to the Profit and Loss Account."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Bank (net pay) | 7,600 | Profit and loss account (wages cost) | 11,100 |\n| PAYE and PRSI account (deductions) | 2,400 | | |\n| PAYE and PRSI account (employer's PRSI) | 1,100 | | |\n| | --- | | --- |\n| | **11,100** | | **11,100** |\n| | === | | === |"
+    },
+    {
+      "h": "The PAYE and PRSI account and the creditors in the Balance Sheet",
+      "b": "The PAYE and PRSI account shows what is owed to Revenue. Whatever is left unpaid at the year end appears with the other creditors in the Balance Sheet.",
+      "points": [
+        "Credits are the deductions and the employer's PRSI from the wages account. Debits are payments to Revenue (bank) and the balance c/d. The credit balance b/d is the amount owed to Revenue.",
+        "Example (sample data): nothing has been paid to Revenue at the month end, so the balance owed is 2,400 + 1,100 = 3,500.",
+        "If part is paid to Revenue by bank, debit the PAYE and PRSI account and credit the bank. The balance owed falls by that amount.",
+        "The creditors section of the Balance Sheet shows trade creditors, VAT, and PAYE and PRSI as separate lines under current liabilities, added to one total.",
+        "In the extract (sample data): trade creditors 8,000; VAT due 2,200; PAYE and PRSI due 3,500; total 13,700."
+      ],
+      "table": "| Current liabilities (extract) | € | € |\n| Trade creditors | 8,000 | |\n| VAT | 2,200 | |\n| PAYE and PRSI | 3,500 | |\n| | --- | |\n| | | **13,700** |\n| | | === |",
+      "tip": "A balance in the PAYE and PRSI account at the year end is a current liability. It is not an expense."
+    },
+    {
+      "h": "The PAYE and PRSI account, nothing paid (layout)",
+      "b": "This is the account for the month in the example, when nothing has been paid to Revenue yet.",
+      "points": [
+        "The deductions of 2,400 and the employer's PRSI of 1,100 are credited from the wages account.",
+        "The balance c/d is 3,500, and it is brought down on 1 April as a credit balance owed to Revenue."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Balance c/d | 3,500 | Wages account (deductions) | 2,400 |\n| | | Wages account (employer's PRSI) | 1,100 |\n| | --- | | --- |\n| | **3,500** | | **3,500** |\n| | === | | === |\n| | | 1 Apr Balance b/d (owed to Revenue) | 3,500 |"
+    }
+  ],
+  "keyTerms": [
+    { "term": "Capital expenditure", "definition": "Spending on buying, improving or setting up a fixed asset, which is shown in the Balance Sheet as an asset." },
+    { "term": "Revenue expenditure", "definition": "Spending on the day-to-day running of the business whose benefit is used up in the year, charged to the Profit and Loss Account." },
+    { "term": "Fixed asset", "definition": "An item kept to use in the business for more than one year, such as land, buildings, a delivery van or machinery." },
+    { "term": "Capital receipts", "definition": "Money received from the owner (capital introduced), from loans, or from selling a fixed asset." },
+    { "term": "Revenue receipts", "definition": "Income from running the business, such as sales, discount received, rent received and commission received." },
+    { "term": "VAT (value-added tax)", "definition": "A tax on the final consumer, collected by each VAT-registered business and paid to Revenue after deducting the VAT it paid on purchases; it is not the business's expense or income." },
+    { "term": "Output VAT", "definition": "VAT charged on sales." },
+    { "term": "Input VAT", "definition": "VAT paid on purchases of goods and services, including fixed assets bought for the business." },
+    { "term": "PAYE", "definition": "Pay As You Earn: income tax that an employer deducts from an employee's pay and pays over to Revenue." },
+    { "term": "PRSI", "definition": "Pay Related Social Insurance: a social insurance contribution deducted from the employee's pay and paid to Revenue; the employer pays PRSI as well." },
+    { "term": "Statutory deductions", "definition": "Amounts the law requires an employer to deduct from pay, such as PAYE and PRSI." },
+    { "term": "Net pay", "definition": "The amount actually paid to the employee: gross pay less PAYE and the employee's PRSI." },
+    { "term": "Employer's PRSI", "definition": "An extra cost of employing people, so an expense of the employer, added to wages in the Profit and Loss Account." }
+  ],
+  "factCards": [
+    { "term": "Capital or revenue: the test", "definition": "Will the benefit last for more than one year (capital) or be used up this year (revenue)? Does it create or improve a fixed asset (capital) or keep it working (revenue)?" },
+    { "term": "Where a capital item and a revenue item are debited", "definition": "A capital item is debited to the asset account (Balance Sheet); a revenue item is debited to an expense account (Profit and Loss Account)." },
+    { "term": "Cost of a machine: what is added to it", "definition": "Delivery and installation are added to the cost of the machine (capital); repairs and maintenance are revenue." },
+    { "term": "Effect on profit of a capital item charged as an expense", "definition": "Expenses are overstated, so net profit is understated; fixed assets, total assets and capital are understated by the same amount." },
+    { "term": "Effect on profit of a revenue item added to an asset", "definition": "Expenses are understated, so net profit is overstated; fixed assets, total assets and capital are overstated by the same amount." },
+    { "term": "VAT due to Revenue: formula", "definition": "VAT due = output VAT − input VAT. If input is greater, Revenue owes the business a refund." },
+    { "term": "VAT day-book posting: which side", "definition": "Sales day book VAT: credit the VAT account. Purchases day book VAT: debit it. Sales returns VAT: debit it. Purchases returns VAT: credit it." },
+    { "term": "VAT in the Balance Sheet", "definition": "VAT due to Revenue is a current liability (a creditor); VAT refundable is a current asset." },
+    { "term": "VAT on a fixed asset", "definition": "It is input VAT: the asset is recorded at cost excluding VAT and the VAT is debited to the VAT account." },
+    { "term": "Net pay: formula", "definition": "Net pay = gross pay − PAYE − employee's PRSI." },
+    { "term": "Total wages cost in the Profit and Loss Account", "definition": "Wages cost = gross pay + employer's PRSI." },
+    { "term": "PAYE and PRSI account: which side and meaning", "definition": "Credits are the deductions and employer's PRSI; debits are payments to Revenue; a credit balance b/d is the amount owed to Revenue, a current liability." },
+    { "term": "Creditors in the Balance Sheet: lines under current liabilities", "definition": "Trade creditors, VAT, and PAYE and PRSI, shown as separate lines and added to one total." }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "For the quarter, a business made net sales on credit of 12,000 and net purchases on credit of 7,500. Customers returned goods with a net value of 500, and goods with a net value of 250 were returned to suppliers. VAT is 20% (a sample rate). (a) Calculate the VAT on each and prepare the VAT account at 30 June. (b) State how the balance is shown in the Balance Sheet.",
+      "model": "(a)\n| Dr | € | Cr | € |\n| Purchases day book (input VAT) | 1,500 | Sales day book (output VAT) | 2,400 |\n| Sales returns day book | 100 | Purchases returns day book | 50 |\n| Balance c/d | 850 | | |\n| | --- | | --- |\n| | **2,450** | | **2,450** |\n| | === | | === |\n| | | 1 Jul Balance b/d (due to Revenue) | 850 |\nW1: output VAT on sales = 12,000 × 20% = 2,400.\nW2: input VAT on purchases = 7,500 × 20% = 1,500.\nW3: VAT on sales returns = 500 × 20% = 100; VAT on purchases returns = 250 × 20% = 50.\nW4: credits 2,400 + 50 = 2,450; debits 1,500 + 100 = 1,600; balance 2,450 − 1,600 = 850 due to Revenue.\n(b) A current liability (creditor) of 850."
+    },
+    {
+      "marks": 16,
+      "prompt": "Gross wages for the month are 6,000. PAYE deducted is 1,200 and the employee's PRSI is 240. The employer's PRSI is 660 (sample amount). 1,500 was paid to Revenue by bank before the month end. (a) Calculate net pay. (b) Prepare the wages account and the PAYE and PRSI account. (c) Show the amount owed to Revenue as it appears in the Balance Sheet.",
+      "model": "(a) Net pay 4,560.\n(b)\n| Dr | € | Cr | € |\n| Bank (net pay) | 4,560 | Profit and loss account (wages cost) | 6,660 |\n| PAYE and PRSI account (deductions) | 1,440 | | |\n| PAYE and PRSI account (employer's PRSI) | 660 | | |\n| | --- | | --- |\n| | **6,660** | | **6,660** |\n| | === | | === |\n| Dr | € | Cr | € |\n| Bank (paid to Revenue) | 1,500 | Wages account (deductions) | 1,440 |\n| Balance c/d | 600 | Wages account (employer's PRSI) | 660 |\n| | --- | | --- |\n| | **2,100** | | **2,100** |\n| | === | | === |\n| | | 1 Jul Balance b/d (owed to Revenue) | 600 |\nW1: deductions 1,200 + 240 = 1,440.\nW2: net pay 6,000 − 1,440 = 4,560.\nW3: wages cost to Profit and Loss = gross pay 6,000 + employer's PRSI 660 = 6,660.\nW4: balance owed = 1,440 + 660 − 1,500 = 600.\n(c) PAYE and PRSI 600 under current liabilities."
+    },
+    {
+      "marks": 10,
+      "prompt": "A business buys a machine for 9,000, pays 600 for delivery and 400 for installation, and pays 300 to repair another machine. The whole 10,300 was charged to expenses, so net profit was stated at 18,000. (a) Classify each item as capital or revenue. (b) Correct the net profit (ignore depreciation). (c) State the effect on the Balance Sheet.",
+      "model": "(a) The machine 9,000, delivery 600 and installation 400 are capital (total 10,000); the repair 300 is revenue.\n(b)\n| | € | € |\n| Net profit as stated | 18,000 | |\n| Add back machine cost wrongly expensed | 10,000 | |\n| | --- | |\n| Corrected net profit | | 28,000 |\n| | | === |\n(c) Fixed assets (machinery) were understated by 10,000, so total assets and capital were understated by 10,000.\nW1: capital cost = 9,000 + 600 + 400 = 10,000.\nW2: corrected profit = 18,000 + 10,000 = 28,000."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between capital expenditure and revenue expenditure, with one example of each.",
+      "model": "Capital expenditure is spending on buying, improving or setting up a fixed asset, whose benefit lasts for more than one year; it is shown in the Balance Sheet as an asset. An example is the purchase of a delivery van. Revenue expenditure is spending on the day-to-day running of the business, whose benefit is used up in the year; it is charged to the Profit and Loss Account. An example is wages. The difference is that capital spending creates or improves an asset that lasts more than a year, while revenue spending is used up within the year."
+    },
+    {
+      "marks": 4,
+      "prompt": "Explain why VAT is not an expense of a business.",
+      "model": "VAT is a tax on the final consumer. A VAT-registered business collects VAT from its customers on its behalf of Revenue (output VAT) and pays over to Revenue the difference between the VAT it has collected and the VAT it has paid on its purchases (input VAT). The business is only a collector, so VAT is neither its expense nor its income, and the Sales and Purchases figures exclude it."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+## acc13-s1
+- A4 (line 36): "the net assets are greater than 50% of the issued (called-up) share capital" → "called-up share capital" only. Line 40 (Q1, condition 5) says "the net assets are more than 50% of the called-up capital", and line 64 says "more than 50% of called-up capital" is the fifth condition. Issued and called-up are different amounts, so the bracket equates two things the sources keep apart.
+- Section 4, line 109 (2014): "Three accounting obligations of a large public company under the Companies Acts (2014 HL, part (b) of the cash flow question)" → conflicts with line 101 ("Always a theory part (b) after the published accounts layout; no standalone question") and with s2 line 312 ("Profit and loss account only: 2011 Q3, 2014 Q3 ..."). The package treats 2014 Q3 as the published accounts question, and line 102 cites 2014 HL Q3(b)(i) for the same question. Correction: label it the published accounts question, Q3(b), unless the 2014 paper shows otherwise (paper not provided to this check, so verify before keeping the cash-flow label).
+
+## acc13-s2
+- OK
+  - Checked: all [HL] marks against the job input (whole chapter HL); I1–I5, P1–P10, B1–B6, N1–N9, C1–C7 all tagged.
+  - Checked: Worked example 1 (internal and published P&L, 331,000 both; expenses 533,000; cost of sales 1,155,000; distribution 202,800; administrative 311,200; operating profit 309,000; retained 241,000; balance 297,000). Recomputed with python3.
+  - Checked: Worked example 2 (balance sheet 1,406,000 + 25,000 = 1,431,000 = 150,000 + 1,281,000; revaluation reserve 284,000 = 200,000 + 84,000; creditors 253,000; debtors 126,000).
+  - Checked: the trial balance debit and credit totals (both 3,312,000), Note 2 (74,000 depreciation), Note 3 (6 and 4 cent per share), Note 4 (cost 1,400,000; accumulated depreciation 234,000 before transfer; NBV 1,250,000 agreeing with the balance sheet), Note 5 (100,000).
+  - Checked: commentary tables (Harrow Hill percentages 22.5%, 41.0%/41.1%, 15.0%/15.8%, 1.4 : 1 / 1.1 : 1; practice Q4 20%, 8.0%/7.0%, 70.3%, 5.8%) and practice models Q1 (PBT 215,000, distribution 132,500, administrative 221,500, dividends 5 and 3.75 cent) and Q2 (tangible totals 790,000 and 880,000 − 90,000).
+  - Checked against the 2018 scheme (Capital plc, 2017): Format 1 P&L and balance sheet heading order; "Dividends paid"; "Profit and loss balance"; amortisation in cost of sales; other operating income from expenses; operating profit note items; dividend note cent per share; tangible fixed assets note layout; capital commitments note; the auditor's four safeguards in s1 A5.
+  - Checked against the 2016 scheme (Atkinson plc, 2015): accounting policy note wording; operating profit note; tangible fixed assets note; contingent liability note ("provided" and "probably be liable"); revaluation reserve (surplus plus accumulated depreciation transferred); investment income due and interest due in debtors and creditors; "why regulation matters" list (s1 L6); EU directives (s1 section 4).
+  - Not checked (no source provided): the 2011, 2014, 2020, 2021, 2023, 2024 and 2026 schemes cited for specific wording; the Chief Examiner's Report paragraphs cited in section 3 were checked against the job input only.
+
+## Checks not repeated here
+- acc13-s1: the rule that "every block heading ends (Higher Level only)" is not followed by the block headings; this is layout, not a fact, so it is not reported.

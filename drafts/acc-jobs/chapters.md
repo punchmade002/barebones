@@ -1,0 +1,76 @@
+# Accounting chapters and subsections (chapterId, loId, title)
+
+- acc1 The Conceptual Framework of Accounting
+  - acc1-s1 Purpose, users and qualities of accounting information
+  - acc1-s2 Concepts, conventions, bases and policies
+- acc2 The Regulatory Framework of Accounting (HL)
+  - acc2-s1 Regulation, the true and fair view and the auditor
+- acc3 Accounting Records and Double Entry
+  - acc3-s1 Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)
+  - acc3-s2 Capital and revenue; VAT, PAYE and PRSI
+- acc4 Accruals, Prepayments and Bad Debts
+  - acc4-s1 Accruals and prepayments
+  - acc4-s2 Bad debts and the provision for bad debts
+- acc5 Depreciation and Revaluation of Fixed Assets
+  - acc5-s1 Depreciation methods and the ledger accounts
+  - acc5-s2 Disposals, additions and revaluation
+- acc6 Bank Reconciliation Statements
+  - acc6-s1 Bank reconciliation
+- acc7 Control Accounts
+  - acc7-s1 Debtors and creditors control accounts
+- acc8 Correction of Errors and Suspense Accounts
+  - acc8-s1 Errors, the journal and the suspense account
+  - acc8-s2 Corrected net profit and balance sheet (HL)
+- acc9 Tabular Statements
+  - acc9-s1 The effect of transactions on the balance sheet
+- acc10 Final Accounts of a Sole Trader
+  - acc10-s1 Trading, profit and loss account and balance sheet
+  - acc10-s2 Year-end adjustments in the final accounts
+- acc11 Company Capital, Reserves and Loans
+  - acc11-s1 Share capital, reserves and loan capital
+- acc12 Final Accounts of a Limited Company
+  - acc12-s1 Company profit and loss account: interest, tax and dividends
+  - acc12-s2 Company balance sheet and revaluation
+- acc13 Published Accounts and Annual Reports (HL)
+  - acc13-s1 Directors, auditors and the annual report
+  - acc13-s2 Published profit and loss account and balance sheet with notes
+- acc14 Manufacturing Accounts
+  - acc14-s1 The manufacturing account and unit cost
+- acc15 Stock: Valuation, Mark-up and Margin
+  - acc15-s1 Stock valuation and its effect on profit
+  - acc15-s2 Mark-up, margin and stock turnover
+- acc16 Club Accounts
+  - acc16-s1 Club records and the receipts and payments account
+  - acc16-s2 Income and expenditure account and balance sheet
+- acc17 Accounts of Service Firms
+  - acc17-s1 Service firm final accounts
+- acc18 Departmental Accounts
+  - acc18-s1 Departmental trading and profit and loss accounts
+- acc19 Farm Accounts
+  - acc19-s1 Farm records and final accounts
+  - acc19-s2 Enterprise analysis and farm decisions
+- acc20 Incomplete Records
+  - acc20-s1 The net worth method
+  - acc20-s2 Final accounts from incomplete records (control accounts; mark-up, margin and ratios (HL))
+- acc21 Cash Flow Statements
+  - acc21-s1 Profit and cash; the reconciliation of operating profit
+  - acc21-s2 The cash flow statement and what it shows
+- acc22 Interpretation of Accounts
+  - acc22-s1 Ratio analysis: users, purpose and limits
+  - acc22-s2 Calculating the ratios
+  - acc22-s3 Interpreting ratios and writing reports
+- acc23 Management Accounting and Cost Behaviour
+  - acc23-s1 Management accounting and cost classification
+- acc24 Product Costing
+  - acc24-s1 Overhead apportionment, absorption rates and job costing
+  - acc24-s2 Under- and over-absorption and stock valuation in costing
+- acc25 Marginal Costing and Break-even Analysis
+  - acc25-s1 Contribution, break-even and margin of safety
+  - acc25-s2 Sensitivity analysis and decisions (HL)
+- acc26 Budgets and the Master Budget
+  - acc26-s1 Budgeting: purpose and process
+  - acc26-s2 Functional budgets and the master budget
+- acc27 Cash Budgets
+  - acc27-s1 The cash budget
+- acc28 Flexible Budgets and Budgetary Control (HL)
+  - acc28-s1 Flexible budgets and comparing actual with budget

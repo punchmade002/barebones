@@ -1,0 +1,313 @@
+{
+  "loId": "acc13-s2",
+  "chapterId": "acc13",
+  "subsection": "2. Published profit and loss account and balance sheet with notes",
+  "syllabusRef": "8.5.3",
+  "notes": [
+    {
+      "h": "Accounts for internal use compared with accounts for publication (Higher Level only)",
+      "b": "A company produces two sets of accounts from the same records. One is for the people who run the business and the other is for the shareholders and outsiders, so they differ in how the figures are grouped and how much is disclosed, not in the profit.",
+      "points": [
+        "Accounts for internal use are prepared for the owners and managers to run the business. Accounts for publication are prepared for the shareholders and other outsiders, as the Companies Acts (the laws that govern companies) require.",
+        "Both sets use the same figures from the same records. In the worked example below, both give a profit before tax of 331,000.",
+        "Level of detail: internal accounts list every expense by name (the trading and profit and loss account, with a vertical balance sheet). Published accounts group expenses into cost of sales, distribution costs and administrative expenses.",
+        "Format: internal accounts can be in any helpful form. Published accounts use the vertical Format 1 (the layout set by the Companies Acts).",
+        "Notes: internal accounts need none. Published accounts must give notes to the accounts (extra detail on policies, fixed assets, dividends and other items).",
+        "Audit: published accounts are audited, with the auditor's report. Internal accounts are not published.",
+        "Who sees them: internal accounts are seen by directors and management. Published accounts go to the shareholders and are filed with the Registrar of Companies (the official body where company accounts are filed)."
+      ],
+      "tip": "The internal and the published accounts must give the same profit. If your two answers differ, a grouping error has been made, so check which heading each expense went under."
+    },
+    {
+      "h": "The question data for the Larkfield Foods plc example (Higher Level only)",
+      "b": "The worked examples that follow all use one company, Larkfield Foods plc, year ended 31/12/2028 (sample data). Its trial balance (the list of all ledger balances) totals 3,312,000 on each side, and there are further adjustments to make.",
+      "points": [
+        "Trial balance, debit side: land and buildings at cost 1,000,000 (land 300,000; buildings 700,000); vehicles at cost 300,000; patent 63,000 (cost 70,000 less the 2027 amortisation of 7,000); quoted investments 80,000; unquoted investments 20,000; stock at 01/01/2028 70,000; purchases 1,160,000.",
+        "Debit side, continued: carriage inwards 8,000; sales returns 40,000; delivery expenses 96,000; advertising 44,000; office salaries 150,000; general expenses 58,000; debtors 125,000; bank 62,000; debenture interest paid 6,000; dividends paid 30,000 (preference 6,000; ordinary 24,000).",
+        "Credit side, part 1: sales 2,000,000; rental income 18,000; investment income received 3,000; accumulated depreciation, buildings 70,000 and vehicles 90,000; proceeds of sale of land 130,000; trade creditors 95,000.",
+        "Credit side, part 2: 8% debentures 150,000 (repayable 2034); ordinary share capital 600,000 (600,000 shares of €1); 6% preference share capital 100,000 (100,000 shares of €1); profit and loss balance at 01/01/2028 56,000.",
+        "Further information (i) to (iii): stock at 31/12/2028 is 90,000. The patent is amortised over 10 years, included in cost of sales. Provide for debenture interest due, investment income due (quoted investments earn 5%), auditors' fees 12,000, directors' fees 40,000 and corporation tax 60,000.",
+        "Further information (iv): land that cost 100,000 was sold for 130,000. At the end of the year the land and buildings were revalued at 1,100,000 and the company includes this value. Quoted investments have a market value of 92,000; unquoted investments a directors' valuation of 25,000.",
+        "Further information (v): buildings (cost 700,000) are depreciated at 2% of cost straight line, allocated 20% to distribution costs and 80% to administrative expenses. Vehicles are depreciated at 20% of cost, all to distribution costs.",
+        "Further information (vi) and (vii): a former employee claims 40,000 for unfair dismissal; the legal advisers say the company will probably be liable for the full amount, so provide for it in administrative expenses. A contract to build an extension costs 150,000 and further improvements of 50,000 are intended."
+      ]
+    },
+    {
+      "h": "Worked example: the internal trading and profit and loss account (Higher Level only)",
+      "b": "From the trial balance and the further information, the internal account lists every expense by name and ends at profit before tax. The figures below are the workings behind each expense line.",
+      "table": "| | € | € |\n| Sales | | 2,000,000 |\n| Less sales returns | | (40,000) |\n| | | --- |\n| Net sales | | 1,960,000 |\n| Opening stock | 70,000 | |\n| Purchases | 1,160,000 | |\n| Carriage inwards | 8,000 | |\n| | --- | |\n| | 1,238,000 | |\n| Less closing stock | (90,000) | |\n| | --- | |\n| Cost of goods sold | | (1,148,000) |\n| | | --- |\n| **Gross profit** | | **812,000** |\n| Add rental income | | 18,000 |\n| Add investment income | | 4,000 |\n| Add profit on sale of land | | 30,000 |\n| | | --- |\n| Total income | | 864,000 |\n| Delivery expenses | 96,000 | |\n| Advertising | 44,000 | |\n| Office salaries | 150,000 | |\n| General expenses | 58,000 | |\n| Directors' fees | 40,000 | |\n| Auditors' fees | 12,000 | |\n| Depreciation of buildings | 14,000 | |\n| Depreciation of vehicles | 60,000 | |\n| Amortisation of patent | 7,000 | |\n| Provision for legal claim | 40,000 | |\n| Debenture interest | 12,000 | |\n| | --- | |\n| | 533,000 | |\n| Less total expenses | | (533,000) |\n| | | --- |\n| **Net profit before tax** | | **331,000** |\n| | | === |",
+      "points": [
+        "Workings behind the expense lines: buildings depreciation 2% × 700,000 = 14,000; vehicles 20% × 300,000 = 60,000; patent amortisation 70,000 ÷ 10 = 7,000; investment income 3,000 received + 1,000 due (5% × 80,000) = 4,000; debenture interest 8% × 150,000 = 12,000 (6,000 paid + 6,000 due).",
+        "Profit on sale of land is 130,000 − 100,000 = 30,000. The 40,000 claim is provided for as an expense. These adjustments are why net profit before tax is 331,000, which the published account must also reach."
+      ],
+      "tip": "Do not treat this internal layout as the answer to a published accounts question. The published account groups the same expenses under set headings."
+    },
+    {
+      "h": "The published profit and loss account in Format 1 (Higher Level only)",
+      "b": "The same figures are regrouped under the headings the Companies Acts require. The patent amortisation moves into cost of sales, rental income moves out to other operating income and the land profit becomes an exceptional item, and workings are kept apart from the account.",
+      "table": "| | € |\n| Turnover (W1) | 1,960,000 |\n| Cost of sales (W2) | (1,155,000) |\n| | --- |\n| Gross profit | 805,000 |\n| Distribution costs (W3) | (202,800) |\n| Administrative expenses (W4) | (311,200) |\n| Other operating income (W5) | 18,000 |\n| | --- |\n| Operating profit | 309,000 |\n| Profit on sale of land (exceptional item) (W6) | 30,000 |\n| Income from financial investments (W7) | 4,000 |\n| Interest payable (W8) | (12,000) |\n| | --- |\n| Profit on ordinary activities before taxation | 331,000 |\n| Tax on profit on ordinary activities | (60,000) |\n| | --- |\n| Profit on ordinary activities after taxation | 271,000 |\n| Dividends paid | (30,000) |\n| | --- |\n| Retained profit for the year | 241,000 |\n| Profit and loss balance at 01/01/2028 | 56,000 |\n| | --- |\n| **Profit and loss balance at 31/12/2028** | **297,000** |\n| | === |",
+      "points": [
+        "Order down to operating profit: Turnover; Cost of sales; Gross profit; Distribution costs; Administrative expenses; Other operating income; Operating profit. Keep this sequence, because entries in the wrong sequence are penalised.",
+        "Order below operating profit: exceptional item; Income from financial investments; Interest payable; Profit before taxation; Tax; Profit after taxation; Dividends paid; Retained profit for the year; Profit and loss balance at the start and at the end of the year.",
+        "W1 Turnover is sales less sales returns: 2,000,000 − 40,000 = 1,960,000.",
+        "W2 Cost of sales is opening stock plus purchases plus carriage inwards, less closing stock: 70,000 + 1,160,000 + 8,000 − 90,000 + 7,000 (patent amortisation, 70,000 ÷ 10) = 1,155,000. The amortisation is added here because the question says to include it in cost of sales.",
+        "W3 Distribution costs (selling and delivery costs): 96,000 + 44,000 + 60,000 (vehicles, 20% × 300,000) + 2,800 (20% × 14,000) = 202,800. Use the question's split of depreciation exactly.",
+        "W4 Administrative expenses (office, directors' fees, auditors' fees, legal costs): 150,000 + 58,000 + 40,000 + 12,000 + 11,200 (80% × 14,000) + 40,000 (claim) = 311,200. Buildings depreciation is 2% × 700,000 = 14,000.",
+        "Deductions are shown in brackets, and the account ends with the profit and loss balance at the end of the year, which goes into capital and reserves in the balance sheet.",
+        "The workings (W1, W2 and so on) are shown separately, outside the published account."
+      ],
+      "tip": "Show the workings separately from the published account and follow the heading order exactly. Give depreciation to the headings where the question allocates it; do not put all depreciation under one heading when a percentage split is given."
+    },
+    {
+      "h": "Other operating income, the exceptional item and the lines below operating profit (Higher Level only)",
+      "b": "Three items need special placing in the published profit and loss account: income hidden inside an expense, a one-off profit or loss, and the lines that take profit from operating profit down to retained profit.",
+      "points": [
+        "Income that the trial balance shows inside an expense (for example rent received inside administrative expenses) is taken out of that expense and shown as Other operating income. Add it, do not subtract it: here it is 18,000 (W5).",
+        "Operating profit is gross profit less distribution costs and administrative expenses plus other operating income: 805,000 − 202,800 − 311,200 + 18,000 = 309,000.",
+        "An exceptional item is a material item of significant size: a profit or loss that must be shown separately in the profit and loss account because of its size. Examples are the profit or loss on the sale of land (a fixed asset) or a large bad debt.",
+        "The exceptional item is shown below operating profit, not inside it. Here the profit on sale of land is 130,000 − 100,000 = 30,000 (W6).",
+        "Income from financial investments (investment income received plus any due) is added: 3,000 + 1,000 = 4,000 (W7). Interest payable (interest paid plus any due) is deducted: 6,000 + 6,000 = 12,000 (W8). This gives profit before taxation of 331,000.",
+        "Tax of 60,000 is deducted to give profit after taxation of 271,000. Dividends paid of 30,000 are deducted to give retained profit for the year of 241,000.",
+        "Retained profit is added to the profit and loss balance at the start of the year (56,000) to give the balance at the end (297,000), which goes into capital and reserves in the balance sheet."
+      ],
+      "tip": "If asked what an exceptional item is, give the definition (material, significant size, shown separately because of its size) and an example such as the profit on the sale of land. A one-off profit raises profit before tax but not operating profit."
+    },
+    {
+      "h": "The published balance sheet in Format 1 (Higher Level only)",
+      "b": "The published balance sheet for the same company at 31/12/2028 groups assets and liabilities under set headings, and the two halves must agree. The figures in brackets such as note 4 and W9 point to the notes and workings behind them.",
+      "table": "| | € | € |\n| Fixed assets | | |\n| Intangible assets (W9) | | 56,000 |\n| Tangible assets (note 4) | | 1,250,000 |\n| Financial assets (note 5) | | 100,000 |\n| | | --- |\n| | | **1,406,000** |\n| Current assets | | |\n| Stock | 90,000 | |\n| Debtors (W10) | 126,000 | |\n| Bank | 62,000 | |\n| | --- | |\n| | **278,000** | |\n| Creditors: amounts falling due within one year | | |\n| Trade creditors | 95,000 | |\n| Other creditors (W11) | 98,000 | |\n| Taxation | 60,000 | |\n| | --- | |\n| | **253,000** | |\n| Net current assets | | 25,000 |\n| | | --- |\n| **Total assets less current liabilities** | | **1,431,000** |\n| | | === |\n| Creditors: amounts falling due after more than one year | | |\n| 8% Debentures (repayable 2034) | | 150,000 |\n| Capital and reserves | | |\n| Called-up share capital (W12) | 700,000 | |\n| Revaluation reserve (W13) | 284,000 | |\n| Profit and loss balance | 297,000 | |\n| | --- | |\n| | | 1,281,000 |\n| | | --- |\n| | | **1,431,000** |\n| | | === |",
+      "points": [
+        "Order, first part: Fixed assets (intangible assets, tangible assets, financial assets) with a total; Current assets (stock, debtors, bank) with a total; Creditors: amounts falling due within one year (trade creditors, other creditors, taxation); Net current assets.",
+        "Order, second part: Total assets less current liabilities; Creditors: amounts falling due after more than one year (debentures, the long-term loans); Capital and reserves (called-up share capital, revaluation reserve, profit and loss balance).",
+        "Intangible assets are shown at cost less amortisation to date: W9 is 63,000 − 7,000 = 56,000. Tangible assets are the net book value from the tangible fixed assets note; financial assets are at cost from the financial fixed assets note.",
+        "Debtors include investment income due: W10 is 125,000 + 1,000 = 126,000. Taxation is the corporation tax provided.",
+        "Other creditors include amounts due for debenture interest, auditors' fees, directors' fees and the claim provided for: W11 is 6,000 + 12,000 + 40,000 + 40,000 = 98,000.",
+        "Called-up share capital is the ordinary and preference share capital together: W12 is 600,000 + 100,000 = 700,000.",
+        "Revaluation reserve is the revaluation surplus plus the accumulated depreciation transferred, because the revalued amount replaces cost less depreciation: W13 is 200,000 + 84,000 = 284,000.",
+        "Total assets less current liabilities equals the debentures plus capital and reserves, so the two totals must agree: 1,406,000 + 25,000 = 1,431,000, and 150,000 + 1,281,000 = 1,431,000."
+      ],
+      "tip": "Use the balancing check on every published balance sheet: total assets less current liabilities must equal debentures plus capital and reserves. The revaluation reserve is the surplus plus the depreciation transferred, not the surplus alone."
+    },
+    {
+      "h": "The accounting policy note and the operating profit note (Higher Level only)",
+      "b": "The notes to the accounts give the detail behind the headline figures. Each paper asks for four or five of the main notes, which are the accounting policy note, operating profit, dividends, tangible fixed assets, financial fixed assets, contingent liability, capital expenditure commitments and interest payable.",
+      "points": [
+        "Note 1, accounting policy note, tangible fixed assets: buildings were revalued at the end of the year and are included at their revalued amount; vehicles are shown at cost where the question says so.",
+        "Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, with each asset's rate and method: buildings 2% per annum straight line basis; vehicles 20% of cost per annum.",
+        "Stock: stock is valued on a first in first out basis (the oldest stock is treated as used first) at the lower of cost and net realisable value (what it could be sold for).",
+        "Note 2, operating profit: it starts with the words \"The operating profit is arrived at after charging\" and then lists the depreciation on tangible fixed assets, the amortisation of the patent, the directors' fees or remuneration, the auditors' fees and legal fees where the question gives them.",
+        "In the example the amounts are depreciation on tangible fixed assets 74,000 (14,000 + 60,000), patent amortised 7,000, directors' fees 40,000 and auditors' fees 12,000."
+      ],
+      "tip": "Give the full wording of the accounting policy note: revalued buildings at the revalued amount, each asset's depreciation rate and method, and stock first in first out at the lower of cost and net realisable value. The operating profit note lists only the charges the question names."
+    },
+    {
+      "h": "The dividends note (Higher Level only)",
+      "b": "The dividends note shows what was paid to each class of shareholder and the dividend per share, so that shareholders can compare it with the profit.",
+      "table": "| | € |\n| Preference dividend paid: 6 cent per share | 6,000 |\n| Ordinary dividend paid: 4 cent per share | 24,000 |\n| | --- |\n| **Total dividends paid** | **30,000** |\n| | === |",
+      "points": [
+        "The note shows the preference dividend paid and the ordinary dividend paid, each with the cent per share and the amount.",
+        "Cent per share is the amount ÷ the number of shares, × 100. Preference: 6,000 ÷ 100,000 × 100 = 6 cent. Ordinary: 24,000 ÷ 600,000 × 100 = 4 cent.",
+        "The total, 30,000, is the dividends paid line in the published profit and loss account."
+      ],
+      "tip": "Call the line \"dividends paid\" in the published account and work out the cent per share as amount ÷ number of shares × 100."
+    },
+    {
+      "h": "The tangible fixed assets note (Higher Level only)",
+      "b": "This note shows how the cost and the depreciation of land and buildings and of vehicles changed during the year. Its closing net book value (cost less accumulated depreciation) is the tangible assets figure in the balance sheet.",
+      "table": "| | Land and buildings € | Vehicles € | Total € |\n| Cost/value at 01/01/2028 | 1,000,000 | 300,000 | 1,300,000 |\n| Disposal | (100,000) | | (100,000) |\n| Revaluation surplus | 200,000 | | 200,000 |\n| | --- | --- | --- |\n| Cost/value at 31/12/2028 | 1,100,000 | 300,000 | 1,400,000 |\n| Accumulated depreciation at 01/01/2028 | 70,000 | 90,000 | 160,000 |\n| Charge for the year | 14,000 | 60,000 | 74,000 |\n| | --- | --- | --- |\n| | 84,000 | 150,000 | 234,000 |\n| Transfer to revaluation | (84,000) | | (84,000) |\n| | --- | --- | --- |\n| Accumulated depreciation at 31/12/2028 | 0 | 150,000 | 150,000 |\n| Net book value at 01/01/2028 | 930,000 | 210,000 | 1,140,000 |\n| **Net book value at 31/12/2028** | **1,100,000** | **150,000** | **1,250,000** |",
+      "points": [
+        "The columns are land and buildings, vehicles and total. The rows run: cost/value at the start; disposal; revaluation surplus; cost/value at the end; accumulated depreciation at the start; charge for the year; transfer to revaluation; accumulated depreciation at the end; net book value at the start and at the end.",
+        "The land that cost 100,000 is shown as a disposal. The revaluation surplus of 200,000 raises the land and buildings to the revalued 1,100,000.",
+        "The charge for the year is buildings 14,000 (2% × 700,000) and vehicles 60,000 (20% × 300,000). Buildings are depreciated but land is not.",
+        "The accumulated depreciation on buildings (70,000 + 14,000 = 84,000) is transferred to the revaluation reserve, because the revalued amount replaces cost less depreciation. This leaves 0 accumulated depreciation on land and buildings.",
+        "Checks: cost at the end 1,400,000 − accumulated depreciation 150,000 = 1,250,000; opening 1,300,000 − 160,000 = 1,140,000.",
+        "The 1,250,000 is the tangible assets figure in the balance sheet, so the two must agree."
+      ],
+      "tip": "Check that the closing net book value in this note equals the tangible assets figure in your balance sheet. Layout this note with every row in the order above."
+    },
+    {
+      "h": "The financial fixed assets note (Higher Level only)",
+      "b": "Financial fixed assets are investments the company holds for the long term. The note shows them at cost and also gives their value now, so readers can see whether they are worth more or less than was paid.",
+      "table": "| | € |\n| Quoted investments at cost (market value 92,000) | 80,000 |\n| Unquoted investments at cost (directors' valuation 25,000) | 20,000 |\n| | --- |\n| **Total financial fixed assets at cost** | **100,000** |\n| | === |",
+      "points": [
+        "Quoted investments (shares listed on a stock exchange) are shown at cost with their market value in brackets.",
+        "Unquoted investments are shown at cost with the directors' valuation in brackets.",
+        "The total at cost, 100,000, is the financial assets figure in the balance sheet."
+      ]
+    },
+    {
+      "h": "Contingent liability, interest payable and capital expenditure commitments (Higher Level only)",
+      "b": "Three notes are written as short sentences rather than tables. They tell the reader about debts, claims and spending plans that the figures alone do not show.",
+      "points": [
+        "Contingent liability: a possible liability that depends on a future event, such as a claim against the company. When it is probable, the estimated amount is provided for in the accounts and a note shows its nature.",
+        "Example note: \"The company has provided €40,000 for a claim made by a former employee for unfair dismissal. The company's legal advisers have advised that the company will probably be liable for the full €40,000 of the claim.\"",
+        "When the legal advice is that the company is unlikely to be liable for the full amount, do not provide for the claim itself. The note describes the claim, and the legal fees due are charged.",
+        "Interest payable note: interest payable on the 8% debentures of €150,000 (repayable 2034) is €12,000. It states the interest, the debentures and their repayment year.",
+        "Capital expenditure commitments (spending on fixed assets that the company has agreed to make): the note states the contract entered into and its amount, and any further capital improvements the company intends, with the amount.",
+        "Example note: \"The company has entered into a contract for the building of an extension to its premises for €150,000. It also intends to carry out further capital improvements to existing premises at a cost of €50,000.\""
+      ],
+      "tip": "Learn the capital expenditure commitments note: the contract and its amount, and the further improvements and their amount. For a contingent liability that is probable, the note says \"provided\" and \"probably\"."
+    },
+    {
+      "h": "Analysing and commenting on a published report (Higher Level only)",
+      "b": "A published report is read to judge how a company is doing, not just to check its layout. The method is to pick a figure, state its trend between the two years and comment on what it means for the company.",
+      "points": [
+        "To read a report, use the profit and loss account, the balance sheet, the notes (accounting policies, dividends, fixed assets, contingent liability and commitments), and the directors' and auditor's reports. There is more on the reports in Directors, auditors and the annual report.",
+        "Influences on the report: the law (the Companies Acts fix the format and the notes), accounting standards, and the directors' choices of policy, such as depreciation rates, revaluing buildings and how stock is valued, which are stated in note 1.",
+        "Layout: a commentary table with three columns, Figure, Trend and Comment. Use ratios and the cash flow statement as evidence. Do not write a list of ratios: link each figure to a trend and a comment.",
+        "Strengths are growth in turnover and profit, stable or improving margins and good liquidity (ability to pay short-term debts). Weaknesses are falling margins, a weak current ratio and profit that depends on a one-off item.",
+        "A one-off exceptional profit, such as a profit on the sale of land, raises profit before tax but not operating profit, so judge the underlying performance from the operating profit.",
+        "A revaluation of buildings raises the fixed assets and the revaluation reserve but not profit.",
+        "Example (Harrow Hill plc, sample data): turnover 1,600,000 to 1,960,000, up 22.5%, is strong growth. Gross profit margin (gross profit ÷ turnover) 41.0% to 41.1% is almost unchanged, so the company keeps the same margin while selling more.",
+        "Operating profit margin (operating profit ÷ turnover) 15.0% to 15.8% improved, a strength, because overheads grew more slowly than sales. Current ratio (current assets ÷ current liabilities) 1.4 : 1 to 1.1 : 1 is weaker liquidity, a weakness to watch."
+      ],
+      "tip": "In a commentary, say what each trend means for the company and whether it is a strength or a weakness, and use the operating profit rather than profit before tax to judge underlying performance."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "(Higher Level) Accounts for internal use",
+      "definition": "Accounts prepared for the owners and managers to run the business, in any helpful form, listing every expense by name."
+    },
+    {
+      "term": "(Higher Level) Accounts for publication",
+      "definition": "Accounts prepared for the shareholders and other outsiders in Format 1, as the Companies Acts require, with notes, an audit and a filing with the Registrar of Companies."
+    },
+    {
+      "term": "(Higher Level) Format 1",
+      "definition": "The vertical layout of the published profit and loss account and balance sheet set by the Companies Acts."
+    },
+    {
+      "term": "(Higher Level) Turnover",
+      "definition": "The first line of the published profit and loss account: sales less sales returns."
+    },
+    {
+      "term": "(Higher Level) Distribution costs and administrative expenses",
+      "definition": "The two expense headings of the published profit and loss account: selling and delivery costs go under distribution, and office, directors' fees, auditors' fees and legal costs go under administrative."
+    },
+    {
+      "term": "(Higher Level) Other operating income",
+      "definition": "Income from outside the main trade, such as rent received or royalties, added after the expense headings; if the trial balance nets it inside an expense, take it out first."
+    },
+    {
+      "term": "(Higher Level) Operating profit",
+      "definition": "Gross profit less distribution costs and administrative expenses plus other operating income."
+    },
+    {
+      "term": "(Higher Level) Exceptional item",
+      "definition": "A material item of significant size, a profit or loss shown separately in the profit and loss account because of its size, for example the profit on the sale of land, and shown below operating profit."
+    },
+    {
+      "term": "(Higher Level) Called-up share capital",
+      "definition": "The ordinary and preference share capital together, shown under capital and reserves in the published balance sheet."
+    },
+    {
+      "term": "(Higher Level) Revaluation reserve",
+      "definition": "The new value of an asset minus its net book value before revaluation (the rise over cost plus the accumulated depreciation written back), shown under capital and reserves."
+    },
+    {
+      "term": "(Higher Level) Contingent liability",
+      "definition": "A possible liability that depends on a future event, such as a claim against the company; when it is probable the amount is provided for and a note shows its nature."
+    },
+    {
+      "term": "(Higher Level) Capital expenditure commitments",
+      "definition": "A note stating a contract entered into for capital spending, with its amount, and any further capital improvements the company intends, with the amount."
+    },
+    {
+      "term": "(Higher Level) Accounting policy note",
+      "definition": "Note 1 of the published accounts, stating how tangible fixed assets (revaluation, depreciation rate and method) and stock are treated."
+    },
+    {
+      "term": "(Higher Level) Commentary on a published report",
+      "definition": "A table of figure, trend and comment that links each figure to its trend between two years and to what it means for the company."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "(Higher Level) Published profit and loss account: heading order",
+      "definition": "Turnover; Cost of sales; Gross profit; Distribution costs; Administrative expenses; Other operating income; Operating profit; exceptional item; Income from financial investments; Interest payable; Profit before taxation; Tax; Profit after taxation; Dividends paid; Retained profit; Profit and loss balance at start and at end."
+    },
+    {
+      "term": "(Higher Level) Turnover formula",
+      "definition": "Turnover = sales − sales returns."
+    },
+    {
+      "term": "(Higher Level) Cost of sales formula",
+      "definition": "Cost of sales = opening stock + purchases + carriage inwards − closing stock, plus any amortisation the question says to include in cost of sales."
+    },
+    {
+      "term": "(Higher Level) Operating profit formula",
+      "definition": "Operating profit = gross profit − distribution costs − administrative expenses + other operating income."
+    },
+    {
+      "term": "(Higher Level) Where an exceptional item goes",
+      "definition": "Below operating profit, shown separately, for example the profit on the sale of land (130,000 − 100,000 = 30,000 in the Larkfield example)."
+    },
+    {
+      "term": "(Higher Level) Published balance sheet: heading order",
+      "definition": "Fixed assets (intangible, tangible, financial); current assets; creditors due within one year; net current assets; total assets less current liabilities; creditors due after more than one year; capital and reserves."
+    },
+    {
+      "term": "(Higher Level) Balancing check in the published balance sheet",
+      "definition": "Total assets less current liabilities = debentures + capital and reserves; the two totals must agree."
+    },
+    {
+      "term": "(Higher Level) Revaluation reserve formula",
+      "definition": "Revaluation reserve = revaluation surplus + accumulated depreciation transferred (200,000 + 84,000 = 284,000 in the example)."
+    },
+    {
+      "term": "(Higher Level) Accounting policy note: what to write",
+      "definition": "Revalued buildings at the revalued amount; vehicles at cost where the question says so; depreciation written off over the estimated useful economic life with each asset's rate and method; stock first in first out at the lower of cost and net realisable value."
+    },
+    {
+      "term": "(Higher Level) Operating profit note: what to list",
+      "definition": "After the words \"The operating profit is arrived at after charging\": depreciation on tangible fixed assets, amortisation of the patent, directors' fees or remuneration, auditors' fees and legal fees where given."
+    },
+    {
+      "term": "(Higher Level) Cent per share in the dividends note",
+      "definition": "Cent per share = dividend amount ÷ number of shares × 100; the note shows preference and ordinary dividends paid separately, each with the cent per share and the amount."
+    },
+    {
+      "term": "(Higher Level) Tangible fixed assets note: rows",
+      "definition": "Cost/value at start; disposal; revaluation surplus; cost/value at end; accumulated depreciation at start; charge for the year; transfer to revaluation; accumulated depreciation at end; net book value at start and at end."
+    },
+    {
+      "term": "(Higher Level) Where the tangible fixed assets note total goes",
+      "definition": "The closing net book value in the tangible fixed assets note is the tangible assets figure in the balance sheet."
+    },
+    {
+      "term": "(Higher Level) Financial fixed assets note",
+      "definition": "Quoted investments at cost with market value; unquoted investments at cost with the directors' valuation; the total at cost is the balance sheet figure."
+    },
+    {
+      "term": "(Higher Level) When a contingent liability is provided for",
+      "definition": "When it is probable, the estimated amount is provided for and a note shows its nature; when the advisers say the company is unlikely to be liable for the full amount, the note describes the claim and the legal fees due are charged."
+    },
+    {
+      "term": "(Higher Level) Method for commenting on a published report",
+      "definition": "Pick a figure, state the trend between the two years, and comment on what it means for the company, using ratios and the cash flow statement as evidence."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "(Higher Level) Corrib Tools plc, year ended 31/12/2029 (sample data). Sales 1,200,000; sales returns 20,000; opening stock 50,000; purchases 640,000; carriage inwards 5,000; closing stock 60,000; delivery expenses 60,000; advertising 30,000; salaries 140,000; general expenses 35,000; rent receivable 12,000; investment income received 3,000; 6% debentures 100,000 (interest paid in full); auditors' fees 9,000 and directors' fees 30,000 (administrative); corporation tax 40,000; profit and loss balance at 01/01/2029 45,000. Land that cost 35,000 was sold for 50,000. Buildings (cost 500,000) are depreciated at 2% of cost, allocated 25% to distribution costs and 75% to administrative expenses; vehicles (cost 200,000) at 20% of cost, all to distribution costs. Dividends paid 20,000: preference 5,000 on 100,000 shares of €1 and ordinary 15,000 on 400,000 shares of €1. Prepare the published profit and loss account for the year and the notes on operating profit and dividends.",
+      "model": "Published profit and loss account:\n| | € |\n| Turnover (W1) | 1,180,000 |\n| Cost of sales (W2) | (635,000) |\n| | --- |\n| Gross profit | 545,000 |\n| Distribution costs (W3) | (132,500) |\n| Administrative expenses (W4) | (221,500) |\n| Other operating income | 12,000 |\n| | --- |\n| Operating profit | 203,000 |\n| Profit on sale of land (exceptional item) (W5) | 15,000 |\n| Income from financial investments | 3,000 |\n| Interest payable (6% × 100,000) | (6,000) |\n| | --- |\n| Profit on ordinary activities before taxation | 215,000 |\n| Tax on profit on ordinary activities | (40,000) |\n| | --- |\n| Profit on ordinary activities after taxation | 175,000 |\n| Dividends paid | (20,000) |\n| | --- |\n| Retained profit for the year | 155,000 |\n| Profit and loss balance at 01/01/2029 | 45,000 |\n| | --- |\n| **Profit and loss balance at 31/12/2029** | **200,000** |\n| | === |\nNote on operating profit: the operating profit is arrived at after charging:\n| | € |\n| Depreciation on tangible fixed assets | 50,000 |\n| Directors' fees | 30,000 |\n| Auditors' fees | 9,000 |\nNote on dividends:\n| | € |\n| Preference dividend paid: 5 cent per share | 5,000 |\n| Ordinary dividend paid: 3.75 cent per share | 15,000 |\n| | --- |\n| **Total dividends paid** | **20,000** |\n| | === |\nW1 Turnover: 1,200,000 − 20,000 = 1,180,000\nW2 Cost of sales: 50,000 + 640,000 + 5,000 − 60,000 = 635,000\nW3 Distribution costs: 60,000 + 30,000 + 2,500 (25% × 10,000) + 40,000 (20% × 200,000) = 132,500\nW4 Administrative expenses: 140,000 + 35,000 + 7,500 (75% × 10,000) + 9,000 + 30,000 = 221,500\nW5 Profit on sale of land: 50,000 − 35,000 = 15,000\nBuildings depreciation: 2% × 500,000 = 10,000; total depreciation 10,000 + 40,000 = 50,000. Check: profit before tax 215,000."
+    },
+    {
+      "marks": 20,
+      "prompt": "(Higher Level) At 01/01/2029 a company's land and buildings had cost 600,000 (the buildings, cost 400,000, had accumulated depreciation 40,000) and its vehicles had cost 180,000 with accumulated depreciation 54,000 (sample data). During the year land that cost 50,000 was sold. Buildings are depreciated at 2% of cost and vehicles at 20% of cost. At the end of the year the land and buildings were revalued at 700,000 and the company includes this value. A customer is suing the company for 30,000 and the company's legal advisers say it will probably be liable for the full amount. The company has also signed a contract for new machinery costing 80,000 and intends further improvements costing 20,000. Prepare the tangible fixed assets note and the notes on the contingent liability and the capital expenditure commitments.",
+      "model": "Tangible fixed assets note:\n| | Land and buildings € | Vehicles € | Total € |\n| Cost/value at 01/01/2029 | 600,000 | 180,000 | 780,000 |\n| Disposal | (50,000) | | (50,000) |\n| Revaluation surplus | 150,000 | | 150,000 |\n| | --- | --- | --- |\n| Cost/value at 31/12/2029 | 700,000 | 180,000 | 880,000 |\n| Accumulated depreciation at 01/01/2029 | 40,000 | 54,000 | 94,000 |\n| Charge for the year | 8,000 | 36,000 | 44,000 |\n| | --- | --- | --- |\n| | 48,000 | 90,000 | 138,000 |\n| Transfer to revaluation | (48,000) | | (48,000) |\n| | --- | --- | --- |\n| Accumulated depreciation at 31/12/2029 | 0 | 90,000 | 90,000 |\n| Net book value at 01/01/2029 | 560,000 | 126,000 | 686,000 |\n| **Net book value at 31/12/2029** | **700,000** | **90,000** | **790,000** |\nW1 Revaluation surplus: 700,000 − (600,000 − 50,000) = 150,000\nW2 Depreciation: buildings 2% × 400,000 = 8,000; vehicles 20% × 180,000 = 36,000\nW3 Revaluation reserve: 150,000 + 48,000 = 198,000\nContingent liability note: \"The company has provided €30,000 for a claim made by a customer. The company's legal advisers have advised that the company will probably be liable for the full €30,000 of the claim.\"\nCapital expenditure commitments note: \"The company has entered into a contract for the purchase of new machinery for €80,000. It also intends to carry out further capital improvements at a cost of €20,000.\"\nCheck: 880,000 − 90,000 = 790,000."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) Distinguish between accounts prepared for internal use and accounts prepared for publication by a plc, and explain what an exceptional item is, with an example.",
+      "model": "Accounts for internal use are prepared for the owners and managers to run the business; accounts for publication are prepared for the shareholders and other outsiders, as the Companies Acts require. Level of detail: internal accounts list every expense by name, while published accounts group expenses into cost of sales, distribution costs and administrative expenses. Format: internal accounts can be in any helpful form, while published accounts use the vertical Format 1 set by the Companies Acts. Notes: internal accounts need none, while published accounts must give notes to the accounts. Audit: published accounts are audited, with the auditor's report. Who sees them: internal accounts are seen by directors and management; published accounts go to the shareholders and are filed with the Registrar of Companies. An exceptional item is a material item of significant size: a profit or loss that must be shown separately in the profit and loss account because of its size. An example is the profit on the sale of land, shown below operating profit."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A plc's profit before tax rose from 62,000 to 105,600 (sample data). Turnover rose from 900,000 to 1,080,000; operating profit rose from 72,000 to 75,600; interest payable was 10,000 in each year; the year 2 profit includes a profit on the sale of land of 40,000, with none in year 1. Comment on the performance of the company.",
+      "model": "Turnover: 900,000 to 1,080,000, up 20%. Good growth in sales.\nOperating profit margin (operating profit ÷ turnover): 8.0% to 7.0%. The margin fell: costs grew faster than sales, so each euro of sales earns less operating profit. A weakness.\nProfit before tax: 62,000 to 105,600, up 70.3%. It looks strong, but 40,000 of it is a one-off exceptional profit from the sale of land, which raises profit before tax but not operating profit.\nProfit before tax without the one-off: 62,000 to 65,600, up 5.8%. The underlying growth is small, and the board should explain the fall in margin.\nCheck: 75,600 + 40,000 − 10,000 = 105,600; 72,000 − 10,000 = 62,000; 105,600 − 40,000 = 65,600."
+    }
+  ]
+}

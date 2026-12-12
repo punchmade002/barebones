@@ -255,7 +255,7 @@ SECTIONED = {'home-economics'}
 # Subjects whose questions' scheme pages come from the exam-bank scan (the scheme agents' schemePages), because
 # their schemes' headings defeat find_questions: Economics' old Section B restarts at "1.", and several Physics
 # schemes print no margin numbers the detector trusts. Second sittings are keyed q101+ (crops.VARIANT_OFFSET).
-SCANNED = {'physics', 'economics'}
+SCANNED = {'physics', 'economics', 'accounting'}
 
 
 def scanned_pages(subject):
@@ -415,7 +415,8 @@ def find_questions(doc, subject='', early=False):
 def has_text(text):
     """False for a blank page, or one holding only its page number and running head."""
     text = re.sub(r'Page\s+\d+|ATAL Chemistry', '', HEAD.sub('', BLANK.sub('', text)))
-    return re.search(r'[A-Za-z]{3}', text) is not None
+    # Letters in any script: the 2022 Accounting schemes' text layer is glyph ids (ĂĐĐŽƵŶƚƐ), not ASCII.
+    return re.search(r'[^\W\d_]{3}', text) is not None
 
 
 def crop(subject, wanted):

@@ -1,0 +1,194 @@
+{
+  "loId": "acc12-s2",
+  "chapterId": "acc12",
+  "subsection": "2. Company balance sheet and revaluation",
+  "syllabusRef": "8.5.2",
+  "notes": [
+    {
+      "h": "The vertical Balance Sheet: fixed assets, current assets and creditors",
+      "b": "A company's Balance Sheet is laid out vertically, in three parts. The first part is what the company owns for the long term, the second is its working capital, and the third shows who financed it all.",
+      "points": [
+        "The three parts, in order, are fixed assets; current assets less creditors due within one year (giving net current assets); and Financed by, which lists loans, share capital and reserves.",
+        "Fixed assets (assets kept for use over several years) have three columns: cost, accumulated depreciation, and net book value (NBV = cost − accumulated depreciation). Each class, such as land and buildings, delivery vans or equipment, has its own line, and the columns are totalled.",
+        "Intangible assets (for example patents) and financial assets (investments) are also fixed-asset headings. Each is shown at NBV only, with no cost or depreciation columns, before current assets.",
+        "Current assets (assets turned into cash within a year): closing stock, debtors less the provision for bad debts, prepayments and bank (if the balance is positive).",
+        "Creditors: amounts falling due within one year: trade creditors, taxation due, proposed dividend, interest due, accrued expenses and a bank overdraft (if the bank is overdrawn).",
+        "Net current assets (working capital) = current assets − creditors due within one year. If creditors are greater, the figure is negative and is written in brackets.",
+        "Total net assets = fixed assets + net current assets."
+      ],
+      "tip": "A bank overdraft is a creditor due within one year. A positive bank balance is a current asset. The provision for bad debts is deducted from debtors in current assets and is not a reserve."
+    },
+    {
+      "h": "Financed by: share capital, reserves and capital employed",
+      "b": "The bottom half of the Balance Sheet shows where the money for the net assets came from: lenders and owners. Because every asset is financed by someone, its total must equal total net assets.",
+      "points": [
+        "Financed by starts with creditors: amounts falling due after one year (debentures, mortgage and other loans, shown at their nominal value, meaning face value). Then comes capital and reserves.",
+        "Share capital has two columns, authorised and issued, followed by reserves (general reserve and any revaluation reserve) and the Profit and Loss balance.",
+        "Authorised share capital is the most the company is allowed to issue. Issued share capital is what it has actually issued. Both are shown, each by class (ordinary and preference), but only the issued figure is added into the total.",
+        "The total of Financed by (long-term loans + issued share capital + reserves + Profit and Loss balance) is called capital employed. It must equal total net assets.",
+        "Balancing check: total net assets = capital employed. If they differ, check the figures carried from the Profit and Loss Account."
+      ],
+      "tip": "Show both authorised and issued columns and add only the issued figure; adding both overstates the total. Debentures are loans, so list them first under Financed by, not as share capital or a reserve. Reports on past exams list omitted authorised capital as an error."
+    },
+    {
+      "h": "Worked example 1: a company Balance Sheet",
+      "b": "Coolbrook Ltd (sample data) at 31/12/2025, using figures carried from its Profit and Loss Account. Land and buildings cost €638,000 with accumulated depreciation of €48,000, and delivery vans cost €120,000 with accumulated depreciation of €60,000. The table shows the other balances.",
+      "table": "| | Cost € | Acc. dep. € | NBV € |\n| Fixed assets | | | |\n| Land and buildings | 638,000 | 48,000 | 590,000 |\n| Delivery vans | 120,000 | 60,000 | 60,000 |\n| | --- | --- | --- |\n| | 758,000 | 108,000 | 650,000 |\n| Current assets | | | |\n| Closing stock | | 50,000 | |\n| Debtors | | 62,000 | |\n| Less provision for bad debts | | (3,100) | |\n| Insurance prepaid | | 1,100 | |\n| Bank | | 24,000 | |\n| | | --- | |\n| | | | 134,000 |\n| Creditors: amounts falling due within 1 year | | | |\n| Trade creditors | | 41,000 | |\n| Corporation tax due | | 29,000 | |\n| Proposed ordinary dividend | | 20,000 | |\n| Debenture interest due | | 4,000 | |\n| | | --- | |\n| | | | (94,000) |\n| | | | --- |\n| Net current assets | | | 40,000 |\n| | | | --- |\n| **Total net assets** | | | **690,000** |\n| | | | === |\n| Financed by: | | | |\n| Creditors: amounts falling due after 1 year | | | |\n| 8% debentures | | | 150,000 |\n| Capital and reserves | Authorised € | Issued € | |\n| Ordinary shares at €1 each | 500,000 | 300,000 | |\n| 5% preference shares at €1 each | 200,000 | 100,000 | |\n| | --- | --- | |\n| | 700,000 | 400,000 | |\n| General reserve | | 40,000 | |\n| Profit and Loss balance | | 100,000 | |\n| | | --- | |\n| | | | 540,000 |\n| | | | --- |\n| **Capital employed** | | | **690,000** |\n| | | | === |",
+      "points": [
+        "The layout is a vertical statement headed Balance Sheet as at 31/12/2025. Closing stock is €50,000; debtors €62,000 with a provision for bad debts of €3,100; insurance prepaid €1,100; bank €24,000 (positive).",
+        "W1 NBV: land and buildings 638,000 − 48,000 = 590,000; delivery vans 120,000 − 60,000 = 60,000. Fixed assets: cost 758,000, accumulated depreciation 108,000, NBV 650,000.",
+        "W2 current assets 50,000 + (62,000 − 3,100) + 1,100 + 24,000 = 134,000.",
+        "W3 creditors due within one year 41,000 + 29,000 + 20,000 + 4,000 = 94,000.",
+        "W4 net current assets 134,000 − 94,000 = 40,000. Total net assets 650,000 + 40,000 = 690,000.",
+        "W5 issued share capital 300,000 + 100,000 = 400,000; authorised 500,000 + 200,000 = 700,000. Capital and reserves 400,000 + 40,000 + 100,000 = 540,000.",
+        "W6 capital employed 150,000 + 540,000 = 690,000, which equals total net assets. The statement ends on this double-ruled total."
+      ]
+    },
+    {
+      "h": "Reserves, provisions and share capital",
+      "b": "Reserves, provisions and loans can look alike, because each is a credit balance in the accounts. They are different things, and short theory questions often ask you to separate them.",
+      "points": [
+        "A reserve is part of the profit kept in the company (an appropriation of profit). It shows previous success and builds strength for later years.",
+        "Revenue reserves come from profit: the general reserve and the Profit and Loss balance. A capital reserve, such as a revaluation reserve, comes from an increase in the value of an asset, not from trading profit, so it is not profit available as a dividend.",
+        "A provision (for example for depreciation or bad debts) is also a credit balance, but it is made for a liability or likely loss, it reduces the asset and it is charged as an expense. A reserve is an appropriation of profit and is part of the owners' funds.",
+        "Share capital is the owners' money put into the company. Debentures are a loan (loan capital) and are not part of share capital or reserves. Interest on debentures is due before dividends.",
+        "Capital employed is made up of share capital, reserves and long-term loans. It is not just the amount invested.",
+        "A short related theory part may accompany the Balance Sheet question: these terms, preference and ordinary shares, and ordinary and preference dividend."
+      ],
+      "tip": "Explain capital employed by its components: share capital + reserves + long-term loans. Say that a debenture is a loan on which the company pays interest at a fixed rate. Reports on past exams list both answers as incomplete."
+    },
+    {
+      "h": "How the Balance Sheet links to the Profit and Loss Account",
+      "b": "Most Balance Sheet figures come from adjustments already made in the earlier accounts. The new ones come from the appropriation, and each must be carried over correctly.",
+      "points": [
+        "Closing stock, debtors, creditors, prepayments, accruals and accumulated depreciation come from the adjustments taught for a sole trader.",
+        "Check that each of these is carried from the Profit and Loss Account: closing Profit and Loss balance; general reserve (opening + transfer); taxation due; proposed dividend; debenture interest due; accumulated depreciation (opening + this year's charge); closing stock.",
+        "Interim dividends and the preference dividend that have been paid are not in the Balance Sheet as creditors, because they were paid from the bank. Only the proposed dividend is a creditor."
+      ],
+      "tip": "Carry the proposed dividend, the general reserve and the Profit and Loss balance at 31/12 from the Profit and Loss Account. Reports on past exams list errors in all three, and omitted tax and interest due. The reserve is opening balance + transfer, not just the transfer."
+    },
+    {
+      "h": "What a revaluation is",
+      "b": "Land and buildings often rise in value over the years. A company may revalue them upwards so that the Balance Sheet shows what they are worth now instead of cost less depreciation.",
+      "points": [
+        "Land and buildings can rise in value (appreciate). A company may revalue them upwards, so the Balance Sheet shows their current value.",
+        "A revaluation is an accounting entry only: no cash moves and nothing is sold. The gain is on paper, not realised, so it is not profit. The bank is not touched.",
+        "Land is not depreciated. If land and buildings are revalued together and the question gives the land element, the buildings element = total new value − land element."
+      ]
+    },
+    {
+      "h": "The revaluation entries and depreciation afterwards",
+      "b": "A revaluation changes three accounts: the asset account, the provision for depreciation account and a new revaluation reserve account. The reserve is the balancing figure that keeps the books in balance.",
+      "points": [
+        "Asset account: debit the increase in cost (new value − cost), with the details Revaluation reserve. The account then shows the new value.",
+        "Provision for depreciation account: the accumulated depreciation on the asset is cleared by a debit with the details Revaluation reserve, leaving nil for that asset.",
+        "Revaluation reserve account: credit it with the increase in cost and the accumulated depreciation cleared. Check: revaluation reserve = new value − NBV before revaluation.",
+        "The revaluation reserve is not credited to the Profit and Loss Account. It is a capital reserve, shown under capital and reserves in the Balance Sheet, and it is not a liability. It cannot be paid out as a dividend.",
+        "Depreciation after revaluation is charged on the new value of the buildings (not the land) at the rate given, so the charge rises."
+      ],
+      "tip": "Check the revaluation reserve with new value − NBV. Depreciate only the buildings element of the new value. Reports on past exams list a wrong reserve figure and wrong depreciation after revaluation as errors."
+    },
+    {
+      "h": "Worked example 2: the land and buildings account",
+      "b": "Hollyfield Ltd (sample data) holds land and buildings at cost of €500,000: land €100,000 and buildings €400,000. Buildings are depreciated at 2% of cost per year (straight line). Accumulated depreciation at 01/01/2026 is €48,000 (6 years at 8,000). On 01/01/2026 the property is revalued at €700,000, of which the land is €220,000.",
+      "table": "| Dr | € | Cr | € |\n| 01/01/2026 Balance b/d | 500,000 | 01/01/2026 Balance c/d | 700,000 |\n| 01/01/2026 Revaluation reserve | 200,000 | | |\n| | --- | | --- |\n| | **700,000** | | **700,000** |\n| | === | | === |\n| 01/01/2026 Balance b/d | 700,000 | | |",
+      "points": [
+        "W1 NBV before the revaluation 500,000 − 48,000 = 452,000.",
+        "W2 increase in cost 700,000 − 500,000 = 200,000. This is debited to the account with the details Revaluation reserve, so the account now shows the new value of 700,000."
+      ]
+    },
+    {
+      "h": "Worked example 2: the provision for depreciation account",
+      "b": "In the same example, the accumulated depreciation of €48,000 is cleared, because the asset now stands at its new value with nothing written off.",
+      "table": "| Dr | € | Cr | € |\n| 01/01/2026 Revaluation reserve | 48,000 | 01/01/2026 Balance b/d | 48,000 |\n| | --- | | --- |\n| | **48,000** | | **48,000** |\n| | === | | === |",
+      "points": [
+        "The debit of 48,000 with the details Revaluation reserve clears the account, leaving nil accumulated depreciation for the land and buildings.",
+        "W3 buildings element of the new value 700,000 − 220,000 = 480,000. Depreciation for 2026 is 2% × 480,000 = 9,600 (land: nil). It was 8,000 on the old cost."
+      ]
+    },
+    {
+      "h": "Worked example 2: the revaluation reserve account",
+      "b": "The reserve account collects both amounts in the same example, the increase in cost and the depreciation cleared, and carries the balance down as the reserve.",
+      "table": "| Dr | € | Cr | € |\n| 01/01/2026 Balance c/d | 248,000 | 01/01/2026 Land and buildings | 200,000 |\n| | | 01/01/2026 Provision for depreciation | 48,000 |\n| | --- | | --- |\n| | **248,000** | | **248,000** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 248,000 |",
+      "points": [
+        "W2 revaluation reserve 200,000 + 48,000 = 248,000.",
+        "Check: new value − NBV before = 700,000 − 452,000 = 248,000."
+      ]
+    },
+    {
+      "h": "Worked example 2: Balance Sheet extract before the revaluation",
+      "b": "Hollyfield Ltd's other net assets (all items except the land and buildings) are €238,000, its issued share capital is €400,000 and its Profit and Loss balance is €290,000. Before the revaluation the land and buildings stand at cost less accumulated depreciation.",
+      "table": "| | Cost € | Acc. dep. € | NBV € |\n| Land and buildings | 500,000 | 48,000 | 452,000 |\n| Other net assets | | | 238,000 |\n| | | | --- |\n| **Total net assets** | | | **690,000** |\n| | | | === |\n| Financed by: | | | |\n| Share capital (issued) | | | 400,000 |\n| Profit and Loss balance | | | 290,000 |\n| | | | --- |\n| **Capital employed** | | | **690,000** |\n| | | | === |",
+      "points": [
+        "W4 before: total net assets 452,000 + 238,000 = 690,000, which equals 400,000 + 290,000."
+      ]
+    },
+    {
+      "h": "Worked example 2: Balance Sheet extract after the revaluation",
+      "b": "After the revaluation the property is shown at its new value with nil accumulated depreciation. The same revaluation reserve of €248,000 appears on the financing side, so the Balance Sheet still balances.",
+      "table": "| | Cost or valuation € | Acc. dep. € | NBV € |\n| Land and buildings | 700,000 | nil | 700,000 |\n| Other net assets | | | 238,000 |\n| | | | --- |\n| **Total net assets** | | | **938,000** |\n| | | | === |\n| Financed by: | | | |\n| Share capital (issued) | | | 400,000 |\n| Revaluation reserve | | | 248,000 |\n| Profit and Loss balance | | | 290,000 |\n| | | | --- |\n| **Capital employed** | | | **938,000** |\n| | | | === |",
+      "points": [
+        "Before the revaluation fixed assets are at cost less accumulated depreciation. After it they are at the new value with nil accumulated depreciation, so NBV rises by the revaluation reserve.",
+        "Total net assets rise by the revaluation reserve, and capital and reserves rise by the same amount (the new revaluation reserve line), so the Balance Sheet still balances.",
+        "W4 after: 700,000 + 238,000 = 938,000, which equals 400,000 + 248,000 + 290,000.",
+        "Only an upward revaluation is on the syllabus here. The layout is the three accounts in T-form, then a Balance Sheet extract."
+      ],
+      "tip": "A revaluation does not touch the bank, and the reserve is not credited to the Profit and Loss Account. State that the gain is unrealised, so it cannot be paid out as a dividend."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Net book value (NBV)", "definition": "The cost of a fixed asset minus its accumulated depreciation." },
+    { "term": "Net current assets", "definition": "Current assets minus creditors due within one year; also called working capital." },
+    { "term": "Total net assets", "definition": "Fixed assets plus net current assets." },
+    { "term": "Creditors: amounts falling due within one year", "definition": "Amounts owed that must be paid within a year, such as trade creditors, taxation due, proposed dividend, interest due and a bank overdraft." },
+    { "term": "Authorised share capital", "definition": "The most share capital the company is allowed to issue; it is shown for information and is not added into the total." },
+    { "term": "Issued share capital", "definition": "The share capital the company has actually issued; only this figure is added into capital and reserves." },
+    { "term": "Capital employed", "definition": "Long-term loans plus issued share capital, reserves and the Profit and Loss balance; it equals total net assets." },
+    { "term": "Reserve", "definition": "Part of the profit kept in the company; an appropriation of profit that forms part of the owners' funds." },
+    { "term": "Revenue reserve", "definition": "A reserve that comes from profit, such as the general reserve and the Profit and Loss balance." },
+    { "term": "Capital reserve", "definition": "A reserve that comes from an increase in the value of an asset, not from trading profit, such as a revaluation reserve." },
+    { "term": "Provision", "definition": "An amount set aside for a liability or likely loss, which reduces an asset and is charged as an expense." },
+    { "term": "Revaluation of an asset", "definition": "An accounting entry that raises land and buildings to their current value; no cash moves and nothing is sold." },
+    { "term": "Revaluation reserve", "definition": "A capital reserve equal to the new value minus the NBV before revaluation; it is not profit and is not credited to the Profit and Loss Account." },
+    { "term": "Debenture", "definition": "A loan to the company on which it pays interest at a fixed rate; shown under creditors due after one year, not as share capital." }
+  ],
+  "factCards": [
+    { "term": "NBV of a fixed asset", "definition": "Net book value = cost − accumulated depreciation." },
+    { "term": "Net current assets and total net assets", "definition": "Net current assets = current assets − creditors due within one year. Total net assets = fixed assets + net current assets." },
+    { "term": "Capital employed formula", "definition": "Capital employed = long-term loans + issued share capital + reserves + Profit and Loss balance. It equals total net assets." },
+    { "term": "Order of the vertical Balance Sheet", "definition": "Fixed assets; current assets less creditors due within one year; total net assets; then Financed by: loans after one year, then capital and reserves, ending on capital employed." },
+    { "term": "Current assets in a company Balance Sheet", "definition": "Closing stock, debtors less the provision for bad debts, prepayments, and bank if it is a positive balance." },
+    { "term": "Creditors due within one year: list", "definition": "Trade creditors, taxation due, proposed dividend, interest due, accrued expenses, and a bank overdraft if the bank is overdrawn." },
+    { "term": "Intangible and financial fixed assets", "definition": "Intangible assets such as patents, and financial assets such as investments, are shown at NBV only, before current assets." },
+    { "term": "Which share capital is added into the total?", "definition": "Only the issued share capital. Authorised share capital is shown for information, by class, in its own column." },
+    { "term": "Items carried from the Profit and Loss Account", "definition": "Closing Profit and Loss balance, general reserve (opening + transfer), taxation due, proposed dividend, interest due, accumulated depreciation (opening + this year's charge) and closing stock." },
+    { "term": "Reserve compared with provision", "definition": "A reserve is an appropriation of profit and part of the owners' funds. A provision is for a liability or likely loss, reduces the asset and is charged as an expense." },
+    { "term": "Revaluation reserve formula", "definition": "Revaluation reserve = new value − NBV before revaluation = increase in cost + accumulated depreciation cleared." },
+    { "term": "Revaluation entries: three accounts", "definition": "Asset account: debit the increase in cost. Provision for depreciation account: debit the accumulated depreciation cleared. Revaluation reserve account: credit both amounts." },
+    { "term": "Buildings element and depreciation after revaluation", "definition": "Buildings element = total new value − land element. Depreciation = rate × new value of the buildings; land is not depreciated." },
+    { "term": "Effect of an upward revaluation on the Balance Sheet", "definition": "NBV and total net assets rise by the revaluation reserve, and capital and reserves rise by the same amount, so the Balance Sheet still balances." },
+    { "term": "Where the revaluation reserve is shown", "definition": "Under capital and reserves in the Balance Sheet. It is a capital reserve, not a liability, and is not credited to the Profit and Loss Account." }
+  ],
+  "questions": [
+    {
+      "marks": 40,
+      "prompt": "Ashgrove Ltd, at 31/12/2026 (sample data). Prepare the Balance Sheet. Land and buildings: cost €400,000, accumulated depreciation €40,000. Equipment: cost €90,000, accumulated depreciation €36,000. Closing stock €32,000; debtors €28,000 with a provision for bad debts of €1,400; insurance prepaid €1,200; bank €18,200 (positive). Trade creditors €21,000; corporation tax due €14,000; proposed ordinary dividend €9,000; debenture interest due €1,500. 7% debentures €100,000. Ordinary shares at €1: authorised €400,000, issued €250,000. 6% preference shares at €1: authorised €100,000, issued €50,000. General reserve €30,000. Profit and Loss balance €16,500.",
+      "model": "W1 NBV: land and buildings 400,000 − 40,000 = 360,000; equipment 90,000 − 36,000 = 54,000; total cost 490,000, acc dep 76,000, NBV 414,000.\nW2 current assets 32,000 + (28,000 − 1,400) + 1,200 + 18,200 = 78,000.\nW3 creditors 21,000 + 14,000 + 9,000 + 1,500 = 45,500; net current assets 78,000 − 45,500 = 32,500; total net assets 414,000 + 32,500 = 446,500.\nW4 issued capital 250,000 + 50,000 = 300,000; authorised 400,000 + 100,000 = 500,000; capital and reserves 300,000 + 30,000 + 16,500 = 346,500; capital employed 100,000 + 346,500 = 446,500.\n| | Cost € | Acc. dep. € | NBV € |\n| Fixed assets | | | |\n| Land and buildings | 400,000 | 40,000 | 360,000 |\n| Equipment | 90,000 | 36,000 | 54,000 |\n| | --- | --- | --- |\n| | 490,000 | 76,000 | 414,000 |\n| Current assets | | | |\n| Closing stock | | 32,000 | |\n| Debtors | | 28,000 | |\n| Less provision for bad debts | | (1,400) | |\n| Insurance prepaid | | 1,200 | |\n| Bank | | 18,200 | |\n| | | --- | |\n| | | | 78,000 |\n| Creditors: amounts falling due within 1 year | | | |\n| Trade creditors | | 21,000 | |\n| Corporation tax due | | 14,000 | |\n| Proposed ordinary dividend | | 9,000 | |\n| Debenture interest due | | 1,500 | |\n| | | --- | |\n| | | | (45,500) |\n| | | | --- |\n| Net current assets | | | 32,500 |\n| | | | --- |\n| **Total net assets** | | | **446,500** |\n| | | | === |\n| Financed by: | | | |\n| Creditors: amounts falling due after 1 year | | | |\n| 7% debentures | | | 100,000 |\n| Capital and reserves | Authorised € | Issued € | |\n| Ordinary shares at €1 each | 400,000 | 250,000 | |\n| 6% preference shares at €1 each | 100,000 | 50,000 | |\n| | --- | --- | |\n| | 500,000 | 300,000 | |\n| General reserve | | 30,000 | |\n| Profit and Loss balance | | 16,500 | |\n| | | --- | |\n| | | | 346,500 |\n| | | | --- |\n| **Capital employed** | | | **446,500** |\n| | | | === |"
+    },
+    {
+      "marks": 30,
+      "prompt": "A company holds land and buildings at cost €360,000: land €90,000 and buildings €270,000. Buildings are depreciated at 2% of cost per year (straight line); land is not depreciated. Accumulated depreciation at 01/01/2027 is €54,000 (10 years at 5,400). On 01/01/2027 the property is revalued at €520,000, of which the land is €150,000. (a) Prepare the land and buildings account, the provision for depreciation account and the revaluation reserve account. (b) Calculate the depreciation for 2027. (c) Show the fixed assets extract after the revaluation.",
+      "model": "W1 NBV before 360,000 − 54,000 = 306,000; increase in cost 520,000 − 360,000 = 160,000; revaluation reserve 160,000 + 54,000 = 214,000 (check 520,000 − 306,000 = 214,000).\nW2 buildings element 520,000 − 150,000 = 370,000; depreciation 2% × 370,000 = 7,400.\nLand and buildings account:\n| Dr | € | Cr | € |\n| 01/01/2027 Balance b/d | 360,000 | 01/01/2027 Balance c/d | 520,000 |\n| 01/01/2027 Revaluation reserve | 160,000 | | |\n| | --- | | --- |\n| | **520,000** | | **520,000** |\n| | === | | === |\n| 01/01/2027 Balance b/d | 520,000 | | |\nProvision for depreciation account:\n| Dr | € | Cr | € |\n| 01/01/2027 Revaluation reserve | 54,000 | 01/01/2027 Balance b/d | 54,000 |\n| | --- | | --- |\n| | **54,000** | | **54,000** |\n| | === | | === |\nRevaluation reserve account:\n| Dr | € | Cr | € |\n| 01/01/2027 Balance c/d | 214,000 | 01/01/2027 Land and buildings | 160,000 |\n| | | 01/01/2027 Provision for depreciation | 54,000 |\n| | --- | | --- |\n| | **214,000** | | **214,000** |\n| | === | | === |\n| | | 01/01/2027 Balance b/d | 214,000 |\nFixed assets extract after the revaluation:\n| Fixed assets | Cost or valuation € | Acc. dep. € | NBV € |\n| Land and buildings (01/01/2027) | 520,000 | nil | 520,000 |\n| | --- | --- | --- |\n| **Total fixed assets** | **520,000** | nil | **520,000** |\n| | === | | === |\nThe revaluation reserve of €214,000 appears under capital and reserves. The depreciation for 2027 is €7,400 (2% × 370,000; the land is not depreciated)."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain (i) capital employed, (ii) the difference between a reserve and a provision, and (iii) why a revaluation reserve is not profit available as a dividend.",
+      "model": "(i) Capital employed is long-term loans + issued share capital + reserves + Profit and Loss balance; it is not just the amount invested, and it equals total net assets. (ii) A reserve is part of the profit kept in the company, an appropriation of profit that is part of the owners' funds. A provision is made for a liability or likely loss, reduces the asset and is charged as an expense. (iii) A revaluation reserve is an unrealised gain on paper from an increase in the value of an asset, so it is not trading profit and is not credited to the Profit and Loss Account."
+    },
+    {
+      "marks": 6,
+      "prompt": "State where each of these figures from the Profit and Loss Account appears in the Balance Sheet: (i) the closing Profit and Loss balance, (ii) corporation tax charged and unpaid, (iii) depreciation for the year, (iv) the proposed ordinary dividend, (v) the transfer to general reserve.",
+      "model": "(i) Under capital and reserves. (ii) Under creditors: amounts falling due within one year, as taxation due. (iii) Added to the accumulated depreciation in the fixed assets. (iv) Under creditors: amounts falling due within one year. (v) As the general reserve under capital and reserves (opening balance + the transfer)."
+    }
+  ]
+}

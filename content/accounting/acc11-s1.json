@@ -1,0 +1,280 @@
+{
+  "loId": "acc11-s1",
+  "chapterId": "acc11",
+  "subsection": "1. Share capital, reserves and loan capital",
+  "syllabusRef": "8.5.1",
+  "notes": [
+    {
+      "h": "Types of companies",
+      "b": "Until now the owner of the business has been one person. A company is different: it is owned by many shareholders and the law treats it as a person in its own right. This changes who owns the business, who is liable for its debts and how its owners are paid.",
+      "points": [
+        "A company is a separate legal entity (a body the law treats as a person). It owns assets, owes debts and can sue and be sued in its own name, separate from its owners, the shareholders.",
+        "Limited liability means a shareholder can lose no more than the amount he or she has invested (the amount unpaid on the shares held). Personal property is not used to pay the company's debts, which makes investing less risky.",
+        "A private limited company has a name ending \"Ltd\" and cannot offer its shares to the public. A public limited company has a name ending \"plc\" and can offer its shares to the public, so it can raise more capital.",
+        "The natural progression is sole trader, then private company, then public company. A sole trader forms a company to raise more capital, to gain limited liability and to continue after the owner's death.",
+        "The owners of a company are the shareholders, and they receive a dividend (a share of profit paid out to shareholders). A sole trader takes all the profit and is paid by drawings."
+      ],
+      "tip": "Types of company and classes of shares were not found as stand-alone theory questions in the papers searched, so learn them as background to the layouts of the company accounts."
+    },
+    {
+      "h": "Classes of shares and the rights of shareholders",
+      "b": "A company raises capital by selling shares. The course uses two classes of shares, and they differ in risk, in the dividend they receive and in what they get back if the company is wound up (closed down and its assets sold).",
+      "points": [
+        "The two classes on the course are ordinary shares and preference shares.",
+        "Ordinary shareholders carry the risk of the business. They usually have the right to vote at general meetings, and they are repaid last on winding-up, after all creditors and preference shareholders.",
+        "An ordinary dividend is not fixed. It varies with profit and the directors' decision, and may be nothing, which is why ordinary shares carry more risk.",
+        "Preference shareholders receive a fixed percentage dividend (for example 5% preference shares), paid before any ordinary dividend. They usually have no vote and are repaid before ordinary shareholders on winding-up.",
+        "A preference dividend is the fixed percentage × the nominal value of the preference shares, not a share of profit. An ordinary dividend is whatever the company declares.",
+        "Shares have a nominal (par) value, the face value printed on each share, for example €1 each."
+      ],
+      "tip": "A preference dividend is a fixed rate on the nominal value, paid before the ordinary dividend. If asked for an ordinary dividend, explain the dividend, not ordinary shares: who receives it, that it is not fixed, and that it comes out of profit after tax."
+    },
+    {
+      "h": "Issuing shares at par and at a premium",
+      "b": "A company may sell a share for exactly its nominal value or for more. The balance sheet records the two cases differently. This course looks only at the effect of an issue on the balance sheet.",
+      "points": [
+        "Issue at par means shares are issued at their nominal value. The whole amount received is share capital.",
+        "Issue at a premium means shares are issued for more than nominal value, payable in full. The nominal value goes to share capital and the extra, the premium, goes to share premium, a capital reserve.",
+        "Share capital and share premium both rise when shares are issued at a premium, and the cash received is the sum of the two.",
+        "Sample data: 50,000 ordinary shares of €1 issued at €1.30 each, payable in full. Cash received is 65,000; share capital is 50,000 (50,000 × €1); share premium is 15,000 (50,000 × €0.30).",
+        "Share premium is part of shareholders' funds but is not share capital, so show it on its own line and never add it to the share capital line."
+      ]
+    },
+    {
+      "h": "Authorised, issued, called-up and paid-up share capital",
+      "b": "Share capital has four different figures, and each answers a different question. The first is a limit and the other three show how much of the limit has been used and paid for. The table shows all four for one company (sample data).",
+      "table": "| | € | € |\n| Authorised share capital (800,000 shares at €1) | | 800,000 |\n| Issued share capital (500,000 shares at €1) | | 500,000 |\n| Called-up share capital (500,000 × €0.80) | | 400,000 |\n| Paid-up share capital | | 400,000 |",
+      "points": [
+        "Authorised share capital is the maximum nominal value of shares the company is allowed to issue, set in its constitution. It is a limit, not money received, so never add it into the balance sheet total.",
+        "Issued share capital is the nominal value of the shares actually issued to shareholders: 500,000 shares at €1 is 500,000.",
+        "Called-up share capital is the part of the issued capital that the company has asked shareholders to pay: 500,000 × €0.80 is 400,000.",
+        "Paid-up share capital is the part of the called-up capital that shareholders have actually paid. Here they paid all that was called, so it is 400,000.",
+        "In the exam questions on this course, shares issued are fully paid, so issued = called-up = paid-up, and authorised is usually larger.",
+        "Unissued capital (authorised less issued) can be issued later without changing the limit. It is not money and is not in the balance sheet total.",
+        "In the balance sheet the issued figure is the figure added into the total. The authorised capital is shown in an Authorised column beside the issued figure in Capital and Reserves."
+      ],
+      "tip": "Show the authorised capital beside the issued figure in the balance sheet, and add in the issued figure only. The Chief Examiner's Reports note authorised capital being left out of the balance sheet."
+    },
+    {
+      "h": "Reserves, and the difference between reserves and provisions",
+      "b": "A company does not have to pay out all its profit. Profit kept in the business is a reserve. Reserves are easily confused with provisions, and the difference is where each is charged and shown.",
+      "points": [
+        "Reserves are profits (or gains) kept in the business and belonging to the shareholders. They are part of shareholders' funds, shown under Capital and Reserves, and a reserve has a credit balance.",
+        "The purpose is to build strength and show prudence: profit is kept for expansion, replacing assets or bad years, so that the company is not forced to pay out all its profit.",
+        "Revenue reserves come from profit: the general reserve and the retained profit (profit and loss balance). A general reserve is created by a transfer from the appropriation account.",
+        "Capital reserves do not come from trading profit. They are share premium and revaluation reserve, which arises when an asset is revalued upwards.",
+        "A reserve is an appropriation of profit (the profit is divided, not charged as an expense). It does not reduce the profit before it is made, so it is shown below net profit. Never deduct it before net profit.",
+        "A provision is an amount set aside for a liability that may reduce the company's assets, where the outcome is uncertain but some loss is expected, such as provision for bad debts or provision for depreciation.",
+        "A provision is charged in the Profit and Loss Account as an expense, before net profit, so it reduces profit. It is shown as a deduction from the asset (or as a liability).",
+        "Both reserves and provisions are credit balances. A reserve is not cash: it is not a sum of money held in the bank, and transfers between reserves do not change shareholders' funds."
+      ],
+      "tip": "When asked to distinguish a reserve from a provision, compare them point by point (appropriation or expense, after or before net profit, where each is shown) and give an example of each. Two separate definitions are not a comparison."
+    },
+    {
+      "h": "Loan capital and debentures",
+      "b": "Besides shareholders, a company borrows from lenders. Money borrowed for the long term is loan capital, and the commonest form is the debenture. Lenders are not owners, so they are treated differently from shareholders.",
+      "points": [
+        "Loan capital is money borrowed by the company for the long term (due after more than one year): debentures, mortgages and other long-term loans such as a bank loan.",
+        "A debenture is a loan to the company, usually for a fixed number of years, repaid on a stated date or between two stated dates. It is named with its rate, and with its repayment years when the question gives them, for example 8% Debentures 2030/2031 (sample years).",
+        "Debentures carry a fixed rate of interest, for example 6%, paid whether or not the company makes a profit.",
+        "Debentures and mortgages are usually secured on the company's assets, so the lender can claim them if the company does not pay.",
+        "Debenture holders are lenders (creditors), not owners. They have no vote and are not paid a dividend, so debentures are not part of Capital and Reserves.",
+        "Debenture interest = debentures × the rate. It is an expense in the Profit and Loss Account, deducted before net profit before tax. A dividend is an appropriation of profit after tax.",
+        "If interest is unpaid at the year end, the unpaid interest is a current liability (interest due) in the balance sheet.",
+        "More loan capital means more fixed interest to pay, so a greater risk to profit. Gearing is calculated in the chapter on interpretation of accounts."
+      ],
+      "tip": "If asked to explain a debenture, say it is a long-term loan, say the rate of interest is fixed, and give the repayment years. Debenture interest is paid before tax and dividends after tax, so don't mix them."
+    },
+    {
+      "h": "Sources of capital and shareholders' funds",
+      "b": "Capital employed is the long-term money a company uses, and it comes from three sources. Adding the right items together gives two totals that every company balance sheet must show.",
+      "points": [
+        "The sources of capital are share capital (ordinary and preference), reserves (share premium, revaluation reserve, general reserve, retained profit) and loan capital (debentures, mortgages, long-term loans).",
+        "Shareholders' funds = share capital + share premium + reserves + retained profit (profit and loss balance).",
+        "Capital employed = shareholders' funds + loan capital = fixed assets + net current assets (total assets less current liabilities). Both sides give the same figure, which is why the balance sheet balances.",
+        "Proposed dividend and taxation owing at the year end are current liabilities (creditors due within one year), not part of Capital and Reserves, because they are owed and will soon be paid.",
+        "Retained profit at the end of the year = balance at start + retained profit for the year, and equals the retained profit figure in the balance sheet."
+      ],
+      "tip": "Give tax owing as a creditor due within one year, because the Chief Examiner's Reports note it being left out. If asked for capital employed, say shareholders' funds plus loan capital."
+    },
+    {
+      "h": "The appropriation section of the Profit and Loss Account",
+      "b": "After the trading profit is found, the company pays interest and tax and then divides what is left. This is the appropriation section. The sample data (invented company): net profit before interest and tax 150,000; 6% debentures of 200,000 with interest paid in full; taxation 12,000; preference shares 100,000 at 6%; ordinary dividend proposed 12,000; transfer to general reserve 20,000; retained profit at start of year 102,000.",
+      "table": "| | € | € |\n| Net profit before interest and tax | | 150,000 |\n| Less debenture interest (6% × €200,000) | | 12,000 |\n| | | --- |\n| Net profit before tax | | 138,000 |\n| Less taxation | | 12,000 |\n| | | --- |\n| Net profit after tax | | 126,000 |\n| Less preference dividend (6% × €100,000) | | 6,000 |\n| Less ordinary dividend | | 12,000 |\n| Less transfer to general reserve | | 20,000 |\n| | | --- |\n| Retained profit for the year | | 88,000 |\n| Add retained profit at start of year | | 102,000 |\n| | | --- |\n| **Retained profit at end of year** | | **190,000** |\n| | | === |",
+      "points": [
+        "W1 Debenture interest: 6% × 200,000 = 12,000. It is an expense, so it is taken off before tax is found: 150,000 − 12,000 = 138,000.",
+        "W2 Taxation of 12,000 is deducted next: 138,000 − 12,000 = 126,000 net profit after tax.",
+        "W3 Preference dividend: 6% × 100,000 = 6,000. It is a fixed rate on the nominal value, not a share of profit. The ordinary dividend is 12,000, as proposed.",
+        "W4 The transfer to general reserve of 20,000 is an appropriation, not an expense, so it comes below net profit after tax.",
+        "W5 Retained profit for the year: 126,000 − 6,000 − 12,000 − 20,000 = 88,000.",
+        "W6 Retained profit at end of year: 88,000 + 102,000 = 190,000. This is the figure that goes in the balance sheet."
+      ],
+      "tip": "Work the preference dividend from the shares (rate × nominal value), then roll the retained profit balance forward from the start of the year. Wrong dividends, general reserve and profit and loss balance are errors the Chief Examiner's Reports record."
+    },
+    {
+      "h": "The company balance sheet",
+      "b": "The balance sheet is laid out vertically. The top part finds capital employed from the assets and creditors due within one year. The bottom part, headed Financed by, shows where that capital came from. Sample data, the same company at the end of year 1.",
+      "table": "| | Authorised € | € | € |\n| Fixed assets (net book value) | | | 760,000 |\n| Current assets: | | | |\n| Stock | | 80,000 | |\n| Debtors | | 70,000 | |\n| Bank | | 60,000 | |\n| | | --- | |\n| | | **210,000** | |\n| Less creditors: amounts falling due within one year | | | |\n| Trade creditors | | 50,000 | |\n| Taxation | | 12,000 | |\n| Proposed dividends | | 18,000 | |\n| | | --- | |\n| | | **80,000** | |\n| Net current assets | | | 130,000 |\n| | | | --- |\n| **Capital employed** | | | **890,000** |\n| | | | === |\n| Financed by: | | | |\n| Creditors: amounts falling due after more than one year | | | |\n| 6% Debentures (2030/2031) | | | 200,000 |\n| Capital and reserves | | | |\n| Ordinary shares at €1 each, issued | 500,000 | 300,000 | |\n| 6% Preference shares at €1 each, issued | 200,000 | 100,000 | |\n| Share premium | | 40,000 | |\n| General reserve | | 60,000 | |\n| Retained profit | | 190,000 | |\n| | | --- | |\n| Shareholders' funds | | | 690,000 |\n| | | | --- |\n| **Capital employed** | | | **890,000** |\n| | | | === |",
+      "points": [
+        "Current assets 80,000 + 70,000 + 60,000 = 210,000. Creditors due within one year 50,000 + 12,000 + 18,000 = 80,000, so net current assets are 130,000.",
+        "Capital employed = fixed assets 760,000 + net current assets 130,000 = 890,000.",
+        "Under Financed by, loan capital comes first. The debentures are named with the rate and the repayment years, here 6% Debentures (2030/2031), under creditors due after more than one year.",
+        "Capital and Reserves has an Authorised column beside the issued figures. Only the issued figures are added: 300,000 + 100,000 + 40,000 + 60,000 + 190,000 = 690,000, the shareholders' funds.",
+        "The proposed dividends of 18,000 (preference 6,000 + ordinary 12,000) are a current liability. The general reserve of 60,000 is the opening 40,000 plus the 20,000 transferred.",
+        "The Financed by total is 200,000 + 690,000 = 890,000, which equals the capital employed above. The two parts must agree."
+      ],
+      "tip": "Show the debentures as loan capital, not inside Capital and Reserves, and name them with their rate and years where the question gives them. Show the authorised capital beside the issued figure, and add in the issued figure only."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Limited liability",
+      "definition": "A shareholder can lose no more than the amount paid, or still owed, on his or her shares; personal property is not used to pay the company's debts."
+    },
+    {
+      "term": "Private limited company",
+      "definition": "A company whose name ends \"Ltd\" and which cannot offer its shares to the public."
+    },
+    {
+      "term": "Public limited company",
+      "definition": "A company whose name ends \"plc\" and which can offer its shares to the public."
+    },
+    {
+      "term": "Ordinary shares",
+      "definition": "Shares whose holders carry the risk, usually have a vote, receive a dividend that is not fixed and are repaid last on winding-up."
+    },
+    {
+      "term": "Preference shares",
+      "definition": "Shares that receive a fixed percentage dividend, paid before any ordinary dividend, usually carry no vote and are repaid before ordinary shares on winding-up."
+    },
+    {
+      "term": "Preference dividend",
+      "definition": "A fixed percentage of the nominal value of the preference shares, paid before the ordinary dividend."
+    },
+    {
+      "term": "Share premium",
+      "definition": "The amount received for shares above their nominal value; it is a capital reserve and part of shareholders' funds, shown on its own line."
+    },
+    {
+      "term": "Authorised share capital",
+      "definition": "The maximum nominal value of shares the company is allowed to issue, set in its constitution; a limit, not money received."
+    },
+    {
+      "term": "Issued share capital",
+      "definition": "The nominal value of the shares actually issued to shareholders; this is the figure added into the balance sheet."
+    },
+    {
+      "term": "Called-up share capital",
+      "definition": "The part of the issued capital that the company has asked shareholders to pay."
+    },
+    {
+      "term": "Paid-up share capital",
+      "definition": "The part of the called-up capital that shareholders have actually paid."
+    },
+    {
+      "term": "Reserve",
+      "definition": "Profit or gain kept in the business and belonging to the shareholders; an appropriation of profit, shown in Capital and Reserves, with a credit balance."
+    },
+    {
+      "term": "Provision",
+      "definition": "An amount set aside for a liability that may reduce the company's assets, charged in the Profit and Loss Account as an expense before net profit."
+    },
+    {
+      "term": "Debenture",
+      "definition": "A loan to the company, usually for a fixed number of years, with a fixed rate of interest, repaid on a stated date or between two stated dates."
+    },
+    {
+      "term": "Loan capital",
+      "definition": "Money borrowed by the company for the long term (due after more than one year), such as debentures, mortgages and bank loans."
+    },
+    {
+      "term": "Shareholders' funds",
+      "definition": "Share capital + share premium + reserves + retained profit (profit and loss balance)."
+    },
+    {
+      "term": "Capital employed",
+      "definition": "Shareholders' funds + loan capital, which equals fixed assets + net current assets."
+    },
+    {
+      "term": "Retained profit",
+      "definition": "The profit and loss balance: profit kept in the business, equal to the balance at the start plus the retained profit for the year."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Revenue reserves and capital reserves: examples",
+      "definition": "Revenue reserves come from profit: general reserve and retained profit. Capital reserves do not come from trading profit: share premium and revaluation reserve."
+    },
+    {
+      "term": "Reserve v provision: when and where",
+      "definition": "A reserve is an appropriation made after net profit and shown in Capital and Reserves. A provision is an expense made before net profit and shown as a deduction from an asset or as a liability."
+    },
+    {
+      "term": "Debenture interest formula",
+      "definition": "Debenture interest = debentures × the rate. It is an expense deducted before net profit before tax."
+    },
+    {
+      "term": "Preference dividend formula",
+      "definition": "Preference dividend = fixed percentage × nominal value of the preference shares."
+    },
+    {
+      "term": "Where debentures go in the balance sheet",
+      "definition": "Under Financed by, as creditors due after more than one year (loan capital), named with their rate and repayment years. They are not part of Capital and Reserves."
+    },
+    {
+      "term": "Where taxation owing and proposed dividends go",
+      "definition": "In creditors: amounts falling due within one year (current liabilities), not in Capital and Reserves."
+    },
+    {
+      "term": "Issue of shares at a premium: effect",
+      "definition": "Share capital rises by the nominal value; share premium rises by the extra; cash rises by the sum of the two."
+    },
+    {
+      "term": "Appropriation section: order of steps",
+      "definition": "Net profit before interest and tax, less debenture interest, less taxation = net profit after tax; less preference dividend, ordinary dividend and transfer to general reserve = retained profit for the year; add retained profit at start = retained profit at end."
+    },
+    {
+      "term": "Shareholders' funds: what is added",
+      "definition": "Issued share capital + share premium + reserves + retained profit. The authorised capital is not added."
+    },
+    {
+      "term": "Capital employed: two ways to find it",
+      "definition": "Shareholders' funds + loan capital, or fixed assets + net current assets (total assets less current liabilities)."
+    },
+    {
+      "term": "Debenture holder v shareholder",
+      "definition": "A debenture holder is a lender: fixed interest, no vote, no dividend, and a claim on assets. A shareholder is an owner and receives a dividend out of profit after tax."
+    },
+    {
+      "term": "Reserves are not cash",
+      "definition": "A reserve is not a sum of money held in the bank; the assets it is backed by are in the balance sheet."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Prepare the appropriation section of the Profit and Loss Account for the year from these figures (sample data): net profit before interest and tax 96,000; 8% debentures 150,000, interest paid in full; taxation 14,000; 5% preference shares 80,000 (dividend proposed); ordinary dividend proposed 10,000; transfer to general reserve 15,000; retained profit at start of year 33,000.",
+      "model": "| | € | € |\n| Net profit before interest and tax | | 96,000 |\n| Less debenture interest (8% × €150,000) | | 12,000 |\n| | | --- |\n| Net profit before tax | | 84,000 |\n| Less taxation | | 14,000 |\n| | | --- |\n| Net profit after tax | | 70,000 |\n| Less preference dividend (5% × €80,000) | | 4,000 |\n| Less ordinary dividend | | 10,000 |\n| Less transfer to general reserve | | 15,000 |\n| | | --- |\n| Retained profit for the year | | 41,000 |\n| Add retained profit at start of year | | 33,000 |\n| | | --- |\n| **Retained profit at end of year** | | **74,000** |\n| | | === |\nW1 Debenture interest: 8% × 150,000 = 12,000. It is an expense, deducted before tax.\nW2 Preference dividend: 5% × 80,000 = 4,000, a fixed rate on the nominal value.\nW3 Net profit after tax 70,000 − 4,000 − 10,000 − 15,000 = 41,000; 41,000 + 33,000 = 74,000. The transfer to reserve is an appropriation, not an expense."
+    },
+    {
+      "marks": 12,
+      "prompt": "Prepare the balance sheet of the company at the end of the year, showing how capital employed is financed. Sample data: fixed assets at net book value 520,000; stock 60,000; debtors 50,000; bank 30,000; trade creditors 40,000; taxation owing 9,000; proposed ordinary dividend 11,000; 7% debentures (2031/2032) 150,000; authorised 400,000 ordinary shares of €1, issued 250,000; share premium 30,000; revaluation reserve 50,000; retained profit 120,000.",
+      "model": "| | Authorised € | € | € |\n| Fixed assets (net book value) | | | 520,000 |\n| Current assets: | | | |\n| Stock | | 60,000 | |\n| Debtors | | 50,000 | |\n| Bank | | 30,000 | |\n| | | --- | |\n| | | **140,000** | |\n| Less creditors: amounts falling due within one year | | | |\n| Trade creditors | | 40,000 | |\n| Taxation | | 9,000 | |\n| Proposed dividend | | 11,000 | |\n| | | --- | |\n| | | **60,000** | |\n| Net current assets | | | 80,000 |\n| | | | --- |\n| **Capital employed** | | | **600,000** |\n| | | | === |\n| Financed by: | | | |\n| Creditors: amounts falling due after more than one year | | | |\n| 7% Debentures (2031/2032) | | | 150,000 |\n| Capital and reserves | | | |\n| Ordinary shares at €1 each, issued | 400,000 | 250,000 | |\n| Share premium | | 30,000 | |\n| Revaluation reserve | | 50,000 | |\n| Retained profit | | 120,000 | |\n| | | --- | |\n| Shareholders' funds | | | 450,000 |\n| | | | --- |\n| **Capital employed** | | | **600,000** |\n| | | | === |\nW1 Current assets 60,000 + 50,000 + 30,000 = 140,000.\nW2 Current liabilities 40,000 + 9,000 + 11,000 = 60,000; net current assets 80,000.\nW3 Capital employed 520,000 + 80,000 = 600,000.\nW4 Shareholders' funds 250,000 + 30,000 + 50,000 + 120,000 = 450,000; plus debentures 150,000 = 600,000. Authorised capital is shown beside the issued figure and is not added."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between a reserve and a provision. Give one example of each.",
+      "model": "A reserve is an appropriation of profit: profit kept in the business, made after net profit, not an expense, and shown in Capital and Reserves as part of shareholders' funds. A provision is an amount set aside for a possible loss and is charged to the Profit and Loss Account as an expense before net profit, so it reduces profit; it is shown as a deduction from an asset or as a liability. Both are credit balances. Example of a reserve: general reserve. Example of a provision: provision for bad debts."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain (i) a debenture, (ii) a preference dividend, (iii) ordinary share capital issued.",
+      "model": "(i) A debenture is a long-term loan to the company, repaid on a stated date or between two stated dates, which carries a fixed rate of interest paid whether or not the company makes a profit. It is usually secured on the company's assets. (ii) A preference dividend is a fixed percentage of the nominal value of the preference shares, paid before any ordinary dividend. (iii) Ordinary share capital issued is the nominal value of the ordinary shares actually issued to shareholders."
+    },
+    {
+      "marks": 4,
+      "prompt": "A company issues 40,000 ordinary shares of €1 each at €1.50, payable in full. State the effect on share capital and on share premium.",
+      "model": "Share capital rises by 40,000 (40,000 × €1). Share premium rises by 20,000 (40,000 × €0.50). The total cash received is 60,000."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+## acc26-s1
+- acc26-s1 §4, line 88: "worth 8 marks in the 2017 paper" → a mark figure from a paper; CHECK_BRIEF item 5 bars figures from a paper in "What exams ask". Correction: remove "worth 8 marks in the 2017 paper" and say the theory part is a short explanation.
+- acc26-s1 line 5 (Prepared by): "The cash budget is a separate chapter" → the outline puts "Cash budgeting." in the acc26 §3 Syllabus bullet (acc26 §3, [8.10 I15]), so cash budgeting is in this chapter's scope. Correction: say cash budgeting is covered in this chapter, or name the chapter that owns it.
+
+## acc26-s2
+- acc26-s2 §4, line 374: "In 2017 the marks were about 20 for sales, 16 each for production and usage, 10 each for purchases and labour" and "theory part (8 marks in 2017)" → mark figures from a paper; CHECK_BRIEF item 5 bars figures from a paper in "What exams ask". Correction: drop the mark figures and describe the mark spread in words only (for example, sales carries the most marks).
+- acc26-s2 §4, line 375: "In 2025, all stocks were to rise by 10% from opening levels" → a paper figure (10%); CHECK_BRIEF item 5 bars it. The supplied 2025 HL scheme does show all stocks at 10% above opening, so the fact is right but the figure must go. Correction: "all stocks rise by a stated percentage from opening levels".
+- acc26-s2 line 5 (Prepared by): "The cash budget is its own chapter" → the outline puts "Cash budgeting." in the acc26 §3 Syllabus bullet ([8.10 I15]), so it is in this chapter's scope. Correction: say cash budgeting is covered here, or name the chapter that owns it.
+
+## Level note (not a problem; the [HL] tag is not added)
+- Principal budget factor (acc26-s1 §2, E1–E5), master budget (acc26-s2 G1–G4) and unit-cost valuation of closing stock (acc26-s2 C4, T3): in the supplied sources these appear only at Higher Level. Evidence: 2025 HL scheme (e)(i) principal budget factor and (d) unit cost of closing stock; the 2025 OL scheme has neither; 2011 HL and 2020 HL master budget (as cited in acc26-s2 §4 and the input file). The outline marks none of them [HL], and CHECK_BRIEF items 4 and 16 allow [HL] only where the outline marks it, so none of these items can be tagged [HL] until the outline is changed.
+
+## Checked (no other problems found)
+- acc26-s1: all 30 numbered items (A1–F4), the order-of-preparation chart (9 steps), the 6 checked-fact rows, the 9 traps, the 6 "What exams ask" bullets and the 4 practice questions. The principal budget factor examples and the uncontrollable cost example match the 2025 HL scheme (e)(i)–(ii). The "E4" sales-capacity formula (sales ≤ production + opening stock − closing stock) is correct.
+- acc26-s2: all 48 numbered items (L1–R6), the 14 traps, the 5 checked-fact rows, the 5 "What exams ask" bullets (other than the two figures above) and the 5 practice questions.
+- acc26-s2 worked tables 1–12 and their W1–W5 workings were recomputed with python3: sales 320,000; production 5,100 and 1,950; usage 23,100 kg and 16,050 kg; purchases 23,500 kg and 15,850 kg, €94,550; labour 9,000 hours, €108,000; overhead €45,000 (€5 per hour); materials used €94,350; cost of manufacture €247,350; unit costs €29 and €51; closing stock €22,150; non-factory expenses €46,400; cost of sales €245,600; gross profit €74,400; net profit €26,400 (FIFO check agrees); balance sheet net assets and capital both €104,400; growth budget (table 12) purchases €345,000. All agree. Layouts of the sales, production, purchases, production cost (manufacturing), unit-cost, trading account and balance sheet match the supplied 2025 HL and OL schemes.
+- Practice questions (acc26-s2 §5 items 1–5) recomputed: all agree.
+- Not verifiable from supplied files (not flagged): the NCCA Teacher Guidelines 5.18 wording, the 2003–2018 CER attributions beyond the input file's CER paragraphs, the 2017 paper's mark split. Sample business names ("Lakeside Mouldings", "Cabin Crates Ltd") are not shown to be real; not flagged.
+
+Counts: acc26-s1 64 items checked, 2 problems. acc26-s2 89 items checked (including 12 recomputed tables), 3 problems.

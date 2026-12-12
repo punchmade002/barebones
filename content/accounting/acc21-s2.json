@@ -1,0 +1,213 @@
+{
+  "loId": "acc21-s2",
+  "chapterId": "acc21",
+  "subsection": "2. The cash flow statement and what it shows",
+  "syllabusRef": "8.8",
+  "notes": [
+    {
+      "h": "The method and the FRS 1 headings",
+      "b": "The cash flow statement starts from operating profit and then lists every other cash flow under standard headings. Learning the headings in order gives you the frame for every question.",
+      "points": [
+        "The statement is prepared by the indirect method: it starts from operating profit (through the reconciliation) and lists the other cash flows under the FRS 1 headings.",
+        "The data come from the opening and closing Balance Sheets, the Profit and Loss Account extract and any additional information. Compare the two Balance Sheets, and use ledger accounts or workings where a figure is not given.",
+        "The seven headings the SEC schemes print, in order: 1 operating activities; 2 returns on investments and servicing of finance; 3 taxation; 4 capital expenditure and financial investment; 5 equity dividends paid; 6 management of liquid resources; 7 financing.",
+        "After equity dividends paid comes a subtotal, net cash outflow before liquid resources and financing (or net cash inflow if positive). Management of liquid resources and financing follow it.",
+        "Ordinary Level papers give a list of headings to use. A heading with no cash flow, for example no liquid resources, is left out.",
+        "The papers say Return on Investment and Servicing of Finance in some years and Returns on investments and servicing of finance in others, so use the wording on the paper. The teacher guidelines also use investing activities for the heading that holds fixed assets.",
+        "Layout: a vertical statement, with each heading followed by its lines. Items inside a heading go in one column and the heading's subtotal in the next. Outflows are in brackets.",
+        "Operating activities holds one line, net cash inflow from operating activities, taken from the reconciliation. The last line is the increase or decrease in cash for the year."
+      ],
+      "tip": "Decide the direction of each line from the Balance Sheet change: a fall in debentures is a repayment (an outflow) and a rise in share capital is an issue (an inflow)."
+    },
+    {
+      "h": "What goes under each heading and how to find the figure",
+      "b": "Most figures are not given directly. You find them from the Balance Sheets or from a ledger account, using a short formula for each heading.",
+      "points": [
+        "Returns on investments and servicing of finance holds interest paid (an outflow) and investment income received (an inflow). If interest is owing at either year end, interest paid = opening interest due + interest charged − closing interest due.",
+        "Taxation: tax paid = opening tax owing + tax charge for the year − closing tax owing, using the taxation account. The charge is in the Profit and Loss Account, and the tax owing is under creditors in the Balance Sheets.",
+        "Capital expenditure and financial investment: payments to acquire fixed assets (outflow) = closing cost − opening cost + cost of assets sold. Receipts from sales (inflow) = the proceeds of the disposal (cost − provision ± profit or loss).",
+        "Equity dividends paid: dividends paid to ordinary shareholders (outflow). If a dividend is owing at either year end, dividends paid = opening dividend owing + dividends in the Profit and Loss Account − closing dividend owing, the same method as tax.",
+        "Management of liquid resources: purchase of government securities (outflow) or their sale (inflow).",
+        "Financing: issue of ordinary shares = closing share capital − opening, and share premium = closing − opening; both are inflows. Issues of debentures or loans are inflows. Repayment of debentures or loans (outflow) = opening − closing balance.",
+        "Depreciation, provisions, revaluation and transfers to reserves never appear in the statement, because no cash moves.",
+        "If a question gives only the change in retained profit, rebuild the Profit and Loss Account extract to find the interest, tax, dividends and operating profit."
+      ],
+      "tip": "Tax paid is not the tax charge, so use the taxation account. Purchase of fixed assets is the change in cost, not in net book value, so leave the depreciation out. When shares are issued, the share premium is a financing inflow too."
+    },
+    {
+      "h": "Worked example: the Balance Sheets and workings",
+      "b": "Sample data for a company's year ended 31/12/2026: operating profit €110,000; interest paid €8,000 (none owing); taxation charge €24,000; dividends paid €30,000 (none owing). The Profit and loss balance was €20,000 at 01/01/2026 and €68,000 at 31/12/2026. The Balance Sheets follow.",
+      "points": [
+        "W1: depreciation charge = 90,000 − 70,000 = 20,000 (no disposals).",
+        "W2: tax paid = 20,000 + 24,000 − 24,000 = 20,000, from the taxation account.",
+        "W3: purchase of land and buildings = 520,000 − 400,000 = 120,000.",
+        "W4: shares issued = 300,000 − 250,000 = 50,000; share premium = 10,000 − 0 = 10,000; debentures repaid = 100,000 − 70,000 = 30,000.",
+        "W5: stock increased by 46,000 − 40,000 = 6,000; debtors decreased by 32,000 − 28,000 = 4,000; creditors increased by 31,000 − 25,000 = 6,000.",
+        "Interest paid (8,000) and dividends paid (30,000) are given, with none owing, so each is the amount paid."
+      ],
+      "table": "| | 31/12/2026 € | 31/12/2025 € |\n| Land and buildings at cost | 520,000 | 400,000 |\n| Less provision for depreciation | (90,000) | (70,000) |\n| Net fixed assets | **430,000** | **330,000** |\n| Stock | 46,000 | 40,000 |\n| Debtors | 28,000 | 32,000 |\n| Bank | 0 | 13,000 |\n| Current assets | **74,000** | **85,000** |\n| Creditors | 31,000 | 25,000 |\n| Taxation | 24,000 | 20,000 |\n| Bank overdraft | 1,000 | 0 |\n| Current liabilities | **56,000** | **45,000** |\n| Net current assets | **18,000** | **40,000** |\n| Total net assets | **448,000** | **370,000** |\n| 8% debentures | 70,000 | 100,000 |\n| Ordinary share capital | 300,000 | 250,000 |\n| Share premium | 10,000 | 0 |\n| Profit and loss account | 68,000 | 20,000 |\n| Capital employed | **448,000** | **370,000** |"
+    },
+    {
+      "h": "Worked example: the reconciliation that opens the statement",
+      "b": "The first heading's figure comes from the reconciliation of operating profit. Here it is built from the workings above: operating profit of €110,000 adjusted for depreciation and the movements in stock, debtors and creditors.",
+      "points": [
+        "Add depreciation of 20,000 (W1), because it reduced profit but used no cash.",
+        "Stock increased by 6,000, so deduct it. Debtors decreased by 4,000, so add it. Creditors increased by 6,000, so add it.",
+        "The result, 134,000, is carried to the top of the cash flow statement under operating activities."
+      ],
+      "table": "| | € | € |\n| Operating profit | | 110,000 |\n| Add: Depreciation | | 20,000 |\n| Increase in stock | | (6,000) |\n| Decrease in debtors | | 4,000 |\n| Increase in creditors | | 6,000 |\n| | | --- |\n| Net cash inflow from operating activities | | **134,000** |\n| | | === |"
+    },
+    {
+      "h": "Worked example: a complete cash flow statement",
+      "b": "This is the cash flow statement for the year ended 31/12/2026, built from the reconciliation figure and the workings. Each heading is shown with its label, and each outflow is in brackets.",
+      "points": [
+        "Operating activities: 134,000 from the reconciliation. Interest paid (8,000), tax paid (20,000) from W2, purchase of land and buildings (120,000) from W3 and dividends paid (30,000) follow, each under its own heading.",
+        "The subtotal is 134,000 − 8,000 − 20,000 − 120,000 − 30,000 = (44,000), a net cash outflow before liquid resources and financing.",
+        "Financing, from W4: shares issued 50,000, share premium 10,000 and debentures repaid (30,000). These are listed in the first column and total 30,000 in the next.",
+        "The final line: (44,000) + 30,000 = (14,000), a decrease in cash. The depreciation does not appear here, because it is in the reconciliation."
+      ],
+      "table": "| | € | € |\n| Operating activities | | |\n| Net cash inflow from operating activities | | 134,000 |\n| Returns on investments and servicing of finance | | |\n| Interest paid | | (8,000) |\n| Taxation | | |\n| Tax paid | | (20,000) |\n| Capital expenditure and financial investment | | |\n| Purchase of land and buildings | | (120,000) |\n| Equity dividends paid | | |\n| Dividends paid | | (30,000) |\n| | | --- |\n| Net cash outflow before liquid resources and financing | | (44,000) |\n| Financing | | |\n| Issue of ordinary share capital | 50,000 | |\n| Share premium | 10,000 | |\n| Repayment of debentures | (30,000) | |\n| | --- | |\n| | | 30,000 |\n| | | --- |\n| Decrease in cash | | **(14,000)** |\n| | | === |"
+    },
+    {
+      "h": "Checking the statement against the bank figure",
+      "b": "A cash flow statement can be proved. The increase or decrease in cash must agree with the change in the bank figures in the Balance Sheets, so you always know whether your answer is right.",
+      "points": [
+        "Cash is the bank balance less any overdraft, so the increase or decrease in cash must agree with the change between the opening and closing bank figures in the Balance Sheets.",
+        "An overdraft is negative cash. A closing overdraft makes the closing cash figure negative, and the decrease in cash is the difference between the opening bank balance and that negative figure.",
+        "In the example, a bank balance of 13,000 less the decrease of 14,000 leaves an overdraft of 1,000, which agrees with the Balance Sheet.",
+        "If the check does not agree, one flow is missing, wrong or has the wrong sign. Check the direction of each flow first.",
+        "Show workings (W1, W2 …) for each figure that is not given: tax paid, fixed asset purchases, the depreciation charge, share issues and the like. Method marks are awarded."
+      ],
+      "table": "| | € |\n| Bank at 31/12/2025 | 13,000 |\n| Decrease in cash | (14,000) |\n| | --- |\n| Bank overdraft at 31/12/2026 | **(1,000)** |\n| | === |",
+      "tip": "Check your final figure against the bank balances. A bank overdraft is negative cash, so do not put it under financing or add it as a loan."
+    },
+    {
+      "h": "Worked example: the taxation account to find tax paid",
+      "b": "Tax paid is not the same as the tax charge. The taxation account shows what was owing at the start, what was charged to profit and what was owing at the end, so the amount paid is the balancing figure.",
+      "points": [
+        "Tax owing at the start was €20,000, the charge for the year was €24,000 and tax owing at the end was €24,000.",
+        "The €20,000 owing at the start is paid in the year, so the bank is the balancing figure on the debit side: 20,000 + 24,000 − 24,000 = 20,000.",
+        "The €24,000 charge comes from the Profit and Loss Account, and the tax owing is found under creditors in the Balance Sheets. The €20,000 is then shown as an outflow under taxation."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Bank (tax paid) | 20,000 | Balance b/d | 20,000 |\n| Balance c/d | 24,000 | Profit and Loss (charge for the year) | 24,000 |\n| | --- | | --- |\n| | **44,000** | | **44,000** |\n| | === | | === |\n| | | Balance b/d | 24,000 |"
+    },
+    {
+      "h": "Reconciliation of net cash flow to movement in net debt",
+      "b": "The statement ends with a short reconciliation showing how the year's cash flow changed the company's net debt. This reconciliation is asked as the last part of the answer on papers at both levels, so practise it with the statement.",
+      "points": [
+        "Net debt is borrowings (debentures and loans) less cash at bank. A negative figure is shown in brackets.",
+        "Layout: increase in cash (or decrease, bracketed); add cash used to buy liquid resources; deduct cash received from new debentures or loans, or add the repayment of debentures. This gives the change in net debt. Then net debt at the start and at the end, in brackets.",
+        "In the example, net debt at 31/12/2025 = debentures 100,000 − bank 13,000 = 87,000. At 31/12/2026 it is debentures 70,000 + overdraft 1,000 = 71,000.",
+        "The decrease in cash of (14,000) plus debentures repaid of 30,000 gives a change in net debt of 16,000, a fall, so net debt moves from 87,000 to 71,000.",
+        "Check the closing figure against borrowings less bank at the end of the year, because the two must agree."
+      ],
+      "table": "| | € | € |\n| Decrease in cash | | (14,000) |\n| Debentures repaid | | 30,000 |\n| | | --- |\n| Change in net debt | | 16,000 |\n| Net debt at 31/12/2025 | | (87,000) |\n| | | --- |\n| Net debt at 31/12/2026 | | **(71,000)** |\n| | | === |",
+      "tip": "Net debt is a negative number, shown in brackets. A fall in net debt is an improvement."
+    },
+    {
+      "h": "Worked example: a statement with investment income, a disposal and liquid resources",
+      "b": "Here the cash flows are given, and the statement uses more of the headings: investment income received, the sale of fixed assets and the purchase of government securities. Net cash inflow from operating activities is €90,000.",
+      "points": [
+        "Interest paid (6,000) and investment income received 1,500 sit under returns on investments and servicing of finance, so the heading's subtotal is (4,500).",
+        "Tax paid is (15,000). Payments to acquire fixed assets (50,000) and receipts from the sale of fixed assets 4,000 give a subtotal of (46,000). Dividends paid are (20,000).",
+        "Subtotal: 90,000 − 4,500 − 15,000 − 46,000 − 20,000 = 4,500, a net cash inflow before liquid resources and financing.",
+        "The purchase of government securities (10,000) goes under management of liquid resources, which sits before financing.",
+        "Financing: debentures issued 25,000 and ordinary shares issued 15,000 give 40,000. Final line: 4,500 − 10,000 + 40,000 = 34,500, an increase in cash."
+      ],
+      "table": "| | € | € |\n| Operating activities | | |\n| Net cash inflow from operating activities | | 90,000 |\n| Returns on investments and servicing of finance | | |\n| Interest paid | (6,000) | |\n| Investment income received | 1,500 | |\n| | --- | |\n| | | (4,500) |\n| Taxation | | |\n| Tax paid | | (15,000) |\n| Capital expenditure and financial investment | | |\n| Payments to acquire fixed assets | (50,000) | |\n| Receipts from sale of fixed assets | 4,000 | |\n| | --- | |\n| | | (46,000) |\n| Equity dividends paid | | |\n| Dividends paid | | (20,000) |\n| | | --- |\n| Net cash inflow before liquid resources and financing | | 4,500 |\n| Management of liquid resources | | |\n| Purchase of government securities | | (10,000) |\n| Financing | | |\n| Issue of debentures | 25,000 | |\n| Issue of ordinary share capital | 15,000 | |\n| | --- | |\n| | | 40,000 |\n| | | --- |\n| Increase in cash | | **34,500** |\n| | | === |"
+    },
+    {
+      "h": "The abridged Profit and Loss Account to find operating profit",
+      "b": "At Ordinary Level the operating profit is given, but Higher Level questions ask for an abridged (shortened) Profit and Loss Account to ascertain it. You work backwards from the change in the Profit and loss balance.",
+      "points": [
+        "Layout, in order: operating profit; investment income received (if any); debenture interest (bracketed); profit before tax; taxation; profit after tax; dividends; retained profit; profit and loss balance at the start; profit and loss balance at the end.",
+        "Working back: retained profit = closing profit and loss balance − opening; profit after tax = retained profit + dividends; profit before tax = profit after tax + tax charge; operating profit = profit before tax + interest − investment income. This works only with no transfers to reserves.",
+        "The tax charge, dividends, interest and investment income come from the question's data. The tax charge may be found from tax paid and the opening and closing tax owing.",
+        "Sample data: the Profit and loss balance rose from €20,000 to €68,000, with dividends €30,000, taxation charge €24,000 and interest €8,000. W1: retained profit = 68,000 − 20,000 = 48,000. W2: profit after tax = 48,000 + 30,000 = 78,000.",
+        "W3: profit before tax = 78,000 + 24,000 = 102,000. W4: operating profit = 102,000 + 8,000 = 110,000, the figure used in the first worked example."
+      ],
+      "table": "| | € | € |\n| Operating profit | | 110,000 |\n| Debenture interest | | (8,000) |\n| | | --- |\n| Profit before tax | | 102,000 |\n| Taxation | | (24,000) |\n| | | --- |\n| Profit after tax | | 78,000 |\n| Dividends paid | | (30,000) |\n| | | --- |\n| Retained profit | | 48,000 |\n| Profit and loss balance at 01/01/2026 | | 20,000 |\n| | | --- |\n| Profit and loss balance at 31/12/2026 | | **68,000** |\n| | | === |",
+      "tip": "Operating profit is the figure before interest, tax and dividends, so do not start the reconciliation from retained profit. Work back to it as shown."
+    },
+    {
+      "h": "Reading the statement to advise management (Higher Level only)",
+      "b": "Higher Level questions ask you to use the statement to advise management on the company's financial position. Read it heading by heading, and judge each part by comparing figures.",
+      "points": [
+        "Read the statement heading by heading: where cash came from (operations, share issues, borrowing, sale of assets) and where it went (interest, tax, dividends, fixed assets, repaying debt).",
+        "Compare net cash from operating activities with operating profit. Cash above profit means the profit is backed by cash; cash below profit warns of cash tied up in stock or debtors.",
+        "Ask whether operations fund the investment and dividends. Compare net cash from operating activities with interest, tax and dividends paid and with spending on fixed assets; a shortfall must be financed by borrowing, share issues or using the bank balance.",
+        "Dependence on borrowing: new debentures or loans, and rising net debt, mean more interest and more risk. Repaying debt means lower dependence.",
+        "Liquidity: an overdraft or a small balance at the end is a warning, and so is the direction of the change in cash. Solvency means assets exceed outside liabilities.",
+        "The statement helps users to assess liquidity, plan finance, judge whether profit is backed by cash and support a loan application."
+      ],
+      "tip": "Quote figures from the data. Name the purchase of fixed assets, the dividends, the tax or the stock increase with its amount, instead of writing a general answer about profit and cash."
+    },
+    {
+      "h": "Writing the report to management (Higher Level only)",
+      "b": "The advice is written as a report, with figures from the statement in each finding. The report below uses the first worked example.",
+      "points": [
+        "Format: a report headed with to, from, date and subject, then an introduction, headed findings that quote figures from the statement, and a conclusion or recommendation.",
+        "Operations: net cash inflow from operating activities was €134,000 against an operating profit of €110,000, so profit is backed by cash. Depreciation of €20,000 and a rise in creditors of €6,000 outweighed the rise in stock of €6,000.",
+        "Servicing and dividends: interest €8,000, tax €20,000 and dividends €30,000, together €58,000, were covered by operations, leaving €76,000.",
+        "Investment: the purchase of land and buildings for €120,000 was €44,000 more than this surplus, so there was a net cash outflow of €44,000 before financing.",
+        "Financing: €60,000 was raised from shares (€50,000 plus a premium of €10,000) and €30,000 of debentures was repaid, a net inflow of €30,000. Dependence on borrowing has fallen, with debentures down from €100,000 to €70,000.",
+        "Liquidity: cash fell by €14,000, from a bank balance of €13,000 to an overdraft of €1,000, which is weak.",
+        "Conclusion: the company funded its expansion partly from new shares and partly from its bank balance. The directors should watch the overdraft and the next year's cash from operations before more large purchases."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Indirect method", "definition": "Preparing the cash flow statement by starting from operating profit, through the reconciliation, and listing the other cash flows under the FRS 1 headings." },
+    { "term": "Net cash outflow before liquid resources and financing", "definition": "The subtotal after equity dividends paid, which is a net cash inflow instead if it is positive." },
+    { "term": "Tax paid", "definition": "Opening tax owing plus the tax charge for the year less closing tax owing, shown as an outflow under taxation." },
+    { "term": "Management of liquid resources", "definition": "The heading for the purchase of government securities (an outflow) or their sale (an inflow)." },
+    { "term": "Financing", "definition": "The heading for shares issued with the share premium, and debentures or loans issued or repaid." },
+    { "term": "Cash (increase or decrease)", "definition": "The last line of the statement, which must agree with the change in the bank figures in the Balance Sheets." },
+    { "term": "Net debt", "definition": "Borrowings (debentures and loans) less cash at bank, shown in brackets as a negative figure." },
+    { "term": "Reconciliation of net cash flow to movement in net debt", "definition": "A statement showing how the year's cash flow, new borrowing, repayments and cash used for liquid resources changed net debt." },
+    { "term": "Abridged Profit and Loss Account", "definition": "A shortened Profit and Loss Account worked back from retained profit to find the operating profit." },
+    { "term": "Retained profit", "definition": "Profit after tax less dividends, equal to the closing profit and loss balance less the opening balance." },
+    { "term": "(Higher Level) Report to management", "definition": "A report headed to, from, date and subject, with an introduction, findings that quote figures from the cash flow statement, and a conclusion or recommendation." }
+  ],
+  "factCards": [
+    { "term": "FRS 1 headings in order", "definition": "Operating activities; returns on investments and servicing of finance; taxation; capital expenditure and financial investment; equity dividends paid; (subtotal); management of liquid resources; financing." },
+    { "term": "What does the operating activities heading hold?", "definition": "One line: net cash inflow from operating activities, taken from the reconciliation." },
+    { "term": "Interest paid when interest is owing at either year end", "definition": "Interest paid = opening interest due + interest charged − closing interest due." },
+    { "term": "Tax paid: formula", "definition": "Tax paid = opening tax owing + tax charge for the year − closing tax owing." },
+    { "term": "Purchase of fixed assets: formula", "definition": "Payments to acquire fixed assets = closing cost − opening cost + cost of assets sold." },
+    { "term": "Receipts from the sale of fixed assets: formula", "definition": "The proceeds of the disposal = cost − provision for depreciation ± profit or loss on disposal; it is an inflow." },
+    { "term": "Dividends paid when a dividend is owing at either year end", "definition": "Dividends paid = opening dividend owing + dividends in the Profit and Loss Account − closing dividend owing." },
+    { "term": "Share issue, share premium and debenture repayment: formulas", "definition": "Shares issued = closing share capital − opening; share premium = closing − opening; debenture repayment = opening balance − closing balance." },
+    { "term": "Which items never appear in the cash flow statement?", "definition": "Depreciation, provisions, revaluation and transfers to reserves, because no cash moves." },
+    { "term": "How to check a cash flow statement", "definition": "The increase or decrease in cash must agree with the change between the opening and closing bank figures (bank less any overdraft); if not, a flow is missing or has the wrong sign." },
+    { "term": "How is a bank overdraft treated in the statement?", "definition": "As negative cash, so it makes the closing cash figure negative; it is not a loan under financing." },
+    { "term": "Net debt reconciliation: layout", "definition": "Increase or decrease in cash; add cash used for liquid resources; deduct new debentures or loans, or add repayments; gives the change in net debt; then net debt at the start and end in brackets." },
+    { "term": "Net debt: formula", "definition": "Net debt = borrowings (debentures and loans) less cash at bank, shown in brackets." },
+    { "term": "Abridged Profit and Loss Account: working back to operating profit", "definition": "Retained profit = closing balance − opening; profit after tax = retained profit + dividends; profit before tax = profit after tax + tax; operating profit = profit before tax + interest − investment income." },
+    { "term": "Abridged Profit and Loss Account: order of lines", "definition": "Operating profit; investment income; debenture interest; profit before tax; taxation; profit after tax; dividends; retained profit; opening balance; closing balance." },
+    { "term": "(Higher Level) What to compare when advising management", "definition": "Net cash from operating activities against operating profit; operations against interest, tax, dividends and fixed asset spending; borrowing and net debt; and the closing cash position." },
+    { "term": "(Higher Level) Format of a report to management", "definition": "Headed to, from, date and subject, then an introduction, headed findings that quote figures from the statement, and a conclusion or recommendation." }
+  ],
+  "questions": [
+    {
+      "marks": 40,
+      "prompt": "Sample data: Profit and Loss Account extract for the year ended 31/12/2026: operating profit €95,000; interest paid €6,000 (none owing); taxation charge €18,000; dividends paid €20,000; Profit and loss balance at 01/01/2026 €38,000, at 31/12/2026 €89,000. Balance Sheets (2025 and 2026): equipment at cost €300,000 and €360,000, no disposals; provision for depreciation €80,000 and €104,000; stock €30,000 and €34,000; debtors €26,000 and €30,000; bank €9,000 and €62,000; creditors €22,000 and €25,000; taxation €15,000 and €18,000; debentures €60,000 and €80,000; ordinary share capital €150,000 and €170,000. (a) Prepare the reconciliation of operating profit to net cash inflow from operating activities. (b) Prepare the cash flow statement for the year ended 31/12/2026. (c) Reconcile the net cash flow to the movement in net debt.",
+      "model": "W1: depreciation = 104,000 − 80,000 = 24,000. W2: tax paid = 15,000 + 18,000 − 18,000 = 15,000. W3: equipment bought = 360,000 − 300,000 = 60,000. W4: debentures issued = 80,000 − 60,000 = 20,000; shares issued = 170,000 − 150,000 = 20,000. W5: stock +4,000, debtors +4,000, creditors +3,000. W6: net debt 31/12/2025 = 60,000 − 9,000 = 51,000; 31/12/2026 = 80,000 − 62,000 = 18,000.\n(a) Reconciliation:\n| | € | € |\n| Operating profit | | 95,000 |\n| Add: Depreciation | | 24,000 |\n| Increase in stock | | (4,000) |\n| Increase in debtors | | (4,000) |\n| Increase in creditors | | 3,000 |\n| | | --- |\n| Net cash inflow from operating activities | | **114,000** |\n| | | === |\n(b) Cash flow statement:\n| | € | € |\n| Operating activities | | |\n| Net cash inflow from operating activities | | 114,000 |\n| Returns on investments and servicing of finance | | |\n| Interest paid | | (6,000) |\n| Taxation | | |\n| Tax paid | | (15,000) |\n| Capital expenditure and financial investment | | |\n| Purchase of equipment | | (60,000) |\n| Equity dividends paid | | |\n| Dividends paid | | (20,000) |\n| | | --- |\n| Net cash inflow before liquid resources and financing | | 13,000 |\n| Financing | | |\n| Issue of ordinary share capital | 20,000 | |\n| Issue of debentures | 20,000 | |\n| | --- | |\n| | | 40,000 |\n| | | --- |\n| Increase in cash | | **53,000** |\n| | | === |\n(c) Net debt:\n| | € | € |\n| Increase in cash | | 53,000 |\n| Debentures issued | | (20,000) |\n| | | --- |\n| Change in net debt | | 33,000 |\n| Net debt at 31/12/2025 | | (51,000) |\n| | | --- |\n| Net debt at 31/12/2026 | | **(18,000)** |\n| | | === |\nCheck: bank rose from 9,000 to 62,000, an increase of 53,000."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: the Profit and loss balance was €40,000 at 01/01/2026 and €52,000 at 31/12/2026. During the year dividends of €15,000 were paid, the taxation charge was €21,000, debenture interest was €5,000 and investment income was €1,500. Prepare the abridged Profit and Loss Account to find the operating profit.",
+      "model": "W1: retained profit = 52,000 − 40,000 = 12,000. W2: profit after tax = 12,000 + 15,000 = 27,000. W3: profit before tax = 27,000 + 21,000 = 48,000. W4: profit before interest and investment income = 48,000 + 5,000 = 53,000; operating profit = 53,000 − 1,500 = 51,500.\n| | € | € |\n| Operating profit | | 51,500 |\n| Investment income | | 1,500 |\n| | | --- |\n| | | 53,000 |\n| Debenture interest | | (5,000) |\n| | | --- |\n| Profit before tax | | 48,000 |\n| Taxation | | (21,000) |\n| | | --- |\n| Profit after tax | | 27,000 |\n| Dividends paid | | (15,000) |\n| | | --- |\n| Retained profit | | 12,000 |\n| Profit and loss balance at 01/01/2026 | | 40,000 |\n| | | --- |\n| Profit and loss balance at 31/12/2026 | | **52,000** |\n| | | === |"
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level) Sample data from a company's cash flow statement: operating profit €95,000; net cash inflow from operating activities €114,000; interest paid €6,000, tax paid €15,000 and dividends paid €20,000; purchase of equipment €60,000; a net cash inflow before financing of €13,000; €20,000 raised from shares and €20,000 from debentures; an increase in cash of €53,000, with the bank balance rising from €9,000 to €62,000; net debt falling from €51,000 to €18,000. Write a short report to the directors on the company's financial position.",
+      "model": "Net cash inflow from operating activities (€114,000) was higher than operating profit (€95,000), so profit is backed by cash. Interest, tax and dividends (€41,000) were covered, leaving €73,000. This paid for the equipment (€60,000) and left €13,000 before financing. €40,000 was raised from shares and debentures, and cash rose by €53,000, to €62,000. Net debt fell from €51,000 to €18,000 even though €20,000 of debentures was issued. A recommendation, for example to use the surplus cash to reduce debentures or to plan future investment, must be linked to a figure. The report should be headed (to, from, date, subject), with an introduction, headed findings and a conclusion."
+    },
+    {
+      "marks": 6,
+      "prompt": "Sample data: a company's operating profit was €95,000 but its cash increased by only €53,000. During the year it bought equipment for €60,000, paid tax of €15,000, paid dividends of €20,000 and paid interest of €6,000. Stock and debtors increased by €8,000 in total, depreciation was €24,000, creditors rose by €3,000, and €20,000 was raised from shares and €20,000 from debentures. Explain why the operating profit of €95,000 did not simply become a €95,000 increase in cash. Use figures from the data.",
+      "model": "The increase in cash was €53,000. Purchase of equipment (€60,000), tax paid (€15,000), dividends paid (€20,000) and interest paid (€6,000) reduced cash but not operating profit; the increases in stock and debtors (€8,000) tied up cash; depreciation of €24,000 and the rise in creditors (€3,000) did not use cash; and €40,000 of new money came in from shares and debentures."
+    }
+  ]
+}

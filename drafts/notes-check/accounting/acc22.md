@@ -1,0 +1,14 @@
+## acc22-s1
+- OK
+
+Checked: 10 note blocks, 11 key terms, 13 fact cards, 3 model answers, and the user table against its ```table fence (identical). Coverage: P1–P3, R1–R3, C1–C5, U1–U9, L1–L7 all have bullets. Recomputed the one ratio (gross margin 320,000 ÷ 800,000 × 100 = 40.00%). No [HL] labels, none needed. No years, marks or examiner claims in tips beyond the package traps. Not flagged: the sample figures are labelled sample data.
+
+## acc22-s2
+- OK
+
+Checked: 10 note blocks, 16 key terms, 18 fact cards, 3 model answers; Worked examples 1–7 tables identical to the package ```table fences. Plain-line sample workings recomputed with python3: P&L (cost of sales 50,000 + 500,000 − 70,000 = 480,000; 320,000 − 200,000 = 120,000; 120,000 − 8,000 = 112,000; 112,000 − 3,000 = 109,000; 109,000 − 36,000 = 73,000) and Balance Sheet (fixed 600,000; current 180,000; current liabilities 90,000; net current assets 90,000; net assets 690,000; shareholders' funds 590,000; 590,000 + 100,000 = 690,000; 8% × 100,000 = 8,000; 6% × 50,000 = 3,000). Practice Q1 workings (240,000; 40,000; 120,000; 60,000) and Practice Q2 workings (3,000; 84,000; 210,000; 440,000; 650,000; 99,000; 12,000) match. Recomputed in python3: all group 1–5 ratios, working-backwards figures (cash sales 70,000; opening stock 50,000), and all three practice-question model answers (e.g. acid test 78,000 : 60,000 = 1.30 : 1; ROCE 105,000 ÷ 700,000 = 15.00%; EPS 84,000 ÷ 300,000 × 100 = 28 cent; interest cover 99,000 ÷ 12,000 = 8.25; opening stock 54,000). All match. Coverage: G1–G4, T1–T7, E1–E7, W1–W4, Q1–Q3, R1–R3, I1–I7 all present. Not flagged: some results are shown as exact whole numbers (36.5 days, 2.8 times, 28 cent) against the "two decimal places" rule; that is formatting, not a wrong fact.
+
+## acc22-s3
+- OK
+
+Checked: 14 note blocks, 10 key terms, 19 fact cards, 3 model answers; the comparison table, the loan table and the Higher Level report figures match the package ```table fences. Recomputed: ROCE fall 19.80% → 17.39% = 2.41 points; acid test 1.22 : 1; new-loan gearing 530,000 ÷ 1,150,000 = 46.09%; interest on loan 9,000; total interest 30,000; cover 126,000 ÷ 30,000 = 4.2 times; Practice Q2 ROCE 126,000 ÷ 1,000,000 = 12.60%; last-year P/E 270 ÷ 30 = 9.00, yield 9 ÷ 270 = 3.33%, cover 30 ÷ 9 = 3.33, payout 9 ÷ 30 = 30.00%; ROCE rise 11.00% − 9.00% = 2.00 points. All match the notes. Level: the three "(Higher Level only)" blocks contain only R1–R9; no [HL] content sits outside them. Coverage: M1–M5, F1–F4, K1–K4, L1–L5, S1–S6, V1–V6, O1–O6, R1–R9 all present. Not flagged: the 3% risk-free and 8% debenture benchmarks, which the package's own s3 Checked facts line gives as sample figures; O1–O6 match the package, which marks them unverified (package line 141), so the reviewer should confirm that content before it ships.

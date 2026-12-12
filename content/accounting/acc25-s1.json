@@ -1,0 +1,161 @@
+{
+  "loId": "acc25-s1",
+  "chapterId": "acc25",
+  "subsection": "1. Contribution, break-even and margin of safety",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "Contribution",
+      "b": "Every sale brings in money, but part of it is used up straight away by the costs that rise with each unit sold. Contribution is what is left of a sale after those costs, and it is the figure all break-even work is built on.",
+      "points": [
+        "First, sort the costs. A variable cost changes in total as output changes (materials, direct labour, sales commission as a percentage of sales). A fixed cost does not change in total over the normal range of output (rent, insurance).",
+        "Separate fixed from variable costs correctly before any calculation. A cost given as a percentage of sales, such as commission, is variable, and it varies with the selling price.",
+        "Contribution = sales less variable costs. It is the amount each sale \"contributes\" towards paying the fixed costs and then towards profit.",
+        "Contribution per unit = selling price per unit less variable cost per unit (the examiners abbreviate this to C.P.U.). Total contribution = contribution per unit × units sold.",
+        "Contribution is not profit: profit = contribution less fixed costs. A loss is made until total contribution has covered the fixed costs, and after that every further unit's contribution is extra profit.",
+        "So contribution and profit differ in one step: contribution is taken before the fixed costs, profit after them. Don't call contribution \"gross profit\", and don't describe it as sales less all costs."
+      ],
+      "tip": "If asked to distinguish contribution from profit, compare them in one answer: contribution = sales − variable costs and goes towards the fixed costs; profit is what is left after the fixed costs as well. Never put fixed costs into the contribution per unit."
+    },
+    {
+      "h": "The marginal costing statement (worked example)",
+      "b": "The marginal costing statement lays out sales and costs in a fixed order so that contribution shows on its own line. This worked example uses Business A (sample data): price €20 a unit; variable cost €12 a unit (materials and labour €11 plus sales commission of 5% of the selling price, €1); fixed costs €48,000; budgeted sales 9,000 units.",
+      "table": "| | € | € |\n| Sales (9,000 × €20) | | 180,000 |\n| Less variable costs (9,000 × €12) | | (108,000) |\n| | | --- |\n| **Contribution** | | **72,000** |\n| Less fixed costs | | (48,000) |\n| | | --- |\n| **Profit** | | **24,000** |\n| | | === |",
+      "points": [
+        "W1 Sales: 9,000 units × €20 selling price = €180,000.",
+        "W2 Variable costs: 9,000 × €12 = €108,000. The €12 is €11 of materials and labour plus €1 commission, because commission is a variable cost.",
+        "W3 Contribution: €180,000 − €108,000 = €72,000. This is also 9,000 × the contribution per unit of €8 (€20 − €12).",
+        "W4 Fixed costs of €48,000 come off the contribution, never off the sales, leaving a profit of €24,000.",
+        "Statement order: sales; less variable costs; contribution (always on its own line); less fixed costs; profit."
+      ],
+      "tip": "Always show contribution as a separate line in the statement. Don't run the variable and fixed costs together. Check that the first costs you deduct are the variable ones, including any commission."
+    },
+    {
+      "h": "The break-even point",
+      "b": "A business wants to know how much it must sell before it stops losing money. That level of sales is the break-even point, and it comes straight from the contribution per unit.",
+      "points": [
+        "The break-even point (BEP) is the level of output and sales at which total contribution equals the fixed costs, so the profit is nil: no profit and no loss.",
+        "Formula, in units: BEP (units) = fixed costs ÷ contribution per unit. Fixed costs go on top of the formula, never into the contribution.",
+        "Formula, in sales value: BEP (sales value) = BEP in units × selling price per unit.",
+        "Round a BEP in units up to the next whole unit, because a part unit can't be sold and the fixed costs are not covered at the lower figure. Show the label \"units\" with the answer.",
+        "Layout, each on its own line, for Business A (sample data): contribution per unit = €20 − €12 = €8. Break-even point = €48,000 ÷ €8 = 6,000 units. Break-even sales value = 6,000 units × €20 = €120,000.",
+        "Proof at the BEP: 6,000 × €8 = €48,000 contribution, equal to the €48,000 fixed costs, so a marginal costing statement at the BEP ends in nil profit.",
+        "Break-even in units and break-even in sales value are different answers. Give both when asked, each with its label (units or €)."
+      ],
+      "tip": "Learn the formula \"fixed costs ÷ contribution per unit\". Use contribution per unit, not the variable cost per unit. If the units come out as a decimal, round up (for example 7,058.8 becomes 7,059 units) and write \"units\"."
+    },
+    {
+      "h": "Target profit",
+      "b": "Often the question is not how to break even but how much to sell to earn a profit the owner wants. The break-even formula adapts easily: the target profit is just added to the fixed costs that the contribution has to cover.",
+      "points": [
+        "Units needed for a target profit = (fixed costs + target profit) ÷ contribution per unit. The BEP is the case where the target profit is nil.",
+        "Sales value for the target profit = units × selling price per unit.",
+        "Business A (sample data) wants a profit of €40,000: units = (€48,000 + €40,000) ÷ €8 = 88,000 ÷ 8 = 11,000 units. Sales value = 11,000 × €20 = €220,000.",
+        "When the target is a percentage of sales, such as a profit of 10% of sales, let N be the number of units: contribution per unit × N − fixed costs = target profit in terms of N. The formula or the equation is accepted (N or X for units).",
+        "For Business A with a profit of 10% of sales: 20N − 12N − 48,000 = 0.10 × 20N, so 8N − 2N = 48,000, so 6N = 48,000, so N = 8,000 units. Sales value = 8,000 × €20 = €160,000.",
+        "Check: profit = 8,000 × €8 − €48,000 = €16,000, which is 10% of €160,000. Don't ignore the percentage."
+      ],
+      "tip": "Prove a target-profit answer with a marginal costing statement, as in the table. If a commission is a percentage of the selling price, it changes whenever the price changes."
+    },
+    {
+      "h": "Target profit proof (worked example)",
+      "b": "A target-profit answer is proved with a marginal costing statement at the new number of units. This is the proof for Business A (sample data) at a target profit of €40,000.",
+      "table": "| | € | € |\n| Sales (11,000 × €20) | | 220,000 |\n| Less variable costs (11,000 × €12) | | (132,000) |\n| | | --- |\n| **Contribution** | | **88,000** |\n| Less fixed costs | | (48,000) |\n| | | --- |\n| **Profit** | | **40,000** |\n| | | === |",
+      "points": [
+        "W1 Sales: 11,000 units × €20 = €220,000, the sales value for the target.",
+        "W2 Variable costs: 11,000 × €12 = €132,000.",
+        "W3 Contribution: €220,000 − €132,000 = €88,000, which is the fixed costs plus the target profit (€48,000 + €40,000).",
+        "W4 Less fixed costs of €48,000 leaves €40,000 profit, which agrees with the target and proves the 11,000 units."
+      ]
+    },
+    {
+      "h": "Margin of safety",
+      "b": "The break-even point tells you the minimum to sell. The margin of safety tells you how far above that minimum the budget is, so how much sales can disappoint before the business starts making a loss.",
+      "points": [
+        "The margin of safety is how far sales can fall before the business reaches the break-even point: budgeted (or actual) sales less break-even sales. It is measured down from the budget to the BEP, not up from the BEP.",
+        "In units: budgeted sales units − BEP units. In sales value: margin of safety units × selling price per unit (or budgeted sales value − BEP sales value).",
+        "As a percentage: margin of safety units ÷ budgeted sales units × 100, a percentage of budgeted sales.",
+        "A larger margin of safety means a lower risk of making a loss if sales fall short of budget.",
+        "Business A (sample data), each on its own line: margin of safety = 9,000 − 6,000 = 3,000 units. Value = 3,000 units × €20 = €60,000. Percentage = 3,000 ÷ 9,000 × 100 = 33.3% of budgeted sales.",
+        "Check: profit also equals margin of safety units × contribution per unit. Here 3,000 units × €8 = €24,000, which agrees with the statement."
+      ],
+      "tip": "Use only the budgeted sales and the break-even sales. Find the margin of safety in units first, then multiply by the selling price for the value. Other data in the question is not needed."
+    },
+    {
+      "h": "The break-even chart",
+      "b": "A break-even chart shows the same result as a picture: the point where sales overtake costs. It is drawn from a few calculated points, so the first job is a table of figures. This is Business A (sample data).",
+      "table": "| Output (units) | Fixed costs € | Total costs € | Sales € |\n| 0 | 48,000 | 48,000 | 0 |\n| 6,000 | 48,000 | 120,000 | 120,000 |\n| 9,000 | 48,000 | 156,000 | 180,000 |\n| 12,000 | 48,000 | 192,000 | 240,000 |",
+      "points": [
+        "Axes: output (units) goes on the horizontal axis and money (€ of cost and revenue) on the vertical axis. Label both axes, with a scale and units: here 0 to 12,000 in steps of 2,000 across, and 0 to 240,000 in steps of 40,000 up.",
+        "Points: total costs = €48,000 + (units × €12). At 6,000 units this is €48,000 + €72,000 = €120,000; at 9,000, €48,000 + €108,000 = €156,000; at 12,000, €48,000 + €144,000 = €192,000. Sales = units × €20.",
+        "The fixed cost line is horizontal at €48,000. The total cost line starts on the vertical axis at the fixed cost, not at the origin, and rises by the variable cost per unit. The sales line starts at the origin and rises by the selling price per unit.",
+        "The break-even point is where the sales line crosses the total cost line: 6,000 units and €120,000. Read the units on the horizontal axis and the sales value on the vertical axis.",
+        "The margin of safety is marked on the horizontal axis between the BEP (6,000) and the budgeted output (9,000): 3,000 units. Left of the BEP the total cost line is above the sales line (loss area); right of it, the sales line is above (profit area).",
+        "At 9,000 units the gap between the lines is €180,000 − €156,000 = €24,000, the budgeted profit.",
+        "To draw it: choose a scale, calculate two or three points for each line (output 0, an output past the BEP, and the budgeted output), plot them, join each with a straight line, label every line, and mark the BEP, margin of safety, profit area and loss area."
+      ],
+      "tip": "Label both axes and every line, and mark the break-even point on the chart. A chart with unlabelled lines or no marked BEP is incomplete even if the plotting is right."
+    },
+    {
+      "h": "Limitations of break-even analysis",
+      "b": "Break-even analysis gives neat answers because it makes simple assumptions about costs and sales. The limitations are those assumptions: each one is true only for part of the range of output, so each is a reason to treat the answer as an estimate.",
+      "points": [
+        "Costs and revenue are assumed to be linear: variable cost per unit and selling price are the same at every level of output. In practice, bulk discounts, overtime and price cuts change them.",
+        "The selling price is assumed constant, but selling more often needs a lower price.",
+        "Fixed costs are assumed to stay the same over the range of output considered. In practice they step up when capacity is exceeded (more rent, more supervisors).",
+        "A single product is assumed. The syllabus does not test multiple product mix, so don't calculate one.",
+        "Production is assumed to equal sales, so stock levels do not change.",
+        "The results are estimates only, based on forecast figures and on the split between fixed and variable cost, which can be wrong. They hold only for current conditions (technology, efficiency, prices of inputs).",
+        "To answer a \"limitations\" question, name the assumption and say why it may not hold in practice."
+      ],
+      "tip": "For each limitation, give two parts: the assumption, then why it may fail in practice. Linear cost and revenue lines are an assumption, not a fact."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Contribution", "definition": "Sales less variable costs; the amount that goes towards paying the fixed costs and then towards profit." },
+    { "term": "Contribution per unit (C.P.U.)", "definition": "Selling price per unit less variable cost per unit." },
+    { "term": "Variable cost", "definition": "A cost that changes in total as output changes, such as materials, direct labour and sales commission as a percentage of sales." },
+    { "term": "Fixed cost", "definition": "A cost that does not change in total over the normal range of output, such as rent and insurance." },
+    { "term": "Break-even point", "definition": "The level of output and sales at which total contribution equals the fixed costs, so there is no profit and no loss." },
+    { "term": "Margin of safety", "definition": "How far sales can fall before the break-even point is reached: budgeted (or actual) sales less break-even sales." },
+    { "term": "Marginal costing statement", "definition": "A statement showing sales, less variable costs, contribution, less fixed costs, and profit." },
+    { "term": "Break-even chart", "definition": "A graph of output (units) against money (€) showing the fixed cost, total cost and sales lines, and the break-even point where sales meet total costs." },
+    { "term": "Target profit", "definition": "The profit a business aims to earn; the units needed are (fixed costs + target profit) ÷ contribution per unit." }
+  ],
+  "factCards": [
+    { "term": "Contribution formula", "definition": "Contribution = sales − variable costs. Contribution per unit = selling price per unit − variable cost per unit." },
+    { "term": "Profit from contribution", "definition": "Profit = contribution − fixed costs." },
+    { "term": "Break-even point in units", "definition": "BEP (units) = fixed costs ÷ contribution per unit; round up to a whole unit and write \"units\"." },
+    { "term": "Break-even point in sales value", "definition": "BEP (sales value) = BEP in units × selling price per unit." },
+    { "term": "Target-profit units", "definition": "Units = (fixed costs + target profit) ÷ contribution per unit; sales value = units × selling price per unit." },
+    { "term": "Margin of safety in units and value", "definition": "Units = budgeted sales units − BEP units; value = margin of safety units × selling price per unit." },
+    { "term": "Margin of safety as a percentage", "definition": "Margin of safety units ÷ budgeted sales units × 100, a percentage of budgeted sales." },
+    { "term": "Order of a marginal costing statement", "definition": "Sales; less variable costs; contribution (on its own line); less fixed costs; profit." },
+    { "term": "Target profit as a percentage of sales", "definition": "Let N be the units: contribution per unit × N − fixed costs = the target profit written in terms of N; then solve for N." },
+    { "term": "Break-even chart: the three lines", "definition": "Fixed cost line horizontal at the fixed cost; total cost line starts at the fixed cost on the vertical axis; sales line starts at the origin." },
+    { "term": "Break-even chart: reading it", "definition": "The BEP is where the sales line crosses the total cost line; the margin of safety is on the horizontal axis between the BEP and the budgeted output; loss area left of the BEP, profit area right." },
+    { "term": "Limitations of break-even analysis: list", "definition": "Linear costs and revenue; constant selling price; fixed costs unchanged over the range; a single product; production equals sales; results are estimates for current conditions only." }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units. Prepare a marginal costing statement for Business B at budgeted sales. Calculate the break-even point in units and in sales value, and the margin of safety in units, in sales value and as a percentage of budgeted sales.",
+      "model": "| | € | € |\n| Sales (8,000 × €30) | | 240,000 |\n| Less variable costs (8,000 × €18) | | (144,000) |\n| | | --- |\n| **Contribution** | | **96,000** |\n| Less fixed costs | | (72,000) |\n| | | --- |\n| **Profit** | | **24,000** |\n| | | === |\nW1 Contribution per unit = €30 − €18 = €12.\nW2 Break-even point = €72,000 ÷ €12 = 6,000 units.\nW3 Break-even sales value = 6,000 × €30 = €180,000.\nW4 Margin of safety = 8,000 − 6,000 = 2,000 units.\nW5 Margin of safety value = 2,000 × €30 = €60,000.\nW6 Margin of safety percentage = 2,000 ÷ 8,000 × 100 = 25% of budgeted sales.\nW7 Check: 2,000 × €12 = €24,000 profit."
+    },
+    {
+      "marks": 10,
+      "prompt": "Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units. Business B wants a profit of €36,000. How many units must it sell and what is the sales value? Prove your answer with a marginal costing statement. Draw a break-even chart for Business B for output of 0 to 10,000 units, marking the break-even point and the margin of safety at budgeted sales.",
+      "model": "W1 Units = (€72,000 + €36,000) ÷ €12 = 9,000 units.\nW2 Sales value = 9,000 × €30 = €270,000.\n| | € | € |\n| Sales (9,000 × €30) | | 270,000 |\n| Less variable costs (9,000 × €18) | | (162,000) |\n| | | --- |\n| **Contribution** | | **108,000** |\n| Less fixed costs | | (72,000) |\n| | | --- |\n| **Profit** | | **36,000** |\n| | | === |\nChart points: output 0: fixed costs €72,000, total costs €72,000, sales €0; output 6,000: total costs €180,000, sales €180,000; output 8,000: total costs €216,000, sales €240,000; output 10,000: total costs €252,000, sales €300,000. The fixed cost line is horizontal at €72,000; the lines cross at 6,000 units and €180,000 (break-even point); the margin of safety is 2,000 units between 6,000 and 8,000 on the horizontal axis; loss area to the left of 6,000, profit area to the right; both axes labelled."
+    },
+    {
+      "marks": 6,
+      "prompt": "Give three limitations of break-even analysis and say why each may not hold in practice.",
+      "model": "Any three of: (1) Costs and revenue are assumed to be linear, with variable cost per unit and selling price constant at every level of output; in practice bulk discounts, overtime and price cuts change them. (2) The selling price is assumed constant, but selling more often needs a lower price. (3) Fixed costs are assumed to stay the same over the range of output; in practice they step up when capacity is exceeded, for example more rent or more supervisors. (4) A single product is assumed. (5) Production is assumed to equal sales, so stock levels do not change. (6) The results are estimates only, based on forecast figures and on the split between fixed and variable cost, which can be wrong, and they hold only for current conditions such as technology, efficiency and the prices of inputs."
+    },
+    {
+      "marks": 4,
+      "prompt": "Distinguish between contribution and profit.",
+      "model": "Contribution = sales less variable costs. It is the amount each sale contributes towards paying the fixed costs and then towards profit. Profit = contribution less fixed costs, so it is what is left after the fixed costs as well. A loss is made until total contribution has covered the fixed costs; once they are covered, every further unit's contribution is extra profit."
+    }
+  ]
+}

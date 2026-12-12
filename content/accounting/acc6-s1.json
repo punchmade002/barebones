@@ -1,0 +1,245 @@
+{
+  "loId": "acc6-s1",
+  "chapterId": "acc6",
+  "subsection": "1. Bank reconciliation",
+  "syllabusRef": "8.3.2",
+  "notes": [
+    {
+      "h": "Why the bank statement and the bank account differ",
+      "b": "A firm keeps its own record of its current account, the Bank Account in the cash book. The bank keeps another, the Bank Statement. They describe the same money, so they should agree, but on a given date they usually do not, and a bank reconciliation statement explains why.",
+      "points": [
+        "The bank statement is the bank's record of the firm's current account. The Bank Account in the cash book is the firm's own record of the same money. Because both describe one account they should match, yet on a given date they usually do not.",
+        "The statement is written from the bank's point of view: the bank owes the firm the money in the account. So a credit on the statement is money paid in (a credit balance means the firm has money in the account) and a debit is money paid out.",
+        "In the firm's cash book it is the other way round: money in is on the debit side and money out is on the credit side. So a credit on the statement matches a debit in the Bank Account. Do not mix the two.",
+        "Timing: the firm records a cheque when it writes it and a lodgement when it makes it, but the bank waits until the cheque is presented or the lodgement is processed.",
+        "So a cheque drawn not yet cashed (an unpresented cheque) and a lodgement not yet credited are in the cash book but not yet on the statement.",
+        "Omission: the bank records some items the firm did not know about until it saw the statement, so the firm has not entered them. Examples are interest received, bank charges, standing orders, direct debits, credit transfers, dishonoured cheques, dividends and interest received direct into the account, and cheque-book charges.",
+        "Error: the firm may have made an error in the cash book (an addition, a subtraction, an omission or a wrong entry such as a transposed figure, meaning digits swapped). The bank may also make an error, for example entering an item to the wrong customer's account.",
+        "A reconciliation statement explains the difference between the two balances item by item. It checks that neither side has made an error, finds items still to enter in the cash book, and confirms the true cash position. It is done regularly, usually monthly, or at the year end."
+      ],
+      "tip": "Use the SEC terms: \"cheques drawn not yet cashed\" and \"lodgement not yet credited\". Don't call an unpresented cheque an \"outstanding lodgement\", or the reverse."
+    },
+    {
+      "h": "Comparing the bank statement with the bank account",
+      "b": "To find out why the two balances differ, you compare the records line by line. Whatever is left unmatched is the explanation, so sorting the leftovers correctly decides whether every later step is right.",
+      "points": [
+        "Compare the opening balances first: they should agree. Then tick each cheque in the statement's debit (payments) column against the matching entry on the credit side of the cash book.",
+        "Tick each lodgement in the statement's credit column against the matching entry on the debit side of the cash book. The statement's credit column matches the cash book's debit side, and its debit column matches the cash book's credit side.",
+        "Cheques appear on the statement with their numbers, so match number to number and amount to amount. This is the quickest way to spot a cheque that has not been presented.",
+        "Items left unticked in the cash book (not on the statement) are cheques drawn not yet cashed and lodgements not yet credited.",
+        "Items left unticked on the statement (not in the cash book) are interest, charges, standing orders, direct debits, credit transfers, dishonoured cheques, dividends received, and any item the firm omitted or entered wrongly.",
+        "An error shows as a ticked item whose two figures differ, for example the same cheque with a different amount in each record.",
+        "Write the unticked items in two lists, each with its amount: cash book not on statement, and statement not in cash book. Sorting them first stops items going into the wrong place in the next two steps."
+      ],
+      "tip": "Tick every item on both records as you go, so the leftovers are easy to see and none is missed."
+    },
+    {
+      "h": "Worked example 1: items in the cash book but not on the statement",
+      "b": "Mullen Hardware is a sole trader. The cash book for January shows balance b/d 4,800, lodgements of 6,200, 3,900 and 2,500, and six cheques numbered 200201 to 200206, so the cash book balance on 31 January is 10,650 (debit). All figures are sample data.",
+      "table": "| In the cash book, not on the statement | € |\n| Cheque 200205 K. Moore | 940 |\n| Cheque 200206 electricity | 260 |\n| Lodgement 28 Jan | 2,500 |",
+      "points": [
+        "W1: the cash book balance is 17,400 − 6,750 = 10,650 (debit). The cash book's lodgements, including b/d, total 17,400 and its six cheques total 6,750.",
+        "W2: after ticking against the statement, cheques 200205 and 200206 have not been presented, so they are on the cash book but not the statement.",
+        "W3: the lodgement of 28 January has not been credited by the bank yet, so it is also in the cash book only.",
+        "These three items are the content of the reconciliation statement, because the bank has not yet recorded them. They are not entered in the bank account, because the cash book already has them."
+      ]
+    },
+    {
+      "h": "Worked example 1: items on the statement but not in the cash book",
+      "b": "The January statement for Mullen Hardware shows the items below that the firm had not entered. The M. Hayes cheque was part of the 9 January lodgement. All figures are sample data.",
+      "table": "| On the statement, not in the cash book | € |\n| Interest received (credit) | 150 |\n| M. Hayes cheque dishonoured (debit) | 480 |\n| Bank charges (debit) | 70 |\n| Direct debit (debit) | 120 |\n| Bank error, wrongly debited to this account (debit) | 360 |",
+      "points": [
+        "The statement opens at 4,800 and closes at 8,470 (credit balance). The other items on it, such as 7 Jan cheque 200201 1,100, were ticked off against the cash book.",
+        "The first four items are money in or out that the firm did not know about. They are entered in the bank account.",
+        "The bank error is a debit of 360 that the bank entered to this account instead of another customer's account. It is explained in the reconciliation statement, not entered in the bank account."
+      ]
+    },
+    {
+      "h": "Bringing the bank account up to date: items to enter",
+      "b": "The updated bank account (also called the adjusted bank account or adjusted cash book) starts from the cash book balance and is corrected for every item the firm has not yet recorded. It decides which side each item goes on, and the sides are the reverse of the statement's.",
+      "points": [
+        "Start from the balance on the cash book, the opening balance b/d. Then correct it for every item on the statement the firm has not recorded, and for the firm's own errors.",
+        "Debit side (money in the firm had not recorded): interest received, dividends received direct, credit transfers received (for example a customer paying direct), and direct lodgements.",
+        "Credit side (money out the firm had not recorded): bank charges, standing orders, direct debits, cheque-book charges, bank interest charged, and a dishonoured cheque.",
+        "A standing order is a fixed amount paid at set dates on the firm's instruction. A direct debit is a payment taken by the payee under the firm's authority. Once the statement shows them, both are credit-side items.",
+        "A dishonoured cheque is a cheque the firm received and lodged that the bank would not pay, because the drawer's account lacked funds. The bank takes the money back, so the statement shows a debit and the firm credits the bank account with the amount.",
+        "Interest received is a debit in the bank account (a credit on the statement), because it is money in. It is not a charge.",
+        "Unpresented cheques and lodgements not yet credited are not entered, because they are already in the cash book. They appear only in the reconciliation statement."
+      ],
+      "tip": "The dishonoured cheque and interest received are the two items most often put on the wrong side. Check each against \"money in is a debit, money out is a credit\" in the bank account, and don't copy the statement's column across, which reverses the item."
+    },
+    {
+      "h": "Bringing the bank account up to date: errors and balancing",
+      "b": "Errors are treated differently depending on who made them. The firm's own mistakes are corrected in the bank account, while a bank error is left out of it, because the firm's record is right.",
+      "points": [
+        "Errors by the business are corrected in the updated bank account. If the cash book shows too small a payment (a cheque entered at less than its true amount), the difference is a further credit. If it shows too large a payment, the difference is a debit.",
+        "An omitted lodgement or payment is entered. A figure entered with digits transposed is corrected by the difference between the right and wrong figures.",
+        "Errors by the bank are not entered in the bank account, because the firm's record is correct. They are dealt with only in the reconciliation statement. Never put the firm's own error in the reconciliation statement either.",
+        "Balance the updated account like any ledger account: the totals of the two sides are equal, the balancing figure (balance c/d) is the adjusted cash book balance, and the balance b/d for the next period is brought down below the totals.",
+        "Show a date against every line.",
+        "If the credit side is larger, the account has a credit balance, which is an overdraft (the firm owes the bank). The adjusted balance is then a credit balance b/d."
+      ],
+      "tip": "Ask who made the error. The firm's error goes in the bank account. The bank's error goes in the reconciliation statement only."
+    },
+    {
+      "h": "Worked example 2: the updated bank account",
+      "b": "Using the Mullen Hardware data, the firm enters the items it had not recorded. The bank error and the two timing items (unpresented cheques and the lodgement not yet credited) are not entered. All figures are sample data.",
+      "table": "| Dr | € | Cr | € |\n| 31 Jan Balance b/d | 10,650 | 31 Jan Cheque dishonoured, M. Hayes | 480 |\n| 2 Jan Interest received | 150 | 25 Jan Bank charges | 70 |\n| | | 26 Jan Direct debit | 120 |\n| | | 31 Jan Balance c/d | 10,130 |\n| | --- | | --- |\n| | **10,800** | | **10,800** |\n| | === | | === |\n| 1 Feb Balance b/d | 10,130 | | |",
+      "points": [
+        "W1: adjusted balance = 10,650 + 150 (interest) − 480 (dishonoured cheque) − 70 (charges) − 120 (direct debit) = 10,130.",
+        "Interest received of 150 is on the debit side, because it is money in. The dishonoured cheque, bank charges and direct debit are on the credit side, because they are money out.",
+        "Each side totals 10,800, and the balance c/d of 10,130 is brought down as the balance b/d on 1 February."
+      ]
+    },
+    {
+      "h": "Worked example 3: errors by the business",
+      "b": "Quay Printing finds that its own cash book is wrong as well as missing some statement items. A cheque for 450 was entered as 540, so the cash book shows 90 too much going out. All figures are sample data.",
+      "table": "| Dr | € | Cr | € |\n| 30 Jun Balance b/d | 3,200 | 30 Jun Bank charges | 45 |\n| 30 Jun Credit transfer, T. Lane | 600 | 30 Jun Direct debit, insurance | 130 |\n| 30 Jun Error: cheque entered as 540 (should be 450) | 90 | 30 Jun Balance c/d | 3,715 |\n| | --- | | --- |\n| | **3,890** | | **3,890** |\n| | === | | === |\n| 1 Jul Balance b/d | 3,715 | | |",
+      "points": [
+        "The cash book balance on 30 June is 3,200 (debit). The statement shows items not yet in the cash book: a credit transfer from T. Lane of 600 (money in), bank charges of 45 and a direct debit for insurance of 130.",
+        "W1: correction for the error = 540 − 450 = 90. The cash book showed too much going out, so the difference is added on the debit side.",
+        "W2: adjusted balance = 3,200 + 600 + 90 − 45 − 130 = 3,715.",
+        "The error is the firm's own, so it is corrected in the bank account and does not appear in the reconciliation statement."
+      ]
+    },
+    {
+      "h": "What goes in the reconciliation statement",
+      "b": "The reconciliation statement bridges the two balances using only the items that explain the gap. Choosing the right items and the right starting figure is where most mistakes happen.",
+      "points": [
+        "The statement contains only items the bank has not yet recorded, or has recorded wrongly: cheques drawn not yet cashed, lodgements not yet credited, and bank errors.",
+        "Items on the statement that the firm had not recorded (interest, charges, standing orders, direct debits, dishonoured cheques) were already dealt with in the updated bank account. They never appear in the reconciliation statement.",
+        "There are two accepted starting points. Either start from the adjusted cash book balance and end at the statement balance, or start from the statement balance and end at the adjusted cash book balance.",
+        "The starting figure is the closing balance of the adjusted bank account (or the closing balance of the bank statement). It is not the opening balance of either record and not the unadjusted cash book balance.",
+        "The final figure must equal the other balance exactly. If it does not, there is an error somewhere.",
+        "Show the workings: if the right items are in the right place, they can be followed and checked even when the final total is wrong."
+      ],
+      "tip": "Attempt the reconciliation statement even if your adjusted balance is wrong, and show each working. It is a short list of unrecorded items between two balances, so don't copy out the bank account and the statement again."
+    },
+    {
+      "h": "Signs, bank errors and layout",
+      "b": "Each item is added or deducted depending on which balance you start from. The signs reverse when you start from the other balance, so check your result against the balance on the other record.",
+      "points": [
+        "Starting from the adjusted cash book balance: add cheques drawn not yet cashed, deduct lodgements not yet credited, and adjust for bank errors. The result is the statement balance.",
+        "Starting from the statement balance: add lodgements not yet credited, deduct cheques drawn not yet cashed, and adjust for bank errors. The result is the adjusted cash book balance. These are the same items with the opposite signs.",
+        "Starting from the statement balance, a bank error that took money from the firm's account wrongly is added back, and one that increased the balance wrongly is deducted.",
+        "Starting from the adjusted cash book balance, the opposite sign is used: a wrongful debit is deducted and a wrongful credit is added. Enter the error at its correct amount, with a short description.",
+        "Name each cheque (number and payee) and each lodgement, and show subtotals. Label the first line \"Balance as per adjusted bank account (cash book)\" or \"Balance as per bank statement\", and the last line with the other balance.",
+        "Check two things: the final figure equals the other balance, and the adjusted cash book balance equals the balance c/d in the updated bank account. Agreeing both is the proof the work is right.",
+        "The Balance Sheet uses the adjusted cash book balance, because it is the true position once all items are recorded. The statement balance is not used, because it leaves out the unpresented cheques and the lodgements not yet credited."
+      ],
+      "tip": "A bank error is entered in the reconciliation statement, not the bank account. Make sure you add or deduct it the right way round for your starting balance."
+    },
+    {
+      "h": "Worked example 4: reconciliation from the adjusted cash book balance",
+      "b": "Using the Mullen Hardware data, the statement bridges the adjusted balance of 10,130 to the statement balance of 8,470. The items are cheques 200205 K. Moore 940 and 200206 electricity 260 not yet cashed, a lodgement of 2,500 not yet credited, and a bank error of 360. All figures are sample data.",
+      "table": "| | € | € |\n| Balance per adjusted bank account (cash book) | | 10,130 |\n| Add: cheques drawn not yet cashed | | |\n| 200205 K. Moore | 940 | |\n| 200206 electricity | 260 | 1,200 |\n| | | --- |\n| | | 11,330 |\n| Less: lodgement not yet credited, 28 Jan | | (2,500) |\n| | | --- |\n| | | 8,830 |\n| Less: bank error, 360 debited in error | | (360) |\n| | | --- |\n| Balance per bank statement | | **8,470** |\n| | | === |",
+      "points": [
+        "W1: 10,130 + 1,200 = 11,330. The two cheques not yet cashed are added, because they are still to leave the bank.",
+        "W2: 11,330 − 2,500 = 8,830. The lodgement not yet credited is deducted, because the bank has not added it yet.",
+        "W3: 8,830 − 360 = 8,470. The bank took 360 out of the firm's account that belonged to another customer, so starting from the cash book it is deducted. The result equals the statement balance."
+      ]
+    },
+    {
+      "h": "Worked example 4: reconciliation from the statement balance",
+      "b": "The same items bridge the other way, from the statement balance of 8,470 to the adjusted cash book balance. Every sign is the opposite of the first direction. All figures are sample data.",
+      "table": "| | € | € |\n| Balance per bank statement | | 8,470 |\n| Add: lodgement not yet credited, 28 Jan | | 2,500 |\n| | | --- |\n| | | 10,970 |\n| Less: cheques drawn not yet cashed | | |\n| 200205 K. Moore | 940 | |\n| 200206 electricity | 260 | (1,200) |\n| | | --- |\n| | | 9,770 |\n| Add: bank error, 360 debited in error | | 360 |\n| | | --- |\n| Balance per adjusted bank account (cash book) | | **10,130** |\n| | | === |",
+      "points": [
+        "W1: 8,470 + 2,500 = 10,970. The lodgement not yet credited is added, because it will raise the bank's figure.",
+        "W2: 10,970 − 1,200 = 9,770. The cheques not yet cashed are deducted, because they will reduce the bank's figure.",
+        "W3: 9,770 + 360 = 10,130. The bank error is added back, because the bank took out too much. The result equals the adjusted cash book balance in worked example 2."
+      ]
+    },
+    {
+      "h": "Overdrafts in the reconciliation",
+      "b": "A balance can be an overdraft, meaning the firm owes the bank. An overdraft behaves like a negative number, and the same adding and deducting rules apply.",
+      "points": [
+        "An overdraft is a credit balance in the cash book and a debit balance on the statement.",
+        "Show an overdraft in brackets, as a negative, and write \"overdraft\" next to each such balance. Then add and deduct as normal.",
+        "Worked example 5 (Hill Textiles, sample data): the adjusted bank account is overdrawn by 600 and the statement also shows an overdraft. Items: lodgement not yet credited 1,500; cheque 100312 drawn not yet cashed 900.",
+        "W1: starting from the cash book, (600) + 900 = 300. W2: 300 − 1,500 = (1,200). The statement balance is an overdraft of 1,200."
+      ],
+      "table": "| | € | € |\n| Balance per adjusted bank account (overdraft) | | (600) |\n| Add: cheque 100312 drawn not yet cashed | | 900 |\n| | | --- |\n| | | 300 |\n| Less: lodgement not yet credited | | (1,500) |\n| | | --- |\n| Balance per bank statement (overdraft) | | **(1,200)** |\n| | | === |",
+      "tip": "Write an overdraft in brackets and label it \"overdraft\", so the sign cannot be mistaken when you add and deduct."
+    },
+    {
+      "h": "What the reconciliation reveals (Higher Level only)",
+      "b": "Beyond matching two numbers, the reconciliation tells the business something about its position and its controls. Higher Level asks you to show you understand that information.",
+      "points": [
+        "(Higher Level) It shows the true cash position: the adjusted balance, not the statement balance, is what the business really has (or owes) in the bank.",
+        "(Higher Level) It reveals items the business has not recorded (charges, interest, standing orders, direct debits, credit transfers, dishonoured cheques), so it shows that profit and balance sheet figures must be adjusted.",
+        "(Higher Level) It reveals errors by the bank and by the business, which can be queried with the bank or corrected in the books.",
+        "(Higher Level) It shows how much of the money the firm thinks it has is committed to cheques not yet cleared, and how much income is not yet in the bank. It shows whether the delay is normal or too long.",
+        "(Higher Level) A dishonoured cheque shows a customer who could not pay, so the firm may chase the debt and review the credit it gives that customer.",
+        "(Higher Level) A reconciliation is a control against error and possible fraud. An entry the firm cannot explain, such as a payment it did not make, is investigated, and differences the tick-off cannot explain are a warning sign."
+      ],
+      "tip": "Apply the same reconciliation rules to bank items given as adjustments in a Higher Level Q1."
+    },
+    {
+      "h": "Writing the comment (Higher Level only)",
+      "b": "A written comment states what the figures show and what the business should do about it. It names the figures, so it is built from the reconciliation you have just done.",
+      "points": [
+        "(Higher Level) A good comment states what the figures show and what the business should do: enter the unrecorded items, query the bank error, and watch the cash position when cheques are presented.",
+        "(Higher Level) Model comment, sample data (Mullen Hardware, 31 January): the true bank balance is 10,130, not the 10,650 in the cash book and not the 8,470 on the statement.",
+        "(Higher Level) The cash book balance was too high by 520 net, because a dishonoured cheque of 480, charges of 70 and a direct debit of 120 (670 in all) had not been entered, against interest of 150 received.",
+        "(Higher Level) The statement balance is lower than the true balance mainly because the lodgement of 2,500 on 28 January is not yet credited, and because 360 was taken from the account in error. The firm should ask the bank to correct it.",
+        "(Higher Level) The cheques of 1,200 not yet cashed are still to be paid out of the true balance of 10,130, so the firm cannot spend all of it.",
+        "(Higher Level) The dishonoured cheque of 480 means a customer has not paid, so the firm should contact M. Hayes. If the 2,500 lodgement does not appear on the next statement, the firm should query it."
+      ],
+      "tip": "Use your own figures in a comment, and end each observation with an action: enter it, query it, chase it or watch it."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Bank statement", "definition": "The bank's record of the firm's current account, written from the bank's point of view, so a credit is money paid in and a debit is money paid out." },
+    { "term": "Bank account (cash book)", "definition": "The firm's own record of its current account, in which money in is on the debit side and money out is on the credit side." },
+    { "term": "Bank reconciliation statement", "definition": "A statement that explains, item by item, the difference between the bank statement balance and the adjusted bank account balance." },
+    { "term": "Cheque drawn not yet cashed", "definition": "A cheque the firm has written and entered in its cash book that the bank has not yet paid, also called an unpresented cheque." },
+    { "term": "Lodgement not yet credited", "definition": "A lodgement the firm has entered in its cash book that the bank has not yet added to the account." },
+    { "term": "Dishonoured cheque", "definition": "A cheque the firm received and lodged that the bank would not pay because the drawer lacked funds, so the firm credits its bank account with the amount." },
+    { "term": "Standing order", "definition": "A fixed amount paid from the bank account at set dates on the firm's instruction, entered on the credit side of the bank account." },
+    { "term": "Direct debit", "definition": "A payment taken from the bank account by the payee under the firm's authority, entered on the credit side of the bank account." },
+    { "term": "Credit transfer", "definition": "Money paid directly into the firm's bank account, such as a customer paying direct, entered on the debit side of the bank account." },
+    { "term": "Bank error", "definition": "A mistake made by the bank, such as entering an item to the wrong customer's account; it is dealt with in the reconciliation statement only and not entered in the bank account." },
+    { "term": "Adjusted bank account", "definition": "The bank account brought up to date by entering the items from the statement the firm had not recorded and correcting the firm's own errors; it is also called the adjusted cash book." },
+    { "term": "Overdraft", "definition": "A balance where the firm owes the bank: a credit balance in the cash book and a debit balance on the bank statement, shown in brackets." },
+    { "term": "(Higher Level) Information revealed by the reconciliation", "definition": "The true cash position, unrecorded items, errors by the bank and the business, delays in cheques and lodgements, customers who cannot pay, and a control against error and fraud." }
+  ],
+  "factCards": [
+    { "term": "On the bank statement, which side is money in and which is money out?", "definition": "A credit on the statement is money paid in and a debit is money paid out, because the statement is written from the bank's point of view." },
+    { "term": "In the bank account in the cash book, which side is money in and which is money out?", "definition": "Money in is on the debit side and money out is on the credit side, the reverse of the statement." },
+    { "term": "Three reasons the statement and the bank account differ", "definition": "Timing (unpresented cheques and lodgements not yet credited), omission (items the firm has not yet entered), and error (by the firm or by the bank)." },
+    { "term": "Items entered on the debit side of the updated bank account", "definition": "Interest received, dividends received direct, credit transfers received and direct lodgements." },
+    { "term": "Items entered on the credit side of the updated bank account", "definition": "Bank charges, standing orders, direct debits, cheque-book charges, bank interest charged and a dishonoured cheque." },
+    { "term": "Which items go in the reconciliation statement?", "definition": "Only items the bank has not yet recorded or has recorded wrongly: cheques drawn not yet cashed, lodgements not yet credited and bank errors." },
+    { "term": "Which items must not go in the reconciliation statement?", "definition": "Interest, charges, standing orders, direct debits, credit transfers and dishonoured cheques, because they are entered in the updated bank account instead." },
+    { "term": "Reconciliation from the adjusted cash book balance: method", "definition": "Adjusted cash book balance, plus cheques drawn not yet cashed, minus lodgements not yet credited, adjusted for bank error, equals the statement balance." },
+    { "term": "Reconciliation from the statement balance: method", "definition": "Statement balance, plus lodgements not yet credited, minus cheques drawn not yet cashed, adjusted for bank error, equals the adjusted cash book balance." },
+    { "term": "How is a bank error treated in the reconciliation?", "definition": "It is entered at its correct amount with a short description: when starting from the statement, money wrongly taken out is added back and money wrongly added is deducted; from the cash book the signs are reversed." },
+    { "term": "How is the firm's own error in the cash book treated?", "definition": "It is corrected in the updated bank account, never in the reconciliation statement; a payment entered too small is a further credit and one entered too large is a debit." },
+    { "term": "Which bank balance goes into the Balance Sheet?", "definition": "The adjusted cash book balance, because it is the true position once all items are recorded; the statement balance leaves out unpresented cheques and lodgements not yet credited." },
+    { "term": "How is an overdraft shown in a reconciliation?", "definition": "In brackets as a negative, labelled overdraft, with items added and deducted as normal; it is a credit balance in the cash book and a debit balance on the statement." },
+    { "term": "Checks that the reconciliation is right", "definition": "The final figure equals the other balance, and the adjusted cash book balance equals the balance c/d of the updated bank account." },
+    { "term": "(Higher Level) What can a reconciliation reveal?", "definition": "The true cash position, unrecorded items, errors by the bank and the business, delays in cheques and lodgements, a customer who could not pay, and possible fraud." }
+  ],
+  "questions": [
+    {
+      "marks": 35,
+      "prompt": "Aoife Brennan is a sole trader (sample data). Her cash book bank account for March shows: balance b/d 6,300; lodgements 8 Mar 4,100, 17 Mar 2,950, 29 Mar 3,300; cheques 510401 P. Lynch 1,450, 510402 rent 2,400, 510403 D. Egan 780, 510404 wages 3,100, 510405 S. Rowe 1,260, 510406 stationery 380; balance c/d 7,280. Her bank statement shows: opening balance 6,300; 2 Mar interest received 90 (credit); 6 Mar cheque 510401 1,450; 9 Mar lodgement 4,100 (credit); 10 Mar cheque 510402 2,400; 14 Mar cheque 510403 780; 15 Mar dividend received 200 (credit); 18 Mar lodgement 2,950 (credit); 20 Mar cheque 510404 3,100; 22 Mar J. Walsh cheque dishonoured 650; 26 Mar cheque 510405 1,620 (debit); 28 Mar bank charges 55; 28 Mar standing order 75; closing balance 3,510. The 510405 entry on the statement is a bank error: the cheque was for 1,260. Required: (a) 20 marks: write up the adjusted bank account for March, with the balance brought down. (b) 15 marks: prepare a bank reconciliation statement starting from the adjusted bank account balance and ending at the statement balance.",
+      "model": "(a) W1: adjusted balance = 7,280 + 90 + 200 − 650 − 55 − 75 = 6,790. Interest and the dividend are money in, so they go on the debit side. The dishonoured cheque, bank charges and standing order are money out, so they go on the credit side. The bank error, cheque 510406 and the 29 March lodgement are not entered.\n| Dr | € | Cr | € |\n| 31 Mar Balance b/d | 7,280 | 22 Mar Cheque dishonoured, J. Walsh | 650 |\n| 2 Mar Interest received | 90 | 28 Mar Bank charges | 55 |\n| 15 Mar Dividend received | 200 | 28 Mar Standing order | 75 |\n| | | 31 Mar Balance c/d | 6,790 |\n| | --- | | --- |\n| | **7,570** | | **7,570** |\n| | === | | === |\n| 1 Apr Balance b/d | 6,790 | | |\n(b) W2: the bank error = 1,620 − 1,260 = 360. The bank took out 360 too much, so starting from the adjusted balance it is deducted. Only items the bank has not recorded appear: cheque 510406, the 29 March lodgement and the bank error.\n| | € | € |\n| Balance per adjusted bank account | | 6,790 |\n| Add: cheque drawn not yet cashed | | |\n| 510406 stationery | | 380 |\n| | | --- |\n| | | 7,170 |\n| Less: lodgement not yet credited, 29 Mar | | (3,300) |\n| | | --- |\n| | | 3,870 |\n| Less: bank error, 510405 debited as 1,620 instead of 1,260 | | (360) |\n| | | --- |\n| Balance per bank statement | | **3,510** |\n| | | === |"
+    },
+    {
+      "marks": 15,
+      "prompt": "Hill Textiles is a firm (sample data). On 30 September its cash book bank account shows an overdraft (credit balance) of 1,840. The bank statement shows an overdraft of 2,120. The statement shows these items that are not in the cash book: bank charges 60; direct debit 140; credit transfer from a customer 500. The firm finds that a cheque for rent, 1,200, was entered in the cash book as 1,020. Cheque 0612 for 700 has not been presented, and a lodgement of 1,100 is not yet credited. Required: update the bank account, and prepare a reconciliation statement starting from the statement balance.",
+      "model": "W1: the error in the cash book = 1,200 − 1,020 = 180, a further credit because too little was shown going out. W2: updated overdraft = 1,840 + 60 + 140 + 180 − 500 = 1,720 (credit balance). The charges, direct debit and error are credits, and the credit transfer is a debit.\n| Dr | € | Cr | € |\n| 30 Sep Credit transfer from customer | 500 | 30 Sep Balance b/d (overdraft) | 1,840 |\n| 30 Sep Balance c/d (overdraft) | 1,720 | 30 Sep Bank charges | 60 |\n| | | 30 Sep Direct debit | 140 |\n| | | 30 Sep Error: rent cheque entered as 1,020 (should be 1,200) | 180 |\n| | --- | | --- |\n| | **2,220** | | **2,220** |\n| | === | | === |\n| | | 1 Oct Balance b/d (overdraft) | 1,720 |\nW3: starting from the statement overdraft of (2,120), add the lodgement not yet credited and deduct the cheque not yet cashed. Check: (2,120) + 1,100 − 700 = (1,720), which equals the updated overdraft.\n| | € | € |\n| Balance per bank statement (overdraft) | | (2,120) |\n| Add: lodgement not yet credited | | 1,100 |\n| | | --- |\n| | | (1,020) |\n| Less: cheque 0612 drawn not yet cashed | | (700) |\n| | | --- |\n| Balance per adjusted bank account (overdraft) | | **(1,720)** |\n| | | === |"
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain three reasons why the balance on a firm's bank statement differs from the balance in its cash book, and state one item from each reason.",
+      "model": "First, timing: the firm records a cheque when it writes it and a lodgement when it makes it, but the bank records them only when the cheque is presented or the lodgement is processed. An example is a cheque drawn not yet cashed (an unpresented cheque). Second, omission: the bank records items the firm did not know about until it saw the statement, such as bank charges. Third, error: the firm or the bank may have made a mistake, such as the bank entering an item to the wrong customer's account (a bank error). The statement is also written from the bank's point of view, so a credit on the statement is a debit in the firm's bank account."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) Aoife Brennan's cash book bank balance is 7,280 and her bank statement balance is 3,510 (sample data). After her reconciliation her adjusted bank balance is 6,790. The reconciliation found these: interest received 90, a dividend received 200, bank charges 55, a standing order 75 and a dishonoured cheque of 650 from J. Walsh, none of which she had entered; a bank error of 360 on cheque 510405; a cheque of 380 not yet cashed; and a lodgement of 3,300 not yet credited. Comment on the information the reconciliation reveals to Aoife Brennan.",
+      "model": "The true bank balance is 6,790, not the 7,280 in the cash book or the 3,510 on the statement. The reconciliation reveals items she had not recorded: the interest and dividend received, the charges, the standing order and the dishonoured cheque of 650, so her records must be adjusted. It reveals a bank error of 360, which she should query with the bank so it is corrected. The dishonoured cheque shows that a customer could not pay, so she should contact J. Walsh and review the credit given to him. The cheque of 380 not yet cashed and the lodgement of 3,300 not yet credited should clear in April; if they do not, she should query them. Any entry she could not explain should be investigated, because the reconciliation is a control against error and possible fraud."
+    }
+  ]
+}

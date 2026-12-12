@@ -1,0 +1,260 @@
+{
+  "loId": "acc3-s1",
+  "chapterId": "acc3",
+  "subsection": "1. Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)",
+  "syllabusRef": "8.3.1, 8.11",
+  "notes": [
+    {
+      "h": "Why businesses keep accounting records",
+      "b": "Every business needs a written (or computer) record of everything it buys, sells, pays and receives. Without it nobody could say how the business is doing, so the final accounts could not be prepared.",
+      "points": [
+        "Accounting records are the written or computer record of every transaction of a business. A business needs them to know its profit or loss, and to know what it owns (assets) and what it owes (liabilities).",
+        "The records also let the business calculate and pay tax correctly, control its money and stock, and make decisions, such as whether it can afford to buy new equipment.",
+        "Without records the final accounts cannot be prepared, so the people who use accounts (the owner, the bank, Revenue and others) have nothing reliable to rely on.",
+        "Drawings (money or goods the owner takes out for private use) must be recorded. Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure."
+      ],
+      "tip": "If asked why a business must record drawings, say that drawings are not an expense but reduce capital, and that the record is needed for a correct profit and capital figure."
+    },
+    {
+      "h": "The steps in accounting",
+      "b": "Accounting follows the same six steps for every transaction, from the paper that proves it happened to the interpretation of the final accounts. Knowing the order shows where each book fits.",
+      "points": [
+        "1. A transaction happens and a source document (the first written evidence of it) is sent or received.",
+        "2. The transaction is entered in a book of first entry: a day book, the journal or the cash book.",
+        "3. The entries are posted (copied) to the ledger accounts.",
+        "4. The accounts are balanced and a trial balance is extracted.",
+        "5. The final accounts are prepared: the Trading, Profit and Loss Account and the Balance Sheet.",
+        "6. The final accounts are interpreted, so the owner and other users can judge how the business is doing.",
+        "Diagram: a flow chart of six boxes joined by arrows, from Source document to Book of first entry to Ledger to Trial balance to Final accounts to Interpretation."
+      ]
+    },
+    {
+      "h": "Source documents",
+      "b": "A source document is the paper that proves a transaction happened. Each entry in the books is made from one, so it is the starting point of every record.",
+      "points": [
+        "A source document is the first written evidence of a transaction. The entry in the books is made from it, and it is kept as proof.",
+        "An invoice is sent by the seller to the buyer when goods are sold on credit. It shows the goods, quantity, price, any trade discount and VAT, and the amount due. It is a sales invoice to the seller and a purchase invoice to the buyer.",
+        "A credit note is sent by the seller to the buyer when goods are returned, or when the buyer was overcharged. It reduces the amount the buyer owes.",
+        "The seller records a credit note in the sales returns day book, and the buyer records it in the purchases returns day book.",
+        "A debit note is sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods or when the buyer has been overcharged. The seller replies with a credit note.",
+        "A debit note can also be issued by a seller to a buyer who was undercharged, to raise the amount owed.",
+        "On a credit sale the seller sends the invoice and the buyer receives it. On goods returned, the buyer sends the debit note and the seller sends the credit note. Cash and cheque payments are also supported by a receipt or counterfoil.",
+        "Documents are kept so the entries can be checked, and for tax and control."
+      ],
+      "tip": "Remember who sends which document: the buyer sends a debit note, and the seller sends the credit note and the invoice."
+    },
+    {
+      "h": "Day books",
+      "b": "Writing every invoice straight into the ledger would be slow. Instead, transactions of one kind are first listed in a day book, and only the totals go to the ledger.",
+      "points": [
+        "A day book is a book of first entry: transactions of one kind are listed in date order from the source documents, and the totals are then posted to the ledger. This saves posting each item to the nominal accounts and gives a record by type.",
+        "The sales day book lists credit sales, from the sales invoices sent. Post the totals as a credit to the Sales account and a credit to the VAT account. Each customer's invoice is a debit to the customer's (debtor's) account.",
+        "The purchases day book lists credit purchases of goods for resale, from invoices received. Post the totals as a debit to the Purchases account and a debit to the VAT account. Each supplier's invoice is a credit to the supplier's (creditor's) account.",
+        "The sales returns day book lists goods returned by customers, from credit notes sent. Post the totals as a debit to Sales Returns and a debit to VAT, and credit each customer's account.",
+        "The purchases returns day book lists goods returned to suppliers, from credit notes received. Post the totals as a credit to Purchases Returns and a credit to VAT, and debit each supplier's account.",
+        "Layout: date, name of customer or supplier, invoice (or credit note) number, folio (a reference to the ledger page), net amount, VAT and total. The columns are added at the end of the period and the totals posted to the ledger.",
+        "In the example, VAT is added at 20% (sample rate). The totals 3,500 and 700 are debited to Purchases and VAT. Each supplier is credited with its own total (Aldo 1,200; Brennan 720; Corrib 1,680; Dunne 600), which together are 4,200 = 3,500 + 700.",
+        "The VAT column is shown here as a posting layout only. The VAT account itself is taught in the next subsection."
+      ],
+      "table": "| Purchases day book | Net € | VAT € | Total € |\n| 3 Mar Aldo Ltd | 1,000 | 200 | 1,200 |\n| 8 Mar Brennan Supplies | 600 | 120 | 720 |\n| 15 Mar Corrib Wholesale | 1,400 | 280 | 1,680 |\n| 22 Mar Dunne Tools | 500 | 100 | 600 |\n| | --- | --- | --- |\n| **Totals for March** | **3,500** | **700** | **4,200** |\n| | === | === | === |",
+      "tip": "Post the day-book total to the nominal accounts and the individual invoices to the personal accounts. Posting both the total and the items to the same account counts them twice."
+    },
+    {
+      "h": "The general journal and the cash book",
+      "b": "Some transactions do not fit any day book. The general journal is the book of first entry for these, and the cash book handles money in and out of the bank.",
+      "points": [
+        "The general journal is the book of first entry for transactions that do not belong in any other book: buying or selling fixed assets on credit, opening entries, writing off bad debts, correcting errors and (in later chapters) adjustments.",
+        "Each journal entry shows the account to be debited, the account to be credited, the amounts and a short narrative (a one-line explanation).",
+        "In the example, Linden Crafts bought a display cabinet on credit from Dunne Tools for 4,000 (VAT ignored for simplicity). The narrative reads: being display cabinet bought on credit.",
+        "Debit the asset that increased (Equipment account) and credit the supplier who is now owed (Dunne Tools, a creditor).",
+        "The cash book (cash and bank accounts) is a book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments.",
+        "A lodgement book records money lodged to the bank, and a cheques journal records cheques paid out."
+      ],
+      "table": "| Details | Dr € | Cr € |\n| Equipment account | 4,000 | |\n| Dunne Tools (creditor) | | 4,000 |"
+    },
+    {
+      "h": "Double entry: the debit and credit rules",
+      "b": "Every transaction changes two accounts, so every transaction is recorded twice: once as a debit and once as a credit. This is double entry, and every ledger question depends on it.",
+      "points": [
+        "Double entry (dual aspect) means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. Total debits therefore equal total credits.",
+        "The debit side (Dr, the left) records: an increase in an asset; an increase in an expense; drawings; a decrease in a liability; a decrease in capital; a decrease in income, for example sales returns.",
+        "The credit side (Cr, the right) records: an increase in a liability, such as creditors and loans; an increase in capital; an increase in income, such as sales; a decrease in an asset; a decrease in an expense.",
+        "Debit and credit just mean left and right. Debit does not mean bad and credit does not mean good.",
+        "Sales returns go to the debit side because they are a decrease in income. Purchases returns go to the credit side.",
+        "Double entry matters because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts."
+      ],
+      "tip": "Learn the debit and credit lists by heart, and say which class the account is (asset, liability and so on) rather than relying on the prompt debit the receiver, credit the giver. Be ready to explain why double entry matters, not only apply the rules."
+    },
+    {
+      "h": "The ledger: posting and balancing accounts",
+      "b": "The ledger is where the entries from the books of first entry end up, sorted by account. At the end of the period each account is balanced to show what is left.",
+      "points": [
+        "The ledger is the set of accounts. Each account has a debit side and a credit side (a T-account) with date, details, folio and amount columns.",
+        "The folio is the page or number of the other account or book, so the entry can be traced. It is a reference, not an amount.",
+        "Posting means copying entries from the day books and journal to the ledger. The totals go to the nominal accounts and the single items to the personal accounts of debtors and creditors. For each entry the details name the other account involved.",
+        "To balance an account, add both sides and put the difference (the balancing figure) on the smaller side as Balance c/d (carried down), so both sides total the same.",
+        "Write the total on both sides with a double rule, then bring the balance down on the opposite side as Balance b/d (brought down) to start the next period.",
+        "Assets and expenses normally have a debit balance. Liabilities, capital and income have a credit balance. A debtor's account has a debit balance and a creditor's a credit balance.",
+        "In the example, the bank account of Linden Crafts opens at 2,000. The receipts (900 and 500) are debits, and the payments (400, 1,200 and 600) are credits.",
+        "Debits total 3,400, so the Balance c/d of 1,200 on the credit side makes both sides 3,400, and 1,200 is brought down as a debit balance on 1 April."
+      ],
+      "table": "| Dr | € | Cr | € |\n| 1 Mar Balance b/d | 2,000 | 5 Mar Rent | 400 |\n| 10 Mar Sales | 900 | 12 Mar Aldo Ltd (creditor) | 1,200 |\n| 20 Mar R. Keane (debtor) | 500 | 25 Mar Wages | 600 |\n| | | 31 Mar Balance c/d | 1,200 |\n| | --- | | --- |\n| | **3,400** | | **3,400** |\n| | === | | === |\n| 1 Apr Balance b/d | 1,200 | | |",
+      "tip": "Opening balances go on the side of their normal balance: a debtor's opening balance is a debit on the debit side."
+    },
+    {
+      "h": "Reading ledger entries and balances",
+      "b": "Examiners ask you to interpret an account as well as write one. For each line you say what happened, and for the closing balance you say what it means.",
+      "points": [
+        "To interpret an account, say for each entry what transaction it records and which other account holds the other half of the entry. For the closing balance, say what it means and whether it is an asset, a liability, an expense or income.",
+        "In the Linden Crafts bank account, the opening 2,000 is money already in the bank (an asset, so a debit). The 900 lodged from sales and the 500 from a debtor increase the bank (debit), and the 500 reduces what the debtor owes.",
+        "The rent, the payment to a creditor and the wages reduce the bank (credit). The other side is an expense or a smaller liability.",
+        "The closing balance of 1,200 is a debit balance, so the bank holds 1,200 on 1 April.",
+        "A bank account with a debit balance means a favourable balance in the bank (an asset). A credit balance means an overdraft, which is a liability, not an asset.",
+        "A debtor's account with a debit balance means the customer owes the business. A credit balance on it means the business owes the customer.",
+        "A creditor's account with a credit balance means the business owes the supplier."
+      ]
+    },
+    {
+      "h": "The trial balance",
+      "b": "Once the accounts are balanced, the balances are listed in a trial balance. It is a quick test that the double entry was done correctly before the final accounts are drawn up.",
+      "points": [
+        "A trial balance is a list of all the ledger balances at a given date, with debit balances in one column and credit balances in the other. If the double entry is correct, the two column totals agree.",
+        "Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared. It also lists the balances from which the final accounts are drawn up.",
+        "Method: list every account balance. Put debit balances (assets, expenses, drawings and stock at the start) in the Dr column and credit balances (capital, liabilities and income) in the Cr column. Add each column. The totals must agree.",
+        "Give it a heading with the date, because it is a list of balances at one moment.",
+        "The stock in a trial balance is the opening stock. Closing stock is not in the trial balance; it is an adjustment in the final accounts, in later chapters.",
+        "In the example, the debit column adds to 60,000 + 8,000 + 5,000 + 3,300 + 1,200 + 20,500 + 12,000 + 4,800 + 6,000 = 120,800, and the credit column to 50,000 + 20,000 + 4,200 + 46,600 = 120,800.",
+        "Drawings are debit balances and capital is a credit balance. Check each in the table."
+      ],
+      "table": "| Trial balance of Linden Crafts at 31 March | Dr € | Cr € |\n| Premises | 60,000 | |\n| Equipment | 8,000 | |\n| Stock (opening) | 5,000 | |\n| Debtors | 3,300 | |\n| Bank | 1,200 | |\n| Purchases | 20,500 | |\n| Wages | 12,000 | |\n| Rent | 4,800 | |\n| Drawings | 6,000 | |\n| Capital | | 50,000 |\n| Loan | | 20,000 |\n| Creditors | | 4,200 |\n| Sales | | 46,600 |\n| | --- | --- |\n| **Totals** | **120,800** | **120,800** |\n| | === | === |",
+      "tip": "Exams ask for the purpose of a trial balance and two errors it does not reveal, each explained. Give the purpose first, then two of the six types of error with an explanation of each."
+    },
+    {
+      "h": "What a trial balance does and does not show",
+      "b": "A trial balance that agrees shows the books are arithmetically consistent, but not that they are right. Six types of error leave the totals equal, so you must be able to name and explain each.",
+      "points": [
+        "Error of original entry: a wrong amount is entered in the book of first entry, so both sides carry the wrong amount. Example: an invoice for 450 entered as 540 in the day book.",
+        "Error of principle: an item is entered in the wrong class of account. Example: a delivery van bought for 9,000 debited to the Purchases account.",
+        "Error of complete omission: neither the debit nor the credit is entered. Example: a credit sale of 300 not entered anywhere.",
+        "Error of commission: posted to the wrong account but of the right class, on the right side. Example: a payment of 200 for electricity debited to the Rent account.",
+        "Compensating errors: two errors of equal amount that cancel out. Example: Sales account overcast (added up too high) by 100 and Wages account overcast by 100.",
+        "Error of reversal: the debit and credit sides of the entry are swapped. Example: cash received from a debtor, 250, debited to the debtor's account and credited to the bank account.",
+        "Errors that do make the trial balance disagree include a single entry (only one side posted), an addition error, and a debit and a credit of different amounts. The difference is put to a suspense account until the error is found.",
+        "If the totals differ, there is an error, but the difference is the net effect of one or more errors, not itself the error."
+      ],
+      "tip": "A trial balance that agrees is not proof that the books are correct, so don't write no errors. Don't call the difference the error either."
+    },
+    {
+      "h": "Computers and IT in accounting",
+      "b": "Most businesses now keep their accounts on computer. A computer accounting package does the repetitive work of recording and posting, but it brings its own risks.",
+      "points": [
+        "A computer accounting package records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.",
+        "The benefits are speed, accuracy (the arithmetic is done by the program), easy updating, storage of large amounts of data, and ready-made reports.",
+        "Data can be lost or damaged, so the business keeps backups (spare copies).",
+        "Unauthorised access is a risk, so passwords are used to control who can see and change the records.",
+        "Input errors still happen: wrong data in gives wrong results out (garbage in, garbage out).",
+        "Staff need training to use the package correctly."
+      ]
+    },
+    {
+      "h": "Spreadsheet basics",
+      "b": "A spreadsheet is the tool most often used for accounting calculations. Its strength is that a formula updates itself when a figure changes.",
+      "points": [
+        "A spreadsheet is a grid of cells in rows and columns. A cell holds a number, text or a formula, which always begins with =.",
+        "A formula recalculates when the cells it refers to change. This is why you type the formula and not the answer: a typed answer will not update.",
+        "A cell reference names a cell, such as B2. A range names a block of cells, such as B2:B5. A function is a built-in calculation, such as SUM.",
+        "Fill-down or copy copies a formula to other rows, so the same calculation is repeated without retyping.",
+        "Totals and checks: if cells B2 to B5 hold 1,200; 720; 1,680 and 600, then B6 containing =SUM(B2:B5) shows 4,200. This suits a day book total or the two columns of a trial balance.",
+        "A cell that compares the two totals of a trial balance can show whether they agree."
+      ],
+      "tip": "In a spreadsheet, write the formula starting with =, not the typed answer, so it updates when the figures change."
+    },
+    {
+      "h": "Spreadsheets for depreciation, ratios and the cash budget",
+      "b": "Three areas of the course work well in a spreadsheet because each is a set of formulas that depend on a few inputs.",
+      "points": [
+        "Depreciation schedule: columns for cost, rate and year. Straight line is =cost × rate, and reducing balance is =opening net book value × rate. Net book value = cost less accumulated depreciation.",
+        "Example: B1 cost 10,000; B2 rate 0.2 (20%); B3 =B1*B2 shows 2,000 (year 1 straight line); B4 =B1-B3 shows 8,000. Reducing balance in year 2: =B4*B2 shows 1,600.",
+        "Ratio table: accounts figures sit in cells and the ratios are formulas, such as current ratio = current assets ÷ current liabilities. Change a figure and the ratio updates.",
+        "Example: B1 current assets 30,000; B2 current liabilities 20,000; B3 =B1/B2 shows 1.5, meaning 1.5 : 1.",
+        "Cash budget: opening cash, receipts and payments, with closing cash = opening + receipts − payments. The closing cash becomes next month's opening by a cell reference.",
+        "Example: B1 opening cash 4,000; B2 receipts 9,000; B3 payments 7,500; B4 =B1+B2-B3 shows 5,500."
+      ]
+    },
+    {
+      "h": "Spreadsheets for break-even, final accounts and charts",
+      "b": "The remaining applications turn a few inputs into a finished table or graph, which updates whenever an input changes.",
+      "points": [
+        "Break-even table: contribution per unit = selling price − variable cost, and break-even units = fixed costs ÷ contribution per unit. A table over a range of output can be drawn as a chart.",
+        "Example: B1 fixed costs 12,000; B2 selling price per unit 20; B3 variable cost per unit 8; B4 =B2-B3 shows contribution 12; B5 =B1/B4 shows break-even 1,000 units.",
+        "Final accounts layout: gross profit = sales − cost of sales, and net profit = gross profit − expenses. Formulas make the statement update when a figure changes.",
+        "Example: B1 sales 80,000; B2 cost of sales 50,000; B3 =B1-B2 shows gross profit 30,000; B4 expenses 18,000; B5 =B3-B4 shows net profit 12,000.",
+        "Charts: a spreadsheet can draw a graph from a table, such as a break-even chart."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Accounting records", "definition": "The written or computer record of every transaction of a business, needed to find profit, assets and liabilities and to prepare the final accounts." },
+    { "term": "Source document", "definition": "The first written evidence of a transaction, from which the entry in the books is made; it is kept as proof." },
+    { "term": "Invoice", "definition": "A document sent by the seller to the buyer on a credit sale, showing the goods, price, any trade discount and VAT, and the amount due." },
+    { "term": "Credit note", "definition": "A document sent by the seller to the buyer when goods are returned or the buyer was overcharged, reducing the amount the buyer owes." },
+    { "term": "Debit note", "definition": "A document sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods." },
+    { "term": "Day book", "definition": "A book of first entry in which transactions of one kind are listed in date order from the source documents, with the totals posted to the ledger." },
+    { "term": "General journal", "definition": "The book of first entry for transactions that do not belong in any other book, such as fixed assets bought on credit, opening entries and corrections." },
+    { "term": "Double entry", "definition": "Recording every transaction as a debit in one account and a credit in another for the same amount, because every transaction has two effects." },
+    { "term": "Ledger", "definition": "The set of accounts, each with a debit side and a credit side, to which entries are posted from the books of first entry." },
+    { "term": "Folio", "definition": "A reference to the page or number of the other account or book, used to trace an entry; it is not an amount." },
+    { "term": "Posting", "definition": "Copying entries from the day books and journal to the ledger accounts." },
+    { "term": "Balance c/d and b/d", "definition": "Balance c/d (carried down) is the balancing figure that makes both sides of an account equal; Balance b/d (brought down) is the same figure on the opposite side, starting the next period." },
+    { "term": "Trial balance", "definition": "A list of all ledger balances at a given date, debits in one column and credits in the other, which agree if the double entry is arithmetically correct." },
+    { "term": "Error of principle", "definition": "An item entered in the wrong class of account, such as a delivery van debited to the Purchases account; the trial balance still agrees." },
+    { "term": "Compensating errors", "definition": "Two errors of equal amount that cancel each other out, so the trial balance still agrees." },
+    { "term": "Garbage in, garbage out", "definition": "Wrong data entered into a computer produces wrong results, because input errors still happen when the arithmetic is automatic." },
+    { "term": "Spreadsheet formula", "definition": "An entry in a cell that begins with =, such as =SUM(B2:B5), and recalculates when the cells it refers to change." }
+  ],
+  "factCards": [
+    { "term": "The six steps in accounting, in order", "definition": "Transaction and source document; book of first entry; posting to the ledger; balancing and trial balance; final accounts; interpretation." },
+    { "term": "Which side: increase in an asset, an expense, or drawings", "definition": "Debit side (Dr, left). A decrease in a liability, capital or income is also a debit." },
+    { "term": "Which side: increase in a liability, capital or income", "definition": "Credit side (Cr, right). A decrease in an asset or an expense is also a credit." },
+    { "term": "Sales day book: what is posted", "definition": "Credit Sales account and credit VAT account with the totals; debit each customer's account with the invoice total." },
+    { "term": "Purchases day book: what is posted", "definition": "Debit Purchases account and debit VAT account with the totals; credit each supplier's account with the invoice total." },
+    { "term": "Sales returns and purchases returns day books: what is posted", "definition": "Sales returns: debit Sales Returns and VAT, credit each customer. Purchases returns: credit Purchases Returns and VAT, debit each supplier." },
+    { "term": "Journal entry: fixed asset bought on credit", "definition": "Debit the asset account and credit the supplier (creditor) account, with a narrative such as being display cabinet bought on credit." },
+    { "term": "How to balance an account: steps", "definition": "Add both sides; put the difference on the smaller side as Balance c/d; total both sides with a double rule; bring the balance down as Balance b/d on the opposite side." },
+    { "term": "Normal balances: which accounts have debit and which credit", "definition": "Debit balances: assets, expenses, drawings, debtors. Credit balances: liabilities, capital, income, creditors." },
+    { "term": "Bank account balance: what a debit and a credit balance mean", "definition": "A debit balance is a favourable balance in the bank (an asset); a credit balance is an overdraft (a liability)." },
+    { "term": "Trial balance: method in steps", "definition": "List every balance; put debit balances in the Dr column and credit balances in the Cr column; add each column; the totals must agree." },
+    { "term": "Trial balance: six errors it does not reveal", "definition": "Original entry, principle, complete omission, commission, compensating and reversal." },
+    { "term": "Trial balance: errors that make it disagree", "definition": "A single entry (one side only posted), an addition error, and a debit and credit of different amounts; the difference goes to a suspense account until found." },
+    { "term": "Why double entry matters to a business: three reasons", "definition": "It records both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts." },
+    { "term": "Computer accounting: benefits and risks", "definition": "Benefits: speed, accuracy, easy updating, storage of data, ready-made reports. Risks: data loss (keep backups), unauthorised access (use passwords), input errors, staff training." },
+    { "term": "Spreadsheet formulas: break-even and current ratio", "definition": "Break-even units = fixed costs ÷ contribution per unit, where contribution = selling price − variable cost. Current ratio = current assets ÷ current liabilities." }
+  ],
+  "questions": [
+    {
+      "marks": 14,
+      "prompt": "Extract a trial balance at 31 December from the following balances of Fennel Garden Centre (sample data), given in no order: Sales 76,200; Land and buildings 90,000; Capital 80,000; Wages 15,000; Motor van 12,000; Bank loan 30,000; Purchases 48,000; Debtors 6,500; Creditors 5,400; Bank 2,300; Drawings 9,000; Insurance 1,800; Stock (1 January) 7,000.",
+      "model": "| Trial balance of Fennel Garden Centre at 31 December | Dr € | Cr € |\n| Land and buildings | 90,000 | |\n| Motor van | 12,000 | |\n| Stock (1 January) | 7,000 | |\n| Debtors | 6,500 | |\n| Bank | 2,300 | |\n| Purchases | 48,000 | |\n| Wages | 15,000 | |\n| Insurance | 1,800 | |\n| Drawings | 9,000 | |\n| Capital | | 80,000 |\n| Bank loan | | 30,000 |\n| Creditors | | 5,400 |\n| Sales | | 76,200 |\n| | --- | --- |\n| **Totals** | **191,600** | **191,600** |\n| | === | === |\nW1: assets, expenses, drawings and opening stock are debits; capital, liabilities and income are credits.\nW2: debit total = 90,000 + 12,000 + 7,000 + 6,500 + 2,300 + 48,000 + 15,000 + 1,800 + 9,000 = 191,600.\nW3: credit total = 80,000 + 30,000 + 5,400 + 76,200 = 191,600."
+    },
+    {
+      "marks": 20,
+      "prompt": "Sales invoices sent by Fennel Garden Centre in June, net of VAT: 2 Jun Kiely 800; 9 Jun Lally 1,500; 17 Jun Moran 400; 24 Jun Nolan 2,000. VAT is 20% (a sample rate). On 15 Jun Lally paid 1,000 by cheque. On 20 Jun a credit note was sent to Lally for goods returned, net 300 plus VAT 60. (a) Write up the sales day book and show the totals to post. (b) Write Lally's account at 30 June and balance it. (c) State what the balance means.",
+      "model": "(a)\n| Sales day book | Net € | VAT € | Total € |\n| 2 Jun Kiely | 800 | 160 | 960 |\n| 9 Jun Lally | 1,500 | 300 | 1,800 |\n| 17 Jun Moran | 400 | 80 | 480 |\n| 24 Jun Nolan | 2,000 | 400 | 2,400 |\n| | --- | --- | --- |\n| **Totals for June** | **4,700** | **940** | **5,640** |\n| | === | === | === |\nTotals posted: credit Sales 4,700; credit VAT 940; each debtor debited with the invoice total.\n(b)\n| Dr | € | Cr | € |\n| 9 Jun Sales day book | 1,800 | 15 Jun Bank | 1,000 |\n| | | 20 Jun Sales returns day book | 360 |\n| | | 30 Jun Balance c/d | 440 |\n| | --- | | --- |\n| | **1,800** | | **1,800** |\n| | === | | === |\n| 1 Jul Balance b/d | 440 | | |\nW1: credit note total = 300 + 60 = 360 (the buyer owes less).\nW2: balance = 1,800 − 1,000 − 360 = 440.\n(c) A debit balance of 440 means Lally owes the business 440 (a debtor, an asset)."
+    },
+    {
+      "marks": 8,
+      "prompt": "State the purpose of a trial balance and explain two types of error it does not reveal.",
+      "model": "A trial balance is a list of all the ledger balances at a given date, debit balances in one column and credit balances in the other. Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared, because if the entries are correct the two column totals agree. It also lists the balances from which the final accounts are drawn up. Two errors it does not reveal: a compensating error, where two errors of equal amount cancel out, for example Sales overcast by 100 and Wages overcast by 100, so both columns are wrong by the same amount; and an error of principle, where an item is entered in the wrong class of account, for example a delivery van bought for 9,000 debited to the Purchases account, so the debit and credit are still equal."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain the importance of double-entry bookkeeping to a business. Give one example of a transaction and its debit and credit.",
+      "model": "Double entry means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. It is important because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance (total debits equal total credits), and it supplies the figures for the final accounts. Example: a display cabinet bought on credit from Dunne Tools for 4,000. Debit the Equipment account 4,000, because an asset has increased, and credit Dunne Tools (a creditor) 4,000, because the business now owes the supplier."
+    },
+    {
+      "marks": 4,
+      "prompt": "Describe two ways a spreadsheet can help in preparing accounts.",
+      "model": "First, totals: a formula such as =SUM(B2:B5) adds a column automatically, for example a day book total or the two columns of a trial balance, so the arithmetic is done by the program. Second, a depreciation schedule: with the cost in B1 and the rate in B2, =B1*B2 gives the charge and =B1-B3 gives the net book value. In both cases the formulas recalculate automatically when a figure changes, so the results stay up to date without retyping."
+    }
+  ]
+}

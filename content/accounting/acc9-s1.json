@@ -1,0 +1,232 @@
+{
+  "loId": "acc9-s1",
+  "chapterId": "acc9",
+  "subsection": "1. The effect of transactions on the balance sheet",
+  "syllabusRef": "8.3.1, 8.5",
+  "notes": [
+    {
+      "h": "What a tabular statement is and how it is laid out",
+      "b": "A tabular statement shows how a list of transactions changes a balance sheet. It is the balance sheet turned into columns, so each heading (an asset, a liability or a capital item) gets its own column and each transaction gets its own row.",
+      "points": [
+        "The first row holds the opening balances, copied from the balance sheet you are given. This is the only row where you copy balances.",
+        "Then comes one row per transaction. Write only the change under each heading it affects: a plain figure for an increase, a figure in brackets for a decrease. Leave every other heading blank.",
+        "Don't write the new balance in a transaction row, and don't copy the opening balances and show no change. The statement shows the effect of each transaction, so every row needs its own changes.",
+        "The last row is the totals row, showing the closing balance of every heading: the opening balance plus all the changes in that column. Put a single rule above it and a double rule below it.",
+        "At the end, show the total assets and the total liabilities plus capital. They must agree, and if they don't, one of the rows doesn't balance, so check each row until you find it.",
+        "The exam gives an opening balance sheet and a list of dated transactions, and asks you to record the effect of each one on the relevant assets and liabilities and to show the total assets and liabilities at the end."
+      ],
+      "tip": "Work in the tabular layout, one row per transaction, and keep the double entry in every row. Don't produce ledger accounts when the question asks for a tabular statement."
+    },
+    {
+      "h": "The balance sheet equation and the double-entry check",
+      "b": "A tabular statement works because the balance sheet always balances. Every transaction keeps it balanced, and that gives you a check you can run on every row.",
+      "points": [
+        "The balance sheet equation is assets = liabilities + capital. Capital here includes the profit and loss balance and any reserves.",
+        "The equation is true in the opening row, and it must stay true after every row. This is why you check each row as you write it, rather than waiting until the end.",
+        "Every transaction affects at least two headings (the dual-aspect idea of double entry: each transaction has two sides). So the total change in assets always equals the total change in liabilities plus capital.",
+        "After each row, add the asset changes and add the liability and capital changes. They must be equal, so a row that doesn't balance is caught straight away.",
+        "Across the totals row, each total equals the opening figure plus the changes in its column, and total assets must equal liabilities plus capital.",
+        "Each transaction is entered once in each of its two headings. Don't enter the same effect in two columns on the same side, or the row will no longer balance."
+      ]
+    },
+    {
+      "h": "Choosing the columns and writing the signs",
+      "b": "You choose the columns from the opening balance sheet and the transactions. Then the sign rule is the same in every column, whether it is an asset, a liability or a capital item.",
+      "points": [
+        "For a sole trader (a business owned by one person) the usual columns are fixed assets, stock, debtors and bank (assets); creditors (a liability); and capital and profit and loss (capital).",
+        "Add a column only for a heading that the balance sheet or the transactions use, for example a loan, accruals (expenses due), prepayments or drawings. Leave out a heading that nothing touches.",
+        "For a company, add share capital, share premium, reserves (general reserve, revaluation reserve), debentures or loans, corporation tax due and dividends due.",
+        "An increase is written plain and a decrease in brackets, in the column of the heading that changed. This holds for liabilities too.",
+        "A fall in a liability, such as paying a creditor, is a bracket in the creditors column. It is not a loss, and it is not a minus asset."
+      ],
+      "tip": "A bracket in a liability column means the liability fell, for example a payment to a creditor. Don't read it as a loss, and only write the change in a row, never the new balance."
+    },
+    {
+      "h": "Worked example: everyday transactions of a sole trader",
+      "b": "Fernleigh Hardware (sample data) starts January with fixed assets 60,000, stock 12,000, debtors 8,000 and bank 9,000. Trade creditors are 9,000, capital 74,000 and profit and loss 6,000. Eleven transactions follow, and the table records each one.",
+      "table": "| Transaction | Fixed assets € | Stock € | Debtors € | Bank € | Trade creditors € | Capital € | Profit and loss € |\n| Opening balances | 60,000 | 12,000 | 8,000 | 9,000 | 9,000 | 74,000 | 6,000 |\n| 1 Goods bought on credit | | 4,000 | | | 4,000 | | |\n| 2 Goods sold on credit (profit 1,500) | | (4,500) | 6,000 | | | | 1,500 |\n| 3 Received from debtor | | | (3,000) | 3,000 | | | |\n| 4 Paid creditor | | | | (5,000) | (5,000) | | |\n| 5 Drawings | | | | (800) | | (800) | |\n| 6 Capital introduced | | | | 2,000 | | 2,000 | |\n| 7 Goods returned to supplier | | (500) | | | (500) | | |\n| 8 Bad debt | | | (400) | | | | (400) |\n| 9 Equipment bought | 7,000 | | | (7,000) | | | |\n| 10 Equipment sold (profit 600) | (2,000) | | | 2,600 | | | 600 |\n| 11 Wages paid | | | | (1,200) | | | (1,200) |\n| | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **65,000** | **11,000** | **10,600** | **2,600** | **7,500** | **75,200** | **6,500** |\n| | === | === | === | === | === | === | === |",
+      "points": [
+        "The transactions: 1 bought goods on credit for 4,000; 2 sold goods on credit for 6,000 that cost 4,500; 3 received 3,000 from a debtor in full settlement; 4 paid a creditor 5,000 by cheque; 5 owner took 800 from the bank for private use; 6 owner lodged 2,000.",
+        "7 Returned goods that cost 500 to a supplier; 8 a debtor owing 400 was declared bankrupt and paid nothing; 9 bought equipment for 7,000 by cheque; 10 sold equipment with a book value of 2,000 for 2,600 into the bank; 11 paid wages of 1,200 by cheque.",
+        "W1 profit on sale of goods: 6,000 − 4,500 = 1,500. W2 profit on equipment: 2,600 − 2,000 = 600.",
+        "Profit and loss: 6,000 + 1,500 − 400 + 600 − 1,200 = 6,500. Capital: 74,000 − 800 + 2,000 = 75,200.",
+        "Total assets: 65,000 + 11,000 + 10,600 + 2,600 = 89,200. Creditors, capital and profit and loss: 7,500 + 75,200 + 6,500 = 89,200. The two agree, so the statement balances."
+      ],
+      "tip": "Show workings (W1, W2 and so on) for any figure the question doesn't give you, such as a profit on a sale, and tie your closing totals back to the opening balance sheet."
+    },
+    {
+      "h": "Buying and selling goods",
+      "b": "Goods are stock until they are sold, so buying goods changes assets and liabilities but not profit. A sale is where profit appears, because stock leaves at cost and the customer is charged the selling price.",
+      "points": [
+        "Goods bought on credit: stock goes up and creditors go up by the same amount. There is no effect on profit, because stock is an asset until it is sold.",
+        "Goods sold on credit: debtors go up by the selling price, stock goes down by the cost price, and profit and loss goes up by the difference. It is a profit if the selling price is above cost.",
+        "If the goods are sold below cost, the difference is a loss, written in brackets in the profit and loss column.",
+        "Cash or cheque purchases and sales work the same way, except that bank changes in place of creditors or debtors.",
+        "Don't put the selling price in both stock and profit. Stock falls by the cost price only, and profit takes the difference."
+      ],
+      "tip": "For a sale, make three entries and check them: debtors up by the selling price, stock down by the cost price, and the difference to profit and loss."
+    },
+    {
+      "h": "Receipts, payments, discounts and returns",
+      "b": "When a debtor pays or you pay a creditor, the whole debt is cleared, even if the cash that changes hands is less. The gap between the two is a discount, and it is the part that touches profit.",
+      "points": [
+        "Receipt from a debtor: bank goes up and debtors go down by the full amount owed. If the debtor pays the full amount, profit is not affected.",
+        "If a debtor pays less in full settlement, debtors still fall by the full amount owed, but bank rises only by the cash received. The difference is discount allowed, which lowers profit (a loss).",
+        "Payment to a creditor: bank goes down and creditors go down by the full amount owed.",
+        "If the creditor accepts less in full settlement, creditors fall by the full amount and bank falls by the amount paid. The difference is discount received, and profit rises.",
+        "Goods returned to a supplier lower stock and creditors by the same amount, with no effect on profit.",
+        "Goods returned by a customer raise stock (at cost) and lower debtors (at the selling price), with the difference taken from profit."
+      ],
+      "tip": "When a debtor or creditor settles for less, clear the full debt in the debtors or creditors column and put the difference to profit and loss."
+    },
+    {
+      "h": "Drawings, capital introduced and bad debts",
+      "b": "Some transactions change capital without being an income or an expense. Others, like a bad debt, really are a loss. The question is always whether profit changes.",
+      "points": [
+        "Drawings: the owner takes money from the business bank for private use, for example paying for repairs to the owner's private house. Bank goes down and capital goes down.",
+        "Drawings are not an expense, so they do not change profit. They reduce capital directly.",
+        "Capital introduced: the owner puts private money into the business. Bank goes up and capital goes up, with no effect on profit.",
+        "Bad debt (a debtor who cannot pay): debtors go down by the amount owed and profit goes down by the amount lost.",
+        "If the debtor pays part, for example 30 cent in the euro on a debt of 800: bank goes up by 240, debtors go down by 800, and profit and loss goes down by 560 (the part not recovered)."
+      ],
+      "tip": "Drawings reduce capital but are not an expense, so leave profit and loss unchanged. A bad debt is the opposite, because it is a loss and it does reduce profit."
+    },
+    {
+      "h": "Fixed assets, expenses and settling a debt with an asset",
+      "b": "Buying a fixed asset only swaps one heading for another, but selling one can create a profit or a loss. Expenses lower profit, with one exception: an expense that was already owed at the start.",
+      "points": [
+        "Purchase of a fixed asset: fixed assets go up and bank goes down for the amount paid. If part is not paid yet, a loan or creditor goes up for the rest. There is no effect on profit.",
+        "For example, with a deposit paid by cheque and the rest borrowed from a finance company, bank goes down by the deposit and the loan goes up by the rest.",
+        "Sale of a fixed asset: fixed assets go down by the book value (net book value) and bank goes up by the selling price. Profit and loss goes up by the selling price less the book value, or down by the shortfall if it is a loss.",
+        "Payment of an expense, for example wages: bank goes down and profit goes down.",
+        "Paying an expense that was already owed at the start (an accrued expense, or expense due): bank goes down and the liability goes down, but profit is not affected, because the expense was charged to profit in the earlier period.",
+        "If a creditor accepts a fixed asset in full settlement, creditors fall by the full amount owed and fixed assets fall by the asset's book value. Profit and loss goes up or down by the difference.",
+        "For example, a creditor owed 1,000 accepts a machine with a book value of 900: creditors (1,000), fixed assets (900), profit and loss +100."
+      ]
+    },
+    {
+      "h": "Worked example: adjustments to a sole trader's balance sheet",
+      "b": "Oakfield Traders (sample data) starts the year with fixed assets (net book value) 50,000, debtors (net of provision) 19,000 and bank 6,000. Trade creditors are 8,000, accruals 1,000, capital 58,000 and profit and loss 8,000. Stock is not affected by any transaction, so it is left out of the columns.",
+      "table": "| Transaction | Fixed assets (NBV) € | Debtors (net) € | Prepayments € | Bank € | Trade creditors € | Accruals € | Capital € | Profit and loss € |\n| Opening balances | 50,000 | 19,000 | | 6,000 | 8,000 | 1,000 | 58,000 | 8,000 |\n| 1 Depreciation | (5,000) | | | | | | | (5,000) |\n| 2 Provision increased | | (400) | | | | | | (400) |\n| 3 Insurance paid, 600 prepaid | | | 600 | (1,800) | | | | (1,200) |\n| 4 Electricity accrued | | | | | | 700 | | (700) |\n| 5 Opening accrual paid | | | | (1,000) | | (1,000) | | |\n| 6 Land revalued | 12,000 | | | | | | 12,000 | |\n| 7 Provision reduced | | 100 | | | | | | 100 |\n| | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **57,000** | **18,700** | **600** | **3,200** | **8,000** | **700** | **70,000** | **800** |\n| | === | === | === | === | === | === | === | === |",
+      "points": [
+        "The transactions: 1 depreciation 5,000; 2 provision for bad debts increased by 400; 3 paid insurance of 1,800 by cheque, 600 of it for next year; 4 electricity owing 700; 5 paid the 1,000 expenses due at the start; 6 land revalued up by 12,000; 7 provision reduced by 100.",
+        "W1 insurance charged to profit: 1,800 − 600 = 1,200. Profit and loss: 8,000 − 5,000 − 400 − 1,200 − 700 + 100 = 800. Capital: 58,000 + 12,000 = 70,000.",
+        "Row 5 does not change profit, because the expense was charged in the earlier period. Row 6 does not change profit either.",
+        "Total assets: 57,000 + 18,700 + 600 + 3,200 = 79,500. Liabilities plus capital: 8,000 + 700 + 70,000 + 800 = 79,500. The two agree."
+      ],
+      "tip": "Charge an expense to the period it belongs to, not the period it is paid in. Don't charge a whole year's insurance paid in advance to profit, and don't treat an expense due as a new expense when you pay it."
+    },
+    {
+      "h": "Depreciation, provisions, accruals, prepayments and revaluation",
+      "b": "Adjustments change the balance sheet without a normal receipt or payment. For each one, ask two questions: does bank change, and does profit change?",
+      "points": [
+        "Depreciation charge: fixed assets go down (or accumulated depreciation goes up) and profit goes down by the same amount. Bank is not affected, because depreciation is not a payment.",
+        "You can use a net book value column, or show accumulated depreciation as a negative asset line. Both give the same totals.",
+        "Provision for bad debts: an increase lowers debtors (net of provision) and lowers profit by the same amount. A decrease raises debtors (net) and raises profit. Record only the change in the provision, not the whole provision.",
+        "Accrued expense (an expense owing at the year end, not yet paid): accruals (expenses due), a liability, go up and profit goes down.",
+        "Prepaid expense (paid in advance for next period): the whole payment leaves the bank, a prepayment (an asset) goes up for the part that belongs to next period, and profit goes down only by this period's part.",
+        "Income received in advance, such as rent received for next period: bank goes up for the whole amount, a liability (rent received in advance) goes up for the part not yet earned, and profit goes up only by the part earned.",
+        "Revaluation of an asset to a higher value: the asset goes up by the increase and capital goes up by the same amount (the revaluation reserve in a company). It is not a profit, so profit and loss does not change.",
+        "Depreciation after a revaluation is charged on the new value from the date of the revaluation. Follow the rate and the dates in the question."
+      ],
+      "tip": "Don't treat a revaluation as a profit, and for the provision record only the change, reducing debtors (net) rather than writing off bad debts."
+    },
+    {
+      "h": "Worked example: company transactions",
+      "b": "Birchwood Ltd (sample data) starts the year with fixed assets 400,000 and bank 60,000. Share capital is 300,000 (300,000 ordinary shares of €1), share premium 30,000, general reserve 40,000 and profit and loss 90,000. A company's table has more capital columns than a sole trader's.",
+      "table": "| Transaction | Fixed assets € | Bank € | Corporation tax due € | Dividends due € | Debentures € | Share capital € | Share premium € | General reserve € | Profit and loss € |\n| Opening balances | 400,000 | 60,000 | | | | 300,000 | 30,000 | 40,000 | 90,000 |\n| 1 Shares issued at a premium | | 65,000 | | | | 50,000 | 15,000 | | |\n| 2 Debentures issued | | 40,000 | | | 40,000 | | | | |\n| 3 Transfer to general reserve | | | | | | | | 25,000 | (25,000) |\n| 4 Corporation tax provided | | | 18,000 | | | | | | (18,000) |\n| 5 Dividend declared | | | | 20,000 | | | | | (20,000) |\n| 6 Dividend paid | | (20,000) | | (20,000) | | | | | |\n| 7 Building bought | 30,000 | (30,000) | | | | | | | |\n| | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **430,000** | **115,000** | **18,000** | **0** | **40,000** | **350,000** | **45,000** | **65,000** | **27,000** |\n| | === | === | === | === | === | === | === | === | === |",
+      "points": [
+        "The transactions: 1 issued 50,000 ordinary shares of €1 at €1.30 each, payable in full; 2 issued debentures of 40,000 for cash; 3 transferred 25,000 to the general reserve; 4 corporation tax of 18,000 provided; 5 dividend of 20,000 declared; 6 dividend paid; 7 building bought for 30,000.",
+        "W1 shares: 50,000 × 1.30 = 65,000 received; share capital 50,000 × 1.00 = 50,000; premium 50,000 × 0.30 = 15,000. W2 profit and loss: 90,000 − 25,000 − 18,000 − 20,000 = 27,000.",
+        "Total assets: 430,000 + 115,000 = 545,000. Liabilities plus capital: 18,000 + 0 + 40,000 + 350,000 + 45,000 + 65,000 + 27,000 = 545,000. The two agree.",
+        "The wide table is the same method as before: one row per transaction, only changes in the rows, and a totals row at the end."
+      ]
+    },
+    {
+      "h": "Share issues, debentures, reserves, tax and dividends",
+      "b": "Company transactions mostly move value between capital headings or create a liability, so it helps to know which headings each one touches. Only the share premium and the profit and loss balance need care.",
+      "points": [
+        "Issue of shares at par (at the nominal value), payable in full: bank goes up and share capital goes up by the same amount.",
+        "Issue of shares at a premium (above the nominal value), payable in full: bank goes up by the total received (number of shares × issue price). Share capital goes up by the number of shares × nominal value, and share premium by the number of shares × premium per share.",
+        "Only the premium (the issue price less the nominal value) goes to share premium. The nominal value goes to share capital.",
+        "Issue of debentures (a loan to the company): bank goes up and debentures, a long-term liability, go up. There is no effect on profit.",
+        "Transfer to a reserve (general reserve): the reserve goes up and the profit and loss balance goes down by the same amount. Bank and total capital do not change; value moves from one capital heading to another.",
+        "Corporation tax provided for the year: corporation tax due (a current liability) goes up and the profit and loss balance goes down. Bank changes only when the tax is paid: bank goes down and tax due goes down.",
+        "Dividend declared: dividends due (a current liability) goes up and the profit and loss balance goes down. Dividend paid: bank goes down and dividends due goes down.",
+        "If a dividend is paid directly and no liability was recorded, bank goes down and the profit and loss balance goes down in one row."
+      ],
+      "tip": "A transfer to reserves and a dividend are not expenses, but both lower the profit and loss balance, so show the fall there. Corporation tax also lowers it."
+    },
+    {
+      "h": "Does the transaction change profit?",
+      "b": "The most useful question to ask about any row is whether it changes profit, because profit flows into capital. Writing the answer beside each row helps you place the figures correctly.",
+      "points": [
+        "A transaction changes profit (and so capital) when it records an income or an expense: sales above or below cost, discounts, bad debts, depreciation, provision changes, expenses paid or accrued, and profit or loss on the sale of an asset.",
+        "A transaction only moves value between assets and liabilities when it swaps one asset for another, one liability for another, or an asset for a liability. Examples are the purchase of goods, receipts from debtors and payments to creditors at face value, and the purchase of a fixed asset.",
+        "Drawings, capital introduced, revaluation, transfers to reserves and share issues change capital headings without changing profit for the year.",
+        "After each row, add the asset changes and the liability and capital changes, and they must be equal.",
+        "Across the totals row, check that each total equals the opening figure plus the changes in its column, and that total assets equal liabilities plus capital.",
+        "Show workings (W1, W2 and so on) for any figure the question doesn't give: cost of goods sold from a mark-up, a provision percentage, depreciation, or the premium per share."
+      ],
+      "tip": "Write beside each row whether it changes profit or only moves value between headings. Then check the two sides of the row before moving on."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Tabular statement", "definition": "A table showing the effect of a list of transactions on a balance sheet, with a column for each balance sheet heading and a row for each transaction." },
+    { "term": "Opening balances row", "definition": "The first row of a tabular statement, copied from the balance sheet given in the question." },
+    { "term": "Totals row", "definition": "The last row of a tabular statement, showing each heading's closing balance (opening balance plus all the changes), with a rule above and a double rule below." },
+    { "term": "Balance sheet equation", "definition": "Assets = liabilities + capital, where capital includes the profit and loss balance and any reserves; it must hold after every row." },
+    { "term": "Dual aspect", "definition": "The double-entry idea that every transaction affects at least two headings, so the change in assets equals the change in liabilities plus capital." },
+    { "term": "Discount allowed", "definition": "The amount a debtor is excused when they pay less than they owe in full settlement; it clears the full debt from debtors and is a loss to profit." },
+    { "term": "Discount received", "definition": "The amount a creditor excuses when accepting less than owed in full settlement; creditors fall by the full amount and profit rises." },
+    { "term": "Drawings", "definition": "Money or goods the owner takes from the business for private use; money drawn reduces bank, goods taken reduce stock (purchases), and both reduce capital; drawings are not an expense." },
+    { "term": "Prepayment", "definition": "An asset for the part of a payment made now that belongs to the next period; it lowers profit only by this period's share." },
+    { "term": "Accruals (expenses due)", "definition": "A liability for an expense owing at the year end but not yet paid; it goes up and profit goes down." },
+    { "term": "Share premium", "definition": "The amount by which the issue price of a share is above its nominal value, recorded in its own capital column." },
+    { "term": "Debentures", "definition": "A loan to the company, recorded as a long-term liability when issued for cash." }
+  ],
+  "factCards": [
+    { "term": "Tabular statement: layout of the rows", "definition": "The first row is the opening balances, then one row per transaction showing only the changes, then a totals row of closing balances with a rule above and a double rule below." },
+    { "term": "Tabular statement: how to write the signs", "definition": "An increase is written plain and a decrease in brackets, in the column of the heading that changed, for assets, liabilities and capital alike." },
+    { "term": "Closing balance of each column", "definition": "Closing balance = opening balance + all the changes in that column (decreases in brackets are subtracted)." },
+    { "term": "Check at the end of a tabular statement", "definition": "Total assets must equal total liabilities plus capital; if not, find the row where the asset changes do not equal the liability and capital changes." },
+    { "term": "Credit sale: three entries", "definition": "Debtors up by the selling price, stock down by the cost price, and profit and loss up by selling price less cost (a loss in brackets if sold below cost)." },
+    { "term": "Debtor pays less in full settlement", "definition": "Bank up by the cash received, debtors down by the full amount owed, and profit and loss down by the difference (discount allowed)." },
+    { "term": "Creditor paid less in full settlement", "definition": "Bank down by the amount paid, creditors down by the full amount owed, and profit and loss up by the difference (discount received)." },
+    { "term": "Drawings: where do they go?", "definition": "Bank down and capital down by the same amount; profit and loss is not changed because drawings are not an expense." },
+    { "term": "Debtor pays 30 cent in the euro on 800", "definition": "Bank up 240, debtors down 800, profit and loss down 560." },
+    { "term": "Purchase of a fixed asset part paid by cheque", "definition": "Fixed assets up by the cost, bank down by the deposit, and a loan or creditor up by the rest; profit is not affected." },
+    { "term": "Sale of a fixed asset", "definition": "Fixed assets down by the book value, bank up by the selling price, and profit and loss up by selling price less book value (a loss if less)." },
+    { "term": "Payment of an expense that was due at the start", "definition": "Bank down and accruals down by the same amount; profit is not affected because the expense was charged in the earlier period." },
+    { "term": "Prepaid expense: what changes?", "definition": "Bank down by the whole payment, prepayments up by next period's part, and profit and loss down by this period's part only." },
+    { "term": "Provision for bad debts: what is recorded?", "definition": "Only the change in the provision: an increase lowers debtors (net) and profit; a decrease raises both." },
+    { "term": "Revaluation of an asset upwards", "definition": "The asset up and capital (revaluation reserve in a company) up by the same amount; profit and loss is not changed." },
+    { "term": "Share issue at a premium: three entries", "definition": "Bank up by shares × issue price, share capital up by shares × nominal value, and share premium up by shares × premium per share." },
+    { "term": "Transfer to general reserve", "definition": "General reserve up and profit and loss balance down by the same amount; bank and total capital are unchanged." },
+    { "term": "Corporation tax and dividends in a company table", "definition": "Corporation tax provided: tax due up and profit and loss down. Dividend declared: dividends due up and profit and loss down. When either is paid: bank down and the liability down." },
+    { "term": "Transactions that change profit", "definition": "Sales above or below cost, discounts, bad debts, depreciation, provision changes, expenses paid or accrued, and profit or loss on the sale of an asset." },
+    { "term": "Transactions that change capital but not profit", "definition": "Drawings, capital introduced, revaluation, transfers to reserves and share issues." }
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "The balance sheet of a sole trader at 1 March (sample data): Fixed assets 80,000; Stock 15,000; Debtors 11,000; Bank 12,000. Creditors 10,000; Capital 100,000; Profit and loss 8,000. (a) Bought goods on credit 6,000. (b) Sold goods on credit for 9,000 that cost 6,300. (c) A debtor owing 4,200 paid 4,000 in full settlement. (d) Paid a creditor owed 7,250 the sum of 7,000 in full settlement. (e) The owner took 1,500 from the bank for private use. (f) A debtor owing 500 was declared bankrupt and paid nothing. (g) Bought a van for 12,000, paying 3,000 by cheque and the rest on credit from the garage. (h) Paid wages of 2,000 by cheque. Record the effect of each transaction on a tabular statement and show the total assets and liabilities at the end.",
+      "model": "| Transaction | Fixed assets € | Stock € | Debtors € | Bank € | Trade creditors € | Capital € | Profit and loss € |\n| Opening balances | 80,000 | 15,000 | 11,000 | 12,000 | 10,000 | 100,000 | 8,000 |\n| a Goods bought on credit | | 6,000 | | | 6,000 | | |\n| b Goods sold on credit (profit 2,700) | | (6,300) | 9,000 | | | | 2,700 |\n| c Debtor pays less (discount 200) | | | (4,200) | 4,000 | | | (200) |\n| d Creditor paid (discount 250) | | | | (7,000) | (7,250) | | 250 |\n| e Drawings | | | | (1,500) | | (1,500) | |\n| f Bad debt | | | (500) | | | | (500) |\n| g Van bought, 9,000 on credit | 12,000 | | | (3,000) | 9,000 | | |\n| h Wages paid | | | | (2,000) | | | (2,000) |\n| | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **92,000** | **14,700** | **15,300** | **2,500** | **17,750** | **98,500** | **8,250** |\n| | === | === | === | === | === | === | === |\nW1 profit on sale 9,000 − 6,300 = 2,700. W2 discount allowed 4,200 − 4,000 = 200. W3 discount received 7,250 − 7,000 = 250. W4 profit and loss 8,000 + 2,700 − 200 + 250 − 500 − 2,000 = 8,250.\nTotal assets 92,000 + 14,700 + 15,300 + 2,500 = 124,500 = 17,750 + 98,500 + 8,250 (creditors, capital and profit and loss)."
+    },
+    {
+      "marks": 30,
+      "prompt": "A sole trader's balance sheet at 1 January (sample data): Fixed assets (net book value) 120,000; Debtors (net of provision) 28,500; Bank 9,000. Creditors 14,000; Accruals 2,000; Capital 121,500; Profit and loss 20,000. (a) Depreciation 12,000. (b) Provision for bad debts increased by 600. (c) Rent owing at the year end 900. (d) Paid insurance 2,400 by cheque, of which 800 is for next year. (e) Premises revalued upwards by 20,000. (f) Paid by cheque the 2,000 expenses due at the start of the year. Record the effect on a tabular statement.",
+      "model": "| Transaction | Fixed assets (NBV) € | Debtors (net) € | Prepayments € | Bank € | Trade creditors € | Accruals € | Capital € | Profit and loss € |\n| Opening balances | 120,000 | 28,500 | | 9,000 | 14,000 | 2,000 | 121,500 | 20,000 |\n| a Depreciation | (12,000) | | | | | | | (12,000) |\n| b Provision increased | | (600) | | | | | | (600) |\n| c Rent owing | | | | | | 900 | | (900) |\n| d Insurance paid, 800 prepaid | | | 800 | (2,400) | | | | (1,600) |\n| e Premises revalued | 20,000 | | | | | | 20,000 | |\n| f Opening accrual paid | | | | (2,000) | | (2,000) | | |\n| | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **128,000** | **27,900** | **800** | **4,600** | **14,000** | **900** | **141,500** | **4,900** |\n| | === | === | === | === | === | === | === | === |\nW1 insurance charged to profit 2,400 − 800 = 1,600. W2 profit and loss 20,000 − 12,000 − 600 − 900 − 1,600 = 4,900.\nTotal assets 128,000 + 27,900 + 800 + 4,600 = 161,300 = 14,000 + 900 + 141,500 + 4,900 (creditors, accruals, capital and profit and loss)."
+    },
+    {
+      "marks": 40,
+      "prompt": "A company's balance sheet at 1 January (sample data): Fixed assets 600,000; Bank 80,000. Share capital 500,000 (shares of €1); Share premium 40,000; General reserve 20,000; Profit and loss 120,000. (a) Issued 100,000 shares of €1 at €1.20 each, payable in full. (b) Issued debentures of 70,000 for cash. (c) Transferred 30,000 to the general reserve. (d) Corporation tax for the year 26,000 provided. (e) A dividend of 35,000 was declared. (f) The dividend was paid. (g) Bought equipment for 90,000 by cheque. Record the effect on a tabular statement and show the total assets and the total liabilities and capital.",
+      "model": "| Transaction | Fixed assets € | Bank € | Corporation tax due € | Dividends due € | Debentures € | Share capital € | Share premium € | General reserve € | Profit and loss € |\n| Opening balances | 600,000 | 80,000 | | | | 500,000 | 40,000 | 20,000 | 120,000 |\n| a Shares issued at a premium | | 120,000 | | | | 100,000 | 20,000 | | |\n| b Debentures issued | | 70,000 | | | 70,000 | | | | |\n| c Transfer to general reserve | | | | | | | | 30,000 | (30,000) |\n| d Corporation tax provided | | | 26,000 | | | | | | (26,000) |\n| e Dividend declared | | | | 35,000 | | | | | (35,000) |\n| f Dividend paid | | (35,000) | | (35,000) | | | | | |\n| g Equipment bought | 90,000 | (90,000) | | | | | | | |\n| | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Closing balances** | **690,000** | **145,000** | **26,000** | **0** | **70,000** | **600,000** | **60,000** | **50,000** | **29,000** |\n| | === | === | === | === | === | === | === | === | === |\nW1 shares: 100,000 × 1.20 = 120,000 received; share capital 100,000; premium 100,000 × 0.20 = 20,000. W2 profit and loss 120,000 − 30,000 − 26,000 − 35,000 = 29,000.\nTotal assets 690,000 + 145,000 = 835,000 = 26,000 + 0 + 70,000 + 600,000 + 60,000 + 50,000 + 29,000 (total liabilities and capital)."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain the effect on profit, and on each balance sheet heading, of (i) the owner taking money from the business bank for private use and (ii) a revaluation of premises upwards by 5,000.",
+      "model": "(i) Drawings: bank goes down and capital goes down by the same amount. Drawings are not an expense, so profit is not changed; they reduce capital directly.\n(ii) Revaluation upwards by 5,000: the premises (a fixed asset) go up by 5,000 and capital goes up by 5,000 (in a company, the revaluation reserve). A revaluation is not a profit, so profit and loss is not changed."
+    }
+  ]
+}

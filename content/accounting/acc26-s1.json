@@ -1,0 +1,136 @@
+{
+  "loId": "acc26-s1",
+  "chapterId": "acc26",
+  "subsection": "1. Budgeting: purpose and process",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "What a budget is",
+      "b": "Managers have to decide what the business will do before the year starts, not after it ends. A budget is the written plan that turns those decisions into figures.",
+      "points": [
+        "Management has two main functions: planning (setting goals and working out how to reach them) and control (checking whether the goals are being met and, if not, deciding what can be done).",
+        "Budgeting is the relating of goals to the specific means of achieving them, so it is part of planning.",
+        "A budget is a plan for a future period, called the budget period. It is stated in money and, where useful, in units, hours or kilograms, and it is prepared before the period starts.",
+        "A budget projects what the future financial reports are likely to look like. The accounts (final accounts, control accounts, balance sheet) record what actually happened, while a budget forecasts the same items for the coming period.",
+        "The actual results of the past year, taken from the normal accounts, are often the starting point for the budget of the next period.",
+        "Budgets link closely with control accounts, profit and loss accounts and balance sheets. The budgeted profit and loss account and balance sheet have the same layout as the actual ones.",
+        "The budget period is usually one year, often divided into months or quarters, and every budget in the set covers the same period. Questions say \"the coming year\" or give months."
+      ],
+      "tip": "A budget forecasts the future and an account records what happened, so don't describe a budget as the accounts. It is not a guess either: it is built from the past year, sales forecasts and stated policy."
+    },
+    {
+      "h": "Objectives of budgeting",
+      "b": "A firm does not prepare a budget just to have figures on paper. Each objective is a job the budget does for the business, and an answer should name the objective and say what it does.",
+      "points": [
+        "Planning: the budget forces management to decide in advance what the business will sell, make, buy and spend.",
+        "Coordination: the budgets of the departments (sales, production, purchasing, labour, expenses) must fit together. Purchasing buys what production needs, and production makes what sales expects to sell.",
+        "Control: actual results are later compared with the budget, so differences can be found and corrected. The comparison itself comes in a later chapter. Here the point is that a budget makes it possible.",
+        "Motivation: the budget gives managers and staff a target to aim for.",
+        "Authorising expenditure: a department may spend only up to the amount in its budget unless higher management agrees, so the budget is the approval to spend.",
+        "Early warning: a budget can show in advance a problem such as too little cash, too little production capacity or a loss, so action is taken before it happens. The cash budget is its own chapter (acc27)."
+      ],
+      "tip": "Name the objective in your answer (planning, coordination, control, motivation, authorising expenditure) and say what it does for the business, not just \"it helps the business\". Keep authorising expenditure (permission to spend) separate from control (checking afterwards)."
+    },
+    {
+      "h": "Advantages and disadvantages of budgeting",
+      "b": "Budgets are useful but not perfect. Exam answers set out both sides, so learn them as two short lists.",
+      "points": [
+        "Advantages: managers plan ahead; departments are coordinated; costs are controlled by comparing actual with budget; targets motivate; the budget shows in advance whether finance will be needed.",
+        "Another advantage is that a budget allocates resources (money, labour, materials) to where they are needed.",
+        "Disadvantages: preparing budgets takes time and costs money, and a budget is only an estimate, so it may turn out wrong if conditions change (sales, prices, costs).",
+        "A budget that is not revised can become out of date or rigid. Targets that are too hard can demotivate staff, and managers may build extra allowance into their figures.",
+        "Each department's budget must still fit the whole business, so one department cannot be planned in isolation.",
+        "A budget is a tool, not a guarantee. It does not itself make profit, but it helps management decide and then check."
+      ]
+    },
+    {
+      "h": "Who prepares the budget: line management",
+      "b": "The people who run each area are best placed to say what it will need. That is why budgets are built by line managers and pulled together centrally.",
+      "points": [
+        "Line managers (for example the sales manager, production manager and purchasing manager) are closest to the activity and know it best, so each prepares the budget for their own area.",
+        "Line managers are also responsible for meeting their budget, so they should help set it. A budget they helped to prepare is more likely to be accepted and met, which is the motivation objective at work.",
+        "Top management sets the overall goals and approves the final budgets. The accountant (management accountant) supplies figures, helps managers and combines the departmental budgets.",
+        "A budget committee, made up of the senior managers and the accountant, coordinates the departmental budgets, resolves clashes between them and recommends the final master budget for approval.",
+        "A controllable cost is one the manager of a department can control, so the manager can be held responsible for it.",
+        "An uncontrollable cost is one the manager cannot control, for example rates to the local authority, so the manager cannot be held responsible for variances (differences from budget) in it."
+      ],
+      "tip": "If asked why line managers prepare their own budgets, give both reasons: they know their area best, and they are responsible for meeting it. If asked who brings the budgets together, name the budget committee and the accountant's role."
+    },
+    {
+      "h": "The principal budget factor",
+      "b": "Every budget in the set depends on the others, so one has to come first. The principal budget factor decides which one it is.",
+      "points": [
+        "The principal budget factor (also called the limiting budget factor or key factor) is the aspect of the business that limits or constrains its activity and prevents continuous growth.",
+        "Sales volume is the most common principal budget factor, so the sales budget is usually the starting point of the budgeting process.",
+        "Other examples are the output capacity of the machinery, the amount of raw materials available and the availability of skilled labour. Each of these limits production.",
+        "The factor is identified first because every other budget is built around it. If sales demand is the factor, production is planned to meet sales.",
+        "If machine capacity is the factor, production is capped at capacity. Sales can then be no more than production plus opening stock less the closing stock wanted.",
+        "When the principal budget factor changes, the starting budget changes and the other budgets are redrawn from it."
+      ],
+      "tip": "The principal budget factor is not the biggest cost or the most important budget. It is the one thing that limits activity, so say what it limits, give an example such as sales volume, and say that budgeting starts there."
+    },
+    {
+      "h": "Order of preparation of a manufacturer's budgets",
+      "b": "A manufacturer's budgets are prepared in a fixed order because each one uses figures from the one before it. The chart below is for a firm whose principal budget factor is sales.",
+      "points": [
+        "1. Identify the principal budget factor (usually sales), then prepare the sales budget in units and then in value (€).",
+        "2. Closing stock of finished goods (set by management policy) and opening stock (given) give the production budget in units.",
+        "3. The production budget gives the raw materials usage budget (kg or another unit), the direct labour budget (hours, then €) and the factory overhead budget (€).",
+        "4. Usage, plus the closing stock of raw materials wanted, less the opening stock, gives the raw materials purchases budget (kg, then €).",
+        "5. Usage cost, direct labour and factory overhead give the production cost (manufacturing) budget. The cost per unit then values the closing stock of finished goods in €.",
+        "6. The non-factory expense budget (administration, selling and distribution) follows. The cash budget has its own chapter and supplies the bank figure for the balance sheet.",
+        "7. The subsidiary budgets together make up the master budget: the budgeted manufacturing account, trading account and profit and loss account, and balance sheet.",
+        "Closing stock budgets are set by management policy (a stated closing stock for finished goods and for raw materials). They sit in the chart because production and purchases depend on them."
+      ],
+      "tip": "Don't confuse these budgets with the budgetary-control tools that come later. Comparing actual with budget and flexible budgets belong to later chapters, so name them only to point there."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Budget", "definition": "A plan for a future period, stated in money and where useful in units, hours or kilograms, prepared before the period starts." },
+    { "term": "Budgeting", "definition": "The relating of goals to the specific means of achieving them; it is part of planning." },
+    { "term": "Budget period", "definition": "The future period the budgets cover, usually one year, often divided into months or quarters." },
+    { "term": "Planning", "definition": "Setting goals and working out ways to achieve them." },
+    { "term": "Control", "definition": "Checking whether the goals are being met and, if not, deciding what can be done." },
+    { "term": "Principal budget factor", "definition": "The aspect of the business that limits or constrains its activity and prevents continuous growth; also called the limiting budget factor or key factor." },
+    { "term": "Line manager", "definition": "A manager, such as the sales or production manager, who runs an area of the business and prepares and is responsible for its budget." },
+    { "term": "Budget committee", "definition": "Senior managers and the accountant who coordinate the departmental budgets, resolve clashes and recommend the final master budget for approval." },
+    { "term": "Controllable cost", "definition": "A cost a department manager can control, so the manager can be held responsible for it." },
+    { "term": "Uncontrollable cost", "definition": "A cost a department manager cannot control, such as rates to the local authority, so the manager cannot be held responsible for variances in it." },
+    { "term": "Authorising expenditure", "definition": "A budget objective: a department may spend only up to the amount in its budget unless higher management agrees." }
+  ],
+  "factCards": [
+    { "term": "Five objectives of budgeting", "definition": "Planning, coordination, control, motivation and authorising expenditure." },
+    { "term": "Budget versus accounts", "definition": "A budget forecasts the items for the coming period; the accounts record what actually happened." },
+    { "term": "Most common principal budget factor", "definition": "Sales volume, so the sales budget is usually the starting point." },
+    { "term": "Other principal budget factor examples", "definition": "Output capacity of the machinery, the amount of raw materials available and the availability of skilled labour." },
+    { "term": "Sales limit when machine capacity is the factor", "definition": "Sales can be no more than production plus opening stock less the closing stock wanted." },
+    { "term": "Production budget in units: method", "definition": "Budgeted sales plus budgeted closing stock of finished goods less budgeted opening stock gives the units to produce." },
+    { "term": "Raw materials purchases budget: method", "definition": "Usage plus closing stock of raw materials less opening stock gives the quantity to buy." },
+    { "term": "Order of a manufacturer's budgets", "definition": "Sales, production, raw materials usage, direct labour and factory overhead, purchases, production cost (manufacturing), non-factory expenses, then the master budget." },
+    { "term": "Who prepares the budget", "definition": "Each line manager prepares the budget for their own area; the accountant helps and combines them; the budget committee coordinates and recommends the master budget; top management approves." },
+    { "term": "Disadvantages of budgeting", "definition": "It takes time and costs money, it is only an estimate, it can become out of date or rigid, and targets that are too hard can demotivate staff." },
+    { "term": "Early warning from a budget", "definition": "A budget can show in advance a problem such as too little cash, too little production capacity or a loss, so action is taken before it happens." }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Outline four objectives of budgeting.",
+      "model": "Planning: the budget forces management to decide in advance what the business will sell, make, buy and spend.\nCoordination: the budgets of the different departments must fit together, so that purchasing buys what production needs and production makes what sales expects to sell.\nControl: actual results are later compared with the budget, so differences can be found and corrected.\nMotivation: the budget gives managers and staff a target to aim for.\nAuthorising expenditure (a fifth objective that could be used instead): a department may spend only up to the amount in its budget unless higher management agrees."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain the term principal budget factor. Give two examples and explain how it affects the order in which budgets are prepared.",
+      "model": "The principal budget factor (also called the limiting budget factor or key factor) is the aspect of the business that limits or constrains its activity and prevents continuous growth.\nExamples: sales volume, which is the most common, and the output capacity of the machinery.\nIt has to be identified first because every other budget is built around it. If sales demand is the factor, the sales budget comes first and production is planned to meet sales. If machine capacity is the factor, production is capped at capacity, and sales can be no more than production plus opening stock less the closing stock wanted.\nFor a manufacturer whose factor is sales, each budget feeds the next: sales, then production, then raw materials usage, direct labour and factory overhead, then purchases and the production cost (manufacturing) budget."
+    },
+    {
+      "marks": 6,
+      "prompt": "State two advantages and two disadvantages of preparing budgets.",
+      "model": "Advantages: budgets make managers plan ahead, and they coordinate the departments so that their plans fit together.\nDisadvantages: preparing budgets takes time and costs money, and a budget is only an estimate, so it may turn out wrong if conditions such as sales, prices or costs change."
+    },
+    {
+      "marks": 6,
+      "prompt": "Why would a firm ask each line manager to prepare their own part of the budget? Name who brings the departmental budgets together.",
+      "model": "Line managers, such as the sales manager and production manager, are closest to the activity and know it best, so each can prepare the budget for their own area.\nThey are also responsible for meeting their budget. A budget they helped to prepare is more likely to be accepted and met, which motivates them.\nThe departmental budgets are brought together by the budget committee, made up of the senior managers and the accountant. It coordinates the budgets, resolves clashes between them and recommends the final master budget for approval. The accountant supplies figures, helps managers and combines the departmental budgets."
+    }
+  ]
+}

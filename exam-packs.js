@@ -14,6 +14,7 @@
     physics: "./physics-exam-questions.js?v=4",
     economics: "./economics-exam-questions.js?v=4",
     business: "./business-exam-questions.js?v=1",
+    accounting: "./accounting-exam-questions.js?v=2",
   };
   // The rebuilt maths bank (pipeline/MATHS_REBUILD.md) replaces the old text-only maths questions everywhere.
   window.MATHS_BANK_PILOT = true;

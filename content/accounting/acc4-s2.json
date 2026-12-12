@@ -1,0 +1,173 @@
+{
+  "loId": "acc4-s2",
+  "chapterId": "acc4",
+  "subsection": "2. Bad debts and the provision for bad debts",
+  "syllabusRef": "8.3.1",
+  "notes": [
+    {
+      "h": "What a bad debt is and how it arises",
+      "b": "When a business sells on credit, it counts the sale as income straight away, but the cash may never arrive. A bad debt is the loss when that happens.",
+      "points": [
+        "A bad debt is an amount owed by a debtor (a customer who bought on credit) that the business does not expect to receive.",
+        "Bad debts arise when the customer's business closes or is wound up, the customer is made bankrupt, cannot be traced, or dies without means to pay. They also arise when the customer simply refuses to pay and it is not worth the cost of pursuing.",
+        "A bad debt reduces profit and reduces debtors. It is a loss from selling on credit, because the sale was already counted as income when it was made."
+      ]
+    },
+    {
+      "h": "Writing off a bad debt",
+      "b": "Once a debt is known to be bad, it is written off: it is taken out of debtors and charged as an expense. This takes two entries, one to remove the debtor and one to close the Bad debts account at the year end.",
+      "points": [
+        "To write off a bad debt, debit the Bad debts account and credit the debtor's account. The debtor is removed from debtors.",
+        "At the year end the Bad debts account is closed by transferring its balance to the Profit and Loss Account as an expense: credit Bad debts, debit Profit and Loss.",
+        "If bad debts have already been written off during the year (they are in the trial balance), add the further write-off made as a year-end adjustment. The Profit and Loss charge is the total of both.",
+        "Bad debts is a topic to practise in different settings: final accounts, control accounts and ledger entries."
+      ],
+      "tip": "A write-off has two effects: debtors go down and an expense goes up. Leaving the write-off out of the Profit and Loss Account is a known error."
+    },
+    {
+      "h": "Why a provision for bad debts is needed",
+      "b": "Even after known bad debts are written off, some of the remaining debtors will probably not pay. The business doesn't know which ones, so it makes an estimate instead.",
+      "points": [
+        "A provision for bad debts is an amount set aside, charged to the Profit and Loss Account, as a prudent estimate of future bad debts out of the debtors at the year end.",
+        "Reason 1, prudence: assets and profit must not be overstated, so the expected loss is allowed for now.",
+        "Reason 2, matching: the expected loss is charged to the year in which the credit sales were made, not the later year when the debt turns out to be bad.",
+        "A bad debt is a known loss on a named debtor and is written off. A provision is an estimate on debtors as a whole and is not written off against a named debtor.",
+        "The provision for bad debts is a ledger account of its own, separate from the Bad debts account. Don't write bad debts off against it, and don't mix them up with discount allowed or returns in, which are not bad debts."
+      ]
+    },
+    {
+      "h": "Calculating the provision",
+      "b": "The provision is worked out as a percentage of debtors, but only after the bad debts have been written off. Then it is compared with last year's provision, and only the difference goes through the Profit and Loss Account.",
+      "points": [
+        "The provision is a percentage of debtors, applied to debtors after all bad debts have been written off. Applying it before the write-off gives the wrong debtors figure and the wrong provision.",
+        "Steps: 1. Write off the bad debts. 2. Find debtors after the write-off. 3. Provision needed = percentage × (debtors after write-off). 4. Compare it with the opening provision.",
+        "New provision = percentage × (debtors per trial balance − bad debts written off now).",
+        "If the new provision is greater than the opening provision, the difference is an increase: an expense charged to the Profit and Loss Account.",
+        "If the new provision is less than the opening provision, the difference is a decrease: a gain added in the Profit and Loss Account. It is not deducted.",
+        "If there is no opening provision (the first year), the whole new provision is the increase.",
+        "Only the change goes through the Profit and Loss Account, not the whole provision. The whole provision is carried in the Balance Sheet."
+      ],
+      "tip": "If a question gives a provision percentage, there is a Profit and Loss entry for the change. Write off the bad debt first, so debtors are right before the percentage is applied."
+    },
+    {
+      "h": "Worked example: the Bad debts account",
+      "b": "Question data for the examples (sample data): debtors per the trial balance €52,000; bad debts already written off during the year €1,300; a further bad debt of €2,000 to be written off (Debtor A); opening provision €1,800; provision to be 5% of debtors after the write-off; bad debts recovered €600.",
+      "points": [
+        "W1: Profit and Loss charge = 1,300 + 2,000 = 3,300.",
+        "Debit side: the amount already written off (1,300) and the further write-off now (2,000, Debtor A).",
+        "Credit side: the total is transferred to the Profit and Loss Account as an expense."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Balance (already written off) | 1,300 | Profit and Loss | 3,300 |\n| Debtor A (written off now) | 2,000 | | |\n| | --- | | --- |\n| | **3,300** | | **3,300** |\n| | === | | === |"
+    },
+    {
+      "h": "Worked example: debtors after the write-off",
+      "b": "The provision is based on debtors after the write-off, so find that figure before working out the provision.",
+      "points": [
+        "W2: debtors after write-off = 52,000 − 2,000 = 50,000.",
+        "W3: provision needed = 5% × 50,000 = 2,500.",
+        "The write-off of Debtor A (2,000) is credited to the debtors account, which leaves a balance c/d of 50,000."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Balance (trial balance) | 52,000 | Bad debts (Debtor A) | 2,000 |\n| | | Balance c/d | 50,000 |\n| | --- | | --- |\n| | **52,000** | | **52,000** |\n| | === | | === |"
+    },
+    {
+      "h": "Worked example: the provision account, an increase",
+      "b": "The provision account shows last year's balance, this year's balance, and the change that goes through the Profit and Loss Account.",
+      "points": [
+        "W4: increase = 2,500 − 1,800 = 700.",
+        "The opening balance b/d (1,800) is on the credit side. The closing balance c/d (2,500) is on the debit side.",
+        "The Profit and Loss entry (700) is the balancing figure, on the credit side for an increase. Both sides total the same, and the closing balance is brought down on the credit side."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Balance c/d (5% × 50,000) | 2,500 | Balance b/d | 1,800 |\n| | | Profit and Loss (increase) | 700 |\n| | --- | | --- |\n| | **2,500** | | **2,500** |\n| | === | | === |\n| | | Balance b/d (start of next year) | 2,500 |",
+      "tip": "Don't mix up an increase and a decrease. The Profit and Loss entry is the balancing figure, so check which side it needs to go on for both sides to total the same."
+    },
+    {
+      "h": "Worked example: the provision account, a decrease",
+      "b": "Sometimes the new provision is smaller than the old one. Separate sample data: opening provision €3,000; new provision 4% of debtors of €50,000 after write-off = €2,000.",
+      "points": [
+        "W1: decrease = 3,000 − 2,000 = 1,000.",
+        "The Profit and Loss entry (1,000) is now on the debit side, because the provision is being reduced.",
+        "A decrease in provision is a gain: it is added to income in the Profit and Loss Account, not deducted. Only the decrease is added, not the whole provision."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Profit and Loss (decrease) | 1,000 | Balance b/d | 3,000 |\n| Balance c/d (4% × 50,000) | 2,000 | | |\n| | --- | | --- |\n| | **3,000** | | **3,000** |\n| | === | | === |\n| | | Balance b/d (start of next year) | 2,000 |"
+    },
+    {
+      "h": "Bad debts recovered",
+      "b": "Occasionally a debtor who was written off in an earlier year pays up after all. That money is a gain, and it can be recorded in two ways that give the same result. Sample data: €600 received from a debtor written off in an earlier year.",
+      "points": [
+        "A bad debt recovered is money received from a debtor whose debt was written off in an earlier period.",
+        "Method 1 (reinstate, then record the cash): debit Debtor €600 and credit Bad debts recovered €600, which reinstates the debt. Then debit Bank €600 and credit Debtor €600. Debtors are back to the same figure as before.",
+        "Method 2 (direct): debit Bank €600 and credit Bad debts recovered €600. Both methods give the same result.",
+        "Bad debts recovered is income (a gain). It is added in the Profit and Loss Account with other income and increases profit.",
+        "It is not deducted from the bad debts expense, and it does not change debtors, because the debt was already written off.",
+        "Only the amount actually recovered is taken to gain, not the whole original debt."
+      ],
+      "table": "| Dr | € | Cr | € |\n| Profit and Loss | 600 | Debtor / Bank | 600 |\n| | === | | === |",
+      "tip": "Bad debts recovered is income, not a debtor balance. An incorrect figure for the bad debt recovered in a debtors control account answer is a known error. Don't deduct it from the bad debts expense."
+    },
+    {
+      "h": "Worked example: the Profit and Loss Account extract",
+      "b": "Now bring the items together. This uses the bad debts of 3,300 (example 1), the provision increase of 700 (example 3) and the bad debts recovered of 600, with gross profit €40,000 and wages €12,000.",
+      "points": [
+        "Add the bad debts recovered to gross profit, because it is income.",
+        "Then deduct the expenses: wages 12,000, bad debts 3,300, and the increase in provision for bad debts 700. That is 16,000 in total.",
+        "Net profit = 40,000 + 600 − 16,000 = 24,600.",
+        "Effect on profit: bad debts written off, down; increase in provision, down; decrease in provision, up; bad debts recovered, up."
+      ],
+      "table": "| | € | € |\n| Gross profit | | 40,000 |\n| Add: Bad debts recovered | | 600 |\n| | | --- |\n| | | 40,600 |\n| Less: Expenses | | |\n| Wages | 12,000 | |\n| Bad debts | 3,300 | |\n| Increase in provision for bad debts | 700 | |\n| | --- | |\n| | | (16,000) |\n| | | --- |\n| Net profit | | **24,600** |\n| | | === |"
+    },
+    {
+      "h": "Worked example: the Balance Sheet extract",
+      "b": "In the Balance Sheet, debtors are shown after the write-off, and the whole provision is deducted from them to leave net debtors. Sample data: stock €9,000, bank €4,000, debtors €50,000 and provision €2,500.",
+      "points": [
+        "Debtors are shown at the figure after the write-off (50,000), then the provision for bad debts is deducted: 50,000 − 2,500 = 47,500.",
+        "The closing provision is shown in full, not just the increase or decrease.",
+        "The provision is deducted from debtors. It is not a separate liability.",
+        "Current assets = 9,000 + 47,500 + 4,000 = 60,500."
+      ],
+      "table": "| | € | € |\n| Current assets | | |\n| Stock | | 9,000 |\n| Debtors | 50,000 | |\n| Less: Provision for bad debts | (2,500) | |\n| | --- | |\n| | | 47,500 |\n| Bank | | 4,000 |\n| | | --- |\n| | | **60,500** |\n| | | === |",
+      "tip": "Show debtors less the provision, with the net figure carried into current assets, and show the total after the write-off."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Bad debt", "definition": "An amount owed by a debtor that the business does not expect to receive; it reduces profit and reduces debtors." },
+    { "term": "Debtor", "definition": "A customer who owes the business money for goods sold on credit." },
+    { "term": "Writing off a bad debt", "definition": "Debit the Bad debts account and credit the debtor's account, which removes the debtor from debtors." },
+    { "term": "Provision for bad debts", "definition": "An amount set aside, charged to the Profit and Loss Account, as a prudent estimate of future bad debts out of the debtors at the year end." },
+    { "term": "Increase in provision", "definition": "The amount by which the new provision is greater than the opening provision; it is an expense in the Profit and Loss Account." },
+    { "term": "Decrease in provision", "definition": "The amount by which the new provision is less than the opening provision; it is a gain added in the Profit and Loss Account." },
+    { "term": "Bad debt recovered", "definition": "Money received from a debtor whose debt was written off in an earlier period; it is income added in the Profit and Loss Account." },
+    { "term": "Prudence concept", "definition": "The rule that assets and profit must not be overstated, which is a reason for making a provision for bad debts." },
+    { "term": "Net debtors", "definition": "Debtors after the write-off, less the provision for bad debts, shown in current assets." }
+  ],
+  "factCards": [
+    { "term": "Formula: the new provision", "definition": "New provision = percentage × (debtors per trial balance − bad debts written off now)." },
+    { "term": "Method: calculating the provision", "definition": "1. Write off the bad debts. 2. Find debtors after the write-off. 3. Provision needed = percentage × debtors after write-off. 4. Compare it with the opening provision." },
+    { "term": "Increase or decrease in provision: where does it go?", "definition": "An increase is an expense in the Profit and Loss Account; a decrease is a gain, added with other income." },
+    { "term": "Which part of the provision goes through the Profit and Loss Account?", "definition": "Only the increase or decrease; the whole closing provision is carried in the Balance Sheet." },
+    { "term": "Writing off a bad debt: the entries", "definition": "Debit the Bad debts account and credit the debtor's account; at the year end, credit Bad debts and debit Profit and Loss." },
+    { "term": "Provision account: which sides?", "definition": "The opening balance b/d is on the credit side and the closing balance c/d is on the debit side; the Profit and Loss entry is the balancing figure, on the credit side for an increase and the debit side for a decrease." },
+    { "term": "Bad debt recovered: two methods", "definition": "Method 1: debit Debtor and credit Bad debts recovered, then debit Bank and credit Debtor. Method 2: debit Bank and credit Bad debts recovered." },
+    { "term": "Bad debts recovered: where does it go?", "definition": "It is income added in the Profit and Loss Account; it is not deducted from bad debts and it does not change debtors." },
+    { "term": "Formula: net debtors", "definition": "Net debtors = debtors − provision for bad debts." },
+    { "term": "Effect on profit: bad debt items", "definition": "Bad debts written off, down; increase in provision, down; decrease in provision, up; bad debts recovered, up." },
+    { "term": "Bad debt or provision: the difference", "definition": "A bad debt is a known loss on a named debtor and is written off; a provision is an estimate on debtors as a whole and is not written off against a named debtor." },
+    { "term": "Two reasons for a provision", "definition": "Prudence: assets and profit must not be overstated. Matching: the expected loss is charged to the year the credit sales were made." }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Sample data: debtors per trial balance €36,000. A bad debt of €1,500 is to be written off. The opening provision for bad debts is €900. The provision is to be 4% of debtors (after the write-off). (a) Show the Bad debts account. (b) Show the Provision for bad debts account. (c) Show the Profit and Loss charge for bad debts and the increase in the provision. (d) Show debtors in the Balance Sheet.",
+      "model": "W1: debtors after write-off = 36,000 − 1,500 = 34,500. W2: provision = 4% × 34,500 = 1,380. W3: increase = 1,380 − 900 = 480. W4: charge = 1,500 + 480 = 1,980 (two expenses: bad debts 1,500, increase 480).\n(a)\n| Dr | € | Cr | € |\n| Debtor (written off) | 1,500 | Profit and Loss | 1,500 |\n| | === | | === |\n(b)\n| Dr | € | Cr | € |\n| Balance c/d (4% × 34,500) | 1,380 | Balance b/d | 900 |\n| | | Profit and Loss (increase) | 480 |\n| | --- | | --- |\n| | **1,380** | | **1,380** |\n| | === | | === |\n| | | Balance b/d (start of next year) | 1,380 |\n(c) Profit and Loss Account: Bad debts €1,500 and Increase in provision for bad debts €480 are both expenses.\n(d)\n| | € | € |\n| Debtors | 34,500 | |\n| Less: Provision for bad debts | (1,380) | |\n| | --- | |\n| | | **33,120** |\n| | | === |"
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: debtors per trial balance €80,000. A bad debt of €4,000 is to be written off. The opening provision is €5,000. The provision is to be 5% of debtors (after the write-off). Bad debts recovered €900 (cash received from a debtor written off in an earlier year). Gross profit €52,000. (a) Show the Provision for bad debts account. (b) Show the extract of the Profit and Loss Account from gross profit to the profit after these items (no other expenses).",
+      "model": "W1: debtors after write-off = 80,000 − 4,000 = 76,000. W2: provision = 5% × 76,000 = 3,800. W3: decrease = 5,000 − 3,800 = 1,200.\n(a)\n| Dr | € | Cr | € |\n| Profit and Loss (decrease) | 1,200 | Balance b/d | 5,000 |\n| Balance c/d (5% × 76,000) | 3,800 | | |\n| | --- | | --- |\n| | **5,000** | | **5,000** |\n| | === | | === |\n| | | Balance b/d (start of next year) | 3,800 |\n(b)\n| | € | € |\n| Gross profit | | 52,000 |\n| Add: Decrease in provision for bad debts | 1,200 | |\n| Bad debts recovered | 900 | |\n| | --- | |\n| | | 2,100 |\n| | | --- |\n| | | 54,100 |\n| Less: Bad debts | | (4,000) |\n| | | --- |\n| Profit after these items | | **50,100** |\n| | | === |"
+    },
+    {
+      "marks": 4,
+      "prompt": "Explain why a business makes a provision for bad debts even though it does not yet know which debtors will fail to pay, and why only the change in the provision is charged to the Profit and Loss Account each year.",
+      "model": "Even after known bad debts are written off, some of the remaining debtors will probably not pay, but the business does not know which ones. A provision is a prudent estimate: assets and profit must not be overstated. It also follows matching, because the expected loss is charged to the year in which the credit sales were made, not the later year when the debt turns out to be bad. Only the change is charged to the Profit and Loss Account each year because the rest of the provision was already charged in earlier years and is in the balance carried forward. An increase is an expense and a decrease is a gain. The whole provision is shown in the Balance Sheet, deducted from debtors."
+    }
+  ]
+}

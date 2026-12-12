@@ -1,0 +1,232 @@
+{
+  "loId": "acc28-s1",
+  "chapterId": "acc28",
+  "subsection": "1. Flexible budgets and comparing actual with budget",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "What a flexible budget is (Higher Level only)",
+      "b": "An ordinary budget is built for one level of activity, but a firm rarely sells exactly the number of units it planned. A flexible budget adjusts to the level of activity actually reached, using what is known about how fixed and variable costs behave.",
+      "points": [
+        "A fixed (ordinary) budget is prepared for one level of activity. A flexible budget adjusts to the actual level, or to any level chosen, so management can see costs and profit at the level the firm really reaches.",
+        "Fixed costs do not change in total when activity changes within the range the budget covers, so the same € amount is carried to every level. Administration is a typical example.",
+        "Variable costs change in direct proportion to activity: the cost per unit stays the same, so total variable cost = units × cost per unit.",
+        "Sales change with units. Where the question gives a selling price, sales = units × price. Where it gives profit as a percentage of sales instead, sales are worked out from the costs, as the method block below shows.",
+        "Contribution = sales − variable costs, and profit = contribution − fixed costs. Contribution per unit = selling price per unit − variable cost per unit. Contribution is what each sale leaves towards paying the fixed costs.",
+        "Activity is often given as a percentage of capacity (the most the firm can make), so work out the units first: units = percentage × capacity. Sample: 70% of a capacity of 50,000 units is 35,000 units.",
+        "A flexible budget is not a cash budget. A cash budget forecasts cash month by month; a flexible budget restates costs and profit at a different level of activity."
+      ],
+      "tip": "Turn the percentage into units before anything else: 70% of capacity is 35,000 units here, not 70. Fixed costs are carried across unchanged; only variable costs move with units."
+    },
+    {
+      "h": "Why a firm prepares a flexible budget (Higher Level only)",
+      "b": "The reason for flexing is fairness: a firm should judge what it spent against what it should have spent for the output it really made. The same question often asks for the difference between contribution and profit.",
+      "points": [
+        "It shows management the cost levels at different levels of production, so managers can plan how much to make.",
+        "It lets actual costs be compared with budgeted costs at the same level of activity, so like is compared with like.",
+        "It is misleading to compare the budgeted costs at one level of activity with the actual costs at a different level, because variable costs would differ just because the volume differs.",
+        "It identifies the differences (variances, the gaps between budget and actual) so that corrective action can be taken. This helps to control costs or plan production levels.",
+        "Contribution is sales less variable costs. It goes towards paying the fixed costs, and once the fixed costs are covered, further contribution is profit.",
+        "Profit is sales less total costs, fixed and variable. This is why profit is lower than contribution by exactly the fixed costs."
+      ],
+      "tip": "When asked why a flexible budget is prepared, give specific points: costs at different levels, comparison at the same level of activity, differences identified for corrective action, and control of costs or planning of production. Avoid a vague answer."
+    },
+    {
+      "h": "Separating fixed and variable costs (Higher Level only)",
+      "b": "Many overheads are mixed: part fixed, part variable. Before a flexible budget can be prepared, each mixed overhead must be split into a variable cost per unit and a fixed amount.",
+      "points": [
+        "Questions give the total of each overhead, such as production overheads or other overheads, at two or three activity levels. Split each into a variable cost per unit and a fixed cost.",
+        "High-low method: take the highest and the lowest activity levels given. Variable cost per unit = (total cost at high − total cost at low) ÷ (units at high − units at low). The extra cost at the high level comes only from the variable part.",
+        "Fixed cost = total cost at a level − (units at that level × variable cost per unit). Work it at two levels: the same fixed figure must come out each time, which is the check.",
+        "A wholly variable cost, such as materials or direct wages in the sample, costs the same per unit at every level, so cost ÷ units gives the rate.",
+        "A wholly fixed cost, such as administration in the sample, is the same € amount at every level and is carried across unchanged.",
+        "Set the working out as a small table with High, Low and Difference rows and columns for units and for total cost. Write the rate and the fixed cost under it."
+      ],
+      "tip": "Use the highest and the lowest activity for the high-low pair and check the fixed cost at the other level. Don't treat a whole overhead as variable, or as fixed, without splitting it."
+    },
+    {
+      "h": "Worked example: splitting production overheads (Higher Level only)",
+      "b": "Sample data: a firm has capacity for 50,000 units and sells at €25 a unit. Costs at 20,000, 30,000 and 40,000 units (40%, 60% and 80% of capacity): materials €120,000, €180,000, €240,000; direct wages €160,000, €240,000, €320,000; production overheads €72,000, €97,000, €122,000; other overheads €39,000, €54,000, €69,000; administration €49,000 at each level. First, production overheads are split.",
+      "table": "| | Units | € |\n| High | 40,000 | 122,000 |\n| Low | 20,000 | 72,000 |\n| | --- | --- |\n| Difference | 20,000 | 50,000 |",
+      "points": [
+        "W1 takes the highest level (40,000 units, €122,000) and the lowest (20,000 units, €72,000). The differences are 20,000 units and €50,000.",
+        "Variable cost per unit = 50,000 ÷ 20,000 = €2.50.",
+        "Fixed cost = 122,000 − (40,000 × 2.50) = 122,000 − 100,000 = €22,000.",
+        "Check at the low level: 72,000 − (20,000 × 2.50) = 72,000 − 50,000 = €22,000. The same fixed cost comes out, so the split is right."
+      ]
+    },
+    {
+      "h": "Worked example: splitting other overheads and the other costs (Higher Level only)",
+      "b": "The same method splits the other overheads, which cost €69,000 at 40,000 units and €39,000 at 20,000 units (sample data). Materials, direct wages and administration need no split because each is wholly variable or wholly fixed.",
+      "table": "| | Units | € |\n| High | 40,000 | 69,000 |\n| Low | 20,000 | 39,000 |\n| | --- | --- |\n| Difference | 20,000 | 30,000 |",
+      "points": [
+        "Variable cost per unit = 30,000 ÷ 20,000 = €1.50.",
+        "Fixed cost = 69,000 − (40,000 × 1.50) = 69,000 − 60,000 = €9,000.",
+        "Check at the low level: 39,000 − (20,000 × 1.50) = 39,000 − 30,000 = €9,000, the same fixed figure.",
+        "Materials: 120,000 ÷ 20,000 = €6 a unit at every level. Direct wages: 160,000 ÷ 20,000 = €8 a unit at every level.",
+        "Administration is €49,000 at every level, so it is fixed and is carried across."
+      ]
+    },
+    {
+      "h": "Worked example: flexible budgets at three activity levels (Higher Level only)",
+      "b": "With the rates and fixed costs found in W1 and W2, each level is budgeted in its own column, using the same rows. The selling price is €25 a unit (sample data).",
+      "table": "| | 20,000 units € | 30,000 units € | 40,000 units € |\n| Sales (units × €25) | 500,000 | 750,000 | 1,000,000 |\n| Materials (× 6) | 120,000 | 180,000 | 240,000 |\n| Direct wages (× 8) | 160,000 | 240,000 | 320,000 |\n| Production overheads (× 2.50) | 50,000 | 75,000 | 100,000 |\n| Other overheads (× 1.50) | 30,000 | 45,000 | 60,000 |\n| | --- | --- | --- |\n| **Total variable costs** | 360,000 | 540,000 | 720,000 |\n| Contribution | 140,000 | 210,000 | 280,000 |\n| Production overheads (fixed) | 22,000 | 22,000 | 22,000 |\n| Other overheads (fixed) | 9,000 | 9,000 | 9,000 |\n| Administration (fixed) | 49,000 | 49,000 | 49,000 |\n| | --- | --- | --- |\n| **Total fixed costs** | 80,000 | 80,000 | 80,000 |\n| | --- | --- | --- |\n| Profit | 60,000 | 130,000 | 200,000 |\n| | === | === | === |",
+      "points": [
+        "Use one column for each level and the same rows. Every variable cost row grows with the units, but the fixed costs are the same in every column.",
+        "Sales = units × €25: 500,000 at 20,000 units, 750,000 at 30,000 and 1,000,000 at 40,000.",
+        "Each variable cost = units × rate: materials × 6, direct wages × 8, production overheads × 2.50, other overheads × 1.50. At 20,000 units these are 120,000, 160,000, 50,000 and 30,000.",
+        "Total variable costs are 360,000, 540,000 and 720,000. Contribution = sales − variable costs, which gives 140,000, 210,000 and 280,000.",
+        "The three fixed costs, 22,000, 9,000 and 49,000, total 80,000 in every column.",
+        "Profit = contribution − fixed costs, which gives 60,000, 130,000 and 200,000."
+      ],
+      "tip": "Fixed costs are carried across unchanged; only variable costs move with units. Check each column: contribution − total fixed costs should equal profit."
+    },
+    {
+      "h": "Worked example: a budget at 35,000 units in marginal costing format (Higher Level only)",
+      "b": "A level not given in the question, here 35,000 units (70% of the 50,000 capacity), is budgeted from the same rates. Marginal costing format (a layout that shows contribution) puts the workings in one column and the totals in the next.",
+      "table": "| | € | € |\n| Sales (35,000 × €25) | | 875,000 |\n| Materials [35,000 × 6] | 210,000 | |\n| Direct wages [35,000 × 8] | 280,000 | |\n| Production overheads [35,000 × 2.50] | 87,500 | |\n| Other overheads [35,000 × 1.50] | 52,500 | |\n| | --- | |\n| Total variable costs | | 630,000 |\n| | | --- |\n| **Contribution** | | **245,000** |\n| Production overheads (fixed) | 22,000 | |\n| Other overheads (fixed) | 9,000 | |\n| Administration (fixed) | 49,000 | |\n| | --- | |\n| Total fixed costs | | 80,000 |\n| | | --- |\n| **Profit** | | **165,000** |\n| | | === |",
+      "points": [
+        "Layout for one level: sales (units stated); less variable costs, each as units × rate; contribution; less fixed costs, each carried across; profit.",
+        "Show the working beside each variable line in the form [35,000 × 6], so a slip in one line costs only that line.",
+        "Sales = 35,000 × €25 = 875,000. Variable costs: materials 210,000, direct wages 280,000, production overheads 87,500 and other overheads 52,500, a total of 630,000.",
+        "Contribution = 875,000 − 630,000 = 245,000.",
+        "Fixed costs are carried across: 22,000 + 9,000 + 49,000 = 80,000. Profit = 245,000 − 80,000 = 165,000.",
+        "Check: contribution per unit is 25 − (6 + 8 + 2.50 + 1.50) = €7, and 35,000 × 7 = 245,000, the contribution in the table."
+      ]
+    },
+    {
+      "h": "Method, profit as a percentage of sales, options and break-even (Higher Level only)",
+      "b": "Every flexible budget question follows the same steps. Two variations need extra care: a profit given as a percentage of sales, which changes how sales are found, and a proposed change in costs, which changes one rate or one fixed cost.",
+      "points": [
+        "Steps 1 to 4: (1) turn the percentage level into units; (2) split each mixed cost with the high-low method; (3) work sales, from price × units or from the profit percentage; (4) work each variable cost as units × rate.",
+        "Steps 5 to 8: (5) add the variable costs and find contribution; (6) list and total the fixed costs; (7) find profit; (8) check that contribution per unit × units = contribution and that profit = contribution − fixed costs.",
+        "When profit is a percentage of sales, such as 20%, total costs are the rest of sales (80%). So sales = total costs (variable + fixed) ÷ 80 × 100. Sample: total costs €281,000 gives 281,000 ÷ 80 × 100 = €351,250.",
+        "Check that sample: profit = 20% of 351,250 = €70,250, which equals contribution less fixed costs. Work sales out afresh for each level asked for.",
+        "Questions may ask for a budget at a new level, two or three budgets at different levels or under different options, or a proposed change to the cost structure.",
+        "Examples of a change: a saving of an amount per unit on a variable overhead, a percentage cut in fixed overheads, or more capacity. Replace the rate or fixed cost affected, keep the rest, prepare the new budget and compare the profits.",
+        "Advise by choosing the option with the higher profit, after allowing for any cost of the change that the question states.",
+        "Break-even point in units (the output at which profit is zero) = fixed costs ÷ contribution per unit. Margin of safety (how far budgeted units are above break-even) = budgeted units − break-even units. Round break-even up to the next whole unit."
+      ],
+      "tip": "Sales at 20% profit = costs ÷ 80 × 100, not costs × 1.2 and not costs + 20%. Exam questions have also asked for break-even point and margin of safety at the new level, and for option comparisons ending in advice."
+    },
+    {
+      "h": "Comparing actual with budget",
+      "b": "Once the period is over, a firm sets what happened against what was planned. The comparison is made item by item, and every gap is labelled as good or bad news for profit.",
+      "points": [
+        "Compare budget and actual for sales, each cost and profit. Work out the difference for each item.",
+        "Sign rule: for sales and profit, difference = actual − budget; for each cost, difference = budget − actual. So a bracketed difference is always adverse and an unbracketed one favourable.",
+        "A difference is favourable (F) when it makes profit higher than budget (sales higher or a cost lower). It is adverse (A) when it makes profit lower (sales lower or a cost higher). Label it F or A and say so in words.",
+        "Adverse does not simply mean a negative number. It means the item pulls profit below budget. Example (sample data): materials of 224,000 against a flexed budget of 210,000 is (14,000), adverse, because the cost is higher.",
+        "Each difference has a cause and a manager who is asked to explain it and take action. Give the item, the amount and F or A, then a specific reason, such as more material used or a higher price paid. Not just \"materials were high\".",
+        "Only differences on controllable costs are held against a manager: costs the manager can influence, such as sales commission, controlled by the sales manager.",
+        "A difference on a cost the manager cannot influence, such as rates to the local authority, is reported but not blamed on that manager.",
+        "The simple comparison has a weakness. If actual activity differs from the budgeted activity, every variable cost differs from the budget just because of volume, which says nothing about cost control."
+      ],
+      "tip": "When asked about controllable and uncontrollable costs, give a definition (the manager can influence the cost and can be held responsible for its difference) and an example of each, not a vague answer."
+    },
+    {
+      "h": "Comparing actual with the original and the flexed budget (Higher Level only)",
+      "b": "To remove the weakness of the simple comparison, the original budget is flexed to the activity actually reached, and actual results are compared with that flexed budget.",
+      "table": "| | Original budget € | Flexed budget € | Actual € | Difference € | F or A |\n| Sales | x | x | x | x | |\n| Materials | x | x | x | x | |\n| Direct wages | x | x | x | x | |\n| | --- | --- | --- | --- | |\n| **Total variable costs** | x | x | x | x | |\n| Contribution | x | x | x | x | |\n| Fixed costs | x | x | x | x | |\n| Profit | x | x | x | x | |\n| | === | === | === | === | |",
+      "points": [
+        "Flex the original budget to the actual activity, then compare. The difference between the original and the flexed budget is caused by volume (a different number of units).",
+        "The difference between the flexed budget and actual is caused by cost control (and selling price). It shows how well managers kept to the budgeted costs for the output actually made.",
+        "Layout: columns for Original budget, Flexed budget, Actual and Difference (actual against flexed), plus an F or A label. Adverse differences are shown in brackets.",
+        "The rows are those of the flexible budget: sales, each variable cost, total variable cost, contribution, each fixed cost, total fixed costs and profit.",
+        "Fixed costs are the same in the original and the flexed budget, so any difference on a fixed cost is a spending difference, not a volume one."
+      ]
+    },
+    {
+      "h": "Worked example: comparing actual with the original and flexed budget (Higher Level only)",
+      "b": "Sample data: the original budget was for 30,000 units and the firm actually made and sold 35,000. The flexed budget is the 35,000-unit budget. Actual: sales €868,000; materials €224,000; direct wages €276,500; variable production overheads €88,000; variable other overheads €52,000; fixed costs €23,500, €9,000 and €49,000.",
+      "table": "| | Original budget € | Flexed budget € | Actual € | Difference € | F or A |\n| Sales | 750,000 | 875,000 | 868,000 | (7,000) | A |\n| Materials | 180,000 | 210,000 | 224,000 | (14,000) | A |\n| Direct wages | 240,000 | 280,000 | 276,500 | 3,500 | F |\n| Production overheads (variable) | 75,000 | 87,500 | 88,000 | (500) | A |\n| Other overheads (variable) | 45,000 | 52,500 | 52,000 | 500 | F |\n| | --- | --- | --- | --- | |\n| **Total variable costs** | 540,000 | 630,000 | 640,500 | (10,500) | A |\n| Contribution | 210,000 | 245,000 | 227,500 | (17,500) | A |\n| Production overheads (fixed) | 22,000 | 22,000 | 23,500 | (1,500) | A |\n| Other overheads (fixed) | 9,000 | 9,000 | 9,000 | 0 | |\n| Administration (fixed) | 49,000 | 49,000 | 49,000 | 0 | |\n| | --- | --- | --- | --- | |\n| **Total fixed costs** | 80,000 | 80,000 | 81,500 | (1,500) | A |\n| | --- | --- | --- | --- | |\n| Profit | 130,000 | 165,000 | 146,000 | (19,000) | A |\n| | === | === | === | === | |",
+      "points": [
+        "The original budget column is the 30,000-unit column of the earlier three-level budget. The flexed column is the 35,000-unit budget. Actual figures are the results for the 35,000 units.",
+        "Sales: 868,000 against a flexed 875,000 is (7,000), adverse, because sales are lower. Materials: 224,000 against 210,000 is (14,000), adverse, because the cost is higher.",
+        "Direct wages: 276,500 against 280,000 is 3,500 favourable. Variable production overheads: 88,000 against 87,500 is (500), adverse. Variable other overheads: 52,000 against 52,500 is 500, favourable.",
+        "Total variable costs: actual 640,500 against a flexed 630,000 is (10,500), adverse. Contribution: actual 868,000 − 640,500 = 227,500 against 245,000, so (17,500), adverse.",
+        "Fixed production overheads: 23,500 against 22,000 is (1,500), adverse. Other overheads and administration are on budget, so their difference is 0, and total fixed costs are 81,500, (1,500) adverse.",
+        "Profit: actual 227,500 − 81,500 = 146,000 against a flexed 165,000, so (19,000), adverse."
+      ]
+    },
+    {
+      "h": "Reading the comparison and writing the comment (Higher Level only)",
+      "b": "The table is only half the answer. The check shows what caused the change in profit, and the comment tells management what to do about it.",
+      "points": [
+        "Check: actual profit − original profit = (flexed profit − original profit) + (actual profit − flexed profit). This is the volume effect plus the control effect.",
+        "In the example: 146,000 − 130,000 = +16,000, which is volume +35,000 (165,000 − 130,000) less control (19,000) (165,000 − 146,000).",
+        "The total difference on profit is the sum of the differences down the column: the sales difference plus the cost differences, with their signs.",
+        "A profit above the original budget is not necessarily good. Here actual profit is €16,000 above the original budget but €19,000 below the flexed budget.",
+        "The gain came from selling 5,000 more units, which should have added €35,000. Cost control and the selling price were worse than the budget allowed for the output actually made.",
+        "In the written comment, name the biggest adverse differences, say the likely cause and the manager responsible, and suggest an action. For example, the production manager explains materials (14,000 adverse) and the sales manager explains sales (7,000 adverse)."
+      ],
+      "tip": "After the table, write two or three specific, short points that use the figures. Compare with the flexed budget before calling a rise in profit good, and don't call extra variable cost overspending when it comes from higher volume."
+    },
+    {
+      "h": "The importance of budgetary control (Higher Level only)",
+      "b": "Budgetary control is the use of budgets to control a business. Its value lies in the comparison and the action that follows, not in the budget alone.",
+      "points": [
+        "It works as a cycle: (1) set the budget; (2) record the actual results; (3) compare actual with budget; (4) investigate the differences; (5) take action, and use what is learned in the next budget.",
+        "Control of costs: managers know the limit they must keep to. Responsibility: each manager is answerable for the budget of his or her own department.",
+        "Motivation: a budget gives a target to work towards. Early warning: differences show a problem while there is still time to act.",
+        "A budget set too tight can discourage managers, who may give up trying to meet it.",
+        "A budget that ignores changes in prices, demand or conditions becomes out of date and gives false signals.",
+        "Managers can manipulate the budget, for example by overstating costs to make a target easy to meet.",
+        "Comparing against a flexed budget makes the control fairer, because the budget allowed for the activity actually reached."
+      ],
+      "tip": "\"Outline\" means a short list of points, each with a one-line reason, not an essay. Give at least two benefits, each with its reason, and a limitation if asked."
+    }
+  ],
+  "keyTerms": [
+    { "term": "(Higher Level) Flexible budget", "definition": "A budget that adjusts to the actual, or any chosen, level of activity, using what is known about how fixed and variable costs behave." },
+    { "term": "(Higher Level) Fixed cost", "definition": "A cost that does not change in total when activity changes within the range the budget covers, so the same € amount is carried to every level." },
+    { "term": "(Higher Level) Variable cost", "definition": "A cost that changes in direct proportion to activity, with the same cost per unit, so total variable cost = units × cost per unit." },
+    { "term": "(Higher Level) Contribution", "definition": "Sales less variable costs; it goes towards paying the fixed costs, and once they are covered the rest is profit." },
+    { "term": "(Higher Level) High-low method", "definition": "A way to split a mixed cost into variable and fixed parts using the highest and lowest activity levels given." },
+    { "term": "(Higher Level) Marginal costing format", "definition": "A budget layout of sales, less variable costs, giving contribution, less fixed costs, giving profit." },
+    { "term": "(Higher Level) Flexed budget", "definition": "The original budget restated at the actual level of activity, so actual results can be compared with what the budget allowed for that output." },
+    { "term": "Favourable difference", "definition": "A difference between budget and actual that makes profit higher than budget: sales higher or a cost lower." },
+    { "term": "Adverse difference", "definition": "A difference between budget and actual that makes profit lower than budget: sales lower or a cost higher; it is shown in brackets." },
+    { "term": "Controllable cost", "definition": "A cost the manager can influence and can be held responsible for, such as sales commission controlled by the sales manager." },
+    { "term": "Uncontrollable cost", "definition": "A cost the manager cannot influence, such as rates to the local authority; its difference is reported but not blamed on that manager." },
+    { "term": "(Higher Level) Budgetary control", "definition": "The use of budgets to control a business: set the budget, record actual results, compare, investigate the differences and take action." }
+  ],
+  "factCards": [
+    { "term": "(Higher Level) Variable cost per unit by the high-low method", "definition": "(Total cost at high − total cost at low) ÷ (units at high − units at low)." },
+    { "term": "(Higher Level) Fixed cost after finding the variable rate", "definition": "Fixed cost = total cost at a level − (units at that level × variable cost per unit); work it at two levels and the answer must match." },
+    { "term": "(Higher Level) Units from a percentage of capacity", "definition": "Units = percentage × capacity; for example 70% of a capacity of 50,000 units is 35,000 units." },
+    { "term": "(Higher Level) Contribution and profit formulas", "definition": "Contribution = sales − variable costs; profit = contribution − fixed costs; contribution per unit = selling price per unit − variable cost per unit." },
+    { "term": "(Higher Level) Sales when profit is 20% of sales", "definition": "Sales = total costs (variable + fixed) at that level ÷ 80 × 100; not costs × 1.2 and not costs + 20%." },
+    { "term": "(Higher Level) Steps to prepare a flexible budget", "definition": "Turn the percentage into units; split mixed costs; work sales; work each variable cost as units × rate; find contribution; total the fixed costs; find profit; check." },
+    { "term": "(Higher Level) Four reasons for a flexible budget", "definition": "To show costs at different levels of production; to compare actual with budget at the same level of activity; to identify differences for corrective action; to control costs or plan production levels." },
+    { "term": "(Higher Level) Break-even point and margin of safety", "definition": "Break-even units = fixed costs ÷ contribution per unit, rounded up to the next whole unit; margin of safety = budgeted units − break-even units." },
+    { "term": "Which sign shows an adverse difference?", "definition": "A bracketed difference is adverse: sales difference = actual − budget, cost difference = budget − actual, and a bracket means profit is lower than budget." },
+    { "term": "(Higher Level) What causes each difference when comparing three columns", "definition": "Original budget to flexed budget: volume (different units). Flexed budget to actual: cost control and selling price." },
+    { "term": "(Higher Level) Why a rise in profit over the original budget can mislead", "definition": "The gain may come only from selling more units; compare with the flexed budget to see whether cost control and selling price were better or worse than allowed for that output." },
+    { "term": "(Higher Level) Layout of the comparison table", "definition": "Columns: Original budget, Flexed budget, Actual, Difference (actual against flexed) and F or A; rows are the flexible budget's rows; adverse differences in brackets." },
+    { "term": "Controllable and uncontrollable cost: examples", "definition": "Controllable: sales commission, controlled by the sales manager. Uncontrollable: rates to the local authority, which the manager cannot influence." },
+    { "term": "(Higher Level) Benefits and limitations of budgetary control", "definition": "Benefits: control of costs, responsibility, motivation, early warning. Limitations: a budget too tight discourages, one that ignores changes goes out of date, and managers can manipulate it." }
+  ],
+  "questions": [
+    {
+      "marks": 20,
+      "prompt": "(Higher Level) Sample data: a firm has capacity for 16,000 units. Flexible budgets are prepared at 50%, 75% and 100% of capacity (8,000, 12,000 and 16,000 units). Materials cost €40,000, €60,000 and €80,000; direct wages €72,000, €108,000 and €144,000; overheads €42,000, €54,000 and €66,000; administration is €25,000 at each level. Profit is budgeted to be 20% of sales. (a) Separate the overheads into fixed and variable. (b) Prepare a flexible budget at 14,000 units (87.5%) in marginal costing format, showing contribution.",
+      "model": "(a) W1, high-low method on the overheads:\n| | Units | € |\n| High | 16,000 | 66,000 |\n| Low | 8,000 | 42,000 |\n| | --- | --- |\n| Difference | 8,000 | 24,000 |\nVariable rate = 24,000 ÷ 8,000 = €3 a unit. Fixed cost = 66,000 − (16,000 × 3) = 66,000 − 48,000 = €18,000. Check at 8,000 units: 42,000 − (8,000 × 3) = 42,000 − 24,000 = €18,000.\n(b) W2: materials 40,000 ÷ 8,000 = €5 a unit; direct wages 72,000 ÷ 8,000 = €9 a unit; administration is €25,000, fixed.\nW3: variable costs at 14,000 units = (5 + 9 + 3) × 14,000 = 238,000; fixed costs = 18,000 + 25,000 = 43,000; total costs = 281,000. Sales = 281,000 ÷ 80 × 100 = €351,250.\n| | € | € |\n| Sales (14,000 units) | | 351,250 |\n| Materials [14,000 × 5] | 70,000 | |\n| Direct wages [14,000 × 9] | 126,000 | |\n| Overheads (variable) [14,000 × 3] | 42,000 | |\n| | --- | |\n| Total variable costs | | 238,000 |\n| | | --- |\n| **Contribution** | | **113,250** |\n| Overheads (fixed) | 18,000 | |\n| Administration (fixed) | 25,000 | |\n| | --- | |\n| Total fixed costs | | 43,000 |\n| | | --- |\n| **Profit** | | **70,250** |\n| | | === |\nCheck: 70,250 is 20% of 351,250."
+    },
+    {
+      "marks": 20,
+      "prompt": "(Higher Level) Sample data: the original budget was for 10,000 units sold at €20 each, with materials of €6 a unit, direct wages of €4 a unit and fixed costs of €50,000. The firm made and sold 12,000 units. Actual results: sales €237,000; materials €76,800; direct wages €46,200; fixed costs €53,000. Prepare a statement with columns for the original budget, the flexed budget, actual and the difference, and say what the result shows.",
+      "model": "W1, flexed budget at 12,000 units: sales 12,000 × 20 = 240,000; materials 12,000 × 6 = 72,000; direct wages 12,000 × 4 = 48,000; fixed costs stay at 50,000.\nW2, actual: variable costs 76,800 + 46,200 = 123,000; contribution 237,000 − 123,000 = 114,000; profit 114,000 − 53,000 = 61,000.\n| | Original budget € | Flexed budget € | Actual € | Difference € | F or A |\n| Sales | 200,000 | 240,000 | 237,000 | (3,000) | A |\n| Materials | 60,000 | 72,000 | 76,800 | (4,800) | A |\n| Direct wages | 40,000 | 48,000 | 46,200 | 1,800 | F |\n| | --- | --- | --- | --- | |\n| **Total variable costs** | 100,000 | 120,000 | 123,000 | (3,000) | A |\n| Contribution | 100,000 | 120,000 | 114,000 | (6,000) | A |\n| Fixed costs | 50,000 | 50,000 | 53,000 | (3,000) | A |\n| | --- | --- | --- | --- | |\n| Profit | 50,000 | 70,000 | 61,000 | (9,000) | A |\n| | === | === | === | === | |\nW3, check: actual profit 61,000 − original 50,000 = 11,000 = volume 20,000 (70,000 − 50,000) less control 9,000 (70,000 − 61,000).\nComment: profit is €11,000 above the original budget, but €9,000 below what the budget allows for 12,000 units, so the gain came from volume. Materials (€4,800 adverse) and fixed costs (€3,000 adverse) are the main concerns, for the production manager to explain. Direct wages are €1,800 favourable."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) Outline the importance of budgetary control in an organisation.",
+      "model": "Budgetary control is the use of budgets to control the business. It works as a cycle: set the budget, record the actual results, compare actual with budget, investigate the differences, and take action, using what is learned in the next budget. One benefit is control of costs, because managers know the limit they must keep to. A second is early warning, because differences show a problem while there is time to act. A limitation is that a budget set too tight can discourage managers, who may give up trying to meet it."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) Explain why it is misleading to compare the actual costs of 12,000 units with a budget for 10,000 units, and what a firm does instead. Explain \"controllable cost\" with an example.",
+      "model": "If actual activity differs from the budgeted activity, every variable cost differs from the budget just because of volume, which says nothing about cost control. It is misleading to compare budgeted costs at one level of activity with actual costs at a different level. Instead the firm flexes the original budget to the actual activity of 12,000 units and compares actual with the flexed budget. The difference between the original and the flexed budget is caused by volume. The difference between the flexed budget and actual is caused by cost control. A controllable cost is one the manager can influence and can be held responsible for, for example sales commission, controlled by the sales manager."
+    }
+  ]
+}
