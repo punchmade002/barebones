@@ -4,6 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Treehouse · daily Leaving Cert game · barebones</title>
+  <meta name="description" content="Five Leaving Cert questions a day. Rare answers climb the bear higher. Free, no account needed." />
+  <meta name="theme-color" content="#2b1630" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="barebones" />
+  <meta property="og:url" content="https://barebones.ie/daily.html" />
+  <meta property="og:title" content="Treehouse: the daily Leaving Cert game" />
+  <meta property="og:description" content="Five questions a day. Rare answers climb the bear higher. Free, no account needed." />
+  <meta property="og:image" content="https://barebones.ie/mascot/treehouse-world.png" />
+  <meta property="og:image:width" content="500" />
+  <meta property="og:image:height" content="352" />
+  <meta property="og:image:alt" content="A pixel bear at the foot of a tall tree with a treehouse at the top" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://barebones.ie/mascot/treehouse-world.png" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,6 +78,13 @@
     .eyebrow { font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; display: flex; justify-content: space-between; gap: 12px; opacity: .78; }
     h1 { font-size: 60px; line-height: .95; margin: 10px 0 6px; font-weight: 700; letter-spacing: -.01em; }
     h1 span { color: var(--brand); }
+    /* The Treehouse wordmark: one cream colour with an ink pixel outline and drop (black + orange read as another site's logo) */
+    h1.logo {
+      color: var(--paper); letter-spacing: .02em; margin-bottom: 14px;
+      text-shadow: 3px 0 0 var(--ink), -3px 0 0 var(--ink), 0 3px 0 var(--ink), 0 -3px 0 var(--ink),
+        3px 3px 0 var(--ink), -3px 3px 0 var(--ink), 3px -3px 0 var(--ink), -3px -3px 0 var(--ink),
+        0 7px 0 var(--ink), 3px 7px 0 var(--ink), -3px 7px 0 var(--ink);
+    }
     .lede { font-size: 23px; line-height: 1.35; margin: 0 0 18px; }
     .rules { list-style: none; padding: 0; margin: 0 0 22px; font-size: 21px; line-height: 1.4; }
     .rules li { display: flex; gap: 10px; align-items: baseline; margin-bottom: 6px; }
@@ -96,6 +116,9 @@
     button.go:disabled { background: #c9b8a6; box-shadow: inset 0 -5px 0 0 #a8978a, inset 0 0 0 3px var(--ink); cursor: default; }
     button.go:focus-visible, a.go:focus-visible, a.quiet:focus-visible { outline: 3px dashed var(--brand); outline-offset: 3px; }
     .hint { font-size: 18px; opacity: .65; margin: 10px 0 0; }
+    .clock { height: 10px; margin-top: 12px; box-shadow: inset 0 0 0 2px var(--ink); padding: 2px; }
+    .clock i { display: block; height: 100%; background: var(--t1); }
+    .clock i.low { background: var(--brand); }
 
     .verdict { font-family: 'Silkscreen', monospace; font-size: 30px; line-height: 1; margin: 16px 0 6px; }
     .verdict small { font-size: 23px; margin-left: 8px; color: var(--ink); }
@@ -116,6 +139,7 @@
     .board li span:first-child { font: 400 12px 'Silkscreen', monospace; min-width: 2.4em; }
     .board li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .board li.me { color: var(--brand); }
+    .board li .bsub { font: 400 10px 'Silkscreen', monospace; letter-spacing: .04em; opacity: .7; white-space: nowrap; }
     .board li.gap { opacity: .5; font-size: 16px; }
     .board p { font-size: 19px; margin: 8px 0 0; }
     .board a { color: var(--ink); }
@@ -129,7 +153,7 @@
     /* Phones: the scene becomes a band across the top, the sign sits on the earth below it. */
     @media (max-width: 720px) {
       body { overflow: auto; }
-      #scene { position: relative; height: 56svh; }
+      #scene { position: relative; height: 56vh; height: 56svh; }
       #panel {
         position: relative; left: auto; top: auto; transform: none; width: auto; margin: -14px 10px 16px;
         max-height: none; overflow: visible;
@@ -160,19 +184,21 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="./auth-config.js?v=1"></script>
-  <script src="./auth.js?v=13"></script>
+  <script src="./auth.js?v=15"></script>
   <script src="mascot/bear/bear-mascot.js"></script>
-  <script src="daily-game.js"></script>
+  <script src="leaderboard.js?v=4"></script>
+  <script src="daily-game.js?v=8"></script>
   <script>
   (function () {
     var G = DAILY_GAME;
     var Auth = window.BarebonesAuth;
     var today = new Date();
     var DAYKEY = G.dayKey(today);           // Dublin date: everyone changes over at Irish midnight
-    var KEY = 'bb-treehouse-' + DAYKEY;
+    var DONE_KEY = 'bb-treehouse-' + DAYKEY;   // {done:true} once any subject is climbed today (the app and landing page read it)
+    function runKey(s) { return 'bb-treehouse-' + DAYKEY + '-' + s; }
     var DAY = G.dayNumber(today);
     var SUBJ_KEY = 'bb-treehouse-subject';
-    var subject = null;                     // one subject a day; its players share a leaderboard
+    var subject = null;                     // every subject once a day; all subjects share one leaderboard
     try { subject = localStorage.getItem(SUBJ_KEY); } catch (e) {}
     if (G.SUBJECTS.indexOf(subject) < 0) subject = null;
     var QS = [];
@@ -183,13 +209,35 @@
     var CHEERS = ['', 'Solid. The one everyone reaches for.', 'Nice, off the beaten track.', 'Sharp pick!', 'Nobody thinks of that one!'];
     var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // Once a day: today's run is kept on this device, and the leaderboard keeps one score per account per day.
+    // Each subject once a day: each subject's run is kept on this device, and the leaderboard keeps one score
+    // per account per subject per day.
+    function load(s) {
+      try { var r = JSON.parse(localStorage.getItem(runKey(s))); if (r && Array.isArray(r.answers)) return r; } catch (e) {}
+      return null;
+    }
+    // Before 2026-12-08 a day held a single run: file it under its subject.
+    try {
+      var old = JSON.parse(localStorage.getItem(DONE_KEY));
+      if (old && old.subject && Array.isArray(old.answers) && !load(old.subject)) {
+        localStorage.setItem(runKey(old.subject), JSON.stringify(old));
+        subject = old.subject;
+      }
+    } catch (e) {}
     var state;
-    try { state = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-    if (!state || !Array.isArray(state.answers) || (state.started && !state.subject)) state = { answers: [], started: false };
-    if (state.started) { subject = state.subject; deal(state.qs); }
-    else if (subject) deal(G.questionsFor(today, subject));
-    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    function pick(s) {
+      subject = s;
+      state = (s && load(s)) || { answers: [], started: false };
+      if (state.started) deal(state.qs); else if (s) deal(G.questionsFor(today, s));
+    }
+    // A climb left half-way picks up first; otherwise the subject picked last time.
+    pick(G.SUBJECTS.filter(function (s) { var r = load(s); return r && r.started && !r.done; })[0] || subject);
+    function save() {
+      try {
+        localStorage.setItem(runKey(state.subject), JSON.stringify(state));
+        if (state.done) localStorage.setItem(DONE_KEY, JSON.stringify({ done: true }));
+      } catch (e) {}
+    }
+    function played(s) { var r = load(s); return r && r.done ? G.climbTotal(r.answers.map(function (a) { return a.pts; })) : null; }
     function totalAfter(n) { return G.climbTotal(state.answers.slice(0, n).map(function (a) { return a.pts; })); }
     function total() { return totalAfter(state.answers.length); }
     function climbFraction() { return Math.min(1, total() / G.TREEHOUSE_AT); }
@@ -552,12 +600,13 @@
 
     function renderIntro() {
       panel.innerHTML = eyebrow('Daily game') +
-        '<h1>Tree<span>house</span></h1>' +
-        '<p class="lede">Five questions from your subject, once a day. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
+        '<h1 class="logo">Treehouse</h1>' +
+        '<p class="lede">Five questions a subject, and every subject once a day. Type one answer to each. Every right answer sends the bear up the tree, and rare ones send him further.</p>' +
         '<ul class="rules">' +
           '<li><b>+' + G.TIER_POINTS[1] + '</b><span>Common answer, the one everyone says</span></li>' +
           '<li><b>+' + G.TIER_POINTS[4] + '</b><span>Very rare answer, the one nobody thinks of</span></li>' +
           '<li><b>−' + -G.TIER_POINTS[0] + '</b><span>Wrong answer, he slides back down a bit</span></li>' +
+          '<li><b>' + SECONDS + 's</b><span>to answer each one, or it\'s skipped</span></li>' +
           '<li><b>' + G.TREEHOUSE_AT + '</b><span>points gets him all the way to the treehouse</span></li>' +
         '</ul>' +
         subjectPicker() +
@@ -573,18 +622,21 @@
 
     // ---------------------------------------------------------------- subject picker (one subject)
     function subjectPicker() {
-      return '<div class="subjects" role="group" aria-label="Your subject"><b>Your subject</b>' +
+      return '<div class="subjects" role="group" aria-label="Pick a subject"><b>Pick a subject</b>' +
         G.SUBJECTS.map(function (s) {
-          return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + (s === subject) + '">' + esc(s) + '</button>';
+          var pts = played(s);
+          return '<button class="subj" type="button" data-s="' + esc(s) + '" aria-pressed="' + (s === subject) + '"' +
+            (pts === null ? '' : ' title="Climbed today: ' + pts + ' points"') + '>' + esc(s) + (pts === null ? '' : '<small>✓ ' + pts + '</small>') + '</button>';
         }).join('') + '</div>';
     }
     var focusSubject = null;
     function wirePicker() {
       Array.prototype.forEach.call(panel.querySelectorAll('.subj'), function (btn) {
         btn.onclick = function () {
-          subject = btn.getAttribute('data-s');
+          pick(btn.getAttribute('data-s'));
           try { localStorage.setItem(SUBJ_KEY, subject); } catch (e) {}
-          focusSubject = subject;
+          focusSubject = state.done ? null : subject;   // a climbed subject opens its finish screen
+          settle(); stepCamera(true); draw();
           render();
         };
       });
@@ -597,8 +649,10 @@
       return !!el;
     }
 
+    var SECONDS = 15, clock = null;
     function renderQuestion() {
       var i = state.answers.length, q = QS[i];
+      if (state.askedFor !== i) { state.askedFor = i; state.askedAt = Date.now(); save(); }
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p style="margin:14px 0 0"><span class="chip">' + esc(q.s) + '</span></p>' +
         '<p class="question" id="qtext">' + esc(q.q) + '</p>' +
@@ -607,8 +661,18 @@
           '<input type="text" id="ans" placeholder="One answer" maxlength="60" spellcheck="false" autocapitalize="off" aria-describedby="qtext" />' +
           '<button class="go" type="submit" id="send" disabled>Climb</button>' +
         '</form>' +
-        '<p class="hint">Small typos still count, minus 10.</p>';
+        '<div class="clock" aria-hidden="true"><i id="clockbar"></i></div>' +
+        '<p class="hint"><span id="clocks" role="timer"></span> · Small typos still count.</p>';
       var input = document.getElementById('ans'), send = document.getElementById('send');
+      var bar = document.getElementById('clockbar'), secs = document.getElementById('clocks');
+      function tickClock() {
+        var left = Math.max(0, SECONDS * 1000 - (Date.now() - state.askedAt));
+        bar.style.width = (left / (SECONDS * 10)) + '%';
+        bar.classList.toggle('low', left <= 5000);
+        secs.textContent = Math.ceil(left / 1000) + 's left';
+        if (!left) submit(null);
+      }
+      clearInterval(clock); clock = setInterval(tickClock, 100); tickClock();
       input.oninput = function () { send.disabled = !input.value.trim(); };
       document.getElementById('f').onsubmit = function (e) {
         e.preventDefault();
@@ -618,16 +682,22 @@
       input.focus({ preventScroll: true });
     }
 
+    // text null = the clock ran out: skipped, no points either way
     function submit(text) {
-      var q = QS[state.answers.length], r = G.score(q, text), before = total();
-      state.answers.push({ input: text, idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts });
+      clearInterval(clock);
+      var q = QS[state.answers.length], before = total();
+      var r = text === null ? { idx: -1, typo: false, tier: 0, pts: 0 } : G.score(q, text);
+      state.answers.push({ input: text || '', idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts, skipped: text === null || undefined });
       if (state.answers.length === QS.length) {
         state.done = true;
-        try { localStorage.setItem(PENDING, JSON.stringify({ day: state.day, subject: state.subject, score: total() })); } catch (e) {}
+        try {
+          localStorage.setItem(PENDING, JSON.stringify(pendingList().filter(function (p) { return !(p.day === state.day && p.subject === state.subject); })
+            .concat({ day: state.day, subject: state.subject, score: total() })));
+        } catch (e) {}
       }
       save();
       if (r.pts > 0) { climb(r.tier); pop('+' + r.pts, POP_COLOURS[r.tier]); }
-      else miss(total() - before);
+      else if (text !== null) miss(total() - before);
       renderResult();
     }
 
@@ -639,10 +709,10 @@
       var change = totalAfter(i + 1) - totalAfter(i);   // a wrong answer on the ground costs nothing
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p class="question" style="font-size:26px;margin:12px 0 0">' + esc(q.q) + '</p>' +
-        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + G.TIER_NAMES[a.tier] + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
-        '<p class="said">' + (a.idx < 0
+        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + (a.skipped ? 'Time\'s up' : G.TIER_NAMES[a.tier]) + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
+        '<p class="said">' + (a.skipped ? 'No answer in ' + SECONDS + ' seconds, so this one\'s skipped.' : a.idx < 0
           ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.' + (change < 0 ? ' He slips down a little.' : '')
-          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b> (−10 for spelling).' : '. ' + CHEERS[a.tier])) + '</p>' +
+          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b>. ' + CHEERS[a.tier] : '. ' + CHEERS[a.tier])) + '</p>' +
         (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
         '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
       var next = document.getElementById('next');
@@ -652,17 +722,20 @@
 
     function renderEnd() {
       var pts = total(), f = climbFraction();
+      var left = G.SUBJECTS.some(function (s) { return played(s) === null; });
       var head = f >= 1 ? 'He made it to the <span>treehouse</span>!' : 'He climbed <span>' + (f * TREE_METRES).toFixed(1) + ' m</span> of ' + TREE_METRES + '.';
       panel.innerHTML = eyebrow('Today\'s climb · ' + esc(state.subject)) +
         '<h1 style="font-size:44px;line-height:1.05">' + head + '</h1>' +
         '<div class="tiles" aria-label="Your five answers">' + state.answers.map(function (a, k) {
-          return '<i title="Q' + (k + 1) + ': ' + G.TIER_NAMES[a.tier] + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
+          return '<i title="Q' + (k + 1) + ': ' + (a.skipped ? 'Skipped' : G.TIER_NAMES[a.tier]) + '" style="background:' + TIER_COLOURS[a.tier] + '"></i>';
         }).join('') + '</div>' +
         '<p class="total">' + pts + ' points' + (f >= 1 ? '' : ' · ' + (G.TREEHOUSE_AT - pts) + ' short of the top') + '</p>' +
-        '<div class="board" id="board" aria-live="polite"><b>Today\'s ' + esc(state.subject) + ' board</b><p>Loading…</p></div>' +
+        '<div class="board" id="board" aria-live="polite"><b>Today\'s board · all subjects</b><p>Loading…</p></div>' +
         '<p class="next" id="countdown"></p>' +
-        '<div class="actions"><a class="quiet" id="back" href="app.html">Back to studying</a></div>';
-      document.getElementById('back').focus({ preventScroll: true });
+        '<div class="actions">' + (left ? '<button class="go" id="another" type="button">Play another subject</button>' : '') +
+          '<a class="quiet" id="done" href="' + esc(document.getElementById('back').getAttribute('href')) + '">Back to studying</a></div>';
+      if (left) document.getElementById('another').onclick = function () { pick(null); settle(); stepCamera(true); draw(); render(); };
+      document.getElementById(left ? 'another' : 'done').focus({ preventScroll: true });
       countdown();
       loadBoard();
     }
@@ -671,22 +744,28 @@
     // Signed-in players post their score once (the server keeps the first per day); guests see where they'd place.
     // A finished climb waits in PENDING until someone is signed in to post it. A guest who signs up or in
     // afterwards is sent back here by app.js, and the score goes up then (even if midnight has passed).
+    // PENDING is a list of climbs, one per subject (it was a single climb before 2026-12-08).
     var PENDING = 'bb-treehouse-pending';
+    function pendingList() {
+      try { return [].concat(JSON.parse(localStorage.getItem(PENDING)) || []).filter(function (p) { return p && p.day && p.subject; }); } catch (e) { return []; }
+    }
     function flushPending(session) {
-      var p = null;
-      try { p = JSON.parse(localStorage.getItem(PENDING)); } catch (e) {}
-      if (!session || !p) return Promise.resolve();
-      return Auth.submitTreehouseScore(p.day, p.subject, p.score).then(function (saved) {
-        if (p.day === DAYKEY) { state.posted = saved ? 'saved' : 'already'; save(); }
+      var list = pendingList();
+      if (!session || !list.length) return Promise.resolve();
+      return Promise.all(list.map(function (p) {
+        return Auth.submitTreehouseScore(p.day, p.subject, p.score).then(function (saved) {
+          if (p.day === DAYKEY && p.subject === state.subject) { state.posted = saved ? 'saved' : 'already'; save(); }
+          return true;
+        }, function (err) { return /closed/i.test(err && err.message); });   // that day's board has shut: drop it
+      })).then(function (sent) {
+        var keep = list.filter(function (p, i) { return !sent[i]; });
+        if (keep.length) { localStorage.setItem(PENDING, JSON.stringify(keep)); throw new Error('offline'); }
         localStorage.removeItem(PENDING);
-      }, function (err) {
-        if (/closed/i.test(err && err.message)) localStorage.removeItem(PENDING); // that day's board has shut
-        else throw err;
       });
     }
     function loadBoard() {
       var el = document.getElementById('board'), pts = total();
-      var head = '<b>Today\'s ' + esc(state.subject) + ' board</b>';
+      var head = '<b>Today\'s board · all subjects</b>';
       function say(html) { if (el.isConnected) el.innerHTML = head + html; }
       if (!Auth || !Auth.configured) return say('<p>The leaderboard is offline right now.</p>');
       Auth.ready().then(function (session) {
@@ -696,15 +775,14 @@
       }).catch(function () { say('<p>Couldn\'t reach the leaderboard. Your climb is saved on this device.</p>'); });
     }
     function boardHtml(b, signedIn, pts) {
-      var me = b.me, rows = b.top.map(function (r) {
-        var mine = me && r.place === me.place && r.username === me.username;
-        return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span><span>' + r.score + '</span></li>';
-      });
-      if (me && !b.top.some(function (r) { return r.username === me.username; })) {
-        rows.push('<li class="gap"><span>…</span></li><li class="me"><span>#' + me.place + '</span><span>' + esc(me.username) + ' (you)</span><span>' + me.score + '</span></li>');
+      function row(r, mine) {
+        return '<li' + (mine ? ' class="me"' : '') + '><span>#' + r.place + '</span><span>' + esc(r.username) + (mine ? ' (you)' : '') + '</span>' +
+          (r.subject ? '<span class="bsub">' + esc(r.subject) + '</span>' : '') + '<span>' + r.score + '</span></li>';
       }
+      var me = b.me, rows = b.top.map(function (r) { return row(r, me && r.username === me.username); });
+      if (me && !b.top.some(function (r) { return r.username === me.username; })) rows.push('<li class="gap"><span>…</span></li>' + row(me, true));
       var list = rows.length ? '<ol>' + rows.join('') + '</ol>' : '<p>Nobody\'s on the board yet.</p>';
-      if (me) return list + '<p>You\'re #' + me.place + ' of ' + b.players + (state.posted === 'already' && me.score !== pts ? ' (your first climb today counts)' : '') + '.</p>';
+      if (me) return list + '<p>Your best climb today is #' + me.place + ' of ' + b.players + (state.posted === 'already' ? ' (each subject\'s first climb today counts)' : '') + '.</p>';
       if (signedIn) return list;
       return list + '<p>Your ' + pts + ' would be #' + b.guest_place + ' of ' + (b.players + 1) + '. Add your name to keep it.</p>' +
         '<div class="save"><a class="go" href="app.html#signup">Save my score</a><a href="app.html#signin">I have an account</a></div>';
@@ -734,10 +812,21 @@
       else renderQuestion();
     }
 
+    // Your bear's accessories from the leaderboard (leaderboard.js); dress() keeps them on through every pose
+    function wearOutfit() {
+      var LB = window.BarebonesLeaderboard;
+      if (!LB || !Auth || !Auth.configured || !Auth.rpc) return;
+      Auth.ready().then(function (session) {
+        return session ? Auth.rpc('points_leaderboard', { board: 'all' }) : null;
+      }).then(function (data) {
+        if (data && data.me && data.me.accessories && data.me.accessories.length) LB.dress(bear, data.me.accessories);
+      }).catch(function () {});   // no accessories is fine: he climbs as he is
+    }
+
     // ================================================================ go
     function build() {
       layout(); paintBack(); paintFront(); seedSky();
-      if (!bear) bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' });
+      if (!bear) { bear = new BearMascot(bearEl, { scale: L.s, anim: 'idle' }); wearOutfit(); }
       bear.setScale(L.s);
       settle(); stepCamera(true); draw();
     }

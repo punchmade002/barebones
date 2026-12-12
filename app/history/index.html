@@ -27,12 +27,12 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=158" />
+    <link rel="stylesheet" href="./styles.css?v=167" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
-    <link rel="stylesheet" href="./paper-archive.css?v=15" />
-    <link rel="stylesheet" href="./layout.css?v=42" />
-    <link rel="stylesheet" href="./tilt.css?v=4" />
+    <link rel="stylesheet" href="./paper-archive.css?v=23" />
+    <link rel="stylesheet" href="./layout.css?v=55" />
+    <link rel="stylesheet" href="./tilt.css?v=5" />
     <script>
       (function () {
         var saved = localStorage.getItem('bare-bones-app-v4');
@@ -69,12 +69,12 @@
     <a class="brand-mark" href="app.html" aria-label="Your subjects">
       <img src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
     </a>
-    <a class="treehouse-link" id="treehouseLink" href="daily.html" title="Today's Treehouse: the daily game"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label">Play Treehouse</span><svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
-    <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done){var l=document.getElementById('treehouseLink');l.classList.add('is-done');l.title='Today\'s Treehouse is done. A new tree at midnight.'}}catch(e){}</script>
     <div class="profile-avatar-wrap">
       <a class="calc-link" href="leaving-cert-points-calculator/" aria-label="CAO points calculator" title="Points calculator">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.6 13.4h.01M12 13.4h.01M15.4 13.4h.01M8.6 17h.01M12 17h.01M15.4 17h.01" stroke-width="2.6"/></svg>
       </a>
+      <a class="treehouse-link" id="treehouseLink" href="daily.html" title="Today's Treehouse: the daily game"><span class="treehouse-badge"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fa4c06" d="M4 0h4v1H4zM3 1h6v1H3z"/><path fill="#c98a4b" d="M4 2h4v3H4z"/><path fill="#ffe08a" d="M5 3h1v1H5z"/><path fill="#4f8f3a" d="M1 3h3v3H1zM8 3h3v3H8zM2 11h8v1H2z"/><path fill="#6b3d22" d="M2 5h8v1H2z"/><path fill="#8a5530" d="M5 6h2v5H5z"/></svg><i class="treehouse-dot" aria-hidden="true"></i></span><span class="treehouse-label">Play Treehouse</span><svg class="treehouse-tick" viewBox="0 0 9 6" width="18" height="12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9f07a" d="M7 0h2v1H7zM6 1h2v1H6zM5 2h2v1H5zM0 3h2v1H0zM4 3h2v1H4zM1 4h4v1H1zM2 5h2v1H2z"/></svg><span class="treehouse-played"> (played today)</span></a>
+      <script>try{var k='bb-treehouse-'+new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Dublin'}).format(new Date()),t=JSON.parse(localStorage.getItem(k)||'null');if(t&&t.done){var l=document.getElementById('treehouseLink');l.classList.add('is-done');l.title='Today\'s Treehouse is done. A new tree at midnight.'}}catch(e){}</script>
       <button id="profileAvatar" class="profile-avatar" aria-label="Profile picture"></button>
       <span id="profileLevel" class="profile-level hidden" aria-label="Study level">Lv 0/30</span>
       <div id="profileMenu" class="profile-menu hidden">
@@ -98,6 +98,14 @@
             <span class="profile-row-label">User stats</span>
             <span id="usageStatsCount" class="profile-row-value"></span>
             <span class="profile-row-chevron" aria-hidden="true">›</span>
+          </button>
+          <button id="openLeaderboard" class="profile-row" type="button">
+            <span class="profile-row-label">Leaderboard &amp; friends</span>
+            <span class="profile-row-chevron" aria-hidden="true">›</span>
+          </button>
+          <button id="openBear" class="profile-row" type="button">
+            <span class="profile-row-label">Your bear</span>
+            <span class="profile-row-chevron" aria-hidden="true">↗</span>
           </button>
           <button id="openStudyPlan" class="profile-row" type="button">
             <span class="profile-row-label">Study plan</span>
@@ -168,6 +176,18 @@
           </div>
           <p id="usageSummary" class="usage-summary"></p>
           <div id="usageStatsList" class="inbox-list usage-list"></div>
+        </div>
+        <div id="profileMenuLeaderboard" class="profile-pane hidden">
+          <div class="profile-pane-head">
+            <button class="profile-pane-back" type="button" data-profile-back aria-label="Back to account">‹</button>
+            <span>Leaderboard</span>
+          </div>
+          <div class="inbox-filter usage-range" role="tablist" aria-label="Leaderboard">
+            <button class="inbox-filter-btn active" type="button" role="tab" aria-selected="true" data-lb-board="week">This week</button>
+            <button class="inbox-filter-btn" type="button" role="tab" aria-selected="false" data-lb-board="all">All time</button>
+            <button class="inbox-filter-btn" type="button" role="tab" aria-selected="false" data-lb-board="friends">Friends</button>
+          </div>
+          <div id="leaderboardList" class="inbox-list lb-list" aria-live="polite"></div>
         </div>
       </div>
     </div>
@@ -345,20 +365,21 @@
           </div>
         </section>
         <section class="subject-area" id="subjectArea">
+          <a class="subject-back" href="app.html"><span aria-hidden="true">←</span> Back</a>
           <header class="subject-head">
-            <h1><a class="subject-head-back" href="app.html"><span class="sr-only">Leaving Cert </span>History</a></h1>
+            <h1><span class="sr-only">Leaving Cert </span>History</h1>
             <p id="subjectSectionTitle" class="subject-section-title"></p>
           </header>
           <div id="dashboard" class="dashboard hidden"></div>
           <div id="sectionPanel" class="section-panel page-shell">
             <div class="shell-home">
               <ul class="section-tiles">
-    <li><a class="section-tile" href="app/history/#guide"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 15h7M9 19h4"/></svg></span><span>Paper guide</span></a></li>
-    <li><a class="section-tile" href="app/history/#aac"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M8.5 11l2 2 4-4M9 17h6"/></svg></span><span>Research study guide</span></a></li>
-    <li><a class="section-tile" href="app/history/#flashcards"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="14" height="12" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></span><span>Flashcards</span></a></li>
+    <li><a class="section-tile" href="app/history/#exam"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><span>Exam papers</span></a></li>
     <li><a class="section-tile" href="app/history/#notes"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/></svg></span><span>Notes</span></a></li>
+    <li><a class="section-tile" href="app/history/#flashcards"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="14" height="12" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></span><span>Flashcards</span></a></li>
     <li><a class="section-tile" href="app/history/#tests"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg></span><span>Tests</span></a></li>
-    <li><a class="section-tile" href="app/history/#exam"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><span>Exam</span></a></li></ul>
+    <li><a class="section-tile" href="app/history/#guide"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 15h7M9 19h4"/></svg></span><span>Paper guide</span></a></li>
+    <li><a class="section-tile" href="app/history/#aac"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M8.5 11l2 2 4-4M9 17h6"/></svg></span><span>Research study guide</span></a></li></ul>
               <div class="shell-signed-in">
     <section class="dash-block dash-habits" aria-labelledby="dashHabitsTitle">
       <div class="dash-block-head">
@@ -626,7 +647,7 @@
     <script defer src="./exam-questions-db.js?v=4"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script defer src="./auth-config.js?v=2"></script>
-    <script defer src="./auth.js?v=14"></script>
+    <script defer src="./auth.js?v=15"></script>
     <script defer src="./usage-tracker.js?v=2"></script>
     <!-- Paper guides, one per subject: pipeline/exam-info/<subject>.json rendered by pipeline/exam_info.py -->
     <script defer src="./biology-exam-info.js?v=1"></script>
@@ -656,9 +677,12 @@
     <script defer src="./subject-index.js?v=8"></script>
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
-    <script defer src="./dashboard.js?v=20"></script>
-    <script defer src="./app.js?v=182"></script>
-    <script defer src="./paper-archive.js?v=25"></script>
+    <script defer src="./login-streak.js?v=1"></script>
+    <script defer src="./streak-bear.js?v=3"></script>
+    <script defer src="./dashboard.js?v=29"></script>
+    <script defer src="./leaderboard.js?v=4"></script>
+    <script defer src="./app.js?v=197"></script>
+    <script defer src="./paper-archive.js?v=36"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
     <script defer src="./tilt.js?v=3"></script>

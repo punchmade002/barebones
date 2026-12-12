@@ -66,9 +66,9 @@ test("aliases score as their answer", () => {
   assert.equal(named(q("Name a country in the EU."), "Holland"), "Netherlands");
 });
 
-test("typos cost 10; wrong answers, number and numeral near-misses are wrong", () => {
+test("typos score in full; wrong answers, number and numeral near-misses are wrong", () => {
   const r = G.score(q("Name a halogen."), "astatin");
-  assert.deepEqual([r.typo, r.pts], [true, G.TIER_POINTS[r.tier] - 10]);
+  assert.deepEqual([r.typo, r.pts], [true, G.TIER_POINTS[r.tier]]);
   const wrong = G.TIER_POINTS[0];
   assert.equal(G.score(q("Name a noble gas."), "oxygen").pts, wrong);
   assert.equal(G.score(q("Name a prime number under 100."), "57").pts, wrong);
@@ -77,10 +77,34 @@ test("typos cost 10; wrong answers, number and numeral near-misses are wrong", (
   assert.equal(G.score(q("Name a noble gas."), "").tier, 0);
 });
 
+test("slips snap to the nearest answer; real things that are something else don't", () => {
+  const gas = q("Name a noble gas.");
+  for (const s of ["neeon", "noen", "nen", "krpyton", "argn"]) assert.notEqual(named(gas, s), undefined, s);
+  assert.equal(named(q("Name one of the six trigonometric functions."), "tangnet"), "tangent");
+  assert.equal(named(q("Name a Tudor monarch of England."), "henry the eigth"), "Henry VIII");
+  // a different real answer is never a slip, however close
+  assert.equal(G.match(q("Name a country in the EU."), "Australia"), null);
+  assert.equal(G.match(q("Name a nitrogenous base found in DNA or RNA."), "tyrosine"), null);
+  assert.equal(G.match(q("Name one of the six trigonometric functions."), "line"), null);
+  assert.equal(G.match(q("Name an alkali metal (Group 1)."), "uranium"), null);
+  assert.equal(G.match(q("Name a Tudor monarch of England."), "henry the fifth"), null);
+});
+
+test("words the question already says can be left off; names in the question can't", () => {
+  const sys = q("Name one of the 11 organ systems of the human body.");
+  assert.equal(named(sys, "renal"), "excretory system");
+  assert.equal(named(sys, "hormonal"), "endocrine system");
+  assert.equal(named(q("Name one of the 20 amino acids that make up human proteins."), "aspartic"), "aspartic acid");
+  assert.equal(named(q("Name a hormone released by the pituitary gland."), "growth"), "growth hormone");
+  assert.equal(G.match(q("Name a character in Macbeth."), "lady"), null);
+  assert.equal(G.match(q("Name a member of the Bennet family in Pride and Prejudice."), "mr"), null);
+});
+
 test("each subject gets five different questions a day, and the next day moves on", () => {
   for (const subject of G.SUBJECTS) {
-    const d1 = G.questionsFor(new Date("2026-12-08T12:00:00Z"), subject);
-    const d2 = G.questionsFor(new Date("2026-12-09T12:00:00Z"), subject);
+    // Days past the frozen SCHEDULE, so this tests the live rotation with today's bank.
+    const d1 = G.questionsFor(new Date("2027-01-04T12:00:00Z"), subject);
+    const d2 = G.questionsFor(new Date("2027-01-05T12:00:00Z"), subject);
     assert.equal(new Set(d1).size, G.PER_DAY, subject);
     assert.ok(d1.every((i) => G.BANK[i].s === subject), `${subject} got another subject's question`);
     assert.notDeepEqual(d1, d2, subject);

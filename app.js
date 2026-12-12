@@ -375,6 +375,7 @@ const TEST_KIND_LABELS = {
 };
 const TEST_CHOICE_KINDS = new Set(["pick-term", "pick-definition", "mcq", "tf"]);
 const testPoolCache = new Map();
+const POINT_MCQ_SUBJECTS = new Set(["biology", "business", "chemistry", "economics", "geography", "history", "home-economics", "pe", "physics"]);
 const openedSubjects = new Set(); // subjects whose full data the student has asked for
 let activeTest = null;
 
@@ -433,6 +434,7 @@ function bindEvents() {
   });
   bindFeedback();
   bindUsageStats();
+  bindLeaderboard();
   els.closeAccountDetails.addEventListener("click", hideAuthPanel);
   els.showSignIn.addEventListener("click", () => showAuthMode("signin"));
   els.closeAuth?.addEventListener("click", () => {
@@ -562,11 +564,12 @@ function showProfilePane(pane) {
     inbox: els.profileMenuInbox,
     usage: els.profileMenuUsage,
     themes: els.profileMenuThemes,
+    leaderboard: document.getElementById("profileMenuLeaderboard"),
   };
   const active = panes[pane] ? pane : "main";
   Object.entries(panes).forEach(([name, el]) => el.classList.toggle("hidden", name !== active));
   els.profileMenu.classList.toggle("profile-menu-wide", active === "subjects" || active === "feedback");
-  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox");
+  els.profileMenu.classList.toggle("profile-menu-inbox", active === "inbox" || active === "leaderboard");
   els.profileMenu.classList.toggle("profile-menu-usage", active === "usage");
 }
 
@@ -887,6 +890,26 @@ function currentUsageContext() {
   return at("learn");
 }
 
+// Leaderboard, friends and Bear's accessories (leaderboard.js, supabase/leaderboard.sql)
+function bindLeaderboard() {
+  const board = window.BarebonesLeaderboard;
+  if (!board || !accountAuth?.configured) {
+    document.getElementById("openLeaderboard").classList.add("hidden");
+    document.getElementById("openBear").classList.add("hidden");
+    return;
+  }
+  board.init({
+    auth: accountAuth,
+    getPoints: () => computeUserProgress(getCurrentUser()).earned,
+    unlocksAll: () => isFeedbackAdmin,
+  });
+  document.getElementById("openLeaderboard").addEventListener("click", () => {
+    showProfilePane("leaderboard");
+    board.showBoard();
+  });
+  document.getElementById("openBear").addEventListener("click", () => board.showBear()); // full-screen treehouse
+}
+
 function bindUsageStats() {
   els.openUsageStats.addEventListener("click", () => {
     showProfilePane("usage");
@@ -1058,10 +1081,11 @@ function renderUsageStats() {
 // sends them back to the game, which posts it to the leaderboard and shows where they placed.
 function treehouseScoreWaiting() {
   try {
-    const pending = JSON.parse(localStorage.getItem("bb-treehouse-pending") || "null");
+    // A list of climbs, one per subject (a single climb before 2026-12-08)
     const dublin = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Dublin" });
     const open = [dublin.format(new Date()), dublin.format(new Date(Date.now() - 864e5))]; // the server takes today or yesterday
-    return pending && open.includes(pending.day) ? pending : null;
+    const climbs = [].concat(JSON.parse(localStorage.getItem("bb-treehouse-pending") || "null") || []).filter((p) => p && open.includes(p.day));
+    return climbs.length ? { count: climbs.length, score: climbs[0].score } : null;
   } catch {
     return null;
   }
@@ -1462,7 +1486,7 @@ function showAuthMode(mode) {
   document.getElementById("authTreehouse")?.classList.toggle("hidden", !["signin", "signup"].includes(mode) || Boolean(climb));
   if (climb) {
     els.authTitle.textContent = "Save your climb.";
-    els.authIntro.textContent = `${mode === "signup" ? "Make an account" : "Sign in"} to put your ${climb.score} points on today's ${climb.subject} Treehouse board.`;
+    els.authIntro.textContent = `${mode === "signup" ? "Make an account" : "Sign in"} to put ${climb.count > 1 ? `your ${climb.count} climbs` : `your ${climb.score} points`} on today's Treehouse board.`;
   }
 
   const focusTarget = {
@@ -1886,6 +1910,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
     onboarding: local.onboarding || remote.onboarding || null,
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
     ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
+    loginStreak: window.BarebonesStreak.merge(local.loginStreak, remote.loginStreak),
   };
 }
 
@@ -1912,6 +1937,7 @@ function serializeStudyUser(user) {
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
     english: user?.english, // English picks, own quotes and learned quotes (english.js)
     theme: user?.theme, // applied only while a Scholar/Master plan is active (renderThemePicker)
+    loginStreak: user?.loginStreak, // days in a row signed in (login-streak.js)
   };
 }
 
@@ -1945,7 +1971,7 @@ function loadTestKit() {
   return Promise.all([
     loadAsset("./flashcard-test-prompts.js?v=2"),
     loadAsset("./answer-marker.js?v=2"),
-  ]).then(() => loadAsset("./test-builder.js?v=4"));
+  ]).then(() => loadAsset("./test-builder.js?v=5"));
 }
 
 // Typeset $…$ maths inside node, fetching KaTeX first only if there is any
@@ -1994,6 +2020,8 @@ function triggerLoginAnimation(name) {
 }
 
 function renderAll() {
+  // Every render, so a tab left open past midnight still counts the new day
+  if (window.BarebonesStreak.markDay(getCurrentUser(), window.BarebonesUsage.localDay(Date.now()))) persist();
   if (openedSubjects.has(selectedSubjectId)) {
     requestSubjectPack(selectedSubjectId).catch((error) => console.error(error));
     requestExamPack(selectedSubjectId);
@@ -2379,6 +2407,7 @@ function enterSection() {
   if (isAacSection(subjectSection)) openAacGuide(PAGE_SUBJECT, subjectSection);
   if (subjectSection && subjectSection !== "crunch") openSubjectData(PAGE_SUBJECT);
   renderAll();
+  els.subjectArea.scrollTop = 0;
   els.subjectArea.querySelectorAll(".section-panel, .workbench, .guide-inline").forEach((el) => { el.scrollTop = 0; });
 }
 
@@ -2426,9 +2455,8 @@ function renderSubjectPage() {
   document.getElementById("examBreakdownModal").classList.toggle("hidden", subjectSection !== "guide" && !isAacSection(subjectSection));
   area.dataset.section = subjectSection || "home";
   area.dataset.examView = subjectSection === "exam" && !locked ? examView : "";
-  // The subject heading is the back link: inside a section it steps back to the subject's tiles
-  const back = document.querySelector(".subject-head-back");
-  if (back) {
+  // The back button: inside a section it steps back to the subject's tiles, on the tiles back to your subjects
+  document.querySelectorAll(".subject-back").forEach((back) => {
     back.title = subjectSection ? `Back to ${PAGE_SUBJECT_DATA.title}` : "Back to your subjects";
     // Same path and query, empty hash: a hash change, not a reload
     back.setAttribute("href", subjectSection ? `${location.pathname}${location.search}#` : "app.html");
@@ -2436,7 +2464,7 @@ function renderSubjectPage() {
       back.dataset.wired = "1";
       back.addEventListener("click", stepBackFromHeading);
     }
-  }
+  });
   // The guides carry their own big title, so they skip the subheading (it's empty, so CSS hides it)
   const ownTitle = subjectSection === "guide" || isAacSection(subjectSection);
   if (els.subjectSectionTitle) els.subjectSectionTitle.textContent = ownTitle ? "" : sectionLabel(PAGE_SUBJECT, subjectSection);
@@ -3009,6 +3037,7 @@ function getTestPool(subject, chapters) {
       examGroupsFor: getExamQuestionsForChapter,
       authoredFor: authoredQuestionsForChapter,
       prompts: window.FLASHCARD_TEST_PROMPTS || {},
+      pointMcqs: window.POINT_MCQS?.[subject.id],
     }));
   }
   return testPoolCache.get(key);
@@ -3087,6 +3116,15 @@ function renderTestOverview() {
   }
   const subject = SUBJECTS.find((s) => s.id === selectedSubjectId);
   if (!subject) return;
+  // Near-miss questions on the top Crunch points come first in a test; load this subject's bank once.
+  if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
+    els.testContainer.innerHTML = skeletonHtml("rows");
+    loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch((error) => {
+      console.error(error);
+      (window.POINT_MCQS ||= {})[subject.id] = {}; // the old questions still make a full test
+    }).then(renderTestOverview);
+    return;
+  }
   const settings = getTestSettings();
   const scope = getTestScope(settings);
   const covered = new Set(scope.chapters.map((c) => c.id));
@@ -6280,6 +6318,7 @@ function scheduleRemoteStudySave() {
       .finally(() => {
         authSaveInFlight = null;
       });
+    window.BarebonesLeaderboard?.sendPoints();
   }, 500);
 }
 

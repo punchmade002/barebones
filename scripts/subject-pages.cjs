@@ -57,8 +57,10 @@ function pageMeta(subject) {
 // "Leaving Cert" stays in the heading for search engines and screen readers, hidden on screen.
 function renderHead(subject) {
   // Links are written from the site root: the page sets <base href="/">
-  return `<header class="subject-head">
-            <h1><a class="subject-head-back" href="app.html"><span class="sr-only">Leaving Cert </span>${escapeHtml(subject.name)}</a></h1>
+  // The way back, as plain text; app.js names where it goes ("← Biology" inside a section)
+  return `<a class="subject-back" href="app.html"><span aria-hidden="true">←</span> Back</a>
+          <header class="subject-head">
+            <h1><span class="sr-only">Leaving Cert </span>${escapeHtml(subject.name)}</h1>
             <p id="subjectSectionTitle" class="subject-section-title"></p>
           </header>`;
 }

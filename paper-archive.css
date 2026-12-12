@@ -126,36 +126,115 @@
 .papers-toolbar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.75rem 1rem;
   margin-bottom: 1rem;
 }
 
-.papers-filters {
+/* The funnel button and the menu it opens (filterMenuHtml) */
+.papers-filter-wrap { position: relative; }
+.papers-filter-button {
   display: inline-flex;
-  gap: 0.2rem;
-  padding: 0.25rem;
-  border: 1.5px solid var(--line);
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.95rem 0.5rem 0.8rem;
+  border: 1px solid var(--line);
   border-radius: var(--r-full);
-  background: var(--panel-2);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+.papers-filter-button::-webkit-details-marker { display: none; }
+.papers-filter-button svg { width: 1rem; height: 1rem; }
+.papers-filter-button:hover,
+.papers-filter-wrap[open] .papers-filter-button { border-color: var(--accent-edge); color: var(--accent-strong); }
+.papers-filter-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.papers-filter-badge {
+  display: grid;
+  place-items: center;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  padding: 0 0.3rem;
+  border-radius: var(--r-full);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.papers-filter {
-  width: auto;
-  padding: 0.4rem 0.95rem;
-  border: 0;
-  border-radius: var(--r-full);
-  background: none;
+.papers-filter-menu {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 0;
+  z-index: 30;
+  display: grid;
+  gap: 0.35rem;
+  width: max-content;
+  min-width: 230px;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  box-shadow: 0 14px 40px rgb(0 0 0 / 0.14);
+}
+/* It unfolds down from the button; a menu redrawn while open (after a pick) is "settled" and stays put */
+.papers-filter-wrap[open]:not(.is-settled) .papers-filter-menu {
+  transform-origin: top left;
+  animation: papers-menu-expand 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes papers-menu-expand {
+  from { opacity: 0; transform: translateY(-6px) scale(0.96); clip-path: inset(0 0 100% 0 round var(--r-md)); }
+  to { opacity: 1; transform: none; clip-path: inset(0 0 0 0 round var(--r-md)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .papers-filter-wrap[open]:not(.is-settled) .papers-filter-menu { animation: none; }
+}
+
+.papers-filter-title {
+  margin: 0.35rem 0.4rem 0;
   color: var(--muted);
-  font-size: 0.82rem;
-  font-weight: 650;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
-
-.papers-filter:hover { color: var(--ink); }
-.papers-filter.is-active { background: var(--panel); color: var(--ink); box-shadow: var(--s1); }
+.papers-filter-title:first-child { margin-top: 0; }
+.papers-filter-options { display: grid; gap: 0.1rem; }
+.papers-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+}
+/* A radio-style dot: filled for the option that's on */
+.papers-option::before {
+  content: "";
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+}
+.papers-option:hover { background: var(--panel-2); color: var(--ink); }
+.papers-option[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+.papers-option[aria-pressed="true"]::before { border-color: var(--accent); background: var(--accent); box-shadow: inset 0 0 0 2px var(--panel); }
+.papers-option:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .papers-count {
+  margin-left: auto;
   color: var(--muted);
   font-size: 0.82rem;
   font-variant-numeric: tabular-nums;
@@ -695,8 +774,8 @@
   translate: -0.25em -0.7em;
 }
 
-.pv-textbox:hover { border-color: rgba(250, 76, 6, 0.35); }
-.pv-textbox:focus { border-color: var(--accent); background: rgba(255, 255, 255, 0.85); }
+.pv-textbox:hover { border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.pv-textbox:focus { border-color: var(--accent); background: color-mix(in srgb, var(--panel) 85%, transparent); }
 
 /* Move drags a zoomed page around, and drags text boxes; clicking a box still edits it */
 .paper-viewer[data-tool="view"] .pv-stage.can-pan { cursor: grab; }
@@ -924,3 +1003,61 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
   .pv-foot.is-open,
   .pv-foot:has(:focus-visible) { --thumb-w: 40px; padding-block: 0.45rem; }
 }
+
+/* ── Word search ─────────────────────────────────────── */
+
+.papers-search {
+  flex: 1 1 220px;
+  max-width: 340px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+}
+.papers-search::placeholder { color: var(--muted); }
+.papers-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+
+/* While a search is showing, the year-by-year archive steps aside */
+#papersBody.is-searching .papers-browse { display: none; }
+
+.papers-hit-count {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.papers-hit-paper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.4rem 0 0.35rem;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+
+.papers-hit {
+  display: grid;
+  grid-template-columns: 4.6rem 1fr;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+}
+.papers-hit:hover, .papers-hit:focus-visible { background: var(--panel-2); }
+.papers-hit-page { display: grid; align-content: start; gap: 0.2rem; color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; }
+.papers-hit-part { color: var(--accent-ink); font-size: 0.78rem; font-weight: 750; }
+.papers-hit-text { min-width: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.papers-hit mark { background: var(--highlight-orange-soft); color: var(--ink); border-radius: 3px; padding: 0 2px; }

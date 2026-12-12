@@ -14,6 +14,11 @@ Re-running is safe: files already downloaded are kept, and only missing ones are
 archive often doesn't answer; the manifest lists the years it couldn't read, and
     python3 scripts/fetch_exam_papers.py --gaps all
 looks at just those again.
+
+Since 2026-12-08 examinations.ie shows headless browsers a Cloudflare "Verify you are human"
+box. --headed opens a visible window with a saved profile: tick the box yourself when the script
+asks, and it carries on (the clearance cookie is kept in the profile for later runs).
+    python3 scripts/fetch_exam_papers.py --headed economics
 Needs Playwright with Chromium (examinations.ie blocks plain HTTP clients):
     pip install playwright && playwright install chromium
 """
@@ -38,6 +43,8 @@ ROW = re.compile(r"(Higher|Ordinary|Foundation|Common)\s+Level", re.I)
 VERSION = re.compile(r"\((EV|IV)\)")
 DELAY_S = 1.0
 LATEST_YEAR = time.localtime().tm_year
+PROFILE = DOWNLOADS.parent / "playwright-profile"  # gitignored; keeps the Cloudflare clearance cookie
+HEADED = False
 
 
 def slug(text: str) -> str:
@@ -66,6 +73,10 @@ def _options(page, field: str) -> list[str]:
 
 def _start(page) -> None:
     page.goto(ARCHIVE_URL, wait_until="domcontentloaded")
+    if HEADED and not page.locator(AGREE).count():
+        # A person ticks the Cloudflare box in the window; the script never touches it
+        print("Cloudflare check: tick the box in the browser window (waiting up to 10 minutes)", flush=True)
+        page.wait_for_selector(AGREE, timeout=600000)
     try:
         with page.expect_navigation(wait_until="domcontentloaded", timeout=20000):
             page.check(AGREE)
@@ -195,8 +206,12 @@ def fetch(subject_id: str, retry_gaps: bool = False) -> None:
         return
 
     with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_context().new_page()
+        if HEADED:
+            browser = p.chromium.launch_persistent_context(str(PROFILE), headless=False)
+            page = browser.pages[0] if browser.pages else browser.new_page()
+        else:
+            browser = p.chromium.launch()
+            page = browser.new_context().new_page()
         for view, kind, year in todo:
             print(f"{subject_id} {year} {kind}", flush=True)
             found = _retry(_year, page, view, year, names, cfg.get("versions", ["EV"]))
@@ -238,11 +253,13 @@ def fetch(subject_id: str, retry_gaps: bool = False) -> None:
 def main() -> None:
     args = sys.argv[1:]
     retry_gaps = "--gaps" in args
+    global HEADED
+    HEADED = "--headed" in args
     ids = [a for a in args if not a.startswith("--")]
     if ids == ["all"]:
         ids = list(SUBJECTS)
     if not ids or any(s not in SUBJECTS for s in ids):
-        sys.exit(f"Usage: fetch_exam_papers.py [--gaps] <all|{'|'.join(SUBJECTS)}> [...]")
+        sys.exit(f"Usage: fetch_exam_papers.py [--gaps] [--headed] <all|{'|'.join(SUBJECTS)}> [...]")
     for subject_id in ids:
         fetch(subject_id, retry_gaps)
 

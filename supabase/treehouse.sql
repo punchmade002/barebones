@@ -1,8 +1,9 @@
 -- Treehouse daily game leaderboard. Run this in the Supabase SQL editor after schema.sql.
 -- Safe to re-run.
 --
--- One score per account per day (Irish date), on that day's board for the subject played.
--- Boards are public: anyone can read the top five usernames and scores for a subject and day.
+-- One score per account per subject per day (Irish date): every subject can be played once a day.
+-- All subjects share one board a day; each row is one climb and says which subject it was.
+-- Boards are public: anyone can read the top five usernames, subjects and scores for a day.
 -- Scores are computed in the browser, so a determined cheat could post any score from 0 to 600;
 -- the checks below only keep it to one plausible score per account per day.
 
@@ -12,10 +13,21 @@ create table if not exists public.treehouse_scores (
   subject text not null check (char_length(subject) between 1 and 40),
   score integer not null check (score between 0 and 600),   -- five answers at 120 at most
   created_at timestamptz not null default now(),
-  primary key (user_id, day)
+  primary key (user_id, day, subject)
 );
 
-create index if not exists treehouse_scores_board on public.treehouse_scores (day, subject, score desc);
+-- Before 2026-12-08 it was one score per account per day: widen the key to include the subject.
+do $$
+begin
+  if (select array_length(conkey, 1) from pg_constraint
+      where conrelid = 'public.treehouse_scores'::regclass and contype = 'p') = 2 then
+    alter table public.treehouse_scores drop constraint treehouse_scores_pkey;
+    alter table public.treehouse_scores add primary key (user_id, day, subject);
+  end if;
+end $$;
+
+drop index if exists public.treehouse_scores_board;  -- was per subject
+create index if not exists treehouse_scores_day on public.treehouse_scores (day, score desc);
 
 alter table public.treehouse_scores enable row level security;
 -- No browser policies: reads and writes go through the functions below.
@@ -40,11 +52,12 @@ begin
   end if;
   insert into public.treehouse_scores (user_id, day, subject, score)
   values (uid, play_day, play_subject, play_score)
-  on conflict (user_id, day) do nothing;
+  on conflict (user_id, day, subject) do nothing;
   return found;
 end;
 $$;
 
+-- play_subject is unused now (one board for every subject); kept so older pages still call this.
 create or replace function public.treehouse_leaderboard(play_day date, play_subject text, guest_score integer default null)
 returns jsonb
 language sql
@@ -53,20 +66,21 @@ set search_path = ''
 stable
 as $$
   with board as (
-    select s.user_id, p.username, s.score, s.created_at,
+    select s.user_id, p.username, s.subject, s.score, s.created_at,
            rank() over (order by s.score desc) as place
     from public.treehouse_scores s
     join public.profiles p on p.id = s.user_id
-    where s.day = play_day and s.subject = play_subject
+    where s.day = play_day
   )
   select jsonb_build_object(
     'top', coalesce((
-      select jsonb_agg(jsonb_build_object('place', place, 'username', username, 'score', score) order by place, created_at)
+      select jsonb_agg(jsonb_build_object('place', place, 'username', username, 'subject', subject, 'score', score) order by place, created_at)
       from (select * from board order by place, created_at limit 5) t
     ), '[]'::jsonb),
     'players', (select count(*) from board),
-    'me', (select jsonb_build_object('place', place, 'username', username, 'score', score)
-           from board where user_id = (select auth.uid())),
+    -- your best climb today
+    'me', (select jsonb_build_object('place', place, 'username', username, 'subject', subject, 'score', score)
+           from board where user_id = (select auth.uid()) order by place, created_at limit 1),
     'guest_place', case when guest_score is null then null
                         else (select count(*) + 1 from board where score > guest_score) end
   );

@@ -41,7 +41,7 @@ window.MathsPacks = (() => {
       <h1 style="font-size:1.7rem;line-height:1.15;margin:0 0 12px">Sign in to open this skill</h1>
       <p style="margin:0 0 22px;color:#4a4540">${free ? `You’ve had your free skill, <b>${esc(free.title)}</b>. ` : ''}Make an account to open all ${list.length} skills, each with a short lesson and exam problems to work through.</p>
       <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 18px">
-        <a href="app.html#signup" style="padding:12px 22px;border-radius:999px;background:#fa4c06;color:#fff;font-weight:700;text-decoration:none">Make an account</a>
+        <a href="app.html#signup" style="padding:12px 22px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none">Make an account</a>
         <a href="app.html#signin" style="padding:12px 22px;border-radius:999px;border:1.5px solid #1A1916;color:#1A1916;font-weight:700;text-decoration:none">Sign in</a></p>
       ${free ? `<a href="maths-learn.html?skill=${encodeURIComponent(free.id)}" style="color:#7A7870">Back to ${esc(free.title)}</a>` : ''}
     </section>`;
