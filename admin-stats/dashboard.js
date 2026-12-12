@@ -90,7 +90,8 @@
       if (error) {
         // Not deployed yet (404) or not reachable: the rest of the dashboard carries on.
         const status = error.context?.status;
-        igNote = status === 404 ? "Instagram isn't connected yet: the instagram-sync function isn't deployed." : `Instagram sync failed${status ? ` (${status})` : ""}.`;
+        // A function that was never deployed shows as a 404 or, through CORS, as no response at all.
+        igNote = !status || status === 404 ? "Instagram isn't set up yet: deploy the instagram-sync function (see its file for the steps)." : `Instagram sync failed (${status}).`;
         return paintIgNote();
       }
       igNote = data?.errors?.length ? `Instagram: ${data.errors.join(" · ")}` : "";

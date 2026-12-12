@@ -51,10 +51,14 @@ Deno.test("a sync pages through posts, survives refused insights, and logs itsel
     }
     graphCalls.push(url.pathname + (url.searchParams.get("after") ? `?after=${url.searchParams.get("after")}` : ""));
     if (url.pathname === "/refresh_access_token") return json({ error: { message: "token too new" } }, 400);
-    if (url.pathname.endsWith("/me")) return json({ username: "barebones.ie", followers_count: 512 });
-    if (url.pathname.endsWith("/me/media") && !url.searchParams.get("after")) return json({ data: [{ id: "1", media_type: "IMAGE", timestamp: "2026-12-10T18:04:00+0000", permalink: "https://www.instagram.com/p/a/", like_count: 9 }], paging: { cursors: { after: "c1" } } });
-    if (url.pathname.endsWith("/me/media")) return json({ data: [{ id: "2", media_type: "VIDEO", media_product_type: "REELS", timestamp: "2026-12-08T12:00:00+0000" }], paging: { cursors: {} } });
-    if (url.pathname.endsWith("/1/insights")) return json({ data: [{ name: "views", values: [{ value: 300 }] }] });
+    if (url.pathname.endsWith("/me")) return json({ user_id: "1784", username: "barebones.ie", followers_count: 512 });
+    // The first field list is refused, as if a field weren't offered with Instagram Login.
+    if (url.pathname.endsWith("/1784/media") && url.searchParams.get("fields")?.includes("media_product_type")) return json({ error: { message: "Tried accessing nonexisting field" } }, 400);
+    if (url.pathname.endsWith("/1784/media") && !url.searchParams.get("after")) return json({ data: [{ id: "1", media_type: "IMAGE", timestamp: "2026-12-10T18:04:00+0000", permalink: "https://www.instagram.com/p/a/", like_count: 9 }], paging: { cursors: { after: "c1" } } });
+    if (url.pathname.endsWith("/1784/media")) return json({ data: [{ id: "2", media_type: "VIDEO", timestamp: "2026-12-08T12:00:00+0000" }], paging: { cursors: {} } });
+    // Post 1 refuses views/shares but answers reach/saved; post 2 refuses everything.
+    if (url.pathname.endsWith("/1/insights") && url.searchParams.get("metric")?.includes("views")) return json({ error: { message: "metric not supported" } }, 400);
+    if (url.pathname.endsWith("/1/insights")) return json({ data: [{ name: "reach", values: [{ value: 300 }] }] });
     if (url.pathname.endsWith("/2/insights")) return json({ error: { message: "no permission" } }, 400);
     return json({}, 404);
   }) as typeof fetch;
@@ -66,10 +70,15 @@ Deno.test("a sync pages through posts, survives refused insights, and logs itsel
     assertEquals([body.account, body.followers, body.posts, body.insightsMissing], ["barebones.ie", 512, 2, 1]);
     assertEquals(body.errors, []);
     assertEquals(graphCalls.includes("/refresh_access_token"), false); // a token just copied in is fresh
-    assertEquals((writes.social_posts as { post_id: string; views: number | null }[]).map((p) => [p.post_id, p.views]), [["1", 300], ["2", null]]);
+    assertEquals(body.fields, "id,caption,media_type,permalink,timestamp,like_count,comments_count");
+    const posts = writes.social_posts as Record<string, unknown>[];
+    assertEquals(posts.map((p) => [p.post_id, p.reach]), [["1", 300], ["2", undefined]]);
+    // Nothing refused is written as an empty value, so earlier numbers are kept.
+    assertEquals(posts.some((p) => Object.values(p).some((v) => v == null)), false);
+    assertEquals("views" in posts[0] || "views" in posts[1] || "likes" in posts[1], false);
     assertEquals((writes.social_daily as { followers: number }[])[0].followers, 512);
     assertEquals(writes.social_refreshes.length, 1);
-    assertEquals(graphCalls.includes("/v27.0/me/media?after=c1"), true);
+    assertEquals(graphCalls.includes("/v27.0/1784/media?after=c1"), true);
   } finally {
     globalThis.fetch = real;
   }

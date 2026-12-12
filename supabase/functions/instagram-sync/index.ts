@@ -98,6 +98,29 @@ async function upsert(table: string, rows: unknown[], onConflict: string) {
   if (rows.length) await rest(`${table}?on_conflict=${onConflict}`, { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(rows) });
 }
 
+// Writes only the values this sync got, so a field or insight refused today never blanks one stored
+// earlier. PostgREST needs every row in one request to have the same columns, hence the groups.
+async function upsertKnown(table: string, rows: Record<string, unknown>[], onConflict: string) {
+  const groups = new Map<string, Record<string, unknown>[]>();
+  for (const r of rows) {
+    const kept = Object.fromEntries(Object.entries(r).filter(([, v]) => v != null));
+    const key = Object.keys(kept).sort().join();
+    (groups.get(key) || groups.set(key, []).get(key)!).push(kept);
+  }
+  for (const g of groups.values()) await upsert(table, g, onConflict);
+}
+
+// Richest first: two of these fields carry conflicting availability notes in Meta's docs, and one
+// unknown field fails the whole request, so a refusal retries with fewer.
+const FIELD_SETS = [
+  "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count",
+  "id,caption,media_type,permalink,timestamp,like_count,comments_count",
+  "id,media_type,permalink,timestamp",
+];
+// Views and shares may not apply to every post type; reach and saved do.
+const METRIC_SETS = ["views,reach,saved,shares", "reach,saved"];
+const MAX_REFUSED_IN_A_ROW = 5; // a token without the insights permission stops asking quickly
+
 async function isAdmin(token: string) {
   if (!token) return false;
   const res = await fetch(`${env("SUPABASE_URL")}/rest/v1/rpc/is_admin`, {
@@ -161,9 +184,11 @@ export async function handle(req: Request): Promise<Response> {
     }
   }
 
+  let igId = "me";
   try {
     const me = await graph("me", accessToken, { fields: "user_id,username,followers_count,media_count" });
     summary.account = s(me.username);
+    if (/^\d{1,40}$/.test(String(me.user_id ?? ""))) igId = String(me.user_id);
     if (n(me.followers_count) != null) {
       const day = new Date().toLocaleDateString("en-CA", { timeZone: TZ });
       await upsert("social_daily", [{ network: "instagram", day, followers: n(me.followers_count) }], "network,day");
@@ -175,24 +200,39 @@ export async function handle(req: Request): Promise<Response> {
 
   try {
     const rows: PostRow[] = [];
-    let page = await graph("me/media", accessToken, { fields: "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count", limit: "50" });
+    // deno-lint-ignore no-explicit-any
+    let page: any, fields = "", refused: unknown;
+    for (const f of FIELD_SETS) {
+      try {
+        page = await graph(`${igId}/media`, accessToken, { fields: f, limit: "50" });
+        fields = f;
+        break;
+      } catch (e) {
+        refused = e;
+      }
+    }
+    if (!page) throw refused;
+    if (fields !== FIELD_SETS[0]) summary.fields = fields;
     for (let i = 0; i < MAX_PAGES; i++) {
       for (const m of page?.data || []) { const r = postRow(m); if (r) rows.push(r); }
       const after = page?.paging?.cursors?.after;
       const next = s(page?.paging?.next) || null;
       if (!(page?.data || []).length || (!next && !after) || i === MAX_PAGES - 1) break;
-      page = next ? await graph(next, accessToken) : await graph("me/media", accessToken, { fields: "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count", limit: "50", after });
+      page = next ? await graph(next, accessToken) : await graph(`${igId}/media`, accessToken, { fields, limit: "50", after });
     }
     // Views, reach, saves and shares need the insights permission; recent posts only, and a refusal is fine.
-    let insightErrors = 0;
+    let insightErrors = 0, refusedInARow = 0;
     for (const r of rows.slice(0, 40)) {
-      try {
-        Object.assign(r, insightValues(await graph(`${r.post_id}/insights`, accessToken, { metric: "views,reach,saved,shares" })));
-      } catch {
-        insightErrors++;
+      let got = null;
+      for (const metric of refusedInARow < MAX_REFUSED_IN_A_ROW ? METRIC_SETS : []) {
+        try {
+          got = insightValues(await graph(`${r.post_id}/insights`, accessToken, { metric }));
+          break;
+        } catch { /* try fewer metrics */ }
       }
+      if (got) { Object.assign(r, got); refusedInARow = 0; } else { insightErrors++; refusedInARow++; }
     }
-    await upsert("social_posts", rows.map((r) => ({ ...r, updated_at: new Date().toISOString() })), "network,post_id");
+    await upsertKnown("social_posts", rows.map((r) => ({ ...r, updated_at: new Date().toISOString() })), "network,post_id");
     summary.posts = rows.length;
     if (insightErrors) summary.insightsMissing = insightErrors;
   } catch (e) {
