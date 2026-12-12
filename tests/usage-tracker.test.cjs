@@ -204,6 +204,10 @@ test("taps are named by id or first data attribute, never by text", () => {
   assert.equal(tapName(el({ dataset: { tab: "test" } })), "tap-tab-test");
   assert.equal(tapName(el({ dataset: { minutes: "45" } })), "tap-minutes-45");
   assert.equal(tapName(el({ dataset: { outcome: "c1-s1-lo12" } })), "tap-outcome"); // ids of things are dropped
+  assert.equal(tapName(el({ dataset: { unfriend: "ann" } })), "tap-unfriend"); // never another student's username
+  assert.equal(tapName(el({ dataset: { text: "my answer" } })), "tap-text");
+  assert.equal(tapName(el({ id: "reply-3f2a9c" })), "tap-reply");
+  assert.equal(tapName(el({ id: "ans-q12-b" })), "tap-ans");
   assert.equal(tapName(el({ dataset: { lbBoard: "friends" } })), "tap-lb-board-friends");
   assert.equal(tapName(el({ textContent: "Biology" })), null);
   assert.equal(tapName(el({ id: "x".repeat(60) })), null);

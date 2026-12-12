@@ -222,18 +222,23 @@
 
   const kebab = (s) => String(s || "").replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
+  // data-* attributes whose values are fixed menu choices, safe to count by value. Every other
+  // attribute is counted by its name only: some hold usernames, card ids or typed text.
+  const VALUE_KEYS = new Set(["tab", "mode", "minutes", "tool", "lbBoard", "inboxFilter", "filter", "testAction", "testMix",
+    "testScope", "preset", "subject", "usageRange", "authMode", "crunchPick", "range"]);
+
   // The name a tap is counted under: "tap-" + the element's id, or its first data-* attribute
-  // (with the value when it's a short word or number, so ids of cards and topics don't pile up).
-  // Never the element's text. null when there's nothing to name it by.
+  // (with the value only for VALUE_KEYS). Never the element's text. null when there's nothing to name it by.
   function tapName(target) {
     const el = target?.closest?.('button, a, summary, select, [role="button"], [role="tab"], input[type="checkbox"], input[type="radio"]');
     if (!el) return null;
-    let name = kebab(el.id);
+    // Ids made from data ("reply-<uuid>", "ans-q12") keep only the fixed part before the first number.
+    let name = kebab(el.id).split("-").reduce((kept, part, i, all) => (kept.stop || /\d/.test(part) ? { ...kept, stop: true } : { parts: [...kept.parts, part] }), { parts: [] }).parts.join("-");
     if (!name && el.dataset) {
       const [key, value] = Object.entries(el.dataset)[0] || [];
       if (key) {
         const v = kebab(value);
-        name = /^[a-z-]{1,20}$/.test(v) || /^\d{1,3}$/.test(v) ? `${kebab(key)}-${v}` : kebab(key);
+        name = VALUE_KEYS.has(key) && /^[a-z0-9-]{1,20}$/.test(v) ? `${kebab(key)}-${v}` : kebab(key);
       }
     }
     name = name && `tap-${name}`;
