@@ -113,6 +113,19 @@
     if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
     renderGuide(); // a guided session carries on after a reload
     if (lesson) lessonAssets(lesson.id).then(() => render()).catch(() => {}); // and so does a lesson (its pictures)
+    startFromLink();
+  }
+  // ?lesson=<id> (the home page's Today block, the subject page's Lesson tile): open Bear and start it, or carry on
+  // with it if it's already under way. The query goes, so a reload after the lesson doesn't start it again.
+  function startFromLink() {
+    const url = new URL(location.href), id = url.searchParams.get("lesson");
+    if (!id) return;
+    url.searchParams.delete("lesson");
+    history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+    if (LESSONS[id]?.subject !== subject) return;
+    open();
+    if (lesson?.id !== id) lessonStart(id);
+    else setFull(true); // carrying on: the lesson's full-screen view, as when it started
   }
 
   function unmount() {
@@ -695,9 +708,7 @@
   // Bear's teaching is written in the lesson file and shown at once, with its pictures; the model only answers what the
   // student types at a step and marks the lesson's boxes (on Sonnet), told the step's aim and model answer. One step at
   // a time: Carry on moves on. Kept for the tab, so a reload carries on. Starts from a chip in an empty chat.
-  const LESSONS = {
-    "biology-osmosis": { subject: "biology", title: "Osmosis", files: ["./lessons/biology-osmosis-visuals.js?v=7", "./lessons/biology-osmosis.js?v=7"] },
-  };
+  const LESSONS = window.BarebonesLessons?.LESSONS || {}; // lessons/index.js
   const lessonKey = `bb_bear_lesson_${subject}`;
   let lesson = (() => {
     try {

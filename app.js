@@ -2577,7 +2577,7 @@ function subjectHomeHtml() {
       <button class="button-primary" type="button" data-auth-mode="signup">Make an account</button>
       <button class="button-secondary" type="button" data-auth-mode="signin">Sign in</button>
     </div>${SUBJECT_ABOUT_HTML}`;
-  return `${crunchBarHtml()}${withCrunchTile(sectionTilesHtml(subject.id))}${below}`;
+  return `${crunchBarHtml()}${withLessonTile(withCrunchTile(sectionTilesHtml(subject.id)))}${below}`;
 }
 
 // A chapter with subsections folds open to list them, each opening the notes on its own page;
@@ -5854,6 +5854,17 @@ function crunchBarHtml() {
         </div>
       </div>` : ""}
     </section>`;
+}
+
+// A Lesson tile first, where a lesson exists for this subject and Bear runs (lessons/index.js). It opens Bear and
+// starts the lesson. shortcut: one lesson per subject so far; a subject with more needs a list to pick from.
+function withLessonTile(tilesHtml) {
+  const L = window.BarebonesLessons;
+  const l = L?.allowed(getCurrentUser()) && L.forSubject(PAGE_SUBJECT)[0];
+  if (!l) return tilesHtml;
+  const tile = `
+    <li><a class="section-tile lesson-tile" href="${L.href(l.id)}">${iconHtml("skills")}<span>Lesson: ${escapeHtml(l.title)}<small>With Bear · about ${l.minutes} min</small></span></a></li>`;
+  return tilesHtml.replace(/(<ul[^>]*>)/, `$1${tile}`);
 }
 
 // Once set up, Crunch Mode is a tile like the other sections

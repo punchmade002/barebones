@@ -1,0 +1,23 @@
+// The lessons that exist, for Bear (bear-chat.js plays them), the home page's Today block (dashboard.js) and the
+// subject page's Lesson tile (app.js). A lesson belongs to one chapter, so a study-plan session on that chapter
+// offers it. minutes is a rough guess (about ±10), not measured yet.
+(function () {
+  "use strict";
+
+  const LESSONS = {
+    "biology-osmosis": {
+      subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 50,
+      files: ["./lessons/biology-osmosis-visuals.js?v=7", "./lessons/biology-osmosis.js?v=7"],
+    },
+  };
+
+  const local = typeof location !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname);
+  // Lessons run in Bear's chat, so they show only where Bear does: admins, or the local simulator (?bear=sim).
+  const allowed = (user) => Boolean(user?.isAdmin) || (local && sessionStorage.getItem("bb_bear_sim") === "1");
+  const forSubject = (subject) => Object.entries(LESSONS).filter(([, l]) => l.subject === subject).map(([id, l]) => ({ id, ...l }));
+  const forSession = (s) => forSubject(s.subject).find((l) => (s.chapters || []).includes(l.chapter)) || null;
+  // Bear's chat on the subject page opens and starts the lesson (bear-chat.js startFromLink).
+  const href = (id) => `app/${LESSONS[id].subject}/?lesson=${encodeURIComponent(id)}`;
+
+  window.BarebonesLessons = { LESSONS, allowed, forSubject, forSession, href };
+})();

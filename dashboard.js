@@ -296,9 +296,37 @@ function planBlockHtml(user) {
       </div>
       ${todays.length ? `<ol class="plan-today">${todays.map(sessionHtml).join("")}</ol>`
         : `<p class="dash-empty">Nothing planned today.${later[0] ? ` Next up ${planDayName(later[0])}.` : ""}</p>`}
+      ${planLessonHtml(user, plan, today)}
       ${missedHtml}
       ${plan.last ? `<p class="plan-last">Last week: ${plan.last.done} of ${plan.last.planned} sessions done.</p>` : ""}
     </section>`;
+}
+
+// Today's lesson, from a plan session on its chapter, or tomorrow's to get ahead (lessons/index.js). Only where Bear
+// runs (admins and the local simulator), since lessons play in his chat.
+function planLessonHtml(user, plan, today) {
+  const L = window.BarebonesLessons;
+  if (!L?.allowed(user)) return "";
+  const d = new Date(`${today}T12:00:00`);
+  d.setDate(d.getDate() + 1);
+  const tomorrow = window.BarebonesUsage.localDay(d.getTime());
+  const P = window.BarebonesPlan;
+  const pick = (day) => P.sessionsOn(plan, day).map((s) => L.forSession(s)).find(Boolean) || null;
+  const now = pick(today), next = pick(tomorrow);
+  const card = (l, label, main) => `
+    <a class="plan-lesson${main ? " is-main" : ""}" href="${L.href(l.id)}">
+      <span class="plan-lesson-label">${label}</span>
+      <strong>${escapeHtml(l.title)}</strong>
+      <span class="plan-meta">${iconHtml(l.subject)}Lesson with Bear · about ${l.minutes} min</span>
+      <span class="plan-lesson-go">${label === "Today's lesson" ? "Start lesson" : "Get ahead"}</span>
+    </a>`;
+  if (now || (next && next.id !== now?.id)) {
+    return `<div class="plan-lessons">${now ? card(now, "Today's lesson", true) : ""}${next && next.id !== now?.id ? card(next, "Tomorrow's lesson", !now) : ""}</div>`;
+  }
+  // Only a few lessons exist yet, so most days have none: say so, and offer the ones there are.
+  const any = Object.keys(L.LESSONS).map((id) => ({ id, ...L.LESSONS[id] }));
+  return any.length ? `<p class="plan-lesson-none">No lesson in your plan today or tomorrow. Lessons are being built one topic at a time:
+    ${any.map((l) => `<a href="${L.href(l.id)}">${escapeHtml(l.title)}</a>`).join(", ")}.</p>` : "";
 }
 
 // Every change to the plan's ticks goes through here: one timestamped mark per session (setMark), saved and synced
