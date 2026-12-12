@@ -745,6 +745,7 @@
     seenN = 0; // all of it is new
     setFull(true);
     lessonShow();
+    focusIn(); // the stage's Continue: the chat bar it would otherwise go to is hidden
   }
 
   // Bear's lines for the step, its picture and what the student does next.
