@@ -317,7 +317,7 @@
     const perDay = new Map(); // day -> counts for the expanded charts
     const bump = (d, key, by = 1) => {
       if (d == null || !inRange(d)) return;
-      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, passed: 0, right: 0, cards: 0, marks: 0, total: 0, ratios: [], treehouse: 0, treeScore: 0, friendRequests: 0, feedback: 0, actions: 0, errors: 0, screenOpens: 0, doers: new Set() }).get(d);
+      const o = perDay.get(d) || perDay.set(d, { tests: 0, scored: 0, testPct: 0, passed: 0, right: 0, cards: 0, marks: 0, total: 0, ratios: [], treehouse: 0, treeScore: 0, friendRequests: 0, feedback: 0, actions: 0, errors: 0, screenOpens: 0, doers: new Set(), posts: 0 }).get(d);
       if (Array.isArray(o[key])) o[key].push(by); else if (o[key] instanceof Set) o[key].add(by); else o[key] += by;
     };
 
@@ -570,6 +570,11 @@
       ].map(([label, value]) => ({ label, value })),
     };
 
+    // ── Instagram: posts, followers, and what happened around each post ──
+    const instagram = social(raw, { today, from, inRange, nowMs, known });
+    instagram.posts.forEach((p) => bump(p.day, "posts"));
+    const followersOn = new Map(instagram.followers.map((f) => [f.day, f.followers]));
+
     // ── Money beyond the run rate ──
     const plans = raw.plans || [];
     const soon = nowMs + 30 * 86400000;
@@ -613,9 +618,10 @@
           friendRequests: o?.friendRequests || 0, feedback: o?.feedback || 0,
           actions: o?.actions || 0, errors: o?.errors || 0, screenOpens: o?.screenOpens || 0,
           doers: o?.doers.size || 0, perDoer: o?.doers.size ? o.actions / o.doers.size : null,
+          posts: o?.posts || 0, followers: followersOn.get(d) ?? null,
         };
       },
-      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots, snapSeries, actions },
+      out: { learn, testStats, people, habits, tools, community, support, papers, money, snapshots, snapSeries, actions, instagram },
     };
   }
 
@@ -745,7 +751,62 @@
     };
   }
 
-  const api = { compute, profile, bins, dayNum, dayLabel, localDay, median, WEEKDAYS, ACTIVATION_SECONDS, ACTIVATION_DAYS };
+  // Instagram posts with what happened around each one: the 7 days from the post against the 7 days
+  // before (sign-ups, average daily actives, study time, visits), and the 24 hours after it against the
+  // same 24 hours a week earlier. Around, not because of: other things happen too, and a second post
+  // inside the window is flagged.
+  function social(raw, { today, from, inRange, nowMs, known = () => true }) {
+    const day = (ms) => dayNum(localDay(ms));
+    const signups = new Map(), actives = new Map(), secs = new Map(), visits = new Map();
+    const joinTimes = [], visitTimes = [];
+    raw.users.forEach((u) => { const t = Date.parse(u[2]); if (Number.isFinite(t) && known(u[0])) { inc(signups, day(t)); joinTimes.push(t); } });
+    raw.usage.forEach(([uid, d, , , s]) => {
+      if (!known(uid)) return;
+      const k = dayNum(d);
+      (actives.get(k) || actives.set(k, new Set()).get(k)).add(uid);
+      inc(secs, k, s);
+    });
+    raw.sessions.forEach(([uid, started]) => { const t = Date.parse(started); if (Number.isFinite(t) && known(uid)) { inc(visits, day(t)); visitTimes.push(t); } });
+    const sum = (map, a, b, f = (v) => v) => { let n = 0; for (let d = a; d <= b; d++) n += map.has(d) ? f(map.get(d)) : 0; return n; };
+    const within = (times, a, b) => times.filter((t) => t >= a && t < b).length;
+    const H24 = 86400000, WEEK = 7 * H24;
+
+    const all = (raw.posts || []).map((r) => ({
+      network: r[0], id: r[1], kind: r[2] || "post", at: Date.parse(r[3]),
+      url: typeof r[4] === "string" && /^https:\/\/www\.instagram\.com\//.test(r[4]) ? r[4] : null,
+      caption: typeof r[5] === "string" ? r[5] : "", views: num(r[6]), reach: num(r[7]), likes: num(r[8]),
+      comments: num(r[9]), shares: num(r[10]), saves: num(r[11]),
+    })).filter((p) => Number.isFinite(p.at) && p.network === "instagram").sort((a, b) => a.at - b.at);
+    const posts = all.filter((p) => day(p.at) <= today).map((p) => {
+      const d = day(p.at);
+      const complete = d + 6 < today; // the 7th day has to be over, not still running
+      const effect = (a, b) => ({
+        signups: sum(signups, a, b), visits: sum(visits, a, b), secs: sum(secs, a, b),
+        actives: sum(actives, a, b, (set) => set.size) / 7,
+      });
+      return {
+        ...p, day: d, complete,
+        after: complete ? effect(d, d + 6) : null,
+        before: effect(d - 7, d - 1),
+        day1: p.at + H24 <= nowMs ? { signups: within(joinTimes, p.at, p.at + H24), visits: within(visitTimes, p.at, p.at + H24) } : null,
+        day1Before: { signups: within(joinTimes, p.at - WEEK, p.at - WEEK + H24), visits: within(visitTimes, p.at - WEEK, p.at - WEEK + H24) },
+        overlap: all.some((q) => q !== p && Math.abs(q.at - p.at) < WEEK),
+      };
+    });
+    const inPeriod = posts.filter((p) => inRange(p.day));
+    const followers = (raw.social || []).filter((r) => r[0] === "instagram" && num(r[2]) != null).map((r) => ({ day: dayNum(r[1]), followers: r[2] }))
+      .filter((f) => f.day <= today).sort((a, b) => a.day - b.day);
+    const atOrBefore = (d) => [...followers].reverse().find((f) => f.day <= d)?.followers ?? null;
+    const avg = (key) => mean(inPeriod.map((p) => p[key]).filter((v) => v != null));
+    return {
+      posts: posts.slice().reverse(), inPeriod: inPeriod.length,
+      followers, followersNow: atOrBefore(today), followersBefore: atOrBefore(from - 1),
+      avgLikes: avg("likes"), avgComments: avg("comments"), avgViews: avg("views"), avgReach: avg("reach"),
+      synced: raw.social_refreshed || null,
+    };
+  }
+
+  const api = { compute, profile, social, bins, dayNum, dayLabel, localDay, median, WEEKDAYS, ACTIVATION_SECONDS, ACTIVATION_DAYS };
   if (typeof window !== "undefined") window.StatsMetrics = api;
   if (typeof module !== "undefined") module.exports = api;
 })();

@@ -27,6 +27,9 @@
   let cmp = localStorage.getItem("bb-stats-compare") || "prev"; // "none" | "prev" | "year" | "custom"
   let cmpFrom = localStorage.getItem("bb-stats-compare-from") || localDayOf(Date.now() - 395 * DAY_MS);
   let rawVersion = 0;
+  let showPosts = localStorage.getItem("bb-stats-posts") !== "off";
+  let postMarks = new Map(); // day -> Instagram posts that day, for chart markers
+  const clockTime = (ms) => new Date(ms).toLocaleTimeString("en-IE", { hour: "2-digit", minute: "2-digit" });
   function localDayOf(ms) { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
   let subjectColor = () => "var(--other)";
 
@@ -72,6 +75,41 @@
     raw = data;
     demo = false;
     show();
+    if (!igTried) { igTried = true; syncInstagram(false); }
+  }
+
+  // ── Instagram: the instagram-sync function copies new posts in; then the export is read again ──
+  let igTried = false;
+  let igNote = ""; // what the last sync attempt said, for the Instagram chapter
+  async function syncInstagram(force) {
+    if (demo) return;
+    igNote = "Checking Instagram for new posts…";
+    paintIgNote();
+    try {
+      const { data, error } = await client.functions.invoke("instagram-sync", { body: { force } });
+      if (error) {
+        // Not deployed yet (404) or not reachable: the rest of the dashboard carries on.
+        const status = error.context?.status;
+        igNote = status === 404 ? "Instagram isn't connected yet: the instagram-sync function isn't deployed." : `Instagram sync failed${status ? ` (${status})` : ""}.`;
+        return paintIgNote();
+      }
+      igNote = data?.errors?.length ? `Instagram: ${data.errors.join(" · ")}` : "";
+      if (data?.skipped) return paintIgNote();
+      const fresh = await client.rpc("admin_analytics");
+      if (!fresh.error) { raw = fresh.data; rawVersion++; rerender(); } else paintIgNote();
+    } catch (e) {
+      igNote = `Instagram sync failed: ${e.message}`;
+      paintIgNote();
+    }
+  }
+  function paintIgNote() {
+    const el = $("ig-status");
+    if (el) el.innerHTML = igStatusHtml();
+  }
+  function igStatusHtml() {
+    const s = raw?.social_refreshed;
+    const when = s?.at ? `Last synced ${new Date(s.at).toLocaleString("en-IE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : "Never synced";
+    return `${esc(when)}${s?.summary?.account ? ` · @${esc(s.summary.account)}` : ""}${igNote ? ` · <span class="warn">${esc(igNote)}</span>` : ""}`;
   }
 
   $("signin").addEventListener("submit", async (e) => {
@@ -123,6 +161,8 @@
   function render() {
     const { m, m2 } = models();
     const t = m.totals;
+    postMarks = new Map();
+    m.instagram.posts.forEach((p) => (postMarks.get(p.day) || postMarks.set(p.day, []).get(p.day)).push(p));
     chapterNo = 0;
     const A = m.actions;
     const L = m.learn, T = m.testStats, P = m.people, H = m.habits, X = m.tools, C = m.community, S = m.support, PP = m.papers, $$ = m.money;
@@ -347,6 +387,8 @@
           ${card("w12", "Plans", "Active and trialing subscriptions.", plans(m))}
         </div>`)}
 
+      ${chapter("Instagram", instagram(m))}
+
       ${chapter("Feedback and papers", `
         <div class="kpis">
           ${kpi("Feedback sent", num(S.inRange), null, `${num(S.total)} all time · ${num(S.senders)} students`, "feedback")}
@@ -368,7 +410,7 @@
     });
     $("refresh").addEventListener("click", () => {
       if (demo) { $("app").hidden = true; $("gate").hidden = false; return; }
-      load().catch((e) => alert(e.message));
+      load().then(() => syncInstagram(true)).catch((e) => alert(e.message));
     });
     renderLive();
     renderBuilder();
@@ -456,6 +498,8 @@
     actionsEach: { title: "Actions per student", desc: "Average actions per student who used the app that day.", lines: [["perDoer", "Per student"]] },
     screenOpens: { title: "Screens opened", desc: "Screens opened each day.", lines: [["screenOpens", "Opened"]] },
     errors: { title: "Script errors", desc: "Script errors students hit each day. A spike after a release means something broke.", lines: [["errors", "Errors"]] },
+    followers: { title: "Instagram followers", desc: "Followers each day, as recorded at each sync (days with no sync are gaps).", lines: [["followers", "Followers"]], agg: "last" },
+    posts: { title: "Instagram posts", desc: "Posts each day.", lines: [["posts", "Posts"]] },
     users: { title: "Total accounts", desc: "Accounts that existed on each day.", lines: [["users", "Accounts"]] },
     mrr: { title: "Revenue · monthly run rate", desc: "What running plans pay per month, on each day.", lines: [["mrr", "Run rate"]], fmt: eur, minTop: 50 },
     signups: { title: "New sign-ups", desc: "New accounts each day.", lines: [["signups", "Sign-ups"]] },
@@ -607,7 +651,8 @@
     return `<div class="seg" role="group" aria-label="Date range">${RANGES.concat([["custom", "Custom"]]).map(([v, l]) => `<button type="button" data-range="${v}" aria-pressed="${v === range}">${l}</button>`).join("")}</div>
       ${range === "custom" ? `<span class="dates"><input type="date" data-custom="from" value="${custom.from}" aria-label="From"> – <input type="date" data-custom="to" value="${custom.to}" aria-label="To"></span>` : ""}
       <label class="cmp">Compare with <select data-cmp ${range === "0" ? "disabled" : ""}>${CMPS.map(([v, l]) => `<option value="${v}"${v === cmp ? " selected" : ""}>${l}</option>`).join("")}</select></label>
-      ${cmp === "custom" && range !== "0" ? `<input type="date" data-cmp-from value="${cmpFrom}" aria-label="Compared period starts">` : ""}`;
+      ${cmp === "custom" && range !== "0" ? `<input type="date" data-cmp-from value="${cmpFrom}" aria-label="Compared period starts">` : ""}
+      <label class="cmp"><input type="checkbox" data-posts ${showPosts ? "checked" : ""}> Instagram posts on charts</label>`;
   }
   function rerender() {
     render();
@@ -626,6 +671,7 @@
     if (el.dataset.custom && el.value) { custom = { ...custom, [el.dataset.custom]: el.value }; localStorage.setItem("bb-stats-custom", JSON.stringify(custom)); }
     else if (el.matches("[data-cmp]")) { cmp = el.value; localStorage.setItem("bb-stats-compare", cmp); }
     else if (el.matches("[data-cmp-from]") && el.value) { cmpFrom = el.value; localStorage.setItem("bb-stats-compare-from", cmpFrom); }
+    else if (el.matches("[data-posts]")) { showPosts = el.checked; localStorage.setItem("bb-stats-posts", showPosts ? "on" : "off"); }
     else return;
     rerender();
   });
@@ -661,6 +707,46 @@
       const now = aggregate(pts, l.key, how), then = aggregate(pts, `${l.key}__c`, how);
       return `<div><span class="muted">${esc(l.name)} ${AGG_WORD[how]}</span><b>${now == null ? "—" : fmt(now)}</b>${now != null && then != null ? delta(now, then) : ""}<span class="muted">vs ${then == null ? "—" : fmt(then)} ${periodLabel(m2)}</span></div>`;
     }).join("")}</div>`;
+  }
+
+  // ── Instagram ──
+  const change = (a, b, fmt = num) => {
+    if (a == null || b == null) return "—";
+    const d = a - b;
+    return `<span class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${fmt(b)} → ${fmt(a)}</span>`;
+  };
+  function instagram(m) {
+    const I = m.instagram;
+    const status = `<p class="lede" id="ig-status">${igStatusHtml()}</p>`;
+    if (!I.posts.length && !I.followers.length) {
+      return `${status}<div class="card">${empty("No Instagram data yet. Once the instagram-sync function is set up (see supabase/functions/instagram-sync), new posts appear here and on every chart by themselves.")}</div>`;
+    }
+    const rows = I.posts.slice(0, 40).map((p) => {
+      const cap = esc(p.caption.length > 90 ? `${p.caption.slice(0, 90)}…` : p.caption) || "<i>no caption</i>";
+      const a = p.after, b = p.before;
+      return `<tr>
+        <td><b>${date(p.day, { weekday: "short", day: "numeric", month: "short" })}</b><br><small>${clockTime(p.at)} · ${esc(p.kind)}</small></td>
+        <td class="cap">${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${cap}</a>` : cap}${p.overlap ? '<br><small class="warn">another post within a week</small>' : ""}</td>
+        <td class="n">${num(p.likes)}<br><small>${num(p.comments)} comments</small></td>
+        <td class="n">${num(p.views)}<br><small>${p.reach == null ? "" : `${num(p.reach)} reached`}</small></td>
+        <td class="n">${p.day1 ? change(p.day1.signups, p.day1Before.signups) : "<small>under 24h</small>"}<br><small>${p.day1 ? `visits ${change(p.day1.visits, p.day1Before.visits)}` : ""}</small></td>
+        <td class="n">${a ? change(a.signups, b.signups) : "<small>week not over</small>"}</td>
+        <td class="n">${a ? change(a.actives, b.actives, (v) => v.toFixed(1)) : ""}</td>
+        <td class="n">${a ? change(a.secs, b.secs, dur) : ""}</td>
+        <td class="n">${a ? change(a.visits, b.visits) : ""}</td>
+      </tr>`;
+    }).join("");
+    return `${status}
+      <div class="kpis" style="margin-bottom:16px">
+        ${kpi("Followers", num(I.followersNow), null, I.followersBefore == null ? "recorded at each sync" : `${I.followersNow - I.followersBefore >= 0 ? "+" : ""}${num(I.followersNow - I.followersBefore)} this period`, "followers")}
+        ${kpi("Posts", num(I.inPeriod), null, `${num(I.posts.length)} all time`, "posts")}
+        ${kpi("Likes per post", I.avgLikes == null ? "—" : num(I.avgLikes), null, I.avgComments == null ? "this period" : `${num(I.avgComments)} comments`)}
+        ${kpi("Views per post", I.avgViews == null ? "—" : num(I.avgViews), null, I.avgReach == null ? "needs the insights permission" : `${num(I.avgReach)} reached`)}
+      </div>
+      <div class="card w12"><h3>Each post, and what happened around it</h3>
+        <p class="desc">First 24 hours: sign-ups and visits after the post, against the same 24 hours a week earlier. Week: the 7 days from the post against the 7 days before. Other things happen too, so read these as what came around a post, not what it caused.</p>
+        <div class="scroll"><table class="posts"><thead><tr><th>Posted</th><th>Post</th><th class="n">Likes</th><th class="n">Views</th><th class="n">First 24h sign-ups</th><th class="n">Week sign-ups</th><th class="n">Daily actives</th><th class="n">Study time</th><th class="n">Visits</th></tr></thead><tbody>${rows}</tbody></table></div>
+      </div>`;
   }
 
   // ── One student's profile ──
@@ -722,7 +808,7 @@
       </div>
       <div class="grid" style="margin-top:16px">
         <div class="card w12"><h3>Study time each day</h3><p class="desc">Minutes of active study, ${p.daily.length < 90 ? "since they joined" : "last 90 days"}.</p>
-          ${lineChart(p.daily, [{ key: "mins", name: "Minutes", color: "var(--s1)" }], { w: width - 42, h: 200, fmt: (v) => `${Math.round(v)}m`, minTop: 10, tip: (q) => `${Math.round(q.mins)} min` })}</div>
+          ${lineChart(p.daily, [{ key: "mins", name: "Minutes", color: "var(--s1)" }], { w: width - 42, h: 200, fmt: (v) => `${Math.round(v)}m`, minTop: 10, tip: (q) => `${Math.round(q.mins)} min`, marks: false })}</div>
         ${card("w6", "Subjects", "Study time, and how much of each course they've learned.", hbars(p.subjects.map((r) => ({ label: title(r.key), value: r.secs, text: dur(r.secs), note: [r.course != null && `${pct(r.course)} learned`, r.tests && `${r.tests} tests${r.avg != null ? ` avg ${Math.round(r.avg)}%` : ""}`].filter(Boolean).join(" · "), color: subjectColor(r.key) }))))}
         ${card("w6", "Screens", "Where their time goes.", hbars(p.screens.map((r) => ({ label: screenName(r.key), value: r.secs, text: dur(r.secs), color: "var(--s3)" }))))}
         ${card("w6", "Time of day", "When their visits start.", columns(p.hours.map((v, h) => ({ label: h % 3 ? "" : `${h}`, full: `${h}:00`, value: v })), "visits"))}
@@ -789,7 +875,7 @@
   }
 
   // series: [{ key, name, color }]; one series gets no legend (the card title names it).
-  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip, w, h = 240, week = false, bare = false }) {
+  function lineChart(pts, series, { cols = 8, fmt = num, minTop = 4, tip, w, h = 240, week = false, bare = false, marks }) {
     if (!pts.length) return bare ? '<div class="mini-empty">No data yet</div>' : empty();
     if (bare) return sparkline(pts, series, w, h, minTop);
     const vw = $("app").clientWidth || 1200;
@@ -811,13 +897,17 @@
     const every = Math.ceil(pts.length / (vw < 600 ? 4 : 8));
     const xl = pts.map((p, i) => ((i % every === 0 && pts.length - 1 - i >= every / 2) || i === pts.length - 1 ? `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${date(p.day)}</text>` : "")).join("");
     const bw = (W - L - R) / Math.max(1, pts.length - 1);
-    const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${week ? "Week of " : ""}${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
+    // Instagram posts: a line on each day something was posted, and the post in that day's tooltip.
+    const marked = (p) => (showPosts && !week && marks !== false ? postMarks.get(p.day) : null);
+    const markLines = pts.map((p, i) => (marked(p) ? `<line class="post-mark" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><circle class="post-dot" cx="${x(i)}" cy="${T + 3}" r="3.5"/>` : "")).join("");
+    const postTip = (p) => (marked(p) ? `\n\nInstagram: ${marked(p).map((q) => `${clockTime(q.at)} ${q.kind}${q.caption ? ` “${q.caption.slice(0, 50)}${q.caption.length > 50 ? "…" : ""}”` : ""}`).join("\n")}` : "");
+    const hits = pts.map((p, i) => `<g class="g" data-tip="${esc(`${week ? "Week of " : ""}${date(p.day, { weekday: "short", day: "numeric", month: "short" })}\n${tip(p)}${postTip(p)}`)}"><line class="cross" x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - B}"/><rect class="hit" x="${x(i) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("");
     const last = pts.length - 1;
     const first = series[0];
     const legend = series.length > 1 ? `<div class="legend">${series.map((s) => `<span><i class="ln${s.dash ? " dash" : ""}" style="${s.dash ? `border-color:${s.color}` : `background:${s.color}`}"></i>${s.name}</span>`).join("")}</div>` : "";
     return `${legend}
       <svg class="line" viewBox="0 0 ${W} ${H}">
-        ${grid}${xl}
+        ${grid}${xl}${markLines}
         ${gapless(first.key) ? `<path d="${path(first.key)}L${x(last)},${y(0)}L${x(0)},${y(0)}Z" fill="${first.color}" opacity=".1"/>` : ""}
         ${series.map((s) => `<path d="${path(s.key)}" fill="none" stroke="${s.color}" stroke-width="${s.dash ? 1.6 : 2}"${s.dash ? ' stroke-dasharray="5 4" opacity=".75"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`).join("")}
         ${series.filter((s) => !s.dash && pts[last][s.key] != null).map((s) => `<circle cx="${x(last)}" cy="${y(pts[last][s.key])}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join("")}${hits}
@@ -848,6 +938,7 @@
     ["Community", ["treehouse", "treeScore", "points", "publicRate", "dressed", "friendships", "requests"]],
     ["Money", ["mrr", "paying", "arpu", "pastDue", "cancelled"]],
     ["Feedback and papers", ["feedback", "feedbackOpen", "inked"]],
+    ["Instagram", ["followers", "posts"]],
   ];
   function mini(key) {
     const z = ZOOM[key];
@@ -1206,6 +1297,18 @@
     }
     return {
       users, sessions, plans, study, tests, treehouse, players, friends, feedback, ink, snapshots,
+      ...(() => {
+        const CAPS = ["3 things examiners want in a Biology definition", "Crunch Mode: cut your course to what matters", "How I'd revise osmosis the night before", "Maths paper 1: the question that's always there", "POV: you finally get the Krebs cycle", "Leaving Cert in 6 months. Start here", "The Treehouse daily game is live", "Mock season survival kit"];
+        const posts = [];
+        for (let d = 85, k = 0; d > 0; d -= 3 + Math.floor(rnd() * 6), k++) {
+          const t = new Date(now - d * DAYMS);
+          t.setHours(17 + Math.floor(rnd() * 4), Math.floor(rnd() * 60));
+          const views = Math.round(800 + rnd() * 9000);
+          posts.push(["instagram", String(17890000 + k), rnd() < 0.7 ? "reel" : "carousel", t.toISOString(), `https://www.instagram.com/reel/demo${k}/`, CAPS[k % CAPS.length], views, Math.round(views * 0.7), Math.round(views * 0.05), Math.round(rnd() * 20), Math.round(rnd() * 30), Math.round(rnd() * 60)]);
+        }
+        const social = Array.from({ length: 60 }, (_, i) => ["instagram", M.localDay(now - (59 - i) * DAYMS), Math.round(380 + i * 4 + rnd() * 6)]).filter(() => rnd() < 0.8);
+        return { posts, social, social_refreshed: { at: new Date(now - 120000).toISOString(), trigger: "open", summary: { account: "barebones.ie", posts: posts.length } } };
+      })(),
       usage: [...usage].map(([k, v]) => [...k.split("|"), v]),
       events: [...events].map(([k, v]) => [...k.split("|"), v]),
     };

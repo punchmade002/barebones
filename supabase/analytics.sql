@@ -132,6 +132,45 @@ begin
 end;
 $$;
 
+-- Instagram: the account's own posts and follower count, copied by the instagram-sync edge function
+-- (supabase/functions/instagram-sync) when the dashboard opens or Refresh is pressed. Only that
+-- function writes here, with the service role; the dashboard reads them through admin_analytics().
+create table if not exists public.social_posts (
+  network text not null default 'instagram' check (network in ('instagram', 'tiktok')),
+  post_id text not null,
+  kind text,
+  published_at timestamptz,
+  url text,
+  caption text,
+  views integer, reach integer, likes integer, comments integer, shares integer, saves integer,
+  updated_at timestamptz not null default now(),
+  primary key (network, post_id)
+);
+create table if not exists public.social_daily (
+  network text not null check (network in ('instagram', 'tiktok')),
+  day date not null,
+  followers integer not null check (followers >= 0),
+  primary key (network, day)
+);
+create table if not exists public.social_refreshes (
+  at timestamptz primary key default now(),
+  trigger text not null,
+  summary jsonb not null default '{}'::jsonb
+);
+-- The Instagram token, renewed by the function before its 60 days run out. Never readable from a browser.
+create table if not exists public.social_tokens (
+  network text primary key,
+  token text not null,
+  seed_hash text,
+  expires_at timestamptz,
+  refreshed_at timestamptz not null default now()
+);
+alter table public.social_posts enable row level security;
+alter table public.social_daily enable row level security;
+alter table public.social_refreshes enable row level security;
+alter table public.social_tokens enable row level security;
+revoke all on public.social_posts, public.social_daily, public.social_refreshes, public.social_tokens from anon, authenticated;
+
 -- sessions: [{"id":"<uuid>","start":<ms>,"last":<ms>,"seconds":312,"device":"mobile","screens":["learn","test"]}, ...]
 create or replace function public.record_sessions(sessions jsonb)
 returns void
@@ -305,6 +344,9 @@ $$;
 --   feedback:  [user_id, status, created_at, addressed_at, reply_seen_at, message_length]
 --   ink:       [user_id, paper_file, updated_at]
 --   events:    [user_id, day, event, subject, count] (last 400 days)
+--   posts:     [network, post_id, kind, published_at, url, caption (280 chars), views, reach, likes, comments, shares, saves]
+--   social:    [network, day, followers]
+--   social_refreshed: the latest Instagram sync {at, trigger, summary}
 --   snapshots: [day, {totals}]
 -- Tables from other run-once files (treehouse, leaderboard, paper ink) come back empty if not created yet.
 -- shortcut: returns raw rows and the dashboard aggregates them; fine to ~200k
@@ -379,6 +421,14 @@ begin
   -- Actions from the last 400 days: [user, day, event, subject, count]
   result := result || jsonb_build_object('events', coalesce((select jsonb_agg(jsonb_build_array(user_id, day, event, subject, count))
     from public.usage_events where day > current_date - 400), '[]'));
+
+  if to_regclass('public.social_posts') is not null then
+    result := result || jsonb_build_object(
+      'posts', coalesce((select jsonb_agg(jsonb_build_array(p.network, p.post_id, p.kind, p.published_at, p.url, left(p.caption, 280), p.views, p.reach, p.likes, p.comments, p.shares, p.saves) order by p.published_at)
+        from public.social_posts p where p.published_at is not null), '[]'),
+      'social', coalesce((select jsonb_agg(jsonb_build_array(d.network, d.day, d.followers) order by d.day) from public.social_daily d), '[]'),
+      'social_refreshed', (select jsonb_build_object('at', r.at, 'trigger', r.trigger, 'summary', r.summary) from public.social_refreshes r order by r.at desc limit 1));
+  end if;
 
   if to_regclass('public.analytics_daily') is not null then
     result := result || jsonb_build_object('snapshots', coalesce((select jsonb_agg(jsonb_build_array(day, data) order by day) from public.analytics_daily), '[]'));

@@ -209,3 +209,27 @@ test("a past period ignores what students did after it", () => {
   assert.ok(m.slipping.every((u) => u.quiet >= 0));
   assert.equal(m.top.length, 0); // nobody studied in the 7 days to 5 days ago
 });
+
+test("Instagram posts: markers, followers, and the week around each post", () => {
+  const at = (n, hour) => iso(n, hour);
+  const posts = [
+    ["instagram", "p1", "reel", at(13, 18), "https://www.instagram.com/reel/a/", "Exam tips", 900, 700, 40, 3, 2, 5],
+    ["instagram", "p2", "image", at(2, 9), "javascript:alert(1)", "<b>hi</b>", null, null, 10, 0, null, null],
+    ["tiktok", "t1", "video", at(5, 9), null, "", 1, 1, 1, 1, 1, 1], // other networks are left out
+  ];
+  const social = [["instagram", ago(20), 400], ["instagram", ago(1), 450]];
+  const m = compute({ ...raw, posts, social }, 30, NOW);
+  const ig = m.instagram;
+  assert.equal(ig.posts.length, 2);
+  assert.equal(ig.posts[0].id, "p2"); // newest first
+  assert.equal(ig.posts[0].url, null); // only instagram.com links
+  assert.equal(ig.posts[0].complete, false); // its week isn't over
+  const p1 = ig.posts[1];
+  // Week from day 13 ago: ann studied on day 12 (300s); the week before has day 20 (900 + 120s).
+  assert.deepEqual([p1.after.secs, p1.after.actives, p1.before.secs], [300, 1 / 7, 1020]);
+  assert.equal(p1.overlap, false);
+  assert.deepEqual([ig.followersNow, ig.followersBefore], [450, null]);
+  assert.equal(m.history.find((g) => g.day === m.today - 13).posts, 1);
+  assert.equal(m.history.find((g) => g.day === m.today - 1).followers, 450);
+  assert.equal(compute(raw, 30, NOW).instagram.posts.length, 0); // older exports still work
+});
