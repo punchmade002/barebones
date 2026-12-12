@@ -173,7 +173,10 @@ function renderPapersArchive(failed = false) {
   body.querySelector(".papers-search").addEventListener("input", (event) => {
     papersState.query = event.target.value;
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => renderPaperSearch(shown), 250);
+    searchTimer = setTimeout(() => {
+      renderPaperSearch(shown);
+      if (papersState.query.trim()) window.BarebonesUsage?.track("paper-search");
+    }, 250);
   });
   renderPaperSearch(shown);
 
@@ -606,6 +609,7 @@ function loadPdfJs() {
 }
 
 async function openPaperViewer(paper, startPage = 1) {
+  window.BarebonesUsage?.track(`paper-open-${paper.kind === "scheme" ? "scheme" : "paper"}`);
   const loadId = ++viewer.loadId;
   viewer.paper = paper;
   viewer.page = 1;

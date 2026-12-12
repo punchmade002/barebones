@@ -484,6 +484,14 @@
     }
   }
 
+  // Action counts: [{ day, event, subject, count }]. Before analytics.sql is rerun the function
+  // is missing; the counts then wait in the browser and go once it exists.
+  async function recordEvents(entries) {
+    const authClient = requireClient();
+    const { error } = await authClient.rpc("record_events", { entries });
+    if (error) throw error;
+  }
+
   // The signed-in student's own rows from sinceDay ("YYYY-MM-DD") on: [{ day, subject, seconds }].
   // Filtered by user id because admins can read everyone's rows; paged past the API's row cap.
   async function myUsage(sinceDay) {
@@ -553,6 +561,7 @@
     submitTreehouseScore,
     treehouseLeaderboard,
     recordUsage,
+    recordEvents,
     myUsage,
     adminUsageStats,
     submitFeedback,

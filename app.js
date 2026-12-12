@@ -861,6 +861,7 @@ function startUsageTracking() {
   usageTracker = window.BarebonesUsage.startUsageTracker({
     getContext: currentUsageContext,
     send: (entries, sessions) => accountAuth.recordUsage(entries, sessions),
+    sendEvents: (entries) => accountAuth.recordEvents(entries),
   });
 }
 
@@ -3411,6 +3412,7 @@ function startTest(retestItems) {
 
   // The clock is the chosen length, unless the scope cannot fill it.
   const budgetSeconds = Math.max(60, Math.min(settings.minutes * 60, Math.ceil(test.plannedSeconds / 60) * 60));
+  window.BarebonesUsage?.track(retestItems ? "retest-start" : "test-start", scope.subject.id);
   activeTest = {
     id: `t${Date.now().toString(36)}`,
     subjectId: scope.subject.id,
@@ -3748,6 +3750,7 @@ function finishTest(timeUp = false) {
   stopTestClock();
   activeTest.phase = "review";
   activeTest.timeUp = timeUp;
+  window.BarebonesUsage?.track(timeUp ? "test-time-up" : "test-finish", activeTest.subjectId);
   activeTest.finishedAt = Date.now();
   renderTestScreen();
   els.testScreen.scrollTop = 0;

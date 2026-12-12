@@ -3,7 +3,12 @@
    it under the subject + screen the student is on. Totals wait in
    localStorage, keyed by account, and are sent about once a minute through
    the record_usage() RPC (supabase/usage.sql). If a send fails or the tab
-   closes first, the time is sent next visit. */
+   closes first, the time is sent next visit.
+
+   It also counts actions (count("card-flip")): how many times a day each
+   student did each thing, per subject. Opening a screen is counted on its own
+   as "screen-<name>". Counts only, never content; they wait in localStorage
+   too and go to record_events() on the same flush, retried separately. */
 (function () {
   const TICK_MS = 5000;
   const FLUSH_MS = 60000;
@@ -12,6 +17,9 @@
   const MAX_TICK_MS = TICK_MS * 3;
   const STORAGE_PREFIX = "bb-usage-pending-v1:";
   const SESSION_PREFIX = "bb-usage-sessions-v1:";
+  const EVENTS_PREFIX = "bb-usage-events-v1:";
+  // Different kinds of action waiting to be sent; past this, new kinds wait for the next flush.
+  const MAX_EVENT_KEYS = 400;
   // A new visit starts after this long without active time.
   const SESSION_GAP_MS = 30 * 60 * 1000;
   const SLUG = /^[a-z0-9-]{1,40}$/;
@@ -26,6 +34,7 @@
     const {
       getContext, // () => { userId, subject, screen } | null (null = don't count)
       send, // async (entries, sessions) => void
+      sendEvents = null, // async (entries) => void, entries [{ day, event, subject, count }]
       getDevice = () => "desktop",
       newId = () => crypto.randomUUID(),
       storage = safeStorage(),
@@ -37,6 +46,7 @@
     let lastInput = now();
     let lastFlush = now();
     let flushing = null;
+    let lastView = "";
 
     function readPending(userId, prefix = STORAGE_PREFIX) {
       try {
@@ -83,6 +93,18 @@
       lastInput = now();
     }
 
+    // One more of `event` today, under `subject` (defaults to the subject the student is in).
+    function count(event, subject) {
+      const context = getContext();
+      const where = subject || context?.subject;
+      if (!context?.userId || !SLUG.test(event || "") || !SLUG.test(where || "")) return;
+      const pending = readPending(context.userId, EVENTS_PREFIX);
+      const key = `${localDay(now())}|${event}|${where}`;
+      if (!(key in pending) && Object.keys(pending).length >= MAX_EVENT_KEYS) return;
+      pending[key] = (Number(pending[key]) || 0) + 1;
+      writePending(context.userId, pending, EVENTS_PREFIX);
+    }
+
     function tick() {
       const t = now();
       const elapsed = t - lastTick;
@@ -91,6 +113,13 @@
       if (!isVisible() || t - lastInput > IDLE_MS) return;
       const context = getContext();
       if (!context?.userId || !SLUG.test(context.subject || "") || !SLUG.test(context.screen || "")) return;
+
+      // Each time the student lands on a different screen or subject, that's one screen opened.
+      const view = `${context.userId}|${context.subject}|${context.screen}`;
+      if (view !== lastView) {
+        lastView = view;
+        count(`screen-${context.screen}`, context.subject);
+      }
 
       const pending = readPending(context.userId);
       const key = `${localDay(t)}|${context.subject}|${context.screen}`;
@@ -118,9 +147,30 @@
         .slice(-50)
         .map(([id, s]) => ({ id, ...s, seconds: Math.floor(s.seconds) }))
         .filter((s) => s.seconds >= 1);
-      if (!entries.length && !sessions.length) return;
+      const events = sendEvents ? Object.entries(readPending(userId, EVENTS_PREFIX)).slice(0, 200).map(([key, value]) => {
+        const [day, event, subject] = key.split("|");
+        return { day, event, subject, count: Math.floor(Number(value) || 0) };
+      }).filter((e) => e.count >= 1) : [];
+      if (!entries.length && !sessions.length && !events.length) return;
 
       flushing = (async () => {
+        // Actions go on their own: a failure here must not resend time (record_usage adds up).
+        if (events.length) {
+          try {
+            await sendEvents(events);
+            const latest = readPending(userId, EVENTS_PREFIX);
+            events.forEach(({ day, event, subject, count: n }) => {
+              const key = `${day}|${event}|${subject}`;
+              const left = (Number(latest[key]) || 0) - n;
+              if (left >= 1) latest[key] = left;
+              else delete latest[key];
+            });
+            writePending(userId, latest, EVENTS_PREFIX);
+          } catch (error) {
+            // Left pending; the next flush retries.
+          }
+        }
+        if (!entries.length && !sessions.length) { flushing = null; return; }
         try {
           await send(entries.slice(0, 200), sessions);
           // Visits that have ended are now stored in full; drop them here.
@@ -148,7 +198,7 @@
       return flushing;
     }
 
-    return { tick, flush, markInput, readPending, readSessions };
+    return { tick, flush, markInput, count, readPending, readSessions, readEvents: (userId) => readPending(userId, EVENTS_PREFIX) };
   }
 
   function safeStorage() {
@@ -170,8 +220,34 @@
     return Math.min(screen.width, screen.height) < 600 ? "mobile" : "tablet";
   }
 
+  const kebab = (s) => String(s || "").replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+  // The name a tap is counted under: "tap-" + the element's id, or its first data-* attribute
+  // (with the value when it's a short word or number, so ids of cards and topics don't pile up).
+  // Never the element's text. null when there's nothing to name it by.
+  function tapName(target) {
+    const el = target?.closest?.('button, a, summary, select, [role="button"], [role="tab"], input[type="checkbox"], input[type="radio"]');
+    if (!el) return null;
+    let name = kebab(el.id);
+    if (!name && el.dataset) {
+      const [key, value] = Object.entries(el.dataset)[0] || [];
+      if (key) {
+        const v = kebab(value);
+        name = /^[a-z-]{1,20}$/.test(v) || /^\d{1,3}$/.test(v) ? `${kebab(key)}-${v}` : kebab(key);
+      }
+    }
+    name = name && `tap-${name}`;
+    return name && SLUG.test(name) ? name : null;
+  }
+
   function startUsageTracker(options) {
     const tracker = createUsageTracker({ getDevice: deviceType, ...options });
+    // Every named tap and form sent, and every script error, counted per day; no listener reads content.
+    document.addEventListener("click", (event) => { const name = tapName(event.target); if (name) tracker.count(name); }, { capture: true, passive: true });
+    document.addEventListener("submit", (event) => { const id = kebab(event.target?.id); if (id && SLUG.test(`form-${id}`)) tracker.count(`form-${id}`); }, true);
+    window.addEventListener("error", () => tracker.count("js-error", "general"));
+    window.addEventListener("unhandledrejection", () => tracker.count("js-error", "general"));
+    api.track = tracker.count;
     ["pointerdown", "keydown", "wheel", "touchstart", "scroll"].forEach((type) => {
       window.addEventListener(type, tracker.markInput, { passive: true, capture: true });
     });
@@ -184,7 +260,7 @@
     return tracker;
   }
 
-  const api = { createUsageTracker, startUsageTracker, localDay, TICK_MS, FLUSH_MS, IDLE_MS, SESSION_GAP_MS };
+  const api = { createUsageTracker, startUsageTracker, tapName, localDay, track: () => {}, TICK_MS, FLUSH_MS, IDLE_MS, SESSION_GAP_MS };
   if (typeof window !== "undefined") window.BarebonesUsage = api;
   if (typeof module !== "undefined") module.exports = api;
 })();

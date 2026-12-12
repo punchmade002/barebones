@@ -12,10 +12,11 @@ function memoryStorage() {
   };
 }
 
-function harness({ context, visible = true, sendImpl } = {}) {
+function harness({ context, visible = true, sendImpl, eventsImpl } = {}) {
   let clock = new Date(2026, 10, 9, 10, 0, 0).getTime();
   const sent = [];
   const sentSessions = [];
+  const sentEvents = [];
   const state = {
     context: context || { userId: "u1", subject: "biology", screen: "learn" },
     visible,
@@ -24,6 +25,7 @@ function harness({ context, visible = true, sendImpl } = {}) {
   const tracker = createUsageTracker({
     getContext: () => state.context,
     send: sendImpl || (async (entries, sessions) => { sent.push(entries); sentSessions.push(sessions); }),
+    sendEvents: eventsImpl || (async (entries) => { sentEvents.push(entries); }),
     storage,
     now: () => clock,
     isVisible: () => state.visible,
@@ -33,6 +35,7 @@ function harness({ context, visible = true, sendImpl } = {}) {
     state,
     sent,
     sentSessions,
+    sentEvents,
     storage,
     advance(ms) { clock += ms; },
     step(n = 1) {
@@ -145,4 +148,64 @@ test("groups active time into visits split by a 30 minute gap, and drops sent vi
   assert.equal(h.sentSessions.at(-1).length, 2);
   // The first visit has ended and was sent; only the open one is kept.
   assert.equal(Object.keys(h.tracker.readSessions("u1")).length, 1);
+});
+
+test("counts each screen opened and each action, per day and subject", async () => {
+  const h = harness();
+  const day = localDay(new Date(2026, 10, 9).getTime());
+  h.step(3); // staying on one screen is one open, not three
+  h.tracker.count("card-flip");
+  h.tracker.count("card-flip");
+  h.tracker.count("search", "general");
+  h.state.context = { userId: "u1", subject: "maths", screen: "exam" };
+  h.step(1);
+  h.state.context = { userId: "u1", subject: "biology", screen: "learn" };
+  h.step(1); // back again: a second open
+  assert.deepEqual(h.tracker.readEvents("u1"), {
+    [`${day}|screen-learn|biology`]: 2,
+    [`${day}|card-flip|biology`]: 2,
+    [`${day}|search|general`]: 1,
+    [`${day}|screen-exam|maths`]: 1,
+  });
+  await h.tracker.flush();
+  assert.deepEqual(h.sentEvents[0].find((e) => e.event === "card-flip"), { day, event: "card-flip", subject: "biology", count: 2 });
+  assert.deepEqual(h.tracker.readEvents("u1"), {});
+});
+
+test("ignores unsafe action names and signed-out students", () => {
+  const h = harness();
+  h.tracker.count("Card Flip");
+  h.tracker.count("x".repeat(41));
+  h.tracker.count("ok", "bad subject");
+  h.state.context = null;
+  h.tracker.count("card-flip");
+  assert.deepEqual(h.tracker.readEvents("u1"), {});
+});
+
+test("a failed action send keeps the actions but never resends the time", async () => {
+  let fail = true;
+  const h = harness({ eventsImpl: async () => { if (fail) throw new Error("no function yet"); } });
+  h.step(6);
+  h.tracker.count("card-flip");
+  await h.tracker.flush();
+  assert.equal(h.sent.length, 1); // time went through
+  assert.equal(h.pendingSeconds(), 0);
+  assert.equal(Object.values(h.tracker.readEvents("u1")).reduce((a, b) => a + b, 0), 2); // screen-learn + card-flip wait
+  fail = false;
+  await h.tracker.flush();
+  assert.deepEqual(h.sent.at(-1), []); // the open visit is re-sent as always, but no time twice
+  assert.deepEqual(h.tracker.readEvents("u1"), {});
+});
+
+test("taps are named by id or first data attribute, never by text", () => {
+  const { tapName } = require("../usage-tracker.js");
+  const el = (attrs) => ({ closest: () => ({ id: "", dataset: {}, ...attrs }) });
+  assert.equal(tapName(el({ id: "flipCard" })), "tap-flip-card");
+  assert.equal(tapName(el({ dataset: { tab: "test" } })), "tap-tab-test");
+  assert.equal(tapName(el({ dataset: { minutes: "45" } })), "tap-minutes-45");
+  assert.equal(tapName(el({ dataset: { outcome: "c1-s1-lo12" } })), "tap-outcome"); // ids of things are dropped
+  assert.equal(tapName(el({ dataset: { lbBoard: "friends" } })), "tap-lb-board-friends");
+  assert.equal(tapName(el({ textContent: "Biology" })), null);
+  assert.equal(tapName(el({ id: "x".repeat(60) })), null);
+  assert.equal(tapName({ closest: () => null }), null);
 });
