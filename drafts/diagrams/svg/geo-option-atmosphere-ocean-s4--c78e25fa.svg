@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 600" role="img" aria-label="Tri-cellular model of the general circulation: Hadley, Ferrel and polar cells in each hemisphere, with the pressure belts at 0, 30, 60 and 90 degrees and the surface winds.">
+<line class="ln" x1="330" y1="40" x2="330" y2="580"/>
+<text class="sm mu" x="330" y="22" text-anchor="middle">Earth's surface (latitude)</text>
+<rect class="f1" x="342" y="56.0" width="100" height="74.7" rx="14"/>
+<rect class="a1" x="342" y="56.0" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s1" points="342,101 337,89 347,89"/><polygon class="s1" points="442,85 437,97 447,97"/>
+<line class="lead" x1="447" y1="93.3" x2="468" y2="93.3"/><text x="476" y="98.3">Polar cell</text>
+<rect class="f3" x="342" y="142.7" width="100" height="74.7" rx="14"/>
+<rect class="a3" x="342" y="142.7" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s3" points="342,172 337,184 347,184"/><polygon class="s3" points="442,188 437,176 447,176"/>
+<line class="lead" x1="447" y1="180.0" x2="468" y2="180.0"/><text x="476" y="185.0">Ferrel cell</text>
+<rect class="f2" x="342" y="229.3" width="100" height="74.7" rx="14"/>
+<rect class="a2" x="342" y="229.3" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s2" points="342,275 337,263 347,263"/><polygon class="s2" points="442,259 437,271 447,271"/>
+<line class="lead" x1="447" y1="266.7" x2="468" y2="266.7"/><text x="476" y="271.7">Hadley cell</text>
+<rect class="f2" x="342" y="316.0" width="100" height="74.7" rx="14"/>
+<rect class="a2" x="342" y="316.0" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s2" points="342,345 337,357 347,357"/><polygon class="s2" points="442,361 437,349 447,349"/>
+<line class="lead" x1="447" y1="353.3" x2="468" y2="353.3"/><text x="476" y="358.3">Hadley cell</text>
+<rect class="f3" x="342" y="402.7" width="100" height="74.7" rx="14"/>
+<rect class="a3" x="342" y="402.7" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s3" points="342,448 337,436 347,436"/><polygon class="s3" points="442,432 437,444 447,444"/>
+<line class="lead" x1="447" y1="440.0" x2="468" y2="440.0"/><text x="476" y="445.0">Ferrel cell</text>
+<rect class="f1" x="342" y="489.3" width="100" height="74.7" rx="14"/>
+<rect class="a1" x="342" y="489.3" width="100" height="74.7" rx="14" fill="none"/>
+<polygon class="s1" points="342,519 337,531 347,531"/><polygon class="s1" points="442,535 437,523 447,523"/>
+<line class="lead" x1="447" y1="526.7" x2="468" y2="526.7"/><text x="476" y="531.7">Polar cell</text>
+<line class="lead" x1="338" y1="93.3" x2="322" y2="93.3"/><text class="sm" x="316" y="97.3" text-anchor="end">Polar easterlies</text>
+<line class="lead" x1="338" y1="180.0" x2="322" y2="180.0"/><text class="sm" x="316" y="184.0" text-anchor="end">Westerlies</text>
+<line class="lead" x1="338" y1="266.7" x2="322" y2="266.7"/><text class="sm" x="316" y="270.7" text-anchor="end">NE trade winds</text>
+<line class="lead" x1="338" y1="353.3" x2="322" y2="353.3"/><text class="sm" x="316" y="357.3" text-anchor="end">SE trade winds</text>
+<line class="lead" x1="338" y1="440.0" x2="322" y2="440.0"/><text class="sm" x="316" y="444.0" text-anchor="end">Westerlies</text>
+<line class="lead" x1="338" y1="526.7" x2="322" y2="526.7"/><text class="sm" x="316" y="530.7" text-anchor="end">Polar easterlies</text>
+<text class="b" x="316" y="55.0" text-anchor="end">Polar high (90°N)</text><line class="lead" x1="322" y1="50.0" x2="330" y2="50.0"/><circle class="solid" cx="330" cy="50.0" r="3"/>
+<text class="b" x="316" y="141.7" text-anchor="end">Subpolar low (60°N)</text><line class="lead" x1="322" y1="136.7" x2="330" y2="136.7"/><circle class="solid" cx="330" cy="136.7" r="3"/>
+<text class="b" x="316" y="228.3" text-anchor="end">Subtropical high (30°N)</text><line class="lead" x1="322" y1="223.3" x2="330" y2="223.3"/><circle class="solid" cx="330" cy="223.3" r="3"/>
+<text class="b" x="316" y="315.0" text-anchor="end">Equatorial low (ITCZ)</text><line class="lead" x1="322" y1="310.0" x2="330" y2="310.0"/><circle class="solid" cx="330" cy="310.0" r="3"/>
+<text class="b" x="316" y="401.7" text-anchor="end">Subtropical high (30°S)</text><line class="lead" x1="322" y1="396.7" x2="330" y2="396.7"/><circle class="solid" cx="330" cy="396.7" r="3"/>
+<text class="b" x="316" y="488.3" text-anchor="end">Subpolar low (60°S)</text><line class="lead" x1="322" y1="483.3" x2="330" y2="483.3"/><circle class="solid" cx="330" cy="483.3" r="3"/>
+<text class="b" x="316" y="575.0" text-anchor="end">Polar high (90°S)</text><line class="lead" x1="322" y1="570.0" x2="330" y2="570.0"/><circle class="solid" cx="330" cy="570.0" r="3"/>
+</svg>

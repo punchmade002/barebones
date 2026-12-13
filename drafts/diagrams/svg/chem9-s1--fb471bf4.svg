@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="A smoke cell lit from the side and viewed through a microscope, with a magnified circle showing the zig-zag path of one smoke particle.">
+<rect class="fl" x="148" y="48" width="24" height="30" rx="3"/>
+<rect class="fl" x="142" y="78" width="36" height="120" rx="3"/>
+<path class="fl" d="M150 198 L170 198 L166 232 L154 232 Z"/>
+<rect class="fl" x="70" y="250" width="180" height="80" rx="4"/>
+<rect class="f2" x="71" y="280" width="178" height="22"/>
+<g class="solid"><circle cx="95" cy="265" r="2.5"/><circle cx="130" cy="312" r="2.5"/><circle cx="160" cy="268" r="2.5"/><circle cx="188" cy="290" r="2.5"/><circle cx="215" cy="263" r="2.5"/><circle cx="105" cy="291" r="2.5"/><circle cx="232" cy="305" r="2.5"/><circle cx="170" cy="318" r="2.5"/><circle cx="148" cy="294" r="2.5"/><circle cx="205" cy="295" r="2.5"/></g>
+<rect class="fl" x="8" y="274" width="30" height="34" rx="3"/>
+<path class="a2" d="M40 291 L66 291"/><polygon class="s2" points="70,291 60,286 60,296"/>
+<path class="dash" d="M252 283 L385 125"/><path class="dash" d="M252 297 L385 255"/>
+<circle class="fl" cx="520" cy="190" r="150"/>
+<polyline class="a1" fill="none" points="440,235 470,208 458,172 500,150 520,188 565,170 555,222 600,238 585,272"/>
+<circle class="solid" cx="585" cy="272" r="6"/>
+<text class="b" x="195" y="132">Microscope</text>
+<line class="lead" x1="190" y1="128" x2="179" y2="128"/>
+<text class="b" x="23" y="345" text-anchor="middle">Lamp</text>
+<line class="lead" x1="23" y1="334" x2="23" y2="309"/>
+<text class="b" x="160" y="368" text-anchor="middle">Smoke cell</text>
+<line class="lead" x1="160" y1="355" x2="160" y2="331"/>
+<text class="b" x="520" y="372" text-anchor="middle">Zig-zag path of one smoke particle</text>
+<line class="lead" x1="540" y1="358" x2="558" y2="226"/>
+</svg>

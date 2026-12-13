@@ -1,0 +1,16 @@
+<svg viewBox="0 0 720 360" role="img" aria-label="An eye looking at a Bunsen flame through a plate of cobalt-blue glass held between the eye and the flame.">
+<path class="dash" d="M138 210 L505 210"/>
+<polygon class="solid" points="126,210 138,205 138,215"/>
+<path class="fl" d="M40 210 Q80 178 120 210 Q80 242 40 210 Z"/>
+<circle class="solid" cx="80" cy="210" r="8"/>
+<rect class="ln f1" x="270" y="140" width="20" height="130"/>
+<rect class="fl" x="508" y="255" width="24" height="65"/>
+<rect class="fl" x="478" y="320" width="84" height="18" rx="4"/>
+<path class="a2 f2" d="M520 255 C498 228 500 190 520 150 C540 190 542 228 520 255 Z"/>
+<path class="a1 f1" d="M520 252 C510 238 511 222 520 205 C529 222 530 238 520 252 Z"/>
+<text class="b" x="280" y="95" text-anchor="middle">Cobalt-blue glass</text>
+<line class="lead" x1="280" y1="104" x2="280" y2="140"/><circle class="solid" cx="280" cy="140" r="2.5"/>
+<text x="80" y="275" text-anchor="middle">Eye</text>
+<text x="600" y="195">Flame</text>
+<line class="lead" x1="594" y1="190" x2="541" y2="190"/>
+</svg>
