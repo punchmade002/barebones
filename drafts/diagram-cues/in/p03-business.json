@@ -21,68 +21,52 @@
 ],
 "examDrawParts": [
 "LC Business Ordinary 2004 — Section 2 — Q5 (C): Title and axes: the vertical axis is labelled Net profit (€) on a suitable scale from €0 to €30,000, and the horizontal axis is labelled Year.\n1998 bar: net profit of €8,000.\n1999 bar: net profit of €12,000.\n2000 bar: net profit of €18,000.\n2001 bar: net profit of €24,000.\n2002 bar: net profit of €30,000.",
-"LC Business Higher 2005 — Section 1 — Q10 : Title: The Grand Hotel sales, May 2004 and May 2005.\nVertical axis: Sales in euro, scaled from 0 to 100,000 in steps of 10,000.\nHorizontal axis: the four departments Rooms, Bar, Restaurant and Functions.\nKey: one shade for May 2004 and a different shade for May 2005, so each department has two bars side by side.\nRooms: 2004 bar at 45,000 and 2005 bar at 60,000.\nBar: 2004 bar at 35,000 and 2005 bar at 40,000.\nRestaurant: 2004 bar at 25,000 and 2005 bar at 30,000.\nFunctions: 2004 bar at 15,000 and",
-"LC Business Higher 2005 — Section 3 — Q6 (B)(i): Break-even point: contribution per unit = €50 - €20 = €30, so break-even = €300,000 / €30 = 10,000 units, or €500,000 of sales.\nAxes: output in units on the horizontal axis, from 0 to 20,000, and costs and revenue in euro on the vertical axis, from 0 to €1,000,000.\nFixed cost line: a flat line at €300,000 across all output levels.\nTotal cost line: starts at €300,000 and rises to €700,000 at 20,000 units (€300,000 + 20,000 x €20 = €700,000).\nTotal revenue line: starts at zero and rises to €1,000,",
-"LC Business Higher 2008 — Section 3 — Q7 (B)(i)(a): Contribution per unit: €15 - €5 = €10.\nBreak-even point: €200,000 / €10 = 20,000 units.\nBreak-even revenue: 20,000 units x €15 = €300,000.\nChart: the horizontal axis shows output in units and the vertical axis shows costs and revenue in €.\nFixed cost line: a flat line at €200,000.\nTotal cost line: starts at €200,000 and rises to €350,000 at 30,000 units.\nTotal revenue line: starts at zero and rises to €450,000 at 30,000 units.\nBreak-even point: the total revenue line crosses the total cost line ",
-"LC Business Higher 2008 — Section 3 — Q7 (B)(i)(b): Total revenue: 30,000 units x €15 = €450,000.\nTotal cost: €200,000 + (30,000 units x €5) = €350,000.\nProfit: €450,000 - €350,000 = €100,000.\nOn the chart, profit is the gap between the total revenue line and the total cost line at 30,000 units.",
-"LC Business Higher 2008 — Section 3 — Q7 (B)(i)(c): Margin of safety: 30,000 units - 20,000 units = 10,000 units.\nOn the chart, it is the gap on the output axis between the break-even point at 20,000 units and the forecast output at 30,000 units.",
-"LC Business Ordinary 2008 — Section 1 — Q5 : Vertical axis: Wage Costs in EUR, with a scale from 0 to 250,000.\nHorizontal axis: Year, showing 2003 to 2007.\nPlot the points: 2003 at 150,000; 2004 at 160,000; 2005 at 180,000; 2006 at 200,000; 2007 at 190,000.\nJoin the plotted points with a line.\nGive the graph a title, such as Wage Costs of O'Malley Furniture Ltd 2003 to 2007.",
-"LC Business Higher 2011 — Section 3 — Q7 (C)(i)(a): Contribution per unit: €20 - €10 = €10 per unit.\nBreak-even point: €300,000 / €10 = 30,000 units, where total revenue and total cost are both €600,000.\nChart: Draw the total revenue line from the origin to €800,000 at 40,000 units, the fixed cost line at €300,000, and the total cost line from €300,000 to €700,000 at 40,000 units; the lines cross at 30,000 units, the break-even point."
+"LC Business Higher 2005 — Section 1 — Q10 : Title: The Grand Hotel sales, May 2004 and May 2005.\nVertical axis: Sales in euro, scaled from 0 to 100,000 in steps of 10,000.\nHorizontal axis: the four departments Rooms, Bar, Restaurant and Functions.\nKey: one shade for May 2004 and a different shade for May 2005, so each department has two bars side by side.\nRooms: 2004 bar at 45,000 and 2005 bar at 60,000.\nBar: 2004 ba",
+"LC Business Higher 2005 — Section 3 — Q6 (B)(i): Break-even point: contribution per unit = €50 - €20 = €30, so break-even = €300,000 / €30 = 10,000 units, or €500,000 of sales.\nAxes: output in units on the horizontal axis, from 0 to 20,000, and costs and revenue in euro on the vertical axis, from 0 to €1,000,000.\nFixed cost line: a flat line at €300,000 across all output levels.\nTotal cost line: starts at €300,000 an",
+"LC Business Higher 2008 — Section 3 — Q7 (B)(i)(a): Contribution per unit: €15 - €5 = €10.\nBreak-even point: €200,000 / €10 = 20,000 units.\nBreak-even revenue: 20,000 units x €15 = €300,000.\nChart: the horizontal axis shows output in units and the vertical axis shows costs and revenue in €.\nFixed cost line: a flat line at €200,000.\nTotal cost line: starts at €200,000 and rises to €350,000 at 30,000 units.\nTotal reven"
 ],
 "blocks": [
 {
 "block": 0,
 "h": "Costs, revenue and profit: the starting point",
-"b": "A cost is money a business spends to operate, and revenue is money it earns from sales and other sources. Everything else in this topic is about how those two behave.",
-"points": "Profit equals total revenue minus total costs, so a business makes a profit when revenue is bigger than costs. A loss is the reverse, when costs are bigger than revenue. | Revenue is not the same as profit. Revenue is the income coming in, while profit is what is left after the costs are taken away, so a business with high revenue can still make a loss. | The business model canvas (a tool that maps out a business model) shows both sides: its cost structure block lists the costs and its revenue streams block lists the income sources."
+"b": "A cost is money a business spends to operate, and revenue is money it earns from sales and other sources. Everything else in this topic is about how those two b",
+"points": "Profit equals total revenue minus total costs, so a business makes a profit when revenue is bigger than costs. A loss is the reverse, when costs are bigger than revenue. | Revenue is not the same as profit. Revenue is th"
 },
 {
 "block": 1,
 "h": "Fixed and variable costs",
 "b": "Costs are classified by how they behave as output (the number of units made or served) changes. Each cost belongs to one group, so learn the test for each.",
-"points": "Fixed costs stay the same in total whatever the level of output in the short run, such as rent, insurance and the salaries of permanent staff. A sample café pays the same rent whether it serves ten customers or a thousand. | Variable costs change directly with output, such as raw materials, packaging and wages paid per item made. Make more units and the total rises; make none and it falls to zero. | The classification test is to ask: does the total change if output doubles? If it does, the cost is variable. If it stays the same, it is fixed. | Wages depend on how they are paid. A permanent salary is fixed, but wages linked to output, such as pay per item made, are variable. | Fixed costs are sometimes called indirect costs and variable costs direct costs, because variable costs can be traced straight to each unit made. | Total cost equals fixed costs plus variable costs at a given level "
+"points": "Fixed costs stay the same in total whatever the level of output in the short run, such as rent, insurance and the salaries of permanent staff. A sample café pays the same rent whether it serves ten customers or a thousan"
 },
 {
 "block": 2,
-"h": "Semi-variable costs",
-"b": "Some costs do not fit neatly into either group because they have a fixed part and a part that moves with use.",
-"points": "A semi-variable cost has a fixed element and a usage element. Electricity is the standard example: a standing charge is paid whatever happens, plus a usage charge that rises with the units used. | When a question offers only fixed or variable, classify the item by its main behaviour. Apply the doubling test to the biggest part of the bill and say which element you are treating as the main one. | Do not give a flat verdict that electricity is fixed or that it is variable. Explain that it has both elements, then classify it by the one that dominates in the business in the question, because a factory running machines all day uses far more than a small office."
+"h": "Semi-variable costs"
 },
 {
 "block": 3,
-"h": "Start-up and running costs",
-"b": "Costs can also be grouped by when they arise in the life of the business. This is a different grouping from fixed and variable, and it answers a different question.",
-"points": "Start-up costs are incurred before trading begins, such as legal fees, fit-out of premises, equipment and initial stock. | Running costs are the ongoing costs of operating once trading starts, such as wages, rent, utilities and marketing. | Start-up costs are usually one-off, so they weigh heavily on cash in the early months, when the business has paid out money but has not yet earned any. | A business that underestimates its running costs can run short of cash even when sales are growing, because the money going out each month can still be more than the money coming in. | One cost can be described both ways. Rent is a running cost, because it is paid every month once trading starts, and it is also a fixed cost, because it does not change with output."
+"h": "Start-up and running costs"
 },
 {
 "block": 4,
-"h": "Revenue streams",
-"b": "A revenue stream is a source of income. The main difference between streams is how often the customer pays, and a business can combine several at once.",
-"points": "A one-off transaction is a single sale where the customer pays once, such as buying a laptop or a meal in a restaurant. Income only continues if the business finds a new sale each time. | Recurring revenue is repeated income. It makes cash flow easier to predict, because the business can estimate next month's income before the month begins. | A subscription is a regular fee for continued access to a product or service, such as a monthly gym membership. | Licensing earns fees for letting others use intellectual property (creations of the mind that the owner has legal rights over) such as a brand, patent or software. A licence fee can be one-off or recurring, so classify it from the example given. | Usage fees charge customers according to how much they use a service, such as a per-unit charge for mobile data, so the more the customer uses, the more the business earns. | Advertising revenu"
+"h": "Revenue streams"
 },
 {
 "block": 5,
 "h": "Profit and break-even",
-"b": "Break-even is the output at which total revenue equals total cost, so profit is zero. To find it you need to know how much each unit sold contributes towards the fixed costs.",
-"points": "Profit equals total revenue minus total costs. Above break-even there is a profit and below it there is a loss. | Contribution per unit is the selling price minus the variable cost per unit. It is the amount each sale has left over after its own variable costs, and it goes towards covering fixed costs. | Break-even quantity equals fixed costs divided by contribution per unit, because that is how many units are needed to cover the fixed costs. | Sample figures: fixed costs of €6,000, a selling price of €15 and a variable cost of €9 give a contribution of €6 and a break-even of 1,000 units, since 6,000 divided by 6 is 1,000. | Above break-even each extra unit adds to profit, while below it the business makes a loss."
+"b": "Break-even is the output at which total revenue equals total cost, so profit is zero. To find it you need to know how much each unit sold contributes towards th",
+"points": "Profit equals total revenue minus total costs. Above break-even there is a profit and below it there is a loss. | Contribution per unit is the selling price minus the variable cost per unit. It is the amount each sale ha"
 },
 {
 "block": 6,
-"h": "Why costs and revenue change through the life cycle",
-"b": "The product life cycle has four stages: introduction, growth, maturity and decline. The business life cycle is the business's own path from start-up through growth to maturity, and possibly decline or renewal. Costs and revenue change at each stage for a reason.",
-"points": "Introduction: sales are low and promotion costs are high, because customers must be told the product exists. The business may make a loss. | Growth: sales rise quickly and unit costs fall as output increases, because fixed costs are spread over more units. Profit grows. | Maturity: sales level off and competition increases. Price pressure, such as discounting to keep customers, reduces margins. | Decline: sales fall, so the business may cut costs, narrow its range or withdraw the product, because it cannot keep paying for a product that no longer sells enough. | Over the business life cycle the mix of costs and revenue streams shifts too. A mature firm may rely more on recurring income, because it has built up a loyal customer base."
+"h": "Why costs and revenue change through the life cycle"
 },
 {
 "block": 7,
-"h": "Ethical, sustainable and digital angles",
-"b": "The way a business chooses its costs and charges its customers raises ethical, sustainability and digital questions that exam answers can apply.",
-"points": "Ethical charging means fair and clear prices. Subscription terms should be easy to understand and easy to cancel, and fees should not be hidden from customers. | Paying workers fairly is a cost an ethical business accepts even when cheaper options exist. | Sustainable materials, energy-efficient equipment and waste reduction change costs. They usually raise start-up costs but lower running costs over time, for example through smaller energy bills. | Reuse, repair and take-back schemes can become new revenue streams in a circular economy: a model of production and consumption which extends the life cycle of products, reduces waste, and creates further value. | Software-as-a-service subscriptions and cloud services charged by usage change variable cost, because the bill follows how much the business uses. | In-app advertising, platform fees and usage-based pricing are digital revenue strea"
+"h": "Ethical, sustainable and digital angles"
 },
 {
 "block": 8,
-"h": "Evaluation: how the mix affects risk",
-"b": "The mix of costs and revenue streams affects a business's risk as well as its profit.",
-"points": "A business dependent on one-off sales has less predictable cash flow than one with recurring income, because it cannot be sure of next month's sales. | High fixed costs make profit sensitive to changes in sales, so a small fall in sales can turn a profit into a loss. The fixed costs must still be paid. | Moving to subscriptions can build customer loyalty, but customers may cancel if the service stops providing value."
+"h": "Evaluation: how the mix affects risk"
 }
 ]
 },
@@ -101,63 +85,49 @@
 "blocks": [
 {
 "block": 0,
-"h": "Purpose of a cash-flow forecast",
-"b": "A cash-flow forecast predicts the money coming in (receipts) and going out (payments) of a business each month. Cash flow records money actually received and paid, which is different from sales and expenses, so a forecast shows when the bank balance will run short even in a month with good sales.",
-"points": "It shows when cash will run short, which gives the owner time to arrange finance before a bill cannot be paid. | Lenders expect a forecast when a business applies for finance, because it shows how repayments will be met. | It lets an owner test a decision, such as buying equipment or giving customers longer credit, before committing to it. The forecast shows whether the business could afford the change. | It is usually prepared monthly for the next twelve months and updated as actual figures come in, so the owner can compare plan with reality."
+"h": "Purpose of a cash-flow forecast"
 },
 {
 "block": 1,
 "h": "Layout of the forecast",
 "b": "A cash-flow forecast has a standard layout, with the same lines in the same order each month. Following the order stops you losing the carried-forward balance.",
-"points": "The opening balance is the cash held at the start of the month. | Receipts are all the cash coming in, such as cash sales, payments from debtors (customers who owe the business money for goods or services supplied on credit) and any capital introduced (cash that the owner or an investor puts in). | Payments are all the cash going out, such as stock, wages, rent, loan repayments and equipment. Equipment bought (capital expenditure) appears as a payment in the month it is paid for. Creditors are the suppliers the business owes, and they are paid when the payment falls due. | Net cash flow is total receipts minus total payments for the month. It covers one month only. | The closing balance is the opening balance plus net cash flow. It is the cumulative position, and it becomes the next month's opening balance. | Capital introduced is a receipt, but it is not revenue or profit, because it is"
+"points": "The opening balance is the cash held at the start of the month. | Receipts are all the cash coming in, such as cash sales, payments from debtors (customers who owe the business money for goods or services supplied on cre"
 },
 {
 "block": 2,
 "h": "Worked example: receipts and payments",
 "b": "Here is a small café's forecast for January to March, using invented sample figures. Start by filling in the receipts and payments for each month.",
-"points": "Sample figures, opening balance January: €2,000. | Sample figures, receipts: cash sales of €7,000 in January, €5,000 in February and €9,000 in March. | Sample figures, payments January: stock €3,000, wages €2,500, rent €1,000, utilities €500, total €7,000. | Sample figures, payments February: stock €2,500, wages €2,500, rent €1,000, utilities €500, oven purchase €4,000, total €10,500. The oven is equipment, so it is a payment in the month it is bought. | Sample figures, payments March: stock €3,500, wages €2,500, rent €1,000, utilities €500, total €7,500."
+"points": "Sample figures, opening balance January: €2,000. | Sample figures, receipts: cash sales of €7,000 in January, €5,000 in February and €9,000 in March. | Sample figures, payments January: stock €3,000, wages €2,500, rent €"
 },
 {
 "block": 3,
-"h": "Worked example: net flow and balances",
-"b": "Net cash flow is receipts minus payments each month, and each closing balance carries forward to be the next month's opening balance.",
-"points": "Sample figures, net cash flow January: €7,000 minus €7,000, which is €0. | Sample figures, net cash flow February: €5,000 minus €10,500, which is minus €5,500. | Sample figures, net cash flow March: €9,000 minus €7,500, which is €1,500. | Sample figures, closing balance January: €2,000 plus €0, which is €2,000. | Sample figures, closing balance February: €2,000 minus €5,500, which is minus €3,500. | Sample figures, closing balance March: minus €3,500 plus €1,500, which is minus €2,000. March made a positive net cash flow, but the balance is still negative because the February deficit carries forward."
+"h": "Worked example: net flow and balances"
 },
 {
 "block": 4,
 "h": "Reading the forecast",
-"b": "To analyse a forecast, break it down: find which months are in deficit, how large each deficit is, why it happened, and whether the cause is a one-off or will recur. Only then can you choose a remedy.",
-"points": "A month is in deficit when its closing balance is negative, so the business needs an overdraft or another form of borrowing to pay its bills. | In the sample figures February and March both close negative (minus €3,500 and minus €2,000). February is the month with the negative net cash flow, and the cause is the €4,000 oven purchase, a one-off, rather than normal trading. | March stays negative only because the February deficit carries forward. Its own trading is positive, with net cash flow of €1,500. | Seasonality, such as quieter trading in winter for a seaside café, can cause deficits in predictable months, so the owner can plan for them. | Late payment by debtors delays receipts, so a business can have sales on paper but no cash in the bank that month. | Large capital payments, like the oven, cause a sudden one-month gap because the whole cost is paid at once. | Repeated deficits ac"
+"b": "To analyse a forecast, break it down: find which months are in deficit, how large each deficit is, why it happened, and whether the cause is a one-off or will r",
+"points": "A month is in deficit when its closing balance is negative, so the business needs an overdraft or another form of borrowing to pay its bills. | In the sample figures February and March both close negative (minus €3,500 a"
 },
 {
 "block": 5,
-"h": "Remedies",
-"b": "A remedy should match the cause: a one-off gap needs different action from a shortfall that keeps recurring. The sources of finance below are used as actions, each with its effect on the forecast.",
-"points": "Arranging an overdraft in advance (agreeing the limit with the bank before it is needed) avoids the higher charges of an unarranged overdraft, so it suits a short, uncertain gap. | Delaying or rescheduling payments, such as agreeing longer terms with a supplier, moves a payment out of the deficit month. | Chasing debtors with prompt invoices, deposits or reminders brings receipts forward, so cash arrives sooner. | Lease instead of buy. Sample figures, if the oven is leased at €500 a month from February instead of bought, February payments are €7,000, net cash flow is minus €2,000 and February closes at €0. March payments are €8,000, net cash flow is €1,000 and March closes at €1,000. | Cutting costs, such as reducing stock or staff hours, helps only where the saving does not reduce sales. | Injecting capital through extra owner's equity or a share issue adds cash without adding loan repa"
+"h": "Remedies"
 },
 {
 "block": 6,
-"h": "Cash versus profit",
-"b": "Cash and profit measure different things, and a business can be profitable on paper and still run out of cash. A deficit is a timing problem and does not by itself mean the business is making a loss.",
-"points": "Profit records income and costs when they are earned or incurred, whereas cash flow records money actually received and paid. | Credit sales count as revenue when the sale is made, but the cash arrives only when the customer pays. | A profitable business can run out of cash if its customers pay late or its loan repayments are high. | A large asset purchase, like the oven, takes a whole payment out of cash in one month, so cash drops sharply even though the business is trading normally. | Cash-flow forecasts are used to manage liquidity (the ability to pay short-term bills as they fall due), while profit figures show whether the business earns a return."
+"h": "Cash versus profit"
 },
 {
 "block": 7,
-"h": "Evaluation",
-"b": "A forecast is an estimate, so its reliability depends on the assumptions behind it. Evaluating means judging how far to trust it and what each remedy costs.",
-"points": "A small error in the sales estimate can change a whole month's position, so sales assumptions need the most care. | A worst-case version of the forecast shows how much cash cushion the business needs before it commits to a plan. | Remedies have their own costs, such as overdraft interest, a fee for invoice discounting or factoring, or discounts given to customers for early payment."
+"h": "Evaluation"
 },
 {
 "block": 8,
-"h": "Ethical, sustainable and digital angles",
-"b": "Cash-flow decisions affect other people and the environment, and technology now gives businesses a live view of their cash. These are the angles to apply when a question asks you to discuss a business's cash position.",
-"points": "Ethical: forecasts given to lenders and investors should be honest, because they rely on them to decide whether to lend or invest. | Ethical: a business should pay suppliers and staff on time even when cash is tight. Late payment hurts small suppliers, who may have no cash cushion of their own. | Late payment has a legal remedy. The European Communities (Late Payment in Commercial Transactions) Regulations 2012 (S.I. 580/2012) have been in operation from 16 March 2013. | Where no contract sets a period, businesses must pay within 30 days, and the supplier can claim late-payment interest and compensation. Contracts can set their own period. | Sustainability: a business can forecast the up-front cost of energy-efficient or sustainable investments against their lower running costs. Leasing the equipment instead of buying it can protect cash. | Digital: cloud accounting software and online b"
+"h": "Ethical, sustainable and digital angles"
 },
 {
 "block": 9,
-"h": "In the news: applying cash-flow ideas",
-"b": "Cash-flow ideas show up in the news, and you should apply them to stories you read. Here are two Irish examples, each linked to the concepts above.",
-"points": "An Irish Times special report on 2 October 2026 explained that profit is recorded when a sale is made but cash arrives only when the customer pays. This illustrates cash versus profit, and the cause of deficits from late debtors. | According to Bibby Financial Services research reported in October 2026, 69% of SMEs report slower invoice payments (up from 62% in late 2025), and about 22% of SMEs cite cash-flow constraints. This shows how late payment squeezes small firms' receipts. | The same report named an overdraft for short uncertain gaps, a term loan for a defined need and invoice discounting as options, and recommended regular cash-flow forecasting. These are the remedies matched to the cause. | BPFI (Banking and Payments Federation Ireland) figures published in May 2026 showed more than €1.2 billion advanced to Irish businesses through invoice finance at the end of Q4 2025, up 1.6%"
+"h": "In the news: applying cash-flow ideas"
 }
 ]
 },
@@ -171,90 +141,69 @@
 }
 ],
 "examDrawParts": [
-"LC Business Higher 2005 — Section 1 — Q4 : Board of Directors: at the top of the structure.\nManaging Director: reports to the Board of Directors.\nResearch and IT department: staffed by scientists, reporting to the Managing Director.\nProduction department: staffed by engineers, reporting to the Managing Director.\nFinance department: staffed by accountants, reporting to the Managing Director.\nMarketing department: staffed by sales personnel, reporting to the Managing Director.\nHuman Relations department: staffed by administrators, reportin",
-"LC Business Higher 2006 — Section 1 — Q4 : Managing Director: placed at the top of the structure, below the shareholders.\nFunctional departments: Production, Finance and Marketing are shown across the top, below the Managing Director.\nProject Team 1 and Project Team 2: these two teams cut across the three departments.\nStaff: each project team draws staff from Production, Finance and Marketing, and the diagram is labelled with these departments, teams and staff.",
-"LC Business Higher 2007 — Section 1 — Q4 : Managing Director: one box at the top of the structure.\nFunctional departments: three boxes in a row under the Managing Director, labelled Production, Finance and Sales, each joined to the Managing Director by a line.\nProject teams: two boxes, Project Team A and Project Team B, drawn across the departments, so each team crosses all three departments.\nProduction staff: linked by a line from the Production department into both Project Team A and Project Team B.\nFinance staff: linked by a line from",
-"LC Business Ordinary 2019 — Section 2 — Q4 (E): Shareholders at the top of the chart.\nBoard of directors below the shareholders.\nManaging director below the board of directors.\nFour departments below the managing director: finance, production, marketing and human resources.\nLines link each level to show the chain of command from the top to each department.",
-"LC Business Higher 2023 — Section 1 — Q5 (a): Functional structure of a manufacturing firm.\nProduction department.\nSales and marketing department.\nFinance department."
+"LC Business Higher 2005 — Section 1 — Q4 : Board of Directors: at the top of the structure.\nManaging Director: reports to the Board of Directors.\nResearch and IT department: staffed by scientists, reporting to the Managing Director.\nProduction department: staffed by engineers, reporting to the Managing Director.\nFinance department: staffed by accountants, reporting to the Managing Director.\nMarketing department: staf",
+"LC Business Higher 2006 — Section 1 — Q4 : Managing Director: placed at the top of the structure, below the shareholders.\nFunctional departments: Production, Finance and Marketing are shown across the top, below the Managing Director.\nProject Team 1 and Project Team 2: these two teams cut across the three departments.\nStaff: each project team draws staff from Production, Finance and Marketing, and the diagram is labe",
+"LC Business Higher 2007 — Section 1 — Q4 : Managing Director: one box at the top of the structure.\nFunctional departments: three boxes in a row under the Managing Director, labelled Production, Finance and Sales, each joined to the Managing Director by a line.\nProject teams: two boxes, Project Team A and Project Team B, drawn across the departments, so each team crosses all three departments.\nProduction staff: linked",
+"LC Business Ordinary 2019 — Section 2 — Q4 (E): Shareholders at the top of the chart.\nBoard of directors below the shareholders.\nManaging director below the board of directors.\nFour departments below the managing director: finance, production, marketing and human resources.\nLines link each level to show the chain of command from the top to each department."
 ],
 "blocks": [
 {
 "block": 0,
 "h": "Leadership and management",
-"b": "An organisation is a group of people working towards shared objectives with limited resources, so it needs both direction and day-to-day running. Leadership supplies the first and management the second, and an organisation needs both.",
-"points": "Management is the process of planning, organising, directing and controlling resources to achieve set objectives efficiently. Resources means people, money, equipment and time. | Leadership is the process of setting a direction and influencing people to follow it, often to bring about change. | Managers plan, organise, staff, direct and control operations so that targets for output, quality and budget are met, which keeps the work running to plan. | Leaders set direction, inspire staff, champion change, develop people and shape the culture by modelling the values they want the firm to hold, because staff copy what leaders do. | A person can lead while managing, or manage without leading. The distinction lies in the activity carried out, not the job title, so a team leader may do both in one day. | Everyone affected by how an organisation is led has a stake in it: owners, employees and cu"
+"b": "An organisation is a group of people working towards shared objectives with limited resources, so it needs both direction and day-to-day running. Leadership sup",
+"points": "Management is the process of planning, organising, directing and controlling resources to achieve set objectives efficiently. Resources means people, money, equipment and time. | Leadership is the process of setting a di"
 },
 {
 "block": 1,
 "h": "Differences between leadership and management",
-"b": "Leadership and management differ in their focus, their source of power and their attitude to change. For every difference, state both sides, the leader and the manager, as a matching pair.",
-"points": "Vision and execution: leaders set a vision of the future, while managers turn plans into day-to-day action and schedules. For example, a leader in a food company sets a goal of entering export markets within five years, and management turns it into budgets, schedules and sales targets. | Influence and authority: leaders win followers through trust and inspiration, while managers rely mainly on the formal authority of their position. | Change and stability: leaders drive change and innovation, while managers keep operations consistent and predictable. | Questions asked: leaders ask what the organisation should do and why, while managers ask how and when it will be done. | Time horizon: leaders take a long-term view of where the organisation is heading, while managers focus on short- and medium-term targets and budgets. | Relationships with staff: leaders motivate people to commit to goals"
+"b": "Leadership and management differ in their focus, their source of power and their attitude to change. For every difference, state both sides, the leader and the ",
+"points": "Vision and execution: leaders set a vision of the future, while managers turn plans into day-to-day action and schedules. For example, a leader in a food company sets a goal of entering export markets within five years, "
 },
 {
 "block": 2,
 "h": "Organisational culture and what shapes it",
-"b": "Organisational culture is the shared set of values, norms and behaviours that shape how people think and act in a firm. It is more than mood or atmosphere: it is what staff share and do, and it has three parts.",
-"points": "Values are the beliefs about what matters, such as customer service, safety or innovation. They tell staff what the firm cares about when they must make a choice. | Norms are the unwritten rules about acceptable behaviour, such as whether staff challenge decisions in meetings. Nobody writes them down, yet new staff quickly learn them. | Behaviours are the visible actions staff take, such as how they treat customers or respond to a mistake. They show whether the values are really lived. | Culture is shaped by founders, the actions of leaders, the firm's history, its industry and the wider national environment, so it builds up over time and is hard to change quickly."
+"b": "Organisational culture is the shared set of values, norms and behaviours that shape how people think and act in a firm. It is more than mood or atmosphere: it i",
+"points": "Values are the beliefs about what matters, such as customer service, safety or innovation. They tell staff what the firm cares about when they must make a choice. | Norms are the unwritten rules about acceptable behaviou"
 },
 {
 "block": 3,
-"h": "How culture drives innovation and success",
-"b": "Innovation means introducing new or improved products, services or processes. Whether staff offer new ideas depends largely on what the culture rewards, and a strong culture also helps a firm succeed in other ways.",
-"points": "A culture that rewards experimentation and tolerates failure encourages staff to propose and test new products and processes, because they know a failed trial will not be punished. For example, staff in a sample software firm run small experiments. | A culture that punishes mistakes can make staff hide problems and avoid new ideas, so it blocks innovation. | A strong culture aligns behaviour with the firm's goals, so everyone pulls in the same direction. | It helps staff make consistent decisions without waiting for instructions, because they share the same values. | It attracts and keeps staff who fit the values, which cuts the cost of recruiting and training. | It supports innovation, because staff feel safe enough to suggest and try new ideas. | Irish example: Ryanair, an Irish airline founded in 1984 and based in Dublin, is known as a low-cost carrier. Its culture of tight cost contr"
+"h": "How culture drives innovation and success"
 },
 {
 "block": 4,
-"h": "Autocratic leadership",
-"b": "In an autocratic style, the leader makes decisions alone and expects staff to carry them out without discussion.",
-"points": "The leader decides, gives orders and closes down debate, so decisions are fast and direction is clear. | It suits emergencies, crises, or a workforce that needs close supervision and has little experience. | Effect on culture: staff have little say, which can produce low trust, dependence on the leader and reluctance to speak up. | Effect on innovation: staff ideas are rarely sought, so innovation depends on the leader's own thinking and tends to be limited."
+"h": "Autocratic leadership"
 },
 {
 "block": 5,
-"h": "Democratic leadership",
-"b": "In a democratic style, the leader involves staff in decisions and weighs their views before deciding.",
-"points": "Staff views are gathered through meetings, surveys or teams before the leader decides, and in some firms the group votes. For example, a factory leader asks staff for process improvements. | It suits complex problems where the expertise of staff matters and where commitment to a decision is needed, because people back a decision they helped make. | Effect on culture: it builds trust, belonging and shared ownership of decisions. | Effect on innovation: it draws on more ideas and supports change, although decisions can be slow and may compromise on the best option."
+"h": "Democratic leadership"
 },
 {
 "block": 6,
-"h": "Laissez-faire leadership",
-"b": "In a laissez-faire style, the leader gives staff freedom to decide how work is done, with minimal direction or supervision.",
-"points": "The leader sets broad goals and steps back, leaving staff to decide how the work is organised and completed. | It suits highly skilled, experienced and self-motivated professionals, such as research teams, who do not need close direction. | Effect on culture: it fosters independence, but without clear direction it can produce confusion, uneven standards and weak accountability. | Effect on innovation: staff are free to experiment, which can produce creative ideas, but without support many of them may not be developed."
+"h": "Laissez-faire leadership"
 },
 {
 "block": 7,
-"h": "Transformational leadership",
-"b": "In a transformational style, the leader inspires people with a shared vision and motivates them to go beyond routine expectations.",
-"points": "The leader communicates a clear, compelling vision, challenges existing assumptions and encourages people to develop their own skills. | It suits organisations facing major change, intense competition or a need to reinvent products and processes. | Effect on culture: it builds commitment, shared purpose and a learning culture in which people feel valued. | Effect on innovation: staff are challenged to question established methods, which makes this style one of the most closely linked to innovation. | Limitation: it relies on the leader's personal credibility, and it stalls if the vision is not backed by practical plans."
+"h": "Transformational leadership"
 },
 {
 "block": 8,
-"h": "Servant leadership",
-"b": "In a servant style, the leader puts the needs of staff, customers and the community first and sees the role as one of support.",
-"points": "The leader listens, supports staff development and removes obstacles so that people can do their best work. | It suits organisations where trust, care and long-term relationships are central, such as healthcare, education and social enterprises. | Effect on culture: it builds trust, loyalty and an ethical culture in which people feel safe to speak up. | Effect on innovation: staff who feel trusted are more willing to share ideas, although the style may be slower to drive radical change."
+"h": "Servant leadership"
 },
 {
 "block": 9,
-"h": "Transactional leadership",
-"b": "In a transactional style, the leader uses rewards and penalties linked to performance, with clear rules and targets.",
-"points": "The leader sets targets, monitors results and rewards or disciplines staff according to whether the targets are met. | It suits routine operations, production lines and compliance-heavy work, where consistency and reliability matter most. | Effect on culture: it creates clear expectations and order, but staff may focus only on hitting targets and feel closely controlled. | Effect on innovation: it is limited, because staff are rewarded for meeting existing standards rather than for taking risks with new ideas."
+"h": "Transactional leadership"
 },
 {
 "block": 10,
-"h": "Choosing a leadership style and linking it to innovation",
-"b": "No style is best in every case. Each suits certain situations, and a leader may mix styles to suit the situation, for example autocratic in a crisis and democratic when planning a change.",
-"points": "To outline how one style fosters innovation, say what the leader does, then the effect on culture (ideas sought, risk tolerated, trust), then the effect on innovation (new ideas, products, processes). | For a Higher Level answer, add when the style works and its limitation, such as slow consultation, over-reliance on the leader or ideas left undeveloped, and justify a view. | Match the style to the situation: autocratic for a crisis, laissez-faire for skilled self-motivated staff, transformational for major change, transactional for routine work."
+"h": "Choosing a leadership style and linking it to innovation"
 },
 {
 "block": 11,
-"h": "Ethics, sustainability and digital change",
-"b": "Leaders set the tone for how a firm handles ethics, sustainability and technology, because staff follow what leaders value and do.",
-"points": "Ethical: leaders model ethical behaviour and set the ethical culture, including honesty, fair treatment and speaking up safely. Servant and democratic styles support an ethical culture. | Autocratic leadership and strictly transactional pressure can tempt staff to cut corners to hit targets, because the targets matter more than how they are met. | Sustainability: leaders set whether sustainability is a core value, through ESG goals (environmental, social and governance) and waste and energy targets. A culture that values it shapes decisions. | Innovation in greener products and processes depends on a culture that rewards experimentation. | Digital: leaders drive digital transformation, such as new systems, automation and AI tools. Transformational leaders sell the vision of the change, while managers run the rollout. | Culture decides whether staff adopt or resist new technology. Remote "
+"h": "Ethics, sustainability and digital change"
 },
 {
 "block": 12,
-"h": "Applying your learning: a leadership news story",
-"b": "News questions ask you to spot the leadership issue in a headline, apply a style or the leader-versus-manager distinction, and give an informed opinion on the effect for stakeholders.",
-"points": "Example: on 27 October 2026 DAA, the State-owned operator of Dublin and Cork airports, announced it had selected John Coleman, chief executive of the Land Development Agency, as its new chief executive. Source: irishtimes.com, 27 October 2026. | He is due to take up the role in early 2027 for a seven-year term, succeeding Kenny Jacobs. A fixed term gives the leader time to set direction and brings continuity. | The leadership point is that choosing a chief executive means choosing who will set direction and shape the culture. This is leading rather than managing. | To analyse a story: say who the leader is, which style or leadership-versus-management point it shows, and the effect on culture and stakeholders such as staff, customers and owners."
+"h": "Applying your learning: a leadership news story"
 }
 ]
 },
@@ -274,50 +223,40 @@
 {
 "block": 0,
 "h": "Workforce planning",
-"b": "Employees are one of a firm's resources, and people are recruited to carry out the business plan and objectives. Workforce planning means making sure the business has the right number of people, with the right skills, in the right roles at the right time.",
-"points": "Its purpose is to match the supply of labour (the people available to work) to what the business needs, so that shortages or surpluses are spotted early rather than in a crisis. | Internal factors come from inside the firm: planned growth or contraction, staff turnover (how often employees leave and need replacing), retirements, and the skills and qualifications the current workforce already has. | External factors come from outside the firm and it cannot control them: the labour market (how many suitable workers are looking for jobs), employment legislation, technological change and the wider economy. | Applying it: a sample business expecting rapid growth in an area with few skilled workers may train its existing staff or start recruiting earlier, so the gap is filled before the extra work arrives."
+"b": "Employees are one of a firm's resources, and people are recruited to carry out the business plan and objectives. Workforce planning means making sure the busine",
+"points": "Its purpose is to match the supply of labour (the people available to work) to what the business needs, so that shortages or surpluses are spotted early rather than in a crisis. | Internal factors come from inside the fi"
 },
 {
 "block": 1,
 "h": "Internal and external recruitment",
-"b": "A vacancy can be filled from inside the organisation or from outside it. Each route has its own advantages and limits, so a business weighs the two against each other.",
-"points": "Internal recruitment fills a vacancy with an existing employee through promotion or transfer. It is quicker and cheaper because the person already knows the firm, and it rewards loyal staff. | Internal recruitment can limit fresh ideas, because nobody new arrives. It can also create a chain of vacancies, because the employee who moves leaves a role that now has to be filled. | External recruitment brings in new skills, experience and perspectives from outside the business, and it widens the pool of candidates to choose from. | External recruitment is more expensive and slower, for example because of advertising and more interviews. New staff also need a longer induction (the settling-in period) before they are fully productive."
+"b": "A vacancy can be filled from inside the organisation or from outside it. Each route has its own advantages and limits, so a business weighs the two against each",
+"points": "Internal recruitment fills a vacancy with an existing employee through promotion or transfer. It is quicker and cheaper because the person already knows the firm, and it rewards loyal staff. | Internal recruitment can li"
 },
 {
 "block": 2,
 "h": "Recruitment and selection: vacancy to shortlist",
 "b": "The specification names three phases: identification, application and selection. Recruitment means attracting candidates. Each stage prepares the next one.",
-"points": "Stage 1: the manager confirms that the role is needed, either as a replacement for someone who has left or as a new post in the workforce plan. | Stage 2: the job description sets out what the job is, including its purpose, duties, responsibilities and reporting lines (who the post-holder answers to). | Stage 3: the person specification sets out who is needed, listing the qualifications, skills, experience and personal attributes a suitable candidate must have. | Stage 4: advertising attracts candidates, who then apply through application forms, CVs or cover letters. | Stage 5: shortlisting narrows the applications to the candidates who best match the person specification, so only those candidates are taken forward to be tested."
+"points": "Stage 1: the manager confirms that the role is needed, either as a replacement for someone who has left or as a new post in the workforce plan. | Stage 2: the job description sets out what the job is, including its purpo"
 },
 {
 "block": 3,
-"h": "Selection: interview to contract",
-"b": "Selection means choosing among the shortlisted candidates. The final stages test those candidates and turn the chosen one into an employee.",
-"points": "Stage 6: interviews and tests assess the shortlisted candidates on the skills and qualities listed in the person specification, so every candidate is judged against the same standard. | Stage 7: references from previous employers or other referees are checked before an offer is made, to confirm that the candidate's claims about their past are true. | Stage 8: the job offer is made, and the candidate accepts or declines it. | Stage 9: once the offer is accepted, the employer issues a written statement of the main terms of employment and the contract of employment. A contract is a legally binding agreement between employer and employee that sets out the main terms of the job."
+"h": "Selection: interview to contract"
 },
 {
 "block": 4,
-"h": "Equality, diversity and inclusion in recruitment",
-"b": "Ethical recruitment treats every applicant fairly, honestly and on merit. Discrimination means treating a person less favourably on a protected ground, and Irish equality law protects both employees and job applicants.",
-"points": "The Employment Equality Acts prohibit discrimination in recruitment on nine grounds: gender, civil status, family status, sexual orientation, religion, age, disability, race and membership of the Traveller community. | Adverts and job descriptions must not state or imply a preference for a particular age, gender or background unless the law allows it, because that would put off or exclude people on a protected ground. | Interview questions must relate to the job, so a candidate is not asked about family plans, religious beliefs or health unless it bears on the role. | Reasonable accommodation means adjusting the process, such as an accessible interview room or extra time for a test, so a candidate with a disability can compete on equal terms. The Acts require it in relation to access, participation and training in employment. | Blind shortlisting removes names, photos, ages and addresses"
+"h": "Equality, diversity and inclusion in recruitment"
 },
 {
 "block": 5,
-"h": "Equality, diversity and inclusion: the three terms",
-"b": "Equality, diversity and inclusion are often written together, but they mean different things. Keeping them apart lets you give a precise answer.",
-"points": "Equality means equal treatment and equal opportunity for every candidate and employee. | Diversity means a workforce made up of a varied mix of people, for example of different ages, genders and backgrounds. | Inclusion means that everyone is able to take part and be involved, not only hired. | Reasonable accommodation is not the same as positive discrimination. Accommodation adjusts the process so a candidate with a disability competes on equal terms, and it does not favour the candidate over others."
+"h": "Equality, diversity and inclusion: the three terms"
 },
 {
 "block": 6,
-"h": "Digital recruitment: benefits",
-"b": "Digital tools have changed how vacancies are advertised, how applications are handled and how candidates are assessed. Each tool saves the business something, which is how you link it to a benefit.",
-"points": "Online job boards and LinkedIn let a vacancy reach a large, geographically wide audience quickly and at relatively low cost, so the firm attracts more candidates than a local newspaper advert would. | Applicant tracking systems store applications in one place, filter them by keywords and send automated updates to candidates. This saves the HR team time, for example for a retailer using an applicant tracking system. | AI screening software can rank applications against the person specification, which saves time when hundreds of applications arrive. | Video interviews let employers see candidates across long distances with no travel cost, and recorded answers can be reviewed later. Fewer journeys also cut travel for both candidate and employer, a sustainability gain. | Gamified tests and online assessments (tests set as games or online tasks) measure problem-solving and aptitude and are sc"
+"h": "Digital recruitment: benefits"
 },
 {
 "block": 7,
-"h": "Digital recruitment: drawbacks and evaluation",
-"b": "Digital methods improve reach, speed and cost, but they also raise problems of bias, privacy and exclusion. An evaluation weighs both sides and ends with a judgement.",
-"points": "Algorithmic bias: AI screening trained on past hiring data can repeat historic preferences, so it may disadvantage women, older applicants or people with unusual career paths. | Keyword filtering can wrongly reject strong candidates whose CVs use different wording from the filter, so the system may exclude good applicants by accident. | Privacy: candidates' personal data must be handled under the General Data Protection Regulation (GDPR), which requires lawful, fair and transparent use and limits on how data is used. | Regulation: EU law classifies AI used in recruitment as high-risk, and its obligations are being phased in. AI screening is regulated, not banned. | Exclusion: candidates without reliable internet access, digital skills or assistive technology (equipment that helps people with disabilities) can be disadvantaged by online-only processes. | Candidate experience: automated re"
+"h": "Digital recruitment: drawbacks and evaluation"
 }
 ]
 },
@@ -331,74 +270,58 @@
 }
 ],
 "examDrawParts": [
-"LC Business Ordinary 2005 — Section 2 — Q4 (B): Horizontal axis: Label it Months and list October, November, December, January, February and March.\nVertical axis: Label it Number of audio books and use a scale from 0 to 250.\nBars: Draw bars of 100 for October, 140 for November, 200 for December, 210 for January, 230 for February and 190 for March.\nTitle: Add a title such as Audio books loaned by the library, October to March."
+"LC Business Ordinary 2005 — Section 2 — Q4 (B): Horizontal axis: Label it Months and list October, November, December, January, February and March.\nVertical axis: Label it Number of audio books and use a scale from 0 to 250.\nBars: Draw bars of 100 for October, 140 for November, 200 for December, 210 for January, 230 for February and 190 for March.\nTitle: Add a title such as Audio books loaned by the library, October "
 ],
 "blocks": [
 {
 "block": 0,
 "h": "Modes of communication: the basics",
-"b": "A mode (also called a medium) is the method used to deliver a message from the sender to the receiver, who may then send feedback (a response). Choosing the right mode matters because the same message can succeed or fail depending on how it is delivered.",
-"points": "Verbal communication uses spoken words, including phone and video calls. Non-verbal communication uses the body, face, tone of voice and eye contact. Written communication keeps words as a record, and visual communication uses images, charts and diagrams. | A mode can be one-way (such as a notice, where the receiver cannot reply on the spot) or two-way (such as a discussion, where feedback flows straight back), and it can be formal or informal depending on the setting. | Each mode can be judged by how it copes with barriers, the things that stop a message being understood, such as information overload (too many messages to take in), the wrong medium for the message, and differences of culture or language. | Efficacy means how well a mode achieves its communication goal. It is different from efficiency, which is about speed and cost, so a cheap, fast mode can still be inefficacious if the"
+"b": "A mode (also called a medium) is the method used to deliver a message from the sender to the receiver, who may then send feedback (a response). Choosing the rig",
+"points": "Verbal communication uses spoken words, including phone and video calls. Non-verbal communication uses the body, face, tone of voice and eye contact. Written communication keeps words as a record, and visual communicatio"
 },
 {
 "block": 1,
 "h": "Verbal communication",
 "b": "Verbal communication uses spoken words and is the most immediate form of workplace communication. Its main weakness is that speech disappears once it is said.",
-"points": "Face-to-face communication allows immediate feedback and the full range of cues (tone, expression, gesture), so it suits sensitive or complex discussions. | Meetings bring several people together to share information or make decisions, but they take time and can be dominated by a few voices, so quieter members may not contribute. | Telephone calls allow quick two-way discussion when people are apart, but they give no visual cues and leave no record unless notes are kept. | Video calls combine speech with visible facial expressions and gestures, which helps when teams are spread across locations. | Verbal communication leaves no permanent record, so decisions reached in conversation often need written confirmation to avoid later disagreement about what was agreed."
+"points": "Face-to-face communication allows immediate feedback and the full range of cues (tone, expression, gesture), so it suits sensitive or complex discussions. | Meetings bring several people together to share information or "
 },
 {
 "block": 2,
-"h": "Non-verbal communication",
-"b": "Non-verbal communication conveys meaning through the body, face and tone of voice, and it can be as strong as the words used.",
-"points": "Body language, such as posture and gestures, signals confidence, interest or unease. A speaker who slouches and avoids the audience may seem unsure whatever they say. | Facial expressions show emotional response, and a listener may read a frown as disagreement even when the words are neutral. | Tone of voice, pace and volume communicate attitude and urgency, so the same words can sound supportive or hostile. | Eye contact shows attention and sincerity to many listeners, although its meaning varies across cultures, so it should not be read the same way for everyone. | Non-verbal cues are hard to control and can contradict the spoken message, which undermines trust when the two do not match."
+"h": "Non-verbal communication"
 },
 {
 "block": 3,
-"h": "Written communication",
-"b": "Written communication creates a lasting record and can reach many people, but it gives limited opportunity for an immediate response.",
-"points": "Email is fast, cheap and easy to send to many recipients, and it creates a searchable record that can be checked later. | Email is often overused, which leads to information overload (more messages than people can handle) and slow responses to matters that need urgent attention. | Instant messaging suits quick, informal exchanges between team members, but messages can be ignored or misread without tone of voice. | Reports present detailed information in a structured form that can be referred back to, but they take time to prepare and to read. | Noticeboards, intranet posts (the organisation's private website) and newsletters reach a wide audience at low cost, but they offer no direct response."
+"h": "Written communication"
 },
 {
 "block": 4,
-"h": "Visual communication",
-"b": "Visual communication uses images, charts and diagrams to show information quickly and clearly.",
-"points": "Charts and graphs make trends and comparisons easy to grasp, so they suit reporting numerical performance. | Diagrams and flowcharts show processes or structures, which helps staff follow a new procedure step by step. | Presentations combine slides, images and speech and can hold an audience's attention, but slides overloaded with text reduce clarity. | Videos and infographics (images and short text combined to explain a topic) engage people who learn best visually and can be shared widely, though producing good-quality content takes time and money."
+"h": "Visual communication"
 },
 {
 "block": 5,
 "h": "Criteria for choosing a mode",
 "b": "The right mode depends on the message, the audience and the situation, so a manager should weigh several criteria together rather than pick a favourite mode.",
-"points": "Urgency: urgent messages need a fast mode, such as a phone call or face-to-face meeting, because a slow mode could let the problem grow. | Cost: a mode should be chosen with its cost in mind, since a meeting for a large group costs more than an email. | Confidentiality: sensitive information should go through a private, secure mode, such as a one-to-one meeting or encrypted email (email scrambled so only the intended reader can open it). | Audience: the number, location and preferences of recipients determine whether a mode will reach them effectively. | Need for a record: messages that must be referred to later, such as agreed targets, suit a written mode. | Complexity: complicated information is easier to understand in a mode that allows questions, such as a meeting, than in a short message. | Feedback: where a response is needed, a two-way mode such as a discussion is better than a on"
+"points": "Urgency: urgent messages need a fast mode, such as a phone call or face-to-face meeting, because a slow mode could let the problem grow. | Cost: a mode should be chosen with its cost in mind, since a meeting for a large "
 },
 {
 "block": 6,
-"h": "Efficacy of each mode",
-"b": "Efficacy means how well a mode achieves its communication goal. Each mode has strengths and weaknesses, so analysing efficacy means weighing both for a given message and audience.",
-"points": "Face-to-face communication is highly effective for building trust and handling complex issues, but it is slow and costly when people are far apart. | Email is effective for detailed, recorded messages to many people, but it can be ignored or buried in an overloaded inbox. | Video calls are effective for remote teams and two-way discussion, but poor connections and screen fatigue (tiredness from long spells on screen) reduce their effect. | Noticeboards are cheap and reach everyone in a location, but they are weak for complex or sensitive messages and cannot confirm receipt, because there is no way to know who has read them. | Visual presentations are effective for explaining data, but they fail if the audience cannot see or interpret the visuals."
+"h": "Efficacy of each mode"
 },
 {
 "block": 7,
-"h": "How technology affects communication",
-"b": "Technology has changed communication across eight parameters: modes, speed, cost, access, collaboration, sustainable practices, productivity and security. Each has a positive and a negative side. The specification describes disruptive impact as how digital technology can change the way businesses op",
-"points": "Modes: technology has added video calls, instant messaging and collaboration platforms (online spaces where teams work together), giving more options but more choices to manage. | Speed: messages and files can be sent instantly, which speeds up decisions, but expectations of immediate replies can add pressure. | Cost: digital communication is usually cheaper than printing and travel, though subscriptions, devices and support carry their own costs. | Access: cloud tools (software and storage reached over the internet) let staff reach information from anywhere, but people without reliable internet or digital skills can be excluded. | Collaboration: shared documents and platforms let many people edit and comment on the same work in real time. | Sustainable practices: digital communication reduces paper and travel, but data centres and devices use energy and create electronic waste. | Produc"
+"h": "How technology affects communication"
 },
 {
 "block": 8,
-"h": "Security risks in digital communication",
-"b": "Security is part of communication, not a separate IT matter, because a message that is intercepted, faked or lost has failed in its purpose. Three terms are easily confused.",
-"points": "Phishing is a fraudulent message that tries to trick the recipient into revealing data or clicking a harmful link. Staff training helps because the attack targets people, not just machines. | Malware is harmful software that damages systems or steals data. Strong passwords and access controls limit what it can reach. | A data breach is unauthorised access to, or loss of, data. Access controls (rules on who may see what) reduce the damage if one account is compromised. | Irish Examiner, 15 September 2026, reporting the Hiscox Cyber Readiness Report 2026: in a survey of 300 Irish firms with fewer than 250 staff, those hit by a successful attack averaged 34 hours of operational disruption in 12 months, and 36% lost business opportunities or partnerships."
+"h": "Security risks in digital communication"
 },
 {
 "block": 9,
-"h": "Technology, the wider organisation and ethics",
-"b": "Digital tools change how organisations design their communication, and they raise ethical and business considerations about privacy, fairness and the environment.",
-"points": "Digital transformation means redesigning communication processes around digital tools, so knowledge can be shared across departments and locations. | Personal data is information about an identifiable person. Data protection rules, including the General Data Protection Regulation (GDPR, an EU regulation applying since 25 May 2018), apply to workplace messages that contain personal data, so organisations must control who can see what. This is an ethical duty to protect privacy. | A communication policy sets out which tools to use for which purposes, which reduces confusion and protects data. | Digital communication can also help small firms reach customers and partners cheaply, for example through social media. | Ethical issues include privacy, honest use of monitoring of staff, and including staff who lack digital access, who may miss messages sent only online. | Sustainability cuts both"
+"h": "Technology, the wider organisation and ethics"
 },
 {
 "block": 10,
-"h": "Discussing how technology enables communication",
-"b": "A discuss or evaluate question wants a balanced review that ends in a judgement, not a list of parameters. Technology enables communication by making it faster and cheaper, but the benefit is not automatic.",
-"points": "Your judgement should weigh the gains against the costs: instant, low-cost, shared tools let people communicate across locations and work on the same material together, so decisions are quicker and more people can take part. | The benefit depends on managing overload, because more modes and constant messages can bury important ones and interrupt focus. It also depends on treating security as part of communication, so messages and personal data stay protected. | It depends too on inclusion: staff or customers without reliable internet or digital skills need another way to receive messages. | A good answer applies these points to the business named, for example a Dublin software company (a sample business) with staff in several locations: collaboration and speed gain, while phishing and notification overload need policies and training."
+"h": "Discussing how technology enables communication"
 }
 ]
 },
@@ -418,38 +341,32 @@
 {
 "block": 0,
 "h": "Internal and external change",
-"b": "Organisations (businesses, public bodies and not-for-profits) face change throughout their lives. It comes either from inside the business, where managers choose it, or from its environment, where they can only respond.",
-"points": "Internal changes are changes the organisation chooses or starts itself: new leadership, restructuring, the introduction of new technology, growth and the launch of new products. | A new chief executive can alter strategy, culture and priorities across the whole organisation, so the change reaches every department. | Restructuring reshapes reporting lines, roles and team structures, which changes who makes decisions and how work is shared. | External changes arise outside the firm, in the environment it cannot control. The STEEPLE factors (social, technological, economic, environmental, political, legal and ethical) give a checklist for spotting them, and they assess external factors only. | External pressures include economic conditions, competitor actions, new regulation, technological developments, climate change and pandemics. The COVID-19 pandemic from March 2020 closed many workplac"
+"b": "Organisations (businesses, public bodies and not-for-profits) face change throughout their lives. It comes either from inside the business, where managers choos",
+"points": "Internal changes are changes the organisation chooses or starts itself: new leadership, restructuring, the introduction of new technology, growth and the launch of new products. | A new chief executive can alter strategy"
 },
 {
 "block": 1,
 "h": "Why people resist change",
-"b": "Resistance to change is opposition, open or hidden, from people in an organisation to a planned change in how work is done. It is a natural human response, and managers need to understand its causes before they can address it.",
-"points": "Fear of job loss makes employees resist changes that may reduce headcount, change roles or cut hours. The effect is that staff may slow the change down or work against it to protect their positions. | Loss of status or control occurs when people believe they will lose influence, expertise or authority over their own work. A long-serving employee whose skills are made less valuable by a new system may therefore oppose it. | Uncertainty about what a change means for them leads people to resist it, even where the change is ultimately beneficial. People tend to prefer a known situation to an unknown one. | Habit makes people attached to familiar routines and reluctant to learn new methods or systems, so they keep using the old way and the change is adopted slowly. | Lack of trust in management, or lack of information about why the change is happening, fuels suspicion and opposition because s"
+"b": "Resistance to change is opposition, open or hidden, from people in an organisation to a planned change in how work is done. It is a natural human response, and ",
+"points": "Fear of job loss makes employees resist changes that may reduce headcount, change roles or cut hours. The effect is that staff may slow the change down or work against it to protect their positions. | Loss of status or c"
 },
 {
 "block": 2,
 "h": "Why unmanaged resistance matters",
 "b": "Resistance that is not handled can delay or derail change, so it has real costs for the organisation.",
-"points": "Resistance can slow implementation, so the benefits a change was meant to deliver arrive later than planned. | Staff who resist may reduce their productivity, lower the quality of their work or leave, which increases recruitment and training costs. | Widespread opposition can cause a change to fail completely, wasting the money and time already invested in it. | Handling change fairly and openly respects employees and sustains the trust that makes future change easier to achieve."
+"points": "Resistance can slow implementation, so the benefits a change was meant to deliver arrive later than planned. | Staff who resist may reduce their productivity, lower the quality of their work or leave, which increases rec"
 },
 {
 "block": 3,
-"h": "Practices that promote innovation",
-"b": "Innovation is the creation and successful application of new ideas, products, processes or methods that add value for the organisation. An idea with no application is not innovation. It thrives where employees are encouraged to generate ideas and where failure is treated as a source of learning.",
-"points": "Empowerment gives employees the authority, information and resources to make decisions about their own work, so they can act on ideas without waiting for approval at every step. | Idea schemes give staff a formal route for submitting suggestions, which can then be assessed and rewarded. Online suggestion systems make this easy to run. | Time for projects lets staff work on new ideas during working hours rather than only in their spare time. For example, a software firm might give staff a fixed weekly time slot for their own projects. | Rewarding risk-taking signals that well-judged attempts are valued even when they do not succeed, which encourages staff to try new things. | Cross-functional teams bring together people from different departments, combining their skills and perspectives on a problem so ideas are tested from several angles. | Tolerance of failure allows experiments to be r"
+"h": "Practices that promote innovation"
 },
 {
 "block": 4,
-"h": "Entrepreneurial and intrapreneurial thinking",
-"b": "Both forms of thinking involve spotting opportunities and acting on them, but they differ in where the activity takes place and who carries the risk.",
-"points": "Entrepreneurial thinking means identifying an opportunity and accepting the financial risk of starting or growing a business to exploit it. The entrepreneur starts or runs the venture and bears its financial risk. | Intrapreneurial thinking (intrapreneurship) is entrepreneurial behaviour by an employee inside an existing organisation, such as developing a new product line for the employer. | An intrapreneur can deliver innovation for the employer without carrying the personal financial risk of founding a new business, which is the key difference from an entrepreneur. | Entrepreneurial thinking helps established firms adapt faster than competitors that rely only on existing routines, because staff keep looking for new ways to respond to change. | Business and financial literacy supports both forms of thinking, because an idea needs costing and a sound financial case before it can be pursu"
+"h": "Entrepreneurial and intrapreneurial thinking"
 },
 {
 "block": 5,
-"h": "Ways to overcome resistance",
-"b": "Managers can reduce resistance by addressing its cause, so the approach chosen should match the reason for opposition. Each reason is a cause; each approach below is an action by management.",
-"points": "Communication explains the reasons for the change, what it involves and how it affects each group. It reduces uncertainty and lack of information, and builds trust. | Consultation and participation involve employees in planning the change, which increases their sense of ownership of it and reduces loss of control. | Training builds the skills people need to work in the new way, addressing fear of failing or being left behind, and the pull of habit. | Support, such as coaching or extra help during the transition, eases the extra workload that change creates. | Negotiation and incentives offer something in return for accepting change, such as a bonus or an agreed guarantee about job security. This answers fear of job loss directly. | Leading by example shows that managers are personally committed to the change, which makes it more credible to staff and helps where trust is low. | Phased ch"
+"h": "Ways to overcome resistance"
 }
 ]
 },
@@ -469,62 +386,48 @@
 {
 "block": 0,
 "h": "What the annual Budget is",
-"b": "Every year the government decides how much money to collect from people and businesses and how to spend it. That plan is the Budget, and it reaches workers through their pay, the services they use and the wider economy.",
-"points": "The government raises money mainly through taxes and spends it on services and social welfare (payments to people who are unemployed, retired, ill or caring for others). If spending is more than the money raised there is a deficit, and if it is less there is a surplus. | The annual Budget is the government's plan for raising tax and spending in the coming year. It is usually announced in the autumn for the following year, in October: Budget 2026 was announced on 7 October 2025 and Budget 2027 on 6 October 2026. | The Minister for Finance presents the Budget. Its tax changes are given legal effect through the Finance Act, a new Act each year, after debate in the Oireachtas (the Dáil and Seanad, which pass Ireland's laws). | The Budget sets tax bands, tax credits, social welfare rates and spending on services such as health, education and housing. | Workers are affected directly, through t"
+"b": "Every year the government decides how much money to collect from people and businesses and how to spend it. That plan is the Budget, and it reaches workers thro",
+"points": "The government raises money mainly through taxes and spends it on services and social welfare (payments to people who are unemployed, retired, ill or caring for others). If spending is more than the money raised there is"
 },
 {
 "block": 1,
-"h": "Income tax, tax credits and bands",
-"b": "Income tax is charged in bands and reduced by credits. Two ideas are easy to confuse: the band (how much income is taxed at one rate) and the credit (a sum taken off the tax owed).",
-"points": "Income tax is charged on taxable income at different rates across bands. Changing the width of a band changes how much tax a worker pays: widening the band taxed at the lower rate means less tax for those earning above the old threshold. | Tax credits reduce the tax a person owes, so an increase in a credit raises take-home pay for everyone who claims it by the same amount, whatever their income. | A tax band decides the rate at which income is taxed, while a tax credit is subtracted from the tax bill after it has been calculated. This is why a credit helps low and high earners equally, while a band change helps only those whose income reaches the band. | As announced in October 2026, Budget 2027 raises the standard-rate (40%) threshold for a single person from €44,000 to €46,500. It also raises the personal, PAYE and earned income tax credits by €125 each, with tax changes taking effect"
+"h": "Income tax, tax credits and bands"
 },
 {
 "block": 2,
-"h": "USC and PRSI",
-"b": "Income tax is not the only charge on pay. The Universal Social Charge and PRSI are separate deductions, and a Budget can change them without touching income tax.",
-"points": "The Universal Social Charge (USC) is a separate charge on gross income (pay before deductions), with its own bands, paid in addition to income tax. It is a different charge from income tax and should not be treated as the same thing. | As announced in October 2026, Budget 2027 raises the upper limit of the 2% USC band by €1,600 to €30,300. This means more of a worker's income is charged at the lower rate. | PRSI (Pay Related Social Insurance) is a contribution from pay that funds certain social welfare benefits, such as illness benefit and the State pension, and builds the worker's insurance record, which affects entitlement to those benefits. | A Budget change to income tax, tax credits or USC can alter net pay (pay after deductions) even when gross pay stays the same. For example, a larger tax credit leaves a worker with more take-home pay without any pay rise."
+"h": "USC and PRSI"
 },
 {
 "block": 3,
-"h": "Minimum wage, social welfare and other supports",
-"b": "Budgets also change the wages and supports that sit alongside tax. Each measure helps some groups, and each has a cost for someone else.",
-"points": "Minimum wage decisions raise the income of low-paid workers, but they also add to employers' costs, which can affect hiring. | As of 2026 the adult rate is €14.15 an hour from 1 January 2026. Budget 2027 announced a rise of 79 cent to €14.94 an hour from 1 January 2027. | Social welfare changes affect households with children, jobseekers, carers and pensioners, and some payments are means tested (given only to people whose income falls below a set level). | Budget 2027 raises weekly social welfare rates by €10 from January, raises the fuel allowance by €5 to €43 a week and raises the home carer credit by €100. | Childcare supports lower the cost of early education and care, which makes it easier for parents to take up or keep work. Budget 2027 cuts the maximum creche fee from €735 to €550 for children up to senior infants from September 2027. | Housing supports, including social housing "
+"h": "Minimum wage, social welfare and other supports"
 },
 {
 "block": 4,
-"h": "Indirect taxes and fuel excise",
-"b": "Not every tax comes out of pay. Indirect taxes are added to the price of what people buy, so a Budget can change a worker's spending power without touching their payslip.",
-"points": "Indirect taxes (taxes added to the price of goods, such as VAT and excise duties) affect consumers' spending power even when income taxes are unchanged. | Budget 2027 postponed the restoration of petrol and diesel excise from 1 November to 28 February, with restoration then in stages. The postponement is not the end of the change."
+"h": "Indirect taxes and fuel excise"
 },
 {
 "block": 5,
-"h": "Auto-enrolment pensions",
-"b": "Many workers currently have no pension. Auto-enrolment is the State's response: workers are signed up by default, so saving for retirement becomes the normal choice rather than something they must set up themselves.",
-"points": "Auto-enrolment is a system in which eligible workers are enrolled in a workplace pension by default, with the option to opt out. Starting costs the worker no effort, which is why more people end up saving. | Contributions come from the worker, the employer and the State, which is intended to increase retirement savings. MyFutureFund, the State system, began collecting contributions on 1 January 2026, and it is run by the National Automatic Enrolment Retirement Savings Authority (NAERSA). | In 2026 to 2028 the employee and the employer each pay 1.5% of gross pay and the State adds 0.5%, and the rates rise in stages over ten years. The State adds €1 for every €3 the employee pays. | Many workers have no pension, and saving early benefits from long-term growth on the money invested, because contributions made in the early years have longer to grow. | Before opting out, a worker should check"
+"h": "Auto-enrolment pensions"
 },
 {
 "block": 6,
 "h": "Trade-offs and who gains from a Budget",
-"b": "No Budget can please everyone, because the government has a limited amount of money. Every measure helps one group and costs something elsewhere, and a good answer shows both sides.",
-"points": "A Budget is a trade-off: tax cuts can reduce the money available for public services, while higher spending may require higher taxes or borrowing. | Low-paid workers may gain most from minimum wage increases and targeted credits, while higher earners may be more affected by changes to tax bands. A higher minimum wage, however, adds to employers' costs. | A tax credit raises take-home pay by the same amount for everyone who claims it, while a band change helps only those whose income reaches the band. This is why the two measures can be judged differently for fairness. | Fairness is an ethical question: a measure that gives one group a large gain and another group little raises the question of whether the Budget is fair. Claims about the 'average' gain can hide how different groups are affected, so read them honestly. | Budget decisions on fuel excise and carbon-related taxes balance cost"
+"b": "No Budget can please everyone, because the government has a limited amount of money. Every measure helps one group and costs something elsewhere, and a good ans",
+"points": "A Budget is a trade-off: tax cuts can reduce the money available for public services, while higher spending may require higher taxes or borrowing. | Low-paid workers may gain most from minimum wage increases and targeted"
 },
 {
 "block": 7,
-"h": "Reading a payslip",
-"b": "A payslip shows how gross pay becomes the money that lands in the bank. Reading it lets a worker see exactly where Budget changes show up.",
-"points": "Gross pay is pay before any tax or other deductions are taken out. | Deductions include income tax, USC, employee PRSI, and any pension or union contributions the worker has agreed to pay. | Net pay, also called take-home pay, is gross pay less all deductions. | A sample worker on a sample gross wage shows the layout: gross pay at the top, then income tax, USC, PRSI and pension as deductions, then net pay at the bottom. The figures are for illustration only, not real rates. | Checking the payslip against the hours worked and the agreed rate helps a worker spot errors early, because a mistake in hours or rate flows into every deduction. | Payslips and tax records are digital, so employees should check them online."
+"h": "Reading a payslip"
 },
 {
 "block": 8,
 "h": "Informed decisions as an employee",
-"b": "An informed employee looks beyond the headline wage. Good decisions about a job depend on the whole package and on how government decisions change take-home pay.",
-"points": "An informed employee checks the contract, understands pension options and knows their statutory rights (rights set by law) before making decisions. | Comparing jobs should include benefits such as pension matching (a sample business matching the employee's pension contribution), sick pay and flexible working, not only the headline pay, because a lower wage with strong benefits can be worth more overall. | Understanding how Budget changes affect take-home pay helps workers plan their saving and spending. | Employees on the margins, such as gig workers, may have a different tax and pension position from other workers."
+"b": "An informed employee looks beyond the headline wage. Good decisions about a job depend on the whole package and on how government decisions change take-home pay",
+"points": "An informed employee checks the contract, understands pension options and knows their statutory rights (rights set by law) before making decisions. | Comparing jobs should include benefits such as pension matching (a sam"
 },
 {
 "block": 9,
-"h": "Discussing workplace and budget news",
-"b": "Workplace and Budget stories give a chance to apply everything above. The skill is to analyse a story rather than copy its headline.",
-"points": "Workplace news often covers pay disputes, redundancies, Budget measures and new employment rights, and each needs a clear view of who gains and who loses. | Reading workplace news critically means identifying the decision, who is affected and the evidence behind the claims made. | Analyse a story by identifying the decision, its effect on workers, the government's reasons and the trade-offs involved. | Example 1, Budget 2027 (October 2026, Irish Times, 6 October 2026): the decision is a package of tax and welfare changes, with effects of higher take-home pay for earners, renters and parents. The trade-off is the cost to the Exchequer. | Example 2, the start of MyFutureFund auto-enrolment (January 2026, gov.ie): the decision is a State retirement savings system, with workers saving more for retirement. The trade-offs are less take-home pay now and extra cost for employers."
+"h": "Discussing workplace and budget news"
 }
 ]
 },
@@ -545,56 +448,44 @@
 {
 "block": 0,
 "h": "Why economic indicators matter",
-"b": "An economic indicator is a measure of how the economy is performing. Businesses read indicators to decide when to hire, borrow, invest, set prices or hold back, so they are the starting point for planning growth.",
-"points": "Indicators are published regularly by bodies such as the Central Statistics Office (CSO, Ireland's official statistics agency) and the European Central Bank (ECB), so a business can track trends over time rather than guess. | A business cannot control an indicator, but it can plan for it, for example by adjusting prices, staffing, borrowing and expansion before a change hits its costs or sales. | Every effect of an indicator comes back to a business's costs (what it pays to operate), revenue (what it earns from sales) and profit (revenue minus costs). | The other idea behind the effects is demand (how much customers want to buy at a given price). Exports (goods and services sold abroad) and imports (those bought from abroad) matter too. | Indicators should be read together, because a rise in one can offset or amplify the effect of another. For example, rising growth lifts demand, but if "
+"b": "An economic indicator is a measure of how the economy is performing. Businesses read indicators to decide when to hire, borrow, invest, set prices or hold back,",
+"points": "Indicators are published regularly by bodies such as the Central Statistics Office (CSO, Ireland's official statistics agency) and the European Central Bank (ECB), so a business can track trends over time rather than gue"
 },
 {
 "block": 1,
 "h": "Inflation",
-"b": "Inflation is a sustained rise in the general price level, which means money buys less over time. It is not the same as one price going up: it is prices rising across the economy.",
-"points": "In Ireland the CSO measures inflation through the Consumer Price Index (CPI), which follows the cost of a fixed basket of goods and services bought by households and compares it with a base period. This is why it shows the average change in prices rather than any single price. | As of October 2026 the CSO reported that prices rose 4.3% in the 12 months to October 2026, up from 4.1% in September and the highest rate since December 2023. Housing, water, electricity, gas and other fuels rose 10.7% and transport rose 9.0%. | Rising inflation raises a business's input costs, such as energy, materials and wages, and squeezes profit margins if the business cannot pass those costs on to customers. | Inflation erodes consumers' purchasing power (what their income can buy), so households cut back on non-essential spending, which reduces demand for many businesses. | Businesses respond by raising p"
+"b": "Inflation is a sustained rise in the general price level, which means money buys less over time. It is not the same as one price going up: it is prices rising a",
+"points": "In Ireland the CSO measures inflation through the Consumer Price Index (CPI), which follows the cost of a fixed basket of goods and services bought by households and compares it with a base period. This is why it shows t"
 },
 {
 "block": 2,
 "h": "Employment and unemployment",
-"b": "Employment indicators show how many people are working and how easily a business can find staff. They affect both sides of a business: who it can hire, and who can afford to buy from it.",
-"points": "The employment rate is the share of the working-age population in paid work. The unemployment rate is the share of the labour force without work who are available for work and actively seeking it. These are different shares of different groups, so do not mix them up. | The labour force is the people in work plus the people who are unemployed and seeking work. This is why the unemployment rate is measured against the labour force, not the whole population. | In Ireland the CSO publishes these figures from the Labour Force Survey, which is a household survey. In Quarter 3 2026 it counted 2,884,100 people in employment and 150,700 unemployed, a labour force of 3,034,800. | Low unemployment means more consumers have income to spend, so demand for goods and services tends to grow. | Low unemployment also makes it harder and more expensive to recruit, because workers have more choice of employ"
+"b": "Employment indicators show how many people are working and how easily a business can find staff. They affect both sides of a business: who it can hire, and who ",
+"points": "The employment rate is the share of the working-age population in paid work. The unemployment rate is the share of the labour force without work who are available for work and actively seeking it. These are different sha"
 },
 {
 "block": 3,
-"h": "Interest rates",
-"b": "An interest rate is the cost of borrowing, a percentage of the amount borrowed, or the return paid on savings. It affects investment decisions in every business, because most expansion is paid for partly with borrowed money.",
-"points": "Ireland uses the euro, so the European Central Bank sets the main euro-area policy interest rates, and Irish banks set their own lending rates in response. The ECB does not set Irish bank loan or mortgage rates directly. | Higher interest rates raise repayments on variable-rate loans (loans whose rate moves with market rates) and overdrafts, which reduces business investment and household spending on credit. | Higher rates also make saving more attractive, which can reduce spending and the demand for borrowing. | Lower interest rates make borrowing cheaper, which encourages investment in equipment, premises and expansion, and supports consumer spending on credit. | A business with heavy debt is especially exposed to rate rises, so understanding the terms of its loans, including whether the rate is fixed or variable, is part of sound financial management."
+"h": "Interest rates"
 },
 {
 "block": 4,
-"h": "Economic growth and development",
-"b": "Economic growth and development are related but different, and both matter to business. Growth is about how much is produced; development is about how well people live.",
-"points": "Economic growth is an increase in the real value of goods and services produced over time, meaning the increase after allowing for inflation. Allowing for inflation matters because output can look larger simply because prices rose. | Gross domestic product (GDP) measures the value of output produced within a country's borders in a given period. | Gross national product (GNP) adjusts GDP by adding income earned abroad by residents and subtracting income paid to foreign owners. | Modified GNI, known as GNI*, is designed to remove distortions caused by the activity of multinational companies, so it gives a clearer view of the domestic economy in Ireland. | Ireland uses GNI* because GDP can overstate the size of the domestic economy when multinational activity is large. The CSO's figures for 2025 (preliminary) show GDP at 602,441 million euro against GNI* at 333,971 million euro, a big gap. "
+"h": "Economic growth and development"
 },
 {
 "block": 5,
-"h": "Exchange rates",
-"b": "An exchange rate is the price of one currency in terms of another, and it affects any business that buys or sells across borders. Whether a change helps or hurts depends on whether the firm mainly exports or imports.",
-"points": "A stronger euro makes Irish exports more expensive for overseas buyers and imports cheaper, which can reduce the competitiveness of exporters. | A weaker euro makes Irish exports cheaper abroad, which helps exporters, but it raises the euro cost of imported raw materials and fuel. | Businesses earning revenue in dollars or sterling face currency risk, because a change in the exchange rate changes the euro value of that revenue, and they may hedge (take steps to protect themselves) against it. | Tourism businesses are affected too: a weaker euro can make Ireland cheaper for visitors from the United States or the United Kingdom, so a hotel may see more overseas bookings."
+"h": "Exchange rates"
 },
 {
 "block": 6,
-"h": "Consumer confidence",
-"b": "Consumer confidence is how optimistic households feel about their own finances and the wider economy, and it is measured through regular surveys. It matters because confident households spend and worried ones hold back.",
-"points": "High confidence encourages spending on discretionary items (things people want rather than need) such as holidays, cars and dining out, which boosts retail, hospitality and tourism. | Low confidence leads households to save more and defer purchases, which hits businesses selling non-essential goods hardest. | Businesses respond to changes in confidence by adjusting stock levels, hiring plans and marketing budgets, often before the change shows in sales figures, because the survey signals what customers are likely to do. | A monthly consumer sentiment survey of 1,000 adults, reported on 3 November 2026, put confidence for October 2026 at 61.6. That was above its average since March of 59.6 but well below its 30-year average of 83."
+"h": "Consumer confidence"
 },
 {
 "block": 7,
-"h": "Reading an indicator from a graph",
-"b": "Exam questions often show an indicator as a graph or infographic, and the skill is to describe what it shows and then link it to business. Indicators are published as open data by the CSO and ECB, so the same skill applies to the digital dashboards and infographics firms use.",
-"points": "1. Start by reading the title, the units, the scale and the time period, so that the indicator and its measurement are clear. | 2. Identify the direction and rate of change, and any turning points, because a sudden change can matter more than a gradual one. | 3. Quote figures from the graph accurately, and avoid treating a single data point as proof of a long-term trend. | 4. Link the trend to business effects, such as rising costs or falling demand, and state what the business should do in response."
+"h": "Reading an indicator from a graph"
 },
 {
 "block": 8,
-"h": "Explaining the impact on a business's growth",
-"b": "A strong answer picks indicators, then shows how each one changes a business's decision to grow. The same pattern works for any indicator.",
-"points": "For each indicator, state the direction of change, the mechanism (costs, demand, borrowing or exports) and the effect on the growth decision, such as whether to expand, hire or invest. | Tie each effect to a business type, for example a small retailer, an exporter of food products or a hotel, so the point is specific rather than general. | Pick effects that are really different from each other. If all three indicators lead to the same point, such as higher costs, the answer is thin. | For fuller discuss or evaluate answers, give positive and negative effects, say which business is affected most and why, and finish with a justified conclusion."
+"h": "Explaining the impact on a business's growth"
 }
 ]
 },
@@ -608,51 +499,43 @@
 }
 ],
 "examDrawParts": [
-"LC Business Ordinary 2013 — Section 2 — Q3 (A): Title: Taxation received by the Irish Government in 2012.\nCategory axis: Income Tax, VAT, Corporation Tax and Excise Duties, with one label under each bar.\nValue axis: Labelled €bn, with a scale from 0 to 15.\nIncome Tax bar: Height 15, representing €15 billion.\nVAT bar: Height 10, representing €10 billion.\nCorporation Tax bar: Height 4, representing €4 billion.\nExcise Duties bar: Height 5, representing €5 billion.",
-"LC Business Ordinary 2026 — Section 2 — Q3 (A): Title: Government Expenditure 2026 (€ billion).\nVertical axis: Expenditure in € billion, labelled.\nHorizontal axis: Category of expenditure, labelled.\nSocial Protection: bar drawn to €29 billion.\nHealth: bar drawn to €27 billion.\nEducation: bar drawn to €13 billion.\nHousing: bar drawn to €11 billion.\nTransport: bar drawn to €5 billion.\nAll bars are drawn to the same scale."
+"LC Business Ordinary 2013 — Section 2 — Q3 (A): Title: Taxation received by the Irish Government in 2012.\nCategory axis: Income Tax, VAT, Corporation Tax and Excise Duties, with one label under each bar.\nValue axis: Labelled €bn, with a scale from 0 to 15.\nIncome Tax bar: Height 15, representing €15 billion.\nVAT bar: Height 10, representing €10 billion.\nCorporation Tax bar: Height 4, representing €4 billion.\nExcise D",
+"LC Business Ordinary 2026 — Section 2 — Q3 (A): Title: Government Expenditure 2026 (€ billion).\nVertical axis: Expenditure in € billion, labelled.\nHorizontal axis: Category of expenditure, labelled.\nSocial Protection: bar drawn to €29 billion.\nHealth: bar drawn to €27 billion.\nEducation: bar drawn to €13 billion.\nHousing: bar drawn to €11 billion.\nTransport: bar drawn to €5 billion.\nAll bars are drawn to the same sca"
 ],
 "blocks": [
 {
 "block": 0,
 "h": "Policy and legislation",
-"b": "Government policy sets out what the state intends to achieve, while legislation is binding law passed by the Oireachtas (the national parliament: the Dáil, the Seanad and the President). Businesses need to tell the two apart, because only one of them can be enforced.",
-"points": "Irish government policy means actions or statements of guidance adopted by the government and used as a basis for decision-making. In plain terms, a policy is a plan of action that sets goals and the means of reaching them, led by the Department responsible and adopted by the government. | A policy on its own creates no legal obligation, because it is a statement of intent. A firm cannot be prosecuted for ignoring a policy, but it can be penalised for breaking a law. | Legislation is law passed by the Oireachtas that binds individuals, businesses and public bodies. A Bill becomes an Act only after it passes both Houses (the Dáil and the Seanad) and is signed by the President. | Statutory instruments are secondary legislation, made by a minister under an Act to fill in the detail. For example, a minister makes detailed rules under an Act, so the Oireachtas does not have to pass a new Act "
+"b": "Government policy sets out what the state intends to achieve, while legislation is binding law passed by the Oireachtas (the national parliament: the Dáil, the ",
+"points": "Irish government policy means actions or statements of guidance adopted by the government and used as a basis for decision-making. In plain terms, a policy is a plan of action that sets goals and the means of reaching th"
 },
 {
 "block": 1,
 "h": "Sectors of the economy",
-"b": "Government policies do not hit every business equally, because businesses are grouped into sectors and each policy reaches some sectors more than others. Knowing the sector is the first step in explaining a policy's effect.",
-"points": "A sector of the economy is a group of producers or service providers categorised by the goods or services they output. The Central Statistics Office (CSO) publishes the list of sectors within the Irish economy. | For this topic, use plain categories: agriculture and agri-food, industry and manufacturing, construction, energy, transport, retail and wholesale, and tourism and hospitality. | One policy can reach several sectors, and one sector is affected by several policies. For example, a haulage firm in the transport sector is affected by both climate policy and carbon tax."
+"b": "Government policies do not hit every business equally, because businesses are grouped into sectors and each policy reaches some sectors more than others. Knowin",
+"points": "A sector of the economy is a group of producers or service providers categorised by the goods or services they output. The Central Statistics Office (CSO) publishes the list of sectors within the Irish economy. | For thi"
 },
 {
 "block": 2,
 "h": "Government policy across sectors",
-"b": "Here are six policies, each tied to the sector it reaches most, with the effect on business. Pick three for three different sectors when a question asks for them.",
-"points": "Climate Action Plan (energy, transport, buildings, industry, agriculture): the Climate Action and Low Carbon Development Act 2015, as amended in 2021, requires the plan to be updated each year. The plan is the policy and the annual update is the legal duty. | The Climate Action Plan 2025 was approved by Government in April 2025 as a roadmap to halve emissions by 2030 and reach climate neutrality by 2050. It works within carbon budgets and sectoral emissions ceilings for electricity, transport, buildings, industry and agriculture. | Carbon tax (transport and any firm using fossil fuels): a charge on fossil fuels, with increases written into law (Finance Act 2020) each year to 2030. | Because it rises on a schedule set in law, carbon tax raises fuel costs for transport firms and gives businesses a reason to invest in efficiency. | Housing (construction): 'Delivering Homes, Building Communi"
+"b": "Here are six policies, each tied to the sector it reaches most, with the effect on business. Pick three for three different sectors when a question asks for the",
+"points": "Climate Action Plan (energy, transport, buildings, industry, agriculture): the Climate Action and Low Carbon Development Act 2015, as amended in 2021, requires the plan to be updated each year. The plan is the policy and"
 },
 {
 "block": 3,
-"h": "Ethical, sustainability and digital angles of policy",
-"b": "Policy does not only change business costs. It also pushes firms to act in more sustainable and fairer ways, and it increasingly works through digital tools.",
-"points": "Sustainability: climate policy and carbon tax push firms to cut emissions and to report on them, so a firm has a financial reason as well as an environmental one to change how it operates. | Sustainability and technology: a policy can require firms to adopt low-carbon technology, such as moving a delivery fleet to electric vans, which shifts what a business must invest in. | Ethics: a minimum wage is a fairness measure for workers, because it sets a floor under pay so that an employer cannot pay below the legal rate. | Digital: public consultations and the Register of Lobbying are online and searchable, so firms and citizens can take part in, and check, how policy is influenced."
+"h": "Ethical, sustainability and digital angles of policy"
 },
 {
 "block": 4,
-"h": "How business influences policy",
-"b": "Business shapes policy through organised groups and direct engagement, not only through voting. An interest group is an organised body that represents the shared views of a group of people or businesses to government, so it speaks for many, not for one firm.",
-"points": "Representative bodies speak for whole groups of firms. Ibec (the main employer representative body) puts employers' views to government, ISME speaks for small and medium firms, and Chambers Ireland speaks for local business communities. | Sector bodies, such as the Irish Farmers' Association and Food and Drink Industry Ireland, lobby on issues specific to their industry, so government hears about problems that general bodies might miss. | Trade unions, through the Irish Congress of Trade Unions, represent workers and take part in consultation on pay, employment law and social policy. This gives employees a voice beside employers. | Public consultations and written submissions let firms comment on draft policies before they are finalised, which means problems can be raised while the policy can still change. | Pre-Budget submissions to the Department of Finance and to Oireachtas committees"
+"h": "How business influences policy"
 },
 {
 "block": 5,
-"h": "Regulation of lobbying",
-"b": "Lobbying is legal, but the public used to have no way to see who was trying to influence decisions. The Regulation of Lobbying Act 2015 makes it visible by requiring registration and returns of activity.",
-"points": "The Act was signed in March 2015 and commenced on 1 September 2015. Its enforcement provisions (Part 4) commenced on 1 January 2017. | Certain lobbyists must register on the Register of Lobbying, a public record of registered lobbyists and their lobbying activity, and file returns describing the matters they lobbied on. Returns are filed three times a year, within 21 days of the end of each period. | The Register is kept by the Standards in Public Office Commission (SIPO) and can be searched by the public online at lobbying.ie. It lists lobbying activity only, not donations to parties. | The Act covers contact with designated public officials, including ministers and senior officials. Each public body must publish a list of its designated officials, and the Act places no filing duty on the officials. | Transparency lets citizens, journalists and rival interests see which groups are tryin"
+"h": "Regulation of lobbying"
 },
 {
 "block": 6,
-"h": "Evaluating business influence on policy",
-"b": "Business influence can improve policy but can also distort it, so a balanced evaluation weighs both sides before reaching a judgement.",
-"points": "Advantage: business brings practical knowledge of markets, costs and jobs, which can produce policy that firms can actually implement. | Advantage: consultation gives government evidence it might not otherwise have, which can improve the quality of legislation. | Disadvantage: large firms with dedicated lobbying staff can gain more access than small firms, so policy may favour big business. | Disadvantage: consumers, workers and the environment can be under-represented when business groups dominate a debate, because they have fewer organised voices. | Interest groups compete with one another, so a proposal may face pressure from employers, unions and environmental groups at the same time. This competition can balance the influence of any single group."
+"h": "Evaluating business influence on policy"
 }
 ]
 },
@@ -672,62 +555,48 @@
 {
 "block": 0,
 "h": "Why businesses carry out market research",
-"b": "A market is the set of actual and potential buyers of a product or service, and those buyers differ in needs, income and habits, so no business can serve everyone equally well. Market research is gathering and analysing information about customers, competitors and the market, so that decisions rest ",
-"points": "A business exists to meet customer needs at a profit, so decisions made without evidence carry the risk of a failed product that nobody wants to buy. | It identifies the target market, meaning the group of customers the business most wants to reach. | It tests demand for a product or service before large sums are spent developing it, which protects the business from costly mistakes. | It shows what customers value, what they are willing to pay and where gaps exist in the market that a new product could fill. | It reduces the risk of launching something customers do not want. | A clear, specific research question keeps the work focused. The specification calls this refining a question using SMART objectives: \"Refining a question for research based on it being specific, measurable, achievable, relevant, and timebound.\""
+"b": "A market is the set of actual and potential buyers of a product or service, and those buyers differ in needs, income and habits, so no business can serve everyo",
+"points": "A business exists to meet customer needs at a profit, so decisions made without evidence carry the risk of a failed product that nobody wants to buy. | It identifies the target market, meaning the group of customers the "
 },
 {
 "block": 1,
 "h": "Desk (secondary) research",
-"b": "Desk research uses information that already exists, collected by others for another purpose, so it is usually quicker and cheaper to obtain. The specification defines the two kinds of source together: \"Sources of information can be either primary or secondary. Primary sources involve original docume",
-"points": "Sources include Central Statistics Office (CSO) publications, industry reports, trade associations and competitors' published accounts. | The CSO is Ireland's national statistical office. Its Census of Population 2022 recorded a State population of 5,149,139 on 3 April 2022 and an average age of 38.8, the kind of age profile a business could use to segment its market. | The same census found the over-70s were the fastest-growing age group (up 26% since 2016) and the 40 to 44 group was the largest share of the population, which is demographic data a business could use. | Online analytics from a company's own website or social media pages are classed here as secondary data about its existing customers, because the information already exists and was not gathered for one specific question. | Strength: desk research is fast and inexpensive, and it can cover a wide area or a long period of tim"
+"b": "Desk research uses information that already exists, collected by others for another purpose, so it is usually quicker and cheaper to obtain. The specification d",
+"points": "Sources include Central Statistics Office (CSO) publications, industry reports, trade associations and competitors' published accounts. | The CSO is Ireland's national statistical office. Its Census of Population 2022 re"
 },
 {
 "block": 2,
-"h": "Field (primary) research",
-"b": "Field research collects new data first-hand from customers or the market, for the business's own question. Because it is designed for that one purpose, it answers exactly what the business needs to know.",
-"points": "Surveys are questionnaires given to a sample, by post, online, by phone or in person, and they usually produce quantitative data. Online surveys are now among the cheapest ways to reach customers. | Interviews are one-to-one conversations that give detailed insight into customers' motives and attitudes, because the interviewer can ask follow-up questions. | Focus groups bring a small group together for a guided discussion, which reveals shared views and reactions to a product. | Observation records what customers actually do in a shop or online, rather than what they say they do, which matters because people do not always act as they claim. | Test marketing launches a product in a limited area to see how customers respond before a full launch. For example, a small food producer might test a new product at a farmers' market (a sample business). | Strength: the data is specific to the busi"
+"h": "Field (primary) research"
 },
 {
 "block": 3,
-"h": "Combining desk and field research and choosing a method",
-"b": "Most businesses do not pick one type of research alone. Each has strengths that cover the other's weaknesses, and the choice depends on the business and the decision it faces.",
-"points": "Businesses usually start with desk research to frame the question and save cost, then use field research to fill the gaps that existing data cannot answer. | The method chosen depends on the question being asked, the cost, the time available, the accuracy needed and the size of the business. | A small business with a limited budget may rely on desk research and a short survey, because the cost and time of research must be weighed against the value of the decision it informs."
+"h": "Combining desk and field research and choosing a method"
 },
 {
 "block": 4,
-"h": "Quantitative and qualitative data",
-"b": "Research produces two types of data, and businesses often use both to build a full picture of the market. One tells the business how many, the other tells it why.",
-"points": "Quantitative data is numerical and can be counted or measured, such as the number of respondents who prefer a particular flavour. | Quantitative data can be statistically analysed, which makes it useful for comparing groups and spotting trends. | Qualitative data is descriptive and explores opinions, motives and feelings, usually gathered through interviews and focus groups. | Quantitative results show how many customers hold a view, while qualitative results explain why they hold it."
+"h": "Quantitative and qualitative data"
 },
 {
 "block": 5,
-"h": "Sampling and judging how reliable research is",
-"b": "A business cannot ask every customer, so it surveys a sample, a subset of a population (the whole group being studied), and uses the results to draw conclusions about the whole population. The conclusions are only as good as the sample and the questions.",
-"points": "A representative sample reflects the key characteristics of the population, such as age and location, so its results are more reliable. | A sample that is too small or biased, such as surveying only friends, produces misleading results. | Random sampling gives every member of the population an equal chance of selection, which reduces bias. | Biased or leading questions push respondents towards an answer, so the results do not show what customers really think. | Out-of-date data no longer matches today's customers, so decisions based on it can be wrong. | What people say and what they do can differ, which is why observation is a useful check on survey answers."
+"h": "Sampling and judging how reliable research is"
 },
 {
 "block": 6,
-"h": "Ethical, sustainability and digital issues in research",
-"b": "Research involves real people and their personal information, so a business must collect it responsibly. The same tools that make research cheap online also raise questions about how data is used.",
-"points": "Respondents must be told how their data will be used, and taking part must be voluntary. | Data must be stored securely, and children and vulnerable people need extra care. | Personal data is protected by law. The General Data Protection Regulation (GDPR), in force in Ireland since 25 May 2018, and the Data Protection Act 2018 require that personal data collected in research is lawfully collected and used for the stated purpose. The Data Protection Commission is the Irish regulator. | Online analytics and online surveys are now the cheapest sources of customer data for a business. | Research can show whether customers value sustainable products, which helps a business decide what to offer. | A biased or misleading survey wastes resources and damages the trust of customers."
+"h": "Ethical, sustainability and digital issues in research"
 },
 {
 "block": 7,
-"h": "The target market and segmentation",
-"b": "Once research has shown who the customers are, a business chooses which of them to focus on. That focus is the target market, and the way to find it is segmentation.",
-"points": "The target market is the specific group of customers a business chooses to focus on, found through research and segmentation. It is narrower than the whole market. | Identifying it matters because a narrower group lets the business tailor its product and marketing to customers it understands, and use limited money where it counts. The target market also drives the marketing mix, the combination of choices a business makes to sell its product. | Market segmentation divides a market into groups that share similar characteristics or needs. | The sequence is to segment the market, then choose one or more segments to target, then build a profile of the typical customer in them."
+"h": "The target market and segmentation"
 },
 {
 "block": 8,
-"h": "Bases for segmentation",
-"b": "Segmentation uses four main bases to divide a market into groups that a business can target. Each base looks at customers from a different angle, and a business can combine them.",
-"points": "Demographic: age, gender, income, occupation and family size, for example students on a budget as a group with limited money to spend. | Geographic: region, town, country, and urban or rural location, for example rural customers who need home delivery. | Psychographic: personality, values, attitudes and lifestyle, for example environmentally minded buyers who choose products on their values. | Behavioural: purchase habits, loyalty, usage rate and the benefits sought, for example weekly online shoppers."
+"h": "Bases for segmentation"
 },
 {
 "block": 9,
 "h": "Niche markets, mass markets and consumer profiles",
 "b": "A business can aim at a small specialised group or at a large general one, and either way it needs a clear picture of who it is selling to.",
-"points": "A niche market is a small, specialised group with distinctive needs. Its advantage is that a business can serve those needs closely with less competition, but its risk is that the group is small, so sales may be limited. | A mass market is a large group with broadly common needs. Its advantage is a large number of potential buyers, but its risk is stronger competition and a product that suits no one group closely. | A consumer profile sketches a typical customer in the target market, using age, lifestyle, needs and buying habits, so the business can picture who it is designing for."
+"points": "A niche market is a small, specialised group with distinctive needs. Its advantage is that a business can serve those needs closely with less competition, but its risk is that the group is small, so sales may be limited."
 }
 ]
 },
@@ -745,63 +614,49 @@
 }
 ],
 "examDrawParts": [
-"LC Business Higher 2007 — Section 3 — Q6 (A)(i): Diagram title: product life cycle.\nAxes: sales (or profit) on the vertical axis and time on the horizontal axis, with the stages shown as a curve in this order.\nIntroduction: the product is launched and sales are low as customers first learn about it.\nGrowth: sales rise rapidly as more customers buy the product.\nMaturity: sales reach their peak and then level off.\nSaturation: sales slow down as the market has little room for growth.\nDecline: sales fall as customers move to newer products.",
+"LC Business Higher 2007 — Section 3 — Q6 (A)(i): Diagram title: product life cycle.\nAxes: sales (or profit) on the vertical axis and time on the horizontal axis, with the stages shown as a curve in this order.\nIntroduction: the product is launched and sales are low as customers first learn about it.\nGrowth: sales rise rapidly as more customers buy the product.\nMaturity: sales reach their peak and then level off.\nSatu",
 "LC Business Ordinary 2008 — Section 2 — Q8 (C): Vertical axis: sales.\nHorizontal axis: time.\nCurve: a labelled curve showing the five stages in order, from left to right: introduction, growth, maturity, saturation and decline.",
 "LC Business Ordinary 2009 — Section 2 — Q8 (A)(ii): Producer (John and Martin Quinn) → Retailer (local shops, restaurants and butchers) → Consumer.",
-"LC Business Higher 2011 — Section 3 — Q7 (B)(i): Title: The Product Life Cycle.\nVertical axis: Sales volume.\nHorizontal axis: Time.\nStages in correct order: Introduction, growth, maturity, saturation and decline.",
-"LC Business Ordinary 2012 — Section 2 — Q8 (B)(ii): Diagram flow: Producer to Wholesaler to Retailer to Consumer.\nProducer: Sweetdreams Ltd manufactures its chocolate and confectionery.\nWholesaler: buys large quantities from Sweetdreams Ltd and sells smaller amounts to retailers.\nRetailer: sells Sweetdreams chocolate and confectionery to the public in shops.\nConsumer: the final customer who buys the chocolate.",
-"LC Business Higher 2015 — Section 3 — Q5 (A)(i): Axes: Time is on the horizontal axis and sales are on the vertical axis.\nCurve: Sales rise slowly, then rapidly, peak at maturity and fall in decline.\nStages: The curve is labelled, in order, introduction, growth, maturity, saturation and decline.",
-"LC Business Ordinary 2015 — Section 2 — Q7 (E): Channel of distribution: The route a product takes from the manufacturer to the consumer. It may be direct or use intermediaries such as wholesalers and retailers.\nBabypressie.ie channel: MANUFACTURER (babypressie.ie) -> CONSUMER. She sells direct online with no intermediary.",
-"LC Business Ordinary 2015 — Section 2 — Q8 (C): Title: Product Life Cycle.\nVertical axis: Labelled Sales.\nHorizontal axis: Labelled Time.\nCurve: A curved line rises and then falls to show the cycle.\nIntroduction: Sales start low as the product is launched.\nGrowth: Sales rise quickly as more customers buy the product.\nMaturity: Sales are at their highest and stable.\nSaturation: The market is full, so sales level off and stop growing.\nDecline: Sales fall as the product becomes obsolete."
+"LC Business Higher 2011 — Section 3 — Q7 (B)(i): Title: The Product Life Cycle.\nVertical axis: Sales volume.\nHorizontal axis: Time.\nStages in correct order: Introduction, growth, maturity, saturation and decline."
 ],
 "blocks": [
 {
 "block": 0,
 "h": "Overview of the marketing mix",
-"b": "A business cannot control what customers think, but it can control a set of decisions about what it offers and how it offers it. That set of decisions is the marketing mix, and its aim is to satisfy the target market (the group of customers the business has chosen to serve).",
-"points": "The seven Ps in this course are product or service, pricing, promotion, people, packaging, process and place. Physical evidence is not one of them. | The target market shapes every element, because what customers want, can afford and respond to determines each decision. For example, a market of students suggests low prices and online promotion. | The mix matters because it determines whether customers buy, how much they pay and whether the business earns a profit. A good product with a poor price or the wrong outlet can still fail. | The Ps are interdependent: a premium price, for example, affects the packaging, the promotion and the choice of outlets. Inconsistency between them weakens the brand, because customers receive mixed signals."
+"b": "A business cannot control what customers think, but it can control a set of decisions about what it offers and how it offers it. That set of decisions is the ma",
+"points": "The seven Ps in this course are product or service, pricing, promotion, people, packaging, process and place. Physical evidence is not one of them. | The target market shapes every element, because what customers want, c"
 },
 {
 "block": 1,
 "h": "Product or service",
-"b": "The product or service is the core of the offer, so decisions about it come first. They cover its features, its quality, its brand and the range the business sells.",
-"points": "Features and quality set what the product does and how well it does it. They are judged against what the target market values, so a feature that matters to one market may be wasted on another. | Branding gives the product a name, identity and reputation that help customers recognise and trust it. This is a product decision, separate from the packaging that the product comes in. | The range offered (how many versions or sizes are sold) is part of the product decision, and it depends on the variety the target market expects. | The product life cycle (assumed knowledge: the stages a product passes through) runs through introduction, growth, maturity and decline. Each stage needs different marketing decisions, so the mix is not fixed. | A good is tangible (you can touch it), whereas a service is intangible. Services are usually described as intangible, variable and perishable, so their quali"
+"b": "The product or service is the core of the offer, so decisions about it come first. They cover its features, its quality, its brand and the range the business se",
+"points": "Features and quality set what the product does and how well it does it. They are judged against what the target market values, so a feature that matters to one market may be wasted on another. | Branding gives the produc"
 },
 {
 "block": 2,
-"h": "Pricing",
-"b": "Pricing sets the amount customers pay. The price must cover costs for the business to make a profit, but the strategy chosen must also reflect competitors and what the target market will pay.",
-"points": "Cost-plus pricing adds a fixed mark-up to the cost of making or buying the product. It is simple, but it ignores what customers will actually pay. | Penetration pricing sets a low initial price to win market share quickly. It is often used for a new product in a competitive market, such as a sample budget cleaning product. | Skimming pricing sets a high initial price to reach customers who will pay more, then lowers it as competition grows. This is the opposite order to penetration, which starts low. | Competitive pricing sets prices in line with, or just below, rivals' prices, so the product is not seen as dearer than the alternatives. | Premium pricing sets a permanently higher price to signal quality or exclusivity, as a sample premium chocolate maker might. Unlike skimming, the price is not lowered later. | Psychological pricing uses figures such as 9.99 euro, which can make a price "
+"h": "Pricing"
 },
 {
 "block": 3,
-"h": "Promotion",
-"b": "Promotion communicates the offer to the target market and persuades customers to buy. A business usually combines several methods, known as the promotional mix, and chooses media where its customers spend their time.",
-"points": "Advertising is paid, non-personal communication (the same message goes to many people) through media such as television, radio, outdoor posters and online display. | Sales promotion uses short-term incentives such as discounts, coupons and competitions to encourage an immediate purchase. | Personal selling is one-to-one communication by a sales representative, which suits complex or high-value products because the customer's questions can be answered directly. | Public relations builds goodwill through media coverage, press releases and events. It is not paid for in the same way as advertising, which is why it is described as earned goodwill. | Sponsorship links a brand with an event, team or cause, so the brand's image benefits from the association. | Social media and influencer marketing create two-way engagement, because customers can reply and share. Influencers are paid to promote p"
+"h": "Promotion"
 },
 {
 "block": 4,
-"h": "People",
-"b": "People are the staff and others who deliver the product or service. Their skills, attitudes and behaviour shape the customer experience, so they are part of the mix and not just a cost.",
-"points": "Recruitment and training ensure staff have the skills and knowledge to meet the expectations of the target market. | In service businesses the employee is often the part of the offer the customer experiences most directly, so attitude matters greatly. | Motivation and reward systems keep staff focused on service quality and reduce staff turnover, which also saves the cost of recruiting replacements. | Customer-facing staff should suit the target market, such as knowledgeable advisers for a premium brand."
+"h": "People"
 },
 {
 "block": 5,
-"h": "Packaging",
-"b": "Packaging is more than a box. It protects the product and then communicates with customers through its design, materials and labelling.",
-"points": "Functional packaging protects the product in storage and transport, and it makes the product easier for the customer to handle. | Design and colour create brand recognition and attract attention at the point of sale (the place where the customer chooses and buys). | Labelling must give accurate information, such as ingredients, weight and use-by date, as required by law for many products. Honest labelling is also an ethical duty to customers. | Sustainable packaging, such as recyclable materials or reduced material use, can appeal to environmentally conscious customers. Packaging has environmental costs, and customers increasingly expect it to be recyclable. | The EU packaging and packaging waste regulation, Regulation (EU) 2025/40, applies from 12 August 2026, which shows why sustainable packaging matters to businesses."
+"h": "Packaging"
 },
 {
 "block": 6,
-"h": "Process",
-"b": "Process is the system by which the product or service is made and delivered. It covers the steps, the speed and the ease of each stage for the customer.",
-"points": "Process decisions cover how orders are taken, how products are made or services delivered and how long each stage takes. | A simple, efficient process reduces waiting times and costs and improves the customer's experience. | Online ordering, self-service checkouts and tracked delivery are process choices that suit busy target markets. Digital tools like these change how the offer is ordered and delivered. | A process must be consistent, so that customers receive the same quality each time they buy."
+"h": "Process"
 },
 {
 "block": 7,
 "h": "Place and channels of distribution",
 "b": "Place covers how the product reaches customers. The route it takes is called a channel of distribution, and the route may be direct or indirect.",
-"points": "A direct channel sells from producer to customer, such as a sample farm shop or the business's own website. | An indirect channel uses intermediaries (businesses between producer and customer) such as wholesalers and retailers, for example a sample manufacturer selling through supermarkets. | Online channels allow sale and delivery without physical outlets, widening reach but adding delivery costs. Delivery also has an environmental cost. | Location decisions for a physical outlet depend on where the target market shops, travels and works, so that customers can reach it easily."
+"points": "A direct channel sells from producer to customer, such as a sample farm shop or the business's own website. | An indirect channel uses intermediaries (businesses between producer and customer) such as wholesalers and ret"
 }
 ]
 },
@@ -828,62 +683,48 @@
 {
 "block": 0,
 "h": "What a unique selling point is",
-"b": "Customers choose between rival offers, so a business needs something that makes its own offer stand out. That standout feature or benefit is its unique selling point (USP), and it is one source of competitive advantage (any edge that lets a business win customers from rivals).",
-"points": "A unique selling point is the feature or benefit that sets a product or service apart from competitors and gives customers a reason to choose it. | A USP must be something customers value, which is why the target market (the group of customers the business aims at) matters: a feature no one wants is not a useful USP. | A strong USP is distinctive, relevant to the target market and difficult for competitors to imitate quickly. It is unique relative to competitors at a point in time, and many USPs can be copied, which is why defensibility is analysed. | A USP can come from price, quality, convenience, speed, origin, design, service, sustainability or branding. For example, a firm might stand out because it delivers faster or because its ingredients come from a named place. | A USP is not the same as a slogan: the slogan communicates the USP, but the USP itself must be grounded in what the "
+"b": "Customers choose between rival offers, so a business needs something that makes its own offer stand out. That standout feature or benefit is its unique selling ",
+"points": "A unique selling point is the feature or benefit that sets a product or service apart from competitors and gives customers a reason to choose it. | A USP must be something customers value, which is why the target market "
 },
 {
 "block": 1,
-"h": "How to analyse a USP",
-"b": "A USP analysis tests a claimed advantage against three questions before the business builds its marketing around it. Analysing means studying the advantage in detail and bringing out its essential elements.",
-"points": "Uniqueness: identify exactly what is different about the offer and check it against the main competitors' offers, because a feature rivals already match is not unique. | Customer value: confirm that the difference matters to the target market, for example by testing it in market research such as a survey or field research, because a difference customers ignore will not win sales. | Defensibility: assess whether competitors could copy the feature, price or service quickly, and what barriers protect it. A patent (a legal right giving an inventor exclusive use of an invention for a set period) or strong brand loyalty are examples. | Conclusion: a USP that is unique and valued but easily copied needs supporting advantages, such as strong service or brand reputation, to hold its position. | A USP claim is only as strong as its evidence. An unsupported claim becomes a liability, because custom"
+"h": "How to analyse a USP"
 },
 {
 "block": 2,
-"h": "Developing a 7-P marketing mix for a product: a sample porridge-pot business",
-"b": "The marketing mix is the seven Ps (product, pricing, promotion, people, packaging, process and place), and each P is shaped by the target market. This worked mix is for a sample porridge-pot business, an illustrative example rather than a real firm, selling a premium ready-to-eat porridge pot made f",
-"points": "Product: a single-serve porridge pot in three flavours, with no added sugar and a clear list of ingredients, because busy adults want a quick breakfast they can trust to be healthy. | Pricing: premium pricing (a price set above mainstream porridge pots), justified by the traceable sourcing and quality of the oats, which the target market values. | Promotion: social media posts that show the farms the oats come from, tasting events at Irish gyms and cafes, and sponsorship of a local running club. These reach health-minded adults where they already spend time. | People: a small team of brand ambassadors who run tastings at farmers' markets and answer questions about sourcing with confidence, so the sourcing claim is backed by knowledgeable staff. | Packaging: a recyclable cardboard sleeve with a tear-off lid, labelled with ingredients, allergens and the named farm of origin, which supports"
+"h": "Developing a 7-P marketing mix for a product: a sample porridge-pot business"
 },
 {
 "block": 3,
-"h": "USP analysis for the porridge pot",
-"b": "The porridge pot's claimed advantage is traceable Irish oats from named farms. Applying the three tests shows how strong that claim is.",
-"points": "Uniqueness: most mainstream porridge pots state Irish origin in general terms, while this business names the farms that supply each batch. | Customer value: busy adults who care about local food and transparency are willing to pay a premium for a verifiable origin, which is why the premium price in the mix is workable. | Defensibility: competitors can claim Irish origin, but naming farms and publishing verifiable supply contracts is harder to copy quickly. | Weakness: the claim is only as strong as its evidence, so the business must keep supply records accurate or the USP becomes a liability. A false origin claim could also be a misleading practice under the Consumer Protection Act 2007."
+"h": "USP analysis for the porridge pot"
 },
 {
 "block": 4,
-"h": "Developing a 7-P marketing mix for a service: a sample mobile bike-repair service in Galway",
-"b": "For a service, people, process and packaging weigh more heavily than for a physical good, because the customer experiences the service being delivered. This worked mix is for a sample mobile bike-repair service in Galway, an illustrative example rather than a real firm, which visits customers' homes",
-"points": "Service: mobile servicing and repair of bicycles at the customer's door, including safety checks, tune-ups, puncture repair and brake and gear adjustment. | Pricing: fixed prices for standard jobs shown online, set slightly above a workshop's rates to reflect convenience, with a volume discount for corporate contracts. Fixed prices let customers know the cost before booking. | Promotion: local social media and search advertising, referrals from cycling clubs and a partnership with employers' wellbeing schemes, which reach the commuters and office workers the service targets. | People: qualified mechanics trained in customer service, who explain the work and the price before starting any job, because customers cannot inspect a service in advance and rely on the mechanic. | Packaging: a service has no box, so here packaging is applied as the presentation of the service. The business uses a"
+"h": "Developing a 7-P marketing mix for a service: a sample mobile bike-repair service in Galway"
 },
 {
 "block": 5,
-"h": "USP analysis for the bike-repair service",
-"b": "The service's claimed advantage is that it comes to the customer. The analysis tests whether this advantage can be sustained.",
-"points": "Uniqueness: the business repairs bikes at the customer's door, so the customer does not lose time travelling to a shop or carrying the bike. | Customer value: commuters and busy families value the saved time and are willing to pay for it, which supports the slightly higher price. | Defensibility: a competitor might offer collection, so the advantage can be copied. The business must build a reputation for speed and reliability, a supporting advantage, to hold it. | Suggested extension: a same-day service would strengthen the proposition, though it would need more mechanics and a tighter route plan, which adds cost."
+"h": "USP analysis for the bike-repair service"
 },
 {
 "block": 6,
-"h": "Recommending a launch strategy from a firm's advantage",
-"b": "A launch strategy applies the USP to the mix. The approach is to identify the advantage and then use it to make marketing decisions.",
-"points": "Identify the competitive advantage from the stimulus (the information given in the question) and link it to what the customer gains. For example, traceable oats give health-minded customers confidence in the origin. | Recommend a pricing choice that uses the advantage, with a reason. A premium price fits an advantage customers value, while penetration pricing (a low price to win customers quickly) suits a new entrant. | Recommend a promotion choice that communicates the advantage to the target market, such as social media that shows the farms or the convenience of the service. | Recommend a place choice that reaches the target market, such as independent grocers and an own website, or a van that travels to the customer, and give the reason each choice suits the advantage."
+"h": "Recommending a launch strategy from a firm's advantage"
 },
 {
 "block": 7,
-"h": "Evaluating a marketing mix",
-"b": "A marketing mix is evaluated against five criteria to see whether it serves the target market and supports profit. To evaluate is to judge with evidence, so each criterion needs a strength, a weakness and a reason.",
-"points": "Fit with the target market: each P should match the needs, budget and media habits of the customers it aims to reach. | Consistency between the Ps: a premium price combined with heavy discounting sends mixed signals and weakens the brand. | Competitiveness: the mix should give customers a reason to choose the business over rivals, built on its USP. | Profitability: revenue must exceed the costs of the mix, including promotion, packaging and delivery. | Ethics and sustainability: the mix should avoid misleading claims and wasteful packaging, because these damage trust over time. Recyclable packaging or local sourcing can be a USP, but it can also add cost, so judge it honestly. | Method: judge each criterion with evidence from the business, state strengths and weaknesses, then reach a justified overall judgement."
+"h": "Evaluating a marketing mix"
 },
 {
 "block": 8,
 "h": "Improving an existing mix",
-"b": "Improving a mix means changing it. The evaluation shows the weakest element or the mismatch between the mix and the target market, and the improvement is aimed there.",
-"points": "Pricing: when sales are weak against cheaper rivals, a bundle or an introductory offer can widen the appeal without cutting the core price. | Promotion: spending can move to the channels the target market actually uses, with results measured through response rates, so money is not wasted on channels the customers ignore. | Process: slow or manual steps, such as phone-only booking, can be replaced with online ordering to save time for both sides. Digital tools like this are common improvements, but they also make a USP easier to copy. | Packaging: a design that looks dated, or that customers see as wasteful, can be refreshed with lighter or more recyclable materials. | People: when customers report poor experiences, training and clearer service standards address the cause, since service depends on staff. | Match the improvement to the weakest element. Name the P, the specific change and t"
+"b": "Improving a mix means changing it. The evaluation shows the weakest element or the mismatch between the mix and the target market, and the improvement is aimed ",
+"points": "Pricing: when sales are weak against cheaper rivals, a bundle or an introductory offer can widen the appeal without cutting the core price. | Promotion: spending can move to the channels the target market actually uses, "
 },
 {
 "block": 9,
 "h": "Modifying a mix over time",
-"b": "A marketing mix is modified as the product moves through its life cycle (introduction, growth, maturity and decline) and as customers, competitors and costs change. This differs from improving a mix, which fixes a weakness found in an evaluation.",
-"points": "In the introduction stage the mix emphasises awareness and may use penetration pricing (a low price to win customers quickly) and heavy promotion, because few customers know the product yet. | In growth the business widens distribution and builds the brand, so more customers can buy the product and recognise it. | In maturity the mix often shifts towards loyalty, price competition and cost control, because sales growth has levelled off and rivals compete hard. | In decline the business may reduce spending and drop weak channels, or it may reposition the product for a new group of customers. | Competitor moves, new technology, such as online ordering, and changing costs can force changes to place and process at any stage."
+"b": "A marketing mix is modified as the product moves through its life cycle (introduction, growth, maturity and decline) and as customers, competitors and costs cha",
+"points": "In the introduction stage the mix emphasises awareness and may use penetration pricing (a low price to win customers quickly) and heavy promotion, because few customers know the product yet. | In growth the business wide"
 }
 ]
 }
