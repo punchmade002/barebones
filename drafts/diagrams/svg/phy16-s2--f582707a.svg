@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Two point sources S1 and S2 with overlapping circular wavefronts, a straight line of constructive interference along the centre line, curved lines of destructive interference, and a point P with path lengths S1P and S2P.">
+<path class="thin" d="M120 155.4 A40 40 0 0 1 120 224.6"/>
+<path class="thin" d="M140 120.7 A80 80 0 0 1 140 259.3"/>
+<path class="thin" d="M160 86.1 A120 120 0 0 1 160 293.9"/>
+<path class="thin" d="M120 255.4 A40 40 0 0 1 120 324.6"/>
+<path class="thin" d="M140 220.7 A80 80 0 0 1 140 359.3"/>
+<path class="thin" d="M160 186.1 A120 120 0 0 1 160 393.9"/>
+<line class="a3" x1="100" y1="240" x2="500" y2="240"/>
+<path class="a4" d="M100 230 C220 230 400 178 500 158"/>
+<path class="a4" d="M100 250 C220 250 400 302 500 322"/>
+<line class="a1" x1="100" y1="190" x2="400" y2="178"/>
+<line class="a2" x1="100" y1="290" x2="400" y2="178"/>
+<circle class="solid" cx="100" cy="190" r="5"/>
+<circle class="solid" cx="100" cy="290" r="5"/>
+<circle class="solid" cx="400" cy="178" r="5"/>
+<text class="b" x="88" y="195" text-anchor="end">S₁</text>
+<text class="b" x="88" y="295" text-anchor="end">S₂</text>
+<text class="b" x="410" y="166">P</text>
+<text class="sm b" x="250" y="172" text-anchor="middle">S₁P</text>
+<text class="sm b" x="325" y="232" text-anchor="middle">S₂P</text>
+<text class="sm" x="515" y="236">line of constructive</text>
+<text class="sm" x="515" y="252">interference (path</text>
+<text class="sm" x="515" y="268">difference 0)</text>
+<text class="sm" x="515" y="156">line of destructive</text>
+<text class="sm" x="515" y="172">interference</text>
+</svg>

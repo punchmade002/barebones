@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="The first three harmonics of a string fixed at both ends, with nodes N and antinodes A marked: 2 nodes and 1 antinode with wavelength 2l, 3 nodes and 2 antinodes with wavelength l, 4 nodes and 3 antinodes with wavelength 2l/3.">
+<text class="b" x="20" y="85">1st harmonic</text>
+<line class="thin" x1="150" y1="80" x2="470" y2="80"/>
+<line class="ln" x1="150" y1="68" x2="150" y2="92"/>
+<line class="ln" x1="470" y1="68" x2="470" y2="92"/>
+<path class="a1" d="M150 80 C256 20 364 20 470 80"/>
+<path class="a1" d="M150 80 C256 140 364 140 470 80"/>
+<circle class="solid" cx="150" cy="80" r="3.5"/>
+<circle class="solid" cx="470" cy="80" r="3.5"/>
+<text class="b" x="150" y="110" text-anchor="middle">N</text>
+<text class="b" x="470" y="110" text-anchor="middle">N</text>
+<text class="b" x="310" y="27" text-anchor="middle">A</text>
+<text x="510" y="85">λ = 2l</text>
+
+<text class="b" x="20" y="235">2nd harmonic</text>
+<line class="thin" x1="150" y1="230" x2="470" y2="230"/>
+<line class="ln" x1="150" y1="218" x2="150" y2="242"/>
+<line class="ln" x1="470" y1="218" x2="470" y2="242"/>
+<path class="a1" d="M150 230 C203 170 257 170 310 230 C363 170 417 170 470 230"/>
+<path class="a1" d="M150 230 C203 290 257 290 310 230 C363 290 417 290 470 230"/>
+<circle class="solid" cx="150" cy="230" r="3.5"/>
+<circle class="solid" cx="310" cy="230" r="3.5"/>
+<circle class="solid" cx="470" cy="230" r="3.5"/>
+<text class="b" x="150" y="260" text-anchor="middle">N</text>
+<text class="b" x="310" y="260" text-anchor="middle">N</text>
+<text class="b" x="470" y="260" text-anchor="middle">N</text>
+<text class="b" x="230" y="177" text-anchor="middle">A</text>
+<text class="b" x="390" y="177" text-anchor="middle">A</text>
+<text x="510" y="235">λ = l</text>
+
+<text class="b" x="20" y="385">3rd harmonic</text>
+<line class="thin" x1="150" y1="380" x2="470" y2="380"/>
+<line class="ln" x1="150" y1="368" x2="150" y2="392"/>
+<line class="ln" x1="470" y1="368" x2="470" y2="392"/>
+<path class="a1" d="M150 380 C185 320 221 320 257 380 C292 320 328 320 363 380 C398 320 434 320 470 380"/>
+<path class="a1" d="M150 380 C185 440 221 440 257 380 C292 440 328 440 363 380 C398 440 434 440 470 380"/>
+<circle class="solid" cx="150" cy="380" r="3.5"/>
+<circle class="solid" cx="257" cy="380" r="3.5"/>
+<circle class="solid" cx="363" cy="380" r="3.5"/>
+<circle class="solid" cx="470" cy="380" r="3.5"/>
+<text class="b" x="150" y="410" text-anchor="middle">N</text>
+<text class="b" x="257" y="410" text-anchor="middle">N</text>
+<text class="b" x="363" y="410" text-anchor="middle">N</text>
+<text class="b" x="470" y="410" text-anchor="middle">N</text>
+<text class="b" x="203" y="327" text-anchor="middle">A</text>
+<text class="b" x="310" y="327" text-anchor="middle">A</text>
+<text class="b" x="417" y="327" text-anchor="middle">A</text>
+<text x="510" y="385">λ = 2l/3</text>
+</svg>

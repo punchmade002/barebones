@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 300" role="img" aria-label="An unpolarised beam with vibrations in several planes passes through a first polaroid, leaving vibrations in one plane, and a second polaroid at 90 degrees to the first stops the light.">
+<circle class="solid" cx="40" cy="150" r="4"/>
+<line class="ln" x1="40" y1="150" x2="262" y2="150"/>
+<line class="ln" x1="296" y1="150" x2="442" y2="150"/>
+<line class="dash" x1="476" y1="150" x2="680" y2="150"/>
+<path class="thin" d="M80 125V175M130 125V175M180 125V175M67 128L93 172M117 128L143 172M167 128L193 172M93 128L67 172M143 128L117 172M193 128L167 172"/>
+<rect class="fl" x="262" y="90" width="34" height="120"/>
+<path class="thin" d="M270 95V205M279 95V205M288 95V205"/>
+<path class="a1" d="M340 125V175M390 125V175"/>
+<rect class="fl" x="442" y="90" width="34" height="120"/>
+<path class="thin" d="M447 100H471M447 120H471M447 140H471M447 160H471M447 180H471M447 200H471"/>
+<text x="130" y="46" text-anchor="middle">unpolarised light</text>
+<line class="lead" x1="130" y1="54" x2="130" y2="108"/>
+<text x="279" y="46" text-anchor="middle">first polaroid</text>
+<line class="lead" x1="279" y1="54" x2="279" y2="90"/>
+<text x="459" y="46" text-anchor="middle">second polaroid</text>
+<text class="sm mu" x="459" y="64" text-anchor="middle">plane at 90° to the first</text>
+<line class="lead" x1="459" y1="70" x2="459" y2="90"/>
+<text x="130" y="250" text-anchor="middle">vibrations in several planes</text>
+<line class="lead" x1="130" y1="236" x2="130" y2="182"/>
+<text x="365" y="250" text-anchor="middle">vibrations in one plane</text>
+<line class="lead" x1="365" y1="236" x2="365" y2="182"/>
+<text x="578" y="250" text-anchor="middle">no light passes</text>
+<line class="lead" x1="578" y1="236" x2="578" y2="158"/>
+</svg>
