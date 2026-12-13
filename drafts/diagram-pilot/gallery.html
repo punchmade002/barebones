@@ -1,0 +1,511 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Diagram Pilot</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1f2328;--mu:#6b7280;--bd:#e3e6ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111418;--card:#1a1f25;--tx:#e6e8eb;--mu:#9aa3ad;--bd:#2a3139}}
+:root[data-theme=dark]{--bg:#111418;--card:#1a1f25;--tx:#e6e8eb;--mu:#9aa3ad;--bd:#2a3139}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px} .lead{color:var(--mu);margin:0 0 20px}
+button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+article{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin:0 0 20px}
+header{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+.n{font-weight:700;color:var(--mu);font-variant-numeric:tabular-nums;padding-top:2px}
+h2{font-size:17px;margin:0} .sub{margin:2px 0 0;color:var(--mu);font-size:13px}
+.cue{color:var(--mu);font-size:13px;border-top:1px solid var(--bd);padding-top:10px;margin:12px 0 0}
+.missing{color:var(--mu)}
+/* Theme for notes diagrams. SVGs use only these classes, never fixed colours. */
+.dg{--ink:#1f2328;--soft:#eef2f6;--a1:#2f6fd6;--a2:#d9822b;--a3:#2e9e5b;--a4:#c0392b;--muted:#6b7280;color:var(--ink)}
+@media (prefers-color-scheme:dark){.dg:not(.light){--ink:#e6e8eb;--soft:#232a33;--a1:#6ea8ff;--a2:#f0a35a;--a3:#5cc98a;--a4:#ff7b6b;--muted:#9aa3ad}}
+.dg svg{width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif}
+.dg text{fill:var(--ink);font-size:14px}
+.dg text.sm{font-size:12px}.dg text.b{font-weight:600}.dg text.mu{fill:var(--muted)}
+.dg .ln{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dg .thin{fill:none;stroke:var(--ink);stroke-width:1}
+.dg .lead{fill:none;stroke:var(--muted);stroke-width:1}
+.dg .dash{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}
+.dg .fl{fill:var(--soft);stroke:var(--ink);stroke-width:2}
+.dg .a1{fill:none;stroke:var(--a1);stroke-width:2.5}.dg .a2{fill:none;stroke:var(--a2);stroke-width:2.5}
+.dg .a3{fill:none;stroke:var(--a3);stroke-width:2.5}.dg .a4{fill:none;stroke:var(--a4);stroke-width:2.5}
+.dg .f1{fill:var(--a1);opacity:.25}.dg .f2{fill:var(--a2);opacity:.25}.dg .f3{fill:var(--a3);opacity:.25}.dg .f4{fill:var(--a4);opacity:.25}
+.dg .solid{fill:var(--ink);stroke:none}
+.dg .s1{fill:var(--a1);stroke:none}.dg .s2{fill:var(--a2);stroke:none}.dg .s3{fill:var(--a3);stroke:none}.dg .s4{fill:var(--a4);stroke:none}
+
+:root[data-theme=dark] .dg{--ink:#e6e8eb;--soft:#232a33;--a1:#6ea8ff;--a2:#f0a35a;--a3:#5cc98a;--a4:#ff7b6b;--muted:#9aa3ad}
+:root[data-theme=light] .dg{--ink:#1f2328;--soft:#eef2f6;--a1:#2f6fd6;--a2:#d9822b;--a3:#2e9e5b;--a4:#c0392b;--muted:#6b7280}
+</style></head><body><main>
+<h1>Diagram pilot</h1>
+<p class="lead">Ten notes diagrams drawn by Sonnet from their "Diagram:" cues, one of each kind. The cue sits under each picture.</p>
+<p><button onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark'">Toggle light / dark</button></p>
+<article>
+  <header><span class="n">01</span><div><h2>Monopolistic competition: short-run equilibrium</h2>
+  <p class="sub">4. Monopolistic competition and oligopoly · <code>econ8-s4</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 480" role="img" aria-label="Monopolistic competition short-run equilibrium: MC cuts MR at E, output Q1, price P1 on AR, cost C1 on AC, and the supernormal profit rectangle shaded between P1 and C1.">
+  <rect class="f2" x="80" y="184" width="170" height="74"/>
+  <path class="ln" d="M80 430 L80 38"/>
+  <polygon class="solid" points="80,28 74,42 86,42"/>
+  <path class="ln" d="M80 430 L660 430"/>
+  <polygon class="solid" points="670,430 656,424 656,436"/>
+  <text x="94" y="34" class="b">Price/Cost (€)</text>
+  <text x="600" y="458" class="b">Quantity</text>
+  <path class="a1" d="M80 48 L535 412"/>
+  <path class="a3" d="M80 48 L308 412"/>
+  <path class="a4" d="M110 410 C150 415 200 370 250 320 C300 280 360 265 420 225"/>
+  <path class="a2" d="M130 125 C175 235 255 272 331 272 C410 272 450 210 480 140"/>
+  <path class="dash" d="M250 184 L250 430"/>
+  <path class="dash" d="M250 184 L80 184"/>
+  <path class="dash" d="M250 258 L80 258"/>
+  <circle class="solid" cx="250" cy="184" r="4"/>
+  <circle class="solid" cx="250" cy="258" r="4"/>
+  <circle class="solid" cx="250" cy="320" r="5"/>
+  <text x="44" y="188" class="b">P₁</text>
+  <text x="44" y="262" class="b">C₁</text>
+  <text x="250" y="452" text-anchor="middle" class="b">Q₁</text>
+  <text x="196" y="326" class="b">E</text>
+  <path class="lead" d="M210 321 L244 320"/>
+  <text x="104" y="226" class="b">SNP</text>
+  <text x="543" y="416">D = AR</text>
+  <text x="316" y="410">MR</text>
+  <text x="428" y="226">MC</text>
+  <text x="488" y="140">AC</text>
+</svg>
+</div>
+  <p class="cue">Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it, MC and U-shaped AC. Mark E at MC = MR, Q₁, P₁ on AR and C₁ on AC, and shade SNP between P₁ and C₁.</p>
+</article><article>
+  <header><span class="n">02</span><div><h2>Profit and break-even</h2>
+  <p class="sub">2. Costs and revenue streams: fixed, variable and recurring income · <code>ch10-s2</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 470" role="img" aria-label="Break-even chart showing the fixed cost, total cost and total revenue lines, the break-even point where revenue meets cost, the loss area before it and the profit area after it.">
+  <polygon class="f4" points="90,400 90,300 300,240"/>
+  <polygon class="f3" points="300,240 560,42 560,166"/>
+  <path class="ln" d="M90 400 L90 38"/>
+  <polygon class="solid" points="90,28 84,42 96,42"/>
+  <path class="ln" d="M90 400 L590 400"/>
+  <polygon class="solid" points="600,400 586,394 586,406"/>
+  <text transform="translate(34 215) rotate(-90)" text-anchor="middle" class="b">Costs and revenue (€)</text>
+  <text x="340" y="436" text-anchor="middle" class="b">Output (units)</text>
+  <path class="a2" d="M90 300 L560 300"/>
+  <path class="a4" d="M90 300 L560 166"/>
+  <path class="a1" d="M90 400 L560 42"/>
+  <path class="dash" d="M300 240 L300 400"/>
+  <path class="dash" d="M300 240 L90 240"/>
+  <circle class="solid" cx="300" cy="240" r="5"/>
+  <text x="574" y="46">Total revenue line</text>
+  <path class="lead" d="M562 42 L571 42"/>
+  <text x="574" y="170">Total cost line</text>
+  <path class="lead" d="M562 166 L571 166"/>
+  <text x="574" y="304">Fixed cost line</text>
+  <path class="lead" d="M562 300 L571 300"/>
+  <text x="285" y="150" text-anchor="end">Break-even point</text>
+  <path class="lead" d="M276 158 L298 234"/>
+  <text x="360" y="80">Profit area</text>
+  <path class="lead" d="M420 87 L480 150"/>
+  <text x="170" y="384">Loss area</text>
+  <path class="lead" d="M190 374 L150 322"/>
+</svg>
+</div>
+  <p class="cue">Diagram: a break-even chart. Labels: Output (units) on the horizontal axis, Costs and revenue (€) on the vertical axis, fixed cost line, total cost line, total revenue line, break-even point, profit area, loss area.</p>
+</article><article>
+  <header><span class="n">03</span><div><h2>Cardiac muscle tissue and heart diagrams</h2>
+  <p class="sub">Investigation: the heart · <code>bio29-s1</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 580" role="img" aria-label="Vertical section of the heart seen from the front, with the right (deoxygenated, blue) side on the left of the page and the left (oxygenated, red) side on the right, showing chambers, valves, vessels and the direction of blood flow.">
+  <!-- ventricle cavities -->
+  <path class="f1" d="M248 312 C252 392 318 452 384 462 C372 440 360 380 358 312 Z"/>
+  <path class="f4" d="M376 312 C376 385 390 445 402 466 C452 446 482 385 482 312 Z"/>
+  <!-- ventricle wall -->
+  <path class="fl" d="M235 312 L248 312 C252 392 318 452 384 462 C372 440 360 380 358 312 L376 312 C376 385 390 445 402 466 C452 446 482 385 482 312 L520 312 C520 405 490 484 400 494 C300 478 235 405 235 312 Z"/>
+  <!-- wall between vessel bases -->
+  <rect class="fl" x="312" y="262" width="8" height="56"/>
+  <rect class="fl" x="356" y="262" width="20" height="50"/>
+  <rect class="fl" x="406" y="262" width="4" height="56"/>
+  <!-- atria fills -->
+  <path class="f1" d="M238 252 Q238 238 252 238 L298 238 Q312 238 312 252 L312 312 L238 312 Z"/>
+  <path class="f4" d="M410 252 Q410 238 424 238 L466 238 Q480 238 480 250 L480 312 L410 312 Z"/>
+  <!-- atria walls -->
+  <path class="ln" d="M238 262 L238 252 Q238 238 252 238"/>
+  <path class="ln" d="M238 292 L238 312"/>
+  <path class="ln" d="M290 238 L298 238 Q312 238 312 252 L312 312"/>
+  <path class="ln" d="M410 312 L410 252 Q410 238 424 238 L466 238 Q480 238 480 250"/>
+  <path class="ln" d="M480 272 L480 282 M480 304 L480 312"/>
+  <!-- superior vena cava -->
+  <path class="f1" d="M252 120 L290 120 L290 240 L252 240 Z"/>
+  <path class="ln" d="M252 120 L252 240 M290 120 L290 240"/>
+  <!-- inferior vena cava -->
+  <path class="f1" d="M190 345 L190 262 L238 262 L238 292 L218 292 L218 345 Z"/>
+  <path class="ln" d="M190 345 L190 262 L238 262 M218 345 L218 292 L238 292"/>
+  <!-- pulmonary artery -->
+  <path class="f1" d="M320 150 L356 150 L356 312 L320 312 Z"/>
+  <path class="ln" d="M320 150 L320 312 M356 150 L356 312"/>
+  <!-- aorta -->
+  <path class="f4" d="M376 312 L376 175 C376 120 470 120 470 175 L470 215 L440 215 L440 175 C440 150 406 150 406 175 L406 312 Z"/>
+  <path class="ln" d="M376 312 L376 175 C376 120 470 120 470 175 L470 215 M406 312 L406 175 C406 150 440 150 440 175 L440 215"/>
+  <!-- pulmonary veins -->
+  <path class="f4" d="M480 250 L545 250 L545 272 L480 272 Z"/>
+  <path class="ln" d="M480 250 L545 250 M480 272 L545 272"/>
+  <path class="f4" d="M480 282 L545 282 L545 304 L480 304 Z"/>
+  <path class="ln" d="M480 282 L545 282 M480 304 L545 304"/>
+  <!-- semilunar valves -->
+  <path class="ln" d="M320 296 Q328 322 338 300 Q348 322 356 296"/>
+  <path class="ln" d="M376 296 Q383 322 391 300 Q399 322 406 296"/>
+  <!-- tricuspid and bicuspid valves -->
+  <path class="ln" d="M250 314 L266 352"/>
+  <path class="ln" d="M312 314 L298 352"/>
+  <path class="ln" d="M412 314 L426 354"/>
+  <path class="ln" d="M482 314 L470 354"/>
+  <!-- papillary muscles -->
+  <path class="fl" d="M280 438 Q288 406 302 440 Z"/>
+  <path class="fl" d="M326 452 Q334 422 348 453 Z"/>
+  <path class="fl" d="M418 460 Q428 428 444 458 Z"/>
+  <path class="fl" d="M450 452 Q460 418 474 440 Z"/>
+  <!-- chordae tendineae -->
+  <path class="thin" d="M266 352 L286 410 M298 352 L332 420"/>
+  <path class="thin" d="M426 354 L430 422 M470 354 L458 410"/>
+
+  <!-- blood flow arrows: deoxygenated -->
+  <path class="a1" d="M271 140 L271 178"/>
+  <polygon class="s1" points="264,176 278,176 271,190"/>
+  <path class="a1" d="M204 334 L204 298"/>
+  <polygon class="s1" points="197,300 211,300 204,286"/>
+  <path class="a1" d="M275 266 L275 296"/>
+  <polygon class="s1" points="268,294 282,294 275,306"/>
+  <path class="a1" d="M338 252 L338 216"/>
+  <polygon class="s1" points="331,218 345,218 338,204"/>
+  <!-- oxygenated -->
+  <path class="a4" d="M537 261 L503 261"/>
+  <polygon class="s4" points="505,254 505,268 492,261"/>
+  <path class="a4" d="M537 293 L503 293"/>
+  <polygon class="s4" points="505,286 505,300 492,293"/>
+  <path class="a4" d="M452 262 L452 294"/>
+  <polygon class="s4" points="445,292 459,292 452,305"/>
+  <path class="a4" d="M391 286 L391 238"/>
+  <polygon class="s4" points="384,240 398,240 391,226"/>
+
+  <!-- labels, top -->
+  <text x="366" y="36" text-anchor="middle">Semilunar valves</text>
+  <path class="lead" d="M366 44 L366 288 L350 304 M366 288 L382 306"/>
+  <text x="350" y="82" text-anchor="end">Pulmonary artery</text>
+  <path class="lead" d="M338 88 L338 175"/>
+
+  <!-- labels, left -->
+  <text x="170" y="170" text-anchor="end">Superior vena cava</text>
+  <path class="lead" d="M176 166 L262 166"/>
+  <text x="170" y="240" text-anchor="end">Right atrium</text>
+  <path class="lead" d="M176 237 L262 250"/>
+  <text x="170" y="320" text-anchor="end">Inferior vena cava</text>
+  <path class="lead" d="M176 316 L200 316"/>
+  <text x="170" y="378" text-anchor="end">Tricuspid valve</text>
+  <path class="lead" d="M176 374 L259 342"/>
+  <text x="170" y="420" text-anchor="end">Chordae tendineae</text>
+  <path class="lead" d="M176 416 L277 388"/>
+  <text x="170" y="466" text-anchor="end">Papillary muscles</text>
+  <path class="lead" d="M176 462 L284 432"/>
+
+  <!-- labels, right -->
+  <text x="562" y="190">Aorta</text>
+  <path class="lead" d="M556 186 L458 190"/>
+  <text x="562" y="226">Left atrium</text>
+  <path class="lead" d="M556 223 L440 252"/>
+  <text x="562" y="285">Pulmonary veins</text>
+  <path class="lead" d="M556 281 L540 264 M556 281 L540 294"/>
+  <text x="562" y="352">Bicuspid valve</text>
+  <path class="lead" d="M556 348 L476 336"/>
+  <text x="562" y="410">Left ventricle</text>
+  <path class="lead" d="M556 406 L440 378"/>
+
+  <!-- labels, bottom -->
+  <text x="310" y="530" text-anchor="middle">Right ventricle</text>
+  <path class="lead" d="M310 516 L310 398"/>
+  <text x="410" y="530">Septum</text>
+  <path class="lead" d="M420 516 L380 410"/>
+
+  <!-- key -->
+  <rect class="f1" x="40" y="552" width="22" height="14"/>
+  <text x="70" y="564" class="sm">Deoxygenated blood (right side)</text>
+  <rect class="f4" x="330" y="552" width="22" height="14"/>
+  <text x="360" y="564" class="sm">Oxygenated blood (left side)</text>
+</svg>
+</div>
+  <p class="cue">Diagram: a vertical section through the heart viewed from the front, so that the heart&#x27;s left side is on the right of the page. Label the right and left atria, the right and left ventricles (left wall thicker), the septum, the tricuspid and bicuspid valves, the chordae tendineae, the papillary muscles, the semilunar valves, the superior and inferior venae cavae, the pulmonary artery, the pulmonary veins and the aorta. Add arrows for the direction of blood flow, and shade or label the oxygenated (left) and deoxygenated (right) sides.</p>
+</article><article>
+  <header><span class="n">04</span><div><h2>Flower structures: the female parts (carpel)</h2>
+  <p class="sub">Flower structure and pollination · <code>bio24-s1</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 520" role="img" aria-label="Half-flower vertical section of an insect-pollinated flower showing receptacle, sepal, petal, nectary, stamen (anther and filament) and carpel (stigma, style, ovary with ovules).">
+  <!-- sepal -->
+  <path class="fl" d="M316 428 C370 430 420 448 462 490 C468 498 458 506 450 500 C412 472 360 462 298 458 Z"/>
+  <!-- petal -->
+  <path class="fl" d="M322 392 C380 392 440 360 490 305 C498 295 510 302 505 314 C470 370 410 416 326 420 Z"/>
+  <!-- pedicel and receptacle -->
+  <path class="fl" d="M250 505 L285 505 L285 470 C285 445 330 440 336 410 C338 385 300 366 250 362 Z"/>
+  <ellipse class="thin f2" cx="352" cy="404" rx="8" ry="5"/>
+  <!-- ovary, ovules, style, stigma -->
+  <path class="fl" d="M250 362 L290 362 C300 335 292 298 250 284 Z"/>
+  <ellipse class="thin" cx="268" cy="310" rx="8" ry="11"/>
+  <ellipse class="thin" cx="272" cy="338" rx="8" ry="12"/>
+  <path class="fl" d="M250 286 L250 238 L258 238 L258 280 Z"/>
+  <path class="fl" d="M250 238 L250 222 Q270 216 271 230 Q271 238 258 238 Z"/>
+  <!-- stamen -->
+  <path class="fl" d="M300 374 C304 330 314 285 320 240 L327 240 C322 290 312 335 308 372 Z"/>
+  <ellipse class="fl" cx="324" cy="222" rx="10" ry="20"/>
+  <path class="thin" d="M324 205 L324 238"/>
+  <!-- stamen bracket -->
+  <path class="thin" d="M340 204 L346 204 L346 372 L340 372"/>
+  <!-- carpel bracket -->
+  <path class="thin" d="M244 218 L238 218 L238 364 L244 364"/>
+
+  <!-- left labels -->
+  <text x="205" y="190" text-anchor="end">Carpel</text>
+  <path class="lead" d="M210 194 L237 217"/>
+  <text x="205" y="233" text-anchor="end">Stigma</text>
+  <path class="lead" d="M210 229 L256 229"/>
+  <text x="205" y="267" text-anchor="end">Style</text>
+  <path class="lead" d="M210 263 L254 263"/>
+  <text x="205" y="301" text-anchor="end">Ovary</text>
+  <path class="lead" d="M210 297 L255 297"/>
+  <text x="205" y="343" text-anchor="end">Ovule</text>
+  <path class="lead" d="M210 339 L266 339"/>
+  <text x="205" y="410" text-anchor="end">Receptacle</text>
+  <path class="lead" d="M210 406 L275 406"/>
+
+  <!-- right labels -->
+  <text x="545" y="175">Anther</text>
+  <path class="lead" d="M540 172 L334 208"/>
+  <text x="545" y="240">Stamen</text>
+  <path class="lead" d="M540 236 L348 288"/>
+  <text x="545" y="274">Filament</text>
+  <path class="lead" d="M540 270 L318 300"/>
+  <text x="545" y="340">Petal</text>
+  <path class="lead" d="M540 336 L498 316"/>
+  <text x="545" y="452">Nectary</text>
+  <path class="lead" d="M540 447 L356 407"/>
+  <text x="545" y="500">Sepal</text>
+  <path class="lead" d="M540 496 L452 494"/>
+</svg>
+</div>
+  <p class="cue">Diagram: a half-flower (vertical section) of an insect-pollinated flower such as buttercup or wallflower. Labels: receptacle, sepal, petal, nectary, stamen (anther, filament), carpel (stigma, style, ovary), ovule.</p>
+</article><article>
+  <header><span class="n">05</span><div><h2>Investigation 1: c of a solid by the method of mixtures</h2>
+  <p class="sub">2. Specific heat capacity · <code>phy10-s2</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 560" role="img" aria-label="Method of mixtures apparatus: a metal on a thread heated in a boiling-water beaker over a heat source, and a lagged calorimeter with water, thermometer, stirrer and lid standing on a balance.">
+  <!-- stand and support arm -->
+  <path class="ln" d="M30 120 L30 498"/>
+  <path class="ln" d="M30 120 L150 120"/>
+  <path class="fl" d="M8 498 L72 498 L72 508 L8 508 Z"/>
+  <!-- thread and metal -->
+  <path class="thin" d="M140 120 L140 342"/>
+  <!-- beaker with boiling water -->
+  <path class="f1" d="M85 300 L195 300 L195 410 L85 410 Z"/>
+  <path class="ln" d="M85 270 L85 410 L195 410 L195 270"/>
+  <rect class="fl" x="128" y="342" width="24" height="24" rx="3"/>
+  <circle class="thin" cx="104" cy="390" r="3"/>
+  <circle class="thin" cx="172" cy="380" r="3"/>
+  <circle class="thin" cx="112" cy="330" r="3"/>
+  <circle class="thin" cx="176" cy="320" r="3"/>
+  <!-- tripod, gauze, burner -->
+  <path class="ln" d="M78 418 L202 418"/>
+  <path class="ln" d="M92 418 L82 480"/>
+  <path class="ln" d="M188 418 L198 480"/>
+  <rect class="fl" x="132" y="440" width="16" height="50"/>
+  <rect class="fl" x="116" y="490" width="48" height="10"/>
+  <path class="a2 f2" d="M140 440 C128 432 134 424 140 418 C146 424 152 432 140 440 Z"/>
+  <!-- balance -->
+  <path class="fl" d="M395 440 L595 440 L595 485 L395 485 Z"/>
+  <rect class="thin" x="525" y="452" width="55" height="22"/>
+  <path class="fl" d="M415 430 L575 430 L575 440 L415 440 Z"/>
+  <!-- lagging ring (outer container minus calorimeter) -->
+  <path class="fl" d="M425 290 L425 430 L565 430 L565 290 L540 290 L540 420 L450 420 L450 290 Z"/>
+  <!-- water in calorimeter -->
+  <path class="f1" d="M452 345 L538 345 L538 418 L452 418 Z"/>
+  <!-- thermometer -->
+  <path class="fl" d="M468 232 L476 232 L476 396 L468 396 Z"/>
+  <circle class="fl" cx="472" cy="402" r="6"/>
+  <path class="a4" d="M472 320 L472 398"/>
+  <!-- stirrer -->
+  <path class="ln" d="M512 236 L512 392"/>
+  <path class="ln" d="M500 392 L524 392"/>
+  <path class="ln" d="M500 392 L500 380 M524 392 L524 380"/>
+  <path class="ln" d="M505 236 L519 236"/>
+  <!-- lid -->
+  <rect class="fl" x="444" y="280" width="102" height="10"/>
+
+  <!-- labels -->
+  <text x="190" y="96">Thread</text>
+  <path class="lead" d="M188 101 L141 190"/>
+  <text x="140" y="540" text-anchor="middle">Heat source</text>
+  <path class="lead" d="M140 526 L140 502"/>
+  <text x="430" y="206" text-anchor="end">Thermometer</text>
+  <path class="lead" d="M434 208 L470 244"/>
+  <text x="545" y="206">Stirrer</text>
+  <path class="lead" d="M540 208 L513 244"/>
+  <text x="590" y="270">Lid</text>
+  <path class="lead" d="M586 268 L544 285"/>
+  <text x="395" y="365" text-anchor="end">Calorimeter</text>
+  <path class="lead" d="M400 361 L458 361"/>
+  <text x="600" y="375">Lagging</text>
+  <path class="lead" d="M596 371 L554 371"/>
+  <text x="608" y="466">Balance</text>
+  <path class="lead" d="M604 462 L590 462"/>
+</svg>
+</div>
+  <p class="cue">Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source.</p>
+</article><article>
+  <header><span class="n">06</span><div><h2>Investigation 3: varying the factor, control and safety</h2>
+  <p class="sub">2. Investigation: factors affecting rate · <code>chem17-s2</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 470" role="img" aria-label="Apparatus for collecting oxygen from hydrogen peroxide and manganese dioxide: a conical flask with a hanging test tube, a delivery tube and an inverted graduated cylinder of water in a trough.">
+<path class="f1" d="M173 300 L140 370 Q138 380 150 380 L330 380 Q342 380 340 370 L307 300 Z"/>
+<rect class="f1" x="430" y="325" width="275" height="75"/>
+<rect class="f1" x="540" y="170" width="60" height="180"/>
+<path class="ln" fill="none" d="M430 290 L430 400 L705 400 L705 290"/>
+<path class="ln" fill="none" d="M220 128 L220 200 L140 370 Q138 380 150 380 L330 380 Q342 380 340 370 L260 200 L260 128"/>
+<polygon class="fl" points="214,112 266,112 260,140 220,140"/>
+<path class="thin" fill="none" d="M240 140 L240 180 M240 180 L228 215 M240 180 L252 215"/>
+<path class="f4" d="M229 262 L229 270 Q229 276 240 276 Q251 276 251 270 L251 262 Z"/>
+<path class="ln" fill="none" d="M228 215 L228 270 Q228 277 240 277 Q252 277 252 270 L252 215"/>
+<circle class="thin" fill="none" cx="200" cy="340" r="3"/>
+<circle class="thin" fill="none" cx="262" cy="330" r="3"/>
+<circle class="thin" fill="none" cx="295" cy="352" r="3"/>
+<circle class="thin" fill="none" cx="235" cy="362" r="3"/>
+<path class="ln" fill="none" d="M247 150 L247 82 L463 82 L463 382 L567 382 L567 290"/>
+<path class="ln" fill="none" d="M253 150 L253 88 L457 88 L457 388 L573 388 L573 290"/>
+<path class="ln" fill="none" d="M540 350 L540 180 Q540 170 550 170 L590 170 Q600 170 600 180 L600 350"/>
+<path class="thin" fill="none" d="M590 190 L600 190 M590 210 L600 210 M590 230 L600 230 M590 250 L600 250 M590 270 L600 270 M590 290 L600 290 M590 310 L600 310 M590 330 L600 330"/>
+<circle class="thin" fill="none" cx="570" cy="278" r="3.5"/>
+<circle class="thin" fill="none" cx="565" cy="262" r="3"/>
+<circle class="thin" fill="none" cx="575" cy="248" r="3.5"/>
+<text x="190" y="109" text-anchor="end">stopper</text>
+<path class="lead" d="M195 106 L217 122"/>
+<text x="190" y="164" text-anchor="end">thread</text>
+<path class="lead" d="M195 161 L239 161"/>
+<text x="190" y="250" text-anchor="end">test tube of MnO₂</text>
+<path class="lead" d="M195 247 L229 247"/>
+<text x="130" y="290" text-anchor="end">conical flask</text>
+<path class="lead" d="M135 287 L184 287"/>
+<text x="125" y="348" text-anchor="end">hydrogen peroxide</text>
+<text x="125" y="366" text-anchor="end">(H₂O₂)</text>
+<path class="lead" d="M130 355 L190 355"/>
+<text x="355" y="55" text-anchor="middle">delivery tube</text>
+<path class="lead" d="M355 61 L355 80"/>
+<text x="570" y="140" text-anchor="middle">inverted graduated cylinder</text>
+<path class="lead" d="M570 146 L570 169"/>
+<text x="630" y="244">water</text>
+<path class="lead" d="M626 240 L582 240"/>
+<text x="650" y="430" text-anchor="middle">trough</text>
+<path class="lead" d="M650 416 L650 401"/>
+<text class="sm mu" x="40" y="458">Alternative: the delivery tube can lead to a gas syringe instead.</text>
+</svg>
+</div>
+  <p class="cue">Diagram: conical flask with H₂O₂ and a small test tube of MnO₂ hanging on a thread; stopper and delivery tube to an inverted graduated cylinder of water in a trough, or to a gas syringe.</p>
+</article><article>
+  <header><span class="n">07</span><div><h2>Escarpment and cuesta</h2>
+  <p class="sub">4. Landforms from sedimentary structures · <code>geo-volcanoes-earthquakes-s4</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 440" role="img" aria-label="Cross-section of a cuesta: a steep scarp slope rising from a low vale, with a long gentle dip slope following the tilted resistant layer.">
+<polygon class="fl" points="60,330 190,330 270,150 660,228 660,400 60,400"/>
+<polygon class="f2" points="270,150 660,228 660,308 237,223 "/>
+<path class="thin dash" fill="none" d="M237 223 L660 308 M217 269 L660 358 M197 315 L620 400"/>
+<path class="ln" fill="none" d="M60 330 L186 330 Q192 330 195 322 L268 155 Q270 150 276 151 L660 228"/>
+<path class="ln" fill="none" d="M60 330 L60 400 L660 400 L660 228"/>
+<text x="125" y="300" text-anchor="middle">vale</text>
+<path class="lead" d="M125 306 L125 328"/>
+<text x="60" y="185">scarp slope</text>
+<path class="lead" d="M148 182 L252 190"/>
+<text x="500" y="120" text-anchor="middle">dip slope</text>
+<path class="lead" d="M500 127 L500 194"/>
+</svg>
+</div>
+  <p class="cue">Diagram: cross-section of a cuesta showing scarp slope, dip slope and vale.</p>
+</article><article>
+  <header><span class="n">08</span><div><h2>Which product, when, and why so little energy (Higher Level only)</h2>
+  <p class="sub">First-stage process · <code>bio15-s3</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 490" role="img" aria-label="Flow chart: glucose is broken down in glycolysis in the cytoplasm to 2 pyruvate, which go to the mitochondrion if oxygen is present or are fermented to lactic acid or to CO2 and ethanol if not, with NADH returning to NAD+.">
+<rect class="dash" fill="none" x="12" y="12" width="696" height="458" rx="14"/>
+<text class="b mu" x="28" y="36">cytoplasm</text>
+<rect class="fl" x="180" y="40" width="140" height="40" rx="6"/>
+<text x="250" y="65" text-anchor="middle">Glucose (C₆)</text>
+<path class="ln" fill="none" d="M250 80 L250 110"/>
+<polygon class="solid" points="245,110 255,110 250,120"/>
+<rect class="fl" x="160" y="120" width="180" height="60" rx="6"/>
+<text class="b" x="250" y="155" text-anchor="middle">Glycolysis</text>
+<path class="ln" fill="none" d="M50 140 L150 140"/>
+<polygon class="solid" points="150,135 150,145 160,140"/>
+<text x="100" y="130" text-anchor="middle">2 ATP used</text>
+<path class="ln" fill="none" d="M160 168 L60 168"/>
+<polygon class="solid" points="60,163 60,173 50,168"/>
+<text x="105" y="190" text-anchor="middle">4 ATP made</text>
+<text x="352" y="146">2 NAD⁺ → 2 NADH</text>
+<path class="ln" fill="none" d="M250 180 L250 210"/>
+<polygon class="solid" points="245,210 255,210 250,220"/>
+<rect class="fl" x="175" y="220" width="150" height="44" rx="6"/>
+<text x="250" y="247" text-anchor="middle">2 pyruvate (C₃)</text>
+<path class="ln" fill="none" d="M250 264 L250 300 M100 300 L480 300 M100 300 L100 334 M280 300 L280 340 M480 300 L480 340"/>
+<polygon class="solid" points="95,334 105,334 100,344"/>
+<polygon class="solid" points="275,340 285,340 280,350"/>
+<polygon class="solid" points="475,340 485,340 480,350"/>
+<text x="112" y="324">(a) oxygen</text>
+<text x="292" y="322">(b) no oxygen:</text>
+<text x="292" y="340">animals, some bacteria</text>
+<text x="492" y="322">(c) no oxygen:</text>
+<text x="492" y="340">yeast, plants</text>
+<ellipse class="fl" cx="100" cy="372" rx="70" ry="28"/>
+<text x="100" y="377" text-anchor="middle">mitochondrion</text>
+<rect class="fl" x="195" y="350" width="170" height="44" rx="6"/>
+<text x="280" y="377" text-anchor="middle">lactic acid (C₃)</text>
+<rect class="fl" x="385" y="350" width="190" height="44" rx="6"/>
+<text x="480" y="377" text-anchor="middle">CO₂, ethanol (C₂)</text>
+<path class="a2" fill="none" d="M280 394 L280 440 L620 440 L620 168 L350 168 M480 394 L480 440"/>
+<polygon class="s2" points="350,162 350,174 338,168"/>
+<text x="612" y="250" text-anchor="end">NADH → NAD⁺</text>
+</svg>
+</div>
+  <p class="cue">Diagram: flow chart. Glucose (C₆), 2 ATP used, 4 ATP made, 2 NAD⁺ → 2 NADH, gives 2 pyruvate (C₃). Branches: (a) oxygen: mitochondrion; (b) no oxygen, animals, some bacteria: lactic acid (C₃); (c) no oxygen, yeast, plants: CO₂, ethanol (C₂). NADH → NAD⁺ loops to glycolysis. Label cytoplasm, mitochondrion.</p>
+</article><article>
+  <header><span class="n">09</span><div><h2>Poly(chloroethene), PVC</h2>
+  <p class="sub">1. Types of organic reaction and addition polymers · <code>chem25-s1</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 360" role="img" aria-label="Structural formula of two repeating units of PVC, -CH2-CHCl-CH2-CHCl-, with open bonds at both ends of the chain.">
+<rect class="dash" fill="none" x="175" y="85" width="172" height="190" rx="4"/>
+<rect class="dash" fill="none" x="363" y="85" width="172" height="190" rx="4"/>
+<path class="ln" fill="none" d="M150 180 L208 180 M232 180 L298 180 M322 180 L388 180 M412 180 L478 180 M502 180 L560 180"/>
+<path class="ln" fill="none" d="M220 166 L220 124 M220 194 L220 236 M310 166 L310 124 M310 194 L310 236 M400 166 L400 124 M400 194 L400 236 M490 166 L490 124 M490 194 L490 236"/>
+<text class="b" x="220" y="186" text-anchor="middle">C</text>
+<text class="b" x="310" y="186" text-anchor="middle">C</text>
+<text class="b" x="400" y="186" text-anchor="middle">C</text>
+<text class="b" x="490" y="186" text-anchor="middle">C</text>
+<text x="220" y="116" text-anchor="middle">H</text>
+<text x="310" y="116" text-anchor="middle">H</text>
+<text x="400" y="116" text-anchor="middle">H</text>
+<text x="490" y="116" text-anchor="middle">H</text>
+<text x="220" y="256" text-anchor="middle">H</text>
+<text x="310" y="256" text-anchor="middle">Cl</text>
+<text x="400" y="256" text-anchor="middle">H</text>
+<text x="490" y="256" text-anchor="middle">Cl</text>
+<text x="261" y="325" text-anchor="middle">repeating unit</text>
+<path class="lead" d="M261 311 L261 277"/>
+<text x="449" y="325" text-anchor="middle">repeating unit</text>
+<path class="lead" d="M449 311 L449 277"/>
+</svg>
+</div>
+  <p class="cue">Diagram: two repeating units of PVC, –CH₂–CHCl–CH₂–CHCl–, with open end bonds.</p>
+</article><article>
+  <header><span class="n">10</span><div><h2>Levers in the body</h2>
+  <p class="sub">2. Analysing skill: the biomechanical perspective · <code>pe-learning-skill-technique-s2</code></p></div></header>
+  <div class="dg"><svg viewBox="0 0 720 380" role="img" aria-label="A third-class lever: a bar resting on a triangular fulcrum at one end, an upward effort arrow between the fulcrum and the load, a downward load arrow at the far end, and a curved arrow showing the direction of movement.">
+<rect class="fl" x="140" y="192" width="460" height="16" rx="3"/>
+<polygon class="fl" points="160,208 135,250 185,250"/>
+<path class="a3" fill="none" d="M270 192 L270 122"/>
+<polygon class="s3" points="262,122 278,122 270,106"/>
+<path class="a4" fill="none" d="M560 208 L560 290"/>
+<polygon class="s4" points="552,290 568,290 560,306"/>
+<path class="a1" fill="none" d="M614 190 Q640 160 633 112"/>
+<polygon class="s1" points="637.8,108.6 628.2,111.4 630,100"/>
+<text x="250" y="140" text-anchor="end">effort (muscle pull)</text>
+<path class="lead" d="M254 137 L268 137"/>
+<text x="590" y="262">load (weight)</text>
+<path class="lead" d="M586 258 L562 258"/>
+<text x="160" y="290" text-anchor="middle">fulcrum (joint)</text>
+<path class="lead" d="M160 276 L160 252"/>
+<text x="400" y="290" text-anchor="middle">bar (bone)</text>
+<path class="lead" d="M400 276 L400 210"/>
+<text x="700" y="70" text-anchor="end">direction of movement</text>
+<path class="lead" d="M640 76 L634 98"/>
+</svg>
+</div>
+  <p class="cue">Diagram: draw the bar, mark the fulcrum as a triangle, the effort as an arrow showing the muscle&#x27;s pull, the load as an arrow showing the weight, and the direction of movement.</p>
+</article>
+</main></body></html>

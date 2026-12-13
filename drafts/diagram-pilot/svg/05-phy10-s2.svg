@@ -1,0 +1,60 @@
+<svg viewBox="0 0 720 560" role="img" aria-label="Method of mixtures apparatus: a metal on a thread heated in a boiling-water beaker over a heat source, and a lagged calorimeter with water, thermometer, stirrer and lid standing on a balance.">
+  <!-- stand and support arm -->
+  <path class="ln" d="M30 120 L30 498"/>
+  <path class="ln" d="M30 120 L150 120"/>
+  <path class="fl" d="M8 498 L72 498 L72 508 L8 508 Z"/>
+  <!-- thread and metal -->
+  <path class="thin" d="M140 120 L140 342"/>
+  <!-- beaker with boiling water -->
+  <path class="f1" d="M85 300 L195 300 L195 410 L85 410 Z"/>
+  <path class="ln" d="M85 270 L85 410 L195 410 L195 270"/>
+  <rect class="fl" x="128" y="342" width="24" height="24" rx="3"/>
+  <circle class="thin" cx="104" cy="390" r="3"/>
+  <circle class="thin" cx="172" cy="380" r="3"/>
+  <circle class="thin" cx="112" cy="330" r="3"/>
+  <circle class="thin" cx="176" cy="320" r="3"/>
+  <!-- tripod, gauze, burner -->
+  <path class="ln" d="M78 418 L202 418"/>
+  <path class="ln" d="M92 418 L82 480"/>
+  <path class="ln" d="M188 418 L198 480"/>
+  <rect class="fl" x="132" y="440" width="16" height="50"/>
+  <rect class="fl" x="116" y="490" width="48" height="10"/>
+  <path class="a2 f2" d="M140 440 C128 432 134 424 140 418 C146 424 152 432 140 440 Z"/>
+  <!-- balance -->
+  <path class="fl" d="M395 440 L595 440 L595 485 L395 485 Z"/>
+  <rect class="thin" x="525" y="452" width="55" height="22"/>
+  <path class="fl" d="M415 430 L575 430 L575 440 L415 440 Z"/>
+  <!-- lagging ring (outer container minus calorimeter) -->
+  <path class="fl" d="M425 290 L425 430 L565 430 L565 290 L540 290 L540 420 L450 420 L450 290 Z"/>
+  <!-- water in calorimeter -->
+  <path class="f1" d="M452 345 L538 345 L538 418 L452 418 Z"/>
+  <!-- thermometer -->
+  <path class="fl" d="M468 232 L476 232 L476 396 L468 396 Z"/>
+  <circle class="fl" cx="472" cy="402" r="6"/>
+  <path class="a4" d="M472 320 L472 398"/>
+  <!-- stirrer -->
+  <path class="ln" d="M512 236 L512 392"/>
+  <path class="ln" d="M500 392 L524 392"/>
+  <path class="ln" d="M500 392 L500 380 M524 392 L524 380"/>
+  <path class="ln" d="M505 236 L519 236"/>
+  <!-- lid -->
+  <rect class="fl" x="444" y="280" width="102" height="10"/>
+
+  <!-- labels -->
+  <text x="190" y="96">Thread</text>
+  <path class="lead" d="M188 101 L141 190"/>
+  <text x="140" y="540" text-anchor="middle">Heat source</text>
+  <path class="lead" d="M140 526 L140 502"/>
+  <text x="430" y="206" text-anchor="end">Thermometer</text>
+  <path class="lead" d="M434 208 L470 244"/>
+  <text x="545" y="206">Stirrer</text>
+  <path class="lead" d="M540 208 L513 244"/>
+  <text x="590" y="270">Lid</text>
+  <path class="lead" d="M586 268 L544 285"/>
+  <text x="395" y="365" text-anchor="end">Calorimeter</text>
+  <path class="lead" d="M400 361 L458 361"/>
+  <text x="600" y="375">Lagging</text>
+  <path class="lead" d="M596 371 L554 371"/>
+  <text x="608" y="466">Balance</text>
+  <path class="lead" d="M604 462 L590 462"/>
+</svg>

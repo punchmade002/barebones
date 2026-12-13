@@ -1,0 +1,116 @@
+<svg viewBox="0 0 720 580" role="img" aria-label="Vertical section of the heart seen from the front, with the right (deoxygenated, blue) side on the left of the page and the left (oxygenated, red) side on the right, showing chambers, valves, vessels and the direction of blood flow.">
+  <!-- ventricle cavities -->
+  <path class="f1" d="M248 312 C252 392 318 452 384 462 C372 440 360 380 358 312 Z"/>
+  <path class="f4" d="M376 312 C376 385 390 445 402 466 C452 446 482 385 482 312 Z"/>
+  <!-- ventricle wall -->
+  <path class="fl" d="M235 312 L248 312 C252 392 318 452 384 462 C372 440 360 380 358 312 L376 312 C376 385 390 445 402 466 C452 446 482 385 482 312 L520 312 C520 405 490 484 400 494 C300 478 235 405 235 312 Z"/>
+  <!-- wall between vessel bases -->
+  <rect class="fl" x="312" y="262" width="8" height="56"/>
+  <rect class="fl" x="356" y="262" width="20" height="50"/>
+  <rect class="fl" x="406" y="262" width="4" height="56"/>
+  <!-- atria fills -->
+  <path class="f1" d="M238 252 Q238 238 252 238 L298 238 Q312 238 312 252 L312 312 L238 312 Z"/>
+  <path class="f4" d="M410 252 Q410 238 424 238 L466 238 Q480 238 480 250 L480 312 L410 312 Z"/>
+  <!-- atria walls -->
+  <path class="ln" d="M238 262 L238 252 Q238 238 252 238"/>
+  <path class="ln" d="M238 292 L238 312"/>
+  <path class="ln" d="M290 238 L298 238 Q312 238 312 252 L312 312"/>
+  <path class="ln" d="M410 312 L410 252 Q410 238 424 238 L466 238 Q480 238 480 250"/>
+  <path class="ln" d="M480 272 L480 282 M480 304 L480 312"/>
+  <!-- superior vena cava -->
+  <path class="f1" d="M252 120 L290 120 L290 240 L252 240 Z"/>
+  <path class="ln" d="M252 120 L252 240 M290 120 L290 240"/>
+  <!-- inferior vena cava -->
+  <path class="f1" d="M190 345 L190 262 L238 262 L238 292 L218 292 L218 345 Z"/>
+  <path class="ln" d="M190 345 L190 262 L238 262 M218 345 L218 292 L238 292"/>
+  <!-- pulmonary artery -->
+  <path class="f1" d="M320 150 L356 150 L356 312 L320 312 Z"/>
+  <path class="ln" d="M320 150 L320 312 M356 150 L356 312"/>
+  <!-- aorta -->
+  <path class="f4" d="M376 312 L376 175 C376 120 470 120 470 175 L470 215 L440 215 L440 175 C440 150 406 150 406 175 L406 312 Z"/>
+  <path class="ln" d="M376 312 L376 175 C376 120 470 120 470 175 L470 215 M406 312 L406 175 C406 150 440 150 440 175 L440 215"/>
+  <!-- pulmonary veins -->
+  <path class="f4" d="M480 250 L545 250 L545 272 L480 272 Z"/>
+  <path class="ln" d="M480 250 L545 250 M480 272 L545 272"/>
+  <path class="f4" d="M480 282 L545 282 L545 304 L480 304 Z"/>
+  <path class="ln" d="M480 282 L545 282 M480 304 L545 304"/>
+  <!-- semilunar valves -->
+  <path class="ln" d="M320 296 Q328 322 338 300 Q348 322 356 296"/>
+  <path class="ln" d="M376 296 Q383 322 391 300 Q399 322 406 296"/>
+  <!-- tricuspid and bicuspid valves -->
+  <path class="ln" d="M250 314 L266 352"/>
+  <path class="ln" d="M312 314 L298 352"/>
+  <path class="ln" d="M412 314 L426 354"/>
+  <path class="ln" d="M482 314 L470 354"/>
+  <!-- papillary muscles -->
+  <path class="fl" d="M280 438 Q288 406 302 440 Z"/>
+  <path class="fl" d="M326 452 Q334 422 348 453 Z"/>
+  <path class="fl" d="M418 460 Q428 428 444 458 Z"/>
+  <path class="fl" d="M450 452 Q460 418 474 440 Z"/>
+  <!-- chordae tendineae -->
+  <path class="thin" d="M266 352 L286 410 M298 352 L332 420"/>
+  <path class="thin" d="M426 354 L430 422 M470 354 L458 410"/>
+
+  <!-- blood flow arrows: deoxygenated -->
+  <path class="a1" d="M271 140 L271 178"/>
+  <polygon class="s1" points="264,176 278,176 271,190"/>
+  <path class="a1" d="M204 334 L204 298"/>
+  <polygon class="s1" points="197,300 211,300 204,286"/>
+  <path class="a1" d="M275 266 L275 296"/>
+  <polygon class="s1" points="268,294 282,294 275,306"/>
+  <path class="a1" d="M338 252 L338 216"/>
+  <polygon class="s1" points="331,218 345,218 338,204"/>
+  <!-- oxygenated -->
+  <path class="a4" d="M537 261 L503 261"/>
+  <polygon class="s4" points="505,254 505,268 492,261"/>
+  <path class="a4" d="M537 293 L503 293"/>
+  <polygon class="s4" points="505,286 505,300 492,293"/>
+  <path class="a4" d="M452 262 L452 294"/>
+  <polygon class="s4" points="445,292 459,292 452,305"/>
+  <path class="a4" d="M391 286 L391 238"/>
+  <polygon class="s4" points="384,240 398,240 391,226"/>
+
+  <!-- labels, top -->
+  <text x="366" y="36" text-anchor="middle">Semilunar valves</text>
+  <path class="lead" d="M366 44 L366 288 L350 304 M366 288 L382 306"/>
+  <text x="350" y="82" text-anchor="end">Pulmonary artery</text>
+  <path class="lead" d="M338 88 L338 175"/>
+
+  <!-- labels, left -->
+  <text x="170" y="170" text-anchor="end">Superior vena cava</text>
+  <path class="lead" d="M176 166 L262 166"/>
+  <text x="170" y="240" text-anchor="end">Right atrium</text>
+  <path class="lead" d="M176 237 L262 250"/>
+  <text x="170" y="320" text-anchor="end">Inferior vena cava</text>
+  <path class="lead" d="M176 316 L200 316"/>
+  <text x="170" y="378" text-anchor="end">Tricuspid valve</text>
+  <path class="lead" d="M176 374 L259 342"/>
+  <text x="170" y="420" text-anchor="end">Chordae tendineae</text>
+  <path class="lead" d="M176 416 L277 388"/>
+  <text x="170" y="466" text-anchor="end">Papillary muscles</text>
+  <path class="lead" d="M176 462 L284 432"/>
+
+  <!-- labels, right -->
+  <text x="562" y="190">Aorta</text>
+  <path class="lead" d="M556 186 L458 190"/>
+  <text x="562" y="226">Left atrium</text>
+  <path class="lead" d="M556 223 L440 252"/>
+  <text x="562" y="285">Pulmonary veins</text>
+  <path class="lead" d="M556 281 L540 264 M556 281 L540 294"/>
+  <text x="562" y="352">Bicuspid valve</text>
+  <path class="lead" d="M556 348 L476 336"/>
+  <text x="562" y="410">Left ventricle</text>
+  <path class="lead" d="M556 406 L440 378"/>
+
+  <!-- labels, bottom -->
+  <text x="310" y="530" text-anchor="middle">Right ventricle</text>
+  <path class="lead" d="M310 516 L310 398"/>
+  <text x="410" y="530">Septum</text>
+  <path class="lead" d="M420 516 L380 410"/>
+
+  <!-- key -->
+  <rect class="f1" x="40" y="552" width="22" height="14"/>
+  <text x="70" y="564" class="sm">Deoxygenated blood (right side)</text>
+  <rect class="f4" x="330" y="552" width="22" height="14"/>
+  <text x="360" y="564" class="sm">Oxygenated blood (left side)</text>
+</svg>

@@ -16,9 +16,9 @@ clear and uncluttered: the kind of clean diagram a good textbook prints.
   - `fl` shape filled with a soft tint and an ink outline
   - `a1` blue, `a2` orange, `a3` green, `a4` red: 2.5px coloured strokes for curves or key lines
   - `f1` `f2` `f3` `f4`: translucent fills in the same colours, for shaded areas
-  - `solid`: solid ink fill (arrowheads, dots)
+  - `solid`: solid ink fill (arrowheads, dots); `s1` `s2` `s3` `s4`: solid colour fill for a coloured arrowhead
   - text: plain `<text>` is 14px ink; add class `sm` (12px), `b` (bold) or `mu` (muted)
-  Arrowheads: a `<polygon>` with class `solid`, or `f1`-style class matching the line if coloured.
+  Arrowheads: a `<polygon>` with class `solid`, or the `s1`–`s4` class matching the line's colour.
 - Every label the cue names must appear, spelled as in the cue. Labels sit outside the drawing with a
   `lead` line to the exact part; no label overlaps a line, shape or another label. Text never runs off
   the viewBox.

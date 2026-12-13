@@ -13,3 +13,4 @@
 .dg .a3{fill:none;stroke:var(--a3);stroke-width:2.5}.dg .a4{fill:none;stroke:var(--a4);stroke-width:2.5}
 .dg .f1{fill:var(--a1);opacity:.25}.dg .f2{fill:var(--a2);opacity:.25}.dg .f3{fill:var(--a3);opacity:.25}.dg .f4{fill:var(--a4);opacity:.25}
 .dg .solid{fill:var(--ink);stroke:none}
+.dg .s1{fill:var(--a1);stroke:none}.dg .s2{fill:var(--a2);stroke:none}.dg .s3{fill:var(--a3);stroke:none}.dg .s4{fill:var(--a4);stroke:none}

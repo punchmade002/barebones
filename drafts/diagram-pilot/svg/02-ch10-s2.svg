@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Break-even chart showing the fixed cost, total cost and total revenue lines, the break-even point where revenue meets cost, the loss area before it and the profit area after it.">
+  <polygon class="f4" points="90,400 90,300 300,240"/>
+  <polygon class="f3" points="300,240 560,42 560,166"/>
+  <path class="ln" d="M90 400 L90 38"/>
+  <polygon class="solid" points="90,28 84,42 96,42"/>
+  <path class="ln" d="M90 400 L590 400"/>
+  <polygon class="solid" points="600,400 586,394 586,406"/>
+  <text transform="translate(34 215) rotate(-90)" text-anchor="middle" class="b">Costs and revenue (€)</text>
+  <text x="340" y="436" text-anchor="middle" class="b">Output (units)</text>
+  <path class="a2" d="M90 300 L560 300"/>
+  <path class="a4" d="M90 300 L560 166"/>
+  <path class="a1" d="M90 400 L560 42"/>
+  <path class="dash" d="M300 240 L300 400"/>
+  <path class="dash" d="M300 240 L90 240"/>
+  <circle class="solid" cx="300" cy="240" r="5"/>
+  <text x="574" y="46">Total revenue line</text>
+  <path class="lead" d="M562 42 L571 42"/>
+  <text x="574" y="170">Total cost line</text>
+  <path class="lead" d="M562 166 L571 166"/>
+  <text x="574" y="304">Fixed cost line</text>
+  <path class="lead" d="M562 300 L571 300"/>
+  <text x="285" y="150" text-anchor="end">Break-even point</text>
+  <path class="lead" d="M276 158 L298 234"/>
+  <text x="360" y="80">Profit area</text>
+  <path class="lead" d="M420 87 L480 150"/>
+  <text x="170" y="384">Loss area</text>
+  <path class="lead" d="M190 374 L150 322"/>
+</svg>
