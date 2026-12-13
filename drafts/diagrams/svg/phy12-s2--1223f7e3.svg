@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Resonance demonstrations: two tuning forks on resonance boxes facing each other, and Barton's pendulums with the light pendulum of equal length to the driver marked.">
+<text x="20" y="24" class="b">Tuning forks</text>
+<text x="400" y="24" class="b">Barton's pendulums</text>
+<line class="dash" x1="375" y1="40" x2="375" y2="380"/>
+<path class="fl" d="M170,230 H40 V290 H170"/>
+<path class="fl" d="M220,230 H350 V290 H220"/>
+<path class="ln" fill="none" d="M95,150 V190 Q95,205 105,205 Q115,205 115,190 V150"/>
+<line class="ln" x1="105" y1="205" x2="105" y2="230"/>
+<path class="ln" fill="none" d="M275,150 V190 Q275,205 285,205 Q295,205 295,190 V150"/>
+<line class="ln" x1="285" y1="205" x2="285" y2="230"/>
+<path class="a1" fill="none" d="M180,245 Q188,260 180,275"/>
+<path class="a1" fill="none" d="M192,240 Q202,260 192,280"/>
+<path class="a1" fill="none" d="M204,235 Q216,260 204,285"/>
+<text x="105" y="110" text-anchor="middle">driver fork</text>
+<line class="lead" x1="105" y1="118" x2="105" y2="148"/>
+<text x="285" y="110" text-anchor="middle">second fork</text>
+<line class="lead" x1="285" y1="118" x2="285" y2="148"/>
+<text x="195" y="335" text-anchor="middle">resonance box</text>
+<line class="lead" x1="160" y1="322" x2="110" y2="292"/>
+<line class="lead" x1="230" y1="322" x2="280" y2="292"/>
+<line class="thin" x1="400" y1="70" x2="400" y2="95"/>
+<line class="thin" x1="690" y1="70" x2="690" y2="95"/>
+<line class="ln" x1="400" y1="95" x2="690" y2="95"/>
+<line class="thin" x1="440" y1="95" x2="440" y2="232"/>
+<circle class="fl" cx="440" cy="245" r="13"/>
+<line class="thin" x1="495" y1="95" x2="495" y2="179"/>
+<circle class="fl" cx="495" cy="185" r="6"/>
+<line class="thin" x1="550" y1="95" x2="550" y2="279"/>
+<circle class="fl" cx="550" cy="285" r="6"/>
+<line class="thin" x1="605" y1="95" x2="605" y2="239"/>
+<circle class="f3 a3" cx="605" cy="245" r="7"/>
+<line class="thin" x1="660" y1="95" x2="660" y2="204"/>
+<circle class="fl" cx="660" cy="210" r="6"/>
+<text x="440" y="305" text-anchor="middle">driver pendulum</text>
+<line class="lead" x1="440" y1="293" x2="440" y2="260"/>
+<text x="585" y="290">equal length</text>
+<line class="lead" x1="605" y1="277" x2="605" y2="255"/>
+<text x="500" y="360" text-anchor="middle">light pendulums</text>
+<line class="lead" x1="540" y1="347" x2="550" y2="295"/>
+</svg>

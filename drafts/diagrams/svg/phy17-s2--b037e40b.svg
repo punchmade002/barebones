@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="A building with a pointed metal rod on the roof joined by a thick conductor to a plate buried in the earth, beneath a charged cloud with a negative base.">
+<rect class="fl" x="100" y="360" width="440" height="80"/>
+<path class="fl" d="M150,80 Q120,80 130,55 Q130,30 165,35 Q180,10 220,25 Q250,5 280,25 Q320,10 340,30 Q380,15 410,40 Q450,45 440,65 Q450,82 420,80 Z"/>
+<text x="185" y="97" class="sm">−</text>
+<text x="225" y="97" class="sm">−</text>
+<text x="265" y="97" class="sm">−</text>
+<text x="305" y="97" class="sm">−</text>
+<text x="345" y="97" class="sm">−</text>
+<text x="385" y="97" class="sm">−</text>
+<rect class="fl" x="280" y="230" width="160" height="130"/>
+<polygon class="fl" points="270,230 360,190 450,230"/>
+<polygon class="fl" points="356,192 364,192 360,130"/>
+<path class="ln" fill="none" stroke-width="5" d="M360,195 L458,236 V398"/>
+<rect class="solid" x="410" y="398" width="90" height="8"/>
+<text x="338" y="152" class="sm">+</text>
+<text x="338" y="170" class="sm">+</text>
+<text x="338" y="188" class="sm">+</text>
+<text x="368" y="146" class="sm">+</text>
+<line class="a2" x1="354" y1="125" x2="346" y2="115"/>
+<polygon class="s2" points="338,106 348.2,109.8 341.8,116.2"/>
+<line class="a2" x1="360" y1="122" x2="360" y2="114"/>
+<polygon class="s2" points="360,104 355.5,114 364.5,114"/>
+<line class="a2" x1="366" y1="125" x2="374" y2="115"/>
+<polygon class="s2" points="382,106 378.2,116.2 371.8,109.8"/>
+<text x="20" y="108">negative base</text>
+<line class="lead" x1="112" y1="104" x2="180" y2="96"/>
+<text x="500" y="55">charged cloud</text>
+<line class="lead" x1="496" y1="51" x2="440" y2="55"/>
+<text x="500" y="165">pointed metal rod</text>
+<line class="lead" x1="495" y1="161" x2="363" y2="165"/>
+<text x="500" y="320">thick conductor</text>
+<line class="lead" x1="495" y1="316" x2="460" y2="300"/>
+<text x="580" y="406">earth</text>
+<line class="lead" x1="575" y1="402" x2="500" y2="402"/>
+</svg>
