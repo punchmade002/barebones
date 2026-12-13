@@ -13,7 +13,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy8-s1--1573a02e": {
   "id": "phy8-s1--1573a02e",
@@ -28,7 +29,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem9-s1--fb471bf4": {
   "id": "chem9-s1--fb471bf4",
@@ -43,7 +45,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio11-s9--e976fa33": {
   "id": "bio11-s9--e976fa33",
@@ -58,7 +61,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio22-s2--5b8ef647": {
   "id": "bio22-s2--5b8ef647",
@@ -74,7 +78,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "geo-option-atmosphere-ocean-s2--6092f149": {
   "id": "geo-option-atmosphere-ocean-s2--6092f149",
@@ -89,7 +94,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem17-s3--8de73a35": {
   "id": "chem17-s3--8de73a35",
@@ -104,7 +110,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy17-s1--b90843a0": {
   "id": "phy17-s1--b90843a0",
@@ -119,7 +126,8 @@
   ],
   "verdict": "minor",
   "reason": "'bound electrons' leader touches the atom edge rather than an electron, and the unlabelled blue arrows in the metal are ambiguous.",
-  "final": "minor"
+  "final": "minor",
+  "set": "sample"
  },
  "geo-graph-skills-s2--a8d43ae5": {
   "id": "geo-graph-skills-s2--a8d43ae5",
@@ -136,7 +144,8 @@
   "verdict": "pass",
   "reason": "ok",
   "final": "minor",
-  "adjudication": "male/female split invented (flagged)"
+  "adjudication": "male/female split invented (flagged)",
+  "set": "sample"
  },
  "phy15-s1--af8b2ea2": {
   "id": "phy15-s1--af8b2ea2",
@@ -152,7 +161,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem17-s1--b8dabd7f": {
   "id": "chem17-s1--b8dabd7f",
@@ -167,7 +177,8 @@
   "differences": [],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy23-s2--44735d58": {
   "id": "phy23-s2--44735d58",
@@ -185,7 +196,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy15-s1--13e8fc95": {
   "id": "phy15-s1--13e8fc95",
@@ -202,7 +214,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio22-s4--d035d55c": {
   "id": "bio22-s4--d035d55c",
@@ -219,7 +232,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio35-s1--0cc8b313": {
   "id": "bio35-s1--0cc8b313",
@@ -233,7 +247,8 @@
   "differences": [],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy8-s2--ae0bf14f": {
   "id": "phy8-s2--ae0bf14f",
@@ -249,7 +264,8 @@
   "differences": [],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem3-s1--1bfd1fdb": {
   "id": "chem3-s1--1bfd1fdb",
@@ -263,7 +279,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem6-s2--57681429": {
   "id": "chem6-s2--57681429",
@@ -279,7 +296,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio8-s8--cc5e6e7c": {
   "id": "bio8-s8--cc5e6e7c",
@@ -299,7 +317,8 @@
   "verdict": "minor",
   "reason": "The match arrow points to the 1% tube while the food extract colour is the 0.5% orange; point it at the matching standard or make it neutral.",
   "final": "wrong",
-  "adjudication": "arrow pointed at the 1% tube though the food colour matches 0.5%; FIXED 2026-12-13"
+  "adjudication": "arrow pointed at the 1% tube though the food colour matches 0.5%; FIXED 2026-12-13",
+  "set": "sample"
  },
  "chem25-s4--03ac68d1": {
   "id": "chem25-s4--03ac68d1",
@@ -319,7 +338,8 @@
   ],
   "verdict": "minor",
   "reason": "The pi-electron curly arrow starts at the end of the C=C bond instead of its centre, so its origin is ambiguous.",
-  "final": "minor"
+  "final": "minor",
+  "set": "sample"
  },
  "bio30-s2--95255929": {
   "id": "bio30-s2--95255929",
@@ -344,7 +364,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-appliances-equipment-s6--9cfe4c32": {
   "id": "hom-appliances-equipment-s6--9cfe4c32",
@@ -362,7 +383,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy18-s2--41545c33": {
   "id": "phy18-s2--41545c33",
@@ -380,7 +402,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem15-s1--fadc1d10": {
   "id": "chem15-s1--fadc1d10",
@@ -393,7 +416,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "geo-region-continental-s1--e8970a03": {
   "id": "geo-region-continental-s1--e8970a03",
@@ -417,7 +441,8 @@
   "verdict": "pass",
   "reason": "ok",
   "final": "minor",
-  "adjudication": "crude hand-plotted map (flagged)"
+  "adjudication": "crude hand-plotted map (flagged)",
+  "set": "sample"
  },
  "phy11-s1--bd6a8a33": {
   "id": "phy11-s1--bd6a8a33",
@@ -435,7 +460,8 @@
   "verdict": "minor",
   "reason": "The two walls are drawn open at the top rather than sealed together at the neck, so the vacuum gap appears open to the air.",
   "final": "pass",
-  "adjudication": "checker false alarm: walls are joined at the neck (verified on a crop)"
+  "adjudication": "checker false alarm: walls are joined at the neck (verified on a crop)",
+  "set": "sample"
  },
  "bio31-s6--b4a52e1c": {
   "id": "bio31-s6--b4a52e1c",
@@ -455,7 +481,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem17-s1--2babd060": {
   "id": "chem17-s1--2babd060",
@@ -472,7 +499,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "geo-option-atmosphere-ocean-s4--4ad25128": {
   "id": "geo-option-atmosphere-ocean-s4--4ad25128",
@@ -495,7 +523,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "econ9-s4--92c58e9c": {
   "id": "econ9-s4--92c58e9c",
@@ -513,7 +542,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy25-s2--2527166b": {
   "id": "phy25-s2--2527166b",
@@ -531,7 +561,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "econ7-s2--50b4ab48": {
   "id": "econ7-s2--50b4ab48",
@@ -550,7 +581,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy13-s1--4858b5c0": {
   "id": "phy13-s1--4858b5c0",
@@ -568,7 +600,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio11-s6--2d5810ee": {
   "id": "bio11-s6--2d5810ee",
@@ -582,7 +615,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "econ3-s1--4a53711e": {
   "id": "econ3-s1--4a53711e",
@@ -598,7 +632,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy22-s1--40928e13": {
   "id": "phy22-s1--40928e13",
@@ -612,7 +647,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio10-s1--13426a96": {
   "id": "bio10-s1--13426a96",
@@ -629,7 +665,8 @@
   ],
   "verdict": "minor",
   "reason": "Base pair labels' leaders end on a single base (T, G) rather than spanning the pair.",
-  "final": "minor"
+  "final": "minor",
+  "set": "sample"
  },
  "chem22-s1--0bd28661": {
   "id": "chem22-s1--0bd28661",
@@ -644,7 +681,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-home-services-s1--2543f27c": {
   "id": "hom-home-services-s1--2543f27c",
@@ -660,7 +698,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio30-s1--c000d624": {
   "id": "bio30-s1--c000d624",
@@ -679,7 +718,8 @@
   ],
   "verdict": "minor",
   "reason": "The xylem leader line ends near the tan (phloem) oval, so it is ambiguous which oval it labels.",
-  "final": "minor"
+  "final": "minor",
+  "set": "sample"
  },
  "bio25-s1--e5a2991e": {
   "id": "bio25-s1--e5a2991e",
@@ -696,7 +736,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio20-s1--7da48d2c": {
   "id": "bio20-s1--7da48d2c",
@@ -715,7 +756,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-home-services-s6--b83c2781": {
   "id": "hom-home-services-s6--b83c2781",
@@ -730,7 +772,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "geo-glaciation-s1--13ebc92c": {
   "id": "geo-glaciation-s1--13ebc92c",
@@ -744,7 +787,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio25-s3--ca458232": {
   "id": "bio25-s3--ca458232",
@@ -762,7 +806,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio22-s2--11498762": {
   "id": "bio22-s2--11498762",
@@ -778,7 +823,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy10-s3--c93d5676": {
   "id": "phy10-s3--c93d5676",
@@ -795,7 +841,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "econ8-s3--8663a3c3": {
   "id": "econ8-s3--8663a3c3",
@@ -818,7 +865,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy11-s2--25c50597": {
   "id": "phy11-s2--25c50597",
@@ -834,7 +882,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-food-safety-s1--93ec345e": {
   "id": "hom-food-safety-s1--93ec345e",
@@ -850,7 +899,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy14-s2--e36261f9": {
   "id": "phy14-s2--e36261f9",
@@ -868,7 +918,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio16-s1--e3f399e4": {
   "id": "bio16-s1--e3f399e4",
@@ -886,7 +937,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy18-s2--1b3e42aa": {
   "id": "phy18-s2--1b3e42aa",
@@ -900,7 +952,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio7-s4--95291bba": {
   "id": "bio7-s4--95291bba",
@@ -918,7 +971,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-proteins-s1--6847b2e0": {
   "id": "hom-proteins-s1--6847b2e0",
@@ -933,7 +987,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy9-s1--1938c885": {
   "id": "phy9-s1--1938c885",
@@ -950,7 +1005,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "hom-home-services-s7--871f5158": {
   "id": "hom-home-services-s7--871f5158",
@@ -967,7 +1023,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "chem10-s1--a44edcf9": {
   "id": "chem10-s1--a44edcf9",
@@ -983,7 +1040,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "phy13-s2--58e004c1": {
   "id": "phy13-s2--58e004c1",
@@ -1001,7 +1059,8 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
  },
  "bio33-s1--5284f41d": {
   "id": "bio33-s1--5284f41d",
@@ -1017,6 +1076,4738 @@
   ],
   "verdict": "pass",
   "reason": "ok",
-  "final": "pass"
+  "final": "pass",
+  "set": "sample"
+ },
+ "bio10-s1--9883c3cd": {
+  "id": "bio10-s1--9883c3cd",
+  "labels": [
+   "phosphate -> first P circle",
+   "backbone -> the sugar-phosphate line between sugar 1 and P 2",
+   "ribose -> second pentagon",
+   "bases -> A box",
+   "uracil -> U box (highlighted)"
+  ],
+  "differences": [
+   "P circles sit on the chain between sugars, standard schematic",
+   "single strand, bases A U G C, no T"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio11-s1--acb24896": {
+  "id": "bio11-s1--acb24896",
+  "labels": [
+   "DNA -> double helix",
+   "nucleosome -> outer ring of bead",
+   "histone -> inner core circle",
+   "chromatin -> coiled cylinder",
+   "chromosome -> X-like pair of chromatids with centromere"
+  ],
+  "differences": [
+   "DNA wraps about twice round each core, with linker DNA between beads",
+   "chromatin fibre is a plain striped cylinder, simplified"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio11-s10--54d24afd": {
+  "id": "bio11-s10--54d24afd",
+  "labels": [
+   "mother's egg -> left box X",
+   "father's sperm -> top boxes X, Y",
+   "XX female -> box under X",
+   "XY male -> box under Y"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio11-s7--8bbc63ca": {
+  "id": "bio11-s7--8bbc63ca",
+  "labels": [
+   "allele T -> T band on left chromosome",
+   "allele t -> t band on right chromosome",
+   "locus -> dashed line at same level of both bands",
+   "homologous pair -> bracket under both chromosomes",
+   "meiosis -> arrow",
+   "gametes (haploid) -> bracket around four gametes T,T,t,t"
+  ],
+  "differences": [
+   "chromosomes drawn unreplicated, simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio11-s7--ac512956": {
+  "id": "bio11-s7--ac512956",
+  "labels": [
+   "homologous pairs -> long chromosome r",
+   "alleles -> y band",
+   "arrangement 1 -> RY and ry gametes",
+   "arrangement 2 -> Ry and rY gametes",
+   "two equally likely arrangements -> top bracket",
+   "four gamete types -> bottom bracket"
+  ],
+  "differences": [
+   "homologous pair leader touches only one chromosome of the pair"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio11-s9--899fc762": {
+  "id": "bio11-s9--899fc762",
+  "labels": [
+   "linked genes -> bracket spanning A and B on left chromosome",
+   "locus -> dashed line to a band",
+   "homologous chromosomes -> bracket under both chromosomes"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio12-s1--ef4af7f9": {
+  "id": "bio12-s1--ef4af7f9",
+  "labels": [
+   "maternal chromosome -> blue long chromosome",
+   "homologous pair -> dashed box round blue and orange long chromosomes",
+   "paternal chromosome -> orange short chromosome",
+   "gamete -> small circle bottom right of alignment 1"
+  ],
+  "differences": [
+   "blue=maternal/orange=paternal only inferred from labels, no key",
+   "gametes in each alignment carry one of each pair correctly"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio12-s3--63789307": {
+  "id": "bio12-s3--63789307",
+  "labels": [
+   "humerus -> upper bone of human",
+   "radius -> left lower bone",
+   "ulna -> right lower bone",
+   "carpals -> pink wrist block",
+   "metacarpals -> green palm bones",
+   "phalanges -> finger bones"
+  ],
+  "differences": [
+   "only human arm labelled, colours carry over to bat and whale",
+   "bat ulna reduced to a sliver, whale radius/ulna short, as in real anatomy"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio12-s3--85a13374": {
+  "id": "bio12-s3--85a13374",
+  "labels": [
+   "One population",
+   "A barrier divides it",
+   "two Different mutations and selection boxes",
+   "Two species that can't interbreed"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio13-s1--1ac8e3db": {
+  "id": "bio13-s1--1ac8e3db",
+  "labels": [
+   "60 C label -> leader to dashed line",
+   "dashed line -> red dashed line at x-axis",
+   "x-axis label -> light intensity or CO2",
+   "y-axis -> rate of photosynthesis"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio13-s1--bb0bbb84": {
+  "id": "bio13-s1--bb0bbb84",
+  "labels": [
+   "A,B,C,D -> boxes in sequence",
+   "enzyme 1 -> over arrow A to B",
+   "enzyme 2 -> over arrow B to C",
+   "enzyme 3 -> over arrow C to D"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio13-s3--0277375d": {
+  "id": "bio13-s3--0277375d",
+  "labels": [
+   "Rate -> y-axis",
+   "Substrate concentration -> x-axis",
+   "all active sites occupied (saturated) -> dashed plateau line"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio13-s3--d011c319": {
+  "id": "bio13-s3--d011c319",
+  "labels": [
+   "delivery tube -> tube from bung over to trough and up into cylinder",
+   "thermometer -> thermometer in water bath beside flask",
+   "water bath -> blue box around flask",
+   "hydrogen peroxide + buffer + catalase extract -> green liquid in flask",
+   "oxygen collecting -> gas space at top of inverted cylinder",
+   "trough of water -> outer trough"
+  ],
+  "differences": [
+   "Gas space is drawn only at the top of the cylinder, which is correct for oxygen collecting"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio14-s2--aa722ad4": {
+  "id": "bio14-s2--aa722ad4",
+  "labels": [
+   "lamp -> lamp box",
+   "heat shield -> upright panel between lamp and beaker",
+   "metre stick -> ruler along the base",
+   "thermometer -> thermometer in beaker water bath outside the tube",
+   "boiling tube of sodium hydrogencarbonate solution -> tube rim",
+   "upside-down pondweed with bubbles at the cut end -> weed in tube, cut end up with bubbles",
+   "beaker water bath -> outer beaker"
+  ],
+  "differences": [
+   "Funnel and collecting tube alternative not shown, but the cue marks it as optional"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio15-s4--b76f1d10": {
+  "id": "bio15-s4--b76f1d10",
+  "labels": [
+   "cytoplasm -> top box",
+   "mitochondrion -> outer black outline",
+   "outer membrane -> outer black outline (same line, ambiguous)",
+   "inner membrane -> orange outline",
+   "matrix -> interior",
+   "cristae -> orange folds at base",
+   "electron transport chain -> box above the cristae",
+   "citric acid (C6) -> floats beside an arrow, not on the cycle"
+  ],
+  "differences": [
+   "Mitochondrion and outer membrane leaders both point at the same outline",
+   "Electron transport chain box sits in the matrix, touching the cristae but not clearly on the inner membrane",
+   "citric acid (C6) label is detached from the top of the cycle and sits beside the NADH arrow",
+   "Cristae only drawn along the bottom"
+  ],
+  "verdict": "minor",
+  "reason": "Science is correct, but the citric acid (C6) label is detached from the cycle and the electron transport chain is not clearly on the inner membrane.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio16-s1--02ab239c": {
+  "id": "bio16-s1--02ab239c",
+  "labels": [
+   "cleavage furrow -> notch in the animal cell outline",
+   "cell wall -> outer border of plant cell",
+   "cell plate -> green line between the two nuclei",
+   "Animal cell, Plant cell -> captions"
+  ],
+  "differences": [
+   "Plant daughter nuclei and animal nuclei are both drawn as expected"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio16-s2--a80177aa": {
+  "id": "bio16-s2--a80177aa",
+  "labels": [
+   "sporangium (M) -> round head with spores",
+   "sporangiophore -> stalk",
+   "(unlabelled) -> columella dome and rhizoids"
+  ],
+  "differences": [
+   "Columella and rhizoids not labelled, but not asked for"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio16-s3--c08c1c67": {
+  "id": "bio16-s3--c08c1c67",
+  "labels": [
+   "parent strand -> top ladder",
+   "hydrogen bonds broken -> dashed rungs at fork",
+   "enzyme -> green circle at fork",
+   "complementary base pair -> dashed rung",
+   "free nucleotide -> dot beside the template",
+   "new strand -> blue strand in daughter molecule"
+  ],
+  "differences": [
+   "Ladder is schematic with no base letters"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio17-s1--1a60f9f8": {
+  "id": "bio17-s1--1a60f9f8",
+  "labels": [
+   "parent (original) DNA double helix -> closed ladder at left",
+   "DNA helicase -> green blob at fork",
+   "hydrogen bonds being broken -> dashed rungs at fork",
+   "template strand -> top and bottom black strands",
+   "free nucleotides -> dots left of polymerase",
+   "DNA polymerase -> green blobs at start of blue strands",
+   "new complementary strands -> blue strands",
+   "daughter molecule -> brackets on top and bottom pairs"
+  ],
+  "differences": [
+   "Fork drawn with both strands copied in the same direction, which is a textbook simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio17-s2--1d815b6a": {
+  "id": "bio17-s2--1d815b6a",
+  "labels": [
+   "mRNA -> green strand leaving to the left",
+   "base pair A-U -> U over A in the bubble",
+   "free RNA nucleotides -> loose C and U ahead on the right",
+   "template strand -> blue strand carrying the bases",
+   "RNA polymerase -> orange oval",
+   "DNA -> double helix at left",
+   "direction of movement -> arrow to the right"
+  ],
+  "differences": [
+   "Pairs A-U, C-G, G-C, T-A, then free C opposite G and U opposite A: all correct",
+   "mRNA grows on the trailing (left) side, consistent with a rightward arrow"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio17-s2--9c7e45a7": {
+  "id": "bio17-s2--9c7e45a7",
+  "labels": [
+   "polypeptide -> chain of beads above left tRNA",
+   "peptide bond -> red link between chain end and amino acid on right tRNA",
+   "amino acid -> bead on right tRNA",
+   "tRNA -> green body of right tRNA",
+   "anticodon -> CGA on right tRNA",
+   "codon -> GCU on mRNA",
+   "ribosome -> large dome",
+   "large subunit -> dome",
+   "small subunit -> lower block",
+   "mRNA -> line",
+   "released tRNA -> free tRNA leaving left",
+   "direction of movement -> arrow right"
+  ],
+  "differences": [
+   "Anticodons CCA/CGA correctly pair GGU/GCU",
+   "Ribosome moves right, empty tRNA exits left, consistent",
+   "No 5'/3' ends (not required)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio17-s3--5ad4b06a": {
+  "id": "bio17-s3--5ad4b06a",
+  "labels": [
+   "centromere -> black dot between C and D (and O and P)",
+   "changed section -> pink key"
+  ],
+  "differences": [
+   "Deletion, duplication, inversion and reciprocal translocation all match the notes (ABCDGFEH; ABCDEFQR / MNOPGH)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio18-s1--2537fa5b": {
+  "id": "bio18-s1--2537fa5b",
+  "labels": [
+   "flow boxes brain -> spinal cord -> motor neuron -> NMJ -> muscle -> tendon -> bone",
+   "skeletal muscle -> whole muscle",
+   "bundle of muscle fibres -> one fascicle circle",
+   "muscle fibre -> pink fibre in bundle",
+   "actin filament -> orange line",
+   "myosin filament -> blue line"
+  ],
+  "differences": [
+   "Sequence and arrows correct",
+   "Sarcomere is simplified but actin/myosin overlap is plausible"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio18-s2--6d59a640": {
+  "id": "bio18-s2--6d59a640",
+  "labels": [
+   "sternum -> central bar",
+   "clavicles -> thin lines above sternum",
+   "costal cartilage -> green segment top right",
+   "ribs -> upper rib",
+   "true ribs -> outer end of upper ribs",
+   "false ribs -> lower ribs",
+   "floating ribs -> short bottom ribs",
+   "thoracic vertebrae (behind) -> dashed boxes"
+  ],
+  "differences": [
+   "Cartilage of ribs 8-10 not drawn joined to the rib above, so false ribs do not show how they attach",
+   "Ribs curve down and end free laterally rather than wrapping to the back",
+   "Rib count is hard to read as 12 per side"
+  ],
+  "verdict": "minor",
+  "reason": "False ribs lack the cartilage link to the rib above that the notes describe.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio18-s3--1e2b67eb": {
+  "id": "bio18-s3--1e2b67eb",
+  "labels": [
+   "articular cartilage -> blue cap at top end",
+   "red marrow -> pink in spongy end",
+   "spongy bone -> lattice in end",
+   "periosteum -> green line on shaft outside",
+   "marrow cavity -> central tan channel",
+   "compact bone -> grey wall of shaft",
+   "yellow marrow -> central tan channel",
+   "shaft -> bracket on middle"
+  ],
+  "differences": [
+   "Periosteum drawn only along the shaft, not around the ends apart from joint surfaces",
+   "Generic long bone rather than a femur shape"
+  ],
+  "verdict": "minor",
+  "reason": "Periosteum is shown only on the shaft though the notes say it covers the whole bone except joint surfaces.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio18-s4--f9ab0aa4": {
+  "id": "bio18-s4--f9ab0aa4",
+  "labels": [
+   "bone -> upper and lower bones",
+   "ligament -> pink band across joint outside capsule",
+   "joint capsule -> orange outer line",
+   "synovial membrane -> green inner line",
+   "synovial fluid -> large pale green area",
+   "articular cartilage -> blue bands",
+   "joint cavity -> thin pale band between cartilages",
+   "tendon -> strip from muscle to lower bone",
+   "muscle -> pink oval"
+  ],
+  "differences": [
+   "Synovial fluid and joint cavity point to two differently shaded regions, but fluid fills the cavity so they should be the same space",
+   "Ligament end stops slightly beside the lower bone"
+  ],
+  "verdict": "minor",
+  "reason": "Joint cavity and synovial fluid labels mark different regions, which is confusing since the fluid fills the cavity.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio19-s1--13c977b1": {
+  "id": "bio19-s1--13c977b1",
+  "labels": [
+   "spinal nerve -> joined trunk at left",
+   "dorsal root ganglion -> swelling on upper root",
+   "dorsal root -> upper root",
+   "ventral root -> lower root",
+   "central canal -> small circle at centre",
+   "grey matter -> butterfly",
+   "white matter -> outer region"
+  ],
+  "differences": [
+   "Narrow dorsal horns up, broad ventral horns down, consistent with dorsal root at top",
+   "Roots drawn on one side only (simplification)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio19-s1--598e6d1b": {
+  "id": "bio19-s1--598e6d1b",
+  "labels": [
+   "cerebrum -> large dome",
+   "cerebral cortex -> outer thin line",
+   "corpus callosum -> orange arc",
+   "hypothalamus -> pink oval above stalk",
+   "pituitary gland -> small green oval below",
+   "cerebellum -> back-lower lobe",
+   "medulla oblongata -> brainstem",
+   "spinal cord -> narrow tube below"
+  ],
+  "differences": [
+   "Medulla label covers whole stem (no pons/midbrain), fine for the cue",
+   "Cortex shown as thin line, schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio19-s2--713e237e": {
+  "id": "bio19-s2--713e237e",
+  "labels": [
+   "receptor in the skin -> pink dot on skin block",
+   "sensory neuron -> blue line to ganglion and cord",
+   "dorsal root ganglion -> oval on sensory path",
+   "interneuron -> green segment in grey matter",
+   "grey matter -> butterfly",
+   "white matter -> outer region",
+   "motor neuron -> orange line",
+   "ventral root -> exit point of orange line",
+   "effector muscle -> oval at end"
+  ],
+  "differences": [
+   "Arrows run receptor to cord to muscle correctly",
+   "Sensory enters dorsal (narrow horn side), motor leaves ventral"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio21-s1--4170c33d": {
+  "id": "bio21-s1--4170c33d",
+  "labels": [
+   "sense organ -> receptor box",
+   "sensory neuron -> blue arrow",
+   "brain and spinal cord -> coordinator",
+   "motor neuron -> orange arrow",
+   "muscle or gland -> effector"
+  ],
+  "differences": [
+   "Direction receptor to coordinator to effector correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio22-s2--d07bfe14": {
+  "id": "bio22-s2--d07bfe14",
+  "labels": [
+   "Pathogen -> top box",
+   "Antigen presented by macrophage or infected cell -> box 2",
+   "Helper T cell activated and cloned -> box 3",
+   "Cytokines -> box 4, splits to two",
+   "Killer T cells cloned, infected cells killed -> left box",
+   "B cells cloned into plasma cells, antibodies -> right box",
+   "Memory T and B cells formed -> merge box",
+   "Suppressor T cells end response -> final box"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio22-s4--be1665f5": {
+  "id": "bio22-s4--be1665f5",
+  "labels": [
+   "enveloped virus -> spiked circle with capsid",
+   "entry by fusion or endocytosis -> blue arrow into cell",
+   "host cell membrane -> ellipse outline",
+   "new viruses assembled -> capsids inside cell",
+   "budding -> virus at membrane edge",
+   "host membrane forms the new envelope -> outer ring of budding virus"
+  ],
+  "differences": [
+   "Budding virus is drawn as already separate from the membrane, but it shows the envelope origin clearly"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio22-s4--cff8aac2": {
+  "id": "bio22-s4--cff8aac2",
+  "labels": [
+   "surface protein -> spike knob",
+   "envelope -> outer circle",
+   "capsid -> green oval",
+   "viral RNA -> orange strand",
+   "reverse transcriptase -> grey dot in capsid",
+   "receptor -> Y shapes on cell membrane at virus attachment",
+   "viral RNA/viral DNA in step 3 -> orange strand / blue ladder",
+   "host chromosome (provirus) -> green line with blue inserted segment",
+   "budding virus -> circle at membrane"
+  ],
+  "differences": [
+   "Receptor leader ends at the junction of virus and membrane, slightly ambiguous"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio23-s3--6bdb57b0": {
+  "id": "bio23-s3--6bdb57b0",
+  "labels": [
+   "zona pellucida -> peach outer ring",
+   "egg nucleus -> n nucleus in panel 2",
+   "sperm nucleus -> small green n",
+   "zygote -> cell in panel 3 with 2n nucleus"
+  ],
+  "differences": [
+   "Acrosome digesting the zona not shown or labelled in the sequence"
+  ],
+  "verdict": "minor",
+  "reason": "Cue asks for the acrosome digesting the zona pellucida, which is not clearly shown.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio23-s3--89a01a49": {
+  "id": "bio23-s3--89a01a49",
+  "labels": [
+   "acrosome -> tan cap at head tip",
+   "head -> head outline",
+   "nucleus -> blue oval in head",
+   "middle piece -> segment behind head",
+   "mitochondria -> green ovals in middle piece",
+   "tail -> long wavy flagellum"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio23-s4--6384d820": {
+  "id": "bio23-s4--6384d820",
+  "labels": [
+   "Follicle growing -> small follicle",
+   "Graafian follicle -> large follicle with oocyte",
+   "Ovulation (day 14) -> ruptured follicle and released oocyte at dashed line",
+   "Corpus luteum forming -> orange circle",
+   "Corpus luteum breaks down -> shrunken dotted circle",
+   "Endometrium shed (days 1-5) -> falling curve",
+   "Endometrium thickens -> rising curve",
+   "phases: menstruation 1-5, follicular 6-13, ovulation 14, luteal 15-28"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio23-s4--aa46fd5f": {
+  "id": "bio23-s4--aa46fd5f",
+  "labels": [
+   "Pituitary -> FSH and LH -> Ovary",
+   "Ovary -> oestrogen and progesterone -> Endometrium",
+   "+ on green arrow ovary to pituitary: oestrogen more LH",
+   "- on red arrow ovary to pituitary: progesterone less FSH and LH"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio23-s6--4200455f": {
+  "id": "bio23-s6--4200455f",
+  "labels": [
+   "Baby's head stretches the cervix -> Nerve impulses to the brain -> Pituitary releases oxytocin -> Uterus contracts more strongly -> back to start",
+   "Baby is born: stretching stops, loop ends -> dashed arrow from first box"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio23-s8--82bd9e8c": {
+  "id": "bio23-s8--82bd9e8c",
+  "labels": [
+   "vas deferens -> tube looping from testis",
+   "cut and tied -> red marks on both vasa",
+   "testis -> oval",
+   "fallopian tube -> arching tube",
+   "cut and tied -> red mark on tube",
+   "ovary -> oval",
+   "uterus -> pear shape"
+  ],
+  "differences": [
+   "Male outline is very schematic with no epididymis"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio24-s2--de50b0cd": {
+  "id": "bio24-s2--de50b0cd",
+  "labels": [
+   "Large petal -> big petal",
+   "Anther (inside the flower) -> orange oval on petal",
+   "Stigma (small, sticky) -> green dot on stalk left of petal",
+   "Nectary -> green dot on petal",
+   "Feathery stigmas -> feathery branches above bracts",
+   "Bracts (small green scales) -> green leaf shapes",
+   "Long filament -> curved line",
+   "Anthers -> orange ovals hanging"
+  ],
+  "differences": [
+   "Buttercup stigma sits outside the petal outline, not clearly inside the flower",
+   "Nectary sits mid-petal instead of at its base"
+  ],
+  "verdict": "minor",
+  "reason": "Buttercup stigma drawn outside the petal and nectary placed away from the petal base.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio24-s4--3e19ab45": {
+  "id": "bio24-s4--3e19ab45",
+  "labels": [
+   "Wing -> sycamore wing",
+   "Seed -> sycamore seed body",
+   "Parachute of hairs -> dandelion pappus",
+   "Fruit containing a seed -> dandelion achene",
+   "Hooks -> burdock bur spines",
+   "Fleshy fruit -> blackberry drupelet",
+   "Seeds -> dot in drupelet"
+  ],
+  "differences": [
+   "coconut optional, omitted"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio26-s1--b598b7db": {
+  "id": "bio26-s1--b598b7db",
+  "labels": [
+   "Vena cava -> blue column (viewer left)",
+   "Aorta -> pink column (viewer right)",
+   "Renal arteries -> red line kidney to aorta",
+   "Renal veins -> blue line kidney to vena cava",
+   "Adrenal gland -> oval on top of kidney",
+   "Kidney -> bean shape",
+   "Ureters -> tube kidney to bladder",
+   "Bladder -> bladder",
+   "Sphincter muscles -> two bands on urethra",
+   "Urethra -> tube below bladder"
+  ],
+  "differences": [
+   "vessels shown as straight lines; vena cava and aorta stop at the kidney level",
+   "viewer-left kidney lower (patient right), IVC on patient right: correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio26-s3--4404e3bb": {
+  "id": "bio26-s3--4404e3bb",
+  "labels": [
+   "graph Y line -> blue rising part",
+   "continued falling line -> orange falling part",
+   "ADH level (decreasing) -> red down arrow",
+   "levelling-off level -> dashed baseline"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio28-s1--55884fea": {
+  "id": "bio28-s1--55884fea",
+  "labels": [
+   "Pulmonary artery (deoxygenated) -> start of capillary arc at top",
+   "Pulmonary vein (oxygenated) -> end of arc at bottom",
+   "Alveolus wall -> grey ring",
+   "Moist lining -> blue inner circle",
+   "Capillary wall -> outer arc",
+   "Plasma -> capillary fill",
+   "Red blood cell -> cell in capillary",
+   "O2 arrow -> from alveolus into capillary",
+   "CO2 arrow -> from capillary into alveolus"
+  ],
+  "differences": [
+   "red cells have a small inner circle (reads as biconcave dimple but could look like a nucleus)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio28-s1--898f381b": {
+  "id": "bio28-s1--898f381b",
+  "labels": [
+   "Nasal cavity -> top oval",
+   "Pharynx -> box below",
+   "Epiglottis -> small dome at larynx top",
+   "Larynx -> small tube",
+   "Trachea with cartilage rings -> ringed tube",
+   "Two bronchi -> two angled tubes",
+   "Bronchioles -> thin branches in lung",
+   "Lungs -> lung body",
+   "Pleural membranes -> blue double line round lungs",
+   "Intercostal muscles -> orange bars between ribs",
+   "Ribs -> curved lines",
+   "Heart (outline) -> dashed oval on viewer right",
+   "Diaphragm -> band below lungs",
+   "Alveoli with capillaries -> inset"
+  ],
+  "differences": [
+   "no sternum, ribs partial",
+   "nasal cavity and pharynx are crude shapes",
+   "lungs lack cardiac notch"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio28-s2--0abec776": {
+  "id": "bio28-s2--0abec776",
+  "labels": [
+   "Medulla oblongata -> green circle at brain base",
+   "Carotid bodies -> small discs on red neck arteries",
+   "Aortic bodies -> discs on aortic arch",
+   "Nerves to breathing centre -> green lines with arrows into medulla",
+   "Nerves from breathing centre -> green lines from medulla down to diaphragm and intercostals",
+   "Intercostal muscles -> orange bits between ribs",
+   "Diaphragm -> dome band"
+  ],
+  "differences": [
+   "carotid arteries end short of the head and do not visibly join the arch",
+   "ribs partial"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio29-s4--3f022b7e": {
+  "id": "bio29-s4--3f022b7e",
+  "labels": [
+   "Plasma about 55% -> top layer",
+   "White cells and platelets layer -> thin pale layer",
+   "Red cells layer about 45% -> bottom layer"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio29-s4--50a41d1c": {
+  "id": "bio29-s4--50a41d1c",
+  "labels": [
+   "Group A -> triangles, anti-B",
+   "Group B -> circles, anti-A",
+   "Group AB -> both, no antibodies",
+   "Group O -> none, anti-A and anti-B",
+   "clump of red cells -> three cells",
+   "anti-A antibody -> Y linking cells"
+  ],
+  "differences": [
+   "inner circle on red cells is a dimple, not a nucleus; fine"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio29-s5--eb9a494c": {
+  "id": "bio29-s5--eb9a494c",
+  "labels": [
+   "wall -> vein wall",
+   "valve -> open flap",
+   "lumen -> space between walls",
+   "valve -> closed pockets"
+  ],
+  "differences": [
+   "no 'to heart' label on arrows (only in title)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio30-s1--0a8c0870": {
+  "id": "bio30-s1--0a8c0870",
+  "labels": [
+   "sieve tube element -> tube",
+   "sieve plate -> row of boxes across tube",
+   "cytoplasm -> thin green layer at wall",
+   "companion cell -> cell beside upper element",
+   "nucleus -> in companion cell"
+  ],
+  "differences": [
+   "cue asks for two sieve tube elements end to end; only one continuous tube drawn, the sieve plate is four separate boxes rather than a perforated end wall, so two elements are not distinguishable"
+  ],
+  "verdict": "minor",
+  "reason": "sieve plate does not read as a perforated wall between two elements",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio30-s1--84de18b6": {
+  "id": "bio30-s1--84de18b6",
+  "labels": [
+   "leaf -> upper right leaf blade",
+   "stem -> the vertical rectangle between leaves",
+   "root (below ground) -> the tapering underground extension of the stem"
+  ],
+  "differences": [
+   "a leaf-shaped bud floats detached above the stem tip",
+   "lateral root arcs are drawn as separate curves not joined to the main root",
+   "no root hairs or branching taproot shape"
+  ],
+  "verdict": "minor",
+  "reason": "Labels are correct but the top bud and the lateral roots are detached from the stem/root, which looks odd.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio30-s1--d8881e14": {
+  "id": "bio30-s1--d8881e14",
+  "labels": [
+   "epidermal cell -> irregular cell at top left",
+   "chloroplast -> a green oval in left guard cell",
+   "guard cell -> right bean-shaped cell",
+   "stoma -> line ends just right of the slit, at the edge of the pore/guard cell"
+  ],
+  "differences": [
+   "stoma leader ends at the pore edge and could be read as touching the guard cell",
+   "guard cells drawn as one oval split by a slit rather than two bean shapes touching at the ends"
+  ],
+  "verdict": "minor",
+  "reason": "Stoma leader ends ambiguously at the edge of the pore beside the guard cell; otherwise correct.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio30-s1--e7dd0ed9": {
+  "id": "bio30-s1--e7dd0ed9",
+  "labels": [
+   "xylem/vascular core -> blue central strip",
+   "root hairs -> hair outgrowths on the side",
+   "region of root hairs -> bracket spanning the hairs",
+   "meristematic region -> gridded cell block above the cap",
+   "root cap -> rounded cap at the tip"
+  ],
+  "differences": [
+   "none significant; order from tip upwards is cap, meristem, root hairs as in the notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio30-s2--ab06fcba": {
+  "id": "bio30-s2--ab06fcba",
+  "labels": [
+   "stoma (pore) -> central gap between open guard cells",
+   "thin outer wall -> convex outer edge of left cell",
+   "guard cell -> right cell body",
+   "chloroplast -> green oval in right cell",
+   "thick inner wall -> inner edge next to the pore of the right cell",
+   "nucleus -> beige oval in right cell",
+   "K+ and water arrows -> point into the left guard cell"
+  ],
+  "differences": [
+   "closed state has no labels, which is acceptable since the open one is labelled"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio30-s5--00a7ebb5": {
+  "id": "bio30-s5--00a7ebb5",
+  "labels": [
+   "A untreated -> first leaf",
+   "B upper surface coated -> second leaf with orange edge",
+   "C lower surface coated -> third leaf",
+   "D both surfaces coated -> fourth leaf",
+   "bars A>B>C>D under the leaves"
+  ],
+  "differences": [
+   "upper vs lower coating is shown only by which edge is orange, which is hard to read",
+   "bar heights A highest, B slightly lower, C much lower, D lowest, matching the cue"
+  ],
+  "verdict": "minor",
+  "reason": "Correct ordering of bars, but the leaf drawings do not clearly show which surface is coated.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio30-s5--0be5086a": {
+  "id": "bio30-s5--0be5086a",
+  "labels": [
+   "leafy shoot -> the leaves at top",
+   "sealed in with petroleum jelly -> funnel/stopper around the stem",
+   "water-filled tube -> vertical tube below the shoot",
+   "reservoir with tap -> reservoir and tap on the vertical side tube",
+   "air bubble -> bubble in the capillary",
+   "horizontal capillary tube -> horizontal tube",
+   "scale -> ruler under the tube",
+   "beaker of water -> beaker at the open end"
+  ],
+  "differences": [
+   "bubble arrow points left toward the shoot, matching the notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s10--41f701b7": {
+  "id": "bio31-s10--41f701b7",
+  "labels": [
+   "sticky drop -> bead at the end of a marginal tentacle",
+   "tentacle -> a radiating marginal tentacle at lower right",
+   "leaf -> the oval blade",
+   "trapped insect -> the small oval in the centre"
+  ],
+  "differences": [
+   "the tentacles that bend over the insect are curved red lines starting in the middle of the leaf, not from the edge",
+   "the label 'tentacle' points to an outward-pointing one, not a bent one",
+   "the leaf is a plain oval, not a rosette"
+  ],
+  "verdict": "minor",
+  "reason": "Bending tentacles are unattached and unlabelled, so the curving-over-insect idea is shown loosely.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "bio31-s5--459458f0": {
+  "id": "bio31-s5--459458f0",
+  "labels": [
+   "carrying capacity (K) -> dashed horizontal line",
+   "limiting factors (environmental resistance) -> three red arrows pointing down at the plateau",
+   "population size -> y-axis",
+   "time -> x-axis"
+  ],
+  "differences": [
+   "none; S-curve levels at K"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s6--3845c509": {
+  "id": "bio31-s6--3845c509",
+  "labels": [
+   "prey curve -> solid blue wave",
+   "predator curve -> dashed orange wave",
+   "time lag between peaks -> double arrow between prey peak and following predator peak",
+   "axes labelled time and population size (number of individuals)"
+  ],
+  "differences": [
+   "predator curve lower and peaks after prey each cycle, as required"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s7--1da20b85": {
+  "id": "bio31-s7--1da20b85",
+  "labels": [
+   "Producer, Primary consumer, Secondary consumer, Tertiary consumer -> boxes",
+   "energy arrows -> narrowing beige arrows left to right",
+   "heat -> red arrows up from each level",
+   "nutrients in dead bodies and waste -> green lines from each level to decomposers",
+   "nutrients absorbed again -> green arrow from decomposers up to producer"
+  ],
+  "differences": [
+   "decomposers have no heat arrow, which is a simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s8--8ccf9969": {
+  "id": "bio31-s8--8ccf9969",
+  "labels": [
+   "heron (1) -> top bar of upright pyramid",
+   "frog (10) -> second bar",
+   "grasshopper (100) -> third bar",
+   "grass (1000) -> bottom, widest bar",
+   "sparrowhawk (1) -> top bar narrow-base",
+   "blue tits (50) -> second bar",
+   "caterpillars (5000) -> widest bar, third",
+   "oak tree (1) -> narrow bottom bar",
+   "fleas (2000) -> top bar, widest",
+   "rabbits (50) -> middle bar",
+   "grass (1000) -> bottom bar"
+  ],
+  "differences": [
+   "none found; shapes and order match the context"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s9--02ef2bb3": {
+  "id": "bio31-s9--02ef2bb3",
+  "labels": [
+   "sparrowhawk/blue tits/caterpillars/oak tree -> bars in order, numbers pyramid",
+   "same four -> bars in order, biomass pyramid"
+  ],
+  "differences": [
+   "numbers: narrow oak base, caterpillars widest, as in notes",
+   "biomass: upright, tree widest"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio31-s9--bc281223": {
+  "id": "bio31-s9--bc281223",
+  "labels": [
+   "Zooplankton primary consumer -> upper, wider bar",
+   "Phytoplankton producer -> lower, narrower bar"
+  ],
+  "differences": [
+   "producer bar narrower than consumer bar as required"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio32-s1--78ccc28a": {
+  "id": "bio32-s1--78ccc28a",
+  "labels": [
+   "soil surface -> top edge of soil beside the jar",
+   "cover -> flat stone on top",
+   "jar -> right wall of the sunken jar",
+   "bait -> round bait item on jar floor"
+  ],
+  "differences": [
+   "jar has no separate walls drawn, it is the cut-out in the soil, acceptable",
+   "rim level with soil surface, cover on two supports, animals inside"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio32-s2--8549d454": {
+  "id": "bio32-s2--8549d454",
+  "labels": [
+   "hedge -> green block at left",
+   "quadrat -> third square (6 m)",
+   "tape measure -> line at right end",
+   "0,2,4,6,8,10 m ticks -> beneath hedge edge and each quadrat"
+  ],
+  "differences": [
+   "quadrats at 2 m intervals from the hedge as asked"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio32-s4--f1b77912": {
+  "id": "bio32-s4--f1b77912",
+  "labels": [
+   "dead leaves->earthworm->song thrush",
+   "clover->slug->song thrush",
+   "clover->aphid->ladybird->song thrush",
+   "song thrush->fox",
+   "grass->wood mouse->kestrel and fox",
+   "grass->rabbit->fox"
+  ],
+  "differences": [
+   "all arrows point food to feeder, 11 species, matches the notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio33-s1--67d87329": {
+  "id": "bio33-s1--67d87329",
+  "labels": [
+   "Capsule -> outermost layer",
+   "Cell wall -> second layer",
+   "Cell membrane -> inner layer",
+   "Cytoplasm -> interior fill",
+   "Nucleoid -> blue loop in centre",
+   "Plasmids -> small orange rings",
+   "Ribosomes -> small dots",
+   "Flagellum -> wavy tail at right end",
+   "Pili -> short straight threads at left",
+   "Food-storage granule -> dark ring in cell"
+  ],
+  "differences": [
+   "all required parts present with functions"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio33-s2--0281383b": {
+  "id": "bio33-s2--0281383b",
+  "labels": [
+   "Base labelled -> top (base) of inverted dish holding agar",
+   "Lid held with tape -> tape strips at both sides",
+   "Flamed inoculating loop -> loop in flame",
+   "Bunsen flame -> flame"
+  ],
+  "differences": [
+   "dish inverted with agar in the upper part, correct for incubation"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio33-s2--26e86d91": {
+  "id": "bio33-s2--26e86d91",
+  "labels": [
+   "Chemical A/B/C -> discs with different sized zones",
+   "Water (control) -> disc with no zone",
+   "clear zone of inhibition -> zone around B",
+   "lawn of bacteria -> green plate"
+  ],
+  "differences": [
+   "four discs, zones differ, control has none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio33-s3--8c750fc9": {
+  "id": "bio33-s3--8c750fc9",
+  "labels": [
+   "Vessel, Nutrient/Inoculum/Acid-alkali inlets -> left side",
+   "Gas outlet -> top",
+   "Temperature/pH/Oxygen probes -> dots inside vessel",
+   "Water jacket -> blue strips",
+   "Cold water in -> low left, Warm water out -> high right",
+   "Stirrer, Motor, Impeller blades",
+   "Sterile air inlet -> sparger at base",
+   "Harvest outlet -> base"
+  ],
+  "differences": [
+   "temperature and pH probe dots sit in the headspace above the liquid, where they would not be immersed",
+   "probes are bare dots, no probe shape"
+  ],
+  "verdict": "minor",
+  "reason": "temperature and pH probes are drawn in the air space above the culture rather than dipping into it.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) probes above the liquid; FIXED",
+  "set": "rest"
+ },
+ "bio34-s1--1e6cbd97": {
+  "id": "bio34-s1--1e6cbd97",
+  "labels": [
+   "Carbon dioxide in the air -> top box",
+   "photosynthesis -> green arrow between plants and air, arrowhead at the air",
+   "respiration -> orange arrows from plants, animals, decomposers up to air",
+   "feeding -> plants to animals",
+   "death and excretion -> plants/animals to dead organisms",
+   "decomposition -> dead organisms to decomposers",
+   "fossilisation -> dead organisms to fossil fuels",
+   "combustion -> fossil fuels up to air",
+   "dissolving -> air <-> oceans"
+  ],
+  "differences": [
+   "Photosynthesis arrow points up (plants to air); it should point from air into plants",
+   "Wood combustion not shown (only fossil fuels)"
+  ],
+  "verdict": "wrong",
+  "reason": "The photosynthesis arrow points from the plants to the air, the wrong way; it should run air to plants.",
+  "final": "wrong",
+  "adjudication": "photosynthesis arrow pointed plants→air; FIXED",
+  "set": "rest"
+ },
+ "bio34-s3--8be0bda9": {
+  "id": "bio34-s3--8be0bda9",
+  "labels": [
+   "nutrients in -> start box",
+   "algal bloom",
+   "plants below die",
+   "algae die",
+   "decomposers increase",
+   "oxygen falls",
+   "fish die -> end box"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio34-s4--94787879": {
+  "id": "bio34-s4--94787879",
+  "labels": [
+   "Sun -> circle",
+   "sunlight -> blue arrow from Sun to surface",
+   "infrared (heat) -> long red arrow from surface to space",
+   "greenhouse gases (CO2, CH4) -> box",
+   "re-emitted to surface -> downward red arrow from gas layer",
+   "Earth's surface -> bottom box"
+  ],
+  "differences": [
+   "Short upward arrow into the gas layer (absorbed IR) is unlabelled but clear"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio35-s2--671761d7": {
+  "id": "bio35-s2--671761d7",
+  "labels": [
+   "Wells -> slot at top of ladder lane",
+   "Band -> a band in suspect 3",
+   "- negative electrode -> top line",
+   "+ positive electrode -> bottom line",
+   "Shorter fragments travel further -> arrow pointing down",
+   "Bands match -> crime scene and suspect 1 green bands"
+  ],
+  "differences": [
+   "Lane labels Crime scene and Suspect 1 sit close together but are unambiguous"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio35-s3--51c292a0": {
+  "id": "bio35-s3--51c292a0",
+  "labels": [
+   "1. Denaturation 95 C -> strands separating",
+   "2. Annealing 55 C -> primer on template",
+   "3. Extension 72 C -> Taq on new strand",
+   "primer -> short orange strand",
+   "template strand -> blue strand",
+   "new strand -> green/orange extension",
+   "Taq polymerase -> circle at end of new strand",
+   "nucleotides -> dots near Taq"
+  ],
+  "differences": [
+   "Only one primer shown in annealing, acceptable simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio35-s4--329f41b1": {
+  "id": "bio35-s4--329f41b1",
+  "labels": [
+   "wells -> well at top of lane A",
+   "longest fragment -> top band in lane A",
+   "shortest fragment -> bottom band in lane A",
+   "lanes -> gel body",
+   "bands -> band in lane C",
+   "- negative electrode -> top",
+   "+ positive electrode -> bottom",
+   "sequence arrow upward A T G C C G T A bottom to top"
+  ],
+  "differences": [
+   "Read-off from bottom up: A,T,G,C,C,G,T,A matches lanes and the complement of template 3' TACGGCAT 5'"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio5-s2--18b856d2": {
+  "id": "bio5-s2--18b856d2",
+  "labels": [
+   "Cell -> Tissue -> Organ -> Organ system -> Organism",
+   "muscle cell -> muscle tissue -> stomach -> digestive system -> human",
+   "xylem vessel -> vascular tissue -> leaf -> shoot system -> plant"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio6-s3--7c646f8b": {
+  "id": "bio6-s3--7c646f8b",
+  "labels": [
+   "Genus Panthera -> node joining lion and tiger",
+   "Family Felidae -> node joining Panthera and domestic cat",
+   "Order Carnivora -> root node joining cats and dog",
+   "Lion, Tiger, Domestic cat, Dog -> tips"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio7-s3--e95a220a": {
+  "id": "bio7-s3--e95a220a",
+  "labels": [
+   "cell membrane -> outer ellipse",
+   "nucleus -> circle",
+   "ribosomes -> dot on rough ER",
+   "rough ER -> stacked flattened ellipses with dots",
+   "mRNA -> blue arrow from nucleus to rough ER",
+   "transport vesicle -> small circle between ER and Golgi",
+   "smooth ER -> wavy blue tubes",
+   "Golgi apparatus -> orange stacked curved sacs",
+   "secretory vesicle -> circle on arrow to membrane",
+   "released outside (exocytosis) -> dots outside membrane"
+  ],
+  "differences": [
+   "No nuclear pore/envelope shown on mRNA exit",
+   "Rough ER not shown joined to nuclear envelope"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio7-s4--b3ac29dc": {
+  "id": "bio7-s4--b3ac29dc",
+  "labels": [
+   "cell wall -> outer thick border of onion cell",
+   "cell membrane -> inner outline of cytoplasm layer",
+   "cytoplasm -> tan layer",
+   "nucleus -> oval at cell edge",
+   "vacuole -> large white centre",
+   "cheek cell membrane -> outline",
+   "cheek cytoplasm -> pale blue body",
+   "cheek nucleus -> blue dot",
+   "total magnification x400 under each"
+  ],
+  "differences": [
+   "A white gap shows between the wall and the membrane/cytoplasm, so the membrane does not look pressed against the wall as the cue asks",
+   "Onion nucleus drawn overlapping the vacuole edge"
+  ],
+  "verdict": "minor",
+  "reason": "Gap between cell wall and membrane makes the cell look plasmolysed instead of membrane pressed against the wall.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) onion cells looked plasmolysed; FIXED",
+  "set": "rest"
+ },
+ "bio8-s2--97fc4d4f": {
+  "id": "bio8-s2--97fc4d4f",
+  "labels": [
+   "central carbon -> the C bonded to H, R, NH2 and COOH",
+   "amino group -> H2N",
+   "carboxyl group -> C(=O)OH",
+   "R group -> R below carbon",
+   "peptide bond -> red C-N link between the two residues",
+   "OH and H circled -> removed as H2O"
+  ],
+  "differences": [
+   "none of substance; OH from first COOH and H from second NH2 removed correctly"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio8-s2--dd7c7980": {
+  "id": "bio8-s2--dd7c7980",
+  "labels": [
+   "glucose x4 -> hexagons",
+   "condensation arrow -> H2O removed",
+   "hydrolysis arrow -> H2O added",
+   "maltose = glucose + glucose"
+  ],
+  "differences": [
+   "hexagons have no ring O or OH groups, a normal schematic simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio9-s1--2e39ae47": {
+  "id": "bio9-s1--2e39ae47",
+  "labels": [
+   "ATP -> top box",
+   "ADP + Pi -> bottom box",
+   "energy released for cell work -> orange arrow ATP down to ADP+Pi",
+   "energy in from respiration (and light) -> green arrow ADP+Pi up to ATP"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio9-s1--d4325b27": {
+  "id": "bio9-s1--d4325b27",
+  "labels": [
+   "adenine -> box",
+   "ribose -> pentagon",
+   "phosphate -> bracket under three P circles",
+   "bond broken to release energy -> wavy bond between 2nd and 3rd P",
+   "Pi -> free third phosphate in ADP + Pi sketch"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "bio9-s2--b62d1a40": {
+  "id": "bio9-s2--b62d1a40",
+  "labels": [
+   "NAD+ -> NADH arrow: electrons and hydrogen from glucose (glycolysis, Krebs)",
+   "NADH -> NAD+ arrow: electron transport chain, ATP made, electrons to oxygen",
+   "NADP+ -> NADPH: electrons from chlorophyll, H+ from water, light-dependent",
+   "NADPH -> NADP+: light-independent, CO2 built into glucose"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "ch10-s4--7c6424df": {
+  "id": "ch10-s4--7c6424df",
+  "labels": [
+   "title",
+   "Sales (EUR) axis 0-60,000",
+   "Months axis July-December",
+   "July bar EUR 50,000",
+   "December bar EUR 10,000"
+  ],
+  "differences": [
+   "intermediate bars unlabelled but read plausibly (about 42k, 34k, 26k, 18k), a steady decline"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "ch13-s1--97c1c364": {
+  "id": "ch13-s1--97c1c364",
+  "labels": [
+   "Shareholders -> top box",
+   "Board of directors -> second",
+   "Managing director -> third",
+   "Departments -> label by horizontal line",
+   "Finance, Production, Marketing, Human resources -> four boxes linked below MD"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem11-s1--9bdedbcb": {
+  "id": "chem11-s1--9bdedbcb",
+  "labels": [
+   "test tube -> tilted tube",
+   "liquid -> dashed stream line",
+   "hand -> hand shape",
+   "metal object -> bar",
+   "corrosive symbol -> diamond"
+  ],
+  "differences": [
+   "real symbol shows liquid dropping from tubes onto a hand and a metal bar; here it is a single tube with two dashed arrows, hand is crudely drawn, no black on white styling"
+  ],
+  "verdict": "minor",
+  "reason": "hand is a crude shape and the tilted tube and dashed streams only loosely resemble the standard pictogram",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem12-s2--3cd509ed": {
+  "id": "chem12-s2--3cd509ed",
+  "labels": [
+   "burette -> tube",
+   "sodium hydroxide -> blue liquid in burette",
+   "conical flask -> flask",
+   "phenolphthalein -> dots in flask",
+   "diluted vinegar -> liquid in flask",
+   "white tile -> base slab",
+   "25.0 cm3 pipette -> bulb pipette",
+   "mark -> line on flask neck",
+   "250 cm3 volumetric flask -> round flask"
+  ],
+  "differences": [
+   "pipette hovers above flask rather than inside the neck, acceptable schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem12-s2--6977f71d": {
+  "id": "chem12-s2--6977f71d",
+  "labels": [
+   "strong acid-strong base -> blue, start pH 1, steep 3-11, equivalence dot at 7",
+   "weak acid-strong base -> orange, start 3, equivalence dot 8.7",
+   "strong acid-weak base -> green, start 1, equivalence dot 5, levels about 9.6",
+   "weak acid-weak base -> red, gradual, equivalence dot 7",
+   "phenolphthalein range -> shaded about 8.3-10",
+   "methyl orange range -> shaded about 3.1-4.4",
+   "steep section -> vertical rise at 25 cm3"
+  ],
+  "differences": [
+   "strong-strong and weak-weak equivalence dots overlap at pH 7 so only three dots visible, acceptable"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem15-s1--2a52bd9a": {
+  "id": "chem15-s1--2a52bd9a",
+  "labels": [
+   "Graduated cylinder -> cylinder wall",
+   "Dilute sulfuric acid, about 20 cm³ -> liquid",
+   "Scale in cm³ -> tick scale on right"
+  ],
+  "differences": [
+   "liquid meniscus sits at the 20 mark, consistent with label"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem17-s1--f3e3f1fe": {
+  "id": "chem17-s1--f3e3f1fe",
+  "labels": [
+   "delivery tube -> tube from stopper to syringe",
+   "flask -> conical flask wall",
+   "reactants -> liquid in flask",
+   "gas collector (gas syringe) -> syringe barrel"
+  ],
+  "differences": [
+   "inverted-cylinder alternative not drawn, but cue allows either"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem17-s2--6f3a7127": {
+  "id": "chem17-s2--6f3a7127",
+  "labels": [
+   "line through the points -> blue straight line",
+   "plotted points -> point at 0.12 M",
+   "axes: concentration (M) 0.04-0.20, rate = 1/time (s⁻¹)"
+  ],
+  "differences": [
+   "points at 0.0098, 0.0200, 0.0294, 0.0400, 0.0500 match the sample data; line passes through origin"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem17-s2--c0efd960": {
+  "id": "chem17-s2--c0efd960",
+  "labels": [
+   "eye -> eye above flask",
+   "conical flask -> flask wall",
+   "cross -> cross on paper under flask",
+   "white paper -> paper sheet",
+   "thermometer -> thermometer in bath",
+   "water bath -> beaker of water"
+  ],
+  "differences": [
+   "none of substance"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem17-s3--b8975a44": {
+  "id": "chem17-s3--b8975a44",
+  "labels": [
+   "Ea (uncatalysed) -> arrow from reactant level to high peak",
+   "Ea (catalysed) -> arrow from reactant level to lower dashed peak",
+   "ΔH -> arrow reactants to products (down exo, up endo)",
+   "reactants/products -> correct levels"
+  ],
+  "differences": [
+   "none found; arrows start at reactant level, catalysed curve same start and end levels"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem18-s2--951d8728": {
+  "id": "chem18-s2--951d8728",
+  "labels": [
+   "darker brown -> tube in hot water",
+   "paler brown -> tube in ice-water",
+   "hot water -> beaker with red water",
+   "ice-water -> beaker with ice"
+  ],
+  "differences": [
+   "none; colours match notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem18-s2--dea0f05f": {
+  "id": "chem18-s2--dea0f05f",
+  "labels": [
+   "blue -> tube in hot water",
+   "pink -> tube in ice-water",
+   "violet -> tube at room temperature",
+   "thermometer -> thermometer in hot beaker",
+   "hot water, ice-water, room temperature (control) -> beakers"
+  ],
+  "differences": [
+   "thermometer readings high, low, middle as expected; tube liquid level slightly above bath level"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem19-s1--a9bd4e0e": {
+  "id": "chem19-s1--a9bd4e0e",
+  "labels": [
+   "plotted points -> point at 50 °C (6.63)",
+   "smooth curve -> blue curve",
+   "axes: temperature (°C) 0-100, pH of neutral pure water 6.0-7.5"
+  ],
+  "differences": [
+   "points 7.48, 7.00, 6.63, 6.15 at 0, 25, 50, 100 °C sit at correct heights; curve falls"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem2-s1--0bcddc3e": {
+  "id": "chem2-s1--0bcddc3e",
+  "labels": [
+   "electron shell(s) -> outer circle",
+   "electrons -> electron on outer shell",
+   "nucleus -> central circle"
+  ],
+  "differences": [
+   "three shells with 2, 8, 1 electrons, consistent with notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem20-s1--25451094": {
+  "id": "chem20-s1--25451094",
+  "labels": [
+   "Sun -> circle",
+   "incoming short-wavelength radiation -> blue ray to surface",
+   "reflected -> dashed ray bouncing back up",
+   "layer of greenhouse gases -> box",
+   "re-emitted back down -> downward red arrow from layer",
+   "IR emitted from surface -> upward red arrows",
+   "IR escapes to space -> long upward red arrow",
+   "Earth's surface -> bottom box"
+  ],
+  "differences": [
+   "re-emitted label has no leader line but sits beside its arrow",
+   "reflection shown at top of atmosphere, fine for a schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem20-s2--48eee4bc": {
+  "id": "chem20-s2--48eee4bc",
+  "labels": [
+   "Initial bottle -> left bottle",
+   "Incubation bottle -> right bottle, stoppered, full to the stopper",
+   "caption -> measure dissolved oxygen at start",
+   "caption -> filled completely and sealed, dark, 20 °C, five days"
+  ],
+  "differences": [
+   "Initial bottle is open and part filled, which is fine for an immediate measurement"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem20-s3--7bac3e72": {
+  "id": "chem20-s3--7bac3e72",
+  "labels": [
+   "Intake with screen -> box 1",
+   "aluminium sulfate added -> arrow into flocculation tank",
+   "sludge removed -> arrow out of sedimentation tank",
+   "Sand filter beds, Chlorine and/or UV unit, Fluoride and pH adjustment, Storage reservoir, Distribution pipes -> boxes in order"
+  ],
+  "differences": [
+   "Order and arrows match the notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem20-s4--8e0eb96e": {
+  "id": "chem20-s4--8e0eb96e",
+  "labels": [
+   "Negative electrode (graphite, LiC6) -> left electrode marked minus",
+   "Positive electrode (metal oxide, LiCoO2) -> right electrode marked plus",
+   "separator -> dashed line between electrodes",
+   "electrolyte -> liquid in the cell",
+   "device -> lamp symbol",
+   "external circuit -> top wire",
+   "e- (discharge) -> left to right; Li+ (discharge) -> toward positive; charge arrows reversed"
+  ],
+  "differences": [
+   "None found; discharge electrons go negative to positive through the circuit and Li+ goes to the positive electrode"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem21-s1--da0331ed": {
+  "id": "chem21-s1--da0331ed",
+  "labels": [
+   "reactants -> left level line",
+   "products -> lower right level line",
+   "activated complex (peak) -> top of hump",
+   "Ea -> arrow from reactant level up to peak",
+   "ΔH -> arrow from reactant level down to product level",
+   "axes Energy (kJ) and Reaction progress (path)"
+  ],
+  "differences": [
+   "ΔH arrow is double headed, but the dashed line and lower products level make the downward sign clear"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem22-s1--b85f0cb4": {
+  "id": "chem22-s1--b85f0cb4",
+  "labels": [
+   "hydrogen 2 volumes -> left tube",
+   "cathode (-) platinum electrode -> left electrode",
+   "oxygen 1 volume -> right tube",
+   "anode (+) platinum electrode -> right electrode",
+   "acidified water -> central reservoir",
+   "d.c. supply -> cell symbol, short plate on cathode side"
+  ],
+  "differences": [
+   "Hydrogen column is twice the height of oxygen gas column, liquid level lower in the hydrogen tube, correct",
+   "Cell symbol polarity matches: short (negative) plate on the cathode side"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem22-s2--45ec410a": {
+  "id": "chem22-s2--45ec410a",
+  "labels": [
+   "H2 in -> arrow to the left side of cell, anode side",
+   "O2 in -> arrow to right side, cathode side",
+   "anode -> left electrode, 2H2 -> 4H+ + 4e-",
+   "cathode -> right electrode, O2 + 4H+ + 4e- -> 2H2O",
+   "electrolyte -> middle",
+   "load with e- arrows left to right",
+   "water (H2O) out -> arrow down from the cathode side"
+  ],
+  "differences": [
+   "Gas arrows point at the cell wall rather than the electrode, a schematic simplification",
+   "Half-equations are the acidic (PEM) forms, correct and consistent with each other"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem23-s1--839e8fc6": {
+  "id": "chem23-s1--839e8fc6",
+  "labels": [
+   "but-1-ene -> CH2=CH-CH2-CH3",
+   "but-2-ene -> CH3-CH=CH-CH3",
+   "2-methylprop-1-ene -> CH2=C(CH3)-CH3",
+   "C=C double bond -> red double bond in but-1-ene"
+  ],
+  "differences": [
+   "All three structures are correct for the names given",
+   "Only the first double bond carries the label, the others are red too"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem23-s2--55eb5f99": {
+  "id": "chem23-s2--55eb5f99",
+  "labels": [
+   "ethanol on glass wool -> box at the closed end",
+   "aluminium oxide -> heap mid tube",
+   "heat -> Bunsen flame under the aluminium oxide",
+   "ethene collecting -> bubbles in the inverted test tube",
+   "clamp stand -> holds tube near the stopper"
+  ],
+  "differences": [
+   "Inverted tube shows water only up to the trough level with white gas space above containing bubbles, so it does not read as a tube that started full of water with gas pushing water down",
+   "Delivery tube enters the shelf from the side rather than visibly through a hole, a simplification"
+  ],
+  "verdict": "minor",
+  "reason": "Collection tube is not clearly drawn full of water with the gas displacing it downward.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem23-s4--0e68fdf9": {
+  "id": "chem23-s4--0e68fdf9",
+  "labels": [
+   "Ethene: sigma framework (in the plane) -> C-H and C-C lines",
+   "pi cloud above the plane and below the plane -> two blue lobes",
+   "Ethyne: sigma framework in a straight line -> H-C-C-H",
+   "pi bond 1 above and below -> blue lobes",
+   "pi bond 2 in front and behind -> orange lobes"
+  ],
+  "differences": [
+   "Ethene pi clouds are drawn as one lobe over the C-C bond, not one p lobe per carbon, a normal simplification",
+   "Orange lobes for the second ethyne pi bond are drawn only slightly offset, so the front/behind idea is only weakly shown"
+  ],
+  "verdict": "minor",
+  "reason": "Ethyne second pi bond (front and behind) is hard to read as at right angles to the first.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem23-s4--55181ecf": {
+  "id": "chem23-s4--55181ecf",
+  "labels": [
+   "Methane CH4 tetrahedral -> 109.5 degrees between two H",
+   "Ethene C2H4 planar -> 120 degrees at each carbon, double bond",
+   "Ethyne C2H2 linear -> 180 degrees, triple bond"
+  ],
+  "differences": [
+   "Methane uses a dashed bond for the rear H but no wedge for a front H, which is acceptable"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem23-s4--f138d4b3": {
+  "id": "chem23-s4--f138d4b3",
+  "labels": [
+   "120° (left) -> arc at left C between the two H bonds",
+   "120° (right) -> arc at right C between the two H bonds",
+   "H x4 -> one on each end of the bonds on each C"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem23-s5--9e10b792": {
+  "id": "chem23-s5--9e10b792",
+  "labels": [
+   "pentagon -> a shaded five-sided face on the ball",
+   "hexagon -> an unshaded six-sided face on the ball",
+   "C60 ball -> sphere",
+   "nanotube -> hexagonal-lattice cylinder"
+  ],
+  "differences": [
+   "ball is a flat-ish football pattern, as in textbooks"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem24-s1--c877b7b6": {
+  "id": "chem24-s1--c877b7b6",
+  "labels": [
+   "Molecular formula -> C2H6O",
+   "Condensed formula -> CH3CH2OH",
+   "Expanded structure -> H-C(H2)-C(H2)-O-H all bonds shown",
+   "Ball-and-stick -> C with 3H, C with 2H, O with H"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s1--137dc0fb": {
+  "id": "chem25-s1--137dc0fb",
+  "labels": [
+   "open end bond (left) -> bond extending left from first C",
+   "open end bond (right) -> bond extending right from last C",
+   "repeating unit x2 -> brackets each spanning two CH2 groups"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s1--33cbc718": {
+  "id": "chem25-s1--33cbc718",
+  "labels": [
+   "polarised Hδ+–Clδ- -> H-Cl molecule",
+   "curly arrow from pi electrons to H+ -> arrow from C=C to H",
+   "electron-rich C=C double bond -> the double bond",
+   "carbocation -> CH3CH2+ ",
+   "H–Cl splits into H+ and Cl- -> Cl-",
+   "step 2 arrow -> Cl- to C+, giving CH3CH2Cl"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s2--1e2de62d": {
+  "id": "chem25-s2--1e2de62d",
+  "labels": [
+   "open top -> top of condenser inner tube",
+   "Liebig condenser -> water jacket",
+   "water in -> lower side arm",
+   "water out -> upper side arm",
+   "round-bottomed flask -> flask",
+   "mixture and anti-bumping granules -> liquid in flask",
+   "water bath -> outer vessel"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s2--d2819dc4": {
+  "id": "chem25-s2--d2819dc4",
+  "labels": [
+   "delivery tube -> tube from stopper to limewater",
+   "ethanoic acid -> liquid in tube",
+   "sodium carbonate -> solid at tube bottom",
+   "limewater -> liquid in beaker"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s2--f8287834": {
+  "id": "chem25-s2--f8287834",
+  "labels": [
+   "lighted taper -> the taper stick",
+   "dilute ethanoic acid -> liquid in tube",
+   "magnesium ribbon -> ribbon in liquid"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s3--19059a4a": {
+  "id": "chem25-s3--19059a4a",
+  "labels": [
+   "crystals -> mound on filter paper",
+   "filter paper -> blue line on funnel plate",
+   "Büchner funnel -> funnel",
+   "Büchner flask -> conical flask",
+   "side arm -> tube from flask neck to pump",
+   "vacuum pump -> box"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem25-s6--77b33df4": {
+  "id": "chem25-s6--77b33df4",
+  "labels": [
+   "hydrophobic tail -> zig-zag chain",
+   "hydrophilic head -> circled –COO-",
+   "Na+ -> separate ion"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem3-s1--42f3d275": {
+  "id": "chem3-s1--42f3d275",
+  "labels": [
+   "n = 1..6 -> the six levels, closer going up",
+   "four visible lines (to n = 2) -> the four green arrows from n=3,4,5,6 down to n=2",
+   "to n = 3: infrared -> red arrow n=4 to n=3",
+   "to n = 1: ultraviolet -> blue arrow n=2 to n=1"
+  ],
+  "differences": [
+   "Lyman arrow starts at n=2 only (one example)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem3-s1--4daa5b47": {
+  "id": "chem3-s1--4daa5b47",
+  "labels": [
+   "air hole -> hole in the collar at base of barrel",
+   "non-luminous flame -> the pale blue flame",
+   "wire loop -> loop at end of wire at flame edge"
+  ],
+  "differences": [
+   "no gas inlet or collar detail, simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem3-s1--8da167d5": {
+  "id": "chem3-s1--8da167d5",
+  "labels": [
+   "nucleus: 11 protons 12 neutrons -> central circle",
+   "shell 1: 2 electrons -> innermost ring (2 dots)",
+   "shell 2: 8 electrons -> second ring (8 dots)",
+   "shell 3: 1 electron -> outer ring (1 dot)"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem3-s1--c63a38ba": {
+  "id": "chem3-s1--c63a38ba",
+  "labels": [
+   "splint -> the wooden strip",
+   "salt -> the tan patch at the splint tip in the flame edge"
+  ],
+  "differences": [
+   "no air hole on burner, simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem6-s1--29239f7f": {
+  "id": "chem6-s1--29239f7f",
+  "labels": [
+   "hydrogen bond -> dashed blue lines from H to O lone pair of next molecule",
+   "lone pair -> dots on O of middle molecule",
+   "δ+ on H, δ− on O"
+  ],
+  "differences": [
+   "only one lone pair drawn per O"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem7-s1--624eef79": {
+  "id": "chem7-s1--624eef79",
+  "labels": [
+   "peaks -> He, Ne, Ar",
+   "troughs -> Li, Na, K",
+   "dips -> B, O, Al, S"
+  ],
+  "differences": [
+   "plotted values match known data (H 1312, He 2372, Li 520, Be 899, B 801, N 1402, O 1314, Ne 2081, Na 496, Mg 738, Al 578, P 1012, S 1000, Ar 1521, K 419, Ca 590)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem8-s1--9a921698": {
+  "id": "chem8-s1--9a921698",
+  "labels": [
+   "conical flask -> flask on pan",
+   "pan -> plate under flask",
+   "display -> reading window 12.34 g",
+   "barometer -> tube in dish",
+   "scale -> bracket beside tube"
+  ],
+  "differences": [
+   "barometer liquid drawn green, simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem8-s2--38586470": {
+  "id": "chem8-s2--38586470",
+  "labels": [
+   "pipette filler -> bulb at top",
+   "graduation mark -> line on narrow upper stem, liquid reaches it",
+   "pipette -> bulb and stem"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem8-s2--4ff88d9e": {
+  "id": "chem8-s2--4ff88d9e",
+  "labels": [
+   "glass rod -> tilted rod in liquid",
+   "beaker -> wall",
+   "solid -> particles at bottom"
+  ],
+  "differences": [
+   "no spout, simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem8-s2--6a2fe6f1": {
+  "id": "chem8-s2--6a2fe6f1",
+  "labels": [
+   "funnel -> inverted cone with liquid",
+   "neck -> flask neck holding funnel stem",
+   "volumetric flask -> round body"
+  ],
+  "differences": [
+   "no graduation mark on neck",
+   "slight blue fill spills outside flask outline at the base"
+  ],
+  "verdict": "minor",
+  "reason": "funnel is correctly in the neck, but the flask lacks its graduation mark and the liquid fill pokes slightly past the outline.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem8-s2--d3f3b170": {
+  "id": "chem8-s2--d3f3b170",
+  "labels": [
+   "graduation mark -> the line across the neck at the liquid level",
+   "meniscus -> the curved liquid surface at the neck",
+   "eye level -> eye with dashed line to the mark",
+   "volumetric flask -> the round body"
+  ],
+  "differences": [
+   "Graduation mark and meniscus leaders both end at almost the same point and the meniscus curve is barely visible",
+   "No stopper shown (non-essential)"
+  ],
+  "verdict": "minor",
+  "reason": "Correct in substance, but the two leaders converge on one spot and the meniscus curve is too faint to read.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem9-s2--0008d37d": {
+  "id": "chem9-s2--0008d37d",
+  "labels": [
+   "Spots -> the black spots on the start line",
+   "Pencil start line -> the line across the start paper",
+   "Solvent front -> dashed line near the top of the finish paper",
+   "Separated spots -> the blue spots on the finish paper"
+  ],
+  "differences": [
+   "Three start spots become four finish spots in two colours, with no link between them",
+   "Solvent container not shown"
+  ],
+  "verdict": "minor",
+  "reason": "Correct in substance, but the spots at the start and finish do not correspond and only some separated spots are indicated.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "chem9-s2--71738473": {
+  "id": "chem9-s2--71738473",
+  "labels": [
+   "thermometer -> the thermometer in the flask neck",
+   "side arm -> the tube leaving the flask neck",
+   "water out -> the top jacket connector",
+   "water in -> the lower jacket connector near the receiver",
+   "Liebig condenser -> the jacketed tube",
+   "receiving flask -> the conical flask",
+   "granules -> dots in the liquid",
+   "heating mantle -> the cup under the flask",
+   "round-bottomed flask -> the flask"
+  ],
+  "differences": [
+   "None significant: bulb at side arm, water in low and out high, sloping condenser"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem9-s2--d5b9dc87": {
+  "id": "chem9-s2--d5b9dc87",
+  "labels": [
+   "melting -> up arrow solid to liquid",
+   "freezing -> down arrow liquid to solid",
+   "evaporation and boiling -> down arrow liquid to gas",
+   "condensation -> up arrow gas to liquid",
+   "sublimation -> arrow solid to gas",
+   "deposition -> arrow gas to solid"
+  ],
+  "differences": [
+   "None"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "chem9-s3--d9856570": {
+  "id": "chem9-s3--d9856570",
+  "labels": [
+   "V (cm3) -> vertical axes",
+   "1/P (kPa-1) -> Boyle horizontal axis",
+   "T (K) -> Charles horizontal axis"
+  ],
+  "differences": [
+   "Both lines straight through the origin"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ10-s2--a314a06a": {
+  "id": "econ10-s2--a314a06a",
+  "labels": [
+   "S -> supply line",
+   "MSB (D + 6 subsidy) -> upper green line",
+   "D (= MPB) -> lower blue line",
+   "28 -> MSB/S intersection at Q*",
+   "25 -> D/S intersection at Qm",
+   "22 -> D at Q*",
+   "lower price paid -> point on D at Q*"
+  ],
+  "differences": [
+   "Numbers match the context (25, 28, 22)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ11-s5--80fc62a3": {
+  "id": "econ11-s5--80fc62a3",
+  "labels": [
+   "Peak (boom) -> top of second hump",
+   "Trough -> bottom of dip",
+   "Recession -> falling section",
+   "Recovery -> rising section",
+   "Trend -> straight line",
+   "One cycle -> peak to peak arrow"
+  ],
+  "differences": [
+   "None"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ16-s1--fb0ef69f": {
+  "id": "econ16-s1--fb0ef69f",
+  "labels": [
+   "Line of perfect equality -> 45 degree line",
+   "Less bowed -> blue curve",
+   "More bowed -> red curve"
+  ],
+  "differences": [
+   "None; axes labelled as cued"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ4-s1--36eed9bb": {
+  "id": "econ4-s1--36eed9bb",
+  "labels": [
+   "D -> downward line",
+   "S -> upward line",
+   "E -> crossing",
+   "P1/P0/P2 -> axis levels",
+   "Qd, Qs -> x positions at P1",
+   "Surplus -> gap at P1",
+   "Shortage -> gap at P2"
+  ],
+  "differences": [
+   "Qd and Qs on the axis fit P1 only; at P2 the positions are reversed (Qs left, Qd right) and are not labelled, so the shortage gap may confuse"
+  ],
+  "verdict": "minor",
+  "reason": "Correct, but Qd/Qs labels serve only the surplus and the shortage gap is unlabelled by quantity.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "econ6-s2--ef141824": {
+  "id": "econ6-s2--ef141824",
+  "labels": [
+   "AC -> upper orange U",
+   "AVC -> lower blue U",
+   "MC -> red curve cutting AVC and AC",
+   "AFC -> falling green line",
+   "Minimum of AC -> dot where MC cuts AC"
+  ],
+  "differences": [
+   "AFC is nearly straight and very shallow, not a rectangular hyperbola",
+   "MC cuts AVC and AC from below after their minima, correct"
+  ],
+  "verdict": "minor",
+  "reason": "AFC is drawn almost linear rather than steeply falling and curving toward the axis.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) AFC drawn nearly straight; FIXED",
+  "set": "rest"
+ },
+ "econ6-s3--ebcc6260": {
+  "id": "econ6-s3--ebcc6260",
+  "labels": [
+   "MC -> rising red curve end",
+   "AC -> orange U-curve end",
+   "MR = AR -> horizontal blue line",
+   "P -> y-axis at MR level",
+   "E -> dot where MC cuts MR",
+   "Q* -> dashed drop from E to axis",
+   "Profit -> green rectangle between P and AC at Q*",
+   "Output (Q) / Costs and revenue (€) -> axes"
+  ],
+  "differences": [
+   "MC cuts AC just right of AC minimum, as it should"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ8-s2--7943fe7e": {
+  "id": "econ8-s2--7943fe7e",
+  "labels": [
+   "D1/D2 -> blue solid/dashed demand",
+   "S1/S2 -> green solid/dashed supply",
+   "P1,P2,Q1,Q2,Q3 -> dashed guides to intersections",
+   "d1,d2 -> horizontal firm demand lines at P1,P2",
+   "MC -> rising green line through AC minimum",
+   "AC -> red U-curve",
+   "Short run -> point where d2 meets MC",
+   "Long run -> point where d1 touches AC minimum"
+  ],
+  "differences": [
+   "Q3 on D2/S2 intersection at P1 is consistent with long-run entry"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ8-s3--ec179e5c": {
+  "id": "econ8-s3--ec179e5c",
+  "labels": [
+   "P1 -> price on D=AR above Q1",
+   "C1 -> AC at Q1",
+   "E -> MC meets MR",
+   "Q1 -> dashed drop from E",
+   "SNP -> rectangle between P1 and C1 up to Q1",
+   "D = AR, MR, MC, AC -> respective lines"
+  ],
+  "differences": [
+   "MR is about twice as steep as AR, good",
+   "MC cuts MR from below at E and passes near AC minimum"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ9-s1--380a5f41": {
+  "id": "econ9-s1--380a5f41",
+  "labels": [
+   "S -> vertical supply line",
+   "D -> downward demand",
+   "E -> intersection dot",
+   "PE -> y-axis at E",
+   "QE -> x-axis below E",
+   "Price (rent), Quantity of land -> axes"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ9-s2--25379735": {
+  "id": "econ9-s2--25379735",
+  "labels": [
+   "W -> y-axis at dot",
+   "Q_L -> x-axis below dot",
+   "wage = MRP -> intersection dot on curve",
+   "MRP_L = D_L -> downward curve",
+   "axes labelled as cue"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ9-s3--43166d70": {
+  "id": "econ9-s3--43166d70",
+  "labels": [
+   "W* -> y-axis at the rightmost point of the curve",
+   "Maximum hours -> x-axis below that point",
+   "axes -> wage rate and hours per week"
+  ],
+  "differences": [
+   "Hours axis title sits far below and right of the axis, separate from the 'Maximum hours' tick label"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "econ9-s3--ee38c207": {
+  "id": "econ9-s3--ee38c207",
+  "labels": [
+   "S_L -> blue upward curve",
+   "S2 -> orange parallel curve to the right",
+   "W1,L1 -> dot on S_L",
+   "W2,L2 -> higher dot on S_L",
+   "axes as cue"
+  ],
+  "differences": [
+   "S_L vs S2 naming inconsistent (S1 in notes), trivial"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--0ac04909": {
+  "id": "geo-glaciation-s1--0ac04909",
+  "labels": [
+   "V-shaped valley -> left V cross-section",
+   "U-shaped valley (glacial trough) -> right flat-floored curved-wall valley",
+   "truncated spur (x2) -> dots in the removed wedge between old dashed V and U wall",
+   "dashed line -> old V-shape"
+  ],
+  "differences": [
+   "Dashed V apex sits at the same level as the U floor, so the glacier's deepening of the floor is not shown",
+   "Truncated spur shown as an empty removed wedge, which is a bit abstract"
+  ],
+  "verdict": "minor",
+  "reason": "U floor is no deeper than the old V, though notes say the glacier deepens the floor.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) U floor not deeper than old V; FIXED",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--15da538e": {
+  "id": "geo-glaciation-s1--15da538e",
+  "labels": [
+   "esker ridge (plan) -> winding green line",
+   "esker ridge (cross-section) -> mound",
+   "sorted sand and gravel -> layered arcs inside the mound",
+   "ground -> baseline"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--2faa3f87": {
+  "id": "geo-glaciation-s1--2faa3f87",
+  "labels": [
+   "Ice flow -> arrow pointing right (plan and profile)",
+   "Blunt, steep end (up-ice) -> left steep end of profile",
+   "Tapered end (down-ice) -> right tail of profile",
+   "drumlins -> teardrops blunt left, tapered right, aligned"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--a524ab1c": {
+  "id": "geo-glaciation-s1--a524ab1c",
+  "labels": [
+   "stoss side (smooth) -> gentle up-ice left slope",
+   "lee side (rough, plucked) -> steep jagged right face",
+   "direction of ice flow -> arrow pointing right",
+   "striations -> parallel lines in plan view",
+   "ice flow -> arrow right, parallel to striations"
+  ],
+  "differences": [
+   "none of substance"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--c0b732de": {
+  "id": "geo-glaciation-s1--c0b732de",
+  "labels": [
+   "valley floor -> whole profile top surface",
+   "ribbon lake -> water in basin",
+   "rock basin (overdeepened) -> bottom of hollow"
+  ],
+  "differences": [
+   "no flow direction arrow, not required"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-glaciation-s1--d1405066": {
+  "id": "geo-glaciation-s1--d1405066",
+  "labels": [
+   "steep back wall -> steep left slope",
+   "tarn -> water in hollow",
+   "rock lip (threshold) -> crest on right of hollow",
+   "plan: steep back wall -> curved edge",
+   "plan: rock lip -> straight edge on right",
+   "plan: tarn -> blue oval"
+  ],
+  "differences": [
+   "none of substance"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-mapwork-s1--f3c6f57a": {
+  "id": "geo-mapwork-s1--f3c6f57a",
+  "labels": [
+   "Title -> Cross-section from X to Y",
+   "X, Y -> end points",
+   "Height (m) -> vertical axis",
+   "Summit -> peak ~92 m",
+   "River -> dip ~17 m",
+   "Road -> point ~30 m on slope",
+   "contour heights 40,60,80,80,60,40,20,20,40 -> dashed lines where profile crosses those heights"
+  ],
+  "differences": [
+   "no grid references at X and Y, not required by cue"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s1--6a8069aa": {
+  "id": "geo-option-atmosphere-ocean-s1--6a8069aa",
+  "labels": [
+   "Troposphere -> 0-12 km",
+   "Stratosphere -> 12-50 km",
+   "Mesosphere -> 50-85 km",
+   "Thermosphere -> above 85 km",
+   "Tropopause/Stratopause/Mesopause -> boundaries at ~12, 50, 85 km",
+   "red line -> temperature"
+  ],
+  "differences": [
+   "temperature line falls, rises, falls, rises with turns at the pauses; correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s3--eec6a466": {
+  "id": "geo-option-atmosphere-ocean-s3--eec6a466",
+  "labels": [
+   "Ocean, Atmosphere, Land boxes",
+   "evaporation -> Ocean to Atmosphere",
+   "precipitation -> Atmosphere to Land",
+   "runoff -> Land to Ocean"
+  ],
+  "differences": [
+   "precipitation directly onto ocean and evaporation from land not shown; simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s3--f5e2c15b": {
+  "id": "geo-option-atmosphere-ocean-s3--f5e2c15b",
+  "labels": [
+   "cirrus, cirrocumulus, cirrostratus -> High",
+   "altocumulus, altostratus -> Medium",
+   "nimbostratus, stratus, stratocumulus, cumulus -> Low",
+   "cumulonimbus -> tall box spanning all levels"
+  ],
+  "differences": [
+   "ten types present; nimbostratus placed in low band, acceptable"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s3--fcc4af65": {
+  "id": "geo-option-atmosphere-ocean-s3--fcc4af65",
+  "labels": [
+   "Environmental lapse rate -> orange line",
+   "Adiabatic lapse rate -> blue line",
+   "unstable: orange cools faster, leans further left than blue",
+   "stable: orange near vertical, blue leans left of it"
+  ],
+  "differences": [
+   "axes temperature (x) height (y) correct; rising air warmer than surroundings in unstable, cooler in stable, as captions state"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s4--171fd86b": {
+  "id": "geo-option-atmosphere-ocean-s4--171fd86b",
+  "labels": [
+   "North Pacific gyre -> clockwise, warm west cold east",
+   "North Atlantic gyre -> clockwise, warm west cold east",
+   "South Pacific, South Atlantic, Indian Ocean gyres -> anticlockwise, warm west cold east",
+   "legend warm red cold blue"
+  ],
+  "differences": [
+   "crude continents, no named currents, only gyre loops; North Pacific gyre sits west of the Americas with Asia off the map edge"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s4--80865afa": {
+  "id": "geo-option-atmosphere-ocean-s4--80865afa",
+  "labels": [
+   "Low -> centre of isobars",
+   "Isobars -> concentric closed circles",
+   "Warm front -> red line with semicircles heading east/south-east",
+   "Cold front -> blue line with triangles heading south-west of low",
+   "Warm sector -> shaded wedge between the fronts, SE of low"
+  ],
+  "differences": [
+   "no wind arrows; isobars are plain circles not kinked at fronts; both simplifications"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s4--b1b28418": {
+  "id": "geo-option-atmosphere-ocean-s4--b1b28418",
+  "labels": [
+   "Eye -> gap at the centre between the two eyewall columns",
+   "Eyewall -> left slanted storm-cloud column",
+   "Sinking air -> green downward arrow in the eye",
+   "Spiral rain bands -> small cloud blobs outside the eyewall",
+   "Rising air -> orange upward arrow inside the right eyewall",
+   "Inflowing air -> orange horizontal surface arrow pointing inward",
+   "Warm ocean -> sea surface"
+  ],
+  "differences": [
+   "Eyewall slopes slightly outward with height, as in textbooks; rain bands shown as simple blobs"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s4--c78e25fa": {
+  "id": "geo-option-atmosphere-ocean-s4--c78e25fa",
+  "labels": [
+   "Polar high 90N/S, Subpolar low 60, Subtropical high 30, Equatorial low (ITCZ) -> correct latitude ticks on axis",
+   "Polar/Ferrel/Hadley cell -> correct stacked boxes in both hemispheres",
+   "NE and SE trade winds, Westerlies, Polar easterlies -> surface-side arrows"
+  ],
+  "differences": [
+   "Surface arrows flow toward the equator in the Hadley and polar cells and poleward in the Ferrel cells, with return flow aloft: all correct",
+   "Wind names given by band, not by deflection direction; acceptable schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-option-atmosphere-ocean-s5--d79f8f1e": {
+  "id": "geo-option-atmosphere-ocean-s5--d79f8f1e",
+  "labels": [
+   "Polar -> top band",
+   "Cool temperate -> blue band",
+   "Warm temperate -> green band",
+   "Dry -> orange band",
+   "Tropical -> red central band"
+  ],
+  "differences": [
+   "Continent outlines are very crude (North America, Eurasia and Africa merged, no Antarctica in the bottom polar band, unlabelled Greenland circle)",
+   "Belts symmetrical about the equator, as a simplified latitude model"
+  ],
+  "verdict": "minor",
+  "reason": "Belt order is right but the continent outlines are crude and the south polar band has no land.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "geo-option-geoecology-s1--3a686c08": {
+  "id": "geo-option-geoecology-s1--3a686c08",
+  "labels": [
+   "Mineral matter 45% -> large pink slice",
+   "Organic matter 5% -> small slice",
+   "Water 25% -> blue quarter",
+   "Air 25% -> green quarter"
+  ],
+  "differences": [
+   "Slice sizes match the stated percentages"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-plate-tectonics-s2--33941b11": {
+  "id": "geo-plate-tectonics-s2--33941b11",
+  "labels": [
+   "Ridge -> central red line",
+   "Normal magnetism -> blue stripe",
+   "Reversed magnetism -> orange stripe",
+   "Movement away from ridge -> arrows pointing outward left and right"
+  ],
+  "differences": [
+   "Stripe widths mirror exactly on both sides of the ridge"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-plate-tectonics-s3--d968dbf6": {
+  "id": "geo-plate-tectonics-s3--d968dbf6",
+  "labels": [
+   "Pacific Ring of Fire -> red belt on the Pacific coast of the Americas",
+   "Pacific plate -> open Pacific area",
+   "Plate boundaries -> blue line",
+   "Volcanoes -> red triangles",
+   "Mid-Atlantic Ridge -> blue line down the Atlantic",
+   "Key -> boundary, ring boundary, volcano"
+  ],
+  "differences": [
+   "Continent outlines simplified",
+   "Plate boundary network is partial, as a schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-plate-tectonics-s3--fc46ac78": {
+  "id": "geo-plate-tectonics-s3--fc46ac78",
+  "labels": [
+   "Transform fault -> red line between plates",
+   "Plate A -> left block",
+   "Plate B -> right block",
+   "moves north / moves south -> opposite arrows parallel to the fault",
+   "N -> north arrow"
+  ],
+  "differences": [
+   "None found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-population-migration-s3--172b931a": {
+  "id": "geo-population-migration-s3--172b931a",
+  "labels": [
+   "Title, vertical axis Number of immigrants 0 to 160,000 in 20,000 steps, horizontal axis Year 2015 to 2024 evenly spaced, points joined by line"
+  ],
+  "differences": [
+   "Values look plausible and are marked illustrative"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-population-migration-s4--ad7aee44": {
+  "id": "geo-population-migration-s4--ad7aee44",
+  "labels": [
+   "Title, vertical axis Number of applications 0 to 2000 in steps of 500, horizontal axis Country of origin, five equal-width bars"
+  ],
+  "differences": [
+   "Cue asks for bars with values but none are written on the bars",
+   "Bar heights are invented, flagged as illustrative; context gives no per-country figures"
+  ],
+  "verdict": "minor",
+  "reason": "Bars carry no value labels and the heights are unsupported invented figures, though flagged illustrative.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "geo-region-european-s2--656f76a5": {
+  "id": "geo-region-european-s2--656f76a5",
+  "labels": [
+   "Mezzogiorno -> shaded southern region",
+   "Volturno -> blue line near Naples",
+   "Ofanto -> blue line on the Puglia side",
+   "Basento -> blue line toward the Gulf of Taranto",
+   "Naples -> dot on west coast at the north edge of the south",
+   "Bari, Brindisi, Taranto -> dots on the Adriatic/heel coast in correct order",
+   "Palermo -> dot on Sicily north coast",
+   "Catania -> dot on Sicily east coast",
+   "Reggio Calabria -> dot at the toe"
+  ],
+  "differences": [
+   "Outline is crude but the south is recognisable",
+   "Sicily and Sardinia are shaded as part of the Mezzogiorno"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-region-ireland-s2--867bdea2": {
+  "id": "geo-region-ireland-s2--867bdea2",
+  "labels": [
+   "Western Region -> title",
+   "Atlantic coast -> west edge of Mayo",
+   "River Moy -> blue river in north Mayo",
+   "Roscommon -> east region",
+   "Galway -> south region",
+   "Lough Corrib -> pale blue lake in Galway",
+   "River Corrib -> short blue line south of lake",
+   "Connemara Mountains -> peaks in south-west Galway",
+   "Galway Bay -> unmarked point on south coast"
+  ],
+  "differences": [
+   "Galway Bay is only a label, no bay indentation drawn",
+   "River Moy does not clearly reach a Killala Bay coast",
+   "Atlantic coast leader touches only Mayo coast; Galway's west coast is not marked",
+   "No Shannon or towns, but cue does not list them"
+  ],
+  "verdict": "minor",
+  "reason": "Layout and labels are broadly right but Galway Bay is not drawn as a bay and the Moy does not clearly reach the coast.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "geo-rivers-s1--17869f7e": {
+  "id": "geo-rivers-s1--17869f7e",
+  "labels": [
+   "hard rock cap -> tan top layer",
+   "soft rock -> lower layer",
+   "direction of retreat -> arrow pointing upstream (left)",
+   "overhang -> underside of cap beyond undercut",
+   "plunge pool -> hollow at base of fall"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rivers-s1--20aa0382": {
+  "id": "geo-rivers-s1--20aa0382",
+  "labels": [
+   "neck -> narrow part of the meander loop with red cut line",
+   "oxbow lake -> crescent lake in panel 2",
+   "meander scar -> dashed hollow in panel 3"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rivers-s1--ba532ccc": {
+  "id": "geo-rivers-s1--ba532ccc",
+  "labels": [
+   "raised channel -> water in channel above floodplain level",
+   "levees -> banks either side of channel",
+   "floodplain -> flat valley floor",
+   "alluvium layers -> horizontal lines beneath"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rivers-s2--6e54fd3a": {
+  "id": "geo-rivers-s2--6e54fd3a",
+  "labels": [
+   "steep sides -> left valley wall",
+   "no floodplain -> right base corner of valley",
+   "river -> channel at valley floor"
+  ],
+  "differences": [
+   "valley floor is flat, slightly floodplain-like, but river fills much of it"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rivers-s2--6f56ac0d": {
+  "id": "geo-rivers-s2--6f56ac0d",
+  "labels": [
+   "Old graded section -> upper blue curve",
+   "Knickpoint -> dot at the break of slope",
+   "New graded section -> lower green curve"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rivers-s2--bfca79ac": {
+  "id": "geo-rivers-s2--bfca79ac",
+  "labels": [
+   "paired terraces -> two flat steps at equal height either side",
+   "present floodplain -> lower valley floor"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rocks-weathering-s5--b49d5fa9": {
+  "id": "geo-rocks-weathering-s5--b49d5fa9",
+  "labels": [
+   "lifted at right angles to the slope -> upward segment perpendicular to slope",
+   "dropped vertically -> vertical downward segment",
+   "downslope -> arrow pointing down the slope"
+  ],
+  "differences": [
+   "none significant; lift lines checked perpendicular to slope"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-rocks-weathering-s6--3993d9a9": {
+  "id": "geo-rocks-weathering-s6--3993d9a9",
+  "labels": [
+   "wind -> arrows from the left",
+   "deflation hollow -> shaded oval with dashed inner ring",
+   "desert pavement -> line of packed stones on surface"
+  ],
+  "differences": [
+   "dashed inner ring is unlabelled",
+   "cross-section does not show a hollow, but cue asks only for pavement"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-sea-s1--af04c5af": {
+  "id": "geo-sea-s1--af04c5af",
+  "labels": [
+   "sea -> water at left",
+   "beach -> sloping sand",
+   "embryo dunes -> small first mound",
+   "fore dunes -> tall second ridge",
+   "dune slack -> damp hollow between fore and grey dunes",
+   "grey dunes -> third ridge inland"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-sea-s1--b7a67389": {
+  "id": "geo-sea-s1--b7a67389",
+  "labels": [
+   "blowhole -> top of the vertical gap at cliff top",
+   "cliff top -> top surface of the right block",
+   "vertical joint -> dashed line rising from the cave roof",
+   "cave -> hollow at the base of the cliff",
+   "sea -> blue water at left"
+  ],
+  "differences": [
+   "joint drawn as a narrow gap, simplified"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-urban-s4--a5bcd55a": {
+  "id": "geo-urban-s4--a5bcd55a",
+  "labels": [
+   "Commuter zone -> outer ring",
+   "Residential -> middle ring",
+   "Zone of transition -> inner ring",
+   "CBD -> central circle and dot"
+  ],
+  "differences": [
+   "none significant; Burgess has more rings but the cue asks for these four"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-urban-s4--d09259df": {
+  "id": "geo-urban-s4--d09259df",
+  "labels": [
+   "Transport routes -> blue line at upper left",
+   "Industrial sector -> orange wedge at right",
+   "High-class residential -> green wedge at left"
+  ],
+  "differences": [
+   "three routes drawn as blue radial lines, not all inside sectors"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-volcanoes-earthquakes-s3--94aa4e5d": {
+  "id": "geo-volcanoes-earthquakes-s3--94aa4e5d",
+  "labels": [
+   "Crater -> summit hollow",
+   "Main vent -> central pipe",
+   "Secondary vent -> branch pipe ending at the cone surface",
+   "Ash layer -> outermost pale layer at left base",
+   "Lava layer -> one darker layer at right base"
+  ],
+  "differences": [
+   "layers are a colour gradient so ash vs lava alternation is not distinct",
+   "magma chamber at bottom unlabelled",
+   "main vent pokes slightly above the crater floor"
+  ],
+  "verdict": "minor",
+  "reason": "alternating ash and lava layers are not clearly distinguishable, so the two layer labels are ambiguous",
+  "final": "minor",
+  "set": "rest"
+ },
+ "geo-volcanoes-earthquakes-s3--aed4eebe": {
+  "id": "geo-volcanoes-earthquakes-s3--aed4eebe",
+  "labels": [
+   "Former cone outline -> dashed curve",
+   "Eroded cone -> low flanks beside the plug",
+   "Volcanic plug -> pink column standing above the flanks"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-volcanoes-earthquakes-s5--8dfdd822": {
+  "id": "geo-volcanoes-earthquakes-s5--8dfdd822",
+  "labels": [
+   "1 Simple -> symmetrical waves",
+   "2 Asymmetrical -> waves with one steep limb",
+   "3 Overfold -> limb pushed over",
+   "4 Recumbent -> near-flat folded layer",
+   "5 Overthrust (nappe) -> fold over red thrust fault with arrow"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-volcanoes-earthquakes-s5--bc7c8848": {
+  "id": "geo-volcanoes-earthquakes-s5--bc7c8848",
+  "labels": [
+   "Plate -> left and right blocks",
+   "Sea -> blue basin",
+   "Sediments -> layers in basin",
+   "Anticline -> upfold crest",
+   "Syncline -> trough",
+   "Fold mountain -> high range",
+   "Thickened crust -> root below"
+  ],
+  "differences": [
+   "after-sketch shows only simple folds, not overfolds, acceptable"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "geo-volcanoes-earthquakes-s5--f3802ba9": {
+  "id": "geo-volcanoes-earthquakes-s5--f3802ba9",
+  "labels": [
+   "Raised block -> left block",
+   "Fault scarp -> sloping face",
+   "Lowered block -> right lower block"
+  ],
+  "differences": [
+   "lowered block filled blue like water, may suggest a lake"
+  ],
+  "verdict": "minor",
+  "reason": "lowered block coloured as water is potentially misleading, though geometry is right",
+  "final": "minor",
+  "set": "rest"
+ },
+ "hom-appliances-equipment-s3--8989606e": {
+  "id": "hom-appliances-equipment-s3--8989606e",
+  "labels": [
+   "pusher -> inner plunger in tube",
+   "feed tube -> tube walls on lid",
+   "lid -> top plate on bowl",
+   "interlock -> pink square at lid/bowl joint",
+   "bowl -> tapered container",
+   "blade -> tilted blade on spindle",
+   "spindle -> shaft from motor to blade",
+   "base -> lower box",
+   "motor -> box inside base"
+  ],
+  "differences": [
+   "bowl has no graduation marks",
+   "blade drawn as a single tilted bar"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-carbohydrates-s2--76d7a6c2": {
+  "id": "hom-carbohydrates-s2--76d7a6c2",
+  "labels": [
+   "condensation -> arrow",
+   "glycosidic link -> O bridge between glucose units",
+   "water released -> H2O",
+   "maltose -> product",
+   "straight chain -> linear G chain",
+   "branched chain -> chain with side branch",
+   "branch -> side G units"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-clothing-selection-s1--5cd24228": {
+  "id": "hom-clothing-selection-s1--5cd24228",
+  "labels": [
+   "Washtub 40 -> tub with 40",
+   "Hand wash -> tub with hand",
+   "Triangle with a cross -> crossed triangle (do not bleach)",
+   "Tumble dry -> square with circle",
+   "Dry flat -> square with horizontal line",
+   "Iron with two dots -> iron",
+   "Circle (dry clean) -> plain circle"
+  ],
+  "differences": [
+   "hand in the hand-wash tub is a crude box with a stray stroke, hard to read as a hand"
+  ],
+  "verdict": "minor",
+  "reason": "Hand-wash hand glyph is poorly drawn and unclear; other symbols correct.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "hom-clothing-selection-s4--6b633b18": {
+  "id": "hom-clothing-selection-s4--6b633b18",
+  "labels": [
+   "Line -> neckline V",
+   "Harmony -> buttons on bodice",
+   "Emphasis -> belt",
+   "Shape -> A-line skirt",
+   "Proportion -> bracket top vs skirt length"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-clothing-selection-s5--09a2bce8": {
+  "id": "hom-clothing-selection-s5--09a2bce8",
+  "labels": [
+   "Neckline -> neckline",
+   "Sleeves -> sleeve",
+   "Seams -> centre/princess seam",
+   "Pockets -> pocket",
+   "Fabric -> dot print"
+  ],
+  "differences": [
+   "forearms drawn detached from sleeves"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-clothing-selection-s5--eed5d293": {
+  "id": "hom-clothing-selection-s5--eed5d293",
+  "labels": [
+   "Selvedge -> right edge",
+   "Pattern piece -> trapezoid piece",
+   "Grain line -> arrow in lower piece",
+   "Piece placed on the fold -> left piece with edge on fold",
+   "Fold line -> left edge"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-cooking-methods-s2--91dba4d6": {
+  "id": "hom-cooking-methods-s2--91dba4d6",
+  "labels": [
+   "grill element -> wavy element",
+   "radiation -> arrows",
+   "top surface of food -> top edge",
+   "food -> food block"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-dairy-eggs-s2--cfbe3c5f": {
+  "id": "hom-dairy-eggs-s2--cfbe3c5f",
+  "labels": [
+   "Collection->Testing->Separation and standardising->Homogenisation->Heat treatment->Packaging->Labelling and distribution->Shop"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s1--94193ec2": {
+  "id": "hom-digestion-metabolism-s1--94193ec2",
+  "labels": [
+   "Microvilli -> ticks on outer surface",
+   "Capillary network -> red vessel",
+   "Epithelial wall -> outer band",
+   "Lacteal -> central green tube"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s1--bc1cdc5d": {
+  "id": "hom-digestion-metabolism-s1--bc1cdc5d",
+  "labels": [
+   "mouth",
+   "oesophagus -> tube",
+   "liver",
+   "stomach (protein digestion begins)",
+   "pancreas",
+   "small intestine (protein digestion ends)",
+   "large intestine -> green box around coils",
+   "hepatic portal vein -> red line from intestine to liver"
+  ],
+  "differences": [
+   "stomach not joined to the small intestine; intestine starts from pancreas",
+   "large intestine drawn as a plain rectangle enclosing the small intestine"
+  ],
+  "verdict": "minor",
+  "reason": "Stomach-to-duodenum link missing and large intestine is just a box.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) stomach not joined to intestine; FIXED",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s2--6ca7067a": {
+  "id": "hom-digestion-metabolism-s2--6ca7067a",
+  "labels": [
+   "glucose unit x2 -> rings",
+   "glycosidic bond -> O link",
+   "water added -> arrow",
+   "two monosaccharides -> bracket"
+  ],
+  "differences": [
+   "rings simplified (no CH2OH)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s3--4c364903": {
+  "id": "hom-digestion-metabolism-s3--4c364903",
+  "labels": [
+   "mouth",
+   "liver",
+   "gall bladder -> small oval under liver",
+   "stomach",
+   "pancreas",
+   "small intestine",
+   "hepatic portal vein -> intestine to liver"
+  ],
+  "differences": [
+   "stomach not joined to small intestine",
+   "gall bladder floats with no bile duct to duodenum"
+  ],
+  "verdict": "minor",
+  "reason": "Stomach and gall bladder not connected to the intestine.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) stomach and gall bladder not joined; FIXED",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s3--c781dbd9": {
+  "id": "hom-digestion-metabolism-s3--c781dbd9",
+  "labels": [
+   "Liver -> large pink organ",
+   "Gall bladder -> small green sac",
+   "Bile duct -> leader ends at duodenum bend beside green line",
+   "Pancreatic duct -> blue flow line inside pancreas",
+   "Pancreas -> blue organ",
+   "Duodenum -> C-shaped tube"
+  ],
+  "differences": [
+   "Bile duct leader ends at the duodenum edge rather than clearly on the green duct",
+   "Ducts drawn as thin arrows, not tubes"
+  ],
+  "verdict": "minor",
+  "reason": "Bile duct leader touches the duodenum wall rather than clearly the green duct.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "hom-digestion-metabolism-s3--d7fa319e": {
+  "id": "hom-digestion-metabolism-s3--d7fa319e",
+  "labels": [
+   "ester bond x3 -> O-C link of each chain",
+   "glycerol backbone -> CH2-CH-CH2 column",
+   "fatty acid chain x3 -> zigzag chains"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-food-safety-s1--c39a2b30": {
+  "id": "hom-food-safety-s1--c39a2b30",
+  "labels": [
+   "Sporangium -> round spore-filled head",
+   "Sporangiophore -> upright stalk",
+   "Mycelium -> surface tangle of hyphae",
+   "Hypha -> filament in food"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-home-interior-s1--6fcdb9de": {
+  "id": "hom-home-interior-s1--6fcdb9de",
+  "labels": [
+   "Focal point -> fireplace",
+   "Storage unit -> tall unit left",
+   "Armchair",
+   "Coffee table",
+   "Sofa",
+   "Radiator -> right wall",
+   "Window -> right wall",
+   "Door -> bottom-left with swing",
+   "Main traffic route -> dashed path from door"
+  ],
+  "differences": [
+   "none significant"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-home-services-s3--aa4cc65f": {
+  "id": "hom-home-services-s3--aa4cc65f",
+  "labels": [
+   "Stage 1 Power station",
+   "Stage 2 Step-up transformer",
+   "Stage 3 Step-down substations",
+   "Stage 4 Final transformer 230 V",
+   "Stage 5 Mains service cable",
+   "Stage 6 Consumer unit"
+  ],
+  "differences": [
+   "Stage 3 not named as a transformer, matches notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-home-services-s5--24a79c56": {
+  "id": "hom-home-services-s5--24a79c56",
+  "labels": [
+   "brass -> top layer",
+   "invar -> bottom layer",
+   "contacts -> fixed and moving contacts"
+  ],
+  "differences": [
+   "brass on outside of curve, bends down away from contact: correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-housing-s3--4d5bacca": {
+  "id": "hom-housing-s3--4d5bacca",
+  "labels": [
+   "thatched roof -> thick gable band",
+   "loft -> floor line under roof",
+   "half-door -> left wall door",
+   "open hearth -> fireplace block with flame at right wall"
+  ],
+  "differences": [
+   "ladder ends at loft floor with no opening",
+   "dashed gap in left wall above half-door is unexplained",
+   "no chimney or window"
+  ],
+  "verdict": "minor",
+  "reason": "Ladder meets a solid loft floor with no hatch, so access to the loft is not shown.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "hom-proteins-s2--a04eabd1": {
+  "id": "hom-proteins-s2--a04eabd1",
+  "labels": [
+   "polypeptide chain -> bracket over whole row",
+   "amino acid -> Ala block",
+   "peptide bond -> line between Lys and Gly"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "hom-textiles-fibres-s3--11631723": {
+  "id": "hom-textiles-fibres-s3--11631723",
+  "labels": [
+   "polymer pumped in -> inlet with arrow",
+   "spinneret -> plate of blocks",
+   "holes -> leftmost block",
+   "filaments -> blue lines",
+   "winding bobbin -> spool"
+  ],
+  "differences": [
+   "holes leader points to a block and filaments leave from under blocks, not the gaps",
+   "filaments merge into one thread before bobbin, fine"
+  ],
+  "verdict": "minor",
+  "reason": "Holes label touches a solid block, so it is unclear where the holes are.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "hom-textiles-fibres-s3--8cf9eab4": {
+  "id": "hom-textiles-fibres-s3--8cf9eab4",
+  "labels": [
+   "Textile fibres root",
+   "Natural -> Plant (cotton), Animal (wool)",
+   "Regenerated -> viscose",
+   "Synthetic -> nylon"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy1-s2--5b3f446c": {
+  "id": "phy1-s2--5b3f446c",
+  "labels": [
+   "ball -> ball at top of ramp",
+   "start line -> dashed line at ball",
+   "finish line -> dashed line at bottom of ramp",
+   "distance d -> double arrow between lines",
+   "ramp -> shaded wedge",
+   "metre stick -> strip along slope",
+   "stopwatch -> clock icon"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy11-s1--27821452": {
+  "id": "phy11-s1--27821452",
+  "labels": [
+   "pin -> pin on copper strip",
+   "wax -> dab under pin on copper",
+   "hot water or heat source -> circle where strips join",
+   "copper/aluminium/brass/iron -> far end of each strip"
+  ],
+  "differences": [
+   "pins are at equal distance from the hot end on all four strips"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy11-s1--811e4f93": {
+  "id": "phy11-s1--811e4f93",
+  "labels": [
+   "rising warm water -> red upward arrow above crystal",
+   "falling cool water -> blue downward arrow on opposite side",
+   "crystal -> small square at bottom",
+   "heat -> flame under crystal"
+  ],
+  "differences": [
+   "circulation direction correct: up over heat, across top, down far side, back along bottom"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy11-s1--b3fd271e": {
+  "id": "phy11-s1--b3fd271e",
+  "labels": [
+   "black can -> left can",
+   "shiny can -> right can",
+   "hot water -> water in black can",
+   "thermometer -> stem in shiny can",
+   "lid -> lid of shiny can"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s1--6e1e337e": {
+  "id": "phy12-s1--6e1e337e",
+  "labels": [
+   "direction of vibration -> vertical double arrow",
+   "direction of travel -> horizontal arrow",
+   "compression -> dense line groups",
+   "rarefaction -> sparse gap"
+  ],
+  "differences": [
+   "drawn as rope and lines rather than a slinky, acceptable schematic"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s2--1223f7e3": {
+  "id": "phy12-s2--1223f7e3",
+  "labels": [
+   "driver fork -> left fork",
+   "second fork -> right fork",
+   "resonance box -> each box",
+   "driver pendulum -> large bob",
+   "light pendulums -> one small bob",
+   "equal length -> green bob level with driver"
+  ],
+  "differences": [
+   "light pendulums label touches only one of several bobs"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s3--8fdcca7c": {
+  "id": "phy12-s3--8fdcca7c",
+  "labels": [
+   "unpolarised light -> star-shaped vibrations",
+   "first polaroid -> left filter, vertical lines",
+   "second polaroid -> right filter, horizontal lines, 90 degrees",
+   "vibrations in one plane -> vertical blue bars between filters",
+   "no light passes -> dashed beam after second"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s3--92905e15": {
+  "id": "phy12-s3--92905e15",
+  "labels": [
+   "concave mirror -> curved mirror",
+   "principal axis -> horizontal line",
+   "object -> upward arrow",
+   "focal point F -> ray crossing on axis",
+   "reflected rays -> rays to image",
+   "inverted real image -> downward arrow"
+  ],
+  "differences": [
+   "F is marked only by where rays cross, no separate mark; positions consistent with mirror equation (object between F and C, image beyond C, inverted)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s3--92f06d43": {
+  "id": "phy12-s3--92f06d43",
+  "labels": [
+   "plane wavefronts -> straight lines",
+   "wide gap -> large gap",
+   "little spreading -> slightly curved edges",
+   "narrow gap -> small gap",
+   "semicircular wavefronts -> arcs"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy12-s3--d94131d5": {
+  "id": "phy12-s3--d94131d5",
+  "labels": [
+   "incident ray from the object -> horizontal ray",
+   "upper plane mirror -> 45 degree mirror at top",
+   "lower plane mirror -> 45 degree mirror at bottom",
+   "tube -> right wall",
+   "observer's eye -> eye at right"
+  ],
+  "differences": [
+   "ray path and mirror angles trace correctly, with openings in the tube at entry and exit"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s1--1f7d8c12": {
+  "id": "phy13-s1--1f7d8c12",
+  "labels": [
+   "incident ray -> red ray in air",
+   "normal -> dashed vertical line",
+   "i -> arc between incident ray and normal",
+   "r -> arc between refracted ray and normal",
+   "boundary -> horizontal line",
+   "air/glass -> regions",
+   "wavefronts -> lines in glass",
+   "refracted ray -> red ray in glass"
+  ],
+  "differences": [
+   "first wavefront in air pokes slightly below the boundary line rather than bending at it"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s1--7ce3b05a": {
+  "id": "phy13-s1--7ce3b05a",
+  "labels": [
+   "tube -> left wall",
+   "upper plane mirror -> upper blue mirror end",
+   "lower plane mirror -> lower blue mirror end",
+   "45° angle -> arc between ray and upper mirror",
+   "incident ray -> horizontal ray entering"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s1--87c614a5": {
+  "id": "phy13-s1--87c614a5",
+  "labels": [
+   "cladding -> outer grey layer",
+   "core -> blue inner strip",
+   "angle of incidence -> arc between ray and normal",
+   "critical angle -> small arc between normal and dash-dot line",
+   "normal -> vertical dashed line",
+   "reflected ray -> ray leaving the wall"
+  ],
+  "differences": [
+   "critical angle arc is small and crowded next to the incidence arc"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s1--ff280d1c": {
+  "id": "phy13-s1--ff280d1c",
+  "labels": [
+   "flat face -> top flat edge",
+   "semicircular block -> curved edge",
+   "incident ray -> blue ray to centre",
+   "ray box -> box at lower left",
+   "normal -> vertical dashed",
+   "C -> arc between incident ray and normal",
+   "refracted ray -> green ray along flat face",
+   "r = 90° -> under refracted ray",
+   "reflected ray -> orange ray"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s3--0050f9c0": {
+  "id": "phy13-s3--0050f9c0",
+  "labels": [
+   "light source -> box feeding orange fibres",
+   "illuminating bundle -> orange fibres",
+   "instrument channel -> grey open channel",
+   "imaging bundle -> blue fibres",
+   "eyepiece or camera -> box fed by blue fibres",
+   "tip in the body -> end of tube",
+   "body -> green region"
+  ],
+  "differences": [
+   "no arrows on the imaging bundle showing light returning"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy13-s3--b9da28fb": {
+  "id": "phy13-s3--b9da28fb",
+  "labels": [
+   "image -> focus point in front of retina",
+   "retina -> red arc",
+   "diverging lens -> concave lens",
+   "image on retina -> focus on retina",
+   "image (long sight) -> point behind retina",
+   "converging lens -> biconvex lens"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy14-s1--9fbbd8d1": {
+  "id": "phy14-s1--9fbbd8d1",
+  "labels": [
+   "central white image -> middle bar",
+   "blue (diffracted least) -> blue band nearest centre on left",
+   "red (furthest from centre) -> outer red band on right",
+   "spectrum on each side -> both groups"
+  ],
+  "differences": [
+   "only four colours shown, yellow, indigo, violet omitted"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy14-s1--ab83f15c": {
+  "id": "phy14-s1--ab83f15c",
+  "labels": [
+   "lamp -> box",
+   "slit -> bar",
+   "narrow white beam -> ray",
+   "normal -> dashed line at first face",
+   "angle of incidence -> arc at first face",
+   "prism -> triangle",
+   "screen -> vertical strip",
+   "red: bent least -> top of spectrum",
+   "violet: bent most -> bottom"
+  ],
+  "differences": [
+   "only three colour rays drawn for seven bands"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy14-s1--bd457b15": {
+  "id": "phy14-s1--bd457b15",
+  "labels": [
+   "white light -> incoming ray",
+   "first refraction -> dot at left face",
+   "second refraction -> dot at right face",
+   "prism -> triangle",
+   "screen -> strip",
+   "red top ... violet bottom -> colour bands"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy15-s3--990fb7ba": {
+  "id": "phy15-s3--990fb7ba",
+  "labels": [
+   "buzzer -> top square",
+   "string -> line to centre",
+   "lower pitch -> top buzzer moving left (away from observer)",
+   "higher pitch -> bottom buzzer moving right (towards observer)",
+   "stationary observer -> circle at right"
+  ],
+  "differences": [],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy16-s1--3e369d05": {
+  "id": "phy16-s1--3e369d05",
+  "labels": [
+   "N -> fixed end nodes and two interior crossing points",
+   "A -> the three loop maxima",
+   "λ/2 -> between two adjacent interior nodes"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy16-s1--3f89947b": {
+  "id": "phy16-s1--3f89947b",
+  "labels": [
+   "bridge -> two triangular bridges",
+   "length l -> between the bridge tops",
+   "paper rider -> small triangle at midpoint on string",
+   "driver -> box under string between bridges, wired to signal generator",
+   "string -> blue line",
+   "pulley -> wheel at end",
+   "tension T -> hanging string",
+   "weights -> stacked hanger"
+  ],
+  "differences": [
+   "driver drawn not touching string (schematic)"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy16-s1--df02c035": {
+  "id": "phy16-s1--df02c035",
+  "labels": [
+   "f (Hz) -> y axes",
+   "1/l (m⁻¹) -> x axis left",
+   "√T (√N) -> x axis right",
+   "best-fit line through the origin -> the straight line on each graph"
+  ],
+  "differences": [
+   "8 points on each graph, lines pass through origin"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy16-s1--f8983f5c": {
+  "id": "phy16-s1--f8983f5c",
+  "labels": [
+   "1st harmonic: N,N ends, A one loop, λ=2l",
+   "2nd harmonic: N at ends and middle, two A, λ=l",
+   "3rd harmonic: four N, three A, λ=2l/3"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy16-s2--f582707a": {
+  "id": "phy16-s2--f582707a",
+  "labels": [
+   "S1, S2 -> the two source dots",
+   "S1P -> blue line S1 to P",
+   "S2P -> orange line S2 to P (label sits closer to the green line than the orange one)",
+   "line of constructive interference -> green central line",
+   "line of destructive interference -> red hyperbola through P"
+  ],
+  "differences": [
+   "P is drawn on a destructive line, but the notes' worked example has P as constructive (2λ)",
+   "S2P label is slightly ambiguous in position"
+  ],
+  "verdict": "minor",
+  "reason": "P sits on the destructive line, contradicting the notes' constructive example for P, and the S2P label is not clearly on its line.",
+  "final": "wrong",
+  "adjudication": "(checker said minor) P on destructive line contradicted notes; relabelled Q; FIXED",
+  "set": "rest"
+ },
+ "phy17-s1--82d5a7cd": {
+  "id": "phy17-s1--82d5a7cd",
+  "labels": [
+   "polythene rod -> rounded rod with minus signs",
+   "cloth -> rectangle with plus signs",
+   "minus signs -> the six − on the rod",
+   "plus signs -> the six + on the cloth"
+  ],
+  "differences": [
+   "equal numbers of charges"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy17-s2--b037e40b": {
+  "id": "phy17-s2--b037e40b",
+  "labels": [
+   "charged cloud -> cloud",
+   "negative base -> minus signs under the cloud",
+   "pointed metal rod -> rod on roof",
+   "thick conductor -> wire down the side of the building",
+   "earth -> buried plate in the ground"
+  ],
+  "differences": [
+   "+ charges on rod and discharge arrows from the point present"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy18-s2--b641ff86": {
+  "id": "phy18-s2--b641ff86",
+  "labels": [
+   "+ -> left circle",
+   "− -> right circle"
+  ],
+  "differences": [
+   "all arrows point away from + toward −, including top and bottom arcs"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy19-s1--12ae7c84": {
+  "id": "phy19-s1--12ae7c84",
+  "labels": [
+   "cell -> battery symbol on left",
+   "+ -> long plate (top)",
+   "− -> short plate (bottom)",
+   "conventional current -> blue arrow pointing right on top wire, away from + side",
+   "electron flow -> orange arrow pointing left",
+   "lamp -> crossed circle",
+   "switch -> open switch at bottom"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy19-s1--6898a518": {
+  "id": "phy19-s1--6898a518",
+  "labels": [
+   "q (C), t (s) -> left axes",
+   "gradient = I -> the straight line through origin",
+   "I (A), t (s) -> right axes",
+   "charge q -> shaded rectangle under the horizontal line"
+  ],
+  "differences": [
+   "none"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy19-s3--3a127890": {
+  "id": "phy19-s3--3a127890",
+  "labels": [
+   "resistor x4 -> the four rectangles on the diamond sides",
+   "top/bottom/left/right corner -> the four junction dots",
+   "galvanometer -> G circle on the left-right wire",
+   "cell -> plates on the right-hand wire",
+   "switch -> open switch on the right-hand wire"
+  ],
+  "differences": [
+   "Diamond has a galvanometer bridge across left and right corners, which is a Wheatstone bridge; cue lists a galvanometer so this matches"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy19-s3--4f46100f": {
+  "id": "phy19-s3--4f46100f",
+  "labels": [
+   "I -> main ammeter",
+   "I1, I2, I3 -> branch ammeters",
+   "R1, R2, R3 -> branch resistors",
+   "V -> voltmeter across R3",
+   "cell -> cell on left wire",
+   "junction -> left and right junction dots"
+  ],
+  "differences": [
+   "A wire loop on the far right joins the top right junction to the bottom right junction directly, which short-circuits all three resistors and the cell"
+  ],
+  "verdict": "wrong",
+  "reason": "The extra rectangle of wire at the right end links the two junctions directly, a short circuit that bypasses all the branches.",
+  "final": "wrong",
+  "adjudication": "extra wires short-circuited the cell; FIXED",
+  "set": "rest"
+ },
+ "phy19-s3--dba0bc2d": {
+  "id": "phy19-s3--dba0bc2d",
+  "labels": [
+   "V1, V2, V3 -> voltmeters across R1, R2, R3",
+   "V (cell) -> voltmeter across the cell",
+   "cell -> cell on left wire",
+   "A -> ammeter in the loop",
+   "I (same everywhere) -> ammeter"
+  ],
+  "differences": [
+   "None found; single loop, voltmeters in parallel with each element"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy20-s1--fe99ac41": {
+  "id": "phy20-s1--fe99ac41",
+  "labels": [
+   "variable d.c. supply -> cell symbol with arrow on left wire",
+   "ammeter -> A circle in the top wire in series",
+   "silicon diode -> triangle and bar symbol",
+   "voltmeter -> V across the diode only"
+  ],
+  "differences": [
+   "Diode arrow points the correct way for forward bias with the long plate positive on top",
+   "Protective resistor and switch from the context are omitted, but the cue does not ask for them"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy20-s2--ba493837": {
+  "id": "phy20-s2--ba493837",
+  "labels": [
+   "light -> the two orange arrows",
+   "LDR -> the resistor rectangle"
+  ],
+  "differences": [
+   "None; standard LDR symbol with arrows pointing in"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy22-s1--24d25cc6": {
+  "id": "phy22-s1--24d25cc6",
+  "labels": [
+   "N -> right end of coil",
+   "S -> left end of coil",
+   "battery -> cell at bottom",
+   "I -> arrows on wires"
+  ],
+  "differences": [
+   "Traced the current: battery long plate on left is positive, current goes up the left wire, in at top left, down the front turns, giving field to the right, so N on the right is correct",
+   "Outside lines run N to S round the outside with arrows pointing left on top and bottom, which is correct",
+   "Inside lines are parallel and point right, correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy22-s1--3cb0a6f0": {
+  "id": "phy22-s1--3cb0a6f0",
+  "labels": [
+   "vertical wire -> wire through the card",
+   "card -> parallelogram sheet",
+   "compasses -> the four small ellipses with red needles",
+   "supply -> cell at top right",
+   "switch -> open switch on right wire",
+   "variable resistor -> rectangle with arrow"
+  ],
+  "differences": [
+   "Current is downward in the wire (supply positive at top); the four needles point clockwise as seen from above, which is correct for current down"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy22-s1--60a2104b": {
+  "id": "phy22-s1--60a2104b",
+  "labels": [
+   "Earth -> circle",
+   "pole -> the two dots at top and bottom of the Earth",
+   "field lines -> blue curves",
+   "arrows showing direction -> arrowheads on the outer line"
+  ],
+  "differences": [
+   "Lines point up at the equator and down into the top pole, which matches the real Earth with the geographic north as a magnetic S pole",
+   "Poles are not labelled N or S, so the direction is not tied to the notes' N to S rule"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy22-s1--a2e7f9fb": {
+  "id": "phy22-s1--a2e7f9fb",
+  "labels": [
+   "coil -> a loop of the coil",
+   "iron core -> the rectangle inside the coil",
+   "N -> right end",
+   "S -> left end"
+  ],
+  "differences": [
+   "No current direction or supply is shown, so the poles cannot be checked against the grip rule",
+   "Five dense lines inside against two outer loops give the denser pattern asked for"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy22-s2--3e7d6b2d": {
+  "id": "phy22-s2--3e7d6b2d",
+  "labels": [
+   "N -> left magnet block",
+   "S -> right magnet block",
+   "B -> blue arrows left to right",
+   "I -> arrow along the conductor",
+   "L -> length of the conductor",
+   "F -> red arrow pointing up"
+  ],
+  "differences": [
+   "The conductor is tilted about 40 degrees to B, not at right angles, so F = BIL does not apply as drawn",
+   "F is drawn in the plane of the page and perpendicular to B but not to the conductor, yet the caption says I, B and F are mutually at right angles; the right-angle mark is between F and the conductor, which is not 90 degrees",
+   "F should be perpendicular to both I and B, so for a conductor drawn at right angles to B in the page it must point out of or into the page"
+  ],
+  "verdict": "wrong",
+  "reason": "The conductor is not at right angles to B and F is not perpendicular to it, contradicting the caption and the F = BIL condition.",
+  "final": "wrong",
+  "adjudication": "conductor not at 90° to B; redrawn with F into page; FIXED",
+  "set": "rest"
+ },
+ "phy22-s2--6f891cc4": {
+  "id": "phy22-s2--6f891cc4",
+  "labels": [
+   "N -> left magnet pole block",
+   "S -> right magnet pole block",
+   "magnetic field arrow -> N to S, left to right",
+   "coil ABCD -> top side of the coil",
+   "A,B,C,D -> corners of the parallelogram coil",
+   "axle -> diagonal line through the coil to the split ring",
+   "F (down) -> side AB",
+   "F (up) -> side CD",
+   "carbon brush (x2) -> blocks either side of the split ring",
+   "split ring -> disk with a gap at the end of the axle",
+   "d.c. supply -> battery below, wired to both brushes"
+  ],
+  "differences": [
+   "Both coil ends A and D run to the same point at the centre of the ring instead of one to each half",
+   "Battery polarity is not marked, so the current direction A-B-C-D cannot be checked against the supply",
+   "The coil is drawn in perspective, so it is hard to read as a rectangle"
+  ],
+  "verdict": "minor",
+  "reason": "Force directions are right for B to the right and current A to B to C to D (F down on AB, up on CD), but the coil leads do not clearly join the two ring halves and the supply polarity is not shown.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "phy23-s2--1db7f80f": {
+  "id": "phy23-s2--1db7f80f",
+  "labels": [
+   "voltage (V) or current (A) -> vertical axis",
+   "time (s) -> horizontal axis",
+   "peak value V0 or I0 -> dot at the top of the first peak, dashed line to the axis",
+   "r.m.s. value V0/sqrt2 or I0/sqrt2 -> dashed line at about 0.71 of the peak",
+   "T -> double arrow between two successive downward zero crossings",
+   "period T for one complete cycle -> the same arrow"
+  ],
+  "differences": [
+   "None found. The rms line sits at about 0.71 of the peak height and T spans exactly one cycle"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy23-s2--9007d21a": {
+  "id": "phy23-s2--9007d21a",
+  "labels": [
+   "N pole -> left magnet block",
+   "S pole -> right magnet block",
+   "coil -> top side of the orange coil",
+   "axis of rotation -> the axle line",
+   "slip rings (x2) -> the two ovals on the axle",
+   "carbon brush (x2) -> the small squares under each ring",
+   "load -> box wired to both brushes"
+  ],
+  "differences": [
+   "Slip rings are small and sit at the end of the axle, but both are clearly separate rings, each joined to one coil end",
+   "No field direction arrow, which the cue does not ask for"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy23-s3--191b0bc0": {
+  "id": "phy23-s3--191b0bc0",
+  "labels": [
+   "primary coil -> blue coil on the left limb",
+   "secondary coil -> green coil on the right limb",
+   "iron core -> the grey rectangular frame",
+   "a.c. supply -> sine symbol on the primary circuit",
+   "load -> resistor box on the secondary circuit",
+   "make-and-break switch -> switch in the d.c. circuit",
+   "d.c. supply -> battery in the d.c. circuit",
+   "galvanometer -> G in the secondary circuit"
+  ],
+  "differences": [
+   "None found. Coils are on opposite limbs of a closed core and the two circuits are drawn separately"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy24-s1--e25b335b": {
+  "id": "phy24-s1--e25b335b",
+  "labels": [
+   "evacuated tube -> the rounded outline",
+   "filament cathode -> the zigzag filament",
+   "metal anode -> the vertical plate",
+   "microammeter -> the uA circle in the anode wire",
+   "ammeter -> the A circle in the heater circuit",
+   "low-voltage supply -> the cell below the filament",
+   "reversing switch -> the crossed box",
+   "high-voltage supply -> the battery with + at the top",
+   "note: + terminal joined to the anode"
+  ],
+  "differences": [
+   "None found. The heater loop is separate, the anode circuit returns to the cathode via a shared wire, and the reversing switch is in series"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy24-s2--da802050": {
+  "id": "phy24-s2--da802050",
+  "labels": [
+   "incident light -> the three orange arrows",
+   "window -> the plate on the left side of the tube",
+   "cathode -> the plate just inside the window",
+   "anode -> the small plate on the right",
+   "microammeter -> the uA circle in the cathode wire",
+   "variable supply -> the variable cell in the anode wire"
+  ],
+  "differences": [
+   "Supply polarity is not marked, which fits a reversible supply and is not required by the cue"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy24-s3--ed8e8b9c": {
+  "id": "phy24-s3--ed8e8b9c",
+  "labels": [
+   "light -> the orange arrows entering the window",
+   "vacuum -> the interior of the tube",
+   "anode -> the vertical rod",
+   "cathode (photocathode) -> the curved blue plate on the right",
+   "photoelectrons -> the green arrows from cathode to anode",
+   "microammeter -> the uA circle in the top wire",
+   "battery -> the cell on the right with + at the top"
+  ],
+  "differences": [
+   "None found. The cathode is concave towards the anode and window, electrons travel from cathode to anode, and + is wired to the anode through the microammeter"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy25-s1--30c6d626": {
+  "id": "phy25-s1--30c6d626",
+  "labels": [
+   "nucleus (protons and neutrons) -> the small circle at the centre with four coloured dots",
+   "energy levels -> the middle orbit",
+   "electron orbits -> the outer orbit",
+   "energy levels note: each orbit has a fixed energy"
+  ],
+  "differences": [
+   "The red and blue dots in the nucleus have no key to say which are protons and which are neutrons",
+   "Energy levels and electron orbits both point to circles with no energy ordering shown"
+  ],
+  "verdict": "minor",
+  "reason": "Substance is right, but the nucleus dots are unlabelled by type and the energy-level leader points to just one orbit.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "phy25-s1--8052f137": {
+  "id": "phy25-s1--8052f137",
+  "labels": [
+   "lead box -> the U-shaped box on the left",
+   "alpha source -> dot inside the box",
+   "narrow opening -> gap in the right side of the box",
+   "thin gold foil -> the vertical plate",
+   "zinc sulfide screen -> the circular arc",
+   "microscope -> the box at the right of the arc",
+   "straight through -> blue arrow",
+   "small deflection -> orange arrow",
+   "large deflection -> green arrow",
+   "rebound -> red arrow back towards the source side"
+  ],
+  "differences": [
+   "Alpha paths are straight lines, a normal textbook simplification",
+   "Vacuum is not shown, though the cue does not ask for it"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy25-s2--612579db": {
+  "id": "phy25-s2--612579db",
+  "labels": [
+   "housing -> the rounded outer box",
+   "semiconductor -> the grey block inside",
+   "contacts -> the two dark end strips (both leader lines)",
+   "counter -> the box at the right",
+   "supply -> the cell at the bottom"
+  ],
+  "differences": [
+   "The semiconductor is a single block with no p and n regions, although the context calls it a reverse-biased p-n junction",
+   "Supply polarity is not marked, so reverse bias is not shown"
+  ],
+  "verdict": "minor",
+  "reason": "All requested parts are labelled correctly, but the p-n junction and reverse-bias polarity that the notes describe are not shown.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "phy26-s1--c4548aee": {
+  "id": "phy26-s1--c4548aee",
+  "labels": [
+   "2H -> point at A=2, 1.1 MeV",
+   "4He -> point at A=4, 7.1",
+   "56Fe -> peak at A=56, 8.8",
+   "235U -> end point A=235, 7.6",
+   "fusion releases energy -> arrow pointing right (towards Fe) on light side",
+   "fission releases energy -> arrow pointing left (towards Fe) on heavy side"
+  ],
+  "differences": [
+   "none found; values and arrow directions match notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy26-s3--927b5228": {
+  "id": "phy26-s3--927b5228",
+  "labels": [
+   "control rods -> two rods entering core from top",
+   "moderator -> blue region around fuel rods",
+   "reactor core -> inner box",
+   "shielding -> outer box",
+   "fuel rods -> grey rods in core",
+   "coolant -> orange loop",
+   "steam generator -> box with coil",
+   "steam -> arrow up to turbine",
+   "turbine -> trapezoid",
+   "generator -> G circle"
+  ],
+  "differences": [
+   "no water feed to steam generator or condenser, acceptable simplification"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy3-s1--1eda4632": {
+  "id": "phy3-s1--1eda4632",
+  "labels": [
+   "N -> arrow perpendicular out of slope",
+   "mg -> vertical down arrow",
+   "mg sin theta -> dashed component down slope",
+   "mg cos theta -> dashed component into slope perpendicular",
+   "theta -> base angle and angle between mg and perpendicular"
+  ],
+  "differences": [
+   "none found; parallelogram closes correctly"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy3-s1--747a2809": {
+  "id": "phy3-s1--747a2809",
+  "labels": [
+   "F1 -> right balance",
+   "F2 -> left balance",
+   "F3 -> lower balance",
+   "theta1, theta2 -> arcs around ring",
+   "R -> diagonal of parallelogram",
+   "F3 -> opposite to R"
+  ],
+  "differences": [
+   "theta1 and theta2 share one near-full circle arc with no clear boundaries so which angle is which is ambiguous"
+  ],
+  "verdict": "minor",
+  "reason": "angles theta1/theta2 are drawn as one ambiguous arc; otherwise physics is correct (R equal and opposite to F3).",
+  "final": "minor",
+  "set": "rest"
+ },
+ "phy4-s1--164c38e3": {
+  "id": "phy4-s1--164c38e3",
+  "labels": [
+   "Scale (N) -> 0-5 scale",
+   "Hook -> circle below balance",
+   "Mass -> block m",
+   "Weight -> downward arrow from mass"
+  ],
+  "differences": [
+   "none found; pointer reads 3 N"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy4-s2--159dd23d": {
+  "id": "phy4-s2--159dd23d",
+  "labels": [
+   "gradient = g -> dashed tangent at origin",
+   "terminal velocity -> horizontal dashed asymptote",
+   "Speed (m s-1) y-axis, Time (s) x-axis"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy5-s1--4a64eb9e": {
+  "id": "phy5-s1--4a64eb9e",
+  "labels": [
+   "String -> string holding solid",
+   "Measuring cylinder -> cylinder wall",
+   "Water level after -> solid blue line",
+   "Water level before -> dashed line lower",
+   "Solid -> submerged irregular solid",
+   "Regular block -> block on pan",
+   "Electronic balance -> balance base"
+  ],
+  "differences": [
+   "none found; after level higher than before"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy5-s1--82d153e4": {
+  "id": "phy5-s1--82d153e4",
+  "labels": [
+   "Surface -> liquid top",
+   "h -> surface to point in both tanks",
+   "arrows -> up, down, left, right at point in left tank",
+   "same pressure at same depth -> dashed line joining the two points at equal depth"
+  ],
+  "differences": [
+   "none found"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy6-s1--f5ee3dd0": {
+  "id": "phy6-s1--f5ee3dd0",
+  "labels": [
+   "timer -> top box",
+   "photo-gates -> boxes either side",
+   "Velcro pads -> end of A facing B and end of B facing A",
+   "trolley A/B -> boxes on wheels",
+   "runway -> bar under trolleys",
+   "metre stick -> ruled bar below runway",
+   "compressed spring -> zigzag between A and B"
+  ],
+  "differences": [
+   "in explosion set-up only trolley A has a card for the photo-gate, B has none so its speed cannot be timed"
+  ],
+  "verdict": "minor",
+  "reason": "explosion trolley B lacks a card for its photo-gate; everything else correctly labelled.",
+  "final": "minor",
+  "set": "rest"
+ },
+ "phy7-s3--7aba1cc1": {
+  "id": "phy7-s3--7aba1cc1",
+  "labels": [
+   "points -> five sample data points matching notes",
+   "best-fit line -> blue line through origin, gradient 18.5",
+   "gradient 2g -> dashed line steeper (19.6)"
+  ],
+  "differences": [
+   "none found; points and gradients agree with notes"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy8-s1--2e6a16bb": {
+  "id": "phy8-s1--2e6a16bb",
+  "labels": [
+   "Lines further apart far away -> outer part of an upper-left inward arrow",
+   "Lines closer together near the surface -> lower-left inward arrow near the Earth",
+   "Earth -> circle",
+   "Uniform field -> four parallel evenly spaced downward arrows",
+   "Surface -> rectangle under the arrows"
+  ],
+  "differences": [
+   "arrows radial inwards, converge towards the surface; uniform patch has parallel downward arrows"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy8-s2--533e2826": {
+  "id": "phy8-s2--533e2826",
+  "labels": [
+   "electromagnet -> box at top of stand arm",
+   "ball -> circle under magnet",
+   "metre stick -> vertical scale beside stand",
+   "s -> double arrow from bottom of ball to top of trapdoor",
+   "timer -> box wired to magnet and trapdoor",
+   "trapdoor -> plate on lower arm",
+   "retort stand -> base",
+   "landing pad -> pad on bench beside base"
+  ],
+  "differences": [
+   "landing pad is offset slightly but below the trapdoor edge"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
+ },
+ "phy9-s1--beb362c8": {
+  "id": "phy9-s1--beb362c8",
+  "labels": [
+   "direction of rotation -> arc arrow around axis top",
+   "person -> figure standing on equator",
+   "Earth's axis -> vertical line through Earth",
+   "normal reaction N -> arrow pointing outward (up) from person",
+   "weight mg -> arrow pointing towards Earth's centre"
+  ],
+  "differences": [
+   "rotation arc direction is west to east as seen from above (anticlockwise), correct"
+  ],
+  "verdict": "pass",
+  "reason": "ok",
+  "final": "pass",
+  "set": "rest"
  }
 }

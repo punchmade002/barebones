@@ -1,13 +1,13 @@
 <svg viewBox="0 0 720 350" role="img" aria-label="Pencil drawings of onion epidermis cells with wall, membrane, cytoplasm, vacuole and nucleus, and of two cheek cells with membrane, cytoplasm and nucleus, each at x400 magnification.">
 <!-- onion: 2x2 grid of cells, each 110 x 100 -->
 <g id="onion">
-<path class="f2" fill-rule="evenodd" d="M176,66 h98 v88 h-98 z M188,78 h74 v64 h-74 z"/>
-<path class="f2" fill-rule="evenodd" d="M286,66 h98 v88 h-98 z M298,78 h74 v64 h-74 z"/>
-<path class="f2" fill-rule="evenodd" d="M176,166 h98 v88 h-98 z M188,178 h74 v64 h-74 z"/>
-<path class="f2" fill-rule="evenodd" d="M286,166 h98 v88 h-98 z M298,178 h74 v64 h-74 z"/>
+<path class="f2" fill-rule="evenodd" d="M173,63 h104 v94 h-104 z M188,78 h74 v64 h-74 z"/>
+<path class="f2" fill-rule="evenodd" d="M283,63 h104 v94 h-104 z M298,78 h74 v64 h-74 z"/>
+<path class="f2" fill-rule="evenodd" d="M173,163 h104 v94 h-104 z M188,178 h74 v64 h-74 z"/>
+<path class="f2" fill-rule="evenodd" d="M283,163 h104 v94 h-104 z M298,178 h74 v64 h-74 z"/>
 <g class="thin" fill="none">
-<rect x="176" y="66" width="98" height="88"/><rect x="286" y="66" width="98" height="88"/>
-<rect x="176" y="166" width="98" height="88"/><rect x="286" y="166" width="98" height="88"/>
+<rect x="173" y="63" width="104" height="94"/><rect x="283" y="63" width="104" height="94"/>
+<rect x="173" y="163" width="104" height="94"/><rect x="283" y="163" width="104" height="94"/>
 <rect x="188" y="78" width="74" height="64" rx="6"/><rect x="298" y="78" width="74" height="64" rx="6"/>
 <rect x="188" y="178" width="74" height="64" rx="6"/><rect x="298" y="178" width="74" height="64" rx="6"/>
 </g>

@@ -36,7 +36,7 @@ cards = []
 for j in sorted(jobs, key=lambda j: (j['subject'], j['id'])):
     svg = open(f'{D}/svg/{j["file"]}').read()
     r = res.get(j['id']); f = FLAGS.get(j['id'])
-    if r: r = {**r, 'verdict': r['final'], 'reason': r.get('adjudication', r['reason'])}
+    if r: r = {**r, 'verdict': 'fixed' if 'FIXED' in r.get('adjudication', '') else r['final'], 'reason': r.get('adjudication', r['reason'])}
     tags = (f'<span class="v {r["verdict"]}">checked: {r["verdict"]}</span>' if r else '') + \
            (f'<span class="v flag">flag</span>' if f else '')
     notes = (f'<p class="why">{html.escape(r["reason"])}</p>' if r and r['verdict'] != 'pass' else '') + \
@@ -65,7 +65,7 @@ article{{background:var(--card);border:1px solid var(--bd);border-radius:14px;pa
 header{{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;margin-bottom:10px}}
 h2{{font-size:17px;margin:0}} .sub{{margin:2px 0 0;color:var(--mu);font-size:13px}}
 .v{{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;margin-left:4px;white-space:nowrap}}
-.pass{{background:#d8f3e3;color:#17643a}} .minor{{background:#fdecc8;color:#7a4b00}} .wrong{{background:#f9d6d2;color:#8e1f13}} .flag{{background:#e7defa;color:#4b2a8c}}
+.pass{{background:#d8f3e3;color:#17643a}} .minor{{background:#fdecc8;color:#7a4b00}} .wrong{{background:#f9d6d2;color:#8e1f13}} .fixed{{background:#d6e6fb;color:#1d4f91}} .flag{{background:#e7defa;color:#4b2a8c}}
 .why{{font-size:13px;margin:0 0 8px;color:var(--mu)}}
 .cue{{color:var(--mu);font-size:13px;border-top:1px solid var(--bd);padding-top:10px;margin:12px 0 0}}
 {css}
@@ -73,10 +73,10 @@ h2{{font-size:17px;margin:0}} .sub{{margin:2px 0 0;color:var(--mu);font-size:13p
 :root[data-theme=light] .dg{{--ink:#1f2328;--soft:#eef2f6;--a1:#2f6fd6;--a2:#d9822b;--a3:#2e9e5b;--a4:#c0392b;--muted:#6b7280}}
 </style></head><body><main>
 <h1>Notes diagrams: 333 drawn</h1>
-<p class="lead">A seeded random 333 of the 867 drawable "Diagram:" cues, drawn by Sonnet. A blind random 60 were accuracy-checked
-(after my review: 1 wrong, now fixed; 6 minor). Purple "flag" marks known problems the drawers reported: invented data, facts from memory, crude maps.</p>
+<p class="lead">A seeded random 333 of the 867 drawable "Diagram:" cues, drawn by Sonnet. All 333 were checked by a blind Sonnet checker, then I reviewed its flags:
+11 were wrong (all now fixed, blue "fixed"), 38 minor. Purple "flag" marks known problems the drawers reported: invented data, facts from memory, crude maps.</p>
 <nav><button data-k="" data-v="" class="on">All</button>{btns}
-<button data-k="c" data-v="any">Checked (60)</button><button data-k="c" data-v="minor">Minor</button><button data-k="f" data-v="1">Flagged ({len(FLAGS)})</button>
+<button data-k="c" data-v="fixed">Fixed (11)</button><button data-k="c" data-v="minor">Minor</button><button data-k="f" data-v="1">Flagged ({len(FLAGS)})</button>
 <button onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark'">Light / dark</button></nav>
 {''.join(cards)}
 </main><script>

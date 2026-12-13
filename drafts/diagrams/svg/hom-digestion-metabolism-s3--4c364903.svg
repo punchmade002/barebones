@@ -1,12 +1,12 @@
 <svg viewBox="0 0 720 540" role="img" aria-label="The digestive system with the mouth, stomach, liver, gall bladder, pancreas, small intestine and hepatic portal vein labelled.">
 <path class="fl" d="M235,285 Q300,270 380,295 Q460,300 475,290 Q470,310 380,312 Q290,312 235,300 Z"/>
 <path class="fl" d="M330,150 Q220,130 160,160 Q150,190 200,215 Q270,215 325,200 Z"/>
-<ellipse class="fl" cx="280" cy="230" rx="8" ry="12"/>
+<path class="thin" fill="none" d="M280,242 Q296,292 360,302"/><ellipse class="fl" cx="280" cy="230" rx="8" ry="12"/>
 <ellipse class="fl" cx="360" cy="60" rx="28" ry="14"/>
 <rect class="fl" x="355" y="74" width="10" height="88"/>
 <path class="fl" d="M365,160 Q420,160 430,215 Q435,275 385,285 Q345,290 335,255 Q325,225 355,215 L355,160 Z"/>
 <path class="a3" d="M240,500 L240,335 L480,335 L480,500 Z"/>
-<path class="a2" d="M360,312 L360,350 L430,350 Q448,350 448,366 Q448,382 430,382 L290,382 Q272,382 272,398 Q272,414 290,414 L430,414 Q448,414 448,430 Q448,446 430,446 L290,446 Q272,446 272,462 Q272,478 290,478 L340,478"/>
+<path class="a2" d="M372,284 Q362,296 360,312 L360,350 L430,350 Q448,350 448,366 Q448,382 430,382 L290,382 Q272,382 272,398 Q272,414 290,414 L430,414 Q448,414 448,430 Q448,446 430,446 L290,446 Q272,446 272,462 Q272,478 290,478 L340,478"/>
 <path class="a4" d="M272,398 L200,398 L200,224"/>
 <polygon class="s4" points="200,212 194,226 206,226"/>
 <text x="290" y="64" text-anchor="end">mouth</text>

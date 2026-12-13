@@ -26,6 +26,12 @@
    - **`phy12-s3` periscope was wrong:** the mirrors weren't parallel and light came back out on the object's side. **Fixed.**
    - **The buttercup half-flower is weak.**
 
+6. **Full check of the other 273** (same blind checker, brief tightened to trace rays/flows and test facts not in the notes; 28 Sonnet jobs, about 1.0M tokens measured from agent usage):
+   - Checker said 231 pass, 39 minor, 3 wrong. All 3 wrongs were real: carbon-cycle photosynthesis arrow backwards, parallel circuit short-circuited, conductor not at 90° to B. **Fixed.**
+   - I opened 11 of the 39 minors; 7 were really wrong: onion cells drawn plasmolysed, fermenter probes above the liquid, AFC nearly straight, interference point contradicting the notes, two digestive systems with the stomach not joined to the intestine, U-valley floor not deepened. **All fixed.** The other 28 minors I did not open (mostly unclear leaders, crude glyphs, missing non-essential parts).
+   - **All 333 now: 12 errors found and fixed (incl. the periscope), 38 minor, 284 pass.**
+   - Lesson: about 1 in 5 of the checker's "minor" verdicts hides a real error, and it missed 1 real error in 54 passes in the sample. Expect a few (a guess: 3–6) undetected errors among the 284 passes.
+
 All accuracy judgements are model-judged, not checked by a subject expert.
 
 ## Problems outside the random sample (from drawers' own reports): 22 flagged in the gallery
