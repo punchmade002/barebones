@@ -1,0 +1,15 @@
+/* Theme for notes diagrams. SVGs use only these classes, never fixed colours. */
+.dg{--ink:#1f2328;--soft:#eef2f6;--a1:#2f6fd6;--a2:#d9822b;--a3:#2e9e5b;--a4:#c0392b;--muted:#6b7280;color:var(--ink)}
+@media (prefers-color-scheme:dark){.dg:not(.light){--ink:#e6e8eb;--soft:#232a33;--a1:#6ea8ff;--a2:#f0a35a;--a3:#5cc98a;--a4:#ff7b6b;--muted:#9aa3ad}}
+.dg svg{width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif}
+.dg text{fill:var(--ink);font-size:14px}
+.dg text.sm{font-size:12px}.dg text.b{font-weight:600}.dg text.mu{fill:var(--muted)}
+.dg .ln{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dg .thin{fill:none;stroke:var(--ink);stroke-width:1}
+.dg .lead{fill:none;stroke:var(--muted);stroke-width:1}
+.dg .dash{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}
+.dg .fl{fill:var(--soft);stroke:var(--ink);stroke-width:2}
+.dg .a1{fill:none;stroke:var(--a1);stroke-width:2.5}.dg .a2{fill:none;stroke:var(--a2);stroke-width:2.5}
+.dg .a3{fill:none;stroke:var(--a3);stroke-width:2.5}.dg .a4{fill:none;stroke:var(--a4);stroke-width:2.5}
+.dg .f1{fill:var(--a1);opacity:.25}.dg .f2{fill:var(--a2);opacity:.25}.dg .f3{fill:var(--a3);opacity:.25}.dg .f4{fill:var(--a4);opacity:.25}
+.dg .solid{fill:var(--ink);stroke:none}

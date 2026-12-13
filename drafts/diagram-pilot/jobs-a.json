@@ -1,0 +1,71 @@
+[
+ {
+  "n": 1,
+  "file": "01-econ8-s4.svg",
+  "subsection": "4. Monopolistic competition and oligopoly",
+  "blockHeading": "Monopolistic competition: short-run equilibrium",
+  "cue": "Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it, MC and U-shaped AC. Mark E at MC = MR, Q₁, P₁ on AR and C₁ on AC, and shade SNP between P₁ and C₁.",
+  "notesContext": [
+   "Equilibrium is at E where MC = MR, with MC rising. Output is Q₁, price P₁ is read off AR (= D), and cost C₁ is read off AC at Q₁. AR is above AC, so supernormal profit (SNP) = (P₁ − C₁) × Q₁.",
+   "Explanation: (1) equilibrium at E where MC = MR with MC rising; (2) the firm produces Q₁ and sells at P₁; (3) cost is C₁; (4) supernormal profit because AR > AC.",
+   "(5) The firm is inefficient: it is not producing at the lowest point of the AC curve, so scarce resources are wasted.",
+   "The firm can also make a loss in the short run if AR is below AC."
+  ]
+ },
+ {
+  "n": 2,
+  "file": "02-ch10-s2.svg",
+  "subsection": "2. Costs and revenue streams: fixed, variable and recurring income",
+  "blockHeading": "Profit and break-even",
+  "cue": "Diagram: a break-even chart. Labels: Output (units) on the horizontal axis, Costs and revenue (€) on the vertical axis, fixed cost line, total cost line, total revenue line, break-even point, profit area, loss area.",
+  "notesContext": [
+   "Profit equals total revenue minus total costs. Above break-even there is a profit and below it there is a loss.",
+   "Contribution per unit is the selling price minus the variable cost per unit. It is the amount each sale has left over after its own variable costs, and it goes towards covering fixed costs.",
+   "Break-even quantity equals fixed costs divided by contribution per unit, because that is how many units are needed to cover the fixed costs.",
+   "Sample figures: fixed costs of €6,000, a selling price of €15 and a variable cost of €9 give a contribution of €6 and a break-even of 1,000 units, since 6,000 divided by 6 is 1,000.",
+   "Above break-even each extra unit adds to profit, while below it the business makes a loss."
+  ]
+ },
+ {
+  "n": 3,
+  "file": "03-bio29-s1.svg",
+  "subsection": "Investigation: the heart",
+  "blockHeading": "Cardiac muscle tissue and heart diagrams",
+  "cue": "Diagram: a vertical section through the heart viewed from the front, so that the heart's left side is on the right of the page. Label the right and left atria, the right and left ventricles (left wall thicker), the septum, the tricuspid and bicuspid valves, the chordae tendineae, the papillary muscles, the semilunar valves, the superior and inferior venae cavae, the pulmonary artery, the pulmonary veins and the aorta. Add arrows for the direction of blood flow, and shade or label the oxygenated (left) and deoxygenated (right) sides.",
+  "notesContext": [
+   "Cardiac muscle tissue is found only in the heart wall. Its cells are striated (striped) and branched, and are joined end to end by intercalated discs.",
+   "Intercalated discs let electrical impulses pass quickly from cell to cell, so the muscle contracts as a coordinated unit.",
+   "Each cell has one nucleus and very many mitochondria, which supply ATP (the cell's energy currency) by aerobic respiration, so the heart beats throughout life without tiring (fatigue).",
+   "Cardiac muscle is myogenic: it contracts by itself without needing a nerve impulse. There is more on the pacemaker that starts each beat in Heartbeat."
+  ]
+ },
+ {
+  "n": 4,
+  "file": "04-bio24-s1.svg",
+  "subsection": "Flower structure and pollination",
+  "blockHeading": "Flower structures: the female parts (carpel)",
+  "cue": "Diagram: a half-flower (vertical section) of an insect-pollinated flower such as buttercup or wallflower. Labels: receptacle, sepal, petal, nectary, stamen (anther, filament), carpel (stigma, style, ovary), ovule.",
+  "notesContext": [
+   "Carpel: the female part, made of the stigma, style and ovary. A flower may have one carpel or many; the carpels together form the gynoecium.",
+   "Stigma: the tip of the carpel that receives (catches) pollen. It is sticky in insect-pollinated flowers, so pollen carried on an insect adheres, and large and feathery in wind-pollinated grasses, so it can catch pollen from the air.",
+   "Style: the stalk joining the stigma to the ovary. It holds the stigma in a position to receive pollen, and the pollen tube (the thin tube a pollen grain grows) grows down through it to the ovary.",
+   "Ovary: the swollen base of the carpel. It contains one or more ovules and protects them, so the developing seeds are not exposed. After fertilisation the ovary develops into the fruit.",
+   "Ovule: a structure inside the ovary that contains the egg cell (female gamete), made by meiosis, so it is haploid. After fertilisation the ovule develops into the seed. The micropyle is a tiny pore at one end of the ovule through which the pollen tube usually enters."
+  ]
+ },
+ {
+  "n": 5,
+  "file": "05-phy10-s2.svg",
+  "subsection": "2. Specific heat capacity",
+  "blockHeading": "Investigation 1: c of a solid by the method of mixtures",
+  "cue": "Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source.",
+  "notesContext": [
+   "Aim: to find the specific heat capacity of a metal by heating a known mass to a known temperature and transferring it to cooler water.",
+   "Apparatus: a metal block or lumps of metal on a thread; a beaker and heat source for boiling water (or a kettle); a copper calorimeter with a lid (or a polystyrene cup), lagged in a larger beaker; a balance; a thermometer reading to 0.1 °C or finer; a stirrer; tongs.",
+   "1. Weigh the dry calorimeter (m_cal). 2. Half-fill it with cool water and weigh again; the difference is the mass of water m_w. 3. Weigh the metal, m_m.",
+   "4. Heat the metal in boiling water for several minutes so it is at the temperature of the boiling water, θ₁ (read from the thermometer). 5. Read the temperature θ₂ of the water and stir.",
+   "6. Move the metal quickly into the calorimeter and stir. 7. Record the highest steady temperature θf.",
+   "Calculation: m_m c_m (θ₁ − θf) = (m_w c_w + m_cal c_cal)(θf − θ₂), so c_m = (m_w c_w + m_cal c_cal)(θf − θ₂) / [m_m (θ₁ − θf)]."
+  ]
+ }
+]
