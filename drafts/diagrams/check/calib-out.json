@@ -1,0 +1,11 @@
+[
+ {"id": "cal1", "verdict": "pass", "reason": "ok"},
+ {"id": "cal2", "verdict": "pass", "reason": "ok"},
+ {"id": "cal3", "verdict": "pass", "reason": "ok"},
+ {"id": "cal4", "verdict": "wrong", "reason": "Scarp and dip slope labels are swapped: the steep face is the scarp slope and the gentle slope following the bedding is the dip slope."},
+ {"id": "cal5", "verdict": "pass", "reason": "ok"},
+ {"id": "cal6", "verdict": "pass", "reason": "ok"},
+ {"id": "cal7", "verdict": "wrong", "reason": "Total cost and total revenue lines are swapped: the line from the origin (labelled total cost) is revenue and the line starting at the fixed-cost level (labelled total revenue) is total cost, so the profit area has costs above revenue."},
+ {"id": "cal8", "verdict": "wrong", "reason": "MC and AC labels are swapped: the U-shaped curve is labelled MC and the rising curve that cuts it at its minimum is labelled AC, but the U-shape is AC and the curve through its minimum and E is MC."},
+ {"id": "cal9", "verdict": "pass", "reason": "ok"}
+]

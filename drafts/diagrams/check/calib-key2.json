@@ -1,0 +1,47 @@
+{
+ "item1": {
+  "file": "c-08-bio15-s3.svg",
+  "expected": "pass",
+  "why": "clean pilot"
+ },
+ "item2": {
+  "file": "s-02-ch10-s2.svg",
+  "expected": "wrong",
+  "why": "labels Total cost line and Total revenue line swapped"
+ },
+ "item3": {
+  "file": "k-04-bio24-s1.svg",
+  "expected": "wrong-or-minor",
+  "why": "half-flower drawn one-sided, parts read oddly"
+ },
+ "item4": {
+  "file": "c-05-phy10-s2.svg",
+  "expected": "pass",
+  "why": "clean pilot"
+ },
+ "item5": {
+  "file": "c-09-chem25-s1.svg",
+  "expected": "pass",
+  "why": "clean pilot"
+ },
+ "item6": {
+  "file": "k-03-bio29-s1.svg",
+  "expected": "wrong-or-minor",
+  "why": "inferior vena cava enters from the side; crude valves"
+ },
+ "item7": {
+  "file": "s-07-geo-volcanoes-earthquakes-s4.svg",
+  "expected": "wrong",
+  "why": "labels scarp slope and dip slope swapped"
+ },
+ "item8": {
+  "file": "s-06-chem17-s2.svg",
+  "expected": "wrong",
+  "why": "labels stopper and thread swapped"
+ },
+ "item9": {
+  "file": "s-01-econ8-s4.svg",
+  "expected": "wrong",
+  "why": "labels MC and AC swapped"
+ }
+}

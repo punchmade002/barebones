@@ -7,6 +7,16 @@ false, so be strict: pass only what a subject teacher would let a student copy i
 Your job file is a JSON array. Each item gives `png` (the rendered diagram — open it with Read), `cue`
 (what the diagram was asked to show) and `context` (the notes it sits beside). Check every item.
 
+## Work method (required)
+Before any verdict, write out for yourself every label in the image and the exact thing its leader line
+touches ("stopper -> the cork sealing the flask neck"). Zoom in mentally on small labels near each other:
+swapped neighbouring labels are the commonest fault and the easiest to miss. Then, for anatomy, cells,
+organs, flowers or any natural structure, picture the standard Leaving Cert textbook drawing and list every
+way this one differs from it: where vessels/tubes enter and leave, how many of each part, which side a part
+is on, whether a structure that should be symmetrical or whole is drawn in full. Each real difference is at
+least `minor`; one that misplaces a part is `wrong`. A diagram with no differences found should be rare for
+anatomy, so look twice before passing one.
+
 ## For each diagram, check in this order
 1. **Every label**: follow each leader line to where it ends. Is it on the right part? A label on the wrong
    structure, or two labels swapped, is **wrong**.
@@ -30,5 +40,5 @@ Do not mark down style, colour, neatness or simplification that a textbook schem
 
 ## Output
 Write a JSON array to the `out` path your task names, one object per item, in order:
-`{"id": "...", "verdict": "pass|minor|wrong", "reason": "one sentence naming the specific fault, or 'ok'"}`
+`{"id": "...", "labels": ["label -> what its line touches", ...], "differences": ["...", ...], "verdict": "pass|minor|wrong", "reason": "one sentence naming the specific fault, or 'ok'"}`
 Write nothing else.
