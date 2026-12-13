@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="A test tube of ethanoic acid with sodium carbonate, with a delivery tube carrying the gas into a second test tube of limewater.">
+<path class="f1" d="M140,220V310Q140,340 165,340Q190,340 190,310V220Z"/>
+<path class="ln" d="M140,150V310Q140,340 165,340Q190,340 190,310V150"/>
+<path class="fl" d="M142,322Q165,296 188,322Q188,338 165,339Q142,338 142,322Z"/>
+<path class="fl" d="M142,140H188L184,164H146Z"/>
+<circle class="thin" cx="155" cy="285" r="4"/>
+<circle class="thin" cx="175" cy="262" r="5"/>
+<circle class="thin" cx="160" cy="240" r="3"/>
+<circle class="thin" cx="178" cy="293" r="3"/>
+<path class="f1" d="M491,250V315Q491,344 525,344Q559,344 559,315V250Z"/>
+<path class="ln" d="M490,220V315Q490,345 525,345Q560,345 560,315V220"/>
+<polyline class="ln" points="165,150 165,105 525,105 525,310"/>
+<circle class="thin" cx="520" cy="322" r="4"/>
+<circle class="thin" cx="533" cy="300" r="4"/>
+<circle class="thin" cx="518" cy="280" r="3"/>
+<circle class="thin" cx="530" cy="262" r="3"/>
+<text x="110" y="255" text-anchor="end">ethanoic acid</text>
+<line class="lead" x1="116" y1="250" x2="142" y2="250"/>
+<text x="110" y="330" text-anchor="end">sodium carbonate</text>
+<line class="lead" x1="116" y1="326" x2="150" y2="326"/>
+<text x="345" y="78" text-anchor="middle">delivery tube</text>
+<line class="lead" x1="345" y1="84" x2="345" y2="103"/>
+<text x="600" y="285">limewater</text>
+<line class="lead" x1="594" y1="280" x2="556" y2="280"/>
+</svg>

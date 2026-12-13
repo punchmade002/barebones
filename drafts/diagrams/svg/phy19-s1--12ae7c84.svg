@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A circuit loop of a cell, lamp and switch with a conventional current arrow leaving the positive terminal and an electron flow arrow in the opposite direction.">
+<path class="ln" d="M240,190 L240,120 L342,120"/>
+<path class="ln" d="M378,120 L540,120 L540,320 L390,320"/>
+<path class="ln" d="M330,320 L240,320 L240,205"/>
+<line class="ln" x1="220" y1="190" x2="260" y2="190"/>
+<line class="ln" x1="228" y1="205" x2="252" y2="205" stroke-width="6"/>
+<circle class="fl" cx="360" cy="120" r="18"/>
+<path class="thin" d="M347,107 L373,133 M373,107 L347,133"/>
+<circle class="solid" cx="330" cy="320" r="4"/>
+<circle class="solid" cx="390" cy="320" r="4"/>
+<path class="ln" d="M330,320 L384,296"/>
+<text x="275" y="196">+</text>
+<text x="275" y="218">−</text>
+<text x="200" y="202" text-anchor="end">cell</text>
+<text x="410" y="108">lamp</text>
+<text x="360" y="355" text-anchor="middle">switch</text>
+<path class="a1" d="M270,92 L322,92"/>
+<polygon class="s1" points="334,92 322,86 322,98"/>
+<text x="270" y="78">conventional current</text>
+<path class="a2" d="M322,148 L276,148"/>
+<polygon class="s2" points="264,148 276,142 276,154"/>
+<text x="264" y="176">electron flow</text>
+</svg>

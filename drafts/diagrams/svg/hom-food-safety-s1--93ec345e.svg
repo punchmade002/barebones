@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A yeast cell showing the cell wall, cell membrane, nucleus, vacuole and granular cytoplasm.">
+<ellipse class="fl" cx="360" cy="210" rx="130" ry="100"/>
+<ellipse class="f3 thin" cx="360" cy="210" rx="121" ry="91"/>
+<circle class="fl" cx="318" cy="190" r="28"/>
+<circle class="solid" cx="322" cy="194" r="6"/>
+<ellipse class="f1 thin" cx="410" cy="238" rx="40" ry="32"/>
+<circle class="solid" cx="300" cy="250" r="2.5"/>
+<circle class="solid" cx="330" cy="268" r="2.5"/>
+<circle class="solid" cx="360" cy="255" r="2.5"/>
+<circle class="solid" cx="285" cy="225" r="2.5"/>
+<circle class="solid" cx="385" cy="180" r="2.5"/>
+<circle class="solid" cx="440" cy="190" r="2.5"/>
+<circle class="solid" cx="372" cy="150" r="2.5"/>
+<circle class="solid" cx="350" cy="285" r="2.5"/>
+<circle class="solid" cx="465" cy="225" r="2.5"/>
+<text x="150" y="120" text-anchor="end">cell wall</text>
+<path class="lead" d="M156,116 L270,142"/>
+<text x="150" y="320" text-anchor="end">cell membrane</text>
+<path class="lead" d="M156,316 L278,278"/>
+<text x="560" y="150">nucleus</text>
+<path class="lead" d="M554,146 L343,184"/>
+<text x="560" y="240">vacuole</text>
+<path class="lead" d="M554,236 L450,238"/>
+<text x="560" y="330">granular cytoplasm</text>
+<path class="lead" d="M554,326 L362,256"/>
+</svg>

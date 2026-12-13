@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A U-tube of potassium iodide solution with phenolphthalein and platinum electrodes: brown iodine forms at the anode (+) and a pink colour with hydrogen bubbles at the cathode (−).">
+<path class="f2" d="M240,140H300V280Q300,310 360,310V370Q240,370 240,280Z"/>
+<path class="f4" d="M360,310Q420,310 420,280V140H480V280Q480,370 360,370Z"/>
+<path class="ln" d="M240,90V280Q240,370 360,370Q480,370 480,280V90"/>
+<path class="ln" d="M300,90V280Q300,310 360,310Q420,310 420,280V90"/>
+<rect class="fl" x="262" y="60" width="16" height="240"/>
+<rect class="fl" x="442" y="60" width="16" height="240"/>
+<polyline class="ln" points="270,60 270,30 330,30"/>
+<polyline class="ln" points="390,30 450,30 450,60"/>
+<rect class="fl" x="330" y="12" width="60" height="36"/>
+<text x="360" y="35" text-anchor="middle" class="sm">d.c.</text>
+<text x="306" y="24" class="b">+</text>
+<text x="396" y="24" class="b">−</text>
+<circle class="thin" cx="432" cy="250" r="4"/>
+<circle class="thin" cx="468" cy="215" r="4"/>
+<circle class="thin" cx="430" cy="190" r="3"/>
+<circle class="thin" cx="470" cy="260" r="3"/>
+<circle class="thin" cx="468" cy="170" r="3"/>
+<circle class="thin" cx="432" cy="155" r="4"/>
+<text x="200" y="215" text-anchor="end" class="b">Anode (+)</text>
+<text x="200" y="233" text-anchor="end">brown iodine</text>
+<line class="lead" x1="206" y1="222" x2="252" y2="222"/>
+<text x="530" y="205" class="b">Cathode (−)</text>
+<text x="530" y="223">pink colour and</text>
+<text x="530" y="241">hydrogen bubbles</text>
+<line class="lead" x1="524" y1="212" x2="472" y2="212"/>
+<text x="200" y="75" text-anchor="end">platinum electrode</text>
+<line class="lead" x1="206" y1="70" x2="262" y2="70"/>
+<text x="360" y="415" text-anchor="middle">potassium iodide solution with phenolphthalein</text>
+<line class="lead" x1="360" y1="396" x2="360" y2="342"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Vertical section of a sea cave joined to a vertical joint that opens at the cliff top as a blowhole.">
+<rect class="f1" x="60" y="265" width="140" height="75"/>
+<path class="thin" d="M60,265 Q80,258 100,265 T140,265 T180,265 L200,265"/>
+<path class="ln" d="M60,340 L200,340"/>
+<path class="fl ln" d="M200,100 L332,100 L332,244 Q265,240 200,252 Z"/>
+<path class="fl ln" d="M348,100 L560,100 L560,340 L200,340 L200,330 L385,330 Q412,295 395,262 Q375,246 348,244 Z"/>
+<path class="dash" d="M340,100 L340,244"/>
+<text x="340" y="70" text-anchor="middle">blowhole</text>
+<path class="lead" d="M340,76 L340,98"/>
+<text x="450" y="70" text-anchor="middle">cliff top</text>
+<path class="lead" d="M450,76 L450,98"/>
+<text x="590" y="170">vertical joint</text>
+<path class="lead" d="M584,166 L344,166"/>
+<text x="590" y="300">cave</text>
+<path class="lead" d="M584,296 L390,296"/>
+<text x="60" y="245">sea</text>
+<path class="lead" d="M80,252 L90,270"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="An enveloped virus enters a host cell by fusion or endocytosis, new virus particles are assembled inside, and one leaves by budding, taking host membrane as its new envelope.">
+<ellipse class="fl ln" cx="420" cy="290" rx="235" ry="165"/>
+<circle class="fl ln" cx="80" cy="120" r="32"/>
+<polygon class="f3 thin" points="92,120 86,130.4 74,130.4 68,120 74,109.6 86,109.6"/>
+<path class="thin" d="M112,120 L121,120 M102.6,142.6 L109,149 M80,152 L80,161 M57.4,142.6 L51,149 M48,120 L39,120 M57.4,97.4 L51,91 M80,88 L80,79 M102.6,97.4 L109,91"/>
+<path class="a1" d="M116,152 L185,217"/>
+<polygon class="s1" points="190,222 180.9,219.8 187.1,213.2"/>
+<polygon class="f3 thin" points="252,268 246,278.4 234,278.4 228,268 234,257.6 246,257.6"/>
+<circle class="solid" cx="240" cy="268" r="3"/>
+<path class="a3" d="M270,285 L420,312"/>
+<polygon class="s3" points="425,313 414,317 415,308"/>
+<g class="f3 thin">
+<polygon points="492,310 486,320.4 474,320.4 468,310 474,299.6 486,299.6"/>
+<polygon points="527,335 521,345.4 509,345.4 503,335 509,324.6 521,324.6"/>
+<polygon points="540,290 534,300.4 522,300.4 516,290 522,279.6 534,279.6"/>
+</g>
+<g class="solid"><circle cx="480" cy="310" r="3"/><circle cx="515" cy="335" r="3"/><circle cx="528" cy="290" r="3"/></g>
+<path class="a3" d="M562,300 L615,292"/>
+<polygon class="s3" points="621,291 611,296 610,287"/>
+<circle class="fl ln" cx="668" cy="290" r="26"/>
+<polygon class="f3 thin" points="680,290 674,300.4 662,300.4 656,290 662,279.6 674,279.6"/>
+<circle class="solid" cx="668" cy="290" r="3"/>
+<g class="lead">
+<path d="M80,52 L80,78"/>
+<path d="M118,222 L148,184"/>
+<path d="M130,445 L248,404"/>
+<path d="M330,480 L500,340"/>
+<path d="M668,232 L668,262"/>
+<path d="M640,470 L664,318"/>
+</g>
+<text x="80" y="46" text-anchor="middle">enveloped virus</text>
+<text x="15" y="214">entry by fusion</text>
+<text x="15" y="232">or endocytosis</text>
+<text x="20" y="460">host cell membrane</text>
+<text x="330" y="500" text-anchor="middle">new viruses assembled</text>
+<text x="668" y="226" text-anchor="middle">budding</text>
+<text x="700" y="490" text-anchor="end">host membrane forms</text>
+<text x="700" y="508" text-anchor="end">the new envelope</text>
+</svg>
