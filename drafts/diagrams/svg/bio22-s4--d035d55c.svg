@@ -1,0 +1,76 @@
+<svg viewBox="0 0 720 500" role="img" aria-label="The lytic cycle of a bacteriophage in five stages arranged in a loop: attachment, DNA injection, copying of phage DNA and protein synthesis, assembly of new phages, and bursting of the cell.">
+<text class="b" x="55" y="50">1 Attachment</text>
+<text class="b" x="285" y="50">2 Injection</text>
+<text class="b" x="515" y="50">3 Synthesis</text>
+<text class="b" x="515" y="312">4 Assembly</text>
+<text class="b" x="285" y="312">5 Lysis (cell bursts)</text>
+<!-- flow arrows -->
+<line class="ln" x1="215" y1="175" x2="268" y2="175"/><polygon class="solid" points="277,175 267,170 267,180"/>
+<line class="ln" x1="445" y1="175" x2="498" y2="175"/><polygon class="solid" points="507,175 497,170 497,180"/>
+<line class="ln" x1="640" y1="232" x2="640" y2="310"/><polygon class="solid" points="640,320 635,310 645,310"/>
+<line class="ln" x1="505" y1="375" x2="454" y2="375"/><polygon class="solid" points="445,375 455,370 455,380"/>
+<path class="ln" fill="none" d="M277,375 H30 V175 H42"/><polygon class="solid" points="51,175 41,170 41,180"/>
+<text class="sm mu" x="40" y="366">new phages infect other cells</text>
+
+<!-- 1 attachment -->
+<rect class="ln fl" x="55" y="130" width="150" height="90" rx="24"/>
+<rect class="thin" fill="none" x="60" y="135" width="140" height="80" rx="20"/>
+<ellipse class="a2" fill="none" cx="130" cy="180" rx="34" ry="18"/>
+<g transform="translate(130,101)">
+<polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/>
+<rect class="ln fl" x="-3" y="0" width="6" height="18"/>
+<path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/>
+<path class="a1" fill="none" stroke-width="1.5" d="M-7,-14 q3,-5 5,0 t5,0 t4,0 M-7,-6 q3,-5 5,0 t5,0 t4,0"/>
+</g>
+<text x="62" y="96" text-anchor="middle">phage</text>
+<line class="lead" x1="86" y1="92" x2="115" y2="92"/>
+<text x="105" y="258" text-anchor="middle">bacterial cell wall</text>
+<line class="lead" x1="105" y1="244" x2="105" y2="221"/>
+<text x="250" y="258" text-anchor="middle">bacterial chromosome</text>
+<line class="lead" x1="225" y1="244" x2="152" y2="194"/>
+
+<!-- 2 injection -->
+<rect class="ln fl" x="285" y="130" width="150" height="90" rx="24"/>
+<rect class="thin" fill="none" x="290" y="135" width="140" height="80" rx="20"/>
+<ellipse class="a2" fill="none" cx="400" cy="185" rx="26" ry="16"/>
+<g transform="translate(360,101)">
+<polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/>
+<rect class="ln fl" x="-3" y="0" width="6" height="18"/>
+<path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/>
+</g>
+<path class="a1" fill="none" stroke-width="2" d="M360,138 q-8,8 0,16 t0,16 t0,16"/>
+<text x="450" y="96" text-anchor="middle">phage DNA</text>
+<line class="lead" x1="425" y1="102" x2="366" y2="160"/>
+
+<!-- 3 synthesis -->
+<rect class="ln fl" x="515" y="130" width="150" height="90" rx="24"/>
+<rect class="thin" fill="none" x="520" y="135" width="140" height="80" rx="20"/>
+<ellipse class="a2" fill="none" cx="550" cy="180" rx="18" ry="11"/>
+<path class="a1" fill="none" stroke-width="2" d="M582,160 q6,-8 12,0 t12,0 t12,0"/>
+<path class="a1" fill="none" stroke-width="2" d="M582,178 q6,-8 12,0 t12,0 t12,0"/>
+<path class="a1" fill="none" stroke-width="2" d="M582,196 q6,-8 12,0 t12,0 t12,0"/>
+<circle class="solid" cx="640" cy="158" r="3"/><circle class="solid" cx="648" cy="170" r="3"/>
+<circle class="solid" cx="638" cy="182" r="3"/><circle class="solid" cx="648" cy="194" r="3"/>
+<circle class="solid" cx="636" cy="203" r="3"/>
+
+<!-- 4 assembly -->
+<rect class="ln fl" x="515" y="330" width="150" height="90" rx="24"/>
+<rect class="thin" fill="none" x="520" y="335" width="140" height="80" rx="20"/>
+<g transform="translate(545,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(575,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(605,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(635,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<text x="590" y="470" text-anchor="middle">new phages</text>
+<line class="lead" x1="590" y1="455" x2="588" y2="388"/>
+
+<!-- 5 lysis -->
+<path class="ln" fill="none" d="M340,330 H309 Q285,330 285,354 V396 Q285,420 309,420 H330"/>
+<path class="ln" fill="none" d="M390,420 H411 Q435,420 435,396 V385"/>
+<path class="ln" fill="none" d="M435,350 Q435,330 411,330 H380"/>
+<g transform="translate(325,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(360,366) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(398,372) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(325,452) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(360,458) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+<g transform="translate(395,452) scale(.5)"><polygon class="ln fl" points="-8,-20 8,-20 14,-10 8,0 -8,0 -14,-10"/><rect class="ln fl" x="-3" y="0" width="6" height="18"/><path class="thin" fill="none" d="M0,18 L-12,29 M0,18 L12,29 M0,18 L0,30"/></g>
+</svg>

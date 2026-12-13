@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Positive feedback loop at birth: the baby's head stretches the cervix, nerve impulses go to the brain, the pituitary releases oxytocin, the uterus contracts more strongly and the cycle repeats until birth ends the loop.">
+<rect class="ln fl" x="225" y="30" width="210" height="56"/>
+<text x="330" y="55" text-anchor="middle">Baby's head stretches</text>
+<text x="330" y="73" text-anchor="middle">the cervix</text>
+<rect class="ln fl" x="490" y="172" width="210" height="56"/>
+<text x="595" y="197" text-anchor="middle">Nerve impulses</text>
+<text x="595" y="215" text-anchor="middle">to the brain</text>
+<rect class="ln fl" x="225" y="314" width="210" height="56"/>
+<text x="330" y="339" text-anchor="middle">Pituitary releases</text>
+<text x="330" y="357" text-anchor="middle">oxytocin</text>
+<rect class="ln fl" x="20" y="172" width="210" height="56"/>
+<text x="125" y="197" text-anchor="middle">Uterus contracts</text>
+<text x="125" y="215" text-anchor="middle">more strongly</text>
+<path class="a1" fill="none" d="M435,58 C530,58 595,80 595,152"/><polygon class="s1" points="595,172 589,152 601,152"/>
+<path class="a1" fill="none" d="M595,228 C595,320 530,342 455,342"/><polygon class="s1" points="435,342 455,336 455,348"/>
+<path class="a1" fill="none" d="M225,342 C150,342 125,320 125,248"/><polygon class="s1" points="125,228 119,248 131,248"/>
+<path class="a1" fill="none" d="M125,172 C125,80 150,58 205,58"/><polygon class="s1" points="225,58 205,52 205,64"/>
+<!-- exit -->
+<line class="dash" x1="330" y1="86" x2="330" y2="152"/><polygon class="solid" points="330,162 325,152 335,152"/>
+<rect class="ln f4" x="245" y="162" width="170" height="76"/>
+<text x="330" y="188" text-anchor="middle">Baby is born:</text>
+<text x="330" y="206" text-anchor="middle">stretching stops,</text>
+<text x="330" y="224" text-anchor="middle">loop ends</text>
+</svg>

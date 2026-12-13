@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="A food chain of four trophic levels with energy arrows that narrow at each level, heat lost from every level, and nutrients cycling from all levels to decomposers and back to producers.">
+<!-- boxes -->
+<rect class="ln fl" x="20" y="120" width="110" height="60"/>
+<text x="75" y="145" text-anchor="middle">Producer</text>
+<rect class="ln fl" x="210" y="120" width="110" height="60"/>
+<text x="265" y="145" text-anchor="middle">Primary</text><text x="265" y="163" text-anchor="middle">consumer</text>
+<rect class="ln fl" x="400" y="120" width="110" height="60"/>
+<text x="455" y="145" text-anchor="middle">Secondary</text><text x="455" y="163" text-anchor="middle">consumer</text>
+<rect class="ln fl" x="590" y="120" width="110" height="60"/>
+<text x="645" y="145" text-anchor="middle">Tertiary</text><text x="645" y="163" text-anchor="middle">consumer</text>
+<!-- energy, narrowing -->
+<polygon class="f2 thin" points="130,132 188,132 188,124 210,150 188,176 188,168 130,168"/>
+<polygon class="f2 thin" points="320,139 380,139 380,133 400,150 380,167 380,161 320,161"/>
+<polygon class="f2 thin" points="510,145 572,145 572,141 590,150 572,159 572,155 510,155"/>
+<!-- heat -->
+<line class="a4" x1="75" y1="118" x2="75" y2="82"/><polygon class="s4" points="75,72 70,84 80,84"/>
+<line class="a4" x1="265" y1="118" x2="265" y2="82"/><polygon class="s4" points="265,72 260,84 270,84"/>
+<line class="a4" x1="455" y1="118" x2="455" y2="82"/><polygon class="s4" points="455,72 450,84 460,84"/>
+<line class="a4" x1="645" y1="118" x2="645" y2="82"/><polygon class="s4" points="645,72 640,84 650,84"/>
+<text class="sm" x="75" y="62" text-anchor="middle">heat</text>
+<text class="sm" x="265" y="62" text-anchor="middle">heat</text>
+<text class="sm" x="455" y="62" text-anchor="middle">heat</text>
+<text class="sm" x="645" y="62" text-anchor="middle">heat</text>
+<!-- nutrients -->
+<path class="a3" fill="none" d="M110,180 V250 H670 V180 M290,180 V250 M480,180 V250 M360,250 V288"/>
+<polygon class="s3" points="360,300 355,288 365,288"/>
+<rect class="ln fl" x="280" y="300" width="160" height="50"/>
+<text x="360" y="330" text-anchor="middle">Decomposers</text>
+<path class="a3" fill="none" d="M280,325 H40 V190"/><polygon class="s3" points="40,180 35,192 45,192"/>
+<text class="sm" x="350" y="276" text-anchor="end">nutrients in dead bodies and waste</text>
+<text class="sm" x="48" y="350">nutrients absorbed again</text>
+<!-- legend -->
+<rect class="f2 thin" x="30" y="391" width="22" height="12"/>
+<text class="sm" x="60" y="401">energy passed on (narrows)</text>
+<line class="a4" x1="250" y1="397" x2="280" y2="397"/>
+<text class="sm" x="288" y="401">heat lost</text>
+<line class="a3" x1="380" y1="397" x2="410" y2="397"/>
+<text class="sm" x="418" y="401">nutrients cycle</text>
+</svg>

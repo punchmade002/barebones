@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 370" role="img" aria-label="Fertilisation in three steps: a sperm digests through the zona pellucida, the sperm nucleus (n) enters the egg beside the egg nucleus (n), and the two nuclei fuse to form the zygote nucleus (2n).">
+<text class="b" x="120" y="28" text-anchor="middle">1 Sperm reaches egg</text>
+<text class="b" x="360" y="28" text-anchor="middle">2 Sperm nucleus enters</text>
+<text class="b" x="600" y="28" text-anchor="middle">3 Nuclei fuse</text>
+<line class="ln" x1="214" y1="210" x2="258" y2="210"/><polygon class="solid" points="268,210 258,205 258,215"/>
+<line class="ln" x1="454" y1="210" x2="498" y2="210"/><polygon class="solid" points="508,210 498,205 498,215"/>
+<!-- panel 1 -->
+<circle class="thin f2" cx="120" cy="210" r="86"/>
+<circle class="ln fl" cx="120" cy="210" r="70"/>
+<circle class="ln f1" cx="120" cy="210" r="17"/>
+<text class="sm" x="120" y="215" text-anchor="middle">n</text>
+<path class="ln" fill="none" d="M120,108 q-8,-10 0,-20 t0,-20 t0,-20"/>
+<ellipse class="ln f1" cx="120" cy="122" rx="8" ry="13"/>
+<ellipse class="thin f2" cx="120" cy="131" rx="6" ry="4"/>
+<text x="75" y="345" text-anchor="middle">zona pellucida</text>
+<line class="lead" x1="80" y1="330" x2="65" y2="267"/>
+<!-- panel 2 -->
+<circle class="thin f2" cx="360" cy="210" r="86"/>
+<circle class="ln fl" cx="360" cy="210" r="70"/>
+<circle class="ln f1" cx="333" cy="224" r="17"/>
+<text class="sm" x="333" y="229" text-anchor="middle">n</text>
+<circle class="ln f3" cx="390" cy="190" r="12"/>
+<text class="sm" x="390" y="195" text-anchor="middle">n</text>
+<text x="310" y="345" text-anchor="middle">egg nucleus</text>
+<line class="lead" x1="320" y1="330" x2="332" y2="242"/>
+<text x="440" y="345" text-anchor="middle">sperm nucleus</text>
+<line class="lead" x1="425" y1="330" x2="393" y2="203"/>
+<!-- panel 3 -->
+<circle class="thin f2" cx="600" cy="210" r="86"/>
+<circle class="ln fl" cx="600" cy="210" r="70"/>
+<ellipse class="ln f1" cx="600" cy="210" rx="30" ry="22"/>
+<text class="sm" x="600" y="215" text-anchor="middle">2n</text>
+<text x="600" y="345" text-anchor="middle">zygote</text>
+<line class="lead" x1="610" y1="330" x2="640" y2="248"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 390" role="img" aria-label="Flow chart of the menstrual cycle feedback loop: the pituitary sends FSH and LH to the ovary, the ovary sends oestrogen and progesterone to the endometrium, oestrogen gives positive feedback (+) to LH and progesterone gives negative feedback (-) to FSH and LH.">
+<rect class="ln fl" x="30" y="190" width="140" height="70"/>
+<text class="b" x="100" y="230" text-anchor="middle">Pituitary</text>
+<rect class="ln fl" x="290" y="190" width="140" height="70"/>
+<text class="b" x="360" y="230" text-anchor="middle">Ovary</text>
+<rect class="ln fl" x="560" y="190" width="140" height="70"/>
+<text class="b" x="630" y="230" text-anchor="middle">Endometrium</text>
+<!-- forward arrows -->
+<line class="ln" x1="170" y1="225" x2="272" y2="225"/><polygon class="solid" points="290,225 272,219 272,231"/>
+<text x="230" y="214" text-anchor="middle">FSH and LH</text>
+<line class="ln" x1="430" y1="212" x2="542" y2="212"/><polygon class="solid" points="560,212 542,206 542,218"/>
+<text class="sm" x="495" y="204" text-anchor="middle">oestrogen</text>
+<line class="ln" x1="430" y1="246" x2="542" y2="246"/><polygon class="solid" points="560,246 542,240 542,252"/>
+<text class="sm" x="495" y="238" text-anchor="middle">progesterone</text>
+<text class="sm mu" x="630" y="282" text-anchor="middle">lining builds up,</text>
+<text class="sm mu" x="630" y="298" text-anchor="middle">then is shed</text>
+<!-- positive feedback -->
+<path class="a3" fill="none" d="M360,190 V115 H100 V172"/><polygon class="s3" points="100,190 94,172 106,172"/>
+<circle class="ln fl" cx="230" cy="115" r="12"/>
+<text class="b" x="230" y="120" text-anchor="middle">+</text>
+<text x="230" y="92" text-anchor="middle">oestrogen: more LH (LH surge)</text>
+<!-- negative feedback -->
+<path class="a4" fill="none" d="M360,260 V335 H100 V278"/><polygon class="s4" points="100,260 94,278 106,278"/>
+<circle class="ln fl" cx="230" cy="335" r="12"/>
+<text class="b" x="230" y="340" text-anchor="middle">−</text>
+<text x="230" y="368" text-anchor="middle">progesterone: less FSH and LH</text>
+</svg>

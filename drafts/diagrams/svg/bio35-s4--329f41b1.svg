@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="A four-lane sequencing gel with lanes A, C, G and T, wells at the negative electrode at the top and the positive electrode at the bottom, read from the shortest fragment at the bottom to the longest at the top, beside a template with growing strands each stopped one base later.">
+<g text-anchor="middle">
+<text class="b" x="215" y="68">A</text><text class="b" x="265" y="68">C</text><text class="b" x="315" y="68">G</text><text class="b" x="365" y="68">T</text>
+<line class="ln" x1="190" y1="82" x2="390" y2="82"/>
+<line class="ln" x1="190" y1="448" x2="390" y2="448"/>
+<rect class="fl" x="190" y="90" width="200" height="350"/>
+<g class="thin" fill="none"><rect x="201" y="90" width="28" height="16"/><rect x="251" y="90" width="28" height="16"/><rect x="301" y="90" width="28" height="16"/><rect x="351" y="90" width="28" height="16"/></g>
+<g class="solid">
+<rect x="201" y="406" width="28" height="8"/>
+<rect x="351" y="366" width="28" height="8"/>
+<rect x="301" y="326" width="28" height="8"/>
+<rect x="251" y="286" width="28" height="8"/>
+<rect x="251" y="246" width="28" height="8"/>
+<rect x="301" y="206" width="28" height="8"/>
+<rect x="351" y="166" width="28" height="8"/>
+<rect x="201" y="126" width="28" height="8"/>
+</g>
+<text class="sm" x="178" y="86" text-anchor="end">− negative electrode</text>
+<text class="sm" x="178" y="452" text-anchor="end">+ positive electrode</text>
+<text class="sm" x="150" y="118" text-anchor="end">wells</text><line class="lead" x1="156" y1="114" x2="201" y2="100"/>
+<text class="sm" x="150" y="138" text-anchor="end">longest fragment</text><line class="lead" x1="156" y1="134" x2="201" y2="130"/>
+<text class="sm" x="150" y="194" text-anchor="end">lanes</text><line class="lead" x1="156" y1="190" x2="215" y2="190"/>
+<text class="sm" x="150" y="254" text-anchor="end">bands</text><line class="lead" x1="156" y1="250" x2="251" y2="250"/>
+<text class="sm" x="150" y="414" text-anchor="end">shortest fragment</text><line class="lead" x1="156" y1="410" x2="201" y2="410"/>
+<line class="ln" x1="412" y1="428" x2="412" y2="118"/><polygon class="solid" points="406,120 418,120 412,108"/>
+<text class="sm b" x="448" y="104">sequence</text>
+<g class="b">
+<text x="448" y="415">A</text><text x="448" y="375">T</text><text x="448" y="335">G</text><text x="448" y="295">C</text><text x="448" y="255">C</text><text x="448" y="215">G</text><text x="448" y="175">T</text><text x="448" y="135">A</text>
+</g>
+<text class="sm" x="400" y="480" text-anchor="start">read from bottom (shortest) to top</text>
+
+<text class="sm" x="520" y="70" text-anchor="start">template strand</text>
+<text class="sm" x="496" y="95" text-anchor="end">3′</text>
+<text x="520 541 562 583 604 625 646 667" y="95" text-anchor="start">TACGGCAT</text>
+<text class="sm" x="680" y="95" text-anchor="start">5′</text>
+<g class="f1"><rect x="517" y="398" width="19" height="17"/></g>
+<g class="f4"><rect x="538" y="358" width="19" height="17"/></g>
+<g class="f3"><rect x="559" y="318" width="19" height="17"/></g>
+<g class="f2"><rect x="580" y="278" width="19" height="17"/></g>
+<g class="f2"><rect x="601" y="238" width="19" height="17"/></g>
+<g class="f3"><rect x="622" y="198" width="19" height="17"/></g>
+<g class="f4"><rect x="643" y="158" width="19" height="17"/></g>
+<g class="f1"><rect x="664" y="118" width="19" height="17"/></g>
+<g text-anchor="start"><text x="520" y="415">A</text>
+<text x="520 541" y="375">AT</text>
+<text x="520 541 562" y="335">ATG</text>
+<text x="520 541 562 583" y="295">ATGC</text>
+<text x="520 541 562 583 604" y="255">ATGCC</text>
+<text x="520 541 562 583 604 625" y="215">ATGCCG</text>
+<text x="520 541 562 583 604 625 646" y="175">ATGCCGT</text>
+<text x="520 541 562 583 604 625 646 667" y="135">ATGCCGTA</text></g>
+<text class="sm" x="400" y="505" text-anchor="start">new strands, each stopped one base later</text>
+</g>
+</svg>
