@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 580" role="img" aria-label="Bond dipole arrows on CO2, CCl4, H2O and NH3: the dipoles cancel in linear CO2 and tetrahedral CCl4, which are non-polar, but add up in V-shaped H2O and pyramidal NH3, which are polar.">
+<rect class="thin" fill="none" x="20" y="20" width="330" height="250"/>
+<rect class="thin" fill="none" x="370" y="20" width="330" height="250"/>
+<rect class="thin" fill="none" x="20" y="290" width="330" height="250"/>
+<rect class="thin" fill="none" x="370" y="290" width="330" height="250"/>
+<text class="b" x="36" y="46">Carbon dioxide, CO₂ (linear)</text>
+<text class="b" x="386" y="46">Tetrachloromethane, CCl₄ (tetrahedral)</text>
+<text class="b" x="36" y="316">Water, H₂O (V-shaped)</text>
+<text class="b" x="386" y="316">Ammonia, NH₃ (pyramidal)</text>
+<!-- CO2 -->
+<g class="ln"><line x1="95" y1="126" x2="170" y2="126"/><line x1="95" y1="134" x2="170" y2="134"/><line x1="200" y1="126" x2="275" y2="126"/><line x1="200" y1="134" x2="275" y2="134"/></g>
+<text class="b" font-size="18" x="80" y="136" text-anchor="middle">O</text>
+<text class="b" font-size="18" x="185" y="136" text-anchor="middle">C</text>
+<text class="b" font-size="18" x="290" y="136" text-anchor="middle">O</text>
+<line class="a1" x1="175" y1="95" x2="104" y2="95"/><polygon class="s1" points="98,95 108,90 108,100"/>
+<line class="a1" x1="195" y1="95" x2="266" y2="95"/><polygon class="s1" points="272,95 262,90 262,100"/>
+<text class="b" x="185" y="250" text-anchor="middle">Non-polar: dipoles cancel</text>
+<!-- CCl4 -->
+<line class="a1" x1="530" y1="136" x2="530" y2="108"/><polygon class="s1" points="530,102 525.5,111 534.5,111"/>
+<line class="a1" x1="519.5" y1="159.3" x2="486" y2="189"/><polygon class="s1" points="480.7,193.7 490.4,191.1 484.4,184.3"/>
+<line class="a1" x1="540.5" y1="159.3" x2="574" y2="189"/><polygon class="s1" points="579.3,193.7 569.6,191.1 575.6,184.3"/>
+<line class="a1 dash" x1="541.6" y1="142.2" x2="570" y2="123"/><polygon class="s1" points="575.9,119.4 570.9,128.1 565.9,120.7"/>
+<text class="b" font-size="18" x="530" y="156" text-anchor="middle">C</text>
+<text class="b" font-size="16" x="530" y="90" text-anchor="middle">Cl</text>
+<text class="b" font-size="16" x="468" y="212" text-anchor="middle">Cl</text>
+<text class="b" font-size="16" x="592" y="212" text-anchor="middle">Cl</text>
+<text class="b" font-size="16" x="596" y="114" text-anchor="middle">Cl</text>
+<text class="b" x="535" y="250" text-anchor="middle">Non-polar: dipoles cancel</text>
+<!-- H2O -->
+<line class="a1" x1="133.5" y1="431.5" x2="170" y2="395"/><polygon class="s1" points="175.1,389.9 171.9,399.5 165.5,393.1"/>
+<line class="a1" x1="236.5" y1="431.5" x2="200" y2="395"/><polygon class="s1" points="194.9,389.9 198.1,399.5 204.5,393.1"/>
+<text class="b" font-size="18" x="185" y="386" text-anchor="middle">O</text>
+<text class="b" font-size="16" x="125" y="446" text-anchor="middle">H</text>
+<text class="b" font-size="16" x="245" y="446" text-anchor="middle">H</text>
+<line class="a2" x1="300" y1="460" x2="300" y2="406"/><polygon class="s2" points="300,398 295,408 305,408"/>
+<text class="sm" x="300" y="482" text-anchor="middle">net dipole</text>
+<text class="b" x="185" y="520" text-anchor="middle">Polar: dipoles add up</text>
+<!-- NH3 -->
+<line class="a1" x1="482.1" y1="425.3" x2="520" y2="391"/><polygon class="s1" points="524.1,385.4 520.7,394.9 514.5,388.3"/>
+<line class="a1" x1="587.9" y1="425.3" x2="550" y2="391"/><polygon class="s1" points="545.9,385.4 549.3,394.9 555.5,388.3"/>
+<line class="a1" x1="543.5" y1="451.1" x2="537" y2="397"/><polygon class="s1" points="536.7,389.9 542.2,398.4 533.2,399.4"/>
+<text class="b" font-size="18" x="535" y="381" text-anchor="middle">N</text>
+<text class="b" font-size="16" x="472" y="441" text-anchor="middle">H</text>
+<text class="b" font-size="16" x="598" y="441" text-anchor="middle">H</text>
+<text class="b" font-size="16" x="545" y="471" text-anchor="middle">H</text>
+<line class="a2" x1="655" y1="460" x2="655" y2="406"/><polygon class="s2" points="655,398 650,408 660,408"/>
+<text class="sm" x="655" y="482" text-anchor="middle">net dipole</text>
+<text class="b" x="535" y="520" text-anchor="middle">Polar: dipoles add up</text>
+<text class="mu sm" x="360" y="563" text-anchor="middle">Each arrow points to the more electronegative atom (δ−) at the end of a polar bond.</text>
+</svg>

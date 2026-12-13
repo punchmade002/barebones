@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 600" role="img" aria-label="Two glucose units join by condensation to make maltose through a glycosidic link, releasing water; below, a straight chain and a branched chain of glucose units show polysaccharides.">
+<text class="b" x="20" y="34">Disaccharide: glucose + glucose → maltose + water</text>
+<polygon class="fl" points="90,100 75,126 45,126 30,100 45,74 75,74"/><text class="sm" x="60" y="104" text-anchor="middle">glucose</text>
+<text x="115" y="106" text-anchor="middle" class="b">+</text>
+<polygon class="fl" points="200,100 185,126 155,126 140,100 155,74 185,74"/><text class="sm" x="170" y="104" text-anchor="middle">glucose</text>
+<line class="ln" x1="225" y1="100" x2="295" y2="100"/><polygon class="solid" points="302,100 292,95 292,105"/>
+<text class="sm" x="262" y="86" text-anchor="middle">condensation</text>
+<polygon class="fl" points="410,100 395,126 365,126 350,100 365,74 395,74"/><text class="sm" x="380" y="104" text-anchor="middle">glucose</text>
+<line class="ln" x1="410" y1="100" x2="433" y2="100"/><line class="ln" x1="447" y1="100" x2="470" y2="100"/>
+<text class="b" x="440" y="105" text-anchor="middle">O</text>
+<polygon class="fl" points="530,100 515,126 485,126 470,100 485,74 515,74"/><text class="sm" x="500" y="104" text-anchor="middle">glucose</text>
+<text class="b" x="550" y="106" text-anchor="middle">+</text>
+<text class="b" x="590" y="106" text-anchor="middle">H₂O</text>
+<text class="sm" x="440" y="160" text-anchor="middle">glycosidic link</text>
+<line class="lead" x1="440" y1="148" x2="440" y2="110"/>
+<text class="sm" x="620" y="160" text-anchor="middle">water released</text>
+<line class="lead" x1="600" y1="148" x2="592" y2="115"/>
+<text class="b" x="440" y="200" text-anchor="middle">maltose</text>
+<line class="thin" x1="20" y1="225" x2="700" y2="225"/>
+<text class="b" x="20" y="256">Polysaccharide: many glucose units, water lost at each link</text>
+<!-- straight chain -->
+<line class="ln dash" x1="40" y1="310" x2="22" y2="310"/><line class="ln dash" x1="460" y1="310" x2="440" y2="310"/>
+<g class="ln">
+<line x1="80" y1="310" x2="100" y2="310"/><line x1="140" y1="310" x2="160" y2="310"/><line x1="200" y1="310" x2="220" y2="310"/><line x1="260" y1="310" x2="280" y2="310"/><line x1="320" y1="310" x2="340" y2="310"/><line x1="380" y1="310" x2="400" y2="310"/><line x1="440" y1="310" x2="460" y2="310"/>
+</g>
+<g class="fl">
+<polygon points="80,310 70,327 50,327 40,310 50,293 70,293"/><polygon points="140,310 130,327 110,327 100,310 110,293 130,293"/><polygon points="200,310 190,327 170,327 160,310 170,293 190,293"/><polygon points="260,310 250,327 230,327 220,310 230,293 250,293"/><polygon points="320,310 310,327 290,327 280,310 290,293 310,293"/><polygon points="380,310 370,327 350,327 340,310 350,293 370,293"/><polygon points="440,310 430,327 410,327 400,310 410,293 430,293"/>
+</g>
+<g class="sm" text-anchor="middle"><text x="60" y="314">G</text><text x="120" y="314">G</text><text x="180" y="314">G</text><text x="240" y="314">G</text><text x="300" y="314">G</text><text x="360" y="314">G</text><text x="420" y="314">G</text></g>
+<text class="sm" x="485" y="314">straight chain</text>
+<line class="lead" x1="482" y1="310" x2="464" y2="310"/>
+<!-- branched chain -->
+<line class="ln dash" x1="40" y1="420" x2="22" y2="420"/><line class="ln dash" x1="460" y1="420" x2="440" y2="420"/>
+<g class="ln">
+<line x1="80" y1="420" x2="100" y2="420"/><line x1="140" y1="420" x2="160" y2="420"/><line x1="200" y1="420" x2="220" y2="420"/><line x1="260" y1="420" x2="280" y2="420"/><line x1="320" y1="420" x2="340" y2="420"/><line x1="380" y1="420" x2="400" y2="420"/><line x1="440" y1="420" x2="460" y2="420"/>
+<line x1="180" y1="437" x2="180" y2="459"/><line x1="180" y1="493" x2="180" y2="515"/>
+</g>
+<g class="fl">
+<polygon points="80,420 70,437 50,437 40,420 50,403 70,403"/><polygon points="140,420 130,437 110,437 100,420 110,403 130,403"/><polygon points="200,420 190,437 170,437 160,420 170,403 190,403"/><polygon points="260,420 250,437 230,437 220,420 230,403 250,403"/><polygon points="320,420 310,437 290,437 280,420 290,403 310,403"/><polygon points="380,420 370,437 350,437 340,420 350,403 370,403"/><polygon points="440,420 430,437 410,437 400,420 410,403 430,403"/>
+<polygon points="200,476 190,493 170,493 160,476 170,459 190,459"/><polygon points="200,532 190,549 170,549 160,532 170,515 190,515"/>
+</g>
+<g class="sm" text-anchor="middle"><text x="60" y="424">G</text><text x="120" y="424">G</text><text x="180" y="424">G</text><text x="240" y="424">G</text><text x="300" y="424">G</text><text x="360" y="424">G</text><text x="420" y="424">G</text><text x="180" y="480">G</text><text x="180" y="536">G</text></g>
+<text class="sm" x="485" y="424">branched chain</text>
+<line class="lead" x1="482" y1="420" x2="464" y2="420"/>
+<text class="sm" x="235" y="482">branch</text>
+<line class="lead" x1="232" y1="477" x2="206" y2="476"/>
+<text class="mu sm" x="360" y="584" text-anchor="middle">G = glucose unit. Each link between units is a glycosidic link (an –O– bridge).</text>
+</svg>

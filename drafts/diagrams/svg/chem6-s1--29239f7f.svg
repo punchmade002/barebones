@@ -1,0 +1,38 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Three water molecules with delta plus on hydrogen and delta minus on oxygen, and dashed hydrogen bonds from each hydrogen to a lone pair on the oxygen of the next molecule.">
+<g transform="translate(90,0)">
+<g class="ln">
+<line x1="110" y1="250" x2="170" y2="250"/><line x1="110" y1="250" x2="95" y2="308"/>
+<line x1="290" y1="250" x2="342" y2="220"/><line x1="290" y1="250" x2="305" y2="308"/>
+<line x1="450" y1="200" x2="506" y2="180"/><line x1="450" y1="200" x2="455" y2="258"/>
+</g>
+<line class="dash a1" x1="182" y1="250" x2="260" y2="250"/>
+<line class="dash a1" x1="354" y1="222" x2="414" y2="208"/>
+<circle class="solid" cx="268" cy="244" r="2.5"/><circle class="solid" cx="268" cy="256" r="2.5"/>
+<circle class="solid" cx="429" cy="210" r="2.5"/><circle class="solid" cx="426" cy="198" r="2.5"/>
+<circle class="fl" cx="110" cy="250" r="14"/><circle class="f4 thin" cx="110" cy="250" r="14"/><text class="b" x="110" y="255" text-anchor="middle">O</text>
+<circle class="fl" cx="290" cy="250" r="14"/><circle class="f4 thin" cx="290" cy="250" r="14"/><text class="b" x="290" y="255" text-anchor="middle">O</text>
+<circle class="fl" cx="450" cy="200" r="14"/><circle class="f4 thin" cx="450" cy="200" r="14"/><text class="b" x="450" y="205" text-anchor="middle">O</text>
+<circle class="fl" cx="170" cy="250" r="11"/><circle class="f1 thin" cx="170" cy="250" r="11"/><text class="sm" x="170" y="254" text-anchor="middle">H</text>
+<circle class="fl" cx="95" cy="308" r="11"/><circle class="f1 thin" cx="95" cy="308" r="11"/><text class="sm" x="95" y="312" text-anchor="middle">H</text>
+<circle class="fl" cx="342" cy="220" r="11"/><circle class="f1 thin" cx="342" cy="220" r="11"/><text class="sm" x="342" y="224" text-anchor="middle">H</text>
+<circle class="fl" cx="305" cy="308" r="11"/><circle class="f1 thin" cx="305" cy="308" r="11"/><text class="sm" x="305" y="312" text-anchor="middle">H</text>
+<circle class="fl" cx="506" cy="180" r="11"/><circle class="f1 thin" cx="506" cy="180" r="11"/><text class="sm" x="506" y="184" text-anchor="middle">H</text>
+<circle class="fl" cx="455" cy="258" r="11"/><circle class="f1 thin" cx="455" cy="258" r="11"/><text class="sm" x="455" y="262" text-anchor="middle">H</text>
+<text class="sm" x="105" y="226" text-anchor="middle">δ−</text>
+<text class="sm" x="172" y="230" text-anchor="middle">δ+</text>
+<text class="sm" x="95" y="340" text-anchor="middle">δ+</text>
+<text class="sm" x="290" y="226" text-anchor="middle">δ−</text>
+<text class="sm" x="345" y="198" text-anchor="middle">δ+</text>
+<text class="sm" x="305" y="340" text-anchor="middle">δ+</text>
+<text class="sm" x="450" y="176" text-anchor="middle">δ−</text>
+<text class="sm" x="508" y="158" text-anchor="middle">δ+</text>
+<text class="sm" x="455" y="290" text-anchor="middle">δ+</text>
+<text class="sm" x="222" y="192" text-anchor="middle">hydrogen bond</text>
+<line class="lead" x1="222" y1="198" x2="222" y2="246"/>
+<text class="sm" x="388" y="140" text-anchor="middle">hydrogen bond</text>
+<line class="lead" x1="388" y1="146" x2="388" y2="212"/>
+<text class="sm" x="235" y="325" text-anchor="middle">lone pair</text>
+<line class="lead" x1="245" y1="313" x2="266" y2="260"/>
+</g>
+<text class="mu" x="360" y="392" text-anchor="middle">Dashed line = hydrogen bond (between molecules). Solid line = covalent O–H bond.</text>
+</svg>
