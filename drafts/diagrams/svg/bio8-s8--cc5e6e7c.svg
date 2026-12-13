@@ -1,0 +1,32 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A row of five Benedict's test tubes of standards from 0% blue to 1% brick red, with a food tube matched against them.">
+<!-- liquids -->
+<path class="f1" d="M48,190 H92 V300 a22,22 0 0 1 -44,0 Z"/>
+<path class="f3" d="M148,190 H192 V300 a22,22 0 0 1 -44,0 Z"/>
+<path class="f3" d="M248,190 H292 V300 a22,22 0 0 1 -44,0 Z"/><path class="f2" d="M248,190 H292 V300 a22,22 0 0 1 -44,0 Z"/>
+<path class="f2" d="M348,190 H392 V300 a22,22 0 0 1 -44,0 Z"/><path class="f2" d="M348,190 H392 V300 a22,22 0 0 1 -44,0 Z"/>
+<path class="f4" d="M448,190 H492 V300 a22,22 0 0 1 -44,0 Z"/><path class="f4" d="M448,190 H492 V300 a22,22 0 0 1 -44,0 Z"/><path class="f2" d="M448,190 H492 V300 a22,22 0 0 1 -44,0 Z"/>
+<path class="f2" d="M598,190 H642 V300 a22,22 0 0 1 -44,0 Z"/><path class="f2" d="M598,190 H642 V300 a22,22 0 0 1 -44,0 Z"/>
+<!-- tubes -->
+<g class="ln" fill="none">
+<path d="M48,110 V300 a22,22 0 0 0 44,0 V110"/>
+<path d="M148,110 V300 a22,22 0 0 0 44,0 V110"/>
+<path d="M248,110 V300 a22,22 0 0 0 44,0 V110"/>
+<path d="M348,110 V300 a22,22 0 0 0 44,0 V110"/>
+<path d="M448,110 V300 a22,22 0 0 0 44,0 V110"/>
+<path d="M598,110 V300 a22,22 0 0 0 44,0 V110"/>
+</g>
+<!-- match arch -->
+<path class="dash" fill="none" d="M620,100 Q545,30 470,100"/>
+<polygon class="solid" points="470,104 466,92 478,94"/>
+<text x="545" y="48" text-anchor="middle" class="sm">match the colour</text>
+<!-- labels -->
+<g text-anchor="middle">
+<text x="70" y="352" class="b">0%</text><text x="70" y="372" class="sm mu">blue</text>
+<text x="170" y="352" class="b">0.1%</text><text x="170" y="372" class="sm mu">green</text>
+<text x="270" y="352" class="b">0.25%</text><text x="270" y="372" class="sm mu">yellow</text>
+<text x="370" y="352" class="b">0.5%</text><text x="370" y="372" class="sm mu">orange</text>
+<text x="470" y="352" class="b">1%</text><text x="470" y="372" class="sm mu">brick red</text>
+<text x="620" y="352" class="b">food extract</text>
+<text x="270" y="396" class="sm mu">standards after heating (colour scale)</text>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Two energy-distribution curves at temperatures T₁ and a higher T₂, with Ea marked on the energy axis and the area beyond Ea shaded under each curve.">
+<path class="f1" d="M360 372 C400 390 520 398 620 399 L620 400 L360 400 Z"/>
+<path class="f2" d="M360 300 C380 330 450 380 620 392 L620 400 L360 400 Z"/>
+<path class="a1" fill="none" d="M80 400 C110 240 150 140 200 140 C260 140 310 342 360 372 C400 390 520 398 620 399"/>
+<path class="a2" fill="none" d="M80 400 C110 300 180 215 270 215 C320 215 340 270 360 300 C380 330 450 380 620 392"/>
+<line class="dash" x1="360" y1="400" x2="360" y2="300"/>
+<line class="ln" x1="80" y1="400" x2="80" y2="70"/>
+<polygon class="solid" points="80,64 75,76 85,76"/>
+<line class="ln" x1="80" y1="400" x2="654" y2="400"/>
+<polygon class="solid" points="660,400 648,395 648,405"/>
+<text class="b" x="360" y="420" text-anchor="middle">Ea</text>
+<text x="370" y="448" text-anchor="middle">kinetic energy</text>
+<text x="26" y="235" text-anchor="middle" transform="rotate(-90 26 235)">number of particles</text>
+<text class="b" x="118" y="128">T₁</text>
+<line class="lead" x1="142" y1="124" x2="196" y2="138"/>
+<text class="b" x="330" y="190">T₂ (higher)</text>
+<line class="lead" x1="340" y1="196" x2="298" y2="230"/>
+<text class="sm" x="420" y="320">shaded: particles with energy of Ea or more</text>
+<line class="lead" x1="493" y1="326" x2="493" y2="377"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 460" role="img" aria-label="Graph of volume of gas against time: the curve rises steeply, slows down, then becomes horizontal when the reaction is complete.">
+<line class="dash" x1="90" y1="100" x2="640" y2="100"/>
+<path class="a1" fill="none" d="M90 400 C130 230 200 150 300 125 C400 105 500 100 640 100"/>
+<line class="ln" x1="90" y1="400" x2="90" y2="60"/>
+<polygon class="solid" points="90,54 85,66 95,66"/>
+<line class="ln" x1="90" y1="400" x2="674" y2="400"/>
+<polygon class="solid" points="680,400 668,395 668,405"/>
+<text class="sm" x="82" y="104" text-anchor="end">final volume</text>
+<text x="385" y="440" text-anchor="middle">time</text>
+<text x="26" y="230" text-anchor="middle" transform="rotate(-90 26 230)">volume of gas</text>
+<text x="170" y="364">reaction fastest</text>
+<line class="lead" x1="168" y1="358" x2="113" y2="333"/>
+<text x="330" y="205">slowing down</text>
+<line class="lead" x1="345" y1="190" x2="303" y2="130"/>
+<text x="440" y="170">reaction complete</text>
+<line class="lead" x1="500" y1="156" x2="500" y2="104"/>
+</svg>

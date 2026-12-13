@@ -17,9 +17,9 @@
 <line class="thin" x1="313" y1="143" x2="313" y2="190"/>
 <polygon class="solid" points="313,140 308,150 318,150"/>
 <polygon class="solid" points="313,193 308,183 318,183"/>
-<text x="350" y="112" class="sm">environmental resistance</text>
-<line class="lead" x1="360" y1="116" x2="317" y2="166"/>
-<text x="350" y="72" class="sm mu">J-curve</text>
+<text x="345" y="92" class="sm">environmental</text><text x="345" y="106" class="sm">resistance</text>
+<line class="lead" x1="360" y1="112" x2="317" y2="166"/>
+<text x="352" y="68" class="sm mu">J-curve</text>
 <text x="150" y="360" class="sm mu">S-curve</text>
 <text x="395" y="430" text-anchor="middle">time</text>
 <text transform="translate(35,235) rotate(-90)" text-anchor="middle">population size</text>

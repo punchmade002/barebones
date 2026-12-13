@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 660" role="img" aria-label="Two energy profile diagrams, exothermic above and endothermic below, each showing an uncatalysed curve with a high peak, a catalysed dashed curve with a lower peak, and Ea and ΔH arrows.">
+<text class="b" x="100" y="22">Exothermic</text>
+<line class="dash" x1="120" y1="50" x2="598" y2="50"/>
+<line class="dash" x1="165" y1="85" x2="598" y2="85"/>
+<line class="dash" x1="190" y1="130" x2="520" y2="130"/>
+<line class="dash" x1="470" y1="230" x2="520" y2="230"/>
+<path class="a1" fill="none" d="M90 130 L190 130 C260 130 265 50 330 50 C395 50 400 230 470 230 L505 230"/>
+<path class="a3 dash" fill="none" d="M190 130 C250 130 262 85 330 85 C395 85 400 230 470 230"/>
+<line class="ln" x1="80" y1="280" x2="80" y2="30"/>
+<polygon class="solid" points="80,24 75,36 85,36"/>
+<line class="ln" x1="80" y1="280" x2="594" y2="280"/>
+<polygon class="solid" points="600,280 588,275 588,285"/>
+<line class="a4" x1="120" y1="130" x2="120" y2="60"/>
+<polygon class="s4" points="120,52 115,64 125,64"/>
+<line class="a4" x1="165" y1="130" x2="165" y2="95"/>
+<polygon class="s4" points="165,87 160,99 170,99"/>
+<line class="a2" x1="520" y1="130" x2="520" y2="220"/>
+<polygon class="s2" points="520,228 515,216 525,216"/>
+<text class="sm" x="606" y="54">Ea (uncatalysed)</text>
+<text class="sm" x="606" y="89">Ea (catalysed)</text>
+<text class="b" x="532" y="184">ΔH</text>
+<text class="sm" x="92" y="148">reactants</text>
+<text class="sm" x="462" y="250">products</text>
+<text x="340" y="306" text-anchor="middle">progress of reaction</text>
+<text x="34" y="155" text-anchor="middle" transform="rotate(-90 34 155)">energy</text>
+<text class="b" x="100" y="352">Endothermic</text>
+<line class="dash" x1="120" y1="380" x2="598" y2="380"/>
+<line class="dash" x1="165" y1="435" x2="598" y2="435"/>
+<line class="dash" x1="190" y1="560" x2="520" y2="560"/>
+<line class="dash" x1="470" y1="470" x2="520" y2="470"/>
+<path class="a1" fill="none" d="M90 560 L190 560 C260 560 265 380 330 380 C395 380 400 470 470 470 L505 470"/>
+<path class="a3 dash" fill="none" d="M190 560 C250 560 262 435 330 435 C395 435 400 470 470 470"/>
+<line class="ln" x1="80" y1="610" x2="80" y2="360"/>
+<polygon class="solid" points="80,354 75,366 85,366"/>
+<line class="ln" x1="80" y1="610" x2="594" y2="610"/>
+<polygon class="solid" points="600,610 588,605 588,615"/>
+<line class="a4" x1="120" y1="560" x2="120" y2="390"/>
+<polygon class="s4" points="120,382 115,394 125,394"/>
+<line class="a4" x1="165" y1="560" x2="165" y2="445"/>
+<polygon class="s4" points="165,437 160,449 170,449"/>
+<line class="a2" x1="520" y1="560" x2="520" y2="478"/>
+<polygon class="s2" points="520,470 515,482 525,482"/>
+<text class="sm" x="606" y="384">Ea (uncatalysed)</text>
+<text class="sm" x="606" y="439">Ea (catalysed)</text>
+<text class="b" x="532" y="520">ΔH</text>
+<text class="sm" x="92" y="578">reactants</text>
+<text class="sm" x="462" y="490">products</text>
+<text x="340" y="636" text-anchor="middle">progress of reaction</text>
+<text x="34" y="485" text-anchor="middle" transform="rotate(-90 34 485)">energy</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Two straight-line graphs through the origin: volume against 1/P for Boyle's law, and volume against temperature in kelvin for Charles's law.">
+<text class="b" x="210" y="32" text-anchor="middle">Boyle's law</text>
+<line class="ln" x1="80" y1="330" x2="80" y2="58"/>
+<polygon class="solid" points="80,46 74,60 86,60"/>
+<line class="ln" x1="80" y1="330" x2="340" y2="330"/>
+<polygon class="solid" points="352,330 338,324 338,336"/>
+<line class="a1" x1="80" y1="330" x2="320" y2="90"/>
+<text class="sm" x="68" y="346" text-anchor="end">0</text>
+<text x="34" y="190" text-anchor="middle" transform="rotate(-90 34 190)">V (cm³)</text>
+<text x="215" y="375" text-anchor="middle">1/P (kPa⁻¹)</text>
+<text class="b" x="550" y="32" text-anchor="middle">Charles's law</text>
+<line class="ln" x1="420" y1="330" x2="420" y2="58"/>
+<polygon class="solid" points="420,46 414,60 426,60"/>
+<line class="ln" x1="420" y1="330" x2="690" y2="330"/>
+<polygon class="solid" points="702,330 688,324 688,336"/>
+<line class="a2" x1="420" y1="330" x2="660" y2="90"/>
+<text class="sm" x="408" y="346" text-anchor="end">0</text>
+<text x="374" y="190" text-anchor="middle" transform="rotate(-90 374 190)">V (cm³)</text>
+<text x="555" y="375" text-anchor="middle">T (K)</text>
+</svg>

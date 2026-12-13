@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="Four pH against volume of base curves for titrations of 25 cm³ of acid, with equivalence points, steep sections and the colour-change ranges of methyl orange and phenolphthalein shaded.">
+<rect class="f4" x="80" y="332" width="440" height="26"/>
+<rect class="f2" x="80" y="220" width="440" height="34"/>
+<text class="sm" x="92" y="241">phenolphthalein range</text>
+<text class="sm" x="378" y="349">methyl orange range</text>
+<line class="dash" x1="300" y1="420" x2="300" y2="130"/>
+<path class="a1" fill="none" d="M80 400 C170 398 250 390 280 362 C292 345 296 310 300 280 C304 250 308 215 320 198 C350 175 440 165 520 160"/>
+<path class="a2" fill="none" d="M80 358 C110 335 150 330 190 322 C240 312 270 300 288 280 C296 268 300 252 302 246 C308 230 312 210 325 198 C360 180 440 170 520 164"/>
+<path class="a3" fill="none" d="M80 399 C170 397 250 392 282 366 C292 350 296 335 300 320 C304 305 308 290 316 278 C340 258 400 240 520 228"/>
+<path class="a4" fill="none" d="M80 364 C180 345 250 300 300 280 C350 262 430 248 520 242"/>
+<circle class="solid" cx="300" cy="280" r="4"/>
+<circle class="solid" cx="302" cy="246" r="4"/>
+<circle class="solid" cx="300" cy="320" r="4"/>
+<line class="ln" x1="80" y1="420" x2="80" y2="130"/>
+<polygon class="solid" points="80,124 75,136 85,136"/>
+<line class="ln" x1="80" y1="420" x2="544" y2="420"/>
+<polygon class="solid" points="550,420 538,415 538,425"/>
+<line class="thin" x1="76" y1="420" x2="80" y2="420"/><text class="sm" x="72" y="424" text-anchor="end">0</text>
+<line class="thin" x1="76" y1="380" x2="80" y2="380"/><text class="sm" x="72" y="384" text-anchor="end">2</text>
+<line class="thin" x1="76" y1="340" x2="80" y2="340"/><text class="sm" x="72" y="344" text-anchor="end">4</text>
+<line class="thin" x1="76" y1="300" x2="80" y2="300"/><text class="sm" x="72" y="304" text-anchor="end">6</text>
+<line class="thin" x1="76" y1="260" x2="80" y2="260"/><text class="sm" x="72" y="264" text-anchor="end">8</text>
+<line class="thin" x1="76" y1="220" x2="80" y2="220"/><text class="sm" x="72" y="224" text-anchor="end">10</text>
+<line class="thin" x1="76" y1="180" x2="80" y2="180"/><text class="sm" x="72" y="184" text-anchor="end">12</text>
+<line class="thin" x1="76" y1="140" x2="80" y2="140"/><text class="sm" x="72" y="144" text-anchor="end">14</text>
+<line class="thin" x1="300" y1="420" x2="300" y2="424"/>
+<text class="sm" x="300" y="438" text-anchor="middle">25</text>
+<text class="sm" x="80" y="438" text-anchor="middle">0</text>
+<text x="310" y="470" text-anchor="middle">volume of base added (cm³)</text>
+<text x="26" y="275" text-anchor="middle" transform="rotate(-90 26 275)">pH</text>
+<circle class="solid" cx="96" cy="152" r="4"/>
+<text class="sm" x="106" y="156">equivalence point</text>
+<text class="sm" x="96" y="203">steep section</text>
+<line class="lead" x1="170" y1="199" x2="316" y2="199"/>
+<line class="lead" x1="522" y1="160" x2="536" y2="150"/>
+<text class="sm" x="540" y="150">strong acid–strong base</text>
+<line class="lead" x1="522" y1="164" x2="536" y2="178"/>
+<text class="sm" x="540" y="182">weak acid–strong base</text>
+<line class="lead" x1="522" y1="228" x2="536" y2="226"/>
+<text class="sm" x="540" y="230">strong acid–weak base</text>
+<line class="lead" x1="522" y1="242" x2="536" y2="258"/>
+<text class="sm" x="540" y="262">weak acid–weak base</text>
+</svg>
