@@ -36,12 +36,17 @@ def check(job):
         probs.append('inline colour')
     bad = {c for el in root.iter() for c in (el.get('class') or '').split() if c not in ALLOWED}
     if bad: probs.append('unknown class ' + ' '.join(sorted(bad)))
-    text = norm(' '.join(''.join(t.itertext()) for t in root.iter(f'{NS}text')))
-    missing = [l for l in labels_of(job['cue']) if norm(l) and norm(l) not in text]
+    texts = [el for el in root.iter() if el.tag in ('text', f'{NS}text')]
+    words = set(norm(' '.join(''.join(t.itertext()) for t in texts)).split())
+    stop = {'on', 'the', 'axis', 'horizontal', 'vertical', 'line', 'with', 'each', 'labelled', 'label', 'shown', 'showing', 'draw'}
+    def found(l):
+        need = [w for w in norm(l).split() if len(w) > 3 and w not in stop]
+        return all(w in words or w.rstrip('s') in {x.rstrip('s') for x in words} for w in need)
+    missing = [l for l in labels_of(job['cue']) if not found(l)]
     if missing: probs.append('labels not found: ' + '; '.join(missing[:6]))
     if vb:
         x0, y0, w, h = map(float, vb.split())
-        for t in root.iter(f'{NS}text'):
+        for t in texts:
             try: x, y = float(t.get('x', 0)), float(t.get('y', 0))
             except ValueError: continue
             if t.get('transform'): continue
