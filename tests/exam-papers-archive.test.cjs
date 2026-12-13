@@ -56,3 +56,10 @@ for (const [subject, summary] of Object.entries(summaries)) {
     assert.deepEqual(onDisk.map((f) => `exam-papers/${subject}/${f}`).sort(), [...files].sort());
   });
 }
+
+test("every subject archive has a word-search index (scripts/build_paper_search.py)", () => {
+  for (const s of fs.readdirSync(path.join(root, "exam-papers"))) {
+    if (!fs.existsSync(path.join(root, "exam-papers", s, "papers.js"))) continue;
+    assert.ok(fs.existsSync(path.join(root, "exam-papers", s, "text.json")), `exam-papers/${s}/text.json missing: run python3 scripts/build_paper_search.py ${s}`);
+  }
+});
