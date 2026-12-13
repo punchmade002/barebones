@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="Lorenz curve diagram: the 45 degree line of equality, a Lorenz curve below it, area A between them, area B below the curve, and a more bowed second curve for greater inequality.">
+<path class="f1" d="M110 420 Q300 360 450 80 Z"/>
+<path class="f2" d="M110 420 Q300 360 450 80 L450 420 Z"/>
+<line class="ln" x1="110" y1="420" x2="110" y2="70"/>
+<line class="ln" x1="110" y1="420" x2="470" y2="420"/>
+<text class="sm" x="100" y="436" text-anchor="end">0</text>
+<text class="sm" x="450" y="438" text-anchor="middle">100</text>
+<text class="sm" x="102" y="84" text-anchor="end">100</text>
+<line class="thin" x1="450" y1="416" x2="450" y2="424"/>
+<line class="thin" x1="106" y1="80" x2="114" y2="80"/>
+<text class="b" x="290" y="466" text-anchor="middle">Cumulative % of households (poorest to richest)</text>
+<text class="b" transform="rotate(-90 42 250)" x="42" y="250" text-anchor="middle">Cumulative % of income</text>
+<line class="ln" x1="110" y1="420" x2="450" y2="80"/>
+<path class="a1" fill="none" d="M110 420 Q300 360 450 80"/>
+<path class="a4" fill="none" d="M110 420 Q390 410 450 80"/>
+<text class="b" x="324" y="238">A</text>
+<text class="b" x="400" y="384">B</text>
+<text x="488" y="104">Line of equality (45°)</text>
+<line class="lead" x1="484" y1="101" x2="402" y2="128"/>
+<text x="488" y="326">More bowed curve:</text>
+<text x="488" y="344">greater inequality</text>
+<line class="lead" x1="484" y1="330" x2="337" y2="330"/>
+<text x="120" y="296">Lorenz curve</text>
+<line class="lead" x1="160" y1="302" x2="256" y2="337"/>
+<circle class="solid" cx="335" cy="330" r="3.5"/>
+<circle class="solid" cx="256" cy="337" r="3.5"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Two equal beams of sunlight hit the curved earth: one near the equator hits straight on and covers a small area, the other towards the poles hits at a low angle and is spread over a larger area.">
+<text x="170" y="40" text-anchor="middle" class="b">Near the equator</text>
+<text x="382" y="40" text-anchor="middle" class="b">Towards the poles</text>
+<path class="f2" d="M145,60 L195,60 L195,261 A240 240 0 0 0 145 261 Z"/>
+<path class="f2" d="M357,60 L407,60 L407,462 A240 240 0 0 0 357 350 Z"/>
+<path class="a2" fill="none" d="M145,60 L145,261 M195,60 L195,261 M357,60 L357,350 M407,60 L407,462"/>
+<path class="a2" fill="none" d="M170,60 L170,250 M382,60 L382,377"/>
+<polygon class="s2" points="162,246 178,246 170,262"/>
+<polygon class="s2" points="374,373 390,373 382,389"/>
+<path class="ln" fill="none" d="M40,298 A240 240 0 0 1 410,500"/>
+<text x="215" y="190" class="sm">Small area,</text>
+<text x="215" y="206" class="sm">concentrated</text>
+<path class="lead" fill="none" d="M225,214 L196,256"/>
+<text x="445" y="380" class="sm">Large area,</text>
+<text x="445" y="396" class="sm">spread out</text>
+<path class="lead" fill="none" d="M442,392 L400,422"/>
+<text x="275" y="75" text-anchor="middle" class="sm mu">Sun's rays</text>
+</svg>

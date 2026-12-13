@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Labour market diagram: downward-sloping D_L and upward-sloping S_L meet at E, giving wage W_E and quantity Q_E.">
+<path class="ln" fill="none" d="M110,330 L110,45"/>
+<polygon class="solid" points="110,35 104,50 116,50"/>
+<path class="ln" fill="none" d="M110,330 L610,330"/>
+<polygon class="solid" points="620,330 605,324 605,336"/>
+<path class="a1" fill="none" d="M160,70 L540,300"/>
+<path class="a2" fill="none" d="M160,300 L540,70"/>
+<path class="dash" fill="none" d="M110,185 L350,185"/>
+<path class="dash" fill="none" d="M350,185 L350,330"/>
+<circle class="solid" cx="350" cy="185" r="5"/>
+<text x="362" y="222" class="b">E</text>
+<text x="548" y="308">D_L</text>
+<text x="548" y="70">S_L</text>
+<text x="100" y="190" text-anchor="end">W_E</text>
+<text x="350" y="352" text-anchor="middle">Q_E</text>
+<text x="360" y="386" text-anchor="middle">Quantity of workers</text>
+<text transform="translate(34,190) rotate(-90)" text-anchor="middle">Wage rate (€ per hour)</text>
+</svg>

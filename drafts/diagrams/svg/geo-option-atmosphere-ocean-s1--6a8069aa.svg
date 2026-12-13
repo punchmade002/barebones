@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 530" role="img" aria-label="Vertical profile of the atmosphere from 0 to 100 km showing troposphere, stratosphere, mesosphere and thermosphere, the tropopause, stratopause and mesopause, and a temperature line that falls, rises, falls and rises.">
+<rect class="thin f1" x="100" y="412" width="350" height="48"/>
+<rect class="thin f2" x="100" y="260" width="350" height="152"/>
+<rect class="thin f1" x="100" y="120" width="350" height="140"/>
+<rect class="thin f2" x="100" y="60" width="350" height="60"/>
+<path class="ln" fill="none" d="M100,460 L100,50"/>
+<polygon class="solid" points="100,40 94,55 106,55"/>
+<path class="thin" fill="none" d="M94,460 L100,460 M94,380 L100,380 M94,300 L100,300 M94,220 L100,220 M94,140 L100,140 M94,60 L100,60"/>
+<text x="88" y="464" text-anchor="end" class="sm">0</text>
+<text x="88" y="384" text-anchor="end" class="sm">20</text>
+<text x="88" y="304" text-anchor="end" class="sm">40</text>
+<text x="88" y="224" text-anchor="end" class="sm">60</text>
+<text x="88" y="144" text-anchor="end" class="sm">80</text>
+<text x="88" y="64" text-anchor="end" class="sm">100</text>
+<text transform="translate(34,250) rotate(-90)" text-anchor="middle">Height (km)</text>
+<path class="dash" fill="none" d="M450,412 L592,412 M450,260 L592,260 M450,120 L592,120"/>
+<text x="598" y="408" class="b">Tropopause</text>
+<text x="598" y="256" class="b">Stratopause</text>
+<text x="598" y="116" class="b">Mesopause</text>
+<path class="a4" fill="none" d="M330,460 L188,412 L294,260 L120,120 L240,60"/>
+<circle class="solid" cx="330" cy="460" r="3.5"/>
+<text x="466" y="440">Troposphere</text>
+<text x="466" y="340">Stratosphere</text>
+<text x="466" y="194">Mesosphere</text>
+<text x="466" y="94">Thermosphere</text>
+<path class="lead" fill="none" d="M450,436 L462,436 M450,336 L462,336 M450,190 L462,190 M450,90 L462,90"/>
+<text x="275" y="500" text-anchor="middle" class="sm">Red line: temperature, which falls, rises, falls and rises again with height</text>
+</svg>

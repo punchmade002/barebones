@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Heating curve of water: temperature against energy added, with rising lines for ice, water and steam and flat lines at 0 degrees C for melting and 100 degrees C for boiling.">
+<line class="ln" x1="80" y1="350" x2="80" y2="30"/>
+<polygon class="solid" points="80,24 75,36 85,36"/>
+<line class="ln" x1="80" y1="350" x2="700" y2="350"/>
+<polygon class="solid" points="706,350 694,345 694,355"/>
+<text x="26" y="190" text-anchor="middle" transform="rotate(-90 26 190)">Temperature (°C)</text>
+<text x="390" y="388" text-anchor="middle">Energy added (or time)</text>
+<line class="thin dash" x1="80" y1="250" x2="190" y2="250"/>
+<line class="thin dash" x1="80" y1="130" x2="430" y2="130"/>
+<text class="sm" x="66" y="254" text-anchor="end">0</text>
+<text class="sm" x="66" y="134" text-anchor="end">100</text>
+<path class="a1" fill="none" d="M100,300 L150,250 L190,250 L430,130 L600,130 L660,70"/>
+<circle class="solid" cx="150" cy="250" r="3.5"/>
+<circle class="solid" cx="190" cy="250" r="3.5"/>
+<circle class="solid" cx="430" cy="130" r="3.5"/>
+<circle class="solid" cx="600" cy="130" r="3.5"/>
+<text x="96" y="232">ice</text>
+<line class="lead" x1="112" y1="236" x2="125" y2="275"/>
+<text class="sm" x="150" y="296">melting at 0 °C</text>
+<line class="lead" x1="170" y1="282" x2="170" y2="254"/>
+<text x="320" y="240">water</text>
+<line class="lead" x1="335" y1="226" x2="320" y2="190"/>
+<text class="sm" x="460" y="100">boiling at 100 °C</text>
+<line class="lead" x1="515" y1="106" x2="515" y2="126"/>
+<text x="630" y="130">steam</text>
+<line class="lead" x1="645" y1="116" x2="632" y2="98"/>
+</svg>

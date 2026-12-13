@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="Cross-section from X to Y drawn from contours: a hill with a summit, a river and a road, with a height scale on the vertical axis.">
+<text x="380" y="28" text-anchor="middle" class="b">Cross-section from X to Y</text>
+<path class="ln" fill="none" d="M90,400 L90,150"/>
+<polygon class="solid" points="90,140 84,155 96,155"/>
+<path class="ln" fill="none" d="M90,400 L690,400"/>
+<polygon class="solid" points="700,400 685,394 685,406"/>
+<path class="thin" fill="none" d="M84,352 L90,352 M84,304 L90,304 M84,256 L90,256 M84,208 L90,208 M84,160 L90,160"/>
+<text x="78" y="404" text-anchor="end" class="sm">0</text>
+<text x="78" y="356" text-anchor="end" class="sm">20</text>
+<text x="78" y="308" text-anchor="end" class="sm">40</text>
+<text x="78" y="260" text-anchor="end" class="sm">60</text>
+<text x="78" y="212" text-anchor="end" class="sm">80</text>
+<text x="78" y="164" text-anchor="end" class="sm">100</text>
+<text transform="translate(26,275) rotate(-90)" text-anchor="middle">Height (m)</text>
+<path class="dash" fill="none" d="M150,304 L150,400 M210,256 L210,400 M270,208 L270,400 M380,208 L380,400 M440,256 L440,400 M480,304 L480,400 M515,352 L515,400 M580,352 L580,400 M630,304 L630,400"/>
+<path class="dash" fill="none" d="M100,340 L100,400 M660,285 L660,400"/>
+<path class="a3" fill="none" d="M100,340 C108,334 132,318 150,304 C168,290 190,272 210,256 C230,240 251,221 270,208 C289,195 307,179 325,179 C343,179 361,195 380,208 C399,221 423,240 440,256 C457,272 468,288 480,304 C492,320 504,343 515,352 C526,361 537,359 548,359 C559,359 570,357 580,352 C590,347 597,336 605,328 C613,320 621,311 630,304 C639,297 655,288 660,285"/>
+<circle class="solid" cx="100" cy="340" r="4"/>
+<circle class="solid" cx="660" cy="285" r="4"/>
+<circle class="solid" cx="325" cy="179" r="4"/>
+<circle class="solid" cx="548" cy="359" r="4"/>
+<circle class="solid" cx="605" cy="328" r="4"/>
+<text x="150" y="418" text-anchor="middle" class="sm">40</text>
+<text x="210" y="418" text-anchor="middle" class="sm">60</text>
+<text x="270" y="418" text-anchor="middle" class="sm">80</text>
+<text x="380" y="418" text-anchor="middle" class="sm">80</text>
+<text x="440" y="418" text-anchor="middle" class="sm">60</text>
+<text x="480" y="418" text-anchor="middle" class="sm">40</text>
+<text x="515" y="418" text-anchor="middle" class="sm">20</text>
+<text x="580" y="418" text-anchor="middle" class="sm">20</text>
+<text x="630" y="418" text-anchor="middle" class="sm">40</text>
+<text x="100" y="440" text-anchor="middle" class="b">X</text>
+<text x="660" y="440" text-anchor="middle" class="b">Y</text>
+<text x="380" y="468" text-anchor="middle" class="sm mu">Contour heights (m) shown under the line; horizontal scale = map scale</text>
+<text x="325" y="150" text-anchor="middle">Summit</text>
+<path class="lead" fill="none" d="M325,156 L325,175"/>
+<text x="548" y="330" text-anchor="middle">River</text>
+<path class="lead" fill="none" d="M548,336 L548,355"/>
+<text x="610" y="270" text-anchor="middle">Road</text>
+<path class="lead" fill="none" d="M610,276 L606,324"/>
+</svg>

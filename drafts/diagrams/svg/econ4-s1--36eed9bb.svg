@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="Supply and demand: equilibrium E at P0 and Q0, a surplus at the higher price P1 and a shortage at the lower price P2, with arrows showing price moving to P0.">
+<line class="ln" x1="110" y1="420" x2="110" y2="54"/>
+<polygon class="solid" points="105,62 115,62 110,48"/>
+<line class="ln" x1="110" y1="420" x2="640" y2="420"/>
+<polygon class="solid" points="632,415 632,425 646,420"/>
+<text class="b" x="110" y="38" text-anchor="middle">Price (€)</text>
+<text class="b" x="375" y="470" text-anchor="middle">Quantity</text>
+<line class="a1" x1="150" y1="100" x2="560" y2="380"/>
+<line class="a2" x1="150" y1="380" x2="560" y2="110"/>
+<text class="b" x="572" y="392">D</text>
+<text class="b" x="572" y="112">S</text>
+<line class="dash" x1="110" y1="242" x2="359" y2="242"/>
+<line class="dash" x1="359" y1="242" x2="359" y2="420"/>
+<line class="dash" x1="110" y1="160" x2="484" y2="160"/>
+<line class="dash" x1="238" y1="160" x2="238" y2="420"/>
+<line class="dash" x1="484" y1="160" x2="484" y2="420"/>
+<line class="dash" x1="110" y1="325" x2="479" y2="325"/>
+<line class="a4" x1="238" y1="160" x2="484" y2="160"/>
+<line class="a4" x1="234" y1="325" x2="479" y2="325"/>
+<circle class="solid" cx="359" cy="242" r="4"/>
+<text class="b" x="380" y="256">E</text>
+<text x="361" y="148" text-anchor="middle">Surplus</text>
+<text x="356" y="314" text-anchor="middle">Shortage</text>
+<text x="100" y="246" text-anchor="end">P₀</text>
+<text x="100" y="164" text-anchor="end">P₁</text>
+<text x="100" y="329" text-anchor="end">P₂</text>
+<text x="359" y="440" text-anchor="middle">Q₀</text>
+<text x="238" y="440" text-anchor="middle">Qd</text>
+<text x="484" y="440" text-anchor="middle">Qs</text>
+<line class="thin" x1="128" y1="168" x2="128" y2="228"/>
+<polygon class="solid" points="123,226 133,226 128,238"/>
+<line class="thin" x1="128" y1="318" x2="128" y2="256"/>
+<polygon class="solid" points="123,258 133,258 128,246"/>
+</svg>

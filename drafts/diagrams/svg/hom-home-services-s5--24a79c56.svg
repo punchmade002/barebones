@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="A bimetal strip of brass and invar, straight when cool with the contacts closed, and curved away from the contact when hot so the contacts open.">
+<text class="b" x="175" y="60" text-anchor="middle">Cool: strip straight</text>
+<text class="b" x="535" y="60" text-anchor="middle">Hot: strip bends away</text>
+<!-- cool panel -->
+<rect class="fl" x="40" y="195" width="22" height="65"/>
+<polyline class="ln" points="50,195 50,150 291,150 291,203" fill="none"/>
+<rect class="fl" x="284" y="203" width="14" height="8"/>
+<rect class="fl" x="284" y="211" width="14" height="7"/>
+<rect class="f3 thin" x="62" y="218" width="238" height="12"/>
+<rect class="f2 thin" x="62" y="230" width="238" height="12"/>
+<text class="sm" x="175" y="300" text-anchor="middle">contacts closed: circuit on</text>
+<text x="322" y="228">brass</text>
+<line class="lead" x1="318" y1="224" x2="300" y2="224"/>
+<text x="322" y="248">invar</text>
+<line class="lead" x1="318" y1="244" x2="300" y2="238"/>
+<text x="310" y="180">contacts</text>
+<line class="lead" x1="318" y1="184" x2="299" y2="207"/>
+<!-- hot panel -->
+<rect class="fl" x="400" y="195" width="22" height="65"/>
+<polyline class="ln" points="410,195 410,150 651,150 651,203" fill="none"/>
+<rect class="fl" x="644" y="203" width="14" height="8"/>
+<path class="f3 thin" d="M422,218 Q560,218 660,268 L655,279 Q560,230 422,230 Z"/>
+<path class="f2 thin" d="M422,230 Q560,230 655,279 L649,290 Q560,242 422,242 Z"/>
+<rect class="fl" x="650" y="256" width="14" height="7" transform="rotate(27 657 260)"/>
+<text class="sm" x="535" y="330" text-anchor="middle">contacts open: circuit off</text>
+<text x="680" y="262">brass</text>
+<line class="lead" x1="676" y1="258" x2="662" y2="264"/>
+<text x="680" y="302">invar</text>
+<line class="lead" x1="676" y1="298" x2="656" y2="286"/>
+<text x="670" y="180">contacts</text>
+<line class="lead" x1="676" y1="184" x2="659" y2="207"/>
+<line class="dash lead" x1="360" y1="90" x2="360" y2="340"/>
+</svg>

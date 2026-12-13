@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 360" role="img" aria-label="Optical bench set-up: lamp-box object on the left, converging lens in a holder in the middle and a white screen on the right, in line on the bench, with u from object to lens and v from lens to screen.">
+<rect class="fl" x="40" y="240" width="640" height="16"/>
+<g class="thin">
+<line x1="80" y1="240" x2="80" y2="246"/><line x1="120" y1="240" x2="120" y2="246"/><line x1="160" y1="240" x2="160" y2="246"/><line x1="200" y1="240" x2="200" y2="246"/><line x1="240" y1="240" x2="240" y2="246"/><line x1="280" y1="240" x2="280" y2="246"/><line x1="320" y1="240" x2="320" y2="246"/><line x1="360" y1="240" x2="360" y2="246"/><line x1="400" y1="240" x2="400" y2="246"/><line x1="440" y1="240" x2="440" y2="246"/><line x1="480" y1="240" x2="480" y2="246"/><line x1="520" y1="240" x2="520" y2="246"/><line x1="560" y1="240" x2="560" y2="246"/><line x1="600" y1="240" x2="600" y2="246"/><line x1="640" y1="240" x2="640" y2="246"/>
+</g>
+<line class="thin dash" x1="60" y1="170" x2="690" y2="170"/>
+<!-- lamp-box -->
+<rect class="fl" x="70" y="130" width="60" height="80"/>
+<rect class="fl" x="88" y="210" width="24" height="30"/>
+<line class="ln" x1="122" y1="162" x2="138" y2="178"/>
+<line class="ln" x1="138" y1="162" x2="122" y2="178"/>
+<!-- lens -->
+<rect class="fl" x="328" y="215" width="24" height="25"/>
+<line class="ln" x1="340" y1="215" x2="340" y2="215"/>
+<ellipse class="fl" cx="340" cy="170" rx="10" ry="45"/>
+<line class="thin" x1="340" y1="215" x2="340" y2="222"/>
+<!-- screen -->
+<rect class="fl" x="583" y="215" width="24" height="25"/>
+<rect class="fl" x="590" y="125" width="10" height="90"/>
+<!-- u and v -->
+<g class="thin dash">
+<line x1="130" y1="256" x2="130" y2="298"/>
+<line x1="340" y1="256" x2="340" y2="298"/>
+<line x1="595" y1="256" x2="595" y2="298"/>
+</g>
+<line class="thin" x1="130" y1="290" x2="340" y2="290"/>
+<polygon class="solid" points="130,290 139,286 139,294"/>
+<polygon class="solid" points="340,290 331,286 331,294"/>
+<line class="thin" x1="340" y1="290" x2="595" y2="290"/>
+<polygon class="solid" points="340,290 349,286 349,294"/>
+<polygon class="solid" points="595,290 586,286 586,294"/>
+<text class="b" x="235" y="282" text-anchor="middle">u</text>
+<text class="b" x="468" y="282" text-anchor="middle">v</text>
+<!-- labels -->
+<text x="100" y="92" text-anchor="middle">lamp-box (object)</text>
+<line class="lead" x1="100" y1="98" x2="100" y2="128"/>
+<text x="340" y="92" text-anchor="middle">lens in holder</text>
+<line class="lead" x1="340" y1="98" x2="340" y2="124"/>
+<text x="595" y="92" text-anchor="middle">screen</text>
+<line class="lead" x1="595" y1="98" x2="595" y2="123"/>
+<text x="640" y="338" text-anchor="middle">bench</text>
+<line class="lead" x1="640" y1="324" x2="640" y2="258"/>
+<text class="sm" x="690" y="156" text-anchor="end">principal axis</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="Maximum price: a price ceiling P max drawn below the equilibrium price, where quantity demanded Q D exceeds quantity supplied Q S, creating a shortage.">
+<line class="ln" x1="110" y1="420" x2="110" y2="54"/>
+<polygon class="solid" points="105,62 115,62 110,48"/>
+<line class="ln" x1="110" y1="420" x2="640" y2="420"/>
+<polygon class="solid" points="632,415 632,425 646,420"/>
+<text class="b" x="110" y="38" text-anchor="middle">Price (€)</text>
+<text class="b" x="375" y="470" text-anchor="middle">Quantity</text>
+<line class="a1" x1="150" y1="100" x2="560" y2="380"/>
+<line class="a2" x1="150" y1="380" x2="560" y2="110"/>
+<text class="b" x="572" y="392">D</text>
+<text class="b" x="572" y="112">S</text>
+<line class="dash" x1="110" y1="242" x2="359" y2="242"/>
+<line class="dash" x1="359" y1="242" x2="359" y2="420"/>
+<line class="a4" x1="110" y1="325" x2="540" y2="325"/>
+<line class="dash" x1="234" y1="325" x2="234" y2="420"/>
+<line class="dash" x1="479" y1="325" x2="479" y2="420"/>
+<circle class="solid" cx="359" cy="242" r="4"/>
+<circle class="solid" cx="234" cy="325" r="3.5"/>
+<circle class="solid" cx="479" cy="325" r="3.5"/>
+<text class="b" x="380" y="256">E</text>
+<text x="100" y="246" text-anchor="end">P<tspan class="sm" dy="4">e</tspan></text>
+<text x="100" y="329" text-anchor="end">P<tspan class="sm" dy="4">max</tspan></text>
+<text x="359" y="440" text-anchor="middle">Q<tspan class="sm" dy="4">e</tspan></text>
+<text x="234" y="440" text-anchor="middle">Q<tspan class="sm" dy="4">S</tspan></text>
+<text x="479" y="440" text-anchor="middle">Q<tspan class="sm" dy="4">D</tspan></text>
+<line class="thin" x1="236" y1="350" x2="477" y2="350"/>
+<line class="thin" x1="236" y1="345" x2="236" y2="355"/>
+<line class="thin" x1="477" y1="345" x2="477" y2="355"/>
+<text x="356" y="372" text-anchor="middle">Shortage (excess demand)</text>
+</svg>

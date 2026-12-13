@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 390" role="img" aria-label="Population pyramid with three age groups on a central axis, male bars on the left, female bars on the right, and a Population axis below.">
+<text x="360" y="28" text-anchor="middle" class="b">Population pyramid: age and sex structure</text>
+<text x="215" y="72" text-anchor="middle" class="b">Male</text>
+<text x="505" y="72" text-anchor="middle" class="b">Female</text>
+<rect class="ln f1" x="245" y="90" width="70" height="60"/>
+<rect class="ln f1" x="116" y="160" width="199" height="60"/>
+<rect class="ln f1" x="245" y="230" width="70" height="60"/>
+<rect class="ln f2" x="405" y="90" width="48" height="60"/>
+<rect class="ln f2" x="405" y="160" width="207" height="60"/>
+<rect class="ln f2" x="405" y="230" width="66" height="60"/>
+<path class="thin" fill="none" d="M315,84 L315,300"/>
+<path class="thin" fill="none" d="M405,84 L405,300"/>
+<text x="360" y="72" text-anchor="middle" class="sm">Age group</text>
+<text x="360" y="124" text-anchor="middle" class="sm">65 and over</text>
+<text x="360" y="194" text-anchor="middle" class="sm">15 to 64</text>
+<text x="360" y="264" text-anchor="middle" class="sm">0 to 14</text>
+<path class="ln" fill="none" d="M110,310 L610,310"/>
+<polygon class="solid" points="100,310 113,304 113,316"/>
+<polygon class="solid" points="620,310 607,304 607,316"/>
+<path class="thin" fill="none" d="M360,306 L360,314"/>
+<text x="360" y="332" text-anchor="middle" class="sm">0</text>
+<text x="360" y="364" text-anchor="middle">Population</text>
+</svg>

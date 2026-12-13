@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="A stationary wave on a string fixed at both ends, drawn as two mirror-image curves, with nodes N, antinodes A and the distance between adjacent nodes marked lambda over 2.">
+<line class="thin dash" x1="100" y1="200" x2="580" y2="200"/>
+<path class="a1" fill="none" d="M100,200 C158,107 202,107 260,200 C318,293 362,293 420,200 C478,107 522,107 580,200"/>
+<path class="a2" fill="none" d="M100,200 C158,293 202,293 260,200 C318,107 362,107 420,200 C478,293 522,293 580,200"/>
+<line class="ln" x1="100" y1="165" x2="100" y2="235"/>
+<line class="ln" x1="580" y1="165" x2="580" y2="235"/>
+<g class="thin">
+<line x1="100" y1="175" x2="90" y2="185"/><line x1="100" y1="190" x2="90" y2="200"/><line x1="100" y1="205" x2="90" y2="215"/><line x1="100" y1="220" x2="90" y2="230"/>
+<line x1="580" y1="175" x2="590" y2="185"/><line x1="580" y1="190" x2="590" y2="200"/><line x1="580" y1="205" x2="590" y2="215"/><line x1="580" y1="220" x2="590" y2="230"/>
+</g>
+<g class="solid"><circle cx="100" cy="200" r="3.5"/><circle cx="260" cy="200" r="3.5"/><circle cx="420" cy="200" r="3.5"/><circle cx="580" cy="200" r="3.5"/></g>
+<g class="b" text-anchor="middle">
+<text x="180" y="100">A</text><text x="340" y="100">A</text><text x="500" y="100">A</text>
+<text x="100" y="262">N</text><text x="260" y="262">N</text><text x="420" y="262">N</text><text x="580" y="262">N</text>
+</g>
+<g class="lead">
+<line x1="180" y1="106" x2="180" y2="128"/><line x1="340" y1="106" x2="340" y2="128"/><line x1="500" y1="106" x2="500" y2="128"/>
+<line x1="100" y1="248" x2="100" y2="240"/><line x1="260" y1="248" x2="260" y2="206"/><line x1="420" y1="248" x2="420" y2="206"/><line x1="580" y1="248" x2="580" y2="240"/>
+</g>
+<g class="thin dash"><line x1="260" y1="270" x2="260" y2="326"/><line x1="420" y1="270" x2="420" y2="326"/></g>
+<line class="thin" x1="260" y1="320" x2="420" y2="320"/>
+<polygon class="solid" points="260,320 269,316 269,324"/>
+<polygon class="solid" points="420,320 411,316 411,324"/>
+<text class="b" x="340" y="312" text-anchor="middle">λ/2</text>
+</svg>

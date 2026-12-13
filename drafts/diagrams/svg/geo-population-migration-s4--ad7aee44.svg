@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Bar chart of international protection (asylum) applications in Ireland by country of origin, with a vertical scale from 0 in equal steps.">
+<text class="b" x="395" y="28" text-anchor="middle">International protection applications by country of origin</text>
+<g class="thin dash">
+<line x1="110" y1="280" x2="680" y2="280"/>
+<line x1="110" y1="210" x2="680" y2="210"/>
+<line x1="110" y1="140" x2="680" y2="140"/>
+<line x1="110" y1="70" x2="680" y2="70"/>
+</g>
+<g class="fl">
+<rect x="140" y="112" width="70" height="238"/>
+<rect x="250" y="154" width="70" height="196"/>
+<rect x="360" y="196" width="70" height="154"/>
+<rect x="470" y="238" width="70" height="112"/>
+<rect x="580" y="266" width="70" height="84"/>
+</g>
+<line class="ln" x1="110" y1="350" x2="110" y2="50"/>
+<polygon class="solid" points="110,44 105,56 115,56"/>
+<line class="ln" x1="110" y1="350" x2="690" y2="350"/>
+<polygon class="solid" points="696,350 684,345 684,355"/>
+<g class="sm" text-anchor="end">
+<text x="100" y="354">0</text>
+<text x="100" y="284">500</text>
+<text x="100" y="214">1000</text>
+<text x="100" y="144">1500</text>
+<text x="100" y="74">2000</text>
+</g>
+<text x="32" y="200" text-anchor="middle" transform="rotate(-90 32 200)">Number of applications</text>
+<g class="sm" text-anchor="middle">
+<text x="175" y="372">Algeria</text>
+<text x="285" y="372">Georgia</text>
+<text x="395" y="372">Nigeria</text>
+<text x="505" y="372">Somalia</text>
+<text x="615" y="372">Afghanistan</text>
+</g>
+<text x="395" y="402" text-anchor="middle">Country of origin</text>
+<text class="sm mu" x="395" y="424" text-anchor="middle">Bar heights are illustrative only: take the real values from your source.</text>
+</svg>

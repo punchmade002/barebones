@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Business cycle: real GDP against time, a wavy line crossing a rising trend line, with peak, recession, trough, recovery and one cycle marked.">
+<line class="ln" x1="80" y1="410" x2="80" y2="46"/>
+<polygon class="solid" points="75,54 85,54 80,40"/>
+<line class="ln" x1="80" y1="410" x2="698" y2="410"/>
+<polygon class="solid" points="690,405 690,415 704,410"/>
+<text class="b" x="80" y="26" text-anchor="middle">Output (real GDP)</text>
+<text class="b" x="390" y="446" text-anchor="middle">Time</text>
+<line class="a1" x1="90" y1="300" x2="680" y2="150"/>
+<path class="a2" fill="none" d="M90 350 C150 350 150 220 210 220 C270 220 270 289 330 289 C390 289 390 159 450 159 C510 159 510 228 570 228 C630 228 630 130 680 130"/>
+<text x="668" y="214" text-anchor="middle">Trend</text>
+<line class="lead" x1="668" y1="198" x2="668" y2="157"/>
+<line class="dash" x1="210" y1="216" x2="210" y2="104"/>
+<line class="dash" x1="450" y1="155" x2="450" y2="104"/>
+<line class="thin" x1="216" y1="104" x2="444" y2="104"/>
+<polygon class="solid" points="216,100 216,108 208,104"/>
+<polygon class="solid" points="444,100 444,108 452,104"/>
+<text x="330" y="92" text-anchor="middle">One cycle (peak to peak)</text>
+<text x="482" y="138">Peak (boom)</text>
+<line class="lead" x1="480" y1="142" x2="456" y2="157"/>
+<text x="300" y="190">Recession</text>
+<line class="lead" x1="296" y1="196" x2="272" y2="250"/>
+<text x="330" y="340" text-anchor="middle">Trough</text>
+<line class="lead" x1="330" y1="326" x2="330" y2="294"/>
+<text x="440" y="306">Recovery</text>
+<line class="lead" x1="442" y1="294" x2="393" y2="230"/>
+<circle class="solid" cx="450" cy="159" r="3.5"/>
+<circle class="solid" cx="330" cy="289" r="3.5"/>
+</svg>

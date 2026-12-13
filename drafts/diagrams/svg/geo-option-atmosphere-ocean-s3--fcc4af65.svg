@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Two temperature-height graphs comparing the environmental lapse rate with the adiabatic lapse rate of rising air: unstable air where the environment cools faster, and stable air where it cools more slowly.">
+<text x="200" y="36" text-anchor="middle" class="b">Unstable air</text>
+<text x="540" y="36" text-anchor="middle" class="b">Stable air</text>
+<path class="ln" fill="none" d="M60,340 L60,62"/>
+<polygon class="solid" points="60,52 54,67 66,67"/>
+<path class="ln" fill="none" d="M60,340 L350,340"/>
+<polygon class="solid" points="360,340 345,334 345,346"/>
+<path class="ln" fill="none" d="M400,340 L400,62"/>
+<polygon class="solid" points="400,52 394,67 406,67"/>
+<path class="ln" fill="none" d="M400,340 L690,340"/>
+<polygon class="solid" points="700,340 685,334 685,346"/>
+<text transform="translate(30,200) rotate(-90)" text-anchor="middle">Height</text>
+<text transform="translate(370,200) rotate(-90)" text-anchor="middle">Height</text>
+<text x="205" y="364" text-anchor="middle">Temperature</text>
+<text x="545" y="364" text-anchor="middle">Temperature</text>
+<polygon class="f4" points="220,340 170,110 90,110"/>
+<polygon class="f1" points="560,340 510,110 550,110"/>
+<path class="a1" fill="none" d="M220,340 L170,110"/>
+<path class="a2" fill="none" d="M220,340 L90,110"/>
+<path class="a1" fill="none" d="M560,340 L510,110"/>
+<path class="a2" fill="none" d="M560,340 L550,110"/>
+<text x="62" y="88" class="sm">Environmental lapse rate</text>
+<path class="lead" fill="none" d="M80,93 L90,106"/>
+<text x="255" y="150" class="sm">Adiabatic</text>
+<text x="255" y="166" class="sm">lapse rate</text>
+<path class="lead" fill="none" d="M250,152 L180,152"/>
+<text x="580" y="170" class="sm">Environmental</text>
+<text x="580" y="186" class="sm">lapse rate</text>
+<path class="lead" fill="none" d="M575,172 L536,172"/>
+<text x="420" y="150" class="sm">Adiabatic</text>
+<text x="420" y="166" class="sm">lapse rate</text>
+<path class="lead" fill="none" d="M485,152 L518,152"/>
+<text x="205" y="396" text-anchor="middle" class="sm">Rising air stays warmer than its surroundings,</text>
+<text x="205" y="412" text-anchor="middle" class="sm">so it keeps rising</text>
+<text x="545" y="396" text-anchor="middle" class="sm">Rising air becomes cooler than its surroundings,</text>
+<text x="545" y="412" text-anchor="middle" class="sm">so it sinks back</text>
+</svg>
