@@ -1,0 +1,909 @@
+{
+"subject": "chemistry",
+"styleExamples": {
+"chemistry": [
+"Diagram: a stoppered conical flask on a balance, containing sodium chloride solution, with a small test tube of silver nitrate solution standing upright inside; label the flask, stopper, test tube and both solutions.",
+"Diagram: a crucible with its lid on a pipeclay triangle (a wire frame with clay-covered sides that holds the crucible), on a tripod over a Bunsen burner; label the crucible, lid, pipeclay triangle, tripod and Bunsen burner."
+]
+},
+"subsections": [
+{
+"id": "chem1-s3",
+"title": "3. Questions, hypotheses and designing investigations",
+"newDiagrams": [
+{
+"what": "Corrosive and oxidising hazard symbols, drawn with labelled shapes",
+"auditNote": "2004 Q3(e), 2008 Q3(a) draw; no cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2004 — Section A — Q3 (e): The corrosive hazard symbol is a square (diamond) warning label showing a liquid spilling from a test tube onto a hand, with the hand burning/being eaten away (and a second drop attacking a surface). The drawing is black on an orange background.",
+"LC Chemistry Higher 2008 — Section A — Q3 (a): The oxidising hazard symbol is a flame above a circle (a flame sitting on top of an open circle), usually drawn in black on an orange-yellow square.\nIt warns that hydrogen peroxide is an oxidising agent that can cause or intensify fire.",
+"LC Chemistry Higher 2013 — Section A — Q3 (f)(ii): Corrosive symbol: a pictogram of a test tube pouring liquid onto a hand and a surface. In words, it shows liquid dripping from a test tube onto a surface.",
+"LC Chemistry Ordinary 2014 — Section A — Q3 (d): Axes correctly labelled and scaled; six points correctly plotted; smooth curve correctly drawn\nEstimate: 23 cm³",
+"LC Chemistry Ordinary 2021 — Section A — Q3 (a): axes correctly labelled with unit (°C and minute or min) or quantity (temperature and time or t); axes correctly scaled; 8 points correctly plotted; 3 further points correctly plotted; curve correctly drawn through points",
+"LC Chemistry Ordinary 2025 — Section A — Q3 (b)(i): Use graph paper.\nAxes: label the x-axis \"Concentration of Na₂S₂O₃ (M)\" and the y-axis \"Rate of reaction (min⁻¹)\".\nScales: x-axis 0 to 0.12 M in even steps of 0.02 M; y-axis 0 to 2.0 (or 2.2) min⁻¹ in even steps of 0.2 (or 0.5). Use most of the page.\nPlot all six points accurately: (0, 0), (0.02, 0.4), (0.04, 0.8), (0.06, 1.2), (0.08, 1.6), (0.1, 2.0).\nDraw one straight line of best fit through the points; it passes through the origin (rate is directly proportional to concentration)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Questions suitable for investigation",
+"b": "Every investigation starts with a question, but not every question can be settled in a laboratory. A scientific question is one that evidence can answer.",
+"points": "A scientific question can be answered by collecting evidence through observation (careful looking and recording) or experiment (changing something and measuring the effect). | A good question is specific and focused and names measurable quantities, so you know exactly what to measure. For example: “How does the concentration of hydrochloric acid affect the rate of its reaction with calcium carbonate?” | Questions of value, opinion or ethics, such as “Are plastics bad?”, cannot be answered by scientific investigation, because no measurement can decide what is good or bad. | A vague question, or one that cannot be tested with the available methods, is unsuitable. A vague question can often be refined into a testable one by naming the quantities to be measured."
+},
+{
+"block": 1,
+"h": "Variables",
+"b": "A variable is any factor in an experiment that can change. Sorting variables into three types is how you make a test fair and know what you are really testing.",
+"points": "The independent variable is the one the investigator deliberately changes, for example the concentration of acid. | The dependent variable is the one that is measured, and it may change as a result of changing the independent variable, for example the rate of reaction. | Controlled variables are all the other factors that could affect the result. They are kept the same so that the test is fair, because then any change in the result can only be due to the independent variable."
+},
+{
+"block": 2,
+"h": "Testable hypotheses",
+"b": "A hypothesis is based on existing scientific theory rather than on a guess. It turns a question into a statement that an experiment can test.",
+"points": "A hypothesis is a proposed explanation that leads to a testable prediction, so it is a statement, not a question. | A good hypothesis states the expected relationship between the independent and dependent variables and gives the reason. For example: “Increasing the concentration of acid increases the rate of reaction, because there are more acid particles per unit volume and so more frequent effective collisions”. | That reason is drawn from collision theory (the theory that reactions happen when particles collide with enough energy). | A hypothesis must be falsifiable, which means an experiment could show it to be wrong. A statement that no result could ever contradict cannot be tested. | A prediction is the specific result expected if the hypothesis is correct, for example “doubling the concentration will roughly halve the time taken”."
+},
+{
+"block": 3,
+"h": "Comparing strategies for testing a hypothesis",
+"b": "There is usually more than one way to collect evidence for the same hypothesis. Choosing between them means weighing each against a set of criteria.",
+"points": "A hypothesis can often be tested in more than one way. For example, the rate of a reaction that gives off gas can be found in three ways. | Measure the volume of gas collected in a gas syringe (a calibrated syringe that the gas pushes out), the mass lost on a balance, or the time taken for a solid to disappear. | Strategies are compared by validity (does it measure what it should?), the accuracy and precision of the measurements, how easily other variables can be controlled, safety, cost and time, and the range and number of data points. | The strategy chosen should give the most reliable and valid evidence with acceptable safety, and the choice must be justified, meaning you give reasons using the criteria above."
+},
+{
+"block": 4,
+"h": "Planning an investigation",
+"b": "A good plan lets someone else carry out your investigation exactly as you intended. It also shows that you have thought about the whole process before starting.",
+"points": "A plan states the aim or hypothesis, the variables, the equipment and chemicals, a step-by-step method, the measurements to be taken and how often, and the number of repeats. | A plan also includes a risk assessment (a check of what could go wrong and how to prevent it) and states how the data will be recorded and analysed. | Choose a suitable range and number of values for the independent variable, so that a trend can be seen. At least five values across a sensible range is a suggested minimum. | Include a control where appropriate: a set-up in which the factor being tested is absent, for comparison. For example, hydrogen peroxide with no catalyst shows how it behaves without the catalyst."
+},
+{
+"block": 5,
+"h": "Design terms: fairness, validity, reliability, error and integrity",
+"b": "Examiners use these words to judge how well an investigation was designed. Each one has a distinct meaning, so keep them separate.",
+"points": "Fairness (a fair test): only the independent variable is changed, and all other variables are controlled. | Validity: the investigation actually tests the hypothesis and measures what it claims to measure. It requires a fair test and suitable measurements. | Reliability: results can be trusted because they are consistent when the investigation is repeated. | Reliability is improved by repeating each measurement at least three times, calculating a mean (the average of the repeats), and comparing the results with those of other groups. | Accuracy and precision (how close a result is to the true value, and how close repeats are to each other) are improved by choosing suitable equipment and good technique. There is more on this in Measurement, error and data. | Error: likely sources of error are identified in advance and the design is changed to reduce them. For example, a burette rather tha"
+},
+{
+"block": 6,
+"h": "Selecting suitable equipment",
+"b": "The right piece of equipment depends on what is being measured and how exactly it must be measured. Resolution is the smallest change the instrument can show.",
+"points": "A pipette or burette is used for accurate volumes of solution, because they are made to deliver exact volumes. | A volumetric flask is used to make up a solution to an exact volume. | A measuring cylinder is used only where an approximate volume is enough, because it is less accurate than a pipette or burette. | A balance with a suitable resolution, for example 0.01 g, is used for small masses. | A thermometer or temperature probe with an appropriate range is used to measure temperature. | A gas syringe is used to measure gas volumes. | Data-loggers and sensors for pH, temperature and pressure give continuous readings, meaning the values are recorded automatically as the reaction proceeds. | Each choice of equipment is justified in terms of accuracy, precision and safety."
+},
+{
+"block": 7,
+"h": "Safe laboratory practice",
+"b": "Chemicals and equipment can cause burns, poisoning or fires, so safe habits are part of every investigation. These rules apply whatever the experiment.",
+"points": "Wear eye protection (safety glasses or goggles) and a lab coat, and tie back long hair, so that splashes and flames cannot reach the eyes, skin or hair. | Do not eat or drink in the laboratory, and wash hands after practical work, so that no chemical is swallowed. | Use a fume cupboard (a ventilated cabinet that draws fumes away) for toxic or harmful gases and for volatile (easily evaporating), flammable or harmful liquids. | Heat flammable liquids such as ethanol with a water bath or electric heater, never with a naked flame, because their vapour could catch fire. | When diluting concentrated acids, add the acid to water, never water to acid. | Use a pipette filler (a rubber bulb or device that draws liquid up); never pipette by mouth. | Know the location of the eyewash, fire blanket, extinguisher and first aid; report spills and breakages; dispose of chemicals as instructed."
+},
+{
+"block": 8,
+"h": "Risk assessment",
+"b": "A risk assessment is a planned check of what could cause harm in an experiment and how to prevent it. It depends on telling a hazard apart from a risk.",
+"points": "A hazard is anything that could cause harm, such as a corrosive acid (one that damages skin and materials). | A risk is the likelihood that harm will happen and how serious it would be. | 1. Identify each hazard from labels, hazard pictograms (warning symbols) and safety data sheets (documents giving a chemical's hazards and handling advice). | 2. Assess the risk of each hazard. | 3. Decide on control measures that reduce the risk. | 4. Know what to do in an emergency. | The GHS (Globally Harmonized System) uses nine hazard pictograms, each with a red diamond border: corrosive, flammable, toxic, harmful or irritant (exclamation mark), oxidising, health hazard, environmental hazard, explosive and compressed gas. | Example: concentrated sodium hydroxide is corrosive, so there is a risk of skin and eye burns. Controls are goggles, gloves, small volumes and dilute solutions where possible; i"
+}
+]
+},
+{
+"id": "chem1-s4",
+"title": "4. Measurement, error and data",
+"newDiagrams": [
+{
+"what": "Labelled, scaled graph with plotted points and smooth curve",
+"auditNote": "2014 Ord Q3(d), 2021 Q3(a) draw; no graph cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2004 — Section A — Q3 (e): The corrosive hazard symbol is a square (diamond) warning label showing a liquid spilling from a test tube onto a hand, with the hand burning/being eaten away (and a second drop attacking a surface). The drawing is black on an orange background.",
+"LC Chemistry Higher 2013 — Section A — Q3 (f)(ii): Corrosive symbol: a pictogram of a test tube pouring liquid onto a hand and a surface. In words, it shows liquid dripping from a test tube onto a surface.",
+"LC Chemistry Ordinary 2014 — Section A — Q3 (d): Axes correctly labelled and scaled; six points correctly plotted; smooth curve correctly drawn\nEstimate: 23 cm³",
+"LC Chemistry Ordinary 2020 — Section A — Q3 (d): axes correctly labelled with unit (cm3 and minute or min); axes correctly scaled; 6 points correctly plotted; 3 further points correctly plotted; smooth curve correctly drawn through points and (0, 0)",
+"LC Chemistry Ordinary 2021 — Section A — Q3 (a): axes correctly labelled with unit (°C and minute or min) or quantity (temperature and time or t); axes correctly scaled; 8 points correctly plotted; 3 further points correctly plotted; curve correctly drawn through points",
+"LC Chemistry Ordinary 2023 — Section B — Q9 (b)(i): axis correctly labelled g (mass, m); axis correctly labelled minute (min, time, t); axes correctly scaled; 7 points other than (0, 0) correctly plotted on graph paper; curve drawn through (very close to) points and origin",
+"LC Chemistry Ordinary 2025 — Section A — Q3 (b)(i): Use graph paper.\nAxes: label the x-axis \"Concentration of Na₂S₂O₃ (M)\" and the y-axis \"Rate of reaction (min⁻¹)\".\nScales: x-axis 0 to 0.12 M in even steps of 0.02 M; y-axis 0 to 2.0 (or 2.2) min⁻¹ in even steps of 0.2 (or 0.5). Use most of the page.\nPlot all six points accurately: (0, 0), (0.02, 0.4), (0.04, 0.8), (0.06, 1.2), (0.08, 1.6), (0.1, 2.0).\nDraw one straight line of best fit through the points; it passes through the origin (rate is directly proportional to concentration)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "SI units and conversions",
+"b": "Chemistry measurements only make sense when everyone uses the same units. SI (the international system of units) gives one agreed set, and you often have to convert between it and the smaller units used in the lab.",
+"points": "The SI base units used in chemistry are the metre (m) for length, kilogram (kg) for mass, second (s) for time, kelvin (K) for temperature and mole (mol) for amount of substance. Derived units are built from these, such as m³ for volume and the pascal (Pa) for pressure. | Volume: 1 dm³ (a cubic decimetre, a cube 10 cm along each edge) = 1 L = 1000 cm³ = 1000 mL. Also 1 m³ = 1000 dm³ = 1 000 000 cm³. | Mass: 1 kg = 1000 g, and 1 g = 1000 mg (milligrams), so a quantity in grams is turned into milligrams by multiplying by 1000. | Temperature: T (K) = θ (°C) + 273.15, often rounded to 273, where θ is the Celsius temperature. For example 25 °C = 298 K. Use kelvin in gas calculations because the kelvin scale starts at 0 K, with no negative values. | Pressure: 1 kPa = 1000 Pa. The IUPAC (the international chemistry organisation) standard pressure is 100 kPa (1 × 10⁵ Pa), and 1 atm (one atmospher"
+},
+{
+"block": 1,
+"h": "Accuracy and precision",
+"b": "Two words that sound alike describe how good a measurement is: accuracy and precision. They mean different things, and every instrument also has limits on how well it can measure.",
+"points": "Accuracy is how close a measurement, or a mean (the average of repeated readings), is to the true or accepted value. | Precision is how close repeated measurements are to each other, meaning their spread. | Precision is also used for the smallest division an instrument can read, which is its resolution. A scale marked in 0.1 cm³ steps has a finer resolution than one marked in 1 cm³ steps. | Results can be precise but not accurate, such as closely grouped readings that are all off the true value because a balance has not been zeroed (set to read 0 g with nothing on it). | Results can be accurate on average but not precise, with readings scattered on either side of the true value so that the mean lands close to it. | Every instrument has an uncertainty, the amount by which a reading could be out. | Typical school values are ±0.06 cm³ for a 25 cm³ pipette, ±0.05 cm³ per reading for a 50 cm³"
+},
+{
+"block": 2,
+"h": "Errors",
+"b": "No measurement is perfect. Errors fall into two types that behave differently, and knowing which type you have tells you how to reduce it.",
+"points": "Random error is unpredictable variation that scatters readings above and below the true value. It is reduced by repeating and averaging, because the highs and lows cancel out. | Examples of random error are misjudging the end point of a titration (the moment the indicator changes colour), reading a meniscus (the curved surface of a liquid in glassware) and temperature fluctuations. | Systematic error is a consistent error that shifts all readings in the same direction. | Examples of systematic error are a balance that has not been zeroed, a thermometer that reads 1 °C high, heat lost to the surroundings in a calorimetry experiment (one that measures heat changes), and parallax always from the same angle. | Repeating does not reduce systematic error, because every repeat is wrong in the same way. It is reduced by calibrating the equipment (checking it against a known standard and adjustin"
+},
+{
+"block": 3,
+"h": "Qualitative and quantitative data",
+"b": "Data are the observations and measurements collected in an experiment. They come in two kinds, and you choose which to record according to what the question asks.",
+"points": "Qualitative data are descriptions without numbers, such as a colour change, effervescence (fizzing as a gas is given off) or a precipitate (an insoluble solid) forming. | Quantitative data are measurements with numbers and units, such as a mass in g or a volume in cm³. | Select the data that answer the question. Record the raw data (the readings exactly as measured) first, then the processed data, such as means and rates, which are worked out from the raw data."
+},
+{
+"block": 4,
+"h": "Results tables",
+"b": "A results table organises raw data so it can be read and graphed. A set layout means a reader can see at once what was changed and what was measured.",
+"points": "The independent variable (the quantity you change) goes in the first column. The dependent variable (the quantity you measure in response) and its repeats go in the following columns, with a mean column. | Each column heading gives the quantity and its unit, e.g. “Time / s”, so units are not written in the body of the table. | All readings are recorded to the same number of decimal places, matching the resolution of the instrument (the smallest division it can read)."
+},
+{
+"block": 5,
+"h": "Drawing graphs",
+"b": "A graph turns a table of results into a picture of the pattern, and it lets you read off values or find a rate.",
+"points": "The independent variable is plotted on the x-axis (horizontal) and the dependent variable on the y-axis (vertical). Both axes are labelled with the quantity and its unit. | Scales are chosen so that the points fill more than half of the grid, with even and sensible intervals. | Points are plotted accurately as small crosses, which show the exact position of each reading. | A line or smooth curve of best fit is drawn through the general trend, because the line shows the underlying pattern. The points are not joined dot to dot. | The line is not forced through the origin unless the origin is a real data point. | A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories."
+},
+{
+"block": 6,
+"h": "Analysing data",
+"b": "Once the data are plotted, you describe the pattern, measure it and use it to predict. These skills are used to read off values, find rates and draw conclusions.",
+"points": "Describe the pattern: the values increase, decrease, level off, are directly proportional (a straight line through the origin, so doubling one variable doubles the other) or are inversely proportional (one variable goes up as the other goes down). | The gradient (steepness) of a straight line is the change in y divided by the change in x. | For a curve, the gradient at a point is found from a tangent (a straight line touching the curve at that point only) drawn at that point; this gives a rate. | Interpolation reads a value within the range of the data; extrapolation extends the line beyond it and is less reliable, because the pattern may not continue outside the range measured. | Both interpolation and extrapolation are predictions. | Trends in a table or a series of compounds allow predictions, e.g. the boiling point of the next alkane (the next hydrocarbon in the series) can be predic"
+},
+{
+"block": 7,
+"h": "Scientific notation (assumed knowledge)",
+"b": "Chemistry uses very large and very small numbers, such as the number of particles in a mole. Scientific notation writes them compactly.",
+"points": "Scientific notation (standard form) writes a number as A × 10ⁿ, where A is between 1 and 10 and n is a whole number (the power of ten). | The Avogadro constant (the number of particles in one mole) is 6.02 × 10²³ mol⁻¹. | 0.00050 = 5.0 × 10⁻⁴: the decimal point moves four places to the right, so the power of ten is −4."
+},
+{
+"block": 8,
+"h": "Anomalous results and conclusions",
+"b": "The last steps of analysis are to deal with any result that does not fit and then to state what the data show. A good conclusion is tied to the data and to the hypothesis (the prediction being tested).",
+"points": "An anomalous result does not fit the pattern of the other results. It is identified on the graph or in the table, and a reason is suggested, such as a misreading. | An anomalous result is left out of the mean and of the line of best fit, and this is stated, so the reader knows the data were treated openly. | A conclusion states the relationship shown by the data and says whether it supports the hypothesis. | A conclusion explains the relationship using scientific theory or a model, e.g. collision theory (the model that reactions happen when particles collide). | The conclusion is justified by reference to the data and states its limits: the range tested, the amount of data and the size of the errors. | Correlation (a link between two variables) does not prove causation (that one causes the other): the link may be due to a third factor."
+}
+]
+},
+{
+"id": "chem11-s1",
+"title": "1. Acids, bases and their reactions",
+"newDiagrams": [
+{
+"what": "Corrosive hazard symbol: test tube pouring liquid onto a hand",
+"auditNote": "2018 H Q3(c)(ii) draw; no cue"
+},
+{
+"what": "Gas delivery tube from reaction flask into limewater, labelled",
+"auditNote": "2024 Ord Q3(b)(i) draw; no apparatus cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2018 — Section A — Q3 (c)(ii): Corrosive hazard pictogram: a diagram showing liquid being poured from a test tube onto a hand and a metal object (the corrosion symbol).",
+"LC Chemistry Ordinary 2024 — Section A — Q3 (b)(i): delivery tube from reaction container; liquid (limewater) in a container; mouth of tube under the surface of the liquid"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Properties of acids",
+"b": "Acids show a common set of properties that can be observed in the laboratory and at home. These shared properties are how we decide whether a substance counts as an acid.",
+"points": "Acids taste sour, but laboratory chemicals must never be tasted because many are corrosive or poisonous. | Acids turn blue litmus (a dye that changes colour in acids and bases) red, and they have a pH below 7 (pH is a number that describes how acidic or basic a solution is). | Acids react with reactive metals such as magnesium and zinc to give hydrogen gas, so bubbles form on the metal. | Acids react with carbonates (compounds containing the CO₃²⁻ ion, such as chalk) to give carbon dioxide, seen as fizzing. | Acids neutralise bases, which means they react with them so that both lose their acidic or basic character. | Examples: hydrochloric acid (HCl), sulfuric acid (H₂SO₄), nitric acid (HNO₃), ethanoic acid (CH₃COOH, in vinegar) and citric acid (in citrus fruits)."
+},
+{
+"block": 1,
+"h": "Properties of bases",
+"b": "Bases are the chemical opposites of acids. Their properties mirror those of acids, and some of them dissolve in water to form alkalis.",
+"points": "Bases taste bitter and feel soapy or slippery, because they react with the oils on the skin. | Bases turn red litmus blue and have a pH above 7. | Bases neutralise acids, so an acid and a base each cancel out the other's properties. | An alkali is a base that dissolves in water, e.g. sodium hydroxide (NaOH), potassium hydroxide (KOH) and aqueous ammonia (NH₃), which is ammonia dissolved in water. | Many bases are insoluble in water, e.g. copper(II) oxide and magnesium hydroxide, so they are not alkalis. | Concentrated alkalis (those with a lot of dissolved base in a small volume of water) are corrosive, meaning they damage skin and other materials: sodium hydroxide is the main ingredient of oven cleaners and drain cleaners."
+},
+{
+"block": 2,
+"h": "Acid–base indicators",
+"b": "You cannot tell whether a clear solution is acidic or basic by looking at it, so chemists add an indicator. An indicator is a substance that changes colour depending on whether it is in an acidic or a basic solution.",
+"points": "Litmus is red in acid and blue in base, so it is the simplest test for which kind of solution you have. | Phenolphthalein is colourless in acid and pink in base; it changes colour between pH 8.3 and pH 10. | Methyl orange is red in acid and yellow in base; it changes colour between pH 3.1 and pH 4.4. | Universal indicator is a mixture of indicators, so it gives a range of colours across the pH scale: red in strong acid, through orange, yellow and green at pH 7, to blue and purple in strong base. | Natural indicators, such as red cabbage extract, also change colour between acidic and basic solutions."
+},
+{
+"block": 3,
+"h": "Everyday acids and bases",
+"b": "Common substances are classed as acids or bases according to the properties they show. For each one, the category is justified by a property you can observe or a substance it contains.",
+"points": "Vinegar is an acid: it contains ethanoic acid, tastes sour, turns blue litmus red and fizzes with baking soda. | Citric juices are acids: lemon juice contains citric acid, tastes sour and has a pH of about 2–3; orange juice has a pH of about 3–4. | Antacids (medicines for excess stomach acid) are bases: they contain magnesium hydroxide, aluminium hydroxide, calcium carbonate or sodium hydrogencarbonate, and neutralise excess stomach acid. | Toothpaste is mildly basic, so it neutralises the acids that bacteria in plaque (the film of bacteria on teeth) produce, which would otherwise attack tooth enamel (the hard outer layer of the tooth). | Baking soda (sodium hydrogencarbonate) is a weak base. | Oven cleaner (sodium hydroxide) is a strong alkali, which is why it is corrosive and must be handled with care. | Lemonade and cola are acids because they contain citric, carbonic or phosphoric ac"
+},
+{
+"block": 4,
+"h": "Neutralisation in everyday life",
+"b": "Neutralisation is the reaction of an acid with a base to form a salt and water; the acid and base cancel out each other's properties. This is useful whenever something is too acidic and needs to be corrected.",
+"points": "Lime in agriculture: crops grow poorly in acidic soil, so farmers spread lime (calcium oxide or calcium hydroxide) or ground limestone (calcium carbonate) to neutralise the acid and raise the soil pH. | Ground limestone in soil: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂. Here H⁺ stands for the acid in the soil. | Acid indigestion: the stomach contains hydrochloric acid, and excess acid causes indigestion and heartburn, so a base is taken to remove it. | Antacid tablets neutralise the excess acid, e.g. Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O. | Sodium hydrogencarbonate in an antacid also neutralises stomach acid: NaHCO₃ + HCl → NaCl + H₂O + CO₂. | Lime is added to acidic lakes to neutralise the acid, so the water becomes less acidic. | Toothpaste neutralises plaque acid, and baking soda is a claimed remedy for a bee sting, which is said to be acidic."
+},
+{
+"block": 5,
+"h": "Salts",
+"b": "Acid–base reactions produce salts, and the name of a salt comes from the acid and the metal. Knowing this lets you name the product of any acid reaction.",
+"points": "A salt is a compound formed when the hydrogen of an acid is replaced by a metal ion or an ammonium ion (NH₄⁺). | Hydrochloric acid gives chlorides, e.g. NaCl, because the chloride ion Cl⁻ is what remains of the acid. | Sulfuric acid gives sulfates; nitric acid gives nitrates; ethanoic acid gives ethanoates; carbonic acid gives carbonates. | Sulfuric acid is diprotic, with two replaceable hydrogens, so one mole of it (a fixed amount of substance) reacts with twice as much sodium hydroxide as one mole of hydrochloric acid does."
+},
+{
+"block": 6,
+"h": "Acid + base (neutralisation)",
+"b": "General word equation: acid + base → salt + water. A base here includes metal oxides and hydroxides, and ammonia.",
+"points": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) | H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l) | With an insoluble metal oxide: 2HCl(aq) + CuO(s) → CuCl₂(aq) + H₂O(l); the black solid dissolves to give a blue solution. | With ammonia: NH₃(aq) + HCl(aq) → NH₄Cl(aq); this forms an ammonium salt and no water. | Ionic equation (showing only the ions that react) for any strong acid and strong alkali: H⁺(aq) + OH⁻(aq) → H₂O(l). | Neutralisation is exothermic, so it releases heat."
+},
+{
+"block": 7,
+"h": "Acid + metal",
+"b": "General word equation: acid + metal → salt + hydrogen. This applies to metals above hydrogen in reactivity, such as magnesium, zinc and iron.",
+"points": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g): the magnesium disappears, the mixture fizzes and the flask gets warm. | Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g). | Copper does not react with dilute hydrochloric or sulfuric acid, because it is below hydrogen in the electrochemical series (the list of metals in order of reactivity). | Test for hydrogen: a lighted splint held at the mouth of the tube gives a squeaky pop."
+},
+{
+"block": 8,
+"h": "Acid + carbonate or hydrogencarbonate",
+"b": "General word equation: acid + carbonate → salt + water + carbon dioxide. Hydrogencarbonates (compounds containing the HCO₃⁻ ion) behave the same way.",
+"points": "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); acids react with carbonates even when the carbonate is insoluble, as calcium carbonate is. | Na₂CO₃(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + H₂O(l) + CO₂(g). | Hydrogencarbonates react the same way: NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g). | Test for carbon dioxide: it turns limewater (a solution of calcium hydroxide) milky, Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)."
+},
+{
+"block": 9,
+"h": "Predicting products",
+"b": "Use this method to write the equation for any reaction of an acid. It works because each type of reaction always gives the same pattern of products.",
+"points": "Step 1: Identify the reaction type from the other reactant: a base, a metal, or a carbonate or hydrogencarbonate. | Step 2: Name the salt from the metal (or ammonium) ion and the acid. | Step 3: Add the other products: water for a base; hydrogen for a metal; water and carbon dioxide for a carbonate or hydrogencarbonate. | Step 4: Balance the equation, so that each element has the same number of atoms on both sides. | Example: magnesium oxide and nitric acid give MgO(s) + 2HNO₃(aq) → Mg(NO₃)₂(aq) + H₂O(l), magnesium nitrate. | Example: potassium carbonate and ethanoic acid give K₂CO₃ + 2CH₃COOH → 2CH₃COOK + H₂O + CO₂, potassium ethanoate."
+}
+]
+},
+{
+"id": "chem12-s1",
+"title": "1. Standard solutions and acid–base titrations",
+"newDiagrams": [
+{
+"what": "pH against volume titration curve, labelled axes and equivalence point",
+"auditNote": "2015 H Q9(c) draw; no curve cue"
+},
+{
+"what": "Burette reading: curved meniscus with bottom touching the mark",
+"auditNote": "2015 Ord Q2(c) draw; no meniscus cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2003 — Section B — Q10 (b)1: Draw on graph paper:\n- Vertical axis: labelled pH, scaled from about 2 to 14.\n- Horizontal axis: labelled volume of NaOH added (cm³), scaled from 0 to 40 cm³.\n- Plot the points: (0, 3.1); (5, 4.2); (10, 4.8); (15, 5.2); (17, 5.6); (19, 6.0); (21, 11.2); (23, 11.6); (25, 12.1); (30, 12.4); (35, 12.5); (40, 12.6).\n- Join the points with a smooth curve. It starts at pH 3.1, rises gently to about pH 6 at 19 cm³, then rises steeply between 19 and 21 cm³ to about pH 11 (the vertical section, with the ",
+"LC Chemistry Higher 2006 — Section B — Q8 (b)(ii): Graph with the pH axis labelled, rising through 7 to above 7.\nNeutralisation (equivalence) point at about 25 cm³.\nSteep, almost vertical rise from about pH 6.5 to pH 10.5 at the equivalence point.",
+"LC Chemistry Higher 2015 — Section B — Q9 (c): Plot pH (y-axis) against volume of NaOH added in cm³ (x-axis), labelling both axes.\nScales: x-axis 0 to 40 cm³ (e.g. 5 cm³ per division); y-axis pH 0 to 14 (e.g. 1 unit per division).\nPlot every point from the table, e.g. (0, 3.3), (10, 4.8), (15, 5.1), (19.0, 6.2), (19.8, 7.0), (20.0, 8.9), (20.2, 10.7), (22.0, 11.6), (30.0, 12.3), (40.0, 12.4), and join them with a smooth curve.\nShape: starts at pH 3.3, rises slowly to about pH 5 by 15 cm³, then climbs more steeply; the near-vertical jump lies",
+"LC Chemistry Ordinary 2015 — Section A — Q2 (c): curved meniscus with bottom of meniscus touching L"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Volumetric analysis",
+"b": "Volumetric analysis uses a measured volume of reaction to find an unknown concentration. It is the basis of every titration, so the terms here are used throughout the subsection.",
+"points": "Volumetric analysis (titration) finds the concentration of a solution, the analyte (the solution being analysed), by measuring the volume that reacts exactly with a known volume of another solution of known concentration. | The calculation depends on knowing one concentration exactly, so at least one of the two solutions must be a standard solution (a solution whose concentration is accurately known). | Titre: the volume of solution added from the burette (the long graduated glass tube with a tap, used to add measured volumes of liquid). | End point: the point at which the indicator (a substance that changes colour depending on whether the solution is acidic or basic) changes colour. | Equivalence point: the point at which the reactants have reacted in exactly the mole ratio of the balanced equation (the ratio of the numbers of moles shown by the coefficients). | A good indicator is one "
+},
+{
+"block": 1,
+"h": "Primary standards",
+"b": "A titration answer can only be as good as the solution it is measured against. That is why one special type of substance, the primary standard, is used to fix the concentration.",
+"points": "A primary standard is a very pure, stable substance of known formula that can be weighed accurately and dissolved to give a standard solution directly. Its properties and the method for making up a standard solution are in Solutions and concentration. | Acid–base primary standard: anhydrous sodium carbonate, Na₂CO₃ (anhydrous means it contains no water of crystallisation, so its formula and mass are exact). | Redox primary standard: ammonium iron(II) sulfate, (NH₄)₂Fe(SO₄)₂·6H₂O. Redox titrations are ones where electrons are transferred, and this is mentioned here only as an example. | Every result in volumetric analysis is only as accurate as the standard: an impure or unstable standard gives a wrong concentration, and so a wrong answer for the analyte."
+},
+{
+"block": 2,
+"h": "Standardising solutions",
+"b": "Some reagents cannot be made up directly as standard solutions, because their concentration changes or cannot be known from the mass weighed out. Their concentration must instead be found by titration, a process called standardisation.",
+"points": "Sodium hydroxide absorbs water and carbon dioxide from the air, so the mass weighed out is not all NaOH. | Hydrochloric acid is volatile (it evaporates easily, so hydrogen chloride is lost from the solution). | Potassium manganate(VII) solution slowly decomposes, especially in light and in the presence of organic matter, forming MnO₂. | Sodium thiosulfate crystals have an uncertain water content, so their formula mass, and the number of moles weighed out, is uncertain. | Standardisation is finding the exact concentration of such a solution by titrating it against a primary standard, or against a solution already standardised against one. | Example: hydrochloric acid is standardised by titration against a standard solution of sodium carbonate: Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). | Example: sodium hydroxide is then standardised against the standardised hydrochloric acid, a"
+},
+{
+"block": 3,
+"h": "Apparatus",
+"b": "A titration uses a small set of apparatus, each with a specific job. Knowing what each item is for lets you explain why it is used.",
+"points": "Pipette, used with a pipette filler (a rubber bulb that draws liquid up): delivers an exact volume, e.g. 25.0 cm³, of one solution into a conical flask. | Burette: delivers measured, variable volumes of the other solution, read to 0.05 cm³. | Conical flask: can be swirled without splashing, and holds the pipetted solution during the titration. | White tile: placed under the flask so that the colour change shows clearly. | Funnel: used to fill the burette and then removed. | Wash bottle of deionised water (water with dissolved ions removed): used to rinse the apparatus and to wash down the flask. | Indicator: added to the conical flask. | Diagram: a burette clamped above a conical flask on a white tile, with the pipette and pipette filler shown separately; label burette, tap, pipette, pipette filler, conical flask and white tile."
+},
+{
+"block": 4,
+"h": "Preparing the pipette and burette",
+"b": "Each rinse removes water or other solution that would dilute the solution it is about to hold. Following the steps in order, with the reason for each, is what the exam asks for.",
+"points": "Rinse the pipette with deionised water, then with a little of the solution it is to measure, so that any water left in it does not dilute the solution. | Draw the solution up above the mark using a pipette filler, then let it down until the bottom of the meniscus (the curved surface of the liquid) sits on the mark at eye level. | Let the solution run into the conical flask, touching the tip against the inside of the flask at the end; do not blow out the last drop, because the pipette is calibrated (marked to deliver an exact volume) to allow for it. | Rinse the burette with deionised water, then with the solution it is to contain, so that any water left in it does not dilute the solution. | Fill the burette using a funnel, then remove the funnel, because drips from it would change the reading. | Run a little solution out through the tap to fill the part below the tap and remove any air b"
+},
+{
+"block": 5,
+"h": "Carrying out the titration",
+"b": "A titration is done twice over: a quick rough run to find roughly where the end point is, then careful accurate runs. Each step is there to make the final volume as precise as possible.",
+"points": "Add two or three drops of the indicator to the conical flask. | Add solution from the burette while swirling the flask; first do a rough titration to find the approximate end point. | In the accurate titrations, add the solution quickly to within about 1 cm³ of the rough titre, then add it drop by drop, swirling, until one drop gives a permanent colour change. | Wash the inside walls of the flask with deionised water near the end point, so that all the reagent reacts. | Repeat until two accurate titres agree to within 0.1 cm³, then average them, leaving out the rough titre."
+},
+{
+"block": 6,
+"h": "Strong acid–strong base: hydrochloric acid and sodium hydroxide",
+"b": "Hydrochloric acid is a strong acid and sodium hydroxide a strong base, meaning each ionises fully in water. This is the simplest titration, with a 1 : 1 mole ratio.",
+"points": "Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l), with a mole ratio of 1 : 1. | Indicator: phenolphthalein, which changes from colourless to pink as NaOH is added from the burette, or methyl orange. | Either indicator works because the pH (the scale of acidity) changes sharply over a wide range at the equivalence point. | Sample data: 25.0 cm³ of NaOH needs a mean titre of 22.5 cm³ of 0.100 mol L⁻¹ HCl. | Moles HCl = 0.100 × 0.0225 = 2.25 × 10⁻³ mol. | Moles NaOH = 2.25 × 10⁻³ mol, because the mole ratio is 1 : 1. | Concentration of NaOH = 2.25 × 10⁻³ mol ÷ 0.0250 L = 0.0900 mol L⁻¹."
+},
+{
+"block": 7,
+"h": "Strong acid–weak base: hydrochloric acid and sodium carbonate",
+"b": "Sodium carbonate is the primary standard used to standardise hydrochloric acid. It is a weak base (one that ionises only partly in water), and the mole ratio is not 1 : 1, so the equation must be used in the calculation.",
+"points": "Equation: Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), with a mole ratio of Na₂CO₃ : HCl of 1 : 2. | Indicator: methyl orange, which is yellow in the sodium carbonate and turns orange-red at the end point as acid is added. | Phenolphthalein is unsuitable because it changes colour in alkaline solution, before the end point. | Sample data: 25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 23.8 cm³ of HCl. | Moles Na₂CO₃ = 0.0500 × 0.0250 = 1.25 × 10⁻³ mol. | Moles HCl = 2 × 1.25 × 10⁻³ = 2.50 × 10⁻³ mol, because the mole ratio is 1 : 2. | Concentration of HCl = 2.50 × 10⁻³ mol ÷ 0.0238 L = 0.105 mol L⁻¹. | Ammonia, a weak base, is titrated with hydrochloric acid in the same way, using methyl orange: NH₃(aq) + HCl(aq) → NH₄Cl(aq)."
+},
+{
+"block": 8,
+"h": "Safety",
+"b": "The solutions used in these titrations can harm skin and eyes, so a few precautions apply every time.",
+"points": "Wear goggles: sodium hydroxide is corrosive (it burns tissue), especially to the eyes, and hydrochloric acid is corrosive or irritant. | Use a pipette filler, never the mouth, so that no solution is swallowed. | Fill the burette while it is below eye level, for example by lowering it or removing it from the stand, so that you do not spill solution towards your face."
+}
+]
+},
+{
+"id": "chem17-s1",
+"title": "1. Rate of reaction and collision theory",
+"newDiagrams": [
+{
+"what": "Graph against sodium thiosulfate concentration, axes scaled 0 to 0.10 M",
+"auditNote": "2002 H Q3(c) draw; no concentration graph cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2001 — Section B — Q5 (b): Axes: x-axis labelled Time (minutes), linear scale 0 to 16 (e.g. 2 min per division); y-axis labelled Volume of hydrogen (cm³), linear scale 0 to 30 or more (e.g. 5 cm³ per division).\nPlot the nine points: (0, 0), (2, 14), (4, 22), (6, 26), (8, 28), (10, 29), (12, 30), (14, 30), (16, 30).\nDraw a smooth curve through the points: steep at the start, getting gradually flatter, and horizontal at 30 cm³ from about 12 minutes onwards.",
+"LC Chemistry Higher 2002 — Section A — Q3 (c): Graph: x-axis labelled Concentration of sodium thiosulfate (M), scale 0 to 0.10; y-axis labelled Rate = 1/time (min⁻¹), scale 0 to 0.80.\nPlot the points (0.02, 0.16), (0.04, 0.32), (0.06, 0.48), (0.08, 0.64), (0.10, 0.80).\nDraw a straight line through the points that passes through the origin.\nConclusion: the rate of reaction is directly proportional to the concentration of sodium thiosulfate (rate/concentration is constant). Doubling the concentration doubles the rate.",
+"LC Chemistry Ordinary 2002 — Section A — Q3 (c): Axes: volume of O₂ (cm³) on the y-axis, labelled with units and scaled 0 to 80 cm³ (e.g. 10 cm³ per division). Time (minutes) on the x-axis, labelled with units and scaled 0 to 16 min (e.g. 2 min per division).\nPlot all nine points accurately: (0, 0), (2, 36), (4, 54), (6, 63), (8, 68), (10, 71), (12, 73), (14, 74), (16, 74).\nDraw a smooth curve through the points: it starts at the origin, is steepest at the start (about 18 cm³ per min over the first 2 min), then flattens and levels off at about",
+"LC Chemistry Higher 2004 — Section B — Q8 (b)(ii): On the copied diagram, draw the peak of the curve lower than the original peak, showing the reduced activation energy.\nThe reactant and product energy levels stay at the same heights, showing that the enthalpy change (ΔH) is unchanged by the catalyst.",
+"LC Chemistry Higher 2005 — Section A — Q3 (d): Labelled and scaled axes. Points plotted correctly. Curve drawn [has to be drawn to (0, 0)]",
+"LC Chemistry Ordinary 2005 — Section A — Q3 (b): Reaction vessel / Reagent(s) identified in vessel / Delivery tube from reaction vessel to suitable means of gas collection / Graduated collection vessel",
+"LC Chemistry Ordinary 2005 — Section A — Q3 (c): Axes: time/min on the x-axis (scale 0 to 16, e.g. 2 min per main division) and volume of O₂/cm³ on the y-axis (scale 0 to 100, e.g. 10 cm³ per division). Label both axes with quantity and units.\nPlot all nine points: (0, 0.0), (2, 31), (4, 55), (6, 74), (8, 87), (10, 95), (12, 99), (14, 100), (16, 100).\nDraw a smooth curve through the points, starting at the origin, steep at first and levelling off at 100 cm³.",
+"LC Chemistry Higher 2007 — Section B — Q9 (b): Axes: time/min on the x-axis (0 to 9, e.g. 1 min per division) and mass of CO₂/g on the y-axis (0 to 2.4, e.g. 0.2 g per division). Label both axes with quantity and units.\nPlot all nine points: (0, 0.00), (1.0, 0.66), (2.0, 1.20), (3.0, 1.60), (4.0, 1.90), (5.5, 2.10), (7.0, 2.18), (8.0, 2.20), (9.0, 2.20).\nDraw a smooth curve through the points, starting at (0, 0), steep at first and levelling off at 2.20 g."
+],
+"blocks": [
+{
+"block": 0,
+"h": "What rate of reaction means",
+"b": "Some reactions finish in a flash and others take years. Rate of reaction is the measure chemists use to say exactly how fast a reaction goes, and it is always a change per unit of time.",
+"points": "Rate of reaction is the change in concentration (the amount of substance per litre of solution) of a reactant (a substance used up) or a product (a substance formed) per unit time. | When concentration is measured, rate is given in mol L⁻¹ s⁻¹ or mol L⁻¹ min⁻¹, that is, moles per litre changing each second or each minute. | When another quantity is followed, rate is that quantity per unit time, e.g. cm³ of gas per minute (cm³ min⁻¹) or grams of mass lost per second (g s⁻¹). | Rate can be followed by the disappearance of a reactant or the appearance of a product; the two are linked by the mole ratio (the ratio of the numbers in front of the formulas) in the balanced equation. | For example, in 2H₂O₂(aq) → 2H₂O(l) + O₂(g), H₂O₂ is used up twice as fast, in moles, as O₂ is formed, because the equation shows 2 mol H₂O₂ for every 1 mol O₂. | A fast reaction has a large change in a short time;"
+},
+{
+"block": 1,
+"h": "Following a reaction: gas volume and mass loss",
+"b": "To find a rate you need a property that changes as the reaction goes and that you can measure repeatedly. When a reaction gives off a gas, either the gas volume or the mass lost can be tracked.",
+"points": "Measure the volume of gas produced at regular time intervals, collected in a gas syringe (a calibrated syringe that the gas pushes out) or over water in an inverted graduated cylinder, e.g. oxygen from hydrogen peroxide. | When volume is measured, collect the gas in a graduated cylinder or gas syringe, not a gas jar, because a gas jar has no scale to read the volume from. | Diagram: a flask joined by a delivery tube to a gas syringe, or to an inverted graduated cylinder full of water standing in a trough; label the flask, reactants, delivery tube and the gas collector. | Measure the loss in mass as a gas escapes, with the flask on an electronic balance, because the escaping gas carries mass away from the flask. | A cotton-wool plug in the flask neck lets the gas out but stops acid spray being lost, which would give a false mass loss. | Equation for the mass-loss method: CaCO₃(s) + 2HCl(a"
+},
+{
+"block": 2,
+"h": "Following a reaction: time for a change and colour",
+"b": "Not every reaction gives off a gas. Another way to follow a reaction is to time how long a fixed amount of change takes, or to watch a colour change.",
+"points": "Measure the time for a fixed amount of reaction to happen, e.g. the time for a sulfur precipitate (a solid formed in a solution) to hide a cross under the flask. | Equation for the cross method: Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(g) + S(s) + H₂O(l). | The sulfur precipitate is pale yellow; in the cross method, 1/time is used as the rate, because the same amount of sulfur forms to hide the cross in every run, so a shorter time means a faster rate. | Diagram: a conical flask of sodium thiosulfate solution standing on a paper marked with a cross, viewed from above; label the flask, the solution and the cross. | Follow a colour change, by eye or with a light sensor, when a reactant or product is coloured. | The method chosen must measure a property that changes as the reaction proceeds and can be measured quickly without disturbing the reaction."
+},
+{
+"block": 3,
+"h": "How rate changes during a reaction",
+"b": "A reaction does not run at one steady speed. Its rate falls as it goes, and the shape of a graph shows this.",
+"points": "The rate is greatest at the start, when the concentration of reactants is highest, so there are the most particles available to react. | As the reaction proceeds, reactants are used up, their concentration falls, and the rate decreases. | The reaction stops when the limiting reactant (the reactant that runs out first) is used up; the rate is then zero. | On a graph of product volume against time, the curve is steepest at the start, becomes less steep, and levels off to a horizontal line when the reaction is complete. | The gradient (steepness) of the curve at any point is the rate at that time, so a steep curve means fast and a flat line means no reaction. | On a graph of reactant concentration against time, the curve falls steeply at first and levels off; its gradient is negative, but the rate is quoted as a positive number. | The final amount of product depends only on the amount of li"
+},
+{
+"block": 4,
+"h": "Why rate matters",
+"b": "Controlling how fast a reaction goes is useful in industry, in the kitchen and in the body.",
+"points": "Industry wants fast reactions, so that products are made quickly and economically. | Slow reactions are also useful: food is kept in a fridge because the reactions that spoil it are slower at low temperature. | The rates of reactions in the body are controlled by enzymes (biological catalysts). There is more on this in “Catalysis and energy profiles”."
+},
+{
+"block": 5,
+"h": "The collision theory",
+"b": "Collision theory explains what has to happen at the level of particles for a reaction to take place. It is the idea behind every factor that changes rate.",
+"points": "For a reaction to happen, the reacting particles (atoms, molecules or ions) must collide. | Most collisions do not lead to reaction: the particles just bounce apart. | A collision leads to reaction only if the particles collide with at least a minimum amount of energy, the activation energy, so that bonds can begin to break. | Activation energy (Ea) is the minimum energy that colliding particles must have for a reaction to occur. | An effective collision is one that results in the formation of products. | The rate of a reaction depends on the number of effective collisions per second: anything that increases the number of collisions per second, or the fraction of collisions with energy at or above Ea, increases the rate."
+},
+{
+"block": 6,
+"h": "Fast and slow reactions: examples",
+"b": "Reactions range from instantaneous to almost undetectable. The syllabus asks for examples of both.",
+"points": "Fast: mixing silver nitrate and sodium chloride solutions gives a white precipitate of silver chloride instantly. | Ionic equation (showing only the ions that react) for that reaction: Ag⁺(aq) + Cl⁻(aq) → AgCl(s). | Other fast reactions: neutralisation of an acid by an alkali, the explosion of a hydrogen–oxygen mixture when ignited, and burning magnesium. | Slow: rusting of iron takes days to years. | Fermentation of glucose by yeast (the breakdown of glucose by yeast to make ethanol) takes days. | A mixture of hydrogen and oxygen at room temperature, without a spark or catalyst, shows no detectable reaction, even though it explodes when ignited."
+},
+{
+"block": 7,
+"h": "Why ionic reactions are fast and covalent ones slower",
+"b": "Whether a reaction is fast or slow depends on its activation energy, which in turn depends on whether bonds must be broken first.",
+"points": "Reactions between oppositely charged ions in solution are usually very fast: the ions are already free and attract each other, so no bonds need to be broken before they combine. | Because no bonds need to be broken, the activation energy for reactions between oppositely charged ions is very low. | Reactions between covalent molecules are usually slower, because covalent bonds (bonds formed by sharing electrons) must be broken before new bonds can form, so the activation energy is higher. | A reaction with a high activation energy is slow at room temperature because few collisions have enough energy; a reaction with a low activation energy is fast."
+},
+{
+"block": 8,
+"h": "Concentration",
+"b": "Concentration is the first factor that collision theory explains. More particles in the same space means more chances to collide.",
+"points": "Increasing the concentration of a reactant in solution increases the number of particles per unit volume. | The particles collide more often, so there are more collisions, and more effective collisions, per second, and the rate increases. | In many reactions the rate is directly proportional to the concentration of a reactant: a graph of rate against concentration is a straight line through the origin, as shown by the thiosulfate investigation in “Investigation: factors affecting rate”."
+},
+{
+"block": 9,
+"h": "Surface area (particle size)",
+"b": "For a solid, only the outside can react. Cutting a solid into smaller pieces exposes more of it without adding any more substance.",
+"points": "Only particles at the surface of a solid can collide with the other reactant, so particles buried inside a lump cannot react until the surface is used up. | Breaking a solid into smaller pieces or a powder increases the surface area exposed for the same mass, so there are more collisions per second and the rate increases. | For example, powdered calcium carbonate reacts faster with hydrochloric acid than the same mass of marble chips. | Dust explosions: a very fine combustible powder spread in air has an enormous surface area and can burn so fast that it explodes. | Dust explosions are a risk in flour mills, grain silos and coal mines. | A dust explosion needs a combustible dust, finely divided and dry, dispersed in air (oxygen), in an enclosed space, with a source of ignition such as a spark or flame."
+},
+{
+"block": 10,
+"h": "Temperature: why a rise speeds up reactions",
+"b": "Raising the temperature speeds up most reactions. Collision theory gives two reasons, and one matters far more than the other.",
+"points": "Raising the temperature increases the rate of almost all reactions. | For many reactions near room temperature the rate roughly doubles for each 10 °C rise; this is an approximate rule, not a law. | Reason 1: at a higher temperature particles have more kinetic energy (energy of movement) and move faster, so they collide more often. | Reason 2: a much greater fraction of the collisions have energy equal to or greater than the activation energy, so a greater fraction of collisions are effective. | Reason 2 is the more important: a 10 °C rise increases the number of collisions per second only slightly, but greatly increases the number of particles with energy at or above Ea. | Raising the temperature does not change the activation energy; it changes how many particles have enough energy to overcome it."
+},
+{
+"block": 11,
+"h": "Temperature: the energy distribution graph",
+"b": "Particles in a sample do not all have the same energy. A graph of how the energies are spread shows why a small temperature rise has such a large effect.",
+"points": "On a graph of number of particles against kinetic energy (a Maxwell–Boltzmann distribution), the curve is a skewed hump starting at the origin with a long tail to the right. | The area under the curve to the right of Ea is the number of particles with enough energy to react. | At a higher temperature the curve is flatter, its peak moves to the right, and the area to the right of Ea is much larger, so many more collisions are effective. | Diagram: two energy-distribution curves on the same axes at T₁ and a higher T₂, with Ea marked on the energy axis and the area beyond Ea shaded for each. | Everyday example: food keeps longer in a fridge or freezer, where the reactions that spoil it are slower because fewer particles have energy at or above Ea. There is more on this in “Rate of reaction”."
+},
+{
+"block": 12,
+"h": "Catalysts",
+"b": "A catalyst speeds up a reaction without raising the temperature. It does this by changing the route the reaction takes.",
+"points": "A catalyst is a substance that alters the rate of a chemical reaction but is itself chemically unchanged at the end of the reaction. | A catalyst provides an alternative pathway for the reaction with a lower activation energy, so a greater fraction of collisions have energy at or above Ea and are effective, and the rate increases. | The catalyst is not used up, so a small amount can speed up the reaction again and again. There is more on types of catalysis, enzymes and energy profiles in “Catalysis and energy profiles”."
+},
+{
+"block": 13,
+"h": "Pressure, for reactions of gases",
+"b": "Pressure is the last factor, and it only matters when gases are reacting.",
+"points": "Increasing the pressure of a gas squeezes the same number of molecules into a smaller volume, which is the same as increasing its concentration. | The molecules collide more often, so the rate increases. | Pressure affects only reactions in which one or more reactants are gases; it has almost no effect on reactions in solution or between solids."
+},
+{
+"block": 14,
+"h": "Limitations of the simple theory (Higher Level only)",
+"b": "The simple collision theory leaves out some things. Orientation, surfaces that become full, and poisoned catalysts all explain why real reactions can behave differently.",
+"points": "Collisions must be correctly oriented: even with enough energy, a collision is effective only if the reacting parts of the molecules face each other. | Orientation is why only a small fraction of energetic collisions lead to reaction, especially for large molecules. | Concentration may not always affect the rate: when a reaction takes place on a surface (a solid reactant or a solid catalyst) and every site on the surface is occupied, adding more of the other reactant cannot increase the number of reacting collisions, so the rate stays the same. | For example, an enzyme-catalysed reaction speeds up as substrate (the substance the enzyme acts on) concentration rises, but levels off when all the enzyme's active sites (the places where the substrate binds) are occupied; further substrate has no effect. | A catalyst can become saturated: it has a limited number of active sites, and when they "
+}
+]
+},
+{
+"id": "chem17-s2",
+"title": "2. Investigation: factors affecting rate",
+"newDiagrams": [
+{
+"what": "Volume of gas against time graph, labelled and scaled, smooth curve",
+"auditNote": "2001 Ord Q5(b), 2002 Ord Q3(c) draw; no graph cue"
+},
+{
+"what": "Graph against sodium thiosulfate concentration, axes scaled 0 to 0.10 M",
+"auditNote": "2002 H Q3(c) draw; no concentration graph cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2001 — Section B — Q5 (b): Axes: x-axis labelled Time (minutes), linear scale 0 to 16 (e.g. 2 min per division); y-axis labelled Volume of hydrogen (cm³), linear scale 0 to 30 or more (e.g. 5 cm³ per division).\nPlot the nine points: (0, 0), (2, 14), (4, 22), (6, 26), (8, 28), (10, 29), (12, 30), (14, 30), (16, 30).\nDraw a smooth curve through the points: steep at the start, getting gradually flatter, and horizontal at 30 cm³ from about 12 minutes onwards.",
+"LC Chemistry Higher 2002 — Section A — Q3 (c): Graph: x-axis labelled Concentration of sodium thiosulfate (M), scale 0 to 0.10; y-axis labelled Rate = 1/time (min⁻¹), scale 0 to 0.80.\nPlot the points (0.02, 0.16), (0.04, 0.32), (0.06, 0.48), (0.08, 0.64), (0.10, 0.80).\nDraw a straight line through the points that passes through the origin.\nConclusion: the rate of reaction is directly proportional to the concentration of sodium thiosulfate (rate/concentration is constant). Doubling the concentration doubles the rate.",
+"LC Chemistry Ordinary 2002 — Section A — Q3 (b): Apparatus: A conical flask containing hydrogen peroxide solution with manganese dioxide catalyst. A delivery tube connects the flask to an inverted measuring cylinder filled with water, collecting oxygen gas by water displacement. The flask sits on a stand with gentle heating if required. Labels show: conical flask, measuring cylinder, delivery tube, and gas collection method. This setup safely collects and measures gaseous product while containing any splashing.",
+"LC Chemistry Higher 2004 — Section B — Q8 (b)(ii): On the copied diagram, draw the peak of the curve lower than the original peak, showing the reduced activation energy.\nThe reactant and product energy levels stay at the same heights, showing that the enthalpy change (ΔH) is unchanged by the catalyst.",
+"LC Chemistry Ordinary 2004 — Section B — Q7 (a): Diagram (draw and label):\nA conical flask labelled \"H₂O₂ solution + MnO₂ catalyst\", closed with a stopper.\nA delivery tube from the stopper leads into a graduated (measuring) cylinder labelled \"oxygen gas collected\", filled with water and inverted in a trough/basin of water labelled \"water\".\nThe volume of O₂ is read from the graduations on the cylinder. (Alternatively, the delivery tube leads to a gas syringe, labelled, to measure the volume of O₂.)\nLabels: conical flask, H₂O₂ and MnO₂, delivery",
+"LC Chemistry Ordinary 2004 — Section B — Q7 (b): Plot volume of O₂ (cm³) on the y-axis and time (minutes) on the x-axis, both labelled.\nScale: x-axis 0 to 8 minutes (1 minute per large division); y-axis 0 to 20 cm³ (e.g. 2 cm³ per division).\nPlot all nine points: (0, 0.0), (1, 7.7), (2, 11.7), (3, 14.8), (4, 17.2), (5, 19.0), (6, 19.8), (7, 20.0), (8, 20.0).\nDraw a smooth curve through the points starting at the origin. It is steep at first, becomes less steep, and levels off at 20.0 cm³ from about 7 minutes.",
+"LC Chemistry Higher 2005 — Section A — Q3 (b): Diagram (draw and label):\nA conical flask labelled \"H₂O₂ solution\". The MnO₂ catalyst is in a small test tube (labelled \"MnO₂\") standing inside the flask, held upright by a thread. The flask is closed with a stopper.\nStarting the reaction: tilt/shake the flask so the MnO₂ tips into the H₂O₂ and start the stopclock at that moment, so the start time is known exactly.\nA delivery tube from the stopper leads to a gas syringe (labelled \"gas syringe, calibrated\"), or alternatively under an inverted gra",
+"LC Chemistry Higher 2005 — Section A — Q3 (d): Labelled and scaled axes. Points plotted correctly. Curve drawn [has to be drawn to (0, 0)]"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Average and initial rate",
+"b": "The rate of a reaction is how fast reactants are used up or products appear. You can measure it over a whole stretch of time (average rate) or at the very start (initial rate), and the two give different answers.",
+"points": "Average rate over a time interval is the change in the amount of product or reactant divided by the time taken, for example the total volume of gas divided by the total time. | Initial rate is the rate at the very start (t = 0). It is the greatest rate of the whole reaction because the reactant concentrations are highest then. | The initial rate is the gradient (slope) of the tangent drawn to the curve at the origin. A tangent is a straight line that just touches a curve at one point without cutting it. | A clock reaction is one timed until a fixed amount of product forms, such as the sulfur cross, where you time how long until a mark is hidden. For these, 1/time measures the initial rate. | 1/time works as the initial rate because in a clock reaction only a small fraction of the reactants has been used in the time taken, so the rate has hardly changed."
+},
+{
+"block": 1,
+"h": "Worked example: rates from a graph (sample data)",
+"b": "Here one set of results is used to find an average rate, compare two minutes and find an initial rate. Follow the arithmetic step by step so you can repeat it on any graph or table.",
+"points": "Sample data: oxygen from hydrogen peroxide with manganese(IV) oxide. Time (min) and volume (cm³): 0, 0; 1, 21; 2, 36; 3, 47; 4, 56; 5, 62; 6, 67; 8, 73; 10, 76; 12, 78; 14, 79; 16, 80; 18, 80. | The reaction is complete when the volume stops changing. Here it levels at 80 cm³, at about 16 min. | Average rate over the first 4 min = 56 cm³ ÷ 4 min = 14.0 cm³ min⁻¹. | Average rate in the first minute = 21 cm³ min⁻¹. | Average rate in the second minute = (36 − 21) cm³ ÷ 1 min = 15 cm³ min⁻¹. This is lower than the first minute because the concentration of H₂O₂ has fallen as it is used up. | Initial rate: the tangent at the origin passes through (1.0 min, 24 cm³), so the initial rate = 24 cm³ ÷ 1.0 min = 24.0 cm³ min⁻¹. | To convert a rate in g min⁻¹ to mol min⁻¹, divide by the molar mass (the mass of one mole): M(CO₂) = 44 g mol⁻¹ (C 12, O 16). | If the mass of CO₂ lost is 0.220 g min⁻¹ (sam"
+},
+{
+"block": 2,
+"h": "Instantaneous rate (Higher Level only)",
+"b": "The rate keeps changing as reactants are used up, so sometimes you need the rate at one exact moment. A tangent to the curve gives it.",
+"points": "Instantaneous rate is the rate at one particular moment: the gradient of the tangent drawn to the curve at that time. | To draw the tangent, place a ruler so that it touches the curve at the chosen time without cutting it, and draw a long straight line. A long line makes the gradient more accurate. | Pick two points far apart on the tangent line and calculate gradient = change in y ÷ change in x. Points far apart reduce the error in reading the graph. | The instantaneous rate falls during the reaction because the reactants are used up. The average rate over an interval lies between the instantaneous rates at its start and end. | Instantaneous rate at 2.0 min, from the sample data above: the tangent passes through (0 min, 10 cm³) and (5.0 min, 76 cm³), so the rate = (76 − 10) cm³ ÷ (5.0 − 0) min = 13.2 cm³ min⁻¹."
+},
+{
+"block": 3,
+"h": "Investigation 1: calcium carbonate and hydrochloric acid, surface area and concentration: method",
+"b": "This reaction gives off carbon dioxide gas, so the mass of the flask falls as the reaction goes. Weighing the flask over time lets you follow the rate and test two factors: particle size and acid concentration.",
+"points": "Aim: to investigate the effect of particle size (and of acid concentration) on the rate of reaction of calcium carbonate with hydrochloric acid. | Equation: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). | 1. Place a conical flask (a flask with a flat base and narrow neck) containing a known mass, e.g. 10 g, of large marble chips (calcium carbonate) on an electronic balance. | 2. Put a graduated cylinder holding a known volume, e.g. 50 cm³, of 1.0 M hydrochloric acid beside the flask, and record the total mass."
+},
+{
+"block": 4,
+"h": "Investigation 1: running the reaction and varying the factor",
+"b": "With the flask set up on the balance, you start the reaction and record the falling mass, then repeat with one factor changed.",
+"points": "3. Pour in the acid, put a loose cotton-wool plug in the neck, and start the stopwatch at once. | 4. Record the mass every 30 s for about 10 min, until it stops changing. The loss in mass is the mass of CO₂ given off. | 5. Repeat with the same mass of small chips or powder, with the same volume and concentration of acid at the same temperature. | 6. For concentration, repeat with the same size and mass of chips and the same volume of acid at different concentrations, e.g. 0.5 M, 1.0 M and 2.0 M. (M means mol L⁻¹.) | Alternative: collect the CO₂ in a gas syringe (a calibrated syringe that the gas pushes out) and record its volume every 30 s. | Diagram: conical flask with marble chips and acid, loose cotton-wool plug, on an electronic balance; a graduated cylinder of acid beside it; a stopwatch."
+},
+{
+"block": 5,
+"h": "Investigation 1: results and reasons",
+"b": "Plotting the results shows which conditions give the faster reaction. Each choice in the method also has a reason, which is what makes the test fair.",
+"points": "Plot mass of CO₂ lost (y-axis) against time (x-axis) for each run on the same axes. The steeper initial curve shows the faster rate. | Smaller chips give a steeper curve, a faster rate, because of their greater surface area: more calcium carbonate is exposed to the acid at once. | More concentrated acid gives a faster rate. There is more on this in Rate of reaction and collision theory. | The chips are in excess (more than enough), so the acid is the limiting reactant (the one that runs out first and so sets the total amount of product). | Because the acid is the limiting reactant, more concentrated acid of the same volume also gives more CO₂ in total. | The cotton-wool plug lets CO₂ escape but stops acid spray being lost, which would otherwise add to the mass loss and give a false result. | The same mass of carbonate and the same acid keep the test fair, so only the factor you chose cha"
+},
+{
+"block": 6,
+"h": "Investigation 2: sodium thiosulfate and hydrochloric acid, concentration and temperature: setting up",
+"b": "In this reaction a solid forms and slowly turns the solution cloudy. Timing how long until a cross under the flask disappears gives a measure of rate without any gas collection.",
+"points": "Aim: to investigate the effect of concentration and of temperature on rate. | Equation: Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(g) + S(s) + H₂O(l). | The pale yellow sulfur precipitate (an insoluble solid formed in a solution) makes the solution cloudy until it hides the cross. | Draw a dark cross on white paper and place a conical flask on it, so you can look down through the solution at the cross. | Look down through the solution from above and stop the watch when the cross can no longer be seen. Record the time."
+},
+{
+"block": 7,
+"h": "Investigation 2: method for concentration",
+"b": "To change the concentration you dilute the thiosulfate with water. The total volume must stay the same so that the only thing that changes is the concentration.",
+"points": "Make a series of thiosulfate solutions of the same total volume, e.g. 50, 40, 30, 20 and 10 cm³ of 0.20 M Na₂S₂O₃, each made up to 50 cm³ with deionised water (water with dissolved ions removed). This gives 0.20, 0.16, 0.12, 0.08 and 0.04 M. | Dilute with water only, using a burette or graduated pipette (accurate glass tubes for measuring liquid volumes), and keep the total volume constant. | Pour one solution into the flask, add a fixed volume of acid, e.g. 10 cm³ of 2.0 M hydrochloric acid, quickly, swirl, and start the stopwatch at the same moment. | Repeat for each concentration, keeping the acid volume and concentration, total volume, temperature, flask, cross and observer the same. Calculate rate = 1/time."
+},
+{
+"block": 8,
+"h": "Investigation 2: method for temperature",
+"b": "To test temperature, the concentration is fixed and the starting temperature is changed with a water bath (a container of water held at a set temperature).",
+"points": "Use the same concentration each time, e.g. 0.05 M Na₂S₂O₃, so that temperature is the only factor that changes. | Warm the thiosulfate in a water bath to the chosen temperature, e.g. 20, 30, 40 or 50 °C, add the acid, start timing, and record the temperature of the mixture with a thermometer. | Use the average of the start and end temperatures, because the mixture does not stay at one temperature during the run."
+},
+{
+"block": 9,
+"h": "Investigation 2: results and reasons",
+"b": "Converting each time into a rate (1/time) lets you plot rate against the factor and draw a conclusion. These results are sample data.",
+"points": "Sample data, concentration: 0.20 M, 20 s; 0.16 M, 25 s; 0.12 M, 34 s; 0.08 M, 50 s; 0.04 M, 102 s. | Rates (1/time) for those concentrations: 0.0500, 0.0400, 0.0294, 0.0200 and 0.0098 s⁻¹. | A graph of rate against concentration is a straight line through the origin, so rate is directly proportional to concentration. | Sample data, temperature: 20 °C, 80 s; 30 °C, 41 s; 40 °C, 21 s; 50 °C, 11 s. | Rates (1/time) for those temperatures: 0.0125, 0.0244, 0.0476 and 0.0909 s⁻¹. | A graph of rate against temperature is a curve rising ever more steeply. The rate roughly doubles for each 10 °C rise. | The same total volume means the same depth of liquid over the cross, so the same amount of sulfur hides it in each run. | 1/time is used as the measure of rate because a shorter time means a faster rate."
+},
+{
+"block": 10,
+"h": "Investigation 2: safety, errors and diagram",
+"b": "Sulfur dioxide is made in this reaction, so there is a safety point to state. The timing relies on judgement, so there are also errors to know.",
+"points": "Safety: sulfur dioxide is a toxic, choking gas that is dangerous for people with asthma. Work in a well-ventilated room, do not heat above about 60 °C, and pour the mixture away promptly when each run ends. | Judging when the cross disappears is subjective (it depends on the person looking), so use the same observer and the same cross. | A delay in starting the stopwatch affects the time recorded, because the clock must start the moment the solutions mix. | The temperature falls during a warm run, which is why the average of the start and end temperatures is used. | Diagram: conical flask standing on white paper marked with a cross, eye looking down from above; thermometer and water bath for the temperature runs."
+},
+{
+"block": 11,
+"h": "Investigation 3: decomposition of hydrogen peroxide, catalyst and concentration: method",
+"b": "Hydrogen peroxide breaks down slowly into water and oxygen. Manganese(IV) oxide speeds this up, and collecting the oxygen lets you follow the rate.",
+"points": "Aim: to measure the rate of decomposition (breaking down) of hydrogen peroxide with manganese(IV) oxide catalyst (a substance that speeds up a reaction without being used up), and to investigate the effect of one factor: the concentration of H₂O₂, the form of the catalyst, or the temperature. | Equation: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). | 1. Place a measured volume of dilute hydrogen peroxide, e.g. 5 cm³ of 20-volume H₂O₂ diluted to 25 cm³ with deionised water, in a conical flask. | 20-volume hydrogen peroxide gives 20 cm³ of oxygen per cm³ of solution on complete decomposition. | 2. Put a small mass, e.g. 0.5 g, of manganese(IV) oxide (manganese dioxide, MnO₂), a black powder, in a small test tube. Lower it into the flask on a thread so that it does not touch the peroxide. | 3. Stopper the flask, with a delivery tube leading to an inverted graduated cylinder full of water in a basin, or to "
+},
+{
+"block": 12,
+"h": "Investigation 3: varying the factor, control and safety",
+"b": "Once the basic run works, you change one factor at a time and compare. A control and a safety check complete the investigation.",
+"points": "Repeat, changing one factor: e.g. half the concentration of H₂O₂ with the same total volume, or granules instead of powder with the same mass, keeping everything else the same. | A control (a run with the factor you are testing left out): hydrogen peroxide without catalyst gives almost no oxygen over the same time. This shows the catalyst is what speeds the reaction. | The catalyst can be filtered off, washed, dried and weighed at the end to show it is unchanged in mass. | Safety: hydrogen peroxide is an oxidising agent (it readily causes other substances to be oxidised) and, in concentrated form, is corrosive to skin and eyes (it damages them on contact). Wear goggles and gloves. | Store hydrogen peroxide in a cool, dark place, because it decomposes in light and heat, building up pressure. | Diagram: conical flask with H₂O₂ and a small test tube of MnO₂ hanging on a thread; stopper and "
+},
+{
+"block": 13,
+"h": "Interpreting changed curves",
+"b": "A graph of gas volume against time changes in predictable ways when you change a condition. The gradient shows the rate, and the final level shows how much product could form.",
+"points": "A faster rate gives a steeper initial curve that levels off sooner. The causes are a higher temperature, a catalyst, powder instead of lumps, or a more concentrated excess reactant. | A faster rate gives the same final volume if the amount of limiting reactant (the reactant that runs out first) is unchanged. | A slower rate, from a lower temperature (e.g. ice-water), larger lumps or no catalyst, gives a less steep curve that takes longer to level off. | A slower rate also gives the same final volume if the amount of limiting reactant is unchanged. | Halving the concentration of the limiting reactant, at the same volume, gives a less steep curve and half the final volume, because there is half as much reactant to form product. | The final volume of gas tells you the amount of limiting reactant; the gradient tells you the rate. | Secondary data (values you are given, not ones you measured)"
+}
+]
+},
+{
+"id": "chem17-s3",
+"title": "3. Catalysis",
+"newDiagrams": [
+{
+"what": "Conical flask of H₂O₂ with MnO₂ catalyst, delivery tube, gas collected",
+"auditNote": "2005 H Q3(b), 2005 Ord Q3(b) draw; no cue"
+},
+{
+"what": "Energy profile with and without catalyst: lower peak, same ΔH",
+"auditNote": "2004 H Q8(b)(ii) draw lower peak; no catalysed-profile cue"
+},
+{
+"what": "Volume of oxygen against time graph for catalysed decomposition",
+"auditNote": "2005 Ord Q3(c) draw; no graph cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2001 — Section B — Q5 (b): Axes: x-axis labelled Time (minutes), linear scale 0 to 16 (e.g. 2 min per division); y-axis labelled Volume of hydrogen (cm³), linear scale 0 to 30 or more (e.g. 5 cm³ per division).\nPlot the nine points: (0, 0), (2, 14), (4, 22), (6, 26), (8, 28), (10, 29), (12, 30), (14, 30), (16, 30).\nDraw a smooth curve through the points: steep at the start, getting gradually flatter, and horizontal at 30 cm³ from about 12 minutes onwards.",
+"LC Chemistry Higher 2004 — Section B — Q8 (b)(ii): On the copied diagram, draw the peak of the curve lower than the original peak, showing the reduced activation energy.\nThe reactant and product energy levels stay at the same heights, showing that the enthalpy change (ΔH) is unchanged by the catalyst.",
+"LC Chemistry Higher 2005 — Section A — Q3 (b): Diagram (draw and label):\nA conical flask labelled \"H₂O₂ solution\". The MnO₂ catalyst is in a small test tube (labelled \"MnO₂\") standing inside the flask, held upright by a thread. The flask is closed with a stopper.\nStarting the reaction: tilt/shake the flask so the MnO₂ tips into the H₂O₂ and start the stopclock at that moment, so the start time is known exactly.\nA delivery tube from the stopper leads to a gas syringe (labelled \"gas syringe, calibrated\"), or alternatively under an inverted gra",
+"LC Chemistry Ordinary 2005 — Section A — Q3 (b): Reaction vessel / Reagent(s) identified in vessel / Delivery tube from reaction vessel to suitable means of gas collection / Graduated collection vessel",
+"LC Chemistry Ordinary 2005 — Section A — Q3 (c): Axes: time/min on the x-axis (scale 0 to 16, e.g. 2 min per main division) and volume of O₂/cm³ on the y-axis (scale 0 to 100, e.g. 10 cm³ per division). Label both axes with quantity and units.\nPlot all nine points: (0, 0.0), (2, 31), (4, 55), (6, 74), (8, 87), (10, 95), (12, 99), (14, 100), (16, 100).\nDraw a smooth curve through the points, starting at the origin, steep at first and levelling off at 100 cm³.",
+"LC Chemistry Ordinary 2007 — Section B — Q9 (c): Suitable reaction flask (6 marks)\nDelivery tube (3 marks)\nCollection over water / gas syringe (3 marks)\nInverted graduated cylinder / inverted burette / calibration on syringe (any three: 6 + 3 + 3)",
+"LC Chemistry Ordinary 2007 — Section B — Q9 (d): Labelled axes\nAll points plotted correctly\nCurve drawn",
+"LC Chemistry Higher 2008 — Section A — Q3 (c): Diagram (labelled):\nA conical flask containing hydrogen peroxide solution, labelled 'H₂O₂ solution'.\nSolid manganese(IV) oxide, labelled 'MnO₂ catalyst', is added to the flask (e.g. tipped in from a small tube or added then the bung quickly inserted) and a stopwatch is started at this moment.\nA bung in the flask neck holds a delivery tube, labelled 'delivery tube', leading to a gas syringe, labelled 'gas syringe (graduated, cm³)'. Alternatively the delivery tube leads under water to a graduated "
+],
+"blocks": [
+{
+"block": 0,
+"h": "What a catalyst is",
+"b": "Many reactions are too slow to be useful on their own. A catalyst is a substance that changes the speed of a reaction and comes out of it chemically unchanged, so it is not a reactant.",
+"points": "A catalyst is a substance that alters the rate of a chemical reaction (how fast reactants turn into products) but is itself chemically unchanged at the end of the reaction. | A catalyst works by providing an alternative reaction pathway with a lower activation energy (the minimum energy colliding particles need in order to react), so more collisions are successful. | Only a small amount of catalyst is needed, because it is not used up and so can act on reactants over and over. | Catalysts tend to be specific: a catalyst speeds up one reaction or one type of reaction, not every reaction."
+},
+{
+"block": 1,
+"h": "What a catalyst leaves unchanged, shown with hydrogen peroxide",
+"b": "A catalyst affects only the speed of a reaction, not its energy change or how much product forms. The decomposition (breaking down) of hydrogen peroxide, H₂O₂, shows both the speed-up and the recovery of the catalyst.",
+"points": "A catalyst's physical form can change, for example a powder may become finer, but it is chemically unchanged and can be recovered. | Manganese(IV) oxide filtered off after decomposing hydrogen peroxide has the same mass as it had at the start, which shows it was not used up. | A catalyst does not change ΔH (the heat change of the reaction) or the amount of product formed; it speeds up the forward and reverse reactions equally. There is more on this in Le Châtelier's principle. | Without a catalyst, hydrogen peroxide decomposes very slowly on its own at room temperature. | With manganese(IV) oxide added, hydrogen peroxide decomposes rapidly, with vigorous fizzing of oxygen."
+},
+{
+"block": 2,
+"h": "Types of catalysis: homogeneous and heterogeneous",
+"b": "Catalysts are sorted into two types by comparing the phase of the catalyst with the phase of the reactants. The comparison is about phase, not about whether everything is in the same container.",
+"points": "“Phase” means solid, liquid, gas or solution. | Homogeneous catalysis: the catalyst and the reactants are in the same phase, with no boundary between them. | Homogeneous example: iodide ions, from potassium iodide solution, catalyse the decomposition of hydrogen peroxide solution, so catalyst and reactant are both dissolved in one solution. | Heterogeneous catalysis: the catalyst and the reactants are in different phases, with a boundary between them. | Heterogeneous example: solid manganese(IV) oxide catalyses the decomposition of aqueous hydrogen peroxide. It is heterogeneous even though both are in one flask, because a solid and a solution are different phases. | Heterogeneous example: solid iron catalyses the Haber process (the industrial manufacture of ammonia), in which the reactants are gases."
+},
+{
+"block": 3,
+"h": "Heterogeneous example: a hot platinum wire and methanol",
+"b": "A hot platinum wire held above methanol is a heterogeneous catalyst you can watch working, because the wire keeps glowing.",
+"points": "A hot platinum wire held above methanol catalyses its oxidation (reaction with oxygen) by air: 2CH₃OH(g) + O₂(g) → 2HCHO(g) + 2H₂O(g). | The platinum wire keeps glowing red because the reaction on its surface is exothermic (it gives out heat). | The products are methanal and water; methanol and methanal are toxic, and methanol is flammable. | It is heterogeneous catalysis because the solid platinum is in a different phase from the gaseous methanol and air."
+},
+{
+"block": 4,
+"h": "Autocatalysis",
+"b": "Usually a catalyst is added at the start. In autocatalysis the reaction makes its own catalyst.",
+"points": "Autocatalysis: a product of the reaction is a catalyst for it, so the reaction starts slowly (there is little catalyst at first) and speeds up as the product builds up. | Autocatalysis example: Mn²⁺ ions are formed when potassium permanganate reacts with iron(II) or ethanedioate ions, and the Mn²⁺ ions then catalyse the reaction. There is more on this in Redox titrations and iron tablets."
+},
+{
+"block": 5,
+"h": "Catalytic converters",
+"b": "Car exhausts contain harmful gases. A catalytic converter is fitted in the exhaust and uses a solid catalyst to turn them into less harmful gases.",
+"points": "A catalytic converter in a car exhaust uses the metals platinum, palladium and rhodium. | The metals are spread thinly on a ceramic honeycomb (a ceramic support full of small channels), giving a very large surface area for the gases to touch, inside a steel case. | It converts harmful exhaust gases (carbon monoxide, nitrogen oxides and unburnt hydrocarbons, which are fuel that did not burn) into carbon dioxide, nitrogen and water. | Example: 2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g). | It is heterogeneous catalysis: a solid catalyst acting on gaseous reactants, so there is a boundary between the phases. | Environmental benefit: it reduces carbon monoxide, which is toxic, nitrogen oxides, which cause acid rain and smog, and unburnt hydrocarbons in the air. | Poisoning of the catalysts (a substance stopping them from working) is a separate topic. There is more on this in Rate of reaction and colli"
+},
+{
+"block": 6,
+"h": "Enzymes: biological catalysts",
+"b": "Living cells use catalysts too. These are called enzymes, and each of the examples below catalyses one reaction.",
+"points": "An enzyme is a biological catalyst: a protein (a large molecule built from amino acids) produced by living cells that catalyses a reaction in living things. | Catalase, found in liver and potato, catalyses the decomposition of hydrogen peroxide, a toxic by-product of metabolism (the chemical reactions in cells), into water and oxygen: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). | Catalase is one of the fastest-acting enzymes known: a piece of liver added to hydrogen peroxide fizzes vigorously. | Amylase, in saliva, catalyses the breakdown of starch into the sugar maltose. | Enzymes in yeast, called zymase, catalyse the fermentation (conversion by yeast into alcohol and gas) of glucose: C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)."
+},
+{
+"block": 7,
+"h": "How enzymes work: specificity, conditions and uses",
+"b": "An enzyme's action depends on its shape. This explains why each enzyme is so specific and why heat or extreme pH stops it.",
+"points": "Enzymes are very specific: each acts on one substance, its substrate (the substance the enzyme works on), or one type of reaction, because the substrate must fit the enzyme's active site (the region where the substrate binds). | Enzymes work best at an optimum temperature, about 37 °C (body temperature) for human enzymes, and at an optimum pH. | High temperatures and extreme pH denature enzymes by changing the shape of the active site, so the substrate no longer fits and they stop working. | Biological washing powders contain enzymes, such as proteases for protein stains and lipases for fats, that clean at lower wash temperatures, saving energy."
+},
+{
+"block": 8,
+"h": "Energy profile diagrams: reading the curve",
+"b": "An energy profile diagram shows how the energy of the particles changes as reactants turn into products. It is the way to compare a catalysed and an uncatalysed reaction.",
+"points": "An energy profile diagram plots energy on the y-axis against progress of reaction on the x-axis. | For an exothermic reaction (one that gives out heat) the products are lower than the reactants and ΔH is negative; for an endothermic reaction (one that takes in heat) the products are higher and ΔH is positive. | The curve rises from the reactants to a peak and falls to the products. | The peak is the activated complex (transition state): the high-energy arrangement of atoms in which old bonds are partly broken and new bonds partly formed; it cannot be isolated. | The activated complex is not an intermediate (a species formed in one step and used up in the next): an intermediate sits in a dip between two peaks and can sometimes be detected."
+},
+{
+"block": 9,
+"h": "Activation energy, ΔH and the reverse reaction",
+"b": "Two heights on the diagram carry the key numbers: how high the peak is above the reactants, and how far apart the reactant and product levels are.",
+"points": "Activation energy (Ea) is the height from the reactant level up to the peak. | ΔH is the difference between the reactant and product levels. | For an endothermic reaction Ea is always greater than ΔH, since the peak is above the products. | The activation energy of the reverse reaction is the height from the product level up to the peak, so Ea(reverse) = Ea(forward) − ΔH. | Sample data: a forward Ea of 100 kJ mol⁻¹ and ΔH of −60 kJ mol⁻¹ give a reverse Ea of 100 − (−60) = 160 kJ mol⁻¹, because the products start 60 kJ mol⁻¹ lower than the reactants."
+},
+{
+"block": 10,
+"h": "Catalysed and uncatalysed profiles compared",
+"b": "To show a catalyst on an energy profile you draw a second pathway on the same axes. Only the peak changes; the start and end levels stay where they were.",
+"points": "On the same axes, the catalysed pathway is drawn as a lower peak between the same reactant and product levels. | The catalyst lowers the activation energy; the reactant and product energy levels, and so ΔH, are unchanged, because the catalyst only changes the route, not the start or end. | Exothermic reaction: both curves start at the reactant level and end at the lower product level; Ea(catalysed) is less than Ea(uncatalysed), and ΔH is negative and the same for both. | Endothermic reaction: both curves start at the reactant level and end at the higher product level; Ea(catalysed) is less than Ea(uncatalysed), and ΔH is positive and the same for both. | The catalyst lowers the activation energy of the reverse reaction by the same amount as the forward one, which is why it speeds up both directions equally. | The catalysed pathway may show two or more smaller humps with a dip between the"
+},
+{
+"block": 11,
+"h": "Why a lower Ea speeds up the reaction, and how to label the diagram",
+"b": "The lower peak is what makes the reaction faster, and the labelling of the arrows is where marks are easily lost.",
+"points": "With a lower Ea, a much greater fraction of collisions have enough energy to react. On the energy-distribution curve (a graph of how many particles have each energy), the Ea line moves to the left and the area beyond it increases, at the same temperature. | There is more on this in Rate of reaction and collision theory. | Arrows for Ea start at the reactant level, not the axis; the ΔH arrow runs from the reactants to the products. | Diagram: two energy profile diagrams, exothermic and endothermic, each with axes “energy” and “progress of reaction”, reactant and product levels, an uncatalysed curve with a high peak and a catalysed curve with a lower dashed peak, and Ea (uncatalysed), Ea (catalysed) and ΔH marked with arrows."
+},
+{
+"block": 12,
+"h": "Intermediate formation (Higher Level only)",
+"b": "One way a catalyst works is by taking part in the reaction temporarily. It joins a reactant to make an unstable compound, and is handed back unchanged when that compound reacts on.",
+"points": "In intermediate formation, the catalyst reacts with one reactant to form an unstable intermediate compound. | The intermediate then reacts with the other reactant, or breaks down, to form the products, and the catalyst is regenerated (returned to its original form). | General model: step 1, A + Cat → A–Cat (intermediate); step 2, A–Cat + B → AB + Cat. | Adding the two steps, the catalyst cancels, so it does not appear in the overall equation, giving A + B → AB. | Each step has a lower activation energy than the uncatalysed reaction, so the overall reaction is faster. | The energy profile shows two smaller humps, with the intermediate in the dip between them. | The intermediate is formed and then used up; it is not a product and does not appear in the overall equation. | This mechanism usually explains homogeneous catalysis."
+},
+{
+"block": 13,
+"h": "Intermediate formation example: iodide ions and hydrogen peroxide (Higher Level only)",
+"b": "Iodide ions catalysing the decomposition of hydrogen peroxide is the worked example of intermediate formation. It takes two steps, and the catalyst is used in the first and regenerated in the second.",
+"points": "Step 1: H₂O₂(aq) + I⁻(aq) → H₂O(l) + IO⁻(aq); the hypoiodite ion, IO⁻, is the intermediate. | Step 2: H₂O₂(aq) + IO⁻(aq) → H₂O(l) + O₂(g) + I⁻(aq); the iodide ion is regenerated. | Adding steps 1 and 2 gives 2H₂O₂(aq) → 2H₂O(l) + O₂(g), since I⁻ and IO⁻ cancel."
+},
+{
+"block": 14,
+"h": "Evidence for an intermediate: the cobalt(II)–tartrate reaction (Higher Level only)",
+"b": "Colour changes in this reaction give visible evidence that a catalyst forms an intermediate. Hydrogen peroxide oxidises (reacts with) potassium sodium tartrate, and a cobalt catalyst makes it fast.",
+"points": "Hydrogen peroxide oxidises potassium sodium tartrate (Rochelle salt) only slowly, even when the solution is warmed to about 70 °C. | A little pink cobalt(II) chloride solution is added as the catalyst. | The solution turns green and fizzes vigorously as gas, oxygen and carbon dioxide, is given off. | When the reaction is over, the solution turns pink again. | The green colour is an intermediate formed from the cobalt catalyst, not a product. | The return of the pink colour shows that the cobalt(II) catalyst is regenerated, unchanged, at the end. | Safety: wear goggles; cobalt compounds are toxic and harmful to the environment; hydrogen peroxide is an oxidiser. The foam can overflow, so use a large beaker. | Diagram: a beaker of warm tartrate solution with H₂O₂ on a hot plate, with a thermometer; show three colour stages: pink on adding cobalt(II) chloride, green and frothing, and pink ag"
+},
+{
+"block": 15,
+"h": "Surface adsorption (Higher Level only)",
+"b": "Surface adsorption is the second mechanism, and it explains most heterogeneous catalysis. The reaction takes place on the surface of a solid catalyst in three stages.",
+"points": "In surface adsorption, reactant molecules are held on the surface of a solid catalyst while they react; this explains most heterogeneous catalysis. | 1. Adsorption: reactant molecules diffuse (spread by random movement) to the catalyst surface and form weak temporary bonds with it at active sites (the places on the surface where reactants attach). | 2. Reaction: bonds within the adsorbed molecules are weakened or broken, and the molecules are held close together in a suitable orientation, so they react more easily with a lower activation energy. | 3. Desorption: the product molecules break away from the surface and diffuse away, freeing the active sites for more reactant molecules. | Adsorption means accumulation on a surface; absorption means taking a substance into the bulk of a material. Catalysts adsorb."
+},
+{
+"block": 16,
+"h": "Surface area and examples of adsorption (Higher Level only)",
+"b": "Since reactions happen only at active sites on the surface, a catalyst's surface area matters. The examples show adsorption at work.",
+"points": "The greater the surface area, the more active sites, so catalysts are used as a fine powder, a thin wire or gauze, or a coating spread over a honeycomb support. | A powdered catalyst is more effective than the same mass of pellets, because the powder exposes more surface and so more active sites. | Example: in a catalytic converter, CO and NO are adsorbed on the platinum or rhodium surface, react, and CO₂ and N₂ desorb: 2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g). | Example: hydrogen and oxygen do not react at room temperature, but with powdered platinum the reaction is violently rapid, because H₂ and O₂ are adsorbed and their bonds weakened on the platinum surface. | Diagram: a row of catalyst surface atoms, with reactant molecules arriving and attaching (adsorption), reacting on the surface, and product molecules leaving (desorption)."
+},
+{
+"block": 17,
+"h": "The models applied (Higher Level only)",
+"b": "The two mechanisms explain other features of catalysts, including how they stop working and how enzymes act.",
+"points": "Poisoning explained: a poison is adsorbed so strongly on the active sites that it does not desorb, so those sites are permanently blocked, e.g. lead or sulfur compounds on a catalytic converter. | Saturation explained: when every active site is occupied, a higher reactant concentration cannot speed up the reaction, since molecules must wait for a free site. | Enzymes combine both ideas: the substrate binds to the enzyme's active site, like adsorption on a surface, forming an enzyme–substrate complex, which is an intermediate. | The enzyme–substrate complex breaks down to products and releases the unchanged enzyme: E + S → ES → E + P. | Both mechanisms provide a different pathway with a lower activation energy; neither changes ΔH."
+}
+]
+},
+{
+"id": "chem19-s1",
+"title": "1. Self-ionisation of water and pH",
+"newDiagrams": [
+{
+"what": "Graph of pH against temperature, labelled axes, scaled, points plotted",
+"auditNote": "2019 H Q7(b)(iii) draw; no graph cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2019 — Section B — Q7 (b)(iii): One axis labelled temperature (°C), appropriate numeric scales on both axes, careful plotting of 7 points to give smooth curve of correct shape"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Self-ionisation of water",
+"b": "Even perfectly pure water contains a very small number of ions, made when water molecules pass protons (hydrogen ions, H⁺) to each other. This is the starting point for understanding pH, because it fixes what 'neutral' means.",
+"points": "Pure water conducts electricity very slightly, so it must contain a small number of ions, since only moving charged particles can carry current through a liquid. | These ions come from the self-ionisation (auto-ionisation) of water, in which one water molecule donates a proton to another. This is a Brønsted–Lowry acid–base reaction (an acid gives a proton, a base accepts it): H₂O(l) + H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq). | H₃O⁺ is the hydronium ion (a water molecule carrying an extra proton) and OH⁻ is the hydroxide ion. The double arrow shows an equilibrium, a reaction going both ways at the same rate so that amounts stay constant. | In simplified form: H₂O(l) ⇌ H⁺(aq) + OH⁻(aq). This is the same change with the proton written as H⁺ instead of showing it attached to a water molecule. | The equilibrium lies very far to the left, so almost all the water stays as molecules: at 25 °C only about 2 i"
+},
+{
+"block": 1,
+"h": "Deducing Kw (Higher Level only)",
+"b": "Because water ionises only slightly, its equilibrium constant can be simplified into a single value, the ionic product of water, Kw. Work through it one step at a time.",
+"points": "Step 1: Write the equilibrium constant (Kc, the ratio of product concentrations to reactant concentration at equilibrium) for H₂O ⇌ H⁺ + OH⁻: Kc = [H⁺][OH⁻] ÷ [H₂O]. | Step 2: So little water ionises that [H₂O] is effectively constant, because almost every molecule is unchanged: 1000 g of water per litre ÷ 18 g mol⁻¹ = 55.6 mol L⁻¹. | Step 3: Combine the two constants: Kc × [H₂O] = [H⁺][OH⁻]. This new constant is the ionic product of water, Kw. | Definition: Kw = [H₃O⁺][OH⁻], or in simplified form Kw = [H⁺][OH⁻]; it is the product of the hydrogen ion and hydroxide ion concentrations in water or any dilute aqueous solution. | At 25 °C, Kw = 1.0 × 10⁻¹⁴ (units mol² L⁻², often omitted)."
+},
+{
+"block": 2,
+"h": "Using Kw (Higher Level only)",
+"b": "Kw links [H⁺] and [OH⁻] in every dilute aqueous solution. It explains why pure water has pH 7 and lets you find one concentration from the other.",
+"points": "Pure water at 25 °C has [H⁺] = [OH⁻], so [H⁺]² = 1.0 × 10⁻¹⁴. | Therefore [H⁺] = √(1.0 × 10⁻¹⁴) = 1.0 × 10⁻⁷ mol L⁻¹. | So pH = −log₁₀(1.0 × 10⁻⁷) = 7.0, which is why pH 7 is neutral at 25 °C. | Kw applies to every dilute aqueous solution, not just pure water: if [H⁺] rises, [OH⁻] falls so that the product stays 1.0 × 10⁻¹⁴ at 25 °C. | Example: a solution with [H⁺] = 1.0 × 10⁻² mol L⁻¹ (pH 2) has [OH⁻] = 1.0 × 10⁻¹⁴ ÷ 1.0 × 10⁻² = 1.0 × 10⁻¹² mol L⁻¹. | Taking −log₁₀ of Kw = [H⁺][OH⁻] gives pH + pOH = 14 at 25 °C, where pOH = −log₁₀[OH⁻]; this is used for bases. There is more on this in pH calculations and dissociation constants."
+},
+{
+"block": 3,
+"h": "Why Kw changes with temperature (Higher Level only)",
+"b": "Kw is an equilibrium constant, so it depends on temperature. The direction of the change follows from whether self-ionisation takes in or gives out heat.",
+"points": "Self-ionisation is endothermic (it takes in heat) in the forward direction, with ΔH about +56 kJ mol⁻¹. It is the reverse of neutralisation, H⁺ + OH⁻ → H₂O, which is exothermic (gives out heat). | By Le Châtelier's principle (a system at equilibrium shifts to oppose a change), raising the temperature shifts the equilibrium to the right, the endothermic direction. This produces more H⁺ and OH⁻, so Kw increases; cooling decreases Kw. | Like every equilibrium constant, Kw changes only with temperature; that is why Kw values are quoted with a temperature."
+},
+{
+"block": 4,
+"h": "Kw values and neutral pH at different temperatures (Higher Level only)",
+"b": "Because Kw rises with temperature, the pH of pure water falls as it gets hotter, yet the water is still neutral. Neutral is defined by [H⁺] = [OH⁻], not by a fixed pH.",
+"points": "Kw at 0 °C is 1.1 × 10⁻¹⁵, giving a neutral pH of 7.48. | Kw at 25 °C is 1.0 × 10⁻¹⁴, giving a neutral pH of 7.00. | Kw at 50 °C is 5.5 × 10⁻¹⁴, giving a neutral pH of 6.63. | Kw at 100 °C is 5.1 × 10⁻¹³, giving a neutral pH of 6.15. | Hot pure water has a pH below 7 but is still neutral, because [H⁺] and [OH⁻] increase equally and stay equal; neutral means [H⁺] = [OH⁻], not pH = 7. | The neutral pH is therefore lower at higher temperatures and higher at lower temperatures, so pH 7 is the neutral point only at 25 °C."
+},
+{
+"block": 5,
+"h": "The pH scale",
+"b": "Concentrations of H⁺ in solutions are often tiny numbers such as 0.0000001 mol L⁻¹. The pH scale turns them into easy numbers, usually between 0 and 14.",
+"points": "pH is defined as pH = −log₁₀[H⁺], where [H⁺] is the concentration of hydrogen (hydronium) ions in mol L⁻¹. | The scale was introduced by the Danish chemist Søren Sørensen in 1909, while working at the Carlsberg Laboratory in Copenhagen, as a convenient way to express very small [H⁺] values. | At 25 °C, pH below 7 is acidic, pH 7 is neutral and pH above 7 is basic (alkaline); the lower the pH, the more acidic the solution. | Where [H⁺] = 10⁻ˣ mol L⁻¹, the pH is x: for example, [H⁺] = 10⁻⁴ mol L⁻¹ gives pH 4. | The scale is logarithmic (each step multiplies by a fixed factor): a change of 1 pH unit is a tenfold change in [H⁺]. A solution of pH 3 has 10 times the [H⁺] of one of pH 4 and 100 times that of one of pH 5."
+},
+{
+"block": 6,
+"h": "Typical pH values",
+"b": "Putting numbers on familiar substances helps you judge whether a calculated pH is sensible. These values are approximate.",
+"points": "Stomach acid has a pH of about 1–2; lemon juice about 2–3; vinegar about 3. These are acidic. | Pure water has pH 7, and blood 7.35–7.45. | Baking soda solution has a pH of about 8–9; milk of magnesia about 10.5. These are weakly basic. | Household ammonia has a pH of about 11–12; oven cleaner (sodium hydroxide) about 13–14. These are strongly basic."
+},
+{
+"block": 7,
+"h": "Converting between pH and [H⁺]",
+"b": "Exam questions give you either [H⁺] or the pH and ask for the other. Each direction uses the same relationship, worked here with sample numbers.",
+"points": "From [H⁺] to pH: pH = −log₁₀[H⁺]. For example, [H⁺] = 3.5 × 10⁻⁴ mol L⁻¹ gives pH = −log₁₀(3.5 × 10⁻⁴) = 3.46. | For example, [H⁺] = 7.1 × 10⁻⁷ mol L⁻¹ gives pH = 6.15, which is slightly acidic at 25 °C because it is below 7. | From pH to [H⁺]: [H⁺] = 10⁻ᵖᴴ, the antilog (the reverse of log) of −pH. For example, pH 3.7 gives [H⁺] = 10⁻³·⁷ = 2.00 × 10⁻⁴ mol L⁻¹. | For example, pH 8.6 gives [H⁺] = 10⁻⁸·⁶ = 2.51 × 10⁻⁹ mol L⁻¹. | On a calculator, use the log key with a minus sign to find pH, and the 10ˣ key (or inverse log) with −pH to find [H⁺]; give pH to two decimal places unless the question asks otherwise."
+},
+{
+"block": 8,
+"h": "Limitations of the pH scale",
+"b": "The pH scale works well for the dilute aqueous solutions met in most experiments, but it breaks down outside them.",
+"points": "It is normally used only between 0 and 14; very concentrated acids and alkalis go outside this range, where pH is not a convenient measure. | For example, 2.0 M HCl has pH −log₁₀(2.0) = −0.30, a negative value. | It is reliable only for dilute solutions; in concentrated solutions (above about 1 mol L⁻¹) the ions interact and the measured pH no longer matches −log₁₀ of the concentration. | It applies only to aqueous solutions (those with water as the solvent). | pH 7 is neutral only at 25 °C, because Kw and so the neutral pH change with temperature."
+},
+{
+"block": 9,
+"h": "Measuring pH with universal indicator and single indicators",
+"b": "The simplest way to find a pH is with an indicator, a dye that changes colour with the pH of the solution. Indicators are quick but not precise.",
+"points": "Universal indicator (solution or paper): add a few drops to the solution, or dip in a strip of paper, and compare the colour with the colour chart. It gives the pH only to about the nearest whole unit. There is more on its colours in Acids, bases and their reactions. | Single indicators such as litmus, methyl orange and phenolphthalein show only whether the pH is above or below their colour-change range, not a pH value."
+},
+{
+"block": 10,
+"h": "Measuring pH with a pH meter",
+"b": "A pH meter gives a numerical reading, but it must be calibrated (set against known values) and looked after to be accurate.",
+"points": "A pH meter (or pH sensor with a data-logger, a device that records readings automatically) uses a glass electrode probe that responds to [H⁺] and gives a digital reading, usually to 0.01 pH units. | Calibrate the meter before use: place the rinsed probe in buffer solutions of known pH (e.g. pH 4.00 and 7.00, or 7.00 and 10.00) and set the meter to read these values. | A buffer solution resists a change in pH when small amounts of acid or base are added, so its pH is reliably known. This is why buffers, not water or an acid of supposedly known pH, are used to calibrate. | Rinse the probe with deionised water (water with dissolved ions removed) between solutions and blot it dry gently, so one solution does not contaminate the next; store the bulb wet, as directed."
+},
+{
+"block": 11,
+"h": "Why a pH meter is better than universal indicator",
+"b": "Exams ask for reasons why a meter is preferred, so know each advantage and what it improves.",
+"points": "A pH meter gives a precise numerical value (e.g. 4.72) rather than an estimate to the nearest whole unit. | A pH meter needs no judgement of colour, which varies from person to person and with lighting. | A pH meter works in coloured or cloudy solutions, where an indicator colour cannot be seen. | A pH meter can record pH continuously, which suits following a reaction over time, as in pH titration curves."
+},
+{
+"block": 12,
+"h": "Practical: measuring the pH of everyday substances",
+"b": "The aim is to compare the pH of several substances by two methods and check that they agree.",
+"points": "Aim: to measure and compare the pH of everyday substances, e.g. vinegar, lemon juice, a soft drink, tap water, toothpaste or an antacid tablet mixed with deionised water, and baking soda solution. | Step 1: Put about 20 cm³ of each sample in a clean, labelled beaker. | Step 2: Test each sample with universal indicator paper and record the pH from the colour chart. | Step 3: Measure each sample with a calibrated pH meter, rinsing the probe between samples. | Step 4: Repeat each reading. | Use deionised water to dissolve or mix solids, because tap water may contain dissolved substances that change the pH. | Diagram: a pH probe in a beaker of sample, connected to a meter (or data-logger) showing a digital reading. | Diagram: universal indicator paper beside its colour chart."
+},
+{
+"block": 13,
+"h": "Practical: results, safety and sources of error",
+"b": "After the readings, rank the substances, compare the two methods and take care with hazards and errors.",
+"points": "Results: record both sets of readings in a table and rank the substances from most acidic to most basic. | The meter readings are more precise, and the two methods should agree to about one unit, because universal indicator reads only to about the nearest whole unit. | Safety: wear goggles; treat oven cleaner and other strong alkalis as corrosive (use gloves, small volumes, or omit them); do not taste any sample. | Sources of error: a probe that is not calibrated or not rinsed; a temperature different from the calibration temperature; misjudging indicator colours."
+},
+{
+"block": 14,
+"h": "Factors that affect pH: strength and concentration (Higher Level only)",
+"b": "The pH depends on the [H⁺] in the solution, which depends on how far the acid dissociates (splits into ions) and on its concentration. A strong acid dissociates almost completely; a weak acid only partly, measured by its Ka (the acid dissociation constant).",
+"points": "Tendency to dissociate: at the same concentration, a strong acid has a lower pH than a weak acid. | For example, 0.10 M HCl has pH 1.00, but 0.10 M ethanoic acid (Ka 1.8 × 10⁻⁵) has pH 2.87, because the weak acid is only about 1% dissociated. | Concentration: diluting an acid lowers [H⁺] and raises the pH. | Diluting a strong acid ten times raises its pH by 1: 0.10 M HCl has pH 1.00 and 0.010 M HCl has pH 2.00. | Diluting a weak acid ten times raises its pH by only about 0.5: 0.10 M ethanoic acid has pH 2.87 and 0.010 M has pH 3.37. | This is because [H⁺] depends on the square root of the concentration, and dilution makes a weak acid dissociate a larger fraction. There is more on this in pH calculations and dissociation constants."
+},
+{
+"block": 15,
+"h": "Factors that affect pH: temperature (Higher Level only)",
+"b": "Temperature changes pH because it changes Kw, Ka and Kb (the dissociation constants of water, weak acids and weak bases).",
+"points": "Temperature: Kw increases with temperature, so the pH of pure water and of neutral solutions falls, to 6.15 at 100 °C. | Ka and Kb also change with temperature, so the pH of weak acids and bases changes; Ka and Kb values are quoted at 25 °C. | For a base, the pH also changes with temperature at fixed [OH⁻], because [H⁺] = Kw ÷ [OH⁻] and Kw changes. | For example, 0.010 M NaOH has pH 12.00 at 25 °C but about 11.3 at 50 °C, because Kw is larger at 50 °C so [H⁺] is larger."
+},
+{
+"block": 16,
+"h": "pH measures acidity, not acid strength (Higher Level only)",
+"b": "Strength and pH are different ideas. Strength is how far an acid dissociates; pH is the [H⁺] actually present, which also depends on concentration.",
+"points": "pH measures acidity (the [H⁺] in the solution), not the strength of the acid: a very dilute strong acid can have a higher pH than a concentrated weak acid. | For example, 1.0 × 10⁻⁵ M HCl has pH 5.00, while 1.0 M ethanoic acid has pH 2.37."
+}
+]
+},
+{
+"id": "chem2-s1",
+"title": "1. Atomic structure: the nuclear model",
+"newDiagrams": [
+{
+"what": "Thomson plum-pudding: positive sphere with embedded electron dots",
+"auditNote": "2020 H Q4(a) draw; no model cue"
+},
+{
+"what": "Atom: central nucleus with labelled electron shells",
+"auditNote": "2012 H Q11(a)(v) draw; no Bohr shell cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2012 — Section B — Q11 (a)(v): Nucleus / central mass (core) shown and labelled with one (or more) shell(s) of electrons (or electron cloud) shown and labelled",
+"LC Chemistry Higher 2020 — Section B — Q4 (a): Draw a large circle (the positive sphere) and label it 'positive'.\nDraw several small dots or minus signs (electrons) scattered inside the circle, embedded in it like plums in a pudding.\nLabel the small particles 'negative' (electrons)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Early models: Dalton and Thomson",
+"b": "A model of the atom is a picture scientists use to explain the evidence they have. These two early models are background to the nuclear model: each was accepted in its time and then replaced.",
+"points": "Dalton's atomic theory (John Dalton, 1803–1808): all matter is made of tiny indivisible particles called atoms, which means that atoms cannot be split into anything smaller. | Dalton's atoms of the same element are identical, atoms of different elements differ in mass, and atoms combine in simple whole-number ratios to form compounds. | Dalton's atoms are not created or destroyed in chemical reactions, so a reaction only rearranges the atoms that were already there. | Thomson discovered the electron in 1897 using cathode rays (beams of particles given off in a glass tube from which the air has been removed). The electron is a negatively charged particle much lighter than an atom and present in all atoms, so atoms are divisible. | Thomson's plum pudding model: the atom is a sphere of positive charge with negative electrons embedded in it, like plums in a pudding, so the atom is neutral ov"
+},
+{
+"block": 1,
+"h": "The nuclear model and the gold-foil experiment",
+"b": "The nuclear model came from a scattering experiment, in which a beam of particles is fired at a target and the paths of the deflected particles are studied. The results could not be explained by the plum pudding model.",
+"points": "Gold-foil experiment (1909): Hans Geiger and Ernest Marsden, directed by Rutherford, fired a beam of alpha particles, which are small, fast, positively charged particles, at a very thin sheet of gold foil. | A fluorescent screen (a screen that gives off a flash of light where a particle hits it) was placed around the foil and showed where the particles went after they hit the foil. | Observation: most particles passed straight through the foil, so most of the atom is empty space. | Observation: some particles were deflected through large angles, so there is a concentrated region of positive charge that repels them, because like charges repel. | Observation: a very few particles bounced straight back, so this positive region is very small and very dense, containing almost all of the atom's mass. | This positive region is the nucleus. Rutherford published the nuclear model in 1911: a tiny,"
+},
+{
+"block": 2,
+"h": "The Bohr model",
+"b": "Niels Bohr proposed energy levels in 1913 to explain why atoms emit light only at certain frequencies. His model keeps the nucleus but gives the electrons a definite arrangement around it.",
+"points": "Electrons move around the nucleus in fixed circular orbits called energy levels (shells), each with a fixed energy. | An electron in a given energy level does not lose energy, so it stays in that level rather than spiralling inwards. | An electron can move to a higher energy level by absorbing a definite amount of energy. | When the electron falls back to a lower level, it emits light of a definite energy. This explains the lines in emission spectra (the separate coloured lines an element gives out when heated). | Energy levels are numbered n = 1, 2, 3…, with n = 1 closest to the nucleus and lowest in energy. | The energy levels hold up to 2, 8, 18… electrons."
+},
+{
+"block": 3,
+"h": "The orbital model (current model)",
+"b": "The orbital model is the current model. It describes where electrons are likely to be found, not the path they follow.",
+"points": "Electrons do not follow fixed paths; they occupy orbitals, which are regions of space around the nucleus where there is a high probability of finding an electron. | Main energy levels are divided into sublevels, labelled s, p, d and f; each sublevel is made of orbitals, and each orbital holds up to two electrons. There is more on this in the later subsection on the orbital model. | The model developed from evidence that electrons behave as waves as well as particles, which a fixed circular path cannot describe. | It also rests on the principle that the exact position and the exact path of an electron cannot be known at the same time, which is why only probabilities can be given."
+},
+{
+"block": 4,
+"h": "Assumptions and limitations: Dalton and plum pudding (Higher Level only)",
+"b": "Each model rested on an assumption, and each had a limitation: evidence it could not explain. The first two models fail because the atom has parts and a structure they did not allow for.",
+"points": "Dalton: assumed that atoms are indivisible and that all atoms of an element are identical. | Dalton: limited because subatomic particles (particles smaller than the atom) exist, and because isotopes show that atoms of the same element can differ in mass. | Plum pudding model: assumed that positive charge is spread through the atom. | Plum pudding model: limited because it cannot explain the large deflections and the particles that bounced back in the gold-foil experiment, which need a small, dense positive centre."
+},
+{
+"block": 5,
+"h": "Assumptions and limitations: the nuclear model (Higher Level only)",
+"b": "The nuclear model fixed the problem of the positive charge but said little about the electrons.",
+"points": "Nuclear model: assumed that electrons orbit the nucleus like planets. | Nuclear model: limited because it does not say how electrons are arranged in the space around the nucleus. | Nuclear model: limited because a charged electron moving in a circle would be expected to lose energy and spiral into the nucleus, so the atom would not be stable. | Nuclear model: limited because it cannot explain line spectra (the separate lines of light an element emits)."
+},
+{
+"block": 6,
+"h": "Assumptions and limitations: Bohr and orbital models (Higher Level only)",
+"b": "The Bohr model fixed the nuclear model's problems for hydrogen but not for other atoms. The orbital model is the best fit for the evidence, but it has its own limitation.",
+"points": "Bohr model: assumed that electrons move in fixed circular orbits with fixed energies. | Bohr model: explains the spectrum of hydrogen, which has one electron, but not the spectra of atoms with more than one electron. | Bohr model: does not account for sublevels or for the wave nature of electrons. | Bohr model: treats the electron's exact path as known, but the exact position and path of an electron cannot be known at the same time. | Orbital model: the best fit for the evidence available, but its limitation is that it is mathematical and abstract. | Orbital model: gives probabilities of where an electron is found, not exact positions, and is hard to picture."
+},
+{
+"block": 7,
+"h": "Evaluating the models",
+"b": "Scientists judge a model by how well it explains the evidence. Replaced models are not useless, because they still work for the things they explain well.",
+"points": "Each model was accepted because it explained the evidence of its time, and was replaced or refined when new evidence did not fit. | The Bohr model is still enough to explain flame colours and simple line spectra. | The Bohr model's arrangement of electrons in shells, such as 2, 8, 8, is still used to predict bonding. | The nuclear model still explains why atoms are mostly empty space."
+},
+{
+"block": 8,
+"h": "The three particles: mass, charge and location",
+"b": "An atom is made of protons, neutrons and electrons. Their masses and charges are given relative to the proton (that is, as comparisons with it), because the real values are very small numbers.",
+"points": "Proton: relative mass 1, relative charge +1, found in the nucleus. | Neutron: relative mass 1, relative charge 0 (no charge), found in the nucleus. | Electron: relative mass about 1/1840 of a proton, so negligible though not zero; relative charge −1; found outside the nucleus, in energy levels (orbitals)."
+},
+{
+"block": 9,
+"h": "Actual masses and charge",
+"b": "The relative values hide the real sizes. The actual masses show how tiny the particles are and how much lighter the electron is.",
+"points": "Actual masses: proton 1.6726 × 10⁻²⁷ kg; neutron 1.6749 × 10⁻²⁷ kg; electron 9.109 × 10⁻³¹ kg. | The proton and neutron have almost the same mass, which is why each is given a relative mass of 1. | The charge on a proton is equal in size and opposite in sign to the charge on an electron, so equal numbers of each cancel out."
+},
+{
+"block": 10,
+"h": "Structure and scale of the atom",
+"b": "The particles are not spread evenly. The nucleus is tiny, yet it holds almost all the mass, and the rest of the atom is mostly empty.",
+"points": "Protons and neutrons, collectively called nucleons, make up the nucleus, which holds almost all of the atom's mass because electrons are so light. | The nucleus is tiny compared with the atom: an atom is about 10⁵ (100 000) times the diameter of its nucleus, so most of the atom is empty space. | A neutral atom has equal numbers of protons and electrons, so the positive and negative charges cancel. | The number of protons identifies the element: every atom with 6 protons, for example, is carbon."
+},
+{
+"block": 11,
+"h": "Counting particles in atoms and ions (assumed)",
+"b": "Exams ask you to state the numbers of protons, neutrons and electrons in an atom or ion. An ion is an atom that has lost or gained electrons, so it carries a charge. The number of protons never changes in an ion.",
+"points": "Number of protons = atomic number (the number of protons in the nucleus). | Number of neutrons = mass number − atomic number, where the mass number is the total of protons and neutrons. | In a neutral atom, number of electrons = number of protons. | A positive ion has lost electrons, so number of electrons = number of protons − charge, e.g. Na⁺ has 11 protons and 10 electrons. | A negative ion has gained electrons, so number of electrons = number of protons + charge, e.g. Cl⁻ (chlorine-35) has 17 protons, 18 neutrons and 18 electrons; O²⁻ has 8 protons and 10 electrons."
+},
+{
+"block": 12,
+"h": "Discovery of the particles",
+"b": "The three particles were found one at a time. The order of discovery follows how easy each is to detect.",
+"points": "The electron was discovered by J. J. Thomson in 1897. | The proton was identified by Rutherford about 1917–1919. | The neutron was discovered by Chadwick in 1932. | The neutron was found last because it has no charge, which makes it hard to detect."
+},
+{
+"block": 13,
+"h": "Atomic number and mass number",
+"b": "Two whole numbers describe the nucleus of an atom. Together they give the number of each particle and are written beside the element's symbol.",
+"points": "Atomic number (Z): the number of protons in the nucleus of an atom of an element. | Each element has its own atomic number, and the periodic table is arranged in order of atomic number. | Mass number (A): the total number of protons and neutrons in the nucleus of an atom. | Number of neutrons = mass number − atomic number (A − Z). | Nuclear notation writes the mass number at the top left and the atomic number at the bottom left of the element symbol, e.g. ²³₁₁Na has 11 protons, 12 neutrons and (as an atom) 11 electrons."
+},
+{
+"block": 14,
+"h": "Isotopes",
+"b": "Atoms of one element are not all identical. They can have different numbers of neutrons, and such atoms are called isotopes.",
+"points": "Isotopes have the same atomic number, so the same number of protons, but different mass numbers because they have different numbers of neutrons. | Hydrogen-1 (¹H) has no neutrons; hydrogen-2 (²H), called deuterium, has one neutron; hydrogen-3 (³H), called tritium, has two. | Chlorine-35 (³⁵Cl) has 18 neutrons and chlorine-37 (³⁷Cl) has 20 neutrons. | Carbon-12, carbon-13 and carbon-14 are isotopes of carbon. | Isotopes of an element have the same chemical properties because they have the same number of electrons and the same electron arrangement, and electrons control how an atom reacts. | Isotopes have slightly different physical properties that depend on mass, such as density and rate of diffusion (how fast a gas spreads out). | Isotopes are written by name and mass number, e.g. chlorine-35, or in nuclear notation, e.g. ³⁵₁₇Cl."
+},
+{
+"block": 15,
+"h": "Relative atomic mass",
+"b": "Because an element's isotopes have different masses, one atom's mass number does not describe the element as a whole. Relative atomic mass is an average over its isotopes.",
+"points": "Relative atomic mass (Ar): the average mass of the atoms of an element, taking account of the abundance of its isotopes, relative to one-twelfth of the mass of an atom of carbon-12. | Carbon-12 is the standard: an atom of carbon-12 is defined as having a mass of exactly 12 units. | Ar has no units, because it compares masses. | The mass number of a single isotope is always a whole number; Ar is a weighted average of the isotopes present, so it is usually not whole. | Chlorine is about 75.8% chlorine-35 and 24.2% chlorine-37, giving Ar(Cl) = 35.45 (quoted as 35.5 in school tables). There is more on calculating Ar from isotopic abundance in the later subsection on the mole."
+}
+]
+}
+]
+}

@@ -1,0 +1,997 @@
+{
+"subject": "chemistry",
+"styleExamples": {
+"chemistry": [
+"Diagram: a stoppered conical flask on a balance, containing sodium chloride solution, with a small test tube of silver nitrate solution standing upright inside; label the flask, stopper, test tube and both solutions.",
+"Diagram: a crucible with its lid on a pipeclay triangle (a wire frame with clay-covered sides that holds the crucible), on a tripod over a Bunsen burner; label the crucible, lid, pipeclay triangle, tripod and Bunsen burner."
+]
+},
+"subsections": [
+{
+"id": "chem20-s3",
+"title": "3. Treating drinking water",
+"newDiagrams": [
+{
+"what": "Filtration apparatus: filter funnel, filter paper, conical flask, labelled",
+"auditNote": "2023 Ord Q3(a)(i) draw; no filtration cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Ordinary 2015 — Section A — Q3 (d): Labelled diagram: a dry, weighed evaporating basin on a tripod and gauze over a Bunsen burner, with a known volume of filtered river water in it.\nSteps:\n1. Measure a known volume of previously filtered river water into a dry, pre-weighed evaporating basin.\n2. Heat the water gently to evaporate it to dryness, leaving the dissolved solids behind.\n3. Allow the basin to cool (in a desiccator).\n4. Reweigh the basin and the solid residue.\n5. Find the difference between the masses to give the mass of d",
+"LC Chemistry Ordinary 2023 — Section A — Q3 (a)(i): Labelled diagram: a filter funnel holding filter paper, set in a conical flask. Label the filter paper 'residue of suspended solids' and the flask 'filtered water'.\nMethod: measure a known volume of the river water and filter it through a piece of filter paper that has been dried and weighed beforehand. Rinse the residue, dry the filter paper in an oven, cool it and weigh it again.\nMass of suspended solids = final mass − initial mass of the paper. Concentration = mass ÷ volume of water sampled."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Overview of water treatment",
+"b": "Water taken from rivers, lakes or the ground is not safe to drink as it comes. Treatment is a series of steps, each removing a different problem, so that the water that reaches your tap is safe.",
+"points": "Drinking water must be free of harmful microorganisms (bacteria, viruses and other living things too small to see) and harmful chemicals, and must be clear, colourless and odourless. | In Ireland, public water supplies are treated by Uisce Éireann (Irish Water) and must meet the limits in the EU Drinking Water Directive (the European law that sets the maximum levels of contaminants). | The usual order of treatment is screening, flocculation (coagulation), sedimentation, filtration (sand and, in some plants, microfiltration), disinfection (chlorination and/or UV), fluoridation and pH adjustment. | The exact steps depend on the source water, so a plant treating a clean source needs fewer steps than one treating a muddy river. | The first steps remove suspended solids (tiny solid particles carried along in the water) by physical means; the later steps kill microorganisms and adjust the chem"
+},
+{
+"block": 1,
+"h": "Screening",
+"b": "Screening is the first step. It removes the biggest objects before they can block or damage equipment further along.",
+"points": "Water from a river or lake passes through metal screens (mesh) that remove large floating objects such as branches, leaves, plastic and fish. | No chemicals are added at the screening stage, because it is purely a physical straining of the water."
+},
+{
+"block": 2,
+"h": "Flocculation",
+"b": "Very fine particles carry charges that keep them apart and suspended, so they cannot simply be left to settle. Flocculation (also called coagulation) is the chemical trick that makes them clump into pieces big enough to sink.",
+"points": "Very small suspended particles (clay, silt and organic matter) don't settle because they are tiny and carry like, usually negative, charges that make them repel each other. | A flocculating agent (coagulant, a chemical that makes particles clump), usually aluminium sulfate, Al₂(SO₄)₃, is added and stirred in; iron salts and polyelectrolytes (long-chain molecules with many charges) are also used. | The positive Al³⁺ ions neutralise the charges on the particles, so the particles no longer repel each other and clump together. | Aluminium hydroxide also forms as a sticky, jelly-like precipitate (an insoluble solid formed in a reaction) that traps the particles: Al₂(SO₄)₃(aq) + 3Ca(OH)₂(aq) → 2Al(OH)₃(s) + 3CaSO₄(aq). | The particles join into larger clumps called flocs, which are heavy enough to settle."
+},
+{
+"block": 3,
+"h": "Sedimentation",
+"b": "Once flocculation has made the particles heavy, gravity can do the work of removing them. This step is called sedimentation (settling).",
+"points": "Water flows slowly through large settling tanks, where the flocs and other heavier particles sink to the bottom under gravity, removing most of the suspended matter. The slow flow gives them time to sink. | The sludge (the thick mud of settled solids) that collects at the bottom is removed and disposed of, and the clearer water flows off the top."
+},
+{
+"block": 4,
+"h": "Filtration",
+"b": "Sedimentation leaves behind the smaller particles that did not sink. Filtration strains these out, using sand and, in some plants, membranes as well.",
+"points": "Sand filtration: water passes down through beds of sand on a layer of gravel, and the remaining small particles and flocs are trapped in the spaces between the sand grains. | The filters are cleaned regularly by backwashing, which pumps clean water up through the bed so that the trapped particles are flushed out and the filter does not clog. | Microfiltration forces water through membranes (thin sheets) with very small pores (about 0.1–10 µm), which remove fine particles, bacteria and protozoan parasites (single-celled organisms that cause disease) such as Cryptosporidium. | Microfiltration does not remove dissolved substances or most viruses, because these are smaller than the pores."
+},
+{
+"block": 5,
+"h": "Chlorination",
+"b": "Filtering removes particles, but many microorganisms still get through. Chlorination is the disinfection step: adding chlorine to kill them.",
+"points": "Chlorination kills disease-causing microorganisms (bacteria and viruses) so that the water is safe to drink. | Chlorine gas or sodium hypochlorite (NaOCl) is added. Chlorine reacts with water to form hypochlorous acid, the main disinfectant: Cl₂(g) + H₂O(l) ⇌ HOCl(aq) + HCl(aq). | Enough chlorine is added to leave a small residual of free chlorine (a few tenths of a mg L⁻¹, that is, a little left over after disinfection), which keeps the water disinfected as it travels through the pipes to the tap. | Some organisms, especially Cryptosporidium, resist chlorine at the levels used, so another barrier (good filtration or UV) is needed. | Too much chlorine gives an unpleasant taste and smell. | Chlorine reacts with organic matter (material from plants and other living things) in the water to form by-products such as trihalomethanes, whose levels are limited by law. | Removing organic matter f"
+},
+{
+"block": 6,
+"h": "UV treatment",
+"b": "Ultraviolet (UV) light is an alternative way to disinfect water. It works on organisms that chlorine struggles with, but it cannot protect the water once it is in the pipes.",
+"points": "The water flows past lamps that emit ultraviolet radiation, which damages the DNA (the genetic material) of microorganisms so that they can't reproduce. | UV treatment is effective against Cryptosporidium, which resists chlorine at the levels used. | UV adds no chemicals and does not change the taste or smell of the water. | UV leaves no residual disinfectant in the pipes, so chlorine is still added afterwards to protect the water on its way to the tap. | The water must be clear first, because suspended particles can shield microorganisms from the UV; the lamps also use electricity. | An outbreak of Cryptosporidium infection in Galway in 2007, from the city's water supply, led to UV treatment being installed at the treatment plant there."
+},
+{
+"block": 7,
+"h": "Fluoridation",
+"b": "Fluoridation is different from the other steps because it is added for dental health, not to make the water safe from germs or particles. A small amount of a fluoride compound is added to public supplies.",
+"points": "A fluoride compound is added to public water supplies: usually hexafluorosilicic acid (H₂SiF₆) in Ireland, and sodium fluoride (NaF) elsewhere. | Fluoride helps prevent tooth decay: it is taken into tooth enamel (the hard outer layer of the tooth), converting some of the hydroxyapatite (the calcium mineral that enamel is made of) into fluorapatite. | Fluorapatite is more resistant to attack by acids made by bacteria than hydroxyapatite is, so the teeth decay less. | Ireland has fluoridated public water supplies since the 1960s, under the Health (Fluoridation of Water Supplies) Act 1960. | The fluoride level is set at 0.6–0.8 mg L⁻¹ (p.p.m., parts per million), with a legal maximum of 0.8 mg L⁻¹ (since 2007). | Too much fluoride causes dental fluorosis, which shows as white flecks or brown staining of the teeth. This is why the level is limited. | Fluoridation is debated, and most Europea"
+},
+{
+"block": 8,
+"h": "pH adjustment",
+"b": "The last chemical step makes sure the water is neither too acidic nor too alkaline. pH is the scale that measures this, with 7 neutral, below 7 acidic and above 7 alkaline.",
+"points": "The pH of drinking water must be kept within legal limits of 6.5–9.5, usually close to neutral or slightly alkaline. | If the water is too acidic (e.g. from peaty, upland areas), lime (calcium hydroxide, Ca(OH)₂, or calcium oxide, CaO) or sodium carbonate is added to raise the pH, because these are bases that neutralise acid. | If the water is too alkaline, e.g. after lime has been added in treatment, sulfuric acid or carbon dioxide is added to lower the pH, because these give acidic solutions. | Acidic water corrodes (slowly eats away) metal pipes and dissolves lead and copper from household plumbing, which is a health risk. | Very alkaline water tastes bitter and leaves deposits. | The pH also affects how well flocculation and chlorination work."
+},
+{
+"block": 9,
+"h": "The impact of providing clean water",
+"b": "Treatment uses energy and chemicals, so it is worth asking what it achieves. Clean water has changed human health and still shapes lives around the world.",
+"points": "Clean drinking water is one of the greatest public health advances: water-borne diseases such as cholera, typhoid and dysentery killed huge numbers of people in cities before treatment and disinfection. | In 1854 John Snow traced a cholera outbreak in London to a contaminated water pump in Broad Street, an early piece of evidence that disease spreads through water. | Globally, about 2.2 billion people still lacked safely managed drinking water in 2022 (WHO/UNICEF). | Contaminated water and poor sanitation cause many deaths from diarrhoeal disease, mostly of young children. | Clean, safe water and sanitation for all is UN Sustainable Development Goal 6. | Clean water brings benefits beyond health: less time is spent collecting water, often by women and girls; more children attend school; workers are healthier; and economies develop. | Costs: treatment uses energy and chemicals and produce"
+}
+]
+},
+{
+"id": "chem21-s1",
+"title": "1. Energy changes in reactions",
+"newDiagrams": [
+{
+"what": "Energy profile: energy against reaction progress, activation energy marked",
+"auditNote": "2013 H Q7(e)(i), 2018 H Q7(d)(iii) draw; no profile cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2013 — Section B — Q7 (e)(i): Draw a graph with energy on the vertical axis and reaction progress on the horizontal axis.\nThe reactants start at a higher energy level than the products, so the curve falls overall (exothermic).\nA hump (peak) joins the two levels; the peak is the activated complex. Label the height from the reactant level up to the peak as the activation energy, Eₐ.",
+"LC Chemistry Higher 2013 — Section B — Q7 (e)(ii): The diagram shows the reactants at a higher energy level than the products, so the reaction is exothermic.\nA vertical arrow runs from the reactant level down to the product level and is labelled ΔH (heat of reaction). Its value is negative because heat is given out.",
+"LC Chemistry Higher 2015 — Section B — Q7 (e): Definition: the minimum combined energy of colliding particles (molecules) for a reaction to take place between them.\nSketch: energy on the y-axis, reaction progress on the x-axis; a suitable curve with the energy of the reactants greater than the energy of the products; ∆H marked between the reactant and product energies; Eₐ marked between the reactant energy and the peak.",
+"LC Chemistry Higher 2018 — Section B — Q7 (d)(iii): Draw two axes: the vertical axis is labelled Energy (kJ); the horizontal axis is labelled Reaction progress (path).\nDraw a curve starting at the reactant level (2NO2), which is lower than the product level (2NO + O2), because the reaction is endothermic (dH = +114.4 kJ).\nThe curve rises to a peak above both levels (the activation energy barrier) and then falls to the product level."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Conservation of energy",
+"b": "Thermochemistry rests on one principle: energy is never lost, it only moves between the chemicals and their surroundings. Every energy calculation and explanation in this chapter relies on it.",
+"points": "Law of conservation of energy: energy cannot be created or destroyed, only changed from one form to another or transferred. This is why saying energy is 'used up' is wrong: it has gone somewhere else. | In a chemical reaction, chemical energy stored in bonds (the attractions that hold atoms together) is changed into, or comes from, other forms, mainly heat, but also light, sound and electrical energy. | Thermochemistry is the study of the heat changes that take place during chemical reactions and physical changes (changes of state, such as melting or boiling, where no new substance forms). | The system is the reacting chemicals; the surroundings are everything else, such as the solvent (the liquid the chemicals are dissolved in), container, air and thermometer. | Energy lost by the system is gained by the surroundings, and vice versa, so the total stays the same. | This law underpins all"
+},
+{
+"block": 1,
+"h": "Enthalpy and enthalpy change",
+"b": "To compare the heat given out or taken in by different reactions, chemists need a measure of the energy stored in chemicals. That measure is enthalpy, and the quantity you actually use is the change in it.",
+"points": "Enthalpy (H) is the heat content, or stored energy, of a substance. It cannot be measured directly, but changes in it can. | The enthalpy change, ΔH, is the heat change in a process carried out at constant pressure (the pressure stays the same throughout): ΔH = H(products) − H(reactants). | The unit of ΔH is kJ mol⁻¹, meaning kJ per mole (the chemist's unit for an amount of substance) of reaction as written in the equation. | A negative ΔH means heat is given out to the surroundings (exothermic); a positive ΔH means heat is taken in (endothermic). There is more on this in the blocks on exothermic and endothermic reactions below. | Heat of reaction: the heat change when the numbers of moles of reactants shown in the balanced equation react completely."
+},
+{
+"block": 2,
+"h": "Bond enthalpy",
+"b": "Every reaction involves breaking bonds, so chemists measure how much energy a bond holds. That measure is bond enthalpy, and it tells you how strong a bond is.",
+"points": "Bond enthalpy: the energy needed to break one mole of a particular covalent bond (a bond in which atoms share electrons), with the molecules and the separated atoms all in the gaseous state. | Example: H₂(g) → 2H(g), ΔH = +436 kJ mol⁻¹, so the H–H bond enthalpy is 436 kJ mol⁻¹. | Bond enthalpies are always positive, because energy must always be supplied to break a bond. | The strength of the same type of bond varies slightly from one molecule to another, e.g. a C–H bond in methane and in ethanol, so tables give average bond enthalpies, averaged over many compounds. | The larger the bond enthalpy, the stronger the bond. The triple bond in nitrogen, N≡N (945 kJ mol⁻¹), is very strong, which is why nitrogen gas is so unreactive: a great deal of energy is needed to break it. There is more on this in ΔH from bond enthalpies."
+},
+{
+"block": 3,
+"h": "Making and breaking bonds",
+"b": "A reaction is a swap of bonds: old ones in the reactants (the starting chemicals) are broken and new ones form in the products (the chemicals made). Whether heat is given out or taken in depends on which side of the swap involves more energy.",
+"points": "In a chemical reaction, bonds in the reactants are broken and new bonds are made in the products. | Bond breaking requires energy, so it is endothermic (it takes energy in). | Bond making releases energy, so it is exothermic (it gives energy out); forming a bond releases the same amount of energy as breaking it requires. | If more energy is released making the new bonds than is used breaking the old ones, the reaction is exothermic overall (the net result is heat given out) and ΔH is negative. | If more energy is needed to break bonds than is released making them, the reaction is endothermic overall and ΔH is positive. | Example: in H₂(g) + Cl₂(g) → 2HCl(g), one H–H bond and one Cl–Cl bond are broken and two H–Cl bonds are made. | The energy released forming the two strong H–Cl bonds is greater than the energy needed to break the reactant bonds, so the reaction is exothermic. | Example: "
+},
+{
+"block": 4,
+"h": "Activation energy and the processes that transfer heat",
+"b": "Even a reaction that gives out heat overall needs a push to get started, and the same bond balance explains the everyday processes the specification names.",
+"points": "Every reaction needs some energy to start breaking bonds, called the activation energy, even if it is exothermic overall. This is why a fuel such as methane does not burn until it is lit. There is more on this in Catalysis and energy profiles. | The processes the specification names all transfer energy as heat because of this balance of bond breaking and making. | They are combustion, neutralisation (an acid reacting with a base), thermal decomposition (breaking a compound down by heating), rusting of iron, photosynthesis (plants making glucose using sunlight) and respiration (cells releasing energy from glucose). | Whether each one gives out or takes in heat depends on whether more energy is released making bonds or needed to break them."
+},
+{
+"block": 5,
+"h": "Physical change also involves enthalpy change",
+"b": "Energy changes are not limited to reactions. When a substance melts, boils or dissolves, no new substance forms, but heat is still taken in or given out.",
+"points": "Changes of state involve enthalpy changes because intermolecular forces (the weak attractions between separate molecules) are overcome or formed. Covalent bonds within the molecules are not broken. | Boiling water breaks the intermolecular forces (hydrogen bonds) between H₂O molecules, not the O–H covalent bonds inside each molecule, so the molecules stay intact as steam. | Melting, boiling and sublimation (solid changing straight to gas) are endothermic: energy is needed to overcome the forces between particles. | Water melting: H₂O(s) → H₂O(l), ΔH = +6.01 kJ mol⁻¹ (at 0 °C). Water boiling: H₂O(l) → H₂O(g), ΔH = +40.7 kJ mol⁻¹ at 100 °C. | Freezing and condensing are exothermic: the same amounts of energy are released as the forces form. This is why steam condensing on skin gives a severe burn. | Dissolving can be exothermic or endothermic. Dissolving sodium hydroxide or concentrated su"
+},
+{
+"block": 6,
+"h": "Definitions and evidence",
+"b": "Reactions are sorted by the direction of heat flow. The names, the sign of ΔH and the temperature change you can observe all tell the same story.",
+"points": "An exothermic reaction gives out heat to the surroundings; ΔH is negative and the products have less enthalpy than the reactants, because the system has lost heat. | An endothermic reaction takes in heat from the surroundings; ΔH is positive and the products have more enthalpy than the reactants, because the system has gained heat. | In an exothermic reaction in solution, the temperature of the mixture rises, so the container feels warm. | In an endothermic reaction in solution, the temperature falls, so the container feels cold, unless heat is being supplied continuously, as in thermal decomposition. | A thermochemical equation is a balanced equation with state symbols ((s) solid, (l) liquid, (g) gas, (aq) dissolved in water) and the ΔH value, e.g. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹. | State symbols matter because changes of state also have enthalpy changes. | Revers"
+},
+{
+"block": 7,
+"h": "Exothermic examples",
+"b": "Many familiar processes give out heat. Learn the equation and ΔH for each of the named ones, and how to explain why each is exothermic.",
+"points": "Combustion: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹; all combustion reactions are exothermic. | Neutralisation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l), ΔH ≈ −57 kJ mol⁻¹. The ionic equation (showing only the ions that react) is H⁺(aq) + OH⁻(aq) → H₂O(l). | Respiration: C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l), ΔH ≈ −2800 kJ mol⁻¹; it releases energy in cells, which keeps warm-blooded animals warm. | Rusting of iron: iron reacts slowly with oxygen and water, which are both needed, to form hydrated iron(III) oxide (an oxide that has water combined with it). The simplified overall equation is 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s), ΔH = −1648 kJ. | Rusting is exothermic, but the heat is released so slowly that it isn't noticed. Hand warmers use fast oxidation (reaction with oxygen) of iron powder to give out heat. | Other everyday exothermic processes: reactive metals reacting with acid"
+},
+{
+"block": 8,
+"h": "Endothermic examples",
+"b": "Endothermic changes take heat or light in from the surroundings. Some need heat supplied the whole time they run, which is why they only keep going while you keep heating.",
+"points": "Thermal decomposition: breaking down a compound by heating needs a continuous supply of heat, e.g. CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ mol⁻¹ (making lime). | Sodium hydrogencarbonate also decomposes endothermically: 2NaHCO₃(s) → Na₂CO₃(s) + H₂O(g) + CO₂(g), which is the reaction of baking powder in baking. | Photosynthesis: 6CO₂(g) + 6H₂O(l) → C₆H₁₂O₆(aq) + 6O₂(g), ΔH ≈ +2800 kJ mol⁻¹; the energy is absorbed from sunlight. | Photosynthesis and respiration are the reverse of each other, so their ΔH values are equal in size and opposite in sign. | Other endothermic processes: melting, boiling, dissolving ammonium nitrate (cold packs), and the reaction of citric acid with sodium hydrogencarbonate solution."
+},
+{
+"block": 9,
+"h": "Modelling energy transfer with enthalpy level diagrams",
+"b": "A diagram shows at a glance whether a reaction gives out or takes in heat, and how much. There are two ways to draw the transfer.",
+"points": "An enthalpy level diagram has enthalpy (H) on the vertical axis, a horizontal line for the reactants and one for the products, and a vertical arrow between them labelled ΔH. | Exothermic: the products line is below the reactants line, the arrow points down, ΔH is negative, and the energy difference is released to the surroundings as heat. | Endothermic: the products line is above the reactants line, the arrow points up, ΔH is positive, and the energy difference is taken in from the surroundings. | A second way to model the transfer is a box containing the system, with arrows for heat flowing out to the surroundings (exothermic: the surroundings get warmer) or in from them (endothermic: the surroundings get cooler). | Diagram: two enthalpy level diagrams side by side: combustion of methane (CH₄ + 2O₂ above CO₂ + 2H₂O, ΔH = −890 kJ mol⁻¹, arrow down) and decomposition of calcium carbonate "
+}
+]
+},
+{
+"id": "chem22-s1",
+"title": "1. Galvanic and electrolytic cells",
+"newDiagrams": [
+{
+"what": "Rectangular steel electrolytic cell lined with carbon cathode, labelled",
+"auditNote": "2012 H Q11(c)A(ii) draw; no industrial cell cue"
+},
+{
+"what": "Beaker of copper(II) sulfate electrolysis, labelled electrodes and electrolyte",
+"auditNote": "2015 H Q10(b)(i) draw; no copper sulfate cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2012 — Section B — Q11 (c)A(ii): Draw a rectangular steel cell lined with carbon (graphite) that acts as the cathode, with graphite anodes hanging down into the cell.\nLabels: 'graphite anode(s)' on the anodes; 'graphite cathode' on the lining; 'molten alumina and cryolite' in the cell as the electrolyte.",
+"LC Chemistry Higher 2015 — Section B — Q10 (b)(i): Diagram (described in words): a beaker containing copper sulfate solution as the electrolyte. A block of impure copper is the anode, labelled (+) and connected to the positive terminal of a battery or power supply. A block of pure copper is the cathode, labelled (−) and connected to the negative terminal.\nExplanation:\nThe impure copper is oxidised at the anode, converting copper atoms to Cu²⁺ ions that go into solution.\nThe copper ions (Cu²⁺) in solution migrate to the cathode.\nAt the cathode, t"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Electrochemical cells: the key ideas",
+"b": "Electrochemistry is the study of the link between chemical reactions and electricity. A redox reaction is one in which one substance loses electrons (oxidation) while another gains them (reduction), and this is the reaction behind every cell below.",
+"points": "Redox reactions can produce electricity, in galvanic cells, and electricity can drive redox reactions, in electrolytic cells (cells that use an electric supply to force a reaction to happen). | A galvanic (voltaic) cell, also called a chemical cell, converts chemical energy into electrical energy using a spontaneous redox reaction, meaning one that happens by itself without any energy being supplied. | A battery is strictly two or more cells joined together, e.g. a 12 V car battery made of six 2 V cells, though the word is also used for a single cell. | An electrode is a solid electrical conductor, a metal or graphite (a form of carbon), through which electrons enter or leave the cell. | Electrons cannot pass through the electrolyte (the conducting liquid or paste in the cell), so they travel through the external circuit, the wires outside the cell, from anode to cathode. Inside the cell"
+},
+{
+"block": 1,
+"h": "Anode, cathode and electrolyte",
+"b": "Every cell has three working parts: two electrodes, where the chemistry happens, and an electrolyte between them. The two electrodes are named by what happens at them.",
+"points": "Anode: the electrode at which oxidation (loss of electrons) happens. In a galvanic cell it is the negative terminal and the source of the electrons that flow out into the external circuit. | Cathode: the electrode at which reduction (gain of electrons) happens. In a galvanic cell it is the positive terminal, where electrons from the external circuit are accepted. | Memory aid: “An Ox, Red Cat” (anode oxidation, reduction cathode), or CROA: Cathode Reduction, Oxidation Anode. This holds in every type of cell; only the signs change in electrolysis. | Electrolyte: a substance that conducts electricity by the movement of ions (charged atoms or groups of atoms), as a solution, a molten compound, a paste or a gel. | The electrolyte carries ions between the electrodes, which completes the circuit inside the cell. Electrons cannot cross it, which is why they are forced round the external circuit"
+},
+{
+"block": 2,
+"h": "Primary cells",
+"b": "A primary cell is a galvanic cell that can be used only once. Its chemistry cannot be run backwards, so it is thrown away (and recycled) when it is finished.",
+"points": "Its redox reaction cannot be readily reversed, so when the reactants are used up the cell is “flat” and must be discarded and recycled. | Zinc–carbon cell (1.5 V): the zinc case is the anode (negative), where it is oxidised: Zn(s) → Zn²⁺(aq) + 2e⁻. | Zinc–carbon cell: a central carbon (graphite) rod surrounded by manganese(IV) oxide is the cathode (positive), where MnO₂ is reduced. | Zinc–carbon cell: the electrolyte is a moist paste of ammonium chloride, with zinc chloride. | Alkaline cell (1.5 V): a powdered zinc anode and a manganese(IV) oxide cathode, with potassium hydroxide, an alkali (a soluble base), as the electrolyte. | An alkaline cell lasts longer and gives a steadier voltage than a zinc–carbon cell. | Lithium primary cells (about 3 V) are small button or coin cells used in watches, calculators and car keys, with lithium metal as the anode. | Primary cells suit low-power or o"
+},
+{
+"block": 3,
+"h": "Secondary cells: recharging",
+"b": "A secondary cell is a galvanic cell that can be recharged. “Secondary” does not mean a different kind of chemistry; it just means the cell is rechargeable.",
+"points": "Connecting it to an external electrical supply forces its redox reaction to run in reverse, regenerating the reactants, so it can be used many times. | During discharge (when it supplies current) it works as a galvanic cell, converting chemical energy to electrical energy. | During recharging it works as an electrolytic cell, converting electrical energy to chemical energy. | The electrode that is the anode on discharge becomes the cathode on charge, and vice versa, because the reaction at each electrode is reversed. | Recharging is not perfect: side reactions and changes in the electrode structure slowly reduce how much charge a cell can hold. | Secondary cells therefore wear out after many cycles of discharging and recharging, typically hundreds to thousands."
+},
+{
+"block": 4,
+"h": "Secondary cells: examples",
+"b": "Three secondary cells are worth knowing, each with a different voltage and use. Compare them with the primary cells above, which are used once and discarded.",
+"points": "Lead–acid cell (2 V per cell; six in a 12 V car battery): lead plates (negative) and lead(IV) oxide plates (positive) in sulfuric acid. | On discharge both plates become coated with lead(II) sulfate and the acid becomes more dilute; recharging by the car's alternator (the generator driven by the engine) reverses this. | Nickel–metal hydride (NiMH) cell (1.2 V): rechargeable AA and AAA cells used in place of alkaline cells. | Lithium-ion cell (about 3.6–3.7 V): used in phones, laptops and electric vehicles. There is more on this in The lithium-ion cell."
+},
+{
+"block": 5,
+"h": "Comparing primary and secondary cells",
+"b": "Both types supply electricity from a redox reaction, but they differ in whether the reaction can be reversed. That one difference drives their cost, waste, storage and uses.",
+"points": "Rechargeable: a primary cell cannot be, because its reaction is not readily reversible; a secondary cell can, because an external current reverses its reaction. | Cost: primary cells are cheap to buy but replaced often; secondary cells are dearer to buy, and need a charger, but cheaper per use over their life. | Waste and resources: primary cells produce far more waste per unit of energy delivered; secondary cells reduce waste and the mining of raw materials, which makes rechargeable batteries a more sustainable use of energy. There is more on this in Fuel cells and sustainability. | Storage: primary cells keep their charge for years on the shelf (low self-discharge, meaning little charge leaks away unused), so they suit emergency and low-drain devices; many secondary cells lose charge more quickly when stored. | Uses: primary cells suit low-drain (small current) or occasional devices; s"
+},
+{
+"block": 6,
+"h": "Origins of the galvanic cell",
+"b": "The galvanic cell grew out of Galvani's frog-leg experiments and Volta's disagreement with his explanation of them. Volta's work led to the first battery.",
+"points": "Luigi Galvani, working in Bologna in the 1780s, found that a dissected frog's leg twitched when touched by two different metals at once. | Galvani believed the electricity came from the animal itself, which he called “animal electricity”. | Alessandro Volta showed that the electricity came from two different metals in contact with a conducting liquid, not from the animal. | In 1800 Volta built the first battery, the voltaic pile: a stack of zinc and copper (or silver) discs separated by cardboard or cloth soaked in salt water. | Galvanic cells, also called voltaic cells, are named after Galvani and Volta."
+},
+{
+"block": 7,
+"h": "How a redox reaction makes a current",
+"b": "A redox reaction moves electrons from one substance to another. If the electrons are made to travel through a wire on the way, the reaction produces a current instead of just heat.",
+"points": "When zinc is put directly into copper(II) sulfate solution, zinc atoms give electrons straight to Cu²⁺ ions: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). | Copper is deposited, the blue colour fades and the energy is released as heat, with no useful current; this is a displacement reaction (a more reactive metal pushes a less reactive one out of solution). | A galvanic cell separates the oxidation and the reduction into two half-cells, so the electrons must travel through an external wire from one to the other. | This flow of electrons is an electric current, which is why separating the half-cells produces useful electricity. | A half-cell is an electrode dipping into a solution of its own ions, e.g. zinc in zinc sulfate solution."
+},
+{
+"block": 8,
+"h": "Choosing the anode and the cell voltage",
+"b": "Which metal becomes the anode depends on the electrochemical series, the list that ranks metals by how easily they are oxidised. The positions of the two metals also decide the voltage.",
+"points": "The metal higher in the electrochemical series, the one more easily oxidised, becomes the anode (negative); the lower metal is the cathode (positive). There is more on the series in Balancing redox equations and the electrochemical series. | The further apart the two metals are in the electrochemical series, the greater the voltage of the cell. | Under standard conditions (1 M solutions, where M means mol L⁻¹, at 25 °C) the cell voltages are: magnesium–copper 2.71 V; zinc–copper 1.10 V; iron–copper 0.78 V."
+},
+{
+"block": 9,
+"h": "The copper–zinc (Daniell) cell: set-up and reactions",
+"b": "The copper–zinc cell is the standard galvanic cell, with the zinc and copper in separate beakers joined by wires and a salt bridge (a link that lets ions pass between the beakers).",
+"points": "Set-up: a zinc strip in 1 M zinc sulfate solution and a copper strip in 1 M copper(II) sulfate solution, in separate beakers. | The metals are joined by wires through a voltmeter (a meter that measures voltage) or bulb, and the solutions by a salt bridge; the voltage is about 1.1 V. | Zinc electrode (anode, negative, oxidation): Zn(s) → Zn²⁺(aq) + 2e⁻. Zinc atoms lose electrons and go into solution as ions. | Copper electrode (cathode, positive, reduction): Cu²⁺(aq) + 2e⁻ → Cu(s). Copper(II) ions from the solution gain electrons and are deposited as copper. | Overall cell reaction: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), the same redox reaction as the direct displacement described above. | Zinc is the reducing agent (it gives electrons away, so it reduces the other substance) and Cu²⁺ is the oxidising agent (it takes electrons, so it oxidises the zinc). | Electrons flow through the external"
+},
+{
+"block": 10,
+"h": "The copper–zinc cell: what you observe",
+"b": "As the cell runs, the reaction changes both electrodes and the solution. Each change follows directly from the half-equations.",
+"points": "Over time the zinc electrode wears away and loses mass, because zinc atoms become Zn²⁺ ions that dissolve. | The copper electrode gains a fresh pink-brown coating and gains mass, because Cu²⁺ ions are reduced to copper metal on it. | The blue colour of the copper(II) sulfate solution fades as Cu²⁺ is used up, and the voltage slowly falls."
+},
+{
+"block": 11,
+"h": "The salt bridge",
+"b": "The salt bridge connects the two solutions without letting them mix. Electrons cannot cross it, but ions can, and that is what keeps the cell working.",
+"points": "A salt bridge is a strip of filter paper soaked in potassium nitrate (or potassium chloride) solution, or a U-tube of the salt solution set in agar gel (a jelly that holds the solution in place). | It completes the circuit: ions move through it, carrying charge between the half-cells. | It keeps each solution electrically neutral: as Zn²⁺ ions build up in the zinc half-cell, negative ions (NO₃⁻) move into it. | As Cu²⁺ ions are removed from the copper half-cell, positive ions (K⁺) move into it. | Without it, charge would build up in each beaker and the current would stop at once. | Potassium nitrate is used because its ions do not react with the electrode solutions; it forms no precipitate (an insoluble solid that would appear in the solution)."
+},
+{
+"block": 12,
+"h": "Practical: creating a simple galvanic cell, method",
+"b": "This investigation builds a copper–zinc cell and tests what it needs in order to work. The aim is to build the cell, measure its voltage, and compare the voltages from different pairs of metals.",
+"points": "Variables: the independent variable (the one you change) is the pair of metals; the dependent variable (the one you measure) is the voltage; the controlled variables are the concentration and volume of the solutions, the temperature, and the size and cleanliness of the strips. | 1. Clean strips of zinc and copper with sandpaper (emery paper) to remove the oxide layer, which would otherwise reduce the voltage. | 2. Half-fill one beaker with 1 M zinc sulfate solution and another with 1 M copper(II) sulfate solution; stand the zinc strip in the first and the copper strip in the second. | 3. Soak a strip of filter paper in potassium nitrate solution and drape it between the two beakers, with each end in a solution. | 4. Connect the metals to a voltmeter with leads and crocodile clips, zinc to the negative terminal, and record the voltage. | 5. Replace the voltmeter with a small bulb or LED t"
+},
+{
+"block": 13,
+"h": "Practical: results, safety, errors and diagram",
+"b": "Once the cell is built, the results show how metal choice affects voltage. Safety and sources of error complete the write-up.",
+"points": "Results: the measured voltages are usually a little lower than the standard values, and the larger the gap between the metals in the electrochemical series, the larger the voltage. | A simpler cell: zinc and copper strips pushed into a lemon, or dipped into one beaker of salt solution or dilute acid, also give a voltage, because the juice or solution is an electrolyte. | Safety: wear goggles; copper(II) sulfate is harmful, an irritant and toxic to aquatic life, so do not pour it down the sink and dispose of it as directed; zinc sulfate is an irritant; wash hands afterwards. | Sources of error: an oxide layer left on the metals; solutions not exactly 1 M or not at 25 °C; the salt bridge drying out; the voltmeter drawing some current. | Diagram: two beakers, zinc in zinc sulfate and copper in copper(II) sulfate, joined by a potassium nitrate salt bridge, with wires from each metal to a vol"
+},
+{
+"block": 14,
+"h": "How an electrolytic cell works",
+"b": "Electrolysis is the use of electricity to bring about a chemical reaction, a redox reaction, that would not happen on its own. It is carried out in an electrolytic cell.",
+"points": "An electrolytic cell has two electrodes dipping into an electrolyte, which is a molten ionic compound or a solution of ions. | The electrodes are connected to an external source of direct current (d.c., current that flows one way only), e.g. a battery or power pack. | The external supply pumps electrons onto one electrode, making it negative, and removes electrons from the other, making it positive. | Positive ions (cations) move to the negative electrode, the cathode, where they gain electrons (reduction). | Negative ions (anions) move to the positive electrode, the anode, where they lose electrons (oxidation). | The current is carried by electrons in the wires and by moving ions in the electrolyte. | Inert electrodes (ones that do not react), platinum or carbon (graphite), conduct electricity but do not take part in the reaction; they ensure the products come only from the electrolyte."
+},
+{
+"block": 15,
+"h": "Galvanic and electrolytic cells compared",
+"b": "A galvanic cell and an electrolytic cell are mirror images: one turns a reaction into electricity, the other turns electricity into a reaction.",
+"points": "Energy: a galvanic cell converts chemical energy to electrical energy; an electrolytic cell converts electrical energy to chemical energy. | Reaction: a galvanic cell's reaction is spontaneous; an electrolytic cell's reaction is non-spontaneous and driven by the external supply. | Signs: in a galvanic cell the anode is negative and the cathode positive; in an electrolytic cell the anode is positive and the cathode negative. | In both cells oxidation happens at the anode and reduction at the cathode, because the anode is defined by oxidation, not by its sign. | A galvanic cell needs two different electrodes in two half-cells, usually with a salt bridge; an electrolytic cell can use two identical inert electrodes in one electrolyte."
+},
+{
+"block": 16,
+"h": "Splitting water: electrolysis of acidified water, method and tests",
+"b": "Water can be split into hydrogen and oxygen by electrolysis. Pure water has almost no ions, so it needs help to conduct.",
+"points": "Pure water conducts electricity very poorly, so a little dilute sulfuric acid is added to provide ions and let a current flow. | Apparatus: a Hofmann voltameter (a glass apparatus with graduated tubes that collect the gases), or two inverted test tubes filled with the solution over the electrodes in a beaker, with platinum (or carbon) electrodes connected to a 6–12 V d.c. supply. | Bubbles of gas form at both electrodes; the volume of gas at the negative electrode is twice that at the positive electrode. | Test the gas from the negative electrode (cathode) with a lighted splint: it burns with a squeaky pop, so it is hydrogen. | Test the gas from the positive electrode (anode) with a glowing splint: it relights, so it is oxygen. | Diagram: a Hofmann voltameter with platinum electrodes and a d.c. supply, labelled cathode (−) with hydrogen and anode (+) with oxygen, the hydrogen column twic"
+},
+{
+"block": 17,
+"h": "Splitting water: explaining the results",
+"b": "The volumes of gas and the behaviour of the acid are explained by the formula of water and by what is removed from the solution.",
+"points": "The 2 : 1 volume ratio of hydrogen to oxygen matches the formula H₂O, showing that water has been split into its elements. | In practice the oxygen volume is often slightly less than half, because oxygen is more soluble in water than hydrogen. | The sulfuric acid is not used up: only water is removed, so its concentration stays the same. | Water can also be split by electrolysing sodium sulfate solution with universal indicator (a dye that changes colour across the pH range) added: the same gases form, and the solution turns blue-purple around the cathode (OH⁻ formed) and red around the anode (H⁺ formed)."
+},
+{
+"block": 18,
+"h": "Electrolysis of copper(II) chloride solution",
+"b": "In this practical the copper(II) chloride is split into its two elements, copper and chlorine, and each product is identified by what you see or test at its electrode.",
+"points": "Set-up: copper(II) chloride solution in a U-tube or beaker, with two carbon (graphite) electrodes connected to a d.c. supply; carry out in a fume cupboard or for a short time only. | At the negative electrode (cathode) a pink-brown coating of copper metal forms. | At the positive electrode (anode) pale green bubbles of a gas with a sharp smell form; it turns damp blue litmus paper red and then bleaches it, so it is chlorine. | The blue-green colour of the solution fades as copper(II) ions are removed. | Safety: chlorine is toxic, so use a fume cupboard, keep the current on only briefly, and do not sniff the gas directly. | Diagram: a U-tube of copper(II) chloride solution with graphite electrodes and a d.c. supply, labelled copper at the cathode (−) and chlorine at the anode (+), with damp litmus paper at the anode."
+},
+{
+"block": 19,
+"h": "Electrolysis of potassium iodide solution",
+"b": "Here the two products are identified with indicators: starch for iodine and phenolphthalein (an indicator that is pink in alkali) for hydroxide ions. The surprise is what does not form at the cathode.",
+"points": "Set-up: potassium iodide solution with a few drops of phenolphthalein, in a U-tube with two platinum (or carbon) electrodes connected to a d.c. supply. | At the positive electrode (anode) the solution turns brown (yellow-brown) as iodine forms; a drop of starch solution turns it blue-black, confirming iodine. | At the negative electrode (cathode) bubbles of hydrogen gas form, and the solution turns pink, showing that it has become alkaline because hydroxide ions have formed. | Potassium is not formed at the cathode: potassium is very high in the electrochemical series, so K⁺ ions are very hard to reduce and water is reduced instead. | Safety: wear goggles; iodine stains skin and is harmful. | Diagram: a U-tube of potassium iodide with phenolphthalein and platinum electrodes, labelled brown iodine at the anode (+) and pink colour with hydrogen bubbles at the cathode (−)."
+},
+{
+"block": 20,
+"h": "Electrode reactions: acidified water and sodium sulfate solution (Higher Level only)",
+"b": "Half-equations show what happens to electrons at each electrode. Reduction at the cathode uses electrons and oxidation at the anode releases them.",
+"points": "Acidified water, cathode (reduction): 4H⁺(aq) + 4e⁻ → 2H₂(g), or 2H⁺ + 2e⁻ → H₂. | Acidified water, anode (oxidation): 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. | Acidified water, overall: 2H₂O(l) → 2H₂(g) + O₂(g). The same 4 electrons give 2 H₂ and 1 O₂, which explains the 2 : 1 volume ratio; the H⁺ used at the cathode is replaced at the anode, so the acid is not used up. | Sodium sulfate solution, cathode (reduction): 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq), which turns universal indicator blue-purple; the anode reaction is the same as for acidified water, and turns the indicator red."
+},
+{
+"block": 21,
+"h": "Electrode reactions: copper(II) chloride and potassium iodide solutions (Higher Level only)",
+"b": "The same approach gives the half-equations for the two salt solutions. In each, the oxidation number (a number showing how many electrons an atom has lost or gained) confirms which half is oxidation and which is reduction.",
+"points": "Copper(II) chloride, cathode (reduction): Cu²⁺(aq) + 2e⁻ → Cu(s). | Copper(II) chloride, anode (oxidation): 2Cl⁻(aq) → Cl₂(g) + 2e⁻. | Copper(II) chloride, overall: Cu²⁺(aq) + 2Cl⁻(aq) → Cu(s) + Cl₂(g). | Potassium iodide, anode (oxidation): 2I⁻(aq) → I₂(aq) + 2e⁻; the iodine dissolves in the iodide solution, colouring it brown. | Potassium iodide, cathode (reduction): 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq); the OH⁻ turns phenolphthalein pink. | Potassium iodide, overall: 2I⁻(aq) + 2H₂O(l) → I₂(aq) + H₂(g) + 2OH⁻(aq). | Oxidation numbers confirm each half-reaction: the oxidation number of chlorine changes from −1 to 0 (oxidation) and that of copper from +2 to 0 (reduction)."
+}
+]
+},
+{
+"id": "chem23-s1",
+"title": "1. Hydrocarbons: sources, uses and impact",
+"newDiagrams": [
+{
+"what": "Structural formulae of hydrocarbon isomers and an alkene with C=C",
+"auditNote": "2001 H Q3(vii), 2002 H Q8(a)(ii) draw; no cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2001 — Section A — Q3 (iv): Observation: The reddish-brown colour of bromine solution rapidly decolorises. Conclusion: Ethene contains a C=C double bond (unsaturated compound), which undergoes addition reaction with bromine. The product is 1,2-dibromoethane: CH₂Br-CH₂Br. Structure: Br-CH₂-CH₂-Br. The bromine adds across the double bond in an addition reaction, not a substitution, confirming unsaturation. This is a typical test for alkenes.",
+"LC Chemistry Higher 2001 — Section A — Q3 (vii): 1. But-1-ene: CH₂=CH–CH₂–CH₃\n2. But-2-ene: CH₃–CH=CH–CH₃\n(Another isomer: 2-methylprop-1-ene, CH₂=C(CH₃)–CH₃, i.e. CH₂=C with two CH₃ groups on the second carbon.)",
+"LC Chemistry Higher 2001 — Section B — Q6 (iv): D, methyl ethanoate (CH₃COOCH₃, C₃H₆O₂), is an isomer of a carboxylic acid.\nThe acid is propanoic acid, with structural formula CH₃CH₂COOH (also C₃H₆O₂).",
+"LC Chemistry Ordinary 2001 — Section A — Q3 (g): Structure: H₂C=CH₂ (showing the C=C double bond clearly). Ethene belongs to the alkene family (or alkenes, or unsaturated hydrocarbons). Alkenes are characterised by the presence of at least one carbon-carbon double bond and have the general formula CₙH₂ₙ.",
+"LC Chemistry Higher 2002 — Section B — Q8 (a)(ii): Isomer 1 (straight chain, n-butane): four carbon atoms in a single unbranched chain, C–C–C–C, with each carbon bonded to enough hydrogen atoms to give it four bonds. Formula CH₃CH₂CH₂CH₃.\n\nIsomer 2 (branched chain, 2-methylpropane): a three-carbon chain with a CH₃ group attached to the central carbon. Formula CH₃CH(CH₃)₂ (drawn as a branched stick structure).\n\nBoth structures have the molecular formula C₄H₁₀ but different arrangements of atoms.",
+"LC Chemistry Ordinary 2002 — Section B — Q9 (a): Compound A, ethene (CH₂=CH₂), has only planar carbon atoms. Both carbons are trigonal planar (sp² hybridised) with all six atoms in one plane. B (bromoethane) and C (ethanol) each contain a tetrahedral CH₂ carbon and a CH₃ carbon, so they are not planar.\nStructure:\n  H     H\n    \\  /\n     C=C\n    /  \\\n  H     H",
+"LC Chemistry Higher 2003 — Section B — Q6 (a): Which: A, C₂H₄ (ethene)\nDraw: H₂C=CH₂",
+"LC Chemistry Higher 2004 — Section B — Q6 (d): Crude oil is heated (to about 350 °C) so that most of it vaporises.\nThe hot vapour is passed into the bottom of a fractionating tower (column), which is hottest at the bottom and cooler towards the top.\nAs the vapour rises it cools, and each fraction condenses at the level where the temperature is just below its boiling point.\nFractions with high boiling points (bitumen, fuel oil) condense near the bottom; those with low boiling points (petrol, gases) condense higher up or leave at the top.\nEach"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Organic compounds and hydrocarbons",
+"b": "Organic chemistry is the study of the compounds of carbon, and hydrocarbons are the simplest of them. Knowing what a hydrocarbon is gives you the starting point for every other organic family.",
+"points": "Carbon monoxide, carbon dioxide, carbonates and hydrogencarbonates contain carbon but are classed as inorganic, so they are exceptions to the rule that carbon compounds are organic. | Carbon forms so many compounds because each carbon atom forms four covalent bonds (bonds made by sharing pairs of electrons) and carbon atoms bond strongly to each other. This gives stable chains, straight or branched, and rings of almost any length. | Organic compounds are divided into many groups, or homologous series (families of compounds), each with its own characteristic structure and reactions. There is more on this in Groups of hydrocarbons and their properties. | A hydrocarbon is a compound containing carbon and hydrogen only, which is why hydrocarbons are the simplest organic compounds. | Other organic families, such as alcohols and carboxylic acids, can be thought of as hydrocarbons with one or m"
+},
+{
+"block": 1,
+"h": "Fossil fuels",
+"b": "Crude oil, natural gas and coal are the main sources of hydrocarbons, and all three are fossil fuels. They are the starting point for most of the hydrocarbons that industry and society use.",
+"points": "Fossil fuels formed over millions of years from the remains of plants and animals, buried under sediment (layers of mud and sand) and changed by heat and pressure in the absence of air. Crude oil and natural gas formed mainly from tiny marine organisms. | Fossil fuels are finite (non-renewable): they are being used far faster than they form, so they will run out. | Natural gas is mainly methane (CH₄), typically over 80%, with small amounts of ethane, propane and butane. | Crude oil is a mixture of many hydrocarbons, mostly alkanes (hydrocarbons with only single bonds) in chain and ring form. It also holds some aromatic hydrocarbons (ring-shaped hydrocarbons) such as benzene. | Crude oil is separated by fractional distillation (separating a mixture by boiling point) into fractions. Each fraction is a mixture of hydrocarbons with a similar range of boiling points and so of similar molecula"
+},
+{
+"block": 2,
+"h": "Living matter and synthesis",
+"b": "Fossil fuels are not the only source of hydrocarbons. Living things make some, and industry and laboratories can build others from different starting materials.",
+"points": "Methane forms when bacteria break down plant and animal material in the absence of air, a process called anaerobic decomposition. | This methane is found in landfill sites (refuse dumps), slurry pits (stores of liquid animal waste), marshes and the digestive systems of cattle and sheep. These are sources of methane that are not linked to the oil and gas industry. | Biogas, made deliberately by anaerobic digestion of farm slurry, food waste or crops, is mainly methane and is a renewable fuel because the plant and animal material can be regrown. | Plants also make hydrocarbons, e.g. natural rubber, which is poly(isoprene) (a hydrocarbon polymer, a very long chain molecule) from the rubber tree, and limonene (C₁₀H₁₆) in citrus-fruit peel oil. | Hydrocarbons can be synthesised (made) from other substances, e.g. ethene is made by dehydrating ethanol (removing water from it). There is more on "
+},
+{
+"block": 3,
+"h": "Hydrocarbons as fuels",
+"b": "Most hydrocarbons are burned for energy, because they release a lot of energy when they burn in oxygen. Different hydrocarbons and fractions suit different fuel jobs.",
+"points": "Complete combustion (burning with plenty of oxygen) of a hydrocarbon gives carbon dioxide and water. There is more on this in Combustion and heats of combustion. | Methane (natural gas) is used for heating and cooking in homes, and for generating electricity in power stations. | Propane and butane are the main components of LPG (liquefied petroleum gas), sold in cylinders for patio heaters, camping stoves, gas barbecues and some vehicles such as forklift trucks. | Small butane canisters are used in camping stoves and lighters. | Natural gas and LPG have no smell of their own, so a small amount of a strong-smelling sulfur compound, a thiol also called a mercaptan, is added so that leaks can be detected. | Liquid fractions of crude oil are transport fuels: petrol for cars, kerosene for jet aircraft and home heating oil, and diesel (gas oil) for lorries, buses, tractors and cars. | Heavy fu"
+},
+{
+"block": 4,
+"h": "Hydrocarbons as raw materials",
+"b": "A small but important share of hydrocarbons is used as raw materials, or feedstocks (starting materials), for the chemical industry rather than being burned.",
+"points": "Ethene and propene are made into the plastics poly(ethene) and poly(propene). There is more on this in Types of organic reaction and addition polymers. | Ethene is also used to make ethanol and ethane-1,2-diol, the antifreeze, and to ripen fruit, because it is a plant hormone (a chemical that controls plant processes). | Benzene is a feedstock for plastics such as polystyrene, and for detergents, dyes and pharmaceuticals (medicines). | Methane is the main source of hydrogen for making ammonia, which is used to make fertilisers. | Hexane and cyclohexane are used as non-polar solvents (liquids that dissolve non-polar substances such as oils), e.g. hexane to extract vegetable oils from seeds. | The largest molecules give lubricating oils and greases for machinery, paraffin wax for candles, and bitumen, from the residue left at the bottom of the column, for surfacing roads and waterproofing "
+},
+{
+"block": 5,
+"h": "How structure determines use",
+"b": "The size and bonding of a hydrocarbon decide which use suits it. This links the properties of each group to the uses above.",
+"points": "Small molecules are gases that burn easily, so they make fuels. | Unsaturated alkenes (hydrocarbons with a C=C double bond) react readily, so they make feedstocks for plastics. | Large molecules are viscous (thick and slow-flowing) or solid, so they make lubricants, waxes and bitumen."
+},
+{
+"block": 6,
+"h": "The research investigation",
+"b": "The investigation asks for one major impact on society of the continued, extensive use of hydrocarbons, researched from secondary sources (existing reports and data, not your own experiments) and judged on the evidence. You choose one impact and explain the chemistry behind it.",
+"points": "Choose one impact and set a focused question, often about one sector or one country. | Use several reliable sources that agree, judging each for authority (who wrote it), evidence, date and bias, since oil companies and campaign groups may each present one side. | Reliable sources for these topics include peer-reviewed papers (checked by other scientists before publication) and reports of the IPCC (Intergovernmental Panel on Climate Change), the WHO (World Health Organization), the EPA (Environmental Protection Agency, Ireland) and the SEAI (Sustainable Energy Authority of Ireland). | Explain the chemistry with balanced equations, and consider solutions and their limits. | Set every impact against the benefits: hydrocarbons are cheap, energy-dense (a lot of energy in a small mass) and easily transported fuels and raw materials that made modern transport, heating, electricity, plastics an"
+},
+{
+"block": 7,
+"h": "Option 1: climate change, chemistry and scale",
+"b": "Research question, e.g. “How does burning hydrocarbons for transport in Ireland contribute to climate change, and how could it be reduced?” The chemistry starts with the fact that every hydrocarbon gives carbon dioxide when it burns completely.",
+"points": "Complete combustion of every hydrocarbon releases carbon dioxide, e.g. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). | The same happens for octane, a hydrocarbon in petrol: 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l). | Scale for 1.00 kg of methane. Moles of CH₄ = mass ÷ molar mass = 1000 g ÷ 16 g mol⁻¹ = 62.5 mol. | The equation gives 1 mol CO₂ for each 1 mol CH₄, so 62.5 mol CO₂ forms. Mass = 62.5 mol × 44 g mol⁻¹ = 2750 g, so 2.75 kg of CO₂ is released. | Scale for 1.00 kg of octane. Moles of C₈H₁₈ = 1000 g ÷ 114 g mol⁻¹ = 8.77 mol. | The equation gives 8 mol CO₂ for each 1 mol C₈H₁₈ (16 for every 2). Mass = 8.77 mol × 8 × 44 g mol⁻¹ = 3088 g, so 3.09 kg of CO₂ is released."
+},
+{
+"block": 8,
+"h": "Option 1: climate change, evidence and effects",
+"b": "Burning fossil fuels adds carbon dioxide to the air, and the evidence shows its level and the average temperature rising. The extra carbon dioxide traps heat, and that has effects on the climate and the oceans.",
+"points": "Fossil carbon was locked away for millions of years. Burning it moves that carbon into the atmosphere far faster than the carbon cycle (the natural movement of carbon between air, oceans and living things) removes it, so atmospheric CO₂ rises. | CO₂ and methane are greenhouse gases that absorb infrared radiation (heat radiation) emitted by the Earth and so trap heat. There is more on this in The enhanced greenhouse effect. | Methane escapes from gas wells, pipelines and coal mines, which adds to the greenhouse gases in the air. | Atmospheric CO₂ has risen from about 280 ppm (parts per million) before the Industrial Revolution to over 420 ppm today, and global average temperature has risen by more than 1 °C since pre-industrial times. | Consequences include rising sea levels, more extreme weather such as storms, floods and droughts, and ocean acidification (the oceans becoming more acidic"
+},
+{
+"block": 9,
+"h": "Option 1: climate change, solutions and limits",
+"b": "A good investigation does not stop at the problem. It also assesses how emissions could be cut and what holds each solution back.",
+"points": "Solutions include renewable electricity from wind and solar, electric vehicles and heat pumps (devices that heat buildings using electricity efficiently), energy efficiency, biofuels, hydrogen, and carbon capture and storage (trapping CO₂ before it escapes and storing it). | The limits of these solutions include cost, the supply of materials such as those for batteries, the intermittency of renewables (wind and solar supply stops and starts with the weather), and the time needed to change infrastructure."
+},
+{
+"block": 10,
+"h": "Option 2: air quality, the chemistry",
+"b": "Research question, e.g. “How has burning solid fuel and road fuels affected air quality and health in Irish towns?” Burning fuels can release pollutants as well as carbon dioxide, depending on the oxygen supply and the fuel.",
+"points": "Incomplete combustion, with too little oxygen, produces carbon monoxide and soot (tiny particles of carbon), e.g. 2CH₄(g) + 3O₂(g) → 2CO(g) + 4H₂O(l). | Nitrogen and oxygen from the air combine at the high temperatures in engines to form nitrogen oxides: N₂(g) + O₂(g) → 2NO(g); 2NO(g) + O₂(g) → 2NO₂(g). | Sulfur impurities in coal and heavy oils burn to sulfur dioxide: S(s) + O₂(g) → SO₂(g). | Unburned hydrocarbons such as benzene, a carcinogen (a substance that can cause cancer), are released from fuel evaporation and exhausts."
+},
+{
+"block": 11,
+"h": "Option 2: air quality, effects on health",
+"b": "Each pollutant harms the body in a different way, so name the pollutant and its effect together.",
+"points": "Carbon monoxide is toxic: it binds to haemoglobin (the protein in red blood cells that carries oxygen) more strongly than oxygen does, reducing the blood's ability to carry oxygen. | Particulate matter, such as PM2.5 (particles with a diameter below 2.5 μm), from diesel engines and from burning coal and wood is breathed deep into the lungs, because the particles are so small. It is linked to asthma, lung disease and heart disease. | Nitrogen dioxide irritates the lungs and contributes to acid rain and smog. | Sulfur dioxide irritates the airways and causes acid rain."
+},
+{
+"block": 12,
+"h": "Option 2: evidence and solutions",
+"b": "Real data show whether action on air pollution works. Ireland's smoky coal ban is the evidence to use.",
+"points": "Dublin banned the sale of smoky (bituminous) coal in 1990. Black smoke fell sharply, and later studies linked the ban to fewer deaths from respiratory and heart disease. | The ban on smoky coal was extended to the whole country in October 2022. | Catalytic converters (devices in exhausts that turn harmful gases into less harmful ones), low-sulfur fuels, particulate filters and electric transport also reduce emissions."
+},
+{
+"block": 13,
+"h": "Option 3: plastic waste, the chemistry",
+"b": "Research question, e.g. “What happens to single-use plastic packaging in Ireland, and how could its impact be reduced?” The chemistry explains why plastic waste lasts so long.",
+"points": "Most plastics are made from hydrocarbon feedstocks: ethene and propene are polymerised (joined into long chains) to poly(ethene) and poly(propene). There is more on this in Types of organic reaction and addition polymers. | Addition polymers are long chains held by strong, non-polar C–C and C–H bonds, so microorganisms cannot break them down. | Plastics are therefore non-biodegradable (they cannot be broken down by living organisms) and can persist for hundreds of years."
+},
+{
+"block": 14,
+"h": "Option 3: plastic waste, impacts",
+"b": "Because plastics last so long, they build up in the environment and cause harm in several places.",
+"points": "Plastic waste causes litter and fills landfill sites. | Plastic in the sea entangles or is swallowed by marine animals. | Plastics break into microplastics, pieces smaller than 5 mm, which are found in water, food and living things. | Burning plastics recovers energy but releases CO₂, and burning some plastics, such as PVC (poly(chloroethene)), releases toxic gases such as hydrogen chloride unless done in controlled incinerators (furnaces built to burn waste safely)."
+},
+{
+"block": 15,
+"h": "Option 3: plastic waste, solutions and limits",
+"b": "Solutions work at different points: avoiding waste, reusing material, or changing the plastic itself. Each has limits you should be able to state.",
+"points": "Reducing and reusing plastics avoids the waste altogether. | Recycling involves sorting, washing, shredding, melting and remoulding, but only some plastics can be recycled and only for a limited number of cycles. | Biodegradable and bio-based plastics, deposit-return schemes, bans and levies are other responses; Ireland introduced a plastic bag levy in March 2002."
+},
+{
+"block": 16,
+"h": "Option 4: energy dependence, the research question",
+"b": "Research question, e.g. “How does Ireland's dependence on imported oil and gas affect energy prices and security?” Hydrocarbons are built into the economy, so a country that must import them is exposed to events elsewhere.",
+"points": "Modern economies depend on hydrocarbons for transport, heating, electricity generation, farming, where fuel and fertiliser are made from natural gas, and plastics. | Jobs and government revenue depend on the industry. | Fossil fuels are finite and unevenly spread, so countries without their own reserves must import them and are exposed to price shocks (sudden sharp rises in price) and supply cuts. | The 1973 oil crisis was an oil embargo (a ban on supplying oil) by Arab oil-producing countries, and in 2022 gas and electricity prices rose sharply after Russia invaded Ukraine in February 2022. | Ireland imports most of its energy. | Ireland's own natural gas has come from the Kinsale Head gas field, off Co. Cork, which stopped producing in 2020, and from the Corrib gas field off Co. Mayo."
+},
+{
+"block": 17,
+"h": "Option 4: energy dependence, risks",
+"b": "Getting oil and gas out of the ground and moving it around the world carries risks, and accidents have real economic costs.",
+"points": "Extraction and transport carry risks with economic costs. | Oil spills such as the Exxon Valdez (Alaska, 1989), the Prestige (off Galicia, Spain, 2002) and Deepwater Horizon (Gulf of Mexico, 2010) damaged fisheries, tourism and wildlife."
+},
+{
+"block": 18,
+"h": "Option 4: energy dependence, solutions and limits",
+"b": "Ireland can cut its reliance on imported fuel, but the options have costs and trade-offs.",
+"points": "Home-produced renewable energy, energy efficiency and electrification (switching from burning fuels to using electricity) reduce imports. | The transition needs investment and takes time. | Hydrocarbons are still needed as feedstocks for plastics, medicines and fertilisers, so some argue they should be conserved for these uses rather than burned."
+},
+{
+"block": 19,
+"h": "Writing the conclusion",
+"b": "The conclusion ties the investigation together. It should answer the question and show that the answer follows from the evidence.",
+"points": "State the answer to the research question in one or two sentences. | Support the answer with the strongest evidence and the chemistry, using equations and data. | Weigh the benefits against the harms, and assess the proposed solutions for cost, practicality and who is affected. | Note the limitations of the sources used and what further research would help."
+}
+]
+},
+{
+"id": "chem23-s2",
+"title": "2. Investigation: preparing ethene",
+"newDiagrams": [
+{
+"what": "Ethene structural formula H₂C=CH₂ showing the C=C bond",
+"auditNote": "2001 Ord Q3(g) draw; unsaturation test"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2001 — Section A — Q3 (iv): Observation: The reddish-brown colour of bromine solution rapidly decolorises. Conclusion: Ethene contains a C=C double bond (unsaturated compound), which undergoes addition reaction with bromine. The product is 1,2-dibromoethane: CH₂Br-CH₂Br. Structure: Br-CH₂-CH₂-Br. The bromine adds across the double bond in an addition reaction, not a substitution, confirming unsaturation. This is a typical test for alkenes.",
+"LC Chemistry Higher 2001 — Section A — Q3 (vii): 1. But-1-ene: CH₂=CH–CH₂–CH₃\n2. But-2-ene: CH₃–CH=CH–CH₃\n(Another isomer: 2-methylprop-1-ene, CH₂=C(CH₃)–CH₃, i.e. CH₂=C with two CH₃ groups on the second carbon.)",
+"LC Chemistry Higher 2001 — Section B — Q6 (iv): D, methyl ethanoate (CH₃COOCH₃, C₃H₆O₂), is an isomer of a carboxylic acid.\nThe acid is propanoic acid, with structural formula CH₃CH₂COOH (also C₃H₆O₂).",
+"LC Chemistry Ordinary 2001 — Section A — Q3 (g): Structure: H₂C=CH₂ (showing the C=C double bond clearly). Ethene belongs to the alkene family (or alkenes, or unsaturated hydrocarbons). Alkenes are characterised by the presence of at least one carbon-carbon double bond and have the general formula CₙH₂ₙ.",
+"LC Chemistry Higher 2002 — Section B — Q8 (a)(ii): Isomer 1 (straight chain, n-butane): four carbon atoms in a single unbranched chain, C–C–C–C, with each carbon bonded to enough hydrogen atoms to give it four bonds. Formula CH₃CH₂CH₂CH₃.\n\nIsomer 2 (branched chain, 2-methylpropane): a three-carbon chain with a CH₃ group attached to the central carbon. Formula CH₃CH(CH₃)₂ (drawn as a branched stick structure).\n\nBoth structures have the molecular formula C₄H₁₀ but different arrangements of atoms.",
+"LC Chemistry Ordinary 2002 — Section B — Q9 (a): Compound A, ethene (CH₂=CH₂), has only planar carbon atoms. Both carbons are trigonal planar (sp² hybridised) with all six atoms in one plane. B (bromoethane) and C (ethanol) each contain a tetrahedral CH₂ carbon and a CH₃ carbon, so they are not planar.\nStructure:\n  H     H\n    \\  /\n     C=C\n    /  \\\n  H     H",
+"LC Chemistry Ordinary 2002 — Section B — Q10 (c)(iii): Labelled diagram, described in words:\n- A conical flask (reaction vessel) containing calcium carbide, fitted with a bung.\n- A dropping (separating) funnel containing water, fitted through the bung, so the water can be dropped slowly onto the calcium carbide.\n- A delivery tube leading from the flask into a trough of water.\n- An inverted gas jar (or test tube), full of water, over the end of the delivery tube, to collect the ethyne gas.\nReagents: calcium carbide (CaC₂) and water (H₂O).\nReaction: C",
+"LC Chemistry Higher 2003 — Section B — Q6 (a): Which: A, C₂H₄ (ethene)\nDraw: H₂C=CH₂"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Aim and chemistry",
+"b": "Ethene is made in the lab by taking the elements of water out of ethanol. The investigation then uses the gas to show what an alkene (a hydrocarbon with a carbon-carbon double bond) is like.",
+"points": "Aim: to prepare ethene by dehydrating ethanol, to observe its physical properties, and to investigate its combustion and show that it is unsaturated (contains a multiple carbon-carbon bond). | Hypothesis: ethene contains a C=C double bond, so it will decolourise bromine water and acidified potassium manganate(VII), while a saturated hydrocarbon (one with only single carbon-carbon bonds) will not. | Ethanol vapour passed over hot aluminium oxide loses a molecule of water: C₂H₅OH(g) → C₂H₄(g) + H₂O(g). | This is a dehydration reaction, a type of elimination reaction in which a small molecule, water, is removed from a larger one and a double bond forms. There is more on this in Five types of organic reaction. | Aluminium oxide, Al₂O₃, a white powder, is the catalyst (a substance that speeds up a reaction), so it is not used up in the reaction."
+},
+{
+"block": 1,
+"h": "Apparatus and method",
+"b": "Heat the aluminium oxide, not the ethanol. The method runs in the order below.",
+"points": "1. Push some glass wool (a loose plug of glass fibres that soaks up liquid) into the closed end of a hard-glass boiling tube, which withstands strong heating, and soak it with about 2 cm³ of ethanol, using a dropper. | 2. Place a small heap of aluminium oxide about halfway along the tube. | 3. Clamp the tube horizontally and fit a stopper with a delivery tube (a bent tube that carries the gas away) that leads under water in a trough. | 4. Put an inverted test tube full of water over the end of the delivery tube, standing on a beehive shelf (a perforated support that holds the tube mouth under water). | 5. Heat the aluminium oxide strongly with a Bunsen burner; heat conducted along the tube warms the ethanol so that its vapour passes over the hot catalyst. | 6. Collect the gas by displacement of water (the gas bubbles up into the water-filled tube and pushes the water out), and discard th"
+},
+{
+"block": 2,
+"h": "Why each choice is made",
+"b": "Each feature of the set-up solves a practical problem. Knowing the reason for each is what the exam tests.",
+"points": "Glass wool holds the liquid ethanol at the end of the tube, so it doesn't run onto the hot catalyst or the hot glass. | The catalyst is heated rather than the ethanol, because aluminium oxide must be hot to work, and ethanol is flammable with a low boiling point of 78 °C, so gentle conducted heat is enough to vaporise it. | Ethene can be collected over water because it is almost insoluble in water, so very little of it dissolves as it bubbles through. | The first tubes are discarded because they contain mainly air pushed out of the apparatus, not ethene. | Suck-back happens if heating stops while the delivery tube is under water: the gas in the hot tube cools and contracts, cold water is drawn back into the hot boiling tube, and the tube can crack or shatter."
+},
+{
+"block": 3,
+"h": "Physical properties of ethene",
+"b": "Before testing its chemistry, observe the gas itself. Its properties follow from its small, non-polar molecules.",
+"points": "Ethene is a colourless gas with a boiling point of −104 °C and a faint sweet smell, which should be wafted towards the nose, not sniffed directly. | It is almost insoluble in water, shown by its collection over water, because it is non-polar (its molecules have no charged ends) and cannot form hydrogen bonds with water. | It dissolves readily in non-polar solvents such as cyclohexane, because like dissolves like: both have non-polar molecules. | Its density is close to that of air: its relative molecular mass is 28, compared with about 29 for air."
+},
+{
+"block": 4,
+"h": "Combustion and the limewater test",
+"b": "Ethene burns, and the products of burning can be identified. The flame also reveals how much carbon the molecule contains compared with methane.",
+"points": "Remove the stopper and hold the mouth of the tube to a lighted taper or Bunsen flame: ethene burns with a yellow, luminous (bright), slightly smoky flame. | Combustion equation: C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(l). | Add limewater (calcium hydroxide solution) to the tube after burning, stopper and shake; it turns milky because insoluble calcium carbonate forms, showing that carbon dioxide was produced: Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l). | Droplets of water may condense on the inside of the tube, which is the other product of combustion. | Methane burns with a clean, non-luminous blue flame, whereas ethene's flame is more luminous and smoky, because ethene has a higher percentage of carbon by mass, 85.7% compared with 75.0% in methane."
+},
+{
+"block": 5,
+"h": "Tests for unsaturation",
+"b": "A C=C double bond can take in extra atoms, which is why alkenes react with bromine and with manganate(VII) while saturated hydrocarbons do not. Each reagent changes colour when it reacts, so the colour change is the evidence.",
+"points": "Bromine water: add a few drops of dilute bromine water to a tube of ethene, stopper and shake; the orange, or red-brown, colour disappears and the solution becomes colourless. | Bromine adds across the double bond in an addition reaction (the two bromine atoms join on and the double bond becomes a single bond): CH₂=CH₂(g) + Br₂ → CH₂BrCH₂Br, which is 1,2-dibromoethane. | Acidified potassium manganate(VII): add a few drops of dilute KMnO₄ acidified with dilute sulfuric acid, stopper and shake; the purple colour disappears. | In the manganate(VII) test the alkene is oxidised (it is attacked by the oxidising agent), and MnO₄⁻ is reduced (gains electrons) to almost colourless Mn²⁺, which is why the purple fades. | Both decolourisations are positive tests for unsaturation, meaning a C=C or C≡C bond is present. | Control: repeat both tests with a saturated hydrocarbon, e.g. a few drops of cycl"
+},
+{
+"block": 6,
+"h": "Sample calculation (sample data)",
+"b": "The percentage yield compares the ethene actually collected with the most that the ethanol could give. Sample data: 2.0 cm³ of ethanol, with a density of 0.789 g cm⁻³, was used, and 310 cm³ of ethene was collected, taken as if at s.t.p. (standard temperature and pressure).",
+"points": "Mass of ethanol = volume × density = 2.0 cm³ × 0.789 g cm⁻³ = 1.58 g. | Moles of ethanol = mass ÷ molar mass = 1.58 g ÷ 46 g mol⁻¹ = 0.0343 mol. | The mole ratio of ethanol to ethene is 1 : 1, so the theoretical yield (the most ethene the reaction could give) is 0.0343 mol of ethene. | Theoretical volume = 0.0343 mol × 22.4 L mol⁻¹ = 0.768 L = 768 cm³ at s.t.p. | Percentage yield = 310 cm³ ÷ 768 cm³ × 100 = 40.4%. | The yield is low because some ethanol evaporates past the catalyst unreacted and dissolves in the trough water, some ethene is lost in the discarded tubes, and gas is left in the apparatus."
+},
+{
+"block": 7,
+"h": "Safety, errors and conclusion",
+"b": "The hazards come from flammable gases, toxic bromine and hot glass. The errors weaken the tests, and the conclusion ties the results back to the aim.",
+"points": "Wear safety glasses; ethanol and ethene are highly flammable, so keep the stock bottle of ethanol away from the flame and add the ethanol before lighting the Bunsen burner. | Bromine water is toxic and corrosive: use small amounts of dilute bromine water in a well-ventilated room or a fume cupboard, and wear gloves. | Potassium manganate(VII) is an oxidiser that stains, and dilute sulfuric acid is an irritant. | Let the apparatus cool before handling it, because the glass is hot, and remove the delivery tube from the water before stopping the heating to avoid suck-back. | Air in the first tubes dilutes the ethene and weakens the tests. | Unreacted ethanol vapour carried over can slowly decolourise acidified manganate(VII) by itself, so the bromine water test and its control are the more convincing evidence. | Bromine water slowly fades in bright light, so the result must be compared with"
+}
+]
+},
+{
+"id": "chem25-s1",
+"title": "1. Types of organic reaction and addition polymers",
+"newDiagrams": [
+{
+"what": "Electrophilic addition of HCl to ethene: curly-arrow mechanism steps",
+"auditNote": "2003 HL Q6(e) mechanism draw; no cue here"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2001 — Section B — Q6 (vi): The two compounds are C, propenonitrile (CH₂=CHCN), and E, phenylethene (styrene), since both contain a C=C double bond.\nPoly(propenonitrile), two repeat units:\n–CH₂–CH(CN)–CH₂–CH(CN)–\n(Or polystyrene: –CH₂–CH(C₆H₅)–CH₂–CH(C₆H₅)–)",
+"LC Chemistry Ordinary 2001 — Section A — Q3 (h): Polymer structure: −(CH₂−CH₂)−(CH₂−CH₂)− showing two repeating units of ethene joined by single bonds. Use of poly(ethene): plastic bags, plastic films, plastic bottles, plastic tubing, food packaging, or other suitable industrial uses where durability and flexibility are required.",
+"LC Chemistry Higher 2003 — Section B — Q6 (e): Mechanism (electrophilic addition of HCl to ethene):\nThe electron-rich double bond repels the approaching HCl, which is polarised (Hδ+–Clδ−) and approaches side-on.\nHCl splits by heterolytic fission into ions: HCl → H⁺ + Cl⁻\nH⁺ uses the pi electrons of the double bond to bond with one carbon atom.\nThe other carbon is left positively charged (a carbonium ion / carbocation, CH₃–CH₂⁺).\nCl⁻ approaches and attacks / bonds\nto the C⁺ (carbon atom carrying the positive charge), forming CH₃CH₂Cl.\nEvidenc",
+"LC Chemistry Higher 2004 — Section B — Q7 (c)(ii): The intermediate is propanal (propionaldehyde), CH₃CH₂CHO.\nStructure: CH₃–CH₂–CH=O (the carbon of the CHO group is double bonded to oxygen and bonded to one hydrogen and to the ethyl group).",
+"LC Chemistry Higher 2006 — Section A — Q2 (c): Purpose: solvent. Why: easier to isolate (extract) soap / soap won't precipitate fully / avoid waste of ethanol. Describe: diagram showing distillation apparatus with strong heat, thermometer, still head, distilling flask, condenser (sloping down with inlet and outlet), collection vessel",
+"LC Chemistry Ordinary 2007 — Section A — Q1 (b): Drawing should clearly show water entering through lower intake point",
+"LC Chemistry Higher 2008 — Section B — Q9 (d)(i): The intermediate is a carbocation: a two-carbon species with a bromine atom on one carbon and a positive charge on the other carbon.\nStructure: Br–CH₂–CH₂⁺\nThe carbon carrying the positive charge is bonded to two hydrogens and to the other carbon.",
+"LC Chemistry Higher 2008 — Section B — Q9 (e): The polymer is poly(ethene) or polyethylene.\n\nTwo repeating units: –CH₂–CH₂–CH₂–CH₂– or (–CH₂–CH₂–)₂\n\nIn addition polymerisation, the C=C double bonds in many ethene monomers break open. Each monomer unit contributes two carbon atoms to a long chain with only single C–C bonds. The repeating unit is –CH₂–CH₂–, and this units repeats thousands of times to form the polymer chain."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Addition reactions",
+"b": "Organic reactions fall into five types, and the first is addition. It is the characteristic reaction of compounds with a carbon-carbon double bond, because the double bond can open up to take on new atoms.",
+"points": "An addition reaction is one in which two or more molecules react to form a single molecule. | Atoms add across a double (or triple) bond, so an unsaturated compound (one with a C=C or C≡C bond) becomes saturated (only single bonds) and there is only one product. | Ethene and bromine: CH₂=CH₂ + Br₂ → CH₂BrCH₂Br, giving 1,2-dibromoethane. Bromine water changes from orange (red-brown) to colourless, which is the test for unsaturation. | Ethene and chlorine: CH₂=CH₂ + Cl₂ → CH₂ClCH₂Cl, giving 1,2-dichloroethane. | Ethene and hydrogen chloride: CH₂=CH₂ + HCl → CH₃CH₂Cl, giving chloroethane. | Ethene and water: CH₂=CH₂ + H₂O → CH₃CH₂OH, giving ethanol; this is the industrial route to ethanol. | Ethene and hydrogen with a nickel catalyst (a substance that speeds up the reaction without being used up): CH₂=CH₂ + H₂ → CH₃CH₃, giving ethane; this is hydrogenation. | Addition polymerisation, e.g. e"
+},
+{
+"block": 1,
+"h": "Substitution reactions",
+"b": "In a substitution reaction one atom or group is swapped for another, so two reactants give two products. Alkanes, which have no double bond to add across, react this way.",
+"points": "A substitution reaction is one in which an atom or group of atoms in a molecule is replaced by another atom or group of atoms; two reactants give two products. | Chlorination of an alkane in ultraviolet light: CH₄ + Cl₂ → CH₃Cl + HCl, where a hydrogen atom is replaced by a chlorine atom. | Ethane gives chloroethane in the same way: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. | Esterification: a carboxylic acid (contains –COOH) and an alcohol (contains –OH) give an ester and water, catalysed by H⁺ from concentrated sulfuric acid, e.g. CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. | In esterification the –OH of the acid is replaced by the –OC₂H₅ group of the alcohol, which is why it counts as substitution. | Esterification is classed as substitution; it is also called a condensation reaction, because water is lost as two molecules join. | Hydrolysis of an ester (splitting it using water or a base) is also a substit"
+},
+{
+"block": 2,
+"h": "Elimination reactions",
+"b": "Elimination is the reverse of addition. A small molecule is stripped out of a larger one, and the larger molecule is left with a double bond.",
+"points": "An elimination reaction is one in which a small molecule is removed from a larger molecule, leaving a double bond in the larger molecule. | Dehydration of ethanol over heated aluminium oxide (a white solid, used as the catalyst): CH₃CH₂OH → CH₂=CH₂ + H₂O. | Water is the small molecule removed, so this elimination is also called a dehydration. | Propan-2-ol gives propene and water: CH₃CH(OH)CH₃ → CH₃CH=CH₂ + H₂O. | A haloalkane (an alkane with a halogen atom such as Cl) can lose a hydrogen halide: CH₃CH₂Cl → CH₂=CH₂ + HCl. | 1,2-dichloroethane loses HCl to give chloroethene (CH₂=CHCl), the monomer of PVC (the small molecule that is later joined into the polymer PVC). | Elimination is the reverse of addition: one reactant gives two products, and a saturated compound becomes unsaturated."
+},
+{
+"block": 3,
+"h": "Redox reactions",
+"b": "Redox means reduction and oxidation happening together. In organic chemistry you can usually spot them by counting oxygen and hydrogen atoms.",
+"points": "In organic chemistry, oxidation is the gain of oxygen or the loss of hydrogen. | Reduction is the gain of hydrogen or the loss of oxygen. | Oxidation is also the loss of electrons and an increase in oxidation number (the charge an atom would have if all its bonds were ionic). There is more on this in Oxidation and reduction. | Ethanol is oxidised to ethanal, which loses two H atoms, and then to ethanoic acid, which gains one O atom, using acidified potassium permanganate as the oxidising agent. | Ethanal is reduced to ethanol by hydrogen with a nickel catalyst: CH₃CHO + H₂ → CH₃CH₂OH. This is reduction because the molecule gains hydrogen. | Combustion (burning in oxygen) is a redox reaction in which the carbon and hydrogen are oxidised, e.g. CH₄ + 2O₂ → CO₂ + 2H₂O."
+},
+{
+"block": 4,
+"h": "Acid–base reactions",
+"b": "An acid–base reaction is about a proton moving from one species to another. Carboxylic acids show this clearly, while alcohols are barely acidic.",
+"points": "An acid–base reaction is a transfer of a proton (H⁺) from an acid to a base, as defined by Brønsted–Lowry. | Carboxylic acids react with bases: CH₃COOH + NaOH → CH₃COONa + H₂O. | Carboxylic acids react with carbonates: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂. | Base hydrolysis of esters, including the saponification of fats to make soap, is classed by the specification as an acid–base reaction: the hydroxide ion is the base, and the carboxylic acid formed ends up as its salt. | Alcohols are only very weakly acidic: ethanol is neutral to indicator and does not react with sodium carbonate. | Ethanol does release hydrogen with sodium, forming sodium ethoxide: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂; there is more on this in Physical properties and acidity."
+},
+{
+"block": 5,
+"h": "Analysing a given reaction (Higher Level only)",
+"b": "At Higher Level you must be able to look at an unfamiliar reaction and say which type or types it is. Work through the checks in a fixed order.",
+"points": "Compare the molecules before and after: two reactants giving one product across a C=C bond is addition; one reactant giving two products with a new C=C bond is elimination; two reactants giving two products with one group swapped for another is substitution. | Then check for redox, by asking whether the organic compound has gained or lost O or H (whether an oxidation number has changed), and for acid–base, by asking whether a proton has moved from an acid to a base. | One reaction can be of more than one type, so give every type that fits: hydrogenation of ethene is addition and reduction. | Esterification is substitution and condensation, and base hydrolysis of an ester is substitution and acid–base."
+},
+{
+"block": 6,
+"h": "Bonds broken and formed in reactions (Higher Level only)",
+"b": "Higher Level questions also ask which bonds break and form. A pi bond is the second, weaker bond of a C=C double bond, added to the stronger C–C sigma bond that is already there.",
+"points": "Dehydration of ethanol: a C–H bond and a C–O bond are broken and an O–H bond forms in the water; a C=C double bond forms, with a pi bond added to the existing C–C sigma bond. | Addition of water to ethene: the pi bond of C=C and an O–H bond of water are broken; a C–H bond and a C–O bond are formed. | Ethanol to ethanal is oxidation: an O–H bond and a C–H bond are broken and a C=O pi bond forms. | Ethanal to ethanoic acid is oxidation by gain of an O atom: a C–H bond is replaced by C–OH. | Reaction of a carboxylic acid with magnesium shows acidic behaviour but is a redox reaction: Mg is oxidised to Mg²⁺ and H⁺ is reduced to H₂. | The reaction of sodium with ethanol is likewise a redox reaction."
+},
+{
+"block": 7,
+"h": "Polymers and monomers",
+"b": "Many everyday plastics are built by joining huge numbers of small molecules into one very long molecule. The words polymer, monomer and repeating unit describe this.",
+"points": "A polymer is a very large molecule, a macromolecule, made of many small units called monomers joined by covalent bonds in a long chain. | A monomer is a small molecule that joins with many others to form a polymer; polymerisation is the reaction in which monomers join to form a polymer. | The repeating unit is the part of the polymer whose repetition makes up the whole chain, apart from the ends. | Polymer chains contain thousands of repeating units, so their relative molecular masses (Mr, the mass of a molecule compared with the carbon-12 standard) are very large and vary from chain to chain. | Example: a poly(ethene) chain of Mr 28 000 contains about 28 000 ÷ 28 = 1000 ethene units, because the Mr of ethene is 28. | Many plastics are polymers, and most addition polymers are made from monomers obtained from crude oil."
+},
+{
+"block": 8,
+"h": "How addition polymerisation works",
+"b": "Monomers with a C=C double bond can join end to end because each double bond opens up, just as in an ordinary addition reaction. Repeating this thousands of times builds the chain.",
+"points": "An addition polymer is formed when monomers containing a C=C double bond join by addition reactions; usually only one type of monomer is used. | In each addition the pi bond of C=C (the weaker, second bond of the double bond) breaks, and the electrons form new C–C single bonds to neighbouring monomers, giving a long chain of carbon atoms, the backbone. | No other product is formed, so the polymer has the same empirical formula (simplest whole-number ratio of atoms) as the monomer. | General equation: n CH₂=CHX → –(CH₂–CHX)ₙ–, where X is H, Cl or C₆H₅. | The polymer is saturated, with no C=C left, so unlike its monomer it does not decolourise bromine water. | Drawing: show the monomer with its C=C; show the repeating unit with single bonds and a bond sticking out at each end. | To draw two repeating units, show four backbone carbons in a row, with the side groups on alternate carbons and "
+},
+{
+"block": 9,
+"h": "Poly(ethene)",
+"b": "Poly(ethene) is the simplest addition polymer. How closely its chains pack decides whether it is soft and flexible or strong and rigid.",
+"points": "The monomer is ethene, CH₂=CH₂, and the repeating unit is –CH₂–CH₂–; poly(ethene) is also called polythene or polyethylene. | Low-density poly(ethene), LDPE, has branched chains that cannot pack closely, so it is soft and flexible. | LDPE is used for plastic bags, food-wrapping film and squeezy bottles. | High-density poly(ethene), HDPE, has unbranched chains that pack closely, so it is stronger and more rigid, with a higher melting point. | HDPE is used for milk crates, bottles, buckets, bowls, toys, pipes and car fuel tanks. | Diagram: two repeating units of poly(ethene), –CH₂–CH₂–CH₂–CH₂–, with open end bonds."
+},
+{
+"block": 10,
+"h": "Poly(chloroethene), PVC",
+"b": "PVC is ethene with one hydrogen replaced by chlorine. The polar C–Cl bond gives it very different properties from poly(ethene).",
+"points": "The monomer is chloroethene, also called vinyl chloride, CH₂=CHCl; the repeating unit is –CH₂–CHCl–. | Poly(chloroethene) is also called polyvinyl chloride, PVC. | The polar C–Cl bonds (the shared electrons sit nearer the chlorine) give permanent dipole–dipole attractions between the chains, so rigid PVC is strong and rigid. | Rigid PVC is used for window frames, doors, gutters, drainpipes, water pipes and bank cards. | Adding plasticisers, small molecules that let the chains slide past each other, makes flexible PVC. | Flexible PVC is used for electrical cable insulation, flooring and raincoats. | Diagram: two repeating units of PVC, –CH₂–CHCl–CH₂–CHCl–, with open end bonds."
+},
+{
+"block": 11,
+"h": "Poly(phenylethene), polystyrene",
+"b": "Polystyrene is ethene with one hydrogen replaced by a large benzene ring (a ring of six carbon atoms). The bulk of that ring controls the properties.",
+"points": "The monomer is phenylethene, also called styrene, C₆H₅CH=CH₂, which is ethene with one hydrogen replaced by a benzene ring; the repeating unit is –CH₂–CH(C₆H₅)–. | The bulky benzene rings stop the chains moving past each other, so solid polystyrene is rigid and brittle. | Solid polystyrene is used for yoghurt cartons, disposable cups and cutlery, CD cases and ballpoint pen cases. | Expanded polystyrene is blown with gas into a foam, which makes it very light and a good thermal insulator. | Expanded polystyrene is used for packaging, takeaway food boxes, ceiling tiles and building insulation. | Diagram: two repeating units of polystyrene, with a benzene ring on alternate carbon atoms."
+},
+{
+"block": 12,
+"h": "Applications: fuels, food production and household products",
+"b": "Addition polymers are used everywhere because their properties suit the job. The same few polymers turn up in fuel systems, farming, food packaging and the home.",
+"points": "Fuels: HDPE fuel tanks in cars are light, tough and do not corrode; plastic fuel cans and pipes are also used. | Waste plastics can be burned for energy, or broken down by heating (pyrolysis) into liquid fuels. | Food production: poly(ethene) film is used for polytunnels and greenhouses, silage wrap and mulch film on farms. | PVC and poly(ethene) pipes are used for irrigation and water supply. | Food packaging: poly(ethene) film and bags and polystyrene trays keep food clean and moist and keep air out, so food lasts longer and less is wasted. | Household products: buckets, bowls, bottles, bags, toys and containers are made from poly(ethene); pipes, gutters and window frames from PVC; insulation and packaging from polystyrene. | These polymers suit their uses because they are cheap, light, waterproof, durable, easily moulded and unreactive, so they do not react with food, water, fuels or "
+},
+{
+"block": 13,
+"h": "Why addition polymers are non-biodegradable (Higher Level only)",
+"b": "Biodegradability depends on whether living things can break a substance down. Addition polymers resist this because of their bonding.",
+"points": "A substance is biodegradable if microorganisms, bacteria and fungi, can break it down into simple substances such as carbon dioxide and water. | Addition polymers are non-biodegradable. | The backbone of an addition polymer is a long chain of strong, non-polar C–C single bonds with C–H bonds around it. | Like an alkane, an addition polymer has no pi bonds and no polar functional group (a reactive atom or group) for a reagent to attack, so it is chemically stable and unreactive. There is more on this in Groups of hydrocarbons and their properties. | Microorganisms break down natural polymers, such as starch and proteins, with enzymes (biological catalysts) that attack specific polar linkages. | Addition polymers have no such linkages, so microorganisms have no enzymes able to break them down."
+},
+{
+"block": 14,
+"h": "Consequences of chemical stability (Higher Level only)",
+"b": "The stability that makes addition polymers so useful is the same property that makes plastic waste a problem.",
+"points": "The same stability that makes addition polymers useful, being durable, waterproof and resistant to chemicals and decay, means they persist in the environment for hundreds of years. | Consequences: plastic litter on land and in oceans, harm to wildlife that eats or becomes tangled in it, and filling of landfill sites. | Sunlight and wear break plastics into small fragments, called microplastics, rather than breaking them down chemically."
+},
+{
+"block": 15,
+"h": "Responses to plastic waste (Higher Level only)",
+"b": "Because plastics do not break down, society has to manage them: use less, recycle, burn for energy, or switch to polymers that can degrade.",
+"points": "Responses include reducing use, reusing, and recycling. | Plastics are sorted for recycling by resin identification code, e.g. 2 for HDPE, 3 for PVC, 4 for LDPE and 6 for polystyrene. | Incineration gives energy but releases CO₂, and burning PVC releases hydrogen chloride. | Biodegradable polymers with ester linkages, which microorganisms can hydrolyse (split using water), are being developed. These can break down because the ester linkage gives microorganisms something to attack. | Poly(lactic acid), PLA, is one example: it is made from plant starch and breaks down in industrial composting."
+}
+]
+},
+{
+"id": "chem25-s4",
+"title": "4. Reaction mechanisms",
+"newDiagrams": [
+{
+"what": "Ionic addition of HCl to ethene: curly-arrow steps with carbocation",
+"auditNote": "2003 HL Q6(e) mechanism draw; cue covers Cl2 only"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2001 — Section B — Q6 (vi): The two compounds are C, propenonitrile (CH₂=CHCN), and E, phenylethene (styrene), since both contain a C=C double bond.\nPoly(propenonitrile), two repeat units:\n–CH₂–CH(CN)–CH₂–CH(CN)–\n(Or polystyrene: –CH₂–CH(C₆H₅)–CH₂–CH(C₆H₅)–)",
+"LC Chemistry Ordinary 2001 — Section A — Q3 (h): Polymer structure: −(CH₂−CH₂)−(CH₂−CH₂)− showing two repeating units of ethene joined by single bonds. Use of poly(ethene): plastic bags, plastic films, plastic bottles, plastic tubing, food packaging, or other suitable industrial uses where durability and flexibility are required.",
+"LC Chemistry Higher 2003 — Section B — Q6 (e): Mechanism (electrophilic addition of HCl to ethene):\nThe electron-rich double bond repels the approaching HCl, which is polarised (Hδ+–Clδ−) and approaches side-on.\nHCl splits by heterolytic fission into ions: HCl → H⁺ + Cl⁻\nH⁺ uses the pi electrons of the double bond to bond with one carbon atom.\nThe other carbon is left positively charged (a carbonium ion / carbocation, CH₃–CH₂⁺).\nCl⁻ approaches and attacks / bonds\nto the C⁺ (carbon atom carrying the positive charge), forming CH₃CH₂Cl.\nEvidenc",
+"LC Chemistry Higher 2004 — Section B — Q7 (c)(ii): The intermediate is propanal (propionaldehyde), CH₃CH₂CHO.\nStructure: CH₃–CH₂–CH=O (the carbon of the CHO group is double bonded to oxygen and bonded to one hydrogen and to the ethyl group).",
+"LC Chemistry Higher 2006 — Section A — Q2 (c): Purpose: solvent. Why: easier to isolate (extract) soap / soap won't precipitate fully / avoid waste of ethanol. Describe: diagram showing distillation apparatus with strong heat, thermometer, still head, distilling flask, condenser (sloping down with inlet and outlet), collection vessel",
+"LC Chemistry Ordinary 2007 — Section A — Q1 (b): Drawing should clearly show water entering through lower intake point",
+"LC Chemistry Higher 2008 — Section B — Q9 (d)(i): The intermediate is a carbocation: a two-carbon species with a bromine atom on one carbon and a positive charge on the other carbon.\nStructure: Br–CH₂–CH₂⁺\nThe carbon carrying the positive charge is bonded to two hydrogens and to the other carbon.",
+"LC Chemistry Higher 2008 — Section B — Q9 (e): The polymer is poly(ethene) or polyethylene.\n\nTwo repeating units: –CH₂–CH₂–CH₂–CH₂– or (–CH₂–CH₂–)₂\n\nIn addition polymerisation, the C=C double bonds in many ethene monomers break open. Each monomer unit contributes two carbon atoms to a long chain with only single C–C bonds. The repeating unit is –CH₂–CH₂–, and this units repeats thousands of times to form the polymer chain."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Key ideas and curved arrows (Higher Level only)",
+"b": "An equation only shows what you start with and what you end with. A mechanism shows what happens in between, and it needs a few terms and an arrow notation that the rest of this subsection uses.",
+"points": "A reaction mechanism is the step-by-step description of how a reaction happens: which bonds break, which form, and how the electrons (the negatively charged particles that make up a covalent bond) move. | Homolytic fission: a covalent bond (a shared pair of electrons) breaks so that each atom keeps one of the two bonding electrons, forming two free radicals, e.g. Cl–Cl → Cl• + Cl•. | Heterolytic fission: a covalent bond breaks so that one atom takes both bonding electrons, forming a positive and a negative ion (a charged atom or group of atoms), e.g. Cl–Cl → Cl⁺ + Cl⁻. | A free radical is an atom or group of atoms with an unpaired electron (an electron not part of a pair), shown by a dot, e.g. Cl• or •CH₃. Free radicals are very reactive and short-lived. | A curved arrow with a full arrowhead shows the movement of a pair of electrons. It is drawn from where the pair starts (a bond or a l"
+},
+{
+"block": 1,
+"h": "Free radical substitution of methane (Higher Level only)",
+"b": "Methane reacts with chlorine only in ultraviolet (UV) light, and the reaction runs as a chain of radical steps. Substitution means a chlorine atom replaces a hydrogen atom in the molecule. The chain has three stages: initiation (it starts), propagation (it carries on) and termination (it stops).",
+"points": "Overall: CH₄ + Cl₂ → CH₃Cl + HCl, in ultraviolet light. Replacing just one hydrogen is called monochlorination. | Initiation: UV light causes homolytic fission of chlorine molecules, Cl₂ → 2Cl•. Draw two fishhooks from the Cl–Cl bond, one to each chlorine atom. | Propagation step 1: a chlorine radical takes a hydrogen atom from methane, Cl• + CH₄ → HCl + •CH₃, forming a methyl radical. | Propagation step 2: the methyl radical takes a chlorine atom from a chlorine molecule, •CH₃ + Cl₂ → CH₃Cl + Cl•. | The Cl• formed in step 2 starts step 1 again, so the two propagation steps form a chain reaction: each radical used is replaced by a new one. | Termination: two radicals combine, removing radicals and ending a chain: Cl• + Cl• → Cl₂; •CH₃ + Cl• → CH₃Cl; •CH₃ + •CH₃ → C₂H₆ (ethane). | With more chlorine, further substitution gives dichloromethane, trichloromethane and tetrachloromethane, so a"
+},
+{
+"block": 2,
+"h": "Free radical substitution of ethane (Higher Level only)",
+"b": "Ethane follows exactly the same three stages as methane, with an ethyl radical, •C₂H₅, taking the place of the methyl radical.",
+"points": "Overall: C₂H₆ + Cl₂ → C₂H₅Cl + HCl, giving chloroethane, in ultraviolet light. | Initiation: UV light splits chlorine into radicals, Cl₂ → 2Cl•. | Propagation: first Cl• + C₂H₆ → HCl + •C₂H₅, forming an ethyl radical; then •C₂H₅ + Cl₂ → C₂H₅Cl + Cl•, which makes a new chlorine radical to repeat the cycle. | Termination: Cl• + Cl• → Cl₂; •C₂H₅ + Cl• → C₂H₅Cl; •C₂H₅ + •C₂H₅ → C₄H₁₀ (butane). Each removes two radicals and ends a chain."
+},
+{
+"block": 3,
+"h": "Evidence for the free radical mechanism (Higher Level only)",
+"b": "Radicals are too short-lived to see directly, so the mechanism is supported by indirect evidence. Each observation below is explained by radicals and chains.",
+"points": "The reaction does not happen in the dark at room temperature but starts in UV light, which supplies the energy to split Cl₂ into radicals in initiation. | Thousands of molecules of product form for every photon (packet of light energy) absorbed, because one radical starts a long chain of propagation steps. | Traces of ethane form in the chlorination of methane, and traces of butane in the chlorination of ethane. These can only come from two methyl or two ethyl radicals joining in termination, so the radicals must exist. | Termination is rare, because radicals are present at very low concentration. A radical is far more likely to collide with a CH₄ or Cl₂ molecule than with another radical, so the ethane or butane is only a trace. | Adding a substance that produces free radicals, such as tetramethyl lead, Pb(CH₃)₄ (a source of methyl radicals), speeds up the reaction, which shows that rad"
+},
+{
+"block": 4,
+"h": "Ionic addition of chlorine to ethene (Higher Level only)",
+"b": "Ethene has a C=C double bond, which is rich in electrons and so attracts electron-poor species. Addition means the two chlorine atoms join across the double bond, and the reaction goes in four steps through ions, not radicals.",
+"points": "Overall: CH₂=CH₂ + Cl₂ → CH₂ClCH₂Cl, giving 1,2-dichloroethane. | Step 1, polarisation: the C=C double bond is a region of high electron density from its pi electrons (the electrons of the second bond in the double bond). | As a Cl₂ molecule approaches, these pi electrons repel the electrons of the Cl–Cl bond, inducing a dipole (one end slightly positive, one slightly negative) Clδ⁺–Clδ⁻. | Step 2, heterolytic fission: the Cl–Cl bond breaks with both electrons going to the further chlorine atom, giving Cl⁺ and Cl⁻. Draw a curved arrow from the Cl–Cl bond to the Clδ⁻ atom. | Step 3, carbocation formation: the pair of pi electrons forms a bond to Cl⁺, so one carbon bonds to Cl while the other, having lost its share of the pi pair, carries a positive charge, giving CH₂ClCH₂⁺. Draw a curved arrow from the C=C pi bond to Cl⁺. | Step 4, attack by the negative ion: Cl⁻ uses a lone pair to bond "
+},
+{
+"block": 5,
+"h": "Ionic addition of hydrogen chloride to ethene (Higher Level only)",
+"b": "Hydrogen chloride adds to ethene by the same ionic route as chlorine, but it is shorter because HCl is already polar and needs no induced dipole.",
+"points": "Overall: CH₂=CH₂ + HCl → CH₃CH₂Cl, giving chloroethane. | The H–Cl bond is already polar, Hδ⁺–Clδ⁻, because chlorine is more electronegative (it pulls the shared electrons towards itself), so no dipole needs to be induced. | Step 1: the pi electrons of C=C form a bond to the Hδ⁺ atom, and the H–Cl bond breaks heterolytically, giving Cl⁻ and the carbocation CH₃CH₂⁺. Draw a curved arrow from the pi bond to H, and one from the H–Cl bond to Cl. | Step 2: Cl⁻ bonds to the positive carbon, giving chloroethane. Draw a curved arrow from a lone pair on Cl⁻ to C⁺. | Evidence that the H–X bond breaks in the mechanism: the rate of addition to ethene increases in the order HF < HCl < HBr < HI, the order in which the H–X bond gets weaker."
+},
+{
+"block": 6,
+"h": "Evidence for the ionic addition mechanism (Higher Level only)",
+"b": "If chlorine added to ethene in one move, only 1,2-dichloroethane could form. Mixed products show that the reaction goes in steps through a carbocation, which other species in the mixture can attack.",
+"points": "When ethene reacts with chlorine water (chlorine dissolved in water), the products include 2-chloroethanol, CH₂ClCH₂OH, as well as 1,2-dichloroethane. | 2-chloroethanol forms because a water molecule, using a lone pair on its oxygen, attacks the carbocation instead of Cl⁻, and then loses H⁺. | This shows the reaction happens in steps through a positively charged intermediate (a short-lived species formed between reactants and products): if both chlorine atoms added at the same moment, no 2-chloroethanol could form. | With bromine water containing sodium chloride, ethene gives 1-bromo-2-chloroethane, CH₂BrCH₂Cl, as well as 1,2-dibromoethane. | The Cl⁻ ions attack the carbocation, but no 1,2-dichloroethane forms, because the first atom to add is always from Br₂."
+},
+{
+"block": 7,
+"h": "Comparing the two mechanisms (Higher Level only)",
+"b": "The two mechanisms differ in the type of hydrocarbon, how bonds break, the conditions and the intermediate. Comparing them side by side helps keep the arrows and conditions straight.",
+"points": "Free radical substitution is shown by alkanes (hydrocarbons with only single bonds), involves homolytic fission, needs UV light, has radical intermediates and uses fishhook arrows. | Ionic addition is shown by alkenes (hydrocarbons with a C=C double bond), involves heterolytic fission, needs no light, has a carbocation intermediate and uses curved arrows. | Diagram: the four steps of ionic addition of Cl₂ to ethene, with the δ⁺ and δ⁻ charges, the carbocation and every curved arrow, and the initiation step of chlorination with its two fishhooks."
+}
+]
+},
+{
+"id": "chem3-s1",
+"title": "1. The orbital model and electronic structure",
+"newDiagrams": [
+{
+"what": "Orbital box diagram of ground-state sulfur, 1s to 3p",
+"auditNote": "2007 HL Q5(a)2 'Orbi…' draw; no box cue"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2007 — Section B — Q5 (a)2: Electron configuration of ground-state sulfur: 1s² 2s² 2p⁶ 3s² 3p⁴ (or [Ne] 3s² 3p⁴).\nOrbital diagram of the highest-energy electrons: the 3s orbital holds a pair (↑↓). The three 3p orbitals hold 4 electrons: the first 3p orbital (3pₓ) has a paired box (↑↓), and the other two (3p_y and 3p_z) each have one unpaired electron (↑ and ↑).",
+"LC Chemistry Higher 2010 — Section B — Q5 (e): Region/space around nucleus where there is 99% probability of finding electron/where electron most likely to be found/space occupied by electron/described by solution of Schrödinger equation. Dumbbell shape drawn. Two/2 electrons",
+"LC Chemistry Ordinary 2011 — Section B — Q5 (d): 2 electrons in first shell\n6 electrons in second shell",
+"LC Chemistry Ordinary 2013 — Section B — Q5 (d): Carbon-14 atom has 6 electrons: 2 in the inner shell and 4 in the outer shell (2,4).\nInner shell: ••\nOuter shell: × × × ×\n(Draw a small nucleus in the centre, an inner circle with 2 dots, and an outer circle with 4 crosses.)",
+"LC Chemistry Ordinary 2015 — Section B — Q5 (b): Diagram: a nucleus (11p⁺) at the centre with three concentric circles (shells) around it.\nFirst shell: 2 electrons (filled)\nSecond shell: 8 electrons (filled)\nThird shell: 1 electron\nElectron arrangement: 2, 8, 1 (11 electrons in total).\nExplanation: the sodium atom loses its one outer (third shell) electron to become a sodium ion, Na⁺.",
+"LC Chemistry Ordinary 2015 — Section B — Q5 (c): Diagram: a nucleus (17p⁺) at the centre with three concentric circles (shells) around it.\nFirst shell: 2 electrons (filled)\nSecond shell: 8 electrons (filled)\nThird shell: 7 electrons\nElectron arrangement: 2, 8, 7 (17 electrons in total).\nExplanation: the chlorine atom gains one electron into its outer shell, filling it to 8 electrons, to become a chloride ion, Cl⁻.",
+"LC Chemistry Ordinary 2016 — Section B — Q5 (b)(iii): Draw two concentric circles around a central point, like the diagrams for X, Y and Z, and mark each electron with a cross.\nInner (first) circle: 2 crosses.\nOuter (second) circle: 8 crosses.\n(10 electrons in total, with the outer shell full.)",
+"LC Chemistry Ordinary 2017 — Section B — Q5 (d)(i): Neon atom: 10 protons in the nucleus. The electrons are arranged in two main energy levels, with 2 electrons in the first shell and 8 electrons in the second (outer) shell.\nDraw this as concentric rings, with 2 dots in the inner ring and 8 dots in the outer ring. The outer shell is full, which makes neon unreactive."
+],
+"blocks": [
+{
+"block": 0,
+"h": "The atom in the orbital model",
+"b": "The current model of the atom has a tiny nucleus at the centre and electrons arranged around it in energy levels and orbitals. Knowing these four ideas, nucleus, energy level, orbital and capacity, lets you describe any atom.",
+"points": "The nucleus is a tiny, dense, positively charged centre of the atom, containing protons (positive particles) and neutrons (particles with no charge). There is more on this in Atomic structure: the nuclear model. | Electrons (the negatively charged particles) surround the nucleus and are arranged in main energy levels, numbered n = 1, 2, 3, 4… | The main energy levels increase in energy, and in average distance from the nucleus, as n increases, so an electron in n = 3 has more energy and is on average further out than one in n = 1. | Within a main energy level, electrons occupy orbitals, which are the smaller regions that make up the level. | An orbital is a region of space around the nucleus in which there is a high probability of finding an electron. | Each orbital can hold a maximum of two electrons, so an orbital that is full is holding a pair. | The maximum number of electrons in mai"
+},
+{
+"block": 1,
+"h": "The orbital model compared with the Bohr model",
+"b": "The Bohr model, an older picture of the atom, drew electrons orbiting like planets. The orbital model keeps part of that idea but changes how we describe where an electron is.",
+"points": "The Bohr model gives electrons fixed circular paths at fixed distances from the nucleus. | The orbital model gives no exact path or position for an electron, only the probability of it being found in each region. | The orbital model keeps the Bohr idea of fixed energy levels, so electrons can only have certain energies. | Electrons behave both as particles and as waves, so their exact position and motion cannot both be known; the orbital model therefore describes probability instead of a path. | Diagram: the nucleus at the centre, with fuzzy regions (electron clouds) around it; label the nucleus (protons, neutrons) and the orbitals (electron density). Beside it, draw a Bohr diagram of circular shells for comparison."
+},
+{
+"block": 2,
+"h": "Energy levels and states (Higher Level only)",
+"b": "In hydrogen, the single electron cannot have just any energy. This is the idea behind the hydrogen spectrum, and it gives two terms, ground state and excited state, that you must be able to distinguish.",
+"points": "The electron in a hydrogen atom can exist only in certain allowed energy levels, n = 1, 2, 3…, so its energy is quantised: it can take only certain fixed values. | The ground state is the lowest energy level available to an electron, which is n = 1 for hydrogen. | An excited state is any higher energy level, reached when the atom absorbs energy, for example from heat or an electric discharge (a current passed through a gas). | Excited states are unstable, so the electron soon falls back to a lower level."
+},
+{
+"block": 3,
+"h": "Electron transitions and photons (Higher Level only)",
+"b": "When an excited electron drops to a lower level, the atom has to get rid of the energy difference. It does so as light, and the equation Em − En = hf links the size of the drop to the light given out.",
+"points": "An electron transition is a jump of an electron from one energy level to another. | When an electron falls from a higher level (energy Em) to a lower level (energy En), the energy difference is emitted as a photon, a packet of light energy. | The photon's energy is related to its frequency (the number of wave cycles per second) by Em − En = hf, where h is Planck's constant, 6.626 × 10⁻³⁴ J s, and f is the frequency in hertz (s⁻¹). | Light is emitted when electrons fall to lower levels; when electrons jump up to higher levels they absorb energy instead. | Because the energy levels are fixed, each transition has one definite energy difference, so it emits light of one definite frequency, seen as one line of one colour. | A larger energy gap gives light of higher frequency and shorter wavelength."
+},
+{
+"block": 4,
+"h": "How the hydrogen emission spectrum is produced (Higher Level only)",
+"b": "An emission spectrum is the pattern of light an element gives out when its atoms are excited. Hydrogen's pattern is separate lines, and that is direct evidence for fixed energy levels.",
+"points": "An emission spectrum is produced by passing an electric discharge through hydrogen gas at low pressure and viewing the light through a spectroscope (an instrument that splits light into its colours) or diffraction grating. | It is a line spectrum: separate bright coloured lines on a dark background, not the continuous band of colours produced by white light. | Each line corresponds to one transition from a higher energy level to a lower one. | A continuous spectrum would be seen if the electron could have any energy, so the line spectrum is evidence that energy levels are fixed."
+},
+{
+"block": 5,
+"h": "The Balmer series and visible lines (Higher Level only)",
+"b": "The lines of hydrogen fall into groups called series, named by the level the electrons fall to. The visible lines are the Balmer series, and each colour comes from a different starting level.",
+"points": "The visible lines form the Balmer series, made by electrons falling to n = 2. | Red line, 656 nm: the electron falls from n = 3 to n = 2. | Blue-green line, 486 nm: the electron falls from n = 4 to n = 2. | Blue-violet line, 434 nm: the electron falls from n = 5 to n = 2. | Violet line, 410 nm: the electron falls from n = 6 to n = 2."
+},
+{
+"block": 6,
+"h": "Other series and the spacing of lines (Higher Level only)",
+"b": "Falls to levels other than n = 2 give lines outside the visible region. The spacing of the lines also reflects how the levels are spaced.",
+"points": "Transitions down to n = 1 form the Lyman series, which lies in the ultraviolet (light of higher energy than visible light). | Transitions down to n = 3 form the Paschen series, which lies in the infrared (light of lower energy than visible light). | The lines get closer together at higher energy, because the energy levels themselves get closer together further from the nucleus. | Diagram: an energy-level diagram with levels n = 1 to 6, spaced more closely going up; downward arrows to n = 2 labelled with the four visible lines, plus arrows to n = 1 (ultraviolet) and n = 3 (infrared). | Diagram: beside it, sketch the line spectrum with the four visible lines labelled."
+},
+{
+"block": 7,
+"h": "Why elements give colours",
+"b": "Hydrogen's lines come from electrons changing level. The same thing happens in every element, which is why heating a compound in a flame makes a colour you can use to identify it.",
+"points": "Heating an atom in a flame gives energy to its electrons, which move up to higher energy levels. | The electrons fall back to lower levels and give out the energy as light. | Each element has its own set of energy levels, so it gives out its own colours of light, which identifies the element."
+},
+{
+"block": 8,
+"h": "Flame test: aim, variables and equipment (investigation)",
+"b": "A flame test identifies a metal from the colour its salt gives to a flame. A fair test needs the right equipment, and everything except the metal kept the same.",
+"points": "Aim: to identify the metal in a salt from the colour it gives to a flame. | Equipment: Bunsen burner; platinum or nichrome wire loop (or wooden splints soaked overnight in deionised water); watch glasses; concentrated hydrochloric acid; samples of the chlorides of the six metals (lithium, sodium, potassium, copper, barium and strontium); deionised water. | Independent variable (the one you change): the metal in the salt being tested. | Dependent variable (the one you observe): the colour of the flame. | Controlled variables: the same flame, the same amount of salt on the wire, and the same cleaning procedure before every test. | Control: a clean wire with no salt on it, held in the flame, gives no colour, so any colour seen with a salt comes from the salt."
+},
+{
+"block": 9,
+"h": "Flame test: method (investigation)",
+"b": "The method is four steps, repeated for each salt. The cleaning step matters most, because leftover salt from a previous test would colour the flame and give a wrong result.",
+"points": "1. Clean the wire by dipping it in concentrated hydrochloric acid and holding it in the hottest part of a non-luminous (blue) Bunsen flame, with the air hole open, until it gives no colour. | 2. Dip the wire in the acid again, then into the salt so that a little sticks to it; chlorides are used because they are volatile (they vaporise easily in the flame). | 3. Hold the wire at the edge of the non-luminous flame and note the colour. | 4. Clean the wire again before testing the next salt; if splints are used, use a different splint for each salt. | Repeats: repeat each test to confirm the colour observed. | Viewing potassium through cobalt-blue glass filters out the yellow light from any sodium impurity, so the lilac colour can be seen."
+},
+{
+"block": 10,
+"h": "Flame test: safety, conclusion and diagrams (investigation)",
+"b": "The chemicals and the hot wire are hazards, and the result only means something when it is compared with known colours. Each piece of apparatus also needs a labelled diagram.",
+"points": "Safety: wear goggles, so that no splash or spark reaches the eyes. | Safety: concentrated hydrochloric acid is corrosive, so wear gloves and use a small volume. | Safety: barium salts are toxic, so wash hands after handling them and do not ingest them. | Safety: keep the hot wire away from the skin, because it can burn. | Conclusion: a flame colour that matches a reference colour in the list of flame colours below identifies the metal in the salt. | Diagram: a Bunsen burner with a non-luminous (blue) flame, and a wire loop holding the salt at the edge of the flame; label the air hole, the non-luminous flame and the wire loop. | Diagram: a wooden splint loaded with salt, held at the edge of the flame; label the splint and the salt. | Diagram: cobalt-blue glass held between the eye and the flame; label the cobalt-blue glass."
+},
+{
+"block": 11,
+"h": "Flame colours",
+"b": "Each of the six metals gives its own flame colour. Learn the colour for each, and note the one pair that look alike.",
+"points": "Lithium: crimson red, which is why it is easily confused with strontium. | Sodium: bright yellow-orange; the colour is persistent (it lasts and is strong). | Potassium: lilac (pale purple). | Copper: blue-green. | Barium: pale (apple) green. | Strontium: red (scarlet). | Lithium and strontium are both red and are hard to tell apart by eye, so their line spectra are used to distinguish them."
+},
+{
+"block": 12,
+"h": "Line emission spectra",
+"b": "A flame colour is a mix of light of several wavelengths. Splitting the light with a spectroscope separates it into lines, which gives a more precise way to identify an element.",
+"points": "A spectroscope splits the light from a flame or electric discharge into its separate colours. | Each element gives a line emission spectrum: a pattern of bright lines at specific wavelengths on a dark background, unique to that element like a fingerprint. | To identify an element, compare the lines from an unknown sample, obtained as primary data (your own measurements) from a spectroscope or as secondary data (from another source) such as a published spectrum, with reference spectra of known elements. | A match of all the lines identifies the element."
+},
+{
+"block": 13,
+"h": "Spectra of sodium, strontium and copper, and uses",
+"b": "The syllabus names three elements whose line spectra you must be able to use. Their lines explain the flame colours seen, and the same idea is applied in stars and fireworks.",
+"points": "Sodium: two very close bright yellow lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its yellow flame. | Strontium: several lines, strongest in the red, so its flame looks red. | Copper: lines mainly in the green, giving its blue-green flame. | Line spectra are used to identify elements in samples and in stars. | Fireworks use metal salts for their colours: strontium for red, barium for green, sodium for yellow and copper for blue-green."
+},
+{
+"block": 14,
+"h": "Electrons in main energy levels",
+"b": "For the first 20 elements, you can write an atom's electrons as a list of numbers, one for each main energy level. The electrons fill from the inside out.",
+"points": "Electrons fill the lowest energy levels available first, because that is the most stable arrangement. | For elements 1 to 20, the first main energy level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth level starts to fill at potassium. | The outer-shell (valence) electrons, those in the outermost occupied level, determine the chemical properties of an element. | Elements in the same group have the same number of outer electrons, which is why they have similar properties."
+},
+{
+"block": 15,
+"h": "Electron arrangements of the first 20 elements: examples",
+"b": "Write the number of electrons in each main energy level, from the inside out, separated by commas. These ten examples show the pattern.",
+"points": "Hydrogen (H) 1. | Helium (He) 2. | Carbon (C) 2,4. | Oxygen (O) 2,6. | Sodium (Na) 2,8,1. | Magnesium (Mg) 2,8,2. | Chlorine (Cl) 2,8,7. | Argon (Ar) 2,8,8."
+},
+{
+"block": 16,
+"h": "Examples continued: potassium and calcium, and the sodium diagram",
+"b": "Potassium and calcium show the fourth level beginning to fill, and a shell diagram is a way to draw an arrangement.",
+"points": "Potassium (K) 2,8,8,1. | Calcium (Ca) 2,8,8,2. | Diagram: a Bohr-style shell diagram for sodium; label the nucleus as 11 protons and 12 neutrons, and label the shells holding 2, 8 and 1 electrons."
+},
+{
+"block": 17,
+"h": "Stable configurations and ions",
+"b": "Atoms with a full outer energy level are stable. Many atoms reach one by losing or gaining electrons, which turns them into ions (charged particles).",
+"points": "A stable electronic configuration has a full outer energy level, as in the noble gases (the very unreactive elements in group 18): helium 2, neon 2,8 and argon 2,8,8. | Atoms usually reach a full outer level of eight electrons (an octet), or two for the first level. | Metals in groups 1, 2 and 13 lose electrons to form positive ions with a noble-gas configuration: Na⁺ 2,8; Mg²⁺ 2,8; Al³⁺ 2,8. | Potassium and calcium ions also have noble-gas configurations: K⁺ 2,8,8; Ca²⁺ 2,8,8. | Non-metals in groups 15, 16 and 17 gain electrons to form negative ions with a noble-gas configuration: N³⁻ 2,8; O²⁻ 2,8; F⁻ 2,8. | Sulfide and chloride ions have noble-gas configurations: S²⁻ 2,8,8; Cl⁻ 2,8,8. | Ions with the same electron arrangement as each other are isoelectronic; for example Na⁺, Mg²⁺, F⁻, O²⁻ and Ne all have the arrangement 2,8."
+},
+{
+"block": 18,
+"h": "Sublevels and orbitals (Higher Level only)",
+"b": "A main energy level is split into sublevels, and each sublevel is made of orbitals. The type of sublevel decides how many orbitals it has and so how many electrons it holds.",
+"points": "A sublevel is a subdivision of a main energy level, made of orbitals of equal energy; the sublevels are s, p, d and f. | An s sublevel has 1 orbital, holding 2 electrons, because each orbital holds 2. | A p sublevel has 3 orbitals, holding 6 electrons, because each orbital holds 2. | A d sublevel has 5 orbitals, holding 10 electrons, because 5 × 2 = 10."
+},
+{
+"block": 19,
+"h": "Which sublevels each level has, and the filling order (Higher Level only)",
+"b": "The higher the main energy level, the more types of sublevel it contains. The sublevels fill in order of increasing energy, and this order has a surprise at 4s and 3d.",
+"points": "Level 1 contains 1s only, so it holds just 2 electrons. | Level 2 contains 2s and 2p, so it holds 2 + 6 = 8 electrons. | Level 3 contains 3s, 3p and 3d. | Level 4 contains 4s, 4p, 4d and 4f. | The order of filling, from lowest to highest energy, is 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. | The 4s sublevel is lower in energy than 3d, so it fills first."
+},
+{
+"block": 20,
+"h": "Filling rules (Higher Level only)",
+"b": "Three rules decide how electrons are placed in orbitals. Together they let you draw an orbital (box) diagram and count unpaired electrons.",
+"points": "Aufbau principle: the filling rule above, applied to orbitals; electrons occupy the lowest-energy orbital available first. | Pauli exclusion principle: an orbital holds at most two electrons, and they must have opposite spins (a property of the electron, like turning in opposite directions), shown as ↑↓. | Hund's rule: when filling orbitals of equal energy, such as the three 2p orbitals, electrons occupy them singly with parallel spins before any pairing occurs. | Orbital (box) diagrams show one box per orbital, with arrows for electrons. | Nitrogen: 1s ↑↓; 2s ↑↓; 2p ↑ ↑ ↑, giving three unpaired electrons (electrons alone in an orbital). | Oxygen: 1s ↑↓; 2s ↑↓; 2p ↑↓ ↑ ↑, giving two unpaired electrons, because its fourth 2p electron has to pair up with one already in an orbital."
+},
+{
+"block": 21,
+"h": "Writing configurations up to calcium (Higher Level only)",
+"b": "The s, p, d notation writes each sublevel followed by its number of electrons as a superscript. Up to calcium the sublevels simply fill in the order given above.",
+"points": "Notation writes each sublevel followed by its number of electrons as a superscript: sodium 1s² 2s² 2p⁶ 3s¹. | Chlorine: 1s² 2s² 2p⁶ 3s² 3p⁵. | Calcium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 4s filling before 3d because 4s is lower in energy. | Beyond calcium the 3d sublevel fills."
+},
+{
+"block": 22,
+"h": "Writing configurations from scandium to krypton (Higher Level only)",
+"b": "Once 3d starts to fill, the configurations get longer. The 4s sublevel fills before 3d, but the configuration is written with the levels in order.",
+"points": "Iron: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s², written in level order rather than filling order. | Bromine: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵. | Krypton, element 36, ends 3d¹⁰ 4s² 4p⁶. | Noble-gas shorthand replaces the configuration of the previous noble gas with its symbol in square brackets: potassium [Ar] 4s¹; iron [Ar] 3d⁶ 4s²."
+},
+{
+"block": 23,
+"h": "Exceptions: chromium and copper (Higher Level only)",
+"b": "Two elements do not follow the filling order exactly. One electron moves from 4s into 3d, because a half-full or full d sublevel is more stable.",
+"points": "Chromium is an exception: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹. | Copper is an exception: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹. | The chromium and copper exceptions occur because a half-full or full d sublevel is especially stable."
+},
+{
+"block": 24,
+"h": "Configurations of ions (Higher Level only)",
+"b": "To write an ion, take the atom's configuration and remove or add electrons at the outermost sublevel. The result is usually a stable configuration, with full sublevels.",
+"points": "Ions, excluding transition metal ions, are written by removing or adding electrons from the outermost sublevel: Na⁺ 1s² 2s² 2p⁶. | Chloride ion: Cl⁻ 1s² 2s² 2p⁶ 3s² 3p⁶. | Bromide ion: Br⁻ 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶. | Calcium ion: Ca²⁺ 1s² 2s² 2p⁶ 3s² 3p⁶. | Stable configurations at this level are full sublevels (s², p⁶) and the noble-gas configuration ns² np⁶."
+},
+{
+"block": 25,
+"h": "Shapes of s and p orbitals (Higher Level only)",
+"b": "An orbital's shape shows where the electron is most likely to be found. You need only the s and p shapes.",
+"points": "An s orbital is spherical and centred on the nucleus. | The 2s orbital is larger than the 1s orbital, because it belongs to a higher energy level, further from the nucleus. | A p orbital is dumbbell-shaped, with two lobes on either side of the nucleus. | The three p orbitals in a sublevel, px, py and pz, lie at right angles to each other along the x, y and z axes, and have equal energy. | Diagram: a sphere labelled s, and three dumbbells along the x, y and z axes labelled px, py and pz."
+}
+]
+},
+{
+"id": "chem6-s1",
+"title": "1. Bond type and intermolecular forces",
+"newDiagrams": [
+{
+"what": "Two NF3 molecules side by side, showing δ+ N and δ− F ends",
+"auditNote": "2025 HL Q10(a)(iv) draw; cues show water only"
+}
+],
+"examDrawParts": [
+"LC Chemistry Higher 2009 — Section B — Q11 (b)(iii): Hydrogen bonds are intermolecular (between molecules) attractions between a slightly positive (δ⁺) hydrogen atom on one molecule and a slightly negative (δ⁻), highly electronegative atom (N, O or F) on a neighbouring molecule.\nDiagram: draw two NH₃ molecules side by side. Label N as δ⁻ and each H bonded to N as δ⁺. Draw a dotted line from a δ⁺ H on one molecule to the δ⁻ N on the other and label it hydrogen bond.",
+"LC Chemistry Higher 2020 — Section B — Q11 (a)(ii): Diagram, in words: draw two or more water molecules, each as an O atom with two H atoms attached. Label the O atom δ⁻ and each H atom δ⁺, because O is much more electronegative than H, so each O–H bond is polar. Draw a hydrogen bond as a dotted line from the δ⁺ hydrogen of one water molecule to the δ⁻ oxygen of a neighbouring molecule, and label it 'hydrogen bond'.\nExplanation: the δ⁺ hydrogen of one molecule is attracted to the lone pair on the δ⁻ oxygen of another molecule. This is a strong in",
+"LC Chemistry Ordinary 2024 — Section B — Q5 (b)(vii): pyramidal",
+"LC Chemistry Higher 2025 — Section B — Q10 (a)(iv): Draw two NF3 molecules side by side, each with a δ+ nitrogen end and δ– fluorine end (N is less electronegative than F, and the molecule is pyramidal so the bond dipoles do not cancel).\nShow a dotted line (attraction) from the δ+ nitrogen end of one molecule to the δ– fluorine end of the neighbouring molecule.\n\n   δ+ N(F₃)δ–  ······  δ+ N(F₃)δ–\n\nThe permanent dipole of one molecule attracts the opposite charge on the other: dipole-dipole forces."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Electronegativity",
+"b": "When two atoms share a pair of electrons in a covalent bond (a bond formed by sharing electrons), the pair is not always shared equally. Electronegativity tells you which atom pulls harder on it. There is more on the continuum from ionic to non-polar covalent bonding in “Types of chemical bonding”.",
+"points": "Electronegativity is the relative attraction that an atom in a molecule has for the shared pair of electrons in a covalent bond. The higher the value, the harder the atom pulls on the pair. | It is measured on the Pauling scale, on which fluorine, the most electronegative element, has the highest value of 3.98 (about 4). Pauling values are relative, so they have no units. | Pauling values, highest to lowest: F 3.98; O 3.44; Cl 3.16; N 3.04; Br 2.96; I 2.66; S 2.58; C 2.55; H 2.20; P 2.19; Si 1.90; Al 1.61; Mg 1.31; Ca 1.00; Li 0.98; Na 0.93; K 0.82. | Non-metals have high electronegativities and metals have low ones, so a non-metal bonded to a metal pulls the electrons strongly towards itself."
+},
+{
+"block": 1,
+"h": "Trends across periods and down groups",
+"b": "Electronegativity follows a pattern in the periodic table. Both halves of the pattern are explained by how close the bonding electrons are to the nucleus (the positive centre of the atom) and how much positive charge pulls on them.",
+"points": "Across a period (a row of the periodic table, left to right) electronegativity increases, for example from Na 0.93 to Cl 3.16. | Across a period the nuclear charge (the positive charge of the nucleus) increases while electrons are added to the same main energy level (shell), so the atomic radius (the size of the atom) decreases. | Because the atomic radius decreases across a period, the bonding electrons are closer to a more highly charged nucleus, so the nucleus attracts them more strongly. | Down a group (a column of the periodic table) electronegativity decreases, for example from F 3.98 to I 2.66. | Down a group each element has an extra energy level, so the atomic radius increases and the bonding electrons are further from the nucleus. | Inner electrons screen (shield) the outer electrons from the nucleus. The bonding electrons are therefore further away and less strongly attracted,"
+},
+{
+"block": 2,
+"h": "Predicting bond type: method and worked examples",
+"b": "The difference in electronegativity between two bonded atoms predicts the bond type: the larger the difference, the more ionic the bond. The cut-offs below are guides, not sharp boundaries, because bonding is a continuum (a smooth range from ionic to non-polar covalent).",
+"points": "Step 1: Look up the Pauling electronegativity of each atom. | Step 2: Subtract the smaller value from the larger to find the difference. | Step 3: Compare the difference with the cut-offs below. | A difference greater than 1.7 gives a mainly ionic bond (electrons largely transferred from one atom to the other), for example NaCl: 3.16 − 0.93 = 2.23. | A difference between about 0.4 and 1.7 gives a polar covalent bond (a bond in which the shared pair is pulled unequally), for example H–Cl: 3.16 − 2.20 = 0.96; O–H: 3.44 − 2.20 = 1.24. | A difference less than about 0.4 gives a non-polar (pure) covalent bond, in which the pair is shared almost equally, for example C–H: 2.55 − 2.20 = 0.35. | A bond between identical atoms has a difference of zero, so the pair is shared equally and the bond is non-polar, for example Cl–Cl: 3.16 − 3.16 = 0. | In a polar bond the more electronegative atom carrie"
+},
+{
+"block": 3,
+"h": "Ionic compounds",
+"b": "Ionic compounds are made of oppositely charged ions packed in a lattice (a regular, repeating three-dimensional arrangement). Their properties follow from the strong attraction between those ions and from whether the ions can move.",
+"points": "Ionic compounds are solids at room temperature, for example sodium chloride and magnesium oxide. | Sodium chloride melts at 801 °C and boils at 1413 °C. | The melting and boiling points are high because a lot of energy is needed to overcome the strong electrostatic attractions (attractions between opposite charges) between oppositely charged ions throughout the lattice. | Solid ionic compounds do not conduct electricity, because the ions are held in fixed positions and cannot carry charge. | Molten ionic compounds, and ionic compounds dissolved in water, conduct electricity, because the ions are free to move and carry charge. | Many ionic compounds are soluble in water, because polar water molecules (molecules with a slightly positive end and a slightly negative end) attract and surround the ions. | Ionic compounds are insoluble in non-polar solvents such as cyclohexane, because non-pola"
+},
+{
+"block": 4,
+"h": "Covalent (molecular) compounds: state and melting points",
+"b": "Covalent compounds are made of separate molecules. Because of this, melting or boiling them only has to separate one molecule from the next, which takes far less energy than melting an ionic lattice.",
+"points": "Many covalent compounds are gases or liquids at room temperature, for example methane, carbon dioxide and water. | Some covalent compounds are solids with low melting points, for example iodine and sugar. | Iodine sublimes (turns straight from solid to gas) on gentle heating and melts at 114 °C. | Covalent compounds have low melting and boiling points, because only the weak forces between molecules have to be overcome. | The covalent bonds inside the molecules do not break when a covalent substance melts or boils: methane boils at −162 °C."
+},
+{
+"block": 5,
+"h": "Covalent (molecular) compounds: conductivity and solubility",
+"b": "Whether a covalent compound conducts or dissolves depends on whether it has charged particles and on whether its molecules are polar (have a slightly positive end and a slightly negative end).",
+"points": "Covalent compounds do not conduct electricity, because there are no ions or free electrons to carry charge. | Some covalent compounds, such as hydrogen chloride, form ions when they dissolve in water and then conduct. | Non-polar molecules such as methane and iodine are insoluble or only slightly soluble in water, but dissolve in non-polar solvents. | Polar molecules such as ethanol, sugar and ammonia dissolve in water, because they can form hydrogen bonds with it. There is more on this in “Intermolecular forces and physical properties”. | “Like dissolves like” sums up covalent solubility: polar molecules dissolve in water and non-polar molecules dissolve in non-polar solvents."
+},
+{
+"block": 6,
+"h": "Comparing ionic and covalent compounds",
+"b": "Putting the two types side by side shows four paired differences, and each has its own reason: melting and boiling points depend on whether strong ionic attractions or only weak forces between molecules must be overcome, and conductivity depends on whether ions are free to move.",
+"points": "Melting and boiling points: ionic compounds are high; covalent compounds are low. | Electrical conductivity: ionic compounds conduct when molten or dissolved; covalent compounds generally do not conduct. | Solubility: ionic compounds are usually soluble in water; covalent compounds are usually soluble in non-polar solvents. | State at room temperature: ionic compounds are solids; covalent compounds are often gases or liquids. | Exception: giant covalent substances such as diamond and graphite have very high melting points, because strong covalent bonds must be broken. There is more on this in “Allotropes of Carbon. Hydrocarbons”."
+},
+{
+"block": 7,
+"h": "Testing whether a substance contains ions",
+"b": "A simple conductivity test shows whether a substance contains ions that are free to move. Ionic compounds pass the test when molten or dissolved.",
+"points": "Step 1: Melt the substance, or dissolve it in water. | Step 2: Dip two carbon electrodes (the rods that carry current into the liquid) into it, connected to a battery and a bulb (or an ammeter, which measures current). | Step 3: A lit bulb, or a current on the ammeter, shows that ions are present and free to carry charge. | Diagram: a conductivity circuit with a battery, a bulb and two carbon electrodes dipping into a beaker of solution; label the battery, bulb, electrodes and beaker."
+},
+{
+"block": 8,
+"h": "Intramolecular bonding and intermolecular forces",
+"b": "Two different kinds of attraction operate in a molecular substance: bonds inside each molecule and forces between molecules. Keeping them apart explains why melting and boiling are easy compared with breaking a molecule.",
+"points": "Intramolecular bonding is the strong covalent bonding within a molecule, holding its atoms together. | Intermolecular forces are the weaker forces of attraction between separate molecules. | Intermolecular forces are much weaker than covalent bonds: boiling water overcomes the forces between H₂O molecules but does not break the O–H bonds. | Van der Waals forces are the collective name for the intermolecular forces: London dispersion forces and permanent dipole–dipole forces (including hydrogen bonding). | Diagram: two water molecules, with the O–H covalent bonds labelled “intramolecular” and the attraction between an H of one molecule and the O of the other labelled “intermolecular (hydrogen bond)”."
+},
+{
+"block": 9,
+"h": "London dispersion forces",
+"b": "Even a molecule with no permanent charged ends still attracts its neighbours weakly. London dispersion forces are the intermolecular force that every molecule has.",
+"points": "London dispersion forces act between all molecules, and are the only intermolecular forces between non-polar molecules, for example H₂, Cl₂, CH₄ and noble gas atoms. | They arise because electrons are always moving: at any instant the electron cloud may be unevenly spread, giving a temporary (instantaneous) dipole (one side slightly negative, the other slightly positive). | The temporary dipole induces a dipole in a neighbouring molecule (pushes its electrons to one side), and the two attract. | London dispersion forces are the weakest intermolecular forces for small molecules, but they get stronger as molecules get larger and have more electrons, because a bigger electron cloud is easier to distort."
+},
+{
+"block": 10,
+"h": "Permanent dipole–dipole forces",
+"b": "Polar molecules have charged ends all the time, not just for an instant. This gives them an extra attraction on top of London dispersion forces.",
+"points": "A polar molecule has a permanent dipole: a δ+ end and a δ− end, which arises from polar bonds. There is more on this in “Electronegativity and bond type”. | Dipole–dipole forces are attractions between the δ+ end of one polar molecule and the δ− end of a neighbouring one, for example between HCl molecules (Hδ+–Clδ−). | Dipole–dipole forces are stronger than London dispersion forces between molecules of similar size, because the charged ends are permanent."
+},
+{
+"block": 11,
+"h": "Hydrogen bonding",
+"b": "Hydrogen bonding is the strongest of the intermolecular forces. It needs a hydrogen atom attached to one of three very electronegative atoms, F, O or N.",
+"points": "A hydrogen bond is a particularly strong dipole–dipole attraction between a hydrogen atom bonded to a small, very electronegative atom (F, O or N) in one molecule and a lone pair on an F, O or N atom of a neighbouring molecule. | A lone pair is a pair of outer electrons on an atom that is not used in bonding, so it can attract the δ+ hydrogen of a neighbouring molecule. | It is strong because the H–F, O–H and N–H bonds are very polar, leaving the small hydrogen atom strongly δ+. | A hydrogen bond is between molecules, not a covalent bond to hydrogen. | Hydrogen bonding needs H bonded directly to N, O or F: there is no hydrogen bonding between CH₄ molecules or in HCl. | Examples: water (H₂O), ammonia (NH₃), hydrogen fluoride (HF), alcohols such as ethanol, and carboxylic acids. | Hydrogen bonds are the strongest intermolecular forces. | Diagram: water molecules with δ+ and δ− labelled, an"
+},
+{
+"block": 12,
+"h": "Ion–dipole forces (Higher Level only)",
+"b": "When an ionic compound dissolves in water, the ions are pulled out of the lattice by the polar water molecules. The attraction between a full charge and a partial charge is called an ion–dipole force.",
+"points": "An ion–dipole force is the attraction between an ion and the oppositely charged end of a polar molecule. | When sodium chloride dissolves in water, the δ− oxygen ends of water molecules are attracted to Na⁺ ions and the δ+ hydrogen ends to Cl⁻ ions. | The ions become surrounded by water molecules (hydrated). | Ion–dipole forces are stronger than dipole–dipole forces; they explain why ionic compounds dissolve in polar solvents such as water. | Diagram: a Na⁺ ion surrounded by water molecules with their O atoms pointing towards it, and a Cl⁻ ion surrounded by water molecules with their H atoms pointing towards it."
+},
+{
+"block": 13,
+"h": "Order of strength",
+"b": "Putting the forces in order lets you predict which substance holds its molecules together most strongly, for molecules of similar size.",
+"points": "For molecules of similar size, London dispersion forces are weaker than dipole–dipole forces, which are weaker than hydrogen bonds. | All intermolecular forces are much weaker than covalent and ionic bonds, which is why melting or boiling a molecular substance leaves its molecules intact."
+}
+]
+}
+]
+}

@@ -1,0 +1,689 @@
+{
+"subject": "biology",
+"styleExamples": {
+"biology": [
+"Diagram: the cycle drawn as a loop with arrows. Labels: observation, question, hypothesis, prediction, experiment, data analysis, conclusion, repeat and check. Arrow from “hypothesis rejected” back to “new hypothesis”; “publish and peer review” leading out to “theory or law”.",
+"Diagram: one nucleotide drawn as a circle (phosphate) joined to a pentagon (sugar) joined to a rectangle (base), labelled phosphate, deoxyribose or ribose, and nitrogenous base."
+]
+},
+"subsections": [
+{
+"id": "bio31-s6",
+"title": "Population curves",
+"newDiagrams": [
+{
+"what": "Predator and prey population curves against time, solid and dashed",
+"auditNote": "2025 HL Q15(b)(iv)1 draw; no predator-prey cue"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2019 — Section C — Q10 (b)(vi): Draw a graph with time on the x-axis and population size (number of individuals) on the y-axis. Draw two wavy curves, prey and predator, that rise and fall in repeating cycles. The predator curve is lower than the prey curve and peaks after (lags behind) the prey curve. Label one curve 'prey' and the other 'predator'. Labels needed: time (x-axis), population (y-axis), predator, prey.",
+"LC Biology Higher 2021 — Section C — Q11 (b)(iii): Draw a graph with time on the horizontal (x) axis and population size (number of individuals) on the vertical (y) axis. Draw two repeating wave-shaped curves, one for insect (prey) and one for bat (predator), each labelled. The bat (predator) curve is lower than the insect curve, with lower peaks. The bat peaks come after the insect peaks (a time lag): when insects are plentiful, bat numbers rise; the bats eat more insects so insect numbers fall; with less food bat numbers fall; insects then rec",
+"LC Biology Higher 2024 — Section C — Q12 (b)(i): Copy the axes (numbers of organisms vertical, time horizontal), the solid prey curve and the arrow at X. Add a dashed predator curve that rises and falls in a wave of the same period as the prey. Its peaks are lower than the prey peaks (smaller numbers overall). It is out of sync with the prey: each predator peak comes a little after the matching prey peak, and each predator trough comes after a prey trough. Label the solid line 'Prey' and the dashed line 'Predator'.",
+"LC Biology Higher 2025 — Section C — Q15 (b)(iv)1: Copy the solid eagle curve, then draw the prey as a dashed wave that:\n- has higher peaks than the eagle curve (it lies above it, as there are more prey than predators);\n- is out of step with the eagle curve: each prey peak comes before the eagle peak, and the eagle curve lags behind it."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Population curves and their terms (Higher Level only)",
+"b": "Ecologists track how many individuals of a species live in an area over time, and a graph is the simplest way to show the pattern. Two terms, biotic potential and environmental resistance, explain why population curves take the shapes they do.",
+"points": "A population curve is a graph of population size (number of individuals, on the y-axis) against time (on the x-axis). It is a model of how a population changes, used to explain and predict the effects of limiting factors (things that restrict growth). More in Models. | Biotic potential is the maximum rate at which a population could grow with unlimited resources and no limiting factors. It is the growth a species would achieve if nothing held it back. | Environmental resistance is the combined effect of all the limiting factors, such as food shortage, predation, disease, competition, lack of space and harsh conditions. Together they stop a population reaching its biotic potential."
+},
+{
+"block": 1,
+"h": "J-shaped curve (Higher Level only)",
+"b": "When a species meets conditions with nothing holding it back, its numbers do not rise steadily. They take off, and the graph takes a J shape. The catch is that this cannot last.",
+"points": "A J-shaped curve shows exponential growth. When resources are unlimited and there is little environmental resistance, the population grows at an ever-increasing rate, because each new generation adds more breeders, e.g. 2, 4, 8, 16, 32. | The curve starts slowly, with few breeders, and then rises ever more steeply. It never levels off: a curve that does level off is an S-curve. | Conditions for J-shaped growth are a new habitat with plenty of food and space, few competitors, and no predators or diseases. This often happens when a species arrives in a new area, or after a sudden large supply of nutrients. | J-shaped growth cannot continue. Resources eventually run out, or the population damages its environment, so the population usually crashes suddenly in a boom and bust. It often falls below the carrying capacity (the population the habitat can support) because the habitat has been dama"
+},
+{
+"block": 2,
+"h": "S-shaped (sigmoid) curve: the four phases (Higher Level only)",
+"b": "Real environments have limited resources, so growth cannot stay exponential. The result is an S-shaped (sigmoid) curve, which passes through four phases as environmental resistance builds up.",
+"points": "An S-shaped (sigmoid) curve shows the growth of a population in an environment with limited resources. It has four phases. | Lag phase: slow growth at first, because there are few individuals to breed, they may still be settling in or reaching breeding age, and they are spread out. | Exponential (log) phase: rapid growth, because resources are plentiful and there are now many breeders, so births greatly exceed deaths. | Deceleration (transitional) phase: growth slows as resources begin to run short and density-dependent factors (factors that act more strongly as the population gets more crowded) increase. These are competition for food and space, predation, disease and the build-up of waste. The death rate rises and the birth rate falls. | Stationary (plateau) phase: the population levels off at the carrying capacity (K), where births plus immigration equal deaths plus emigration. Births"
+},
+{
+"block": 3,
+"h": "S-curve examples and diagram (Higher Level only)",
+"b": "An S-curve is the pattern for a population in an environment with limited resources, because the limited supply eventually holds it back. Three examples show this, from a lab flask to a woodland to a rock shore.",
+"points": "Yeast cells growing in a flask of sugar solution follow an S-curve, because the sugar is a fixed supply that eventually limits them. | A population colonising a new habitat follows an S-curve, e.g. grey squirrels spreading into a woodland. They rise rapidly and then level off when food (seeds and nuts) limits them. | Barnacles settling on a newly cleared rock fill the space and then stop increasing, because space is the limiting factor. There is more on microbial growth curves in culture, with their decline and survival phases, and their use in industry, in Microorganisms in industry. | Diagram: an S-shaped curve with the four phases labelled (lag, exponential, deceleration, stationary), a horizontal dashed line labelled “carrying capacity (K)”, small oscillations about K, and the gap between the J-curve and the S-curve labelled “environmental resistance”."
+},
+{
+"block": 4,
+"h": "J- and S-shaped curves compared (Higher Level only)",
+"b": "The two curves differ in how much environmental resistance acts on the population, and that depends on how limited the resources are. Each row of the table compares one consequence.",
+"points": "Resources: unlimited for the J-curve; limited for the S-curve. | Environmental resistance: little until the crash for the J-curve; increasing as the population grows for the S-curve. | Growth: ever faster until a crash for the J-curve; fast at first, then slowing to zero for the S-curve. | End point: a crash, often below K, for the J-curve; a stable population around K for the S-curve. | Typical of: invasive species, pests and blooms for the J-curve; established populations in balance with their environment for the S-curve."
+},
+{
+"block": 5,
+"h": "Changing carrying capacity in Irish ecosystems (Higher Level only)",
+"b": "Carrying capacity (K) is not a fixed number. When a limiting factor changes, K moves, and the population follows it to a new plateau on its S-curve.",
+"points": "When a limiting factor improves, K rises and the curve rises to a new, higher plateau. Rewetting a drained bog restores breeding habitat for bog species. | A large crop of beech nuts or acorns, a mast year, raises the number of squirrels and wood mice that a woodland can support the following year, because food is the limiting factor. | When a limiting factor worsens, K falls and the population declines to a lower plateau, or to extinction if K falls to zero. Drainage of wet grassland and bogs has lowered K for breeding curlew so far that the population has collapsed. There is more in Biodiversity loss and conservation. | The arrival of grey squirrels and squirrelpox has lowered K for red squirrels in eastern Ireland. | A new predator, or the recovery of a predator, lowers K for its prey. The recovery of the pine marten has reduced grey squirrel populations in the midlands, which in turn"
+},
+{
+"block": 6,
+"h": "Predator–prey cycles (Higher Level only)",
+"b": "Predators and their prey limit each other, so their numbers move together in repeating cycles rather than settling at one level.",
+"points": "Predator and prey populations rise and fall in linked cycles, with the predator peak following the prey peak. More prey gives more food for predators, so predators increase; then the prey decrease, the predators starve and decrease, and the prey recover. | Classic example: the snowshoe hare and the lynx in Canada, from fur-trade records (Hudson's Bay Company) kept over many decades. An Irish link is fox and rabbit numbers. | Diagram: (a) a curve that plateaus at K1 and, after a habitat change, falls to a lower plateau K2, labelled “habitat loss lowers carrying capacity”; (b) linked predator and prey curves, with the predator curve lower and lagging behind the prey curve."
+},
+{
+"block": 7,
+"h": "Human population (Higher Level only)",
+"b": "Humans are subject to the same rules as other species. Our numbers show how raising carrying capacity can drive J-shaped growth, and how a failing resource can cause a crash.",
+"points": "The world's human population has shown J-shaped growth over the last few centuries, because farming, medicine, sanitation and technology have repeatedly raised the carrying capacity of the Earth for humans, though growth is now slowing in many countries. | Whether it will level off along an S-curve depends on birth rates and on resources such as food, water and energy. | Ireland illustrates a crash when a key resource fails. The population of Ireland reached about 8.2 million in the 1841 census, with many people depending on the potato. Potato blight from 1845 caused the Great Famine, and death and emigration reduced the population sharply. There is more in Variation."
+}
+]
+},
+{
+"id": "bio31-s7",
+"title": "Energy and nutrient transfer",
+"newDiagrams": [
+{
+"what": "Pyramid of numbers: four horizontal bars, centred, one per trophic level",
+"auditNote": "2021 HL Q11(a)(i) draw; no pyramid cue here"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2017 — Section B — Q7 (b)(i): Draw a food web of grassland organisms, with arrows pointing from the food to the feeder (direction of energy flow), and interlinked food chains sharing organisms. It must show at least three chains and at least four trophic levels in one chain, for example:\n- grass → rabbit → fox\n- grass → wood mouse → kestrel (also wood mouse → fox)\n- clover → slug → ground beetle → pygmy shrew → kestrel\nThe chains are linked through grass, wood mouse, fox and kestrel. The last chain has five trophic levels (c",
+"LC Biology Higher 2020 — Section C — Q10 (c)(ii)2: Grass → grasshopper → frog → heron\n(four members, with the arrows pointing from the organism eaten to the organism that eats it, left to right).",
+"LC Biology Higher 2020 — Section C — Q10 (c)(ii)5: 1. The producer (grass) is the bottom bar of the pyramid.\n2. The secondary consumer (frog) is the third bar from the bottom.",
+"LC Biology Ordinary 2020 — Section C — Q10 (b)(v): Grass → rabbit → fox → white-tailed eagle. The arrows point in the direction of energy flow, from the food to the organism that eats it. All four organisms must be in this order: producer (grass), primary consumer (rabbit), then the fox, then the eagle, which is the predator of the fox.",
+"LC Biology Higher 2021 — Section C — Q11 (a)(i): Draw four horizontal bars stacked one above the other, centred on a vertical line, with a bar for each trophic level and each labelled with the organism. Bottom bar: Cowslips (producer), the widest because there are most of them. Next bar up: Moth (primary consumer), narrower. Next: Bat (secondary consumer), the narrowest. Top bar: Mites (tertiary consumer, parasites on the bats), drawn wider than the bat bar because parasites are smaller and more numerous than their host, giving a top-heavy pyr",
+"LC Biology Ordinary 2021 — Section C — Q11 (b)(vii): Pine nuts → squirrel → pine marten (arrows point from the food to the feeder, i.e. the direction of energy flow)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Producers, consumers and decomposers",
+"b": "Every ecosystem sorts its organisms by how they get energy and nutrients. Producers bring energy in, consumers pass it along, and decomposers return the nutrients to the soil or water.",
+"points": "Producers are autotrophs: organisms that make their own food from simple inorganic substances, mostly by photosynthesis, using light energy. They include green plants, algae, phytoplankton (microscopic floating algae) and photosynthetic bacteria. | Producers are the entry point of energy and matter into every food chain, because no other group can turn light energy and inorganic substances into organic food. There is more on this in Photosynthesis as an anabolic process. | Consumers are heterotrophs, meaning they cannot make their own food and obtain energy and nutrients by eating other organisms. Primary consumers (herbivores) eat producers, e.g. rabbits, slugs, caterpillars and limpets. | Secondary consumers eat primary consumers, e.g. thrushes, frogs and crabs. Tertiary consumers eat secondary consumers, e.g. sparrowhawks, foxes and herons. | A top (apex) consumer is at the end of a c"
+},
+{
+"block": 1,
+"h": "Trophic levels and food chains",
+"b": "A food chain shows who eats whom, and each step is a trophic (feeding) level. Following the chain shows how energy and nutrients are passed on from one organism to the next.",
+"points": "A trophic (feeding) level is the position an organism occupies in a food chain, according to how it obtains its energy. Producers are trophic level 1, primary consumers level 2, secondary consumers level 3 and tertiary consumers level 4. | A food chain is a sequence of organisms in which each is eaten by the next, showing the transfer of energy and nutrients from one trophic level to the next. | Arrows point from the organism that is eaten towards the organism that eats it, which is the direction of energy flow (\"is eaten by\"). | Irish examples, one per ecosystem. Grassland: grass → rabbit → fox. Hedgerow or woodland: oak leaves → caterpillar → blue tit → sparrowhawk. Rocky shore: seaweed → periwinkle → crab → herring gull. | Two more Irish examples. Freshwater: phytoplankton → water flea → minnow → heron (or pike). Sea: phytoplankton → zooplankton → herring → seal. | Grazing food chains"
+},
+{
+"block": 2,
+"h": "Food webs",
+"b": "Real organisms rarely eat just one thing or get eaten by just one thing. A food web joins the separate food chains of an ecosystem into one network, which is why it is a more realistic picture.",
+"points": "A food web is a set of interlinked food chains in an ecosystem. It is more realistic than a single chain because most organisms eat more than one type of food and are eaten by more than one predator. | An organism may also feed at more than one trophic level, as an omnivore does, or as a fox does when it eats rabbits and also beetles. | Example grassland and hedgerow web to draw: grass → rabbit, grass → slug and grass → caterpillar; grass seeds → wood mouse; slug → thrush and caterpillar → thrush; rabbit → fox; wood mouse → fox and wood mouse → barn owl; thrush → sparrowhawk. | Decomposers (bacteria, fungi and earthworms) feed on dead material from every level of this web, because every organism eventually dies or produces waste. | Food webs show interdependence: a change in one population affects many others, directly through feeding and indirectly through competition for the same food."
+},
+{
+"block": 3,
+"h": "Energy flow and loss at each trophic level",
+"b": "Energy enters an ecosystem once, as sunlight, and then dwindles as it is passed along a food chain. Most of it is lost at every step, and this explains both the shape of food chains and how we should feed people.",
+"points": "Energy enters ecosystems as light. Producers capture only a small fraction of the light that reaches them, around 1–2%, and store it as chemical energy in organic molecules. The rest is reflected, passes through leaves, or is lost as heat. | On average only about 10% of the energy in one trophic level is passed on to, and stored in, the next. The figure varies, roughly from 5% to 20%, so about 90% is lost at each transfer. | Respiration releases energy for movement, growth, active transport and keeping warm, and this ends up as heat lost to the surroundings. Birds and mammals lose the most, because they keep a constant body temperature. | Roots, bark, wood, bones and fur are left uneaten. Undigested food is egested as faeces, e.g. cellulose eaten by herbivores, and some energy is lost in excretory products such as urea. The energy in uneaten parts, faeces and dead bodies passes to decomp"
+},
+{
+"block": 4,
+"h": "Transfer of nutrients between trophic levels",
+"b": "Matter, unlike energy, passes along a food chain in the form of the food organisms eat. Some is lost at each level, but the ecosystem as a whole does not lose it, because decomposers send it back to producers.",
+"points": "Nutrients (matter) pass between trophic levels when one organism eats another. The carbohydrates, lipids, proteins and nucleic acids of the food are digested, absorbed and built into the consumer's own body (assimilated). | The elements involved are carbon, hydrogen and oxygen (in all biomolecules), nitrogen (in proteins and nucleic acids), phosphorus (in DNA, ATP and phospholipids), and minerals such as calcium and iron. | The amount of matter passed on also decreases at each level. Much of the food eaten is respired (carbon leaves as CO₂, hydrogen as water), egested in faeces, or excreted (nitrogen as urea or ammonia). So biomass (the mass of living material) also decreases up a food chain. | Unlike energy, matter is not lost from the ecosystem. Decomposers break down dead bodies, faeces and urine, releasing CO₂ and minerals such as nitrate, phosphate and ammonium that producers absorb"
+},
+{
+"block": 5,
+"h": "Using food webs to predict the effects of change",
+"b": "A food chain or web is a model: a simplified picture that lets you work out what happens when one population goes up or down. Following a set method keeps the prediction logical.",
+"points": "The method has five steps. 1. Find the organisms that eat the changed species (its predators). | 2. Find what the changed species eats (its food). | 3. Find its competitors, the species that share its food. | 4. Predict the direction of each change, giving reasons. | 5. Note other effects, e.g. on plants and habitat. | Worked prediction using the food web above, if a disease such as myxomatosis (a viral disease of rabbits) kills most of the rabbits: (a) grass is grazed less and grows taller, providing more food and cover for slugs, caterpillars and wood mice. | Continued: (b) foxes lose their main prey, so they eat more wood mice and the eggs and chicks of ground-nesting birds, and fox numbers may fall. (c) Wood mice decline from the extra fox predation, so barn owls, which compete with foxes for wood mice, have less food. | Real outcomes depend on how flexible each predator's diet is, b"
+},
+{
+"block": 6,
+"h": "Trophic cascades, added species and the limits of models",
+"b": "Changes spread through a web both when a species is removed and when one is added. Because the model is simplified, its predictions have limits.",
+"points": "Removing a top predator can cause a trophic cascade, a chain of effects passing down the food web. In Ireland, with no wolves, deer numbers increase, they browse young trees, and the woodland cannot regenerate, which affects every species that depends on the woodland. | Adding a species also spreads through a web. An invasive filter-feeder such as the zebra mussel removes phytoplankton at the base of a lake food web, reducing food for zooplankton and for the fish that eat them. There is more on this in Biodiversity loss and conservation. | Food chains and webs simplify real feeding, because many links are left out and diets change with the season and with age. | They usually show no numbers or amounts of energy, which pyramids do, and decomposers are often left out. There is more on models in general in Models."
+}
+]
+},
+{
+"id": "bio32-s1",
+"title": "Collection and identification",
+"newDiagrams": [
+{
+"what": "Sweep net: strong net with fine cloth bag on a hoop and handle",
+"auditNote": "2020 Ord Q10(c)(i)3 draw; no net cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2020 — Section C — Q10 (c)(i)1: Diagram: a clear jar or tube closed by a stopper. Two tubes pass through the stopper. Label the container, the stopper, the long inlet tube (placed next to the animal), the mouthpiece tube, and the gauze over the inner end of the mouthpiece tube. Use: place the end of the inlet tube next to a small animal (e.g. a small insect or spider) and suck on the mouthpiece tube. The animal is drawn up the inlet tube into the container. The gauze stops the animal being sucked into the mouth. The animal can",
+"LC Biology Ordinary 2020 — Section C — Q10 (c)(i)2: Diagram (in section): a jar or plastic cup sunk in a hole in the soil with its rim level with the soil surface. A flat stone or lid sits above it on small stones (supports) as a cover. Label the soil surface, jar, cover, bait, and animals inside. Use: dig a hole and sink the jar in so the rim is level with the ground, and cover it with a raised stone to keep out rain and predators. Leave it (check at least every 24 hours). Ground-dwelling animals walk across the ground, fall in and cannot climb ",
+"LC Biology Ordinary 2020 — Section C — Q10 (c)(i)3: Diagram: a strong net with a fine cloth bag on a stout frame (hoop) with a handle. Label the net bag, frame and handle. Use: sweep the net quickly through long grass and low plants in side-to-side arcs while walking slowly. Animals on the plants are knocked into the bag. Fold the bag over to close it, then empty it onto a white tray or into a jar to examine the animals."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Aim and stages of the grassland study",
+"b": "An ecological investigation studies living things in their natural surroundings, and here the surroundings are a grassland habitat. The first job is to find out which organisms live there, because every later measurement is built on that list.",
+"points": "The aim is to find out which organisms live in a chosen grassland habitat (the place where a community of organisms lives), to collect and identify them, and so to build a species list. The surveys, abiotic measurements and feeding-relationship work are all based on that list. | Data gathered first-hand in the field, by your own counting, measuring and observing, are called primary data. Secondary data would come from books or other people’s work. | 1. A preliminary visit to choose and map the study area (the mapping is done in the Surveys note). | 2. Observe, collect and identify the organisms, which is the stage covered here. | 3. A qualitative survey (which species are present, giving a species list) and a quantitative survey (how many of each) are carried out in the Surveys note. | 4. Measure abiotic factors (non-living factors such as light and temperature) and relate them to the di"
+},
+{
+"block": 1,
+"h": "Preliminary visit and equipment",
+"b": "Before collecting anything you visit the site once to plan, because what you can find depends on the place, the time of year and the gear you bring.",
+"points": "On the preliminary visit, walk over the site and note its boundaries and main features: hedges, trees, paths, wet patches, slope and gate. These features create different microhabitats (small areas with their own conditions) that you will need to sample. | Get permission from the landowner, check access and hazards, and choose suitable dates, so that the work is legal and safe before anyone arrives with equipment. | Organisms change with the season, so collect over several visits if possible, for example late spring to early autumn, when most plants flower and most invertebrates (animals without backbones) are active. | Collecting equipment: pitfall traps (jars, trowel, flat stones or lids), pooter, sweep net, beating tray and stick, Tullgren funnel, collecting jars and labelled specimen tubes, and white trays on which small animals show up clearly. | Identification and recording equipme"
+},
+{
+"block": 2,
+"h": "Variables in a field collection",
+"b": "When you compare two areas or two times, the comparison is only fair if the collecting effort is the same each time. That means deciding what you change, what you measure and what you keep constant.",
+"points": "The independent variable (the one you choose to change) is the area or time sampled. | The dependent variable (the one you measure) is the kinds and numbers of organisms caught. | The controlled variables (kept the same) are the type and number of traps, the trapping time, the number of sweeps, the time of day and the weather, so that the collections are a fair comparison. | No true control is possible in a field study, because the conditions in the field can’t be held constant. This is why you control as many variables as you can and repeat the collection."
+},
+{
+"block": 3,
+"h": "Observing organisms",
+"b": "Not every organism can or should be caught. Large, fast or delicate organisms are studied by looking, and animals that hide are detected from the traces they leave.",
+"points": "Direct observation (looking at the organism itself) is used for organisms that are large, fast or that should not be caught, such as birds, rabbits, foxes and butterflies, and for all plants, which are identified where they grow and not dug up. | Use binoculars for birds and mammals at a distance, and a hand lens (about ×10) for small features such as the hairs or veins of a leaf. | Indirect signs show animals that are rarely seen: droppings, tracks in mud, burrows, nests, feathers, molehills and wormcasts. | Feeding signs are indirect signs too: nibbled leaves, holes in leaves made by slugs or caterpillars, and broken snail shells beside a stone used by a song thrush. | Record each observation at once, so nothing is forgotten: the organism (or ‘unknown species A’ with a sketch or photograph until it is identified) and where it was found (its microhabitat, for example under a stone or on"
+},
+{
+"block": 4,
+"h": "Collecting ground animals: the pitfall trap",
+"b": "Many grassland invertebrates (animals without backbones) walk over the soil surface and are hard to spot. A pitfall trap catches them as they travel, with no effort from the collector.",
+"points": "A pitfall trap is a jar or plastic cup sunk into a hole in the ground so that its rim is exactly level with the soil surface. Animals walking across the ground fall in and can’t climb the smooth sides. | A flat stone or lid raised on small stones covers the trap, which keeps out rain and stops birds and other predators taking the catch. Bait, such as a small piece of meat or fruit, can be added. | Pitfall traps catch ground-dwelling (crawling) invertebrates: ground beetles, spiders, woodlice, slugs, ants and millipedes. | Check traps at least every 24 hours, ideally early morning, because predators such as ground beetles and spiders will eat the other animals in the trap. | Remove all traps at the end of the study so that no animal is trapped later. | Diagram: a pitfall trap in section: jar in the soil with rim level with the surface, raised flat stone cover on small supports, bait, and "
+},
+{
+"block": 5,
+"h": "Collecting soil animals: the Tullgren funnel",
+"b": "Tiny animals living in soil and leaf litter (the layer of dead leaves on the ground) are too small to pick out by hand. A Tullgren funnel gets them to leave the sample by themselves.",
+"points": "A Tullgren funnel extracts small animals from a sample of soil or leaf litter. | The sample sits on a wire mesh (gauze) in a funnel under a lamp, a light bulb about 10–20 cm above it. | The heat and light dry the sample from the top, so the animals move down away from the heat, light and dryness, through the mesh and into a collecting beaker below. The lamp drives the animals away; it does not attract them. | The beaker holds damp tissue paper to keep the animals alive, or ethanol if they are to be preserved for identification. Leave the funnel for several hours to a day. | A Tullgren funnel catches mites, springtails, small beetles and their larvae, and small worms. | The mesh must be fine enough to hold back the soil, and too hot a lamp kills the animals before they leave. | Diagram: a Tullgren funnel: lamp, soil or leaf-litter sample, wire gauze, funnel, collecting beaker with damp ti"
+},
+{
+"block": 6,
+"h": "Collecting earthworms and small mammals",
+"b": "Earthworms and mammals need their own methods, because earthworms burrow too deeply for pitfall traps and mammals need careful, humane handling.",
+"points": "Earthworms are collected by digging a measured block of soil and sorting it by hand on a white tray, or by watering a marked area with a mustard-powder solution, which irritates them so that they come to the surface. | Rinse earthworms in clean water at once. | A small-mammal trap is a baited box with dry bedding and food inside. The door closes behind the animal, which is unharmed. | Small-mammal traps are used only under teacher supervision. Check them at least every few hours and release the animal where it was caught. | Some mammal species are protected by law, so trapping may need a licence. Mammals in grassland are more often recorded by observation and signs, because trapping them is restricted."
+},
+{
+"block": 7,
+"h": "Collecting animals on plants: sweep net and beating tray",
+"b": "Many invertebrates live on stems and leaves rather than on the ground. Two methods knock them off the plants so they can be counted.",
+"points": "A sweep net is a strong net with a fine cloth bag on a stout frame and handle. Sweep it quickly through long grass and low plants in a series of side-to-side arcs while walking slowly, so that animals on the plants are knocked into the bag. | After sweeping, fold the bag over to close it, then empty it onto a white tray or into a jar. | A sweep net catches grasshoppers, aphids, flies, beetles, spiders, caterpillars and leafhoppers. | Use a fixed number of sweeps (for example ten) in each area so that catches can be compared. | A sweep net doesn’t work in wet grass, which soaks the bag and damages the animals. | A beating tray is a white sheet or tray (or an upturned umbrella) held under a branch of a hedge, shrub or tree at the grassland edge. The branch is struck sharply with a stick a set number of times. | Animals living on the branch fall onto the tray, where they are easy to see aga"
+},
+{
+"block": 8,
+"h": "Collecting small animals: the pooter",
+"b": "Small, fast animals are hard to pick up without crushing them. A pooter lets you suck them gently into a container.",
+"points": "A pooter is a clear container (jar or tube) closed by a stopper through which two tubes pass. | The user places the end of the long inlet tube next to a small animal and sucks on the mouthpiece tube. The animal is drawn up the inlet tube into the container. | A piece of fine gauze (muslin) over the inner end of the mouthpiece tube stops the animal or debris being sucked into the user’s mouth. | A pooter is used for small, fast-moving animals (small insects, spiders, springtails) from a beating tray, sweep net, the ground or bark. | Empty it often, because animals inside can harm each other. | Diagram: a pooter: container, stopper, inlet tube, mouthpiece tube, gauze over the inner end of the mouthpiece tube, arrows for the air flow and the animal entering."
+},
+{
+"block": 9,
+"h": "Collecting flying insects: butterfly net and light trap",
+"b": "Flying insects escape from ground traps and sweep nets, so they need methods of their own. One works by day with a net and one by night with a lamp.",
+"points": "A butterfly net, a light, fine-meshed net on a long handle, catches flying insects such as butterflies and bees. Hold the net closed with a twist of the bag and release the insect after identification. | Bees and wasps can sting, so many are identified by observation instead of being caught. | A light trap (moth trap) is a bright lamp, often ultraviolet, above a box with egg trays inside, left on overnight. | Night-flying insects, mainly moths, are attracted to the light, fall into the box and settle in the trays. They are identified and released next morning, away from birds, which would otherwise eat them."
+},
+{
+"block": 10,
+"h": "Handling and recording collected organisms",
+"b": "Once animals are caught, they must be kept alive, named and recorded quickly, because the record is the data the whole investigation depends on.",
+"points": "Place animals in labelled jars or specimen tubes with a little vegetation, keep them cool and shaded, and identify them as soon as possible on a white tray with a hand lens. | Record for each catch the name (or ‘species A’), the number caught, the method and place of capture, and the date and time. These are the raw primary data used in the Surveys note. | Return every animal to the place where it was caught, after identification. | Collect plants only when they are common and can’t be identified where they grow, taking a single leaf or flower rather than the whole plant."
+},
+{
+"block": 11,
+"h": "Identification keys: what they are",
+"b": "Once you have an organism, you need its name. An identification key gets you there by asking a short series of questions about what you can see.",
+"points": "An identification key is a tool for naming an unknown organism by working through a series of questions or statements about its visible features. | A dichotomous key (‘dichotomous’ means dividing in two) gives a pair of contrasting statements at each step, called a couplet. | The user chooses the statement that fits the organism, and follows the number or name it leads to, until a name is reached. | Good keys use features that are easy to see and don’t vary between individuals or with age or season: number of legs, number of body parts, wings present or absent, shell present or absent, leaf shape and arrangement, flower colour and number of petals. | Good keys avoid size, which varies with age, and vague words such as ‘large’, because two users might judge them differently."
+},
+{
+"block": 12,
+"h": "A worked key and how to make one",
+"b": "Here is a key to five grassland invertebrates, written as numbered couplets. Work through it with an animal in mind, then see how such a key is built.",
+"points": "1. Legs present: go to 2. No legs: go to 4. | 2. Three pairs of legs (6 legs) and body in three parts (head, thorax, abdomen): insect (for example a ground beetle). More than 6 legs: go to 3. | 3. Four pairs of legs (8 legs) and body in two parts: spider. Seven pairs of legs (14 legs) and body flattened and covered with overlapping plates: woodlouse. | 4. Body made of many ring-like segments: earthworm. Body not segmented, soft and slimy: go to 5. | 5. Shell present: snail. No shell: slug. Using the key: an animal with 14 legs goes 1, then 2, then 3, then woodlouse. | To make a key, list the organisms, then choose a feature that splits them into two groups. | Keep splitting each group with a new feature until each organism stands alone, then check the key by keying out each organism in turn to see that it reaches the right name. | A tree diagram (branching chart) of the same splits is an"
+},
+{
+"block": 13,
+"h": "Other identification aids and naming organisms",
+"b": "Keys are not the only help. Several other aids check or speed up an identification, and you still need a plan for organisms you can’t name.",
+"points": "Illustrated field guides and identification charts (for example of wild flowers, grasses, insects and birds) show pictures to compare with your specimen. You can also compare it with labelled specimens or photographs, or ask an expert such as a teacher or naturalist. | Image-recognition apps on a phone are an aid, but their suggestions must be checked against a key or guide, because they are often wrong for small invertebrates. | A hand lens or a stereo (dissecting) microscope shows small features that decide between similar species. | Identify each organism to species if possible. Where that isn’t possible, name the group (for example ‘a ground beetle’) and give it a code (species A, B …) used consistently throughout the study, so that it can still be counted in the surveys."
+},
+{
+"block": 14,
+"h": "Typical organisms of an Irish grassland",
+"b": "Knowing what to expect makes identification quicker. These are the plants and animals typically found in an Irish grassland.",
+"points": "Typical plants: grasses (for example perennial ryegrass in pasture), daisy, dandelion, creeping buttercup, white clover, ribwort plantain and, in damp patches, rushes. | Daisy and dandelion grow as flat rosettes of leaves close to the ground, which helps them survive mowing and grazing. | Typical invertebrates: earthworms, slugs, snails, ground beetles, spiders, woodlice (in damp places under stones or logs), ants, aphids, grasshoppers, ladybirds, caterpillars, butterflies and bumblebees. | Typical vertebrates (animals with backbones): rabbits, the Irish hare, foxes, badgers, hedgehogs, wood mice, pygmy shrews, and birds such as the song thrush, blackbird and kestrel."
+},
+{
+"block": 15,
+"h": "How methods change in other habitats",
+"b": "The methods above suit grassland. In other habitats the organisms and conditions differ, so you choose different methods to match.",
+"points": "Woodland: beating trays under branches and pitfall traps in the leaf litter are the main methods. Leaf-litter samples go in a Tullgren funnel, trees are identified by leaf, bark and fruit, and the layers (canopy, shrub, herb and ground layers) are recorded separately. | Rocky shore: animals are mostly collected by hand from under seaweed, in rock pools and under stones (turned back the right way up), or simply counted where they are, as many are attached (barnacles, limpets, mussels). Seaweeds are identified with a key. | Rocky shore work is done at low tide, ideally a spring low tide. Check tide tables first, and start at the lowest point as the tide goes out. | Freshwater (stream or pond): a pond net is swept through the water and vegetation. | In a stream, kick sampling is used: the net is held on the bed just downstream while the stones upstream are disturbed with the feet for a fixe"
+},
+{
+"block": 16,
+"h": "Safety in the field",
+"b": "Fieldwork takes you away from the classroom, so you must plan for risks on land and near water.",
+"points": "Work in groups, never alone, and tell someone where you are going. Wear suitable clothes and footwear for the weather. | Take care near livestock, electric fences, nettles and brambles. Wear gloves when handling soil, leaf litter and traps, cover cuts, and wash hands before eating. | Check for ticks after working in long grass, because ticks can carry the bacterium that causes Lyme disease. | Be aware of anyone with an allergy to bee or wasp stings. | Near water, never work alone, and check the depth and the current before entering a stream. | At the shore, know the tide times, watch for incoming tides and take care on wet, slippery rocks covered with seaweed. | Cover cuts and wash hands after contact with fresh water, which can carry the bacteria that cause leptospirosis (Weil’s disease), spread in the urine of rats."
+},
+{
+"block": 17,
+"h": "Code of conduct for fieldwork",
+"b": "Collecting can damage the habitat you are studying. A code of conduct protects the habitat and its organisms.",
+"points": "Get permission from the landowner, close gates, and keep disturbance and trampling to a minimum. | Replace stones and logs the way they were found, because animals beneath them depend on the damp, dark conditions. | Handle animals gently and return them to where they were caught. | Don’t pick or uproot plants unnecessarily, and never collect protected or rare species. | Remove all traps and litter at the end of the study."
+},
+{
+"block": 18,
+"h": "Sources of error and limitations",
+"b": "A species list from one afternoon is never complete. Each method, and each visit, has built-in limits that you should recognise and reduce.",
+"points": "Each collection method catches only some kinds of organism: pitfall traps catch only animals that walk on the ground, and sweep nets only animals on tall plants. Several methods must be used to build a complete species list. | Catches depend on the weather, the time of day and the season. Many animals are nocturnal or are active only in warm, dry or damp conditions, so one visit misses many species. | Repeat collections on several days and at different times, under similar conditions when comparing areas. | Animals in traps may escape or be eaten by others before they are counted, so check traps often. Birds may take the catch from uncovered traps. | Misidentification, especially of small invertebrates and of grasses that are not in flower, is a source of error. Check identifications with a second key or guide, or with the teacher. | Disturbance by the collectors (trampling, noise) chang"
+}
+]
+},
+{
+"id": "bio32-s2",
+"title": "Surveys",
+"newDiagrams": [
+{
+"what": "Bar chart: percentage cover of dandelion and grass, two bars",
+"auditNote": "2023 Ord Q8(b)(iii) draw; no bar chart cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2023 — Section B — Q8 (b)(iii): Draw a bar chart with two separate bars, one for dandelion (up to 60%) and one for grass (up to 100%). Label the x-axis 'Type of plant' (dandelion, grass). Label the y-axis 'Percentage frequency (%)'. Give the y-axis a scale (0 to 100%) so the bars are drawn at 60 and 100."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Qualitative and quantitative surveys",
+"b": "A survey is a planned way of finding out what lives in a habitat (the place where a community of organisms lives). There are two kinds: one asks 'which species?' and the other asks 'how many?'.",
+"points": "A qualitative survey records which species are present in the habitat (a species list), without measuring how many of each, so it gives the 'what' but not the 'how much'. | A qualitative survey is built from all the observations and collections made during the fieldwork. There is more on this in Collection and identification. | A qualitative survey can add a subjective estimate of abundance (how many there are) using a scale such as DAFOR: Dominant, Abundant, Frequent, Occasional, Rare, judged by eye for each species. | The DAFOR scale is quick, but different observers give different grades, so it isn't objective (it depends on the person's opinion, not on a measurement). | A quantitative survey measures how many of each species there are, as numbers, percentages or densities: percentage frequency, percentage cover, density per m², or an estimate of population size. | Quantitative data c"
+},
+{
+"block": 1,
+"h": "Sampling",
+"b": "Counting every organism in a habitat is almost never possible, so samples (small parts of the habitat) are taken and the results used to estimate the whole. How the samples are chosen decides whether the estimate can be trusted.",
+"points": "A sample must be representative, meaning it reflects the whole habitat: it must be large enough and chosen without bias (without favouring particular spots). | Random sampling is used when the habitat looks uniform (the same all over), so that every point has an equal chance of being chosen. | 1. Lay two long tape measures at right angles along two edges of the study area to form the axes of a grid. | 2. Generate pairs of random numbers (with a calculator, a phone app or random-number tables) as coordinates, for example (7, 23) means 7 m along one tape and 23 m along the other. | 3. Walk to each coordinate and place the quadrat (the square sampling frame) there, with its corner on the point. | Throwing a quadrat over the shoulder is not truly random and is unsafe, so don't use it."
+},
+{
+"block": 2,
+"h": "Systematic sampling and how many samples to take",
+"b": "Random sampling suits an even habitat, but conditions often change from one side of a habitat to the other. Then samples are placed in an orderly way, and enough of them must be taken to give a reliable result.",
+"points": "Systematic sampling places samples at regular intervals, for example a quadrat every 2 m along a line. It is used where conditions change across the habitat (a gradient, for example from a hedge into open field), to show how species change along it; this is a transect. | The more samples, the more reliable the estimate, because chance differences between individual spots average out. | Take quadrats one at a time and keep a running mean (or a running total of species found). | When adding more quadrats no longer changes the mean (or adds new species), enough have been taken. In a grassland this is usually at least 10 to 20 quadrats."
+},
+{
+"block": 3,
+"h": "Quadrats",
+"b": "A quadrat is the basic tool for sampling plants. Different designs suit different measurements, and a few rules keep the counting fair.",
+"points": "A quadrat is a square frame of known area used to sample plants and slow-moving or attached animals (ones that can't escape or move while you count). School grassland quadrats are usually 0.5 m × 0.5 m (0.25 m²) or 1 m × 1 m (1 m²). | A gridded quadrat is divided by strings or wires into 100 equal small squares (10 × 10), each 1% of the area, which makes percentages easy to read off. | A point quadrat (point frame) is a frame on legs holding a row of usually 10 long pins (needles) that can be lowered vertically through the vegetation. Each pin that touches a species counts as one 'hit' for that species. | Rule 1: lay the quadrat flat on the ground at the chosen point without moving it towards or away from any plant, so you don't choose which plants fall inside. | Rule 2: use the same size of quadrat throughout, so counts from different quadrats can be compared. | Rule 3: decide in advanc"
+},
+{
+"block": 4,
+"h": "Percentage frequency",
+"b": "Percentage frequency tells you how widespread a species is across the samples. It asks only 'is it there or not?' in each quadrat.",
+"points": "Percentage frequency is the percentage of all the quadrats sampled in which a species is present: percentage frequency = (number of quadrats containing the species ÷ total number of quadrats) × 100. | Only presence or absence is recorded in each quadrat, so it is quick and objective, and works for any plant (or attached animal). | It doesn't show how many there are: one daisy or a hundred in a quadrat both count as 'present'. | It depends on quadrat size, because a larger quadrat is more likely to contain the species. | Worked example (sample data): 20 quadrats were placed at random. Daisy was present in 12, dandelion in 5 and white clover in 16. | Daisy: 12 ÷ 20 × 100 = 60%. Dandelion: 5 ÷ 20 × 100 = 25%. White clover: 16 ÷ 20 × 100 = 80%. | Results are shown in a table and as a bar chart with one bar per species, with percentage frequency on the y-axis."
+},
+{
+"block": 5,
+"h": "Percentage cover",
+"b": "Percentage cover is the percentage of the ground area of a quadrat covered by a species, viewed from directly above. It measures how much space a species takes up, not how many individuals there are.",
+"points": "Percentage cover is used for plants that are hard to count as individuals, such as grasses, clover and mosses, which spread to form mats. | Gridded-quadrat method: count the small squares in which the species covers more than half the square; each square is 1%. Repeat in each quadrat and find the mean percentage cover. | Worked example (sample data): in five quadrats white clover covered 30, 45, 25, 40 and 35 squares; total = 175; mean percentage cover = 175 ÷ 5 = 35%. | Point-quadrat method: lower each pin and record every species it touches. Percentage cover = (number of hits on the species ÷ total number of pins lowered) × 100. | Worked example (sample data): the 10-pin frame was placed at 10 random points, so 100 pins were lowered; grass was touched by 72 pins and white clover by 23. | Grass cover = 72 ÷ 100 × 100 = 72%; clover cover = 23%. | The total cover of all species in a quadr"
+},
+{
+"block": 6,
+"h": "Density and population size of plants",
+"b": "Density is the number of individuals per unit area, usually per m². Once you know the density, you can scale up to estimate how many plants live in the whole habitat.",
+"points": "Count the individuals of a species that can be counted separately (for example daisy or dandelion rosettes) in each quadrat. Density = total number counted ÷ total area sampled. | Estimated population = density × total area of the habitat. | The area of the habitat is found by measuring its length and width with tape measures or a trundle wheel (a measuring wheel you roll along the ground). | Worked example (sample data): five quadrats of 0.25 m² contained 4, 7, 3, 6 and 5 daisies. Total = 25 daisies in 5 × 0.25 = 1.25 m². | Density = 25 ÷ 1.25 = 20 daisies per m² (or: mean per quadrat 5 ÷ 0.25 m² = 20 per m²). | The field is 50 m × 40 m = 2000 m², so the estimated population = 20 × 2000 = 40 000 daisies. | Counting individuals is the most informative measure but is slow, and impossible for grasses and other spreading plants, which need percentage cover instead."
+},
+{
+"block": 7,
+"h": "Transects: studying a gradient with a line",
+"b": "A transect is a line across a habitat along which samples are taken at regular intervals. It is the tool for showing how species change when conditions change gradually.",
+"points": "Transects are used where there is a gradient in conditions, to show how the distribution of species changes along it: for example from under a hedge or tree into open grassland, across a trampled path, from a wet hollow to drier ground, or up a rocky shore. | Line transect, step 1: stretch a rope or tape measure tightly across the area at ground level. | Line transect, step 2: at regular intervals (for example every 1 m), record every species touching the line (or directly below it). | Line transect, step 3: record the distance for each species. | A line transect shows where each species occurs (distribution) but not how many, because it only records presence at each point. | A transect is a systematic, not random, sample: it is chosen to cross the gradient. | Several parallel transects give more reliable results, because one line might happen to cross an unusual patch."
+},
+{
+"block": 8,
+"h": "Belt transects",
+"b": "A line transect only tells you where species are. A belt transect adds quadrats along the line, so it also tells you how abundant each species is.",
+"points": "Belt transect: quadrats are placed along the line, either side by side all the way (continuous belt transect) or at regular intervals (interrupted belt transect, for example a quadrat every 2 m). | In each quadrat of a belt transect, percentage cover, frequency or numbers are recorded, so a belt transect shows abundance as well as distribution. | Abiotic factors (non-living conditions such as light or soil moisture) are measured at each quadrat to relate them to the species. There is more on this in Abiotic factors. | Diagram: a belt transect from a hedge into open grassland: tape measure from the hedge, quadrats at 2 m intervals, with distances labelled."
+},
+{
+"block": 9,
+"h": "Estimating animal populations by capture–recapture",
+"b": "Mobile animals move out of a quadrat before you can count them. Instead you catch, mark and release some, then use the proportion of marked animals in a second catch to work out the total population.",
+"points": "Mobile animals can't be counted in quadrats, so their population is estimated by capture–mark–recapture. | 1. Catch a sample with a suitable method (for example pitfall traps, sunken containers, for ground beetles or woodlice). | 2. Count them (M) and mark each harmlessly, for example with a small dot of non-toxic, quick-drying, waterproof paint on the underside of a woodlouse or the wing case of a beetle. | 3. Release them where they were caught and leave enough time (for example 24 hours) for them to mix back into the population. | 4. Catch a second sample in the same way and place; count the total caught (C) and the number that are marked (R). | Estimated population size: N = (M × C) ÷ R. This works because the fraction of the second sample that is marked (R ÷ C) is assumed to equal the fraction of the whole population that is marked (M ÷ N). | Worked example (sample data): 30 woodlic"
+},
+{
+"block": 10,
+"h": "Capture–recapture: common mistakes, assumptions and relative counts",
+"b": "The capture–recapture formula only gives a good estimate if certain conditions hold, and it is easy to mix up the letters. When an exact population isn't needed, a simpler count can be enough.",
+"points": "N must be larger than both M and C, because the population includes every marked animal and every animal caught in the second sample. If it isn't, you have made an error. | R is the number of marked animals in the second sample, not the number marked in the first sample. | Assumption: there are no births, deaths, immigration (animals arriving) or emigration (animals leaving) between the two samples, so the population stays the same size. | Assumption: marked animals mix fully and randomly with the rest, and marked and unmarked animals are equally likely to be caught. | Assumption: the mark doesn't harm the animal, make it easier for predators to see, or wash or rub off. | If marks are lost, R is too small and N is overestimated, because fewer marked animals are recognised in the second sample. The assumptions are rarely fully met in practice. | For comparisons only, a relative count is o"
+},
+{
+"block": 11,
+"h": "Modelling the habitat",
+"b": "In ecology a model is a simplified representation of a habitat that describes it and can be used to explain or predict. Here the model is a labelled map with data, built from the primary data (results you collected yourself).",
+"points": "Size: measure the length and width (or the sides of an irregular area) with long tape measures or a trundle wheel, and calculate the area, for example 50 m × 40 m = 2000 m². | Map: draw a sketch map to scale, with a north arrow, showing the boundary, hedges, trees, paths, gates, wet and dry areas, any slope (and which way it faces), the positions of the quadrats, transects and traps, and where the main species were found. | Species: the species list from the qualitative survey, with the quantitative results (percentage frequency, cover, density, population estimates) for the main species. | Abiotic factors: the mean values measured across the habitat (for example light intensity, soil pH, soil water content, air and soil temperature, aspect and slope), with differences between areas marked on the map. | Biotic factors (the effects of living things): the feeding and symbiotic relationship"
+},
+{
+"block": 12,
+"h": "Presenting survey results",
+"b": "Raw counts are hard to interpret. Tables and graphs show patterns in species abundance and distribution at a glance.",
+"points": "Record results in tables with headings and units: quadrat number or distance along the transect, species, and the measure used. | Bar charts compare species, for example the percentage frequency of each. | For a transect, plot each species' abundance against distance, or draw a kite diagram. | In a kite diagram, for each species a band is centred on a horizontal line; its width at each point along the transect is proportional to the species' abundance there, so the bands show at a glance where each species is common. | Diagram: a kite diagram for two species along a 10 m transect from a hedge, with distance on the x-axis."
+},
+{
+"block": 13,
+"h": "The survey as an investigation",
+"b": "A survey can be set up as a fair test, with an aim, a hypothesis (a testable prediction), and variables. Field studies differ from lab experiments because conditions can't be fully controlled.",
+"points": "Aim: to estimate the abundance and distribution of named species (for example daisy, white clover, grass and woodlice) in a grassland. | Hypothesis (example): 'Daisies are more abundant in the short-mown part of the field than in the long-grass part.' | Independent variable (the one you change or compare) when two areas are compared: the area (for example mown vs unmown). | Dependent variable (the one you measure): the abundance of the species (density, percentage cover or frequency). | Controlled variables (kept the same): the quadrat size and type, the number of quadrats, the method of placing them (random coordinates), the counting rule, the observer, the date and the weather. | There is no true control in a field study, because the two areas can't be made identical in every other way. | Conclusion: state the measured abundance of each species and compare the areas using the means. | "
+},
+{
+"block": 14,
+"h": "Sources of error and limitations",
+"b": "No survey is perfect. Knowing where errors come from lets you say how reliable your results are and how to improve them.",
+"points": "Too few samples, or samples not placed at random (choosing 'typical' spots), give an unrepresentative estimate; use random coordinates and enough quadrats. | Misidentification of species, especially grasses and small invertebrates, is a source of error. | Estimates of percentage cover by eye are subjective, and inconsistent edge rules change counts. | Results vary with the season and the time of day (plants flower and animals are active at different times), so a single survey is a snapshot. | The assumptions of capture–recapture are rarely fully met. | Trampling during the survey damages the plants being sampled; avoid trampling the quadrat sites before they are sampled. | Reliability improves by repeating the survey (more quadrats, more transects, several dates) and calculating means, because repeats reduce the effect of chance."
+}
+]
+},
+{
+"id": "bio33-s1",
+"title": "Bacteria and fungi",
+"newDiagrams": [
+{
+"what": "Single oval yeast cell with a bud attached as an outgrowth",
+"auditNote": "2015 HL Q8(a)(ii) draw; no yeast cue"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2015 — Section B — Q8 (a)(ii): Draw a single oval yeast cell (the parent cell) with a smaller bud attached as an outgrowth on its side. Show a nucleus inside the parent cell; the nucleus divides by mitosis, so a nucleus may also be shown in the bud. Labels: Yeast (parent) cell, Nucleus, Bud.",
+"LC Biology Higher 2015 — Section C — Q15 (b)(i): Draw a large diagram of Rhizopus growing on bread. It must show these structures:\n- Stolon (a hypha) growing horizontally over the surface of the bread.\n- Rhizoids (short, branched, root-like hyphae) growing down into the bread from the stolon.\n- Sporangiophores (upright hyphae) growing up from the stolon.\n- A sporangium (round spore case) at the top of each sporangiophore, one drawn cut open to show the columella and spores.\nLabels (any three score; give more): rhizoid, hypha/stolon, sporangiop",
+"LC Biology Ordinary 2015 — Section C — Q15 (c)(i): Draw Rhizopus growing on a surface such as bread. It must show: a long horizontal hypha (stolon) running over the surface; short, branched, root-like rhizoids growing down into the food from the stolon (draw at least 2); upright sporangiophores growing up from the stolon, each carrying a round sporangium (spore case) at its tip. Label the three parts asked for: stolon (the horizontal hypha), rhizoid (a root-like hypha growing down into the food) and sporangium (the round spore case at the tip of",
+"LC Biology Ordinary 2016 — Section C — Q12 (b)(i): Draw a large rod-shaped bacterial cell, with no nucleus, showing a cell wall outside a cell membrane, cytoplasm inside, and a single circular chromosome lying free in the cytoplasm (nucleoid). Add any of the other structures, e.g. flagellum, plasmid, capsule, ribosomes. Label at least two of: cell wall, cell membrane, cytoplasm, nucleoid (circular DNA), plasmid, ribosomes, capsule, flagellum, pili. Full marks: 1 mark for the diagram plus 2 marks for two correct labels.",
+"LC Biology Higher 2019 — Section C — Q15 (a)(i): Draw Rhizopus growing on a food surface (bread), showing all four structures: a horizontal stolon running along the surface, rhizoids growing down into the food where the stolon touches it, upright sporangiophores growing up from the stolon, and a round sporangium at the tip of each sporangiophore (one drawn cut open to show the spores and columella). Labels (any six): mycelium, hypha, stolon, rhizoid, sporangiophore, columella, sporangium, spores (sporangiospores).",
+"LC Biology Higher 2020 — Section C — Q14 (c)(i): Draw a large rod-shaped (bacillus) cell with: an outer cell wall; a cell membrane just inside the wall; cytoplasm filling the cell; and the nucleic acid shown as a single circular chromosome (nucleoid) lying free in the cytoplasm with no nuclear membrane, plus a small ring plasmid. Optionally add a capsule (slime layer) outside the wall and a flagellum. Labels (any 3 for full marks): cell wall, cell membrane, cytoplasm, chromosome (nucleoid), plasmid, flagellum, capsule.",
+"LC Biology Higher 2020 — Section C — Q14 (c)(v): Copy the growth curve (Y against Time (hours), with lag, rising log phase, flat plateau and final fall). Mark an arrow or label 'endospore formation' anywhere on the plateau (stationary phase), where nutrients run out and wastes build up (it could also be marked in the decline phase).",
+"LC Biology Ordinary 2020 — Section C — Q14 (c)(iii): Draw Rhizopus growing on a piece of bread: a horizontal thread (stolon) lying along the surface of the food, with short branched root-like hyphae growing down into the bread from it, and upright stalks growing up from the stolon, each ending in a round spore case. Labels: rhizoids (the branched hyphae going down into the bread), sporangiophores (the upright stalks), sporangium (the round spore case at the top of each stalk)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Microorganisms in nutrient cycling",
+"b": "Microorganisms are living things so small that you need a microscope to see them. Bacteria and fungi matter most for nutrient cycling, because they return the nutrients locked in dead matter to the soil.",
+"points": "Microorganisms are organisms too small to be seen without a microscope, e.g. bacteria, many fungi (such as yeasts and moulds), protists and viruses. | Most microorganisms are harmless or useful; only some are pathogens (organisms that cause disease). There is more on this in Pathogens. | Bacteria and fungi are the main decomposers: they feed on dead organisms, dead leaves, dung and other wastes, breaking down complex organic compounds (carbon-containing molecules made by living things). | Decomposers release carbon dioxide (by respiration) and minerals such as ammonium and phosphate into the soil, where plants reuse them. | Without decomposers, nutrients would stay locked in dead matter and plants would run out of the minerals they need to grow. | Other bacteria carry out particular steps of the nitrogen cycle. Nitrogen-fixing bacteria convert nitrogen gas from the air into a usable form"
+},
+{
+"block": 1,
+"h": "The bacterial cell: outer layers",
+"b": "Bacteria are the simplest cells you need to know. Their outer layers shape and protect the cell, and each layer has a different job.",
+"points": "Bacteria are single-celled prokaryotes, which means they have no nucleus and no membrane-bound organelles (compartments inside the cell, each wrapped in its own membrane). | Most bacteria are about 1–10 µm long, so they appear as tiny dots or rods under the light microscope, and seeing their parts needs the electron microscope. | Cell wall: a rigid layer outside the membrane, made of peptidoglycan, a polymer of sugars and amino acids. | The cell wall gives the cell its shape and stops it bursting when water enters by osmosis (water moving into the cell because it is more concentrated inside). | Penicillin works by stopping bacteria building their cell wall, so the weakened cells burst. There is more on this in Acquired immunity, prevention and treatment. | Capsule (slime layer): a sticky layer of polysaccharide (a large sugar molecule) outside the wall, present in some bacteria. | The ca"
+},
+{
+"block": 2,
+"h": "The bacterial cell: inside the cell",
+"b": "Inside the wall, a bacterium has the same basic machinery as any cell, but it is not packaged in organelles. Everything floats in the cytoplasm, or sits on the membrane.",
+"points": "Cell membrane: controls what enters and leaves the cell. The enzymes of respiration are on it, because bacteria have no mitochondria. | Cytoplasm: the jelly-like contents where most reactions take place. It contains food stores such as granules of glycogen or lipid. | Nucleoid: one circular chromosome of DNA lies free in the cytoplasm in a region called the nucleoid. Bacteria have DNA but no nucleus. | The nucleoid is not enclosed by a membrane and the DNA is not wound around histones (proteins that DNA coils around in eukaryotes). The chromosome carries the genes for all the cell's essential functions. | Plasmids: small extra rings of DNA, separate from the chromosome, which copy themselves independently. | Plasmids carry a few genes that are useful in some conditions, e.g. antibiotic resistance, and can be passed from one bacterium to another, even of a different species. Plasmids are "
+},
+{
+"block": 3,
+"h": "The bacterial cell: moving, attaching and drawing it",
+"b": "Some bacteria also have threads on their surface. They let the cell swim, stick to things, or swap DNA with another bacterium.",
+"points": "Flagellum (plural flagella): a long, whip-like thread, present in some bacteria, that rotates like a propeller to move the cell, e.g. towards food. | Pili (fimbriae): short, hair-like threads on the surface of some bacteria that attach them to surfaces and host cells (the living organisms a bacterium infects). | A longer sex pilus links two bacteria so that a copy of a plasmid can pass between them. | Diagram: draw a large rod-shaped bacterium. Label capsule, cell wall, cell membrane, cytoplasm, nucleoid with circular chromosome, plasmids, ribosomes, flagellum, pili and a food-storage granule, with a function written beside each label."
+},
+{
+"block": 4,
+"h": "Bacterial shapes",
+"b": "Bacteria are classified partly by shape, which you can recognise under the microscope. There are four shapes to know, each with a named example.",
+"points": "Cocci (singular coccus) are spherical: Streptococcus forms chains and Staphylococcus forms clusters. | Bacilli (singular bacillus) are rod-shaped, e.g. Escherichia coli. | Spirilla are spiral-shaped. | Vibrios are comma-shaped, e.g. Vibrio cholerae, which causes cholera. | Diagram: the shapes, each labelled: a chain of cocci, a cluster of cocci, a rod (bacillus), a spiral (spirillum) and a comma (vibrio)."
+},
+{
+"block": 5,
+"h": "Bacterial reproduction and endospores",
+"b": "Bacteria multiply by simple splitting, which is quick and makes identical copies. When conditions turn hostile, some of them form a tough resting structure that lets them survive.",
+"points": "Bacteria reproduce asexually by binary fission: the circular chromosome is copied, the cell grows and the two copies move apart. | The cell then divides in two as a new wall forms across the middle, giving two genetically identical cells. | In ideal conditions binary fission can happen as often as every 20 minutes, so populations grow very fast. There is more on this in Microorganisms in industry. | Variation in bacteria comes only from mutations (changes in DNA) and from genes passed on plasmids, because binary fission produces identical cells. | Some bacteria, e.g. Clostridium and Bacillus, form an endospore when conditions become unfavourable, such as a lack of nutrients or water. | In an endospore the chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down. | Endospores survive boiling, drying, freezing and many disi"
+},
+{
+"block": 6,
+"h": "Nutrition of bacteria: autotrophs",
+"b": "Bacteria feed in many ways. Autotrophs, the first group, make their own food from simple inorganic substances, using either light or chemical energy.",
+"points": "Autotrophic bacteria make their own food from simple inorganic substances such as carbon dioxide and water. | Photosynthetic bacteria use light energy, e.g. cyanobacteria, which contain chlorophyll and release oxygen. | Some other photosynthetic bacteria, such as purple and green sulfur bacteria, use hydrogen sulfide in place of water and release no oxygen. | Chemosynthetic bacteria get energy by oxidising inorganic chemicals (adding oxygen to them, which releases energy) instead of from light, e.g. nitrifying bacteria in soil. | Nitrifying bacteria oxidise ammonium to nitrite and nitrite to nitrate, and use the energy released to make food from carbon dioxide."
+},
+{
+"block": 7,
+"h": "Nutrition of bacteria: heterotrophs and oxygen needs",
+"b": "Most bacteria are heterotrophs: they cannot make food, so they take in food made by other organisms. They also differ in whether they can live with oxygen.",
+"points": "Heterotrophic bacteria take in food made by other organisms, and most bacteria are heterotrophic. | Saprophytic bacteria feed on dead organic matter. A saprophyte (saprotroph) secretes digestive enzymes out of its cell onto the food, which is extracellular digestion. | A saprophyte then absorbs the small soluble products, e.g. sugars and amino acids, through its wall and membrane. Saprophytic bacteria are decomposers, and they also cause food to rot. | Parasitic bacteria feed on a living host and harm it, causing disease, e.g. Mycobacterium tuberculosis, which causes tuberculosis. | Mutualistic bacteria live with a host to the benefit of both, e.g. nitrogen-fixing bacteria in clover root nodules and bacteria in the gut. | Obligate aerobes need oxygen to respire. | Obligate anaerobes are killed by oxygen, e.g. Clostridium, which is why tetanus grows in deep wounds where oxygen cannot reac"
+},
+{
+"block": 8,
+"h": "Fungi in general",
+"b": "Fungi are eukaryotes that look plant-like but are not plants. Most are built from thread-like hyphae, and they spread by spores.",
+"points": "Fungi are eukaryotes: each cell, or each section of hypha, has nuclei with a nuclear membrane, mitochondria and 80S ribosomes. | Fungal cell walls are made of chitin, not cellulose. | Fungi have no chlorophyll, so they cannot photosynthesise; they store carbohydrate as glycogen and lipid, not starch. | Most fungi, such as moulds and mushrooms, are made of hyphae (singular hypha): long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei. A mass of hyphae is a mycelium. | Some fungi have cross-walls (septa) dividing the hyphae into cells; Rhizopus has none. | Mushrooms are the reproductive structures of a mycelium that grows mostly hidden in soil or wood. | Fungi reproduce by spores, tiny reproductive cells released in great numbers and carried by air, water or animals. Each spore can grow into a new mycelium on a suitable food; fungi also reproduce sexually."
+},
+{
+"block": 9,
+"h": "Yeasts",
+"b": "Yeasts are the exception among fungi, because they are not made of hyphae. Each yeast is a single cell.",
+"points": "Yeasts are single-celled fungi, e.g. Saccharomyces cerevisiae (baker's and brewer's yeast), which are oval cells. | Yeasts reproduce asexually by budding: a small outgrowth grows from the parent cell, the nucleus divides by mitosis (copying itself to give two identical nuclei), and the bud separates as a new cell. | Yeast can respire aerobically or ferment sugar to ethanol and CO₂, which is why it is used in baking and brewing."
+},
+{
+"block": 10,
+"h": "Rhizopus: structure",
+"b": "Rhizopus is a mould you can see growing on stale bread. Its body is made of different kinds of hypha, each with a job.",
+"points": "Rhizopus stolonifer (black bread mould) is a common mould that grows on bread, fruit and other moist, starchy or sugary food. | Its spores are everywhere in the air, which is why bread left moist and warm goes mouldy within days. | Hyphae: the mycelium is made of branched hyphae with no cross-walls, so each hypha is a continuous tube of cytoplasm with many nuclei. The walls of the hyphae contain chitin. | Stolons are hyphae that grow horizontally over the surface of the food, spreading the mould to new areas; the name stolonifer means “bearing stolons”. | Rhizoids are short, branched, root-like hyphae that grow down into the food where a stolon touches it. | Rhizoids are hyphae, not roots: they anchor the mould, secrete digestive enzymes into the food and absorb the products, not water from soil. | Sporangiophores are upright hyphae that grow up from the stolons, above the rhizoids, each"
+},
+{
+"block": 11,
+"h": "Rhizopus: spores, nutrition and diagram",
+"b": "The upright hyphae carry the spore cases. Spores are how Rhizopus spreads, and the food it grows on is also its only source of nutrients.",
+"points": "A sporangium (plural sporangia) is a round spore case at the tip of a sporangiophore, white at first and black when ripe, which gives the mould its black, fuzzy look. | Inside the sporangium, many spores form around a dome-shaped swelling at the top of the sporangiophore, the columella, which supports the sporangium. | When the sporangium is ripe, its wall breaks and the spores are released and carried by air currents. | Each spore that lands on moist food grows into a new hypha and mycelium; this is asexual reproduction, so the offspring are genetically identical. | Rhizopus is a saprophyte, feeding on dead organic matter. Being heterotrophic, it cannot make food, so it must grow on its food. | Diagram: draw Rhizopus on bread. Label mycelium, hyphae, stolon, rhizoids penetrating the bread, sporangiophores, a sporangium cut open (spores, columella) and spores being released."
+},
+{
+"block": 12,
+"h": "Nutrition of fungi",
+"b": "Fungi cannot make their own food, so every fungus feeds on organic matter made by other organisms. They differ in whether that food is dead, living or shared.",
+"points": "All fungi are heterotrophic; none is autotrophic, because fungi have no chlorophyll. | Most fungi are saprophytes, feeding on dead organic matter by extracellular digestion (digesting food outside the cell). | Rhizopus secretes enzymes from its rhizoids and hyphae into bread: amylase digests starch to maltose and glucose, and proteases digest proteins to amino acids. | The soluble products diffuse back and are absorbed, then used for respiration and growth. | Mushrooms and other wood- and leaf-rotting fungi are the main decomposers of the cellulose and woody material of dead plants, which most bacteria cannot break down. | Parasitic fungi feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees. | Mutualistic fungi live in partnership with other organisms to the benefit of both: mycorrhizal fungi with plant roots, and the fungus in a lichen."
+},
+{
+"block": 13,
+"h": "Distinguishing bacteria and fungi: cell structure",
+"b": "Bacteria and fungi both decompose dead matter, but their cells are built very differently. These contrasts are the first set to learn, as a pair for each feature.",
+"points": "Cellular nature: bacteria are prokaryotic, with no nucleus and no membrane-bound organelles; fungi are eukaryotic, with nuclei, mitochondria and other membrane-bound organelles. | DNA: bacteria have one circular chromosome, not wound around histones, plus plasmids; fungi have several linear chromosomes of DNA wound around histones, inside a nucleus. | Ribosomes: bacteria have 70S ribosomes; fungi have 80S ribosomes in the cytoplasm. | Cell wall: bacteria have peptidoglycan walls; fungi have chitin walls. | Organisation and size: bacteria are single cells about 1–10 µm long, which grow in colonies but each cell lives independently. | Most fungi are multicellular, with hyphae that form a mycelium visible to the naked eye, although yeasts are single cells, larger than most bacteria. | Food stores: bacteria store glycogen or lipid granules; fungi store glycogen and lipid, and neither stores "
+},
+{
+"block": 14,
+"h": "Distinguishing bacteria and fungi: nutrition, reproduction, treatment and similarities",
+"b": "The other differences are in how they feed, reproduce and respond to drugs. The groups also share some features, so a full comparison includes both.",
+"points": "Nutrition: bacteria can be autotrophic (photosynthetic or chemosynthetic) or heterotrophic (saprophytic, parasitic or mutualistic); fungi are always heterotrophic (saprophytic, parasitic or mutualistic). | Reproduction: bacteria reproduce by binary fission, and some form endospores for survival; fungi reproduce by spores (moulds) or budding (yeasts), and also sexually. | Treatment of infections: antibiotics act on bacteria, targeting the peptidoglycan wall or 70S ribosomes, and not on fungi; fungal infections need antifungal drugs. | Similarities: both can be decomposers that digest food outside their cells and absorb it; both have cell walls, a cell membrane, cytoplasm, ribosomes and DNA. | Both groups include pathogens and many useful species. There is more on this in Microorganisms in industry."
+}
+]
+},
+{
+"id": "bio5-s2",
+"title": "Levels of organisation",
+"newDiagrams": [
+{
+"what": "Whole plant: roots below ground, stem above, leaves attached",
+"auditNote": "2015 Ord Q14(c)(i) draw; no plant cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2015 — Section C — Q14 (c)(i): Diagram: draw a whole plant with roots below the ground, a stem above, and leaves attached to the stem. Label the root (below ground), the stem and the leaf."
+],
+"blocks": [
+{
+"block": 0,
+"h": "The levels of organisation",
+"b": "Living things are organised in levels of increasing complexity. Each level is made of units of the level below working together, so a whole organism can be understood by building up from its cells.",
+"points": "The order is cell → tissue → organ → organ system → organism. Learn it as a ladder: each step up combines the units of the step below. | Below the cell, cells are built of organelles (small structures inside the cell, each with a job), which are built of biomolecules (e.g. proteins, lipids). There is more on this in Structures and organelles of animal and plant cells. | Cell: the basic unit of life. In a multicellular organism (one made of many cells) cells are specialised (differentiated), so that the structure of each cell suits one job. | Tissue: a group of similar cells with the same structure, working together to carry out a particular function. Because the cells are alike, the tissue does one job well. | Organ: a structure made of several different tissues working together to carry out one or more functions. Having different tissues is what separates an organ from a tissue. | Organ"
+},
+{
+"block": 1,
+"h": "Specialised cells",
+"b": "A specialised cell has a structure that suits its particular job. Cells in a multicellular organism are specialised, and each example below links a feature of the cell to its function.",
+"points": "Unicellular organisms (those made of a single cell), e.g. Amoeba, yeast and bacteria, carry out every life process in one cell, so that cell is not specialised for a single job. | Differentiation: in a multicellular organism, all body cells contain the same DNA, but each cell type uses (expresses) only some of its genes, so cells become specialised. | Unspecialised cells that can still become several cell types are called stem cells. There is more on their uses in Genetic Engineering. | Red blood cell: no nucleus and a biconcave disc shape (a disc dipped in on both faces), giving more room for haemoglobin (the pigment that carries oxygen) and a large surface area for carrying oxygen. | Nerve cell (neuron): long thin extensions carry impulses (electrical signals) over long distances quickly, which suits a cell that links distant parts of the body. | Sperm cell: a tail for swimming, and ma"
+},
+{
+"block": 2,
+"h": "Tissues in animals",
+"b": "Animal bodies are built from four main tissue types. Each is a group of similar cells doing one kind of job.",
+"points": "Epithelial tissue lines and covers surfaces, e.g. the lining of the gut and the skin surface. | Connective tissue supports and connects other tissues, e.g. bone, cartilage and blood. Blood counts as a connective tissue. | Muscle tissue contracts (shortens) to cause movement. There are three types: skeletal, smooth and cardiac (heart muscle). | Nervous tissue carries impulses, e.g. in the brain, spinal cord and nerves."
+},
+{
+"block": 3,
+"h": "Tissues in plants",
+"b": "Plants also have tissue types, each a group of similar cells with one job. Together they build plant organs such as the leaf.",
+"points": "Dermal tissue is the epidermis, a protective outer layer covering the plant. | Vascular tissue carries materials around the plant: xylem carries water and minerals; phloem carries food. | Ground tissue makes up the bulk of the plant, carrying out photosynthesis and storage, e.g. the mesophyll (the inner tissue) of a leaf. | Meristematic tissue consists of dividing cells at root and shoot tips, where growth happens, so new cells for growth are made there. | A leaf contains dermal, ground and vascular tissue, which shows that an organ is made of several tissue types. Plant organs are root, stem, leaf and flower."
+},
+{
+"block": 4,
+"h": "Organs and organ systems",
+"b": "Organs are made of several tissue types, and organs that cooperate form organ systems. Each system has one major function.",
+"points": "The stomach is an organ containing epithelial tissue lining it, smooth muscle that churns food, connective tissue and nervous tissue. Four different tissues working together make it an organ. | Other human organs include the heart, lungs, kidneys and brain. | Digestive system: breaks down and absorbs food. Circulatory system: transports materials around the body. | Breathing system: gas exchange (taking in oxygen and releasing carbon dioxide). Nervous system: fast coordination. | Endocrine system: hormonal coordination. Musculoskeletal system: support and movement. | Urinary system: excretion (removing wastes) and water balance. Reproductive system: reproduction. Immune system: defence. | Plants have two systems. The root system anchors the plant and absorbs water and minerals. | The shoot system (stem, leaves and flowers) carries out photosynthesis, transport and reproduction."
+},
+{
+"block": 5,
+"h": "Surface area to volume and the need for systems",
+"b": "Size changes how a living thing gets what it needs. The bigger an organism, the harder it is to supply every cell, which is why large organisms need specialised systems.",
+"points": "As an organism gets bigger, its volume increases faster than its surface area, so its surface area to volume ratio falls. | Worked example: a 1 cm cube has a surface area of 6 cm² and a volume of 1 cm³, a ratio of 6:1. A 2 cm cube has a surface area of 24 cm² and a volume of 8 cm³, a ratio of 3:1. | A unicellular organism has a large surface area to volume ratio, so diffusion across its membrane is enough to supply oxygen and food and to remove wastes. | In a large multicellular organism most cells are far from the surface, so diffusion alone is too slow to reach them. | Multicellular organisms therefore need specialised exchange surfaces (lungs, gut lining, root hairs, leaves) to take in materials, and transport systems (blood and heart; xylem and phloem) to carry them to every cell. | They also need coordination systems (nervous and hormonal) that link all the parts and keep conditions"
+},
+{
+"block": 6,
+"h": "Advantages and disadvantages of being multicellular",
+"b": "Being made of many specialised cells brings benefits, but it also has costs. Comparing the two shows why both unicellular and multicellular life exist.",
+"points": "Advantage: a larger size, which means fewer predators and access to light or food. | Advantage: cells inside the body are protected from the environment, because they are surrounded by other cells. | Advantage: efficiency from specialisation, since each cell type does one job well. | Advantage: the organism can survive the death of individual cells, which are replaced. | Disadvantage: more energy and resources are needed to build and maintain the body. | Disadvantage: damage to one vital organ or system can kill the whole organism, because the other cells depend on it. | Disadvantage: growth to reproductive age takes longer than for unicellular organisms, which can divide within hours."
+}
+]
+},
+{
+"id": "bio7-s2",
+"title": "Microscopy",
+"newDiagrams": [
+{
+"what": "Transverse section of a plant stem: round outline, labelled layers",
+"auditNote": "2023 HL Q10(b)(iv)2 draw; no stem cue"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2023 — Section B — Q10 (b)(iv)2: Draw a transverse section of the stem as a round outline, with a single outer layer labelled epidermis (with cuticle), which is dermal tissue. Inside it draw and label the cortex and the pith (ground tissue), and a vascular bundle with phloem on the outside and xylem on the inside (vascular tissue). Give the sketch a title and label the dermal and vascular tissue."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Magnification and resolution",
+"b": "Microscopes do two different jobs: they make things look bigger, and they let you see fine detail. Students often mix these up, but only the second one limits what a light microscope can show.",
+"points": "Magnification is how many times larger the image is than the real object, so a ×100 image is 100 times the real size. | Resolution (also called resolving power) is the ability to show two points that are close together as separate points. It decides how much detail can be seen. | Magnifying an image beyond the resolution limit only makes it bigger and blurrier, not more detailed, because the two close points have already merged into one blur. | Total magnification of a light microscope = eyepiece lens magnification × objective lens magnification. For example, a ×10 eyepiece with a ×40 objective gives ×400."
+},
+{
+"block": 1,
+"h": "The light microscope: lenses and focusing",
+"b": "The light (optical) microscope passes light through a thin specimen and uses glass lenses to enlarge the image. These parts form the image and bring it into focus.",
+"points": "Eyepiece (ocular) lens: the lens you look through. It magnifies the image from the objective, usually ×10. | Objective lenses: mounted on a revolving nosepiece so they can be swapped. They are usually ×4 (scanning), ×10 (low power) and ×40 (high power), sometimes ×100 (oil immersion). They produce the first magnified image. | Stage with clips: the platform that holds the slide in place over the hole through which light passes. | Coarse focus knob: moves the stage (or tube) a long way quickly, so it is used for focusing at low power only. | Fine focus knob: moves the stage or tube a small distance to give a sharp image. It is the only focus used at high power."
+},
+{
+"block": 2,
+"h": "The light microscope: light control, support and diagram",
+"b": "Light has to reach the specimen in the right amount and direction, and the instrument needs a stable frame. These parts do that.",
+"points": "Light source: a built-in lamp, or a mirror that reflects light up through the specimen. | Condenser: a lens under the stage that focuses light onto the specimen. | Diaphragm (iris): adjusts the amount of light reaching the specimen. Less light often improves contrast for pale, unstained cells, which are nearly transparent and look washed out in bright light. | Arm and base: support the microscope. The arm is used for carrying it. | Diagram: a light microscope labelled eyepiece, body tube, revolving nosepiece, objective lenses, stage, clips, condenser, diaphragm, light source (or mirror), coarse focus knob, fine focus knob, arm and base."
+},
+{
+"block": 3,
+"h": "Using the light microscope: setting up and focusing",
+"b": "The method is built to protect the slide and the lenses. You always start on the lowest power, which has the widest view and the most room between lens and slide.",
+"points": "1. Carry the microscope with one hand on the arm and the other under the base, so its weight is supported. | 2. Switch on the light and turn the lowest-power objective into place. | 3. Clip the slide on the stage with the specimen over the hole, so light can pass through it. | 4. Looking from the side, use the coarse focus to bring the objective close to the slide without touching it. Watching from the side stops you grinding the lens into the slide. | 5. Looking through the eyepiece, focus by moving the objective and slide apart until the image is clear. | 6. Use the fine focus to sharpen the image, and the diaphragm to adjust the light. | 7. Move the part to be studied to the centre of the field of view (the circle of specimen you can see), so it stays in view when you increase magnification. | 8. Turn the next objective into place and use only the fine focus. | 9. Record the total mag"
+},
+{
+"block": 4,
+"h": "What you see and how to stay safe",
+"b": "The image behaves in predictable ways as you change objective, and one safety rule matters for your eyes.",
+"points": "The image is inverted, meaning upside down and reversed left to right. This means moving the slide to the left moves the image to the right. | At higher magnification the field of view is smaller and the image is dimmer, so more light is needed. | At high power the objective is very close to the slide, which is why the coarse focus must not be used: it could crash the lens into the slide. | Never use a mirror to reflect direct sunlight into the microscope, as it can damage the eye."
+},
+{
+"block": 5,
+"h": "Preparing and mounting a slide",
+"b": "To view a specimen with light passing through it, you mount it on a glass slide. The technique below is the general method that any slide uses.",
+"points": "A wet mount: the specimen is placed in a drop of water or stain on a clean glass slide and covered with a coverslip (a thin square of glass). | The specimen must be very thin, ideally one layer of cells thick, so that light can pass through it and the cells do not overlap. | Stains add contrast to transparent structures by colouring some parts more than others. Iodine solution is used for plant cells: it stains the nucleus yellow-brown and turns starch blue-black. Methylene blue is used for animal cells: it stains the nucleus dark blue. | Lowering the coverslip: touch one edge of the coverslip to the liquid at an angle of about 45° and lower it slowly with a mounted needle. This pushes air out ahead of it and avoids air bubbles, which appear as black-edged circles and can hide cells. | The coverslip keeps the specimen flat, stops it drying out, and protects the objective lens from the li"
+},
+{
+"block": 6,
+"h": "Electron microscopes",
+"b": "A light microscope cannot resolve anything much smaller than 0.2 µm. Electron microscopes get round this by using electrons instead of light, so they show far finer detail.",
+"points": "An electron microscope uses a beam of electrons instead of light, focused by electromagnets instead of glass lenses. Electrons have a much shorter wavelength than light, so resolution is far better. | The specimen is in a vacuum, because air would scatter the electrons, so it must be dead. The image is viewed on a screen and recorded digitally. It is black and white, and colour is added afterwards (false colour). | Transmission electron microscope (TEM): electrons pass through an extremely thin, stained section of a specimen. It gives a flat (2D) image of internal structure at the highest magnifications, e.g. mitochondria, ribosomes, nuclear pores and viruses. | Scanning electron microscope (SEM): a beam of electrons scans across the surface of a specimen coated with a very thin layer of metal, e.g. gold. Electrons bouncing off it form an image. It gives a 3D image of surfaces, e.g. the "
+},
+{
+"block": 7,
+"h": "Comparing light and electron microscopes",
+"b": "The two types differ in how they work, what they can resolve and what they demand of the specimen. Compare them point by point.",
+"points": "Radiation: light for the light microscope, electrons for the electron microscope. Lenses: glass for the light microscope, electromagnets for the electron microscope. | Maximum useful magnification: about ×1000–1500 for the light microscope, compared with hundreds of thousands of times or more for electron microscopes. | Resolution: about 0.2 µm (200 nm) for the light microscope, compared with less than 1 nm for the TEM, roughly a thousand times better. | So the light microscope shows the nucleus, cell wall, vacuole and chloroplasts. Ribosomes, nuclear pores, the inner structure of mitochondria and viruses are too small and need an electron microscope. | Specimens: the light microscope can view living or dead specimens, with colour visible. The electron microscope needs dead specimens in a vacuum, and its images are black and white. | Preparation and cost: light microscopes are simple, qu"
+},
+{
+"block": 8,
+"h": "Existing and emerging microscopy",
+"b": "Microscopy has a long history and is still developing. Newer techniques tag, scan or freeze specimens to reveal what older methods could not.",
+"points": "Robert Hooke described and named “cells” from thin slices of cork in his book Micrographia (1665). | Antonie van Leeuwenhoek, using his own single-lens microscopes, was the first to see and describe bacteria and other single-celled organisms, in the 1670s. | Fluorescence microscopy: specific molecules are tagged with fluorescent dyes or fluorescent proteins that glow when lit with a particular colour of light. This shows exactly where a protein is in a living cell. | Green fluorescent protein (GFP), from a jellyfish, earned the 2008 Nobel Prize in Chemistry, awarded to Osamu Shimomura, Martin Chalfie and Roger Tsien. | Confocal laser scanning microscopy: a laser scans one thin plane of the specimen at a time, giving sharp images that a computer combines into a 3D model. | Super-resolution fluorescence microscopy overcomes the light microscope’s normal resolution limit. It earned the 2014"
+},
+{
+"block": 9,
+"h": "Uses of microscopy in health and technology",
+"b": "Microscopes are everyday tools in medicine, research and forensics, and modern imaging adds automation.",
+"points": "Uses in health and technology: examining blood smears and biopsies to diagnose disease, including spotting cancer cells; identifying pathogens; research into how cells and viruses work; and forensic science, e.g. comparing hairs and fibres. | Digital cameras and computer image analysis now allow images to be measured, shared and analysed automatically."
+}
+]
+},
+{
+"id": "bio7-s4",
+"title": "Investigation: plant and animal cells",
+"newDiagrams": [
+{
+"what": "Circular transverse section of a stem, drawn in pencil",
+"auditNote": "2019 HL Q9(b)(vi) draw; onion cue only"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2019 — Section B — Q9 (b)(vi): Draw a circular transverse section of the stem in pencil, with the magnification written beside it. It must show: an epidermis as a thin outer layer (with cuticle); a ring of vascular bundles near the outside of the stem, each bundle with phloem on the outside and xylem on the inside; cortex between the epidermis and the ring of bundles; and pith in the centre. Labels: epidermis (dermal tissue), vascular bundle (vascular tissue), xylem, phloem, cortex, pith (ground tissue).",
+"LC Biology Higher 2025 — Section A — Q4 (d)(i): Draw a single plant cell with a regular, roughly rectangular (box-like) outline. It needs two lines around the edge: a thick outer line for the cell wall, and a thin line just inside it, pressed against the wall, for the cell membrane. Draw a nucleus, and optionally a large central vacuole, inside the membrane.\nLabels required: cell wall (outer layer) and cell membrane (thin layer just inside the wall)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Investigation: aim, hypothesis and variables",
+"b": "This investigation compares plant cells with animal cells. You gather first-hand (primary) data with a light microscope, then add second-hand (secondary) data from scanning electron microscope images. A fair comparison needs a clear aim, a prediction and tight control of variables.",
+"points": "Aim: to observe and compare the structures of plant cells (onion epidermis, the thin outer skin layer) and animal cells (human cheek cells) using a light microscope, and to use scanning electron microscope (SEM) images to see structures the light microscope cannot show. | Hypothesis (a testable prediction): plant cells will show a cell wall and a large vacuole, which animal cells lack. Both will show a cell membrane, cytoplasm and nucleus. | Independent variable (the one thing you change): the type of cell, plant or animal. | Dependent variable (what you observe or measure): the structures observed, whether present or absent, and their shape and arrangement. | Controlled variables (kept the same so the comparison is fair): the same microscope and total magnification (×100 and ×400), the same light setting, a fresh thin specimen one cell layer thick, and the same volume of stain and stain"
+},
+{
+"block": 1,
+"h": "Investigation: equipment and safety",
+"b": "You need a short list of apparatus, and several of the items carry real hazards: sharp blades, stains, thin glass and body cells. Good practice is part of the method, so know the precaution for each hazard.",
+"points": "Equipment: light microscope; clean glass slides and coverslips; onion; scalpel or knife and white tile; forceps; mounted needle; dropper (pipette); filter paper or paper towel; iodine solution; methylene blue stain; sterile cotton buds; beaker of disinfectant for used buds; distilled water; gloves and safety glasses; pencil and paper for drawings. | Use only your own cheek cells, with a new sterile cotton bud. Put used buds, and slides after use, into disinfectant to prevent spreading infection, and wash hands afterwards. | Iodine solution and methylene blue stain skin and clothes and can irritate eyes, so wear gloves and safety glasses and wipe up spills. | Cut away from your fingers on a white tile with the scalpel, and carry scalpels pointing down so the blade cannot injure anyone if you trip. | Hold slides and coverslips by their edges. Coverslips are very thin and break easily, so d"
+},
+{
+"block": 2,
+"h": "Investigation: method for onion epidermis (plant cells)",
+"b": "Onion epidermis peels off in a layer only one cell thick, so light passes through it and the cells can be seen clearly. The steps below prepare a stained slide and an unstained control. There is more on lowering the coverslip and focusing in Microscopy.",
+"points": "1. Place a few drops of water in the centre of a clean slide. | 2. Cut an onion into quarters and remove one fleshy scale leaf. | 3. Snap the scale leaf and use forceps to peel the thin, transparent epidermis from its inner (concave) surface. | 4. Cut a piece about 1 cm square and lay it flat in the water, unfolding it with the mounted needle so there are no folds or overlaps. | 5. Add one or two drops of iodine solution and leave it for a few minutes to stain. | 6. Lower a coverslip at 45° with the mounted needle, which avoids trapping air bubbles, then blot excess liquid from the edges with filter paper. | 7. Prepare an unstained slide the same way, using water only, as the control. | 8. Examine under low power (×100), then high power (×400). Make a labelled pencil drawing of a few cells and record the total magnification."
+},
+{
+"block": 3,
+"h": "Investigation: method for cheek cells (animal cells)",
+"b": "Cheek cells are collected by scraping the lining of your mouth, then stained so they show up. Because they come from a person, hygiene steps are built into the method. There is also an alternative for schools that do not use cheek cells.",
+"points": "1. Gently rub the inside of your own cheek with a clean, sterile cotton bud. | 2. Smear the bud across the centre of a clean slide in a thin layer. | 3. Immediately put the used bud into the beaker of disinfectant to prevent spreading infection. | 4. Add one or two drops of methylene blue and leave for one to two minutes. | 5. Lower a coverslip at 45° and blot the excess with filter paper. | 6. Prepare an unstained slide with a drop of water, as the control. | 7. Examine under low power, then high power. Look for flat, separate cells, avoiding clumps, which are hard to interpret. Make a labelled pencil drawing and record the magnification. | Alternative where a school does not use cheek cells: a prepared (commercial) slide of human cheek cells or another animal tissue, examined in the same way."
+},
+{
+"block": 4,
+"h": "Investigation: optional extension to show chloroplasts",
+"b": "Onion bulb cells have no chloroplasts (the green structures where photosynthesis happens), so this optional extension uses a leaf instead.",
+"points": "Mount a single leaf of a moss or of Elodea (Canadian pondweed) in a drop of water, without stain. These leaves are only one or two cells thick, so light passes through them. | The green chloroplasts are visible without any stain, which onion bulb cells do not have."
+},
+{
+"block": 5,
+"h": "Investigation: expected results from the light microscope",
+"b": "The stains make the nucleus and cytoplasm stand out, and the shape of the cells tells you whether they are plant or animal. You should be able to describe what each slide looks like and explain why.",
+"points": "Onion epidermis: cells are regular, brick-shaped or rectangular, and fitted closely together in rows. Each cell is outlined by a clear, rigid cell wall. | In onion cells the nucleus is stained yellow-brown by iodine and is often seen near the edge of the cell. The cytoplasm stains pale yellow and forms a thin layer pushed to the edge by a large central vacuole (a fluid-filled sac), which looks clear. | Onion cells have no chloroplasts, because the bulb grows underground and does not photosynthesise. | Cheek cells: cells are flat and irregular in shape, rounded or many-sided, lying singly or in small overlapping groups. Each has a cell membrane but no cell wall. | In cheek cells the nucleus is small, central and stained dark blue, and the cytoplasm stains pale blue. There is no large vacuole and no chloroplasts. | Unstained controls: the cells are almost transparent. The onion cell walls "
+},
+{
+"block": 6,
+"h": "Investigation: secondary data from SEM images",
+"b": "Secondary data is information collected by someone else, here scanning electron microscope (SEM) images. They reveal detail the light microscope cannot, but they have limits of their own. You also need to be able to work out real cell size from an image.",
+"points": "Sources: published SEM images (micrographs) of onion epidermis, of cheek (epithelial) cells, and of other cells, from textbooks or reputable scientific image libraries. Each has a scale bar or magnification. Record the source of each image so others can check it. | What SEM images add: a three-dimensional view of the cell surface, at much higher magnification and resolution (the ability to separate fine detail) than the light microscope. | For example, SEM images show the regular, box-like shape of the onion cells and the outlines of their walls, and the flat, thin, overlapping shape of cheek cells and the texture of their surfaces. | Limits of SEM images: they show surfaces only, not internal organelles, which need TEM (transmission electron microscope) images. They show dead, metal-coated cells, so preparation can create artefacts (features that are not really in the living cell). Any "
+},
+{
+"block": 7,
+"h": "Investigation: conclusion and relating structure to function",
+"b": "Your results can now be compared with the hypothesis. The differences between the two cell types fit what each cell does, so you should be able to link structure to function.",
+"points": "Both cell types have a cell membrane, cytoplasm and a nucleus, so both are eukaryotic (their DNA is enclosed in a nucleus). | The onion cells have a cell wall, which gives their fixed, regular shape and support, and a large vacuole, which keeps the cell turgid (firm and full of water). The cheek cells have neither, so they have a flexible, irregular shape. This supports the hypothesis. | The cheek cells are lining (epithelial) cells: flat and thin, forming a protective layer that is continually rubbed off and replaced, which is why they come away easily. | The onion epidermis is a protective outer layer of tightly fitting cells with strong walls. | The onion has no chloroplasts because the bulb is a food store, not a photosynthetic organ."
+},
+{
+"block": 8,
+"h": "Investigation: sources of error and improvements",
+"b": "Slide preparation is fiddly, and small mistakes give misleading images. For each problem, know what you would see and how to fix it.",
+"points": "Air bubbles (black-edged circles) can be mistaken for cells or can hide them. Lower the coverslip at 45°. | Folded or overlapping tissue, or a thick smear, makes cells hard to see because light cannot pass through. Use a flat piece of epidermis one cell layer thick, and a thin smear. | Too much stain darkens everything and hides detail; too little gives poor contrast. Use one or two drops and blot the excess. | The specimen drying out under the lamp distorts the cells. Add a drop of water at the edge of the coverslip. | Poor focus or wrong light settings: focus with the fine focus at high power and adjust the diaphragm (which controls how much light reaches the specimen). | Drawings depend on the observer, so compare them with other students' slides and with the SEM images. Examine several cells and several fields of view, not just one, so your conclusion does not rest on a single unusua"
+}
+]
+}
+]
+}

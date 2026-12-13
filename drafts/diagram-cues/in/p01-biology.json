@@ -1,0 +1,896 @@
+{
+"subject": "biology",
+"styleExamples": {
+"biology": [
+"Diagram: the cycle drawn as a loop with arrows. Labels: observation, question, hypothesis, prediction, experiment, data analysis, conclusion, repeat and check. Arrow from “hypothesis rejected” back to “new hypothesis”; “publish and peer review” leading out to “theory or law”.",
+"Diagram: one nucleotide drawn as a circle (phosphate) joined to a pentagon (sugar) joined to a rectangle (base), labelled phosphate, deoxyribose or ribose, and nitrogenous base."
+]
+},
+"subsections": [
+{
+"id": "bio11-s1",
+"title": "Chromosome structure and genes",
+"newDiagrams": [
+{
+"what": "Two parents' homologous chromosome pairs with alleles, one diagram per parent",
+"auditNote": "Higher 2022 Q13(c)(ii) draw; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2022 — Section C — Q13 (c)(ii): Draw two diagrams, one per parent, each showing two pairs of homologous chromosomes (one pair carries the colour gene, the other pair carries the shape gene; the chromosomes are drawn the same way in both parents). Mark the locus (same position on both chromosomes of a pair) and write the alleles at the matching loci. Parent 1 is labelled homozygous dominant (FFDD): both chromosomes of the colour pair carry F, both chromosomes of the shape pair carry D. Parent 2 is labelled homozygous recessive "
+],
+"blocks": [
+{
+"block": 0,
+"h": "What a chromosome is",
+"b": "A chromosome is DNA together with protein, and it carries genes in a fixed linear order. Knowing what it is made of, how it looks in a resting and a dividing cell, and how big it is explains why cells need to pack their DNA.",
+"points": "A chromosome is a single, very long molecule of DNA together with proteins. It is found in the nucleus of a eukaryotic cell (a cell with a nucleus) and carries many genes in a fixed linear order along its length. | Chromatin is the name for the DNA and protein material of the chromosomes when the cell is not dividing. The chromosomes are then long, thin and uncoiled, spread through the nucleus, so they cannot be seen as separate threads. | Before a cell divides, the chromatin coils and folds up tightly (condenses), so each chromosome becomes short and thick and is visible under the light microscope when stained. In other words, chromatin and chromosomes are the same material in two states. | Human body cells are diploid (two sets of chromosomes), with 46 chromosomes in 23 pairs: 22 pairs of autosomes (chromosomes that are not sex chromosomes) and one pair of sex chromosomes, XX in female"
+},
+{
+"block": 1,
+"h": "Histones and how DNA is packed (Higher Level only)",
+"b": "Histones are the proteins that pack eukaryotic DNA into a small space. Without them, about 2 m of DNA per cell could not fit in the nucleus or be moved safely when the cell divides.",
+"points": "Histones are small proteins around which the DNA of a eukaryotic chromosome is wound. They are positively charged, while the phosphate groups of the DNA backbone are negatively charged, so DNA binds tightly to them. | The DNA wraps nearly twice around a core of eight histone proteins, forming a bead called a nucleosome. Nucleosomes are joined by short stretches of linker DNA, like beads on a string. | The string of nucleosomes coils and loops further, and before division it condenses into the visible chromosome. | Histones do three jobs: they pack a very long DNA molecule into a small nucleus, they protect the DNA and keep it untangled during division, and they help control which genes can be read. | DNA wound tightly around histones cannot be reached by the enzymes that read genes, so those genes are switched off; loosely packed regions are active, which means their genes can be read. |"
+},
+{
+"block": 2,
+"h": "Chromatids and the centromere (Higher Level only)",
+"b": "Before a cell divides it copies its DNA, so each chromosome ends up as two joined copies. Chromatids and the centromere are the names for those copies and for the point that holds them together.",
+"points": "Before a cell divides, each chromosome's DNA is copied, a process called replication. The two identical copies stay joined together; each copy is a chromatid. There is more on this in DNA replication and mitosis in the cell cycle. | A replicated chromosome therefore consists of two identical sister chromatids, each containing one complete DNA molecule with the same genes and the same alleles (versions of a gene). | The centromere is the constricted (narrowed) region of a chromosome where the two sister chromatids are held together. Spindle fibres (protein threads that move chromosomes in division) attach at the centromere and pull the chromatids apart to opposite poles of the cell. | Once separated, each chromatid is a chromosome in its own right. | The centromere is in a fixed position for each chromosome, dividing it into two arms of equal or different length, so it is not always in th"
+},
+{
+"block": 3,
+"h": "The role of a gene",
+"b": "A gene is the unit of heredity, the piece of information that is passed on from cell to cell and parent to offspring. Genes sit at fixed places on chromosomes and, through the proteins they code for, control traits.",
+"points": "A gene is a section of DNA on a chromosome that codes for a protein. This means a chromosome is not simply a string of genes: genes are sections of its DNA. | Each gene has a fixed position on a particular chromosome, called its locus (plural loci). The locus of a gene is the same in every member of a species. | A gene carries the information to make one protein, although some genes code instead for RNA molecules that are used directly, such as ribosomal RNA and transfer RNA. So not every gene codes for a protein. | Through the protein it codes for, a gene controls a trait (a characteristic of the organism). The gene is copied and passed to daughter cells in division and to offspring in gametes (sex cells). | Humans have about 20,000 protein-coding genes spread across the 23 kinds of chromosome; each chromosome carries hundreds to thousands of genes. | Because homologous chromosomes carr"
+},
+{
+"block": 4,
+"h": "Coding and non-coding DNA",
+"b": "Most of the DNA in a human cell does not code for protein. Separating the small coding part from the large non-coding part shows that a chromosome is far more than a list of protein recipes.",
+"points": "Coding DNA is DNA whose base sequence is used to make a protein: the protein-coding parts of genes. Only about 1–2% of human DNA is coding DNA. | Non-coding DNA is all DNA that does not code for protein, about 98% of the human genome. It includes several kinds of sequence, listed in the next points. | Regulatory sequences beside genes act as switches, controlling when, where and how much a gene is expressed (used to make its product). | Genes for functional RNA (rRNA and tRNA) are non-coding DNA, as are introns, the non-coding sections within genes, which are copied into mRNA but removed before it is used to make protein. | Repeated sequences, such as the DNA at centromeres and at the ends of chromosomes (telomeres), protect the chromosome and help it divide correctly. Some non-coding DNA has a function that is still unknown. | Non-coding DNA was once called 'junk DNA', but much of it is"
+}
+]
+},
+{
+"id": "bio11-s11",
+"title": "Sex-linked traits",
+"newDiagrams": [
+{
+"what": "Sex chromosome pair for each parent showing X-linked alleles",
+"auditNote": "Higher 2023 Q13(c)(ii) draw; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2023 — Section C — Q13 (c)(ii): Draw one pair of sex chromosomes for each parent, showing the allele at the same position (locus) on the X. Parent 1 (labelled FEMALE, heterozygous carrier): two X chromosomes (XX), one X carrying N and the other X carrying n at the same position. Parent 2 (labelled MALE, non-sufferer): one X chromosome carrying N and one smaller Y chromosome with no allele. Labels: female (XX), male (XY), X, Y, allele N, allele n (at the locus on the X only)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "What sex-linkage is (Higher Level only)",
+"b": "Some genes sit on the sex chromosomes rather than on the other chromosomes, and this changes how they are inherited. Because males and females carry different sex chromosomes, the same allele can have a different effect in each sex.",
+"points": "Sex-linked genes are almost all on the X chromosome (X-linked), because the Y carries very few genes. | A sex-linked trait is a trait controlled by such a gene. The Y has no matching allele for most X-linked genes, so in males the X-linked gene has no second copy to pair with. | Females (XX) have two copies of each X-linked gene, so they can be homozygous (two identical alleles) or heterozygous (two different alleles). | A heterozygous female with one recessive allele is a carrier (she carries the allele but does not show the trait), because her dominant allele masks it. | Males (XY) have only one copy, so whatever allele their single X carries is expressed, with no second allele to mask it. | This is why a male cannot be a carrier, and why one recessive allele is enough for him to show the trait. | X-linked recessive conditions are therefore much more common in males than in females. | "
+},
+{
+"block": 1,
+"h": "How a father and a mother pass on X-linked alleles (Higher Level only)",
+"b": "To predict who inherits an X-linked allele, follow the sex chromosomes. A child's sex is decided by the sex chromosome the father contributes, and that also decides where the X-linked allele comes from.",
+"points": "A father passes his X to all his daughters and his Y to all his sons. | So an affected father never passes an X-linked condition to his sons, because sons get his Y, which carries no allele for the gene. | All his daughters are at least carriers, because each receives his X with the recessive allele. | A son's X-linked allele always comes from his mother, since his only X is the one she gave him."
+},
+{
+"block": 2,
+"h": "Symbols for X-linked alleles (Higher Level only)",
+"b": "Genetics questions use a fixed way of writing X-linked genotypes so that the sex and the alleles are both clear at a glance.",
+"points": "Write the allele as a superscript on the X, and the Y with no allele, because the Y has no matching allele for these genes. | Colour blindness: Xᴮ = normal colour vision, Xᵇ = colour blind. Haemophilia: Xᴴ = normal clotting, Xʰ = haemophilia. | Colour-blindness genotypes: female XᴮXᴮ (normal), XᴮXᵇ (carrier), XᵇXᵇ (colour blind); male XᴮY (normal), XᵇY (colour blind). | Use the letters a question gives."
+},
+{
+"block": 3,
+"h": "Red-green colour blindness (Higher Level only)",
+"b": "Red-green colour blindness is the standard example of an X-linked recessive condition, and the one most often used in crosses.",
+"points": "Red-green colour blindness is an X-linked recessive condition in which a person has difficulty telling red and green apart. | The genes for the red- and green-sensitive light-absorbing pigments of the cone cells of the retina (the colour-detecting cells at the back of the eye) are on the X chromosome. The recessive allele gives a pigment that is missing or works abnormally. | It affects about 1 in 12 men (8%) and about 1 in 200 women (0.5%) of northern European ancestry. The difference fits the pattern that males need only one recessive allele. | It is detected with coloured-dot test charts (Ishihara plates). | It is not treatable, but most people adapt to it."
+},
+{
+"block": 4,
+"h": "Haemophilia (Higher Level only)",
+"b": "Haemophilia is the second named X-linked recessive condition. It shows how a single faulty gene can affect the whole body, because it removes one step in blood clotting.",
+"points": "Haemophilia is an X-linked recessive condition in which blood does not clot properly because a clotting protein is missing or faulty. | Haemophilia A lacks clotting factor VIII; haemophilia B lacks factor IX. | Bleeding after injury lasts much longer, and bleeding can occur into joints and muscles. | Haemophilia A affects about 1 in 5,000 male births. | It is treated by injections of the missing clotting factor, now mostly produced by genetically engineered cells. There is more on this in Genetic engineering."
+},
+{
+"block": 5,
+"h": "A historical example: Queen Victoria (Higher Level only)",
+"b": "Haemophilia in European royal families is a well-known real case of an X-linked allele passing through carrier daughters to affected grandsons.",
+"points": "Queen Victoria (1819–1901) was a carrier of haemophilia. | Her son Leopold had haemophilia. Through two of her daughters, who were carriers, it passed into the royal families of Russia (Tsarevich Alexei, son of Tsar Nicholas II) and Spain."
+},
+{
+"block": 6,
+"h": "Duchenne muscular dystrophy (Higher Level only)",
+"b": "Haemophilia and colour blindness are not the only X-linked recessive conditions. A third example is useful when a question asks for one other than haemophilia.",
+"points": "Duchenne muscular dystrophy is another X-linked recessive condition, caused by a lack of the muscle protein dystrophin, which causes progressive muscle weakness (muscles get steadily weaker over time). | It is almost always in boys, which fits the pattern for X-linked recessive conditions."
+},
+{
+"block": 7,
+"h": "Carrier female × normal male (Higher Level only)",
+"b": "A mother who is a carrier of colour blindness has a partner with normal vision, so we can work out what their children could inherit.",
+"points": "Parents' phenotypes: normal-vision (carrier) female × normal-vision male. | Parents' genotypes: carrier female XᴮXᵇ × normal male XᴮY. | Gametes (each carries one sex chromosome with its allele): carrier female Xᴮ, Xᵇ × normal male Xᴮ, Y. | Punnett square: XᴮXᴮ, XᴮY / XᴮXᵇ, XᵇY. | Offspring genotypes and phenotypes: 1 normal female (XᴮXᴮ) : 1 carrier female (XᴮXᵇ) : 1 normal male (XᴮY) : 1 colour-blind male (XᵇY). | Half the sons are expected to be colour blind and half the daughters carriers; no daughters are colour blind, because every daughter gets the father's normal Xᴮ. 25% of all children are colour blind. | Diagram: the Punnett square for this cross, with the mother's gametes Xᴮ and Xᵇ on one side and the father's Xᴮ and Y on the other, each box labelled with genotype and phenotype (normal female, carrier female, normal male, colour-blind male)."
+},
+{
+"block": 8,
+"h": "Normal female × affected male (Higher Level only)",
+"b": "Here the father has haemophilia and the mother has two normal alleles. This cross shows what an affected father passes on.",
+"points": "Parents' phenotypes: normal female × affected male. | Parents' genotypes: normal female XᴴXᴴ × affected male XʰY. | Gametes: normal female Xᴴ × affected male Xʰ, Y. | Offspring: XᴴXʰ (carrier daughters) and XᴴY (normal sons), 1 : 1. | All daughters are carriers, because each gets the father's Xʰ. No children have haemophilia, because the sons get his Y and the mother's normal Xᴴ."
+},
+{
+"block": 9,
+"h": "Carrier female × colour-blind male (Higher Level only)",
+"b": "When both parents contribute a recessive allele, a daughter can be affected. This cross shows how that happens.",
+"points": "Parents' phenotypes: carrier female × colour-blind male. | Parents' genotypes: carrier female XᴮXᵇ × colour-blind male XᵇY. | Gametes: carrier female Xᴮ, Xᵇ × colour-blind male Xᵇ, Y. | Offspring: XᴮXᵇ (carrier female), XᵇXᵇ (colour-blind female), XᴮY (normal male), XᵇY (colour-blind male), 1 : 1 : 1 : 1. | Half the daughters and half the sons are colour blind. This is how a colour-blind daughter can arise: she inherits Xᵇ from both her mother and her father."
+},
+{
+"block": 10,
+"h": "Affected female × normal male (Higher Level only)",
+"b": "This cross reverses the sexes of the affected parent. It shows that an affected mother passes the condition to every son.",
+"points": "Parents' phenotypes: affected female × normal male. | Parents' genotypes: affected female XʰXʰ × normal male XᴴY. | Gametes: affected female Xʰ × normal male Xᴴ, Y. | Offspring: XᴴXʰ (carrier daughters) and XʰY (sons with haemophilia). | All sons are affected, because their only X comes from the mother; all daughters are carriers, because they also get the father's normal Xᴴ. | Females with haemophilia are very rare; this cross is used to show the pattern."
+},
+{
+"block": 11,
+"h": "Reading a pedigree (Higher Level only)",
+"b": "A pedigree shows how a trait passes through several generations of a family. Before you can use one, you need to know what its symbols and lines mean.",
+"points": "A pedigree is a family-tree diagram showing which members of a family have a trait. | Symbols: square = male; circle = female; shaded = affected; half-shaded (or a dot in the centre) = carrier. | A horizontal line joining a male and a female = parents; a vertical line down to a horizontal line = their children, in birth order from left to right. | Generations are numbered I, II, III and individuals 1, 2, 3 within each, so every person can be named, for example II-2."
+},
+{
+"block": 12,
+"h": "Signs of an X-linked recessive trait in a pedigree (Higher Level only)",
+"b": "Four features of a pedigree point to an X-linked recessive trait. Each follows from the rules on how X chromosomes are passed on.",
+"points": "Many more affected males than females, because a male needs only one recessive allele. | Affected males usually have unaffected parents, because the mother is a carrier. | The trait can skip a generation, passing from an affected man through his carrier daughters to his grandsons. | It is never passed from father to son, because a son gets his father's Y, not his X."
+},
+{
+"block": 13,
+"h": "Solving a pedigree step by step (Higher Level only)",
+"b": "To give the genotype of a named person, or the chance that a child is affected or a carrier, work through the pedigree in a fixed order. This starts with the people whose genotype is certain.",
+"points": "1. Write XY for every male and XX for every female. | 2. Fill in the alleles of affected males (XʰY) and unaffected males (XᴴY), which follow directly from their phenotype. | 3. Any daughter of an affected male is at least a carrier; any mother of an affected son is a carrier or affected. | 4. Use these to fill in the remaining females. | 5. Then work any further cross with a Punnett square. | Diagram: a three-generation X-linked recessive pedigree. Generation I: normal man, carrier woman. Generation II: affected son, normal son, carrier daughter, normal daughter. Generation III: the carrier daughter's children with a normal man, including an affected grandson. Label symbols and generations."
+},
+{
+"block": 14,
+"h": "Y-linked traits (Higher Level only)",
+"b": "Genes on the Y chromosome follow a different pattern from X-linked genes, because only males have a Y.",
+"points": "Genes on the Y chromosome (for example SRY) are passed only from father to son and are found only in males. There is more on SRY in Sex determination."
+}
+]
+},
+{
+"id": "bio11-s8",
+"title": "Dihybrid crosses",
+"newDiagrams": [
+{
+"what": "Two parents' homologous chromosome pairs with alleles, one diagram per parent",
+"auditNote": "Higher 2022 Q13(c)(ii) draw; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2021 — Section C — Q12 (b)(iv): Cross: RrYy (round yellow) x rryy (wrinkled green).\nGametes of the heterozygous plant: RY, Ry, rY, ry. Gametes of the homozygous recessive plant: ry only.\nPunnett square (4 gametes of RrYy across the top, ry down the side):\n          RY      Ry      rY      ry\nry     RrYy    Rryy    rrYy    rryy\nOffspring: 1 RrYy (round yellow) : 1 Rryy (round green) : 1 rrYy (wrinkled yellow) : 1 rryy (wrinkled green) = 1:1:1:1 ratio. This matches the results of about 115 : 114 : 115 : 116.",
+"LC Biology Higher 2022 — Section C — Q13 (c)(ii): Draw two diagrams, one per parent, each showing two pairs of homologous chromosomes (one pair carries the colour gene, the other pair carries the shape gene; the chromosomes are drawn the same way in both parents). Mark the locus (same position on both chromosomes of a pair) and write the alleles at the matching loci. Parent 1 is labelled homozygous dominant (FFDD): both chromosomes of the colour pair carry F, both chromosomes of the shape pair carry D. Parent 2 is labelled homozygous recessive "
+],
+"blocks": [
+{
+"block": 0,
+"h": "What a dihybrid cross is (Higher Level only)",
+"b": "A monohybrid cross follows one gene. A dihybrid cross follows two genes at once, which is how you predict offspring when two traits are inherited together.",
+"points": "A dihybrid cross follows the inheritance of two different traits (two genes) at the same time, e.g. seed shape and seed colour in peas. | “Unlinked” means the two genes are on different chromosomes, so they assort independently (are sorted into gametes without affecting each other) and every combination of their alleles is equally likely in the gametes. There is more on genes on the same chromosome in Linkage. | Key for the worked examples: R = round seed, r = wrinkled; Y = yellow seed, y = green. Capital letters are dominant alleles (the version that shows when present), lower case are recessive. | A genotype always has two letters for each gene (four letters in all), written with the two alleles of one gene together and the dominant first: RrYy, not RYry. Keeping each gene's pair together stops you mixing the genes up."
+},
+{
+"block": 1,
+"h": "Working out the gametes (Higher Level only)",
+"b": "Before you can fill in a Punnett square you need the gametes (sex cells) each parent can make. This is a short method you can use on any two-gene genotype.",
+"points": "Each gamete gets one allele of each gene, so every gamete has two letters, one for each gene; never two of the same gene: RY, not Rr. | Method: pair each allele of the first gene with each allele of the second gene. | For RrYy: R with Y, R with y, r with Y, r with y, giving RY, Ry, rY, ry, in equal numbers. This equal mixing is the Law of Independent Assortment: the alleles of one gene are sorted into gametes independently of the other gene. | The number of gamete types depends on how many genes are heterozygous (have two different alleles): RRYY gives one type (RY); RRYy gives two (RY, Ry); Rryy gives two (Ry, ry). | RrYy, heterozygous for both genes, gives four (RY, Ry, rY, ry); rryy gives one (ry). Write each different gamete once, however many times it could be made."
+},
+{
+"block": 2,
+"h": "P to F1 (Higher Level only)",
+"b": "The first step in Mendel's style of cross is to breed two pure lines together. The offspring, the F1 (first filial) generation, are all identical, which sets up the F2.",
+"points": "Parents' phenotypes (the visible traits): round yellow × wrinkled green (both true-breeding, meaning homozygous, so they always pass on the same alleles). | Parents' genotypes: RRYY × rryy, so each parent is homozygous for both genes. | Gametes: RY × ry, because each parent has only one type of gamete. | F1 genotype: all RrYy, as every offspring gets one dominant and one recessive allele of each gene. | F1 phenotype: all round yellow (both dominant traits), because the dominant alleles hide the recessive ones."
+},
+{
+"block": 3,
+"h": "F1 × F1 to F2 (Higher Level only)",
+"b": "Crossing two F1 plants is the core dihybrid cross. Both parents are heterozygous for both genes, so each makes four types of gamete and the Punnett square (a grid showing every possible gamete pairing) is 4 × 4.",
+"points": "Parents (F1): round yellow × round yellow. Genotypes: RrYy × RrYy, so both are heterozygous for both genes. | Gametes: RY, Ry, rY, ry × RY, Ry, rY, ry. | Punnett square: 4 × 4 = 16 boxes, each a 1/16 chance, because every gamete pairing is equally likely. | Punnett square, row by row (gametes RY, Ry, rY, ry across the top and down the side). Row 1 (gamete RY): RRYY, RRYy, RrYY, RrYy. Row 2 (gamete Ry): RRYy, RRyy, RrYy, Rryy. | Row 3 (gamete rY): RrYY, RrYy, rrYY, rrYy. Row 4 (gamete ry): RrYy, Rryy, rrYy, rryy. | F2 genotypes (nine kinds): 1 RRYY, 2 RRYy, 2 RrYY, 4 RrYy, 1 RRyy, 2 Rryy, 1 rrYY, 2 rrYy, 1 rryy (total 16). Count repeated genotypes from the squares to get these numbers."
+},
+{
+"block": 4,
+"h": "F2 phenotypes and the 9 : 3 : 3 : 1 ratio (Higher Level only)",
+"b": "The 16 boxes contain nine genotypes but only four phenotypes, because a dominant allele hides the recessive one. Counting those phenotypes gives the famous dihybrid ratio.",
+"points": "F2 phenotypes: 9 round yellow (at least one R and at least one Y) : 3 round green (at least one R, yy) : 3 wrinkled yellow (rr, at least one Y) : 1 wrinkled green (rryy). | The ratio 9 : 3 : 3 : 1 is the signature of a dihybrid F2 with two unlinked genes, each with complete dominance (the heterozygote looks the same as the dominant homozygote). There is more on Mendel's F2 counts, close to this ratio, in Mendel's Laws."
+},
+{
+"block": 5,
+"h": "Why new combinations appear (Higher Level only)",
+"b": "Look at the F2 phenotypes against the original parents. Some combinations of traits appear that neither the P nor the F1 plants showed.",
+"points": "Two of the four F2 phenotypes (round green and wrinkled yellow) are new combinations, found in neither the P nor the F1 generation. | They appear because the genes assort independently, so any seed shape allele can end up with any seed colour allele. They are a source of variation in offspring. | Diagram: the full 4 × 4 Punnett square of the F1 × F1 cross, with gametes labelled on both sides, and the boxes coloured or marked by phenotype (9 round yellow, 3 round green, 3 wrinkled yellow, 1 wrinkled green)."
+},
+{
+"block": 6,
+"h": "Checking with multiplied probabilities (Higher Level only)",
+"b": "A 16-box square is slow and easy to miscount. Because the two genes are independent, you can work out each gene separately and multiply, which gives a quick check.",
+"points": "Because the genes are independent, the dihybrid result is the two monohybrid results multiplied. | Rr × Rr gives 3/4 round and 1/4 wrinkled; Yy × Yy gives 3/4 yellow and 1/4 green, so each gene is treated as its own monohybrid cross. | So round yellow = 3/4 × 3/4 = 9/16, round green = 3/4 × 1/4 = 3/16, wrinkled yellow = 3/16, wrinkled green = 1/4 × 1/4 = 1/16. | Use this to check a Punnett square; show the full square in an exam answer when asked for a genetic cross."
+},
+{
+"block": 7,
+"h": "Dihybrid test cross: double heterozygote × double homozygous recessive (Higher Level only)",
+"b": "A test cross crosses an individual showing the dominant traits with one that is homozygous recessive for both genes. The recessive parent makes only one type of gamete, so the offspring reveal exactly which gametes the other parent makes.",
+"points": "Round yellow (RrYy) × wrinkled green (rryy) is the dihybrid test cross. | Gametes: RY, Ry, rY, ry × ry, because rryy can only make ry. | Offspring genotypes: RrYy, Rryy, rrYy, rryy (1 : 1 : 1 : 1). | Phenotypes: 1 round yellow : 1 round green : 1 wrinkled yellow : 1 wrinkled green (25% each), because each of the four gametes has a 1/4 chance. | A 1 : 1 : 1 : 1 result shows that the dominant-looking parent was heterozygous for both genes and that the genes assort independently. There is more on the same cross with linked genes in Linkage. | The same pattern with other traits: in peas with tall (T) dominant to dwarf (t) and yellow (Y) dominant to green (y), TtYy × ttyy gives 1 tall yellow (TtYy) : 1 tall green (Ttyy) : 1 dwarf yellow (ttYy) : 1 dwarf green (ttyy)."
+},
+{
+"block": 8,
+"h": "Dihybrid cross: double heterozygote × single heterozygote (Higher Level only)",
+"b": "Not every cross has two double heterozygotes. Here one parent is heterozygous for only one gene, so it makes just two gamete types and the square is 4 × 2.",
+"points": "Round yellow × round green: RrYy × Rryy, so the second parent is homozygous recessive for colour and heterozygous for shape. | Gametes: RY, Ry, rY, ry × Ry, ry. | Punnett square: 4 × 2 = 8 boxes; column Ry: RRYy, RRyy, RrYy, Rryy; column ry: RrYy, Rryy, rrYy, rryy. | Phenotypes: 3 round yellow : 3 round green : 1 wrinkled yellow : 1 wrinkled green (3 : 3 : 1 : 1). | Check: 3/4 round × 1/2 yellow = 3/8 round yellow, matching the 3 round yellow out of 8 boxes."
+},
+{
+"block": 9,
+"h": "Dihybrid cross with incomplete dominance (Higher Level only)",
+"b": "When one gene shows incomplete dominance, the heterozygote has a blend in between the two homozygotes. This changes the phenotype count but the method for crossing two genes stays the same.",
+"points": "Snapdragons: tall (T) is dominant to dwarf (t); red (R) and white (W) flower colour show incomplete dominance (RW = pink). | Parents' phenotypes: homozygous dwarf red × tall pink (heterozygous for height). Parents' genotypes: ttRR × TtRW. | Gametes: tR × TR, TW, tR, tW, because the ttRR parent can only make tR while the TtRW parent makes four types. | Offspring: TtRR (tall, red), TtRW (tall, pink), ttRR (dwarf, red), ttRW (dwarf, pink), in a 1 : 1 : 1 : 1 ratio. | So 50% of the offspring have pink flowers (two of four genotypes) and 50% are tall. | To the second generation: TTRR × ttWW gives an F1 of all TtRW (tall pink). | F1 × F1 gives 3 tall red : 6 tall pink : 3 tall white : 1 dwarf red : 2 dwarf pink : 1 dwarf white (out of 16). | These are found by multiplying 3/4 tall and 1/4 dwarf by 1/4 red, 1/2 pink and 1/4 white, because the two genes are independent."
+}
+]
+},
+{
+"id": "bio13-s1",
+"title": "Enzymes as catalysts",
+"newDiagrams": [
+{
+"what": "Rate-against-variable graph, line lying on the x-axis at zero rate",
+"auditNote": "Higher 2022 Q9(b)(vi)2 draw; no rate-graph cue here"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2022 — Section B — Q9 (b)(vi)2: Draw a dashed line on the same axes lying on, or very close to, the x-axis, because at 60 °C the enzymes are denatured so there is little or no photosynthesis at any light intensity or CO2 concentration."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Catalysts and enzymes: what they are",
+"b": "Cells carry out thousands of chemical reactions, and left alone most of them would be far too slow to keep a cell alive. Catalysts speed reactions up, and enzymes are the catalysts that living things make for themselves.",
+"points": "A catalyst is a substance that speeds up a chemical reaction without being used up or permanently changed by it, so it can be used again and again. | A catalyst does not change which products form or how much product is made in the end; it only makes the reaction reach that point faster. | An enzyme is a biological catalyst: a catalyst made by a living cell. | Almost all enzymes are globular proteins (proteins folded into a compact, rounded ball), folded into a precise three-dimensional shape. That shape decides what the enzyme can do. There is more on protein structure in Structures of biomolecules. | Because enzymes are proteins, they are made at ribosomes (the tiny structures in a cell where proteins are built), following the instructions in a gene (the length of DNA that codes for the protein)."
+},
+{
+"block": 1,
+"h": "Properties of enzymes",
+"b": "Because an enzyme is a protein that is reused rather than consumed, it has a set of properties that follow from that.",
+"points": "Enzymes are needed only in small amounts, because each molecule is reused many times; catalase, among the fastest, breaks down millions of hydrogen peroxide molecules per second. | Enzymes are unchanged at the end of the reaction, which is why the same molecule can start work on another substrate straight away. | Enzymes are specific: each acts on one reaction or one type of reaction, because only a substrate of the right shape fits the enzyme's active site (the region where the substrate binds). | Enzyme activity is affected by temperature and pH, and enzymes are denatured (their shape is changed so that they stop working) by heat and by extremes of pH. There is more on this in Investigation: rate of enzyme activity."
+},
+{
+"block": 2,
+"h": "Naming enzymes and where they work",
+"b": "Enzyme names usually give away the job the enzyme does. Enzymes also work in different places, depending on whether their job is inside or outside the cell.",
+"points": "Most enzyme names end in -ase, and many are named after their substrate (the molecule the enzyme acts on), so the name tells you the job: maltase acts on maltose, lipase on lipids, protease on proteins, sucrase on sucrose. | Some older names, such as pepsin and trypsin, don't follow this rule, so don't assume that every enzyme name ends in -ase. | Most enzymes work inside the cell that made them (intracellular), for example the enzymes of respiration (releasing energy from food) in the cytoplasm and mitochondria and of photosynthesis (making food using light) in chloroplasts. | Some enzymes are secreted to work outside the cell (extracellular), for example digestive enzymes released into the gut and the enzymes that fungi and bacteria release onto their food. There is more on this in The Digestive System."
+},
+{
+"block": 3,
+"h": "How enzymes speed up reactions: activation energy",
+"b": "Even a reaction that releases energy overall needs a push to get started. An enzyme works by making that push smaller, not by adding energy.",
+"points": "Activation energy is the minimum energy that reacting molecules need before a reaction can start: the energy needed to break or strain existing bonds. | Think of activation energy as an energy hill that must be climbed even when the reaction releases energy overall. | Without a catalyst, most reactions of metabolism (the chemical reactions of life) have such a high activation energy that, at body temperature (37 °C), they would happen far too slowly to keep a cell alive. | Heating would supply the energy, but high temperatures would damage cells and their proteins, so heating is not an option for living things. | An enzyme provides an alternative route for the reaction with a lower activation energy, so many more molecules have enough energy to react at the temperature of the cell, and the reaction is many times faster. | The overall energy change of the reaction (energy released or take"
+},
+{
+"block": 4,
+"h": "Substrate and active site",
+"b": "Every enzyme reaction has two partners: the enzyme and the molecule it works on. One small region of the enzyme does the work, and its shape is what makes the enzyme selective.",
+"points": "The substrate is the molecule an enzyme acts on; the products are the molecules made. | Example: catalase acts on its substrate hydrogen peroxide: 2H₂O₂ → 2H₂O + O₂. | The active site is a small region of the enzyme, a pocket or groove on its surface, where the substrate binds and the reaction takes place. | The active site's shape, and the chemical charges in it, are complementary to the substrate, meaning the two fit together like matching pieces. | The active site is a part of the enzyme, not of the substrate. The substrate's shape is complementary to the active site, not the same as it."
+},
+{
+"block": 5,
+"h": "How enzymes work: the enzyme–substrate complex",
+"b": "Once the substrate meets the active site, the reaction follows three steps. Together they make the active-site (lock-and-key) model of enzyme action.",
+"points": "1. The substrate collides with the enzyme and binds to the active site, forming an enzyme–substrate complex (the enzyme and substrate joined together). | Enzyme and substrate molecules meet by random movement, so anything that increases collisions (more substrate, more enzyme, higher temperature) increases the rate, up to a point. | 2. While the substrate is held in the active site, the enzyme lowers the activation energy, for example by straining the bonds that must break, or by holding two substrate molecules close together in the right position to react. | The substrate is then converted to products, forming an enzyme–product complex. | 3. The products have a different shape, no longer fit the active site, and are released. | The active site is then free and unchanged, ready to bind another substrate molecule, which is why one enzyme molecule can be used again and again. | In summary:"
+},
+{
+"block": 6,
+"h": "Breaking down and building up: catabolic and anabolic reactions",
+"b": "The same active-site mechanism works whichever way a reaction runs. Metabolism has reactions that break molecules down and reactions that build them up, and enzymes catalyse both.",
+"points": "In catabolic reactions one substrate is split into smaller products, for example amylase splits starch into maltose. | In anabolic reactions two or more substrates are joined into a larger product. For example, DNA polymerase joins nucleotides (the building blocks of DNA) into a new DNA strand when DNA is copied. | Another anabolic example is ATP synthase, which joins ADP and phosphate into ATP, the molecule cells use to carry energy."
+},
+{
+"block": 7,
+"h": "Enzymes as selective catalysts: specificity",
+"b": "A cell contains thousands of different molecules but does not react them all at random. Enzymes are selective: each one picks out its own substrate, and that selectivity comes from the shape of the active site.",
+"points": "Specificity means that each enzyme catalyses only one reaction, or one type of reaction, because only a substrate with the complementary shape fits its active site. | This is what selective catalysts means: amylase digests starch but not protein or fat; pepsin digests protein but not starch. | The lock-and-key model is the simplest explanation: the substrate (the key) fits only the active site (the lock) of the right shape. | The lock-and-key model was later refined to the induced-fit model, in which the active site changes shape slightly as the substrate binds. There is more on this in Enzyme structure and specificity. | Because enzymes are specific, a cell needs thousands of different enzymes, one for each of its reactions, and it can control a reaction by making, or not making, the one enzyme that catalyses it. | Anything that changes the shape of the active site stops the substrate f"
+},
+{
+"block": 8,
+"h": "Why enzymes matter for metabolism",
+"b": "Metabolism is the sum of all the chemical reactions in a living thing. Enzymes make these reactions possible, and they usually work in sequences called pathways.",
+"points": "Every reaction of metabolism is catalysed by its own specific enzyme. | Without enzymes, the reactions that keep cells alive (respiration, photosynthesis, protein synthesis, DNA copying, digestion) would be far too slow at the temperatures and pH inside living things. | Most processes are metabolic pathways: a sequence of reactions, each catalysed by a different enzyme, in which the product of one reaction is the substrate of the next. | Respiration and photosynthesis are such pathways. There is more on this in Respiration and Photosynthesis. | Diagram: a pathway written as A → B → C → D, with enzyme 1, enzyme 2 and enzyme 3 written over the arrows."
+},
+{
+"block": 9,
+"h": "Enzymes control metabolism",
+"b": "Because every step in a pathway needs its own enzyme, a cell controls its chemistry by controlling its enzymes.",
+"points": "A cell controls which reactions happen, and how fast, by switching on or off the genes for particular enzymes and by activating or inhibiting enzymes already made. | If one enzyme in a pathway is missing, the pathway stops at that step: its substrate builds up and the later products are not made. | Many enzymes need a non-protein helper to work: a mineral ion (for example magnesium for many enzymes that use ATP) or a coenzyme made from a vitamin. There is more on this in Minerals."
+},
+{
+"block": 10,
+"h": "When enzymes are blocked or missing: poisons and deficiencies",
+"b": "Because each reaction depends on one enzyme, blocking or losing that enzyme has serious effects. Some poisons act this way, and some inherited or common conditions come from a missing enzyme.",
+"points": "Some drugs and poisons work by blocking an enzyme: for example some insecticides and nerve agents inhibit the enzyme that breaks down a neurotransmitter (a chemical messenger between nerve cells). There is more on this in Conduction across the synaptic cleft and its disruption. | Lactose intolerance: many adults make little lactase, the enzyme that digests lactose (milk sugar), so undigested lactose passes to the large intestine, where bacteria ferment it, causing bloating, wind, cramps and diarrhoea. | Lactose-free milk is made using lactase, which digests the lactose in the milk before it is drunk. | Phenylketonuria (PKU): an inherited lack of the enzyme that converts the amino acid phenylalanine into another amino acid (tyrosine), so phenylalanine builds up in the blood and damages the developing brain. | PKU is detected by the heel-prick test given to newborn babies in Ireland, and i"
+}
+]
+},
+{
+"id": "bio16-s2",
+"title": "Mitosis and meiosis",
+"newDiagrams": [
+{
+"what": "Long narrow L.S. of a root tip, rounded tip at bottom",
+"auditNote": "Higher 2020 Q15(c)(i) draw; no cue covers it"
+},
+{
+"what": "Bread mould sporangiophore with sporangium labelled M",
+"auditNote": "Ordinary 2020 Q14(c)(iv) label; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2020 — Section C — Q15 (c)(i): Draw a long, narrow L.S. of a root with a rounded tip at the bottom. The drawing must show: a root cap covering the very tip, with the meristematic region (dividing cells) just behind it, and further back from the tip the region where root hairs grow out from the epidermis (thin outgrowths on both sides). Show the central xylem/vascular core running along the root's length if desired.",
+"LC Biology Ordinary 2020 — Section C — Q14 (c)(iv): Put M on the sporangium (the spore case at the top of the sporangiophore, where the spores are formed)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Mitosis: genetic information stays the same",
+"b": "When a cell divides, its genetic information has to go somewhere. In mitosis the information is passed on unchanged, so the new cells are exact genetic copies of the cell they came from.",
+"points": "Mitosis is nuclear division (division of the nucleus, which holds the chromosomes) that produces two nuclei, each with the same number of chromosomes as the parent nucleus and genetically identical to it. | A diploid cell (one with two sets of chromosomes) gives two diploid cells (2n to 2n). A haploid cell (one with a single set), in organisms that have haploid stages, gives haploid cells (n to n). | Every chromosome is copied exactly before mitosis. During mitosis the two identical copies of each chromosome are separated, so each new nucleus receives one copy of every chromosome. This is one division giving two daughter cells. | Homologous chromosomes (the matching pair, one from each parent) do not pair up in mitosis. There is more on this in 'DNA replication and mitosis in the cell cycle'. | Cells produced by mitosis from one parent cell form a clone: a group of genetically identical "
+},
+{
+"block": 1,
+"h": "Meiosis: genetic information is varied",
+"b": "Sexual reproduction needs cells with half the usual number of chromosomes, and it also produces variety. Meiosis does both: it halves the chromosome number and shuffles the genetic information, so no two cells are alike.",
+"points": "Meiosis is nuclear division that halves the chromosome number, producing four haploid nuclei from one diploid nucleus (2n to n). It involves two divisions, one after the other, after the DNA has been copied once. | In the first division, homologous chromosomes pair up and then separate, one of each pair going to each new cell, so each cell receives one complete set. In the second division the two copies of each chromosome separate. | The four cells differ from each other and from the parent because the homologous pairs line up and separate independently of one another (random, or independent, assortment). Each gamete (sex cell) therefore receives a random mixture of maternal and paternal chromosomes. | With 23 pairs, one person can make 2²³ (more than 8 million) different combinations of chromosomes in their gametes. This is the basis of Mendel's Law of Independent Assortment. There is m"
+},
+{
+"block": 2,
+"h": "Roles in unicellular organisms",
+"b": "A unicellular organism is a single cell, so when it divides it is reproducing. Mitosis gives it a fast way to reproduce, and meiosis gives some of them a way to add variation.",
+"points": "In unicellular eukaryotes (organisms made of one cell with a nucleus) such as Amoeba and yeast, mitosis followed by division of the cell is asexual reproduction: one organism becomes two genetically identical organisms. In yeast this happens by budding. | Asexual reproduction is fast, needs only one parent and passes on a successful set of genes unchanged, so a population can grow quickly when conditions are good. | The drawback is that all the offspring are alike, so one change in conditions, such as a new disease, can affect them all. | Some unicellular eukaryotes also reproduce sexually, using meiosis to produce varied haploid cells, often when conditions become poor. For example, starved diploid yeast cells undergo meiosis to form four haploid spores, which can survive harsh conditions. | The variation from meiosis makes it more likely that some offspring survive a changed environmen"
+},
+{
+"block": 3,
+"h": "Roles in multicellular organisms",
+"b": "A multicellular organism uses mitosis to build and maintain its body, and meiosis only to make cells for sexual reproduction. Keeping these jobs separate matters for what offspring inherit.",
+"points": "Mitosis for growth: a multicellular organism develops from a single cell, the zygote, by repeated mitosis, so every body cell has the same genetic information as the zygote. | In plants, growth by mitosis is concentrated at the tips of roots and shoots (regions called meristems). | Mitosis for repair and replacement: cells that wear out or are damaged are replaced, for example when a cut heals, when skin cells and the cells lining the gut are replaced, and when new blood cells are made in the bone marrow (stem cells there divide by mitosis). | Mitosis for asexual reproduction: some multicellular organisms, including many plants, also reproduce asexually by mitosis, producing clones of the parent. Methods of asexual reproduction in plants are not on the specification. | Meiosis for sexual reproduction takes place only in the reproductive organs. In humans it happens in the testes (forming"
+},
+{
+"block": 4,
+"h": "Mitosis and meiosis compared",
+"b": "Both divisions share machinery but do different jobs. Comparing them point by point shows how mitosis keeps information the same and meiosis varies it.",
+"points": "Similarities: both are nuclear divisions of eukaryotic cells; both follow DNA replication (copying of the DNA) in interphase (the period between divisions); both use a spindle (a structure of fibres) to separate chromosomes; both are followed by cytokinesis (division of the cytoplasm). | Number of divisions and cells: mitosis has one division and gives two cells; meiosis has two divisions and gives four cells. | Chromosome number: mitosis keeps it the same (2n to 2n); meiosis halves it (2n to n), so its cells are haploid. | Genetic make-up of the cells produced: mitosis gives cells identical to each other and to the parent; meiosis gives cells that differ from each other and from the parent. Homologous chromosomes do not pair in mitosis; in meiosis they pair and then separate. | Where it happens: mitosis in body cells throughout the organism; meiosis only in the reproductive organs (test"
+}
+]
+},
+{
+"id": "bio18-s1",
+"title": "The musculoskeletal system as a system for response",
+"newDiagrams": [
+{
+"what": "Long bone in longitudinal section: hollow shaft, wider ends",
+"auditNote": "Ordinary 2022 Q16(c)(iii) draw; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2022 — Section C — Q16 (c)(iii): Draw a long bone in longitudinal section: a long hollow shaft with a wider end at each joint. The shaft wall is dense compact bone; the ends are spongy bone (lattice of struts); the central cavity of the shaft holds bone marrow. Labels: compact bone (shaft wall), spongy bone (ends), bone marrow (central cavity of shaft and within spongy bone)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "What the musculoskeletal system is",
+"b": "The musculoskeletal system is the framework of bones and joints together with the muscles that move it. Between them they let the body respond to a stimulus (a change in the surroundings) by moving.",
+"points": "The skeleton is the bones, together with the cartilage and ligaments that join them at joints (the places where two bones meet). | The skeletal muscles are attached to bones by tendons, which are the other part of the system. | Muscles provide the force, bones act as rigid levers, and joints are the pivots where movement happens, so a muscle pulling on a bone moves it at a joint. | The parts are only named here. There is more on the bones in \"The axial skeleton\" and \"The appendicular skeleton\", and on the joints and muscle pairs in \"Muscles and joints\". | The adult human skeleton has 206 bones, which are divided into two groups. | 80 of these form the axial skeleton: the skull, vertebral column (backbone), ribs and sternum (breastbone), which make up the central axis of the body. | The other 126 form the appendicular skeleton: the pectoral girdle (shoulders), the pelvic girdle (hips) and"
+},
+{
+"block": 1,
+"h": "Bone as a living tissue",
+"b": "Bones look like lifeless sticks, but bone is a living tissue made of cells. Its structure explains why it is both hard and tough.",
+"points": "Bone is a living connective tissue, which means a tissue that supports and holds the body together. | Bone cells lie in a hard matrix (the material around the cells) of calcium phosphate, which gives bone its hardness and resists compression (being squashed). | Collagen fibres in the matrix give bone some flexibility and resist bending and snapping, so bone is not brittle like chalk. | Bone has a blood supply and nerves, can grow and repair itself, and changes shape slowly in response to the forces put on it."
+},
+{
+"block": 2,
+"h": "Functions of the skeleton",
+"b": "The skeleton does much more than hold us up. It has five functions, and each one can be illustrated with an example.",
+"points": "Support: the skeleton is a rigid framework that holds the body up, gives it its shape and supports soft organs. The vertebral column supports the head and trunk, and the leg bones carry the body's weight. | Protection: bones surround delicate organs so that knocks do not damage them. The skull protects the brain, the ribs and sternum protect the heart and lungs, the vertebrae protect the spinal cord, and the pelvic girdle protects the bladder and reproductive organs. | Movement: bones provide attachment points for muscles and act as levers that the muscles pull on, moving the body at joints. | Making blood cells: red bone marrow, found in spongy bone (the light, honeycomb-like bone), makes red blood cells, white blood cells and platelets. | In adults, red marrow is mainly in the flat bones (skull, ribs, sternum, vertebrae and pelvis) and in the ends of long bones such as the femur (thigh"
+},
+{
+"block": 3,
+"h": "Types of muscle",
+"b": "The body has three types of muscle, and they differ in where they are, whether you can control them, how they look and how they contract. Only one of them belongs to the musculoskeletal system.",
+"points": "Skeletal muscle is attached to bones by tendons and is the only muscle type in the musculoskeletal system. It is under voluntary (conscious) control as well as reflex control, and its cells look striped (striated) under the microscope. | Skeletal muscle contracts quickly and powerfully but tires (fatigues), which is why you cannot keep sprinting indefinitely. | Smooth muscle is found in the walls of the gut, blood vessels, bladder and uterus. It is involuntary (not under conscious control) and not striped. | Smooth muscle contracts slowly and can stay contracted for a long time, as in peristalsis (the waves of squeezing that push food along the gut). | Cardiac muscle is found only in the wall of the heart. It is involuntary and striped, and it contracts rhythmically throughout life without tiring. There is more on the heart in \"The Circulatory System and Blood\"."
+},
+{
+"block": 4,
+"h": "Inside a skeletal muscle",
+"b": "A skeletal muscle is the effector that carries out a response, in the same way as the other effectors (the parts that act on a nerve message) such as glands. There is more on this in \"Structures and systems for response\". To see how it works, start with what it is made of.",
+"points": "A skeletal muscle is made of bundles of long cells called muscle fibres. | Each fibre contains many nuclei and many mitochondria, so it has plenty of control and plenty of energy supply for contraction. | Each fibre is packed with two kinds of protein filament: thin filaments of actin and thick filaments of myosin. | The filaments are arranged in repeating units that give the striped appearance of skeletal muscle."
+},
+{
+"block": 5,
+"h": "How a nerve message makes a skeletal muscle contract",
+"b": "A skeletal muscle never contracts on its own. It contracts only when it is stimulated by a motor neuron (a nerve cell that carries impulses to a muscle), and the contraction follows a fixed sequence.",
+"points": "1. Skeletal muscle contracts only when it is stimulated by a motor neuron. A voluntary movement starts in the brain; a reflex movement starts in the spinal cord. There is more on this in \"The reflex action\". | 2. Impulses travel along the motor neuron to its ending on the muscle fibre, a synapse (a gap between nerve and target) called the neuromuscular junction. | 3. At the neuromuscular junction the neurotransmitter (chemical messenger) acetylcholine is released, crosses the gap and binds to receptors on the muscle fibre, starting an impulse in the fibre. | 4. The impulse causes calcium ions (Ca²⁺) to be released from stores inside the fibre. | 5. The calcium allows myosin filaments to attach to actin filaments and pull them inwards, so the filaments slide past each other and the fibre shortens. | 6. Energy for this comes from ATP, the energy carrier of the cell, which is made in the ma"
+},
+{
+"block": 6,
+"h": "Relaxing, pulling and controlling the strength of a response",
+"b": "Contraction is only half the story. The muscle must also relax, and the nervous system must be able to vary how hard the muscle pulls.",
+"points": "When the impulses stop, calcium is pumped back into its stores, the filaments detach and the muscle relaxes. | A relaxed muscle does not lengthen by itself: it is pulled back to its full length by an opposing muscle, which is why muscles work in pairs. There is more on this in \"Muscles and joints\". | A muscle can only pull by contracting; it can never push. | The force is passed through a tendon to a bone, which moves at a joint. This movement is the response. | Strength of response: the more motor neurons that fire and the more muscle fibres that contract, the stronger the contraction, so movements can be gentle or forceful. | Muscle tone: a slight, continuous partial contraction of muscles holds the body's posture without conscious effort. | Diagram: a flow diagram of a voluntary response: brain, spinal cord, motor neuron, neuromuscular junction, skeletal muscle (contracts), tendon, bo"
+},
+{
+"block": 7,
+"h": "Responses the system carries out",
+"b": "Because skeletal muscle is attached to bones, the system produces a wide range of responses, from obvious movements to constant small adjustments you never notice.",
+"points": "Movement of the whole body (locomotion: walking, running, swimming) to find food, escape danger or move to better conditions. | Movement of parts of the body, such as grasping or turning the head towards a sound. | Maintaining posture and balance: muscles of the back, neck and legs make constant small adjustments, in response to information from receptors, to keep the body upright. | Breathing: the diaphragm and intercostal muscles (the muscles between the ribs) move the ribs. There is more on this in \"Gas exchange and the breathing mechanism\". | Speech, facial expression, chewing and swallowing all depend on skeletal muscle. | Shivering: rapid involuntary contractions that release heat when the body is cold."
+},
+{
+"block": 8,
+"h": "How the system depends on other systems",
+"b": "Muscles and bones cannot respond alone. They depend on other body systems to start the contraction, to supply fuel and to prepare them for action.",
+"points": "Nervous system: every contraction of a skeletal muscle is started by a motor neuron. | Receptors in muscles and joints send information back to the brain about the position of the limbs, so that movements can be coordinated. | Circulatory and breathing systems: active muscles need more oxygen and glucose for respiration, and must remove more carbon dioxide and heat, so heart rate and breathing rate rise during exercise. | When oxygen cannot be supplied fast enough, muscle fibres respire anaerobically (without oxygen), producing lactic acid and much less ATP, and soon tire (fatigue). | The lactic acid is removed afterwards, when oxygen is available again; this is one reason breathing stays fast after exercise. There is more on this in \"Respiration\". | Endocrine system: adrenaline (a hormone) increases blood flow to skeletal muscles and raises blood glucose, preparing them for action. | He"
+}
+]
+},
+{
+"id": "bio19-s2",
+"title": "The reflex action",
+"newDiagrams": [
+{
+"what": "Front of the eye: circle, coloured iris ring, dark pupil",
+"auditNote": "Higher 2022 Q16(b)(iv)1 draw; no cue covers it"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2022 — Section C — Q16 (b)(iv)1: Sketch the front of the eye as a circle with a coloured iris ring and a small dark central pupil, labelled iris and pupil. In bright light the pupil narrows (constricts), so the pupil is small."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Stimulus, receptor and effector",
+"b": "Every reflex, and every nervous response, is built from the same three parts: something that triggers it, something that detects it and something that acts. A reflex begins with a stimulus that a receptor detects and ends with a response from an effector.",
+"points": "A stimulus is a change in the internal or external environment that can be detected, such as heat on the skin or an object approaching the eye. | A receptor detects the stimulus. It is a cell or nerve ending that is sensitive to that particular type of change, and it starts the impulse. | An effector, a muscle or a gland, carries out the response. A muscle responds by contracting; a gland responds by secreting."
+},
+{
+"block": 1,
+"h": "What a reflex action is",
+"b": "Some situations need a response so quickly that there is no time to think. A reflex action is the body's built-in solution: a response that is fixed and does not wait for a decision.",
+"points": "A reflex action is a rapid, automatic, involuntary response to a stimulus, happening without conscious thought. Involuntary means you do not choose it or control it. | Reflexes protect the body from harm, for example pulling a hand from a hot object or blinking when something approaches the eye, so damage is limited before you even notice. | Reflexes also maintain posture and normal body functions; coughing and sneezing clear the airways, for example. | Reflexes are inborn, so they are not learned. You are born able to do them. | The same stimulus always produces the same response, which is what makes a reflex automatic and predictable."
+},
+{
+"block": 2,
+"h": "The reflex arc",
+"b": "A reflex works because the nerve pathway involved is short and fixed. The reflex arc is the pathway an impulse (the electrical signal carried by nerve cells) follows in a reflex action.",
+"points": "The pathway runs receptor, sensory neuron, interneuron in the grey matter of the spinal cord, motor neuron, effector. The sensory neuron carries the impulse in, the motor neuron carries it out, and the interneuron connects them. | The sensory neuron enters the spinal cord through the dorsal root (the back root of the spinal nerve); its cell body lies in the dorsal root ganglion, a swelling on that root. | The motor neuron leaves the spinal cord through the ventral root (the front root), carrying the impulse out to the effector. | Diagram: reflex arc drawn through a transverse section of the spinal cord, labelling receptor in the skin, sensory neuron, dorsal root ganglion, interneuron, grey matter, white matter, motor neuron, ventral root and effector muscle, with arrows showing the direction of the impulse."
+},
+{
+"block": 3,
+"h": "The withdrawal reflex, step by step",
+"b": "Touching a hot object shows the whole reflex arc at work. Follow the impulse from the finger to the muscle that pulls the hand away.",
+"points": "1. Pain and heat receptors in the skin of the finger are stimulated by the hot object. | 2. An impulse travels along a sensory neuron to the spinal cord. | 3. It passes across a synapse (the tiny gap between two neurons) to an interneuron in the grey matter. | 4. It passes across a synapse to a motor neuron. | 5. The motor neuron carries the impulse to the biceps, the effector. | 6. The biceps contracts and the hand is pulled away from the object."
+},
+{
+"block": 4,
+"h": "Speed and the brain",
+"b": "A reflex is faster than a voluntary action because of the route it takes. The brain is not left out, though: it is told what happened a moment later.",
+"points": "The impulse takes a short route through the spinal cord, crossing few synapses. Each synapse adds a small delay, so fewer synapses means a faster response. | It does not wait for a decision by the brain, which is why reflexes are rapid. | Interneurons also carry impulses up the spinal cord to the brain, so pain is felt just after the hand has moved. | The brain can sometimes override a reflex, for example when a person holds on to a hot plate to avoid dropping it."
+},
+{
+"block": 5,
+"h": "The knee-jerk reflex",
+"b": "The knee-jerk (patellar) reflex is the simplest reflex arc, because it leaves out the interneuron. It is a useful contrast with the withdrawal reflex.",
+"points": "Tapping the tendon below the kneecap stretches the thigh muscle, which is the stimulus. | The sensory neuron synapses directly with the motor neuron in the spinal cord, with no interneuron, so the pathway has only one synapse. | The leg kicks. Doctors use this reflex to test the nervous system, because a normal response shows the reflex pathway is working."
+},
+{
+"block": 6,
+"h": "Reflexes controlled by the brain",
+"b": "Not every reflex passes through the spinal cord. Some are controlled by the brain instead, but they are still rapid, automatic and involuntary.",
+"points": "Some reflexes are controlled by the brain rather than the spinal cord. | Examples are blinking, coughing, sneezing and the pupil narrowing in bright light."
+}
+]
+},
+{
+"id": "bio2-s4",
+"title": "Producing and analysing data",
+"newDiagrams": [
+{
+"what": "Bar chart of categorical data with labelled axes and bars",
+"auditNote": "2024 Q10(b)(ii) draw bar chart; no cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2024 — Section B — Q10 (b)(ii): Draw a bar chart, because the x-axis categories (resting, moderate exercise, intense exercise) are separate. Bars are separate and of equal width.\nComplete the y-axis name as: pulse rate (beats per minute). Use an even scale on the y-axis, e.g. 0 to 160 in steps of 20, using more than half the grid.\nPlot three bars (or three levels): Resting = 60, Moderate exercise = 100, Intense exercise = 150. The bar heights must match the y-axis label (pulse rate).\n(If breathing rate is chosen instead: y-axi"
+],
+"blocks": [
+{
+"block": 0,
+"h": "Types of data",
+"b": "Every investigation produces data, and the type of data decides how you can record, process and graph it. Biologists sort data by what it describes, how it behaves and who collected it.",
+"points": "Qualitative data are descriptions or categories that are not numerical, e.g. a positive Benedict’s test for a reducing sugar, which turns from blue to brick-red through green, yellow and orange; the presence or absence of a species; or “cloudy” or “clear”. | Quantitative data are numerical measurements or counts with units, e.g. volume of oxygen in cm³, mass in g, or number of daisies per quadrat (a square frame laid on the ground to sample a small area). | Quantitative data are more objective (less dependent on the observer’s judgement) and can be analysed mathematically, so they are preferred where possible. A qualitative result can often be made quantitative, e.g. a colorimeter (an instrument that measures how much light a solution absorbs) reading instead of a colour. | Continuous data can take any value in a range, including decimals, e.g. mass, temperature or time. | Discrete data "
+},
+{
+"block": 1,
+"h": "Recording results in a table",
+"b": "A results table is where raw data first go, so a clear layout makes the later calculations and graph easy. A few fixed conventions apply every time.",
+"points": "The independent variable (the factor you change) goes in the first column. The dependent variable (the factor you measure) goes in the following columns, with a column for each repeat and a column for the mean. | Each column heading gives the quantity and its unit, e.g. “Temperature (°C)” or “Volume of oxygen (cm³)”. Units go in the heading, not after every number, which keeps the table uncluttered. | Record every reading to the same number of decimal places, matching the resolution of the instrument (the smallest change it can show). A balance reading to 0.01 g gives 2.45 g, not 2.4 g or 2.453 g. | List the values of the independent variable in order, so the pattern can be seen down the column. | Record raw results straight into the table during the investigation, including any that look wrong. Writing them down later from memory risks errors, and a result that looks wrong may turn out "
+},
+{
+"block": 2,
+"h": "Processing data: mean and range",
+"b": "Raw readings are processed into a few summary numbers before they are graphed. The mean gives the typical value of repeats, and the range shows how closely the repeats agree. The worked numbers here are checked and illustrative.",
+"points": "Mean: add the values and divide by the number of values. Anomalous values (ones that do not fit the pattern) are left out of the mean, and the fact is stated. | Worked example for the mean: the final masses of four replicate (repeat) potato cylinders are 2.45 g, 2.44 g, 2.46 g and 2.10 g. | The value 2.10 g is anomalous, so the mean of the other three is (2.45 + 2.44 + 2.46) ÷ 3 = 7.35 ÷ 3 = 2.45 g. | Range: the largest value minus the smallest. It shows the spread of repeat readings, and a small range means the readings are precise (close to each other). | Worked example for the range: 2.46 − 2.44 = 0.02 g, a small spread, so the readings are precise. | The range of the independent variable is the lowest to highest value tested, e.g. 0 °C to 60 °C. It tells the reader which conditions the results cover."
+},
+{
+"block": 3,
+"h": "Processing data: percentage change and rate",
+"b": "Two further calculations let you compare results fairly. Percentage change deals with samples that started at different sizes, and rate deals with changes that took different times.",
+"points": "Percentage change = (final value − initial value) ÷ initial value × 100. It allows samples that started with different masses to be compared, because each change is expressed relative to its own starting value. | Worked example for percentage change: a cylinder with an initial mass of 2.50 g and a final mass of 2.45 g has a percentage change of (2.45 − 2.50) ÷ 2.50 × 100 = −2.0%. | A negative percentage change is a loss, and a positive value is a gain. | Rate = amount of change ÷ time. For example, 24 cm³ of oxygen in 4 minutes is a rate of 6 cm³ per minute. | When the time taken for something to happen is measured, e.g. the time for starch to disappear, the rate can be calculated as 1 ÷ time. A time of 50 s gives 1 ÷ 50 = 0.02 s⁻¹. | A shorter time means a faster rate, because 1 ÷ time gets larger as the time gets smaller."
+},
+{
+"block": 4,
+"h": "Choosing the right graph",
+"b": "Different data suit different graphs. The choice depends on whether the variables are continuous, discrete or categoric (see the previous block’s data types) and on what you want to show.",
+"points": "Line graph: used when both variables are continuous, e.g. rate of enzyme activity against temperature. | Bar chart: used when the independent variable is categoric or discrete, e.g. the number of a species in three habitats. Bars are separate and of equal width, because the categories are distinct groups. | Histogram: shows the frequency (how many) of a continuous variable divided into classes, e.g. the number of students in each height range. Bars touch, because the classes run on from one to the next. | Scatter graph: used to look for a correlation (a link) between two measured variables, e.g. light intensity and the number of a plant species in quadrats. | Pie chart: shows proportions of a whole, e.g. the percentage of each blood group in a class."
+},
+{
+"block": 5,
+"h": "Drawing a graph",
+"b": "Once the graph type is chosen, marks come from drawing it carefully. Axes, scales, plotting and the line each follow a rule.",
+"points": "The independent variable goes on the horizontal (x) axis and the dependent variable on the vertical (y) axis. Label both with the quantity and unit. | Use even, linear scales that use more than half of the grid in each direction, so the graph is large enough to read. The scale need not start at zero if the data do not come near zero, but this must be shown clearly. | Plot points accurately as small crosses or circled dots, and plot the means rather than every repeat. | Draw a line or smooth curve of best fit that shows the trend, with points balanced on either side. Where no trend line can be assumed, join the points with straight ruled lines. | Do not force the line through an anomalous point, because one unreliable reading would distort the trend. | Give the graph a title in the form “the effect of [independent variable] on [dependent variable]”. | Diagram: a line graph of rate of enzy"
+},
+{
+"block": 6,
+"h": "Identifying patterns and relationships",
+"b": "A graph is only useful once you can say what it shows. Describing a trend, naming its key features and classifying the relationship between the variables are the first steps in analysing data.",
+"points": "Describe the trend in words and quote data, e.g. “the rate increased from 2 to 8 cm³ per minute as temperature rose from 10 °C to 40 °C, then fell to zero by 60 °C”. Using figures makes the description specific. | Name key features of a graph: a peak or optimum (the value giving the highest result), a plateau (levelling off), and the point where a line crosses zero. | A positive correlation means that as one variable increases, the other increases. A negative correlation means that as one increases, the other decreases. No correlation means there is no pattern. | A straight line through the origin shows that the variables are directly proportional, so doubling one doubles the other. | Diagram: three small scatter graphs side by side. Labels: positive correlation (points rise), negative correlation (points fall), no correlation (points scattered), with both axes marked."
+},
+{
+"block": 7,
+"h": "Reading values and rates from a graph",
+"b": "A graph also lets you find values that were not measured and work out how fast something is changing. Each use has its own limits.",
+"points": "Interpolation is reading a value from the graph between plotted points. It is fairly reliable, because the line is supported by data on both sides. | Extrapolation is extending the line beyond the data range to predict a value. It is less reliable, because the pattern may not continue, e.g. an enzyme’s rate does not keep rising with temperature. | The gradient (steepness) of a line graph of amount against time is the rate. A steeper line means a faster rate. | A line levelling off means the reaction is slowing, e.g. as substrate (the substance the enzyme acts on) is used up."
+},
+{
+"block": 8,
+"h": "Correlation and causation",
+"b": "Finding a pattern between two variables is not the same as finding out why. A correlation is a starting point, and several different explanations can lie behind it.",
+"points": "A correlation shows that two variables change together. It does not show that one causes the other. | Other explanations of a correlation are chance, especially with a small sample; a third variable (a confounding variable) that affects both; or a cause that runs the other way. | Illustrative example: people who carry cigarette lighters are more likely to develop lung cancer, but the lighter does not cause cancer. Smoking, the third variable, causes both, because smokers carry lighters and smoking causes lung cancer. | Evidence that one variable causes a change in another comes from a controlled experiment (a fair test with a control, where only the factor being tested changes), together with a biological mechanism that explains it. | Surveys and secondary data alone usually show correlation, because they cannot control other variables. There is more on the strategies in Questioning and "
+},
+{
+"block": 9,
+"h": "Anomalous results",
+"b": "Real data rarely come out perfectly, and sometimes one result sits well away from the rest. You need to recognise these results and know exactly how to treat them.",
+"points": "An anomalous result (outlier) does not fit the pattern of the other results. It is far from the other repeats at the same value, or off the line of best fit on a graph. | Possible causes are a mistake in measuring or recording, an uncontrolled variable, faulty equipment, or an unusual biological sample. | Check the reading and the calculation, and repeat that measurement if possible. This shows whether it was a simple mistake. | Leave the anomalous result out of the mean and the line of best fit, but keep it in the results table and report it with a possible reason. Hiding it would be dishonest. There is more on this integrity in Designing and conducting investigations. | A result is not anomalous just because it disagrees with the hypothesis. If repeats confirm it, it may show the hypothesis is wrong or reveal something new."
+},
+{
+"block": 10,
+"h": "Drawing and justifying conclusions",
+"b": "The conclusion is where the data answer the question the investigation set out to test. A good conclusion states the finding, backs it with evidence, explains it and admits its limits.",
+"points": "A conclusion states the relationship found between the independent and dependent variables, e.g. “As sucrose concentration increased, the percentage change in mass of the potato cylinders decreased.” | A conclusion is justified with evidence: quote values or describe the trend in the graph, and say whether the data support or do not support the hypothesis. Never say that the data prove it. | A conclusion explains the result using biological knowledge, e.g. water left the cells by osmosis (the movement of water across a membrane) into the more concentrated solutions. | A conclusion is limited to what was tested: the range of the independent variable, the organism or tissue used, and the conditions. It does not claim more than the data show. | Confidence in a conclusion depends on whether the test was fair and valid, the sample size, the number of repeats, the spread of the data, the numbe"
+}
+]
+},
+{
+"id": "bio2-s6",
+"title": "Communicating results",
+"newDiagrams": [
+{
+"what": "Bar chart: two bars for categories, labelled axes and values",
+"auditNote": "2023 Q8(b)(iii) and 2024 Q10(b)(ii) draw bar chart; no cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2023 — Section B — Q8 (b)(iii): Draw a bar chart with two separate bars, one for dandelion (up to 60%) and one for grass (up to 100%). Label the x-axis 'Type of plant' (dandelion, grass). Label the y-axis 'Percentage frequency (%)'. Give the y-axis a scale (0 to 100%) so the bars are drawn at 60 and 100.",
+"LC Biology Ordinary 2024 — Section B — Q10 (b)(ii): Draw a bar chart, because the x-axis categories (resting, moderate exercise, intense exercise) are separate. Bars are separate and of equal width.\nComplete the y-axis name as: pulse rate (beats per minute). Use an even scale on the y-axis, e.g. 0 to 160 in steps of 20, using more than half the grid.\nPlot three bars (or three levels): Resting = 60, Moderate exercise = 100, Intense exercise = 150. The bar heights must match the y-axis label (pulse rate).\n(If breathing rate is chosen instead: y-axi"
+],
+"blocks": [
+{
+"block": 0,
+"h": "The scientific report",
+"b": "A report is organised in standard sections so that a reader can follow the investigation and repeat it. Each section answers one question a reader would ask, from why you did it to what you found and how far it can be trusted.",
+"points": "Sections in order: title; aim or question; hypothesis and prediction; background (the biological theory behind the hypothesis, with sources); equipment and materials; method; risk assessment and ethical considerations. | The sections after that, in order: results (tables and graphs); analysis (calculations, patterns and anomalies, meaning results that do not fit the pattern); conclusion; evaluation (limitations, sources of error and improvements); and references. | The method is written as numbered steps with exact quantities, concentrations, times and temperatures, so that someone else can reproduce it. It is usually in the past tense and impersonal style, e.g. “10 cm³ of hydrogen peroxide was added”. | A scientific paper written for other scientists begins with an abstract: a short summary of the aim, method, main results and conclusion. This lets readers decide quickly whether the pap"
+},
+{
+"block": 1,
+"h": "Fit for purpose and audience",
+"b": "The same findings are communicated differently depending on who will read them and why: the audience's background knowledge, what they need to know, and what they will do with it. A format that suits scientists can confuse the public, so you choose the format and the level of detail to match the rea",
+"points": "Scientists and examiners need a full report or paper. Technical terms are used precisely, and full data, methods, limitations and references are included, so the reader can check and repeat the work. | The general public needs plain language, with technical terms explained or avoided. The main finding and why it matters come first, because these readers will not work through the detail. Use simple graphs or infographics (pictures that present data at a glance). | The general public also needs uncertainty stated honestly, without exaggeration. Suitable formats include a poster, article, presentation, video, infographic and social media post. | Decision-makers, e.g. a school board, a council or a health service, need a short summary of the evidence, its reliability and its implications, with recommendations, because they must decide what to do rather than check the method. | A poster or pr"
+},
+{
+"block": 2,
+"h": "Scientific terminology",
+"b": "Science only works as communication if every term means the same thing to every reader. Using exact words, symbols and units removes ambiguity and makes your results reproducible.",
+"points": "Use precise scientific terms with their correct meanings, e.g. “independent variable” (the factor you change), “control” (the comparison set-up), “precise” (close repeat values), “accurate” (close to the true value), “reliable” (repeatable) and “anomalous” (not fitting the pattern). There is more on these in the other notes on this chapter. | Use biological terms precisely: write “denatured” (its shape changed so it no longer works) rather than “killed” for an enzyme, since enzymes are not alive. Write “osmosis” rather than “soaking up water”. | Use SI units (the international standard units) and their symbols consistently: g and kg, cm³ and dm³, °C, s and min, and mm and µm. Write a unit with every quantity, because a number without a unit cannot be interpreted. | Write scientific names of organisms in binomial form (two-part names). The genus takes a capital letter and the species a lo"
+},
+{
+"block": 3,
+"h": "Representations",
+"b": "A representation is the form in which results or ideas are shown, such as a table, graph, diagram or photograph. Each form shows something different well, so the best one depends on the point you want the audience to take away.",
+"points": "A table gives exact values, whereas a graph shows a trend or comparison at a glance. There is more on graph types in Producing and analysing data. | A labelled diagram shows apparatus or a structure. A flow chart shows the steps of a method or process in order. A photograph records a result, e.g. a colour change or colonies on an agar plate (the jelly on which microbes are grown). | A diagram of apparatus is drawn in two dimensions as a cross-section (as if the apparatus were cut through), in pencil. Ruled label lines touch the part labelled and do not cross, so each label is clearly linked to one part. | Biological drawings use clear single lines with no shading, labels to the side, and a title with magnification or scale where relevant, so that the size of the real structure can be worked out. | Every table, graph and figure has a title or caption and is referred to in the text, so the"
+},
+{
+"block": 4,
+"h": "Integrity in communicating",
+"b": "Readers trust a report only if it is honest and its sources can be traced. Integrity means reporting what you actually found, giving credit for other people's work, and claiming no more than your evidence supports.",
+"points": "Report all results honestly, including anomalies and results that do not support the hypothesis, and state the limitations. Leaving them out would mislead the reader. | Acknowledge every source by citing it in the text and giving a reference list. A reference gives at least the author or organisation, the year, the title and where it was published. | For a website, the reference gives the web address and the date it was accessed, because web pages can change or be removed. | Do not exaggerate findings. A small school investigation cannot show that something is true in general, and communication to the public should not overstate certainty. | Digital tools support communication: spreadsheets record, process and graph data; presentation and word-processing software produce reports and posters; and data loggers (devices that measure and store readings automatically) collect and display data"
+}
+]
+},
+{
+"id": "bio21-s2",
+"title": "Homeostasis as a stimulus-response model",
+"newDiagrams": [
+{
+"what": "Graph of ADH level: copy graph Y, then continue line falling",
+"auditNote": "Higher 2025 Q17(c)(v)3 copy and continue graph; no cue"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2025 — Section C — Q17 (c)(v)3: Copy graph Y, then continue the line so that it falls (ADH level decreasing) and then levels off at the same level as at the start of the graph."
+],
+"blocks": [
+{
+"block": 0,
+"h": "What homeostasis is",
+"b": "Homeostasis is the maintenance of a relatively constant internal environment despite changes in external or internal conditions. The internal environment is the tissue fluid and blood around the cells, so it is the conditions the cells actually live in that are kept steady.",
+"points": "Factors kept constant include body temperature, blood glucose concentration, water and salt balance, blood pH and carbon dioxide level. | Enzymes (the proteins that speed up the body's chemical reactions) work best within a narrow range of temperature and pH, so a drift outside that range slows or stops reactions. | If the concentration of the fluid around a cell changes, the cell gains or loses water by osmosis (the movement of water across a membrane), which can swell or shrink it. | Steady conditions let cells function whatever the conditions outside the body. | Values fluctuate slightly around a set point (normal level) rather than staying perfectly fixed; for example, normal core body temperature is about 37 °C."
+},
+{
+"block": 1,
+"h": "Components of a homeostatic control system",
+"b": "Every homeostatic response follows the same chain: something changes, the change is detected, a decision is made and the body acts. Learning the five named parts lets you analyse any example, however unfamiliar.",
+"points": "Stimulus: a change away from the set point, such as the body getting too hot. | Receptor: detects the change, because the body can only respond to a change it can sense. | Control centre: compares the change with the set point and sends instructions. It is often in the brain, e.g. the hypothalamus (a region at the base of the brain), or in a gland. | Effector: a muscle or gland that carries out the response, because these are the tissues able to act on the instructions. | Response: what the effector does, which returns the factor towards the set point. | In vertebrates, the control centre is linked to receptors and effectors by nervous pathways (neurons, fast) and hormonal pathways (hormones in the blood, slower)."
+},
+{
+"block": 2,
+"h": "Negative feedback",
+"b": "Negative feedback is the way homeostatic systems are kept stable. The word negative means the response works against the change that triggered it, like a thermostat switching the heating off once a room is warm enough.",
+"points": "In negative feedback, the response reverses the original change: a rise is followed by a fall, and a fall by a rise. | Once the factor returns to normal, the stimulus is removed and the response stops, so the body does not overcorrect. | Because the response stops at the set point, the factor oscillates (swings slightly above and below) close to it rather than moving far away. | Diagram: a negative-feedback loop of set point, change, receptor, control centre, effector, response and back towards the set point, with a second branch for a change in the opposite direction."
+},
+{
+"block": 3,
+"h": "Positive feedback (contrast)",
+"b": "Positive feedback is the opposite of negative feedback, and knowing it helps you see what makes homeostasis special.",
+"points": "Positive feedback: the response increases the original change, so the change keeps growing, e.g. oxytocin (a hormone) causes stronger and stronger contractions during labour. | Positive feedback is rare and is not used in homeostasis, because it pushes a factor further from the set point instead of holding it steady."
+},
+{
+"block": 4,
+"h": "Worked example: body temperature (mainly nervous)",
+"b": "Body temperature is the clearest example of a nervous control system. The hypothalamus is the temperature control centre, and it works with receptors and effectors, linked by fast nervous pathways, that respond to heat or cold.",
+"points": "Stimulus and receptors: receptors in the hypothalamus detect blood temperature, and receptors in the skin detect skin temperature. | Control centre: the hypothalamus compares the temperature with the set point. | Too hot, effector 1: sweat glands produce sweat, which cools the skin as it evaporates (evaporation takes heat from the skin). | Too hot, effector 2: arterioles (small arteries) in the skin widen (vasodilation), so more blood flows near the surface and loses heat. | Too cold, effector 1: muscles shiver, releasing heat from respiration, which warms the body. | Too cold, effector 2: arterioles in the skin narrow (vasoconstriction), so less blood flows near the surface, reducing heat loss. | Behaviour changes, such as adding clothes or seeking shelter, also help restore the temperature."
+},
+{
+"block": 5,
+"h": "Worked example: blood glucose (hormonal)",
+"b": "Blood glucose is kept steady by a hormone rather than by neurons. A hormone is a chemical messenger carried in the blood, so this pathway is slower than the nervous one.",
+"points": "Stimulus: blood glucose rises after a meal, because glucose from digested food enters the blood. | Receptor: cells of the pancreas (a gland beside the stomach) detect the rise. | Response: the pancreas releases insulin, the hormone that lowers blood glucose. | Effect: cells take up glucose, and the liver stores it as glycogen (a storage carbohydrate made from glucose). | Glucose falls back to normal, so less insulin is released. This is negative feedback. | In type 1 diabetes this feedback fails because too little insulin is made, so blood glucose stays high."
+},
+{
+"block": 6,
+"h": "Worked example: thyroxine (feedback on the hormone itself)",
+"b": "In this example the hormone controls its own level. The level of thyroxine (a hormone made by the thyroid gland) is detected, and the thyroxine itself switches off the signal that makes more of it. This makes it a standard example of negative feedback.",
+"points": "Stimulus: thyroxine falls below normal in the blood. | Receptors: the hypothalamus and pituitary gland (a gland at the base of the brain) detect the low level. | Response: the pituitary releases TSH (thyroid-stimulating hormone), and TSH makes the thyroid release thyroxine. | High thyroxine inhibits the release of TSH by the pituitary, so thyroxine production falls. This is why the level does not keep rising."
+},
+{
+"block": 7,
+"h": "Worked example: water balance (hormonal)",
+"b": "The body must also keep the water concentration of the blood steady, which it does through a hormone released from the pituitary gland.",
+"points": "The hypothalamus detects the water concentration of the blood, and the pituitary adjusts the release of ADH (antidiuretic hormone). | ADH changes how much water the kidneys reabsorb (take back into the blood): when the blood is short of water, more ADH is released, so more water is reabsorbed and less is lost in urine. There is more on this in The Urinary System."
+},
+{
+"block": 8,
+"h": "Worked example: breathing rate",
+"b": "A rise in blood carbon dioxide is detected by the brain, which increases the breathing rate. Faster breathing removes carbon dioxide from the blood, which returns its level towards the set point. There is more on this in The Breathing System.",
+"points": "Carbon dioxide level is one of the factors kept constant, and it is controlled by negative feedback: the brain detects a rise and increases the breathing rate."
+}
+]
+},
+{
+"id": "bio26-s3",
+"title": "ADH and osmoregulation",
+"newDiagrams": [
+{
+"what": "Graph of ADH level: copy graph Y, then continue line falling",
+"auditNote": "Higher 2025 Q17(c)(v)3 copy and continue graph; no cue"
+}
+],
+"examDrawParts": [
+"LC Biology Higher 2025 — Section C — Q17 (c)(v)3: Copy graph Y, then continue the line so that it falls (ADH level decreasing) and then levels off at the same level as at the start of the graph."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Why water balance must be controlled (Higher Level only)",
+"b": "The water content of the body is never constant on its own: we take water in and lose it all day. Osmoregulation (keeping the water and solute balance of the body fluids steady) stops these swings from harming our cells.",
+"points": "Osmoregulation in humans is mainly done by the kidneys, which change how much water is reabsorbed (taken back into the blood) from the collecting ducts, the final tubes that carry urine out of the kidney. The variable being controlled is the concentration of the blood plasma. | Water is gained from drink, food and respiration, and lost in urine, sweat, breath (as water vapour) and faeces. Gains and losses change from hour to hour, so the kidney must adjust the urine to match. | If the blood becomes too concentrated, body cells lose water by osmosis (the movement of water from a dilute region to a more concentrated one) and shrink. If it becomes too dilute, cells gain water and swell. Either upsets cell function, especially in the brain."
+},
+{
+"block": 1,
+"h": "ADH and the collecting duct (Higher Level only)",
+"b": "The kidney needs a message telling it how much water to save. That message is a hormone, ADH, which changes how leaky the collecting duct wall is to water.",
+"points": "ADH stands for antidiuretic hormone. Diuresis is the production of a large volume of dilute urine, so ADH works against it and reduces urine volume. ADH is released from the pituitary gland. | The target cells (the cells that respond to the hormone) line the collecting ducts and the last part of the distal convoluted tubule. | ADH binds to receptors on these cells, which causes water channel proteins, called aquaporins, to be inserted into their membranes. This makes the duct wall more permeable to water. | The collecting duct passes through the salty medulla (the inner region of the kidney), so water moves out of the more permeable duct by osmosis into the medulla and is carried away in the blood capillaries. | More ADH means more water reabsorbed, less water left in the duct, and a small volume of concentrated urine. | Less ADH means fewer water channels, so the duct wall is less perme"
+},
+{
+"block": 2,
+"h": "Feedback when the body is short of water (Higher Level only)",
+"b": "When the blood becomes too concentrated, the body responds in a fixed sequence that saves water and brings the concentration back to normal. Follow the steps in order.",
+"points": "1. Stimulus: the water concentration of the blood falls (its solute concentration rises), for example after heavy sweating, not drinking enough, eating salty food, or diarrhoea. | 2. Receptors: osmoreceptors, special cells in the hypothalamus of the brain that detect the concentration of the blood, notice the change. | 3. The hypothalamus causes the pituitary gland to release more ADH into the blood. | 4. ADH travels in the blood to the kidneys. | 5. The collecting ducts become more permeable to water, so more water is reabsorbed into the blood. | 6. A small volume of concentrated, dark-yellow urine is produced. | 7. The water concentration of the blood rises back towards normal, and ADH release falls again. This is negative feedback, because the response reverses the original change. | At the same time the hypothalamus triggers thirst, so the person drinks more. Drinking is the only way"
+},
+{
+"block": 3,
+"h": "Feedback when the body has too much water (Higher Level only)",
+"b": "The same system works in reverse when the blood becomes too dilute. The kidney then lets more water go, so the concentration returns to normal.",
+"points": "1. Stimulus: after drinking a large volume of water, the water concentration of the blood rises (it becomes more dilute). | 2. The hypothalamus detects the change. | 3. The pituitary releases less ADH. | 4. The collecting ducts become less permeable to water, because fewer water channels are present in their walls. | 5. Less water is reabsorbed, so more stays in the duct. | 6. A large volume of dilute, pale urine is produced. | 7. The blood's water concentration falls back to normal and ADH release returns to its usual level."
+},
+{
+"block": 4,
+"h": "Examples of ADH in action (Higher Level only)",
+"b": "Everyday situations change the concentration of the blood, and ADH release changes with them. Each example below follows the same chain from blood concentration to urine volume.",
+"points": "On a hot day or during exercise, much water is lost in sweat, so more ADH is released and the urine is small in volume and dark. | A high salt intake raises the solute concentration of the blood, so more ADH is released, more water is reabsorbed and a smaller volume of urine is produced. The extra salt is excreted in this smaller volume, and the person also feels thirsty. | Alcohol reduces the release of ADH, so the collecting ducts reabsorb less water and a large volume of dilute urine is produced. This causes dehydration (loss of body water), which contributes to the headache and thirst of a hangover."
+},
+{
+"block": 5,
+"h": "Water balance feedback loop (Higher Level only)",
+"b": "The two feedback responses can be drawn as one negative-feedback loop around the normal blood water concentration. Drawing it shows that every change is pushed back towards normal.",
+"points": "Diagram: a negative-feedback loop for water balance, with normal blood water concentration at the centre. One branch shows the water concentration falling, the hypothalamus detecting it, the pituitary releasing more ADH, the collecting ducts becoming more permeable, more water being reabsorbed, a small volume of concentrated urine being produced, and the concentration returning to normal. The other branch shows the water concentration rising, less ADH, less permeable collecting ducts, less water reabsorbed, a large volume of dilute urine, and a return to normal. Optionally add a small sketch of a collecting duct passing through the salty medulla with arrows for water leaving by osmosis."
+}
+]
+},
+{
+"id": "bio29-s3",
+"title": "Heartbeat",
+"newDiagrams": [
+{
+"what": "Bar chart of pulse rate for resting, moderate and intense exercise",
+"auditNote": "Ordinary 2024 Q10(b)(ii) draw bar chart; no cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2024 — Section B — Q10 (b)(ii): Draw a bar chart, because the x-axis categories (resting, moderate exercise, intense exercise) are separate. Bars are separate and of equal width.\nComplete the y-axis name as: pulse rate (beats per minute). Use an even scale on the y-axis, e.g. 0 to 160 in steps of 20, using more than half the grid.\nPlot three bars (or three levels): Resting = 60, Moderate exercise = 100, Intense exercise = 150. The bar heights must match the y-axis label (pulse rate).\n(If breathing rate is chosen instead: y-axi"
+],
+"blocks": [
+{
+"block": 0,
+"h": "The heartbeat and the pacemaker",
+"b": "The heart does not wait for instructions to beat. A small patch of muscle in its own wall sets the pace and sends a wave of electrical signals that makes the chambers contract in the right order.",
+"points": "A heartbeat is one contraction and relaxation of the heart muscle, pumping blood out of the ventricles (the two lower chambers) into the arteries. | An adult heart beats about 70 times a minute at rest, a normal resting range being about 60 to 100, and it does so every minute of life. | Cardiac muscle (heart muscle) is myogenic: the beat starts within the heart muscle itself, without a nerve impulse. This is why a heart removed for transplant keeps beating for a time if it is supplied with oxygenated fluid. | The pacemaker is the sinoatrial node (SA node), a small patch of specialised cardiac muscle in the wall of the right atrium (an upper chamber), near where the superior vena cava (the large vein from the upper body) enters. | The SA node produces electrical impulses at regular intervals by itself. Each impulse starts one heartbeat, so the SA node sets the rate of the heartbeat."
+},
+{
+"block": 1,
+"h": "How the impulse spreads through the heart",
+"b": "The impulse from the SA node does not reach every part at once. It travels in a set route with a built-in pause, which makes the atria contract first and the ventricles second.",
+"points": "1. The impulse from the SA node spreads across the walls of both atria, so the atria contract together, pushing blood into the ventricles. | 2. A layer of non-conducting tissue between the atria and the ventricles stops the impulse passing straight to the ventricles, so the ventricles cannot contract too early. | 3. The impulse reaches the atrioventricular node (AV node), at the base of the right atrium near the septum (the wall between the two sides of the heart). The AV node delays it for a fraction of a second, giving the atria time to empty into the ventricles. | 4. The AV node passes the impulse down conducting fibres in the septum (the bundle of His) to the apex (the pointed lower tip of the heart), and then up through the ventricle walls (Purkinje fibres). | 5. The ventricles contract from the apex upwards, squeezing blood up into the aorta and pulmonary artery, the two arteries l"
+},
+{
+"block": 2,
+"h": "Control of heart rate",
+"b": "The SA node sets a basic rhythm, but the body's needs change from moment to moment. Nerves and a hormone adjust the rate the SA node sets, so the heart can speed up or slow down.",
+"points": "The rate is changed to match the body's needs. It rises during exercise, because the muscles then need more oxygen and glucose and produce more CO₂, which the faster-flowing blood delivers and carries away. | Nervous control: the cardiac centre in the medulla oblongata (part of the brainstem) sends impulses along two sets of nerves to the SA node. One set, the sympathetic nerves, speeds up the heart rate; the other, the vagus nerve, a parasympathetic nerve, slows it down. | The medulla responds to information from receptors, which detect changes in the body. For example, a rise in CO₂ in the blood increases heart rate, and a rise in blood pressure slows it. | Hormonal control: adrenaline, released by the adrenal glands in stress, danger or excitement, acts on the SA node and increases the heart rate and the force of contraction. | Other factors that change heart rate include exercise and"
+},
+{
+"block": 3,
+"h": "The pulse",
+"b": "Each time the ventricles contract, they force a surge of blood into the arteries. You can feel this surge as the pulse, which gives an easy way to measure heart rate.",
+"points": "The pulse is a wave of expansion of an artery wall, caused by the surge of blood forced into the arteries each time the ventricles contract. The stretched elastic wall then recoils. The pulse rate therefore equals the heart rate. | The pulse can be felt where an artery runs close to the skin over a bone or firm tissue. The usual sites are the radial artery at the wrist, on the thumb side, and the carotid artery in the neck, beside the windpipe. | Veins have no pulse, because the pressure wave has been lost in the capillaries (the tiny vessels between arteries and veins) before the blood reaches them. | Method for measuring pulse: 1. Sit quietly for a few minutes, so the reading is a resting one. | 2. Press lightly with the index and middle fingers, not the thumb, which has its own pulse, on the radial artery. | 3. Count the beats for 30 seconds and double the number to give beats per min"
+},
+{
+"block": 4,
+"h": "Investigation: exercise and pulse",
+"b": "Exercise makes the muscles need more oxygen, so the heart speeds up. Measuring the pulse before and after exercise shows this, and how quickly it recovers shows how fit someone is.",
+"points": "This is a standard class investigation with primary data (data you collect yourself). Measure the resting pulse; exercise, for example with step-ups for two minutes; then measure the pulse at once and every minute until it returns to the resting value. | The pulse rises during exercise and falls gradually afterwards. The time taken to return to the resting rate, the recovery time, is shorter in fitter people. | Fitter people also tend to have a lower resting pulse, because each beat pumps more blood. | Independent variable (the one you change): activity level (rest, or after exercise). Dependent variable (the one you measure): pulse rate in beats per minute. | Controlled variables (kept the same): the type, duration and intensity of the exercise, the same person, the same counting method and the same posture."
+},
+{
+"block": 5,
+"h": "Blood pressure",
+"b": "Blood only flows round the body because the ventricles push it with force. That force, pressing on the walls of the vessels, is blood pressure, and when it stays too high it harms the body.",
+"points": "Blood pressure is the force that the blood exerts on the walls of the blood vessels, produced by the contraction of the ventricles. | Pressure is highest in the aorta and large arteries, falls as blood passes through the arterioles (small arteries) and capillaries, and is lowest in the veins and venae cavae. | Measurement: a sphygmomanometer, or blood pressure monitor, uses an inflatable cuff on the upper arm over the brachial artery. Pressure is given in millimetres of mercury (mmHg). | Pressure is given as two numbers: the higher pressure, when the ventricles contract, and the lower pressure, when the heart relaxes between beats. A healthy young adult at rest has a value of about 120/80 mmHg. | Blood pressure rises naturally during exercise or stress and falls during sleep. High blood pressure, or hypertension, means a resting value consistently at or above about 140/90 mmHg. | Hyperte"
+},
+{
+"block": 6,
+"h": "The heart's own blood supply",
+"b": "The heart works non-stop, so its muscle needs a steady supply of oxygen and glucose. It cannot get these from the blood inside its chambers, so it has a separate circulation of its own.",
+"points": "The heart muscle cannot take oxygen and nutrients from the blood passing through its chambers: the wall is too thick for diffusion to reach most cells, and the blood on the left side passes too quickly. So the heart has its own circulation, the coronary circulation. | The two coronary arteries, left and right, are the first branches of the aorta, arising from its base just above the aortic semilunar valve (the valve at the exit of the left ventricle). They run over the surface of the heart, branching into smaller arteries that enter the muscle. | These small arteries supply a dense network of capillaries. This gives the cardiac muscle the oxygen and glucose for the aerobic respiration (energy release using oxygen) that keeps it working continuously. | Deoxygenated blood from the heart muscle is collected by the cardiac (coronary) veins, which run over the surface and join a large vein at"
+},
+{
+"block": 7,
+"h": "Coronary heart disease (health link)",
+"b": "The coronary arteries are narrow, so damage to them has serious effects. When they narrow or block, the heart muscle is starved of oxygen.",
+"points": "Fatty deposits, called atheroma or plaque and containing cholesterol, can build up in the walls of the coronary arteries and narrow them (atherosclerosis), so less blood reaches the heart muscle. This can cause chest pain during exercise, called angina. | If a blood clot forms on a damaged plaque and blocks a coronary artery, the part of the heart muscle that it supplies is starved of oxygen and dies. This is a heart attack, or myocardial infarction. | Clot-dissolving enzymes given soon after a heart attack can break down the clot and restore blood flow to the starved muscle, so they limit the damage (see 'Industrial enzymes'). | Risk factors: smoking, a diet high in saturated fat, which raises blood cholesterol, high blood pressure, obesity, lack of exercise, diabetes, older age and family history. | Prevention: not smoking, a balanced diet, regular exercise and a healthy weight, which "
+}
+]
+},
+{
+"id": "bio30-s1",
+"title": "Plant structures for transport",
+"newDiagrams": [
+{
+"what": "Whole plant: roots below ground, stem, leaves labelled",
+"auditNote": "Ordinary 2015 Q14(c)(i) draw whole plant; no cue"
+},
+{
+"what": "Longitudinal section of root tip with rounded tip",
+"auditNote": "Higher 2020 Q15(c)(i) draw L.S. root; only T.S. cue"
+}
+],
+"examDrawParts": [
+"LC Biology Ordinary 2015 — Section C — Q14 (c)(i): Diagram: draw a whole plant with roots below the ground, a stem above, and leaves attached to the stem. Label the root (below ground), the stem and the leaf.",
+"LC Biology Higher 2018 — Section C — Q14 (b)(i): Draw a transverse section of a leaf showing, from top to bottom: a thin upper epidermis (one layer of cells) with a waxy cuticle on top; a layer of tall, column-shaped palisade mesophyll cells with chloroplasts just below it; a layer of loosely packed spongy mesophyll cells with large air spaces below that; and a lower epidermis. Include a vascular bundle (vein) in the mesophyll with xylem above and phloem below, and a stoma in the lower epidermis, a pore between two guard cells. Labels: cuticle",
+"LC Biology Higher 2019 — Section B — Q9 (b)(vi): Draw a circular transverse section of the stem in pencil, with the magnification written beside it. It must show: an epidermis as a thin outer layer (with cuticle); a ring of vascular bundles near the outside of the stem, each bundle with phloem on the outside and xylem on the inside; cortex between the epidermis and the ring of bundles; and pith in the centre. Labels: epidermis (dermal tissue), vascular bundle (vascular tissue), xylem, phloem, cortex, pith (ground tissue).",
+"LC Biology Higher 2020 — Section C — Q15 (c)(i): Draw a long, narrow L.S. of a root with a rounded tip at the bottom. The drawing must show: a root cap covering the very tip, with the meristematic region (dividing cells) just behind it, and further back from the tip the region where root hairs grow out from the epidermis (thin outgrowths on both sides). Show the central xylem/vascular core running along the root's length if desired.",
+"LC Biology Higher 2021 — Section C — Q14 (c)(iv): Draw a long hollow tube (vessel) made of cells joined end to end with no end walls, so the lumen is continuous, with thick side walls. The walls are thickened with lignin (in rings or spirals) and have pits (thin gaps in the wall). Labels: lignin, pit, wall (hollow lumen / no end wall).",
+"LC Biology Higher 2022 — Section C — Q15 (c)(ii): Draw a large circular transverse section of a young root, with these features. Outer single layer of cells = epidermis, with a root hair growing out from one epidermal cell. Wide zone of large, thin-walled cells inside it = cortex. A ring of cells around the centre = endodermis. In the centre, xylem in a star or X shape with phloem in groups between its arms. Labels: dermal tissue (the epidermis, with the root hair), ground tissue (the cortex), vascular tissue (the xylem and phloem in the centra",
+"LC Biology Higher 2023 — Section B — Q10 (b)(iv)2: Draw a transverse section of the stem as a round outline, with a single outer layer labelled epidermis (with cuticle), which is dermal tissue. Inside it draw and label the cortex and the pith (ground tissue), and a vascular bundle with phloem on the outside and xylem on the inside (vascular tissue). Give the sketch a title and label the dermal and vascular tissue.",
+"LC Biology Higher 2023 — Section C — Q17 (d)(vi): Draw a longitudinal section of xylem: a long, continuous hollow tube (vessel) with no end walls, made of cells joined end to end, with thick lignified walls and pits in the walls. Labels (any three): lignin (thickened wall), pit, wall, lumen (hollow, no cytoplasm)."
+],
+"blocks": [
+{
+"block": 0,
+"h": "Why plants need transport, and the root and shoot systems",
+"b": "A plant takes in materials at one end and uses them at the other, so it needs pipes to move them. Two transport tissues, xylem and phloem, do this job, and they join the plant's two main parts: the root system and the shoot system.",
+"points": "A large plant has a small surface area to volume ratio (its outer surface is small compared with the amount of living tissue inside), so diffusion alone cannot supply all its cells. There is more on this in Levels of organisation. | Roots take in water and minerals from the soil, but these are needed in the leaves. Leaves make sugar, but this is needed in the roots, growing tips, flowers, fruits and storage organs, so materials must travel both ways. | Xylem and phloem, the two transport tissues, link the roots and the leaves, so that each end gets what it cannot make or collect for itself. | The root system, everything below ground, anchors the plant, absorbs water and minerals through root hairs, and often stores food, e.g. the swollen root of a carrot. | The shoot system (stem, leaves, buds and flowers) holds the leaves up to the light, carries out photosynthesis and gas exchange, tra"
+},
+{
+"block": 1,
+"h": "The three tissue types",
+"b": "A tissue is a group of similar cells doing one job. The root, stem and leaf are each built from three tissue types: dermal, ground and vascular. Exams ask you to label all three on a drawing.",
+"points": "Dermal tissue is the outer protective layer, so it is the first thing to meet the outside world. In young roots, stems and leaves it is the epidermis, usually one cell thick. | In leaves and stems the epidermis is covered by a waxy, waterproof cuticle that cuts water loss and keeps out pathogens. It contains stomata, pores that each lie between two guard cells, for gas exchange. | In roots the epidermis has no cuticle, and some epidermal cells grow out as root hairs for absorbing water and minerals. In woody stems the epidermis is replaced by bark, which is pierced by lenticels. | Ground tissue makes up the bulk of the plant between the dermal and vascular tissue. It is mostly made of living, thin-walled cells with large vacuoles (fluid-filled sacs). | The job of ground tissue depends on its position: photosynthesis in the mesophyll (the middle layer) of the leaf and in green stems; stor"
+},
+{
+"block": 2,
+"h": "Xylem: structure and function",
+"b": "Xylem is the plant's water pipe. Every feature of its cells, from being hollow to having hard walls, is there so that water can rise from the roots to the leaves without obstruction and without the pipe collapsing.",
+"points": "Xylem carries water and dissolved minerals from the roots, up the stem, to the leaves, in one direction only, which is upwards, because the leaves are where water is lost and used. | Xylem is made of two kinds of cell, both dead and hollow when mature, with no cytoplasm, nucleus or cell membrane, so water flows through them without obstruction. | Xylem vessels are long continuous tubes formed from a column of cells joined end to end, whose end walls have broken down. This makes one open pipe. | Tracheids are single long, narrow cells with tapering ends. Water passes from one tracheid to the next through thin areas in the walls called pits. | Pits in the side walls let water move sideways between neighbouring vessels and tracheids, and out to the surrounding cells, so water can bypass a blocked tube. | The cell walls are thickened with lignin, a hard, waterproof substance, laid down in ri"
+},
+{
+"block": 3,
+"h": "Phloem: structure and function",
+"b": "Phloem is the plant's food-delivery system. Unlike xylem, its cells are alive, and it relies on a partnership between two cell types: the tube that carries the sap and the companion cell that powers it.",
+"points": "Phloem carries dissolved food, mainly sucrose and also amino acids, from the leaves, where it is made, to the parts that use or store it. It can carry food upwards or downwards, because roots and fruits lie on either side of the leaves. | Sieve tubes are columns of living sieve tube elements joined end to end. Their end walls are perforated with many small holes, forming sieve plates, through which the sap flows from one cell to the next. | A mature sieve tube element has a thin layer of cytoplasm but no nucleus and very few organelles, which leaves room for the sap to flow. | Each sieve tube element has a companion cell beside it, joined to it by many fine connections through the walls, so the two can exchange substances. | The companion cell has a nucleus, dense cytoplasm and many mitochondria. It keeps the sieve tube element alive, which has no nucleus of its own, and supplies the ATP"
+},
+{
+"block": 4,
+"h": "Xylem and phloem compared",
+"b": "Because the two tissues sit side by side but do opposite kinds of job, examiners like to ask for the differences. Each pair of points below sets one feature of xylem against the same feature of phloem.",
+"points": "Cells: xylem vessels and tracheids are dead and hollow, so water can flow through; sieve tube elements and companion cells are living, so they can load sucrose using energy. | Walls: xylem walls are thickened with lignin, which is why they are strong; phloem walls are cellulose only. | End walls: xylem vessels have none, so water flows freely; sieve tubes have sieve plates, perforated walls the sap passes through. | Contents: xylem carries water and minerals; phloem carries sucrose and amino acids in solution. | Direction: xylem moves water upwards only, from roots to leaves; phloem moves food up or down, from where it is made or stored to where it is used. | Support: xylem supports the plant; phloem gives little support."
+},
+{
+"block": 5,
+"h": "The root",
+"b": "The root has to find water in the soil and get it into the plant, so its structure is built for absorption and for holding on. Working from the tip inwards shows how each part suits its job.",
+"points": "The root anchors the plant in the soil, absorbs water and minerals, transports them to the stem, and may store food. | A root cap protects the delicate growing tip as it pushes through the soil. Just behind it is meristematic tissue whose cells divide, so the root grows in length. | Root hairs develop a little further back, on the region that has stopped growing, so they are not torn off as the root moves forward. | Each root hair is a long, thin outgrowth of a single epidermal cell. There are thousands of them, giving a huge surface area for absorption, and they grow between soil particles in close contact with the film of soil water. | The root hair's wall is thin and has no cuticle, so water passes in easily. Its large vacuole holds cell sap more concentrated than the soil water, so water enters by osmosis. Its many mitochondria supply ATP for the active transport of mineral ions. | T"
+},
+{
+"block": 6,
+"h": "The stem",
+"b": "The stem is the link between roots and leaves. It has to hold the leaves up to the light and carry materials in both directions, so it combines strength with transport tissue.",
+"points": "The stem supports the leaves and flowers, holding the leaves up to the light and the flowers up for pollination. It carries water and minerals up in the xylem and food up or down in the phloem, between the roots and the leaves. | The stem may store food, as the potato tuber does, since it is a swollen underground stem, and if it is green it photosynthesises because it contains chloroplasts. | The epidermis on the outside of a stem is dermal tissue with a waxy cuticle, which protects the stem and reduces water loss. In a woody stem it is replaced by bark. | The cortex, just inside the epidermis, and the pith in the centre are both ground tissue. Their living cells store food and water and help support the stem when they are turgid (firm with water). | The vascular bundles are arranged in a ring near the outside of the stem. In each bundle the phloem is on the outside and the xylem on the "
+},
+{
+"block": 7,
+"h": "Lenticels",
+"b": "Woody stems are wrapped in bark, which is tough but also seals the living cells beneath from the air. Lenticels are the gaps that solve this problem, and they are the plant structure other than stomata through which gases are exchanged.",
+"points": "A lenticel is a small raised pore in the bark of a woody stem. Lenticels are also found on some roots, on potato tubers, and as the speckles on apple skins. | A lenticel is a patch of loosely packed cells with air spaces between them, so gases can pass through easily. | Bark is waterproof and airtight, so the living cells beneath it, including the phloem, would be cut off from air. Lenticels allow gas exchange by diffusion: oxygen in for respiration and carbon dioxide out. | A small amount of water vapour is also lost through lenticels. | Lenticels stay open all the time, because unlike stomata they have no guard cells and cannot close. | Examples: the horizontal lines on the bark of birch and cherry trees are lenticels."
+},
+{
+"block": 8,
+"h": "The leaf: functions and external structure",
+"b": "The leaf is the plant's food factory, and its shape and its connections to the stem both follow from that job. Before looking inside, it helps to see what the leaf does and how its outside suits it.",
+"points": "The leaf carries out photosynthesis, gas exchange (CO₂ in and oxygen out, in the light) and transpiration, which pulls water up the plant. There is more on this in Transport of water and minerals. | The leaf is a thin, flat, broad blade. This gives a large surface area to absorb light and CO₂, and a short distance for gases to diffuse. | The leaf stalk (petiole) holds the blade out towards the light so it catches more of it, and carries the vascular tissue into the blade. | The midrib and veins are vascular bundles that bring water and minerals in and take sucrose away, and their network supports the blade."
+},
+{
+"block": 9,
+"h": "The leaf: layers from top to bottom",
+"b": "A transverse section of a leaf shows layers, each with its own job. Light enters from the top, so the layers are arranged to let light through first and to put the photosynthetic cells where light is strongest.",
+"points": "The waxy cuticle on the upper, and usually the lower, epidermis is waterproof and reduces water loss by evaporation. It is transparent, so light passes through, and it is usually thicker on the upper surface, which faces the sun. | The upper epidermis is one layer of transparent cells with no chloroplasts (the green structures where photosynthesis happens), letting light through to the cells below, and it has few or no stomata. | The palisade mesophyll is one or two layers of tall, column-shaped cells packed with chloroplasts. It lies just below the upper epidermis, where light is strongest, and most photosynthesis takes place here. | The spongy mesophyll is made of irregular, loosely packed cells with fewer chloroplasts and large air spaces between them. The air spaces connect to the stomata and let CO₂, oxygen and water vapour diffuse through the leaf. | The moist cell surfaces of the "
+},
+{
+"block": 10,
+"h": "The leaf: stomata and the lower epidermis",
+"b": "A leaf needs CO₂ from the air, but any opening to the air also lets water escape. The leaf's answer is to put most of its pores on the underside and to let guard cells control them.",
+"points": "The lower epidermis contains most of the stomata. Each stoma (plural stomata) is a pore between two bean-shaped guard cells, which, unlike other epidermal cells, contain chloroplasts. | The guard cells open and close the pore. There is more on how they do this in Transport of water and minerals. | Stomata on the shaded lower surface lose less water than they would on the sunny upper surface, because it is cooler there. | Diagram: a transverse section of a leaf, labelled cuticle, upper epidermis (dermal tissue), palisade and spongy mesophyll with air spaces (ground tissue), vascular bundle with xylem above and phloem below (vascular tissue), lower epidermis, stoma and guard cells. | Diagram: a surface view of the lower epidermis showing a stoma between two guard cells (with chloroplasts) surrounded by irregular epidermal cells; label stoma, guard cell, chloroplast and epidermal cell."
+}
+]
+}
+]
+}
