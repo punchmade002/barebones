@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 460" role="img" aria-label="Bar chart of projected monthly sales of a water conservation product, falling from €50,000 in July to €10,000 in December.">
+<text class="b" x="390" y="28" text-anchor="middle">Projected sales of water conservation product, July to December</text>
+<line class="thin" x1="90" y1="346.7" x2="94" y2="346.7"/>
+<line class="thin" x1="90" y1="293.3" x2="94" y2="293.3"/>
+<line class="thin" x1="90" y1="240" x2="94" y2="240"/>
+<line class="thin" x1="90" y1="186.7" x2="94" y2="186.7"/>
+<line class="thin" x1="90" y1="133.3" x2="94" y2="133.3"/>
+<line class="thin" x1="90" y1="80" x2="94" y2="80"/>
+<text class="sm" x="84" y="404" text-anchor="end">0</text>
+<text class="sm" x="84" y="351" text-anchor="end">10,000</text>
+<text class="sm" x="84" y="298" text-anchor="end">20,000</text>
+<text class="sm" x="84" y="244" text-anchor="end">30,000</text>
+<text class="sm" x="84" y="191" text-anchor="end">40,000</text>
+<text class="sm" x="84" y="138" text-anchor="end">50,000</text>
+<text class="sm" x="84" y="84" text-anchor="end">60,000</text>
+<rect class="fl" x="110" y="133.3" width="60" height="266.7"/>
+<rect class="fl" x="205" y="176" width="60" height="224"/>
+<rect class="fl" x="300" y="218.7" width="60" height="181.3"/>
+<rect class="fl" x="395" y="261.3" width="60" height="138.7"/>
+<rect class="fl" x="490" y="304" width="60" height="96"/>
+<rect class="fl" x="585" y="346.7" width="60" height="53.3"/>
+<line class="ln" x1="90" y1="400" x2="90" y2="70"/>
+<polygon class="solid" points="90,64 85,76 95,76"/>
+<line class="ln" x1="90" y1="400" x2="684" y2="400"/>
+<polygon class="solid" points="690,400 678,395 678,405"/>
+<text class="sm" x="140" y="422" text-anchor="middle">July</text>
+<text class="sm" x="235" y="422" text-anchor="middle">August</text>
+<text class="sm" x="330" y="422" text-anchor="middle">September</text>
+<text class="sm" x="425" y="422" text-anchor="middle">October</text>
+<text class="sm" x="520" y="422" text-anchor="middle">November</text>
+<text class="sm" x="615" y="422" text-anchor="middle">December</text>
+<text class="b sm" x="140" y="126" text-anchor="middle">€50,000</text>
+<text class="b sm" x="615" y="340" text-anchor="middle">€10,000</text>
+<text x="390" y="452" text-anchor="middle">Months (July to December)</text>
+<text x="22" y="235" text-anchor="middle" transform="rotate(-90 22 235)">Sales (€)</text>
+</svg>

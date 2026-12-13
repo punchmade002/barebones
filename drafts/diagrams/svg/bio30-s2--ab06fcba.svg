@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="A pair of guard cells shown open and turgid with the stoma open, and closed and flaccid with the stoma shut, with K+ and water entering when the stoma opens.">
+<!-- open pair -->
+<path class="fl" d="M180,100 Q60,220 180,340 Q135,220 180,100 Z"/>
+<path class="fl" d="M180,100 Q300,220 180,340 Q225,220 180,100 Z"/>
+<path class="thin" fill="none" d="M180,100 Q60,220 180,340"/>
+<path class="thin" fill="none" d="M180,100 Q300,220 180,340"/>
+<path class="ln" fill="none" stroke-width="6" d="M180,100 Q135,220 180,340"/>
+<path class="ln" fill="none" stroke-width="6" d="M180,100 Q225,220 180,340"/>
+<ellipse class="f3 thin" cx="147" cy="165" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="147" cy="275" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="213" cy="165" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="213" cy="275" rx="8" ry="5"/>
+<ellipse class="f2 thin" cx="139" cy="220" rx="10" ry="15"/>
+<ellipse class="f2 thin" cx="221" cy="220" rx="10" ry="15"/>
+<!-- closed pair -->
+<path class="fl" d="M538,100 Q505,100 505,130 L505,310 Q505,340 538,340 Z"/>
+<path class="fl" d="M542,100 Q575,100 575,130 L575,310 Q575,340 542,340 Z"/>
+<path class="ln" fill="none" stroke-width="6" d="M538,100 L538,340"/>
+<path class="ln" fill="none" stroke-width="6" d="M542,100 L542,340"/>
+<ellipse class="f3 thin" cx="521" cy="150" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="521" cy="295" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="559" cy="150" rx="8" ry="5"/>
+<ellipse class="f3 thin" cx="559" cy="295" rx="8" ry="5"/>
+<ellipse class="f2 thin" cx="521" cy="220" rx="9" ry="15"/>
+<ellipse class="f2 thin" cx="559" cy="220" rx="9" ry="15"/>
+<!-- arrows in -->
+<text x="10" y="205" class="b">K⁺</text>
+<line class="a2" x1="45" y1="200" x2="108" y2="200"/>
+<polygon class="s2" points="120,200 107,194 107,206"/>
+<text x="6" y="255" class="b">water</text>
+<line class="a1" x1="58" y1="250" x2="108" y2="250"/>
+<polygon class="s1" points="122,250 109,244 109,256"/>
+<!-- labels -->
+<text x="180" y="52" text-anchor="middle">stoma (pore)</text>
+<line class="lead" x1="180" y1="58" x2="180" y2="215"/>
+<text x="10" y="112">thin outer wall</text>
+<line class="lead" x1="105" y1="112" x2="151" y2="135"/>
+<text x="262" y="122">guard cell</text>
+<line class="lead" x1="258" y1="118" x2="203" y2="138"/>
+<text x="262" y="170">chloroplast</text>
+<line class="lead" x1="258" y1="166" x2="218" y2="165"/>
+<text x="262" y="212">thick inner wall</text>
+<line class="lead" x1="258" y1="208" x2="205" y2="200"/>
+<text x="262" y="262">nucleus</text>
+<line class="lead" x1="258" y1="258" x2="226" y2="228"/>
+<text x="180" y="395" text-anchor="middle" class="b">Stoma open (guard cells turgid)</text>
+<text x="540" y="395" text-anchor="middle" class="b">Stoma closed (guard cells flaccid)</text>
+</svg>

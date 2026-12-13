@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Population size against time showing repeating prey and predator cycles, with the predator peak lagging behind the prey peak.">
+<line class="ln" x1="90" y1="360" x2="90" y2="50"/>
+<polygon class="solid" points="90,40 84,56 96,56"/>
+<line class="ln" x1="90" y1="360" x2="680" y2="360"/>
+<polygon class="solid" points="690,360 674,354 674,366"/>
+<path class="a1" fill="none" d="M90,150 C120,110 150,100 180,100 C235,100 235,270 290,270 C345,270 345,100 400,100 C455,100 455,270 510,270 C565,270 565,100 620,100 C640,100 655,110 665,125"/>
+<path class="a2 dash" fill="none" d="M90,300 C150,300 170,190 225,190 C280,190 280,300 335,300 C390,300 390,190 445,190 C500,190 500,300 555,300 C610,300 615,200 660,192"/>
+<line class="dash" x1="400" y1="100" x2="400" y2="332"/>
+<line class="dash" x1="445" y1="190" x2="445" y2="332"/>
+<line class="thin" x1="404" y1="326" x2="441" y2="326"/>
+<polygon class="solid" points="401,326 411,322 411,330"/>
+<polygon class="solid" points="444,326 434,322 434,330"/>
+<text x="462" y="330" class="sm">time lag between peaks</text>
+<text x="400" y="84" text-anchor="middle">prey curve</text>
+<text x="300" y="320" text-anchor="middle">predator curve</text>
+<text x="385" y="395" text-anchor="middle">time</text>
+<text transform="translate(32,205) rotate(-90)" text-anchor="middle">population size (number of individuals)</text>
+</svg>

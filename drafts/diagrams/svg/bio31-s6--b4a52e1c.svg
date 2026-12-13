@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="An S-shaped population growth curve with lag, exponential, deceleration and stationary phases levelling at carrying capacity K, and the gap to the J-curve labelled environmental resistance.">
+<line class="ln" x1="90" y1="400" x2="90" y2="70"/>
+<polygon class="solid" points="90,60 84,76 96,76"/>
+<line class="ln" x1="90" y1="400" x2="690" y2="400"/>
+<polygon class="solid" points="700,400 684,394 684,406"/>
+<line class="dash" x1="90" y1="130" x2="670" y2="130"/>
+<line class="thin dash" x1="215" y1="46" x2="215" y2="400"/>
+<line class="thin dash" x1="335" y1="46" x2="335" y2="400"/>
+<line class="thin dash" x1="430" y1="46" x2="430" y2="400"/>
+<path class="a2 dash" fill="none" d="M240,336 C275,285 305,170 340,60"/>
+<path class="a1" fill="none" d="M100,385 C150,384 190,380 215,365 C260,335 290,200 335,165 C370,138 400,132 430,130 Q460,112 490,130 T550,130 T610,130 T650,130"/>
+<text x="152" y="36" text-anchor="middle" class="b">lag</text>
+<text x="275" y="36" text-anchor="middle" class="b">exponential</text>
+<text x="382" y="36" text-anchor="middle" class="b">deceleration</text>
+<text x="550" y="36" text-anchor="middle" class="b">stationary</text>
+<text x="545" y="100" text-anchor="middle" class="b">carrying capacity (K)</text>
+<line class="thin" x1="313" y1="143" x2="313" y2="190"/>
+<polygon class="solid" points="313,140 308,150 318,150"/>
+<polygon class="solid" points="313,193 308,183 318,183"/>
+<text x="350" y="112" class="sm">environmental resistance</text>
+<line class="lead" x1="360" y1="116" x2="317" y2="166"/>
+<text x="350" y="72" class="sm mu">J-curve</text>
+<text x="150" y="360" class="sm mu">S-curve</text>
+<text x="395" y="430" text-anchor="middle">time</text>
+<text transform="translate(35,235) rotate(-90)" text-anchor="middle">population size</text>
+</svg>
