@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Timeline of the 28-day menstrual cycle showing ovary changes above and the endometrium thickness below, with the four phases along the day axis.">
+<text class="b" x="10" y="124">Ovary</text>
+<text class="b" x="10" y="290">Uterus</text>
+<line class="dash" x1="360" y1="140" x2="360" y2="350"/>
+<circle class="fl" cx="140" cy="120" r="7"/>
+<circle class="fl" cx="200" cy="120" r="11"/>
+<circle class="fl" cx="258" cy="120" r="15"/>
+<circle class="fl" cx="320" cy="120" r="22"/>
+<circle class="thin" cx="320" cy="120" r="10"/>
+<circle class="solid" cx="322" cy="119" r="3"/>
+<path class="ln" d="M368,111 A13,13 0 1 0 368,131"/>
+<circle class="fl" cx="360" cy="93" r="5"/>
+<circle class="f2 thin" cx="440" cy="120" r="14"/>
+<circle class="f2 thin" cx="520" cy="120" r="22"/>
+<circle class="f2 dash" cx="610" cy="120" r="12"/>
+<text class="sm" x="200" y="50" text-anchor="middle">Follicle growing</text>
+<line class="lead" x1="200" y1="56" x2="200" y2="107"/>
+<text class="sm" x="360" y="40" text-anchor="middle">Ovulation (day 14)</text>
+<line class="lead" x1="360" y1="46" x2="360" y2="86"/>
+<text class="sm" x="450" y="66" text-anchor="middle">Corpus luteum forming</text>
+<line class="lead" x1="440" y1="72" x2="440" y2="105"/>
+<text class="sm" x="620" y="40" text-anchor="middle">Corpus luteum breaks down</text>
+<line class="lead" x1="612" y1="46" x2="612" y2="107"/>
+<text class="sm" x="290" y="190" text-anchor="middle">Graafian follicle</text>
+<line class="lead" x1="305" y1="176" x2="313" y2="140"/>
+<path class="f4" d="M80,306 C120,312 150,322 180,325 C260,325 320,310 360,300 C460,285 560,272 640,268 L640,330 L80,330 Z"/>
+<path class="a4" d="M80,306 C120,312 150,322 180,325 C260,325 320,310 360,300 C460,285 560,272 640,268"/>
+<line class="thin" x1="80" y1="330" x2="640" y2="330"/>
+<text class="sm" x="95" y="270">Endometrium shed (days 1–5)</text>
+<line class="lead" x1="130" y1="276" x2="130" y2="314"/>
+<text class="sm" x="470" y="245" text-anchor="middle">Endometrium thickens</text>
+<line class="lead" x1="470" y1="251" x2="470" y2="282"/>
+<line class="thin" x1="80" y1="350" x2="650" y2="350"/>
+<polygon class="solid" points="658,350 648,346 648,354"/>
+<line class="thin" x1="80" y1="345" x2="80" y2="355"/>
+<line class="thin" x1="220" y1="345" x2="220" y2="355"/>
+<line class="thin" x1="360" y1="345" x2="360" y2="355"/>
+<line class="thin" x1="500" y1="345" x2="500" y2="355"/>
+<line class="thin" x1="640" y1="345" x2="640" y2="355"/>
+<text class="sm" x="80" y="368" text-anchor="middle">0</text>
+<text class="sm" x="220" y="368" text-anchor="middle">7</text>
+<text class="sm" x="360" y="368" text-anchor="middle">14</text>
+<text class="sm" x="500" y="368" text-anchor="middle">21</text>
+<text class="sm" x="640" y="368" text-anchor="middle">28</text>
+<text class="sm" x="668" y="368">Day</text>
+<rect class="f4 thin" x="80" y="378" width="100" height="22"/>
+<rect class="f1 thin" x="180" y="378" width="160" height="22"/>
+<rect class="f2 thin" x="340" y="378" width="40" height="22"/>
+<rect class="f3 thin" x="380" y="378" width="260" height="22"/>
+<line class="lead" x1="130" y1="400" x2="130" y2="410"/>
+<line class="lead" x1="260" y1="400" x2="260" y2="410"/>
+<line class="lead" x1="360" y1="400" x2="360" y2="410"/>
+<line class="lead" x1="510" y1="400" x2="510" y2="410"/>
+<text class="b" x="130" y="424" text-anchor="middle">Menstruation</text>
+<text class="b" x="260" y="424" text-anchor="middle">Follicular phase</text>
+<text class="b" x="360" y="424" text-anchor="middle">Ovulation</text>
+<text class="b" x="510" y="424" text-anchor="middle">Luteal phase</text>
+<text class="sm mu" x="130" y="442" text-anchor="middle">days 1–5</text>
+<text class="sm mu" x="260" y="442" text-anchor="middle">days 6–13</text>
+<text class="sm mu" x="360" y="442" text-anchor="middle">day 14</text>
+<text class="sm mu" x="510" y="442" text-anchor="middle">days 15–28</text>
+</svg>
