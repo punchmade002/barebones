@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Longitudinal section of a long bone (femur) showing cartilage, periosteum, compact bone, spongy bone, red marrow, marrow cavity with yellow marrow and the shaft.">
+<!-- articular cartilage caps -->
+<path d="M262,84 C262,54 300,40 330,40 C360,40 398,54 398,84 C398,38 360,24 330,24 C300,24 262,38 262,84 Z" class="thin f1"/>
+<path d="M262,436 C262,466 300,480 330,480 C360,480 398,466 398,436 C398,482 360,496 330,496 C300,496 262,482 262,436 Z" class="thin f1"/>
+<!-- bone outline (compact bone) -->
+<path d="M262,84 C262,54 300,40 330,40 C360,40 398,54 398,84 C398,110 380,135 362,160 L362,360 C380,385 398,410 398,436 C398,466 360,480 330,480 C300,480 262,466 262,436 C262,410 280,385 298,360 L298,160 C280,135 262,110 262,84 Z" class="fl"/>
+<!-- spongy bone with red marrow -->
+<path d="M272,84 C272,60 300,50 330,50 C360,50 388,60 388,84 C388,105 372,125 356,148 L304,148 C288,125 272,105 272,84 Z" class="thin f4"/>
+<path d="M272,436 C272,460 300,470 330,470 C360,470 388,460 388,436 C388,415 372,395 356,372 L304,372 C288,395 272,415 272,436 Z" class="thin f4"/>
+<path d="M286,66 L322,104 L304,146 M376,66 L338,106 L356,146 M322,104 L338,106 M300,54 L330,88 L360,54 M330,88 L322,104" fill="none" class="thin"/>
+<path d="M286,454 L322,416 L304,374 M376,454 L338,414 L356,374 M322,416 L338,414 M300,466 L330,432 L360,466 M330,432 L322,416" fill="none" class="thin"/>
+<!-- marrow cavity -->
+<rect x="314" y="148" width="32" height="224" class="thin f2"/>
+<!-- periosteum -->
+<line x1="294" y1="166" x2="294" y2="354" class="a3"/>
+<line x1="366" y1="166" x2="366" y2="354" class="a3"/>
+<!-- shaft dimension -->
+<line x1="370" y1="160" x2="640" y2="160" class="dash"/>
+<line x1="370" y1="360" x2="640" y2="360" class="dash"/>
+<line x1="630" y1="170" x2="630" y2="350" class="thin"/>
+<polygon points="630,160 625,172 635,172" class="solid"/>
+<polygon points="630,360 625,348 635,348" class="solid"/>
+<text x="645" y="265">shaft</text>
+<!-- labels left -->
+<text x="185" y="44" text-anchor="end">articular cartilage</text>
+<line x1="192" y1="40" x2="298" y2="33" class="lead"/>
+<text x="185" y="112" text-anchor="end">red marrow</text>
+<line x1="192" y1="108" x2="284" y2="104" class="lead"/>
+<text x="185" y="204" text-anchor="end">periosteum</text>
+<line x1="192" y1="200" x2="293" y2="200" class="lead"/>
+<text x="185" y="304" text-anchor="end">marrow cavity</text>
+<line x1="192" y1="300" x2="322" y2="300" class="lead"/>
+<!-- labels right -->
+<text x="475" y="98">spongy bone</text>
+<line x1="470" y1="94" x2="361" y2="102" class="lead"/>
+<text x="475" y="212">compact bone</text>
+<line x1="470" y1="208" x2="354" y2="208" class="lead"/>
+<text x="475" y="312">yellow marrow</text>
+<line x1="470" y1="308" x2="340" y2="308" class="lead"/>
+</svg>
