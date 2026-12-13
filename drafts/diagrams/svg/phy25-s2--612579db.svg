@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A solid-state detector: a semiconductor between two contacts inside a housing, connected to a supply and a counter.">
+<rect class="ln" x="170" y="120" width="300" height="150" rx="10" fill="none"/>
+<rect class="fl" x="210" y="150" width="220" height="90"/>
+<rect class="solid" x="198" y="150" width="12" height="90"/>
+<rect class="solid" x="430" y="150" width="12" height="90"/>
+<polyline class="thin" fill="none" points="198,195 110,195 110,340 290,340"/>
+<line class="ln" x1="290" y1="332" x2="290" y2="348"/>
+<line class="ln" x1="308" y1="324" x2="308" y2="356"/>
+<line class="thin" x1="308" y1="340" x2="580" y2="340"/>
+<line class="thin" x1="580" y1="220" x2="580" y2="340"/>
+<line class="thin" x1="442" y1="195" x2="530" y2="195"/>
+<rect class="ln fl" x="530" y="170" width="100" height="50"/>
+<text x="580" y="200" text-anchor="middle">counter</text>
+<text x="300" y="395" text-anchor="middle">supply</text>
+<line class="lead" x1="300" y1="381" x2="300" y2="360"/>
+<text x="190" y="60" text-anchor="middle">housing</text>
+<line class="lead" x1="190" y1="66" x2="210" y2="119"/>
+<text x="380" y="60" text-anchor="middle">semiconductor</text>
+<line class="lead" x1="360" y1="66" x2="330" y2="170"/>
+<text x="320" y="310" text-anchor="middle">contacts</text>
+<line class="lead" x1="290" y1="298" x2="204" y2="242"/>
+<line class="lead" x1="350" y1="298" x2="436" y2="242"/>
+</svg>

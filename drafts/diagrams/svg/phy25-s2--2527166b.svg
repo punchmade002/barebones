@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A Geiger-Müller tube with a metal cathode, central wire anode, gas, thin window and case, connected to a high-voltage supply and a counter.">
+<rect class="ln" x="150" y="140" width="360" height="110" rx="14" fill="none"/>
+<rect class="f3" x="160" y="150" width="340" height="90"/>
+<g class="a1"><line x1="160" y1="150" x2="500" y2="150"/><line x1="160" y1="240" x2="500" y2="240"/></g>
+<rect class="fl" x="142" y="170" width="10" height="50"/>
+<line class="a2" x1="170" y1="195" x2="560" y2="195"/>
+<line class="thin" x1="330" y1="250" x2="330" y2="330"/>
+<line class="thin" x1="330" y1="330" x2="410" y2="330"/>
+<line class="ln" x1="410" y1="322" x2="410" y2="338"/>
+<line class="ln" x1="428" y1="314" x2="428" y2="346"/>
+<line class="thin" x1="428" y1="330" x2="610" y2="330"/>
+<line class="thin" x1="610" y1="220" x2="610" y2="330"/>
+<rect class="ln fl" x="560" y="170" width="100" height="50"/>
+<text x="610" y="200" text-anchor="middle">counter</text>
+<text class="sm" x="440" y="320">+</text>
+<text class="sm" x="392" y="320">−</text>
+<text x="420" y="385" text-anchor="middle">high-voltage supply</text>
+<line class="lead" x1="420" y1="372" x2="420" y2="350"/>
+<text x="30" y="110">window</text>
+<line class="lead" x1="70" y1="116" x2="141" y2="172"/>
+<text x="210" y="90" text-anchor="middle">case</text>
+<line class="lead" x1="210" y1="96" x2="230" y2="139"/>
+<text x="330" y="90" text-anchor="middle">cathode</text>
+<line class="lead" x1="330" y1="96" x2="330" y2="149"/>
+<text x="440" y="90" text-anchor="middle">gas</text>
+<line class="lead" x1="440" y1="96" x2="440" y2="175"/>
+<text x="230" y="300" text-anchor="middle">wire anode</text>
+<line class="lead" x1="230" y1="284" x2="230" y2="199"/>
+</svg>
