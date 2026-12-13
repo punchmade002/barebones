@@ -38,22 +38,31 @@ def levels(subject):
     return json.loads(src[src.index("] = ") + 4:].rstrip().rstrip(";"))["levels"]
 
 
-def top_points(subject, lvls=None, floor=None):
-    """[(item_id, level)] for the top SHARE of points, plus each subsection's best `floor`, most valuable first."""
+def skipped(subject):
+    """Ids a writer or verifier marked skip (no fair question): the floor moves past them."""
+    out = ROOT / "drafts" / "point-mcqs" / subject / "out"
+    return {i for f in out.glob("*.json") for i, q in json.loads(f.read_text()).items() if q.get("skip")}
+
+
+def top_points(subject, lvls=None, floor=None, skip=None):
+    """[(item_id, level)] for the top SHARE of points, plus each subsection's best `floor` not skipped, most valuable first."""
     lvls = levels(subject) if lvls is None else lvls
     floor = (FLOOR if subject in FLOOR_SUBJECTS else 0) if floor is None else floor
+    skip = skipped(subject) if skip is None else skip
     ranked = sorted(((lv[0], lv[1], f"{sid}.{k}") for sid, pts in lvls.items() for k, lv in pts.items()))
     keep = set(ranked[: math.ceil(len(ranked) * SHARE)])
     for sid in lvls:
-        keep.update([r for r in ranked if r[2].startswith(sid + ".")][:floor])
+        keep.update([r for r in ranked if r[2].startswith(sid + ".") and r[2] not in skip][:floor])
     return [(i, lvl) for lvl, _, i in sorted(keep)]
 
 
 def self_test():
     lv = {"a-s1": {str(k): [k, 0] for k in range(20)}, "a-s2": {"0": [90, 0], "1": [95, 0], "2": [99, 0], "3": [99, 1]}}
-    assert [i for i, _ in top_points("x", lv, 0)] == ["a-s1.0", "a-s1.1", "a-s1.2"], "10% of 24 points is 3"
-    got = [i for i, _ in top_points("x", lv, 3)]
+    assert [i for i, _ in top_points("x", lv, 0, set())] == ["a-s1.0", "a-s1.1", "a-s1.2"], "10% of 24 points is 3"
+    got = [i for i, _ in top_points("x", lv, 3, set())]
     assert got == ["a-s1.0", "a-s1.1", "a-s1.2", "a-s2.0", "a-s2.1", "a-s2.2"], got  # s2's best three join
+    got = [i for i, _ in top_points("x", lv, 3, {"a-s2.1"})]
+    assert got[3:] == ["a-s2.0", "a-s2.2", "a-s2.3"], got  # a skipped point hands its floor place to the next one
     print("point_mcqs self-test: OK")
 
 

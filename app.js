@@ -3126,7 +3126,7 @@ function renderTestOverview() {
   // Near-miss questions on the top Crunch points come first in a test; load this subject's bank once.
   if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
     els.testContainer.innerHTML = skeletonHtml("rows");
-    loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch((error) => {
+    loadAsset(`./${subject.id}-point-mcqs.js?v=2`).catch((error) => {
       console.error(error);
       (window.POINT_MCQS ||= {})[subject.id] = {}; // the old questions still make a full test
     }).then(renderTestOverview);
