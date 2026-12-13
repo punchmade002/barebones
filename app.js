@@ -382,7 +382,7 @@ const TEST_KIND_LABELS = {
 };
 const TEST_CHOICE_KINDS = new Set(["pick-term", "pick-definition", "mcq", "tf"]);
 const testPoolCache = new Map();
-const POINT_MCQ_SUBJECTS = new Set(["biology", "business", "chemistry", "economics", "geography", "history", "home-economics", "pe", "physics"]);
+const POINT_MCQ_SUBJECTS = new Set(["biology", "business", "chemistry", "economics", "accounting", "geography", "history", "home-economics", "pe", "physics"]);
 const openedSubjects = new Set(); // subjects whose full data the student has asked for
 let activeTest = null;
 

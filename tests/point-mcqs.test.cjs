@@ -100,3 +100,11 @@ for (const file of banks) {
     assert.deepEqual(stale, []);
   });
 }
+
+test("every subject with a point-MCQ file is loaded by app.js", () => {
+  const listed = fs.readFileSync(path.join(root, "app.js"), "utf8").match(/POINT_MCQ_SUBJECTS = new Set\(\[([^\]]*)\]/)[1];
+  for (const f of fs.readdirSync(root).filter((n) => n.endsWith("-point-mcqs.js"))) {
+    const s = f.replace("-point-mcqs.js", "");
+    assert.ok(listed.includes(`"${s}"`), `${f} exists but "${s}" is missing from POINT_MCQ_SUBJECTS in app.js`);
+  }
+});
