@@ -1,0 +1,48 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="Animal cell showing the secretory pathway from the nucleus to rough ER, a transport vesicle, the Golgi apparatus, secretory vesicles and release at the cell membrane; smooth ER is also shown.">
+<ellipse class="fl" cx="330" cy="250" rx="205" ry="190"/>
+<circle class="fl" cx="215" cy="215" r="62"/>
+<ellipse class="fl" cx="370" cy="195" rx="52" ry="8"/>
+<ellipse class="fl" cx="370" cy="217" rx="52" ry="8"/>
+<ellipse class="fl" cx="370" cy="239" rx="52" ry="8"/>
+<circle class="solid" cx="340" cy="185" r="2.5"/><circle class="solid" cx="360" cy="185" r="2.5"/><circle class="solid" cx="380" cy="185" r="2.5"/><circle class="solid" cx="400" cy="185" r="2.5"/>
+<circle class="solid" cx="340" cy="249" r="2.5"/><circle class="solid" cx="360" cy="249" r="2.5"/><circle class="solid" cx="380" cy="249" r="2.5"/><circle class="solid" cx="400" cy="249" r="2.5"/>
+<path class="a1" fill="none" d="M205,350 C215,330 235,330 245,350 S275,370 285,350 S315,330 325,350 M205,378 C215,358 235,358 245,378 S275,398 285,378 S315,358 325,378"/>
+<path class="a2" fill="none" d="M355,332 Q410,310 465,332 M355,346 Q410,324 465,346 M355,360 Q410,338 465,360 M355,374 Q410,352 465,374"/>
+<circle class="fl" cx="390" cy="284" r="7"/>
+<circle class="fl" cx="482" cy="334" r="6"/>
+<circle class="fl" cx="508" cy="302" r="6"/>
+<circle class="fl" cx="533" cy="265" r="6"/>
+<circle class="solid" cx="548" cy="258" r="2.5"/><circle class="solid" cx="552" cy="270" r="2.5"/>
+
+<line class="a1" x1="279" y1="217" x2="306" y2="217"/>
+<polygon class="s1" points="314,217 306,213 306,221"/>
+<text class="sm" x="280" y="235">mRNA</text>
+<line class="a4" x1="390" y1="254" x2="390" y2="268"/>
+<polygon class="s4" points="390,275 386,267 394,267"/>
+<line class="a4" x1="390" y1="293" x2="390" y2="304"/>
+<polygon class="s4" points="390,311 386,303 394,303"/>
+<line class="a4" x1="487" y1="327" x2="499" y2="313"/>
+<polygon class="s4" points="504,307 501.6,315.3 496.2,310.9"/>
+<line class="a4" x1="512" y1="296" x2="524" y2="278"/>
+<polygon class="s4" points="529,271 527.3,279.6 521.5,275.6"/>
+
+<text x="150" y="58" text-anchor="end">cell membrane</text>
+<line class="lead" x1="156" y1="62" x2="190" y2="116"/>
+<text x="110" y="219" text-anchor="end">nucleus</text>
+<line class="lead" x1="115" y1="215" x2="170" y2="215"/>
+<text x="110" y="301" text-anchor="end">transport vesicle</text>
+<line class="lead" x1="115" y1="297" x2="383" y2="287"/>
+<text x="110" y="356" text-anchor="end">smooth ER</text>
+<line class="lead" x1="115" y1="352" x2="203" y2="350"/>
+<text x="400" y="30" text-anchor="middle">ribosomes</text>
+<line class="lead" x1="400" y1="36" x2="400" y2="181"/>
+<text x="565" y="204">rough ER</text>
+<line class="lead" x1="560" y1="200" x2="424" y2="204"/>
+<text class="sm" x="575" y="236">released outside</text>
+<text class="sm" x="575" y="251">(exocytosis)</text>
+<line class="lead" x1="572" y1="248" x2="556" y2="258"/>
+<text x="565" y="309">secretory vesicle</text>
+<line class="lead" x1="560" y1="305" x2="514" y2="303"/>
+<text x="565" y="354">Golgi apparatus</text>
+<line class="lead" x1="560" y1="350" x2="462" y2="346"/>
+</svg>

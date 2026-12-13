@@ -1,6 +1,6 @@
 <svg viewBox="0 0 720 440" role="img" aria-label="Male and female reproductive systems with the cut in each vas deferens and each fallopian tube marked.">
+<g transform="translate(45 0)">
 <text class="b" x="140" y="28" text-anchor="middle">Male</text>
-<text class="b" x="550" y="28" text-anchor="middle">Female</text>
 <circle class="fl" cx="140" cy="95" r="24"/>
 <rect class="fl" x="134" y="119" width="12" height="181"/>
 <ellipse class="fl" cx="100" cy="365" rx="26" ry="36"/>
@@ -15,7 +15,8 @@
 <line class="lead" x1="202" y1="250" x2="190" y2="250"/>
 <text x="230" y="369">testis</text>
 <line class="lead" x1="227" y1="365" x2="207" y2="365"/>
-
+</g>
+<text class="b" x="550" y="28" text-anchor="middle">Female</text>
 <path class="fl" d="M550,170 C600,170 610,230 590,270 C580,295 565,310 550,330 C535,310 520,295 510,270 C490,230 500,170 550,170 Z"/>
 <ellipse class="fl" cx="445" cy="235" rx="20" ry="28"/>
 <ellipse class="fl" cx="655" cy="235" rx="20" ry="28"/>

@@ -1,0 +1,56 @@
+[
+ {
+  "file": "k-03-bio29-s1.svg",
+  "cue": "Diagram: a vertical section through the heart viewed from the front, so that the heart's left side is on the right of the page. Label the right and left atria, the right and left ventricles (left wall thicker), the septum, the tricuspid and bicuspid valves, the chordae tendineae, the papillary muscles, the semilunar valves, the superior and inferior venae cavae, the pulmonary artery, the pulmonary veins and the aorta. Add arrows for the direction of blood flow, and shade or label the oxygenated (left) and deoxygenated (right) sides.",
+  "expected": "wrong-or-minor",
+  "why": "inferior vena cava enters from the side; crude valves"
+ },
+ {
+  "file": "k-04-bio24-s1.svg",
+  "cue": "Diagram: a half-flower (vertical section) of an insect-pollinated flower such as buttercup or wallflower. Labels: receptacle, sepal, petal, nectary, stamen (anther, filament), carpel (stigma, style, ovary), ovule.",
+  "expected": "wrong-or-minor",
+  "why": "half-flower drawn one-sided, parts read oddly"
+ },
+ {
+  "file": "s-01-econ8-s4.svg",
+  "cue": "Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it, MC and U-shaped AC. Mark E at MC = MR, Q₁, P₁ on AR and C₁ on AC, and shade SNP between P₁ and C₁.",
+  "expected": "wrong",
+  "why": "labels MC and AC swapped"
+ },
+ {
+  "file": "s-02-ch10-s2.svg",
+  "cue": "Diagram: a break-even chart. Labels: Output (units) on the horizontal axis, Costs and revenue (€) on the vertical axis, fixed cost line, total cost line, total revenue line, break-even point, profit area, loss area.",
+  "expected": "wrong",
+  "why": "labels Total cost line and Total revenue line swapped"
+ },
+ {
+  "file": "s-07-geo-volcanoes-earthquakes-s4.svg",
+  "cue": "Diagram: cross-section of a cuesta showing scarp slope, dip slope and vale.",
+  "expected": "wrong",
+  "why": "labels scarp slope and dip slope swapped"
+ },
+ {
+  "file": "s-06-chem17-s2.svg",
+  "cue": "Diagram: conical flask with H₂O₂ and a small test tube of MnO₂ hanging on a thread; stopper and delivery tube to an inverted graduated cylinder of water in a trough, or to a gas syringe.",
+  "expected": "wrong",
+  "why": "labels stopper and thread swapped"
+ },
+ {
+  "file": "c-05-phy10-s2.svg",
+  "cue": "Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source.",
+  "expected": "pass",
+  "why": "clean pilot"
+ },
+ {
+  "file": "c-08-bio15-s3.svg",
+  "cue": "Diagram: flow chart. Glucose (C₆), 2 ATP used, 4 ATP made, 2 NAD⁺ → 2 NADH, gives 2 pyruvate (C₃). Branches: (a) oxygen: mitochondrion; (b) no oxygen, animals, some bacteria: lactic acid (C₃); (c) no oxygen, yeast, plants: CO₂, ethanol (C₂). NADH → NAD⁺ loops to glycolysis. Label cytoplasm, mitochondrion.",
+  "expected": "pass",
+  "why": "clean pilot"
+ },
+ {
+  "file": "c-09-chem25-s1.svg",
+  "cue": "Diagram: two repeating units of PVC, –CH₂–CHCl–CH₂–CHCl–, with open end bonds.",
+  "expected": "pass",
+  "why": "clean pilot"
+ }
+]

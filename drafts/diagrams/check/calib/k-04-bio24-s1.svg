@@ -1,0 +1,51 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Half-flower vertical section of an insect-pollinated flower showing receptacle, sepal, petal, nectary, stamen (anther and filament) and carpel (stigma, style, ovary with ovules).">
+  <!-- sepal -->
+  <path class="fl" d="M316 428 C370 430 420 448 462 490 C468 498 458 506 450 500 C412 472 360 462 298 458 Z"/>
+  <!-- petal -->
+  <path class="fl" d="M322 392 C380 392 440 360 490 305 C498 295 510 302 505 314 C470 370 410 416 326 420 Z"/>
+  <!-- pedicel and receptacle -->
+  <path class="fl" d="M250 505 L285 505 L285 470 C285 445 330 440 336 410 C338 385 300 366 250 362 Z"/>
+  <ellipse class="thin f2" cx="352" cy="404" rx="8" ry="5"/>
+  <!-- ovary, ovules, style, stigma -->
+  <path class="fl" d="M250 362 L290 362 C300 335 292 298 250 284 Z"/>
+  <ellipse class="thin" cx="268" cy="310" rx="8" ry="11"/>
+  <ellipse class="thin" cx="272" cy="338" rx="8" ry="12"/>
+  <path class="fl" d="M250 286 L250 238 L258 238 L258 280 Z"/>
+  <path class="fl" d="M250 238 L250 222 Q270 216 271 230 Q271 238 258 238 Z"/>
+  <!-- stamen -->
+  <path class="fl" d="M300 374 C304 330 314 285 320 240 L327 240 C322 290 312 335 308 372 Z"/>
+  <ellipse class="fl" cx="324" cy="222" rx="10" ry="20"/>
+  <path class="thin" d="M324 205 L324 238"/>
+  <!-- stamen bracket -->
+  <path class="thin" d="M340 204 L346 204 L346 372 L340 372"/>
+  <!-- carpel bracket -->
+  <path class="thin" d="M244 218 L238 218 L238 364 L244 364"/>
+
+  <!-- left labels -->
+  <text x="205" y="190" text-anchor="end">Carpel</text>
+  <path class="lead" d="M210 194 L237 217"/>
+  <text x="205" y="233" text-anchor="end">Stigma</text>
+  <path class="lead" d="M210 229 L256 229"/>
+  <text x="205" y="267" text-anchor="end">Style</text>
+  <path class="lead" d="M210 263 L254 263"/>
+  <text x="205" y="301" text-anchor="end">Ovary</text>
+  <path class="lead" d="M210 297 L255 297"/>
+  <text x="205" y="343" text-anchor="end">Ovule</text>
+  <path class="lead" d="M210 339 L266 339"/>
+  <text x="205" y="410" text-anchor="end">Receptacle</text>
+  <path class="lead" d="M210 406 L275 406"/>
+
+  <!-- right labels -->
+  <text x="545" y="175">Anther</text>
+  <path class="lead" d="M540 172 L334 208"/>
+  <text x="545" y="240">Stamen</text>
+  <path class="lead" d="M540 236 L348 288"/>
+  <text x="545" y="274">Filament</text>
+  <path class="lead" d="M540 270 L318 300"/>
+  <text x="545" y="340">Petal</text>
+  <path class="lead" d="M540 336 L498 316"/>
+  <text x="545" y="452">Nectary</text>
+  <path class="lead" d="M540 447 L356 407"/>
+  <text x="545" y="500">Sepal</text>
+  <path class="lead" d="M540 496 L452 494"/>
+</svg>

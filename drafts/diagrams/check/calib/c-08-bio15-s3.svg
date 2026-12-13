@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="Flow chart: glucose is broken down in glycolysis in the cytoplasm to 2 pyruvate, which go to the mitochondrion if oxygen is present or are fermented to lactic acid or to CO2 and ethanol if not, with NADH returning to NAD+.">
+<rect class="dash" fill="none" x="12" y="12" width="696" height="458" rx="14"/>
+<text class="b mu" x="28" y="36">cytoplasm</text>
+<rect class="fl" x="180" y="40" width="140" height="40" rx="6"/>
+<text x="250" y="65" text-anchor="middle">Glucose (C₆)</text>
+<path class="ln" fill="none" d="M250 80 L250 110"/>
+<polygon class="solid" points="245,110 255,110 250,120"/>
+<rect class="fl" x="160" y="120" width="180" height="60" rx="6"/>
+<text class="b" x="250" y="155" text-anchor="middle">Glycolysis</text>
+<path class="ln" fill="none" d="M50 140 L150 140"/>
+<polygon class="solid" points="150,135 150,145 160,140"/>
+<text x="100" y="130" text-anchor="middle">2 ATP used</text>
+<path class="ln" fill="none" d="M160 168 L60 168"/>
+<polygon class="solid" points="60,163 60,173 50,168"/>
+<text x="105" y="190" text-anchor="middle">4 ATP made</text>
+<text x="352" y="146">2 NAD⁺ → 2 NADH</text>
+<path class="ln" fill="none" d="M250 180 L250 210"/>
+<polygon class="solid" points="245,210 255,210 250,220"/>
+<rect class="fl" x="175" y="220" width="150" height="44" rx="6"/>
+<text x="250" y="247" text-anchor="middle">2 pyruvate (C₃)</text>
+<path class="ln" fill="none" d="M250 264 L250 300 M100 300 L480 300 M100 300 L100 334 M280 300 L280 340 M480 300 L480 340"/>
+<polygon class="solid" points="95,334 105,334 100,344"/>
+<polygon class="solid" points="275,340 285,340 280,350"/>
+<polygon class="solid" points="475,340 485,340 480,350"/>
+<text x="112" y="324">(a) oxygen</text>
+<text x="292" y="322">(b) no oxygen:</text>
+<text x="292" y="340">animals, some bacteria</text>
+<text x="492" y="322">(c) no oxygen:</text>
+<text x="492" y="340">yeast, plants</text>
+<ellipse class="fl" cx="100" cy="372" rx="70" ry="28"/>
+<text x="100" y="377" text-anchor="middle">mitochondrion</text>
+<rect class="fl" x="195" y="350" width="170" height="44" rx="6"/>
+<text x="280" y="377" text-anchor="middle">lactic acid (C₃)</text>
+<rect class="fl" x="385" y="350" width="190" height="44" rx="6"/>
+<text x="480" y="377" text-anchor="middle">CO₂, ethanol (C₂)</text>
+<path class="a2" fill="none" d="M280 394 L280 440 L620 440 L620 168 L350 168 M480 394 L480 440"/>
+<polygon class="s2" points="350,162 350,174 338,168"/>
+<text x="612" y="250" text-anchor="end">NADH → NAD⁺</text>
+</svg>

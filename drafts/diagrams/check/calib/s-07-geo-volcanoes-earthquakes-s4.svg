@@ -1,0 +1,13 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Cross-section of a cuesta: a steep scarp slope rising from a low vale, with a long gentle dip slope following the tilted resistant layer.">
+<polygon class="fl" points="60,330 190,330 270,150 660,228 660,400 60,400"/>
+<polygon class="f2" points="270,150 660,228 660,308 237,223 "/>
+<path class="thin dash" fill="none" d="M237 223 L660 308 M217 269 L660 358 M197 315 L620 400"/>
+<path class="ln" fill="none" d="M60 330 L186 330 Q192 330 195 322 L268 155 Q270 150 276 151 L660 228"/>
+<path class="ln" fill="none" d="M60 330 L60 400 L660 400 L660 228"/>
+<text x="125" y="300" text-anchor="middle">vale</text>
+<path class="lead" d="M125 306 L125 328"/>
+<text x="60" y="185">dip slope</text>
+<path class="lead" d="M148 182 L252 190"/>
+<text x="500" y="120" text-anchor="middle">scarp slope</text>
+<path class="lead" d="M500 127 L500 194"/>
+</svg>
