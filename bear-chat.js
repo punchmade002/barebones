@@ -787,7 +787,8 @@
     }
     voiceAudio.src = src;
     // Browsers refuse sound until the page has been tapped (a lesson opened from a link): the button offers it instead.
-    voiceAudio.play().catch(() => { voiceQueue = []; voiceBlocked = true; paintVoice(); });
+    // Only NotAllowedError is that refusal: a clip cut off by the next one (AbortError) or a bad file (the error event) isn't.
+    voiceAudio.play().catch((e) => { if (e.name !== "NotAllowedError") return; voiceQueue = []; voiceBlocked = true; paintVoice(); });
   }
   // What the stage just put up: the newest paragraph, then the question once the last paragraph is out.
   function voiceStep() {

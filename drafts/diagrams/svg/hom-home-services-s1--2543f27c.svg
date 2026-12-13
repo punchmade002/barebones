@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Plan view of a south-facing roof with PV panels and solar thermal collectors, and a block schematic of a PV system from panels to inverter, meter and house circuit.">
+<text x="290" y="34" text-anchor="middle">PV panels</text>
+<line class="lead" x1="290" y1="40" x2="290" y2="72"/>
+<text x="450" y="34" text-anchor="middle">Solar thermal collectors</text>
+<line class="lead" x1="450" y1="40" x2="450" y2="72"/>
+<rect class="fl" x="210" y="54" width="300" height="180"/>
+<rect class="f1 thin" x="222" y="72" width="44" height="40"/>
+<rect class="f1 thin" x="270" y="72" width="44" height="40"/>
+<rect class="f1 thin" x="318" y="72" width="44" height="40"/>
+<rect class="f1 thin" x="222" y="118" width="44" height="40"/>
+<rect class="f1 thin" x="270" y="118" width="44" height="40"/>
+<rect class="f1 thin" x="318" y="118" width="44" height="40"/>
+<rect class="f2 thin" x="404" y="72" width="44" height="110"/>
+<rect class="f2 thin" x="452" y="72" width="44" height="110"/>
+<text x="20" y="150">South-facing roof</text>
+<line class="lead" x1="132" y1="146" x2="210" y2="146"/>
+<text x="610" y="64" text-anchor="middle" class="b">N</text>
+<polygon class="solid" points="610,70 604,84 616,84"/>
+<line class="ln" x1="610" y1="84" x2="610" y2="150"/>
+<text x="610" y="172" text-anchor="middle" class="b">S</text>
+<text x="360" y="256" text-anchor="middle" class="sm mu">Plan view: the lower edge of the roof faces south</text>
+<text x="360" y="296" text-anchor="middle" class="b">PV system</text>
+<rect class="fl" x="30" y="320" width="120" height="60"/>
+<text x="90" y="355" text-anchor="middle">PV panels</text>
+<rect class="fl" x="220" y="320" width="120" height="60"/>
+<text x="280" y="355" text-anchor="middle">Inverter</text>
+<rect class="fl" x="410" y="320" width="120" height="60"/>
+<text x="470" y="355" text-anchor="middle">Meter</text>
+<rect class="fl" x="590" y="320" width="110" height="60"/>
+<text x="645" y="355" text-anchor="middle">House circuit</text>
+<line class="ln" x1="150" y1="350" x2="212" y2="350"/>
+<polygon class="solid" points="220,350 210,345 210,355"/>
+<text x="185" y="342" text-anchor="middle" class="sm">DC</text>
+<line class="ln" x1="340" y1="350" x2="402" y2="350"/>
+<polygon class="solid" points="410,350 400,345 400,355"/>
+<text x="375" y="342" text-anchor="middle" class="sm">AC</text>
+<line class="ln" x1="530" y1="350" x2="582" y2="350"/>
+<polygon class="solid" points="590,350 580,345 580,355"/>
+<text x="560" y="342" text-anchor="middle" class="sm">AC</text>
+</svg>

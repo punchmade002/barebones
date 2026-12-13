@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="Series circuit: a cell and three resistors R1, R2, R3 in a single loop, with an ammeter in the loop and a voltmeter across each resistor and across the cell.">
+<polyline class="ln" points="120,224 120,140 200,140"/>
+<line class="ln" x1="260" y1="140" x2="340" y2="140"/>
+<line class="ln" x1="400" y1="140" x2="480" y2="140"/>
+<polyline class="ln" points="540,140 640,140 640,320 408,320"/>
+<line class="ln" x1="352" y1="320" x2="120" y2="320"/>
+<line class="ln" x1="120" y1="320" x2="120" y2="238"/>
+<line class="ln" x1="100" y1="224" x2="140" y2="224"/>
+<line class="ln" x1="110" y1="238" x2="130" y2="238"/>
+<text x="150" y="234" class="sm">cell</text>
+<rect class="fl" x="200" y="128" width="60" height="24"/><text x="230" y="145" text-anchor="middle">R₁</text>
+<rect class="fl" x="340" y="128" width="60" height="24"/><text x="370" y="145" text-anchor="middle">R₂</text>
+<rect class="fl" x="480" y="128" width="60" height="24"/><text x="510" y="145" text-anchor="middle">R₃</text>
+<circle class="fl" cx="380" cy="320" r="14"/>
+<text x="380" y="325" text-anchor="middle" class="b">A</text>
+<text x="380" y="356" text-anchor="middle" class="sm">I (same everywhere)</text>
+<polyline class="ln" points="200,140 200,70 216,70"/>
+<polyline class="ln" points="260,140 260,70 244,70"/>
+<circle class="fl" cx="230" cy="70" r="14"/><text x="230" y="75" text-anchor="middle" class="b">V</text>
+<text x="230" y="42" text-anchor="middle" class="sm">V₁</text>
+<polyline class="ln" points="340,140 340,70 356,70"/>
+<polyline class="ln" points="400,140 400,70 384,70"/>
+<circle class="fl" cx="370" cy="70" r="14"/><text x="370" y="75" text-anchor="middle" class="b">V</text>
+<text x="370" y="42" text-anchor="middle" class="sm">V₂</text>
+<polyline class="ln" points="480,140 480,70 496,70"/>
+<polyline class="ln" points="540,140 540,70 524,70"/>
+<circle class="fl" cx="510" cy="70" r="14"/><text x="510" y="75" text-anchor="middle" class="b">V</text>
+<text x="510" y="42" text-anchor="middle" class="sm">V₃</text>
+<circle class="solid" cx="200" cy="140" r="3"/><circle class="solid" cx="260" cy="140" r="3"/>
+<circle class="solid" cx="340" cy="140" r="3"/><circle class="solid" cx="400" cy="140" r="3"/>
+<circle class="solid" cx="480" cy="140" r="3"/><circle class="solid" cx="540" cy="140" r="3"/>
+<polyline class="ln" points="120,200 60,200 60,216"/>
+<polyline class="ln" points="120,262 60,262 60,244"/>
+<circle class="solid" cx="120" cy="200" r="3"/><circle class="solid" cx="120" cy="262" r="3"/>
+<circle class="fl" cx="60" cy="230" r="14"/><text x="60" y="235" text-anchor="middle" class="b">V</text>
+<text x="60" y="184" text-anchor="middle" class="sm">V (cell)</text>
+</svg>

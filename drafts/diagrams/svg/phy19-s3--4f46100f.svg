@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Parallel circuit: a cell feeding three resistor branches between the same two junctions, with an ammeter in the main wire, an ammeter in each branch and a voltmeter across one branch.">
+<polyline class="ln" points="60,160 60,60 130,60"/>
+<line class="ln" x1="158" y1="60" x2="220" y2="60"/>
+<line class="ln" x1="220" y1="60" x2="600" y2="60"/>
+<line class="ln" x1="600" y1="60" x2="660" y2="60"/>
+<polyline class="ln" points="660,60 660,340 60,340 60,180"/>
+<line class="ln" x1="60" y1="60" x2="60" y2="164"/>
+<line class="ln" x1="60" y1="178" x2="60" y2="340"/>
+<line class="ln" x1="40" y1="164" x2="80" y2="164"/>
+<line class="ln" x1="50" y1="178" x2="70" y2="178"/>
+<text x="90" y="170" class="sm">cell</text>
+<text x="38" y="154" class="sm" text-anchor="end">+</text>
+<line class="ln" x1="220" y1="60" x2="220" y2="340"/>
+<line class="ln" x1="600" y1="60" x2="600" y2="340"/>
+<line class="ln" x1="220" y1="340" x2="600" y2="340"/>
+<circle class="solid" cx="220" cy="60" r="4"/>
+<circle class="solid" cx="600" cy="340" r="4"/>
+<circle class="fl" cx="144" cy="60" r="14"/>
+<text x="144" y="65" text-anchor="middle" class="b">A</text>
+<text x="144" y="34" text-anchor="middle" class="sm">I</text>
+<line class="lead" x1="144" y1="38" x2="144" y2="46"/>
+<line class="ln" x1="220" y1="110" x2="600" y2="110"/>
+<line class="ln" x1="220" y1="190" x2="600" y2="190"/>
+<line class="ln" x1="220" y1="270" x2="600" y2="270"/>
+<circle class="fl" cx="300" cy="110" r="14"/><text x="300" y="115" text-anchor="middle" class="b">A</text>
+<circle class="fl" cx="300" cy="190" r="14"/><text x="300" y="195" text-anchor="middle" class="b">A</text>
+<circle class="fl" cx="300" cy="270" r="14"/><text x="300" y="275" text-anchor="middle" class="b">A</text>
+<text x="300" y="84" text-anchor="middle" class="sm">I₁</text>
+<text x="300" y="164" text-anchor="middle" class="sm">I₂</text>
+<text x="300" y="244" text-anchor="middle" class="sm">I₃</text>
+<rect class="fl" x="420" y="98" width="60" height="24"/><text x="450" y="115" text-anchor="middle">R₁</text>
+<rect class="fl" x="420" y="178" width="60" height="24"/><text x="450" y="195" text-anchor="middle">R₂</text>
+<rect class="fl" x="420" y="258" width="60" height="24"/><text x="450" y="275" text-anchor="middle">R₃</text>
+<circle class="solid" cx="420" cy="270" r="3"/>
+<circle class="solid" cx="480" cy="270" r="3"/>
+<polyline class="ln" points="420,270 420,310 436,310"/>
+<polyline class="ln" points="480,270 480,310 464,310"/>
+<circle class="fl" cx="450" cy="310" r="14"/>
+<text x="450" y="315" text-anchor="middle" class="b">V</text>
+<text x="150" y="238" class="sm">junction</text>
+<line class="lead" x1="200" y1="232" x2="216" y2="66"/>
+<text x="610" y="372" class="sm">junction</text>
+<line class="lead" x1="620" y1="360" x2="604" y2="344"/>
+</svg>
