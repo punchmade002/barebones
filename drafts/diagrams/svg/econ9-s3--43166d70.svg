@@ -1,0 +1,12 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Backward-bending individual labour supply curve: hours rise with the wage up to a maximum at wage W*, then fall as the curve bends back to the left.">
+<line class="ln" x1="100" y1="380" x2="100" y2="55"/><polygon class="solid" points="95,67 105,67 100,53"/>
+<line class="ln" x1="100" y1="380" x2="620" y2="380"/><polygon class="solid" points="608,375 608,385 622,380"/>
+<text class="sm" x="106" y="38">Wage rate (€ per hour)</text>
+<text class="sm" x="620" y="436" text-anchor="end">Hours of work supplied per week</text>
+<path class="a1" d="M 150,350 C 260,330 430,290 430,180 C 430,130 415,100 395,70"/>
+<line class="dash" x1="100" y1="180" x2="430" y2="180"/>
+<line class="dash" x1="430" y1="180" x2="430" y2="380"/>
+<circle class="solid" cx="430" cy="180" r="4"/>
+<text x="92" y="185" text-anchor="end">W*</text>
+<text x="430" y="402" text-anchor="middle">Maximum hours</text>
+</svg>

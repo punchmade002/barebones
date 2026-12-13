@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Land market: downward-sloping demand D meets a vertical (fixed) supply S at equilibrium E, giving rent PE and quantity of land QE.">
+<line class="ln" x1="110" y1="380" x2="110" y2="55"/><polygon class="solid" points="105,67 115,67 110,53"/>
+<line class="ln" x1="110" y1="380" x2="620" y2="380"/><polygon class="solid" points="608,375 608,385 622,380"/>
+<text class="sm" x="116" y="38">Price (rent)</text>
+<text class="sm" x="620" y="414" text-anchor="end">Quantity of land</text>
+<line class="a2" x1="330" y1="380" x2="330" y2="80"/>
+<text x="330" y="70" text-anchor="middle">S</text>
+<line class="a1" x1="150" y1="90" x2="540" y2="340"/>
+<text x="548" y="346">D</text>
+<line class="dash" x1="110" y1="205" x2="330" y2="205"/>
+<circle class="solid" cx="330" cy="205" r="4"/>
+<text x="102" y="210" text-anchor="end">PE</text>
+<text x="330" y="400" text-anchor="middle">QE</text>
+<text x="350" y="192">E</text><line class="lead" x1="350" y1="190" x2="334" y2="202"/>
+</svg>

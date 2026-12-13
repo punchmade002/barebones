@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 460" role="img" aria-label="Monopoly equilibrium where MC meets MR at E, output Q1, price P1 read off the demand curve, cost C1 on AC, with the supernormal profit rectangle shaded.">
+<line class="ln" x1="90" y1="420" x2="90" y2="45"/><polygon class="solid" points="85,57 95,57 90,43"/>
+<line class="ln" x1="90" y1="420" x2="640" y2="420"/><polygon class="solid" points="628,415 628,425 642,420"/>
+<text class="sm" x="96" y="36">Price / Cost (€)</text>
+<text class="sm" x="640" y="446" text-anchor="end">Quantity</text>
+<rect class="f3" x="90" y="208" width="155" height="80"/>
+<text class="b" x="102" y="266">SNP</text>
+<line class="a1" x1="110" y1="100" x2="470" y2="388"/>
+<line class="a2" x1="110" y1="100" x2="290" y2="388"/>
+<path class="a3" d="M 130,360 Q 300,330 440,100"/>
+<path class="a4" d="M 120,200 Q 277,384 434,200"/>
+<text x="478" y="392">D = AR</text>
+<text x="296" y="392">MR</text>
+<text x="448" y="104">MC</text>
+<text x="442" y="204">AC</text>
+<line class="dash" x1="90" y1="208" x2="245" y2="208"/>
+<line class="dash" x1="90" y1="288" x2="245" y2="288"/>
+<line class="dash" x1="245" y1="208" x2="245" y2="420"/>
+<circle class="solid" cx="245" cy="315" r="4"/><circle class="solid" cx="245" cy="208" r="4"/><circle class="solid" cx="245" cy="288" r="4"/>
+<text x="196" y="330">E</text><line class="lead" x1="208" y1="322" x2="241" y2="316"/>
+<text x="82" y="213" text-anchor="end">P₁</text>
+<text x="82" y="293" text-anchor="end">C₁</text>
+<text x="245" y="440" text-anchor="middle">Q₁</text>
+</svg>

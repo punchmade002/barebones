@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Perfect competition: market demand rises from D1 to D2 raising price to P2, then supply rises from S1 to S2 and the firm's price line returns from P2 to P1.">
+<text class="b" x="200" y="24" text-anchor="middle">Market</text>
+<text class="b" x="560" y="24" text-anchor="middle">Firm</text>
+<line class="ln" x1="70" y1="390" x2="70" y2="55"/><polygon class="solid" points="65,67 75,67 70,53"/>
+<line class="ln" x1="70" y1="390" x2="352" y2="390"/><polygon class="solid" points="340,385 340,395 354,390"/>
+<text class="sm" x="76" y="46">Price (€)</text>
+<text class="sm" x="352" y="426" text-anchor="end">Quantity</text>
+<line class="a1" x1="100" y1="120" x2="270" y2="307"/>
+<line class="a1" x1="160" y1="120" x2="330" y2="307" stroke-dasharray="6 4"/>
+<line class="a3" x1="100" y1="320" x2="300" y2="120"/>
+<line class="a3" x1="160" y1="320" x2="330" y2="150" stroke-dasharray="6 4"/>
+<text x="276" y="318">D₁</text><text x="336" y="318">D₂</text>
+<text x="306" y="116">S₁</text><text x="338" y="152">S₂</text>
+<line class="dash" x1="70" y1="225" x2="255" y2="225"/>
+<line class="dash" x1="70" y1="193" x2="227" y2="193"/>
+<line class="dash" x1="195" y1="225" x2="195" y2="390"/>
+<line class="dash" x1="227" y1="193" x2="227" y2="390"/>
+<line class="dash" x1="255" y1="225" x2="255" y2="390"/>
+<circle class="solid" cx="195" cy="225" r="4"/><circle class="solid" cx="227" cy="193" r="4"/><circle class="solid" cx="255" cy="225" r="4"/>
+<text x="62" y="230" text-anchor="end">P₁</text><text x="62" y="190" text-anchor="end">P₂</text>
+<text x="195" y="408" text-anchor="middle">Q₁</text><text x="227" y="408" text-anchor="middle">Q₂</text><text x="258" y="408" text-anchor="middle">Q₃</text>
+<line class="ln" x1="420" y1="390" x2="420" y2="55"/><polygon class="solid" points="415,67 425,67 420,53"/>
+<line class="ln" x1="420" y1="390" x2="702" y2="390"/><polygon class="solid" points="690,385 690,395 704,390"/>
+<text class="sm" x="426" y="46">Price / Cost (€)</text>
+<text class="sm" x="702" y="426" text-anchor="end">Quantity (firm)</text>
+<path class="a4" d="M 460,120 Q 560,330 660,120"/>
+<path class="a3" d="M 480,340 Q 580,190 650,80"/>
+<text x="664" y="124">AC</text><text x="656" y="84">MC</text>
+<line class="a1" x1="440" y1="225" x2="688" y2="225"/>
+<line class="a2" x1="440" y1="193" x2="688" y2="193"/>
+<text x="694" y="230">d₁</text><text x="694" y="197">d₂</text>
+<text x="412" y="230" text-anchor="end">P₁</text><text x="412" y="190" text-anchor="end">P₂</text>
+<circle class="solid" cx="578" cy="193" r="4"/><circle class="solid" cx="560" cy="225" r="4"/>
+<text class="b" x="540" y="108" text-anchor="middle">Short run</text>
+<line class="lead" x1="552" y1="116" x2="575" y2="189"/>
+<text class="b" x="620" y="310" text-anchor="middle">Long run</text>
+<line class="lead" x1="604" y1="296" x2="564" y2="229"/>
+<text class="sm" x="70" y="448">Short run: demand rises (D₁ to D₂), price rises to P₂ and the firm earns supernormal profit.</text>
+<text class="sm" x="70" y="464">Long run: firms enter (S₁ to S₂), price falls back to P₁ and the firm earns normal profit.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Market labour supply: upward-sloping S_L, a wage rise from W1 to W2 moves up the curve from L1 to L2, and a shift right gives S2.">
+<line class="ln" x1="100" y1="380" x2="100" y2="55"/><polygon class="solid" points="95,67 105,67 100,53"/>
+<line class="ln" x1="100" y1="380" x2="660" y2="380"/><polygon class="solid" points="648,375 648,385 662,380"/>
+<text class="sm" x="106" y="38">Wage rate (€ per hour)</text>
+<text class="sm" x="660" y="426" text-anchor="end">Quantity of labour (number of workers)</text>
+<line class="a1" x1="150" y1="330" x2="500" y2="100"/>
+<line class="a2" x1="260" y1="330" x2="610" y2="100"/>
+<text x="506" y="98">S<tspan class="sm" dy="4">L</tspan></text>
+<text x="616" y="98">S₂</text>
+<line class="dash" x1="100" y1="290" x2="211" y2="290"/><line class="dash" x1="211" y1="290" x2="211" y2="380"/>
+<line class="dash" x1="100" y1="190" x2="363" y2="190"/><line class="dash" x1="363" y1="190" x2="363" y2="380"/>
+<circle class="solid" cx="211" cy="290" r="4"/><circle class="solid" cx="363" cy="190" r="4"/>
+<text x="92" y="295" text-anchor="end">W₁</text><text x="92" y="195" text-anchor="end">W₂</text>
+<text x="211" y="400" text-anchor="middle">L₁</text><text x="363" y="400" text-anchor="middle">L₂</text>
+</svg>
