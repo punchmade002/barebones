@@ -41,8 +41,8 @@
 <!-- labels -->
 <text x="360" y="104" text-anchor="middle">homologous pair</text>
 <line x1="302" y1="100" x2="224" y2="112" class="lead"/>
-<text x="360" y="176" text-anchor="middle">paternal chromosome</text>
-<line x1="300" y1="172" x2="214" y2="176" class="lead"/>
+<text x="360" y="176" text-anchor="middle" class="sm">paternal chromosome</text>
+<line x1="298" y1="172" x2="214" y2="176" class="lead"/>
 <text x="20" y="22">maternal chromosome</text>
 <line x1="80" y1="28" x2="132" y2="92" class="lead"/>
 <text x="360" y="382" text-anchor="middle">gamete</text>
