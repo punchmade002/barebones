@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ch10-s4--7c6424df",
+  "subject": "business",
+  "kind": "graph",
+  "subsection": "4. Cash-flow analysis: forecasts, worked example and remedies",
+  "blockHeading": "Worked example: receipts and payments",
+  "lead": "Here is a small café's forecast for January to March, using invented sample figures. Start by filling in the receipts and payments for each month.",
+  "cue": "Diagram: a bar chart of projected monthly sales. Labels: title Projected sales of water conservation product, July to December; horizontal axis Months (July to December); vertical axis Sales (€); bars July €50,000 down to December €10,000.",
+  "notesContext": [
+   "Sample figures, opening balance January: €2,000.",
+   "Sample figures, receipts: cash sales of €7,000 in January, €5,000 in February and €9,000 in March.",
+   "Sample figures, payments January: stock €3,000, wages €2,500, rent €1,000, utilities €500, total €7,000.",
+   "Sample figures, payments February: stock €2,500, wages €2,500, rent €1,000, utilities €500, oven purchase €4,000, total €10,500. The oven is equipment, so it is a payment in the month it is bought.",
+   "Sample figures, payments March: stock €3,500, wages €2,500, rent €1,000, utilities €500, total €7,500."
+  ],
+  "file": "ch10-s4--7c6424df.svg"
+ },
+ {
+  "id": "chem12-s2--6977f71d",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "2. Titration curves, indicators and vinegar",
+  "blockHeading": "Shapes of pH curves (Higher Level only)",
+  "lead": "The shape of a pH curve depends on whether the acid and the base are strong (fully ionised in water) or weak (only partly ionised). Each curve below is for 25 cm³ of acid with base added from a burette, using 0.1 mol L⁻¹ solutions throughout.",
+  "cue": "Diagram: the four curves sketched on pH–volume axes, with the steep sections and equivalence points marked, and the colour-change ranges of phenolphthalein and methyl orange shaded.",
+  "notesContext": [
+   "Strong acid–strong base (HCl and NaOH): starts at about pH 1; rises slowly, then very steeply from about pH 3 to pH 11, with the equivalence point at pH 7; levels off near pH 13.",
+   "Weak acid–strong base (ethanoic acid and NaOH): starts higher, at about pH 3, because the acid is only partly ionised, with a gentler rise. The steep section is from about pH 7 to 11.",
+   "In that weak acid–strong base titration the equivalence point is above pH 7 (about 8.7), because the ethanoate ion formed is a weak base and makes the solution slightly alkaline.",
+   "Strong acid–weak base (HCl and aqueous ammonia): starts at about pH 1; the steep section is from about pH 3 to 7, and the curve levels off around pH 9–10.",
+   "In that strong acid–weak base titration the equivalence point is below pH 7 (about 5), because the ammonium ion formed is a weak acid and makes the solution slightly acidic.",
+   "Weak acid–weak base (ethanoic acid and ammonia): has no steep section; the pH changes gradually through the equivalence point, at about pH 7."
+  ],
+  "file": "chem12-s2--6977f71d.svg"
+ },
+ {
+  "id": "chem17-s1--2babd060",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Rate of reaction and collision theory",
+  "blockHeading": "Temperature: the energy distribution graph",
+  "lead": "Particles in a sample do not all have the same energy. A graph of how the energies are spread shows why a small temperature rise has such a large effect.",
+  "cue": "Diagram: two energy-distribution curves on the same axes at T₁ and a higher T₂, with Ea marked on the energy axis and the area beyond Ea shaded for each.",
+  "notesContext": [
+   "On a graph of number of particles against kinetic energy (a Maxwell–Boltzmann distribution), the curve is a skewed hump starting at the origin with a long tail to the right.",
+   "The area under the curve to the right of Ea is the number of particles with enough energy to react.",
+   "At a higher temperature the curve is flatter, its peak moves to the right, and the area to the right of Ea is much larger, so many more collisions are effective.",
+   "Everyday example: food keeps longer in a fridge or freezer, where the reactions that spoil it are slower because fewer particles have energy at or above Ea. There is more on this in “Rate of reaction”."
+  ],
+  "file": "chem17-s1--2babd060.svg"
+ },
+ {
+  "id": "chem17-s1--b8dabd7f",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Rate of reaction and collision theory",
+  "blockHeading": "How rate changes during a reaction",
+  "lead": "A reaction does not run at one steady speed. Its rate falls as it goes, and the shape of a graph shows this.",
+  "cue": "Diagram: graph of volume of gas (y-axis) against time (x-axis), a curve rising steeply from the origin, flattening, and becoming horizontal at the final volume; label “reaction fastest”, “slowing down” and “reaction complete”.",
+  "notesContext": [
+   "The rate is greatest at the start, when the concentration of reactants is highest, so there are the most particles available to react.",
+   "As the reaction proceeds, reactants are used up, their concentration falls, and the rate decreases.",
+   "The reaction stops when the limiting reactant (the reactant that runs out first) is used up; the rate is then zero.",
+   "On a graph of product volume against time, the curve is steepest at the start, becomes less steep, and levels off to a horizontal line when the reaction is complete.",
+   "The gradient (steepness) of the curve at any point is the rate at that time, so a steep curve means fast and a flat line means no reaction.",
+   "On a graph of reactant concentration against time, the curve falls steeply at first and levels off; its gradient is negative, but the rate is quoted as a positive number."
+  ],
+  "file": "chem17-s1--b8dabd7f.svg"
+ },
+ {
+  "id": "chem17-s2--6f3a7127",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "2. Investigation: factors affecting rate",
+  "blockHeading": "Investigation 2: results and reasons",
+  "lead": "Converting each time into a rate (1/time) lets you plot rate against the factor and draw a conclusion. These results are sample data.",
+  "cue": "Diagram: a graph of rate (1/time) against concentration of sodium thiosulfate, with points plotted and a line through them. Labels: x-axis concentration of sodium thiosulfate (M), scaled to cover 0.04 to 0.20 M; y-axis rate = 1/time (s⁻¹); plotted points; line through the points.",
+  "notesContext": [
+   "Sample data, concentration: 0.20 M, 20 s; 0.16 M, 25 s; 0.12 M, 34 s; 0.08 M, 50 s; 0.04 M, 102 s.",
+   "Rates (1/time) for those concentrations: 0.0500, 0.0400, 0.0294, 0.0200 and 0.0098 s⁻¹.",
+   "A graph of rate against concentration is a straight line through the origin, so rate is directly proportional to concentration.",
+   "Sample data, temperature: 20 °C, 80 s; 30 °C, 41 s; 40 °C, 21 s; 50 °C, 11 s.",
+   "Rates (1/time) for those temperatures: 0.0125, 0.0244, 0.0476 and 0.0909 s⁻¹.",
+   "A graph of rate against temperature is a curve rising ever more steeply. The rate roughly doubles for each 10 °C rise."
+  ],
+  "file": "chem17-s2--6f3a7127.svg"
+ },
+ {
+  "id": "chem17-s3--b8975a44",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "3. Catalysis",
+  "blockHeading": "Why a lower Ea speeds up the reaction, and how to label the diagram",
+  "lead": "The lower peak is what makes the reaction faster, and the labelling of the arrows is where marks are easily lost.",
+  "cue": "Diagram: two energy profile diagrams, exothermic and endothermic, each with axes “energy” and “progress of reaction”, reactant and product levels, an uncatalysed curve with a high peak and a catalysed curve with a lower dashed peak, and Ea (uncatalysed), Ea (catalysed) and ΔH marked with arrows.",
+  "notesContext": [
+   "With a lower Ea, a much greater fraction of collisions have enough energy to react. On the energy-distribution curve (a graph of how many particles have each energy), the Ea line moves to the left and the area beyond it increases, at the same temperature.",
+   "There is more on this in Rate of reaction and collision theory.",
+   "Arrows for Ea start at the reactant level, not the axis; the ΔH arrow runs from the reactants to the products."
+  ],
+  "file": "chem17-s3--b8975a44.svg"
+ },
+ {
+  "id": "chem19-s1--a9bd4e0e",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Self-ionisation of water and pH",
+  "blockHeading": "Kw values and neutral pH at different temperatures (Higher Level only)",
+  "lead": "Because Kw rises with temperature, the pH of pure water falls as it gets hotter, yet the water is still neutral. Neutral is defined by [H⁺] = [OH⁻], not by a fixed pH.",
+  "cue": "Diagram: a graph of neutral pH against temperature for pure water, with points plotted at each temperature and a smooth curve through them, falling as temperature rises. Labels: x-axis temperature (°C), y-axis pH, scales on both axes, plotted points, smooth curve.",
+  "notesContext": [
+   "Kw at 0 °C is 1.1 × 10⁻¹⁵, giving a neutral pH of 7.48.",
+   "Kw at 25 °C is 1.0 × 10⁻¹⁴, giving a neutral pH of 7.00.",
+   "Kw at 50 °C is 5.5 × 10⁻¹⁴, giving a neutral pH of 6.63.",
+   "Kw at 100 °C is 5.1 × 10⁻¹³, giving a neutral pH of 6.15.",
+   "Hot pure water has a pH below 7 but is still neutral, because [H⁺] and [OH⁻] increase equally and stay equal; neutral means [H⁺] = [OH⁻], not pH = 7.",
+   "The neutral pH is therefore lower at higher temperatures and higher at lower temperatures, so pH 7 is the neutral point only at 25 °C."
+  ],
+  "file": "chem19-s1--a9bd4e0e.svg"
+ }
+]

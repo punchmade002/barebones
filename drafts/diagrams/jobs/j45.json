@@ -1,0 +1,117 @@
+[
+ {
+  "id": "phy4-s1--164c38e3",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Newton's laws and types of force",
+  "blockHeading": "Force",
+  "lead": "To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.",
+  "cue": "Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.",
+  "notesContext": [
+   "A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.",
+   "Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.",
+   "The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².",
+   "Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons."
+  ],
+  "file": "phy4-s1--164c38e3.svg"
+ },
+ {
+  "id": "phy5-s1--4a64eb9e",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Density and pressure",
+  "blockHeading": "Investigation: determining density (aim, variables and apparatus)",
+  "lead": "Density is something you measure, not just calculate. You find the mass and the volume separately, using methods that depend on whether the sample is a regular solid, an irregular solid or a liquid.",
+  "cue": "Diagram: a measuring cylinder of water with a solid on a string being lowered in, the level before and after labelled; and a regular block on the balance.",
+  "notesContext": [
+   "Aim: to determine the density of (a) a regular solid, (b) an irregular solid and (c) a liquid, using primary data (your own measurements). Also to show that for one substance m/V is constant.",
+   "The measured quantities are mass and volume, plus length, width, height or diameter for a regular solid. Use the same balance and measuring instrument throughout, keep the temperature constant, and use pure samples (the same liquid for the liquid graph).",
+   "Apparatus: electronic balance, metre stick or ruler, vernier callipers (more precise than a ruler for small lengths), measuring cylinder, displacement (eureka) can, string, beaker, and the objects and liquid."
+  ],
+  "file": "phy5-s1--4a64eb9e.svg"
+ },
+ {
+  "id": "phy5-s1--82d153e4",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Density and pressure",
+  "blockHeading": "Pressure in fluids: properties",
+  "lead": "A fluid is a liquid or a gas. Unlike a solid, a fluid presses on every surface it touches, and the pressure changes in a predictable way with depth.",
+  "cue": "Diagram: a tank of liquid with a point at depth h below the surface and pressure arrows sideways, up and down at that point. Add a second tank of a different shape with the same depth h, labelled 'same pressure at the same depth'.",
+  "notesContext": [
+   "A fluid exerts pressure on everything in it and on the walls of its container. At any point in a fluid at rest the pressure acts in all directions, and the force it produces on a surface is at right angles to that surface.",
+   "Pressure in a fluid increases with depth, because a deeper point has more fluid above it pressing down.",
+   "At the same depth in the same fluid the pressure is the same, whatever the shape or width of the container. It depends only on the depth h, the density ρ of the fluid and g, not on the volume of fluid or the area of the base.",
+   "A thin tube and a wide lake of the same depth therefore have the same pressure at the bottom."
+  ],
+  "file": "phy5-s1--82d153e4.svg"
+ },
+ {
+  "id": "phy8-s1--2e6a16bb",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Universal gravitation and field strength",
+  "blockHeading": "How g varies: at the surface, with height and from body to body",
+  "lead": "Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.",
+  "cue": "Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field).",
+  "notesContext": [
+   "At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.",
+   "At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.",
+   "At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.",
+   "Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.",
+   "g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.",
+   "Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter."
+  ],
+  "file": "phy8-s1--2e6a16bb.svg"
+ },
+ {
+  "id": "phy8-s2--ae0bf14f",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. Measuring g: four models",
+  "blockHeading": "Pressure in a fluid: repeats, gauge pressure and diagram",
+  "lead": "The last method steps, the difference between gauge and absolute pressure, and a diagram complete this model.",
+  "cue": "Diagram: the cylinder of water with the surface marked; the probe at depth h connected to the data logger; the ruler beside the cylinder; h marked from the surface to the sensing opening.",
+  "notesContext": [
+   "5. Repeat for at least six depths, for example 0.05 m to 0.30 m. 6. Repeat and average if possible. 7. Plot P against h.",
+   "Gauge versus absolute pressure: g = P/(hρ) needs the pressure due to the liquid only. If the sensor reads absolute pressure (liquid plus atmosphere, about 1.01 × 10⁵ Pa), subtract the atmospheric reading first.",
+   "On a graph of absolute pressure against h the gradient is still ρg and the P-axis intercept is atmospheric pressure."
+  ],
+  "file": "phy8-s2--ae0bf14f.svg"
+ },
+ {
+  "id": "phy9-s1--1938c885",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Centripetal force and circular motion",
+  "blockHeading": "Vertical circle at constant angular velocity (Higher Level only)",
+  "lead": "In a vertical circle the weight points down at every position, so it helps the tension at the top and fights it at the bottom. Tracking those directions gives the maximum and minimum tension.",
+  "cue": "Diagram: two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension down. At the bottom: weight down and tension up. No centripetal or centrifugal arrow.",
+  "notesContext": [
+   "Take a ball of mass m whirled on a string at constant ω. The weight mg acts down at every point, and the tension T acts along the string towards the centre.",
+   "At the top, both the tension and the weight point towards the centre, so they add: T + mg = mrω². Therefore T = mrω² − mg, the minimum tension.",
+   "At the bottom the tension points up (towards the centre) and the weight points down: T − mg = mrω². Therefore T = mrω² + mg, the maximum tension, so the string is most likely to break at the bottom.",
+   "Worked example (sample data): a 0.50 kg ball on a 0.80 m string at ω = 8.0 rad s⁻¹ (g = 9.8 m s⁻²). mrω² = 0.50 × 0.80 × 8.0² = 25.6 N and mg = 0.50 × 9.8 = 4.9 N.",
+   "In the same example, at the top T = 25.6 − 4.9 = 20.7 N and at the bottom T = 25.6 + 4.9 = 30.5 N. The speed is v = rω = 6.4 m s⁻¹ throughout."
+  ],
+  "file": "phy9-s1--1938c885.svg"
+ },
+ {
+  "id": "bio10-s1--13426a96",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "Nucleotides, DNA and RNA",
+  "blockHeading": "DNA: the double helix and base pairing",
+  "lead": "DNA is not one chain but two, held together in a regular pattern. This shape explains how DNA can store information and be copied accurately.",
+  "cue": "Diagram: a short section of DNA drawn as a straight ladder of about four base pairs, labelled sugar (deoxyribose), phosphate, sugar–phosphate backbone, base pairs A–T and C–G, and hydrogen bonds; with a sketch of the twisted double helix.",
+  "notesContext": [
+   "DNA is double-stranded: two strands of nucleotides lie side by side, with the sugar–phosphate backbones on the outside and the bases pointing inwards, like the rails and rungs of a ladder.",
+   "The bases pair up: adenine always pairs with thymine (A–T) and cytosine always pairs with guanine (C–G). These are complementary base pairs.",
+   "Each pair is one purine with one pyrimidine, so every rung is the same width and the ladder stays an even shape.",
+   "The bases in a pair are held together by hydrogen bonds (weak attractions between molecules): two between A and T, and three between C and G.",
+   "Each hydrogen bond is weak, so the strands can be separated, or unzipped, when DNA is copied or read. There are millions of hydrogen bonds, so the molecule as a whole is stable.",
+   "The two linked strands are twisted around each other into a spiral called a double helix, like a twisted ladder."
+  ],
+  "file": "bio10-s1--13426a96.svg"
+ }
+]

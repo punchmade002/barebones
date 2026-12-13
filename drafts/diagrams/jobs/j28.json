@@ -1,0 +1,126 @@
+[
+ {
+  "id": "econ11-s5--80fc62a3",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "5. Irish macro data and the business cycle",
+  "blockHeading": "What each phase looks like, and the diagram",
+  "lead": "In each phase the five data series move in a typical way. Knowing the pattern lets you explain why series move together.",
+  "cue": "Diagram: Output (real GDP) on the vertical axis and Time on the horizontal. Draw a rising straight trend line and a wavy line crossing it. Label the peak or boom, the recession (falling part), the trough and the recovery (rising part). Mark one cycle from peak to peak.",
+  "notesContext": [
+   "In a boom output is above trend, unemployment is low, demand is strong, inflation is rising, tax revenue is high, government borrowing is low, confidence is high and profits rise.",
+   "In a recession output falls, unemployment rises, demand falls, inflation falls, tax revenue falls, spending on welfare rises, borrowing rises and business failures rise.",
+   "Across the cycle, the price level rises fastest in booms and in shocks. Government spending on welfare rises in a recession and tax revenue falls, so the deficit and debt rise, and surpluses in booms help reduce debt.",
+   "The cycle is not regular: the phases vary in length and size."
+  ],
+  "file": "econ11-s5--80fc62a3.svg"
+ },
+ {
+  "id": "econ16-s1--fb0ef69f",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "1. Profiling countries and the sources of growth",
+  "blockHeading": "Equality and inequality: the Lorenz curve and Gini coefficient",
+  "lead": "Income per head is an average, so it cannot show whether income is shared evenly. The Lorenz curve and the Gini coefficient measure how equally income is distributed.",
+  "cue": "Diagram: vertical axis 'Cumulative % of income', horizontal axis 'Cumulative % of households (poorest to richest)'. Draw the 45° line of perfect equality and two Lorenz curves below it, labelling the more bowed one as the more unequal country.",
+  "notesContext": [
+   "Three measures profile equality: the Lorenz curve, the Gini coefficient and the quintile share ratio (the income share of the top 20% divided by the share of the bottom 20%).",
+   "On the Lorenz diagram a 45° line shows perfect equality and the Lorenz curve lies below it. The further the curve bows away from the line, the more unequal the country.",
+   "Gini = A ÷ (A + B), where A is the area between the 45° line and the curve and B is the area below the curve. This is the standard textbook form.",
+   "A more bowed curve (lower and further from the 45° line) belongs to the more unequal country and has the higher Gini. Gini is written from 0 (perfect equality) to 1 (one person has everything).",
+   "A lower Gini means more equal. A high Gini means high inequality, not high average income, so a rich country can have a high or a low Gini.",
+   "Comparing the Gini before and after taxes and transfers shows what the tax and welfare system does to inequality."
+  ],
+  "file": "econ16-s1--fb0ef69f.svg"
+ },
+ {
+  "id": "econ3-s1--4a53711e",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "1. Sustainability and its indicators",
+  "blockHeading": "Indicators of inequality: the Lorenz curve and Gini",
+  "lead": "Income inequality is how unevenly income is shared among households. The Lorenz curve draws it as a picture, and the Gini coefficient turns the picture into one number.",
+  "cue": "Diagram: axes 'Cumulative % of households (poorest to richest)' across and 'Cumulative % of income' up. Draw the 45-degree line of equality, a Lorenz curve below it, area A between them, area B below the curve, and a more bowed second curve for greater inequality.",
+  "notesContext": [
+   "The Lorenz curve plots the cumulative share of income received (vertical axis) against the cumulative share of households (horizontal axis), ordered from poorest to richest.",
+   "The 45-degree line is the line of perfect equality, where each 10% of households gets 10% of income. The further the Lorenz curve bows below it, the more unequal the distribution.",
+   "Gini = A ÷ (A + B), where A is the area between the line of equality and the Lorenz curve and B is the area below the Lorenz curve.",
+   "The Gini lies between 0 (perfect equality) and 1 (one household has all the income); some sources show it on a 0 to 100 scale. A higher Gini means more inequality. Read it, do not calculate it from a curve.",
+   "The income share ratio (quintile share ratio) is the income share of the top 20% of households divided by that of the bottom 20%. A bigger ratio means more inequality.",
+   "Reading a chart: the country with the lowest Gini has the lowest inequality. A high Gini does not mean a high average income, only a less even split."
+  ],
+  "file": "econ3-s1--4a53711e.svg"
+ },
+ {
+  "id": "econ4-s1--36eed9bb",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "1. Demand, supply and the price mechanism",
+  "blockHeading": "Equilibrium, surplus and shortage",
+  "lead": "Demand and supply only meet at one price. At any other price one side wants more than the other, and the gap pushes the price back towards the point where they agree.",
+  "cue": "Diagram: axes Price (€) and Quantity. Downward-sloping D, upward-sloping S, crossing at E with P₀ and Q₀ on the axes (dotted lines). Above P₀ mark P₁ with Qd, Qs and the gap 'Surplus'. Below P₀ mark P₂ with the gap 'Shortage'. Arrows to P₀.",
+  "notesContext": [
+   "Equilibrium price is the price at which quantity demanded equals quantity supplied, and the quantity traded there is the equilibrium quantity. On the graph it is where the demand and supply curves cross.",
+   "At equilibrium the market clears (every buyer who wants to buy finds a seller), so there is no tendency for the price to change.",
+   "Surplus (excess supply): at a price above equilibrium, quantity supplied exceeds quantity demanded. Unsold stock builds up, so sellers cut prices. Quantity demanded rises and quantity supplied falls until equilibrium is reached.",
+   "Shortage (excess demand): at a price below equilibrium, quantity demanded exceeds quantity supplied. Buyers compete for the limited stock, so sellers raise prices. Quantity supplied rises and quantity demanded falls until equilibrium is reached.",
+   "The size of a surplus or shortage is the horizontal distance between the supply and demand curves at that price, read as a difference in quantity.",
+   "Only a change in the good's own price causes a movement along a curve. Other factors, such as incomes or costs, shift the whole curve, and that is taught in the notes on changes in demand and supply."
+  ],
+  "file": "econ4-s1--36eed9bb.svg"
+ },
+ {
+  "id": "econ6-s2--ef141824",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "2. Costs and revenue",
+  "blockHeading": "The relationship between MC and AC",
+  "lead": "The marginal curve and the average curve are linked by simple arithmetic, the same as your average mark in a series of tests. Be ready to explain this relationship with a diagram.",
+  "cue": "Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw AFC falling, AVC and AC U-shaped, and MC U-shaped, cutting AVC and AC from below just after their lowest points. Label each curve and mark the minimum of AC.",
+  "notesContext": [
+   "When MC is less than AC, AC is falling. When MC is greater than AC, AC is rising. When MC equals AC, AC is at its minimum.",
+   "Why: the marginal unit is added to the average. A new unit costing less than the average pulls it down, one costing more pulls it up, and one at equal cost leaves it unchanged. A test score below or above your average mark does the same.",
+   "The same holds for MC and AVC: MC cuts AVC at the lowest point of AVC. MC does not cut AFC, because AFC has no minimum.",
+   "So the MC curve cuts the AC curve from below at AC's lowest point, and rises above AC after that.",
+   "Sample table: MC (€26) is below AVC (€29) at Q = 4 and above it (€34 against €30) at Q = 5, so MC cuts AVC between Q = 4 and Q = 5.",
+   "Sample table: MC (€34) is below AC (€42) at Q = 5 and above it (€50 against €43.33) at Q = 6, so MC cuts AC between Q = 5 and Q = 6."
+  ],
+  "file": "econ6-s2--ef141824.svg"
+ },
+ {
+  "id": "econ6-s3--ebcc6260",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "3. Short run, long run and profit maximisation",
+  "blockHeading": "Diagram D6 and finding the output from a table",
+  "lead": "Exams ask you to find the profit-maximising output from a diagram or a table. Use the same steps each time and confirm with profit.",
+  "cue": "Diagram: axes 'Costs and revenue (€)' and 'Output (Q)'. Draw MR (horizontal for a price-taker, falling below AR for a price-maker) and a U-shaped MC cutting MR from below at E. Drop Q* from E to the axis and read the price. Add AC and shade the profit rectangle.",
+  "notesContext": [
+   "Table method: calculate MC and MR for each output, find where MC equals MR (or the last output at which MR is at least MC), check MC is rising, and confirm with profit = TR − TC.",
+   "SEC wording: the firm should produce the output where its marginal cost equals marginal revenue, because the extra cost of the last unit equals its extra revenue.",
+   "When the two columns never exactly meet, produce up to the last unit with MR ≥ MC.",
+   "Sample data, price-taker at €45, so MR = €45. Profit for Q = 0 to 6: −60, −55, −40, −15, 4, 15, 10. MC for Q = 1 to 6: 40, 30, 20, 26, 34, 50.",
+   "MC (€34) is below MR at Q = 5 and MC (€50) is above it at Q = 6, so MC cuts MR from below between Q = 5 and Q = 6. The firm produces 5 units: profit €225 − €210 = €15, the highest.",
+   "At Q = 6 the 6th unit adds €45 to revenue and €50 to cost, so profit falls to €10. AC at Q = 5 is €42, so profit per unit is 45 − 42 = €3 and total profit is 3 × 5 = €15."
+  ],
+  "file": "econ6-s3--ebcc6260.svg"
+ },
+ {
+  "id": "econ7-s2--50b4ab48",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "2. Taxes, subsidies, price controls and legislation in markets",
+  "blockHeading": "Maximum prices (price ceilings)",
+  "lead": "A maximum price is a legal limit above which a good cannot be sold. The aim is to protect consumers, but it creates a shortage if it is set too low.",
+  "cue": "Diagram: Price (€) and Quantity axes, with S, D and equilibrium E (Pₑ, Qₑ). Draw a horizontal line at P_max below Pₑ. Mark Q_S and Q_D at that price and label the gap as the shortage (excess demand).",
+  "notesContext": [
+   "A maximum price is meant to stop consumers being charged what the government judges excessive prices. To have any effect it must be set below the equilibrium price. A ceiling above equilibrium does nothing.",
+   "At the controlled price, quantity demanded is greater than quantity supplied. This is a shortage (excess demand). The quantity actually traded is the lower quantity supplied.",
+   "Consequences: rationing (queues or favours), a black market where goods change hands above the legal price, and a fall in quality and in new supply because producers earn less. Consumers who find the good gain, while others go without.",
+   "Rent controls are an example, aimed at keeping rents affordable. Landlords say rent control, taxation and changing laws led some to leave the market, which reduces supply of rental homes, shifts supply left and raises the market rent.",
+   "Irish rent controls are called Rent Pressure Zones, introduced in 2016 to limit rent increases in designated areas. A proposed EU limit on electricity prices during the 2022 energy crisis is another example of a ceiling set below the market price.",
+   "Sample data: at a maximum price of €4, demand is 80 and supply is 20, so the shortage is 60."
+  ],
+  "file": "econ7-s2--50b4ab48.svg"
+ }
+]

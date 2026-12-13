@@ -1,0 +1,126 @@
+[
+ {
+  "id": "bio10-s1--9883c3cd",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Nucleotides, DNA and RNA",
+  "blockHeading": "RNA",
+  "lead": "DNA stays safe in the nucleus, so the cell needs a working copy of its instructions to take out and use. That working copy is RNA, a similar molecule with a few key differences.",
+  "cue": "Diagram: a short single RNA strand of about four nucleotides, labelled ribose, phosphate, backbone and bases, including uracil.",
+  "notesContext": [
+   "RNA is usually single-stranded: one chain of nucleotides with its own sugar–phosphate backbone. RNA molecules are much shorter than DNA molecules.",
+   "RNA nucleotides contain ribose instead of deoxyribose, and uracil instead of thymine. Uracil pairs with adenine (A–U) whenever RNA pairs with DNA or with another RNA.",
+   "A single strand can fold back on itself where its bases pair up, giving some RNA molecules a fixed shape.",
+   "RNA uses the information in DNA to make proteins, so it acts as the go-between for DNA and the protein-making machinery.",
+   "Three main types of RNA are named here, with no more detail. Messenger RNA (mRNA) carries a copy of a gene from the nucleus to a ribosome (the structure that makes proteins).",
+   "Transfer RNA (tRNA) brings amino acids to the ribosome; ribosomal RNA (rRNA) forms part of the ribosome. There is more on this in DNA Replication, Protein Synthesis and Mutations."
+  ],
+  "file": "bio10-s1--9883c3cd.svg"
+ },
+ {
+  "id": "bio11-s1--acb24896",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Chromosome structure and genes",
+  "blockHeading": "Histones and how DNA is packed (Higher Level only)",
+  "lead": "Histones are the proteins that pack eukaryotic DNA into a small space. Without them, about 2 m of DNA per cell could not fit in the nucleus or be moved safely when the cell divides.",
+  "cue": "Diagram: DNA double helix wound around histone cores to form nucleosomes, then the coiled chromatin fibre, then a condensed chromosome; label DNA, histone, nucleosome, chromatin and chromosome.",
+  "notesContext": [
+   "Histones are small proteins around which the DNA of a eukaryotic chromosome is wound. They are positively charged, while the phosphate groups of the DNA backbone are negatively charged, so DNA binds tightly to them.",
+   "The DNA wraps nearly twice around a core of eight histone proteins, forming a bead called a nucleosome. Nucleosomes are joined by short stretches of linker DNA, like beads on a string.",
+   "The string of nucleosomes coils and loops further, and before division it condenses into the visible chromosome.",
+   "Histones do three jobs: they pack a very long DNA molecule into a small nucleus, they protect the DNA and keep it untangled during division, and they help control which genes can be read.",
+   "DNA wound tightly around histones cannot be reached by the enzymes that read genes, so those genes are switched off; loosely packed regions are active, which means their genes can be read.",
+   "Chemical changes to histones are one of the epigenetic mechanisms (ways of switching genes on or off without changing the DNA sequence). There is more on this in Genetic and epigenetic mechanisms."
+  ],
+  "file": "bio11-s1--acb24896.svg"
+ },
+ {
+  "id": "bio11-s10--54d24afd",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Sex determination",
+  "blockHeading": "Gametes and the cross",
+  "lead": "Body cells have two sex chromosomes, but gametes are made by meiosis (the cell division that halves the chromosome number), so each gamete gets only one. Writing out which gametes each parent makes lets you model the cross and predict the sexes of the children.",
+  "cue": "Diagram: the Punnett square of this cross, with the mother's egg (X) on one side and the father's sperm (X and Y) on the other, each box labelled with genotype and sex.",
+  "notesContext": [
+   "Gametes are haploid (they have half the usual chromosome number), with 23 chromosomes: 22 autosomes and one sex chromosome.",
+   "All of a woman's eggs carry an X (23,X), because she has only X chromosomes to pass on.",
+   "A man's sperm carry either an X (23,X) or a Y (23,Y), in equal numbers, because the X and Y separate into different cells in meiosis.",
+   "Parents' phenotypes (what they are): female × male.",
+   "Parents' genotypes (their sex chromosomes): XX × XY.",
+   "Gametes: X × X, Y."
+  ],
+  "file": "bio11-s10--54d24afd.svg"
+ },
+ {
+  "id": "bio11-s7--8bbc63ca",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Mendel's Laws",
+  "blockHeading": "The Law of Segregation (Higher Level only)",
+  "lead": "Mendel's first law explains the 3 : 1 ratio. It is about the two alleles of a single gene, and what happens to them when gametes (sex cells) are made.",
+  "cue": "Diagram: a diploid cell with one homologous pair, one chromosome carrying T and the other t at the same position, dividing by meiosis into gametes, half with T and half with t. Labels: homologous pair, allele T, allele t, locus, meiosis, gametes (haploid).",
+  "notesContext": [
+   "Statement: “The two alleles (factors) of a gene separate (segregate) from each other during gamete formation, so that each gamete receives only one allele of each gene.”",
+   "Shorter accepted form: “Inherited traits are controlled by pairs of factors (alleles), which separate during gamete formation.”",
+   "A heterozygous tall plant (Tt, carrying two different alleles) forms two types of gamete, T and t, in equal numbers, so half the gametes carry T and half carry t.",
+   "Random fertilisation of these gametes in Tt × Tt gives 1 TT : 2 Tt : 1 tt and 3 tall : 1 dwarf, the 3 : 1 Mendel observed. There is more on this in Monohybrid crosses.",
+   "Chromosome basis (Mendel did not know this): the two alleles of a gene lie at the same locus (position) on the two chromosomes of a homologous pair, the matching pair of chromosomes, one from each parent.",
+   "In meiosis the homologous chromosomes separate into different cells, carrying one allele each into each gamete. This is why the alleles segregate."
+  ],
+  "file": "bio11-s7--8bbc63ca.svg"
+ },
+ {
+  "id": "bio11-s7--ac512956",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Mendel's Laws",
+  "blockHeading": "The Law of Independent Assortment (Higher Level only)",
+  "lead": "Mendel's second law deals with two different genes at once. It says that how one gene's alleles are shared out into gametes does not affect how another gene's alleles are shared out.",
+  "cue": "Diagram: a cell with two homologous pairs (a long pair carrying R and r, a short pair carrying Y and y) in the two possible arrangements. Arrangement 1 gives RY and ry; arrangement 2 gives Ry and rY. Labels: homologous pairs, alleles, two equally likely arrangements, four gamete types.",
+  "notesContext": [
+   "Statement: “When gametes form, the alleles of one gene separate independently of the alleles of another gene, so either allele of one gene can combine at random with either allele of another gene.”",
+   "Equivalent: “Each member of a pair of factors can combine randomly with either member of another pair.”",
+   "The law applies to genes on different chromosomes (unlinked genes). Genes close together on the same chromosome tend to be inherited together and break this rule.",
+   "A plant heterozygous for seed shape and seed colour (RrYy) forms four types of gamete, RY, Ry, rY and ry, in equal numbers (1/4 each).",
+   "This is because whether a gamete gets R or r has no effect on whether it gets Y or y.",
+   "Chromosome basis: when homologous pairs line up in meiosis, the way one pair lines up is independent of the way another pair lines up."
+  ],
+  "file": "bio11-s7--ac512956.svg"
+ },
+ {
+  "id": "bio11-s9--899fc762",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Linkage",
+  "blockHeading": "What linkage is (Higher Level only)",
+  "lead": "Genes that sit on the same chromosome are passed on together, because a chromosome goes into a gamete as one piece. This is called linkage.",
+  "cue": "Diagram: two vertical bars (a homologous pair), one labelled with A above B, the other with a above b, at matching positions; label “homologous chromosomes”, “linked genes” and “locus”.",
+  "notesContext": [
+   "Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome passes into a gamete (a sex cell) as one unit, so any two genes on it travel together.",
+   "Linked genes are not joined to each other in any special way. They are simply on the same DNA molecule, which is why they are inherited together.",
+   "All the genes on one chromosome form a linkage group, so there are as many linkage groups as there are chromosome pairs.",
+   "Linked genotypes show the alleles (versions of a gene) on each chromosome together, with a line or slash for the pair of chromosomes. AB/ab means one chromosome carries A and B and its homologue (the matching chromosome of the pair) carries a and b."
+  ],
+  "file": "bio11-s9--899fc762.svg"
+ },
+ {
+  "id": "bio11-s9--e976fa33",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Linkage",
+  "blockHeading": "How linkage affects independent assortment (Higher Level only)",
+  "lead": "Independent assortment means the alleles of one gene are sorted into gametes without affecting the alleles of another gene. That only works if the genes are on separate chromosomes, so linkage is an exception to it.",
+  "cue": "Diagram: side by side, (a) unlinked genes: two chromosome pairs (A/a on one, B/b on the other) giving four gamete types AB, Ab, aB, ab; (b) linked genes: one chromosome pair, A and B on one homologue, a and b on the other, giving two gamete types AB and ab.",
+  "notesContext": [
+   "The Law of Independent Assortment holds only for genes on different chromosomes. The Law of Segregation still applies to each gene, so linkage is an exception to one law, not a refutation of Mendel.",
+   "Linked genes do not assort independently: the alleles on one chromosome move together into the same gamete when the homologous chromosomes separate in meiosis (the cell division that makes gametes).",
+   "A double heterozygote (heterozygous for both genes) with linked genes, AB/ab, produces only two types of gamete, AB and ab, in equal numbers.",
+   "An unlinked double heterozygote produces four types (AB, Ab, aB, ab) instead. The gametes Ab and aB (new combinations) are not formed when the genes are linked, because A and B stay together on one chromosome.",
+   "Offspring show only (or mostly) the parental combinations of traits, while the new combinations seen with unlinked genes are missing (or rare).",
+   "So linkage gives fewer types of offspring and less variation, and the ratios differ from 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1."
+  ],
+  "file": "bio11-s9--e976fa33.svg"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "chem11-s1--9bdedbcb",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "1. Acids, bases and their reactions",
+  "blockHeading": "Properties of acids",
+  "lead": "Acids show a common set of properties that can be observed in the laboratory and at home. These shared properties are how we decide whether a substance counts as an acid.",
+  "cue": "Diagram: a corrosive hazard symbol, a black drawing of liquid being poured from a test tube onto a hand and a metal object. Labels: corrosive symbol, test tube, liquid, hand, metal object.",
+  "notesContext": [
+   "Acids taste sour, but laboratory chemicals must never be tasted because many are corrosive or poisonous.",
+   "Acids turn blue litmus (a dye that changes colour in acids and bases) red, and they have a pH below 7 (pH is a number that describes how acidic or basic a solution is).",
+   "Acids react with reactive metals such as magnesium and zinc to give hydrogen gas, so bubbles form on the metal.",
+   "Acids react with carbonates (compounds containing the CO₃²⁻ ion, such as chalk) to give carbon dioxide, seen as fizzing.",
+   "Acids neutralise bases, which means they react with them so that both lose their acidic or basic character.",
+   "Examples: hydrochloric acid (HCl), sulfuric acid (H₂SO₄), nitric acid (HNO₃), ethanoic acid (CH₃COOH, in vinegar) and citric acid (in citrus fruits)."
+  ],
+  "file": "chem11-s1--9bdedbcb.svg"
+ },
+ {
+  "id": "chem12-s2--3cd509ed",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "2. Titration curves, indicators and vinegar",
+  "blockHeading": "Vinegar investigation: method",
+  "lead": "The method has two parts: an accurate ten-fold dilution of the vinegar, then a titration of the diluted vinegar against sodium hydroxide. There is more on the rinsing and titration technique in the notes on acid–base titrations.",
+  "cue": "Diagram: a burette of sodium hydroxide above a conical flask of diluted vinegar with phenolphthalein on a white tile; and the 250 cm³ volumetric flask used for the dilution, labelled with the 25.0 cm³ pipette.",
+  "notesContext": [
+   "Dilute the vinegar ten times: pipette 25.0 cm³ of vinegar into a 250 cm³ volumetric flask (a flask with one mark for an exact volume), make up to the mark with deionised water and invert about 20 times to mix.",
+   "Rinse the burette with deionised water, then with the standard sodium hydroxide solution, and fill it. Rinsing with the solution itself stops leftover water diluting it.",
+   "Rinse a pipette with deionised water, then with the diluted vinegar, and transfer 25.0 cm³ of diluted vinegar to a conical flask.",
+   "Add two or three drops of phenolphthalein.",
+   "Titrate with the sodium hydroxide, swirling, until the solution turns a permanent pale pink. Do a rough titration, then accurate titrations until two agree within 0.1 cm³."
+  ],
+  "file": "chem12-s2--3cd509ed.svg"
+ },
+ {
+  "id": "chem17-s1--f3e3f1fe",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "1. Rate of reaction and collision theory",
+  "blockHeading": "Following a reaction: gas volume and mass loss",
+  "lead": "To find a rate you need a property that changes as the reaction goes and that you can measure repeatedly. When a reaction gives off a gas, either the gas volume or the mass lost can be tracked.",
+  "cue": "Diagram: a flask joined by a delivery tube to a gas syringe, or to an inverted graduated cylinder full of water standing in a trough; label the flask, reactants, delivery tube and the gas collector.",
+  "notesContext": [
+   "Measure the volume of gas produced at regular time intervals, collected in a gas syringe (a calibrated syringe that the gas pushes out) or over water in an inverted graduated cylinder, e.g. oxygen from hydrogen peroxide.",
+   "When volume is measured, collect the gas in a graduated cylinder or gas syringe, not a gas jar, because a gas jar has no scale to read the volume from.",
+   "Measure the loss in mass as a gas escapes, with the flask on an electronic balance, because the escaping gas carries mass away from the flask.",
+   "A cotton-wool plug in the flask neck lets the gas out but stops acid spray being lost, which would give a false mass loss.",
+   "Equation for the mass-loss method: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); the carbon dioxide escapes."
+  ],
+  "file": "chem17-s1--f3e3f1fe.svg"
+ },
+ {
+  "id": "chem17-s2--c0efd960",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "2. Investigation: factors affecting rate",
+  "blockHeading": "Investigation 2: safety, errors and diagram",
+  "lead": "Sulfur dioxide is made in this reaction, so there is a safety point to state. The timing relies on judgement, so there are also errors to know.",
+  "cue": "Diagram: conical flask standing on white paper marked with a cross, eye looking down from above; thermometer and water bath for the temperature runs.",
+  "notesContext": [
+   "Safety: sulfur dioxide is a toxic, choking gas that is dangerous for people with asthma. Work in a well-ventilated room, do not heat above about 60 °C, and pour the mixture away promptly when each run ends.",
+   "Judging when the cross disappears is subjective (it depends on the person looking), so use the same observer and the same cross.",
+   "A delay in starting the stopwatch affects the time recorded, because the clock must start the moment the solutions mix.",
+   "The temperature falls during a warm run, which is why the average of the start and end temperatures is used."
+  ],
+  "file": "chem17-s2--c0efd960.svg"
+ },
+ {
+  "id": "chem18-s2--951d8728",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "2. Le Châtelier's principle",
+  "blockHeading": "Changing the temperature",
+  "lead": "Heat behaves like a reactant or a product: an exothermic reaction (one that releases heat, ΔH negative) gives out heat, and an endothermic one (ΔH positive) absorbs it. Changing the temperature moves the equilibrium to oppose the change in heat.",
+  "cue": "Diagram: two sealed tubes of the brown mixture, one in hot water and one in ice-water, each labelled with its colour.",
+  "notesContext": [
+   "Raising the temperature shifts the equilibrium in the endothermic direction, which absorbs heat; lowering it shifts the equilibrium in the exothermic direction, which releases heat.",
+   "If the forward reaction is exothermic (ΔH negative), heating shifts the equilibrium to the left and cooling shifts it to the right; the reverse is true if the forward reaction is endothermic.",
+   "Example: 2NO₂(g) ⇌ N₂O₄(g), with ΔH about −57 kJ mol⁻¹. Heating shifts the equilibrium to the left, giving a darker brown mixture with more NO₂.",
+   "Cooling the same mixture in ice-water shifts the equilibrium to the right, giving a paler mixture because more colourless N₂O₄ forms.",
+   "Temperature is the only one of these disturbances that changes Kc: for an exothermic forward reaction Kc falls as temperature rises; for an endothermic one it rises."
+  ],
+  "file": "chem18-s2--951d8728.svg"
+ },
+ {
+  "id": "chem18-s2--dea0f05f",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "2. Le Châtelier's principle",
+  "blockHeading": "Cobalt(II) chloride: temperature, safety and diagram",
+  "lead": "Because the forward reaction is endothermic, temperature changes move this equilibrium in a predictable direction. The chemicals involved need careful handling.",
+  "cue": "Diagram: three test tubes of the violet mixture, one in a beaker of hot water (blue), one in a beaker of ice-water (pink) and one at room temperature as a control (violet), with a thermometer in each beaker.",
+  "notesContext": [
+   "Heating: a tube placed in a beaker of hot water (about 80 °C) turns blue, because heating favours the endothermic forward reaction.",
+   "Cooling: a tube placed in ice-water turns pink, because cooling favours the exothermic reverse reaction.",
+   "The changes reverse when the tubes return to room temperature, showing that the reaction is reversible and still dynamic.",
+   "Because heating shifts this equilibrium to the right, Kc for it increases with temperature.",
+   "Safety: concentrated hydrochloric acid is corrosive and gives off choking fumes, so wear goggles and gloves and work in a fume cupboard.",
+   "Safety: cobalt(II) chloride is toxic, may cause cancer and skin allergy, and is harmful to aquatic life, so wear gloves and put waste in the residue container, not the sink."
+  ],
+  "file": "chem18-s2--dea0f05f.svg"
+ },
+ {
+  "id": "chem20-s3--7bac3e72",
+  "subject": "chemistry",
+  "kind": "apparatus",
+  "subsection": "3. Treating drinking water",
+  "blockHeading": "Overview of water treatment",
+  "lead": "Water taken from rivers, lakes or the ground is not safe to drink as it comes. Treatment is a series of steps, each removing a different problem, so that the water that reaches your tap is safe.",
+  "cue": "Diagram: a flow diagram of a treatment plant showing the intake with screen, flocculation tank (aluminium sulfate added), sedimentation tank (sludge removed), sand filter beds, chlorine and/or UV unit, fluoride and pH adjustment, storage reservoir and distribution pipes.",
+  "notesContext": [
+   "Drinking water must be free of harmful microorganisms (bacteria, viruses and other living things too small to see) and harmful chemicals, and must be clear, colourless and odourless.",
+   "In Ireland, public water supplies are treated by Uisce Éireann (Irish Water) and must meet the limits in the EU Drinking Water Directive (the European law that sets the maximum levels of contaminants).",
+   "The usual order of treatment is screening, flocculation (coagulation), sedimentation, filtration (sand and, in some plants, microfiltration), disinfection (chlorination and/or UV), fluoridation and pH adjustment.",
+   "The exact steps depend on the source water, so a plant treating a clean source needs fewer steps than one treating a muddy river.",
+   "The first steps remove suspended solids (tiny solid particles carried along in the water) by physical means; the later steps kill microorganisms and adjust the chemistry of the water."
+  ],
+  "file": "chem20-s3--7bac3e72.svg"
+ }
+]

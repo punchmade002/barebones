@@ -1,0 +1,124 @@
+[
+ {
+  "id": "phy9-s1--beb362c8",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Centripetal force and circular motion",
+  "blockHeading": "A person on the equator (Higher Level only)",
+  "lead": "Even someone standing still on the Earth is moving in a circle, because the Earth rotates. The force needed is tiny, but it makes the scale reading slightly smaller than the weight.",
+  "cue": "Diagram: a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the Earth's axis and the direction of rotation marked.",
+  "notesContext": [
+   "The Earth turns once in about 24 h (T = 86 400 s), so a person on the equator moves in a circle of radius R_E (about 6.4 × 10⁶ m) at speed v = 2πR_E/T.",
+   "The centripetal force towards the Earth's centre is the difference between the weight (down) and the normal reaction N (up, the push of the ground or scale): mg − N = mv²/R_E.",
+   "So N = mg − mv²/R_E, slightly less than mg. A scale reads N, not the weight.",
+   "Worked example (sample data): a 60 kg person (g = 9.8 m s⁻²). v = 2πR_E/T = 465 m s⁻¹ and ω = 2π/T = 7.27 × 10⁻⁵ rad s⁻¹.",
+   "In the same example, the centripetal force = mv²/R_E = 60 × 465²/(6.4 × 10⁶) = 2.0 N.",
+   "Weight = 60 × 9.8 = 588 N, so N = 588 − 2.0 = 586 N, about 0.35 % less than the weight."
+  ],
+  "file": "phy9-s1--beb362c8.svg"
+ },
+ {
+  "id": "bio11-s6--2d5810ee",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Incomplete dominance",
+  "blockHeading": "Second cross: heterozygote × heterozygote (Higher Level only)",
+  "lead": "Crossing two pink plants brings the parental colours back, which is the classic test of incomplete dominance. Set it out in the standard layout, line by line.",
+  "cue": "Diagram: draw the 2 × 2 Punnett square for RW × RW. Labels: gametes R and W on each side; boxes RR, RW, RW, WW; each box labelled red, pink, pink or white (or shaded red, pink, white).",
+  "notesContext": [
+   "Parents' phenotypes: pink × pink.",
+   "Parents' genotypes: RW × RW.",
+   "Gametes: R, W × R, W, because each parent can pass on either of its two alleles.",
+   "Punnett square (a grid showing every possible combination of gametes): RR, RW / RW, WW.",
+   "Offspring genotypes: 1 RR : 2 RW : 1 WW.",
+   "Offspring phenotypes: 1 red : 2 pink : 1 white (25% red, 50% pink, 25% white)."
+  ],
+  "file": "bio11-s6--2d5810ee.svg"
+ },
+ {
+  "id": "bio13-s1--bb0bbb84",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Enzymes as catalysts",
+  "blockHeading": "Why enzymes matter for metabolism",
+  "lead": "Metabolism is the sum of all the chemical reactions in a living thing. Enzymes make these reactions possible, and they usually work in sequences called pathways.",
+  "cue": "Diagram: a pathway written as A → B → C → D, with enzyme 1, enzyme 2 and enzyme 3 written over the arrows.",
+  "notesContext": [
+   "Every reaction of metabolism is catalysed by its own specific enzyme.",
+   "Without enzymes, the reactions that keep cells alive (respiration, photosynthesis, protein synthesis, DNA copying, digestion) would be far too slow at the temperatures and pH inside living things.",
+   "Most processes are metabolic pathways: a sequence of reactions, each catalysed by a different enzyme, in which the product of one reaction is the substrate of the next.",
+   "Respiration and photosynthesis are such pathways. There is more on this in Respiration and Photosynthesis."
+  ],
+  "file": "bio13-s1--bb0bbb84.svg"
+ },
+ {
+  "id": "bio16-s2--a80177aa",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Mitosis and meiosis",
+  "blockHeading": "Roles in multicellular organisms",
+  "lead": "A multicellular organism uses mitosis to build and maintain its body, and meiosis only to make cells for sexual reproduction. Keeping these jobs separate matters for what offspring inherit.",
+  "cue": "Diagram: bread mould sporangiophore. Labels: sporangiophore, sporangium (labelled M, the spore case at the top where spores are formed).",
+  "notesContext": [
+   "Mitosis for growth: a multicellular organism develops from a single cell, the zygote, by repeated mitosis, so every body cell has the same genetic information as the zygote.",
+   "In plants, growth by mitosis is concentrated at the tips of roots and shoots (regions called meristems).",
+   "Mitosis for repair and replacement: cells that wear out or are damaged are replaced, for example when a cut heals, when skin cells and the cells lining the gut are replaced, and when new blood cells are made in the bone marrow (stem cells there divide by mitosis).",
+   "Mitosis for asexual reproduction: some multicellular organisms, including many plants, also reproduce asexually by mitosis, producing clones of the parent. Methods of asexual reproduction in plants are not on the specification.",
+   "Meiosis for sexual reproduction takes place only in the reproductive organs. In humans it happens in the testes (forming sperm) and the ovaries (forming eggs). There is more on how human gametes form in 'Gametes and fertilisation'. In flowering plants it happens in the anthers and the ovules, leading to the pollen grains and the egg cell.",
+   "Because body cells are made by mitosis and gametes by meiosis, a change to the DNA of a body cell, such as a skin cell, is not passed to offspring. A change in a cell that gives rise to gametes can be."
+  ],
+  "file": "bio16-s2--a80177aa.svg"
+ },
+ {
+  "id": "bio18-s2--6d59a640",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "The axial skeleton",
+  "blockHeading": "Ribs and sternum",
+  "lead": "The ribs and sternum together form the rib cage, a bony cage around the chest. It must be strong enough to protect the organs inside but also able to move, because the chest changes size when we breathe.",
+  "cue": "Diagram: front view of the rib cage labelling the sternum, ribs, costal cartilage, true, false and floating ribs, thoracic vertebrae (behind), and the position of the clavicles.",
+  "notesContext": [
+   "There are 12 pairs of ribs: curved, flat bones that form the rib cage around the chest. At the back, every rib is joined to a thoracic vertebra by small joints that let it move.",
+   "The first seven pairs (true ribs) are joined directly to the sternum by strips of flexible costal cartilage.",
+   "Pairs 8 to 10 (false ribs) are joined to the cartilage of the rib above them.",
+   "Pairs 11 and 12 (floating ribs) are attached only at the back, to the vertebrae, and are free at the front.",
+   "The rib cage protects the heart and lungs, and partly the liver, stomach and kidneys.",
+   "Because the ribs are curved and joined by flexible cartilage, the cage can absorb blows and can move. The intercostal muscles between the ribs raise and lower the rib cage, changing the volume of the chest in breathing. There is more on this in Gas exchange and the breathing mechanism."
+  ],
+  "file": "bio18-s2--6d59a640.svg"
+ },
+ {
+  "id": "bio20-s1--7da48d2c",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Glands, locations and hormones",
+  "blockHeading": "The endocrine system",
+  "lead": "Your body coordinates itself partly with chemical messengers called hormones, which travel in the blood. The glands that release them directly into the blood make up the endocrine system.",
+  "cue": "Diagram: outline of the human body showing the position of the pituitary, thyroid, parathyroids, adrenals, pancreas, ovaries and testes.",
+  "notesContext": [
+   "A hormone is a chemical messenger made by an endocrine gland, carried in the blood, that acts on specific target cells or organs. Only cells with receptors (molecules that the hormone fits onto) for that hormone respond, so a hormone reaches the whole body but affects only its targets.",
+   "Endocrine glands are ductless: they have no tubes, so they secrete hormones directly into the blood, which carries them round the body.",
+   "Exocrine glands secrete through ducts (tubes) to the place where the secretion is used, for example the salivary glands and sweat glands.",
+   "The pancreas is both: an exocrine gland making digestive enzymes, and an endocrine gland making insulin."
+  ],
+  "file": "bio20-s1--7da48d2c.svg"
+ },
+ {
+  "id": "bio30-s5--00a7ebb5",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Investigation: rate of transpiration",
+  "blockHeading": "Results, graphs and conclusions",
+  "lead": "Primary data are the results you collect yourself. They only become evidence when they are tabulated, graphed and explained using the theory of how each factor works.",
+  "cue": "Diagram: four leaves hanging on a string, labelled A untreated, B upper surface coated, C lower surface coated and D both surfaces coated, with a bar chart of the expected percentage mass loss, with A highest, B slightly lower, C much lower and D lowest.",
+  "notesContext": [
+   "Record the primary data in a table: the independent variable (e.g. lamp distance in cm, fan setting, temperature in °C or leaf area in cm²), the three readings of distance moved in the set time, the mean, and the rate in mm per minute or mm³ per minute.",
+   "For the cuticle investigation, record the starting mass, each day's mass and the percentage mass loss for each leaf.",
+   "Plot the mean rate on the y-axis against the independent variable on the x-axis, with units. Use a bar chart for categories, such as fan settings, treatments A to D, or still and moving air, and a line graph for continuous variables, such as temperature, leaf area or light intensity.",
+   "Expected patterns: the rate rises with air movement, temperature, leaf area and light intensity. It falls with a thick or artificial cuticle, especially on the lower surface, and with raised CO₂.",
+   "At high light intensity the rate levels off once the stomata are fully open, because they cannot open any wider.",
+   "Conclusion: state the relationship shown by the primary data, explain it using the theory of how each factor works (gradient, evaporation and stomatal opening), and say whether it supports the hypothesis. Use the mean of the repeats, and compare with other groups' results."
+  ],
+  "file": "bio30-s5--00a7ebb5.svg"
+ }
+]

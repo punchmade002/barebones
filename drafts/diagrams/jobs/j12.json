@@ -1,0 +1,121 @@
+[
+ {
+  "id": "phy1-s2--5b3f446c",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "2. Questions, hypotheses and designing investigations",
+  "blockHeading": "Designing the investigation",
+  "lead": "A design is a plan another student could follow. It joins the question, the hypothesis, the variables and the equipment into a method with its data handling and its safety.",
+  "cue": "Diagram: the set-up, showing each piece of apparatus, the quantity measured and its instrument, and the measured distances, all labelled.",
+  "notesContext": [
+   "The steps in a design are: question, hypothesis, variables, equipment, a method as numbered steps another student could repeat, how the data will be recorded and analysed, and hazards with precautions.",
+   "Write the method in the order done and, when reporting, in the past tense. Give measured values with units and include a labelled diagram of the set-up.",
+   "Choose an instrument whose range covers the quantity and whose resolution (smallest division) is small compared with the quantity measured, and say why. A more precise instrument reduces the percentage uncertainty, and so does a larger measured value.",
+   "Sample data: a metre stick reads to 1 mm, and a stopwatch usually reads to 0.01 s, but human reaction time (about 0.2 s as sample data) is the real limit."
+  ],
+  "file": "phy1-s2--5b3f446c.svg"
+ },
+ {
+  "id": "phy11-s1--811e4f93",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. The particle model of heat transfer",
+  "blockHeading": "Demonstration: convection currents",
+  "lead": "A simple demonstration with a coloured crystal lets you watch a convection current in water, and a convection box does the same for air.",
+  "cue": "Diagram: the beaker with the crystal, the burner under the crystal side, and arrows showing water rising above the heat and falling at the opposite side. Label crystal, heat, rising warm water and falling cool water.",
+  "notesContext": [
+   "Demonstration apparatus: a beaker of water, a crystal of potassium permanganate and tweezers, a Bunsen burner or hot plate, a heat-proof mat and eye protection.",
+   "Method: place one crystal at the bottom of the water at one side and let the water settle. Heat the water gently directly under the crystal.",
+   "Observation: a coloured stream rises from the crystal, spreads across the top and sinks down the other side. This shows the water circulating.",
+   "Air version: in a convection box with two chimneys and a candle under one, smoke from a smoking taper held over the chimney without the candle goes down that chimney and up the other, over the candle.",
+   "Safety: potassium permanganate stains and is an oxidising agent. Handle one small crystal with tweezers, wear eye protection and take care with hot glass and the flame."
+  ],
+  "file": "phy11-s1--811e4f93.svg"
+ },
+ {
+  "id": "phy11-s1--b3fd271e",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. The particle model of heat transfer",
+  "blockHeading": "Investigation: absorbing and emitting radiation",
+  "lead": "The specification names no radiation experiment, but a simple comparison of a matt black can and a shiny can shows how surface colour affects the energy a surface gives out.",
+  "cue": "Diagram: the two cans with water, lids and thermometers. Label black can, shiny can, hot water, thermometer and lid.",
+  "notesContext": [
+   "Aim: to compare how well a dull black surface and a shiny surface emit radiation. The independent variable is the surface of the can, and the dependent variable is its temperature over time.",
+   "Apparatus: two identical metal cans (one matt black, one shiny), hot water at the same temperature, lids with a thermometer in each, a stopwatch and a graduated cylinder to measure equal volumes.",
+   "Method: 1. Put the same volume of hot water (not boiling, to avoid scalds) at the same starting temperature in each can. 2. Fit the lids and thermometers. 3. Read each temperature every minute for about ten minutes. 4. Plot temperature against time for both.",
+   "Conclusion: the black can cools faster, so a dull black surface is a better emitter than a shiny one.",
+   "Reverse version: place the same two cans of cold water the same distance from a lamp or heater. The black can warms faster, so black is the better absorber.",
+   "Fair test: use the same volume of water, the same starting temperature, the same lids and thermometers, the same position in the room and cans of the same size and shape."
+  ],
+  "file": "phy11-s1--b3fd271e.svg"
+ },
+ {
+  "id": "phy11-s1--bd6a8a33",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. The particle model of heat transfer",
+  "blockHeading": "The vacuum flask: all three methods reduced",
+  "lead": "A vacuum flask keeps hot drinks hot and cold drinks cold by attacking all three methods of heat transfer at once. Each feature of its design blocks one or more of them.",
+  "cue": "Diagram: a cross-section of a vacuum flask showing the double wall, the vacuum between, the silvered surfaces, the stopper and the liquid inside. Label each feature and which method it reduces.",
+  "notesContext": [
+   "The flask has two walls (made of glass or steel) with a vacuum between them. There are no particles in the gap, so almost no conduction or convection can cross it.",
+   "The surfaces facing the vacuum are silvered (shiny). Shiny surfaces are poor emitters and reflect radiation back, so little heat is lost by radiation.",
+   "The stopper is made of plastic or cork, which are poor conductors, and it traps air, so little heat is lost by conduction and convection through the top.",
+   "Heat is still lost slowly through the stopper and the points where the two walls join, so the contents do eventually cool."
+  ],
+  "file": "phy11-s1--bd6a8a33.svg"
+ },
+ {
+  "id": "phy12-s3--d94131d5",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "3. Wave behaviour",
+  "blockHeading": "Reflection and the laws of reflection",
+  "lead": "Reflection is the easiest wave behaviour to see: it is how mirrors work and how echoes form. Two simple laws describe it exactly.",
+  "cue": "Diagram: a vertical tube with a plane mirror at 45 degrees at the top and another plane mirror at the bottom, with the ray from the object reflected down the tube and into the observer's eye. Labels: tube, upper plane mirror, lower plane mirror, incident ray from the object, observer's eye.",
+  "notesContext": [
+   "Reflection is a wave rebounding (bouncing off) a surface and staying in the same medium. The wave keeps its speed, frequency and wavelength.",
+   "Terms: the incident ray is the ray arriving and the reflected ray is the ray leaving. The normal is the line at 90° to the surface at the point of incidence.",
+   "The angle of incidence i and the angle of reflection r are both measured between the ray and the normal.",
+   "Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r.",
+   "A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).",
+   "A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen."
+  ],
+  "file": "phy12-s3--d94131d5.svg"
+ },
+ {
+  "id": "phy13-s1--1f7d8c12",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Refraction and total internal reflection",
+  "blockHeading": "Why light bends: speed, frequency and wavelength",
+  "lead": "Light bends because it changes speed. The wave picture shows how a change of speed turns the ray, and what happens to the frequency and wavelength.",
+  "cue": "Diagram: a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium. Show the incident ray and the refracted ray, the normal, and the angles i and r.",
+  "notesContext": [
+   "The frequency of the light does not change at a boundary, because the source sets it. Only the speed and the wavelength change.",
+   "Since v = fλ and f stays the same, a drop in speed means a shorter wavelength in the denser medium, and a rise in speed means a longer wavelength. The wavelength in air is therefore longer than in glass.",
+   "Wavefronts (lines joining points of the wave that are in step) are closer together in the slower medium, because each wavelength is shorter there.",
+   "When a wavefront meets a boundary at an angle, the part that enters the slower medium first slows first. This turns the wavefront, and so the ray turns with it."
+  ],
+  "file": "phy13-s1--1f7d8c12.svg"
+ },
+ {
+  "id": "phy13-s1--4858b5c0",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Refraction and total internal reflection",
+  "blockHeading": "What refraction is",
+  "lead": "Light does not always travel in a straight line. When it crosses the boundary between two transparent materials it can change direction, and this bending is called refraction.",
+  "cue": "Diagram: a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray bent towards the normal with r, and a weak reflected ray.",
+  "notesContext": [
+   "Refraction is the change in direction of a ray of light when it passes from one transparent medium (material) into another, for example from air into glass. It happens because the speed of the light changes at the boundary.",
+   "Angles are measured from the normal, the line at 90° to the boundary at the point where the ray meets it. i is the angle of incidence (in the first medium) and r is the angle of refraction (in the second). Never measure from the surface itself.",
+   "Light slows down when it enters a medium that bends it more (a more optically dense one, such as glass or water compared with air). It then bends towards the normal, so r < i.",
+   "Going the other way, from glass or water into air, light speeds up and bends away from the normal, so r > i. The ray is reversible: it follows the same path in the opposite direction.",
+   "A ray travelling along the normal (i = 0°) is not bent. It goes straight on, with only its speed changing.",
+   "At a boundary some light is also reflected. The weak reflected ray obeys angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs."
+  ],
+  "file": "phy13-s1--4858b5c0.svg"
+ }
+]

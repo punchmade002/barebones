@@ -1,0 +1,116 @@
+[
+ {
+  "id": "phy18-s2--1b3e42aa",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. Electric fields and potential",
+  "blockHeading": "Field patterns to draw: diagrams to sketch",
+  "lead": "Each diagram needs arrows showing the direction of the field.",
+  "cue": "Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.",
+  "notesContext": [],
+  "file": "phy18-s2--1b3e42aa.svg"
+ },
+ {
+  "id": "phy22-s1--a2e7f9fb",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Magnetic fields and magnets",
+  "blockHeading": "The effect of a ferrous core",
+  "lead": "Putting iron inside a solenoid greatly strengthens its field. This is what turns a coil into a useful electromagnet.",
+  "cue": "Diagram: the solenoid with an iron core and the lines running through it, with the N and S ends labelled. A denser pattern of lines than the coil in air shows the stronger field.",
+  "notesContext": [
+   "Placing a core of iron (a ferrous core) inside the solenoid makes the field many times stronger than with air alone, for the same current.",
+   "The reason is that the core becomes magnetised by the field of the coil, as its domains line up. The field of the magnetised core then adds to the field of the current.",
+   "A soft iron core is used for an electromagnet because soft iron is easily magnetised and loses almost all its magnetism when the current is switched off. The magnet is temporary. Steel keeps its magnetism, so a steel core would stay magnetised.",
+   "An electromagnet is a solenoid with a soft iron core. A non-magnetic core such as plastic, wood or copper makes no useful difference compared with air.",
+   "Advantages over a permanent magnet: an electromagnet can be switched on and off, its strength can be varied by changing the current, and it can be made much stronger. Disadvantages: it needs a power supply and the coil heats up."
+  ],
+  "file": "phy22-s1--a2e7f9fb.svg"
+ },
+ {
+  "id": "phy22-s2--3e7d6b2d",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. The motor effect and the DC motor",
+  "blockHeading": "The tesla and F = BIL (Higher Level only)",
+  "lead": "The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.",
+  "cue": "Diagram: a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.",
+  "notesContext": [
+   "F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.",
+   "The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.",
+   "A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.",
+   "The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says \"at right angles\" or \"maximum force\", use F = BIL.",
+   "Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.",
+   "A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor."
+  ],
+  "file": "phy22-s2--3e7d6b2d.svg"
+ },
+ {
+  "id": "phy23-s2--44735d58",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. Generators, alternating current and uses of induction",
+  "blockHeading": "The d.c. generator",
+  "lead": "If the slip rings are replaced by a split ring, the same machine gives a current that always flows the same way. This is direct current (d.c.).",
+  "cue": "Diagram: the coil and magnet as in the a.c. generator, but with a split-ring commutator touching two carbon brushes. Label coil, magnet poles, commutator, brushes, load and direction of rotation.",
+  "notesContext": [
+   "The d.c. generator has the same coil, magnet and shaft, but one split-ring commutator (a ring cut into two halves, each joined to one end of the coil) presses against two carbon brushes in place of the two slip rings.",
+   "Every half turn, just as the emf in the coil reverses, each commutator half moves from one brush to the other. The connections to the external circuit swap, so the current there always flows the same way.",
+   "The output is direct but not steady. It rises from zero to a maximum and falls to zero twice per turn, a pulsating d.c.",
+   "The voltage inside the coil is still alternating. The commutator changes it into one-directional output.",
+   "The same split ring is used in the d.c. motor. A d.c. generator is the same machine run backwards."
+  ],
+  "file": "phy23-s2--44735d58.svg"
+ },
+ {
+  "id": "phy25-s1--30c6d626",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Atomic models and emission spectra",
+  "blockHeading": "The Bohr model: energy levels",
+  "lead": "Rutherford's atom could not explain why atoms are stable or why they give out light at only certain frequencies. In 1913 Bohr built on the nuclear model to explain the line spectrum of hydrogen.",
+  "cue": "Diagram: a nucleus at the centre with circular electron orbits around it. Labels: nucleus (protons and neutrons), electron orbits, energy levels.",
+  "notesContext": [
+   "Electrons move round the nucleus only in certain allowed orbits, each with a definite fixed energy. These energies are the energy levels of the atom.",
+   "An electron in an allowed level does not radiate energy. This went against classical physics, but Bohr accepted it because it explained the hydrogen spectrum.",
+   "The energy of an electron in an atom is quantised, which means restricted to certain separate amounts, with no values in between.",
+   "Success: the model gave the correct frequencies for the hydrogen spectrum."
+  ],
+  "file": "phy25-s1--30c6d626.svg"
+ },
+ {
+  "id": "phy26-s3--927b5228",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "3. Fission, fusion and nuclear power",
+  "blockHeading": "Parts of a fission reactor (Higher Level only)",
+  "lead": "Each part of a reactor has one job. The moderator and the control rods both act on neutrons but in opposite ways, and this is a common source of mistakes.",
+  "cue": "Diagram: a simple nuclear power station. Reactor core with fuel rods, movable control rods and moderator; a coolant loop carrying heat to a steam generator; steam to a turbine and generator; shielding around the core. Label each part.",
+  "notesContext": [
+   "Fuel rods hold the uranium (or plutonium) fuel in sealed tubes.",
+   "The moderator slows fast neutrons to speeds at which they cause fission, so it increases the rate of fission. Materials used are water, heavy water or graphite.",
+   "Control rods absorb neutrons to control the rate of fission. They are made of boron or cadmium. Pushing them in slows or stops the reaction; pulling them out speeds it up.",
+   "The coolant is a fluid (often water) that carries the heat from the core to make steam. Water can be both moderator and coolant.",
+   "Shielding is thick concrete and other dense material, such as lead, around the reactor. It absorbs radiation to protect workers and the public.",
+   "In short, a moderator slows neutrons and a control rod absorbs them."
+  ],
+  "file": "phy26-s3--927b5228.svg"
+ },
+ {
+  "id": "phy3-s1--747a2809",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Scalars, vectors and resultants",
+  "blockHeading": "Investigation: verifying the law of addition of vectors, method and results (Higher Level only)",
+  "lead": "The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.",
+  "cue": "Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.",
+  "notesContext": [
+   "Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.",
+   "3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.",
+   "6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.",
+   "Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.",
+   "Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error."
+  ],
+  "file": "phy3-s1--747a2809.svg"
+ }
+]

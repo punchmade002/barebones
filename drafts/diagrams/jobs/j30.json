@@ -1,0 +1,112 @@
+[
+ {
+  "id": "econ9-s4--92c58e9c",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "4. Labour market equilibrium, intervention and wage differentials",
+  "blockHeading": "Labour market equilibrium",
+  "lead": "Put the demand for labour and the supply of labour on one diagram and the wage settles where they meet. Surpluses and shortages push the wage back towards that point.",
+  "cue": "Diagram: wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw a downward-sloping D_L and an upward-sloping S_L meeting at E. Mark W_E on the vertical axis and Q_E on the horizontal axis.",
+  "notesContext": [
+   "Equilibrium in the labour market is where the demand for labour equals the supply of labour. This gives the equilibrium wage W_E and the equilibrium quantity of labour (employment) Q_E.",
+   "Above W_E the quantity of labour supplied exceeds the quantity demanded. This is a surplus of labour, or unemployment, and it tends to push wages down.",
+   "Below W_E the quantity demanded exceeds the quantity supplied. This is a shortage of labour, and it tends to push wages up.",
+   "A rise in demand for labour, for example higher demand for the product, shifts D_L right and raises both W_E and Q_E. A fall in demand cuts both.",
+   "A rise in supply, for example immigration, shifts S_L right, lowers W_E and raises Q_E.",
+   "Real labour markets are many markets, by occupation and region. The diagram is a model for one of them, and wages are also influenced by pay agreements, unions and government rules."
+  ],
+  "file": "econ9-s4--92c58e9c.svg"
+ },
+ {
+  "id": "geo-graph-skills-s2--a8d43ae5",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "Census of population data",
+  "blockHeading": "Demographic structure and age structure",
+  "lead": "Demographic structure is the make-up of a population by age, sex and other characteristics, such as marital status, nationality or ethnicity, religion, language, education, occupation, household size and urban or rural location.",
+  "cue": "Diagram: population pyramid of age and sex structure. Labels: Title; age groups 0 to 14, 15 to 64 and 65 and over on the central vertical axis; Male and Female bars on either side; horizontal axis Population.",
+  "notesContext": [
+   "Age structure has three groups: young dependents (0 to 14), working age (15 to 64) and old dependents (65 and over). Dependents are people who are mostly supported by the working-age group.",
+   "Dependency ratio = (0 to 14 plus 65 and over) ÷ (15 to 64) × 100. It divides by the working-age group, not by the total population.",
+   "A high young dependency ratio means many schools are needed; a high old dependency ratio means many pensions and healthcare places are needed.",
+   "Illustrative Rivertown ED, later census: 0 to 14 = 1,050; 15 to 64 = 3,120; 65 and over = 660; total 4,830.",
+   "Illustrative dependency ratio = (1,050 + 660) ÷ 3,120 × 100 = 54.8, about 55 dependents per 100 people of working age.",
+   "Illustrative share aged 65 and over = 660 ÷ 4,830 × 100 = 13.7%."
+  ],
+  "file": "geo-graph-skills-s2--a8d43ae5.svg"
+ },
+ {
+  "id": "geo-mapwork-s1--f3c6f57a",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "Map interpretation",
+  "blockHeading": "Drawing a cross-section",
+  "lead": "A cross-section is a side-on view of the ground along a line between two points, built from the contours the line crosses. It shows the shape of the relief and lets you test slopes and views.",
+  "cue": "Diagram: cross-section drawn from contour lines, to scale, along a straight line between two points. Labels: Title; the two end points of the line; height scale on the vertical axis; each contour crossed, with its height; rivers, roads and other features crossed.",
+  "notesContext": [
+   "1. Join the two points with a straight line on the map.",
+   "2. Lay a straight paper edge along the line and mark where every contour crosses it, with its height, plus rivers, roads and other features.",
+   "3. Draw a horizontal axis the same length as the line (horizontal scale = map scale) and a vertical axis with a chosen height scale.",
+   "4. Plot each height above its mark and join the points with a smooth curve.",
+   "5. Label the rivers, roads, the summit, the slope types and the ends (X and Y, with grid references); give a title and both scales.",
+   "Vertical exaggeration: the vertical scale is stretched so that relief shows, since otherwise the hills would look almost flat. It equals the horizontal scale distance ÷ the vertical scale distance for the same map length, and is stated in the title or key."
+  ],
+  "file": "geo-mapwork-s1--f3c6f57a.svg"
+ },
+ {
+  "id": "geo-option-atmosphere-ocean-s1--6a8069aa",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "1. The atmosphere and oceans as linked systems",
+  "blockHeading": "Layers of the atmosphere",
+  "lead": "The atmosphere has four layers, separated by three pauses (boundaries between layers). Each layer is defined by how its temperature changes with height.",
+  "cue": "Diagram: draw a vertical profile with height in km on the vertical axis, label the four layers and the three pauses, and add the temperature line, which falls, rises, falls and rises again.",
+  "notesContext": [],
+  "file": "geo-option-atmosphere-ocean-s1--6a8069aa.svg"
+ },
+ {
+  "id": "geo-option-atmosphere-ocean-s2--6092f149",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "2. Solar energy and its redistribution",
+  "blockHeading": "Angle of incidence",
+  "lead": "The first reason the sun's energy is spread unevenly is the angle at which its rays hit the curved earth.",
+  "cue": "Diagram: two equal beams hitting the curved earth.",
+  "notesContext": [
+   "At the equator the sun's rays strike nearly vertically, concentrating energy on a small area, so that area heats strongly.",
+   "Towards the poles the same beam strikes at a low angle and is spread over a larger area, so each square metre gets less energy."
+  ],
+  "file": "geo-option-atmosphere-ocean-s2--6092f149.svg"
+ },
+ {
+  "id": "geo-option-atmosphere-ocean-s3--fcc4af65",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "3. Exchanges of water between oceans and atmosphere",
+  "blockHeading": "Stability and instability",
+  "lead": "Whether rising air keeps rising depends on how its temperature compares with the air around it. This decides whether the sky gives towering storm cloud or flat layer cloud.",
+  "cue": "Diagram: a temperature-height graph comparing the environmental and adiabatic lapse rates.",
+  "notesContext": [
+   "Unstable air: if rising air stays warmer than its surroundings, because the environment cools faster than the rising air does, it keeps rising and forms towering cumulus, showers and thunderstorms. The environmental lapse rate (the cooling of the surrounding air with height) averages about 6.5 °C per 1,000 m.",
+   "Stable air: if rising air becomes cooler than its surroundings, it sinks back, giving layer cloud or clear skies.",
+   "A temperature inversion, with warmer air above cooler air, is very stable because the cooler air below cannot rise, and it traps fog and pollution."
+  ],
+  "file": "geo-option-atmosphere-ocean-s3--fcc4af65.svg"
+ },
+ {
+  "id": "geo-population-migration-s3--172b931a",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "3. Changing migration patterns in Ireland",
+  "blockHeading": "Immigration since the mid-2010s",
+  "lead": "As the economy recovered, the flow reversed once more. Net immigration returned in the mid-2010s and continued.",
+  "cue": "Diagram: line graph on graph paper of estimated number of immigrants to Ireland over time. Labels: title, vertical axis (number of immigrants, scale from 0 in equal steps), horizontal axis (Year, evenly spaced years), plotted points joined by a line.",
+  "notesContext": [
+   "Causes: economic recovery, job growth in multinationals and services, returning Irish emigrants, and non-EU skilled workers.",
+   "Ukrainians came under EU temporary protection after Russia's full-scale invasion of Ukraine on 24 February 2022; over 100,000 people from Ukraine came to Ireland by 2024.",
+   "International protection applicants (people applying for asylum) also arrived.",
+   "Housing pressure, because more people needing homes added to demand for housing."
+  ],
+  "file": "geo-population-migration-s3--172b931a.svg"
+ }
+]

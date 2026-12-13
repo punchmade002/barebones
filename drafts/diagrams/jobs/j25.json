@@ -1,0 +1,118 @@
+[
+ {
+  "id": "bio30-s2--ab06fcba",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Transport of water and minerals",
+  "blockHeading": "Stomata: how they open and close",
+  "lead": "A stoma is a pore that lets CO₂ in and water vapour out, and the plant can open or close it. The guard cells on either side of the pore do this by changing how much water they hold.",
+  "cue": "Diagram: a pair of guard cells drawn twice, once open (turgid, curved apart, pore open) and once closed (flaccid, straight, pore closed); label guard cell, thick inner wall, thin outer wall, chloroplast, nucleus and stoma (pore); add arrows for K⁺ and water entering when the stoma opens.",
+  "notesContext": [
+   "Each stoma is a pore between two guard cells. The wall of a guard cell next to the pore, the inner wall, is thicker and less stretchy than the outer wall, and this difference is what makes the cell bend when it swells.",
+   "Opening: in the light, guard cells actively take in potassium ions (K⁺) from neighbouring epidermal cells (the ordinary cells of the leaf surface), using ATP. This raises the solute concentration in the guard cells, so water enters them by osmosis from the surrounding cells.",
+   "The guard cells swell and become turgid. Because the thick inner wall stretches less than the thin outer wall, the cells bend outwards and curve apart, and the pore opens.",
+   "Closing: potassium ions leave the guard cells, water follows by osmosis, the guard cells become flaccid (limp) and straighten, and the pore closes."
+  ],
+  "file": "bio30-s2--ab06fcba.svg"
+ },
+ {
+  "id": "bio31-s10--41f701b7",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "The niche",
+  "blockHeading": "Sundew: niche and adaptations (raised and blanket bogs)",
+  "lead": "Bog peat is waterlogged, acidic and very short of nitrogen, which plants need to build proteins. The sundew solves this by photosynthesising like other plants but also catching insects to get the nitrogen it lacks.",
+  "cue": "Diagram: a sundew leaf with sticky tentacles curved over a trapped insect. Labels: leaf, tentacle, sticky drop, trapped insect.",
+  "notesContext": [
+   "Niche: a producer that photosynthesises in waterlogged, acidic bog where the peat is very poor in nitrogen, and that supplements its nitrogen by catching and digesting insects.",
+   "Adaptation: leaves bearing red hairs (tentacles), each tipped with a drop of sticky fluid that glistens, attracts small insects and traps them.",
+   "Adaptation: the tentacles bend over the trapped insect, holding it against the leaf.",
+   "Adaptation: glands secrete enzymes that digest the insect, and the leaf absorbs the products, including nitrogen compounds. This makes up for the nitrogen-poor peat.",
+   "Adaptation: a small rosette of leaves close to the ground, in an open, sunny habitat, which suits its photosynthesis and the insects that land on it."
+  ],
+  "file": "bio31-s10--41f701b7.svg"
+ },
+ {
+  "id": "bio31-s5--459458f0",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Carrying capacity and limiting factors",
+  "blockHeading": "Illustrating carrying capacity: rabbits in grassland",
+  "lead": "A grassland field shows how several limiting factors act on one species at once. For rabbits, the field's carrying capacity is the result of all of them together.",
+  "cue": "Diagram: a simple graph of a population rising and levelling off at a horizontal dashed line labelled “carrying capacity (K)”, with arrows labelled “limiting factors (environmental resistance)” pressing down on the curve.",
+  "notesContext": [
+   "Food: grass is the main density-dependent limit. As rabbit numbers rise, the grass is grazed shorter and competition increases.",
+   "Predation by foxes, stoats and birds of prey removes many young rabbits.",
+   "Disease: myxomatosis causes crashes when the population is dense, because the virus spreads fastest between crowded animals.",
+   "Space: burrows need well-drained soil, for example on banks and slopes, which limits where warrens (burrow systems) can be dug.",
+   "Wet winters, an abiotic and density-independent factor, can flood burrows and kill young rabbits.",
+   "The carrying capacity of the field for rabbits is the population that these factors together allow it to support over time."
+  ],
+  "file": "bio31-s5--459458f0.svg"
+ },
+ {
+  "id": "bio31-s6--3845c509",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Population curves",
+  "blockHeading": "Predator–prey cycles (Higher Level only)",
+  "lead": "Predators and their prey limit each other, so their numbers move together in repeating cycles rather than settling at one level.",
+  "cue": "Diagram: population size against time, with two repeating wave curves, one solid and one dashed, the predator curve lower and peaking after the prey curve. Labels: time (x-axis), population size (number of individuals, y-axis), prey curve, predator curve, time lag between peaks.",
+  "notesContext": [
+   "Predator and prey populations rise and fall in linked cycles, with the predator peak following the prey peak. More prey gives more food for predators, so predators increase; then the prey decrease, the predators starve and decrease, and the prey recover.",
+   "Classic example: the snowshoe hare and the lynx in Canada, from fur-trade records (Hudson's Bay Company) kept over many decades. An Irish link is fox and rabbit numbers."
+  ],
+  "file": "bio31-s6--3845c509.svg"
+ },
+ {
+  "id": "bio31-s6--b4a52e1c",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Population curves",
+  "blockHeading": "S-curve examples and diagram (Higher Level only)",
+  "lead": "An S-curve is the pattern for a population in an environment with limited resources, because the limited supply eventually holds it back. Three examples show this, from a lab flask to a woodland to a rock shore.",
+  "cue": "Diagram: an S-shaped curve with the four phases labelled (lag, exponential, deceleration, stationary), a horizontal dashed line labelled “carrying capacity (K)”, small oscillations about K, and the gap between the J-curve and the S-curve labelled “environmental resistance”.",
+  "notesContext": [
+   "Yeast cells growing in a flask of sugar solution follow an S-curve, because the sugar is a fixed supply that eventually limits them.",
+   "A population colonising a new habitat follows an S-curve, e.g. grey squirrels spreading into a woodland. They rise rapidly and then level off when food (seeds and nuts) limits them.",
+   "Barnacles settling on a newly cleared rock fill the space and then stop increasing, because space is the limiting factor. There is more on microbial growth curves in culture, with their decline and survival phases, and their use in industry, in Microorganisms in industry."
+  ],
+  "file": "bio31-s6--b4a52e1c.svg"
+ },
+ {
+  "id": "bio7-s4--b3ac29dc",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Investigation: plant and animal cells",
+  "blockHeading": "Investigation: expected results from the light microscope",
+  "lead": "The stains make the nucleus and cytoplasm stand out, and the shape of the cells tells you whether they are plant or animal. You should be able to describe what each slide looks like and explain why.",
+  "cue": "Diagram: pencil drawings of (i) a few onion epidermis cells labelled cell wall, cell membrane (pressed against the wall), cytoplasm, vacuole and nucleus, and (ii) two or three cheek cells labelled cell membrane, cytoplasm and nucleus, each with the total magnification (e.g. ×400) written beside it.",
+  "notesContext": [
+   "Onion epidermis: cells are regular, brick-shaped or rectangular, and fitted closely together in rows. Each cell is outlined by a clear, rigid cell wall.",
+   "In onion cells the nucleus is stained yellow-brown by iodine and is often seen near the edge of the cell. The cytoplasm stains pale yellow and forms a thin layer pushed to the edge by a large central vacuole (a fluid-filled sac), which looks clear.",
+   "Onion cells have no chloroplasts, because the bulb grows underground and does not photosynthesise.",
+   "Cheek cells: cells are flat and irregular in shape, rounded or many-sided, lying singly or in small overlapping groups. Each has a cell membrane but no cell wall.",
+   "In cheek cells the nucleus is small, central and stained dark blue, and the cytoplasm stains pale blue. There is no large vacuole and no chloroplasts.",
+   "Unstained controls: the cells are almost transparent. The onion cell walls are faintly visible but the nucleus is hard to see, and the cheek cells are barely visible. So stains make the nucleus and cytoplasm visible by adding contrast."
+  ],
+  "file": "bio7-s4--b3ac29dc.svg"
+ },
+ {
+  "id": "bio8-s8--cc5e6e7c",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Investigation: reducing sugars, quantitatively",
+  "blockHeading": "Method: the Benedict's test against a colour scale",
+  "lead": "All the standards and food extracts are now treated in exactly the same way, so the colours can be compared directly. The standards, once heated, form a colour scale that you match each food against.",
+  "cue": "Diagram: a row of test tubes of the standards after heating, labelled 0%, 0.1%, 0.25%, 0.5% and 1%, colours from blue at 0% through green, yellow and orange to brick red at the highest, and a food tube matched against them.",
+  "notesContext": [
+   "1. Place 2 cm³ of each standard and 2 cm³ of each food extract in separate labelled test tubes.",
+   "2. Add 2 cm³ of Benedict's solution to every tube and mix.",
+   "3. Place all the tubes in the same hot water bath (near boiling, at least about 80 °C) at the same time, and heat them for exactly the same time, for example 5 minutes.",
+   "4. Remove all the tubes at the same time and place them in a rack in front of a white background, which makes the colours easier to judge.",
+   "5. Arrange the standards in order to form a colour scale. 6. Compare each food tube with the scale and record the standard it matches most closely, or the two it lies between.",
+   "7. Repeat the whole test three times for each food and use the most common or average result, because repeats show whether the result is reliable."
+  ],
+  "file": "bio8-s8--cc5e6e7c.svg"
+ }
+]

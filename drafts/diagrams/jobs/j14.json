@@ -1,0 +1,119 @@
+[
+ {
+  "id": "phy15-s1--13e8fc95",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Sound: wave nature, pitch and loudness",
+  "blockHeading": "Sound needs a medium: conclusion, errors and safety",
+  "lead": "The results show that sound needs a medium. Read the sources of error and the safety point before you write the experiment up.",
+  "cue": "Diagram: bell jar on a base plate with the seal, an electric bell hanging inside on a thread, and a tube to the vacuum pump. Labels: bell jar, electric bell, thread, base plate, seal, 'to vacuum pump'.",
+  "notesContext": [
+   "Conclusion: sound needs a medium (the air), so it is a mechanical wave. The bell still being visible shows that light does not need a medium.",
+   "Sources of error: the bell cannot be silenced completely if its vibration travels through its mounting or the jar base to the outside. A good seal and a soft mounting reduce this. A pump never removes all the air, so the sound becomes very faint rather than totally absent.",
+   "Safety: the glass jar is under the pressure of the outside air once it is evacuated, so use a jar designed for it and never one that is chipped or cracked."
+  ],
+  "file": "phy15-s1--13e8fc95.svg"
+ },
+ {
+  "id": "phy15-s1--af8b2ea2",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Sound: wave nature, pitch and loudness",
+  "blockHeading": "Evidence of wave behaviour: refraction",
+  "lead": "Waves change direction when they cross from one medium into another. For sound, the cause is a change of speed.",
+  "cue": "Diagram: a ray or wavefront diagram of a sound wave going from water into air. Draw the normal, the boundary labelled 'water' and 'air', the incident ray making a larger angle with the normal than the refracted ray, and label the angles i and r.",
+  "notesContext": [
+   "Refraction is the change in direction of a wave when it passes from one medium to another, caused by the change in the wave's speed. For sound, the speed changes when it passes between media, for example from water to air or from cool air to warm air.",
+   "A sound wave refracts towards the normal (the line at right angles to the boundary) when it passes into a medium where it travels slower. It refracts away from the normal when it passes into a medium where it travels faster.",
+   "So sound going from water (1480 m s⁻¹) into air (340 m s⁻¹) bends towards the normal, because its speed is lower in air.",
+   "The frequency does not change on refraction. The wavelength changes in proportion to the speed, from λ = c/f."
+  ],
+  "file": "phy15-s1--af8b2ea2.svg"
+ },
+ {
+  "id": "phy17-s1--b90843a0",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Charge and charging",
+  "blockHeading": "Free electrons and bound electrons",
+  "lead": "Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.",
+  "cue": "Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'.",
+  "notesContext": [
+   "Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.",
+   "In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.",
+   "In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.",
+   "Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice."
+  ],
+  "file": "phy17-s1--b90843a0.svg"
+ },
+ {
+  "id": "phy25-s1--8052f137",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Atomic models and emission spectra",
+  "blockHeading": "Rutherford's gold-foil experiment: setup and observations",
+  "lead": "In 1909 Geiger and Marsden, working under Rutherford, fired alpha particles at a thin gold foil and watched where they went. Their results did not match the plum pudding prediction.",
+  "cue": "Diagram: alpha source in a lead box with a narrow opening, thin gold foil, and a movable zinc sulfide screen with a microscope. Draw four alpha paths (straight through, small deflection, large deflection, rebound) and label each.",
+  "notesContext": [
+   "Source: alpha particles from a source in a lead container with a narrow opening, which gives a narrow beam.",
+   "Target: a very thin gold foil. Gold can be beaten into very thin foil, so each alpha particle meets only a few layers of atoms.",
+   "Detector: a zinc sulfide screen that gives a tiny flash of light when an alpha particle strikes it, viewed through a microscope. The screen can be moved round the foil to count flashes at different angles.",
+   "The whole apparatus is in a vacuum, so that air does not absorb the alpha particles.",
+   "Observation 1: most alpha particles passed straight through the foil or were deflected only slightly.",
+   "Observation 2: a small number were deflected through large angles."
+  ],
+  "file": "phy25-s1--8052f137.svg"
+ },
+ {
+  "id": "phy6-s1--f5ee3dd0",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Momentum and its conservation",
+  "blockHeading": "Apparatus and set-up",
+  "lead": "The apparatus has three jobs: let two bodies interact, let you measure their masses, and let you measure their velocities before and after.",
+  "cue": "Diagram: a collision set-up and a spring-release explosion set-up on a level runway. Labels: runway, trolley A, trolley B, Velcro pads, compressed spring, photo-gates, timer, metre stick.",
+  "notesContext": [
+   "Two trolleys (or two riders on an air track) of known and variable mass, and a long runway or an air track with a blower (an air supply). Slotted or added masses change the mass.",
+   "A way to make them stick: a pin on one trolley and a piece of cork or plasticine on the other, or Velcro on the facing ends. For an explosion, use a trolley with a spring plunger or a light compressed spring between the two.",
+   "Masses are measured on an electronic balance (to 1 g or better). The trolleys, and any pin, Velcro or cork fitted, are measured separately. The combined mass after sticking is found by adding.",
+   "Timing: a ticker timer and tape (50 Hz), or two light gates with an electronic timer or data logger and a card of known width on the trolley, or a motion sensor and data logger.",
+   "Distances are measured with a metre stick or ruler, and a buffer at the end of the runway stops the trolleys.",
+   "Diagram (collision): the runway or air track, trolley A with the pin or Velcro moving towards trolley B at rest with cork or Velcro, the ticker timer and tape on A or the light gates with the card, the buffer, and an arrow for the direction of motion."
+  ],
+  "file": "phy6-s1--f5ee3dd0.svg"
+ },
+ {
+  "id": "phy8-s2--533e2826",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "2. Measuring g: four models",
+  "blockHeading": "Free fall investigation: procedure, table and safety",
+  "lead": "The procedure is a set of timed drops from different heights, repeated and recorded in a table, with a safe set-up.",
+  "cue": "Diagram: retort stand with the electromagnet and ball at the top connected to the timer; the metre stick alongside; s marked from the bottom of the ball to the top of the trapdoor (or plate); the trapdoor connected back to the timer; the landing pad.",
+  "notesContext": [
+   "Method: 1. Set up the apparatus and measure s from the bottom of the ball to the plate with the metre stick. 2. Release the ball from rest by switching off the electromagnet and record the time t.",
+   "3. Repeat at least three times for the same s and take the average t (or the smallest value, as both ways of improving accuracy are accepted). 4. Change s in steps, at least six values, for example 0.30 m to 1.30 m. 5. Calculate t² for each s.",
+   "Table headings: s (m); t (s), repeated values; average t (s); t² (s²); 2s/t² (m s⁻²).",
+   "Safety: keep feet clear of the landing area, catch the ball in a tray or pad, and secure the stand so it doesn't tip."
+  ],
+  "file": "phy8-s2--533e2826.svg"
+ },
+ {
+  "id": "chem22-s2--45ec410a",
+  "subject": "chemistry",
+  "kind": "circuit",
+  "subsection": "2. Fuel cells and sustainability",
+  "blockHeading": "Uses, advantages and limitations",
+  "lead": "Hydrogen fuel cells suit some jobs well, but they have real drawbacks, mostly to do with hydrogen itself. Exams ask for advantages and disadvantages, so learn both sides.",
+  "cue": "Diagram: add an external circuit with a load and electrons flowing from anode to cathode, and water leaving from the cathode side; write the half-equations beside each electrode.",
+  "notesContext": [
+   "Uses: hydrogen buses, cars and trucks; spacecraft; backup and off-grid power supplies.",
+   "Advantages: the only product is water, so there is no CO₂, CO, nitrogen oxides or soot at the point of use; the cell is quiet, is refuelled in minutes, and runs as long as fuel is supplied.",
+   "Limitations: hydrogen is highly flammable and forms explosive mixtures with air.",
+   "Limitations: hydrogen has a very low density, so it must be stored compressed at high pressure, or liquefied at very low temperature, in strong, heavy tanks.",
+   "Limitations: there are few hydrogen refuelling stations, and platinum is scarce and expensive.",
+   "Most hydrogen today is made from natural gas, which releases carbon dioxide; a fuel cell is only low-carbon overall when the hydrogen is made by electrolysis (splitting water using electricity) using renewable electricity."
+  ],
+  "file": "chem22-s2--45ec410a.svg"
+ }
+]

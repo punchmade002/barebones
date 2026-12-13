@@ -1,0 +1,120 @@
+[
+ {
+  "id": "bio33-s2--0281383b",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Investigation: growth of microorganisms",
+  "blockHeading": "Pouring and inoculating plates",
+  "lead": "A poured plate is a layer of sterile agar in a Petri dish. How you then put the microorganisms on it depends on what you want to see: separate colonies or an even covering.",
+  "cue": "Diagram: a Petri dish after inoculation, shown upside down in the incubator. Labels: base labelled with name, date and treatment, lid held with two short strips of tape. Beside it, a flamed inoculating loop held in a Bunsen flame.",
+  "notesContext": [
+   "Pouring a plate, step 1: melt the sterile agar in its bottle in a boiling water bath.",
+   "Step 2: cool the agar to about 50 °C, which is still liquid and cool enough not to kill an organism added to it (agar sets as it cools below about 40 °C).",
+   "Step 3: flame the neck of the bottle, to kill microorganisms at the mouth.",
+   "Step 4: lift the Petri dish lid slightly and pour in enough agar to cover the base (about 15–20 cm³).",
+   "Step 5: replace the lid, swirl gently and leave on a level surface to set.",
+   "Streaking: draw the flamed, cooled loop, dipped in the culture, across the agar in a zigzag. This thins the cells out along the line, so they form separate colonies."
+  ],
+  "file": "bio33-s2--0281383b.svg"
+ },
+ {
+  "id": "bio33-s3--8c750fc9",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Microorganisms in industry",
+  "blockHeading": "Bioreactors: monitoring, outlets and the diagram",
+  "lead": "The second half of the design keeps conditions steady while the culture grows and lets the product out. A computer watches the sensors, so the conditions stay at the optimum without constant manual checking.",
+  "cue": "Diagram: a labelled bioreactor showing the vessel, nutrient and inoculum inlets, sterile air inlet and sparger, stirrer and motor, water jacket with cold water in and warm water out, temperature, pH and oxygen probes, acid/alkali inlet, gas outlet and harvest outlet.",
+  "notesContext": [
+   "Probes monitor temperature, pH, dissolved oxygen and foam level, and are linked to a computer.",
+   "Inlets for acid or alkali correct the pH when the probes show it drifting from the optimum.",
+   "A gas outlet releases CO₂ (made by the cells' respiration) and excess air.",
+   "An outlet at the base, the harvest tap, removes the culture and product."
+  ],
+  "file": "bio33-s3--8c750fc9.svg"
+ },
+ {
+  "id": "bio35-s2--671761d7",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "DNA profiling",
+  "blockHeading": "Reading a profile: how fragments separate on a gel",
+  "lead": "In gel electrophoresis, DNA fragments are pulled through a gel by an electric field and sorted by size. Knowing which way they move and which sizes go furthest lets you read a profile.",
+  "cue": "Diagram: a gel with wells at the top (negative electrode) and the positive electrode at the bottom; lanes for a ladder, a crime-scene sample and three suspects; one suspect's bands match the crime-scene lane exactly. Label wells, lanes, bands, \"shorter fragments travel further\", + and − electrodes.",
+  "notesContext": [
+   "On a gel, each band is a group of DNA fragments of the same length.",
+   "DNA is negatively charged (because of its phosphate groups), so in an electric field it moves through the gel towards the positive electrode, away from the wells (the small slots) where samples are loaded.",
+   "Shorter fragments (fewer repeats) move faster and travel further from the wells, because they pass through the gel more easily; longer fragments (more repeats) stay nearer the wells. So band position shows fragment length.",
+   "Comparing band positions with a ladder of fragments of known length (a size marker) lets lengths be read.",
+   "In modern laboratories the fragments are labelled with fluorescent dyes and separated by machine. The result is printed as a graph of peaks, each peak being one allele labelled with its number of repeats, rather than as bands. The rules for matching are the same."
+  ],
+  "file": "bio35-s2--671761d7.svg"
+ },
+ {
+  "id": "bio6-s3--7c646f8b",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Classification",
+  "blockHeading": "Phylogeny",
+  "lead": "Grouping by appearance can mislead, so modern classification also asks which organisms share a recent ancestor. This evolutionary family-tree approach is called phylogeny.",
+  "cue": "Diagram: a phylogenetic tree for lion, tiger, domestic cat and dog, with the nodes for genus Panthera, family Felidae and order Carnivora labelled.",
+  "notesContext": [
+   "Phylogeny is the evolutionary history of a group of organisms. Phylogenetic classification groups organisms by how closely related they are by descent from common ancestors, rather than by appearance alone.",
+   "A phylogenetic tree shows these relationships. Each branch point (node) represents a common ancestor, and the closer two species' branches join, the more recent their common ancestor and the more closely related they are.",
+   "Species in the same genus share a very recent common ancestor; genera in the same family share an older one. This is how the ranks of the hierarchy reflect evolutionary history.",
+   "Example: the lion and tiger (genus Panthera) are more closely related to each other than either is to the domestic cat (Felis catus), but all three are in the cat family (Felidae).",
+   "The dog (Canis familiaris, also written Canis lupus familiaris) is in a different family, Canidae, and all four animals are in the order Carnivora.",
+   "Evidence used to work out phylogeny includes shared anatomical structures with the same basic plan, e.g. the five-digit limb of mammals, birds, reptiles and amphibians; embryology (the study of early development); and fossils. There is more on this in Evolution: The Origins of Life."
+  ],
+  "file": "bio6-s3--7c646f8b.svg"
+ },
+ {
+  "id": "bio8-s2--dd7c7980",
+  "subject": "biology",
+  "kind": "other",
+  "subsection": "Structures of biomolecules",
+  "blockHeading": "Disaccharides",
+  "lead": "Two monosaccharides can be joined to make a disaccharide. The way they join is the same reaction that later builds starch and other large molecules.",
+  "cue": "Diagram: two hexagons joined, with H₂O removed by condensation and returned by hydrolysis; label maltose = glucose + glucose.",
+  "notesContext": [
+   "A disaccharide forms when two monosaccharides join by condensation, a reaction that releases one molecule of water. The link between the sugar units is a glycosidic bond.",
+   "Disaccharides have the formula C₁₂H₂₂O₁₁, which is 2 × C₆H₁₂O₆ minus H₂O, because one water molecule is lost when the two units join.",
+   "Hydrolysis (splitting a bond by adding water) splits a disaccharide back into monosaccharides. It is the reverse of condensation.",
+   "Maltose (malt sugar) is glucose + glucose. It forms when starch is digested by amylase (an enzyme that breaks down starch) and is found in germinating grain.",
+   "Sucrose (table sugar, cane or beet sugar) is glucose + fructose. It is the form in which plants transport sugar in the phloem (the tissue that carries sugars around the plant).",
+   "Lactose (milk sugar) is glucose + galactose and is found in milk."
+  ],
+  "file": "bio8-s2--dd7c7980.svg"
+ },
+ {
+  "id": "chem10-s1--a44edcf9",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. Physical and chemical change",
+  "blockHeading": "Explaining with models",
+  "lead": "Models let us explain why mass is conserved. All three below show the same idea: the same atoms are present before and after, just arranged differently.",
+  "cue": "Diagram: particle diagrams of 2H₂ + O₂ → 2H₂O, showing four H atoms and two O atoms before the reaction and after it.",
+  "notesContext": [
+   "Particle model: in a reaction the atoms in the reactants are rearranged to form the products; no atoms are created or destroyed, so the total mass stays the same.",
+   "A balanced equation is a symbolic model of conservation: the silver nitrate equation has 1 Ag, 1 N, 3 O, 1 Na and 1 Cl on each side.",
+   "A physical model, such as molecular model kits, shows the same idea: building the reactant molecules, taking them apart and rebuilding the product molecules uses exactly the same pieces."
+  ],
+  "file": "chem10-s1--a44edcf9.svg"
+ },
+ {
+  "id": "chem15-s1--2a52bd9a",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. Redox titrations and iron tablets",
+  "blockHeading": "Standardising potassium manganate(VII): procedure",
+  "lead": "Standardising means titrating permanganate against the standard iron(II) solution to find its true concentration. Do this shortly before the permanganate is used.",
+  "cue": "Diagram: graduated cylinder marked in cm³, labelled with the scale used to measure the sulfuric acid.",
+  "notesContext": [
+   "1. Pipette 25.0 cm³ of the standard ammonium iron(II) sulfate solution into a conical flask.",
+   "2. Add about 20 cm³ of dilute sulfuric acid (an excess) with a graduated cylinder; its volume does not need to be exact, because the acid is in excess and is not being measured.",
+   "3. Titrate with the KMnO₄ solution from the burette, swirling, until one drop gives a permanent pale pink colour.",
+   "4. Repeat until two titres (the volumes of solution added from the burette) agree within 0.1 cm³."
+  ],
+  "file": "chem15-s1--2a52bd9a.svg"
+ }
+]

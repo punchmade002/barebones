@@ -1,0 +1,113 @@
+[
+ {
+  "id": "chem23-s4--55181ecf",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "4. Shapes, bonding and isomerism",
+  "blockHeading": "Diagram: models of methane, ethene and ethyne",
+  "lead": "The three model shapes you build are worth drawing, because they show how the number of bonds between carbons changes the geometry.",
+  "cue": "Diagram: ball-and-stick models of methane (tetrahedral), ethene (planar) and ethyne (linear), labelled with their bond angles.",
+  "notesContext": [],
+  "file": "chem23-s4--55181ecf.svg"
+ },
+ {
+  "id": "chem23-s4--f138d4b3",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "4. Shapes, bonding and isomerism",
+  "blockHeading": "Ethene",
+  "lead": "Ethene has a carbon–carbon double bond, which changes both the shape and whether the molecule can twist.",
+  "cue": "Diagram: flat ethene molecule with the 120° angles marked.",
+  "notesContext": [
+   "Ethene, C₂H₄, is CH₂=CH₂: each carbon forms a double bond to the other carbon and single bonds to two hydrogen atoms.",
+   "Each carbon is trigonal planar, with bond angles of about 120°, so all six atoms lie in one plane and the molecule is flat.",
+   "There is no rotation about the C=C double bond."
+  ],
+  "file": "chem23-s4--f138d4b3.svg"
+ },
+ {
+  "id": "chem24-s1--c877b7b6",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "1. Functional groups, naming and representation",
+  "blockHeading": "Empirical formula and ethanol shown four ways",
+  "lead": "The empirical formula is a fifth way of writing a compound, and ethanol gives a worked example of all the representations side by side.",
+  "cue": "Diagram: ethanol shown four ways, as C₂H₆O, as CH₃CH₂OH, as the expanded structure with all bonds, and as a ball-and-stick sketch.",
+  "notesContext": [
+   "Empirical formula (the simplest ratio of atoms) may also be asked. There is more on this in Formulae and balancing equations.",
+   "Ethanoic acid, C₂H₄O₂, has empirical formula CH₂O, the same as methanal and glucose."
+  ],
+  "file": "chem24-s1--c877b7b6.svg"
+ },
+ {
+  "id": "chem25-s1--137dc0fb",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "1. Types of organic reaction and addition polymers",
+  "blockHeading": "Poly(ethene)",
+  "lead": "Poly(ethene) is the simplest addition polymer. How closely its chains pack decides whether it is soft and flexible or strong and rigid.",
+  "cue": "Diagram: two repeating units of poly(ethene), –CH₂–CH₂–CH₂–CH₂–, with open end bonds.",
+  "notesContext": [
+   "The monomer is ethene, CH₂=CH₂, and the repeating unit is –CH₂–CH₂–; poly(ethene) is also called polythene or polyethylene.",
+   "Low-density poly(ethene), LDPE, has branched chains that cannot pack closely, so it is soft and flexible.",
+   "LDPE is used for plastic bags, food-wrapping film and squeezy bottles.",
+   "High-density poly(ethene), HDPE, has unbranched chains that pack closely, so it is stronger and more rigid, with a higher melting point.",
+   "HDPE is used for milk crates, bottles, buckets, bowls, toys, pipes and car fuel tanks."
+  ],
+  "file": "chem25-s1--137dc0fb.svg"
+ },
+ {
+  "id": "chem6-s1--29239f7f",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "1. Bond type and intermolecular forces",
+  "blockHeading": "Hydrogen bonding",
+  "lead": "Hydrogen bonding is the strongest of the intermolecular forces. It needs a hydrogen atom attached to one of three very electronegative atoms, F, O or N.",
+  "cue": "Diagram: water molecules with δ+ and δ− labelled, and hydrogen bonds drawn as dashed lines from H to the lone pair on O of the next molecule.",
+  "notesContext": [
+   "A hydrogen bond is a particularly strong dipole–dipole attraction between a hydrogen atom bonded to a small, very electronegative atom (F, O or N) in one molecule and a lone pair on an F, O or N atom of a neighbouring molecule.",
+   "A lone pair is a pair of outer electrons on an atom that is not used in bonding, so it can attract the δ+ hydrogen of a neighbouring molecule.",
+   "It is strong because the H–F, O–H and N–H bonds are very polar, leaving the small hydrogen atom strongly δ+.",
+   "A hydrogen bond is between molecules, not a covalent bond to hydrogen.",
+   "Hydrogen bonding needs H bonded directly to N, O or F: there is no hydrogen bonding between CH₄ molecules or in HCl.",
+   "Examples: water (H₂O), ammonia (NH₃), hydrogen fluoride (HF), alcohols such as ethanol, and carboxylic acids."
+  ],
+  "file": "chem6-s1--29239f7f.svg"
+ },
+ {
+  "id": "chem6-s2--57681429",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "2. Polarity, shape and physical properties",
+  "blockHeading": "Symmetry and cancelling dipoles (Higher Level only)",
+  "lead": "A dipole is the pair of δ+ and δ− ends of a polar bond. In a symmetrical molecule the dipoles pull in opposite directions and cancel, while in an unsymmetrical molecule they add up.",
+  "cue": "Diagram: CO₂, CCl₄, H₂O and NH₃, with arrows (or δ+ and δ− labels) on each bond showing whether the polarities cancel; label each molecule polar or non-polar.",
+  "notesContext": [
+   "Carbon dioxide: each C=O bond is polar, but the molecule is linear (O=C=O, in a straight line), so the two bond polarities point in opposite directions and cancel; CO₂ is non-polar.",
+   "Tetrachloromethane (CCl₄): four polar C–Cl bonds arranged tetrahedrally (pointing to the corners of a tetrahedron) cancel; CCl₄ is non-polar.",
+   "Boron trifluoride (BF₃): three polar B–F bonds at 120° in a trigonal plane (flat, evenly spaced) cancel; BF₃ is non-polar.",
+   "Water: two polar O–H bonds in a V-shaped (bent) molecule do not cancel, so water is polar, with δ− on oxygen.",
+   "Ammonia: three polar N–H bonds in a pyramidal molecule (a shape like a pyramid, with nitrogen at the top) do not cancel, so NH₃ is polar.",
+   "Trichloromethane (CHCl₃): the C–H bond differs from the three C–Cl bonds, so the tetrahedral molecule is unsymmetrical and polar."
+  ],
+  "file": "chem6-s2--57681429.svg"
+ },
+ {
+  "id": "hom-carbohydrates-s2--76d7a6c2",
+  "subject": "home-economics",
+  "kind": "structure",
+  "subsection": "2. Composition, structure and classification",
+  "blockHeading": "Formation of disaccharides and polysaccharides (Higher Level only)",
+  "lead": "Sugar units are joined by a reaction that gives off water. Repeating it once makes a disaccharide, and repeating it many times makes a polysaccharide, a polymer (a long molecule built from many repeating units).",
+  "cue": "Diagram: two glucose units joined by a glycosidic link, labelled with the water molecule released, and the resulting maltose molecule. For a polysaccharide, draw a longer chain of blocks, one straight and one branched.",
+  "notesContext": [
+   "Two monosaccharides join by a condensation reaction, in which one molecule of water is eliminated as the bond forms: C₆H₁₂O₆ + C₆H₁₂O₆ → C₁₂H₂₂O₁₁ + H₂O.",
+   "The bond between two sugar units is called a glycosidic link, the –O– bridge formed where the water is lost.",
+   "Glucose + glucose gives maltose; glucose + fructose gives sucrose; glucose + galactose gives lactose. Fructose is not in lactose or maltose.",
+   "Polysaccharides form in the same way: many monosaccharide units (glucose) join in a long chain, with a molecule of water lost at each link. Chains may be straight or branched.",
+   "Starch is a mixture of amylose, which has straight chains of glucose, and amylopectin, which has branched chains.",
+   "Glycogen is a highly branched polymer of glucose, the form in which animals store carbohydrate, in the liver and muscles."
+  ],
+  "file": "hom-carbohydrates-s2--76d7a6c2.svg"
+ }
+]

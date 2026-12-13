@@ -1,0 +1,117 @@
+[
+ {
+  "id": "geo-sea-s1--b7a67389",
+  "subject": "geography",
+  "kind": "anatomy",
+  "subsection": "1. Coastal processes, patterns and associated landforms",
+  "blockHeading": "Blowholes and geos (erosion)",
+  "lead": "A blowhole is a cave that has been enlarged upward until it opens at the cliff top. It forms where a vertical joint runs up from the cave.",
+  "cue": "Diagram: vertical section of a cave connected to a vertical joint that opens at the cliff top.",
+  "notesContext": [
+   "1. A cave is enlarged upward along a vertical joint by hydraulic action, with compressed air, until it breaks through to the cliff top, forming a blowhole.",
+   "2. In storms, spray is forced up through the hole, because the waves push water and air into the cave below.",
+   "3. If the roof between the blowhole and the sea collapses, a narrow inlet called a geo forms.",
+   "Blowholes are classified as erosional features, because the sea forms them by wearing rock away."
+  ],
+  "file": "geo-sea-s1--b7a67389.svg"
+ },
+ {
+  "id": "hom-digestion-metabolism-s1--bc1cdc5d",
+  "subject": "home-economics",
+  "kind": "anatomy",
+  "subsection": "1. Digestion and absorption of protein",
+  "blockHeading": "Route through the alimentary canal",
+  "lead": "Trace the journey of protein from mouth to liver in order, naming the organ, secretion, enzyme, substrate and product at each stage, then how the products are absorbed.",
+  "cue": "Diagram: the digestive system, labelled mouth, oesophagus, stomach, liver, pancreas, small intestine, large intestine and hepatic portal vein, with where protein digestion begins and ends marked.",
+  "notesContext": [
+   "Mouth: no protein is digested, because saliva contains no protein-digesting enzyme.",
+   "Stomach: pepsin acts on the protein (and rennin in infants), and chyme passes into the duodenum.",
+   "Duodenum: trypsin and then peptidases complete digestion, and pancreatic juice enters through the pancreatic duct.",
+   "Villi of the small intestine: amino acids are absorbed into the capillaries (the tiniest blood vessels) inside each villus.",
+   "The capillaries join to form the hepatic portal vein, which carries the absorbed amino acids from the small intestine to the liver.",
+   "Liver: processes the amino acids before they enter the general circulation."
+  ],
+  "file": "hom-digestion-metabolism-s1--bc1cdc5d.svg"
+ },
+ {
+  "id": "hom-digestion-metabolism-s3--4c364903",
+  "subject": "home-economics",
+  "kind": "anatomy",
+  "subsection": "3. Digestion and absorption of lipids",
+  "blockHeading": "Route of fat through the alimentary canal",
+  "lead": "Tracing a fat molecule from the mouth to the blood brings the stages together in order.",
+  "cue": "Diagram: the digestive system, labelled mouth, stomach, liver, gall bladder, pancreas, small intestine and hepatic portal vein.",
+  "notesContext": [
+   "1. Mouth and stomach: little or no lipid digestion takes place.",
+   "2. Duodenum: bile emulsifies the fat and pancreatic lipase hydrolyses it.",
+   "3. Villi: the products are absorbed. Long-chain fat enters the lacteals, while short-chain products enter the capillaries.",
+   "4. Lymphatic system: lymph carries the fat from the lacteals into the thoracic duct and then into the bloodstream.",
+   "5. Hepatic portal vein: carries the short-chain fatty acids and glycerol, absorbed directly into the capillaries, to the liver.",
+   "6. General circulation: the blood distributes fat around the body."
+  ],
+  "file": "hom-digestion-metabolism-s3--4c364903.svg"
+ },
+ {
+  "id": "hom-food-safety-s1--93ec345e",
+  "subject": "home-economics",
+  "kind": "anatomy",
+  "subsection": "1. Moulds and yeasts",
+  "blockHeading": "Structure of a yeast cell (Higher Level only)",
+  "lead": "Yeasts are single-celled fungi. Each cell is a single oval or round unit, larger and more regular in shape than a bacterium.",
+  "cue": "Diagram: a yeast cell labelled cell wall, cell membrane, nucleus, vacuole and granular cytoplasm.",
+  "notesContext": [
+   "Yeast is a eukaryote, meaning its cell has a true nucleus; it is a fungus, not a bacterium.",
+   "Cell wall: a rigid outer layer that gives the cell its shape, so it holds together, and protects it.",
+   "Cell membrane: a thin layer inside the cell wall that controls which substances pass in and out, so the cell takes in food and keeps unwanted substances out.",
+   "Nucleus: a membrane-bound structure containing the genetic material, so the cell is a eukaryote, for example unlike a bacterium.",
+   "Vacuole: a fluid-filled storage space within the cytoplasm.",
+   "Granular cytoplasm: the jelly-like contents of the cell, containing food reserves stored as granules."
+  ],
+  "file": "hom-food-safety-s1--93ec345e.svg"
+ },
+ {
+  "id": "phy19-s1--12ae7c84",
+  "subject": "physics",
+  "kind": "anatomy",
+  "subsection": "1. Current, potential difference and emf",
+  "blockHeading": "Conventional current",
+  "lead": "Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.",
+  "cue": "Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.",
+  "notesContext": [
+   "Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.",
+   "In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.",
+   "Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.",
+   "Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation."
+  ],
+  "file": "phy19-s1--12ae7c84.svg"
+ },
+ {
+  "id": "bio13-s3--d011c319",
+  "subject": "biology",
+  "kind": "apparatus",
+  "subsection": "Investigation: rate of enzyme activity",
+  "blockHeading": "Investigation: effect of substrate concentration on catalase activity (method)",
+  "lead": "The oxygen given off is collected in an upturned cylinder of water, so its volume can be read directly.",
+  "cue": "Diagram: a conical flask in a water bath, with a bung and delivery tube leading under an upturned graduated cylinder full of water in a trough. Label hydrogen peroxide + buffer + catalase extract, water bath, thermometer, delivery tube, oxygen collecting, trough of water.",
+  "notesContext": [
+   "1. Fill a graduated cylinder with water and turn it upside down in a trough of water, with no air at the top.",
+   "2. Put 10 cm³ of the first hydrogen peroxide dilution and 2 cm³ of pH 7 buffer in a conical flask (or boiling tube) in the water bath, with 2 cm³ of celery extract in a separate tube beside it, for about 5 minutes.",
+   "3. Place the end of the delivery tube under the mouth of the upturned cylinder.",
+   "4. Add the extract to the flask, immediately put in the bung with the delivery tube, and start the stopwatch.",
+   "5. Read the volume of oxygen collected in the cylinder after 1 minute (or every 30 seconds for 3 minutes).",
+   "6. Rinse the flask and repeat for each concentration. Do each concentration three times and calculate the mean rate."
+  ],
+  "file": "bio13-s3--d011c319.svg"
+ },
+ {
+  "id": "bio14-s2--aa722ad4",
+  "subject": "biology",
+  "kind": "apparatus",
+  "subsection": "Investigation: rate of photosynthesis",
+  "blockHeading": "Investigation diagrams to draw",
+  "lead": "Examiners often ask you to draw the apparatus or sketch the expected graphs. Learn the labels for each.",
+  "cue": "Diagram: the set-up. Labels: lamp, metre stick, heat shield, beaker water bath, thermometer, boiling tube of sodium hydrogencarbonate solution, upside-down pondweed with bubbles at the cut end (or the funnel and graduated collecting tube).",
+  "notesContext": [],
+  "file": "bio14-s2--aa722ad4.svg"
+ }
+]

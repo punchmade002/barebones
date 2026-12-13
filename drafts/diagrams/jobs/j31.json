@@ -1,0 +1,117 @@
+[
+ {
+  "id": "geo-population-migration-s4--ad7aee44",
+  "subject": "geography",
+  "kind": "graph",
+  "subsection": "4. Migration policy in Ireland and the EU",
+  "blockHeading": "International protection (asylum)",
+  "lead": "International protection is the Irish name for the asylum system, the legal process by which a person asks Ireland for refuge. Two laws set it up, and applications rose sharply in 2022 and 2023.",
+  "cue": "Diagram: bar chart on graph paper of asylum applications by country. Labels: title, vertical axis (quantity and unit, scale from 0 in equal steps), horizontal axis (country of origin or nationality), bars of equal width with values, key if needed.",
+  "notesContext": [
+   "The Refugee Act 1996 established the original asylum system.",
+   "The International Protection Act 2015 introduced a single application procedure, in which all protection claims are considered together rather than one after another.",
+   "The International Protection Office decides first-instance claims (the first decision on each application, before any appeal).",
+   "Over 13,000 international protection applications were made in 2022, a record at the time; numbers in 2023 were comparable.",
+   "Recent countries of origin include Algeria, Georgia, Nigeria, Somalia and Afghanistan."
+  ],
+  "file": "geo-population-migration-s4--ad7aee44.svg"
+ },
+ {
+  "id": "hom-home-services-s5--24a79c56",
+  "subject": "home-economics",
+  "kind": "graph",
+  "subsection": "5. Heating",
+  "blockHeading": "Thermostats and how they work",
+  "lead": "A thermostat is a temperature-sensing switch. It turns a heat source off at a set temperature and back on as it cools, so the temperature stays steady without anyone watching it.",
+  "cue": "Diagram: a bimetal strip with brass on one side and invar on the other, shown curved when hot and straight when cool, with the contacts that make and break the circuit.",
+  "notesContext": [
+   "Its working part is a bimetal strip, made of two metals, brass and invar, bonded together so they cannot slide apart.",
+   "Brass expands much more than invar when heated, so the strip bends away from the contact and breaks the electric circuit, switching the appliance off.",
+   "As the strip cools it straightens and reconnects the circuit, switching the appliance on again."
+  ],
+  "file": "hom-home-services-s5--24a79c56.svg"
+ },
+ {
+  "id": "phy10-s3--c93d5676",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Latent heat and heat problems",
+  "blockHeading": "The heating curve of water",
+  "lead": "A heating curve shows what happens to the temperature as energy is added steadily. It has sloping parts where the temperature rises and flat parts where the state changes.",
+  "cue": "Diagram: a graph with temperature (°C) on the vertical axis and energy added (or time) on the horizontal axis.",
+  "notesContext": [
+   "The graph plots temperature against energy added (or against time at constant power). A sloping section for each state (ice, water, steam) shows a temperature rise without a change of state. The slope depends on the specific heat capacity.",
+   "A horizontal section shows a change of state at constant temperature: melting at 0 °C and boiling at 100 °C.",
+   "The horizontal section for boiling is much longer than for melting, because vaporisation needs far more energy than fusion for the same mass.",
+   "Draw a rising line for ice, a flat line at 0 °C, a rising line for water, a long flat line at 100 °C and a rising line for steam. Label each section."
+  ],
+  "file": "phy10-s3--c93d5676.svg"
+ },
+ {
+  "id": "phy12-s3--92905e15",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Wave behaviour",
+  "blockHeading": "Rays, wavefronts and ray diagrams",
+  "lead": "To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.",
+  "cue": "Diagram: a principal axis with a concave mirror, its focal point F and an object beyond F. Draw two rays from the top of the object, reflected so that they meet at the inverted real image. Labels: principal axis, concave mirror, focal point F, object, reflected rays, inverted real image.",
+  "notesContext": [
+   "A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.",
+   "Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection."
+  ],
+  "file": "phy12-s3--92905e15.svg"
+ },
+ {
+  "id": "phy13-s2--58e004c1",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Lenses",
+  "blockHeading": "Investigation: verifying 1/f = 1/u + 1/v for a converging lens",
+  "lead": "The aim is to test whether a thin converging lens gives the same f for different pairs of u and v. The image must be real so that it can be caught on a screen.",
+  "cue": "Diagram: the lamp-box or object on the left, the lens holder in the middle, the screen on the right, all on the bench in line along the principal axis at the same height. Mark u from object to lens and v from lens to screen.",
+  "notesContext": [
+   "Independent variable: the object distance u, changed in steps and always greater than f. Dependent variable: the image distance v, found when the image on the screen is sharp.",
+   "Controlled: the lens (one lens), the object (a lit cross-wire or arrow), the darkness of the room, the height of the object, and the centres of the lens and screen.",
+   "Apparatus: a converging lens (f about 10 to 20 cm), a lens holder, an illuminated object (a lamp-box with a cross-wire, or an arrow cut into a card), a white screen, an optical bench or metre stick, and a lens clamp.",
+   "Find f roughly first. Focus a distant object (a window or far wall) on a sheet of paper and measure the distance from lens to paper. This lets you choose u greater than f, and it checks the value found later.",
+   "If u is less than f a virtual image forms, which cannot be shown on a screen.",
+   "1. Set up the apparatus in line on the bench. 2. Place the object at a measured distance u from the lens (for example u = 20, 25, 30, 40, 50, 60 cm for f = 15 cm)."
+  ],
+  "file": "phy13-s2--58e004c1.svg"
+ },
+ {
+  "id": "phy16-s1--3e369d05",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Stationary waves on strings",
+  "blockHeading": "Nodes and antinodes",
+  "lead": "A stationary wave has fixed places where the string never moves and fixed places where it moves most. These have names, and the distances between them depend on the wavelength.",
+  "cue": "Diagram: a string fixed at both ends, drawn as two mirror-image curves (the two extreme positions of the vibrating string). Label N at each node, A at each antinode, and mark the distance between adjacent nodes as λ/2.",
+  "notesContext": [
+   "A node is a point on the string that never moves (zero displacement at all times). It is a point of permanent destructive interference, because the two waves always arrive there in antiphase (crest meets trough).",
+   "An antinode is a point where the string vibrates with maximum amplitude. It is a point of constructive interference, because the two waves always arrive there in phase.",
+   "The distance between two adjacent nodes, or two adjacent antinodes, is λ/2. The distance from a node to the next antinode is λ/4. Here λ is the wavelength of the two travelling waves.",
+   "Worked example (sample data): waves on a string travel at 400 m s⁻¹, and two adjacent nodes are 0.45 m apart. Then λ/2 = 0.45 m, so λ = 0.90 m and f = v/λ = 400/0.90 = 444 Hz.",
+   "A node has zero amplitude, not zero energy. At a node the string is still, and at an antinode it moves most."
+  ],
+  "file": "phy16-s1--3e369d05.svg"
+ },
+ {
+  "id": "phy16-s1--df02c035",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Stationary waves on strings",
+  "blockHeading": "Investigation: method, graph and conclusion",
+  "lead": "Once the apparatus is set up, the method repeats one measurement several times, and the graph turns the model into a straight line. The slope then gives a value you can check.",
+  "cue": "Diagram: two graphs with labelled axes: f (Hz) against 1/l (m⁻¹), with eight plotted points and a best-fit straight line through the origin, and f against √T (√N). Labels: f (Hz), 1/l (m⁻¹), best-fit line through the origin, f, √T (√N).",
+  "notesContext": [
+   "Tension version: fix l (for example 0.65 m) throughout. Start with a small tension, set the driver to a frequency and adjust the tension until the rider at the midpoint falls off. Record T and f, and repeat for at least six frequencies.",
+   "Length version: keep T fixed. For each tuning fork or frequency, slide one bridge until the rider falls off, measure l, and record f and l. Repeat for at least six values.",
+   "Results table: columns for f/Hz and T/N (or l/m), with a column for √T, or f², or 1/l. Repeat readings and average where you can.",
+   "Graphs: plot f against √T (or f² against T), or f against 1/l. Each should be a straight line through the origin. A graph of f against l alone is a curve (a hyperbola) and cannot verify the model directly.",
+   "Using the slope m to find μ: f against √T gives μ = 1/(4l²m²); f² against T gives μ = 1/(4l²m); f against 1/l gives μ = T/(4m²). Say which graph you used, because the m is squared in the first and the third but not in the second.",
+   "Conclusion: the graph is a straight line through the origin, so f ∝ √T (or f ∝ 1/l), as the model predicts. The model is verified if μ from the slope agrees, within the uncertainty, with μ found by weighing a measured length of the string."
+  ],
+  "file": "phy16-s1--df02c035.svg"
+ }
+]

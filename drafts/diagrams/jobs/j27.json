@@ -1,0 +1,118 @@
+[
+ {
+  "id": "chem20-s4--8e0eb96e",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "4. The lithium-ion cell",
+  "blockHeading": "Structure of a lithium-ion cell",
+  "lead": "A lithium-ion cell stores energy in two electrodes (the solid conductors where the reactions happen) that lithium ions can move in and out of. Knowing what each part is made of, and why, lets you explain both discharging and recharging.",
+  "cue": "Diagram: graphite negative electrode (left) and metal oxide positive electrode (right) with a separator between them in the electrolyte, joined by an external circuit with a device; Li⁺ moves through the electrolyte and electrons through the circuit, towards the positive electrode on discharge and towards the graphite on charge.",
+  "notesContext": [
+   "A lithium-ion cell is a rechargeable (secondary) cell, meaning its reaction can be reversed by an electrical supply so it can be used again. There is more on this in Galvanic and electrolytic cells.",
+   "The negative electrode is graphite, in which lithium atoms are stored between layers of carbon atoms; when the cell is fully charged this is written LiC₆.",
+   "The positive electrode is a lithium metal oxide, e.g. lithium cobalt oxide, LiCoO₂; other types use nickel–manganese–cobalt oxides or lithium iron phosphate, LiFePO₄.",
+   "The electrolyte (the substance between the electrodes that carries charge as moving ions) is a lithium salt, e.g. LiPF₆, dissolved in an organic (non-aqueous) solvent, which lets Li⁺ ions move between the electrodes.",
+   "Water cannot be used as the solvent because lithium reacts with it.",
+   "Electrons flow only through the external circuit (the wires and device outside the cell); in the electrolyte the charge is carried by ions."
+  ],
+  "file": "chem20-s4--8e0eb96e.svg"
+ },
+ {
+  "id": "chem21-s1--da0331ed",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Energy changes in reactions",
+  "blockHeading": "Modelling energy transfer with enthalpy level diagrams",
+  "lead": "A diagram shows at a glance whether a reaction gives out or takes in heat, and how much. There are two ways to draw the transfer.",
+  "cue": "Diagram: an energy profile for an exothermic reaction, energy against reaction progress, with a peak between the reactant and product levels. Labels: Energy (kJ) on the vertical axis, Reaction progress (path) on the horizontal axis, reactants, products, activated complex (peak), activation energy Eₐ, ΔH.",
+  "notesContext": [
+   "An enthalpy level diagram has enthalpy (H) on the vertical axis, a horizontal line for the reactants and one for the products, and a vertical arrow between them labelled ΔH.",
+   "Exothermic: the products line is below the reactants line, the arrow points down, ΔH is negative, and the energy difference is released to the surroundings as heat.",
+   "Endothermic: the products line is above the reactants line, the arrow points up, ΔH is positive, and the energy difference is taken in from the surroundings.",
+   "A second way to model the transfer is a box containing the system, with arrows for heat flowing out to the surroundings (exothermic: the surroundings get warmer) or in from them (endothermic: the surroundings get cooler).",
+   "Energy profile diagrams, which also show the activation energy (the energy needed to start the reaction) along the reaction pathway, are not needed here. There is more on this in Calculating ΔH and energy profiles."
+  ],
+  "file": "chem21-s1--da0331ed.svg"
+ },
+ {
+  "id": "chem22-s1--b85f0cb4",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Galvanic and electrolytic cells",
+  "blockHeading": "Splitting water: electrolysis of acidified water, method and tests",
+  "lead": "Water can be split into hydrogen and oxygen by electrolysis. Pure water has almost no ions, so it needs help to conduct.",
+  "cue": "Diagram: a Hofmann voltameter with platinum electrodes and a d.c. supply, labelled cathode (−) with hydrogen and anode (+) with oxygen, the hydrogen column twice the height of the oxygen column.",
+  "notesContext": [
+   "Pure water conducts electricity very poorly, so a little dilute sulfuric acid is added to provide ions and let a current flow.",
+   "Apparatus: a Hofmann voltameter (a glass apparatus with graduated tubes that collect the gases), or two inverted test tubes filled with the solution over the electrodes in a beaker, with platinum (or carbon) electrodes connected to a 6–12 V d.c. supply.",
+   "Bubbles of gas form at both electrodes; the volume of gas at the negative electrode is twice that at the positive electrode.",
+   "Test the gas from the negative electrode (cathode) with a lighted splint: it burns with a squeaky pop, so it is hydrogen.",
+   "Test the gas from the positive electrode (anode) with a glowing splint: it relights, so it is oxygen."
+  ],
+  "file": "chem22-s1--b85f0cb4.svg"
+ },
+ {
+  "id": "chem23-s4--0e68fdf9",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "4. Shapes, bonding and isomerism",
+  "blockHeading": "σ and π bonds in the shapes (Higher Level only)",
+  "lead": "At Higher Level you explain the shapes using two kinds of covalent bond (a bond made by sharing electrons), σ and π, which differ in how their orbitals overlap. An orbital is the region where an electron is likely to be found.",
+  "cue": "Diagram: σ framework of ethene with the π cloud drawn above and below the plane; ethyne with its two π bonds at right angles around the C–C axis.",
+  "notesContext": [
+   "A σ (sigma) bond is formed by head-on overlap of orbitals along the line between the nuclei; a π (pi) bond is formed by sideways overlap of parallel p orbitals above and below that line.",
+   "A single bond is σ; a double bond is σ + π; a triple bond is σ + 2π.",
+   "Only the σ bonds and any lone pairs (pairs of electrons not used in bonding) decide the shape: the σ bonds around each carbon spread as far apart as possible (VSEPR theory, electron-pair repulsion), and the π bonds lie over the σ framework without changing the angles.",
+   "In ethane each carbon has four σ bonds around it, giving a tetrahedral shape, and rotation about the σ C–C bond does not change the overlap, so rotation is free.",
+   "In ethene each carbon has three σ bonds around it, giving a trigonal planar shape; the p orbital left on each carbon, at right angles to the plane, overlaps sideways with the other to form the π bond above and below the plane.",
+   "The π bond prevents rotation: twisting one CH₂ group would turn the p orbitals away from each other and break the π overlap, so the molecule is rigid and planar; this is why cis–trans isomers exist."
+  ],
+  "file": "chem23-s4--0e68fdf9.svg"
+ },
+ {
+  "id": "chem7-s1--624eef79",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "1. Families and trends in the periodic table",
+  "blockHeading": "Exceptions to the trend across a period (Higher Level only)",
+  "lead": "The rise across a period is not perfectly smooth, because a few elements have a lower value than the one before. The cause is the stability of particular sublevels (subdivisions of an energy level, such as 2s and 2p) and electron pairing.",
+  "cue": "Diagram: a graph of first ionisation energy against atomic number for elements 1 to 20, showing peaks at the noble gases, troughs at the alkali metals and small dips after Be, N, Mg and P.",
+  "notesContext": [
+   "Beryllium is higher than boron (899 against 801 kJ mol⁻¹) because beryllium's 2s sublevel is full (1s² 2s²), a stable arrangement.",
+   "Boron's outer electron is alone in a 2p orbital (1s² 2s² 2p¹), which is slightly higher in energy and more screened, so it is removed more easily.",
+   "Nitrogen is higher than oxygen (1402 against 1314 kJ mol⁻¹) because nitrogen's 2p sublevel is half full, with one electron in each orbital (2p³), a stable arrangement.",
+   "In oxygen (2p⁴) one 2p orbital holds a pair of electrons, and repulsion between the paired electrons makes one of them easier to remove.",
+   "The same pattern occurs in period 3: magnesium (738) is higher than aluminium (578), and phosphorus (1012) is higher than sulfur (1000)."
+  ],
+  "file": "chem7-s1--624eef79.svg"
+ },
+ {
+  "id": "chem9-s3--d9856570",
+  "subject": "chemistry",
+  "kind": "graph",
+  "subsection": "3. Gas laws and the ideal gas equation",
+  "blockHeading": "Graphs of the gas laws",
+  "lead": "Plotting the relationships shows them as straight lines, which is the easiest way to see what proportional means.",
+  "cue": "Diagram: a graph of V against 1/P, which is a straight line through the origin for Boyle's law, and a graph of V against T in K, which is a straight line through the origin for Charles's law. Label the axes with their quantities and units.",
+  "notesContext": [],
+  "file": "chem9-s3--d9856570.svg"
+ },
+ {
+  "id": "econ10-s2--a314a06a",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "2. Correcting market failure, and government failure",
+  "blockHeading": "Subsidies for positive externalities and merit goods",
+  "lead": "A subsidy lowers the cost of a good with external benefits so that more is produced and consumed. It pushes output up to the efficient level.",
+  "cue": "Diagram: price / cost (€) against quantity. Draw D (= MPB), a higher MSB and supply. Shift demand or supply by the subsidy until equilibrium reaches Q*, where MSB meets supply, right of Q_m. Mark the lower price paid.",
+  "notesContext": [
+   "A subsidy is a payment from the government to producers or consumers that lowers the cost of a good with positive externalities, so more is produced and consumed.",
+   "A subsidy equal to the external benefit shifts the demand (or supply) curve so that equilibrium moves to Q*, where MSB equals supply. Quantity rises and the price consumers pay falls.",
+   "Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q. Before the subsidy Q_m = 15.",
+   "A subsidy of €6 per unit shifts effective demand to 46 − Q. New equilibrium Q* = 18, and producers receive €28. Consumers pay €28 at the till, and their net cost after the €6 subsidy is €22 (down from €25).",
+   "The cost to the government is €6 × 18 = €108. Irish examples include SEAI (Sustainable Energy Authority of Ireland) grants for home energy upgrades and electric vehicles, and subsidised public transport.",
+   "Advantages: it raises output of goods with external benefits, lowers the cost to low-income households and encourages greener choices."
+  ],
+  "file": "econ10-s2--a314a06a.svg"
+ }
+]

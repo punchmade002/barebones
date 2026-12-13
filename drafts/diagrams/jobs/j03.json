@@ -1,0 +1,113 @@
+[
+ {
+  "id": "bio19-s1--598e6d1b",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "CNS and PNS",
+  "blockHeading": "Drawing the brain",
+  "lead": "You may be asked to label the brain, so know where each part sits relative to the others.",
+  "cue": "Diagram: vertical section of the brain labelling cerebrum, cerebral cortex, corpus callosum, cerebellum, medulla oblongata, hypothalamus and pituitary gland, with the spinal cord continuing below.",
+  "notesContext": [],
+  "file": "bio19-s1--598e6d1b.svg"
+ },
+ {
+  "id": "bio19-s2--713e237e",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "The reflex action",
+  "blockHeading": "The reflex arc",
+  "lead": "A reflex works because the nerve pathway involved is short and fixed. The reflex arc is the pathway an impulse (the electrical signal carried by nerve cells) follows in a reflex action.",
+  "cue": "Diagram: reflex arc drawn through a transverse section of the spinal cord, labelling receptor in the skin, sensory neuron, dorsal root ganglion, interneuron, grey matter, white matter, motor neuron, ventral root and effector muscle, with arrows showing the direction of the impulse.",
+  "notesContext": [
+   "The pathway runs receptor, sensory neuron, interneuron in the grey matter of the spinal cord, motor neuron, effector. The sensory neuron carries the impulse in, the motor neuron carries it out, and the interneuron connects them.",
+   "The sensory neuron enters the spinal cord through the dorsal root (the back root of the spinal nerve); its cell body lies in the dorsal root ganglion, a swelling on that root.",
+   "The motor neuron leaves the spinal cord through the ventral root (the front root), carrying the impulse out to the effector."
+  ],
+  "file": "bio19-s2--713e237e.svg"
+ },
+ {
+  "id": "bio21-s1--4170c33d",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Structures and systems for response",
+  "blockHeading": "Nervous system",
+  "lead": "The nervous system is the body's fast communication network. It links the places that detect changes to the places that act on them.",
+  "cue": "Diagram: a nervous pathway from receptor to coordinator to effector. Label the sense organ, sensory neuron, brain and spinal cord, motor neuron and muscle or gland.",
+  "notesContext": [
+   "Receptors in the sense organs (such as the skin, eye and ear) detect stimuli. Here sense organs are named only as receptors, with no structure needed.",
+   "Neurons (nerve cells) carry fast electrical impulses from the receptors to the brain and spinal cord, which act as the coordinator.",
+   "The brain and spinal cord send impulses along neurons to muscles and glands, which act as effectors, so the body can respond.",
+   "Nervous responses are fast and short-lived, because electrical impulses travel quickly and stop as soon as the stimulus ends. There is more on this in The Nervous System."
+  ],
+  "file": "bio21-s1--4170c33d.svg"
+ },
+ {
+  "id": "bio22-s2--d07bfe14",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Innate and adaptive immunity",
+  "blockHeading": "Killer T cells, suppressor T cells and B cells in the response (Higher Level only)",
+  "lead": "After helper T cells give the signal, the killer T cells destroy infected cells, the B cells add antibodies, and suppressor T cells end the response. Memory cells are left behind for next time.",
+  "cue": "Diagram: draw a flow diagram in this order: pathogen; antigen presented by macrophage or infected cell; helper T cell activated and cloned; cytokines; killer T cells cloned, infected cells killed; B cells cloned into plasma cells, antibodies; memory T and B cells formed; suppressor T cells end response.",
+  "notesContext": [
+   "Killer T cells (cytotoxic T cells) of the clone bind to body cells displaying the antigen and kill them, destroying the pathogens inside before they can multiply. There is more on this in White blood cells.",
+   "When the infection is cleared, suppressor T cells switch off the response by stopping the activity of killer T cells and B cells, so that healthy tissue isn't damaged.",
+   "Memory T cells remain, so a second infection triggers a faster, larger cell-mediated response.",
+   "Role of B lymphocytes: B cells act as antigen-presenting cells, taking in the antigen they bind and displaying it to helper T cells.",
+   "The antibodies released by the plasma cells of B cells mark infected cells and pathogens for destruction."
+  ],
+  "file": "bio22-s2--d07bfe14.svg"
+ },
+ {
+  "id": "bio22-s4--be1665f5",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Viruses: replication",
+  "blockHeading": "The stages of viral replication: synthesis, assembly and release",
+  "lead": "Once the viral nucleic acid is free inside the cell, the virus uses the cell's machinery to make its parts, put them together and escape. The new viruses then repeat the cycle in other cells.",
+  "cue": "Diagram: an enveloped animal virus, such as influenza, entering a cell by endocytosis or fusion and leaving by budding, with the host membrane forming the new envelope.",
+  "notesContext": [
+   "Stage 4, replication and synthesis: the viral genes take over the cell. Viral mRNA (the message copied from a gene) is made, and the host's ribosomes translate it into viral proteins, which are capsid proteins and viral enzymes.",
+   "In stage 4 the viral nucleic acid is copied many times, and host-cell activities are often shut down so that the cell's resources go into making viruses.",
+   "Stage 5, assembly: new nucleic acid and capsid proteins come together to form many new virus particles, often hundreds per cell. Viruses are assembled from parts, not grown or divided.",
+   "Stage 6, release: either the cell bursts (lysis), releasing all the viruses at once and killing the cell, or, for enveloped viruses, each new virus pushes out through the membrane and takes a piece of it as its envelope (budding), so the cell can survive for a time.",
+   "The new viruses infect neighbouring cells, and the cycle repeats."
+  ],
+  "file": "bio22-s4--be1665f5.svg"
+ },
+ {
+  "id": "bio22-s4--cff8aac2",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Viruses: replication",
+  "blockHeading": "Retroviruses: HIV",
+  "lead": "Retroviruses break the usual rule that information flows from DNA to RNA. HIV is the key example, and its cycle has a few extra steps compared with the general cycle.",
+  "cue": "Diagram: an HIV particle (envelope with surface proteins, capsid, two RNA strands and reverse transcriptase), and a flow of the six steps into and out of a helper T cell. Label receptor, viral RNA, viral DNA, host chromosome (provirus) and budding virus.",
+  "notesContext": [
+   "A retrovirus is an RNA virus that makes a DNA copy of its RNA inside the host cell, using its own enzyme, reverse transcriptase, which reverses the usual direction of DNA to RNA. HIV is an example.",
+   "HIV replication, step 1: its envelope protein binds the CD4 receptor on a helper T cell.",
+   "Step 2: the envelope fuses with the cell membrane, and the capsid enters.",
+   "Step 3: reverse transcriptase makes double-stranded DNA from the viral RNA.",
+   "Step 4: a second viral enzyme, integrase, inserts this DNA into the host's chromosome, where it is called a provirus and can stay hidden for years.",
+   "Step 5: when the cell is activated, the provirus is transcribed into viral mRNA and new viral RNA, and viral proteins are made."
+  ],
+  "file": "bio22-s4--cff8aac2.svg"
+ },
+ {
+  "id": "bio23-s3--89a01a49",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Gametes and fertilisation",
+  "blockHeading": "Sperm structure and function",
+  "lead": "A sperm has one job, to carry the father's haploid nucleus to the egg. Every part of its structure helps it do that, so it is small, streamlined and powered for swimming.",
+  "cue": "Diagram: a sperm cell. Label the head, acrosome, nucleus, middle piece, mitochondria and tail.",
+  "notesContext": [
+   "A sperm is a very small, mobile cell, about 0.05 mm long.",
+   "The head contains the haploid nucleus (23 chromosomes) and, at its tip, the acrosome, a cap containing enzymes that digest a path through the layers around the egg.",
+   "The middle piece is packed with mitochondria that release energy (ATP) by aerobic respiration (respiration using oxygen) to power the tail.",
+   "The tail is a flagellum (a whip-like tail) that beats to make the sperm swim.",
+   "A sperm has very little cytoplasm, which keeps it small and streamlined for swimming."
+  ],
+  "file": "bio23-s3--89a01a49.svg"
+ }
+]

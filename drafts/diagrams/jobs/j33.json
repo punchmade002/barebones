@@ -1,0 +1,119 @@
+[
+ {
+  "id": "phy22-s1--60a2104b",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Magnetic fields and magnets",
+  "blockHeading": "The magnetic field and field lines",
+  "lead": "A magnet acts on objects that are not touching it, so physicists describe the space around it as a field. Field lines are the drawing tool that shows the strength and direction of that field.",
+  "cue": "Diagram: the Earth with curved magnetic field lines around it, drawn closer together near the poles. Labels: Earth, poles, field lines, arrows showing direction.",
+  "notesContext": [
+   "A magnetic field is the region around a magnet (or a current-carrying conductor) in which a magnetic force is experienced. At each point it has a strength and a direction, so it is a vector field.",
+   "The direction of the field at a point is the direction in which the N pole of a small compass would point there. In other words, it is the direction of the force on a free N pole, so a compass needle's N end points along the field.",
+   "Field lines are a model for drawing the field. The direction of a line is the direction of the field, shown by an arrow. Outside a magnet the lines run from the N pole to the S pole.",
+   "Inside the magnet the lines continue from S to N, so each line is a closed loop. Lines never cross, because the field at one point can have only one direction.",
+   "Lines are closer together where the field is stronger and further apart where it is weaker. The field is strongest at the poles of a bar magnet, where the lines are closest, and weakens with distance from the magnet."
+  ],
+  "file": "phy22-s1--60a2104b.svg"
+ },
+ {
+  "id": "phy22-s2--6f891cc4",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. The motor effect and the DC motor",
+  "blockHeading": "The DC motor: parts",
+  "lead": "A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.",
+  "cue": "Diagram: a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides.",
+  "notesContext": [
+   "Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.",
+   "Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.",
+   "Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.",
+   "Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little."
+  ],
+  "file": "phy22-s2--6f891cc4.svg"
+ },
+ {
+  "id": "phy23-s2--1db7f80f",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Generators, alternating current and uses of induction",
+  "blockHeading": "Alternating current: peak value, frequency and r.m.s. value",
+  "lead": "Because an a.c. voltage keeps changing, we need a few quantities to describe it. One of them, the r.m.s. value, lets us compare a.c. with d.c.",
+  "cue": "Diagram: a graph of voltage (V) or current (A) against time (s) showing a sine wave. Labels: vertical axis voltage (V) or current (A), horizontal axis time (s), peak value V₀ or I₀ at the highest point, r.m.s. value V₀/√2 or I₀/√2, period T for one complete cycle.",
+  "notesContext": [
+   "Alternating current (a.c.) changes direction regularly, and its voltage varies with time as a sine curve. Direct current (d.c.) flows in one direction only.",
+   "The peak value (V₀ or I₀) is the maximum value of the voltage or current in either direction.",
+   "The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.",
+   "The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.",
+   "The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.",
+   "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s."
+  ],
+  "file": "phy23-s2--1db7f80f.svg"
+ },
+ {
+  "id": "phy23-s2--9007d21a",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Generators, alternating current and uses of induction",
+  "blockHeading": "The a.c. generator: construction",
+  "lead": "A simple a.c. generator is a coil that is turned between the poles of a magnet. Each part has a job in changing the flux and carrying the current out.",
+  "cue": "Diagram: a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushes connected to an external load. Label coil, magnet poles, slip rings, brushes, axis of rotation and load.",
+  "notesContext": [
+   "A rectangular coil of many turns of insulated wire, called the armature, is mounted on a shaft so that it can turn. More turns give a larger emf.",
+   "A permanent magnet or an electromagnet provides the magnetic field between its N and S poles.",
+   "Two slip rings are fixed to the shaft, and each is joined to one end of the coil. They turn with the coil.",
+   "Two carbon brushes press against the slip rings and connect them to the external circuit, so the current can leave the turning coil.",
+   "Real generators, such as the car alternator and the generators in power stations, are a.c. generators. The Irish mains supply is 230 V a.c. at 50 Hz."
+  ],
+  "file": "phy23-s2--9007d21a.svg"
+ },
+ {
+  "id": "phy23-s3--191b0bc0",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Transformers",
+  "blockHeading": "How a transformer works: mutual inductance",
+  "lead": "A transformer works because a changing current in one coil induces an emf in a neighbouring coil. This effect is called mutual inductance.",
+  "cue": "Diagram: a transformer with an a.c. supply to the primary coil and a load across the secondary coil, and a d.c. switch set-up on the same core. Labels: primary coil, secondary coil, iron core, a.c. supply, load, d.c. supply, make-and-break switch, galvanometer.",
+  "notesContext": [
+   "An alternating current in the primary coil makes a magnetic field that is continually changing in size and direction. The soft iron core carries this changing magnetic flux through the secondary coil.",
+   "By Faraday's law, the changing flux induces an alternating emf in the secondary coil. This effect is called mutual inductance: a changing current in one coil induces an emf in a neighbouring coil.",
+   "The induced emf is greater when the secondary has more turns, because each turn has the same flux change and the emf is proportional to the number of turns.",
+   "A transformer does not work with direct current. A steady d.c. in the primary gives a constant magnetic field, so there is no changing flux through the secondary and no emf. There is only a brief emf when the d.c. is switched on or off.",
+   "A transformer changes voltages without changing the frequency. The output has the same frequency as the input."
+  ],
+  "file": "phy23-s3--191b0bc0.svg"
+ },
+ {
+  "id": "phy24-s1--e25b335b",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. The electron and thermionic emission",
+  "blockHeading": "Investigation: does a hot metal emit electrons? (secondary data)",
+  "lead": "The specification asks you to verify thermionic emission using data collected by someone else. The setting is a vacuum diode, and four principles are checked against its results.",
+  "cue": "Diagram: the evacuated tube with filament cathode and metal anode, a heater circuit (low-voltage supply, ammeter), and an anode circuit (high-voltage supply, microammeter, reversing switch). Label each part and show which terminal of the supply is joined to the anode.",
+  "notesContext": [
+   "Question: what is the evidence that heating a metal makes it emit electrons, that the electrons are negative, and how does the emission depend on temperature?",
+   "A vacuum diode is a heated filament as cathode and a metal anode in an evacuated glass tube. A low-voltage supply and ammeter run the heater, and a high-voltage supply and microammeter sit between anode and cathode, with a switch or reversing connection for the polarity of the anode.",
+   "Principle 1: no current flows when the cathode is cold. Principle 2: current flows when it is hot and rises steeply with temperature, which is set by the heater current.",
+   "Principle 3: current flows only when the anode is positive, and reversing it gives zero. Principle 4: at a fixed temperature the current rises with anode voltage and then levels off (saturates), because all the electrons emitted each second are being collected."
+  ],
+  "file": "phy24-s1--e25b335b.svg"
+ },
+ {
+  "id": "phy24-s2--da802050",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. The photoelectric effect",
+  "blockHeading": "Investigation: how intensity and frequency affect photoemission (secondary data)",
+  "lead": "The specification asks you to verify the effect using data collected by someone else. The data come from a vacuum photocell, and the aim is to see how intensity and frequency each change the emission.",
+  "cue": "Diagram: an evacuated tube with a metal cathode facing a window and an anode. Draw the incident light, a microammeter and a variable supply. Label cathode, anode, window, microammeter, variable supply and incident light.",
+  "notesContext": [
+   "Question: how do the intensity and the frequency of the light affect the photoelectric emission from a metal?",
+   "The data come from a vacuum photocell: a metal cathode in an evacuated tube with a window for the light, an anode, a microammeter and a reversible variable voltage supply. The frequency is chosen with filters or different lamps. The intensity is changed with the distance or the lamp power.",
+   "To find the maximum kinetic energy, reverse the voltage across the photocell until the photocurrent just falls to zero. The stopping voltage Vs then satisfies eVs = the maximum kinetic energy.",
+   "Worked example (sample data): Vs = 0.81 V gives maximum kinetic energy = 1.60 × 10⁻¹⁹ × 0.81 = 1.3 × 10⁻¹⁹ J, which is 0.81 eV."
+  ],
+  "file": "phy24-s2--da802050.svg"
+ }
+]

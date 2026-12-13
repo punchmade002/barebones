@@ -1,0 +1,125 @@
+[
+ {
+  "id": "bio22-s2--11498762",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Innate and adaptive immunity",
+  "blockHeading": "Second line of defence: phagocytosis",
+  "lead": "If a pathogen gets past the barriers, the innate response moves on to cells that destroy it. Phagocytes find the invader, swallow it and digest it in a process called phagocytosis.",
+  "cue": "Diagram: the stages of phagocytosis in four sketches: a phagocyte approaching a bacterium; membrane extensions surrounding it; the bacterium enclosed in a vesicle; the bacterium being digested. Label phagocyte, nucleus, bacterium, vesicle and digestive enzymes.",
+  "notesContext": [
+   "Phagocytes are white blood cells that engulf and digest pathogens, and the process is called phagocytosis.",
+   "Neutrophils are the most numerous white blood cells and the first to arrive at an infection. Macrophages, formed from monocytes (another type of white blood cell), are larger and longer-lived.",
+   "1. The phagocyte is attracted to the pathogen by chemicals released by pathogens and damaged cells.",
+   "2. It binds the pathogen.",
+   "3. It surrounds the pathogen with extensions of its membrane and takes it into a vesicle (a small membrane-bound sac inside the cell).",
+   "4. Digestive enzymes are released into the vesicle and break the pathogen down."
+  ],
+  "file": "bio22-s2--11498762.svg"
+ },
+ {
+  "id": "bio22-s4--d035d55c",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Viruses: replication",
+  "blockHeading": "The stages of viral replication: synthesis, assembly and release",
+  "lead": "Once the viral nucleic acid is free inside the cell, the virus uses the cell's machinery to make its parts, put them together and escape. The new viruses then repeat the cycle in other cells.",
+  "cue": "Diagram: the lytic cycle of a bacteriophage in five or six sketches in a circle: phage attached by tail fibres; DNA injected; phage DNA copied and proteins made; new phages assembled; cell bursting. Label phage, bacterial cell wall, phage DNA, bacterial chromosome, new phages.",
+  "notesContext": [
+   "Stage 4, replication and synthesis: the viral genes take over the cell. Viral mRNA (the message copied from a gene) is made, and the host's ribosomes translate it into viral proteins, which are capsid proteins and viral enzymes.",
+   "In stage 4 the viral nucleic acid is copied many times, and host-cell activities are often shut down so that the cell's resources go into making viruses.",
+   "Stage 5, assembly: new nucleic acid and capsid proteins come together to form many new virus particles, often hundreds per cell. Viruses are assembled from parts, not grown or divided.",
+   "Stage 6, release: either the cell bursts (lysis), releasing all the viruses at once and killing the cell, or, for enveloped viruses, each new virus pushes out through the membrane and takes a piece of it as its envelope (budding), so the cell can survive for a time.",
+   "The new viruses infect neighbouring cells, and the cycle repeats."
+  ],
+  "file": "bio22-s4--d035d55c.svg"
+ },
+ {
+  "id": "bio23-s3--6bdb57b0",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Gametes and fertilisation",
+  "blockHeading": "Sex, mitochondria and what fertilisation achieves",
+  "lead": "Fertilisation settles several things at once: the child's sex, where its mitochondria come from, and the start of a new genetically unique individual.",
+  "cue": "Diagram: a sequence showing a sperm entering an egg (the acrosome digesting the zona pellucida), the sperm nucleus inside the egg, and the two nuclei fusing to form the zygote. Label the sperm nucleus, egg nucleus, zona pellucida, zygote, n and 2n.",
+  "notesContext": [
+   "At fertilisation the sex of the child is decided by whether the sperm carries an X or a Y, because the egg always carries an X. The zygote receives its mitochondria from the egg only. There is more on this in Sex determination and in Nuclear and non-nuclear inheritance.",
+   "Fertilisation restores the diploid number, which would otherwise halve in every generation.",
+   "It combines genetic material from two parents, so the offspring is genetically unique. Together with meiosis, this is a source of variation.",
+   "Fertilisation starts the development of the embryo. The zygote begins to divide by mitosis as it moves down the tube. There is more on this in Pregnancy."
+  ],
+  "file": "bio23-s3--6bdb57b0.svg"
+ },
+ {
+  "id": "bio23-s4--aa46fd5f",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "The menstrual cycle",
+  "blockHeading": "Feedback between the ovary and the pituitary (Higher Level only)",
+  "lead": "The ovary and the pituitary signal each other in a loop, and that feedback is what keeps the cycle going from one month to the next.",
+  "cue": "Diagram: this sequence as a loop (a flow chart) linking the pituitary, the ovary and the endometrium, with “+” on the oestrogen-to-LH arrow and “−” on the progesterone-to-FSH/LH arrow.",
+  "notesContext": [
+   "The cycle is controlled by feedback, meaning each hormone's level changes the release of the next.",
+   "Negative feedback: progesterone, and moderate oestrogen, inhibits the pituitary's release of FSH and LH. This keeps FSH and LH low in the luteal phase, and their fall lets the corpus luteum break down. There is more on negative feedback in Homeostasis as a stimulus-response model.",
+   "Positive feedback: high oestrogen just before ovulation causes more LH to be released, giving the LH surge.",
+   "Each hormone controls the next: FSH → follicle grows → oestrogen → LH surge → ovulation and corpus luteum → progesterone → FSH and LH inhibited → corpus luteum breaks down → progesterone falls → menstruation and FSH rises.",
+   "Technology link: home ovulation test kits detect the LH surge in urine, showing that ovulation is likely within about a day or two.",
+   "Technology link: the combined contraceptive pill gives steady oestrogen and progesterone, which by negative feedback keep FSH and LH low, so no follicle matures and no LH surge occurs."
+  ],
+  "file": "bio23-s4--aa46fd5f.svg"
+ },
+ {
+  "id": "bio23-s6--4200455f",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Hormones in reproduction",
+  "blockHeading": "Birth: the positive feedback loop",
+  "lead": "Labour speeds itself up. Each contraction causes more oxytocin, which causes stronger contractions, a pattern called positive feedback, where a change leads to more of the same change.",
+  "cue": "Diagram: the positive feedback loop as a cycle: baby's head stretches cervix → nerve impulses to brain → pituitary releases oxytocin → uterus contracts more strongly → back to the start; birth ends the loop.",
+  "notesContext": [
+   "1. The baby's head presses on and stretches the cervix.",
+   "2. Stretch receptors in the cervix send nerve impulses to the brain.",
+   "3. The pituitary releases more oxytocin.",
+   "4. Stronger contractions push the head harder against the cervix, stretching it more.",
+   "5. The cycle repeats, building up until the baby is born, which removes the stimulus (the stretching), so the loop stops.",
+   "A nervous pathway (the impulses) and a hormonal pathway (oxytocin in the blood) work together here. There is more on this in Nervous vs hormonal coordination."
+  ],
+  "file": "bio23-s6--4200455f.svg"
+ },
+ {
+  "id": "bio31-s7--1da20b85",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Energy and nutrient transfer",
+  "blockHeading": "Transfer of nutrients between trophic levels",
+  "lead": "Matter, unlike energy, passes along a food chain in the form of the food organisms eat. Some is lost at each level, but the ecosystem as a whole does not lose it, because decomposers send it back to producers.",
+  "cue": "Diagram: a flow diagram of one food chain, with energy arrows getting narrower at each level, heat-loss arrows from every level, and a separate loop of nutrient arrows from all levels to decomposers and back to producers.",
+  "notesContext": [
+   "Nutrients (matter) pass between trophic levels when one organism eats another. The carbohydrates, lipids, proteins and nucleic acids of the food are digested, absorbed and built into the consumer's own body (assimilated).",
+   "The elements involved are carbon, hydrogen and oxygen (in all biomolecules), nitrogen (in proteins and nucleic acids), phosphorus (in DNA, ATP and phospholipids), and minerals such as calcium and iron.",
+   "The amount of matter passed on also decreases at each level. Much of the food eaten is respired (carbon leaves as CO₂, hydrogen as water), egested in faeces, or excreted (nitrogen as urea or ammonia). So biomass (the mass of living material) also decreases up a food chain.",
+   "Unlike energy, matter is not lost from the ecosystem. Decomposers break down dead bodies, faeces and urine, releasing CO₂ and minerals such as nitrate, phosphate and ammonium that producers absorb and reuse, so nutrients cycle.",
+   "Contrast: energy flows one way through the ecosystem and is lost as heat, whereas nutrients cycle and are reused again and again.",
+   "Persistent substances that are not broken down or excreted, such as the insecticide DDT and mercury, pass up the food chain with the food and build up in the bodies of organisms at each level. They reach the highest concentrations in top consumers, which is called biomagnification."
+  ],
+  "file": "bio31-s7--1da20b85.svg"
+ },
+ {
+  "id": "bio34-s3--8be0bda9",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Ethics and sustainability of nutrient cycling",
+  "blockHeading": "Eutrophication: the sequence of events",
+  "lead": "The harm to fish is not caused by the nutrients directly. It follows a chain, and the key link is that decomposers (organisms that break down dead matter) use up the oxygen.",
+  "cue": "Diagram: flow chart of the sequence. Labels: nutrients in, algal bloom, plants below die, algae die, decomposers increase, oxygen falls, fish die.",
+  "notesContext": [
+   "1. Extra nitrate and phosphate enter the water.",
+   "2. Algae grow very rapidly, forming an algal bloom that turns the water green and covers the surface.",
+   "3. The bloom blocks light, so rooted plants and the algae below it die.",
+   "4. Algae have short lives, so huge numbers die.",
+   "5. Aerobic decomposers (bacteria) feed on the dead algae and plants, multiply and respire, using up dissolved oxygen, so the water's biochemical oxygen demand (the oxygen it needs for decomposition) rises.",
+   "6. Dissolved oxygen falls, so fish, especially salmon and trout, which need high oxygen, and invertebrates die."
+  ],
+  "file": "bio34-s3--8be0bda9.svg"
+ }
+]

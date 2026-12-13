@@ -1,0 +1,123 @@
+[
+ {
+  "id": "phy24-s3--ed8e8b9c",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Photocells, sensors and X-rays",
+  "blockHeading": "The photocell: structure",
+  "lead": "A photocell puts the photoelectric effect to work. It is a device that turns light into an electric current, and every part of it has a job.",
+  "cue": "Diagram: an evacuated tube with a large curved cathode facing a window and a small rod anode in front of it. Join the anode through a microammeter and battery to the cathode, positive terminal to the anode. Label vacuum, light, cathode (photocathode), anode, battery, microammeter, photoelectrons.",
+  "notesContext": [
+   "A photocell (photoelectric cell, or phototube) uses the photoelectric effect to turn light into an electric current. This vacuum type is the one the course describes.",
+   "An evacuated glass tube has a window that lets the light in, including ultraviolet.",
+   "The cathode is a metal surface that emits electrons when light falls on it. It is usually curved or a half-cylinder, and often coated with a metal that holds its electrons loosely.",
+   "The anode is a small rod or wire that collects the electrons. A battery is joined across the two so that the anode is positive.",
+   "The vacuum is there because electrons would otherwise collide with gas molecules and be scattered, absorbed or slowed on the way to the anode. Air would also spoil the cathode surface."
+  ],
+  "file": "phy24-s3--ed8e8b9c.svg"
+ },
+ {
+  "id": "phy25-s2--2527166b",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Radioactivity: detection and the three emissions",
+  "blockHeading": "Detecting radiation: the Geiger–Müller tube",
+  "lead": "We can't see or feel radiation, so detectors turn the ionisation it causes into an electrical pulse that can be counted. The Geiger–Müller (GM) tube is the standard example.",
+  "cue": "Diagram: a GM tube labelled cathode, wire anode, gas, window and case, connected to a high-voltage supply and a counter.",
+  "notesContext": [
+   "All common detectors rely on the ionisation, or the freed electrons, that radiation produces. Each detected particle or photon gives a short pulse of current that a counter or ratemeter registers.",
+   "Parts of a GM tube: a sealed tube whose wall (or an inner metal sleeve) is the cathode (negative), and a thin central wire, the anode (positive). It contains a low-pressure inert gas, with a high potential difference between anode and cathode.",
+   "A very thin window at one end lets alpha particles enter. The tube is connected to a counter, ratemeter or loudspeaker.",
+   "1. Radiation enters through the window and ionises the gas, producing ions and free electrons.",
+   "2. The electrons are accelerated towards the anode by the high potential difference and ionise more gas atoms on the way, an avalanche.",
+   "3. A pulse of current flows in the circuit, and the counter records one count per pulse."
+  ],
+  "file": "phy25-s2--2527166b.svg"
+ },
+ {
+  "id": "phy25-s2--612579db",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Radioactivity: detection and the three emissions",
+  "blockHeading": "Reading a count rate, and the solid-state detector",
+  "lead": "A detector's count is not a perfect measure of the source, and counts vary from reading to reading. There is also a second type of detector, made from a semiconductor.",
+  "cue": "Diagram: a solid-state detector labelled semiconductor, contacts, housing, supply and counter.",
+  "notesContext": [
+   "The count rate is quoted in counts per second or per minute. It is less than the number of decays per second in the source, because the source emits in all directions and some radiation is absorbed before it reaches the tube.",
+   "Gamma rays often pass through the gas without ionising it, so they are under-counted.",
+   "Count for a fixed time, for example one minute, and repeat, because the count varies randomly from one reading to the next.",
+   "A solid-state detector is a semiconductor, a reverse-biased p–n junction (diode), in a housing with contacts and a potential difference across it.",
+   "Radiation produces free electrons and holes (electron–hole pairs) in the semiconductor. The charge gives a pulse of current that is counted."
+  ],
+  "file": "phy25-s2--612579db.svg"
+ },
+ {
+  "id": "phy26-s1--c4548aee",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Mass–energy, binding energy and accelerators",
+  "blockHeading": "The binding energy per nucleon graph",
+  "lead": "Plotting binding energy per nucleon against nucleon number shows which nuclei are most stable, and why both fusion and fission can release energy.",
+  "cue": "Diagram: the curve with axes 'Nucleon number A' and 'Binding energy per nucleon (MeV)'. Mark ²H (about 1.1), ⁴He (about 7.1), ⁵⁶Fe (peak, about 8.8) and ²³⁵U (about 7.6). Label the left 'fusion releases energy' and the right 'fission releases energy'.",
+  "notesContext": [
+   "Axes: nucleon number A on the x-axis and binding energy per nucleon (MeV) on the y-axis.",
+   "The curve rises steeply for the lightest nuclei: helium-4 (about 7.1 MeV) is far above hydrogen-2 (about 1.1 MeV). It then rises more slowly to a broad maximum near iron-56, at about 8.8 MeV per nucleon.",
+   "For the heaviest nuclei the curve falls slowly: uranium-235 has about 7.6 MeV per nucleon.",
+   "Nuclei near iron are the most stable, because they have the most binding energy per nucleon.",
+   "Fusion: a light nucleus that joins another to make a heavier one moves up the curve. The products are more tightly bound per nucleon, so energy is released.",
+   "Fission: a very heavy nucleus that splits into two medium nuclei also moves up the curve, so energy is released. In both cases the energy released equals the increase in total binding energy, which is Δm c²."
+  ],
+  "file": "phy26-s1--c4548aee.svg"
+ },
+ {
+  "id": "phy4-s2--159dd23d",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Newton's second law: verifying and applying",
+  "blockHeading": "Worked example: a falling object with air resistance",
+  "lead": "A falling object does not have a constant acceleration, because air resistance grows as it speeds up. So the equations of motion cannot be used for the whole fall.",
+  "cue": "Diagram: a speed (m s⁻¹, y-axis) against time (s, x-axis) graph. It starts at the origin with gradient g, the gradient decreases, and the curve levels off horizontally at the terminal velocity.",
+  "notesContext": [
+   "The forces are weight mg downwards and air resistance R upwards, which increases with speed. Taking down as positive, a = (mg − R)/m.",
+   "The object starts from rest with R = 0 and a = g. As its speed increases, R increases and a decreases. When R = mg, a = 0 and the object moves at terminal velocity.",
+   "Because a changes, v = u + at and the other equations can't be used. At any single instant, find a from a = F_net/m.",
+   "Sample data: a body of mass 2.0 kg has weight 2.0 × 9.8 = 19.6 N. At one instant the air resistance is 5.0 N, so a = (19.6 − 5.0)/2.0 = 7.3 m s⁻² downwards. At terminal velocity the air resistance is 19.6 N and a = 0."
+  ],
+  "file": "phy4-s2--159dd23d.svg"
+ },
+ {
+  "id": "phy7-s3--7aba1cc1",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Conservation of energy",
+  "blockHeading": "Investigation: results, graph and analysis",
+  "lead": "The results table and a graph of v² against h show how closely the trolley's energy is conserved and how much is lost to friction.",
+  "cue": "Diagram: a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origin, and a dashed line of gradient 2g for comparison.",
+  "notesContext": [
+   "Table columns: height h (m); time t (s); speed v = d/t (m s⁻¹); v² (m² s⁻²); loss in E_P = mgh (J); gain in E_k = ½mv² (J); (E_k gain ÷ E_P loss) × 100 (%).",
+   "Sample data: m = 0.50 kg and d = 0.050 m. At h = 0.05, 0.10, 0.15, 0.20 and 0.25 m the loss in E_P = mgh is 0.245, 0.490, 0.735, 0.980 and 1.225 J.",
+   "Measured speeds (sample data) are 0.96, 1.36, 1.67, 1.93 and 2.15 m s⁻¹, so v² = 0.92, 1.85, 2.79, 3.72 and 4.62 m² s⁻². The gain in E_k = ½mv² is 0.230, 0.462, 0.697, 0.931 and 1.156 J, which is 94%, 94%, 95%, 95% and 94% of the E_P lost.",
+   "Compare the two energy columns for each h. They would be equal if energy were conserved, and E_k is slightly smaller because of friction and air resistance.",
+   "Plot v² against h. The points lie on a straight line through the origin, since v² = 2gh. If energy is exactly conserved the gradient is 2g = 19.6 m s⁻².",
+   "The sample gradient is (4.62 − 0.92)/(0.25 − 0.05) = 3.70/0.20 = 18.5 m s⁻², which is 94% of 19.6. A gradient slightly smaller than 19.6 shows some mechanical energy goes to heat."
+  ],
+  "file": "phy7-s3--7aba1cc1.svg"
+ },
+ {
+  "id": "phy8-s1--1573a02e",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Universal gravitation and field strength",
+  "blockHeading": "The inverse square law and how the force changes",
+  "lead": "The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.",
+  "cue": "Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r.",
+  "notesContext": [
+   "The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.",
+   "Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.",
+   "The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.",
+   "A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.",
+   "A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂."
+  ],
+  "file": "phy8-s1--1573a02e.svg"
+ }
+]

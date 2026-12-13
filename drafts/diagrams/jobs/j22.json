@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio35-s1--0cc8b313",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Genetic engineering",
+  "blockHeading": "The process, stages 4 and 5: transformation and expression",
+  "lead": "The recombinant plasmid now has to get into bacteria and be put to work. The bacteria then become small factories for the protein.",
+  "cue": "Diagram: flow chart: donor cell → gene cut out by restriction enzyme; bacterium → plasmid cut by the same enzyme; gene + plasmid joined by DNA ligase → recombinant plasmid; recombinant plasmid taken up by a bacterium (transformation); bacteria multiply and make the protein (expression).",
+  "notesContext": [
+   "4. Transformation: bacteria take up the recombinant plasmid from their surroundings. Transformation means a cell taking up and keeping foreign DNA.",
+   "In the laboratory, uptake is increased by treating the bacteria with calcium chloride and a brief heat shock.",
+   "Only a small fraction of bacteria take up a plasmid, so they are selected. They are grown on agar containing the antibiotic, and only bacteria carrying the plasmid’s resistance marker gene survive.",
+   "5. Expression: the transformed bacteria are cloned, each dividing repeatedly by binary fission (splitting in two) to produce millions of identical copies, each with the plasmid.",
+   "The bacteria transcribe and translate the inserted gene and make the protein; the gene is “expressed”.",
+   "They are grown in large numbers in a fermenter (bioreactor, a large vessel for growing microorganisms), and the protein is extracted and purified."
+  ],
+  "file": "bio35-s1--0cc8b313.svg"
+ },
+ {
+  "id": "bio35-s3--51c292a0",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Generating a DNA profile",
+  "blockHeading": "The PCR cycle: denaturation, annealing and extension (Higher Level only)",
+  "lead": "Each PCR cycle has three temperature steps in a fixed order: hot, cool, then warm. Each step does one job in copying the DNA.",
+  "cue": "Diagram: the PCR cycle as three stages in a circle: DNA at 95 °C → separated strands; primers binding at 55 °C; extension at 72 °C → two copies; “cycle repeats, doubling the DNA each time” (1 → 2 → 4 → 8). Labels: template strand, primer, nucleotides, Taq polymerase, new strand, three temperatures.",
+  "notesContext": [
+   "Step 1, denaturation: heat to about 95 °C. The hydrogen bonds between the complementary bases break and the two strands of each DNA molecule separate. Heat does here what helicase (the enzyme that unwinds DNA) does in cells.",
+   "Step 2, annealing: cool to about 55 °C (usually between 50 and 65 °C, depending on the primers). The primers bind (anneal) by complementary base pairing to their matching sequences on each single strand.",
+   "Step 3, extension: heat to about 72 °C, the optimum temperature of Taq polymerase. Taq polymerase adds nucleotides to the end of each primer, complementary to the template strand, building a new strand.",
+   "Each double-stranded region becomes two."
+  ],
+  "file": "bio35-s3--51c292a0.svg"
+ },
+ {
+  "id": "bio35-s4--329f41b1",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "DNA sequencing",
+  "blockHeading": "Separating and reading the fragments (Higher Level only)",
+  "lead": "The fragments now need to be sorted by length and their end bases identified. Once they are lined up from shortest to longest, the sequence can be read off in order.",
+  "cue": "Diagram: four-lane gel, lanes labelled A, C, G, T at the top, with the wells at the top at the negative electrode; label wells, lanes, bands, + and − electrodes, shortest and longest fragment; arrow “read from bottom (shortest) to top”, sequence beside it. Beside it, a short template with growing strands, each stopped one base later.",
+  "notesContext": [
+   "5. The terminators are identified. In Sanger’s original method four separate reactions were run, each with only one kind of terminator (A, T, C or G), and loaded in four lanes of a gel, so the lane tells you the base.",
+   "In the modern automated method each of the four terminators carries a different coloured fluorescent dye, so one reaction is enough and a laser reads the colour of each fragment.",
+   "6. The fragments are separated by gel electrophoresis (in a thin capillary tube in modern machines). The gel must separate fragments that differ by a single nucleotide in length, and the shortest move furthest.",
+   "7. The sequence is read from the shortest fragment to the longest, which on a gel means from the bottom (furthest from the wells) upwards. The last base of each successive fragment gives the next base of the new strand.",
+   "The bands give the new strand, which is copied from the template. The template’s sequence is therefore the complement of what you read."
+  ],
+  "file": "bio35-s4--329f41b1.svg"
+ },
+ {
+  "id": "bio5-s2--18b856d2",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "Levels of organisation",
+  "blockHeading": "The levels of organisation",
+  "lead": "Living things are organised in levels of increasing complexity. Each level is made of units of the level below working together, so a whole organism can be understood by building up from its cells.",
+  "cue": "Diagram: a five-step flow chart from cell to organism, with a human example at each level (muscle cell → muscle tissue → stomach → digestive system → human) and a plant example (xylem vessel → vascular tissue → leaf → shoot system → plant).",
+  "notesContext": [
+   "The order is cell → tissue → organ → organ system → organism. Learn it as a ladder: each step up combines the units of the step below.",
+   "Below the cell, cells are built of organelles (small structures inside the cell, each with a job), which are built of biomolecules (e.g. proteins, lipids). There is more on this in Structures and organelles of animal and plant cells.",
+   "Cell: the basic unit of life. In a multicellular organism (one made of many cells) cells are specialised (differentiated), so that the structure of each cell suits one job.",
+   "Tissue: a group of similar cells with the same structure, working together to carry out a particular function. Because the cells are alike, the tissue does one job well.",
+   "Organ: a structure made of several different tissues working together to carry out one or more functions. Having different tissues is what separates an organ from a tissue.",
+   "Organ system: a group of organs working together to carry out a major function, such as digesting food."
+  ],
+  "file": "bio5-s2--18b856d2.svg"
+ },
+ {
+  "id": "bio9-s1--2e39ae47",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "ATP",
+  "blockHeading": "The ATP/ADP cycle",
+  "lead": "Breaking down ATP and remaking it are two halves of one loop. Because the loop runs all the time, a cell can keep spending energy without running out of ATP.",
+  "cue": "Diagram: the ATP/ADP cycle as a circle, with ATP at the top and ADP + Pi at the bottom; one arrow down labelled energy released for cell work: muscle contraction, active transport, synthesis; one arrow up labelled energy in from respiration (and light in photosynthesis).",
+  "notesContext": [
+   "ATP is continuously broken down to ADP + Pi to release energy for cell work, and ADP + Pi are continuously rebuilt into ATP using energy from respiration (or light). This loop is the ATP/ADP cycle.",
+   "Cells hold only a small store of ATP at any time. Each molecule is recycled many times, so ATP must be made constantly while a cell is alive.",
+   "When respiration stops, for example after a long time without oxygen or in the presence of a poison that blocks respiration, ATP runs out within minutes and cell processes fail."
+  ],
+  "file": "bio9-s1--2e39ae47.svg"
+ },
+ {
+  "id": "bio9-s2--b62d1a40",
+  "subject": "biology",
+  "kind": "flowchart",
+  "subsection": "NAD⁺ and NADP⁺",
+  "blockHeading": "Comparing the carriers (Higher Level only)",
+  "lead": "NAD⁺ and NADP⁺ are very alike in structure but serve opposite kinds of pathway. Comparing them point by point shows how each fits its job.",
+  "cue": "Diagram: two loops. Respiration: NAD⁺ → (electrons, hydrogen from glucose; glycolysis, Krebs cycle) → NADH → (electron transport chain, ATP made, electrons to oxygen) → NAD⁺. Photosynthesis: NADP⁺ → (electrons from chlorophyll, H⁺ from water; light-dependent) → NADPH → (light-independent, CO₂ to glucose) → NADP⁺.",
+  "notesContext": [
+   "Process: NAD⁺ works in respiration; NADP⁺ works in photosynthesis.",
+   "Type of pathway: NAD⁺ in a catabolic (breaking-down) pathway; NADP⁺ in an anabolic (building-up) pathway.",
+   "Where loaded: NAD⁺ in the cytoplasm and mitochondrial matrix, with electrons from glucose; NADP⁺ on the thylakoid membranes, with electrons from chlorophyll, which are replaced by electrons from water.",
+   "Where unloaded and final electron acceptor: NADH at the electron transport chain on the inner mitochondrial membrane, with oxygen as the final acceptor, forming water; NADPH in the stroma, with carbon dioxide as the final acceptor, forming glucose.",
+   "Use of the electrons' energy: NADH's energy is used to make ATP; NADPH's energy is used to build glucose.",
+   "Structure: NADP⁺ has one extra phosphate group, which lets enzymes tell the two apart. This means the carriers for breaking down and for building up are kept separate."
+  ],
+  "file": "bio9-s2--b62d1a40.svg"
+ },
+ {
+  "id": "chem25-s1--33cbc718",
+  "subject": "chemistry",
+  "kind": "flowchart",
+  "subsection": "1. Types of organic reaction and addition polymers",
+  "blockHeading": "Addition reactions",
+  "lead": "Organic reactions fall into five types, and the first is addition. It is the characteristic reaction of compounds with a carbon-carbon double bond, because the double bond can open up to take on new atoms.",
+  "cue": "Diagram: curly-arrow steps for the electrophilic addition of HCl to ethene. Labels: electron-rich C=C double bond, polarised Hδ⁺–Clδ⁻, curly arrow from the pi electrons to H⁺, H⁺ and Cl⁻ ions, carbocation (carbonium ion) intermediate.",
+  "notesContext": [
+   "An addition reaction is one in which two or more molecules react to form a single molecule.",
+   "Atoms add across a double (or triple) bond, so an unsaturated compound (one with a C=C or C≡C bond) becomes saturated (only single bonds) and there is only one product.",
+   "Ethene and bromine: CH₂=CH₂ + Br₂ → CH₂BrCH₂Br, giving 1,2-dibromoethane. Bromine water changes from orange (red-brown) to colourless, which is the test for unsaturation.",
+   "Ethene and chlorine: CH₂=CH₂ + Cl₂ → CH₂ClCH₂Cl, giving 1,2-dichloroethane.",
+   "Ethene and hydrogen chloride: CH₂=CH₂ + HCl → CH₃CH₂Cl, giving chloroethane.",
+   "Ethene and water: CH₂=CH₂ + H₂O → CH₃CH₂OH, giving ethanol; this is the industrial route to ethanol."
+  ],
+  "file": "chem25-s1--33cbc718.svg"
+ }
+]

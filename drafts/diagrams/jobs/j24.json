@@ -1,0 +1,121 @@
+[
+ {
+  "id": "phy22-s1--40928e13",
+  "subject": "physics",
+  "kind": "flowchart",
+  "subsection": "1. Magnetic fields and magnets",
+  "blockHeading": "Drawing the field of a bar magnet and a horseshoe magnet",
+  "lead": "Exams often ask for a labelled sketch of a magnetic field. Two patterns are worth knowing exactly: the bar magnet and the U-shaped (horseshoe) magnet.",
+  "cue": "Diagram: a U-shaped magnet with N and S labelled and parallel straight lines with arrows from N to S across the gap.",
+  "notesContext": [
+   "Bar magnet: the lines are smooth curves leaving the N pole and curving round to enter the S pole. They are most crowded at the poles, never cross, and are symmetric about the magnet's axis.",
+   "Horseshoe magnet: between the two poles the lines are straight, parallel, equally spaced and run from N to S. This is a uniform field, meaning the same strength and direction everywhere in that region.",
+   "A uniform field is the one used to show the force on a current-carrying wire. There is more on this in The motor effect and the DC motor."
+  ],
+  "file": "phy22-s1--40928e13.svg"
+ },
+ {
+  "id": "bio12-s3--85a13374",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Evidence for evolution",
+  "blockHeading": "Speciation by geographical isolation",
+  "lead": "Speciation is the formation of new species, and it is evidence that evolution can produce the diversity of life. One route to speciation is when a population is split by a physical barrier.",
+  "cue": "Diagram: a flow diagram of geographical speciation: one population, then a barrier divides it, then different mutations and selection on each side, then two species that can't interbreed.",
+  "notesContext": [
+   "A species is a group that can interbreed to produce fertile offspring, so a new species has formed when two populations can no longer interbreed: they are reproductively isolated. There is more on this in Key concepts of information transfer.",
+   "1. A population is split by a barrier, such as a sea, a mountain range or a river, so the two groups no longer interbreed.",
+   "2. Different mutations arise in each group.",
+   "3. The environments differ, so natural selection favours different characteristics in each.",
+   "4. Over many generations the two populations become so different that they could not interbreed even if they met; they are now separate species."
+  ],
+  "file": "bio12-s3--85a13374.svg"
+ },
+ {
+  "id": "bio13-s1--1ac8e3db",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Enzymes as catalysts",
+  "blockHeading": "When enzymes are blocked or missing: poisons and deficiencies",
+  "lead": "Because each reaction depends on one enzyme, blocking or losing that enzyme has serious effects. Some poisons act this way, and some inherited or common conditions come from a missing enzyme.",
+  "cue": "Diagram: a dashed line on the rate graph, lying on or very close to the x-axis. Labels: dashed line, x-axis (light intensity or CO₂ concentration), rate of photosynthesis, 60 °C (enzymes denatured, little or no photosynthesis).",
+  "notesContext": [
+   "Some drugs and poisons work by blocking an enzyme: for example some insecticides and nerve agents inhibit the enzyme that breaks down a neurotransmitter (a chemical messenger between nerve cells). There is more on this in Conduction across the synaptic cleft and its disruption.",
+   "Lactose intolerance: many adults make little lactase, the enzyme that digests lactose (milk sugar), so undigested lactose passes to the large intestine, where bacteria ferment it, causing bloating, wind, cramps and diarrhoea.",
+   "Lactose-free milk is made using lactase, which digests the lactose in the milk before it is drunk.",
+   "Phenylketonuria (PKU): an inherited lack of the enzyme that converts the amino acid phenylalanine into another amino acid (tyrosine), so phenylalanine builds up in the blood and damages the developing brain.",
+   "PKU is detected by the heel-prick test given to newborn babies in Ireland, and is controlled by a diet low in phenylalanine."
+  ],
+  "file": "bio13-s1--1ac8e3db.svg"
+ },
+ {
+  "id": "bio13-s3--0277375d",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Investigation: rate of enzyme activity",
+  "blockHeading": "Investigation: substrate concentration, results and explanation",
+  "lead": "The results follow a typical curve: a steep rise, then a plateau. Each part has its own explanation, and the plateau is caused by saturation of the active sites, not by the enzyme being denatured or used up.",
+  "cue": "Diagram: a graph of rate (y-axis) against substrate concentration (x-axis); a curve rising from the origin, steep at first and then levelling off, with the plateau labelled all active sites occupied (saturated).",
+  "notesContext": [
+   "Expected results: no oxygen at 0%; at low concentrations the rate rises steeply, roughly in proportion to concentration; at high concentrations it rises less and levels off into a plateau. The boiled-enzyme control gives little or no oxygen.",
+   "The rise is explained by collisions: more substrate molecules in the same volume means more collisions with active sites (the part of the enzyme where the substrate binds) per second, so more enzyme–substrate complexes form and more product is made per minute.",
+   "The plateau is explained by saturation: at high substrate concentration every active site is occupied at any moment, so the enzyme (saturated) works at its maximum rate, and adding more substrate cannot increase the rate.",
+   "At the plateau the amount of enzyme is the limiting factor (the thing holding the rate back); adding more enzyme would raise the rate again.",
+   "Within the range used in a school investigation the plateau may not be reached if the enzyme is in excess.",
+   "Conclusion: state the trend shown by the mean rates, whether it supports the hypothesis, and the concentration above which the rate stopped increasing, if one was found."
+  ],
+  "file": "bio13-s3--0277375d.svg"
+ },
+ {
+  "id": "bio22-s2--5b8ef647",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Innate and adaptive immunity",
+  "blockHeading": "Primary and secondary immune responses",
+  "lead": "The first time you meet a pathogen, the response is slow. A second meeting is much faster, because memory cells are already there. This difference is the reason you rarely get the same infection twice.",
+  "cue": "Diagram: a graph of antibody concentration (y-axis) against time in days (x-axis), with a first exposure giving a small, slow primary peak and a second exposure giving a faster, much taller, longer secondary peak. Label both exposures, the lag phase, and the primary and secondary responses.",
+  "notesContext": [
+   "Primary response, on first exposure: there is a delay of several days, often about a week, while matching B cells are selected and cloned. Antibody levels rise slowly and stay fairly low.",
+   "During the primary response the person may become ill, because the pathogen multiplies before enough antibodies are made.",
+   "Secondary response, on later exposure to the same antigen: memory cells recognise it at once and quickly produce many plasma cells, so antibodies appear within a few days, reach a much higher level and last longer.",
+   "The pathogen is usually destroyed before symptoms appear, so the person is immune. This is the basis of vaccination. There is more on this in Acquired immunity, prevention and treatment."
+  ],
+  "file": "bio22-s2--5b8ef647.svg"
+ },
+ {
+  "id": "bio25-s1--e5a2991e",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "Diffusion, osmosis and active transport",
+  "blockHeading": "Osmosis and cells",
+  "lead": "Cells sit in watery surroundings, so osmosis decides whether they gain or lose water. Animal cells and plant cells react differently because plant cells have a cell wall.",
+  "cue": "Diagram: a plant cell in water (turgid, large vacuole, cytoplasm pressed against wall), in isotonic solution (flaccid) and in concentrated solution (plasmolysed, membrane and cytoplasm pulled from wall). Label: cell wall, cell membrane, vacuole, cytoplasm. Also red blood cells in water (swollen, bursting), isotonic (normal disc) and concentrated solution (crenated).",
+  "notesContext": [
+   "Three terms describe the solution outside a cell compared with the cell's contents. Hypotonic means more dilute than the cell, so water enters the cell; hypertonic means more concentrated than the cell, so water leaves it; isotonic means the same concentration, so there is no net movement.",
+   "Animal cells in a hypotonic solution (e.g. pure water) gain water, swell and may burst, because they have no cell wall to hold them in. Red blood cells bursting is called haemolysis.",
+   "In a hypertonic solution animal cells lose water and shrink, and red blood cells become shrivelled and spiky (crenated). This is why body fluids must be kept isotonic with cells (osmoregulation). There is more on this in Water.",
+   "Plant cells in a hypotonic solution take water into the vacuole (the large water-filled sac in the cell). The cytoplasm is pushed against the cell wall, which resists further swelling, so the cell becomes turgid (firm) and doesn't burst. The pressure of the contents against the wall is turgor pressure.",
+   "Plant cells in a hypertonic solution lose water from the vacuole. The cell becomes flaccid (soft), then the cytoplasm and cell membrane shrink away from the cell wall, which is called plasmolysis.",
+   "The gap between wall and membrane fills with the outside solution, because the cell wall is fully permeable. Plasmolysis can be reversed (deplasmolysis) if the cell is put back into water before it is damaged."
+  ],
+  "file": "bio25-s1--e5a2991e.svg"
+ },
+ {
+  "id": "bio26-s3--4404e3bb",
+  "subject": "biology",
+  "kind": "graph",
+  "subsection": "ADH and osmoregulation",
+  "blockHeading": "Feedback when the body has too much water (Higher Level only)",
+  "lead": "The same system works in reverse when the blood becomes too dilute. The kidney then lets more water go, so the concentration returns to normal.",
+  "cue": "Diagram: copy graph Y, then continue the line so it falls and levels off at the level it started at. Labels: graph Y line, continued falling line, ADH level (decreasing), levelling-off level.",
+  "notesContext": [
+   "1. Stimulus: after drinking a large volume of water, the water concentration of the blood rises (it becomes more dilute).",
+   "2. The hypothalamus detects the change.",
+   "3. The pituitary releases less ADH.",
+   "4. The collecting ducts become less permeable to water, because fewer water channels are present in their walls.",
+   "5. Less water is reabsorbed, so more stays in the duct.",
+   "6. A large volume of dilute, pale urine is produced."
+  ],
+  "file": "bio26-s3--4404e3bb.svg"
+ }
+]

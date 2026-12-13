@@ -1,0 +1,123 @@
+[
+ {
+  "id": "hom-home-services-s1--2543f27c",
+  "subject": "home-economics",
+  "kind": "circuit",
+  "subsection": "1. Energy supplies to the home",
+  "blockHeading": "Solar energy",
+  "lead": "Solar energy is radiant energy from the sun. It is renewable and free to collect, but the sun does not shine all the time, which makes it intermittent.",
+  "cue": "Diagram: plan view of a south-facing roof with PV panels and solar thermal collectors; schematic of a PV system showing panels, inverter, meter and the house circuit.",
+  "notesContext": [
+   "A house can use solar energy in three ways. First, solar thermal collectors on the roof absorb sunlight into a fluid that heats water, which circulates to a hot water cylinder, supplying much of the household hot water in summer.",
+   "Second, photovoltaic (PV) panels convert sunlight directly into direct current (DC) electricity, which an inverter changes to alternating current (AC) for household use. PV makes electricity without a turbine.",
+   "Surplus PV electricity can be exported to the grid, and a battery can store it for use when the sun is not shining.",
+   "Third, passive solar design uses large south-facing windows to let in winter sunshine, which walls and floors absorb and release.",
+   "Output depends on sunlight, so it falls on cloudy days, in winter and at night, and it is reduced by shade from trees or buildings.",
+   "A roof facing south with no shading gives the best output; the roof must also be strong enough to carry the panels."
+  ],
+  "file": "hom-home-services-s1--2543f27c.svg"
+ },
+ {
+  "id": "phy19-s3--4f46100f",
+  "subject": "physics",
+  "kind": "circuit",
+  "subsection": "3. Series and parallel circuits",
+  "blockHeading": "Parallel circuits",
+  "lead": "In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.",
+  "cue": "Diagram: a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch.",
+  "notesContext": [
+   "In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.",
+   "The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.",
+   "The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.",
+   "The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.",
+   "Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.",
+   "For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors."
+  ],
+  "file": "phy19-s3--4f46100f.svg"
+ },
+ {
+  "id": "phy19-s3--dba0bc2d",
+  "subject": "physics",
+  "kind": "circuit",
+  "subsection": "3. Series and parallel circuits",
+  "blockHeading": "Series circuits",
+  "lead": "In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.",
+  "cue": "Diagram: a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell.",
+  "notesContext": [
+   "In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.",
+   "The current is the same at every point: I = I₁ = I₂ = I₃.",
+   "The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.",
+   "The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.",
+   "If one component fails or the switch opens, the single path is broken and the current is zero everywhere."
+  ],
+  "file": "phy19-s3--dba0bc2d.svg"
+ },
+ {
+  "id": "phy20-s2--ba493837",
+  "subject": "physics",
+  "kind": "circuit",
+  "subsection": "2. Transistors and semiconductors in the real world",
+  "blockHeading": "The LDR (light-dependent resistor)",
+  "lead": "An LDR does for light what a thermistor does for heat. It is a sensor whose resistance depends on how bright the light on it is.",
+  "cue": "Diagram: the LDR symbol, a resistor rectangle with two arrows pointing at it.",
+  "notesContext": [
+   "An LDR is a resistor made of semiconductor material whose resistance depends on the intensity of light falling on it.",
+   "Its resistance is high in the dark and falls as the light gets brighter.",
+   "Light gives bound electrons energy to break free, which creates more electron–hole pairs. More carriers means a lower resistance. This is the same idea as the thermistor, with light rather than heat supplying the energy.",
+   "Uses: automatic lights (street lights and security lights that switch on at dusk), light meters, and light-sensing circuits in alarms."
+  ],
+  "file": "phy20-s2--ba493837.svg"
+ },
+ {
+  "id": "bio16-s1--02ab239c",
+  "subject": "biology",
+  "kind": "cross-section",
+  "subsection": "The cell cycle",
+  "blockHeading": "Cytokinesis (Higher Level only)",
+  "lead": "After the nucleus has divided, the cell still has to split in two. Cytokinesis divides the cytoplasm, and plant and animal cells do it differently because plant cells have a rigid wall.",
+  "cue": "Diagram: an animal cell with a cleavage furrow beside a plant cell with a cell plate forming, each labelled.",
+  "notesContext": [
+   "Cytokinesis is the division of the cytoplasm to form two separate daughter cells. It usually starts during late telophase. Organelles such as mitochondria are shared between the two cells.",
+   "In animal cells the cell membrane is pulled inwards around the middle of the cell, forming a groove (cleavage furrow) that deepens until the cell pinches into two.",
+   "In plant cells the rigid cell wall can't pinch in. Instead, vesicles (small membrane sacs) from the Golgi apparatus collect across the middle of the cell and fuse to form a cell plate.",
+   "The cell plate grows outwards to the sides and becomes the new cell membranes and cell wall between the two cells."
+  ],
+  "file": "bio16-s1--02ab239c.svg"
+ },
+ {
+  "id": "bio17-s2--1d815b6a",
+  "subject": "biology",
+  "kind": "cross-section",
+  "subsection": "Transcription and translation",
+  "blockHeading": "How transcription makes mRNA (Higher Level only)",
+  "lead": "Transcription is the making of an mRNA copy of a gene, and it takes place in the nucleus. It works by complementary base pairing, where each base on the DNA attracts one particular partner base.",
+  "cue": "Diagram: a section of DNA unwound by RNA polymerase, with the template strand and the mRNA strand growing alongside it; label DNA, template strand, RNA polymerase, free RNA nucleotides, mRNA, base pair A–U, direction of movement.",
+  "notesContext": [
+   "1. RNA polymerase attaches to the DNA at the start of the gene, unwinds the double helix there and separates the two strands by breaking the hydrogen bonds between the base pairs.",
+   "2. One strand, the template strand, is read.",
+   "2. Free RNA nucleotides pair with its exposed bases by complementary base pairing: A on DNA pairs with U on RNA, T with A, C with G, and G with C. RNA has U (uracil) where DNA has T.",
+   "3. RNA polymerase joins the RNA nucleotides into a strand of mRNA as it moves along the gene, so the mRNA grows one nucleotide at a time.",
+   "3. Behind it, the DNA strands re-join and rewind, so the DNA is left unchanged.",
+   "4. At the end of the gene, RNA polymerase detaches and the finished mRNA is released."
+  ],
+  "file": "bio17-s2--1d815b6a.svg"
+ },
+ {
+  "id": "bio33-s2--26e86d91",
+  "subject": "biology",
+  "kind": "cross-section",
+  "subsection": "Investigation: growth of microorganisms",
+  "blockHeading": "Investigation: antibacterial and antifungal chemicals, disc method",
+  "lead": "In the disc diffusion method, paper discs soaked in chemicals are placed on a lawn of bacteria. Wherever the chemical stops growth, a clear zone appears around the disc.",
+  "cue": "Diagram: a lawn plate with four discs. Labels: each disc's chemical, clear zones of inhibition of different sizes, and no zone around the water control.",
+  "notesContext": [
+   "Step 1: spread a set volume of the culture evenly over a nutrient agar plate with a sterile spreader, to make a lawn.",
+   "Step 2: using sterile forceps (flamed and cooled), dip paper discs of the same size (e.g. 6 mm, cut with a hole punch and sterilised) in each chemical for the same time, drain them, and place them on the lawn, well spaced.",
+   "Step 3: include a control disc dipped in sterile distilled water. Ready-made antibiotic discs, or a multi-disc with several antibiotics on one ring, can be used instead.",
+   "Step 4: tape and label the plate.",
+   "Step 5: incubate upside down at about 25 °C for 2–3 days.",
+   "Step 6: measure the diameter of the clear zone around each disc with a ruler on the base of the plate."
+  ],
+  "file": "bio33-s2--26e86d91.svg"
+ }
+]

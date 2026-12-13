@@ -1,0 +1,128 @@
+[
+ {
+  "id": "hom-home-services-s7--871f5158",
+  "subject": "home-economics",
+  "kind": "other",
+  "subsection": "7. Ventilation",
+  "blockHeading": "Artificial ventilation methods",
+  "lead": "Artificial methods use electric fans, so they give a more reliable air change in places where moisture and smells are made. Modern airtight homes need them because natural air flow is limited.",
+  "cue": "Diagram: an extractor fan in an external wall with shutters, and a ducted cooker hood with its duct running to the outside.",
+  "notesContext": [
+   "Extractor fan: an electric motor turns the blades, which create suction and draw out stale air, steam and smells. Shutters open when the fan runs and close when it is switched off, and fresh air flows in through gaps, under doors or through vents.",
+   "Extractor fans are fitted high on an external wall, in the ceiling or in a window, and are placed in kitchens, bathrooms and toilets, where moisture and smells are produced. They can be controlled by a switch, pull cord, timer or humidity sensor.",
+   "Ducted cooker hood: a motor drives a fan that draws air up through grease filters and expels it outside through a duct, so it removes steam and heat as well as grease.",
+   "Ductless cooker hood: filters trap grease and fumes, and the cleaned air is recirculated into the room. It does not remove moisture or heat, so it does not reduce steam. Filters need cleaning or replacing.",
+   "Mechanical ventilation system: a duct system in the ceiling or floor, in which fans blow fresh air in and remove stale air. Heat-recovery versions warm the incoming air using heat from the outgoing air, and the system suits airtight houses.",
+   "Air conditioning is an alternative that also controls humidity and temperature, but it is unusual in Irish homes."
+  ],
+  "file": "hom-home-services-s7--871f5158.svg"
+ },
+ {
+  "id": "hom-textiles-fibres-s3--8cf9eab4",
+  "subject": "home-economics",
+  "kind": "other",
+  "subsection": "3. Fibre classification",
+  "blockHeading": "Classification of textile fibres",
+  "lead": "A fibre is a hair-like strand, the raw material that is spun into yarn and then made into fabric. Fibres are grouped by where their raw material comes from and how the fibre is formed, which gives three classes: natural, regenerated and synthetic.",
+  "cue": "Diagram: a classification tree branching from textile fibres into natural (plant and animal), regenerated and synthetic, with one named example at the end of each branch.",
+  "notesContext": [
+   "Staple fibres are short, such as cotton, wool and linen, so they must be twisted together to make a yarn. Filaments are continuous and very long, such as silk and all man-made fibres as they are extruded (pushed out).",
+   "Natural fibres are obtained directly from plants or animals and need only cleaning and processing before they are spun into yarn, which is why they are the simplest class.",
+   "Natural fibres of plant origin are made of cellulose (the plant material that forms cell walls), and are called cellulosic: cotton, linen, and also hemp and jute. Natural fibres of animal origin are made of protein: wool and silk.",
+   "Regenerated fibres are made by dissolving a natural polymer (a long chain molecule), usually cellulose from wood pulp, and forcing the solution through a spinneret (a plate with fine holes) so that it reforms as a fibre. Examples are viscose (rayon), acetate and triacetate.",
+   "Synthetic fibres are made entirely from chemicals: small molecules called monomers, derived from coal or petroleum, are built into polymers. Examples are nylon (polyamide), polyester, acrylic and elastane (Lycra).",
+   "Regenerated and synthetic fibres together are called man-made (manufactured) fibres."
+  ],
+  "file": "hom-textiles-fibres-s3--8cf9eab4.svg"
+ },
+ {
+  "id": "phy11-s1--27821452",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. The particle model of heat transfer",
+  "blockHeading": "Investigation: comparing conductors",
+  "lead": "To compare metals fairly you need the same heat reaching every strip and a clear sign of how far the heat has travelled. Wax and pins give that sign, and the pin on the best conductor falls off first.",
+  "cue": "Diagram: the strips radiating from a hot-water container (or a heat source under the joined end), with a pin stuck on a dab of wax at the same distance from the hot end of each strip. Label hot water or heat source, each metal, wax and pin.",
+  "notesContext": [
+   "Aim: to find which of several metals (copper, aluminium, brass, iron) is the best conductor of heat. The independent variable is the metal, and the dependent variable is the time each pin takes to fall.",
+   "Apparatus: strips or rods of different metals of the same length, width and thickness, joined at one end or arranged to be heated equally at that end.",
+   "Also needed: a heat source (a beaker of hot water, or a Bunsen burner under the joined end), wax, pins, a stopwatch, a heat-proof mat and eye protection.",
+   "Method: 1. Attach a pin with a small, equal dab of wax to each strip, at the same distance from the heated end. 2. Heat all the strips at the same end equally. 3. Time how long each pin takes to fall off.",
+   "Observation and conclusion: the pin on the best conductor falls first, because heat travels along that strip fastest and melts the wax first. The order in which the pins fall shows the order of conduction.",
+   "Fair test: use the same length, width and thickness of strip, the same amount of wax, the pins at the same distance from the heat and the same heat supplied to each. Start the timing together. Only one variable, the metal, changes."
+  ],
+  "file": "phy11-s1--27821452.svg"
+ },
+ {
+  "id": "phy11-s2--25c50597",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. Heat pumps, efficiency, U-values and insulation",
+  "blockHeading": "How the heat pump cycle works",
+  "lead": "The refrigerant goes round the loop in a fixed order, absorbing heat where it evaporates and releasing it where it condenses. Each part changes the refrigerant's pressure, temperature or state to make that possible.",
+  "cue": "Diagram: a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.",
+  "notesContext": [
+   "1. Evaporator (in the cold region, such as inside a fridge or in outside air): the refrigerant, a low-pressure liquid at a low temperature, evaporates and absorbs latent heat (the energy needed to change state) from its surroundings, which cool.",
+   "2. Compressor: the gas is compressed. Work is done on it, so its pressure and temperature rise to a temperature above that of the warm region.",
+   "3. Condenser (in the warm region, such as the coils at the back of a fridge or a radiator in a room): the hot, high-pressure gas condenses to a liquid and releases its latent heat to the surroundings, which warm.",
+   "4. Expansion valve: the liquid is forced through a narrow valve, so its pressure and temperature fall. It returns to the evaporator and the cycle repeats.",
+   "The refrigerant absorbs and releases a large amount of energy at nearly constant temperature as it changes state, so a small mass can move a large amount of energy.",
+   "The energy absorbed in evaporating a mass m is Q = ml, where l is its specific latent heat of vaporisation. There is more on this in Latent heat and heat problems."
+  ],
+  "file": "phy11-s2--25c50597.svg"
+ },
+ {
+  "id": "phy12-s1--6e1e337e",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Travelling waves and their characteristics",
+  "blockHeading": "Transverse and longitudinal waves",
+  "lead": "Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.",
+  "cue": "Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.",
+  "notesContext": [
+   "In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.",
+   "In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).",
+   "A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).",
+   "A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.",
+   "Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.",
+   "Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse."
+  ],
+  "file": "phy12-s1--6e1e337e.svg"
+ },
+ {
+  "id": "phy12-s3--8fdcca7c",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "3. Wave behaviour",
+  "blockHeading": "Polarisation",
+  "lead": "Polarisation is the one behaviour that only transverse waves can show. It is the strongest evidence that light is transverse.",
+  "cue": "Diagram: an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane only) and then a second polaroid at 90° (no light passes), with the planes of vibration labelled.",
+  "notesContext": [
+   "Polarisation is restricting the vibrations of a transverse wave to one plane. An unpolarised beam has vibrations in all planes at right angles to its direction of travel.",
+   "Only transverse waves can be polarised. Light can be, so light is transverse. Sound is longitudinal and cannot be polarised.",
+   "Polarising filters (polaroid) pass vibrations only in one plane. Two polaroids with their planes parallel pass light, and as one is rotated the light fades.",
+   "When the planes are at 90° to each other, almost no light passes. Rotating one polaroid once in this way is the demonstration.",
+   "Experiment: the apparatus is a light source and two pieces of polaroid. Look through both and rotate one. The intensity (brightness) decreases to near zero.",
+   "Applications: polarising sunglasses cut glare from reflected light, which is partly polarised. Polarising filters are used on cameras. In stress analysis, transparent plastic models between polarisers show colour patterns where the material is under stress, which checks for defects."
+  ],
+  "file": "phy12-s3--8fdcca7c.svg"
+ },
+ {
+  "id": "phy12-s3--92f06d43",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "3. Wave behaviour",
+  "blockHeading": "Diffraction",
+  "lead": "Waves do not travel only in straight lines. When they pass through a gap or round an obstacle they spread out, and how much they spread depends on the size of the gap.",
+  "cue": "Diagram: plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with semicircular wavefronts spreading out.",
+  "notesContext": [
+   "Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle.",
+   "The effect is largest when the width of the gap is about the same as the wavelength. A gap much wider than the wavelength gives little spreading.",
+   "Sound has wavelengths of about a metre, so it spreads round a doorway or corner, which is why we hear people in the next room. Sample data: sound of 340 Hz in air (340 m s⁻¹) has λ = 1.0 m, similar to a doorway width.",
+   "Visible light has λ of about 4 × 10⁻⁷ m to 7 × 10⁻⁷ m, far smaller than a doorway, so it does not noticeably diffract. This is why we cannot see round a corner.",
+   "Light diffracts only through gaps of about its own wavelength, such as the slits of a diffraction grating.",
+   "Diffraction is evidence for the wave model, because only waves spread out in this way."
+  ],
+  "file": "phy12-s3--92f06d43.svg"
+ }
+]

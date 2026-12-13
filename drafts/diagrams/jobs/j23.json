@@ -1,0 +1,117 @@
+[
+ {
+  "id": "chem25-s4--03ac68d1",
+  "subject": "chemistry",
+  "kind": "flowchart",
+  "subsection": "4. Reaction mechanisms",
+  "blockHeading": "Ionic addition of hydrogen chloride to ethene (Higher Level only)",
+  "lead": "Hydrogen chloride adds to ethene by the same ionic route as chlorine, but it is shorter because HCl is already polar and needs no induced dipole.",
+  "cue": "Diagram: curly-arrow steps for the ionic addition of HCl to ethene, through a carbocation. Labels: C=C double bond, polar Hδ⁺–Clδ⁻, curly arrow from the pi electrons to H⁺, carbocation intermediate, Cl⁻ ion, product chloroethane (CH₃CH₂Cl).",
+  "notesContext": [
+   "Overall: CH₂=CH₂ + HCl → CH₃CH₂Cl, giving chloroethane.",
+   "The H–Cl bond is already polar, Hδ⁺–Clδ⁻, because chlorine is more electronegative (it pulls the shared electrons towards itself), so no dipole needs to be induced.",
+   "Step 1: the pi electrons of C=C form a bond to the Hδ⁺ atom, and the H–Cl bond breaks heterolytically, giving Cl⁻ and the carbocation CH₃CH₂⁺. Draw a curved arrow from the pi bond to H, and one from the H–Cl bond to Cl.",
+   "Step 2: Cl⁻ bonds to the positive carbon, giving chloroethane. Draw a curved arrow from a lone pair on Cl⁻ to C⁺.",
+   "Evidence that the H–X bond breaks in the mechanism: the rate of addition to ethene increases in the order HF < HCl < HBr < HI, the order in which the H–X bond gets weaker."
+  ],
+  "file": "chem25-s4--03ac68d1.svg"
+ },
+ {
+  "id": "chem3-s1--42f3d275",
+  "subject": "chemistry",
+  "kind": "flowchart",
+  "subsection": "1. The orbital model and electronic structure",
+  "blockHeading": "Other series and the spacing of lines (Higher Level only)",
+  "lead": "Falls to levels other than n = 2 give lines outside the visible region. The spacing of the lines also reflects how the levels are spaced.",
+  "cue": "Diagram: an energy-level diagram with levels n = 1 to 6, spaced more closely going up; downward arrows to n = 2 labelled with the four visible lines, plus arrows to n = 1 (ultraviolet) and n = 3 (infrared).",
+  "notesContext": [
+   "Transitions down to n = 1 form the Lyman series, which lies in the ultraviolet (light of higher energy than visible light).",
+   "Transitions down to n = 3 form the Paschen series, which lies in the infrared (light of lower energy than visible light).",
+   "The lines get closer together at higher energy, because the energy levels themselves get closer together further from the nucleus."
+  ],
+  "file": "chem3-s1--42f3d275.svg"
+ },
+ {
+  "id": "geo-option-atmosphere-ocean-s3--eec6a466",
+  "subject": "geography",
+  "kind": "flowchart",
+  "subsection": "3. Exchanges of water between oceans and atmosphere",
+  "blockHeading": "The hydrological cycle",
+  "lead": "Water is constantly moving between the oceans, the air and the land. This continuous circulation is the hydrological (water) cycle, and it is the starting point for understanding how the oceans and atmosphere exchange water.",
+  "cue": "Diagram: draw a labelled cycle from ocean to atmosphere to land and back, with the stores drawn as boxes and the flows as arrows.",
+  "notesContext": [
+   "The cycle is a closed system, meaning nothing enters or leaves: the total amount of water on earth stays the same, and water only moves between stores (the places where it is held).",
+   "Two forces drive the movement: solar energy, which powers evaporation (liquid water turning to vapour), and gravity, which pulls water down as precipitation (rain, snow and so on) and runoff (water flowing over the land)."
+  ],
+  "file": "geo-option-atmosphere-ocean-s3--eec6a466.svg"
+ },
+ {
+  "id": "geo-rivers-s1--20aa0382",
+  "subject": "geography",
+  "kind": "flowchart",
+  "subsection": "1. Fluvial processes, patterns and associated landforms",
+  "blockHeading": "Oxbow lake and meander scar",
+  "lead": "If meanders keep growing, the loops can eventually be cut off from the river. This leaves a lake that later disappears.",
+  "cue": "Diagram: plan sequence showing the cut-off and the formation of the oxbow lake.",
+  "notesContext": [
+   "1. During a flood the river cuts through the neck of a meander and takes the straighter, shorter course.",
+   "2. Deposition seals off the old bend, so the water left behind forms a crescent-shaped oxbow lake.",
+   "3. The oxbow lake slowly fills with silt and becomes a meander scar (a dry, curved hollow where the loop used to be).",
+   "Example: oxbow lakes on the lower Mississippi, USA."
+  ],
+  "file": "geo-rivers-s1--20aa0382.svg"
+ },
+ {
+  "id": "hom-cooking-methods-s2--91dba4d6",
+  "subject": "home-economics",
+  "kind": "flowchart",
+  "subsection": "2. Heat transfer and the principles of cooking",
+  "blockHeading": "Radiation",
+  "lead": "Radiation is heat transfer by infrared rays that travel in straight lines from a hot source and heat the first solid surface they strike. No solid, liquid or gas is needed to carry it.",
+  "cue": "Diagram: straight arrows from a grill element to the top surface of a piece of food, labelled as radiation.",
+  "notesContext": [
+   "The surface struck by radiant heat absorbs it, so browning and crisping happen on that surface while the inside of the food cooks by conduction.",
+   "Grilling uses an element or flame above or below the food to heat the surface, sealing and browning it; thin pieces cook quickly because the heat is intense.",
+   "Barbecuing and toasting use radiant heat from glowing coals, gas flames or electric elements.",
+   "Dark, dull (matt) surfaces absorb radiant heat more readily than shiny surfaces, which reflect it; this is why foil reflects heat.",
+   "Radiant heat weakens with distance from the source, so the height of the grill rack is adjusted to control how much heat the food receives."
+  ],
+  "file": "hom-cooking-methods-s2--91dba4d6.svg"
+ },
+ {
+  "id": "hom-dairy-eggs-s2--cfbe3c5f",
+  "subject": "home-economics",
+  "kind": "flowchart",
+  "subsection": "2. Milk processing",
+  "blockHeading": "Stages of milk production",
+  "lead": "Milk goes through a series of stages between the farm and the shop. In order, they make up the production profile of a processed food that has had its shelf life extended.",
+  "cue": "Diagram: draw a flow chart of milk from farm to shop, labelling collection, testing, separation and standardising, homogenisation, heat treatment, packaging, labelling and distribution.",
+  "notesContext": [
+   "1. Milk is collected from farms in refrigerated tankers, then tested for quality and bacterial content on arrival, and cooled and stored.",
+   "2. Milk is separated where cream is required, and skimmed milk is produced.",
+   "3. The fat content is standardised (adjusted to a set level) to make whole, semi-skimmed or skimmed milk.",
+   "4. Vitamins or minerals are added if a fortified milk is being made.",
+   "5. Milk is homogenised and then heat-treated by pasteurisation, sterilisation or UHT, then cooled.",
+   "6. Milk is filled and packaged under hygienic conditions, so that it is not contaminated after heat treatment."
+  ],
+  "file": "hom-dairy-eggs-s2--cfbe3c5f.svg"
+ },
+ {
+  "id": "hom-home-services-s3--aa4cc65f",
+  "subject": "home-economics",
+  "kind": "flowchart",
+  "subsection": "3. Electricity",
+  "blockHeading": "Electricity supply to the home",
+  "lead": "Electricity is generated at a distance from the home and reaches it in stages, each changing the voltage for efficient transmission.",
+  "cue": "Diagram: flow chart of the six stages from power station to consumer unit, with a labelled transformer at each change of voltage.",
+  "notesContext": [
+   "Stage 1: generation at a power station, where a generator is turned by steam, water or wind.",
+   "Stage 2: a step-up transformer (a device that raises voltage) raises the voltage for transmission on the national grid. High voltage means low current, which reduces the energy lost as heat in the cables.",
+   "Stage 3: step-down substations reduce the voltage for distribution on local networks.",
+   "Stage 4: a final transformer near the home reduces the voltage to 230 V, the voltage used in homes.",
+   "Stage 5: a mains service cable carries the supply into the house, through the sealed meter box, which holds the main fuse and the electricity meter.",
+   "Stage 6: the consumer unit (fuse board) with its main switch and circuit breakers distributes the supply to circuits serving sockets, lighting, cookers, immersion heaters and showers."
+  ],
+  "file": "hom-home-services-s3--aa4cc65f.svg"
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "id": "bio12-s1--ef4af7f9",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Variation",
+  "blockHeading": "Variation from sexual reproduction",
+  "lead": "Sexual reproduction does not make new genes. It reshuffles the alleles already in the population, and it does so so thoroughly that each offspring is a new combination. Asexual reproduction, with no shuffling, shows what is lost without it.",
+  "cue": "Diagram: two homologous pairs (one long, one short, coloured to show the chromosome from the mother and from the father) in a cell, the two possible ways they can line up before separating, and the four resulting kinds of gamete. Labels: homologous pair, gamete, maternal chromosome, paternal chromosome.",
+  "notesContext": [
+   "Sexual reproduction does not create new alleles. It produces new combinations of existing alleles in every generation, so every offspring (except identical twins) is genetically unique.",
+   "Independent assortment: which chromosome of each homologous pair (the two matching chromosomes, one from each parent) enters a gamete (sex cell) is random and independent of the other pairs. One person can therefore make 2²³, about 8.4 million, different combinations of chromosomes in their gametes.",
+   "Random fertilisation: any one of the father's millions of sperm types can fertilise any one of the mother's egg types. Two parents can therefore produce about 8.4 million × 8.4 million, about 70 trillion (7 × 10¹³), different combinations of chromosomes, before other sources of variation are counted.",
+   "Two parents: each offspring combines alleles from two different individuals, so alleles that arose in different family lines come together. The choice of mate also varies, which adds further variety.",
+   "Asexual reproduction has one parent and no gametes. Cells divide by mitosis (bacteria divide by binary fission), so offspring are genetically identical clones, e.g. bacteria, potato tubers and strawberry runners. Their only source of genetic variation is mutation.",
+   "A population of clones may all be destroyed by the same disease or change in the environment, because none has a different allele that could resist it."
+  ],
+  "file": "bio12-s1--ef4af7f9.svg"
+ },
+ {
+  "id": "bio12-s3--63789307",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Evidence for evolution",
+  "blockHeading": "Comparative anatomy: homologous structures",
+  "lead": "Comparing the bodies of different species shows similarities that are hard to explain unless the species share ancestors. Structures with the same basic plan but different jobs are called homologous.",
+  "cue": "Diagram: the forelimbs of a human, a bat and a whale side by side, each bone group shaded the same way in all three; label humerus, radius, ulna, carpals, metacarpals and phalanges.",
+  "notesContext": [
+   "Homologous structures have the same basic structure because they were inherited from a common ancestor, but are adapted for different functions.",
+   "The pentadactyl (five-digit) limb is the classic example: the human arm (grasping), bat wing (flying), whale flipper (swimming) and horse leg (running).",
+   "All of them have one upper bone (humerus), two lower bones (radius and ulna), wrist bones (carpals), palm bones (metacarpals) and finger bones (phalanges), differently shaped and sized.",
+   "This is divergent evolution: one ancestral form adapted in different directions, so the same bones were modified for different uses."
+  ],
+  "file": "bio12-s3--63789307.svg"
+ },
+ {
+  "id": "bio17-s3--5ad4b06a",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Mutations",
+  "blockHeading": "Chromosomal mutations: inversion and translocation (Higher Level only)",
+  "lead": "The other two types move genes without necessarily losing any. An inversion turns a section around in the same chromosome; a translocation moves a section to another chromosome.",
+  "cue": "Diagram: each of the four mutations drawn as a chromosome with lettered bands and a centromere, before and after, with the translocation shown between two chromosomes of different sizes.",
+  "notesContext": [
+   "Inversion: a section breaks out, turns through 180 degrees and rejoins, so its genes are in reverse order: A B C • D E F G H becomes A B C • D G F E H.",
+   "No genes are lost, so an inversion often has no effect on the person, unless a break falls inside a gene; it can cause problems in meiosis, leading to gametes with missing or extra genes.",
+   "Translocation: a section of one chromosome breaks off and joins a different, non-homologous chromosome; in a reciprocal translocation two chromosomes swap sections.",
+   "In a reciprocal translocation, A B C • D E F G H and M N O • P Q R become A B C • D E F Q R and M N O • P G H.",
+   "If no genes are lost the person may be healthy, but a break can join two genes into a new hybrid (fusion) gene, and carriers can produce gametes with unbalanced sets of genes."
+  ],
+  "file": "bio17-s3--5ad4b06a.svg"
+ },
+ {
+  "id": "bio18-s1--2537fa5b",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "The musculoskeletal system as a system for response",
+  "blockHeading": "Relaxing, pulling and controlling the strength of a response",
+  "lead": "Contraction is only half the story. The muscle must also relax, and the nervous system must be able to vary how hard the muscle pulls.",
+  "cue": "Diagram: a flow diagram of a voluntary response: brain, spinal cord, motor neuron, neuromuscular junction, skeletal muscle (contracts), tendon, bone moves at joint. Also a sketch of a skeletal muscle cut open to show bundles of muscle fibres, with one fibre enlarged to show actin and myosin filaments, all labelled.",
+  "notesContext": [
+   "When the impulses stop, calcium is pumped back into its stores, the filaments detach and the muscle relaxes.",
+   "A relaxed muscle does not lengthen by itself: it is pulled back to its full length by an opposing muscle, which is why muscles work in pairs. There is more on this in \"Muscles and joints\".",
+   "A muscle can only pull by contracting; it can never push.",
+   "The force is passed through a tendon to a bone, which moves at a joint. This movement is the response.",
+   "Strength of response: the more motor neurons that fire and the more muscle fibres that contract, the stronger the contraction, so movements can be gentle or forceful.",
+   "Muscle tone: a slight, continuous partial contraction of muscles holds the body's posture without conscious effort."
+  ],
+  "file": "bio18-s1--2537fa5b.svg"
+ },
+ {
+  "id": "bio18-s3--1e2b67eb",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "The appendicular skeleton",
+  "blockHeading": "Structure of a long bone",
+  "lead": "Most of the limb bones are long bones, and their structure shows how a bone can be both strong and light. Knowing the layers of a long bone also lets you label a section through one.",
+  "cue": "Diagram: a long bone (the femur) in longitudinal section, labelling compact bone, spongy bone, marrow cavity with yellow marrow, red marrow in the spongy bone, articular cartilage, periosteum and shaft.",
+  "notesContext": [
+   "The limb bones named in the specification, except the patella, are long bones: a long shaft with a wider end at each joint. The patella is a small flat bone, so it is the exception.",
+   "The shaft is a hollow tube of dense compact bone. A tube is nearly as strong as a solid rod of the same width but much lighter, so the limb is strong but light enough to move quickly.",
+   "The wider ends are made of spongy bone, a lattice of thin bony struts that is light but strong along the lines of force, and that contains red bone marrow.",
+   "The central cavity of the shaft (the marrow cavity) contains yellow marrow.",
+   "The ends are covered with smooth articular cartilage (cartilage covering the joint surface) where they form joints. There is more on this in Muscles and joints.",
+   "Apart from the joint surfaces, the whole bone is covered by a tough membrane, the periosteum, to which tendons (which join muscle to bone) and ligaments (which join bone to bone) attach."
+  ],
+  "file": "bio18-s3--1e2b67eb.svg"
+ },
+ {
+  "id": "bio18-s4--f9ab0aa4",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "Muscles and joints",
+  "blockHeading": "Structure and function of a synovial joint: capsule, ligaments, tendons and menisci",
+  "lead": "Smooth surfaces are not enough: the joint must also be held together and be moved by muscles. The capsule and ligaments hold the bones in place, tendons connect the muscles that move them, and in the knee fibrocartilage pads add extra cushioning.",
+  "cue": "Diagram: a generalised synovial joint (or the knee or hip) in section, labelling the two bones, articular cartilage, joint cavity with synovial fluid, synovial membrane, joint capsule, ligament, and a tendon attaching a muscle to one bone.",
+  "notesContext": [
+   "The joint capsule is a tough, fibrous sleeve that encloses the joint, holds the synovial fluid in and helps hold the bones together. It is strengthened by ligaments.",
+   "Ligaments are tough, strong bands of fibrous connective tissue, mainly collagen with some elastic fibres, that join bone to bone across the joint.",
+   "Ligaments hold the bones of the joint together and keep them in line. Being slightly elastic, they allow the joint to move in its normal directions while limiting movement in others, which prevents dislocation (the bones being forced out of position).",
+   "Some ligaments lie outside the capsule and some inside the joint, for example inside the knee.",
+   "Tendons are tough, strong, inelastic (non-stretchy) cords of fibrous connective tissue, mainly collagen, that join muscle to bone. The Achilles tendon, for example, joins the calf muscle to the heel bone.",
+   "A tendon transmits the pull of a contracting muscle to the bone, so the bone moves at the joint. Because it does not stretch, all of the muscle's pull goes into moving the bone."
+  ],
+  "file": "bio18-s4--f9ab0aa4.svg"
+ },
+ {
+  "id": "bio19-s1--13c977b1",
+  "subject": "biology",
+  "kind": "anatomy",
+  "subsection": "CNS and PNS",
+  "blockHeading": "Structure of the spinal cord in section",
+  "lead": "Cut straight across (a transverse section), the spinal cord shows a clear pattern of grey and white tissue around a central canal. The two tissues differ because they are made of different parts of neurons.",
+  "cue": "Diagram: transverse section of the spinal cord labelling central canal, grey matter, white matter, dorsal root, dorsal root ganglion, ventral root and spinal nerve.",
+  "notesContext": [
+   "A central canal, containing cerebrospinal fluid (a watery fluid that cushions the CNS), lies at the centre of the cord.",
+   "Around the canal is an H- or butterfly-shaped core of grey matter.",
+   "White matter surrounds the grey matter.",
+   "Grey matter is made of cell bodies and unmyelinated interneurons (interneurons without a fatty myelin sheath), which is why it looks grey.",
+   "White matter is made of myelinated axons (long fibres coated in myelin); it is white because myelin is fatty.",
+   "In the brain the arrangement is reversed: the cerebral cortex is grey matter on the outside, with white matter beneath."
+  ],
+  "file": "bio19-s1--13c977b1.svg"
+ }
+]

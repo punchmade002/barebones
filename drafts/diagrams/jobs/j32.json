@@ -1,0 +1,117 @@
+[
+ {
+  "id": "phy18-s2--41545c33",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Electric fields and potential",
+  "blockHeading": "Investigation: showing an electric field pattern",
+  "lead": "You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.",
+  "cue": "Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.",
+  "notesContext": [
+   "Aim: to show the field pattern between charged electrodes.",
+   "1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.",
+   "2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.",
+   "3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.",
+   "Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one."
+  ],
+  "file": "phy18-s2--41545c33.svg"
+ },
+ {
+  "id": "phy18-s2--b641ff86",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "2. Electric fields and potential",
+  "blockHeading": "Field patterns to draw: diagrams to sketch",
+  "lead": "Each diagram needs arrows showing the direction of the field.",
+  "cue": "Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.",
+  "notesContext": [],
+  "file": "phy18-s2--b641ff86.svg"
+ },
+ {
+  "id": "phy19-s1--6898a518",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Current, potential difference and emf",
+  "blockHeading": "Modelling current with graphs and an analogy",
+  "lead": "A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.",
+  "cue": "Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.",
+  "notesContext": [
+   "On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.",
+   "On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.",
+   "Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.",
+   "The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge."
+  ],
+  "file": "phy19-s1--6898a518.svg"
+ },
+ {
+  "id": "phy19-s3--3a127890",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "3. Series and parallel circuits",
+  "blockHeading": "Mixed networks",
+  "lead": "A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.",
+  "cue": "Diagram: four resistors in a diamond network across a supply. Labels: resistors (two in each branch), cell, switch, galvanometer, top, bottom, left and right corners.",
+  "notesContext": [
+   "1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.",
+   "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.",
+   "The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.",
+   "Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.",
+   "Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.",
+   "Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A."
+  ],
+  "file": "phy19-s3--3a127890.svg"
+ },
+ {
+  "id": "phy20-s1--fe99ac41",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Doping, the diode and non-ohmic conductors",
+  "blockHeading": "Investigation: current and voltage for a diode (circuit and method)",
+  "lead": "This experiment asks how the current through a diode depends on the voltage across it, in forward and in reverse bias, and whether Ohm's law is obeyed. You change the voltage in steps and measure both quantities.",
+  "cue": "Diagram: the diode circuit. Labels: variable d.c. supply, silicon diode, ammeter (in series with the diode), voltmeter (in parallel across the diode only).",
+  "notesContext": [
+   "Apparatus: a d.c. supply (variable, or a fixed supply with a variable resistor to change the voltage across the diode), a silicon diode, a protective resistor in series with it, a milliammeter, a voltmeter, a switch and connecting leads. A microammeter is needed for reverse bias.",
+   "1. Forward bias: connect the supply, switch, protective resistor, diode and milliammeter in series, with the diode's anode on the positive side. Connect the voltmeter across the diode only.",
+   "2. Start at 0 V and raise the voltage in small steps (for example 0.1 V), recording V and I at each step.",
+   "3. Take smaller steps as the current begins to rise, because the graph is steepest there. Never let the current exceed the diode's maximum rating, which is given with the diode.",
+   "Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.",
+   "Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current."
+  ],
+  "file": "phy20-s1--fe99ac41.svg"
+ },
+ {
+  "id": "phy22-s1--24d25cc6",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Magnetic fields and magnets",
+  "blockHeading": "The magnetic field of a solenoid",
+  "lead": "Winding a wire into a long coil adds up the fields of all the turns. The result is a field like that of a bar magnet, but one that can be switched on and off.",
+  "cue": "Diagram: a solenoid with a battery or power supply and the current direction marked. Draw the field lines in and around it with arrowheads, parallel straight lines inside, a bar-magnet pattern outside, and the N and S ends labelled.",
+  "notesContext": [
+   "A solenoid is a long coil of insulated wire whose length is much greater than its diameter. A current in it produces a magnetic field.",
+   "Outside the solenoid the field is like that of a bar magnet. Inside, the field lines are parallel, straight and close together, so the field is strong and nearly uniform. Each line is a closed loop, leaving one end, going round the outside and returning in the other end.",
+   "The ends of the solenoid are poles. Right-hand grip rule for a solenoid: grip it with the right hand with the fingers curling round the coil in the direction of the current. The thumb then points to the N pole, the end where the field lines leave.",
+   "Another way to find the poles: looking at one end, if the current goes anticlockwise round that end it is an N pole, and if clockwise it is an S pole.",
+   "Reversing the current reverses the field and swaps the poles."
+  ],
+  "file": "phy22-s1--24d25cc6.svg"
+ },
+ {
+  "id": "phy22-s1--3cb0a6f0",
+  "subject": "physics",
+  "kind": "graph",
+  "subsection": "1. Magnetic fields and magnets",
+  "blockHeading": "Investigation: the field around a straight wire",
+  "lead": "Because the field of a current can't be seen, the experiment shows it with iron filings and plotting compasses. It also shows that the field depends on the current.",
+  "cue": "Diagram: the vertical wire through the card, the supply with switch and variable resistor in series, and compasses placed around the wire.",
+  "notesContext": [
+   "Apparatus: a long straight vertical wire through a hole in a horizontal sheet of card, a low-voltage d.c. supply with a switch and a variable resistor, iron filings and plotting compasses.",
+   "1. Sprinkle filings on the card, switch on a large current for a short time and tap the card.",
+   "2. Place plotting compasses around the wire and note which way each needle points.",
+   "3. Reverse the current and repeat.",
+   "Observation: the filings form concentric circles. The compass needles point round the wire, and they reverse when the current is reversed.",
+   "Safety: a large current heats the wire and the supply quickly, so keep the switch on only briefly."
+  ],
+  "file": "phy22-s1--3cb0a6f0.svg"
+ }
+]

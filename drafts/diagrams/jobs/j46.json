@@ -1,0 +1,119 @@
+[
+ {
+  "id": "bio16-s3--c08c1c67",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "DNA replication and mitosis in the cell cycle",
+  "blockHeading": "Why the two new DNA molecules are identical",
+  "lead": "Replication has to be accurate, because any error is passed on to every daughter cell. Fixed base pairing and checking enzymes are what keep the copies exact.",
+  "cue": "Diagram: a short section of DNA (about four base pairs) as a ladder: parent molecule, strands separating with free nucleotides pairing, two daughter molecules each with one old strand (dark) and one new strand (light). Label parent strand, new strand, hydrogen bonds broken, free nucleotide, complementary base pair, enzyme.",
+  "notesContext": [
+   "Because base pairing is fixed, each new strand is an exact complement of its template, so both new molecules have the same base sequence as the original.",
+   "For example, a section of DNA with one strand ATTGCA and the other strand TAACGT separates: ATTGCA is a template for a new TAACGT, and TAACGT is a template for a new ATTGCA, giving two molecules identical to the original.",
+   "Enzymes make replication fast and accurate; they also check the new strands and correct most mistakes. A rare uncorrected mistake changes the base sequence, which is a mutation (a change in the DNA)."
+  ],
+  "file": "bio16-s3--c08c1c67.svg"
+ },
+ {
+  "id": "bio17-s1--1a60f9f8",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "Modelling DNA replication and information flow",
+  "blockHeading": "How DNA replicates: the model step by step (Higher Level only)",
+  "lead": "Replication uses each old strand of DNA as a pattern for a new one, and two key enzymes (proteins that speed up a chemical reaction) do the main jobs. Learn the stages in order and name the enzyme that does each job.",
+  "cue": "Diagram: a replication fork, labelled: parent (original) DNA double helix, DNA helicase at the fork, hydrogen bonds being broken, the two template strands, free nucleotides, DNA polymerase adding nucleotides, the new complementary strands, and the two daughter molecules, each with one old strand (dark) and one new strand (light).",
+  "notesContext": [
+   "1. The enzyme DNA helicase unwinds the double helix and separates the two strands by breaking the hydrogen bonds (the weak links) between complementary bases. This opens a Y-shaped replication fork where copying happens.",
+   "2. Each exposed strand acts as a template, a pattern to copy. Free DNA nucleotides, which are made in the cell and are present in the nucleus, pair with the exposed bases by complementary base pairing (A–T, C–G).",
+   "3. The enzyme DNA polymerase joins each new nucleotide to the growing strand, forming the sugar–phosphate backbone of the new strand. It adds nucleotides only where they pair correctly with the template, so the copy matches the original.",
+   "4. DNA polymerase also proofreads: it checks each new base pair and removes and replaces most wrongly paired nucleotides. Other repair enzymes correct many of the rest.",
+   "A mistake that is not corrected becomes a permanent change in the base sequence, a point mutation (a change to one base in the DNA). There is more on this in Mutations.",
+   "5. Each new DNA molecule, made of one template strand plus its new complementary strand, twists into a double helix. The two new molecules are identical to each other and to the original."
+  ],
+  "file": "bio17-s1--1a60f9f8.svg"
+ },
+ {
+  "id": "bio17-s2--9c7e45a7",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "Transcription and translation",
+  "blockHeading": "How translation continues, ends and is sped up (Higher Level only)",
+  "lead": "Once two amino acids are joined, the same cycle repeats along the mRNA until a stop signal is reached. Cells also run many ribosomes at once to make protein quickly.",
+  "cue": "Diagram: a ribosome on an mRNA strand, with two tRNAs paired to neighbouring codons, a growing polypeptide on one, a peptide bond forming and a released tRNA leaving; label mRNA, codon, anticodon, tRNA, amino acid, peptide bond, ribosome (large and small subunits), polypeptide, direction of movement.",
+  "notesContext": [
+   "4. The ribosome moves along the mRNA by one codon, three bases. The first tRNA, now without its amino acid, is released into the cytoplasm, where it can pick up another of the same amino acid.",
+   "4. A new tRNA pairs with the codon now in the empty position, because the move has exposed the next codon.",
+   "5. Steps 2 to 4 repeat, the chain growing by one amino acid each time, in the order set by the codons.",
+   "6. End: when a stop codon (UAA, UAG or UGA) is reached, no tRNA matches it, and a protein release factor binds instead.",
+   "6. The polypeptide is released, and the ribosome's subunits separate from the mRNA.",
+   "Many ribosomes can translate the same mRNA at once, one behind the other, forming a polysome, so many copies of the protein are made quickly."
+  ],
+  "file": "bio17-s2--9c7e45a7.svg"
+ },
+ {
+  "id": "bio8-s2--97fc4d4f",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "Structures of biomolecules",
+  "blockHeading": "Amino acids and peptide bonds",
+  "lead": "Proteins are the third biomolecule group. Every protein is a chain built from the same 20 kinds of amino acid, joined by peptide bonds.",
+  "cue": "Diagram: the general structure of an amino acid, a central carbon with –NH₂, –COOH, –H and –R attached; and two amino acids joined by a peptide bond with H₂O released.",
+  "notesContext": [
+   "Proteins contain carbon, hydrogen, oxygen and nitrogen, and sometimes sulfur, phosphorus or other elements. Sulfur is in some amino acids such as cysteine and methionine, phosphorus is in casein (the main protein of milk), and iron is in haemoglobin. There is more on this in Minerals.",
+   "Proteins are made of amino acids. There are 20 different amino acids in the proteins of living things.",
+   "Each amino acid has a central carbon atom bonded to an amino group (–NH₂), an acid (carboxyl, –COOH) group, a hydrogen atom and a variable side group (R group). Only the R group differs between amino acids.",
+   "Humans cannot make some amino acids (essential amino acids), so these must be taken in from food.",
+   "Amino acids join by condensation between the –COOH group of one and the –NH₂ group of the next, releasing water. The bond formed is a peptide bond.",
+   "Two amino acids form a dipeptide; a short chain is a peptide; a long chain is a polypeptide. A protein is one or more polypeptides folded into a particular shape."
+  ],
+  "file": "bio8-s2--97fc4d4f.svg"
+ },
+ {
+  "id": "bio9-s1--d4325b27",
+  "subject": "biology",
+  "kind": "structure",
+  "subsection": "ATP",
+  "blockHeading": "Structure of ATP",
+  "lead": "ATP is a small molecule with three parts, and its name tells you what they are. Knowing the parts matters because the exam asks you to name them and draw them.",
+  "cue": "Diagram: ATP drawn as a box labelled adenine, joined to a pentagon labelled ribose, joined to a chain of three circles labelled phosphate, with the bond to the third (end) phosphate marked as the one broken to release energy; a second sketch showing ADP + Pi.",
+  "notesContext": [
+   "ATP stands for adenosine triphosphate. It is made of three parts: the nitrogenous base adenine, the five-carbon sugar ribose, and a chain of three phosphate groups attached to the ribose.",
+   "Adenine joined to ribose is called adenosine; 'tri' means three phosphates. So adenosine triphosphate is adenosine with three phosphates attached.",
+   "ATP is a modified nucleotide, built to the same plan of base, sugar and phosphate as an RNA nucleotide (a building block of RNA). There is more on this in Nucleotides, DNA and RNA.",
+   "ADP (adenosine diphosphate) has only two phosphate groups, one fewer than ATP.",
+   "Pi (inorganic phosphate) is a single free phosphate group, not attached to any larger molecule."
+  ],
+  "file": "bio9-s1--d4325b27.svg"
+ },
+ {
+  "id": "chem17-s3--8de73a35",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "3. Catalysis",
+  "blockHeading": "Surface area and examples of adsorption (Higher Level only)",
+  "lead": "Since reactions happen only at active sites on the surface, a catalyst's surface area matters. The examples show adsorption at work.",
+  "cue": "Diagram: a row of catalyst surface atoms, with reactant molecules arriving and attaching (adsorption), reacting on the surface, and product molecules leaving (desorption).",
+  "notesContext": [
+   "The greater the surface area, the more active sites, so catalysts are used as a fine powder, a thin wire or gauze, or a coating spread over a honeycomb support.",
+   "A powdered catalyst is more effective than the same mass of pellets, because the powder exposes more surface and so more active sites.",
+   "Example: in a catalytic converter, CO and NO are adsorbed on the platinum or rhodium surface, react, and CO₂ and N₂ desorb: 2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g).",
+   "Example: hydrogen and oxygen do not react at room temperature, but with powdered platinum the reaction is violently rapid, because H₂ and O₂ are adsorbed and their bonds weakened on the platinum surface."
+  ],
+  "file": "chem17-s3--8de73a35.svg"
+ },
+ {
+  "id": "chem23-s1--839e8fc6",
+  "subject": "chemistry",
+  "kind": "structure",
+  "subsection": "1. Hydrocarbons: sources, uses and impact",
+  "blockHeading": "How structure determines use",
+  "lead": "The size and bonding of a hydrocarbon decide which use suits it. This links the properties of each group to the uses above.",
+  "cue": "Diagram: structural formulae of the isomers but-1-ene (CH₂=CH–CH₂–CH₃), but-2-ene (CH₃–CH=CH–CH₃) and 2-methylprop-1-ene (CH₂=C(CH₃)–CH₃), with the C=C double bond marked. Labels: but-1-ene, but-2-ene, 2-methylprop-1-ene, C=C double bond.",
+  "notesContext": [
+   "Small molecules are gases that burn easily, so they make fuels.",
+   "Unsaturated alkenes (hydrocarbons with a C=C double bond) react readily, so they make feedstocks for plastics.",
+   "Large molecules are viscous (thick and slow-flowing) or solid, so they make lubricants, waxes and bitumen."
+  ],
+  "file": "chem23-s1--839e8fc6.svg"
+ }
+]

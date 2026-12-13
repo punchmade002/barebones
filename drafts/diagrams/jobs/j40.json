@@ -1,0 +1,110 @@
+[
+ {
+  "id": "geo-option-atmosphere-ocean-s5--d79f8f1e",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "5. Climatic environments and climate change",
+  "blockHeading": "Climatic environments and how they are classified",
+  "lead": "A climatic environment (or climate region) is a large area with a similar pattern of temperature, precipitation and seasons, usually matched by similar vegetation and soils. Weather is the short-term state of the atmosphere, while climate is the average pattern over many years, so a climate region i",
+  "cue": "Diagram: a world map of the main climate regions.",
+  "notesContext": [
+   "The Köppen system, devised by Wladimir Köppen, a German-Russian climatologist, divides the world mainly by temperature and precipitation thresholds (cut-off values) that match vegetation, so each climate type has a typical plant cover.",
+   "Its broad groups are tropical, dry, warm temperate, cool temperate (continental) and polar, so a place is placed in a group by its temperature and rainfall.",
+   "Climates are arranged in belts by latitude (distance north or south of the equator), then modified by distance from the sea, ocean currents, relief (the height and shape of the land), and whether a place lies on the east or the west side of a continent.",
+   "Controls on climate: latitude and insolation (incoming solar energy); pressure belts and planetary winds with their seasonal shift; air masses (large bodies of air with uniform temperature and moisture); ocean currents; continentality (distance from the sea); altitude and relief."
+  ],
+  "file": "geo-option-atmosphere-ocean-s5--d79f8f1e.svg"
+ },
+ {
+  "id": "geo-option-geoecology-s1--3a686c08",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "1. Soil composition and characteristics",
+  "blockHeading": "Proportions of the four components",
+  "lead": "Soil is mostly mineral matter, with small shares of organic matter, water and air. The figures below are the textbook values for a good loam, a balanced, fertile soil.",
+  "cue": "Diagram: a pie chart of the four components.",
+  "notesContext": [
+   "A typical good loam has about 45% mineral matter, 5% organic matter, 25% water and 25% air, by volume.",
+   "These proportions describe a well-structured loam. They are not fixed values for every soil, so don't present them as true of all soils.",
+   "Water and air share the pore spaces (the gaps between particles), so when one rises the other falls. A wet soil is poorly aerated for this reason."
+  ],
+  "file": "geo-option-geoecology-s1--3a686c08.svg"
+ },
+ {
+  "id": "geo-plate-tectonics-s2--33941b11",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "2. The plate tectonics model",
+  "blockHeading": "Evidence for sea-floor spreading",
+  "lead": "Three pieces of evidence from the ocean floor support Hess: the age of the rocks, the thickness of the sediment and the pattern of magnetism.",
+  "cue": "Diagram: plan view of a ridge with symmetrical magnetic stripes and arrows showing movement away from the ridge.",
+  "notesContext": [
+   "Age of rocks: oceanic rocks are youngest at the ridge and get progressively older with distance from it, symmetrically on both sides. This fits new crust forming at the ridge and moving outwards.",
+   "Sediment (mud and particles that settle on the sea bed): it is thin or absent at the ridge and thicker further away, because the crust at the ridge is new and the crust further out has had longer to collect it.",
+   "Palaeomagnetism (the record of the earth's magnetism in rocks): the earth's magnetic field reverses from time to time. Iron minerals in cooling basalt line up with the field at that moment.",
+   "So the ocean floor holds stripes of normal and reversed magnetism that mirror each other on either side of the ridge.",
+   "Magnetic striping was explained by Fred Vine and Drummond Matthews in 1963."
+  ],
+  "file": "geo-plate-tectonics-s2--33941b11.svg"
+ },
+ {
+  "id": "geo-rivers-s2--6f56ac0d",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "2. Fluvial adjustment to base level",
+  "blockHeading": "Knickpoint",
+  "lead": "A knickpoint is where the new, rejuvenated river meets the old one. It is the key feature of a rejuvenated long profile (the river's slope from source to mouth).",
+  "cue": "Diagram: long profile showing the old and new graded sections and the knickpoint at their junction.",
+  "notesContext": [
+   "1. Rejuvenation cuts down at the mouth, creating a new graded section below the old one.",
+   "2. Where the new and old graded profiles meet, the long profile has a break of slope: this is the knickpoint.",
+   "3. A waterfall or rapids is often found at the knickpoint, because the river drops steeply there. The knickpoint is the break of slope itself, not the waterfall.",
+   "4. The knickpoint retreats upstream over time, and the new profile extends behind it.",
+   "5. Once the whole river has graded to the new base level, the knickpoint disappears."
+  ],
+  "file": "geo-rivers-s2--6f56ac0d.svg"
+ },
+ {
+  "id": "geo-urban-s4--a5bcd55a",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "4. Urban land use and planning",
+  "blockHeading": "Burgess concentric zone model",
+  "lead": "Three models describe how land uses arrange themselves around a city centre. Each is a simplified generalisation, so it is judged by how well it fits the real city. The first is the oldest, and it draws the city as a set of rings.",
+  "cue": "Diagram: concentric rings drawn around a central point labelled CBD, with the zones of transition, residential and commuter land shown in turn.",
+  "notesContext": [
+   "Ernest Burgess proposed the concentric zone model in 1925, based on Chicago. Land uses form rings around the CBD, with land values and densities (the number of people per area) falling with distance from the centre.",
+   "Strength: it shows the regular fall in land value and density outwards from the CBD. Limitation: it ignores transport routes, so it does not fit cities whose growth follows roads and rail lines."
+  ],
+  "file": "geo-urban-s4--a5bcd55a.svg"
+ },
+ {
+  "id": "geo-urban-s4--d09259df",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "4. Urban land use and planning",
+  "blockHeading": "Hoyt sector model",
+  "lead": "The second model answers the weakness of the rings: cities do not grow evenly in all directions. Roads, railways and rivers pull growth outwards in lines.",
+  "cue": "Diagram: a circle divided into wedge-shaped sectors, with radial transport routes (routes running out from the centre) marked and the high-class residential sector shown away from the industrial sector.",
+  "notesContext": [
+   "Homer Hoyt proposed the sector model in 1939. Land uses extend outwards in wedge-shaped sectors along transport routes, and a high-class residential sector lies away from industry.",
+   "Strength: it explains why sectors of the city are elongated along roads, rail lines and rivers, because transport routes make the land beside them more accessible. Limitation: it does not show the separate suburban centres that grow in large cities."
+  ],
+  "file": "geo-urban-s4--d09259df.svg"
+ },
+ {
+  "id": "geo-volcanoes-earthquakes-s5--f3802ba9",
+  "subject": "geography",
+  "kind": "other",
+  "subsection": "5. Landforms from structures of deformation",
+  "blockHeading": "Fault scarp, horst and graben",
+  "lead": "Faulting produces landforms when one block ends up higher than its neighbour. Exams ask for two of these landforms by name.",
+  "cue": "Diagram: a fault scarp as a steep cliff between two blocks at different heights.",
+  "notesContext": [
+   "A fault scarp is a steep slope or cliff where one block has been raised above the other.",
+   "A horst (block mountain) is a block raised between two parallel faults, or left standing as the land on either side sinks.",
+   "A graben, or rift valley, is a block that sinks between two parallel normal faults, forming a long, flat-floored valley with steep walls, often holding lakes."
+  ],
+  "file": "geo-volcanoes-earthquakes-s5--f3802ba9.svg"
+ }
+]

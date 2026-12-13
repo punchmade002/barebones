@@ -1,0 +1,119 @@
+[
+ {
+  "id": "chem15-s1--fadc1d10",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. Redox titrations and iron tablets",
+  "blockHeading": "Making the tablet solution",
+  "lead": "The tablets must be turned into a solution of known total volume. Only a measured fraction of it is then titrated.",
+  "cue": "Diagram: mortar and pestle holding the tablet powder, labelled with the pestle and the mortar bowl.",
+  "notesContext": [
+   "1. Weigh five tablets together accurately and record the mass; dividing by five gives the mean mass of one tablet.",
+   "2. Grind the tablets to a fine powder in a mortar and pestle, adding a little dilute sulfuric acid.",
+   "3. Transfer the paste to a beaker with dilute sulfuric acid and deionised water, rinsing the mortar and pestle into the beaker, and stir to dissolve.",
+   "4. Transfer the solution, including any insoluble material, through a funnel into a 250 cm³ volumetric flask, rinsing the beaker, glass rod and funnel into the flask with deionised water.",
+   "5. Make up to the mark with deionised water, with the bottom of the meniscus on the mark at eye level and the last drops added with a dropper; stopper and invert about 20 times to mix."
+  ],
+  "file": "chem15-s1--fadc1d10.svg"
+ },
+ {
+  "id": "chem2-s1--0bcddc3e",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. Atomic structure: the nuclear model",
+  "blockHeading": "The Bohr model",
+  "lead": "Niels Bohr proposed energy levels in 1913 to explain why atoms emit light only at certain frequencies. His model keeps the nucleus but gives the electrons a definite arrangement around it.",
+  "cue": "Diagram: an atom with a central nucleus and one or more circular electron shells around it, with electrons on the shells. Labels: nucleus (central mass), electron shell(s) (energy levels), electrons.",
+  "notesContext": [
+   "Electrons move around the nucleus in fixed circular orbits called energy levels (shells), each with a fixed energy.",
+   "An electron in a given energy level does not lose energy, so it stays in that level rather than spiralling inwards.",
+   "An electron can move to a higher energy level by absorbing a definite amount of energy.",
+   "When the electron falls back to a lower level, it emits light of a definite energy. This explains the lines in emission spectra (the separate coloured lines an element gives out when heated).",
+   "Energy levels are numbered n = 1, 2, 3…, with n = 1 closest to the nucleus and lowest in energy.",
+   "The energy levels hold up to 2, 8, 18… electrons."
+  ],
+  "file": "chem2-s1--0bcddc3e.svg"
+ },
+ {
+  "id": "chem20-s2--48eee4bc",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "2. Water contamination",
+  "blockHeading": "Investigation: measuring biochemical oxygen demand",
+  "lead": "The BOD test compares the dissolved oxygen in a sample before and after five days of bacterial activity. The conditions are fixed so that the only thing using up oxygen is the bacteria and the results can be compared.",
+  "cue": "Diagram: two labelled BOD bottles, one for the initial dissolved oxygen measurement and one completely filled and sealed for incubation (keeping the sample under set conditions) in the dark at 20 °C for five days.",
+  "notesContext": [
+   "The sample is kept in the dark because this prevents photosynthesis by algae and plants from adding oxygen.",
+   "The temperature is fixed at 20 °C because both the solubility of oxygen (how much dissolves in the water) and the rate of bacterial activity depend on temperature.",
+   "The time is fixed at five days so that results are comparable.",
+   "Step 1: Measure the dissolved oxygen in one bottle of the sample at the start.",
+   "Step 2: Fill a second bottle completely and seal it, so no air can add oxygen, then keep it in the dark at 20 °C for five days.",
+   "Step 3: Measure the dissolved oxygen in the second bottle after five days."
+  ],
+  "file": "chem20-s2--48eee4bc.svg"
+ },
+ {
+  "id": "chem25-s6--77b33df4",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "6. Surfactants and soap",
+  "blockHeading": "Structure of a soap ion",
+  "lead": "A soap ion has two ends with opposite attitudes to water. This split personality is what lets soap clean, and it is the basis of any question on how soap works.",
+  "cue": "Diagram: a soap ion drawn as a long zig-zag tail, with a circled –COO⁻ head and a separate Na⁺ ion, labelled hydrophobic tail and hydrophilic head.",
+  "notesContext": [
+   "The head, the carboxylate group –COO⁻, is ionic and hydrophilic: it is attracted to polar water molecules (molecules with slightly positive and negative ends) by ion–dipole attraction, and so dissolves in water.",
+   "The tail is a long hydrocarbon chain of about 12–18 carbon atoms; it is non-polar and hydrophobic, so it does not mix with water but dissolves in grease and oil through London dispersion forces (weak attractions between non-polar molecules).",
+   "This dual nature lets one soap ion interact with both water and grease.",
+   "Soap can dissolve the non-polar oils on skin, and through its ionic heads and the water it also removes the salts in sweat."
+  ],
+  "file": "chem25-s6--77b33df4.svg"
+ },
+ {
+  "id": "chem3-s1--4daa5b47",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. The orbital model and electronic structure",
+  "blockHeading": "Flame test: safety, conclusion and diagrams (investigation)",
+  "lead": "The chemicals and the hot wire are hazards, and the result only means something when it is compared with known colours. Each piece of apparatus also needs a labelled diagram.",
+  "cue": "Diagram: a Bunsen burner with a non-luminous (blue) flame, and a wire loop holding the salt at the edge of the flame; label the air hole, the non-luminous flame and the wire loop.",
+  "notesContext": [
+   "Safety: wear goggles, so that no splash or spark reaches the eyes.",
+   "Safety: concentrated hydrochloric acid is corrosive, so wear gloves and use a small volume.",
+   "Safety: barium salts are toxic, so wash hands after handling them and do not ingest them.",
+   "Safety: keep the hot wire away from the skin, because it can burn.",
+   "Conclusion: a flame colour that matches a reference colour in the list of flame colours below identifies the metal in the salt."
+  ],
+  "file": "chem3-s1--4daa5b47.svg"
+ },
+ {
+  "id": "chem3-s1--8da167d5",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. The orbital model and electronic structure",
+  "blockHeading": "Examples continued: potassium and calcium, and the sodium diagram",
+  "lead": "Potassium and calcium show the fourth level beginning to fill, and a shell diagram is a way to draw an arrangement.",
+  "cue": "Diagram: a Bohr-style shell diagram for sodium; label the nucleus as 11 protons and 12 neutrons, and label the shells holding 2, 8 and 1 electrons.",
+  "notesContext": [
+   "Potassium (K) 2,8,8,1.",
+   "Calcium (Ca) 2,8,8,2."
+  ],
+  "file": "chem3-s1--8da167d5.svg"
+ },
+ {
+  "id": "chem3-s1--c63a38ba",
+  "subject": "chemistry",
+  "kind": "other",
+  "subsection": "1. The orbital model and electronic structure",
+  "blockHeading": "Flame test: safety, conclusion and diagrams (investigation)",
+  "lead": "The chemicals and the hot wire are hazards, and the result only means something when it is compared with known colours. Each piece of apparatus also needs a labelled diagram.",
+  "cue": "Diagram: a wooden splint loaded with salt, held at the edge of the flame; label the splint and the salt.",
+  "notesContext": [
+   "Safety: wear goggles, so that no splash or spark reaches the eyes.",
+   "Safety: concentrated hydrochloric acid is corrosive, so wear gloves and use a small volume.",
+   "Safety: barium salts are toxic, so wash hands after handling them and do not ingest them.",
+   "Safety: keep the hot wire away from the skin, because it can burn.",
+   "Conclusion: a flame colour that matches a reference colour in the list of flame colours below identifies the metal in the salt."
+  ],
+  "file": "chem3-s1--c63a38ba.svg"
+ }
+]

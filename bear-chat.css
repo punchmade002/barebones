@@ -672,7 +672,7 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .bl-vis .pump { fill: var(--panel-2); stroke: var(--accent); stroke-width: 2.5; }
 .bl-vis .atp { fill: var(--accent); }
 /* Bear's voice (trial): the lesson bar's voice button, a speaker that pulses while he talks. */
-.bl-voice { display: inline-flex; align-items: center; gap: 0.3rem; flex: none; min-height: 2rem; padding: 0.2rem 0.6rem 0.2rem 0.4rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+.bl-voice { display: inline-flex; align-items: center; gap: 0.3rem; flex: none; width: auto; min-height: 2rem; padding: 0.2rem 0.6rem 0.2rem 0.4rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
 .bl-voice[hidden] { display: none; }
 .bl-voice:hover { border-color: var(--ink-2); }
 .bl-voice:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }

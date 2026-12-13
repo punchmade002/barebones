@@ -1,0 +1,123 @@
+[
+ {
+  "id": "econ8-s2--7943fe7e",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "2. Perfect competition",
+  "blockHeading": "Adjusting to a change in demand or supply",
+  "lead": "When demand or supply changes, a perfectly competitive industry adjusts in two stages. Prices move first and the number of firms follows.",
+  "cue": "Diagram: draw the market on the left (D₁ to D₂, new price P₂ and quantity Q₂, then S₁ to S₂). Draw the firm on the right, with the horizontal line moving from P₁ to P₂ and back as supply increases. Label short-run and long-run points.",
+  "notesContext": [
+   "A rise in industry demand (market D shifts right) raises price and industry output. Each firm's horizontal demand curve moves up, and in the short run existing firms earn supernormal profit.",
+   "In the long run new firms enter, supply shifts right, price falls back and output rises further. Each firm returns to normal profit at the minimum of its AC, if firms' costs do not change.",
+   "A fall in industry demand (market D shifts left) lowers price and firms earn losses. In the long run firms leave, supply shifts left, price rises back and each remaining firm returns to normal profit.",
+   "A rise in industry costs or a fall in supply (S shifts left) raises price and cuts industry output. A fall in costs or a rise in supply (S shifts right) lowers price and raises output. A tax or subsidy has the same effect.",
+   "Compare short run and long run. Short run: price may be above or below AC, and profit may be supernormal, normal or a loss. Long run: price equals minimum AC, profit is normal and the firm produces at minimum AC."
+  ],
+  "file": "econ8-s2--7943fe7e.svg"
+ },
+ {
+  "id": "econ8-s3--8663a3c3",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "3. Monopoly",
+  "blockHeading": "A change in demand or costs",
+  "lead": "The same diagram can be used to show what happens when demand or costs change. Because rivals cannot enter, a monopoly's profit is not competed away.",
+  "cue": "Diagram: draw the same monopoly diagram with a second demand (D₂, MR₂) or second cost curves (MC₂, AC₂), the new equilibrium E₂, and the old and new price and quantity labelled.",
+  "notesContext": [
+   "A rise in demand shifts D = AR and MR to the right. MC = MR at a higher output, so output rises and the price usually rises, and supernormal profit rises.",
+   "A fall in demand does the reverse. Output and price fall, and supernormal profit shrinks or becomes a loss.",
+   "A rise in costs, for example a per-unit tax or higher wages, shifts MC (and AC) up. MC meets MR at a lower output, so price rises, output falls and supernormal profit falls. A fall in costs has the opposite effect.",
+   "Because there is no entry, a rise in profit is not competed away. This differs from perfect competition."
+  ],
+  "file": "econ8-s3--8663a3c3.svg"
+ },
+ {
+  "id": "econ8-s3--ec179e5c",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "3. Monopoly",
+  "blockHeading": "Equilibrium and supernormal profit",
+  "lead": "A monopoly picks the output where MC = MR, but it charges the price buyers will pay at that output. That gap between price and cost is its profit.",
+  "cue": "Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it (twice as steep for a straight-line demand), rising MC and U-shaped AC. Mark E, Q₁, P₁ on AR and C₁ on AC, and shade supernormal profit (SNP).",
+  "notesContext": [
+   "Equilibrium output is where MC = MR, with MC rising. The price is read off the demand (AR) curve at that output, not off the MR or MC curve. This is why the monopoly price is above MC.",
+   "Supernormal profit = (AR − AC) × Q, shown as the rectangle between the price and AC at that output. Because of barriers, supernormal profit lasts in the long run, so the long-run diagram is the same as the short-run one.",
+   "A monopoly can make a loss in the short run if AC is above AR at every output. In the long run it leaves the market unless its position improves.",
+   "The 11 labels to include: price axis, quantity axis, P₁, Q₁, C₁, E, D/AR, MR, MC, AC and SNP.",
+   "Explanation points: equilibrium at E where MC = MR; produces Q₁; sells at P₁; costs at level C₁; supernormal profit as AR > AC; inefficient as costs are not at the minimum point of the AC curve.",
+   "The monopolist is productively inefficient (not at the minimum of AC) and allocatively inefficient (price is above MC), so it wastes scarce resources."
+  ],
+  "file": "econ8-s3--ec179e5c.svg"
+ },
+ {
+  "id": "econ9-s1--380a5f41",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "1. Factor markets and the demand for labour",
+  "blockHeading": "Characteristics of land, labour and capital",
+  "lead": "Each factor behaves differently, and these differences explain how it is used and why it is priced as it is. Exam questions often ask for characteristics other than the obvious one.",
+  "cue": "Diagram: land market graph with rent on the vertical axis. Labels: Price (rent) on the vertical axis; Quantity of land on the horizontal axis; demand curve D, downward sloping; supply curve S, vertical (fixed supply); equilibrium E; PE; QE.",
+  "notesContext": [
+   "Land is fixed in total supply, because nature supplies a set amount.",
+   "Land has no cost of production to society as a whole, because nature provides it.",
+   "Land is non-specific, which means it can be used for many purposes, such as farming, building or recreation.",
+   "Land is completely immobile geographically, because it cannot be moved from place to place. Its ownership and use can change, though.",
+   "Labour is supplied by people who choose whether, where and how long to work. Labour cannot be separated from the worker, so conditions of work matter.",
+   "Labour is only partly mobile, and its productivity can be raised by education and training."
+  ],
+  "file": "econ9-s1--380a5f41.svg"
+ },
+ {
+  "id": "econ9-s2--25379735",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "2. Marginal productivity: MPP and MRP",
+  "blockHeading": "MRP as the firm's demand curve for labour",
+  "lead": "Because the firm hires until MRP equals the wage, the MRP curve tells us how many workers it hires at each wage. That makes it the firm's demand curve for labour.",
+  "cue": "Diagram: MRP / wage rate (€) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw a downward-sloping curve MRP_L = D_L. Mark wage W on the vertical axis, a horizontal line to the curve, then down to Q_L. Label the intersection 'wage = MRP'.",
+  "notesContext": [
+   "For a competitive, profit-maximising firm, the MRP curve is the firm's demand curve for labour. It shows the number of workers hired at each wage, because at each wage the firm hires until MRP equals that wage.",
+   "It slopes downward for two reasons. First, diminishing returns: MPP falls as more workers are hired, so each extra worker adds less revenue than the last.",
+   "Second, the law of demand: the firm has to cut its price to sell more output, which lowers marginal revenue. In perfect competition, where the price is constant, only the first reason applies.",
+   "A change in the wage moves the firm along its MRP curve: a fall in the wage means more workers hired, and a rise means fewer.",
+   "Productivity, the price of the product, technology and capital per worker shift the curve. A higher product price raises MRP in perfect competition. Diminishing returns is a movement down the curve, not a shift."
+  ],
+  "file": "econ9-s2--25379735.svg"
+ },
+ {
+  "id": "econ9-s3--43166d70",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "3. The supply of labour",
+  "blockHeading": "The individual supply curve and the backward bend",
+  "lead": "For one person, a higher wage has two opposite effects on the hours they want to work. Which effect wins decides whether the curve rises or bends back.",
+  "cue": "Diagram: wage rate (€ per hour) on the vertical axis, hours of work supplied per week on the horizontal axis. Draw a curve that rises, reaches maximum hours at wage W*, then bends back to the left. Mark W* and the maximum hours.",
+  "notesContext": [
+   "For one person, supply is the number of hours they are willing to work per week at each wage rate.",
+   "Substitution effect: a higher wage raises the opportunity cost of leisure, because each hour not worked costs more income. So the worker substitutes work for leisure and offers more hours.",
+   "Income effect: a higher wage means the worker earns more for the same hours. Leisure is something people want more of as income rises, so the worker may choose to work fewer hours and enjoy more leisure.",
+   "At low wages the substitution effect is stronger, so the curve slopes upward. Beyond a certain wage, when the worker already earns enough, the income effect is stronger, so hours supplied fall and the curve bends backwards.",
+   "Sample data: wage (€) 10, 15, 20, 25, 30 with hours per week 30, 38, 42, 40, 36. Up to €20 each rise increases hours, so substitution dominates. Above €20 hours fall, so income dominates and the curve bends back after €20."
+  ],
+  "file": "econ9-s3--43166d70.svg"
+ },
+ {
+  "id": "econ9-s3--ee38c207",
+  "subject": "economics",
+  "kind": "graph",
+  "subsection": "3. The supply of labour",
+  "blockHeading": "The market supply curve for labour",
+  "lead": "The market supply curve adds up everyone willing to work in an occupation or the economy. It slopes upward because a higher wage attracts more people.",
+  "cue": "Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw an upward-sloping curve S_L. Show a wage rise from W₁ to W₂ moving up the curve from L₁ to L₂. Add S₂ to the right for a shift.",
+  "notesContext": [
+   "The market supply curve of labour shows the relationship between the wage rate and the quantity of labour supplied. It slopes upward from left to right.",
+   "A higher wage attracts workers from other jobs and areas, and brings people from outside the labour force into work, so the participation rate rises.",
+   "It also draws in migrants and encourages existing workers to offer longer hours.",
+   "A higher wage compensates workers for the opportunity cost of leisure and for the cost of training or moving.",
+   "Sample data: wage (€ per hour) 8, 12, 16, 20, 24 with workers willing to work 100, 160, 220, 280, 340. Each €4 rise brings 60 more workers, a movement along S_L.",
+   "If immigration raises supply by 40 at each wage, the schedule becomes 140, 200, 260, 320, 380, a shift right from S₁ to S₂."
+  ],
+  "file": "econ9-s3--ee38c207.svg"
+ }
+]

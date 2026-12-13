@@ -1,0 +1,68 @@
+[
+ {
+  "id": "hom-digestion-metabolism-s2--6ca7067a",
+  "subject": "home-economics",
+  "kind": "structure",
+  "subsection": "2. Digestion and absorption of carbohydrates",
+  "blockHeading": "Enzymes and hydrolysis of carbohydrates",
+  "lead": "Food carbohydrates are too big to pass into the blood, so digestion chops them into small sugar units. This is done by hydrolysis, the splitting of the glycosidic bonds (the links) that join sugar units together.",
+  "cue": "Diagram: glucose unit linked to a second glucose unit by a glycosidic bond, with the water added during hydrolysis labelled, giving two monosaccharides.",
+  "notesContext": [
+   "Digestion turns large food molecules into small soluble ones by hydrolysis, using enzymes. Enzymes are biological catalysts, each specific to one substrate, and they work at about 37 °C, body temperature.",
+   "Starch is a polysaccharide made of many glucose units joined by glycosidic bonds, so it is a very large molecule that must be broken down before it can be absorbed.",
+   "Maltose is two glucose units joined together; sucrose is glucose joined to fructose; lactose is glucose joined to galactose. These three are disaccharides (double sugars).",
+   "Hydrolysis adds water across a glycosidic bond, splitting a disaccharide into two monosaccharides or a polysaccharide into smaller units. The end products are the monosaccharides glucose, fructose and galactose, the only forms small enough to be absorbed.",
+   "Each carbohydrate-digesting enzyme acts on one substrate, and its name ends in -ase and names that substrate: amylase on starch, maltase on maltose, sucrase on sucrose and lactase on lactose."
+  ],
+  "file": "hom-digestion-metabolism-s2--6ca7067a.svg"
+ },
+ {
+  "id": "hom-digestion-metabolism-s3--d7fa319e",
+  "subject": "home-economics",
+  "kind": "structure",
+  "subsection": "3. Digestion and absorption of lipids",
+  "blockHeading": "Hydrolysis of triglycerides by lipase",
+  "lead": "Fat is eaten mostly as triglycerides, which are too big to absorb. Digestion is hydrolysis, the splitting of a molecule using water, done by enzymes (specific biological catalysts that work at about 37 °C), and lipase is the enzyme that does this for fat.",
+  "cue": "Diagram: a triglyceride showing one glycerol backbone and three fatty acid chains, with the ester bonds labelled.",
+  "notesContext": [
+   "A triglyceride is one glycerol molecule bonded to three fatty acid chains by ester bonds, so there are three bonds for the enzyme to break.",
+   "Lipase hydrolyses the ester bonds of triglycerides, splitting them into fatty acids and glycerol. Monoglycerides and diglycerides (glycerol with one or two fatty acids still attached) form as intermediate products on the way.",
+   "Fats do not dissolve in water, so lipase can act only at the surface of a fat droplet, and a larger droplet surface area speeds digestion. This is why fat must be emulsified (broken into tiny droplets) first."
+  ],
+  "file": "hom-digestion-metabolism-s3--d7fa319e.svg"
+ },
+ {
+  "id": "hom-proteins-s1--6847b2e0",
+  "subject": "home-economics",
+  "kind": "structure",
+  "subsection": "1. Composition and amino acids",
+  "blockHeading": "Peptides and the peptide bond (Higher Level only)",
+  "lead": "Amino acids become proteins by being joined end to end. The link between two amino acids is called a peptide bond.",
+  "cue": "Diagram: draw two amino acids side by side, then joined. Label the –CO–NH– link and the molecule of water released.",
+  "notesContext": [
+   "A peptide bond forms when the carboxyl group (–COOH) of one amino acid reacts with the amino group (–NH₂) of another. It is not formed between the R groups.",
+   "A molecule of water is released in this reaction, so peptide bond formation is a condensation reaction.",
+   "The link formed is –CO–NH–.",
+   "Two amino acids joined by one peptide bond form a dipeptide. A short chain of amino acids is a peptide, and a long chain is a polypeptide.",
+   "A protein is made of one or more polypeptide chains."
+  ],
+  "file": "hom-proteins-s1--6847b2e0.svg"
+ },
+ {
+  "id": "hom-proteins-s2--a04eabd1",
+  "subject": "home-economics",
+  "kind": "structure",
+  "subsection": "2. Structure",
+  "blockHeading": "Primary structure",
+  "lead": "Every protein is a chain of amino acids (the small units proteins are built from). The primary structure is simply the order of those amino acids in the chain, and it decides how the chain can fold later.",
+  "cue": "Diagram: a row of labelled amino acid blocks, one colour per type of amino acid, linked by peptide bonds to show primary structure.",
+  "notesContext": [
+   "Primary structure is the number and sequence (order) of amino acids in a polypeptide chain. In other words, it tells you which amino acids are present and in what order, not what shape the chain takes.",
+   "The amino acids are linked by peptide bonds (the bonds that join one amino acid to the next), which form the backbone of the chain, and the chain is called a polypeptide.",
+   "Different proteins contain different amino acids in a different order, which is why different proteins have different properties.",
+   "Primary structure determines the shape the chain can later take, so changing one amino acid in the sequence can change how the protein folds and behaves.",
+   "Settings: models made from differently coloured blocks or shapes, one colour per type of amino acid, joined in a row to represent a polypeptide."
+  ],
+  "file": "hom-proteins-s2--a04eabd1.svg"
+ }
+]

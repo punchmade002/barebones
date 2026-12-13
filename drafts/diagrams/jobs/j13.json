@@ -1,0 +1,120 @@
+[
+ {
+  "id": "phy13-s1--7ce3b05a",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Refraction and total internal reflection",
+  "blockHeading": "Where total internal reflection is used",
+  "lead": "TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.",
+  "cue": "Diagram: two plane mirrors at 45 degrees, one at the top and one at the bottom of a tube, with the light path between them. Labels: tube, upper plane mirror, lower plane mirror, 45° angle, incident ray.",
+  "notesContext": [
+   "Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.",
+   "Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.",
+   "A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.",
+   "An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.",
+   "A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.",
+   "A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool."
+  ],
+  "file": "phy13-s1--7ce3b05a.svg"
+ },
+ {
+  "id": "phy13-s1--87c614a5",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Refraction and total internal reflection",
+  "blockHeading": "Where total internal reflection is used",
+  "lead": "TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.",
+  "cue": "Diagram: a long thin glass fibre with a light ray entering one end and zigzagging along it, hitting the inside wall each time at an angle of incidence larger than the critical angle. Labels: core, cladding, angle of incidence, critical angle, normal, reflected ray.",
+  "notesContext": [
+   "Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.",
+   "Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.",
+   "A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.",
+   "An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.",
+   "A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.",
+   "A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool."
+  ],
+  "file": "phy13-s1--87c614a5.svg"
+ },
+ {
+  "id": "phy13-s1--ff280d1c",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. Refraction and total internal reflection",
+  "blockHeading": "Investigation: critical angle and total internal reflection",
+  "lead": "A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.",
+  "cue": "Diagram: the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking the flat face at the centre, the normal there, the refracted ray along the flat face at C, and the reflected ray.",
+  "notesContext": [
+   "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
+   "1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.",
+   "2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.",
+   "3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
+   "4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.",
+   "5. Increase i further. The refracted ray disappears and a bright reflected ray remains, which is total internal reflection. 6. Repeat to average C."
+  ],
+  "file": "phy13-s1--ff280d1c.svg"
+ },
+ {
+  "id": "phy13-s3--b9da28fb",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "3. Optics in technology and medicine",
+  "blockHeading": "Eye defects and corrective lenses",
+  "lead": "If the eye focuses light in the wrong place, the image is blurred. A lens placed in front of the eye shifts the focus back onto the retina.",
+  "cue": "Diagram: two small ray diagrams. Short sight with the image in front of the retina, corrected by a diverging lens so the image is on the retina; long sight with the image behind the retina, corrected by a converging lens.",
+  "notesContext": [
+   "Short sight (myopia): distant objects are blurred, because the eye focuses light from a distant object in front of the retina. The eyeball is too long, or the lens too strong.",
+   "A diverging (concave) lens corrects it. It spreads the rays slightly so that the image forms further back, on the retina.",
+   "Long sight (hyperopia, hypermetropia): near objects are blurred, because light from a near object would focus behind the retina. The eyeball is too short, or the lens too weak.",
+   "A converging (convex) lens corrects it. It bends the rays inwards so that the image forms on the retina.",
+   "Presbyopia: with age the lens becomes stiffer and the near point moves further away. Reading glasses (converging lenses) correct it.",
+   "Contact lenses and glasses correct by the same refraction. The choice (comfort, cost, convenience, risk of infection with contact lenses) is a health and technology evaluation."
+  ],
+  "file": "phy13-s3--b9da28fb.svg"
+ },
+ {
+  "id": "phy14-s1--ab83f15c",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. The electromagnetic spectrum and dispersion",
+  "blockHeading": "Investigation: aim, apparatus and variables for dispersion",
+  "lead": "This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.",
+  "cue": "Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.",
+  "notesContext": [
+   "Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.",
+   "Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.",
+   "Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.",
+   "Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen."
+  ],
+  "file": "phy14-s1--ab83f15c.svg"
+ },
+ {
+  "id": "phy14-s1--bd457b15",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "1. The electromagnetic spectrum and dispersion",
+  "blockHeading": "The prism and the glass block",
+  "lead": "A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.",
+  "cue": "Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.",
+  "notesContext": [
+   "In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.",
+   "From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.",
+   "A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears."
+  ],
+  "file": "phy14-s1--bd457b15.svg"
+ },
+ {
+  "id": "phy14-s2--e36261f9",
+  "subject": "physics",
+  "kind": "apparatus",
+  "subsection": "2. Solar irradiance",
+  "blockHeading": "Angle: why a slanted surface gets less",
+  "lead": "The Sun's rays are parallel. If they meet a surface at a slant, the same beam is spread over a larger area, so the irradiance on that surface drops.",
+  "cue": "Diagram: parallel rays arriving at a tilted surface, the normal line, the angle θ between the normal and the rays, and the same beam shown covering a larger area on the tilted surface than on a surface facing the Sun.",
+  "notesContext": [
+   "For a surface whose normal (the line at right angles to it) makes an angle θ with the Sun's rays, I = I₀ cos θ, where I₀ is the irradiance on a surface facing the Sun.",
+   "Sample data: take I₀ = 1000 W m⁻² and a panel whose normal is 40° from the Sun's rays. I = 1000 × cos 40° = 1000 × 0.766 = 766 W m⁻².",
+   "Tilting a panel towards the Sun, or pointing it in the right direction, brings θ closer to 0° and raises the irradiance on it."
+  ],
+  "file": "phy14-s2--e36261f9.svg"
+ }
+]

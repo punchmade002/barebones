@@ -1,0 +1,119 @@
+[
+ {
+  "id": "phy13-s3--0050f9c0",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "3. Optics in technology and medicine",
+  "blockHeading": "Endoscopes",
+  "lead": "An endoscope uses optical fibres to let a doctor look inside the body without a large operation. It is a direct use of total internal reflection in medicine.",
+  "cue": "Diagram: a labelled endoscope showing the light source and illuminating bundle, the imaging bundle to an eyepiece or camera, the instrument channel, and the tip in the body.",
+  "notesContext": [
+   "An endoscope is a narrow flexible tube containing two bundles of optical fibres. It is passed into the body through a natural opening (the mouth, for the stomach) or a small cut (keyhole surgery).",
+   "One bundle carries light from an external source into the body to light up the inside. This bundle need not keep the fibres in order.",
+   "The other is a coherent bundle, in which the fibres have the same order at both ends. It carries the image back to an eyepiece or camera, and each fibre carries one point of the picture by TIR.",
+   "Many endoscopes also have a channel for instruments, to take a small tissue sample (biopsy) or perform surgery, and a channel for water or air.",
+   "Benefits: smaller cuts, lower infection risk, shorter recovery than open surgery, and diagnosis without a large operation.",
+   "Limits and risks: the image is made of the number of fibres, so detail is limited. There is a risk of perforation or infection if the instrument is not properly cleaned, sedation is often needed, and the equipment is costly."
+  ],
+  "file": "phy13-s3--0050f9c0.svg"
+ },
+ {
+  "id": "phy14-s1--9fbbd8d1",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. The electromagnetic spectrum and dispersion",
+  "blockHeading": "Other ways to disperse light",
+  "lead": "A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.",
+  "cue": "Diagram: a central white image with a spectrum of colours on each side of it, with red furthest from the centre and blue diffracted least. Labels: central white image, spectrum on each side, red (furthest from centre), blue (diffracted least).",
+  "notesContext": [
+   "Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.",
+   "A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.",
+   "Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction."
+  ],
+  "file": "phy14-s1--9fbbd8d1.svg"
+ },
+ {
+  "id": "phy15-s3--990fb7ba",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "3. The Doppler effect",
+  "blockHeading": "Doppler investigation: alternative, safety and diagram",
+  "lead": "An alternative set-up, the safety points and the diagram complete the demonstration.",
+  "cue": "Diagram: the buzzer on a string whirled in a circle, viewed from above, with the direction of motion marked at two positions and a stationary observer (or microphone and oscilloscope) to one side. Label 'higher pitch' where the buzzer moves towards the observer and 'lower pitch' where it moves away.",
+  "notesContext": [
+   "Alternative: a battery-operated sounding source on a trolley, car or moving bicycle, passing the observer or a microphone. The same observation applies.",
+   "Safety: tie the knot securely, use a light buzzer, whirl only in a clear space, and keep other people back."
+  ],
+  "file": "phy15-s3--990fb7ba.svg"
+ },
+ {
+  "id": "phy16-s1--3f89947b",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Stationary waves on strings",
+  "blockHeading": "Investigation: measuring T, l and f, and detecting resonance",
+  "lead": "Each quantity has its own way of being measured, and resonance tells you the string is vibrating at its natural frequency.",
+  "cue": "Diagram: the string between two bridges on the sonometer box; a pulley at one end with a hanger of weights giving tension T; the length l marked between the bridges.",
+  "notesContext": [
+   "Measuring tension: T = mg of the weights, including the hanger, with g = 9.8 m s⁻². A 4.0 kg mass gives T = 4.0 × 9.8 = 39 N. Or read the tension directly from the newton balance.",
+   "Measuring length: use the metre stick to measure between the two bridges, at the points where the string leaves them.",
+   "Measuring frequency: it is the frequency of the tuning fork, or the setting on the signal generator, at which the string resonates (its large-amplitude response when the driving frequency equals its own natural frequency).",
+   "Detecting resonance: the paper rider at the midpoint, which is an antinode of the fundamental, is thrown off by the large vibration, and the note is louder.",
+   "A rider placed at a node stays on. At the second harmonic the midpoint is a node, so a rider that falls off at the midpoint shows the fundamental.",
+   "Also show a signal generator connected to a vibrator (or a tuning fork on the box) and a paper rider at the midpoint. Label bridges, string, rider, weights and driver."
+  ],
+  "file": "phy16-s1--3f89947b.svg"
+ },
+ {
+  "id": "phy16-s1--f8983f5c",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Stationary waves on strings",
+  "blockHeading": "Drawing the first three harmonics",
+  "lead": "Examiners ask for the harmonics as drawings, so it helps to know exactly what each one looks like. Each is the same string, with more loops fitted into the same length.",
+  "cue": "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it.",
+  "notesContext": [
+   "First harmonic: 2 nodes (the two ends) and 1 antinode, with λ = 2l.",
+   "Second harmonic: 3 nodes and 2 antinodes, with λ = l.",
+   "Third harmonic: 4 nodes and 3 antinodes, with λ = 2l/3.",
+   "Each time the harmonic number goes up by one, one more half wavelength fits on the string, so the wavelength gets shorter and the frequency higher."
+  ],
+  "file": "phy16-s1--f8983f5c.svg"
+ },
+ {
+  "id": "phy16-s2--f582707a",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "2. Interference and the wavelength of light",
+  "blockHeading": "Path-difference problems and examples of interference patterns",
+  "lead": "To decide what happens at a point, work out the path difference, divide by the wavelength, and see whether you get a whole number or a whole number plus a half.",
+  "cue": "Diagram: two point sources S₁ and S₂ with overlapping circular wavefronts. Mark a line of constructive interference (path difference 0 along the centre line), a line of destructive interference, and a point P with the path lengths S₁P and S₂P labelled.",
+  "notesContext": [
+   "Worked example (sample data): two sources in phase, wavelength 0.50 m. Point P is 3.00 m from S₁ and 4.00 m from S₂. The path difference is 1.00 m = 2λ, so there is constructive interference.",
+   "Point Q is 3.00 m and 3.25 m from the sources. The path difference is 0.25 m = ½λ, so there is destructive interference.",
+   "Point R is 5.00 m and 5.75 m from the sources. The path difference is 0.75 m = 1½λ, so there is destructive interference.",
+   "Ripple tank: two dippers vibrating together give lines of large and nearly flat water along fixed directions.",
+   "Sound: two loudspeakers connected to the same signal generator give loud and quiet places as you walk across in front of them.",
+   "Light: bright and dark fringes (described in the investigation below)."
+  ],
+  "file": "phy16-s2--f582707a.svg"
+ },
+ {
+  "id": "phy17-s1--82d5a7cd",
+  "subject": "physics",
+  "kind": "other",
+  "subsection": "1. Charge and charging",
+  "blockHeading": "Charging by friction",
+  "lead": "Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.",
+  "cue": "Diagram: a polythene rod rubbed with a cloth, with minus signs drawn on the rod and the same number of plus signs on the cloth. Labels: polythene rod, cloth, minus signs (negative charge), plus signs (positive charge).",
+  "notesContext": [
+   "Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.",
+   "Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.",
+   "A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.",
+   "Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.",
+   "A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.",
+   "Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away."
+  ],
+  "file": "phy17-s1--82d5a7cd.svg"
+ }
+]
