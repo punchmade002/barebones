@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="A paper chromatogram before and after, showing the pencil start line, the spots, the solvent front and the separated spots.">
+<rect class="fl" x="170" y="70" width="120" height="320"/>
+<line class="ln" x1="170" y1="340" x2="290" y2="340"/>
+<ellipse class="solid" cx="200" cy="340" rx="8" ry="6"/>
+<ellipse class="solid" cx="230" cy="340" rx="8" ry="6"/>
+<ellipse class="solid" cx="260" cy="340" rx="8" ry="6"/>
+<text x="8" y="318">Spots</text>
+<line class="lead" x1="50" y1="314" x2="193" y2="337"/>
+<text x="8" y="374">Pencil start line</text>
+<line class="lead" x1="108" y1="370" x2="170" y2="342"/>
+<text x="230" y="414" text-anchor="middle">Start</text>
+<rect class="fl" x="410" y="70" width="120" height="320"/>
+<line class="ln" x1="410" y1="340" x2="530" y2="340"/>
+<line class="dash" x1="410" y1="95" x2="530" y2="95"/>
+<ellipse class="s2" cx="440" cy="215" rx="8" ry="6"/>
+<ellipse class="s2" cx="470" cy="215" rx="8" ry="6"/>
+<ellipse class="s1" cx="470" cy="150" rx="8" ry="6"/>
+<ellipse class="s1" cx="500" cy="150" rx="8" ry="6"/>
+<text x="560" y="99">Solvent front</text>
+<line class="lead" x1="534" y1="95" x2="556" y2="95"/>
+<text x="560" y="190">Separated spots</text>
+<line class="lead" x1="556" y1="186" x2="507" y2="153"/>
+<text x="470" y="414" text-anchor="middle">Finish</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 720 510" role="img" aria-label="Top: a transformer with an a.c. supply across the primary coil and a load across the secondary coil on a shared iron core. Bottom: the same core with a d.c. supply and make-and-break switch on the primary and a galvanometer on the secondary.">
+<g>
+<text class="b" x="20" y="24">With a.c.</text>
+<path class="fl" fill-rule="evenodd" d="M250 40H470V220H250Z M290 80V180H430V80Z"/>
+<g class="a1">
+<ellipse cx="270" cy="95" rx="30" ry="5"/><ellipse cx="270" cy="107" rx="30" ry="5"/><ellipse cx="270" cy="119" rx="30" ry="5"/><ellipse cx="270" cy="131" rx="30" ry="5"/><ellipse cx="270" cy="143" rx="30" ry="5"/><ellipse cx="270" cy="155" rx="30" ry="5"/><ellipse cx="270" cy="167" rx="30" ry="5"/>
+</g>
+<g class="a3">
+<ellipse cx="450" cy="95" rx="30" ry="5"/><ellipse cx="450" cy="107" rx="30" ry="5"/><ellipse cx="450" cy="119" rx="30" ry="5"/><ellipse cx="450" cy="131" rx="30" ry="5"/><ellipse cx="450" cy="143" rx="30" ry="5"/><ellipse cx="450" cy="155" rx="30" ry="5"/><ellipse cx="450" cy="167" rx="30" ry="5"/>
+</g>
+<polyline class="thin" points="240,95 150,95 150,113"/>
+<polyline class="thin" points="150,149 150,167 240,167"/>
+<circle class="fl" cx="150" cy="131" r="18"/>
+<path class="thin" d="M139 131 C143 121 147 121 150 131 C153 141 157 141 161 131"/>
+<polyline class="thin" points="480,95 570,95 570,112"/>
+<polyline class="thin" points="570,150 570,167 480,167"/>
+<rect class="fl" x="562" y="112" width="16" height="38"/>
+<text x="165" y="24">primary coil</text><line class="lead" x1="235" y1="30" x2="262" y2="90"/>
+<text x="360" y="24" text-anchor="middle">iron core</text><line class="lead" x1="360" y1="30" x2="360" y2="40"/>
+<text x="500" y="24">secondary coil</text><line class="lead" x1="520" y1="30" x2="462" y2="90"/>
+<text x="120" y="136" text-anchor="end">a.c. supply</text><line class="lead" x1="124" y1="131" x2="131" y2="131"/>
+<text x="592" y="136">load</text><line class="lead" x1="590" y1="131" x2="579" y2="131"/>
+</g>
+<g transform="translate(0 270)">
+<text class="b" x="20" y="24">With d.c.</text>
+<path class="fl" fill-rule="evenodd" d="M250 40H470V220H250Z M290 80V180H430V80Z"/>
+<g class="a1">
+<ellipse cx="270" cy="95" rx="30" ry="5"/><ellipse cx="270" cy="107" rx="30" ry="5"/><ellipse cx="270" cy="119" rx="30" ry="5"/><ellipse cx="270" cy="131" rx="30" ry="5"/><ellipse cx="270" cy="143" rx="30" ry="5"/><ellipse cx="270" cy="155" rx="30" ry="5"/><ellipse cx="270" cy="167" rx="30" ry="5"/>
+</g>
+<g class="a3">
+<ellipse cx="450" cy="95" rx="30" ry="5"/><ellipse cx="450" cy="107" rx="30" ry="5"/><ellipse cx="450" cy="119" rx="30" ry="5"/><ellipse cx="450" cy="131" rx="30" ry="5"/><ellipse cx="450" cy="143" rx="30" ry="5"/><ellipse cx="450" cy="155" rx="30" ry="5"/><ellipse cx="450" cy="167" rx="30" ry="5"/>
+</g>
+<polyline class="thin" points="240,95 150,95 150,105"/>
+<circle class="solid" cx="150" cy="105" r="3"/>
+<circle class="solid" cx="150" cy="127" r="3"/>
+<line class="ln" x1="150" y1="127" x2="168" y2="108"/>
+<polyline class="thin" points="150,127 150,140"/>
+<line class="ln" x1="138" y1="140" x2="162" y2="140"/>
+<line class="ln" x1="144" y1="147" x2="156" y2="147"/>
+<polyline class="thin" points="150,147 150,167 240,167"/>
+<polyline class="thin" points="480,95 570,95 570,113"/>
+<polyline class="thin" points="570,149 570,167 480,167"/>
+<circle class="fl" cx="570" cy="131" r="18"/>
+<text class="b" x="570" y="136" text-anchor="middle">G</text>
+<text x="128" y="112" text-anchor="end">make-and-break</text>
+<text x="128" y="128" text-anchor="end">switch</text>
+<line class="lead" x1="132" y1="120" x2="146" y2="122"/>
+<text x="120" y="148" text-anchor="end">d.c. supply</text><line class="lead" x1="124" y1="144" x2="136" y2="144"/>
+<text x="598" y="136">galvanometer</text><line class="lead" x1="596" y1="131" x2="589" y2="131"/>
+</g>
+</svg>

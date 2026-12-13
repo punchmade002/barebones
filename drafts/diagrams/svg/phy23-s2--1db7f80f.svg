@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A sine wave graph of voltage or current against time, showing the peak value, the r.m.s. value as the peak divided by root two, and the period T of one complete cycle.">
+<line class="ln" x1="80" y1="40" x2="80" y2="390"/>
+<polygon class="solid" points="80,32 74,46 86,46"/>
+<line class="ln" x1="80" y1="230" x2="690" y2="230"/>
+<polygon class="solid" points="698,230 684,224 684,236"/>
+<text transform="rotate(-90 30 215)" x="30" y="215" text-anchor="middle">voltage (V) or current (A)</text>
+<text x="690" y="254" text-anchor="end">time (s)</text>
+<text class="sm" x="66" y="246" text-anchor="end">0</text>
+<path class="a1" d="M80 230 C102 160 110 110 140 110 C170 110 178 160 200 230 C222 300 230 350 260 350 C290 350 298 300 320 230 C342 160 350 110 380 110 C410 110 418 160 440 230 C462 300 470 350 500 350 C530 350 538 300 560 230"/>
+<line class="dash" x1="80" y1="110" x2="140" y2="110"/>
+<circle class="solid" cx="140" cy="110" r="4"/>
+<line class="dash" x1="80" y1="145" x2="572" y2="145"/>
+<circle class="solid" cx="80" cy="145" r="4"/>
+<text x="110" y="62">peak value V₀ or I₀</text><line class="lead" x1="140" y1="68" x2="140" y2="104"/>
+<text x="582" y="140">r.m.s. value</text>
+<text x="582" y="160">V₀/√2 or I₀/√2</text>
+<line class="dash" x1="200" y1="234" x2="200" y2="385"/>
+<line class="dash" x1="440" y1="234" x2="440" y2="385"/>
+<line class="thin" x1="206" y1="380" x2="434" y2="380"/>
+<polygon class="solid" points="200,380 212,375 212,385"/>
+<polygon class="solid" points="440,380 428,375 428,385"/>
+<text class="b" x="320" y="372" text-anchor="middle">T</text>
+<text x="320" y="412" text-anchor="middle">period T for one complete cycle</text>
+</svg>

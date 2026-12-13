@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="Liver, gall bladder, bile duct, pancreas, pancreatic duct and duodenum, with bile and pancreatic juice flowing into the duodenum.">
+<path class="ln f4" d="M90,110 C90,70 160,55 230,62 C290,66 330,90 335,120 C338,160 300,190 250,195 C200,200 150,185 120,165 C100,150 90,135 90,110 Z"/>
+<path class="ln f3" d="M290,196 C270,205 268,240 285,258 C300,262 312,245 312,225 C312,208 305,198 290,196 Z"/>
+<path class="ln f2" d="M420,278 L345,278 C290,278 275,320 275,345 C275,375 290,412 345,412 L420,412 L420,392 L350,392 C315,392 297,370 297,345 C297,318 315,298 350,298 L420,298 Z"/>
+<path class="ln f1" d="M350,310 C380,305 420,320 480,325 C540,328 590,310 640,300 C655,315 640,340 600,355 C540,375 470,372 420,385 C385,392 355,380 350,360 Z"/>
+<path class="a3" d="M238,192 L272,272"/>
+<path class="a3" d="M290,258 L277,272"/>
+<path class="a3" d="M272,272 L306,300"/>
+<polygon class="s3" points="312,305 301.7,301.8 306.8,295.6"/>
+<path class="a1" d="M620,320 C545,338 455,338 400,333 L352,327 L330,314"/>
+<polygon class="s1" points="322,309 332.6,310.8 328.4,317.6"/>
+<polygon class="s1" points="456,337 467,333 467,341"/>
+
+<text class="b" x="20" y="40">Liver</text>
+<line class="lead" x1="50" y1="46" x2="140" y2="88"/>
+<text class="b" x="395" y="220">Gall bladder</text>
+<line class="lead" x1="391" y1="216" x2="312" y2="225"/>
+<text class="b" x="205" y="290" text-anchor="end">Bile duct</text>
+<line class="lead" x1="211" y1="286" x2="289" y2="288"/>
+<text class="b" x="236" y="430" text-anchor="end">Duodenum</text>
+<line class="lead" x1="242" y1="424" x2="292" y2="392"/>
+<text class="b" x="560" y="250">Pancreas</text>
+<line class="lead" x1="580" y1="256" x2="575" y2="322"/>
+<text class="b" x="395" y="260">Pancreatic duct</text>
+<line class="lead" x1="430" y1="266" x2="430" y2="335"/>
+
+<line class="a3" x1="40" y1="458" x2="90" y2="458"/><polygon class="s3" points="98,458 88,454 88,462"/>
+<text class="sm" x="110" y="462">Bile (liver to duodenum)</text>
+<line class="a1" x1="340" y1="458" x2="390" y2="458"/><polygon class="s1" points="398,458 388,454 388,462"/>
+<text class="sm" x="410" y="462">Pancreatic juice (pancreas to duodenum)</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Plan view of a drumlin swarm with an ice-flow arrow, and a side profile of one drumlin with a blunt steep up-ice end and a tapered down-ice end.">
+<text x="330" y="28" text-anchor="middle">Ice flow</text>
+<line class="ln" x1="200" y1="44" x2="450" y2="44"/>
+<polygon class="solid" points="462,44 448,37 448,51"/>
+<rect class="thin" x="90" y="62" width="480" height="170" fill="none"/>
+<text class="b" x="8" y="150">Plan view</text>
+<g transform="translate(120,100)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(290,100)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(440,100)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(200,148)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(370,148)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(120,196)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(290,196)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<g transform="translate(440,196)"><path class="fl" d="M0,0 C0,-22 30,-22 55,-12 C70,-6 80,-1 95,0 C80,1 70,6 55,12 C30,22 0,22 0,0 Z"/></g>
+<text class="b" x="8" y="282">Side profile</text>
+<text x="315" y="262" text-anchor="middle">Ice flow</text>
+<line class="ln" x1="250" y1="276" x2="370" y2="276"/>
+<polygon class="solid" points="382,276 368,269 368,283"/>
+<line class="ln" x1="110" y1="370" x2="590" y2="370"/>
+<path class="fl" d="M200,370 C200,330 220,300 270,296 C340,292 430,350 490,370 Z"/>
+<text class="sm" x="8" y="338">Blunt, steep end</text>
+<text class="sm" x="8" y="354">(up-ice)</text>
+<line class="lead" x1="104" y1="334" x2="203" y2="334"/>
+<text class="sm" x="530" y="338">Tapered end</text>
+<text class="sm" x="530" y="354">(down-ice)</text>
+<line class="lead" x1="526" y1="335" x2="470" y2="362"/>
+</svg>

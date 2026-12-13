@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A triangle of the three states of matter, with arrows for melting, freezing, evaporation and boiling, condensation, sublimation and deposition.">
+<rect class="fl" x="250" y="30" width="220" height="50"/>
+<text class="b" x="360" y="61" text-anchor="middle">Liquid</text>
+<rect class="fl" x="30" y="350" width="140" height="50"/>
+<text class="b" x="100" y="381" text-anchor="middle">Solid</text>
+<rect class="fl" x="550" y="350" width="140" height="50"/>
+<text class="b" x="620" y="381" text-anchor="middle">Gas</text>
+<line class="a1" x1="70" y1="346" x2="264" y2="94"/>
+<polygon class="s1" points="270,86 266.7,98.5 258.7,92.5"/>
+<line class="a1" x1="310" y1="86" x2="116" y2="338"/>
+<polygon class="s1" points="110,346 121.3,339.5 113.3,333.5"/>
+<line class="a2" x1="450" y1="86" x2="644" y2="338"/>
+<polygon class="s2" points="650,346 638.7,339.5 646.7,333.5"/>
+<line class="a2" x1="610" y1="346" x2="416" y2="94"/>
+<polygon class="s2" points="410,86 421.3,92.5 413.3,98.5"/>
+<line class="a3" x1="175" y1="362" x2="533" y2="362"/>
+<polygon class="s3" points="545,362 533,357 533,367"/>
+<line class="a4" x1="545" y1="388" x2="187" y2="388"/>
+<polygon class="s4" points="175,388 187,383 187,393"/>
+<text x="165" y="200" text-anchor="end">melting</text>
+<text x="222" y="232">freezing</text>
+<text x="553" y="200">evaporation and boiling</text>
+<text x="500" y="232" text-anchor="end">condensation</text>
+<text x="360" y="352" text-anchor="middle">sublimation</text>
+<text x="360" y="410" text-anchor="middle">deposition</text>
+</svg>

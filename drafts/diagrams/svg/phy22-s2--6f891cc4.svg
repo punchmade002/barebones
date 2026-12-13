@@ -1,43 +1,43 @@
 <svg viewBox="0 0 720 470" role="img" aria-label="A simple DC motor: a rectangular coil ABCD on an axle between the N and S magnets, with a split ring, two carbon brushes and a d.c. supply, and arrows for the forces on the two sides of the coil.">
-<rect class="fl" x="50" y="110" width="130" height="200"/>
-<text class="b" x="115" y="218" text-anchor="middle">N</text>
-<rect class="fl" x="540" y="110" width="130" height="200"/>
-<text class="b" x="605" y="218" text-anchor="middle">S</text>
-<line class="thin" x1="190" y1="140" x2="530" y2="140"/>
-<polygon class="solid" points="530,140 518,135 518,145"/>
-<text class="sm mu" x="360" y="132" text-anchor="middle">magnetic field</text>
-<line class="ln" x1="458" y1="180" x2="304" y2="290"/>
-<polyline class="a2" points="300,250 370,200 490,200 420,250"/>
-<line class="a2" x1="300" y1="250" x2="296" y2="276"/>
-<line class="a2" x1="420" y1="250" x2="315" y2="282"/>
-<path class="fl" d="M289 290 A15 15 0 0 1 304 275 L304 305 A15 15 0 0 1 289 290 Z"/>
-<path class="fl" d="M307 275 A15 15 0 0 1 319 290 A15 15 0 0 1 307 305 Z"/>
-<rect class="fl" x="261" y="284" width="26" height="14"/>
-<rect class="fl" x="321" y="284" width="26" height="14"/>
-<polyline class="thin" points="274,298 274,380 296,380"/>
-<polyline class="thin" points="334,298 334,380 312,380"/>
-<line class="ln" x1="296" y1="366" x2="296" y2="394"/>
-<line class="ln" x1="312" y1="373" x2="312" y2="387"/>
-<polygon class="s2" points="335,225 342,222 340,229" transform="rotate(0)"/>
-<polygon class="s2" points="332,226 345,232 340,220"/>
-<polygon class="s2" points="455,230 442,224 447,236"/>
-<polygon class="s2" points="430,200 418,195 418,205"/>
-<line class="a4" x1="335" y1="232" x2="335" y2="270"/>
-<polygon class="s4" points="329,264 341,264 335,276"/>
-<line class="a4" x1="435" y1="242" x2="435" y2="206"/>
-<polygon class="s4" points="429,212 441,212 435,200"/>
-<text x="282" y="248" text-anchor="end">A</text>
-<text x="368" y="190" text-anchor="middle">B</text>
-<text x="500" y="198">C</text>
-<text x="430" y="268">D</text>
-<text x="25" y="60">coil ABCD</text><line class="lead" x1="100" y1="55" x2="298" y2="246"/>
-<text x="495" y="55">axle</text><line class="lead" x1="505" y1="60" x2="455" y2="182"/>
-<text x="25" y="350">carbon brush</text><line class="lead" x1="100" y1="344" x2="262" y2="292"/>
-<text x="400" y="340">carbon brush</text><line class="lead" x1="440" y1="332" x2="347" y2="292"/>
-<text x="25" y="425" >split ring</text><line class="lead" x1="85" y1="418" x2="290" y2="300"/>
-<text x="400" y="420">d.c. supply</text><line class="lead" x1="440" y1="412" x2="316" y2="382"/>
-<text x="560" y="55">force on AB: down</text><text x="560" y="75">force on CD: up</text>
-<line class="lead" x1="555" y1="70" x2="445" y2="215"/>
-<line class="lead" x1="555" y1="50" x2="342" y2="262"/>
-<text class="sm mu" x="25" y="85">current A to B to C to D (orange arrows)</text>
+<rect class="fl" x="40" y="90" width="130" height="190"/>
+<text class="b" x="105" y="190" text-anchor="middle">N</text>
+<rect class="fl" x="550" y="90" width="130" height="190"/>
+<text class="b" x="615" y="190" text-anchor="middle">S</text>
+<line class="thin" x1="180" y1="125" x2="540" y2="125"/>
+<polygon class="solid" points="540,125 528,120 528,130"/>
+<text class="sm mu" x="360" y="117" text-anchor="middle">magnetic field</text>
+<line class="ln" x1="477" y1="186" x2="279" y2="328"/>
+<polyline class="a2" points="290,270 380,205 520,205 430,270"/>
+<polygon class="s2" points="356,223 349,234 343,226"/>
+<polygon class="s2" points="469,242 482,238 476,230"/>
+<polygon class="s2" points="458,205 446,200 446,210"/>
+<line class="a2" x1="290" y1="270" x2="292" y2="298"/>
+<line class="a2" x1="430" y1="270" x2="318" y2="300"/>
+<path class="fl" d="M301 296 A18 18 0 0 0 301 332 Z"/>
+<path class="fl" d="M304 296 A18 18 0 0 1 304 332 Z"/>
+<rect class="fl" x="255" y="307" width="28" height="14"/>
+<rect class="fl" x="319" y="307" width="28" height="14"/>
+<polyline class="thin" points="258,321 258,400 293,400"/>
+<polyline class="thin" points="344,321 344,400 309,400"/>
+<line class="ln" x1="293" y1="388" x2="293" y2="412"/>
+<line class="ln" x1="309" y1="394" x2="309" y2="406"/>
+<line class="a4" x1="312" y1="254" x2="312" y2="286"/>
+<polygon class="s4" points="306,280 318,280 312,292"/>
+<line class="a4" x1="440" y1="258" x2="440" y2="228"/>
+<polygon class="s4" points="434,234 446,234 440,222"/>
+<text class="b" x="326" y="272">F</text>
+<text class="b" x="452" y="238">F</text>
+<text x="272" y="276" text-anchor="end">A</text>
+<text x="380" y="196" text-anchor="middle">B</text>
+<text x="530" y="209">C</text>
+<text x="440" y="288">D</text>
+<text x="300" y="160" text-anchor="end">coil ABCD</text><line class="lead" x1="305" y1="156" x2="408" y2="203"/>
+<text x="520" y="160">axle</text><line class="lead" x1="522" y1="164" x2="480" y2="185"/>
+<text x="200" y="305" text-anchor="end">carbon brush</text><line class="lead" x1="206" y1="302" x2="254" y2="312"/>
+<text x="395" y="305">carbon brush</text><line class="lead" x1="392" y1="302" x2="348" y2="312"/>
+<text x="301" y="368" text-anchor="middle">split ring</text><line class="lead" x1="301" y1="372" x2="301" y2="386"/>
+<text x="301" y="445" text-anchor="middle">d.c. supply</text><line class="lead" x1="301" y1="430" x2="301" y2="414"/>
+<text class="sm mu" x="450" y="400">F: force on the wire, down on side AB</text>
+<text class="sm mu" x="450" y="418">and up on side CD</text>
+<text class="sm mu" x="450" y="436">orange arrows: current A to B to C to D</text>
 </svg>

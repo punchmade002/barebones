@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A world map of the main surface currents: warm currents in red, cold currents in blue, and the five ocean gyres, clockwise in the north and anticlockwise in the south.">
+<rect class="thin" x="20" y="40" width="680" height="330" fill="none"/>
+<path class="fl" d="M52,92 L96,80 L181,76 L218,92 L242,112 L228,138 L214,152 L208,170 L190,172 L180,184 L196,196 L210,206 L190,202 L170,186 L150,160 L128,140 L115,120 L80,106 Z"/>
+<path class="fl" d="M232,62 L300,52 L316,70 L290,100 L262,98 L240,80 Z"/>
+<path class="fl" d="M208,204 L246,200 L294,230 L284,264 L250,296 L232,328 L220,320 L218,270 L208,230 Z"/>
+<path class="fl" d="M346,150 L344,132 L356,122 L372,100 L400,84 L470,76 L560,74 L640,80 L690,92 L670,120 L650,140 L634,160 L612,176 L598,196 L586,212 L572,196 L556,186 L538,170 L520,184 L506,210 L494,190 L480,164 L448,168 L430,160 L410,150 L390,144 L376,150 Z"/>
+<path class="fl" d="M346,150 L380,152 L420,156 L440,176 L450,200 L436,236 L420,268 L400,290 L384,288 L372,262 L362,240 L346,226 L332,204 L328,184 L338,162 Z"/>
+<path class="fl" d="M574,262 L596,244 L624,240 L640,262 L652,282 L636,298 L600,296 L578,284 Z"/>
+<path class="a4" fill="none" d="M280,188 A45,28 0 0 1 235,160 A45,28 0 0 1 280,132"/>
+<path class="a1" fill="none" d="M280,132 A45,28 0 0 1 325,160 A45,28 0 0 1 280,188"/>
+<polygon class="s4" points="235,153 230,163 240,163"/>
+<polygon class="s1" points="325,167 320,157 330,157"/>
+<path class="a4" fill="none" d="M72,193 A46,28 0 0 1 26,165 A46,28 0 0 1 72,137"/>
+<path class="a1" fill="none" d="M72,137 A46,28 0 0 1 118,165 A46,28 0 0 1 72,193"/>
+<polygon class="s4" points="26,158 21,168 31,168"/>
+<polygon class="s1" points="118,172 113,162 123,162"/>
+<path class="a4" fill="none" d="M328,230 A30,32 0 0 0 298,262 A30,32 0 0 0 328,294"/>
+<path class="a1" fill="none" d="M328,294 A30,32 0 0 0 358,262 A30,32 0 0 0 328,230"/>
+<polygon class="s4" points="298,269 293,259 303,259"/>
+<polygon class="s1" points="358,255 353,265 363,265"/>
+<path class="a4" fill="none" d="M115,252 A75,30 0 0 0 40,282 A75,30 0 0 0 115,312"/>
+<path class="a1" fill="none" d="M115,312 A75,30 0 0 0 190,282 A75,30 0 0 0 115,252"/>
+<polygon class="s4" points="40,289 35,279 45,279"/>
+<polygon class="s1" points="190,275 185,285 195,285"/>
+<path class="a4" fill="none" d="M500,245 A55,30 0 0 0 445,275 A55,30 0 0 0 500,305"/>
+<path class="a1" fill="none" d="M500,305 A55,30 0 0 0 555,275 A55,30 0 0 0 500,245"/>
+<polygon class="s4" points="445,282 440,272 450,272"/>
+<polygon class="s1" points="555,268 550,278 560,278"/>
+<text class="sm" x="280" y="158" text-anchor="middle">North Atlantic</text>
+<text class="sm" x="280" y="172" text-anchor="middle">gyre</text>
+<text class="sm" x="72" y="153" text-anchor="middle">North</text>
+<text class="sm" x="72" y="167" text-anchor="middle">Pacific</text>
+<text class="sm" x="72" y="181" text-anchor="middle">gyre</text>
+<text class="sm" x="328" y="253" text-anchor="middle">South</text>
+<text class="sm" x="328" y="267" text-anchor="middle">Atlantic</text>
+<text class="sm" x="328" y="281" text-anchor="middle">gyre</text>
+<text class="sm" x="115" y="279" text-anchor="middle">South Pacific</text>
+<text class="sm" x="115" y="293" text-anchor="middle">gyre</text>
+<text class="sm" x="500" y="272" text-anchor="middle">Indian Ocean</text>
+<text class="sm" x="500" y="286" text-anchor="middle">gyre</text>
+<line class="a4" x1="200" y1="405" x2="240" y2="405"/>
+<text x="250" y="410">Warm current</text>
+<line class="a1" x1="400" y1="405" x2="440" y2="405"/>
+<text x="450" y="410">Cold current</text>
+</svg>

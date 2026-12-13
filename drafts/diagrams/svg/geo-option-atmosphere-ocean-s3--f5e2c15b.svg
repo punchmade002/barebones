@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 410" role="img" aria-label="A chart of the ten cloud types arranged by height: high, medium and low cloud, with cumulonimbus spanning all levels.">
+<line class="dash" x1="50" y1="150" x2="710" y2="150"/>
+<line class="dash" x1="50" y1="260" x2="710" y2="260"/>
+<text class="sm" x="2" y="30">Height</text>
+<line class="ln" x1="24" y1="390" x2="24" y2="44"/>
+<polygon class="solid" points="24,36 18,50 30,50"/>
+<text class="b" x="56" y="70">High</text>
+<text class="b" x="56" y="180">Medium</text>
+<text class="b" x="56" y="290">Low</text>
+<rect class="fl" x="90" y="85" width="105" height="34" rx="17"/>
+<text class="sm" x="142" y="106" text-anchor="middle">cirrus</text>
+<rect class="fl" x="205" y="85" width="105" height="34" rx="17"/>
+<text class="sm" x="257" y="106" text-anchor="middle">cirrocumulus</text>
+<rect class="fl" x="320" y="85" width="105" height="34" rx="17"/>
+<text class="sm" x="372" y="106" text-anchor="middle">cirrostratus</text>
+<rect class="fl" x="90" y="195" width="105" height="34" rx="17"/>
+<text class="sm" x="142" y="216" text-anchor="middle">altocumulus</text>
+<rect class="fl" x="205" y="195" width="105" height="34" rx="17"/>
+<text class="sm" x="257" y="216" text-anchor="middle">altostratus</text>
+<rect class="fl" x="90" y="335" width="105" height="34" rx="17"/>
+<text class="sm" x="142" y="356" text-anchor="middle">stratus</text>
+<rect class="fl" x="205" y="335" width="105" height="34" rx="17"/>
+<text class="sm" x="257" y="356" text-anchor="middle">stratocumulus</text>
+<rect class="fl" x="320" y="290" width="105" height="34" rx="17"/>
+<text class="sm" x="372" y="311" text-anchor="middle">nimbostratus</text>
+<rect class="fl" x="435" y="335" width="105" height="34" rx="17"/>
+<text class="sm" x="487" y="356" text-anchor="middle">cumulus</text>
+<rect class="fl" x="570" y="60" width="130" height="310" rx="40"/>
+<text class="sm" x="635" y="220" text-anchor="middle">cumulonimbus</text>
+</svg>

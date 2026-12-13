@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="A vacuum photocell: light shines through the window of an evacuated tube onto a metal cathode, with an anode, a microammeter and a variable supply in the external circuit.">
+<rect class="ln" x="200" y="60" width="320" height="160" rx="40"/>
+<rect class="fl" x="192" y="85" width="10" height="110"/>
+<rect class="fl" x="296" y="95" width="10" height="90"/>
+<rect class="fl" x="420" y="120" width="8" height="45"/>
+<line class="a2" x1="60" y1="115" x2="286" y2="115"/><polygon class="s2" points="294,115 282,109 282,121"/>
+<line class="a2" x1="60" y1="140" x2="286" y2="140"/><polygon class="s2" points="294,140 282,134 282,146"/>
+<line class="a2" x1="60" y1="165" x2="286" y2="165"/><polygon class="s2" points="294,165 282,159 282,171"/>
+<polyline class="thin" points="301,185 301,246"/>
+<polyline class="thin" points="301,278 301,340 424,340 424,252"/>
+<polyline class="thin" points="424,165 424,252"/>
+<circle class="fl" cx="301" cy="262" r="16"/>
+<text class="b" x="301" y="267" text-anchor="middle">µA</text>
+<line class="ln" x1="410" y1="252" x2="438" y2="252"/>
+<line class="ln" x1="416" y1="260" x2="432" y2="260"/>
+<polyline class="thin" points="424,260 424,340"/>
+<line class="thin" x1="404" y1="272" x2="444" y2="240"/>
+<polygon class="solid" points="444,240 432,243 438,250"/>
+<text x="60" y="95">incident light</text><line class="lead" x1="80" y1="99" x2="80" y2="111"/>
+<text x="130" y="250" text-anchor="middle">window</text><line class="lead" x1="155" y1="240" x2="193" y2="196"/>
+<text x="300" y="30" text-anchor="middle">cathode</text><line class="lead" x1="300" y1="36" x2="301" y2="92"/>
+<text x="424" y="30" text-anchor="middle">anode</text><line class="lead" x1="424" y1="36" x2="424" y2="117"/>
+<text x="265" y="266" text-anchor="end">microammeter</text><line class="lead" x1="268" y1="262" x2="284" y2="262"/>
+<text x="460" y="266">variable supply</text><line class="lead" x1="457" y1="262" x2="438" y2="262"/>
+</svg>

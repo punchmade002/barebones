@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Closed heat pump loop with arrows from the evaporator to the compressor, the condenser, the expansion valve and back to the evaporator.">
+<path class="a1" fill="none" d="M360 320H160V260M160 160V100H332"/>
+<path class="a4" fill="none" d="M388 100H560V160M560 260V320H385"/>
+<polygon class="s1" points="160,282 154,296 166,296"/>
+<polygon class="s1" points="160,126 154,140 166,140"/>
+<polygon class="s1" points="254,100 240,94 240,106"/>
+<polygon class="s4" points="560,134 554,120 566,120"/>
+<polygon class="s4" points="560,296 554,282 566,282"/>
+<polygon class="s4" points="470,320 484,314 484,326"/>
+<polygon class="s1" points="250,320 264,314 264,326"/>
+<rect class="fl" x="130" y="160" width="60" height="100"/>
+<path class="thin" fill="none" d="M160 168L142 180L178 194L142 208L178 222L142 236L160 252"/>
+<rect class="fl" x="530" y="160" width="60" height="100"/>
+<path class="thin" fill="none" d="M560 168L542 180L578 194L542 208L578 222L542 236L560 252"/>
+<circle class="fl" cx="360" cy="100" r="28"/>
+<polygon class="fl" points="335,305 385,335 385,305 335,335"/>
+<text x="20" y="215">Evaporator</text>
+<line class="lead" x1="98" y1="210" x2="128" y2="210"/>
+<text x="360" y="48" text-anchor="middle">Compressor</text>
+<line class="lead" x1="360" y1="56" x2="360" y2="70"/>
+<text x="618" y="215">Condenser</text>
+<line class="lead" x1="614" y1="210" x2="592" y2="210"/>
+<text x="360" y="378" text-anchor="middle">Expansion valve</text>
+<line class="lead" x1="360" y1="364" x2="360" y2="338"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 360" role="img" aria-label="Classification tree of textile fibres into natural (plant and animal), regenerated and synthetic, with an example at the end of each branch.">
+<line class="ln" x1="360" y1="60" x2="360" y2="80"/>
+<line class="ln" x1="180" y1="80" x2="620" y2="80"/>
+<line class="ln" x1="180" y1="80" x2="180" y2="100"/>
+<line class="ln" x1="450" y1="80" x2="450" y2="100"/>
+<line class="ln" x1="620" y1="80" x2="620" y2="100"/>
+<line class="ln" x1="180" y1="140" x2="180" y2="165"/>
+<line class="ln" x1="100" y1="165" x2="260" y2="165"/>
+<line class="ln" x1="100" y1="165" x2="100" y2="190"/>
+<line class="ln" x1="260" y1="165" x2="260" y2="190"/>
+<line class="ln" x1="100" y1="230" x2="100" y2="290"/>
+<line class="ln" x1="260" y1="230" x2="260" y2="290"/>
+<line class="ln" x1="450" y1="140" x2="450" y2="290"/>
+<line class="ln" x1="620" y1="140" x2="620" y2="290"/>
+<rect class="fl" x="285" y="20" width="150" height="40"/>
+<text class="b" x="360" y="45" text-anchor="middle">Textile fibres</text>
+<rect class="fl" x="110" y="100" width="140" height="40"/>
+<text class="b" x="180" y="125" text-anchor="middle">Natural</text>
+<rect class="fl" x="380" y="100" width="140" height="40"/>
+<text class="b" x="450" y="125" text-anchor="middle">Regenerated</text>
+<rect class="fl" x="555" y="100" width="130" height="40"/>
+<text class="b" x="620" y="125" text-anchor="middle">Synthetic</text>
+<rect class="fl" x="45" y="190" width="110" height="40"/>
+<text x="100" y="215" text-anchor="middle">Plant</text>
+<rect class="fl" x="205" y="190" width="110" height="40"/>
+<text x="260" y="215" text-anchor="middle">Animal</text>
+<rect class="ln" x="45" y="290" width="110" height="40"/>
+<text x="100" y="315" text-anchor="middle">cotton</text>
+<rect class="ln" x="205" y="290" width="110" height="40"/>
+<text x="260" y="315" text-anchor="middle">wool</text>
+<rect class="ln" x="395" y="290" width="110" height="40"/>
+<text x="450" y="315" text-anchor="middle">viscose</text>
+<rect class="ln" x="565" y="290" width="110" height="40"/>
+<text x="620" y="315" text-anchor="middle">nylon</text>
+</svg>

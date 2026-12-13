@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="A simple a.c. generator: a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushes connected to an external load.">
+<rect class="fl" x="40" y="90" width="130" height="190"/>
+<text class="b" x="105" y="190" text-anchor="middle">N pole</text>
+<rect class="fl" x="550" y="90" width="130" height="190"/>
+<text class="b" x="615" y="190" text-anchor="middle">S pole</text>
+<line class="ln" x1="477" y1="186" x2="272" y2="333"/>
+<polyline class="a2" points="290,270 380,205 520,205 430,270"/>
+<line class="a2" x1="290" y1="270" x2="284" y2="309"/>
+<line class="a2" x1="430" y1="270" x2="315" y2="287"/>
+<ellipse class="fl" cx="315" cy="303" rx="7" ry="16"/>
+<ellipse class="fl" cx="284" cy="325" rx="7" ry="16"/>
+<rect class="fl" x="307" y="319" width="16" height="16"/>
+<rect class="fl" x="276" y="341" width="16" height="16"/>
+<polyline class="thin" points="315,335 315,400"/>
+<polyline class="thin" points="284,357 284,400"/>
+<rect class="fl" x="259" y="400" width="80" height="30"/>
+<text x="200" y="160" text-anchor="end">coil</text><line class="lead" x1="205" y1="156" x2="408" y2="203"/>
+<text x="520" y="160">axis of rotation</text><line class="lead" x1="522" y1="164" x2="480" y2="185"/>
+<text x="245" y="300" text-anchor="end">slip rings</text><line class="lead" x1="250" y1="297" x2="278" y2="320"/>
+<text x="380" y="300">slip rings</text><line class="lead" x1="377" y1="297" x2="322" y2="303"/>
+<text x="380" y="355">carbon brush</text><line class="lead" x1="377" y1="352" x2="324" y2="330"/>
+<text x="245" y="365" text-anchor="end">carbon brush</text><line class="lead" x1="250" y1="362" x2="275" y2="352"/>
+<text x="380" y="420">load</text><line class="lead" x1="377" y1="416" x2="340" y2="416"/>
+</svg>

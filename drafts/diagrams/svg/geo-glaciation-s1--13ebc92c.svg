@@ -1,0 +1,13 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Plan view of a fjord: a long steep-sided flooded valley cutting into the land, with the sea at its mouth.">
+<path class="f1" d="M320,340 V110 Q320,80 360,80 Q400,80 400,110 V340 Z"/>
+<rect class="f1" x="180" y="340" width="360" height="70"/>
+<path class="fl" d="M180,50 H540 V340 H400 V110 Q400,80 360,80 Q320,80 320,110 V340 H180 Z"/>
+<text x="20" y="254">Steep sides</text>
+<line class="lead" x1="106" y1="250" x2="320" y2="250"/>
+<text x="560" y="154">Fjord</text>
+<line class="lead" x1="556" y1="150" x2="365" y2="150"/>
+<circle class="solid" cx="365" cy="150" r="3"/>
+<text x="560" y="380">Sea at mouth</text>
+<line class="lead" x1="556" y1="376" x2="500" y2="376"/>
+<circle class="solid" cx="500" cy="376" r="3"/>
+</svg>

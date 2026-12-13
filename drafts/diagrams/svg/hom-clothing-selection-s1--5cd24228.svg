@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 360" role="img" aria-label="Seven care label symbols: washtub with 40, hand wash, crossed triangle, tumble dry, dry flat, iron with two dots and circle for dry clean.">
+<path class="ln fl" d="M52,62 L128,62 L120,104 L60,104 Z"/>
+<text class="b" x="90" y="92" text-anchor="middle">40</text>
+<line class="lead" x1="90" y1="114" x2="90" y2="134"/>
+<text x="90" y="152" text-anchor="middle">Washtub</text>
+<text class="sm mu" x="90" y="168" text-anchor="middle">with 30 or 40 or dots</text>
+
+<path class="ln fl" d="M232,62 L308,62 L300,104 L240,104 Z"/>
+<path class="thin fl" d="M258,94 V78 H282 V94 Z"/>
+<rect class="thin fl" x="258" y="66" width="6" height="12"/><rect class="thin fl" x="264" y="66" width="6" height="12"/><rect class="thin fl" x="270" y="66" width="6" height="12"/><rect class="thin fl" x="276" y="66" width="6" height="12"/>
+<line class="thin" x1="258" y1="86" x2="251" y2="78"/>
+<line class="lead" x1="270" y1="114" x2="270" y2="134"/>
+<text x="270" y="152" text-anchor="middle">Hand wash</text>
+<text class="sm mu" x="270" y="168" text-anchor="middle">hand wash only</text>
+
+<polygon class="ln fl" points="450,48 416,106 484,106"/>
+<line class="a4" x1="410" y1="42" x2="490" y2="112"/><line class="a4" x1="490" y1="42" x2="410" y2="112"/>
+<line class="lead" x1="450" y1="118" x2="450" y2="134"/>
+<text x="450" y="152" text-anchor="middle">Triangle with a cross</text>
+<text class="sm mu" x="450" y="168" text-anchor="middle">do not bleach</text>
+
+<rect class="ln fl" x="600" y="50" width="60" height="60"/>
+<circle class="ln" cx="630" cy="80" r="20"/>
+<line class="lead" x1="630" y1="114" x2="630" y2="134"/>
+<text x="630" y="152" text-anchor="middle">Tumble dry</text>
+<text class="sm mu" x="630" y="168" text-anchor="middle">tumble drying allowed</text>
+
+<rect class="ln fl" x="150" y="220" width="60" height="60"/>
+<line class="ln" x1="162" y1="250" x2="198" y2="250"/>
+<line class="lead" x1="180" y1="284" x2="180" y2="304"/>
+<text x="180" y="322" text-anchor="middle">Dry flat</text>
+
+<path class="ln fl" d="M322,272 L398,272 C398,252 382,232 360,232 L322,232 Z"/>
+<circle class="solid" cx="352" cy="258" r="3.5"/><circle class="solid" cx="368" cy="258" r="3.5"/>
+<line class="lead" x1="360" y1="284" x2="360" y2="304"/>
+<text x="360" y="322" text-anchor="middle">Iron with two dots</text>
+
+<circle class="ln fl" cx="540" cy="250" r="30"/>
+<line class="lead" x1="540" y1="284" x2="540" y2="304"/>
+<text x="540" y="322" text-anchor="middle">Circle (dry clean)</text>
+<text class="sm mu" x="540" y="338" text-anchor="middle">professional care</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 500" role="img" aria-label="Front-view fashion sketch of a dress with the neckline, sleeves, pockets, seams and fabric labelled.">
+<circle class="ln fl" cx="360" cy="58" r="22"/>
+<line class="ln" x1="352" y1="80" x2="352" y2="98"/><line class="ln" x1="368" y1="80" x2="368" y2="98"/>
+<polygon class="ln fl" points="322,98 398,98 390,200 460,400 260,400 330,200"/>
+<polygon class="ln fl" points="322,98 290,150 304,172 332,122"/>
+<polygon class="ln fl" points="398,98 430,150 416,172 388,122"/>
+<polygon class="ln fl" points="296,160 282,250 294,254 306,170"/>
+<polygon class="ln fl" points="424,160 438,250 426,254 414,170"/>
+<path class="ln fl" d="M340,98 Q360,124 380,98 Z"/>
+<path class="thin" d="M346,114 Q342,160 346,200 L340,400"/>
+<path class="thin" d="M374,114 Q378,160 374,200 L380,400"/>
+<rect class="ln fl" x="314" y="270" width="26" height="30"/>
+<rect class="ln fl" x="380" y="270" width="26" height="30"/>
+<g class="solid"><circle cx="360" cy="150" r="2.5"/><circle cx="360" cy="230" r="2.5"/><circle cx="360" cy="300" r="2.5"/><circle cx="360" cy="360" r="2.5"/><circle cx="330" cy="225" r="2.5"/><circle cx="390" cy="225" r="2.5"/><circle cx="300" cy="345" r="2.5"/><circle cx="322" cy="380" r="2.5"/><circle cx="290" cy="385" r="2.5"/><circle cx="420" cy="345" r="2.5"/><circle cx="398" cy="380" r="2.5"/><circle cx="430" cy="385" r="2.5"/></g>
+<line class="ln" x1="328" y1="400" x2="328" y2="460"/><line class="ln" x1="392" y1="400" x2="392" y2="460"/>
+<path class="ln fl" d="M312,460 H340 V472 H312 Z"/><path class="ln fl" d="M380,460 H408 V472 H380 Z"/>
+
+<text class="b" x="236" y="104" text-anchor="end">Neckline</text>
+<line class="lead" x1="242" y1="100" x2="350" y2="106"/>
+<text class="b" x="236" y="289" text-anchor="end">Pockets</text>
+<line class="lead" x1="242" y1="285" x2="312" y2="285"/>
+
+<text class="b" x="500" y="128">Sleeves</text>
+<line class="lead" x1="494" y1="124" x2="424" y2="140"/>
+<text class="b" x="500" y="196">Seams</text>
+<line class="lead" x1="494" y1="192" x2="377" y2="182"/>
+<text class="b" x="500" y="348">Fabric</text>
+<text class="sm mu" x="500" y="364">pattern or print</text>
+<line class="lead" x1="494" y1="344" x2="424" y2="345"/>
+</svg>
