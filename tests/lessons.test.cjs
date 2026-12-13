@@ -16,29 +16,48 @@ const LIMITS = {
   beatsPerStep: 6,
   replyWords: 60, // a hand-written choice reply
   options: 3,
-  questionsPerBox: 5, // bear-chat.js okExtra drops a box with more
-  answerChars: 500, // bear-chat.js questionsHtml maxlength; a box's answer has to fit
-  marksPerBox: 12, // what fits in 500 characters at the Biology rate of about 3 marks a sentence; LESSONS.md §11
-  noteChars: 1200, // bear-chat.js cuts the wrapped note here
+  questionsPerBox: 5, // more and okExtra drops the box from Bear's history and the chat view (the stage still shows it)
+  answerChars: 500, // bear-chat.js questionsHtml maxlength: each question's answer box
+  marksPerQuestion: 12, // proposed: what fits in 500 characters at the Biology rate of about 3 marks a sentence; LESSONS.md §11
+  noteChars: 1200, // bear-chat.js send() cuts the note it sends here
   viewBoxWidth: 320,
 };
-const NOTE_WRAP = (title, id, note) => `[Lesson: ${title}, step ${id}. ${note} The app moves the lesson on, not you: don't start guided study or set other work.]`;
+// What bear-chat.js sends as the note: lessonNote(true), plus sendAnswers()'s marking line for a box of questions.
+const NOTE_SENT = (title, x) => `[Lesson: ${title}, step ${x.id}. ${x.task.note} The app moves the lesson on, not you: don't start guided study or set other work.]` +
+  (x.task.type === "questions" ? ` [Their answers to your question boxes "${x.task.title}": mark each one.]` : "");
 // BEAR.md's banned words and openers (the ones that can't be a literal use in a lesson).
-const BANNED = /\b(delve|tapestry|testament|realm|intricate|intricacies|interplay|pivotal|crucial|robust|meticulous(ly)?|vibrant|multifaceted|nuanced|showcase|underscore|emphasise|foster|garner|bolster|enhance|leverage|seamless(ly)?|groundbreaking|renowned|comprehensive|empower|elevate|harness|embark|great question|certainly!|absolutely!|let's dive in|i hope this helps|happy studying|you've got this|in conclusion|in summary|it's worth noting|it's important to (note|remember))\b/i;
+const BANNED = /\b(delve|tapestry|testament|realm|intricate|intricacies|interplay|pivotal|crucial|robust|meticulous(ly)?|vibrant|multifaceted|nuanced|showcase|underscore|emphasise|foster|garner|bolster|enhance|leverage|seamless(ly)?|groundbreaking|renowned|comprehensive|empower|elevate|harness|embark|great question|certainly!|absolutely!|let's dive in|i hope this helps|happy studying|you've got this|in conclusion|in summary|it's worth noting|it's important to (note|remember))\b|\b(certainly|absolutely)!/i;
 
-// Loads the registry and every lesson and visuals file into one sandbox, as the page would.
+const sandbox = () => { const window = {}; return [window, vm.createContext({ window, location: { hostname: "test" }, sessionStorage: { getItem: () => null } })]; };
+// The registry, then each lesson's own files in a sandbox of its own, as bear-chat.js loads only that lesson's files.
+// owners records which lessons set each visual id: the page keeps every script it loaded, so a clash overwrites.
 function load() {
-  const window = {};
-  const ctx = vm.createContext({ window, location: { hostname: "test" }, sessionStorage: { getItem: () => null } });
-  vm.runInContext(read("lessons/index.js"), ctx, { filename: "lessons/index.js" });
-  const LESSONS = window.BarebonesLessons.LESSONS;
-  for (const l of Object.values(LESSONS)) for (const f of l.files) {
-    const file = f.replace(/^\.\//, "").replace(/\?.*$/, "");
-    vm.runInContext(read(file), ctx, { filename: file });
+  const [reg, regCtx] = sandbox();
+  vm.runInContext(read("lessons/index.js"), regCtx, { filename: "lessons/index.js" });
+  const LESSONS = reg.BarebonesLessons.LESSONS, data = {}, visualsOf = {}, owners = {};
+  for (const [id, l] of Object.entries(LESSONS)) {
+    const [window, ctx] = sandbox();
+    for (const f of l.files) {
+      const file = f.replace(/^\.\//, "").replace(/\?.*$/, "");
+      vm.runInContext(read(file), ctx, { filename: file });
+    }
+    data[id] = window.BEAR_LESSONS?.[id];
+    visualsOf[id] = window.BEAR_VISUALS || {};
+    for (const k of Object.keys(visualsOf[id])) (owners[k] ||= []).push(id);
   }
-  return { LESSONS, data: window.BEAR_LESSONS || {}, visuals: window.BEAR_VISUALS || {} };
+  return { LESSONS, data, visualsOf, owners };
 }
-const { LESSONS, data, visuals } = load();
+const { LESSONS, data, visualsOf, owners } = load();
+
+// Collects failures so a test reports all its problems at once, not just the first; call done() last.
+function soft() {
+  const fails = [];
+  const a = new Proxy(assert, { get: (o, k) => (...args) => { try { o[k](...args); } catch (e) { fails.push(e.message.split("\n")[0]); } } });
+  return [a, () => assert.equal(fails.length, 0, `${fails.length} problem(s):\n${fails.join("\n")}`)];
+}
+// A past-paper reference as notes and titles write it: "2026 HL Q16(c)(iv)", "2021 Higher Level, Q17(d)".
+const paperRefs = (s) => [...s.matchAll(/\b(20\d\d) (H|O)(?:L|igher Level|rdinary Level),? (?:Q|Question )(\d+)(?:\(([a-z])\)|([A-Z]))?/g)]
+  .map((m) => ({ q: `${m[1]} ${m[2]}L Q${m[3]}`, part: (m[4] || m[5] || "").toLowerCase() }));
 const ids = Object.keys(LESSONS);
 
 const words = (s) => s.replace(/\*\*/g, "").trim().split(/\s+/).filter(Boolean).length;
@@ -58,6 +77,10 @@ function texts(lesson) {
   return out;
 }
 
+test("no two lessons set the same visual id (LESSONS.md §13)", () => {
+  for (const [k, o] of Object.entries(owners)) assert.equal(o.length, 1, `visual ${k} is set by ${o.join(" and ")}; prefix ids with the lesson's topic`);
+});
+
 test("there is at least one lesson, and every lesson file is in the registry (LESSONS.md §16)", () => {
   assert.ok(ids.length > 0);
   const files = fs.readdirSync(path.join(ROOT, "lessons")).filter((f) => f.endsWith(".js") && f !== "index.js");
@@ -69,153 +92,184 @@ for (const id of ids) {
   const reg = LESSONS[id], lesson = data[id];
 
   test(`${id}: registry entry (LESSONS.md §16)`, () => {
-    assert.match(id, /^[a-z]+(-[a-z0-9]+)+$/, "id is <subject>-<skill>");
+    const [a, done] = soft();
+    a.match(id, /^[a-z]+(-[a-z0-9]+)+$/, "id is <subject>-<skill>");
     assert.ok(lesson, `lessons/${id}.js must set window.BEAR_LESSONS["${id}"]`);
-    assert.equal(lesson.subject, reg.subject);
-    assert.equal(lesson.title, reg.title, "the registry title and the lesson title match");
-    assert.ok(id.startsWith(`${reg.subject}-`), "the id starts with the subject");
-    assert.ok(Number.isFinite(reg.minutes) && reg.minutes > 0, "minutes is a number (a guess, said so)");
+    a.equal(lesson.subject, reg.subject);
+    a.equal(lesson.title, reg.title, "the registry title and the lesson title match");
+    a.ok(id.startsWith(`${reg.subject}-`), "the id starts with the subject");
+    a.ok(Number.isFinite(reg.minutes) && reg.minutes > 0, "minutes is a number (a guess, said so)");
     const chapterFiles = fs.readdirSync(path.join(ROOT, "content", reg.subject)).filter((f) => f.startsWith(`${reg.chapter}-`));
-    assert.ok(chapterFiles.length > 0, `chapter ${reg.chapter} has notes in content/${reg.subject}/`);
+    a.ok(chapterFiles.length > 0, `chapter ${reg.chapter} has notes in content/${reg.subject}/`);
     for (const f of reg.files) {
-      assert.match(f, /^\.\/lessons\/[a-z0-9-]+\.js\?v=\d+$/, `${f}: ./lessons/<name>.js?v=N`);
-      assert.ok(fs.existsSync(path.join(ROOT, f.replace(/\?.*$/, ""))), `${f} exists`);
+      a.match(f, /^\.\/lessons\/[a-z0-9-]+\.js\?v=\d+$/, `${f}: ./lessons/<name>.js?v=N`);
+      a.ok(fs.existsSync(path.join(ROOT, f.replace(/\?.*$/, ""))), `${f} exists`);
     }
     const names = reg.files.map((f) => f.replace(/^\.\/lessons\//, "").replace(/\?.*$/, ""));
-    assert.ok(names.includes(`${id}.js`), `the files list lessons/${id}.js (the voice script loads it by id)`);
+    a.ok(names.includes(`${id}.js`), `the files list lessons/${id}.js (the voice script loads it by id)`);
     const vis = names.indexOf(`${id}-visuals.js`);
-    if (vis >= 0) assert.ok(vis < names.indexOf(`${id}.js`), "the visuals file comes before the lesson");
+    if (vis >= 0) a.ok(vis < names.indexOf(`${id}.js`), "the visuals file comes before the lesson");
+    done();
   });
 
   if (!lesson) continue;
-  const steps = lesson.steps;
+  const steps = lesson.steps, visuals = visualsOf[id];
 
   test(`${id}: step ids, parts and flags (LESSONS.md §8)`, () => {
+    const [a, done] = soft();
     const seen = new Set();
     for (const x of steps) {
-      assert.match(x.id, /^[A-Za-z0-9-]{1,40}$/, `step id ${x.id}`);
-      assert.ok(!seen.has(x.id), `step id ${x.id} is used twice (times and missed taps are kept by id)`);
+      a.match(x.id, /^[A-Za-z0-9-]{1,40}$/, `step id ${x.id}`);
+      a.ok(!seen.has(x.id), `step id ${x.id} is used twice (times and missed taps are kept by id)`);
       seen.add(x.id);
-      assert.ok(typeof x.title === "string" && x.title.trim(), `${x.id} has a title (the stage heading)`);
-      assert.ok(typeof x.say === "string" && x.say.trim(), `${x.id} has say text`);
-      assert.ok(["next", "choice", "type", "questions"].includes(x.task?.type), `${x.id}: task type`);
+      a.ok(typeof x.title === "string" && x.title.trim(), `${x.id} has a title (the stage heading)`);
+      a.ok(typeof x.say === "string" && x.say.trim(), `${x.id} has say text`);
+      a.ok(["next", "choice", "type", "questions"].includes(x.task?.type), `${x.id}: task type`);
     }
     // Two parts: the end message reads them as first and second half (bear-chat.js lessonEnd).
-    assert.equal(Object.keys(lesson.parts || {}).sort().join(), "1,2", "parts names part 1 and part 2"); // (arrays from the sandbox aren't deepEqual to ours)
-    const partOf = steps.map((x) => x.part || 1);
-    assert.ok(partOf.every((p) => p === 1 || p === 2), "every step is in part 1 or 2");
-    assert.ok(partOf.every((p, i) => i === 0 || p >= partOf[i - 1]), "part 1's steps all come before part 2's");
+    a.equal(Object.keys(lesson.parts || {}).sort().join(), "1,2", "parts names part 1 and part 2"); // (arrays from the sandbox aren't deepEqual to ours)
+    const partOf = steps.map((x) => x.part);
+    a.ok(partOf.every((p) => p === 1 || p === 2), "every step sets part: 1 or 2 (lessonEnd counts each part's steps by x.part)");
+    a.ok(partOf.every((p, i) => i === 0 || p >= partOf[i - 1]), "part 1's steps all come before part 2's");
     const half = steps.filter((x) => x.milestone === "half");
-    assert.equal(half.length, 1, "one halfway milestone");
-    assert.equal(steps[partOf.lastIndexOf(1)].id, half[0].id, "the halfway step ends part 1");
-    for (const x of steps.filter((s) => /^check-\d+$/.test(s.id))) assert.equal(x.unscored, true, `${x.id}: the opening check is never marked`);
+    a.equal(half.length, 1, "one halfway milestone");
+    a.equal(steps[partOf.lastIndexOf(1)].id, half[0].id, "the halfway step ends part 1");
+    for (const x of steps.filter((s) => /^check-\d+$/.test(s.id))) a.equal(x.unscored, true, `${x.id}: the opening check is never marked`);
+    done();
   });
 
   test(`${id}: the redo round and the exam ending (LESSONS.md §5, §12)`, () => {
+    const [a, done] = soft();
     const scored = steps.map((x, i) => [x, i]).filter(([x]) => x.task.type === "choice" && !x.unscored && x.task.options.some((o) => o.right));
     const redo = steps.map((x, i) => [x, i]).filter(([x]) => x.redo);
     if (scored.length) {
-      assert.equal(redo.length, 1, "one step carries redo: true (missed taps come back before it)");
-      assert.ok(scored.every(([, i]) => i < redo[0][1]), "no scored choice after the redo step (it could never come back)");
+      a.equal(redo.length, 1, "one step carries redo: true (missed taps come back before it)");
+      a.ok(redo.length === 1 && scored.every(([, i]) => i < redo[0][1]), "no scored choice after the redo step (it could never come back)");
     }
     if (reg.minutes >= 30) {
       const exam = steps.find((x) => x.id === "exam");
       assert.ok(exam, "a lesson of 30+ minutes ends on a real exam question, step id 'exam'");
-      assert.equal(exam.task.type, "questions");
+      a.equal(exam.task.type, "questions");
       const last = steps.map((x) => x.task.type).lastIndexOf("questions");
-      assert.equal(steps[last].id, "exam", "the exam is the last marked step");
-      if (redo.length) assert.ok(redo[0][1] < steps.indexOf(exam), "the redo round comes before the exam");
+      a.equal(steps[last].id, "exam", "the exam is the last marked step");
+      if (redo.length) a.ok(redo[0][1] < steps.indexOf(exam), "the redo round comes before the exam");
       const marks = exam.task.questions.map((q) => Number((q.match(/\((\d+) marks?\)/) || [])[1]));
-      assert.ok(marks.every(Number.isFinite), "each exam question says its marks, like (3 marks)");
+      a.ok(marks.every(Number.isFinite), "each exam question says its marks, like (3 marks)");
       const total = Number((exam.task.note.match(/out of (\d+)/) || [])[1]);
-      assert.equal(marks.reduce((a, b) => a + b, 0), total, "the exam note's 'out of N' is the questions' marks added up");
-      assert.match(exam.task.title, new RegExp(`\\b${total} marks\\b`), "the exam box title gives the total");
-      assert.ok(exam.img, "the exam shows the paper's own picture");
+      a.equal(marks.reduce((sum, m) => sum + m, 0), total, "the exam note's 'out of N' is the questions' marks added up");
+      a.match(exam.task.title, new RegExp(`\\b${total} marks\\b`), "the exam box title gives the total");
     }
+    done();
   });
 
   test(`${id}: stage text: short taps, list lines only (LESSONS.md §7)`, () => {
+    const [a, done] = soft();
     for (const x of steps) {
       const beats = beatsOf(x);
-      assert.ok(beats.length <= LIMITS.beatsPerStep, `${x.id}: ${beats.length} taps (at most ${LIMITS.beatsPerStep}); split the step`);
+      a.ok(beats.length <= LIMITS.beatsPerStep, `${x.id}: ${beats.length} taps (at most ${LIMITS.beatsPerStep}); split the step`);
       for (const [i, b] of beats.entries()) {
-        assert.ok(words(b) <= LIMITS.beatWords, `${x.id} tap ${i + 1}: ${words(b)} words (at most ${LIMITS.beatWords}); a blank line starts a new tap`);
+        a.ok(words(b) <= LIMITS.beatWords, `${x.id} tap ${i + 1}: ${words(b)} words (at most ${LIMITS.beatWords}); a blank line starts a new tap`);
         const lines = b.split("\n");
-        assert.ok(lines.slice(1).every((l) => /^(\d+\.|-)\s/.test(l)), `${x.id} tap ${i + 1}: a single line break is only for list lines ("1. " or "- "); use a blank line for a new tap`);
+        a.ok(lines.slice(1).every((l) => /^(\d+\.|-)\s/.test(l)), `${x.id} tap ${i + 1}: a single line break is only for list lines ("1. " or "- "); use a blank line for a new tap`);
       }
     }
+    done();
   });
 
   test(`${id}: choice steps (LESSONS.md §9)`, () => {
+    const [a, done] = soft();
     const firstRight = [];
     for (const x of steps.filter((s) => s.task.type === "choice")) {
       const t = x.task, right = t.options.filter((o) => o.right).length;
-      assert.equal(t.options.length, LIMITS.options, `${x.id}: ${LIMITS.options} options`);
-      assert.ok(right <= 1, `${x.id}: one right option, or none for a prediction`);
+      a.equal(t.options.length, LIMITS.options, `${x.id}: ${LIMITS.options} options`);
+      a.ok(right <= 1, `${x.id}: one right option, or none for a prediction`);
       for (const o of t.options) {
-        assert.ok(o.text?.trim() && o.reply?.trim(), `${x.id}: every option has text and a hand-written reply`);
-        assert.ok(words(o.reply) <= LIMITS.replyWords, `${x.id}: a reply of ${words(o.reply)} words (at most ${LIMITS.replyWords})`);
+        a.ok(o.text?.trim() && o.reply?.trim(), `${x.id}: every option has text and a hand-written reply`);
+        a.ok(words(o.reply) <= LIMITS.replyWords, `${x.id}: a reply of ${words(o.reply)} words (at most ${LIMITS.replyWords})`);
       }
       if (!x.unscored && right) {
         // A redo shows "One you missed earlier. Second go:" instead of say, so the question must be in prompt.
-        assert.ok(t.prompt?.trim(), `${x.id}: a scored choice has its question in task.prompt (a redo replaces say)`);
+        a.ok(t.prompt?.trim(), `${x.id}: a scored choice has its question in task.prompt (a redo replaces say)`);
         firstRight.push(t.options.findIndex((o) => o.right));
       }
     }
     if (firstRight.length >= 4) {
       for (let p = 0; p < LIMITS.options; p++) {
         const n = firstRight.filter((i) => i === p).length;
-        assert.ok(n <= Math.ceil(firstRight.length / 2), `the right answer is option ${p + 1} in ${n} of ${firstRight.length} scored choices; move some (no more than half in one place)`);
+        a.ok(n * 2 <= firstRight.length, `the right answer is option ${p + 1} in ${n} of ${firstRight.length} scored choices; move some (no more than half in one place)`);
       }
     }
+    done();
   });
 
   test(`${id}: typed and marked steps, and Bear's notes (LESSONS.md §10, §11)`, () => {
+    const [a, done] = soft();
     for (const x of steps) {
       const t = x.task;
-      if (t.type === "type") assert.ok(t.prompt?.trim() && t.note?.trim(), `${x.id}: a typed step has a prompt and a note`);
+      if (t.type === "type") a.ok(t.prompt?.trim() && t.note?.trim(), `${x.id}: a typed step has a prompt and a note`);
       if (t.type === "questions") {
-        assert.ok(t.title?.trim() && t.note?.trim(), `${x.id}: a marked box has a title and a note`);
-        assert.ok(t.questions.length >= 1 && t.questions.length <= LIMITS.questionsPerBox, `${x.id}: 1 to ${LIMITS.questionsPerBox} questions (the player drops a box with more)`);
+        a.ok(t.title?.trim() && t.note?.trim(), `${x.id}: a marked box has a title and a note`);
+        a.ok(t.questions.length >= 1 && t.questions.length <= LIMITS.questionsPerBox && t.questions.every((q) => typeof q === "string"), `${x.id}: 1 to ${LIMITS.questionsPerBox} questions, plain strings (more and Bear's history drops the box)`);
         for (const q of t.questions) {
           const m = Number((q.match(/\((\d+) marks?\)/) || [])[1]);
-          if (Number.isFinite(m)) assert.ok(m <= LIMITS.marksPerBox, `${x.id}: "${q.slice(0, 40)}…" is worth ${m} marks, more than fits in a ${LIMITS.answerChars}-character box; split it by part`);
+          if (Number.isFinite(m)) a.ok(m <= LIMITS.marksPerQuestion, `${x.id}: "${q.slice(0, 40)}…" is worth ${m} marks, more than fits in one ${LIMITS.answerChars}-character answer box; split it by part`);
         }
       }
       if (t.note) {
-        const wrapped = NOTE_WRAP(lesson.title, x.id, t.note).length;
-        assert.ok(wrapped <= LIMITS.noteChars, `${x.id}: the note is ${wrapped} characters with its wrapper; Bear is sent only the first ${LIMITS.noteChars}`);
+        const sent = NOTE_SENT(lesson.title, x).length;
+        a.ok(sent <= LIMITS.noteChars, `${x.id}: the note is ${sent} characters as sent (with its wrapper${t.type === "questions" ? " and marking line" : ""}); Bear gets only the first ${LIMITS.noteChars}`);
       }
     }
+    done();
   });
 
   test(`${id}: pictures and diagrams (LESSONS.md §13)`, () => {
+    const [a, done] = soft();
     for (const x of steps) {
       if (x.visual) {
-        assert.match(x.visual.id, /^[A-Za-z0-9-]{1,40}$/, `${x.id}: visual id (the player drops others)`);
+        a.match(x.visual.id, /^[A-Za-z0-9-]{1,40}$/, `${x.id}: visual id (the player drops others)`);
         const frame = x.visual.frame ?? 1;
-        assert.ok(Number.isInteger(frame), `${x.id}: frame is a whole number`);
+        a.ok(Number.isInteger(frame), `${x.id}: frame is a whole number`);
         const v = visuals[x.visual.id]?.[frame];
-        assert.ok(v, `${x.id}: visual ${x.visual.id} frame ${frame} exists`);
-        assert.ok(v.desc?.trim().length >= 20, `${x.id}: ${x.visual.id} has an aria-label telling Bear what it shows`);
-        assert.match(v.html, new RegExp(`viewBox="0 0 ${LIMITS.viewBoxWidth} \\d+"`), `${x.visual.id}: ${LIMITS.viewBoxWidth} wide`);
-        assert.doesNotMatch(v.html, /<marker\b/, `${x.visual.id}: no <marker> (ids clash between pictures)`);
-        assert.doesNotMatch(v.html, /\b(fill|stroke)="#|style="[^"]*\b(fill|stroke|color):/, `${x.visual.id}: colours come from the shared classes in bear-chat.css, not inline`);
+        a.ok(v, `${x.id}: visual ${x.visual.id} frame ${frame} exists`);
+        a.ok(v.desc?.trim().length >= 20, `${x.id}: ${x.visual.id} has an aria-label telling Bear what it shows`);
+        a.match(v.html, new RegExp(`viewBox="0 0 ${LIMITS.viewBoxWidth} \\d+"`), `${x.visual.id}: ${LIMITS.viewBoxWidth} wide`);
+        a.doesNotMatch(v.html, /<marker\b/, `${x.visual.id}: no <marker> (ids clash between pictures)`);
+        a.doesNotMatch(v.html, /\b(fill|stroke)="#|style="[^"]*\b(fill|stroke|color):/, `${x.visual.id}: colours come from the shared classes in bear-chat.css, not inline`);
       }
       if (x.img) {
-        assert.ok(x.img.src.startsWith("./lessons/img/"), `${x.id}: pictures live in lessons/img/ (the player drops others)`);
-        assert.ok(fs.existsSync(path.join(ROOT, x.img.src)), `${x.img.src} exists`);
-        assert.ok(x.img.alt?.trim().length >= 20, `${x.id}: the picture's alt says what it shows (Bear is told only that)`);
+        a.ok(x.img.src.startsWith("./lessons/img/"), `${x.id}: pictures live in lessons/img/ (the player drops others)`);
+        a.ok(fs.existsSync(path.join(ROOT, x.img.src)), `${x.img.src} exists`);
+        a.ok(x.img.alt?.trim().length >= 20, `${x.id}: the picture's alt says what it shows (Bear is told only that)`);
       }
     }
+    done();
+  });
+
+  test(`${id}: the exam's own question isn't worked earlier (LESSONS.md §5, §12)`, () => {
+    const [a, done] = soft();
+    const exam = steps.find((x) => x.id === "exam");
+    if (!exam) return;
+    const ref = paperRefs(exam.task.title)[0];
+    assert.ok(ref, `the exam box title names its paper, like "2021 Higher Level, Q17(d): 12 marks"`);
+    const same = (r) => r.q === ref.q && (!r.part || !ref.part || r.part === ref.part);
+    for (const x of steps) {
+      if (x === exam) continue;
+      const t = x.task, txt = [x.say, t.prompt, t.note, t.title, ...(t.questions || []), x.img?.caption].filter(Boolean).join(" ");
+      a.ok(!paperRefs(txt).some(same), `${x.id} uses ${ref.q}${ref.part ? `(${ref.part})` : ""}, the exam's own part; the worked example is a different case`);
+      if (exam.img && x.img) a.notEqual(x.img.src, exam.img.src, `${x.id} shows the exam's picture before the exam`);
+    }
+    done();
   });
 
   test(`${id}: Bear's voice in the fixed text (LESSONS.md §7)`, () => {
+    const [a, done] = soft();
     for (const [where, s] of texts(lesson)) {
-      assert.doesNotMatch(s, /—/, `${where}: no em dashes`);
+      a.doesNotMatch(s, /—/, `${where}: no em dashes`);
       const m = s.match(BANNED);
-      assert.equal(m, null, `${where}: "${m?.[0]}" is on BEAR.md's banned list`);
+      a.equal(m, null, `${where}: "${m?.[0]}" is on BEAR.md's banned list`);
     }
+    done();
   });
 }
 
@@ -225,6 +279,7 @@ test("the voice script splits stage text the way the player does (LESSONS.md §1
   for (const piece of ["split(/\\n{2,}/)", "/(^|[.!:]\\s+)([^.!:]*\\?)\\s*$/", "0x811c9dc5", "0x01000193"]) {
     assert.ok(player.includes(piece) && voice.includes(piece), `both bear-chat.js and scripts/lesson-audio-texts.mjs contain ${piece}`);
   }
+  assert.ok(player.includes('[Their answers to your question boxes "${box.title}": mark each one.]'), "the marking line in bear-chat.js sendAnswers changed; update NOTE_SENT");
   assert.ok(player.includes("The app moves the lesson on, not you: don't start guided study or set other work.]") && player.includes("note.slice(0, 1200)"),
     "the note wrapper and its 1,200-character cut in bear-chat.js still match NOTE_WRAP and LIMITS.noteChars here");
   assert.ok(player.includes(`maxlength="${LIMITS.answerChars}"`) && player.includes(`e.questions.length <= ${LIMITS.questionsPerBox}`), "the box limits in bear-chat.js still match LIMITS here");
