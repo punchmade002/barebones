@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A block on a slope at angle theta with weight mg, components mg sin theta down the slope and mg cos theta into the slope, and normal reaction N out of the slope.">
+<polygon class="fl" points="80,380 560,380 560,150"/>
+<polygon class="fl" points="293,278 347,252 321,198 267,224"/>
+<line class="a1" x1="307" y1="238" x2="307" y2="348"/>
+<polygon class="s1" points="307,358 302.5,348 311.5,348"/>
+<line class="a2 dash" x1="307" y1="238" x2="269" y2="256"/>
+<polygon class="s2" points="260,260 270.9,259.8 267.1,251.6"/>
+<line class="a2 dash" x1="307" y1="238" x2="350" y2="326"/>
+<polygon class="s2" points="354,335 353.8,324.1 345.7,327.9"/>
+<line class="thin dash" x1="260" y1="260" x2="307" y2="358"/>
+<line class="thin dash" x1="354" y1="335" x2="307" y2="358"/>
+<line class="a3" x1="307" y1="238" x2="264" y2="150"/>
+<polygon class="s3" points="260,141 268.4,148.1 260.3,151.9"/>
+<path class="thin" fill="none" d="M140,380 A60,60 0 0 0 134,354"/>
+<text x="150" y="372" class="sm">θ</text>
+<path class="thin" fill="none" d="M307,293 A55,55 0 0 0 331,287.5"/>
+<text x="313" y="311" class="sm">θ</text>
+<text x="318" y="372">mg</text>
+<text x="230" y="262" text-anchor="end">mg sin θ</text>
+<text x="368" y="345">mg cos θ</text>
+<text x="248" y="138" text-anchor="end">N</text>
+</svg>
