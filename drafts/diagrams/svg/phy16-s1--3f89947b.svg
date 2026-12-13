@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="A sonometer: a string stretched over two bridges on a box, with a pulley and hanger of weights giving tension T, a driver connected to a signal generator, a paper rider at the midpoint and the length l between the bridges.">
+<rect class="fl" x="60" y="215" width="460" height="60"/>
+<rect class="fl" x="60" y="165" width="12" height="50"/>
+<polygon class="fl" points="165,215 180,175 195,215"/>
+<polygon class="fl" points="405,215 420,175 435,215"/>
+<rect class="fl" x="350" y="190" width="40" height="25"/>
+<line class="thin" x1="370" y1="320" x2="370" y2="215"/>
+<rect class="fl" x="330" y="320" width="120" height="45"/>
+<text class="sm" x="390" y="347" text-anchor="middle">signal generator</text>
+<line class="ln" x1="520" y1="235" x2="545" y2="199"/>
+<circle class="fl" cx="545" cy="187" r="12"/>
+<line class="a1" x1="72" y1="175" x2="545" y2="175"/>
+<line class="a1" x1="557" y1="187" x2="557" y2="300"/>
+<rect class="fl" x="537" y="300" width="40" height="12"/>
+<rect class="fl" x="537" y="314" width="40" height="12"/>
+<rect class="fl" x="537" y="328" width="40" height="12"/>
+<polygon class="fl" points="292,175 300,158 308,175"/>
+<line class="thin" x1="180" y1="120" x2="420" y2="120"/>
+<polygon class="solid" points="180,120 190,115 190,125"/>
+<polygon class="solid" points="420,120 410,115 410,125"/>
+<line class="dash" x1="180" y1="123" x2="180" y2="172"/>
+<line class="dash" x1="420" y1="123" x2="420" y2="172"/>
+<text x="300" y="110" text-anchor="middle">length l</text>
+<text x="285" y="152" text-anchor="end">paper rider</text>
+<line class="lead" x1="288" y1="150" x2="296" y2="164"/>
+<text x="110" y="152" text-anchor="middle">bridge</text>
+<line class="lead" x1="125" y1="158" x2="172" y2="192"/>
+<text x="450" y="152">bridge</text>
+<line class="lead" x1="460" y1="158" x2="428" y2="192"/>
+<text x="520" y="112" text-anchor="middle">string</text>
+<line class="lead" x1="520" y1="118" x2="520" y2="174"/>
+<text x="342" y="207" text-anchor="end">driver</text>
+<line class="lead" x1="345" y1="204" x2="350" y2="204"/>
+<text x="595" y="150">pulley</text>
+<line class="lead" x1="590" y1="148" x2="553" y2="180"/>
+<text x="600" y="255">tension T</text>
+<line class="lead" x1="596" y1="252" x2="559" y2="252"/>
+<text x="595" y="326">weights</text>
+<line class="lead" x1="592" y1="322" x2="579" y2="322"/>
+</svg>

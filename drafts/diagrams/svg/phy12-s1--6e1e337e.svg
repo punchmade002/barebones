@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Two stretched slinkies: a transverse pulse whose vibration is at 90 degrees to the direction of travel, and a longitudinal wave of compressions and rarefactions with vibration parallel to the direction of travel.">
+<text class="b" x="20" y="28">Transverse pulse</text>
+<path class="a1" fill="none" d="M60 150H250C285 150 285 90 320 90C355 90 355 150 390 150H620"/>
+<circle class="solid" cx="60" cy="150" r="4"/><circle class="solid" cx="620" cy="150" r="4"/>
+<line class="thin" x1="150" y1="108" x2="150" y2="192"/>
+<polygon class="solid" points="150,102 145,114 155,114"/><polygon class="solid" points="150,198 145,186 155,186"/>
+<text x="150" y="88" text-anchor="middle">direction of vibration</text>
+<text class="sm" x="150" y="218" text-anchor="middle">at 90° to direction of travel</text>
+<line class="thin" x1="430" y1="190" x2="560" y2="190"/><polygon class="solid" points="566,190 554,185 554,195"/>
+<text x="498" y="216" text-anchor="middle">direction of travel</text>
+<line class="dash" x1="20" y1="238" x2="700" y2="238"/>
+<text class="b" x="20" y="268">Longitudinal wave</text>
+<path class="a1" fill="none" d="M80 316V364M100 316V364M120 316V364M138 316V364M154 316V364M168 316V364M180 316V364M190 316V364M198 316V364M206 316V364M214 316V364M222 316V364M232 316V364M246 316V364M266 316V364M290 316V364M316 316V364M342 316V364M364 316V364M380 316V364M392 316V364M402 316V364M410 316V364M418 316V364M426 316V364M434 316V364M444 316V364M458 316V364M478 316V364M502 316V364M528 316V364M554 316V364M576 316V364M596 316V364"/>
+<text x="210" y="294" text-anchor="middle">compression</text>
+<line class="lead" x1="210" y1="298" x2="210" y2="314"/>
+<text x="316" y="394" text-anchor="middle">rarefaction</text>
+<line class="lead" x1="316" y1="368" x2="316" y2="380"/>
+<text x="422" y="294" text-anchor="middle">compression</text>
+<line class="lead" x1="422" y1="298" x2="422" y2="314"/>
+<line class="thin" x1="80" y1="412" x2="190" y2="412"/>
+<polygon class="solid" points="74,412 86,407 86,417"/><polygon class="solid" points="196,412 184,407 184,417"/>
+<text x="206" y="417">direction of vibration (push and pull)</text>
+<line class="thin" x1="500" y1="394" x2="500" y2="394"/>
+<line class="thin" x1="80" y1="436" x2="190" y2="436"/><polygon class="solid" points="196,436 184,431 184,441"/>
+<text x="206" y="441">direction of travel (parallel to vibration)</text>
+</svg>
