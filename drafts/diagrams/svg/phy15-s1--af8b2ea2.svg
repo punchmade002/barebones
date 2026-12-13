@@ -1,0 +1,16 @@
+<svg viewBox="0 0 720 460" role="img" aria-label="A sound ray passing from water into air bends towards the normal, so the incident angle i in water is larger than the refracted angle r in air.">
+<rect class="f1" x="100" y="250" width="520" height="170"/>
+<line class="ln" x1="100" y1="250" x2="620" y2="250"/>
+<line class="dash" x1="360" y1="60" x2="360" y2="420"/>
+<text x="366" y="70">normal</text>
+<line class="a1" x1="230" y1="359" x2="360" y2="250"/>
+<polygon class="s1" points="295,304 289,317 281,308"/>
+<line class="a2" x1="360" y1="250" x2="418" y2="90"/>
+<polygon class="s2" points="418,90 413,104 405,101"/>
+<path class="thin" d="M360,300 A50,50 0 0 1 322,282"/>
+<text x="316" y="318">i</text>
+<path class="thin" d="M360,200 A50,50 0 0 1 377,203"/>
+<text x="372" y="186">r</text>
+<text x="570" y="150" class="b">air</text>
+<text x="560" y="350" class="b">water</text>
+</svg>

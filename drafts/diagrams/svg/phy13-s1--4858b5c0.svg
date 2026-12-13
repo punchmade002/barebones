@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="A ray passing from air into glass, bending towards the normal, with a weak reflected ray, the normal and the angles i and r.">
+<rect class="f1" x="80" y="230" width="460" height="180"/>
+<line class="ln" x1="80" y1="230" x2="540" y2="230"/>
+<line class="thin dash" x1="300" y1="60" x2="300" y2="400"/>
+<line class="a4" x1="162" y1="114" x2="300" y2="230"/>
+<polygon class="s4" points="201.1,154.9 215.7,159.3 208.9,145.7"/>
+<line class="thin" x1="300" y1="230" x2="438" y2="114"/>
+<polygon class="solid" points="377.5,172.9 384.3,159.3 369.7,163.7"/>
+<line class="a4" x1="300" y1="230" x2="392" y2="385"/>
+<polygon class="s4" points="343.8,315.7 356.2,324.6 354.2,309.5"/>
+<path class="thin" fill="none" d="M300 180 A50 50 0 0 0 261.7 197.9"/>
+<path class="thin" fill="none" d="M300 280 A50 50 0 0 0 325.6 273"/>
+<text x="262" y="166">i</text>
+<text x="320" y="304">r</text>
+<text x="300" y="50" text-anchor="middle">normal</text>
+<text x="40" y="100">incident ray</text><line class="lead" x1="110" y1="106" x2="183" y2="132"/>
+<text x="470" y="96">reflected ray</text><text class="sm mu" x="470" y="114">(weak)</text><line class="lead" x1="466" y1="92" x2="418" y2="131"/>
+<text x="440" y="370">refracted ray</text><line class="lead" x1="436" y1="366" x2="380" y2="358"/>
+<text x="560" y="235">boundary</text>
+<text x="560" y="190">air</text>
+<text x="560" y="300">glass</text>
+</svg>

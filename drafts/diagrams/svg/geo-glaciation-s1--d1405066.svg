@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 650" role="img" aria-label="A corrie in cross-section with a steep back wall, rock lip and tarn, and a plan view of the bowl-shaped hollow.">
+<text class="b" x="20" y="28">Cross-section</text>
+<path class="fl" d="M40,70 L70,72 C100,120 130,170 140,220 C145,262 200,275 260,270 C300,268 320,235 345,228 C380,225 440,290 560,345 L560,380 L40,380 Z"/>
+<path class="f1" d="M143,245 L316,245 C300,262 280,270 260,270 C200,275 150,262 143,245 Z"/>
+<text x="240" y="110">steep back wall</text>
+<line class="lead" x1="236" y1="106" x2="116" y2="143"/>
+<text x="400" y="190">rock lip (threshold)</text>
+<line class="lead" x1="396" y1="186" x2="347" y2="226"/>
+<text x="205" y="205">tarn</text>
+<line class="lead" x1="218" y1="211" x2="225" y2="254"/>
+<text class="b" x="20" y="425">Plan view</text>
+<path class="fl" d="M300,450 A90,80 0 0 0 300,610 Z"/>
+<ellipse class="f1 thin" cx="255" cy="530" rx="35" ry="28"/>
+<line class="dash" x1="300" y1="450" x2="300" y2="610"/>
+<text x="20" y="535">steep back wall</text>
+<line class="lead" x1="120" y1="531" x2="212" y2="531"/>
+<text x="350" y="480">rock lip (threshold)</text>
+<line class="lead" x1="346" y1="476" x2="300" y2="490"/>
+<text x="350" y="570">tarn</text>
+<line class="lead" x1="346" y1="566" x2="280" y2="545"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="An esker: a plan view of a long winding ridge, and a cross-section of the ridge showing layers of sorted sand and gravel.">
+<text class="b" x="20" y="28">Plan view</text>
+<path class="a3" fill="none" stroke-width="14" d="M40,150 C120,60 180,170 260,110 S400,40 470,110 S560,170 600,90"/>
+<text x="620" y="165">esker ridge</text>
+<line class="lead" x1="640" y1="150" x2="598" y2="100"/>
+<text class="b" x="20" y="215">Cross-section</text>
+<path class="fl" d="M200,360 C260,350 280,250 360,250 C440,250 460,350 520,360 Z"/>
+<path class="thin" fill="none" d="M232,357 C285,335 300,280 360,280 C420,280 435,335 488,357"/>
+<path class="thin" fill="none" d="M268,354 C300,330 318,308 360,308 C402,308 420,330 452,354"/>
+<line class="ln" x1="40" y1="360" x2="680" y2="360"/>
+<text x="540" y="290">sorted sand</text>
+<text x="540" y="308">and gravel</text>
+<line class="lead" x1="536" y1="298" x2="410" y2="296"/>
+<circle class="solid" cx="410" cy="296" r="3"/>
+<text x="290" y="230">esker ridge</text>
+<line class="lead" x1="350" y1="236" x2="358" y2="262"/>
+<text class="mu" x="40" y="385">ground</text>
+</svg>

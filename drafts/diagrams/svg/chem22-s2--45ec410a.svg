@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="A hydrogen fuel cell with hydrogen entering at the anode, oxygen at the cathode, electrons flowing from anode to cathode through an external circuit with a load, and water leaving at the cathode side, with the half-equation beside each electrode.">
+<path class="fl" d="M460,340 L230,340 L230,130 L490,130 L490,340 L480,340"/>
+<rect class="f1" x="290" y="132" width="140" height="206"/>
+<rect class="fl" x="270" y="140" width="20" height="190"/>
+<rect class="fl" x="430" y="140" width="20" height="190"/>
+<text x="360" y="240" text-anchor="middle" class="sm mu">electrolyte</text>
+<path class="ln" d="M280,140 L280,80 L330,80"/>
+<path class="ln" d="M390,80 L440,80 L440,140"/>
+<rect class="fl" x="330" y="64" width="60" height="32"/>
+<text x="360" y="85" text-anchor="middle">load</text>
+<polygon class="solid" points="316,80 306,76 306,84"/>
+<polygon class="solid" points="426,80 416,76 416,84"/>
+<text x="296" y="68" class="sm">e⁻</text>
+<text x="408" y="68" class="sm">e⁻</text>
+<text x="360" y="36" text-anchor="middle" class="sm">electrons flow from anode to cathode</text>
+<line class="ln" x1="120" y1="170" x2="224" y2="170"/>
+<polygon class="solid" points="230,170 220,166 220,174"/>
+<text x="40" y="160">H₂ in</text>
+<line class="ln" x1="620" y1="170" x2="496" y2="170"/>
+<polygon class="solid" points="490,170 500,166 500,174"/>
+<text x="620" y="160">O₂ in</text>
+<line class="ln" x1="470" y1="300" x2="470" y2="388"/>
+<polygon class="solid" points="470,396 466,386 474,386"/>
+<text x="470" y="418" text-anchor="middle">water (H₂O) out</text>
+<text x="20" y="226" class="b">anode</text>
+<line class="lead" x1="70" y1="222" x2="269" y2="222"/>
+<text x="20" y="252" class="sm">2H₂ → 4H⁺ + 4e⁻</text>
+<text x="505" y="226" class="b">cathode</text>
+<line class="lead" x1="503" y1="222" x2="451" y2="222"/>
+<text x="505" y="252" class="sm">O₂ + 4H⁺ + 4e⁻ → 2H₂O</text>
+</svg>

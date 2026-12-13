@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Plane wavefronts meeting a boundary at an angle and bending, with wavefronts closer together in the second medium, shown with the incident ray, refracted ray, normal and angles i and r.">
+<rect class="f1" x="40" y="250" width="500" height="190"/>
+<line class="ln" x1="40" y1="250" x2="540" y2="250"/>
+<line class="thin dash" x1="280" y1="120" x2="280" y2="420"/>
+<g class="thin">
+<polyline points="273.1,134.3 176,250 157.1,261.2" fill="none"/>
+<polyline points="303.9,159.6 228,250 170.4,284.2" fill="none"/>
+<polyline points="334,185.6 280,250 183.7,307.2" fill="none"/>
+<polyline points="364.8,210.9 332,250 197.8,329.7" fill="none"/>
+<polyline points="395.9,237 385,250 211.3,353.2" fill="none"/>
+</g>
+<line class="a4" x1="150" y1="141" x2="280" y2="250"/>
+<polygon class="s4" points="192.6,184.5 207.2,188.9 200.4,175.3"/>
+<line class="a4" x1="280" y1="250" x2="372" y2="405"/>
+<polygon class="s4" points="334,352.9 346.4,361.8 344.4,346.7"/>
+<path class="thin" fill="none" d="M280 200 A50 50 0 0 0 241.7 217.9"/>
+<path class="thin" fill="none" d="M280 300 A50 50 0 0 0 305.6 293"/>
+<text x="244" y="186">i</text>
+<text x="300" y="322">r</text>
+<text x="30" y="112">incident ray</text><line class="lead" x1="100" y1="118" x2="168" y2="156"/>
+<text x="440" y="380">refracted ray</text><line class="lead" x1="436" y1="376" x2="362" y2="378"/>
+<text x="280" y="108" text-anchor="middle">normal</text>
+<text x="556" y="255">boundary</text>
+<text x="560" y="180">air</text>
+<text x="560" y="350">glass</text>
+<text x="30" y="400">wavefronts</text><line class="lead" x1="100" y1="394" x2="206" y2="358"/>
+<text class="sm mu" x="30" y="418">closer together in glass</text>
+</svg>

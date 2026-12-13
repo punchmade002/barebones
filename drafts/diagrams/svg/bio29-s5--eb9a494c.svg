@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 320" role="img" aria-label="Longitudinal section of a vein showing an open valve letting blood flow towards the heart and a closed valve whose filled pockets block backflow.">
+<text x="215" y="55" text-anchor="middle">Open valve: blood flows to the heart</text>
+<text x="525" y="55" text-anchor="middle">Closed valve: backflow blocked</text>
+<rect x="60" y="100" width="580" height="18" class="fl"/>
+<rect x="60" y="220" width="580" height="18" class="fl"/>
+<path d="M430,118 C450,160 490,168 520,169 Q542,145 548,118 Z" class="f4"/>
+<path d="M430,220 C450,178 490,170 520,169 Q542,193 548,220 Z" class="f4"/>
+<path d="M520,169 Q542,145 548,118 M520,169 Q542,193 548,220" class="thin"/>
+<path d="M150,118 C175,140 205,148 235,148" class="ln"/>
+<path d="M150,220 C175,198 205,190 235,190" class="ln"/>
+<path d="M430,118 C450,160 490,168 520,169" class="ln"/>
+<path d="M430,220 C450,178 490,170 520,169" class="ln"/>
+<line x1="75" y1="169" x2="318" y2="169" class="a4"/>
+<polygon points="330,169 316,162 316,176" class="s4"/>
+<line x1="345" y1="169" x2="410" y2="169" class="a4"/>
+<polygon points="422,169 408,162 408,176" class="s4"/>
+<line x1="640" y1="169" x2="558" y2="169" class="a2"/>
+<polygon points="548,169 562,162 562,176" class="s2"/>
+<text x="598" y="200" text-anchor="middle" class="sm">backflow</text>
+<line x1="90" y1="284" x2="90" y2="239" class="lead"/>
+<text x="90" y="302" text-anchor="middle">wall</text>
+<line x1="191" y1="284" x2="191" y2="197" class="lead"/>
+<text x="191" y="302" text-anchor="middle">valve</text>
+<line x1="360" y1="284" x2="360" y2="186" class="lead"/>
+<text x="360" y="302" text-anchor="middle">lumen</text>
+<line x1="471" y1="284" x2="471" y2="181" class="lead"/>
+<text x="471" y="302" text-anchor="middle">valve</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 540" role="img" aria-label="Long narrow longitudinal section of a root with a root cap at the rounded tip, a meristematic region of small dividing cells, a region of root hairs and a central xylem and vascular core.">
+<path d="M310,40 L310,448 M410,40 L410,448" class="ln"/>
+<path d="M310,40 Q335,30 360,40 T410,40" class="thin"/>
+<rect x="353" y="40" width="14" height="345" class="f1"/>
+<path d="M345,40 L345,385 M375,40 L375,385" class="thin"/>
+<path d="M310,400 L410,400 M310,410 L410,410 M310,420 L410,420 M310,430 L410,430 M310,440 L410,440 M320,390 L320,448 M330,390 L330,448 M340,390 L340,448 M350,390 L350,448 M360,390 L360,448 M370,390 L370,448 M380,390 L380,448 M390,390 L390,448 M400,390 L400,448" class="thin"/>
+<line x1="310" y1="390" x2="410" y2="390" class="dash"/>
+<path d="M310,448 C310,492 335,512 360,512 C385,512 410,492 410,448 Z" class="fl"/>
+<g class="thin">
+<path d="M310,150 Q296,147 276,156 M310,166 Q298,163 282,172 M310,182 Q294,179 272,188 M310,198 Q297,195 280,204 M310,214 Q295,211 274,220 M310,230 Q298,227 282,236 M310,246 Q294,243 272,252 M310,262 Q296,259 278,268 M310,278 Q297,275 280,284"/>
+<path d="M410,150 Q424,147 444,156 M410,166 Q422,163 438,172 M410,182 Q426,179 448,188 M410,198 Q423,195 440,204 M410,214 Q425,211 446,220 M410,230 Q422,227 438,236 M410,246 Q426,243 448,252 M410,262 Q424,259 442,268 M410,278 Q423,275 440,284"/>
+<path d="M262,150 L254,150 L254,284 L262,284"/>
+</g>
+<text x="244" y="222" text-anchor="end">region of root hairs</text>
+<text x="282" y="412" text-anchor="end">meristematic region</text>
+<text x="282" y="428" text-anchor="end" class="sm">(dividing cells)</text>
+<line x1="287" y1="420" x2="314" y2="420" class="lead"/>
+<text x="480" y="92">xylem/vascular core</text>
+<line x1="475" y1="88" x2="368" y2="98" class="lead"/>
+<text x="480" y="226">root hairs</text>
+<line x1="475" y1="222" x2="449" y2="221" class="lead"/>
+<text x="480" y="500">root cap</text>
+<line x1="475" y1="496" x2="395" y2="496" class="lead"/>
+</svg>

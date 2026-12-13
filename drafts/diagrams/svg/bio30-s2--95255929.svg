@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 580" role="img" aria-label="A whole plant with an arrow tracing water from soil water through a root hair, cortex, root xylem, stem xylem and leaf vein, then in an enlarged leaf section through a mesophyll cell, air space and stoma into the air.">
+<rect x="20" y="360" width="340" height="200" class="f2"/>
+<line x1="20" y1="360" x2="360" y2="360" class="ln"/>
+<path d="M156,215 C130,175 80,165 48,180 C78,220 125,230 156,215 Z" class="fl"/>
+<path d="M184,150 C220,95 300,85 345,125 C300,160 230,170 184,150 Z" class="fl"/>
+<path d="M184,150 Q270,115 345,125" class="thin"/>
+<path d="M156,360 L156,125 Q172,108 184,140 L184,360" class="ln"/>
+<path d="M140,360 L200,360 L200,522 C200,545 186,556 170,556 C154,556 140,545 140,522 Z" class="fl"/>
+<rect x="164" y="150" width="12" height="210" class="f1"/>
+<rect x="163" y="360" width="14" height="170" class="f1"/>
+<path d="M140,410 L110,414 M140,428 L114,432 M140,446 L108,450 M140,464 L112,468 M140,482 L110,486 M140,500 L114,504" class="thin"/>
+<path d="M50,446 L170,446 L170,152 L184,151 Q270,115 333,123" class="a1"/>
+<polygon points="170,140 163,156 177,156" class="s1"/>
+<polygon points="345,125 330,131 332,117" class="s1"/>
+<text x="20" y="470" class="sm">soil water</text>
+<line x1="45" y1="457" x2="52" y2="449" class="lead"/>
+<text x="20" y="535" class="sm">root hair</text>
+<line x1="50" y1="524" x2="112" y2="504" class="lead"/>
+<text x="20" y="388" class="b">osmosis</text>
+<line x1="62" y1="393" x2="111" y2="412" class="lead"/>
+<line x1="78" y1="392" x2="150" y2="404" class="lead"/>
+<text x="235" y="429" class="sm">cortex</text>
+<line x1="231" y1="425" x2="191" y2="425" class="lead"/>
+<text x="235" y="489" class="sm">root xylem</text>
+<line x1="231" y1="485" x2="178" y2="485" class="lead"/>
+<text x="235" y="304" class="sm">stem xylem</text>
+<line x1="231" y1="300" x2="178" y2="300" class="lead"/>
+<path d="M345,118 L380,55 M345,132 L380,335" class="dash"/>
+<path d="M380,55 L600,55 L600,335 L380,335 Z" class="dash"/>
+<rect x="390" y="70" width="200" height="18" class="fl"/>
+<rect x="390" y="272" width="96" height="22" class="fl"/>
+<rect x="534" y="272" width="56" height="22" class="fl"/>
+<ellipse cx="494" cy="283" rx="8" ry="12" class="fl"/>
+<ellipse cx="526" cy="283" rx="8" ry="12" class="fl"/>
+<circle cx="410" cy="105" r="16" class="fl"/>
+<circle cx="410" cy="105" r="7" class="f1"/>
+<circle cx="450" cy="175" r="28" class="fl"/>
+<circle cx="555" cy="170" r="24" class="fl"/>
+<circle cx="425" cy="240" r="20" class="fl"/>
+<line x1="418" y1="119" x2="433" y2="138" class="a1"/>
+<polygon points="440,147 428,141 437,134" class="s1"/>
+<line x1="472" y1="198" x2="494" y2="220" class="a2"/>
+<polygon points="502,228 490,223 497,216" class="s2"/>
+<line x1="535" y1="190" x2="521" y2="211" class="a2"/>
+<polygon points="514,220 526,214 516,207" class="s2"/>
+<line x1="510" y1="236" x2="510" y2="340" class="a2"/>
+<polygon points="510,352 503,338 517,338" class="s2"/>
+<text x="392" y="42" class="sm">leaf vein</text>
+<line x1="410" y1="48" x2="410" y2="92" class="lead"/>
+<text x="612" y="175" class="sm">mesophyll cell</text>
+<line x1="608" y1="171" x2="580" y2="171" class="lead"/>
+<text x="612" y="225" class="b sm">evaporation</text>
+<line x1="608" y1="221" x2="528" y2="203" class="lead"/>
+<text x="612" y="266" class="sm">air space</text>
+<line x1="608" y1="262" x2="565" y2="248" class="lead"/>
+<text x="612" y="316" class="sm">stoma</text>
+<line x1="608" y1="312" x2="519" y2="292" class="lead"/>
+<text x="612" y="350" class="b sm">diffusion</text>
+<line x1="608" y1="346" x2="513" y2="330" class="lead"/>
+<text x="535" y="378" class="sm">air</text>
+<line x1="535" y1="368" x2="514" y2="356" class="lead"/>
+</svg>

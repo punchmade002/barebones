@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Cross-section of a floodplain showing layers of alluvium, levees either side of a raised channel.">
+<path class="fl" d="M40,160 Q80,200 110,266 L280,268 Q300,262 306,238 Q312,232 322,236 L328,250 L392,250 L398,236 Q408,232 414,238 Q420,262 440,268 L610,266 Q640,200 680,160 L680,345 L40,345 Z"/>
+<line class="thin" x1="110" y1="294" x2="610" y2="294"/>
+<line class="thin" x1="110" y1="320" x2="610" y2="320"/>
+<path class="f1" d="M328,240 L392,240 L392,250 L328,250 Z"/>
+<line class="a1" x1="328" y1="240" x2="392" y2="240"/>
+<text x="360" y="150" text-anchor="middle">raised channel</text>
+<line class="lead" x1="360" y1="158" x2="360" y2="243"/>
+<text x="130" y="215">levees</text>
+<line class="lead" x1="172" y1="219" x2="306" y2="238"/>
+<text x="500" y="215">levees</text>
+<line class="lead" x1="498" y1="219" x2="414" y2="238"/>
+<text x="520" y="250">floodplain</text>
+<line class="lead" x1="560" y1="256" x2="560" y2="266"/>
+<text x="360" y="395" text-anchor="middle">alluvium layers</text>
+<line class="lead" x1="360" y1="380" x2="360" y2="307"/>
+</svg>

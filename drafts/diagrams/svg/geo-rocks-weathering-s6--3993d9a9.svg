@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Left, a plan view of a deflation hollow with wind blowing across it. Right, a cross-section of a desert pavement of closely packed stones on finer material.">
+<text class="b" x="190" y="88" text-anchor="middle">Plan view</text>
+<text class="b" x="540" y="88" text-anchor="middle">Cross-section</text>
+<rect class="thin" fill="none" x="40" y="100" width="300" height="230"/>
+<path class="f2" d="M110,215 Q120,150 195,145 Q275,150 285,215 Q280,280 195,285 Q120,285 110,215 Z"/>
+<path class="ln" fill="none" d="M110,215 Q120,150 195,145 Q275,150 285,215 Q280,280 195,285 Q120,285 110,215 Z"/>
+<path class="dash" fill="none" d="M150,215 Q158,180 197,178 Q245,182 250,215 Q244,250 197,252 Q155,250 150,215 Z"/>
+<text class="sm" x="50" y="188">wind</text>
+<line class="thin" x1="50" y1="200" x2="92" y2="200"/>
+<polygon class="solid" points="102,200 91,195 91,205"/>
+<line class="thin" x1="50" y1="220" x2="92" y2="220"/>
+<polygon class="solid" points="102,220 91,215 91,225"/>
+<line class="thin" x1="50" y1="240" x2="92" y2="240"/>
+<polygon class="solid" points="102,240 91,235 91,245"/>
+<text x="190" y="375" text-anchor="middle">deflation hollow</text>
+<line class="lead" x1="190" y1="360" x2="195" y2="268"/>
+<path class="fl" d="M400,230 L680,230 L680,330 L400,330 Z"/>
+<g class="f2 thin">
+<ellipse cx="411" cy="223" rx="11" ry="7"/><ellipse cx="433" cy="224" rx="11" ry="6"/><ellipse cx="455" cy="223" rx="11" ry="7"/><ellipse cx="477" cy="224" rx="11" ry="6"/><ellipse cx="499" cy="223" rx="11" ry="7"/><ellipse cx="521" cy="224" rx="11" ry="6"/><ellipse cx="543" cy="223" rx="11" ry="7"/><ellipse cx="565" cy="224" rx="11" ry="6"/><ellipse cx="587" cy="223" rx="11" ry="7"/><ellipse cx="609" cy="224" rx="11" ry="6"/><ellipse cx="631" cy="223" rx="11" ry="7"/><ellipse cx="653" cy="224" rx="11" ry="6"/><ellipse cx="672" cy="223" rx="8" ry="7"/>
+</g>
+<text x="540" y="160" text-anchor="middle">desert pavement</text>
+<line class="lead" x1="540" y1="168" x2="543" y2="214"/>
+</svg>

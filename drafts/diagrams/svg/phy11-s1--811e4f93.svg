@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A beaker of water with a crystal at one side heated from below, with arrows showing warm water rising above the heat and cool water falling at the opposite side.">
+<rect class="f1" x="232" y="130" width="216" height="170"/>
+<path class="ln" d="M230 90 L230 300 L450 300 L450 90"/>
+<rect class="solid" x="257" y="290" width="10" height="10"/>
+<path class="a4" d="M262 264 L262 168 Q262 150 280 150 L350 150"/>
+<polygon class="s4" points="256,216 262,202 268,216"/>
+<path class="a1" d="M350 150 L430 150 Q448 150 448 168 L448 262 Q448 280 430 280 L300 280"/>
+<polygon class="s1" points="400,144 414,150 400,156"/>
+<polygon class="s1" points="442,206 448,220 454,206"/>
+<polygon class="s1" points="356,274 342,280 356,286"/>
+<path class="f2 a2" d="M262 346 Q244 326 262 304 Q280 326 262 346 Z"/>
+<rect class="fl" x="250" y="346" width="24" height="44"/>
+<rect class="fl" x="234" y="390" width="56" height="8"/>
+<text x="200" y="204" text-anchor="end">rising warm water</text><line class="lead" x1="204" y1="200" x2="258" y2="200"/>
+<text x="200" y="296" text-anchor="end">crystal</text><line class="lead" x1="204" y1="292" x2="255" y2="293"/>
+<text x="200" y="340" text-anchor="end">heat</text><line class="lead" x1="204" y1="336" x2="248" y2="336"/>
+<text x="520" y="214">falling cool water</text><line class="lead" x1="516" y1="210" x2="454" y2="214"/>
+</svg>

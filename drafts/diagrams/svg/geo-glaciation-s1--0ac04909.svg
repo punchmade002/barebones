@@ -1,0 +1,14 @@
+<svg viewBox="0 0 720 445" role="img" aria-label="Cross-sections of a V-shaped river valley beside a U-shaped glacial valley, with the truncated spurs cut off by the glacier labelled.">
+<path class="fl" d="M20,95 L170,345 L320,95 L320,380 L20,380 Z"/>
+<path class="fl" d="M390,95 C400,200 440,300 475,345 L615,345 C650,300 690,200 700,95 L700,380 L390,380 Z"/>
+<path class="dash" d="M390,95 L545,345 L700,95"/>
+<text class="b" x="20" y="408">V-shaped valley</text>
+<text class="b" x="390" y="408">U-shaped valley (glacial trough)</text>
+<text x="395" y="50">truncated spur</text>
+<line class="lead" x1="430" y1="56" x2="411" y2="150"/>
+<circle class="solid" cx="411" cy="150" r="3"/>
+<text x="590" y="50">truncated spur</text>
+<line class="lead" x1="640" y1="56" x2="679" y2="150"/>
+<circle class="solid" cx="679" cy="150" r="3"/>
+<text class="sm mu" x="390" y="432">dashed line: the old V-shape</text>
+</svg>

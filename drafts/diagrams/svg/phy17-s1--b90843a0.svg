@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="A metal drawn as a lattice of fixed positive ions with free electrons moving between them, beside an insulator drawn as atoms each with bound electrons close by.">
+<text x="60" y="55" class="b">Metal</text>
+<text x="420" y="55" class="b">Insulator</text>
+<rect class="thin" x="60" y="80" width="235" height="225"/>
+<g class="fl">
+<circle cx="95" cy="110" r="10"/><circle cx="150" cy="110" r="10"/><circle cx="205" cy="110" r="10"/><circle cx="260" cy="110" r="10"/>
+<circle cx="95" cy="165" r="10"/><circle cx="150" cy="165" r="10"/><circle cx="205" cy="165" r="10"/><circle cx="260" cy="165" r="10"/>
+<circle cx="95" cy="220" r="10"/><circle cx="150" cy="220" r="10"/><circle cx="205" cy="220" r="10"/><circle cx="260" cy="220" r="10"/>
+<circle cx="95" cy="275" r="10"/><circle cx="150" cy="275" r="10"/><circle cx="205" cy="275" r="10"/><circle cx="260" cy="275" r="10"/>
+</g>
+<g class="sm b" text-anchor="middle">
+<text x="95" y="114">+</text><text x="150" y="114">+</text><text x="205" y="114">+</text><text x="260" y="114">+</text>
+<text x="95" y="169">+</text><text x="150" y="169">+</text><text x="205" y="169">+</text><text x="260" y="169">+</text>
+<text x="95" y="224">+</text><text x="150" y="224">+</text><text x="205" y="224">+</text><text x="260" y="224">+</text>
+<text x="95" y="279">+</text><text x="150" y="279">+</text><text x="205" y="279">+</text><text x="260" y="279">+</text>
+<text x="232" y="138">−</text><text x="177" y="193">−</text><text x="122" y="248">−</text><text x="232" y="248">−</text><text x="177" y="279">−</text><text x="232" y="193">−</text>
+</g>
+<line class="a1" x1="105" y1="140" x2="138" y2="140"/>
+<polygon class="s1" points="140,140 132,136 132,144"/>
+<line class="a1" x1="215" y1="250" x2="182" y2="250"/>
+<polygon class="s1" points="180,250 188,246 188,254"/>
+<rect class="thin" x="420" y="80" width="240" height="225"/>
+<g class="fl">
+<circle cx="480" cy="140" r="26"/><circle cx="540" cy="140" r="26"/><circle cx="600" cy="140" r="26"/>
+<circle cx="480" cy="240" r="26"/><circle cx="540" cy="240" r="26"/><circle cx="600" cy="240" r="26"/>
+</g>
+<g class="sm b" text-anchor="middle">
+<text x="480" y="144">+</text><text x="540" y="144">+</text><text x="600" y="144">+</text>
+<text x="480" y="244">+</text><text x="540" y="244">+</text><text x="600" y="244">+</text>
+<text x="464" y="130">−</text><text x="524" y="130">−</text><text x="584" y="130">−</text>
+<text x="496" y="152">−</text><text x="556" y="152">−</text><text x="616" y="152">−</text>
+<text x="464" y="230">−</text><text x="524" y="230">−</text><text x="584" y="230">−</text>
+<text x="496" y="252">−</text><text x="556" y="252">−</text><text x="616" y="252">−</text>
+</g>
+<text x="40" y="345">fixed positive ions</text>
+<line class="lead" x1="95" y1="332" x2="95" y2="287"/>
+<text x="190" y="375">free electrons</text>
+<line class="lead" x1="215" y1="362" x2="180" y2="283"/>
+<text x="420" y="350">bound electrons</text>
+<line class="lead" x1="470" y1="336" x2="466" y2="258"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="A roche moutonnee in cross-section with a smooth stoss side facing the ice flow and a rough lee side, and a plan view of parallel striations on bedrock.">
+<text class="b" x="20" y="28">Cross-section</text>
+<path class="fl" d="M40,250 C120,248 180,170 260,150 C300,140 330,140 345,155 L352,185 L342,195 L358,225 L348,235 L362,255 L680,255 L680,290 L40,290 Z"/>
+<line class="a1" x1="100" y1="110" x2="300" y2="110"/>
+<polygon class="s1" points="312,110 300,105 300,115"/>
+<text x="110" y="95">direction of ice flow</text>
+<text x="20" y="165">stoss side</text>
+<text class="sm mu" x="20" y="181">(smooth)</text>
+<line class="lead" x1="80" y1="168" x2="148" y2="205"/>
+<text x="420" y="172">lee side</text>
+<text class="sm mu" x="420" y="188">(rough, plucked)</text>
+<line class="lead" x1="414" y1="168" x2="351" y2="176"/>
+<text class="b" x="20" y="330">Plan view</text>
+<rect class="fl" x="120" y="345" width="480" height="100"/>
+<line class="thin" x1="135" y1="362" x2="585" y2="360"/>
+<line class="thin" x1="150" y1="380" x2="570" y2="381"/>
+<line class="thin" x1="130" y1="398" x2="590" y2="396"/>
+<line class="thin" x1="145" y1="416" x2="575" y2="418"/>
+<line class="thin" x1="135" y1="432" x2="585" y2="431"/>
+<text x="620" y="400">striations</text>
+<line class="lead" x1="614" y1="396" x2="575" y2="397"/>
+<line class="a1" x1="200" y1="465" x2="480" y2="465"/>
+<polygon class="s1" points="492,465 480,460 480,470"/>
+<text x="500" y="470">ice flow</text>
+</svg>
