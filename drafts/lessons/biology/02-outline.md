@@ -127,6 +127,12 @@ water molecules in each box; V3 uses the same counts at the membrane.
   only, across a membrane that holds back the solute; passive, no energy. (Nothing about cell walls yet: that's
   Teach B's prediction.) Student: back to the hook: explains the salted cucumber (where did the salt dissolve to
   make a strong solution, and which way did the water go?).
+- **A4b Diffusion and active transport** (added 2026-12-13, user's call: the rest of bio25.1, not the
+  investigation). V9: three rows, diffusion / osmosis / active transport. Diffusion: high to low concentration, any
+  particle, with or without a membrane, passive. Osmosis: the special case, water only, across a membrane. Active
+  transport: low to high, against the gradient, energy from ATP, carrier proteins (root hair cells and nitrate).
+  Student: a tap-one choice, name the process for kidney-tubule glucose reabsorption (active transport). No model
+  call. Guess: about 2 min, mostly teaching. It also gives A5's trap C (active transport) something to stand on.
 - **A5 Worked example, then spot the traps.** Bear thinks aloud on a new case: a celery cell in cold water, water
   entering. Decisions in order: where is there more solute, so fewer free water molecules? So which way is the net
   flow? Then the sentence shape the 2021 scheme pays, three parts worth 3 marks each: name it osmosis; water moves

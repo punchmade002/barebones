@@ -669,3 +669,5 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .bl-unfold { align-self: center; padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
 .bl-unfold:hover { color: var(--ink); border-color: var(--ink-2); }
 .bl-unfold:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.bl-vis .pump { fill: var(--panel-2); stroke: var(--accent); stroke-width: 2.5; }
+.bl-vis .atp { fill: var(--accent); }

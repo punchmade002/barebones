@@ -196,6 +196,37 @@
     ${T(160, 14, "strong salt solution: fewer free water molecules", "t m")}
     ${T(250, 82, "water", "t m")}${T(250, 96, "leaves", "t m")}`);
 
+  // V9: the three ways across. Diffusion (any particle, many to few, no membrane needed), osmosis (water only, across
+  // a membrane) and active transport (few to many, against the gradient, pumped by a carrier that uses ATP).
+  // A moving sugar or ion (bear-chat.css .trav), like M() for water.
+  const P = (kind, x1, y1, x2, y2, delay = 0, dur = 2.6) => {
+    const style = `style="--dx:${x2 - x1}px;--dy:${y2 - y1}px;animation-delay:${delay}s;animation-duration:${dur}s"`;
+    return kind === "ion" ? `<rect class="salt trav" x="${x1 - 4}" y="${y1 - 4}" width="8" height="8" ${style}/>`
+      : S(x1, y1, 7).replace('class="s"', `class="s trav" ${style}`);
+  };
+  const ion = (x, y) => `<rect class="salt" x="${x - 4}" y="${y - 4}" width="8" height="8"/>`;
+  const V9 = svg(320, 292, "Three ways across, one row each. Diffusion: sugar particles crowded on the left spread to the right, where there are few; no membrane, no energy. Osmosis: water crosses a dashed membrane from the side with more water to the side with less; the sugar stays put; no energy. Active transport: mineral ions are pumped across the membrane from the soil, where there are few, into a root hair cell that already has many, through a carrier protein marked with an energy bolt for ATP.", `
+    ${T(10, 16, "Diffusion", "t", "start")}${T(310, 16, "many → few · no energy", "t m", "end")}
+    <rect class="box" x="10" y="24" width="300" height="58" rx="10"/>
+    ${[[28, 40], [52, 40], [76, 40], [100, 40], [40, 66], [64, 66], [88, 66]].map(([x, y]) => S(x, y, 7)).join("")}${S(238, 40, 7)}${S(284, 66, 7)}
+    ${A(124, 53, 206, 53, "arr-ink")}${P("s", 112, 40, 250, 40, 0)}${P("s", 100, 66, 240, 66, 1.3)}
+
+    ${T(10, 98, "Osmosis", "t", "start")}${T(310, 98, "water only · across a membrane · no energy", "t m", "end")}
+    <rect class="box" x="10" y="106" width="300" height="58" rx="10"/><line class="mem" x1="160" y1="106" x2="160" y2="164"/>
+    ${[[28, 122], [52, 122], [76, 122], [100, 122], [124, 122], [40, 148], [64, 148], [88, 148], [112, 148]].map(([x, y]) => W(x, y)).join("")}
+    ${W(186, 122)}${S(212, 122, 7)}${W(240, 122)}${S(266, 122, 7)}${W(292, 122)}${S(198, 148, 7)}${W(226, 148)}${S(254, 148, 7)}${W(282, 148)}
+    ${A(142, 135, 178, 135, "arr")}${M(134, 135, 188, 135, 0)}${M(134, 135, 188, 135, 1.2)}
+
+    ${T(10, 180, "Active transport", "t", "start")}${T(310, 180, "few → many · uses energy (ATP)", "t m", "end")}
+    <rect class="box" x="10" y="188" width="300" height="58" rx="10"/><line class="mem" x1="160" y1="188" x2="160" y2="246"/>
+    ${ion(56, 204)}${ion(104, 230)}${[[190, 204], [222, 204], [256, 204], [290, 204], [206, 230], [240, 230], [274, 230]].map(([x, y]) => ion(x, y)).join("")}
+    ${A(118, 217, 150, 217, "arr-ink")}${A(170, 217, 186, 217, "arr-ink")}
+    <rect class="pump" x="151" y="208" width="18" height="18" rx="5"/><polygon class="atp" points="162,190 154,201 159,201 156,210 166,198 161,198"/>
+    ${P("ion", 112, 217, 196, 217, 0.4, 2.2)}
+    ${T(85, 262, "soil water: few ions", "t m")}${T(235, 262, "root hair cell: many", "t m")}
+    <g>${W(22, 280)}${T(32, 284, "water", "t m", "start")}${S(84, 280)}${T(96, 284, "sugar", "t m", "start")}${ion(140, 280)}${T(150, 284, "ion", "t m", "start")}
+    <line class="mem" x1="182" y1="272" x2="182" y2="288"/>${T(190, 284, "membrane", "t m", "start")}<rect class="pump" x="254" y="273" width="13" height="13" rx="4"/>${T(272, 284, "pump", "t m", "start")}</g>`);
+
   // Bear can't see the picture: its label is what he's told was shown (bear-chat.js shownNote).
   const pic = (html) => ({ html, desc: html.match(/aria-label="([^"]*)"/)[1] });
   window.BEAR_VISUALS = Object.assign(window.BEAR_VISUALS || {}, {
@@ -207,5 +238,6 @@
     "osmosis-V6": { 1: pic(V6) },
     "osmosis-V7": { 1: pic(V7(1)), 2: pic(V7(2)) },
     "osmosis-V8": { 1: pic(V8) },
+    "osmosis-V9": { 1: pic(V9) },
   });
 })();
