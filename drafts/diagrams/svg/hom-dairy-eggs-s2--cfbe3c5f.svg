@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 360" role="img" aria-label="Flow chart of milk from farm to shop: collection, testing, separation and standardising, homogenisation, heat treatment, packaging, then labelling and distribution.">
+<text x="20" y="54" class="b">Farm</text>
+<rect x="20" y="70" width="150" height="80" class="fl"/>
+<text x="95" y="104" class="b" text-anchor="middle">Collection</text>
+<text x="95" y="124" class="sm" text-anchor="middle">refrigerated tankers</text>
+<line x1="170" y1="110" x2="188" y2="110" class="ln"/>
+<polygon points="200,110 188,105 188,115" class="solid"/>
+<rect x="200" y="70" width="150" height="80" class="fl"/>
+<text x="275" y="104" class="b" text-anchor="middle">Testing</text>
+<text x="275" y="124" class="sm" text-anchor="middle">quality and bacteria</text>
+<line x1="350" y1="110" x2="368" y2="110" class="ln"/>
+<polygon points="380,110 368,105 368,115" class="solid"/>
+<rect x="380" y="70" width="150" height="80" class="fl"/>
+<text x="455" y="96" class="b" text-anchor="middle">Separation and</text>
+<text x="455" y="114" class="b" text-anchor="middle">standardising</text>
+<text x="455" y="134" class="sm" text-anchor="middle">fat set to a level</text>
+<line x1="530" y1="110" x2="548" y2="110" class="ln"/>
+<polygon points="560,110 548,105 548,115" class="solid"/>
+<rect x="560" y="70" width="140" height="80" class="fl"/>
+<text x="630" y="115" class="b" text-anchor="middle">Homogenisation</text>
+<polyline points="630,150 630,195 95,195 95,228" class="ln" fill="none"/>
+<polygon points="95,240 90,228 100,228" class="solid"/>
+<rect x="20" y="240" width="150" height="90" class="fl"/>
+<text x="95" y="270" class="b" text-anchor="middle">Heat treatment</text>
+<text x="95" y="290" class="sm" text-anchor="middle">pasteurisation,</text>
+<text x="95" y="306" class="sm" text-anchor="middle">sterilisation or UHT</text>
+<line x1="170" y1="285" x2="188" y2="285" class="ln"/>
+<polygon points="200,285 188,280 188,290" class="solid"/>
+<rect x="200" y="240" width="150" height="90" class="fl"/>
+<text x="275" y="280" class="b" text-anchor="middle">Packaging</text>
+<text x="275" y="300" class="sm" text-anchor="middle">hygienic filling</text>
+<line x1="350" y1="285" x2="368" y2="285" class="ln"/>
+<polygon points="380,285 368,280 368,290" class="solid"/>
+<rect x="380" y="240" width="150" height="90" class="fl"/>
+<text x="455" y="278" class="b" text-anchor="middle">Labelling and</text>
+<text x="455" y="296" class="b" text-anchor="middle">distribution</text>
+<line x1="530" y1="285" x2="548" y2="285" class="ln"/>
+<polygon points="560,285 548,280 548,290" class="solid"/>
+<text x="572" y="290" class="b">Shop</text>
+</svg>

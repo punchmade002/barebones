@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 320" role="img" aria-label="Four sketches of phagocytosis: a phagocyte approaches a bacterium, surrounds it with membrane extensions, encloses it in a vesicle and digests it with enzymes.">
+<text class="b" x="90" y="55" text-anchor="middle">1 Approach</text>
+<text class="b" x="270" y="55" text-anchor="middle">2 Surround</text>
+<text class="b" x="460" y="55" text-anchor="middle">3 Engulfed</text>
+<text class="b" x="640" y="55" text-anchor="middle">4 Digested</text>
+<!-- arrows -->
+<line class="ln" x1="172" y1="170" x2="200" y2="170"/><polygon class="solid" points="208,170 199,166 199,174"/>
+<line class="ln" x1="342" y1="170" x2="396" y2="170"/><polygon class="solid" points="404,170 395,166 395,174"/>
+<line class="ln" x1="518" y1="170" x2="576" y2="170"/><polygon class="solid" points="584,170 575,166 575,174"/>
+<!-- panel 1 -->
+<circle class="ln fl" cx="80" cy="170" r="45"/>
+<circle class="ln f1" cx="75" cy="165" r="15"/>
+<ellipse class="ln fl" cx="150" cy="170" rx="16" ry="7"/>
+<text class="sm" x="75" y="105" text-anchor="middle">nucleus</text>
+<line class="lead" x1="75" y1="110" x2="75" y2="150"/>
+<text x="60" y="292" text-anchor="middle">phagocyte</text>
+<line class="lead" x1="60" y1="276" x2="62" y2="213"/>
+<text x="150" y="292" text-anchor="middle">bacterium</text>
+<line class="lead" x1="150" y1="276" x2="150" y2="179"/>
+<!-- panel 2 -->
+<circle class="ln fl" cx="255" cy="170" r="42"/>
+<path class="ln fl" d="M262,129 C290,116 322,123 331,150 L322,153 C316,136 295,132 270,142 Z"/>
+<path class="ln fl" d="M262,211 C290,224 322,217 331,190 L322,187 C316,204 295,208 270,198 Z"/>
+<ellipse class="ln fl" cx="308" cy="170" rx="15" ry="7"/>
+<circle class="ln f1" cx="240" cy="165" r="14"/>
+<!-- panel 3 -->
+<circle class="ln fl" cx="460" cy="170" r="48"/>
+<circle class="ln f1" cx="440" cy="152" r="14"/>
+<circle class="ln f2" cx="480" cy="190" r="21"/>
+<ellipse class="ln fl" cx="480" cy="190" rx="13" ry="5"/>
+<text class="sm" x="420" y="105" text-anchor="middle">nucleus</text>
+<line class="lead" x1="428" y1="110" x2="436" y2="139"/>
+<text x="540" y="105" text-anchor="middle">bacterium</text>
+<line class="lead" x1="525" y1="112" x2="487" y2="187"/>
+<text x="430" y="292" text-anchor="middle">vesicle</text>
+<line class="lead" x1="440" y1="276" x2="468" y2="207"/>
+<!-- panel 4 -->
+<circle class="ln fl" cx="640" cy="170" r="48"/>
+<circle class="ln f1" cx="620" cy="152" r="14"/>
+<circle class="ln f2" cx="660" cy="190" r="21"/>
+<circle class="thin fl" cx="652" cy="190" r="3"/>
+<circle class="thin fl" cx="662" cy="184" r="3"/>
+<circle class="thin fl" cx="668" cy="196" r="3"/>
+<circle class="solid" cx="656" cy="199" r="2"/>
+<circle class="solid" cx="650" cy="180" r="2"/>
+<circle class="solid" cx="672" cy="187" r="2"/>
+<circle class="solid" cx="660" cy="176" r="2"/>
+<circle class="solid" cx="646" cy="196" r="2"/>
+<circle class="solid" cx="672" cy="200" r="2"/>
+<text x="640" y="292" text-anchor="middle">digestive enzymes</text>
+<line class="lead" x1="650" y1="276" x2="656" y2="209"/>
+</svg>

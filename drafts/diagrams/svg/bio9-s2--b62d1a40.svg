@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 410" role="img" aria-label="Two electron-carrier loops: in respiration NAD+ is loaded to NADH and unloaded at the electron transport chain; in photosynthesis NADP+ is loaded to NADPH and unloaded in the light-independent stage.">
+<g text-anchor="middle">
+<text class="b" x="20" y="28" text-anchor="start">Respiration</text>
+<text class="sm" x="360" y="50">electrons and hydrogen from glucose</text>
+<text class="sm" x="360" y="66">(glycolysis, Krebs cycle)</text>
+<rect class="fl" x="40" y="75" width="100" height="50" rx="6"/><text class="b" x="90" y="106">NAD⁺</text>
+<rect class="fl" x="580" y="75" width="100" height="50" rx="6"/><text class="b" x="630" y="106">NADH</text>
+<line class="a1" x1="140" y1="88" x2="570" y2="88"/><polygon class="s1" points="568,82 568,94 580,88"/>
+<line class="a1" x1="590" y1="112" x2="150" y2="112"/><polygon class="s1" points="152,106 152,118 140,112"/>
+<text class="sm" x="360" y="142">electron transport chain:</text>
+<text class="sm" x="360" y="158">ATP made, electrons passed to oxygen</text>
+<line class="dash" x1="20" y1="195" x2="700" y2="195"/>
+<text class="b" x="20" y="238" text-anchor="start">Photosynthesis</text>
+<text class="sm" x="360" y="268">electrons from chlorophyll, H⁺ from water</text>
+<text class="sm" x="360" y="284">(light-dependent stage)</text>
+<rect class="fl" x="40" y="293" width="100" height="50" rx="6"/><text class="b" x="90" y="324">NADP⁺</text>
+<rect class="fl" x="580" y="293" width="100" height="50" rx="6"/><text class="b" x="630" y="324">NADPH</text>
+<line class="a3" x1="140" y1="306" x2="570" y2="306"/><polygon class="s3" points="568,300 568,312 580,306"/>
+<line class="a3" x1="590" y1="330" x2="150" y2="330"/><polygon class="s3" points="152,324 152,336 140,330"/>
+<text class="sm" x="360" y="360">light-independent stage:</text>
+<text class="sm" x="360" y="376">CO₂ built into glucose</text>
+</g>
+</svg>

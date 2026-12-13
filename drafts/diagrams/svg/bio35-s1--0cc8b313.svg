@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 610" role="img" aria-label="Flow chart of genetic engineering: a gene cut from donor DNA and a plasmid cut by the same enzyme are joined by DNA ligase, the recombinant plasmid is taken up by a bacterium, and the bacteria multiply and express the protein.">
+<g text-anchor="middle">
+<rect class="fl" x="60" y="15" width="240" height="44" rx="6"/>
+<text x="180" y="42">Donor cell</text>
+<rect class="fl" x="420" y="15" width="240" height="44" rx="6"/>
+<text x="540" y="42">Bacterium</text>
+<line class="ln" x1="180" y1="59" x2="180" y2="100"/><polygon class="solid" points="175,100 185,100 180,110"/>
+<line class="ln" x1="540" y1="59" x2="540" y2="100"/><polygon class="solid" points="535,100 545,100 540,110"/>
+<rect class="fl" x="60" y="110" width="240" height="60" rx="6"/>
+<text x="180" y="135">Gene cut out by</text><text x="180" y="153">restriction enzyme</text>
+<rect class="fl" x="420" y="110" width="240" height="60" rx="6"/>
+<text x="540" y="135">Plasmid cut by the</text><text x="540" y="153">same enzyme</text>
+<line class="ln" x1="180" y1="170" x2="180" y2="260"/><line class="ln" x1="180" y1="260" x2="200" y2="260"/><polygon class="solid" points="200,255 200,265 210,260"/>
+<line class="ln" x1="540" y1="170" x2="540" y2="260"/><line class="ln" x1="540" y1="260" x2="520" y2="260"/><polygon class="solid" points="520,255 520,265 510,260"/>
+<rect class="fl" x="210" y="230" width="300" height="60" rx="6"/>
+<text x="360" y="255">Gene + plasmid joined by</text><text x="360" y="273">DNA ligase</text>
+<line class="ln" x1="360" y1="290" x2="360" y2="330"/><polygon class="solid" points="355,330 365,330 360,340"/>
+<rect class="fl" x="260" y="340" width="200" height="44" rx="6"/>
+<text x="360" y="367">Recombinant plasmid</text>
+<line class="ln" x1="360" y1="384" x2="360" y2="420"/><polygon class="solid" points="355,420 365,420 360,430"/>
+<rect class="fl" x="190" y="430" width="340" height="60" rx="6"/>
+<text x="360" y="455">Recombinant plasmid taken up by</text><text x="360" y="473">a bacterium (transformation)</text>
+<line class="ln" x1="360" y1="490" x2="360" y2="520"/><polygon class="solid" points="355,520 365,520 360,530"/>
+<rect class="fl" x="190" y="530" width="340" height="60" rx="6"/>
+<text x="360" y="555">Bacteria multiply and make</text><text x="360" y="573">the protein (expression)</text>
+</g>
+</svg>

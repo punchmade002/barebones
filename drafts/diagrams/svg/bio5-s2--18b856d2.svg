@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 265" role="img" aria-label="Flow chart of the levels of organisation from cell to tissue, organ, organ system and organism, with a human example and a plant example at each level.">
+<g text-anchor="middle">
+<rect class="fl" x="20" y="15" width="120" height="46" rx="6"/><text class="b" x="80" y="43">Cell</text>
+<rect class="fl" x="160" y="15" width="120" height="46" rx="6"/><text class="b" x="220" y="43">Tissue</text>
+<rect class="fl" x="300" y="15" width="120" height="46" rx="6"/><text class="b" x="360" y="43">Organ</text>
+<rect class="fl" x="440" y="15" width="120" height="46" rx="6"/><text class="b" x="500" y="43">Organ system</text>
+<rect class="fl" x="580" y="15" width="120" height="46" rx="6"/><text class="b" x="640" y="43">Organism</text>
+<line class="ln" x1="140" y1="38" x2="152" y2="38"/><polygon class="solid" points="151,33 151,43 160,38"/>
+<line class="ln" x1="280" y1="38" x2="292" y2="38"/><polygon class="solid" points="291,33 291,43 300,38"/>
+<line class="ln" x1="420" y1="38" x2="432" y2="38"/><polygon class="solid" points="431,33 431,43 440,38"/>
+<line class="ln" x1="560" y1="38" x2="572" y2="38"/><polygon class="solid" points="571,33 571,43 580,38"/>
+<text class="sm b" x="20" y="98" text-anchor="start">Human example</text>
+<rect class="fl" x="20" y="108" width="120" height="44" rx="6"/><text x="80" y="135">muscle cell</text>
+<rect class="fl" x="160" y="108" width="120" height="44" rx="6"/><text x="220" y="135">muscle tissue</text>
+<rect class="fl" x="300" y="108" width="120" height="44" rx="6"/><text x="360" y="135">stomach</text>
+<rect class="fl" x="440" y="108" width="120" height="44" rx="6"/><text x="500" y="135">digestive system</text>
+<rect class="fl" x="580" y="108" width="120" height="44" rx="6"/><text x="640" y="135">human</text>
+<line class="ln" x1="140" y1="130" x2="152" y2="130"/><polygon class="solid" points="151,125 151,135 160,130"/>
+<line class="ln" x1="280" y1="130" x2="292" y2="130"/><polygon class="solid" points="291,125 291,135 300,130"/>
+<line class="ln" x1="420" y1="130" x2="432" y2="130"/><polygon class="solid" points="431,125 431,135 440,130"/>
+<line class="ln" x1="560" y1="130" x2="572" y2="130"/><polygon class="solid" points="571,125 571,135 580,130"/>
+<text class="sm b" x="20" y="188" text-anchor="start">Plant example</text>
+<rect class="fl" x="20" y="198" width="120" height="44" rx="6"/><text x="80" y="225">xylem vessel</text>
+<rect class="fl" x="160" y="198" width="120" height="44" rx="6"/><text x="220" y="225">vascular tissue</text>
+<rect class="fl" x="300" y="198" width="120" height="44" rx="6"/><text x="360" y="225">leaf</text>
+<rect class="fl" x="440" y="198" width="120" height="44" rx="6"/><text x="500" y="225">shoot system</text>
+<rect class="fl" x="580" y="198" width="120" height="44" rx="6"/><text x="640" y="225">plant</text>
+<line class="ln" x1="140" y1="220" x2="152" y2="220"/><polygon class="solid" points="151,215 151,225 160,220"/>
+<line class="ln" x1="280" y1="220" x2="292" y2="220"/><polygon class="solid" points="291,215 291,225 300,220"/>
+<line class="ln" x1="420" y1="220" x2="432" y2="220"/><polygon class="solid" points="431,215 431,225 440,220"/>
+<line class="ln" x1="560" y1="220" x2="572" y2="220"/><polygon class="solid" points="571,215 571,225 580,220"/>
+</g>
+</svg>

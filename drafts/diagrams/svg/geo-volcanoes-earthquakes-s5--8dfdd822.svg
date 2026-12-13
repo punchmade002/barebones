@@ -1,0 +1,16 @@
+<svg viewBox="0 0 720 690" role="img" aria-label="Five cross-section sketches of folds in order of increasing compression: simple, asymmetrical, overfold, recumbent and overthrust fold (nappe).">
+<text class="mu sm" x="20" y="24">Compression increases from top to bottom</text>
+<text class="b" x="20" y="80">1. Simple (symmetrical) fold</text>
+<path class="a1" d="M260 105 C295 105 305 60 340 60 S385 105 420 105 S465 60 500 60 S545 105 580 105 S625 60 660 60"/>
+<text class="b" x="20" y="205">2. Asymmetrical fold</text>
+<path class="a1" d="M260 230 C295 230 300 185 340 185 C355 185 358 230 372 230 C405 230 412 185 452 185 C467 185 470 230 492 230 C525 230 532 185 572 185 C587 185 590 230 612 230 C640 230 650 185 680 185"/>
+<text class="b" x="20" y="330">3. Overfold</text>
+<path class="a1" d="M260 390 C300 390 320 390 340 365 C355 340 370 310 410 310 C450 310 465 325 450 342 C440 355 420 370 400 390 C395 397 410 398 450 392 L660 392"/>
+<text class="b" x="20" y="455">4. Recumbent fold</text>
+<path class="a1" d="M260 485 L480 485 C530 485 530 515 480 515 L400 515 C360 515 360 545 400 545 L660 545"/>
+<text class="b" x="20" y="580">5. Overthrust fold (nappe)</text>
+<path class="a4" d="M260 665 L660 645"/>
+<path class="a1" d="M330 595 L520 595 C570 595 570 625 520 625 L450 625 C410 625 410 645 450 645 L640 645"/>
+<line class="thin" x1="560" y1="590" x2="640" y2="590"/>
+<polygon class="solid" points="640,584 652,590 640,596"/>
+</svg>

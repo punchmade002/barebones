@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="The ATP/ADP cycle: ATP at the top is broken down to ADP + Pi, releasing energy for cell work, and ADP + Pi at the bottom is rebuilt into ATP using energy from respiration or light.">
+<g text-anchor="middle">
+<rect class="fl" x="300" y="20" width="120" height="44" rx="6"/><text class="b" x="360" y="48">ATP</text>
+<rect class="fl" x="280" y="316" width="160" height="44" rx="6"/><text class="b" x="360" y="344">ADP + Pi</text>
+<path class="a2" fill="none" d="M420 42 C580 42 580 338 452 338"/>
+<polygon class="s2" points="452,332 452,344 440,338"/>
+<path class="a3" fill="none" d="M280 338 C140 338 140 42 288 42"/>
+<polygon class="s3" points="288,36 288,48 300,42"/>
+<text class="mu" x="360" y="195">ATP/ADP cycle</text>
+<line class="lead" x1="544" y1="190" x2="562" y2="190"/>
+<text class="sm" x="566" y="150" text-anchor="start">Energy released</text>
+<text class="sm" x="566" y="168" text-anchor="start">for cell work:</text>
+<text class="sm" x="566" y="186" text-anchor="start">muscle contraction,</text>
+<text class="sm" x="566" y="204" text-anchor="start">active transport,</text>
+<text class="sm" x="566" y="222" text-anchor="start">synthesis</text>
+<line class="lead" x1="176" y1="190" x2="158" y2="190"/>
+<text class="sm" x="154" y="150" text-anchor="end">Energy in from</text>
+<text class="sm" x="154" y="168" text-anchor="end">respiration</text>
+<text class="sm" x="154" y="186" text-anchor="end">(and light in</text>
+<text class="sm" x="154" y="204" text-anchor="end">photosynthesis)</text>
+</g>
+</svg>

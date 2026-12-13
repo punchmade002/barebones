@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 545" role="img" aria-label="The PCR cycle as three stages in a circle: denaturation at 95 degrees C separates the strands, annealing at 55 degrees C lets primers bind, extension at 72 degrees C lets Taq polymerase build new strands to give two copies; the cycle repeats and doubles the DNA each time.">
+<g text-anchor="middle">
+<rect class="thin" fill="none" x="210" y="15" width="300" height="190" rx="10"/>
+<text class="b" x="360" y="42">1. Denaturation: 95 °C</text>
+<path class="a1" fill="none" d="M240 100 L330 100 C360 100 370 78 420 78 L480 78"/>
+<path class="a2" fill="none" d="M240 116 L330 116 C360 116 370 138 420 138 L480 138"/>
+<g class="thin"><line x1="246" y1="100" x2="246" y2="116"/><line x1="258" y1="100" x2="258" y2="116"/><line x1="270" y1="100" x2="270" y2="116"/><line x1="282" y1="100" x2="282" y2="116"/><line x1="294" y1="100" x2="294" y2="116"/><line x1="306" y1="100" x2="306" y2="116"/><line x1="318" y1="100" x2="318" y2="116"/></g>
+<text x="360" y="185">strands separate</text>
+
+<rect class="thin" fill="none" x="400" y="330" width="300" height="190" rx="10"/>
+<text class="b" x="550" y="357">2. Annealing: 55 °C</text>
+<line class="a1" x1="430" y1="440" x2="680" y2="440" stroke-linecap="round"/>
+<line class="a2" x1="470" y1="422" x2="540" y2="422"/>
+<g class="thin"><line x1="476" y1="422" x2="476" y2="440"/><line x1="488" y1="422" x2="488" y2="440"/><line x1="500" y1="422" x2="500" y2="440"/><line x1="512" y1="422" x2="512" y2="440"/><line x1="524" y1="422" x2="524" y2="440"/><line x1="536" y1="422" x2="536" y2="440"/></g>
+<text class="sm" x="505" y="392">primer</text>
+<line class="lead" x1="505" y1="397" x2="505" y2="419"/>
+<text class="sm" x="620" y="492">template strand</text>
+<line class="lead" x1="620" y1="478" x2="620" y2="443"/>
+
+<rect class="thin" fill="none" x="20" y="330" width="300" height="190" rx="10"/>
+<text class="b" x="170" y="357">3. Extension: 72 °C</text>
+<line class="a1" x1="40" y1="445" x2="300" y2="445"/>
+<line class="a2" x1="60" y1="427" x2="110" y2="427"/>
+<line class="a3" x1="110" y1="427" x2="215" y2="427"/>
+<g class="thin"><line x1="66" y1="427" x2="66" y2="445"/><line x1="78" y1="427" x2="78" y2="445"/><line x1="90" y1="427" x2="90" y2="445"/><line x1="102" y1="427" x2="102" y2="445"/><line x1="114" y1="427" x2="114" y2="445"/><line x1="126" y1="427" x2="126" y2="445"/><line x1="138" y1="427" x2="138" y2="445"/><line x1="150" y1="427" x2="150" y2="445"/><line x1="162" y1="427" x2="162" y2="445"/><line x1="174" y1="427" x2="174" y2="445"/><line x1="186" y1="427" x2="186" y2="445"/><line x1="198" y1="427" x2="198" y2="445"/></g>
+<ellipse class="fl" cx="240" cy="436" rx="26" ry="24"/>
+<circle class="solid" cx="283" cy="405" r="4"/><circle class="solid" cx="298" cy="415" r="4"/><circle class="solid" cx="270" cy="397" r="4"/>
+<text class="sm" x="160" y="392">new strand</text>
+<line class="lead" x1="160" y1="397" x2="160" y2="424"/>
+<text class="sm" x="270" y="378">nucleotides</text>
+<line class="lead" x1="274" y1="383" x2="282" y2="400"/>
+<text class="sm" x="255" y="495">Taq polymerase</text>
+<line class="lead" x1="245" y1="481" x2="241" y2="461"/>
+<text class="sm" x="90" y="495">template strand</text>
+<line class="lead" x1="90" y1="481" x2="90" y2="448"/>
+<text x="170" y="515">→ two copies</text>
+
+<path class="a4" fill="none" d="M510 110 Q600 130 570 318"/>
+<polygon class="s4" points="564,316 576,316 570,330"/>
+<line class="a4" x1="400" y1="425" x2="332" y2="425"/>
+<polygon class="s4" points="334,419 334,431 320,425"/>
+<path class="a4" fill="none" d="M170 330 Q120 110 198 110"/>
+<polygon class="s4" points="198,104 198,116 210,110"/>
+
+<text class="b" x="360" y="250">Cycle repeats,</text>
+<text class="b" x="360" y="270">doubling the DNA each time</text>
+<text class="b" x="360" y="300">1 → 2 → 4 → 8</text>
+</g>
+</svg>
