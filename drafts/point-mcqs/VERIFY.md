@@ -16,6 +16,8 @@ locked), follow the rules in /Users/gabrielwhelan/barebones/.claude/worktrees/ac
 (same structure and length as `a`, 2×2 grid or recurring wrong versions, every option coherent on its own, clearly wrong
 by the notes). Recompute any figure in a wrong answer so it is really wrong, not right by another method.
 If 1 fails (the answer itself is wrong or incomplete), rewrite `q`, `a` and `d` from the POINT.
+If a question only asks the student to recall the made-up data of a worked example (a sample firm's opening balance, its number of employees, its share price) rather than a rule, a method or a calculation from that data, write `{"<ID>": {"why": "...", "skip": true}}` for it instead.
+If your task lists IDs with a length flag, rewrite those questions' wrong answers so each is within 60–160% of `a`'s word count.
 
 Write ONLY this JSON with the Write tool (never a shell heredoc) to `verify/NNN.json`, one key per question you changed:
 `{"<ID>": {"why": "<at most 15 words>", "q": "...", "a": "...", "d": ["...", "...", "..."]}}`
