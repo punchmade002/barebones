@@ -1,15 +1,10 @@
 <svg viewBox="0 0 720 670" role="img" aria-label="An HIV particle and the six steps of its replication in a helper T cell: binding the receptor, fusion, reverse transcription to viral DNA, integration as a provirus in the host chromosome, synthesis of viral RNA and proteins, and budding.">
 <circle class="fl ln" cx="420" cy="120" r="70"/>
-<g class="thin">
-<path d="M456,175 L462,184 M404,189 L402,199 M381,188 L376,197 M350,168 L342,175 M349,70 L343,63 M382,52 L377,43 M420,50 L420,40 M458,65 L464,56 M488,95 L497,91 M488,145 L497,149"/>
-</g>
-<g class="f4 thin">
-<circle cx="464" cy="186" r="3.5"/><circle cx="402" cy="201" r="3.5"/><circle cx="375" cy="199" r="3.5"/><circle cx="341" cy="177" r="3.5"/><circle cx="342" cy="61" r="3.5"/><circle cx="376" cy="41" r="3.5"/><circle cx="420" cy="38" r="3.5"/><circle cx="465" cy="54" r="3.5"/><circle cx="499" cy="90" r="3.5"/><circle cx="499" cy="150" r="3.5"/>
-</g>
+<g class="thin"><path d="M486.6,98.4 L502.7,93.1 M461.1,63.4 L471.1,49.6 M420.0,50.0 L420.0,33.0 M378.9,63.4 L368.9,49.6 M353.4,98.4 L337.3,93.1 M353.4,141.6 L337.3,146.9 M378.9,176.6 L368.9,190.4 M420.0,190.0 L420.0,207.0 M461.1,176.6 L471.1,190.4 M486.6,141.6 L502.7,146.9"/></g>
+<g class="f4 thin"><circle cx="506.5" cy="91.9" r="3.5"/><circle cx="473.5" cy="46.4" r="3.5"/><circle cx="420.0" cy="29.0" r="3.5"/><circle cx="366.5" cy="46.4" r="3.5"/><circle cx="333.5" cy="91.9" r="3.5"/><circle cx="333.5" cy="148.1" r="3.5"/><circle cx="366.5" cy="193.6" r="3.5"/><circle cx="420.0" cy="211.0" r="3.5"/><circle cx="473.5" cy="193.6" r="3.5"/><circle cx="506.5" cy="148.1" r="3.5"/></g>
 <ellipse class="f3 thin" cx="420" cy="120" rx="28" ry="40"/>
 <path class="a2" fill="none" d="M412,92 C402,102 422,110 412,120 C402,130 422,138 412,148 M428,92 C418,102 438,110 428,120 C418,130 438,138 428,148"/>
 <circle class="f4 thin" cx="404" cy="130" r="5"/><circle class="f4 thin" cx="438" cy="130" r="5"/>
-<path class="fl ln" d="M20,260 L700,260 L700,590 L20,590 Z" fill="none"/>
 <rect class="fl ln" x="20" y="260" width="680" height="330" rx="40"/>
 <circle class="fl ln" cx="110" cy="225" r="22"/>
 <path class="thin" d="M100,260 L100,250 M100,250 L95,243 M100,250 L105,243 M122,260 L122,250 M122,250 L117,243 M122,250 L127,243"/>
@@ -33,10 +28,9 @@
 <path class="ln" d="M575,345 L598,345"/><polygon class="solid" points="596,340 606,345 596,350"/>
 <path class="ln" d="M195,345 L338,345"/><polygon class="solid" points="336,340 346,345 336,350"/>
 <path class="ln" d="M400,345 L508,345"/><polygon class="solid" points="506,340 516,345 506,350"/>
-<path class="ln" d="M630,385 L630,408"/><polygon class="solid" points="625,406 630,416 635,406"/>
+<path class="ln" d="M668,358 L668,402"/><polygon class="solid" points="663,400 668,410 673,400"/>
 <path class="a3" fill="none" d="M540,480 L640,480" stroke-width="6"/>
 <path class="a1" d="M580,480 L600,480" stroke-width="6"/>
-<path class="ln" d="M545,500 L440,500 M440,500 L440,500"/>
 <path class="ln" d="M530,470 L440,470"/><polygon class="solid" points="442,465 432,470 442,475"/>
 <path class="a2" fill="none" d="M320,495 C327,486 334,504 341,495 C348,486 355,504 362,495"/>
 <g class="f3 thin"><circle cx="375" cy="497" r="5"/><circle cx="385" cy="490" r="5"/><circle cx="388" cy="503" r="5"/></g>
@@ -49,13 +43,13 @@
 <polygon class="f3 thin" points="122,590 116,600.4 104,600.4 98,590 104,579.6 116,579.6"/>
 <g class="lead">
 <path d="M50,185 L98,247"/>
-<path d="M300,45 L360,48"/>
+<path d="M300,45 L360,46"/>
 <path d="M300,125 L350,122"/>
 <path d="M530,72 L441,92"/>
 <path d="M530,112 L432,100"/>
 <path d="M530,152 L441,131"/>
 <path d="M565,375 L548,350"/>
-<path d="M640,372 L640,353"/>
+<path d="M630,372 L630,353"/>
 <path d="M590,525 L590,486"/>
 <path d="M175,630 L134,608"/>
 </g>
@@ -66,7 +60,7 @@
 <text x="535" y="116">viral RNA</text>
 <text x="535" y="156">reverse transcriptase</text>
 <text x="560" y="385" class="sm" text-anchor="middle">viral RNA</text>
-<text x="640" y="385" class="sm" text-anchor="middle" dx="0" fill="none"> </text>
+<text x="630" y="385" class="sm" text-anchor="middle">viral DNA</text>
 <text x="590" y="545" text-anchor="middle" class="sm">host chromosome (provirus)</text>
 <text x="180" y="636">budding virus</text>
 </svg>

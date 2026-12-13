@@ -2,10 +2,10 @@
 <ellipse class="fl ln" cx="360" cy="260" rx="130" ry="115"/>
 <path class="f1 thin" transform="translate(360 262) scale(.85) translate(-360 -250)" d="M360,215 C340,190 335,150 320,140 C305,135 300,160 305,185 C310,205 300,225 270,232 C245,238 240,262 262,272 C285,280 310,278 330,292 C340,310 335,330 320,335 C345,345 375,345 400,335 C385,330 380,310 390,292 C410,278 435,280 458,272 C480,262 475,238 450,232 C420,225 410,205 415,185 C420,160 415,135 400,140 C385,150 380,190 360,215 Z"/>
 <circle class="thin" cx="360" cy="262" r="4"/>
-<rect class="fl ln" x="20" y="130" width="100" height="22"/>
-<circle class="f4 thin" cx="70" cy="130" r="7"/>
+<rect class="fl ln" x="20" y="132" width="130" height="30"/>
+<circle class="f4 thin" cx="70" cy="132" r="7"/>
 <ellipse class="f1 thin" cx="235" cy="126" rx="20" ry="11"/>
-<path class="a1" fill="none" d="M70,123 L70,115 M70,115 L70,115 M77,126 L215,126 M255,127 C295,130 322,150 338,205"/>
+<path class="a1" fill="none" d="M77,126 L215,126 M255,127 C295,130 322,150 338,205"/>
 <polygon class="s1" points="170,121 182,126 170,131"/>
 <path class="a3" fill="none" d="M338,205 L334,283"/>
 <polygon class="s3" points="329,240 339,240 334,252"/>
@@ -15,20 +15,19 @@
 <polygon class="s2" points="215,396.5 222.8,386.2 225.3,390.5"/>
 <path class="fl ln" d="M40,432 C70,410 130,410 160,430 C130,452 70,452 40,432 Z"/>
 <g class="lead">
-<path d="M60,66 L69,121"/>
-<path d="M150,66 L150,124"/>
+<path d="M60,66 L68,125"/>
+<path d="M150,92 L150,124"/>
 <path d="M260,66 L238,115"/>
 <path d="M545,235 L335,235"/>
 <path d="M530,205 L475,205"/>
 <path d="M530,290 L430,290"/>
 <path d="M115,335 L282,358"/>
-<path d="M415,420 L240,402"/>
+<path d="M415,420 L240,383"/>
 <path d="M80,478 L95,444"/>
 </g>
 <text x="20" y="60">receptor in the skin</text>
-<text x="108" y="60" class="sm" fill="none"> </text>
-<text x="118" y="46">sensory neuron</text>
-<text x="215" y="60" text-anchor="start" dx="45">dorsal root ganglion</text>
+<text x="110" y="86">sensory neuron</text>
+<text x="215" y="60" dx="45">dorsal root ganglion</text>
 <text x="552" y="239">interneuron</text>
 <text x="536" y="209">white matter</text>
 <text x="536" y="294">grey matter</text>
