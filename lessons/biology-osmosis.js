@@ -78,9 +78,9 @@
     // ── Teach B: what happens to cells ──
     { id: "B0", title: "A cell is a bag of solution", part: 2, say: "Now cells. A cell is a bag of solution. The bag is the cell membrane. Same idea as the membrane before: water gets through, the sugar doesn't. A living membrane like this is called selectively permeable.\n\nInside it, the cytoplasm and the sap in the vacuole are water with sugars and salts dissolved in them: a solution. So you compare inside and outside exactly like the two boxes, and you always use \"than\": the solution outside is more concentrated than the cell contents.\n\nA plant cell also has a cell wall outside the membrane. The wall lets everything through, water and solutes alike, so it isn't the bag. Its job comes next.\n\nTextbooks call a solution more dilute than the cell hypotonic, more concentrated hypertonic, and the same isotonic. The marking scheme wants the comparison, and a \"than\" sentence is the safest way to give it.", visual: { id: "osmosis-V5" },
       task: { type: "choice", prompt: "A cell's contents are about 2% sugar. It's put into a 10% sugar solution. Which way does water go overall?", options: [
-        { text: "Out of the cell", right: true, reply: "Yes. The outside has more sugar than the cell contents, so fewer free water molecules: the net flow is out." },
         { text: "Into the cell", reply: "The outside (10%) is more concentrated than the cell contents (2%), so it has fewer free water molecules. More water leaves the cell than comes in: the net flow is out." },
         { text: "Nowhere", reply: "Water stops moving overall when the two sides match, or when something pushes back (you'll see that next). Nothing pushes back here: the outside is more concentrated than the cell, so more water leaves than comes in: the net flow is out." },
+        { text: "Out of the cell", right: true, reply: "Yes. The outside has more sugar than the cell contents, so fewer free water molecules: the net flow is out." },
       ] } },
     { id: "B1", title: "Make a prediction", part: 2, say: "A prediction first.", task: { type: "choice", prompt: "A plant cell is put into pure water. What happens?", options: [
       { text: "It swells and bursts", reply: "That's what most people guess, and it's what an animal cell can do. A plant cell doesn't burst. Here's why." },
@@ -100,15 +100,15 @@
       task: { type: "type", prompt: "Your turn on (c)(v): \"Explain how solution B differs from solution A.\" Start it: \"Solution B has…\"",
         note: "Half-done 2026 HL Q16(c)(v), 3 marks. Model: 'Solution B has less solute / is more dilute than solution A' (or 'a higher water concentration than A'). It must describe both solutions (B less solute AND A more), and a 'than' comparison does that in one go. A common slip: saying B is more concentrated (the wrong way round: B is the one the cell gained water in)." } },
     { id: "B5", title: "Cells with no wall", part: 2, say: "What about cells with no wall?", visual: { id: "osmosis-V7", frame: 1 }, task: { type: "choice", prompt: "An animal cell, a red blood cell say, is put into pure water. What happens?", options: [
+      { text: "It shrinks", reply: "Pure water has more free water molecules than the cell contents, so water goes in. With no wall to push back, it swells and may burst." },
       { text: "It swells and may burst", right: true, reply: "Yes. Nothing pushes back." },
       { text: "It goes turgid, like the plant cell", reply: "Turgid needs a wall to push back, and an animal cell has none. Water keeps coming in, so it swells and may burst." },
-      { text: "It shrinks", reply: "Pure water has more free water molecules than the cell contents, so water goes in. With no wall to push back, it swells and may burst." },
     ] } },
     { id: "B5b", title: "Plant and animal cells", part: 2, say: "Here's the full grid. In a more dilute solution water comes in: the plant cell's wall pushes back, so it goes turgid; the animal cell has nothing to push back, so it swells and may burst. In a more concentrated solution both lose water: the plant cell is plasmolysed, the animal cell shrinks.\n\nTwo traps the examiners like. An animal cell does not burst in concentrated sugar: bursting needs water coming in. And it bursts because it has no cell wall, not because it has no vacuole.", visual: { id: "osmosis-V7", frame: 2 },
       task: { type: "choice", prompt: "Which sentence explains why the animal cell bursts in pure water?", options: [
-        { text: "It has no cell wall to resist the water coming in", right: true, reply: "That's the one the scheme pays." },
         { text: "It has no vacuole to hold the water", reply: "Plant cells have a vacuole, but that isn't what saves them: the wall is. The animal cell bursts because it has no cell wall to resist the water coming in." },
         { text: "The water outside pulls it apart", reply: "Nothing pulls. Water comes in by osmosis, and with no cell wall to resist it, the cell swells until it bursts." },
+        { text: "It has no cell wall to resist the water coming in", right: true, reply: "That's the one the scheme pays." },
       ] } },
 
     // ── Teach C: food preservation ──
@@ -116,8 +116,8 @@
       task: { type: "type", prompt: "Jam is fruit boiled with lots of sugar. Finish: \"Bacteria that land on jam can't grow because the jam has…\"",
         note: "Half-done, from the notes (bio25-s2). Model: '...a higher sugar concentration (lower water concentration) than the bacteria's cytoplasm, so water leaves the bacteria by osmosis; they are plasmolysed, their enzymes can't work and they can't grow or reproduce.' Watch for 'the sugar poisons/kills them' or 'the sugar sucks the water out' given as the reason. Coursework guard: never help plan, design or analyse their own Investigation." } },
     { id: "C2", title: "Keeping food", part: 2, say: "Three ways people keep food: salting, drying, and pickling in vinegar.", task: { type: "choice", prompt: "Which one works by osmosis?", options: [
-      { text: "Salting", right: true, reply: "Yes. Drying just removes the water (no membrane, no osmosis), and vinegar works mainly because microbes can't grow in acid. And salt doesn't poison microbes: it takes their water by osmosis." },
       { text: "Drying", reply: "Drying is related, since microbes need water, but it just removes the water: no membrane, no osmosis. Salting is the osmosis one. Vinegar works mainly because microbes can't grow in acid." },
+      { text: "Salting", right: true, reply: "Yes. Drying just removes the water (no membrane, no osmosis), and vinegar works mainly because microbes can't grow in acid. And salt doesn't poison microbes: it takes their water by osmosis." },
       { text: "Pickling in vinegar", reply: "Vinegar works mainly because microbes can't grow in acid, not by osmosis. Salting is the osmosis one. Drying just removes the water." },
     ] } },
 
