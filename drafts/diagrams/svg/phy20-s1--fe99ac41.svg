@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Diode circuit: a variable d.c. supply in series with an ammeter and a silicon diode, with a voltmeter connected across the diode only.">
+<path d="M210 120 V215 M210 227 V320 H660 V120 H516 M440 120 H210 M440 120 V230 H460 M496 230 H516 V120" class="ln" fill="none"/>
+<path d="M348 120 H440" class="ln" fill="none"/>
+<circle cx="330" cy="120" r="18" class="fl"/>
+<text x="330" y="126" text-anchor="middle" class="b">A</text>
+<polygon points="460,104 460,136 496,120" class="fl"/>
+<line x1="496" y1="104" x2="496" y2="136" class="ln"/>
+<circle cx="478" cy="230" r="18" class="fl"/>
+<text x="478" y="236" text-anchor="middle" class="b">V</text>
+<circle cx="440" cy="120" r="4" class="solid"/>
+<circle cx="516" cy="120" r="4" class="solid"/>
+<path d="M195 215 H225" class="ln" fill="none"/>
+<path d="M203 227 H217" class="ln" stroke-width="4" fill="none"/>
+<path d="M180 245 L240 195" class="ln" fill="none"/>
+<polygon points="242,193 233,197 238,203" class="solid"/>
+<text x="20" y="222">variable d.c. supply</text>
+<line x1="152" y1="218" x2="192" y2="218" class="lead"/>
+<text x="330" y="65" text-anchor="middle">ammeter (in series with the diode)</text>
+<line x1="330" y1="72" x2="330" y2="100" class="lead"/>
+<text x="540" y="95">silicon diode</text>
+<line x1="545" y1="99" x2="490" y2="110" class="lead"/>
+<text x="478" y="290" text-anchor="middle">voltmeter (in parallel across the diode only)</text>
+<line x1="478" y1="274" x2="478" y2="251" class="lead"/>
+</svg>

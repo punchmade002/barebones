@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="Two graphs: charge against time is a straight line through the origin whose gradient is the current, and current against time is a horizontal line with the area under it shaded as the charge.">
+<path d="M70 320 H326" class="ln" fill="none"/>
+<path d="M70 320 V62" class="ln" fill="none"/>
+<polygon points="334,320 322,315 322,325" class="solid"/>
+<polygon points="70,54 65,66 75,66" class="solid"/>
+<text x="82" y="70">q (C)</text>
+<text x="300" y="345">t (s)</text>
+<path d="M70 320 L310 110" class="a1" fill="none"/>
+<text x="215" y="272">gradient = I</text>
+<line x1="250" y1="258" x2="205" y2="206" class="lead"/>
+<path d="M420 320 H660" class="ln" fill="none"/>
+<path d="M420 320 V62" class="ln" fill="none"/>
+<polygon points="668,320 656,315 656,325" class="solid"/>
+<polygon points="420,54 415,66 425,66" class="solid"/>
+<text x="432" y="70">I (A)</text>
+<text x="630" y="345">t (s)</text>
+<rect x="420" y="170" width="150" height="150" class="f2"/>
+<path d="M420 170 H620" class="a2" fill="none"/>
+<line x1="570" y1="170" x2="570" y2="320" class="dash"/>
+<text x="595" y="250">charge q</text>
+<line x1="592" y1="246" x2="530" y2="246" class="lead"/>
+</svg>

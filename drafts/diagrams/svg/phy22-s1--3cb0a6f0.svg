@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A vertical wire passing through a horizontal card with four plotting compasses around it, connected in a circuit with a supply, a switch and a variable resistor in series.">
+<polygon points="100,330 460,330 560,250 200,250" class="fl"/>
+<path d="M330 60 H680 V115 M680 127 V200 M680 250 V290 M680 350 V420 H330 V60" class="ln" fill="none"/>
+<polygon points="330,172 325,160 335,160" class="solid"/>
+<path d="M665 115 H695" class="ln" fill="none"/>
+<path d="M672 127 H688" class="ln" stroke-width="4" fill="none"/>
+<circle cx="680" cy="200" r="3" class="solid"/>
+<circle cx="680" cy="250" r="3" class="solid"/>
+<path d="M680 250 L700 205" class="ln" fill="none"/>
+<rect x="668" y="290" width="24" height="60" class="fl"/>
+<path d="M655 360 L701 286" class="ln" fill="none"/>
+<polygon points="706,278 704.1,288.6 697.3,284.4" class="solid"/>
+<ellipse cx="270" cy="269" rx="22" ry="9" class="fl"/>
+<ellipse cx="390" cy="269" rx="22" ry="9" class="fl"/>
+<ellipse cx="270" cy="301" rx="22" ry="9" class="fl"/>
+<ellipse cx="390" cy="301" rx="22" ry="9" class="fl"/>
+<path d="M258.4 272 L277.8 267 M378.4 266 L397.8 271 M401.6 298 L382.2 303 M281.6 304 L262.2 299" class="a4" fill="none"/>
+<polygon points="285.5,265 278.7,270.4 276.9,263.6" class="s4"/>
+<polygon points="405.5,273 396.9,274.4 398.7,267.6" class="s4"/>
+<polygon points="374.5,305 381.3,299.6 383.1,306.4" class="s4"/>
+<polygon points="254.5,297 263.1,295.6 261.3,302.4" class="s4"/>
+<text x="200" y="154" text-anchor="end">vertical wire</text>
+<line x1="206" y1="150" x2="326" y2="150" class="lead"/>
+<text x="30" y="380">card</text>
+<line x1="62" y1="372" x2="130" y2="322" class="lead"/>
+<text x="440" y="385">compasses</text>
+<line x1="450" y1="372" x2="395" y2="309" class="lead"/>
+<text x="645" y="125" text-anchor="end">supply</text>
+<line x1="649" y1="121" x2="664" y2="121" class="lead"/>
+<text x="645" y="230" text-anchor="end">switch</text>
+<line x1="649" y1="226" x2="689" y2="226" class="lead"/>
+<text x="645" y="325" text-anchor="end">variable resistor</text>
+<line x1="649" y1="321" x2="668" y2="321" class="lead"/>
+</svg>

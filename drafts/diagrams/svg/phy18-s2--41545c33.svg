@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A dish of oil with semolina seen from above, two electrodes joined to a high voltage supply, and seed lines curving between the electrodes.">
+<circle cx="360" cy="250" r="130" class="fl"/>
+<rect x="280" y="30" width="160" height="50" class="ln" fill="none"/>
+<text x="360" y="60" text-anchor="middle" class="sm">high voltage supply</text>
+<text x="290" y="98" text-anchor="middle" class="b">+</text>
+<text x="430" y="98" text-anchor="middle" class="b">−</text>
+<line x1="300" y1="80" x2="300" y2="237" class="ln"/>
+<line x1="420" y1="80" x2="420" y2="237" class="ln"/>
+<path d="M313 250 H407" class="a1" fill="none"/>
+<path d="M311 243 C330 205 390 205 409 243" class="a1" fill="none"/>
+<path d="M311 257 C330 295 390 295 409 257" class="a1" fill="none"/>
+<path d="M308 238 C310 165 410 165 412 238" class="a1" fill="none"/>
+<path d="M308 262 C310 335 410 335 412 262" class="a1" fill="none"/>
+<circle cx="300" cy="250" r="13" class="fl"/>
+<circle cx="420" cy="250" r="13" class="fl"/>
+<text x="300" y="255" text-anchor="middle" class="b">+</text>
+<text x="420" y="255" text-anchor="middle" class="b">−</text>
+<text x="20" y="255">electrode +</text>
+<line x1="108" y1="250" x2="285" y2="250" class="lead"/>
+<text x="610" y="255">electrode −</text>
+<line x1="606" y1="250" x2="435" y2="250" class="lead"/>
+<text x="500" y="125">seed lines</text>
+<line x1="496" y1="129" x2="362" y2="184" class="lead"/>
+<text x="20" y="360">dish of oil with semolina</text>
+<line x1="190" y1="352" x2="272" y2="335" class="lead"/>
+</svg>

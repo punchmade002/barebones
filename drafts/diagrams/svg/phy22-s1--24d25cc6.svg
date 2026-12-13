@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 500" role="img" aria-label="A solenoid connected to a battery with the current direction marked, field lines parallel inside and looping round the outside like a bar magnet, with the N pole at the right end and S pole at the left end.">
+<rect x="260" y="190" width="200" height="100" class="fl"/>
+<path d="M262 190 L276 290 M282 190 L296 290 M302 190 L316 290 M322 190 L336 290 M342 190 L356 290 M362 190 L376 290 M382 190 L396 290 M402 190 L416 290 M422 190 L436 290 M442 190 L456 290" class="ln" fill="none"/>
+<path d="M260 190 H60 V450 H330 M344 450 H660 V290 H456" class="ln" fill="none"/>
+<path d="M322 435 V465" class="ln" fill="none"/>
+<path d="M336 442 V458" class="ln" stroke-width="4" fill="none"/>
+<path d="M260 212 H460 C540 212 540 140 360 140 C180 140 180 212 260 212" class="a1" fill="none"/>
+<path d="M260 228 H460 C600 228 600 85 360 85 C120 85 120 228 260 228" class="a1" fill="none"/>
+<path d="M260 268 H460 C540 268 540 340 360 340 C180 340 180 268 260 268" class="a1" fill="none"/>
+<path d="M260 252 H460 C600 252 600 395 360 395 C120 395 120 252 260 252" class="a1" fill="none"/>
+<polygon points="372,212 360,207 360,217" class="s1"/>
+<polygon points="372,228 360,223 360,233" class="s1"/>
+<polygon points="372,252 360,247 360,257" class="s1"/>
+<polygon points="372,268 360,263 360,273" class="s1"/>
+<polygon points="348,140 360,135 360,145" class="s1"/>
+<polygon points="348,85 360,80 360,90" class="s1"/>
+<polygon points="348,340 360,335 360,345" class="s1"/>
+<polygon points="348,395 360,390 360,400" class="s1"/>
+<text x="472" y="246" class="b">N</text>
+<text x="236" y="246" class="b">S</text>
+<polygon points="60,300 55,312 65,312" class="solid"/>
+<polygon points="660,370 655,358 665,358" class="solid"/>
+<polygon points="130,190 118,185 118,195" class="solid"/>
+<text x="38" y="310" text-anchor="end">I</text>
+<text x="685" y="368">I</text>
+<text x="337" y="425" text-anchor="middle">battery</text>
+<line x1="337" y1="429" x2="333" y2="436" class="lead"/>
+</svg>
