@@ -1,0 +1,205 @@
+{
+  "loId": "acc24-s1",
+  "chapterId": "acc24",
+  "subsection": "1. Overhead apportionment, absorption rates and job costing",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "Elements of cost and the cost of a product",
+      "b": "Product costing is how a firm works out what it cost to make something, so that it can set a price and value its stock. Every cost is sorted into direct materials, direct labour or factory overhead, and the three add up to the cost of the product.",
+      "points": [
+        "Product costing means working out the cost of making one product, one job or one batch. Cost = direct materials + direct labour + factory overhead. A direct cost can be traced to one job; an indirect cost is shared by several jobs.",
+        "Direct materials are the materials that become part of the product and can be traced to a job. They are priced at FIFO when they are issued from stores.",
+        "Direct labour is the pay of the workers who make the product, charged on the actual basis: actual hours × wage rate, or the actual wages the question gives. It is not charged through the overhead rate.",
+        "Prime cost = direct materials + direct labour. Production cost = prime cost + factory overhead.",
+        "Factory overhead = indirect production costs: indirect materials, indirect labour, depreciation of factory buildings, factory light and heat, cleaning, canteen and machine maintenance. They can't be traced to one job, so they are shared out by an absorption rate.",
+        "Job costing gives each customer order its own job cost sheet, so it suits products made to order. Batch costing costs identical units as one lot: cost per unit = batch cost ÷ units in the batch. Both suit goods made to order or for stock.",
+        "Sample data for a batch: 500 units with a total cost of €6,250 cost €12.50 per unit (6,250 ÷ 500).",
+        "General administration overhead, when given, has its own rate: administration overhead ÷ budgeted labour hours. It is a separate line below factory overhead. Sample data: €30,000 ÷ 12,000 hours = €2.50 per hour, so a 34-hour job bears 34 × €2.50 = €85.00."
+      ],
+      "tip": "Direct labour = hours × wage rate, and overhead = hours × overhead absorption rate. They are different rates on different lines, so don't use one for the other. Keep administration overhead as a separate rate unless the question folds it into the factory rate."
+    },
+    {
+      "h": "Direct materials issued at FIFO",
+      "b": "Materials are bought at different prices over time, so a job needs a rule for which price it is charged. The rule used here is FIFO.",
+      "points": [
+        "FIFO (first in, first out) is the only issue method used. Materials leave the store at the oldest cost first, as if the oldest stock was used up before the newer stock.",
+        "Method, step 1: list the stock in the order it was bought, oldest first.",
+        "Method, step 2: take the units issued from the oldest layer, then the next layer, until the issue is covered.",
+        "Method, step 3: price each layer at its own cost and add the layers to get the cost of the issue.",
+        "What is left in the store is closing stock. It is valued at the newest prices, because the oldest layers were used first.",
+        "Layout: a FIFO issue table with columns kg, € per kg and €, a single rule above the total, then the total is carried to the job cost sheet as direct materials."
+      ],
+      "tip": "Use FIFO only. Weighted average and LIFO are not used in these calculations."
+    },
+    {
+      "h": "Worked example: FIFO issue to Job 101",
+      "b": "Sample data: the stores record for material M shows opening stock of 200 kg at €5.00 per kg and a purchase of 300 kg at €6.00 per kg. Job 101 is issued 350 kg.",
+      "table": "| | kg | € per kg | € |\n| From opening stock | 200 | 5.00 | 1,000 |\n| From the purchase | 150 | 6.00 | 900 |\n| | --- | | --- |\n| Issue to Job 101 | 350 | | 1,900 |\n| | === | | === |",
+      "points": [
+        "The oldest layer goes first: all 200 kg of opening stock at €5.00 = €1,000.",
+        "The job needs 150 kg more (350 − 200), which comes from the purchase at €6.00 = €900.",
+        "The issue to Job 101 is 350 kg costing €1,900. This is the figure carried to the job cost sheet as W1.",
+        "Closing stock after the issue is 150 kg at €6.00 = €900, valued at the newest price."
+      ]
+    },
+    {
+      "h": "Allocation, apportionment and absorption",
+      "b": "Factory overhead reaches the products through the departments that make them. Three separate steps do this: allocation, apportionment and absorption.",
+      "points": [
+        "Allocation: an overhead that can be identified wholly with one department is charged to it in full, for example the indirect labour of Production 1.",
+        "Apportionment: an overhead shared by several departments is divided between them on a stated basis, for example factory cleaning divided by floor area.",
+        "Absorption: overhead is charged to products (cost units) by a rate, so that it is recovered in the selling price.",
+        "Production departments make the products. Service departments, such as stores or maintenance, don't make products but serve the production departments, and they have overhead of their own.",
+        "The usual bases are floor area (cleaning), volume in cubic metres (light and heat), number of employees (canteen), book value of buildings (depreciation of buildings) and machine hours (machine maintenance).",
+        "The basis should reflect how much each department uses or benefits from the overhead. The question gives the figures, and you state the basis you used.",
+        "Method for one shared overhead: share = overhead ÷ total basis units × the department's basis units. Check that every row adds across to the overhead total."
+      ],
+      "tip": "Allocation, apportionment and absorption are three different steps, so use each word only for its own step. Be ready to write a one-line definition and one example of each."
+    },
+    {
+      "h": "Worked example: the overhead apportionment table",
+      "b": "Sample data: Alder Fittings Ltd has two production departments and a stores (service) department. Each overhead is allocated or shared on its basis, and the Total column must equal the sum of the three departments.",
+      "table": "| Overhead | Basis | Total € | Production 1 € | Production 2 € | Stores € |\n| Indirect materials | Allocated | 32,000 | 20,000 | 12,000 | |\n| Indirect labour | Allocated | 53,000 | 30,000 | 18,000 | 5,000 |\n| Depreciation of buildings | Book value | 24,000 | 12,000 | 9,000 | 3,000 |\n| Light and heat | Volume | 16,000 | 8,000 | 6,000 | 2,000 |\n| Machine maintenance | Machine hours | 9,000 | 7,500 | 1,500 | |\n| Canteen | Employees | 10,000 | 6,500 | 3,500 | |\n| | | --- | --- | --- | --- |\n| **Total** | | **144,000** | **84,000** | **50,000** | **10,000** |\n| | | === | === | === | === |",
+      "points": [
+        "Allocated overheads go straight to their department: indirect materials Production 1 €20,000 and Production 2 €12,000; indirect labour Production 1 €30,000, Production 2 €18,000 and Stores €5,000.",
+        "Depreciation of buildings is €24,000, shared by book value of buildings (Production 1 €200,000; Production 2 €150,000; Stores €50,000). €24,000 ÷ €400,000 = €0.06 per € of book value, so 12,000 / 9,000 / 3,000.",
+        "Light and heat is €16,000, shared by volume (Production 1 2,000 m³; Production 2 1,500 m³; Stores 500 m³). €16,000 ÷ 4,000 m³ = €4 per m³, so 8,000 / 6,000 / 2,000.",
+        "Machine maintenance is €9,000, shared by machine hours (Production 1 5,000; Production 2 1,000). €9,000 ÷ 6,000 hours = €1.50 per hour, so 7,500 / 1,500.",
+        "Canteen is €10,000, shared by number of employees (Production 1 26; Production 2 14). €10,000 ÷ 40 employees = €250 each, so 6,500 / 3,500.",
+        "The department totals 84,000 + 50,000 + 10,000 = 144,000 equal the Total column, which proves the table adds across and down."
+      ]
+    },
+    {
+      "h": "Service department overhead is transferred",
+      "b": "After allocation and apportionment, a service department still holds overhead, here the €10,000 in Stores. That overhead has to be moved to the departments that make the products.",
+      "points": [
+        "Each service department's overhead is transferred to the production departments on the percentages (or the basis) the question gives, so the service department ends at nil.",
+        "Why: no production takes place in service departments, so their overhead can't be recovered from products directly. Overhead can only be recovered through production, so it becomes part of the production departments' cost.",
+        "Layout: first the overhead apportionment table (one row per overhead, a Basis column, and columns Total, Production 1, Production 2 and Service), then a short transfer table showing the service department going to nil.",
+        "A service department has no rate and no products, so its overhead is transferred once and never absorbed a second time."
+      ],
+      "tip": "The transfer follows the basis or split the question states (one past question used labour hours), so read it before you divide. If asked why service overhead is transferred, give the reason: no production takes place there, so overhead can only be recovered through production."
+    },
+    {
+      "h": "Worked example: transferring the Stores overhead",
+      "b": "Sample data: the Stores overhead of €10,000 is transferred 60% to Production 1 and 40% to Production 2.",
+      "table": "| | Production 1 € | Production 2 € | Stores € |\n| Overhead after allocation and apportionment | 84,000 | 50,000 | 10,000 |\n| Transfer of stores overhead (60% / 40%) | 6,000 | 4,000 | (10,000) |\n| | --- | --- | --- |\n| **Overhead to be absorbed** | **90,000** | **54,000** | 0 |\n| | === | === | === |",
+      "points": [
+        "60% of €10,000 = €6,000 goes to Production 1, and 40% of €10,000 = €4,000 goes to Production 2.",
+        "Add each transfer to that department's overhead: Production 1 is 84,000 + 6,000 = 90,000 and Production 2 is 50,000 + 4,000 = 54,000.",
+        "Stores shows (10,000), with brackets meaning a deduction, so it ends at 0.",
+        "The two totals, 90,000 + 54,000 = 144,000, equal the overhead in the apportionment table, so nothing was lost or counted twice. These totals are the overhead to be absorbed."
+      ]
+    },
+    {
+      "h": "Absorption rates",
+      "b": "A production department's overhead is charged to jobs through a rate per hour. The rate is fixed in advance from the budget, so a job can be costed while it is being made.",
+      "points": [
+        "Absorption rate = budgeted overhead of the department ÷ budgeted activity (hours). It comes from the budget, not from actual figures.",
+        "Use a labour-hour rate for a labour-intensive department and a machine-hour rate for a machine-intensive one. There is one rate per production department. Either basis can be used if you state it and use it consistently.",
+        "Round each rate to two decimal places, as the SEC does, and use the rounded rate in the job calculation. An answer such as €12.61 per machine hour is used for the job as it stands.",
+        "Where fixed and variable overhead are given separately, work out a rate for each (fixed overhead ÷ hours, variable overhead ÷ hours) and add the two. Sample data: €36,000 fixed and €12,000 variable over 8,000 labour hours give €4.50 + €1.50 = €6.00, so 10 hours bear €60.00.",
+        "A factory-wide rate (all overhead ÷ all budgeted hours) is used when only totals are given. Sample data: €60,000 over 12,000 labour hours is €5.00 per labour hour, but over 8,000 machine hours it is €7.50 per machine hour, so a job costs differently under each basis.",
+        "Overhead charged to a job = hours the job spends in the department × that department's rate. Add the departments together.",
+        "Actual hours are used only to find the overhead absorbed in the period. There is more on this in Under- and over-absorption and stock valuation in costing."
+      ],
+      "tip": "The divisor is the budgeted hours of that department, and fixed and variable overhead are divided separately. A department that uses machine hours is charged the job's machine hours, not its labour hours."
+    },
+    {
+      "h": "Worked example: absorption rates",
+      "b": "Sample data: the overhead to be absorbed is €90,000 in Production 1, which is machine-intensive, and €54,000 in Production 2, which is labour-intensive. Budgeted hours are 5,000 machine hours and 6,000 labour hours.",
+      "table": "| | Production 1 | Production 2 |\n| Budgeted overhead (€) | 90,000 | 54,000 |\n| Basis | Machine hours | Labour hours |\n| Budgeted hours | 5,000 | 6,000 |\n| Absorption rate per hour (€) | 18.00 | 9.00 |",
+      "points": [
+        "Production 1: €90,000 ÷ 5,000 machine hours = €18.00 per machine hour.",
+        "Production 2: €54,000 ÷ 6,000 labour hours = €9.00 per labour hour.",
+        "Each department has one rate on its own basis, and the table states the basis so the rate can be used correctly in the job."
+      ]
+    },
+    {
+      "h": "The job cost sheet and the selling price",
+      "b": "Once the rates are known, a job can be costed line by line. The job cost sheet adds up what the job used and then adds profit to reach the selling price.",
+      "points": [
+        "Layout: direct materials (FIFO issue), direct labour, prime cost, factory overhead by department, production cost, profit, selling price. Show the hours × rate in the label of each overhead line.",
+        "Mark-up is a percentage of cost: selling price = cost × (1 + mark-up). Profit margin is a percentage of selling price, so cost is (100% − margin) of the price: selling price = cost ÷ (1 − margin).",
+        "The same profit can be given either way: a 25% mark-up on cost is a 20% margin on selling price. Read the question for which one it gives, because a 20% margin is not a 20% mark-up.",
+        "Pricing steps for a margin: total the cost; it is 80% of the price if the margin is 20%; price = cost ÷ 0.80; profit = price − cost (or 20% × price).",
+        "Show the percentages 80%, 20% and 100% beside cost, profit and price on the sheet, so the reader can follow the logic.",
+        "Put € on money columns, state units (hours, kg) and show the working (hours × rate) beside each figure."
+      ],
+      "tip": "A margin is a percentage of the selling price, not of the cost, and adding 20% to the cost gives the wrong price. Divide the cost by 0.80 instead. Put € in every money column heading."
+    },
+    {
+      "h": "Worked example: the job cost sheet for Job 101",
+      "b": "Sample data: Job 101 has materials of €1,900 (the FIFO issue above), direct labour of €3,000 in Production 1 and €4,500 in Production 2, 60 machine hours in Production 1 and 90 labour hours in Production 2. The profit margin is 20% of selling price.",
+      "table": "| | € | € |\n| Direct materials (W1) | | 1,900 |\n| Direct labour: Production 1 | 3,000 | |\n| Direct labour: Production 2 | 4,500 | |\n| | --- | |\n| Direct labour | | 7,500 |\n| | | --- |\n| **Prime cost** | | **9,400** |\n| Overhead: Production 1 (60 machine hours × €18.00) | 1,080 | |\n| Overhead: Production 2 (90 labour hours × €9.00) | 810 | |\n| | --- | |\n| Factory overhead | | 1,890 |\n| | | --- |\n| **Production cost (80%)** | | **11,290** |\n| Profit margin (20%) | | 2,822.50 |\n| | | --- |\n| **Selling price (100%)** | | **14,112.50** |\n| | | === |",
+      "points": [
+        "Overhead: 60 × €18.00 = €1,080 in Production 1 and 90 × €9.00 = €810 in Production 2, so factory overhead is €1,890.",
+        "Direct labour is 3,000 + 4,500 = €7,500, so prime cost is 1,900 + 7,500 = €9,400.",
+        "Production cost is 9,400 + 1,890 = €11,290, which is 80% of the selling price.",
+        "Selling price = 11,290 ÷ 0.80 = €14,112.50, and profit = 14,112.50 − 11,290 = €2,822.50.",
+        "Check: a 25% mark-up on cost gives the same price, because 11,290 × 1.25 = €14,112.50."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Product costing", "definition": "Working out the cost of making one product, one job or one batch, as direct materials plus direct labour plus factory overhead." },
+    { "term": "Direct materials", "definition": "Materials that become part of the product and can be traced to a job, priced at FIFO when issued from stores." },
+    { "term": "Direct labour", "definition": "The pay of the workers who make the product, charged on the actual basis (actual hours × wage rate, or the actual wages given)." },
+    { "term": "Prime cost", "definition": "Direct materials plus direct labour." },
+    { "term": "Factory overhead", "definition": "Indirect production costs, such as indirect materials, indirect labour, depreciation of factory buildings, light and heat, cleaning, canteen and machine maintenance, which can't be traced to one job." },
+    { "term": "Production cost", "definition": "Prime cost plus factory overhead." },
+    { "term": "Job costing", "definition": "Costing each customer order as a job with its own job cost sheet, used where products are made to order." },
+    { "term": "Batch costing", "definition": "Costing a batch of identical units as one lot, so that cost per unit is the batch cost divided by the units in the batch." },
+    { "term": "FIFO", "definition": "First in, first out: materials are issued from the oldest stock first, each layer priced at its own cost." },
+    { "term": "Allocation", "definition": "Charging an overhead in full to the one department it can be identified with." },
+    { "term": "Apportionment", "definition": "Dividing an overhead shared by several departments between them on a stated basis, such as floor area." },
+    { "term": "Absorption", "definition": "Charging overhead to products (cost units) by a rate, so that it is recovered in the selling price." },
+    { "term": "Production department", "definition": "A department that makes the products, such as Production 1 or Production 2." },
+    { "term": "Service department", "definition": "A department, such as stores or maintenance, that makes no products but serves the production departments, so its overhead is transferred to them." },
+    { "term": "Absorption rate", "definition": "Budgeted overhead of a department divided by its budgeted hours (labour hours or machine hours)." },
+    { "term": "Job cost sheet", "definition": "The statement that lists a job's direct materials, direct labour, prime cost, factory overhead, production cost, profit and selling price." },
+    { "term": "Mark-up", "definition": "Profit expressed as a percentage of cost, so selling price = cost × (1 + mark-up)." },
+    { "term": "Profit margin", "definition": "Profit expressed as a percentage of selling price, so selling price = cost ÷ (1 − margin)." }
+  ],
+  "factCards": [
+    { "term": "Prime cost and production cost: formulas", "definition": "Prime cost = direct materials + direct labour. Production cost = prime cost + factory overhead." },
+    { "term": "Absorption rate: formula", "definition": "Absorption rate = budgeted overhead of the department ÷ budgeted hours (labour hours or machine hours)." },
+    { "term": "Overhead charged to a job: formula", "definition": "Overhead charged to a job = the hours the job spends in the department × that department's rate; add the departments." },
+    { "term": "Apportioning one shared overhead: method", "definition": "Share = overhead ÷ total basis units × the department's basis units; check that every row adds across to the overhead total." },
+    { "term": "Five bases for apportioning overhead", "definition": "Floor area (cleaning), volume in cubic metres (light and heat), number of employees (canteen), book value of buildings (depreciation of buildings) and machine hours (machine maintenance)." },
+    { "term": "FIFO issue of materials: three steps", "definition": "List the stock in the order bought; take the units issued from the oldest layer, then the next, until the issue is covered; price each layer at its own cost and add." },
+    { "term": "Closing stock after a FIFO issue", "definition": "What is left after the issue, valued at the newest prices because the oldest layers were used first." },
+    { "term": "Why service department overhead is transferred", "definition": "No production takes place in a service department, so its overhead can't be recovered from products directly; it is recovered only through production, so it becomes part of the production departments' cost." },
+    { "term": "Selling price from a mark-up on cost", "definition": "Selling price = cost × (1 + mark-up); for example a 25% mark-up gives cost × 1.25." },
+    { "term": "Selling price from a margin on price", "definition": "Selling price = cost ÷ (1 − margin); with a 20% margin, cost is 80% of the price, so price = cost ÷ 0.80." },
+    { "term": "A 25% mark-up equals which margin?", "definition": "A 25% mark-up on cost is the same profit as a 20% margin on selling price, so check which one the question gives." },
+    { "term": "Fixed and variable overhead rates", "definition": "Work out a rate for each (fixed overhead ÷ hours and variable overhead ÷ hours), then add the two rates to get the department's rate." },
+    { "term": "Batch cost per unit: formula", "definition": "Cost per unit = batch cost ÷ units in the batch." },
+    { "term": "Administration overhead rate: formula", "definition": "Administration overhead ÷ budgeted labour hours, charged to the job as a separate line below factory overhead." },
+    { "term": "Why rates are rounded to two decimals", "definition": "The SEC rounds a rate to two decimal places and uses the rounded rate in the job calculation." },
+    { "term": "Order of lines on a job cost sheet", "definition": "Direct materials, direct labour, prime cost, factory overhead by department (hours × rate in each label), production cost, profit, selling price." }
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "Kestrel Furniture Ltd budgets factory overhead of €60,000, budgeted labour hours of 12,000 and budgeted machine hours of 8,000. Job 31 has direct materials of €2,400, direct labour of 40 hours at €16 per hour, and uses 30 machine hours. Required: (a) the overhead rate per labour hour; (b) the overhead rate per machine hour; (c) the cost of Job 31 using the machine hour rate; (d) the selling price at a 25% mark-up on cost; (e) the cost of Job 31 using the labour hour rate, and why it differs.",
+      "model": "W1 60,000 ÷ 12,000 = €5.00 per labour hour.\nW2 60,000 ÷ 8,000 = €7.50 per machine hour.\nW3 direct labour 40 × €16 = €640.\nW4 overhead 30 × €7.50 = €225.\nW5 mark-up 25% × €3,265 = €816.25.\n| | € | € |\n| Direct materials | 2,400.00 | |\n| Direct labour (40 hours × €16) | 640.00 | |\n| Overhead (30 machine hours × €7.50) | 225.00 | |\n| | --- | |\n| **Cost of Job 31** | | **3,265.00** |\n| Mark-up (25% of cost) | | 816.25 |\n| | | --- |\n| **Selling price** | | **4,081.25** |\n| | | === |\n(e) Labour hour basis: overhead 40 × €5.00 = €200; cost = 2,400 + 640 + 200 = €3,240. It differs because the same total overhead is spread over a different number of hours, so each basis charges the job differently; the basis should reflect what drives the overhead."
+    },
+    {
+      "marks": 50,
+      "prompt": "Hale Components Ltd has Production 1, Production 2 and a Maintenance (service) department. Overheads for the year: indirect labour, allocated: Production 1 €18,000; Production 2 €14,000; Maintenance €6,000. Factory cleaning €20,000, by floor area: Production 1 300 m²; Production 2 100 m²; Maintenance 100 m². Power €12,000, by machine hours: Production 1 3,000; Production 2 1,000. Depreciation of factory buildings €8,000, by book value of buildings: Production 1 €60,000; Production 2 €30,000; Maintenance €10,000. Maintenance overhead is transferred 75% to Production 1 and 25% to Production 2. Budgeted hours: Production 1 3,000 machine hours; Production 2 4,350 labour hours. Job 88: direct materials €5,200; direct labour Production 1 €1,800, Production 2 €2,400; 40 machine hours in Production 1; 90 labour hours in Production 2; profit margin 20% of selling price. Required: (a) an overhead apportionment table showing the basis; (b) transfer the Maintenance overhead; (c) a rate for each production department; (d) the selling price of Job 88; (e) explain why service overhead is transferred.",
+      "model": "Workings: W1 cleaning €20,000 ÷ 500 m² = €40 per m², so 12,000 / 4,000 / 4,000.\nW2 power €12,000 ÷ 4,000 hours = €3 per hour, so 9,000 / 3,000.\nW3 depreciation €8,000 ÷ €100,000 = 8%, so 4,800 / 2,400 / 800.\nW4 transfer 75% × 10,800 = 8,100; 25% × 10,800 = 2,700.\nW5 Production 1 rate 51,900 ÷ 3,000 = €17.30; Production 2 rate 26,100 ÷ 4,350 = €6.00.\nW6 overhead 40 × €17.30 = €692.00; 90 × €6.00 = €540.00.\nW7 price = 10,632 ÷ 0.80 = €13,290.00; profit €2,658.00.\n(a)\n| Overhead | Basis | Total € | Production 1 € | Production 2 € | Maintenance € |\n| Indirect labour | Allocated | 38,000 | 18,000 | 14,000 | 6,000 |\n| Factory cleaning | Floor area | 20,000 | 12,000 | 4,000 | 4,000 |\n| Power | Machine hours | 12,000 | 9,000 | 3,000 | |\n| Depreciation of buildings | Book value | 8,000 | 4,800 | 2,400 | 800 |\n| | | --- | --- | --- | --- |\n| **Total** | | **78,000** | **43,800** | **23,400** | **10,800** |\n| | | === | === | === | === |\n(b)\n| | Production 1 € | Production 2 € | Maintenance € |\n| Overhead after apportionment | 43,800 | 23,400 | 10,800 |\n| Transfer of Maintenance (75% / 25%) | 8,100 | 2,700 | (10,800) |\n| | --- | --- | --- |\n| **Overhead to be absorbed** | **51,900** | **26,100** | 0 |\n| | === | === | === |\n(c)\n| | Production 1 | Production 2 |\n| Overhead to be absorbed (€) | 51,900 | 26,100 |\n| Basis | Machine hours | Labour hours |\n| Budgeted hours | 3,000 | 4,350 |\n| Absorption rate per hour (€) | 17.30 | 6.00 |\n(d)\n| | € | € |\n| Direct materials | | 5,200 |\n| Direct labour: Production 1 | 1,800 | |\n| Direct labour: Production 2 | 2,400 | |\n| | --- | |\n| Direct labour | | 4,200 |\n| | | --- |\n| **Prime cost** | | **9,400** |\n| Overhead: Production 1 (40 machine hours × €17.30) | 692 | |\n| Overhead: Production 2 (90 labour hours × €6.00) | 540 | |\n| | --- | |\n| Factory overhead | | 1,232 |\n| | | --- |\n| **Production cost (80%)** | | **10,632** |\n| Profit margin (20%) | | 2,658 |\n| | | --- |\n| **Selling price (100%)** | | **13,290** |\n| | | === |\n(e) No production takes place in a service department, so its overhead can't be recovered from products directly. Overhead is recovered only through production, so it is transferred to the production departments and becomes part of their cost."
+    },
+    {
+      "marks": 10,
+      "prompt": "The stores record for material X shows opening stock of 400 kg at €3.00 per kg and a purchase of 600 kg at €3.50 per kg. 750 kg are issued to Job 12. Value the issue at FIFO and the closing stock.",
+      "model": "W1 closing kg = 400 + 600 − 750 = 250.\nW2 closing stock = 250 × €3.50 = €875.\n| | kg | € per kg | € |\n| From opening stock | 400 | 3.00 | 1,200 |\n| From the purchase | 350 | 3.50 | 1,225 |\n| | --- | | --- |\n| Issue to Job 12 | 750 | | 2,425 |\n| | === | | === |\nClosing stock: 250 kg at €3.50 = €875 (the newest price, since the oldest is used first)."
+    },
+    {
+      "marks": 8,
+      "prompt": "Distinguish between allocation, apportionment and absorption of overhead, with one example of each, and explain how a 20% margin differs from a 20% mark-up.",
+      "model": "Allocation is charging an overhead in full to the one department it can be identified with, for example the indirect labour of Production 1. Apportionment is dividing an overhead shared by several departments between them on a stated basis, for example cleaning by floor area. Absorption is charging overhead to products by a rate so that it is recovered in the selling price, for example a rate of €17.30 per machine hour. A 20% mark-up is 20% of cost, so the price is cost plus 20% of cost. A 20% margin is 20% of the selling price, so cost is 80% of the price and selling price = cost ÷ 0.80, which equals a 25% mark-up on cost."
+    }
+  ]
+}

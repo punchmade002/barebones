@@ -1,0 +1,167 @@
+{
+  "loId": "acc25-s2",
+  "chapterId": "acc25",
+  "subsection": "2. Sensitivity analysis and decisions (HL)",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "Sensitivity analysis (Higher Level only)",
+      "b": "A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks \"what if?\" about one figure at a time, so management can see which mistakes would hurt profit most. It builds on contribution and the break-even point from the previous subsection.",
+      "points": [
+        "Sensitivity analysis is also called \"what if?\" analysis. It is a technique management accountants use to show the effect on break-even and profit of a change in one factor: selling price, sales volume, variable costs or fixed costs.",
+        "Method: change one factor at a time, keep the others as in the budget, and recalculate the contribution per unit, break-even point and profit. Changing two at once is a different question (an option).",
+        "Commission or other costs that are a percentage of sales change when the selling price changes, so the contribution per unit must be recalculated with the new commission.",
+        "Layout: a table of scenarios with the new contribution per unit, break-even point and profit, and the change in profit from the budget.",
+        "Compare the same percentage change in each factor. The factor whose change moves profit most is the one profit is most sensitive to, and management watches it closely.",
+        "Uses: management can see how much a forecast can be wrong before a loss results, and can plan ahead for different outcomes.",
+        "Round the break-even units up to a whole unit in each scenario and label the answer \"units\"."
+      ],
+      "tip": "If asked what sensitivity analysis means, say that it shows the effect on profit of changes in the four factors: selling price, sales volume, variable costs and fixed costs. Papers ask for the meaning as well as the calculations."
+    },
+    {
+      "h": "Sensitivity analysis: worked example (Higher Level only)",
+      "b": "Business A (sample data) is the firm from the previous subsection: price €20, variable cost €12 a unit (materials and labour €11 plus commission of 5% of the price, €1), fixed costs €48,000, 9,000 units budgeted. Each factor below changes by 10%, one at a time.",
+      "table": "| Scenario | Contribution per unit € | Break-even (units) | Profit € | Change in profit € |\n| Budget | 8.00 | 6,000 | 24,000 | – |\n| Selling price +10% (€22; commission 5% of €22 = €1.10) | 9.90 | 4,849 | 41,100 | +17,100 |\n| Sales volume −10% (8,100 units) | 8.00 | 6,000 | 16,800 | −7,200 |\n| Materials and labour +10% (€12.10; commission stays €1.00) | 6.90 | 6,957 | 14,100 | −9,900 |\n| Fixed costs +10% (€52,800) | 8.00 | 6,600 | 19,200 | −4,800 |",
+      "points": [
+        "Price +10%: contribution €22 − (€11 + €1.10) = €9.90. Break-even €48,000 ÷ €9.90 = 4,848.5, rounded up to 4,849 units. Profit 9,000 × €9.90 − €48,000 = €89,100 − €48,000 = €41,100.",
+        "Volume −10%: profit 8,100 × €8 − €48,000 = €64,800 − €48,000 = €16,800. The contribution per unit and the break-even point are unchanged, because volume changes only the total contribution.",
+        "Materials and labour +10%: €11 × 1.10 = €12.10, so variable cost is €12.10 + €1.00 = €13.10 and contribution is €20 − €13.10 = €6.90. Break-even €48,000 ÷ €6.90 = 6,956.5, rounded up to 6,957 units. Profit 9,000 × €6.90 − €48,000 = €62,100 − €48,000 = €14,100.",
+        "Fixed costs +10%: €48,000 × 1.10 = €52,800. Break-even €52,800 ÷ €8 = 6,600 units. Profit €72,000 − €52,800 = €19,200. The contribution per unit is unchanged, because fixed costs aren't part of it.",
+        "Conclusion: for the same 10% change, a change in selling price moves profit most (+€17,100), so profit is most sensitive to the selling price. Fixed costs move it least (−€4,800). This is what the calculation shows, not a general rule."
+      ],
+      "tip": "When the price changes, recalculate the commission on the new price and use the new variable cost for the new profit. Using the old variable cost is a common error."
+    },
+    {
+      "h": "Using marginal costing to compare options",
+      "b": "Managers often have to choose between two plans. The fair way is to put each plan into its own marginal costing statement and compare the profits, which is possible because the statement works at any volume, price or cost.",
+      "points": [
+        "A marginal costing statement for each option shows the profit it would give: sales (new volume × new price), less variable costs (new volume × new variable cost per unit), contribution, less fixed costs (including any new fixed cost), profit.",
+        "Typical options: reduce the selling price to sell more units (volume up, contribution per unit down); spend more on advertising (fixed cost up); lease new equipment (fixed cost up) that reduces the variable cost per unit.",
+        "Choose the option with the higher profit, and say by how much it is higher than the other option and than the current budget.",
+        "A change of price or volume is judged the same way: compare the new total contribution less any new fixed costs with the current profit.",
+        "An increase in fixed costs (for example more rent or advertising) needs more contribution to cover it. New break-even point = new fixed costs ÷ contribution per unit.",
+        "The recommendation is a short report to the manager: the option recommended, the profit of each option, the difference, and the reason (higher contribution after the extra fixed costs)."
+      ],
+      "tip": "Present a statement for each option. Presenting only one is a common error. Then write the recommendation with both profits and the difference between them."
+    },
+    {
+      "h": "Option 1: lower price and more advertising (worked example)",
+      "b": "Business A (sample data) could reduce the selling price by 10% to €18 and spend an extra €6,000 on advertising, which increases sales volume by 20%. Three things change in the figures: the price falls, the volume rises, and the fixed costs rise by the advertising.",
+      "table": "| | € | € |\n| Sales (10,800 × €18) | | 194,400 |\n| Less variable costs (10,800 × €11.90) | | (128,520) |\n| | | --- |\n| **Contribution** | | **65,880** |\n| Less fixed costs | | (54,000) |\n| | | --- |\n| **Profit** | | **11,880** |\n| | | === |",
+      "points": [
+        "W1 Volume = 9,000 × 1.20 = 10,800 units. Sales = 10,800 × €18 = €194,400.",
+        "W2 Commission stays 5% of the price, so it falls to €0.90 and variable cost is €11 + €0.90 = €11.90 a unit. Variable costs = 10,800 × €11.90 = €128,520.",
+        "W3 Contribution = €194,400 − €128,520 = €65,880.",
+        "W4 Fixed costs = €48,000 + €6,000 advertising = €54,000, leaving a profit of €11,880."
+      ],
+      "tip": "Remember that commission falls with the new, lower price. Using the old €12 variable cost would overstate the variable costs."
+    },
+    {
+      "h": "Option 2: lease a machine, and the recommendation (worked example)",
+      "b": "The other choice for Business A (sample data) is to lease a new machine for €9,000 a year, which is a fixed cost, and which reduces the variable cost by €2 a unit, to €10. Sales stay at 9,000 units at €20.",
+      "table": "| | € | € |\n| Sales (9,000 × €20) | | 180,000 |\n| Less variable costs (9,000 × €10) | | (90,000) |\n| | | --- |\n| **Contribution** | | **90,000** |\n| Less fixed costs | | (57,000) |\n| | | --- |\n| **Profit** | | **33,000** |\n| | | === |",
+      "points": [
+        "W1 Sales are unchanged: 9,000 × €20 = €180,000. Variable costs = 9,000 × €10 = €90,000, so contribution is €90,000.",
+        "W2 Fixed costs = €48,000 + €9,000 lease = €57,000, so profit is €90,000 − €57,000 = €33,000.",
+        "Recommendation: choose Option 2. Its profit of €33,000 is €21,120 greater than Option 1 (€11,880) and €9,000 greater than the current budgeted profit of €24,000.",
+        "Option 1 would reduce profit by €12,120 below the budget. Option 2 wins because its extra contribution is more than the extra fixed cost it brings."
+      ],
+      "tip": "A recommendation without the figures and the difference between the options is weak. State both profits and the difference."
+    },
+    {
+      "h": "Special orders",
+      "b": "Sometimes a customer offers to buy extra units at a price below the normal one. A firm with unused capacity does not need to cover its whole cost per unit to gain from the order, because the fixed costs are paid for whether or not the order is taken.",
+      "points": [
+        "If a firm has spare capacity and a customer offers to buy extra units at a lower price, accept if the price is more than the variable cost per unit. The extra contribution adds to profit because the fixed costs are already covered.",
+        "A special order is judged on contribution, not on the full cost per unit. The full cost includes fixed costs that don't change if the order is taken.",
+        "Points to consider (general judgement): whether there is spare capacity, and whether the order is at a price that existing customers will find out about.",
+        "Worked example for Business A (sample data): 1,000 extra units are offered at €15 a unit. The order is made direct, with no sales commission, so variable cost is €11 a unit. Fixed costs do not change."
+      ],
+      "table": "| | € | € |\n| Sales of the order (1,000 × €15) | | 15,000 |\n| Less variable costs (1,000 × €11) | | (11,000) |\n| | | --- |\n| **Extra contribution = extra profit** | | **4,000** |\n| | | === |",
+      "tip": "Judge a special order on whether the price is above the variable cost per unit, not above the total cost per unit. Here €15 is below the normal €20 but above the €11 variable cost, so the order adds €4,000 to profit."
+    },
+    {
+      "h": "Marginal and absorption costing compared",
+      "b": "The two methods differ in one thing: what they do with fixed production overhead (the fixed costs of making the goods). That one difference changes how unsold stock is valued, and so the profit.",
+      "points": [
+        "Marginal costing values stock at variable production cost only. Fixed production overhead is treated as a cost of the period and charged in full against that period's profit. It is not ignored.",
+        "Absorption costing values stock at the full production cost, including a share of the fixed production overhead. So a share of the fixed overhead is carried forward in the closing stock.",
+        "When stock rises (output is greater than sales), closing stock is valued higher under absorption costing, so absorption profit is higher than marginal profit. The profit difference equals the fixed overhead carried in the closing stock.",
+        "When production equals sales (no change in stock), the two methods give the same profit. When stock falls, the reverse of the rising-stock case is true.",
+        "Closing stock as a fraction of production: if 2,000 of the 10,000 units made are unsold, closing stock = 20% of the production cost under each method.",
+        "For the financial accounts, use absorption costing, because it agrees with standard accounting practice and matches costs to revenues. Marginal costing is used for internal decisions (contribution, break-even, options) because it separates fixed and variable cost."
+      ],
+      "tip": "Explain the difference in words as well as figures: the methods differ in how fixed overhead is treated, and so in how stock is valued. Value closing stock at variable cost under marginal costing and at full production cost under absorption costing."
+    },
+    {
+      "h": "Marginal costing statement for the comparison (worked example)",
+      "b": "Sample data for a year: 10,000 units made and 8,000 sold at €10 each. Materials are €2 a unit made, labour €1.50 a unit made, variable overhead €0.50 a unit made, and fixed production overhead is €20,000. Closing stock is 2,000 units, 20% of the units made.",
+      "table": "| | € | € |\n| Sales (8,000 × €10) | | 80,000 |\n| Materials (10,000 × €2) | 20,000 | |\n| Labour (10,000 × €1.50) | 15,000 | |\n| Variable overhead (10,000 × €0.50) | 5,000 | |\n| | --- | |\n| Variable production cost | 40,000 | |\n| Less closing stock (20% of €40,000) | (8,000) | |\n| | --- | |\n| Variable cost of sales | | (32,000) |\n| | | --- |\n| **Contribution** | | **48,000** |\n| Less fixed costs | | (20,000) |\n| | | --- |\n| **Profit** | | **28,000** |\n| | | === |",
+      "points": [
+        "W1 Variable production cost = €20,000 + €15,000 + €5,000 = €40,000 for the 10,000 units made.",
+        "W2 Closing stock is valued at variable cost only: 20% of €40,000 = €8,000.",
+        "W3 Variable cost of sales = €40,000 − €8,000 = €32,000, so contribution is €80,000 − €32,000 = €48,000.",
+        "W4 All €20,000 of fixed overhead is charged against the year, leaving a profit of €28,000."
+      ],
+      "tip": "When two statements are asked for (marginal and absorption), present both. Show contribution as a line in the marginal statement."
+    },
+    {
+      "h": "Absorption costing statement for the comparison (worked example)",
+      "b": "This uses the same data as the marginal statement: 10,000 units made, 8,000 sold. The difference is that the fixed production overhead is added into the cost of the units made, so the closing stock carries a share of it.",
+      "table": "| | € | € |\n| Sales (8,000 × €10) | | 80,000 |\n| Materials (10,000 × €2) | 20,000 | |\n| Labour (10,000 × €1.50) | 15,000 | |\n| Variable overhead (10,000 × €0.50) | 5,000 | |\n| Fixed production overhead | 20,000 | |\n| | --- | |\n| Production cost | 60,000 | |\n| Less closing stock (20% of €60,000) | (12,000) | |\n| | --- | |\n| Cost of sales | | (48,000) |\n| | | --- |\n| **Profit** | | **32,000** |\n| | | === |",
+      "points": [
+        "W1 Production cost = €20,000 + €15,000 + €5,000 + €20,000 fixed overhead = €60,000.",
+        "W2 Closing stock at full cost = 20% of €60,000 = €12,000. Cost of sales = €60,000 − €12,000 = €48,000, so profit is €80,000 − €48,000 = €32,000.",
+        "Closing stock is €8,000 under marginal costing and €12,000 under absorption costing, a difference of €4,000. The profit difference is also €4,000 (€32,000 − €28,000).",
+        "The €4,000 is 20% of the €20,000 fixed overhead: the share carried forward in the closing stock under absorption costing. Under marginal costing all €20,000 is charged against the year."
+      ],
+      "tip": "Explain why the profits differ: absorption costing carries part of the fixed overhead forward in closing stock, while marginal costing charges all of it to this year. Give the difference in both stock value and profit."
+    }
+  ],
+  "keyTerms": [
+    { "term": "(Higher Level) Sensitivity analysis", "definition": "\"What if?\" analysis: a technique showing the effect on break-even and profit of a change in one factor, such as selling price, sales volume, variable costs or fixed costs." },
+    { "term": "Special order", "definition": "An offer for extra units at a lower price; with spare capacity it is accepted if the price is more than the variable cost per unit." },
+    { "term": "Marginal costing", "definition": "A method that values stock at variable production cost only and charges fixed production overhead in full against the period's profit." },
+    { "term": "Absorption costing", "definition": "A method that values stock at full production cost, including a share of fixed production overhead, which is carried forward in closing stock." },
+    { "term": "Spare capacity", "definition": "Unused ability to produce more, so extra units can be made without any increase in fixed costs." }
+  ],
+  "factCards": [
+    { "term": "(Higher Level) Sensitivity analysis: the four factors", "definition": "It shows the effect on break-even and profit of a change in selling price, sales volume, variable costs or fixed costs." },
+    { "term": "(Higher Level) Sensitivity analysis: method", "definition": "Change one factor at a time, keep the others as in the budget, recalculate the contribution per unit, break-even point and profit, and compare the change in profit for the same percentage change in each factor." },
+    { "term": "(Higher Level) Effect of a change in volume", "definition": "A change in volume does not change the contribution per unit or the break-even point; it changes the total contribution and the profit." },
+    { "term": "(Higher Level) Effect of a change in fixed costs", "definition": "A change in fixed costs does not change the contribution per unit; it changes the break-even point and the profit." },
+    { "term": "(Higher Level) Price change and commission", "definition": "A cost that is a percentage of sales, such as commission, changes when the selling price changes, so recalculate the variable cost per unit." },
+    { "term": "Comparing two options", "definition": "Prepare a marginal costing statement for each option, choose the one with the higher profit, and state both profits and the difference." },
+    { "term": "New break-even point after a rise in fixed costs", "definition": "New break-even units = new fixed costs ÷ contribution per unit." },
+    { "term": "Special order rule", "definition": "With spare capacity, accept an order if its price is more than the variable cost per unit, because the extra contribution is extra profit and the fixed costs are unchanged." },
+    { "term": "Closing stock value: marginal and absorption", "definition": "Marginal costing values closing stock at variable production cost only; absorption costing values it at full production cost including fixed production overhead." },
+    { "term": "Profit difference between the two methods", "definition": "When stock rises, absorption profit is higher than marginal profit by the fixed overhead carried in the closing stock; when production equals sales the profits are equal." },
+    { "term": "Which costing method for the financial accounts", "definition": "Absorption costing, because it agrees with standard accounting practice and matches costs to revenues; marginal costing is used for internal decisions." },
+    {"term": "Uses of sensitivity analysis for management", "definition": "Management can see how much a forecast can be wrong before a loss results, and plan ahead for different outcomes."},
+    {"term": "Rounding a break-even answer in each sensitivity scenario", "definition": "Round break-even units up to a whole unit in each scenario, and label the answer \"units\"."},
+    {"term": "Layout when comparing marginal and absorption costing statements", "definition": "Two statements side by side, in order: the marginal costing statement first (variable costs, closing stock at variable cost, contribution, fixed costs, profit), then the absorption costing statement (all production costs, closing stock at full cost, profit)."},
+    {"term": "Closing stock fraction when 2,000 of 10,000 units made are unsold", "definition": "Closing stock is 20% of the production cost under each method."}
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units, giving a budgeted profit of €24,000. What is meant by sensitivity analysis? Show its effect for Business B by changing, one at a time and each by 10%, (i) the selling price to €33 (variable cost stays €18), (ii) sales volume to 7,200 units, (iii) fixed costs to €79,200. Calculate for each the contribution per unit, break-even point (units) and profit.",
+      "model": "| Scenario | Contribution per unit € | Break-even (units) | Profit € | Change in profit € |\n| Budget | 12.00 | 6,000 | 24,000 | – |\n| Selling price +10% (€33) | 15.00 | 4,800 | 48,000 | +24,000 |\n| Sales volume −10% (7,200 units) | 12.00 | 6,000 | 14,400 | −9,600 |\n| Fixed costs +10% (€79,200) | 12.00 | 6,600 | 16,800 | −7,200 |\nW1 Price €33: contribution €33 − €18 = €15; break-even €72,000 ÷ €15 = 4,800 units; profit 8,000 × €15 − €72,000 = €120,000 − €72,000 = €48,000.\nW2 Volume 7,200: profit 7,200 × €12 − €72,000 = €86,400 − €72,000 = €14,400; contribution per unit and break-even unchanged.\nW3 Fixed costs €79,200: break-even €79,200 ÷ €12 = 6,600 units; profit 8,000 × €12 − €79,200 = €96,000 − €79,200 = €16,800.\nMeaning: sensitivity analysis (\"what if?\" analysis) shows the effect on profit of changes in selling price, volume, variable costs or fixed costs. Each factor changed by 10%, so the comparison is fair: profit is most sensitive to the selling price (a 10% rise adds €24,000, against −€9,600 for volume and −€7,200 for fixed costs)."
+    },
+    {
+      "marks": 14,
+      "prompt": "Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units. Business B is considering two options. Option A: reduce the selling price to €28, which increases sales volume by 25%. Option B: spend an extra €8,000 on advertising, which increases sales volume by 10% at the present price. Prepare a marginal costing statement for each option and write a brief recommendation.",
+      "model": "Option A (10,000 units at €28):\n| | € | € |\n| Sales (10,000 × €28) | | 280,000 |\n| Less variable costs (10,000 × €18) | | (180,000) |\n| | | --- |\n| **Contribution** | | **100,000** |\n| Less fixed costs | | (72,000) |\n| | | --- |\n| **Profit** | | **28,000** |\n| | | === |\nOption B (8,800 units at €30, fixed costs €80,000):\n| | € | € |\n| Sales (8,800 × €30) | | 264,000 |\n| Less variable costs (8,800 × €18) | | (158,400) |\n| | | --- |\n| **Contribution** | | **105,600** |\n| Less fixed costs | | (80,000) |\n| | | --- |\n| **Profit** | | **25,600** |\n| | | === |\nRecommendation: choose Option A. Profit is €28,000, which is €2,400 greater than Option B (€25,600) and €4,000 greater than the budgeted profit of €24,000."
+    },
+    {
+      "marks": 6,
+      "prompt": "In a year Business B made 6,000 units and sold 5,000. Variable production cost was €5 a unit and fixed production overhead was €12,000. Calculate the value of closing stock under marginal costing and under absorption costing, and explain why profits differ.",
+      "model": "W1 Marginal costing closing stock = 1,000 units × €5 = €5,000.\nW2 Fixed overhead per unit made = €12,000 ÷ 6,000 = €2.\nW3 Absorption costing closing stock = 1,000 × (€5 + €2) = €7,000.\nW4 Difference = €2,000, which is the fixed overhead in the closing stock (1,000 × €2). Absorption costing carries €2,000 of fixed overhead forward into the next period, so its profit is €2,000 higher; marginal costing charges the whole €12,000 against this year's profit."
+    },
+    {
+      "marks": 4,
+      "prompt": "A customer offers to buy 500 extra units of Business B's product at €22 a unit. Business B sells its product at €30 a unit with a variable cost of €18 a unit, has spare capacity, and its fixed costs would not change. Should it accept? Show the extra profit.",
+      "model": "| | € | € |\n| Sales of the order (500 × €22) | | 11,000 |\n| Less variable costs (500 × €18) | | (9,000) |\n| | | --- |\n| **Extra contribution = extra profit** | | **2,000** |\n| | | === |\nAccept: the price of €22 is above the variable cost of €18, so the order adds €2,000 to profit."
+    }
+  ]
+}

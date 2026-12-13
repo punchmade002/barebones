@@ -1,0 +1,183 @@
+CHAPTER acc12
+
+=== acc12-s1
+MUST-COVER ITEMS
+[acc12-s1:L1] A limited company is required by law to prepare final accounts (Trading, Profit and Loss Account and Balance Sheet) for each financial year; accounts are prepared, filed and, for some companies, published. (Outline §1.)
+[acc12-s1:L2] The directors are responsible for the preparation of the financial statements (Teacher Guidelines 5.8, 5.9).
+[acc12-s1:L3] Internal accounts (this chapter) are for the directors, managers and shareholders and use the layout set out here; published accounts are a fuller, standard-format set sent outside the company (published accounts chapter). At Ordinary Level this block is a short statement only.
+[acc12-s1:L4] No Act, section number, filing deadline or penalty is checked: do not name one.
+[acc12-s1:C1] (assumed) The Trading Account and the adjustments (depreciation, accruals, prepayments, bad debts, provision for bad debts, stock) are done as for a sole trader.
+[acc12-s1:C2] A company is owned by shareholders, so there are no drawings and no owner's capital account. The owners' stake is share capital and reserves.
+[acc12-s1:C3] A company also has costs a sole trader does not: interest on loans (debentures, mortgage), directors' fees (an administration expense), corporation tax, and dividends to shareholders.
+[acc12-s1:C4] Interest is an expense: it is deducted before tax. Tax is deducted next. Dividends and transfers to reserves are not expenses: they are shares of the profit left after tax (appropriation).
+[acc12-s1:H1] Trading Account: Sales − cost of sales = gross profit, where cost of sales = opening stock + purchases (adjusted) − closing stock.
+[acc12-s1:H2] Expenses are grouped under two headings, administration and selling and distribution, each with a subtotal. A heading omitted or a figure under the wrong heading loses marks.
+[acc12-s1:H3] Administration (checked in SEC schemes): salaries and general expenses, stationery, insurance, directors' fees, depreciation of buildings and of office equipment.
+[acc12-s1:H4] Selling and distribution (checked in SEC schemes): advertising, depreciation of delivery vans, bad debts, commission, loss on sale of a delivery van.
+[acc12-s1:H5] Other operating income is added after the expenses: discount received, rent received, commission received, decrease in the provision for bad debts (standard treatment). An increase in the provision for bad debts is a Selling and Distribution expense (checked in SEC schemes).
+[acc12-s1:H6] Gross profit − total expenses + other operating income = operating profit.
+[acc12-s1:H7] After operating profit: add investment income (if any); deduct debenture, loan or mortgage interest (the financial item) to reach net profit before taxation.
+[acc12-s1:H8] Debenture interest = interest rate × the nominal value of the debentures, charged for the whole year in the Profit and Loss Account, whether or not it has all been paid. The unpaid part is interest due, a creditor in the Balance Sheet.
+[acc12-s1:H9] Net profit before taxation − corporation tax = net profit after taxation.
+[acc12-s1:H10] Appropriation: from net profit after taxation deduct dividends (preference, interim ordinary, proposed ordinary) and transfers to reserves (e.g. general reserve). The result is the retained profit for the year.
+[acc12-s1:H11] Retained profit for the year + Profit and Loss balance at the start of the year (01/01) = Profit and Loss balance at the end of the year (31/12). If the opening balance is a loss it is written in brackets and deducted.
+[acc12-s1:H12] The order of the lines is fixed: gross profit, expenses, other operating income, operating profit, investment income, interest, net profit before taxation, tax, net profit after taxation, appropriation, retained profit, Profit and Loss balance. The Profit and Loss Account and the appropriation may be shown as one continuous statement.
+[acc12-s1:H13] Layout (K13): a vertical statement with the figures in an inner column and the subtotals in an outer column. Worked example 1.
+[acc12-s1:R1] (assumed) A figure is calculated once and used twice: the same number appears in two statements.
+[acc12-s1:R2] Retained profit: the closing Profit and Loss balance is carried to the Balance Sheet under capital and reserves.
+[acc12-s1:R3] Transfer to a general reserve: the general reserve in the Balance Sheet = its opening balance + the transfer.
+[acc12-s1:R4] Corporation tax charge: the amount unpaid at the year end is a creditor (taxation due) in the Balance Sheet.
+[acc12-s1:R5] Interest due and proposed dividend: each is a creditor due within one year in the Balance Sheet.
+[acc12-s1:R6] Depreciation charge in the Profit and Loss Account: added to the accumulated depreciation in the fixed assets in the Balance Sheet.
+[acc12-s1:R7] Closing stock: deducted in the Trading Account and shown as a current asset in the Balance Sheet.
+[acc12-s1:T1] Corporation tax is the tax a company pays on its profit. It is charged to the Profit and Loss Account after net profit before taxation.
+[acc12-s1:T2] The question gives the tax either as an amount or as a percentage of the net profit before taxation: calculate it from the given data (percentage × net profit before taxation). The percentage in a question is a sample rate; use the rate given and no other.
+[acc12-s1:T3] Tax charged for the year is a liability. The part not yet paid is shown under creditors: amounts falling due within one year (taxation due). If part was paid in the year, the Profit and Loss Account still shows the full charge and only the unpaid balance is a creditor.
+[acc12-s1:T4] Tax is not an expense in the sense of the expense headings: it is not part of administration or selling and distribution and is not deducted before operating profit.
+[acc12-s1:D1] A dividend is a share of the company's profit paid to its shareholders. It is paid out of profit after tax and is not an expense.
+[acc12-s1:D2] Preference dividend: a fixed rate (%) on the issued preference shares, paid before any ordinary dividend. Preference dividend = rate × issued preference share capital.
+[acc12-s1:D3] Ordinary dividend: not fixed; the directors decide it from the profit, as a % of the issued ordinary shares or an amount per share. The ordinary shareholders are the owners who take the risk, and receive what the directors decide to pay from profit.
+[acc12-s1:D4] Interim dividend: paid during the year (part-way through the year). It has been paid, so the bank is reduced and there is no liability at the year end.
+[acc12-s1:D5] Final (proposed) dividend: declared at the year end and paid after it. It is appropriated from the year's profit, and because it has not been paid, it is a creditor due within one year in the Balance Sheet (proposed dividend).
+[acc12-s1:D6] Total ordinary dividend for the year = interim + proposed. Preference and ordinary dividends are both calculated on issued shares, not authorised shares.
+[acc12-s1:D7] Dividend per share = total ordinary dividend ÷ number of issued ordinary shares. (Used in ratios; Interpretation chapters.)
+[acc12-s1:D8] Debentures are loans, so debenture holders are lenders, not owners. They receive interest at a fixed rate whether or not the company makes a profit. Dividends are different: they depend on profit and are paid to owners.
+[acc12-s1:D9] Layout (K13): the appropriation and the extract from the Balance Sheet (taxation due, proposed dividend, interest due; reserves). Worked examples 1 and 2.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Corporation tax = The tax a company pays on its profit, charged in the Profit and Loss Account after net profit before taxation.
+KT Operating profit = Gross profit minus total expenses plus other operating income, before interest and tax.
+KT Net profit before taxation = Operating profit plus investment income minus interest, before corporation tax is deducted.
+KT Net profit after taxation = Net profit before taxation minus corporation tax; the profit available for dividends and reserves.
+KT Debenture = A loan to a company, on which it pays interest at a fixed rate whether or not it makes a profit.
+KT Debenture interest = The fixed rate of interest times the nominal value of the debentures, charged for the whole year in the Profit and Loss Account.
+KT Dividend = A share of the company's profit after tax paid to its shareholders; it is not an expense.
+KT Preference dividend = A dividend at a fixed rate on the issued preference shares, paid before any ordinary dividend.
+KT Ordinary dividend = The share of the profit that the directors decide to pay to the ordinary shareholders; it is not fixed.
+KT Interim dividend = A dividend paid part-way through the year, so it is not a creditor at the year end.
+KT Proposed dividend = The final dividend declared at the year end and paid afterwards, shown as a creditor due within one year.
+KT Appropriation = The sharing out of net profit after taxation to dividends and reserves; these are not expenses.
+KT General reserve = Profit set aside and kept in the company, built up by a transfer from the appropriation each year.
+KT Retained profit = Net profit after taxation minus dividends and transfers to reserves; the profit left in the company for the year.
+KT Administration expenses = The heading for the costs of running the business, such as salaries, directors' fees and depreciation of buildings.
+KT Selling and distribution expenses = The heading for the costs of selling and delivering goods, such as advertising, depreciation of delivery vans and bad debts.
+FC Cost of sales and gross profit formulas = Cost of sales = opening stock + purchases (adjusted) − closing stock. Gross profit = sales − cost of sales.
+FC Operating profit formula = Operating profit = gross profit − total expenses + other operating income.
+FC Net profit before and after taxation = Net profit before taxation = operating profit + investment income − interest. Net profit after taxation = net profit before taxation − tax.
+FC Debenture interest charged and due = Interest charged = rate × nominal value of the loan, for the whole year. Interest due = charge − amount paid.
+FC How to calculate corporation tax = Tax = the percentage given × net profit before taxation. Use the rate in the question.
+FC Preference dividend formula = Preference dividend = rate × issued preference share capital.
+FC Dividend per share = Dividend per share = total ordinary dividend ÷ number of issued ordinary shares. Total ordinary dividend = interim + proposed.
+FC Retained profit and closing Profit and Loss balance = Retained profit = net profit after taxation − dividends − transfers to reserves. Closing balance = opening balance + retained profit.
+FC Order of lines in the Profit and Loss Account = Gross profit, expenses, other operating income, operating profit, investment income, interest, net profit before taxation, tax, net profit after taxation, appropriation, retained profit, Profit and Loss balance.
+FC Administration expenses: examples = Salaries and general expenses, stationery, insurance, directors' fees, depreciation of buildings and of office equipment.
+FC Selling and distribution expenses: examples = Advertising, depreciation of delivery vans, bad debts, commission, loss on sale of a delivery van, and an increase in the provision for bad debts.
+FC Other operating income: examples = Discount received, rent received, commission received, and a decrease in the provision for bad debts.
+FC Which items from the appropriation are creditors? = Only the proposed dividend, taxation due and interest due. Interim and preference dividends were paid, so they are not creditors.
+FC General reserve at 31/12 = General reserve = its opening balance + the transfer from the appropriation.
+FC Interest compared with dividends = Interest is a fixed-rate expense paid to lenders, deducted before tax. A dividend is paid to owners from profit after tax and is not an expense.
+FC Order of deductions after operating profit = First interest, to reach net profit before taxation; then tax; then dividends and transfers to reserves, to reach retained profit.
+Q Larkfield Ltd, year ended 31/12/2026 (sample data). Prepare the Profit and Loss Account and appropriation. Gross profit is €210,000. Administration: salaries €60,000; general expenses €18,000; depreciation of buildings €6,000. Selling and distribution: advertising €22,000; depreciation of delivery vans €10,000. Discount received €4,000. 10% debentures €60,000, of which €4,000 interest was paid in the year. Corporation tax is 20% of net profit before taxation (sample rate). Issued capital: 150,000 4% preference shares at €1. The preference dividend was paid; interim ordinary dividend paid €12,000; proposed ordinary dividend €15,000; transfer to general reserve €10,000. Profit and Loss balance at 01/01/2026 €41,400. || MODEL: W1 administration 60,000 + 18,000 + 6,000 = 84,000; selling and distribution 22,000 + 10,000 = 32,000; expenses 116,000.
+W2 operating profit 210,000 − 116,000 + 4,000 = 98,000.
+W3 interest 10% × 60,000 = 6,000 charged (4,000 paid, 2,000 due); net profit before taxation 92,000.
+W4 tax 20% × 92,000 = 18,400; net profit after taxation 73,600.
+W5 preference dividend 4% × 150,000 = 6,000; appropriation
+Q A company has trade creditors of €25,000. Its corporation tax charge for the year is €18,400 and none has been paid. It has 10% debentures of €60,000 on which €4,000 of the year's interest has been paid. Its proposed ordinary dividend is €15,000, and the interim and preference dividends were paid during the year. Its closing Profit and Loss balance is €72,000. Show the creditors due within one year, and state where the Profit and Loss balance appears in the Balance Sheet. || MODEL: W1 interest due 6,000 − 4,000 = 2,000; tax due 18,400 (none paid); proposed dividend 15,000; creditors 25,000 + 18,400 + 15,000 + 2,000 = 60,400. The interim and preference dividends were paid, so they are not creditors; the proposed dividend, tax and interest due are.
+| | € | € |
+| Creditors: amounts falling due within 1 year | | |
+| Trade creditors | 25,000 | |
+| Corporation tax due | 18,400 | |
+Q Explain the term (i) preference dividend, (ii) ordinary dividend, and (iii) state one way in which debenture interest differs from a dividend. || MODEL: (i) A preference dividend is a fixed rate of dividend paid on the issued preference shares, and it is paid before any ordinary dividend. (ii) An ordinary dividend is the share of the profit that the directors decide to pay to the ordinary shareholders; it is not fixed. (iii) Debenture interest is a fixed-rate expense paid to lenders whether or not there is a profit, and it is deducted before tax. 
+Q A company has 200,000 ordinary shares of €1 issued. It paid an interim dividend of €8,000 and proposes a final dividend of €12,000. Calculate the total ordinary dividend and the dividend per share, and state which of the two dividends is a creditor at the year end. || MODEL: Total ordinary dividend 8,000 + 12,000 = 20,000. Dividend per share 20,000 ÷ 200,000 = €0.10 (10 cent). The proposed (final) dividend of €12,000 is a creditor, because it has not been paid at the year end; the interim dividend has already been paid.
+Q Dunmore Ltd, year ended 31/12/2026 (sample data). Gross profit €185,000. Administration: salaries €52,000; directors' fees €18,000; insurance €6,000; depreciation of office equipment €4,000. Selling and distribution: advertising €21,000; increase in provision for bad debts €1,500; depreciation of delivery van €7,500. Rent received €9,000. The company has 6% debentures of €100,000 on which €4,000 of interest has been paid. Corporation tax is 20% of net profit before taxation (sample rate). Issued share capital includes 150,000 4% preference shares of €1 each. Dividends: preference dividend proposed; interim ordinary dividend paid €6,000; proposed ordinary dividend €14,000. Transfer to general reserve €10,000. The Profit and Loss balance at 01/01/2026 was a loss of €8,000. Trade creditors at 31/12/2026 are €33,000.
+(a) Prepare the Profit and Loss Account from gross profit, with the appropriation, to the Profit and Loss balance at 31/12/2026.
+(b) Calculate the total creditors: amounts falling due within one year at 31/12/2026. || MODEL: W1 Administration: 52,000 + 18,000 + 6,000 + 4,000 = 80,000. Selling and distribution: 21,000 + 1,500 + 7,500 = 30,000.
+W2 Operating profit: 185,000 − 80,000 − 30,000 + 9,000 = 84,000.
+W3 Debenture interest: 6% × 100,000 = 6,000 charged; paid 4,000; due 2,000.
+W4 Net profit before taxation: 84,000 − 6,000 = 78,000. Tax: 20% × 78,000 = 15,600. Net profit after taxation: 62,400.
+W5 Preference divide
+
+=== acc12-s2
+MUST-COVER ITEMS
+[acc12-s2:V1] The Balance Sheet has three parts in order: fixed assets, then current assets less creditors due within one year (net current assets), then "Financed by": loans and share capital and reserves.
+[acc12-s2:V2] Fixed assets are shown in three columns: cost, accumulated depreciation, net book value (NBV = cost − accumulated depreciation). Each class (land and buildings, delivery vans, equipment) is on its own line, with a total. Intangible assets (e.g. patents) and financial assets (investments) are also fixed-asset headings: each is shown at NBV only, with no cost or depreciation columns, before current assets.
+[acc12-s2:V3] Current assets: closing stock, debtors less the provision for bad debts, prepayments, bank (if a positive balance).
+[acc12-s2:V4] Creditors: amounts falling due within one year: trade creditors, taxation due, proposed dividend, interest due, accrued expenses, and a bank overdraft (if the bank is overdrawn).
+[acc12-s2:V5] Net current assets (working capital) = current assets − creditors due within one year. If creditors are greater, the figure is negative and is written in brackets.
+[acc12-s2:V6] Total net assets = fixed assets + net current assets.
+[acc12-s2:V7] "Financed by": first creditors: amounts falling due after one year (debentures, mortgage, other loans, at their nominal value), then capital and reserves.
+[acc12-s2:V8] Capital and reserves: share capital with two columns, authorised and issued, then reserves (general reserve, any revaluation reserve) and the Profit and Loss balance.
+[acc12-s2:V9] Authorised share capital is the most the company is allowed to issue; issued share capital is what it has actually issued. Only the issued figure is in the total. Both are shown, each by class (ordinary, preference).
+[acc12-s2:V10] The total of "Financed by" (long-term loans + issued share capital + reserves + Profit and Loss balance) is called capital employed. It must equal total net assets.
+[acc12-s2:V11] Balancing check: total net assets = capital employed. If they differ, check the figures carried from the Profit and Loss Account (V14).
+[acc12-s2:V12] Layout (K13): vertical statement, headed "Balance Sheet as at 31/12/…". Worked example 1.
+[acc12-s2:G1] A reserve is part of the profit kept in the company (an appropriation of profit). It shows previous success and builds strength for later years (Teacher Guidelines 5.8).
+[acc12-s2:G2] Revenue reserves come from profit: general reserve and the Profit and Loss balance. A capital reserve, such as a revaluation reserve, does not come from trading profit: it comes from an increase in the value of an asset, so it is not profit available as a dividend.
+[acc12-s2:G3] A provision (e.g. for depreciation or bad debts) is also a credit balance, but it is made for a liability or likely loss, it reduces the asset and is charged as an expense. A reserve is an appropriation of profit and is part of the owners' funds.
+[acc12-s2:G4] Share capital is the owners' money put into the company; debentures are a loan (loan capital) and are not part of share capital or reserves. Interest on debentures is due before dividends.
+[acc12-s2:G5] Capital employed has components: share capital, reserves and long-term loans (V10). It is not just "the amount invested".
+[acc12-s2:G6] Q1 may carry a short related theory part (Teacher Guidelines 5.8): the terms in G1–G5, preference and ordinary shares, ordinary and preference dividend (see the Profit and Loss subsection).
+[acc12-s2:V13] (assumed) Closing stock, debtors, creditors, prepayments, accruals and the accumulated depreciation come from the adjustments taught in the sole-trader chapters.
+[acc12-s2:V14] Items carried from the Profit and Loss Account (check each is there): closing Profit and Loss balance; general reserve (opening + transfer); taxation due; proposed dividend; debenture interest due; accumulated depreciation (opening + this year's charge); closing stock.
+[acc12-s2:V15] Interim dividends and the preference dividend that have been paid are not in the Balance Sheet as creditors: they were paid from the bank.
+[acc12-s2:R1] (assumed) Land and buildings can rise in value (appreciate). A company may revalue them upwards, so the Balance Sheet shows their current value instead of cost less depreciation.
+[acc12-s2:R2] Revaluation is an accounting entry only: no cash moves and nothing is sold. The gain is on paper, not realised, so it is not profit.
+[acc12-s2:R3] Land is not depreciated. When the revaluation is of land and buildings together and the question gives the land element, the buildings element = total new value − land element.
+[acc12-s2:R4] Asset account: debit the increase in cost (new value − cost), with the details "Revaluation reserve"; the account then shows the new value.
+[acc12-s2:R5] Provision for depreciation account: the accumulated depreciation on the asset is cleared by a debit with the details "Revaluation reserve", leaving nil for that asset.
+[acc12-s2:R6] Revaluation reserve account: credit with the increase in cost and the accumulated depreciation cleared. Revaluation reserve = new value − NBV before revaluation (check).
+[acc12-s2:R7] The revaluation reserve is not credited to the Profit and Loss Account. It is a capital reserve, shown under capital and reserves in the Balance Sheet, and it is not a liability.
+[acc12-s2:R8] Depreciation after revaluation is charged on the new value of the buildings (not land) at the rate given, so the charge rises.
+[acc12-s2:B1] Before: fixed assets at cost less accumulated depreciation. After: at the new value with nil accumulated depreciation, so NBV rises by the revaluation reserve.
+[acc12-s2:B2] Total net assets rise by the revaluation reserve, and capital and reserves rise by the same amount (the new revaluation reserve line), so the Balance Sheet still balances.
+[acc12-s2:B3] Layout (K14): the asset account, the provision for depreciation account and the revaluation reserve account in T-form, then a Balance Sheet extract. Worked example 2.
+[acc12-s2:B4] Only upward revaluation is on the syllabus here. The sale of a revalued asset (transfer of the reserve) belongs to the fixed assets chapter; do not teach it here.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Net book value (NBV) = The cost of a fixed asset minus its accumulated depreciation.
+KT Net current assets = Current assets minus creditors due within one year; also called working capital.
+KT Total net assets = Fixed assets plus net current assets.
+KT Creditors: amounts falling due within one year = Amounts owed that must be paid within a year, such as trade creditors, taxation due, proposed dividend, interest due and a bank overdraft.
+KT Authorised share capital = The most share capital the company is allowed to issue; it is shown for information and is not added into the total.
+KT Issued share capital = The share capital the company has actually issued; only this figure is added into capital and reserves.
+KT Capital employed = Long-term loans plus issued share capital, reserves and the Profit and Loss balance; it equals total net assets.
+KT Reserve = Part of the profit kept in the company; an appropriation of profit that forms part of the owners' funds.
+KT Revenue reserve = A reserve that comes from profit, such as the general reserve and the Profit and Loss balance.
+KT Capital reserve = A reserve that comes from an increase in the value of an asset, not from trading profit, such as a revaluation reserve.
+KT Provision = An amount set aside for a liability or likely loss, which reduces an asset and is charged as an expense.
+KT Revaluation of an asset = An accounting entry that raises land and buildings to their current value; no cash moves and nothing is sold.
+KT Revaluation reserve = A capital reserve equal to the new value minus the NBV before revaluation; it is not profit and is not credited to the Profit and Loss Account.
+KT Debenture = A loan to the company on which it pays interest at a fixed rate; shown under creditors due after one year, not as share capital.
+FC NBV of a fixed asset = Net book value = cost − accumulated depreciation.
+FC Net current assets and total net assets = Net current assets = current assets − creditors due within one year. Total net assets = fixed assets + net current assets.
+FC Capital employed formula = Capital employed = long-term loans + issued share capital + reserves + Profit and Loss balance. It equals total net assets.
+FC Order of the vertical Balance Sheet = Fixed assets; current assets less creditors due within one year; total net assets; then Financed by: loans after one year, then capital and reserves, ending on capital employed.
+FC Current assets in a company Balance Sheet = Closing stock, debtors less the provision for bad debts, prepayments, and bank if it is a positive balance.
+FC Creditors due within one year: list = Trade creditors, taxation due, proposed dividend, interest due, accrued expenses, and a bank overdraft if the bank is overdrawn.
+FC Intangible and financial fixed assets = Intangible assets such as patents, and financial assets such as investments, are shown at NBV only, before current assets.
+FC Which share capital is added into the total? = Only the issued share capital. Authorised share capital is shown for information, by class, in its own column.
+FC Items carried from the Profit and Loss Account = Closing Profit and Loss balance, general reserve (opening + transfer), taxation due, proposed dividend, interest due, accumulated depreciation (opening + this year's charge) and closing stock.
+FC Reserve compared with provision = A reserve is an appropriation of profit and part of the owners' funds. A provision is for a liability or likely loss, reduces the asset and is charged as an expense.
+FC Revaluation reserve formula = Revaluation reserve = new value − NBV before revaluation = increase in cost + accumulated depreciation cleared.
+FC Revaluation entries: three accounts = Asset account: debit the increase in cost. Provision for depreciation account: debit the accumulated depreciation cleared. Revaluation reserve account: credit both amounts.
+FC Buildings element and depreciation after revaluation = Buildings element = total new value − land element. Depreciation = rate × new value of the buildings; land is not depreciated.
+FC Effect of an upward revaluation on the Balance Sheet = NBV and total net assets rise by the revaluation reserve, and capital and reserves rise by the same amount, so the Balance Sheet still balances.
+FC Where the revaluation reserve is shown = Under capital and reserves in the Balance Sheet. It is a capital reserve, not a liability, and is not credited to the Profit and Loss Account.
+Q Ashgrove Ltd, at 31/12/2026 (sample data). Prepare the Balance Sheet. Land and buildings: cost €400,000, accumulated depreciation €40,000. Equipment: cost €90,000, accumulated depreciation €36,000. Closing stock €32,000; debtors €28,000 with a provision for bad debts of €1,400; insurance prepaid €1,200; bank €18,200 (positive). Trade creditors €21,000; corporation tax due €14,000; proposed ordinary dividend €9,000; debenture interest due €1,500. 7% debentures €100,000. Ordinary shares at €1: authorised €400,000, issued €250,000. 6% preference shares at €1: authorised €100,000, issued €50,000. General reserve €30,000. Profit and Loss balance €16,500. || MODEL: W1 NBV: land and buildings 400,000 − 40,000 = 360,000; equipment 90,000 − 36,000 = 54,000; total cost 490,000, acc dep 76,000, NBV 414,000.
+W2 current assets 32,000 + (28,000 − 1,400) + 1,200 + 18,200 = 78,000.
+W3 creditors 21,000 + 14,000 + 9,000 + 1,500 = 45,500; net current assets 78,000 − 45,500 = 32,500; total net assets 414,000 + 32,500 = 446,500.
+W4 issued capital 250,000 + 50,000 = 300,000
+Q A company holds land and buildings at cost €360,000: land €90,000 and buildings €270,000. Buildings are depreciated at 2% of cost per year (straight line); land is not depreciated. Accumulated depreciation at 01/01/2027 is €54,000 (10 years at 5,400). On 01/01/2027 the property is revalued at €520,000, of which the land is €150,000. (a) Prepare the land and buildings account, the provision for depreciation account and the revaluation reserve account. (b) Calculate the depreciation for 2027. (c) Show the fixed assets extract after the revaluation. || MODEL: W1 NBV before 360,000 − 54,000 = 306,000; increase in cost 520,000 − 360,000 = 160,000; revaluation reserve 160,000 + 54,000 = 214,000 (check 520,000 − 306,000 = 214,000).
+W2 buildings element 520,000 − 150,000 = 370,000; depreciation 2% × 370,000 = 7,400.
+Land and buildings account:
+| Dr | € | Cr | € |
+| 01/01/2027 Balance b/d | 360,000 | 01/01/2027 Balance c/d | 520,000 |
+| 01/01/2027 Revaluatio
+Q Explain (i) capital employed, (ii) the difference between a reserve and a provision, and (iii) why a revaluation reserve is not profit available as a dividend. || MODEL: (i) Capital employed is long-term loans + issued share capital + reserves + Profit and Loss balance; it is not just the amount invested, and it equals total net assets. (ii) A reserve is part of the profit kept in the company, an appropriation of profit that is part of the owners' funds. A provision is made for a liability or likely loss, reduces the asset and is charged as an expense. (iii) A rev
+Q State where each of these figures from the Profit and Loss Account appears in the Balance Sheet: (i) the closing Profit and Loss balance, (ii) corporation tax charged and unpaid, (iii) depreciation for the year, (iv) the proposed ordinary dividend, (v) the transfer to general reserve. || MODEL: (i) Under capital and reserves. (ii) Under creditors: amounts falling due within one year, as taxation due. (iii) Added to the accumulated depreciation in the fixed assets. (iv) Under creditors: amounts falling due within one year. (v) As the general reserve under capital and reserves (opening balance + the transfer).
+Q Marlow Ltd holds land and buildings at cost €600,000: land €150,000 and buildings €450,000 (sample data). Buildings are depreciated at 2% of cost per year (straight line); land is not depreciated. Accumulated depreciation at 01/01/2026 is €63,000 (7 years). On 01/01/2026 the property is revalued at €900,000, of which the land is €300,000. Other net assets are €410,000; issued share capital €500,000; general reserve €80,000; Profit and Loss balance €367,000.
+(a) Calculate the revaluation reserve and check your answer in a second way.
+(b) Calculate the depreciation charge for 2026 on the new value.
+(c) Show total net assets and capital employed (financed by) before and after the revaluation.
+(d) Explain why the revaluation reserve is not profit available for dividends. || MODEL: W1 NBV before: 600,000 − 63,000 = 537,000.
+W2 Revaluation reserve: increase in cost 900,000 − 600,000 = 300,000 + accumulated depreciation cleared 63,000 = 363,000. Check: new value − NBV = 900,000 − 537,000 = 363,000.
+W3 Buildings element of the new value: 900,000 − 300,000 = 600,000. Depreciation 2026: 2% × 600,000 = 12,000 (land nil). It was 9,000 on the old cost.
+W4 Before: 537,000 + 410,000 =

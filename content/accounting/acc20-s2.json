@@ -1,0 +1,292 @@
+{
+  "loId": "acc20-s2",
+  "chapterId": "acc20",
+  "subsection": "2. Final accounts from incomplete records (control accounts; mark-up, margin and ratios (HL))",
+  "syllabusRef": "8.7",
+  "notes": [
+    {
+      "h": "The control account method: the plan",
+      "b": "Sometimes a question wants full final accounts, not just a profit figure. The owner has no sales or purchases accounts, so those two figures must be calculated first, and the control account method is how you do it.",
+      "points": [
+        "The owner has no sales, purchases or expense accounts, but there is a cash and bank summary, opening and closing debtors, creditors and stock, and details of drawings. Sales and purchases are not given, so they must be calculated before the final accounts can be prepared.",
+        "A control account is a total account for all debtors (or all creditors). Balancing it gives the figure that is missing.",
+        "The order of work: 1. opening statement of affairs, to find the opening capital. 2. Cash and bank summary, to find the closing balances and any missing cash sales. 3. Debtors control account, to find credit sales. 4. Creditors control account, to find credit purchases.",
+        "5. Total sales and total purchases. 6. Each expense, adjusted for accruals and prepayments, and the private part of any expense. 7. The Trading, Profit and Loss Account. 8. The Balance Sheet.",
+        "Opening capital comes from the opening statement of affairs (assets less liabilities at the start of the year). The Balance Sheet then shows opening capital, plus any capital introduced, plus net profit, less drawings, = closing capital."
+      ],
+      "tip": "Read exactly which statement is required (a Trading, Profit and Loss Account, a Balance Sheet, or a profit statement) and prepare only that. Opening capital is the opening statement of affairs, not the closing figure."
+    },
+    {
+      "h": "Cash and bank summaries",
+      "b": "The cash and bank summaries are the starting point, because sales and purchases are worked out from what went in and out of them. Each lodgement and payment has to be sorted into its type.",
+      "points": [
+        "A bank summary is a bank account in ledger form (Dr / Cr). The opening balance and lodgements go on the debit side and payments on the credit side. The closing balance is the balancing figure, carried down and brought down.",
+        "Calculate the closing bank balance as opening balance + lodgements − payments. It is used in the Balance Sheet, so if it is wrong the Balance Sheet and the capital are wrong.",
+        "Sort the lodgements: from debtors (to the debtors control account), cash sales lodged (to sales), income such as commission or dividends (to the Profit and Loss Account), and the owner's private money (capital introduced).",
+        "Sort the payments: to creditors (to the creditors control account), to expenses, to drawings (private spending) and, if they appear, to the purchase of fixed assets.",
+        "A cash account in ledger form is used where takings are kept in cash. Cash sales = cash lodged to the bank + cash paid out (for purchases, expenses, drawings) + closing cash − opening cash.",
+        "Cash lodged to the bank from takings is a transfer from cash to bank, not a second sale, so it is not added on top of the cash sales.",
+        "Layout: the bank and cash summaries as ledger accounts in Dr / Cr form, with the opening and closing balances."
+      ],
+      "tip": "Complete the bank summary as a ledger account and carry down the balance, because that balance feeds the Balance Sheet and the capital check. Use the cash account to find cash sales, and treat the lodgement as a transfer."
+    },
+    {
+      "h": "Control accounts: credit sales, credit purchases, total sales and purchases",
+      "b": "A control account is balanced like any ledger account, but the figure that balances it is the one the owner did not record: credit sales in the debtors account and credit purchases in the creditors account.",
+      "points": [
+        "Debtors control account: the debit side has opening debtors and credit sales. The credit side has cash and cheques received from debtors (from the bank summary), discount allowed, sales returns, bad debts written off and closing debtors.",
+        "Credit sales = total of the credit side of the debtors control account − opening debtors (if no other debit items). Only the cheques from debtors go in, not lodgements from cash sales or commission.",
+        "Creditors control account: the credit side has opening creditors and credit purchases. The debit side has payments to creditors (from the bank summary), discount received, purchases returns and closing creditors.",
+        "Credit purchases = total of the debit side of the creditors control account − opening creditors (if no other credit items).",
+        "Total sales = credit sales + cash sales. Credit sales alone is not the sales figure. Cash sales come from the cash summary, or are the cash lodged if all takings are lodged.",
+        "Total purchases = credit purchases + cash purchases (from the cash summary). Goods taken from stock by the owner for private use are drawings, so deduct them from purchases at cost in the trading account working.",
+        "Returns are shown against sales and purchases in the trading account. Discount allowed is an expense and discount received is income in the Profit and Loss Account, so do not swap them. Bad debts written off are an expense."
+      ]
+    },
+    {
+      "h": "Expenses, changes in capital and gains",
+      "b": "With sales and purchases found, the rest of the Profit and Loss Account is built from the payments in the summaries, adjusted so that each expense belongs to the right year.",
+      "points": [
+        "Each expense = the amount paid (from the bank or cash summary) adjusted for the accrual or prepayment at the start and the end of the year: paid + closing accrual − opening accrual − closing prepayment + opening prepayment.",
+        "If a percentage of an expense is private, that part of the year's charge is drawings and is left out of the Profit and Loss Account.",
+        "Depreciation is a charge for the year (cost × the given rate) that does not appear in the cash summary, because no cash is paid. The Balance Sheet shows cost, accumulated depreciation and net book value.",
+        "Changes in capital: capital introduced (lodged from private funds) and drawings (cash, cheques and goods taken) change the owner's capital in the Balance Sheet. They are not income or expenses.",
+        "Gains: income such as commission received or dividends lodged to the bank is added in the Profit and Loss Account, and so is discount received. Commission and dividends are income, not sales and not capital.",
+        "Layout: a numbered working (W1, W2 and so on) for each figure that is not read directly from the data, shown with the answer."
+      ],
+      "tip": "Give a numbered working for each figure not read straight from the data: sales, purchases and each expense. Capital introduced goes in the Balance Sheet capital, not in the Profit and Loss Account."
+    },
+    {
+      "h": "The final accounts",
+      "b": "Once the workings are done, the final accounts are assembled in the usual vertical layout. A last check tells you whether any working was wrong.",
+      "points": [
+        "Trading account: sales (less returns) − cost of sales = gross profit. Cost of sales = opening stock + purchases (less returns and goods taken by the owner) − closing stock.",
+        "Profit and Loss Account: gross profit + gains (discount received, commission) − expenses (including depreciation, discount allowed, bad debts) = net profit. Present both vertically with labels and workings.",
+        "Balance Sheet (vertical): fixed assets (cost, accumulated depreciation, net book value), current assets (stock, debtors, prepayments, bank, cash), less current liabilities (creditors, accruals), net current assets, = net worth.",
+        "Financed by: opening capital + capital introduced + net profit − drawings = closing capital.",
+        "Check: the net worth on the top half of the Balance Sheet must equal closing capital. If the two differ there is an error in one of the workings, often the bank balance.",
+        "Layout: the opening statement of affairs, bank and cash summary, the two control accounts, the workings, the Trading, Profit and Loss Account, and the Balance Sheet.",
+        "Debtors on the Balance Sheet are the closing figure from the data, not the balance carried down from a wrongly completed control account."
+      ],
+      "tip": "Goods taken by the owner are deducted from purchases at cost, and they are drawings: do not forget them in the Balance Sheet capital."
+    },
+    {
+      "h": "Worked example: opening capital",
+      "b": "A sole trader, year ended 31 December (sample data). At 1 January: premises 300,000; equipment at cost 40,000 with accumulated depreciation 8,000; stock 12,000; debtors 9,000; insurance prepaid 600; bank 5,400; cash 300; creditors 7,000; light and heat due 400.",
+      "table": "| | € | € |\n| Assets | | |\n| Premises | 300,000 | |\n| Equipment (40,000 − 8,000) | 32,000 | |\n| Stock | 12,000 | |\n| Debtors | 9,000 | |\n| Insurance prepaid | 600 | |\n| Bank | 5,400 | |\n| Cash | 300 | |\n| | --- | |\n| **Total assets** | | **359,300** |\n| Less liabilities | | |\n| Creditors | 7,000 | |\n| Light and heat due | 400 | |\n| | --- | |\n| Total liabilities | | (7,400) |\n| | | --- |\n| **Capital at 1 January** | | **351,900** |\n| | | === |",
+      "points": [
+        "W1: equipment at book value = 40,000 − 8,000 = 32,000.",
+        "Assets = 300,000 + 32,000 + 12,000 + 9,000 + 600 + 5,400 + 300 = 359,300.",
+        "Liabilities = 7,000 + 400 = 7,400, so capital = 359,300 − 7,400 = 351,900. This is the opening capital for the Balance Sheet."
+      ]
+    },
+    {
+      "h": "Worked example: drawings and the cash account",
+      "b": "The same business. Cash takings of 40,000 were lodged to the bank. Before lodging, purchases of 6,200 were paid in cash, and the owner took cash of 150 per week and goods at cost of 100 per week. Cash was 300 at the start and 450 at the end. The owner also paid 9,600 of private drawings by cheque.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 300 | Bank (cash lodged) | 40,000 |\n| Sales (cash sales, balancing figure) | 54,150 | Purchases (cash) | 6,200 |\n| | | Drawings (150 × 52) | 7,800 |\n| | | Balance c/d | 450 |\n| | --- | | --- |\n| | **54,450** | | **54,450** |\n| | === | | === |\n| Balance b/d | 450 | | |",
+      "points": [
+        "W2 (drawings): cash 150 × 52 = 7,800, because weekly amounts are multiplied by 52. Goods at cost 100 × 52 = 5,200. Cheques 9,600. Total drawings = 22,600.",
+        "W3 (cash account): cash sales = 40,000 + 6,200 + 7,800 + 450 − 300 = 54,150. This is the balancing figure on the debit side.",
+        "The 40,000 lodged is a transfer from cash to bank, so it is a payment out of the cash account and not an extra sale. The goods taken (5,200) are not cash, so they are not in this account."
+      ]
+    },
+    {
+      "h": "Worked example: the bank account",
+      "b": "The same business. Lodged to the bank: cash takings 40,000; cheques from debtors 61,000; commission received 1,500; the owner's private savings 5,000. Paid from the bank: creditors 65,000; wages 18,300; light and heat 3,900; insurance 1,800; private drawings 9,600. Bank was 5,400 at the start.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 5,400 | Creditors | 65,000 |\n| Cash (lodged) | 40,000 | Wages | 18,300 |\n| Debtors | 61,000 | Light and heat | 3,900 |\n| Commission received | 1,500 | Insurance | 1,800 |\n| Capital introduced | 5,000 | Drawings | 9,600 |\n| | | Balance c/d | 14,300 |\n| | --- | | --- |\n| | **112,900** | | **112,900** |\n| | === | | === |\n| Balance b/d | 14,300 | | |",
+      "points": [
+        "W4: closing bank balance = 5,400 + 40,000 + 61,000 + 1,500 + 5,000 − (65,000 + 18,300 + 3,900 + 1,800 + 9,600) = 112,900 − 98,600 = 14,300.",
+        "Each lodgement is sorted: debtors to the control account, commission to the Profit and Loss Account, and the 5,000 from private savings to capital introduced.",
+        "The closing balance of 14,300 is carried down and brought down. It is the bank figure in the Balance Sheet, so an error here would make the capital wrong."
+      ]
+    },
+    {
+      "h": "Worked example: the debtors control account",
+      "b": "The same business. Debtors were 9,000 at the start and 11,500 at the end. Cheques received from debtors were 61,000, discount allowed 700, sales returns 1,200 and bad debts written off 400.",
+      "table": "| Dr | € | Cr | € |\n| Balance b/d | 9,000 | Bank | 61,000 |\n| Credit sales (balancing figure) | 65,800 | Discount allowed | 700 |\n| | | Sales returns | 1,200 |\n| | | Bad debts written off | 400 |\n| | | Balance c/d | 11,500 |\n| | --- | | --- |\n| | **74,800** | | **74,800** |\n| | === | | === |\n| Balance b/d | 11,500 | | |",
+      "points": [
+        "W5: credit side total = 61,000 + 700 + 1,200 + 400 + 11,500 = 74,800.",
+        "Credit sales = 74,800 − 9,000 = 65,800, the balancing figure on the debit side.",
+        "Only the 61,000 received from debtors goes on the credit side. The cash lodgements and the commission are not payments by debtors."
+      ]
+    },
+    {
+      "h": "Worked example: the creditors control account",
+      "b": "The same business. Creditors were 7,000 at the start and 8,200 at the end. Payments to creditors were 65,000, discount received 600 and purchases returns 800.",
+      "table": "| Dr | € | Cr | € |\n| Bank | 65,000 | Balance b/d | 7,000 |\n| Discount received | 600 | Credit purchases (balancing figure) | 67,600 |\n| Purchases returns | 800 | | |\n| Balance c/d | 8,200 | | |\n| | --- | | --- |\n| | **74,600** | | **74,600** |\n| | === | | === |\n| | | Balance b/d | 8,200 |",
+      "points": [
+        "W6: debit side total = 65,000 + 600 + 800 + 8,200 = 74,600.",
+        "Credit purchases = 74,600 − 7,000 = 67,600, the balancing figure on the credit side.",
+        "The opening creditors of 7,000 is on the credit side because it is owed to suppliers at the start. The closing 8,200 is carried down on the debit side."
+      ]
+    },
+    {
+      "h": "Worked example: the Trading, Profit and Loss Account",
+      "b": "The same business. At 31 December: stock 14,800; insurance prepaid 650; light and heat due 520. Commission received was 1,500. Equipment is depreciated at 10% of cost. The workings below feed the account.",
+      "table": "| | € | € | € |\n| Sales (W7) | | | 119,950 |\n| Less sales returns | | | (1,200) |\n| | | | --- |\n| **Net sales** | | | **118,750** |\n| Opening stock | | 12,000 | |\n| Purchases (W8) | 68,600 | | |\n| Less purchases returns | (800) | | |\n| | --- | | |\n| | | 67,800 | |\n| | | --- | |\n| Goods available for sale | | 79,800 | |\n| Less closing stock | | (14,800) | |\n| | | --- | |\n| Less cost of sales | | | (65,000) |\n| | | | --- |\n| **Gross profit** | | | **53,750** |\n| Add income | | | |\n| Discount received | | 600 | |\n| Commission received | | 1,500 | |\n| | | --- | |\n| | | | 2,100 |\n| | | | --- |\n| | | | 55,850 |\n| Less expenses | | | |\n| Wages | | 18,300 | |\n| Light and heat (W9) | | 4,020 | |\n| Insurance (W10) | | 1,750 | |\n| Discount allowed | | 700 | |\n| Bad debts written off | | 400 | |\n| Depreciation: equipment (W11) | | 4,000 | |\n| | | --- | |\n| Total expenses | | | (29,170) |\n| | | | --- |\n| **Net profit** | | | **26,680** |\n| | | | === |",
+      "points": [
+        "W7: total sales = 65,800 + 54,150 = 119,950 (credit sales plus cash sales).",
+        "W8: purchases = 67,600 + 6,200 − 5,200 (goods taken by the owner) = 68,600. The goods are deducted at cost because they are drawings, not a cost of selling.",
+        "W9: light and heat = 3,900 − 400 + 520 = 4,020. W10: insurance = 600 + 1,800 − 650 = 1,750. W11: depreciation = 10% × 40,000 = 4,000.",
+        "Discount received (600) and commission (1,500) are added as income. Discount allowed (700) and bad debts (400) are expenses.",
+        "Net profit = 55,850 − 29,170 = 26,680."
+      ]
+    },
+    {
+      "h": "Worked example: the Balance Sheet and the capital check",
+      "b": "The same business at 31 December: closing debtors 11,500, creditors 8,200, cash 450, bank 14,300 and closing stock 14,800. Accumulated depreciation on equipment is 8,000 + 4,000 = 12,000.",
+      "table": "| | Cost € | Acc dep € | NBV € |\n| Fixed assets | | | |\n| Premises | 300,000 | | 300,000 |\n| Equipment | 40,000 | 12,000 | 28,000 |\n| | --- | --- | --- |\n| **Total fixed assets** | **340,000** | **12,000** | **328,000** |\n| | === | === | |\n| Current assets | | | |\n| Closing stock | | 14,800 | |\n| Debtors | | 11,500 | |\n| Insurance prepaid | | 650 | |\n| Bank | | 14,300 | |\n| Cash | | 450 | |\n| | | --- | |\n| **Total current assets** | | **41,700** | |\n| Less current liabilities | | | |\n| Creditors | | (8,200) | |\n| Light and heat due | | (520) | |\n| | | --- | |\n| Net current assets | | | 32,980 |\n| | | | --- |\n| **Net worth** | | | **360,980** |\n| | | | === |\n| Financed by | | | |\n| Capital at 1 January | | 351,900 | |\n| Add capital introduced | | 5,000 | |\n| Add net profit | | 26,680 | |\n| | | --- | |\n| | | 383,580 | |\n| Less drawings | | (22,600) | |\n| | | --- | |\n| **Capital at 31 December** | | | **360,980** |\n| | | | === |",
+      "points": [
+        "Fixed assets: equipment cost 40,000 less accumulated depreciation 12,000 = 28,000 net book value. Premises are 300,000.",
+        "Current assets include the insurance prepaid (650) and the bank (14,300) from the bank account. Current liabilities include the light and heat due (520).",
+        "Net current assets = 41,700 − (8,200 + 520) = 32,980, so net worth = 328,000 + 32,980 = 360,980.",
+        "Financed by: 351,900 + 5,000 + 26,680 = 383,580, less drawings 22,600 = 360,980.",
+        "Check: the net worth 360,980 equals the closing capital 360,980, so the workings agree."
+      ]
+    },
+    {
+      "h": "Mark-up and margin (Higher Level only)",
+      "b": "Sometimes there is not enough data to build sales or purchases from control accounts, but you are told what percentage profit the trader makes. Mark-up and margin let you work out the missing figures from that percentage.",
+      "points": [
+        "Mark-up is the gross profit as a percentage of cost of sales. Margin is the gross profit as a percentage of sales. Selling price = cost + gross profit.",
+        "Converting: margin = mark-up ÷ (100 + mark-up); mark-up = margin ÷ (100 − margin). A mark-up of 25% is a margin of 20%; a mark-up of 50% is a margin of 33.33% (50 ÷ 150); a mark-up of 100% is a margin of 50%.",
+        "In the other direction, a margin of 30% is a mark-up of 42.86% on cost (30 ÷ 70), rounded to two decimal places. A margin of 20% is a mark-up of 25% (20 ÷ 80).",
+        "Use it when the sales figure is not known but purchases and stocks are: cost of sales = opening stock + purchases − closing stock; gross profit = mark-up % × cost of sales; sales = cost of sales + gross profit.",
+        "Use it when sales are known but purchases are not: gross profit = margin % × sales; cost of sales = sales − gross profit; purchases = cost of sales + closing stock − opening stock.",
+        "Cost from a selling price: cost = selling price ÷ (1 + mark-up as a decimal). Goods sold for 9,000 at a mark-up of 25%: cost = 9,000 ÷ 1.25 = 7,200, so gross profit is 1,800. For a margin: cost = selling price × (1 − margin).",
+        "Stock lost (theft or fire): the stock that should have been on hand = opening stock + purchases − cost of sales. The stock lost = this figure − the stock actually remaining or salvaged. The loss is valued at cost.",
+        "The method assumes the same mark-up on all goods sold in the period, so its results are estimates. Layout: a trading account built from sales, cost of sales, gross profit and stock, with the missing figures derived as workings, and a statement to find the stock lost."
+      ],
+      "tip": "Mark-up is on cost; margin is on sales. A 25% mark-up is a 20% margin, not 25%, so apply the percentage to the right base. Value stock lost at cost, not selling price, and find the stock that should be on hand before deducting the stock salvaged."
+    },
+    {
+      "h": "Worked example: reconstructing a trading account with a mark-up (Higher Level only)",
+      "b": "A trader keeps no sales records (sample data). Opening stock 18,000; closing stock 22,000; purchases 96,000. Goods are sold at a mark-up of 25% on cost. Required: cost of sales, gross profit and sales.",
+      "table": "| | € | € | € |\n| Sales (W3) | | | 115,000 |\n| Opening stock | | 18,000 | |\n| Purchases | | 96,000 | |\n| | | --- | |\n| Goods available for sale | | 114,000 | |\n| Less closing stock | | (22,000) | |\n| | | --- | |\n| Less cost of sales (W1) | | | (92,000) |\n| | | | --- |\n| **Gross profit** (W2) | | | **23,000** |\n| | | | === |",
+      "points": [
+        "W1: cost of sales = 18,000 + 96,000 − 22,000 = 92,000.",
+        "W2: gross profit = 25% × 92,000 = 23,000, because the mark-up is a percentage of cost.",
+        "W3: sales = 92,000 + 23,000 = 115,000. As a check, the margin is 23,000 ÷ 115,000 = 20%, which matches a 25% mark-up."
+      ]
+    },
+    {
+      "h": "Worked example: finding purchases from sales and a margin (Higher Level only)",
+      "b": "Sales are known from the bank records at 150,000 (sample data). Goods are sold at a margin of 30% on sales; opening stock 14,000; closing stock 20,000. Required: the purchases.",
+      "table": "| | € | € | € |\n| Sales | | | 150,000 |\n| Opening stock | | 14,000 | |\n| Purchases (W3, balancing figure) | | 111,000 | |\n| | | --- | |\n| Goods available for sale | | 125,000 | |\n| Less closing stock | | (20,000) | |\n| | | --- | |\n| Less cost of sales (W2) | | | (105,000) |\n| | | | --- |\n| **Gross profit** (W1) | | | **45,000** |\n| | | | === |",
+      "points": [
+        "W1: gross profit = 30% × 150,000 = 45,000, because margin is a percentage of sales.",
+        "W2: cost of sales = 150,000 − 45,000 = 105,000.",
+        "W3: purchases = 105,000 + 20,000 − 14,000 = 111,000. Check: 14,000 + 111,000 − 20,000 = 105,000."
+      ]
+    },
+    {
+      "h": "Worked example: stock lost in a fire (Higher Level only)",
+      "b": "Opening stock 10,000; purchases 70,000; sales to the date of the fire 90,000 (sample data). The mark-up is 25% on cost, and stock salvaged at cost is 3,000. Required: the stock lost.",
+      "table": "| | € | € |\n| Opening stock | | 10,000 |\n| Purchases | | 70,000 |\n| | | --- |\n| Goods available for sale | | 80,000 |\n| Less cost of sales (W1) | | (72,000) |\n| | | --- |\n| Stock that should be on hand | | 8,000 |\n| Less stock salvaged (at cost) | | (3,000) |\n| | | --- |\n| **Stock lost in the fire** | | **5,000** |\n| | | === |",
+      "points": [
+        "W1: cost of sales = 90,000 ÷ 1.25 = 72,000, because sales are cost plus 25%. The gross profit is 18,000 = 25% × 72,000.",
+        "W2: stock that should have been on hand = 10,000 + 70,000 − 72,000 = 8,000.",
+        "W3: stock lost = 8,000 − 3,000 = 5,000, valued at cost."
+      ]
+    },
+    {
+      "h": "Using ratios, percentages and given data (Higher Level only)",
+      "b": "Where a question gives ratios and percentages instead of records, you rebuild the accounts by turning each ratio back into a figure. The skill is working in a sensible order, so that each figure you need has already been found.",
+      "points": [
+        "Gross profit percentage (margin) = gross profit ÷ sales × 100. Net profit percentage = net profit ÷ sales × 100. Gross profit and net profit are found by applying the percentage to sales.",
+        "Stock turnover (times) = cost of sales ÷ average stock, where average stock = (opening stock + closing stock) ÷ 2. So cost of sales = stock turnover × average stock, and opening or closing stock can be found if the other is given.",
+        "Debtors days = debtors ÷ credit sales × 365, so debtors = credit sales × days ÷ 365. Creditors days = creditors ÷ credit purchases × 365, so creditors = credit purchases × days ÷ 365.",
+        "Method, in this order: cost of sales (stock turnover), sales (gross profit %), gross profit, net profit (net profit %), expenses (gross profit − net profit), purchases (cost of sales and stocks), credit sales (sales less cash sales), debtors (days), credit purchases, creditors (days).",
+        "Then complete the Trading, Profit and Loss Account and the Balance Sheet with the derived figures and the given ones. Layout: a working table (ratio, given figure, derived figure), then the final accounts.",
+        "A stated rate of gross profit on sales can be used where only part of the information is given. The rate is applied to sales, not to cost."
+      ],
+      "tip": "Debtors days uses credit sales, not total sales, and creditors days uses credit purchases, not total purchases, where the question gives both. Stock turnover uses cost of sales, not sales, and average stock, not closing stock."
+    },
+    {
+      "h": "Worked example: the working table (Higher Level only)",
+      "b": "No sales or purchases records (sample data). Opening stock 11,000; closing stock 13,000; stock turnover 8 times; gross profit 25% of sales; net profit 10% of sales; cash sales 55,000; cash purchases 10,400; debtors days 45; creditors days 30.",
+      "table": "| Figure | Given | Derived |\n| Average stock | (11,000 + 13,000) ÷ 2 | 12,000 |\n| Cost of sales | stock turnover 8 | 8 × 12,000 = 96,000 |\n| Sales | gross profit 25% of sales, so cost of sales is 75% | 96,000 ÷ 0.75 = 128,000 |\n| Gross profit | | 128,000 − 96,000 = 32,000 (25% × 128,000) |\n| Net profit | 10% of sales | 12,800 |\n| Total expenses | | 32,000 − 12,800 = 19,200 |\n| Purchases | cost of sales, stocks | 96,000 + 13,000 − 11,000 = 98,000 |\n| Credit sales | cash sales 55,000 | 128,000 − 55,000 = 73,000 |\n| Debtors | 45 days | 73,000 ÷ 365 × 45 = 9,000 |\n| Credit purchases | cash purchases 10,400 | 98,000 − 10,400 = 87,600 |\n| Creditors | 30 days | 87,600 ÷ 365 × 30 = 7,200 |",
+      "points": [
+        "Cost of sales comes first, from stock turnover: 8 × average stock of 12,000 = 96,000.",
+        "If gross profit is 25% of sales, cost of sales is 75% of sales, so sales = 96,000 ÷ 0.75 = 128,000. The rate is applied to sales, not to cost.",
+        "Gross profit = 32,000 and net profit = 10% × 128,000 = 12,800, so total expenses = 32,000 − 12,800 = 19,200.",
+        "Purchases = 96,000 + 13,000 − 11,000 = 98,000. Credit sales = 128,000 − 55,000 = 73,000, and credit purchases = 98,000 − 10,400 = 87,600.",
+        "Debtors = 73,000 ÷ 365 × 45 = 9,000, using credit sales. Creditors = 87,600 ÷ 365 × 30 = 7,200, using credit purchases."
+      ]
+    },
+    {
+      "h": "Worked example: the final accounts from ratios (Higher Level only)",
+      "b": "Using the derived figures above (sample data), the Trading, Profit and Loss Account is built first.",
+      "table": "| | € | € | € |\n| Sales | | | 128,000 |\n| Opening stock | | 11,000 | |\n| Purchases | | 98,000 | |\n| | | --- | |\n| Goods available for sale | | 109,000 | |\n| Less closing stock | | (13,000) | |\n| | | --- | |\n| Less cost of sales | | | (96,000) |\n| | | | --- |\n| **Gross profit** | | | **32,000** |\n| Less total expenses | | | (19,200) |\n| | | | --- |\n| **Net profit** | | | **12,800** |\n| | | | === |",
+      "points": [
+        "Goods available for sale = 11,000 + 98,000 = 109,000. Less closing stock 13,000 gives cost of sales of 96,000, which matches the figure from stock turnover.",
+        "Gross profit = 128,000 − 96,000 = 32,000. Net profit = 32,000 − 19,200 = 12,800."
+      ]
+    },
+    {
+      "h": "Worked example: the Balance Sheet from ratios (Higher Level only)",
+      "b": "Other data (sample data): fixed assets at net book value 60,000; bank 3,400; capital at the start of the year 74,400; drawings 9,000. Debtors 9,000 and creditors 7,200 come from the working table.",
+      "table": "| | € | € | € |\n| Fixed assets (net book value) | | | 60,000 |\n| Current assets | | | |\n| Closing stock | | 13,000 | |\n| Debtors | | 9,000 | |\n| Bank | | 3,400 | |\n| | | --- | |\n| **Total current assets** | | **25,400** | |\n| Less creditors | | (7,200) | |\n| | | --- | |\n| Net current assets | | | 18,200 |\n| | | | --- |\n| **Net worth** | | | **78,200** |\n| | | | === |\n| Financed by | | | |\n| Capital at the start of the year | | 74,400 | |\n| Add net profit | | 12,800 | |\n| | | --- | |\n| | | 87,200 | |\n| Less drawings | | (9,000) | |\n| | | --- | |\n| **Capital at the end of the year** | | | **78,200** |\n| | | | === |",
+      "points": [
+        "Current assets = 13,000 + 9,000 + 3,400 = 25,400. Net current assets = 25,400 − 7,200 = 18,200.",
+        "Net worth = 60,000 + 18,200 = 78,200.",
+        "Financed by: 74,400 + 12,800 = 87,200, less drawings 9,000 = 78,200, which equals the net worth, so the derived figures are consistent."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Control account", "definition": "A total account for all debtors or all creditors; balancing it gives the missing credit sales or credit purchases figure." },
+    { "term": "Credit sales", "definition": "Sales made on credit, found as the balancing figure on the debit side of the debtors control account." },
+    { "term": "Credit purchases", "definition": "Purchases made on credit, found as the balancing figure on the credit side of the creditors control account." },
+    { "term": "Cash account", "definition": "A ledger account for takings kept in cash, used to find cash sales as the balancing figure." },
+    { "term": "Bank summary", "definition": "A bank account in ledger form with opening balance and lodgements on the debit side and payments on the credit side; the balancing figure is the closing balance." },
+    { "term": "Opening capital", "definition": "The owner's capital at the start of the year, found from the opening statement of affairs (assets less liabilities)." },
+    { "term": "Cost of sales", "definition": "Opening stock plus purchases (less returns and goods taken by the owner) less closing stock." },
+    { "term": "Net current assets", "definition": "Current assets less current liabilities." },
+    { "term": "(Higher Level) Mark-up", "definition": "Gross profit as a percentage of cost of sales." },
+    { "term": "(Higher Level) Margin", "definition": "Gross profit as a percentage of sales." },
+    { "term": "(Higher Level) Stock turnover", "definition": "Cost of sales divided by average stock, the number of times stock is sold and replaced in the year." },
+    { "term": "(Higher Level) Average stock", "definition": "Opening stock plus closing stock, divided by 2." },
+    { "term": "(Higher Level) Debtors days", "definition": "Debtors divided by credit sales, multiplied by 365; the average days debtors take to pay." },
+    { "term": "(Higher Level) Creditors days", "definition": "Creditors divided by credit purchases, multiplied by 365; the average days taken to pay creditors." }
+  ],
+  "factCards": [
+    { "term": "Credit sales: how to find them", "definition": "Credit sales = total of the credit side of the debtors control account − opening debtors (if no other debit items)." },
+    { "term": "Credit purchases: how to find them", "definition": "Credit purchases = total of the debit side of the creditors control account − opening creditors (if no other credit items)." },
+    { "term": "Total sales: formula", "definition": "Total sales = credit sales + cash sales." },
+    { "term": "Cash sales: how to find them", "definition": "Cash sales = cash lodged to the bank + cash paid out (purchases, expenses, drawings) + closing cash − opening cash." },
+    { "term": "Control account method: order of work", "definition": "Opening statement of affairs; cash and bank summary; debtors control account; creditors control account; total sales and purchases; expenses; Trading, Profit and Loss Account; Balance Sheet." },
+    { "term": "Debtors control account: sides", "definition": "Debit: opening debtors and credit sales. Credit: cheques from debtors, discount allowed, sales returns, bad debts written off and closing debtors." },
+    { "term": "Creditors control account: sides", "definition": "Credit: opening creditors and credit purchases. Debit: payments to creditors, discount received, purchases returns and closing creditors." },
+    { "term": "Goods taken by the owner", "definition": "They are drawings: deduct them from purchases at cost in the trading account, and deduct them from capital in the Balance Sheet." },
+    { "term": "Where the lodgements and payments in the bank summary go", "definition": "Debtors to the debtors control account; cash sales to sales; commission and dividends to the Profit and Loss Account; private money to capital introduced; payments to creditors, expenses, drawings or fixed assets." },
+    { "term": "Discount allowed and discount received", "definition": "Discount allowed is an expense and discount received is income, both in the Profit and Loss Account; bad debts written off are an expense." },
+    { "term": "Balance Sheet capital: formula", "definition": "Closing capital = opening capital + capital introduced + net profit − drawings." },
+    { "term": "Balance Sheet check", "definition": "Net worth on the top half must equal closing capital; if not, a working is wrong, often the bank balance." },
+    { "term": "(Higher Level) Margin and mark-up: conversions", "definition": "Margin = mark-up ÷ (100 + mark-up); mark-up = margin ÷ (100 − margin). A 25% mark-up is a 20% margin; a 30% margin is a 42.86% mark-up." },
+    { "term": "(Higher Level) Sales unknown: method with a mark-up", "definition": "Cost of sales = opening stock + purchases − closing stock; gross profit = mark-up % × cost of sales; sales = cost of sales + gross profit." },
+    { "term": "(Higher Level) Purchases unknown: method with a margin", "definition": "Gross profit = margin % × sales; cost of sales = sales − gross profit; purchases = cost of sales + closing stock − opening stock." },
+    { "term": "(Higher Level) Cost from a selling price", "definition": "With a mark-up on cost: cost = selling price ÷ (1 + mark-up as a decimal), so a 25% mark-up gives cost = selling price ÷ 1.25. With a margin: cost = selling price × (1 − margin)." },
+    { "term": "(Higher Level) Stock lost: method", "definition": "Stock that should be on hand = opening stock + purchases − cost of sales; stock lost = that figure − stock remaining or salvaged, valued at cost." },
+    { "term": "(Higher Level) Ratio formulas", "definition": "Gross profit % = gross profit ÷ sales × 100; stock turnover = cost of sales ÷ average stock; debtors days = debtors ÷ credit sales × 365; creditors days = creditors ÷ credit purchases × 365." },
+    { "term": "(Higher Level) Order of work with ratios", "definition": "Cost of sales, sales, gross profit, net profit, expenses, purchases, credit sales, debtors, credit purchases, creditors; then complete the final accounts." },
+    {"term": "(Higher Level) Assumption and limit of the mark-up and margin method", "definition": "It assumes the same mark-up on all goods sold in the period, so its results are estimates."}
+  ],
+  "questions": [
+    {
+      "marks": 60,
+      "prompt": "M. Keane is a sole trader, year ended 31 December (sample data). At 1 January: premises 120,000; equipment at cost 18,000 (no depreciation to date); stock 8,000; debtors 6,400; bank 2,000; creditors 5,200. Bank account for the year: lodged from debtors 38,500; lodged from cash sales 42,000; paid to creditors 41,300; wages 12,600; rent 4,800; Keane's private drawings 8,400. Discount allowed 600; discount received 450. At 31 December: stock 9,500; debtors 7,100; creditors 5,900. Depreciate equipment at 10% of cost. All purchases are on credit; all cash takings are lodged. Required: (a) capital at 1 January; (b) the bank account (closing balance); (c) total sales and total purchases using control accounts; (d) the Trading, Profit and Loss Account; (e) the Balance Sheet.",
+      "model": "W1: assets = 120,000 + 18,000 + 8,000 + 6,400 + 2,000 = 154,400; liabilities 5,200; capital = 149,200.\n(a) Capital at 1 January:\n| | € | € |\n| Assets | | |\n| Premises | 120,000 | |\n| Equipment | 18,000 | |\n| Stock | 8,000 | |\n| Debtors | 6,400 | |\n| Bank | 2,000 | |\n| | --- | |\n| **Total assets** | | **154,400** |\n| Less creditors | | (5,200) |\n| | | --- |\n| **Capital at 1 January** | | **149,200** |\n| | | === |\nW2: closing bank = 2,000 + 38,500 + 42,000 − (41,300 + 12,600 + 4,800 + 8,400) = 82,500 − 67,100 = 15,400.\n(b) Bank account:\n| Dr | € | Cr | € |\n| Balance b/d | 2,000 | Creditors | 41,300 |\n| Debtors | 38,500 | Wages | 12,600 |\n| Cash sales | 42,000 | Rent | 4,800 |\n| | | Drawings | 8,400 |\n| | | Balance c/d | 15,400 |\n| | --- | | --- |\n| | **82,500** | | **82,500** |\n| | === | | === |\n| Balance b/d | 15,400 | | |\nW3: credit sales = (38,500 + 600 + 7,100) − 6,400 = 46,200 − 6,400 = 39,800; total sales = 39,800 + 42,000 = 81,800.\n(c) Debtors control account:\n| Dr | € | Cr | € |\n| Balance b/d | 6,400 | Bank | 38,500 |\n| Credit sales (balancing figure) | 39,800 | Discount allowed | 600 |\n| | | Balance c/d | 7,100 |\n| | --- | | --- |\n| | **46,200** | | **46,200** |\n| | === | | === |\n| Balance b/d | 7,100 | | |\nW4: credit purchases = (41,300 + 450 + 5,900) − 5,200 = 47,650 − 5,200 = 42,450. All purchases are on credit, so total purchases = 42,450.\nCreditors control account:\n| Dr | € | Cr | € |\n| Bank | 41,300 | Balance b/d | 5,200 |\n| Discount received | 450 | Credit purchases (balancing figure) | 42,450 |\n| Balance c/d | 5,900 | | |\n| | --- | | --- |\n| | **47,650** | | **47,650** |\n| | === | | === |\n| | | Balance b/d | 5,900 |\nW5: depreciation = 10% × 18,000 = 1,800.\n(d) Trading, Profit and Loss Account:\n| | € | € | € |\n| Sales (39,800 + 42,000) | | | 81,800 |\n| Opening stock | | 8,000 | |\n| Purchases | | 42,450 | |\n| | | --- | |\n| Goods available for sale | | 50,450 | |\n| Less closing stock | | (9,500) | |\n| | | --- | |\n| Less cost of sales | | | (40,950) |\n| | | | --- |\n| **Gross profit** | | | **40,850** |\n| Add discount received | | | 450 |\n| | | | --- |\n| | | | 41,300 |\n| Less expenses | | | |\n| Wages | | 12,600 | |\n| Rent | | 4,800 | |\n| Discount allowed | | 600 | |\n| Depreciation: equipment (W5) | | 1,800 | |\n| | | --- | |\n| Total expenses | | | (19,800) |\n| | | | --- |\n| **Net profit** | | | **21,500** |\n| | | | === |\n(e) Balance Sheet:\n| | Cost € | Acc dep € | NBV € |\n| Fixed assets | | | |\n| Premises | 120,000 | | 120,000 |\n| Equipment | 18,000 | 1,800 | 16,200 |\n| | --- | --- | --- |\n| **Total fixed assets** | **138,000** | **1,800** | **136,200** |\n| | === | === | |\n| Current assets | | | |\n| Closing stock | | 9,500 | |\n| Debtors | | 7,100 | |\n| Bank | | 15,400 | |\n| | | --- | |\n| **Total current assets** | | **32,000** | |\n| Less current liabilities | | | |\n| Creditors | | (5,900) | |\n| | | --- | |\n| Net current assets | | | 26,100 |\n| | | | --- |\n| **Net worth** | | | **162,300** |\n| | | | === |\n| Financed by | | | |\n| Capital at 1 January | | 149,200 | |\n| Add net profit | | 21,500 | |\n| | | --- | |\n| | | 170,700 | |\n| Less drawings | | (8,400) | |\n| | | --- | |\n| **Capital at 31 December** | | | **162,300** |\n| | | | === |"
+    },
+    {
+      "marks": 20,
+      "prompt": "(Higher Level) A trader sells at a mark-up of 25% on cost (sample data). Opening stock 16,000; purchases to the date of a fire 78,000; sales to that date 105,000. Stock saved from the fire, at cost, 2,400. Required: (a) cost of sales and gross profit to the date of the fire; (b) a statement of the stock lost.",
+      "model": "W1: cost of sales = 105,000 ÷ 1.25 = 84,000.\nW2: gross profit = 105,000 − 84,000 = 21,000 (25% of cost, which is 20% of sales).\n(a) Gross profit:\n| | € | € |\n| Sales | | 105,000 |\n| Less cost of sales (W1) | | (84,000) |\n| | | --- |\n| **Gross profit** (W2) | | **21,000** |\n| | | === |\nW3: stock that should have been on hand = 16,000 + 78,000 − 84,000 = 10,000.\nW4: stock lost = 10,000 − 2,400 = 7,600.\n(b) Stock lost:\n| | € | € |\n| Opening stock | | 16,000 |\n| Purchases | | 78,000 |\n| | | --- |\n| Goods available for sale | | 94,000 |\n| Less cost of sales (W1) | | (84,000) |\n| | | --- |\n| Stock that should be on hand (W3) | | 10,000 |\n| Less stock saved (at cost) | | (2,400) |\n| | | --- |\n| **Stock lost in the fire** (W4) | | **7,600** |\n| | | === |"
+    },
+    {
+      "marks": 30,
+      "prompt": "(Higher Level) A trader keeps no sales or purchases records (sample data). Opening stock 14,000; closing stock 16,000; stock turnover 6 times; gross profit is 20% of sales; net profit is 8% of sales; cash sales 39,500; cash purchases 4,400; debtors days 30; creditors days 25. Required: (a) a working table of the derived figures: cost of sales, sales, gross profit, net profit, total expenses, purchases, credit sales, debtors, credit purchases, creditors; (b) the Trading, Profit and Loss Account.",
+      "model": "(a) Working table:\n| Figure | Working | Derived |\n| Average stock | (14,000 + 16,000) ÷ 2 | 15,000 |\n| Cost of sales | 6 × 15,000 | 90,000 |\n| Sales | cost of sales is 80% of sales: 90,000 ÷ 0.80 | 112,500 |\n| Gross profit | 20% × 112,500 | 22,500 |\n| Net profit | 8% × 112,500 | 9,000 |\n| Total expenses | 22,500 − 9,000 | 13,500 |\n| Purchases | 90,000 + 16,000 − 14,000 | 92,000 |\n| Credit sales | 112,500 − 39,500 | 73,000 |\n| Debtors | 73,000 ÷ 365 × 30 | 6,000 |\n| Credit purchases | 92,000 − 4,400 | 87,600 |\n| Creditors | 87,600 ÷ 365 × 25 | 6,000 |\n(b) Trading, Profit and Loss Account:\n| | € | € | € |\n| Sales | | | 112,500 |\n| Opening stock | | 14,000 | |\n| Purchases | | 92,000 | |\n| | | --- | |\n| Goods available for sale | | 106,000 | |\n| Less closing stock | | (16,000) | |\n| | | --- | |\n| Less cost of sales | | | (90,000) |\n| | | | --- |\n| **Gross profit** | | | **22,500** |\n| Less total expenses | | | (13,500) |\n| | | | --- |\n| **Net profit** | | | **9,000** |\n| | | | === |"
+    }
+  ]
+}

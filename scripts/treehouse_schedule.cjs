@@ -23,9 +23,9 @@ const G = context.DAILY_GAME;
 const schedule = JSON.parse(JSON.stringify(G.SCHEDULE));
 for (let n = 0; n < count; n++) {
   const day = new Date(Date.parse(from) + n * 864e5).toISOString().slice(0, 10);
-  if (schedule[day]) continue; // never rewrite a published day
-  schedule[day] = {};
-  for (const s of G.SUBJECTS) schedule[day][s] = G.rotation(day, s).map((i) => G.BANK[i].q);
+  schedule[day] = schedule[day] || {};
+  // never rewrite a published game; a subject added later gets its own games on days already frozen
+  for (const s of G.SUBJECTS) if (!schedule[day][s]) schedule[day][s] = G.rotation(day, s).map((i) => G.BANK[i].q);
 }
 
 const q = (s) => "'" + s.replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "'";

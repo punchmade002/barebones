@@ -52,6 +52,10 @@ const SUBJECTS = [
     blurb: "Leaving Cert Business notes for every strand of the course: stakeholders, the economy, enterprise, management, and informed decisions as a consumer and employee.",
   },
   {
+    id: "accounting", slug: "leaving-cert-accounting", name: "Accounting",
+    blurb: "Leaving Cert Accounting notes with every ledger account and statement laid out in full: final accounts, company and club accounts, cash flow statements, interpretation of accounts, costing and budgets.",
+  },
+  {
     id: "home-economics", slug: "leaving-cert-home-economics", name: "Home Economics",
     blurb: "Leaving Cert Home Economics notes on food science and nutrition, resource management, family and social studies, and the electives.",
   },
@@ -63,7 +67,7 @@ const SUBJECTS = [
 
 // ---------------------------------------------------------------- data
 
-type Block = { h: string; b?: string; points?: string[] };
+type Block = { h: string; b?: string; points?: string[]; table?: string };
 type Term = { term: string; definition: string };
 type Question = { marks: number; prompt: string; model: string };
 type Entry = {
@@ -79,6 +83,14 @@ type Subject = (typeof SUBJECTS)[number] & { url: string; chapters: Chapter[] };
 
 // deno-lint-ignore no-explicit-any
 type Any = any;
+
+// Accounting blocks carry a ledger account or statement as a pipe table; the app's own parser
+// (account-table.js) renders it, so the public page shows the same layout as the app.
+const AccountTable: Any = (() => {
+  const module: Any = { exports: {} };
+  new Function("module", "window", Deno.readTextFileSync(`${ROOT}account-table.js`))(module, {});
+  return module.exports;
+})();
 
 function loadCourseData(): Any {
   const text = Deno.readTextFileSync(`${ROOT}data.js`);
@@ -313,7 +325,7 @@ function page(o: {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
-<link rel="stylesheet" href="/seo-pages.css" />
+<link rel="stylesheet" href="/seo-pages.css?v=2" />
 ${jsonLd({ "@context": "https://schema.org", "@graph": [breadcrumbLd(o.crumbs), ...o.ld] })}
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -450,7 +462,7 @@ function subsectionPage(subject: Subject, ch: Chapter, i: number, subjects: Subj
       ? `\n    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: ${plural(cardCount, "flashcard")} on ${esc(sub.title)} are waiting in the app.</div><a class="btn btn-dark" href="/app/${subject.id}/#signup" data-cta="nudge">Test yourself</a></aside>`
       : "";
     return `    <section class="np-block" id="${b.id}">
-      <h2>${esc(b.h)}</h2>${b.b ? `\n      <p class="np-lead">${inline(b.b, links, sub.url)}</p>` : ""}${points ? `\n      <ul>\n        ${points}\n      </ul>` : ""}
+      <h2>${esc(b.h)}</h2>${b.b ? `\n      <p class="np-lead">${inline(b.b, links, sub.url)}</p>` : ""}${b.table ? `\n      ${AccountTable.renderTable(b.table.split("\n"), b.h)}` : ""}${points ? `\n      <ul>\n        ${points}\n      </ul>` : ""}
     </section>${nudge}`;
   }).join("\n");
 

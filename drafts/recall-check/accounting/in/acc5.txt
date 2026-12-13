@@ -1,0 +1,185 @@
+CHAPTER acc5
+
+=== acc5-s1
+MUST-COVER ITEMS
+[acc5-s1:D1] Depreciation is the loss in value of a fixed asset over its useful economic life, caused by wear and tear, passage of time and obsolescence (the marking scheme also lists extraction). The cost of the asset is spread over the years that use it.
+[acc5-s1:D2] Wear and tear is the physical using up of an asset through use: a machine or a vehicle wears out as it is used. Obsolescence is an asset becoming out of date, for example because of new technology, so that it loses value even if it still works. Passage of time is loss in value through age alone.
+[acc5-s1:D3] A fixed asset is an item the business buys to use for many years, not to resell (assumed: fixed assets are capital items, bought with capital expenditure). The purchase is not an expense in the year of purchase; the depreciation charge is the expense.
+[acc5-s1:D4] The depreciation charge for the year is an expense in the Profit and Loss Account. It is not a payment: no cash leaves the bank when depreciation is charged. It is a way of recording that the asset has lost value.
+[acc5-s1:D5] Matching (accruals) concept (assumed, from the concepts subsection): the cost of the asset is matched to the accounting periods that benefit from it, so each year's profit bears its share of the cost. Depreciation is an example of the matching concept in practice.
+[acc5-s1:D6] Basic principles of the appropriate standard (the syllabus does not name it): the cost is allocated over the asset's useful economic life; each year's share is an expense charged in that year's Profit and Loss Account; the method and rate are applied the same way from year to year (consistency, assumed). Do not name the standard.
+[acc5-s1:D7] Land is not depreciated: it does not wear out or become obsolete, and it keeps or gains value. When a figure includes land and buildings, depreciation is charged on the buildings only (the question gives the land element where it matters).
+[acc5-s1:D8] Appreciation is the opposite: some assets, such as land and buildings, can rise in value. It is introduced here as the counterpart of depreciation; how an increase is recorded is in "Disposals, additions and revaluation".
+[acc5-s1:D9] Net book value (NBV) is cost minus accumulated depreciation to date. It is a book figure and not the price the asset would sell for.
+[acc5-s1:M1] Straight line: the same amount is written off every year. It spreads the depreciable amount evenly over the estimated useful life, which suggests the asset is used up at an even rate. It suits an asset that stays in the business for a long time and loses value slowly, such as a building.
+[acc5-s1:M2] Straight-line charge = (cost − scrap value) ÷ useful life in years, where a scrap (residual) value is given. Scrap value is the amount the asset is expected to sell or scrap for at the end of its life. Where no scrap value is given, the charge is a stated percentage of cost, e.g. 10% of cost per year.
+[acc5-s1:M3] Diminishing value: a fixed percentage is applied each year to the net book value (cost minus accumulated depreciation to date), so the charge is largest in the first year and falls every year. The SEC schemes call it "reducing balance"; the guidelines call it "diminishing balance". It is the same method.
+[acc5-s1:M4] Diminishing value suits an asset that loses most of its value in the early years or becomes obsolete quickly (vehicles, computers, equipment). Few businesses use it, and the percentage is often an approximation. The NBV never reaches zero under this method.
+[acc5-s1:M5] To distinguish the two methods (the command word asks for a comparison, not two definitions): straight line charges the same amount each year on cost, so NBV falls in equal steps; diminishing value charges a percentage of the falling NBV, so the charge falls each year and the early years bear more of the cost.
+[acc5-s1:M6] Year of purchase: the question states the policy. Either a full year's depreciation is charged in the year of purchase (and none in the year of disposal), or depreciation is charged from the date of purchase (to the date of disposal), in whole or part months: charge = annual charge × months ÷ 12.
+[acc5-s1:M7] Read the policy before calculating: the rate, whether it is on cost or on NBV, whether there is a scrap value, and the treatment of the year of purchase.
+[acc5-s1:C1] For each asset: annual charge = rate × cost (straight line) or rate × (cost − accumulated depreciation b/d) (diminishing value); a new asset has no accumulated depreciation, so its first charge is rate × cost on both methods.
+[acc5-s1:C2] Several assets bought at different dates: calculate each asset's depreciation separately for each year it has been held (under the policy stated), to find the opening provision, then the charge for the current year. Set the workings out as W1, W2 …
+[acc5-s1:C3] Under a full-year policy, every asset held at the end of the year (and bought before or in the year) gets a full year's charge; under the from-date policy a part-year asset gets months ÷ 12 of the annual charge.
+[acc5-s1:C4] Accumulated depreciation at the end of the year = accumulated depreciation b/d + the year's charge.
+[acc5-s1:C5] The year's charge to the Profit and Loss Account is the whole of the year's depreciation for each class of asset (machinery, equipment, buildings, vehicles).
+[acc5-s1:L1] Asset account at cost (e.g. Machinery Account): the opening balance b/d and any new asset (debit side); the closing balance c/d (credit side). The asset is always kept at cost; depreciation is never taken off the asset account.
+[acc5-s1:L2] Provision for Depreciation Account: kept for each class of asset. The accumulated depreciation to date (balance b/d) and the year's charge from the Profit and Loss Account are on the credit side; the closing balance c/d is on the debit side. The balance b/d of the next year is on the credit side.
+[acc5-s1:L3] Double entry for the year's charge: debit Profit and Loss Account (expense), credit Provision for Depreciation Account. In the Provision for Depreciation Account the line is written "Profit and Loss" on the credit side.
+[acc5-s1:L4] Dates: every line in every account carries its date (e.g. 01/01/2024 Balance b/d; 31/12/2024 Profit and Loss). The accounts are balanced with a total on both sides and the opening balance for the next year shown below the line.
+[acc5-s1:L5] Where the question asks for more than one year, complete the accounts for each year in turn, carrying the closing balance forward.
+[acc5-s1:L6] Profit and Loss Account extract: depreciation of each class is an expense (listed under the expenses), deducted from gross profit with the other expenses.
+[acc5-s1:L7] Balance Sheet extract (fixed assets, vertical, three columns): Cost | Accumulated depreciation | Net book value. Each asset class is listed; the cost stays in the cost column; the provision for depreciation account's closing balance is the accumulated depreciation; NBV = cost − accumulated depreciation; the columns are added to totals.
+[acc5-s1:L8] In a trial balance the asset is shown at cost and the provision for depreciation to date is a credit balance (assumed from the Q1 subsection): the year's charge is added to it to give the closing accumulated depreciation.
+[acc5-s1:L9] Show workings: a W line for the opening provision, a W line for the year's charge, and the rate and base used, so that method marks are earned if a figure is wrong.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Depreciation = The loss in value of a fixed asset over its useful economic life, through wear and tear, passage of time and obsolescence, charged as an expense in the Profit and Loss Account.
+KT Wear and tear = The physical using up of an asset through use.
+KT Obsolescence = An asset becoming out of date, for example because of new technology, so that it loses value even if it still works.
+KT Fixed asset = An item the business buys to use for many years, not to resell.
+KT Straight line method = A method that writes off the same amount of depreciation every year.
+KT Diminishing value method = A method that charges a fixed percentage each year on the net book value, so the charge falls each year; also called reducing balance.
+KT Scrap value = The amount an asset is expected to sell or scrap for at the end of its life.
+KT Net book value (NBV) = Cost minus accumulated depreciation to date; a book figure, not the price the asset would sell for.
+KT Provision for depreciation = The account that holds the accumulated depreciation on a class of asset, with the balance b/d and the year's charge on the credit side.
+KT Accumulated depreciation = The total depreciation charged on an asset to date, shown in the Balance Sheet between cost and net book value.
+KT Appreciation = A rise in the value of an asset, such as land and buildings; the opposite of depreciation.
+KT Matching (accruals) concept = The cost of an asset is matched to the accounting periods that benefit from it, so each year's profit bears its share.
+FC Straight-line charge with a scrap value: formula = Charge = (cost − scrap value) ÷ useful life in years. Where no scrap value is given, charge = a stated percentage of cost.
+FC Diminishing-value charge: formula = Charge = rate × (cost − accumulated depreciation b/d). A new asset's first charge is rate × cost.
+FC Part-year charge: formula = Part-year charge = annual charge × months ÷ 12.
+FC Net book value: formula = NBV = cost − accumulated depreciation.
+FC Closing accumulated depreciation: formula = Closing accumulated depreciation = accumulated depreciation b/d + the year's charge.
+FC Double entry for the year's depreciation charge = Debit Profit and Loss Account (expense); credit Provision for Depreciation Account. Nothing is entered in the Bank Account.
+FC Provision for Depreciation Account: which side? = Balance b/d and the year's charge (written "Profit and Loss") are credits; the closing balance c/d is a debit; the next year's balance b/d is a credit.
+FC Asset account: which side? = Opening balance b/d and new assets are debits; the closing balance c/d is a credit. The asset is always kept at cost.
+FC Straight line and diminishing value: how to distinguish them = Straight line charges the same amount each year on cost, so NBV falls in equal steps. Diminishing value charges a percentage of the falling NBV, so the charge falls each year.
+FC Balance Sheet extract for fixed assets: columns = Cost | Accumulated depreciation | Net book value. Accumulated depreciation is the provision account's closing balance; NBV = cost − accumulated depreciation.
+FC Method for several assets bought at different dates = Calculate each asset's depreciation separately for each year held, under the stated policy, to find the opening provision; then the current year's charge; then add the charge to the opening provision.
+FC Where does land go in depreciation? = Land is not depreciated. When land and buildings are one figure, depreciate the buildings only.
+FC Four things to read before calculating depreciation = The rate; whether it is on cost or on NBV; whether there is a scrap value; the treatment of the year of purchase.
+Q Explain what is meant by "depreciation". Distinguish between the straight line method and the diminishing value method of depreciation. || MODEL: Depreciation is the loss in value of a fixed asset over its useful life, through wear and tear, passage of time and obsolescence. It is charged as an expense in the Profit and Loss Account; it is not a cash payment. Straight line writes off the same amount each year on cost, whereas diminishing value takes a percentage of the falling net book value, so the charge is high early and falls each year.
+Q Sample data: at 01/01/2024 vehicles at cost €40,000 and provision for depreciation €10,000. On 01/04/2024 a vehicle was bought for €20,000 by bank. Depreciation is 20% of cost per year, straight line, with a full year's charge in the year of purchase. (a) Write up the vehicles account for 2024. (b) Write up the provision for depreciation account for 2024. (c) Show the Balance Sheet extract at 31/12/2024. || MODEL: W1: charge = 20% × (40,000 + 20,000) = 12,000. W2: closing provision = 10,000 + 12,000 = 22,000. W3: NBV = 60,000 − 22,000 = 38,000.
+(a) Vehicles account
+| Dr | € | Cr | € |
+| 01/01/2024 Balance b/d | 40,000 | 31/12/2024 Balance c/d | 60,000 |
+| 01/04/2024 Bank | 20,000 | | |
+| | --- | | --- |
+| | **60,000** | | **60,000** |
+| | === | | === |
+| 01/01/2025 Balance b/d | 60,000 | | |
+(b) Provision f
+Q Sample data: computers cost €30,000 on 01/01/2022. They are depreciated at 30% a year on the diminishing value method. (a) Calculate the depreciation charge for each of 2022, 2023 and 2024 and the net book value at 31/12/2024. (b) State the annual charge if the straight line method at 30% of cost had been used, and say which method gives the higher charge in 2024. || MODEL: W1: 30% × 30,000 = 9,000; W2: 30% × 21,000 = 6,300; W3: 30% × 14,700 = 4,410.
+(a)
+| Year | Depreciation € | NBV € |
+| Cost at 01/01/2022 | | 30,000 |
+| 2022 | 9,000 | 21,000 |
+| 2023 | 6,300 | 14,700 |
+| 2024 | 4,410 | 10,290 |
+| | --- | |
+| Total depreciation to 31/12/2024 | **19,710** | |
+(b) Straight line: 30% × 30,000 = 9,000 each year; it gives the higher charge in 2024 (9,000 against 4,410).
+Q Sample data: an asset costing €18,000 is bought on 01/04/2024. The policy is straight line at 10% of cost, charged from the date of purchase, with a year end of 31/12/2024. Calculate the charge for 2024 and the NBV at 31/12/2024. || MODEL: W1: charge for 2024 = 18,000 × 10% × 9 ÷ 12 = 1,350. NBV = 18,000 − 1,350 = 16,650.
+Q Ciara Nolan runs Nolan Fitness. At 01/01/2025 her fittings were at cost €60,000 (sample data): fitting P, bought 01/01/2023 for €40,000, and fitting Q, bought 01/01/2024 for €20,000. Depreciation is 15% a year on the diminishing value method, with a full year's depreciation in the year of purchase. The year end is 31/12/2025.
+(a) Calculate, showing your workings, the provision for depreciation at 01/01/2025 and the depreciation charge for 2025.
+(b) Write up the Provision for Depreciation Account for the year, with dates, and balance it.
+(c) Show the fittings in the fixed assets section of the Balance Sheet at 31/12/2025. || MODEL: W1 Fitting P, 2023: 15% × 40,000 = 6,000.
+W2 Fitting P, 2024: 15% × (40,000 − 6,000) = 15% × 34,000 = 5,100.
+W3 Fitting Q, 2024: 15% × 20,000 = 3,000.
+W4 Provision at 01/01/2025 = 6,000 + 5,100 + 3,000 = 14,100.
+W5 Charge 2025, fitting P: 15% × (40,000 − 11,100) = 15% × 28,900 = 4,335.
+W6 Charge 2025, fitting Q: 15% × (20,000 − 3,000) = 15% × 17,000 = 2,550.
+W7 Charge for 2025 = 4,335 + 2,550 = 6,
+
+=== acc5-s2
+MUST-COVER ITEMS
+[acc5-s2:A1] A fixed asset bought during the year is debited to the asset account at its cost, on the date of purchase, and credited to Bank (or to creditors if bought on credit). It is capital expenditure: it is not entered in the Purchases Account (assumed from the fixed-assets idea).
+[acc5-s2:A2] The cost of the asset includes delivery and installation costs, and the cost of a modification that increases the asset's productivity (2015 HL marking scheme). The new total cost is carried down at the end of the year.
+[acc5-s2:A3] Depreciation on the addition starts in the year of purchase: a full year's charge, or part of a year from the date of purchase, as the policy in the question states (the method is in "Depreciation methods and the ledger accounts").
+[acc5-s2:A4] A new asset bought with an old one traded in: the new asset is debited at its full cost; the trade-in allowance on the old asset is a credit in the disposal account (it is part of the proceeds of the old asset); the cheque or bank payment for the balance is the credit to Bank.
+[acc5-s2:D1] An asset can be disposed of by sale for cash or on credit, by being scrapped (sold to a scrap dealer, or for nothing), by being destroyed or damaged beyond use with the insurance company paying a claim, or by being traded in against a new asset.
+[acc5-s2:D2] The proceeds of a disposal are whatever the business receives for the asset: the sale price (bank), the scrap price, the insurance payment or the trade-in allowance. The proceeds can be zero.
+[acc5-s2:D3] Purpose: the asset is sold for a price that may differ from its net book value, so a disposal account is opened to find the profit or loss on the disposal.
+[acc5-s2:D4] Entries, using the date of disposal on each line: (1) debit the disposal account with the cost of the asset sold, crediting the asset account; (2) credit the disposal account with the accumulated depreciation on that asset up to the date of disposal, debiting the Provision for Depreciation Account; (3) credit the disposal account with the proceeds (Bank, Insurance or Trade-in), debiting Bank (or the other account).
+[acc5-s2:D5] The balancing figure is the profit or loss on disposal. If the credit side is smaller than the debit side, the difference is a loss, written on the credit side ("Profit and Loss"); if the credit side is larger, the difference is a profit, written on the debit side ("Profit and Loss").
+[acc5-s2:D6] Check by net book value: NBV at disposal = cost − accumulated depreciation to the date of disposal. Proceeds greater than NBV is a profit; proceeds less than NBV is a loss; proceeds equal to NBV is neither (the disposal account then balances without a transfer).
+[acc5-s2:D7] The profit or loss is transferred to the Profit and Loss Account: a profit on disposal is added as income; a loss on disposal is deducted as an expense. It is not part of sales and not part of the depreciation charge.
+[acc5-s2:D8] An asset scrapped for nothing (or destroyed with no claim) has proceeds of nil, so the loss on disposal equals the NBV (the cost less the accumulated depreciation).
+[acc5-s2:D9] Layout: the disposal account in T-form, dated; then the updated asset account (cost debited to disposal on the credit side) and the updated provision account (accumulated depreciation of the asset sold on the debit side).
+[acc5-s2:E1] Accumulated depreciation on the asset sold = depreciation charged to the start of the year (from the opening provision) + depreciation for the part of the year up to the date of disposal, in whole or part months, if the policy charges from the date of purchase to the date of disposal.
+[acc5-s2:E2] If the policy is a full year's depreciation in the year of acquisition and none in the year of disposal, the accumulated depreciation on the asset sold is the amount at the start of the year and there is no charge for the year of disposal.
+[acc5-s2:E3] If the question gives the net book value at the date of sale (Ordinary Level 2023), accumulated depreciation on the asset = cost − net book value given.
+[acc5-s2:E4] The depreciation for the part of the year up to the date of sale is part of the year's total charge to the Profit and Loss Account: it is credited to the Provision for Depreciation Account with the rest of the year's charge, then the accumulated depreciation of the asset sold is debited out of the provision account.
+[acc5-s2:E5] After a disposal the asset account and the provision account show only the assets still held. The closing balance of the asset account is the cost of those assets; the closing balance of the provision account is the accumulated depreciation on them.
+[acc5-s2:E6] More than one year: when the question asks for two years, complete the accounts for each year in turn; the disposal may fall in either year and each year has its own disposal account.
+[acc5-s2:W1] Details in the asset account: "Bank" for a purchase (not "Purchases"); "Disposal" for the asset sold (not the asset's name). In the disposal account the transfer to the Profit and Loss Account is "Profit and Loss", not "Balance".
+[acc5-s2:R1] Appreciation: some assets, particularly land and buildings, can rise in value. The business may decide to revalue such an asset upwards to its new value (a valuation from the business). Assets that wear out, such as vehicles and machines, are not normally revalued upwards.
+[acc5-s2:R2] A revaluation adds the increase to the asset in the books: the asset is carried at its new value instead of its cost.
+[acc5-s2:R3] Asset account: debit "Revaluation" with the increase in cost (new value − cost), so that the account shows the new value.
+[acc5-s2:R4] Provision for Depreciation Account: the accumulated depreciation on the asset is cleared at the date of revaluation: debit "Revaluation Reserve" with the accumulated depreciation and carry the balance forward as nil for that asset. The asset then starts afresh at its new value.
+[acc5-s2:R5] Revaluation Reserve Account: credit with the increase in cost (from the asset account) and the accumulated depreciation cleared (from the provision account). The total equals the new value minus the NBV before revaluation. Check: new value − NBV = revaluation reserve.
+[acc5-s2:R6] The increase is not a profit for the year and does not go to the Profit and Loss Account: it is a gain on paper (the asset has not been sold), recorded as a reserve. In a company it is a revaluation reserve under capital and reserves; for a sole trader the increase is added to the owner's capital. The company treatment is in the company accounts chapter.
+[acc5-s2:R7] The revaluation reserve is not a liability and not an asset; it belongs to the owners, so it is on the capital and reserves side of the Balance Sheet.
+[acc5-s2:V1] Depreciation is calculated on the new value from the date of the revaluation, at the rate the question gives (e.g. 2% of the value at 01/01). The charge after revaluation is therefore larger than before.
+[acc5-s2:V2] If the revalued figure is for land and buildings together and the question gives the land element, only the buildings element (new value − land element) is depreciated. Land is not depreciated.
+[acc5-s2:V3] Read the wording on the date: some questions say the charge is calculated "from the date of revaluation or the date of purchase, as appropriate": buildings are depreciated on the new value from the date of revaluation, and buildings bought in the year from their date of purchase.
+[acc5-s2:T1] When a revalued asset is sold, the revaluation reserve held on that asset is transferred to a revenue reserve on the date of sale: debit the Revaluation Reserve Account, credit the Revenue Reserve Account, dated the date of sale; a Revenue Reserve Account is opened. The revaluation gain is no longer an unrealised gain on paper once the asset is sold, so it leaves the revaluation reserve. The transfer does not go through the Profit and Loss Account (2025 HL Q3 scheme; CER 2003 HL lists the omission of the transfers to the revenue reserve account and of the Revenue Reserve Account).
+[acc5-s2:T2] The asset is in the asset account at its revalued figure, so the disposal account is debited with that figure and the profit or loss on disposal is measured against the revalued figure (2025 HL Q3 scheme). Both reserves appear under capital and reserves in the Balance Sheet; the transfer moves the amount from one to the other and leaves total capital and reserves unchanged.
+[acc5-s2:S1] Before the revaluation the asset is shown at cost, less accumulated depreciation, giving the NBV. After it, the asset is shown at the new value with nil accumulated depreciation, so the NBV rises by exactly the amount of the revaluation reserve.
+[acc5-s2:S2] Total assets rise by the increase in NBV and capital and reserves (the revaluation reserve) rise by the same amount, so the Balance Sheet still balances.
+[acc5-s2:S3] Layout: Balance Sheet extract with the three fixed-asset columns (Cost | Accumulated depreciation | NBV) before and after; the revaluation reserve shown under capital and reserves.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Disposal account = An account opened when an asset leaves the business, debited with its cost and credited with the accumulated depreciation and the proceeds, to find the profit or loss on disposal.
+KT Proceeds of disposal = Whatever the business receives for the asset: the sale price, scrap price, insurance payment or trade-in allowance; it can be zero.
+KT Profit on disposal = The amount by which the proceeds exceed the net book value of the asset sold; added to gross profit in the Profit and Loss Account.
+KT Loss on disposal = The amount by which the net book value of the asset sold exceeds the proceeds; an expense in the Profit and Loss Account.
+KT Trade-in allowance = The value given for an old asset against the price of a new one; credited in the disposal account as part of the proceeds of the old asset.
+KT Revaluation = Raising the value of an asset, usually land and buildings, to its new value in the books.
+KT Revaluation reserve = A reserve under capital and reserves that records the increase on revaluation; it is a gain on paper, not a profit, and is neither an asset nor a liability.
+KT Revenue reserve = The reserve to which the revaluation reserve on an asset is transferred when the revalued asset is sold.
+KT Capital expenditure = Spending on a fixed asset, entered in the asset account and never in the Purchases Account.
+FC Disposal account: the three entries = Debit the cost of the asset sold; credit the accumulated depreciation to the date of disposal; credit the proceeds (Bank, Insurance or Trade-in).
+FC Profit or loss on disposal: which side? = A profit is the balancing figure on the debit side; a loss is on the credit side. Both are written "Profit and Loss" and transferred to the Profit and Loss Account.
+FC Profit or loss on disposal: formula = NBV = cost − accumulated depreciation to disposal. Profit = proceeds − NBV (if positive); loss = NBV − proceeds.
+FC Accumulated depreciation when the NBV at sale is given = Accumulated depreciation = cost − net book value given.
+FC Loss when an asset is scrapped for nothing = Proceeds are nil, so the loss on disposal equals the NBV (cost less accumulated depreciation).
+FC Words for the details column in disposal questions = "Bank" for a purchase (not "Purchases"); "Disposal" for the asset sold (not the asset's name); "Profit and Loss" for the transfer (not "Balance").
+FC Revaluation: the three entries = Asset account: debit Revaluation with the increase in cost. Provision account: debit Revaluation Reserve with the accumulated depreciation, leaving nil. Revaluation Reserve Account: credit both amounts.
+FC Revaluation reserve: formula = Revaluation reserve = increase in cost + accumulated depreciation cleared = new value − NBV before revaluation.
+FC Depreciation after a revaluation: formula = Charge after revaluation = rate × new value, from the date of revaluation; for land and buildings together, use the buildings element only (new value − land element).
+FC Where the revaluation reserve is shown = Under capital and reserves in a company's Balance Sheet (for a sole trader, the increase is added to capital). It is not a profit and does not go through the Profit and Loss Account.
+FC What happens to the revaluation reserve when the revalued asset is sold? = It is transferred to a revenue reserve on the date of sale: debit Revaluation Reserve Account, credit Revenue Reserve Account. It does not go through the Profit and Loss Account.
+FC What is included in the cost of an addition? = The price, delivery and installation costs, and the cost of a modification that increases the asset's productivity.
+FC Trade-in: entries for the new and old asset = Debit the new asset at its full cost; credit the trade-in allowance in the disposal account; credit Bank with the balance paid.
+FC Depreciation in the year of disposal under the two policies = From date of purchase to date of disposal: add the part-year charge to the date of sale. Full year in the year of purchase and none in the year of disposal: use the amount at the start of the year.
+Q Sample data: at 01/01/2024 vehicles at cost €45,000 (one vehicle, cost €15,000, bought 01/01/2021, and another, cost €30,000, bought 01/01/2022) and provision for depreciation €21,000. Depreciation is 20% of cost per year with a full year's charge in the year of purchase and none in the year of disposal. On 30/06/2024 the vehicle that cost €15,000 was sold for €7,500 by bank. On 01/09/2024 a new vehicle was bought for €25,000 by bank. Show (a) the vehicles account, (b) the provision for depreciation account, (c) the vehicles disposal account, for 2024. || MODEL: W1: accumulated depreciation on the vehicle sold = 3,000 × 3 years (2021–2023) = 9,000. W2: charge for 2024 = 20% × (30,000 + 25,000) = 11,000. W3: closing provision = 21,000 − 9,000 + 11,000 = 23,000. W4: NBV of the vehicle sold = 15,000 − 9,000 = 6,000; profit = 7,500 − 6,000 = 1,500.
+(a) Vehicles account
+| Dr | € | Cr | € |
+| 01/01/2024 Balance b/d | 45,000 | 30/06/2024 Disposal | 15,000 |
+| 01
+Q Sample data: at 01/01/2025 buildings at cost €250,000 and provision for depreciation €40,000. On 01/01/2025 the buildings were revalued at €360,000. On 31/12/2025 depreciation is to be provided at 2% of the value of the buildings on 01/01/2025. Show (a) the buildings account for 2025, (b) the provision for depreciation account for 2025, (c) the revaluation reserve account. (d) State where the revaluation reserve appears in the Balance Sheet of a company and why the increase is not a profit. || MODEL: W1: increase in cost = 360,000 − 250,000 = 110,000. W2: reserve = 110,000 + 40,000 = 150,000 (check: 360,000 − 210,000 = 150,000). W3: charge = 2% × 360,000 = 7,200.
+(a) Buildings account
+| Dr | € | Cr | € |
+| 01/01/2025 Balance b/d | 250,000 | 31/12/2025 Balance c/d | 360,000 |
+| 01/01/2025 Revaluation | 110,000 | | |
+| | --- | | --- |
+| | **360,000** | | **360,000** |
+| | === | | === |
+| 01/01/2
+Q Sample data: on 31/12/2024 equipment which cost €8,000, with accumulated depreciation of €6,800 to that date, was scrapped and nothing was received. Write up the equipment disposal account and state where the balancing figure goes. || MODEL: W1: NBV = 8,000 − 6,800 = 1,200; loss = 1,200.
+| Dr | € | Cr | € |
+| 31/12/2024 Equipment | 8,000 | 31/12/2024 Provision for depreciation | 6,800 |
+| | | 31/12/2024 Profit and Loss (loss on disposal) | 1,200 |
+| | --- | | --- |
+| | **8,000** | | **8,000** |
+| | === | | === |
+The loss of €1,200 is transferred to the Profit and Loss Account as an expense.
+Q Sample data: a new machine has a price of €40,000 plus delivery €600 and installation €400. An old machine, which cost €25,000 and has accumulated depreciation of €20,000, is traded in at an allowance of €4,000. The balance is paid by bank. Calculate the cost of the new machine and the bank payment, and find the profit or loss on the old machine. || MODEL: W1: cost = 40,000 + 600 + 400 = 41,000. W2: bank = 41,000 − 4,000 = 37,000. W3: NBV of old = 25,000 − 20,000 = 5,000; allowance 4,000; loss = 1,000.
+Q (Higher Level) Rory Keane Ltd owns a site of land which cost €90,000 (sample data). On 01/01/2024 the land was revalued at €140,000, and the revaluation reserve was recorded. Land is not depreciated. On 01/09/2025 the land was sold for €155,000 by bank. The year end is 31/12/2025.
+(a) Calculate the revaluation reserve created in 2024 and the profit on disposal in 2025, showing your workings.
+(b) Write up the Land Disposal Account, with dates.
+(c) Show the transfer of the reserve on the sale in the Revaluation Reserve Account and the Revenue Reserve Account, with dates.
+(d) State whether the transfer in (c) goes through the Profit and Loss Account, giving a reason. || MODEL: W1 Revaluation reserve 2024 = 140,000 − 90,000 = 50,000 (no depreciation to clear on land).
+W2 The land is in the books at the revalued figure 140,000, so profit on disposal = 155,000 − 140,000 = 15,000 (not 155,000 − 90,000).
+W3 On the sale the 50,000 reserve is transferred to the Revenue Reserve Account.
+Land Disposal Account (cost at the revalued figure is debited; the profit is the balancing f

@@ -1,0 +1,215 @@
+{
+  "loId": "acc24-s2",
+  "chapterId": "acc24",
+  "subsection": "2. Under- and over-absorption and stock valuation in costing",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "Under- and over-absorption of overhead",
+      "b": "An absorption rate is set before the year starts, so the overhead a department absorbs seldom equals the overhead it actually incurs. The gap between the two is under- or over-absorption.",
+      "points": [
+        "The absorption rate is set in advance from budgeted overhead and budgeted hours (the plan for the year). At the end of the period the actual overhead and the actual hours are different from the budget.",
+        "Overhead absorbed = actual hours worked × the absorption rate. It uses actual hours, not budgeted hours.",
+        "Compare the overhead absorbed with the actual overhead incurred. Absorbed more than incurred = over-absorbed; absorbed less than incurred = under-absorbed. Absorbed − incurred is positive for over and negative for under.",
+        "Causes: actual overhead differs from the budget, actual hours differ from the budgeted hours, or usually both.",
+        "Layout: one column per department plus a total column. Rows: actual overhead incurred first, then overhead absorbed (show hours × rate in the working), a rule, then (under)/over absorbed. Under is shown in brackets.",
+        "Do it by department and in total, because an under in one department can offset an over in another. State \"under\" or \"over\" in words beside the figure."
+      ],
+      "tip": "Under-absorbed means absorbed less than incurred, so don't turn it round. The incurred figure is the actual overhead the question gives, and the absorbed figure uses actual hours × rate."
+    },
+    {
+      "h": "Worked example: under- and over-absorption by department",
+      "b": "Sample data: the budgeted rates are Production 1 €18.00 per machine hour and Production 2 €9.00 per labour hour. Production 1 incurred overhead of €94,000 and worked 5,200 machine hours; Production 2 incurred €55,000 and worked 6,300 labour hours.",
+      "table": "| | Production 1 € | Production 2 € | Total € |\n| Actual overhead incurred | 94,000 | 55,000 | 149,000 |\n| Overhead absorbed (W1) | 93,600 | 56,700 | 150,300 |\n| | --- | --- | --- |\n| (Under)/over absorbed | (400) | 1,700 | 1,300 |\n| | === | === | === |",
+      "points": [
+        "W1, Production 1: 5,200 machine hours × €18.00 = €93,600 absorbed, which is €400 less than the €94,000 incurred, so it is under-absorbed and shown as (400).",
+        "W1, Production 2: 6,300 labour hours × €9.00 = €56,700 absorbed, which is €1,700 more than the €55,000 incurred, so it is over-absorbed.",
+        "In total, €150,300 was absorbed against €149,000 incurred, so overall there is a net over-absorption of €1,300."
+      ]
+    },
+    {
+      "h": "What under- and over-absorption mean for the firm",
+      "b": "The figure alone is not the full answer. You also say what it means for costs and profit, and what it does to the way products were costed.",
+      "points": [
+        "Say it in words: the costs incurred were €x more (or less) than expected or budgeted, so profits are €x less (or more) than expected.",
+        "In the example above, Production 1's costs were €400 more than budgeted, so profit is €400 less than expected. Production 2's costs were €1,700 less, so profit is €1,700 more. Overall, costs were €1,300 less, so profit is €1,300 more.",
+        "Over-absorption means profit is higher than budgeted. It also means products may have been costed too high, so prices may be uncompetitive and customers may be lost.",
+        "Over-absorption can mean closing stock is overvalued, because stock carries overhead at the high rate, so reported profit is overstated. It can also lead to unnecessary cost cutting.",
+        "Under-absorption is the reverse: products were costed too low, so they were charged too little overhead."
+      ],
+      "tip": "Over-absorption is not good news without qualification, because the products were costed too high. Show under in brackets, say \"under\" or \"over\" in words, and do each department and the total."
+    },
+    {
+      "h": "Adjusting profit for under- and over-absorption",
+      "b": "Profit worked out with absorbed overhead is not the true profit, because the products carried the wrong amount of overhead. The adjustment corrects it to the actual overhead.",
+      "table": "| | € | € |\n| Profit based on absorbed overhead | | 38,000 |\n| Production 1: under-absorbed | (400) | |\n| Production 2: over-absorbed | 1,700 | |\n| | --- | |\n| Net over-absorption | | 1,300 |\n| | | --- |\n| **Profit after adjusting to actual overhead** | | **39,300** |\n| | | === |",
+      "points": [
+        "Under-absorption means products were charged too little overhead, so the cost of sales was too low and profit is reduced by the under-absorbed amount.",
+        "Over-absorption means too much overhead was charged, so profit is increased by the over-absorbed amount.",
+        "Layout: profit before adjustment, add the net over-absorption (or deduct the net under), adjusted profit. The adjustment takes the net figure.",
+        "Sample data: profit based on absorbed overhead is €38,000. Production 1 under-absorbed (400) and Production 2 over-absorbed 1,700 give a net over-absorption of €1,300.",
+        "Adjusted profit = 38,000 + 1,300 = €39,300."
+      ]
+    },
+    {
+      "h": "Valuing closing stock at FIFO",
+      "b": "A shop that buys goods for resale has to put a value on the stock left at the end of the year, because the value is deducted when working out cost of sales. FIFO decides which prices that stock is valued at.",
+      "points": [
+        "First work out the closing stock in units: opening stock + purchases − sales. Only then value it.",
+        "FIFO values the closing units from the most recent purchases backwards, each layer at its own price, until the units are covered. This is because the oldest goods are treated as sold first.",
+        "Sales include credit sales and cash sales. Add both for the units sold and for the sales figure.",
+        "Layout: a FIFO closing stock table (units, € per unit, €), and then the trading account: sales; opening stock + purchases − closing stock = cost of sales; gross profit.",
+        "Prudence and closing stock: stock is valued at the lower of cost and net realisable value (the selling price less selling costs), so a loss in value is recognised and profit is not overstated.",
+        "FIFO is the only method used here; weighted average and LIFO are not."
+      ],
+      "tip": "Units first: opening + purchases − sales, then FIFO from the newest purchases back. Check gross profit as sales − (opening stock + purchases − closing stock), with cash sales included. Opening stock is added and closing stock is deducted."
+    },
+    {
+      "h": "Worked example: FIFO closing stock",
+      "b": "Sample data: a shop buys and sells one product. Opening stock is 1,000 units at €4.00. Purchases are 3,000 units at €5.00, 2,000 units at €6.00 and 2,500 units at €7.00. Sales are 3,500 units on credit and 2,000 units for cash, 5,500 in all.",
+      "table": "| | Units | € per unit | € |\n| Latest purchase | 2,500 | 7.00 | 17,500 |\n| Previous purchase | 500 | 6.00 | 3,000 |\n| | --- | | --- |\n| Closing stock | 3,000 | | 20,500 |\n| | === | | === |",
+      "points": [
+        "W1: closing units = 1,000 + 7,500 − 5,500 = 3,000, where 7,500 is the total of the three purchases.",
+        "Take the latest purchase first: all 2,500 units at €7.00 = €17,500.",
+        "The other 500 units come from the previous purchase at €6.00 = €3,000.",
+        "Closing stock is 3,000 units valued at €20,500."
+      ]
+    },
+    {
+      "h": "Worked example: the trading account",
+      "b": "Sample data: using the closing stock of €20,500 above, sales are 3,500 units on credit at €10.00 (€35,000) plus 2,000 units for cash at €11.00 (€22,000). Opening stock is €4,000 and purchases are €44,500.",
+      "table": "| | € | € |\n| Sales | | 57,000 |\n| Opening stock | 4,000 | |\n| Purchases | 44,500 | |\n| | --- | |\n| | 48,500 | |\n| Less closing stock | (20,500) | |\n| | --- | |\n| Cost of sales | | 28,000 |\n| | | --- |\n| **Gross profit** | | **29,000** |\n| | | === |",
+      "points": [
+        "Sales are the credit and cash sales added together: 35,000 + 22,000 = €57,000.",
+        "Opening stock plus purchases is 4,000 + 44,500 = €48,500. Deduct closing stock of €20,500 to get cost of sales of €28,000.",
+        "Gross profit = sales − cost of sales = 57,000 − 28,000 = €29,000."
+      ]
+    },
+    {
+      "h": "Closing stock and work-in-progress at full production cost",
+      "b": "A manufacturer's stock is not bought in, it is made, so its value has to be built up from what making it cost. Two methods differ on whether fixed factory overhead is part of that value.",
+      "points": [
+        "Finished goods and work-in-progress (goods started but not finished) are valued at full production cost: direct materials (FIFO) + direct labour + factory overhead, variable and fixed, absorbed.",
+        "Selling and administration costs are not included in stock. They are period costs, charged to the period in which they are incurred.",
+        "Absorption costing absorbs fixed factory overhead into each unit produced (fixed overhead ÷ units produced), so unsold stock carries a share of it into the next period.",
+        "Cost per unit under absorption = direct materials + direct labour + variable overhead + fixed overhead absorbed per unit.",
+        "Variable cost only (marginal costing) values stock at direct materials + direct labour + variable overhead. Fixed overhead is charged in full to the period it is incurred.",
+        "With no opening stock and unsold units at the end, absorption profit is higher than variable-cost profit by closing stock units × fixed overhead per unit. This is because that fixed overhead is carried forward in closing stock instead of being charged to this year.",
+        "This is the full explanation of the difference: the two closing stock values differ by the fixed overhead inside the absorption figure."
+      ],
+      "tip": "To explain why the two profits differ, say whether fixed factory overhead is in the unit cost and the stock value. When asked for both statements, lay out two separate ones with the same sales figure, and show contribution in the variable one."
+    },
+    {
+      "h": "Worked example: full production cost per unit",
+      "b": "Sample data: a manufacturer made 5,000 units and sold 4,000 at €15.00 each, with no opening stock. Costs per unit are direct materials €2.00, direct labour €3.00 and variable factory overhead €1.00. Fixed factory overhead for the year is €10,000.",
+      "table": "| | € per unit |\n| Direct materials | 2.00 |\n| Direct labour | 3.00 |\n| Variable factory overhead | 1.00 |\n| Fixed factory overhead (€10,000 ÷ 5,000 units) | 2.00 |\n| | --- |\n| **Full production cost per unit** | **8.00** |\n| | === |",
+      "points": [
+        "Fixed overhead per unit = €10,000 ÷ 5,000 units produced = €2.00.",
+        "Full production cost per unit = 2.00 + 3.00 + 1.00 + 2.00 = €8.00.",
+        "Closing stock is 5,000 − 4,000 = 1,000 units, so it is worth 1,000 × €8.00 = €8,000 under absorption costing and 1,000 × €6.00 = €6,000 on variable cost only."
+      ]
+    },
+    {
+      "h": "Worked example: profit under absorption costing",
+      "b": "Sample data: the same manufacturer, with sales of 4,000 units at €15 and stock valued at full production cost of €8.00 per unit.",
+      "table": "| | € | € |\n| Sales (4,000 units × €15) | | 60,000 |\n| Direct materials | 10,000 | |\n| Direct labour | 15,000 | |\n| Variable factory overhead | 5,000 | |\n| Fixed factory overhead | 10,000 | |\n| | --- | |\n| Production cost (5,000 units) | 40,000 | |\n| Less closing stock (1,000 units × €8) | (8,000) | |\n| | --- | |\n| Cost of sales | | 32,000 |\n| | | --- |\n| **Gross profit** | | **28,000** |\n| | | === |",
+      "points": [
+        "All four production costs for the 5,000 units made are added: 10,000 + 15,000 + 5,000 + 10,000 = €40,000.",
+        "Closing stock of 1,000 units × €8 = €8,000 is deducted, so cost of sales is 40,000 − 8,000 = €32,000.",
+        "Gross profit = 60,000 − 32,000 = €28,000."
+      ]
+    },
+    {
+      "h": "Worked example: profit on variable cost only, and the difference",
+      "b": "Sample data: the same manufacturer, with stock valued at variable cost only (€6.00 per unit) and the whole €10,000 of fixed factory overhead charged to the year.",
+      "table": "| | € | € |\n| Sales (4,000 units × €15) | | 60,000 |\n| Direct materials | 10,000 | |\n| Direct labour | 15,000 | |\n| Variable factory overhead | 5,000 | |\n| | --- | |\n| Variable production cost (5,000 units) | 30,000 | |\n| Less closing stock (1,000 units × €6) | (6,000) | |\n| | --- | |\n| Variable cost of sales | | 24,000 |\n| | | --- |\n| Contribution | | 36,000 |\n| Less fixed factory overhead | | (10,000) |\n| | | --- |\n| **Profit** | | **26,000** |\n| | | === |",
+      "points": [
+        "Variable production cost is 10,000 + 15,000 + 5,000 = €30,000. Less closing stock of 1,000 × €6 = €6,000, variable cost of sales is €24,000.",
+        "Contribution (sales less variable cost of sales) = 60,000 − 24,000 = €36,000. Deduct fixed factory overhead of €10,000 to get profit of €26,000.",
+        "The profits differ by €2,000 (28,000 − 26,000) = 1,000 units × €2.00 fixed overhead per unit, the fixed overhead carried forward in closing stock.",
+        "The statements leave out selling and administration costs. Both methods would deduct the same ones, so the difference is unchanged."
+      ]
+    },
+    {
+      "h": "Using cost data in pricing, quotes and decisions",
+      "b": "Costing is not done for its own sake. A firm uses cost figures to quote prices, to value stock and to decide what to make.",
+      "points": [
+        "Cost data sets prices and quotes: a job's full cost plus a mark-up or margin gives the quotation. The figures must be built from correct FIFO materials, actual direct labour and absorbed overhead.",
+        "Reason (i): to set selling prices and quotations, because the price has to cover the full cost of the job and leave a profit.",
+        "Reason (ii): to value closing stock and work-in-progress for the final accounts, because the stock figure affects profit.",
+        "Reason (iii): to show which products or jobs are most or least profitable, so managers decide what to make.",
+        "Reason (iv): to control costs, by comparing actual cost with the cost expected.",
+        "Limitation: absorption profit is higher than variable-cost profit only while stock is rising. If stock falls, the reverse happens.",
+        "Over- or under-absorbed overhead shows that the rates need review, because the rate no longer matches the real overhead and hours."
+      ],
+      "tip": "Give each reason for costing with a short explanation of how it helps: a price quote, a stock value, the most profitable product, control of cost. A bare list of reasons is too vague."
+    },
+    {
+      "h": "Benefits of absorption costing",
+      "b": "Absorption costing is the method that shares all factory costs, fixed and variable, between the units made. It has several benefits to set against its limitations.",
+      "points": [
+        "All costs, variable and fixed, are recovered in the selling price, because each unit carries a share of the fixed overhead.",
+        "Closing stock is valued more accurately, so the final accounts are accurate.",
+        "Managers know the total cost of each product and can choose the most profitable.",
+        "There is no need to split costs into fixed and variable.",
+        "It follows accounting principles and standards, and it matches costs and revenues for the period."
+      ],
+      "tip": "Absorption costing here means the costing of products and stock. It isn't a break-even calculation."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Overhead absorbed", "definition": "Actual hours worked multiplied by the absorption rate." },
+    { "term": "Over-absorbed overhead", "definition": "Overhead absorbed is more than the overhead actually incurred, so products were costed too high and profit is adjusted up by the difference." },
+    { "term": "Under-absorbed overhead", "definition": "Overhead absorbed is less than the overhead actually incurred, so products were costed too low and profit is adjusted down by the difference." },
+    { "term": "Net over-absorption", "definition": "The total of the over-absorbed amounts less the under-absorbed amounts, which is added to profit when adjusting it to actual overhead." },
+    { "term": "Closing stock units", "definition": "Opening stock plus purchases less sales, worked out before the stock is valued." },
+    { "term": "Net realisable value", "definition": "The selling price of stock less the selling costs." },
+    { "term": "Prudence", "definition": "Valuing stock at the lower of cost and net realisable value, so a loss is recognised and profit is not overstated." },
+    { "term": "Work-in-progress", "definition": "Goods that have been started but not finished at the end of the period, valued at full production cost." },
+    { "term": "Full production cost", "definition": "Direct materials (FIFO) plus direct labour plus factory overhead, variable and fixed, absorbed; selling and administration costs are not included." },
+    { "term": "Period cost", "definition": "A cost, such as selling or administration cost, charged to the period in which it is incurred and not included in stock." },
+    { "term": "Absorption costing", "definition": "Costing in which fixed factory overhead is absorbed into each unit produced, so closing stock carries a share of it." },
+    { "term": "Variable cost only (marginal costing)", "definition": "Valuing stock at direct materials, direct labour and variable overhead, with fixed overhead charged in full to the period it is incurred." },
+    { "term": "Contribution", "definition": "Sales less variable cost of sales, from which fixed factory overhead is deducted to give profit." }
+  ],
+  "factCards": [
+    { "term": "Overhead absorbed: formula", "definition": "Overhead absorbed = actual hours worked × the absorption rate." },
+    { "term": "Over- or under-absorbed: rule", "definition": "Absorbed more than incurred = over-absorbed; absorbed less than incurred = under-absorbed. Absorbed − incurred: positive is over, negative is under." },
+    { "term": "Under- and over-absorption layout: row order", "definition": "One column per department plus a total; rows are actual overhead incurred, overhead absorbed (hours × rate), a rule, then (under)/over absorbed, with under in brackets." },
+    { "term": "Two causes of under- or over-absorption", "definition": "Actual overhead differs from the budget, and actual hours differ from the budgeted hours; usually both." },
+    { "term": "What under-absorption means in words", "definition": "The costs incurred were €x more than expected or budgeted, so profits are €x less than expected; products were costed too low." },
+    { "term": "Adjusting profit for absorption differences", "definition": "Start with profit before adjustment, add the net over-absorption (or deduct the net under-absorption) to get profit on actual overhead." },
+    { "term": "Over-absorption: four effects on a manufacturer", "definition": "Profit is higher than budgeted; products may be costed too high so prices are uncompetitive and customers lost; closing stock is overvalued so profit is overstated; there can be unnecessary cost cutting." },
+    { "term": "Closing stock units: formula", "definition": "Closing stock units = opening stock + purchases − sales; sales include credit and cash sales." },
+    { "term": "FIFO closing stock: method", "definition": "Work out closing units first, then value them from the most recent purchases backwards, each layer at its own price, until the units are covered." },
+    { "term": "Trading account layout", "definition": "Sales; opening stock + purchases − closing stock = cost of sales; gross profit = sales − cost of sales." },
+    { "term": "Prudence and closing stock", "definition": "Stock is valued at the lower of cost and net realisable value (selling price less selling costs), so profit is not overstated." },
+    { "term": "Absorption cost per unit: formula", "definition": "Direct materials + direct labour + variable overhead + (fixed overhead ÷ units produced)." },
+    { "term": "Profit difference between absorption and variable-cost statements", "definition": "With no opening stock, absorption profit is higher by closing stock units × fixed overhead per unit, because that fixed overhead is carried forward in closing stock." },
+    { "term": "Four reasons for costing products", "definition": "To set prices and quotations; to value closing stock and work-in-progress; to show which products or jobs are most or least profitable; to control costs by comparing actual with expected cost." },
+    { "term": "Benefits of absorption costing", "definition": "All costs are recovered in the selling price; stock is valued more accurately; managers know each product's total cost; no need to split costs into fixed and variable; it follows accounting principles and standards; it matches costs and revenues." },
+    { "term": "When is absorption profit higher than variable-cost profit?", "definition": "Only while closing stock exceeds opening stock (stock rising); if stock falls, the reverse happens." }
+  ],
+  "questions": [
+    {
+      "marks": 20,
+      "prompt": "Tern Plastics Ltd's budgeted rates are Production 1 €12.50 per machine hour and Production 2 €8.00 per labour hour. In the year, Production 1 incurred overhead of €61,200 and worked 5,000 machine hours; Production 2 incurred €42,100 and worked 5,200 labour hours. Required: (a) calculate the under- or over-absorption by department and in total; (b) explain what the figures mean for Tern Plastics Ltd; (c) the profit based on absorbed overhead is €25,000: adjust it to the actual overhead.",
+      "model": "W1 Production 1 5,000 × €12.50 = €62,500.\nW2 Production 2 5,200 × €8.00 = €41,600.\n(a)\n| | Production 1 € | Production 2 € | Total € |\n| Actual overhead incurred | 61,200 | 42,100 | 103,300 |\n| Overhead absorbed (W1, W2) | 62,500 | 41,600 | 104,100 |\n| | --- | --- | --- |\n| (Under)/over absorbed | 1,300 | (500) | 800 |\n| | === | === | === |\n(b) In Production 1 the costs incurred were €1,300 less than budgeted, so profit is €1,300 more than expected. In Production 2 costs were €500 more than budgeted, so profit is €500 less. Overall costs were €800 less than budgeted, so profit is €800 more. The firm may have costed its products slightly too high overall.\n(c)\n| | € | € |\n| Profit based on absorbed overhead | | 25,000 |\n| Production 1: over-absorbed | 1,300 | |\n| Production 2: under-absorbed | (500) | |\n| | --- | |\n| Net over-absorption | | 800 |\n| | | --- |\n| **Adjusted profit** | | **25,800** |\n| | | === |"
+    },
+    {
+      "marks": 25,
+      "prompt": "Nolan Gifts buys and sells one product. Opening stock is 800 units at €3.00 (€2,400). Purchases: 2,200 units at €4.00 (€8,800); 1,500 units at €5.00 (€7,500); 1,000 units at €6.00 (€6,000). Sales: 2,500 units on credit at €9.00 and 1,400 units for cash at €10.00. Required: (a) the closing stock in units and its value at FIFO; (b) a trading account for the year; (c) explain how prudence applies to closing stock.",
+      "model": "W1 purchases 4,700 units, €22,300.\nW2 sales: 2,500 × €9.00 = €22,500; 1,400 × €10.00 = €14,000; total 3,900 units, €36,500.\nW3 closing units = 800 + 4,700 − 3,900 = 1,600.\n(a)\n| | Units | € per unit | € |\n| Latest purchase | 1,000 | 6.00 | 6,000 |\n| Previous purchase | 600 | 5.00 | 3,000 |\n| | --- | | --- |\n| Closing stock | 1,600 | | 9,000 |\n| | === | | === |\n(b)\n| | € | € |\n| Sales | | 36,500 |\n| Opening stock | 2,400 | |\n| Purchases | 22,300 | |\n| | --- | |\n| | 24,700 | |\n| Less closing stock | (9,000) | |\n| | --- | |\n| Cost of sales | | 15,700 |\n| | | --- |\n| **Gross profit** | | **20,800** |\n| | | === |\n(c) Prudence: stock is valued at the lower of cost and net realisable value, so a loss in value is recognised and profit is not overstated."
+    },
+    {
+      "marks": 30,
+      "prompt": "Corran Tools Ltd made 8,000 units and sold 6,500 at €20.00 each; there was no opening stock. Per unit: direct materials €3.00, direct labour €4.00, variable factory overhead €1.00. Fixed factory overhead for the year was €16,000, absorbed over units produced. Required: (a) the full production cost per unit; (b) a statement of profit using absorption costing and one using variable cost only (stock at variable cost, fixed overhead charged to the year); (c) explain why the profits differ and name two benefits of absorption costing.",
+      "model": "W1 fixed overhead per unit = €16,000 ÷ 8,000 = €2.00.\nW2 closing stock units = 8,000 − 6,500 = 1,500.\nW3 absorption closing stock 1,500 × €10.00 = €15,000.\nW4 variable closing stock 1,500 × €8.00 = €12,000.\nW5 sales 6,500 × €20 = €130,000.\nW6 production costs: materials 8,000 × €3 = €24,000; labour 8,000 × €4 = €32,000; variable overhead 8,000 × €1 = €8,000.\n(a)\n| | € per unit |\n| Direct materials | 3.00 |\n| Direct labour | 4.00 |\n| Variable factory overhead | 1.00 |\n| Fixed factory overhead (W1) | 2.00 |\n| | --- |\n| **Full production cost per unit** | **10.00** |\n| | === |\n(b) Absorption costing:\n| | € | € |\n| Sales (W5) | | 130,000 |\n| Direct materials | 24,000 | |\n| Direct labour | 32,000 | |\n| Variable factory overhead | 8,000 | |\n| Fixed factory overhead | 16,000 | |\n| | --- | |\n| Production cost (8,000 units) | 80,000 | |\n| Less closing stock (W3) | (15,000) | |\n| | --- | |\n| Cost of sales | | 65,000 |\n| | | --- |\n| **Gross profit** | | **65,000** |\n| | | === |\nVariable cost only:\n| | € | € |\n| Sales (W5) | | 130,000 |\n| Direct materials | 24,000 | |\n| Direct labour | 32,000 | |\n| Variable factory overhead | 8,000 | |\n| | --- | |\n| Variable production cost (8,000 units) | 64,000 | |\n| Less closing stock (W4) | (12,000) | |\n| | --- | |\n| Variable cost of sales | | 52,000 |\n| | | --- |\n| Contribution | | 78,000 |\n| Less fixed factory overhead | | (16,000) |\n| | | --- |\n| **Profit** | | **62,000** |\n| | | === |\n(c) The profit under absorption costing is €3,000 higher (65,000 − 62,000) because 1,500 unsold units carry 1,500 × €2.00 = €3,000 of fixed overhead forward in closing stock, whereas the variable-cost method charges all €16,000 to this year. Benefits (any two): all costs are recovered in the selling price; closing stock is valued more accurately for the final accounts; managers know the total cost of each product."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain how over-absorption of overhead may affect a manufacturing firm, and give two reasons for costing products.",
+      "model": "Over-absorption means more overhead was absorbed by products than was actually incurred. Profit is higher than budgeted. Products may have been costed too high, so prices may be too high and customers may be lost. Closing stock is overvalued, so reported profit is overstated. Two reasons for costing products: to set selling prices and quotations, because the price must cover the full cost of the job and leave a profit; and to show which product or job is most profitable, so managers can decide what to make."
+    }
+  ]
+}

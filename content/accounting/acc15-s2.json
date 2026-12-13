@@ -1,0 +1,162 @@
+{
+  "loId": "acc15-s2",
+  "chapterId": "acc15",
+  "subsection": "2. Mark-up, margin and stock turnover",
+  "syllabusRef": "8.6.2",
+  "notes": [
+    {
+      "h": "Mark-up and margin",
+      "b": "Both mark-up and margin measure the gross profit on goods as a percentage, but they use different bases. Mixing them up is one of the commonest ways to get a selling price wrong.",
+      "points": [
+        "Mark-up is the gross profit as a percentage of cost (cost of sales): mark-up % = gross profit ÷ cost of sales × 100. Cost is 100%.",
+        "Margin is the gross profit as a percentage of selling price (sales): margin % = gross profit ÷ sales × 100. Sales is 100%. Margin is the gross profit percentage.",
+        "The same profit gives a different percentage on each base. Margin is always smaller than mark-up for the same profit, because sales is bigger than cost. A profit of 20% of sales is 25% of cost, so the two are not interchangeable.",
+        "Gross profit = sales − cost of sales, so cost of sales + gross profit = sales. The three figures always agree.",
+        "Layout: a table of cost, profit and selling price, with the amount and percentage on each basis. Convert: margin = mark-up ÷ (100 + mark-up) × 100, and mark-up = margin ÷ (100 − margin) × 100. Or use a cost, profit and sales table with 100 on the base.",
+        "Common pairs: mark-up 25% is margin 20%; mark-up 33⅓% is margin 25%; mark-up 50% is margin 33⅓%; mark-up 100% is margin 50%.",
+        "A mark-up or margin out of line with the industry norm, or changing from year to year, is a cause for investigation. Possible causes are errors in stock figures, theft or wastage of stock, unrecorded sales, wrong pricing or discounts, or a change in product mix.",
+        "Give percentages to one decimal place unless the question says otherwise."
+      ],
+      "tip": "Check which base the question gives before you start. A 20% margin is 20% of the selling price, not 20% on cost, and with a 25% mark-up the selling price is cost × 125 ÷ 100, not cost ÷ 75 × 100."
+    },
+    {
+      "h": "Worked example: cost, profit and selling price",
+      "b": "Goods cost 8,000 and are sold at a mark-up of 25% on cost (sample data). The profit is found first, then the selling price, then the margin.",
+      "table": "| | € | % of cost (mark-up) | % of sales (margin) |\n| Cost | 8,000 | 100% | 80% |\n| Profit | 2,000 | 25% | 20% |\n| | --- | | |\n| **Selling price** | **10,000** | 125% | 100% |\n| | === | | |",
+      "points": [
+        "Profit = 25% × 8,000 = 2,000.",
+        "Selling price = 8,000 + 2,000 = 10,000.",
+        "Margin = 2,000 ÷ 10,000 = 20%. On the sales basis, cost is 80% and profit is 20%."
+      ]
+    },
+    {
+      "h": "Worked example: converting between mark-up and margin",
+      "b": "Goods cost 7,000 and the profit is 2,800 (sample data). The mark-up is found on cost, then converted to a margin with the formula, and converted back again as a check.",
+      "table": "| | € | % of cost (mark-up) | % of sales (margin) |\n| Cost | 7,000 | 100% | 71.4% |\n| Profit | 2,800 | 40% | 28.6% |\n| | --- | | |\n| **Selling price** | **9,800** | 140% | 100% |\n| | === | | |",
+      "points": [
+        "Mark-up = 2,800 ÷ 7,000 = 40%. Selling price = 7,000 + 2,800 = 9,800.",
+        "Margin = 2,800 ÷ 9,800 = 28.6% (28.57%).",
+        "By formula: 40 ÷ (100 + 40) × 100 = 28.6%.",
+        "Back again: 28.57 ÷ (100 − 28.57) × 100 = 40%."
+      ]
+    },
+    {
+      "h": "Sales and cost of sales from mark-up and margin",
+      "b": "If you know the mark-up or margin and one of cost of sales or sales, you can find the rest. This is how missing figures in a Trading Account are worked out.",
+      "points": [
+        "With a mark-up on cost: sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100.",
+        "With a margin on sales: cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100.",
+        "Decide first which base is given (cost or sales), then which figure you know, and work from the 100%.",
+        "Trading Account with missing figures: find cost of sales (opening stock + purchases − closing stock) if the parts are known, then apply the mark-up or margin to find sales and gross profit.",
+        "Missing purchases: purchases = cost of sales + closing stock − opening stock. Missing closing stock: closing stock = opening stock + purchases − cost of sales. Missing opening stock: opening stock = cost of sales + closing stock − purchases.",
+        "The selling price of a job or article, as in job costing, is cost × (100 + mark-up) ÷ 100 for a mark-up on cost, and cost × 100 ÷ (100 − margin) for a margin on selling price.",
+        "Diagram: a Trading Account extract showing sales, opening stock, purchases, closing stock, cost of sales and gross profit."
+      ],
+      "tip": "When a stock figure is missing, build cost of sales first and then solve for the missing figure. Check your gross profit: it should equal sales − cost of sales and agree with the mark-up or margin."
+    },
+    {
+      "h": "Worked example: Trading Account with missing figures",
+      "b": "Opening stock is 12,000, purchases are 66,000, closing stock is 18,000 and the mark-up is 25% on cost (sample data). Cost of sales is found first, then gross profit and sales.",
+      "table": "| | € | € |\n| Sales | | 75,000 |\n| Opening stock | 12,000 | |\n| Purchases | 66,000 | |\n| | --- | |\n| | 78,000 | |\n| Less closing stock | (18,000) | |\n| | --- | |\n| Less cost of sales | | 60,000 |\n| | | --- |\n| **Gross profit** | | **15,000** |\n| | | === |",
+      "points": [
+        "Cost of sales = 12,000 + 66,000 − 18,000 = 60,000.",
+        "Gross profit = 25% × 60,000 = 15,000.",
+        "Sales = 60,000 + 15,000 = 75,000 (or 60,000 × 125 ÷ 100).",
+        "Check: 15,000 ÷ 60,000 = 25% mark-up; 15,000 ÷ 75,000 = 20% margin.",
+        "Two shorter calculations (sample data). With a margin: sales 90,000 and margin 25% give gross profit 22,500 and cost of sales 67,500. With a mark-up: cost of sales 60,000 and mark-up 30% give gross profit 18,000 and sales 78,000."
+      ]
+    },
+    {
+      "h": "Stock turnover",
+      "b": "Stock turnover shows how quickly a business sells its stock. A business that sells stock quickly has less money tied up in it, which is why the figure matters.",
+      "points": [
+        "Stock turnover is the number of times the business sells (turns over) its average stock in a year.",
+        "Formula: stock turnover = cost of sales ÷ average stock, in times a year. Use cost of sales, not sales, because stock is valued at cost.",
+        "Average stock = (opening stock + closing stock) ÷ 2. If only one figure is given, use the figure given.",
+        "Days stock is held (the average age of stock) = 365 ÷ stock turnover, to the nearest day. Equivalent: average stock ÷ cost of sales × 365. Use 365 unless the question gives a different number of days. A higher turnover means fewer days.",
+        "The higher the turnover, the better: stock sells quickly, little money is tied up in stock, and there is less storage cost and less risk of damage, theft or going out of date. A low turnover suggests overstocking, slow-moving or obsolete stock.",
+        "A very high turnover can also mean the firm runs out of stock and loses sales.",
+        "Compare stock turnover with the previous year and with similar firms. A fall suggests stock building up or slowing sales.",
+        "Diagram: a steps table showing average stock, stock turnover and days stock is held, with the working and result for each."
+      ],
+      "tip": "Give a reason when you call a high turnover good, such as less money tied up in stock. If both opening and closing stock are given, use the average. When asked to comment, say whether it rose or fell, what it means and a possible cause."
+    },
+    {
+      "h": "Worked example: stock turnover",
+      "b": "Opening stock is 12,000, closing stock is 18,000 and cost of sales is 90,000 (sample data).",
+      "table": "| Step | Working | Result |\n| Average stock | (12,000 + 18,000) ÷ 2 | 15,000 |\n| Stock turnover (times) | 90,000 ÷ 15,000 | 6 |\n| Days stock is held | 365 ÷ 6 | 61 |",
+      "points": [
+        "Average stock = (12,000 + 18,000) ÷ 2 = 15,000.",
+        "Stock turnover = 90,000 ÷ 15,000 = 6 times: the firm turns over its average stock 6 times a year.",
+        "Days stock is held = 365 ÷ 6, about 61 days (60.8 days to one decimal place)."
+      ]
+    },
+    {
+      "h": "Stock turnover and its link with mark-up and margin",
+      "b": "Turnover and profit per item pull in opposite directions. A firm can make the same gross profit by selling many items for a small profit each or few items for a large profit each.",
+      "points": [
+        "A high turnover tends to go with a low mark-up or margin: many sales, a small profit on each. A low turnover tends to go with a high mark-up or margin: few sales, a large profit on each.",
+        "Gross profit = profit per item × items sold, so a low mark-up can be offset by a high turnover.",
+        "Margins come under pressure in a recession: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up.",
+        "The link is a tendency in the reverse direction. High turnover and high margin do not always go together."
+      ],
+      "tip": "Do not write that a high turnover and a high margin go together. The link is the reverse tendency, and tie any comment to a reason."
+    },
+    {
+      "h": "Worked example: turnover against mark-up",
+      "b": "Two shops each hold average stock of 10,000 (sample data). One turns stock over often on a low mark-up, the other rarely on a high mark-up.",
+      "table": "| | Shop X € | Shop Y € |\n| Average stock | 10,000 | 10,000 |\n| Stock turnover (times) | 12 | 3 |\n| Cost of sales | 120,000 | 30,000 |\n| Mark-up on cost | 20% | 80% |\n| Gross profit | 24,000 | 24,000 |\n| Sales | 144,000 | 54,000 |",
+      "points": [
+        "Shop X turns stock over 12 times on a mark-up of 20%. Shop Y turns it over 3 times on a mark-up of 80%.",
+        "Both earn the same gross profit here, 24,000, but only because the high turnover offsets the low mark-up."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Mark-up", "definition": "Gross profit as a percentage of cost of sales: gross profit ÷ cost of sales × 100." },
+    { "term": "Margin", "definition": "Gross profit as a percentage of sales: gross profit ÷ sales × 100, also called the gross profit percentage." },
+    { "term": "Gross profit", "definition": "Sales − cost of sales." },
+    { "term": "Stock turnover", "definition": "The number of times a business sells its average stock in a year: cost of sales ÷ average stock." },
+    { "term": "Average stock", "definition": "(Opening stock + closing stock) ÷ 2." },
+    { "term": "Days stock is held", "definition": "The average age of stock in days: 365 ÷ stock turnover, to the nearest day." },
+    { "term": "Slow-moving stock", "definition": "Stock that sells slowly, which gives a low stock turnover and ties up the firm's money." }
+  ],
+  "factCards": [
+    { "term": "Mark-up and margin: formulas", "definition": "Mark-up % = gross profit ÷ cost of sales × 100; margin % = gross profit ÷ sales × 100." },
+    { "term": "Converting mark-up and margin", "definition": "Margin = mark-up ÷ (100 + mark-up) × 100; mark-up = margin ÷ (100 − margin) × 100." },
+    { "term": "Common mark-up and margin pairs", "definition": "Mark-up 25% is margin 20%; 33⅓% is 25%; 50% is 33⅓%; 100% is 50%." },
+    { "term": "Sales and cost of sales from a mark-up", "definition": "Sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100." },
+    { "term": "Sales and cost of sales from a margin", "definition": "Cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100." },
+    { "term": "Finding a missing stock or purchases figure", "definition": "Purchases = cost of sales + closing stock − opening stock; closing stock = opening stock + purchases − cost of sales; opening stock = cost of sales + closing stock − purchases." },
+    { "term": "Selling price of a job or article", "definition": "Cost × (100 + mark-up) ÷ 100 for a mark-up on cost; cost × 100 ÷ (100 − margin) for a margin on selling price." },
+    { "term": "Stock turnover: formula", "definition": "Stock turnover (times a year) = cost of sales ÷ average stock, using cost of sales, not sales." },
+    { "term": "Days stock is held: formula", "definition": "365 ÷ stock turnover, to the nearest day; a higher turnover means fewer days." },
+    { "term": "Why a higher stock turnover is better", "definition": "Stock sells quickly, little money is tied up in stock, and there is less storage cost and less risk of damage, theft or going out of date." },
+    { "term": "Link between turnover and margin", "definition": "A high turnover tends to go with a low mark-up or margin, and a low turnover with a high one; gross profit = profit per item × items sold." },
+    { "term": "When a firm's mark-up or margin signals a need for investigation", "definition": "When it is out of line with the industry norm, or changes from year to year (teacher guidelines 5.11)." },
+    { "term": "Margins in a recession and the firm's response", "definition": "Margins come under pressure: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up (teacher guidelines 5.11)." },
+    { "term": "What a fall in stock turnover compared with last year and similar firms suggests", "definition": "Compare stock turnover with the previous year and with similar firms; a fall suggests stock building up or slowing sales." }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Goods cost 24,000 and are sold at a mark-up of 50% on cost. Show the cost, profit and selling price, and calculate the margin.",
+      "model": "W1 Profit = 50% × 24,000 = 12,000.\nW2 Selling price = 24,000 + 12,000 = 36,000.\nW3 Margin = 12,000 ÷ 36,000 = 33⅓%.\n| | € | % of cost (mark-up) | % of sales (margin) |\n| Cost | 24,000 | 100% | 66⅔% |\n| Profit | 12,000 | 50% | 33⅓% |\n| | --- | | |\n| **Selling price** | **36,000** | 150% | 100% |\n| | === | | |"
+    },
+    {
+      "marks": 15,
+      "prompt": "Opening stock 9,000; purchases 51,000; closing stock 12,000; the margin is 25% on sales. Prepare the Trading Account extract and find sales.",
+      "model": "W1 Cost of sales = 9,000 + 51,000 − 12,000 = 48,000.\nW2 Cost is 75% of sales (100% − 25% margin), so sales = 48,000 ÷ 75 × 100 = 64,000.\nW3 Gross profit = 64,000 − 48,000 = 16,000 (25% of 64,000).\n| | € | € |\n| Sales (W2) | | 64,000 |\n| Opening stock | 9,000 | |\n| Purchases | 51,000 | |\n| | --- | |\n| | 60,000 | |\n| Less closing stock | (12,000) | |\n| | --- | |\n| Less cost of sales (W1) | | 48,000 |\n| | | --- |\n| **Gross profit (W3)** | | **16,000** |\n| | | === |"
+    },
+    {
+      "marks": 12,
+      "prompt": "Opening stock 14,000; closing stock 22,000; cost of sales 108,000. (a) Calculate average stock, stock turnover and the days stock is held. (b) State two reasons why a higher stock turnover is better, and the link with margin.",
+      "model": "(a) W1 Average stock = (14,000 + 22,000) ÷ 2 = 18,000. W2 Stock turnover = 108,000 ÷ 18,000 = 6 times. W3 Days = 365 ÷ 6 = 61.\n| Step | Working | Result |\n| Average stock (W1) | (14,000 + 22,000) ÷ 2 | 18,000 |\n| Stock turnover, times (W2) | 108,000 ÷ 18,000 | 6 |\n| Days stock is held (W3) | 365 ÷ 6 | 61 |\n(b) A higher turnover is better because stock sells quickly so little money is tied up in stock, and there is less storage cost and less risk of damage, theft or going out of date. A high turnover tends to go with a low mark-up or margin (many sales, a small profit on each), and a low turnover with a high one."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sales are 120,000 at a mark-up of 20% on cost. Opening stock is 15,000 and closing stock is 25,000. Calculate purchases.",
+      "model": "W1 Cost of sales = 120,000 × 100 ÷ 120 = 100,000.\nW2 Purchases = cost of sales + closing stock − opening stock = 100,000 + 25,000 − 15,000 = 110,000.\n| | € | € |\n| Opening stock | 15,000 | |\n| Purchases (W2) | 110,000 | |\n| | --- | |\n| | 125,000 | |\n| Less closing stock | (25,000) | |\n| | --- | |\n| Cost of sales (W1) | | 100,000 |"
+    }
+  ]
+}

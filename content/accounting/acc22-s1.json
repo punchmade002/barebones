@@ -1,0 +1,161 @@
+{
+  "loId": "acc22-s1",
+  "chapterId": "acc22",
+  "subsection": "1. Ratio analysis: users, purpose and limits",
+  "syllabusRef": "8.9",
+  "notes": [
+    {
+      "h": "Why accounts are analysed",
+      "b": "A company's final accounts are full of figures, but one figure on its own tells you very little. Analysis turns the figures into information that someone can act on.",
+      "points": [
+        "The figures come from the company's final accounts: the Trading, Profit and Loss Account (which shows the profit for the year) and the Balance Sheet (which shows what the business owns and owes at the year end).",
+        "One year's figure says little by itself. A profit of €120,000 means something different for a firm with sales of €800,000 than for a firm with sales of €8,000,000, because the same profit is a much smaller share of the bigger firm's sales.",
+        "The objective of analysing and interpreting the statements is to judge three things: how the business has performed (its profitability and efficiency), its state of affairs (its liquidity, which is its ability to pay short-term debts, and the way it is financed) and its prospects.",
+        "Users then make decisions from that judgement: whether to lend, invest, extend credit or set pay.",
+        "Analysis also finds problem areas and strengths. This tells management what to put right and what to protect."
+      ]
+    },
+    {
+      "h": "What an accounting ratio is",
+      "b": "A ratio takes two figures from the accounts and relates one to the other. Dividing one by the other removes the size of the business, so a small firm and a large firm, or one year and the next, can be compared fairly.",
+      "points": [
+        "An accounting ratio expresses the relationship between two figures taken from the accounts.",
+        "Sample data: gross profit of €320,000 and sales of €800,000 give a gross margin of 320,000 ÷ 800,000 × 100 = 40.00%. For every €1 of sales the firm keeps 40 cent as gross profit.",
+        "A ratio is stated as a percentage (%), a number of times, a number of days (or months, or years), a figure in cent, or as x : 1. The answer always carries its unit, because the same number means different things in different units.",
+        "To calculate a ratio, write the formula, put in the figures from the accounts, and give the result with its unit. The formulas themselves are in Calculating the ratios."
+      ],
+      "tip": "Write the unit (%, times, days, cent) beside every ratio you give. Figures with no unit leave the reader unable to tell what they stand for."
+    },
+    {
+      "h": "The role of ratios: comparison",
+      "b": "A ratio is useful only when it is compared with something. On its own it shows how the firm is doing and where to look, but it does not say why.",
+      "points": [
+        "Inter-period (trend) comparison sets this year's ratio beside the same firm's ratios for previous years, or beside its budget or target. The direction of change shows whether the firm is improving.",
+        "Inter-firm comparison sets the ratio beside similar firms and industry averages. In the exam the figure for the other year or firm is given, and you say whether the ratio is better or worse.",
+        "Other yardsticks (standards to measure against) are the ideal acid test ratio of 1 : 1 and the ideal current ratio of 2 : 1, the interest rate on debentures or on a proposed loan, and the return on a risk-free investment, which the exam states.",
+        "A ratio does not say by itself whether a result is good. A higher figure can be good (return on capital employed, ROCE, which is profit as a percentage of the long-term funds) or bad (the debtors collection period, the days customers take to pay), so you must say which.",
+        "A ratio is not an answer to \"is the firm good?\". It needs a comparison and a meaning."
+      ],
+      "tip": "Never leave a ratio as a bare figure. Compare it with last year, another firm or a yardstick, then say what the change means for the business."
+    },
+    {
+      "h": "Users: investors and lenders",
+      "b": "Different users read the same accounts for different reasons, so they look at different ratios. Those who put money into a company want to know their money is safe and is earning a return.",
+      "points": [
+        "Investors and financial advisers (shareholders and people thinking of buying shares) want profit, earnings and dividends per share, how safe the dividend is, the market value of the share, and how long it takes to recover the cost of a share.",
+        "Their ratios are ROCE, earnings per share (EPS), dividend per share (DPS), the price earnings ratio (P/E, the years of earnings needed to recover a share's price), dividend yield, dividend cover and dividend payout.",
+        "Loan creditors (debenture holders, banks and other lenders) want to know that the interest will be paid and the loan repaid.",
+        "Their ratios are interest cover (how many times profit covers the interest), gearing (how much of the funding is loans), ROCE compared with the interest rate on the loan, and the acid test and current ratios."
+      ],
+      "tip": "Read which user the question names before you write. A lender is told about interest cover and gearing, not about EPS and dividend yield. Link the user to their ratios first."
+    },
+    {
+      "h": "Users: management, customers and suppliers",
+      "b": "The people who run the firm and the businesses that deal with it every day also need ratios. Each group is asking whether the firm can keep going and keep its promises.",
+      "points": [
+        "Management needs every ratio to control the business, plan, set budgets and judge whether targets were met. It looks especially at margins, expenses to sales, stock turnover, the debtors and creditors collection periods, and liquidity.",
+        "Customers want the supplier to stay in business and keep supplying them, so they look at profitability and liquidity.",
+        "Suppliers (trade creditors, who are owed money for goods sold on credit) want to be paid on time, so they look at the acid test and current ratios and the creditors collection period."
+      ]
+    },
+    {
+      "h": "Users: employees, government and the public",
+      "b": "Some users have no money in the firm but are affected by how well it does. Their interest is in jobs, taxes and the survival of the business.",
+      "points": [
+        "Employees and trade unions want job security and the ability of the firm to pay wages and pay rises. They look at profitability, profit per employee, sales per employee and liquidity.",
+        "The government and its agencies are interested in the tax due on profits, employment, statistical returns and regulation, so they look at profit, sales and employment ratios.",
+        "The public is affected because a business supports the local community through jobs, spending and its effect on the environment, so its survival matters. The public looks at profitability and growth."
+      ]
+    },
+    {
+      "h": "Users at a glance: the layout",
+      "b": "When a question asks for users and their interests, a table with three columns (user, interest, ratios) is a clear way to set out the answer. This one is sample wording.",
+      "points": [
+        "Each row names one user, what that user wants to know, and the ratios that answer it.",
+        "Any five rows are enough when a question asks for five users. Choose the rows whose interest and ratios you can explain."
+      ],
+      "table": "| User | Interest | Ratios |\n| Shareholder or investor | Profit, dividends and the value of the shares | ROCE, EPS, DPS, dividend cover, dividend yield, P/E |\n| Loan creditor (debenture holder, bank) | Interest paid and loan repaid | Interest cover, gearing, ROCE against the loan rate, acid test |\n| Management | Control of the business and meeting targets | Margins, expenses to sales, stock turnover, debtors and creditors periods |\n| Customer | Supplier able to keep supplying | Profitability, liquidity |\n| Supplier | Being paid on time | Acid test, current ratio, creditors collection period |\n| Employee or trade union | Job security and pay | Profitability, profit per employee, liquidity |\n| Government | Tax, jobs and regulation | Profit, sales, employment ratios |\n| Public | Local jobs and survival of the business | Profitability and growth |",
+      "tip": "Make your points fit the user and the figures in the question. A fixed answer learned by rote does not fit a new user, such as a prospective lender."
+    },
+    {
+      "h": "Limitations: past figures and what accounts leave out",
+      "b": "Ratios are useful, but they are only as good as the figures behind them. The first limits come from what the accounts contain and what they cannot show.",
+      "points": [
+        "Ratios use past (historical) figures, which are quickly out of date. They give clues to the future but do not predict it, so a conclusion about next year is a judgement, not a certainty.",
+        "Financial statements give a limited picture. Things the accounts cannot measure can matter a great deal: monopoly position, the economic climate, staff morale, and management and staff relationships.",
+        "A ratio does not tell the cause of a result, and ratios must be read together, not one at a time. A single ratio can look good while another shows a problem."
+      ],
+      "tip": "Learn at least four limits, and say why each one weakens the conclusion. Giving one limit only (past figures) is not enough."
+    },
+    {
+      "h": "Limitations: how the figures are measured and timed",
+      "b": "Even where the figures are correct, they may not be comparable or typical. Different methods and the choice of date can change a ratio without any change in how the business is doing.",
+      "points": [
+        "Firms use different accounting bases, for example different depreciation or stock valuation methods. Comparing two firms may then not compare like with like, because a ratio is only as reliable as the figures behind it.",
+        "Window dressing means arranging the balance sheet at the year end so the ratios look better than the normal position. Examples are speeding up the collection of debts or putting off the purchase of stock just before the year end. The ratios on that one day then mislead.",
+        "Window dressing is a matter of timing and presentation at the year end. It is not fraud by default, so do not call it fraud or false accounts.",
+        "Seasonal fluctuations: stock, debtors, bank and sales vary through the year (a firm selling mainly at Christmas, for example). The balance sheet date may not show a typical position, and ratios do not show these changes."
+      ]
+    },
+    {
+      "h": "Limitations: historical cost",
+      "b": "Assets in the accounts are not shown at what they are worth today. This distorts ratios that use asset values, especially when prices are rising.",
+      "points": [
+        "Under historical cost, assets are recorded at cost less depreciation, not at present value.",
+        "In a time of rising prices, assets bought long ago are shown at far less than their value today. ROCE and gearing then look different from the true position.",
+        "Comparisons between old firms and new firms are also distorted, because the older firm's assets were bought at older, lower prices."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Accounting ratio", "definition": "A figure that expresses the relationship between two figures taken from the accounts, so that the size of the business is taken out and results can be compared." },
+    { "term": "Objective of analysing accounts", "definition": "To turn the figures into information that lets a user judge performance (profitability and efficiency), state of affairs (liquidity and financing) and prospects, and so make decisions." },
+    { "term": "Inter-period comparison", "definition": "Comparing a ratio with the same firm's ratios for previous years, or with its budget or target, to show the trend." },
+    { "term": "Inter-firm comparison", "definition": "Comparing a ratio with the ratios of similar firms and with industry averages." },
+    { "term": "Yardstick", "definition": "A standard that a ratio is measured against, such as the ideal acid test ratio of 1 : 1, the interest rate on a loan, or the return on a risk-free investment." },
+    { "term": "Investor", "definition": "A shareholder or a person thinking of buying shares, who wants profit, dividends, the safety of the dividend and the market value of the share." },
+    { "term": "Loan creditor", "definition": "A debenture holder, bank or other lender, who wants to know that the interest will be paid and the loan repaid." },
+    { "term": "Window dressing", "definition": "Arranging the balance sheet at the year end so that the ratios look better than the normal position, so the ratios on that one day mislead." },
+    { "term": "Seasonal fluctuations", "definition": "Changes in stock, debtors, bank and sales through the year, which mean the balance sheet date may not show a typical position." },
+    { "term": "Historical cost", "definition": "Recording assets at cost less depreciation rather than at present value, which distorts ratios in a time of rising prices." },
+    { "term": "Accounting base", "definition": "The method a firm chooses for a figure, such as depreciation or stock valuation, which can make comparing two firms unfair." }
+  ],
+  "factCards": [
+    { "term": "Units a ratio can be stated in", "definition": "A percentage (%), a number of times, a number of days (or months, or years), a figure in cent, or x : 1; always write the unit with the answer." },
+    { "term": "Method for answering a ratio calculation", "definition": "Write the formula, put in the figures from the accounts, and give the result with its unit." },
+    { "term": "Ideal ratios used as yardsticks", "definition": "Acid test ratio 1 : 1 and current ratio 2 : 1." },
+    { "term": "Other yardsticks used to judge a ratio", "definition": "The interest rate on debentures or on a proposed loan, and the return on a risk-free investment (the exam states the figure)." },
+    { "term": "Two kinds of comparison", "definition": "Inter-period (this year against previous years, budget or target) and inter-firm (against similar firms and industry averages)." },
+    { "term": "Ratios an investor uses", "definition": "ROCE, EPS, DPS, P/E, dividend yield, dividend cover and dividend payout." },
+    { "term": "Ratios a loan creditor uses", "definition": "Interest cover, gearing, ROCE compared with the interest rate on the loan, and the acid test and current ratios." },
+    { "term": "What suppliers want from ratios", "definition": "To be paid on time; they look at the acid test and current ratios and the creditors collection period." },
+    { "term": "What employees and unions look at", "definition": "Job security and pay; profitability, profit per employee, sales per employee and liquidity." },
+    { "term": "Six limitations of ratio analysis", "definition": "Past figures only; a limited picture that leaves out things accounts cannot measure; different accounting bases; window dressing; seasonal fluctuations; historical cost." },
+    { "term": "Things the accounts cannot measure", "definition": "Monopoly position, the economic climate, staff morale, and management and staff relationships." },
+    { "term": "Window dressing: two examples", "definition": "Speeding up the collection of debts, or putting off the purchase of stock, just before the year end." },
+    { "term": "Is a higher ratio good or bad?", "definition": "It depends on the ratio: a rise in ROCE is good, but a rise in the debtors collection period is bad; say which and why." },
+    { "term": "Why one year's figures say little on their own", "definition": "€120,000 of profit means something different for a firm with €800,000 of sales than for one with €8,000,000, so the figures need a comparison." },
+    { "term": "What problem areas and strengths found by ratio analysis tell management", "definition": "Problem areas tell management what to put right, and strengths tell management what to protect." },
+    { "term": "What customers want from a supplier's ratios", "definition": "Customers want the supplier to stay in business and keep supplying; they are interested in profitability and liquidity." },
+    { "term": "What the government and its agencies use ratios for", "definition": "Tax, employment, statistical returns and regulation; they are interested in profit, sales and employment ratios." },
+    { "term": "Why the public is interested in a business's ratios", "definition": "A business affects the local community (jobs, spending, environment) and its survival matters to them; they are interested in profitability and growth." },
+    { "term": "What ratios cannot tell you, and how to read them", "definition": "Ratios do not tell the cause of a result, and they must be read together, not one at a time." }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Name five users of a company's accounting ratios and state what each is interested in.",
+      "model": "Five users and their interests are set out below.\n| User | Interest | Ratios |\n| Shareholder or investor | Profit, dividends and the value of the shares | ROCE, EPS, DPS, dividend cover, dividend yield, P/E |\n| Loan creditor (debenture holder, bank) | Interest paid and loan repaid | Interest cover, gearing, ROCE against the loan rate, acid test |\n| Management | Control of the business and meeting targets | Margins, expenses to sales, stock turnover, debtors and creditors periods |\n| Supplier | Being paid on time | Acid test, current ratio, creditors collection period |\n| Employee or trade union | Job security and pay | Profitability, profit per employee, liquidity |"
+    },
+    {
+      "marks": 10,
+      "prompt": "Explain four limitations of ratio analysis.",
+      "model": "1. Past figures: ratios use historical figures from the accounts, which are quickly out of date, so they give clues to the future but do not predict it.\n2. Window dressing: the balance sheet may be arranged at the year end so that the ratios look better than the normal position, for example by speeding up the collection of debts, so the year-end figures are not typical.\n3. Seasonal fluctuations: stock, debtors, bank and sales vary through the year, so the balance sheet date may not show a typical position.\n4. Historical cost: assets are shown at cost less depreciation, not at present value, so in a time of rising prices ROCE and gearing and comparisons between old and new firms are distorted."
+    },
+    {
+      "marks": 6,
+      "prompt": "Define an accounting ratio and explain how it helps a lender to compare this year with last year.",
+      "model": "An accounting ratio expresses the relationship between two figures taken from the accounts, so the size of the business is taken out and results can be compared. It is stated as a percentage, a number of times, a number of days, a figure in cent or as x : 1, and the unit is written with the answer.\nA ratio is useful only when it is compared with something, and a lender compares this year's ratio with last year's (an inter-period comparison). The lender wants to know that the interest will be paid and the loan repaid, so it works out interest cover and gearing for both years. A better ratio than last year, for example higher interest cover, shows the position improving."
+    }
+  ]
+}

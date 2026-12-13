@@ -154,6 +154,13 @@ SUBJECTS = {
         "firstExamined": 2021,
         "labels": {"Deferred": "Deferred sitting"},  # the 2022 deferred Higher paper, added by hand
     },
+    "accounting": {
+        "archiveName": r"^Accounting$",
+        # One syllabus throughout (first examined 1997, examined to June 2029); papers hand-filed 2010-2026
+        "fromYear": 2010,
+        "course": "current syllabus",
+        "firstExamined": 1997,
+    },
     "physics": {
         "archiveName": r"^Physics$",
         "fromYear": 2001,  # 2001: the last paper before the previous syllabus, kept as Old Course practice (as Chemistry)

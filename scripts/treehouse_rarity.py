@@ -25,6 +25,14 @@ ENGLISH_ANSWERS = {'Name a country where Spanish is an official language.'}
 
 # Keep hand tiers: no corpus (Irish) or answers that are everyday words.
 HAND = {
+    # Accounting: answers are everyday words (prudence, gearing, investment); tiers hand-set from how often exams use each
+    'Name an accounting concept or convention on the Leaving Cert course.',
+    'Name one of the six types of error that leave the trial balance agreeing.',
+    'Name a heading in an FRS 1 cash flow statement.',
+    'Name a book of first entry.',
+    'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+    'Name an investment (shareholder) ratio on the Leaving Cert course.',
+    'Name a liquidity or working capital ratio on the Leaving Cert course.',
     'Name one of the seven SI base units.',
     'Name a movement that can happen at a joint.',
     'Name one of the 22 SI derived units with a special name.',

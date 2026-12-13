@@ -172,6 +172,9 @@ SYLLABUS_CUTOFF = {
     # only document on curriculumonline.ie (checked 2026-11-26), so it is examined in June 2027.
     # Pre-2021 papers are the previous syllabus and are not on-course.
     "economics": (2021, True),    # confirmed 2026-11-26: 2019 specification, first examined 2021
+    # accounting: the current syllabus was introduced Sept 1995 and first examined 1997; curriculumonline.ie
+    # (checked 2026-12-11) lists it "for examination to June 2029", a new spec no earlier than Sept 2027.
+    "accounting": (1997, True),   # confirmed 2026-12-11
     "english":   (2001, False),   # estimate; verify
     "home-economics": (2004, True),   # confirmed: S&S syllabus introduced Sept 2002, first examined 2004, examined June 2027
 }
@@ -196,6 +199,7 @@ SUBJECTS = {
     "pe":        {"code": "225", "label": "Physical Education"},
     "physics":   {"code": "???", "label": "Physics"},     # code unverified; form-discovery matches on label
     "economics": {"code": "???", "label": "Economics"},   # code unverified; form-discovery matches on label
+    "accounting": {"code": "032", "label": "Accounting"},  # code read from the papers (2026L032A1EL)
     "home-economics": {"code": "180", "label": "Home Economics S & S",  # exact SEC dropdown text
                        "display": "Home Economics"},
 }

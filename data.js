@@ -2261,5 +2261,221 @@ const COURSE_DATA = {
         { id: "econ18-s5", code: "ECON18.5", syllabusRef: "5.3.7", title: "Trade agreements and global institutions", notes: [], keyTerms: [], questions: [] },
       ],
     },
+    /* Chapters and subsections follow course-outlines/accounting.md (approved 2026-12-11; syllabus
+       introduced 1995, first examined 1997). syllabusRef is the syllabus section (the outline maps each subsection to its §items). */
+    {
+      id: "acc1", number: 1, subject: "accounting", title: "The Conceptual Framework of Accounting",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc1-s1", code: "ACC1.1", syllabusRef: "8.1", title: "Purpose, users and qualities of accounting information", notes: [], keyTerms: [], questions: [] },
+        { id: "acc1-s2", code: "ACC1.2", syllabusRef: "8.1", title: "Concepts, conventions, bases and policies", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc2", number: 2, subject: "accounting", title: "The Regulatory Framework of Accounting (HL)",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc2-s1", code: "ACC2.1", syllabusRef: "8.2", title: "Regulation, the true and fair view and the auditor", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc3", number: 3, subject: "accounting", title: "Accounting Records and Double Entry",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc3-s1", code: "ACC3.1", syllabusRef: "8.3.1, 8.11", title: "Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)", notes: [], keyTerms: [], questions: [] },
+        { id: "acc3-s2", code: "ACC3.2", syllabusRef: "8.3.1, 8.11", title: "Capital and revenue; VAT, PAYE and PRSI", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc4", number: 4, subject: "accounting", title: "Accruals, Prepayments and Bad Debts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc4-s1", code: "ACC4.1", syllabusRef: "8.3.1", title: "Accruals and prepayments", notes: [], keyTerms: [], questions: [] },
+        { id: "acc4-s2", code: "ACC4.2", syllabusRef: "8.3.1", title: "Bad debts and the provision for bad debts", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc5", number: 5, subject: "accounting", title: "Depreciation and Revaluation of Fixed Assets",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc5-s1", code: "ACC5.1", syllabusRef: "8.3.1", title: "Depreciation methods and the ledger accounts", notes: [], keyTerms: [], questions: [] },
+        { id: "acc5-s2", code: "ACC5.2", syllabusRef: "8.3.1", title: "Disposals, additions and revaluation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc6", number: 6, subject: "accounting", title: "Bank Reconciliation Statements",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc6-s1", code: "ACC6.1", syllabusRef: "8.3.2", title: "Bank reconciliation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc7", number: 7, subject: "accounting", title: "Control Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc7-s1", code: "ACC7.1", syllabusRef: "8.3.3", title: "Debtors and creditors control accounts", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc8", number: 8, subject: "accounting", title: "Correction of Errors and Suspense Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc8-s1", code: "ACC8.1", syllabusRef: "8.3.4", title: "Errors, the journal and the suspense account", notes: [], keyTerms: [], questions: [] },
+        { id: "acc8-s2", code: "ACC8.2", syllabusRef: "8.3.4", title: "Corrected net profit and balance sheet (HL)", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc9", number: 9, subject: "accounting", title: "Tabular Statements",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc9-s1", code: "ACC9.1", syllabusRef: "8.3.1, 8.5", title: "The effect of transactions on the balance sheet", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc10", number: 10, subject: "accounting", title: "Final Accounts of a Sole Trader",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc10-s1", code: "ACC10.1", syllabusRef: "8.4", title: "Trading, profit and loss account and balance sheet", notes: [], keyTerms: [], questions: [] },
+        { id: "acc10-s2", code: "ACC10.2", syllabusRef: "8.4", title: "Year-end adjustments in the final accounts", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc11", number: 11, subject: "accounting", title: "Company Capital, Reserves and Loans",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc11-s1", code: "ACC11.1", syllabusRef: "8.5.1", title: "Share capital, reserves and loan capital", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc12", number: 12, subject: "accounting", title: "Final Accounts of a Limited Company",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc12-s1", code: "ACC12.1", syllabusRef: "8.5.2", title: "Company profit and loss account: interest, tax and dividends", notes: [], keyTerms: [], questions: [] },
+        { id: "acc12-s2", code: "ACC12.2", syllabusRef: "8.5.2", title: "Company balance sheet and revaluation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc13", number: 13, subject: "accounting", title: "Published Accounts and Annual Reports (HL)",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc13-s1", code: "ACC13.1", syllabusRef: "8.5.3", title: "Directors, auditors and the annual report", notes: [], keyTerms: [], questions: [] },
+        { id: "acc13-s2", code: "ACC13.2", syllabusRef: "8.5.3", title: "Published profit and loss account and balance sheet with notes", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc14", number: 14, subject: "accounting", title: "Manufacturing Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc14-s1", code: "ACC14.1", syllabusRef: "8.6.1", title: "The manufacturing account and unit cost", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc15", number: 15, subject: "accounting", title: "Stock: Valuation, Mark-up and Margin",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc15-s1", code: "ACC15.1", syllabusRef: "8.6.2", title: "Stock valuation and its effect on profit", notes: [], keyTerms: [], questions: [] },
+        { id: "acc15-s2", code: "ACC15.2", syllabusRef: "8.6.2", title: "Mark-up, margin and stock turnover", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc16", number: 16, subject: "accounting", title: "Club Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc16-s1", code: "ACC16.1", syllabusRef: "8.6.3", title: "Club records and the receipts and payments account", notes: [], keyTerms: [], questions: [] },
+        { id: "acc16-s2", code: "ACC16.2", syllabusRef: "8.6.3", title: "Income and expenditure account and balance sheet", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc17", number: 17, subject: "accounting", title: "Accounts of Service Firms",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc17-s1", code: "ACC17.1", syllabusRef: "8.6.3", title: "Service firm final accounts", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc18", number: 18, subject: "accounting", title: "Departmental Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc18-s1", code: "ACC18.1", syllabusRef: "8.6.4", title: "Departmental trading and profit and loss accounts", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc19", number: 19, subject: "accounting", title: "Farm Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc19-s1", code: "ACC19.1", syllabusRef: "8.6.5", title: "Farm records and final accounts", notes: [], keyTerms: [], questions: [] },
+        { id: "acc19-s2", code: "ACC19.2", syllabusRef: "8.6.5", title: "Enterprise analysis and farm decisions", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc20", number: 20, subject: "accounting", title: "Incomplete Records",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc20-s1", code: "ACC20.1", syllabusRef: "8.7", title: "The net worth method", notes: [], keyTerms: [], questions: [] },
+        { id: "acc20-s2", code: "ACC20.2", syllabusRef: "8.7", title: "Final accounts from incomplete records (control accounts; mark-up, margin and ratios (HL))", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc21", number: 21, subject: "accounting", title: "Cash Flow Statements",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc21-s1", code: "ACC21.1", syllabusRef: "8.8", title: "Profit and cash; the reconciliation of operating profit", notes: [], keyTerms: [], questions: [] },
+        { id: "acc21-s2", code: "ACC21.2", syllabusRef: "8.8", title: "The cash flow statement and what it shows", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc22", number: 22, subject: "accounting", title: "Interpretation of Accounts",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc22-s1", code: "ACC22.1", syllabusRef: "8.9", title: "Ratio analysis: users, purpose and limits", notes: [], keyTerms: [], questions: [] },
+        { id: "acc22-s2", code: "ACC22.2", syllabusRef: "8.9", title: "Calculating the ratios", notes: [], keyTerms: [], questions: [] },
+        { id: "acc22-s3", code: "ACC22.3", syllabusRef: "8.9", title: "Interpreting ratios and writing reports", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc23", number: 23, subject: "accounting", title: "Management Accounting and Cost Behaviour",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc23-s1", code: "ACC23.1", syllabusRef: "8.10", title: "Management accounting and cost classification", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc24", number: 24, subject: "accounting", title: "Product Costing",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc24-s1", code: "ACC24.1", syllabusRef: "8.10", title: "Overhead apportionment, absorption rates and job costing", notes: [], keyTerms: [], questions: [] },
+        { id: "acc24-s2", code: "ACC24.2", syllabusRef: "8.10", title: "Under- and over-absorption and stock valuation in costing", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc25", number: 25, subject: "accounting", title: "Marginal Costing and Break-even Analysis",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc25-s1", code: "ACC25.1", syllabusRef: "8.10", title: "Contribution, break-even and margin of safety", notes: [], keyTerms: [], questions: [] },
+        { id: "acc25-s2", code: "ACC25.2", syllabusRef: "8.10", title: "Sensitivity analysis and decisions (HL)", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc26", number: 26, subject: "accounting", title: "Budgets and the Master Budget",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc26-s1", code: "ACC26.1", syllabusRef: "8.10", title: "Budgeting: purpose and process", notes: [], keyTerms: [], questions: [] },
+        { id: "acc26-s2", code: "ACC26.2", syllabusRef: "8.10", title: "Functional budgets and the master budget", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc27", number: 27, subject: "accounting", title: "Cash Budgets",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc27-s1", code: "ACC27.1", syllabusRef: "8.10", title: "The cash budget", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "acc28", number: 28, subject: "accounting", title: "Flexible Budgets and Budgetary Control (HL)",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "acc28-s1", code: "ACC28.1", syllabusRef: "8.10", title: "Flexible budgets and comparing actual with budget", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
   ],
 };

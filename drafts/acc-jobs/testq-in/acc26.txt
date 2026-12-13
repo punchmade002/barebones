@@ -1,0 +1,478 @@
+CHAPTER acc26: write 1 new question(s), spread across its subsections.
+
+=== SUBSECTION acc26-s1: 1. Budgeting: purpose and process
+--- PACKAGE (sections 1-3)
+# Package: acc26-s1 — Budgeting: purpose and process
+
+- **loId:** `acc26-s1` · **chapterId:** `acc26` · **syllabusRef:** 8.10
+- **Syllabus:** 8.10 Management Accounting, budgetary planning and control: "Nature, objectives and advantages of budgeting" [I13]; "Role of line management in budget formulation and the identification of the principal budget factor" [I14]. No item in this subsection is marked Higher Level in the outline, so no [HL] tag is used; Higher Level papers ask the same theory in more depth (principal budget factor, benefits and limits, the list of budgets).
+- **Prepared by:** a higher model, 2026-12-12. This subsection is the theory and the process: what a budget is, why firms prepare one, who prepares it, the principal budget factor, the budget period and committee, and the order in which a manufacturer's budgets are prepared (a chart, not a table of figures). The calculations (sales, production, materials, labour, overhead, closing stock, budgeted profit and loss account and balance sheet, growth assumptions) are in "Functional budgets and the master budget". The cash budget is a separate chapter; the comparison of actual with budget and flexible budgets are later chapters. Name them in one line and don't teach them.
+
+### 1. Must cover
+
+What a budget is and what budgeting is for (one block)
+- [ ] A1 Management has two main functions, planning and control. Planning is setting goals and working out ways to achieve them; control is checking whether the goals are being met and, if not, deciding what can be done. (assumed: management accounting purpose)
+- [ ] A2 Budgeting is the relating of goals to the specific means of achieving them, and is part of planning.
+- [ ] A3 A budget is a plan for a future period (the budget period), stated in money and, where useful, in units, hours or kilograms, prepared before the period starts.
+- [ ] A4 A budget projects what the future financial reports are likely to look like. The accounts (final accounts, control accounts, balance sheet) record what actually happened; a budget forecasts the same items for the coming period.
+- [ ] A5 In many cases the actual results of the past year (the normal accounts) are the starting point for the budget of the next period. (assumed: acc10, acc12, acc23)
+- [ ] A6 Budgets link closely with control accounts, profit and loss accounts and balance sheets: the budgeted profit and loss account and balance sheet have the same layout as the actual ones. (assumed: acc10, acc12, acc23)
+- [ ] A7 The budget period is usually one year, often divided into months or quarters; every budget in the set covers the same period. Exam questions say "the coming year" or give months.
+
+Objectives of budgeting (one block)
+- [ ] B1 Planning: forces management to decide in advance what the business will sell, make, buy and spend.
+- [ ] B2 Coordination: the budgets of the different departments (sales, production, purchasing, labour, expenses) must fit together, so that, for example, purchasing buys what production needs and production makes what sales expects to sell.
+- [ ] B3 Control: actual results are later compared with the budget, so differences can be found and corrected. (The comparison itself is in a later chapter; here, just say budgets make it possible.)
+- [ ] B4 Motivation: giving managers and staff a target to aim for.
+- [ ] B5 Authorising expenditure: a department may spend only up to the amount in its budget unless higher management agrees; the budget is the approval to spend.
+- [ ] B6 Early warning: a budget can show in advance a problem such as too little cash, too little production capacity or a loss, so action is taken before it happens. (For the cash budget, see the cash budget chapter.)
+
+Advantages and disadvantages (one block)
+- [ ] C1 Advantages: makes managers plan ahead; coordinates departments; helps control costs by comparing actual with budget; motivates by setting targets; shows in advance whether finance will be needed; allocates resources (money, labour, materials) to where they are needed.
+- [ ] C2 Disadvantages (limitations): preparing budgets takes time and costs money; a budget is only an estimate and may turn out wrong if conditions change (sales, prices, costs); a budget that is not revised can become out of date or rigid; targets that are too hard can demotivate staff, and managers may build extra allowance into their figures; each department's budget must still fit the whole business.
+- [ ] C3 A budget is a tool, not a guarantee: it does not itself make profit; it helps management decide and then check.
+
+Who prepares the budget: line management (one block)
+- [ ] D1 Line managers (for example the sales manager, production manager, purchasing manager) are the managers closest to the activity and know it best, so each prepares the budget for their own area.
+- [ ] D2 Line managers are also responsible for meeting their budget, which is why they should help set it: a budget they helped to prepare is more likely to be accepted and met (motivation).
+- [ ] D3 Top management sets the overall goals and approves the final budgets; the accountant (management accountant) supplies figures, helps managers and combines the departmental budgets. (assumed: general business knowledge)
+- [ ] D4 A budget committee (made up of the senior managers and the accountant) coordinates the departmental budgets, resolves clashes between them, and recommends the final master budget for approval.
+- [ ] D5 Controllable cost: a cost the manager of a department can control, so the manager can be held responsible for it. Uncontrollable cost: a cost the manager cannot control (for example, rates to the local authority), so the manager cannot be held responsible for variances in it.
+
+Principal budget factor (one block)
+- [ ] E1 The principal budget factor (also called the limiting budget factor or key factor) is the aspect of the business that limits or constrains its activity and prevents continuous growth.
+- [ ] E2 Sales volume is the most common principal budget factor, so the sales budget is usually the starting point of the budgeting process.
+- [ ] E3 Other examples: output capacity of the machinery (limits production); the amount of raw materials available (limits production); availability of skilled labour (limits production).
+- [ ] E4 The factor has to be identified first because every other budget is built around it. If sales demand is the factor, production is planned to meet sales. If machine capacity is the factor, production is capped at capacity, and sales can be no more than what can be produced plus opening stock less the closing stock wanted.
+- [ ] E5 When the principal budget factor changes, the starting budget changes and the other budgets are redrawn from it.
+
+Order of preparation (one block; a chart, not figures)
+- [ ] F1 The chart for a manufacturer (sales is the principal budget factor) is set out in section 2 as a numbered flow, each budget feeding the next.
+- [ ] F2 Each subsidiary budget uses figures from the one before it: sales budget (units) gives the production budget; the production budget gives the raw materials usage budget, the direct labour budget and the factory overhead budget; usage gives the purchases budget; the three production costs give the production cost (manufacturing) budget and the unit cost used to value closing stock.
+- [ ] F3 The subsidiary budgets together make up the master budget (explained in "Functional budgets and the master budget").
+- [ ] F4 Closing stock budgets are set by management policy (a stated closing stock for finished goods and for raw materials); they are in the chart because production and purchases depend on them.
+
+### 2. Checked facts and examples
+
+Order-of-preparation chart (manufacturer; sales is the principal budget factor):
+
+1. Identify the principal budget factor (usually sales).
+2. Sales budget (units, then value in €).
+3. Closing stock of finished goods (policy) and opening stock (given) → production budget (units).
+4. Production budget → raw materials usage budget (kg or other unit) and direct labour budget (hours, then €) and factory overhead budget (€).
+5. Usage budget + closing stock of raw materials (policy) − opening stock of raw materials → raw materials purchases budget (kg, then €).
+6. Usage cost + direct labour + factory overhead → production cost (manufacturing) budget; cost per unit → closing stock of finished goods valued in €.
+7. Non-factory expense budget (administration, selling and distribution).
+8. Cash budget (own chapter) → bank figure for the balance sheet.
+9. Master budget: budgeted manufacturing account, trading account and profit and loss account, and balance sheet.
+
+| Item | Fact |
+|---|---|
+| A2, A1 | Budgeting is "the relating of goals to the specific means for achieving them"; the two important functions of management are planning and control (NCCA Teacher Guidelines 5.18). |
+| A4 | Budgets try to project what the future financial reports are likely to look like, whilst the traditional accounting model records the actual outcomes (Teacher Guidelines 5.18). |
+| B1–B5 | Objectives to teach: planning, coordination, control, motivation, authorising expenditure. |
+| E1–E3 | Principal budget factor examples (SEC scheme 2025 HL): sales volume, output capacity of machinery, raw materials available, skilled labour available. |
+| D5 | Uncontrollable cost example: rates to the local authority (SEC scheme 2025 HL). |
+| F, section 2 | Budget figures in every example here are sample data; no real business is named. |
+
+### 3. Traps
+
+- The principal budget factor is not "the biggest cost" or "the most important budget"; it is the one thing that limits activity. Sales volume is the usual one, and the answer should say it is where budgeting starts. (CER 2003 HL) `misconception`: the term was almost universally unknown to candidates.
+- Vague theory answers lose marks: say what the budget does for the business, in a sentence that names the objective (planning, coordination, control, motivation, authorising expenditure), not "it helps the business". (CER 2003 HL) `exam-error`
+- A budget forecasts the future; an account records what happened. A budget is not the accounts and does not replace them. (own)
+- Don't confuse the budgets with the budgetary-control tools that come later: comparison of actual with budget and flexible budgets belong to later chapters; the cash budget is its own chapter. Name them only to point there. (own)
+- Don't call a budget "prediction without a basis"; it is a plan built from the past year, sales forecasts and stated policy. (own)
+- "Authorising expenditure" is about permission to spend up to the budget; it is not the same as "control" (checking afterwards). (own)
+- Don't treat cash and profit budgets as the same; the cash budget records money moving in the month it moves. (own)
+- Terms: say Trading, Profit and Loss Account, stock, debtors, creditors. (own)
+- Don't give standard costs or variances (not on the course). (own)
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Outline four objectives of budgeting.
+- Explain the term principal budget factor. Give two examples and explain how it affects the order in which budgets are prepared.
+- State two advantages and two disadvantages of preparing budgets.
+- Why would a firm ask each line manager to prepare their own part of the budget? Name who brings the departmental budgets together.
+Key terms: Budget; Budgeting; Budget period; Planning; Control; Principal budget factor; Line manager; Budget committee; Controllable cost; Uncontrollable cost; Authorising expenditure
+Flashcard fronts: ; ; ; ; ; ; ; ; ; ; 
+
+=== SUBSECTION acc26-s2: 2. Functional budgets and the master budget
+--- PACKAGE (sections 1-3)
+# Package: acc26-s2 — Functional budgets and the master budget
+
+- **loId:** `acc26-s2` · **chapterId:** `acc26` · **syllabusRef:** 8.10
+- **Syllabus:** 8.10 Management Accounting, budgetary planning and control: "Preparation of the master budget and supporting subsidiary budgets, including sales, production, raw materials, purchases, direct labour, factory overhead, non-factory expense and closing stock budgets. Cash budgeting. Budgeted profit and loss account and balance sheet" [I15]; outcome "be able to prepare a master budget together with subsidiary budgets" [C5]. K code: K32 (functional and master budgets). No item here is marked Higher Level in the outline, so no [HL] tag is used; Higher Level asks the same budgets with two products, unit costs for closing stock, a production cost budget and a budgeted trading account, and a theory part.
+- **Prepared by:** a higher model, 2026-12-12. This subsection holds every calculation and layout of K32: the functional (subsidiary) budgets, what the master budget is, the budgeted manufacturing, trading and profit and loss account, the budgeted balance sheet, and budgets built from a stated sales growth and stock increase. Purpose, objectives, line management and the principal budget factor are in "Budgeting: purpose and process" (assumed here). The cash budget is its own chapter: here it appears only as the source of the bank figure and equipment purchase in the balance sheet. Flexible budgets and the comparison of actual with budget are later chapters. FIFO only; no standard costs or variances.
+
+### 1. Must cover
+
+Layout and order (K32; one block)
+- [ ] L1 The budgets are prepared in the order set out in "Budgeting: purpose and process": sales, production, raw materials usage, raw materials purchases, direct labour, factory overhead, production cost (manufacturing), closing stock, non-factory expense, then the master budget. Each budget uses the figures of those before it.
+- [ ] L2 Layout (K32): every budget is a small table with a header row, one row per step, a rule above each subtotal, and a double rule under the final total. Columns are one per product, or one per material. Section 2 gives the finished layout for each budget (tables 1 to 11).
+- [ ] L3 Units are shown in the unit of the question (units, kg, hours) and money in €; every row label says which. Write the unit or the € sign with each figure or in the row label (units, kg, hours, €).
+- [ ] L4 Closing and opening stock figures given in a question are used as given; a closing stock stated as "an increase of 10%" (or similar) is opening stock × (1 + the percentage) (see block R).
+
+Sales budget (one block)
+- [ ] S1 Sales budget in units: the budgeted number of units of each product to be sold.
+- [ ] S2 Sales budget in €: units × selling price per unit, for each product, then added to give total sales. It is the first budget when sales is the principal budget factor.
+- [ ] S3 Total budgeted sales (€) is the sales figure in the budgeted Trading, Profit and Loss Account; sales units feed the production budget; a commission (a % of sales) in the non-factory expense budget uses the sales value.
+
+Production budget (one block)
+- [ ] P1 Production budget in units, for each product: budgeted sales + budgeted closing stock of finished goods − budgeted opening stock of finished goods = units to be produced.
+- [ ] P2 Reason: the firm must make enough to meet sales and to build the closing stock wanted, but it does not need to make what it already has in opening stock.
+- [ ] P3 Opening stock of finished goods = the opening stock figure given (last period's closing stock). A budgeted closing stock is a management decision, given in the question as units, or as a percentage change on the opening stock.
+
+Raw materials usage and purchases budgets (one block)
+- [ ] M1 Usage budget: for each material, budgeted production of each product × units (kg, grams) of that material per unit of the product; then add across the products for total usage of the material.
+- [ ] M2 Purchases budget in kg (units): budgeted usage + budgeted closing stock of the material − budgeted opening stock of the material = quantity to buy.
+- [ ] M3 Purchases budget in €: quantity to buy × the expected purchase price per kg, for each material; then add for total purchases.
+- [ ] M4 The closing stock of a raw material is added and the opening stock is deducted, in the same way as for finished goods. Mixing these up (using only usage as the amount to buy, or deducting closing stock) is the usual error.
+- [ ] M5 Cost of raw materials used (for the production cost budget): opening stock of raw materials (units × price) + purchases (€) − closing stock of raw materials (units × price). Under FIFO the closing stock is valued at the most recent price (the price expected for the period); opening stock at the price at which it was bought.
+
+Direct labour budget (one block)
+- [ ] L5 Direct labour hours: budgeted production of each product × hours per unit; added for total hours.
+- [ ] L6 Direct labour cost: hours × the expected labour rate per hour; for each product, then total. The labour budget is the wages cost of production only; wages in the office or sales department are non-factory expenses.
+
+Factory overhead budget (one block)
+- [ ] O1 Factory overhead has a variable part (a rate per direct labour hour × the total hours in the labour budget) and a fixed part (a fixed amount for the period, for example rent and insurance of the factory and depreciation of machinery).
+- [ ] O2 Total budgeted factory overhead = variable overhead + fixed overhead.
+- [ ] O3 Overhead absorption rate per direct labour hour = total budgeted factory overhead ÷ total budgeted direct labour hours. A unit's overhead cost = rate × the labour hours for one unit of the product. (assumed: product costing chapter)
+- [ ] O4 Depreciation of factory machinery is a factory overhead (non-cash); depreciation of office equipment is a non-factory expense.
+
+Production cost (manufacturing) budget and closing stock budget (one block)
+- [ ] C1 Production cost (manufacturing) budget: raw materials used (M5) + direct labour = prime cost; + factory overhead = cost of manufacture. It is the budgeted manufacturing account.
+- [ ] C2 Cost per unit of each product = materials per unit + labour per unit + factory overhead per unit. Materials per unit = quantity of each material × its price; labour per unit = hours × rate; overhead per unit = hours × overhead rate per hour.
+- [ ] C3 Check: cost per unit × budgeted production for each product, added, equals the cost of manufacture in C1.
+- [ ] C4 Closing stock budget (finished goods): closing stock units × cost per unit of this period's production (C2), for each product. Under FIFO the closing stock is the latest production, so it is valued at this period's cost, not at the cost of the opening stock.
+- [ ] C5 Opening stock of finished goods is valued at the unit cost given in the question (last period's cost).
+- [ ] C6 Raw materials closing stock (M5) and finished goods closing stock (C4) are both current assets in the budgeted balance sheet.
+
+Non-factory expense budget (one block)
+- [ ] N1 Non-factory expenses are those not in the production cost budget: administration expenses (office salaries, office expenses, depreciation of office equipment) and selling and distribution expenses (advertising, delivery, commission, depreciation of delivery vehicles).
+- [ ] N2 Layout: each expense is listed with its budgeted amount, subtotals for the two groups, and a total. A percentage of sales (for example, commission) is calculated on budgeted sales (S2).
+
+The master budget (one block)
+- [ ] G1 A master budget is a summary of all the other budgets and gives an overview of the operations for the planned period.
+- [ ] G2 For a manufacturing firm it consists of: the budgeted manufacturing account (the production cost budget), the budgeted Trading, Profit and Loss Account and the budgeted balance sheet.
+- [ ] G3 The subsidiary (functional) budgets are the sales, production, raw materials usage and purchases, direct labour, factory overhead, non-factory expense, closing stock and cash budgets; the master budget uses their totals.
+- [ ] G4 The cash budget (own chapter) is one of the budgets that feed the master budget; its closing cash figure is the bank figure in the budgeted balance sheet.
+
+Budgeted Trading, Profit and Loss Account (one block)
+- [ ] T1 Layout (K32): Sales; less cost of sales (opening stock of finished goods + cost of manufacture from the production cost budget − closing stock of finished goods); gross profit; less non-factory expenses; operating profit; less interest and other items given; net profit.
+- [ ] T2 The cost of manufacture takes the place of purchases (the firm makes its goods).
+- [ ] T3 Closing stock of finished goods = the closing stock budget (C4); opening stock = last period's closing stock at last period's cost (C5).
+- [ ] T4 Any interest on a loan, and any other item given, is entered at the amount budgeted for the period (annual interest, not a month's, if the period is a year).
+
+Budgeted balance sheet (one block)
+- [ ] B1 Layout (K32): vertical format: fixed assets at net book value; current assets (stock, debtors, bank); less current liabilities (creditors); working capital; less long-term liabilities; net assets; financed by capital (opening capital + net profit − drawings).
+- [ ] B2 Fixed assets at the end of the period = opening cost + purchases of the period (the cash budget supplies equipment bought) − accumulated depreciation to date (opening + the budgeted charge). Don't use the opening balance alone.
+- [ ] B3 Stock = the closing stock figures (raw materials closing stock and finished goods closing stock from the closing stock budget), not the opening figures.
+- [ ] B4 Bank is the closing balance of the cash budget; debtors and creditors are the figures given or calculated in the cash budget workings (or a debtors and creditors budget); a negative bank balance is shown as an overdraft among current liabilities.
+- [ ] B5 Capital at the end = capital at the start + budgeted net profit − drawings. The balance sheet must balance: net assets = capital. Use this as the check.
+
+Budgets from a growth assumption (one block)
+- [ ] R1 A question may give the previous year's figures and a stated percentage growth in sales (for example, 10%) and a stated percentage increase in closing stock (for example, 25%); the gross margin is held constant or changed by a stated percentage. The guidelines give the example of a sales growth of 10% and a build-up of inventories by 25% with gross margins constant.
+- [ ] R2 Steps: budgeted sales = last year's sales × (1 + growth %); if the margin (gross profit as a % of sales) is constant, budgeted cost of sales = budgeted sales × (1 − margin %), and budgeted gross profit is the rest.
+- [ ] R3 Opening stock = last year's closing stock; budgeted closing stock = last year's closing stock × (1 + stock increase %).
+- [ ] R4 Purchases (the amount to buy) = cost of sales + closing stock − opening stock. This is the same method as the purchases budget (M2), applied to a trader.
+- [ ] R5 If the margin is a mark-up on cost, cost of sales = sales ÷ (1 + mark-up %). Always check which one the question gives. (assumed: acc14)
+- [ ] R6 In a manufacturer, a larger closing stock of finished goods raises the production budget by the extra units (P1), and a larger closing stock of raw materials raises the purchases budget (M2).
+
+### 2. Checked facts and examples
+
+The sample business in tables 1 to 11 is a sole trader making two products. Every figure is sample data; no real business is named.
+
+**Sample data.** Lakeside Mouldings (sample business, sole trader) budgets for the coming year. Products: Standard and Deluxe.
+- Sales: Standard 5,000 units at €40; Deluxe 2,000 units at €60.
+- Finished goods stock: Standard opening 400 units (last year's cost €27 per unit), closing 500 units; Deluxe opening 200 units (last year's cost €48 per unit), closing 150 units.
+- Raw materials per unit: Standard 3 kg of Material A and 2 kg of Material B; Deluxe 4 kg of A and 3 kg of B.
+- Raw materials: A opening 1,000 kg, closing 1,400 kg, price €2 per kg; B opening 800 kg, closing 600 kg, price €3 per kg. (Prices are the same for opening stock and purchases.)
+- Direct labour: Standard 1 hour per unit, Deluxe 2 hours per unit, at €12 per hour.
+- Factory overhead: variable €2 per direct labour hour; fixed: rent and insurance €17,000 and depreciation of machinery €10,000.
+- Non-factory expenses: administration salaries €22,000, office expenses €4,000, depreciation of office equipment €2,000; selling advertising €7,000, delivery €5,000, sales commission 2% of sales. Loan interest €1,600.
+- Balance sheet data: machinery at cost €100,000, accumulated depreciation at start €30,000; office equipment at cost at start €14,000 with €6,000 bought in the year (cash budget), accumulated depreciation at start €6,000; debtors at the end of the year €26,000; creditors €7,900; bank €7,550 (closing balance from the cash budget); long-term loan €20,000; capital at start €90,000; drawings €12,000.
+
+**Table 1 — Sales budget (K32).**
+W1 Standard 5,000 × €40 = 200,000.
+W2 Deluxe 2,000 × €60 = 120,000.
+
+```table
+| | Standard | Deluxe | Total |
+| Budgeted sales (units) | 5,000 | 2,000 | 7,000 |
+| Selling price per unit (€) | 40 | 60 | |
+| **Sales value (€)** | 200,000 | 120,000 | 320,000 |
+```
+
+**Table 2 — Production budget (units) (K32).**
+W1 Standard 5,000 + 500 − 400 = 5,100.
+W2 Deluxe 2,000 + 150 − 200 = 1,950.
+
+```table
+| | Standard | Deluxe |
+| Budgeted sales (units) | 5,000 | 2,000 |
+| Add budgeted closing stock (units) | 500 | 150 |
+| | --- | --- |
+| Units needed | 5,500 | 2,150 |
+| Less budgeted opening stock (units) | (400) | (200) |
+| | --- | --- |
+| **Budgeted production (units)** | 5,100 | 1,950 |
+| | === | === |
+```
+
+**Table 3 — Raw materials usage budget (kg) (K32).**
+W1 Standard: 5,100 × 3 kg = 15,300 kg of A; 5,100 × 2 kg = 10,200 kg of B.
+W2 Deluxe: 1,950 × 4 kg = 7,800 kg of A; 1,950 × 3 kg = 5,850 kg of B.
+
+```table
+| | Material A (kg) | Material B (kg) |
+| Standard (5,100 units) | 15,300 | 10,200 |
+| Deluxe (1,950 units) | 7,800 | 5,850 |
+| | --- | --- |
+| **Total usage (kg)** | 23,100 | 16,050 |
+| | === | === |
+```
+
+**Table 4 — Raw materials purchases budget (kg and €) (K32).**
+W1 A: 23,100 + 1,400 − 1,000 = 23,500 kg; × €2 = 47,000.
+W2 B: 16,050 + 600 − 800 = 15,850 kg; × €3 = 47,550.
+W3 Total purchases 47,000 + 47,550 = 94,550.
+
+```table
+| | Material A | Material B | Total |
+| Budgeted usage (kg) | 23,100 | 16,050 | |
+| Add budgeted closing stock (kg) | 1,400 | 600 | |
+| | --- | --- | |
+| Quantity needed (kg) | 24,500 | 16,650 | |
+| Less budgeted opening stock (kg) | (1,000) | (800) | |
+| | --- | --- | |
+| Quantity to buy (kg) | 23,500 | 15,850 | |
+| Price per kg (€) | 2 | 3 | |
+| **Purchases (€)** | 47,000 | 47,550 | 94,550 |
+```
+
+**Table 5 — Direct labour budget (K32).**
+W1 Standard hours 5,100 × 1 = 5,100; Deluxe hours 1,950 × 2 = 3,900; total 9,000 hours.
+W2 Cost: 5,100 × €12 = 61,200; 3,900 × €12 = 46,800; total 108,000.
+
+```table
+| | Standard | Deluxe | Total |
+| Budgeted production (units) | 5,100 | 1,950 | |
+| Labour hours per unit | 1 | 2 | |
+| Labour hours | 5,100 | 3,900 | 9,000 |
+| Labour rate per hour (€) | 12 | 12 | |
+| **Labour cost (€)** | 61,200 | 46,800 | 108,000 |
+```
+
+**Table 6 — Factory overhead budget (K32).**
+W1 Variable: 9,000 hours × €2 = 18,000.
+W2 Fixed 17,000 + 10,000 = 27,000.
+W3 Total 18,000 + 27,000 = 45,000; overhead rate per labour hour 45,000 ÷ 9,000 = €5.
+
+```table
+| | € | € |
+| Variable overhead (9,000 hours × €2) | 18,000 | |
+| Fixed overhead: | | |
+| Rent and insurance | 17,000 | |
+| Depreciation of machinery | 10,000 | |
+| | --- | |
+| Total fixed overhead | 27,000 | |
+| | --- | |
+| **Total factory overhead** | | **45,000** |
+| | | === |
+```
+
+**Table 7 — Production cost (manufacturing) budget (K32).**
+W1 Opening raw materials: A 1,000 × €2 = 2,000; B 800 × €3 = 2,400; total 4,400.
+W2 Closing raw materials (FIFO, latest price): A 1,400 × €2 = 2,800; B 600 × €3 = 1,800; total 4,600.
+W3 Materials used 4,400 + 94,550 − 4,600 = 94,350. Check: A 23,100 × €2 = 46,200 plus B 16,050 × €3 = 48,150 gives 94,350.
+
+```table
+| | € | € |
+| Opening stock of raw materials | 4,400 | |
+| Add purchases of raw materials | 94,550 | |
+| | --- | |
+| | 98,950 | |
+| Less closing stock of raw materials | (4,600) | |
+| | --- | |
+| Raw materials used | | 94,350 |
+| Direct labour | | 108,000 |
+| | | --- |
+| Prime cost | | 202,350 |
+| Variable factory overhead | 18,000 | |
+| Fixed factory overhead | 27,000 | |
+| | --- | |
+| Total factory overhead | | 45,000 |
+| | | --- |
+| **Cost of manufacture** | | **247,350** |
+| | | === |
+```
+
+**Table 8 — Cost per unit and closing stock budget (K32).**
+W1 Materials per unit: Standard 3 × €2 + 2 × €3 = 12; Deluxe 4 × €2 + 3 × €3 = 17.
+W2 Labour per unit: 1 × €12 = 12; 2 × €12 = 24.
+W3 Overhead per unit at €5 per hour: 5; 10.
+W4 Check: 5,100 × 29 = 147,900 plus 1,950 × 51 = 99,450 gives 247,350 (table 7).
+W5 Opening stock: 400 × €27 = 10,800; 200 × €48 = 9,600; total 20,400.
+
+```table
+| | Standard | Deluxe |
+| Materials per unit (€) | 12 | 17 |
+| Labour per unit (€) | 12 | 24 |
+| Factory overhead per unit (€) | 5 | 10 |
+| | --- | --- |
+| **Cost per unit (€)** | 29 | 51 |
+| | === | === |
+```
+
+```table
+| | Standard | Deluxe | Total |
+| Closing stock (units) | 500 | 150 | |
+| Cost per unit (€) | 29 | 51 | |
+| **Closing stock value (€)** | 14,500 | 7,650 | 22,150 |
+```
+
+**Table 9 — Non-factory expense budget (K32).**
+W1 Commission 2% × 320,000 = 6,400.
+W2 Administration 22,000 + 4,000 + 2,000 = 28,000.
+W3 Selling 7,000 + 5,000 + 6,400 = 18,400.
+
+```table
+| | € | € |
+| Administration expenses: | | |
+| Salaries | 22,000 | |
+| Office expenses | 4,000 | |
+| Depreciation of office equipment | 2,000 | |
+| | --- | |
+| | | 28,000 |
+| Selling and distribution expenses: | | |
+| Advertising | 7,000 | |
+| Delivery | 5,000 | |
+| Sales commission (2% of 320,000) | 6,400 | |
+| | --- | |
+| | | 18,400 |
+| | | --- |
+| **Total non-factory expenses** | | **46,400** |
+| | | === |
+```
+
+**Table 10 — Budgeted Trading, Profit and Loss Account (K32).**
+W1 Cost of sales: 20,400 + 247,350 − 22,150 = 245,600.
+W2 Gross profit 320,000 − 245,600 = 74,400.
+W3 Operating profit 74,400 − 46,400 = 28,000.
+W4 Net profit 28,000 − 1,600 = 26,400. Check by product under FIFO: Standard 400 × €27 + 4,600 × €29 = 144,200; Deluxe 200 × €48 + 1,800 × €51 = 101,400; total 245,600.
+
+```table
+| | € | € |
+| Sales | | 320,000 |
+| Opening stock of finished goods | 20,400 | |
+| Add cost of manufacture | 247,350 | |
+| | --- | |
+| | 267,750 | |
+| Less closing stock of finished goods | (22,150) | |
+| | --- | |
+| Cost of sales | | (245,600) |
+| | | --- |
+| **Gross profit** | | **74,400** |
+| Less non-factory expenses | | (46,400) |
+| | | --- |
+| Operating profit | | 28,000 |
+| Less loan interest | | (1,600) |
+| | | --- |
+| **Net profit** | | **26,400** |
+| | | === |
+```
+
+**Table 11 — Budgeted balance sheet at the end of the period (K32).**
+W1 Machinery: cost 100,000 − accumulated depreciation (30,000 + 10,000 = 40,000) = 60,000.
+W2 Office equipment: cost 14,000 + 6,000 = 20,000; accumulated depreciation 6,000 + 2,000 = 8,000; net 12,000.
+W3 Stocks: raw materials 4,600 and finished goods 22,150 (closing, from tables 7 and 8).
+W4 Current assets 4,600 + 22,150 + 26,000 + 7,550 = 60,300.
+W5 Capital 90,000 + 26,400 − 12,000 = 104,400. Check: net assets 104,400 equals capital 104,400.
+
+```table
+| | € | € |
+| Fixed assets (net book value): | | |
+| Machinery (100,000 − 40,000) | 60,000 | |
+| Office equipment (20,000 − 8,000) | 12,000 | |
+| | --- | |
+| | | 72,000 |
+| Current assets: | | |
+| Raw materials stock | 4,600 | |
+| Finished goods stock | 22,150 | |
+| Debtors | 26,000 | |
+| Bank | 7,550 | |
+| | --- | |
+| | 60,300 | |
+| Less current liabilities: creditors | (7,900) | |
+| | --- | |
+| Working capital | | 52,400 |
+| | | --- |
+| | | 124,400 |
+| Less long-term loan | | (20,000) |
+| | | --- |
+| **Net assets** | | **104,400** |
+| | | === |
+| Financed by: | | |
+| Capital at start | 90,000 | |
+| Add budgeted net profit | 26,400 | |
+| | --- | |
+| | 116,400 | |
+| Less drawings | (12,000) | |
+| | --- | |
+| **Capital at end** | | **104,400** |
+| | | === |
+```
+
+**Table 12 — Budget from a growth assumption (R1–R4).** Sample data: last year's actual sales €400,000; cost of sales €300,000 (gross profit €100,000, a margin of 25% of sales); closing stock last year €60,000. For the coming year sales rise by 10%, the gross margin stays at 25% of sales, and closing stock is to rise by 25%.
+W1 Sales 400,000 × 110% = 440,000.
+W2 Cost of sales 440,000 × 75% = 330,000; gross profit 110,000 (25% of 440,000).
+W3 Opening stock 60,000; closing stock 60,000 × 125% = 75,000.
+W4 Purchases 330,000 + 75,000 − 60,000 = 345,000.
+
+```table
+| | € | € |
+| Sales (400,000 × 110%) | | 440,000 |
+| Opening stock | 60,000 | |
+| Add purchases (balancing figure) | 345,000 | |
+| | --- | |
+| | 405,000 | |
+| Less closing stock (60,000 × 125%) | (75,000) | |
+| | --- | |
+| Cost of sales | | (330,000) |
+| | | --- |
+| **Gross profit** | | **110,000** |
+| | | === |
+```
+
+| Item | Fact |
+|---|---|
+| G1 | A master budget is a summary of all the other budgets and gives an overview of the operations for the planned period (SEC schemes 2011 HL and 2020 HL). |
+| G2 | For a manufacturing firm: budgeted manufacturing account, budgeted trading account and profit and loss account, budgeted balance sheet (SEC scheme 2011 HL). |
+| R1 | Teacher Guidelines 5.18: a sales growth of, say, 10%, with inventories built up by, say, 25%, gross margins constant or changed by a specified percentage. |
+| C4 | A closing stock increased by a stated percentage on its opening level is valued under FIFO at this period's unit cost and, for raw materials, at the current expected price (the pattern of 2025 HL). |
+| M5, C2 | Cost of manufacture = materials used + direct labour + factory overhead; no figure from a past paper is used here. |
+
+### 3. Traps
+
+- Closing stock of finished goods is valued at this period's unit cost from the production cost budget, not at the opening stock's unit cost. Candidates used the opening figures and prepared the budgeted trading account with them. (CER 2011 HL) `misconception`
+- A master budget is a summary of all the other budgets. Many candidates could not explain the term or list its components; for a manufacturer the list is the budgeted manufacturing account, trading and profit and loss account, and balance sheet, with the subsidiary budgets behind them. (CER 2011 HL) `misconception`
+- The purchases budget uses both the opening and the closing stock of raw materials: usage + closing − opening. Candidates were unsure how the budgeted opening and closing stocks should be used and lost marks. (CER 2003 OL) `misconception`
+- In the budgeted balance sheet, use the closing stock figures (not the opening stock) and add the equipment bought during the period to fixed assets; candidates used the opening balances. (CER 2018 OL) `misconception`
+- Give units and symbols with figures (€, %, kg, hours): the Chief Examiner notes that including them shows candidates know what the figures represent. (CER 2018 HL and OL) `exam-error`
+- In a budgeted profit and loss account, work out purchases, opening and closing stock, rates, interest and depreciation for the whole budget period; marks were lost on incorrect purchases, stock, rates, interest and depreciation figures. (CER 2000 HL) `exam-error`
+- Production units are not sales units: production = sales + closing stock − opening stock. Adding the opening stock instead of deducting it is the usual slip. (own)
+- Don't deduct closing stock and add opening stock in the purchases budget; the closing stock is added because the firm must buy it. (own)
+- Depreciation of machinery goes in factory overhead; depreciation of office equipment goes in non-factory expenses. (own)
+- The bank figure in the budgeted balance sheet comes from the cash budget, not from the profit; profit and cash are different. (own)
+- A trader's growth budget: purchases is a balancing figure (cost of sales + closing stock − opening stock), not sales × a percentage. (own)
+- A percentage "increase in stock" is applied to the opening level (last year's closing stock), not to sales. (own)
+- If gross margin is given as a percentage of sales, the cost of sales is sales × (1 − margin %); if a mark-up on cost, the cost of sales is sales ÷ (1 + mark-up %). (own)
+- Terms: Trading, Profit and Loss Account; stock; debtors; creditors; FIFO only. (own)
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Cabin Crates Ltd (sample business) makes one product, the Crate, and budgets for the coming year. Budgeted sales 3,000 units at €80. Finished goods: opening stock 300 units, closing stock 400 units. E
+- Cabin Crates Ltd (sample business) makes one product, the Crate. Budgeted sales are 3,000 units at €80; production is budgeted at 3,100 units (opening stock 300 units valued at €56 per unit, closing s
+- A trader's sales last year were €250,000, cost of sales €175,000 (a gross margin of 30% of sales; sample data) and closing stock €35,000. Next year sales are expected to rise by 20%, the gross margin 
+- (i) Explain the term master budget. (ii) List the components of the master budget of a manufacturing firm.
+- Prepare the budgeted balance sheet of Cabin Crates Ltd (sample business) at the end of the year from these sample data. Stocks: raw materials €6,000 and finished goods €24,000. Net profit for the year
+Key terms: Functional (subsidiary) budget; Master budget; Sales budget; Production budget; Raw materials usage budget; Raw materials purchases budget; Direct labour budget; Factory overhead budget; Overhead absorption rate; Production cost (manufacturing) budget; Prime cost; Cost of manufacture; Closing stock budget; Non-factory expenses; Budgeted balance sheet
+Flashcard fronts: ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; 

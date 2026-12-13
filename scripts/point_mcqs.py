@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SHARE = 0.10
 PER_PACKAGE = 25
 FLOOR = 3
-FLOOR_SUBJECTS = set()  # new subjects from 2026-12-09 on; the add-content-subject skill adds each one here
+FLOOR_SUBJECTS = {"accounting"}  # new subjects from 2026-12-09 on; the add-content-subject skill adds each one here
 
 
 def levels(subject):

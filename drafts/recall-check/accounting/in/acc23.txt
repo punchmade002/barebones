@@ -1,0 +1,167 @@
+CHAPTER acc23
+
+=== acc23-s1
+MUST-COVER ITEMS
+[acc23-s1:N1] Two important functions of management are planning and control. Planning is setting goals and working out ways to achieve them; budgeting relates goals to the specific means of achieving them. Control checks whether the goals are being met and, if not, what can be done.
+[acc23-s1:N2] "Management accounting" is the term the syllabus uses to cover product costing and budgetary planning and control.
+[acc23-s1:N3] Scope: the section deals with manufacturing organisations, with job/batch costing (products made to order or for stock), product costing, break-even and "what if?" analyses, and comparing budgets with actual outcomes.
+[acc23-s1:N4] Not on the course: contract costing, process costing, service costing, and standard costs and variances.
+[acc23-s1:N5] (assumed) Final accounts, manufacturing accounts, stock and departmental accounts, ratio analysis and cash flow statements, which the costing work builds on.
+[acc23-s1:R1] Definition: management accounting is the preparation and presentation of financial information (costs, budgets, break-even and similar) for managers inside a business, to help them plan, control and make decisions.
+[acc23-s1:R2] Financial accounting records and reports what has actually happened (Trading, Profit and Loss Account; Balance Sheet) mainly for outsiders.
+[acc23-s1:R3] Comparison table: users (managers inside the business, against owners, lenders, Revenue and other outsiders); time (looks to the future, against the past); legal requirements (no legal format, against company accounts that must follow the law and accounting rules); detail (detailed, by product, job or department, against summary statements of the whole business); format (set by managers for their needs, against standard layouts).
+[acc23-s1:R4] Link: budgets try to project what the future financial reports are likely to look like, whilst financial accounting records actual outcomes. Actual results from the financial accounts often form the basis of the budgets for a future period.
+[acc23-s1:R5] Exam skill: "outline its relationship" needs both what each does and how they connect (R4), not two separate definitions.
+[acc23-s1:O1] Planning: setting targets and budgets.
+[acc23-s1:O2] Control: comparing actual results with budget and acting on differences.
+[acc23-s1:O3] Decision-making: for example, whether to accept an order, change a price or make more units (break-even and "what if?" analysis).
+[acc23-s1:O4] Costing products: working out what each unit, job or batch costs to make.
+[acc23-s1:O5] Setting prices: the cost of a product is the starting point for a selling price.
+[acc23-s1:O6] Performance measurement: judging managers and departments against budget (links to budgetary control in the later chapters).
+[acc23-s1:C1] Manufacturing costs are the costs of making the product: direct materials, direct labour and factory overhead (all other factory costs).
+[acc23-s1:C2] Non-manufacturing costs are outside the factory: selling costs, administration costs and finance costs (such as loan interest).
+[acc23-s1:C3] Direct costs can be traced to a particular product, job or batch (direct materials, direct labour). Indirect costs cannot be traced to one product and are shared over products (factory rent, power, supervisor's salary). Non-manufacturing costs are indirect: they are not traced to a product.
+[acc23-s1:C4] Product costs are included in the cost of the product, so they are carried in the value of stock until the product is sold: direct materials, direct labour and factory overhead.
+[acc23-s1:C5] Period costs are charged as an expense in the period in which they are incurred and are not part of the cost of the product: selling, administration and finance costs.
+[acc23-s1:C6] Layout: classification table with a row per cost and columns "Manufacturing or not", "Direct or indirect" and "Product or period" (worked example T1).
+[acc23-s1:C7] Layout: separating total product cost from total period costs in a vertical statement (worked example T2).
+[acc23-s1:F1] A fixed cost is constant in total over a range of output; it does not change when output changes. Examples: rent, insurance, depreciation at cost, supervisor's salary, fixed loan interest.
+[acc23-s1:F2] A variable cost changes in total in direct proportion to output; the cost per unit stays constant. Examples: direct materials, direct labour paid per unit, sales commission as a percentage of sales.
+[acc23-s1:F3] Fixed cost per unit falls as output rises (the same total is shared over more units); variable cost per unit stays the same.
+[acc23-s1:F4] Total cost = fixed costs + variable costs.
+[acc23-s1:F5] Always link the definition to the level of output: "does / does not change as output changes".
+[acc23-s1:F6] Graphs (output on the horizontal axis, cost on the vertical, both labelled): fixed cost is a horizontal line; variable cost is a straight line from the origin sloping up; total cost is a straight line sloping up starting at the fixed-cost level on the vertical axis. Diagram: draw all three on the same axes and label them.
+[acc23-s1:F7] Layout: cost behaviour table, total fixed, total variable, total cost, fixed per unit, variable per unit at several output levels (worked example T3).
+[acc23-s1:F8] Discussing patterns (C2): state each pattern with its definition, a graph shape and an example; the full list is F1, F2 and, at Higher Level, M1 to M3.
+[acc23-s1:M1] [HL] A mixed (semi-variable) cost has a fixed part and a variable part, for example a power bill with a standing charge plus a charge per unit used.
+[acc23-s1:M2] [HL] A step-fixed cost is fixed within a certain range of activity but changes outside that range, rising in steps, for example rent that is fixed up to a level of production and rises to a new level when more factory space is rented. Fixed costs are therefore fixed only within a relevant range.
+[acc23-s1:M3] [HL] A step-variable cost varies with output in steps rather than smoothly (the cost rises only when a whole extra block of resource is needed, for example an extra shift of workers for each extra block of output).
+[acc23-s1:M4] [HL] Graphs: mixed cost is a straight line sloping up starting above zero on the vertical axis; step-fixed cost is a flight of horizontal steps (a line with jumps, not a sloping line); step-variable cost is a staircase rising on average as output rises. Label both axes.
+[acc23-s1:M5] [HL] High-low method: split a mixed cost using the highest and lowest output levels: variable cost per unit = (cost at high output − cost at low output) ÷ (high units − low units); fixed cost = total cost at either level − (variable cost per unit × units at that level). Check the answer at the other level (worked example T4).
+[acc23-s1:M6] [HL] Then mixed cost at any output = fixed part + (variable rate × units) (worked example T5).
+[acc23-s1:G1] [HL] A controllable cost is one a manager of a cost centre can influence: the manager decides the amount of the cost or whether it is incurred, and can be held responsible for variances. A cost is controllable when the manager responsible can influence it in the period. Many variable costs (materials usage, overtime) are controllable, but not all: a price set by a supplier or a regulated tariff may not be. Example: sales commission can be controlled by the sales manager.
+[acc23-s1:G2] [HL] An uncontrollable cost is one over which that manager has no control and cannot be held responsible for variances. Example: rates to the local authority.
+[acc23-s1:G3] [HL] Whether a cost is controllable depends on the level of management: a cost a senior manager can change may not be controllable by a department manager.
+[acc23-s1:G4] [HL] Use: performance is judged on controllable costs only; in budgetary control, a manager is held to account for variances in the costs he or she controls (the budgetary control chapter develops this).
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Management accounting = The preparation and presentation of financial information (costs, budgets, break-even and similar) for managers inside a business, to help them plan, control and make decisions.
+KT Financial accounting = Recording and reporting what has actually happened in the Trading, Profit and Loss Account and the Balance Sheet, mainly for outsiders.
+KT Planning = Setting goals and working out ways to achieve them; budgeting relates goals to the specific means of achieving them.
+KT Control = Checking whether the goals are being met and, if not, what can be done.
+KT Manufacturing costs = The costs of making the product: direct materials, direct labour and factory overhead.
+KT Non-manufacturing costs = Costs outside the factory: selling costs, administration costs and finance costs such as loan interest.
+KT Direct cost = A cost that can be traced to a particular product, job or batch, such as direct materials and direct labour.
+KT Indirect cost = A cost that cannot be traced to one product and is shared over products, such as factory rent, power and a supervisor's salary.
+KT Product cost = A cost included in the cost of the product and carried in the value of stock until the product is sold: direct materials, direct labour and factory overhead.
+KT Period cost = A cost charged as an expense in the period in which it is incurred, not part of the cost of the product: selling, administration and finance costs.
+KT Fixed cost = A cost that is constant in total over a range of output and does not change when output changes, such as rent or insurance.
+KT Variable cost = A cost that changes in total in direct proportion to output, so the cost per unit stays constant, such as direct materials.
+KT Total cost = Fixed costs plus variable costs.
+KT (Higher Level) Mixed cost = A cost with a fixed part and a variable part, such as a power bill with a standing charge plus a charge per unit used.
+KT (Higher Level) Step-fixed cost = A cost that is fixed within a certain range of activity but rises to a new level outside that range, such as rent that rises when more factory space is rented.
+KT (Higher Level) Step-variable cost = A cost that varies with output in steps rather than smoothly, rising only when a whole extra block of resource is needed.
+KT (Higher Level) High-low method = A way of splitting a mixed cost into its variable and fixed parts using the cost at the highest and lowest output levels.
+KT (Higher Level) Controllable cost = A cost a manager of a cost centre can influence, and can be held responsible for variances in, such as sales commission for the sales manager.
+KT (Higher Level) Uncontrollable cost = A cost over which a manager has no control and cannot be held responsible for variances, such as rates to the local authority.
+FC Three types of manufacturing cost = Direct materials, direct labour and factory overhead (all other factory costs).
+FC Three types of non-manufacturing cost = Selling costs, administration costs and finance costs (such as loan interest).
+FC Which costs are product costs and which are period costs? = Product costs are direct materials, direct labour and factory overhead; period costs are selling, administration and finance costs.
+FC Where do product costs and period costs go? = Product costs are carried in the value of stock until the product is sold; period costs are charged as an expense in the period they are incurred.
+FC Management accounting versus financial accounting: five differences = Users (managers inside against owners, lenders, Revenue), time (future against past), legal requirements (none against company accounts rules), detail (by product, job or department against whole business), format (set by managers against standard layouts).
+FC How are budgets linked to financial accounting? = Budgets project what future financial reports are likely to look like, while financial accounting records actual outcomes, which often form the basis of future budgets.
+FC Six roles of management accounting = Planning, control, decision-making, costing products, setting prices and performance measurement.
+FC Not on the course in this section = Contract costing, process costing, service costing, and standard costs and variances.
+FC Total cost formula = Total cost = fixed costs + variable costs.
+FC Fixed and variable cost per unit as output rises = Fixed cost per unit falls, because the same total is shared over more units; variable cost per unit stays constant.
+FC Graph shapes: fixed, variable and total cost = Fixed is a horizontal line; variable is a straight line from the origin sloping up; total is a straight line sloping up from the fixed-cost level on the vertical axis. Output on the horizontal axis, cost on the vertical.
+FC (Higher Level) High-low method: steps = 1. Variable cost per unit = (cost at high output − cost at low output) ÷ (high units − low units). 2. Fixed cost = total cost at one level − (variable cost per unit × units at that level). 3. Check at the other level.
+FC (Higher Level) Mixed cost at any output = Mixed cost = fixed part + (variable rate × units).
+FC (Higher Level) Graph shapes: mixed, step-fixed and step-variable cost = Mixed is a straight line sloping up from above zero on the vertical axis; step-fixed is a flight of horizontal steps with jumps; step-variable is a staircase rising on average as output rises.
+FC (Higher Level) Why is a cost controllable or not? = It depends on the level of management: a cost a senior manager can change may not be controllable by a department manager. Performance is judged on controllable costs only.
+Q A firm making bicycles has these costs (sample data): frames and tyres; wages of assembly workers; factory heating; advertising; the finance manager's salary. Classify each as manufacturing or non-manufacturing, direct or indirect, product cost or period cost. || MODEL: Manufacturing costs are the costs of making the product. Direct costs can be traced to a product, indirect costs cannot. Product costs are carried in the value of stock; period costs are charged in the period.
+| Cost | Manufacturing or not | Direct or indirect | Product or period |
+| Frames and tyres | Manufacturing | Direct | Product |
+| Wages of assembly workers | Manufacturing | Direct | Produc
+Q A firm has fixed costs of €9,000 a month and a variable cost of €4 per unit (sample data). (a) Complete a table of total fixed, total variable and total cost, and fixed cost per unit, for 1,000, 3,000 and 6,000 units. (b) Explain what happens to fixed cost per unit as output rises and why. (c) Sketch the graph of total cost. || MODEL: (a)
+| Output (units) | Fixed cost € | Variable cost € | Total cost € | Fixed cost per unit € | Variable cost per unit € |
+| 1,000 | 9,000 | 4,000 | 13,000 | 9.00 | 4.00 |
+| 3,000 | 9,000 | 12,000 | 21,000 | 3.00 | 4.00 |
+| 6,000 | 9,000 | 24,000 | 33,000 | 1.50 | 4.00 |
+(b) Fixed cost per unit falls as output rises because the same total (€9,000) is shared over more units. Variable cost per unit s
+Q (Higher Level) A factory's maintenance cost is a mixed cost. It was €41,000 at 5,000 units (the lowest output) and €59,000 at 8,000 units (the highest output) (sample data). (a) Use the high-low method to find the variable cost per unit and the fixed cost. (b) Estimate the cost at 6,500 units. (c) Explain, with an example, what is meant by a step fixed cost. || MODEL: (a)
+| | Units | € |
+| High output | 8,000 | 59,000 |
+| Low output | 5,000 | 41,000 |
+| | --- | --- |
+| **Difference** | 3,000 | 18,000 |
+| | === | === |
+W1 Difference in cost = €59,000 − €41,000 = €18,000.
+W2 Difference in units = 8,000 − 5,000 = 3,000.
+W3 Variable cost per unit = €18,000 ÷ 3,000 = €6.
+W4 Fixed cost = €59,000 − (8,000 × €6 = €48,000) = €11,000. Check at low output: €41,000 − (5,00
+Q (Higher Level) (a) Explain 'controllable cost' and 'uncontrollable cost', with an example of each. (b) A firm pays rent of €5,000 for output of 0 to 10,000 units, €10,000 for 10,001 to 20,000 units and €15,000 for 20,001 to 30,000 units (sample data). Sketch the graph of this cost. || MODEL: (a) A controllable cost is one a manager can influence: the manager decides the amount or whether it is incurred, and can be held responsible for variances. Example: sales commission is controllable by the sales manager. An uncontrollable cost is one over which the manager has no control and cannot be held responsible for variances. Example: rates to the local authority.
+(b) The rent is a step fix
+Q Explain four roles of management accounting in an organisation. For each role, give an example of how a manager in a biscuit manufacturer (sample data) might use it. || MODEL: Planning: management accounting helps managers set targets and budgets, for example a budget of the units of biscuits to be made next quarter and what they should cost.
+Control: actual results are compared with the budget and managers act on the differences, for example if flour cost more than budgeted, the manager looks for the reason and a remedy.
+Decision-making: it gives managers figures for c
+Q Outline the relationship between management accounting and financial accounting.
+In your answer:
+(a) say what each one does and who it is mainly for
+(b) compare them on time, legal requirements and detail
+(c) explain how the two are linked || MODEL: (a) Management accounting is the preparation and presentation of financial information (costs, budgets, break-even and similar) for managers inside the business, to help them plan, control and make decisions. Financial accounting records and reports what has actually happened (Trading, Profit and Loss Account; Balance Sheet), mainly for outsiders such as owners, lenders and Revenue.
+(b) Time: mana
+Q Rua Candles Ltd (sample data) had these costs for the year ended 31 December 2025:
+Direct materials €52,000; direct labour €31,000; factory rent €8,000; factory power €6,000; sales representatives' salaries €14,000; delivery vans running costs €4,500; office wages €9,500; loan interest €3,500.
+The firm made 10,000 candles and sold 8,000.
+(a) Prepare a statement separating the total product cost from the total period costs.
+(b) Calculate the product cost per candle and the value of the closing stock of 2,000 candles.
+(c) Explain why period costs are not included in the value of closing stock. || MODEL: W1 Factory overhead: rent 8,000 + power 6,000 = 14,000.
+W2 Selling costs: salaries 14,000 + vans 4,500 = 18,500.
+(a)
+| | € | € |
+| Direct materials | 52,000 | |
+| Direct labour | 31,000 | |
+| Factory overhead (W1) | 14,000 | |
+| | --- | |
+| **Total product cost** | | **97,000** |
+| | | === |
+| Selling costs (W2) | 18,500 | |
+| Administration costs (office wages) | 9,500 | |
+| Finance costs (loan i
+Q Dunmore Printing (sample data) has these costs: rent €6,000 a month; insurance €1,200 a month; paper €2.00 per unit; sales commission of 5% of sales, with each unit sold at €10.00.
+(a) Classify each cost as fixed or variable and, for each, say what happens to it when output changes.
+(b) Prepare a table showing fixed cost, variable cost, total cost and total cost per unit at outputs of 4,000 units and 6,000 units a month.
+(c) Explain why the total cost per unit is lower at 6,000 units. || MODEL: (a) Rent: fixed; it does not change as output changes, e.g. it is still €6,000 at any output.
+Insurance: fixed; it does not change as output changes.
+Paper: variable; total paper cost rises in direct proportion to output (€2.00 per unit).
+Sales commission: variable, not fixed; it is a percentage of sales so it rises as sales and output rise.
+W1 Fixed costs: 6,000 + 1,200 = 7,200 a month.
+W2 Commis
+Q (Higher Level) The electricity cost of Quay Bottling Ltd (sample data) is a mixed cost. It was €52,200 at the highest output of 9,000 units and €37,800 at the lowest output of 5,000 units.
+(a) Use the high-low method to calculate the variable cost per unit and the fixed cost, and check your answer at the other output level.
+(b) Calculate the expected electricity cost at 7,000 units.
+(c) Explain what is meant by a mixed cost. || MODEL: (a)
+| | Units | € |
+| High output | 9,000 | 52,200 |
+| Low output | 5,000 | 37,800 |
+| | --- | --- |
+| **Difference** | 4,000 | 14,400 |
+| | === | === |
+W1 Variable cost per unit = €14,400 ÷ 4,000 units = €3.60.
+W2 Fixed cost = 52,200 − (9,000 × €3.60 = 32,400) = €19,800.
+Check at low output: 37,800 − (5,000 × €3.60 = 18,000) = €19,800. The two agree.
+(b)
+| | € | € |
+| Fixed part | 19,800 | |
+| Va
+Q (Higher Level) Fenn Packing Ltd (sample data) needs one packing shift for each block of 4,000 units or part of a block, and each shift costs €6,500.
+(a) Calculate the packing cost at outputs of 3,000, 4,000, 4,001 and 9,000 units.
+(b) Explain why this is a step-variable cost and not a variable cost.
+(c) Explain what is meant by a controllable cost and an uncontrollable cost. Say, with a reason, whether sales commission and rates to the local authority are controllable by a sales manager. || MODEL: W1 Shifts needed: 3,000 units = 1 shift; 4,000 = 1; 4,001 = 2; 9,000 = 3 (blocks of 4,000 or part of a block).
+(a)
+| Output (units) | Shifts | Packing cost € |
+| 3,000 | 1 | 6,500 |
+| 4,000 | 1 | 6,500 |
+| 4,001 | 2 | 13,000 |
+| 9,000 | 3 | 19,500 |
+(b) A variable cost rises smoothly in proportion to output. This cost varies with output in steps: it rises only when a whole extra block of resource 

@@ -1,0 +1,208 @@
+CHAPTER acc3
+
+=== acc3-s1
+MUST-COVER ITEMS
+[acc3-s1:P1] Accounting records are the written (or computer) record of every transaction of a business. A business needs them to know its profit or loss, to know what it owns (assets) and owes (liabilities), to calculate and pay tax correctly, to control its money and stock, and to make decisions.
+[acc3-s1:P2] Without records, the final accounts cannot be prepared and the people who use accounts (owner, bank, Revenue, and others covered in the first chapter) have nothing reliable to rely on.
+[acc3-s1:P3] Records of drawings (money or goods the owner takes out for private use) matter because drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure.
+[acc3-s1:S1] The cycle in order: (1) a transaction happens and a source document is sent or received; (2) it is entered in a book of first entry (day book, journal or cash book); (3) it is posted to the ledger accounts; (4) the accounts are balanced and a trial balance is extracted; (5) the final accounts (Trading, Profit and Loss Account and Balance Sheet) are prepared; (6) the final accounts are interpreted.
+[acc3-s1:S2] Diagram: a flow chart of the six steps, boxes joined by arrows from "Source document" to "Interpretation".
+[acc3-s1:D1] A source document is the first written evidence of a transaction; the entry in the books is made from it, and it is kept as proof.
+[acc3-s1:D2] Invoice: sent by the seller to the buyer when goods are sold on credit, showing goods, quantity, price, any trade discount and VAT, and the amount due. It is a sales invoice to the seller and a purchase invoice to the buyer.
+[acc3-s1:D3] Credit note: sent by the seller to the buyer when goods are returned, or the buyer was overcharged. It reduces the amount the buyer owes. The seller records it in the sales returns day book; the buyer in the purchases returns day book.
+[acc3-s1:D4] Debit note: sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods or when the buyer has been overcharged. It starts the process; the seller replies with a credit note. (A debit note can also be issued by a seller to a buyer who was undercharged, to raise the amount owed.)
+[acc3-s1:D5] Who sends and who receives, on which transaction: credit sale (invoice: seller sends, buyer receives); goods returned (debit note: buyer sends; credit note: seller sends); cash and cheque payments are also supported by a receipt or counterfoil (assumed).
+[acc3-s1:D6] Documents are kept so the entries can be checked, for tax and for control.
+[acc3-s1:B1] A day book is a book of first entry: transactions of one kind are listed in date order from the source documents; the totals are then posted to the ledger. This saves posting each item to the nominal accounts and gives a record by type.
+[acc3-s1:B2] Sales day book: credit sales, from the sales invoices sent. Totals are posted: credit Sales account and credit VAT account; each customer's invoice is posted as a debit to the customer's (debtor's) account.
+[acc3-s1:B3] Purchases day book: credit purchases of goods for resale, from invoices received. Totals: debit Purchases account and debit VAT account; each supplier's invoice is posted as a credit to the supplier's (creditor's) account.
+[acc3-s1:B4] Sales returns day book: goods returned by customers, from credit notes sent. Totals: debit Sales Returns and debit VAT; each customer's account is credited.
+[acc3-s1:B5] Purchases returns day book: goods returned to suppliers, from credit notes received. Totals: credit Purchases Returns and credit VAT; each supplier's account is debited.
+[acc3-s1:B6] Day-book layout: date, name of customer or supplier, invoice (or credit note) number, folio, net amount, VAT, total; the columns are added at the end of the period and the totals posted to the ledger.
+[acc3-s1:B7] General journal: the book of first entry for transactions that do not belong in any other book: buying or selling fixed assets on credit, opening entries, writing off bad debts, correcting errors, and (in later chapters) adjustments. Each entry shows the account to be debited, the account to be credited, the amounts and a short narrative.
+[acc3-s1:B8] Cash book (cash/bank accounts): a book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments. A lodgement book records money lodged to the bank; a cheques journal records cheques paid out.
+[acc3-s1:L1] Double entry (dual aspect): every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. Total debits therefore equal total credits.
+[acc3-s1:L2] Debit side (Dr, left): an increase in an asset; an increase in an expense; drawings; a decrease in a liability; a decrease in capital; a decrease in income (e.g. sales returns).
+[acc3-s1:L3] Credit side (Cr, right): an increase in a liability (e.g. creditors, loans); an increase in capital; an increase in income (e.g. sales); a decrease in an asset; a decrease in an expense.
+[acc3-s1:L4] The ledger is the set of accounts; each account has a debit side and a credit side (a T-account) with date, details, folio and amount columns. The folio is the page or number of the other account or book, to trace the entry.
+[acc3-s1:L5] Posting: from the day books and journal to the ledger, the totals to the nominal accounts and the single items to the personal accounts of debtors and creditors; for each entry, the details name the other account involved.
+[acc3-s1:L6] Balancing an account: add both sides; put the difference (balancing figure) on the smaller side as "Balance c/d" (carried down), so both sides total the same; write the total on both sides with a double rule; then bring the balance down on the opposite side as "Balance b/d" (brought down) to start the next period.
+[acc3-s1:L7] Balances: assets and expenses normally have a debit balance; liabilities, capital and income have a credit balance. A debtor's account has a debit balance, a creditor's a credit balance.
+[acc3-s1:L8] Importance of double entry: it gives a complete record of both aspects of every transaction; it lets the books be checked by the trial balance; it supplies the figures for the final accounts. Candidates should explain it, not only apply the debit and credit rules.
+[acc3-s1:T1] A trial balance is a list of all the ledger balances, debit balances in one column and credit balances in the other, at a given date; if the double entry is correct the two column totals agree.
+[acc3-s1:T2] Purpose: to test the arithmetical accuracy of the double entry before the final accounts are prepared; it also lists the balances from which the final accounts are drawn up.
+[acc3-s1:T3] Method (K1): list every account balance; put debit balances (assets, expenses, drawings, stock at the start) in the Dr column and credit balances (capital, liabilities, income) in the Cr column; add each column; the totals must agree.
+[acc3-s1:T4] Limitations: if the totals agree, the books are arithmetically consistent but not necessarily correct. Errors that do not affect the agreement: original entry (wrong amount entered in the book of first entry, so both sides carry the wrong amount); principle (an item entered in the wrong class of account, such as an asset in an expense account); complete omission (neither the debit nor the credit entered); commission (posted to the wrong account but of the right class, on the right side); compensating (two errors of equal amount that cancel out); reversal (the debit and credit sides of the entry swapped). If totals differ, there is an error; the difference is not itself the cause.
+[acc3-s1:T5] Errors that do make the trial balance disagree include a single entry (only one side posted), an addition error, and a debit and a credit of different amounts. The difference is put to a suspense account until the error is found (next chapter about correcting errors).
+[acc3-s1:R1] To interpret an account: for each entry, say what transaction it records and which other account holds the other half of the entry; for the closing balance, say what it means and whether it is an asset, a liability, an expense or income.
+[acc3-s1:R2] Bank account: a debit balance means a favourable balance in the bank (an asset); a credit balance means an overdraft (a liability).
+[acc3-s1:R3] Debtor's account: a debit balance means the customer owes the business; a credit balance means the business owes the customer. Creditor's account: a credit balance means the business owes the supplier.
+[acc3-s1:R4] Diagram or layout: a worked bank account read line by line (see section 2).
+[acc3-s1:I1] Role of computers: a computer accounting package records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.
+[acc3-s1:I2] Benefits: speed, accuracy (arithmetic is done by the program), easy updating, storage of large amounts of data, and ready-made reports.
+[acc3-s1:I3] Risks: data loss or damage (so keep backups), unauthorised access (so use passwords), input errors still happen ("garbage in, garbage out"), and staff need training.
+[acc3-s1:I4] Spreadsheet basics: a spreadsheet is a grid of cells in rows and columns; a cell holds a number, text or a formula beginning with =. A formula recalculates when the cells it refers to change. Cell references such as B2; ranges such as B2:B5; functions such as SUM. Fill-down or copy copies a formula to other rows.
+[acc3-s1:A1] Totals and checks: =SUM adds a column, e.g. a day book total or the two columns of a trial balance; a cell comparing the two totals can show if they agree.
+[acc3-s1:A2] Depreciation schedule: cost, rate and year columns; straight line =cost × rate; reducing balance =opening net book value × rate; net book value = cost less accumulated depreciation.
+[acc3-s1:A3] Ratio table: accounts figures in cells and ratios as formulas, e.g. current ratio = current assets ÷ current liabilities; change a figure and the ratio updates.
+[acc3-s1:A4] Cash budget: opening cash, receipts, payments, closing cash = opening + receipts − payments; the closing cash becomes next month's opening by a cell reference.
+[acc3-s1:A5] Break-even table: contribution per unit = selling price − variable cost; break-even units = fixed costs ÷ contribution per unit; a table over a range of output with a chart.
+[acc3-s1:A6] Final accounts layout: gross profit = sales − cost of sales; net profit = gross profit − expenses; formulas make the statement update when a figure changes.
+[acc3-s1:A7] Charts: a spreadsheet can draw a graph from a table, such as a break-even chart.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Accounting records = The written or computer record of every transaction of a business, needed to find profit, assets and liabilities and to prepare the final accounts.
+KT Source document = The first written evidence of a transaction, from which the entry in the books is made; it is kept as proof.
+KT Invoice = A document sent by the seller to the buyer on a credit sale, showing the goods, price, any trade discount and VAT, and the amount due.
+KT Credit note = A document sent by the seller to the buyer when goods are returned or the buyer was overcharged, reducing the amount the buyer owes.
+KT Debit note = A document sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods.
+KT Day book = A book of first entry in which transactions of one kind are listed in date order from the source documents, with the totals posted to the ledger.
+KT General journal = The book of first entry for transactions that do not belong in any other book, such as fixed assets bought on credit, opening entries and corrections.
+KT Double entry = Recording every transaction as a debit in one account and a credit in another for the same amount, because every transaction has two effects.
+KT Ledger = The set of accounts, each with a debit side and a credit side, to which entries are posted from the books of first entry.
+KT Folio = A reference to the page or number of the other account or book, used to trace an entry; it is not an amount.
+KT Posting = Copying entries from the day books and journal to the ledger accounts.
+KT Balance c/d and b/d = Balance c/d (carried down) is the balancing figure that makes both sides of an account equal; Balance b/d (brought down) is the same figure on the opposite side, starting the next period.
+KT Trial balance = A list of all ledger balances at a given date, debits in one column and credits in the other, which agree if the double entry is arithmetically correct.
+KT Error of principle = An item entered in the wrong class of account, such as a delivery van debited to the Purchases account; the trial balance still agrees.
+KT Compensating errors = Two errors of equal amount that cancel each other out, so the trial balance still agrees.
+KT Garbage in, garbage out = Wrong data entered into a computer produces wrong results, because input errors still happen when the arithmetic is automatic.
+KT Spreadsheet formula = An entry in a cell that begins with =, such as =SUM(B2:B5), and recalculates when the cells it refers to change.
+FC The six steps in accounting, in order = Transaction and source document; book of first entry; posting to the ledger; balancing and trial balance; final accounts; interpretation.
+FC Which side: increase in an asset, an expense, or drawings = Debit side (Dr, left). A decrease in a liability, capital or income is also a debit.
+FC Which side: increase in a liability, capital or income = Credit side (Cr, right). A decrease in an asset or an expense is also a credit.
+FC Sales day book: what is posted = Credit Sales account and credit VAT account with the totals; debit each customer's account with the invoice total.
+FC Purchases day book: what is posted = Debit Purchases account and debit VAT account with the totals; credit each supplier's account with the invoice total.
+FC Sales returns and purchases returns day books: what is posted = Sales returns: debit Sales Returns and VAT, credit each customer. Purchases returns: credit Purchases Returns and VAT, debit each supplier.
+FC Journal entry: fixed asset bought on credit = Debit the asset account and credit the supplier (creditor) account, with a narrative such as being display cabinet bought on credit.
+FC How to balance an account: steps = Add both sides; put the difference on the smaller side as Balance c/d; total both sides with a double rule; bring the balance down as Balance b/d on the opposite side.
+FC Normal balances: which accounts have debit and which credit = Debit balances: assets, expenses, drawings, debtors. Credit balances: liabilities, capital, income, creditors.
+FC Bank account balance: what a debit and a credit balance mean = A debit balance is a favourable balance in the bank (an asset); a credit balance is an overdraft (a liability).
+FC Trial balance: method in steps = List every balance; put debit balances in the Dr column and credit balances in the Cr column; add each column; the totals must agree.
+FC Trial balance: six errors it does not reveal = Original entry, principle, complete omission, commission, compensating and reversal.
+FC Trial balance: errors that make it disagree = A single entry (one side only posted), an addition error, and a debit and credit of different amounts; the difference goes to a suspense account until found.
+FC Why double entry matters to a business: three reasons = It records both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts.
+FC Computer accounting: benefits and risks = Benefits: speed, accuracy, easy updating, storage of data, ready-made reports. Risks: data loss (keep backups), unauthorised access (use passwords), input errors, staff training.
+FC Spreadsheet formulas: break-even and current ratio = Break-even units = fixed costs ÷ contribution per unit, where contribution = selling price − variable cost. Current ratio = current assets ÷ current liabilities.
+Q Extract a trial balance at 31 December from the following balances of Fennel Garden Centre (sample data), given in no order: Sales 76,200; Land and buildings 90,000; Capital 80,000; Wages 15,000; Motor van 12,000; Bank loan 30,000; Purchases 48,000; Debtors 6,500; Creditors 5,400; Bank 2,300; Drawings 9,000; Insurance 1,800; Stock (1 January) 7,000. || MODEL: | Trial balance of Fennel Garden Centre at 31 December | Dr € | Cr € |
+| Land and buildings | 90,000 | |
+| Motor van | 12,000 | |
+| Stock (1 January) | 7,000 | |
+| Debtors | 6,500 | |
+| Bank | 2,300 | |
+| Purchases | 48,000 | |
+| Wages | 15,000 | |
+| Insurance | 1,800 | |
+| Drawings | 9,000 | |
+| Capital | | 80,000 |
+| Bank loan | | 30,000 |
+| Creditors | | 5,400 |
+| Sales | | 76,200 |
+| | --- | -
+Q Sales invoices sent by Fennel Garden Centre in June, net of VAT: 2 Jun Kiely 800; 9 Jun Lally 1,500; 17 Jun Moran 400; 24 Jun Nolan 2,000. VAT is 20% (a sample rate). On 15 Jun Lally paid 1,000 by cheque. On 20 Jun a credit note was sent to Lally for goods returned, net 300 plus VAT 60. (a) Write up the sales day book and show the totals to post. (b) Write Lally's account at 30 June and balance it. (c) State what the balance means. || MODEL: (a)
+| Sales day book | Net € | VAT € | Total € |
+| 2 Jun Kiely | 800 | 160 | 960 |
+| 9 Jun Lally | 1,500 | 300 | 1,800 |
+| 17 Jun Moran | 400 | 80 | 480 |
+| 24 Jun Nolan | 2,000 | 400 | 2,400 |
+| | --- | --- | --- |
+| **Totals for June** | **4,700** | **940** | **5,640** |
+| | === | === | === |
+Totals posted: credit Sales 4,700; credit VAT 940; each debtor debited with the invoice total.
+(b)
+| Dr 
+Q State the purpose of a trial balance and explain two types of error it does not reveal. || MODEL: A trial balance is a list of all the ledger balances at a given date, debit balances in one column and credit balances in the other. Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared, because if the entries are correct the two column totals agree. It also lists the balances from which the final accounts are drawn up. Two errors it does not 
+Q Explain the importance of double-entry bookkeeping to a business. Give one example of a transaction and its debit and credit. || MODEL: Double entry means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. It is important because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance (total debits equal total credits), and it supplies the figures for the final accounts. Example: a display cabinet bou
+Q Describe two ways a spreadsheet can help in preparing accounts. || MODEL: First, totals: a formula such as =SUM(B2:B5) adds a column automatically, for example a day book total or the two columns of a trial balance, so the arithmetic is done by the program. Second, a depreciation schedule: with the cost in B1 and the rate in B2, =B1*B2 gives the charge and =B1-B3 gives the net book value. In both cases the formulas recalculate automatically when a figure changes, so the
+
+=== acc3-s2
+MUST-COVER ITEMS
+[acc3-s2:C1] Capital expenditure is spending on buying, improving or setting up a fixed asset (an item kept to use in the business for more than one year). It appears in the Balance Sheet as an asset. Examples: purchase of land or buildings, a delivery van, machinery, equipment.
+[acc3-s2:C2] Revenue expenditure is spending on the day-to-day running of the business, whose benefit is used up in the year. It is charged to the Profit and Loss Account (or the Trading Account). Examples: purchases of goods for resale, wages, rent, repairs, light and heat, insurance.
+[acc3-s2:C3] Costs needed to bring an asset into use are capital: the delivery cost of a machine and its installation are added to the cost of the machine. Repairs and maintenance to keep it working are revenue.
+[acc3-s2:C4] Capital receipts are money received from the owner (capital introduced), from loans, or from selling a fixed asset. Revenue receipts are income from running the business, such as sales, discount received, rent received and commission received.
+[acc3-s2:C5] The test: will the benefit last for more than one year (capital) or be used up this year (revenue)? Does it create or improve a fixed asset (capital) or keep it working (revenue)?
+[acc3-s2:C6] Recording rule: a capital item is debited to the asset account (and shown in the Balance Sheet); a revenue item is debited to an expense account (and shown in the Profit and Loss Account).
+[acc3-s2:E1] Capital expenditure wrongly treated as revenue (charged as an expense): expenses are overstated, so net profit is understated, and the asset is left out, so fixed assets, total assets and capital are understated by the same amount.
+[acc3-s2:E2] Revenue expenditure wrongly treated as capital (added to an asset): expenses are understated, so net profit is overstated, and fixed assets are overstated, so total assets and capital are overstated by the same amount.
+[acc3-s2:E3] The same logic applies to receipts: sale proceeds of a fixed asset treated as sales overstate profit.
+[acc3-s2:E4] Show the effect with a before/after table of net profit, total assets and capital (the before and after examples in section 2). In the examples, depreciation is ignored so the difference equals the amount of the error.
+[acc3-s2:E5] A mistake in one year also changes the next year's opening capital, so the Balance Sheet carries the error forward.
+[acc3-s2:V1] VAT is a tax on the final consumer. It is added to the price at each stage; each VAT-registered business collects VAT from its customers and pays it over to the Revenue Commissioners after deducting the VAT it has itself paid on its purchases. The business is a collector, so VAT is not its expense or its income.
+[acc3-s2:V2] Output VAT: VAT charged on sales. Input VAT: VAT paid on purchases of goods and services (including fixed assets bought for the business).
+[acc3-s2:V3] The VAT due to Revenue for the period = output VAT − input VAT. If output is greater, the business owes the difference; if input is greater, Revenue owes the business a refund.
+[acc3-s2:V4] Accounting treatment, in the day books: the sales day book and purchases day book have a VAT column. The total of VAT in the sales day book is credited to the VAT account (output VAT); the total of VAT in the purchases day book is debited to the VAT account (input VAT). Sales Returns and Purchases Returns day books carry VAT too: VAT on sales returns is debited to the VAT account; VAT on purchases returns is credited.
+[acc3-s2:V5] Sales and purchases accounts show only the net (VAT-exclusive) figure; the customer's or supplier's account shows the gross (VAT-inclusive) figure, because that is the amount owed or due.
+[acc3-s2:V6] The VAT account (K6 layout): debits are input VAT (purchases) and VAT on sales returns; credits are output VAT (sales) and VAT on purchases returns; the balance c/d is the amount due to Revenue (shown as a credit balance b/d) or refundable from Revenue (a debit balance b/d).
+[acc3-s2:V7] In the Balance Sheet: VAT due to Revenue is a current liability (a creditor); VAT refundable is a current asset.
+[acc3-s2:V8] VAT on the purchase of a fixed asset is input VAT: the asset is recorded at its cost excluding VAT, and the VAT is debited to the VAT account.
+[acc3-s2:V9] Rates, registration thresholds and exempt supplies: the rate in a question is given in the question. Do not state a current rate as a fact.
+[acc3-s2:V10] The basic rules of the appropriate standard, SSAP 5 (the guidelines' wording), are V1–V8: VAT is excluded from income and expense, it is accounted for as a debtor or creditor with Revenue, and the sales and purchases figures exclude it.
+[acc3-s2:W1] PAYE (Pay As You Earn) is income tax that an employer deducts from an employee's pay and pays over to Revenue. PRSI (Pay Related Social Insurance) is a social insurance contribution deducted from the employee's pay and paid to Revenue. These are statutory deductions: the law requires them.
+[acc3-s2:W2] Gross pay − PAYE − employee's PRSI = net pay (the amount actually paid to the employee). Papers also include USC (universal social charge) in the same account as "PAYE, PRSI and USC"; treat it like PAYE.
+[acc3-s2:W3] The employer pays PRSI as well (employer's PRSI). It is an extra cost of employing people, so it is an expense of the employer, added to wages in the Profit and Loss Account.
+[acc3-s2:W4] The deductions are not the employer's money: the business holds them until it pays Revenue, so the amount unpaid at the year-end is a creditor (current liability) in the Balance Sheet.
+[acc3-s2:W5] Wages account (K6 layout): debit side shows net pay paid (bank), the deductions (transferred to the PAYE and PRSI account) and employer's PRSI; the total wages cost (gross pay plus employer's PRSI) is transferred to the Profit and Loss Account on the credit side.
+[acc3-s2:W6] PAYE and PRSI account: credits are the deductions and the employer's PRSI from the wages account; debits are payments to Revenue (bank) and the balance c/d; the credit balance b/d is the amount owed to Revenue.
+[acc3-s2:W7] The creditors section of the Balance Sheet shows trade creditors, VAT, and PAYE and PRSI as separate lines under current liabilities, added to one total.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Capital expenditure = Spending on buying, improving or setting up a fixed asset, which is shown in the Balance Sheet as an asset.
+KT Revenue expenditure = Spending on the day-to-day running of the business whose benefit is used up in the year, charged to the Profit and Loss Account.
+KT Fixed asset = An item kept to use in the business for more than one year, such as land, buildings, a delivery van or machinery.
+KT Capital receipts = Money received from the owner (capital introduced), from loans, or from selling a fixed asset.
+KT Revenue receipts = Income from running the business, such as sales, discount received, rent received and commission received.
+KT VAT (value-added tax) = A tax on the final consumer, collected by each VAT-registered business and paid to Revenue after deducting the VAT it paid on purchases; it is not the business's expense or income.
+KT Output VAT = VAT charged on sales.
+KT Input VAT = VAT paid on purchases of goods and services, including fixed assets bought for the business.
+KT PAYE = Pay As You Earn: income tax that an employer deducts from an employee's pay and pays over to Revenue.
+KT PRSI = Pay Related Social Insurance: a social insurance contribution deducted from the employee's pay and paid to Revenue; the employer pays PRSI as well.
+KT Statutory deductions = Amounts the law requires an employer to deduct from pay, such as PAYE and PRSI.
+KT Net pay = The amount actually paid to the employee: gross pay less PAYE and the employee's PRSI.
+KT Employer's PRSI = An extra cost of employing people, so an expense of the employer, added to wages in the Profit and Loss Account.
+FC Capital or revenue: the test = Will the benefit last for more than one year (capital) or be used up this year (revenue)? Does it create or improve a fixed asset (capital) or keep it working (revenue)?
+FC Where a capital item and a revenue item are debited = A capital item is debited to the asset account (Balance Sheet); a revenue item is debited to an expense account (Profit and Loss Account).
+FC Cost of a machine: what is added to it = Delivery and installation are added to the cost of the machine (capital); repairs and maintenance are revenue.
+FC Effect on profit of a capital item charged as an expense = Expenses are overstated, so net profit is understated; fixed assets, total assets and capital are understated by the same amount.
+FC Effect on profit of a revenue item added to an asset = Expenses are understated, so net profit is overstated; fixed assets, total assets and capital are overstated by the same amount.
+FC VAT due to Revenue: formula = VAT due = output VAT − input VAT. If input is greater, Revenue owes the business a refund.
+FC VAT day-book posting: which side = Sales day book VAT: credit the VAT account. Purchases day book VAT: debit it. Sales returns VAT: debit it. Purchases returns VAT: credit it.
+FC VAT in the Balance Sheet = VAT due to Revenue is a current liability (a creditor); VAT refundable is a current asset.
+FC VAT on a fixed asset = It is input VAT: the asset is recorded at cost excluding VAT and the VAT is debited to the VAT account.
+FC Net pay: formula = Net pay = gross pay − PAYE − employee's PRSI.
+FC Total wages cost in the Profit and Loss Account = Wages cost = gross pay + employer's PRSI.
+FC PAYE and PRSI account: which side and meaning = Credits are the deductions and employer's PRSI; debits are payments to Revenue; a credit balance b/d is the amount owed to Revenue, a current liability.
+FC Creditors in the Balance Sheet: lines under current liabilities = Trade creditors, VAT, and PAYE and PRSI, shown as separate lines and added to one total.
+Q For the quarter, a business made net sales on credit of 12,000 and net purchases on credit of 7,500. Customers returned goods with a net value of 500, and goods with a net value of 250 were returned to suppliers. VAT is 20% (a sample rate). (a) Calculate the VAT on each and prepare the VAT account at 30 June. (b) State how the balance is shown in the Balance Sheet. || MODEL: (a)
+| Dr | € | Cr | € |
+| Purchases day book (input VAT) | 1,500 | Sales day book (output VAT) | 2,400 |
+| Sales returns day book | 100 | Purchases returns day book | 50 |
+| Balance c/d | 850 | | |
+| | --- | | --- |
+| | **2,450** | | **2,450** |
+| | === | | === |
+| | | 1 Jul Balance b/d (due to Revenue) | 850 |
+W1: output VAT on sales = 12,000 × 20% = 2,400.
+W2: input VAT on purchases = 7,500 × 20
+Q Gross wages for the month are 6,000. PAYE deducted is 1,200 and the employee's PRSI is 240. The employer's PRSI is 660 (sample amount). 1,500 was paid to Revenue by bank before the month end. (a) Calculate net pay. (b) Prepare the wages account and the PAYE and PRSI account. (c) Show the amount owed to Revenue as it appears in the Balance Sheet. || MODEL: (a) Net pay 4,560.
+(b)
+| Dr | € | Cr | € |
+| Bank (net pay) | 4,560 | Profit and loss account (wages cost) | 6,660 |
+| PAYE and PRSI account (deductions) | 1,440 | | |
+| PAYE and PRSI account (employer's PRSI) | 660 | | |
+| | --- | | --- |
+| | **6,660** | | **6,660** |
+| | === | | === |
+| Dr | € | Cr | € |
+| Bank (paid to Revenue) | 1,500 | Wages account (deductions) | 1,440 |
+| Balance c/d | 600 
+Q A business buys a machine for 9,000, pays 600 for delivery and 400 for installation, and pays 300 to repair another machine. The whole 10,300 was charged to expenses, so net profit was stated at 18,000. (a) Classify each item as capital or revenue. (b) Correct the net profit (ignore depreciation). (c) State the effect on the Balance Sheet. || MODEL: (a) The machine 9,000, delivery 600 and installation 400 are capital (total 10,000); the repair 300 is revenue.
+(b)
+| | € | € |
+| Net profit as stated | 18,000 | |
+| Add back machine cost wrongly expensed | 10,000 | |
+| | --- | |
+| Corrected net profit | | 28,000 |
+| | | === |
+(c) Fixed assets (machinery) were understated by 10,000, so total assets and capital were understated by 10,000.
+W1: capit
+Q Distinguish between capital expenditure and revenue expenditure, with one example of each. || MODEL: Capital expenditure is spending on buying, improving or setting up a fixed asset, whose benefit lasts for more than one year; it is shown in the Balance Sheet as an asset. An example is the purchase of a delivery van. Revenue expenditure is spending on the day-to-day running of the business, whose benefit is used up in the year; it is charged to the Profit and Loss Account. An example is wages. Th
+Q Explain why VAT is not an expense of a business. || MODEL: VAT is a tax on the final consumer. A VAT-registered business collects VAT from its customers on its behalf of Revenue (output VAT) and pays over to Revenue the difference between the VAT it has collected and the VAT it has paid on its purchases (input VAT). The business is only a collector, so VAT is neither its expense nor its income, and the Sales and Purchases figures exclude it.

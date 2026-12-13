@@ -126,7 +126,9 @@ at a time**; the build warns about part-written chapters.
   Use only facts from the subsection's package. The app shows them after the key terms.
 - `questions` (optional): exam-style practice questions for the subsection, each
   `{ "marks": 30, "prompt": "...", "model": "..." }`, with the model answer as plain text.
-- No markdown inside strings: no `**`, no headings, no line breaks. The app strips them.
+- No markdown inside strings: no `**`, no headings, no line breaks. The app strips them. The one
+  exception is Accounting's `table` field (a block's laid-out account or statement, rows on
+  separate lines, `**` for totals): see "Subject notes: accounting".
 
 ## Block types to use
 
@@ -329,6 +331,23 @@ at a time**; the build warns about part-written chapters.
   styles): teach more than one option, as the package lists them.
 - **Cross-references:** refer to another subsection by its subject ("the notes on consumer
   protection"), never by its id.
+
+## Subject notes: accounting
+
+- **Scope** is the subsection's entry in `course-outlines/accounting.md` (the 1995 syllabus,
+  examined to June 2029). Use the SEC's terms (Trading, Profit and Loss Account; stock;
+  debtors; creditors; provision for bad debts), FIFO only, FRS 1 cash flow headings, Format 1
+  published accounts. Never teach a removed topic (the outline's list: partnerships, branch
+  accounts, consignments and the rest).
+- **Layouts are tables, not prose.** Any account, statement or budget a student must lay out
+  goes in the block's `table` field (the block still has its `b` lead): one string, one row per
+  line, each line starting and ending with `|`. The first row is the header (`| Dr | € | Cr | € |`
+  for a ledger account; `| | € | € |` for a vertical statement). A rule row puts a line under the
+  figures above it in those columns only: `---` single (before a subtotal), `===` double (under
+  a final total), e.g. `| | | --- | |`. `**bold**` is allowed in table cells only (totals).
+  Use `x` for amounts in a blank layout. Explain the layout in `b` and `points` as usual.
+  The renderer is `account-table.js`; `tests/account-table.test.cjs` shows every rule.
+- **Figures** are original (never a past paper's business or numbers), and every total must add.
 
 ## Worked example (biology)
 

@@ -1,0 +1,130 @@
+CHAPTER acc27
+
+TRAPS (each cited from a Chief Examiner's Report)
+T1 [acc27-s1] `exam-error` Omitting the opening cash balance and getting the closing balance wrong (CER 2000 HL). Fix: put the first month's opening figure in, carry each closing balance to the next opening, and check the Total column. (Layout and preparing blocks.)
+T2 [acc27-s1] `exam-error` An incorrect loan repayment and incorrect interest (CER 2000 HL). Fix: interest is on the loan outstanding, so it falls as capital is repaid; the capital repayment is a separate payment line (table 10). (Loans block.)
+T3 [acc27-s1] `exam-error` An incorrect monthly rent (CER 2000 HL). Fix: a yearly amount payable monthly is divided by 12, and a stated increase applies only from the month given. (Purchases, wages and expenses block.)
+T4 [acc27-s1] `exam-error` Only the better candidates produced the correct purchases figures (CER 2000 HL). Fix: the payment for purchases is the purchases the question or the purchases budget gives, moved to the month it is paid, after any discount. (Purchases, wages and expenses block.)
+T5 [acc27-s1] `misconception` In the budgeted balance sheet, using the opening balances given at the start of the question instead of adding the equipment bought to the fixed assets, and using the opening stock figure instead of the closing stock given (CER 2018 OL; the report says this shows a lack of understanding of fixed and current assets). Fix: the budget changes fixed assets, cash, debtors and creditors; stock is the closing figure given (E5).
+T6 [acc27-s1] `exam-error` Incorrect opening and closing stocks, and incorrect rates, interest and depreciation, in the budgeted income statement (CER 2000 HL). The budgeted profit and loss account belongs to the budgeting chapter; the only point for this chapter is that depreciation never appears in the cash budget (A6).
+
+POINTS
+TARGET acc27-s1: 1. The cash budget
+[acc27-s1.0.b] A business can be profitable and still run out of money, because cash moves at different times from sales and expenses. A cash budget lets management see that coming, month by month, before it happens.
+[acc27-s1.0.0] A cash budget is a forecast (a plan) of the cash the business expects to receive and to pay out in each future month, or other period. It ends with the cash expected in the bank at each month's end. "Cash" means money in the bank and in hand.
+[acc27-s1.0.1] Its purpose is to show in advance the months with a cash surplus (more received than paid) and the months with a cash shortage (more paid than received). Management can then arrange finance, or use the surplus, before the problem arrives.
+[acc27-s1.0.2] It is built from other forecasts: expected sales and purchases (from the sales and purchases budgets, or given in the question), the credit terms (how long customers and suppliers wait to be paid), and the expected wages, expenses and capital items.
+[acc27-s1.0.3] A cash budget is one of the subsidiary budgets (the smaller supporting budgets) that feed the master budget, the overall plan for the business.
+[acc27-s1.0.4] Because it is a forecast, it is only as reliable as the figures behind it. It is not a record of what happened, and its budgeted figures must never be treated as actual ones.
+[acc27-s1.1.b] The cash budget records cash in the month it moves, not in the month the sale, purchase or expense is made. This is the main difference from the budgeted Trading, Profit and Loss Account.
+[acc27-s1.1.0] A credit sale made in January and paid in March is a March receipt. A purchase made in February and paid in March is a March payment. The cash budget follows the money, so it uses the month of payment.
+[acc27-s1.1.1] The profit account records sales and expenses in the month they happen, so a credit sale is income at once. It also includes non-cash items. The cash budget records only money moving, in the month it moves.
+[acc27-s1.1.2] This is why net cash is not the profit. The cash budget moves sales and purchases by the credit period, so a profitable business can still have an overdraft.
+[acc27-s1.1.3] Credit sales are received in a later month, not the month of sale. "Paid two months after sale" means January sales arrive in March.
+[acc27-s1.2.b] Only items where money really changes hands are entered. Some items in the profit account have no cash movement, and some cash items are never expenses.
+[acc27-s1.2.0] Never entered, because no cash moves: depreciation, the provision for bad debts and bad debts written off. A question may list these with the expenses as distractions, so leave them out.
+[acc27-s1.2.1] A discount allowed or received is not entered as its own line. Only the cash actually received or paid, after the discount, goes in. A discount allowed to customers lowers the receipt; a discount received from suppliers lowers the payment.
+[acc27-s1.2.2] Entered although not expenses in the profit account: the purchase of fixed assets (the full price when paid), a loan received, the capital part of loan repayments, drawings, dividends, tax paid and cash received from selling fixed assets.
+[acc27-s1.2.3] Equipment is paid in full in the month it is paid. It is not spread over the years like depreciation.
+[acc27-s1.2.4] A loan received or capital introduced by the owner is a receipt, but it is not sales or profit. Loan repayment is a payment, but it is not an expense.
+[acc27-s1.3.b] A cash budget has a fixed layout: months across the page, and receipts, payments and the cash balance down it. Table 1 shows the blank layout, with x standing for an amount.
+[acc27-s1.3.0] Months run across the page, one column per month, with a Total column where the question asks. The Ordinary Level questions ask for the total column for the period.
+[acc27-s1.3.1] Down the page, in this order: Receipts (each line, then Total receipts); Payments (each line, then Total payments); Net cash; Opening cash; Closing cash.
+[acc27-s1.3.2] A loan received can be a line in Receipts, or on its own line below Net cash. Put it in once only. Capital introduced by the owner is treated the same way.
+[acc27-s1.4.b] The bottom of the table is where mistakes spread, because each month's closing figure becomes the next month's opening figure. A few fixed rules keep it right.
+[acc27-s1.4.0] Net cash = Total receipts − Total payments. Closing cash = Opening cash + Net cash, plus any loan received that is shown on its own line below net cash.
+[acc27-s1.4.1] The opening cash of the first month is the bank balance the question gives at the start of the period. The opening cash of every later month is the closing cash of the month before.
+[acc27-s1.4.2] A negative figure, a deficit, is shown in brackets, for example (13,000). A negative closing balance means the bank account is overdrawn: the business would owe the bank that amount. It is not "zero cash".
+[acc27-s1.4.3] An overdraft is still carried forward as the next month's negative opening balance, so a later month's deficit adds to it.
+[acc27-s1.4.4] In the Total column, each line is added across. But Opening cash is the first month's opening figure, and Closing cash is the last month's closing figure, because neither can be added across.
+[acc27-s1.4.5] Check on the whole table: opening cash (first month) + total net cash (+ loan) must equal the last closing cash, and every month's opening must equal the month before's closing.
+[acc27-s1.5.b] Sales are not all received in the month they are made. The credit terms tell you which month's sales arrive in which month's column.
+[acc27-s1.5.0] Cash sales are received in the month of sale. If a question gives a percentage of sales as cash, for example 25%, take that percentage of each month's sales.
+[acc27-s1.5.1] Credit sales are received after the credit period. If paid one month after sale, this month's receipt is last month's credit sales. If paid two months after sale, it is the credit sales of two months ago.
+[acc27-s1.5.2] If credit customers are split, for example 60% paying one month after sale and 40% two months after, take each percentage of the right month's credit sales. Enter them on separate lines, or add them.
+[acc27-s1.5.3] Opening debtors (money owed by customers at the start) are collected first. When the question gives them with the months they come from, the first months' receipts are those earlier sales, not the budgeted sales.
+[acc27-s1.5.4] Sales in the last month or two of the budget period are not received inside the period. They become closing debtors, which are used in the budgeted balance sheet.
+[acc27-s1.5.5] A discount allowed to cash customers lowers the receipt. Sample: 50% of sales as cash with a 3% discount gives a receipt of 48.5% of sales.
+[acc27-s1.5.6] If part of the credit sales will never be paid, leave that part out of receipts. The bad debt itself, and any provision for bad debts, is not a receipt or a payment.
+[acc27-s1.6.b] Not all cash coming in is from sales. Each other receipt goes in the month it is received, and VAT needs care because the customer pays it with the price.
+[acc27-s1.6.0] Where sales are given including VAT, the customer pays the full VAT-inclusive amount, so that is the receipt. Where sales are given excluding VAT, add the VAT at the rate stated.
+[acc27-s1.6.1] Sample: sales of €10,000 plus VAT at a sample 10% means €11,000 is received, and €1,000 of it is VAT owed to the tax authority.
+[acc27-s1.6.2] VAT collected is later paid to the tax authority. That is a payment only if the question gives the month.
+[acc27-s1.6.3] Other receipts include a loan received, capital introduced by the owner, the proceeds of selling a fixed asset (the amount received, not its book value or the profit), and interest or rent received.
+[acc27-s1.7.b] Payments follow the same idea as receipts: each cost is entered in the month it is paid, which may be later than the month it was incurred (the month it arose).
+[acc27-s1.7.0] Cash purchases are paid in the month of purchase. Credit purchases are paid after the credit period received, one or two months after purchase, in the same way as credit sales are received.
+[acc27-s1.7.1] Opening creditors (money owed to suppliers at the start) are paid first. The first month's payment for purchases is last period's purchases, not the budgeted purchases.
+[acc27-s1.7.2] If purchases are on credit "except €x for cash" in one month, that month's payment is last month's purchases plus the €x. The next month pays that month's purchases less the €x already paid in cash (table 8).
+[acc27-s1.7.3] A discount received for early payment lowers the payment. Sample: 60% of a month's purchases paid next month less a 3% discount is 58.2% of purchases.
+[acc27-s1.7.4] Wages are paid in the month incurred unless the question says otherwise. If wages change from a stated month, use the new figure from that month.
+[acc27-s1.7.5] Expenses are paid in the month incurred or, if the question says so, in the month after. Then the first month pays the previous month's figure.
+[acc27-s1.7.6] A yearly amount payable monthly is divided by 12. Sample: rent of €36,000 a year is €3,000 a month. A rent increase starts in the month stated and only then.
+[acc27-s1.7.7] A yearly bill paid as a lump sum, such as insurance, is entered in full in the month it is paid.
+[acc27-s1.8.b] Large one-off payments cause most cash shortages. They are entered in the month they are paid, and loans need separate lines for capital and interest.
+[acc27-s1.8.0] A fixed asset purchased is entered at the full price in the month it is paid, not as depreciation. If it is paid by instalments, only the instalment falls in each month.
+[acc27-s1.8.1] Loan repayment: the capital repaid is a payment but not an expense. Interest and capital are separate lines.
+[acc27-s1.8.2] Loan interest each month = loan outstanding × annual rate ÷ 12, on the balance the question says to use. Interest falls as the loan is repaid, because the balance gets smaller. Sample: €20,000 at 6% gives 20,000 × 6% ÷ 12 = €100 a month.
+[acc27-s1.8.3] Dividends, tax and drawings are payments in the month they are paid. A dividend proposed but not paid inside the period is not a payment.
+[acc27-s1.8.4] A dividend or tax paid in the period is a cash payment even though it is not an expense in the Trading and Profit and Loss Account.
+[acc27-s1.9.b] Preparing a cash budget is a routine. Work each line out first in a workings table, then enter the results, then add up and carry the balances forward.
+[acc27-s1.9.0] 1. List the months across. 2. Work each receipt and payment line in a workings table, one line per source of cash, labelled W1, W2 and so on, and show them. 3. Enter the lines in the budget.
+[acc27-s1.9.1] 4. Add Total receipts and Total payments. 5. Find Net cash. 6. Add the opening figure to get closing. 7. Carry closing to the next month's opening. 8. Fill the Total column and check it.
+[acc27-s1.9.2] Show a workings table for each line that needs one: sales received, purchases paid, expenses paid and loan interest. This lets a reader follow where each figure came from.
+[acc27-s1.9.3] Check that opening cash (first month) + total net cash (+ loan) equals the last closing cash, and that every month's opening equals the month before's closing.
+[acc27-s1.10.b] A shop's cash budget for January to April starts with the money received from sales. Cash at bank on 1 January is €3,000. Sales are December €44,000, January €48,000, February €52,000, March €56,000 and April €60,000. 25% of sales are for cash in the month of sale, and 75% are on credit, paid one month after the sale.
+[acc27-s1.10.0] Cash sales are 25% of the month's sales: in January, 25% of 48,000 is 12,000.
+[acc27-s1.10.1] Credit customers are 75% of last month's sales, because they pay one month after the sale. January receives December's credit sales, so the first receipt is 33,000.
+[acc27-s1.10.2] April's sales of 60,000 are not received inside the period. They become closing debtors.
+[acc27-s1.10.3] The Total column adds each line across, and the total received from sales is 204,000.
+[acc27-s1.11.b] In the same shop, purchases are December €30,000, January €32,000, February €34,000, March €36,000 and April €38,000. All are on credit, paid one month after purchase. The working moves each month's purchases to the month they are paid.
+[acc27-s1.11.0] January pays December's purchases of 30,000, because the first payment is for last period's purchases (the opening creditors).
+[acc27-s1.11.1] April pays March's purchases of 36,000. April's own purchases of 38,000 are not paid inside the period, so they become closing creditors.
+[acc27-s1.12.b] Other expenses in the same shop are December €2,800, then €3,000 a month, paid one month after they are incurred. Again, the working moves each month's figure to the month it is paid.
+[acc27-s1.12.0] January pays December's expenses of 2,800, because expenses are paid the month after.
+[acc27-s1.12.1] From February the payment is 3,000 a month. April's expenses of 3,000 are unpaid at the end of the period, so they are closing creditors.
+[acc27-s1.13.b] Now the workings feed the cash budget. The other data: wages are €9,000 a month, rising to €9,600 from 1 April; rent is €2,000 a month; equipment costing €18,000 is paid in March; depreciation of €1,500 a month is not a cash item; a loan of €20,000 is received on 1 April, with interest at a sample 6% a year paid at the end of April.
+[acc27-s1.13.0] Receipts come from W1, purchases from W2 and other expenses from W3. Wages change to 9,600 from April only, and depreciation is left out because no cash moves.
+[acc27-s1.13.1] March is a deficit month, with net cash of (13,000), because the equipment of 18,000 is paid before the loan arrives.
+[acc27-s1.13.2] The closing figure (5,800) in March is an overdraft. It is carried forward as the April opening figure, shown as (5,800).
+[acc27-s1.13.3] The loan of 20,000 on its own line below net cash is received in April. The interest of 100 is a separate payment: 20,000 × 6% ÷ 12 = 100.
+[acc27-s1.13.4] Check on the Total column: 3,000 + (2,500) + 20,000 = 20,500, which equals the final closing cash.
+[acc27-s1.14.b] Harder questions split customers and add discounts. Sample rates are used here. Sales are November €20,000, December €25,000, January €30,000, February €40,000, March €35,000 and April €45,000. Cash customers are 50% of sales, less a 3% cash discount, so the receipt is 48.5% of sales. The other 50% are credit customers: 70% pay one month after sale and 30% two months after.
+[acc27-s1.14.0] Credit sales by month are November €10,000, December €12,500, January €15,000, February €20,000, March €17,500 and April €22,500.
+[acc27-s1.14.1] January cash customers: 30,000 × 48.5% = 14,550. The discount is built into the percentage, so it is not a separate line.
+[acc27-s1.14.2] January one-month credit: 12,500 × 70% = 8,750, from December credit sales. January two-month credit: 10,000 × 30% = 3,000, from November credit sales.
+[acc27-s1.14.3] The two credit lines are separate because each takes a different month's credit sales.
+[acc27-s1.15.b] Payments for purchases can also be split between two credit periods. Purchases are November €18,000, December €20,000, January €22,000, February €26,000, March €24,000 and April €28,000. 60% is paid one month after purchase less a 3% discount, so 58.2% of the month's purchases, and 40% is paid two months after purchase with no discount.
+[acc27-s1.15.0] January, one month: December purchases 20,000 × 58.2% = 11,640. The discount received lowers the payment, so it is taken off before the figure is entered.
+[acc27-s1.15.1] January, two months: November purchases 18,000 × 40% = 7,200. There is no discount on this part.
+[acc27-s1.16.b] Sometimes a question says purchases are on credit except an amount paid in cash in one month. That cash part is paid at once, so it reduces what is left to pay the month after. Purchases are March €20,000, April €30,000 and May €25,000, all on credit and paid one month after, except €6,000 for cash in April.
+[acc27-s1.16.0] April pays March's credit purchases of 20,000 plus the 6,000 cash purchases, so the payment is 26,000.
+[acc27-s1.16.1] May pays April's credit purchases only: 30,000 − 6,000 = 24,000, because the 6,000 was already paid in April.
+[acc27-s1.17.b] Opening debtors are the sales not yet received at the start. They are collected before any budgeted sales, so the first months' receipts come from earlier sales. Debtors at 1 January are €70,000 (November sales €38,000 and December sales €32,000). January sales are €40,000 and February €45,000, all on credit and paid two months after the month of sale.
+[acc27-s1.17.0] January receives November's sales and February receives December's sales, because the credit period is two months.
+[acc27-s1.17.1] March receives January's sales and April receives February's. The 40,000 and 45,000 coming in March and April are the sales of the budget period, not "this month's sales".
+[acc27-s1.18.b] Loan interest is worked on the balance outstanding, so it changes each month. A loan of €12,000 is received on 1 January at a sample 6% a year. Capital of €1,000 is repaid at the end of each month from February. Interest is paid at the end of each month on the loan outstanding after that month's repayment: balance × 6% ÷ 12 = balance × 0.5%.
+[acc27-s1.18.0] January interest is 60 on 12,000. It then falls to 55, 50 and 45 as the balance falls, because the interest is worked on what is still owed.
+[acc27-s1.18.1] In the cash budget, the repayment and the interest are two separate payment lines. The loan received (€12,000 in January) is a receipt.
+[acc27-s1.19.b] Ordinary Level questions ask for a budgeted balance sheet alongside the cash budget. The cash budget supplies several of its figures, so you only need to carry them across.
+[acc27-s1.19.0] Closing cash comes from the cash budget. Closing debtors are the credit sales not yet received, and closing creditors are the purchases not yet paid.
+[acc27-s1.19.1] The equipment bought in the period is added to the fixed assets, because the budget changes the fixed assets. Don't leave the opening fixed assets unchanged.
+[acc27-s1.19.2] Closing stock is the closing figure the question gives, not the opening one.
+[acc27-s1.19.3] In the first worked example, at the end of April the business is owed 75% of April sales, €45,000 (closing debtors). It owes €38,000 for April purchases and €3,000 for April expenses (closing creditors).
+[acc27-s1.20.b] A cash budget is useful because it shows the future position while there is still time to act. Ordinary Level questions ask for two benefits.
+[acc27-s1.20.0] It shows the expected cash surplus or deficit at the end of each month, so management knows which months are tight.
+[acc27-s1.20.1] It lets management arrange a bank overdraft or loan in advance, before it is needed, which is cheaper and easier than finding money in a crisis.
+[acc27-s1.20.2] It shows when the surplus can be invested or used to repay a loan.
+[acc27-s1.20.3] It shows all the expected cash inflows and outflows for the period.
+[acc27-s1.20.4] It shows the effect on cash of a planned purchase such as equipment.
+[acc27-s1.21.b] A cash budget is a tool for decisions. Higher Level questions ask what useful information it gives and what advice follows, and a good answer uses the figures.
+[acc27-s1.21.0] Useful information: the largest deficit and the months it lasts; the month the deficit ends; the surplus at the end of the period; which months cash is tight, for example when a large payment such as equipment falls before the receipts; how much finance is needed and for how long.
+[acc27-s1.21.1] Advice for a shortage: arrange a bank overdraft or short-term loan for the deficit months; lease or hire the equipment instead of buying; ask suppliers for longer credit; delay a payment such as equipment or the start of loan repayments.
+[acc27-s1.21.2] More advice for a shortage: speed up debtors with a shorter credit period or a bigger discount for early payment; encourage more cash sales; ask the owner to invest more capital.
+[acc27-s1.21.3] Advice for a surplus: repay a loan early; invest it in a short-term deposit or in new fixed assets to raise capacity; pay suppliers early to take their discounts; pay a dividend or increase drawings if profit allows.
+[acc27-s1.21.4] Match the advice to the cause. If the deficit was caused by equipment, lease it instead of buying. Name the month and amount of the maximum deficit, and say when it ends.
+[acc27-s1.22.b] A cash budget is only as reliable as the forecasts behind it, and the sales forecast drives most of the receipts. Several factors affect how accurate it is.
+[acc27-s1.22.0] Market research and the opinion of sales staff give direct evidence about what customers will buy.
+[acc27-s1.22.1] Trends and the state of the economy show whether sales are rising or falling.
+[acc27-s1.22.2] The selling price and competition both affect how many units are sold.
+[acc27-s1.22.3] Past sales, or the sales of other outlets, give a starting point for the forecast.
+[acc27-s1.22.4] Whether the product is a luxury or a necessity matters, because luxuries are cut back first when money is tight.

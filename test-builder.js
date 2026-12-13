@@ -821,8 +821,10 @@
   function autoMark(item, text) {
     const marker = root.AnswerMarker;
     const model = item.kind === "recall" ? item.definition : item.model;
-    // Worked maths solutions are steps, not marking points; those stay self-marked.
+    // Worked maths solutions are steps, not marking points; those stay self-marked. So do Accounting
+    // answers laid out as tables (account-table.js): their rows are figures, not points to keyword-match.
     if (!marker || !compact(model) || item.workedSolution || !(item.marks > 0)) return null;
+    if (item.subject === "accounting" && /(^|\n)\s*\|.*\|\s*\n\s*\|.*\|/.test(model)) return null;
     const key = `${item.id}\u0001${item.marks}\u0001${text}`;
     if (autoMarkCache.has(key)) return autoMarkCache.get(key);
     const result = marker.markAnswer({

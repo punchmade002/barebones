@@ -1,0 +1,442 @@
+{
+  "loId": "acc27-s1",
+  "chapterId": "acc27",
+  "subsection": "1. The cash budget",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "What a cash budget is and why a business prepares one",
+      "b": "A business can be profitable and still run out of money, because cash moves at different times from sales and expenses. A cash budget lets management see that coming, month by month, before it happens.",
+      "points": [
+        "A cash budget is a forecast (a plan) of the cash the business expects to receive and to pay out in each future month, or other period. It ends with the cash expected in the bank at each month's end. \"Cash\" means money in the bank and in hand.",
+        "Its purpose is to show in advance the months with a cash surplus (more received than paid) and the months with a cash shortage (more paid than received). Management can then arrange finance, or use the surplus, before the problem arrives.",
+        "It is built from other forecasts: expected sales and purchases (from the sales and purchases budgets, or given in the question), the credit terms (how long customers and suppliers wait to be paid), and the expected wages, expenses and capital items.",
+        "A cash budget is one of the subsidiary budgets (the smaller supporting budgets) that feed the master budget, the overall plan for the business.",
+        "Because it is a forecast, it is only as reliable as the figures behind it. It is not a record of what happened, and its budgeted figures must never be treated as actual ones."
+      ],
+      "tip": "Describe the cash budget as a forecast of future cash. Don't confuse it with a cash flow statement, which records past cash flows and has its own chapter."
+    },
+    {
+      "h": "Cash budget or profit account: when cash actually moves",
+      "b": "The cash budget records cash in the month it moves, not in the month the sale, purchase or expense is made. This is the main difference from the budgeted Trading, Profit and Loss Account.",
+      "points": [
+        "A credit sale made in January and paid in March is a March receipt. A purchase made in February and paid in March is a March payment. The cash budget follows the money, so it uses the month of payment.",
+        "The profit account records sales and expenses in the month they happen, so a credit sale is income at once. It also includes non-cash items. The cash budget records only money moving, in the month it moves.",
+        "This is why net cash is not the profit. The cash budget moves sales and purchases by the credit period, so a profitable business can still have an overdraft.",
+        "Credit sales are received in a later month, not the month of sale. \"Paid two months after sale\" means January sales arrive in March."
+      ],
+      "tip": "When asked why a profitable business can still be overdrawn, give two reasons: credit sales are received in a later month, and equipment and loan repayments are paid in cash but are not expenses in the profit account."
+    },
+    {
+      "h": "What goes in a cash budget and what stays out",
+      "b": "Only items where money really changes hands are entered. Some items in the profit account have no cash movement, and some cash items are never expenses.",
+      "points": [
+        "Never entered, because no cash moves: depreciation, the provision for bad debts and bad debts written off. A question may list these with the expenses as distractions, so leave them out.",
+        "A discount allowed or received is not entered as its own line. Only the cash actually received or paid, after the discount, goes in. A discount allowed to customers lowers the receipt; a discount received from suppliers lowers the payment.",
+        "Entered although not expenses in the profit account: the purchase of fixed assets (the full price when paid), a loan received, the capital part of loan repayments, drawings, dividends, tax paid and cash received from selling fixed assets.",
+        "Equipment is paid in full in the month it is paid. It is not spread over the years like depreciation.",
+        "A loan received or capital introduced by the owner is a receipt, but it is not sales or profit. Loan repayment is a payment, but it is not an expense."
+      ],
+      "tip": "If a question gives depreciation, provision for bad debts or bad debts written off among the expenses, leave them out of the cash budget. Take the cash figure only."
+    },
+    {
+      "h": "The layout of a cash budget",
+      "b": "A cash budget has a fixed layout: months across the page, and receipts, payments and the cash balance down it. Table 1 shows the blank layout, with x standing for an amount.",
+      "table": "| | Month 1 | Month 2 | Month 3 | Month 4 | Total |\n| Receipts | | | | | |\n| Cash sales | x | x | x | x | x |\n| Credit customers | x | x | x | x | x |\n| | --- | --- | --- | --- | --- |\n| **Total receipts** | x | x | x | x | x |\n| Payments | | | | | |\n| Purchases | x | x | x | x | x |\n| Wages | x | x | x | x | x |\n| Expenses | x | x | x | x | x |\n| | --- | --- | --- | --- | --- |\n| **Total payments** | x | x | x | x | x |\n| Net cash | x | x | x | x | x |\n| Opening cash | x | x | x | x | x |\n| | --- | --- | --- | --- | --- |\n| **Closing cash** | x | x | x | x | x |\n| | === | === | === | === | === |",
+      "points": [
+        "Months run across the page, one column per month, with a Total column where the question asks. The Ordinary Level questions ask for the total column for the period.",
+        "Down the page, in this order: Receipts (each line, then Total receipts); Payments (each line, then Total payments); Net cash; Opening cash; Closing cash.",
+        "A loan received can be a line in Receipts, or on its own line below Net cash. Put it in once only. Capital introduced by the owner is treated the same way."
+      ],
+      "tip": "Keep the order of the layout: Receipts, Payments, Net cash, Opening cash, Closing cash. Put a loan received in once only, either in Receipts or on its own line below Net cash."
+    },
+    {
+      "h": "Net cash, opening cash, closing cash and the Total column",
+      "b": "The bottom of the table is where mistakes spread, because each month's closing figure becomes the next month's opening figure. A few fixed rules keep it right.",
+      "points": [
+        "Net cash = Total receipts − Total payments. Closing cash = Opening cash + Net cash, plus any loan received that is shown on its own line below net cash.",
+        "The opening cash of the first month is the bank balance the question gives at the start of the period. The opening cash of every later month is the closing cash of the month before.",
+        "A negative figure, a deficit, is shown in brackets, for example (13,000). A negative closing balance means the bank account is overdrawn: the business would owe the bank that amount. It is not \"zero cash\".",
+        "An overdraft is still carried forward as the next month's negative opening balance, so a later month's deficit adds to it.",
+        "In the Total column, each line is added across. But Opening cash is the first month's opening figure, and Closing cash is the last month's closing figure, because neither can be added across.",
+        "Check on the whole table: opening cash (first month) + total net cash (+ loan) must equal the last closing cash, and every month's opening must equal the month before's closing."
+      ],
+      "tip": "Put the first month's opening figure in, carry each closing balance to the next opening, and check the Total column. Don't add the closing cash across the Total column."
+    },
+    {
+      "h": "Receipts from sales",
+      "b": "Sales are not all received in the month they are made. The credit terms tell you which month's sales arrive in which month's column.",
+      "points": [
+        "Cash sales are received in the month of sale. If a question gives a percentage of sales as cash, for example 25%, take that percentage of each month's sales.",
+        "Credit sales are received after the credit period. If paid one month after sale, this month's receipt is last month's credit sales. If paid two months after sale, it is the credit sales of two months ago.",
+        "If credit customers are split, for example 60% paying one month after sale and 40% two months after, take each percentage of the right month's credit sales. Enter them on separate lines, or add them.",
+        "Opening debtors (money owed by customers at the start) are collected first. When the question gives them with the months they come from, the first months' receipts are those earlier sales, not the budgeted sales.",
+        "Sales in the last month or two of the budget period are not received inside the period. They become closing debtors, which are used in the budgeted balance sheet.",
+        "A discount allowed to cash customers lowers the receipt. Sample: 50% of sales as cash with a 3% discount gives a receipt of 48.5% of sales.",
+        "If part of the credit sales will never be paid, leave that part out of receipts. The bad debt itself, and any provision for bad debts, is not a receipt or a payment."
+      ],
+      "tip": "Don't put January's credit sales in January when they are paid two months later. Collect opening debtors before the budgeted sales, and leave the last months' sales out of receipts."
+    },
+    {
+      "h": "Other receipts and VAT",
+      "b": "Not all cash coming in is from sales. Each other receipt goes in the month it is received, and VAT needs care because the customer pays it with the price.",
+      "points": [
+        "Where sales are given including VAT, the customer pays the full VAT-inclusive amount, so that is the receipt. Where sales are given excluding VAT, add the VAT at the rate stated.",
+        "Sample: sales of €10,000 plus VAT at a sample 10% means €11,000 is received, and €1,000 of it is VAT owed to the tax authority.",
+        "VAT collected is later paid to the tax authority. That is a payment only if the question gives the month.",
+        "Other receipts include a loan received, capital introduced by the owner, the proceeds of selling a fixed asset (the amount received, not its book value or the profit), and interest or rent received."
+      ],
+      "tip": "For a fixed asset sold, enter the cash received, not its book value. Read whether the sales figure already includes VAT before you add any."
+    },
+    {
+      "h": "Purchases, wages and expenses",
+      "b": "Payments follow the same idea as receipts: each cost is entered in the month it is paid, which may be later than the month it was incurred (the month it arose).",
+      "points": [
+        "Cash purchases are paid in the month of purchase. Credit purchases are paid after the credit period received, one or two months after purchase, in the same way as credit sales are received.",
+        "Opening creditors (money owed to suppliers at the start) are paid first. The first month's payment for purchases is last period's purchases, not the budgeted purchases.",
+        "If purchases are on credit \"except €x for cash\" in one month, that month's payment is last month's purchases plus the €x. The next month pays that month's purchases less the €x already paid in cash (table 8).",
+        "A discount received for early payment lowers the payment. Sample: 60% of a month's purchases paid next month less a 3% discount is 58.2% of purchases.",
+        "Wages are paid in the month incurred unless the question says otherwise. If wages change from a stated month, use the new figure from that month.",
+        "Expenses are paid in the month incurred or, if the question says so, in the month after. Then the first month pays the previous month's figure.",
+        "A yearly amount payable monthly is divided by 12. Sample: rent of €36,000 a year is €3,000 a month. A rent increase starts in the month stated and only then.",
+        "A yearly bill paid as a lump sum, such as insurance, is entered in full in the month it is paid."
+      ],
+      "tip": "Divide a yearly rent payable monthly by 12, and start any increase only from the month given. Move purchases to the month paid, after any discount, and don't use the figures from beyond the budget period."
+    },
+    {
+      "h": "Capital items, loans, dividends and tax",
+      "b": "Large one-off payments cause most cash shortages. They are entered in the month they are paid, and loans need separate lines for capital and interest.",
+      "points": [
+        "A fixed asset purchased is entered at the full price in the month it is paid, not as depreciation. If it is paid by instalments, only the instalment falls in each month.",
+        "Loan repayment: the capital repaid is a payment but not an expense. Interest and capital are separate lines.",
+        "Loan interest each month = loan outstanding × annual rate ÷ 12, on the balance the question says to use. Interest falls as the loan is repaid, because the balance gets smaller. Sample: €20,000 at 6% gives 20,000 × 6% ÷ 12 = €100 a month.",
+        "Dividends, tax and drawings are payments in the month they are paid. A dividend proposed but not paid inside the period is not a payment.",
+        "A dividend or tax paid in the period is a cash payment even though it is not an expense in the Trading and Profit and Loss Account."
+      ],
+      "tip": "Work interest on the loan outstanding, so it falls as capital is repaid, and keep the capital repayment on a separate payment line. Leave depreciation out."
+    },
+    {
+      "h": "How to prepare a cash budget",
+      "b": "Preparing a cash budget is a routine. Work each line out first in a workings table, then enter the results, then add up and carry the balances forward.",
+      "points": [
+        "1. List the months across. 2. Work each receipt and payment line in a workings table, one line per source of cash, labelled W1, W2 and so on, and show them. 3. Enter the lines in the budget.",
+        "4. Add Total receipts and Total payments. 5. Find Net cash. 6. Add the opening figure to get closing. 7. Carry closing to the next month's opening. 8. Fill the Total column and check it.",
+        "Show a workings table for each line that needs one: sales received, purchases paid, expenses paid and loan interest. This lets a reader follow where each figure came from.",
+        "Check that opening cash (first month) + total net cash (+ loan) equals the last closing cash, and that every month's opening equals the month before's closing."
+      ],
+      "tip": "Label each working W1, W2 and so on and show it. Put the first month's opening figure in and check the Total column at the end."
+    },
+    {
+      "h": "Worked example, W1: receipts from sales (sample data)",
+      "b": "A shop's cash budget for January to April starts with the money received from sales. Cash at bank on 1 January is €3,000. Sales are December €44,000, January €48,000, February €52,000, March €56,000 and April €60,000. 25% of sales are for cash in the month of sale, and 75% are on credit, paid one month after the sale.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Cash sales (25% of this month's sales) | 12,000 | 13,000 | 14,000 | 15,000 | 54,000 |\n| Credit customers (75% of last month's sales) | 33,000 | 36,000 | 39,000 | 42,000 | 150,000 |\n| | --- | --- | --- | --- | --- |\n| **Total received from sales** | 45,000 | 49,000 | 53,000 | 57,000 | 204,000 |",
+      "points": [
+        "Cash sales are 25% of the month's sales: in January, 25% of 48,000 is 12,000.",
+        "Credit customers are 75% of last month's sales, because they pay one month after the sale. January receives December's credit sales, so the first receipt is 33,000.",
+        "April's sales of 60,000 are not received inside the period. They become closing debtors.",
+        "The Total column adds each line across, and the total received from sales is 204,000."
+      ],
+      "tip": "Use last month's sales for the credit customers line and this month's sales for the cash line. Show the percentages in the labels."
+    },
+    {
+      "h": "Worked example, W2: purchases paid (sample data)",
+      "b": "In the same shop, purchases are December €30,000, January €32,000, February €34,000, March €36,000 and April €38,000. All are on credit, paid one month after purchase. The working moves each month's purchases to the month they are paid.",
+      "table": "| | Dec | Jan | Feb | Mar | Apr |\n| Purchases made in the month | 30,000 | 32,000 | 34,000 | 36,000 | 38,000 |\n| Paid in the month (last month's purchases) | | 30,000 | 32,000 | 34,000 | 36,000 |",
+      "points": [
+        "January pays December's purchases of 30,000, because the first payment is for last period's purchases (the opening creditors).",
+        "April pays March's purchases of 36,000. April's own purchases of 38,000 are not paid inside the period, so they become closing creditors."
+      ],
+      "tip": "The payment for purchases is the purchases figure moved to the month it is paid, not the month it was made."
+    },
+    {
+      "h": "Worked example, W3: other expenses paid (sample data)",
+      "b": "Other expenses in the same shop are December €2,800, then €3,000 a month, paid one month after they are incurred. Again, the working moves each month's figure to the month it is paid.",
+      "table": "| | Dec | Jan | Feb | Mar | Apr |\n| Expenses incurred in the month | 2,800 | 3,000 | 3,000 | 3,000 | 3,000 |\n| Paid in the month (last month's expenses) | | 2,800 | 3,000 | 3,000 | 3,000 |",
+      "points": [
+        "January pays December's expenses of 2,800, because expenses are paid the month after.",
+        "From February the payment is 3,000 a month. April's expenses of 3,000 are unpaid at the end of the period, so they are closing creditors."
+      ],
+      "tip": "Make sure the first month pays the previous month's figure, not that month's own expenses."
+    },
+    {
+      "h": "Worked example: the finished cash budget (sample data)",
+      "b": "Now the workings feed the cash budget. The other data: wages are €9,000 a month, rising to €9,600 from 1 April; rent is €2,000 a month; equipment costing €18,000 is paid in March; depreciation of €1,500 a month is not a cash item; a loan of €20,000 is received on 1 April, with interest at a sample 6% a year paid at the end of April.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Receipts | | | | | |\n| Cash sales | 12,000 | 13,000 | 14,000 | 15,000 | 54,000 |\n| Credit customers | 33,000 | 36,000 | 39,000 | 42,000 | 150,000 |\n| | --- | --- | --- | --- | --- |\n| **Total receipts** | 45,000 | 49,000 | 53,000 | 57,000 | 204,000 |\n| | --- | --- | --- | --- | --- |\n| Payments | | | | | |\n| Purchases | 30,000 | 32,000 | 34,000 | 36,000 | 132,000 |\n| Wages | 9,000 | 9,000 | 9,000 | 9,600 | 36,600 |\n| Rent | 2,000 | 2,000 | 2,000 | 2,000 | 8,000 |\n| Other expenses | 2,800 | 3,000 | 3,000 | 3,000 | 11,800 |\n| Equipment | | | 18,000 | | 18,000 |\n| Loan interest | | | | 100 | 100 |\n| | --- | --- | --- | --- | --- |\n| **Total payments** | 43,800 | 46,000 | 66,000 | 50,700 | 206,500 |\n| | --- | --- | --- | --- | --- |\n| Net cash | 1,200 | 3,000 | (13,000) | 6,300 | (2,500) |\n| Loan received | | | | 20,000 | 20,000 |\n| Opening cash | 3,000 | 4,200 | 7,200 | (5,800) | 3,000 |\n| | --- | --- | --- | --- | --- |\n| **Closing cash** | 4,200 | 7,200 | (5,800) | 20,500 | 20,500 |\n| | === | === | === | === | === |",
+      "points": [
+        "Receipts come from W1, purchases from W2 and other expenses from W3. Wages change to 9,600 from April only, and depreciation is left out because no cash moves.",
+        "March is a deficit month, with net cash of (13,000), because the equipment of 18,000 is paid before the loan arrives.",
+        "The closing figure (5,800) in March is an overdraft. It is carried forward as the April opening figure, shown as (5,800).",
+        "The loan of 20,000 on its own line below net cash is received in April. The interest of 100 is a separate payment: 20,000 × 6% ÷ 12 = 100.",
+        "Check on the Total column: 3,000 + (2,500) + 20,000 = 20,500, which equals the final closing cash."
+      ],
+      "tip": "Check the Total column: opening cash + total net cash + loan must equal the last closing cash. Show W1 to W3 beside the budget."
+    },
+    {
+      "h": "Second example: discounts and two-month credit, receipts (sample data)",
+      "b": "Harder questions split customers and add discounts. Sample rates are used here. Sales are November €20,000, December €25,000, January €30,000, February €40,000, March €35,000 and April €45,000. Cash customers are 50% of sales, less a 3% cash discount, so the receipt is 48.5% of sales. The other 50% are credit customers: 70% pay one month after sale and 30% two months after.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Cash customers (48.5% of this month's sales) | 14,550 | 19,400 | 16,975 | 21,825 | 72,750 |\n| Credit customers, paid after one month (70% of last month's credit sales) | 8,750 | 10,500 | 14,000 | 12,250 | 45,500 |\n| Credit customers, paid after two months (30% of credit sales of two months ago) | 3,000 | 3,750 | 4,500 | 6,000 | 17,250 |\n| | --- | --- | --- | --- | --- |\n| **Total received from sales** | 26,300 | 33,650 | 35,475 | 40,075 | 135,500 |",
+      "points": [
+        "Credit sales by month are November €10,000, December €12,500, January €15,000, February €20,000, March €17,500 and April €22,500.",
+        "January cash customers: 30,000 × 48.5% = 14,550. The discount is built into the percentage, so it is not a separate line.",
+        "January one-month credit: 12,500 × 70% = 8,750, from December credit sales. January two-month credit: 10,000 × 30% = 3,000, from November credit sales.",
+        "The two credit lines are separate because each takes a different month's credit sales."
+      ],
+      "tip": "Take each percentage of the right month's credit sales, and enter the discounted cash figure only, never the discount as a separate line."
+    },
+    {
+      "h": "Second example: purchases with a discount and two-month credit (sample data)",
+      "b": "Payments for purchases can also be split between two credit periods. Purchases are November €18,000, December €20,000, January €22,000, February €26,000, March €24,000 and April €28,000. 60% is paid one month after purchase less a 3% discount, so 58.2% of the month's purchases, and 40% is paid two months after purchase with no discount.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Paid after one month (58.2% of last month's purchases) | 11,640 | 12,804 | 15,132 | 13,968 | 53,544 |\n| Paid after two months (40% of purchases of two months ago) | 7,200 | 8,000 | 8,800 | 10,400 | 34,400 |\n| | --- | --- | --- | --- | --- |\n| **Total paid for purchases** | 18,840 | 20,804 | 23,932 | 24,368 | 87,944 |",
+      "points": [
+        "January, one month: December purchases 20,000 × 58.2% = 11,640. The discount received lowers the payment, so it is taken off before the figure is entered.",
+        "January, two months: November purchases 18,000 × 40% = 7,200. There is no discount on this part."
+      ],
+      "tip": "A discount received lowers the payment. Enter the lower figure and don't show the discount as a separate receipt."
+    },
+    {
+      "h": "Purchases partly for cash in one month (sample data)",
+      "b": "Sometimes a question says purchases are on credit except an amount paid in cash in one month. That cash part is paid at once, so it reduces what is left to pay the month after. Purchases are March €20,000, April €30,000 and May €25,000, all on credit and paid one month after, except €6,000 for cash in April.",
+      "table": "| | Apr | May |\n| Credit purchases of last month paid | 20,000 | 24,000 |\n| Cash purchases in the month | 6,000 | |\n| | --- | --- |\n| **Payment for purchases** | 26,000 | 24,000 |",
+      "points": [
+        "April pays March's credit purchases of 20,000 plus the 6,000 cash purchases, so the payment is 26,000.",
+        "May pays April's credit purchases only: 30,000 − 6,000 = 24,000, because the 6,000 was already paid in April."
+      ],
+      "tip": "Cash purchases in a month reduce the next month's payment for that month's credit purchases. Take the cash part off before you enter May."
+    },
+    {
+      "h": "Opening debtors with two-month credit terms (sample data)",
+      "b": "Opening debtors are the sales not yet received at the start. They are collected before any budgeted sales, so the first months' receipts come from earlier sales. Debtors at 1 January are €70,000 (November sales €38,000 and December sales €32,000). January sales are €40,000 and February €45,000, all on credit and paid two months after the month of sale.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Debtors paid | 38,000 | 32,000 | 40,000 | 45,000 | 155,000 |",
+      "points": [
+        "January receives November's sales and February receives December's sales, because the credit period is two months.",
+        "March receives January's sales and April receives February's. The 40,000 and 45,000 coming in March and April are the sales of the budget period, not \"this month's sales\"."
+      ],
+      "tip": "When the question gives opening debtors, collect them first. Then, with two-month terms, January's sales arrive in March."
+    },
+    {
+      "h": "Loan repayments and interest by month (sample data)",
+      "b": "Loan interest is worked on the balance outstanding, so it changes each month. A loan of €12,000 is received on 1 January at a sample 6% a year. Capital of €1,000 is repaid at the end of each month from February. Interest is paid at the end of each month on the loan outstanding after that month's repayment: balance × 6% ÷ 12 = balance × 0.5%.",
+      "table": "| | Jan | Feb | Mar | Apr | Total |\n| Loan repayment (capital) | | 1,000 | 1,000 | 1,000 | 3,000 |\n| Loan outstanding at the end of the month | 12,000 | 11,000 | 10,000 | 9,000 | |\n| Interest paid | 60 | 55 | 50 | 45 | 210 |",
+      "points": [
+        "January interest is 60 on 12,000. It then falls to 55, 50 and 45 as the balance falls, because the interest is worked on what is still owed.",
+        "In the cash budget, the repayment and the interest are two separate payment lines. The loan received (€12,000 in January) is a receipt."
+      ],
+      "tip": "Work the interest on the loan outstanding and not on the original loan, and give the capital repayment its own line."
+    },
+    {
+      "h": "Linking the cash budget to the budgeted balance sheet",
+      "b": "Ordinary Level questions ask for a budgeted balance sheet alongside the cash budget. The cash budget supplies several of its figures, so you only need to carry them across.",
+      "points": [
+        "Closing cash comes from the cash budget. Closing debtors are the credit sales not yet received, and closing creditors are the purchases not yet paid.",
+        "The equipment bought in the period is added to the fixed assets, because the budget changes the fixed assets. Don't leave the opening fixed assets unchanged.",
+        "Closing stock is the closing figure the question gives, not the opening one.",
+        "In the first worked example, at the end of April the business is owed 75% of April sales, €45,000 (closing debtors). It owes €38,000 for April purchases and €3,000 for April expenses (closing creditors)."
+      ],
+      "tip": "In the budgeted balance sheet, add the equipment bought to the fixed assets and use the closing stock given, not the opening figure."
+    },
+    {
+      "h": "Benefits of a cash budget",
+      "b": "A cash budget is useful because it shows the future position while there is still time to act. Ordinary Level questions ask for two benefits.",
+      "points": [
+        "It shows the expected cash surplus or deficit at the end of each month, so management knows which months are tight.",
+        "It lets management arrange a bank overdraft or loan in advance, before it is needed, which is cheaper and easier than finding money in a crisis.",
+        "It shows when the surplus can be invested or used to repay a loan.",
+        "It shows all the expected cash inflows and outflows for the period.",
+        "It shows the effect on cash of a planned purchase such as equipment."
+      ],
+      "tip": "If asked for two benefits, give two different ones, each in a full sentence."
+    },
+    {
+      "h": "Using the budget: information and advice",
+      "b": "A cash budget is a tool for decisions. Higher Level questions ask what useful information it gives and what advice follows, and a good answer uses the figures.",
+      "points": [
+        "Useful information: the largest deficit and the months it lasts; the month the deficit ends; the surplus at the end of the period; which months cash is tight, for example when a large payment such as equipment falls before the receipts; how much finance is needed and for how long.",
+        "Advice for a shortage: arrange a bank overdraft or short-term loan for the deficit months; lease or hire the equipment instead of buying; ask suppliers for longer credit; delay a payment such as equipment or the start of loan repayments.",
+        "More advice for a shortage: speed up debtors with a shorter credit period or a bigger discount for early payment; encourage more cash sales; ask the owner to invest more capital.",
+        "Advice for a surplus: repay a loan early; invest it in a short-term deposit or in new fixed assets to raise capacity; pay suppliers early to take their discounts; pay a dividend or increase drawings if profit allows.",
+        "Match the advice to the cause. If the deficit was caused by equipment, lease it instead of buying. Name the month and amount of the maximum deficit, and say when it ends."
+      ],
+      "tip": "Name the month and amount of the maximum deficit, say when it ends, and match each piece of advice to its cause. \"Get a loan\" with no figures is too vague."
+    },
+    {
+      "h": "Forecasting sales: what to consider",
+      "b": "A cash budget is only as reliable as the forecasts behind it, and the sales forecast drives most of the receipts. Several factors affect how accurate it is.",
+      "points": [
+        "Market research and the opinion of sales staff give direct evidence about what customers will buy.",
+        "Trends and the state of the economy show whether sales are rising or falling.",
+        "The selling price and competition both affect how many units are sold.",
+        "Past sales, or the sales of other outlets, give a starting point for the forecast.",
+        "Whether the product is a luxury or a necessity matters, because luxuries are cut back first when money is tight."
+      ],
+      "tip": "When asked for factors in forecasting sales, give several different ones, such as market research, the economy, price, competition and luxuries or necessities."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Cash budget",
+      "definition": "A forecast of the cash a business expects to receive and pay out in each future month, ending with the expected bank balance at the end of each month."
+    },
+    {
+      "term": "Cash surplus",
+      "definition": "A month in which more cash is received than paid out."
+    },
+    {
+      "term": "Cash shortage (deficit)",
+      "definition": "A month in which more cash is paid out than received, shown in brackets in the budget."
+    },
+    {
+      "term": "Net cash",
+      "definition": "The difference between total receipts and total payments for a month: Total receipts − Total payments."
+    },
+    {
+      "term": "Opening cash",
+      "definition": "The bank balance at the start of a month; for the first month it is given in the question, and for later months it is the previous month's closing cash."
+    },
+    {
+      "term": "Closing cash",
+      "definition": "The expected bank balance at the end of a month: Opening cash + Net cash (plus any loan received shown below net cash)."
+    },
+    {
+      "term": "Overdraft",
+      "definition": "A negative closing cash balance, shown in brackets, meaning the business would owe the bank that amount."
+    },
+    {
+      "term": "Credit period",
+      "definition": "The time customers or suppliers are given to pay, such as one or two months after the sale or purchase."
+    },
+    {
+      "term": "Opening debtors",
+      "definition": "Money owed by customers at the start of the period, which is collected before the budgeted sales."
+    },
+    {
+      "term": "Opening creditors",
+      "definition": "Money owed to suppliers at the start of the period, which is paid before the budgeted purchases."
+    },
+    {
+      "term": "Closing debtors",
+      "definition": "Credit sales not yet received at the end of the budget period, which go into the budgeted balance sheet."
+    },
+    {
+      "term": "Closing creditors",
+      "definition": "Purchases and expenses not yet paid at the end of the budget period, which go into the budgeted balance sheet."
+    },
+    {
+      "term": "Subsidiary budget",
+      "definition": "A smaller supporting budget, such as the cash budget, that feeds the master budget."
+    },
+    {
+      "term": "Workings",
+      "definition": "The table that shows how each receipt or payment line is worked out, labelled W1, W2 and so on."
+    },
+    {
+      "term": "Non-cash item",
+      "definition": "An item in the profit account where no money moves, such as depreciation, provision for bad debts or bad debts written off; it is never entered in a cash budget."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Net cash: formula",
+      "definition": "Net cash = Total receipts − Total payments."
+    },
+    {
+      "term": "Closing cash: formula",
+      "definition": "Closing cash = Opening cash + Net cash, plus any loan received that is shown on its own line below net cash."
+    },
+    {
+      "term": "Opening cash of each month",
+      "definition": "The first month's opening cash is the bank balance given in the question; every later month's opening cash is the closing cash of the month before."
+    },
+    {
+      "term": "Total column: opening and closing cash",
+      "definition": "Opening cash is the first month's opening figure and closing cash is the last month's closing figure; neither is added across."
+    },
+    {
+      "term": "Check on the whole cash budget",
+      "definition": "Opening cash (first month) + total net cash (+ loan) must equal the last closing cash."
+    },
+    {
+      "term": "Order of the cash budget layout",
+      "definition": "Receipts and Total receipts; Payments and Total payments; Net cash; Opening cash; Closing cash."
+    },
+    {
+      "term": "Credit sales paid two months after sale",
+      "definition": "This month's receipt is the credit sales of two months ago, so January sales arrive in March."
+    },
+    {
+      "term": "Items never in a cash budget",
+      "definition": "Depreciation, provision for bad debts, bad debts written off, and a discount already taken off the figure."
+    },
+    {
+      "term": "Items in a cash budget that are not expenses",
+      "definition": "Purchase of fixed assets, loan received, capital part of loan repayments, drawings, dividends and tax paid, and cash from selling fixed assets."
+    },
+    {
+      "term": "Loan interest per month: formula",
+      "definition": "Interest per month = loan outstanding × annual rate ÷ 12, worked on the balance the question says to use, so it falls as the loan is repaid."
+    },
+    {
+      "term": "Rent of a yearly amount payable monthly",
+      "definition": "Divide the yearly amount by 12; for example, €36,000 a year is €3,000 a month, and a rent increase starts only in the month stated."
+    },
+    {
+      "term": "Purchases with an amount paid in cash in one month",
+      "definition": "That month pays last month's purchases plus the cash amount; the next month pays that month's purchases less the cash amount already paid."
+    },
+    {
+      "term": "Effect of a discount on the cash figure",
+      "definition": "A discount allowed to customers lowers the receipt, and a discount received from suppliers lowers the payment; neither is a separate line."
+    },
+    {
+      "term": "Preparing a cash budget: method",
+      "definition": "List the months; work each line in a workings table; enter the lines; add the totals; find net cash; add opening to get closing; carry closing to the next opening; fill and check the Total column."
+    },
+    {
+      "term": "Where closing items go in the budgeted balance sheet",
+      "definition": "Closing cash comes from the cash budget, closing debtors are credit sales not yet received, closing creditors are purchases not yet paid, and equipment bought is added to the fixed assets."
+    },
+    {
+      "term": "Benefits of a cash budget: list",
+      "definition": "It shows the expected surplus or deficit each month, lets management arrange an overdraft or loan in advance, shows when a surplus can be invested, and shows all expected inflows and outflows."
+    },
+    {
+      "term": "Advice when there is a cash shortage",
+      "definition": "Arrange an overdraft or short-term loan, lease the equipment, ask suppliers for longer credit, delay a payment, speed up debtors, encourage cash sales, or ask the owner to invest more capital."
+    },
+    {
+      "term": "Advice when there is a cash surplus",
+      "definition": "Repay a loan early, invest the surplus, pay suppliers early to take discounts, or pay a dividend or increase drawings if profit allows."
+    },
+    {
+      "term": "Useful information from a cash budget",
+      "definition": "The largest deficit and the months it lasts, the month it ends, the surplus at the end, which months are tight, and how much finance is needed and for how long."
+    },
+    {
+      "term": "Factors in forecasting sales",
+      "definition": "Market research and sales staff opinion, trends and the economy, selling price, competition, past sales or sales of other outlets, and luxury or necessity."
+    },
+    {"term": "Cash budget receipt when sales are given including VAT, and excluding VAT", "definition": "Including VAT: the customer pays the full VAT-inclusive amount, so that is the receipt. Excluding VAT: add the VAT at the rate stated."},
+    {"term": "Cash budget: credit sales that will never be paid", "definition": "That part is not received and is left out of receipts; the bad debt itself, and any provision for bad debts, is not a payment or a receipt."}
+  ],
+  "questions": [
+    {
+      "marks": 40,
+      "prompt": "Prepare a cash budget for July, August and September with a total column, from the data below (sample data). Bank balance on 1 July €5,000. Debtors on 1 July €28,000 (May sales €12,000 and June sales €16,000). Creditors on 1 July €9,000 (June purchases). Expected sales: July €20,000, August €24,000, September €22,000. All sales are on credit and are paid two months after the month of sale. Expected purchases: July €10,000, August €14,000, September €12,000, all on credit and paid one month after the month of purchase. Expenses (paid in the month): July €3,000, August €3,500, September €3,000. Wages €4,000 a month. Rent €18,000 a year, payable monthly. Equipment costing €6,000 is bought for cash in September.",
+      "model": "Workings: W1 receipts: July €12,000 (May sales), August €16,000 (June sales), September €20,000 (July sales). W2 payments for purchases: July €9,000 (June purchases), August €10,000, September €14,000. W3 rent: €18,000 ÷ 12 = €1,500 a month.\n| | Jul | Aug | Sep | Total |\n| Receipts | | | | |\n| Debtors | 12,000 | 16,000 | 20,000 | 48,000 |\n| | --- | --- | --- | --- |\n| **Total receipts** | 12,000 | 16,000 | 20,000 | 48,000 |\n| | --- | --- | --- | --- |\n| Payments | | | | |\n| Purchases | 9,000 | 10,000 | 14,000 | 33,000 |\n| Expenses | 3,000 | 3,500 | 3,000 | 9,500 |\n| Wages | 4,000 | 4,000 | 4,000 | 12,000 |\n| Rent | 1,500 | 1,500 | 1,500 | 4,500 |\n| Equipment | | | 6,000 | 6,000 |\n| | --- | --- | --- | --- |\n| **Total payments** | 17,500 | 19,000 | 28,500 | 65,000 |\n| | --- | --- | --- | --- |\n| Net cash | (5,500) | (3,000) | (8,500) | (17,000) |\n| Opening cash | 5,000 | (500) | (3,500) | 5,000 |\n| | --- | --- | --- | --- |\n| **Closing cash** | (500) | (3,500) | (12,000) | (12,000) |\n| | === | === | === | === |\nCheck: 5,000 + (17,000) = (12,000)."
+    },
+    {
+      "marks": 30,
+      "prompt": "Prepare a cash budget for January to April (sample data). Bank balance on 1 January €10,000. Sales: December €40,000, January €50,000, February €60,000, March €55,000, April €70,000. 30% of sales are for cash, less a 4% cash discount; 70% are on credit and paid one month after the month of sale. Purchases: December €25,000, January €30,000, February €35,000, March €32,000. All are paid one month after purchase, less a 2% discount. Wages €8,000 a month. Fixed overheads €6,000 a month, including €1,000 depreciation. Old equipment is sold in February for €4,000. A loan is being repaid at €1,000 a month from February (capital only).",
+      "model": "Workings: W1 cash sales (30% less 4% = 28.8% of sales): January 14,400; February 17,280; March 15,840; April 20,160. W2 credit customers (70% of last month's sales): January 28,000; February 35,000; March 42,000; April 38,500. W3 purchases paid (98% of last month's purchases): January 24,500; February 29,400; March 34,300; April 31,360. W4 fixed overheads paid: €6,000 − €1,000 depreciation = €5,000 a month.\n| | Jan | Feb | Mar | Apr | Total |\n| Receipts | | | | | |\n| Cash sales | 14,400 | 17,280 | 15,840 | 20,160 | 67,680 |\n| Credit customers | 28,000 | 35,000 | 42,000 | 38,500 | 143,500 |\n| Sale of equipment | | 4,000 | | | 4,000 |\n| | --- | --- | --- | --- | --- |\n| **Total receipts** | 42,400 | 56,280 | 57,840 | 58,660 | 215,180 |\n| | --- | --- | --- | --- | --- |\n| Payments | | | | | |\n| Purchases | 24,500 | 29,400 | 34,300 | 31,360 | 119,560 |\n| Wages | 8,000 | 8,000 | 8,000 | 8,000 | 32,000 |\n| Fixed overheads | 5,000 | 5,000 | 5,000 | 5,000 | 20,000 |\n| Loan repayment | | 1,000 | 1,000 | 1,000 | 3,000 |\n| | --- | --- | --- | --- | --- |\n| **Total payments** | 37,500 | 43,400 | 48,300 | 45,360 | 174,560 |\n| | --- | --- | --- | --- | --- |\n| Net cash | 4,900 | 12,880 | 9,540 | 13,300 | 40,620 |\n| Opening cash | 10,000 | 14,900 | 27,780 | 37,320 | 10,000 |\n| | --- | --- | --- | --- | --- |\n| **Closing cash** | 14,900 | 27,780 | 37,320 | 50,620 | 50,620 |\n| | === | === | === | === | === |\nThe depreciation of €1,000 is not a payment, the equipment is entered at the €4,000 received, and the loan repayment is a payment but not an expense."
+    },
+    {
+      "marks": 10,
+      "prompt": "A cash budget for July to September (sample data) shows an opening bank balance of €5,000; net cash of (5,500) in July, (3,000) in August and (8,500) in September, which includes €6,000 of equipment bought in September; and closing balances of (500), (3,500) and (12,000). Sales are on credit and received two months after the sale; purchases are paid one month after purchase. State what useful information the budget gives the owner and advise the owner.",
+      "model": "The business is overdrawn at the end of every month, and the deficit grows to (12,000) by the end of September. The equipment in September makes the largest monthly outflow. The cause is that sales are collected two months late while purchases are paid after one month. Advice: arrange an overdraft of at least €12,000 before July; ask suppliers for longer credit, or shorten the credit period for debtors; lease the equipment instead of buying it."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline two benefits of preparing a cash budget, and give two reasons why a business could be profitable and still have an overdraft.",
+      "model": "Benefits: it shows the expected cash surplus or deficit at the end of each month, and it lets management arrange a bank overdraft or loan in advance, before it is needed. A profitable business can still have an overdraft because credit sales are received in a later month than the sale, and because equipment and loan repayments are paid in cash but are not expenses in the profit account."
+    }
+  ]
+}

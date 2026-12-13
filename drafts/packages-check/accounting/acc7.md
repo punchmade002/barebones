@@ -1,0 +1,6 @@
+## acc7-s1
+- OK
+
+Checked: F1–F5, S1–S5, E1–E5, M1–M4, C1–C5, B1–B5, K1–K5, R1–R8 (HL), X1–X3 against the job input outline section acc7 §1–§6 and the Chief Examiner's Report paragraphs (CER 2000, 2003, 2006, 2011, 2018). Every worked example (1–6) and practice answer (1–4) recomputed with python3: all sides balance, all carried-down balances and W1/W2/W3 figures agree. [HL] marks: only §6 (R1–R8) is marked, matching the outline's [8.3.3 C7] [HL]. Exam-year claims in "What exams ask" match the outline's Exam line and the paper and scheme texts (2011 HL books of first entry = sales, sales returns, general journal, cash book; 2019 HL Q2 creditors with contra and purpose; 2016 HL limitations). No real business names.
+
+Writer's unsure point (B4, credit balance on debtors control shown as a current liability, debit balance on creditors control shown as a current asset, not netted): no past scheme in pipeline/_data/papers-text/accounting/ states this placement explicitly (grep "credit balance", "debit balance", "current liab", "netted" found nothing on it). Not contradicted by any scheme; the 2025 HL question on opening credit balances and the 2018 HL Balance Sheet use separate current asset and current liability lines. Left as stated, not flagged.

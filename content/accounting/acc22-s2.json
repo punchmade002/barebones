@@ -1,0 +1,193 @@
+{
+  "loId": "acc22-s2",
+  "chapterId": "acc22",
+  "subsection": "2. Calculating the ratios",
+  "syllabusRef": "8.9",
+  "notes": [
+    {
+      "h": "The five groups of ratios and how to lay out a calculation",
+      "b": "Ratios are sorted into five groups according to the question each one answers. Every ratio is then calculated in the same three-step layout, so the working can always be followed.",
+      "points": [
+        "The five groups are: profitability and efficiency ratios; working capital ratios (stock, debtors and creditors); liquidity/solvency ratios; gearing ratios; and investment ratios. All five are required.",
+        "Layout for every ratio: (1) the formula in words, (2) the working with the figures put in, (3) the result with its unit (%, times, days, cent, years, or x : 1). Round to two decimal places.",
+        "Sales, cost of sales, gross profit, net profit, interest and dividends come from the Trading, Profit and Loss Account (and its appropriation of profit).",
+        "Stock, debtors, bank, creditors, capital and loans come from the Balance Sheet.",
+        "Gross profit = sales − cost of sales, and cost of sales = opening stock + purchases − closing stock. Many ratios start from these two lines."
+      ],
+      "tip": "Write the unit (%, times, days, cent) with every result, and finish every step the question needs before you calculate the ratio. Show the formula and the working each time."
+    },
+    {
+      "h": "Capital employed, equity and fixed interest capital",
+      "b": "Several ratios divide by capital employed or by equity, and the gearing ratios use fixed interest capital. You must be able to build each of these from the Balance Sheet.",
+      "points": [
+        "Capital employed = ordinary share capital + preference share capital + reserves (retained profit) + long-term loans (debentures). It equals fixed assets + net current assets (net assets).",
+        "Capital employed is the long-term funds in the business, made up of its components (share capital, reserves and long-term loans). It is not just \"the amount invested\".",
+        "Equity (ordinary shareholders' funds) = ordinary share capital + reserves.",
+        "Fixed interest capital = debentures and other long-term loans + preference share capital. These are the funds on which a fixed rate of interest or dividend must be paid."
+      ],
+      "tip": "If asked to explain capital employed, name its components. Saying it is only the amount invested leaves the answer incomplete."
+    },
+    {
+      "h": "Terms from the accounts",
+      "b": "Ratio questions often ask you to explain a term from the Balance Sheet before you use it. Learn each as a short definition.",
+      "points": [
+        "Depreciation is the loss in value of a fixed asset during the year from wear and tear or the passage of time. A percentage is chosen for the yearly charge.",
+        "Shareholders' funds are the money that belongs to the shareholders, made up of issued share capital and retained profit (reserves).",
+        "Intangible fixed assets have a value but cannot be seen or touched. Examples are goodwill and patents.",
+        "Debentures are long-term loans carrying a fixed annual rate of interest, repaid in full in a stated year and sometimes secured on fixed assets. The interest is paid whether or not there is a profit.",
+        "Trade debtors are customers who bought goods on credit and owe the business money. They are a current asset.",
+        "A preference dividend is a dividend at a fixed rate paid to preference shareholders, who are paid before ordinary shareholders. An ordinary dividend is the part of the profit paid to the ordinary shareholders, who own the company, and it can be more or less each year."
+      ],
+      "tip": "When asked to explain an ordinary dividend, refer to profit and to the ordinary shareholders. Preference dividend and return on capital employed also need a full explanation, not just their names."
+    },
+    {
+      "h": "The sample company: Trading, Profit and Loss Account",
+      "b": "One sample company is used for every calculation below. All figures are sample data, written for these notes. It has 40 employees and 400,000 ordinary shares of €1 each, with a market price of €3.00 a share (300 cent).",
+      "points": [
+        "Credit sales are €730,000 and cash sales €70,000, which gives sales of €800,000. Purchases are €500,000, of which credit purchases are €365,000.",
+        "Cost of sales = opening stock 50,000 + purchases 500,000 − closing stock 70,000 = 480,000. Gross profit = 800,000 − 480,000 = 320,000.",
+        "Operating profit is gross profit less operating expenses: 320,000 − 200,000 = 120,000. Debenture interest of 8,000 is 8% of the 100,000 debentures, and it leaves a net profit of 112,000.",
+        "The preference dividend of 3,000 is 6% of the 50,000 preference shares. It comes off before the ordinary shareholders, leaving earnings for ordinary shareholders of 109,000.",
+        "The ordinary dividend of 36,000 leaves retained profit for the year of 73,000, which is the final total."
+      ],
+      "table": "| | € | € |\n| Sales | | 800,000 |\n| Opening stock | 50,000 | |\n| Add purchases | 500,000 | |\n| | --- | |\n| Goods available for sale | 550,000 | |\n| Less closing stock | (70,000) | |\n| | --- | |\n| Cost of sales | | 480,000 |\n| | | --- |\n| Gross profit | | 320,000 |\n| Less operating expenses | | (200,000) |\n| | | --- |\n| Operating profit | | 120,000 |\n| Less debenture interest | | (8,000) |\n| | | --- |\n| Net profit | | 112,000 |\n| Less preference dividend | | (3,000) |\n| | | --- |\n| Earnings for ordinary shareholders | | 109,000 |\n| Less ordinary dividend | | (36,000) |\n| | | --- |\n| Retained profit for the year | | 73,000 |\n| | | === |"
+    },
+    {
+      "h": "The sample company: Balance Sheet",
+      "b": "The same sample company's Balance Sheet gives the figures for the working capital, liquidity and gearing ratios. All figures are sample data.",
+      "points": [
+        "Total fixed assets are 450,000 + 150,000 = 600,000. Total current assets are 70,000 + 80,000 + 30,000 = 180,000.",
+        "Current liabilities are creditors 45,000 + accrued expenses 6,000 + proposed dividends 39,000 = 90,000. The proposed dividends are the 3,000 preference dividend plus the 36,000 ordinary dividend.",
+        "Net current assets = 180,000 − 90,000 = 90,000. Adding fixed assets gives net assets (capital employed) of 690,000.",
+        "Shareholders' funds = 50,000 + 400,000 + 140,000 = 590,000. Adding the 100,000 debentures gives 690,000, which equals net assets.",
+        "Fixed interest capital = 100,000 + 50,000 = 150,000. Equity = 400,000 + 140,000 = 540,000."
+      ],
+      "table": "| | € | € |\n| Property | 450,000 | |\n| Equipment | 150,000 | |\n| | --- | |\n| Total fixed assets | | 600,000 |\n| Stock | 70,000 | |\n| Debtors | 80,000 | |\n| Bank | 30,000 | |\n| | --- | |\n| Total current assets | 180,000 | |\n| Creditors | (45,000) | |\n| Accrued expenses | (6,000) | |\n| Proposed dividends | (39,000) | |\n| | --- | |\n| Net current assets | | 90,000 |\n| | | --- |\n| Net assets (capital employed) | | 690,000 |\n| | | === |\n| 6% preference share capital | 50,000 | |\n| Ordinary share capital | 400,000 | |\n| Retained profit | 140,000 | |\n| | --- | |\n| Shareholders' funds | | 590,000 |\n| 8% debentures | | 100,000 |\n| | | --- |\n| Financed: capital employed | | 690,000 |\n| | | === |"
+    },
+    {
+      "h": "Group 1: profitability and efficiency ratios",
+      "b": "These ratios show how much profit the business makes from its sales and its funds, and how hard its assets and staff work. Each result below uses the sample company's figures.",
+      "points": [
+        "Return on capital employed (ROCE) = (net profit + interest) ÷ capital employed × 100. Interest is added back because the return is on all the long-term capital, including the lenders'. Working: (112,000 + 8,000) ÷ 690,000 × 100 = 17.39%.",
+        "Gross margin = gross profit ÷ sales × 100 = 320,000 ÷ 800,000 × 100 = 40.00%. Net margin = net profit ÷ sales × 100 = 112,000 ÷ 800,000 × 100 = 14.00%.",
+        "Mark-up on cost = gross profit ÷ cost of sales × 100 = 320,000 ÷ 480,000 × 100 = 66.67%. Margin is on sales and mark-up is on cost, so a 40% margin is a 66.67% mark-up.",
+        "Expenses to sales = expenses ÷ sales × 100 (a named expense or the total of the expenses) = 200,000 ÷ 800,000 × 100 = 25.00%.",
+        "Sales to fixed assets, sales to current assets and sales to net current assets show how many euro of sales each euro of those assets produces: 1.33, 4.44 and 8.89 times.",
+        "Employment ratios: profit per employee = net profit ÷ employees = €2,800, and sales per employee = sales ÷ employees = €20,000, both over 40 employees."
+      ],
+      "table": "| Ratio | Formula | Working | Result |\n| Return on capital employed | (net profit + interest) ÷ capital employed × 100 | (112,000 + 8,000) ÷ 690,000 × 100 | 17.39% |\n| Gross margin | gross profit ÷ sales × 100 | 320,000 ÷ 800,000 × 100 | 40.00% |\n| Net margin | net profit ÷ sales × 100 | 112,000 ÷ 800,000 × 100 | 14.00% |\n| Mark-up on cost | gross profit ÷ cost of sales × 100 | 320,000 ÷ 480,000 × 100 | 66.67% |\n| Expenses to sales | expenses ÷ sales × 100 | 200,000 ÷ 800,000 × 100 | 25.00% |\n| Sales to fixed assets | sales ÷ fixed assets | 800,000 ÷ 600,000 | 1.33 times |\n| Sales to current assets | sales ÷ current assets | 800,000 ÷ 180,000 | 4.44 times |\n| Sales to net current assets | sales ÷ net current assets | 800,000 ÷ 90,000 | 8.89 times |\n| Profit per employee | net profit ÷ employees | 112,000 ÷ 40 | €2,800 |\n| Sales per employee | sales ÷ employees | 800,000 ÷ 40 | €20,000 |",
+      "tip": "Keep margin and mark-up apart: margin divides by sales, mark-up divides by cost of sales. Mark-up on cost and finding the opening stock figure were found difficult in Ordinary Level answers."
+    },
+    {
+      "h": "Group 2: working capital ratios",
+      "b": "Working capital ratios show how quickly stock turns into sales and how long customers and suppliers take to settle. Debtors and creditors periods use credit figures only, because only credit transactions create a debt.",
+      "points": [
+        "Stock turnover = cost of sales ÷ average stock, in times. Average stock = (opening stock + closing stock) ÷ 2 = (50,000 + 70,000) ÷ 2 = 60,000, so 480,000 ÷ 60,000 = 8 times.",
+        "Debtors collection period (period of credit given to debtors) = debtors ÷ credit sales × 365 = 80,000 ÷ 730,000 × 365 = 40 days. Use × 12 if the question asks for months.",
+        "Creditors collection period (period of credit received from creditors) = creditors ÷ credit purchases × 365 = 45,000 ÷ 365,000 × 365 = 45 days.",
+        "Use credit sales and credit purchases, not total sales or total purchases. Cash sales and cash purchases are paid for at once, so they never create a debtor or creditor."
+      ],
+      "table": "| Ratio | Formula | Working | Result |\n| Stock turnover | cost of sales ÷ average stock | 480,000 ÷ 60,000 (average stock = (50,000 + 70,000) ÷ 2 = 60,000) | 8 times |\n| Debtors collection period | debtors ÷ credit sales × 365 | 80,000 ÷ 730,000 × 365 | 40 days |\n| Creditors collection period | creditors ÷ credit purchases × 365 | 45,000 ÷ 365,000 × 365 | 45 days |",
+      "tip": "Check the question for credit sales and credit purchases before you calculate a period. Using total sales or total purchases gives the wrong answer."
+    },
+    {
+      "h": "Working backwards from a given ratio",
+      "b": "Some questions give you a ratio and ask for a missing figure. You reverse the formula, then use the result in the next step. The sample company is used again.",
+      "points": [
+        "Cash sales = total sales − credit sales. Credit sales come from the debtors period: 80,000 × 365 ÷ 40 = 730,000, so cash sales are 800,000 − 730,000 = 70,000.",
+        "Cash purchases = total purchases − credit purchases, found in the same way from the creditors period.",
+        "Opening stock = (average stock × 2) − closing stock. Average stock comes from the stock turnover: 480,000 ÷ 8 = 60,000, so opening stock = (60,000 × 2) − 70,000 = 50,000.",
+        "Doubling the average stock matters because average stock is half of (opening + closing), so the doubled figure is opening plus closing."
+      ],
+      "table": "| Step | Working | Result |\n| Credit sales from the debtors period (40 days) | 80,000 × 365 ÷ 40 | 730,000 |\n| Cash sales | 800,000 − 730,000 | 70,000 |\n| Average stock from the stock turnover (8 times) | 480,000 ÷ 8 | 60,000 |\n| Opening stock | (60,000 × 2) − 70,000 | 50,000 |",
+      "tip": "Always finish the steps: knowing the formula is not enough if you stop before the cash sales or the cash purchases are found. Remember to multiply the average stock by 2 when finding opening stock."
+    },
+    {
+      "h": "Groups 3 and 4: liquidity and gearing ratios",
+      "b": "Liquidity ratios ask whether the firm can pay its short-term debts. Gearing ratios ask how much of the long-term funding is fixed interest capital, and whether the interest can be paid.",
+      "points": [
+        "Current ratio = current assets : current liabilities = 180,000 : 90,000 = 2 : 1. The ideal figure used is 2 : 1.",
+        "Acid test (quick asset) ratio = (current assets − closing stock) : current liabilities = (180,000 − 70,000) : 90,000 = 110,000 : 90,000 = 1.22 : 1. The ideal is 1 : 1.",
+        "Closing stock comes out of the acid test because stock cannot be turned into cash quickly.",
+        "Fixed interest capital to total capital = fixed interest capital ÷ capital employed × 100 = 150,000 ÷ 690,000 × 100 = 21.74%. Below 50% is lowly geared and above 50% is highly geared.",
+        "Fixed interest capital to equity capital = fixed interest capital ÷ equity × 100 = 150,000 ÷ 540,000 × 100 = 27.78%. Below 100% is lowly geared and above 100% is highly geared. This is also called debt to equity.",
+        "Interest cover = net profit before interest ÷ interest, in times. With net profit stated after interest, it is (net profit + interest) ÷ interest = 120,000 ÷ 8,000 = 15 times."
+      ],
+      "table": "| Ratio | Formula | Working | Result |\n| Current ratio | current assets : current liabilities | 180,000 : 90,000 | 2 : 1 |\n| Acid test ratio | (current assets − closing stock) : current liabilities | (180,000 − 70,000) : 90,000 = 110,000 : 90,000 | 1.22 : 1 |\n| Fixed interest capital to total capital | fixed interest capital ÷ capital employed × 100 | 150,000 ÷ 690,000 × 100 | 21.74% |\n| Fixed interest capital to equity capital | fixed interest capital ÷ equity × 100 | 150,000 ÷ 540,000 × 100 | 27.78% |\n| Interest cover | (net profit + interest) ÷ interest | 120,000 ÷ 8,000 | 15 times |",
+      "tip": "For the acid test, take the closing stock out of current assets first; using current assets as in the current ratio is a mistake. For interest cover, use profit before interest, not profit after it."
+    },
+    {
+      "h": "Group 5: investment ratios",
+      "b": "Investment ratios look at the business from the point of view of an ordinary shareholder: what each share earns, what it pays out, and what it costs to buy. Share prices and EPS are in cent, so put both in cent before dividing. Market price here is 300 cent.",
+      "points": [
+        "Earnings per share (EPS) = (net profit − preference dividend) ÷ number of ordinary shares × 100 = 109,000 ÷ 400,000 × 100 = 27.25 cent. The preference dividend comes off first because it is not available to the ordinary shareholders.",
+        "Dividend per share (DPS) = ordinary dividend ÷ number of ordinary shares × 100 = 36,000 ÷ 400,000 × 100 = 9 cent. The preference dividend is not taken off here, because it is not in the ordinary dividend.",
+        "Price earnings ratio (P/E) = market price ÷ EPS = 300 ÷ 27.25 = 11.01 years, the years of current earnings needed to recover the price of a share. Period to recover the price from dividends = market price ÷ DPS = 300 ÷ 9 = 33.33 years.",
+        "Dividend yield = DPS ÷ market price × 100 = 9 ÷ 300 × 100 = 3.00%. Use the ordinary dividend only, not the total dividend.",
+        "Dividend cover = (net profit − preference dividend) ÷ ordinary dividend = 109,000 ÷ 36,000 = 3.03 times. It can also be found as EPS ÷ DPS.",
+        "Dividend payout ratio = ordinary dividend ÷ (net profit − preference dividend) × 100 = 36,000 ÷ 109,000 × 100 = 33.03%, the part of the earnings paid out. It can also be found as DPS ÷ EPS × 100.",
+        "Payout and dividend cover are two views of the same figures: the more of the earnings that is paid out, the lower the cover."
+      ],
+      "table": "| Ratio | Formula | Working | Result |\n| Earnings per share | (net profit − preference dividend) ÷ ordinary shares × 100 | 109,000 ÷ 400,000 × 100 | 27.25 cent |\n| Dividend per share | ordinary dividend ÷ ordinary shares × 100 | 36,000 ÷ 400,000 × 100 | 9 cent |\n| Price earnings ratio | market price ÷ earnings per share | 300 ÷ 27.25 | 11.01 years |\n| Period to recover price from dividends | market price ÷ dividend per share | 300 ÷ 9 | 33.33 years |\n| Dividend yield | dividend per share ÷ market price × 100 | 9 ÷ 300 × 100 | 3.00% |\n| Dividend cover | (net profit − preference dividend) ÷ ordinary dividend | 109,000 ÷ 36,000 | 3.03 times |\n| Dividend payout ratio | ordinary dividend ÷ (net profit − preference dividend) × 100 | 36,000 ÷ 109,000 × 100 | 33.03% |",
+      "tip": "Take the preference dividend off earnings for EPS, cover and payout. Use the ordinary dividend only for yield. Use EPS for P/E but DPS for the dividend payback. Put the market price in cent. Where two years are asked, show the working."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Depreciation", "definition": "The loss in value of a fixed asset during the year from wear and tear or the passage of time, charged as a chosen percentage each year." },
+    { "term": "Shareholders' funds", "definition": "The money that belongs to the shareholders, made up of issued share capital and retained profit (reserves)." },
+    { "term": "Intangible fixed assets", "definition": "Assets that have a value but cannot be seen or touched, such as goodwill and patents." },
+    { "term": "Debentures", "definition": "Long-term loans carrying a fixed annual rate of interest, repaid in full in a stated year, which may be secured on fixed assets; the interest is paid whether or not there is a profit." },
+    { "term": "Trade debtors", "definition": "Customers who bought goods on credit and owe the business money; a current asset." },
+    { "term": "Preference dividend", "definition": "A dividend at a fixed rate paid to preference shareholders, who are paid before the ordinary shareholders." },
+    { "term": "Ordinary dividend", "definition": "The part of the profit paid to the ordinary shareholders, who own the company, which can be more or less each year." },
+    { "term": "Capital employed", "definition": "The long-term funds in the business, made up of ordinary share capital, preference share capital, reserves and long-term loans; it equals fixed assets plus net current assets." },
+    { "term": "Equity", "definition": "The ordinary shareholders' funds: ordinary share capital plus reserves." },
+    { "term": "Fixed interest capital", "definition": "Debentures and other long-term loans plus preference share capital." },
+    { "term": "Return on capital employed (ROCE)", "definition": "The profit made on all the long-term capital in the business, found as (net profit + interest) ÷ capital employed × 100." },
+    { "term": "Stock turnover", "definition": "The number of times the stock is sold in a year, found as cost of sales ÷ average stock." },
+    { "term": "Acid test ratio", "definition": "A liquidity ratio that leaves closing stock out of current assets, because stock cannot be turned into cash quickly." },
+    { "term": "Gearing", "definition": "How much of a company's long-term funding is fixed interest capital; below 50% of capital employed is lowly geared and above 50% is highly geared." },
+    { "term": "Interest cover", "definition": "The number of times profit before interest covers the interest to be paid." },
+    { "term": "Price earnings ratio (P/E)", "definition": "The market price of a share divided by its EPS, giving the years of current earnings needed to recover the price of the share." }
+  ],
+  "factCards": [
+    { "term": "Layout for every ratio", "definition": "The formula in words, the working with the figures, and the result with its unit; round to two decimal places." },
+    { "term": "Return on capital employed formula", "definition": "(net profit + interest) ÷ capital employed × 100." },
+    { "term": "Gross margin and net margin formulas", "definition": "Gross margin = gross profit ÷ sales × 100; net margin = net profit ÷ sales × 100." },
+    { "term": "Mark-up on cost formula", "definition": "Gross profit ÷ cost of sales × 100; margin is on sales and mark-up is on cost." },
+    { "term": "Cost of sales and gross profit", "definition": "Cost of sales = opening stock + purchases − closing stock; gross profit = sales − cost of sales." },
+    { "term": "Stock turnover and average stock", "definition": "Stock turnover = cost of sales ÷ average stock (times); average stock = (opening stock + closing stock) ÷ 2." },
+    { "term": "Debtors collection period formula", "definition": "Debtors ÷ credit sales × 365 (days), or × 12 for months; use credit sales only." },
+    { "term": "Creditors collection period formula", "definition": "Creditors ÷ credit purchases × 365 (days); use credit purchases only." },
+    { "term": "Finding cash sales and opening stock", "definition": "Cash sales = total sales − credit sales; opening stock = (average stock × 2) − closing stock." },
+    { "term": "Current ratio and acid test formulas", "definition": "Current ratio = current assets : current liabilities (ideal 2 : 1); acid test = (current assets − closing stock) : current liabilities (ideal 1 : 1)." },
+    { "term": "Two gearing ratios and their cut-offs", "definition": "Fixed interest capital ÷ capital employed × 100 (below 50% lowly geared); fixed interest capital ÷ equity × 100 (below 100% lowly geared)." },
+    { "term": "Interest cover formula", "definition": "Net profit before interest ÷ interest (times); with net profit after interest, (net profit + interest) ÷ interest." },
+    { "term": "Earnings per share and dividend per share formulas", "definition": "EPS = (net profit − preference dividend) ÷ ordinary shares, in cent; DPS = ordinary dividend ÷ ordinary shares, in cent." },
+    { "term": "P/E and dividend yield formulas", "definition": "P/E = market price ÷ EPS (years); dividend yield = DPS ÷ market price × 100, using the ordinary dividend only." },
+    { "term": "Dividend cover and payout formulas", "definition": "Cover = (net profit − preference dividend) ÷ ordinary dividend, or EPS ÷ DPS; payout = ordinary dividend ÷ (net profit − preference dividend) × 100, or DPS ÷ EPS × 100." },
+    { "term": "Sales to assets ratios", "definition": "Sales ÷ fixed assets, sales ÷ current assets and sales ÷ net current assets, each in times; they show the sales produced by each euro of those assets." },
+    { "term": "Employment ratios", "definition": "Profit per employee = net profit ÷ employees; sales per employee = sales ÷ employees; both are euro figures." },
+    { "term": "Units for investment ratios", "definition": "Share prices and EPS are in cent, so put both in cent before dividing." },
+    { "term": "The five groups of ratios (all five are required)", "definition": "Profitability and efficiency ratios; working capital ratios; liquidity/solvency ratios; gearing ratios; investment ratios." },
+    { "term": "Which statement each ratio figure comes from", "definition": "Sales, cost of sales, gross profit, net profit, interest and dividends come from the Trading, Profit and Loss Account; stock, debtors, bank, creditors, capital and loans come from the Balance Sheet." },
+    { "term": "Expenses to sales formula", "definition": "Expenses ÷ sales × 100, using a named expense or the total of the expenses." }
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "Calculate (a) gross margin, (b) net margin, (c) debtors collection period, (d) creditors collection period, (e) stock turnover, (f) acid test ratio and (g) return on capital employed. Data (sample): sales €600,000 (credit sales €450,000); cost of sales €360,000; net profit €96,000 after debenture interest of €9,000; opening stock €38,000; closing stock €42,000; debtors €45,000; creditors €24,000; credit purchases €292,000; bank €33,000; accrued expenses €6,000; proposed dividend €30,000; capital employed €700,000.",
+      "model": "Workings: W1 gross profit = 600,000 − 360,000 = 240,000. W2 average stock = (38,000 + 42,000) ÷ 2 = 40,000. W3 current assets = 42,000 + 45,000 + 33,000 = 120,000. W4 current liabilities = 24,000 + 6,000 + 30,000 = 60,000.\n| Ratio | Formula | Working | Result |\n| (a) Gross margin | gross profit ÷ sales × 100 | 240,000 ÷ 600,000 × 100 | 40.00% |\n| (b) Net margin | net profit ÷ sales × 100 | 96,000 ÷ 600,000 × 100 | 16.00% |\n| (c) Debtors collection period | debtors ÷ credit sales × 365 | 45,000 ÷ 450,000 × 365 | 36.5 days |\n| (d) Creditors collection period | creditors ÷ credit purchases × 365 | 24,000 ÷ 292,000 × 365 | 30 days |\n| (e) Stock turnover | cost of sales ÷ average stock | 360,000 ÷ 40,000 | 9 times |\n| (f) Acid test ratio | (current assets − closing stock) : current liabilities | (120,000 − 42,000) : 60,000 = 78,000 : 60,000 | 1.30 : 1 |\n| (g) Return on capital employed | (net profit + interest) ÷ capital employed × 100 | (96,000 + 9,000) ÷ 700,000 × 100 | 15.00% |"
+    },
+    {
+      "marks": 30,
+      "prompt": "Calculate (a) earnings per share, (b) dividend per share, (c) price earnings ratio, (d) dividend yield, (e) dividend cover, (f) dividend payout ratio, (g) fixed interest capital to total capital and to equity capital, (h) interest cover and (i) return on capital employed. Data (sample): net profit €87,000 after debenture interest of €12,000 (8% debentures €150,000); 5% preference shares €60,000; ordinary share capital €300,000 in €1 shares; reserves €140,000; ordinary dividend €30,000; market price €2.50.",
+      "model": "Workings: W1 preference dividend = 5% × 60,000 = 3,000. W2 earnings for ordinary shareholders = 87,000 − 3,000 = 84,000. W3 fixed interest capital = 150,000 + 60,000 = 210,000. W4 equity = 300,000 + 140,000 = 440,000. W5 capital employed = 60,000 + 300,000 + 140,000 + 150,000 = 650,000. W6 net profit before interest = 87,000 + 12,000 = 99,000.\n| Ratio | Formula | Working | Result |\n| (a) Earnings per share | (net profit − preference dividend) ÷ ordinary shares × 100 | 84,000 ÷ 300,000 × 100 | 28 cent |\n| (b) Dividend per share | ordinary dividend ÷ ordinary shares × 100 | 30,000 ÷ 300,000 × 100 | 10 cent |\n| (c) Price earnings ratio | market price ÷ earnings per share | 250 ÷ 28 | 8.93 years |\n| (d) Dividend yield | dividend per share ÷ market price × 100 | 10 ÷ 250 × 100 | 4.00% |\n| (e) Dividend cover | (net profit − preference dividend) ÷ ordinary dividend | 84,000 ÷ 30,000 | 2.8 times |\n| (f) Dividend payout ratio | ordinary dividend ÷ (net profit − preference dividend) × 100 | 30,000 ÷ 84,000 × 100 | 35.71% |\n| (g) Fixed interest capital to total capital | fixed interest capital ÷ capital employed × 100 | 210,000 ÷ 650,000 × 100 | 32.31% |\n| (g) Fixed interest capital to equity capital | fixed interest capital ÷ equity × 100 | 210,000 ÷ 440,000 × 100 | 47.73% |\n| (h) Interest cover | (net profit + interest) ÷ interest | 99,000 ÷ 12,000 | 8.25 times |\n| (i) Return on capital employed | (net profit + interest) ÷ capital employed × 100 | 99,000 ÷ 650,000 × 100 | 15.23% |"
+    },
+    {
+      "marks": 10,
+      "prompt": "Cash sales and opening stock are not given. Use the ratios to find them. Data (sample): total sales €500,000; debtors €60,000; the debtors collection period is 73 days; cost of sales €420,000; stock turnover 7 times; closing stock €66,000.",
+      "model": "Credit sales come from the debtors period, cash sales are the rest of the sales, and opening stock comes from the average stock.\n| Step | Working | Result |\n| Credit sales | 60,000 × 365 ÷ 73 | 300,000 |\n| Cash sales | 500,000 − 300,000 | 200,000 |\n| Average stock | 420,000 ÷ 7 | 60,000 |\n| Opening stock | (60,000 × 2) − 66,000 | 54,000 |"
+    }
+  ]
+}

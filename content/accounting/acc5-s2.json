@@ -1,0 +1,310 @@
+{
+  "loId": "acc5-s2",
+  "chapterId": "acc5",
+  "subsection": "2. Disposals, additions and revaluation",
+  "syllabusRef": "8.3.1",
+  "notes": [
+    {
+      "h": "Additions to fixed assets",
+      "b": "A business often buys a new fixed asset part-way through the year. The purchase goes to the asset account, not to purchases, and the asset starts to depreciate straight away.",
+      "points": [
+        "A fixed asset bought during the year is debited to the asset account at its cost, on the date of purchase, and credited to Bank (or to creditors if it was bought on credit). It is capital expenditure, so it is never entered in the Purchases Account.",
+        "The cost of the asset includes delivery and installation costs, and the cost of a modification that increases the asset's productivity. The new total cost is carried down at the end of the year.",
+        "Depreciation on the addition starts in the year of purchase: a full year's charge, or part of a year from the date of purchase, as the policy in the question states.",
+        "With a trade-in, the new asset is debited at its full cost. The trade-in allowance on the old asset is a credit in the disposal account (part of its proceeds), and the bank payment for the balance is the credit to Bank.",
+        "Example (sample data): a new vehicle has a price of €30,000 and delivery costs of €500, so its cost is €30,500. The old vehicle is traded in at an allowance of €8,000 and the balance, €22,500, is paid by cheque.",
+        "In the vehicles account debit the new vehicle at 30,500. In the disposal account credit the trade-in allowance 8,000 (with the accumulated depreciation of the old vehicle). Credit Bank 22,500."
+      ],
+      "tip": "A van or building is never part of purchases. Entering it there gave a wrong purchases figure in past papers, so debit the asset account and credit Bank."
+    },
+    {
+      "h": "Ways an asset leaves the business",
+      "b": "Selling is not the only way an asset is disposed of. Whatever the route, the business records what it received, and that amount is the proceeds.",
+      "points": [
+        "An asset can be disposed of by sale for cash or on credit, by being scrapped (sold to a scrap dealer, or for nothing), by being destroyed or damaged beyond use with the insurance company paying a claim, or by being traded in against a new asset.",
+        "The proceeds are whatever the business receives for the asset: the sale price (bank), the scrap price, the insurance payment or the trade-in allowance. The proceeds can be zero.",
+        "An insurance payment on a destroyed asset and an allowance from a scrap dealer are credited in the disposal account in the same way as a sale price, each on its own line."
+      ]
+    },
+    {
+      "h": "The disposal account",
+      "b": "An asset is usually sold for a price that differs from its net book value. A disposal account is opened to bring together the asset's cost, its depreciation and the proceeds, so the profit or loss on the sale shows as the balancing figure.",
+      "points": [
+        "Entries, each dated with the date of disposal: (1) debit the disposal account with the cost of the asset sold, crediting the asset account.",
+        "(2) Credit the disposal account with the accumulated depreciation on that asset up to the date of disposal, debiting the Provision for Depreciation Account.",
+        "(3) Credit the disposal account with the proceeds (Bank, Insurance or Trade-in), debiting Bank or the other account.",
+        "The balancing figure is the profit or loss on disposal. If the credit side is smaller, the difference is a loss, written on the credit side as \"Profit and Loss\".",
+        "Check by net book value: NBV at disposal = cost − accumulated depreciation to the date of disposal. Proceeds greater than NBV is a profit; proceeds less than NBV is a loss; proceeds equal to NBV is neither (the account then balances without a transfer)."
+      ],
+      "tip": "There was a complete reversal of the disposal account in past papers. Debit the cost, and credit the accumulated depreciation and the proceeds; check each entry against these three rules."
+    },
+    {
+      "h": "Profit or loss on disposal and the layout of the three accounts",
+      "b": "The balancing figure is not left in the disposal account. It is moved to the Profit and Loss Account, and the asset and provision accounts are updated so they show only the assets still held.",
+      "points": [
+        "The profit or loss is transferred to the Profit and Loss Account: a profit on disposal is added as income; a loss on disposal is deducted as an expense. It is not part of sales and not part of the depreciation charge.",
+        "An asset scrapped for nothing (or destroyed with no claim) has proceeds of nil, so the loss on disposal equals the NBV (the cost less the accumulated depreciation).",
+        "Layout: the disposal account in T-form, dated; then the updated asset account (the cost debited to disposal on the credit side) and the updated provision account (the accumulated depreciation of the asset sold on the debit side).",
+        "Every disposal has a profit or loss to the Profit and Loss Account. A loss or profit left out of the Profit and Loss Account, or put in the wrong place, was a common error."
+      ],
+      "tip": "A profit on disposal is on the debit side of the disposal account and a loss on the credit side: the balancing figure goes on the side that is smaller. Don't forget to transfer it to the Profit and Loss Account."
+    },
+    {
+      "h": "Depreciation up to the date of disposal",
+      "b": "To find the profit or loss you need the accumulated depreciation on the asset sold. How you find it depends on the policy for the year of disposal, or on a net book value the question gives.",
+      "points": [
+        "If depreciation runs from purchase to disposal: accumulated depreciation on the asset sold = depreciation to the start of the year (from the opening provision) + the part-year charge to the date of disposal, in months.",
+        "If the policy is a full year's depreciation in the year of acquisition and none in the year of disposal, the accumulated depreciation on the asset sold is the amount at the start of the year, and there is no charge for the year of disposal.",
+        "If the question gives the net book value at the date of sale, accumulated depreciation on the asset = cost − net book value given.",
+        "Example (sample data): an asset cost €60,000 and its book value at the date of sale was €38,000. Accumulated depreciation = 60,000 − 38,000 = 22,000. If it was sold for €30,000 the loss is 38,000 − 30,000 = 8,000.",
+        "The part-year charge up to the date of sale is part of the year's total charge to the Profit and Loss Account. It is credited to the provision account with the rest, and then the sold asset's accumulated depreciation is debited out.",
+        "After a disposal the asset account and the provision account show only the assets still held. The closing balance of the asset account is the cost of those assets and the closing balance of the provision account is the accumulated depreciation on them.",
+        "When the question asks for two years, complete the accounts for each year in turn. The disposal may fall in either year and each year has its own disposal account."
+      ],
+      "tip": "Leaving out the depreciation up to the date of disposal gives the wrong profit or loss and a wrong provision balance. Read the policy first, and do every year asked."
+    },
+    {
+      "h": "The wording of the entries",
+      "b": "The details column carries marks as well as the figures. Using the wrong word is a common slip even when the figures are right.",
+      "points": [
+        "In the asset account write \"Bank\" for a purchase paid by bank, not \"Purchases\".",
+        "In the asset account write \"Disposal\" for the asset sold, not the asset's name (for example not \"Buildings\").",
+        "In the disposal account write the transfer to the Profit and Loss Account as \"Profit and Loss\", not \"Balance\"."
+      ],
+      "tip": "Use \"Bank\", \"Disposal\" and \"Profit and Loss\" in the details column, and put a date on every line."
+    },
+    {
+      "h": "What revaluation is",
+      "b": "Not every asset loses value. Land and buildings often rise in value, and a business may decide to show the higher figure in its books. This is revaluation upwards.",
+      "points": [
+        "Appreciation: some assets, particularly land and buildings, can rise in value. The business may revalue such an asset upwards to its new value (a valuation from the business).",
+        "Assets that wear out, such as vehicles and machines, are not normally revalued upwards.",
+        "A revaluation adds the increase to the asset in the books: the asset is carried at its new value instead of its cost."
+      ]
+    },
+    {
+      "h": "The entries for a revaluation",
+      "b": "A revaluation has three entries, one in each of three accounts: the asset account, the provision for depreciation account and the revaluation reserve account. The reserve is where the gain is recorded.",
+      "points": [
+        "Asset account: debit \"Revaluation\" with the increase in cost (new value − cost), so that the account shows the new value.",
+        "Provision for Depreciation Account: the accumulated depreciation on the asset is cleared at the date of revaluation. Debit \"Revaluation Reserve\" with the accumulated depreciation and carry the balance forward as nil for that asset. The asset then starts afresh at its new value.",
+        "Revaluation Reserve Account: credit with the increase in cost (from the asset account) and the accumulated depreciation cleared (from the provision account). The total equals the new value minus the NBV before revaluation. Check: new value − NBV = revaluation reserve.",
+        "The increase is not a profit and does not go to the Profit and Loss Account: it is a gain on paper, because the asset has not been sold. A company shows it as a revaluation reserve under capital and reserves; a sole trader adds it to capital.",
+        "The revaluation reserve is not a liability and not an asset. It belongs to the owners, so it is on the capital and reserves side of the Balance Sheet."
+      ],
+      "tip": "Don't leave out an entry: past answers omitted the revaluation from the asset or provision account, or the whole Revaluation Reserve Account. Check the reserve with new value − NBV."
+    },
+    {
+      "h": "Depreciation after a revaluation",
+      "b": "Once an asset is revalued, depreciation is charged on the higher figure. The charge after revaluation is therefore larger than before.",
+      "points": [
+        "Depreciation is calculated on the new value from the date of the revaluation, at the rate the question gives (for example 2% of the value at 01/01).",
+        "If the revalued figure is for land and buildings together and the question gives the land element, only the buildings element (new value − land element) is depreciated. Land is not depreciated.",
+        "Example (sample data): land and buildings are revalued at €750,000 and the land element is €250,000. The buildings element is 750,000 − 250,000 = 500,000. Depreciation at 2% is 2% × 500,000 = 10,000; no depreciation is charged on the land.",
+        "Read the wording on the date. Some questions say the charge is calculated \"from the date of revaluation or the date of purchase, as appropriate\": buildings are depreciated on the new value from the date of revaluation, and buildings bought in the year from their date of purchase."
+      ],
+      "tip": "Past answers went wrong on depreciation after a revaluation. Use the new value, take out the land element and do every year asked."
+    },
+    {
+      "h": "The Balance Sheet effect of a revaluation",
+      "b": "A revaluation changes both sides of the Balance Sheet by the same amount, so it still balances.",
+      "points": [
+        "Before the revaluation the asset is shown at cost, less accumulated depreciation, giving the NBV. After it, the asset is shown at the new value with nil accumulated depreciation, so the NBV rises by exactly the amount of the revaluation reserve.",
+        "Total assets rise by the increase in NBV and capital and reserves (the revaluation reserve) rise by the same amount, so the Balance Sheet still balances.",
+        "Layout: a Balance Sheet extract with the three fixed-asset columns (Cost | Accumulated depreciation | NBV) before and after, with the revaluation reserve shown under capital and reserves."
+      ]
+    },
+    {
+      "h": "Disposal of a revalued asset: the transfer to a revenue reserve",
+      "b": "Once a revalued asset is sold, its gain is no longer only a gain on paper. So the revaluation reserve held on that asset moves to a revenue reserve, a reserve that does not come from an upward valuation.",
+      "points": [
+        "When a revalued asset is sold, transfer the revaluation reserve held on that asset to a revenue reserve on the date of sale: debit the Revaluation Reserve Account, credit the Revenue Reserve Account. A Revenue Reserve Account is opened.",
+        "The transfer is dated the date of sale. In the Revaluation Reserve Account the line is written \"Revenue Reserve\"; in the Revenue Reserve Account it is written \"Revaluation Reserve\".",
+        "The transfer does not go through the Profit and Loss Account. It only moves an amount from one reserve to another.",
+        "The asset sits in the asset account at its revalued figure, so the disposal account is debited with that figure, and the profit or loss on disposal is measured against it.",
+        "Both reserves appear under capital and reserves in the Balance Sheet. The transfer moves the amount from one to the other and leaves total capital and reserves unchanged."
+      ],
+      "tip": "Past answers omitted the transfer to the revenue reserve and the Revenue Reserve Account itself. Whenever a revalued asset is sold, add both."
+    },
+    {
+      "h": "Worked example: the machinery account (disposal at a loss, with an addition)",
+      "b": "Sample data: machinery, straight line at 10% of cost per year, charged from the date of purchase to the date of disposal (whole months). At 01/01/2024 machinery at cost was €80,000: machine X, bought 01/01/2021 for 30,000, and machine Y, bought 01/01/2022 for 50,000. On 01/07/2024 machine X was sold for €14,000 by bank, and on 01/10/2024 machine Z was bought for €24,000 by bank.",
+      "table": "| Dr | € | Cr | € |\n| 01/01/2024 Balance b/d | 80,000 | 01/07/2024 Disposal | 30,000 |\n| 01/10/2024 Bank | 24,000 | 31/12/2024 Balance c/d | 74,000 |\n| | --- | | --- |\n| | **104,000** | | **104,000** |\n| | === | | === |\n| 01/01/2025 Balance b/d | 74,000 | | |",
+      "points": [
+        "Machine Z is a debit with the line \"Bank\", dated 01/10/2024.",
+        "Machine X leaves at cost, so 30,000 is a credit with the line \"Disposal\", dated 01/07/2024.",
+        "W4: closing cost = 80,000 + 24,000 − 30,000 = 74,000, which is machine Y at 50,000 and machine Z at 24,000."
+      ]
+    },
+    {
+      "h": "Worked example: the provision account (disposal at a loss, with an addition)",
+      "b": "This is the provision account for the same machinery. The disposal takes out the accumulated depreciation on machine X, and the year's charge includes the part-year charge on X up to the date of sale and on Z from its purchase.",
+      "table": "| Dr | € | Cr | € |\n| 01/07/2024 Disposal | 10,500 | 01/01/2024 Balance b/d | 19,000 |\n| 31/12/2024 Balance c/d | 15,600 | 31/12/2024 Profit and Loss | 7,100 |\n| | --- | | --- |\n| | **26,100** | | **26,100** |\n| | === | | === |\n| | | 01/01/2025 Balance b/d | 15,600 |",
+      "points": [
+        "W1 opening provision: X 3,000 × 3 years (2021–2023) = 9,000; Y 5,000 × 2 years (2022, 2023) = 10,000; total 19,000.",
+        "W2 depreciation on X to the date of sale: 3,000 × 6 ÷ 12 = 1,500; accumulated depreciation on X = 9,000 + 1,500 = 10,500.",
+        "W3 charge for 2024: X 1,500 + Y 5,000 + Z (24,000 × 10% × 3 ÷ 12 = 600) = 7,100.",
+        "W4 closing provision = 19,000 + 7,100 − 10,500 = 15,600 (Y 15,000 + Z 600).",
+        "The 10,500 for machine X is a debit with the line \"Disposal\", and the 7,100 charge is a credit with the line \"Profit and Loss\"."
+      ]
+    },
+    {
+      "h": "Worked example: the machinery disposal account (loss on disposal)",
+      "b": "This is the disposal account for machine X. The cost is debited; the accumulated depreciation and the bank proceeds are credited; the difference is the loss on disposal.",
+      "table": "| Dr | € | Cr | € |\n| 01/07/2024 Machinery | 30,000 | 01/07/2024 Provision for depreciation | 10,500 |\n| | | 01/07/2024 Bank | 14,000 |\n| | | 31/12/2024 Profit and Loss (loss on disposal) | 5,500 |\n| | --- | | --- |\n| | **30,000** | | **30,000** |\n| | === | | === |",
+      "points": [
+        "W5 NBV of X at sale = 30,000 − 10,500 = 19,500; proceeds 14,000; loss = 19,500 − 14,000 = 5,500.",
+        "The loss of 5,500 is on the credit side, the side with the smaller total, and is written \"Profit and Loss (loss on disposal)\".",
+        "The loss is transferred to the Profit and Loss Account as an expense."
+      ]
+    },
+    {
+      "h": "Worked example: disposal at a profit",
+      "b": "Sample data: on 30/09/2024 a vehicle which cost €20,000 was sold for €9,500 by bank. Accumulated depreciation on it to that date was €12,000.",
+      "table": "| Dr | € | Cr | € |\n| 30/09/2024 Vehicles | 20,000 | 30/09/2024 Provision for depreciation | 12,000 |\n| 31/12/2024 Profit and Loss (profit on disposal) | 1,500 | 30/09/2024 Bank | 9,500 |\n| | --- | | --- |\n| | **21,500** | | **21,500** |\n| | === | | === |",
+      "points": [
+        "W1: NBV = 20,000 − 12,000 = 8,000; profit = 9,500 − 8,000 = 1,500.",
+        "The proceeds are greater than the NBV, so the balancing figure is a profit, and it is on the debit side.",
+        "The profit is transferred to the Profit and Loss Account as income."
+      ]
+    },
+    {
+      "h": "Worked example: scrapped for nothing",
+      "b": "Sample data: on 31/03/2024 equipment which cost €6,000, with accumulated depreciation of €4,500 to that date, was scrapped and no money was received.",
+      "table": "| Dr | € | Cr | € |\n| 31/03/2024 Equipment | 6,000 | 31/03/2024 Provision for depreciation | 4,500 |\n| | | 31/12/2024 Profit and Loss (loss on disposal) | 1,500 |\n| | --- | | --- |\n| | **6,000** | | **6,000** |\n| | === | | === |",
+      "points": [
+        "W1: NBV = 6,000 − 4,500 = 1,500; proceeds nil; loss = 1,500.",
+        "With no proceeds there is no Bank line, so the loss on disposal equals the NBV."
+      ]
+    },
+    {
+      "h": "Worked example: Profit and Loss Account extract with profit and loss on disposal",
+      "b": "Sample data: gross profit €60,000; profit on disposal of vehicle €1,500; depreciation of machinery €7,100 and loss on disposal of machine €5,500 (from the previous examples); insurance €2,400.",
+      "table": "| | € | € |\n| Gross profit | | 60,000 |\n| Add: Profit on disposal of vehicle | | 1,500 |\n| | | --- |\n| | | 61,500 |\n| Less: Expenses | | |\n| Depreciation: machinery | 7,100 | |\n| Loss on disposal of machine | 5,500 | |\n| Insurance | 2,400 | |\n| | --- | |\n| | | (15,000) |\n| | | --- |\n| Net profit | | **46,500** |\n| | | === |",
+      "points": [
+        "The profit on disposal is added to gross profit as income: 60,000 + 1,500 = 61,500.",
+        "The loss on disposal is an expense, listed under the expenses beside the depreciation. It is shown on its own line, not part of the depreciation charge.",
+        "The expenses add to 15,000 (7,100 + 5,500 + 2,400). Net profit = 61,500 − 15,000 = 46,500."
+      ]
+    },
+    {
+      "h": "Worked example: revaluation of buildings, the buildings account over two years",
+      "b": "Sample data: straight line, 2% of cost per year on buildings. At 01/01/2024 buildings at cost were €400,000 and the provision for depreciation was €72,000. On 01/01/2025 the buildings were revalued at €600,000.",
+      "table": "| Dr | € | Cr | € |\n| 01/01/2024 Balance b/d | 400,000 | 31/12/2024 Balance c/d | 400,000 |\n| | --- | | --- |\n| | **400,000** | | **400,000** |\n| | === | | === |\n| 01/01/2025 Balance b/d | 400,000 | 31/12/2025 Balance c/d | 600,000 |\n| 01/01/2025 Revaluation | 200,000 | | |\n| | --- | | --- |\n| | **600,000** | | **600,000** |\n| | === | | === |\n| 01/01/2026 Balance b/d | 600,000 | | |",
+      "points": [
+        "W2: increase in cost = 600,000 − 400,000 = 200,000, debited to the buildings account with the line \"Revaluation\".",
+        "The account is shown for two years, each balanced and carried down. In 2025 the closing balance is the new value, 600,000.",
+        "The building is carried at the new value from 01/01/2025, so 01/01/2026 starts at 600,000."
+      ]
+    },
+    {
+      "h": "Worked example: revaluation of buildings, the provision account over two years",
+      "b": "In 2024 the charge is 2% × 400,000 = 8,000. On 01/01/2025 the accumulated depreciation of 80,000 is cleared to the revaluation reserve, and the charge for 2025 is on the new value.",
+      "table": "| Dr | € | Cr | € |\n| 31/12/2024 Balance c/d | 80,000 | 01/01/2024 Balance b/d | 72,000 |\n| | | 31/12/2024 Profit and Loss | 8,000 |\n| | --- | | --- |\n| | **80,000** | | **80,000** |\n| | === | | === |\n| 01/01/2025 Revaluation Reserve | 80,000 | 01/01/2025 Balance b/d | 80,000 |\n| 31/12/2025 Balance c/d | 12,000 | 31/12/2025 Profit and Loss | 12,000 |\n| | --- | | --- |\n| | **92,000** | | **92,000** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 12,000 |",
+      "points": [
+        "W1: closing provision 2024 = 72,000 + 8,000 = 80,000; NBV at 01/01/2025 = 400,000 − 80,000 = 320,000.",
+        "On 01/01/2025 the 80,000 is debited with the line \"Revaluation Reserve\", which clears the account so the asset starts afresh.",
+        "W4: charge for 2025 = 2% × 600,000 = 12,000, on the new value. It is larger than the 8,000 charged before the revaluation."
+      ]
+    },
+    {
+      "h": "Worked example: the Revaluation Reserve Account",
+      "b": "The reserve collects two entries: the increase in cost from the buildings account and the accumulated depreciation cleared from the provision account.",
+      "table": "| Dr | € | Cr | € |\n| 31/12/2025 Balance c/d | 280,000 | 01/01/2025 Buildings | 200,000 |\n| | | 01/01/2025 Provision for depreciation | 80,000 |\n| | --- | | --- |\n| | **280,000** | | **280,000** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 280,000 |",
+      "points": [
+        "W3: revaluation reserve = 200,000 + 80,000 = 280,000.",
+        "Check: new value − NBV = 600,000 − 320,000 = 280,000, the same figure.",
+        "The reserve is not a profit for the year, so it is never entered in the Profit and Loss Account."
+      ],
+      "tip": "Check the reserve with new value − NBV. An incorrect revaluation reserve figure was a frequent error in past papers."
+    },
+    {
+      "h": "Worked example: Balance Sheet before the revaluation at 01/01/2025",
+      "b": "Before the revaluation the buildings are shown at cost, less the accumulated depreciation of 80,000, giving a net book value of 320,000.",
+      "table": "| Fixed assets | Cost € | Accumulated depreciation € | Net book value € |\n| Buildings | 400,000 | 80,000 | 320,000 |",
+      "points": [
+        "NBV = cost − accumulated depreciation = 400,000 − 80,000 = 320,000."
+      ]
+    },
+    {
+      "h": "Worked example: Balance Sheet after the revaluation at 01/01/2025",
+      "b": "After the revaluation the buildings are shown at the new value of 600,000 and the accumulated depreciation is nil.",
+      "table": "| Fixed assets | Cost or valuation € | Accumulated depreciation € | Net book value € |\n| Buildings | 600,000 | nil | 600,000 |",
+      "points": [
+        "The NBV rises by 280,000 (from 320,000 to 600,000).",
+        "A revaluation reserve of €280,000 appears under capital and reserves (a company) or capital rises by €280,000 (a sole trader), so the Balance Sheet still balances."
+      ]
+    },
+    {
+      "h": "Worked example: the Revaluation Reserve Account when the revalued asset is sold",
+      "b": "Sample data: land which cost €100,000 was revalued at €160,000 on 01/01/2023, so the revaluation reserve is €60,000 (land is not depreciated). On 01/06/2025 the land was sold for €170,000 by bank.",
+      "table": "| Dr | € | Cr | € |\n| 01/06/2025 Revenue Reserve | 60,000 | 01/01/2025 Balance b/d | 60,000 |\n| | --- | | --- |\n| | **60,000** | | **60,000** |\n| | === | | === |",
+      "points": [
+        "W2: transfer the reserve on the land, 60,000, from the Revaluation Reserve Account to the Revenue Reserve Account, on the date of sale.",
+        "The debit line is written \"Revenue Reserve\", and it clears the 60,000 held on the land.",
+        "W1: the land is in the account at 160,000, so profit on disposal = 170,000 − 160,000 = 10,000."
+      ]
+    },
+    {
+      "h": "Worked example: the Revenue Reserve Account",
+      "b": "The transfer is the credit side of the same entry. The Revenue Reserve Account is opened on the date of the sale and shows the 60,000 moved across from the revaluation reserve.",
+      "table": "| Dr | € | Cr | € |\n| 31/12/2025 Balance c/d | 60,000 | 01/06/2025 Revaluation Reserve | 60,000 |\n| | --- | | --- |\n| | **60,000** | | **60,000** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 60,000 |",
+      "points": [
+        "The credit line is written \"Revaluation Reserve\", dated 01/06/2025.",
+        "The balance c/d is carried down and shown under capital and reserves in the Balance Sheet.",
+        "The revaluation reserve falls by 60,000 and the revenue reserve rises by 60,000, so total capital and reserves are unchanged."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Disposal account", "definition": "An account opened when an asset leaves the business, debited with its cost and credited with the accumulated depreciation and the proceeds, to find the profit or loss on disposal." },
+    { "term": "Proceeds of disposal", "definition": "Whatever the business receives for the asset: the sale price, scrap price, insurance payment or trade-in allowance; it can be zero." },
+    { "term": "Profit on disposal", "definition": "The amount by which the proceeds exceed the net book value of the asset sold; added to gross profit in the Profit and Loss Account." },
+    { "term": "Loss on disposal", "definition": "The amount by which the net book value of the asset sold exceeds the proceeds; an expense in the Profit and Loss Account." },
+    { "term": "Trade-in allowance", "definition": "The value given for an old asset against the price of a new one; credited in the disposal account as part of the proceeds of the old asset." },
+    { "term": "Revaluation", "definition": "Raising the value of an asset, usually land and buildings, to its new value in the books." },
+    { "term": "Revaluation reserve", "definition": "A reserve under capital and reserves that records the increase on revaluation; it is a gain on paper, not a profit, and is neither an asset nor a liability." },
+    { "term": "Revenue reserve", "definition": "The reserve to which the revaluation reserve on an asset is transferred when the revalued asset is sold." },
+    { "term": "Capital expenditure", "definition": "Spending on a fixed asset, entered in the asset account and never in the Purchases Account." }
+  ],
+  "factCards": [
+    { "term": "Disposal account: the three entries", "definition": "Debit the cost of the asset sold; credit the accumulated depreciation to the date of disposal; credit the proceeds (Bank, Insurance or Trade-in)." },
+    { "term": "Profit or loss on disposal: which side?", "definition": "A profit is the balancing figure on the debit side; a loss is on the credit side. Both are written \"Profit and Loss\" and transferred to the Profit and Loss Account." },
+    { "term": "Profit or loss on disposal: formula", "definition": "NBV = cost − accumulated depreciation to disposal. Profit = proceeds − NBV (if positive); loss = NBV − proceeds." },
+    { "term": "Accumulated depreciation when the NBV at sale is given", "definition": "Accumulated depreciation = cost − net book value given." },
+    { "term": "Loss when an asset is scrapped for nothing", "definition": "Proceeds are nil, so the loss on disposal equals the NBV (cost less accumulated depreciation)." },
+    { "term": "Words for the details column in disposal questions", "definition": "\"Bank\" for a purchase (not \"Purchases\"); \"Disposal\" for the asset sold (not the asset's name); \"Profit and Loss\" for the transfer (not \"Balance\")." },
+    { "term": "Revaluation: the three entries", "definition": "Asset account: debit Revaluation with the increase in cost. Provision account: debit Revaluation Reserve with the accumulated depreciation, leaving nil. Revaluation Reserve Account: credit both amounts." },
+    { "term": "Revaluation reserve: formula", "definition": "Revaluation reserve = increase in cost + accumulated depreciation cleared = new value − NBV before revaluation." },
+    { "term": "Depreciation after a revaluation: formula", "definition": "Charge after revaluation = rate × new value, from the date of revaluation; for land and buildings together, use the buildings element only (new value − land element)." },
+    { "term": "Where the revaluation reserve is shown", "definition": "Under capital and reserves in a company's Balance Sheet (for a sole trader, the increase is added to capital). It is not a profit and does not go through the Profit and Loss Account." },
+    { "term": "What happens to the revaluation reserve when the revalued asset is sold?", "definition": "It is transferred to a revenue reserve on the date of sale: debit Revaluation Reserve Account, credit Revenue Reserve Account. It does not go through the Profit and Loss Account." },
+    { "term": "What is included in the cost of an addition?", "definition": "The price, delivery and installation costs, and the cost of a modification that increases the asset's productivity." },
+    { "term": "Trade-in: entries for the new and old asset", "definition": "Debit the new asset at its full cost; credit the trade-in allowance in the disposal account; credit Bank with the balance paid." },
+    { "term": "Depreciation in the year of disposal under the two policies", "definition": "From date of purchase to date of disposal: add the part-year charge to the date of sale. Full year in the year of purchase and none in the year of disposal: use the amount at the start of the year." },
+    { "term": "Asked for two years: how to complete the accounts", "definition": "Complete the accounts for each year in turn; the disposal may fall in either year and each year has its own disposal account." },
+    { "term": "Effect of a revaluation on the Balance Sheet totals", "definition": "Total assets rise by the increase in NBV and capital and reserves (the revaluation reserve) rise by the same amount, so the Balance Sheet still balances." }
+  ],
+  "questions": [
+    {
+      "marks": 15,
+      "prompt": "Sample data: at 01/01/2024 vehicles at cost €45,000 (one vehicle, cost €15,000, bought 01/01/2021, and another, cost €30,000, bought 01/01/2022) and provision for depreciation €21,000. Depreciation is 20% of cost per year with a full year's charge in the year of purchase and none in the year of disposal. On 30/06/2024 the vehicle that cost €15,000 was sold for €7,500 by bank. On 01/09/2024 a new vehicle was bought for €25,000 by bank. Show (a) the vehicles account, (b) the provision for depreciation account, (c) the vehicles disposal account, for 2024.",
+      "model": "W1: accumulated depreciation on the vehicle sold = 3,000 × 3 years (2021–2023) = 9,000. W2: charge for 2024 = 20% × (30,000 + 25,000) = 11,000. W3: closing provision = 21,000 − 9,000 + 11,000 = 23,000. W4: NBV of the vehicle sold = 15,000 − 9,000 = 6,000; profit = 7,500 − 6,000 = 1,500.\n(a) Vehicles account\n| Dr | € | Cr | € |\n| 01/01/2024 Balance b/d | 45,000 | 30/06/2024 Disposal | 15,000 |\n| 01/09/2024 Bank | 25,000 | 31/12/2024 Balance c/d | 55,000 |\n| | --- | | --- |\n| | **70,000** | | **70,000** |\n| | === | | === |\n| 01/01/2025 Balance b/d | 55,000 | | |\n(b) Provision for depreciation account\n| Dr | € | Cr | € |\n| 30/06/2024 Disposal | 9,000 | 01/01/2024 Balance b/d | 21,000 |\n| 31/12/2024 Balance c/d | 23,000 | 31/12/2024 Profit and Loss | 11,000 |\n| | --- | | --- |\n| | **32,000** | | **32,000** |\n| | === | | === |\n| | | 01/01/2025 Balance b/d | 23,000 |\n(c) Vehicles disposal account\n| Dr | € | Cr | € |\n| 30/06/2024 Vehicles | 15,000 | 30/06/2024 Provision for depreciation | 9,000 |\n| 31/12/2024 Profit and Loss (profit on disposal) | 1,500 | 30/06/2024 Bank | 7,500 |\n| | --- | | --- |\n| | **16,500** | | **16,500** |\n| | === | | === |"
+    },
+    {
+      "marks": 12,
+      "prompt": "Sample data: at 01/01/2025 buildings at cost €250,000 and provision for depreciation €40,000. On 01/01/2025 the buildings were revalued at €360,000. On 31/12/2025 depreciation is to be provided at 2% of the value of the buildings on 01/01/2025. Show (a) the buildings account for 2025, (b) the provision for depreciation account for 2025, (c) the revaluation reserve account. (d) State where the revaluation reserve appears in the Balance Sheet of a company and why the increase is not a profit.",
+      "model": "W1: increase in cost = 360,000 − 250,000 = 110,000. W2: reserve = 110,000 + 40,000 = 150,000 (check: 360,000 − 210,000 = 150,000). W3: charge = 2% × 360,000 = 7,200.\n(a) Buildings account\n| Dr | € | Cr | € |\n| 01/01/2025 Balance b/d | 250,000 | 31/12/2025 Balance c/d | 360,000 |\n| 01/01/2025 Revaluation | 110,000 | | |\n| | --- | | --- |\n| | **360,000** | | **360,000** |\n| | === | | === |\n| 01/01/2026 Balance b/d | 360,000 | | |\n(b) Provision for depreciation account\n| Dr | € | Cr | € |\n| 01/01/2025 Revaluation Reserve | 40,000 | 01/01/2025 Balance b/d | 40,000 |\n| 31/12/2025 Balance c/d | 7,200 | 31/12/2025 Profit and Loss | 7,200 |\n| | --- | | --- |\n| | **47,200** | | **47,200** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 7,200 |\n(c) Revaluation reserve account\n| Dr | € | Cr | € |\n| 31/12/2025 Balance c/d | 150,000 | 01/01/2025 Buildings | 110,000 |\n| | | 01/01/2025 Provision for depreciation | 40,000 |\n| | --- | | --- |\n| | **150,000** | | **150,000** |\n| | === | | === |\n| | | 01/01/2026 Balance b/d | 150,000 |\n(d) The revaluation reserve is shown under capital and reserves. The increase is not a profit because the asset has not been sold (a gain on paper), so it goes to a reserve and not through the Profit and Loss Account."
+    },
+    {
+      "marks": 6,
+      "prompt": "Sample data: on 31/12/2024 equipment which cost €8,000, with accumulated depreciation of €6,800 to that date, was scrapped and nothing was received. Write up the equipment disposal account and state where the balancing figure goes.",
+      "model": "W1: NBV = 8,000 − 6,800 = 1,200; loss = 1,200.\n| Dr | € | Cr | € |\n| 31/12/2024 Equipment | 8,000 | 31/12/2024 Provision for depreciation | 6,800 |\n| | | 31/12/2024 Profit and Loss (loss on disposal) | 1,200 |\n| | --- | | --- |\n| | **8,000** | | **8,000** |\n| | === | | === |\nThe loss of €1,200 is transferred to the Profit and Loss Account as an expense."
+    },
+    {
+      "marks": 6,
+      "prompt": "Sample data: a new machine has a price of €40,000 plus delivery €600 and installation €400. An old machine, which cost €25,000 and has accumulated depreciation of €20,000, is traded in at an allowance of €4,000. The balance is paid by bank. Calculate the cost of the new machine and the bank payment, and find the profit or loss on the old machine.",
+      "model": "W1: cost = 40,000 + 600 + 400 = 41,000. W2: bank = 41,000 − 4,000 = 37,000. W3: NBV of old = 25,000 − 20,000 = 5,000; allowance 4,000; loss = 1,000."
+    }
+  ]
+}

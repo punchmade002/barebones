@@ -62,6 +62,37 @@ def norm(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
 
 
+def table_text(value, where: str, errors: list[str]) -> None:
+    """An accounting table (account-table.js): a header row and at least one more, each "| ... |"."""
+    rows = value.split("\n") if isinstance(value, str) else []
+    if len(rows) < 2 or not all(re.fullmatch(r"\|.*\|", r.strip()) for r in rows):
+        errors.append(f"{where}: must be two or more lines, each starting and ending with |")
+    elif len({r.strip().count("|") for r in rows}) > 1:
+        errors.append(f"{where}: every row needs the same number of cells as the header")
+
+
+def answer_text(value, where: str, errors: list[str]) -> None:
+    """An Accounting model answer: one paragraph per line, and runs of 2+ "| ... |" lines are tables
+    (formatAuthoredModel renders it so). Every other subject's answers are plain one-liners."""
+    if not isinstance(value, str) or "\n" not in value:
+        plain(value, where, errors)
+        return
+    lines = [line for line in value.split("\n") if line.strip()]
+    run: list[str] = []
+    for k, line in enumerate(lines + [""]):
+        if re.fullmatch(r"\|.*\|", line.strip()):
+            run.append(line)
+            continue
+        if run:
+            if len(run) == 1:
+                errors.append(f"{where}: a lone | line; a table needs a header row and at least one more")
+            else:
+                table_text("\n".join(run), f"{where} table", errors)
+            run = []
+        if line:
+            plain(line, f"{where} line {k + 1}", errors)
+
+
 def plain(value, where: str, errors: list[str]) -> None:
     if not isinstance(value, str) or not value.strip():
         errors.append(f"{where}: must be non-empty text")
@@ -78,7 +109,7 @@ def plain(value, where: str, errors: list[str]) -> None:
             errors.append(f'{where}: contains filler "{phrase}"')
 
 
-def validate(path: Path, los: dict[str, str]) -> tuple[dict | None, list[str]]:
+def validate(path: Path, los: dict[str, str], subject: str = "") -> tuple[dict | None, list[str]]:
     errors: list[str] = []
     try:
         data = json.loads(path.read_text())
@@ -113,6 +144,8 @@ def validate(path: Path, los: dict[str, str]) -> tuple[dict | None, list[str]]:
         if not isinstance(points, list):
             errors.append(f"{where}.points: must be a list")
             points = []
+        if "table" in block:
+            table_text(block["table"], f"{where}.table", errors)
         if not block.get("b") and not points:
             errors.append(f"{where}: needs a lead (b) or points")
         for j, point in enumerate(points):
@@ -163,7 +196,10 @@ def validate(path: Path, los: dict[str, str]) -> tuple[dict | None, list[str]]:
         if not isinstance(question.get("marks"), int) or question["marks"] <= 0:
             errors.append(f"{where}.marks: must be a positive integer")
         plain(question.get("prompt"), f"{where}.prompt", errors)
-        plain(question.get("model"), f"{where}.model", errors)
+        if subject == "accounting":
+            answer_text(question.get("model"), f"{where}.model", errors)
+        else:
+            plain(question.get("model"), f"{where}.model", errors)
 
     return data, errors
 
@@ -180,7 +216,7 @@ def build(subject: str, check_only: bool, folder: Path | None = None, out: Path 
     entries: dict[str, dict] = {}
     errors: list[str] = []
     for path in files:
-        data, file_errors = validate(path, los)
+        data, file_errors = validate(path, los, subject)
         errors.extend(file_errors)
         if data is not None and not file_errors:
             entries[data["loId"]] = {

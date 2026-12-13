@@ -1,0 +1,209 @@
+{
+  "loId": "acc18-s1",
+  "chapterId": "acc18",
+  "subsection": "1. Departmental trading and profit and loss accounts",
+  "syllabusRef": "8.6.4",
+  "notes": [
+    {
+      "h": "Why a business keeps departmental accounts",
+      "b": "A business that sells different kinds of goods, such as a department store, keeps one set of books. The owner still wants to know how well each part earns, so the accounts are split by department.",
+      "points": [
+        "Departmental accounts show the gross profit and net profit of each department. This lets management see which departments earn the most, which are weak, and where to expand, cut costs or change prices.",
+        "Each department has its own opening stock, closing stock, sales, purchases and returns, and any carriage in or import duty on its goods. These come from the department's own accounts, so they are used directly and never apportioned (shared out).",
+        "The account is laid out as a normal Trading and Profit and Loss Account with extra columns: one column for each department and a Total column (the layout in the NCCA guidelines).",
+        "The Total column must always be present, because it shows the result for the whole firm and every department column has to add up to it."
+      ],
+      "tip": "Set out a Total column and a column for each department every time. A number of candidates were not familiar with the layout and left out the total column or the department columns."
+    },
+    {
+      "h": "Departmental sales day book (worked example)",
+      "b": "A departmental day book is an ordinary day book with a column for each department as well as a total column. This March sales day book (sample data) has two departments, Furniture and Kitchenware.",
+      "table": "| Date | Customer | Total € | Furniture € | Kitchenware € |\n| 2 Mar | A. Byrne | 1,500 | 1,100 | 400 |\n| 9 Mar | B. Walsh | 600 | | 600 |\n| 16 Mar | C. Doyle | 2,000 | 2,000 | |\n| 23 Mar | D. Kelly | 900 | 500 | 400 |\n| | | --- | --- | --- |\n| | | **5,000** | **3,600** | **1,400** |",
+      "points": [
+        "Each invoice is analysed into its departments, and the department parts add across to the invoice total: A. Byrne 1,100 + 400 = 1,500 and D. Kelly 500 + 400 = 900.",
+        "The columns add down: Furniture 1,100 + 2,000 + 500 = 3,600 and Kitchenware 400 + 600 + 400 = 1,400. Then 3,600 + 1,400 = 5,000, which equals the total column, so the book agrees.",
+        "The total of each department column is posted to that department's own Sales account: 3,600 to Furniture Sales and 1,400 to Kitchenware Sales. Each department's sales can then go straight into its column of the final account.",
+        "Each invoice is still posted to the customer's personal account as usual, for the invoice total."
+      ]
+    },
+    {
+      "h": "Departmental purchases day book (worked example)",
+      "b": "The purchases day book, and the returns day books, are analysed the same way. This March purchases day book (sample data) uses the same two departments.",
+      "table": "| Date | Supplier | Total € | Furniture € | Kitchenware € |\n| 3 Mar | X Supplies | 2,500 | 1,500 | 1,000 |\n| 11 Mar | Y Supplies | 1,800 | | 1,800 |\n| 20 Mar | Z Supplies | 4,000 | 4,000 | |\n| | | --- | --- | --- |\n| | | **8,300** | **5,500** | **2,800** |",
+      "points": [
+        "Furniture 1,500 + 4,000 = 5,500 and Kitchenware 1,000 + 1,800 = 2,800. Then 5,500 + 2,800 = 8,300, which equals the total column.",
+        "The department totals are posted to each department's own Purchases account, such as Kitchenware Purchases, so each department's purchases are known for its Trading Account.",
+        "Each invoice is posted to the supplier's personal account as usual, for the invoice total."
+      ]
+    },
+    {
+      "h": "Allocating and apportioning expenses and gains",
+      "b": "Some costs belong to one department and some are shared by all. Students find choosing the basis difficult (NCCA guidelines), so the choice of basis, and the method, are worth learning step by step.",
+      "points": [
+        "Allocation (direct): an expense or gain that belongs wholly to one department is charged to that department only. Examples are carriage in or import duty on goods bought for one department, returns out of one department, and the salary of a person who works in one department only.",
+        "Apportionment: an expense shared by all departments is divided between them on a basis that fairly reflects the use each department makes of it.",
+        "Floor area is the usual basis for rent, rates, light and heat, insurance, cleaning, depreciation of buildings, and interest on a loan or mortgage on the premises, because bigger departments use more space.",
+        "Sales (turnover) is the usual basis for advertising, general expenses, salaries, and depreciation or running costs of delivery vans. Number of staff suits staff-related costs when staff numbers are given.",
+        "Use the basis the question states, for example \"sales or floor space where appropriate\". If none is stated, choose a sensible basis and say what it is, because the syllabus asks for expenses to be allocated in an acceptable manner.",
+        "Method: add the department figures of the basis, work out each department's fraction, and multiply it by the expense. Then check that the department shares add back to the total expense.",
+        "Adjust first, then apportion: apply accruals, prepayments and depreciation to the whole-firm figure, then divide the adjusted charge for the year. Advertising paid less advertising prepaid is the figure to apportion.",
+        "Gains (income such as discount received or commission received) are allocated or apportioned the same way, on the basis the question states, and are added to the department's gross profit in the Profit and Loss section."
+      ],
+      "tip": "Read the question for the basis of each shared expense before you choose one. Subtract any prepaid advertising first, then apportion the charge for the year. Never spread a direct cost, such as carriage in, across departments."
+    },
+    {
+      "h": "Apportionment table (worked example)",
+      "b": "Harbour Home Store (sample data) has Furniture and Kitchenware departments: floor area 300 m² and 150 m², staff 4 and 2, sales 240,000 and 120,000. The shared expenses are in the table; advertising paid is 9,000, of which 1,500 is prepaid.",
+      "table": "| Expense | Basis | Total € | Furniture € | Kitchenware € |\n| Salaries | Staff 4 : 2 | 36,000 | 24,000 | 12,000 |\n| Rent and rates | Floor area 300 : 150 | 18,000 | 12,000 | 6,000 |\n| Light and heat | Floor area 300 : 150 | 6,000 | 4,000 | 2,000 |\n| Advertising | Sales 240,000 : 120,000 | 7,500 | 5,000 | 2,500 |\n| Depreciation of fixtures | Floor area 300 : 150 | 9,000 | 6,000 | 3,000 |\n| Loan interest | Floor area 300 : 150 | 3,000 | 2,000 | 1,000 |\n| | | --- | --- | --- |\n| | | **79,500** | **53,000** | **26,500** |",
+      "points": [
+        "W1 Advertising charge: 9,000 paid − 1,500 prepaid = 7,500. This is adjusted before it is apportioned.",
+        "W2 Salaries on staff 4 : 2, which is 2 : 1: Furniture 36,000 × 4/6 = 24,000 and Kitchenware 36,000 × 2/6 = 12,000. The question states staff numbers, so staff numbers are the basis.",
+        "W3 Floor area 300 : 150 is 2 : 1, so Furniture takes 2/3: rent and rates 18,000 gives 12,000 and 6,000; light and heat 6,000 gives 4,000 and 2,000; depreciation 9,000 gives 6,000 and 3,000; interest 3,000 gives 2,000 and 1,000.",
+        "W4 Advertising on sales 240,000 : 120,000, also 2 : 1: 7,500 × 2/3 = 5,000 and 2,500.",
+        "Check: Furniture 24,000 + 12,000 + 4,000 + 5,000 + 6,000 + 2,000 = 53,000 and Kitchenware 12,000 + 6,000 + 2,000 + 2,500 + 3,000 + 1,000 = 26,500, which add back to the total 79,500.",
+        "Show each apportionment as a working like this table, with the basis, the total and each department's share. The shares then go into the department columns of the final account."
+      ],
+      "tip": "Include an apportionment table in your answer, so each share can be followed and the department figures can be checked against the total."
+    },
+    {
+      "h": "The departmental Trading and Profit and Loss Account",
+      "b": "The account is a normal Trading and Profit and Loss Account with a Total column and a column for each department. Each line is worked out for each department, and then for the firm.",
+      "points": [
+        "The heading is \"Departmental Trading and Profit and Loss Account for the year ended ...\", with the Total column first and then one column for each department.",
+        "Trading section, in each column: sales (less returns in), then cost of sales = opening stock + purchases (less returns out) + carriage in and import duty, less closing stock. Gross profit = sales less cost of sales.",
+        "Every line in the Total column equals the sum of the department columns. Check each line, including the gross profit, expenses and net profit lines, because one slip shows up as a column that does not add.",
+        "Profit and Loss section: list each expense once, with the shared ones apportioned across the department columns. Add gains to gross profit. Operating profit = gross profit less expenses.",
+        "Interest on a mortgage, loan or debenture is deducted after operating profit and apportioned on a stated basis. Any interest due at the year end is also shown as a liability (an accrual) in the Balance Sheet.",
+        "Net profit is shown for each department and in total, and the department net profits add to the total.",
+        "The Balance Sheet is for the whole firm, with no department columns, so the extra work of this topic is in the department columns. Total closing stock is the sum of the department closing stocks.",
+        "Show the workings (the apportionment table and the adjustments) and the Total column. Do not give one total Profit and Loss Account without the department breakdown."
+      ],
+      "tip": "Deduct interest after operating profit and show interest due in the Balance Sheet, because candidates have left both out. Give the breakdown by department on every line, not one total Profit and Loss Account."
+    },
+    {
+      "h": "Departmental Trading and Profit and Loss Account (worked example)",
+      "b": "Harbour Home Store (sample data), year ended 31 December. Furniture: sales 240,000; opening stock 30,000; purchases 150,000; carriage in 3,000 (direct); closing stock 34,000. Kitchenware: sales 120,000; opening stock 18,000; purchases 70,000; returns out 2,000 (direct); closing stock 16,000. Shared expenses and loan interest are apportioned as in the table above.",
+      "table": "| Departmental Trading and Profit and Loss Account | Total € | Furniture € | Kitchenware € |\n| Sales | 360,000 | 240,000 | 120,000 |\n| Less cost of sales: | | | |\n| Opening stock | 48,000 | 30,000 | 18,000 |\n| Purchases | 220,000 | 150,000 | 70,000 |\n| Less returns out | (2,000) | | (2,000) |\n| Carriage in | 3,000 | 3,000 | |\n| | --- | --- | --- |\n| | 269,000 | 183,000 | 86,000 |\n| Less closing stock | (50,000) | (34,000) | (16,000) |\n| | --- | --- | --- |\n| Cost of sales | 219,000 | 149,000 | 70,000 |\n| Gross profit | **141,000** | **91,000** | **50,000** |\n| Less expenses: | | | |\n| Salaries | 36,000 | 24,000 | 12,000 |\n| Rent and rates | 18,000 | 12,000 | 6,000 |\n| Light and heat | 6,000 | 4,000 | 2,000 |\n| Advertising | 7,500 | 5,000 | 2,500 |\n| Depreciation of fixtures | 9,000 | 6,000 | 3,000 |\n| | --- | --- | --- |\n| Total expenses | **76,500** | **51,000** | **25,500** |\n| Operating profit | **64,500** | **40,000** | **24,500** |\n| Less loan interest | (3,000) | (2,000) | (1,000) |\n| | --- | --- | --- |\n| Net profit | **61,500** | **38,000** | **23,500** |\n| | === | === | === |",
+      "points": [
+        "Cost of sales: Furniture 30,000 + 150,000 + 3,000 − 34,000 = 149,000; Kitchenware 18,000 + 70,000 − 2,000 − 16,000 = 70,000; total 48,000 + 220,000 − 2,000 + 3,000 − 50,000 = 219,000.",
+        "Carriage in is direct to Furniture and returns out are direct to Kitchenware, so each is allocated to one column only. The Total column picks it up.",
+        "Gross profit: 240,000 − 149,000 = 91,000; 120,000 − 70,000 = 50,000; 360,000 − 219,000 = 141,000.",
+        "Expenses are the shares from the apportionment table: Furniture 24,000 + 12,000 + 4,000 + 5,000 + 6,000 = 51,000; Kitchenware 12,000 + 6,000 + 2,000 + 2,500 + 3,000 = 25,500; total 76,500.",
+        "Operating profit: 91,000 − 51,000 = 40,000; 50,000 − 25,500 = 24,500; 141,000 − 76,500 = 64,500.",
+        "Loan interest is deducted after operating profit, so net profit is 40,000 − 2,000 = 38,000 and 24,500 − 1,000 = 23,500. The total 64,500 − 3,000 = 61,500 equals 38,000 + 23,500."
+      ],
+      "tip": "After each section, add the department columns across and check that they equal the Total column."
+    },
+    {
+      "h": "Limited company: Administration and Selling and Distribution (worked example)",
+      "b": "For a limited company, the expenses are grouped under two headings, each with a subtotal. Mill Lane Stores Ltd (sample data) has Electrical and Garden departments with gross profit of 60,000 and 30,000.",
+      "table": "| Profit and loss section | Total € | Electrical € | Garden € |\n| Gross profit | **90,000** | **60,000** | **30,000** |\n| Administration expenses | | | |\n| Salaries | 20,000 | 14,000 | 6,000 |\n| Insurance | 3,000 | 2,000 | 1,000 |\n| | --- | --- | --- |\n| | 23,000 | 16,000 | 7,000 |\n| Selling and distribution expenses | | | |\n| Advertising | 9,000 | 6,000 | 3,000 |\n| Carriage out | 3,000 | 1,000 | 2,000 |\n| | --- | --- | --- |\n| | 12,000 | 7,000 | 5,000 |\n| Total expenses | **35,000** | **23,000** | **12,000** |\n| Operating profit | **55,000** | **37,000** | **18,000** |\n| Less debenture interest | (3,000) | (2,000) | (1,000) |\n| | --- | --- | --- |\n| Net profit before tax | **52,000** | **35,000** | **17,000** |\n| | === | === | === |",
+      "points": [
+        "Administration: salaries 20,000 on staff 7 : 3 = 14,000 and 6,000; insurance 3,000 on floor area 2 : 1 = 2,000 and 1,000. Subtotals 14,000 + 2,000 = 16,000 and 6,000 + 1,000 = 7,000.",
+        "Selling and distribution: advertising 9,000 on sales 2 : 1 = 6,000 and 3,000. Carriage out 3,000 is direct (Electrical 1,000, Garden 2,000), so it is allocated. Subtotals 6,000 + 1,000 = 7,000 and 3,000 + 2,000 = 5,000.",
+        "Total expenses are 16,000 + 7,000 = 23,000 and 7,000 + 5,000 = 12,000, so operating profit is 60,000 − 23,000 = 37,000 and 30,000 − 12,000 = 18,000.",
+        "Debenture interest 3,000 on sales 2 : 1 = 2,000 and 1,000 is deducted after operating profit, which gives 35,000 and 17,000.",
+        "Any profit and loss balance brought forward goes in the Total column only. Interest due at the year end is also an accrued expense in the Balance Sheet, which has no department columns."
+      ],
+      "tip": "Group a company's expenses under the Administration and Selling and Distribution headings and subtotal each, because many candidates left the headings out."
+    },
+    {
+      "h": "Inter-departmental transfers at cost",
+      "b": "Sometimes one department hands goods to another. The accounts must show this, so that each department's profit is based on the cost of the goods it actually sold.",
+      "points": [
+        "An inter-departmental transfer is goods moved from one department to another. Only transfers at cost are taught.",
+        "The sending department's purchases are reduced by the cost of the goods (a credit entry in its Purchases account). The receiving department's purchases are increased by the same amount (a debit entry in its Purchases account).",
+        "A transfer is not recorded as a sale, because no profit is made on a transfer at cost.",
+        "In the layout it is a line in each department's column, a deduction in the sender's column and an addition in the receiver's column, shown as two lines under Purchases. In the Total column the two cancel, so total purchases and total gross profit do not change.",
+        "The sending department's cost of sales falls, so its gross profit rises. The receiving department's cost of sales rises, so its gross profit falls. The firm's total profit is the same.",
+        "Goods transferred in and still unsold at the year end are in the receiving department's closing stock."
+      ],
+      "tip": "Transfer at cost, never at selling price and never as a sales line. Show it in both departments' columns, and check that the Total column does not change."
+    },
+    {
+      "h": "Trading account with an inter-departmental transfer (worked example)",
+      "b": "A store (sample data) has Furniture and Kitchenware. Furniture: sales 160,000; opening stock 10,000; purchases 100,000; closing stock 12,000. Kitchenware: sales 90,000; opening stock 8,000; purchases 60,000; closing stock 9,000. Kitchenware transferred goods that cost 4,000 to Furniture.",
+      "table": "| Trading account with a transfer | Total € | Furniture € | Kitchenware € |\n| Sales | 250,000 | 160,000 | 90,000 |\n| Less cost of sales: | | | |\n| Opening stock | 18,000 | 10,000 | 8,000 |\n| Purchases | 160,000 | 100,000 | 60,000 |\n| Goods transferred in from Kitchenware (at cost) | – | 4,000 | |\n| Goods transferred out to Furniture (at cost) | – | | (4,000) |\n| | --- | --- | --- |\n| | 178,000 | 114,000 | 64,000 |\n| Less closing stock | (21,000) | (12,000) | (9,000) |\n| | --- | --- | --- |\n| Cost of sales | 157,000 | 102,000 | 55,000 |\n| Gross profit | **93,000** | **58,000** | **35,000** |",
+      "points": [
+        "Furniture 10,000 + 100,000 + 4,000 = 114,000. Kitchenware 8,000 + 60,000 − 4,000 = 64,000.",
+        "The total 114,000 + 64,000 = 178,000 equals 18,000 + 160,000, because the transfer cancels in the Total column.",
+        "Gross profit: 160,000 − 102,000 = 58,000; 90,000 − 55,000 = 35,000; 250,000 − 157,000 = 93,000.",
+        "Without the transfer lines, Furniture's gross profit would be 62,000 and Kitchenware's 31,000, but still 93,000 in total. The transfer moves 4,000 of cost, and so of profit, between the two departments."
+      ]
+    },
+    {
+      "h": "Advising management on the performance of departments (Higher Level only)",
+      "b": "A Higher Level question asks you to use the department columns to advise the manager. Work out a few measures for each department, compare the departments, and make recommendations backed by figures.",
+      "table": "| Measure | Furniture | Kitchenware |\n| Gross profit % (GP ÷ sales) | 37.9% | 41.7% |\n| Net profit % (NP ÷ sales) | 15.8% | 19.6% |\n| Net profit per m² (€) | 126.7 | 156.7 |",
+      "points": [
+        "Gross profit percentage = gross profit ÷ net sales × 100 and net profit percentage = net profit ÷ net sales × 100. Also work out expenses as a percentage of net sales. Use the department's own sales, not the firm's total sales.",
+        "Where floor area is given: net profit per square metre = department net profit ÷ its floor area. If a rent per square metre is given, compare the profit per square metre with the rent the space could earn.",
+        "Using the Harbour Home Store figures (net sales equal sales, rounded to one decimal place): 91,000 ÷ 240,000 = 37.9% and 50,000 ÷ 120,000 = 41.7%; 38,000 ÷ 240,000 = 15.8% and 23,500 ÷ 120,000 = 19.6%; 38,000 ÷ 300 = 126.7 and 23,500 ÷ 150 = 156.7.",
+        "Decisions to propose, each backed by a figure: keep a department, expand it (more floor space or stock), reduce its space, raise its prices, cut its costs, rent the space out, or close it.",
+        "Sample advice: Kitchenware has the better margins and more profit per square metre, so extend its range or space if demand allows. Furniture earns the larger profit in euro (38,000), so do not close it.",
+        "At a sample rent of €100 per m², Furniture's space would let for 300 × 100 = 30,000 and Kitchenware's for 150 × 100 = 15,000. Both are below their net profits, so keep both.",
+        "Mention the limits: net profit depends on the basis used for shared expenses, and shared costs such as rent are still paid if a department closes, so closing it may not raise total profit.",
+        "Write each recommendation as a short numbered point: the figure, the comparison, the recommendation and the reason. Do not just list the ratios."
+      ],
+      "tip": "Back each recommendation with a figure and give the reason. A department with a low net profit is not automatically one to close, because shared costs remain."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Departmental accounts", "definition": "Final accounts split by department, with a Total column and a column for each department, so that the gross profit and net profit of each department can be seen." },
+    { "term": "Departmental day book", "definition": "A day book with a column for each department as well as a total column, where each invoice is analysed into its departments." },
+    { "term": "Allocation", "definition": "Charging an expense or gain that belongs wholly to one department to that department only, such as carriage in on goods bought for it." },
+    { "term": "Apportionment", "definition": "Dividing an expense shared by all departments between them on a basis that fairly reflects the use each department makes of it." },
+    { "term": "Basis of apportionment", "definition": "The measure used to share an expense between departments, such as floor area, sales or number of staff, usually stated in the question." },
+    { "term": "Total column", "definition": "The column of a departmental account showing the whole firm, in which every line equals the sum of the department columns." },
+    { "term": "Cost of sales", "definition": "Opening stock + purchases − returns out + carriage in (and import duty) − closing stock, worked out for each department." },
+    { "term": "Operating profit", "definition": "Gross profit plus gains less expenses, before interest on a mortgage, loan or debenture is deducted." },
+    { "term": "Inter-departmental transfer", "definition": "Goods moved from one department to another, recorded at cost as a reduction in the sender's purchases and an increase in the receiver's purchases, never as a sale." },
+    { "term": "Administration expenses", "definition": "The group of a company's expenses, such as salaries and insurance in the sample, shown with a subtotal in a departmental account." },
+    { "term": "Selling and distribution expenses", "definition": "The group of a company's expenses, such as advertising and carriage out in the sample, shown with a subtotal in a departmental account." },
+    { "term": "(Higher Level) Net profit per square metre", "definition": "A department's net profit divided by its floor area in m², used to compare departments and to compare with the rent the space could earn." },
+    { "term": "(Higher Level) Gross profit percentage", "definition": "Gross profit ÷ net sales × 100, using the department's own sales." }
+  ],
+  "factCards": [
+    { "term": "Layout of a departmental account", "definition": "A normal Trading and Profit and Loss Account with a Total column and one column for each department; every line in the Total column equals the sum of the department columns." },
+    { "term": "Cost of sales for a department", "definition": "Opening stock + purchases − returns out + carriage in and import duty − closing stock; gross profit = sales − cost of sales." },
+    { "term": "Allocated, not apportioned: three examples", "definition": "Carriage in or import duty on goods bought for one department, returns out of one department, and the salary of a person who works in one department only." },
+    { "term": "Bases of apportionment: floor area", "definition": "Rent, rates, light and heat, insurance, cleaning, depreciation of buildings, and interest on a loan or mortgage on the premises." },
+    { "term": "Bases of apportionment: sales", "definition": "Advertising, general expenses, salaries, and depreciation or running costs of delivery vans; number of staff is used for staff-related costs when staff numbers are given." },
+    { "term": "Which basis if the question states one?", "definition": "Use the basis the question states; if none is stated, choose a sensible basis and state it." },
+    { "term": "Method for apportioning an expense", "definition": "1. Adjust the whole-firm figure for accruals, prepayments and depreciation. 2. Add the department figures of the basis. 3. Work out each department's fraction and multiply by the expense. 4. Check the shares add back to the total." },
+    { "term": "Advertising paid 9,000 with 1,500 prepaid: what is apportioned?", "definition": "The charge for the year, 9,000 − 1,500 = 7,500, apportioned after the prepayment is subtracted." },
+    { "term": "Where are gains such as discount received shown?", "definition": "They are allocated or apportioned on the basis the question states and added to each department's gross profit in the Profit and Loss section." },
+    { "term": "Where is loan or debenture interest shown?", "definition": "Deducted after operating profit and apportioned on a stated basis; interest due at the year end is also an accrual in the Balance Sheet." },
+    { "term": "Headings in a company's departmental Profit and Loss section", "definition": "Administration expenses and Selling and Distribution expenses, each with a subtotal; the profit and loss balance brought forward goes in the Total column only." },
+    { "term": "Departmental Balance Sheet", "definition": "Prepared for the whole firm with no department columns; total closing stock is the sum of the department closing stocks." },
+    { "term": "Entries for a transfer at cost", "definition": "Credit the sending department's Purchases account and debit the receiving department's Purchases account with the cost; there is no sales line." },
+    { "term": "Effect of a transfer at cost on gross profit", "definition": "The sender's cost of sales falls and its gross profit rises; the receiver's cost of sales rises and its gross profit falls; the total is unchanged." },
+    { "term": "(Higher Level) Formula for profit per square metre", "definition": "Net profit per m² = department net profit ÷ its floor area in m²; compare it with a rent per square metre if one is given." },
+    { "term": "(Higher Level) Gross profit % and net profit %", "definition": "Gross profit % = gross profit ÷ net sales × 100 and net profit % = net profit ÷ net sales × 100, using the department's own sales." },
+    { "term": "(Higher Level) Format for written advice", "definition": "For each recommendation give the figure, the comparison, the recommendation and the reason, as short numbered points; do not just list ratios." },
+    { "term": "(Higher Level) Why closing a weak department may not help", "definition": "Net profit depends on the basis used for shared expenses, and shared costs such as rent are still paid if a department closes, so total profit may not rise." },
+    {"term": "Where goods transferred in and unsold at year end appear", "definition": "They are in the receiving department's closing stock."}
+  ],
+  "questions": [
+    {
+      "marks": 40,
+      "prompt": "Books and Stationery are two departments of a shop (sample data). Sales: Books 180,000, Stationery 90,000. Opening stock: Books 20,000, Stationery 12,000. Purchases: Books 110,000, Stationery 52,000. Returns out: Stationery 2,000. Closing stock: Books 22,000, Stationery 10,000. Wages 24,000 (staff numbers Books 3, Stationery 1). Rent 12,000 (floor area Books 150 m², Stationery 50 m²). Insurance paid 6,400, of which 400 is prepaid (floor area). Advertising 4,500 (sales). Fixtures cost 20,000, depreciation 10% of cost (floor area). Loan interest 1,800 (floor area). Prepare the departmental Trading and Profit and Loss Account for the year.",
+      "model": "| Departmental Trading and Profit and Loss Account | Total € | Books € | Stationery € |\n| Sales | 270,000 | 180,000 | 90,000 |\n| Less cost of sales: | | | |\n| Opening stock | 32,000 | 20,000 | 12,000 |\n| Purchases | 162,000 | 110,000 | 52,000 |\n| Less returns out | (2,000) | | (2,000) |\n| | --- | --- | --- |\n| | 192,000 | 130,000 | 62,000 |\n| Less closing stock | (32,000) | (22,000) | (10,000) |\n| | --- | --- | --- |\n| Cost of sales | 160,000 | 108,000 | 52,000 |\n| Gross profit | **110,000** | **72,000** | **38,000** |\n| Less expenses: | | | |\n| Wages | 24,000 | 18,000 | 6,000 |\n| Rent | 12,000 | 9,000 | 3,000 |\n| Insurance | 6,000 | 4,500 | 1,500 |\n| Advertising | 4,500 | 3,000 | 1,500 |\n| Depreciation of fixtures | 2,000 | 1,500 | 500 |\n| | --- | --- | --- |\n| Total expenses | **48,500** | **36,000** | **12,500** |\n| Operating profit | **61,500** | **36,000** | **25,500** |\n| Less loan interest | (1,800) | (1,350) | (450) |\n| | --- | --- | --- |\n| Net profit | **59,700** | **34,650** | **25,050** |\n| | === | === | === |\nW1 Insurance charge 6,400 − 400 = 6,000.\nW2 Wages 3 : 1: 24,000 × 3/4 = 18,000 and 6,000.\nW3 Floor area 150 : 50 is 3 : 1: rent 9,000 and 3,000; insurance 4,500 and 1,500; depreciation 20,000 × 10% = 2,000, so 1,500 and 500; interest 1,800 gives 1,350 and 450.\nW4 Advertising 4,500 on sales 180,000 : 90,000 (2 : 1) = 3,000 and 1,500.\nW5 Cost of sales Books 20,000 + 110,000 − 22,000 = 108,000; Stationery 12,000 + 52,000 − 2,000 − 10,000 = 52,000."
+    },
+    {
+      "marks": 9,
+      "prompt": "Apportion these shared expenses between Department A and Department B (sample data). Electricity 9,000 (floor area: A 500 m², B 250 m²). Cleaning 4,800 (staff numbers: A 6, B 2). Advertising paid 7,200, of which 1,200 is prepaid (sales: A 150,000, B 100,000).",
+      "model": "| Expense | Basis | Total € | Dept A € | Dept B € |\n| Electricity | Floor area 500 : 250 | 9,000 | 6,000 | 3,000 |\n| Cleaning | Staff 6 : 2 | 4,800 | 3,600 | 1,200 |\n| Advertising | Sales 150,000 : 100,000 | 6,000 | 3,600 | 2,400 |\n| | | --- | --- | --- |\n| | | **19,800** | **13,200** | **6,600** |\nW1 Advertising charge 7,200 − 1,200 = 6,000.\nW2 Floor area 2 : 1: 9,000 × 2/3 = 6,000 and 3,000.\nW3 Staff 3 : 1: 4,800 × 3/4 = 3,600 and 1,200.\nW4 Sales 3 : 2: 6,000 × 3/5 = 3,600 and 2,400."
+    },
+    {
+      "marks": 12,
+      "prompt": "Hardware and Paint are two departments (sample data). Sales: Hardware 120,000, Paint 60,000. Opening stock: Hardware 9,000, Paint 5,000. Purchases: Hardware 70,000, Paint 30,000. Closing stock: Hardware 11,000, Paint 4,000. Paint transferred goods that cost 2,500 to Hardware during the year. Prepare the departmental Trading Account and state the effect of the transfer on each department's gross profit.",
+      "model": "| Departmental Trading Account | Total € | Hardware € | Paint € |\n| Sales | 180,000 | 120,000 | 60,000 |\n| Less cost of sales: | | | |\n| Opening stock | 14,000 | 9,000 | 5,000 |\n| Purchases | 100,000 | 70,000 | 30,000 |\n| Goods transferred in from Paint (at cost) | – | 2,500 | |\n| Goods transferred out to Hardware (at cost) | – | | (2,500) |\n| | --- | --- | --- |\n| | 114,000 | 81,500 | 32,500 |\n| Less closing stock | (15,000) | (11,000) | (4,000) |\n| | --- | --- | --- |\n| Cost of sales | 99,000 | 70,500 | 28,500 |\n| Gross profit | **81,000** | **49,500** | **31,500** |\nW1 Hardware 9,000 + 70,000 + 2,500 − 11,000 = 70,500; Paint 5,000 + 30,000 − 2,500 − 4,000 = 28,500; total 99,000.\nW2 Gross profit Hardware 120,000 − 70,500 = 49,500; Paint 60,000 − 28,500 = 31,500; total 81,000.\nEffect: the transfer is at cost, so it is added to Hardware's purchases and taken from Paint's. Hardware's gross profit is 2,500 lower and Paint's 2,500 higher than if it were ignored, and the total gross profit is unchanged."
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level) Books and Stationery are two departments of a shop (sample data). Books: sales 180,000, gross profit 72,000, expenses 36,000, net profit 34,650, floor area 150 m². Stationery: sales 90,000, gross profit 38,000, expenses 12,500, net profit 25,050, floor area 50 m². Calculate for each department the gross profit percentage, the net profit percentage, expenses as a percentage of sales and the net profit per square metre. Advise the owner, who could let space at a sample rent of €100 per square metre per year.",
+      "model": "| Measure | Books | Stationery |\n| Gross profit % (GP ÷ sales) | 40.0% | 42.2% |\n| Net profit % (NP ÷ sales) | 19.3% | 27.8% |\n| Expenses % of sales | 20.0% | 13.9% |\n| Net profit per m² (€) | 231.0 | 501.0 |\nW1 72,000 ÷ 180,000 = 40.0%; 38,000 ÷ 90,000 = 42.2%.\nW2 34,650 ÷ 180,000 = 19.3%; 25,050 ÷ 90,000 = 27.8%.\nW3 36,000 ÷ 180,000 = 20.0%; 12,500 ÷ 90,000 = 13.9%.\nW4 34,650 ÷ 150 = 231.0; 25,050 ÷ 50 = 501.0.\nRent comparison: Books 150 × 100 = 15,000 and Stationery 50 × 100 = 5,000, both far below their net profits (34,650 and 25,050).\nAdvice: (1) Expand Stationery (or give it more space): it earns a better gross profit %, net profit % and profit per m² (501.0 against 231.0).\n(2) Keep Books: it earns the larger profit in euro (34,650) and far more than letting its space would.\n(3) Do not let either space: the rent (15,000 and 5,000) is less than the profit.\n(4) Net profit depends on how the shared costs were apportioned, so check the basis before acting."
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "loId": "acc19-s1",
+  "chapterId": "acc19",
+  "subsection": "1. Farm records and final accounts",
+  "syllabusRef": "8.6.5",
+  "notes": [
+    {
+      "h": "Why farms keep accounts",
+      "b": "A farm is a business, and a farmer needs accounts for the same reasons as any other business owner. The accounts answer practical questions about tax, borrowing, grants and running the farm.",
+      "points": [
+        "A farm is a business, so every farmer should keep proper accounts.",
+        "Reason 1: to ascertain income tax liability, which means working out the profit on which the farmer's tax is due.",
+        "Reason 2: to acquire bank loans, because a bank wants to see the farm's accounts before it lends.",
+        "Reason 3: to support applications for government and EU grants (payments made to farmers that do not have to be repaid).",
+        "Reason 4: to make management decisions, so that choices about the farm rest on figures.",
+        "Three sets of accounts are prepared: receipts and payments accounts (a record of cash in and out); enterprise analysis accounts (the profit of each activity); and the general profit and loss account and balance sheet (the whole farm's profit, and what it owns and owes).",
+        "The final accounts use the same ideas as any business. Income and expenses belong to the year they are earned or used, not the year the cash moves (accruals and prepayments). Fixed assets are depreciated, and capital = assets − liabilities."
+      ],
+      "tip": "Answer the short written part of a farm question. In 2011 OL it was worth 6 marks and some candidates made no attempt at it. Use the purposes of farm accounts and the advantages of enterprise accounts."
+    },
+    {
+      "h": "The types of farm enterprise",
+      "b": "An enterprise is one type of farming activity run for profit. Knowing the types matters because a farm with more than one needs extra accounts to show how each one performs.",
+      "points": [
+        "The seven enterprises named in the guidelines are dairy, beef, deer, tillage (growing crops such as grain), sheep, pigs and poultry.",
+        "Most farmers specialise in one or more enterprises. A mixed farm has more than one, for example cattle/milk and sheep, or cattle/milk and grain, as on past papers.",
+        "A farmer whose operation is confined to one type of enterprise prepares a trading and profit and loss account in the same manner as any business, then a balance sheet.",
+        "The enterprise analysis step is needed only when there are two or more enterprises, because only then is there a need to split the profit between activities."
+      ]
+    },
+    {
+      "h": "The analysed receipts and payments account",
+      "b": "This is the farm's cash record, set out so that every item is sorted by the enterprise it belongs to. It is the source of the figures used later in the enterprise analysis accounts.",
+      "points": [
+        "An analysed receipts and payments account is an analysed cash book: every receipt and payment is recorded under a heading for each enterprise, with sub-headings within each enterprise. Within cattle/milk, for example, there are sale of milk, sale of cattle and purchase of cattle.",
+        "Layout: receipts on one side and payments on the other, each with a total column and one analysis column for each enterprise, plus a column for items that belong to the whole farm or are shared, such as single farm payment, wages, electricity and repairs.",
+        "Each item is entered once in the total column and once in the analysis column it belongs to, so the analysis columns must add across to the total column.",
+        "Opening bank balance + total receipts − total payments = closing bank balance.",
+        "The totals of the analysis columns are the figures used in the enterprise analysis accounts. Shared totals are divided between the enterprises as the question instructs.",
+        "Receipts include farm sales (milk, cattle, lambs, wool, grain), the single farm payment and other grants. A grant or payment received is income, never expenditure: treating it as an expenditure item was a common error in 2011 OL.",
+        "The single farm payment is also called the basic payment scheme on some papers. It is the same item."
+      ],
+      "tip": "On the papers read, the summary of receipts and payments is given already analysed by item. Learn the layout anyway, because the syllabus says you draw it up."
+    },
+    {
+      "h": "Worked example: the receipts side",
+      "b": "Sample data: a mixed farm has two enterprises, cattle/milk and sheep. The opening bank balance on 01/01/2025 is 15,000. This table is the receipts side.",
+      "points": [
+        "Each sale goes in the total column and in the column of the enterprise it belongs to: milk and cattle in cattle/milk, lambs and wool in sheep.",
+        "The single farm payment of 12,000 belongs to both enterprises, so it goes in the shared column.",
+        "Check across: 100,000 + 18,500 + 12,000 = 130,500, the total receipts."
+      ],
+      "table": "| Receipts | Total € | Cattle/milk € | Sheep € | Shared € |\n| Sale of milk | 70,000 | 70,000 | | |\n| Sale of cattle | 30,000 | 30,000 | | |\n| Sale of lambs | 18,000 | | 18,000 | |\n| Sale of wool | 500 | | 500 | |\n| Single farm payment | 12,000 | | | 12,000 |\n| | --- | --- | --- | --- |\n| **Total receipts** | **130,500** | **100,000** | **18,500** | **12,000** |\n| | === | === | === | === |"
+    },
+    {
+      "h": "Worked example: the payments side",
+      "b": "Sample data, same farm. Payments are sorted in the same way: costs of one enterprise go in its column, and costs both enterprises use go in the shared column.",
+      "points": [
+        "The purchase of cattle (20,000) belongs to cattle/milk and the purchase of sheep (4,000) belongs to sheep.",
+        "Fertiliser, electricity, repairs and wages are shared by both enterprises, so they go in the shared column: 8,000 + 6,000 + 5,000 + 24,000 = 43,000.",
+        "Check across: 20,000 + 4,000 + 43,000 = 67,000, the total payments."
+      ],
+      "table": "| Payments | Total € | Cattle/milk € | Sheep € | Shared € |\n| Purchase of cattle | 20,000 | 20,000 | | |\n| Purchase of sheep | 4,000 | | 4,000 | |\n| Fertiliser | 8,000 | | | 8,000 |\n| Electricity | 6,000 | | | 6,000 |\n| Repairs | 5,000 | | | 5,000 |\n| Wages | 24,000 | | | 24,000 |\n| | --- | --- | --- | --- |\n| **Total payments** | **67,000** | **20,000** | **4,000** | **43,000** |\n| | === | === | === | === |"
+    },
+    {
+      "h": "Worked example: the closing bank balance",
+      "b": "The two sides of the account give the closing bank balance, which is the cash the farm has left at the year end.",
+      "points": [
+        "Opening bank balance 15,000 + total receipts 130,500 − total payments 67,000 = 78,500.",
+        "The shared 12,000 and 43,000 are divided between the enterprises as the question instructs, in the enterprise analysis accounts."
+      ],
+      "table": "| | € |\n| Opening bank balance 01/01/2025 | 15,000 |\n| Add total receipts | 130,500 |\n| Less total payments | (67,000) |\n| | --- |\n| **Closing bank balance 31/12/2025** | **78,500** |\n| | === |"
+    },
+    {
+      "h": "Stock valuation on a farm",
+      "b": "Stock is what the farm holds at the year end: animals, and for some farms seed, fertiliser and feed. Its value changes the profit, so you need to know how it is shown.",
+      "points": [
+        "Farm stock is livestock (cattle, sheep and so on), and for tillage and similar farms also stocks of seeds, fertiliser and feedstuffs. Closing stock is valued as the question instructs. The value is given, so do not work it out from numbers of animals unless the question supplies a method.",
+        "The general rule for valuing stock is the lower of cost and net realisable value (the selling price less the cost of selling), with FIFO (first in, first out) for issues. On farm questions the values are normally given.",
+        "Livestock opening and closing values are given by enterprise. Increase in value = closing − opening; a decrease is the reverse.",
+        "Two equivalent ways show livestock in an enterprise account; the question's layout decides and the profit is the same. (1) Cost of sales: opening stock + purchases − closing stock. (2) Income and expenditure: an increase in value is income (a decrease, expenditure) and purchases are expenditure.",
+        "Stocks of fertiliser, feedstuffs and seeds: cost used = opening stock + purchases − closing stock. If seeds are shown with \"decrease in stock\", the purchases are shown separately and the decrease in stock (opening − closing) is added to expenditure.",
+        "Closing stock appears in the balance sheet as a current asset (something the farm expects to turn into cash within a year). Opening stock is the closing stock of the year before.",
+        "A wrong closing stock changes the profit, the balance sheet and next year's opening figure. The 2020 HL scheme listed: two periods affected; cost of sales, gross profit, net profit and tax liability wrong; ratios (stock turnover, mark-up, profit percentages, current ratio) wrong; borrowing affected."
+      ],
+      "tip": "An increase in livestock value is income (or a smaller cost of sales), never an asset purchase, and you never add the closing value as income. Use one layout for the same animals, never both."
+    },
+    {
+      "h": "Livestock using the cost of sales layout",
+      "b": "Sample data: cattle have an opening value of 80,000 and a closing value of 90,000, and 20,000 of cattle were bought. Method 1 treats stock like the cost of sales of a trader.",
+      "points": [
+        "Opening stock 80,000 + purchases of cattle 20,000 − closing stock 90,000 = cost of sales of 10,000.",
+        "The closing stock is deducted because those animals are still on the farm and have not been used up in the year."
+      ],
+      "table": "| | € |\n| Opening stock 01/01/2025 | 80,000 |\n| Purchases of cattle | 20,000 |\n| Less closing stock 31/12/2025 | (90,000) |\n| | --- |\n| **Cost of sales** | **10,000** |\n| | === |"
+    },
+    {
+      "h": "Livestock using the income and expenditure layout",
+      "b": "Method 2 uses the same cattle: the change in value is shown as income or expenditure, and the purchases as expenditure. It gives the same profit as the cost of sales layout.",
+      "points": [
+        "The increase in value of cattle (90,000 − 80,000) is 10,000, shown as income. The purchases of 20,000 are shown as expenditure, so the net effect on profit is (10,000).",
+        "Both methods charge 10,000 against profit.",
+        "If the value had fallen from 80,000 to 75,000, the decrease of 5,000 would be shown as expenditure under Method 2."
+      ],
+      "table": "| | € |\n| Increase in value of cattle (90,000 − 80,000), shown as income | 10,000 |\n| Purchases of cattle, shown as expenditure | (20,000) |\n| | --- |\n| **Net effect on profit** | **(10,000)** |\n| | === |"
+    },
+    {
+      "h": "Stocks of fertiliser and seeds",
+      "b": "Fertiliser, feed and seed are used up during the year. The cost of what was used is found from the stock figures, not from the purchases alone.",
+      "points": [
+        "Sample data for fertiliser: opening stock 3,000, bought 20,000, closing stock 2,500. Fertiliser used = 3,000 + 20,000 − 2,500 = 20,500.",
+        "Seeds, sample data: opening stock 800, closing stock 300, seed bought 6,000. The purchases of 6,000 are shown in expenditure, and the decrease in stock (800 − 300 = 500) is added to expenditure."
+      ],
+      "table": "| | € |\n| Opening stock of fertiliser | 3,000 |\n| Add purchases | 20,000 |\n| Less closing stock | (2,500) |\n| | --- |\n| **Fertiliser used** | **20,500** |\n| | === |"
+    },
+    {
+      "h": "From cash figures to income and expense for the year",
+      "b": "The cash paid or received in a year is not the same as the income or expense of that year. Amounts owed at the start and the end of the year have to be added or deducted.",
+      "points": [
+        "A cash figure is turned into the year's expense: payments + amount due (owed) at the end − amount due at the start. For income: receipts + amount due to the farmer at the end − amount due at the start.",
+        "Electricity (or light, heat and fuel) = paid + due at year end − due at year start. A stock of fuel at the start is added; a stock of fuel at the end is deducted.",
+        "Milk = milk cheques received + milk cheque due at the end − milk cheque due at the start.",
+        "Fertiliser, feed or seed bought on credit: cash paid + creditors (amounts owed to suppliers) at the end (− creditors at the start).",
+        "Prepaid items, such as medicines paid for in advance: add the opening prepayment and deduct the closing prepayment.",
+        "Wages due at the start: the cash wages paid in the year included paying last year's wages, so deduct the opening wages due (and add any wages due at the end). Do not add them."
+      ],
+      "tip": "The calculation of the figure for electricity was a challenge in 2011 OL. Write it as a working: paid + due at year end − due at year start."
+    },
+    {
+      "h": "Produce, private items, loans and investments",
+      "b": "Some cash items need more than an adjustment for amounts due: they may not be farm expenses at all, or they may mix capital and interest. These are the special cases.",
+      "points": [
+        "Farm produce used by the family (milk, lamb) is a drawing (something the owner takes for private use). It is added to the income of its enterprise, as if sold, and appears again in the drawings account. Do not deduct it from sales or treat it as an expense.",
+        "Private items paid out of the farm cheque book, such as private health insurance, are not farm expenses. Remove them from the expense, for example from veterinary fees and medicines; they are drawings.",
+        "Loan repayment plus interest in one cheque: the capital repaid is not an expense; only the interest is. The cheque = loan × (1 + annual rate × months ÷ 12), so loan = cheque ÷ (1 + rate × months ÷ 12) and interest = cheque − loan.",
+        "Investment income: if \"n months' interest due\" is given at a date, monthly interest = amount due ÷ n, interest for the year = monthly × 12, and value of the investment = interest for the year ÷ interest rate.",
+        "Sample data: three months' interest due 150 at 01/01, on a 3% investment bond. Monthly interest 150 ÷ 3 = 50; interest for the year 50 × 12 = 600; investment = 600 ÷ 3% = 20,000.",
+        "Investment interest and grants not tied to one enterprise (environmental scheme payments, forestry premium) are income of the general profit and loss account, not of an enterprise. Expenses not divided between enterprises (light, heat and fuel, repairs, loan interest, depreciation) also go to the general account."
+      ]
+    },
+    {
+      "h": "Sharing a cost between farm and household",
+      "b": "Many farmers use the same car, electricity and buildings for both the farm and the home. Only the farm's share of such a cost is a farm expense.",
+      "points": [
+        "Where a question says other expenses are apportioned x% farm and y% household, only the farm share is charged in the general profit and loss account. The household share is a drawing and goes to the drawings account. Apply this after the adjustments for amounts due and prepaid.",
+        "Depreciation (the fall in an asset's value through use): land is not depreciated. Buildings and vehicles or machinery are depreciated on cost at the rate given.",
+        "Where a question gives \"land and buildings at cost\" and \"land at cost\", the buildings cost is the difference.",
+        "Accumulated depreciation to date (the total charged in earlier years) is deducted from cost in the statement of capital and the balance sheet. The whole year's depreciation is deducted from the asset, but only the farm share is an expense; the household share is a drawing.",
+        "Following the 2024 HL scheme, machinery bought during the year is depreciated for the full year at the rate on its cost, so the base is opening cost + additions. Follow the question's instruction where it gives one."
+      ],
+      "tip": "Remove private items such as health insurance from the expense before sharing it between enterprises. Charge only the farm share to the general profit and loss account, and send the household share to the drawings account."
+    },
+    {
+      "h": "The statement of capital: Ordinary Level",
+      "b": "The statement of capital finds what the owner has invested in the farm at the start of the year. Everything else in the final accounts starts from this figure.",
+      "points": [
+        "Capital = total assets − total liabilities at the date given (01/01).",
+        "Ordinary Level questions give a list of assets and liabilities (land, farm buildings, machinery at cost, value of livestock, bank, electricity due, wages due). Use the values as given.",
+        "Layout: assets in one list with a total, liabilities listed below with a total deducted, then capital. This is how it appears on the SEC papers.",
+        "Sample data on 01/01/2025: land 600,000; farm buildings 240,000; machinery at cost 90,000; value of cattle 80,000; value of sheep 20,000; bank 15,000. Total assets are 1,045,000.",
+        "Electricity due 600 and wages due 900 are liabilities (amounts the farm owes), totalling 1,500. Capital = 1,045,000 − 1,500 = 1,043,500."
+      ],
+      "table": "| | € | € |\n| Land | 600,000 | |\n| Farm buildings | 240,000 | |\n| Machinery at cost | 90,000 | |\n| Value of cattle | 80,000 | |\n| Value of sheep | 20,000 | |\n| Bank | 15,000 | |\n| | --- | |\n| Total assets | | 1,045,000 |\n| Electricity due | 600 | |\n| Wages due | 900 | |\n| | --- | |\n| Less liabilities | | (1,500) |\n| | | --- |\n| **Capital 01/01/2025** | | **1,043,500** |\n| | | === |"
+    },
+    {
+      "h": "The statement of capital: with accumulated depreciation",
+      "b": "Higher Level papers give the cost of the fixed assets and say how many years of depreciation have built up, so you deduct it yourself. They also add debtors, prepayments and a loan.",
+      "points": [
+        "Sample data (farm B, used in the next examples) on 01/01/2025: land and buildings at cost 300,000 (land at cost 150,000); vehicles and machinery at cost 80,000; cattle 60,000; sheep 24,000. All fixed assets have two years' accumulated depreciation: buildings 2% of cost a year, vehicles and machinery 10%.",
+        "Higher Level questions also give debtors (milk cheque due 4,000), prepayments (medicines prepaid 150), stock of fuel 300, bank 20,000, electricity due 200 and a bank loan of 10,000.",
+        "Buildings cost = 300,000 − 150,000 = 150,000. Accumulated depreciation on buildings = 150,000 × 2% × 2 = 6,000; on machinery = 80,000 × 10% × 2 = 16,000.",
+        "Livestock, debtors, stocks and bank total 108,450. Total assets are 466,450; liabilities (electricity due 200 and bank loan 10,000) are 10,200, so capital = 456,250."
+      ],
+      "table": "| | € | € |\n| Land and buildings at cost | 300,000 | |\n| Less accumulated depreciation (150,000 × 2% × 2) | (6,000) | |\n| | --- | |\n| Land and buildings, net | | 294,000 |\n| Vehicles and machinery at cost | 80,000 | |\n| Less accumulated depreciation (80,000 × 10% × 2) | (16,000) | |\n| | --- | |\n| Vehicles and machinery, net | | 64,000 |\n| Value of cattle | 60,000 | |\n| Value of sheep | 24,000 | |\n| Milk cheque due | 4,000 | |\n| Medicines prepaid | 150 | |\n| Stock of fuel | 300 | |\n| Bank | 20,000 | |\n| | --- | |\n| Livestock, debtors, stocks and bank | | 108,450 |\n| | | --- |\n| Total assets | | 466,450 |\n| Electricity due | 200 | |\n| Bank loan | 10,000 | |\n| | --- | |\n| Less liabilities | | (10,200) |\n| | | --- |\n| **Capital 01/01/2025** | | **456,250** |\n| | | === |"
+    },
+    {
+      "h": "Farm B: sales, fertiliser and veterinary figures",
+      "b": "Farm B's cheque payments and lodgments for the year ended 31/12/2025 are turned into the year's figures (sample data). Some shared expenses are divided 70% cattle/milk and 30% sheep: general farm expenses, fertiliser, and veterinary fees and medicines.",
+      "points": [
+        "At 31/12/2025: milk cheque due 4,500; creditors for fertiliser 600; stock of fuel 400; electricity due 250; medicines prepaid 100.",
+        "W1 Milk = 60,000 − 4,000 (due 01/01) + 4,500 (due 31/12) = 60,500.",
+        "W2 Cattle and calves sold = 12,000 + 5,000 = 17,000. Sheep and lambs sold = 9,000 + 7,000 = 16,000.",
+        "W3 Fertiliser = 10,000 + 600 = 10,600. Cattle/milk 70% = 7,420; sheep 30% = 3,180.",
+        "W4 General farm expenses 6,000: cattle/milk 70% = 4,200; sheep 1,800 (30%).",
+        "W5 Veterinary fees and medicines = 2,500 + 150 (prepaid 01/01) − 100 (prepaid 31/12) − 900 (private health insurance) = 1,650. Cattle/milk 70% = 1,155; sheep 30% = 495.",
+        "Adjust first, then divide: the shares given to the two enterprises must add back to the whole figure, for example 7,420 + 3,180 = 10,600."
+      ],
+      "tip": "The apportionment of expenses was incorrect in 2011 OL. Use the ratio the question gives, and check that the two enterprises' shares add back to the total."
+    },
+    {
+      "h": "Farm B: light, heat and fuel, loan, repairs and depreciation",
+      "b": "The rest of farm B's figures are expenses of the whole farm. They are not divided between enterprises, and all are 80% farm and 20% household.",
+      "points": [
+        "W6 Light, heat and fuel = 9,000 + 300 (fuel stock 01/01) − 400 (fuel stock 31/12) − 200 (electricity due 01/01) + 250 (electricity due 31/12) = 8,950. Farm 80% = 7,160; household 20% = 1,790.",
+        "W7 Loan: 10,600 = 106% of the loan (8% × 9 ÷ 12 = 6%), so loan = 10,600 ÷ 1.06 = 10,000 and interest = 600. Farm 80% = 480; household 20% = 120.",
+        "W8 Repairs 3,000: farm 80% = 2,400; household 20% = 600.",
+        "W9 Depreciation, machinery = (80,000 + 12,000) × 10% = 9,200: farm 80% = 7,360; household 20% = 1,840. The 12,000 is machinery bought in the year. Buildings = 150,000 × 2% = 3,000: farm 80% = 2,400; household 20% = 600.",
+        "W10 Increase in value: cattle 66,000 − 60,000 = 6,000; sheep 28,000 − 24,000 = 4,000.",
+        "W11 Gross profits from the enterprise analysis accounts (next subsection): cattle/milk 62,225; sheep 14,425.",
+        "Produce used by the family was milk 500 and lamb 300. Private health insurance of 900 was taken out of the veterinary expense. All three go to the drawings account."
+      ]
+    },
+    {
+      "h": "The general profit and loss account",
+      "b": "The enterprise accounts only cover costs that belong to one enterprise. The general profit and loss account collects everything else and gives the profit of the whole farm.",
+      "points": [
+        "It collects what cannot be given to one enterprise: the gross profit (or profit) of each enterprise, then other income, less the expenses of the whole farm, to give the overall profit or loss.",
+        "Its purposes (2015 HL scheme): it includes the expenses and gains that cannot be allocated directly to individual enterprises, and it gives the overall profit or loss of the farm.",
+        "Layout: vertical; income (gross profit of each enterprise, then investment interest and grants for the whole farm), then expenses, then net profit.",
+        "A loss in an enterprise is deducted from the other enterprise's profit.",
+        "Only the farm share of mixed farm/household expenses is charged; the household share goes to the drawings account.",
+        "The farm's net profit is the starting figure for capital movement: opening capital + net profit − drawings = closing capital.",
+        "A farm with one enterprise prepares an ordinary trading and profit and loss account."
+      ],
+      "tip": "Charge only the farm share of expenses that are shared with the household, and check the gross profits you carry in come from the enterprise accounts, not from the cash figures."
+    },
+    {
+      "h": "Worked example: general profit and loss account, farm B",
+      "b": "Sample data. The account for farm B brings together the two gross profits, the environmental scheme payment and the farm share of each whole-farm expense.",
+      "points": [
+        "Income: the gross profits of 62,225 (cattle/milk) and 14,425 (sheep) from the enterprise accounts, plus the environmental scheme payment of 2,500, which is not tied to one enterprise. Total income = 79,150.",
+        "Expenses are the farm shares from W6 to W9: light, heat and fuel 7,160; repairs 2,400; loan interest 480; depreciation of machinery 7,360 and of buildings 2,400. Total expenses = 19,800.",
+        "Check: 62,225 + 14,425 + 2,500 = 79,150; 7,160 + 2,400 + 480 + 7,360 + 2,400 = 19,800; 79,150 − 19,800 = 59,350 net profit."
+      ],
+      "table": "| | € | € |\n| Gross profit, cattle/milk | 62,225 | |\n| Gross profit, sheep | 14,425 | |\n| Environmental scheme payment | 2,500 | |\n| | --- | |\n| Total income | | 79,150 |\n| Light, heat and fuel (W6) | 7,160 | |\n| Repairs (W8) | 2,400 | |\n| Loan interest (W7) | 480 | |\n| Depreciation, machinery (W9) | 7,360 | |\n| Depreciation, buildings (W9) | 2,400 | |\n| | --- | |\n| Total expenses | | (19,800) |\n| | | --- |\n| **Net profit** | | **59,350** |\n| | | === |"
+    },
+    {
+      "h": "The drawings account",
+      "b": "Drawings are what the family took out of the farm for private use. The account adds them up so they can be deducted from capital in the balance sheet.",
+      "points": [
+        "Drawings are cash drawings, farm produce used, private items paid from farm funds, and the household share of mixed expenses.",
+        "Layout: a two-sided ledger account; the items go on the debit side, and the total is transferred to the credit side as Capital.",
+        "Sample data, farm B: milk 500, lamb 300, private health insurance 900, and the 20% household shares of light, heat and fuel 1,790, repairs 600, loan interest 120, depreciation of machinery 1,840 and of buildings 600.",
+        "Check: 500 + 300 + 900 + 1,790 + 600 + 120 + 1,840 + 600 = 6,650.",
+        "Produce drawn appears in both the enterprise account (as income) and the drawings account (a debit). The two entries do not cancel in the farm's profit.",
+        "The drawings total is deducted from capital in the balance sheet."
+      ],
+      "tip": "Drawings were included as an expenditure item, or left out altogether, in 2011 OL. Add produce to the income of its enterprise, enter it as a debit in the drawings account, and deduct the drawings total from capital.",
+      "table": "| Dr | € | Cr | € |\n| Milk | 500 | Capital | 6,650 |\n| Lamb | 300 | | |\n| Private health insurance | 900 | | |\n| Light, heat and fuel (20%) | 1,790 | | |\n| Repairs (20%) | 600 | | |\n| Loan interest (20%) | 120 | | |\n| Depreciation, machinery (20%) | 1,840 | | |\n| Depreciation, buildings (20%) | 600 | | |\n| | --- | | --- |\n| **Total** | **6,650** | **Total** | **6,650** |\n| | === | | === |"
+    },
+    {
+      "h": "The balance sheet",
+      "b": "The balance sheet shows what the farm owns and owes at the year end, and how it is financed. It is laid out as for any business.",
+      "points": [
+        "Vertical format: fixed assets, current assets, current liabilities, net current assets (working capital), total net assets, financed by capital (and any long-term loan).",
+        "Fixed assets (assets kept for several years): land at cost; buildings and machinery at cost less accumulated depreciation, including this year's depreciation.",
+        "Current assets: livestock at closing value, closing stocks of feed, fertiliser and seed, amounts due to the farmer (milk cheque due), prepayments, stock of fuel and bank.",
+        "Current liabilities (debts due within a year): creditors and expenses due, such as electricity due and loan interest due.",
+        "Financed by: opening capital + net profit − drawings = closing capital. A long-term bank loan is added below capital on the financed by side.",
+        "Balancing check: total net assets = capital + any long-term loan.",
+        "Where a loan has interest due at the year end, the full year's interest is the expense (paid + due), and the amount due is a current liability."
+      ]
+    },
+    {
+      "h": "Worked example: balance sheet, farm B, at 31/12/2025",
+      "b": "Sample data. The balance sheet uses the year-end figures from the workings and the capital, net profit and drawings worked out above.",
+      "points": [
+        "Fixed assets: land 150,000; buildings cost 150,000 less depreciation (6,000 + 3,000 = 9,000); vehicles and machinery cost 92,000 less depreciation (16,000 + 9,200 = 25,200).",
+        "Financed by: capital 456,250 + net profit 59,350 − drawings 6,650 = 508,950.",
+        "Check: 150,000 + 141,000 + 66,800 = 357,800; 357,800 + 151,150 = 508,950. Net assets equal capital, so the balance sheet balances."
+      ],
+      "table": "| | € | € |\n| **Fixed assets** | | |\n| Land at cost | 150,000 | |\n| Buildings: cost 150,000 less depreciation 9,000 | 141,000 | |\n| Vehicles and machinery: cost 92,000 less depreciation 25,200 | 66,800 | |\n| | --- | |\n| | | 357,800 |\n| **Current assets** | | |\n| Value of cattle | 66,000 | |\n| Value of sheep | 28,000 | |\n| Milk cheque due | 4,500 | |\n| Medicines prepaid | 100 | |\n| Stock of fuel | 400 | |\n| Bank | 53,000 | |\n| | --- | |\n| Total current assets | 152,000 | |\n| **Less current liabilities** | | |\n| Creditors for fertiliser | (600) | |\n| Electricity due | (250) | |\n| | --- | |\n| Net current assets | | 151,150 |\n| | | --- |\n| **Total net assets** | | **508,950** |\n| | | === |\n| **Financed by** | | |\n| Capital 01/01/2025 | 456,250 | |\n| Add net profit | 59,350 | |\n| Less drawings | (6,650) | |\n| | --- | |\n| **Capital 31/12/2025** | | **508,950** |\n| | | === |"
+    },
+    {
+      "h": "The trial balance route at Ordinary Level",
+      "b": "On some Ordinary Level questions (2016 and 2023) the figures come from a trial balance, a list of all the ledger balances, instead of a receipts and payments summary. The enterprise accounts give the gross profits, and the general account and balance sheet follow.",
+      "points": [
+        "Sample data, farm C (mixed: cattle/milk and grain), trial balance on 31/12/2025. Debit: land 400,000; farm buildings (cost 120,000) 108,000; machinery (cost 60,000) 40,000; stocks 01/01/2025: cattle 50,000, grain seeds 800, fertiliser 3,000, feedstuffs 6,000.",
+        "Debit, continued: purchases: cattle 15,000, grain seeds 6,000, fertiliser 20,000, feedstuffs 18,000; electricity 7,000; veterinary fees 2,500; farm wages 30,000; repairs to machinery 4,000; loan interest 5,000; bank 9,000; drawings of cash 15,000.",
+        "Credit: 8% loan from bank (taken before 01/01/2025) 100,000; sales: grain 25,000, milk 90,000, cattle 12,000; basic payment 20,000; capital 492,300. Both sides total 739,300.",
+        "Further information: closing stock cattle 58,000, fertiliser 2,500, feedstuffs 5,000, grain seeds 300. The basic payment is divided equally between the enterprises. Wages, repairs and fertiliser are shared 60% cattle/milk, 40% grain. Veterinary fees and feedstuffs belong to cattle/milk only; seeds to grain only.",
+        "Milk used by the family was 1,500. Depreciation: buildings 2% of cost, machinery 10% of cost. Loan interest due at the year end is 3,000: the year's interest is 8% × 100,000 = 8,000, of which 5,000 was paid.",
+        "The enterprise analysis accounts (next subsection) give gross profit: cattle/milk 52,300; grain 6,700.",
+        "In this route, drawings = drawings of cash + produce used by the family = 15,000 + 1,500 = 16,500."
+      ],
+      "tip": "Electricity, loan interest and depreciation stay in the general profit and loss account in this route. Take the closing stock figures from the further information, not the trial balance."
+    },
+    {
+      "h": "Trial balance route: general profit and loss account, farm C",
+      "b": "Sample data. The general account for farm C takes the two gross profits and the whole-farm expenses, using the full year's loan interest.",
+      "points": [
+        "Total income = 52,300 + 6,700 = 59,000.",
+        "Loan interest is 5,000 paid + 3,000 due = 8,000. Depreciation: buildings 2% × 120,000 = 2,400; machinery 10% × 60,000 = 6,000.",
+        "Total expenses = 7,000 + 8,000 + 2,400 + 6,000 = 23,400, so net profit = 59,000 − 23,400 = 35,600."
+      ],
+      "table": "| | € | € |\n| Gross profit, cattle/milk | 52,300 | |\n| Gross profit, grain | 6,700 | |\n| | --- | |\n| Total income | | 59,000 |\n| Electricity | 7,000 | |\n| Loan interest (5,000 paid + 3,000 due) | 8,000 | |\n| Depreciation, buildings (2% × 120,000) | 2,400 | |\n| Depreciation, machinery (10% × 60,000) | 6,000 | |\n| | --- | |\n| Total expenses | | (23,400) |\n| | | --- |\n| **Net profit** | | **35,600** |\n| | | === |"
+    },
+    {
+      "h": "Trial balance route: balance sheet, farm C",
+      "b": "Sample data. The balance sheet at 31/12/2025 has a long-term bank loan, so the financed by side shows capital and the loan, and both together equal the total net assets.",
+      "points": [
+        "Accumulated depreciation to 31/12/2025: buildings 120,000 − 108,000 = 12,000 + 2,400 = 14,400; machinery 60,000 − 40,000 = 20,000 + 6,000 = 26,000.",
+        "The loan interest due of 3,000 is a current liability.",
+        "Capital 31/12/2025 = 492,300 + 35,600 − 16,500 = 511,400. Adding the bank loan of 100,000 gives 611,400.",
+        "Check: 539,600 + 71,800 = 611,400; 511,400 + 100,000 = 611,400."
+      ],
+      "table": "| | € | € |\n| **Fixed assets** | | |\n| Land | 400,000 | |\n| Buildings: cost 120,000 less depreciation 14,400 | 105,600 | |\n| Machinery: cost 60,000 less depreciation 26,000 | 34,000 | |\n| | --- | |\n| | | 539,600 |\n| **Current assets** | | |\n| Stock, cattle | 58,000 | |\n| Stock, fertiliser | 2,500 | |\n| Stock, feedstuffs | 5,000 | |\n| Stock, grain seeds | 300 | |\n| Bank | 9,000 | |\n| | --- | |\n| Total current assets | 74,800 | |\n| **Less current liabilities** | | |\n| Loan interest due | (3,000) | |\n| | --- | |\n| Working capital | | 71,800 |\n| | | --- |\n| **Total net assets** | | **611,400** |\n| | | === |\n| **Financed by** | | |\n| Capital 01/01/2025 | 492,300 | |\n| Add net profit | 35,600 | |\n| Less drawings | (16,500) | |\n| | --- | |\n| Capital 31/12/2025 | | 511,400 |\n| Bank loan | | 100,000 |\n| | | --- |\n| **Total** | | **611,400** |\n| | | === |"
+    }
+  ],
+  "keyTerms": [
+    { "term": "Enterprise", "definition": "One type of farming activity run for profit, such as dairy, beef, deer, tillage, sheep, pigs or poultry." },
+    { "term": "Mixed farm", "definition": "A farm with more than one enterprise, for example cattle/milk and sheep." },
+    { "term": "Analysed receipts and payments account", "definition": "An analysed cash book in which every receipt and payment is recorded under a heading for each enterprise, with a column for shared items." },
+    { "term": "Single farm payment", "definition": "A payment received by the farm, also called the basic payment scheme; it is income, never expenditure." },
+    { "term": "Enterprise analysis account", "definition": "A trading, profit and loss account for one enterprise, whose balance, the gross profit, is transferred to the general profit and loss account." },
+    { "term": "General profit and loss account", "definition": "The account that collects the gross profit of each enterprise and the income and expenses that cannot be given to one enterprise, to give the overall profit or loss of the farm." },
+    { "term": "Drawings (farm)", "definition": "What the family takes from the farm: cash, farm produce used, private items paid from farm funds and the household share of mixed expenses." },
+    { "term": "Drawings account", "definition": "A ledger account with the drawings on the debit side, the total being transferred to the credit side as Capital." },
+    { "term": "Statement of capital", "definition": "A statement of total assets less total liabilities at a date, which gives the opening capital." },
+    { "term": "Accumulated depreciation", "definition": "The total depreciation charged to an asset in earlier years, deducted from its cost in the statement of capital and balance sheet." },
+    { "term": "Cost of sales (livestock)", "definition": "Opening stock + purchases − closing stock, charged against the income of the enterprise." },
+    { "term": "Produce used by the family", "definition": "Farm output such as milk or lamb taken for the household; it is added to the income of its enterprise and is a drawing." },
+    { "term": "Creditors", "definition": "Amounts owed to suppliers, for example for fertiliser bought on credit; they are added to the cash paid to find the expense and are a current liability." },
+    { "term": "Working capital", "definition": "Current assets less current liabilities, also called net current assets." }
+  ],
+  "factCards": [
+    { "term": "Four reasons farmers keep accounts", "definition": "To ascertain income tax liability, to acquire bank loans, to support applications for government and EU grants, and to make management decisions." },
+    { "term": "Three sets of farm accounts", "definition": "Receipts and payments accounts; enterprise analysis accounts; the general profit and loss account and balance sheet." },
+    { "term": "Seven farm enterprises", "definition": "Dairy, beef, deer, tillage, sheep, pigs and poultry." },
+    { "term": "Layout of the analysed receipts and payments account", "definition": "Receipts on one side and payments on the other, each with a total column, one analysis column for each enterprise and a shared column; the analysis columns must add across to the total." },
+    { "term": "Closing bank balance", "definition": "Opening bank balance + total receipts − total payments." },
+    { "term": "Stock used (fertiliser, feed, seed)", "definition": "Opening stock + purchases − closing stock." },
+    { "term": "Livestock: two layouts", "definition": "Cost of sales is opening stock + purchases − closing stock; the other shows an increase in value as income (a decrease as expenditure) and purchases as expenditure; the profit is the same." },
+    { "term": "Electricity for the year", "definition": "Paid + due at year end − due at year start; a fuel stock at the start is added and at the end is deducted." },
+    { "term": "Milk income for the year", "definition": "Milk cheques received + milk cheque due at the end − milk cheque due at the start." },
+    { "term": "Wages due at the start of the year", "definition": "Deduct them from the cash wages paid, because the cash included paying last year's wages." },
+    { "term": "Loan repayment and interest in one cheque", "definition": "Loan = cheque ÷ (1 + rate × months ÷ 12); interest = cheque − loan; only the interest is an expense." },
+    { "term": "Investment from interest due", "definition": "Monthly interest = amount due ÷ number of months; interest for the year = monthly × 12; investment = interest for the year ÷ interest rate." },
+    { "term": "Where produce used by the family goes", "definition": "It is added to the income of its enterprise and appears again as a debit in the drawings account; it is not deducted from sales." },
+    { "term": "Household share of a mixed expense", "definition": "Only the farm share is charged in the general profit and loss account; the household share is a drawing and goes to the drawings account." },
+    { "term": "Depreciation base for buildings", "definition": "Land is not depreciated; where land and buildings at cost and land at cost are given, buildings cost is the difference." },
+    { "term": "Capital formulas", "definition": "Capital = total assets − total liabilities; closing capital = opening capital + net profit − drawings." },
+    { "term": "Balancing check for the farm balance sheet", "definition": "Total net assets = capital + any long-term loan." },
+    {"term": "Accounts prepared by a farmer with only one enterprise", "definition": "An ordinary trading and profit and loss account, as for any business, then a balance sheet. The enterprise analysis step is needed only when there are two or more enterprises."},
+    {"term": "Where analysis column totals of the cash book are used", "definition": "The totals of the analysis columns are the figures used in the enterprise analysis accounts; shared totals are divided as the question instructs."},
+    {"term": "Where closing stock appears in the farm balance sheet; what opening stock is", "definition": "Closing stock is a current asset in the balance sheet. Opening stock is the closing stock of the year before."},
+    {"term": "Effects of a wrong closing stock", "definition": "It changes profit, the balance sheet and next year's opening stock figure. Cost of sales, gross profit, net profit, tax liability, ratios and the amount the farmer may borrow are also affected."},
+    {"term": "Depreciation base for machinery bought during the year (2024 HL)", "definition": "Machinery bought during the year is depreciated for the full year at the rate on its cost, so the base is opening cost plus additions. Follow the question's instruction where given."},
+    {"term": "What Ordinary Level farm questions give for the balance sheet", "definition": "A list of assets and liabilities (land, farm buildings, machinery at cost, livestock value, bank, electricity due, wages due). Use the values as given."},
+    {"term": "Treatment of a loss in one enterprise", "definition": "A loss in one enterprise is deducted from the other enterprise's profit."},
+    {"term": "Layout of the vertical farm balance sheet", "definition": "Fixed assets, current assets, current liabilities, net current assets (working capital), total net assets, financed by capital (and any long-term loan)."},
+    {"term": "Drawings in the trial balance route (Ordinary Level)", "definition": "Drawings = drawings of cash plus produce used by the family. The trial balance gives stocks, purchases, sales and cash drawings; enterprise accounts give the gross profits."},
+    {"term": "Loan interest due at the year end", "definition": "The full year's interest is the expense (paid plus due). The amount due is a current liability."}
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State four reasons why a farmer keeps accounts, and name three types of farm enterprise.",
+      "model": "A farm is a business, so the farmer should keep proper accounts. Four reasons: to ascertain income tax liability; to acquire bank loans; to support applications for government and EU grants; and to make management decisions. Three types of farm enterprise are dairy, beef and sheep. Others are deer, tillage, pigs and poultry."
+    },
+    {
+      "marks": 20,
+      "prompt": "Draw up the analysed receipts and payments account of a farm with the enterprises cattle/milk and tillage (sample data below), and calculate the closing bank balance. Opening bank balance 7,000. Receipts: milk 40,000; sale of cattle 15,000; sale of barley 22,000; basic payment 8,000 (shared). Payments: purchase of cattle 6,000; seed 3,000 (tillage); fertiliser 5,000, wages 14,000, electricity 2,400 (all shared); veterinary fees 1,800 (cattle/milk).",
+      "model": "An analysed receipts and payments account is an analysed cash book. Each item is entered once in the total column and once in the analysis column it belongs to, and the analysis columns add across to the total. Receipts side:\n| Receipts | Total € | Cattle/milk € | Tillage € | Shared € |\n| Milk | 40,000 | 40,000 | | |\n| Sale of cattle | 15,000 | 15,000 | | |\n| Sale of barley | 22,000 | | 22,000 | |\n| Basic payment | 8,000 | | | 8,000 |\n| | --- | --- | --- | --- |\n| **Total receipts** | **85,000** | **55,000** | **22,000** | **8,000** |\n| | === | === | === | === |\nPayments side:\n| Payments | Total € | Cattle/milk € | Tillage € | Shared € |\n| Purchase of cattle | 6,000 | 6,000 | | |\n| Seed | 3,000 | | 3,000 | |\n| Veterinary fees | 1,800 | 1,800 | | |\n| Fertiliser | 5,000 | | | 5,000 |\n| Wages | 14,000 | | | 14,000 |\n| Electricity | 2,400 | | | 2,400 |\n| | --- | --- | --- | --- |\n| **Total payments** | **32,200** | **7,800** | **3,000** | **21,400** |\n| | === | === | === | === |\nClosing bank balance:\n| | € |\n| Opening bank balance | 7,000 |\n| Add total receipts | 85,000 |\n| Less total payments | (32,200) |\n| | --- |\n| **Closing bank balance** | **59,800** |\n| | === |\nWorkings: W1 55,000 + 22,000 + 8,000 = 85,000. W2 7,800 + 3,000 + 21,400 = 32,200. W3 7,000 + 85,000 − 32,200 = 59,800."
+    },
+    {
+      "marks": 25,
+      "prompt": "Higher Level style, sample data. A mixed farm: on 01/01/2025 land and buildings at cost 200,000 (land 120,000; three years' accumulated depreciation, buildings 2% of cost), machinery at cost 50,000 (three years, 10%), cattle 40,000, bank 6,000, electricity due 150. (a) Prepare the statement of capital (10). The enterprise accounts show gross profit: cattle/milk 30,000, sheep 9,000. The farm also received an environmental scheme payment of 1,500. Light, heat and fuel 4,000, repairs 2,000, loan interest 1,000, and depreciation (machinery 10% of cost, buildings 2% of cost) are 75% farm and 25% household. Milk used by the family was 600. (b) Prepare the general profit and loss account (10). (c) Prepare the drawings account (5).",
+      "model": "Workings: W1 buildings cost = 200,000 − 120,000 = 80,000. W2 depreciation, buildings = 80,000 × 2% = 1,600; machinery = 50,000 × 10% = 5,000. W3 household 25%: 1,000 + 500 + 250 + 1,250 + 400 = 3,400, plus milk 600 = 4,000.\n(a) Capital = total assets − total liabilities, with accumulated depreciation deducted from cost:\n| | € | € |\n| Land and buildings at cost | 200,000 | |\n| Less accumulated depreciation (80,000 × 2% × 3) | (4,800) | |\n| | --- | |\n| Land and buildings, net | | 195,200 |\n| Machinery at cost | 50,000 | |\n| Less accumulated depreciation (50,000 × 10% × 3) | (15,000) | |\n| | --- | |\n| Machinery, net | | 35,000 |\n| Value of cattle | 40,000 | |\n| Bank | 6,000 | |\n| | --- | |\n| Cattle and bank | | 46,000 |\n| | | --- |\n| Total assets | | 276,200 |\n| Electricity due | | (150) |\n| | | --- |\n| **Capital 01/01/2025** | | **276,050** |\n| | | === |\n(b) General profit and loss account, charging only the farm share (75%) of the mixed expenses:\n| | € | € |\n| Gross profit, cattle/milk | 30,000 | |\n| Gross profit, sheep | 9,000 | |\n| Environmental scheme payment | 1,500 | |\n| | --- | |\n| Total income | | 40,500 |\n| Light, heat and fuel (75% of 4,000) | 3,000 | |\n| Repairs (75% of 2,000) | 1,500 | |\n| Loan interest (75% of 1,000) | 750 | |\n| Depreciation, machinery (75% of 5,000) | 3,750 | |\n| Depreciation, buildings (75% of 1,600) | 1,200 | |\n| | --- | |\n| Total expenses | | (10,200) |\n| | | --- |\n| **Net profit** | | **30,300** |\n| | | === |\n(c) Drawings account: the household share of the mixed expenses and the milk used by the family, with the total transferred to capital:\n| Dr | € | Cr | € |\n| Milk | 600 | Capital | 4,000 |\n| Light, heat and fuel (25%) | 1,000 | | |\n| Repairs (25%) | 500 | | |\n| Loan interest (25%) | 250 | | |\n| Depreciation, machinery (25%) | 1,250 | | |\n| Depreciation, buildings (25%) | 400 | | |\n| | --- | | --- |\n| **Total** | **4,000** | **Total** | **4,000** |\n| | === | | === |"
+    }
+  ]
+}

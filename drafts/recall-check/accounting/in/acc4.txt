@@ -1,0 +1,213 @@
+CHAPTER acc4
+
+=== acc4-s1
+MUST-COVER ITEMS
+[acc4-s1:A1] An accrual (an "expense due" or "expense owing") is an expense that belongs to this year but has not been paid by the year end, e.g. electricity used in December and billed in January.
+[acc4-s1:A2] An accrual is a liability: the business owes it. It increases the expense charged to the Profit and Loss Account for the year.
+[acc4-s1:A3] Income due (income receivable, "income accrued") is income earned this year but not yet received at the year end, e.g. rent a tenant has not yet paid for the last month. It is an asset: someone owes the business. It increases the income for the year.
+[acc4-s1:A4] An accrual is a current liability under the creditors heading (amounts falling due within one year), shown apart from trade creditors (suppliers' invoices for goods or services bought on credit); an accrual is an expense the business knows it owes but has not yet been invoiced or has not yet paid (assumed).
+[acc4-s1:P1] A prepayment (an expense "prepaid" or "paid in advance") is an amount paid this year for a period that falls after the year end, e.g. insurance paid for a year that runs past the year end.
+[acc4-s1:P2] A prepayment is an asset: the business has paid for a benefit it has yet to receive. It reduces the expense charged to the Profit and Loss Account for the year.
+[acc4-s1:P3] Income received in advance (income prepaid) is money received this year for a period after the year end, e.g. rent paid by the tenant ahead of time. It is a liability: the business owes the service. It reduces the income for the year.
+[acc4-s1:P4] The four cases: expense due = current liability; expense prepaid = current asset; income due = current asset; income received in advance = current liability.
+[acc4-s1:P5] Private expenses: if part of an expense (e.g. insurance) is the owner's private cost, only the business part is charged to the Profit and Loss Account; the private part is treated as drawings (assumed).
+[acc4-s1:C1] The accruals (matching) concept: income and expenses are recorded in the year they are earned or incurred, not the year the cash moves, so the Profit and Loss Account shows the true profit for the period.
+[acc4-s1:C2] So the charge in the Profit and Loss Account is usually not the cash paid. Cash paid is adjusted for what was owed or prepaid at the start and at the end of the year.
+[acc4-s1:V1] A provision is an amount set aside (charged to the Profit and Loss Account) for an expected loss or expense whose exact amount is not known and is estimated, e.g. the provision for bad debts.
+[acc4-s1:V2] An accrual is a known expense not yet paid; a provision is an estimate. The prudence concept (assumed) is why provisions are made: do not overstate profit or assets.
+[acc4-s1:V3] In the Balance Sheet a provision for an asset is deducted from that asset (the provision for bad debts is deducted from debtors). Calculation and entries are in "Bad debts and the provision for bad debts".
+[acc4-s1:L1] Expense account with an accrual: the cash paid goes on the debit side (Bank); the closing accrual is carried down (balance c/d) on the debit side; the opening accrual brought down (balance b/d) from last year is on the credit side; the Profit and Loss Account entry (credit side) is the balancing figure and is the true charge.
+[acc4-s1:L2] Expense account with a prepayment: the opening prepayment b/d is on the debit side with the cash paid (Bank); the closing prepayment is carried down (balance c/d) on the credit side; the Profit and Loss Account entry (credit side) is the balancing figure.
+[acc4-s1:L3] The charge formula: charge = cash paid − opening accrual + closing accrual + opening prepayment − closing prepayment.
+[acc4-s1:L4] Both sides of the account must total the same; the balance c/d on one side becomes the balance b/d on the opposite side at the start of next year: a closing accrual b/d is on the credit side, a closing prepayment b/d is on the debit side.
+[acc4-s1:L5] Income account with income due: cash received (Bank) on the credit side; closing income due carried down (balance c/d) on the credit side; opening income due b/d on the debit side; the Profit and Loss Account transfer (debit side) is the balancing figure and is the income for the year.
+[acc4-s1:L6] Income account with income received in advance: opening received-in-advance b/d on the credit side; closing received-in-advance c/d on the debit side; cash received on the credit side; the Profit and Loss Account transfer (debit side) is the income for the year.
+[acc4-s1:L7] Income earned = cash received − opening income due + closing income due + opening received in advance − closing received in advance.
+[acc4-s1:L8] The Profit and Loss Account extract: gross profit, add income (e.g. rent received, commission received) at its adjusted figure, less each expense at its adjusted charge, giving net profit. Income goes on the add side, expenses on the less side.
+[acc4-s1:L9] Show workings: write each adjusted figure as a workings line (W1, W2 …) so the examiner can follow it and give marks for method.
+[acc4-s1:L10] Closing balances of the VAT, PAYE and PRSI accounts are the amounts owed to (or by) Revenue; they are carried down like any other ledger balance. The entries that build these accounts are in the subsection on VAT and statutory deductions.
+[acc4-s1:K1] Corrected profit: start from the net profit before adjustments, then adjust for each item: an expense due reduces profit; an expense prepaid increases profit; income due increases profit; income received in advance reduces profit.
+[acc4-s1:K2] Use this as a check on a Profit and Loss Account: the net profit worked from the ledger accounts must equal the corrected figure. A difference means an adjustment was missed or put the wrong way round.
+[acc4-s1:K3] Each adjustment changes profit once: an accrual of €x lowers profit by €x, and the matching liability of €x appears in the Balance Sheet, so the Balance Sheet still balances.
+[acc4-s1:B1] Prepayments (and income due) are listed under current assets.
+[acc4-s1:B2] Accruals (expenses due), income received in advance, and the amounts owing for VAT, PAYE and PRSI are listed under current liabilities (creditors: amounts falling due within one year).
+[acc4-s1:B3] If the business is owed a VAT refund by Revenue, it is a current asset; if it owes VAT, it is a current liability.
+[acc4-s1:B4] Net current assets (working capital) = total current assets − total current liabilities; the adjustments are part of both totals.
+[acc4-s1:B5] A provision for bad debts is deducted from debtors in current assets (detail in "Bad debts and the provision for bad debts").
+[acc4-s1:B6] Layout: vertical Balance Sheet extract: current assets (stock, debtors, prepayments, bank), then current liabilities, then net current assets.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Accrual (expense due) = An expense that belongs to this year but has not been paid by the year end; it is a current liability and increases the expense charged.
+KT Prepayment (expense prepaid) = An amount paid this year for a period after the year end; it is a current asset and reduces the expense charged.
+KT Income due = Income earned this year but not yet received at the year end; it is a current asset and increases the income for the year.
+KT Income received in advance = Money received this year for a period after the year end; it is a current liability and reduces the income for the year.
+KT Accruals (matching) concept = Income and expenses are recorded in the year they are earned or incurred, not the year the cash moves, so the Profit and Loss Account shows the true profit.
+KT Provision = An amount set aside, charged to the Profit and Loss Account, for an expected loss or expense whose exact amount is estimated, such as the provision for bad debts.
+KT Prudence concept = The rule that profit and assets must not be overstated, which is why provisions are made.
+KT Balance c/d and b/d = Balance c/d (carried down) closes an account at the year end; the same figure is brought down (b/d) on the opposite side to open next year.
+KT Drawings = Money or goods the owner takes out of the business for private use, including the private part of an expense such as insurance.
+KT Net current assets = Total current assets minus total current liabilities, also called working capital.
+KT Current liabilities = Amounts falling due within one year, such as creditors, accruals, income received in advance and VAT, PAYE and PRSI owing.
+FC Formula: the charge for an expense = Charge = cash paid − opening accrual + closing accrual + opening prepayment − closing prepayment.
+FC Formula: income earned = Income earned = cash received − opening income due + closing income due + opening received in advance − closing received in advance.
+FC The four cases: asset or liability? = Expense due is a current liability; expense prepaid is a current asset; income due is a current asset; income received in advance is a current liability.
+FC Effect on profit of each adjustment = Expense due lowers profit; expense prepaid raises profit; income due raises profit; income received in advance lowers profit.
+FC Expense account with an accrual: which sides? = Cash paid (Bank) and the closing accrual c/d go on the debit side; the opening accrual b/d goes on the credit side; the Profit and Loss entry is the credit-side balancing figure.
+FC Expense account with a prepayment: which sides? = The opening prepayment b/d and the cash paid go on the debit side; the closing prepayment c/d goes on the credit side; the Profit and Loss entry is the credit-side balancing figure.
+FC Income account with income due: which sides? = Cash received and the closing income due c/d go on the credit side; the opening income due b/d goes on the debit side; the Profit and Loss transfer is the debit-side balancing figure.
+FC Where a closing accrual or prepayment goes next year = A closing accrual is brought down (b/d) on the credit side; a closing prepayment is brought down on the debit side.
+FC Where each adjustment goes in the Balance Sheet = Prepayments and income due are current assets; accruals, income received in advance, and VAT, PAYE and PRSI owing are current liabilities.
+FC Formula: net current assets = Net current assets = total current assets − total current liabilities.
+FC Method: checking profit mathematically = Start with the net profit before adjustments, then adjust for each item: add expenses prepaid and income due, deduct expenses due and income received in advance.
+FC Private part of an expense = Only the business part is charged to the Profit and Loss Account; the private part is treated as drawings.
+Q Sample data: rates prepaid at the start of the year €700; rates paid by bank during the year €6,200; rates prepaid at the end of the year €900. (a) Write up the rates account for the year, balanced, with the figure transferred to the Profit and Loss Account. (b) State where the closing balance appears in the Balance Sheet. || MODEL: W1: charge = 6,200 + 700 − 900 = 6,000.
+| Dr | € | Cr | € |
+| Balance b/d (prepaid at start) | 700 | Profit and Loss | 6,000 |
+| Bank | 6,200 | Balance c/d (prepaid at end) | 900 |
+| | --- | | --- |
+| | **6,900** | | **6,900** |
+| | === | | === |
+| Balance b/d (prepaid at start of next year) | 900 | | |
+(b) Rates prepaid €900 is a current asset.
+Q Sample data: interest received due at the start of the year €150; received by bank during the year €1,800; interest due at the end of the year €250. (a) Write up the interest received account. (b) State how the closing balance is shown in the Balance Sheet. || MODEL: W1: income = 1,800 − 150 + 250 = 1,900.
+| Dr | € | Cr | € |
+| Balance b/d (due at start) | 150 | Bank | 1,800 |
+| Profit and Loss | 1,900 | Balance c/d (due at end) | 250 |
+| | --- | | --- |
+| | **2,050** | | **2,050** |
+| | === | | === |
+| Balance b/d (due at start of next year) | 250 | | |
+(b) Interest due €250 is a current asset.
+Q Sample data: net profit before adjustments €18,400. Not yet allowed for: wages due €500; insurance prepaid €350; rent received in advance €200. (a) Calculate the corrected net profit. (b) Say where each of the three items goes in the Balance Sheet. || MODEL: (a)
+| | € | € |
+| Net profit before adjustments | | 18,400 |
+| Less: Wages due | | (500) |
+| | | --- |
+| | | 17,900 |
+| Add: Insurance prepaid | | 350 |
+| | | --- |
+| | | 18,250 |
+| Less: Rent received in advance | | (200) |
+| | | --- |
+| Corrected net profit | | **18,050** |
+| | | === |
+(b) Wages due and rent received in advance are current liabilities; insurance prepaid is a current asset.
+Q Rónán Lalor, a sole trader, pays his insurance by bank. One quarter (25%) of the total insurance charge for the year relates to his private home. Insurance prepaid at the start of the year was €540. Insurance paid by bank during the year was €3,300. Insurance prepaid at the end of the year was €620 (sample data).
+(a) Calculate the total insurance charge for the year and the amount that is drawings, showing your workings.
+(b) Write up the insurance account for the year, balanced, showing the transfers to the Profit and Loss Account and to drawings.
+(c) State where the closing prepayment appears in the Balance Sheet. || MODEL: W1 Total insurance charge: 3,300 + 540 prepaid at start − 620 prepaid at end = 3,220.
+W2 Private part (drawings): 25% × 3,220 = 805.
+W3 Charge to the Profit and Loss Account: 3,220 − 805 = 2,415.
+
+| Dr | € | Cr | € |
+| Balance b/d (prepaid at start) | 540 | Drawings | 805 |
+| Bank | 3,300 | Profit and Loss | 2,415 |
+| | | Balance c/d (prepaid at end) | 620 |
+| | --- | | --- |
+| | **3,840** | | **3
+Q Sample data for Dervla Cusack, a sole trader, at the end of the year.
+Advertising: prepaid at the start of the year €340; paid by bank during the year €4,150; prepaid at the end of the year €520.
+Loan interest: due at the start of the year €120; paid by bank during the year €1,650; due at the end of the year €450.
+Commission received: due at the start of the year €200; received by bank during the year €2,900; due at the end of the year €350.
+Other balances: stock €12,500; debtors €7,800; bank €2,170; creditors €6,400; VAT owing to Revenue €1,350.
+(a) Calculate the amount to be charged or credited to the Profit and Loss Account for each of the three items, showing your workings.
+(b) Show the current assets, current liabilities and net current assets as they appear in the Balance Sheet. || MODEL: W1 Advertising: 4,150 + 340 prepaid at start − 520 prepaid at end = 3,970 (expense).
+W2 Loan interest: 1,650 − 120 due at start + 450 due at end = 1,980 (expense). Interest due at the year end is an accrual: expense up, current liability up.
+W3 Commission received: 2,900 − 200 due at start + 350 due at end = 3,050 (income, added in the Profit and Loss Account).
+
+| | € | € |
+| Current assets | | |
+
+
+=== acc4-s2
+MUST-COVER ITEMS
+[acc4-s2:D1] A bad debt is an amount owed by a debtor (a customer who bought on credit) that the business does not expect to receive.
+[acc4-s2:D2] How bad debts arise: the customer's business closes or is wound up, the customer is made bankrupt, cannot be traced, dies without means to pay, or simply refuses to pay and it is not worth the cost of pursuing.
+[acc4-s2:D3] Writing off a bad debt: debit Bad debts account, credit the debtor's account (the debtor is removed from debtors).
+[acc4-s2:D4] At the year end the Bad debts account is closed by transferring its balance to the Profit and Loss Account as an expense (credit Bad debts, debit Profit and Loss).
+[acc4-s2:D5] If bad debts have already been written off during the year (they are in the trial balance), add the further write-off made as a year-end adjustment: the Profit and Loss charge is the total of both.
+[acc4-s2:D6] A bad debt reduces profit and reduces debtors. It is a loss from selling on credit.
+[acc4-s2:D7] Assumed: a debtor is a customer who owes the business for goods sold on credit; the sale was already counted as income when it was made (acc3 "Double-entry").
+[acc4-s2:R1] Even after writing off known bad debts, some of the remaining debtors will probably not pay. The business does not know which ones yet.
+[acc4-s2:R2] A provision for bad debts is an amount set aside, charged to the Profit and Loss Account, as a prudent estimate of future bad debts out of the debtors at the year end.
+[acc4-s2:R3] Why: (i) prudence: assets and profit must not be overstated; (ii) matching: the expected loss is charged to the year in which the credit sales were made, not the later year when the debt turns out to be bad.
+[acc4-s2:R4] The difference: a bad debt is a known loss on a named debtor, written off; a provision is an estimate on debtors as a whole and is not written off against a named debtor.
+[acc4-s2:R5] SEC term: "provision for bad debts". Provision account is a ledger account of its own.
+[acc4-s2:M1] The provision is a percentage of debtors. The percentage is applied to debtors after all bad debts have been written off.
+[acc4-s2:M2] Steps: (1) write off the bad debts; (2) find debtors after the write-off; (3) provision needed = percentage × (debtors after write-off); (4) compare with the opening provision.
+[acc4-s2:M3] W1: new provision = % × (debtors per trial balance − bad debts written off now).
+[acc4-s2:M4] If the new provision is greater than the opening provision, the difference is an increase: an expense charged to the Profit and Loss Account.
+[acc4-s2:M5] If the new provision is less than the opening provision, the difference is a decrease: a gain added in the Profit and Loss Account (it is not deducted).
+[acc4-s2:M6] If there is no opening provision (the first year), the whole new provision is the increase.
+[acc4-s2:M7] Only the change goes through the Profit and Loss Account, not the whole provision. The whole provision is carried in the Balance Sheet.
+[acc4-s2:M8] Provision for bad debts account layout: the opening balance b/d is on the credit side; the closing balance c/d is on the debit side; the Profit and Loss entry is the balancing figure (credit side for an increase, debit side for a decrease); both sides total the same; the closing balance is brought down on the credit side.
+[acc4-s2:E1] A bad debt recovered is money received from a debtor whose debt was written off in an earlier period.
+[acc4-s2:E2] Method 1 (reinstate, then record the cash): debit the debtor's account and credit Bad debts recovered (reinstating the debt), then debit Bank and credit the debtor's account for the cash received. Debtors are then back to the same figure as before.
+[acc4-s2:E3] Method 2 (direct): debit Bank, credit Bad debts recovered. Both methods give the same result.
+[acc4-s2:E4] Bad debts recovered is income (a gain). It is added in the Profit and Loss Account (with other income) and increases profit. It is not deducted from the bad debts expense and it does not change debtors, because the debt was already written off.
+[acc4-s2:E5] The amount recovered: only the amount actually recovered (or reinstated for recovery) is taken to gain, not the whole original debt. (assumed)
+[acc4-s2:S1] Debtors are shown at the figure after the write-off, then the provision for bad debts is deducted, leaving the net figure that goes into current assets.
+[acc4-s2:S2] Layout: Debtors; Less provision for bad debts; net debtors; with stock and bank, in current assets.
+[acc4-s2:S3] The closing provision is shown in full, not just the increase or decrease.
+[acc4-s2:C1] Effect on profit: bad debts written off, down; increase in provision, down; decrease in provision, up; bad debts recovered, up.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Bad debt = An amount owed by a debtor that the business does not expect to receive; it reduces profit and reduces debtors.
+KT Debtor = A customer who owes the business money for goods sold on credit.
+KT Writing off a bad debt = Debit the Bad debts account and credit the debtor's account, which removes the debtor from debtors.
+KT Provision for bad debts = An amount set aside, charged to the Profit and Loss Account, as a prudent estimate of future bad debts out of the debtors at the year end.
+KT Increase in provision = The amount by which the new provision is greater than the opening provision; it is an expense in the Profit and Loss Account.
+KT Decrease in provision = The amount by which the new provision is less than the opening provision; it is a gain added in the Profit and Loss Account.
+KT Bad debt recovered = Money received from a debtor whose debt was written off in an earlier period; it is income added in the Profit and Loss Account.
+KT Prudence concept = The rule that assets and profit must not be overstated, which is a reason for making a provision for bad debts.
+KT Net debtors = Debtors after the write-off, less the provision for bad debts, shown in current assets.
+FC Formula: the new provision = New provision = percentage × (debtors per trial balance − bad debts written off now).
+FC Method: calculating the provision = 1. Write off the bad debts. 2. Find debtors after the write-off. 3. Provision needed = percentage × debtors after write-off. 4. Compare it with the opening provision.
+FC Increase or decrease in provision: where does it go? = An increase is an expense in the Profit and Loss Account; a decrease is a gain, added with other income.
+FC Which part of the provision goes through the Profit and Loss Account? = Only the increase or decrease; the whole closing provision is carried in the Balance Sheet.
+FC Writing off a bad debt: the entries = Debit the Bad debts account and credit the debtor's account; at the year end, credit Bad debts and debit Profit and Loss.
+FC Provision account: which sides? = The opening balance b/d is on the credit side and the closing balance c/d is on the debit side; the Profit and Loss entry is the balancing figure, on the credit side for an increase and the debit side for a decrease.
+FC Bad debt recovered: two methods = Method 1: debit Debtor and credit Bad debts recovered, then debit Bank and credit Debtor. Method 2: debit Bank and credit Bad debts recovered.
+FC Bad debts recovered: where does it go? = It is income added in the Profit and Loss Account; it is not deducted from bad debts and it does not change debtors.
+FC Formula: net debtors = Net debtors = debtors − provision for bad debts.
+FC Effect on profit: bad debt items = Bad debts written off, down; increase in provision, down; decrease in provision, up; bad debts recovered, up.
+FC Bad debt or provision: the difference = A bad debt is a known loss on a named debtor and is written off; a provision is an estimate on debtors as a whole and is not written off against a named debtor.
+FC Two reasons for a provision = Prudence: assets and profit must not be overstated. Matching: the expected loss is charged to the year the credit sales were made.
+Q Sample data: debtors per trial balance €36,000. A bad debt of €1,500 is to be written off. The opening provision for bad debts is €900. The provision is to be 4% of debtors (after the write-off). (a) Show the Bad debts account. (b) Show the Provision for bad debts account. (c) Show the Profit and Loss charge for bad debts and the increase in the provision. (d) Show debtors in the Balance Sheet. || MODEL: W1: debtors after write-off = 36,000 − 1,500 = 34,500. W2: provision = 4% × 34,500 = 1,380. W3: increase = 1,380 − 900 = 480. W4: charge = 1,500 + 480 = 1,980 (two expenses: bad debts 1,500, increase 480).
+(a)
+| Dr | € | Cr | € |
+| Debtor (written off) | 1,500 | Profit and Loss | 1,500 |
+| | === | | === |
+(b)
+| Dr | € | Cr | € |
+| Balance c/d (4% × 34,500) | 1,380 | Balance b/d | 900 |
+| | | Profi
+Q Sample data: debtors per trial balance €80,000. A bad debt of €4,000 is to be written off. The opening provision is €5,000. The provision is to be 5% of debtors (after the write-off). Bad debts recovered €900 (cash received from a debtor written off in an earlier year). Gross profit €52,000. (a) Show the Provision for bad debts account. (b) Show the extract of the Profit and Loss Account from gross profit to the profit after these items (no other expenses). || MODEL: W1: debtors after write-off = 80,000 − 4,000 = 76,000. W2: provision = 5% × 76,000 = 3,800. W3: decrease = 5,000 − 3,800 = 1,200.
+(a)
+| Dr | € | Cr | € |
+| Profit and Loss (decrease) | 1,200 | Balance b/d | 5,000 |
+| Balance c/d (5% × 76,000) | 3,800 | | |
+| | --- | | --- |
+| | **5,000** | | **5,000** |
+| | === | | === |
+| | | Balance b/d (start of next year) | 3,800 |
+(b)
+| | € | € |
+| Gross prof
+Q Explain why a business makes a provision for bad debts even though it does not yet know which debtors will fail to pay, and why only the change in the provision is charged to the Profit and Loss Account each year. || MODEL: Even after known bad debts are written off, some of the remaining debtors will probably not pay, but the business does not know which ones. A provision is a prudent estimate: assets and profit must not be overstated. It also follows matching, because the expected loss is charged to the year in which the credit sales were made, not the later year when the debt turns out to be bad. Only the change i
+Q Sample data for Tadhg Moriarty, a sole trader, at the end of the year. Debtors per the trial balance €64,000. Bad debts already written off during the year €900 (in the Bad debts account). A further bad debt of €3,000 is to be written off. Opening provision for bad debts €4,200. The provision is to be 5% of debtors (after the write-off). Bad debts recovered, from a debtor written off in an earlier year, €450. Gross profit €52,000; wages €18,500.
+(a) Write up the provision for bad debts account for the year, balanced.
+(b) Prepare an extract from the Profit and Loss Account, from gross profit to net profit.
+(c) Show how debtors appear in the Balance Sheet. || MODEL: W1 Debtors after write-off: 64,000 − 3,000 = 61,000.
+W2 New provision: 5% × 61,000 = 3,050.
+W3 Decrease in provision: 4,200 − 3,050 = 1,150 (a gain, added in the Profit and Loss Account).
+W4 Bad debts charge: 900 + 3,000 = 3,900.
+
+| Dr | € | Cr | € |
+| Profit and Loss (decrease) | 1,150 | Balance b/d | 4,200 |
+| Balance c/d (5% × 61,000) | 3,050 | | |
+| | --- | | --- |
+| | **4,200** | | **4,200** 
+Q A trainee prepared the year-end adjustments for Mullane's Hardware (sample data). Debtors per the trial balance were €40,000. A bad debt of €2,500 was to be written off. The opening provision for bad debts was €1,400 and the provision is to be 4% of debtors. Bad debts recovered during the year were €300. The trainee calculated the provision as 4% × 40,000 = €1,600, charged the whole €1,600 to the Profit and Loss Account, and deducted the €300 recovered from the bad debts expense.
+(a) Identify the three errors the trainee made, giving the correct treatment of each.
+(b) Show the correct provision for bad debts account for the year, balanced. || MODEL: (a) Error 1: the percentage was applied to debtors before the bad debt was written off. Write off first: 40,000 − 2,500 = 37,500, so the provision is 4% × 37,500 = 1,500.
+Error 2: the whole provision was charged to the Profit and Loss Account. Only the change goes through it: 1,500 − 1,400 opening = 100 increase (an expense). The full 1,500 is shown in the Balance Sheet, deducted from debtors.
+Err

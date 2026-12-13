@@ -1,0 +1,158 @@
+CHAPTER acc11
+
+=== acc11-s1
+MUST-COVER ITEMS
+[acc11-s1:T1] A company is a separate legal entity: it owns assets, owes debts and can sue and be sued in its own name, separate from its owners (the shareholders). (assumed: entity concept, from the earlier chapters on the accounting entity)
+[acc11-s1:T2] Limited liability: a shareholder can lose no more than the amount he or she has invested (the amount unpaid on the shares held); personal property is not used to pay the company's debts.
+[acc11-s1:T3] A private limited company (name ends "Ltd") cannot offer its shares to the public; a public limited company (name ends "plc") can offer its shares to the public.
+[acc11-s1:T4] The natural progression is sole trader, then private company, then public company: a sole trader forms a company to raise more capital, to gain limited liability and to continue after the owner's death. (guidelines 5.8)
+[acc11-s1:T5] The owners of a company are the shareholders; they receive a dividend out of profit. A sole trader's owner is paid by drawings and takes all the profit. (assumed: sole trader capital and drawings)
+[acc11-s1:S1] The two classes on the course are ordinary shares and preference shares.
+[acc11-s1:S2] Ordinary shareholders: carry the risk; usually have the right to vote at general meetings; receive a dividend that is not fixed (it varies with profit and the directors' decision, and may be nothing); are repaid last on winding-up, after all creditors and preference shareholders.
+[acc11-s1:S3] Preference shareholders: receive a fixed percentage dividend (e.g. 5% preference shares), paid before any ordinary dividend; usually have no vote; are repaid before ordinary shareholders on winding-up.
+[acc11-s1:S4] A preference dividend is the fixed percentage × the nominal value of the preference shares; an ordinary dividend is whatever the company declares. (CER 2000 OL: candidates found explaining a preference dividend difficult.)
+[acc11-s1:S5] Shares have a nominal (par) value, e.g. €1 each.
+[acc11-s1:S6] Issue at par: shares issued at their nominal value; the whole amount received is share capital.
+[acc11-s1:S7] Issue at a premium: shares issued for more than nominal value, payable in full; the nominal value goes to share capital and the extra (the premium) goes to share premium, a capital reserve. Share capital and share premium both rise.
+[acc11-s1:S8] Issue in stages or instalments is not required (guidelines 5.8); do not teach it, and do not teach share-issue accounts.
+[acc11-s1:C1] Authorised share capital: the maximum nominal value of shares the company is allowed to issue, set in its constitution (a limit, not money received).
+[acc11-s1:C2] Issued share capital: the nominal value of the shares actually issued to shareholders.
+[acc11-s1:C3] Called-up share capital: the part of the issued capital that the company has asked shareholders to pay.
+[acc11-s1:C4] Paid-up share capital: the part of the called-up capital that shareholders have actually paid.
+[acc11-s1:C5] In the exam questions on this course, shares issued are fully paid, so issued = called-up = paid-up; authorised is usually larger.
+[acc11-s1:C6] Balance sheet: the figure that adds into the total is the issued share capital; the authorised capital is shown in an "Authorised" column beside the issued figure in Capital and Reserves. Omitting authorised capital loses marks. (CER 2000, 2003, 2006 OL; CER 2011 HL)
+[acc11-s1:C7] Layout: a table of the four capital figures for one company (worked example 1 below).
+[acc11-s1:C8] Unissued capital (authorised less issued) can be issued later without changing the limit; it is not money and is not in the balance sheet total.
+[acc11-s1:R1] Nature of reserves: profits (or gains) kept in the business and belonging to the shareholders; they are part of shareholders' funds, shown under Capital and Reserves; a reserve has a credit balance.
+[acc11-s1:R2] Purpose: an acknowledgement of previous success and prudence in building strength (guidelines 5.8): keep profit in the business for expansion, replacing assets, bad years, so that the company is not forced to pay out all its profit.
+[acc11-s1:R3] Revenue reserves come from profit: general reserve and the retained profit (profit and loss balance). A general reserve is created by a transfer from the appropriation account.
+[acc11-s1:R4] Capital reserves do not come from trading profit: share premium and revaluation reserve (arising when an asset is revalued upwards).
+[acc11-s1:R5] A reserve is an appropriation of profit (the profit is divided, not charged as an expense); it is not an expense and it does not reduce the profit before it is made. A transfer to reserve is shown below net profit in the appropriation section.
+[acc11-s1:R6] A provision is an amount set aside to cover a liability or circumstance that may reduce the company's assets, normally where the outcome is uncertain but some loss is expected (examples on the course: provision for bad debts, provision for depreciation). It is charged in the Profit and Loss Account as an expense, before net profit, so it reduces profit.
+[acc11-s1:R7] Both reserves and provisions are credit balances. A provision is shown as a deduction from the asset (or as a liability); a reserve is shown in the Capital and Reserves section of the balance sheet.
+[acc11-s1:R8] Layout: comparison table (reserve vs provision) in the notes.
+[acc11-s1:R9] Reserves are not cash: a reserve is not a sum of money held in the bank; the assets it is backed by are in the balance sheet. (assumed)
+[acc11-s1:L1] Loan capital is money borrowed by the company for the long term (due after more than one year): debentures, mortgages and other long-term loans (e.g. a bank loan).
+[acc11-s1:L2] A debenture is a loan to the company, usually for a fixed number of years, repaid on a stated date or between two stated dates; shown as e.g. 6% Debentures (2030/2031) (sample years).
+[acc11-s1:L3] Debentures carry a fixed rate of interest, e.g. 6%, paid whether or not the company makes a profit. (CER 2018 OL: most candidates failed to say the rate is fixed.)
+[acc11-s1:L4] Debentures and mortgages are usually secured on the company's assets, so the lender can claim them if the company does not pay.
+[acc11-s1:L5] Debenture holders are lenders (creditors), not owners: they have no vote and are not paid a dividend.
+[acc11-s1:L6] Debenture interest is an expense in the Profit and Loss Account, deducted before net profit before tax. A dividend is an appropriation of profit after tax. (CER 2011 OL and HL: debenture interest omitted or wrong.)
+[acc11-s1:L7] Debenture interest = debentures × the rate; if some is unpaid at the year end, the unpaid interest is a current liability (interest due) in the balance sheet. (CER 2011 OL)
+[acc11-s1:L8] Higher gearing: more loan capital means more fixed interest and risk to profit. (assumed; gearing is calculated in the chapter on interpretation of accounts; here the effect of fixed interest on profit only.)
+[acc11-s1:L9] Layout: a loan capital line under long-term liabilities in the "Financed by" section.
+[acc11-s1:B1] Sources of capital: share capital (ordinary and preference), reserves (share premium, revaluation reserve, general reserve, retained profit), and loan capital (debentures, mortgages, long-term loans).
+[acc11-s1:B2] Shareholders' funds = share capital + share premium + reserves + retained profit (profit and loss balance).
+[acc11-s1:B3] Capital employed = shareholders' funds + loan capital = fixed assets + net current assets (total assets less current liabilities).
+[acc11-s1:B4] Layout: the vertical balance sheet. Top part: fixed assets, current assets, creditors due within one year, net current assets, capital employed. Bottom part, headed "Financed by": loan capital under creditors due after more than one year, then Capital and Reserves.
+[acc11-s1:B5] Proposed dividend and taxation owing at the year end are current liabilities (creditors due within one year), not part of Capital and Reserves. (CER 2000, 2003, 2006 OL: taxation omitted from the balance sheet.)
+[acc11-s1:B6] Debentures are NOT part of Capital and Reserves; they are loan capital. (CER 2011 HL)
+[acc11-s1:B7] Retained profit (profit and loss balance) at the end of the year = balance at start + retained profit for the year, and equals the figure in the balance sheet. (CER 2000, 2003, 2006 OL: wrong P&L balance.)
+[acc11-s1:B8] K13 appropriation layout (worked example 2): net profit before interest and tax, less debenture interest, less taxation = net profit after tax; then less preference dividend, less ordinary dividend, less transfer to general reserve = retained profit for the year; add retained profit at start of year = retained profit at end. (CER 2006 and 2000 OL: dividends and general reserve calculated wrongly.)
+[acc11-s1:B9] Worked example 3: the balance sheet (K13) with share capital, premium, reserves, retained profit and debentures.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Limited liability = A shareholder can lose no more than the amount paid, or still owed, on his or her shares; personal property is not used to pay the company's debts.
+KT Private limited company = A company whose name ends "Ltd" and which cannot offer its shares to the public.
+KT Public limited company = A company whose name ends "plc" and which can offer its shares to the public.
+KT Ordinary shares = Shares whose holders carry the risk, usually have a vote, receive a dividend that is not fixed and are repaid last on winding-up.
+KT Preference shares = Shares that receive a fixed percentage dividend, paid before any ordinary dividend, usually carry no vote and are repaid before ordinary shares on winding-up.
+KT Preference dividend = A fixed percentage of the nominal value of the preference shares, paid before the ordinary dividend.
+KT Share premium = The amount received for shares above their nominal value; it is a capital reserve and part of shareholders' funds, shown on its own line.
+KT Authorised share capital = The maximum nominal value of shares the company is allowed to issue, set in its constitution; a limit, not money received.
+KT Issued share capital = The nominal value of the shares actually issued to shareholders; this is the figure added into the balance sheet.
+KT Called-up share capital = The part of the issued capital that the company has asked shareholders to pay.
+KT Paid-up share capital = The part of the called-up capital that shareholders have actually paid.
+KT Reserve = Profit or gain kept in the business and belonging to the shareholders; an appropriation of profit, shown in Capital and Reserves, with a credit balance.
+KT Provision = An amount set aside for a liability that may reduce the company's assets, charged in the Profit and Loss Account as an expense before net profit.
+KT Debenture = A loan to the company, usually for a fixed number of years, with a fixed rate of interest, repaid on a stated date or between two stated dates.
+KT Loan capital = Money borrowed by the company for the long term (due after more than one year), such as debentures, mortgages and bank loans.
+KT Shareholders' funds = Share capital + share premium + reserves + retained profit (profit and loss balance).
+KT Capital employed = Shareholders' funds + loan capital, which equals fixed assets + net current assets.
+KT Retained profit = The profit and loss balance: profit kept in the business, equal to the balance at the start plus the retained profit for the year.
+FC Revenue reserves and capital reserves: examples = Revenue reserves come from profit: general reserve and retained profit. Capital reserves do not come from trading profit: share premium and revaluation reserve.
+FC Reserve v provision: when and where = A reserve is an appropriation made after net profit and shown in Capital and Reserves. A provision is an expense made before net profit and shown as a deduction from an asset or as a liability.
+FC Debenture interest formula = Debenture interest = debentures × the rate. It is an expense deducted before net profit before tax.
+FC Preference dividend formula = Preference dividend = fixed percentage × nominal value of the preference shares.
+FC Where debentures go in the balance sheet = Under Financed by, as creditors due after more than one year (loan capital), named with their rate and repayment years. They are not part of Capital and Reserves.
+FC Where taxation owing and proposed dividends go = In creditors: amounts falling due within one year (current liabilities), not in Capital and Reserves.
+FC Issue of shares at a premium: effect = Share capital rises by the nominal value; share premium rises by the extra; cash rises by the sum of the two.
+FC Appropriation section: order of steps = Net profit before interest and tax, less debenture interest, less taxation = net profit after tax; less preference dividend, ordinary dividend and transfer to general reserve = retained profit for the year; add retained profit at start = retained profit at end.
+FC Shareholders' funds: what is added = Issued share capital + share premium + reserves + retained profit. The authorised capital is not added.
+FC Capital employed: two ways to find it = Shareholders' funds + loan capital, or fixed assets + net current assets (total assets less current liabilities).
+FC Debenture holder v shareholder = A debenture holder is a lender: fixed interest, no vote, no dividend, and a claim on assets. A shareholder is an owner and receives a dividend out of profit after tax.
+FC Reserves are not cash = A reserve is not a sum of money held in the bank; the assets it is backed by are in the balance sheet.
+Q Prepare the appropriation section of the Profit and Loss Account for the year from these figures (sample data): net profit before interest and tax 96,000; 8% debentures 150,000, interest paid in full; taxation 14,000; 5% preference shares 80,000 (dividend proposed); ordinary dividend proposed 10,000; transfer to general reserve 15,000; retained profit at start of year 33,000. || MODEL: | | € | € |
+| Net profit before interest and tax | | 96,000 |
+| Less debenture interest (8% × €150,000) | | 12,000 |
+| | | --- |
+| Net profit before tax | | 84,000 |
+| Less taxation | | 14,000 |
+| | | --- |
+| Net profit after tax | | 70,000 |
+| Less preference dividend (5% × €80,000) | | 4,000 |
+| Less ordinary dividend | | 10,000 |
+| Less transfer to general reserve | | 15,000 |
+| | | --- |
+| Ret
+Q Prepare the balance sheet of the company at the end of the year, showing how capital employed is financed. Sample data: fixed assets at net book value 520,000; stock 60,000; debtors 50,000; bank 30,000; trade creditors 40,000; taxation owing 9,000; proposed ordinary dividend 11,000; 7% debentures (2031/2032) 150,000; authorised 400,000 ordinary shares of €1, issued 250,000; share premium 30,000; revaluation reserve 50,000; retained profit 120,000. || MODEL: | | Authorised € | € | € |
+| Fixed assets (net book value) | | | 520,000 |
+| Current assets: | | | |
+| Stock | | 60,000 | |
+| Debtors | | 50,000 | |
+| Bank | | 30,000 | |
+| | | --- | |
+| | | **140,000** | |
+| Less creditors: amounts falling due within one year | | | |
+| Trade creditors | | 40,000 | |
+| Taxation | | 9,000 | |
+| Proposed dividend | | 11,000 | |
+| | | --- | |
+| | | **60,000** | |
+| N
+Q Distinguish between a reserve and a provision. Give one example of each. || MODEL: A reserve is an appropriation of profit: profit kept in the business, made after net profit, not an expense, and shown in Capital and Reserves as part of shareholders' funds. A provision is an amount set aside for a possible loss and is charged to the Profit and Loss Account as an expense before net profit, so it reduces profit; it is shown as a deduction from an asset or as a liability. Both are 
+Q Explain (i) a debenture, (ii) a preference dividend, (iii) ordinary share capital issued. || MODEL: (i) A debenture is a long-term loan to the company, repaid on a stated date or between two stated dates, which carries a fixed rate of interest paid whether or not the company makes a profit. It is usually secured on the company's assets. (ii) A preference dividend is a fixed percentage of the nominal value of the preference shares, paid before any ordinary dividend. (iii) Ordinary share capital i
+Q A company issues 40,000 ordinary shares of €1 each at €1.50, payable in full. State the effect on share capital and on share premium. || MODEL: Share capital rises by 40,000 (40,000 × €1). Share premium rises by 20,000 (40,000 × €0.50). The total cash received is 60,000.
+Q Brannock Ltd has the following capital and reserves at 31/12/2026 (sample data): authorised share capital 600,000 ordinary shares of €1 each and 150,000 7% preference shares of €1 each; issued 400,000 ordinary shares and 100,000 preference shares; share premium €35,000; general reserve €45,000; retained profit (profit and loss balance) €82,000; 5% debentures (2031/2032) €120,000.
+(a) Prepare the "Financed by" section of the Balance Sheet, showing the authorised capital beside the issued capital.
+(b) State the amount of shareholders' funds and the amount of capital employed.
+(c) Explain why the debentures are not shown under Capital and Reserves. || MODEL: W1 Shareholders' funds: 400,000 + 100,000 + 35,000 + 45,000 + 82,000 = 662,000.
+W2 Capital employed: 120,000 debentures + 662,000 = 782,000.
+W3 Authorised capital (600,000 + 150,000 = 750,000) is shown for information only; only the issued figure is added in.
+
+| | € | € |
+| Financed by: | | |
+| Creditors: amounts falling due after more than one year | | |
+| 5% Debentures (2031/2032) | | 120,000 |
+
+Q Tolka Ltd, year ended 31/12/2026 (sample data). Net profit before interest and tax €118,000. The company has 9% debentures of €80,000 on which €5,400 of the year's interest has been paid. Taxation for the year is €16,500. Issued share capital is 250,000 ordinary shares of €1 each and 150,000 6% preference shares of €1 each. A preference dividend and an ordinary dividend of 10 cent per share are proposed. €12,000 is transferred to general reserve. Retained profit at 01/01/2026 was €48,000.
+(a) Prepare the appropriation section of the Profit and Loss Account, starting from net profit before interest and tax.
+(b) Calculate the total of the items from your answer that will be shown under creditors: amounts falling due within one year in the Balance Sheet. || MODEL: W1 Debenture interest: 9% × 80,000 = 7,200 charged; paid 5,400; due 1,800.
+W2 Net profit before tax: 118,000 − 7,200 = 110,800; after tax: 110,800 − 16,500 = 94,300.
+W3 Preference dividend: 6% × 150,000 = 9,000. Ordinary dividend: 250,000 × €0.10 = 25,000.
+W4 Retained profit for the year: 94,300 − 9,000 − 25,000 − 12,000 = 48,300; closing: 48,300 + 48,000 = 96,300.
+
+| | € | € |
+| Net profit before
+Q (a) Distinguish between a reserve and a provision, stating where each is shown and whether it is an expense.
+(b) A company has a profit of €70,000 before any change in its provision for bad debts (ignore tax and dividends). The provision for bad debts is increased by €6,000 and €10,000 is transferred to general reserve. Retained profit at the start of the year was €20,000. Show the effect on the profit and the retained profit at the end of the year (sample data). || MODEL: (a) A provision is an amount set aside for a likely loss or liability (e.g. provision for bad debts); it is charged in the Profit and Loss Account as an expense before net profit, so it reduces profit; it is shown as a deduction from the asset or as a liability.
+A reserve is profit kept in the business (e.g. general reserve, share premium); it is an appropriation of profit made after net profit, n
+Q Carraig Ltd has authorised share capital of 600,000 ordinary shares of €1 each. 380,000 ordinary shares are already issued, and 80,000 6% preference shares of €1 each are issued (sample data). During the year it issues a further 120,000 ordinary shares at €1.45 each, payable in full.
+(a) Calculate the cash received, the increase in share capital and the increase in share premium.
+(b) State the authorised and the issued ordinary share capital after the issue, and the amount of authorised capital still unissued.
+(c) Calculate the annual preference dividend and explain why it is not affected by the profit of the year. || MODEL: W1 Cash received: 120,000 × €1.45 = 174,000.
+W2 Share capital: 120,000 × €1 = 120,000. Share premium: 120,000 × €0.45 = 54,000. Check: 120,000 + 54,000 = 174,000.
+W3 Issued ordinary capital after the issue: 380,000 + 120,000 = 500,000. Unissued: 600,000 − 500,000 = 100,000.
+W4 Preference dividend: 6% × 80,000 = 4,800.
+
+| | € |
+| Authorised ordinary share capital | 600,000 |
+| Issued ordinary share
+Q Rathbeg Ltd has 7% debentures of €250,000 (sample data). Interest of €13,000 has been paid in the year.
+(a) Calculate the debenture interest for the year and the interest due, and state where each is shown in the final accounts.
+(b) Net profit before interest and tax was €60,000 in Year 1 and €30,000 in Year 2. Show the net profit before tax for each year and explain what this shows about debenture interest.
+(c) State three differences between a debenture holder and an ordinary shareholder. || MODEL: W1 Interest for the year: 7% × 250,000 = 17,500; paid 13,000; due 4,500.
+(a) The full 17,500 is an expense in the Profit and Loss Account, deducted before net profit before tax. The unpaid 4,500 is interest due, a creditor falling due within one year in the Balance Sheet.
+
+| | Year 1 € | Year 2 € |
+| Net profit before interest and tax | 60,000 | 30,000 |
+| Less debenture interest | 17,500 | 17,500

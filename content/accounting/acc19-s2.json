@@ -1,0 +1,265 @@
+{
+  "loId": "acc19-s2",
+  "chapterId": "acc19",
+  "subsection": "2. Enterprise analysis and farm decisions",
+  "syllabusRef": "8.6.5",
+  "notes": [
+    {
+      "h": "What an enterprise analysis account is",
+      "b": "When a farm has more than one enterprise, the farmer wants to know how each one performed. An enterprise analysis account does this by working out the profit of one enterprise at a time.",
+      "points": [
+        "An enterprise analysis account is a trading, profit and loss account for one enterprise, for example cattle/milk, sheep or grain.",
+        "Its balance, the gross profit, is transferred to the general profit and loss account. A negative balance is a loss and reduces the farm's overall profit.",
+        "The figures are taken from the totals in the analysis columns of the receipts and payments account, plus the adjustments the question gives: amounts due, stock values and produce used by the family.",
+        "Only income and costs that belong to that enterprise are included. Items shared between enterprises, such as general wages, are divided as the question instructs; this information would be given.",
+        "Items that cannot be given to one enterprise stay for the general profit and loss account: investment interest, grants not tied to an enterprise and, where they are not divided, light, heat and fuel, repairs, loan interest and depreciation.",
+        "Either the enterprise accounts are drawn separately, one per enterprise, or they are drawn in columns for each enterprise, as in a departmental account (an account with a column for each department), with the overall profit.",
+        "Papers call the result \"profit\" (Ordinary Level 2019, 2021, 2026) or \"gross profit\" (2023 OL; 2024 HL). Either is the figure carried to the general account."
+      ],
+      "tip": "Enterprise accounts do not include drawings of cash, loan repayments or capital purchases such as machinery. Do not charge electricity, loan interest or depreciation to an enterprise unless the question tells you to divide them."
+    },
+    {
+      "h": "Dividing shared income and costs",
+      "b": "Some income and costs are shared by the enterprises. The question says how to divide them, and the division is done on the figure for the year, not on the cash figure.",
+      "points": [
+        "The single farm payment (basic payment scheme) is income, not expenditure. It is divided between the enterprises in the ratio the question gives (for example 75% cattle/milk, 25% sheep), or equally if the question says so.",
+        "Shared costs (fertiliser, electricity, repairs, wages, general farm expenses, veterinary fees and medicines) are divided as the question instructs: equally, or by percentages. Divide the adjusted expense for the year, not the cash figure.",
+        "A cost that belongs wholly to one enterprise, for example dairy wages, cattle bought, seed for grain, or feedstuffs for cattle where stated, is charged to that enterprise only.",
+        "Check that the shares given to the enterprises add back to the whole figure, for example 7,420 + 3,180 = 10,600.",
+        "Show each adjusted figure as a labelled working (W1, W2 and so on) under the account, so the reader can follow how you reached it."
+      ],
+      "tip": "Do not divide the cash figure before adjusting it for wages due, electricity due or creditors. In 2011 OL the apportionment of expenses was incorrect for some candidates: equal means half each, so check the shares add to the whole."
+    },
+    {
+      "h": "Ordinary Level layout: cost of sales",
+      "b": "At Ordinary Level the enterprise account is laid out like a trader's account: income, then the cost of the livestock sold, then the running costs, then the profit.",
+      "points": [
+        "Income: sales of the enterprise's products, its share of the single farm payment, and drawings (produce used by the family, valued as given). Add them for total income.",
+        "Less cost of sales: opening stock + purchases of livestock − closing stock.",
+        "Income less cost of sales gives the amount left to cover the running costs.",
+        "Less expenditure: the enterprise's share of fertiliser, electricity, repairs, wages and so on.",
+        "The result is the profit (or loss) for the enterprise.",
+        "Electricity for the year = paid + due at the end − due at the start, then divided. Wages for the year = paid − wages due at the start, then divided, when the question has wages due at the start and none at the end."
+      ],
+      "tip": "Show the calculation of electricity as a working: paid + due at year end − due at year start, then divide. Use one layout for livestock each time: not both cost of sales and increase in value for the same animals."
+    },
+    {
+      "h": "Worked example: cattle/milk, cost of sales layout",
+      "b": "Sample data, farm A: a farm with cattle/milk and sheep. The single farm payment of 12,000 is divided 75% cattle/milk, 25% sheep. Fertiliser, electricity, repairs and wages are divided equally.",
+      "points": [
+        "Other information: opening stock cattle 80,000, sheep 20,000; closing stock cattle 90,000, sheep 22,000. Milk used by the family 1,200; lamb used 400.",
+        "Electricity due 01/01/2025 600 and 31/12/2025 800; wages due 01/01/2025 900 (none at the end).",
+        "W1 Electricity = 6,000 + 800 − 600 = 6,200; each enterprise 3,100.",
+        "W2 Wages = 24,000 − 900 = 23,100; each enterprise 11,550.",
+        "W3 Single farm payment: cattle/milk 75% × 12,000 = 9,000; sheep 25% × 12,000 = 3,000.",
+        "W4 Fertiliser 8,000 ÷ 2 = 4,000 each; repairs 5,000 ÷ 2 = 2,500 each."
+      ],
+      "table": "| Cattle/milk, year ended 31/12/2025 | € | € |\n| Sale of milk | 70,000 | |\n| Sale of cattle | 30,000 | |\n| Single farm payment (W3) | 9,000 | |\n| Drawings of milk | 1,200 | |\n| | --- | |\n| Total income | | 110,200 |\n| Opening stock 01/01/2025 | 80,000 | |\n| Purchases of cattle | 20,000 | |\n| Less closing stock 31/12/2025 | (90,000) | |\n| | --- | |\n| Less cost of sales | | (10,000) |\n| | | --- |\n| Income less cost of sales | | 100,200 |\n| Fertiliser (W4) | 4,000 | |\n| Electricity (W1) | 3,100 | |\n| Repairs (W4) | 2,500 | |\n| Wages (W2) | 11,550 | |\n| | --- | |\n| Less expenditure | | (21,150) |\n| | | --- |\n| **Profit, cattle/milk** | | **79,050** |\n| | | === |"
+    },
+    {
+      "h": "Worked example: sheep, cost of sales layout",
+      "b": "Sample data, same farm A. The sheep account uses the same layout, with its own sales and stock, and shows how an enterprise can make a loss.",
+      "points": [
+        "The sheep account takes lambs and wool as sales, the 3,000 share of the single farm payment (W3) and the drawings of lamb 400.",
+        "Cost of sales is 20,000 + 4,000 − 22,000 = 2,000. The shared costs are the same as for cattle/milk, as they are divided equally.",
+        "The result is a loss of 1,250, shown in brackets. Check: 79,050 + (−1,250) = 77,800, the combined result of the two enterprises."
+      ],
+      "table": "| Sheep, year ended 31/12/2025 | € | € |\n| Sale of lambs | 18,000 | |\n| Sale of wool | 500 | |\n| Single farm payment (W3) | 3,000 | |\n| Drawings of lamb | 400 | |\n| | --- | |\n| Total income | | 21,900 |\n| Opening stock 01/01/2025 | 20,000 | |\n| Purchases of sheep | 4,000 | |\n| Less closing stock 31/12/2025 | (22,000) | |\n| | --- | |\n| Less cost of sales | | (2,000) |\n| | | --- |\n| Income less cost of sales | | 19,900 |\n| Fertiliser (W4) | 4,000 | |\n| Electricity (W1) | 3,100 | |\n| Repairs (W4) | 2,500 | |\n| Wages (W2) | 11,550 | |\n| | --- | |\n| Less expenditure | | (21,150) |\n| | | --- |\n| **Loss, sheep** | | **(1,250)** |\n| | | === |"
+    },
+    {
+      "h": "The same farm in columns",
+      "b": "Instead of one account for each enterprise, the two can be drawn side by side. This is the layout of a departmental account, with a column for each enterprise and a total column.",
+      "points": [
+        "A columnar account has one column for each enterprise and a total column. Each row adds across, and the total of the profit row is the overall profit or loss of the enterprise accounts.",
+        "The layout is the same as a departmental account, and the cost of sales layout is used in this example (sample data, same figures as farm A above).",
+        "Cost of sales: cattle/milk 80,000 + 20,000 − 90,000 = 10,000; sheep 20,000 + 4,000 − 22,000 = 2,000. Total 12,000.",
+        "The profit row adds across: 79,050 + (−1,250) = 77,800."
+      ],
+      "table": "| | Cattle/milk € | Sheep € | Total € |\n| Sale of milk | 70,000 | | 70,000 |\n| Sale of cattle | 30,000 | | 30,000 |\n| Sale of lambs | | 18,000 | 18,000 |\n| Sale of wool | | 500 | 500 |\n| Single farm payment | 9,000 | 3,000 | 12,000 |\n| Drawings | 1,200 | 400 | 1,600 |\n| | --- | --- | --- |\n| Total income | 110,200 | 21,900 | 132,100 |\n| Less cost of sales | (10,000) | (2,000) | (12,000) |\n| | --- | --- | --- |\n| Income less cost of sales | 100,200 | 19,900 | 120,100 |\n| Fertiliser | (4,000) | (4,000) | (8,000) |\n| Electricity | (3,100) | (3,100) | (6,200) |\n| Repairs | (2,500) | (2,500) | (5,000) |\n| Wages | (11,550) | (11,550) | (23,100) |\n| | --- | --- | --- |\n| **Profit (loss)** | **79,050** | **(1,250)** | **77,800** |\n| | === | === | === |"
+    },
+    {
+      "h": "Higher Level style layout: increase or decrease in value",
+      "b": "Higher Level papers show livestock as income or expenditure instead of using cost of sales. The profit comes out the same, so the choice is only about layout.",
+      "points": [
+        "Income: sales (milk, cattle and calves; sheep and lambs; wool), the share of the single farm payment, drawings (produce used) and the increase in value of livestock.",
+        "Expenditure: wages for that enterprise, fertiliser, general farm expenses, veterinary fees and medicines (the shares given) and livestock purchases. A decrease in value of livestock is added to expenditure instead.",
+        "Gross profit (or profit) of the enterprise = income − expenditure.",
+        "This layout and the cost of sales layout give the same profit: one number, two layouts. Use the one the question or the past-paper style suggests, and state which method is used.",
+        "Adjustments on Higher Level papers: milk cheque due, prepaid medicines, creditors for fertiliser, private items removed and produce used."
+      ],
+      "tip": "Use the single layout each time. A loss on one enterprise is shown in brackets, and it is deducted when the gross profits are added in the general profit and loss account."
+    },
+    {
+      "h": "Worked example: farm B, cattle/milk",
+      "b": "Sample data, year ended 31/12/2025. Farm B's cash figures are first adjusted, and fertiliser, general farm expenses and veterinary fees are divided 70% cattle/milk and 30% sheep.",
+      "points": [
+        "Milk = 60,000 − 4,000 + 4,500 = 60,500. Cattle and calves sold 12,000 + 5,000 = 17,000.",
+        "Fertiliser = 10,000 + 600 (creditors) = 10,600; cattle/milk 70% = 7,420. General farm expenses 6,000: cattle/milk 4,200.",
+        "Veterinary fees and medicines = 2,500 + 150 − 100 − 900 = 1,650; cattle/milk 1,155.",
+        "Single payment, cattle 3,000. Dairy wages (cattle/milk only) 4,000. Cattle bought 8,000.",
+        "Drawings of milk 500. Livestock: cattle 60,000 to 66,000, an increase of 6,000, shown as income."
+      ],
+      "table": "| Cattle/milk, year ended 31/12/2025 | € | € |\n| Milk | 60,500 | |\n| Cattle and calves | 17,000 | |\n| Single payment, cattle | 3,000 | |\n| Drawings of milk | 500 | |\n| Increase in value of cattle | 6,000 | |\n| | --- | |\n| Total income | | 87,000 |\n| Dairy wages | 4,000 | |\n| Fertiliser (70%) | 7,420 | |\n| General farm expenses (70%) | 4,200 | |\n| Cattle bought | 8,000 | |\n| Veterinary fees and medicines (70%) | 1,155 | |\n| | --- | |\n| Total expenditure | | (24,775) |\n| | | --- |\n| **Gross profit, cattle/milk** | | **62,225** |\n| | | === |"
+    },
+    {
+      "h": "Worked example: farm B, sheep",
+      "b": "Sample data, same farm B. The sheep account takes the 30% shares and the sheep figures, and its gross profit passes to the general profit and loss account.",
+      "points": [
+        "Sheep and lambs sold 9,000 + 7,000 = 16,000. Single payment, sheep 2,000. Wool 600. Drawings of lamb 300.",
+        "Fertiliser 30% = 3,180; general farm expenses 30% = 1,800; veterinary fees and medicines 30% = 495. Sheep bought 3,000.",
+        "Livestock: sheep 24,000 to 28,000, an increase of 4,000, shown as income.",
+        "These two gross profits (62,225 and 14,425) are carried to the general profit and loss account."
+      ],
+      "table": "| Sheep, year ended 31/12/2025 | € | € |\n| Sheep and lambs | 16,000 | |\n| Single payment, sheep | 2,000 | |\n| Wool | 600 | |\n| Drawings of lamb | 300 | |\n| Increase in value of sheep | 4,000 | |\n| | --- | |\n| Total income | | 22,900 |\n| Fertiliser (30%) | 3,180 | |\n| General farm expenses (30%) | 1,800 | |\n| Sheep bought | 3,000 | |\n| Veterinary fees and medicines (30%) | 495 | |\n| | --- | |\n| Total expenditure | | (8,475) |\n| | | --- |\n| **Gross profit, sheep** | | **14,425** |\n| | | === |"
+    },
+    {
+      "h": "The trial balance route",
+      "b": "When a question gives a trial balance, the enterprise accounts are built from the stocks, purchases, sales and expenses in it. This is the route on the 2016 and 2023 Ordinary Level papers.",
+      "points": [
+        "The enterprise accounts use stocks, purchases, sales and expenses from the trial balance; the closing stock figures come from the further information.",
+        "Feed, fertiliser and seed used = opening stock + purchases − closing stock. Seed may be shown as purchases plus decrease in stock.",
+        "Electricity, loan interest and depreciation stay in the general profit and loss account in this route.",
+        "The gross profits then go to the general profit and loss account and the balance sheet.",
+        "Sample data, farm C (cattle/milk and grain). W1 Fertiliser used = 20,000 + 3,000 − 2,500 = 20,500; cattle/milk 60% = 12,300; grain 40% = 8,200.",
+        "W2 Wages 30,000: cattle/milk 18,000; grain 12,000. Repairs 4,000: cattle/milk 2,400; grain 1,600. W3 Feedstuffs used = 18,000 + 6,000 − 5,000 = 19,000 (cattle/milk).",
+        "W4 Cattle stock increases from 50,000 to 58,000 = 8,000. Grain seed stock decreases from 800 to 300 = 500.",
+        "W5 Basic payment 20,000 divided equally: 10,000 each. Milk used by the family 1,500."
+      ]
+    },
+    {
+      "h": "Trial balance route: cattle/milk, farm C",
+      "b": "Sample data. The cattle/milk account for farm C uses the increase in value layout, with the adjusted figures W1 to W5.",
+      "points": [
+        "Income: milk 90,000, cattle 12,000, basic payment 10,000, drawings of milk 1,500 and the increase in value of cattle 8,000, totalling 121,500.",
+        "Expenditure: fertiliser 12,300, feedstuffs 19,000, veterinary fees 2,500, cattle bought 15,000, repairs 2,400 and wages 18,000, totalling 69,200.",
+        "Gross profit = 121,500 − 69,200 = 52,300."
+      ],
+      "table": "| Cattle/milk, year ended 31/12/2025 | € | € |\n| Sale of milk | 90,000 | |\n| Sale of cattle | 12,000 | |\n| Basic payment | 10,000 | |\n| Drawings of milk | 1,500 | |\n| Increase in value of cattle (W4) | 8,000 | |\n| | --- | |\n| Total income | | 121,500 |\n| Fertiliser (W1) | 12,300 | |\n| Feedstuffs (W3) | 19,000 | |\n| Veterinary fees | 2,500 | |\n| Cattle bought | 15,000 | |\n| Repairs (W2) | 2,400 | |\n| Wages (W2) | 18,000 | |\n| | --- | |\n| Total expenditure | | (69,200) |\n| | | --- |\n| **Gross profit, cattle/milk** | | **52,300** |\n| | | === |"
+    },
+    {
+      "h": "Trial balance route: grain, farm C",
+      "b": "Sample data. The grain account for farm C shows seeds as purchases plus the decrease in stock, which is the other way a paper can show seed.",
+      "points": [
+        "Income: sale of grain 25,000 and basic payment 10,000, totalling 35,000.",
+        "Seed bought 6,000 is shown in expenditure, and the decrease in stock of seed (800 − 300 = 500) is added to it.",
+        "Expenditure: fertiliser 8,200, seed bought 6,000, decrease in stock of seed 500, repairs 1,600 and wages 12,000, totalling 28,300. Gross profit = 35,000 − 28,300 = 6,700."
+      ],
+      "table": "| Grain, year ended 31/12/2025 | € | € |\n| Sale of grain | 25,000 | |\n| Basic payment | 10,000 | |\n| | --- | |\n| Total income | | 35,000 |\n| Fertiliser (W1) | 8,200 | |\n| Seed bought | 6,000 | |\n| Decrease in stock of seed (W4) | 500 | |\n| Repairs (W2) | 1,600 | |\n| Wages (W2) | 12,000 | |\n| | --- | |\n| Total expenditure | | (28,300) |\n| | | --- |\n| **Gross profit, grain** | | **6,700** |\n| | | === |"
+    },
+    {
+      "h": "Why farmers prepare enterprise accounts",
+      "b": "These accounts take more work than a single profit and loss account, so a farmer needs good reasons to prepare them. Each reason is a use the farmer can make of the figures.",
+      "points": [
+        "Costs can be allocated to the activity they relate to, so each enterprise carries its own costs.",
+        "The farmer can find the profit or loss of each individual enterprise, instead of one figure for the whole farm.",
+        "The contribution of each enterprise to the total profit can be seen.",
+        "Planning and decision making are better: resources can be diverted from one enterprise to another if necessary (2015 HL scheme).",
+        "Used with the general profit and loss account, they show the farm's overall profit."
+      ],
+      "tip": "Very few candidates scored full marks on the written part in 2011 OL, and some made no attempt. Give at least two advantages, in full sentences, from the points above."
+    },
+    {
+      "h": "Management decisions based on the accounts (Higher Level only)",
+      "b": "Higher Level asks you to use the accounts to advise the farmer. The advice must rest on figures from the accounts, not on opinion.",
+      "points": [
+        "Compare the profitability of each enterprise: the gross profit (or profit) of each, and each one's share of the total.",
+        "Where figures are given, compare per hectare (gross profit ÷ hectares) or per animal (gross profit ÷ number of animals).",
+        "Check how far an enterprise depends on the single farm payment: its profit without the payment shows whether it earns its keep on its own.",
+        "Advise which enterprise to expand and which to cut back or drop, with figures.",
+        "A reservation: dropping an enterprise removes only the costs that belong to it. Shared costs (wages, electricity) that were divided may not fall by the same amount, so the whole farm's profit may fall by more than the enterprise's profit.",
+        "Other matters the accounts do not show may be mentioned briefly (for example prices, labour and land suited to the enterprise), but the advice rests on the figures."
+      ],
+      "tip": "Do not advise dropping an enterprise only because its profit is small, as shared costs may not fall. Do not use figures that are not in the accounts as if they were given."
+    },
+    {
+      "h": "Worked example: comparing the enterprises (Higher Level only)",
+      "b": "Sample data, farm B. Each enterprise uses 25 hectares (sample data). Taking the single payment out shows how much each enterprise earns on its own.",
+      "points": [
+        "Per hectare: cattle/milk 62,225 ÷ 25 = 2,489; sheep 14,425 ÷ 25 = 577.",
+        "Share of the two gross profits (76,650): cattle/milk 62,225 ÷ 76,650 = 81.2%, sheep 18.8%.",
+        "Per animal works the same way: gross profit ÷ number of animals (for example profit 9,000 ÷ 150 ewes = 60 per ewe, sample data).",
+        "Sample comment, part 1: \"Cattle/milk is the more profitable enterprise: gross profit 62,225 against 14,425 for sheep, or 2,489 against 577 per hectare, and it earns 81.2% of the total.\"",
+        "Sample comment, part 2: \"Both remain profitable without the single payment (59,225 and 12,425). I recommend expanding cattle/milk if land and labour allow. Sheep should be kept unless the land can earn more under cattle, because it still contributes 14,425. Reservation: prices and the single payment can change.\""
+      ],
+      "table": "| | Cattle/milk € | Sheep € |\n| Gross profit | 62,225 | 14,425 |\n| Less single payment | (3,000) | (2,000) |\n| | --- | --- |\n| Gross profit without the payment | 59,225 | 12,425 |\n| | === | === |"
+    },
+    {
+      "h": "Investment decisions on the farm (Higher Level only)",
+      "b": "A farmer may be asked whether a new investment is worth making. The answer comes from the cost, the saving it brings and whether the farm can pay for it.",
+      "points": [
+        "A new investment, for example solar panels (the 2024 HL question), is judged from the accounts: the cost (net of grants), the annual saving (a percentage of the cost it reduces), payback period = cost ÷ annual saving, and whether the farm can pay (bank, investments, loan repaid).",
+        "Say whether to go ahead, give the payback period in years, say whether the farm can afford it, and give one reservation (for example energy prices could change).",
+        "Sample data, farm B: light, heat and fuel is 7,160 a year. Solar panels cost 40,000 net of grants and are estimated to cut energy costs by 50%. Annual saving = 50% × 7,160 = 3,580.",
+        "Payback = 40,000 ÷ 3,580 = 11.17 years, about 11 years.",
+        "Can the farm pay? The bank balance on 31/12/2025 is 53,000 and the bank loan has been repaid, so yes from cash, but it would use 40,000 of the 53,000.",
+        "Sample recommendation: the farm can afford it, but a payback of about 11 years is long. Go ahead only if the panels last longer than that and energy prices are not expected to fall.",
+        "If the 50% saving applied to the whole bill (8,950), the saving would be 4,475 and the payback 8.9 years."
+      ]
+    },
+    {
+      "h": "Writing the comment (Higher Level only)",
+      "b": "A management comment is short, but it has a fixed order. Following the order keeps the advice clear and tied to the accounts.",
+      "points": [
+        "State the recommendation first.",
+        "Then support it with figures from the accounts.",
+        "Then give the reason and one reservation.",
+        "Only figures that come from the accounts prepared in the question are used. The guidelines (5.13) say students assess the profitability of each enterprise from the information in the accounts and make management decisions based on the figures; they set no further format."
+      ],
+      "tip": "In 2024 HL the advice on installing solar panels was asked using the accounts. Give a recommendation, the payback and a reservation, and say whether the farm can pay."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Enterprise analysis account", "definition": "A trading, profit and loss account for one enterprise, whose balance, the gross profit, is transferred to the general profit and loss account." },
+    { "term": "Gross profit (enterprise)", "definition": "The balance of an enterprise analysis account, income less its costs; a negative balance is a loss." },
+    { "term": "Shared costs", "definition": "Costs such as fertiliser, electricity, repairs and wages that more than one enterprise uses; they are divided as the question instructs." },
+    { "term": "Single farm payment (basic payment scheme)", "definition": "Income divided between the enterprises in the ratio the question gives, or equally if it says so." },
+    { "term": "Cost of sales layout", "definition": "The Ordinary Level layout: total income, less cost of sales (opening stock + purchases − closing stock), less expenditure, giving the profit." },
+    { "term": "Increase or decrease in value layout", "definition": "The layout that shows an increase in value of livestock as income, a decrease as expenditure, and livestock purchases as expenditure." },
+    { "term": "Columnar enterprise account", "definition": "An enterprise account laid out like a departmental account, with a column for each enterprise and a total column, each row adding across." },
+    { "term": "Trial balance route", "definition": "The Ordinary Level method in which a trial balance supplies the stocks, purchases, sales and expenses for the enterprise accounts." },
+    { "term": "Working", "definition": "A labelled calculation (W1, W2 and so on) shown under an account to explain how an adjusted figure was found." },
+    { "term": "(Higher Level) Payback period", "definition": "The cost of an investment divided by its annual saving, giving the number of years to recover the cost." },
+    { "term": "(Higher Level) Profit without the payment", "definition": "An enterprise's profit less its share of the single farm payment, used to see whether it earns its keep on its own." }
+  ],
+  "factCards": [
+    { "term": "Where an enterprise account's balance goes", "definition": "The gross profit (or loss) is transferred to the general profit and loss account." },
+    { "term": "Electricity and wages in an Ordinary Level enterprise account", "definition": "Electricity = paid + due at the end − due at the start; wages = paid − wages due at the start; then divide as the question instructs." },
+    { "term": "Ordinary Level enterprise account: order of the layout", "definition": "Income (sales, share of single farm payment, drawings); less cost of sales; income less cost of sales; less expenditure; profit or loss." },
+    { "term": "Cost of sales of livestock", "definition": "Opening stock + purchases of livestock − closing stock." },
+    { "term": "Higher Level style income and expenditure", "definition": "Income includes the increase in value of livestock; expenditure includes livestock purchases, and a decrease in value is added to expenditure." },
+    { "term": "How to divide the single farm payment", "definition": "In the ratio the question gives (for example 75% cattle/milk, 25% sheep), or equally if it says so; it is income." },
+    { "term": "Check on dividing a shared cost", "definition": "The shares given to the enterprises must add back to the whole adjusted figure, for example 7,420 + 3,180 = 10,600." },
+    { "term": "Costs that stay in the general profit and loss account", "definition": "Investment interest, grants not tied to one enterprise and, where not divided, light, heat and fuel, repairs, loan interest and depreciation." },
+    { "term": "Feed, fertiliser and seed used (trial balance route)", "definition": "Opening stock + purchases − closing stock; seed may be shown as purchases plus decrease in stock." },
+    { "term": "Advantages of enterprise accounts", "definition": "Costs are allocated to the activity they relate to; the profit or loss of each enterprise is found; each one's contribution to total profit is seen; planning and decisions improve; and they show the overall profit with the general account." },
+    { "term": "Two layouts for enterprise accounts", "definition": "Separate accounts, one per enterprise, or one account in columns for each enterprise, as in a departmental account." },
+    { "term": "(Higher Level) Payback formula", "definition": "Payback period = cost ÷ annual saving." },
+    { "term": "(Higher Level) Order of a management comment", "definition": "Recommendation first, then figures from the accounts, then the reason and one reservation." },
+    { "term": "(Higher Level) Reservation when dropping an enterprise", "definition": "Only the costs that belong to it are removed; shared costs may not fall by the same amount, so the whole farm's profit may fall by more than the enterprise's profit." },
+    { "term": "(Higher Level) Per hectare and per animal", "definition": "Per hectare = gross profit ÷ hectares; per animal = gross profit ÷ number of animals." },
+    {"term": "Do the two enterprise account layouts give the same profit?", "definition": "Yes. The cost of sales layout and the increase in value layout give the same profit (one number, two layouts). Use the one the question suggests and state which method is used."},
+    {"term": "Other matters outside the accounts in a Higher Level comparison", "definition": "Matters the accounts do not show, such as prices, labour and land suited to the enterprise, may be mentioned briefly. The advice rests on the figures."}
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain two advantages of preparing an enterprise analysis account, and say what happens to its balance.",
+      "model": "An enterprise analysis account is a trading, profit and loss account for one enterprise. Advantage 1: costs can be allocated to the activity they relate to, so the farmer can find the profit or loss of each individual enterprise. Advantage 2: the contribution of each enterprise to the total profit can be seen, which helps planning and decision making, because resources can be diverted from one enterprise to another if necessary. The balance, the gross profit, is transferred to the general profit and loss account. A negative balance is a loss and reduces the farm's overall profit."
+    },
+    {
+      "marks": 40,
+      "prompt": "Ordinary Level, sample data. Prepare enterprise analysis accounts for cattle/milk and sheep for the year ended 31/12/2025. Opening stock cattle 50,000, sheep 12,000; closing stock cattle 54,000, sheep 13,000. Receipts: milk 40,000; sale of cattle 18,000; sale of lambs 9,000; sale of wool 300; single farm payment 6,000 (divided 60% cattle/milk, 40% sheep). Payments: purchase of cattle 7,000; purchase of sheep 1,500; fertiliser 4,000; electricity 3,000; repairs 2,000; wages 12,000 (fertiliser, electricity, repairs and wages divided equally). Milk used by the family 800; lamb used 200. Electricity due 01/01/2025 300 and 31/12/2025 400; wages due 01/01/2025 500, none at the end.",
+      "model": "Workings: W1 Electricity = 3,000 + 400 − 300 = 3,100; 1,550 each. W2 Wages = 12,000 − 500 = 11,500; 5,750 each. W3 Single farm payment: 60% × 6,000 = 3,600; 40% × 6,000 = 2,400. W4 Fertiliser 4,000 ÷ 2 = 2,000 each; repairs 2,000 ÷ 2 = 1,000 each.\nCattle/milk account, using the cost of sales layout (the single farm payment is income):\n| Cattle/milk, year ended 31/12/2025 | € | € |\n| Sale of milk | 40,000 | |\n| Sale of cattle | 18,000 | |\n| Single farm payment (W3) | 3,600 | |\n| Drawings of milk | 800 | |\n| | --- | |\n| Total income | | 62,400 |\n| Opening stock 01/01/2025 | 50,000 | |\n| Purchases of cattle | 7,000 | |\n| Less closing stock 31/12/2025 | (54,000) | |\n| | --- | |\n| Less cost of sales | | (3,000) |\n| | | --- |\n| Income less cost of sales | | 59,400 |\n| Fertiliser (W4) | 2,000 | |\n| Electricity (W1) | 1,550 | |\n| Repairs (W4) | 1,000 | |\n| Wages (W2) | 5,750 | |\n| | --- | |\n| Less expenditure | | (10,300) |\n| | | --- |\n| **Profit, cattle/milk** | | **49,100** |\n| | | === |\nSheep account:\n| Sheep, year ended 31/12/2025 | € | € |\n| Sale of lambs | 9,000 | |\n| Sale of wool | 300 | |\n| Single farm payment (W3) | 2,400 | |\n| Drawings of lamb | 200 | |\n| | --- | |\n| Total income | | 11,900 |\n| Opening stock 01/01/2025 | 12,000 | |\n| Purchases of sheep | 1,500 | |\n| Less closing stock 31/12/2025 | (13,000) | |\n| | --- | |\n| Less cost of sales | | (500) |\n| | | --- |\n| Income less cost of sales | | 11,400 |\n| Fertiliser (W4) | 2,000 | |\n| Electricity (W1) | 1,550 | |\n| Repairs (W4) | 1,000 | |\n| Wages (W2) | 5,750 | |\n| | --- | |\n| Less expenditure | | (10,300) |\n| | | --- |\n| **Profit, sheep** | | **1,100** |\n| | | === |"
+    },
+    {
+      "marks": 12,
+      "prompt": "(Higher Level) Sample data. Cattle/milk made a profit of 49,100 and sheep a profit of 1,100. These profits include a single farm payment of 3,600 for cattle/milk and 2,400 for sheep. Each enterprise uses 20 hectares, and each has expenditure of 10,300, of which wages and electricity are 7,300. Compare the two enterprises and advise the farmer which to expand.",
+      "model": "Without the single farm payment, each profit changes as follows:\n| | Cattle/milk € | Sheep € |\n| Profit | 49,100 | 1,100 |\n| Less single farm payment | (3,600) | (2,400) |\n| | --- | --- |\n| Profit without the payment | 45,500 | (1,300) |\n| | === | === |\nWorkings: profit per hectare: cattle/milk 49,100 ÷ 20 = 2,455; sheep 1,100 ÷ 20 = 55.\nCattle/milk earns 49,100 against 1,100 for sheep, or 2,455 against 55 per hectare. Without the single farm payment sheep would make a loss of 1,300, so it depends on the payment, while cattle/milk still earns 45,500.\nRecommendation: expand cattle/milk. Do not simply drop sheep: wages and electricity (7,300 for each enterprise, within the 10,300 total expenditure) may not fall by the same amount if sheep stopped, so the farm's profit could fall by more than 1,100. Consider whether sheep costs can be cut.\nReservation: prices and the payment can change."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A farmer plans a 30,000 slurry store (net of grants) expected to save 3,000 a year in hired services (sample data). The bank balance is 12,000 and there is no loan. Advise.",
+      "model": "Payback = 30,000 ÷ 3,000 = 10 years. The bank balance of 12,000 does not cover the cost, so the farm would need a loan or must wait. Recommendation: go ahead only if the farm can borrow at a cost the 3,000 saving can carry, and if the store lasts well beyond 10 years. Reservation: the saving in hired services could change from year to year."
+    }
+  ]
+}

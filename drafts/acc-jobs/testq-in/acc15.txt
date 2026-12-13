@@ -1,0 +1,314 @@
+CHAPTER acc15: write 2 new question(s), spread across its subsections.
+
+=== SUBSECTION acc15-s1: 1. Stock valuation and its effect on profit
+--- PACKAGE (sections 1-3)
+# Package: acc15-s1 — Stock valuation and its effect on profit
+
+- **loId:** `acc15-s1` · **chapterId:** `acc15` · **syllabusRef:** 8.6.2
+- **Syllabus:** 8.6.2 (introduced to) "valuation of stock and the basic principles of the appropriate standard"; "effects of valuation of stock on profit". On completion: "know how stock should be valued"; "understand the effect of stock valuation on profit"; "be able to adjust closing stock for purchases, sales or returns (after the trial balance date)". Outline items §1–§3. No item is marked Higher Level; Higher Level asks the same ideas with units, FIFO and the prudence concept in Question 8.
+- **Prepared by:** Sonnet 5.5, 2026-12-12. Scope: stock at the lower of cost and net realisable value, item by item (K17); FIFO as the only issue method; what a wrong closing stock does to profit and the balance sheet; adjusting a stock-take figure to the year end. Mark-up, margin and stock turnover are in "Mark-up, margin and stock turnover"; the valuation is confined to the basic principles of the standard (teacher guidelines 5.11), so name no standard number.
+
+### 1. Must cover
+
+How stock is valued (one block)
+- [ ] A1 (assumed) Stock is goods bought for resale (or made for sale) and not yet sold at the year end. Closing stock is deducted in the Trading Account and shown as a current asset in the Balance Sheet.
+- [ ] A2 The rule: stock is valued at the lower of cost and net realisable value (NRV). Prudence concept: do not count a profit before it is made, and provide for a loss as soon as it is expected.
+- [ ] A3 Cost = the purchase price plus the costs of bringing the stock to its present location and condition, for example carriage inwards. Selling and distribution costs (carriage outwards, advertising) are not part of cost. VAT the business can reclaim is not part of cost (assumed).
+- [ ] A4 Net realisable value = the estimated selling price less any costs still to be incurred to complete the item and sell it (for example repairs, packing, commission).
+- [ ] A5 Apply the rule item by item (or to each group of similar items), not to the stock as a whole: compare cost and NRV for each item, take the lower, then add up the values used. Do not offset a gain on one item against a loss on another.
+- [ ] A6 Most stock is worth at least its cost, so it stays at cost. Only stock that is damaged, obsolete, out of fashion or in a falling market has an NRV below cost; it is written down to NRV. Stock is never written up above cost.
+- [ ] A7 Why: valuing stock above what it can be sold for would overstate profit and the assets on the balance sheet (see the effect on profit below).
+- [ ] A8 Diagram: the table "item, cost, NRV, value used" as in worked example 1, with a bold total of cost and of value used.
+
+FIFO, the stock issue method (one block)
+- [ ] F1 FIFO (first in, first out) assumes the oldest stock is sold first, so closing stock is made up of the most recent purchases and is valued at their prices. FIFO is the only method taught.
+- [ ] F2 Method: first find the number of units in closing stock (opening units + units bought − units sold), then take that many units from the latest purchase backwards, valuing each layer at its own cost.
+- [ ] F3 Cost of sales then uses this closing stock in the Trading Account (opening stock + purchases − closing stock).
+- [ ] F4 In a period of rising prices FIFO gives a higher closing stock value, and so a higher profit, than selling the latest stock first would (assumed).
+- [ ] F5 Diagram: the FIFO table "layer, units, cost each, value" as in worked example 2.
+
+The effect of stock valuation on profit (one block)
+- [ ] E1 Cost of sales = opening stock + purchases − closing stock, so closing stock goes into the calculation with the opposite sign: a higher closing stock gives a lower cost of sales and a higher gross profit.
+- [ ] E2 Closing stock overvalued by an amount: gross profit and net profit are overstated by that same amount; stock in the Balance Sheet, current assets, net worth and capital are overstated by the same amount.
+- [ ] E3 Closing stock undervalued by an amount: gross and net profit are understated by that amount, and stock, current assets and capital are understated.
+- [ ] E4 Next year: this year's closing stock is next year's opening stock. If it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount (with all else equal); the error cancels over the two years but both years' profits are wrong.
+- [ ] E5 Effects of a wrong valuation on others (teacher guidelines 5.11): the tax liability (profit overstated means too much tax; understated means too little tax); the firm's standing for borrowing (a bank lends on the profit and assets shown); the share price of a company; any ratio that uses stock, current assets or net profit (for example gross profit percentage, net profit percentage, current ratio, stock turnover).
+- [ ] E6 Overvaluing stock to show a better profit is misleading to owners, banks and the tax authorities; the lower-of-cost-and-NRV rule is there to prevent it.
+- [ ] E7 Diagram: the before and after table in worked example 3 (closing stock, cost of sales, gross profit, net profit, stock in the Balance Sheet).
+
+Adjusting closing stock after the trial balance date (one block)
+- [ ] T1 The stock-take is often done on a date other than the balance sheet date (a few days after or before). The count gives the stock at the count date, which must be adjusted to the stock at the balance sheet date.
+- [ ] T2 Method: ask what happened between the two dates and put yourself at the year end. Goods that were in stock at the year end but have left by the count date (sold, returned to suppliers) are added back; goods in the count that were not in stock at the year end (bought, returned by customers) are deducted. (Count after the year end.)
+- [ ] T3 All movements are adjusted at cost, not selling price. A sale given at selling price is converted to cost using the mark-up or margin given (cost = selling price ÷ 1.25 for 25% mark-up on cost).
+- [ ] T4 Count before the year end: the movements run the other way round: add purchases and customers' returns between the count date and the year end, deduct sales and returns to suppliers at cost.
+- [ ] T5 Add: goods sold (at cost) and goods returned to suppliers (at cost) after the year end. Less: goods bought and received, and goods returned by customers (at cost), after the year end (count after year end).
+- [ ] T6 Layout: "stock per stock-take; add; less; stock at year end", as in worked example 4.
+- [ ] T7 The adjusted figure is the closing stock for the Trading Account and Balance Sheet; the purchases, sales and returns in the trial balance are not changed (they already cover the whole year, the movements after the year end are not in them).
+- [ ] T8 Damaged or obsolete goods found at the count are valued by the rule in A5 (lower of cost and NRV), not at cost or selling price. Goods sent on sale or return belong to the year-end adjustments notes.
+
+### 2. Checked facts and examples
+
+All figures below are sample data written for this package (not from any past paper).
+
+| Item | Fact |
+|---|---|
+| A2 | Stock = lower of cost and net realisable value. |
+| A4 | NRV = estimated selling price − costs still to be incurred to complete and sell. |
+| E1 | Cost of sales = opening stock + purchases − closing stock. |
+| T3 | Cost = selling price ÷ (1 + mark-up as a decimal); margin: cost = selling price × (1 − margin). |
+| F2 | Closing units = opening units + units bought − units sold. |
+| A3 | Teacher guidelines 5.11 is the source of the scope; no accounting standard number is to be named. |
+
+**Worked example 1 (K17): stock at the lower of cost and NRV. Sample data, year end 31/12/2025.**
+
+Stock at the year end, by item: Product A cost 4,000, expected selling price 5,200; Product B cost 3,500, damaged, could be sold for 3,600 but 800 must be spent repairing and selling it, so NRV 3,600 − 800 = 2,800; Product C cost 6,000, NRV 6,900; Product D cost 2,200, out of fashion, NRV 500.
+
+```table
+| Item | Cost € | NRV € | Value used € |
+| Product A | 4,000 | 5,200 | 4,000 |
+| Product B | 3,500 | 2,800 | 2,800 |
+| Product C | 6,000 | 6,900 | 6,000 |
+| Product D | 2,200 | 500 | 500 |
+| | --- | | --- |
+| **Total** | **15,700** | | **13,300** |
+| | === | | === |
+```
+
+Closing stock is 13,300, not the total cost 15,700. The write-down is 15,700 − 13,300 = 2,400. The NRV column is not added: it is only used to pick the lower figure for each item.
+
+**Worked example 2: FIFO closing stock. Sample data.** Opening stock 100 units at 5 each; bought 200 units at 6 each; later bought 150 units at 7 each; sold 280 units in the year. Closing units = 100 + 200 + 150 − 280 = 170. FIFO: take the latest purchase first: 150 units at 7, then 20 units from the 6 batch (the 100 opening units and the first 180 units of the 6 batch were sold).
+
+```table
+| Layer | Units | Cost each € | Value € |
+| Latest purchase | 150 | 7 | 1,050 |
+| Next latest purchase | 20 | 6 | 120 |
+| | | | --- |
+| **Closing stock** | **170** | | **1,170** |
+| | | | === |
+```
+
+**Worked example 3: effect of overvalued closing stock. Sample data.** Sales 120,000; opening stock 10,000; purchases 70,000; expenses 25,000. Correct closing stock 15,000. The business wrongly valued it at 18,000 because damaged goods which cost 5,000 and could be sold for only 2,000 were left in at cost (overvalued by 3,000).
+
+Cost of sales:
+
+```table
+| | Correct € | Overvalued € |
+| Opening stock | 10,000 | 10,000 |
+| Purchases | 70,000 | 70,000 |
+| | --- | --- |
+| Goods available for sale | 80,000 | 80,000 |
+| Less closing stock | (15,000) | (18,000) |
+| | --- | --- |
+| **Cost of sales** | **65,000** | **62,000** |
+```
+
+Profit:
+
+```table
+| | Correct € | Overvalued € |
+| Sales | 120,000 | 120,000 |
+| Less cost of sales | (65,000) | (62,000) |
+| | --- | --- |
+| Gross profit | 55,000 | 58,000 |
+| Less expenses | (25,000) | (25,000) |
+| | --- | --- |
+| **Net profit** | **30,000** | **33,000** |
+| | === | === |
+```
+
+Summary: gross profit overstated by 3,000 (58,000 against 55,000), net profit overstated by 3,000 (33,000 against 30,000), stock in the Balance Sheet overstated by 3,000 (18,000 against 15,000), so net worth and capital are overstated by 3,000. Next year the opening stock would be 18,000 instead of 15,000, so next year's cost of sales is 3,000 too high and next year's profit 3,000 too low.
+
+**Worked example 4 (K17): adjusting closing stock. Sample data.** Year end 31/12/2025; stock-take on 07/01/2026 gave 48,000 at cost. Between 01/01/2026 and 07/01/2026: goods sold on credit for 6,250 at selling price (mark-up 25% on cost, so cost 6,250 ÷ 1.25 = 5,000); goods bought on credit and received on 03/01/2026 cost 4,200; goods returned to the supplier on 04/01/2026 cost 1,100; goods returned by a customer on 05/01/2026 cost 750.
+
+```table
+| | € | € |
+| Stock per stock-take, 07/01/2026 | | 48,000 |
+| Add: goods sold 01/01 to 07/01, at cost | 5,000 | |
+| Add: goods returned to supplier, at cost | 1,100 | |
+| | --- | |
+| | | 6,100 |
+| Less: goods bought and received, at cost | 4,200 | |
+| Less: goods returned by customer, at cost | 750 | |
+| | --- | |
+| | | (4,950) |
+| | | --- |
+| **Stock at 31/12/2025** | | **49,150** |
+| | | === |
+```
+
+Check: 48,000 + 6,100 − 4,950 = 49,150. The sale is entered at cost (5,000), not at selling price (6,250).
+
+### 3. Traps
+
+Chief Examiner's Report traps:
+- `exam-error` Candidates showed good knowledge of how stock is valued but could not link it to the prudence concept: say that if closing stock is overvalued, profit is overstated, so stock is valued at the lower of cost and NRV (CER 2018 HL).
+- `misconception` Closing stock figure wrong because NRV was ignored or mishandled: damaged or obsolete stock must be written down to NRV, item by item (CER 2000 HL).
+- `exam-error` Valuing stock before working out the number of units in closing stock, so FIFO is misapplied; find the units first, then value them from the latest purchase back (CER 2000 HL).
+- `exam-error` An incorrect gross profit in the Trading Account is the usual way marks are lost when closing stock is wrong (CER 2000 HL, CER 2003 HL).
+
+Own traps:
+- Do not add up the NRV column and use it as the stock value; use the lower figure for each item.
+- Do not net a gain on one item against a loss on another: item by item.
+- Never write stock up above cost.
+- Adjust stock-take movements at cost, not selling price; and not the other way round (adding purchases when the count was after the year end).
+- Closing stock overvalued: profit overstated this year, understated next year. Closing stock appears twice (Trading Account and Balance Sheet) so both are wrong.
+- Mark-up and margin are in "Mark-up, margin and stock turnover"; here they are only used to turn a selling price into cost.
+- Only FIFO. Do not teach other stock methods.
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Closing stock by item at 31/12/2026 (sample data): item P cost 2,400, NRV 3,000; item Q cost 1,800, NRV 1,200; item R cost 5,000, NRV 5,500; item S cost 900, NRV 400. Show the value of closing stock u
+- The year end was 31/12/2026 and the stock-take on 06/01/2027 gave 36,500 at cost. Between 01/01 and 06/01: goods sold for 7,500 at selling price (mark-up 25% on cost); goods returned to a supplier cos
+- A firm's stated gross profit is 40,000, net profit 18,000 and closing stock 14,000. It is found that the closing stock includes goods valued at 2,000 above their NRV. (a) Show the corrected figures. (
+- Opening stock 200 units at 4 each; purchases 300 units at 5 each, then 200 units at 6 each; sales 450 units. Calculate closing stock under FIFO, and explain why prudence leads to valuing stock at the 
+Key terms: Stock; Closing stock; Cost (of stock); Net realisable value (NRV); Prudence concept; FIFO; Cost of sales; Stock-take; Overvalued closing stock
+Flashcard fronts: ; ; ; ; ; ; ; ; ; 
+
+=== SUBSECTION acc15-s2: 2. Mark-up, margin and stock turnover
+--- PACKAGE (sections 1-3)
+# Package: acc15-s2 — Mark-up, margin and stock turnover
+
+- **loId:** `acc15-s2` · **chapterId:** `acc15` · **syllabusRef:** 8.6.2
+- **Syllabus:** 8.6.2 (introduced to) "mark-up and margin"; "stock turnover". On completion: "be able to calculate mark-up and margin"; "be able to calculate sales and cost of sales using mark-up and margin"; "understand the importance of stock turnover"; "appreciate the link between mark-up or margin and stock turnover". Outline items §4–§6. No item is marked Higher Level.
+- **Prepared by:** Sonnet 5.5, 2026-12-12. Scope: mark-up on cost and margin on selling price (K18), converting between them, finding sales, cost of sales, gross profit and purchases from them, stock turnover and days, and the link between turnover and margin. Stock valuation is in "Stock valuation and its effect on profit". Full ratio analysis and comment (gross profit percentage, current ratio and the rest) belong to the interpretation of accounts notes; here only mark-up, margin and stock turnover. Incomplete records (using mark-up to find missing figures) is a later chapter; here only the trading-account extract.
+
+### 1. Must cover
+
+Mark-up and margin (one block)
+- [ ] M1 Mark-up is the gross profit as a percentage of cost (cost of sales): mark-up % = gross profit ÷ cost of sales × 100. Cost is 100%.
+- [ ] M2 Margin is the gross profit as a percentage of selling price (sales): margin % = gross profit ÷ sales × 100. Sales is 100%. (Margin is the gross profit percentage.)
+- [ ] M3 Same profit, different base: margin is always smaller than mark-up for the same profit, because sales is bigger than cost.
+- [ ] M4 Layout: a table of cost, profit, selling price with the amount and the percentage on each basis (worked example 1).
+- [ ] M5 Converting: margin = mark-up ÷ (100 + mark-up) × 100; mark-up = margin ÷ (100 − margin) × 100. Or work in a cost / profit / sales table with 100 on the base.
+- [ ] M6 Common pairs (checked): mark-up 25% is margin 20%; mark-up 33⅓% is margin 25%; mark-up 50% is margin 33⅓%; mark-up 100% is margin 50%.
+- [ ] M7 A firm's mark-up or margin that is out of line with the industry norm, or changes from year to year, is a cause for investigation (teacher guidelines 5.11): possible causes are errors in stock figures, theft or wastage of stock, unrecorded sales, wrong pricing or discounts, or a change in the product mix (assumed list).
+- [ ] M8 Gross profit = sales − cost of sales; so cost of sales + gross profit = sales; the three always agree.
+- [ ] M9 Percentages are given to one decimal place unless the question says otherwise (assumed).
+
+Sales and cost of sales from mark-up and margin (one block)
+- [ ] S1 With a mark-up on cost: sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100.
+- [ ] S2 With a margin on sales: cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100.
+- [ ] S3 Decide first which base is given (cost or sales), then which figure you know, and work from the 100%.
+- [ ] S4 Trading account with missing figures: find cost of sales (opening stock + purchases − closing stock) if the parts are known, then apply the mark-up or margin to find sales and gross profit (worked example 3).
+- [ ] S5 Missing purchases: purchases = cost of sales + closing stock − opening stock. Missing closing stock: closing stock = opening stock + purchases − cost of sales. Missing opening stock: opening stock = cost of sales + closing stock − purchases.
+- [ ] S6 Selling price of a job or article: cost × (100 + mark-up) ÷ 100 for mark-up on cost; cost × 100 ÷ (100 − margin) for margin on selling price (as in job costing).
+- [ ] S7 Diagram: trading account extract as in worked example 3.
+
+Stock turnover (one block)
+- [ ] R1 Stock turnover is the number of times the business sells (turns over) its average stock in a year.
+- [ ] R2 Formula: stock turnover = cost of sales ÷ average stock (times a year). Cost of sales, not sales.
+- [ ] R3 Average stock = (opening stock + closing stock) ÷ 2. If only one figure is given, use the figure given (assumed).
+- [ ] R4 Days stock is held (average age of stock) = 365 ÷ stock turnover, to the nearest day (365 days in these notes; use the number of days the question gives). Equivalent: average stock ÷ cost of sales × 365.
+- [ ] R5 Importance: the higher the turnover, the better, since stock sells quickly, little money is tied up in stock, and there is less storage cost, risk of damage, theft or going out of date. A low turnover suggests overstocking, slow-moving or obsolete stock.
+- [ ] R6 A very high turnover can also mean the firm runs out of stock and loses sales (assumed).
+- [ ] R7 The link with mark-up and margin: a high turnover tends to go with a low mark-up or margin (many sales, small profit on each); a low turnover tends to go with a high mark-up or margin (few sales, a large profit on each). Gross profit = profit per item × items sold.
+- [ ] R8 Margins come under pressure in a recession: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up (teacher guidelines 5.11).
+- [ ] R9 Compare stock turnover with the previous year and with similar firms; a fall suggests stock building up or slowing sales.
+- [ ] R10 Diagram: the steps table for stock turnover as in worked example 4, and the comparison of two firms as in worked example 5.
+
+### 2. Checked facts and examples
+
+All figures below are sample data written for this package (not from any past paper).
+
+| Item | Fact |
+|---|---|
+| M1 | Mark-up % = gross profit ÷ cost of sales × 100 |
+| M2 | Margin % = gross profit ÷ sales × 100 |
+| M5 | Margin = mark-up ÷ (100 + mark-up) × 100; mark-up = margin ÷ (100 − margin) × 100 |
+| M6 | 25% mark-up = 20% margin; 33⅓% = 25%; 50% = 33⅓%; 100% = 50% |
+| R2 | Stock turnover = cost of sales ÷ average stock |
+| R3 | Average stock = (opening stock + closing stock) ÷ 2 |
+| R4 | Days = 365 ÷ stock turnover |
+
+**Worked example 1 (K18): cost, profit and selling price. Sample data.** Goods cost 8,000 and are sold at a mark-up of 25% on cost. Profit = 25% × 8,000 = 2,000; selling price = 8,000 + 2,000 = 10,000; margin = 2,000 ÷ 10,000 = 20%.
+
+```table
+| | € | % of cost (mark-up) | % of sales (margin) |
+| Cost | 8,000 | 100% | 80% |
+| Profit | 2,000 | 25% | 20% |
+| | --- | | |
+| **Selling price** | **10,000** | 125% | 100% |
+| | === | | |
+```
+
+**Worked example 2: converting. Sample data.** Goods cost 7,000 and profit is 2,800. Mark-up = 2,800 ÷ 7,000 = 40%. Selling price = 9,800. Margin = 2,800 ÷ 9,800 = 28.6% (28.57%). By formula: 40 ÷ (100 + 40) × 100 = 28.6%. Back again: 28.57 ÷ (100 − 28.57) × 100 = 40%.
+
+```table
+| | € | % of cost (mark-up) | % of sales (margin) |
+| Cost | 7,000 | 100% | 71.4% |
+| Profit | 2,800 | 40% | 28.6% |
+| | --- | | |
+| **Selling price** | **9,800** | 140% | 100% |
+| | === | | |
+```
+
+**Worked example 3 (K18): trading account with missing figures. Sample data.** Opening stock 12,000; purchases 66,000; closing stock 18,000; mark-up 25% on cost. Cost of sales = 12,000 + 66,000 − 18,000 = 60,000. Gross profit = 25% × 60,000 = 15,000. Sales = 60,000 + 15,000 = 75,000 (or 60,000 × 125 ÷ 100).
+
+```table
+| | € | € |
+| Sales | | 75,000 |
+| Opening stock | 12,000 | |
+| Purchases | 66,000 | |
+| | --- | |
+| | 78,000 | |
+| Less closing stock | (18,000) | |
+| | --- | |
+| Less cost of sales | | 60,000 |
+| | | --- |
+| **Gross profit** | | **15,000** |
+| | | === |
+```
+
+Check: 15,000 ÷ 60,000 = 25% mark-up; 15,000 ÷ 75,000 = 20% margin.
+
+Two shorter calculations (sample data). With margin: sales 90,000, margin 25%: gross profit 22,500; cost of sales 67,500. With mark-up: cost of sales 60,000, mark-up 30%: gross profit 18,000; sales 78,000.
+
+**Worked example 4 (K18): stock turnover. Sample data.** Opening stock 12,000; closing stock 18,000; cost of sales 90,000.
+
+```table
+| Step | Working | Result |
+| Average stock | (12,000 + 18,000) ÷ 2 | 15,000 |
+| Stock turnover (times) | 90,000 ÷ 15,000 | 6 |
+| Days stock is held | 365 ÷ 6 | 61 |
+```
+
+The firm turns over its average stock 6 times a year; stock is held about 61 days (60.8 days to one decimal place).
+
+**Worked example 5: turnover against mark-up. Sample data.** Two shops each hold average stock of 10,000.
+
+```table
+| | Shop X € | Shop Y € |
+| Average stock | 10,000 | 10,000 |
+| Stock turnover (times) | 12 | 3 |
+| Cost of sales | 120,000 | 30,000 |
+| Mark-up on cost | 20% | 80% |
+| Gross profit | 24,000 | 24,000 |
+| Sales | 144,000 | 54,000 |
+```
+
+Shop X turns stock over often on a low mark-up; Shop Y turns it over rarely on a high mark-up. Both earn the same gross profit here, but only because the high turnover offsets the low mark-up.
+
+### 3. Traps
+
+Chief Examiner's Report traps:
+- `misconception` Miscalculating the selling price when the profit is a margin on selling price, for example 20% margin worked as 20% on cost (CER 2000 HL).
+- `misconception` Miscalculating the selling price with a 25% mark-up (CER 2003 HL): mark-up is on cost, so selling price = cost × 125 ÷ 100, not cost ÷ 75 × 100.
+- `exam-error` Difficulty with the percentage mark-up on cost and with working back to the opening stock figure; build cost of sales first, then solve the missing stock figure (CER 2003 OL).
+- `exam-error` Difficulty with stock turnover and with finding the purchases figure; use cost of sales ÷ average stock, and purchases = cost of sales + closing stock − opening stock (CER 2000 OL).
+- `exam-error` An incorrect gross profit in the trading account was the usual way marks were lost (CER 2003 HL, CER 2000 HL); check gross profit = sales − cost of sales and test it against the mark-up.
+
+Own traps:
+- Mark-up is a percentage of cost; margin is a percentage of sales. A profit of 20% of sales is 25% of cost; they are not interchangeable.
+- Do not use sales instead of cost of sales in the turnover formula.
+- Do not use closing stock when average stock is asked and both figures are given.
+- Stock turnover is in times; days is 365 ÷ times. A higher turnover means fewer days.
+- Do not claim high turnover and high margin always go together; the link is the reverse tendency.
+- Do not call a high turnover automatically "good" without a reason: tie it to less money in stock and less risk.
+- Stock valuation rules (lower of cost and NRV, effect on profit) are in "Stock valuation and its effect on profit".
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Goods cost 24,000 and are sold at a mark-up of 50% on cost. Show the cost, profit and selling price, and calculate the margin.
+- Opening stock 9,000; purchases 51,000; closing stock 12,000; the margin is 25% on sales. Prepare the Trading Account extract and find sales.
+- Opening stock 14,000; closing stock 22,000; cost of sales 108,000. (a) Calculate average stock, stock turnover and the days stock is held. (b) State two reasons why a higher stock turnover is better, 
+- Sales are 120,000 at a mark-up of 20% on cost. Opening stock is 15,000 and closing stock is 25,000. Calculate purchases.
+Key terms: Mark-up; Margin; Gross profit; Stock turnover; Average stock; Days stock is held; Slow-moving stock
+Flashcard fronts: ; ; ; ; ; ; ; ; ; ; 

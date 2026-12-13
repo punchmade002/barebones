@@ -1,0 +1,244 @@
+{
+"acc19-s1.0.b": {"cost": 1, "needs": []},
+"acc19-s1.0.0": {"cost": 1, "needs": []},
+"acc19-s1.0.1": {"cost": 1, "needs": []},
+"acc19-s1.0.2": {"cost": 1, "needs": []},
+"acc19-s1.0.3": {"cost": 1, "needs": []},
+"acc19-s1.0.4": {"cost": 1, "needs": []},
+"acc19-s1.0.5": {"cost": 2, "needs": []},
+"acc19-s1.0.6": {"cost": 2, "needs": [
+ {"id": "acc4-s1.2.0", "strength": "helpful", "why": "accruals concept", "confidence": "high"},
+ {"id": "acc5-s1.0.0", "strength": "helpful", "why": "depreciation of fixed assets", "confidence": "high"}]},
+"acc19-s1.1.b": {"cost": 1, "needs": []},
+"acc19-s1.1.0": {"cost": 2, "needs": []},
+"acc19-s1.1.1": {"cost": 1, "needs": []},
+"acc19-s1.1.2": {"cost": 1, "needs": [
+ {"id": "acc10-s1.1.2", "strength": "helpful", "why": "trading, P&L and balance sheet", "confidence": "high"}]},
+"acc19-s1.1.3": {"cost": 1, "needs": []},
+"acc19-s1.2.b": {"cost": 1, "needs": []},
+"acc19-s1.2.0": {"cost": 2, "needs": [
+ {"id": "acc16-s1.8.3", "strength": "helpful", "why": "analysed receipts and payments columns", "confidence": "high"}]},
+"acc19-s1.2.1": {"cost": 2, "needs": [
+ {"id": "acc16-s1.8.3", "strength": "helpful", "why": "analysis columns beside total", "confidence": "high"}]},
+"acc19-s1.2.2": {"cost": 1, "needs": [
+ {"id": "acc16-s1.8.4", "strength": "helpful", "why": "columns must add to total", "confidence": "high"}]},
+"acc19-s1.2.3": {"cost": 1, "needs": [
+ {"id": "acc16-s1.9.3", "strength": "helpful", "why": "closing balance formula", "confidence": "high"}]},
+"acc19-s1.2.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.1", "strength": "helpful", "why": "shared column", "confidence": "high"}]},
+"acc19-s1.2.5": {"cost": 1, "needs": []},
+"acc19-s1.2.6": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.5", "strength": "helpful", "why": "single farm payment as receipt", "confidence": "high"}]},
+"acc19-s1.3.b": {"cost": 1, "needs": []},
+"acc19-s1.3.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.2", "strength": "helpful", "why": "total and analysis column entry", "confidence": "high"}]},
+"acc19-s1.3.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.1", "strength": "helpful", "why": "shared column", "confidence": "high"}]},
+"acc19-s1.3.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.2", "strength": "helpful", "why": "columns add across", "confidence": "high"}]},
+"acc19-s1.4.b": {"cost": 1, "needs": []},
+"acc19-s1.4.0": {"cost": 1, "needs": []},
+"acc19-s1.4.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.1", "strength": "helpful", "why": "shared column", "confidence": "high"}]},
+"acc19-s1.4.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.2", "strength": "helpful", "why": "columns add across", "confidence": "high"}]},
+"acc19-s1.5.b": {"cost": 1, "needs": []},
+"acc19-s1.5.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.3", "strength": "essential", "why": "closing bank balance formula", "confidence": "high"}]},
+"acc19-s1.5.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.2.4", "strength": "helpful", "why": "shared totals divided", "confidence": "high"}]},
+"acc19-s1.6.b": {"cost": 1, "needs": []},
+"acc19-s1.6.0": {"cost": 1, "needs": []},
+"acc19-s1.6.1": {"cost": 1, "needs": [
+ {"id": "acc15-s1.0.1", "strength": "helpful", "why": "lower of cost and NRV", "confidence": "high"}]},
+"acc19-s1.6.2": {"cost": 1, "needs": []},
+"acc19-s1.6.3": {"cost": 2, "needs": [
+ {"id": "acc10-s1.2.1", "strength": "helpful", "why": "cost of sales formula", "confidence": "high"}]},
+"acc19-s1.6.4": {"cost": 2, "needs": [
+ {"id": "acc10-s1.2.1", "strength": "helpful", "why": "opening plus purchases less closing", "confidence": "high"}]},
+"acc19-s1.6.5": {"cost": 1, "needs": [
+ {"id": "acc10-s1.5.3", "strength": "helpful", "why": "current assets in balance sheet", "confidence": "high"}]},
+"acc19-s1.6.6": {"cost": 2, "needs": [
+ {"id": "acc15-s1.4.1", "strength": "helpful", "why": "effect of wrong closing stock", "confidence": "high"}]},
+"acc19-s1.7.b": {"cost": 1, "needs": []},
+"acc19-s1.7.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.3", "strength": "essential", "why": "method 1 cost of sales", "confidence": "high"}]},
+"acc19-s1.7.1": {"cost": 1, "needs": [
+ {"id": "acc10-s1.2.4", "strength": "helpful", "why": "why closing stock is deducted", "confidence": "high"}]},
+"acc19-s1.8.b": {"cost": 1, "needs": []},
+"acc19-s1.8.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.3", "strength": "essential", "why": "method 2 income and expenditure", "confidence": "high"}]},
+"acc19-s1.8.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.7.0", "strength": "helpful", "why": "method 1 result", "confidence": "high"}]},
+"acc19-s1.8.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.3", "strength": "helpful", "why": "decrease shown as expenditure", "confidence": "high"}]},
+"acc19-s1.9.b": {"cost": 1, "needs": []},
+"acc19-s1.9.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.4", "strength": "essential", "why": "cost used formula", "confidence": "high"}]},
+"acc19-s1.9.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.4", "strength": "essential", "why": "seeds decrease in stock", "confidence": "high"}]},
+"acc19-s1.10.b": {"cost": 1, "needs": []},
+"acc19-s1.10.0": {"cost": 2, "needs": [
+ {"id": "acc4-s1.4.0", "strength": "essential", "why": "expense adjustment for accruals", "confidence": "high"},
+ {"id": "acc4-s1.4.1", "strength": "helpful", "why": "income adjustment for amounts due", "confidence": "high"}]},
+"acc19-s1.10.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.0", "strength": "essential", "why": "paid plus due end less due start", "confidence": "high"}]},
+"acc19-s1.10.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.0", "strength": "essential", "why": "income adjustment for amounts due", "confidence": "high"}]},
+"acc19-s1.10.3": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.0", "strength": "helpful", "why": "adjusting cash for amounts owed", "confidence": "high"}]},
+"acc19-s1.10.4": {"cost": 1, "needs": [
+ {"id": "acc4-s1.1.0", "strength": "helpful", "why": "prepayment", "confidence": "high"}]},
+"acc19-s1.10.5": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.0", "strength": "helpful", "why": "opening amount due deducted", "confidence": "high"}]},
+"acc19-s1.11.b": {"cost": 1, "needs": []},
+"acc19-s1.11.0": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.1", "strength": "essential", "why": "drawings", "confidence": "high"}]},
+"acc19-s1.11.1": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.1", "strength": "helpful", "why": "private items are drawings", "confidence": "high"}]},
+"acc19-s1.11.2": {"cost": 2, "needs": [
+ {"id": "acc16-s1.7.0", "strength": "helpful", "why": "loan repayment not an expense", "confidence": "high"}]},
+"acc19-s1.11.3": {"cost": 2, "needs": []},
+"acc19-s1.11.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.11.3", "strength": "essential", "why": "investment interest method", "confidence": "high"}]},
+"acc19-s1.11.5": {"cost": 1, "needs": [
+ {"id": "acc19-s1.17.0", "strength": "helpful", "why": "general account collects whole-farm items", "confidence": "high"}]},
+"acc19-s1.12.b": {"cost": 1, "needs": []},
+"acc19-s1.12.0": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.1", "strength": "helpful", "why": "household share is drawings", "confidence": "high"}]},
+"acc19-s1.12.1": {"cost": 1, "needs": [
+ {"id": "acc5-s1.1.2", "strength": "helpful", "why": "land not depreciated", "confidence": "high"}]},
+"acc19-s1.12.2": {"cost": 1, "needs": []},
+"acc19-s1.12.3": {"cost": 2, "needs": [
+ {"id": "acc10-s1.5.1", "strength": "helpful", "why": "accumulated depreciation and NBV", "confidence": "high"}]},
+"acc19-s1.12.4": {"cost": 1, "needs": [
+ {"id": "acc5-s1.5.0", "strength": "helpful", "why": "full-year depreciation policy", "confidence": "high"}]},
+"acc19-s1.13.b": {"cost": 1, "needs": []},
+"acc19-s1.13.0": {"cost": 1, "needs": [
+ {"id": "acc17-s1.2.0", "strength": "helpful", "why": "capital = assets - liabilities", "confidence": "high"}]},
+"acc19-s1.13.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.13.0", "strength": "helpful", "why": "capital from assets and liabilities", "confidence": "high"}]},
+"acc19-s1.13.2": {"cost": 2, "needs": [
+ {"id": "acc19-s1.13.0", "strength": "helpful", "why": "capital formula laid out", "confidence": "high"}]},
+"acc19-s1.13.3": {"cost": 1, "needs": [
+ {"id": "acc19-s1.13.0", "strength": "helpful", "why": "total assets", "confidence": "high"}]},
+"acc19-s1.13.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.13.0", "strength": "essential", "why": "capital = assets - liabilities", "confidence": "high"}]},
+"acc19-s1.14.b": {"cost": 1, "needs": []},
+"acc19-s1.14.0": {"cost": 1, "needs": [
+ {"id": "acc5-s1.2.3", "strength": "helpful", "why": "depreciation as percentage of cost", "confidence": "low"}]},
+"acc19-s1.14.1": {"cost": 1, "needs": []},
+"acc19-s1.14.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.14.0", "strength": "essential", "why": "depreciation rates and years", "confidence": "high"}]},
+"acc19-s1.14.3": {"cost": 2, "needs": [
+ {"id": "acc19-s1.14.2", "strength": "essential", "why": "accumulated depreciation figures", "confidence": "high"}]},
+"acc19-s1.15.b": {"cost": 1, "needs": []},
+"acc19-s1.15.0": {"cost": 1, "needs": []},
+"acc19-s1.15.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.2", "strength": "essential", "why": "milk cheque adjustment", "confidence": "high"}]},
+"acc19-s1.15.2": {"cost": 1, "needs": []},
+"acc19-s1.15.3": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.3", "strength": "essential", "why": "add creditors to cash paid", "confidence": "high"}]},
+"acc19-s1.15.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.15.b", "strength": "helpful", "why": "70/30 split", "confidence": "high"}]},
+"acc19-s1.15.5": {"cost": 2, "needs": [
+ {"id": "acc19-s1.10.4", "strength": "essential", "why": "prepaid medicines adjustment", "confidence": "high"},
+ {"id": "acc19-s1.11.1", "strength": "essential", "why": "remove private insurance", "confidence": "high"}]},
+"acc19-s1.15.6": {"cost": 1, "needs": [
+ {"id": "acc19-s1.15.b", "strength": "helpful", "why": "shared expenses divided 70/30", "confidence": "high"}]},
+"acc19-s1.16.b": {"cost": 1, "needs": []},
+"acc19-s1.16.0": {"cost": 2, "needs": [
+ {"id": "acc19-s1.10.1", "strength": "essential", "why": "light heat fuel adjustment", "confidence": "high"}]},
+"acc19-s1.16.1": {"cost": 2, "needs": [
+ {"id": "acc19-s1.11.2", "strength": "essential", "why": "loan repayment plus interest formula", "confidence": "high"}]},
+"acc19-s1.16.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.12.0", "strength": "helpful", "why": "farm and household apportionment", "confidence": "high"}]},
+"acc19-s1.16.3": {"cost": 2, "needs": [
+ {"id": "acc19-s1.12.4", "strength": "essential", "why": "full-year depreciation on additions", "confidence": "high"}]},
+"acc19-s1.16.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.6.2", "strength": "essential", "why": "increase in value of livestock", "confidence": "high"}]},
+"acc19-s1.16.5": {"cost": 1, "needs": []},
+"acc19-s1.16.6": {"cost": 1, "needs": [
+ {"id": "acc19-s1.11.0", "strength": "helpful", "why": "produce used is drawings", "confidence": "high"}]},
+"acc19-s1.17.b": {"cost": 1, "needs": []},
+"acc19-s1.17.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.11.5", "strength": "helpful", "why": "whole-farm income and expenses", "confidence": "high"}]},
+"acc19-s1.17.1": {"cost": 1, "needs": []},
+"acc19-s1.17.2": {"cost": 1, "needs": []},
+"acc19-s1.17.3": {"cost": 1, "needs": []},
+"acc19-s1.17.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.12.0", "strength": "helpful", "why": "farm share versus household share", "confidence": "high"}]},
+"acc19-s1.17.5": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.3", "strength": "essential", "why": "closing capital formula", "confidence": "high"}]},
+"acc19-s1.17.6": {"cost": 1, "needs": [
+ {"id": "acc10-s1.3.0", "strength": "helpful", "why": "ordinary profit and loss account", "confidence": "low"}]},
+"acc19-s1.18.b": {"cost": 1, "needs": []},
+"acc19-s1.18.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.17.0", "strength": "helpful", "why": "general account income", "confidence": "high"}]},
+"acc19-s1.18.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.12.0", "strength": "helpful", "why": "only farm share charged", "confidence": "high"}]},
+"acc19-s1.18.2": {"cost": 1, "needs": []},
+"acc19-s1.19.b": {"cost": 1, "needs": []},
+"acc19-s1.19.0": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.1", "strength": "helpful", "why": "drawings", "confidence": "high"}]},
+"acc19-s1.19.1": {"cost": 2, "needs": [
+ {"id": "acc19-s1.19.0", "strength": "helpful", "why": "items that make up drawings", "confidence": "high"}]},
+"acc19-s1.19.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.16.6", "strength": "helpful", "why": "produce and insurance drawings", "confidence": "high"}]},
+"acc19-s1.19.3": {"cost": 1, "needs": [
+ {"id": "acc19-s1.19.2", "strength": "essential", "why": "drawings figures", "confidence": "high"}]},
+"acc19-s1.19.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.11.0", "strength": "essential", "why": "produce used is income and drawing", "confidence": "high"}]},
+"acc19-s1.19.5": {"cost": 1, "needs": [
+ {"id": "acc10-s1.9.3", "strength": "helpful", "why": "drawings reduce capital", "confidence": "high"}]},
+"acc19-s1.20.b": {"cost": 1, "needs": []},
+"acc19-s1.20.0": {"cost": 2, "needs": [
+ {"id": "acc10-s1.5.0", "strength": "helpful", "why": "balance sheet layout", "confidence": "high"}]},
+"acc19-s1.20.1": {"cost": 1, "needs": [
+ {"id": "acc10-s1.5.1", "strength": "helpful", "why": "fixed assets cost less depreciation", "confidence": "high"}]},
+"acc19-s1.20.2": {"cost": 1, "needs": [
+ {"id": "acc10-s1.5.3", "strength": "helpful", "why": "current assets", "confidence": "high"}]},
+"acc19-s1.20.3": {"cost": 1, "needs": [
+ {"id": "acc10-s1.5.4", "strength": "helpful", "why": "current liabilities", "confidence": "high"}]},
+"acc19-s1.20.4": {"cost": 1, "needs": [
+ {"id": "acc10-s1.6.2", "strength": "helpful", "why": "financed by section", "confidence": "high"}]},
+"acc19-s1.20.5": {"cost": 1, "needs": [
+ {"id": "acc10-s1.6.1", "strength": "helpful", "why": "net worth equals financed by", "confidence": "high"}]},
+"acc19-s1.20.6": {"cost": 1, "needs": [
+ {"id": "acc19-s1.10.0", "strength": "helpful", "why": "paid plus due gives expense", "confidence": "high"}]},
+"acc19-s1.21.b": {"cost": 1, "needs": []},
+"acc19-s1.21.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.14.2", "strength": "essential", "why": "accumulated depreciation figures", "confidence": "high"}]},
+"acc19-s1.21.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.4", "strength": "helpful", "why": "closing capital formula", "confidence": "high"}]},
+"acc19-s1.21.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.5", "strength": "helpful", "why": "net assets equal capital", "confidence": "high"}]},
+"acc19-s1.22.b": {"cost": 1, "needs": []},
+"acc19-s1.22.0": {"cost": 1, "needs": [
+ {"id": "acc10-s1.1.0", "strength": "helpful", "why": "trial balance", "confidence": "high"}]},
+"acc19-s1.22.1": {"cost": 1, "needs": []},
+"acc19-s1.22.2": {"cost": 1, "needs": []},
+"acc19-s1.22.3": {"cost": 1, "needs": []},
+"acc19-s1.22.4": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.6", "strength": "helpful", "why": "loan interest due", "confidence": "high"}]},
+"acc19-s1.22.5": {"cost": 1, "needs": []},
+"acc19-s1.22.6": {"cost": 1, "needs": [
+ {"id": "acc19-s1.11.0", "strength": "helpful", "why": "produce used is drawings", "confidence": "high"}]},
+"acc19-s1.23.b": {"cost": 1, "needs": []},
+"acc19-s1.23.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.17.0", "strength": "helpful", "why": "gross profits as income", "confidence": "high"}]},
+"acc19-s1.23.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.6", "strength": "essential", "why": "full year's interest paid plus due", "confidence": "high"}]},
+"acc19-s1.23.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.23.1", "strength": "helpful", "why": "expense figures", "confidence": "high"}]},
+"acc19-s1.24.b": {"cost": 1, "needs": []},
+"acc19-s1.24.0": {"cost": 1, "needs": [
+ {"id": "acc19-s1.12.3", "strength": "essential", "why": "accumulated depreciation to date", "confidence": "high"}]},
+"acc19-s1.24.1": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.3", "strength": "helpful", "why": "interest due is current liability", "confidence": "high"}]},
+"acc19-s1.24.2": {"cost": 1, "needs": [
+ {"id": "acc19-s1.22.6", "strength": "essential", "why": "drawings total", "confidence": "high"},
+ {"id": "acc19-s1.20.4", "strength": "helpful", "why": "closing capital formula", "confidence": "high"}]},
+"acc19-s1.24.3": {"cost": 1, "needs": [
+ {"id": "acc19-s1.20.5", "strength": "helpful", "why": "balancing check", "confidence": "high"}]}
+}

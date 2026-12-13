@@ -1,0 +1,34 @@
+[
+  {
+    "trap": "T1",
+    "kind": "misconception",
+    "points": ["acc21-s1.6.b", "acc21-s1.6.2"],
+    "text": "Picking out cash transactions without working out whether each is an inflow or an outflow, learning by rote.",
+    "fix": "Reason out the direction every time: cash in or cash out? Do not learn \"which items appear\".",
+    "source": "CER 2011 OL; the same point in CER 2006 OL, CER 2003 OL and CER 2000 OL"
+  },
+  {
+    "trap": "T2",
+    "kind": "exam-error",
+    "points": ["acc21-s1.6.2", "acc21-s2.5.3"],
+    "text": "Writing cash amounts with the wrong sign, so the subtotals and the final change in cash come out wrong.",
+    "fix": "Decide the direction first, then write the figure, bracketed if it is an outflow.",
+    "source": "CER 2011 OL"
+  },
+  {
+    "trap": "T3",
+    "kind": "misconception",
+    "points": ["acc21-s2.1.5", "acc21-s1.6.b"],
+    "text": "Selecting cash lines but unsure whether each is an inflow or outflow, answering by rote rather than from the Balance Sheet change.",
+    "fix": "Decide each line's direction from the Balance Sheet change: a fall in debentures is a repayment (outflow); a rise in share capital is an issue (inflow).",
+    "source": "CER 2011 OL; the direction point is also in CER 2006 OL, CER 2003 OL and CER 2000 OL"
+  },
+  {
+    "trap": "T4",
+    "kind": "exam-error",
+    "points": ["acc21-s2.5.0", "acc21-s2.5.3"],
+    "text": "A wrong flow direction gives wrong subtotals and a wrong final change in cash.",
+    "fix": "Check the final figure against the bank balances.",
+    "source": "CER 2011 OL"
+  }
+]

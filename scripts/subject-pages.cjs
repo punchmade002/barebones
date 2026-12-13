@@ -22,6 +22,7 @@ const SUBJECTS = [
   { id: "pe", name: "PE", covers: "physiology, skill learning, sport psychology and physical activity" },
   { id: "physics", name: "Physics", covers: "motion and forces, energy, waves and light, electricity and magnetism, and modern physics" },
   { id: "economics", name: "Economics", covers: "markets, firms, market failure, national income, policy and international trade" },
+  { id: "accounting", name: "Accounting", covers: "final accounts, company and published accounts, cash flow, interpretation of accounts, costing and budgeting" },
   {
     id: "maths", name: "Maths",
     title: "Leaving Cert Maths: Past Paper Questions & Paper Guide",

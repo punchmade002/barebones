@@ -1,0 +1,218 @@
+{
+  "loId": "acc12-s1",
+  "chapterId": "acc12",
+  "subsection": "1. Company profit and loss account: interest, tax and dividends",
+  "syllabusRef": "8.5.2",
+  "notes": [
+    {
+      "h": "Why a limited company prepares accounts",
+      "b": "A limited company is a business owned by shareholders, and the law treats it as separate from them. Because outsiders can lend to it and invest in it, the law requires it to keep proper accounts.",
+      "points": [
+        "A limited company must prepare final accounts (the Trading Account, the Profit and Loss Account and the Balance Sheet) for each financial year. The accounts are prepared and filed, and some companies must also publish them.",
+        "The directors (the people the shareholders appoint to run the company) are responsible for preparing the financial statements.",
+        "The accounts in this chapter are internal accounts, written for the directors, managers and shareholders in the layout set out here. Published accounts are a fuller, standard-format set sent outside the company.",
+        "At Ordinary Level this topic is a short statement only: a company must prepare accounts, and the directors are responsible for them."
+      ]
+    },
+    {
+      "h": "How a company's accounts differ from a sole trader's",
+      "b": "A company's Trading Account and year-end adjustments look just like a sole trader's. What changes is who owns the business and the extra costs and payouts that come with that.",
+      "points": [
+        "The Trading Account and the adjustments (depreciation, accruals, prepayments, bad debts, provision for bad debts and stock) are done exactly as for a sole trader.",
+        "A company is owned by shareholders, so there are no drawings and no owner's capital account. The owners' stake is share capital and reserves.",
+        "A company also has costs a sole trader does not: interest on loans (debentures or a mortgage), directors' fees (an administration expense), corporation tax and dividends to shareholders.",
+        "Interest is an expense, so it is deducted before tax. Tax is deducted next. Dividends and transfers to reserves are not expenses: they are shares of the profit left after tax, called appropriation (sharing out the profit)."
+      ],
+      "tip": "Never put dividends above net profit before taxation. Interest is deducted before tax and dividends after it."
+    },
+    {
+      "h": "From gross profit to operating profit",
+      "b": "The Profit and Loss Account starts from the gross profit found in the Trading Account. The expenses are then sorted under two headings so that administration costs can be compared with selling costs.",
+      "points": [
+        "Start with the Trading Account: sales − cost of sales = gross profit, where cost of sales = opening stock + purchases (adjusted) − closing stock.",
+        "Expenses are grouped under two headings, Administration and Selling and distribution, each with its own subtotal. Leaving out a heading, or putting a figure under the wrong one, is an error.",
+        "Administration (running the business): salaries and general expenses, stationery, insurance, directors' fees, depreciation of buildings and of office equipment.",
+        "Selling and distribution (getting goods to customers): advertising, depreciation of delivery vans, bad debts, commission, loss on sale of a delivery van, and an increase in the provision for bad debts.",
+        "Other operating income is added after the expenses: discount received, rent received, commission received, and a decrease in the provision for bad debts. An increase in the provision is an expense under Selling and distribution instead.",
+        "Operating profit = gross profit − total expenses + other operating income. It is the profit from running the business, before interest and tax."
+      ],
+      "tip": "Show both the Administration and the Selling and distribution headings, each with a subtotal, and put every figure under the right one. Reports on past exams list missing headings and wrongly placed figures as errors."
+    },
+    {
+      "h": "Interest on debentures and net profit before taxation",
+      "b": "Debentures are loans to the company, so the company pays interest on them whether or not it has made a profit. That interest is a financial cost, deducted after operating profit.",
+      "points": [
+        "After operating profit, add investment income (if the company has any) and deduct debenture, loan or mortgage interest. The result is net profit before taxation.",
+        "Debenture interest = interest rate × the nominal value (the face value) of the debentures. The whole year's interest is charged in the Profit and Loss Account, whether or not it has all been paid.",
+        "Interest due = interest charged − amount paid. The unpaid part is interest due, a creditor (an amount the company owes) in the Balance Sheet, because the expense belongs to this year even though the cash has not yet gone."
+      ],
+      "tip": "Charge the full year's interest in the Profit and Loss Account, and show only the unpaid part as a creditor. Reports on past exams list omitted or wrongly calculated debenture interest and interest due as errors."
+    },
+    {
+      "h": "Corporation tax",
+      "b": "A company pays tax on its profit, called corporation tax. It comes off after interest, and it is a charge on profit, not one of the expense headings.",
+      "points": [
+        "Corporation tax is the tax a company pays on its profit. It is charged in the Profit and Loss Account after net profit before taxation: net profit before taxation − corporation tax = net profit after taxation.",
+        "The question gives the tax either as an amount or as a percentage of net profit before taxation. Calculate it as percentage × net profit before taxation, not on gross profit or operating profit.",
+        "Use the rate in the question and no other. A percentage in a question is a sample rate for that question.",
+        "Tax charged for the year is a liability. If part has been paid, the Profit and Loss Account still shows the full charge and only the unpaid balance is a creditor under amounts falling due within one year (taxation due).",
+        "Tax is not part of Administration or Selling and distribution, so it is never deducted before operating profit."
+      ],
+      "tip": "Charge tax in the Profit and Loss Account and show the unpaid part as taxation due in the Balance Sheet. Reports on past exams list omitted taxation as an error."
+    },
+    {
+      "h": "Dividends: preference, ordinary, interim and proposed",
+      "b": "A dividend is the shareholders' reward for owning the company. It comes out of profit after tax, and the directors decide how much of the profit to pay out.",
+      "points": [
+        "A dividend is a share of the company's profit paid to its shareholders. It is paid out of profit after tax and is not an expense.",
+        "Preference dividend: a fixed rate (%) on the issued preference shares, paid before any ordinary dividend. Preference dividend = rate × issued preference share capital.",
+        "Ordinary dividend: not fixed. The directors decide it from the profit, as a % of the issued ordinary shares or an amount per share. Ordinary shareholders are the owners who take the risk, so they receive what the directors decide to pay from profit.",
+        "Interim dividend: paid part-way through the year. It has been paid, so the bank is reduced and there is no liability at the year end.",
+        "Final (proposed) dividend: declared at the year end and paid after it. It is taken from this year's profit, and because it has not been paid it is a creditor due within one year in the Balance Sheet.",
+        "Total ordinary dividend for the year = interim + proposed. Both dividends are calculated on issued shares, not authorised shares (the most the company is allowed to issue).",
+        "Dividend per share = total ordinary dividend ÷ number of issued ordinary shares. With €1 shares the number of shares equals the issued share capital in euro.",
+        "Debentures are loans, so debenture holders are lenders, not owners. They receive interest at a fixed rate whether or not the company makes a profit. A dividend depends on profit and is paid to owners."
+      ],
+      "tip": "Work out each dividend from issued shares, showing interim and proposed separately. Do not take the proposed dividend off the Bank: it is unpaid. To explain ordinary dividend, mention profit and the ordinary shareholders; for preference, the fixed rate; for debentures, fixed-rate interest."
+    },
+    {
+      "h": "Appropriation and the Profit and Loss balance",
+      "b": "After tax, the profit is shared out: some to shareholders, some kept as a reserve, and the rest left in the company. What is left is the retained profit, which is added to the balance carried from last year.",
+      "points": [
+        "From net profit after taxation deduct dividends (preference, interim ordinary, proposed ordinary) and transfers to reserves (for example to a general reserve, profit set aside for future use). The result is the retained profit for the year.",
+        "Retained profit for the year + Profit and Loss balance at the start of the year (01/01) = Profit and Loss balance at the end of the year (31/12). If the opening balance is a loss, write it in brackets and deduct it.",
+        "The lines come in a fixed order: gross profit, expenses, other operating income, operating profit, investment income, interest, net profit before taxation, tax, net profit after taxation, appropriation, retained profit, Profit and Loss balance.",
+        "The Profit and Loss Account and the appropriation may be shown as one continuous statement. The statement is vertical, with figures in an inner column and subtotals in an outer column."
+      ],
+      "tip": "Follow the fixed order of lines. Reports on past exams list the wrong sequence of entries, and wrongly calculated dividends, interest and investment income, as errors."
+    },
+    {
+      "h": "Worked example 1: Trading and Profit and Loss Account",
+      "b": "Coolbrook Ltd (sample data) has sales of €640,000, opening stock €40,000, purchases €330,000 and closing stock €50,000. Its grouped expenses are in the table, discount received is €5,000, rent received €6,000, and it has 8% debentures of €150,000 with interest of €8,000 paid. Tax is 25% of net profit before taxation (sample rate).",
+      "table": "| | € | € |\n| Sales | | 640,000 |\n| Opening stock | 40,000 | |\n| Add purchases | 330,000 | |\n| | --- | |\n| | 370,000 | |\n| Less closing stock | (50,000) | |\n| | --- | |\n| Cost of sales | | (320,000) |\n| | | --- |\n| **Gross profit** | | **320,000** |\n| Administration expenses: | | |\n| Salaries | 96,000 | |\n| General expenses | 34,000 | |\n| Directors' fees | 20,000 | |\n| Depreciation: buildings | 8,000 | |\n| | --- | |\n| | | (158,000) |\n| Selling and distribution expenses: | | |\n| Advertising | 27,000 | |\n| Depreciation: delivery vans | 15,000 | |\n| Bad debts | 3,000 | |\n| | --- | |\n| | | (45,000) |\n| Other operating income: | | |\n| Discount received | 5,000 | |\n| Rent received | 6,000 | |\n| | --- | |\n| | | 11,000 |\n| | | --- |\n| **Operating profit** | | **128,000** |\n| Less debenture interest (8% × 150,000) | | (12,000) |\n| | | --- |\n| **Net profit before taxation** | | **116,000** |\n| Less corporation tax (25%) | | (29,000) |\n| | | --- |\n| **Net profit after taxation** | | **87,000** |",
+      "points": [
+        "W1 cost of sales 40,000 + 330,000 − 50,000 = 320,000, so gross profit is 640,000 − 320,000 = 320,000.",
+        "W2 administration 96,000 + 34,000 + 20,000 + 8,000 = 158,000. Selling and distribution 27,000 + 15,000 + 3,000 = 45,000. Total expenses are 203,000.",
+        "W3 other operating income 5,000 + 6,000 = 11,000, so operating profit is 320,000 − 203,000 + 11,000 = 128,000.",
+        "W4 debenture interest 8% × 150,000 = 12,000 charged. Paid 8,000, so 4,000 is due.",
+        "W5 net profit before taxation 128,000 − 12,000 = 116,000. Tax 25% × 116,000 = 29,000, so net profit after taxation is 87,000."
+      ]
+    },
+    {
+      "h": "Worked example 1: appropriation and closing balance",
+      "b": "The appropriation continues from net profit after taxation of €87,000. Coolbrook Ltd has issued 100,000 5% preference shares at €1 and 300,000 ordinary shares at €1. It paid the preference dividend of €5,000 and an interim ordinary dividend of €10,000, proposes an ordinary dividend of €20,000 and transfers €15,000 to a general reserve. The Profit and Loss balance at 01/01/2025 is €63,000.",
+      "table": "| | € | € |\n| Net profit after taxation | | 87,000 |\n| Preference dividend paid | (5,000) | |\n| Interim ordinary dividend paid | (10,000) | |\n| Proposed ordinary dividend | (20,000) | |\n| Transfer to general reserve | (15,000) | |\n| | --- | |\n| | | (50,000) |\n| | | --- |\n| Retained profit for the year | | 37,000 |\n| Add Profit and Loss balance 01/01/2025 | | 63,000 |\n| | | --- |\n| **Profit and Loss balance 31/12/2025** | | **100,000** |\n| | | === |",
+      "points": [
+        "W6 preference dividend 5% × 100,000 = 5,000. Appropriations 5,000 + 10,000 + 20,000 + 15,000 = 50,000.",
+        "Retained profit is 87,000 − 50,000 = 37,000.",
+        "W7 closing Profit and Loss balance 37,000 + 63,000 = 100,000. The statement ends on this final total, double-ruled."
+      ]
+    },
+    {
+      "h": "How the Profit and Loss figures link to the other statements",
+      "b": "Every figure is worked out once and then used in two statements. The Profit and Loss Account decides what goes into the Balance Sheet, so a wrong figure here carries a mistake into both.",
+      "points": [
+        "A figure is calculated once and used twice: the same number appears in two statements.",
+        "Retained profit: the closing Profit and Loss balance is carried to the Balance Sheet under capital and reserves.",
+        "Transfer to a general reserve: the general reserve in the Balance Sheet = its opening balance + the transfer.",
+        "Corporation tax charge: the amount unpaid at the year end is a creditor (taxation due) in the Balance Sheet.",
+        "Interest due and proposed dividend: each is a creditor due within one year in the Balance Sheet.",
+        "Depreciation charge in the Profit and Loss Account: added to the accumulated depreciation (the total written off so far) in the fixed assets in the Balance Sheet.",
+        "Closing stock: deducted in the Trading Account and shown as a current asset in the Balance Sheet."
+      ],
+      "tip": "A wrong general reserve or Profit and Loss balance at 31/12 usually means the opening balance was left out. Add the transfer to the opening reserve, and the retained profit to the opening Profit and Loss balance."
+    },
+    {
+      "h": "Worked example 2: creditors carried to the Balance Sheet",
+      "b": "Using the same Coolbrook Ltd, trade creditors at 31/12/2025 are €41,000. The tax, the proposed dividend and the interest due from the Profit and Loss Account join them as creditors due within one year.",
+      "table": "| | € | € |\n| Creditors: amounts falling due within 1 year | | |\n| Trade creditors | 41,000 | |\n| Corporation tax due | 29,000 | |\n| Proposed ordinary dividend | 20,000 | |\n| Debenture interest due | 4,000 | |\n| | --- | |\n| | | 94,000 |",
+      "points": [
+        "W1 taxation due 29,000 (no tax paid in the year); proposed ordinary dividend 20,000; debenture interest due 4,000.",
+        "W2 creditors due within one year 41,000 + 29,000 + 20,000 + 4,000 = 94,000.",
+        "The preference and interim dividends were paid from the bank, so they are not creditors.",
+        "W4 total ordinary dividend 10,000 + 20,000 = 30,000. Dividend per share is 30,000 ÷ 300,000 shares = €0.10 per share (10 cent)."
+      ]
+    },
+    {
+      "h": "Worked example 2: reserves carried to the Balance Sheet",
+      "b": "The general reserve of Coolbrook Ltd was €25,000 at 01/01/2025, and the transfer from the appropriation adds to it. Reserves appear under capital and reserves together with the Profit and Loss balance.",
+      "table": "| | € | € |\n| Reserves (in capital and reserves): | | |\n| General reserve (25,000 + 15,000) | 40,000 | |\n| Profit and Loss balance 31/12/2025 | 100,000 | |\n| | --- | |\n| | | 140,000 |",
+      "points": [
+        "W3 general reserve 25,000 + 15,000 = 40,000, because the new transfer is added to the opening balance, not shown on its own.",
+        "Reserves 40,000 + 100,000 = 140,000."
+      ]
+    },
+    {
+      "h": "Worked example 3: a loss brought forward and a given amount of tax",
+      "b": "Sometimes the opening Profit and Loss balance is a loss, and tax is given as an amount. Here net profit before taxation is €60,000, tax is given as €12,000, 6% preference shares of €100,000 are issued, the proposed ordinary dividend is €18,000, there is no transfer to reserves, and the opening balance is a loss of €14,000 (sample data).",
+      "table": "| | € | € |\n| Net profit before taxation | | 60,000 |\n| Less corporation tax (given) | | (12,000) |\n| | | --- |\n| Net profit after taxation | | 48,000 |\n| Preference dividend (6% × 100,000) | (6,000) | |\n| Proposed ordinary dividend | (18,000) | |\n| | --- | |\n| | | (24,000) |\n| | | --- |\n| Retained profit for the year | | 24,000 |\n| Less Profit and Loss balance 01/01 (loss) | | (14,000) |\n| | | --- |\n| **Profit and Loss balance 31/12** | | **10,000** |\n| | | === |",
+      "points": [
+        "W1 net profit after taxation 60,000 − 12,000 = 48,000. Preference dividend 6% × 100,000 = 6,000.",
+        "Appropriations 6,000 + 18,000 = 24,000, so retained profit is 48,000 − 24,000 = 24,000.",
+        "W2 closing balance 24,000 + (−14,000) = 10,000, a credit balance. The loss at the start is deducted, so it is written in brackets."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Corporation tax", "definition": "The tax a company pays on its profit, charged in the Profit and Loss Account after net profit before taxation." },
+    { "term": "Operating profit", "definition": "Gross profit minus total expenses plus other operating income, before interest and tax." },
+    { "term": "Net profit before taxation", "definition": "Operating profit plus investment income minus interest, before corporation tax is deducted." },
+    { "term": "Net profit after taxation", "definition": "Net profit before taxation minus corporation tax; the profit available for dividends and reserves." },
+    { "term": "Debenture", "definition": "A loan to a company, on which it pays interest at a fixed rate whether or not it makes a profit." },
+    { "term": "Debenture interest", "definition": "The fixed rate of interest times the nominal value of the debentures, charged for the whole year in the Profit and Loss Account." },
+    { "term": "Dividend", "definition": "A share of the company's profit after tax paid to its shareholders; it is not an expense." },
+    { "term": "Preference dividend", "definition": "A dividend at a fixed rate on the issued preference shares, paid before any ordinary dividend." },
+    { "term": "Ordinary dividend", "definition": "The share of the profit that the directors decide to pay to the ordinary shareholders; it is not fixed." },
+    { "term": "Interim dividend", "definition": "A dividend paid part-way through the year, so it is not a creditor at the year end." },
+    { "term": "Proposed dividend", "definition": "The final dividend declared at the year end and paid afterwards, shown as a creditor due within one year." },
+    { "term": "Appropriation", "definition": "The sharing out of net profit after taxation to dividends and reserves; these are not expenses." },
+    { "term": "General reserve", "definition": "Profit set aside and kept in the company, built up by a transfer from the appropriation each year." },
+    { "term": "Retained profit", "definition": "Net profit after taxation minus dividends and transfers to reserves; the profit left in the company for the year." },
+    { "term": "Administration expenses", "definition": "The heading for the costs of running the business, such as salaries, directors' fees and depreciation of buildings." },
+    { "term": "Selling and distribution expenses", "definition": "The heading for the costs of selling and delivering goods, such as advertising, depreciation of delivery vans and bad debts." }
+  ],
+  "factCards": [
+    { "term": "Cost of sales and gross profit formulas", "definition": "Cost of sales = opening stock + purchases (adjusted) − closing stock. Gross profit = sales − cost of sales." },
+    { "term": "Operating profit formula", "definition": "Operating profit = gross profit − total expenses + other operating income." },
+    { "term": "Net profit before and after taxation", "definition": "Net profit before taxation = operating profit + investment income − interest. Net profit after taxation = net profit before taxation − tax." },
+    { "term": "Debenture interest charged and due", "definition": "Interest charged = rate × nominal value of the loan, for the whole year. Interest due = charge − amount paid." },
+    { "term": "How to calculate corporation tax", "definition": "Tax = the percentage given × net profit before taxation. Use the rate in the question." },
+    { "term": "Preference dividend formula", "definition": "Preference dividend = rate × issued preference share capital." },
+    { "term": "Dividend per share", "definition": "Dividend per share = total ordinary dividend ÷ number of issued ordinary shares. Total ordinary dividend = interim + proposed." },
+    { "term": "Retained profit and closing Profit and Loss balance", "definition": "Retained profit = net profit after taxation − dividends − transfers to reserves. Closing balance = opening balance + retained profit." },
+    { "term": "Order of lines in the Profit and Loss Account", "definition": "Gross profit, expenses, other operating income, operating profit, investment income, interest, net profit before taxation, tax, net profit after taxation, appropriation, retained profit, Profit and Loss balance." },
+    { "term": "Administration expenses: examples", "definition": "Salaries and general expenses, stationery, insurance, directors' fees, depreciation of buildings and of office equipment." },
+    { "term": "Selling and distribution expenses: examples", "definition": "Advertising, depreciation of delivery vans, bad debts, commission, loss on sale of a delivery van, and an increase in the provision for bad debts." },
+    { "term": "Other operating income: examples", "definition": "Discount received, rent received, commission received, and a decrease in the provision for bad debts." },
+    { "term": "Which items from the appropriation are creditors?", "definition": "Only the proposed dividend, taxation due and interest due. Interim and preference dividends were paid, so they are not creditors." },
+    { "term": "General reserve at 31/12", "definition": "General reserve = its opening balance + the transfer from the appropriation." },
+    { "term": "Interest compared with dividends", "definition": "Interest is a fixed-rate expense paid to lenders, deducted before tax. A dividend is paid to owners from profit after tax and is not an expense." },
+    { "term": "Order of deductions after operating profit", "definition": "First interest, to reach net profit before taxation; then tax; then dividends and transfers to reserves, to reach retained profit." },
+    { "term": "Legal duty of a limited company on final accounts", "definition": "A limited company is required by law to prepare final accounts (Trading, Profit and Loss Account and Balance Sheet) for each financial year." },
+    { "term": "Who is responsible for preparing a company's financial statements", "definition": "The directors are responsible for the preparation of the financial statements." },
+    { "term": "Internal accounts compared with published accounts", "definition": "Internal accounts are for the directors, managers and shareholders and use the layout in this chapter. Published accounts are a fuller, standard-format set sent outside the company." },
+    { "term": "Owners' stake in a company instead of drawings and capital account", "definition": "A company is owned by shareholders, so it has no drawings and no owner's capital account. The owners' stake is share capital and reserves." }
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "Larkfield Ltd, year ended 31/12/2026 (sample data). Prepare the Profit and Loss Account and appropriation. Gross profit is €210,000. Administration: salaries €60,000; general expenses €18,000; depreciation of buildings €6,000. Selling and distribution: advertising €22,000; depreciation of delivery vans €10,000. Discount received €4,000. 10% debentures €60,000, of which €4,000 interest was paid in the year. Corporation tax is 20% of net profit before taxation (sample rate). Issued capital: 150,000 4% preference shares at €1. The preference dividend was paid; interim ordinary dividend paid €12,000; proposed ordinary dividend €15,000; transfer to general reserve €10,000. Profit and Loss balance at 01/01/2026 €41,400.",
+      "model": "W1 administration 60,000 + 18,000 + 6,000 = 84,000; selling and distribution 22,000 + 10,000 = 32,000; expenses 116,000.\nW2 operating profit 210,000 − 116,000 + 4,000 = 98,000.\nW3 interest 10% × 60,000 = 6,000 charged (4,000 paid, 2,000 due); net profit before taxation 92,000.\nW4 tax 20% × 92,000 = 18,400; net profit after taxation 73,600.\nW5 preference dividend 4% × 150,000 = 6,000; appropriations 6,000 + 12,000 + 15,000 + 10,000 = 43,000; retained profit 30,600; closing balance 30,600 + 41,400 = 72,000.\nProfit and Loss Account:\n| | € | € |\n| Gross profit | | 210,000 |\n| Administration expenses: | | |\n| Salaries | 60,000 | |\n| General expenses | 18,000 | |\n| Depreciation: buildings | 6,000 | |\n| | --- | |\n| | | (84,000) |\n| Selling and distribution expenses: | | |\n| Advertising | 22,000 | |\n| Depreciation: delivery vans | 10,000 | |\n| | --- | |\n| | | (32,000) |\n| Other operating income: | | |\n| Discount received | | 4,000 |\n| | | --- |\n| **Operating profit** | | **98,000** |\n| Less debenture interest (10% × 60,000) | | (6,000) |\n| | | --- |\n| **Net profit before taxation** | | **92,000** |\n| Less corporation tax (20%) | | (18,400) |\n| | | --- |\n| **Net profit after taxation** | | **73,600** |\nAppropriation:\n| | € | € |\n| Net profit after taxation | | 73,600 |\n| Preference dividend paid | (6,000) | |\n| Interim ordinary dividend paid | (12,000) | |\n| Proposed ordinary dividend | (15,000) | |\n| Transfer to general reserve | (10,000) | |\n| | --- | |\n| | | (43,000) |\n| | | --- |\n| Retained profit for the year | | 30,600 |\n| Add Profit and Loss balance 01/01/2026 | | 41,400 |\n| | | --- |\n| **Profit and Loss balance 31/12/2026** | | **72,000** |\n| | | === |"
+    },
+    {
+      "marks": 12,
+      "prompt": "A company has trade creditors of €25,000. Its corporation tax charge for the year is €18,400 and none has been paid. It has 10% debentures of €60,000 on which €4,000 of the year's interest has been paid. Its proposed ordinary dividend is €15,000, and the interim and preference dividends were paid during the year. Its closing Profit and Loss balance is €72,000. Show the creditors due within one year, and state where the Profit and Loss balance appears in the Balance Sheet.",
+      "model": "W1 interest due 6,000 − 4,000 = 2,000; tax due 18,400 (none paid); proposed dividend 15,000; creditors 25,000 + 18,400 + 15,000 + 2,000 = 60,400. The interim and preference dividends were paid, so they are not creditors; the proposed dividend, tax and interest due are.\n| | € | € |\n| Creditors: amounts falling due within 1 year | | |\n| Trade creditors | 25,000 | |\n| Corporation tax due | 18,400 | |\n| Proposed ordinary dividend | 15,000 | |\n| Debenture interest due | 2,000 | |\n| | --- | |\n| | | 60,400 |\nThe Profit and Loss balance of €72,000 appears under capital and reserves, with the general reserve."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain the term (i) preference dividend, (ii) ordinary dividend, and (iii) state one way in which debenture interest differs from a dividend.",
+      "model": "(i) A preference dividend is a fixed rate of dividend paid on the issued preference shares, and it is paid before any ordinary dividend. (ii) An ordinary dividend is the share of the profit that the directors decide to pay to the ordinary shareholders; it is not fixed. (iii) Debenture interest is a fixed-rate expense paid to lenders whether or not there is a profit, and it is deducted before tax. A dividend is paid to shareholders out of profit after tax."
+    },
+    {
+      "marks": 8,
+      "prompt": "A company has 200,000 ordinary shares of €1 issued. It paid an interim dividend of €8,000 and proposes a final dividend of €12,000. Calculate the total ordinary dividend and the dividend per share, and state which of the two dividends is a creditor at the year end.",
+      "model": "Total ordinary dividend 8,000 + 12,000 = 20,000. Dividend per share 20,000 ÷ 200,000 = €0.10 (10 cent). The proposed (final) dividend of €12,000 is a creditor, because it has not been paid at the year end; the interim dividend has already been paid."
+    }
+  ]
+}

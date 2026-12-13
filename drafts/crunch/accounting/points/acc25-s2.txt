@@ -1,0 +1,188 @@
+TARGET acc25-s2: 2. Sensitivity analysis and decisions (HL)
+[acc25-s2.0.b] A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks "what if?" about one figure at a time, so management can see which mistakes would hurt profit most. It builds on contribution and the break-even point from the previous subsection.
+[acc25-s2.0.0] Sensitivity analysis is also called "what if?" analysis. It is a technique management accountants use to show the effect on break-even and profit of a change in one factor: selling price, sales volume, variable costs or fixed costs.
+[acc25-s2.0.1] Method: change one factor at a time, keep the others as in the budget, and recalculate the contribution per unit, break-even point and profit. Changing two at once is a different question (an option).
+[acc25-s2.0.2] Commission or other costs that are a percentage of sales change when the selling price changes, so the contribution per unit must be recalculated with the new commission.
+[acc25-s2.0.3] Layout: a table of scenarios with the new contribution per unit, break-even point and profit, and the change in profit from the budget.
+[acc25-s2.0.4] Compare the same percentage change in each factor. The factor whose change moves profit most is the one profit is most sensitive to, and management watches it closely.
+[acc25-s2.0.5] Uses: management can see how much a forecast can be wrong before a loss results, and can plan ahead for different outcomes.
+[acc25-s2.0.6] Round the break-even units up to a whole unit in each scenario and label the answer "units".
+[acc25-s2.1.b] Business A (sample data) is the firm from the previous subsection: price €20, variable cost €12 a unit (materials and labour €11 plus commission of 5% of the price, €1), fixed costs €48,000, 9,000 units budgeted. Each factor below changes by 10%, one at a time.
+[acc25-s2.1.0] Price +10%: contribution €22 − (€11 + €1.10) = €9.90. Break-even €48,000 ÷ €9.90 = 4,848.5, rounded up to 4,849 units. Profit 9,000 × €9.90 − €48,000 = €89,100 − €48,000 = €41,100.
+[acc25-s2.1.1] Volume −10%: profit 8,100 × €8 − €48,000 = €64,800 − €48,000 = €16,800. The contribution per unit and the break-even point are unchanged, because volume changes only the total contribution.
+[acc25-s2.1.2] Materials and labour +10%: €11 × 1.10 = €12.10, so variable cost is €12.10 + €1.00 = €13.10 and contribution is €20 − €13.10 = €6.90. Break-even €48,000 ÷ €6.90 = 6,956.5, rounded up to 6,957 units. Profit 9,000 × €6.90 − €48,000 = €62,100 − €48,000 = €14,100.
+[acc25-s2.1.3] Fixed costs +10%: €48,000 × 1.10 = €52,800. Break-even €52,800 ÷ €8 = 6,600 units. Profit €72,000 − €52,800 = €19,200. The contribution per unit is unchanged, because fixed costs aren't part of it.
+[acc25-s2.1.4] Conclusion: for the same 10% change, a change in selling price moves profit most (+€17,100), so profit is most sensitive to the selling price. Fixed costs move it least (−€4,800). This is what the calculation shows, not a general rule.
+[acc25-s2.2.b] Managers often have to choose between two plans. The fair way is to put each plan into its own marginal costing statement and compare the profits, which is possible because the statement works at any volume, price or cost.
+[acc25-s2.2.0] A marginal costing statement for each option shows the profit it would give: sales (new volume × new price), less variable costs (new volume × new variable cost per unit), contribution, less fixed costs (including any new fixed cost), profit.
+[acc25-s2.2.1] Typical options: reduce the selling price to sell more units (volume up, contribution per unit down); spend more on advertising (fixed cost up); lease new equipment (fixed cost up) that reduces the variable cost per unit.
+[acc25-s2.2.2] Choose the option with the higher profit, and say by how much it is higher than the other option and than the current budget.
+[acc25-s2.2.3] A change of price or volume is judged the same way: compare the new total contribution less any new fixed costs with the current profit.
+[acc25-s2.2.4] An increase in fixed costs (for example more rent or advertising) needs more contribution to cover it. New break-even point = new fixed costs ÷ contribution per unit.
+[acc25-s2.2.5] The recommendation is a short report to the manager: the option recommended, the profit of each option, the difference, and the reason (higher contribution after the extra fixed costs).
+[acc25-s2.3.b] Business A (sample data) could reduce the selling price by 10% to €18 and spend an extra €6,000 on advertising, which increases sales volume by 20%. Three things change in the figures: the price falls, the volume rises, and the fixed costs rise by the advertising.
+[acc25-s2.3.0] W1 Volume = 9,000 × 1.20 = 10,800 units. Sales = 10,800 × €18 = €194,400.
+[acc25-s2.3.1] W2 Commission stays 5% of the price, so it falls to €0.90 and variable cost is €11 + €0.90 = €11.90 a unit. Variable costs = 10,800 × €11.90 = €128,520.
+[acc25-s2.3.2] W3 Contribution = €194,400 − €128,520 = €65,880.
+[acc25-s2.3.3] W4 Fixed costs = €48,000 + €6,000 advertising = €54,000, leaving a profit of €11,880.
+[acc25-s2.4.b] The other choice for Business A (sample data) is to lease a new machine for €9,000 a year, which is a fixed cost, and which reduces the variable cost by €2 a unit, to €10. Sales stay at 9,000 units at €20.
+[acc25-s2.4.0] W1 Sales are unchanged: 9,000 × €20 = €180,000. Variable costs = 9,000 × €10 = €90,000, so contribution is €90,000.
+[acc25-s2.4.1] W2 Fixed costs = €48,000 + €9,000 lease = €57,000, so profit is €90,000 − €57,000 = €33,000.
+[acc25-s2.4.2] Recommendation: choose Option 2. Its profit of €33,000 is €21,120 greater than Option 1 (€11,880) and €9,000 greater than the current budgeted profit of €24,000.
+[acc25-s2.4.3] Option 1 would reduce profit by €12,120 below the budget. Option 2 wins because its extra contribution is more than the extra fixed cost it brings.
+[acc25-s2.5.b] Sometimes a customer offers to buy extra units at a price below the normal one. A firm with unused capacity does not need to cover its whole cost per unit to gain from the order, because the fixed costs are paid for whether or not the order is taken.
+[acc25-s2.5.0] If a firm has spare capacity and a customer offers to buy extra units at a lower price, accept if the price is more than the variable cost per unit. The extra contribution adds to profit because the fixed costs are already covered.
+[acc25-s2.5.1] A special order is judged on contribution, not on the full cost per unit. The full cost includes fixed costs that don't change if the order is taken.
+[acc25-s2.5.2] Points to consider (general judgement): whether there is spare capacity, and whether the order is at a price that existing customers will find out about.
+[acc25-s2.5.3] Worked example for Business A (sample data): 1,000 extra units are offered at €15 a unit. The order is made direct, with no sales commission, so variable cost is €11 a unit. Fixed costs do not change.
+[acc25-s2.6.b] The two methods differ in one thing: what they do with fixed production overhead (the fixed costs of making the goods). That one difference changes how unsold stock is valued, and so the profit.
+[acc25-s2.6.0] Marginal costing values stock at variable production cost only. Fixed production overhead is treated as a cost of the period and charged in full against that period's profit. It is not ignored.
+[acc25-s2.6.1] Absorption costing values stock at the full production cost, including a share of the fixed production overhead. So a share of the fixed overhead is carried forward in the closing stock.
+[acc25-s2.6.2] When stock rises (output is greater than sales), closing stock is valued higher under absorption costing, so absorption profit is higher than marginal profit. The profit difference equals the fixed overhead carried in the closing stock.
+[acc25-s2.6.3] When production equals sales (no change in stock), the two methods give the same profit. When stock falls, the reverse of the rising-stock case is true.
+[acc25-s2.6.4] Closing stock as a fraction of production: if 2,000 of the 10,000 units made are unsold, closing stock = 20% of the production cost under each method.
+[acc25-s2.6.5] For the financial accounts, use absorption costing, because it agrees with standard accounting practice and matches costs to revenues. Marginal costing is used for internal decisions (contribution, break-even, options) because it separates fixed and variable cost.
+[acc25-s2.7.b] Sample data for a year: 10,000 units made and 8,000 sold at €10 each. Materials are €2 a unit made, labour €1.50 a unit made, variable overhead €0.50 a unit made, and fixed production overhead is €20,000. Closing stock is 2,000 units, 20% of the units made.
+[acc25-s2.7.0] W1 Variable production cost = €20,000 + €15,000 + €5,000 = €40,000 for the 10,000 units made.
+[acc25-s2.7.1] W2 Closing stock is valued at variable cost only: 20% of €40,000 = €8,000.
+[acc25-s2.7.2] W3 Variable cost of sales = €40,000 − €8,000 = €32,000, so contribution is €80,000 − €32,000 = €48,000.
+[acc25-s2.7.3] W4 All €20,000 of fixed overhead is charged against the year, leaving a profit of €28,000.
+[acc25-s2.8.b] This uses the same data as the marginal statement: 10,000 units made, 8,000 sold. The difference is that the fixed production overhead is added into the cost of the units made, so the closing stock carries a share of it.
+[acc25-s2.8.0] W1 Production cost = €20,000 + €15,000 + €5,000 + €20,000 fixed overhead = €60,000.
+[acc25-s2.8.1] W2 Closing stock at full cost = 20% of €60,000 = €12,000. Cost of sales = €60,000 − €12,000 = €48,000, so profit is €80,000 − €48,000 = €32,000.
+[acc25-s2.8.2] Closing stock is €8,000 under marginal costing and €12,000 under absorption costing, a difference of €4,000. The profit difference is also €4,000 (€32,000 − €28,000).
+[acc25-s2.8.3] The €4,000 is 20% of the €20,000 fixed overhead: the share carried forward in the closing stock under absorption costing. Under marginal costing all €20,000 is charged against the year.
+
+CANDIDATES acc25-s1: 1. Contribution, break-even and margin of safety
+[acc25-s1.0.b] Every sale brings in money, but part of it is used up straight away by the costs that rise with each unit sold. Contribution is what is left of a sale after those costs, and it is the figure all break-even work is built on.
+[acc25-s1.0.0] First, sort the costs. A variable cost changes in total as output changes (materials, direct labour, sales commission as a percentage of sales). A fixed cost does not change in total over the normal range of output (rent, insurance).
+[acc25-s1.0.1] Separate fixed from variable costs correctly before any calculation. A cost given as a percentage of sales, such as commission, is variable, and it varies with the selling price.
+[acc25-s1.0.2] Contribution = sales less variable costs. It is the amount each sale "contributes" towards paying the fixed costs and then towards profit.
+[acc25-s1.0.3] Contribution per unit = selling price per unit less variable cost per unit (the examiners abbreviate this to C.P.U.). Total contribution = contribution per unit × units sold.
+[acc25-s1.0.4] Contribution is not profit: profit = contribution less fixed costs. A loss is made until total contribution has covered the fixed costs, and after that every further unit's contribution is extra profit.
+[acc25-s1.0.5] So contribution and profit differ in one step: contribution is taken before the fixed costs, profit after them. Don't call contribution "gross profit", and don't describe it as sales less all costs.
+[acc25-s1.1.b] The marginal costing statement lays out sales and costs in a fixed order so that contribution shows on its own line. This worked example uses Business A (sample data): price €20 a unit; variable cost €12 a unit (materials and labour €11 plus sales commission of 5% of the selling price, €1); fixed costs €48,000; budgeted sales 9,000 units.
+[acc25-s1.1.0] W1 Sales: 9,000 units × €20 selling price = €180,000.
+[acc25-s1.1.1] W2 Variable costs: 9,000 × €12 = €108,000. The €12 is €11 of materials and labour plus €1 commission, because commission is a variable cost.
+[acc25-s1.1.2] W3 Contribution: €180,000 − €108,000 = €72,000. This is also 9,000 × the contribution per unit of €8 (€20 − €12).
+[acc25-s1.1.3] W4 Fixed costs of €48,000 come off the contribution, never off the sales, leaving a profit of €24,000.
+[acc25-s1.1.4] Statement order: sales; less variable costs; contribution (always on its own line); less fixed costs; profit.
+[acc25-s1.2.b] A business wants to know how much it must sell before it stops losing money. That level of sales is the break-even point, and it comes straight from the contribution per unit.
+[acc25-s1.2.0] The break-even point (BEP) is the level of output and sales at which total contribution equals the fixed costs, so the profit is nil: no profit and no loss.
+[acc25-s1.2.1] Formula, in units: BEP (units) = fixed costs ÷ contribution per unit. Fixed costs go on top of the formula, never into the contribution.
+[acc25-s1.2.2] Formula, in sales value: BEP (sales value) = BEP in units × selling price per unit.
+[acc25-s1.2.3] Round a BEP in units up to the next whole unit, because a part unit can't be sold and the fixed costs are not covered at the lower figure. Show the label "units" with the answer.
+[acc25-s1.2.4] Layout, each on its own line, for Business A (sample data): contribution per unit = €20 − €12 = €8. Break-even point = €48,000 ÷ €8 = 6,000 units. Break-even sales value = 6,000 units × €20 = €120,000.
+[acc25-s1.2.5] Proof at the BEP: 6,000 × €8 = €48,000 contribution, equal to the €48,000 fixed costs, so a marginal costing statement at the BEP ends in nil profit.
+[acc25-s1.2.6] Break-even in units and break-even in sales value are different answers. Give both when asked, each with its label (units or €).
+[acc25-s1.3.b] Often the question is not how to break even but how much to sell to earn a profit the owner wants. The break-even formula adapts easily: the target profit is just added to the fixed costs that the contribution has to cover.
+[acc25-s1.3.0] Units needed for a target profit = (fixed costs + target profit) ÷ contribution per unit. The BEP is the case where the target profit is nil.
+[acc25-s1.3.1] Sales value for the target profit = units × selling price per unit.
+[acc25-s1.3.2] Business A (sample data) wants a profit of €40,000: units = (€48,000 + €40,000) ÷ €8 = 88,000 ÷ 8 = 11,000 units. Sales value = 11,000 × €20 = €220,000.
+[acc25-s1.3.3] When the target is a percentage of sales, such as a profit of 10% of sales, let N be the number of units: contribution per unit × N − fixed costs = target profit in terms of N. The formula or the equation is accepted (N or X for units).
+[acc25-s1.3.4] For Business A with a profit of 10% of sales: 20N − 12N − 48,000 = 0.10 × 20N, so 8N − 2N = 48,000, so 6N = 48,000, so N = 8,000 units. Sales value = 8,000 × €20 = €160,000.
+[acc25-s1.3.5] Check: profit = 8,000 × €8 − €48,000 = €16,000, which is 10% of €160,000. Don't ignore the percentage.
+[acc25-s1.4.b] A target-profit answer is proved with a marginal costing statement at the new number of units. This is the proof for Business A (sample data) at a target profit of €40,000.
+[acc25-s1.4.0] W1 Sales: 11,000 units × €20 = €220,000, the sales value for the target.
+[acc25-s1.4.1] W2 Variable costs: 11,000 × €12 = €132,000.
+[acc25-s1.4.2] W3 Contribution: €220,000 − €132,000 = €88,000, which is the fixed costs plus the target profit (€48,000 + €40,000).
+[acc25-s1.4.3] W4 Less fixed costs of €48,000 leaves €40,000 profit, which agrees with the target and proves the 11,000 units.
+[acc25-s1.5.b] The break-even point tells you the minimum to sell. The margin of safety tells you how far above that minimum the budget is, so how much sales can disappoint before the business starts making a loss.
+[acc25-s1.5.0] The margin of safety is how far sales can fall before the business reaches the break-even point: budgeted (or actual) sales less break-even sales. It is measured down from the budget to the BEP, not up from the BEP.
+[acc25-s1.5.1] In units: budgeted sales units − BEP units. In sales value: margin of safety units × selling price per unit (or budgeted sales value − BEP sales value).
+[acc25-s1.5.2] As a percentage: margin of safety units ÷ budgeted sales units × 100, a percentage of budgeted sales.
+[acc25-s1.5.3] A larger margin of safety means a lower risk of making a loss if sales fall short of budget.
+[acc25-s1.5.4] Business A (sample data), each on its own line: margin of safety = 9,000 − 6,000 = 3,000 units. Value = 3,000 units × €20 = €60,000. Percentage = 3,000 ÷ 9,000 × 100 = 33.3% of budgeted sales.
+[acc25-s1.5.5] Check: profit also equals margin of safety units × contribution per unit. Here 3,000 units × €8 = €24,000, which agrees with the statement.
+[acc25-s1.6.b] A break-even chart shows the same result as a picture: the point where sales overtake costs. It is drawn from a few calculated points, so the first job is a table of figures. This is Business A (sample data).
+[acc25-s1.6.0] Axes: output (units) goes on the horizontal axis and money (€ of cost and revenue) on the vertical axis. Label both axes, with a scale and units: here 0 to 12,000 in steps of 2,000 across, and 0 to 240,000 in steps of 40,000 up.
+[acc25-s1.6.1] Points: total costs = €48,000 + (units × €12). At 6,000 units this is €48,000 + €72,000 = €120,000; at 9,000, €48,000 + €108,000 = €156,000; at 12,000, €48,000 + €144,000 = €192,000. Sales = units × €20.
+[acc25-s1.6.2] The fixed cost line is horizontal at €48,000. The total cost line starts on the vertical axis at the fixed cost, not at the origin, and rises by the variable cost per unit. The sales line starts at the origin and rises by the selling price per unit.
+[acc25-s1.6.3] The break-even point is where the sales line crosses the total cost line: 6,000 units and €120,000. Read the units on the horizontal axis and the sales value on the vertical axis.
+[acc25-s1.6.4] The margin of safety is marked on the horizontal axis between the BEP (6,000) and the budgeted output (9,000): 3,000 units. Left of the BEP the total cost line is above the sales line (loss area); right of it, the sales line is above (profit area).
+[acc25-s1.6.5] At 9,000 units the gap between the lines is €180,000 − €156,000 = €24,000, the budgeted profit.
+[acc25-s1.6.6] To draw it: choose a scale, calculate two or three points for each line (output 0, an output past the BEP, and the budgeted output), plot them, join each with a straight line, label every line, and mark the BEP, margin of safety, profit area and loss area.
+[acc25-s1.7.b] Break-even analysis gives neat answers because it makes simple assumptions about costs and sales. The limitations are those assumptions: each one is true only for part of the range of output, so each is a reason to treat the answer as an estimate.
+[acc25-s1.7.0] Costs and revenue are assumed to be linear: variable cost per unit and selling price are the same at every level of output. In practice, bulk discounts, overtime and price cuts change them.
+[acc25-s1.7.1] The selling price is assumed constant, but selling more often needs a lower price.
+[acc25-s1.7.2] Fixed costs are assumed to stay the same over the range of output considered. In practice they step up when capacity is exceeded (more rent, more supervisors).
+[acc25-s1.7.3] A single product is assumed. The syllabus does not test multiple product mix, so don't calculate one.
+[acc25-s1.7.4] Production is assumed to equal sales, so stock levels do not change.
+[acc25-s1.7.5] The results are estimates only, based on forecast figures and on the split between fixed and variable cost, which can be wrong. They hold only for current conditions (technology, efficiency, prices of inputs).
+[acc25-s1.7.6] To answer a "limitations" question, name the assumption and say why it may not hold in practice.
+
+CANDIDATES acc24-s2: 2. Under- and over-absorption and stock valuation in costing
+[acc24-s2.0.b] An absorption rate is set before the year starts, so the overhead a department absorbs seldom equals the overhead it actually incurs. The gap between the two is under- or over-absorption.
+[acc24-s2.0.0] The absorption rate is set in advance from budgeted overhead and budgeted hours (the plan for the year). At the end of the period the actual overhead and the actual hours are different from the budget.
+[acc24-s2.0.1] Overhead absorbed = actual hours worked × the absorption rate. It uses actual hours, not budgeted hours.
+[acc24-s2.0.2] Compare the overhead absorbed with the actual overhead incurred. Absorbed more than incurred = over-absorbed; absorbed less than incurred = under-absorbed. Absorbed − incurred is positive for over and negative for under.
+[acc24-s2.0.3] Causes: actual overhead differs from the budget, actual hours differ from the budgeted hours, or usually both.
+[acc24-s2.0.4] Layout: one column per department plus a total column. Rows: actual overhead incurred first, then overhead absorbed (show hours × rate in the working), a rule, then (under)/over absorbed. Under is shown in brackets.
+[acc24-s2.0.5] Do it by department and in total, because an under in one department can offset an over in another. State "under" or "over" in words beside the figure.
+[acc24-s2.1.b] Sample data: the budgeted rates are Production 1 €18.00 per machine hour and Production 2 €9.00 per labour hour. Production 1 incurred overhead of €94,000 and worked 5,200 machine hours; Production 2 incurred €55,000 and worked 6,300 labour hours.
+[acc24-s2.1.0] W1, Production 1: 5,200 machine hours × €18.00 = €93,600 absorbed, which is €400 less than the €94,000 incurred, so it is under-absorbed and shown as (400).
+[acc24-s2.1.1] W1, Production 2: 6,300 labour hours × €9.00 = €56,700 absorbed, which is €1,700 more than the €55,000 incurred, so it is over-absorbed.
+[acc24-s2.1.2] In total, €150,300 was absorbed against €149,000 incurred, so overall there is a net over-absorption of €1,300.
+[acc24-s2.2.b] The figure alone is not the full answer. You also say what it means for costs and profit, and what it does to the way products were costed.
+[acc24-s2.2.0] Say it in words: the costs incurred were €x more (or less) than expected or budgeted, so profits are €x less (or more) than expected.
+[acc24-s2.2.1] In the example above, Production 1's costs were €400 more than budgeted, so profit is €400 less than expected. Production 2's costs were €1,700 less, so profit is €1,700 more. Overall, costs were €1,300 less, so profit is €1,300 more.
+[acc24-s2.2.2] Over-absorption means profit is higher than budgeted. It also means products may have been costed too high, so prices may be uncompetitive and customers may be lost.
+[acc24-s2.2.3] Over-absorption can mean closing stock is overvalued, because stock carries overhead at the high rate, so reported profit is overstated. It can also lead to unnecessary cost cutting.
+[acc24-s2.2.4] Under-absorption is the reverse: products were costed too low, so they were charged too little overhead.
+[acc24-s2.3.b] Profit worked out with absorbed overhead is not the true profit, because the products carried the wrong amount of overhead. The adjustment corrects it to the actual overhead.
+[acc24-s2.3.0] Under-absorption means products were charged too little overhead, so the cost of sales was too low and profit is reduced by the under-absorbed amount.
+[acc24-s2.3.1] Over-absorption means too much overhead was charged, so profit is increased by the over-absorbed amount.
+[acc24-s2.3.2] Layout: profit before adjustment, add the net over-absorption (or deduct the net under), adjusted profit. The adjustment takes the net figure.
+[acc24-s2.3.3] Sample data: profit based on absorbed overhead is €38,000. Production 1 under-absorbed (400) and Production 2 over-absorbed 1,700 give a net over-absorption of €1,300.
+[acc24-s2.3.4] Adjusted profit = 38,000 + 1,300 = €39,300.
+[acc24-s2.4.b] A shop that buys goods for resale has to put a value on the stock left at the end of the year, because the value is deducted when working out cost of sales. FIFO decides which prices that stock is valued at.
+[acc24-s2.4.0] First work out the closing stock in units: opening stock + purchases − sales. Only then value it.
+[acc24-s2.4.1] FIFO values the closing units from the most recent purchases backwards, each layer at its own price, until the units are covered. This is because the oldest goods are treated as sold first.
+[acc24-s2.4.2] Sales include credit sales and cash sales. Add both for the units sold and for the sales figure.
+[acc24-s2.4.3] Layout: a FIFO closing stock table (units, € per unit, €), and then the trading account: sales; opening stock + purchases − closing stock = cost of sales; gross profit.
+[acc24-s2.4.4] Prudence and closing stock: stock is valued at the lower of cost and net realisable value (the selling price less selling costs), so a loss in value is recognised and profit is not overstated.
+[acc24-s2.4.5] FIFO is the only method used here; weighted average and LIFO are not.
+[acc24-s2.5.b] Sample data: a shop buys and sells one product. Opening stock is 1,000 units at €4.00. Purchases are 3,000 units at €5.00, 2,000 units at €6.00 and 2,500 units at €7.00. Sales are 3,500 units on credit and 2,000 units for cash, 5,500 in all.
+[acc24-s2.5.0] W1: closing units = 1,000 + 7,500 − 5,500 = 3,000, where 7,500 is the total of the three purchases.
+[acc24-s2.5.1] Take the latest purchase first: all 2,500 units at €7.00 = €17,500.
+[acc24-s2.5.2] The other 500 units come from the previous purchase at €6.00 = €3,000.
+[acc24-s2.5.3] Closing stock is 3,000 units valued at €20,500.
+[acc24-s2.6.b] Sample data: using the closing stock of €20,500 above, sales are 3,500 units on credit at €10.00 (€35,000) plus 2,000 units for cash at €11.00 (€22,000). Opening stock is €4,000 and purchases are €44,500.
+[acc24-s2.6.0] Sales are the credit and cash sales added together: 35,000 + 22,000 = €57,000.
+[acc24-s2.6.1] Opening stock plus purchases is 4,000 + 44,500 = €48,500. Deduct closing stock of €20,500 to get cost of sales of €28,000.
+[acc24-s2.6.2] Gross profit = sales − cost of sales = 57,000 − 28,000 = €29,000.
+[acc24-s2.7.b] A manufacturer's stock is not bought in, it is made, so its value has to be built up from what making it cost. Two methods differ on whether fixed factory overhead is part of that value.
+[acc24-s2.7.0] Finished goods and work-in-progress (goods started but not finished) are valued at full production cost: direct materials (FIFO) + direct labour + factory overhead, variable and fixed, absorbed.
+[acc24-s2.7.1] Selling and administration costs are not included in stock. They are period costs, charged to the period in which they are incurred.
+[acc24-s2.7.2] Absorption costing absorbs fixed factory overhead into each unit produced (fixed overhead ÷ units produced), so unsold stock carries a share of it into the next period.
+[acc24-s2.7.3] Cost per unit under absorption = direct materials + direct labour + variable overhead + fixed overhead absorbed per unit.
+[acc24-s2.7.4] Variable cost only (marginal costing) values stock at direct materials + direct labour + variable overhead. Fixed overhead is charged in full to the period it is incurred.
+[acc24-s2.7.5] With no opening stock and unsold units at the end, absorption profit is higher than variable-cost profit by closing stock units × fixed overhead per unit. This is because that fixed overhead is carried forward in closing stock instead of being charged to this year.
+[acc24-s2.7.6] This is the full explanation of the difference: the two closing stock values differ by the fixed overhead inside the absorption figure.
+[acc24-s2.8.b] Sample data: a manufacturer made 5,000 units and sold 4,000 at €15.00 each, with no opening stock. Costs per unit are direct materials €2.00, direct labour €3.00 and variable factory overhead €1.00. Fixed factory overhead for the year is €10,000.
+[acc24-s2.8.0] Fixed overhead per unit = €10,000 ÷ 5,000 units produced = €2.00.
+[acc24-s2.8.1] Full production cost per unit = 2.00 + 3.00 + 1.00 + 2.00 = €8.00.
+[acc24-s2.8.2] Closing stock is 5,000 − 4,000 = 1,000 units, so it is worth 1,000 × €8.00 = €8,000 under absorption costing and 1,000 × €6.00 = €6,000 on variable cost only.
+[acc24-s2.9.b] Sample data: the same manufacturer, with sales of 4,000 units at €15 and stock valued at full production cost of €8.00 per unit.
+[acc24-s2.9.0] All four production costs for the 5,000 units made are added: 10,000 + 15,000 + 5,000 + 10,000 = €40,000.
+[acc24-s2.9.1] Closing stock of 1,000 units × €8 = €8,000 is deducted, so cost of sales is 40,000 − 8,000 = €32,000.
+[acc24-s2.9.2] Gross profit = 60,000 − 32,000 = €28,000.
+[acc24-s2.10.b] Sample data: the same manufacturer, with stock valued at variable cost only (€6.00 per unit) and the whole €10,000 of fixed factory overhead charged to the year.
+[acc24-s2.10.0] Variable production cost is 10,000 + 15,000 + 5,000 = €30,000. Less closing stock of 1,000 × €6 = €6,000, variable cost of sales is €24,000.
+[acc24-s2.10.1] Contribution (sales less variable cost of sales) = 60,000 − 24,000 = €36,000. Deduct fixed factory overhead of €10,000 to get profit of €26,000.
+[acc24-s2.10.2] The profits differ by €2,000 (28,000 − 26,000) = 1,000 units × €2.00 fixed overhead per unit, the fixed overhead carried forward in closing stock.
+[acc24-s2.10.3] The statements leave out selling and administration costs. Both methods would deduct the same ones, so the difference is unchanged.
+[acc24-s2.11.b] Costing is not done for its own sake. A firm uses cost figures to quote prices, to value stock and to decide what to make.
+[acc24-s2.11.0] Cost data sets prices and quotes: a job's full cost plus a mark-up or margin gives the quotation. The figures must be built from correct FIFO materials, actual direct labour and absorbed overhead.
+[acc24-s2.11.1] Reason (i): to set selling prices and quotations, because the price has to cover the full cost of the job and leave a profit.
+[acc24-s2.11.2] Reason (ii): to value closing stock and work-in-progress for the final accounts, because the stock figure affects profit.
+[acc24-s2.11.3] Reason (iii): to show which products or jobs are most or least profitable, so managers decide what to make.
+[acc24-s2.11.4] Reason (iv): to control costs, by comparing actual cost with the cost expected.
+[acc24-s2.11.5] Limitation: absorption profit is higher than variable-cost profit only while stock is rising. If stock falls, the reverse happens.
+[acc24-s2.11.6] Over- or under-absorbed overhead shows that the rates need review, because the rate no longer matches the real overhead and hours.
+[acc24-s2.12.b] Absorption costing is the method that shares all factory costs, fixed and variable, between the units made. It has several benefits to set against its limitations.
+[acc24-s2.12.0] All costs, variable and fixed, are recovered in the selling price, because each unit carries a share of the fixed overhead.
+[acc24-s2.12.1] Closing stock is valued more accurately, so the final accounts are accurate.
+[acc24-s2.12.2] Managers know the total cost of each product and can choose the most profitable.
+[acc24-s2.12.3] There is no need to split costs into fixed and variable.
+[acc24-s2.12.4] It follows accounting principles and standards, and it matches costs and revenues for the period.

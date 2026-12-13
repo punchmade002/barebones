@@ -1,0 +1,16 @@
+## acc1-s1
+- U7: "Other users the exam has named: shareholders, directors, takeover bidders, competitors (2017 HL Q5(c))." conflicts with the same package's §2 table row U7: "2017 HL scheme (revaluation question) also names takeover bidders as users." and with §4: "2017 HL Q5(c) ... name two other users ... (lenders, trade creditors, shareholders, the Revenue, competitors, directors)." → take "takeover bidders" out of the "(2017 HL Q5(c))" attribution, or attribute it to the 2017 HL revaluation question.
+- F2 (§2 table): "one counts the sale when the order is taken and one only when cash is received, so for the same year one reports €8,000 sales and the other €0 sales." Stated as fact, but the €0 result holds only if the cash has not arrived by the year end (if it has, both report €8,000). → add "and the cash has not been received by the year end" to the sample data.
+- §4 (2018 HL line): "2018 HL Q3(b)(ii) and a 2023 HL incomplete-records question, part (b): the point of keeping proper records" conflicts with the CER 2018 HL paragraph in the job input: record of drawings is Q3 (b)(i) and the importance of double-entry is Q3 (b)(ii). → "2018 HL Q3(b)(i) (keeping records of drawings) and Q3(b)(ii) (double entry)".
+
+Checked without problems: F1–F5, O1–O5, U1–U9, Q1–Q6, the §2 table rows F1, U3, Q1, Level, the traps (CER 2018 HL, CER 2018 OL, CER 2000 OL/HL, own traps), the §4 bullets, practice questions 1–4. No [HL] mark (none allowed in this subsection; the input puts [HL] only on 8.1 C4, which is in acc1-s2). No figures to recompute.
+
+## acc1-s2
+- OK
+
+Checked: B1–B6, S1, G1–G3, A1–A3, C1–C2, P1–P4, E1–E3, M1–M2, T1–T2, R1–R2, D1–D4, N1–N2, X1, the §2 table, the traps, §4 and practice questions 1–5. [HL] only on B4 and practice Q1, matching the input's [HL] on 8.1 C4 (B4 and practice Q1 are the distinction). Worked numbers recomputed with python3 and all agree: book value 10,000 − 4,000 = 6,000; electricity 1,100 + 300 = 1,400; insurance 2,400 − 600 = 1,800; depreciation 20,000 × 10% = 2,000; stock at lower of 4,000 and 3,200 = 3,200. The 2018 and 2021 HL schemes are the source for the sale-or-return point below; the package does not state it, so nothing here is wrong.
+
+Note for the writer (not a problem): sale-or-return at the year end. Papers 2011, 2013, 2016, 2018, 2019, 2021, 2022, 2024 and 2026 (Higher) set goods "sent to a customer on 31/12 on a 'sale or return' basis" and recorded as a credit sale. The schemes reverse the credit sale and put the goods back into closing stock at cost:
+- 2018 HL scheme (/Users/gabrielwhelan/barebones/.claude/worktrees/accounting-build/pipeline/_data/papers-text/accounting/2018-higher-scheme.txt, lines 172, 173, 187): Sales 1,400,000 − 17,500; closing stock of finished goods 68,100 + 14,000; debtors 62,000 − 17,500. Cost is the sale price ÷ 1.25 (mark-up on cost 25%), so 14,000.
+- 2021 HL scheme (/Users/gabrielwhelan/barebones/.claude/worktrees/accounting-build/pipeline/_data/papers-text/accounting/2021-higher-scheme.txt, lines 129, 131, 137): Sales 1,797,300 − 28,000; closing stock 72,100 − 9,300 + 22,400; debtors 97,300 − 28,000. Cost 28,000 ÷ 1.25 = 22,400.
+So at the year end the goods are not a sale, they are stock at cost, and the debtor is removed. R2 (no sale until acceptance) agrees with this.

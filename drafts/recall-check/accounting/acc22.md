@@ -1,0 +1,21 @@
+# Recall check: acc22
+Untested: 19 of 107
+- [acc22-s1:P1] One year's figures say little alone; €120,000 profit means different things for different sizes of firm. | why: no card or question says one year's figures mean little
+- [acc22-s1:P3] Problem areas and strengths found by the analysis tell management what to put right and what to protect. | why: no card or question covers problem areas and strengths
+- [acc22-s1:U4] Customers: want the supplier to stay in business and keep supplying; interested in profitability and liquidity. | why: no card or question names customers as a user
+- [acc22-s1:U7] Government and its agencies: tax, employment, statistical returns and regulation; interested in profit, sales and employment ratios. | why: no card or question names government as a user
+- [acc22-s1:U8] The public: a business affects the local community and its survival matters to them; interested in profitability and growth. | why: no card or question names the public as a user
+- [acc22-s1:L7] Ratios do not tell the cause of a result and must be read together, not one at a time. | why: no card or question says ratios must be read together
+- [acc22-s2:G1] The five groups: profitability and efficiency; working capital; liquidity/solvency; gearing; investment. All five required. | why: no card lists the five ratio groups
+- [acc22-s2:G3] Where each figure comes from: Trading, Profit and Loss items versus Balance Sheet items (stock, debtors, bank, creditors, capital, loans). | why: no card says which statement each figure comes from
+- [acc22-s2:E4] Expenses to sales = expenses ÷ sales × 100 (a named expense or the total of the expenses). | why: no card or question gives the expenses to sales formula
+- [acc22-s3:F4] Employment ratios: higher profit per employee and sales per employee mean more productive staff; check against pay. | why: cards give the employment formula, not what higher means
+- [acc22-s3:K1] Stock turnover: a higher figure means stock is selling faster, with less risk of going out of date; a low figure means overstocking. | why: card gives the formula only, not what high or low means
+- [acc22-s3:K3] Creditors collection period: a longer period means free supplier credit, but too long risks discounts and reputation. | why: overtrading card calls it a symptom; no card gives the free-credit point
+- [acc22-s3:S4] Interest cover: a higher figure means no problem paying interest; a fall means less margin of safety. | why: cards give the formula, not what a high figure means
+- [acc22-s3:S6] Gearing for Ordinary Level: name it, give the figure each year, say whether the firm depends on loan finance. | why: no card or question gives an Ordinary Level gearing comment
+- [acc22-s3:V1] EPS and DPS: a rising EPS means the earnings of each ordinary share are growing; DPS is the cash paid per share. | why: EPS and DPS cards give formulas, not meaning
+- [acc22-s3:V3] Dividend yield: the return in dividends on the market price; compare with a risk-free return; a rising price lowers the yield. | why: yield card gives the formula only, no comparison
+- [acc22-s3:V5] Market value of the share: a rise indicates stock market confidence in the company. | why: no card says what a rising share value shows
+- [acc22-s3:R3] [HL] A report comments on strengths and weaknesses: trading operations and financial management of working capital and long-term funds. | why: no card or question asks for strengths and weaknesses
+- [acc22-s3:R9] [HL] Prospects: use the sector facts in the question; the notes may not add sector facts of their own. | why: no card says to use only the sector facts given

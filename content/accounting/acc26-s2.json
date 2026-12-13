@@ -1,0 +1,280 @@
+{
+  "loId": "acc26-s2",
+  "chapterId": "acc26",
+  "subsection": "2. Functional budgets and the master budget",
+  "syllabusRef": "8.10",
+  "notes": [
+    {
+      "h": "Order and layout of the budgets",
+      "b": "A manufacturer's budgets are prepared one after another, each using the figures of the one before it. Every budget is laid out the same way, so once you know the layout you can set out any of them.",
+      "points": [
+        "The order is: sales, production, raw materials usage, raw materials purchases, direct labour, factory overhead, production cost (manufacturing), closing stock, non-factory expense, then the master budget. Each budget uses the figures of those before it.",
+        "Every budget is a small table with a header row, one row per step, a rule above each subtotal and a double rule under the final total. The columns are one per product, or one per material.",
+        "Show units in the unit of the question (units, kg, hours) and money in €. Write the unit or the € sign in the row label or with each figure, so the reader knows what the figure is.",
+        "Closing and opening stock figures given in a question are used as given. A closing stock stated as \"an increase of 10%\" (or a similar percentage) is opening stock × (1 + the percentage)."
+      ],
+      "tip": "Put the unit or symbol (€, %, kg, hours) with every figure. It shows you know what each figure represents."
+    },
+    {
+      "h": "The sample business used in the worked examples",
+      "b": "The next blocks build one set of budgets for a small manufacturer. Every figure is sample data, and no real business is named.",
+      "points": [
+        "Lakeside Mouldings (sample business, sole trader) budgets for the coming year. It makes two products, Standard and Deluxe. Sales: Standard 5,000 units at €40; Deluxe 2,000 units at €60.",
+        "Finished goods stock: Standard opening 400 units (last year's cost €27 per unit), closing 500 units; Deluxe opening 200 units (last year's cost €48 per unit), closing 150 units.",
+        "Raw materials per unit: Standard 3 kg of Material A and 2 kg of Material B; Deluxe 4 kg of A and 3 kg of B. Material A: opening 1,000 kg, closing 1,400 kg, price €2 per kg.",
+        "Material B: opening 800 kg, closing 600 kg, price €3 per kg. Prices are the same for opening stock and purchases. Direct labour: Standard 1 hour per unit, Deluxe 2 hours per unit, at €12 per hour.",
+        "Factory overhead: variable €2 per direct labour hour; fixed rent and insurance €17,000 and depreciation of machinery €10,000.",
+        "Non-factory expenses: administration salaries €22,000, office expenses €4,000, depreciation of office equipment €2,000; selling advertising €7,000, delivery €5,000 and sales commission 2% of sales. Loan interest is €1,600.",
+        "Balance sheet data: machinery at cost €100,000 with accumulated depreciation of €30,000 at the start; office equipment at cost €14,000 at the start with €6,000 bought in the year and accumulated depreciation of €6,000 at the start.",
+        "Also: debtors €26,000 at the end; creditors €7,900; bank €7,550 (closing balance from the cash budget); long-term loan €20,000; capital at the start €90,000; drawings €12,000."
+      ]
+    },
+    {
+      "h": "The sales budget",
+      "b": "The sales budget comes first when sales is the principal budget factor, because every later budget depends on how much the firm expects to sell.",
+      "points": [
+        "The sales budget in units is the budgeted number of units of each product to be sold.",
+        "The sales budget in € is units × selling price per unit for each product, then added to give total sales.",
+        "Total budgeted sales (€) is the sales figure in the budgeted Trading, Profit and Loss Account. The sales units feed the production budget.",
+        "A commission that is a percentage of sales, in the non-factory expense budget, is worked out on the sales value.",
+        "W1 Standard 5,000 × €40 = 200,000. W2 Deluxe 2,000 × €60 = 120,000, so total sales are 320,000."
+      ],
+      "table": "| | Standard | Deluxe | Total |\n| Budgeted sales (units) | 5,000 | 2,000 | 7,000 |\n| Selling price per unit (€) | 40 | 60 | |\n| **Sales value (€)** | 200,000 | 120,000 | 320,000 |"
+    },
+    {
+      "h": "The production budget",
+      "b": "The firm must make enough to meet sales and to build the closing stock it wants. It does not need to make what it already holds in opening stock.",
+      "points": [
+        "Production in units, for each product = budgeted sales + budgeted closing stock of finished goods − budgeted opening stock of finished goods.",
+        "The reason is that the firm must meet sales and the closing stock wanted, but the opening stock is already made and covers part of that need.",
+        "Opening stock of finished goods is the figure given, which is last period's closing stock. A budgeted closing stock is a management decision, given in the question as units or as a percentage change on the opening stock.",
+        "W1 Standard 5,000 + 500 − 400 = 5,100. W2 Deluxe 2,000 + 150 − 200 = 1,950."
+      ],
+      "table": "| | Standard | Deluxe |\n| Budgeted sales (units) | 5,000 | 2,000 |\n| Add budgeted closing stock (units) | 500 | 150 |\n| | --- | --- |\n| Units needed | 5,500 | 2,150 |\n| Less budgeted opening stock (units) | (400) | (200) |\n| | --- | --- |\n| **Budgeted production (units)** | 5,100 | 1,950 |\n| | === | === |",
+      "tip": "Production units are not sales units. Deduct the opening stock; adding it instead is the usual slip."
+    },
+    {
+      "h": "The raw materials usage budget",
+      "b": "Once you know how many units will be made, you can work out how much of each material the factory will use.",
+      "points": [
+        "For each material, multiply the budgeted production of each product by the kilograms (or grams) of that material in one unit of the product. Then add across the products for the total usage of that material.",
+        "W1 Standard: 5,100 × 3 kg = 15,300 kg of A; 5,100 × 2 kg = 10,200 kg of B.",
+        "W2 Deluxe: 1,950 × 4 kg = 7,800 kg of A; 1,950 × 3 kg = 5,850 kg of B."
+      ],
+      "table": "| | Material A (kg) | Material B (kg) |\n| Standard (5,100 units) | 15,300 | 10,200 |\n| Deluxe (1,950 units) | 7,800 | 5,850 |\n| | --- | --- |\n| **Total usage (kg)** | 23,100 | 16,050 |\n| | === | === |"
+    },
+    {
+      "h": "The raw materials purchases budget",
+      "b": "Usage is what the factory uses, not what it buys. The firm must also buy the closing stock it wants to hold, but it need not buy what it already has in opening stock.",
+      "points": [
+        "Purchases in kg for each material = budgeted usage + budgeted closing stock of the material − budgeted opening stock of the material.",
+        "Purchases in € = quantity to buy × the expected purchase price per kg, for each material, then added for total purchases.",
+        "The closing stock of a raw material is added and the opening stock is deducted, just as for finished goods. Using only usage as the amount to buy, or deducting closing stock, is the usual error.",
+        "W1 A: 23,100 + 1,400 − 1,000 = 23,500 kg; × €2 = 47,000. W2 B: 16,050 + 600 − 800 = 15,850 kg; × €3 = 47,550.",
+        "W3 Total purchases 47,000 + 47,550 = 94,550."
+      ],
+      "table": "| | Material A | Material B | Total |\n| Budgeted usage (kg) | 23,100 | 16,050 | |\n| Add budgeted closing stock (kg) | 1,400 | 600 | |\n| | --- | --- | |\n| Quantity needed (kg) | 24,500 | 16,650 | |\n| Less budgeted opening stock (kg) | (1,000) | (800) | |\n| | --- | --- | |\n| Quantity to buy (kg) | 23,500 | 15,850 | |\n| Price per kg (€) | 2 | 3 | |\n| **Purchases (€)** | 47,000 | 47,550 | 94,550 |",
+      "tip": "Add the closing stock because the firm must buy it, and deduct the opening stock because the firm already has it. Mixing these up in the purchases budget is the common mistake."
+    },
+    {
+      "h": "The direct labour budget",
+      "b": "The labour budget uses the production budget again: more units made means more hours worked, and hours worked set the wages cost.",
+      "points": [
+        "Direct labour hours = budgeted production of each product × hours per unit, added for total hours.",
+        "Direct labour cost = hours × the expected labour rate per hour, for each product and then in total.",
+        "The labour budget is the wages cost of production only. Wages in the office or sales department are non-factory expenses, so they do not go here.",
+        "W1 Standard hours 5,100 × 1 = 5,100; Deluxe hours 1,950 × 2 = 3,900; total 9,000 hours.",
+        "W2 Cost: 5,100 × €12 = 61,200; 3,900 × €12 = 46,800; total 108,000."
+      ],
+      "table": "| | Standard | Deluxe | Total |\n| Budgeted production (units) | 5,100 | 1,950 | |\n| Labour hours per unit | 1 | 2 | |\n| Labour hours | 5,100 | 3,900 | 9,000 |\n| Labour rate per hour (€) | 12 | 12 | |\n| **Labour cost (€)** | 61,200 | 46,800 | 108,000 |"
+    },
+    {
+      "h": "The factory overhead budget",
+      "b": "Factory overhead is the cost of running the factory that isn't materials or direct labour. Part of it moves with labour hours and part stays fixed.",
+      "points": [
+        "Variable overhead is a rate per direct labour hour × the total hours in the labour budget.",
+        "Fixed overhead is a fixed amount for the period, for example rent and insurance of the factory and depreciation of machinery.",
+        "Total budgeted factory overhead = variable overhead + fixed overhead.",
+        "The overhead absorption rate per direct labour hour = total budgeted factory overhead ÷ total budgeted direct labour hours. A unit's overhead cost = this rate × the labour hours for one unit of the product.",
+        "Depreciation of factory machinery is a factory overhead (a non-cash cost). Depreciation of office equipment is a non-factory expense.",
+        "W1 Variable: 9,000 hours × €2 = 18,000. W2 Fixed 17,000 + 10,000 = 27,000.",
+        "W3 Total 18,000 + 27,000 = 45,000; the overhead rate per labour hour is 45,000 ÷ 9,000 = €5."
+      ],
+      "table": "| | € | € |\n| Variable overhead (9,000 hours × €2) | 18,000 | |\n| Fixed overhead: | | |\n| Rent and insurance | 17,000 | |\n| Depreciation of machinery | 10,000 | |\n| | --- | |\n| Total fixed overhead | 27,000 | |\n| | --- | |\n| **Total factory overhead** | | **45,000** |\n| | | === |",
+      "tip": "Depreciation of machinery goes in factory overhead; depreciation of office equipment goes in non-factory expenses."
+    },
+    {
+      "h": "The production cost (manufacturing) budget",
+      "b": "This budget is the budgeted manufacturing account. It brings together the three costs of making the goods: materials, labour and factory overhead.",
+      "points": [
+        "Raw materials used + direct labour = prime cost. Prime cost + factory overhead = cost of manufacture.",
+        "Cost of raw materials used = opening stock of raw materials (units × price) + purchases (€) − closing stock of raw materials (units × price).",
+        "Under FIFO the closing stock is valued at the most recent price (the price expected for the period), and the opening stock at the price at which it was bought.",
+        "W1 Opening raw materials: A 1,000 × €2 = 2,000; B 800 × €3 = 2,400; total 4,400.",
+        "W2 Closing raw materials (FIFO, latest price): A 1,400 × €2 = 2,800; B 600 × €3 = 1,800; total 4,600.",
+        "W3 Materials used 4,400 + 94,550 − 4,600 = 94,350. Check: A 23,100 × €2 = 46,200 plus B 16,050 × €3 = 48,150 gives 94,350."
+      ],
+      "table": "| | € | € |\n| Opening stock of raw materials | 4,400 | |\n| Add purchases of raw materials | 94,550 | |\n| | --- | |\n| | 98,950 | |\n| Less closing stock of raw materials | (4,600) | |\n| | --- | |\n| Raw materials used | | 94,350 |\n| Direct labour | | 108,000 |\n| | | --- |\n| Prime cost | | 202,350 |\n| Variable factory overhead | 18,000 | |\n| Fixed factory overhead | 27,000 | |\n| | --- | |\n| Total factory overhead | | 45,000 |\n| | | --- |\n| **Cost of manufacture** | | **247,350** |\n| | | === |"
+    },
+    {
+      "h": "Cost per unit",
+      "b": "To value the finished goods left in stock, the firm needs the cost of making one unit of each product. That cost is built from the same three parts as the production cost budget.",
+      "points": [
+        "Cost per unit = materials per unit + labour per unit + factory overhead per unit.",
+        "Materials per unit = the quantity of each material × its price. Labour per unit = hours × rate. Overhead per unit = hours × the overhead rate per hour.",
+        "Check: cost per unit × budgeted production for each product, added, equals the cost of manufacture.",
+        "W1 Materials per unit: Standard 3 × €2 + 2 × €3 = 12; Deluxe 4 × €2 + 3 × €3 = 17.",
+        "W2 Labour per unit: 1 × €12 = 12; 2 × €12 = 24. W3 Overhead per unit at €5 per hour: 5; 10.",
+        "W4 Check: 5,100 × 29 = 147,900 plus 1,950 × 51 = 99,450 gives 247,350, the cost of manufacture."
+      ],
+      "table": "| | Standard | Deluxe |\n| Materials per unit (€) | 12 | 17 |\n| Labour per unit (€) | 12 | 24 |\n| Factory overhead per unit (€) | 5 | 10 |\n| | --- | --- |\n| **Cost per unit (€)** | 29 | 51 |\n| | === | === |"
+    },
+    {
+      "h": "The closing stock budget",
+      "b": "The closing stock budget gives the value in euro of the finished goods the firm plans to hold at the end of the period.",
+      "points": [
+        "Closing stock of finished goods = closing stock units × cost per unit of this period's production, for each product.",
+        "Under FIFO the closing stock is the latest production, so it is valued at this period's cost, not at the cost of the opening stock.",
+        "Opening stock of finished goods is valued at the unit cost given in the question, which is last period's cost. Here 400 × €27 = 10,800 and 200 × €48 = 9,600, a total of 20,400.",
+        "Raw materials closing stock and finished goods closing stock are both current assets in the budgeted balance sheet."
+      ],
+      "table": "| | Standard | Deluxe | Total |\n| Closing stock (units) | 500 | 150 | |\n| Cost per unit (€) | 29 | 51 | |\n| **Closing stock value (€)** | 14,500 | 7,650 | 22,150 |",
+      "tip": "Value the closing stock at this period's unit cost from the production cost budget, not at the opening stock's unit cost. Using the opening figures in the budgeted trading account is a known error."
+    },
+    {
+      "h": "The non-factory expense budget",
+      "b": "Not every cost belongs to the factory. Costs of running the office and of selling the goods are budgeted separately.",
+      "points": [
+        "Non-factory expenses are those not in the production cost budget: administration expenses (office salaries, office expenses, depreciation of office equipment) and selling and distribution expenses (advertising, delivery, commission, depreciation of delivery vehicles).",
+        "Layout: each expense is listed with its budgeted amount, with a subtotal for each of the two groups and a total.",
+        "A percentage of sales, such as commission, is calculated on budgeted sales.",
+        "W1 Commission 2% × 320,000 = 6,400. W2 Administration 22,000 + 4,000 + 2,000 = 28,000. W3 Selling 7,000 + 5,000 + 6,400 = 18,400."
+      ],
+      "table": "| | € | € |\n| Administration expenses: | | |\n| Salaries | 22,000 | |\n| Office expenses | 4,000 | |\n| Depreciation of office equipment | 2,000 | |\n| | --- | |\n| | | 28,000 |\n| Selling and distribution expenses: | | |\n| Advertising | 7,000 | |\n| Delivery | 5,000 | |\n| Sales commission (2% of 320,000) | 6,400 | |\n| | --- | |\n| | | 18,400 |\n| | | --- |\n| **Total non-factory expenses** | | **46,400** |\n| | | === |"
+    },
+    {
+      "h": "The master budget",
+      "b": "The functional budgets each cover one part of the business. The master budget pulls them into one summary, so management can see the plan for the whole period.",
+      "points": [
+        "A master budget is a summary of all the other budgets and gives an overview of the operations for the planned period.",
+        "For a manufacturing firm it consists of the budgeted manufacturing account (the production cost budget), the budgeted Trading, Profit and Loss Account and the budgeted balance sheet.",
+        "The subsidiary (functional) budgets are the sales, production, raw materials usage and purchases, direct labour, factory overhead, non-factory expense, closing stock and cash budgets. The master budget uses their totals.",
+        "The cash budget is one of the budgets that feed the master budget, and its closing cash figure is the bank figure in the budgeted balance sheet. The cash budget is its own chapter (acc27)."
+      ],
+      "tip": "If asked to explain the master budget, give the definition (a summary of all the other budgets) and then list its components for a manufacturer: the budgeted manufacturing account, trading and profit and loss account, and balance sheet."
+    },
+    {
+      "h": "The budgeted Trading, Profit and Loss Account",
+      "b": "The budgeted Trading, Profit and Loss Account has the same layout as an actual one. The difference is that its figures come from the budgets just prepared.",
+      "points": [
+        "Layout: sales; less cost of sales (opening stock of finished goods + cost of manufacture from the production cost budget − closing stock of finished goods); gross profit; less non-factory expenses; operating profit; less interest and other items given; net profit.",
+        "The cost of manufacture takes the place of purchases, because the firm makes its goods rather than buying them.",
+        "Closing stock of finished goods is the figure from the closing stock budget. Opening stock is last period's closing stock at last period's cost.",
+        "Interest on a loan, and any other item given, is entered at the amount budgeted for the period: annual interest, not a month's, if the period is a year.",
+        "W1 Cost of sales: 20,400 + 247,350 − 22,150 = 245,600. W2 Gross profit 320,000 − 245,600 = 74,400.",
+        "W3 Operating profit 74,400 − 46,400 = 28,000. W4 Net profit 28,000 − 1,600 = 26,400.",
+        "Check by product under FIFO: Standard 400 × €27 + 4,600 × €29 = 144,200; Deluxe 200 × €48 + 1,800 × €51 = 101,400; total 245,600."
+      ],
+      "table": "| | € | € |\n| Sales | | 320,000 |\n| Opening stock of finished goods | 20,400 | |\n| Add cost of manufacture | 247,350 | |\n| | --- | |\n| | 267,750 | |\n| Less closing stock of finished goods | (22,150) | |\n| | --- | |\n| Cost of sales | | (245,600) |\n| | | --- |\n| **Gross profit** | | **74,400** |\n| Less non-factory expenses | | (46,400) |\n| | | --- |\n| Operating profit | | 28,000 |\n| Less loan interest | | (1,600) |\n| | | --- |\n| **Net profit** | | **26,400** |\n| | | === |",
+      "tip": "Work out purchases, stocks, rates, interest and depreciation for the whole budget period, not one month."
+    },
+    {
+      "h": "The budgeted balance sheet",
+      "b": "The budgeted balance sheet shows the firm's position at the end of the budget period. It uses closing figures, not opening ones, and it must balance.",
+      "points": [
+        "Layout: vertical format with fixed assets at net book value; current assets (stock, debtors, bank); less current liabilities (creditors); working capital; less long-term liabilities; net assets; financed by capital (opening capital + net profit − drawings).",
+        "Fixed assets at the end = opening cost + purchases of the period (the cash budget supplies equipment bought) − accumulated depreciation to date (opening + the budgeted charge). Don't use the opening balance alone.",
+        "Stock is the closing stock figures (raw materials closing stock and finished goods closing stock from the closing stock budget), not the opening figures.",
+        "Bank is the closing balance of the cash budget. Debtors and creditors are given or calculated in the cash budget workings. A negative bank balance is shown as an overdraft among current liabilities.",
+        "Capital at the end = capital at the start + budgeted net profit − drawings. The balance sheet must balance: net assets = capital, which is the check.",
+        "W1 Machinery: cost 100,000 − accumulated depreciation (30,000 + 10,000 = 40,000) = 60,000. W2 Office equipment: cost 14,000 + 6,000 = 20,000; accumulated depreciation 6,000 + 2,000 = 8,000; net 12,000.",
+        "W3 Stocks: raw materials 4,600 and finished goods 22,150. W4 Current assets 4,600 + 22,150 + 26,000 + 7,550 = 60,300.",
+        "W5 Capital 90,000 + 26,400 − 12,000 = 104,400. Check: net assets 104,400 equals capital 104,400."
+      ],
+      "table": "| | € | € |\n| Fixed assets (net book value): | | |\n| Machinery (100,000 − 40,000) | 60,000 | |\n| Office equipment (20,000 − 8,000) | 12,000 | |\n| | --- | |\n| | | 72,000 |\n| Current assets: | | |\n| Raw materials stock | 4,600 | |\n| Finished goods stock | 22,150 | |\n| Debtors | 26,000 | |\n| Bank | 7,550 | |\n| | --- | |\n| | 60,300 | |\n| Less current liabilities: creditors | (7,900) | |\n| | --- | |\n| Working capital | | 52,400 |\n| | | --- |\n| | | 124,400 |\n| Less long-term loan | | (20,000) |\n| | | --- |\n| **Net assets** | | **104,400** |\n| | | === |\n| Financed by: | | |\n| Capital at start | 90,000 | |\n| Add budgeted net profit | 26,400 | |\n| | --- | |\n| | 116,400 | |\n| Less drawings | (12,000) | |\n| | --- | |\n| **Capital at end** | | **104,400** |\n| | | === |",
+      "tip": "Use the closing stock figures and add the equipment bought during the period to fixed assets. The bank figure comes from the cash budget, not from the profit, because profit and cash are different."
+    },
+    {
+      "h": "Budgets from a growth assumption",
+      "b": "Sometimes a question gives last year's figures and a stated growth, instead of unit data. Then the budget is built from percentages, and purchases becomes the balancing figure.",
+      "points": [
+        "A question may give last year's figures, a stated percentage growth in sales (for example 10%) and a stated percentage increase in closing stock (for example 25%), with the gross margin held constant or changed by a stated percentage.",
+        "Budgeted sales = last year's sales × (1 + growth %). If the margin (gross profit as a % of sales) is constant, budgeted cost of sales = budgeted sales × (1 − margin %), and budgeted gross profit is the rest.",
+        "Opening stock is last year's closing stock. Budgeted closing stock = last year's closing stock × (1 + stock increase %).",
+        "Purchases (the amount to buy) = cost of sales + closing stock − opening stock. This is the same method as the purchases budget, applied to a trader.",
+        "If the margin is a mark-up on cost, cost of sales = sales ÷ (1 + mark-up %). Always check which one the question gives.",
+        "In a manufacturer, a larger closing stock of finished goods raises the production budget by the extra units, and a larger closing stock of raw materials raises the purchases budget.",
+        "Sample data: last year's sales €400,000; cost of sales €300,000 (gross profit €100,000, a margin of 25% of sales); closing stock €60,000. Sales rise by 10%, the margin stays at 25% and closing stock rises by 25%.",
+        "W1 Sales 400,000 × 110% = 440,000. W2 Cost of sales 440,000 × 75% = 330,000; gross profit 110,000. W3 Closing stock 60,000 × 125% = 75,000. W4 Purchases 330,000 + 75,000 − 60,000 = 345,000."
+      ],
+      "table": "| | € | € |\n| Sales (400,000 × 110%) | | 440,000 |\n| Opening stock | 60,000 | |\n| Add purchases (balancing figure) | 345,000 | |\n| | --- | |\n| | 405,000 | |\n| Less closing stock (60,000 × 125%) | (75,000) | |\n| | --- | |\n| Cost of sales | | (330,000) |\n| | | --- |\n| **Gross profit** | | **110,000** |\n| | | === |",
+      "tip": "Purchases is a balancing figure (cost of sales + closing stock − opening stock), not sales × a percentage. Apply a percentage increase in stock to last year's closing stock, not to sales."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Functional (subsidiary) budget", "definition": "A budget for one part of the business, such as sales, production, raw materials, labour, factory overhead, non-factory expenses, closing stock or cash." },
+    { "term": "Master budget", "definition": "A summary of all the other budgets that gives an overview of the operations for the planned period." },
+    { "term": "Sales budget", "definition": "The budgeted units of each product to be sold and their value in €, which is units × selling price per unit." },
+    { "term": "Production budget", "definition": "The units of each product to be made: budgeted sales plus budgeted closing stock less budgeted opening stock of finished goods." },
+    { "term": "Raw materials usage budget", "definition": "The quantity of each material the factory will use: budgeted production of each product × the quantity of that material per unit, added across products." },
+    { "term": "Raw materials purchases budget", "definition": "The quantity of each material to buy: usage plus closing stock less opening stock, then × the expected price per kg for the cost in €." },
+    { "term": "Direct labour budget", "definition": "The hours of factory labour (production × hours per unit) and their cost (hours × rate per hour)." },
+    { "term": "Factory overhead budget", "definition": "Variable overhead (rate per direct labour hour × total hours) plus fixed overhead, giving total budgeted factory overhead." },
+    { "term": "Overhead absorption rate", "definition": "Total budgeted factory overhead divided by total budgeted direct labour hours, giving the overhead per labour hour." },
+    { "term": "Production cost (manufacturing) budget", "definition": "The budgeted manufacturing account: raw materials used plus direct labour gives prime cost; plus factory overhead gives cost of manufacture." },
+    { "term": "Prime cost", "definition": "Raw materials used plus direct labour." },
+    { "term": "Cost of manufacture", "definition": "Prime cost plus factory overhead; it takes the place of purchases in the budgeted trading account of a manufacturer." },
+    { "term": "Closing stock budget", "definition": "The value of closing finished goods: closing stock units × cost per unit of this period's production." },
+    { "term": "Non-factory expenses", "definition": "Administration expenses and selling and distribution expenses, which are not in the production cost budget." },
+    { "term": "Budgeted balance sheet", "definition": "The budgeted position at the end of the period, using closing stock, the bank figure from the cash budget and capital at the end." }
+  ],
+  "factCards": [
+    { "term": "Production budget: method", "definition": "Budgeted sales plus budgeted closing stock of finished goods less budgeted opening stock gives the units to produce." },
+    { "term": "Purchases budget (kg): method", "definition": "Budgeted usage plus budgeted closing stock of the material less budgeted opening stock gives the quantity to buy." },
+    { "term": "Purchases budget (€): method", "definition": "Quantity to buy × the expected purchase price per kg, for each material, then added for total purchases." },
+    { "term": "Cost of raw materials used", "definition": "Opening stock of raw materials plus purchases less closing stock of raw materials." },
+    { "term": "Cost of manufacture: formula", "definition": "Raw materials used plus direct labour plus factory overhead." },
+    { "term": "Cost per unit", "definition": "Materials per unit plus labour per unit plus factory overhead per unit, where overhead per unit = hours per unit × overhead rate per hour." },
+    { "term": "Value of closing stock of finished goods under FIFO", "definition": "Closing stock units × this period's cost per unit, because the closing stock is the latest production." },
+    { "term": "Cost of sales in the budgeted trading account", "definition": "Opening stock of finished goods plus cost of manufacture less closing stock of finished goods." },
+    { "term": "Where depreciation goes in the budgets", "definition": "Depreciation of machinery is a factory overhead; depreciation of office equipment is a non-factory expense." },
+    { "term": "Components of a manufacturer's master budget", "definition": "The budgeted manufacturing account, the budgeted trading account and profit and loss account, and the budgeted balance sheet." },
+    { "term": "Fixed assets in the budgeted balance sheet", "definition": "Opening cost plus purchases of the period less accumulated depreciation to date, which is the opening figure plus the budgeted charge." },
+    { "term": "Capital at the end in the budgeted balance sheet", "definition": "Capital at the start plus budgeted net profit less drawings; it must equal net assets." },
+    { "term": "Source of the bank figure in the budgeted balance sheet", "definition": "The closing balance of the cash budget; a negative balance is shown as an overdraft among current liabilities." },
+    { "term": "Growth budget: sales and cost of sales", "definition": "Budgeted sales = last year's sales × (1 + growth %); with a constant margin, cost of sales = budgeted sales × (1 − margin %)." },
+    { "term": "Growth budget: closing stock and purchases", "definition": "Closing stock = last year's closing stock × (1 + stock increase %); purchases = cost of sales + closing stock − opening stock." },
+    { "term": "Cost of sales when the margin is a mark-up on cost", "definition": "Cost of sales = sales ÷ (1 + mark-up %)." },
+    {"term": "Why opening stock is deducted in the production budget", "definition": "The firm must make enough to meet sales and to build the closing stock wanted, but it does not need to make what it already has in opening stock."},
+    {"term": "Check on cost of manufacture using cost per unit", "definition": "Cost per unit x budgeted production for each product, added, equals the cost of manufacture."},
+    {"term": "Layout of the non-factory expenses budget and a percentage-of-sales expense", "definition": "Each expense is listed with its budgeted amount, subtotals for the two groups, and a total. A percentage of sales (for example, commission) is calculated on budgeted sales."},
+    {"term": "Amount entered for loan interest in a budget", "definition": "Any interest on a loan, and any other item given, is entered at the amount budgeted for the period (annual interest, not a month's, if the period is a year)."}
+  ],
+  "questions": [
+    {
+      "marks": 30,
+      "prompt": "Cabin Crates Ltd (sample business) makes one product, the Crate, and budgets for the coming year. Budgeted sales 3,000 units at €80. Finished goods: opening stock 300 units, closing stock 400 units. Each Crate uses 4 kg of Material M; Material M: opening stock 1,000 kg, closing stock 1,200 kg, price €5 per kg. Each Crate takes 2 direct labour hours; the labour rate is €14 per hour. Prepare (a) a sales budget in units and €, (b) a production budget, (c) a material usage budget in kg, (d) a material purchases budget in kg and €, (e) a labour budget.",
+      "model": "(a) Sales budget. W: 3,000 × €80 = €240,000.\n| | Crate |\n| Budgeted sales (units) | 3,000 |\n| Selling price per unit (€) | 80 |\n| **Sales value (€)** | 240,000 |\n(b) Production budget. W: 3,000 + 400 − 300 = 3,100 units.\n| | Crate |\n| Budgeted sales (units) | 3,000 |\n| Add budgeted closing stock (units) | 400 |\n| | --- |\n| Units needed | 3,400 |\n| Less budgeted opening stock (units) | (300) |\n| | --- |\n| **Budgeted production (units)** | 3,100 |\n| | === |\n(c) Material usage budget. W: 3,100 × 4 = 12,400 kg.\n| | Material M (kg) |\n| Budgeted production 3,100 units × 4 kg | 12,400 |\n| **Total usage (kg)** | 12,400 |\n(d) Material purchases budget. W: 12,400 + 1,200 − 1,000 = 12,600 kg × €5 = €63,000.\n| | Material M |\n| Budgeted usage (kg) | 12,400 |\n| Add budgeted closing stock (kg) | 1,200 |\n| | --- |\n| Quantity needed (kg) | 13,600 |\n| Less budgeted opening stock (kg) | (1,000) |\n| | --- |\n| Quantity to buy (kg) | 12,600 |\n| Price per kg (€) | 5 |\n| **Purchases (€)** | 63,000 |\n(e) Labour budget. W: 3,100 × 2 = 6,200 hours; × €14 = €86,800.\n| | Crate |\n| Budgeted production (units) | 3,100 |\n| Labour hours per unit | 2 |\n| Labour hours | 6,200 |\n| Labour rate per hour (€) | 14 |\n| **Labour cost (€)** | 86,800 |"
+    },
+    {
+      "marks": 24,
+      "prompt": "Cabin Crates Ltd (sample business) makes one product, the Crate. Budgeted sales are 3,000 units at €80; production is budgeted at 3,100 units (opening stock 300 units valued at €56 per unit, closing stock 400 units). Each Crate uses 4 kg of Material M and 2 direct labour hours. Material M: opening stock 1,000 kg, closing stock 1,200 kg, valued at €5 per kg; budgeted purchases are €63,000. Direct labour costs €14 per hour, so labour for 6,200 hours is €86,800. Factory overhead is €6 per direct labour hour (variable €2, fixed absorbed at €4 on the budgeted hours). Non-factory expenses are €30,000. All stock is valued by FIFO. Prepare (a) the production cost (manufacturing) budget, (b) the cost per unit and the value of the closing stock, (c) the budgeted Trading, Profit and Loss Account.",
+      "model": "(a) Production cost (manufacturing) budget.\nW1 Opening raw materials 1,000 × €5 = 5,000; closing 1,200 × €5 = 6,000; materials used 5,000 + 63,000 − 6,000 = 62,000.\nW2 Factory overhead 6,200 hours × €6 = 37,200.\nW3 Cost of manufacture 62,000 + 86,800 + 37,200 = 186,000.\n| | € | € |\n| Opening stock of raw materials | 5,000 | |\n| Add purchases of raw materials | 63,000 | |\n| | --- | |\n| | 68,000 | |\n| Less closing stock of raw materials | (6,000) | |\n| | --- | |\n| Raw materials used | | 62,000 |\n| Direct labour | | 86,800 |\n| | | --- |\n| Prime cost | | 148,800 |\n| Factory overhead | | 37,200 |\n| | | --- |\n| **Cost of manufacture** | | **186,000** |\n| | | === |\n(b) Cost per unit and closing stock.\nW4 Cost per unit: materials 4 × €5 = 20; labour 2 × €14 = 28; overhead 2 × €6 = 12; total €60. Check: 3,100 × €60 = 186,000.\nW5 Closing stock 400 × €60 = 24,000, valued at this period's cost under FIFO.\n| | Crate |\n| Materials per unit (€) | 20 |\n| Labour per unit (€) | 28 |\n| Factory overhead per unit (€) | 12 |\n| | --- |\n| **Cost per unit (€)** | 60 |\n| | === |\n(c) Budgeted Trading, Profit and Loss Account.\nW6 Opening stock 300 × €56 = 16,800.\nW7 Cost of sales 16,800 + 186,000 − 24,000 = 178,800.\nW8 Gross profit 240,000 − 178,800 = 61,200; net profit 61,200 − 30,000 = 31,200.\n| | € | € |\n| Sales | | 240,000 |\n| Opening stock of finished goods (300 × €56) | 16,800 | |\n| Add cost of manufacture | 186,000 | |\n| | --- | |\n| | 202,800 | |\n| Less closing stock of finished goods (400 × €60) | (24,000) | |\n| | --- | |\n| Cost of sales | | (178,800) |\n| | | --- |\n| **Gross profit** | | **61,200** |\n| Less non-factory expenses | | (30,000) |\n| | | --- |\n| **Net profit** | | **31,200** |\n| | | === |"
+    },
+    {
+      "marks": 12,
+      "prompt": "A trader's sales last year were €250,000, cost of sales €175,000 (a gross margin of 30% of sales; sample data) and closing stock €35,000. Next year sales are expected to rise by 20%, the gross margin stays at 30% of sales, and closing stock is to rise by 40%. Prepare the budgeted trading account, showing the purchases figure.",
+      "model": "W1 Sales 250,000 × 120% = 300,000.\nW2 Cost of sales 300,000 × 70% = 210,000; gross profit 90,000.\nW3 Closing stock 35,000 × 140% = 49,000; opening stock 35,000.\nW4 Purchases (the balancing figure) 210,000 + 49,000 − 35,000 = 224,000.\n| | € | € |\n| Sales (250,000 × 120%) | | 300,000 |\n| Opening stock | 35,000 | |\n| Add purchases (balancing figure) | 224,000 | |\n| | --- | |\n| | 259,000 | |\n| Less closing stock (35,000 × 140%) | (49,000) | |\n| | --- | |\n| Cost of sales | | (210,000) |\n| | | --- |\n| **Gross profit** | | **90,000** |\n| | | === |"
+    },
+    {
+      "marks": 8,
+      "prompt": "(i) Explain the term master budget. (ii) List the components of the master budget of a manufacturing firm.",
+      "model": "(i) A master budget is a summary of all the other budgets and gives an overview of the operations for the planned period.\n(ii) For a manufacturing firm it consists of the budgeted manufacturing account (the production cost budget), the budgeted Trading, Profit and Loss Account and the budgeted balance sheet. Behind these are the subsidiary budgets: sales, production, raw materials usage and purchases, direct labour, factory overhead, non-factory expense, closing stock and cash. The master budget uses their totals."
+    },
+    {
+      "marks": 12,
+      "prompt": "Prepare the budgeted balance sheet of Cabin Crates Ltd (sample business) at the end of the year from these sample data. Stocks: raw materials €6,000 and finished goods €24,000. Net profit for the year €31,200. Fixed assets at net book value €48,000 (cost €60,000 at the start plus €10,000 equipment bought in the year, less accumulated depreciation €22,000 including this year's charge). Debtors €18,000; creditors €5,500; bank €4,500 (from the cash budget); long-term loan €10,000; capital at the start €62,800; drawings €9,000.",
+      "model": "W1 Fixed assets 60,000 + 10,000 − 22,000 = 48,000.\nW2 Stock 6,000 + 24,000 = 30,000.\nW3 Current assets 30,000 + 18,000 + 4,500 = 52,500; working capital 52,500 − 5,500 = 47,000.\nW4 Net assets 48,000 + 47,000 − 10,000 = 85,000.\nW5 Capital 62,800 + 31,200 − 9,000 = 85,000, which equals net assets.\n| | € | € |\n| Fixed assets (net book value) | | 48,000 |\n| Current assets: | | |\n| Raw materials stock | 6,000 | |\n| Finished goods stock | 24,000 | |\n| Debtors | 18,000 | |\n| Bank | 4,500 | |\n| | --- | |\n| | 52,500 | |\n| Less current liabilities: creditors | (5,500) | |\n| | --- | |\n| Working capital | | 47,000 |\n| | | --- |\n| | | 95,000 |\n| Less long-term loan | | (10,000) |\n| | | --- |\n| **Net assets** | | **85,000** |\n| | | === |\n| Financed by: | | |\n| Capital at start | 62,800 | |\n| Add budgeted net profit | 31,200 | |\n| | --- | |\n| | 94,000 | |\n| Less drawings | (9,000) | |\n| | --- | |\n| **Capital at end** | | **85,000** |\n| | | === |"
+    }
+  ]
+}

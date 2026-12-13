@@ -1,0 +1,206 @@
+CHAPTER acc24
+
+=== acc24-s1
+MUST-COVER ITEMS
+[acc24-s1:E1] Product costing means working out the cost of making one product, one job or one batch. Cost = direct materials + direct labour + factory overhead. (assumed: direct and indirect costs)
+[acc24-s1:E2] Direct materials are the materials that become part of the product and can be traced to a job; direct labour is the pay of the workers who make it, charged on the actual basis (actual hours × wage rate, or the actual wages given).
+[acc24-s1:E3] Prime cost = direct materials + direct labour. Factory overhead = indirect production costs (indirect materials, indirect labour, depreciation of factory buildings, factory light and heat, cleaning, canteen, machine maintenance). They can't be traced to one job, so they are shared out. Production cost = prime cost + factory overhead.
+[acc24-s1:E4] Job costing: each customer order is a job with its own job cost sheet, used where products are made to order. Batch costing: a batch of identical units is costed as one lot, then cost per unit = batch cost ÷ units in the batch. Both are used where goods are made to order or for stock (guidelines 5.18).
+[acc24-s1:E5] When a question gives general administration overhead, it is absorbed with its own rate (administration overhead ÷ budgeted labour hours) and added to the job's cost as a separate line below factory overhead.
+[acc24-s1:F1] FIFO (first in, first out) is the only issue method used: materials leave the store at the oldest cost first. (assumed: FIFO from the stock valuation notes; teach it in two lines and one example.)
+[acc24-s1:F2] Method: list the stock in the order bought; take the units issued from the oldest layer, then the next, until the issue is covered; price each layer at its own cost; add. What is left is closing stock at the newest prices.
+[acc24-s1:F3] Layout: a FIFO issue table (kg, € per kg, €) with a single rule above the total, then the figure carried to the job cost sheet.
+[acc24-s1:A1] Allocation: an overhead that can be identified wholly with one department is charged to it in full (e.g. indirect labour of Production 1).
+[acc24-s1:A2] Apportionment: an overhead shared by several departments is divided between them on a stated basis (e.g. factory cleaning by floor area).
+[acc24-s1:A3] Absorption: overhead is charged to products (cost units) by a rate, so that it is recovered in the selling price.
+[acc24-s1:A4] Production departments make the products; service departments (e.g. stores, maintenance) don't, but they serve the production departments and have overhead of their own.
+[acc24-s1:A5] Bases the SEC papers give figures for: floor area (cleaning), volume in cubic metres (light and heat), number of employees (canteen), book value of buildings (depreciation of buildings), machine hours (machine maintenance). The basis should reflect how much each department uses or benefits from the overhead. The question gives the figures; the student must state the basis used.
+[acc24-s1:A6] Method for one shared overhead: share = overhead ÷ total basis units × the department's basis units. Check every row adds across to the overhead total.
+[acc24-s1:S1] After allocation and apportionment, each service department's overhead is transferred to the production departments on the percentages (or the basis) the question gives, so the service department ends at nil.
+[acc24-s1:S2] Why: no production takes place in service departments, so their overhead can't be recovered from products directly; overhead can only be recovered through production, so it becomes part of the production departments' cost.
+[acc24-s1:S3] Layout: the overhead apportionment table (one row per overhead, a Basis column, columns Total / Production 1 / Production 2 / Service), then a short transfer table showing the service department going to nil. (K28)
+[acc24-s1:R1] Absorption rate = budgeted overhead of the department ÷ budgeted activity (hours). It is fixed in advance from the budget, not worked out from actual figures.
+[acc24-s1:R2] Labour-hour rate for a labour-intensive department; machine-hour rate for a machine-intensive department. One rate per production department. State the basis chosen. Either basis may be accepted if stated and used consistently.
+[acc24-s1:R3] Rates are rounded to two decimal places, as the SEC does, and the rounded rate is used in the job calculation.
+[acc24-s1:R4] Fixed and variable overhead can be given separately; a rate is worked out for each (fixed overhead ÷ hours, variable overhead ÷ hours) and the two rates are added to give the department's rate.
+[acc24-s1:R5] A factory-wide rate (all overhead ÷ all budgeted hours) is used when only totals are given; the same overhead gives a different rate per labour hour and per machine hour, so a job costs differently under each basis.
+[acc24-s1:R6] Overhead charged to a job = hours the job spends in the department × that department's rate; add the departments.
+[acc24-s1:J1] Layout (K28): direct materials (FIFO issue), direct labour, prime cost, factory overhead by department, production cost, profit, selling price. Show the hours × rate in the label of each overhead line.
+[acc24-s1:J2] Mark-up is a percentage of cost: selling price = cost × (1 + mark-up). Profit margin is a percentage of selling price: cost is (100% − margin) of the price, so selling price = cost ÷ (1 − margin).
+[acc24-s1:J3] The same profit can be expressed both ways: a 25% mark-up on cost is a 20% margin on selling price. Read the question for which one it gives.
+[acc24-s1:J4] Pricing steps for a margin: total the cost; it is 80% (if margin is 20%); price = cost ÷ 0.80; profit = price − cost (or 20% × price). Show the percentages 80%, 20%, 100% beside cost, profit and price.
+[acc24-s1:J5] Units and labels: put € on money columns, state units (hours, kg) and the working (hours × rate) beside each figure.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Product costing = Working out the cost of making one product, one job or one batch, as direct materials plus direct labour plus factory overhead.
+KT Direct materials = Materials that become part of the product and can be traced to a job, priced at FIFO when issued from stores.
+KT Direct labour = The pay of the workers who make the product, charged on the actual basis (actual hours × wage rate, or the actual wages given).
+KT Prime cost = Direct materials plus direct labour.
+KT Factory overhead = Indirect production costs, such as indirect materials, indirect labour, depreciation of factory buildings, light and heat, cleaning, canteen and machine maintenance, which can't be traced to one job.
+KT Production cost = Prime cost plus factory overhead.
+KT Job costing = Costing each customer order as a job with its own job cost sheet, used where products are made to order.
+KT Batch costing = Costing a batch of identical units as one lot, so that cost per unit is the batch cost divided by the units in the batch.
+KT FIFO = First in, first out: materials are issued from the oldest stock first, each layer priced at its own cost.
+KT Allocation = Charging an overhead in full to the one department it can be identified with.
+KT Apportionment = Dividing an overhead shared by several departments between them on a stated basis, such as floor area.
+KT Absorption = Charging overhead to products (cost units) by a rate, so that it is recovered in the selling price.
+KT Production department = A department that makes the products, such as Production 1 or Production 2.
+KT Service department = A department, such as stores or maintenance, that makes no products but serves the production departments, so its overhead is transferred to them.
+KT Absorption rate = Budgeted overhead of a department divided by its budgeted hours (labour hours or machine hours).
+KT Job cost sheet = The statement that lists a job's direct materials, direct labour, prime cost, factory overhead, production cost, profit and selling price.
+KT Mark-up = Profit expressed as a percentage of cost, so selling price = cost × (1 + mark-up).
+KT Profit margin = Profit expressed as a percentage of selling price, so selling price = cost ÷ (1 − margin).
+FC Prime cost and production cost: formulas = Prime cost = direct materials + direct labour. Production cost = prime cost + factory overhead.
+FC Absorption rate: formula = Absorption rate = budgeted overhead of the department ÷ budgeted hours (labour hours or machine hours).
+FC Overhead charged to a job: formula = Overhead charged to a job = the hours the job spends in the department × that department's rate; add the departments.
+FC Apportioning one shared overhead: method = Share = overhead ÷ total basis units × the department's basis units; check that every row adds across to the overhead total.
+FC Five bases for apportioning overhead = Floor area (cleaning), volume in cubic metres (light and heat), number of employees (canteen), book value of buildings (depreciation of buildings) and machine hours (machine maintenance).
+FC FIFO issue of materials: three steps = List the stock in the order bought; take the units issued from the oldest layer, then the next, until the issue is covered; price each layer at its own cost and add.
+FC Closing stock after a FIFO issue = What is left after the issue, valued at the newest prices because the oldest layers were used first.
+FC Why service department overhead is transferred = No production takes place in a service department, so its overhead can't be recovered from products directly; it is recovered only through production, so it becomes part of the production departments' cost.
+FC Selling price from a mark-up on cost = Selling price = cost × (1 + mark-up); for example a 25% mark-up gives cost × 1.25.
+FC Selling price from a margin on price = Selling price = cost ÷ (1 − margin); with a 20% margin, cost is 80% of the price, so price = cost ÷ 0.80.
+FC A 25% mark-up equals which margin? = A 25% mark-up on cost is the same profit as a 20% margin on selling price, so check which one the question gives.
+FC Fixed and variable overhead rates = Work out a rate for each (fixed overhead ÷ hours and variable overhead ÷ hours), then add the two rates to get the department's rate.
+FC Batch cost per unit: formula = Cost per unit = batch cost ÷ units in the batch.
+FC Administration overhead rate: formula = Administration overhead ÷ budgeted labour hours, charged to the job as a separate line below factory overhead.
+FC Why rates are rounded to two decimals = The SEC rounds a rate to two decimal places and uses the rounded rate in the job calculation.
+FC Order of lines on a job cost sheet = Direct materials, direct labour, prime cost, factory overhead by department (hours × rate in each label), production cost, profit, selling price.
+Q Kestrel Furniture Ltd budgets factory overhead of €60,000, budgeted labour hours of 12,000 and budgeted machine hours of 8,000. Job 31 has direct materials of €2,400, direct labour of 40 hours at €16 per hour, and uses 30 machine hours. Required: (a) the overhead rate per labour hour; (b) the overhead rate per machine hour; (c) the cost of Job 31 using the machine hour rate; (d) the selling price at a 25% mark-up on cost; (e) the cost of Job 31 using the labour hour rate, and why it differs. || MODEL: W1 60,000 ÷ 12,000 = €5.00 per labour hour.
+W2 60,000 ÷ 8,000 = €7.50 per machine hour.
+W3 direct labour 40 × €16 = €640.
+W4 overhead 30 × €7.50 = €225.
+W5 mark-up 25% × €3,265 = €816.25.
+| | € | € |
+| Direct materials | 2,400.00 | |
+| Direct labour (40 hours × €16) | 640.00 | |
+| Overhead (30 machine hours × €7.50) | 225.00 | |
+| | --- | |
+| **Cost of Job 31** | | **3,265.00** |
+| Mark-up (25% of
+Q Hale Components Ltd has Production 1, Production 2 and a Maintenance (service) department. Overheads for the year: indirect labour, allocated: Production 1 €18,000; Production 2 €14,000; Maintenance €6,000. Factory cleaning €20,000, by floor area: Production 1 300 m²; Production 2 100 m²; Maintenance 100 m². Power €12,000, by machine hours: Production 1 3,000; Production 2 1,000. Depreciation of factory buildings €8,000, by book value of buildings: Production 1 €60,000; Production 2 €30,000; Maintenance €10,000. Maintenance overhead is transferred 75% to Production 1 and 25% to Production 2. Budgeted hours: Production 1 3,000 machine hours; Production 2 4,350 labour hours. Job 88: direct materials €5,200; direct labour Production 1 €1,800, Production 2 €2,400; 40 machine hours in Production 1; 90 labour hours in Production 2; profit margin 20% of selling price. Required: (a) an overhead apportionment table showing the basis; (b) transfer the Maintenance overhead; (c) a rate for each production department; (d) the selling price of Job 88; (e) explain why service overhead is transferred. || MODEL: Workings: W1 cleaning €20,000 ÷ 500 m² = €40 per m², so 12,000 / 4,000 / 4,000.
+W2 power €12,000 ÷ 4,000 hours = €3 per hour, so 9,000 / 3,000.
+W3 depreciation €8,000 ÷ €100,000 = 8%, so 4,800 / 2,400 / 800.
+W4 transfer 75% × 10,800 = 8,100; 25% × 10,800 = 2,700.
+W5 Production 1 rate 51,900 ÷ 3,000 = €17.30; Production 2 rate 26,100 ÷ 4,350 = €6.00.
+W6 overhead 40 × €17.30 = €692.00; 90 × €6.00 = 
+Q The stores record for material X shows opening stock of 400 kg at €3.00 per kg and a purchase of 600 kg at €3.50 per kg. 750 kg are issued to Job 12. Value the issue at FIFO and the closing stock. || MODEL: W1 closing kg = 400 + 600 − 750 = 250.
+W2 closing stock = 250 × €3.50 = €875.
+| | kg | € per kg | € |
+| From opening stock | 400 | 3.00 | 1,200 |
+| From the purchase | 350 | 3.50 | 1,225 |
+| | --- | | --- |
+| Issue to Job 12 | 750 | | 2,425 |
+| | === | | === |
+Closing stock: 250 kg at €3.50 = €875 (the newest price, since the oldest is used first).
+Q Distinguish between allocation, apportionment and absorption of overhead, with one example of each, and explain how a 20% margin differs from a 20% mark-up. || MODEL: Allocation is charging an overhead in full to the one department it can be identified with, for example the indirect labour of Production 1. Apportionment is dividing an overhead shared by several departments between them on a stated basis, for example cleaning by floor area. Absorption is charging overhead to products by a rate so that it is recovered in the selling price, for example a rate of €
+Q Tolan Cabinets Ltd (sample data) is costing a batch of 500 units for a customer in 2026. Direct materials for the batch cost €3,200. Direct labour was 120 hours at €15.00 per hour. The department's budgeted fixed overhead is €45,000 and budgeted variable overhead is €18,000 over 9,000 budgeted labour hours. Budgeted administration overhead of €27,000 is absorbed over the same 9,000 labour hours. The batch took 120 labour hours. The firm adds a profit margin of 20% of the selling price.
+(a) Calculate the factory overhead rate and the administration overhead rate per labour hour.
+(b) Prepare the cost sheet for the batch, showing prime cost, production cost, total cost and selling price.
+(c) Calculate the cost per unit and the selling price per unit.
+(d) State the mark-up on cost that gives the same selling price. || MODEL: W1 Fixed overhead rate: 45,000 ÷ 9,000 hours = €5.00. Variable overhead rate: 18,000 ÷ 9,000 = €2.00. Factory overhead rate = €7.00 per labour hour.
+W2 Administration overhead rate: 27,000 ÷ 9,000 = €3.00 per labour hour.
+W3 Direct labour: 120 hours × €15.00 = 1,800. Factory overhead: 120 × €7.00 = 840. Administration overhead: 120 × €3.00 = 360.
+W4 Cost is 80% of the price (100% − 20% margin): pr
+
+=== acc24-s2
+MUST-COVER ITEMS
+[acc24-s2:U1] The absorption rate is set in advance from budgeted overhead and budgeted hours. At the end of the period the actual overhead and the actual hours are different. (assumed: absorption rate)
+[acc24-s2:U2] Overhead absorbed = actual hours worked × the absorption rate.
+[acc24-s2:U3] Compare overhead absorbed with actual overhead incurred. Absorbed more than incurred = over-absorbed; absorbed less than incurred = under-absorbed.
+[acc24-s2:U4] Causes: actual overhead differs from the budget; actual hours differ from budgeted hours; usually both.
+[acc24-s2:U5] Layout (K29): one column per department plus a total column. Rows: actual overhead incurred first, then overhead absorbed (show hours × rate in working), a rule, then (under)/over absorbed. Under is shown in brackets. Do it by department and in total; an under in one department can offset an over in another.
+[acc24-s2:U6] Meaning in words, as the SEC marking schemes put it: the costs incurred were €x more (or less) than expected or budgeted, so profits are €x less (or more) than expected.
+[acc24-s2:U7] Adjustment: under-absorption means products were charged too little overhead, so the cost of sales was too low and profit is reduced by the under-absorbed amount; over-absorption means too much overhead was charged, and profit is increased by the over-absorbed amount. Layout: profit before adjustment, add the net over-absorption (or deduct the net under), adjusted profit. (K29)
+[acc24-s2:U8] Business effects of over-absorption (SEC answer): profit is higher than budgeted; products may have been costed too high, so prices may be uncompetitive and customers lost; closing stock is overvalued, so reported profit is overstated; there can be unnecessary cost cutting. Under-absorption means products were costed too low.
+[acc24-s2:V1] FIFO closing stock for goods bought for resale: first work out the closing stock in units (opening stock + purchases − sales); only then value it. (assumed: FIFO; stock valuation)
+[acc24-s2:V2] Value the closing units from the most recent purchases backwards, each layer at its own price, until the units are covered.
+[acc24-s2:V3] Sales include credit sales and cash sales; add both for units sold and for the sales figure.
+[acc24-s2:V4] Layout: a FIFO closing stock table (units, € per unit, €) and then the trading account (sales; opening stock + purchases − closing stock = cost of sales; gross profit).
+[acc24-s2:V5] Prudence and closing stock: stock is valued at the lower of cost and net realisable value (the selling price less selling costs), so profit is not overstated.
+[acc24-s2:P1] For a manufacturer, finished goods and work-in-progress are valued at full production cost: direct materials (FIFO) + direct labour + factory overhead, variable and fixed, absorbed. Selling and administration costs are not included (they are period costs, charged to the period).
+[acc24-s2:P2] Absorption costing: fixed factory overhead is absorbed into each unit produced (fixed overhead ÷ units produced), so the stock carries a share of it into the next period.
+[acc24-s2:P3] Cost per unit under absorption = direct materials + direct labour + variable overhead + fixed overhead absorbed per unit. Layout: cost per unit table. (K29)
+[acc24-s2:P4] Variable cost only (marginal costing) values stock at direct materials + direct labour + variable overhead; fixed overhead is charged in full to the period it is incurred.
+[acc24-s2:P5] Effect on profit: with no opening stock and unsold units at the end, absorption costing carries part of the fixed overhead in closing stock, so its profit is higher than the variable-cost-only profit by (closing stock units × fixed overhead per unit). Layout: two statements side by side in turn (absorption and variable), then the difference explained. (K29)
+[acc24-s2:P6] Why the two methods give different profits: the closing stock value differs by the fixed overhead in it. Many candidates could not explain the difference (CER 2006 HL).
+[acc24-s2:D1] Cost data is used to set prices and quotes: a job's full cost plus a mark-up or margin gives the quotation; the figures must be built from correct FIFO materials, actual direct labour and absorbed overhead.
+[acc24-s2:D2] Reasons for product costing, each with its explanation: (i) to set selling prices and quotations; (ii) to value closing stock and work-in-progress for the final accounts; (iii) to show which products or jobs are most or least profitable, so managers decide what to make; (iv) to control costs, by comparing actual cost with the cost expected.
+[acc24-s2:D3] Benefits of absorption costing (SEC marking scheme, 2023): all costs, variable and fixed, are recovered in the selling price; closing stock is valued more accurately, so the final accounts are accurate; managers know the total cost of each product and can choose the most profitable; there is no need to split costs into fixed and variable; it follows accounting principles and standards; it matches costs and revenues for the period.
+[acc24-s2:D4] Limitation to state: absorption profit is higher than variable-cost profit only while stock is rising; if stock falls, the reverse happens. Over- or under-absorbed overhead shows the rates need review.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Overhead absorbed = Actual hours worked multiplied by the absorption rate.
+KT Over-absorbed overhead = Overhead absorbed is more than the overhead actually incurred, so products were costed too high and profit is adjusted up by the difference.
+KT Under-absorbed overhead = Overhead absorbed is less than the overhead actually incurred, so products were costed too low and profit is adjusted down by the difference.
+KT Net over-absorption = The total of the over-absorbed amounts less the under-absorbed amounts, which is added to profit when adjusting it to actual overhead.
+KT Closing stock units = Opening stock plus purchases less sales, worked out before the stock is valued.
+KT Net realisable value = The selling price of stock less the selling costs.
+KT Prudence = Valuing stock at the lower of cost and net realisable value, so a loss is recognised and profit is not overstated.
+KT Work-in-progress = Goods that have been started but not finished at the end of the period, valued at full production cost.
+KT Full production cost = Direct materials (FIFO) plus direct labour plus factory overhead, variable and fixed, absorbed; selling and administration costs are not included.
+KT Period cost = A cost, such as selling or administration cost, charged to the period in which it is incurred and not included in stock.
+KT Absorption costing = Costing in which fixed factory overhead is absorbed into each unit produced, so closing stock carries a share of it.
+KT Variable cost only (marginal costing) = Valuing stock at direct materials, direct labour and variable overhead, with fixed overhead charged in full to the period it is incurred.
+KT Contribution = Sales less variable cost of sales, from which fixed factory overhead is deducted to give profit.
+FC Overhead absorbed: formula = Overhead absorbed = actual hours worked × the absorption rate.
+FC Over- or under-absorbed: rule = Absorbed more than incurred = over-absorbed; absorbed less than incurred = under-absorbed. Absorbed − incurred: positive is over, negative is under.
+FC Under- and over-absorption layout: row order = One column per department plus a total; rows are actual overhead incurred, overhead absorbed (hours × rate), a rule, then (under)/over absorbed, with under in brackets.
+FC Two causes of under- or over-absorption = Actual overhead differs from the budget, and actual hours differ from the budgeted hours; usually both.
+FC What under-absorption means in words = The costs incurred were €x more than expected or budgeted, so profits are €x less than expected; products were costed too low.
+FC Adjusting profit for absorption differences = Start with profit before adjustment, add the net over-absorption (or deduct the net under-absorption) to get profit on actual overhead.
+FC Over-absorption: four effects on a manufacturer = Profit is higher than budgeted; products may be costed too high so prices are uncompetitive and customers lost; closing stock is overvalued so profit is overstated; there can be unnecessary cost cutting.
+FC Closing stock units: formula = Closing stock units = opening stock + purchases − sales; sales include credit and cash sales.
+FC FIFO closing stock: method = Work out closing units first, then value them from the most recent purchases backwards, each layer at its own price, until the units are covered.
+FC Trading account layout = Sales; opening stock + purchases − closing stock = cost of sales; gross profit = sales − cost of sales.
+FC Prudence and closing stock = Stock is valued at the lower of cost and net realisable value (selling price less selling costs), so profit is not overstated.
+FC Absorption cost per unit: formula = Direct materials + direct labour + variable overhead + (fixed overhead ÷ units produced).
+FC Profit difference between absorption and variable-cost statements = With no opening stock, absorption profit is higher by closing stock units × fixed overhead per unit, because that fixed overhead is carried forward in closing stock.
+FC Four reasons for costing products = To set prices and quotations; to value closing stock and work-in-progress; to show which products or jobs are most or least profitable; to control costs by comparing actual with expected cost.
+FC Benefits of absorption costing = All costs are recovered in the selling price; stock is valued more accurately; managers know each product's total cost; no need to split costs into fixed and variable; it follows accounting principles and standards; it matches costs and revenues.
+FC When is absorption profit higher than variable-cost profit? = Only while closing stock exceeds opening stock (stock rising); if stock falls, the reverse happens.
+Q Tern Plastics Ltd's budgeted rates are Production 1 €12.50 per machine hour and Production 2 €8.00 per labour hour. In the year, Production 1 incurred overhead of €61,200 and worked 5,000 machine hours; Production 2 incurred €42,100 and worked 5,200 labour hours. Required: (a) calculate the under- or over-absorption by department and in total; (b) explain what the figures mean for Tern Plastics Ltd; (c) the profit based on absorbed overhead is €25,000: adjust it to the actual overhead. || MODEL: W1 Production 1 5,000 × €12.50 = €62,500.
+W2 Production 2 5,200 × €8.00 = €41,600.
+(a)
+| | Production 1 € | Production 2 € | Total € |
+| Actual overhead incurred | 61,200 | 42,100 | 103,300 |
+| Overhead absorbed (W1, W2) | 62,500 | 41,600 | 104,100 |
+| | --- | --- | --- |
+| (Under)/over absorbed | 1,300 | (500) | 800 |
+| | === | === | === |
+(b) In Production 1 the costs incurred were €1,300 less t
+Q Nolan Gifts buys and sells one product. Opening stock is 800 units at €3.00 (€2,400). Purchases: 2,200 units at €4.00 (€8,800); 1,500 units at €5.00 (€7,500); 1,000 units at €6.00 (€6,000). Sales: 2,500 units on credit at €9.00 and 1,400 units for cash at €10.00. Required: (a) the closing stock in units and its value at FIFO; (b) a trading account for the year; (c) explain how prudence applies to closing stock. || MODEL: W1 purchases 4,700 units, €22,300.
+W2 sales: 2,500 × €9.00 = €22,500; 1,400 × €10.00 = €14,000; total 3,900 units, €36,500.
+W3 closing units = 800 + 4,700 − 3,900 = 1,600.
+(a)
+| | Units | € per unit | € |
+| Latest purchase | 1,000 | 6.00 | 6,000 |
+| Previous purchase | 600 | 5.00 | 3,000 |
+| | --- | | --- |
+| Closing stock | 1,600 | | 9,000 |
+| | === | | === |
+(b)
+| | € | € |
+| Sales | | 36,500 |
+
+Q Corran Tools Ltd made 8,000 units and sold 6,500 at €20.00 each; there was no opening stock. Per unit: direct materials €3.00, direct labour €4.00, variable factory overhead €1.00. Fixed factory overhead for the year was €16,000, absorbed over units produced. Required: (a) the full production cost per unit; (b) a statement of profit using absorption costing and one using variable cost only (stock at variable cost, fixed overhead charged to the year); (c) explain why the profits differ and name two benefits of absorption costing. || MODEL: W1 fixed overhead per unit = €16,000 ÷ 8,000 = €2.00.
+W2 closing stock units = 8,000 − 6,500 = 1,500.
+W3 absorption closing stock 1,500 × €10.00 = €15,000.
+W4 variable closing stock 1,500 × €8.00 = €12,000.
+W5 sales 6,500 × €20 = €130,000.
+W6 production costs: materials 8,000 × €3 = €24,000; labour 8,000 × €4 = €32,000; variable overhead 8,000 × €1 = €8,000.
+(a)
+| | € per unit |
+| Direct materials
+Q Explain how over-absorption of overhead may affect a manufacturing firm, and give two reasons for costing products. || MODEL: Over-absorption means more overhead was absorbed by products than was actually incurred. Profit is higher than budgeted. Products may have been costed too high, so prices may be too high and customers may be lost. Closing stock is overvalued, so reported profit is overstated. Two reasons for costing products: to set selling prices and quotations, because the price must cover the full cost of the j
+Q Ferry Bay Garden Supplies (sample data) buys and sells one product. For the year ended 31 December 2025:
+Opening stock 600 units at €8.00. Purchases: 1,400 units at €9.00; 2,000 units at €10.00; 500 units at €11.00.
+Sales: 2,800 units on credit at €18.00; 900 units for cash at €19.00.
+(a) Calculate the number of units in closing stock.
+(b) Value the closing stock using FIFO.
+(c) Prepare the Trading Account for the year, showing the gross profit.
+(d) State the rule by which stock is valued in the final accounts and give the reason for it. || MODEL: W1 Units sold: 2,800 credit + 900 cash = 3,700. Sales: 2,800 × €18.00 = 50,400; 900 × €19.00 = 17,100; total 67,500.
+W2 Purchases: 1,400 × 9 = 12,600; 2,000 × 10 = 20,000; 500 × 11 = 5,500; total 38,100.
+W3 Closing units = 600 + 3,900 purchased − 3,700 sold = 800.
+(a) Closing stock is 800 units.
+(b) FIFO values closing stock from the most recent purchases backwards.
+| | Units | € per unit | € |
+| 
