@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="A conical flask standing on white paper marked with a cross with an eye looking down from above, and a flask in a water bath with a thermometer for the temperature runs">
+<path class="fl" d="M150 100 Q170 80 190 100 Q170 120 150 100 Z"/>
+<circle class="solid" cx="170" cy="100" r="6"/>
+<line class="dash" x1="160" y1="112" x2="155" y2="300"/>
+<line class="dash" x1="180" y1="112" x2="185" y2="300"/>
+<polygon class="f1" points="132,240 208,240 240,310 100,310"/>
+<path class="ln" fill="none" d="M150 150 L150 200 L100 310 L240 310 L190 200 L190 150"/>
+<line class="thin" x1="156" y1="295" x2="184" y2="308"/>
+<line class="thin" x1="156" y1="308" x2="184" y2="295"/>
+<rect class="fl" x="60" y="310" width="220" height="8"/>
+<text x="235" y="95">eye</text>
+<line class="lead" x1="230" y1="92" x2="202" y2="98"/>
+<text x="20" y="230">conical flask</text>
+<line class="lead" x1="100" y1="226" x2="128" y2="228"/>
+<text x="40" y="355">white paper</text>
+<line class="lead" x1="80" y1="341" x2="80" y2="319"/>
+<text x="270" y="270">cross</text>
+<line class="lead" x1="265" y1="266" x2="186" y2="299"/>
+<polygon class="f1" points="402,230 618,230 618,358 402,358"/>
+<polygon class="f2" points="444,260 516,260 540,340 420,340"/>
+<path class="ln" fill="none" d="M400 200 L400 360 L620 360 L620 200"/>
+<path class="ln" fill="none" d="M465 130 L465 190 L420 340 L540 340 L495 190 L495 130"/>
+<rect class="fl" x="576" y="120" width="8" height="210"/>
+<circle class="fl" cx="580" cy="335" r="8"/>
+<line class="a4" x1="580" y1="280" x2="580" y2="332"/>
+<text x="610" y="105">thermometer</text>
+<line class="lead" x1="605" y1="101" x2="583" y2="122"/>
+<text x="510" y="400" text-anchor="middle">water bath</text>
+<line class="lead" x1="510" y1="386" x2="510" y2="361"/>
+</svg>

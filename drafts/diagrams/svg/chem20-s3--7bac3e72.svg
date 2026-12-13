@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 340" role="img" aria-label="Flow diagram of a water treatment plant from intake with screen through flocculation, sedimentation, filtration, disinfection, fluoride and pH adjustment and storage to distribution pipes">
+<rect class="fl" x="20" y="60" width="140" height="70" rx="6"/>
+<rect class="fl" x="200" y="60" width="140" height="70" rx="6"/>
+<rect class="fl" x="380" y="60" width="140" height="70" rx="6"/>
+<rect class="fl" x="560" y="60" width="140" height="70" rx="6"/>
+<rect class="fl" x="560" y="250" width="140" height="70" rx="6"/>
+<rect class="fl" x="380" y="250" width="140" height="70" rx="6"/>
+<rect class="fl" x="200" y="250" width="140" height="70" rx="6"/>
+<rect class="fl" x="20" y="250" width="140" height="70" rx="6"/>
+<text x="90" y="92" text-anchor="middle" class="b">Intake</text><text x="90" y="112" text-anchor="middle">with screen</text>
+<text x="270" y="92" text-anchor="middle" class="b">Flocculation</text><text x="270" y="112" text-anchor="middle">tank</text>
+<text x="450" y="92" text-anchor="middle" class="b">Sedimentation</text><text x="450" y="112" text-anchor="middle">tank</text>
+<text x="630" y="92" text-anchor="middle" class="b">Sand filter</text><text x="630" y="112" text-anchor="middle">beds</text>
+<text x="630" y="282" text-anchor="middle" class="b">Chlorine and/or</text><text x="630" y="302" text-anchor="middle">UV unit</text>
+<text x="450" y="282" text-anchor="middle" class="b">Fluoride and</text><text x="450" y="302" text-anchor="middle">pH adjustment</text>
+<text x="270" y="282" text-anchor="middle" class="b">Storage</text><text x="270" y="302" text-anchor="middle">reservoir</text>
+<text x="90" y="282" text-anchor="middle" class="b">Distribution</text><text x="90" y="302" text-anchor="middle">pipes</text>
+<line class="ln" x1="160" y1="95" x2="194" y2="95"/><polygon class="solid" points="200,95 192,91 192,99"/>
+<line class="ln" x1="340" y1="95" x2="374" y2="95"/><polygon class="solid" points="380,95 372,91 372,99"/>
+<line class="ln" x1="520" y1="95" x2="554" y2="95"/><polygon class="solid" points="560,95 552,91 552,99"/>
+<line class="ln" x1="630" y1="130" x2="630" y2="244"/><polygon class="solid" points="630,250 626,242 634,242"/>
+<line class="ln" x1="560" y1="285" x2="526" y2="285"/><polygon class="solid" points="520,285 528,281 528,289"/>
+<line class="ln" x1="380" y1="285" x2="346" y2="285"/><polygon class="solid" points="340,285 348,281 348,289"/>
+<line class="ln" x1="200" y1="285" x2="166" y2="285"/><polygon class="solid" points="160,285 168,281 168,289"/>
+<line class="ln" x1="270" y1="30" x2="270" y2="54"/><polygon class="solid" points="270,60 266,52 274,52"/>
+<text x="270" y="22" text-anchor="middle" class="sm">aluminium sulfate added</text>
+<line class="ln" x1="450" y1="130" x2="450" y2="170"/><polygon class="solid" points="450,178 446,168 454,168"/>
+<text x="450" y="198" text-anchor="middle" class="sm">sludge removed</text>
+</svg>

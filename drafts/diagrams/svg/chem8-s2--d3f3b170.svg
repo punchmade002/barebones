@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 490" role="img" aria-label="A volumetric flask filled so the bottom of the meniscus sits on the graduation mark on the neck, viewed from eye level.">
+<path class="fl ln" d="M345 40 L345 235 C285 255 250 300 250 355 C250 420 305 460 360 460 C415 460 470 420 470 355 C470 300 435 255 375 235 L375 40 Z"/>
+<path class="f1" d="M345 128 Q360 142 375 128 L375 235 C435 255 470 300 470 355 C470 420 415 460 360 460 C305 460 250 420 250 355 C250 300 285 255 345 235 Z"/>
+<path class="thin" d="M345 128 Q360 142 375 128"/>
+<line class="ln" x1="338" y1="135" x2="382" y2="135"/>
+<line class="dash" x1="100" y1="135" x2="338" y2="135"/>
+<ellipse class="fl ln" cx="70" cy="135" rx="26" ry="12"/>
+<circle class="solid" cx="70" cy="135" r="5"/>
+<text x="70" y="180" text-anchor="middle">eye level</text>
+<line class="lead" x1="70" y1="166" x2="70" y2="150"/>
+<text x="520" y="100">graduation mark</text>
+<line class="lead" x1="516" y1="96" x2="382" y2="135"/>
+<text x="520" y="190">meniscus</text>
+<line class="lead" x1="516" y1="186" x2="368" y2="138"/>
+<text x="520" y="340">volumetric flask</text>
+<line class="lead" x1="516" y1="336" x2="468" y2="340"/>
+</svg>
