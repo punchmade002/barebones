@@ -58,7 +58,7 @@ SUBJECTS = {
     },
     "chemistry": {
         "archiveName": r"^Chemistry$",
-        "fromYear": 2002,  # the previous syllabus, first examined 2002
+        "fromYear": 2001,  # 2001: the last paper before the previous syllabus, kept as Old Course practice
         "course": "2025 specification",
         "firstExamined": 2027,
     },
@@ -76,7 +76,7 @@ SUBJECTS = {
     "history": {
         # Listed as "History" in some years and as two fields, Early and Later Modern, in others
         "archiveName": r"^History\b",
-        "fromYear": 2006,
+        "fromYear": 2005,  # 2005: the last paper before the current syllabus, kept as Old Course practice
         "course": "current syllabus",
         "firstExamined": 2006,
         "variants": {r"Early Modern": "Early Modern", r"Later Modern": "Later Modern"},
@@ -163,7 +163,7 @@ SUBJECTS = {
     },
     "physics": {
         "archiveName": r"^Physics$",
-        "fromYear": 2002,  # the previous syllabus, first examined 2002 (as Chemistry)
+        "fromYear": 2001,  # 2001: the last paper before the previous syllabus, kept as Old Course practice (as Chemistry)
         "course": "2025 specification",
         "firstExamined": 2027,
         "labels": {"Deferred": "Deferred sitting"},  # 2022-23 deferred exams, from the Maynooth archive
