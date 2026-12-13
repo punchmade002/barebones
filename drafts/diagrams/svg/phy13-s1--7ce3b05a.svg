@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A periscope tube with two parallel plane mirrors at 45 degrees turning a horizontal ray through two right-angle reflections.">
+<path class="ln" fill="none" d="M290 60 H430 M290 60 V95 M290 165 V400 M430 60 V300 M430 360 V400 M290 400 H430"/>
+<path class="a1" fill="none" d="M320 90 L400 170"/>
+<path class="a1" fill="none" d="M320 290 L400 370"/>
+<path class="a2" fill="none" d="M110 130 H360 V330 H580"/>
+<polygon class="s2" points="232,130 220,125 220,135"/>
+<polygon class="s2" points="360,242 355,230 365,230"/>
+<polygon class="s2" points="552,330 540,325 540,335"/>
+<path class="thin" fill="none" d="M330 130 A30 30 0 0 1 338.8 108.8"/>
+<text x="60" y="68">45° angle</text>
+<path class="lead" d="M122 64 L335 113"/>
+<text x="120" y="168">incident ray</text>
+<path class="lead" d="M170 153 L170 134"/>
+<text x="130" y="250">tube</text>
+<path class="lead" d="M172 246 L288 246"/>
+<text x="480" y="75">upper plane mirror</text>
+<path class="lead" d="M478 78 L398 168"/>
+<text x="480" y="412">lower plane mirror</text>
+<path class="lead" d="M478 406 L398 368"/>
+</svg>

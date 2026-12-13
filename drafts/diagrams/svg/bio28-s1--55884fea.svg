@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 500" role="img" aria-label="A single alveolus with a capillary wrapped around it, showing one-cell-thick walls, a moist lining, red blood cells in plasma, oxygen moving into the blood, carbon dioxide moving into the alveolus and blood flowing from pulmonary artery to pulmonary vein.">
+<path class="fl" fill-rule="evenodd" d="M430,260 A130,130 0 1 1 170,260 A130,130 0 1 1 430,260 Z M420,260 A120,120 0 1 0 180,260 A120,120 0 1 0 420,260 Z"/>
+<circle class="a1" cx="300" cy="260" r="115"/>
+<path class="f2" d="M337,85.9 A178,178 0 0 1 337,434.1 L328.3,393 A136,136 0 0 0 328.3,127 Z"/>
+<path class="ln" d="M337,85.9 A178,178 0 0 1 337,434.1"/>
+<path class="ln" d="M328.3,127 A136,136 0 0 1 328.3,393"/>
+<circle class="f4 thin" cx="420.3" cy="159.1" r="14"/>
+<circle class="thin" cx="420.3" cy="159.1" r="5"/>
+<circle class="f4 thin" cx="453.6" cy="227.4" r="14"/>
+<circle class="thin" cx="453.6" cy="227.4" r="5"/>
+<circle class="f4 thin" cx="450.9" cy="303.3" r="14"/>
+<circle class="thin" cx="450.9" cy="303.3" r="5"/>
+<line class="a1" x1="383" y1="308" x2="429" y2="334.5"/>
+<polygon class="s1" points="436.8,339 426.8,338.4 431.2,330.6"/>
+<line class="a2" x1="401.6" y1="381" x2="367.5" y2="340.4"/>
+<polygon class="s2" points="361.7,333.5 371,337.5 364,343.3"/>
+<path class="ln" d="M338,107.7 A157,157 0 0 1 371.3,120.1"/>
+<polygon class="solid" points="378.5,124 368.5,123.4 372.9,115.6"/>
+<path class="ln" d="M378.5,396 A157,157 0 0 1 344,411"/>
+<polygon class="solid" points="335.3,413 343.1,406.6 345.1,415.4"/>
+<text class="sm" x="365" y="52">Pulmonary artery (deoxygenated)</text>
+<line class="lead" x1="385" y1="57" x2="338" y2="87"/>
+<text class="sm" x="365" y="478">Pulmonary vein (oxygenated)</text>
+<line class="lead" x1="385" y1="469" x2="338" y2="433"/>
+<text class="sm" x="500" y="124">Capillary wall (one cell thick)</text>
+<line class="lead" x1="498" y1="120" x2="421" y2="128"/>
+<text class="sm" x="500" y="188">Plasma</text>
+<line class="lead" x1="498" y1="185" x2="443" y2="191"/>
+<text class="sm" x="500" y="236">Red blood cell</text>
+<line class="lead" x1="498" y1="232" x2="468" y2="228"/>
+<text class="sm" x="500" y="334">O₂ into the blood</text>
+<line class="lead" x1="498" y1="331" x2="440" y2="337"/>
+<text class="sm" x="500" y="412">CO₂ into the alveolus</text>
+<line class="lead" x1="498" y1="408" x2="405" y2="384"/>
+<text class="sm" x="20" y="132">Alveolus wall (one cell thick)</text>
+<line class="lead" x1="100" y1="138" x2="211" y2="171"/>
+<text class="sm" x="20" y="392">Moist lining</text>
+<line class="lead" x1="70" y1="386" x2="200" y2="320"/>
+</svg>

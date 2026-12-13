@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="A semicircular block with a ray entering along a radius to the centre of the flat face at the critical angle, the refracted ray along the flat face and the reflected ray.">
+<path class="fl" d="M220 170 A140 140 0 0 0 500 170 Z"/>
+<path class="dash" fill="none" d="M360 100 V300"/>
+<polygon class="fl" points="214.5,352.6 193.7,333.8 164.3,366.4 185.1,385.2"/>
+<path class="a1" fill="none" d="M204 343 L360 170"/>
+<polygon class="s1" points="232.2,311.9 225.9,326.4 218.5,319.8"/>
+<path class="a3" fill="none" d="M360 170 H570"/>
+<polygon class="s3" points="542,170 530,165 530,175"/>
+<path class="a2" fill="none" d="M360 170 L504 330"/>
+<polygon class="s2" points="496.5,321.6 482.8,313.7 490.2,307.1"/>
+<path class="thin" fill="none" d="M360 156 H374 V170"/>
+<path class="thin" fill="none" d="M360 220 A50 50 0 0 1 326.5 207.1"/>
+<text class="b" x="330" y="240">C</text>
+<text x="338" y="82">normal</text>
+<path class="lead" d="M360 86 L360 100"/>
+<text x="150" y="130">flat face</text>
+<path class="lead" d="M200 134 L250 168"/>
+<text x="50" y="226">semicircular block</text>
+<path class="lead" d="M172 222 L229 218"/>
+<text x="100" y="300">incident ray</text>
+<path class="lead" d="M192 297 L268 272"/>
+<text x="50" y="395">ray box</text>
+<path class="lead" d="M102 391 L172 378"/>
+<text x="545" y="135">refracted ray</text>
+<path class="lead" d="M575 140 L555 168"/>
+<text class="sm" x="560" y="196">r = 90°</text>
+<text x="520" y="285">reflected ray</text>
+<path class="lead" d="M518 281 L462 281"/>
+</svg>

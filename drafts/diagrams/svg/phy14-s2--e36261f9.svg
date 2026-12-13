@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 410" role="img" aria-label="The same beam of parallel Sun rays covers area A on a surface facing the Sun and a larger area on a tilted surface, whose normal makes angle theta with the rays.">
+<rect class="fl" x="40" y="330" width="150" height="14"/>
+<polygon class="fl" points="360,363.6 520,229.3 520,243.3 360,377.6"/>
+<path class="a2" fill="none" d="M70 70 V330 M100 70 V330 M130 70 V330 M160 70 V330"/>
+<path class="a2" fill="none" d="M400 70 V330 M430 70 V304.8 M460 70 V279.7 M490 70 V254.5"/>
+<polygon class="s2" points="70,210 65,198 75,198"/>
+<polygon class="s2" points="100,210 95,198 105,198"/>
+<polygon class="s2" points="130,210 125,198 135,198"/>
+<polygon class="s2" points="160,210 155,198 165,198"/>
+<polygon class="s2" points="400,210 395,198 405,198"/>
+<polygon class="s2" points="430,210 425,198 435,198"/>
+<polygon class="s2" points="460,210 455,198 465,198"/>
+<polygon class="s2" points="490,210 485,198 495,198"/>
+<path class="a1" fill="none" d="M70 330 H160"/>
+<path class="a1" fill="none" d="M400 330 L490 254.5"/>
+<path class="dash" fill="none" d="M400 330 L329.3 245.7"/>
+<path class="thin" fill="none" d="M400 280 A50 50 0 0 0 367.8 291.7"/>
+<text class="b" x="371" y="270">θ</text>
+<text x="200" y="45">parallel rays from the Sun</text>
+<path class="lead" d="M202 50 L162 70"/>
+<text x="40" y="378">surface facing the Sun</text>
+<path class="lead" d="M115 364 L115 345"/>
+<text x="205" y="335">area A</text>
+<path class="lead" d="M203 331 L162 330"/>
+<text x="268" y="240">normal</text>
+<path class="lead" d="M316 242 L328 246"/>
+<text x="545" y="300">larger area</text>
+<path class="lead" d="M543 296 L492 258"/>
+<text x="395" y="398">tilted surface</text>
+<path class="lead" d="M440 384 L440 312"/>
+</svg>

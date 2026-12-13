@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 350" role="img" aria-label="A light ray zigzagging along the core of an optical fibre by total internal reflection at the core-cladding boundary, with the normal, angle of incidence and critical angle marked.">
+<rect class="fl" x="60" y="130" width="600" height="160"/>
+<rect class="f1" x="60" y="170" width="600" height="80"/>
+<rect class="thin" fill="none" x="60" y="170" width="600" height="80"/>
+<path class="dash" fill="none" d="M375 150 V282"/>
+<path class="a2" fill="none" d="M60 210 L105 170 L195 250 L285 170 L375 250 L465 170 L555 250 L600 210"/>
+<polygon class="s2" points="156.7,216 142.2,209.7 148.8,202.3"/>
+<polygon class="s2" points="516.7,216 502.2,209.7 508.8,202.3"/>
+<path class="dash" fill="none" d="M375 250 L411.8 209.1"/>
+<path class="thin" fill="none" d="M375 200 A50 50 0 0 0 337.6 216.8"/>
+<path class="thin" fill="none" d="M375 222 A28 28 0 0 1 393.7 229.2"/>
+<text x="30" y="95">cladding</text>
+<path class="lead" d="M62 100 L80 150"/>
+<text x="170" y="95">core</text>
+<path class="lead" d="M180 100 L152 188"/>
+<text x="225" y="95">angle of incidence</text>
+<path class="lead" d="M352 100 L354 203"/>
+<text x="395" y="65">critical angle</text>
+<path class="lead" d="M392 70 L386 224"/>
+<text x="480" y="95">reflected ray</text>
+<path class="lead" d="M490 100 L433 198"/>
+<text x="352" y="325">normal</text>
+<path class="lead" d="M375 310 L375 284"/>
+</svg>

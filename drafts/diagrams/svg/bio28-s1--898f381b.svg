@@ -1,0 +1,73 @@
+<svg viewBox="0 0 720 570" role="img" aria-label="Front view of the breathing system and chest showing the airway from nasal cavity to bronchioles, lungs, pleural membranes, ribs, intercostal muscles, diaphragm and heart outline, with an enlarged inset of alveoli wrapped in capillaries.">
+<g transform="translate(60,0)">
+<g class="thin">
+<path d="M294,270 C220,256 120,276 92,336"/><path d="M294,302 C220,288 120,308 92,368"/><path d="M294,334 C220,320 120,340 92,400"/><path d="M294,366 C220,352 120,372 92,432"/><path d="M294,398 C220,384 120,404 92,468"/>
+<path d="M306,270 C380,256 480,276 508,336"/><path d="M306,302 C380,288 480,308 508,368"/><path d="M306,334 C380,320 480,340 508,400"/><path d="M306,366 C380,352 480,372 508,432"/><path d="M306,398 C380,384 480,404 508,468"/>
+</g>
+<g class="a2">
+<line x1="109" y1="316" x2="109" y2="344"/><line x1="109" y1="348" x2="109" y2="376"/><line x1="109" y1="380" x2="109" y2="408"/><line x1="109" y1="412" x2="109" y2="440"/>
+<line x1="491" y1="316" x2="491" y2="344"/><line x1="491" y1="348" x2="491" y2="376"/><line x1="491" y1="380" x2="491" y2="408"/><line x1="491" y1="412" x2="491" y2="440"/>
+</g>
+<path class="fl" d="M110,505 C150,445 270,432 300,468 C330,432 450,445 490,505 L490,520 C450,462 330,450 300,486 C270,450 150,462 110,520 Z"/>
+<path class="fl" d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z"/>
+<g transform="translate(600,0) scale(-1,1)"><path class="fl" d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z"/></g>
+<g class="a1">
+<path d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z" transform="translate(296 365) scale(1.03) translate(-296 -365)"/>
+<path d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z" transform="translate(296 365) scale(1.06) translate(-296 -365)"/>
+<g transform="translate(600,0) scale(-1,1)">
+<path d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z" transform="translate(296 365) scale(1.03) translate(-296 -365)"/>
+<path d="M296,258 C250,238 172,252 148,315 C126,375 130,440 138,478 C180,458 250,444 292,462 C300,400 300,320 296,258 Z" transform="translate(296 365) scale(1.06) translate(-296 -365)"/>
+</g>
+</g>
+<g class="thin">
+<path d="M256,306 L236,346 L214,372"/><path d="M236,346 L240,398 L226,426"/><path d="M256,306 L262,358 L252,410"/><path d="M262,358 L275,395"/>
+<path d="M344,306 L364,346 L386,372"/><path d="M364,346 L360,398 L374,426"/><path d="M344,306 L338,358 L348,410"/><path d="M338,358 L325,395"/>
+</g>
+<ellipse class="dash" cx="345" cy="390" rx="40" ry="58" transform="rotate(-25 345 390)"/>
+<ellipse class="fl" cx="300" cy="48" rx="30" ry="20"/>
+<rect class="fl" x="284" y="68" width="32" height="54"/>
+<path class="fl" d="M291,124 C295,110 305,110 309,124 Z"/>
+<path class="fl" d="M288,126 L312,126 L310,158 L290,158 Z"/>
+<rect class="fl" x="288" y="158" width="24" height="90"/>
+<path class="thin" d="M288,164 h24 M288,171 h24 M288,178 h24 M288,185 h24 M288,192 h24 M288,199 h24 M288,206 h24 M288,213 h24 M288,220 h24 M288,227 h24 M288,234 h24 M288,241 h24"/>
+<path class="fl" d="M288,246 L301,256 L262,314 L248,300 Z"/>
+<path class="fl" d="M312,246 L299,256 L338,314 L352,300 Z"/>
+<circle class="dash" cx="420" cy="340" r="14"/>
+</g>
+<text class="sm" x="140" y="54" text-anchor="end">Nasal cavity</text>
+<line class="lead" x1="146" y1="50" x2="329" y2="48"/>
+<text class="sm" x="140" y="104" text-anchor="end">Pharynx</text>
+<line class="lead" x1="146" y1="100" x2="343" y2="100"/>
+<text class="sm" x="140" y="136" text-anchor="end">Epiglottis</text>
+<line class="lead" x1="146" y1="132" x2="353" y2="119"/>
+<text class="sm" x="140" y="168" text-anchor="end">Larynx</text>
+<line class="lead" x1="146" y1="164" x2="348" y2="145"/>
+<text class="sm" x="140" y="202" text-anchor="end">Trachea with</text>
+<text class="sm" x="140" y="217" text-anchor="end">cartilage rings</text>
+<line class="lead" x1="146" y1="210" x2="347" y2="206"/>
+<text class="sm" x="140" y="244" text-anchor="end">Two bronchi</text>
+<line class="lead" x1="146" y1="240" x2="316" y2="298"/>
+<text class="sm" x="140" y="276" text-anchor="end">Pleural membranes</text>
+<line class="lead" x1="146" y1="272" x2="224" y2="278"/>
+<text class="sm" x="140" y="329" text-anchor="end">Lungs</text>
+<line class="lead" x1="146" y1="325" x2="207" y2="328"/>
+<text class="sm" x="140" y="366" text-anchor="end">Bronchioles</text>
+<line class="lead" x1="146" y1="362" x2="272" y2="371"/>
+<text class="sm" x="140" y="398" text-anchor="end">Intercostal muscles</text>
+<line class="lead" x1="146" y1="394" x2="168" y2="394"/>
+<text class="sm" x="140" y="456" text-anchor="end">Ribs</text>
+<line class="lead" x1="146" y1="452" x2="168" y2="443"/>
+<text class="sm" x="585" y="399">Heart (outline)</text>
+<line class="lead" x1="582" y1="395" x2="447" y2="385"/>
+<text class="sm" x="585" y="507">Diaphragm</text>
+<line class="lead" x1="582" y1="503" x2="538" y2="500"/>
+<circle class="thin" cx="630" cy="112" r="86"/>
+<circle class="fl" cx="600" cy="95" r="24"/>
+<circle class="fl" cx="660" cy="95" r="24"/>
+<circle class="fl" cx="630" cy="147" r="24"/>
+<circle class="a4" cx="600" cy="95" r="30"/>
+<circle class="a4" cx="660" cy="95" r="30"/>
+<circle class="a4" cx="630" cy="147" r="30"/>
+<line class="dash" x1="486" y1="327" x2="582" y2="184"/>
+<text class="sm b" x="630" y="222" text-anchor="middle">Alveoli with capillaries</text>
+</svg>

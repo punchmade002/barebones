@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Four small eye ray diagrams: short sight with the image in front of the retina corrected by a diverging lens, and long sight with the image behind the retina corrected by a converging lens.">
+<g transform="translate(10,10)">
+<text class="b" x="0" y="16">Short sight: image in front of retina</text>
+<ellipse class="fl" cx="225" cy="110" rx="95" ry="60"/>
+<path class="a4" fill="none" d="M297.8 71.4 A95 60 0 0 1 297.8 148.6"/>
+<path class="fl" d="M148 85 Q138 110 148 135 Q158 110 148 85 Z"/>
+<path class="a2" fill="none" d="M10 92 H148 L316 116.4"/>
+<path class="a2" fill="none" d="M10 128 H148 L316 103.6"/>
+<circle class="solid" cx="272" cy="110" r="3.5"/>
+<text x="245" y="38">image</text>
+<path class="lead" d="M270 42 L272 106"/>
+<text x="270" y="196">retina</text>
+<path class="lead" d="M300 182 L299 150"/>
+</g>
+<g transform="translate(370,10)">
+<text class="b" x="0" y="16">Corrected by a diverging lens</text>
+<ellipse class="fl" cx="225" cy="110" rx="95" ry="60"/>
+<path class="a4" fill="none" d="M297.8 71.4 A95 60 0 0 1 297.8 148.6"/>
+<path class="fl" d="M148 85 Q138 110 148 135 Q158 110 148 85 Z"/>
+<path class="fl" d="M70 62 H90 Q82 110 90 158 H70 Q78 110 70 62 Z"/>
+<path class="a2" fill="none" d="M10 92 H80 L148 84 L318 110"/>
+<path class="a2" fill="none" d="M10 128 H80 L148 136 L318 110"/>
+<circle class="solid" cx="318" cy="110" r="3.5"/>
+<text x="200" y="38">image on retina</text>
+<path class="lead" d="M300 42 L317 106"/>
+<text x="20" y="196">diverging lens</text>
+<path class="lead" d="M80 182 L80 160"/>
+</g>
+<g transform="translate(10,250)">
+<text class="b" x="0" y="16">Long sight: image behind retina</text>
+<ellipse class="fl" cx="225" cy="110" rx="95" ry="60"/>
+<path class="a4" fill="none" d="M297.8 71.4 A95 60 0 0 1 297.8 148.6"/>
+<path class="fl" d="M148 85 Q138 110 148 135 Q158 110 148 85 Z"/>
+<circle class="solid" cx="10" cy="110" r="3"/>
+<path class="a2" fill="none" d="M10 110 L148 88 L318 108"/>
+<path class="a2" fill="none" d="M10 110 L148 132 L318 112"/>
+<path class="dash" fill="none" d="M318 108 L335 110 M318 112 L335 110"/>
+<circle class="solid" cx="335" cy="110" r="3.5"/>
+<text x="280" y="38">image</text>
+<path class="lead" d="M310 42 L334 105"/>
+<text x="255" y="196">retina</text>
+<path class="lead" d="M290 182 L298 150"/>
+</g>
+<g transform="translate(370,250)">
+<text class="b" x="0" y="16">Corrected by a converging lens</text>
+<ellipse class="fl" cx="225" cy="110" rx="95" ry="60"/>
+<path class="a4" fill="none" d="M297.8 71.4 A95 60 0 0 1 297.8 148.6"/>
+<path class="fl" d="M148 85 Q138 110 148 135 Q158 110 148 85 Z"/>
+<path class="fl" d="M80 65 Q66 110 80 155 Q94 110 80 65 Z"/>
+<circle class="solid" cx="10" cy="110" r="3"/>
+<path class="a2" fill="none" d="M10 110 L80 99 L148 95 L318 110"/>
+<path class="a2" fill="none" d="M10 110 L80 121 L148 125 L318 110"/>
+<circle class="solid" cx="318" cy="110" r="3.5"/>
+<text x="200" y="38">image on retina</text>
+<path class="lead" d="M300 42 L317 106"/>
+<text x="10" y="196">converging lens</text>
+<path class="lead" d="M80 182 L80 158"/>
+</g>
+</svg>
