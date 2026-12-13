@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Transcription: RNA polymerase unwinds a section of DNA and builds an mRNA strand by complementary base pairing along the template strand, moving to the right.">
+<line class="a1" x1="40" y1="250" x2="690" y2="250"/>
+<line class="ln" x1="40" y1="280" x2="250" y2="280"/>
+<path class="ln" d="M250,280 C290,280 300,330 360,330 L410,330 C470,330 480,280 520,280"/>
+<line class="ln" x1="520" y1="280" x2="690" y2="280"/>
+<line class="thin" x1="60" y1="250" x2="60" y2="280"/><line class="thin" x1="90" y1="250" x2="90" y2="280"/>
+<line class="thin" x1="120" y1="250" x2="120" y2="280"/><line class="thin" x1="150" y1="250" x2="150" y2="280"/>
+<line class="thin" x1="180" y1="250" x2="180" y2="280"/><line class="thin" x1="210" y1="250" x2="210" y2="280"/>
+<line class="thin" x1="240" y1="250" x2="240" y2="280"/>
+<line class="thin" x1="530" y1="250" x2="530" y2="280"/><line class="thin" x1="560" y1="250" x2="560" y2="280"/>
+<line class="thin" x1="590" y1="250" x2="590" y2="280"/><line class="thin" x1="620" y1="250" x2="620" y2="280"/>
+<line class="thin" x1="650" y1="250" x2="650" y2="280"/><line class="thin" x1="680" y1="250" x2="680" y2="280"/>
+<ellipse class="f2 thin" cx="400" cy="262" rx="120" ry="90"/>
+<path class="a3" d="M400,210 L310,210 C270,210 250,160 190,150 C150,144 110,150 70,140"/>
+<line class="dash" x1="310" y1="218" x2="310" y2="230"/><line class="dash" x1="340" y1="218" x2="340" y2="230"/>
+<line class="dash" x1="370" y1="218" x2="370" y2="230"/><line class="dash" x1="400" y1="218" x2="400" y2="230"/>
+<rect class="fl" x="302" y="202" width="16" height="16"/><text x="310" y="215" text-anchor="middle" class="sm b">U</text>
+<rect class="fl" x="332" y="202" width="16" height="16"/><text x="340" y="215" text-anchor="middle" class="sm b">G</text>
+<rect class="fl" x="362" y="202" width="16" height="16"/><text x="370" y="215" text-anchor="middle" class="sm b">C</text>
+<rect class="fl" x="392" y="202" width="16" height="16"/><text x="400" y="215" text-anchor="middle" class="sm b">A</text>
+<rect class="fl" x="302" y="230" width="16" height="16"/><text x="310" y="243" text-anchor="middle" class="sm b">A</text>
+<rect class="fl" x="332" y="230" width="16" height="16"/><text x="340" y="243" text-anchor="middle" class="sm b">C</text>
+<rect class="fl" x="362" y="230" width="16" height="16"/><text x="370" y="243" text-anchor="middle" class="sm b">G</text>
+<rect class="fl" x="392" y="230" width="16" height="16"/><text x="400" y="243" text-anchor="middle" class="sm b">T</text>
+<rect class="fl" x="422" y="230" width="16" height="16"/><text x="430" y="243" text-anchor="middle" class="sm b">G</text>
+<rect class="fl" x="452" y="230" width="16" height="16"/><text x="460" y="243" text-anchor="middle" class="sm b">A</text>
+<rect class="f3 thin" x="422" y="192" width="16" height="16"/><text x="430" y="205" text-anchor="middle" class="sm b">C</text>
+<rect class="f3 thin" x="452" y="192" width="16" height="16"/><text x="460" y="205" text-anchor="middle" class="sm b">U</text>
+<text x="40" y="100">mRNA</text>
+<line class="lead" x1="80" y1="106" x2="110" y2="148"/>
+<text x="310" y="84" text-anchor="middle">base pair A–U</text>
+<line class="lead" x1="310" y1="90" x2="310" y2="200"/>
+<text x="550" y="120">free RNA nucleotides</text>
+<line class="lead" x1="546" y1="116" x2="470" y2="196"/>
+<text x="560" y="222" text-anchor="middle">template strand</text>
+<line class="lead" x1="560" y1="228" x2="560" y2="248"/>
+<text x="560" y="352">RNA polymerase</text>
+<line class="lead" x1="556" y1="348" x2="496" y2="318"/>
+<text x="70" y="340">DNA</text>
+<line class="lead" x1="95" y1="328" x2="125" y2="282"/>
+<line class="ln" x1="300" y1="392" x2="494" y2="392"/>
+<polygon class="solid" points="506,392 494,386 494,398"/>
+<text x="400" y="420" text-anchor="middle">direction of movement</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Two equally likely arrangements of a cell with a long homologous pair (R, r) and a short pair (Y, y): arrangement 1 gives gametes RY and ry, arrangement 2 gives Ry and rY.">
+<path class="thin" fill="none" d="M95,46 V38 H625 V46"/>
+<line class="lead" x1="360" y1="38" x2="360" y2="32"/>
+<text x="360" y="26" text-anchor="middle">two equally likely arrangements</text>
+<g class="sm mu" text-anchor="middle"><text x="200" y="68">arrangement 1</text><text x="520" y="68">arrangement 2</text></g>
+<ellipse class="fl" cx="200" cy="185" rx="105" ry="105"/>
+<ellipse class="fl" cx="520" cy="185" rx="105" ry="105"/>
+<g class="dash"><line x1="200" y1="92" x2="200" y2="278"/><line x1="520" y1="92" x2="520" y2="278"/></g>
+<g class="fl">
+<rect x="169" y="100" width="18" height="80" rx="9"/><rect x="213" y="100" width="18" height="80" rx="9"/>
+<rect x="169" y="207" width="18" height="46" rx="9"/><rect x="213" y="207" width="18" height="46" rx="9"/>
+<rect x="489" y="100" width="18" height="80" rx="9"/><rect x="533" y="100" width="18" height="80" rx="9"/>
+<rect x="489" y="207" width="18" height="46" rx="9"/><rect x="533" y="207" width="18" height="46" rx="9"/>
+</g>
+<g class="f1 thin">
+<rect x="169" y="132" width="18" height="16"/><rect x="213" y="132" width="18" height="16"/>
+<rect x="489" y="132" width="18" height="16"/><rect x="533" y="132" width="18" height="16"/>
+</g>
+<g class="f2 thin">
+<rect x="169" y="222" width="18" height="16"/><rect x="213" y="222" width="18" height="16"/>
+<rect x="489" y="222" width="18" height="16"/><rect x="533" y="222" width="18" height="16"/>
+</g>
+<g class="sm b" text-anchor="middle">
+<text x="178" y="144">R</text><text x="222" y="144">r</text><text x="178" y="234">Y</text><text x="222" y="234">y</text>
+<text x="498" y="144">R</text><text x="542" y="144">r</text><text x="498" y="234">y</text><text x="542" y="234">Y</text>
+</g>
+<g class="ln">
+<line x1="170" y1="292" x2="144" y2="318"/><line x1="230" y1="292" x2="256" y2="318"/>
+<line x1="490" y1="292" x2="464" y2="318"/><line x1="550" y1="292" x2="576" y2="318"/>
+</g>
+<g class="solid">
+<polygon points="140,324 143.3,314 150.5,320.5"/><polygon points="260,324 249.5,320.5 256.7,314"/>
+<polygon points="460,324 463.3,314 470.5,320.5"/><polygon points="580,324 569.5,320.5 576.7,314"/>
+</g>
+<g class="fl"><circle cx="130" cy="350" r="24"/><circle cx="270" cy="350" r="24"/><circle cx="450" cy="350" r="24"/><circle cx="590" cy="350" r="24"/></g>
+<g class="b" text-anchor="middle"><text x="130" y="355">RY</text><text x="270" y="355">ry</text><text x="450" y="355">Ry</text><text x="590" y="355">rY</text></g>
+<path class="thin" fill="none" d="M106,388 V396 H614 V388"/>
+<line class="lead" x1="360" y1="396" x2="360" y2="402"/>
+<text x="360" y="420" text-anchor="middle">four gamete types</text>
+<g class="lead"><line x1="310" y1="125" x2="232" y2="125"/><line x1="330" y1="230" x2="232" y2="230"/></g>
+<g text-anchor="middle"><text x="360" y="130">homologous pairs</text><text x="360" y="235">alleles</text></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="A homologous pair of chromosomes: one carries gene A above gene B, the other carries a above b at matching positions, so A and B are linked.">
+<rect class="fl" x="250" y="60" width="36" height="260" rx="18"/>
+<rect class="fl" x="350" y="60" width="36" height="260" rx="18"/>
+<rect class="f1 thin" x="250" y="130" width="36" height="22"/>
+<rect class="f2 thin" x="250" y="220" width="36" height="22"/>
+<rect class="f1 thin" x="350" y="130" width="36" height="22"/>
+<rect class="f2 thin" x="350" y="220" width="36" height="22"/>
+<g class="b" text-anchor="middle"><text x="268" y="147">A</text><text x="268" y="237">B</text><text x="368" y="147">a</text><text x="368" y="237">b</text></g>
+<line class="dash" x1="386" y1="141" x2="440" y2="141"/>
+<line class="lead" x1="440" y1="141" x2="450" y2="141"/>
+<text x="454" y="146">locus</text>
+<path class="thin" fill="none" d="M232,130 H224 V242 H232"/>
+<line class="lead" x1="196" y1="186" x2="224" y2="186"/>
+<text x="190" y="191" text-anchor="end">linked genes</text>
+<path class="thin" fill="none" d="M250,340 V348 H386 V340"/>
+<line class="lead" x1="318" y1="348" x2="318" y2="356"/>
+<text x="318" y="376" text-anchor="middle">homologous chromosomes</text>
+</svg>

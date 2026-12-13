@@ -1,0 +1,25 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="A lawn plate with four discs: three chemical discs each surrounded by a clear zone of inhibition of a different size, and a water control disc with no zone.">
+<path class="f3" fill-rule="evenodd" d="M135,225 a165,165 0 1 0 330,0 a165,165 0 1 0 -330,0 Z M195,165 a45,45 0 1 0 90,0 a45,45 0 1 0 -90,0 Z M332,165 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z M185,285 a55,55 0 1 0 110,0 a55,55 0 1 0 -110,0 Z"/>
+<circle class="ln" cx="300" cy="225" r="165"/>
+<circle class="dash" cx="240" cy="165" r="45"/>
+<circle class="dash" cx="360" cy="165" r="28"/>
+<circle class="dash" cx="240" cy="285" r="55"/>
+<circle class="fl" cx="240" cy="165" r="13"/>
+<circle class="fl" cx="360" cy="165" r="13"/>
+<circle class="fl" cx="240" cy="285" r="13"/>
+<circle class="fl" cx="360" cy="285" r="13"/>
+<text x="118" y="170" text-anchor="end">Chemical A</text>
+<line class="lead" x1="124" y1="165" x2="227" y2="165"/>
+<text x="118" y="290" text-anchor="end">Chemical C</text>
+<line class="lead" x1="124" y1="285" x2="227" y2="285"/>
+<text x="500" y="170">Chemical B</text>
+<line class="lead" x1="494" y1="165" x2="373" y2="165"/>
+<text x="500" y="284">Water (control)</text>
+<text x="500" y="302" class="sm mu">no clear zone</text>
+<line class="lead" x1="494" y1="285" x2="373" y2="285"/>
+<text x="500" y="66">clear zone of inhibition</text>
+<text x="500" y="84" class="sm mu">size differs with the chemical</text>
+<line class="lead" x1="496" y1="72" x2="381" y2="146"/>
+<text x="300" y="436" text-anchor="middle">lawn of bacteria</text>
+<line class="lead" x1="300" y1="422" x2="300" y2="235"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 720 300" role="img" aria-label="Punnett square of the cross XX mother by XY father: mother's egg X, father's sperm X and Y, giving XX female and XY male.">
+<path class="thin" fill="none" d="M300,86 V76 H580 V86"/>
+<line class="lead" x1="440" y1="76" x2="440" y2="68"/>
+<text x="440" y="60" text-anchor="middle">father's sperm</text>
+<rect class="fl" x="300" y="90" width="140" height="44"/>
+<rect class="fl" x="440" y="90" width="140" height="44"/>
+<rect class="fl" x="210" y="140" width="90" height="120"/>
+<rect class="f1 ln" x="300" y="140" width="140" height="120"/>
+<rect class="f2 ln" x="440" y="140" width="140" height="120"/>
+<g class="b" text-anchor="middle" font-size="20">
+<text x="370" y="120">X</text><text x="510" y="120">Y</text><text x="255" y="208">X</text>
+<text x="370" y="196">XX</text><text x="510" y="196">XY</text>
+</g>
+<g text-anchor="middle">
+<text x="370" y="224">female</text><text x="510" y="224">male</text>
+<text x="95" y="205">mother's egg</text>
+</g>
+<line class="lead" x1="150" y1="200" x2="209" y2="200"/>
+</svg>
