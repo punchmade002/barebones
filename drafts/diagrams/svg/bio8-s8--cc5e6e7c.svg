@@ -16,9 +16,9 @@
 <path d="M598,110 V300 a22,22 0 0 0 44,0 V110"/>
 </g>
 <!-- match arch -->
-<path class="dash" fill="none" d="M620,100 Q545,30 470,100"/>
-<polygon class="solid" points="470,104 466,92 478,94"/>
-<text x="545" y="48" text-anchor="middle" class="sm">match the colour</text>
+<path class="dash" fill="none" d="M620,100 Q495,30 370,100"/>
+<polygon class="solid" points="370,104 366,92 378,94"/>
+<text x="495" y="48" text-anchor="middle" class="sm">match the colour</text>
 <!-- labels -->
 <g text-anchor="middle">
 <text x="70" y="352" class="b">0%</text><text x="70" y="372" class="sm mu">blue</text>

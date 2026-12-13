@@ -12,7 +12,8 @@
    "no heat source shown (not required by cue)"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy8-s1--1573a02e": {
   "id": "phy8-s1--1573a02e",
@@ -26,7 +27,8 @@
    "measured: height at 2r is one quarter of height at r; curve stays above the r-axis"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem9-s1--fb471bf4": {
   "id": "chem9-s1--fb471bf4",
@@ -40,7 +42,8 @@
    "light enters from the side and microscope views from above, as in the standard set-up"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio11-s9--e976fa33": {
   "id": "bio11-s9--e976fa33",
@@ -54,7 +57,8 @@
    "none in substance"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio22-s2--5b8ef647": {
   "id": "bio22-s2--5b8ef647",
@@ -69,7 +73,8 @@
    "none in substance"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "geo-option-atmosphere-ocean-s2--6092f149": {
   "id": "geo-option-atmosphere-ocean-s2--6092f149",
@@ -83,7 +88,8 @@
    "both beams have equal width; the right one meets the surface at a low angle over a longer arc"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem17-s3--8de73a35": {
   "id": "chem17-s3--8de73a35",
@@ -97,7 +103,8 @@
    "2CO + 2NO shown adsorbed and giving 2 CO2 + N2, matching the equation"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy17-s1--b90843a0": {
   "id": "phy17-s1--b90843a0",
@@ -111,7 +118,8 @@
    "'bound electrons' leader ends on the atom outline rather than on an electron minus"
   ],
   "verdict": "minor",
-  "reason": "'bound electrons' leader touches the atom edge rather than an electron, and the unlabelled blue arrows in the metal are ambiguous."
+  "reason": "'bound electrons' leader touches the atom edge rather than an electron, and the unlabelled blue arrows in the metal are ambiguous.",
+  "final": "minor"
  },
  "geo-graph-skills-s2--a8d43ae5": {
   "id": "geo-graph-skills-s2--a8d43ae5",
@@ -126,7 +134,9 @@
    "no numeric scale, acceptable for a schematic"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "minor",
+  "adjudication": "male/female split invented (flagged)"
  },
  "phy15-s1--af8b2ea2": {
   "id": "phy15-s1--af8b2ea2",
@@ -141,7 +151,8 @@
    "incident ray in water at larger angle than refracted ray in air, bending towards the normal, consistent with sound slower in air; arrows point along direction of travel"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem17-s1--b8dabd7f": {
   "id": "chem17-s1--b8dabd7f",
@@ -155,7 +166,8 @@
   ],
   "differences": [],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy23-s2--44735d58": {
   "id": "phy23-s2--44735d58",
@@ -172,7 +184,8 @@
    "Poles N and S sit left and right of the coil as in the textbook"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy15-s1--13e8fc95": {
   "id": "phy15-s1--13e8fc95",
@@ -188,7 +201,8 @@
    "No wires to the bell are drawn, which is acceptable for a hanging bell schematic"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio22-s4--d035d55c": {
   "id": "bio22-s4--d035d55c",
@@ -204,7 +218,8 @@
    "Host chromosome is shown shrunken in stage 3, which agrees with the host shutdown in the notes"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio35-s1--0cc8b313": {
   "id": "bio35-s1--0cc8b313",
@@ -217,7 +232,8 @@
   ],
   "differences": [],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy8-s2--ae0bf14f": {
   "id": "phy8-s2--ae0bf14f",
@@ -232,7 +248,8 @@
   ],
   "differences": [],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem3-s1--1bfd1fdb": {
   "id": "chem3-s1--1bfd1fdb",
@@ -245,7 +262,8 @@
    "Burner drawn without air hole or collar, a simplification"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem6-s2--57681429": {
   "id": "chem6-s2--57681429",
@@ -260,7 +278,8 @@
    "The CCl4 dashed bond shows the tetrahedral depth correctly"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio8-s8--cc5e6e7c": {
   "id": "bio8-s8--cc5e6e7c",
@@ -278,7 +297,9 @@
    "The 0.25% yellow looks olive-khaki rather than yellow"
   ],
   "verdict": "minor",
-  "reason": "The match arrow points to the 1% tube while the food extract colour is the 0.5% orange; point it at the matching standard or make it neutral."
+  "reason": "The match arrow points to the 1% tube while the food extract colour is the 0.5% orange; point it at the matching standard or make it neutral.",
+  "final": "wrong",
+  "adjudication": "arrow pointed at the 1% tube though the food colour matches 0.5%; FIXED 2026-12-13"
  },
  "chem25-s4--03ac68d1": {
   "id": "chem25-s4--03ac68d1",
@@ -297,7 +318,8 @@
    "The superscript charge symbols are tiny and the + and δ+ are hard to read"
   ],
   "verdict": "minor",
-  "reason": "The pi-electron curly arrow starts at the end of the C=C bond instead of its centre, so its origin is ambiguous."
+  "reason": "The pi-electron curly arrow starts at the end of the C=C bond instead of its centre, so its origin is ambiguous.",
+  "final": "minor"
  },
  "bio30-s2--95255929": {
   "id": "bio30-s2--95255929",
@@ -321,7 +343,8 @@
    "Single blue arrow crosses root to xylem without separate cortex stage"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-appliances-equipment-s6--9cfe4c32": {
   "id": "hom-appliances-equipment-s6--9cfe4c32",
@@ -338,7 +361,8 @@
    "Transformer is not shown connected to the magnetron (schematic simplification)"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy18-s2--41545c33": {
   "id": "phy18-s2--41545c33",
@@ -355,7 +379,8 @@
    "Lines have no arrows but text says positive to negative and + is correctly on the left wire"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem15-s1--fadc1d10": {
   "id": "chem15-s1--fadc1d10",
@@ -367,7 +392,8 @@
    "Mortar drawn as a bowl on a small base, standard"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "geo-region-continental-s1--e8970a03": {
   "id": "geo-region-continental-s1--e8970a03",
@@ -389,7 +415,9 @@
    "Dots placed at roughly correct latitudes"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "minor",
+  "adjudication": "crude hand-plotted map (flagged)"
  },
  "phy11-s1--bd6a8a33": {
   "id": "phy11-s1--bd6a8a33",
@@ -405,7 +433,9 @@
    "The join of the walls (where heat still conducts, per the notes) is not shown"
   ],
   "verdict": "minor",
-  "reason": "The two walls are drawn open at the top rather than sealed together at the neck, so the vacuum gap appears open to the air."
+  "reason": "The two walls are drawn open at the top rather than sealed together at the neck, so the vacuum gap appears open to the air.",
+  "final": "pass",
+  "adjudication": "checker false alarm: walls are joined at the neck (verified on a crop)"
  },
  "bio31-s6--b4a52e1c": {
   "id": "bio31-s6--b4a52e1c",
@@ -424,7 +454,8 @@
    "None affecting accuracy"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem17-s1--2babd060": {
   "id": "chem17-s1--2babd060",
@@ -440,7 +471,8 @@
    "Both start at the origin and the curves cross once"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "geo-option-atmosphere-ocean-s4--4ad25128": {
   "id": "geo-option-atmosphere-ocean-s4--4ad25128",
@@ -462,7 +494,8 @@
    "Cloud sequence is correct from cirrus down to nimbostratus"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "econ9-s4--92c58e9c": {
   "id": "econ9-s4--92c58e9c",
@@ -479,7 +512,8 @@
    "None"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy25-s2--2527166b": {
   "id": "phy25-s2--2527166b",
@@ -496,7 +530,8 @@
    "none of substance; cathode on battery - side, anode wire to counter then battery + side"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "econ7-s2--50b4ab48": {
   "id": "econ7-s2--50b4ab48",
@@ -514,7 +549,8 @@
    "none"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy13-s1--4858b5c0": {
   "id": "phy13-s1--4858b5c0",
@@ -531,7 +567,8 @@
    "refracted ray about 30 deg vs incident about 50 deg, bends toward normal; reflected angle equals i"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio11-s6--2d5810ee": {
   "id": "bio11-s6--2d5810ee",
@@ -544,7 +581,8 @@
    "none; ratios 1:2:1 correct"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "econ3-s1--4a53711e": {
   "id": "econ3-s1--4a53711e",
@@ -559,7 +597,8 @@
    "B shading also extends under the red curve, but is below the blue Lorenz curve as required"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy22-s1--40928e13": {
   "id": "phy22-s1--40928e13",
@@ -572,7 +611,8 @@
    "none"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio10-s1--13426a96": {
   "id": "bio10-s1--13426a96",
@@ -588,7 +628,8 @@
    "pair labels point at one base rather than the pair; A-T has 2 bonds, C-G has 3, correct"
   ],
   "verdict": "minor",
-  "reason": "Base pair labels' leaders end on a single base (T, G) rather than spanning the pair."
+  "reason": "Base pair labels' leaders end on a single base (T, G) rather than spanning the pair.",
+  "final": "minor"
  },
  "chem22-s1--0bd28661": {
   "id": "chem22-s1--0bd28661",
@@ -602,7 +643,8 @@
    "none"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-home-services-s1--2543f27c": {
   "id": "hom-home-services-s1--2543f27c",
@@ -617,7 +659,8 @@
    "solar thermal not linked to a cylinder, not requested by cue"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio30-s1--c000d624": {
   "id": "bio30-s1--c000d624",
@@ -635,7 +678,8 @@
    "no cambium drawn"
   ],
   "verdict": "minor",
-  "reason": "The xylem leader line ends near the tan (phloem) oval, so it is ambiguous which oval it labels."
+  "reason": "The xylem leader line ends near the tan (phloem) oval, so it is ambiguous which oval it labels.",
+  "final": "minor"
  },
  "bio25-s1--e5a2991e": {
   "id": "bio25-s1--e5a2991e",
@@ -651,7 +695,8 @@
    "Turgid cell shows a thin gap between wall and cytoplasm"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio20-s1--7da48d2c": {
   "id": "bio20-s1--7da48d2c",
@@ -669,7 +714,8 @@
    "Male figure is a separate outline so testes are shown outside the body trunk"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-home-services-s6--b83c2781": {
   "id": "hom-home-services-s6--b83c2781",
@@ -683,7 +729,8 @@
    "Roof is drawn without rafters or wall plates, only a double line, which is acceptable for a schematic"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "geo-glaciation-s1--13ebc92c": {
   "id": "geo-glaciation-s1--13ebc92c",
@@ -696,7 +743,8 @@
    "Fjord drawn as a plain straight-sided slot, which suits a simple plan view"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio25-s3--ca458232": {
   "id": "bio25-s3--ca458232",
@@ -713,7 +761,8 @@
    "Bag is tied at the top only in the first picture, which is fine for a schematic"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio22-s2--11498762": {
   "id": "bio22-s2--11498762",
@@ -728,7 +777,8 @@
    "Bacterium is shown as already gone in stage 4, replaced by enzyme dots and fragments, which is acceptable"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy10-s3--c93d5676": {
   "id": "phy10-s3--c93d5676",
@@ -744,7 +794,8 @@
    "Ice and steam slopes are steeper than water, consistent with lower specific heat capacity"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "econ8-s3--8663a3c3": {
   "id": "econ8-s3--8663a3c3",
@@ -766,7 +817,8 @@
    "P1 and P2 are read off the demand curves above E1 and E2"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy11-s2--25c50597": {
   "id": "phy11-s2--25c50597",
@@ -781,7 +833,8 @@
    "Hot side is red and cold side is blue as expected"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-food-safety-s1--93ec345e": {
   "id": "hom-food-safety-s1--93ec345e",
@@ -796,7 +849,8 @@
    "No bud shown, which is optional"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy14-s2--e36261f9": {
   "id": "phy14-s2--e36261f9",
@@ -813,7 +867,8 @@
    "normal is drawn from the lower end of the surface rather than the middle of the beam, which is only a drawing choice"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio16-s1--e3f399e4": {
   "id": "bio16-s1--e3f399e4",
@@ -830,7 +885,8 @@
    "pink sector has five wedges for four labelled stages; the extra wedge is presumably cytokinesis and is covered only by the 'division' label"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy18-s2--1b3e42aa": {
   "id": "phy18-s2--1b3e42aa",
@@ -843,7 +899,8 @@
    "none; field lines point away from + and towards -"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio7-s4--95291bba": {
   "id": "bio7-s4--95291bba",
@@ -860,7 +917,8 @@
    "bundles are simplified blocks with no cambium, which the cue did not ask for"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-proteins-s1--6847b2e0": {
   "id": "hom-proteins-s1--6847b2e0",
@@ -874,7 +932,8 @@
    "none; the OH from one acid and an H from the other amine are lost as H2O, and the link is C(=O)-NH"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy9-s1--1938c885": {
   "id": "phy9-s1--1938c885",
@@ -890,7 +949,8 @@
    "none; dashed arcs curve the right way for the top and the bottom, and there is no centripetal or centrifugal arrow"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "hom-home-services-s7--871f5158": {
   "id": "hom-home-services-s7--871f5158",
@@ -906,7 +966,8 @@
    "none; arrows run from inside to outside, and the duct passes through the wall to the outside"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "chem10-s1--a44edcf9": {
   "id": "chem10-s1--a44edcf9",
@@ -921,7 +982,8 @@
    "none; counts match the equation"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "phy13-s2--58e004c1": {
   "id": "phy13-s2--58e004c1",
@@ -938,7 +1000,8 @@
    "none; all items are in line at one height"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  },
  "bio33-s1--5284f41d": {
   "id": "bio33-s1--5284f41d",
@@ -953,6 +1016,7 @@
    "spirillum is a 2D wave rather than a helix, as textbooks often draw it"
   ],
   "verdict": "pass",
-  "reason": "ok"
+  "reason": "ok",
+  "final": "pass"
  }
 }

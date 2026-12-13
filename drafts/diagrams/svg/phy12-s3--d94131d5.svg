@@ -1,20 +1,20 @@
-<svg viewBox="0 0 720 440" role="img" aria-label="A vertical tube with a plane mirror at 45 degrees at the top and another at the bottom, sending a ray from the object down the tube to the observer's eye.">
-<path class="ln" d="M300 70 L400 70 L400 400 L300 400 L300 385 M300 335 L300 145 M300 95 L300 70"/>
+<svg viewBox="0 0 720 440" role="img" aria-label="A vertical tube with a plane mirror at 45 degrees at the top and another at the bottom, parallel, sending a ray from the object down the tube and out the other side to the observer's eye.">
+<path class="ln" d="M300 70 L400 70 L400 335 M400 385 L400 400 L300 400 L300 145 M300 95 L300 70"/>
 <line class="ln" x1="325" y1="95" x2="375" y2="145"/>
 <line class="thin" x1="335" y1="105" x2="341" y2="99"/><line class="thin" x1="345" y1="115" x2="351" y2="109"/><line class="thin" x1="355" y1="125" x2="361" y2="119"/><line class="thin" x1="365" y1="135" x2="371" y2="129"/>
-<line class="ln" x1="325" y1="385" x2="375" y2="335"/>
-<line class="thin" x1="335" y1="375" x2="341" y2="381"/><line class="thin" x1="345" y1="365" x2="351" y2="371"/><line class="thin" x1="355" y1="355" x2="361" y2="361"/><line class="thin" x1="365" y1="345" x2="371" y2="351"/>
-<path class="a4" d="M84 120 L350 120 L350 360 L100 360"/>
+<line class="ln" x1="325" y1="335" x2="375" y2="385"/>
+<line class="thin" x1="335" y1="345" x2="329" y2="351"/><line class="thin" x1="345" y1="355" x2="339" y2="361"/><line class="thin" x1="355" y1="365" x2="349" y2="371"/><line class="thin" x1="365" y1="375" x2="359" y2="381"/>
+<path class="a4" d="M84 120 L350 120 L350 360 L612 360"/>
 <polygon class="s4" points="232,114 246,120 232,126"/>
 <polygon class="s4" points="344,236 350,250 356,236"/>
-<polygon class="s4" points="140,354 126,360 140,366"/>
+<polygon class="s4" points="506,354 520,360 506,366"/>
 <line class="a3" x1="60" y1="170" x2="60" y2="125"/>
 <polygon class="s3" points="52,135 60,118 68,135"/>
-<path class="fl" d="M30 360 Q60 335 90 360 Q60 385 30 360 Z"/>
-<circle class="solid" cx="72" cy="360" r="7"/>
+<path class="fl" d="M620 360 Q650 335 680 360 Q650 385 620 360 Z"/>
+<circle class="solid" cx="638" cy="360" r="7"/>
 <text x="110" y="78">incident ray from the object</text><line class="lead" x1="200" y1="84" x2="200" y2="117"/>
 <text x="480" y="125">upper plane mirror</text><line class="lead" x1="476" y1="121" x2="366" y2="136"/>
 <text x="480" y="250">tube</text><line class="lead" x1="476" y1="246" x2="402" y2="246"/>
-<text x="480" y="370">lower plane mirror</text><line class="lead" x1="476" y1="366" x2="366" y2="346"/>
-<text x="60" y="425" text-anchor="middle">observer's eye</text><line class="lead" x1="60" y1="410" x2="60" y2="387"/>
+<text x="440" y="425">lower plane mirror</text><line class="lead" x1="450" y1="410" x2="366" y2="376"/>
+<text x="650" y="425" text-anchor="middle">observer's eye</text><line class="lead" x1="650" y1="410" x2="650" y2="387"/>
 </svg>
