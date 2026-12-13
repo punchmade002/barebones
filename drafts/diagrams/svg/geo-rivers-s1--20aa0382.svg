@@ -1,0 +1,23 @@
+<svg viewBox="0 0 720 340" role="img" aria-label="Plan sequence in three stages: a flood cuts through the neck of a meander, deposition seals off the old bend as an oxbow lake, and the lake fills with silt to become a meander scar.">
+<text x="0" y="24" class="b sm">1. Flood cuts through the neck</text>
+<text x="250" y="24" class="b sm">2. Deposition seals off the bend</text>
+<text x="500" y="24" class="b sm">3. Lake fills with silt</text>
+<g transform="translate(0,70)">
+<path d="M0 230 C40 230 60 210 72 180 C90 130 40 90 80 60 C120 30 175 60 155 110 C142 140 148 190 160 205 C175 225 195 230 220 230" class="a1" fill="none"/>
+<line x1="74" y1="175" x2="148" y2="175" class="a4 dash"/>
+<text x="10" y="170" class="sm">neck</text>
+<line x1="42" y1="166" x2="72" y2="173" class="lead"/>
+</g>
+<g transform="translate(250,70)">
+<path d="M75 168 C90 130 40 90 80 60 C120 30 175 60 155 110 C145 135 148 160 148 168 C140 150 135 125 138 105 C150 75 120 60 100 70 C70 85 100 120 90 150 C86 160 80 165 75 168 Z" class="f1 thin"/>
+<path d="M0 230 C40 230 60 205 74 184 C100 176 125 176 148 184 C160 205 180 230 220 230" class="a1" fill="none"/>
+<text x="68" y="15" class="sm">oxbow lake</text>
+<line x1="110" y1="22" x2="110" y2="40" class="lead"/>
+</g>
+<g transform="translate(500,70)">
+<path d="M75 168 C90 130 40 90 80 60 C120 30 175 60 155 110 C145 135 148 160 148 168 C140 150 135 125 138 105 C150 75 120 60 100 70 C70 85 100 120 90 150 C86 160 80 165 75 168 Z" class="dash" fill="none"/>
+<path d="M0 230 C40 230 60 205 74 184 C100 176 125 176 148 184 C160 205 180 230 220 230" class="a1" fill="none"/>
+<text x="58" y="15" class="sm">meander scar</text>
+<line x1="110" y1="22" x2="110" y2="40" class="lead"/>
+</g>
+</svg>

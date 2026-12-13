@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="The hydrological cycle: water evaporates from the ocean into the atmosphere, falls as precipitation onto the land and returns to the ocean as runoff.">
+<rect x="260" y="40" width="200" height="72" class="fl"/>
+<text x="360" y="82" class="b" text-anchor="middle">Atmosphere</text>
+<rect x="40" y="290" width="200" height="80" class="fl"/>
+<text x="140" y="335" class="b" text-anchor="middle">Ocean</text>
+<rect x="480" y="290" width="200" height="80" class="fl"/>
+<text x="580" y="335" class="b" text-anchor="middle">Land</text>
+<line x1="150" y1="290" x2="281" y2="124" class="a2"/>
+<polygon points="290,112 287.7,123 279.9,116.8" class="s2"/>
+<text x="40" y="200">evaporation</text>
+<text x="40" y="220" class="sm mu">driven by solar energy</text>
+<line x1="430" y1="112" x2="561" y2="278" class="a1"/>
+<polygon points="570,290 567.7,279 559.9,285.2" class="s1"/>
+<text x="540" y="200">precipitation</text>
+<text x="540" y="220" class="sm mu">pulled down by gravity</text>
+<line x1="480" y1="330" x2="254" y2="330" class="a3"/>
+<polygon points="242,330 254,325 254,335" class="s3"/>
+<text x="360" y="318" class="b" text-anchor="middle">runoff</text>
+<text x="360" y="358" class="sm mu" text-anchor="middle">gravity</text>
+<text x="360" y="410" class="sm" text-anchor="middle">Closed system: the total amount of water stays the same</text>
+</svg>

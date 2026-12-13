@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="Energy-level diagram of hydrogen for n = 1 to 6, levels closer together going up, with downward arrows to n = 2 for the four visible lines, to n = 1 for ultraviolet and to n = 3 for infrared.">
+<line x1="25" y1="450" x2="25" y2="22" class="ln"/>
+<polygon points="25,10 20,24 30,24" class="solid"/>
+<text x="38" y="20" class="b">Energy</text>
+<line x1="100" y1="440" x2="400" y2="440" class="ln"/>
+<line x1="100" y1="230" x2="400" y2="230" class="ln"/>
+<line x1="100" y1="150" x2="400" y2="150" class="ln"/>
+<line x1="100" y1="100" x2="400" y2="100" class="ln"/>
+<line x1="100" y1="68" x2="400" y2="68" class="ln"/>
+<line x1="100" y1="48" x2="400" y2="48" class="ln"/>
+<text x="50" y="445">n = 1</text>
+<text x="50" y="235">n = 2</text>
+<text x="50" y="155">n = 3</text>
+<text x="50" y="105">n = 4</text>
+<text x="50" y="73" class="sm">n = 5</text>
+<text x="50" y="53" class="sm">n = 6</text>
+<line x1="130" y1="230" x2="130" y2="428" class="a1"/>
+<polygon points="130,440 125,428 135,428" class="s1"/>
+<line x1="170" y1="150" x2="170" y2="218" class="a3"/>
+<polygon points="170,230 165,218 175,218" class="s3"/>
+<line x1="210" y1="100" x2="210" y2="218" class="a3"/>
+<polygon points="210,230 205,218 215,218" class="s3"/>
+<line x1="250" y1="68" x2="250" y2="218" class="a3"/>
+<polygon points="250,230 245,218 255,218" class="s3"/>
+<line x1="290" y1="48" x2="290" y2="218" class="a3"/>
+<polygon points="290,230 285,218 295,218" class="s3"/>
+<line x1="350" y1="100" x2="350" y2="138" class="a4"/>
+<polygon points="350,150 345,138 355,138" class="s4"/>
+<text x="430" y="132">to n = 3: infrared</text>
+<line x1="426" y1="128" x2="354" y2="128" class="lead"/>
+<text x="430" y="204">four visible lines (to n = 2)</text>
+<line x1="426" y1="200" x2="294" y2="200" class="lead"/>
+<text x="430" y="340">to n = 1: ultraviolet</text>
+<line x1="426" y1="336" x2="134" y2="336" class="lead"/>
+</svg>
