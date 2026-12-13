@@ -52,6 +52,10 @@ const SUBJECTS = [
     blurb: "Leaving Cert Business notes for every strand of the course: stakeholders, the economy, enterprise, management, and informed decisions as a consumer and employee.",
   },
   {
+    id: "accounting", slug: "leaving-cert-accounting", name: "Accounting",
+    blurb: "Leaving Cert Accounting notes with every ledger account and statement laid out in full: final accounts, company and club accounts, cash flow statements, interpretation of accounts, costing and budgets.",
+  },
+  {
     id: "home-economics", slug: "leaving-cert-home-economics", name: "Home Economics",
     blurb: "Leaving Cert Home Economics notes on food science and nutrition, resource management, family and social studies, and the electives.",
   },
@@ -321,7 +325,7 @@ function page(o: {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
-<link rel="stylesheet" href="/seo-pages.css" />
+<link rel="stylesheet" href="/seo-pages.css?v=2" />
 ${jsonLd({ "@context": "https://schema.org", "@graph": [breadcrumbLd(o.crumbs), ...o.ld] })}
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

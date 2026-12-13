@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Sensitivity analysis and decisions (HL) | Leaving Cert Accounting Notes</title>
+<meta name="description" content="Leaving Cert Accounting notes: Sensitivity analysis and decisions (HL). A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/sensitivity-analysis-and-decisions-hl/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/sensitivity-analysis-and-decisions-hl/" />
+<meta property="og:title" content="Sensitivity analysis and decisions (HL) | Leaving Cert Accounting Notes" />
+<meta property="og:description" content="Leaving Cert Accounting notes: Sensitivity analysis and decisions (HL). A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css?v=2" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Accounting",
+     "item": "https://barebones.ie/leaving-cert-accounting/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Marginal Costing and Break-even Analysis",
+     "item": "https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Sensitivity analysis and decisions (HL)",
+     "item": "https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/sensitivity-analysis-and-decisions-hl/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/sensitivity-analysis-and-decisions-hl/#notes",
+   "name": "Sensitivity analysis and decisions (HL): Leaving Cert Accounting notes",
+   "description": "Leaving Cert Accounting notes: Sensitivity analysis and decisions (HL). A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks…",
+   "url": "https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/sensitivity-analysis-and-decisions-hl/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Sensitivity analysis and decisions (HL)"
+   },
+   "teaches": [
+    "Sensitivity analysis (Higher Level only)",
+    "Sensitivity analysis: worked example (Higher Level only)",
+    "Using marginal costing to compare options",
+    "Option 1: lower price and more advertising (worked example)",
+    "Option 2: lease a machine, and the recommendation (worked example)",
+    "Special orders",
+    "Marginal and absorption costing compared",
+    "Marginal costing statement for the comparison (worked example)",
+    "Absorption costing statement for the comparison (worked example)"
+   ],
+   "keywords": "(Higher Level) Sensitivity analysis, Special order, Marginal costing, Absorption costing, Spare capacity",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-accounting/marginal-costing-and-break-even-analysis/#notes"
+   },
+   "dateModified": "2026-12-12",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/accounting/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/accounting/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/accounting/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-accounting/">Accounting</a></li><li><a href="/leaving-cert-accounting/marginal-costing-and-break-even-analysis/">Marginal Costing and Break-even Analysis</a></li><li aria-current="page">Sensitivity analysis and decisions (HL)</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Accounting · Marginal Costing and Break-even Analysis</span>Sensitivity analysis and decisions (HL)</h1>
+        <p class="np-meta">9 sections · 5 key terms · Syllabus 8.10</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#sensitivity-analysis-higher-level-only">Sensitivity analysis (Higher Level only)</a></li><li><a href="#sensitivity-analysis-worked-example-higher-level">Sensitivity analysis: worked example (Higher Level only)</a></li><li><a href="#using-marginal-costing-to-compare-options">Using marginal costing to compare options</a></li><li><a href="#option-1-lower-price-and-more-advertising-worked">Option 1: lower price and more advertising (worked example)</a></li><li><a href="#option-2-lease-a-machine-and-the-recommendation">Option 2: lease a machine, and the recommendation (worked example)</a></li><li><a href="#special-orders">Special orders</a></li><li><a href="#marginal-and-absorption-costing-compared">Marginal and absorption costing compared</a></li><li><a href="#marginal-costing-statement-for-the-comparison">Marginal costing statement for the comparison (worked example)</a></li><li><a href="#absorption-costing-statement-for-the-comparison">Absorption costing statement for the comparison (worked example)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="sensitivity-analysis-higher-level-only">
+      <h2>Sensitivity analysis (Higher Level only)</h2>
+      <p class="np-lead">A budget is only a forecast, and forecasts can be wrong. Sensitivity analysis asks &quot;what if?&quot; about one figure at a time, so management can see which mistakes would hurt profit most. It builds on contribution and the break-even point from the previous subsection.</p>
+      <ul>
+        <li>Sensitivity analysis is also called &quot;what if?&quot; analysis. It is a technique management accountants use to show the effect on break-even and profit of a change in one factor: selling price, sales volume, variable costs or fixed costs.</li>
+        <li>Method: change one factor at a time, keep the others as in the budget, and recalculate the contribution per unit, break-even point and profit. Changing two at once is a different question (an option).</li>
+        <li>Commission or other costs that are a percentage of sales change when the selling price changes, so the contribution per unit must be recalculated with the new commission.</li>
+        <li>Layout: a table of scenarios with the new contribution per unit, break-even point and profit, and the change in profit from the budget.</li>
+        <li>Compare the same percentage change in each factor. The factor whose change moves profit most is the one profit is most sensitive to, and management watches it closely.</li>
+        <li>Uses: management can see how much a forecast can be wrong before a loss results, and can plan ahead for different outcomes.</li>
+        <li>Round the break-even units up to a whole unit in each scenario and label the answer &quot;units&quot;.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="sensitivity-analysis-worked-example-higher-level">
+      <h2>Sensitivity analysis: worked example (Higher Level only)</h2>
+      <p class="np-lead">Business A (sample data) is the firm from the previous subsection: price €20, variable cost €12 a unit (materials and labour €11 plus commission of 5% of the price, €1), fixed costs €48,000, 9,000 units budgeted. Each factor below changes by 10%, one at a time.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Sensitivity analysis: worked example (Higher Level only)"><table><thead><tr><th scope="col">Scenario</th><th scope="col" class="fig">Contribution per unit €</th><th scope="col" class="fig">Break-even (units)</th><th scope="col" class="fig">Profit €</th><th scope="col" class="fig">Change in profit €</th></tr></thead><tbody><tr><td>Budget</td><td class="fig">8.00</td><td class="fig">6,000</td><td class="fig">24,000</td><td class="fig">–</td></tr><tr><td>Selling price +10% (€22; commission 5% of €22 = €1.10)</td><td class="fig">9.90</td><td class="fig">4,849</td><td class="fig">41,100</td><td class="fig">+17,100</td></tr><tr><td>Sales volume −10% (8,100 units)</td><td class="fig">8.00</td><td class="fig">6,000</td><td class="fig">16,800</td><td class="fig">−7,200</td></tr><tr><td>Materials and labour +10% (€12.10; commission stays €1.00)</td><td class="fig">6.90</td><td class="fig">6,957</td><td class="fig">14,100</td><td class="fig">−9,900</td></tr><tr><td>Fixed costs +10% (€52,800)</td><td class="fig">8.00</td><td class="fig">6,600</td><td class="fig">19,200</td><td class="fig">−4,800</td></tr></tbody></table></div>
+      <ul>
+        <li>Price +10%: contribution €22 − (€11 + €1.10) = €9.90. Break-even €48,000 ÷ €9.90 = 4,848.5, rounded up to 4,849 units. Profit 9,000 × €9.90 − €48,000 = €89,100 − €48,000 = €41,100.</li>
+        <li>Volume −10%: profit 8,100 × €8 − €48,000 = €64,800 − €48,000 = €16,800. The contribution per unit and the break-even point are unchanged, because volume changes only the total contribution.</li>
+        <li>Materials and labour +10%: €11 × 1.10 = €12.10, so variable cost is €12.10 + €1.00 = €13.10 and contribution is €20 − €13.10 = €6.90. Break-even €48,000 ÷ €6.90 = 6,956.5, rounded up to 6,957 units. Profit 9,000 × €6.90 − €48,000 = €62,100 − €48,000 = €14,100.</li>
+        <li>Fixed costs +10%: €48,000 × 1.10 = €52,800. Break-even €52,800 ÷ €8 = 6,600 units. Profit €72,000 − €52,800 = €19,200. The contribution per unit is unchanged, because fixed costs aren't part of it.</li>
+        <li>Conclusion: for the same 10% change, a change in selling price moves profit most (+€17,100), so profit is most sensitive to the selling price. Fixed costs move it least (−€4,800). This is what the calculation shows, not a general rule.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-marginal-costing-to-compare-options">
+      <h2>Using marginal costing to compare options</h2>
+      <p class="np-lead">Managers often have to choose between two plans. The fair way is to put each plan into its own marginal costing statement and compare the profits, which is possible because the statement works at any volume, price or cost.</p>
+      <ul>
+        <li>A marginal costing statement for each option shows the profit it would give: sales (new volume × new price), less variable costs (new volume × new variable cost per unit), contribution, less fixed costs (including any new fixed cost), profit.</li>
+        <li>Typical options: reduce the selling price to sell more units (volume up, contribution per unit down); spend more on advertising (fixed cost up); lease new equipment (fixed cost up) that reduces the variable cost per unit.</li>
+        <li>Choose the option with the higher profit, and say by how much it is higher than the other option and than the current budget.</li>
+        <li>A change of price or volume is judged the same way: compare the new total contribution less any new fixed costs with the current profit.</li>
+        <li>An increase in fixed costs (for example more rent or advertising) needs more contribution to cover it. New break-even point = new fixed costs ÷ contribution per unit.</li>
+        <li>The recommendation is a short report to the manager: the option recommended, the profit of each option, the difference, and the reason (higher contribution after the extra fixed costs).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="option-1-lower-price-and-more-advertising-worked">
+      <h2>Option 1: lower price and more advertising (worked example)</h2>
+      <p class="np-lead">Business A (sample data) could reduce the selling price by 10% to €18 and spend an extra €6,000 on advertising, which increases sales volume by 20%. Three things change in the figures: the price falls, the volume rises, and the fixed costs rise by the advertising.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Option 1: lower price and more advertising (worked example)"><table><thead><tr><th scope="col"></th><th scope="col">€</th><th scope="col" class="fig">€</th></tr></thead><tbody><tr><td>Sales (10,800 × €18)</td><td></td><td class="fig">194,400</td></tr><tr><td>Less variable costs (10,800 × €11.90)</td><td></td><td class="fig rule-single">(128,520)</td></tr><tr><td><strong>Contribution</strong></td><td></td><td class="fig"><strong>65,880</strong></td></tr><tr><td>Less fixed costs</td><td></td><td class="fig rule-single">(54,000)</td></tr><tr><td><strong>Profit</strong></td><td></td><td class="fig rule-double"><strong>11,880</strong></td></tr></tbody></table></div>
+      <ul>
+        <li>W1 Volume = 9,000 × 1.20 = 10,800 units. Sales = 10,800 × €18 = €194,400.</li>
+        <li>W2 Commission stays 5% of the price, so it falls to €0.90 and variable cost is €11 + €0.90 = €11.90 a unit. Variable costs = 10,800 × €11.90 = €128,520.</li>
+        <li>W3 Contribution = €194,400 − €128,520 = €65,880.</li>
+        <li>W4 Fixed costs = €48,000 + €6,000 advertising = €54,000, leaving a profit of €11,880.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="option-2-lease-a-machine-and-the-recommendation">
+      <h2>Option 2: lease a machine, and the recommendation (worked example)</h2>
+      <p class="np-lead">The other choice for Business A (sample data) is to lease a new machine for €9,000 a year, which is a fixed cost, and which reduces the variable cost by €2 a unit, to €10. Sales stay at 9,000 units at €20.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Option 2: lease a machine, and the recommendation (worked example)"><table><thead><tr><th scope="col"></th><th scope="col">€</th><th scope="col" class="fig">€</th></tr></thead><tbody><tr><td>Sales (9,000 × €20)</td><td></td><td class="fig">180,000</td></tr><tr><td>Less variable costs (9,000 × €10)</td><td></td><td class="fig rule-single">(90,000)</td></tr><tr><td><strong>Contribution</strong></td><td></td><td class="fig"><strong>90,000</strong></td></tr><tr><td>Less fixed costs</td><td></td><td class="fig rule-single">(57,000)</td></tr><tr><td><strong>Profit</strong></td><td></td><td class="fig rule-double"><strong>33,000</strong></td></tr></tbody></table></div>
+      <ul>
+        <li>W1 Sales are unchanged: 9,000 × €20 = €180,000. Variable costs = 9,000 × €10 = €90,000, so contribution is €90,000.</li>
+        <li>W2 Fixed costs = €48,000 + €9,000 lease = €57,000, so profit is €90,000 − €57,000 = €33,000.</li>
+        <li>Recommendation: choose Option 2. Its profit of €33,000 is €21,120 greater than Option 1 (€11,880) and €9,000 greater than the current budgeted profit of €24,000.</li>
+        <li>Option 1 would reduce profit by €12,120 below the budget. Option 2 wins because its extra contribution is more than the extra fixed cost it brings.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 16 flashcards on Sensitivity analysis and decisions (HL) are waiting in the app.</div><a class="btn btn-dark" href="/app/accounting/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="special-orders">
+      <h2>Special orders</h2>
+      <p class="np-lead">Sometimes a customer offers to buy extra units at a price below the normal one. A firm with unused capacity does not need to cover its whole cost per unit to gain from the order, because the fixed costs are paid for whether or not the order is taken.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Special orders"><table><thead><tr><th scope="col"></th><th scope="col">€</th><th scope="col" class="fig">€</th></tr></thead><tbody><tr><td>Sales of the order (1,000 × €15)</td><td></td><td class="fig">15,000</td></tr><tr><td>Less variable costs (1,000 × €11)</td><td></td><td class="fig rule-single">(11,000)</td></tr><tr><td><strong>Extra contribution = extra profit</strong></td><td></td><td class="fig rule-double"><strong>4,000</strong></td></tr></tbody></table></div>
+      <ul>
+        <li>If a firm has spare capacity and a customer offers to buy extra units at a lower price, accept if the price is more than the variable cost per unit. The extra contribution adds to profit because the fixed costs are already covered.</li>
+        <li>A special order is judged on contribution, not on the full cost per unit. The full cost includes fixed costs that don't change if the order is taken.</li>
+        <li>Points to consider (general judgement): whether there is spare capacity, and whether the order is at a price that existing customers will find out about.</li>
+        <li>Worked example for Business A (sample data): 1,000 extra units are offered at €15 a unit. The order is made direct, with no sales commission, so variable cost is €11 a unit. Fixed costs do not change.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="marginal-and-absorption-costing-compared">
+      <h2>Marginal and absorption costing compared</h2>
+      <p class="np-lead">The two methods differ in one thing: what they do with fixed production overhead (the fixed costs of making the goods). That one difference changes how unsold stock is valued, and so the profit.</p>
+      <ul>
+        <li>Marginal costing values stock at variable production cost only. Fixed production overhead is treated as a cost of the period and charged in full against that period's profit. It is not ignored.</li>
+        <li>Absorption costing values stock at the full production cost, including a share of the fixed production overhead. So a share of the fixed overhead is carried forward in the closing stock.</li>
+        <li>When stock rises (output is greater than sales), closing stock is valued higher under absorption costing, so absorption profit is higher than marginal profit. The profit difference equals the fixed overhead carried in the closing stock.</li>
+        <li>When production equals sales (no change in stock), the two methods give the same profit. When stock falls, the reverse of the rising-stock case is true.</li>
+        <li>Closing stock as a fraction of production: if 2,000 of the 10,000 units made are unsold, closing stock = 20% of the production cost under each method.</li>
+        <li>For the financial accounts, use absorption costing, because it agrees with standard accounting practice and matches costs to revenues. Marginal costing is used for internal decisions (contribution, break-even, options) because it separates fixed and variable cost.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="marginal-costing-statement-for-the-comparison">
+      <h2>Marginal costing statement for the comparison (worked example)</h2>
+      <p class="np-lead">Sample data for a year: 10,000 units made and 8,000 sold at €10 each. Materials are €2 a unit made, labour €1.50 a unit made, variable overhead €0.50 a unit made, and fixed production overhead is €20,000. Closing stock is 2,000 units, 20% of the units made.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Marginal costing statement for the comparison (worked example)"><table><thead><tr><th scope="col"></th><th scope="col" class="fig">€</th><th scope="col" class="fig">€</th></tr></thead><tbody><tr><td>Sales (8,000 × €10)</td><td class="fig"></td><td class="fig">80,000</td></tr><tr><td>Materials (10,000 × €2)</td><td class="fig">20,000</td><td class="fig"></td></tr><tr><td>Labour (10,000 × €1.50)</td><td class="fig">15,000</td><td class="fig"></td></tr><tr><td>Variable overhead (10,000 × €0.50)</td><td class="fig rule-single">5,000</td><td class="fig"></td></tr><tr><td>Variable production cost</td><td class="fig">40,000</td><td class="fig"></td></tr><tr><td>Less closing stock (20% of €40,000)</td><td class="fig rule-single">(8,000)</td><td class="fig"></td></tr><tr><td>Variable cost of sales</td><td class="fig"></td><td class="fig rule-single">(32,000)</td></tr><tr><td><strong>Contribution</strong></td><td class="fig"></td><td class="fig"><strong>48,000</strong></td></tr><tr><td>Less fixed costs</td><td class="fig"></td><td class="fig rule-single">(20,000)</td></tr><tr><td><strong>Profit</strong></td><td class="fig"></td><td class="fig rule-double"><strong>28,000</strong></td></tr></tbody></table></div>
+      <ul>
+        <li>W1 Variable production cost = €20,000 + €15,000 + €5,000 = €40,000 for the 10,000 units made.</li>
+        <li>W2 Closing stock is valued at variable cost only: 20% of €40,000 = €8,000.</li>
+        <li>W3 Variable cost of sales = €40,000 − €8,000 = €32,000, so contribution is €80,000 − €32,000 = €48,000.</li>
+        <li>W4 All €20,000 of fixed overhead is charged against the year, leaving a profit of €28,000.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="absorption-costing-statement-for-the-comparison">
+      <h2>Absorption costing statement for the comparison (worked example)</h2>
+      <p class="np-lead">This uses the same data as the marginal statement: 10,000 units made, 8,000 sold. The difference is that the fixed production overhead is added into the cost of the units made, so the closing stock carries a share of it.</p>
+      <div class="acct-table" role="region" tabindex="0" aria-label="Absorption costing statement for the comparison (worked example)"><table><thead><tr><th scope="col"></th><th scope="col" class="fig">€</th><th scope="col" class="fig">€</th></tr></thead><tbody><tr><td>Sales (8,000 × €10)</td><td class="fig"></td><td class="fig">80,000</td></tr><tr><td>Materials (10,000 × €2)</td><td class="fig">20,000</td><td class="fig"></td></tr><tr><td>Labour (10,000 × €1.50)</td><td class="fig">15,000</td><td class="fig"></td></tr><tr><td>Variable overhead (10,000 × €0.50)</td><td class="fig">5,000</td><td class="fig"></td></tr><tr><td>Fixed production overhead</td><td class="fig rule-single">20,000</td><td class="fig"></td></tr><tr><td>Production cost</td><td class="fig">60,000</td><td class="fig"></td></tr><tr><td>Less closing stock (20% of €60,000)</td><td class="fig rule-single">(12,000)</td><td class="fig"></td></tr><tr><td>Cost of sales</td><td class="fig"></td><td class="fig rule-single">(48,000)</td></tr><tr><td><strong>Profit</strong></td><td class="fig"></td><td class="fig rule-double"><strong>32,000</strong></td></tr></tbody></table></div>
+      <ul>
+        <li>W1 Production cost = €20,000 + €15,000 + €5,000 + €20,000 fixed overhead = €60,000.</li>
+        <li>W2 Closing stock at full cost = 20% of €60,000 = €12,000. Cost of sales = €60,000 − €12,000 = €48,000, so profit is €80,000 − €48,000 = €32,000.</li>
+        <li>Closing stock is €8,000 under marginal costing and €12,000 under absorption costing, a difference of €4,000. The profit difference is also €4,000 (€32,000 − €28,000).</li>
+        <li>The €4,000 is 20% of the €20,000 fixed overhead: the share carried forward in the closing stock under absorption costing. Under marginal costing all €20,000 is charged against the year.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>(Higher Level) Sensitivity analysis</dt><dd>&quot;What if?&quot; analysis: a technique showing the effect on break-even and profit of a change in one factor, such as selling price, sales volume, variable costs or fixed costs.</dd></div>
+        <div><dt>Special order</dt><dd>An offer for extra units at a lower price; with spare capacity it is accepted if the price is more than the variable cost per unit.</dd></div>
+        <div><dt>Marginal costing</dt><dd>A method that values stock at variable production cost only and charges fixed production overhead in full against the period's profit.</dd></div>
+        <div><dt>Absorption costing</dt><dd>A method that values stock at full production cost, including a share of fixed production overhead, which is carried forward in closing stock.</dd></div>
+        <div><dt>Spare capacity</dt><dd>Unused ability to produce more, so extra units can be made without any increase in fixed costs.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(Higher Level) Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units, giving a budgeted profit of €24,000. What is meant by sensitivity analysis? Show its effect for Business B by changing, one at a time and each by 10%, (i) the selling price to €33 (variable cost stays €18), (ii) sales volume to 7,200 units, (iii) fixed costs to €79,200. Calculate for each the contribution per unit, break-even point (units) and profit.</p><span class="np-marks">8 marks</span></li>
+        <li><p>Business B sells one product at €30 a unit. Variable cost is €18 a unit, fixed costs are €72,000 and budgeted sales are 8,000 units. Business B is considering two options. Option A: reduce the selling price to €28, which increases sales volume by 25%. Option B: spend an extra €8,000 on advertising, which increases sales volume by 10% at the present price. Prepare a marginal costing statement for each option and write a brief recommendation.</p><span class="np-marks">14 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/accounting/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-accounting/marginal-costing-and-break-even-analysis/contribution-break-even-and-margin-of-safety/"><span>Previous</span>Contribution, break-even and margin of safety</a>
+      <a class="next" href="/leaving-cert-accounting/budgets-and-the-master-budget/"><span>Next chapter</span>Budgets and the Master Budget</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-accounting/marginal-costing-and-break-even-analysis/">Marginal Costing and Break-even Analysis</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-accounting/marginal-costing-and-break-even-analysis/contribution-break-even-and-margin-of-safety/">Contribution, break-even and margin of safety</a></li>
+          <li aria-current="page"><span>Sensitivity analysis and decisions (HL)</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>16 flashcards</strong> for this section and <strong>10 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/accounting/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Marginal Costing and Break-even Analysis.</h2>
+        <p>Reading is step one. In the app, Marginal Costing and Break-even Analysis becomes 37 flashcards and 10 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Accounting students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/accounting/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/accounting/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/accounting/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-accounting/">Accounting notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/accounting/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>
