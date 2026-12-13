@@ -2,10 +2,12 @@
 <polygon class="fl" points="360,20 550,210 360,400 170,210"/>
 <polygon class="fl" points="298,87 348,137 332,153 282,103"/>
 <polygon class="f1" points="316,125 348,137 332,153 304,125"/>
-<polygon class="solid" points="352,160 357,170 347,170"/>
-<polygon class="solid" points="368,195 373,205 363,205"/>
-<polygon class="solid" points="330,165 335,175 325,175"/>
-<polygon class="solid" points="316,205 321,215 311,215"/>
+<line class="dash" x1="342" y1="152" x2="392" y2="248"/>
+<line class="dash" x1="338" y1="152" x2="300" y2="236"/>
+<polygon class="solid" points="395,260 389,248 401,248"/>
+<polygon class="solid" points="298,250 292,238 304,238"/>
+<polygon class="solid" points="360,196 356,188 364,188"/>
+<polygon class="solid" points="318,198 314,190 322,190"/>
 <rect class="fl" x="250" y="262" width="80" height="22" rx="3"/>
 <line class="thin" x1="262" y1="268" x2="318" y2="268"/>
 <rect class="fl" x="350" y="268" width="25" height="26" rx="3"/>
