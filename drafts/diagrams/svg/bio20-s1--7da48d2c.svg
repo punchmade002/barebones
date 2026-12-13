@@ -1,0 +1,38 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Two outlines of the human body showing the position of the pituitary, thyroid, parathyroids, adrenals, pancreas, ovaries and testes.">
+<g transform="translate(300,50)">
+<circle class="fl" cx="0" cy="35" r="24"/>
+<path class="fl" d="M-10 70 L-58 82 Q-72 90 -72 110 L-76 210 L-60 212 L-52 130 L-48 200 Q-50 240 -46 250 L-44 420 L-14 420 L-12 275 L0 264 L12 275 L14 420 L44 420 L46 250 Q50 240 48 200 L52 130 L60 212 L76 210 L72 110 Q72 90 58 82 L10 70 Z"/>
+<circle class="a1 f1" cx="0" cy="30" r="4"/>
+<ellipse class="a2 f2" cx="-8" cy="72" rx="6" ry="9"/>
+<ellipse class="a2 f2" cx="8" cy="72" rx="6" ry="9"/>
+<circle class="s4" cx="-9" cy="64" r="2.2"/>
+<circle class="s4" cx="9" cy="64" r="2.2"/>
+<circle class="s4" cx="-9" cy="80" r="2.2"/>
+<circle class="s4" cx="9" cy="80" r="2.2"/>
+<path class="a4 f4" d="M-28 146 L-16 146 L-22 134 Z"/>
+<path class="a4 f4" d="M16 146 L28 146 L22 134 Z"/>
+<ellipse class="a3 f3" cx="-2" cy="168" rx="26" ry="6"/>
+<ellipse class="a1 f1" cx="-17" cy="205" rx="7" ry="5"/>
+<ellipse class="a1 f1" cx="17" cy="205" rx="7" ry="5"/>
+</g>
+<g transform="translate(560,50)">
+<circle class="fl" cx="0" cy="35" r="24"/>
+<path class="fl" d="M-10 70 L-58 82 Q-72 90 -72 110 L-76 210 L-60 212 L-52 130 L-48 200 Q-50 240 -46 250 L-44 420 L-14 420 L-12 275 L0 264 L12 275 L14 420 L44 420 L46 250 Q50 240 48 200 L52 130 L60 212 L76 210 L72 110 Q72 90 58 82 L10 70 Z"/>
+<ellipse class="a4 f4" cx="-5" cy="284" rx="4.5" ry="7"/>
+<ellipse class="a4 f4" cx="5" cy="284" rx="4.5" ry="7"/>
+</g>
+<text x="200" y="85" text-anchor="end">pituitary</text>
+<line class="lead" x1="206" y1="82" x2="296" y2="80"/>
+<text x="200" y="130" text-anchor="end">thyroid</text>
+<line class="lead" x1="206" y1="127" x2="291" y2="122"/>
+<text x="400" y="100">parathyroids</text>
+<line class="lead" x1="396" y1="97" x2="310" y2="113"/>
+<text x="400" y="196">adrenals</text>
+<line class="lead" x1="396" y1="192" x2="324" y2="190"/>
+<text x="400" y="226">pancreas</text>
+<line class="lead" x1="396" y1="223" x2="326" y2="218"/>
+<text x="400" y="262">ovaries</text>
+<line class="lead" x1="396" y1="259" x2="324" y2="255"/>
+<text x="650" y="338">testes</text>
+<line class="lead" x1="646" y1="335" x2="566" y2="334"/>
+</svg>

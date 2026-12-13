@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Graph of binding energy per nucleon against nucleon number, rising steeply to a peak at iron-56 and falling slowly to uranium-235, with fusion on the left and fission on the right.">
+<line class="ln" x1="90" y1="380" x2="90" y2="36"/>
+<polygon class="solid" points="90,28 85,42 95,42"/>
+<line class="ln" x1="90" y1="380" x2="656" y2="380"/>
+<polygon class="solid" points="664,380 650,375 650,385"/>
+<g class="thin"><line x1="86" y1="314" x2="90" y2="314"/><line x1="86" y1="248" x2="90" y2="248"/><line x1="86" y1="182" x2="90" y2="182"/><line x1="86" y1="116" x2="90" y2="116"/><line x1="86" y1="50" x2="90" y2="50"/>
+<line x1="200" y1="380" x2="200" y2="384"/><line x1="310" y1="380" x2="310" y2="384"/><line x1="420" y1="380" x2="420" y2="384"/><line x1="530" y1="380" x2="530" y2="384"/></g>
+<g class="sm" text-anchor="end"><text x="80" y="318">2</text><text x="80" y="252">4</text><text x="80" y="186">6</text><text x="80" y="120">8</text><text x="80" y="54">10</text></g>
+<g class="sm" text-anchor="middle"><text x="200" y="400">50</text><text x="310" y="400">100</text><text x="420" y="400">150</text><text x="530" y="400">200</text></g>
+<g class="dash"><line x1="90" y1="345" x2="93" y2="345"/><line x1="90" y1="146" x2="99" y2="146"/><line x1="90" y1="90" x2="213" y2="90"/><line x1="90" y1="129" x2="607" y2="129"/>
+<line x1="99" y1="146" x2="99" y2="380"/><line x1="213" y1="90" x2="213" y2="380"/><line x1="607" y1="129" x2="607" y2="380"/></g>
+<path class="a1" fill="none" d="M91 380 C94 340 96 200 99 146 C120 110 170 90 213 90 C300 90 450 110 607 129"/>
+<g class="solid"><circle cx="93" cy="345" r="4"/><circle cx="99" cy="146" r="4"/><circle cx="213" cy="90" r="4"/><circle cx="607" cy="129" r="4"/></g>
+<text x="150" y="352">²H (about 1.1)</text>
+<line class="lead" x1="148" y1="347" x2="99" y2="345"/>
+<text x="150" y="205">⁴He (about 7.1)</text>
+<line class="lead" x1="148" y1="199" x2="102" y2="150"/>
+<text x="213" y="60" text-anchor="middle">⁵⁶Fe (peak, about 8.8)</text>
+<line class="lead" x1="213" y1="66" x2="213" y2="85"/>
+<text x="607" y="90" text-anchor="middle">²³⁵U (about 7.6)</text>
+<line class="lead" x1="607" y1="96" x2="607" y2="124"/>
+<text class="b" x="115" y="283">fusion releases energy</text>
+<line class="a3" x1="120" y1="300" x2="205" y2="300"/>
+<polygon class="s3" points="217,300 203,295 203,305"/>
+<text class="b" x="590" y="283" text-anchor="end">fission releases energy</text>
+<line class="a2" x1="580" y1="300" x2="490" y2="300"/>
+<polygon class="s2" points="478,300 492,295 492,305"/>
+<text x="375" y="436" text-anchor="middle">Nucleon number A</text>
+<text x="28" y="210" text-anchor="middle" transform="rotate(-90 28 210)">Binding energy per nucleon (MeV)</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 510" role="img" aria-label="A person standing on the equator of the rotating Earth, with weight mg towards the centre and the normal reaction N outwards, and the Earth's axis and direction of rotation marked.">
+<circle class="fl" cx="260" cy="270" r="150"/>
+<ellipse class="dash" cx="260" cy="270" rx="150" ry="28" fill="none"/>
+<line class="ln" x1="260" y1="70" x2="260" y2="470"/>
+<path class="a1" fill="none" d="M215 92 A45 12 0 0 0 305 92"/>
+<polygon class="s1" points="305,83 298,94 312,94"/>
+<g transform="rotate(90 410 270)">
+<circle class="ln" cx="410" cy="222" r="8"/>
+<line class="ln" x1="410" y1="230" x2="410" y2="252"/>
+<line class="ln" x1="410" y1="252" x2="404" y2="270"/>
+<line class="ln" x1="410" y1="252" x2="416" y2="270"/>
+<line class="ln" x1="410" y1="238" x2="400" y2="248"/>
+<line class="ln" x1="410" y1="238" x2="420" y2="248"/>
+</g>
+<line class="a4" x1="438" y1="270" x2="352" y2="270"/>
+<polygon class="s4" points="342,270 354,264 354,276"/>
+<line class="a3" x1="438" y1="270" x2="520" y2="270"/>
+<polygon class="s3" points="530,270 518,264 518,276"/>
+<circle class="solid" cx="438" cy="270" r="3"/>
+<text class="b" x="392" y="294" text-anchor="middle">weight mg</text>
+<text class="b" x="540" y="275">normal reaction N</text>
+<text x="478" y="212">person</text>
+<line class="lead" x1="474" y1="216" x2="460" y2="262"/>
+<text x="335" y="58">direction of rotation</text>
+<line class="lead" x1="333" y1="64" x2="302" y2="88"/>
+<text x="305" y="490">Earth's axis</text>
+<line class="lead" x1="301" y1="484" x2="264" y2="460"/>
+</svg>

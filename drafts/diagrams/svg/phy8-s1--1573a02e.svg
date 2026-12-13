@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Graph of gravitational force F against distance r: a decreasing curve that never reaches the r-axis, with F marked at r and F/4 at 2r.">
+<line class="ln" x1="90" y1="380" x2="90" y2="36"/>
+<polygon class="solid" points="90,28 85,42 95,42"/>
+<line class="ln" x1="90" y1="380" x2="656" y2="380"/>
+<polygon class="solid" points="664,380 650,375 650,385"/>
+<g class="dash"><line x1="90" y1="230" x2="240" y2="230"/><line x1="240" y1="230" x2="240" y2="380"/><line x1="90" y1="342.5" x2="390" y2="342.5"/><line x1="390" y1="342.5" x2="390" y2="380"/></g>
+<path class="a1" fill="none" d="M195 74 C210 161 225 200 240 230 C256.7 263.3 273.3 281.5 290 295.6 C323.3 323.7 356.7 334.2 390 342.5 C470 362.5 550 365 630 368.4"/>
+<g class="solid"><circle cx="240" cy="230" r="4.5"/><circle cx="390" cy="342.5" r="4.5"/></g>
+<text x="80" y="235" text-anchor="end">F</text>
+<text x="80" y="347" text-anchor="end">F/4</text>
+<text x="240" y="400" text-anchor="middle">r</text>
+<text x="390" y="400" text-anchor="middle">2r</text>
+<text x="375" y="432" text-anchor="middle">r (m)</text>
+<text x="28" y="210" text-anchor="middle" transform="rotate(-90 28 210)">F (N)</text>
+</svg>

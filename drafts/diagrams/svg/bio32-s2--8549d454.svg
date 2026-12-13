@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 340" role="img" aria-label="Plan view of a belt transect running from a hedge into open grassland, with a tape measure and quadrats every 2 metres and distances from the hedge labelled.">
+<rect class="f3" x="40" y="130" width="80" height="140" rx="16"/>
+<rect class="a3" fill="none" x="40" y="130" width="80" height="140" rx="16"/>
+<line class="ln" x1="120" y1="200" x2="610" y2="200"/>
+<rect class="fl" x="180" y="175" width="50" height="50"/>
+<rect class="fl" x="265" y="175" width="50" height="50"/>
+<rect class="fl" x="350" y="175" width="50" height="50"/>
+<rect class="fl" x="435" y="175" width="50" height="50"/>
+<rect class="fl" x="520" y="175" width="50" height="50"/>
+<line class="ln" x1="205" y1="200" x2="205" y2="200"/>
+<line class="dash" x1="120" y1="200" x2="120" y2="252"/>
+<line class="dash" x1="205" y1="225" x2="205" y2="252"/>
+<line class="dash" x1="290" y1="225" x2="290" y2="252"/>
+<line class="dash" x1="375" y1="225" x2="375" y2="252"/>
+<line class="dash" x1="460" y1="225" x2="460" y2="252"/>
+<line class="dash" x1="545" y1="225" x2="545" y2="252"/>
+<text class="sm" x="120" y="270" text-anchor="middle">0 m</text>
+<text class="sm" x="205" y="270" text-anchor="middle">2 m</text>
+<text class="sm" x="290" y="270" text-anchor="middle">4 m</text>
+<text class="sm" x="375" y="270" text-anchor="middle">6 m</text>
+<text class="sm" x="460" y="270" text-anchor="middle">8 m</text>
+<text class="sm" x="545" y="270" text-anchor="middle">10 m</text>
+<text class="sm mu" x="330" y="300" text-anchor="middle">Distance from the hedge</text>
+<text x="40" y="100">hedge</text><line class="lead" x1="70" y1="106" x2="70" y2="130"/>
+<text x="270" y="100">quadrat</text><line class="lead" x1="310" y1="106" x2="365" y2="175"/>
+<text class="mu" x="420" y="100">open grassland</text>
+<text x="545" y="100">tape measure</text><line class="lead" x1="595" y1="106" x2="595" y2="200"/>
+</svg>

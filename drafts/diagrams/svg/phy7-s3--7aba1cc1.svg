@@ -1,0 +1,19 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="Graph of v squared against h: five points on a best-fit straight line through the origin, just below a dashed line of gradient 2g.">
+<line class="ln" x1="90" y1="380" x2="90" y2="26"/>
+<polygon class="solid" points="90,18 85,32 95,32"/>
+<line class="ln" x1="90" y1="380" x2="656" y2="380"/>
+<polygon class="solid" points="664,380 650,375 650,385"/>
+<g class="thin"><line x1="86" y1="324" x2="90" y2="324"/><line x1="86" y1="268" x2="90" y2="268"/><line x1="86" y1="212" x2="90" y2="212"/><line x1="86" y1="156" x2="90" y2="156"/><line x1="86" y1="100" x2="90" y2="100"/><line x1="86" y1="44" x2="90" y2="44"/>
+<line x1="180" y1="380" x2="180" y2="384"/><line x1="270" y1="380" x2="270" y2="384"/><line x1="360" y1="380" x2="360" y2="384"/><line x1="450" y1="380" x2="450" y2="384"/><line x1="540" y1="380" x2="540" y2="384"/></g>
+<g class="sm" text-anchor="end"><text x="80" y="328">1</text><text x="80" y="272">2</text><text x="80" y="216">3</text><text x="80" y="160">4</text><text x="80" y="104">5</text><text x="80" y="48">6</text></g>
+<g class="sm" text-anchor="middle"><text x="180" y="400">0.05</text><text x="270" y="400">0.10</text><text x="360" y="400">0.15</text><text x="450" y="400">0.20</text><text x="540" y="400">0.25</text></g>
+<line class="dash" x1="90" y1="380" x2="594" y2="72.7"/>
+<line class="a1" x1="90" y1="380" x2="576" y2="100.3"/>
+<g class="solid"><circle cx="180" cy="328.5" r="4"/><circle cx="270" cy="276.4" r="4"/><circle cx="360" cy="223.8" r="4"/><circle cx="450" cy="171.7" r="4"/><circle cx="540" cy="121.3" r="4"/></g>
+<text x="590" y="130">best-fit line</text>
+<line class="lead" x1="588" y1="124" x2="576" y2="104"/>
+<text x="610" y="56">gradient 2g</text>
+<line class="lead" x1="608" y1="60" x2="596" y2="71"/>
+<text x="375" y="432" text-anchor="middle">h (m)</text>
+<text x="28" y="210" text-anchor="middle" transform="rotate(-90 28 210)">v² (m² s⁻²)</text>
+</svg>

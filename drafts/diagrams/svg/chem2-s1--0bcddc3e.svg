@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A Bohr atom: a central nucleus with three circular electron shells and electrons on the shells.">
+<circle class="thin" fill="none" cx="330" cy="220" r="60"/>
+<circle class="thin" fill="none" cx="330" cy="220" r="110"/>
+<circle class="thin" fill="none" cx="330" cy="220" r="160"/>
+<circle class="fl a1" cx="330" cy="220" r="24"/>
+<g class="s1">
+<circle cx="372.4" cy="177.6" r="6"/><circle cx="287.6" cy="262.4" r="6"/>
+<circle cx="431.6" cy="177.9" r="6"/><circle cx="231.6" cy="177.9" r="6"/><circle cx="431.6" cy="262.1" r="6"/><circle cx="231.6" cy="262.1" r="6"/>
+<circle cx="372.1" cy="118.4" r="6"/><circle cx="287.9" cy="118.4" r="6"/><circle cx="372.1" cy="321.6" r="6"/><circle cx="287.9" cy="321.6" r="6"/>
+<circle cx="468.6" cy="140" r="6"/>
+</g>
+<line class="lead" x1="515" y1="220" x2="356" y2="220"/>
+<text x="522" y="218">nucleus</text><text class="sm mu" x="522" y="236">(central mass)</text>
+<line class="lead" x1="515" y1="104" x2="474" y2="137"/>
+<text x="522" y="104">electrons</text>
+<line class="lead" x1="156" y1="70" x2="217" y2="107"/>
+<text x="150" y="68" text-anchor="end">electron shell(s)</text><text class="sm mu" x="150" y="86" text-anchor="end">(energy levels)</text>
+</svg>

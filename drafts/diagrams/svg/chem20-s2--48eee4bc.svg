@@ -1,0 +1,16 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Two BOD bottles: an open bottle for the initial dissolved oxygen measurement and a completely filled, sealed bottle kept in the dark at 20 degrees C for five days.">
+<path class="f1" d="M170 130 V160 C150 165 140 175 140 190 V320 Q140 335 155 335 H225 Q240 335 240 320 V190 C240 175 230 165 210 160 V130 Z"/>
+<path class="ln" fill="none" d="M170 100 V160 C150 165 140 175 140 190 V320 Q140 335 155 335 H225 Q240 335 240 320 V190 C240 175 230 165 210 160 V100"/>
+<g transform="translate(340 0)">
+<path class="f1" d="M170 100 V160 C150 165 140 175 140 190 V320 Q140 335 155 335 H225 Q240 335 240 320 V190 C240 175 230 165 210 160 V100 Z"/>
+<path class="ln" fill="none" d="M170 100 V160 C150 165 140 175 140 190 V320 Q140 335 155 335 H225 Q240 335 240 320 V190 C240 175 230 165 210 160 V100"/>
+<polygon class="fl" points="162,72 218,72 211,102 169,102"/>
+</g>
+<text class="b" x="190" y="30" text-anchor="middle">Initial bottle</text>
+<text class="b" x="530" y="30" text-anchor="middle">Incubation bottle</text>
+<text x="190" y="372" text-anchor="middle">Measure the dissolved</text>
+<text x="190" y="392" text-anchor="middle">oxygen at the start</text>
+<text x="530" y="372" text-anchor="middle">Filled completely and sealed</text>
+<text x="530" y="392" text-anchor="middle">In the dark at 20 °C</text>
+<text x="530" y="412" text-anchor="middle">for five days</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 720 320" role="img" aria-label="A soap ion: a long zig-zag hydrophobic tail joined to a circled COO minus hydrophilic head, with a separate sodium ion.">
+<polyline class="ln" fill="none" points="60,230 90,190 120,230 150,190 180,230 210,190 240,230 270,190 300,230 330,190 360,230 390,190 420,230 450,230"/>
+<circle class="fl a2" cx="490" cy="230" r="40"/>
+<text class="b" x="490" y="235" text-anchor="middle">–COO⁻</text>
+<circle class="fl" cx="620" cy="230" r="22"/>
+<text class="b" x="620" y="235" text-anchor="middle">Na⁺</text>
+<line class="lead" x1="210" y1="140" x2="210" y2="186"/>
+<text x="210" y="130" text-anchor="middle">hydrophobic tail</text>
+<line class="lead" x1="490" y1="140" x2="490" y2="188"/>
+<text x="490" y="130" text-anchor="middle">hydrophilic head</text>
+</svg>

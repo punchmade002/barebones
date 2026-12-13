@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Section through a pitfall trap: a jar sunk in the soil with its rim level with the surface, a flat stone cover raised on small supports, bait at the bottom and animals inside.">
+<path class="fl" d="M100 200 H270 V330 H370 V200 H520 V400 H100 Z"/>
+<path class="ln" fill="none" d="M270 200 V330 H370 V200"/>
+<rect class="fl" x="248" y="176" width="12" height="24"/>
+<rect class="fl" x="380" y="176" width="12" height="24"/>
+<rect class="fl" x="235" y="160" width="170" height="16" rx="3"/>
+<circle class="f2 thin" cx="320" cy="320" r="8"/>
+<g class="thin">
+<ellipse class="fl" cx="292" cy="321" rx="8" ry="4"/>
+<line x1="288" y1="317" x2="286" y2="312"/><line x1="292" y1="317" x2="292" y2="312"/><line x1="296" y1="317" x2="298" y2="312"/>
+<line x1="288" y1="325" x2="286" y2="330"/><line x1="292" y1="325" x2="292" y2="330"/><line x1="296" y1="325" x2="298" y2="330"/>
+<ellipse class="fl" cx="350" cy="308" rx="8" ry="4"/>
+<line x1="346" y1="304" x2="344" y2="299"/><line x1="350" y1="304" x2="350" y2="299"/><line x1="354" y1="304" x2="356" y2="299"/>
+<line x1="346" y1="312" x2="344" y2="317"/><line x1="350" y1="312" x2="350" y2="317"/><line x1="354" y1="312" x2="356" y2="317"/>
+</g>
+<text x="30" y="120">soil surface</text><line class="lead" x1="80" y1="128" x2="150" y2="200"/>
+<text x="470" y="130">cover</text><line class="lead" x1="475" y1="136" x2="405" y2="166"/>
+<text x="560" y="270">jar</text><line class="lead" x1="555" y1="266" x2="370" y2="266"/>
+<text x="560" y="345">bait</text><line class="lead" x1="555" y1="341" x2="326" y2="323"/>
+</svg>

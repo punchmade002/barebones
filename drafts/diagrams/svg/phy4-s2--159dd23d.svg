@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Speed against time for a falling object: the curve starts at the origin with gradient g, its gradient decreases and it levels off at the terminal velocity.">
+<line class="ln" x1="90" y1="380" x2="90" y2="36"/>
+<polygon class="solid" points="90,28 85,42 95,42"/>
+<line class="ln" x1="90" y1="380" x2="656" y2="380"/>
+<polygon class="solid" points="664,380 650,375 650,385"/>
+<line class="dash" x1="90" y1="120" x2="650" y2="120"/>
+<line class="dash" x1="90" y1="380" x2="240" y2="120"/>
+<path class="a1" fill="none" d="M90 380 C140 293 190 247.5 240 215.6 C340 151.8 440 141.6 540 133 C573 130 607 128 640 126.6"/>
+<text x="100" y="170">gradient = g</text>
+<line class="lead" x1="190" y1="166" x2="212" y2="170"/>
+<text x="620" y="96" text-anchor="middle">terminal velocity</text>
+<line class="lead" x1="620" y1="102" x2="620" y2="119"/>
+<text x="375" y="424" text-anchor="middle">Time (s)</text>
+<text x="28" y="210" text-anchor="middle" transform="rotate(-90 28 210)">Speed (m s⁻¹)</text>
+</svg>
