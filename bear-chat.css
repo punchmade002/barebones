@@ -488,8 +488,8 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 
 /* ── Lesson motion: diagrams that move the way the science does ── */
 .bl-vis .w, .bl-vis .s, .bl-vis .sap, .bl-vis .liq, .bl-vis .shrink, .bl-vis .animal { transform-box: fill-box; transform-origin: center; }
-.bl-vis .w:not(.trav):not(.bead), .bl-vis .s { animation: bl-jig-a 1.9s ease-in-out infinite alternate; }
-.bl-vis .w:not(.trav):not(.bead):nth-of-type(2n), .bl-vis .s:nth-of-type(2n) { animation-name: bl-jig-b; animation-duration: 2.3s; }
+.bl-vis .w:not(.trav):not(.bead), .bl-vis .s:not(.trav) { animation: bl-jig-a 1.9s ease-in-out infinite alternate; }
+.bl-vis .w:not(.trav):not(.bead):nth-of-type(2n), .bl-vis .s:not(.trav):nth-of-type(2n) { animation-name: bl-jig-b; animation-duration: 2.3s; }
 .bl-vis .w:not(.trav):not(.bead):nth-of-type(3n) { animation-duration: 1.6s; animation-direction: alternate-reverse; }
 @keyframes bl-jig-a { from { transform: translate(-1px, 0.6px); } to { transform: translate(1.2px, -0.8px); } }
 @keyframes bl-jig-b { from { transform: translate(0.8px, 1px) rotate(-6deg); } to { transform: translate(-1px, -1px) rotate(6deg); } }

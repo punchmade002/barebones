@@ -209,7 +209,7 @@
     ${T(10, 16, "Diffusion", "t", "start")}${T(310, 16, "many → few · no energy", "t m", "end")}
     <rect class="box" x="10" y="24" width="300" height="58" rx="10"/>
     ${[[28, 40], [52, 40], [76, 40], [100, 40], [40, 66], [64, 66], [88, 66]].map(([x, y]) => S(x, y, 7)).join("")}${S(238, 40, 7)}${S(284, 66, 7)}
-    ${A(124, 53, 206, 53, "arr-ink")}${P("s", 112, 40, 250, 40, 0)}${P("s", 100, 66, 240, 66, 1.3)}
+    ${A(124, 53, 206, 53, "arr-ink")}${P("s", 124, 40, 264, 40, 0)}${P("s", 112, 66, 256, 66, 1.3)}
 
     ${T(10, 98, "Osmosis", "t", "start")}${T(310, 98, "water only · across a membrane · no energy", "t m", "end")}
     <rect class="box" x="10" y="106" width="300" height="58" rx="10"/><line class="mem" x1="160" y1="106" x2="160" y2="164"/>

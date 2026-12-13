@@ -7,7 +7,7 @@
   const LESSONS = {
     "biology-osmosis": {
       subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 50,
-      files: ["./lessons/biology-osmosis-visuals.js?v=8", "./lessons/biology-osmosis.js?v=8"],
+      files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=10"],
     },
   };
 
