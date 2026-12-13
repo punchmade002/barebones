@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 390" role="img" aria-label="Long profile of a rejuvenated river showing the old graded section, the new graded section and the knickpoint where they meet.">
+<line x1="80" y1="330" x2="680" y2="330" class="ln"/>
+<polygon points="688,330 676,324 676,336" class="solid"/>
+<line x1="80" y1="330" x2="80" y2="40" class="ln"/>
+<polygon points="80,32 74,44 86,44" class="solid"/>
+<text x="380" y="365" text-anchor="middle">Distance from source</text>
+<text x="30" y="185" text-anchor="middle" transform="rotate(-90 30 185)">Height</text>
+<path d="M100,80 C180,150 300,180 400,190" class="a1" fill="none"/>
+<path d="M400,190 C415,255 470,285 640,290" class="a3" fill="none"/>
+<circle cx="400" cy="190" r="5" class="solid"/>
+<line x1="306" y1="122" x2="306" y2="171" class="lead"/>
+<text x="250" y="115">Old graded section</text>
+<line x1="448" y1="152" x2="404" y2="186" class="lead"/>
+<text x="452" y="150">Knickpoint</text>
+<line x1="526" y1="233" x2="466" y2="260" class="lead"/>
+<text x="530" y="237">New graded section</text>
+</svg>

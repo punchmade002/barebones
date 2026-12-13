@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 430" role="img" aria-label="Burgess concentric zone model: rings around a central CBD, then the zone of transition, residential land and the commuter zone.">
+<circle cx="360" cy="215" r="185" class="f3 thin"/>
+<circle cx="360" cy="215" r="130" class="f1 thin"/>
+<circle cx="360" cy="215" r="75" class="f2 thin"/>
+<circle cx="360" cy="215" r="28" class="f4 thin"/>
+<circle cx="360" cy="215" r="3" class="solid"/>
+<line x1="363" y1="215" x2="560" y2="215" class="lead"/>
+<line x1="397" y1="178" x2="560" y2="178" class="lead"/>
+<line x1="432" y1="143" x2="560" y2="143" class="lead"/>
+<line x1="471" y1="104" x2="560" y2="104" class="lead"/>
+<text x="568" y="219">CBD</text>
+<text x="568" y="182">Zone of transition</text>
+<text x="568" y="147">Residential</text>
+<text x="568" y="108">Commuter zone</text>
+</svg>

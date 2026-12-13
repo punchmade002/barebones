@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 340" role="img" aria-label="Particle diagram of 2H₂ + O₂ → 2H₂O showing four hydrogen atoms and two oxygen atoms before and after the reaction.">
+<g class="thin f1"><circle cx="70" cy="150" r="10"/><circle cx="91" cy="150" r="10"/><circle cx="130" cy="150" r="10"/><circle cx="151" cy="150" r="10"/>
+<circle cx="448" cy="165" r="10"/><circle cx="486" cy="165" r="10"/><circle cx="548" cy="165" r="10"/><circle cx="586" cy="165" r="10"/></g>
+<g class="thin f4"><circle cx="230" cy="150" r="14"/><circle cx="258" cy="150" r="14"/><circle cx="467" cy="150" r="14"/><circle cx="567" cy="150" r="14"/></g>
+<g class="sm" text-anchor="middle"><text x="70" y="154">H</text><text x="91" y="154">H</text><text x="130" y="154">H</text><text x="151" y="154">H</text>
+<text x="230" y="154">O</text><text x="258" y="154">O</text><text x="467" y="154">O</text><text x="567" y="154">O</text>
+<text x="448" y="169">H</text><text x="486" y="169">H</text><text x="548" y="169">H</text><text x="586" y="169">H</text></g>
+<text x="181" y="155" text-anchor="middle">+</text>
+<line class="ln" x1="300" y1="150" x2="372" y2="150"/><polygon class="solid" points="382,150 372,144 372,156"/>
+<text x="110" y="215" text-anchor="middle">2H₂</text>
+<text x="244" y="215" text-anchor="middle">O₂</text>
+<text x="517" y="215" text-anchor="middle">2H₂O</text>
+<text class="b" x="175" y="262" text-anchor="middle">Before: 4 H atoms, 2 O atoms</text>
+<text class="b" x="517" y="262" text-anchor="middle">After: 4 H atoms, 2 O atoms</text>
+<circle class="thin f1" cx="270" cy="304" r="10"/><text class="sm" x="287" y="308">= hydrogen atom</text>
+<circle class="thin f4" cx="420" cy="304" r="12"/><text class="sm" x="440" y="308">= oxygen atom</text>
+</svg>

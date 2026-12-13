@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="A gel electrophoresis gel with wells at the negative electrode, lanes for a ladder, crime scene and three suspects, and one suspect matching the crime scene.">
+<line class="ln" x1="160" y1="44" x2="560" y2="44"/>
+<line class="ln" x1="160" y1="424" x2="560" y2="424"/>
+<text x="572" y="49">− negative electrode</text>
+<text x="572" y="429">+ positive electrode</text>
+<rect class="fl" x="160" y="90" width="400" height="310"/>
+<g class="sm" text-anchor="middle">
+<text x="220" y="80">Ladder</text><text x="282" y="80">Crime scene</text><text x="370" y="80">Suspect 1</text><text x="430" y="80">Suspect 2</text><text x="500" y="80">Suspect 3</text>
+</g>
+<rect class="thin" x="202" y="98" width="36" height="12" fill="none"/>
+<rect class="thin" x="272" y="98" width="36" height="12" fill="none"/>
+<rect class="thin" x="342" y="98" width="36" height="12" fill="none"/>
+<rect class="thin" x="412" y="98" width="36" height="12" fill="none"/>
+<rect class="thin" x="482" y="98" width="36" height="12" fill="none"/>
+<g class="solid">
+<rect x="205" y="125" width="30" height="5"/><rect x="205" y="155" width="30" height="5"/><rect x="205" y="190" width="30" height="5"/><rect x="205" y="230" width="30" height="5"/><rect x="205" y="280" width="30" height="5"/><rect x="205" y="335" width="30" height="5"/>
+<rect x="415" y="140" width="30" height="5"/><rect x="415" y="190" width="30" height="5"/><rect x="415" y="260" width="30" height="5"/>
+<rect x="485" y="170" width="30" height="5"/><rect x="485" y="245" width="30" height="5"/><rect x="485" y="330" width="30" height="5"/>
+</g>
+<g class="s3">
+<rect x="275" y="150" width="30" height="5"/><rect x="275" y="215" width="30" height="5"/><rect x="275" y="300" width="30" height="5"/>
+<rect x="345" y="150" width="30" height="5"/><rect x="345" y="215" width="30" height="5"/><rect x="345" y="300" width="30" height="5"/>
+</g>
+<line class="dash" x1="306" y1="152" x2="344" y2="152"/><line class="dash" x1="306" y1="217" x2="344" y2="217"/><line class="dash" x1="306" y1="302" x2="344" y2="302"/>
+<text class="sm" x="325" y="375" text-anchor="middle">Bands match</text>
+<text x="140" y="107" text-anchor="end">Wells</text>
+<line class="lead" x1="144" y1="104" x2="201" y2="104"/>
+<text x="580" y="250">Band</text>
+<line class="lead" x1="576" y1="247" x2="518" y2="248"/>
+<line class="ln" x1="135" y1="125" x2="135" y2="378"/><polygon class="solid" points="135,386 130,377 140,377"/>
+<text class="sm" x="124" y="330" text-anchor="end">Shorter fragments</text>
+<text class="sm" x="124" y="346" text-anchor="end">travel further</text>
+</svg>

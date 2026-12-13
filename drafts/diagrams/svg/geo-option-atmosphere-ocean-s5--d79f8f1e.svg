@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 330" role="img" aria-label="Simplified world map showing the main climate regions as belts of latitude: polar, cool temperate, warm temperate, dry and tropical.">
+<rect x="20" y="50" width="500" height="33" class="fl"/>
+<rect x="20" y="83" width="500" height="29" class="f1"/>
+<rect x="20" y="112" width="500" height="21" class="f3"/>
+<rect x="20" y="133" width="500" height="21" class="f2"/>
+<rect x="20" y="154" width="500" height="42" class="f4"/>
+<rect x="20" y="196" width="500" height="21" class="f2"/>
+<rect x="20" y="217" width="500" height="21" class="f3"/>
+<rect x="20" y="238" width="500" height="29" class="f1"/>
+<rect x="20" y="267" width="500" height="33" class="fl"/>
+<rect x="20" y="50" width="500" height="250" class="thin" fill="none"/>
+<path d="M50,80 L120,70 L170,85 L195,100 L160,125 L150,150 L120,160 L95,130 L60,100 Z" class="ln" fill="none"/>
+<ellipse cx="215" cy="65" rx="15" ry="12" class="ln" fill="none"/>
+<path d="M165,160 L210,165 L230,185 L210,215 L190,250 L180,250 L175,200 L160,175 Z" class="ln" fill="none"/>
+<path d="M262,100 L275,80 L330,72 L430,75 L510,85 L515,110 L490,130 L460,150 L430,160 L410,170 L390,150 L360,150 L340,140 L300,135 L270,130 Z" class="ln" fill="none"/>
+<path d="M255,135 L300,128 L335,150 L340,175 L320,215 L300,225 L290,200 L275,175 L252,160 Z" class="ln" fill="none"/>
+<path d="M430,200 L470,192 L485,215 L460,230 L435,222 Z" class="ln" fill="none"/>
+<line x1="505" y1="66" x2="540" y2="66" class="lead"/>
+<line x1="505" y1="97" x2="540" y2="97" class="lead"/>
+<line x1="505" y1="122" x2="540" y2="122" class="lead"/>
+<line x1="505" y1="143" x2="540" y2="143" class="lead"/>
+<line x1="505" y1="175" x2="540" y2="175" class="lead"/>
+<text x="548" y="70">Polar</text>
+<text x="548" y="101">Cool temperate</text>
+<text x="548" y="126">Warm temperate</text>
+<text x="548" y="147">Dry</text>
+<text x="548" y="179">Tropical</text>
+<text x="20" y="318" class="sm mu">Simplified: climate belts follow latitude, then change with sea, currents and relief.</text>
+</svg>

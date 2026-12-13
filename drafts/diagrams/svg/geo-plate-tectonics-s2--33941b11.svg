@@ -1,0 +1,24 @@
+<svg viewBox="0 0 720 350" role="img" aria-label="Plan view of a mid-ocean ridge with symmetrical stripes of normal and reversed magnetism on both sides and arrows showing movement away from the ridge.">
+<rect x="195" y="85" width="330" height="210" class="thin" fill="none"/>
+<rect x="195" y="85" width="40" height="210" class="f1 thin"/>
+<rect x="235" y="85" width="30" height="210" class="f2 thin"/>
+<rect x="265" y="85" width="40" height="210" class="f1 thin"/>
+<rect x="305" y="85" width="30" height="210" class="f2 thin"/>
+<rect x="335" y="85" width="50" height="210" class="f1 thin"/>
+<rect x="385" y="85" width="30" height="210" class="f2 thin"/>
+<rect x="415" y="85" width="40" height="210" class="f1 thin"/>
+<rect x="455" y="85" width="30" height="210" class="f2 thin"/>
+<rect x="485" y="85" width="40" height="210" class="f1 thin"/>
+<line x1="360" y1="85" x2="360" y2="295" class="a4"/>
+<line x1="340" y1="62" x2="215" y2="62" class="ln"/>
+<polygon points="207,62 219,56 219,68" class="solid"/>
+<line x1="380" y1="62" x2="505" y2="62" class="ln"/>
+<polygon points="513,62 501,56 501,68" class="solid"/>
+<text x="360" y="32" text-anchor="middle">Movement away from ridge</text>
+<line x1="556" y1="185" x2="508" y2="185" class="lead"/>
+<text x="562" y="190">Normal magnetism</text>
+<line x1="470" y1="296" x2="470" y2="316" class="lead"/>
+<text x="440" y="334">Reversed magnetism</text>
+<line x1="360" y1="296" x2="360" y2="316" class="lead"/>
+<text x="360" y="334" text-anchor="middle">Ridge</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 300" role="img" aria-label="Two glucose rings joining to make maltose by condensation, which removes water, and splitting back by hydrolysis, which adds water.">
+<polygon class="fl" points="70,116 99.4,133 99.4,167 70,184 40.6,167 40.6,133"/>
+<polygon class="fl" points="200,116 229.4,133 229.4,167 200,184 170.6,167 170.6,133"/>
+<text x="103" y="154">OH</text>
+<text x="142" y="154">HO</text>
+<text x="70" y="212" text-anchor="middle">glucose</text>
+<text x="200" y="212" text-anchor="middle">glucose</text>
+<line class="ln" x1="270" y1="140" x2="422" y2="140"/><polygon class="solid" points="432,140 422,134 422,146"/>
+<text x="351" y="126" text-anchor="middle">condensation</text>
+<text class="sm" x="351" y="162" text-anchor="middle">H₂O removed</text>
+<line class="ln" x1="432" y1="190" x2="280" y2="190"/><polygon class="solid" points="270,190 280,184 280,196"/>
+<text class="sm" x="351" y="182" text-anchor="middle">H₂O added</text>
+<text x="351" y="216" text-anchor="middle">hydrolysis</text>
+<polygon class="fl" points="490,116 519.4,133 519.4,167 490,184 460.6,167 460.6,133"/>
+<polygon class="fl" points="600,116 629.4,133 629.4,167 600,184 570.6,167 570.6,133"/>
+<line class="ln" x1="519.4" y1="150" x2="537" y2="150"/>
+<line class="ln" x1="553" y1="150" x2="570.6" y2="150"/>
+<text x="545" y="155" text-anchor="middle">O</text>
+<text x="490" y="212" text-anchor="middle">glucose</text>
+<text x="600" y="212" text-anchor="middle">glucose</text>
+<text class="b" x="545" y="262" text-anchor="middle">maltose = glucose + glucose</text>
+</svg>

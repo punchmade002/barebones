@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 370" role="img" aria-label="Pie chart of the four soil components of a good loam: mineral matter 45%, organic matter 5%, water 25% and air 25%.">
+<path d="M260,200 L260,90 A110,110 0 0 1 294,304.6 Z" class="f4 thin"/>
+<path d="M260,200 L294,304.6 A110,110 0 0 1 260,310 Z" class="f2 thin"/>
+<path d="M260,200 L260,310 A110,110 0 0 1 150,200 Z" class="f1 thin"/>
+<path d="M260,200 L150,200 A110,110 0 0 1 260,90 Z" class="f3 thin"/>
+<line x1="370" y1="183" x2="470" y2="183" class="lead"/>
+<line x1="279" y1="309" x2="470" y2="331" class="lead"/>
+<line x1="183" y1="277" x2="105" y2="297" class="lead"/>
+<line x1="183" y1="123" x2="105" y2="103" class="lead"/>
+<text x="478" y="187">Mineral matter 45%</text>
+<text x="478" y="335">Organic matter 5%</text>
+<text x="100" y="301" text-anchor="end">Water 25%</text>
+<text x="100" y="107" text-anchor="end">Air 25%</text>
+<text x="360" y="30" class="sm mu" text-anchor="middle">Typical good loam, by volume</text>
+</svg>
