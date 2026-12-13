@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Organisation chart: shareholders, board of directors and managing director in a chain of command, with the finance, production, marketing and human resources departments below.">
+<g class="ln">
+<path d="M360 80 L360 120"/><path d="M360 170 L360 210"/><path d="M360 260 L360 300"/>
+<path d="M90 300 L630 300"/>
+<path d="M90 300 L90 340"/><path d="M270 300 L270 340"/><path d="M450 300 L450 340"/><path d="M630 300 L630 340"/>
+</g>
+<g class="fl">
+<rect x="270" y="30" width="180" height="50" rx="8"/>
+<rect x="270" y="120" width="180" height="50" rx="8"/>
+<rect x="270" y="210" width="180" height="50" rx="8"/>
+<rect x="15" y="340" width="150" height="50" rx="8"/>
+<rect x="195" y="340" width="150" height="50" rx="8"/>
+<rect x="375" y="340" width="150" height="50" rx="8"/>
+<rect x="555" y="340" width="150" height="50" rx="8"/>
+</g>
+<g class="b" text-anchor="middle">
+<text x="360" y="60">Shareholders</text>
+<text x="360" y="150">Board of directors</text>
+<text x="360" y="240">Managing director</text>
+<text x="90" y="370">Finance</text>
+<text x="270" y="370">Production</text>
+<text x="450" y="370">Marketing</text>
+<text x="630" y="370">Human resources</text>
+</g>
+<text class="sm mu" x="15" y="294">Departments</text>
+</svg>
