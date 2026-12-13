@@ -8,6 +8,7 @@
     "biology-osmosis": {
       subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 50,
       files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=12"],
+        audio: "./lessons/audio/biology-osmosis/manifest.js?v=1", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
   };
 

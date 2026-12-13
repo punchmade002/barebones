@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=39"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=40"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -966,6 +966,7 @@
     countTo(head.querySelector(".bl-xp b"), lesson.xp);
     if (bump) restart(head.querySelector(".bl-xp"), "is-pop");
     head.querySelector(".bl-sub").innerHTML = `${esc(d.title)} · part ${d.steps[lesson.back ?? lesson.at]?.part || 1} of ${parts} · <b data-clock="bl">${mmss(Date.now() - lesson.startedAt)}</b>`;
+    paintVoice();
   }
   // Play a one-shot animation class again.
   function restart(el, cls) { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
