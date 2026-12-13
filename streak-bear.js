@@ -36,8 +36,9 @@
     const text = String(Math.min(count, 999));
     const width = text.length * 4 - 1;
     const left = Math.floor((15 - width) / 2);
-    // Rows 4-8 clear the dark dip at row 3; three digits are too wide for row 8, so they go up a row
-    const top = text.length < 3 ? 4 : 3;
+    // A lone digit's middle column runs into the dark dip at row 3, so it sits a row lower;
+    // two digits straddle the dip, and three are too wide for row 8
+    const top = text.length === 1 ? 4 : 3;
     const digit = (x, y) => {
       const col = x - left;
       if (y < top || y > top + 4 || col < 0 || col >= width || col % 4 === 3) return false;
