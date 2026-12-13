@@ -1,0 +1,21 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="A conductor of length L carrying current I in a uniform magnetic field B, with the force F at right angles to both.">
+<rect class="fl" x="50" y="60" width="60" height="280"/>
+<rect class="fl" x="610" y="60" width="60" height="280"/>
+<text class="b" x="80" y="206" text-anchor="middle">N</text>
+<text class="b" x="640" y="206" text-anchor="middle">S</text>
+<line class="a1" x1="110" y1="95" x2="598" y2="95"/><polygon class="s1" points="610,95 598,90 598,100"/>
+<line class="a1" x1="110" y1="305" x2="598" y2="305"/><polygon class="s1" points="610,305 598,300 598,310"/>
+<text class="b" x="360" y="84" text-anchor="middle">B</text>
+<text class="b" x="360" y="326" text-anchor="middle">B</text>
+<line class="dash" x1="290" y1="260" x2="306" y2="283"/>
+<line class="dash" x1="430" y1="160" x2="446" y2="183"/>
+<line class="thin" x1="306" y1="283" x2="446" y2="183"/>
+<text class="b" x="398" y="268" text-anchor="middle">L</text>
+<line class="a2" x1="430" y1="160" x2="299.8" y2="253"/><polygon class="s2" points="290,260 302.7,257.1 296.9,248.9"/>
+<text class="b" x="272" y="274" text-anchor="middle">I</text>
+<line class="a4" x1="360" y1="210" x2="360" y2="147"/><polygon class="s4" points="360,135 355,147 365,147"/>
+<text class="b" x="376" y="150">F</text>
+<circle class="solid" cx="360" cy="210" r="3"/>
+<polyline class="thin" points="360,198 372,198 372,210"/>
+<text class="sm mu" x="360" y="360" text-anchor="middle">I, B and F are at right angles to each other</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A ring held at the centre of a board by three strings joined to newton balances F1, F2 and F3, beside the scale diagram parallelogram of F1 and F2 whose resultant is equal and opposite to F3.">
+<text class="b" x="185" y="26" text-anchor="middle">Apparatus</text>
+<text class="b" x="540" y="26" text-anchor="middle">Scale diagram</text>
+<rect class="fl" x="20" y="40" width="330" height="370"/>
+<line class="ln" x1="185" y1="190" x2="261.6" y2="125.7"/>
+<line class="ln" x1="185" y1="190" x2="108.4" y2="125.7"/>
+<line class="ln" x1="185" y1="190" x2="185" y2="265"/>
+<rect class="fl" x="255.8" y="102.8" width="50" height="14" transform="rotate(-40 280.8 109.8)"/>
+<rect class="fl" x="64.3" y="102.8" width="50" height="14" transform="rotate(40 89.3 109.8)"/>
+<rect class="fl" x="178" y="265" width="14" height="50"/>
+<circle class="fl" cx="185" cy="190" r="8"/>
+<path class="thin" d="M214.1 165.6 A38 38 0 0 1 185 228"/>
+<path class="thin" d="M155.9 165.6 A38 38 0 0 0 185 228"/>
+<text class="sm" x="240" y="216">θ₁</text>
+<text class="sm" x="122" y="216">θ₂</text>
+<text class="b" x="322" y="86">F₁</text>
+<line class="lead" x1="318" y1="84" x2="300" y2="94"/>
+<text class="b" x="48" y="86">F₂</text>
+<line class="lead" x1="72" y1="84" x2="70" y2="94"/>
+<text class="b" x="212" y="338">F₃</text>
+<line class="lead" x1="208" y1="334" x2="192" y2="318"/>
+<line class="a1" x1="540" y1="270" x2="607.4" y2="213.4"/><polygon class="s1" points="616.6,205.7 610.6,217.2 604.2,209.6"/>
+<line class="a2" x1="540" y1="270" x2="472.6" y2="213.4"/><polygon class="s2" points="463.4,205.7 469.4,217.2 475.8,209.6"/>
+<line class="dash" x1="616.6" y1="205.7" x2="540" y2="141.4"/>
+<line class="dash" x1="463.4" y1="205.7" x2="540" y2="141.4"/>
+<line class="a3" x1="540" y1="270" x2="540" y2="153.4"/><polygon class="s3" points="540,141.4 535,153.4 545,153.4"/>
+<line class="a4" x1="540" y1="270" x2="540" y2="386.6"/><polygon class="s4" points="540,398.6 535,386.6 545,386.6"/>
+<text class="b" x="632" y="205">F₁</text>
+<text class="b" x="450" y="205" text-anchor="end">F₂</text>
+<text class="b" x="556" y="215">R</text>
+<text class="b" x="556" y="396">F₃</text>
+<text class="sm mu" x="540" y="426" text-anchor="middle">R equals F₃ in size, opposite in direction</text>
+</svg>

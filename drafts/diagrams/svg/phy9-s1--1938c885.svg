@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Two free-body diagrams of a ball on a vertical circle: at the top the weight and tension both point down, at the bottom the weight points down and the tension points up.">
+<text class="b" x="180" y="30" text-anchor="middle">At the top</text>
+<text class="b" x="540" y="30" text-anchor="middle">At the bottom</text>
+<path class="dash" d="M80 145.3 A210 210 0 0 1 280 145.3" fill="none"/>
+<line class="thin" x1="180" y1="142" x2="180" y2="326"/>
+<circle class="solid" cx="180" cy="330" r="4"/>
+<circle class="fl" cx="180" cy="120" r="22"/>
+<text class="sm" x="180" y="124" text-anchor="middle">m</text>
+<line class="a1" x1="180" y1="142" x2="180" y2="230"/>
+<polygon class="s1" points="173,228 187,228 180,246"/>
+<line class="a4" x1="198" y1="134" x2="198" y2="162"/>
+<polygon class="s4" points="191,160 205,160 198,178"/>
+<text x="170" y="200" text-anchor="end">Tension T</text>
+<text x="214" y="160">Weight mg</text>
+<text class="sm" x="180" y="356" text-anchor="middle">Centre of circle</text>
+<path class="dash" d="M440 304.7 A210 210 0 0 0 640 304.7" fill="none"/>
+<line class="thin" x1="540" y1="124" x2="540" y2="308"/>
+<circle class="solid" cx="540" cy="120" r="4"/>
+<circle class="fl" cx="540" cy="330" r="22"/>
+<text class="sm" x="540" y="334" text-anchor="middle">m</text>
+<line class="a1" x1="540" y1="308" x2="540" y2="178"/>
+<polygon class="s1" points="533,180 547,180 540,162"/>
+<line class="a4" x1="540" y1="352" x2="540" y2="376"/>
+<polygon class="s4" points="533,374 547,374 540,392"/>
+<text x="530" y="250" text-anchor="end">Tension T</text>
+<text x="556" y="380">Weight mg</text>
+<text class="sm" x="540" y="100" text-anchor="middle">Centre of circle</text>
+</svg>

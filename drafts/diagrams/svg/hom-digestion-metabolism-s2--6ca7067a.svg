@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 500" role="img" aria-label="A disaccharide of two glucose units joined by a glycosidic bond is split by added water into two glucose monosaccharides.">
+<path class="fl" d="M200,71 L229,88 L229,132 L190,155 L151,132 L151,88 L180,71"/>
+<text x="190" y="75" text-anchor="middle">O</text>
+<line class="ln" x1="190" y1="155" x2="190" y2="170"/><text x="190" y="184" text-anchor="middle">OH</text>
+<path class="fl" d="M360,71 L389,88 L389,132 L350,155 L311,132 L311,88 L340,71"/>
+<text x="350" y="75" text-anchor="middle">O</text>
+<line class="ln" x1="350" y1="155" x2="350" y2="170"/><text x="350" y="184" text-anchor="middle">OH</text>
+<line class="ln" x1="229" y1="132" x2="262" y2="132"/><text x="270" y="137" text-anchor="middle">O</text><line class="ln" x1="278" y1="132" x2="311" y2="132"/>
+<text x="190" y="36" text-anchor="middle">glucose unit</text><line class="lead" x1="170" y1="44" x2="170" y2="96"/>
+<text x="350" y="36" text-anchor="middle">glucose unit</text><line class="lead" x1="330" y1="44" x2="330" y2="96"/>
+<text x="270" y="225" text-anchor="middle">glycosidic bond</text><line class="lead" x1="270" y1="209" x2="270" y2="143"/>
+<line class="a1" x1="270" y1="245" x2="270" y2="290"/><polygon class="s1" points="262,288 278,288 270,302"/>
+<text x="288" y="270" class="b">+ water (H₂O) added</text>
+<text x="288" y="288" class="sm mu">hydrolysis</text>
+<path class="fl" d="M200,326 L229,343 L229,387 L190,410 L151,387 L151,343 L180,326"/>
+<text x="190" y="330" text-anchor="middle">O</text>
+<line class="ln" x1="190" y1="410" x2="190" y2="425"/><text x="190" y="439" text-anchor="middle">OH</text>
+<line class="ln" x1="229" y1="387" x2="240" y2="387"/><text x="243" y="392">OH</text>
+<path class="fl" d="M360,326 L389,343 L389,387 L350,410 L311,387 L311,343 L340,326"/>
+<text x="350" y="330" text-anchor="middle">O</text>
+<line class="ln" x1="350" y1="410" x2="350" y2="425"/><text x="350" y="439" text-anchor="middle">OH</text>
+<line class="ln" x1="311" y1="387" x2="300" y2="387"/><text x="297" y="392" text-anchor="end">HO</text>
+<text x="270" y="372" text-anchor="middle">+</text>
+<line class="thin" x1="151" y1="455" x2="389" y2="455"/><line class="thin" x1="151" y1="449" x2="151" y2="455"/><line class="thin" x1="389" y1="449" x2="389" y2="455"/>
+<text x="270" y="482" text-anchor="middle">two monosaccharides</text><line class="lead" x1="270" y1="466" x2="270" y2="455"/>
+</svg>

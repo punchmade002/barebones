@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="A d.c. generator: a coil turning between the poles of a magnet, joined to a split-ring commutator that touches two carbon brushes connected to a load.">
+<rect class="fl" x="50" y="100" width="120" height="140"/>
+<rect class="fl" x="550" y="100" width="120" height="140"/>
+<text class="b" x="110" y="176" text-anchor="middle">N</text>
+<text class="b" x="610" y="176" text-anchor="middle">S</text>
+<line class="dash" x1="360" y1="85" x2="360" y2="250"/>
+<path class="ln" d="M346 250 H270 V100 H450 V250 H374"/>
+<line class="ln" x1="346" y1="250" x2="346" y2="285"/>
+<line class="ln" x1="374" y1="250" x2="374" y2="285"/>
+<rect class="fl" x="335" y="285" width="23" height="30"/>
+<rect class="fl" x="362" y="285" width="23" height="30"/>
+<rect class="fl" x="307" y="292" width="26" height="16"/>
+<rect class="fl" x="387" y="292" width="26" height="16"/>
+<path class="ln" d="M307 300 H250 V380 H342"/>
+<path class="ln" d="M413 300 H470 V380 H378"/>
+<circle class="fl" cx="360" cy="380" r="18"/>
+<line class="thin" x1="347" y1="367" x2="373" y2="393"/>
+<line class="thin" x1="373" y1="367" x2="347" y2="393"/>
+<path class="a2" d="M300 72 Q357 44 414 72"/>
+<polygon class="s2" points="426,78 412.2,76.7 416.6,67.7"/>
+<text x="360" y="30" text-anchor="middle">direction of rotation</text>
+<line class="lead" x1="360" y1="36" x2="360" y2="56"/>
+<text x="110" y="45" text-anchor="middle">magnet poles</text>
+<line class="lead" x1="110" y1="52" x2="110" y2="100"/>
+<text x="505" y="145" text-anchor="middle">coil</text>
+<line class="lead" x1="488" y1="142" x2="452" y2="150"/>
+<text x="520" y="268" text-anchor="middle">commutator</text>
+<line class="lead" x1="470" y1="262" x2="386" y2="291"/>
+<text x="170" y="262" text-anchor="middle">brushes</text>
+<line class="lead" x1="200" y1="266" x2="309" y2="294"/>
+<text x="360" y="432" text-anchor="middle">load</text>
+<line class="lead" x1="360" y1="420" x2="360" y2="399"/>
+</svg>

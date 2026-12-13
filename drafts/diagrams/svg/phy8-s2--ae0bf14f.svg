@@ -1,0 +1,34 @@
+<svg viewBox="0 0 720 460" role="img" aria-label="A cylinder of water with a pressure probe at depth h below the surface connected to a data logger, with a ruler beside the cylinder.">
+<rect class="f1" x="201" y="170" width="118" height="250"/>
+<path class="ln" d="M200 90 V420 H320 V90" fill="none"/>
+<rect class="fl" x="180" y="420" width="160" height="12"/>
+<line class="a1" x1="201" y1="170" x2="319" y2="170"/>
+<rect class="fl" x="140" y="110" width="30" height="310"/>
+<line class="thin" x1="156" y1="130" x2="170" y2="130"/>
+<line class="thin" x1="156" y1="170" x2="170" y2="170"/>
+<line class="thin" x1="156" y1="210" x2="170" y2="210"/>
+<line class="thin" x1="156" y1="250" x2="170" y2="250"/>
+<line class="thin" x1="156" y1="290" x2="170" y2="290"/>
+<line class="thin" x1="156" y1="330" x2="170" y2="330"/>
+<line class="thin" x1="156" y1="370" x2="170" y2="370"/>
+<line class="thin" x1="156" y1="410" x2="170" y2="410"/>
+<rect class="fl" x="252" y="60" width="16" height="260"/>
+<rect class="solid" x="252" y="316" width="16" height="4"/>
+<path class="ln" d="M260 60 V48 H470" fill="none"/>
+<rect class="fl" x="470" y="20" width="170" height="56" rx="4"/>
+<text class="sm b" x="555" y="53" text-anchor="middle">Data logger</text>
+<line class="thin" x1="296" y1="178" x2="296" y2="312"/>
+<polygon class="solid" points="290,180 302,180 296,170"/>
+<polygon class="solid" points="290,310 302,310 296,320"/>
+<line class="dash" x1="268" y1="320" x2="302" y2="320"/>
+<text x="304" y="252">h</text>
+<text x="380" y="122">Probe</text>
+<line class="lead" x1="374" y1="118" x2="270" y2="118"/>
+<text x="380" y="174">Water surface</text>
+<line class="lead" x1="374" y1="170" x2="322" y2="170"/>
+<text x="380" y="324">Sensing opening</text>
+<line class="lead" x1="374" y1="320" x2="270" y2="320"/>
+<text x="120" y="270" text-anchor="end">Ruler</text>
+<line class="lead" x1="126" y1="266" x2="139" y2="266"/>
+<text x="260" y="452" text-anchor="middle">Cylinder of water</text>
+</svg>

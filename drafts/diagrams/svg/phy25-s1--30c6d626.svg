@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="The Bohr model: a nucleus of protons and neutrons at the centre with electrons in circular orbits, each orbit being an energy level.">
+<circle class="thin" cx="360" cy="220" r="60"/>
+<circle class="thin" cx="360" cy="220" r="105"/>
+<circle class="thin" cx="360" cy="220" r="150"/>
+<circle class="fl" cx="360" cy="220" r="24"/>
+<circle class="f4" cx="352" cy="212" r="7"/>
+<circle class="f1" cx="368" cy="214" r="7"/>
+<circle class="f1" cx="354" cy="229" r="7"/>
+<circle class="f4" cx="369" cy="228" r="7"/>
+<circle class="solid" cx="402.4" cy="262.4" r="6"/>
+<circle class="solid" cx="285.8" cy="294.2" r="6"/>
+<circle class="solid" cx="435" cy="90.1" r="6"/>
+<text x="20" y="50">nucleus (protons and neutrons)</text>
+<line class="lead" x1="130" y1="56" x2="343" y2="208"/>
+<text x="560" y="300">electron orbits</text>
+<line class="lead" x1="556" y1="296" x2="501" y2="271"/>
+<text x="545" y="140">energy levels</text>
+<text class="sm mu" x="545" y="158">each orbit has a fixed energy</text>
+<line class="lead" x1="541" y1="144" x2="451" y2="168"/>
+</svg>

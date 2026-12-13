@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="A solenoid with a soft iron core, with dense field lines running through the core from the S end to the N end and looping round outside.">
+<rect class="fl" x="215" y="158" width="290" height="64"/>
+<line class="a1" x1="220" y1="170" x2="493" y2="170"/><polygon class="s1" points="505,170 493,166 493,174"/>
+<line class="a1" x1="220" y1="180" x2="493" y2="180"/><polygon class="s1" points="505,180 493,176 493,184"/>
+<line class="a1" x1="220" y1="190" x2="493" y2="190"/><polygon class="s1" points="505,190 493,186 493,194"/>
+<line class="a1" x1="220" y1="200" x2="493" y2="200"/><polygon class="s1" points="505,200 493,196 493,204"/>
+<line class="a1" x1="220" y1="210" x2="493" y2="210"/><polygon class="s1" points="505,210 493,206 493,214"/>
+<ellipse class="ln" cx="270" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="290" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="310" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="330" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="350" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="370" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="390" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="410" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="430" cy="190" rx="8" ry="38"/>
+<ellipse class="ln" cx="450" cy="190" rx="8" ry="38"/>
+<path class="a1" d="M505 160 C 650 160 620 60 360 60 C 100 60 70 160 215 160"/>
+<polygon class="s1" points="348,60 360,55 360,65"/>
+<path class="a1" d="M505 220 C 650 220 620 320 360 320 C 100 320 70 220 215 220"/>
+<polygon class="s1" points="348,320 360,315 360,325"/>
+<text class="b" x="532" y="196" text-anchor="middle">N</text>
+<text class="b" x="178" y="196" text-anchor="middle">S</text>
+<text x="290" y="125" text-anchor="middle">coil</text>
+<line class="lead" x1="290" y1="131" x2="290" y2="152"/>
+<text x="470" y="122" text-anchor="middle">iron core</text>
+<line class="lead" x1="480" y1="128" x2="485" y2="158"/>
+</svg>
