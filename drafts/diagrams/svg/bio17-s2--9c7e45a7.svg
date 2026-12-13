@@ -13,7 +13,7 @@
 <text x="362" y="305">C</text><text x="385" y="305">A</text><text x="408" y="305">U</text>
 </g>
 <!-- polypeptide chain -->
-<line class="thin" x1="245" y1="172" x2="245" y2="60"/>
+<path class="thin" fill="none" d="M245 161 V155 M245 133 V127 M245 105 V99 M245 77 V71"/>
 <circle class="a2 f2" cx="245" cy="144" r="11"/>
 <circle class="a2 f2" cx="245" cy="116" r="11"/>
 <circle class="a2 f2" cx="245" cy="88" r="11"/>

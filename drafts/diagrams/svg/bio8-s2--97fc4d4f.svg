@@ -1,0 +1,100 @@
+<svg viewBox="0 0 720 560" role="img" aria-label="General structure of an amino acid with a central carbon bonded to NH2, COOH, H and R, and two amino acids joining by a peptide bond with water released.">
+<text class="b" x="40" y="30">General structure of an amino acid</text>
+<text class="b" x="240" y="66" text-anchor="middle">H</text>
+<line class="ln" x1="240" y1="74" x2="240" y2="106"/>
+<text class="b" x="240" y="125" text-anchor="middle">C</text>
+<line class="ln" x1="240" y1="133" x2="240" y2="172"/>
+<text class="b" x="240" y="188" text-anchor="middle">R</text>
+<text class="b" x="140" y="125" text-anchor="middle">H₂N</text>
+<line class="ln" x1="160" y1="120" x2="230" y2="120"/>
+<line class="ln" x1="250" y1="120" x2="300" y2="120"/>
+<text class="b" x="310" y="125" text-anchor="middle">C</text>
+<line class="ln" x1="307" y1="105" x2="307" y2="82"/>
+<line class="ln" x1="313" y1="105" x2="313" y2="82"/>
+<text class="b" x="310" y="76" text-anchor="middle">O</text>
+<line class="ln" x1="322" y1="120" x2="356" y2="120"/>
+<text class="b" x="372" y="125" text-anchor="middle">OH</text>
+<text class="sm" x="40" y="62">central carbon</text>
+<line class="lead" x1="110" y1="66" x2="232" y2="112"/>
+<text class="sm" x="40" y="194">amino group</text>
+<line class="lead" x1="90" y1="184" x2="138" y2="133"/>
+<text class="sm" x="400" y="172">carboxyl group</text>
+<line class="lead" x1="410" y1="166" x2="340" y2="125"/>
+<text class="sm" x="300" y="198">R group (variable side group)</text>
+<line class="lead" x1="296" y1="195" x2="254" y2="187"/>
+<text class="b" x="40" y="262">Two amino acids join: condensation</text>
+<!-- reactants -->
+<text class="b" x="60" y="335" text-anchor="middle">H₂N</text>
+<line class="ln" x1="80" y1="330" x2="113" y2="330"/>
+<text class="b" x="120" y="335" text-anchor="middle">C</text>
+<line class="ln" x1="127" y1="330" x2="173" y2="330"/>
+<text class="b" x="180" y="335" text-anchor="middle">C</text>
+<line class="ln" x1="187" y1="330" x2="222" y2="330"/>
+<text class="b" x="240" y="335" text-anchor="middle">OH</text>
+<text class="b" x="120" y="298" text-anchor="middle">H</text>
+<line class="ln" x1="120" y1="322" x2="120" y2="304"/>
+<line class="ln" x1="177" y1="322" x2="177" y2="306"/>
+<line class="ln" x1="183" y1="322" x2="183" y2="306"/>
+<text class="b" x="180" y="298" text-anchor="middle">O</text>
+<line class="ln" x1="120" y1="338" x2="120" y2="367"/>
+<text class="b" x="120" y="384" text-anchor="middle">R₁</text>
+<text class="b" x="272" y="335" text-anchor="middle">+</text>
+<text class="b" x="296" y="335" text-anchor="middle">H</text>
+<line class="ln" x1="308" y1="330" x2="328" y2="330"/>
+<text class="b" x="336" y="335" text-anchor="middle">N</text>
+<text class="b" x="336" y="298" text-anchor="middle">H</text>
+<line class="ln" x1="336" y1="322" x2="336" y2="304"/>
+<line class="ln" x1="344" y1="330" x2="385" y2="330"/>
+<text class="b" x="392" y="335" text-anchor="middle">C</text>
+<text class="b" x="392" y="298" text-anchor="middle">H</text>
+<line class="ln" x1="392" y1="322" x2="392" y2="304"/>
+<line class="ln" x1="399" y1="330" x2="445" y2="330"/>
+<text class="b" x="452" y="335" text-anchor="middle">C</text>
+<line class="ln" x1="449" y1="322" x2="449" y2="306"/>
+<line class="ln" x1="455" y1="322" x2="455" y2="306"/>
+<text class="b" x="452" y="298" text-anchor="middle">O</text>
+<line class="ln" x1="459" y1="330" x2="494" y2="330"/>
+<text class="b" x="512" y="335" text-anchor="middle">OH</text>
+<line class="ln" x1="392" y1="338" x2="392" y2="367"/>
+<text class="b" x="392" y="384" text-anchor="middle">R₂</text>
+<ellipse class="a4 dash" fill="none" cx="240" cy="330" rx="19" ry="14"/>
+<ellipse class="a4 dash" fill="none" cx="296" cy="330" rx="11" ry="14"/>
+<!-- arrow -->
+<line class="ln" x1="600" y1="345" x2="600" y2="410"/>
+<polygon class="solid" points="594,408 606,408 600,422"/>
+<text class="sm" x="612" y="382">condensation</text>
+<!-- product -->
+<text class="b" x="60" y="455" text-anchor="middle">H₂N</text>
+<line class="ln" x1="80" y1="450" x2="113" y2="450"/>
+<text class="b" x="120" y="455" text-anchor="middle">C</text>
+<line class="ln" x1="127" y1="450" x2="173" y2="450"/>
+<text class="b" x="180" y="455" text-anchor="middle">C</text>
+<line class="a4" x1="187" y1="450" x2="233" y2="450"/>
+<text class="b" x="240" y="455" text-anchor="middle">N</text>
+<line class="ln" x1="247" y1="450" x2="293" y2="450"/>
+<text class="b" x="300" y="455" text-anchor="middle">C</text>
+<line class="ln" x1="307" y1="450" x2="353" y2="450"/>
+<text class="b" x="360" y="455" text-anchor="middle">C</text>
+<line class="ln" x1="367" y1="450" x2="402" y2="450"/>
+<text class="b" x="420" y="455" text-anchor="middle">OH</text>
+<text class="b" x="120" y="418" text-anchor="middle">H</text>
+<line class="ln" x1="120" y1="442" x2="120" y2="424"/>
+<line class="ln" x1="177" y1="442" x2="177" y2="426"/>
+<line class="ln" x1="183" y1="442" x2="183" y2="426"/>
+<text class="b" x="180" y="418" text-anchor="middle">O</text>
+<text class="b" x="240" y="418" text-anchor="middle">H</text>
+<line class="ln" x1="240" y1="442" x2="240" y2="424"/>
+<text class="b" x="300" y="418" text-anchor="middle">H</text>
+<line class="ln" x1="300" y1="442" x2="300" y2="424"/>
+<line class="ln" x1="357" y1="442" x2="357" y2="426"/>
+<line class="ln" x1="363" y1="442" x2="363" y2="426"/>
+<text class="b" x="360" y="418" text-anchor="middle">O</text>
+<line class="ln" x1="120" y1="458" x2="120" y2="487"/>
+<text class="b" x="120" y="504" text-anchor="middle">R₁</text>
+<line class="ln" x1="300" y1="458" x2="300" y2="487"/>
+<text class="b" x="300" y="504" text-anchor="middle">R₂</text>
+<text class="b" x="470" y="455">+ H₂O</text>
+<text class="sm" x="470" y="476">water released</text>
+<text class="sm" x="210" y="538" text-anchor="middle">peptide bond</text>
+<line class="lead" x1="210" y1="525" x2="210" y2="456"/>
+</svg>

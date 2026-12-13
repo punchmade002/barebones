@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Catalyst surface atoms in a row with CO and NO molecules adsorbing, reacting on the surface, and CO2 and N2 product molecules leaving by desorption.">
+<text class="b" x="150" y="36" text-anchor="middle">1 Adsorption</text>
+<text class="b" x="358" y="36" text-anchor="middle">2 Reaction on the surface</text>
+<text class="b" x="590" y="36" text-anchor="middle">3 Desorption</text>
+<line class="dash" x1="245" y1="50" x2="245" y2="385"/>
+<line class="dash" x1="470" y1="50" x2="470" y2="385"/>
+<!-- surface atoms -->
+<g class="fl">
+<circle cx="60" cy="410" r="18"/><circle cx="98" cy="410" r="18"/><circle cx="136" cy="410" r="18"/><circle cx="174" cy="410" r="18"/>
+<circle cx="212" cy="410" r="18"/><circle cx="250" cy="410" r="18"/><circle cx="288" cy="410" r="18"/><circle cx="326" cy="410" r="18"/>
+<circle cx="364" cy="410" r="18"/><circle cx="402" cy="410" r="18"/><circle cx="440" cy="410" r="18"/><circle cx="478" cy="410" r="18"/>
+<circle cx="516" cy="410" r="18"/><circle cx="554" cy="410" r="18"/><circle cx="592" cy="410" r="18"/><circle cx="630" cy="410" r="18"/>
+<circle cx="668" cy="410" r="18"/>
+</g>
+<!-- panel 1: adsorbed CO and NO -->
+<circle class="fl" cx="98" cy="380" r="11"/><circle class="thin f4" cx="98" cy="358" r="11"/>
+<circle class="thin f1" cx="174" cy="380" r="11"/><circle class="thin f4" cx="174" cy="358" r="11"/>
+<!-- arriving NO -->
+<circle class="thin f1" cx="136" cy="232" r="11"/><circle class="thin f4" cx="136" cy="210" r="11"/>
+<line class="ln" x1="136" y1="250" x2="136" y2="318"/><polygon class="solid" points="130,316 142,316 136,330"/>
+<!-- arriving CO -->
+<circle class="fl" cx="212" cy="192" r="11"/><circle class="thin f4" cx="212" cy="170" r="11"/>
+<line class="ln" x1="212" y1="210" x2="212" y2="318"/><polygon class="solid" points="206,316 218,316 212,330"/>
+<!-- panel 2 -->
+<circle class="fl" cx="288" cy="380" r="11"/><circle class="thin f4" cx="288" cy="358" r="11"/>
+<circle class="thin f1" cx="326" cy="380" r="11"/><circle class="thin f4" cx="326" cy="358" r="11"/>
+<circle class="thin f1" cx="364" cy="380" r="11"/><circle class="thin f4" cx="364" cy="358" r="11"/>
+<circle class="fl" cx="402" cy="380" r="11"/><circle class="thin f4" cx="402" cy="358" r="11"/>
+<line class="dash" x1="337" y1="380" x2="353" y2="380"/>
+<line class="dash" x1="316" y1="352" x2="296" y2="372"/>
+<line class="dash" x1="374" y1="352" x2="394" y2="372"/>
+<!-- panel 3 -->
+<circle class="thin f4" cx="498" cy="300" r="11"/><circle class="fl" cx="520" cy="300" r="11"/><circle class="thin f4" cx="542" cy="300" r="11"/>
+<circle class="thin f1" cx="579" cy="300" r="11"/><circle class="thin f1" cx="601" cy="300" r="11"/>
+<circle class="thin f4" cx="628" cy="300" r="11"/><circle class="fl" cx="650" cy="300" r="11"/><circle class="thin f4" cx="672" cy="300" r="11"/>
+<line class="ln" x1="520" y1="278" x2="520" y2="247"/><polygon class="solid" points="514,249 526,249 520,235"/>
+<line class="ln" x1="590" y1="278" x2="590" y2="247"/><polygon class="solid" points="584,249 596,249 590,235"/>
+<line class="ln" x1="650" y1="278" x2="650" y2="247"/><polygon class="solid" points="644,249 656,249 650,235"/>
+<g class="sm" text-anchor="middle">
+<text x="98" y="384">C</text><text x="98" y="362">O</text><text x="174" y="384">N</text><text x="174" y="362">O</text>
+<text x="136" y="236">N</text><text x="136" y="214">O</text><text x="212" y="196">C</text><text x="212" y="174">O</text>
+<text x="288" y="384">C</text><text x="288" y="362">O</text><text x="326" y="384">N</text><text x="326" y="362">O</text>
+<text x="364" y="384">N</text><text x="364" y="362">O</text><text x="402" y="384">C</text><text x="402" y="362">O</text>
+<text x="498" y="304">O</text><text x="520" y="304">C</text><text x="542" y="304">O</text>
+<text x="579" y="304">N</text><text x="601" y="304">N</text>
+<text x="628" y="304">O</text><text x="650" y="304">C</text><text x="672" y="304">O</text>
+</g>
+<text class="sm" x="40" y="140">reactant molecules</text>
+<line class="lead" x1="95" y1="146" x2="131" y2="198"/>
+<text class="sm" x="590" y="354" text-anchor="middle">product molecules</text>
+<line class="lead" x1="590" y1="342" x2="590" y2="313"/>
+<text class="sm" x="364" y="466" text-anchor="middle">catalyst surface atoms</text>
+<line class="lead" x1="364" y1="452" x2="364" y2="430"/>
+<text class="sm mu" x="360" y="500" text-anchor="middle">2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g) on a platinum or rhodium surface</text>
+</svg>
