@@ -32,6 +32,9 @@
    - **All 333 now: 12 errors found and fixed (incl. the periscope), 38 minor, 284 pass.**
    - Lesson: about 1 in 5 of the checker's "minor" verdicts hides a real error, and it missed 1 real error in 54 passes in the sample. Expect a few (a guess: 3–6) undetected errors among the 284 passes.
 
+7. **Every remaining minor opened by hand (34)**: none was a factual error. They are unclear leaders, crude glyphs, missing non-essential parts, and the already-flagged maps and invented chart figures. Three clarity fixes made (stem-section leaders, fault block coloured like water, missing trolley card).
+   - **Final, all 333: 12 errors found and fixed, 35 minor (no factual errors), 287 pass (the periscope, fixed before checking, counts as a pass).** Undetected errors may remain among the passes (guess: 3–6), since the checker missed 1 in 54 in the sample.
+
 All accuracy judgements are model-judged, not checked by a subject expert.
 
 ## Problems outside the random sample (from drawers' own reports): 22 flagged in the gallery

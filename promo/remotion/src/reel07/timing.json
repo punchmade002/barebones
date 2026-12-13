@@ -1,0 +1,413 @@
+{
+ "shots": [
+  {
+   "take": "take11",
+   "trimBefore": 37,
+   "durationInFrames": 113,
+   "from": 0
+  },
+  {
+   "take": "take11",
+   "trimBefore": 260,
+   "durationInFrames": 98,
+   "from": 113
+  },
+  {
+   "take": "take11",
+   "trimBefore": 398,
+   "durationInFrames": 80,
+   "from": 211
+  },
+  {
+   "take": "take11",
+   "trimBefore": 605,
+   "durationInFrames": 121,
+   "from": 291
+  },
+  {
+   "take": "take11",
+   "trimBefore": 808,
+   "durationInFrames": 50,
+   "from": 412
+  }
+ ],
+ "captions": [
+  {
+   "text": " If",
+   "startMs": 0,
+   "endMs": 195,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you're",
+   "startMs": 195,
+   "endMs": 504,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " a",
+   "startMs": 504,
+   "endMs": 621,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " sixth",
+   "startMs": 621,
+   "endMs": 891,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " year",
+   "startMs": 891,
+   "endMs": 1124,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " who",
+   "startMs": 1124,
+   "endMs": 1317,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " can't",
+   "startMs": 1317,
+   "endMs": 1588,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " pick",
+   "startMs": 1588,
+   "endMs": 1820,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " up",
+   "startMs": 1820,
+   "endMs": 1975,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " a",
+   "startMs": 1975,
+   "endMs": 2091,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " book",
+   "startMs": 2091,
+   "endMs": 2323,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " to",
+   "startMs": 2323,
+   "endMs": 2478,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " save",
+   "startMs": 2478,
+   "endMs": 2710,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " their",
+   "startMs": 2710,
+   "endMs": 2981,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " life,",
+   "startMs": 2981,
+   "endMs": 3252,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " try",
+   "startMs": 3252,
+   "endMs": 3446,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " this.",
+   "startMs": 3446,
+   "endMs": 3767,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Barebones",
+   "startMs": 3807,
+   "endMs": 4223,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " gives",
+   "startMs": 4223,
+   "endMs": 4487,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you",
+   "startMs": 4487,
+   "endMs": 4676,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " everything",
+   "startMs": 4676,
+   "endMs": 5130,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you",
+   "startMs": 5130,
+   "endMs": 5319,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " need",
+   "startMs": 5319,
+   "endMs": 5546,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " to",
+   "startMs": 5546,
+   "endMs": 5698,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " study",
+   "startMs": 5698,
+   "endMs": 5962,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " for",
+   "startMs": 5962,
+   "endMs": 6151,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " your",
+   "startMs": 6151,
+   "endMs": 6378,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Leaving",
+   "startMs": 6378,
+   "endMs": 6719,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " Cert,",
+   "startMs": 6719,
+   "endMs": 7033,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " sorted",
+   "startMs": 7073,
+   "endMs": 7486,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " by",
+   "startMs": 7486,
+   "endMs": 7692,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " how",
+   "startMs": 7692,
+   "endMs": 7949,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " valuable",
+   "startMs": 7949,
+   "endMs": 8465,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " it",
+   "startMs": 8465,
+   "endMs": 8671,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " is",
+   "startMs": 8671,
+   "endMs": 8877,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " in",
+   "startMs": 8877,
+   "endMs": 9083,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " an",
+   "startMs": 9083,
+   "endMs": 9289,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " exam,",
+   "startMs": 9289,
+   "endMs": 9700,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " with",
+   "startMs": 9740,
+   "endMs": 9958,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " tests,",
+   "startMs": 9958,
+   "endMs": 10463,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " exam",
+   "startMs": 10463,
+   "endMs": 10731,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " guides,",
+   "startMs": 10731,
+   "endMs": 11345,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " notes,",
+   "startMs": 11345,
+   "endMs": 12088,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " flashcards",
+   "startMs": 12088,
+   "endMs": 12851,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " and",
+   "startMs": 12851,
+   "endMs": 13138,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " games.",
+   "startMs": 13138,
+   "endMs": 13733,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Free",
+   "startMs": 13773,
+   "endMs": 14014,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " until",
+   "startMs": 14014,
+   "endMs": 14360,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " a",
+   "startMs": 14360,
+   "endMs": 14466,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " thousand",
+   "startMs": 14466,
+   "endMs": 14985,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " users.",
+   "startMs": 14985,
+   "endMs": 15400,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  }
+ ],
+ "total": 462
+}

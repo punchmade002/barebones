@@ -127,7 +127,8 @@
   "verdict": "minor",
   "reason": "'bound electrons' leader touches the atom edge rather than an electron, and the unlabelled blue arrows in the metal are ambiguous.",
   "final": "minor",
-  "set": "sample"
+  "set": "sample",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "geo-graph-skills-s2--a8d43ae5": {
   "id": "geo-graph-skills-s2--a8d43ae5",
@@ -339,7 +340,8 @@
   "verdict": "minor",
   "reason": "The pi-electron curly arrow starts at the end of the C=C bond instead of its centre, so its origin is ambiguous.",
   "final": "minor",
-  "set": "sample"
+  "set": "sample",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio30-s2--95255929": {
   "id": "bio30-s2--95255929",
@@ -666,7 +668,8 @@
   "verdict": "minor",
   "reason": "Base pair labels' leaders end on a single base (T, G) rather than spanning the pair.",
   "final": "minor",
-  "set": "sample"
+  "set": "sample",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem22-s1--0bd28661": {
   "id": "chem22-s1--0bd28661",
@@ -718,8 +721,10 @@
   ],
   "verdict": "minor",
   "reason": "The xylem leader line ends near the tan (phloem) oval, so it is ambiguous which oval it labels.",
-  "final": "minor",
-  "set": "sample"
+  "final": "pass",
+  "set": "sample",
+  "reviewed": "opened 2026-12-13: no factual error",
+  "adjudication": "clarity polished: xylem/phloem leaders now end on the right ovals"
  },
  "bio25-s1--e5a2991e": {
   "id": "bio25-s1--e5a2991e",
@@ -1327,7 +1332,8 @@
   "verdict": "minor",
   "reason": "Science is correct, but the citric acid (C6) label is detached from the cycle and the electron transport chain is not clearly on the inner membrane.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio16-s1--02ab239c": {
   "id": "bio16-s1--02ab239c",
@@ -1497,7 +1503,8 @@
   "verdict": "minor",
   "reason": "False ribs lack the cartilage link to the rib above that the notes describe.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio18-s3--1e2b67eb": {
   "id": "bio18-s3--1e2b67eb",
@@ -1518,7 +1525,8 @@
   "verdict": "minor",
   "reason": "Periosteum is shown only on the shaft though the notes say it covers the whole bone except joint surfaces.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio18-s4--f9ab0aa4": {
   "id": "bio18-s4--f9ab0aa4",
@@ -1540,7 +1548,8 @@
   "verdict": "minor",
   "reason": "Joint cavity and synovial fluid labels mark different regions, which is confusing since the fluid fills the cavity.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio19-s1--13c977b1": {
   "id": "bio19-s1--13c977b1",
@@ -1693,7 +1702,8 @@
   "verdict": "minor",
   "reason": "Cue asks for the acrosome digesting the zona pellucida, which is not clearly shown.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio23-s3--89a01a49": {
   "id": "bio23-s3--89a01a49",
@@ -1982,7 +1992,8 @@
   "verdict": "minor",
   "reason": "sieve plate does not read as a perforated wall between two elements",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio30-s1--84de18b6": {
   "id": "bio30-s1--84de18b6",
@@ -1999,7 +2010,8 @@
   "verdict": "minor",
   "reason": "Labels are correct but the top bud and the lateral roots are detached from the stem/root, which looks odd.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio30-s1--d8881e14": {
   "id": "bio30-s1--d8881e14",
@@ -2016,7 +2028,8 @@
   "verdict": "minor",
   "reason": "Stoma leader ends ambiguously at the edge of the pore beside the guard cell; otherwise correct.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio30-s1--e7dd0ed9": {
   "id": "bio30-s1--e7dd0ed9",
@@ -2070,7 +2083,8 @@
   "verdict": "minor",
   "reason": "Correct ordering of bars, but the leaf drawings do not clearly show which surface is coated.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio30-s5--0be5086a": {
   "id": "bio30-s5--0be5086a",
@@ -2108,7 +2122,8 @@
   "verdict": "minor",
   "reason": "Bending tentacles are unattached and unlabelled, so the curving-over-insect idea is shown loosely.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "bio31-s5--459458f0": {
   "id": "bio31-s5--459458f0",
@@ -2659,7 +2674,8 @@
   "verdict": "minor",
   "reason": "hand is a crude shape and the tilted tube and dashed streams only loosely resemble the standard pictogram",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem12-s2--3cd509ed": {
   "id": "chem12-s2--3cd509ed",
@@ -3024,7 +3040,8 @@
   "verdict": "minor",
   "reason": "Ethyne second pi bond (front and behind) is hard to read as at right angles to the first.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem23-s4--55181ecf": {
   "id": "chem23-s4--55181ecf",
@@ -3334,7 +3351,8 @@
   "verdict": "minor",
   "reason": "funnel is correctly in the neck, but the flask lacks its graduation mark and the liquid fill pokes slightly past the outline.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem8-s2--d3f3b170": {
   "id": "chem8-s2--d3f3b170",
@@ -3351,7 +3369,8 @@
   "verdict": "minor",
   "reason": "Correct in substance, but the two leaders converge on one spot and the meniscus curve is too faint to read.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem9-s2--0008d37d": {
   "id": "chem9-s2--0008d37d",
@@ -3368,7 +3387,8 @@
   "verdict": "minor",
   "reason": "Correct in substance, but the spots at the start and finish do not correspond and only some separated spots are indicated.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "chem9-s2--71738473": {
   "id": "chem9-s2--71738473",
@@ -3493,7 +3513,8 @@
   "verdict": "minor",
   "reason": "Correct, but Qd/Qs labels serve only the surplus and the shortage gap is unlabelled by quantity.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "econ6-s2--ef141824": {
   "id": "econ6-s2--ef141824",
@@ -3901,7 +3922,8 @@
   "verdict": "minor",
   "reason": "Belt order is right but the continent outlines are crude and the south polar band has no land.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "geo-option-geoecology-s1--3a686c08": {
   "id": "geo-option-geoecology-s1--3a686c08",
@@ -3996,7 +4018,8 @@
   "verdict": "minor",
   "reason": "Bars carry no value labels and the heights are unsupported invented figures, though flagged illustrative.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "geo-region-european-s2--656f76a5": {
   "id": "geo-region-european-s2--656f76a5",
@@ -4042,7 +4065,8 @@
   "verdict": "minor",
   "reason": "Layout and labels are broadly right but Galway Bay is not drawn as a bay and the Moy does not clearly reach the coast.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "geo-rivers-s1--17869f7e": {
   "id": "geo-rivers-s1--17869f7e",
@@ -4250,7 +4274,8 @@
   "verdict": "minor",
   "reason": "alternating ash and lava layers are not clearly distinguishable, so the two layer labels are ambiguous",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "geo-volcanoes-earthquakes-s3--aed4eebe": {
   "id": "geo-volcanoes-earthquakes-s3--aed4eebe",
@@ -4315,8 +4340,10 @@
   ],
   "verdict": "minor",
   "reason": "lowered block coloured as water is potentially misleading, though geometry is right",
-  "final": "minor",
-  "set": "rest"
+  "final": "pass",
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error",
+  "adjudication": "clarity polished: lowered block no longer coloured like water"
  },
  "hom-appliances-equipment-s3--8989606e": {
   "id": "hom-appliances-equipment-s3--8989606e",
@@ -4376,7 +4403,8 @@
   "verdict": "minor",
   "reason": "Hand-wash hand glyph is poorly drawn and unclear; other symbols correct.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "hom-clothing-selection-s4--6b633b18": {
   "id": "hom-clothing-selection-s4--6b633b18",
@@ -4540,7 +4568,8 @@
   "verdict": "minor",
   "reason": "Bile duct leader touches the duodenum wall rather than clearly the green duct.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "hom-digestion-metabolism-s3--d7fa319e": {
   "id": "hom-digestion-metabolism-s3--d7fa319e",
@@ -4643,7 +4672,8 @@
   "verdict": "minor",
   "reason": "Ladder meets a solid loft floor with no hatch, so access to the loft is not shown.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "hom-proteins-s2--a04eabd1": {
   "id": "hom-proteins-s2--a04eabd1",
@@ -4676,7 +4706,8 @@
   "verdict": "minor",
   "reason": "Holes label touches a solid block, so it is unclear where the holes are.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "hom-textiles-fibres-s3--8cf9eab4": {
   "id": "hom-textiles-fibres-s3--8cf9eab4",
@@ -5405,7 +5436,8 @@
   "verdict": "minor",
   "reason": "Force directions are right for B to the right and current A to B to C to D (F down on AB, up on CD), but the coil leads do not clearly join the two ring halves and the supply polarity is not shown.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "phy23-s2--1db7f80f": {
   "id": "phy23-s2--1db7f80f",
@@ -5538,7 +5570,8 @@
   "verdict": "minor",
   "reason": "Substance is right, but the nucleus dots are unlabelled by type and the energy-level leader points to just one orbit.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "phy25-s1--8052f137": {
   "id": "phy25-s1--8052f137",
@@ -5579,7 +5612,8 @@
   "verdict": "minor",
   "reason": "All requested parts are labelled correctly, but the p-n junction and reverse-bias polarity that the notes describe are not shown.",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "phy26-s1--c4548aee": {
   "id": "phy26-s1--c4548aee",
@@ -5654,7 +5688,8 @@
   "verdict": "minor",
   "reason": "angles theta1/theta2 are drawn as one ambiguous arc; otherwise physics is correct (R equal and opposite to F3).",
   "final": "minor",
-  "set": "rest"
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error"
  },
  "phy4-s1--164c38e3": {
   "id": "phy4-s1--164c38e3",
@@ -5738,8 +5773,10 @@
   ],
   "verdict": "minor",
   "reason": "explosion trolley B lacks a card for its photo-gate; everything else correctly labelled.",
-  "final": "minor",
-  "set": "rest"
+  "final": "pass",
+  "set": "rest",
+  "reviewed": "opened 2026-12-13: no factual error",
+  "adjudication": "clarity polished: card added to trolley B"
  },
  "phy7-s3--7aba1cc1": {
   "id": "phy7-s3--7aba1cc1",

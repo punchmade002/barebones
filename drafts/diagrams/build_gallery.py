@@ -74,7 +74,7 @@ h2{{font-size:17px;margin:0}} .sub{{margin:2px 0 0;color:var(--mu);font-size:13p
 </style></head><body><main>
 <h1>Notes diagrams: 333 drawn</h1>
 <p class="lead">A seeded random 333 of the 867 drawable "Diagram:" cues, drawn by Sonnet. All 333 were checked by a blind Sonnet checker, then I reviewed its flags:
-11 were wrong (all now fixed, blue "fixed"), 38 minor. Purple "flag" marks known problems the drawers reported: invented data, facts from memory, crude maps.</p>
+11 were wrong (all now fixed, blue "fixed"); every minor was then opened by hand: 35 minor left, none a factual error. Purple "flag" marks known problems the drawers reported: invented data, facts from memory, crude maps.</p>
 <nav><button data-k="" data-v="" class="on">All</button>{btns}
 <button data-k="c" data-v="fixed">Fixed (11)</button><button data-k="c" data-v="minor">Minor</button><button data-k="f" data-v="1">Flagged ({len(FLAGS)})</button>
 <button onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark'">Light / dark</button></nav>
