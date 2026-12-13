@@ -1,0 +1,17 @@
+[
+{"id":"phy20-s1","add":[{"kind":"exam","what":"Diode circuit: variable supply, diode in series with ammeter, voltmeter across diode","why":"2019 HL Q4 Part 1 draws diode; cue 5 shows bulb only"}],"drop":[]},
+{"id":"phy21-s2","add":[{"kind":"teach","what":"RCD: live and neutral currents compared through a sensing coil, breaking the circuit","why":"Mechanism of RCD trip; no cue shows it"}],"drop":[]},
+{"id":"phy22-s1","add":[{"kind":"exam","what":"Earth's magnetic field lines, closer together near the poles","why":"2018 HL Q11(b) draw curved field lines around Earth"},{"kind":"teach","what":"Field pattern between two magnets: attraction and repulsion shown by lines","why":"Field-line pattern shows interaction; words weaker than a sketch"}],"drop":[]},
+{"id":"phy22-s2","add":[{"kind":"exam","what":"Loudspeaker: coil in cylindrical magnet gap with paper cone","why":"2015 HL Q10 Part 11 loudspeaker; no cue, fits real motors"},{"kind":"teach","what":"Circular path of a charge: circle in field, velocity tangent, force towards centre","why":"Force always perpendicular to velocity; words hard to follow"}],"drop":[]},
+{"id":"phy23-s1","add":[],"drop":[{"i":1,"why":"duplicates cue 0, same bar magnet and coil"}]},
+{"id":"phy23-s2","add":[{"kind":"exam","what":"Sine wave of voltage or current against time, peak and r.m.s. marked","why":"2015 HL Q11(b), 2024 HL Q12(b)(ii) graph of V against t"}],"drop":[]},
+{"id":"phy23-s3","add":[{"kind":"exam","what":"Transformer circuit: a.c. supply to primary, load or galvanometer on secondary, d.c. switch demo","why":"2018 HL Q10 Parts 12 and 15; cue shows coils without supply"}],"drop":[]},
+{"id":"phy24-s1","add":[{"kind":"teach","what":"Electron circular path in a magnetic field: circle, force towards centre","why":"Circular path needs the force-direction picture; no cue"}],"drop":[]},
+{"id":"phy24-s2","add":[{"kind":"exam","what":"Emitted electrons with velocity vectors; none drawn at threshold frequency","why":"2027 Sample 1 Q5(b)(i) velocity-vector diagram; no cue"}],"drop":[]},
+{"id":"phy25-s1","add":[{"kind":"exam","what":"Bohr atom: nucleus of protons and neutrons with circular electron orbits","why":"2020 HL Q11(f), 2023 Ord Q12(iii) nucleus and orbits; no cue"},{"kind":"teach","what":"Energy-level ladder: downward transition from E2 to E1 emitting hf","why":"E2 − E1 = hf is a level picture; no cue"}],"drop":[]},
+{"id":"phy25-s3","add":[],"drop":[{"i":0,"why":"duplicates decay-curve cue 2 (N₀ halving)"}]},
+{"id":"phy26-s2","add":[],"drop":[{"i":0,"why":"cue asks for a table or chart, not a drawing"}]},
+{"id":"phy26-s3","add":[{"kind":"teach","what":"Fission chain reaction: one neutron splits a nucleus, releasing more neutrons","why":"Multi-stage neutron cascade; words alone hard to follow"}],"drop":[]},
+{"id":"phy6-s1","add":[{"kind":"exam","what":"Two trolleys on a runway: collision and spring-release explosion set-ups","why":"Ord 2016 Q1(i), Higher 2018 Q1, 2020 Q1(i) draw runway; no cue"},{"kind":"teach","what":"Force–time graph: area under curve equals impulse, shaded","why":"Shows impulse as area; no cue for the graph"}],"drop":[]},
+{"id":"phy9-s2","add":[{"kind":"teach","what":"Orbit types: polar orbit over the poles versus geostationary above the equator","why":"Orbit paths over the globe; words weaker than a picture"}],"drop":[]}
+]

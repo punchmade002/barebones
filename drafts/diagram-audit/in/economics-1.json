@@ -1,0 +1,1088 @@
+[
+{
+"id": "econ1-s1",
+"title": "1. Thinking like an economist: models, data, positive and normative",
+"headings": [
+"What economics is",
+"Economic models",
+"The limits of models",
+"Concepts and what they explore",
+"Data as evidence",
+"Positive and normative statements",
+"Spotting them in practice",
+"Why the difference matters"
+]
+},
+{
+"id": "econ1-s2",
+"title": "2. Why economists disagree, and the events that changed economics",
+"headings": [
+"Why solutions to economic problems differ",
+"How economic perspectives change over time",
+"Supply-side, behavioural and wellbeing perspectives",
+"The Great Depression",
+"The Irish economic crisis of the 1950s",
+"Ireland's trade then and now",
+"The Great Recession: causes and policy response",
+"The Great Recession: results, lessons and evaluation",
+"Comparing the three events"
+]
+},
+{
+"id": "econ1-s3",
+"title": "3. Working with economic data",
+"headings": [
+"Kinds of data",
+"Sources of Irish and EU data",
+"Organising data",
+"Presenting data: tables and charts",
+"Calculations: percentage change and percentage points",
+"Calculations: index numbers, per capita and real values",
+"Analysing and interpreting data",
+"Reliability, bias and misleading charts",
+"Reaching an informed view"
+],
+"existingDiagrams": [
+"line graph of the sample inflation series. Horizontal axis 'Year' (2019 to 2023); vertical axis 'Inflation (% "
+]
+},
+{
+"id": "econ10-s1",
+"title": "1. Causes of market failure",
+"headings": [
+"What market failure is",
+"Externalities",
+"Negative externality diagram",
+"Positive externality diagram",
+"Demerit goods",
+"Merit goods, and how they link to externalities",
+"Public goods and the free-rider problem",
+"Imperfect and asymmetric information",
+"Monopoly power, immobility of factors and inequity",
+"Evaluation and Irish examples"
+],
+"existingDiagrams": [
+"price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D, MPC and a higher MSC. Mark Q_m",
+"price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D (= MPB), a higher MSB, and supp"
+]
+},
+{
+"id": "econ10-s2",
+"title": "2. Correcting market failure, and government failure",
+"headings": [
+"Choosing a tool",
+"Corrective taxes on negative externalities",
+"Evaluating a corrective tax",
+"Subsidies for positive externalities and merit goods",
+"Regulation and legislation",
+"Tradable permits",
+"Direct government provision",
+"Information and education",
+"Government failure",
+"The debate: evaluating intervention"
+],
+"existingDiagrams": [
+"price / cost (€) against quantity. Draw D, MPC and a higher MSC. Shift MPC up by the tax until it meets MSC. M",
+"price / cost (€) against quantity. Draw D (= MPB), a higher MSB and supply. Shift demand or supply by the subs"
+]
+},
+{
+"id": "econ11-s1",
+"title": "1. The circular flow of income",
+"headings": [
+"The circular flow of income as a model",
+"The two-sector model: households and firms",
+"Adding the financial sector, government and the foreign sector",
+"Leakages",
+"Injections",
+"Equilibrium and imbalance",
+"Why Ireland is sensitive to trade",
+"Drawing the circular flow diagram",
+"Limits of the model"
+],
+"existingDiagrams": [
+"boxes for Households, Firms, Financial sector, Government, Foreign sector. Inside the loop: factor incomes, co"
+],
+"examDrawParts": [
+"Economics Higher 2015 Q7 (a)(i): Households: they own the factors of production and sell them to firms, receiving wages, re",
+"Economics Higher 2017 Q4 (b)(i): Diagram: draw five boxes labelled Households, Firms, Government, Financial Institutions an",
+"Economics Higher 2022 Deferred Q11 (c)(i): Draw a box labelled Households on the left and a box labelled Firms on the right.\nDraw an ",
+"Economics Higher 2023 Q13 (a)(i): Draw Households and Firms as two boxes, with Households on the left and Firms on the right"
+]
+},
+{
+"id": "econ11-s2",
+"title": "2. Measuring national income: GDP, GNP, GNI, GNDI and GNI*",
+"headings": [
+"What national income is and how it is measured",
+"Gross domestic product (GDP)",
+"GNP and net factor income from abroad",
+"GNI",
+"GNI* (modified GNI)",
+"GNDI",
+"The calculation chain",
+"Irish national income in 2025: checked figures",
+"Real and nominal figures",
+"Which measure is the most accurate for Ireland?"
+]
+},
+{
+"id": "econ11-s3",
+"title": "3. Limits of national income measures and the hidden economy",
+"headings": [
+"What the measures are used for",
+"Limits: what the figures leave out or hide",
+"Limits: prices, quality, population and reliability",
+"Using the limits in an answer",
+"Alternatives to GDP in brief",
+"The hidden economy: what it is",
+"Causes of the hidden economy",
+"Economic impacts of the hidden economy",
+"Social impacts of the hidden economy",
+"Measures against the hidden economy"
+]
+},
+{
+"id": "econ11-s4",
+"title": "4. The multiplier",
+"headings": [
+"The multiplier effect",
+"How the process works, round by round",
+"The marginal propensities",
+"The multiplier formulae",
+"Steps for a calculation",
+"What changes the size of the multiplier",
+"Evaluation and limits"
+],
+"existingDiagrams": [
+"a table of rounds with columns for round, income created and the amount re-spent. The total of the rounds equa"
+]
+},
+{
+"id": "econ11-s5",
+"title": "5. Irish macro data and the business cycle",
+"headings": [
+"Reading the five data series",
+"Irish data, 2015–2025: checked figures",
+"Percentage change, percentage points and ratios",
+"The business cycle and its phases",
+"What each phase looks like, and the diagram",
+"Factors that cause fluctuations in output",
+"The Irish cycle: Celtic Tiger, bubble, crash and bailout",
+"The Irish cycle: recovery, COVID-19 and inflation",
+"Critical examination of the fluctuations"
+],
+"existingDiagrams": [
+"Output (real GDP) on the vertical axis and Time on the horizontal. Draw a rising straight trend line and a wav"
+]
+},
+{
+"id": "econ12-s1",
+"title": "1. Government revenue, expenditure and the budget balance",
+"headings": [
+"The government accounts and the Budget",
+"Sources of government revenue",
+"Government expenditure",
+"Current and capital accounts",
+"The budget balance and calculations",
+"Managing a budget deficit",
+"Managing a budget surplus",
+"A balanced budget"
+]
+},
+{
+"id": "econ12-s2",
+"title": "2. Fiscal policy and the business cycle",
+"headings": [
+"What fiscal policy is",
+"The three stances",
+"Using fiscal policy against a recession",
+"Using fiscal policy against a boom, and pro-cyclical policy",
+"Automatic stabilisers and discretionary policy",
+"Limitations of fiscal policy: timing and information",
+"Limitations of fiscal policy: an open economy with debt"
+]
+},
+{
+"id": "econ12-s3",
+"title": "3. Fiscal policy in the EU and the eurozone",
+"headings": [
+"Ireland's membership and fiscal sovereignty",
+"EU fiscal rules",
+"The effects of the euro",
+"Benefits of membership for fiscal policy",
+"Constraints on fiscal policy",
+"Evaluating the influence of membership"
+]
+},
+{
+"id": "econ12-s4",
+"title": "4. Taxation and inequality",
+"headings": [
+"The purposes of taxation",
+"The canons of a good tax",
+"Types of tax: direct, indirect, progressive, proportional, regressive",
+"Worked examples of progressive, regressive and proportional tax",
+"The impact of taxation on incentives and demand",
+"The impact of taxation on revenue and the tax base",
+"Inequality, the Lorenz curve and the Gini coefficient",
+"Using tax policy to address inequality",
+"Debate on Ireland's tax mix"
+],
+"existingDiagrams": [
+"axes Cumulative % of households (poorest to richest) and Cumulative % of income. Draw the 45° line labelled li"
+]
+},
+{
+"id": "econ13-s1",
+"title": "1. Ireland's labour force",
+"headings": [
+"Labour-market vocabulary",
+"The three labour-force rates",
+"Worked calculations",
+"Sources of unemployment data",
+"Reading data patterns",
+"Ireland's labour force now: checked figures",
+"Age and population",
+"Gender and the labour force",
+"Geographic location and sector",
+"Employment and unemployment trends"
+]
+},
+{
+"id": "econ13-s2",
+"title": "2. Unemployment: causes and impact",
+"headings": [
+"Types of unemployment",
+"Irish examples",
+"Why jobs go unfilled while people are unemployed",
+"Full employment and its trade-offs",
+"Impact on the individual",
+"Impact on the economy",
+"Long-term, youth and hidden unemployment",
+"Policy responses in brief"
+]
+},
+{
+"id": "econ13-s3",
+"title": "3. Employment and poverty",
+"headings": [
+"What poverty means",
+"How the CSO measures poverty",
+"Employment as the main route out of poverty",
+"In-work poverty and low pay",
+"The unemployment trap and the poverty trap",
+"Groups at risk of poverty",
+"Policies to reduce poverty",
+"Evaluating the link"
+]
+},
+{
+"id": "econ14-s1",
+"title": "1. Inflation and the Consumer Price Index",
+"headings": [
+"Inflation, deflation and disinflation",
+"How the CSO builds the CPI",
+"Calculating a weighted price index",
+"Inflation rate, real wages and real interest",
+"The HICP and the ECB",
+"Core inflation",
+"Limits of a price index",
+"Reading inflation data",
+"Irish inflation now: checked figures"
+]
+},
+{
+"id": "econ14-s2",
+"title": "2. Causes and consequences of inflation and deflation",
+"headings": [
+"Demand-pull inflation",
+"Cost-push and imported inflation",
+"Expectations and the wage-price spiral",
+"Money and credit",
+"Consequences of inflation for consumers",
+"Consequences of inflation for firms",
+"Consequences of inflation for the whole economy",
+"Low inflation, disinflation and deflation",
+"The 2022 to 2023 inflation episode",
+"Policy responses to inflation in brief"
+]
+},
+{
+"id": "econ14-s3",
+"title": "3. Central banks, the ECB and Ireland in the eurozone",
+"headings": [
+"What a central bank is and its objective",
+"The Eurosystem and the Central Bank of Ireland",
+"Instruments of monetary policy",
+"The pattern of ECB rates and other ECB roles",
+"The transmission mechanism",
+"Ireland and the single interest rate",
+"Benefits of euro membership",
+"Costs and constraints of membership",
+"Ireland's voice and evaluation"
+]
+},
+{
+"id": "econ15-s1",
+"title": "1. The money market and interest rates",
+"headings": [
+"Money and the money market",
+"Demand for cash",
+"Demand for credit",
+"Supply of credit funds",
+"The market for credit funds: diagram",
+"What sets the level of interest rates: the ECB, inflation, risk and term",
+"What sets the level of interest rates: market forces",
+"The real interest rate",
+"Effects of a change in interest rates: spending, saving, investment and housing",
+"Effects of a change in interest rates: the wider economy"
+],
+"existingDiagrams": [
+"vertical axis 'Interest rate (%)', horizontal axis 'Quantity of credit funds (€)'. Draw downward-sloping D and"
+]
+},
+{
+"id": "econ15-s2",
+"title": "2. Credit creation",
+"headings": [
+"What commercial banks do",
+"Fractional reserve banking and how credit is created",
+"The credit multiplier and maximum new lending",
+"Limits on credit creation: customers and the economy",
+"Limits on credit creation: rules, funding and evaluation",
+"Consequences of credit creation: the benefits",
+"Consequences of credit creation: the costs",
+"The Irish property bubble"
+]
+},
+{
+"id": "econ15-s3",
+"title": "3. Financial institutions and regulators",
+"headings": [
+"The role of the financial system",
+"Banks, credit unions and An Post",
+"Digital banks, other lenders and the State's agency",
+"The Central Bank of Ireland",
+"The Central Bank in action: fines and the tracker scandal",
+"Other regulators and protections",
+"Why regulation matters",
+"Effectiveness before 2008",
+"Effectiveness: reforms since 2008",
+"Effectiveness: weaknesses and a judgement"
+]
+},
+{
+"id": "econ16-s1",
+"title": "1. Profiling countries and the sources of growth",
+"headings": [
+"Income and wealth",
+"Income per head, PPP and which measure to use",
+"Income groups of countries",
+"Equality and inequality: the Lorenz curve and Gini coefficient",
+"A worked comparison of two countries",
+"Poverty, wealth inequality and a full profile",
+"Regional profiles within Ireland",
+"Regional profiles within the EU",
+"Economic growth and economic development",
+"Labour as a source of growth",
+"Capital as a source of growth",
+"Human capital as a source of growth",
+"Technology as a source of growth",
+"Institutions and other drivers of growth",
+"Ireland's growth path",
+"Benefits and costs of growth"
+],
+"existingDiagrams": [
+"vertical axis 'Cumulative % of income', horizontal axis 'Cumulative % of households (poorest to richest)'. Dra"
+]
+},
+{
+"id": "econ16-s2",
+"title": "2. Ireland and a less-developed country: the IHDI",
+"headings": [
+"The Human Development Index: what it measures",
+"How the HDI is calculated and grouped",
+"Reading UNDP data tables",
+"The inequality-adjusted HDI (IHDI)",
+"Comparing Ireland with a less-developed country: HDI, IHDI and loss",
+"Comparing Ireland with a less-developed country: components",
+"Features of less-developed countries: income, people and production",
+"Features of less-developed countries: capital, debt and institutions",
+"Causes and policies to raise human development",
+"Limitations of the HDI and IHDI"
+]
+},
+{
+"id": "econ16-s3",
+"title": "3. Ireland's overseas development programme",
+"headings": [
+"What overseas aid is",
+"The 0.7% target",
+"Irish Aid and why Ireland gives aid",
+"How to evaluate the effectiveness of aid",
+"Priority area 1: gender equality",
+"Priority area 2: reducing humanitarian need",
+"Priority area 3: climate action",
+"Priority area 4: strengthening governance",
+"Problems with aid in general",
+"Debt and other help from richer countries"
+]
+},
+{
+"id": "econ17-s1",
+"title": "1. Globalisation and its implications",
+"headings": [
+"What globalisation is",
+"Drivers of globalisation",
+"Positive implications: efficiency and growth",
+"Positive implications: knowledge, jobs and links",
+"Negative implications: people and jobs",
+"Negative implications: markets, culture and the environment",
+"Negative implications: dependence and instability",
+"Ireland and globalisation",
+"Deglobalisation",
+"Evaluating globalisation"
+]
+},
+{
+"id": "econ17-s2",
+"title": "2. Multinationals and FDI in Ireland",
+"headings": [
+"Multinationals and foreign direct investment defined",
+"Why MNCs invest outside their home country",
+"More reasons MNCs invest abroad",
+"Why MNCs choose Ireland: market, currency and tax",
+"Why MNCs choose Ireland: people, clusters and climate",
+"IDA Ireland",
+"Reading FDI data",
+"FDI in Ireland: checked figures",
+"Worked example: percentage change in FDI inflows",
+"Distortions in Irish FDI data",
+"Effects of MNCs: benefits to Ireland",
+"Effects of MNCs: risks and costs to Ireland",
+"More risks: pressure, reputation and over-reliance",
+"The global minimum corporate tax",
+"Outward FDI by Irish firms",
+"Evaluating the effect of MNCs on Ireland"
+]
+},
+{
+"id": "econ18-s1",
+"title": "1. Irish trade and the balance of payments",
+"headings": [
+"Trade concepts",
+"Reading Irish trade data",
+"Worked example: trade calculations (sample data)",
+"What Ireland trades and with whom",
+"Irish trade: checked figures",
+"How Irish trade has changed",
+"Benefits of trade for Ireland",
+"Costs and risks of trade for Ireland",
+"More costs of trade: profits, exchange rates and distortion",
+"Brexit and Irish trade",
+"The balance of payments account",
+"Calculating the current account balance",
+"Worked example: current account (sample data)",
+"Surplus and deficit on the current account"
+]
+},
+{
+"id": "econ18-s2",
+"title": "2. Competitiveness and comparative advantage",
+"headings": [
+"What competitiveness is",
+"Price and cost factors",
+"Non-price factors",
+"More non-price factors: environment and conditions",
+"Ireland's competitiveness challenges",
+"Government measures to improve competitiveness",
+"Absolute and comparative advantage",
+"Calculating comparative advantage",
+"Worked example: comparative advantage (sample data)",
+"Gains from specialisation and trade",
+"Assumptions and limits",
+"Comparative advantage and competitiveness: Ireland's sources and shift"
+],
+"existingDiagrams": [
+"a table showing output and opportunity costs for two countries and two goods, with the trade at an exchange ra"
+]
+},
+{
+"id": "econ18-s3",
+"title": "3. Free trade, protection and fair trade",
+"headings": [
+"The case for international trade",
+"Methods of trade protection",
+"How a tariff works",
+"Dumping and retaliation",
+"Arguments for protection",
+"Arguments against protection",
+"Recent tariff disputes affecting Ireland and the EU",
+"The fair trade movement",
+"Evaluating free trade, protection and fair trade"
+]
+},
+{
+"id": "econ18-s4",
+"title": "4. Exchange rates",
+"headings": [
+"What an exchange rate is",
+"Exchange-rate systems",
+"How the exchange rate is determined: demand and supply of the euro",
+"Determinants of the exchange rate",
+"Calculations: converting currencies",
+"Effects of a euro appreciation on the Irish economy",
+"Effects of a euro depreciation on the Irish economy",
+"Sterling, Brexit and Irish firms",
+"Evaluating exchange-rate changes"
+],
+"existingDiagrams": [
+"vertical axis 'Price of the euro (US dollars per €1)', horizontal axis 'Quantity of euro (€ per period)'. Down"
+]
+},
+{
+"id": "econ18-s5",
+"title": "5. Trade agreements and global institutions",
+"headings": [
+"Names of the bodies",
+"Forms of trade agreement and integration",
+"The EU single market, customs union and trade policy",
+"EU trade agreements",
+"The World Trade Organisation",
+"The International Monetary Fund",
+"The World Bank",
+"The OECD",
+"Evaluating effectiveness"
+]
+},
+{
+"id": "econ2-s1",
+"title": "1. Scarcity, choice and opportunity cost",
+"headings": [
+"Wants, resources and scarcity",
+"Choice and its consequences",
+"The production possibility frontier",
+"Moving along and shifting the PPF",
+"Opportunity cost",
+"Calculating opportunity cost on the PPF",
+"Opportunity cost for individuals, firms and governments",
+"Evaluating an opportunity cost"
+],
+"existingDiagrams": [
+"PPF for laptops and tablets. Vertical axis 'Laptops (thousands)', horizontal axis 'Tablets (thousands)'. Outwa",
+"same axes. Outward shift to PPF₂ labelled 'more resources or better technology'. Inward shift to PPF₃ labelled"
+],
+"examDrawParts": [
+"Economics Higher 2022 Deferred Q14 (b)(ii): Diagram: Draw the new PPF inside the original curve, shifted to the left and closer to the"
+]
+},
+{
+"id": "econ2-s2",
+"title": "2. Economic agents, incentives, micro and macro",
+"headings": [
+"The economic agents and their roles",
+"How the agents interact",
+"Incentives",
+"What motivates each agent",
+"How governments use incentives",
+"Conflicting incentives",
+"Microeconomics and macroeconomics",
+"Macro aims and a map of the course"
+]
+},
+{
+"id": "econ2-s3",
+"title": "3. Specialisation and cost-benefit analysis",
+"headings": [
+"Specialisation and the division of labour",
+"Why specialisation raises efficiency",
+"Worked example: a small workshop",
+"Advantages and disadvantages of specialisation",
+"The cost-benefit approach",
+"Why a CBA supports decisions",
+"Applying a CBA: who benefits and who pays",
+"Limits of cost-benefit analysis"
+]
+},
+{
+"id": "econ3-s1",
+"title": "1. Sustainability and its indicators",
+"headings": [
+"What sustainable development means",
+"Economic sustainability",
+"Social sustainability",
+"Environmental sustainability",
+"How the three dimensions are linked",
+"Fairness between generations and the SDGs",
+"Indicators of economic growth",
+"Indicators of social cohesion",
+"Indicators of inequality: the Lorenz curve and Gini",
+"Indicators of environmental sustainability",
+"How the indicators relate",
+"Reading indicator data"
+],
+"existingDiagrams": [
+"axes 'Cumulative % of households (poorest to richest)' across and 'Cumulative % of income' up. Draw the 45-deg"
+]
+},
+{
+"id": "econ3-s2",
+"title": "2. What sustainable development means for people, firms and government",
+"headings": [
+"Individuals: behaviour, choices, habits and values",
+"Evaluating individual action",
+"Firms: business decisions and costs",
+"The circular economy",
+"Government: policy tools",
+"Evaluating government policy",
+"Agriculture and sustainability",
+"Trade-offs and the answer shape"
+]
+},
+{
+"id": "econ4-s1",
+"title": "1. Demand, supply and the price mechanism",
+"headings": [
+"What a market is and how a market economy works",
+"Demand and the law of demand",
+"Supply and the law of supply",
+"Equilibrium, surplus and shortage",
+"Reading equilibrium from a table (sample data)",
+"The price mechanism and its functions",
+"Critical analysis of the price mechanism: strengths",
+"Critical analysis of the price mechanism: weaknesses",
+"Evaluation: how well does the price mechanism allocate resources?"
+],
+"existingDiagrams": [
+"axes Price (€) and Quantity. Downward-sloping D, upward-sloping S, crossing at E with P₀ and Q₀ on the axes (d"
+],
+"examDrawParts": [
+"Economics Higher 2015 Q1 (a)(i): Axes: price (€) on the vertical axis and quantity ('000 units) on the horizontal axis.\nDem",
+"Economics Ordinary 2015 Q2 (a)(i): Draw price (EUR) on the vertical axis and quantity demanded (units) on the horizontal axis",
+"Economics Ordinary 2015 Q2 (a)(ii): Use the same axes, with price (EUR) on the vertical axis and quantity supplied (units) on ",
+"Economics Ordinary 2015 Q2 (a)(iii): Mark the point where the D/C and S/C curves cross, at EUR300 and 30,000 units.\nDraw a dott",
+"Economics Higher 2016 Q1 (a)(ii): Movement along S: A change in the good's own price moves us along the same supply curve. T",
+"(+18 more)"
+]
+},
+{
+"id": "econ4-s2",
+"title": "2. Changes in demand and supply, and technology",
+"headings": [
+"Movement along a curve versus a shift of the curve",
+"Determinants of demand",
+"Determinants of supply",
+"The four single-shift cases",
+"Worked numbers for single shifts (sample data)",
+"Simultaneous shifts of demand and supply",
+"Applying shifts to Irish markets",
+"Technology and the market economy: costs, products and prices",
+"Technology: jobs, winners and losers, and evaluation"
+],
+"existingDiagrams": [
+"axes Price (€) and Quantity. Case 1: S with D₁ and D₂ (D₂ right), E₁ to E₂, P₂ above P₁, Q₂ above Q₁. Case 2: ",
+"axes Price (€) and Quantity. S₁ shifts right to S₂ with D unchanged. E₁ moves to E₂, P₂ below P₁, Q₂ above Q₁."
+],
+"examDrawParts": [
+"Economics Higher 2015 Q1 (b)(i): Diagram: draw a demand and supply graph for wheat, with price on the vertical axis and qua",
+"Economics Higher 2015 Q1 (b)(ii): Diagram: draw a supply and demand graph for wheat, with price on the vertical axis and qua",
+"Economics Higher 2015 Q1 (b)(iii): Diagram: draw a demand and supply graph for wheat, with price on the vertical axis and qua",
+"Economics Higher 2016 Q1 (a)(ii): Movement along S: A change in the good's own price moves us along the same supply curve. T",
+"Economics Higher 2017 Q1 (b)(i): Diagram: draw a demand curve D and a supply curve S1 crossing at the equilibrium price P1 ",
+"(+17 more)"
+]
+},
+{
+"id": "econ5-s1",
+"title": "1. Consumers: role, incentives, rationality and Irish spending",
+"headings": [
+"The economic role of consumers",
+"Incentives and consumer behaviour",
+"Evaluating incentives",
+"The rational-consumer assumption",
+"Behavioural evidence against rationality",
+"More limits to rationality: loss, information and values",
+"Nudges and choice architecture",
+"A balanced verdict on the rationality assumption",
+"Reading Irish consumer-expenditure data: method",
+"Irish household spending: checked figures",
+"Worked example and Engel's law",
+"Interpreting the pattern and its limits"
+]
+},
+{
+"id": "econ5-s2",
+"title": "2. Price elasticity of demand",
+"headings": [
+"What elasticity and price elasticity of demand measure",
+"The PED formulas",
+"Stating and interpreting the answer",
+"Worked calculations",
+"The PED diagram",
+"Determinants of PED",
+"PED and total revenue"
+],
+"existingDiagrams": [
+"axes Price (€) on the vertical and Quantity on the horizontal. Draw a steep D (inelastic) and a flat D (elasti"
+],
+"examDrawParts": [
+"Economics Higher 2019 Q3 (b)(ii): Diagram 1, price inelastic demand (PED less than 1): label the vertical axis Price and the"
+]
+},
+{
+"id": "econ5-s3",
+"title": "3. Income elasticity of demand and using elasticities",
+"headings": [
+"Income elasticity of demand: the formula",
+"Interpreting YED",
+"Worked YED calculations",
+"Uses of PED by individuals",
+"Uses of PED by firms",
+"Uses of YED by firms",
+"Uses of PED and YED by the government",
+"Evaluating the uses of elasticity"
+]
+},
+{
+"id": "econ6-s1",
+"title": "1. Firms: role, incentives and objectives",
+"headings": [
+"The economic role of firms",
+"Profit as reward and signal",
+"Positive incentives for firms",
+"Negative incentives for firms",
+"Evaluating incentives for firms",
+"Objectives other than profit maximisation",
+"Ownership, control and the principal-agent problem",
+"Social enterprises, co-operatives and credit unions",
+"Critique: are other objectives sensible?"
+]
+},
+{
+"id": "econ6-s2",
+"title": "2. Costs and revenue",
+"headings": [
+"Cost concepts: fixed, variable, normal profit",
+"Total costs and the total cost diagram",
+"Average costs",
+"Marginal cost",
+"The relationship between MC and AC",
+"Revenue",
+"Revenue curves",
+"Worked calculations from a table"
+],
+"existingDiagrams": [
+"x-axis 'Output (units)', y-axis 'Costs (€)'. Plot each point from the table. Draw TFC horizontal at 60, TVC fr",
+"axes 'Costs (€)' and 'Output (Q)'. Draw AFC falling, AVC and AC U-shaped, and MC U-shaped, cutting AVC and AC ",
+"two panels, axes 'Price/Revenue (€)' and 'Quantity'. Panel 1: horizontal AR = MR = D at €45. Panel 2: downward"
+],
+"examDrawParts": [
+"Economics Higher 2015 Q3 (b)(ii): Axes: costs (€) on the vertical axis and output (units of bread) on the horizontal axis.\nF",
+"Economics Higher 2017 Q3 (a)(iv): Draw axes: costs on the vertical axis and quantity (output) on the horizontal axis.\nPlot A",
+"Economics Ordinary 2017 Q2 (i): Label the horizontal axis Quantity (units of output).\nLabel the vertical axis Costs (euro)",
+"Economics Higher 2018 Q3 (a)(ii): Draw the horizontal axis labelled Output (units), from 0 to 7.\nDraw the vertical axis labe",
+"Economics Higher 2020 Q4 (b)(ii): Plot MC at Q = 1 to 5: 10, 7, 9, 16, 28. Plot ATC at Q = 1 to 5: 20, 13.5, 12, 13, 16.\nDra",
+"(+5 more)"
+]
+},
+{
+"id": "econ6-s3",
+"title": "3. Short run, long run and profit maximisation",
+"headings": [
+"Short run and long run",
+"The law of diminishing marginal returns",
+"Why short-run cost curves are U-shaped",
+"The short-run decision: continue or close",
+"Shutdown worked example",
+"The long run: normal profit, exit and entry",
+"The conditions for profit maximisation",
+"Diagram D6 and finding the output from a table",
+"Second condition: a worked example"
+],
+"existingDiagrams": [
+"axes 'Costs (€)' and 'Output (Q)'. Draw SRAC and MC, with MC cutting SRAC from below at SRAC's lowest point. L",
+"axes 'Costs and revenue (€)' and 'Output (Q)'. Draw MR (horizontal for a price-taker, falling below AR for a p"
+],
+"examDrawParts": [
+"Economics Higher 2016 Q4 (b)(iii): Draw a graph with output on the horizontal axis and euro on the vertical axis.\nPlot MR as ",
+"Economics Higher 2022 Deferred Q14 (c)(i): Draw the vertical axis labelled Cost (€) and the horizontal axis labelled Output.\nDraw the",
+"Economics Higher 2025 Q16 (b)(ii): Axes: Label the vertical axis Average cost and the horizontal axis Output, with Q1 to Q5 m"
+]
+},
+{
+"id": "econ6-s4",
+"title": "4. Economies and diseconomies of scale",
+"headings": [
+"Scale and the long-run average cost curve",
+"Internal economies of scale",
+"Internal diseconomies of scale",
+"External economies and diseconomies",
+"Minimum efficient scale and the size of firms",
+"Sample LRAC data",
+"Why small firms survive",
+"Evaluation and the answer shape"
+],
+"existingDiagrams": [
+"axes 'Average cost (€)' and 'Output (Q)'. Draw at least four U-shaped SRAC curves (SRAC 1 to 4) left to right,"
+],
+"examDrawParts": [
+"Economics Higher 2025 Q16 (b)(ii): Axes: Label the vertical axis Average cost and the horizontal axis Output, with Q1 to Q5 m"
+]
+},
+{
+"id": "econ7-s1",
+"title": "1. The government in a mixed economy",
+"headings": [
+"Economic systems: market and command",
+"The mixed economy and Ireland",
+"Providing, redistributing and setting the rules",
+"Regulating, stabilising and protecting",
+"State ownership and semi-state bodies",
+"The case for and against privatisation",
+"Evaluating the government's role"
+]
+},
+{
+"id": "econ7-s2",
+"title": "2. Taxes, subsidies, price controls and legislation in markets",
+"headings": [
+"Why and how governments intervene in markets",
+"Direct and indirect taxes",
+"The effect of an indirect tax on a market",
+"Who bears the tax and how much it raises",
+"Advantages and disadvantages of indirect taxes",
+"Excise duties and taxes aimed at behaviour",
+"Subsidies and grants",
+"Why use subsidies, and tax versus subsidy",
+"Maximum prices (price ceilings)",
+"Minimum prices (price floors) and quotas",
+"Legislation, information and incentives",
+"Evaluating an intervention"
+],
+"existingDiagrams": [
+"Price (€) and Quantity axes. Draw D, S₁, and S₂ parallel above S₁ by the tax. Mark E₁ (P₁, Q₁), E₂ (P₂, Q₂), t",
+"Price (€) and Quantity axes. Draw D and S₁, then S₂ to the right (below S₁ by the subsidy). Mark E₁ (P₁, Q₁) a",
+"Price (€) and Quantity axes, with S, D and equilibrium E (Pₑ, Qₑ). Draw a horizontal line at P_max below Pₑ. M",
+"Price (€) and Quantity axes, with S, D and equilibrium E. Draw a horizontal line at P_min above Pₑ. Mark Q_D a"
+],
+"examDrawParts": [
+"Economics Higher 2017 Q1 (b)(iii): Diagram: draw a demand curve D and a supply curve S crossing at the equilibrium price P1 a",
+"Economics Higher 2017 Q1 (c)(i): Draw axes: price (rent) P on the vertical axis and quantity Q on the horizontal axis.\nDraw",
+"Economics Higher 2019 Q1 (b)(iii): Lower costs: a subsidy is a government payment that lowers the cost of production for cris",
+"Economics Higher 2022 Q16 (c)(i): Draw price (P) on the vertical axis and quantity of fast fashion (Q) on the horizontal axi",
+"Economics Higher 2022 Deferred Q16 (b)(i): Diagram axes: Price (€) on the vertical axis and Quantity of alcohol on the horizontal axi",
+"(+3 more)"
+]
+},
+{
+"id": "econ7-s3",
+"title": "3. Regulation in the Irish economy",
+"headings": [
+"What regulation is",
+"Why markets are regulated",
+"The main Irish regulators",
+"The Central Bank and the ECB",
+"EU regulation",
+"Deregulation",
+"How regulators work",
+"Is regulation effective? Benefits, costs and examples",
+"Why regulation can fail"
+]
+},
+{
+"id": "econ8-s1",
+"title": "1. Market structures and their features",
+"headings": [
+"Why economists use models and market structures",
+"The features that classify a market",
+"Perfect competition: features and critique",
+"Monopoly: features and critique",
+"Monopolistic competition: features and critique",
+"Oligopoly: features and critique",
+"Comparing the four structures",
+"Price, change over time and Irish examples"
+]
+},
+{
+"id": "econ8-s2",
+"title": "2. Perfect competition",
+"headings": [
+"The perfectly competitive firm and industry",
+"Profit maximisation",
+"Short-run equilibrium: profit, normal profit and loss",
+"Worked example: price decisions in the short run",
+"Long-run equilibrium",
+"Adjusting to a change in demand or supply",
+"Efficiency of perfect competition",
+"Advantages and disadvantages of perfect competition"
+],
+"existingDiagrams": [
+"Price/Cost (€) axis and Quantity axis. Draw D = AR = MR horizontal, MC rising, AC U-shaped. Label E where MC =",
+"Price/Cost (€) and Quantity axes. Draw D = AR = MR horizontal, rising MC cutting AC and AVC at their lowest po",
+"Price/Cost (€) and Quantity axes. Draw D = AR = MR horizontal touching the lowest point of AC at E, with MC cu",
+"draw the market on the left (D₁ to D₂, new price P₂ and quantity Q₂, then S₁ to S₂). Draw the firm on the righ"
+],
+"examDrawParts": [
+"Economics Higher 2017 Q2 (a)(i): Short run diagram: draw two axes, price/costs (vertical) and quantity (horizontal).\nDraw a",
+"Economics Higher 2022 Deferred Q12 (b)(i): Draw price/cost on the vertical axis and quantity on the horizontal axis.\nDraw a horizonta",
+"Economics Higher 2023 Q12 (a)(iii): Axes: Price (P, C) on the vertical axis and Quantity on the horizontal axis.\nDraw a U-shap"
+]
+},
+{
+"id": "econ8-s3",
+"title": "3. Monopoly",
+"headings": [
+"What a monopoly is",
+"Sources of monopoly power: barriers to entry",
+"Equilibrium and supernormal profit",
+"Worked example: a monopoly's best output",
+"A change in demand or costs",
+"Comparison with perfect competition",
+"Advantages and disadvantages of monopoly",
+"Natural monopoly",
+"Price discrimination"
+],
+"existingDiagrams": [
+"Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it (twice as steep for a straight-lin",
+"draw the same monopoly diagram with a second demand (D₂, MR₂) or second cost curves (MC₂, AC₂), the new equili"
+],
+"examDrawParts": [
+"Economics Higher 2015 Q2 (a)(ii): Diagram: draw price/costs on the vertical axis and quantity on the horizontal axis. Draw a",
+"Economics Higher 2019 Q2 (b)(i): Axes: Draw Price and Costs on the vertical axis and Quantity on the horizontal axis.\nCurve",
+"Economics Higher 2022 Q12 (b)(ii): Diagram: Draw Price and Costs on the vertical axis and Quantity on the horizontal axis.\nDi",
+"Economics Higher 2025 Q11 (b)(i): Axes: Draw the vertical axis as Price/Cost (EUR) and the horizontal axis as Quantity.\nDema"
+]
+},
+{
+"id": "econ8-s4",
+"title": "4. Monopolistic competition and oligopoly",
+"headings": [
+"Monopolistic competition: what it is",
+"Monopolistic competition: short-run equilibrium",
+"Monopolistic competition: long-run equilibrium",
+"Evaluating monopolistic competition",
+"Oligopoly: how firms behave",
+"Oligopoly: non-price competition and collusion",
+"Oligopoly: the kinked demand curve",
+"Advantages and disadvantages of oligopoly",
+"Competition and market power: price and output"
+],
+"existingDiagrams": [
+"Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it, MC and U-shaped AC. Mark E at MC ",
+"Price/Cost (€) and Quantity axes. Draw the kinked AR = D, MR with its vertical gap, MC and AC. Mark E in the g"
+],
+"examDrawParts": [
+"Economics Ordinary 2015 Q1 (a)(ii): Equilibrium output: start from point S, already shown where MR meets MC, and draw a vertic",
+"Economics Higher 2016 Q2 (a)(iii): Diagram: Draw P on the vertical axis and Q on the horizontal axis. Draw a demand curve ABC",
+"Economics Higher 2018 Q2 (b)(i): Diagram: draw price on the vertical axis and quantity on the horizontal axis.\nDraw a kinke",
+"Economics Higher 2020 Q2 (b)(i): Draw a diagram with price and costs on the vertical axis and quantity on the horizontal ax",
+"Economics Higher 2020 Q2 (b)(ii): Draw the same axes with AC and MC. Show the original demand D1 = AR1 and MR1 for reference",
+"(+2 more)"
+]
+},
+{
+"id": "econ8-s5",
+"title": "5. Market concentration and competition regulation",
+"headings": [
+"Measuring concentration: the Herfindahl-Hirschman index",
+"Calculating the HHI: steps and worked examples",
+"Reading the HHI: benchmarks",
+"The concentration ratio",
+"Collecting data and the limits of the HHI",
+"Implications of high concentration",
+"Why concentration is a problem",
+"Irish competition law and the CCPC",
+"European competition law and the European Commission",
+"Evaluating competition policy"
+]
+},
+{
+"id": "econ9-s1",
+"title": "1. Factor markets and the demand for labour",
+"headings": [
+"Goods and services markets and factor markets",
+"The four factors of production and their rewards",
+"Characteristics of land, labour and capital",
+"Capital deepening, capital widening and human capital",
+"Mobility of factors of production",
+"Occupational mobility, improving mobility and the effects of low mobility",
+"Derived demand",
+"What changes the demand for labour",
+"Costs of employing labour, government policy and movement versus shift",
+"The demand curve for labour and why it slopes downward",
+"Worked example: movement and shift (sample data)"
+],
+"existingDiagrams": [
+"wage rate (€ per hour) on the vertical axis, quantity of labour on the horizontal axis. Draw a downward-slopin"
+],
+"examDrawParts": [
+"Economics Higher 2022 Q11 (b)(i): Diagram: Draw Price on the vertical axis and Quantity of land on the horizontal axis.\nDiag",
+"Economics Higher 2022 Deferred Q16 (c)(iii): Diagram: Draw a downward-sloping demand curve D for land and a vertical supply curve S.\nDi"
+]
+},
+{
+"id": "econ9-s2",
+"title": "2. Marginal productivity: MPP and MRP",
+"headings": [
+"Marginal physical product (MPP) and marginal revenue product (MRP)",
+"Diminishing returns and the shape of MPP",
+"Calculating MPP and MRP",
+"Worked example: perfect competition (sample data)",
+"Worked example: imperfect competition (sample data)",
+"The hiring rule",
+"MRP as the firm's demand curve for labour",
+"Usefulness of MPP and MRP to an employer",
+"Usefulness of MPP and MRP to an employee",
+"Limits of MRP and a critical verdict"
+],
+"existingDiagrams": [
+"MRP / wage rate (€) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw "
+],
+"examDrawParts": [
+"Economics Higher 2017 Q3 (c)(i): Diagram: draw the wage on the vertical axis and quantity of labour on the horizontal axis."
+]
+},
+{
+"id": "econ9-s3",
+"title": "3. The supply of labour",
+"headings": [
+"What supply of labour means",
+"Factors that change the supply of labour",
+"More factors, and movement versus shift",
+"The market supply curve for labour",
+"The individual supply curve and the backward bend",
+"Why the market curve still slopes upward"
+],
+"existingDiagrams": [
+"wage rate (€ per hour) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Dr",
+"wage rate (€ per hour) on the vertical axis, hours of work supplied per week on the horizontal axis. Draw a cu"
+]
+},
+{
+"id": "econ9-s4",
+"title": "4. Labour market equilibrium, intervention and wage differentials",
+"headings": [
+"Labour market equilibrium",
+"Worked example: finding equilibrium (sample data)",
+"The national minimum wage and its effect on the diagram",
+"Worked example: a minimum wage above equilibrium (sample data)",
+"Arguments for and against a minimum wage",
+"The living wage",
+"A tax on labour",
+"Worked example: a tax on labour (sample data)",
+"Wage differentials: market reasons",
+"Wage differentials: non-market reasons and evaluation",
+"The gender pay gap",
+"Labour shortages and surpluses in practice"
+],
+"existingDiagrams": [
+"wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw a downward-slopi",
+"the labour market diagram with D_L, S_L, W_E and Q_E. Add a horizontal line 'minimum wage' above W_E. Mark Q_D",
+"wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw D_L and S_L. Shi"
+],
+"examDrawParts": [
+"Economics Higher 2025 Q6 (b): Draw a horizontal line above W_E at the minimum wage of EUR 13.50 per hour and label it mi"
+]
+}
+]

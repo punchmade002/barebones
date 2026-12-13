@@ -1,0 +1,947 @@
+[
+{
+"id": "phy20-s1",
+"title": "1. Doping, the diode and non-ohmic conductors",
+"headings": [
+"Conductors, insulators and semiconductors",
+"Electrons and holes: how a semiconductor conducts",
+"Doping and the two types of semiconductor",
+"The p-n junction and the depletion layer",
+"The diode in forward and reverse bias",
+"The diode I–V graph and why a diode is not ohmic",
+"Worked calculations: diode resistance and the protective resistor",
+"Investigation: current and voltage for a diode (circuit and method)",
+"Investigation: diode graph, conclusion and precautions",
+"Non-ohmic conductors and the filament bulb",
+"Why a filament's resistance rises with voltage",
+"Investigation: current and voltage for a filament bulb",
+"Investigation: bulb analysis, conclusion and errors",
+"Worked calculation: resistance of a filament bulb",
+"Secondary data: analysing data on diodes and bulbs"
+],
+"existingDiagrams": [
+"a silicon crystal as a grid of atoms with bonds drawn as pairs of dots. Draw one version with a phosphorus ato",
+"a p-n junction, p region on the left and n on the right. Shade the depletion layer, put minus signs on its p s",
+"the structure of a diode, p-type joined to n-type. Label the connection to the p side the anode and the connec",
+"current I (mA) on the vertical axis against voltage V (V) on the horizontal axis. Forward: flat until the junc",
+"current I (vertical) against voltage V (horizontal) for a filament bulb. Draw a curve through the origin that ",
+"supply, switch, variable resistor (or variable supply) and bulb in series, with an ammeter in series and a vol"
+],
+"examDrawParts": [
+"Physics Higher 2016 Q8 Part 4: Diagram: Draw a block of p-type material joined to a block of n-type material. Label the p",
+"Physics Higher 2018 Q10 Part 10: Diagram: Draw a half-wave rectifier with an a.c. input supply in series with a diode, and ",
+"Physics Higher 2018 Q10 Part 11: Diagram: Draw a current-time graph with a series of positive humps above the time axis, on",
+"Physics Higher 2019 Q4 Part 1: Diagram: draw a variable supply connected to a semiconductor diode, with an ammeter in ser",
+"Physics Higher 2020 Q10 (b)(v): Diagram: Draw a p-n junction with the p-type region on the left and the n-type region on t",
+"(+20 more)"
+]
+},
+{
+"id": "phy20-s2",
+"title": "2. Transistors and semiconductors in the real world",
+"headings": [
+"The thermistor and its resistance–temperature graph",
+"Why a thermistor's resistance falls as it warms",
+"The LDR (light-dependent resistor)",
+"The LED (light-emitting diode)",
+"Protecting an LED with a series resistor",
+"LED compared with a filament bulb",
+"The transistor: structure and symbol",
+"The transistor as a switch",
+"Voltage sharing between two resistors in series",
+"Where to put the sensor in a switching circuit",
+"Circuit diagrams for sensor switches",
+"Worked calculations: sensor circuits",
+"Research brief: the question and judging sources",
+"Research brief: benefits of semiconductors",
+"Research brief: costs, Ireland and the conclusion"
+],
+"existingDiagrams": [
+"resistance R (vertical) against temperature θ (horizontal). Draw a curve that falls steeply at low temperature",
+"the LDR symbol, a resistor rectangle with two arrows pointing at it.",
+"the LED symbol, the diode symbol with two arrows pointing away from it.",
+"three layers in a row: n-type (collector), a thin p-type middle layer (base), n-type (emitter). Give each laye",
+"label the base, collector and emitter, with the arrow on the emitter, the sensor and fixed resistor in series "
+],
+"examDrawParts": [
+"Physics Higher 2017 Q12 Part 13: Diagram: the first layer, on the left, is n-type.\nDiagram: the middle layer is p-type.\nDia",
+"Physics Higher 2019 Q12 Part 20: Diagram: draw the transistor symbol with a base line, a collector line and an emitter line",
+"Physics Higher 2019 Q12 Part 21: Diagram: draw an NPN transistor with its base connected to the supply through a bias resis",
+"Physics Higher 2021 Q13 (b)(iv): Diagram: three layers side by side, labelled collector (n), base (p) and emitter (n).",
+"Physics Higher 2021 Q13 (b)(v): Diagram: a npn transistor symbol, with its collector, base and emitter labelled.\nDiagram: ",
+"(+9 more)"
+]
+},
+{
+"id": "phy21-s1",
+"title": "1. Electrical energy, power and the heating effect",
+"headings": [
+"Electrical energy and power",
+"The heating effect of an electric current",
+"Deriving W = I²Rt, P = I²R and P = V²/R",
+"Choosing the right power formula",
+"Worked example: power from VI and from V²/R",
+"Worked example: a kettle's current and resistance",
+"Worked example: heat from a coil, and doubling the current",
+"How power changes with current, and in series and parallel",
+"Worked example: which resistor converts more power",
+"Rate of conversion of energy in components",
+"Worked example: a motor's input power and coil heat",
+"Modelling the heating effect from data",
+"Worked example: temperature rise of water",
+"Worked example: finding R from the gradient",
+"Cables and the heating effect",
+"Why electrical energy is transmitted at high voltage",
+"Worked comparison: one line at three voltages",
+"The cost of electrical energy",
+"Worked example: energy and cost of using an appliance"
+],
+"existingDiagrams": [
+"a circuit with a supply, a resistor (or heater), an ammeter in series with it and a voltmeter in parallel with",
+"two graphs. (a) Power (W) against current (A): a parabola from the origin. (b) Power (W) against I² (A²): a st",
+"a power supply with a variable resistor, an ammeter in series with the heating coil, the coil in a lagged beak",
+"a graph of temperature rise Δθ (y-axis, K or °C) against I² (x-axis, A²): a straight line through the origin, "
+],
+"examDrawParts": [
+"Physics Ordinary 2016 Q4 (i): Diagram: draw a heating coil in a calorimeter holding a fixed mass of water, connected in ",
+"Physics Ordinary 2016 Q4 (iv): Diagram: draw a graph on graph paper with I² on the horizontal axis and Δθ on the vertical",
+"Physics Higher 2018 Q4 Part 1: Diagram: a circuit with a power supply, a rheostat, an ammeter and a heating coil connecte",
+"Physics Higher 2021 Q5 (i): Diagram: Draw a power source connected to the heating coil.\nDiagram: Include a rheostat in",
+"Physics Higher 2022 Q5 (i): Diagram: Draw the heating coil immersed in the olive oil, labelled heating coil.\nDiagram: ",
+"(+2 more)"
+]
+},
+{
+"id": "phy21-s2",
+"title": "2. Fuses, circuit breakers and mains safety",
+"headings": [
+"The mains supply and its three wires",
+"What can go wrong: overload, short circuit and earth fault",
+"How a fuse works",
+"Where the fuse goes",
+"Choosing a fuse rating",
+"Worked example: fuse ratings for four appliances",
+"Worked example: the 13 A plug limit",
+"Circuit breakers and the MCB",
+"Earthing",
+"The RCD",
+"The RCD test button and where an RCD matters",
+"Summary of safety devices",
+"Worked example: short-circuit and earth-fault currents",
+"Worked example: will an RCD trip?"
+],
+"existingDiagrams": [
+"a three-pin plug as a labelled sketch. Label the live (brown), neutral (blue) and earth (green and yellow) wir",
+"a circuit with a fuse in series in the live line to a heater, a switch, and the neutral line returning. Mark t",
+"an appliance with a metal casing and the live wire touching the casing in a fault. Draw the earth wire from th"
+]
+},
+{
+"id": "phy22-s1",
+"title": "1. Magnetic fields and magnets",
+"headings": [
+"Magnets, poles and magnetic materials",
+"Domains and induced magnetism",
+"The magnetic field and field lines",
+"Drawing the field of a bar magnet and a horseshoe magnet",
+"Investigation: plotting a field with a compass",
+"Investigation: plotting a field with iron filings",
+"The fields of two magnets close together",
+"The magnetic field of a straight current-carrying wire",
+"Investigation: the field around a straight wire",
+"The magnetic field of a solenoid",
+"Strengthening a solenoid and plotting its field",
+"The effect of a ferrous core",
+"Permanent and temporary magnets",
+"Research brief: how magnets are used (method)",
+"Research findings: electromagnets in use",
+"Research findings: permanent magnets and other uses",
+"Research conclusion: choosing between the two types"
+],
+"existingDiagrams": [
+"a bar magnet with at least six field lines. Label N and S. Put arrowheads pointing away from N on every line, ",
+"a U-shaped magnet with N and S labelled and parallel straight lines with arrows from N to S across the gap.",
+"the bar magnet on paper with the compass at one position, the dots marked beside it and the joined line with a",
+"a dot or cross at the centre with at least two concentric circles, wider apart further out, with arrowheads an",
+"the vertical wire through the card, the supply with switch and variable resistor in series, and compasses plac",
+"a solenoid with a battery or power supply and the current direction marked. Draw the field lines in and around",
+"the solenoid with an iron core and the lines running through it, with the N and S ends labelled. A denser patt"
+],
+"examDrawParts": [
+"Physics Ordinary 2015 Q12 Part 16: Diagram: Draw straight, parallel field lines inside the coil running from one end to the o",
+"Physics Ordinary 2016 Q12 Part 6: Diagram: draw the bar magnet, labelled N on the left and S on the right.\nDiagram: draw two",
+"Physics Higher 2018 Q9 Part 4: Diagram: a long straight wire drawn in cross-section as a dot, labelled current I out of t",
+"Physics Higher 2018 Q9 Part 5: Diagram: a solenoid drawn as a coil of loops, with straight field lines running through th",
+"Physics Higher 2018 Q11 (b): Diagram: Draw curved field lines spreading out around the Earth, closest together at the p",
+"(+9 more)"
+]
+},
+{
+"id": "phy22-s2",
+"title": "2. The motor effect and the DC motor",
+"headings": [
+"The motor effect",
+"What the size of the force depends on",
+"Investigation: showing the motor effect",
+"Investigation: how the force depends on the current",
+"Investigation: method, graph and errors",
+"Finding the flux density from the graph (Higher Level only)",
+"Fleming's left-hand rule: the direction of the force",
+"The force on a moving charge",
+"The tesla and F = BIL (Higher Level only)",
+"Worked examples with F = BIL (Higher Level only)",
+"Moving charge: the formula F = Bqv (Higher Level only)",
+"Deriving F = Bqv (Higher Level only)",
+"Circular path of a charge in a field (Higher Level only)",
+"The DC motor: parts",
+"The DC motor: why the coil turns",
+"The split-ring commutator",
+"Changing a motor, and real motors"
+],
+"existingDiagrams": [
+"the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field dire",
+"the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit w",
+"a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cros",
+"a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.",
+"a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the t"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q10 Part 11: Diagram: draw a permanent magnet with a cylindrical coil sitting in its gap, and a paper c",
+"Physics Higher 2016 Q12 Part 19: Diagram: draw a coil of wire on an axle between the poles of a magnet, with the coil conne",
+"Physics Higher 2017 Q11 (a): Diagram: a horseshoe magnet with its north and south poles labelled.\nDiagram: a straight c",
+"Physics Higher 2020 Q10 (b)(i): Diagram: Draw a coil on an iron core between the north and south poles of a permanent magn",
+"Physics Higher 2020 Q10 (b)(ii)(a): Diagram: a galvanometer with a low resistance shunt connected across its two terminals, la",
+"(+9 more)"
+]
+},
+{
+"id": "phy23-s1",
+"title": "1. Flux and the laws of induction",
+"headings": [
+"Electromagnetic induction: making a current from a magnetic field",
+"Investigation: apparatus for induced emf in a coil",
+"Investigation: method and observations",
+"Investigation: conclusions, variables and errors",
+"Magnetic flux (Higher Level only)",
+"Faraday's law (Higher Level only)",
+"Faraday's law as an equation (Higher Level only)",
+"Calculating induced emf: method and a coil example (Higher Level only)",
+"Calculating induced emf: a loop entering a field and a turning coil (Higher Level only)",
+"Lenz's law (Higher Level only)",
+"Finding the direction of an induced current (Higher Level only)"
+],
+"existingDiagrams": [
+"a bar magnet with N and S poles marked, being moved towards a coil. Label the coil, the galvanometer, the conn",
+"a bar magnet's N pole moving towards a coil connected to a galvanometer. Label the direction of motion, the in"
+],
+"examDrawParts": [
+"Physics Ordinary 2015 Q12 Part 18: Diagram: draw a solenoid connected to a galvanometer, with a bar magnet beside one end. La",
+"Physics Higher 2024 Q12 (b)(vii): Diagram: Draw a primary coil with few turns connected to a d.c. power supply, in series wi"
+]
+},
+{
+"id": "phy23-s2",
+"title": "2. Generators, alternating current and uses of induction",
+"headings": [
+"The generator effect",
+"The a.c. generator: construction",
+"The a.c. generator: how it works and its output",
+"Coil position, emf and frequency",
+"The d.c. generator",
+"Comparing the a.c. and d.c. generators",
+"Alternating current: peak value, frequency and r.m.s. value",
+"Peak and r.m.s. values (Higher Level only)",
+"Calculations with r.m.s. values and graphs (Higher Level only)",
+"Researching uses of induction: method and common principle",
+"Uses of induction: bicycle dynamo and guitar pickup",
+"Uses of induction: metal detector and induction hob",
+"Uses of induction: wireless charging and regenerative braking",
+"Evaluating the uses of induction"
+],
+"existingDiagrams": [
+"a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushe",
+"the coil and magnet as in the a.c. generator, but with a split-ring commutator touching two carbon brushes. La"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q11 (b): Diagram: For (i) the a.c. supply, draw a sine wave of voltage against time, with the axes ",
+"Physics Higher 2018 Q10 Part 9: Diagram: Draw two graphs of current against time, each with current in amperes on the vert",
+"Physics Higher 2020 Q9 (viii): Diagram: Draw a horizontal time axis labelled t and a vertical current axis labelled I. Dr",
+"Physics Higher 2023 Deferred Q10 (v): Diagram: Draw the oscilloscope screen as a graph, with time on the horizontal axis and lab",
+"Physics Higher 2024 Q12 (b)(ii): Diagram: Draw voltage on the vertical axis and time on the horizontal axis, with both axes",
+"(+4 more)"
+]
+},
+{
+"id": "phy23-s3",
+"title": "3. Transformers",
+"headings": [
+"What a transformer is and how it is built",
+"How a transformer works: mutual inductance",
+"The turns-ratio equation",
+"Step-up and step-down transformers: worked examples",
+"Power and current in a transformer",
+"Efficiency of a transformer and why energy is lost",
+"Calculating the efficiency of a transformer",
+"Applications of transformers"
+],
+"existingDiagrams": [
+"two coils of insulated wire on a laminated soft-iron core. Label the primary coil, the secondary coil, the iro"
+],
+"examDrawParts": [
+"Physics Higher 2018 Q10 Part 12: Diagram: Draw a primary coil with few turns connected to a d.c. supply in series with a ma",
+"Physics Higher 2018 Q10 Part 15: Diagram: Draw an a.c. input connected to a primary coil.\nDiagram: Draw a secondary coil wi"
+]
+},
+{
+"id": "phy23-s4",
+"title": "4. Generation and the National Grid",
+"headings": [
+"Electricity from power station to home: the National Grid",
+"The path of electricity from generator to home",
+"Why energy is lost in transmission",
+"Why the grid uses high voltage",
+"Calculating transmission losses",
+"Other losses and why a.c. won",
+"Research: transmission losses and how to reduce them",
+"Research: issues in generation and distribution",
+"Generation sources: fossil fuels and renewables",
+"Intermittency, storage and interconnectors",
+"Issues in distribution"
+],
+"existingDiagrams": [
+"a block diagram from left to right. Label: power station generator, step-up transformer, high-voltage transmis"
+]
+},
+{
+"id": "phy24-s1",
+"title": "1. The electron and thermionic emission",
+"headings": [
+"Cathode rays and the discovery of the electron",
+"Properties of the electron and the charge e",
+"Electrons absorbed by metals",
+"Thermionic emission and the hot cathode",
+"The cathode ray tube",
+"Investigation: does a hot metal emit electrons? (secondary data)",
+"Reading the sample data and judging it",
+"Energy and speed of an accelerated electron",
+"Deflection of an electron beam: direction",
+"Predicting the effect of a change",
+"Electric deflection: force and path (Higher Level only)",
+"Circular path in a magnetic field (Higher Level only)",
+"Both fields together (Higher Level only)"
+],
+"existingDiagrams": [
+"a glass tube widening to a screen; filament and cathode on the negative terminal of a high-voltage supply; ano",
+"the evacuated tube with filament cathode and metal anode, a heater circuit (low-voltage supply, ammeter), and ",
+"(i) two horizontal plates, top positive, bottom negative, field arrows downwards, the beam entering left and c"
+],
+"examDrawParts": [
+"Physics Ordinary 2015 Q10 Part 6: Diagram: Draw a long glass tube with a cathode at one end, an anode with a small hole at t",
+"Physics Ordinary 2020 Q10 (iv): Diagram: draw a long sealed glass tube with the air removed so there is a vacuum inside it",
+"Physics Higher 2022 Deferred Q10 (a)(i): Diagram: draw an evacuated glass tube with a heated filament and cathode at the left, labe",
+"Physics Higher 2023 Deferred Q6 (i): Diagram: draw axes with voltage V on the horizontal axis and current I on the vertical axi",
+"Physics Higher 2024 Q14 (c)(ii): Diagram: Draw a sealed glass tube with the air removed, and label the vacuum.\nDiagram: Dra"
+]
+},
+{
+"id": "phy24-s2",
+"title": "2. The photoelectric effect",
+"headings": [
+"What the photoelectric effect is",
+"What is observed when intensity and frequency change",
+"Investigation: how intensity and frequency affect photoemission (secondary data)",
+"Reading the sample data and judging it",
+"Why the wave theory of light fails",
+"The photon model of light",
+"Photon energy and counting photons and electrons",
+"Work function, threshold frequency and the photoelectric equation (Higher Level only)",
+"Graphs of the photoelectric equation (Higher Level only)",
+"Worked calculations with the photoelectric equation (Higher Level only)",
+"Thermionic emission compared with the photoelectric effect"
+],
+"existingDiagrams": [
+"an evacuated tube with a metal cathode facing a window and an anode. Draw the incident light, a microammeter a",
+"axes labelled Frequency f (Hz) and Maximum kinetic energy (J). Draw a straight line starting on the f axis at "
+],
+"examDrawParts": [
+"Physics Higher 2027 Sample 1 Q5 (b)(i): Diagram: f = f0: draw no velocity vector, because no electrons are emitted at the threshol"
+]
+},
+{
+"id": "phy24-s3",
+"title": "3. Photocells, sensors and X-rays",
+"headings": [
+"The photocell: structure",
+"How a photocell produces a current",
+"Current against voltage in a photocell",
+"Counting electrons in a photocell",
+"Real-life applications of the photoelectric effect",
+"Research brief: investigating one application from secondary sources",
+"Links to technology, health and sustainability",
+"What X-rays are",
+"The X-ray tube",
+"What happens at the target: heat and X-rays",
+"Maximum photon energy, minimum wavelength and electron speed",
+"Uses and dangers of X-rays",
+"X-ray production compared with the photoelectric effect"
+],
+"existingDiagrams": [
+"an evacuated tube with a large curved cathode facing a window and a small rod anode in front of it. Join the a",
+"a glass tube with a filament cathode (heater supply) on the left, a target anode on the right, a high-voltage "
+],
+"examDrawParts": [
+"Physics Higher 2015 Q7 Part 1: Diagram: a sealed glass tube with a vacuum inside, a heated cathode (filament) at one end,",
+"Physics Ordinary 2016 Q10 Part 7: Diagram: Draw a sealed glass tube containing a vacuum.\nLabel the filament heater and the c",
+"Physics Higher 2017 Q10 Part 6: Diagram: draw an evacuated glass case containing a semi-cylindrical metal cathode, labelle",
+"Physics Higher 2022 Deferred Q11 (v): Diagram: draw axes with the light intensity on the horizontal axis and the resistance of t",
+"Physics Higher 2023 Q10 (vii): Diagram: label a low voltage filament at the cathode end, which is a heating coil.\nDiagram",
+"(+3 more)"
+]
+},
+{
+"id": "phy25-s1",
+"title": "1. Atomic models and emission spectra",
+"headings": [
+"Why the model of the atom changed",
+"The Thomson (plum pudding) model",
+"Rutherford's gold-foil experiment: setup and observations",
+"Rutherford's conclusions and the nuclear model",
+"The Bohr model: energy levels",
+"The Bohr model: quantum leaps",
+"From Bohr to the quantum-mechanical model",
+"Emission spectra: continuous and line",
+"How a line emission spectrum is produced",
+"The relationship E₂ − E₁ = hf (Higher Level only)",
+"Energy-level calculations (Higher Level only)",
+"What spectra tell us about stars",
+"Red shift and the expanding universe"
+],
+"existingDiagrams": [
+"a large circle shaded to show positive charge, with small dots marked − (electrons) scattered inside it. Label",
+"alpha source in a lead box with a narrow opening, thin gold foil, and a movable zinc sulfide screen with a mic",
+"a dot for the nucleus, with an alpha path curving away from it. Label 'alpha particle repelled by the nucleus'"
+],
+"examDrawParts": [
+"Physics Higher 2017 Q9 Part 4: Diagram: draw a labelled spectrometer with a collimator, a table holding the diffraction g",
+"Physics Higher 2020 Q11 (f): Diagram: Draw a small nucleus at the centre with circular orbits around it. Label the nucl",
+"Physics Higher 2021 Q11 (v): Diagram: a beam of alpha particles from an alpha source, passing through a lead collimator",
+"Physics Ordinary 2021 Q6 (k): Diagram: a small nucleus at the centre, with a first electron shell as a circle around it ",
+"Physics Ordinary 2023 Q12 (iii): Diagram: Draw a nucleus at the centre containing the protons and neutrons, labelled p and ",
+"(+5 more)"
+]
+},
+{
+"id": "phy25-s2",
+"title": "2. Radioactivity: detection and the three emissions",
+"headings": [
+"What radioactivity is",
+"Becquerel and the Curies",
+"Ionisation",
+"Counting ion pairs",
+"Detecting radiation: the Geiger–Müller tube",
+"Reading a count rate, and the solid-state detector",
+"Natural background radiation: the evidence",
+"Sources of background radiation",
+"Radon: what it is and why it is dangerous",
+"Measuring and reducing radon",
+"Alpha, beta and gamma: what they are",
+"Alpha, beta and gamma: ionising and penetrating powers",
+"Alpha, beta and gamma: deflection in fields",
+"Nuclear equations: notation and rules",
+"Nuclear equations: alpha and beta decay",
+"Nuclear equations: gamma decay and decay series",
+"Isotopes and nuclear stability",
+"The strong and weak nuclear forces (Higher Level only)",
+"Safety with ionising radiation",
+"Uses of radioactive materials"
+],
+"existingDiagrams": [
+"a GM tube labelled cathode, wire anode, gas, window and case, connected to a high-voltage supply and a counter",
+"a solid-state detector labelled semiconductor, contacts, housing, supply and counter.",
+"a source in a lead box with a narrow opening and a magnetic field into the page (crosses). Draw three paths fr"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q12 Part 15: The detector is a Geiger-Müller tube.\nDiagram: draw a metal cylinder case (the cathode) wi",
+"Physics Higher 2021 Q11 (iv): Diagram: a Geiger-Müller tube, a metal cylinder (cathode) with a thin central wire (anode)"
+]
+},
+{
+"id": "phy25-s3",
+"title": "3. Radioactive decay and half-life",
+"headings": [
+"Spontaneous and random decay",
+"The decay curve",
+"Investigation: modelling decay with dice or coins",
+"Dice model: results and conclusion",
+"Dice model: limits and errors",
+"Half-life of the dice model (Higher Level only)",
+"Activity and the becquerel (Higher Level only)",
+"The decay constant and A = λN (Higher Level only)",
+"Half-life (Higher Level only)",
+"Half-life: a fixed property, and reading it from a graph (Higher Level only)",
+"The relation T½ = ln2/λ (Higher Level only)",
+"Why T½ = ln2/λ: an extension (Higher Level only)",
+"Worked problems: decay constant, activity and number remaining (Higher Level only)",
+"Worked problems: nuclei from activity, and from a mass (Higher Level only)",
+"Worked problem: half-life from a table of data (Higher Level only)",
+"Radiocarbon dating: the idea (Higher Level only)",
+"Radiocarbon dating: finding an age, and its limits (Higher Level only)",
+"Choosing a nuclide by its half-life (Higher Level only)"
+],
+"existingDiagrams": [
+"draw the number of undecayed nuclei N (or the activity) on the y-axis against time on the x-axis. The curve st",
+"a tray with dice, some set aside as 'decayed', and a graph of number remaining against number of throws, with ",
+"a decay curve with the starting value N₀, then N₀/2, N₀/4 and N₀/8 marked on the vertical axis and T½, 2T½ and"
+]
+},
+{
+"id": "phy26-s1",
+"title": "1. Mass–energy, binding energy and accelerators",
+"headings": [
+"Mass–energy equivalence: E = mc²",
+"Units for nuclear energies: the u and the eV",
+"Nuclear equations as the bookkeeping",
+"Mass defect and binding energy",
+"Calculating binding energy, with a worked example",
+"The binding energy per nucleon graph",
+"Splitting the nucleus: why it releases energy",
+"Cockcroft and Walton's experiment: background and apparatus",
+"Cockcroft and Walton's experiment: the reaction and the energy",
+"Cockcroft and Walton: speed of the alpha particles and significance",
+"Particle accelerators: how they work",
+"Particle accelerators: why they are used and what they have shown"
+],
+"existingDiagrams": [
+"the curve with axes 'Nucleon number A' and 'Binding energy per nucleon (MeV)'. Mark ²H (about 1.1), ⁴He (about",
+"a hydrogen discharge tube feeding an evacuated accelerating tube with a high-voltage terminal; the proton beam",
+"a ring with bending magnets all round it, one accelerating electric-field section, two beams going in opposite"
+],
+"examDrawParts": [
+"Physics Higher 2022 Q12 (a)(i): Diagram: a hydrogen discharge tube labelled hydrogen discharge tube, producing the protons"
+]
+},
+{
+"id": "phy26-s2",
+"title": "2. The standard model of matter",
+"headings": [
+"The standard model: what it is",
+"A model that evolves",
+"Quarks",
+"Leptons",
+"Hadrons: baryons and mesons",
+"Matter and antimatter",
+"The four fundamental forces",
+"Force carriers: how forces are communicated",
+"Exchange pictures and Feynman-type diagrams",
+"Researching particles and forces from secondary sources"
+],
+"existingDiagrams": [
+"a summary table or chart with a block of 6 quarks and 6 leptons labelled 'fermions (matter)' and a block of fo",
+"one Feynman-type diagram for each example, with labelled lines for the particles, the wavy line for the boson,"
+]
+},
+{
+"id": "phy26-s3",
+"title": "3. Fission, fusion and nuclear power",
+"headings": [
+"Fission and fusion in plain terms, and how a power station works",
+"Nuclear fission (Higher Level only)",
+"Chain reactions: controlled and uncontrolled (Higher Level only)",
+"Parts of a fission reactor (Higher Level only)",
+"How nuclear fusion works (Higher Level only)",
+"Fusion on Earth: confinement and why it is not yet practical (Higher Level only)",
+"Fission and fusion compared (Higher Level only)",
+"Positron–electron annihilation (Higher Level only)",
+"Proton–antiproton annihilation and pair production (Higher Level only)",
+"Mass converted to energy, and the PET scan (Higher Level only)",
+"Evaluating evidence from secondary sources",
+"Fission as a source of electricity: the case for and against",
+"Fusion as a source of electricity: the case for and against, and current research",
+"Nuclear power in Ireland and the wider themes"
+],
+"existingDiagrams": [
+"a simple nuclear power station. Reactor core with fuel rods, movable control rods and moderator; a coolant loo",
+"a tokamak. A doughnut-shaped vacuum chamber with a ring of plasma inside, magnetic field coils around it, and "
+]
+},
+{
+"id": "phy3-s1",
+"title": "1. Scalars, vectors and resultants",
+"headings": [
+"Scalar and vector quantities",
+"Stating a vector and adding scalars and vectors",
+"Representing vectors with arrows",
+"The resultant of vectors along one line",
+"The resultant of vectors at right angles",
+"Adding vectors at any angle (Higher Level only)",
+"Resolving a vector into components (Higher Level only)",
+"Resolving step by step, and the resultant by components (Higher Level only)",
+"The resultant by components: method and worked example (Higher Level only)",
+"Combined velocities: river and boat questions (Higher Level only)",
+"Forces at an angle (Higher Level only)",
+"Inclined planes: components of the weight and a worked block (Higher Level only)",
+"Inclined planes: friction, a car on a hill and a diagram (Higher Level only)",
+"Investigation: verifying the law of addition of vectors, aim and apparatus (Higher Level only)",
+"Investigation: verifying the law of addition of vectors, method and results (Higher Level only)",
+"Investigation: one dimension and secondary data (Higher Level only)"
+],
+"existingDiagrams": [
+"two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing ",
+"the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowhead",
+"an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, a",
+"a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slop",
+"a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the a"
+],
+"examDrawParts": [
+"Physics Higher 2022 Q14 (a)(ii): Diagram: Draw a flat horizontal board with a small ring at its centre, with three strings ",
+"Physics Higher 2024 Q7 (vi): Diagram: a velocity arrow of 27 m s-1 drawn at 36 degrees above the horizontal, with a hor"
+]
+},
+{
+"id": "phy4-s1",
+"title": "1. Newton's laws and types of force",
+"headings": [
+"Force",
+"Mass, inertia and weight",
+"Centre of mass",
+"Newton's first law",
+"Newton's second law: statement and meaning",
+"Deriving F = ma from the momentum form",
+"Force, change of velocity and time",
+"Newton's third law",
+"Newton's laws as models",
+"Gravitational force and normal reaction",
+"Frictional force",
+"Resistant force and terminal velocity",
+"Tension",
+"Buoyancy and Archimedes' principle",
+"The six forces at a glance",
+"The resultant force on one line",
+"The resultant force: a second example and forces at right angles",
+"Free-body diagrams"
+],
+"existingDiagrams": [
+"a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow",
+"five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled a"
+],
+"examDrawParts": [
+"Physics Higher 2017 Q6 Part 8: Diagram: draw Henry as a dot at his lowest point, with a long arrow pointing up labelled e",
+"Physics Ordinary 2017 Q6 (vi): Diagram: Draw the pod as a dot with a downward arrow labelled weight (mg).\nDiagram: Draw a",
+"Physics Ordinary 2017 Q12 (a)(iii): Diagram: a car on a road, with the forces drawn from its centre.\nWeight W acts vertically ",
+"Physics Higher 2018 Q5 (a): Diagram: a skydiver drawn as a point, with two force arrows of equal length.\nLabel the arr",
+"Physics Higher 2018 Q6 (c)(iv): Diagram: a figure of Ashton at his highest point with a single labelled arrow pointing dow",
+"(+22 more)"
+]
+},
+{
+"id": "phy4-s2",
+"title": "2. Newton's second law: verifying and applying",
+"headings": [
+"Investigation: aim and theory",
+"Investigation: apparatus and set-up",
+"Investigation, part (a): acceleration against force, steps 1 to 4",
+"Investigation, part (a): changing the force, repeating and the table",
+"Investigation, part (b): acceleration against mass",
+"Results and graphs",
+"Friction and the a–F graph",
+"Precautions, errors and improvements",
+"Secondary data: verifying from a table",
+"Applying F_net = ma: a method",
+"Worked example: a braking vehicle",
+"Worked example: a lift",
+"Worked example: a falling object with air resistance",
+"Worked example: a body pulled along a rough surface",
+"Worked example: connected bodies",
+"Force from a change of velocity in a given time"
+],
+"existingDiagrams": [
+"the runway with the trolley, string, pulley and hanger with slotted masses. Mark the card, the two light gates",
+"a close-up of a card cutting a light-gate beam, with the card width d marked.",
+"an a–F graph with a (m s⁻²) on the y-axis and F (N) on the x-axis. Draw the correct line through the origin, a",
+"a speed (m s⁻¹, y-axis) against time (s, x-axis) graph. It starts at the origin with gradient g, the gradient "
+],
+"examDrawParts": [
+"Physics Ordinary 2015 Q1 (i): Diagram: Draw a trolley on a horizontal runway, labelled trolley and runway.\nDiagram: Show",
+"Physics Ordinary 2015 Q1 (iv): Diagram: Draw a graph with acceleration (m s⁻²) on the vertical axis and force (N) on the ",
+"Physics Ordinary 2023 Q1 (i): Diagram: a long horizontal runway, labelled runway.\nDiagram: a trolley on the runway, labe",
+"Physics Ordinary 2023 Q1 (iv): Diagram: draw a horizontal axis labelled a (m s⁻²) and a vertical axis labelled F (N), on ",
+"Physics Higher 2024 Q1 (i): Diagram: draw a horizontal runway with a trolley resting on it, labelled trolley.\nDiagram:",
+"(+2 more)"
+]
+},
+{
+"id": "phy5-s1",
+"title": "1. Density and pressure",
+"headings": [
+"Before you start",
+"Density: what it means",
+"Units, rearranging and the density of water",
+"Density calculations: the method",
+"Worked example: density of a regular solid",
+"Worked example: density of an irregular solid by displacement",
+"Worked example: mass or volume from a given density",
+"Investigation: determining density (aim, variables and apparatus)",
+"Investigation: the three methods",
+"Investigation: the graph, precautions and conclusion",
+"Pressure on solids: definition and unit",
+"Pressure on solids: why area matters",
+"Worked examples: pressure on solids",
+"Pressure in fluids: properties",
+"Deriving P = hρg",
+"Using P = hρg",
+"Atmospheric pressure",
+"Why pressure in fluids matters"
+],
+"existingDiagrams": [
+"a measuring cylinder of water with a solid on a string being lowered in, the level before and after labelled; ",
+"a graph of mass (g) on the y-axis against volume (cm³) on the x-axis, a straight line through the origin, with",
+"a tank of liquid with a point at depth h below the surface and pressure arrows sideways, up and down at that p",
+"a metal can with a cap on a heat source (steam leaving), then the same can sealed and cooling, with arrows sho"
+],
+"examDrawParts": [
+"Physics Ordinary 2018 Q1 (i): Diagram: Draw a sealed glass tube containing a fixed mass of trapped air, labelled trapped",
+"Physics Ordinary 2018 Q11 (g): Diagram: draw the floating object with three labelled arrows, weight acting down, upthrust",
+"Physics Ordinary 2021 Q2 (i): Diagram: a fixed mass of gas trapped in a sealed syringe, labelled as the enclosed volume ",
+"Physics Ordinary 2021 Q2 (v): Diagram: draw axes with p (kPa) on the vertical axis and 1/V (cm⁻³) on the horizontal axis",
+"Physics Higher 2022 Q2 (ii): Diagram: a syringe containing a fixed mass of air of uniform diameter, labelled.\nDiagram: ",
+"(+7 more)"
+]
+},
+{
+"id": "phy6-s1",
+"title": "1. Momentum and its conservation",
+"headings": [
+"Momentum",
+"Change of momentum and converting units",
+"Impulse and F = Δp/Δt",
+"Force–time graphs",
+"Making the force smaller or larger",
+"The principle of conservation of momentum",
+"Conservation of momentum: special cases and friction",
+"Investigation: aim and theory",
+"Apparatus and set-up",
+"Minimising external forces and measuring velocity",
+"Method: collision (sticking together)",
+"Method: explosion (spring release)",
+"Results, graph and conclusion",
+"Precautions, errors and improvements",
+"Secondary data"
+],
+"examDrawParts": [
+"Physics Ordinary 2016 Q1 (i): Diagram: draw a level runway with two trolleys on it, joined by a compressed spring that i",
+"Physics Higher 2018 Q1 Part 1: Diagram: a horizontal air track with the two bodies, A and B, sitting on it.\nLabel the two",
+"Physics Higher 2020 Q1 (i): Diagram: draw a horizontal track with body A and body B on it, with body B at rest in fron",
+"Physics Ordinary 2020 Q1 (i): Diagram: a level runway, labelled runway.\nDiagram: two trolleys on the runway, labelled tr",
+"Physics Higher 2022 Deferred Q1 (i): Diagram: a level runway with trolley A moving towards trolley B, which is at rest on it.\nT"
+]
+},
+{
+"id": "phy6-s2",
+"title": "2. Modelling collisions",
+"headings": [
+"Why momentum is conserved: derivation from Newton's laws",
+"Deriving conservation of momentum: adding the two equations",
+"What the derivation shows",
+"Verifying Newton's laws with force–time data",
+"Worked example: force–time data",
+"Types of collision",
+"Method for one-dimensional collisions",
+"Bodies that stick together",
+"Bodies moving towards each other and rebounds",
+"Explosions and recoil",
+"Elastic collisions",
+"A collision followed by a swing or rise",
+"Collisions in two dimensions: method (Higher Level only)",
+"Collisions in two dimensions: worked examples (Higher Level only)"
+],
+"existingDiagrams": [
+"force (N) on the y-axis against time (s) on the x-axis, for A and B on the same axes. A's curve is below the t",
+"a before sketch with A moving along +x towards stationary B. An after sketch with A at angle θ_A above the x-a"
+],
+"examDrawParts": [
+"Physics Higher 2027 Sample 2 Q7 (viii): Diagram: in the Cart 1 box draw an arrow from the centre dot pointing to the left, because"
+]
+},
+{
+"id": "phy7-s1",
+"title": "1. Stretching, compressing and Hooke's law",
+"headings": [
+"Stretching, compressing and natural length",
+"Elastic and plastic behaviour",
+"Hooke's law",
+"The spring constant",
+"The force–extension graph and the limits of Hooke's law",
+"Investigation: aim and variables",
+"Investigation: apparatus, diagram and safety",
+"Investigation: method for stretching",
+"Investigation: compressing a spring",
+"Investigation: results, graph and conclusion",
+"Investigation: errors and precautions",
+"Secondary data: analysing someone else's results",
+"Solving problems on stretched and compressed materials",
+"More problem types and a graph question"
+],
+"existingDiagrams": [
+"force–extension graph, F (N) vertical, s (m) horizontal. Straight line from the origin labelled Hooke's law re",
+"stand and clamp holding the spring at the top; mass hanger with masses at the bottom; vertical ruler beside th",
+"graph of F (N) vertical against s (m) horizontal. Mark the points, the line of best fit through the origin and"
+]
+},
+{
+"id": "phy7-s2",
+"title": "2. Work, energy and power",
+"headings": [
+"Work done by a constant force",
+"Special cases: no work, lifting and friction",
+"Energy and its forms",
+"Kinetic energy",
+"The work–energy relation and its derivation",
+"Why stopping distance grows quickly with speed",
+"Gravitational potential energy",
+"Power",
+"Modelling real situations with work and energy",
+"Elastic potential energy (Higher Level only)",
+"Deriving E_P = ½ks² (Higher Level only)",
+"Using E_P = ½ks² (Higher Level only)"
+],
+"existingDiagrams": [
+"force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under "
+]
+},
+{
+"id": "phy7-s3",
+"title": "3. Conservation of energy",
+"headings": [
+"The principle of conservation of energy",
+"Mechanical energy when nothing is lost",
+"When friction or air resistance acts",
+"Energy changes in a falling object and a pendulum",
+"Roller coasters, slides, pole vaulting and bouncing",
+"Energy conversions in power stations, wind and brakes",
+"Investigation: aim and variables",
+"Investigation: apparatus, diagram and safety",
+"Investigation: method",
+"Investigation: results, graph and analysis",
+"Investigation: errors and other set-ups",
+"Secondary data: testing energy conservation",
+"Applying the principle: method and standard problems",
+"Applying the principle with friction",
+"Springs and energy (Higher Level only)",
+"Real-life reasoning with energy"
+],
+"existingDiagrams": [
+"energy bars for a pendulum at the top, middle and bottom. Show E_P, E_k and their sum, which is a horizontal l",
+"the inclined ramp with the trolley at the top. Mark the vertical height h of the release point above the botto",
+"a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origi"
+]
+},
+{
+"id": "phy8-s1",
+"title": "1. Universal gravitation and field strength",
+"headings": [
+"Newton's law of universal gravitation",
+"The inverse square law and how the force changes",
+"Gravity and the fundamental forces",
+"Gravitational field and field strength",
+"How g varies: at the surface, with height and from body to body",
+"Weight, mass and weightlessness",
+"Calculations with F = Gm₁m₂/r² and g = GM/r²",
+"Calculations with g = GM/r²: the Moon, height and other planets",
+"Escape velocity (Higher Level only)",
+"Escape velocity calculations (Higher Level only)"
+],
+"existingDiagrams": [
+"two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on e",
+"graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r an",
+"the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further a"
+]
+},
+{
+"id": "phy8-s2",
+"title": "2. Measuring g: four models",
+"headings": [
+"What the models are and how they are tested",
+"Checking a model: percentage difference, units and graphs",
+"Free fall: the model g = 2s/t²",
+"Free fall investigation: apparatus and method",
+"Free fall investigation: procedure, table and safety",
+"Free fall: results, errors and secondary data",
+"Free fall: reducing errors and using secondary data",
+"The gravitational model: g = GM/r²",
+"The gravitational model: secondary data",
+"Pressure in a fluid: the model g = P/(hρ)",
+"Pressure in a fluid: repeats, gauge pressure and diagram",
+"Pressure in a fluid: results, errors and secondary data",
+"Comparing and evaluating the models",
+"The simple pendulum: the model g = 4π²l/T² (Higher Level only)",
+"The simple pendulum: method (Higher Level only)",
+"Pendulum method: reasons for the choices, table and diagram (Higher Level only)",
+"The simple pendulum: results and errors (Higher Level only)"
+],
+"existingDiagrams": [
+"retort stand with the electromagnet and ball at the top connected to the timer; the metre stick alongside; s m",
+"graph of g (y-axis, m s⁻²) against 1/r² (x-axis, m⁻²), a straight line through the origin with the gradient la",
+"the cylinder of water with the surface marked; the probe at depth h connected to the data logger; the ruler be",
+"stand and clamp with the split cork gripping the string at the fixed point of suspension; string and bob; l ma"
+],
+"examDrawParts": [
+"Physics Higher 2017 Q1 Part 5: Divide each t value by 40 to get the period T, then square it to get T².\nDiagram: label th",
+"Physics Ordinary 2017 Q1 (i): Diagram: a metal ball (the falling object) held by a clamp on a retort stand.\nDiagram: a m",
+"Physics Higher 2019 Q1 Part 1: Diagram: draw a vertical stand holding a ball release mechanism at the top, with the steel",
+"Physics Higher 2021 Q1 (i): Diagram: Draw a small bob hanging at the end of a string.\nDiagram: Draw the string fixed a",
+"Physics Ordinary 2021 Q1 (i): Diagram: a metal ball held at the top of a vertical stand by an electromagnet, labelled as",
+"(+5 more)"
+]
+},
+{
+"id": "phy9-s1",
+"title": "1. Centripetal force and circular motion",
+"headings": [
+"Constant speed, changing velocity (Higher Level only)",
+"Radians, angular velocity and period (Higher Level only)",
+"Linear speed and angular velocity: v = rω (Higher Level only)",
+"Centripetal acceleration (Higher Level only)",
+"Centripetal force: definition and formula (Higher Level only)",
+"Centripetal force: worked example and diagram (Higher Level only)",
+"Solving circular-motion problems: strings and bends (Higher Level only)",
+"Vertical circle at constant angular velocity (Higher Level only)",
+"Pendulum and vertical loop (Higher Level only)",
+"A person on the equator (Higher Level only)"
+],
+"existingDiagrams": [
+"a circle with centre O and radius r; a point P on it; the arc length s and the angle θ at O marked. Second pan",
+"an object on a circular path; the velocity arrow along the tangent; the centripetal force arrow and the accele",
+"two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension",
+"a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the "
+],
+"examDrawParts": [
+"Physics Higher 2016 Q6 Part 6: Diagram: Draw the bob at its maximum displacement with two forces acting on it. Draw the w",
+"Physics Higher 2019 Q12 Part 4: Diagram: draw the mass at position B, hanging from a string fixed at the top.\nDiagram: dra",
+"Physics Higher 2022 Q7 (ix): Diagram: Draw the object at the top of the circle with an arrow labelled weight pointing d",
+"Physics Higher 2024 Q7 (iii): Diagram: a ball drawn at the release point with a weight arrow pointing vertically down.\nD",
+"Physics Higher 2025 Q7 (ix): Diagram: a figure of the person standing on the Earth's surface.\nDraw a downward arrow lab"
+]
+},
+{
+"id": "phy9-s2",
+"title": "2. Orbits, Kepler's third law and satellites",
+"headings": [
+"What an orbit is",
+"Why satellites do not fall, and weightlessness",
+"Gravity as the centripetal force: speed and period (Higher Level only)",
+"Using the orbit formulas (Higher Level only)",
+"Evidence that gravity is the centripetal force (Higher Level only)",
+"Kepler's third law and how to verify it (Higher Level only)",
+"Checked data for Kepler's third law (Higher Level only)",
+"Low Earth orbit and polar orbits",
+"The lowest possible orbit and ISS figures (Higher Level only)",
+"Geostationary satellites",
+"Geostationary and GPS orbits: calculations (Higher Level only)",
+"Medium Earth orbit, GPS and an orbit summary"
+],
+"existingDiagrams": [
+"the Earth with a circular orbit round it. A satellite at two points, each with the velocity along the tangent ",
+"a graph with T² (s²) on the y-axis and R³ (m³) on the x-axis; a straight line through the origin with the plot"
+]
+}
+]

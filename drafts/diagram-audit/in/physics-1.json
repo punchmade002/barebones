@@ -1,0 +1,936 @@
+[
+{
+"id": "phy1-s1",
+"title": "1. How science works and science in society",
+"headings": [
+"The nature of scientific knowledge",
+"How scientific ideas change over time",
+"How the atomic model changed with the evidence",
+"Science as a global enterprise",
+"Researching a scientific issue",
+"Primary and secondary sources, and checking a source",
+"Evaluating evidence and secondary data",
+"Recognising and reducing bias",
+"Evaluating media-based arguments",
+"Scientists' contributions and their impact on society",
+"Economic, social, sustainability and ethical considerations"
+]
+},
+{
+"id": "phy1-s2",
+"title": "2. Questions, hypotheses and designing investigations",
+"headings": [
+"Scientific questions and predictions",
+"Objectivity",
+"Variables, fairness and controls",
+"Designing the investigation",
+"Reliability, accuracy, precision and error in a plan",
+"Safety and integrity",
+"Primary data, secondary data and data loggers",
+"Comparing and choosing strategies",
+"Reflecting, applying and communicating"
+],
+"existingDiagrams": [
+"the set-up, showing each piece of apparatus, the quantity measured and its instrument, and the measured distan"
+],
+"examDrawParts": [
+"Physics Ordinary 2025 Q1 (i): Diagram: draw a long level runway, the air track, with trolley A at one end and trolley B "
+]
+},
+{
+"id": "phy1-s3",
+"title": "3. Error and analysing data",
+"headings": [
+"Measurement and uncertainty",
+"Worked example: mean, half-range and percentage uncertainty",
+"Percentage error: two meanings",
+"Random and systematic error",
+"Spotting and describing errors",
+"Quality of data: accuracy, precision, repeatability and reproducibility",
+"Recording and selecting data",
+"Setting up a graph",
+"Line of best fit and error bars",
+"Reading shape, gradient, intercept and area",
+"Interpolation and a worked gradient",
+"Rearranging a model to a straight line",
+"Drawing and justifying conclusions"
+]
+},
+{
+"id": "phy1-s4",
+"title": "4. Units, dimensions and orders of magnitude",
+"headings": [
+"SI, base units and derived units",
+"Writing quantities and units correctly",
+"Prefixes, powers of ten and converting units",
+"Converting speeds",
+"Significant figures",
+"Dimensions and unit analysis",
+"Using unit analysis to evaluate a claim",
+"Order of magnitude and estimates",
+"Is the answer reasonable?"
+]
+},
+{
+"id": "phy1-s5",
+"title": "5. Models in physics",
+"headings": [
+"What a model is",
+"Generating a model",
+"Using a model to predict and explain",
+"Models from the course: motion, heat and waves",
+"Models from the course: fields, light, atoms and particles",
+"Verifying a model: the method",
+"Verifying a model: evidence and worked examples",
+"When data and model disagree",
+"Changing, extending and evaluating models"
+]
+},
+{
+"id": "phy1-s6",
+"title": "6. The Physics in Practice Investigation",
+"headings": [
+"What the investigation is",
+"What the brief provides",
+"What you do: research, experiment and argument",
+"What is assessed: knowledge and investigating",
+"What is assessed: communicating and relating to society",
+"The skills it draws on, and where they are taught",
+"Doing it well"
+]
+},
+{
+"id": "phy10-s1",
+"title": "1. Temperature and thermometers",
+"headings": [
+"What temperature is",
+"The Celsius and kelvin scales",
+"Converting between the scales",
+"Thermometric properties and the thermometer as a device",
+"Fixed points, calibration and interpolation",
+"Judging a thermometer",
+"Liquid-in-glass thermometers",
+"Thermocouples and other thermometers",
+"Choosing a thermometer for a job",
+"Investigation 1: apparatus and method",
+"Investigation 1: graph and worked example",
+"Investigation 1: diagram, safety, precautions and errors",
+"Investigation 2: judging thermometers from secondary data"
+],
+"existingDiagrams": [
+"a graph of column length against temperature, with the fixed points at 0 °C and 100 °C marked and a straight l",
+"a boiling tube of dyed alcohol with a bung and capillary tube, with the column and a mark at its top. Label th"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q1 Part 1: Diagram: Draw a gas syringe with a volume scale, a pressure gauge connected to it, and a p",
+"Physics Higher 2015 Q1 Part 2: Calculate the reciprocal 1/V for each volume: 0.0125, 0.0083, 0.0063, 0.0050, 0.0042 and 0",
+"Physics Ordinary 2018 Q2 (i): Diagram: Draw a beaker of water, labelled beaker of water.\nDiagram: Draw a standard thermo",
+"Physics Ordinary 2018 Q2 (iii): Diagram: Draw graph axes on graph paper, with temperature (°C) on the horizontal X-axis an",
+"Physics Ordinary 2022 Q8 (viii): Diagram: a beaker of water on a tripod above a Bunsen burner, with a calibrated thermomete",
+"(+1 more)"
+]
+},
+{
+"id": "phy10-s2",
+"title": "2. Specific heat capacity",
+"headings": [
+"Heat and temperature",
+"Heat capacity and specific heat capacity",
+"Values and uses of specific heat capacity",
+"Worked calculations with Q = mcΔθ",
+"The method of mixtures: the principle",
+"Mixture calculations",
+"Investigation 1: c of a solid by the method of mixtures",
+"Investigation 1: precautions, safety and errors",
+"Investigation 2: c of a solid by electrical heating",
+"Investigation 3: c of a liquid by electrical heating",
+"Investigation 3: precautions, safety and errors",
+"Secondary data and a worked graph",
+"Hot stones in water"
+],
+"existingDiagrams": [
+"the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with wa",
+"the lagged block with the immersion heater and thermometer in drilled holes, connected to a joulemeter or to a",
+"the calorimeter inside lagging with the heater, thermometer, stirrer and lid, and the balance. Label the power"
+],
+"examDrawParts": [
+"Physics Ordinary 2017 Q2 (i): Diagram: a metal calorimeter containing the water.\nDiagram: an immersion heater placed in ",
+"Physics Ordinary 2022 Q4 (i): Diagram: Draw a copper calorimeter containing water, with a thermometer dipping into the w",
+"Physics Ordinary 2024 Q3 (i): Diagram: Draw a copper calorimeter containing the water, and label it calorimeter.\nDiagram"
+]
+},
+{
+"id": "phy10-s3",
+"title": "3. Latent heat and heat problems",
+"headings": [
+"Changes of state and latent heat",
+"Specific latent heat (Higher Level only)",
+"The heating curve of water",
+"Latent heat in everyday life",
+"Investigation 1: the latent heat of fusion of ice",
+"Investigation 1: why each step, precautions and safety",
+"Specific latent heat of fusion from the experiment (Higher Level only)",
+"Investigation 2: the latent heat of vaporisation of steam",
+"Investigation 2: why each step, precautions and safety",
+"Specific latent heat of vaporisation from the experiment (Higher Level only)",
+"Secondary data: heating curves and experiment tables",
+"Secondary data: finding l from a plateau (Higher Level only)",
+"Verifying the heat models",
+"Verifying the latent heat model (Higher Level only)",
+"Solving problems: temperature changes and mixtures",
+"Solving problems with change of state: heating from ice to steam (Higher Level only)",
+"Solving problems with change of state: mixtures, burns and kettles (Higher Level only)",
+"An ice pack in a cool box (Higher Level only)"
+],
+"existingDiagrams": [
+"a graph with temperature (°C) on the vertical axis and energy added (or time) on the horizontal axis.",
+"a copper calorimeter inside lagging with warm water, thermometer, stirrer and lid, ice being added, and a bala",
+"a steam generator, delivery tube with steam trap, a lagged calorimeter with cool water, thermometer, stirrer a"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q2 Part 1: Diagram: Draw a polystyrene cup containing cool water.\nDiagram: Draw a steam generator con",
+"Physics Ordinary 2015 Q2 (i): Diagram: Draw an insulated copper calorimeter standing on an insulating mat, with cold wat",
+"Physics Ordinary 2019 Q2 (i): Diagram: draw a calorimeter containing warm water, labelled calorimeter.\nDiagram: draw a t",
+"Physics Ordinary 2021 Q4 (i): Diagram: a copper calorimeter holding cold water, with a thermometer in the water and insu",
+"Physics Higher 2022 Deferred Q2 (i): Diagram: a flask of boiling water that produces the steam.\nDiagram: a steam trap on the de",
+"(+6 more)"
+]
+},
+{
+"id": "phy11-s1",
+"title": "1. The particle model of heat transfer",
+"headings": [
+"The particle model of solids, liquids and gases",
+"Temperature, heat and the three ways heat travels",
+"Changes of state: what the energy does to the particles",
+"Evaporation compared with boiling",
+"Conduction: how heat travels through solids",
+"Good and poor conductors, and what affects the rate of conduction",
+"Investigation: comparing conductors",
+"Convection: heat carried by a moving fluid",
+"Convection in everyday life",
+"Demonstration: convection currents",
+"Radiation: heat that needs no medium",
+"Investigation: absorbing and emitting radiation",
+"Comparing conduction, convection and radiation",
+"The vacuum flask: all three methods reduced"
+],
+"existingDiagrams": [
+"the strips radiating from a hot-water container (or a heat source under the joined end), with a pin stuck on a",
+"the beaker with the crystal, the burner under the crystal side, and arrows showing water rising above the heat",
+"the two cans with water, lids and thermometers. Label black can, shiny can, hot water, thermometer and lid.",
+"a cross-section of a vacuum flask showing the double wall, the vacuum between, the silvered surfaces, the stop"
+],
+"examDrawParts": [
+"Physics Ordinary 2025 Q2 (i): Diagram: draw a sealed syringe with a fixed amount of gas trapped inside, and label the en",
+"Physics Ordinary 2025 Q2 (v): Diagram: draw axes on graph paper, with V in cm³ on the horizontal axis and 1/p in MPa⁻¹ o",
+"Physics Higher 2027 Sample 1 Q3 (ii): Conduction: heat passes through the solid walls and windows as vibrating particles pass on"
+]
+},
+{
+"id": "phy11-s2",
+"title": "2. Heat pumps, efficiency, U-values and insulation",
+"headings": [
+"What a heat pump does",
+"How the heat pump cycle works",
+"The refrigerant, and where heat pumps are used",
+"Heat pump calculations",
+"Efficiency: useful output compared with input",
+"Efficiency calculations and units",
+"Efficiency in solar panels, series stages and real life",
+"Improving efficiency",
+"U-value",
+"Heat loss through a structure: P = UAΔθ",
+"Heat loss worked examples",
+"Insulation: where a house loses heat and how to cut it",
+"Insulation and sustainability: benefits, costs and the BER",
+"Judging sources and reaching a conclusion"
+],
+"existingDiagrams": [
+"a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.",
+"an energy flow diagram with an arrow for the input energy splitting into one arrow for the useful output and o"
+],
+"examDrawParts": [
+"Physics Higher 2021 Q9 (v): Diagram: draw a closed loop of pipe containing a compressor, a condenser, an expansion val",
+"Physics Ordinary 2024 Q9 (vii): Diagram: draw a closed loop of pipe with arrows showing the circulating fluid, the refrige"
+]
+},
+{
+"id": "phy12-s1",
+"title": "1. Travelling waves and their characteristics",
+"headings": [
+"What a travelling wave is",
+"Mechanical and electromagnetic waves",
+"Transverse and longitudinal waves",
+"Describing a wave: the characteristics",
+"Two graphs of the same wave",
+"Frequency, period and the wave equation",
+"Worked examples with the wave equation",
+"Amplitude and the energy a wave carries",
+"Using the wave model"
+],
+"existingDiagrams": [
+"draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vi",
+"a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest)",
+"the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the f"
+],
+"examDrawParts": [
+"Physics Ordinary 2018 Q11 (c): Diagram: draw a transverse wave with a crest and a trough, label the wavelength between tw",
+"Physics Ordinary 2019 Q7 (vi): In a longitudinal wave the disturbance is parallel to the direction of motion of the wave.",
+"Physics Ordinary 2020 Q9 (i): In a transverse wave the disturbance is perpendicular to the direction in which the wave t"
+]
+},
+{
+"id": "phy12-s2",
+"title": "2. Resonance",
+"headings": [
+"The physics of resonance",
+"Damping, and resonance that helps or harms",
+"A laboratory demonstration of resonance",
+"Researching real-life resonance",
+"Resonance that is useful",
+"Resonance that is a hazard, and how it is reduced",
+"Bridge case studies: comparing sources",
+"A claim to check: microwave ovens",
+"Writing a conclusion"
+],
+"existingDiagrams": [
+"label both axes and mark the natural frequency at the peak.",
+"for the forks, draw two tuning forks on boxes facing each other, labelled driver fork, second fork and resonan"
+],
+"examDrawParts": [
+"Physics Higher 2020 Q3 (i): Diagram: draw a glass tube partly filled with water, standing open at the top.\nDiagram: co",
+"Physics Higher 2021 Q6 (f): Diagram: Draw an antinode at each end of the pipe.\nDiagram: Draw one full wave in the pipe",
+"Physics Higher 2022 Q4 (i): Diagram: a glass tube standing upright and open at the top, labelled tube.\nDiagram: a wate",
+"Physics Higher 2022 Q4 (iii): Calculate 1/f for each frequency: 1/256 = 3.91 × 10⁻³ s, 1/288 = 3.47 × 10⁻³ s, 1/320 = 3.",
+"Physics Ordinary 2022 Q10 (vii): Diagram: a horizontal pipe closed at the left end and open at the right end, with a standi",
+"(+1 more)"
+]
+},
+{
+"id": "phy12-s3",
+"title": "3. Wave behaviour",
+"headings": [
+"Wave behaviour and the wave model",
+"Rays, wavefronts and ray diagrams",
+"Reflection and the laws of reflection",
+"Investigation: the laws of reflection",
+"Refraction: an introduction",
+"Diffraction",
+"Interference",
+"Polarisation",
+"Wave behaviour as evidence"
+],
+"existingDiagrams": [
+"draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.",
+"a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also dra",
+"a ray bending towards the normal on entering glass from air, labelled incident ray, refracted ray, normal, air",
+"plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with s",
+"two sine waves added, with constructive interference giving a large resultant, labelled crest + crest, and des",
+"an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane"
+],
+"examDrawParts": [
+"Physics Ordinary 2021 Q8 (vii): Diagram: curved wavefronts spreading out from the gap in the barrier, forming semicircular",
+"Physics Ordinary 2021 Q8 (ix): Diagram: a transverse wave passing through a narrow slit, with the vibrations restricted t",
+"Physics Ordinary 2021 Q10 (i): Light from the object enters the top of the periscope and strikes the upper plane mirror, ",
+"Physics Ordinary 2021 Q10 (iv): Diagram: draw the principal axis, the concave mirror, the focal point F and the object arr",
+"Physics Ordinary 2024 Q8 (v): Diagram: draw the first incident ray from the top of the object, parallel to the principal",
+"(+3 more)"
+]
+},
+{
+"id": "phy13-s1",
+"title": "1. Refraction and total internal reflection",
+"headings": [
+"What refraction is",
+"Why light bends: speed, frequency and wavelength",
+"Everyday effects of refraction",
+"The law of refraction and the refractive index",
+"Calculations with the law of refraction",
+"A ray through a parallel-sided block",
+"Refraction and the speed of light (Higher Level only)",
+"Critical angle and total internal reflection",
+"Where total internal reflection is used",
+"The critical angle formula (Higher Level only)",
+"The disc of light from an underwater lamp (Higher Level only)",
+"Investigation: verifying the law of refraction",
+"Results, graph and errors for the refraction experiment",
+"Investigation: critical angle and total internal reflection",
+"Verifying refraction with secondary data",
+"Apparent depth: a second model for n"
+],
+"existingDiagrams": [
+"a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray b",
+"a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium.",
+"a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (paral",
+"three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the ",
+"plan view of the block on paper, with the ray box and narrow beam, the incident ray at angle i to the normal, ",
+"the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking t",
+"a ray from an object under water leaving the surface and bending away from the normal. Show the dotted backwar"
+],
+"examDrawParts": [
+"Physics Higher 2016 Q5 (c): Diagram: Draw the refracted ray leaving the interface at 90 degrees to the normal, so it t",
+"Physics Ordinary 2016 Q2 (i): Diagram: draw a rectangular glass block on a sheet of paper, with a ray box shining a ray ",
+"Physics Ordinary 2016 Q7 Part 3: Diagram: draw a ray of light travelling in glass (the optical fibre) and hitting the glass",
+"Physics Higher 2017 Q11 (f): Diagram: draw a long thin glass fibre. Draw a light ray entering one end and zig-zagging a",
+"Physics Ordinary 2017 Q7 (iii): Diagram: Draw a tube with a plane mirror fixed at the top and another plane mirror fixed a",
+"(+22 more)"
+]
+},
+{
+"id": "phy13-s2",
+"title": "2. Lenses",
+"headings": [
+"Lenses and their terms",
+"Why a lens converges or diverges",
+"Ray diagrams for a converging lens",
+"A virtual image from a converging lens, and the diverging lens",
+"Scale ray diagrams",
+"Real and virtual images",
+"Where the image forms: converging and diverging lenses",
+"Magnification",
+"The lens formula and the sign convention",
+"Calculating with the lens formula",
+"Investigation: verifying 1/f = 1/u + 1/v for a converging lens",
+"Results, graph and errors for the lens experiment",
+"Errors and precautions in the lens experiment",
+"Verifying the lens formula for a diverging lens with secondary data",
+"Judging secondary data"
+],
+"existingDiagrams": [
+"a convex lens with three parallel rays refracted to meet at F, and a concave lens with three parallel rays spr",
+"converging lens, object beyond 2F (for example at u = 2.5f). Draw three rays and the real, inverted, diminishe",
+"converging lens with the object inside F, three rays diverging after the lens, and dotted backward extensions ",
+"the lamp-box or object on the left, the lens holder in the middle, the screen on the right, all on the bench i"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q12 Part 7: Diagram: Draw a converging lens with its principal axis horizontal and the two focal point",
+"Physics Ordinary 2015 Q3 (i): Diagram: Draw a concave mirror fixed on a stand at one end of a bench.\nLabel the object, a",
+"Physics Higher 2016 Q11 (b): Diagram: draw a converging lens with the object placed inside the focal point.\nDraw one ra",
+"Physics Higher 2017 Q12 Part 8: Diagram: a concave mirror with its principal axis horizontal, and the focal point F marked",
+"Physics Ordinary 2017 Q3 (i): Diagram: a concave mirror fixed on an optical bench.\nDiagram: a lit crosswire as the objec",
+"(+28 more)"
+]
+},
+{
+"id": "phy13-s3",
+"title": "3. Optics in technology and medicine",
+"headings": [
+"How to investigate with secondary sources",
+"Judging a source and telling evidence from opinion",
+"Optical fibres in telecommunications: how they work",
+"Calculations with the speed of light in a fibre",
+"Optical fibres: evaluating the technology",
+"Endoscopes",
+"The eye as an optical system",
+"Eye defects and corrective lenses",
+"Cameras",
+"Microscopes and magnifying glasses",
+"Refracting telescopes",
+"Laser eye surgery: how it works",
+"Laser eye surgery: evaluation and conclusion",
+"Writing up and comparing technologies"
+],
+"existingDiagrams": [
+"a labelled cross-section of a fibre with the core, the cladding, and a ray zigzagging by TIR along the core. M",
+"a labelled endoscope showing the light source and illuminating bundle, the imaging bundle to an eyepiece or ca",
+"a labelled eye showing the cornea, lens, iris, pupil, retina and optic nerve.",
+"two small ray diagrams. Short sight with the image in front of the retina, corrected by a diverging lens so th",
+"a labelled camera showing the lens, aperture, shutter and sensor, with a ray diagram of an inverted real image",
+"a labelled compound microscope showing the objective, the eyepiece, the intermediate real image and the final ",
+"a labelled refracting telescope showing the objective, the eyepiece and the intermediate image."
+],
+"examDrawParts": [
+"Physics Ordinary 2017 Q7 (vi): Diagram: Draw a long thin glass fibre with a ray entering at one end.\nDiagram: Show the ra",
+"Physics Higher 2027 Sample 2 Q5 (ix): Light enters the fibre at one end and strikes the boundary between the core and the claddi"
+]
+},
+{
+"id": "phy14-s1",
+"title": "1. The electromagnetic spectrum and dispersion",
+"headings": [
+"The electromagnetic spectrum: one family of waves",
+"The seven bands in order",
+"Visible light and the order of the colours",
+"What all the bands share, and what differs",
+"How the spectrum was discovered",
+"Sources of electromagnetic energy",
+"Radio waves and microwaves",
+"Infrared and visible light",
+"Ultraviolet radiation",
+"X-rays and gamma rays",
+"Ionising radiation",
+"Worked examples: wavelength and frequency with c = fλ",
+"Worked example: photon energy and ionising ability",
+"Comparison and ordering questions",
+"Dispersion: splitting white light",
+"The prism and the glass block",
+"Newton's experiment",
+"The rainbow",
+"Other ways to disperse light",
+"Speed of colours in glass (Higher Level only)",
+"Investigation: aim, apparatus and variables for dispersion",
+"Investigation: method for dispersion with a prism",
+"Investigation: results, conclusion, safety and errors"
+],
+"existingDiagrams": [
+"a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen w",
+"the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and "
+],
+"examDrawParts": [
+"Physics Ordinary 2016 Q11 (d): Diagram: draw a white light source on the left, shining onto a triangular prism in the mid",
+"Physics Higher 2022 Deferred Q4 (viii): Diagram: a central white image with a spectrum of colours on each side of it.\nRed is diffr",
+"Physics Higher 2023 Deferred Q8 (v): Diagram: Draw a telescope on a circular arm and label it telescope.\nDiagram: Draw a collim"
+]
+},
+{
+"id": "phy14-s2",
+"title": "2. Solar irradiance",
+"headings": [
+"What irradiance is",
+"Power and energy from irradiance",
+"The solar constant",
+"Worked examples: power and energy from sunlight",
+"Solar panel output and efficiency",
+"Angle: why a slanted surface gets less",
+"Latitude",
+"Season and time of day",
+"The atmosphere, the surface and the weather",
+"What sunlight is made of, and what the atmosphere does to it",
+"The greenhouse effect",
+"Sunlight and life on Earth",
+"Ultraviolet from the Sun and health",
+"Solar technology",
+"The investigation: asking a question and judging sources",
+"The investigation: analysing the evidence and concluding"
+],
+"existingDiagrams": [
+"parallel rays arriving at a tilted surface, the normal line, the angle θ between the normal and the rays, and "
+]
+},
+{
+"id": "phy15-s1",
+"title": "1. Sound: wave nature, pitch and loudness",
+"headings": [
+"Sound as a vibration that travels",
+"Sound is a mechanical wave",
+"Investigation: showing that sound needs a medium",
+"Sound needs a medium: conclusion, errors and safety",
+"Sound is a longitudinal wave",
+"The speed of sound in different media",
+"Evidence of wave behaviour: reflection",
+"Evidence of wave behaviour: diffraction",
+"Evidence of wave behaviour: interference",
+"Investigation: interference of sound",
+"Evidence of wave behaviour: refraction",
+"Pitch and frequency",
+"Loudness and amplitude",
+"Investigation: relating pitch and loudness to the wave",
+"Pitch and loudness investigation: results, errors and secondary data"
+],
+"existingDiagrams": [
+"bell jar on a base plate with the seal, an electric bell hanging inside on a thread, and a tube to the vacuum ",
+"a spring (slinky) or a row of dots showing a sound wave in air, with a compression and a rarefaction labelled,",
+"top view of two loudspeakers side by side with arcs of wavefronts overlapping, 'loud' positions on a line in f",
+"a ray or wavefront diagram of a sound wave going from water into air. Draw the normal, the boundary labelled '",
+"signal generator connected by leads to a loudspeaker, and a microphone a fixed distance from the loudspeaker c"
+],
+"examDrawParts": [
+"Physics Ordinary 2016 Q3 (i): Diagram: draw a long glass resonance tube standing in a water trough, with a vibrating tun",
+"Physics Higher 2019 Q10 Part 7: Diagram: First harmonic: draw a closed pipe as a horizontal tube with a node at the closed"
+]
+},
+{
+"id": "phy15-s2",
+"title": "2. Ultrasound",
+"headings": [
+"What ultrasound is",
+"Producing and detecting ultrasound",
+"The pulse–echo principle",
+"Gel, scanning and the pulse–echo diagram",
+"Medical uses of ultrasound",
+"Therapy, treatment and limits of ultrasound",
+"Technological uses of ultrasound",
+"Technological uses: cleaning and distance measurement",
+"Safety and the environment",
+"Bats and dolphins: echolocation in nature",
+"Investigating ultrasound using secondary sources",
+"Worked evaluation and cross-cutting themes"
+],
+"existingDiagrams": [
+"a transducer (probe) on the skin with a layer of gel, a beam of pulses entering the body, a boundary with an a"
+]
+},
+{
+"id": "phy15-s3",
+"title": "3. The Doppler effect",
+"headings": [
+"What the Doppler effect is",
+"Why it happens: the wavefront diagram",
+"The moving observer and the wavefront diagram",
+"The Doppler formula for a moving source",
+"Why the formula has that form",
+"Modelling real-life situations: calculations (Higher Level only)",
+"Modelling real-life situations: a whirled source (Higher Level only)",
+"More Higher Level situations: an accelerating source and light from a galaxy (Higher Level only)",
+"More Higher Level situations: light from a receding galaxy (Higher Level only)",
+"The Doppler effect in light: red shift and blue shift",
+"Investigation: demonstrating the Doppler effect in the laboratory",
+"Doppler investigation: alternative, safety and diagram",
+"Applications: speed guns and weather radar",
+"Applications: medicine, astronomy and other uses",
+"Investigating the Doppler effect using secondary sources"
+],
+"existingDiagrams": [
+"a source with a dot marking its position at four successive moments, and circular wavefronts, each centred on ",
+"the buzzer on a string whirled in a circle, viewed from above, with the direction of motion marked at two posi"
+],
+"examDrawParts": [
+"Physics Higher 2017 Q7 Part 9: Diagram: draw a small source (a car) at the left moving to the right towards an observer a",
+"Physics Ordinary 2017 Q8 (iv): Diagram: draw an ambulance as the source of sound moving to the right, with circular wave ",
+"Physics Higher 2020 Q12 (c)(ii): Diagram: Draw a source moving to the right, with circular wavefronts that are not concentr",
+"Physics Higher 2022 Q14 (b)(ii): Diagram: Draw circular wavefronts spreading out from a moving source, with the circles clo",
+"Physics Higher 2027 Sample 2 Q2 (a)(iv): Diagram: in the empty box, use the same wavelength axis and draw the yellow line shifted t"
+]
+},
+{
+"id": "phy16-s1",
+"title": "1. Stationary waves on strings",
+"headings": [
+"Superposition and interference",
+"How a stationary wave forms on a string",
+"Nodes and antinodes",
+"Stationary waves compared with travelling waves",
+"The fundamental frequency and harmonics",
+"Drawing the first three harmonics",
+"The string formula f = (1/2l)√(T/μ)",
+"How the frequency changes with tension, length and mass per unit length",
+"Calculations with the string formula",
+"Investigation: aim, variables and apparatus",
+"Investigation: measuring T, l and f, and detecting resonance",
+"Investigation: method, graph and conclusion",
+"Verifying length and frequency with secondary data",
+"Verifying the string model with secondary data (Higher Level only)"
+],
+"existingDiagrams": [
+"a string fixed at both ends, drawn as two mirror-image curves (the two extreme positions of the vibrating stri",
+"three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N a",
+"the string between two bridges on the sonometer box; a pulley at one end with a hanger of weights giving tensi"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q9 Part 6: Diagram: an open pipe with an antinode at each end and one node in the middle, showing the",
+"Physics Higher 2016 Q2 Part 1: Diagram: Draw a string stretched between two bridges, with a signal generator attached to ",
+"Physics Higher 2016 Q2 Part 2: Diagram: Draw axes with 1/l in m⁻¹ on the horizontal axis and f in Hz on the vertical axis",
+"Physics Higher 2017 Q2 Part 1: Diagram: a long string stretched between two bridges.\nDiagram: a signal generator connecte",
+"Physics Higher 2017 Q2 Part 5: Diagram: plot the fundamental frequency f on the vertical axis against the square root of ",
+"(+29 more)"
+]
+},
+{
+"id": "phy16-s2",
+"title": "2. Interference and the wavelength of light",
+"headings": [
+"Superposition, interference and path difference",
+"Path-difference problems and examples of interference patterns",
+"Coherence",
+"Investigation: the wave nature of light",
+"The wavelength of light, and secondary data on patterns",
+"Using wave language in answers",
+"Young's slits (Higher Level only)",
+"Measuring the wavelength with Young's slits (Higher Level only)",
+"The diffraction grating and its spacing (Higher Level only)",
+"The grating formula nλ = d sin θ (Higher Level only)",
+"Changing the grating setup and counting the images (Higher Level only)",
+"Experiment: setting up and measuring the angles (Higher Level only)",
+"Experiment: results and the wavelength (Higher Level only)",
+"Analysing grating data and sources of error (Higher Level only)"
+],
+"existingDiagrams": [
+"two point sources S₁ and S₂ with overlapping circular wavefronts. Mark a line of constructive interference (pa",
+"laser pointer; narrow slit (or hair) in a holder; white screen about 2–3 m away. Draw the pattern on the scree",
+"a graph of intensity (vertical) against position on the screen (horizontal), with a central high peak and lowe",
+"monochromatic source, single slit, double slit (separation d), screen at distance D, with fringes drawn on the",
+"a grating in a holder facing a screen a distance D away; a laser beam arriving at right angles.",
+"use the grating, screen and laser as for the grating setup, with D measured from the grating to the screen and"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q3 Part 1: Diagram: Draw a diffraction grating with the light beam falling normally on it.\nDiagram: D",
+"Physics Higher 2016 Q3 Part 1: Diagram: draw a laser on the left shining a beam onto a diffraction grating, with a screen",
+"Physics Higher 2018 Q3 Part 1: Diagram: a laser directed at a diffraction grating, with a screen placed behind the gratin",
+"Physics Higher 2019 Q10 Part 2: Diagram: draw monochromatic light falling on a screen with two narrow slits S1 and S2 clos",
+"Physics Higher 2022 Q13 (ii)(a): Diagram: a light source labelled light source.\nDiagram: a diffraction grating labelled dif",
+"(+4 more)"
+]
+},
+{
+"id": "phy17-s1",
+"title": "1. Charge and charging",
+"headings": [
+"Neutral objects and the atom",
+"The coulomb and counting charges",
+"Free electrons and bound electrons",
+"Conservation of charge",
+"Charging by friction",
+"Charging by contact",
+"Grounding (earthing)",
+"Charging by induction: a single sphere",
+"Charging by induction: order of steps, a positive rod and the diagram",
+"Investigation: aim, apparatus and method for forces between charged objects",
+"Investigation: results, conclusion and errors for forces between charged objects",
+"Why a charged object attracts a neutral one"
+],
+"existingDiagrams": [
+"draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside",
+"draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attracti"
+],
+"examDrawParts": [
+"Physics Ordinary 2027 Sample 2 Q1 (c)(i): Diagram: draw several minus signs on the polythene rod.\nDraw the same number of plus signs"
+]
+},
+{
+"id": "phy17-s2",
+"title": "2. Conductors, insulators and static phenomena",
+"headings": [
+"Conductors and insulators",
+"Investigation: setting up the conductor and insulator test",
+"Investigation: results, static-charge check and errors for the conductor test",
+"Behaviour of conductors",
+"Behaviour of insulators",
+"Distribution of charge on conductors",
+"Showing that charge sits on the outside of a conductor",
+"Distribution of charge on insulators",
+"Point discharge",
+"Lightning and the lightning conductor",
+"Static electricity in everyday life: hazards",
+"Static electricity in everyday life: uses",
+"Solving problems on static electricity"
+],
+"existingDiagrams": [
+"draw a cell, a lamp (or ammeter) and two crocodile clips in series, with a gap between the clips and a box for",
+"draw (i) a circle with '+' signs evenly spaced around the outside and nothing inside; (ii) a pear-shaped outli",
+"draw a building with a pointed rod on the roof, joined by a thick conductor to a plate buried in the ground, a"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q8 Part 2: Diagram: Draw a metal cap at the top, joined to two thin gold leaves inside the electrosco",
+"Physics Higher 2020 Q7 (ii): Diagram: Draw the body with small plus signs spread over its whole surface, bunched most c",
+"Physics Ordinary 2021 Q14 (b)(iii): Diagram: an outline of the pear-shaped conductor, with plus signs packed closely at the po",
+"Physics Ordinary 2024 Q14 (d)(v): Diagram: an outline of a pear-shaped conductor, with the charge marks drawn more densely a",
+"Physics Ordinary 2025 Q6 (j): Diagram: draw the conductor with positive charge spread over its whole surface.\nShow the c",
+"(+2 more)"
+]
+},
+{
+"id": "phy18-s1",
+"title": "1. Coulomb's law",
+"headings": [
+"Modelling the force between charges",
+"Coulomb's law",
+"The inverse square law",
+"Electrostatic force compared with gravity",
+"Coulomb's law as a formula (Higher Level only)",
+"Finding a charge or distance (Higher Level only)"
+],
+"existingDiagrams": [
+"two small circles labelled q₁ and q₂ a distance d apart on a line, with arrows showing equal and opposite forc",
+"a graph of force F (N) on the vertical axis against distance d (m) on the horizontal axis, a curve falling ste"
+]
+},
+{
+"id": "phy18-s2",
+"title": "2. Electric fields and potential",
+"headings": [
+"The electric field as a model",
+"Electric field strength",
+"Field strength and the force on a charge (Higher Level only)",
+"The field of a point charge",
+"Calculating the field of a point charge: formula and single charges (Higher Level only)",
+"Finding a charge and the field of two point charges (Higher Level only)",
+"Field lines",
+"Field patterns to draw: shapes",
+"Field patterns to draw: diagrams to sketch",
+"Investigation: showing an electric field pattern",
+"Electric potential",
+"Work and potential difference calculations (Higher Level only)"
+],
+"existingDiagrams": [
+"a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with th",
+"+ and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and toward",
+"two + circles with curved lines pushing away from each other, with the neutral point marked midway between the",
+"two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate",
+"a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them,"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q8 Part 4: Diagram: a charged conductor with a sharp point, with the + signs crowded together at the ",
+"Physics Higher 2016 Q12 Part 6: Diagram: draw two parallel plates, one positive and one negative.\nDraw evenly spaced paral",
+"Physics Higher 2016 Q12 Part 7: Diagram: draw a dot for the oil drop, with a downward arrow labelled weight W = mg and an ",
+"Physics Higher 2018 Q12 Part 14: Diagram: Draw two parallel plates, one labelled positive and the other negative, with the ",
+"Physics Higher 2019 Q7 Part 4: Diagram: draw a sphere with straight lines drawn radially outward from its surface in all ",
+"(+21 more)"
+]
+},
+{
+"id": "phy19-s1",
+"title": "1. Current, potential difference and emf",
+"headings": [
+"Charge and electric current",
+"Modelling current with graphs and an analogy",
+"Conventional current",
+"Potential difference",
+"Electromotive force (emf)",
+"Calculations with I = q/t and V = W/q",
+"Circuit symbols",
+"What each component does",
+"Meters and how they are connected"
+],
+"existingDiagrams": [
+"two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. ",
+"a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional curr",
+"a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmete",
+"a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch a"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q4 Part 4: Diagram: Draw a circuit with a variable power supply, an ammeter, a voltmeter and the fila",
+"Physics Ordinary 2021 Q13 (e): Diagram: two parallel vertical lines side by side with a gap between them, one long and th",
+"Physics Higher 2024 Q5 (i): Diagram: draw a power supply connected in series with the copper wire and an ammeter.\nDiag",
+"Physics Higher 2025 Q5 (i): Diagram: draw a power supply connected across the circuit.\nDiagram: draw a voltmeter conne",
+"Physics Ordinary 2027 Sample 2 Q4 (a)(i): Diagram: draw an ammeter in series with the coil.\nDraw a voltmeter in parallel with the co"
+]
+},
+{
+"id": "phy19-s2",
+"title": "2. Ohm's law, resistivity and temperature",
+"headings": [
+"Resistance",
+"Ohm's law and ohmic conductors",
+"The I–V graph and calculations with V = IR",
+"Investigation: verifying Ohm's law with primary data (aim and set-up)",
+"Investigation: verifying Ohm's law with primary data (method, graph and evaluation)",
+"Investigation: verifying Ohm's law with secondary data",
+"Resistivity and R = ρl/A",
+"Changing the dimensions and calculating resistance",
+"Resistivity of materials and why wires are long and thin",
+"Resistance and temperature of metals",
+"Investigation: resistance and temperature with primary data (apparatus and variables)",
+"Investigation: resistance and temperature with primary data (method and evaluation)",
+"Investigation: resistance and temperature with secondary data"
+],
+"existingDiagrams": [
+"a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a s",
+"supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (",
+"a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a tr",
+"a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the c"
+],
+"examDrawParts": [
+"Physics Higher 2015 Q4 Part 1: Diagram: Draw axes with theta (degrees C) on the horizontal axis and R (ohm) on the vertic",
+"Physics Higher 2016 Q4 Part 4: Diagram: Draw a beaker of liquid standing on a heat source, with the nichrome wire coiled ",
+"Physics Higher 2016 Q4 Part 5: Diagram: draw a graph with temperature T on the horizontal axis and resistance R on the ve",
+"Physics Higher 2017 Q4 Part 2: Diagram: label the horizontal axis V (V) and the vertical axis I (mA).\nDiagram: plot the p",
+"Physics Ordinary 2017 Q4 (i): Diagram: a multimeter set to read ohms, connected across the metal conductor.\nDiagram: the",
+"(+20 more)"
+]
+},
+{
+"id": "phy19-s3",
+"title": "3. Series and parallel circuits",
+"headings": [
+"Series circuits",
+"Parallel circuits",
+"Why the rules hold: conservation of charge and energy",
+"Deriving the series formula (Higher Level only)",
+"Deriving the parallel formula (Higher Level only)",
+"Calculating equivalent resistance",
+"Current and p.d. in simple series and parallel circuits",
+"Mixed networks",
+"What happens when a circuit changes",
+"Investigation: modelling resistors in series and parallel with primary data (set-up)",
+"Investigation: modelling resistors in series and parallel with primary data (methods and analysis)",
+"Investigation: modelling resistors in series and parallel with secondary data"
+],
+"existingDiagrams": [
+"a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each re",
+"a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ",
+"a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the tota",
+"two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an"
+],
+"examDrawParts": [
+"Physics Higher 2016 Q10 Part 3: Diagram: Draw two resistors R1 and R2 connected side by side across a voltage V. Label the",
+"Physics Higher 2017 Q4 Part 1: Diagram: draw a power supply, a filament bulb and an ammeter connected in series in one lo",
+"Physics Higher 2017 Q11 (c): Diagram: four resistors arranged in a diamond, with the two branches each containing two r",
+"Physics Ordinary 2022 Q11 (iii): Diagram: draw a battery symbol, a bulb symbol and a switch symbol.\nDiagram: join them one ",
+"Physics Higher 2023 Q14 (c)(ii): Diagram: draw a circuit with a battery (voltage VT) connected to resistors R1 and R2 one a",
+"(+4 more)"
+]
+},
+{
+"id": "phy2-s1",
+"title": "1. Describing motion and motion graphs",
+"headings": [
+"Modelling motion in a straight line",
+"Displacement, distance and time",
+"Velocity, speed and average values",
+"Velocity that varies, and converting units",
+"Acceleration",
+"The four quantities together",
+"Displacement–time graphs",
+"Reading and limits of displacement–time graphs",
+"Velocity–time graphs",
+"Calculating areas and crossing the time axis",
+"Worked journey and sketching a velocity–time graph",
+"Using the graphs together"
+],
+"existingDiagrams": [
+"three small s–t graphs side by side. (a) horizontal line, \"at rest\"; (b) straight rising line, \"constant veloc",
+"a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly"
+],
+"examDrawParts": [
+"Physics Higher 2016 Q5 (b): Diagram: Draw velocity in m s⁻¹ on the vertical axis and time in s on the horizontal axis,",
+"Physics Ordinary 2017 Q12 (a)(v): Diagram: a velocity-time graph, with time in seconds on the horizontal axis and velocity i",
+"Physics Ordinary 2018 Q12 (a)(v): Diagram: draw velocity on the vertical axis and time on the horizontal axis, both labelled",
+"Physics Ordinary 2020 Q12 (a)(iv): Diagram: draw a velocity-time graph with time on the horizontal axis and velocity on the v",
+"Physics Ordinary 2022 Q7 (ix): Diagram: a speed-time graph with time in seconds on the horizontal axis and speed in m s–1",
+"(+4 more)"
+]
+},
+{
+"id": "phy2-s2",
+"title": "2. The equations of motion",
+"headings": [
+"When the equations apply",
+"The three equations",
+"Choosing an equation and checking units",
+"A method for solving problems",
+"Finding acceleration and displacement",
+"Stopping, two-stage motion and quadratics",
+"Free fall",
+"Deriving v = u + at and s = ut + ½at² (Higher Level only)",
+"Deriving v² = u² + 2as (Higher Level only)"
+]
+},
+{
+"id": "phy2-s3",
+"title": "3. Investigation: constant and varying motion",
+"headings": [
+"The question and the models being tested",
+"Measuring motion: apparatus and the ticker-tape timer",
+"Measuring motion: light gates, sensors, video and stopwatch",
+"Reading a ticker tape, and the apparatus diagram",
+"Investigation 1: constant velocity, set-up and methods",
+"Investigation 1: constant velocity, results and conclusion",
+"Investigation 2: constant acceleration, set-up and methods",
+"Investigation 2: constant acceleration, graph and conclusion",
+"Investigation 3: varying motion",
+"Secondary data",
+"Safety, precautions and errors",
+"Worked data analysis: constant velocity and constant acceleration",
+"Worked data analysis: light gates, ticker tape and varying motion"
+],
+"existingDiagrams": [
+"the trolley on a runway with the ticker timer at the high end and the tape attached to the trolley. Add two li"
+],
+"examDrawParts": [
+"Physics Ordinary 2022 Q1 (i): Diagram: Draw a flat runway with a car on it, with a ticker-tape attached to the car and p",
+"Physics Higher 2023 Deferred Q1 (i): Diagram: draw a horizontal track with a trolley resting on it.\nDiagram: label the timing s",
+"Physics Higher 2027 Sample 2 Q7 (iii): Diagram: a ramp raised slightly at one end, with a cart on it at a marked start line.\nDiag"
+]
+}
+]
