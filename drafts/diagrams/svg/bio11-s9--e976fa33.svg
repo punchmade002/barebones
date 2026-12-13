@@ -1,0 +1,27 @@
+<svg viewBox="0 0 720 370" role="img" aria-label="Side by side: unlinked genes on two chromosome pairs give four gamete types AB, Ab, aB, ab; linked genes on one pair, A and B on one homologue and a and b on the other, give only AB and ab.">
+<line class="dash" x1="360" y1="20" x2="360" y2="350"/>
+<g class="b" text-anchor="middle"><text x="180" y="28">(a) unlinked genes</text><text x="540" y="28">(b) linked genes</text></g>
+<ellipse class="fl" cx="180" cy="150" rx="130" ry="100"/>
+<ellipse class="fl" cx="540" cy="150" rx="130" ry="100"/>
+<g class="fl">
+<rect x="106" y="100" width="20" height="100" rx="10"/><rect x="134" y="100" width="20" height="100" rx="10"/>
+<rect x="206" y="100" width="20" height="100" rx="10"/><rect x="234" y="100" width="20" height="100" rx="10"/>
+<rect x="506" y="100" width="20" height="100" rx="10"/><rect x="554" y="100" width="20" height="100" rx="10"/>
+</g>
+<g class="f1 thin">
+<rect x="106" y="135" width="20" height="20"/><rect x="134" y="135" width="20" height="20"/>
+<rect x="506" y="118" width="20" height="20"/><rect x="554" y="118" width="20" height="20"/>
+</g>
+<g class="f2 thin">
+<rect x="206" y="135" width="20" height="20"/><rect x="234" y="135" width="20" height="20"/>
+<rect x="506" y="162" width="20" height="20"/><rect x="554" y="162" width="20" height="20"/>
+</g>
+<g class="sm b" text-anchor="middle">
+<text x="116" y="150">A</text><text x="144" y="150">a</text><text x="216" y="150">B</text><text x="244" y="150">b</text>
+<text x="516" y="133">A</text><text x="564" y="133">a</text><text x="516" y="177">B</text><text x="564" y="177">b</text>
+</g>
+<g class="ln"><line x1="180" y1="258" x2="180" y2="282"/><line x1="540" y1="258" x2="540" y2="282"/></g>
+<g class="solid"><polygon points="180,290 175,280 185,280"/><polygon points="540,290 535,280 545,280"/></g>
+<g class="fl"><circle cx="60" cy="320" r="22"/><circle cx="140" cy="320" r="22"/><circle cx="220" cy="320" r="22"/><circle cx="300" cy="320" r="22"/><circle cx="480" cy="320" r="22"/><circle cx="600" cy="320" r="22"/></g>
+<g class="b" text-anchor="middle"><text x="60" y="325">AB</text><text x="140" y="325">Ab</text><text x="220" y="325">aB</text><text x="300" y="325">ab</text><text x="480" y="325">AB</text><text x="600" y="325">ab</text></g>
+</svg>

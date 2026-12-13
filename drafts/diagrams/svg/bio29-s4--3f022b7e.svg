@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 450" role="img" aria-label="A centrifuged blood tube with plasma on top, a thin layer of white cells and platelets, and red cells at the bottom, with percentages.">
+<text class="b" x="190" y="26" text-anchor="middle">Blood after centrifuging</text>
+<rect class="f2" x="151" y="70" width="78" height="182"/>
+<rect class="fl" x="151" y="252" width="78" height="10"/>
+<path class="f4" d="M151,262 H229 V380 A39,39 0 0 1 151,380 Z"/>
+<path class="ln" fill="none" d="M150,44 V380 A40,40 0 0 0 230,380 V44"/>
+<line class="thin" x1="144" y1="44" x2="236" y2="44"/>
+<text x="290" y="150">Plasma</text>
+<text class="sm mu" x="290" y="168">about 55% of the volume</text>
+<line class="lead" x1="285" y1="146" x2="232" y2="146"/>
+<text x="290" y="250">White cells and platelets layer</text>
+<text class="sm mu" x="290" y="268">thin pale layer</text>
+<line class="lead" x1="285" y1="246" x2="232" y2="257"/>
+<text x="290" y="340">Red cells layer</text>
+<text class="sm mu" x="290" y="358">about 45% of the volume (all cells)</text>
+<line class="lead" x1="285" y1="336" x2="232" y2="336"/>
+</svg>
