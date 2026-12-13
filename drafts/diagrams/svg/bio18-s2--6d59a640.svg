@@ -13,7 +13,7 @@
 <rect x="332" y="368" width="56" height="20"/>
 <rect x="332" y="392" width="56" height="20"/>
 </g>
-<g id="half">
+<g>
 <path class="thin" fill="none" d="M374 124 Q450 100 520 106"/>
 <path class="ln" fill="none" d="M404 146 Q440 146 440 175"/>
 <path class="ln" fill="none" d="M404 170 Q480 170 480 215"/>
@@ -40,7 +40,33 @@
 <path d="M460 360 L446 338"/>
 </g>
 </g>
-<use href="#half" transform="translate(720,0) scale(-1,1)"/>
+<g transform="translate(720,0) scale(-1,1)">
+<path class="thin" fill="none" d="M374 124 Q450 100 520 106"/>
+<path class="ln" fill="none" d="M404 146 Q440 146 440 175"/>
+<path class="ln" fill="none" d="M404 170 Q480 170 480 215"/>
+<path class="ln" fill="none" d="M404 194 Q510 194 510 250"/>
+<path class="ln" fill="none" d="M404 218 Q530 218 530 285"/>
+<path class="ln" fill="none" d="M404 242 Q545 242 545 318"/>
+<path class="ln" fill="none" d="M404 266 Q552 266 552 350"/>
+<path class="ln" fill="none" d="M404 290 Q552 290 552 380"/>
+<path class="ln" fill="none" d="M428 314 Q548 314 548 400"/>
+<path class="ln" fill="none" d="M446 338 Q535 338 535 415"/>
+<path class="ln" fill="none" d="M460 360 Q520 360 520 430"/>
+<path class="ln" fill="none" d="M470 385 Q498 385 498 448"/>
+<path class="ln" fill="none" d="M480 405 Q485 405 485 462"/>
+<g class="a3" fill="none">
+<path d="M374 132 L404 146"/>
+<path d="M374 156 L404 170"/>
+<path d="M374 180 L404 194"/>
+<path d="M374 204 L404 218"/>
+<path d="M374 228 L404 242"/>
+<path d="M374 252 L404 266"/>
+<path d="M374 276 L404 290"/>
+<path d="M428 314 L404 290"/>
+<path d="M446 338 L428 314"/>
+<path d="M460 360 L446 338"/>
+</g>
+</g>
 <path class="fl" d="M346 125 L374 125 L374 295 L360 325 L346 295 Z"/>
 <text class="sm" x="360" y="52" text-anchor="middle">sternum</text>
 <line class="lead" x1="360" y1="58" x2="360" y2="130"/>
