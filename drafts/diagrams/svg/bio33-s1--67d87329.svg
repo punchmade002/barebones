@@ -1,0 +1,56 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="A rod-shaped bacterium with capsule, cell wall, cell membrane, cytoplasm, nucleoid, plasmids, ribosomes, a granule, pili and a flagellum, each with its function.">
+<path class="ln" d="M452 270 C480 250 495 290 515 270 S550 250 575 270"/>
+<g class="ln"><path d="M224 245 L192 245"/><path d="M220 270 L192 270"/><path d="M224 295 L192 295"/></g>
+<rect class="fl" x="220" y="200" width="240" height="140" rx="70"/>
+<rect class="ln" x="228" y="208" width="224" height="124" rx="62"/>
+<rect class="thin" x="236" y="216" width="208" height="108" rx="54"/>
+<path class="a1" d="M320 268 C322 250 345 246 352 258 C362 252 376 262 368 274 C372 286 350 288 342 280 C330 288 316 282 320 268 Z"/>
+<circle class="a2" cx="420" cy="245" r="8"/>
+<circle class="a2" cx="418" cy="292" r="8"/>
+<circle class="fl" cx="268" cy="292" r="10"/>
+<g class="solid"><circle cx="300" cy="236" r="2.5"/><circle cx="326" cy="302" r="2.5"/><circle cx="372" cy="308" r="2.5"/><circle cx="392" cy="262" r="2.5"/><circle cx="386" cy="236" r="2.5"/><circle cx="352" cy="234" r="2.5"/><circle cx="405" cy="270" r="2.5"/><circle cx="298" cy="262" r="2.5"/></g>
+
+<text class="b" x="150" y="30" text-anchor="middle">Capsule</text>
+<text class="sm" x="150" y="47" text-anchor="middle">protects the cell and</text>
+<text class="sm" x="150" y="62" text-anchor="middle">helps it stick</text>
+<line class="lead" x1="176" y1="72" x2="300" y2="200"/><circle class="solid" cx="300" cy="200" r="2.5"/>
+<text class="b" x="360" y="30" text-anchor="middle">Cell wall</text>
+<text class="sm" x="360" y="47" text-anchor="middle">gives shape and strength</text>
+<text class="sm" x="360" y="62" text-anchor="middle">(stops the cell bursting)</text>
+<line class="lead" x1="360" y1="72" x2="360" y2="208"/><circle class="solid" cx="360" cy="208" r="2.5"/>
+<text class="b" x="570" y="30" text-anchor="middle">Cell membrane</text>
+<text class="sm" x="570" y="47" text-anchor="middle">controls what enters</text>
+<text class="sm" x="570" y="62" text-anchor="middle">and leaves the cell</text>
+<line class="lead" x1="545" y1="72" x2="425" y2="216"/><circle class="solid" cx="425" cy="216" r="2.5"/>
+
+<text class="b" x="170" y="262" text-anchor="end">Pili</text>
+<text class="sm" x="170" y="279" text-anchor="end">attach to surfaces and</text>
+<text class="sm" x="170" y="294" text-anchor="end">host cells; a sex pilus</text>
+<text class="sm" x="170" y="309" text-anchor="end">passes on a plasmid</text>
+<line class="lead" x1="176" y1="270" x2="191" y2="270"/>
+
+<text class="b" x="590" y="262">Flagellum</text>
+<text class="sm" x="590" y="279">rotates like a propeller</text>
+<text class="sm" x="590" y="294">to move the cell</text>
+<line class="lead" x1="586" y1="268" x2="577" y2="270"/>
+
+<line class="lead" x1="80" y1="396" x2="268" y2="303"/><circle class="solid" cx="268" cy="303" r="2.5"/>
+<line class="lead" x1="225" y1="396" x2="298" y2="314"/><circle class="solid" cx="298" cy="314" r="2.5"/>
+<line class="lead" x1="350" y1="396" x2="344" y2="288"/><circle class="solid" cx="344" cy="288" r="2.5"/>
+<line class="lead" x1="480" y1="396" x2="373" y2="310"/><circle class="solid" cx="373" cy="310" r="2.5"/>
+<line class="lead" x1="620" y1="396" x2="418" y2="301"/><circle class="solid" cx="418" cy="301" r="2.5"/>
+
+<text class="b" x="75" y="414" text-anchor="middle">Food-storage</text>
+<text class="b" x="75" y="430" text-anchor="middle">granule</text>
+<text class="sm" x="75" y="447" text-anchor="middle">stores spare food</text>
+<text class="b" x="215" y="414" text-anchor="middle">Cytoplasm</text>
+<text class="sm" x="215" y="431" text-anchor="middle">site of chemical</text>
+<text class="sm" x="215" y="446" text-anchor="middle">reactions</text>
+<text class="b" x="355" y="414" text-anchor="middle">Nucleoid with</text>
+<text class="b" x="355" y="430" text-anchor="middle">circular chromosome</text>
+<text class="sm" x="355" y="447" text-anchor="middle">holds the genes (DNA)</text>
+<text class="b" x="500" y="414" text-anchor="middle">Ribosomes</text>
+<text class="sm" x="500" y="431" text-anchor="middle">make proteins</text>
+<text class="b" x="640" y="414" text-anchor="middle">Plasmids</text>
+<text class="sm" x="640" y="431" text-anchor="middle">small rings of extra DNA</text>
+</svg>

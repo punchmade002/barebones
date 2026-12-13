@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Section through a synovial joint showing two bones, articular cartilage, joint cavity with synovial fluid, synovial membrane, joint capsule, a ligament, and a tendon joining a muscle to a bone.">
+<!-- cavity (synovial fluid) -->
+<path d="M250,122 C218,128 200,138 195,150 L197,195 C197,244 244,270 300,270 C356,270 403,244 403,195 L405,150 C400,138 382,128 350,122 L350,130 C350,150 375,160 375,195 C375,225 345,240 300,240 C255,240 225,225 225,195 C225,160 250,150 250,130 Z" class="f3"/>
+<!-- lower bone and its cartilage -->
+<path d="M165,150 L195,150 L197,195 C197,244 244,270 300,270 C356,270 403,244 403,195 L405,150 L435,150 L435,280 C435,310 355,320 350,350 L350,480 L250,480 L250,350 C245,320 165,310 165,280 Z" class="fl"/>
+<path d="M207,195 C207,238 248,260 300,260 C352,260 393,238 393,195 L403,195 C403,244 356,270 300,270 C244,270 197,244 197,195 Z" class="thin f1"/>
+<!-- upper bone and its cartilage -->
+<path d="M250,20 L250,130 C250,150 225,160 225,195 C225,225 255,240 300,240 C345,240 375,225 375,195 C375,160 350,150 350,130 L350,20 Z" class="fl"/>
+<path d="M225,195 C225,225 255,240 300,240 C345,240 375,225 375,195 L383,195 C383,232 348,250 300,250 C252,250 217,232 217,195 Z" class="thin f1"/>
+<!-- capsule and synovial membrane -->
+<path d="M250,112 C204,118 182,132 180,150 M350,112 C396,118 418,132 420,150" fill="none" class="a2"/>
+<path d="M250,121 C216,127 199,138 195,150 M350,121 C384,127 401,138 405,150" fill="none" class="a3"/>
+<!-- ligament -->
+<path d="M350,58 C405,66 450,100 446,172 L434,172 C438,110 400,78 350,70 Z" class="thin f4"/>
+<!-- muscle and tendon -->
+<path d="M120,30 C75,48 75,92 120,112 C165,92 165,48 120,30 Z" class="thin f4"/>
+<path d="M113,110 L127,110 C128,150 150,180 172,198 L166,208 C140,185 113,150 113,110 Z" class="fl"/>
+<!-- labels left -->
+<text x="10" y="76">muscle</text>
+<line x1="62" y1="72" x2="88" y2="71" class="lead"/>
+<text x="10" y="165">tendon</text>
+<line x1="62" y1="161" x2="134" y2="153" class="lead"/>
+<text x="10" y="258">joint cavity</text>
+<line x1="86" y1="254" x2="262" y2="250" class="lead"/>
+<!-- labels right -->
+<text x="480" y="44">bone</text>
+<line x1="476" y1="40" x2="352" y2="40" class="lead"/>
+<text x="480" y="78">ligament</text>
+<line x1="476" y1="74" x2="420" y2="92" class="lead"/>
+<text x="480" y="118">joint capsule</text>
+<line x1="476" y1="114" x2="402" y2="127" class="lead"/>
+<text x="480" y="154">synovial membrane</text>
+<line x1="476" y1="150" x2="390" y2="134" class="lead"/>
+<text x="480" y="194">synovial fluid</text>
+<line x1="476" y1="190" x2="388" y2="165" class="lead"/>
+<text x="480" y="236">articular cartilage</text>
+<line x1="476" y1="232" x2="384" y2="208" class="lead"/>
+<text x="480" y="424">bone</text>
+<line x1="476" y1="420" x2="351" y2="420" class="lead"/>
+</svg>

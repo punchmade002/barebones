@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 380" role="img" aria-label="Transverse section of the spinal cord showing the butterfly-shaped grey matter around the central canal, surrounding white matter, and the dorsal root with its ganglion and ventral root joining to form a spinal nerve.">
+<g transform="translate(130 0)">
+<!-- roots and nerve (under the cord) -->
+<polygon points="247.3,146.7 97.3,199.7 102.7,210.3 252.7,157.3" class="fl"/>
+<polygon points="186.3,272.7 96.3,209.7 103.7,200.3 193.7,263.3" class="fl"/>
+<rect x="30" y="198" width="74" height="14" rx="5" class="fl"/>
+<ellipse cx="150" cy="187" rx="19" ry="11" transform="rotate(-19.5 150 187)" class="thin f2"/>
+<!-- cord -->
+<ellipse cx="300" cy="230" rx="130" ry="110" class="fl"/>
+<line x1="300" y1="120" x2="300" y2="200" class="thin"/>
+<line x1="300" y1="340" x2="300" y2="300" class="thin"/>
+<path d="M300,212 L276,208 L256,176 L246,158 Q240,148 234,158 L238,178 L236,214 C226,218 205,232 203,262 C203,288 222,302 240,298 C258,294 266,278 274,256 L300,254 L326,256 C334,278 342,294 360,298 C378,302 397,288 397,262 C395,232 374,218 364,214 L362,178 L366,158 Q360,148 354,158 L344,176 L324,208 Z" class="thin f1"/>
+<circle cx="300" cy="233" r="7" class="thin f3"/>
+</g>
+<!-- labels -->
+<text x="600" y="154">white matter</text>
+<line x1="596" y1="150" x2="542" y2="198" class="lead"/>
+<text x="600" y="240">central canal</text>
+<line x1="596" y1="236" x2="438" y2="234" class="lead"/>
+<text x="600" y="304">grey matter</text>
+<line x1="596" y1="300" x2="512" y2="268" class="lead"/>
+<text x="130" y="100">dorsal root ganglion</text>
+<line x1="250" y1="106" x2="281" y2="178" class="lead"/>
+<text x="372" y="80">dorsal root</text>
+<line x1="380" y1="86" x2="312" y2="176" class="lead"/>
+<text x="130" y="326">ventral root</text>
+<line x1="205" y1="314" x2="268" y2="244" class="lead"/>
+<text x="10" y="209">spinal nerve</text>
+<line x1="95" y1="205" x2="165" y2="205" class="lead"/>
+</svg>

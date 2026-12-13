@@ -1,0 +1,46 @@
+<svg viewBox="0 0 720 480" role="img" aria-label="Carbon cycle model: boxes for the carbon stores joined by labelled arrows for photosynthesis, feeding, death and excretion, decomposition, respiration, fossilisation, combustion and dissolving.">
+<g class="fl">
+<rect x="10" y="28" width="700" height="50" rx="8"/>
+<rect x="600" y="150" width="100" height="56" rx="8"/>
+<rect x="50" y="150" width="160" height="56" rx="8"/>
+<rect x="330" y="150" width="180" height="56" rx="8"/>
+<rect x="190" y="280" width="220" height="56" rx="8"/>
+<rect x="190" y="400" width="220" height="56" rx="8"/>
+<rect x="50" y="400" width="120" height="56" rx="8"/>
+</g>
+<g class="b" text-anchor="middle">
+<text x="360" y="59">Carbon dioxide in the air</text>
+<text x="650" y="183">Oceans</text>
+<text x="130" y="174">Green plants</text><text x="130" y="192">and algae</text>
+<text x="420" y="183">Animals</text>
+<text x="300" y="304">Dead organisms</text><text x="300" y="322">and wastes</text>
+<text x="300" y="424">Decomposers</text><text x="300" y="442">(bacteria and fungi)</text>
+<text x="110" y="433">Fossil fuels</text>
+</g>
+
+<path class="a3" d="M75 150 L75 90"/><polygon class="s3" points="75,80 70,90 80,90"/>
+<path class="a2" d="M185 150 L185 90"/><polygon class="s2" points="185,80 180,90 190,90"/>
+<path class="a2" d="M470 150 L470 90"/><polygon class="s2" points="470,80 465,90 475,90"/>
+<path class="a2" d="M410 428 L560 428 L560 90"/><polygon class="s2" points="560,80 555,90 565,90"/>
+<path class="a4" d="M50 428 L25 428 L25 90"/><polygon class="s4" points="25,80 20,90 30,90"/>
+<path class="a1" d="M650 90 L650 140"/><polygon class="s1" points="650,80 645,90 655,90"/><polygon class="s1" points="650,150 645,140 655,140"/>
+<path class="ln" d="M210 178 L320 178"/><polygon class="solid" points="330,178 320,173 320,183"/>
+<path class="ln" d="M85 206 L85 310 L180 310"/><polygon class="solid" points="190,310 180,305 180,315"/>
+<path class="ln" d="M400 206 L400 270"/><polygon class="solid" points="400,280 395,270 405,270"/>
+<path class="ln" d="M300 336 L300 390"/><polygon class="solid" points="300,400 295,390 305,390"/>
+<path class="ln" d="M190 328 L110 328 L110 390"/><polygon class="solid" points="110,400 105,390 115,390"/>
+
+<g class="sm">
+<text x="82" y="124">photosynthesis</text>
+<text x="192" y="124">respiration</text>
+<text x="477" y="124">respiration</text>
+<text x="568" y="300">respiration</text>
+<text x="642" y="118" text-anchor="end">dissolving</text>
+<text x="32" y="375">combustion</text>
+<text x="270" y="170" text-anchor="middle">feeding</text>
+<text x="93" y="252">death and</text><text x="93" y="268">excretion</text>
+<text x="408" y="238">death and</text><text x="408" y="254">excretion</text>
+<text x="308" y="372">decomposition</text>
+<text x="118" y="356">fossilisation</text><text x="118" y="371">(over millions of years)</text>
+</g>
+</svg>
