@@ -5,7 +5,7 @@
 (function () {
   const SEEN_KEY = "bb-streak-bear"; // the last day Bear brought the heart on this device
 
-  // 15×13 heart; the digits sit on rows 3-7, inside its widest part
+  // 15×13 heart; the digits sit inside its widest part, below the dip in the top edge
   const HEART = [
     "..###.....###..",
     ".#####...#####.",
@@ -36,17 +36,20 @@
     const text = String(Math.min(count, 999));
     const width = text.length * 4 - 1;
     const left = Math.floor((15 - width) / 2);
+    // A lone digit's middle column runs into the dark dip at row 3, so it sits a row lower;
+    // two digits straddle the dip, and three are too wide for row 8
+    const top = text.length === 1 ? 4 : 3;
     const digit = (x, y) => {
       const col = x - left;
-      if (y < 3 || y > 7 || col < 0 || col >= width || col % 4 === 3) return false;
-      return DIGITS[text[Math.floor(col / 4)]][y - 3][col % 4] === "#";
+      if (y < top || y > top + 4 || col < 0 || col >= width || col % 4 === 3) return false;
+      return DIGITS[text[Math.floor(col / 4)]][y - top][col % 4] === "#";
     };
     let rects = "";
     HEART.forEach((row, y) => [...row].forEach((_, x) => {
       if (!on(x, y)) return;
       const edge = !on(x - 1, y) || !on(x + 1, y) || !on(x, y - 1) || !on(x, y + 1);
       const shine = (x === 2 && y === 1) || (x === 1 && y === 2) || (x === 2 && y === 2);
-      const color = edge ? COLORS.edge : digit(x, y) ? COLORS.digit : shine ? COLORS.shine : COLORS.fill;
+      const color = digit(x, y) ? COLORS.digit : edge ? COLORS.edge : shine ? COLORS.shine : COLORS.fill;
       rects += `<rect x="${x}" y="${y}" width="1" height="1" fill="${color}"/>`;
     }));
     return `<svg class="streak-heart" viewBox="0 0 15 13" shape-rendering="crispEdges" role="img" aria-label="${label}">${rects}</svg>`;

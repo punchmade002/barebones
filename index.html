@@ -68,7 +68,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Hanken+Grotesk:wght@400;500;600;700&family=Jersey+10&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="home.css?v=22" />
+<link rel="stylesheet" href="home.css?v=29" />
 <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -105,6 +105,17 @@
 </section>
 
 <main>
+<!-- ================= what's inside, in numbers: the buffer under the orange hero ================= -->
+<section class="stats" aria-label="What's inside">
+  <div class="wrap">
+    <ul class="stats-row">
+      <li><span class="stat-px" aria-hidden="true"><i></i></span><strong class="stat-num">25,000+</strong><span class="stat-label">Model answers</span><p>Real past paper questions, each answered to the marking scheme.</p></li>
+      <li><span class="stat-px" aria-hidden="true"><i></i><i></i></span><strong class="stat-num">60,000+</strong><span class="stat-label">Notes</span><p>Bullet points covering every topic, cut to what the exam asks.</p></li>
+      <li><span class="stat-px" aria-hidden="true"><i></i><i></i><i></i></span><strong class="stat-num">19,000+</strong><span class="stat-label">Flashcards</span><p>Each one tests a single exact point from the notes.</p></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ================= Treehouse: a window into the daily game ================= -->
 <section class="tw" aria-labelledby="twTitle">
   <div class="wrap">
@@ -124,31 +135,36 @@
 </section>
 
 <!-- ================= notes: the most-read part of the app ================= -->
-<section class="notes" id="notes">
-  <div class="wrap">
-    <h2 class="hl notes-hl">Notes on everything</h2>
-    <article class="note">
-      <p class="note-path">Biology, Enzymes</p>
-      <h2 class="note-title">Enzymes as catalysts</h2>
-      <h3 class="note-sec">Catalysts and enzymes</h3>
-      <ul>
-        <li>A catalyst is a substance that speeds up a chemical reaction without being used up or permanently changed by it, so it can be used again and again.</li>
-        <li>An enzyme is a biological catalyst: a catalyst made by a living cell.</li>
-        <li>Almost all enzymes are globular proteins, folded into a precise three-dimensional shape.</li>
-        <li>Enzymes are needed only in small amounts, because each molecule is reused many times; catalase, among the fastest, breaks down millions of hydrogen peroxide molecules per second.</li>
-      </ul>
-      <a class="note-more" href="leaving-cert-biology/enzymes/enzymes-as-catalysts/">Read the full note</a>
-    </article>
-
-    <a class="btn btn-ink btn-lg all-notes" href="leaving-cert-notes/" data-track="cta_notes">Browse all the free notes</a>
-  </div>
-</section>
 
 <!-- ================= what every subject has: one row per feature ================= -->
 <section class="features" id="features">
   <div class="wrap">
-    <details class="feat" name="feature" open>
-      <summary>Crunch Mode</summary>
+    <details class="feat feat-notes" name="feature" id="notes" open>
+      <summary><span>Notes on everything</span></summary>
+      <div class="feat-body">
+        <div class="feat-visual">
+          <article class="note">
+            <p class="note-path">Biology, Enzymes</p>
+            <h2 class="note-title">Enzymes as catalysts</h2>
+            <h3 class="note-sec">Catalysts and enzymes</h3>
+            <ul>
+              <li>A catalyst is a substance that speeds up a chemical reaction without being used up or permanently changed by it, so it can be used again and again.</li>
+              <li>An enzyme is a biological catalyst: a catalyst made by a living cell.</li>
+              <li>Almost all enzymes are globular proteins, folded into a precise three-dimensional shape.</li>
+              <li>Enzymes are needed only in small amounts, because each molecule is reused many times; catalase, among the fastest, breaks down millions of hydrogen peroxide molecules per second.</li>
+            </ul>
+            <a class="note-more" href="leaving-cert-biology/enzymes/enzymes-as-catalysts/">Read the full note</a>
+          </article>
+        </div>
+        <div class="feat-copy">
+          <p>Every topic written up in plain bullet points, cut to what the exam actually asks. Free to read, no account needed.</p>
+          <a class="btn btn-ink btn-lg all-notes" href="leaving-cert-notes/" data-track="cta_notes">Browse all the free notes</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="feat" name="feature">
+      <summary><span>Crunch Mode</span></summary>
       <div class="feat-body">
         <div class="feat-visual">
           <div class="mini-guide crunch" data-crunch>
@@ -167,7 +183,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Flashcards</summary>
+      <summary><span>Flashcards</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="flash">
@@ -180,21 +196,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Notes</summary>
-      <div class="feat-body">
-        <div class="feat-visual" aria-hidden="true">
-          <div class="mini-note">
-            <small>Biology, Enzymes</small>
-            <b>Enzymes as catalysts</b>
-            <ul><li>An enzyme is a biological catalyst.</li><li>Almost all enzymes are globular proteins.</li><li>Each molecule is reused many times.</li></ul>
-          </div>
-        </div>
-        <p>Every topic written up in plain bullet points, cut to what the exam actually asks. Free to read, no account needed.</p>
-      </div>
-    </details>
-
-    <details class="feat" name="feature">
-      <summary>Tests</summary>
+      <summary><span>Tests</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="testbar">
@@ -208,7 +210,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Exam questions</summary>
+      <summary><span>Exam questions</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="mini-q">
@@ -223,7 +225,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Exam tips</summary>
+      <summary><span>Exam tips</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="mini-guide">
@@ -250,7 +252,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Project tips</summary>
+      <summary><span>Project tips</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="mini-guide">
@@ -268,7 +270,7 @@
     </details>
 
     <details class="feat" name="feature">
-      <summary>Progress</summary>
+      <summary><span>Progress</span></summary>
       <div class="feat-body">
         <div class="feat-visual" aria-hidden="true">
           <div class="bars">
@@ -364,6 +366,8 @@
 
 <script src="design_handoff_barebones_landing/pixelfont.js"></script>
 <script src="home-hero.js?v=6"></script>
+<script src="home-pixels.js?v=5"></script>
+<script src="home-features.js?v=6"></script>
 <script>
   (function () {
     function track(name) { try { window.va('event', { name: name }); } catch (e) {} }
