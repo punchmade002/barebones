@@ -201,9 +201,10 @@
       if (act === "close") close();
       if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
-      if (act === "fresh") { gen++; items = []; queued = []; lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
+      if (act === "fresh") { gen++; items = []; queued = []; voiceStop(); lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
       if (act === "lesson-beat") lessonBeat();
+      if (act === "voice") voiceButton();
       if (act === "unfold") { showLessonChat = true; render(); }
       if (act === "lesson-check") lessonCheck();
       if (act === "lesson-ask") { panel.classList.toggle("bl-asking"); render(); (panel.classList.contains("bl-asking") ? els.input : els.log.querySelector(".ls-ask"))?.focus(); }
@@ -325,6 +326,7 @@
   }
 
   function close() {
+    voiceStop();
     if (!panel || panel.hidden) return;
     panel.classList.remove("is-open");
     panel.hidden = true;
@@ -727,9 +729,95 @@
     } catch { return null; }
   })();
   const saveLesson = () => (lesson ? sessionStorage.setItem(lessonKey, JSON.stringify(lesson)) : sessionStorage.removeItem(lessonKey));
-  const lessonAssets = (id) => Promise.all(LESSONS[id].files.map(asset));
+  // The voice clips' list is optional: a lesson without it (or offline) is just silent.
+  const lessonAssets = (id) => Promise.all([...LESSONS[id].files.map(asset), LESSONS[id].audio && asset(LESSONS[id].audio).catch(() => {})]);
   const lessonData = () => (lesson ? window.BEAR_LESSONS?.[lesson.id] : null);
   const lessonStep = () => lessonData()?.steps[lesson.at];
+
+  // A step's words as the stage shows them: paragraphs one at a time, and a choice step's closing question moved into
+  // the card. The voice reads the same split, so what's heard is what's on screen.
+  function stageText(x, content) {
+    const beats = content.trim().split(/\n{2,}/);
+    const qm = x.task.type === "choice" && !x.task.prompt ? beats.at(-1).match(/(^|[.!:]\s+)([^.!:]*\?)\s*$/) : null;
+    if (qm) { const rest = beats.at(-1).slice(0, qm.index + qm[1].length).trim(); if (rest) beats[beats.length - 1] = rest; else beats.pop(); }
+    return { beats, ask: qm ? qm[2] : "" };
+  }
+
+  // ── Bear's voice (trial) ── Recorded clips of the lesson's fixed text (scripts/lesson_audio.py, Phonon 31m), filed
+  // by a key of the exact text: a line with no clip, such as Bear's live replies, is simply silent.
+  const VOICE_KEY = "bb_bear_voice";
+  let voiceAudio = null, voiceQueue = [], voiceLines = [], voiceBlocked = false;
+  // FNV-1a over UTF-16 code units, as audioKey() in scripts/lesson-audio-texts.mjs.
+  function audioKey(text) {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    return h.toString(16).padStart(8, "0");
+  }
+  const voiceClips = () => (lesson ? window.BEAR_AUDIO?.[lesson.id] : null);
+  function voiceName() {
+    const a = voiceClips(), ids = a ? Object.keys(a.voices) : [];
+    if (!ids.length) return null;
+    const v = localStorage.getItem(VOICE_KEY);
+    return v === "off" ? "off" : ids.includes(v) ? v : ids[0];
+  }
+  function voiceStop() {
+    voiceQueue = [];
+    voiceAudio?.pause();
+    voiceBlocked = false;
+    paintVoice();
+  }
+  // Say these lines in order, cutting off whatever was playing.
+  function say(lines) {
+    voiceLines = lines.filter(Boolean);
+    voiceStop();
+    const a = voiceClips(), v = voiceName();
+    if (!a || !v || v === "off") return;
+    voiceQueue = voiceLines.map((t) => audioKey(t.trim())).filter((k) => a.clips[k]?.[v]).map((k) => `./lessons/audio/${lesson.id}/${v}/${k}.mp3`);
+    voiceNext();
+  }
+  function voiceNext() {
+    const src = voiceQueue.shift();
+    if (!src) return paintVoice();
+    if (!voiceAudio) {
+      voiceAudio = new Audio();
+      voiceAudio.addEventListener("ended", voiceNext);
+      voiceAudio.addEventListener("error", voiceNext);
+      voiceAudio.addEventListener("pause", paintVoice);
+      voiceAudio.addEventListener("playing", paintVoice);
+    }
+    voiceAudio.src = src;
+    // Browsers refuse sound until the page has been tapped (a lesson opened from a link): the button offers it instead.
+    voiceAudio.play().catch(() => { voiceQueue = []; voiceBlocked = true; paintVoice(); });
+  }
+  // What the stage just put up: the newest paragraph, then the question once the last paragraph is out.
+  function voiceStep() {
+    const x = lessonStep();
+    if (!x) return;
+    const item = items.find((m, i) => i >= lesson.from && m.step);
+    const { beats, ask } = stageText(x, item?.content ?? x.say), t = x.task;
+    const shown = Math.min(lesson.beat ?? 0, beats.length - 1);
+    const task = t.type === "questions" ? t.questions : t.type === "next" ? [] : [t.prompt || ask];
+    say([beats[shown], ...(shown >= beats.length - 1 ? task : [])]);
+  }
+  function voiceButton() {
+    const ids = Object.keys(voiceClips()?.voices || {}), v = voiceName();
+    if (voiceBlocked) { voiceBlocked = false; return say(voiceLines); } // the tap the browser wanted
+    const next = v === "off" ? ids[0] : ids[ids.indexOf(v) + 1] || "off";
+    localStorage.setItem(VOICE_KEY, next);
+    say(voiceLines); // again, in the new voice (or silence)
+  }
+  function paintVoice() {
+    const b = els?.slot?.querySelector(".bl-voice"), a = voiceClips(), v = voiceName();
+    if (!b) return;
+    b.hidden = !a || !v;
+    if (b.hidden) return;
+    const name = v === "off" ? "Voice off" : voiceBlocked ? "Tap to hear Bear" : a.voices[v];
+    b.querySelector("span").textContent = name;
+    b.classList.toggle("is-off", v === "off");
+    b.classList.toggle("is-blocked", voiceBlocked);
+    b.classList.toggle("is-speaking", Boolean(voiceAudio && !voiceAudio.paused && v !== "off"));
+    b.setAttribute("aria-label", voiceBlocked ? "Play Bear's voice" : `Bear's voice: ${name}. Change voice`);
+  }
 
   async function lessonStart(id) {
     if (!LESSONS[id] || busy) return;
@@ -768,6 +856,7 @@
     saveLesson();
     render();
     els.log.scrollTop = 0; // a new step starts at the top of the stage
+    voiceStep();
     if (x.milestone && !redo) confetti();
   }
 
@@ -791,6 +880,7 @@
     render();
     fxKey = "";
     els.log.querySelector(".ls-feedback")?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" });
+    say([o.reply]);
     celebrate(verdict, xp);
   }
 
@@ -826,6 +916,7 @@
     } else {
       items.push({ role: "assistant", content: "Lesson stopped." });
     }
+    voiceStop();
     lesson = null;
     dropStageBear();
     panel?.classList.remove("bl-asking");
@@ -856,7 +947,8 @@
         <button type="button" class="bl-x" data-act="lesson-stop" aria-label="Stop the lesson"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
         <span class="bl-progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100"><span class="bl-fill"></span></span>
         <span class="bl-streak" hidden title="Right answers in a row">${FLAME}<b></b></span>
-        <span class="bl-xp" title="XP this lesson"><b>0</b> <small>XP</small></span></div>
+        <span class="bl-xp" title="XP this lesson"><b>0</b> <small>XP</small></span>
+        <button type="button" class="bl-voice" data-act="voice" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bl-voice-box" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="bl-voice-on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/><path class="bl-voice-x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span></span></button></div>
         <p class="bl-sub"></p></div>`;
       head = slot.querySelector(".bl-head");
     }
@@ -965,12 +1057,7 @@
     const ansAt = lesson.answerAt ?? -1;
     const replyAt = ansAt >= 0 ? items.findIndex((m, i) => i > ansAt && m.role === "assistant") : -1;
     const reply = items[replyAt];
-    const beats = step.content.trim().split(/\n{2,}/);
-    // A choice step whose question ends what Bear says: that sentence moves into the card, apart from the teaching.
-    const ck = (step.extras || []).find((e) => e.type === "choices");
-    const qm = t.type === "choice" && ck && !ck.title ? beats.at(-1).match(/(^|[.!:]\s+)([^.!:]*\?)\s*$/) : null;
-    const ask = qm ? qm[2] : "";
-    if (qm) { const rest = beats.at(-1).slice(0, qm.index + qm[1].length).trim(); if (rest) beats[beats.length - 1] = rest; else beats.pop(); }
+    const { beats, ask } = stageText(x, step.content); // a choice step's closing question moves into the card
     const redo = lesson.back != null;
     const shown = Math.min(lesson.beat ?? beats.length - 1, beats.length - 1);
     const done = shown >= beats.length - 1;
@@ -1045,6 +1132,7 @@
     lesson.beat = (lesson.beat ?? 0) + 1;
     saveLesson();
     render();
+    voiceStep();
     const smooth = calm() ? "auto" : "smooth";
     (els.log.querySelector(".ls-task.ls-in") || [...els.log.querySelectorAll(".ls-beat")].at(-1))?.scrollIntoView({ block: "nearest", behavior: smooth });
   }
