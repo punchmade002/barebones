@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 400" role="img" aria-label="Graph over time: graph Y rises to a peak, then a continued falling line brings it back down and it levels off at the level it started at, while ADH level decreases.">
+<line class="ln" x1="90" y1="330" x2="90" y2="40"/>
+<polygon class="solid" points="90,30 84,44 96,44"/>
+<line class="ln" x1="90" y1="330" x2="680" y2="330"/>
+<polygon class="solid" points="690,330 676,324 676,336"/>
+<line class="dash thin" x1="90" y1="250" x2="640" y2="250"/>
+<path class="a1" fill="none" d="M110 250 L160 250 C200 250 220 110 270 110"/>
+<path class="a2" fill="none" d="M270 110 C330 110 380 250 470 250 L640 250"/>
+<text x="110" y="130">graph Y line</text>
+<line class="lead" x1="150" y1="136" x2="208" y2="178"/>
+<text x="430" y="130">continued falling line</text>
+<line class="lead" x1="440" y1="136" x2="362" y2="181"/>
+<line class="a4" x1="480" y1="160" x2="480" y2="205"/>
+<polygon class="s4" points="480,215 473,202 487,202"/>
+<text x="495" y="190">ADH level (decreasing)</text>
+<text x="500" y="295">levelling-off level</text>
+<line class="lead" x1="560" y1="280" x2="560" y2="253"/>
+<text x="385" y="375" text-anchor="middle">Time after drinking water</text>
+<text x="38" y="185" text-anchor="middle" transform="rotate(-90 38 185)">Blood water concentration</text>
+</svg>

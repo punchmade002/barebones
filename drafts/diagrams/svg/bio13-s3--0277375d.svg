@@ -1,0 +1,12 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Graph of rate against substrate concentration: a curve rising steeply from the origin then levelling off into a plateau where all active sites are occupied.">
+<line class="ln" x1="90" y1="360" x2="90" y2="40"/>
+<polygon class="solid" points="90,30 84,44 96,44"/>
+<line class="ln" x1="90" y1="360" x2="680" y2="360"/>
+<polygon class="solid" points="690,360 676,354 676,366"/>
+<path class="a1" fill="none" d="M90 360 C120 190 200 120 360 108 C480 100 560 98 640 98"/>
+<line class="dash thin" x1="90" y1="98" x2="640" y2="98"/>
+<text x="330" y="60">all active sites occupied (saturated)</text>
+<line class="lead" x1="450" y1="68" x2="450" y2="95"/>
+<text x="385" y="400" text-anchor="middle">Substrate concentration</text>
+<text x="38" y="200" text-anchor="middle" transform="rotate(-90 38 200)">Rate</text>
+</svg>

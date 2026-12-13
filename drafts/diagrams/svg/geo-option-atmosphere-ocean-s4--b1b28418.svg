@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 470" role="img" aria-label="Cross-section of a tropical cyclone showing the calm eye with sinking air, the eyewall of rising storm cloud, spiral rain bands and air flowing in over warm sea.">
+<rect class="f1" x="0" y="368" width="720" height="60"/>
+<path class="a1" d="M0,368 q15,-7 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0"/>
+<path class="fl" d="M262,362 Q250,300 238,230 Q226,150 216,92 Q244,70 276,96 Q290,170 298,250 Q306,310 310,362 Z"/>
+<path class="fl" d="M458,362 Q470,300 482,230 Q494,150 504,92 Q476,70 444,96 Q430,170 422,250 Q414,310 410,362 Z"/>
+<path class="fl" d="M122,300 Q112,270 126,250 Q122,222 148,216 Q176,218 178,248 Q192,272 180,300 Q150,308 122,300 Z"/>
+<path class="fl" d="M44,304 Q36,282 54,270 Q56,248 78,250 Q96,258 94,280 Q100,298 90,304 Q66,310 44,304 Z"/>
+<g transform="translate(720,0) scale(-1,1)">
+<path class="fl" d="M122,300 Q112,270 126,250 Q122,222 148,216 Q176,218 178,248 Q192,272 180,300 Q150,308 122,300 Z"/>
+<path class="fl" d="M44,304 Q36,282 54,270 Q56,248 78,250 Q96,258 94,280 Q100,298 90,304 Q66,310 44,304 Z"/>
+</g>
+<line class="a3" x1="360" y1="130" x2="360" y2="310"/><polygon class="s3" points="360,324 353,308 367,308"/>
+<line class="a2" x1="276" y1="322" x2="262" y2="190"/><polygon class="s2" points="260,174 255,192 269,190"/>
+<line class="a2" x1="444" y1="322" x2="458" y2="190"/><polygon class="s2" points="460,174 451,190 465,192"/>
+<line class="a2" x1="20" y1="346" x2="196" y2="346"/><polygon class="s2" points="212,346 196,339 196,353"/>
+<line class="a2" x1="700" y1="346" x2="524" y2="346"/><polygon class="s2" points="508,346 524,339 524,353"/>
+<text class="b" x="360" y="30" text-anchor="middle">Eye</text>
+<line class="lead" x1="360" y1="38" x2="360" y2="112"/>
+<text x="20" y="130">Eyewall</text>
+<line class="lead" x1="76" y1="126" x2="226" y2="126"/>
+<text x="20" y="196">Spiral rain bands</text>
+<line class="lead" x1="100" y1="202" x2="138" y2="224"/>
+<text x="560" y="130">Sinking air</text>
+<line class="lead" x1="556" y1="126" x2="368" y2="126"/>
+<text x="560" y="196">Rising air</text>
+<line class="lead" x1="556" y1="192" x2="470" y2="192"/>
+<text x="560" y="410">Inflowing air</text>
+<line class="lead" x1="620" y1="396" x2="610" y2="350"/>
+<text x="20" y="410">Warm ocean</text>
+<line class="lead" x1="60" y1="396" x2="60" y2="374"/>
+</svg>

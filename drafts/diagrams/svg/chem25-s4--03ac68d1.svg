@@ -1,0 +1,40 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Curly-arrow mechanism for the ionic addition of HCl to ethene: the pi electrons attack the H of polar H-Cl, giving a carbocation and Cl-, then Cl- bonds to the carbocation to give chloroethane.">
+<text x="20" y="22" class="b sm">Step 1: pi electrons attack Hδ⁺, H–Cl bond breaks</text>
+<text x="20" y="52">curly arrow from the pi electrons to H⁺</text>
+<line x1="185" y1="58" x2="185" y2="78" class="lead"/>
+<text x="40" y="158">H₂C</text>
+<line x1="80" y1="150" x2="150" y2="150" class="ln"/>
+<line x1="80" y1="157" x2="150" y2="157" class="ln"/>
+<text x="155" y="158">CH₂</text>
+<text x="250" y="158">H</text>
+<line x1="262" y1="153" x2="302" y2="153" class="ln"/>
+<text x="306" y="158">Cl</text>
+<path d="M115 146 Q185 25 247 131" class="a1" fill="none"/>
+<polygon points="252,140 250.6,129.3 243.6,133.3" class="s1"/>
+<path d="M281 148 Q300 100 315 129" class="a1" fill="none"/>
+<polygon points="320,138 319,127.3 311.8,130.9" class="s1"/>
+<line x1="370" y1="153" x2="422" y2="153" class="ln"/>
+<polygon points="434,153 422,148 422,158" class="solid"/>
+<text x="460" y="158">CH₃CH₂⁺</text>
+<text x="556" y="158">+</text>
+<text x="590" y="158">Cl⁻</text>
+<text x="20" y="215">C=C double bond</text>
+<line x1="95" y1="200" x2="115" y2="162" class="lead"/>
+<text x="230" y="215">polar Hδ⁺–Clδ⁻</text>
+<line x1="285" y1="200" x2="282" y2="160" class="lead"/>
+<text x="395" y="215">carbocation intermediate</text>
+<line x1="480" y1="200" x2="495" y2="164" class="lead"/>
+<text x="585" y="215">Cl⁻ ion</text>
+<line x1="602" y1="200" x2="602" y2="164" class="lead"/>
+<line x1="20" y1="240" x2="700" y2="240" class="thin"/>
+<text x="20" y="262" class="b sm">Step 2: lone pair on Cl⁻ bonds to the positive carbon</text>
+<text x="100" y="328">CH₃CH₂⁺</text>
+<text x="250" y="328">Cl⁻</text>
+<path d="M248 316 Q218 270 196 308" class="a3" fill="none"/>
+<polygon points="192,316 199.9,310.2 192.9,306.2" class="s3"/>
+<line x1="300" y1="323" x2="352" y2="323" class="ln"/>
+<polygon points="364,323 352,318 352,328" class="solid"/>
+<text x="385" y="328" class="b">CH₃CH₂Cl</text>
+<text x="330" y="388">product chloroethane (CH₃CH₂Cl)</text>
+<line x1="430" y1="374" x2="430" y2="338" class="lead"/>
+</svg>

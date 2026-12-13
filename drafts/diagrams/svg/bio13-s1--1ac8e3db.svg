@@ -1,0 +1,14 @@
+<svg viewBox="0 0 720 440" role="img" aria-label="Graph of rate of photosynthesis against light intensity or CO2 concentration at 60 degrees C, a dashed line lying on the x-axis because the enzymes are denatured.">
+<line class="ln" x1="90" y1="360" x2="90" y2="40"/>
+<polygon class="solid" points="90,30 84,44 96,44"/>
+<line class="ln" x1="90" y1="360" x2="680" y2="360"/>
+<polygon class="solid" points="690,360 676,354 676,366"/>
+<line class="a4 dash" x1="90" y1="352" x2="640" y2="352"/>
+<text class="b" x="130" y="250">60 °C</text>
+<text class="sm" x="130" y="270">(enzymes denatured, little or no photosynthesis)</text>
+<line class="lead" x1="260" y1="278" x2="260" y2="348"/>
+<text class="sm mu" x="520" y="330">dashed line</text>
+<line class="lead" x1="560" y1="336" x2="560" y2="349"/>
+<text x="385" y="400" text-anchor="middle">x-axis: light intensity or CO₂ concentration</text>
+<text x="38" y="200" text-anchor="middle" transform="rotate(-90 38 200)">Rate of photosynthesis</text>
+</svg>
