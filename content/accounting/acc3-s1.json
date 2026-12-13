@@ -228,7 +228,14 @@
     { "term": "Trial balance: errors that make it disagree", "definition": "A single entry (one side only posted), an addition error, and a debit and credit of different amounts; the difference goes to a suspense account until found." },
     { "term": "Why double entry matters to a business: three reasons", "definition": "It records both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts." },
     { "term": "Computer accounting: benefits and risks", "definition": "Benefits: speed, accuracy, easy updating, storage of data, ready-made reports. Risks: data loss (keep backups), unauthorised access (use passwords), input errors, staff training." },
-    { "term": "Spreadsheet formulas: break-even and current ratio", "definition": "Break-even units = fixed costs ÷ contribution per unit, where contribution = selling price − variable cost. Current ratio = current assets ÷ current liabilities." }
+    { "term": "Spreadsheet formulas: break-even and current ratio", "definition": "Break-even units = fixed costs ÷ contribution per unit, where contribution = selling price − variable cost. Current ratio = current assets ÷ current liabilities." },
+    { "term": "Why records of drawings matter: drawings and expenses", "definition": "Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure." },
+    { "term": "The cash book: what kind of book it is and which side is which", "definition": "A book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments." },
+    { "term": "Worked bank account: opening 2,000, receipts 1,400, payments 2,200, closing balance", "definition": "Debit side 3,400 (2,000 opening, 900 sales, 500 debtor); credit side 2,200 (rent 400, creditor 1,200, wages 600). Balance c/d 1,200, which becomes balance b/d on 1 April." },
+    { "term": "What a computer accounting package does automatically", "definition": "Records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock." },
+    { "term": "Spreadsheet cash budget: closing cash formula", "definition": "Closing cash = opening cash + receipts − payments; the closing cash becomes next month's opening by a cell reference." },
+    { "term": "Spreadsheet final accounts: gross profit and net profit formulas", "definition": "Gross profit = sales − cost of sales; net profit = gross profit − expenses. With formulas the statement updates when a figure changes." },
+    { "term": "What a spreadsheet chart does", "definition": "A spreadsheet can draw a graph from a table, such as a break-even chart." }
   ],
   "questions": [
     {

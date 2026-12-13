@@ -205,7 +205,9 @@
     { "term": "Transfer to general reserve", "definition": "General reserve up and profit and loss balance down by the same amount; bank and total capital are unchanged." },
     { "term": "Corporation tax and dividends in a company table", "definition": "Corporation tax provided: tax due up and profit and loss down. Dividend declared: dividends due up and profit and loss down. When either is paid: bank down and the liability down." },
     { "term": "Transactions that change profit", "definition": "Sales above or below cost, discounts, bad debts, depreciation, provision changes, expenses paid or accrued, and profit or loss on the sale of an asset." },
-    { "term": "Transactions that change capital but not profit", "definition": "Drawings, capital introduced, revaluation, transfers to reserves and share issues." }
+    { "term": "Transactions that change capital but not profit", "definition": "Drawings, capital introduced, revaluation, transfers to reserves and share issues." },
+    { "term": "Cash or cheque purchase or sale of goods: what changes in place of creditors or debtors", "definition": "Same as a credit purchase or sale, but the bank changes in place of creditors or debtors." },
+    { "term": "Depreciation on an asset after it is revalued", "definition": "Charged on the new value from the date of the revaluation (follow the rate and dates in the question)." }
   ],
   "questions": [
     {

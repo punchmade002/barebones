@@ -244,7 +244,11 @@
     { "term": "Source of the bank figure in the budgeted balance sheet", "definition": "The closing balance of the cash budget; a negative balance is shown as an overdraft among current liabilities." },
     { "term": "Growth budget: sales and cost of sales", "definition": "Budgeted sales = last year's sales × (1 + growth %); with a constant margin, cost of sales = budgeted sales × (1 − margin %)." },
     { "term": "Growth budget: closing stock and purchases", "definition": "Closing stock = last year's closing stock × (1 + stock increase %); purchases = cost of sales + closing stock − opening stock." },
-    { "term": "Cost of sales when the margin is a mark-up on cost", "definition": "Cost of sales = sales ÷ (1 + mark-up %)." }
+    { "term": "Cost of sales when the margin is a mark-up on cost", "definition": "Cost of sales = sales ÷ (1 + mark-up %)." },
+    {"term": "Why opening stock is deducted in the production budget", "definition": "The firm must make enough to meet sales and to build the closing stock wanted, but it does not need to make what it already has in opening stock."},
+    {"term": "Check on cost of manufacture using cost per unit", "definition": "Cost per unit x budgeted production for each product, added, equals the cost of manufacture."},
+    {"term": "Layout of the non-factory expenses budget and a percentage-of-sales expense", "definition": "Each expense is listed with its budgeted amount, subtotals for the two groups, and a total. A percentage of sales (for example, commission) is calculated on budgeted sales."},
+    {"term": "Amount entered for loan interest in a budget", "definition": "Any interest on a loan, and any other item given, is entered at the amount budgeted for the period (annual interest, not a month's, if the period is a year)."}
   ],
   "questions": [
     {

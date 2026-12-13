@@ -200,7 +200,10 @@
     { "term": "Correction for interest received by cheque and not entered", "definition": "Debit bank and credit interest received, recording the whole transaction." },
     { "term": "Correction for a discount left out", "definition": "Record it as discount (for example debit discount allowed and credit the debtor), not as part of the debtor's payment." },
     { "term": "Where does a suspense debit or credit go in the suspense account?", "definition": "On the same side as in the journal entry, naming the other account in the entry." },
-    { "term": "Check that the suspense account is right", "definition": "The difference on the trial balance equals the net of the suspense lines in the journal entries, and the account closes with equal totals." }
+    { "term": "Check that the suspense account is right", "definition": "The difference on the trial balance equals the net of the suspense lines in the journal entries, and the account closes with equal totals." },
+    { "term": "Where the suspense balance sits in a balance sheet before it is cleared", "definition": "Included in a balance sheet or expense figure, e.g. Creditors (including suspense). It need not be a debit balance. When the errors are corrected, the suspense figure is taken out of that line again." },
+    { "term": "Correction for an error of commission", "definition": "Right amount, right side, wrong account of the same type (e.g. a debtor's account). Correct it by debiting and crediting the two personal accounts." },
+    { "term": "Correction of an error where VAT is involved", "definition": "Separate the VAT from the net amount in the correction, using the VAT account (e.g. equipment bought on credit, entered in purchases at the VAT-inclusive figure)." }
   ],
   "questions": [
     {

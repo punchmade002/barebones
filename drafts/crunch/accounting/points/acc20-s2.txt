@@ -1,0 +1,506 @@
+TARGET acc20-s2: 2. Final accounts from incomplete records (control accounts; mark-up, margin and ratios (HL))
+[acc20-s2.0.b] Sometimes a question wants full final accounts, not just a profit figure. The owner has no sales or purchases accounts, so those two figures must be calculated first, and the control account method is how you do it.
+[acc20-s2.0.0] The owner has no sales, purchases or expense accounts, but there is a cash and bank summary, opening and closing debtors, creditors and stock, and details of drawings. Sales and purchases are not given, so they must be calculated before the final accounts can be prepared.
+[acc20-s2.0.1] A control account is a total account for all debtors (or all creditors). Balancing it gives the figure that is missing.
+[acc20-s2.0.2] The order of work: 1. opening statement of affairs, to find the opening capital. 2. Cash and bank summary, to find the closing balances and any missing cash sales. 3. Debtors control account, to find credit sales. 4. Creditors control account, to find credit purchases.
+[acc20-s2.0.3] 5. Total sales and total purchases. 6. Each expense, adjusted for accruals and prepayments, and the private part of any expense. 7. The Trading, Profit and Loss Account. 8. The Balance Sheet.
+[acc20-s2.0.4] Opening capital comes from the opening statement of affairs (assets less liabilities at the start of the year). The Balance Sheet then shows opening capital, plus any capital introduced, plus net profit, less drawings, = closing capital.
+[acc20-s2.1.b] The cash and bank summaries are the starting point, because sales and purchases are worked out from what went in and out of them. Each lodgement and payment has to be sorted into its type.
+[acc20-s2.1.0] A bank summary is a bank account in ledger form (Dr / Cr). The opening balance and lodgements go on the debit side and payments on the credit side. The closing balance is the balancing figure, carried down and brought down.
+[acc20-s2.1.1] Calculate the closing bank balance as opening balance + lodgements − payments. It is used in the Balance Sheet, so if it is wrong the Balance Sheet and the capital are wrong.
+[acc20-s2.1.2] Sort the lodgements: from debtors (to the debtors control account), cash sales lodged (to sales), income such as commission or dividends (to the Profit and Loss Account), and the owner's private money (capital introduced).
+[acc20-s2.1.3] Sort the payments: to creditors (to the creditors control account), to expenses, to drawings (private spending) and, if they appear, to the purchase of fixed assets.
+[acc20-s2.1.4] A cash account in ledger form is used where takings are kept in cash. Cash sales = cash lodged to the bank + cash paid out (for purchases, expenses, drawings) + closing cash − opening cash.
+[acc20-s2.1.5] Cash lodged to the bank from takings is a transfer from cash to bank, not a second sale, so it is not added on top of the cash sales.
+[acc20-s2.1.6] Layout: the bank and cash summaries as ledger accounts in Dr / Cr form, with the opening and closing balances.
+[acc20-s2.2.b] A control account is balanced like any ledger account, but the figure that balances it is the one the owner did not record: credit sales in the debtors account and credit purchases in the creditors account.
+[acc20-s2.2.0] Debtors control account: the debit side has opening debtors and credit sales. The credit side has cash and cheques received from debtors (from the bank summary), discount allowed, sales returns, bad debts written off and closing debtors.
+[acc20-s2.2.1] Credit sales = total of the credit side of the debtors control account − opening debtors (if no other debit items). Only the cheques from debtors go in, not lodgements from cash sales or commission.
+[acc20-s2.2.2] Creditors control account: the credit side has opening creditors and credit purchases. The debit side has payments to creditors (from the bank summary), discount received, purchases returns and closing creditors.
+[acc20-s2.2.3] Credit purchases = total of the debit side of the creditors control account − opening creditors (if no other credit items).
+[acc20-s2.2.4] Total sales = credit sales + cash sales. Credit sales alone is not the sales figure. Cash sales come from the cash summary, or are the cash lodged if all takings are lodged.
+[acc20-s2.2.5] Total purchases = credit purchases + cash purchases (from the cash summary). Goods taken from stock by the owner for private use are drawings, so deduct them from purchases at cost in the trading account working.
+[acc20-s2.2.6] Returns are shown against sales and purchases in the trading account. Discount allowed is an expense and discount received is income in the Profit and Loss Account, so do not swap them. Bad debts written off are an expense.
+[acc20-s2.3.b] With sales and purchases found, the rest of the Profit and Loss Account is built from the payments in the summaries, adjusted so that each expense belongs to the right year.
+[acc20-s2.3.0] Each expense = the amount paid (from the bank or cash summary) adjusted for the accrual or prepayment at the start and the end of the year: paid + closing accrual − opening accrual − closing prepayment + opening prepayment.
+[acc20-s2.3.1] If a percentage of an expense is private, that part of the year's charge is drawings and is left out of the Profit and Loss Account.
+[acc20-s2.3.2] Depreciation is a charge for the year (cost × the given rate) that does not appear in the cash summary, because no cash is paid. The Balance Sheet shows cost, accumulated depreciation and net book value.
+[acc20-s2.3.3] Changes in capital: capital introduced (lodged from private funds) and drawings (cash, cheques and goods taken) change the owner's capital in the Balance Sheet. They are not income or expenses.
+[acc20-s2.3.4] Gains: income such as commission received or dividends lodged to the bank is added in the Profit and Loss Account, and so is discount received. Commission and dividends are income, not sales and not capital.
+[acc20-s2.3.5] Layout: a numbered working (W1, W2 and so on) for each figure that is not read directly from the data, shown with the answer.
+[acc20-s2.4.b] Once the workings are done, the final accounts are assembled in the usual vertical layout. A last check tells you whether any working was wrong.
+[acc20-s2.4.0] Trading account: sales (less returns) − cost of sales = gross profit. Cost of sales = opening stock + purchases (less returns and goods taken by the owner) − closing stock.
+[acc20-s2.4.1] Profit and Loss Account: gross profit + gains (discount received, commission) − expenses (including depreciation, discount allowed, bad debts) = net profit. Present both vertically with labels and workings.
+[acc20-s2.4.2] Balance Sheet (vertical): fixed assets (cost, accumulated depreciation, net book value), current assets (stock, debtors, prepayments, bank, cash), less current liabilities (creditors, accruals), net current assets, = net worth.
+[acc20-s2.4.3] Financed by: opening capital + capital introduced + net profit − drawings = closing capital.
+[acc20-s2.4.4] Check: the net worth on the top half of the Balance Sheet must equal closing capital. If the two differ there is an error in one of the workings, often the bank balance.
+[acc20-s2.4.5] Layout: the opening statement of affairs, bank and cash summary, the two control accounts, the workings, the Trading, Profit and Loss Account, and the Balance Sheet.
+[acc20-s2.4.6] Debtors on the Balance Sheet are the closing figure from the data, not the balance carried down from a wrongly completed control account.
+[acc20-s2.5.b] A sole trader, year ended 31 December (sample data). At 1 January: premises 300,000; equipment at cost 40,000 with accumulated depreciation 8,000; stock 12,000; debtors 9,000; insurance prepaid 600; bank 5,400; cash 300; creditors 7,000; light and heat due 400.
+[acc20-s2.5.0] W1: equipment at book value = 40,000 − 8,000 = 32,000.
+[acc20-s2.5.1] Assets = 300,000 + 32,000 + 12,000 + 9,000 + 600 + 5,400 + 300 = 359,300.
+[acc20-s2.5.2] Liabilities = 7,000 + 400 = 7,400, so capital = 359,300 − 7,400 = 351,900. This is the opening capital for the Balance Sheet.
+[acc20-s2.6.b] The same business. Cash takings of 40,000 were lodged to the bank. Before lodging, purchases of 6,200 were paid in cash, and the owner took cash of 150 per week and goods at cost of 100 per week. Cash was 300 at the start and 450 at the end. The owner also paid 9,600 of private drawings by cheque.
+[acc20-s2.6.0] W2 (drawings): cash 150 × 52 = 7,800, because weekly amounts are multiplied by 52. Goods at cost 100 × 52 = 5,200. Cheques 9,600. Total drawings = 22,600.
+[acc20-s2.6.1] W3 (cash account): cash sales = 40,000 + 6,200 + 7,800 + 450 − 300 = 54,150. This is the balancing figure on the debit side.
+[acc20-s2.6.2] The 40,000 lodged is a transfer from cash to bank, so it is a payment out of the cash account and not an extra sale. The goods taken (5,200) are not cash, so they are not in this account.
+[acc20-s2.7.b] The same business. Lodged to the bank: cash takings 40,000; cheques from debtors 61,000; commission received 1,500; the owner's private savings 5,000. Paid from the bank: creditors 65,000; wages 18,300; light and heat 3,900; insurance 1,800; private drawings 9,600. Bank was 5,400 at the start.
+[acc20-s2.7.0] W4: closing bank balance = 5,400 + 40,000 + 61,000 + 1,500 + 5,000 − (65,000 + 18,300 + 3,900 + 1,800 + 9,600) = 112,900 − 98,600 = 14,300.
+[acc20-s2.7.1] Each lodgement is sorted: debtors to the control account, commission to the Profit and Loss Account, and the 5,000 from private savings to capital introduced.
+[acc20-s2.7.2] The closing balance of 14,300 is carried down and brought down. It is the bank figure in the Balance Sheet, so an error here would make the capital wrong.
+[acc20-s2.8.b] The same business. Debtors were 9,000 at the start and 11,500 at the end. Cheques received from debtors were 61,000, discount allowed 700, sales returns 1,200 and bad debts written off 400.
+[acc20-s2.8.0] W5: credit side total = 61,000 + 700 + 1,200 + 400 + 11,500 = 74,800.
+[acc20-s2.8.1] Credit sales = 74,800 − 9,000 = 65,800, the balancing figure on the debit side.
+[acc20-s2.8.2] Only the 61,000 received from debtors goes on the credit side. The cash lodgements and the commission are not payments by debtors.
+[acc20-s2.9.b] The same business. Creditors were 7,000 at the start and 8,200 at the end. Payments to creditors were 65,000, discount received 600 and purchases returns 800.
+[acc20-s2.9.0] W6: debit side total = 65,000 + 600 + 800 + 8,200 = 74,600.
+[acc20-s2.9.1] Credit purchases = 74,600 − 7,000 = 67,600, the balancing figure on the credit side.
+[acc20-s2.9.2] The opening creditors of 7,000 is on the credit side because it is owed to suppliers at the start. The closing 8,200 is carried down on the debit side.
+[acc20-s2.10.b] The same business. At 31 December: stock 14,800; insurance prepaid 650; light and heat due 520. Commission received was 1,500. Equipment is depreciated at 10% of cost. The workings below feed the account.
+[acc20-s2.10.0] W7: total sales = 65,800 + 54,150 = 119,950 (credit sales plus cash sales).
+[acc20-s2.10.1] W8: purchases = 67,600 + 6,200 − 5,200 (goods taken by the owner) = 68,600. The goods are deducted at cost because they are drawings, not a cost of selling.
+[acc20-s2.10.2] W9: light and heat = 3,900 − 400 + 520 = 4,020. W10: insurance = 600 + 1,800 − 650 = 1,750. W11: depreciation = 10% × 40,000 = 4,000.
+[acc20-s2.10.3] Discount received (600) and commission (1,500) are added as income. Discount allowed (700) and bad debts (400) are expenses.
+[acc20-s2.10.4] Net profit = 55,850 − 29,170 = 26,680.
+[acc20-s2.11.b] The same business at 31 December: closing debtors 11,500, creditors 8,200, cash 450, bank 14,300 and closing stock 14,800. Accumulated depreciation on equipment is 8,000 + 4,000 = 12,000.
+[acc20-s2.11.0] Fixed assets: equipment cost 40,000 less accumulated depreciation 12,000 = 28,000 net book value. Premises are 300,000.
+[acc20-s2.11.1] Current assets include the insurance prepaid (650) and the bank (14,300) from the bank account. Current liabilities include the light and heat due (520).
+[acc20-s2.11.2] Net current assets = 41,700 − (8,200 + 520) = 32,980, so net worth = 328,000 + 32,980 = 360,980.
+[acc20-s2.11.3] Financed by: 351,900 + 5,000 + 26,680 = 383,580, less drawings 22,600 = 360,980.
+[acc20-s2.11.4] Check: the net worth 360,980 equals the closing capital 360,980, so the workings agree.
+[acc20-s2.12.b] Sometimes there is not enough data to build sales or purchases from control accounts, but you are told what percentage profit the trader makes. Mark-up and margin let you work out the missing figures from that percentage.
+[acc20-s2.12.0] Mark-up is the gross profit as a percentage of cost of sales. Margin is the gross profit as a percentage of sales. Selling price = cost + gross profit.
+[acc20-s2.12.1] Converting: margin = mark-up ÷ (100 + mark-up); mark-up = margin ÷ (100 − margin). A mark-up of 25% is a margin of 20%; a mark-up of 50% is a margin of 33.33% (50 ÷ 150); a mark-up of 100% is a margin of 50%.
+[acc20-s2.12.2] In the other direction, a margin of 30% is a mark-up of 42.86% on cost (30 ÷ 70), rounded to two decimal places. A margin of 20% is a mark-up of 25% (20 ÷ 80).
+[acc20-s2.12.3] Use it when the sales figure is not known but purchases and stocks are: cost of sales = opening stock + purchases − closing stock; gross profit = mark-up % × cost of sales; sales = cost of sales + gross profit.
+[acc20-s2.12.4] Use it when sales are known but purchases are not: gross profit = margin % × sales; cost of sales = sales − gross profit; purchases = cost of sales + closing stock − opening stock.
+[acc20-s2.12.5] Cost from a selling price: cost = selling price ÷ (1 + mark-up as a decimal). Goods sold for 9,000 at a mark-up of 25%: cost = 9,000 ÷ 1.25 = 7,200, so gross profit is 1,800. For a margin: cost = selling price × (1 − margin).
+[acc20-s2.12.6] Stock lost (theft or fire): the stock that should have been on hand = opening stock + purchases − cost of sales. The stock lost = this figure − the stock actually remaining or salvaged. The loss is valued at cost.
+[acc20-s2.12.7] The method assumes the same mark-up on all goods sold in the period, so its results are estimates. Layout: a trading account built from sales, cost of sales, gross profit and stock, with the missing figures derived as workings, and a statement to find the stock lost.
+[acc20-s2.13.b] A trader keeps no sales records (sample data). Opening stock 18,000; closing stock 22,000; purchases 96,000. Goods are sold at a mark-up of 25% on cost. Required: cost of sales, gross profit and sales.
+[acc20-s2.13.0] W1: cost of sales = 18,000 + 96,000 − 22,000 = 92,000.
+[acc20-s2.13.1] W2: gross profit = 25% × 92,000 = 23,000, because the mark-up is a percentage of cost.
+[acc20-s2.13.2] W3: sales = 92,000 + 23,000 = 115,000. As a check, the margin is 23,000 ÷ 115,000 = 20%, which matches a 25% mark-up.
+[acc20-s2.14.b] Sales are known from the bank records at 150,000 (sample data). Goods are sold at a margin of 30% on sales; opening stock 14,000; closing stock 20,000. Required: the purchases.
+[acc20-s2.14.0] W1: gross profit = 30% × 150,000 = 45,000, because margin is a percentage of sales.
+[acc20-s2.14.1] W2: cost of sales = 150,000 − 45,000 = 105,000.
+[acc20-s2.14.2] W3: purchases = 105,000 + 20,000 − 14,000 = 111,000. Check: 14,000 + 111,000 − 20,000 = 105,000.
+[acc20-s2.15.b] Opening stock 10,000; purchases 70,000; sales to the date of the fire 90,000 (sample data). The mark-up is 25% on cost, and stock salvaged at cost is 3,000. Required: the stock lost.
+[acc20-s2.15.0] W1: cost of sales = 90,000 ÷ 1.25 = 72,000, because sales are cost plus 25%. The gross profit is 18,000 = 25% × 72,000.
+[acc20-s2.15.1] W2: stock that should have been on hand = 10,000 + 70,000 − 72,000 = 8,000.
+[acc20-s2.15.2] W3: stock lost = 8,000 − 3,000 = 5,000, valued at cost.
+[acc20-s2.16.b] Where a question gives ratios and percentages instead of records, you rebuild the accounts by turning each ratio back into a figure. The skill is working in a sensible order, so that each figure you need has already been found.
+[acc20-s2.16.0] Gross profit percentage (margin) = gross profit ÷ sales × 100. Net profit percentage = net profit ÷ sales × 100. Gross profit and net profit are found by applying the percentage to sales.
+[acc20-s2.16.1] Stock turnover (times) = cost of sales ÷ average stock, where average stock = (opening stock + closing stock) ÷ 2. So cost of sales = stock turnover × average stock, and opening or closing stock can be found if the other is given.
+[acc20-s2.16.2] Debtors days = debtors ÷ credit sales × 365, so debtors = credit sales × days ÷ 365. Creditors days = creditors ÷ credit purchases × 365, so creditors = credit purchases × days ÷ 365.
+[acc20-s2.16.3] Method, in this order: cost of sales (stock turnover), sales (gross profit %), gross profit, net profit (net profit %), expenses (gross profit − net profit), purchases (cost of sales and stocks), credit sales (sales less cash sales), debtors (days), credit purchases, creditors (days).
+[acc20-s2.16.4] Then complete the Trading, Profit and Loss Account and the Balance Sheet with the derived figures and the given ones. Layout: a working table (ratio, given figure, derived figure), then the final accounts.
+[acc20-s2.16.5] A stated rate of gross profit on sales can be used where only part of the information is given. The rate is applied to sales, not to cost.
+[acc20-s2.17.b] No sales or purchases records (sample data). Opening stock 11,000; closing stock 13,000; stock turnover 8 times; gross profit 25% of sales; net profit 10% of sales; cash sales 55,000; cash purchases 10,400; debtors days 45; creditors days 30.
+[acc20-s2.17.0] Cost of sales comes first, from stock turnover: 8 × average stock of 12,000 = 96,000.
+[acc20-s2.17.1] If gross profit is 25% of sales, cost of sales is 75% of sales, so sales = 96,000 ÷ 0.75 = 128,000. The rate is applied to sales, not to cost.
+[acc20-s2.17.2] Gross profit = 32,000 and net profit = 10% × 128,000 = 12,800, so total expenses = 32,000 − 12,800 = 19,200.
+[acc20-s2.17.3] Purchases = 96,000 + 13,000 − 11,000 = 98,000. Credit sales = 128,000 − 55,000 = 73,000, and credit purchases = 98,000 − 10,400 = 87,600.
+[acc20-s2.17.4] Debtors = 73,000 ÷ 365 × 45 = 9,000, using credit sales. Creditors = 87,600 ÷ 365 × 30 = 7,200, using credit purchases.
+[acc20-s2.18.b] Using the derived figures above (sample data), the Trading, Profit and Loss Account is built first.
+[acc20-s2.18.0] Goods available for sale = 11,000 + 98,000 = 109,000. Less closing stock 13,000 gives cost of sales of 96,000, which matches the figure from stock turnover.
+[acc20-s2.18.1] Gross profit = 128,000 − 96,000 = 32,000. Net profit = 32,000 − 19,200 = 12,800.
+[acc20-s2.19.b] Other data (sample data): fixed assets at net book value 60,000; bank 3,400; capital at the start of the year 74,400; drawings 9,000. Debtors 9,000 and creditors 7,200 come from the working table.
+[acc20-s2.19.0] Current assets = 13,000 + 9,000 + 3,400 = 25,400. Net current assets = 25,400 − 7,200 = 18,200.
+[acc20-s2.19.1] Net worth = 60,000 + 18,200 = 78,200.
+[acc20-s2.19.2] Financed by: 74,400 + 12,800 = 87,200, less drawings 9,000 = 78,200, which equals the net worth, so the derived figures are consistent.
+
+CANDIDATES acc20-s1: 1. The net worth method
+[acc20-s1.0.b] Not every business keeps a full set of books. When the records are partial, the accounts have to be worked out from whatever does exist, and that is what this chapter teaches.
+[acc20-s1.0.0] Incomplete records (also called single entry) means a business does not keep a full set of double-entry books, where every transaction is recorded twice. There are no sales, purchases, expense, debtors or creditors accounts and no trial balance.
+[acc20-s1.0.1] They arise because a full set of books costs money and time to keep, and a small business may not think it worth the cost. They are nearly always found in a small sole trader (a business owned by one person).
+[acc20-s1.0.2] The accounts are then prepared from the records that do exist: bank statements, cash records, lists of assets and liabilities, and the owner's information. Doing this, mainly for taxation, is a large part of the work of accountancy firms in private practice in Ireland.
+[acc20-s1.0.3] Two methods are examined at both levels: the net worth method (this subsection) and the control account method. A third method, using mark-up, margin and ratios, is Higher Level only. Ordinary Level is examined on net worth and control accounts only.
+[acc20-s1.1.b] Incomplete records have one real attraction and several costs. Knowing both lets you outline the uses and limitations of the system when a written part asks for them.
+[acc20-s1.1.0] Use: it is cheap and simple to keep, which suits a small sole trader with few transactions. The owner can still get final accounts prepared, for tax or for the bank, from what exists.
+[acc20-s1.1.1] Drawback: with no double entry there is no trial balance (a check that total debits equal total credits), so errors are not discovered by the books failing to balance. There is no check on accuracy.
+[acc20-s1.1.2] Drawback: sales and expense figures are not recorded, so an accurate profit cannot be taken from the books and has to be calculated. The net worth method gives only a net profit, not a gross profit or a breakdown of expenses.
+[acc20-s1.1.3] Drawback: there are no individual debtors accounts, so the owner has no control over debtors, meaning who owes what and who is overdue.
+[acc20-s1.1.4] Drawback: fraud is easier because transactions cannot be traced or cross-checked, so the information is less reliable for tax, legal or bank purposes.
+[acc20-s1.1.5] Drawback: the owner has little information for analysis and decision-making, and the figures are hard to verify.
+[acc20-s1.2.b] With no books to read, every figure has to be found somewhere else and, where possible, checked. The same gaps explain what you would advise a trader to do.
+[acc20-s1.2.0] The figures come from the owner's list of assets and liabilities, bank statements (lodgements and payments), cash records, invoices and receipts, and a count of stock at the end of the year.
+[acc20-s1.2.1] Where possible a figure is checked against a second source, for example the bank statement against the owner's cheque records. An estimate given in the question, such as the share of an expense that is private, is accepted as given.
+[acc20-s1.2.2] Advice on record keeping: keep a full double-entry set of books, keep a business bank account separate from the private one, keep invoices and receipts, and record all drawings (what the owner takes out for private use).
+[acc20-s1.2.3] Record drawings because otherwise they may be wrongly entered as a business expense, which understates (reduces) the profit. The owner also needs to monitor how much is being taken out of the business.
+[acc20-s1.2.4] Double entry gives a more accurate picture of the financial position, and checks and balances (the trial balance) that reduce errors. It allows transactions to be traced and audited, which reduces fraud.
+[acc20-s1.2.5] It also gives figures from which final accounts can be prepared directly, and individual debtor and creditor accounts.
+[acc20-s1.3.b] The net worth method finds profit by comparing what the owner's business was worth at the start of the year with what it is worth at the end. To do that you need a list of assets and liabilities at each date, called a statement of affairs.
+[acc20-s1.3.0] Net worth (capital) = assets − liabilities at a date. A positive net worth means the owner has more in assets than is owed in liabilities. Net worth is not the same as the value of the assets.
+[acc20-s1.3.1] A statement of affairs is a list of the assets and liabilities of the business at one date, ending with the net worth (capital). It is laid out vertically: assets, then total assets, less liabilities, then net worth.
+[acc20-s1.3.2] Fixed assets are shown at book value, which is cost less accumulated depreciation (the total wear and tear written off so far). Stock, debtors and bank are current assets.
+[acc20-s1.3.3] A prepayment (an expense paid in advance) is an asset. Creditors and an accrual (an expense due but not yet paid) are liabilities. A bank overdraft or a loan is also a liability.
+[acc20-s1.3.4] If a provision for bad debts is given, debtors are shown less the provision, because that is the amount likely to be collected.
+[acc20-s1.3.5] The opening statement of affairs, at the start of the year, gives the opening net worth (opening capital). The closing statement, at the end of the year, gives the closing net worth.
+[acc20-s1.3.6] Before the closing statement is drawn up, make the year-end adjustments: depreciation for the year reduces the fixed assets, expenses due are added to the liabilities, and prepayments are added to the assets.
+[acc20-s1.4.b] A sole trader's assets and liabilities at 1 January (sample data): premises 180,000; equipment at cost 30,000 with accumulated depreciation 6,000; delivery van at book value 15,000; stock 9,500; debtors 7,200; insurance prepaid 400; bank 3,100; creditors 8,400; wages due 650.
+[acc20-s1.4.0] W1: equipment at book value = 30,000 − 6,000 = 24,000, because the equipment is shown at cost less accumulated depreciation.
+[acc20-s1.4.1] W2: total assets = 180,000 + 24,000 + 15,000 + 9,500 + 7,200 + 400 + 3,100 = 239,200. The prepayment of 400 is an asset.
+[acc20-s1.4.2] W3: total liabilities = 8,400 + 650 = 9,050. The wages due of 650 is a liability because it is owed but not yet paid.
+[acc20-s1.4.3] W4: net worth = 239,200 − 9,050 = 230,150. This is the opening capital for the year.
+[acc20-s1.5.b] The increase in net worth over the year is not yet the profit, because the owner may also have put money in or taken money out. You correct for those two things to reach the true net profit.
+[acc20-s1.5.0] Increase in net worth = closing net worth − opening net worth. This is an apparent profit: it contains the profit, but it is also changed by what the owner put in and took out.
+[acc20-s1.5.1] Capital introduced (money or assets the owner puts in from outside the business) increases net worth but is not profit, so it is deducted from the increase.
+[acc20-s1.5.2] Drawings reduce net worth but are not a cost of the business, so they are added back to the increase.
+[acc20-s1.5.3] Net profit = closing net worth − opening net worth − capital introduced + drawings.
+[acc20-s1.5.4] If closing net worth is lower than opening net worth, the same formula is used, and a negative answer is a net loss.
+[acc20-s1.5.5] Layout: the opening statement of affairs, the closing statement of affairs (with adjustments), then a profit statement. It shows net worth at the end, less net worth at the start, = increase (apparent profit), less capital introduced, add drawings = net profit. Show each drawings item as a working.
+[acc20-s1.6.b] The same business at 31 December (sample data). Estimates before adjustments: premises 180,000; equipment at cost 30,000 (accumulated depreciation at 1 January 6,000); delivery van at book value 15,000; stock 11,200; debtors 8,900; insurance prepaid 450; bank 14,900; creditors 9,700; wages due 800. Depreciation for the year: equipment 10% of cost; van 20% of book value.
+[acc20-s1.6.0] W1: depreciation: equipment 10% × 30,000 = 3,000; van 20% × 15,000 = 3,000.
+[acc20-s1.6.1] W2: closing equipment = 30,000 − (6,000 + 3,000) = 21,000, because this year's depreciation is added to the accumulated depreciation. Closing van = 15,000 − 3,000 = 12,000.
+[acc20-s1.6.2] W3: total assets = 180,000 + 21,000 + 12,000 + 11,200 + 8,900 + 450 + 14,900 = 248,450.
+[acc20-s1.6.3] W4: total liabilities = 9,700 + 800 = 10,500.
+[acc20-s1.6.4] W5: closing net worth = 248,450 − 10,500 = 237,950.
+[acc20-s1.7.b] The same business. During the year 6,000 was lodged to the business bank account from the owner's private savings. Drawings were cash 150 per week, goods taken from stock at cost 80 per week, and private repairs to the owner's house 2,300 paid from the business bank.
+[acc20-s1.7.0] Increase in net worth = 237,950 − 230,150 = 7,800. This is the apparent profit.
+[acc20-s1.7.1] The 6,000 lodged from private savings is capital introduced, so it is deducted: 7,800 − 6,000 = 1,800.
+[acc20-s1.7.2] W6: drawings: cash 150 × 52 = 7,800, because weekly amounts are multiplied by 52. Goods 80 × 52 = 4,160. Private repairs 2,300. Total 14,260.
+[acc20-s1.7.3] Drawings are added back: 1,800 + 14,260 = 16,060, the net profit for the year.
+[acc20-s1.8.b] Expenses in a year are rarely the same as the cash paid in that year. Accruals and prepayments are the adjustments that bring the payment into line with the year the expense belongs to.
+[acc20-s1.8.0] An accrual is an expense that belongs to the year but has not yet been paid (expense due). A prepayment is an expense paid for the year or years ahead, so it belongs to the next year.
+[acc20-s1.8.1] Expense charged to the Profit and Loss Account = paid + closing accrual − opening accrual − closing prepayment + opening prepayment.
+[acc20-s1.8.2] In the net worth method the accruals and prepayments are not charged to a Profit and Loss Account. They simply appear as liabilities and assets in the two statements of affairs, which is how they affect the profit.
+[acc20-s1.8.3] When you need the charge itself, use the expense ledger account. Put the opening accrual on the credit side (or opening prepayment on the debit side) and the payments on the debit side.
+[acc20-s1.8.4] Then carry down the closing accrual on the debit side (or closing prepayment on the credit side). The charge to the Profit and Loss Account is the balancing figure. The closing figure is brought down and is the Balance Sheet entry.
+[acc20-s1.9.b] Insurance (sample data): prepaid at the start of the year 400; paid by bank during the year 1,800; prepaid at the end 450.
+[acc20-s1.9.0] W1: insurance charge = 400 (opening prepayment) + 1,800 (paid by bank) − 450 (closing prepayment) = 1,750.
+[acc20-s1.9.1] The opening prepayment is on the debit side because it is an asset brought into the year. It was paid last year but is used up this year.
+[acc20-s1.9.2] The closing prepayment of 450 is carried down on the credit side and brought down on the debit side. It appears in the Balance Sheet as insurance prepaid under current assets.
+[acc20-s1.10.b] Wages (sample data): due at the start of the year 650; paid by bank during the year 21,400; due at the end 800.
+[acc20-s1.10.0] W2: wages charge = 21,400 (paid by bank) − 650 (opening wages due) + 800 (closing wages due) = 21,550.
+[acc20-s1.10.1] The opening accrual is on the credit side because it is a liability brought into the year. Part of this year's payment settled it, so it is not a cost of this year.
+[acc20-s1.10.2] The closing accrual of 800 is carried down on the debit side and brought down on the credit side. It appears in the Balance Sheet as wages due under current liabilities.
+[acc20-s1.11.b] The owner and the business share one bank account, so private money and business money get mixed up. You have to sort each item: private spending is drawings, money put in from outside is capital introduced, and everything else is business.
+[acc20-s1.11.0] Drawings are anything the owner takes out for private use: cash, goods taken from stock (valued at cost, not selling price), and private expenses paid from the business bank account, such as house repairs, a private holiday or diesel for a private car.
+[acc20-s1.11.1] Weekly or monthly drawings are multiplied up for the year: a weekly amount × 52, a monthly amount × 12.
+[acc20-s1.11.2] When the question says a percentage of a business expense is private, such as 20% of light and heat, take that percentage of the year's charge (after accruals and prepayments) as drawings. The rest is a business expense.
+[acc20-s1.11.3] Capital introduced is money or assets the owner puts into the business from outside it, such as a lodgement from a private account or private savings, or a private inheritance. It is not income, and not a loan.
+[acc20-s1.11.4] A loan is a liability of the business and goes in the statement of affairs. It is not capital introduced, and interest on it is a business expense.
+[acc20-s1.11.5] A covenant or standing order for a charitable donation paid by the business is a business expense, not drawings, unless the question says it is private.
+[acc20-s1.11.6] In the profit figure, drawings are added back and capital introduced is deducted. The business part of a shared expense stays in the business and is not added back.
+[acc20-s1.11.7] Layout: a drawings working (a vertical list of each item with its total) that feeds the profit statement, and a note showing the capital introduced.
+[acc20-s1.12.b] A different business (sample data): cash taken 150 per week; goods taken at cost 100 per week; light and heat paid from the business bank 4,800 (no accruals or prepayments), of which 25% is private; diesel for the owner's private car 900 paid from the business bank.
+[acc20-s1.12.0] W1: cash 150 × 52 = 7,800. W2: goods 100 × 52 = 5,200, valued at cost.
+[acc20-s1.12.1] W3: private part of light and heat = 25% × 4,800 = 1,200. The other 3,600 is a business expense and stays in the business.
+[acc20-s1.12.2] W4: total drawings = 7,800 + 5,200 + 1,200 + 900 = 15,100. The diesel is wholly private, so all of it is drawings.
+
+CANDIDATES acc7-s1: 1. Debtors and creditors control accounts
+[acc7-s1.0.b] As a business grows it has more customers who owe it money and more suppliers it owes money to. A control account gives the total owed in one place, so nobody has to add up hundreds of separate accounts.
+[acc7-s1.0.0] A control account is one total account for all the debtors (customers who owe the business money) or all the creditors (suppliers the business owes). It shows the total owed by customers, or the total owed to suppliers, in one place.
+[acc7-s1.0.1] The debtors ledger control account is also called the sales ledger control account. The creditors ledger control account is also called the purchases ledger control account.
+[acc7-s1.0.2] Each customer has an individual debtor account in the debtors ledger, and each supplier has a creditor account in the creditors ledger. A schedule is a list of those individual balances with a total at the bottom.
+[acc7-s1.0.3] As the business expands, adding up many individual accounts becomes slow. The control account gives the total owed at once, so the information is available quickly and easily.
+[acc7-s1.0.4] The control account balance is an independent check on the individual accounts. The two come from different sources, so if the schedule total equals the control account balance, the ledger is probably accurate.
+[acc7-s1.0.5] If the two totals disagree, the control account narrows the search for errors to that one ledger, either the debtors ledger or the creditors ledger.
+[acc7-s1.0.6] It can also provide credit sales or credit purchases when they are not recorded directly, for example in an incomplete records question. That calculation is taught again in the incomplete records chapter.
+[acc7-s1.1.b] Every figure in a control account is a total taken from a book of first entry (the book where a transaction is first recorded). The totals are never found by adding up or analysing the individual accounts.
+[acc7-s1.1.0] For the debtors control account the totals come from the sales day book (credit sales), the sales returns book, the cash book (money received, discount allowed, dishonoured cheques) and the general journal (bad debts, interest, contra).
+[acc7-s1.1.1] For the creditors control account they come from the purchases day book (credit purchases), the purchases returns book, the cash book (payments, discount received) and the general journal (discount disallowed, contra).
+[acc7-s1.1.2] Cash sales and cash purchases never go in a control account, because no debtor or creditor is created. Only credit transactions belong in it.
+[acc7-s1.1.3] The books of first entry for the debtors control account are the sales book, the sales returns book, the general journal and the cash book. Learn this list, because it is asked directly.
+[acc7-s1.2.b] The debtors control account is the total debtors account. To place any item, ask one question: does it increase or decrease what customers owe the business?
+[acc7-s1.2.0] Debit side: amounts that increase what customers owe. Credit side: amounts that reduce it. Do not memorise from an item's name alone, because the question about the effect on the customers' balances gives the side every time.
+[acc7-s1.2.1] An opening debit balance (customers owe the business) goes on the debit side as balance b/d. Items that increase the debt are also debited: credit sales, interest charged on overdue accounts and dishonoured cheques.
+[acc7-s1.2.2] A dishonoured cheque (a customer's cheque the bank refused to pay) is debited, because the customer owes the money again. Interest charged on an overdue account is debited, because it adds to what the customer owes.
+[acc7-s1.2.3] Discount disallowed is debited. This is a discount the customer deducted but was not entitled to, so the customer owes that amount again.
+[acc7-s1.2.4] A bad debt recovered (a debt written off earlier that is now paid) is first re-entered as a debtor, which is a debit. The payment is then credited like any other cheque received.
+[acc7-s1.2.5] Credit side: cheques and cash received, discount allowed, sales returns (returns inwards) and bad debts written off. Each reduces what customers owe. The contra is also credited, as the contra block shows.
+[acc7-s1.2.6] No item is both a debit and a credit in the same account. Pick the side by the effect on what customers owe, and never reverse an entry or treat a debtor item as a creditor item.
+[acc7-s1.2.7] The closing balance is the balancing figure. The larger side's total goes on both sides and the difference is balance c/d on the smaller side, then brought down. Do not add up individual accounts to get it.
+[acc7-s1.3.b] Sample data, month ended 31 January: balances at 1 January were debtors €48,200 (debit) and €350 (credit). During the month: credit sales €126,400; cheques received from debtors €118,900; discount allowed €2,150; sales returns €3,100; bad debts written off €1,250; interest charged on an overdue account €180; a cheque dishonoured €900; contra €1,600. At 31 January a customer's account has a credit balance of €420.
+[acc7-s1.3.0] Opening balances: the €48,200 debit balance goes on the debit side and the €350 credit balance goes on the credit side. Each goes on its own side and the two are never netted against each other.
+[acc7-s1.3.1] Debit side: credit sales, interest charged and the dishonoured cheque, because each increases what customers owe.
+[acc7-s1.3.2] Credit side: bank, discount allowed, sales returns, bad debts written off and the contra, because each reduces what customers owe.
+[acc7-s1.3.3] The closing credit balance of €420 goes on the debit side as balance c/d, because a closing balance is carried down on the opposite side from the one it will be brought down on.
+[acc7-s1.3.4] W1: closing debit balance = total debit side (48,200 + 126,400 + 180 + 900 + 420 = 176,100) less the other credit items (350 + 118,900 + 2,150 + 3,100 + 1,250 + 1,600 = 127,350) = 48,750.
+[acc7-s1.3.5] The balance c/d of €48,750 goes on the credit side. Both sides then total €176,100, and the two closing balances are brought down on the sides they belong to.
+[acc7-s1.3.6] Balance Sheet: debtors of €48,750 are a current asset. The €420 credit balance is shown among the current liabilities (creditors), not netted off.
+[acc7-s1.4.b] The creditors control account is the mirror image of the debtors control account. The same question gives the side: does the item increase or decrease what the business owes its suppliers?
+[acc7-s1.4.0] Credit side: amounts that increase what the business owes. These are the opening credit balance (balance b/d), credit purchases and discount disallowed by a supplier.
+[acc7-s1.4.1] Debit side: amounts that reduce what the business owes. These are payments by cheque or cash, discount received, purchases returns (returns outwards) and the contra.
+[acc7-s1.4.2] The opening credit balance goes on the credit side. The closing credit balance is balance c/d on the debit side, then brought down on the credit side.
+[acc7-s1.4.3] Discount allowed (to customers) belongs to the debtors control account. Discount received (from suppliers) belongs to the creditors control account, on the debit side.
+[acc7-s1.4.4] Discount disallowed is a refused discount, so it goes only in the account of the party whose discount was refused. Do not put it in both control accounts.
+[acc7-s1.5.b] Sample data, month ended 31 January: balances at 1 January were creditors €36,500 (credit) and €410 (debit, an overpayment). During the month: credit purchases €98,300; cheques paid to creditors €91,200; discount received €1,840; purchases returns €2,150; contra €1,600; discount disallowed by a supplier €290. At 31 January a supplier's account has a debit balance of €260.
+[acc7-s1.5.0] Opening balances: the €36,500 credit balance goes on the credit side and the €410 debit balance (an overpayment to a supplier) goes on the debit side. Neither is netted off.
+[acc7-s1.5.1] Credit side: credit purchases and discount disallowed, because each increases what the business owes.
+[acc7-s1.5.2] Debit side: bank, discount received, purchases returns and the contra, because each reduces what the business owes.
+[acc7-s1.5.3] The closing debit balance of €260 goes on the credit side as balance c/d, opposite the side it will be brought down on.
+[acc7-s1.5.4] W1: closing credit balance = total credit side (36,500 + 98,300 + 290 + 260 = 135,350) less the other debit items (410 + 91,200 + 1,840 + 2,150 + 1,600 = 97,200) = 38,150.
+[acc7-s1.5.5] Balance Sheet: creditors of €38,150 are a current liability. The €260 debit balance is shown among current assets, not netted off.
+[acc7-s1.6.b] A control account can start and finish with a balance on each side at once. The cause is individual accounts that are in the opposite position to normal, and each side must be shown separately.
+[acc7-s1.6.0] A debtors control account normally has a debit balance, because customers owe the business. It can also have a credit balance when some customers have overpaid, paid in advance, or returned goods after paying.
+[acc7-s1.6.1] A creditors control account normally has a credit balance, because the business owes suppliers. It can also have a debit balance when the business has overpaid a supplier, paid in advance, or returned goods after paying.
+[acc7-s1.6.2] At the start, each balance goes on its own side: in the debtors account a debit balance on the debit side and a credit balance on the credit side.
+[acc7-s1.6.3] At the end, each closing balance is carried down as balance c/d on the opposite side, then brought down on the side it started on. Never net a debit balance against a credit balance.
+[acc7-s1.6.4] In the Balance Sheet, debtors control debit balances are debtors, a current asset, and its credit balances are shown as a current liability (creditors). Creditors control credit balances are current liabilities and its debit balances are current assets.
+[acc7-s1.6.5] A credit balance in the debtors control account is not negative debtors, and a debit balance in the creditors control account is not negative creditors. Show each separately and do not net them.
+[acc7-s1.7.b] Sometimes the question does not give credit sales or credit purchases. The control account can find them, because the closing balance and every other figure are known and the missing figure is what makes the account balance.
+[acc7-s1.7.0] To find credit sales, complete the debtors control account with every other figure, including the closing balance. Credit sales is the balancing figure on the debit side.
+[acc7-s1.7.1] Credit sales = total of the credit side (cash received, discount allowed, returns, bad debts written off, closing balance) less the opening balance. Also deduct any other debit-side items, such as interest, if given.
+[acc7-s1.7.2] Credit sales is a balancing figure on the debit side. Never add it to the credit side as well.
+[acc7-s1.7.3] Cash sales are never in the control account, because they create no debtor. If cash sales are given, total sales = credit sales + cash sales, worked out outside the account.
+[acc7-s1.7.4] Credit purchases are found the same way in the creditors control account, as the balancing figure on the credit side: total of the debit side less the opening balance.
+[acc7-s1.8.b] Sample data, year ended 31 December: debtors at 1 January €21,600; cheques and cash received from debtors €84,300; discount allowed €1,100; sales returns €2,400; bad debts written off €700; debtors at 31 December €19,800. Cash sales for the year were €15,000. Required: credit sales and total sales.
+[acc7-s1.8.0] Enter the opening balance on the debit side and every known item and the closing balance on the credit side. Leave credit sales blank on the debit side.
+[acc7-s1.8.1] W1: credit side total = 84,300 + 1,100 + 2,400 + 700 + 19,800 = 108,300. This is also the debit side total, because the account must balance.
+[acc7-s1.8.2] W2: credit sales = 108,300 − 21,600 = 86,700, the balancing figure on the debit side.
+[acc7-s1.8.3] W3: total sales = 86,700 + 15,000 = 101,700. The cash sales of €15,000 are added outside the control account, because they never go in it.
+[acc7-s1.9.b] Sample data, year ended 31 December: creditors at 1 January €15,400; cheques paid to creditors €52,600; discount received €900; purchases returns €1,300; creditors at 31 December €17,200. Required: credit purchases.
+[acc7-s1.9.0] Enter the opening balance on the credit side. Enter payments, discount received, purchases returns and the closing balance on the debit side.
+[acc7-s1.9.1] W1: debit side total = 52,600 + 900 + 1,300 + 17,200 = 72,000. The credit side must also total 72,000.
+[acc7-s1.9.2] W2: credit purchases = 72,000 − 15,400 = 56,600, the balancing figure on the credit side.
+[acc7-s1.10.b] A contra happens when the same person is both a customer and a supplier. Rather than each side paying the other in full, the smaller debt is cancelled against the larger one.
+[acc7-s1.10.0] A contra arises when one person is both a customer and a supplier of the business, so that person has an account in the debtors ledger and another in the creditors ledger.
+[acc7-s1.10.1] The smaller balance is set off against the larger: the business owes less and is owed less by the same amount. Only the balance left over is paid, in one direction.
+[acc7-s1.10.2] In the control accounts, credit the debtors control account and debit the creditors control account with the contra amount. The journal entry is Dr Creditors control, Cr Debtors control.
+[acc7-s1.10.3] In the individual accounts, credit the person's account in the debtors ledger and debit the person's account in the creditors ledger with the same amount.
+[acc7-s1.10.4] A contra appears once in each control account, so it is never entered in only one. It is credited in debtors control and debited in creditors control, never the reverse.
+[acc7-s1.11.b] Sample data: R. Kelly is a customer and also a supplier. At 1 January Kelly owes the business €1,600 and the business owes Kelly €2,300. They agree to set off €1,600. Debtors control: opening €30,000, credit sales €70,000, cheques received €64,000. This account takes the contra on the credit side.
+[acc7-s1.11.0] The contra reduces what customers owe in total, because Kelly's debt to the business is cancelled. So it is credited in the debtors control account.
+[acc7-s1.11.1] W1: debtors control c/d = 30,000 + 70,000 − 64,000 − 1,600 = 34,400.
+[acc7-s1.12.b] Using the same sample data: creditors control has opening €10,000, credit purchases €45,000, cheques paid €41,000, and the same €1,600 contra with R. Kelly. This account takes the contra on the debit side.
+[acc7-s1.12.0] The contra reduces what the business owes suppliers in total, because part of what it owed Kelly is cancelled. So it is debited in the creditors control account.
+[acc7-s1.12.1] W2: creditors control c/d = 10,000 + 45,000 − 41,000 − 1,600 = 12,400.
+[acc7-s1.13.b] In the debtors ledger, Kelly owed the business €1,600. The contra clears this debt, so the account is credited with the contra.
+[acc7-s1.13.0] The account is credited with the contra, which matches the credit in the debtors control account.
+[acc7-s1.13.1] The debt is cancelled in full, so no balance is left on this account.
+[acc7-s1.14.b] In the creditors ledger, the business owed Kelly €2,300. The contra cancels €1,600 of that, and the business pays the remaining €700.
+[acc7-s1.14.0] The account is debited with the contra, which matches the debit in the creditors control account. The balance left is €700, paid by bank.
+[acc7-s1.14.1] Journal: Dr Creditors ledger control €1,600; Cr Debtors ledger control €1,600; narration "set-off, R. Kelly".
+[acc7-s1.14.2] The contra appears once in each control account and once in each of Kelly's two accounts.
+[acc7-s1.15.b] Two totals should agree: the balance on the control account and the total of the schedule of debtors' (or creditors') balances. If they differ, there are errors, and the first job is to decide where each one sits.
+[acc7-s1.15.0] The two totals come from different sources: the control account from the totals in the books of first entry, and the schedule from the individual accounts. That is why agreement is a check.
+[acc7-s1.15.1] If they differ, there are errors in the individual accounts, the schedule or the control account.
+[acc7-s1.15.2] An error in the control account only, such as an item left out of the totals or a total over-added, adjusts the control account.
+[acc7-s1.15.3] An error in an individual account or the schedule only, such as an item on the wrong side, a figure transposed or an account left out of the list, adjusts the schedule.
+[acc7-s1.15.4] An error in both, such as a cash sale entered as a credit sale or a wrong figure used in both, adjusts both. A cash sale is never a credit sale.
+[acc7-s1.16.b] Once each error is placed, you make two statements: the adjusted control account and the adjusted schedule. Both must end at the same figure.
+[acc7-s1.16.0] Adjusted control account: start with the original balance, add the debit-side corrections, deduct the credit-side corrections, and finish with balance c/d. Label each figure with its item or note number.
+[acc7-s1.16.1] Adjusted schedule (reconciliation statement): start with "Balance per schedule", add or deduct each adjustment, and end with "Balance per adjusted control account". The two must agree.
+[acc7-s1.16.2] To add or deduct, use the effect on the debtor's balance: a debit raises it and a credit lowers it. An item that should have increased what a customer owes is added. One that should have reduced it is deducted.
+[acc7-s1.16.3] For a creditors schedule the rule is the reverse. An item that should have increased what is owed to a supplier is added, and one that should have reduced it is deducted.
+[acc7-s1.16.4] An item left out of an individual account is added or deducted by its effect on that balance. A dishonoured cheque is debited to the customer again, so it is added.
+[acc7-s1.17.b] A control account is a check, but not a perfect one. Some errors leave the control account and the schedule in agreement, so the check cannot see them.
+[acc7-s1.17.0] Errors such as an omission, an error of commission (entered in the wrong customer's account), a compensating error and an error of original entry (a wrong figure at first entry) leave both totals agreeing.
+[acc7-s1.17.1] This is a limitation of control accounts. Both totals are wrong in the same way, or the mistake moves an amount between accounts, so the totals still agree.
+[acc7-s1.17.2] The control account shows only that a mistake exists somewhere in a ledger. It does not say which individual account contains it.
+[acc7-s1.18.b] Sample data, 31 December: the debtors ledger control account shows a debit balance of €41,800 and the schedule of debtors' balances totals €41,550. Errors: (i) discount allowed €200 entered in the customer's account but not in the control account; (ii) interest €90 charged to a customer entered in the customer's account but not in the control account; (iii) sales returns €340 entered in the control account but left out of the customer's account; (iv) a balance of €1,360 written in the schedule as €1,630; (v) a cash sale of €480 entered as a credit sale, in the sales day book total and in a customer's account; (vi) a dishonoured cheque of €750 entered in the control account but not in the customer's account.
+[acc7-s1.18.0] Decide each error. Control account only: (i) and (ii). Schedule (customers' accounts) only: (iii), (iv) and (vi). Both: (v).
+[acc7-s1.18.1] Item (i): the discount reduces what customers owe, so it is credited. Item (ii): the interest increases what customers owe, so it is debited. Item (v): the cash sale is removed from credit sales, so it is credited.
+[acc7-s1.18.2] Items (iii), (iv) and (vi) are not in the control account, because the control account was right for them.
+[acc7-s1.18.3] W1: adjusted control balance = 41,800 + 90 − 200 − 480 = 41,210.
+[acc7-s1.19.b] Using the same sample data, the schedule is adjusted for the errors that sit in the customers' accounts or the schedule: items (iii), (iv), (v) and (vi). Item (v) is wrong in both places.
+[acc7-s1.19.0] Item (vi): the dishonoured cheque should have increased what the customer owes, so it is added.
+[acc7-s1.19.1] Item (iii): the sales returns should have reduced what the customer owes, so they are deducted.
+[acc7-s1.19.2] Item (iv): 1,630 − 1,360 = 270 too much, so deduct 270.
+[acc7-s1.19.3] Item (v): the cash sale is removed from the customer's account, so it is deducted.
+[acc7-s1.19.4] W2: adjusted schedule = 41,550 + 750 − 340 − 270 − 480 = 41,210. This equals the adjusted control account, so the two agree. A creditors schedule is reconciled the same way, using the reverse rules.
+[acc7-s1.20.b] A control account question often ends with a short written part. It asks for reasons, a named list or a short explanation, and each can be answered from the facts above.
+[acc7-s1.20.0] Two or three reasons for preparing control accounts: a check on the accuracy of the ledgers, which is comparing the control balance with the schedule total.
+[acc7-s1.20.1] Another reason: it locates errors and narrows the search to one ledger.
+[acc7-s1.20.2] Another reason: it gives credit sales or credit purchases when the books lack them, as in incomplete records.
+[acc7-s1.20.3] Another reason: it gives the total owed by debtors or to creditors quickly, by balancing the account.
+[acc7-s1.20.4] To name the books of first entry used for the debtors control account, give the sales book, sales returns book, general journal and cash book.
+[acc7-s1.20.5] To explain how a contra may arise, say that one person is both a customer and a supplier of the business, so that person has a debtor account and a creditor account.
+
+CANDIDATES acc15-s2: 2. Mark-up, margin and stock turnover
+[acc15-s2.0.b] Both mark-up and margin measure the gross profit on goods as a percentage, but they use different bases. Mixing them up is one of the commonest ways to get a selling price wrong.
+[acc15-s2.0.0] Mark-up is the gross profit as a percentage of cost (cost of sales): mark-up % = gross profit ÷ cost of sales × 100. Cost is 100%.
+[acc15-s2.0.1] Margin is the gross profit as a percentage of selling price (sales): margin % = gross profit ÷ sales × 100. Sales is 100%. Margin is the gross profit percentage.
+[acc15-s2.0.2] The same profit gives a different percentage on each base. Margin is always smaller than mark-up for the same profit, because sales is bigger than cost. A profit of 20% of sales is 25% of cost, so the two are not interchangeable.
+[acc15-s2.0.3] Gross profit = sales − cost of sales, so cost of sales + gross profit = sales. The three figures always agree.
+[acc15-s2.0.4] Layout: a table of cost, profit and selling price, with the amount and percentage on each basis. Convert: margin = mark-up ÷ (100 + mark-up) × 100, and mark-up = margin ÷ (100 − margin) × 100. Or use a cost, profit and sales table with 100 on the base.
+[acc15-s2.0.5] Common pairs: mark-up 25% is margin 20%; mark-up 33⅓% is margin 25%; mark-up 50% is margin 33⅓%; mark-up 100% is margin 50%.
+[acc15-s2.0.6] A mark-up or margin out of line with the industry norm, or changing from year to year, is a cause for investigation. Possible causes are errors in stock figures, theft or wastage of stock, unrecorded sales, wrong pricing or discounts, or a change in product mix.
+[acc15-s2.0.7] Give percentages to one decimal place unless the question says otherwise.
+[acc15-s2.1.b] Goods cost 8,000 and are sold at a mark-up of 25% on cost (sample data). The profit is found first, then the selling price, then the margin.
+[acc15-s2.1.0] Profit = 25% × 8,000 = 2,000.
+[acc15-s2.1.1] Selling price = 8,000 + 2,000 = 10,000.
+[acc15-s2.1.2] Margin = 2,000 ÷ 10,000 = 20%. On the sales basis, cost is 80% and profit is 20%.
+[acc15-s2.2.b] Goods cost 7,000 and the profit is 2,800 (sample data). The mark-up is found on cost, then converted to a margin with the formula, and converted back again as a check.
+[acc15-s2.2.0] Mark-up = 2,800 ÷ 7,000 = 40%. Selling price = 7,000 + 2,800 = 9,800.
+[acc15-s2.2.1] Margin = 2,800 ÷ 9,800 = 28.6% (28.57%).
+[acc15-s2.2.2] By formula: 40 ÷ (100 + 40) × 100 = 28.6%.
+[acc15-s2.2.3] Back again: 28.57 ÷ (100 − 28.57) × 100 = 40%.
+[acc15-s2.3.b] If you know the mark-up or margin and one of cost of sales or sales, you can find the rest. This is how missing figures in a Trading Account are worked out.
+[acc15-s2.3.0] With a mark-up on cost: sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100.
+[acc15-s2.3.1] With a margin on sales: cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100.
+[acc15-s2.3.2] Decide first which base is given (cost or sales), then which figure you know, and work from the 100%.
+[acc15-s2.3.3] Trading Account with missing figures: find cost of sales (opening stock + purchases − closing stock) if the parts are known, then apply the mark-up or margin to find sales and gross profit.
+[acc15-s2.3.4] Missing purchases: purchases = cost of sales + closing stock − opening stock. Missing closing stock: closing stock = opening stock + purchases − cost of sales. Missing opening stock: opening stock = cost of sales + closing stock − purchases.
+[acc15-s2.3.5] The selling price of a job or article, as in job costing, is cost × (100 + mark-up) ÷ 100 for a mark-up on cost, and cost × 100 ÷ (100 − margin) for a margin on selling price.
+[acc15-s2.3.6] Diagram: a Trading Account extract showing sales, opening stock, purchases, closing stock, cost of sales and gross profit.
+[acc15-s2.4.b] Opening stock is 12,000, purchases are 66,000, closing stock is 18,000 and the mark-up is 25% on cost (sample data). Cost of sales is found first, then gross profit and sales.
+[acc15-s2.4.0] Cost of sales = 12,000 + 66,000 − 18,000 = 60,000.
+[acc15-s2.4.1] Gross profit = 25% × 60,000 = 15,000.
+[acc15-s2.4.2] Sales = 60,000 + 15,000 = 75,000 (or 60,000 × 125 ÷ 100).
+[acc15-s2.4.3] Check: 15,000 ÷ 60,000 = 25% mark-up; 15,000 ÷ 75,000 = 20% margin.
+[acc15-s2.4.4] Two shorter calculations (sample data). With a margin: sales 90,000 and margin 25% give gross profit 22,500 and cost of sales 67,500. With a mark-up: cost of sales 60,000 and mark-up 30% give gross profit 18,000 and sales 78,000.
+[acc15-s2.5.b] Stock turnover shows how quickly a business sells its stock. A business that sells stock quickly has less money tied up in it, which is why the figure matters.
+[acc15-s2.5.0] Stock turnover is the number of times the business sells (turns over) its average stock in a year.
+[acc15-s2.5.1] Formula: stock turnover = cost of sales ÷ average stock, in times a year. Use cost of sales, not sales, because stock is valued at cost.
+[acc15-s2.5.2] Average stock = (opening stock + closing stock) ÷ 2. If only one figure is given, use the figure given.
+[acc15-s2.5.3] Days stock is held (the average age of stock) = 365 ÷ stock turnover, to the nearest day. Equivalent: average stock ÷ cost of sales × 365. Use 365 unless the question gives a different number of days. A higher turnover means fewer days.
+[acc15-s2.5.4] The higher the turnover, the better: stock sells quickly, little money is tied up in stock, and there is less storage cost and less risk of damage, theft or going out of date. A low turnover suggests overstocking, slow-moving or obsolete stock.
+[acc15-s2.5.5] A very high turnover can also mean the firm runs out of stock and loses sales.
+[acc15-s2.5.6] Compare stock turnover with the previous year and with similar firms. A fall suggests stock building up or slowing sales.
+[acc15-s2.5.7] Diagram: a steps table showing average stock, stock turnover and days stock is held, with the working and result for each.
+[acc15-s2.6.b] Opening stock is 12,000, closing stock is 18,000 and cost of sales is 90,000 (sample data).
+[acc15-s2.6.0] Average stock = (12,000 + 18,000) ÷ 2 = 15,000.
+[acc15-s2.6.1] Stock turnover = 90,000 ÷ 15,000 = 6 times: the firm turns over its average stock 6 times a year.
+[acc15-s2.6.2] Days stock is held = 365 ÷ 6, about 61 days (60.8 days to one decimal place).
+[acc15-s2.7.b] Turnover and profit per item pull in opposite directions. A firm can make the same gross profit by selling many items for a small profit each or few items for a large profit each.
+[acc15-s2.7.0] A high turnover tends to go with a low mark-up or margin: many sales, a small profit on each. A low turnover tends to go with a high mark-up or margin: few sales, a large profit on each.
+[acc15-s2.7.1] Gross profit = profit per item × items sold, so a low mark-up can be offset by a high turnover.
+[acc15-s2.7.2] Margins come under pressure in a recession: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up.
+[acc15-s2.7.3] The link is a tendency in the reverse direction. High turnover and high margin do not always go together.
+[acc15-s2.8.b] Two shops each hold average stock of 10,000 (sample data). One turns stock over often on a low mark-up, the other rarely on a high mark-up.
+[acc15-s2.8.0] Shop X turns stock over 12 times on a mark-up of 20%. Shop Y turns it over 3 times on a mark-up of 80%.
+[acc15-s2.8.1] Both earn the same gross profit here, 24,000, but only because the high turnover offsets the low mark-up.
+
+CANDIDATES acc10-s1: 1. Trading, profit and loss account and balance sheet
+[acc10-s1.0.b] A sole trader is the simplest way to run a business: one person owns it, runs it and keeps what it earns. Knowing its features explains why the accounts are drawn up the way they are.
+[acc10-s1.0.0] A sole trader is a business owned and run by one person, who supplies the capital, takes the decisions and keeps the profit.
+[acc10-s1.0.1] Liability is unlimited: the owner is personally responsible for all the debts of the business, so if the business cannot pay, the owner's private property can be used to pay the creditors (the people the business owes).
+[acc10-s1.0.2] A sole trader is the most common form of business in Ireland and covers many small businesses and farms.
+[acc10-s1.0.3] Advantages: it is easy and cheap to start, it has few legal formalities, the owner has full control, and the owner keeps all the profit because nobody else shares in it.
+[acc10-s1.0.4] Disadvantages: unlimited liability; capital is limited to the owner's savings and loans; and the business is tied to the owner, so it has no continuity after retirement or death.
+[acc10-s1.0.5] Business entity concept: the accounts record the business separately from the owner's private affairs, even though in law owner and business are one. Money or goods the owner takes out are recorded as drawings, and money the owner puts in is capital.
+[acc10-s1.0.6] Accounts are kept for two reasons: to find the profit figure, which outsiders such as the tax authorities and a bank considering a loan need (external use), and to give the owner information to run the business, such as pricing, controlling costs and comparing years (internal or management use).
+[acc10-s1.1.b] The final accounts are built from the trial balance, so the first job is to decide which statement each balance belongs in. Each of the three statements then answers a different question.
+[acc10-s1.1.0] A trial balance lists every ledger balance, debits on one side and credits on the other. The two totals agree if the double entry was correct, and the final accounts are prepared from it plus the year-end adjustments.
+[acc10-s1.1.1] Sort every item: sales, purchases, returns, stock, carriage, and the expense and gain accounts go to the Trading Account or the Profit and Loss Account; assets, liabilities, capital and drawings go to the Balance Sheet.
+[acc10-s1.1.2] The Trading Account finds gross profit; the Profit and Loss Account finds net profit; the Balance Sheet lists what the business owns and owes at one date.
+[acc10-s1.1.3] Headings: "Trading, Profit and Loss Account of [name] for the year ended [date]" and "Balance Sheet of [name] as at [date]". Use "for the year ended" for the accounts because they cover a period, and "as at" for the balance sheet because it is a single moment.
+[acc10-s1.1.4] The SEC layout is vertical, with figures in columns, deductions in brackets, a single rule above each subtotal and a double rule under a final total.
+[acc10-s1.2.b] The Trading Account looks only at buying and selling goods. It sets the cost of the goods that were sold against the sales, and the result is gross profit.
+[acc10-s1.2.0] Net sales (turnover) = sales − sales returns. Sales returns, also called returns inwards, are goods customers sent back.
+[acc10-s1.2.1] Cost of sales = opening stock + purchases − purchases returns + carriage inwards − closing stock. Purchases returns, also called returns outwards, are goods the business sent back to suppliers.
+[acc10-s1.2.2] Gross profit = net sales − cost of sales.
+[acc10-s1.2.3] Carriage inwards (the cost of delivering goods into the business) is part of the cost of getting the goods, so it goes in the Trading Account. Carriage outwards (delivery to customers) is a selling and distribution expense in the Profit and Loss Account.
+[acc10-s1.2.4] Closing stock is the stock still unsold at the year end. It is deducted in the Trading Account so only the goods actually sold are charged, and it is also a current asset in the Balance Sheet, so it appears twice.
+[acc10-s1.2.5] Returns inwards come off sales and returns outwards come off purchases. Swapping them gives wrong figures for both net sales and cost of sales.
+[acc10-s1.2.6] When a question splits an expense between sections, for example carriage between inwards and outwards or wages between the Trading Account and the Profit and Loss Account, follow the split given and put each part where it belongs.
+[acc10-s1.3.b] The Profit and Loss Account starts from gross profit and brings in the running costs and the other income of the business. What is left is net profit.
+[acc10-s1.3.0] It starts with gross profit. Expenses (the running costs of the business) are deducted, and gains (other income such as discount received, rent received and commission received) are added.
+[acc10-s1.3.1] In the SEC layout expenses are grouped under two marked headings: Administration (for example wages, general expenses, insurance, stationery, and depreciation of buildings and office equipment) and Selling and Distribution (for example advertising and depreciation of delivery vans).
+[acc10-s1.3.2] Order used in the SEC schemes: gross profit, less expenses, add gains (other operating income) = operating profit; less loan interest = net profit. A loan is owed to an outsider, so its interest is an expense and the loan itself is never part of capital.
+[acc10-s1.3.3] If the trial balance has a profit and loss balance from earlier years, add it to this year's net profit to give the profit and loss balance at the year end, shown at the foot of the account.
+[acc10-s1.3.4] Discount received and commission received are gains, not expenses, so they are added after the expenses. Discount allowed is an expense.
+[acc10-s1.3.5] Not in the Profit and Loss Account: drawings, capital, the purchase of fixed assets (only the depreciation is a cost), repayment of loans, and the VAT or PAYE/PRSI/USC balances owed, which are liabilities.
+[acc10-s1.3.6] Diagram: the vertical Trading, Profit and Loss Account laid out as in the worked example that follows.
+[acc10-s1.4.b] Ciara Doyle Trading, a retailer (sample data), has the year ended 30/06/2025. Closing stock is 14,000 and depreciation is already calculated: delivery van 3,000, equipment 2,000. Follow each step down the table.
+[acc10-s1.4.0] Net sales: sales 168,000 less sales returns 3,000 = 165,000.
+[acc10-s1.4.1] Purchases 96,000, less purchases returns 2,500, plus carriage inwards 1,500 = 95,000, the cost of getting the goods into the business.
+[acc10-s1.4.2] Adding opening stock 12,000 gives goods available for sale of 107,000. Deducting closing stock 14,000 leaves cost of sales of 93,000.
+[acc10-s1.4.3] Gross profit = 165,000 − 93,000 = 72,000.
+[acc10-s1.4.4] Administration expenses are wages 24,000, rent 6,000, electricity 3,500, insurance 2,000 and equipment depreciation 2,000, total 37,500. Selling and distribution holds the van depreciation of 3,000. Total expenses are 40,500.
+[acc10-s1.4.5] Gross profit less expenses is 72,000 − 40,500 = 31,500. Adding discount received 1,200, a gain, gives net profit of 32,700.
+[acc10-s1.4.6] Percentages (rounded to one decimal place): gross profit % = 72,000 ÷ 165,000 × 100 = 43.6%; net profit % = 32,700 ÷ 165,000 × 100 = 19.8%.
+[acc10-s1.5.b] The Balance Sheet is a snapshot of what the business owns and owes on one date. It sorts the assets by how long the business keeps them and the liabilities by when they fall due.
+[acc10-s1.5.0] The Balance Sheet lists the assets, liabilities and capital of the business at one date, and both sides must be equal: total assets less liabilities = capital.
+[acc10-s1.5.1] Fixed assets (kept for use, not for resale) are shown in three columns: cost, accumulated depreciation to date, and net book value. NBV = cost − accumulated depreciation, and accumulated depreciation is the old balance plus this year's charge.
+[acc10-s1.5.2] An intangible fixed asset such as patents is shown separately, at the figure given, above the fixed assets in the SEC schemes.
+[acc10-s1.5.3] Current assets (turned into cash within a year): closing stock, debtors, prepayments, bank (if a positive balance) and cash. Debtors are shown less the provision for bad debts.
+[acc10-s1.5.4] Current liabilities (creditors: amounts falling due within one year): creditors, VAT owed, PAYE/PRSI/USC owed, accrued expenses, a bank overdraft and interest due on loans.
+[acc10-s1.5.5] Use closing figures: closing stock, not opening stock, and this year's fixed assets including any bought during the year at cost. A balance sheet built from opening figures, or one that leaves out a new piece of equipment, is wrong.
+[acc10-s1.6.b] The bottom half of the Balance Sheet shows where the money came from. It must match the top half, which is why the Balance Sheet is also a check on the whole set of accounts.
+[acc10-s1.6.0] Net current assets (called working capital in the SEC schemes) = current assets − current liabilities.
+[acc10-s1.6.1] The net worth line = fixed assets + net current assets. It is the total of the "what the business has" half and equals the "financed by" total.
+[acc10-s1.6.2] Financed by: capital at the start of the year + net profit (+ profit and loss balance if shown) − drawings. A long-term loan (repayable after more than one year) is shown here too, as "creditors: amounts falling due after 1 year", never as capital.
+[acc10-s1.6.3] The net worth line and the financed-by total must be the same figure. If they differ there is an error, often in drawings, a missing or one-sided adjustment, or the closing stock.
+[acc10-s1.6.4] Diagram: the blank balance sheet layout below, where x stands for an amount. Learn the order of the lines.
+[acc10-s1.7.b] This is the Balance Sheet of Ciara Doyle Trading as at 30/06/2025, using the net profit of 32,700 from the Profit and Loss Account. Opening accumulated depreciation was 6,000 on the van and 4,000 on the equipment, and capital at 01/07/2024 was 40,300.
+[acc10-s1.7.0] Fixed assets: the van's accumulated depreciation is 6,000 old + 3,000 charge = 9,000, so NBV is 30,000 − 9,000 = 21,000. The equipment is 4,000 + 2,000 = 6,000, so NBV is 14,000. Totals are 50,000, 15,000 and 35,000.
+[acc10-s1.7.1] Current assets use the closing stock of 14,000, not the opening 12,000. With debtors 14,000 and bank 9,500 the total is 37,500.
+[acc10-s1.7.2] Less creditors of 10,500, net current assets are 37,500 − 10,500 = 27,000.
+[acc10-s1.7.3] Net worth = 35,000 + 27,000 = 62,000.
+[acc10-s1.7.4] Financed by: opening capital 40,300 + net profit 32,700 = 73,000, less drawings 11,000 = 62,000.
+[acc10-s1.7.5] The two figures of 62,000 agree because there is no loan, so net worth equals the owner's closing capital.
+[acc10-s1.8.b] Three different profit and worth figures come out of the final accounts, and each one answers a different question about the business.
+[acc10-s1.8.0] Gross profit is the profit made on buying and selling goods, before running expenses: net sales − cost of sales. It shows whether pricing covers the cost of the goods.
+[acc10-s1.8.1] Net profit is the profit left after all expenses are paid and gains added. It belongs to the owner and is added to capital. It shows whether the whole business is paying its way.
+[acc10-s1.8.2] Net worth is what the business is worth to its owner: assets − liabilities. With no long-term loan it equals the owner's capital at the year end.
+[acc10-s1.8.3] In the SEC layout the line headed "Net worth" is total assets less current liabilities, with any long-term loan listed under "financed by". So with a loan, the owner's own stake is the closing capital, which is the net worth line less the loan.
+[acc10-s1.8.4] Gross profit percentage = gross profit ÷ net sales × 100 and net profit percentage = net profit ÷ net sales × 100. Commenting on them belongs to the interpretation of accounts notes.
+[acc10-s1.9.b] Capital is the owner's stake in the business, and it moves up and down each year. Drawings are the main thing that reduces it, so they need careful treatment.
+[acc10-s1.9.0] Capital is the owner's investment in the business (money or assets put in), plus profits left in, less drawings.
+[acc10-s1.9.1] Drawings are money or goods the owner takes out for private use. They are not an expense, so they never go in the Profit and Loss Account; they reduce capital in the Balance Sheet.
+[acc10-s1.9.2] Capital introduced is new money or assets the owner puts in during the year. It increases capital but is not income and is not in the Profit and Loss Account. Receipts from customers are sales, not capital introduced.
+[acc10-s1.9.3] Closing capital = opening capital + net profit + capital introduced − drawings. As a capital account, the opening balance and net profit go on the credit side, and drawings and the closing balance on the debit side (table below).
+[acc10-s1.9.4] Records of drawings matter because they show how much the owner has taken out, let the true profit and the capital left in the business be found, and keep private and business money separate.
+[acc10-s1.10.b] Take the same business, but suppose the owner also put 5,000 of new money in during the year. The capital account then has an extra credit entry.
+[acc10-s1.10.0] Capital introduced of 5,000 goes on the credit side with the opening balance of 40,300 and the net profit of 32,700.
+[acc10-s1.10.1] Drawings of 11,000 go on the debit side, and the balancing figure, balance c/d, is the closing capital.
+[acc10-s1.10.2] Closing capital = 40,300 + 32,700 + 5,000 − 11,000 = 67,000.
+[acc10-s1.10.3] Each side totals 78,000, so the account balances.
+
+CANDIDATES acc22-s2: 2. Calculating the ratios
+[acc22-s2.0.b] Ratios are sorted into five groups according to the question each one answers. Every ratio is then calculated in the same three-step layout, so the working can always be followed.
+[acc22-s2.0.0] The five groups are: profitability and efficiency ratios; working capital ratios (stock, debtors and creditors); liquidity/solvency ratios; gearing ratios; and investment ratios. All five are required.
+[acc22-s2.0.1] Layout for every ratio: (1) the formula in words, (2) the working with the figures put in, (3) the result with its unit (%, times, days, cent, years, or x : 1). Round to two decimal places.
+[acc22-s2.0.2] Sales, cost of sales, gross profit, net profit, interest and dividends come from the Trading, Profit and Loss Account (and its appropriation of profit).
+[acc22-s2.0.3] Stock, debtors, bank, creditors, capital and loans come from the Balance Sheet.
+[acc22-s2.0.4] Gross profit = sales − cost of sales, and cost of sales = opening stock + purchases − closing stock. Many ratios start from these two lines.
+[acc22-s2.1.b] Several ratios divide by capital employed or by equity, and the gearing ratios use fixed interest capital. You must be able to build each of these from the Balance Sheet.
+[acc22-s2.1.0] Capital employed = ordinary share capital + preference share capital + reserves (retained profit) + long-term loans (debentures). It equals fixed assets + net current assets (net assets).
+[acc22-s2.1.1] Capital employed is the long-term funds in the business, made up of its components (share capital, reserves and long-term loans). It is not just "the amount invested".
+[acc22-s2.1.2] Equity (ordinary shareholders' funds) = ordinary share capital + reserves.
+[acc22-s2.1.3] Fixed interest capital = debentures and other long-term loans + preference share capital. These are the funds on which a fixed rate of interest or dividend must be paid.
+[acc22-s2.2.b] Ratio questions often ask you to explain a term from the Balance Sheet before you use it. Learn each as a short definition.
+[acc22-s2.2.0] Depreciation is the loss in value of a fixed asset during the year from wear and tear or the passage of time. A percentage is chosen for the yearly charge.
+[acc22-s2.2.1] Shareholders' funds are the money that belongs to the shareholders, made up of issued share capital and retained profit (reserves).
+[acc22-s2.2.2] Intangible fixed assets have a value but cannot be seen or touched. Examples are goodwill and patents.
+[acc22-s2.2.3] Debentures are long-term loans carrying a fixed annual rate of interest, repaid in full in a stated year and sometimes secured on fixed assets. The interest is paid whether or not there is a profit.
+[acc22-s2.2.4] Trade debtors are customers who bought goods on credit and owe the business money. They are a current asset.
+[acc22-s2.2.5] A preference dividend is a dividend at a fixed rate paid to preference shareholders, who are paid before ordinary shareholders. An ordinary dividend is the part of the profit paid to the ordinary shareholders, who own the company, and it can be more or less each year.
+[acc22-s2.3.b] One sample company is used for every calculation below. All figures are sample data, written for these notes. It has 40 employees and 400,000 ordinary shares of €1 each, with a market price of €3.00 a share (300 cent).
+[acc22-s2.3.0] Credit sales are €730,000 and cash sales €70,000, which gives sales of €800,000. Purchases are €500,000, of which credit purchases are €365,000.
+[acc22-s2.3.1] Cost of sales = opening stock 50,000 + purchases 500,000 − closing stock 70,000 = 480,000. Gross profit = 800,000 − 480,000 = 320,000.
+[acc22-s2.3.2] Operating profit is gross profit less operating expenses: 320,000 − 200,000 = 120,000. Debenture interest of 8,000 is 8% of the 100,000 debentures, and it leaves a net profit of 112,000.
+[acc22-s2.3.3] The preference dividend of 3,000 is 6% of the 50,000 preference shares. It comes off before the ordinary shareholders, leaving earnings for ordinary shareholders of 109,000.
+[acc22-s2.3.4] The ordinary dividend of 36,000 leaves retained profit for the year of 73,000, which is the final total.
+[acc22-s2.4.b] The same sample company's Balance Sheet gives the figures for the working capital, liquidity and gearing ratios. All figures are sample data.
+[acc22-s2.4.0] Total fixed assets are 450,000 + 150,000 = 600,000. Total current assets are 70,000 + 80,000 + 30,000 = 180,000.
+[acc22-s2.4.1] Current liabilities are creditors 45,000 + accrued expenses 6,000 + proposed dividends 39,000 = 90,000. The proposed dividends are the 3,000 preference dividend plus the 36,000 ordinary dividend.
+[acc22-s2.4.2] Net current assets = 180,000 − 90,000 = 90,000. Adding fixed assets gives net assets (capital employed) of 690,000.
+[acc22-s2.4.3] Shareholders' funds = 50,000 + 400,000 + 140,000 = 590,000. Adding the 100,000 debentures gives 690,000, which equals net assets.
+[acc22-s2.4.4] Fixed interest capital = 100,000 + 50,000 = 150,000. Equity = 400,000 + 140,000 = 540,000.
+[acc22-s2.5.b] These ratios show how much profit the business makes from its sales and its funds, and how hard its assets and staff work. Each result below uses the sample company's figures.
+[acc22-s2.5.0] Return on capital employed (ROCE) = (net profit + interest) ÷ capital employed × 100. Interest is added back because the return is on all the long-term capital, including the lenders'. Working: (112,000 + 8,000) ÷ 690,000 × 100 = 17.39%.
+[acc22-s2.5.1] Gross margin = gross profit ÷ sales × 100 = 320,000 ÷ 800,000 × 100 = 40.00%. Net margin = net profit ÷ sales × 100 = 112,000 ÷ 800,000 × 100 = 14.00%.
+[acc22-s2.5.2] Mark-up on cost = gross profit ÷ cost of sales × 100 = 320,000 ÷ 480,000 × 100 = 66.67%. Margin is on sales and mark-up is on cost, so a 40% margin is a 66.67% mark-up.
+[acc22-s2.5.3] Expenses to sales = expenses ÷ sales × 100 (a named expense or the total of the expenses) = 200,000 ÷ 800,000 × 100 = 25.00%.
+[acc22-s2.5.4] Sales to fixed assets, sales to current assets and sales to net current assets show how many euro of sales each euro of those assets produces: 1.33, 4.44 and 8.89 times.
+[acc22-s2.5.5] Employment ratios: profit per employee = net profit ÷ employees = €2,800, and sales per employee = sales ÷ employees = €20,000, both over 40 employees.
+[acc22-s2.6.b] Working capital ratios show how quickly stock turns into sales and how long customers and suppliers take to settle. Debtors and creditors periods use credit figures only, because only credit transactions create a debt.
+[acc22-s2.6.0] Stock turnover = cost of sales ÷ average stock, in times. Average stock = (opening stock + closing stock) ÷ 2 = (50,000 + 70,000) ÷ 2 = 60,000, so 480,000 ÷ 60,000 = 8 times.
+[acc22-s2.6.1] Debtors collection period (period of credit given to debtors) = debtors ÷ credit sales × 365 = 80,000 ÷ 730,000 × 365 = 40 days. Use × 12 if the question asks for months.
+[acc22-s2.6.2] Creditors collection period (period of credit received from creditors) = creditors ÷ credit purchases × 365 = 45,000 ÷ 365,000 × 365 = 45 days.
+[acc22-s2.6.3] Use credit sales and credit purchases, not total sales or total purchases. Cash sales and cash purchases are paid for at once, so they never create a debtor or creditor.
+[acc22-s2.7.b] Some questions give you a ratio and ask for a missing figure. You reverse the formula, then use the result in the next step. The sample company is used again.
+[acc22-s2.7.0] Cash sales = total sales − credit sales. Credit sales come from the debtors period: 80,000 × 365 ÷ 40 = 730,000, so cash sales are 800,000 − 730,000 = 70,000.
+[acc22-s2.7.1] Cash purchases = total purchases − credit purchases, found in the same way from the creditors period.
+[acc22-s2.7.2] Opening stock = (average stock × 2) − closing stock. Average stock comes from the stock turnover: 480,000 ÷ 8 = 60,000, so opening stock = (60,000 × 2) − 70,000 = 50,000.
+[acc22-s2.7.3] Doubling the average stock matters because average stock is half of (opening + closing), so the doubled figure is opening plus closing.
+[acc22-s2.8.b] Liquidity ratios ask whether the firm can pay its short-term debts. Gearing ratios ask how much of the long-term funding is fixed interest capital, and whether the interest can be paid.
+[acc22-s2.8.0] Current ratio = current assets : current liabilities = 180,000 : 90,000 = 2 : 1. The ideal figure used is 2 : 1.
+[acc22-s2.8.1] Acid test (quick asset) ratio = (current assets − closing stock) : current liabilities = (180,000 − 70,000) : 90,000 = 110,000 : 90,000 = 1.22 : 1. The ideal is 1 : 1.
+[acc22-s2.8.2] Closing stock comes out of the acid test because stock cannot be turned into cash quickly.
+[acc22-s2.8.3] Fixed interest capital to total capital = fixed interest capital ÷ capital employed × 100 = 150,000 ÷ 690,000 × 100 = 21.74%. Below 50% is lowly geared and above 50% is highly geared.
+[acc22-s2.8.4] Fixed interest capital to equity capital = fixed interest capital ÷ equity × 100 = 150,000 ÷ 540,000 × 100 = 27.78%. Below 100% is lowly geared and above 100% is highly geared. This is also called debt to equity.
+[acc22-s2.8.5] Interest cover = net profit before interest ÷ interest, in times. With net profit stated after interest, it is (net profit + interest) ÷ interest = 120,000 ÷ 8,000 = 15 times.
+[acc22-s2.9.b] Investment ratios look at the business from the point of view of an ordinary shareholder: what each share earns, what it pays out, and what it costs to buy. Share prices and EPS are in cent, so put both in cent before dividing. Market price here is 300 cent.
+[acc22-s2.9.0] Earnings per share (EPS) = (net profit − preference dividend) ÷ number of ordinary shares × 100 = 109,000 ÷ 400,000 × 100 = 27.25 cent. The preference dividend comes off first because it is not available to the ordinary shareholders.
+[acc22-s2.9.1] Dividend per share (DPS) = ordinary dividend ÷ number of ordinary shares × 100 = 36,000 ÷ 400,000 × 100 = 9 cent. The preference dividend is not taken off here, because it is not in the ordinary dividend.
+[acc22-s2.9.2] Price earnings ratio (P/E) = market price ÷ EPS = 300 ÷ 27.25 = 11.01 years, the years of current earnings needed to recover the price of a share. Period to recover the price from dividends = market price ÷ DPS = 300 ÷ 9 = 33.33 years.
+[acc22-s2.9.3] Dividend yield = DPS ÷ market price × 100 = 9 ÷ 300 × 100 = 3.00%. Use the ordinary dividend only, not the total dividend.
+[acc22-s2.9.4] Dividend cover = (net profit − preference dividend) ÷ ordinary dividend = 109,000 ÷ 36,000 = 3.03 times. It can also be found as EPS ÷ DPS.
+[acc22-s2.9.5] Dividend payout ratio = ordinary dividend ÷ (net profit − preference dividend) × 100 = 36,000 ÷ 109,000 × 100 = 33.03%, the part of the earnings paid out. It can also be found as DPS ÷ EPS × 100.
+[acc22-s2.9.6] Payout and dividend cover are two views of the same figures: the more of the earnings that is paid out, the lower the cover.

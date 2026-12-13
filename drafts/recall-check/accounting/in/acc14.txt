@@ -1,0 +1,194 @@
+CHAPTER acc14
+
+=== acc14-s1
+MUST-COVER ITEMS
+[acc14-s1:P1] A manufacturing account works out the cost of manufacturing the firm's products in the year (the cost of production), by collecting every cost of running the factory.
+[acc14-s1:P2] It lets the firm compare the cost of making a product with the alternative of buying it from outside, which is why the unit cost of production matters (syllabus guidelines 5.10).
+[acc14-s1:P3] It keeps factory costs apart from administration and selling costs, so the cost of production is not mixed up with the costs of running the office and selling the goods.
+[acc14-s1:P4] The cost of production replaces "purchases" in the trading account of a manufacturer: a trader buys goods in, a manufacturer makes them. (assumed: trading account layout)
+[acc14-s1:P5] (assumed) A manufacturer holds three kinds of stock: raw materials (not yet used), work-in-progress (started but not finished) and finished goods (ready to sell). Raw materials and work-in-progress are dealt with in the manufacturing account; finished goods in the trading account; all three closing stocks appear in the balance sheet.
+[acc14-s1:P6] The order of preparation: manufacturing account first (it gives the cost of production), then trading, profit and loss account, then balance sheet.
+[acc14-s1:C1] Direct materials are the raw materials used in the product: opening stock of raw materials plus purchases of raw materials plus carriage on raw materials (carriage inwards), less closing stock of raw materials, gives the cost of raw materials consumed.
+[acc14-s1:C2] Direct labour (direct factory wages) is the pay of the workers who make the product; it can be traced to the units made.
+[acc14-s1:C3] Direct expenses are other costs that can be traced to the product, such as hire of special equipment for a job and royalty payments on units made.
+[acc14-s1:C4] Prime cost = direct materials (cost of raw materials consumed) + direct labour + direct expenses.
+[acc14-s1:C5] Factory overheads (indirect costs) are factory costs that cannot be traced to a unit of product: indirect materials, indirect labour (supervisors' wages), factory expenses (factory light and heat, factory insurance, general factory overheads) and depreciation of plant, machinery and the factory part of buildings. Patents written off and a loss on the sale of a machine have also been placed here by the SEC.
+[acc14-s1:C6] Non-factory costs (administration and selling and distribution) are not manufacturing costs: they go to the profit and loss account.
+[acc14-s1:C7] Where one cost is shared (factory wages split 80% direct and 20% supervisors; depreciation of buildings split 75% factory and 25% administration) the question says how to split it: apply the percentages given.
+[acc14-s1:C8] Test for direct or indirect: could the cost be traced to the units made? If yes it is direct (prime cost); if it is a general cost of running the factory it is a factory overhead.
+[acc14-s1:C9] (assumed) Depreciation is calculated before it is entered (percentage of cost, from purchase to date of sale); expenses owing (accruals) and prepaid are adjusted before entering factory expenses.
+[acc14-s1:C10] Link forward: the classification (direct/indirect, factory/non-factory) is the same one used when costing products in management accounting.
+[acc14-s1:M1] Layout K16, top to bottom: cost of raw materials consumed; direct wages; direct expenses; PRIME COST; factory overheads (listed, with a total); FACTORY COST; add opening work-in-progress; less closing work-in-progress; less sale of scrap materials (and any profit on the sale of a machine); COST OF PRODUCTION.
+[acc14-s1:M2] Work-in-progress: factory cost is adjusted for the work started but not finished: add the opening work-in-progress (it was finished this year) and deduct the closing work-in-progress (it is carried forward to next year as stock).
+[acc14-s1:M3] Sale of scrap materials is deducted after the work-in-progress adjustment, because the scrap income reduces the net cost of production. A profit on the sale of a machine is also deducted there (a 2011 HL scheme did this); a loss on the sale of a machine is added in with the factory overheads (2016 and 2018 HL schemes).
+[acc14-s1:M4] Every cost is added, never subtracted, except the closing stocks, scrap income and profit on sale. Use the headings in the right order and put each item under its heading.
+[acc14-s1:M5] When the question gives several workings (for example the purchases figure, the wages split, depreciation), show each as W1, W2 … beside the line; marks are given for workings.
+[acc14-s1:M6] Depreciation of plant is a factory overhead; depreciation of buildings is split as instructed, the factory share in the manufacturing account and the rest in the profit and loss account (administration).
+[acc14-s1:F1] Trading account for a manufacturer: Sales; less cost of sales, which is opening stock of finished goods + cost of production (goods transferred from the factory) − closing stock of finished goods; equals gross profit.
+[acc14-s1:F2] The administration and selling expenses, and the administration share of shared costs, go in the profit and loss account as in any final accounts. (assumed)
+[acc14-s1:F3] Balance sheet extract: the closing stock of raw materials, work-in-progress and finished goods are all current assets (stock), at the closing figures given or calculated.
+[acc14-s1:F4] Adjustments Higher Level trial balances add (2018 and 2024 HL): (a) goods sent to a customer on sale or return are not yet sold: remove the sale from sales (and debtors) and add the goods back to closing stock of finished goods at cost; with a mark-up of 25% on cost the cost is the selling price × 100/125; (b) an invoice for raw materials in transit at the year end is included in purchases and in closing stock of raw materials; (c) a building extension built by the firm's own employees from its own materials: take the labour out of factory wages and the materials out of raw materials used (purchases), and add both to the cost of the building (fixed asset).
+[acc14-s1:F5] The total of closing stocks of raw materials and work-in-progress must be in the balance sheet; leaving them out loses marks.
+[acc14-s1:T1] Goods can be transferred from the factory to the trading account at cost of production (the normal method) or at current market value (what an outside supplier would charge for the same goods).
+[acc14-s1:T2] Manufacturing profit = current market value of goods transferred − cost of production. It shows how much the firm gains by making the goods itself instead of buying them.
+[acc14-s1:T3] Layout: the manufacturing account ends with the cost of production, then adds the manufacturing profit to give the market value of goods transferred; the trading account then uses the market value in place of the cost of production.
+[acc14-s1:T4] The manufacturing profit is carried to the profit and loss account (it is added there as income). The overall profit of the firm is the same whichever method is used, provided all the goods are sold.
+[acc14-s1:T5] Closing stock of finished goods valued at the transfer price includes manufacturing profit that has not yet been earned by a sale (unrealised profit). A provision for unrealised profit is deducted in the profit and loss account, and the balance sheet shows the stock at cost. Unrealised profit = closing stock at transfer price × (manufacturing profit ÷ market value).
+[acc14-s1:T6] Why use it: to compare the factory's performance with buying the goods outside (decision value), and to see the profit of the manufacturing side separately from the trading side.
+[acc14-s1:T7] Scope limit: the worked case has no opening stock of finished goods; the provision for unrealised profit on opening stock is not taught.
+[acc14-s1:U1] Unit cost of production = cost of production ÷ number of units produced.
+[acc14-s1:U2] Use units produced in the year, not units sold.
+[acc14-s1:U3] The unit cost can be split by cost type (materials, labour, direct expenses, factory overheads) by dividing each total by units produced; the parts add to the unit cost. Prime cost per unit = prime cost ÷ units produced.
+[acc14-s1:U4] Table layout: a column of totals and a column of costs per unit, with the same sub-totals (prime cost, cost of production).
+[acc14-s1:U5] Variable costs (materials, direct labour, direct expenses, variable overheads) change in total with output and stay the same per unit. Fixed costs (for example factory rent or depreciation) stay the same in total whatever the output, so the fixed cost per unit falls when output rises.
+[acc14-s1:U6] So if output rises the unit cost falls (more units share the fixed cost), and if output falls the unit cost rises.
+[acc14-s1:D1] Make or buy: compare the unit cost of making with the price quoted for buying the same item from outside; if making costs less per unit, making is cheaper.
+[acc14-s1:D2] Compare like with like: the unit cost of making includes a share of fixed overheads. If the fixed costs would continue even if the firm bought from outside, they are not saved by buying, so only the variable cost per unit should be compared with the outside price (only if the question says the fixed costs continue).
+[acc14-s1:D3] Non-cost factors that can change the decision: quality, reliability of supply, spare factory capacity, effect on workers (general reasoning; no scheme wording checked; give as points to consider, not as marks that were asked).
+[acc14-s1:D4] Use the unit cost, the effect of a change in output (U5, U6) and the market value comparison (T6) to explain a recommendation in one or two sentences with figures.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Manufacturing account = An account that works out the cost of production by collecting every cost of running the factory in the year.
+KT Cost of production = The total cost of manufacturing the firm's goods in the year (called cost of manufacture in the papers); it replaces purchases in the trading account.
+KT Direct materials = The raw materials used in the product: opening stock plus purchases plus carriage on raw materials, less closing stock, gives the cost of raw materials consumed.
+KT Direct labour = The pay of the factory workers who make the product, which can be traced to the units made.
+KT Direct expenses = Other costs that can be traced to the product, such as hire of special equipment and royalty payments on units made.
+KT Prime cost = Cost of raw materials consumed + direct wages + direct expenses.
+KT Factory overheads = Indirect factory costs that cannot be traced to a unit, such as supervisors' wages, factory light and heat, factory insurance and depreciation of plant and the factory part of buildings.
+KT Factory cost = Prime cost plus factory overheads, before the adjustment for work-in-progress.
+KT Work-in-progress = Goods started but not finished at the end of the year; the opening figure is added and the closing figure is deducted in the manufacturing account.
+KT Manufacturing profit = Current market value of the goods transferred minus the cost of production, which shows the gain from making the goods instead of buying them.
+KT Unrealised profit = Manufacturing profit contained in closing stock of finished goods valued at the transfer price, which has not yet been earned by a sale.
+KT Unit cost of production = Cost of production divided by the number of units produced.
+KT Variable costs = Costs that change in total with output and stay the same per unit, such as materials and direct labour.
+KT Fixed costs = Costs that stay the same in total whatever the output, such as factory rent or depreciation, so the fixed cost per unit falls when output rises.
+FC Prime cost: formula = Prime cost = cost of raw materials consumed + direct wages + direct expenses; factory overheads are not included.
+FC Cost of raw materials consumed: formula = Opening stock of raw materials + purchases of raw materials + carriage on raw materials, less closing stock of raw materials.
+FC Order of the manufacturing account = Raw materials consumed, direct wages, direct expenses, prime cost, factory overheads, factory cost, add opening work-in-progress, less closing work-in-progress, less scrap sales, cost of production.
+FC Work-in-progress adjustment: which way? = Add the opening work-in-progress and deduct the closing work-in-progress, after factory cost.
+FC Where scrap sales and a profit on sale of a machine go = They are deducted in the manufacturing account after the work-in-progress adjustment; a loss on sale of a machine is added to the factory overheads.
+FC Where depreciation of plant and buildings go = Depreciation of plant is a factory overhead; depreciation of buildings is split as the question says, the factory share in the manufacturing account and the rest in the profit and loss account.
+FC Test for direct or indirect cost = Could the cost be traced to the units made? If yes it is direct (above prime cost); if it is a general cost of running the factory it is a factory overhead.
+FC Cost of sales for a manufacturer = Opening stock of finished goods + cost of production − closing stock of finished goods.
+FC Which closing stocks go in the balance sheet? = All three: raw materials, work-in-progress and finished goods, as current assets.
+FC Manufacturing profit: formula = Manufacturing profit = current market value of goods transferred − cost of production; it is carried to the profit and loss account as income.
+FC Unrealised profit in closing stock: formula = Closing stock at transfer price × (manufacturing profit ÷ market value); deduct it as a provision in the profit and loss account and show the stock at cost in the balance sheet.
+FC Sale or return goods at 25% mark-up = Remove the sale from sales and add the goods to closing stock of finished goods at cost, where cost = selling price × 100/125.
+FC Unit cost of production: formula = Unit cost = cost of production ÷ number of units produced (units produced, not units sold).
+FC What happens to unit cost when output rises? = It falls, because the same total fixed cost is shared by more units; variable cost per unit stays the same.
+FC Make or buy: method = Compare the unit cost of making with the outside price; if the fixed costs would continue anyway, compare only the variable cost per unit, and state the assumption.
+Q Data (sample): stock of raw materials 1 January €15,000 and 31 December €18,000; purchases of raw materials €120,000; carriage on raw materials €3,000; factory wages €90,000 divided 75% direct and 25% supervisors; royalties €6,000; factory power €14,000 with €2,000 owing at the year end; factory rent €9,000; machinery cost €150,000 depreciated at 10% of cost; work-in-progress 1 January €8,000 and 31 December €6,000; sale of scrap materials €1,500. Prepare the manufacturing account for the year. || MODEL: W1 Factory wages: 90,000 × 75% = 67,500 direct; 90,000 × 25% = 22,500 supervisors.
+W2 Factory power: 14,000 + 2,000 owing = 16,000.
+W3 Depreciation of machinery: 150,000 × 10% = 15,000.
+| | € | € |
+| Stock of raw materials, 1 January | 15,000 | |
+| Purchases of raw materials | 120,000 | |
+| Carriage on raw materials | 3,000 | |
+| | --- | |
+| | 138,000 | |
+| Less stock of raw materials, 31 December
+Q A factory's cost of production for the year is €256,500 (sample data) and it produced 28,500 units. (a) Calculate the unit cost of production. (b) An outside supplier offers the same item at €9.40 per unit. State what the figures suggest and give one point other than cost that the firm should consider. || MODEL: W4 Unit cost = 256,500 ÷ 28,500 = €9.00.
+(b) Making costs €9.00 against €9.40 outside, so the firm saves €0.40 per unit (28,500 × 0.40 = €11,400) by making.
+Other points: quality or reliability of supply, or spare capacity.
+Q Data (sample): cost of production €144,000; the same goods could be bought outside for €168,000 (current market value); sales €230,000; no opening stock of finished goods; closing stock of finished goods at the transfer price €21,000. (a) Show the end of the manufacturing account and the trading account when goods are transferred at market value. (b) Calculate the provision for unrealised profit and show the profit before expenses and the stock in the balance sheet. || MODEL: W1 Manufacturing profit = 168,000 − 144,000 = 24,000.
+W2 Unrealised profit = 21,000 × 24,000 ÷ 168,000 = 3,000.
+End of the manufacturing account:
+| | € | € |
+| Cost of production | | 144,000 |
+| Manufacturing profit (W1) | | 24,000 |
+| | | --- |
+| **Market value of goods transferred to trading account** | | **168,000** |
+| | | === |
+Trading account:
+| | € | € |
+| Sales | | 230,000 |
+| Goods transf
+Q Data (sample): a factory made 10,000 units. Raw materials €30,000; direct wages €25,000; direct expenses €5,000; variable factory overheads €10,000; fixed factory overheads €20,000. (a) Calculate the unit cost at 10,000 units. (b) Calculate the unit cost if output rises to 12,500 units, with all variable costs per unit unchanged and the fixed overheads unchanged; explain why the unit cost changed. (c) A supplier offers the item at €8.00 per unit for 12,500 units. The fixed overheads of €20,000 would continue if the firm bought. Advise the firm. || MODEL: W1 Variable cost per unit at 10,000 = 70,000 ÷ 10,000 = 7.00 (materials 3.00, wages 2.50, direct expenses 0.50, variable overheads 1.00).
+W2 Variable costs at 12,500 = 12,500 × 7.00 = 87,500.
+W3 Buying cost = 12,500 × 8.00 = 100,000.
+| | 10,000 units € | 12,500 units € |
+| Raw materials | 30,000 | 37,500 |
+| Direct wages | 25,000 | 31,250 |
+| Direct expenses | 5,000 | 6,250 |
+| Variable factory ov
+Q Classify each as direct material, direct labour, direct expense, factory overhead or non-factory (profit and loss account): (i) wages of machine operators; (ii) royalty paid for each unit produced; (iii) supervisor's wages; (iv) depreciation of factory buildings; (v) advertising; (vi) hire of special equipment for the job. || MODEL: (i) Direct labour (prime cost).
+(ii) Direct expense (prime cost).
+(iii) Factory overhead.
+(iv) Factory overhead.
+(v) Non-factory: a selling expense in the profit and loss account.
+(vi) Direct expense (prime cost).
+Q Prepare the Manufacturing Account of Moycullen Furniture Ltd for the year ended 31 December 2025 (sample data), showing your workings.
+Stock of raw materials: 1 January €12,000; 31 December €15,000.
+Purchases of raw materials €96,000; carriage inwards on raw materials €2,400.
+Factory wages €80,000, to be divided 70% direct and 30% supervisors.
+Hire of special equipment €5,000.
+Factory heat and light €11,000, of which €1,000 is prepaid at 31 December.
+Plant at cost €120,000, to be depreciated at 12.5% of cost.
+Buildings depreciation for the year €6,000, of which 75% relates to the factory.
+Work-in-progress: 1 January €6,500; 31 December €5,000.
+Sale of scrap materials €1,800. || MODEL: W1 Factory wages: 80,000 × 70% = 56,000 direct; 80,000 × 30% = 24,000 supervisors.
+W2 Factory heat and light: 11,000 − 1,000 prepaid = 10,000.
+W3 Depreciation of plant: 120,000 × 12.5% = 15,000.
+W4 Depreciation of buildings, factory: 6,000 × 75% = 4,500.
+| | € | € |
+| Stock of raw materials, 1 January | 12,000 | |
+| Purchases of raw materials | 96,000 | |
+| Carriage inwards on raw materials | 2,40
+Q (Higher Level) Kilbride Foods Ltd (sample data) has a cost of production of €252,000 for the year ended 31 December 2025.
+Finished goods: 1 January €30,000; 31 December €36,000 per the stock-take. Closing stock of raw materials €9,000 and work-in-progress €4,000.
+Sales per the trial balance are €400,000. This includes goods sold for €15,000 on sale or return, which the customer has not yet accepted. The firm's mark-up is 25% on cost.
+(a) Prepare the Trading Account for the year, adjusting for the sale or return goods.
+(b) Show the stocks that appear in the Balance Sheet. || MODEL: W1 Cost of the sale or return goods: 15,000 × 100 ÷ 125 = 12,000.
+W2 Adjusted sales: 400,000 − 15,000 = 385,000.
+W3 Adjusted closing stock of finished goods: 36,000 + 12,000 = 48,000.
+(a)
+| | € | € |
+| Sales (W2) | | 385,000 |
+| Opening stock of finished goods | 30,000 | |
+| Cost of production | 252,000 | |
+| | --- | |
+| | 282,000 | |
+| Less closing stock of finished goods (W3) | (48,000) | |
+| | 
+Q (Higher Level) Prepare the Manufacturing Account of Rathmore Tools Ltd for the year ended 31 December 2025 (sample data), showing your workings.
+Stock of raw materials 1 January €9,000. Purchases of raw materials €84,000; carriage inwards on raw materials €1,500.
+Stock of raw materials at 31 December per the stock-take €14,000.
+An invoice for €4,000 for raw materials in transit at 31 December has not been entered in the books. The goods belong to the firm.
+Factory wages €70,000, divided 80% direct and 20% supervisors.
+Royalties €7,000. Factory insurance €6,000.
+Plant at cost €100,000, depreciated at 10% of cost.
+Work-in-progress: 1 January €5,000; 31 December €7,000.
+Sale of scrap materials €2,000. Profit on the sale of a machine €2,500 (included in other income, not yet dealt with). || MODEL: W1 Purchases and closing stock: the 4,000 in transit is added to purchases (84,000 + 4,000 = 88,000) and to closing stock (14,000 + 4,000 = 18,000).
+W2 Factory wages: 70,000 × 80% = 56,000 direct; 70,000 × 20% = 14,000 supervisors.
+W3 Depreciation of plant: 100,000 × 10% = 10,000.
+| | € | € |
+| Stock of raw materials, 1 January | 9,000 | |
+| Purchases of raw materials (W1) | 88,000 | |
+| Carriage 
+Q Ballina Cabinets Ltd (sample data) has a cost of production of €90,000 for 2025. The same goods could be bought from an outside supplier for €108,000 (current market value). Sales were €140,000. There was no opening stock of finished goods. Closing stock of finished goods, valued at the transfer price, is €12,000.
+(a) Calculate the manufacturing profit and show the end of the Manufacturing Account when goods are transferred at current market value.
+(b) Calculate the provision for unrealised profit and the value of closing stock of finished goods in the Balance Sheet.
+(c) Show the top of the Profit and Loss Account, starting from the gross profit.
+(d) Explain why a firm might transfer goods at market value. || MODEL: W1 Manufacturing profit: 108,000 − 90,000 = 18,000.
+W2 Cost of sales: 108,000 − 12,000 = 96,000; gross profit: 140,000 − 96,000 = 44,000.
+W3 Unrealised profit: 12,000 × 18,000 ÷ 108,000 = 2,000.
+W4 Stock at cost: 12,000 − 2,000 = 10,000.
+(a)
+| | € | € |
+| Cost of production | | 90,000 |
+| Manufacturing profit (W1) | | 18,000 |
+| | | --- |
+| **Market value of goods transferred to trading account** 
+Q A factory (sample data) produced 8,000 units in 2025 and sold 7,000 of them. Raw materials consumed €24,000; direct wages €20,000; direct expenses €4,000; factory overheads €16,000 (variable €6,000, fixed €10,000).
+(a) Prepare a statement showing each cost in total and per unit, with the prime cost and the cost of production.
+(b) A student divided the cost of production by the 7,000 units sold. Explain why this is wrong.
+(c) An outside supplier offers 8,000 units at €7.60 each. The fixed overheads of €10,000 would continue even if the firm bought the units. Advise the firm, stating your assumption. || MODEL: W1 Per unit = total ÷ 8,000 units produced: materials 3.00; wages 2.50; direct expenses 0.50; factory overheads 2.00.
+(a)
+| | Total € | Per unit € |
+| Raw materials consumed | 24,000 | 3.00 |
+| Direct wages | 20,000 | 2.50 |
+| Direct expenses | 4,000 | 0.50 |
+| | --- | --- |
+| **Prime cost** | **48,000** | **6.00** |
+| Factory overheads | 16,000 | 2.00 |
+| | --- | --- |
+| **Cost of production** | 

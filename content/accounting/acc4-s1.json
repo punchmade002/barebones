@@ -171,7 +171,10 @@
     { "term": "Where each adjustment goes in the Balance Sheet", "definition": "Prepayments and income due are current assets; accruals, income received in advance, and VAT, PAYE and PRSI owing are current liabilities." },
     { "term": "Formula: net current assets", "definition": "Net current assets = total current assets − total current liabilities." },
     { "term": "Method: checking profit mathematically", "definition": "Start with the net profit before adjustments, then adjust for each item: add expenses prepaid and income due, deduct expenses due and income received in advance." },
-    { "term": "Private part of an expense", "definition": "Only the business part is charged to the Profit and Loss Account; the private part is treated as drawings." }
+    { "term": "Private part of an expense", "definition": "Only the business part is charged to the Profit and Loss Account; the private part is treated as drawings." },
+    { "term": "Balance Sheet treatment of a provision for an asset", "definition": "A provision for an asset is deducted from that asset in the Balance Sheet; the provision for bad debts is deducted from debtors." },
+    { "term": "Income account with income received in advance: which sides?", "definition": "Opening received-in-advance b/d on the credit side; closing received-in-advance c/d on the debit side; cash received on the credit side. The Profit and Loss transfer (debit side) is the income for the year." },
+    { "term": "Where the provision for bad debts appears in current assets", "definition": "A provision for bad debts is deducted from debtors in current assets." }
   ],
   "questions": [
     {

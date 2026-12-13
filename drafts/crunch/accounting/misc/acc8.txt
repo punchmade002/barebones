@@ -1,0 +1,151 @@
+CHAPTER acc8
+
+TRAPS (each cited from a Chief Examiner's Report)
+T1 [acc8-s1] Treating a car lift (equipment, a fixed asset) as a purchase of goods for resale. `misconception` (CER 2018 HL)
+T2 [acc8-s1] Treating equipment or another asset as purchases (stock) in a correction. `misconception` (CER 2006 HL)
+T3 [acc8-s1] Giving a superficial answer when asked the purpose of a suspense account: say what it holds, why it is needed (the trial balance agrees and the final accounts can go on), that the errors are corrected through it and that it is then eliminated. `exam-error` (CER 2018 HL)
+T4 [acc8-s1] Getting the suspense figure wrong, e.g. entering the wrong amount or the wrong side. Work it out from the trial balance and prove it by checking that the account closes. `exam-error` (CER 2006 HL, CER 2000 HL)
+T5 [acc8-s1] Not recognising a cash discount in a correction (e.g. a debtor settled for less than he owed). `misconception` (CER 2006 HL, CER 2000 HL)
+T6 [acc8-s1] Not recognising drawings or capital: goods or cash taken by the owner are drawings, and money or an asset put in by the owner is capital. `misconception` (CER 2006 HL, CER 2000 HL)
+T7 [acc8-s1] Leaving out the narrative on a journal entry. `exam-error` (CER 2006 HL)
+T8 [acc8-s1] Mixing up the creditors account with an expense account, e.g. advertising, so the correction hits the wrong account. `exam-error` (CER 2000 HL)
+T9 [acc8-s2] Incorrect adjusted (corrected) net profit, usually from adding or deducting the wrong amount. `exam-error` (CER 2000 HL)
+T10 [acc8-s2] Leaving some corrections out of the corrected balance sheet. `exam-error` (CER 2006 HL, CER 2000 HL)
+T11 [acc8-s2] Failing to recognise rent as an expense and the unexpired part as prepaid (a current asset). `misconception` (CER 2006 HL)
+T12 [acc8-s2] Not showing drawings/capital in the corrected balance sheet. `misconception` (CER 2006 HL, CER 2000 HL)
+T13 [acc8-s2] Getting the suspense figure wrong in the balance sheet (creditors or other line), e.g. leaving suspense in the creditors figure. `exam-error` (CER 2006 HL, CER 2000 HL)
+
+POINTS
+TARGET acc8-s1: 1. Errors, the journal and the suspense account
+[acc8-s1.0.b] Before final accounts are prepared, a business checks that its double entry is accurate. The trial balance is that check, but it only catches some kinds of mistake, so a trial balance that agrees is not proof that the books are right.
+[acc8-s1.0.0] A trial balance is a list of every ledger account balance, with the debit balances in one column and the credit balances in the other. If the double entry has been done correctly, the two column totals are equal.
+[acc8-s1.0.1] It tests the arithmetical accuracy of the double entry, because every debit entry should have a matching credit entry of the same amount. It is also the starting point for the Trading, Profit and Loss Account and the Balance Sheet.
+[acc8-s1.0.2] Its limitation is that agreeing totals do not prove the books are correct. Some errors leave the two columns equal, so the trial balance cannot reveal them.
+[acc8-s1.0.3] When the totals do not agree, there is at least one error that must be found and corrected before the final accounts can be relied on.
+[acc8-s1.1.b] Some errors put an unequal amount on the debit side and the credit side. The trial balance then fails to agree, which tells you there is a mistake to find.
+[acc8-s1.1.0] A single-sided entry is a debit or a credit posted with no matching entry on the other side, so one column is short by that amount.
+[acc8-s1.1.1] A wrong amount on one side is a different figure posted to the debit and to the credit, for example €620 to the debtor and €602 to sales. The columns differ by the gap between the figures.
+[acc8-s1.1.2] An addition (casting) error is a book or account added up wrongly, so a wrong total is posted to only one side.
+[acc8-s1.1.3] A balance not carried is an account balance left out of, or not carried correctly into, the trial balance or the next period, so one side is short.
+[acc8-s1.1.4] An amount entered on the wrong side of an account, while its matching entry is on the right side, also stops the trial balance agreeing, because both entries now sit on the same side.
+[acc8-s1.2.b] Other errors put the same wrong amount on both sides, or leave out both sides together. The columns stay equal, so the trial balance cannot reveal these six errors.
+[acc8-s1.2.0] Error of complete omission: the whole transaction is left out, so both the debit and the credit are missing.
+[acc8-s1.2.1] Error of commission: the right side, amount and class of account, but the wrong account, such as a credit sale to one debtor posted to a similarly named debtor.
+[acc8-s1.2.2] Error of principle: the right side and amount, but the wrong class of account, such as equipment (an asset) entered in Purchases (an expense).
+[acc8-s1.2.3] Error of original entry: a wrong figure is written in the book of first entry (the first book a transaction is recorded in) and then posted with that same wrong figure to both accounts.
+[acc8-s1.2.4] Compensating errors: errors of equal value that cancel, such as a debit error and a credit error of the same size.
+[acc8-s1.2.5] Complete reversal of entries: the correct accounts and amount, but the debit and credit sides are swapped.
+[acc8-s1.2.6] These are corrected between two ledger accounts only. Only errors that stop the trial balance agreeing, whatever their type, pass through the suspense account.
+[acc8-s1.3.b] When the trial balance will not agree and the errors cannot be found at once, the business cannot wait before preparing its final accounts. A suspense account holds the difference so that the work can go ahead.
+[acc8-s1.3.0] A suspense account is a temporary account that holds the difference between the two sides of the trial balance until the errors causing it are found.
+[acc8-s1.3.1] It is needed so that the trial balance agrees and the final accounts can be prepared while the errors are still being traced.
+[acc8-s1.3.2] The difference goes on whichever side makes the trial balance agree. If the debit total is bigger, credit the suspense account; if the credit total is bigger, debit it.
+[acc8-s1.3.3] In the layout above (sample data, Corrib Tools), the debit column added up to €168,000 and the credit column to €169,000, so the €1,000 difference was entered as a debit in suspense.
+[acc8-s1.3.4] The aim is to eliminate the suspense account. Once every error that caused the difference is corrected through it, its balance is nil. A suspense account that does not close means an error has been missed or mis-posted.
+[acc8-s1.3.5] Until it is cleared, the suspense balance is included in a balance sheet or expense figure, for example 'Creditors (including suspense)'. It need not be a debit balance. When the errors are corrected, the suspense figure is taken out of that line again.
+[acc8-s1.3.6] A full theory answer on the purpose of a suspense account has four points: it is used when a mistake stops the trial balance agreeing; the difference is entered in it so the trial balance agrees; the errors are corrected through it; its balance is then eliminated.
+[acc8-s1.4.b] Corrections do not belong in the cash book or the day books, so they are recorded in the general journal and then posted to the ledger. A fixed method makes each correction straightforward.
+[acc8-s1.4.0] The general journal is the book of original entry for items that belong in no other book, such as corrections. Each entry is posted to the ledger accounts it names, so the journal and the ledger are linked.
+[acc8-s1.4.1] Each entry has: date, details (the account to be debited first, then 'To' the account to be credited), folio (the ledger page reference), debit and credit amounts, and a narrative beginning 'Being ...'.
+[acc8-s1.4.2] Method for each error: (1) work out what was entered; (2) work out what should have been entered; (3) write the entry that turns (1) into (2).
+[acc8-s1.4.3] Total debits equal total credits in every journal entry, so check this before moving on.
+[acc8-s1.4.4] The narrative is required. It is one line saying what was wrong and what is being corrected, so write more than 'correction'.
+[acc8-s1.4.5] An error that is one-sided or of a wrong amount uses the suspense account on one side of the correction, whatever its type. An error whose debit and credit are both right and equal is corrected between the two ledger accounts only.
+[acc8-s1.5.b] Ardmore Tile Supplies (sample data): the trial balance failed to agree on 31/12/2025 and the debit column was €1,840 bigger, so €1,840 was entered as a credit in suspense. Eight errors are corrected below.
+[acc8-s1.5.0] (1) The sales book total of €12,600 was posted to sales as €12,060, so the credit to sales is €540 short. Credit sales with the €540 and debit suspense.
+[acc8-s1.5.1] (2) The sales returns book was under-added by €400, so too little was debited to sales returns. Debit sales returns and credit suspense.
+[acc8-s1.5.2] (3) A €700 cheque from J. Byrne was debited in bank but not credited in his account. Credit his account and debit suspense.
+[acc8-s1.5.3] (4) Rent received of €500 was debited instead of credited. Cancel the wrong debit and enter the right credit, so credit rent received with 2 × 500 = 1,000 and debit suspense.
+[acc8-s1.5.4] (5) Office equipment bought by cheque for €2,000 was debited to purchases. Debit office equipment and credit purchases, with no suspense because both sides were €2,000.
+[acc8-s1.5.5] (6) Goods of €250 taken by the owner for private use were not entered. Debit drawings and credit purchases.
+[acc8-s1.5.6] (7) A credit sale of €350 to K. Doyle was debited to K. Dolan's account. Debit K. Doyle and credit K. Dolan.
+[acc8-s1.5.7] (8) Advertising due of €450 at the year end was not recorded. Debit advertising and credit advertising due. Each entry's debits equal its credits (540, 400, 700, 1,000, 2,000, 250, 350 and 450 add to 5,690 on each side).
+[acc8-s1.6.b] Most journal questions use the same few kinds of error. Each has a rule that gives the right entry, and a mistake that students often make.
+[acc8-s1.6.0] Wrong side (doubling up): when the right amount was posted to the wrong side, the correction is twice that amount on the correct side. The first half cancels the wrong entry and the second half makes the right one.
+[acc8-s1.6.1] Omission: record the full transaction, both debit and credit. Interest received by cheque and not entered is Bank debit, Interest received credit.
+[acc8-s1.6.2] Goods taken by the owner and not entered are Drawings debit, Purchases credit. Cash taken is Drawings debit, Cash credit, so these are not the same entry.
+[acc8-s1.6.3] Goods or cash taken by the owner are drawings, and money or an asset put in by the owner is capital. Don't treat either as a business expense.
+[acc8-s1.6.4] Error of principle: equipment bought but entered in Purchases is corrected by Equipment debit, Purchases credit. A fixed asset is not purchases of goods for resale, so a car lift or computer is never purchases.
+[acc8-s1.6.5] Error of commission: the right amount and side, but the wrong account of the same type, such as a debtor's account. Correct it by debiting and crediting the two personal accounts.
+[acc8-s1.6.6] Discount left out: cash discount allowed or received is recorded as discount, not as part of the debtor's or creditor's payment. A debtor who settles for less than he owed has been allowed discount.
+[acc8-s1.7.b] Where VAT is involved, separate the VAT from the net amount in the correction, using the VAT account. This example uses sample data and a sample VAT rate of 10%: equipment costing €3,000 plus VAT (€300) was bought on credit from Brannock Supplies.
+[acc8-s1.7.0] The only entries made were a debit of €3,300 in the purchases account and a credit of €3,000 in Brannock Supplies' account. The debit side was €300 bigger, so €300 had been credited to suspense.
+[acc8-s1.7.1] Equipment is debited with the €3,000 net cost and the VAT account with the €300 VAT. Equipment is a fixed asset, so it is not purchases.
+[acc8-s1.7.2] Purchases is credited with the whole €3,300 wrongly debited, which removes the wrong entry.
+[acc8-s1.7.3] Brannock Supplies is credited with a further €300, because the supplier's account was credited with €3,000 and the invoice total was €3,300.
+[acc8-s1.7.4] The suspense debit of €300 clears the opening credit of €300. Check: debits 3,000 + 300 + 300 = 3,600 and credits 3,300 + 300 = 3,600.
+[acc8-s1.8.b] The suspense account shows the errors being corrected one by one. Open it with the difference from the trial balance, post each correction to it, and it closes with nothing left.
+[acc8-s1.8.0] Open the account with the difference from the trial balance, on the side that made the trial balance agree. Here the debits had been bigger, so the €1,840 opens on the credit side.
+[acc8-s1.8.1] Post the suspense side of each journal entry to the same side of the suspense account as in the journal, naming the other account. Suspense debits (1), (3) and (4) go on the debit side; the suspense credit (2) goes on the credit side.
+[acc8-s1.8.2] Add both sides. Debits: 540 + 700 + 1,000 = 2,240. Credits: 1,840 + 400 = 2,240. The sides are equal, so the account closes with no balance and gets a double rule.
+[acc8-s1.8.3] The suspense account has no closing balance because it is only a temporary account for the difference. Once the errors causing the difference are corrected through it, it is clear.
+[acc8-s1.8.4] Only the errors that stopped the trial balance agreeing go through it. Here these are (1) to (4); (5) to (8) never appear.
+[acc8-s1.8.5] Check: the difference should equal the net of the suspense lines. (1) credit 540 short, (3) a debit with no credit 700, (4) a debit instead of a credit 2 × 500 = 1,000, less (2) a debit 400 short: 540 + 700 + 1,000 − 400 = 1,840.
+[acc8-s1.8.6] The effect of these corrections on net profit and the balance sheet is a separate step. There is more on this in Corrected net profit and balance sheet.
+[acc8-s1.9.b] Posting a correction shows its effect on each account it names. In the sales account, the credit posting of €12,060 plus the correction of €540 gives the corrected figure of €12,600 (sample data, Ardmore Tile Supplies).
+[acc8-s1.9.0] The account is an extract showing only the entries needed to see the effect of the correction.
+[acc8-s1.9.1] The sales book total was posted as €12,060 instead of €12,600, so the correction of €540 is credited to sales. Its other side is the debit in the suspense account.
+[acc8-s1.9.2] The two credits add to €12,600, which is the balance carried down. The corrected sales figure is therefore the figure the sales book should have given.
+[acc8-s1.10.b] A wrong-side error needs a double correction. In the rent received account, the wrong debit of €500 is cancelled and the right credit of €500 is entered (sample data, Ardmore Tile Supplies).
+[acc8-s1.10.0] The wrong debit of €500 stays on the debit side, because an entry made in error is not rubbed out. The correction goes on the credit side.
+[acc8-s1.10.1] The correction of €1,000 is 2 × 500. The first €500 cancels the wrong debit and the second €500 makes the right credit.
+[acc8-s1.10.2] The account ends with a credit balance of €500, which is the rent received that should have been recorded.
+[acc8-s1.11.b] A debtor's account shows how a correction changes what a customer owes. J. Byrne owed €2,200, and a cheque for €700 from him had not been credited in his account (sample data, Ardmore Tile Supplies).
+[acc8-s1.11.0] The cheque had been debited in the bank account but nothing was credited to J. Byrne. The correction credits his account with €700, with the debit in the suspense account.
+[acc8-s1.11.1] His debt falls from €2,200 to €1,500, which is the balance carried down. This is a debit balance because he still owes the business money.
+[acc8-s1.11.2] This is a one-sided error, so the trial balance did not agree and the correction passes through suspense.
+[acc8-s1.12.b] Two corrections reduce the purchases account. Its balance of €40,000 wrongly included €2,000 for office equipment and did not deduct €250 of goods taken by the owner (sample data, Ardmore Tile Supplies).
+[acc8-s1.12.0] The equipment was a fixed asset, not purchases of goods for resale, so the correction credits purchases with €2,000.
+[acc8-s1.12.1] The goods taken by the owner reduce the stock available for sale, so purchases is credited with €250 and drawings are debited.
+[acc8-s1.12.2] The balance carried down is 40,000 − 2,000 − 250 = 37,750. Neither correction used the suspense account, because the debits and credits were both right.
+
+TARGET acc8-s2: 2. Corrected net profit and balance sheet
+[acc8-s2.0.b] Once errors are corrected, the next question is what they did to the profit and to the balance sheet. The answer depends on the kind of account each correction touches.
+[acc8-s2.0.0] Capital items (assets, liabilities and capital) go in the Balance Sheet. Revenue items (sales, purchases, returns, expenses, income and discounts) go in the Trading, Profit and Loss Account.
+[acc8-s2.0.1] Only revenue accounts affect net profit. If a correction debits or credits a revenue account, net profit changes. If it affects only real accounts (assets) or personal accounts (debtors, creditors, owner's capital and drawings), net profit does not change.
+[acc8-s2.0.2] Corrections that involve real or personal accounts require an adjustment to the Balance Sheet.
+[acc8-s2.0.3] An error of commission between two personal accounts changes neither net profit nor the total of debtors or creditors, so the Balance Sheet totals stay the same.
+[acc8-s2.0.4] Goods taken by the owner are corrected by debiting Drawings, which reduces the owner's capital. Net profit changes only through the credit to Purchases, not through drawings.
+[acc8-s2.0.5] The suspense account never affects net profit. A correction that goes through suspense changes net profit only through the other revenue account in the entry.
+[acc8-s2.0.6] The table shows the effect of each correction from the previous subsection (sample data, Ardmore Tile Supplies). Liabilities and capital change by −1,390 + 2,690 = +1,300, the same as the change in assets.
+[acc8-s2.1.b] The corrected net profit starts from the profit as first calculated and adjusts it for each correction that touches a revenue account. A fixed rule tells you whether to add or deduct.
+[acc8-s2.1.0] Start from net profit as originally calculated, which is the figure given in the question.
+[acc8-s2.1.1] If a correction debits a revenue account, deduct that amount. If it credits a revenue account, add it. A debit to an expense or a reduction of income lowers profit; a credit to income or a reduction of an expense raises it.
+[acc8-s2.1.2] List each correction on its own line with the account name and the amount actually debited or credited to the revenue account. For a wrong-side error that amount is the doubled figure, such as 1,000 for rent received entered 500 on the wrong side.
+[acc8-s2.1.3] Add the credits to revenue accounts, deduct the debits, and the result is the corrected net profit.
+[acc8-s2.1.4] Leave out corrections that involve no revenue account, even though they appear in the journal. Examples are an error of commission between debtors, the equipment's debit side, drawings, and a credit to suspense.
+[acc8-s2.1.5] Lay the answer out as a vertical statement: net profit as originally calculated, add, less, corrected net profit. Show a working for each amount.
+[acc8-s2.2.b] Ardmore Tile Supplies (sample data): net profit as per accounts is €31,000. The corrections are those from the previous subsection's worked journal, restated by the revenue account each one touches.
+[acc8-s2.2.0] W1: the credits to revenue accounts are added: sales 540, rent received 1,000, and purchases 2,000 and 250. 540 + 1,000 + 2,000 + 250 = 3,790.
+[acc8-s2.2.1] W2: the debits to revenue accounts are deducted: sales returns 400 and advertising 450. 400 + 450 = 850.
+[acc8-s2.2.2] W3: 31,000 + 3,790 − 850 = 33,940, the corrected net profit.
+[acc8-s2.2.3] Corrections (3) and (7) involve no revenue account, so they do not appear. The debits to suspense are not revenue either.
+[acc8-s2.2.4] The purchases lines are credits because equipment is not an expense and goods taken by the owner are not a cost of the business. Removing them from purchases raises profit.
+[acc8-s2.3.b] To prepare a corrected balance sheet you start from the balance sheet as first prepared. When the trial balance did not agree, the suspense balance was included in one of its lines, here the creditors.
+[acc8-s2.3.0] The layout is a vertical balance sheet: fixed assets; current assets; less current liabilities; net current assets; total assets less current liabilities; then 'Financed by' with capital, net profit and less drawings.
+[acc8-s2.3.1] In this sample data (Ardmore Tile Supplies, 31/12/2025) the suspense credit of €1,840 was included in the creditors figure, shown as 'Creditors (including suspense)'.
+[acc8-s2.3.2] The two halves agree: total assets less current liabilities is 236,500, and the Financed by section is 241,000 − 4,500 = 236,500.
+[acc8-s2.3.3] The exam balance sheet shows fixed assets in columns for cost, depreciation to date and net book value. The examples here show net book value only.
+[acc8-s2.4.b] Rather than redoing the whole balance sheet in your head, work out every line that changes in a small table. It keeps the figures tied to the corrections.
+[acc8-s2.4.0] Use a working with three columns for every line that changes: before (as originally prepared), adjustment and corrected.
+[acc8-s2.4.1] Equipment is 8,000 + 2,000, because an asset wrongly charged to purchases is added to the fixed assets.
+[acc8-s2.4.2] Debtors are 16,300 − 700. The cheque not credited to a debtor reduces debtors, and the K. Doyle and K. Dolan correction nets to nil.
+[acc8-s2.4.3] Creditors lose the 1,840 suspense credit, and advertising due of 450 is a new current liability.
+[acc8-s2.4.4] Net profit rises by 2,940 and drawings by 250, so the Financed by total rises by 2,690. Check: 214,000 + 25,190 = 239,190 = 243,940 − 4,750.
+[acc8-s2.5.b] The corrected balance sheet takes the original and applies each adjustment. Stock and bank are unchanged, and the capital stays at 210,000 because no capital was introduced in these errors (sample data, Ardmore Tile Supplies).
+[acc8-s2.5.0] Fixed assets: equipment rises to 10,000, so the fixed assets total is 214,000.
+[acc8-s2.5.1] Current assets: debtors fall to 15,600 and stock and bank are unchanged, because no correction touches them. Stock changes only if a correction affects the closing stock figure.
+[acc8-s2.5.2] Current liabilities: the suspense is taken out of creditors, which fall to 17,360, and advertising due of 450 is added. The suspense line must not appear in the corrected balance sheet.
+[acc8-s2.5.3] Financed by: the corrected net profit of 33,940 goes in, and the corrected drawings of 4,750 are deducted. Capital introduced by the owner would be added to the capital line.
+[acc8-s2.5.4] The check: total assets less current liabilities (239,190) equals the Financed by total (239,190).
+[acc8-s2.6.b] Some corrections reach both the profit and the balance sheet through a new account. Each has a standard treatment that you apply to the statement and to the balance sheet.
+[acc8-s2.6.0] Prepayments: an expense paid in advance, such as rent prepaid, is a current asset, and the expense in the Profit and Loss Account is reduced by it. Don't take all of a rent or insurance payment as the expense when part is prepaid.
+[acc8-s2.6.1] Accruals: an accrued expense, such as advertising due, is a current liability and increases the expense.
+[acc8-s2.6.2] Bad debt recovered: when a debtor pays part of a debt previously written off and promises the balance, the full original debt is credited to the Profit and Loss Account as bad debts recovered. Debit bank with the amount received and the debtor with the balance, so debtors increase.
+[acc8-s2.6.3] VAT: a VAT correction changes the VAT account, which is shown among current liabilities.
+[acc8-s2.6.4] Rent is an expense. Failing to treat the unexpired part of rent as a prepayment (a current asset) is a mistake students make.
+[acc8-s2.7.b] Corrections change the owner's stake and the capital in the business. Two terms describe how the balance sheet total moves, and they follow from the corrected figures.
+[acc8-s2.7.0] Net worth is total assets less total liabilities, which is the owner's capital after profit and drawings. Capital employed is total assets less current liabilities.
+[acc8-s2.7.1] With no long-term loan, as in this sample business, both equal the Financed by total. Both change by the corrected net profit change less the change in drawings.
+[acc8-s2.7.2] In the example, net profit rises from 31,000 to 33,940 (+2,940) and drawings rise by 250, so net worth and capital employed rise from 236,500 to 239,190 (+2,690).
+[acc8-s2.7.3] The effect on capital of goods taken by the owner that were not entered is nil. Profit rises by the amount credited to purchases, and drawings rise by the same amount.

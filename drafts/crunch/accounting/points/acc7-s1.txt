@@ -1,0 +1,227 @@
+TARGET acc7-s1: 1. Debtors and creditors control accounts
+[acc7-s1.0.b] As a business grows it has more customers who owe it money and more suppliers it owes money to. A control account gives the total owed in one place, so nobody has to add up hundreds of separate accounts.
+[acc7-s1.0.0] A control account is one total account for all the debtors (customers who owe the business money) or all the creditors (suppliers the business owes). It shows the total owed by customers, or the total owed to suppliers, in one place.
+[acc7-s1.0.1] The debtors ledger control account is also called the sales ledger control account. The creditors ledger control account is also called the purchases ledger control account.
+[acc7-s1.0.2] Each customer has an individual debtor account in the debtors ledger, and each supplier has a creditor account in the creditors ledger. A schedule is a list of those individual balances with a total at the bottom.
+[acc7-s1.0.3] As the business expands, adding up many individual accounts becomes slow. The control account gives the total owed at once, so the information is available quickly and easily.
+[acc7-s1.0.4] The control account balance is an independent check on the individual accounts. The two come from different sources, so if the schedule total equals the control account balance, the ledger is probably accurate.
+[acc7-s1.0.5] If the two totals disagree, the control account narrows the search for errors to that one ledger, either the debtors ledger or the creditors ledger.
+[acc7-s1.0.6] It can also provide credit sales or credit purchases when they are not recorded directly, for example in an incomplete records question. That calculation is taught again in the incomplete records chapter.
+[acc7-s1.1.b] Every figure in a control account is a total taken from a book of first entry (the book where a transaction is first recorded). The totals are never found by adding up or analysing the individual accounts.
+[acc7-s1.1.0] For the debtors control account the totals come from the sales day book (credit sales), the sales returns book, the cash book (money received, discount allowed, dishonoured cheques) and the general journal (bad debts, interest, contra).
+[acc7-s1.1.1] For the creditors control account they come from the purchases day book (credit purchases), the purchases returns book, the cash book (payments, discount received) and the general journal (discount disallowed, contra).
+[acc7-s1.1.2] Cash sales and cash purchases never go in a control account, because no debtor or creditor is created. Only credit transactions belong in it.
+[acc7-s1.1.3] The books of first entry for the debtors control account are the sales book, the sales returns book, the general journal and the cash book. Learn this list, because it is asked directly.
+[acc7-s1.2.b] The debtors control account is the total debtors account. To place any item, ask one question: does it increase or decrease what customers owe the business?
+[acc7-s1.2.0] Debit side: amounts that increase what customers owe. Credit side: amounts that reduce it. Do not memorise from an item's name alone, because the question about the effect on the customers' balances gives the side every time.
+[acc7-s1.2.1] An opening debit balance (customers owe the business) goes on the debit side as balance b/d. Items that increase the debt are also debited: credit sales, interest charged on overdue accounts and dishonoured cheques.
+[acc7-s1.2.2] A dishonoured cheque (a customer's cheque the bank refused to pay) is debited, because the customer owes the money again. Interest charged on an overdue account is debited, because it adds to what the customer owes.
+[acc7-s1.2.3] Discount disallowed is debited. This is a discount the customer deducted but was not entitled to, so the customer owes that amount again.
+[acc7-s1.2.4] A bad debt recovered (a debt written off earlier that is now paid) is first re-entered as a debtor, which is a debit. The payment is then credited like any other cheque received.
+[acc7-s1.2.5] Credit side: cheques and cash received, discount allowed, sales returns (returns inwards) and bad debts written off. Each reduces what customers owe. The contra is also credited, as the contra block shows.
+[acc7-s1.2.6] No item is both a debit and a credit in the same account. Pick the side by the effect on what customers owe, and never reverse an entry or treat a debtor item as a creditor item.
+[acc7-s1.2.7] The closing balance is the balancing figure. The larger side's total goes on both sides and the difference is balance c/d on the smaller side, then brought down. Do not add up individual accounts to get it.
+[acc7-s1.3.b] Sample data, month ended 31 January: balances at 1 January were debtors €48,200 (debit) and €350 (credit). During the month: credit sales €126,400; cheques received from debtors €118,900; discount allowed €2,150; sales returns €3,100; bad debts written off €1,250; interest charged on an overdue account €180; a cheque dishonoured €900; contra €1,600. At 31 January a customer's account has a credit balance of €420.
+[acc7-s1.3.0] Opening balances: the €48,200 debit balance goes on the debit side and the €350 credit balance goes on the credit side. Each goes on its own side and the two are never netted against each other.
+[acc7-s1.3.1] Debit side: credit sales, interest charged and the dishonoured cheque, because each increases what customers owe.
+[acc7-s1.3.2] Credit side: bank, discount allowed, sales returns, bad debts written off and the contra, because each reduces what customers owe.
+[acc7-s1.3.3] The closing credit balance of €420 goes on the debit side as balance c/d, because a closing balance is carried down on the opposite side from the one it will be brought down on.
+[acc7-s1.3.4] W1: closing debit balance = total debit side (48,200 + 126,400 + 180 + 900 + 420 = 176,100) less the other credit items (350 + 118,900 + 2,150 + 3,100 + 1,250 + 1,600 = 127,350) = 48,750.
+[acc7-s1.3.5] The balance c/d of €48,750 goes on the credit side. Both sides then total €176,100, and the two closing balances are brought down on the sides they belong to.
+[acc7-s1.3.6] Balance Sheet: debtors of €48,750 are a current asset. The €420 credit balance is shown among the current liabilities (creditors), not netted off.
+[acc7-s1.4.b] The creditors control account is the mirror image of the debtors control account. The same question gives the side: does the item increase or decrease what the business owes its suppliers?
+[acc7-s1.4.0] Credit side: amounts that increase what the business owes. These are the opening credit balance (balance b/d), credit purchases and discount disallowed by a supplier.
+[acc7-s1.4.1] Debit side: amounts that reduce what the business owes. These are payments by cheque or cash, discount received, purchases returns (returns outwards) and the contra.
+[acc7-s1.4.2] The opening credit balance goes on the credit side. The closing credit balance is balance c/d on the debit side, then brought down on the credit side.
+[acc7-s1.4.3] Discount allowed (to customers) belongs to the debtors control account. Discount received (from suppliers) belongs to the creditors control account, on the debit side.
+[acc7-s1.4.4] Discount disallowed is a refused discount, so it goes only in the account of the party whose discount was refused. Do not put it in both control accounts.
+[acc7-s1.5.b] Sample data, month ended 31 January: balances at 1 January were creditors €36,500 (credit) and €410 (debit, an overpayment). During the month: credit purchases €98,300; cheques paid to creditors €91,200; discount received €1,840; purchases returns €2,150; contra €1,600; discount disallowed by a supplier €290. At 31 January a supplier's account has a debit balance of €260.
+[acc7-s1.5.0] Opening balances: the €36,500 credit balance goes on the credit side and the €410 debit balance (an overpayment to a supplier) goes on the debit side. Neither is netted off.
+[acc7-s1.5.1] Credit side: credit purchases and discount disallowed, because each increases what the business owes.
+[acc7-s1.5.2] Debit side: bank, discount received, purchases returns and the contra, because each reduces what the business owes.
+[acc7-s1.5.3] The closing debit balance of €260 goes on the credit side as balance c/d, opposite the side it will be brought down on.
+[acc7-s1.5.4] W1: closing credit balance = total credit side (36,500 + 98,300 + 290 + 260 = 135,350) less the other debit items (410 + 91,200 + 1,840 + 2,150 + 1,600 = 97,200) = 38,150.
+[acc7-s1.5.5] Balance Sheet: creditors of €38,150 are a current liability. The €260 debit balance is shown among current assets, not netted off.
+[acc7-s1.6.b] A control account can start and finish with a balance on each side at once. The cause is individual accounts that are in the opposite position to normal, and each side must be shown separately.
+[acc7-s1.6.0] A debtors control account normally has a debit balance, because customers owe the business. It can also have a credit balance when some customers have overpaid, paid in advance, or returned goods after paying.
+[acc7-s1.6.1] A creditors control account normally has a credit balance, because the business owes suppliers. It can also have a debit balance when the business has overpaid a supplier, paid in advance, or returned goods after paying.
+[acc7-s1.6.2] At the start, each balance goes on its own side: in the debtors account a debit balance on the debit side and a credit balance on the credit side.
+[acc7-s1.6.3] At the end, each closing balance is carried down as balance c/d on the opposite side, then brought down on the side it started on. Never net a debit balance against a credit balance.
+[acc7-s1.6.4] In the Balance Sheet, debtors control debit balances are debtors, a current asset, and its credit balances are shown as a current liability (creditors). Creditors control credit balances are current liabilities and its debit balances are current assets.
+[acc7-s1.6.5] A credit balance in the debtors control account is not negative debtors, and a debit balance in the creditors control account is not negative creditors. Show each separately and do not net them.
+[acc7-s1.7.b] Sometimes the question does not give credit sales or credit purchases. The control account can find them, because the closing balance and every other figure are known and the missing figure is what makes the account balance.
+[acc7-s1.7.0] To find credit sales, complete the debtors control account with every other figure, including the closing balance. Credit sales is the balancing figure on the debit side.
+[acc7-s1.7.1] Credit sales = total of the credit side (cash received, discount allowed, returns, bad debts written off, closing balance) less the opening balance. Also deduct any other debit-side items, such as interest, if given.
+[acc7-s1.7.2] Credit sales is a balancing figure on the debit side. Never add it to the credit side as well.
+[acc7-s1.7.3] Cash sales are never in the control account, because they create no debtor. If cash sales are given, total sales = credit sales + cash sales, worked out outside the account.
+[acc7-s1.7.4] Credit purchases are found the same way in the creditors control account, as the balancing figure on the credit side: total of the debit side less the opening balance.
+[acc7-s1.8.b] Sample data, year ended 31 December: debtors at 1 January €21,600; cheques and cash received from debtors €84,300; discount allowed €1,100; sales returns €2,400; bad debts written off €700; debtors at 31 December €19,800. Cash sales for the year were €15,000. Required: credit sales and total sales.
+[acc7-s1.8.0] Enter the opening balance on the debit side and every known item and the closing balance on the credit side. Leave credit sales blank on the debit side.
+[acc7-s1.8.1] W1: credit side total = 84,300 + 1,100 + 2,400 + 700 + 19,800 = 108,300. This is also the debit side total, because the account must balance.
+[acc7-s1.8.2] W2: credit sales = 108,300 − 21,600 = 86,700, the balancing figure on the debit side.
+[acc7-s1.8.3] W3: total sales = 86,700 + 15,000 = 101,700. The cash sales of €15,000 are added outside the control account, because they never go in it.
+[acc7-s1.9.b] Sample data, year ended 31 December: creditors at 1 January €15,400; cheques paid to creditors €52,600; discount received €900; purchases returns €1,300; creditors at 31 December €17,200. Required: credit purchases.
+[acc7-s1.9.0] Enter the opening balance on the credit side. Enter payments, discount received, purchases returns and the closing balance on the debit side.
+[acc7-s1.9.1] W1: debit side total = 52,600 + 900 + 1,300 + 17,200 = 72,000. The credit side must also total 72,000.
+[acc7-s1.9.2] W2: credit purchases = 72,000 − 15,400 = 56,600, the balancing figure on the credit side.
+[acc7-s1.10.b] A contra happens when the same person is both a customer and a supplier. Rather than each side paying the other in full, the smaller debt is cancelled against the larger one.
+[acc7-s1.10.0] A contra arises when one person is both a customer and a supplier of the business, so that person has an account in the debtors ledger and another in the creditors ledger.
+[acc7-s1.10.1] The smaller balance is set off against the larger: the business owes less and is owed less by the same amount. Only the balance left over is paid, in one direction.
+[acc7-s1.10.2] In the control accounts, credit the debtors control account and debit the creditors control account with the contra amount. The journal entry is Dr Creditors control, Cr Debtors control.
+[acc7-s1.10.3] In the individual accounts, credit the person's account in the debtors ledger and debit the person's account in the creditors ledger with the same amount.
+[acc7-s1.10.4] A contra appears once in each control account, so it is never entered in only one. It is credited in debtors control and debited in creditors control, never the reverse.
+[acc7-s1.11.b] Sample data: R. Kelly is a customer and also a supplier. At 1 January Kelly owes the business €1,600 and the business owes Kelly €2,300. They agree to set off €1,600. Debtors control: opening €30,000, credit sales €70,000, cheques received €64,000. This account takes the contra on the credit side.
+[acc7-s1.11.0] The contra reduces what customers owe in total, because Kelly's debt to the business is cancelled. So it is credited in the debtors control account.
+[acc7-s1.11.1] W1: debtors control c/d = 30,000 + 70,000 − 64,000 − 1,600 = 34,400.
+[acc7-s1.12.b] Using the same sample data: creditors control has opening €10,000, credit purchases €45,000, cheques paid €41,000, and the same €1,600 contra with R. Kelly. This account takes the contra on the debit side.
+[acc7-s1.12.0] The contra reduces what the business owes suppliers in total, because part of what it owed Kelly is cancelled. So it is debited in the creditors control account.
+[acc7-s1.12.1] W2: creditors control c/d = 10,000 + 45,000 − 41,000 − 1,600 = 12,400.
+[acc7-s1.13.b] In the debtors ledger, Kelly owed the business €1,600. The contra clears this debt, so the account is credited with the contra.
+[acc7-s1.13.0] The account is credited with the contra, which matches the credit in the debtors control account.
+[acc7-s1.13.1] The debt is cancelled in full, so no balance is left on this account.
+[acc7-s1.14.b] In the creditors ledger, the business owed Kelly €2,300. The contra cancels €1,600 of that, and the business pays the remaining €700.
+[acc7-s1.14.0] The account is debited with the contra, which matches the debit in the creditors control account. The balance left is €700, paid by bank.
+[acc7-s1.14.1] Journal: Dr Creditors ledger control €1,600; Cr Debtors ledger control €1,600; narration "set-off, R. Kelly".
+[acc7-s1.14.2] The contra appears once in each control account and once in each of Kelly's two accounts.
+[acc7-s1.15.b] Two totals should agree: the balance on the control account and the total of the schedule of debtors' (or creditors') balances. If they differ, there are errors, and the first job is to decide where each one sits.
+[acc7-s1.15.0] The two totals come from different sources: the control account from the totals in the books of first entry, and the schedule from the individual accounts. That is why agreement is a check.
+[acc7-s1.15.1] If they differ, there are errors in the individual accounts, the schedule or the control account.
+[acc7-s1.15.2] An error in the control account only, such as an item left out of the totals or a total over-added, adjusts the control account.
+[acc7-s1.15.3] An error in an individual account or the schedule only, such as an item on the wrong side, a figure transposed or an account left out of the list, adjusts the schedule.
+[acc7-s1.15.4] An error in both, such as a cash sale entered as a credit sale or a wrong figure used in both, adjusts both. A cash sale is never a credit sale.
+[acc7-s1.16.b] Once each error is placed, you make two statements: the adjusted control account and the adjusted schedule. Both must end at the same figure.
+[acc7-s1.16.0] Adjusted control account: start with the original balance, add the debit-side corrections, deduct the credit-side corrections, and finish with balance c/d. Label each figure with its item or note number.
+[acc7-s1.16.1] Adjusted schedule (reconciliation statement): start with "Balance per schedule", add or deduct each adjustment, and end with "Balance per adjusted control account". The two must agree.
+[acc7-s1.16.2] To add or deduct, use the effect on the debtor's balance: a debit raises it and a credit lowers it. An item that should have increased what a customer owes is added. One that should have reduced it is deducted.
+[acc7-s1.16.3] For a creditors schedule the rule is the reverse. An item that should have increased what is owed to a supplier is added, and one that should have reduced it is deducted.
+[acc7-s1.16.4] An item left out of an individual account is added or deducted by its effect on that balance. A dishonoured cheque is debited to the customer again, so it is added.
+[acc7-s1.17.b] A control account is a check, but not a perfect one. Some errors leave the control account and the schedule in agreement, so the check cannot see them.
+[acc7-s1.17.0] Errors such as an omission, an error of commission (entered in the wrong customer's account), a compensating error and an error of original entry (a wrong figure at first entry) leave both totals agreeing.
+[acc7-s1.17.1] This is a limitation of control accounts. Both totals are wrong in the same way, or the mistake moves an amount between accounts, so the totals still agree.
+[acc7-s1.17.2] The control account shows only that a mistake exists somewhere in a ledger. It does not say which individual account contains it.
+[acc7-s1.18.b] Sample data, 31 December: the debtors ledger control account shows a debit balance of €41,800 and the schedule of debtors' balances totals €41,550. Errors: (i) discount allowed €200 entered in the customer's account but not in the control account; (ii) interest €90 charged to a customer entered in the customer's account but not in the control account; (iii) sales returns €340 entered in the control account but left out of the customer's account; (iv) a balance of €1,360 written in the schedule as €1,630; (v) a cash sale of €480 entered as a credit sale, in the sales day book total and in a customer's account; (vi) a dishonoured cheque of €750 entered in the control account but not in the customer's account.
+[acc7-s1.18.0] Decide each error. Control account only: (i) and (ii). Schedule (customers' accounts) only: (iii), (iv) and (vi). Both: (v).
+[acc7-s1.18.1] Item (i): the discount reduces what customers owe, so it is credited. Item (ii): the interest increases what customers owe, so it is debited. Item (v): the cash sale is removed from credit sales, so it is credited.
+[acc7-s1.18.2] Items (iii), (iv) and (vi) are not in the control account, because the control account was right for them.
+[acc7-s1.18.3] W1: adjusted control balance = 41,800 + 90 − 200 − 480 = 41,210.
+[acc7-s1.19.b] Using the same sample data, the schedule is adjusted for the errors that sit in the customers' accounts or the schedule: items (iii), (iv), (v) and (vi). Item (v) is wrong in both places.
+[acc7-s1.19.0] Item (vi): the dishonoured cheque should have increased what the customer owes, so it is added.
+[acc7-s1.19.1] Item (iii): the sales returns should have reduced what the customer owes, so they are deducted.
+[acc7-s1.19.2] Item (iv): 1,630 − 1,360 = 270 too much, so deduct 270.
+[acc7-s1.19.3] Item (v): the cash sale is removed from the customer's account, so it is deducted.
+[acc7-s1.19.4] W2: adjusted schedule = 41,550 + 750 − 340 − 270 − 480 = 41,210. This equals the adjusted control account, so the two agree. A creditors schedule is reconciled the same way, using the reverse rules.
+[acc7-s1.20.b] A control account question often ends with a short written part. It asks for reasons, a named list or a short explanation, and each can be answered from the facts above.
+[acc7-s1.20.0] Two or three reasons for preparing control accounts: a check on the accuracy of the ledgers, which is comparing the control balance with the schedule total.
+[acc7-s1.20.1] Another reason: it locates errors and narrows the search to one ledger.
+[acc7-s1.20.2] Another reason: it gives credit sales or credit purchases when the books lack them, as in incomplete records.
+[acc7-s1.20.3] Another reason: it gives the total owed by debtors or to creditors quickly, by balancing the account.
+[acc7-s1.20.4] To name the books of first entry used for the debtors control account, give the sales book, sales returns book, general journal and cash book.
+[acc7-s1.20.5] To explain how a contra may arise, say that one person is both a customer and a supplier of the business, so that person has a debtor account and a creditor account.
+
+CANDIDATES acc3-s1: 1. Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)
+[acc3-s1.0.b] Every business needs a written (or computer) record of everything it buys, sells, pays and receives. Without it nobody could say how the business is doing, so the final accounts could not be prepared.
+[acc3-s1.0.0] Accounting records are the written or computer record of every transaction of a business. A business needs them to know its profit or loss, and to know what it owns (assets) and what it owes (liabilities).
+[acc3-s1.0.1] The records also let the business calculate and pay tax correctly, control its money and stock, and make decisions, such as whether it can afford to buy new equipment.
+[acc3-s1.0.2] Without records the final accounts cannot be prepared, so the people who use accounts (the owner, the bank, Revenue and others) have nothing reliable to rely on.
+[acc3-s1.0.3] Drawings (money or goods the owner takes out for private use) must be recorded. Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure.
+[acc3-s1.1.b] Accounting follows the same six steps for every transaction, from the paper that proves it happened to the interpretation of the final accounts. Knowing the order shows where each book fits.
+[acc3-s1.1.0] 1. A transaction happens and a source document (the first written evidence of it) is sent or received.
+[acc3-s1.1.1] 2. The transaction is entered in a book of first entry: a day book, the journal or the cash book.
+[acc3-s1.1.2] 3. The entries are posted (copied) to the ledger accounts.
+[acc3-s1.1.3] 4. The accounts are balanced and a trial balance is extracted.
+[acc3-s1.1.4] 5. The final accounts are prepared: the Trading, Profit and Loss Account and the Balance Sheet.
+[acc3-s1.1.5] 6. The final accounts are interpreted, so the owner and other users can judge how the business is doing.
+[acc3-s1.1.6] Diagram: a flow chart of six boxes joined by arrows, from Source document to Book of first entry to Ledger to Trial balance to Final accounts to Interpretation.
+[acc3-s1.2.b] A source document is the paper that proves a transaction happened. Each entry in the books is made from one, so it is the starting point of every record.
+[acc3-s1.2.0] A source document is the first written evidence of a transaction. The entry in the books is made from it, and it is kept as proof.
+[acc3-s1.2.1] An invoice is sent by the seller to the buyer when goods are sold on credit. It shows the goods, quantity, price, any trade discount and VAT, and the amount due. It is a sales invoice to the seller and a purchase invoice to the buyer.
+[acc3-s1.2.2] A credit note is sent by the seller to the buyer when goods are returned, or when the buyer was overcharged. It reduces the amount the buyer owes.
+[acc3-s1.2.3] The seller records a credit note in the sales returns day book, and the buyer records it in the purchases returns day book.
+[acc3-s1.2.4] A debit note is sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods or when the buyer has been overcharged. The seller replies with a credit note.
+[acc3-s1.2.5] A debit note can also be issued by a seller to a buyer who was undercharged, to raise the amount owed.
+[acc3-s1.2.6] On a credit sale the seller sends the invoice and the buyer receives it. On goods returned, the buyer sends the debit note and the seller sends the credit note. Cash and cheque payments are also supported by a receipt or counterfoil.
+[acc3-s1.2.7] Documents are kept so the entries can be checked, and for tax and control.
+[acc3-s1.3.b] Writing every invoice straight into the ledger would be slow. Instead, transactions of one kind are first listed in a day book, and only the totals go to the ledger.
+[acc3-s1.3.0] A day book is a book of first entry: transactions of one kind are listed in date order from the source documents, and the totals are then posted to the ledger. This saves posting each item to the nominal accounts and gives a record by type.
+[acc3-s1.3.1] The sales day book lists credit sales, from the sales invoices sent. Post the totals as a credit to the Sales account and a credit to the VAT account. Each customer's invoice is a debit to the customer's (debtor's) account.
+[acc3-s1.3.2] The purchases day book lists credit purchases of goods for resale, from invoices received. Post the totals as a debit to the Purchases account and a debit to the VAT account. Each supplier's invoice is a credit to the supplier's (creditor's) account.
+[acc3-s1.3.3] The sales returns day book lists goods returned by customers, from credit notes sent. Post the totals as a debit to Sales Returns and a debit to VAT, and credit each customer's account.
+[acc3-s1.3.4] The purchases returns day book lists goods returned to suppliers, from credit notes received. Post the totals as a credit to Purchases Returns and a credit to VAT, and debit each supplier's account.
+[acc3-s1.3.5] Layout: date, name of customer or supplier, invoice (or credit note) number, folio (a reference to the ledger page), net amount, VAT and total. The columns are added at the end of the period and the totals posted to the ledger.
+[acc3-s1.3.6] In the example, VAT is added at 20% (sample rate). The totals 3,500 and 700 are debited to Purchases and VAT. Each supplier is credited with its own total (Aldo 1,200; Brennan 720; Corrib 1,680; Dunne 600), which together are 4,200 = 3,500 + 700.
+[acc3-s1.3.7] The VAT column is shown here as a posting layout only. The VAT account itself is taught in the next subsection.
+[acc3-s1.4.b] Some transactions do not fit any day book. The general journal is the book of first entry for these, and the cash book handles money in and out of the bank.
+[acc3-s1.4.0] The general journal is the book of first entry for transactions that do not belong in any other book: buying or selling fixed assets on credit, opening entries, writing off bad debts, correcting errors and (in later chapters) adjustments.
+[acc3-s1.4.1] Each journal entry shows the account to be debited, the account to be credited, the amounts and a short narrative (a one-line explanation).
+[acc3-s1.4.2] In the example, Linden Crafts bought a display cabinet on credit from Dunne Tools for 4,000 (VAT ignored for simplicity). The narrative reads: being display cabinet bought on credit.
+[acc3-s1.4.3] Debit the asset that increased (Equipment account) and credit the supplier who is now owed (Dunne Tools, a creditor).
+[acc3-s1.4.4] The cash book (cash and bank accounts) is a book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments.
+[acc3-s1.4.5] A lodgement book records money lodged to the bank, and a cheques journal records cheques paid out.
+[acc3-s1.5.b] Every transaction changes two accounts, so every transaction is recorded twice: once as a debit and once as a credit. This is double entry, and every ledger question depends on it.
+[acc3-s1.5.0] Double entry (dual aspect) means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. Total debits therefore equal total credits.
+[acc3-s1.5.1] The debit side (Dr, the left) records: an increase in an asset; an increase in an expense; drawings; a decrease in a liability; a decrease in capital; a decrease in income, for example sales returns.
+[acc3-s1.5.2] The credit side (Cr, the right) records: an increase in a liability, such as creditors and loans; an increase in capital; an increase in income, such as sales; a decrease in an asset; a decrease in an expense.
+[acc3-s1.5.3] Debit and credit just mean left and right. Debit does not mean bad and credit does not mean good.
+[acc3-s1.5.4] Sales returns go to the debit side because they are a decrease in income. Purchases returns go to the credit side.
+[acc3-s1.5.5] Double entry matters because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts.
+[acc3-s1.6.b] The ledger is where the entries from the books of first entry end up, sorted by account. At the end of the period each account is balanced to show what is left.
+[acc3-s1.6.0] The ledger is the set of accounts. Each account has a debit side and a credit side (a T-account) with date, details, folio and amount columns.
+[acc3-s1.6.1] The folio is the page or number of the other account or book, so the entry can be traced. It is a reference, not an amount.
+[acc3-s1.6.2] Posting means copying entries from the day books and journal to the ledger. The totals go to the nominal accounts and the single items to the personal accounts of debtors and creditors. For each entry the details name the other account involved.
+[acc3-s1.6.3] To balance an account, add both sides and put the difference (the balancing figure) on the smaller side as Balance c/d (carried down), so both sides total the same.
+[acc3-s1.6.4] Write the total on both sides with a double rule, then bring the balance down on the opposite side as Balance b/d (brought down) to start the next period.
+[acc3-s1.6.5] Assets and expenses normally have a debit balance. Liabilities, capital and income have a credit balance. A debtor's account has a debit balance and a creditor's a credit balance.
+[acc3-s1.6.6] In the example, the bank account of Linden Crafts opens at 2,000. The receipts (900 and 500) are debits, and the payments (400, 1,200 and 600) are credits.
+[acc3-s1.6.7] Debits total 3,400, so the Balance c/d of 1,200 on the credit side makes both sides 3,400, and 1,200 is brought down as a debit balance on 1 April.
+[acc3-s1.7.b] Examiners ask you to interpret an account as well as write one. For each line you say what happened, and for the closing balance you say what it means.
+[acc3-s1.7.0] To interpret an account, say for each entry what transaction it records and which other account holds the other half of the entry. For the closing balance, say what it means and whether it is an asset, a liability, an expense or income.
+[acc3-s1.7.1] In the Linden Crafts bank account, the opening 2,000 is money already in the bank (an asset, so a debit). The 900 lodged from sales and the 500 from a debtor increase the bank (debit), and the 500 reduces what the debtor owes.
+[acc3-s1.7.2] The rent, the payment to a creditor and the wages reduce the bank (credit). The other side is an expense or a smaller liability.
+[acc3-s1.7.3] The closing balance of 1,200 is a debit balance, so the bank holds 1,200 on 1 April.
+[acc3-s1.7.4] A bank account with a debit balance means a favourable balance in the bank (an asset). A credit balance means an overdraft, which is a liability, not an asset.
+[acc3-s1.7.5] A debtor's account with a debit balance means the customer owes the business. A credit balance on it means the business owes the customer.
+[acc3-s1.7.6] A creditor's account with a credit balance means the business owes the supplier.
+[acc3-s1.8.b] Once the accounts are balanced, the balances are listed in a trial balance. It is a quick test that the double entry was done correctly before the final accounts are drawn up.
+[acc3-s1.8.0] A trial balance is a list of all the ledger balances at a given date, with debit balances in one column and credit balances in the other. If the double entry is correct, the two column totals agree.
+[acc3-s1.8.1] Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared. It also lists the balances from which the final accounts are drawn up.
+[acc3-s1.8.2] Method: list every account balance. Put debit balances (assets, expenses, drawings and stock at the start) in the Dr column and credit balances (capital, liabilities and income) in the Cr column. Add each column. The totals must agree.
+[acc3-s1.8.3] Give it a heading with the date, because it is a list of balances at one moment.
+[acc3-s1.8.4] The stock in a trial balance is the opening stock. Closing stock is not in the trial balance; it is an adjustment in the final accounts, in later chapters.
+[acc3-s1.8.5] In the example, the debit column adds to 60,000 + 8,000 + 5,000 + 3,300 + 1,200 + 20,500 + 12,000 + 4,800 + 6,000 = 120,800, and the credit column to 50,000 + 20,000 + 4,200 + 46,600 = 120,800.
+[acc3-s1.8.6] Drawings are debit balances and capital is a credit balance. Check each in the table.
+[acc3-s1.9.b] A trial balance that agrees shows the books are arithmetically consistent, but not that they are right. Six types of error leave the totals equal, so you must be able to name and explain each.
+[acc3-s1.9.0] Error of original entry: a wrong amount is entered in the book of first entry, so both sides carry the wrong amount. Example: an invoice for 450 entered as 540 in the day book.
+[acc3-s1.9.1] Error of principle: an item is entered in the wrong class of account. Example: a delivery van bought for 9,000 debited to the Purchases account.
+[acc3-s1.9.2] Error of complete omission: neither the debit nor the credit is entered. Example: a credit sale of 300 not entered anywhere.
+[acc3-s1.9.3] Error of commission: posted to the wrong account but of the right class, on the right side. Example: a payment of 200 for electricity debited to the Rent account.
+[acc3-s1.9.4] Compensating errors: two errors of equal amount that cancel out. Example: Sales account overcast (added up too high) by 100 and Wages account overcast by 100.
+[acc3-s1.9.5] Error of reversal: the debit and credit sides of the entry are swapped. Example: cash received from a debtor, 250, debited to the debtor's account and credited to the bank account.
+[acc3-s1.9.6] Errors that do make the trial balance disagree include a single entry (only one side posted), an addition error, and a debit and a credit of different amounts. The difference is put to a suspense account until the error is found.
+[acc3-s1.9.7] If the totals differ, there is an error, but the difference is the net effect of one or more errors, not itself the error.
+[acc3-s1.10.b] Most businesses now keep their accounts on computer. A computer accounting package does the repetitive work of recording and posting, but it brings its own risks.
+[acc3-s1.10.0] A computer accounting package records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.
+[acc3-s1.10.1] The benefits are speed, accuracy (the arithmetic is done by the program), easy updating, storage of large amounts of data, and ready-made reports.
+[acc3-s1.10.2] Data can be lost or damaged, so the business keeps backups (spare copies).
+[acc3-s1.10.3] Unauthorised access is a risk, so passwords are used to control who can see and change the records.
+[acc3-s1.10.4] Input errors still happen: wrong data in gives wrong results out (garbage in, garbage out).
+[acc3-s1.10.5] Staff need training to use the package correctly.
+[acc3-s1.11.b] A spreadsheet is the tool most often used for accounting calculations. Its strength is that a formula updates itself when a figure changes.
+[acc3-s1.11.0] A spreadsheet is a grid of cells in rows and columns. A cell holds a number, text or a formula, which always begins with =.
+[acc3-s1.11.1] A formula recalculates when the cells it refers to change. This is why you type the formula and not the answer: a typed answer will not update.
+[acc3-s1.11.2] A cell reference names a cell, such as B2. A range names a block of cells, such as B2:B5. A function is a built-in calculation, such as SUM.
+[acc3-s1.11.3] Fill-down or copy copies a formula to other rows, so the same calculation is repeated without retyping.
+[acc3-s1.11.4] Totals and checks: if cells B2 to B5 hold 1,200; 720; 1,680 and 600, then B6 containing =SUM(B2:B5) shows 4,200. This suits a day book total or the two columns of a trial balance.
+[acc3-s1.11.5] A cell that compares the two totals of a trial balance can show whether they agree.
+[acc3-s1.12.b] Three areas of the course work well in a spreadsheet because each is a set of formulas that depend on a few inputs.
+[acc3-s1.12.0] Depreciation schedule: columns for cost, rate and year. Straight line is =cost × rate, and reducing balance is =opening net book value × rate. Net book value = cost less accumulated depreciation.
+[acc3-s1.12.1] Example: B1 cost 10,000; B2 rate 0.2 (20%); B3 =B1*B2 shows 2,000 (year 1 straight line); B4 =B1-B3 shows 8,000. Reducing balance in year 2: =B4*B2 shows 1,600.
+[acc3-s1.12.2] Ratio table: accounts figures sit in cells and the ratios are formulas, such as current ratio = current assets ÷ current liabilities. Change a figure and the ratio updates.
+[acc3-s1.12.3] Example: B1 current assets 30,000; B2 current liabilities 20,000; B3 =B1/B2 shows 1.5, meaning 1.5 : 1.
+[acc3-s1.12.4] Cash budget: opening cash, receipts and payments, with closing cash = opening + receipts − payments. The closing cash becomes next month's opening by a cell reference.
+[acc3-s1.12.5] Example: B1 opening cash 4,000; B2 receipts 9,000; B3 payments 7,500; B4 =B1+B2-B3 shows 5,500.
+[acc3-s1.13.b] The remaining applications turn a few inputs into a finished table or graph, which updates whenever an input changes.
+[acc3-s1.13.0] Break-even table: contribution per unit = selling price − variable cost, and break-even units = fixed costs ÷ contribution per unit. A table over a range of output can be drawn as a chart.
+[acc3-s1.13.1] Example: B1 fixed costs 12,000; B2 selling price per unit 20; B3 variable cost per unit 8; B4 =B2-B3 shows contribution 12; B5 =B1/B4 shows break-even 1,000 units.
+[acc3-s1.13.2] Final accounts layout: gross profit = sales − cost of sales, and net profit = gross profit − expenses. Formulas make the statement update when a figure changes.
+[acc3-s1.13.3] Example: B1 sales 80,000; B2 cost of sales 50,000; B3 =B1-B2 shows gross profit 30,000; B4 expenses 18,000; B5 =B3-B4 shows net profit 12,000.
+[acc3-s1.13.4] Charts: a spreadsheet can draw a graph from a table, such as a break-even chart.

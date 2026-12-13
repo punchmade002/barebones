@@ -1,0 +1,192 @@
+CHAPTER acc15
+
+=== acc15-s1
+MUST-COVER ITEMS
+[acc15-s1:A1] (assumed) Stock is goods bought for resale (or made for sale) and not yet sold at the year end. Closing stock is deducted in the Trading Account and shown as a current asset in the Balance Sheet.
+[acc15-s1:A2] The rule: stock is valued at the lower of cost and net realisable value (NRV). Prudence concept: do not count a profit before it is made, and provide for a loss as soon as it is expected.
+[acc15-s1:A3] Cost = the purchase price plus the costs of bringing the stock to its present location and condition, for example carriage inwards. Selling and distribution costs (carriage outwards, advertising) are not part of cost. VAT the business can reclaim is not part of cost (assumed).
+[acc15-s1:A4] Net realisable value = the estimated selling price less any costs still to be incurred to complete the item and sell it (for example repairs, packing, commission).
+[acc15-s1:A5] Apply the rule item by item (or to each group of similar items), not to the stock as a whole: compare cost and NRV for each item, take the lower, then add up the values used. Do not offset a gain on one item against a loss on another.
+[acc15-s1:A6] Most stock is worth at least its cost, so it stays at cost. Only stock that is damaged, obsolete, out of fashion or in a falling market has an NRV below cost; it is written down to NRV. Stock is never written up above cost.
+[acc15-s1:A7] Why: valuing stock above what it can be sold for would overstate profit and the assets on the balance sheet (see the effect on profit below).
+[acc15-s1:A8] Diagram: the table "item, cost, NRV, value used" as in worked example 1, with a bold total of cost and of value used.
+[acc15-s1:F1] FIFO (first in, first out) assumes the oldest stock is sold first, so closing stock is made up of the most recent purchases and is valued at their prices. FIFO is the only method taught.
+[acc15-s1:F2] Method: first find the number of units in closing stock (opening units + units bought − units sold), then take that many units from the latest purchase backwards, valuing each layer at its own cost.
+[acc15-s1:F3] Cost of sales then uses this closing stock in the Trading Account (opening stock + purchases − closing stock).
+[acc15-s1:F4] In a period of rising prices FIFO gives a higher closing stock value, and so a higher profit, than selling the latest stock first would (assumed).
+[acc15-s1:F5] Diagram: the FIFO table "layer, units, cost each, value" as in worked example 2.
+[acc15-s1:E1] Cost of sales = opening stock + purchases − closing stock, so closing stock goes into the calculation with the opposite sign: a higher closing stock gives a lower cost of sales and a higher gross profit.
+[acc15-s1:E2] Closing stock overvalued by an amount: gross profit and net profit are overstated by that same amount; stock in the Balance Sheet, current assets, net worth and capital are overstated by the same amount.
+[acc15-s1:E3] Closing stock undervalued by an amount: gross and net profit are understated by that amount, and stock, current assets and capital are understated.
+[acc15-s1:E4] Next year: this year's closing stock is next year's opening stock. If it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount (with all else equal); the error cancels over the two years but both years' profits are wrong.
+[acc15-s1:E5] Effects of a wrong valuation on others (teacher guidelines 5.11): the tax liability (profit overstated means too much tax; understated means too little tax); the firm's standing for borrowing (a bank lends on the profit and assets shown); the share price of a company; any ratio that uses stock, current assets or net profit (for example gross profit percentage, net profit percentage, current ratio, stock turnover).
+[acc15-s1:E6] Overvaluing stock to show a better profit is misleading to owners, banks and the tax authorities; the lower-of-cost-and-NRV rule is there to prevent it.
+[acc15-s1:E7] Diagram: the before and after table in worked example 3 (closing stock, cost of sales, gross profit, net profit, stock in the Balance Sheet).
+[acc15-s1:T1] The stock-take is often done on a date other than the balance sheet date (a few days after or before). The count gives the stock at the count date, which must be adjusted to the stock at the balance sheet date.
+[acc15-s1:T2] Method: ask what happened between the two dates and put yourself at the year end. Goods that were in stock at the year end but have left by the count date (sold, returned to suppliers) are added back; goods in the count that were not in stock at the year end (bought, returned by customers) are deducted. (Count after the year end.)
+[acc15-s1:T3] All movements are adjusted at cost, not selling price. A sale given at selling price is converted to cost using the mark-up or margin given (cost = selling price ÷ 1.25 for 25% mark-up on cost).
+[acc15-s1:T4] Count before the year end: the movements run the other way round: add purchases and customers' returns between the count date and the year end, deduct sales and returns to suppliers at cost.
+[acc15-s1:T5] Add: goods sold (at cost) and goods returned to suppliers (at cost) after the year end. Less: goods bought and received, and goods returned by customers (at cost), after the year end (count after year end).
+[acc15-s1:T6] Layout: "stock per stock-take; add; less; stock at year end", as in worked example 4.
+[acc15-s1:T7] The adjusted figure is the closing stock for the Trading Account and Balance Sheet; the purchases, sales and returns in the trial balance are not changed (they already cover the whole year, the movements after the year end are not in them).
+[acc15-s1:T8] Damaged or obsolete goods found at the count are valued by the rule in A5 (lower of cost and NRV), not at cost or selling price. Goods sent on sale or return belong to the year-end adjustments notes.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Stock = Goods bought for resale (or made for sale) and not yet sold at the year end.
+KT Closing stock = The stock at the year end, deducted in the Trading Account to find cost of sales and shown as a current asset in the Balance Sheet.
+KT Cost (of stock) = The purchase price plus the costs of bringing the stock to its present location and condition, such as carriage inwards, but not selling and distribution costs.
+KT Net realisable value (NRV) = The estimated selling price of an item less any costs still to be incurred to complete it and sell it.
+KT Prudence concept = Do not count a profit before it is made, and provide for a loss as soon as it is expected; it is why stock is valued at the lower of cost and NRV.
+KT FIFO = First in, first out: the oldest stock is assumed sold first, so closing stock is valued at the prices of the most recent purchases.
+KT Cost of sales = Opening stock + purchases − closing stock.
+KT Stock-take = A physical count of the stock, often done on a date other than the balance sheet date, so the figure may need adjusting to the year end.
+KT Overvalued closing stock = A closing stock figure that is too high, which makes gross profit, net profit, current assets and capital too high by the same amount.
+FC Rule for valuing stock = Stock is valued at the lower of cost and net realisable value, item by item, and is never written up above cost.
+FC Net realisable value formula = NRV = estimated selling price − costs still to be incurred to complete and sell the item.
+FC What is not part of the cost of stock = Selling and distribution costs such as carriage outwards and advertising, and VAT the business can reclaim.
+FC FIFO: method steps = Find the closing units (opening units + units bought − units sold), then take that many units from the latest purchase backwards, valuing each layer at its own cost.
+FC Stock valuation method other than FIFO = Average cost (weighted average) is another accepted method; FIFO is the one worked through with figures.
+FC Effect of overvalued closing stock = Cost of sales is too low, so gross profit and net profit are overstated by the same amount, and stock, current assets and capital are overstated.
+FC Effect on next year's profit = This year's closing stock is next year's opening stock, so if it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount.
+FC People and figures affected by a wrong stock valuation = The tax liability, a bank deciding whether to lend, the share price of a company, and ratios using stock, current assets or net profit, such as gross profit percentage, net profit percentage, current ratio and stock turnover.
+FC Stock-take after the year end: adjustment = Start with the stock-take figure, add goods sold and goods returned to suppliers since the year end, and deduct goods bought and goods returned by customers, all at cost.
+FC Cost from a selling price with a mark-up = Cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up; with a margin, cost = selling price × (1 − margin).
+Q Closing stock by item at 31/12/2026 (sample data): item P cost 2,400, NRV 3,000; item Q cost 1,800, NRV 1,200; item R cost 5,000, NRV 5,500; item S cost 900, NRV 400. Show the value of closing stock using the lower of cost and NRV. || MODEL: Stock is valued at the lower of cost and net realisable value (NRV), item by item, and never above cost. Items P and R stay at cost because cost is lower. Items Q and S are written down to NRV, because NRV is lower. The NRV column is not added.
+| Item | Cost € | NRV € | Value used € |
+| Item P | 2,400 | 3,000 | 2,400 |
+| Item Q | 1,800 | 1,200 | 1,200 |
+| Item R | 5,000 | 5,500 | 5,000 |
+| Item S 
+Q The year end was 31/12/2026 and the stock-take on 06/01/2027 gave 36,500 at cost. Between 01/01 and 06/01: goods sold for 7,500 at selling price (mark-up 25% on cost); goods returned to a supplier cost 1,500; goods bought and received cost 2,800; goods returned by a customer, selling price 1,000 (same mark-up). Calculate stock at 31/12/2026. || MODEL: W1 Sale at cost: 7,500 ÷ 1.25 = 6,000.
+W2 Customer return at cost: 1,000 ÷ 1.25 = 800.
+W3 Add 6,000 + 1,500 = 7,500; less 2,800 + 800 = 3,600.
+| | € | € |
+| Stock per stock-take, 06/01/2027 | | 36,500 |
+| Add: goods sold, at cost (W1) | 6,000 | |
+| Add: goods returned to supplier, at cost | 1,500 | |
+| | --- | |
+| | | 7,500 |
+| Less: goods bought and received, at cost | 2,800 | |
+| Less: goods ret
+Q A firm's stated gross profit is 40,000, net profit 18,000 and closing stock 14,000. It is found that the closing stock includes goods valued at 2,000 above their NRV. (a) Show the corrected figures. (b) Explain the effect on next year's profit. (c) State one other person affected. || MODEL: (a) Stock 14,000 − 2,000 = 12,000; gross profit 40,000 − 2,000 = 38,000; net profit 18,000 − 2,000 = 16,000.
+| | As stated € | Corrected € |
+| Closing stock | 14,000 | 12,000 |
+| Gross profit | 40,000 | 38,000 |
+| Net profit | 18,000 | 16,000 |
+(b) This year's closing stock is next year's opening stock, so next year's opening stock is 2,000 too high, cost of sales is 2,000 too high and next year's
+Q Opening stock 200 units at 4 each; purchases 300 units at 5 each, then 200 units at 6 each; sales 450 units. Calculate closing stock under FIFO, and explain why prudence leads to valuing stock at the lower of cost and NRV. || MODEL: W1 Closing units: 200 + 300 + 200 − 450 = 250.
+W2 Under FIFO the oldest stock is sold first, so take 200 units at 6 and then 50 units at 5.
+| Layer | Units | Cost each € | Value € |
+| Latest purchase | 200 | 6 | 1,200 |
+| Next latest purchase | 50 | 5 | 250 |
+| | | | --- |
+| **Closing stock** | **250** | | **1,450** |
+| | | | === |
+Prudence means not counting a profit before it is made. Valuing st
+Q The financial year of Dunmore Hardware Ltd ends on 31 December 2025. A stock-take on 24 December 2025 valued stock at €30,000 at cost (sample data). Between 24 December and 31 December:
+- goods bought on credit and received cost €5,400;
+- goods sold on credit for €9,000 at selling price (the firm's margin is 20% of selling price);
+- goods returned by customers cost €600;
+- goods returned to suppliers cost €900.
+(a) Calculate the value of stock at 31 December 2025.
+(b) State the effect on that year's gross profit if the stock-take figure had been used without adjustment. || MODEL: W1 Cost of goods sold: 9,000 × (1 − 20%) = 7,200 (adjusted at cost, not selling price).
+Stock-take was before the year end, so movements after the count date run the other way: add purchases and customers' returns, deduct sales and returns to suppliers.
+(a)
+| | € | € |
+| Stock per stock-take, 24/12/2025 | | 30,000 |
+| Add: goods bought and received | 5,400 | |
+| Add: goods returned by customers | 
+
+=== acc15-s2
+MUST-COVER ITEMS
+[acc15-s2:M1] Mark-up is the gross profit as a percentage of cost (cost of sales): mark-up % = gross profit ÷ cost of sales × 100. Cost is 100%.
+[acc15-s2:M2] Margin is the gross profit as a percentage of selling price (sales): margin % = gross profit ÷ sales × 100. Sales is 100%. (Margin is the gross profit percentage.)
+[acc15-s2:M3] Same profit, different base: margin is always smaller than mark-up for the same profit, because sales is bigger than cost.
+[acc15-s2:M4] Layout: a table of cost, profit, selling price with the amount and the percentage on each basis (worked example 1).
+[acc15-s2:M5] Converting: margin = mark-up ÷ (100 + mark-up) × 100; mark-up = margin ÷ (100 − margin) × 100. Or work in a cost / profit / sales table with 100 on the base.
+[acc15-s2:M6] Common pairs (checked): mark-up 25% is margin 20%; mark-up 33⅓% is margin 25%; mark-up 50% is margin 33⅓%; mark-up 100% is margin 50%.
+[acc15-s2:M7] A firm's mark-up or margin that is out of line with the industry norm, or changes from year to year, is a cause for investigation (teacher guidelines 5.11): possible causes are errors in stock figures, theft or wastage of stock, unrecorded sales, wrong pricing or discounts, or a change in the product mix (assumed list).
+[acc15-s2:M8] Gross profit = sales − cost of sales; so cost of sales + gross profit = sales; the three always agree.
+[acc15-s2:M9] Percentages are given to one decimal place unless the question says otherwise (assumed).
+[acc15-s2:S1] With a mark-up on cost: sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100.
+[acc15-s2:S2] With a margin on sales: cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100.
+[acc15-s2:S3] Decide first which base is given (cost or sales), then which figure you know, and work from the 100%.
+[acc15-s2:S4] Trading account with missing figures: find cost of sales (opening stock + purchases − closing stock) if the parts are known, then apply the mark-up or margin to find sales and gross profit (worked example 3).
+[acc15-s2:S5] Missing purchases: purchases = cost of sales + closing stock − opening stock. Missing closing stock: closing stock = opening stock + purchases − cost of sales. Missing opening stock: opening stock = cost of sales + closing stock − purchases.
+[acc15-s2:S6] Selling price of a job or article: cost × (100 + mark-up) ÷ 100 for mark-up on cost; cost × 100 ÷ (100 − margin) for margin on selling price (as in job costing).
+[acc15-s2:S7] Diagram: trading account extract as in worked example 3.
+[acc15-s2:R1] Stock turnover is the number of times the business sells (turns over) its average stock in a year.
+[acc15-s2:R2] Formula: stock turnover = cost of sales ÷ average stock (times a year). Cost of sales, not sales.
+[acc15-s2:R3] Average stock = (opening stock + closing stock) ÷ 2. If only one figure is given, use the figure given (assumed).
+[acc15-s2:R4] Days stock is held (average age of stock) = 365 ÷ stock turnover, to the nearest day (365 days in these notes; use the number of days the question gives). Equivalent: average stock ÷ cost of sales × 365.
+[acc15-s2:R5] Importance: the higher the turnover, the better, since stock sells quickly, little money is tied up in stock, and there is less storage cost, risk of damage, theft or going out of date. A low turnover suggests overstocking, slow-moving or obsolete stock.
+[acc15-s2:R6] A very high turnover can also mean the firm runs out of stock and loses sales (assumed).
+[acc15-s2:R7] The link with mark-up and margin: a high turnover tends to go with a low mark-up or margin (many sales, small profit on each); a low turnover tends to go with a high mark-up or margin (few sales, a large profit on each). Gross profit = profit per item × items sold.
+[acc15-s2:R8] Margins come under pressure in a recession: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up (teacher guidelines 5.11).
+[acc15-s2:R9] Compare stock turnover with the previous year and with similar firms; a fall suggests stock building up or slowing sales.
+[acc15-s2:R10] Diagram: the steps table for stock turnover as in worked example 4, and the comparison of two firms as in worked example 5.
+TESTERS (key terms KT, flashcards FC, questions Q)
+KT Mark-up = Gross profit as a percentage of cost of sales: gross profit ÷ cost of sales × 100.
+KT Margin = Gross profit as a percentage of sales: gross profit ÷ sales × 100, also called the gross profit percentage.
+KT Gross profit = Sales − cost of sales.
+KT Stock turnover = The number of times a business sells its average stock in a year: cost of sales ÷ average stock.
+KT Average stock = (Opening stock + closing stock) ÷ 2.
+KT Days stock is held = The average age of stock in days: 365 ÷ stock turnover, to the nearest day.
+KT Slow-moving stock = Stock that sells slowly, which gives a low stock turnover and ties up the firm's money.
+FC Mark-up and margin: formulas = Mark-up % = gross profit ÷ cost of sales × 100; margin % = gross profit ÷ sales × 100.
+FC Converting mark-up and margin = Margin = mark-up ÷ (100 + mark-up) × 100; mark-up = margin ÷ (100 − margin) × 100.
+FC Common mark-up and margin pairs = Mark-up 25% is margin 20%; 33⅓% is 25%; 50% is 33⅓%; 100% is 50%.
+FC Sales and cost of sales from a mark-up = Sales = cost of sales × (100 + mark-up) ÷ 100; cost of sales = sales × 100 ÷ (100 + mark-up); gross profit = cost of sales × mark-up ÷ 100.
+FC Sales and cost of sales from a margin = Cost of sales = sales × (100 − margin) ÷ 100; sales = cost of sales × 100 ÷ (100 − margin); gross profit = sales × margin ÷ 100.
+FC Finding a missing stock or purchases figure = Purchases = cost of sales + closing stock − opening stock; closing stock = opening stock + purchases − cost of sales; opening stock = cost of sales + closing stock − purchases.
+FC Selling price of a job or article = Cost × (100 + mark-up) ÷ 100 for a mark-up on cost; cost × 100 ÷ (100 − margin) for a margin on selling price.
+FC Stock turnover: formula = Stock turnover (times a year) = cost of sales ÷ average stock, using cost of sales, not sales.
+FC Days stock is held: formula = 365 ÷ stock turnover, to the nearest day; a higher turnover means fewer days.
+FC Why a higher stock turnover is better = Stock sells quickly, little money is tied up in stock, and there is less storage cost and less risk of damage, theft or going out of date.
+FC Link between turnover and margin = A high turnover tends to go with a low mark-up or margin, and a low turnover with a high one; gross profit = profit per item × items sold.
+Q Goods cost 24,000 and are sold at a mark-up of 50% on cost. Show the cost, profit and selling price, and calculate the margin. || MODEL: W1 Profit = 50% × 24,000 = 12,000.
+W2 Selling price = 24,000 + 12,000 = 36,000.
+W3 Margin = 12,000 ÷ 36,000 = 33⅓%.
+| | € | % of cost (mark-up) | % of sales (margin) |
+| Cost | 24,000 | 100% | 66⅔% |
+| Profit | 12,000 | 50% | 33⅓% |
+| | --- | | |
+| **Selling price** | **36,000** | 150% | 100% |
+| | === | | |
+Q Opening stock 9,000; purchases 51,000; closing stock 12,000; the margin is 25% on sales. Prepare the Trading Account extract and find sales. || MODEL: W1 Cost of sales = 9,000 + 51,000 − 12,000 = 48,000.
+W2 Cost is 75% of sales (100% − 25% margin), so sales = 48,000 ÷ 75 × 100 = 64,000.
+W3 Gross profit = 64,000 − 48,000 = 16,000 (25% of 64,000).
+| | € | € |
+| Sales (W2) | | 64,000 |
+| Opening stock | 9,000 | |
+| Purchases | 51,000 | |
+| | --- | |
+| | 60,000 | |
+| Less closing stock | (12,000) | |
+| | --- | |
+| Less cost of sales (W1) | | 48,000 
+Q Opening stock 14,000; closing stock 22,000; cost of sales 108,000. (a) Calculate average stock, stock turnover and the days stock is held. (b) State two reasons why a higher stock turnover is better, and the link with margin. || MODEL: (a) W1 Average stock = (14,000 + 22,000) ÷ 2 = 18,000. W2 Stock turnover = 108,000 ÷ 18,000 = 6 times. W3 Days = 365 ÷ 6 = 61.
+| Step | Working | Result |
+| Average stock (W1) | (14,000 + 22,000) ÷ 2 | 18,000 |
+| Stock turnover, times (W2) | 108,000 ÷ 18,000 | 6 |
+| Days stock is held (W3) | 365 ÷ 6 | 61 |
+(b) A higher turnover is better because stock sells quickly so little money is tied up in st
+Q Sales are 120,000 at a mark-up of 20% on cost. Opening stock is 15,000 and closing stock is 25,000. Calculate purchases. || MODEL: W1 Cost of sales = 120,000 × 100 ÷ 120 = 100,000.
+W2 Purchases = cost of sales + closing stock − opening stock = 100,000 + 25,000 − 15,000 = 110,000.
+| | € | € |
+| Opening stock | 15,000 | |
+| Purchases (W2) | 110,000 | |
+| | --- | |
+| | 125,000 | |
+| Less closing stock | (25,000) | |
+| | --- | |
+| Cost of sales (W1) | | 100,000 |
+Q Two shops (sample data) each hold average stock of €15,000 for the year ended 31 December 2025.
+Shop A: cost of sales €180,000; mark-up 20% on cost.
+Shop B: cost of sales €60,000; mark-up 60% on cost.
+(a) For each shop calculate the stock turnover, the days stock is held (to the nearest day), the gross profit, the sales and the margin (to one decimal place).
+(b) Comment on the link between stock turnover and mark-up shown by the two shops.
+(c) Explain why Shop B's margin is lower than its mark-up. || MODEL: W1 Turnover = cost of sales ÷ average stock: A 180,000 ÷ 15,000 = 12; B 60,000 ÷ 15,000 = 4.
+W2 Days = 365 ÷ turnover: A 365 ÷ 12 = 30.4, so 30 days; B 365 ÷ 4 = 91.25, so 91 days.
+W3 Gross profit = cost of sales × mark-up: A 180,000 × 20% = 36,000; B 60,000 × 60% = 36,000.
+W4 Sales = cost of sales + gross profit: A 216,000; B 96,000.
+W5 Margin = gross profit ÷ sales: A 36,000 ÷ 216,000 = 16.7%; B

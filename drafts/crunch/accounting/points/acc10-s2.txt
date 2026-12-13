@@ -1,0 +1,434 @@
+TARGET acc10-s2: 2. Year-end adjustments in the final accounts
+[acc10-s2.0.b] The trial balance shows cash paid and received, but profit has to be worked out for the period the money relates to. Year-end adjustments fix that gap, and each one must show up in two places.
+[acc10-s2.0.0] The accruals concept: income and expenses belong to the period they relate to, not the period in which cash is paid or received. This is why the trial balance needs adjusting before the final accounts are drawn up.
+[acc10-s2.0.1] Every adjustment has two effects (dual aspect): one in the Trading Account or Profit and Loss Account, and one in the Balance Sheet (or in drawings and capital). If it appears in only one statement, the Balance Sheet will not balance.
+[acc10-s2.0.2] Calculate each adjusted figure in a numbered working (W1, W2 …) from the trial balance figure and the note given, then use it in the statement.
+[acc10-s2.0.3] Time apportionment: when a payment covers a period that runs past the year end, the part falling after the year end = payment × (months after the year end ÷ total months covered). It also works when the period is longer than 12 months.
+[acc10-s2.1.b] Some expenses are used this year but not yet paid, and some are paid this year but belong partly to next year. Each changes the expense in the Profit and Loss Account and adds an item to the Balance Sheet.
+[acc10-s2.1.0] An accrued expense (expense due) was used or incurred this year but is not yet paid. Expense in the Profit and Loss Account = amount paid per trial balance + amount due. The amount due is a current liability, shown among creditors due within one year, for example "wages due".
+[acc10-s2.1.1] A prepaid expense (prepayment) was paid this year for next year. Expense in the Profit and Loss Account = amount paid − amount prepaid. The prepayment is a current asset. A prepaid expense is therefore partly this year's cost and partly a current asset.
+[acc10-s2.1.2] Time apportionment example: insurance for a full year ending 3 months after the year end means 3/12 of the premium is prepaid.
+[acc10-s2.1.3] If the question also gives an accrual or prepayment brought forward from last year, it changes this year's expense: expense = paid + opening prepayment − closing prepayment + closing accrual − opening accrual. Use this only when last year's balances are given.
+[acc10-s2.1.4] Stock of stationery (or other supplies) unused at the year end: expense in the Profit and Loss Account = trial balance figure − closing stock of stationery. The closing stock of stationery is a current asset in the Balance Sheet.
+[acc10-s2.1.5] List accrued and prepaid items by name ("wages due", "insurance prepaid"), not lumped into creditors or debtors.
+[acc10-s2.2.b] The same timing idea applies to income and to loans. Income earned but not received is an asset, income received for next year is a liability, and loan interest is charged for the whole year even if it is not all paid.
+[acc10-s2.2.0] Income due (accrued income, for example commission earned but not yet received): income in the Profit and Loss Account = amount received + amount due. The amount due is a current asset.
+[acc10-s2.2.1] Income received in advance (for example rent received for next year): income in the Profit and Loss Account = amount received − amount in advance. The amount in advance is a current liability, because the business owes the tenant the use of the property.
+[acc10-s2.2.2] Loan interest for the year = loan × rate × fraction of the year the loan was held. Interest due = interest for the year − interest paid.
+[acc10-s2.2.3] The full year's interest goes in the Profit and Loss Account, below operating profit in the SEC layout, not just the amount paid. The unpaid part is a current liability, and the loan itself is shown under "financed by".
+[acc10-s2.3.b] Fixed assets wear out and lose value through use and time. Depreciation spreads that loss over the years the asset is used, and two methods are examined.
+[acc10-s2.3.0] Depreciation is the fall in value of a fixed asset through use and time. It applies to fixed assets only. A yearly charge is an expense in the Profit and Loss Account, and it is not a cash payment.
+[acc10-s2.3.1] Straight-line method: the same percentage of cost each year, so the charge is the same each year.
+[acc10-s2.3.2] Reducing balance method: a percentage of the net book value (cost − accumulated depreciation to date), so the charge falls each year.
+[acc10-s2.3.3] To distinguish the two, compare them: straight line gives an equal charge each year and the asset's book value falls evenly; reducing balance gives a larger charge early and a smaller one later.
+[acc10-s2.4.b] Once the charge is calculated, it has to go in the right place in both statements. The asset itself never leaves the cost column.
+[acc10-s2.4.0] In the Balance Sheet, accumulated depreciation = balance in the trial balance + this year's charge, and NBV = cost − accumulated depreciation. The asset stays at cost in the cost column.
+[acc10-s2.4.1] Land is not depreciated. When the question separates land from buildings, depreciate only the buildings.
+[acc10-s2.4.2] Depreciation of buildings and office equipment goes under Administration; depreciation of delivery vans goes under Selling and Distribution, as in the SEC schemes.
+[acc10-s2.4.3] The purchase of a fixed asset is not an expense; only the depreciation is. An asset bought for use goes in the Balance Sheet at cost, not in purchases, which are goods bought for resale.
+[acc10-s2.4.4] A trial balance may show an asset at its net book value with the cost given in brackets. Then accumulated depreciation to date = cost − the NBV shown, and the year's charge is added to it.
+[acc10-s2.4.5] Example (sample data): equipment, cost 30,000, shown at 21,000, gives accumulated depreciation 9,000. A charge of 10% of cost is 3,000, so new accumulated depreciation is 12,000 and NBV is 18,000.
+[acc10-s2.5.b] Some customers never pay. A debt that will not be paid is written off, and the business also sets aside an estimate for debts that may not be paid.
+[acc10-s2.5.0] A bad debt is a debt a customer will not pay. It is written off: it becomes an expense in the Profit and Loss Account and reduces debtors.
+[acc10-s2.5.1] A provision for bad debts is an estimate (a percentage of debtors) of debts that may not be paid. Write off any further bad debts first, then calculate the provision on the new, lower debtors figure.
+[acc10-s2.5.2] The Profit and Loss Account shows only the change in the provision, not the whole provision. An increase (new provision greater than the old) is an expense; a decrease is a gain. The SEC scheme listed a decrease among other operating income and an increase among Selling and Distribution expenses.
+[acc10-s2.5.3] The Balance Sheet shows debtors (after write-offs) less the whole new provision.
+[acc10-s2.5.4] Bad debts recovered: a debt written off earlier and later paid is income in the Profit and Loss Account. If the debtor pays part and agrees to pay the rest, the amount received goes to the bank and the unpaid rest goes back into debtors.
+[acc10-s2.5.5] Illustration (sample data): a debt of 2,400 was written off last year; this year the debtor pays 900 and agrees to pay the other 1,500. Bank + 900, debtors + 1,500, and bad debts recovered (income) 2,400.
+[acc10-s2.6.b] Closing stock is usually given in the question, but it may need correcting if some stock is damaged. Stock is always valued cautiously.
+[acc10-s2.6.0] Closing stock given in the question is deducted in the Trading Account and shown as a current asset.
+[acc10-s2.6.1] Stock is valued at the lower of cost and net realisable value (NRV: the selling price less the costs of selling it). If damaged stock can only be sold for less than cost, replace its cost by its NRV, so closing stock falls by the difference.
+[acc10-s2.6.2] The reason is prudence: a profit should not be recorded until a sale is made, but a loss is recognised as soon as it is expected. Stock valuation is linked to prudence in this way.
+[acc10-s2.6.3] Use FIFO (first in, first out) only for stock calculations; the closing stock figure is given in Q1.
+[acc10-s2.7.b] An owner sometimes takes stock or pays a private bill through the business. These are drawings, not business costs, and the accounts must move them out of the expenses.
+[acc10-s2.7.0] Goods the owner takes from the stock for private use: reduce purchases (or the cost of sales) by the cost of the goods and add the same amount to drawings. They are not a sale and not an expense.
+[acc10-s2.7.1] Use cost, not selling price. If the question gives the retail price and a mark-up on cost, cost = retail price ÷ (1 + mark-up). Example (sample data): retail 1,200 at cost plus 20% gives cost 1,200 ÷ 1.2 = 1,000.
+[acc10-s2.7.2] Private part of a business expense (for example private insurance): remove it from the expense in the Profit and Loss Account and add it to drawings. Work out any prepayment on the business part only, so the private part never becomes a current asset.
+[acc10-s2.7.3] The amount transferred is added to the drawings in the trial balance, and the total is deducted in "financed by".
+[acc10-s2.8.b] The bank balance in the trial balance comes from the firm's own books. A bank statement can show things the firm has not yet recorded, and these need entering.
+[acc10-s2.8.0] Items on the statement missing from the firm's books (bank charges, interest charged, direct debits, a credit transfer received) must be entered. Change the bank balance and the matching account: bank charges are an expense; a credit transfer for a debt written off earlier is bad debts recovered.
+[acc10-s2.8.1] Timing differences are already in the firm's own books and need no adjustment: a cheque issued but not yet presented, or a lodgement made but not yet on the statement. The Balance Sheet uses the corrected figure from the firm's books, not the figure on the statement.
+[acc10-s2.8.2] A corrected bank balance on the debit side is a current asset; a credit balance (overdraft) is a current liability.
+[acc10-s2.9.b] Q1 questions pile up adjustments in a list, and the easiest mistake is to miss one. Run through this checklist for every question and note the effect of each on both statements.
+[acc10-s2.9.0] Checklist, first part: (1) closing stock; (2) stock of stationery or supplies; (3) accrued expenses; (4) prepaid expenses; (5) income due; (6) income received in advance; (7) loan interest due; (8) depreciation (rate and base: cost or NBV).
+[acc10-s2.9.1] Checklist, second part: (9) bad debts to write off; (10) provision for bad debts; (11) bad debts recovered; (12) goods taken by the owner; (13) private part of an expense; (14) bank statement items; (15) any split of an expense between sections.
+[acc10-s2.9.2] Accrued expense: expense up, current liability. Prepaid expense: expense down, current asset. Income due: income up, current asset. Income in advance: income down, current liability.
+[acc10-s2.9.3] Depreciation: expense, accumulated depreciation up. Bad debt written off: expense, debtors down. Provision change: expense or gain, provision deducted from debtors.
+[acc10-s2.9.4] Closing stock: deducted in cost of sales, current asset. Goods for private use: purchases down, drawings up. Private expense: expense down, drawings up.
+[acc10-s2.10.b] Sean Kavanagh Supplies (sample data) has the year ended 31/10/2025 and ten adjustments: closing stock 22,000; wages due 1,200; private insurance 600 with business insurance covering the year to 31/01/2026; a bad debt of 1,000 and a 5% provision; depreciation; goods taken 800; loan interest; rent in advance 900; commission due 250; bank charges 120.
+[acc10-s2.10.0] W1, W9: wages 36,000 + 1,200 due = 37,200. Bank charges of 120 were not in the books, so general expenses become 5,500 + 120 = 5,620. The lodgement of 500 is a timing difference and needs no entry.
+[acc10-s2.10.1] W2: insurance 4,800 − 600 private = 4,200 business. Prepaid 4,200 × 3 ÷ 12 = 1,050, so the expense is 4,200 − 1,050 = 3,150. The 600 goes to drawings.
+[acc10-s2.10.2] W4: purchases 140,000 − 800 goods for private use = 139,200, shown as a deduction line. Cost of sales is 132,200 and gross profit 246,000 − 132,200 = 113,800.
+[acc10-s2.10.3] W5: buildings 200,000 × 2% = 4,000; van 40,000 × 20% = 8,000; equipment (24,000 − 6,000) × 10% = 1,800. Buildings and equipment are Administration; the van is Selling and Distribution.
+[acc10-s2.10.4] W6: bad debts 700 + 1,000 = 1,700. Debtors become 21,000 − 1,000 = 20,000, the provision is 20,000 × 5% = 1,000, and only the increase of 1,000 − 900 = 100 is an expense.
+[acc10-s2.10.5] W8: rent received 3,600 − 900 = 2,700; commission 2,000 + 250 = 2,250. With discount received 1,800, other income totals 6,750.
+[acc10-s2.10.6] W7: loan interest is 30,000 × 6% = 1,800 for the whole year, shown below operating profit. With 1,500 paid, 300 is due.
+[acc10-s2.10.7] Totals: expenses 51,770 + 15,800 = 67,570; 113,800 − 67,570 = 46,230; add other income 6,750 = operating profit 52,980; less interest 1,800 = net profit 51,180. W10: adding the opening balance 24,000 gives a profit and loss balance of 75,180.
+[acc10-s2.11.b] This is the Balance Sheet of Sean Kavanagh Supplies as at 31/10/2025, using the figures worked out in the Profit and Loss Account. Every adjustment appears again here: as a current asset, a current liability, accumulated depreciation or drawings.
+[acc10-s2.11.0] Fixed assets: accumulated depreciation is the old balance plus the charge from W5, giving 24,000, 24,000 and 7,800. Total cost 264,000, accumulated depreciation 55,800, NBV 208,200.
+[acc10-s2.11.1] Debtors 20,000 less the whole provision of 1,000 is 19,000. Add closing stock 22,000, insurance prepaid 1,050, commission due 250 and bank 6,680 (6,800 − 120 charges) to reach 48,980.
+[acc10-s2.11.2] Current liabilities are creditors 15,000, wages due 1,200, loan interest due 300 and rent received in advance 900. Subtracting them from current assets of 48,980 leaves net current assets of 31,580.
+[acc10-s2.11.3] Net worth here = total assets less current liabilities = 208,200 + 31,580 = 239,780.
+[acc10-s2.11.4] W3: drawings are 14,000 + 600 (private insurance) + 800 (goods) = 15,400. Capital 150,000 + profit and loss balance 75,180 = 225,180, less drawings 15,400 = 209,780.
+[acc10-s2.11.5] The owner's own stake is 209,780. A loan is owed to an outsider, so the owner's stake is the net worth line less the loan. Adding the term loan of 30,000 gives the financed-by total of 239,780, which equals net worth.
+[acc10-s2.12.b] Under exam conditions a fixed routine stops you missing adjustments and makes a missing figure easy to trace.
+[acc10-s2.12.0] 1. Read the "required" and every adjustment. 2. Number each adjustment and write its working (W1, W2 …) as you tick it off the checklist. 3. Trading Account. 4. Profit and Loss Account. 5. Balance Sheet. 6. Check that net worth equals the financed-by total.
+[acc10-s2.12.1] If the Balance Sheet does not balance, check that every adjustment appears in both statements, then drawings (including private items and goods), closing stock, the capital and profit and loss balance used, and the arithmetic.
+[acc10-s2.12.2] If time is short, move on: the schemes give marks for each correct figure, so correct lines still score.
+[acc10-s2.13.b] A correct figure still needs a label that shows where it came from. Clear presentation and numbered workings make the accounts easy to follow and easy to mark.
+[acc10-s2.13.0] Presentation: a heading with the business name, "for the year ended" or "as at" and the date; column headings (€; cost, accumulated depreciation, net book value); deductions in brackets or marked "less"; and the Administration and Selling and Distribution headings. Each heading carries a mark in the schemes.
+[acc10-s2.13.1] Show workings: a labelled working beside or after the accounts shows where a figure came from and gives marks for the method even if a figure is wrong. Where the question says "show your workings", the workings carry marks.
+[acc10-s2.14.b] Q1 is worth a large share of the paper, so it helps to know roughly how long each part should take. These times are a guide worked out from the marks, not an SEC figure.
+[acc10-s2.14.0] The paper is 3 hours for 400 marks, about 0.45 minutes per mark, so Q1 (120 marks) is about 54 minutes.
+[acc10-s2.14.1] Ordinary Level: the Trading, Profit and Loss Account (80 marks) about 36 minutes and the Balance Sheet (40 marks) about 18 minutes.
+[acc10-s2.14.2] Higher Level: the Trading, Profit and Loss Account (75 marks) about 34 minutes and the Balance Sheet (45 marks) about 20 minutes. Reading and workings are inside this time.
+[acc10-s2.14.3] The choice in Section 1: Q1 alone (120 marks), or any two of Q2–4 (60 marks each). From 2021 Q1 is (A) or (B), and the sole trader question has been Q1A.
+
+CANDIDATES acc10-s1: 1. Trading, profit and loss account and balance sheet
+[acc10-s1.0.b] A sole trader is the simplest way to run a business: one person owns it, runs it and keeps what it earns. Knowing its features explains why the accounts are drawn up the way they are.
+[acc10-s1.0.0] A sole trader is a business owned and run by one person, who supplies the capital, takes the decisions and keeps the profit.
+[acc10-s1.0.1] Liability is unlimited: the owner is personally responsible for all the debts of the business, so if the business cannot pay, the owner's private property can be used to pay the creditors (the people the business owes).
+[acc10-s1.0.2] A sole trader is the most common form of business in Ireland and covers many small businesses and farms.
+[acc10-s1.0.3] Advantages: it is easy and cheap to start, it has few legal formalities, the owner has full control, and the owner keeps all the profit because nobody else shares in it.
+[acc10-s1.0.4] Disadvantages: unlimited liability; capital is limited to the owner's savings and loans; and the business is tied to the owner, so it has no continuity after retirement or death.
+[acc10-s1.0.5] Business entity concept: the accounts record the business separately from the owner's private affairs, even though in law owner and business are one. Money or goods the owner takes out are recorded as drawings, and money the owner puts in is capital.
+[acc10-s1.0.6] Accounts are kept for two reasons: to find the profit figure, which outsiders such as the tax authorities and a bank considering a loan need (external use), and to give the owner information to run the business, such as pricing, controlling costs and comparing years (internal or management use).
+[acc10-s1.1.b] The final accounts are built from the trial balance, so the first job is to decide which statement each balance belongs in. Each of the three statements then answers a different question.
+[acc10-s1.1.0] A trial balance lists every ledger balance, debits on one side and credits on the other. The two totals agree if the double entry was correct, and the final accounts are prepared from it plus the year-end adjustments.
+[acc10-s1.1.1] Sort every item: sales, purchases, returns, stock, carriage, and the expense and gain accounts go to the Trading Account or the Profit and Loss Account; assets, liabilities, capital and drawings go to the Balance Sheet.
+[acc10-s1.1.2] The Trading Account finds gross profit; the Profit and Loss Account finds net profit; the Balance Sheet lists what the business owns and owes at one date.
+[acc10-s1.1.3] Headings: "Trading, Profit and Loss Account of [name] for the year ended [date]" and "Balance Sheet of [name] as at [date]". Use "for the year ended" for the accounts because they cover a period, and "as at" for the balance sheet because it is a single moment.
+[acc10-s1.1.4] The SEC layout is vertical, with figures in columns, deductions in brackets, a single rule above each subtotal and a double rule under a final total.
+[acc10-s1.2.b] The Trading Account looks only at buying and selling goods. It sets the cost of the goods that were sold against the sales, and the result is gross profit.
+[acc10-s1.2.0] Net sales (turnover) = sales − sales returns. Sales returns, also called returns inwards, are goods customers sent back.
+[acc10-s1.2.1] Cost of sales = opening stock + purchases − purchases returns + carriage inwards − closing stock. Purchases returns, also called returns outwards, are goods the business sent back to suppliers.
+[acc10-s1.2.2] Gross profit = net sales − cost of sales.
+[acc10-s1.2.3] Carriage inwards (the cost of delivering goods into the business) is part of the cost of getting the goods, so it goes in the Trading Account. Carriage outwards (delivery to customers) is a selling and distribution expense in the Profit and Loss Account.
+[acc10-s1.2.4] Closing stock is the stock still unsold at the year end. It is deducted in the Trading Account so only the goods actually sold are charged, and it is also a current asset in the Balance Sheet, so it appears twice.
+[acc10-s1.2.5] Returns inwards come off sales and returns outwards come off purchases. Swapping them gives wrong figures for both net sales and cost of sales.
+[acc10-s1.2.6] When a question splits an expense between sections, for example carriage between inwards and outwards or wages between the Trading Account and the Profit and Loss Account, follow the split given and put each part where it belongs.
+[acc10-s1.3.b] The Profit and Loss Account starts from gross profit and brings in the running costs and the other income of the business. What is left is net profit.
+[acc10-s1.3.0] It starts with gross profit. Expenses (the running costs of the business) are deducted, and gains (other income such as discount received, rent received and commission received) are added.
+[acc10-s1.3.1] In the SEC layout expenses are grouped under two marked headings: Administration (for example wages, general expenses, insurance, stationery, and depreciation of buildings and office equipment) and Selling and Distribution (for example advertising and depreciation of delivery vans).
+[acc10-s1.3.2] Order used in the SEC schemes: gross profit, less expenses, add gains (other operating income) = operating profit; less loan interest = net profit. A loan is owed to an outsider, so its interest is an expense and the loan itself is never part of capital.
+[acc10-s1.3.3] If the trial balance has a profit and loss balance from earlier years, add it to this year's net profit to give the profit and loss balance at the year end, shown at the foot of the account.
+[acc10-s1.3.4] Discount received and commission received are gains, not expenses, so they are added after the expenses. Discount allowed is an expense.
+[acc10-s1.3.5] Not in the Profit and Loss Account: drawings, capital, the purchase of fixed assets (only the depreciation is a cost), repayment of loans, and the VAT or PAYE/PRSI/USC balances owed, which are liabilities.
+[acc10-s1.3.6] Diagram: the vertical Trading, Profit and Loss Account laid out as in the worked example that follows.
+[acc10-s1.4.b] Ciara Doyle Trading, a retailer (sample data), has the year ended 30/06/2025. Closing stock is 14,000 and depreciation is already calculated: delivery van 3,000, equipment 2,000. Follow each step down the table.
+[acc10-s1.4.0] Net sales: sales 168,000 less sales returns 3,000 = 165,000.
+[acc10-s1.4.1] Purchases 96,000, less purchases returns 2,500, plus carriage inwards 1,500 = 95,000, the cost of getting the goods into the business.
+[acc10-s1.4.2] Adding opening stock 12,000 gives goods available for sale of 107,000. Deducting closing stock 14,000 leaves cost of sales of 93,000.
+[acc10-s1.4.3] Gross profit = 165,000 − 93,000 = 72,000.
+[acc10-s1.4.4] Administration expenses are wages 24,000, rent 6,000, electricity 3,500, insurance 2,000 and equipment depreciation 2,000, total 37,500. Selling and distribution holds the van depreciation of 3,000. Total expenses are 40,500.
+[acc10-s1.4.5] Gross profit less expenses is 72,000 − 40,500 = 31,500. Adding discount received 1,200, a gain, gives net profit of 32,700.
+[acc10-s1.4.6] Percentages (rounded to one decimal place): gross profit % = 72,000 ÷ 165,000 × 100 = 43.6%; net profit % = 32,700 ÷ 165,000 × 100 = 19.8%.
+[acc10-s1.5.b] The Balance Sheet is a snapshot of what the business owns and owes on one date. It sorts the assets by how long the business keeps them and the liabilities by when they fall due.
+[acc10-s1.5.0] The Balance Sheet lists the assets, liabilities and capital of the business at one date, and both sides must be equal: total assets less liabilities = capital.
+[acc10-s1.5.1] Fixed assets (kept for use, not for resale) are shown in three columns: cost, accumulated depreciation to date, and net book value. NBV = cost − accumulated depreciation, and accumulated depreciation is the old balance plus this year's charge.
+[acc10-s1.5.2] An intangible fixed asset such as patents is shown separately, at the figure given, above the fixed assets in the SEC schemes.
+[acc10-s1.5.3] Current assets (turned into cash within a year): closing stock, debtors, prepayments, bank (if a positive balance) and cash. Debtors are shown less the provision for bad debts.
+[acc10-s1.5.4] Current liabilities (creditors: amounts falling due within one year): creditors, VAT owed, PAYE/PRSI/USC owed, accrued expenses, a bank overdraft and interest due on loans.
+[acc10-s1.5.5] Use closing figures: closing stock, not opening stock, and this year's fixed assets including any bought during the year at cost. A balance sheet built from opening figures, or one that leaves out a new piece of equipment, is wrong.
+[acc10-s1.6.b] The bottom half of the Balance Sheet shows where the money came from. It must match the top half, which is why the Balance Sheet is also a check on the whole set of accounts.
+[acc10-s1.6.0] Net current assets (called working capital in the SEC schemes) = current assets − current liabilities.
+[acc10-s1.6.1] The net worth line = fixed assets + net current assets. It is the total of the "what the business has" half and equals the "financed by" total.
+[acc10-s1.6.2] Financed by: capital at the start of the year + net profit (+ profit and loss balance if shown) − drawings. A long-term loan (repayable after more than one year) is shown here too, as "creditors: amounts falling due after 1 year", never as capital.
+[acc10-s1.6.3] The net worth line and the financed-by total must be the same figure. If they differ there is an error, often in drawings, a missing or one-sided adjustment, or the closing stock.
+[acc10-s1.6.4] Diagram: the blank balance sheet layout below, where x stands for an amount. Learn the order of the lines.
+[acc10-s1.7.b] This is the Balance Sheet of Ciara Doyle Trading as at 30/06/2025, using the net profit of 32,700 from the Profit and Loss Account. Opening accumulated depreciation was 6,000 on the van and 4,000 on the equipment, and capital at 01/07/2024 was 40,300.
+[acc10-s1.7.0] Fixed assets: the van's accumulated depreciation is 6,000 old + 3,000 charge = 9,000, so NBV is 30,000 − 9,000 = 21,000. The equipment is 4,000 + 2,000 = 6,000, so NBV is 14,000. Totals are 50,000, 15,000 and 35,000.
+[acc10-s1.7.1] Current assets use the closing stock of 14,000, not the opening 12,000. With debtors 14,000 and bank 9,500 the total is 37,500.
+[acc10-s1.7.2] Less creditors of 10,500, net current assets are 37,500 − 10,500 = 27,000.
+[acc10-s1.7.3] Net worth = 35,000 + 27,000 = 62,000.
+[acc10-s1.7.4] Financed by: opening capital 40,300 + net profit 32,700 = 73,000, less drawings 11,000 = 62,000.
+[acc10-s1.7.5] The two figures of 62,000 agree because there is no loan, so net worth equals the owner's closing capital.
+[acc10-s1.8.b] Three different profit and worth figures come out of the final accounts, and each one answers a different question about the business.
+[acc10-s1.8.0] Gross profit is the profit made on buying and selling goods, before running expenses: net sales − cost of sales. It shows whether pricing covers the cost of the goods.
+[acc10-s1.8.1] Net profit is the profit left after all expenses are paid and gains added. It belongs to the owner and is added to capital. It shows whether the whole business is paying its way.
+[acc10-s1.8.2] Net worth is what the business is worth to its owner: assets − liabilities. With no long-term loan it equals the owner's capital at the year end.
+[acc10-s1.8.3] In the SEC layout the line headed "Net worth" is total assets less current liabilities, with any long-term loan listed under "financed by". So with a loan, the owner's own stake is the closing capital, which is the net worth line less the loan.
+[acc10-s1.8.4] Gross profit percentage = gross profit ÷ net sales × 100 and net profit percentage = net profit ÷ net sales × 100. Commenting on them belongs to the interpretation of accounts notes.
+[acc10-s1.9.b] Capital is the owner's stake in the business, and it moves up and down each year. Drawings are the main thing that reduces it, so they need careful treatment.
+[acc10-s1.9.0] Capital is the owner's investment in the business (money or assets put in), plus profits left in, less drawings.
+[acc10-s1.9.1] Drawings are money or goods the owner takes out for private use. They are not an expense, so they never go in the Profit and Loss Account; they reduce capital in the Balance Sheet.
+[acc10-s1.9.2] Capital introduced is new money or assets the owner puts in during the year. It increases capital but is not income and is not in the Profit and Loss Account. Receipts from customers are sales, not capital introduced.
+[acc10-s1.9.3] Closing capital = opening capital + net profit + capital introduced − drawings. As a capital account, the opening balance and net profit go on the credit side, and drawings and the closing balance on the debit side (table below).
+[acc10-s1.9.4] Records of drawings matter because they show how much the owner has taken out, let the true profit and the capital left in the business be found, and keep private and business money separate.
+[acc10-s1.10.b] Take the same business, but suppose the owner also put 5,000 of new money in during the year. The capital account then has an extra credit entry.
+[acc10-s1.10.0] Capital introduced of 5,000 goes on the credit side with the opening balance of 40,300 and the net profit of 32,700.
+[acc10-s1.10.1] Drawings of 11,000 go on the debit side, and the balancing figure, balance c/d, is the closing capital.
+[acc10-s1.10.2] Closing capital = 40,300 + 32,700 + 5,000 − 11,000 = 67,000.
+[acc10-s1.10.3] Each side totals 78,000, so the account balances.
+
+CANDIDATES acc4-s1: 1. Accruals and prepayments
+[acc4-s1.0.b] Bills and income don't always arrive in the year they belong to. An accrual is an expense the business owes at the year end, and income due is income it is owed. Both belong to this year even though no cash has moved.
+[acc4-s1.0.0] An accrual (also called an expense due or expense owing) is an expense that belongs to this year but has not been paid by the year end, for example electricity used in December and billed in January.
+[acc4-s1.0.1] An accrual is a liability, because the business owes it. It increases the expense charged to the Profit and Loss Account for the year, since the cost was used up this year.
+[acc4-s1.0.2] An accrual is a current liability under the creditors heading (amounts falling due within one year). It is shown apart from trade creditors, who are suppliers' invoices for goods or services bought on credit.
+[acc4-s1.0.3] An accrual is an expense the business knows it owes but has not yet been invoiced for or has not yet paid.
+[acc4-s1.0.4] Income due (income receivable, or income accrued) is income earned this year but not yet received at the year end, for example rent a tenant has not yet paid for the last month.
+[acc4-s1.0.5] Income due is an asset, because someone owes the business money. It increases the income for the year, since the income was earned this year.
+[acc4-s1.1.b] The opposite situation is paying or receiving money early. A prepayment is paid ahead of the year it covers, and income received in advance is received ahead of the year it covers. Together with accruals and income due, this gives four cases to learn.
+[acc4-s1.1.0] A prepayment (an expense prepaid, or paid in advance) is an amount paid this year for a period that falls after the year end, for example insurance paid for a year that runs past the year end.
+[acc4-s1.1.1] A prepayment is an asset, because the business has paid for a benefit it has yet to receive. It reduces the expense charged to the Profit and Loss Account, since part of the cash paid is next year's cost.
+[acc4-s1.1.2] A prepayment is not paid twice. The cash paid is simply more than the cost of this year's cover.
+[acc4-s1.1.3] Income received in advance (income prepaid) is money received this year for a period after the year end, for example rent paid by the tenant ahead of time. It is a liability, because the business still owes the service, and it reduces the income for the year.
+[acc4-s1.1.4] The four cases: expense due is a current liability; expense prepaid is a current asset; income due is a current asset; income received in advance is a current liability.
+[acc4-s1.1.5] If part of an expense, such as insurance, is the owner's private cost, only the business part is charged to the Profit and Loss Account. The private part is treated as drawings (money the owner takes out for personal use).
+[acc4-s1.2.b] The Profit and Loss Account is meant to show the true profit for the year. To do that it must follow the accruals concept rather than the cash.
+[acc4-s1.2.0] The accruals (matching) concept says income and expenses are recorded in the year they are earned or incurred, not the year the cash moves. This is why the profit shown is the true profit for the period.
+[acc4-s1.2.1] So the charge in the Profit and Loss Account is usually not the cash paid. The cash paid is adjusted for what was owed or prepaid at the start and at the end of the year.
+[acc4-s1.2.2] The opening balance for this year is the closing balance of last year, now on the opposite side to where it was carried down.
+[acc4-s1.3.b] An accrual is a known bill that has not been paid. A provision is different: it is an amount set aside for a loss or expense that the business expects but cannot yet measure exactly.
+[acc4-s1.3.0] A provision is an amount set aside, charged to the Profit and Loss Account, for an expected loss or expense whose exact amount is not known and is estimated. The provision for bad debts is an example.
+[acc4-s1.3.1] An accrual is a known expense not yet paid, while a provision is an estimate. Provisions are made because of the prudence concept: do not overstate profit or assets.
+[acc4-s1.3.2] In the Balance Sheet a provision for an asset is deducted from that asset. The provision for bad debts is deducted from debtors (customers who owe the business money). Its calculation is covered in Bad debts and the provision for bad debts.
+[acc4-s1.4.b] Every adjustment follows the same pattern. Start with the cash, remove last year's balances, then add this year's closing balances. The ledger account makes the answer the balancing figure.
+[acc4-s1.4.0] Charge = cash paid − opening accrual + closing accrual + opening prepayment − closing prepayment.
+[acc4-s1.4.1] Income earned = cash received − opening income due + closing income due + opening received in advance − closing received in advance.
+[acc4-s1.4.2] Both sides of the account must total the same. A balance c/d (carried down) becomes the balance b/d (brought down) on the opposite side next year: a closing accrual b/d is on the credit side, a closing prepayment b/d on the debit side.
+[acc4-s1.4.3] Write each adjusted figure as a workings line (W1, W2 and so on), so the method can be followed even if a figure is wrong.
+[acc4-s1.5.b] Electricity (sample data): €400 was due at the start of the year, €4,600 was paid by bank during the year, and €700 is due at the end of the year.
+[acc4-s1.5.0] W1: charge = 4,600 − 400 + 700 = 4,900.
+[acc4-s1.5.1] Debit side: the cash paid (Bank) and the closing accrual carried down (balance c/d).
+[acc4-s1.5.2] Credit side: the opening accrual brought down (balance b/d) from last year, and the Profit and Loss entry.
+[acc4-s1.5.3] The Profit and Loss entry is the balancing figure and is the true charge for the year. The €700 is then brought down on the credit side for next year, because it is still owed.
+[acc4-s1.6.b] Insurance (sample data): €600 was prepaid at the start of the year, €3,000 was paid by bank during the year, and €800 is prepaid at the end of the year.
+[acc4-s1.6.0] W1: charge = 3,000 + 600 − 800 = 2,800.
+[acc4-s1.6.1] Debit side: the opening prepayment brought down (balance b/d) with the cash paid (Bank).
+[acc4-s1.6.2] Credit side: the closing prepayment carried down (balance c/d), and the Profit and Loss entry.
+[acc4-s1.6.3] The Profit and Loss entry is the balancing figure. The €800 is then brought down on the debit side for next year, because it is an asset.
+[acc4-s1.7.b] Rent received (sample data): €300 was due from the tenant at the start of the year, €5,100 was received by bank during the year, and €500 is due at the end of the year.
+[acc4-s1.7.0] W1: income = 5,100 − 300 + 500 = 5,300.
+[acc4-s1.7.1] Credit side: the cash received (Bank) and the closing income due carried down (balance c/d).
+[acc4-s1.7.2] Debit side: the opening income due brought down (balance b/d), and the Profit and Loss transfer.
+[acc4-s1.7.3] The Profit and Loss transfer is the balancing figure and is the income for the year. The €500 is then brought down on the debit side, because it is an asset: the tenant owes it.
+[acc4-s1.8.b] Commission received (sample data): €200 was received in advance at the start of the year, €2,400 was received by bank during the year, and €350 is received in advance at the end of the year.
+[acc4-s1.8.0] W1: income = 2,400 + 200 − 350 = 2,250.
+[acc4-s1.8.1] Credit side: the opening received-in-advance balance brought down (balance b/d) and the cash received (Bank).
+[acc4-s1.8.2] Debit side: the closing received-in-advance balance carried down (balance c/d), and the Profit and Loss transfer.
+[acc4-s1.8.3] The transfer is the income for the year. The €350 is brought down on the credit side because it is a liability: the business still owes the service.
+[acc4-s1.9.b] Once each account is balanced, the adjusted figures go into the Profit and Loss Account. Sample data: gross profit €30,000, with the four figures from the examples above and wages of €9,000 (no adjustment).
+[acc4-s1.9.0] Start with gross profit, then add income at its adjusted figure: rent received €5,300 and commission received €2,250.
+[acc4-s1.9.1] Then list each expense at its adjusted charge: electricity €4,900, insurance €2,800 and wages €9,000. Expenses go on the less side.
+[acc4-s1.9.2] Income is added and expenses are deducted. Commission received is not an expense, and rent paid is not a gain.
+[acc4-s1.9.3] Net profit = 30,000 + 7,550 − 16,700 = 20,850.
+[acc4-s1.10.b] If you spot adjustments that were not allowed for, you can correct the profit directly. This also checks a Profit and Loss Account: the profit worked from the ledger accounts must equal the corrected figure.
+[acc4-s1.10.0] Start from the net profit before adjustments, then adjust for each item. An expense due reduces profit, and an expense prepaid increases profit.
+[acc4-s1.10.1] Income due increases profit, and income received in advance reduces profit.
+[acc4-s1.10.2] A difference between the two figures means an adjustment was missed or put the wrong way round.
+[acc4-s1.10.3] Each adjustment changes profit once. An accrual of €x lowers profit by €x, and the matching liability of €x appears in the Balance Sheet, so the Balance Sheet still balances.
+[acc4-s1.10.4] Sample data: net profit before adjustments €22,500, with insurance prepaid €800 and electricity due €700 not yet allowed for. Corrected profit = 22,500 + 800 − 700 = 22,600.
+[acc4-s1.11.b] Every adjustment has a Balance Sheet entry. Prepayments and income due are assets the business holds, while accruals and income received in advance are amounts it owes.
+[acc4-s1.11.0] Prepayments and income due are listed under current assets (assets expected to turn into cash within a year).
+[acc4-s1.11.1] Accruals (expenses due), income received in advance, and the amounts owing for VAT, PAYE and PRSI are listed under current liabilities (creditors: amounts falling due within one year).
+[acc4-s1.11.2] The closing balances of the VAT, PAYE and PRSI accounts are the amounts owed to (or by) Revenue, and are carried down like any other ledger balance. If the business is owed a VAT refund, it is a current asset; if it owes VAT, it is a current liability.
+[acc4-s1.11.3] VAT, PAYE and PRSI owing are current liabilities, never expenses, so VAT is not charged to the Profit and Loss Account.
+[acc4-s1.11.4] A provision for bad debts is deducted from debtors in current assets.
+[acc4-s1.11.5] Net current assets (working capital) = total current assets − total current liabilities. The adjustments are part of both totals.
+[acc4-s1.11.6] Layout: current assets (stock, debtors, prepayments, bank), then current liabilities, then net current assets. Sample data below: stock €8,000, debtors €6,000, insurance prepaid €800, bank €3,200; creditors €5,500, electricity due €700, VAT €1,100, PAYE and PRSI €900.
+
+CANDIDATES acc4-s2: 2. Bad debts and the provision for bad debts
+[acc4-s2.0.b] When a business sells on credit, it counts the sale as income straight away, but the cash may never arrive. A bad debt is the loss when that happens.
+[acc4-s2.0.0] A bad debt is an amount owed by a debtor (a customer who bought on credit) that the business does not expect to receive.
+[acc4-s2.0.1] Bad debts arise when the customer's business closes or is wound up, the customer is made bankrupt, cannot be traced, or dies without means to pay. They also arise when the customer simply refuses to pay and it is not worth the cost of pursuing.
+[acc4-s2.0.2] A bad debt reduces profit and reduces debtors. It is a loss from selling on credit, because the sale was already counted as income when it was made.
+[acc4-s2.1.b] Once a debt is known to be bad, it is written off: it is taken out of debtors and charged as an expense. This takes two entries, one to remove the debtor and one to close the Bad debts account at the year end.
+[acc4-s2.1.0] To write off a bad debt, debit the Bad debts account and credit the debtor's account. The debtor is removed from debtors.
+[acc4-s2.1.1] At the year end the Bad debts account is closed by transferring its balance to the Profit and Loss Account as an expense: credit Bad debts, debit Profit and Loss.
+[acc4-s2.1.2] If bad debts have already been written off during the year (they are in the trial balance), add the further write-off made as a year-end adjustment. The Profit and Loss charge is the total of both.
+[acc4-s2.1.3] Bad debts is a topic to practise in different settings: final accounts, control accounts and ledger entries.
+[acc4-s2.2.b] Even after known bad debts are written off, some of the remaining debtors will probably not pay. The business doesn't know which ones, so it makes an estimate instead.
+[acc4-s2.2.0] A provision for bad debts is an amount set aside, charged to the Profit and Loss Account, as a prudent estimate of future bad debts out of the debtors at the year end.
+[acc4-s2.2.1] Reason 1, prudence: assets and profit must not be overstated, so the expected loss is allowed for now.
+[acc4-s2.2.2] Reason 2, matching: the expected loss is charged to the year in which the credit sales were made, not the later year when the debt turns out to be bad.
+[acc4-s2.2.3] A bad debt is a known loss on a named debtor and is written off. A provision is an estimate on debtors as a whole and is not written off against a named debtor.
+[acc4-s2.2.4] The provision for bad debts is a ledger account of its own, separate from the Bad debts account. Don't write bad debts off against it, and don't mix them up with discount allowed or returns in, which are not bad debts.
+[acc4-s2.3.b] The provision is worked out as a percentage of debtors, but only after the bad debts have been written off. Then it is compared with last year's provision, and only the difference goes through the Profit and Loss Account.
+[acc4-s2.3.0] The provision is a percentage of debtors, applied to debtors after all bad debts have been written off. Applying it before the write-off gives the wrong debtors figure and the wrong provision.
+[acc4-s2.3.1] Steps: 1. Write off the bad debts. 2. Find debtors after the write-off. 3. Provision needed = percentage × (debtors after write-off). 4. Compare it with the opening provision.
+[acc4-s2.3.2] New provision = percentage × (debtors per trial balance − bad debts written off now).
+[acc4-s2.3.3] If the new provision is greater than the opening provision, the difference is an increase: an expense charged to the Profit and Loss Account.
+[acc4-s2.3.4] If the new provision is less than the opening provision, the difference is a decrease: a gain added in the Profit and Loss Account. It is not deducted.
+[acc4-s2.3.5] If there is no opening provision (the first year), the whole new provision is the increase.
+[acc4-s2.3.6] Only the change goes through the Profit and Loss Account, not the whole provision. The whole provision is carried in the Balance Sheet.
+[acc4-s2.4.b] Question data for the examples (sample data): debtors per the trial balance €52,000; bad debts already written off during the year €1,300; a further bad debt of €2,000 to be written off (Debtor A); opening provision €1,800; provision to be 5% of debtors after the write-off; bad debts recovered €600.
+[acc4-s2.4.0] W1: Profit and Loss charge = 1,300 + 2,000 = 3,300.
+[acc4-s2.4.1] Debit side: the amount already written off (1,300) and the further write-off now (2,000, Debtor A).
+[acc4-s2.4.2] Credit side: the total is transferred to the Profit and Loss Account as an expense.
+[acc4-s2.5.b] The provision is based on debtors after the write-off, so find that figure before working out the provision.
+[acc4-s2.5.0] W2: debtors after write-off = 52,000 − 2,000 = 50,000.
+[acc4-s2.5.1] W3: provision needed = 5% × 50,000 = 2,500.
+[acc4-s2.5.2] The write-off of Debtor A (2,000) is credited to the debtors account, which leaves a balance c/d of 50,000.
+[acc4-s2.6.b] The provision account shows last year's balance, this year's balance, and the change that goes through the Profit and Loss Account.
+[acc4-s2.6.0] W4: increase = 2,500 − 1,800 = 700.
+[acc4-s2.6.1] The opening balance b/d (1,800) is on the credit side. The closing balance c/d (2,500) is on the debit side.
+[acc4-s2.6.2] The Profit and Loss entry (700) is the balancing figure, on the credit side for an increase. Both sides total the same, and the closing balance is brought down on the credit side.
+[acc4-s2.7.b] Sometimes the new provision is smaller than the old one. Separate sample data: opening provision €3,000; new provision 4% of debtors of €50,000 after write-off = €2,000.
+[acc4-s2.7.0] W1: decrease = 3,000 − 2,000 = 1,000.
+[acc4-s2.7.1] The Profit and Loss entry (1,000) is now on the debit side, because the provision is being reduced.
+[acc4-s2.7.2] A decrease in provision is a gain: it is added to income in the Profit and Loss Account, not deducted. Only the decrease is added, not the whole provision.
+[acc4-s2.8.b] Occasionally a debtor who was written off in an earlier year pays up after all. That money is a gain, and it can be recorded in two ways that give the same result. Sample data: €600 received from a debtor written off in an earlier year.
+[acc4-s2.8.0] A bad debt recovered is money received from a debtor whose debt was written off in an earlier period.
+[acc4-s2.8.1] Method 1 (reinstate, then record the cash): debit Debtor €600 and credit Bad debts recovered €600, which reinstates the debt. Then debit Bank €600 and credit Debtor €600. Debtors are back to the same figure as before.
+[acc4-s2.8.2] Method 2 (direct): debit Bank €600 and credit Bad debts recovered €600. Both methods give the same result.
+[acc4-s2.8.3] Bad debts recovered is income (a gain). It is added in the Profit and Loss Account with other income and increases profit.
+[acc4-s2.8.4] It is not deducted from the bad debts expense, and it does not change debtors, because the debt was already written off.
+[acc4-s2.8.5] Only the amount actually recovered is taken to gain, not the whole original debt.
+[acc4-s2.9.b] Now bring the items together. This uses the bad debts of 3,300 (example 1), the provision increase of 700 (example 3) and the bad debts recovered of 600, with gross profit €40,000 and wages €12,000.
+[acc4-s2.9.0] Add the bad debts recovered to gross profit, because it is income.
+[acc4-s2.9.1] Then deduct the expenses: wages 12,000, bad debts 3,300, and the increase in provision for bad debts 700. That is 16,000 in total.
+[acc4-s2.9.2] Net profit = 40,000 + 600 − 16,000 = 24,600.
+[acc4-s2.9.3] Effect on profit: bad debts written off, down; increase in provision, down; decrease in provision, up; bad debts recovered, up.
+[acc4-s2.10.b] In the Balance Sheet, debtors are shown after the write-off, and the whole provision is deducted from them to leave net debtors. Sample data: stock €9,000, bank €4,000, debtors €50,000 and provision €2,500.
+[acc4-s2.10.0] Debtors are shown at the figure after the write-off (50,000), then the provision for bad debts is deducted: 50,000 − 2,500 = 47,500.
+[acc4-s2.10.1] The closing provision is shown in full, not just the increase or decrease.
+[acc4-s2.10.2] The provision is deducted from debtors. It is not a separate liability.
+[acc4-s2.10.3] Current assets = 9,000 + 47,500 + 4,000 = 60,500.
+
+CANDIDATES acc5-s1: 1. Depreciation methods and the ledger accounts
+[acc5-s1.0.b] A business buys machines, vehicles and buildings to use for years, and every year of use wears a little of their value away. Depreciation is the way the accounts record that loss, so each year's profit carries its fair share of the cost.
+[acc5-s1.0.0] Depreciation is the loss in value of a fixed asset over its useful economic life (the number of years the business expects to use it). The cost of the asset is spread over the years that use it, instead of falling on one year.
+[acc5-s1.0.1] Wear and tear is the physical using up of an asset through use: a machine or a vehicle wears out as it works. The marking scheme also lists extraction.
+[acc5-s1.0.2] Obsolescence is an asset becoming out of date, for example because of new technology, so that it loses value even if it still works. Passage of time is loss in value through age alone.
+[acc5-s1.0.3] A fixed asset is an item the business buys to use for many years, not to resell, so it is bought with capital expenditure. The purchase is not an expense in the year of purchase: the depreciation charge is the expense.
+[acc5-s1.0.4] The year's depreciation is an expense in the Profit and Loss Account. It is not a payment, because no cash leaves the bank when depreciation is charged. It only records that the asset has lost value, so it is never entered in the Bank Account.
+[acc5-s1.1.b] Depreciation follows a few simple principles. They explain why the charge is spread over years, why the same method is kept from year to year and why land is left out.
+[acc5-s1.1.0] The matching (accruals) concept says the cost of an asset is matched to the accounting periods that benefit from it, so each year's profit bears its share of the cost. Depreciation is this concept in practice.
+[acc5-s1.1.1] The basic principles of the appropriate standard are three: the cost is allocated over the asset's useful economic life; each year's share is an expense in that year's Profit and Loss Account; and the method and rate are applied the same way each year (consistency).
+[acc5-s1.1.2] Land is not depreciated, because it does not wear out or become obsolete and it keeps or gains value. When a figure includes land and buildings, charge depreciation on the buildings only (the question gives the land element where it matters).
+[acc5-s1.1.3] Appreciation is the opposite of depreciation: some assets, such as land and buildings, can rise in value. How an increase is recorded is covered under revaluation in the next subsection.
+[acc5-s1.1.4] Net book value (NBV) is cost minus accumulated depreciation to date. It is a book figure, not the price the asset would sell for.
+[acc5-s1.2.b] The simplest way to spread a cost is to write off the same amount every year. This is the straight line method.
+[acc5-s1.2.0] Straight line writes off the same amount each year. It spreads the depreciable amount evenly over the estimated useful life, which suggests the asset is used up at an even rate.
+[acc5-s1.2.1] It suits an asset that stays in the business for a long time and loses value slowly, such as a building.
+[acc5-s1.2.2] Where a scrap (residual) value is given, the charge = (cost − scrap value) ÷ useful life in years. Scrap value is the amount the asset is expected to sell or scrap for at the end of its life.
+[acc5-s1.2.3] Where no scrap value is given, the charge is a stated percentage of cost, for example 10% of cost per year. Straight line always uses the original cost as its base.
+[acc5-s1.3.b] Some assets lose most of their value early. The diminishing value method matches that by charging more in the first years and less later.
+[acc5-s1.3.0] A fixed percentage is applied each year to the net book value (cost minus accumulated depreciation to date), so the charge is largest in the first year and falls every year.
+[acc5-s1.3.1] The SEC schemes call it "reducing balance" and the guidelines call it "diminishing balance". It is the same method.
+[acc5-s1.3.2] It suits an asset that loses most of its value in the early years or becomes obsolete quickly, such as vehicles, computers and equipment. Few businesses use it, and the percentage is often an approximation.
+[acc5-s1.3.3] The NBV never reaches zero under this method, because each year's charge is only a percentage of what is left.
+[acc5-s1.4.b] When a question asks you to distinguish between the methods, it wants a side-by-side comparison, not two separate definitions. The two points to compare are the base and how the charge changes.
+[acc5-s1.4.0] Straight line charges the same amount each year on cost, so the NBV falls in equal steps.
+[acc5-s1.4.1] Diminishing value charges a percentage of the falling NBV, so the charge falls each year and the early years bear more of the cost.
+[acc5-s1.4.2] Straight line suits an asset that keeps its usefulness, such as a building. Diminishing value suits an asset that loses value quickly, such as a vehicle or computer.
+[acc5-s1.4.3] Write the comparison as a pair: "straight line ... whereas diminishing value ...", so each point sets one method against the other.
+[acc5-s1.5.b] The same rate gives different charges depending on the policy for the year of purchase, so the policy is read before any figure is calculated.
+[acc5-s1.5.0] The question states the policy. Either a full year's depreciation is charged in the year of purchase (and none in the year of disposal), or depreciation is charged from the date of purchase (to the date of disposal) in whole or part months.
+[acc5-s1.5.1] Part-year charge = annual charge × months ÷ 12, because only the months the asset was held are charged.
+[acc5-s1.5.2] Before calculating, find four things: the rate, whether it is on cost or on NBV, whether there is a scrap value, and the treatment of the year of purchase.
+[acc5-s1.5.3] Example (sample data): an asset costing €12,000 is bought on 01/10/2024; straight line, 10% of cost, charged from the date of purchase. W1: charge for 2024 = 12,000 × 10% × 3 ÷ 12 = 300.
+[acc5-s1.5.4] Under a full-year policy the 2024 charge for the same asset would be 12,000 × 10% = 1,200.
+[acc5-s1.6.b] A question often gives assets bought at different dates and asks for the opening provision and then the year's charge. The method is to work asset by asset and set the workings out as W1, W2 and so on.
+[acc5-s1.6.0] For each asset: annual charge = rate × cost (straight line), or rate × (cost − accumulated depreciation b/d) (diminishing value). A new asset has no accumulated depreciation, so its first charge is rate × cost on both methods.
+[acc5-s1.6.1] Work out each asset's depreciation separately for each year it has been held, under the policy stated. The total is the opening provision. Then calculate the current year's charge.
+[acc5-s1.6.2] Under a full-year policy, every asset held at the end of the year (and bought before or in the year) gets a full year's charge. Under the from-date policy a part-year asset gets months ÷ 12 of the annual charge.
+[acc5-s1.6.3] Accumulated depreciation at the end of the year = accumulated depreciation b/d + the year's charge.
+[acc5-s1.6.4] The year's charge to the Profit and Loss Account is the whole of the year's depreciation for each class of asset (machinery, equipment, buildings, vehicles).
+[acc5-s1.7.b] Depreciation uses two accounts for each class of asset. The asset account stays at cost; the provision for depreciation account collects the depreciation built up over the years.
+[acc5-s1.7.0] Asset account at cost (for example the Machinery Account): the opening balance b/d and any new asset go on the debit side; the closing balance c/d goes on the credit side. The asset is always kept at cost, so depreciation is never taken off the asset account.
+[acc5-s1.7.1] Provision for Depreciation Account: kept for each class of asset. The accumulated depreciation to date (balance b/d) and the year's charge from the Profit and Loss Account are on the credit side. The closing balance c/d is on the debit side.
+[acc5-s1.7.2] Double entry for the year's charge: debit Profit and Loss Account (expense), credit Provision for Depreciation Account. In the provision account the line is written "Profit and Loss" on the credit side.
+[acc5-s1.7.3] The balance b/d of the next year is on the credit side of the provision account, below the line.
+[acc5-s1.7.4] Dates: every line in every account carries its date, for example 01/01/2024 Balance b/d and 31/12/2024 Profit and Loss. Balance the accounts with a total on both sides and show the opening balance for the next year below the line.
+[acc5-s1.7.5] Where the question asks for more than one year, complete the accounts for each year in turn, carrying the closing balance forward.
+[acc5-s1.8.b] The year's depreciation ends up in two statements and arrives in a third. Knowing where it sits lets you check that the figures agree.
+[acc5-s1.8.0] Profit and Loss Account extract: the depreciation of each class is an expense, listed under the expenses and deducted from gross profit with the other expenses.
+[acc5-s1.8.1] Balance Sheet extract (fixed assets, vertical, three columns): Cost | Accumulated depreciation | Net book value. Each asset class is listed and the columns are added to totals.
+[acc5-s1.8.2] The cost stays in the cost column, the provision for depreciation account's closing balance is the accumulated depreciation, and NBV = cost − accumulated depreciation.
+[acc5-s1.8.3] In a trial balance the asset is shown at cost and the provision for depreciation to date is a credit balance. The year's charge is added to it to give the closing accumulated depreciation.
+[acc5-s1.8.4] Show workings: a W line for the opening provision, a W line for the year's charge, and the rate and base used, so that method marks are earned if a figure is wrong.
+[acc5-s1.9.b] Sample data: a machine costs €33,000, scrap value €3,000, useful life 5 years. The table shows the charge and the net book value (NBV) at the end of each year.
+[acc5-s1.9.0] W1: charge = (33,000 − 3,000) ÷ 5 = 6,000 each year. The scrap value is taken off first because it is not written off.
+[acc5-s1.9.1] Each year the NBV falls by the same 6,000, which is why straight line gives equal steps.
+[acc5-s1.9.2] The NBV at the end of year 5 is the scrap value, €3,000, because the whole depreciable amount has then been written off.
+[acc5-s1.10.b] Sample data: an asset costs €16,000 and is depreciated at 25% a year. The table sets the two methods side by side (SL is straight line, DV is diminishing value).
+[acc5-s1.10.0] Straight line: 25% of cost (€16,000) = 4,000 each year.
+[acc5-s1.10.1] Diminishing value takes 25% of the NBV at the start of each year. Year 1: 25% × 16,000 = 4,000, the same as straight line because a new asset has no accumulated depreciation.
+[acc5-s1.10.2] Year 2: 25% × 12,000 = 3,000. Year 3: 25% × 9,000 = 2,250. The charge falls because the NBV it is taken from is falling.
+[acc5-s1.10.3] After three years straight line has written off more (12,000 against 9,250), so diminishing value leaves the higher NBV.
+[acc5-s1.11.b] Sample data: machinery, 10% of cost per year straight line, a full year's depreciation in the year of purchase. At 01/01/2024 the machinery at cost was €50,000: machine A, bought 01/01/2021 for 30,000, and machine B, bought 01/01/2022 for 20,000. On 01/07/2024 machine C was bought for €16,000 by bank.
+[acc5-s1.11.0] The asset account stays at cost: the opening 50,000 plus the new machine C at 16,000 gives a closing balance of 66,000.
+[acc5-s1.11.1] Machine C is debited with the line "Bank" and the date of purchase, because it was paid for by bank.
+[acc5-s1.11.2] W1 opening provision: machine A 3,000 a year × 3 years (2021, 2022, 2023) = 9,000; machine B 2,000 a year × 2 years (2022, 2023) = 4,000; total at 01/01/2024 = 13,000.
+[acc5-s1.11.3] W2 charge for 2024: machine A 3,000 + machine B 2,000 + machine C 1,600 = 6,600 (10% of 66,000). Machine C gets a full year because of the policy.
+[acc5-s1.11.4] W3 closing provision = 13,000 + 6,600 = 19,600; closing NBV = 66,000 − 19,600 = 46,400.
+[acc5-s1.12.b] This is the provision account for the same machinery as the previous example. The opening balance of 13,000 and the 2024 charge of 6,600 are credits, and the closing balance is carried down as a debit.
+[acc5-s1.12.0] The 6,600 credited is the year's charge, and the matching debit is in the Profit and Loss Account as an expense.
+[acc5-s1.12.1] The closing balance of 19,600 is the accumulated depreciation, which is carried down and becomes the credit balance b/d on 01/01/2025.
+[acc5-s1.12.2] If the same business charged depreciation from the date of purchase instead, machine C's charge would be 1,600 × 6 ÷ 12 = 800, the 2024 charge 5,800, the closing provision 18,800 and the NBV 47,200.
+[acc5-s1.13.b] Sample data: equipment costing €40,000 was bought on 01/01/2023 and is depreciated at 20% of the net book value each year. At 01/01/2024 the provision for depreciation was €8,000 (20% of 40,000 for 2023).
+[acc5-s1.13.0] W1: charge for 2024 = 20% × (40,000 − 8,000) = 6,400. The base is cost less the provision b/d, not cost.
+[acc5-s1.13.1] W2: closing provision = 8,000 + 6,400 = 14,400; NBV = 40,000 − 14,400 = 25,600.
+[acc5-s1.13.2] The layout is the same as for straight line. Only the way the year's charge is calculated differs.
+[acc5-s1.14.b] Sample data: gross profit €52,000; depreciation of machinery €6,600 and of equipment €6,400 (from the two previous accounts); insurance €2,400. The depreciation of each class is listed as an expense.
+[acc5-s1.14.0] Each class of asset has its own depreciation line, so the machinery and equipment charges are shown separately.
+[acc5-s1.14.1] The expenses add to 15,400 (6,600 + 6,400 + 2,400), which is deducted from gross profit of 52,000.
+[acc5-s1.14.2] Net profit = 52,000 − 15,400 = 36,600.
+[acc5-s1.15.b] Sample data at 31/12/2024: machinery at cost 66,000, accumulated depreciation 19,600; equipment at cost 40,000, accumulated depreciation 14,400. The three columns show cost, accumulated depreciation and net book value.
+[acc5-s1.15.0] Cost stays in the cost column. The accumulated depreciation is the closing balance of each provision account.
+[acc5-s1.15.1] NBV = cost − accumulated depreciation: 66,000 − 19,600 = 46,400 for machinery and 40,000 − 14,400 = 25,600 for equipment.
+[acc5-s1.15.2] The columns are added to totals: cost 106,000, accumulated depreciation 34,000 and NBV 72,000.
+
+CANDIDATES acc15-s1: 1. Stock valuation and its effect on profit
+[acc15-s1.0.b] Closing stock is the one figure in the final accounts that has to be judged, not just copied from the books. A single rule, the lower of cost and net realisable value, decides what figure goes in, and it exists so that profit is never overstated.
+[acc15-s1.0.0] Stock is goods bought for resale (or made for sale) and not yet sold at the year end. Closing stock is deducted in the Trading Account and shown as a current asset (something the business expects to turn into cash within a year) in the Balance Sheet.
+[acc15-s1.0.1] The rule: stock is valued at the lower of cost and net realisable value (NRV). This follows the prudence concept: do not count a profit before it is made, and provide for a loss as soon as it is expected.
+[acc15-s1.0.2] Cost is the purchase price plus the costs of bringing the stock to its present location and condition, for example carriage inwards (delivery to the business). Selling and distribution costs, such as carriage outwards and advertising, and reclaimable VAT are not part of cost.
+[acc15-s1.0.3] Net realisable value (NRV) is the estimated selling price less any costs still to be incurred to complete the item and sell it, for example repairs, packing or commission.
+[acc15-s1.0.4] Apply the rule item by item (or to each group of similar items), not to the stock as a whole: compare cost and NRV for each item, take the lower, then add up the values used. Never set a gain on one item against a loss on another.
+[acc15-s1.0.5] Most stock is worth at least its cost, so it stays at cost. Only stock that is damaged, obsolete, out of fashion or in a falling market has an NRV below cost, and it must be written down to NRV, item by item. Stock is never written up above cost.
+[acc15-s1.0.6] Why: valuing stock above what it can be sold for would overstate profit and the assets on the balance sheet.
+[acc15-s1.0.7] Diagram: a table with the columns item, cost, NRV and value used, and a bold total for cost and for value used.
+[acc15-s1.1.b] This example values four products at 31/12/2025 (sample data). Product B is damaged, so its NRV is its selling price less the repair and selling cost.
+[acc15-s1.1.0] Product A cost 4,000 and is expected to sell for 5,200. Product C cost 6,000 and has an NRV of 6,900. Both stay at cost, because cost is the lower figure.
+[acc15-s1.1.1] Product B cost 3,500 and is damaged. It could be sold for 3,600, but 800 must be spent repairing and selling it, so NRV is 3,600 − 800 = 2,800. NRV is lower, so it is used.
+[acc15-s1.1.2] Product D cost 2,200, is out of fashion and has an NRV of 500, so it is written down to 500.
+[acc15-s1.1.3] Closing stock is 13,300, not the total cost of 15,700. The write-down is 15,700 − 13,300 = 2,400.
+[acc15-s1.1.4] The NRV column is not added: it is only used to pick the lower figure for each item.
+[acc15-s1.2.b] When the same goods were bought at different prices, you need a rule for which units are left. FIFO (first in, first out) is the method used for this.
+[acc15-s1.2.0] FIFO assumes the oldest stock is sold first, so closing stock is made up of the most recent purchases and is valued at their prices.
+[acc15-s1.2.1] Step 1: find the units in closing stock: opening units + units bought − units sold.
+[acc15-s1.2.2] Step 2: take that many units from the latest purchase backwards, valuing each layer at its own cost. Work out the units first, because valuing before you know the units leads to FIFO being misapplied.
+[acc15-s1.2.3] Cost of sales in the Trading Account then uses this closing stock: opening stock + purchases − closing stock.
+[acc15-s1.2.4] In a period of rising prices FIFO gives a higher closing stock value, and so a higher profit, than selling the latest stock first would.
+[acc15-s1.2.5] Average cost (weighted average) is the other method the exam accepts when asked for a method other than FIFO. FIFO is the one worked through with figures.
+[acc15-s1.2.6] Diagram: a FIFO table with the columns layer, units, cost each and value, with a bold total of units and value.
+[acc15-s1.3.b] A business had opening stock of 100 units at 5 each. It bought 200 units at 6 each, later bought 150 units at 7 each, and sold 280 units in the year (sample data).
+[acc15-s1.3.0] W1 Closing units = 100 + 200 + 150 − 280 = 170.
+[acc15-s1.3.1] W2 Take the latest purchase first: all 150 units at 7 each, which is 1,050.
+[acc15-s1.3.2] W3 The other 20 units come from the batch bought at 6, because the 100 opening units and the first 180 units of that batch were sold. 20 × 6 = 120.
+[acc15-s1.3.3] Closing stock is 1,050 + 120 = 1,170.
+[acc15-s1.4.b] Closing stock is deducted in working out cost of sales, so a mistake in it flows straight into profit. It also appears in the Balance Sheet, so the same mistake is made twice.
+[acc15-s1.4.0] Cost of sales = opening stock + purchases − closing stock. Closing stock goes in with the opposite sign, so a higher closing stock gives a lower cost of sales and a higher gross profit.
+[acc15-s1.4.1] Closing stock overvalued by an amount: gross profit and net profit are overstated by that same amount, and stock in the Balance Sheet, current assets, net worth and capital are overstated by the same amount.
+[acc15-s1.4.2] Closing stock undervalued by an amount: gross profit and net profit are understated by that amount, and stock, current assets and capital are understated.
+[acc15-s1.4.3] Next year: this year's closing stock is next year's opening stock. If it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount, all else equal. The error cancels over the two years, but both years' profits are wrong.
+[acc15-s1.4.4] Others affected: the tax liability (profit overstated means too much tax, understated too little); the firm's standing for borrowing, because a bank lends on the profit and assets shown; and a company's share price.
+[acc15-s1.4.5] Any ratio that uses stock, current assets or net profit is also wrong, such as gross profit percentage, net profit percentage, current ratio and stock turnover.
+[acc15-s1.4.6] Overvaluing stock to show a better profit misleads owners, banks and the tax authorities. The lower-of-cost-and-NRV rule is there to prevent it.
+[acc15-s1.4.7] Diagram: a before and after table showing closing stock, cost of sales, gross profit, net profit and stock in the Balance Sheet.
+[acc15-s1.5.b] Opening stock is 10,000 and purchases are 70,000 (sample data). The correct closing stock is 15,000, but the business valued it at 18,000 because damaged goods which cost 5,000 and could be sold for only 2,000 were left in at cost, an overvaluation of 3,000.
+[acc15-s1.5.0] Goods available for sale are the same in both columns: 10,000 + 70,000 = 80,000.
+[acc15-s1.5.1] The correct cost of sales is 80,000 − 15,000 = 65,000.
+[acc15-s1.5.2] With the overvalued closing stock, cost of sales is 80,000 − 18,000 = 62,000, which is 3,000 too low.
+[acc15-s1.6.b] Sales are 120,000 and expenses are 25,000 (sample data). The cost of sales figures come from the correct and overvalued columns just worked out.
+[acc15-s1.6.0] Gross profit is overstated by 3,000 (58,000 against 55,000), and net profit is overstated by 3,000 (33,000 against 30,000).
+[acc15-s1.6.1] Stock in the Balance Sheet is overstated by 3,000 (18,000 against 15,000), so net worth and capital are overstated by 3,000.
+[acc15-s1.6.2] Next year the opening stock would be 18,000 instead of 15,000, so next year's cost of sales is 3,000 too high and next year's profit is 3,000 too low.
+[acc15-s1.7.b] A stock-take is often done a few days after (or before) the balance sheet date. The count gives the stock on the count date, so it must be adjusted back to the stock on the balance sheet date.
+[acc15-s1.7.0] Ask what happened between the two dates, and put yourself at the year end. Goods that were in stock at the year end but have left by the count date (sold, or returned to suppliers) are added back.
+[acc15-s1.7.1] Goods in the count that were not in stock at the year end (bought, or returned by customers) are deducted. This is the method when the count is after the year end.
+[acc15-s1.7.2] So, for a count after the year end: add goods sold (at cost) and goods returned to suppliers (at cost); less goods bought and received, and goods returned by customers (at cost).
+[acc15-s1.7.3] If the count is before the year end, the movements run the other way round: add purchases and customers' returns between the count date and the year end, and deduct sales and returns to suppliers, at cost.
+[acc15-s1.7.4] All movements are adjusted at cost, not selling price. Convert a sale to cost using the mark-up given: cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up.
+[acc15-s1.7.5] With a margin given instead, cost = selling price × (1 − margin).
+[acc15-s1.7.6] Layout: stock per stock-take; add; less; stock at year end. The adjusted figure is the closing stock for the Trading Account and Balance Sheet. The trial balance's purchases, sales and returns are not changed: they already cover the whole year.
+[acc15-s1.7.7] Damaged or obsolete goods found at the count are valued by the lower of cost and NRV rule, not at cost or selling price.
+[acc15-s1.8.b] The year end is 31/12/2025 and the stock-take on 07/01/2026 gave 48,000 at cost (sample data). Between 01/01/2026 and 07/01/2026, goods were sold on credit for 6,250 at selling price (mark-up 25% on cost, so cost 6,250 ÷ 1.25 = 5,000), goods bought on credit and received on 03/01/2026 cost 4,200, goods returned to the supplier on 04/01/2026 cost 1,100, and goods returned by a customer on 05/01/2026 cost 750.
+[acc15-s1.8.0] The sale goes in at cost, 5,000, not at selling price, 6,250.
+[acc15-s1.8.1] Add back the goods sold (5,000) and the goods returned to the supplier (1,100): they were in stock at the year end but had gone by the count. The total added is 6,100.
+[acc15-s1.8.2] Deduct the goods bought and received (4,200) and the goods returned by the customer (750): they were not in stock at the year end. The total deducted is 4,950.
+[acc15-s1.8.3] Check: 48,000 + 6,100 − 4,950 = 49,150.

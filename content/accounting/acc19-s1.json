@@ -330,7 +330,17 @@
     { "term": "Household share of a mixed expense", "definition": "Only the farm share is charged in the general profit and loss account; the household share is a drawing and goes to the drawings account." },
     { "term": "Depreciation base for buildings", "definition": "Land is not depreciated; where land and buildings at cost and land at cost are given, buildings cost is the difference." },
     { "term": "Capital formulas", "definition": "Capital = total assets − total liabilities; closing capital = opening capital + net profit − drawings." },
-    { "term": "Balancing check for the farm balance sheet", "definition": "Total net assets = capital + any long-term loan." }
+    { "term": "Balancing check for the farm balance sheet", "definition": "Total net assets = capital + any long-term loan." },
+    {"term": "Accounts prepared by a farmer with only one enterprise", "definition": "An ordinary trading and profit and loss account, as for any business, then a balance sheet. The enterprise analysis step is needed only when there are two or more enterprises."},
+    {"term": "Where analysis column totals of the cash book are used", "definition": "The totals of the analysis columns are the figures used in the enterprise analysis accounts; shared totals are divided as the question instructs."},
+    {"term": "Where closing stock appears in the farm balance sheet; what opening stock is", "definition": "Closing stock is a current asset in the balance sheet. Opening stock is the closing stock of the year before."},
+    {"term": "Effects of a wrong closing stock", "definition": "It changes profit, the balance sheet and next year's opening stock figure. Cost of sales, gross profit, net profit, tax liability, ratios and the amount the farmer may borrow are also affected."},
+    {"term": "Depreciation base for machinery bought during the year (2024 HL)", "definition": "Machinery bought during the year is depreciated for the full year at the rate on its cost, so the base is opening cost plus additions. Follow the question's instruction where given."},
+    {"term": "What Ordinary Level farm questions give for the balance sheet", "definition": "A list of assets and liabilities (land, farm buildings, machinery at cost, livestock value, bank, electricity due, wages due). Use the values as given."},
+    {"term": "Treatment of a loss in one enterprise", "definition": "A loss in one enterprise is deducted from the other enterprise's profit."},
+    {"term": "Layout of the vertical farm balance sheet", "definition": "Fixed assets, current assets, current liabilities, net current assets (working capital), total net assets, financed by capital (and any long-term loan)."},
+    {"term": "Drawings in the trial balance route (Ordinary Level)", "definition": "Drawings = drawings of cash plus produce used by the family. The trial balance gives stocks, purchases, sales and cash drawings; enterprise accounts give the gross profits."},
+    {"term": "Loan interest due at the year end", "definition": "The full year's interest is the expense (paid plus due). The amount due is a current liability."}
   ],
   "questions": [
     {

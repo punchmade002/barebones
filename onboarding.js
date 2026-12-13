@@ -51,7 +51,7 @@
   ];
 
   // The subjects with full study tools (flashcards, notes, exam questions); the tour runs on one of these.
-  const TOUR_SUBJECTS = ["biology", "chemistry", "maths", "geography", "business", "history", "pe", "home-economics"];
+  const TOUR_SUBJECTS = ["biology", "chemistry", "maths", "geography", "business", "history", "pe", "home-economics", "accounting"];
 
   function icon(name, extraClass = "") {
     const body = OB_ICONS[name] || (typeof ICONS !== "undefined" && ICONS[name]) || OB_ICONS.book;

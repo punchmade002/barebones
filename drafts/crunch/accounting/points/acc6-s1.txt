@@ -1,0 +1,201 @@
+TARGET acc6-s1: 1. Bank reconciliation
+[acc6-s1.0.b] A firm keeps its own record of its current account, the Bank Account in the cash book. The bank keeps another, the Bank Statement. They describe the same money, so they should agree, but on a given date they usually do not, and a bank reconciliation statement explains why.
+[acc6-s1.0.0] The bank statement is the bank's record of the firm's current account. The Bank Account in the cash book is the firm's own record of the same money. Because both describe one account they should match, yet on a given date they usually do not.
+[acc6-s1.0.1] The statement is written from the bank's point of view: the bank owes the firm the money in the account. So a credit on the statement is money paid in (a credit balance means the firm has money in the account) and a debit is money paid out.
+[acc6-s1.0.2] In the firm's cash book it is the other way round: money in is on the debit side and money out is on the credit side. So a credit on the statement matches a debit in the Bank Account. Do not mix the two.
+[acc6-s1.0.3] Timing: the firm records a cheque when it writes it and a lodgement when it makes it, but the bank waits until the cheque is presented or the lodgement is processed.
+[acc6-s1.0.4] So a cheque drawn not yet cashed (an unpresented cheque) and a lodgement not yet credited are in the cash book but not yet on the statement.
+[acc6-s1.0.5] Omission: the bank records some items the firm did not know about until it saw the statement, so the firm has not entered them. Examples are interest received, bank charges, standing orders, direct debits, credit transfers, dishonoured cheques, dividends and interest received direct into the account, and cheque-book charges.
+[acc6-s1.0.6] Error: the firm may have made an error in the cash book (an addition, a subtraction, an omission or a wrong entry such as a transposed figure, meaning digits swapped). The bank may also make an error, for example entering an item to the wrong customer's account.
+[acc6-s1.0.7] A reconciliation statement explains the difference between the two balances item by item. It checks that neither side has made an error, finds items still to enter in the cash book, and confirms the true cash position. It is done regularly, usually monthly, or at the year end.
+[acc6-s1.1.b] To find out why the two balances differ, you compare the records line by line. Whatever is left unmatched is the explanation, so sorting the leftovers correctly decides whether every later step is right.
+[acc6-s1.1.0] Compare the opening balances first: they should agree. Then tick each cheque in the statement's debit (payments) column against the matching entry on the credit side of the cash book.
+[acc6-s1.1.1] Tick each lodgement in the statement's credit column against the matching entry on the debit side of the cash book. The statement's credit column matches the cash book's debit side, and its debit column matches the cash book's credit side.
+[acc6-s1.1.2] Cheques appear on the statement with their numbers, so match number to number and amount to amount. This is the quickest way to spot a cheque that has not been presented.
+[acc6-s1.1.3] Items left unticked in the cash book (not on the statement) are cheques drawn not yet cashed and lodgements not yet credited.
+[acc6-s1.1.4] Items left unticked on the statement (not in the cash book) are interest, charges, standing orders, direct debits, credit transfers, dishonoured cheques, dividends received, and any item the firm omitted or entered wrongly.
+[acc6-s1.1.5] An error shows as a ticked item whose two figures differ, for example the same cheque with a different amount in each record.
+[acc6-s1.1.6] Write the unticked items in two lists, each with its amount: cash book not on statement, and statement not in cash book. Sorting them first stops items going into the wrong place in the next two steps.
+[acc6-s1.2.b] Mullen Hardware is a sole trader. The cash book for January shows balance b/d 4,800, lodgements of 6,200, 3,900 and 2,500, and six cheques numbered 200201 to 200206, so the cash book balance on 31 January is 10,650 (debit). All figures are sample data.
+[acc6-s1.2.0] W1: the cash book balance is 17,400 − 6,750 = 10,650 (debit). The cash book's lodgements, including b/d, total 17,400 and its six cheques total 6,750.
+[acc6-s1.2.1] W2: after ticking against the statement, cheques 200205 and 200206 have not been presented, so they are on the cash book but not the statement.
+[acc6-s1.2.2] W3: the lodgement of 28 January has not been credited by the bank yet, so it is also in the cash book only.
+[acc6-s1.2.3] These three items are the content of the reconciliation statement, because the bank has not yet recorded them. They are not entered in the bank account, because the cash book already has them.
+[acc6-s1.3.b] The January statement for Mullen Hardware shows the items below that the firm had not entered. The M. Hayes cheque was part of the 9 January lodgement. All figures are sample data.
+[acc6-s1.3.0] The statement opens at 4,800 and closes at 8,470 (credit balance). The other items on it, such as 7 Jan cheque 200201 1,100, were ticked off against the cash book.
+[acc6-s1.3.1] The first four items are money in or out that the firm did not know about. They are entered in the bank account.
+[acc6-s1.3.2] The bank error is a debit of 360 that the bank entered to this account instead of another customer's account. It is explained in the reconciliation statement, not entered in the bank account.
+[acc6-s1.4.b] The updated bank account (also called the adjusted bank account or adjusted cash book) starts from the cash book balance and is corrected for every item the firm has not yet recorded. It decides which side each item goes on, and the sides are the reverse of the statement's.
+[acc6-s1.4.0] Start from the balance on the cash book, the opening balance b/d. Then correct it for every item on the statement the firm has not recorded, and for the firm's own errors.
+[acc6-s1.4.1] Debit side (money in the firm had not recorded): interest received, dividends received direct, credit transfers received (for example a customer paying direct), and direct lodgements.
+[acc6-s1.4.2] Credit side (money out the firm had not recorded): bank charges, standing orders, direct debits, cheque-book charges, bank interest charged, and a dishonoured cheque.
+[acc6-s1.4.3] A standing order is a fixed amount paid at set dates on the firm's instruction. A direct debit is a payment taken by the payee under the firm's authority. Once the statement shows them, both are credit-side items.
+[acc6-s1.4.4] A dishonoured cheque is a cheque the firm received and lodged that the bank would not pay, because the drawer's account lacked funds. The bank takes the money back, so the statement shows a debit and the firm credits the bank account with the amount.
+[acc6-s1.4.5] Interest received is a debit in the bank account (a credit on the statement), because it is money in. It is not a charge.
+[acc6-s1.4.6] Unpresented cheques and lodgements not yet credited are not entered, because they are already in the cash book. They appear only in the reconciliation statement.
+[acc6-s1.5.b] Errors are treated differently depending on who made them. The firm's own mistakes are corrected in the bank account, while a bank error is left out of it, because the firm's record is right.
+[acc6-s1.5.0] Errors by the business are corrected in the updated bank account. If the cash book shows too small a payment (a cheque entered at less than its true amount), the difference is a further credit. If it shows too large a payment, the difference is a debit.
+[acc6-s1.5.1] An omitted lodgement or payment is entered. A figure entered with digits transposed is corrected by the difference between the right and wrong figures.
+[acc6-s1.5.2] Errors by the bank are not entered in the bank account, because the firm's record is correct. They are dealt with only in the reconciliation statement. Never put the firm's own error in the reconciliation statement either.
+[acc6-s1.5.3] Balance the updated account like any ledger account: the totals of the two sides are equal, the balancing figure (balance c/d) is the adjusted cash book balance, and the balance b/d for the next period is brought down below the totals.
+[acc6-s1.5.4] Show a date against every line.
+[acc6-s1.5.5] If the credit side is larger, the account has a credit balance, which is an overdraft (the firm owes the bank). The adjusted balance is then a credit balance b/d.
+[acc6-s1.6.b] Using the Mullen Hardware data, the firm enters the items it had not recorded. The bank error and the two timing items (unpresented cheques and the lodgement not yet credited) are not entered. All figures are sample data.
+[acc6-s1.6.0] W1: adjusted balance = 10,650 + 150 (interest) − 480 (dishonoured cheque) − 70 (charges) − 120 (direct debit) = 10,130.
+[acc6-s1.6.1] Interest received of 150 is on the debit side, because it is money in. The dishonoured cheque, bank charges and direct debit are on the credit side, because they are money out.
+[acc6-s1.6.2] Each side totals 10,800, and the balance c/d of 10,130 is brought down as the balance b/d on 1 February.
+[acc6-s1.7.b] Quay Printing finds that its own cash book is wrong as well as missing some statement items. A cheque for 450 was entered as 540, so the cash book shows 90 too much going out. All figures are sample data.
+[acc6-s1.7.0] The cash book balance on 30 June is 3,200 (debit). The statement shows items not yet in the cash book: a credit transfer from T. Lane of 600 (money in), bank charges of 45 and a direct debit for insurance of 130.
+[acc6-s1.7.1] W1: correction for the error = 540 − 450 = 90. The cash book showed too much going out, so the difference is added on the debit side.
+[acc6-s1.7.2] W2: adjusted balance = 3,200 + 600 + 90 − 45 − 130 = 3,715.
+[acc6-s1.7.3] The error is the firm's own, so it is corrected in the bank account and does not appear in the reconciliation statement.
+[acc6-s1.8.b] The reconciliation statement bridges the two balances using only the items that explain the gap. Choosing the right items and the right starting figure is where most mistakes happen.
+[acc6-s1.8.0] The statement contains only items the bank has not yet recorded, or has recorded wrongly: cheques drawn not yet cashed, lodgements not yet credited, and bank errors.
+[acc6-s1.8.1] Items on the statement that the firm had not recorded (interest, charges, standing orders, direct debits, dishonoured cheques) were already dealt with in the updated bank account. They never appear in the reconciliation statement.
+[acc6-s1.8.2] There are two accepted starting points. Either start from the adjusted cash book balance and end at the statement balance, or start from the statement balance and end at the adjusted cash book balance.
+[acc6-s1.8.3] The starting figure is the closing balance of the adjusted bank account (or the closing balance of the bank statement). It is not the opening balance of either record and not the unadjusted cash book balance.
+[acc6-s1.8.4] The final figure must equal the other balance exactly. If it does not, there is an error somewhere.
+[acc6-s1.8.5] Show the workings: if the right items are in the right place, they can be followed and checked even when the final total is wrong.
+[acc6-s1.9.b] Each item is added or deducted depending on which balance you start from. The signs reverse when you start from the other balance, so check your result against the balance on the other record.
+[acc6-s1.9.0] Starting from the adjusted cash book balance: add cheques drawn not yet cashed, deduct lodgements not yet credited, and adjust for bank errors. The result is the statement balance.
+[acc6-s1.9.1] Starting from the statement balance: add lodgements not yet credited, deduct cheques drawn not yet cashed, and adjust for bank errors. The result is the adjusted cash book balance. These are the same items with the opposite signs.
+[acc6-s1.9.2] Starting from the statement balance, a bank error that took money from the firm's account wrongly is added back, and one that increased the balance wrongly is deducted.
+[acc6-s1.9.3] Starting from the adjusted cash book balance, the opposite sign is used: a wrongful debit is deducted and a wrongful credit is added. Enter the error at its correct amount, with a short description.
+[acc6-s1.9.4] Name each cheque (number and payee) and each lodgement, and show subtotals. Label the first line "Balance as per adjusted bank account (cash book)" or "Balance as per bank statement", and the last line with the other balance.
+[acc6-s1.9.5] Check two things: the final figure equals the other balance, and the adjusted cash book balance equals the balance c/d in the updated bank account. Agreeing both is the proof the work is right.
+[acc6-s1.9.6] The Balance Sheet uses the adjusted cash book balance, because it is the true position once all items are recorded. The statement balance is not used, because it leaves out the unpresented cheques and the lodgements not yet credited.
+[acc6-s1.10.b] Using the Mullen Hardware data, the statement bridges the adjusted balance of 10,130 to the statement balance of 8,470. The items are cheques 200205 K. Moore 940 and 200206 electricity 260 not yet cashed, a lodgement of 2,500 not yet credited, and a bank error of 360. All figures are sample data.
+[acc6-s1.10.0] W1: 10,130 + 1,200 = 11,330. The two cheques not yet cashed are added, because they are still to leave the bank.
+[acc6-s1.10.1] W2: 11,330 − 2,500 = 8,830. The lodgement not yet credited is deducted, because the bank has not added it yet.
+[acc6-s1.10.2] W3: 8,830 − 360 = 8,470. The bank took 360 out of the firm's account that belonged to another customer, so starting from the cash book it is deducted. The result equals the statement balance.
+[acc6-s1.11.b] The same items bridge the other way, from the statement balance of 8,470 to the adjusted cash book balance. Every sign is the opposite of the first direction. All figures are sample data.
+[acc6-s1.11.0] W1: 8,470 + 2,500 = 10,970. The lodgement not yet credited is added, because it will raise the bank's figure.
+[acc6-s1.11.1] W2: 10,970 − 1,200 = 9,770. The cheques not yet cashed are deducted, because they will reduce the bank's figure.
+[acc6-s1.11.2] W3: 9,770 + 360 = 10,130. The bank error is added back, because the bank took out too much. The result equals the adjusted cash book balance in worked example 2.
+[acc6-s1.12.b] A balance can be an overdraft, meaning the firm owes the bank. An overdraft behaves like a negative number, and the same adding and deducting rules apply.
+[acc6-s1.12.0] An overdraft is a credit balance in the cash book and a debit balance on the statement.
+[acc6-s1.12.1] Show an overdraft in brackets, as a negative, and write "overdraft" next to each such balance. Then add and deduct as normal.
+[acc6-s1.12.2] Worked example 5 (Hill Textiles, sample data): the adjusted bank account is overdrawn by 600 and the statement also shows an overdraft. Items: lodgement not yet credited 1,500; cheque 100312 drawn not yet cashed 900.
+[acc6-s1.12.3] W1: starting from the cash book, (600) + 900 = 300. W2: 300 − 1,500 = (1,200). The statement balance is an overdraft of 1,200.
+[acc6-s1.13.b] Beyond matching two numbers, the reconciliation tells the business something about its position and its controls. Higher Level asks you to show you understand that information.
+[acc6-s1.13.0] (Higher Level) It shows the true cash position: the adjusted balance, not the statement balance, is what the business really has (or owes) in the bank.
+[acc6-s1.13.1] (Higher Level) It reveals items the business has not recorded (charges, interest, standing orders, direct debits, credit transfers, dishonoured cheques), so it shows that profit and balance sheet figures must be adjusted.
+[acc6-s1.13.2] (Higher Level) It reveals errors by the bank and by the business, which can be queried with the bank or corrected in the books.
+[acc6-s1.13.3] (Higher Level) It shows how much of the money the firm thinks it has is committed to cheques not yet cleared, and how much income is not yet in the bank. It shows whether the delay is normal or too long.
+[acc6-s1.13.4] (Higher Level) A dishonoured cheque shows a customer who could not pay, so the firm may chase the debt and review the credit it gives that customer.
+[acc6-s1.13.5] (Higher Level) A reconciliation is a control against error and possible fraud. An entry the firm cannot explain, such as a payment it did not make, is investigated, and differences the tick-off cannot explain are a warning sign.
+[acc6-s1.14.b] A written comment states what the figures show and what the business should do about it. It names the figures, so it is built from the reconciliation you have just done.
+[acc6-s1.14.0] (Higher Level) A good comment states what the figures show and what the business should do: enter the unrecorded items, query the bank error, and watch the cash position when cheques are presented.
+[acc6-s1.14.1] (Higher Level) Model comment, sample data (Mullen Hardware, 31 January): the true bank balance is 10,130, not the 10,650 in the cash book and not the 8,470 on the statement.
+[acc6-s1.14.2] (Higher Level) The cash book balance was too high by 520 net, because a dishonoured cheque of 480, charges of 70 and a direct debit of 120 (670 in all) had not been entered, against interest of 150 received.
+[acc6-s1.14.3] (Higher Level) The statement balance is lower than the true balance mainly because the lodgement of 2,500 on 28 January is not yet credited, and because 360 was taken from the account in error. The firm should ask the bank to correct it.
+[acc6-s1.14.4] (Higher Level) The cheques of 1,200 not yet cashed are still to be paid out of the true balance of 10,130, so the firm cannot spend all of it.
+[acc6-s1.14.5] (Higher Level) The dishonoured cheque of 480 means a customer has not paid, so the firm should contact M. Hayes. If the 2,500 lodgement does not appear on the next statement, the firm should query it.
+
+CANDIDATES acc3-s1: 1. Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)
+[acc3-s1.0.b] Every business needs a written (or computer) record of everything it buys, sells, pays and receives. Without it nobody could say how the business is doing, so the final accounts could not be prepared.
+[acc3-s1.0.0] Accounting records are the written or computer record of every transaction of a business. A business needs them to know its profit or loss, and to know what it owns (assets) and what it owes (liabilities).
+[acc3-s1.0.1] The records also let the business calculate and pay tax correctly, control its money and stock, and make decisions, such as whether it can afford to buy new equipment.
+[acc3-s1.0.2] Without records the final accounts cannot be prepared, so the people who use accounts (the owner, the bank, Revenue and others) have nothing reliable to rely on.
+[acc3-s1.0.3] Drawings (money or goods the owner takes out for private use) must be recorded. Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure.
+[acc3-s1.1.b] Accounting follows the same six steps for every transaction, from the paper that proves it happened to the interpretation of the final accounts. Knowing the order shows where each book fits.
+[acc3-s1.1.0] 1. A transaction happens and a source document (the first written evidence of it) is sent or received.
+[acc3-s1.1.1] 2. The transaction is entered in a book of first entry: a day book, the journal or the cash book.
+[acc3-s1.1.2] 3. The entries are posted (copied) to the ledger accounts.
+[acc3-s1.1.3] 4. The accounts are balanced and a trial balance is extracted.
+[acc3-s1.1.4] 5. The final accounts are prepared: the Trading, Profit and Loss Account and the Balance Sheet.
+[acc3-s1.1.5] 6. The final accounts are interpreted, so the owner and other users can judge how the business is doing.
+[acc3-s1.1.6] Diagram: a flow chart of six boxes joined by arrows, from Source document to Book of first entry to Ledger to Trial balance to Final accounts to Interpretation.
+[acc3-s1.2.b] A source document is the paper that proves a transaction happened. Each entry in the books is made from one, so it is the starting point of every record.
+[acc3-s1.2.0] A source document is the first written evidence of a transaction. The entry in the books is made from it, and it is kept as proof.
+[acc3-s1.2.1] An invoice is sent by the seller to the buyer when goods are sold on credit. It shows the goods, quantity, price, any trade discount and VAT, and the amount due. It is a sales invoice to the seller and a purchase invoice to the buyer.
+[acc3-s1.2.2] A credit note is sent by the seller to the buyer when goods are returned, or when the buyer was overcharged. It reduces the amount the buyer owes.
+[acc3-s1.2.3] The seller records a credit note in the sales returns day book, and the buyer records it in the purchases returns day book.
+[acc3-s1.2.4] A debit note is sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods or when the buyer has been overcharged. The seller replies with a credit note.
+[acc3-s1.2.5] A debit note can also be issued by a seller to a buyer who was undercharged, to raise the amount owed.
+[acc3-s1.2.6] On a credit sale the seller sends the invoice and the buyer receives it. On goods returned, the buyer sends the debit note and the seller sends the credit note. Cash and cheque payments are also supported by a receipt or counterfoil.
+[acc3-s1.2.7] Documents are kept so the entries can be checked, and for tax and control.
+[acc3-s1.3.b] Writing every invoice straight into the ledger would be slow. Instead, transactions of one kind are first listed in a day book, and only the totals go to the ledger.
+[acc3-s1.3.0] A day book is a book of first entry: transactions of one kind are listed in date order from the source documents, and the totals are then posted to the ledger. This saves posting each item to the nominal accounts and gives a record by type.
+[acc3-s1.3.1] The sales day book lists credit sales, from the sales invoices sent. Post the totals as a credit to the Sales account and a credit to the VAT account. Each customer's invoice is a debit to the customer's (debtor's) account.
+[acc3-s1.3.2] The purchases day book lists credit purchases of goods for resale, from invoices received. Post the totals as a debit to the Purchases account and a debit to the VAT account. Each supplier's invoice is a credit to the supplier's (creditor's) account.
+[acc3-s1.3.3] The sales returns day book lists goods returned by customers, from credit notes sent. Post the totals as a debit to Sales Returns and a debit to VAT, and credit each customer's account.
+[acc3-s1.3.4] The purchases returns day book lists goods returned to suppliers, from credit notes received. Post the totals as a credit to Purchases Returns and a credit to VAT, and debit each supplier's account.
+[acc3-s1.3.5] Layout: date, name of customer or supplier, invoice (or credit note) number, folio (a reference to the ledger page), net amount, VAT and total. The columns are added at the end of the period and the totals posted to the ledger.
+[acc3-s1.3.6] In the example, VAT is added at 20% (sample rate). The totals 3,500 and 700 are debited to Purchases and VAT. Each supplier is credited with its own total (Aldo 1,200; Brennan 720; Corrib 1,680; Dunne 600), which together are 4,200 = 3,500 + 700.
+[acc3-s1.3.7] The VAT column is shown here as a posting layout only. The VAT account itself is taught in the next subsection.
+[acc3-s1.4.b] Some transactions do not fit any day book. The general journal is the book of first entry for these, and the cash book handles money in and out of the bank.
+[acc3-s1.4.0] The general journal is the book of first entry for transactions that do not belong in any other book: buying or selling fixed assets on credit, opening entries, writing off bad debts, correcting errors and (in later chapters) adjustments.
+[acc3-s1.4.1] Each journal entry shows the account to be debited, the account to be credited, the amounts and a short narrative (a one-line explanation).
+[acc3-s1.4.2] In the example, Linden Crafts bought a display cabinet on credit from Dunne Tools for 4,000 (VAT ignored for simplicity). The narrative reads: being display cabinet bought on credit.
+[acc3-s1.4.3] Debit the asset that increased (Equipment account) and credit the supplier who is now owed (Dunne Tools, a creditor).
+[acc3-s1.4.4] The cash book (cash and bank accounts) is a book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments.
+[acc3-s1.4.5] A lodgement book records money lodged to the bank, and a cheques journal records cheques paid out.
+[acc3-s1.5.b] Every transaction changes two accounts, so every transaction is recorded twice: once as a debit and once as a credit. This is double entry, and every ledger question depends on it.
+[acc3-s1.5.0] Double entry (dual aspect) means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. Total debits therefore equal total credits.
+[acc3-s1.5.1] The debit side (Dr, the left) records: an increase in an asset; an increase in an expense; drawings; a decrease in a liability; a decrease in capital; a decrease in income, for example sales returns.
+[acc3-s1.5.2] The credit side (Cr, the right) records: an increase in a liability, such as creditors and loans; an increase in capital; an increase in income, such as sales; a decrease in an asset; a decrease in an expense.
+[acc3-s1.5.3] Debit and credit just mean left and right. Debit does not mean bad and credit does not mean good.
+[acc3-s1.5.4] Sales returns go to the debit side because they are a decrease in income. Purchases returns go to the credit side.
+[acc3-s1.5.5] Double entry matters because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts.
+[acc3-s1.6.b] The ledger is where the entries from the books of first entry end up, sorted by account. At the end of the period each account is balanced to show what is left.
+[acc3-s1.6.0] The ledger is the set of accounts. Each account has a debit side and a credit side (a T-account) with date, details, folio and amount columns.
+[acc3-s1.6.1] The folio is the page or number of the other account or book, so the entry can be traced. It is a reference, not an amount.
+[acc3-s1.6.2] Posting means copying entries from the day books and journal to the ledger. The totals go to the nominal accounts and the single items to the personal accounts of debtors and creditors. For each entry the details name the other account involved.
+[acc3-s1.6.3] To balance an account, add both sides and put the difference (the balancing figure) on the smaller side as Balance c/d (carried down), so both sides total the same.
+[acc3-s1.6.4] Write the total on both sides with a double rule, then bring the balance down on the opposite side as Balance b/d (brought down) to start the next period.
+[acc3-s1.6.5] Assets and expenses normally have a debit balance. Liabilities, capital and income have a credit balance. A debtor's account has a debit balance and a creditor's a credit balance.
+[acc3-s1.6.6] In the example, the bank account of Linden Crafts opens at 2,000. The receipts (900 and 500) are debits, and the payments (400, 1,200 and 600) are credits.
+[acc3-s1.6.7] Debits total 3,400, so the Balance c/d of 1,200 on the credit side makes both sides 3,400, and 1,200 is brought down as a debit balance on 1 April.
+[acc3-s1.7.b] Examiners ask you to interpret an account as well as write one. For each line you say what happened, and for the closing balance you say what it means.
+[acc3-s1.7.0] To interpret an account, say for each entry what transaction it records and which other account holds the other half of the entry. For the closing balance, say what it means and whether it is an asset, a liability, an expense or income.
+[acc3-s1.7.1] In the Linden Crafts bank account, the opening 2,000 is money already in the bank (an asset, so a debit). The 900 lodged from sales and the 500 from a debtor increase the bank (debit), and the 500 reduces what the debtor owes.
+[acc3-s1.7.2] The rent, the payment to a creditor and the wages reduce the bank (credit). The other side is an expense or a smaller liability.
+[acc3-s1.7.3] The closing balance of 1,200 is a debit balance, so the bank holds 1,200 on 1 April.
+[acc3-s1.7.4] A bank account with a debit balance means a favourable balance in the bank (an asset). A credit balance means an overdraft, which is a liability, not an asset.
+[acc3-s1.7.5] A debtor's account with a debit balance means the customer owes the business. A credit balance on it means the business owes the customer.
+[acc3-s1.7.6] A creditor's account with a credit balance means the business owes the supplier.
+[acc3-s1.8.b] Once the accounts are balanced, the balances are listed in a trial balance. It is a quick test that the double entry was done correctly before the final accounts are drawn up.
+[acc3-s1.8.0] A trial balance is a list of all the ledger balances at a given date, with debit balances in one column and credit balances in the other. If the double entry is correct, the two column totals agree.
+[acc3-s1.8.1] Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared. It also lists the balances from which the final accounts are drawn up.
+[acc3-s1.8.2] Method: list every account balance. Put debit balances (assets, expenses, drawings and stock at the start) in the Dr column and credit balances (capital, liabilities and income) in the Cr column. Add each column. The totals must agree.
+[acc3-s1.8.3] Give it a heading with the date, because it is a list of balances at one moment.
+[acc3-s1.8.4] The stock in a trial balance is the opening stock. Closing stock is not in the trial balance; it is an adjustment in the final accounts, in later chapters.
+[acc3-s1.8.5] In the example, the debit column adds to 60,000 + 8,000 + 5,000 + 3,300 + 1,200 + 20,500 + 12,000 + 4,800 + 6,000 = 120,800, and the credit column to 50,000 + 20,000 + 4,200 + 46,600 = 120,800.
+[acc3-s1.8.6] Drawings are debit balances and capital is a credit balance. Check each in the table.
+[acc3-s1.9.b] A trial balance that agrees shows the books are arithmetically consistent, but not that they are right. Six types of error leave the totals equal, so you must be able to name and explain each.
+[acc3-s1.9.0] Error of original entry: a wrong amount is entered in the book of first entry, so both sides carry the wrong amount. Example: an invoice for 450 entered as 540 in the day book.
+[acc3-s1.9.1] Error of principle: an item is entered in the wrong class of account. Example: a delivery van bought for 9,000 debited to the Purchases account.
+[acc3-s1.9.2] Error of complete omission: neither the debit nor the credit is entered. Example: a credit sale of 300 not entered anywhere.
+[acc3-s1.9.3] Error of commission: posted to the wrong account but of the right class, on the right side. Example: a payment of 200 for electricity debited to the Rent account.
+[acc3-s1.9.4] Compensating errors: two errors of equal amount that cancel out. Example: Sales account overcast (added up too high) by 100 and Wages account overcast by 100.
+[acc3-s1.9.5] Error of reversal: the debit and credit sides of the entry are swapped. Example: cash received from a debtor, 250, debited to the debtor's account and credited to the bank account.
+[acc3-s1.9.6] Errors that do make the trial balance disagree include a single entry (only one side posted), an addition error, and a debit and a credit of different amounts. The difference is put to a suspense account until the error is found.
+[acc3-s1.9.7] If the totals differ, there is an error, but the difference is the net effect of one or more errors, not itself the error.
+[acc3-s1.10.b] Most businesses now keep their accounts on computer. A computer accounting package does the repetitive work of recording and posting, but it brings its own risks.
+[acc3-s1.10.0] A computer accounting package records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.
+[acc3-s1.10.1] The benefits are speed, accuracy (the arithmetic is done by the program), easy updating, storage of large amounts of data, and ready-made reports.
+[acc3-s1.10.2] Data can be lost or damaged, so the business keeps backups (spare copies).
+[acc3-s1.10.3] Unauthorised access is a risk, so passwords are used to control who can see and change the records.
+[acc3-s1.10.4] Input errors still happen: wrong data in gives wrong results out (garbage in, garbage out).
+[acc3-s1.10.5] Staff need training to use the package correctly.
+[acc3-s1.11.b] A spreadsheet is the tool most often used for accounting calculations. Its strength is that a formula updates itself when a figure changes.
+[acc3-s1.11.0] A spreadsheet is a grid of cells in rows and columns. A cell holds a number, text or a formula, which always begins with =.
+[acc3-s1.11.1] A formula recalculates when the cells it refers to change. This is why you type the formula and not the answer: a typed answer will not update.
+[acc3-s1.11.2] A cell reference names a cell, such as B2. A range names a block of cells, such as B2:B5. A function is a built-in calculation, such as SUM.
+[acc3-s1.11.3] Fill-down or copy copies a formula to other rows, so the same calculation is repeated without retyping.
+[acc3-s1.11.4] Totals and checks: if cells B2 to B5 hold 1,200; 720; 1,680 and 600, then B6 containing =SUM(B2:B5) shows 4,200. This suits a day book total or the two columns of a trial balance.
+[acc3-s1.11.5] A cell that compares the two totals of a trial balance can show whether they agree.
+[acc3-s1.12.b] Three areas of the course work well in a spreadsheet because each is a set of formulas that depend on a few inputs.
+[acc3-s1.12.0] Depreciation schedule: columns for cost, rate and year. Straight line is =cost × rate, and reducing balance is =opening net book value × rate. Net book value = cost less accumulated depreciation.
+[acc3-s1.12.1] Example: B1 cost 10,000; B2 rate 0.2 (20%); B3 =B1*B2 shows 2,000 (year 1 straight line); B4 =B1-B3 shows 8,000. Reducing balance in year 2: =B4*B2 shows 1,600.
+[acc3-s1.12.2] Ratio table: accounts figures sit in cells and the ratios are formulas, such as current ratio = current assets ÷ current liabilities. Change a figure and the ratio updates.
+[acc3-s1.12.3] Example: B1 current assets 30,000; B2 current liabilities 20,000; B3 =B1/B2 shows 1.5, meaning 1.5 : 1.
+[acc3-s1.12.4] Cash budget: opening cash, receipts and payments, with closing cash = opening + receipts − payments. The closing cash becomes next month's opening by a cell reference.
+[acc3-s1.12.5] Example: B1 opening cash 4,000; B2 receipts 9,000; B3 payments 7,500; B4 =B1+B2-B3 shows 5,500.
+[acc3-s1.13.b] The remaining applications turn a few inputs into a finished table or graph, which updates whenever an input changes.
+[acc3-s1.13.0] Break-even table: contribution per unit = selling price − variable cost, and break-even units = fixed costs ÷ contribution per unit. A table over a range of output can be drawn as a chart.
+[acc3-s1.13.1] Example: B1 fixed costs 12,000; B2 selling price per unit 20; B3 variable cost per unit 8; B4 =B2-B3 shows contribution 12; B5 =B1/B4 shows break-even 1,000 units.
+[acc3-s1.13.2] Final accounts layout: gross profit = sales − cost of sales, and net profit = gross profit − expenses. Formulas make the statement update when a figure changes.
+[acc3-s1.13.3] Example: B1 sales 80,000; B2 cost of sales 50,000; B3 =B1-B2 shows gross profit 30,000; B4 expenses 18,000; B5 =B3-B4 shows net profit 12,000.
+[acc3-s1.13.4] Charts: a spreadsheet can draw a graph from a table, such as a break-even chart.

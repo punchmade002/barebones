@@ -1,0 +1,169 @@
+TARGET acc3-s1: 1. Source documents, day books, the ledger and the trial balance (incl. computers and spreadsheets, 8.11)
+[acc3-s1.0.b] Every business needs a written (or computer) record of everything it buys, sells, pays and receives. Without it nobody could say how the business is doing, so the final accounts could not be prepared.
+[acc3-s1.0.0] Accounting records are the written or computer record of every transaction of a business. A business needs them to know its profit or loss, and to know what it owns (assets) and what it owes (liabilities).
+[acc3-s1.0.1] The records also let the business calculate and pay tax correctly, control its money and stock, and make decisions, such as whether it can afford to buy new equipment.
+[acc3-s1.0.2] Without records the final accounts cannot be prepared, so the people who use accounts (the owner, the bank, Revenue and others) have nothing reliable to rely on.
+[acc3-s1.0.3] Drawings (money or goods the owner takes out for private use) must be recorded. Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure.
+[acc3-s1.1.b] Accounting follows the same six steps for every transaction, from the paper that proves it happened to the interpretation of the final accounts. Knowing the order shows where each book fits.
+[acc3-s1.1.0] 1. A transaction happens and a source document (the first written evidence of it) is sent or received.
+[acc3-s1.1.1] 2. The transaction is entered in a book of first entry: a day book, the journal or the cash book.
+[acc3-s1.1.2] 3. The entries are posted (copied) to the ledger accounts.
+[acc3-s1.1.3] 4. The accounts are balanced and a trial balance is extracted.
+[acc3-s1.1.4] 5. The final accounts are prepared: the Trading, Profit and Loss Account and the Balance Sheet.
+[acc3-s1.1.5] 6. The final accounts are interpreted, so the owner and other users can judge how the business is doing.
+[acc3-s1.1.6] Diagram: a flow chart of six boxes joined by arrows, from Source document to Book of first entry to Ledger to Trial balance to Final accounts to Interpretation.
+[acc3-s1.2.b] A source document is the paper that proves a transaction happened. Each entry in the books is made from one, so it is the starting point of every record.
+[acc3-s1.2.0] A source document is the first written evidence of a transaction. The entry in the books is made from it, and it is kept as proof.
+[acc3-s1.2.1] An invoice is sent by the seller to the buyer when goods are sold on credit. It shows the goods, quantity, price, any trade discount and VAT, and the amount due. It is a sales invoice to the seller and a purchase invoice to the buyer.
+[acc3-s1.2.2] A credit note is sent by the seller to the buyer when goods are returned, or when the buyer was overcharged. It reduces the amount the buyer owes.
+[acc3-s1.2.3] The seller records a credit note in the sales returns day book, and the buyer records it in the purchases returns day book.
+[acc3-s1.2.4] A debit note is sent by the buyer to the seller to ask for a credit note, for example when returning faulty goods or when the buyer has been overcharged. The seller replies with a credit note.
+[acc3-s1.2.5] A debit note can also be issued by a seller to a buyer who was undercharged, to raise the amount owed.
+[acc3-s1.2.6] On a credit sale the seller sends the invoice and the buyer receives it. On goods returned, the buyer sends the debit note and the seller sends the credit note. Cash and cheque payments are also supported by a receipt or counterfoil.
+[acc3-s1.2.7] Documents are kept so the entries can be checked, and for tax and control.
+[acc3-s1.3.b] Writing every invoice straight into the ledger would be slow. Instead, transactions of one kind are first listed in a day book, and only the totals go to the ledger.
+[acc3-s1.3.0] A day book is a book of first entry: transactions of one kind are listed in date order from the source documents, and the totals are then posted to the ledger. This saves posting each item to the nominal accounts and gives a record by type.
+[acc3-s1.3.1] The sales day book lists credit sales, from the sales invoices sent. Post the totals as a credit to the Sales account and a credit to the VAT account. Each customer's invoice is a debit to the customer's (debtor's) account.
+[acc3-s1.3.2] The purchases day book lists credit purchases of goods for resale, from invoices received. Post the totals as a debit to the Purchases account and a debit to the VAT account. Each supplier's invoice is a credit to the supplier's (creditor's) account.
+[acc3-s1.3.3] The sales returns day book lists goods returned by customers, from credit notes sent. Post the totals as a debit to Sales Returns and a debit to VAT, and credit each customer's account.
+[acc3-s1.3.4] The purchases returns day book lists goods returned to suppliers, from credit notes received. Post the totals as a credit to Purchases Returns and a credit to VAT, and debit each supplier's account.
+[acc3-s1.3.5] Layout: date, name of customer or supplier, invoice (or credit note) number, folio (a reference to the ledger page), net amount, VAT and total. The columns are added at the end of the period and the totals posted to the ledger.
+[acc3-s1.3.6] In the example, VAT is added at 20% (sample rate). The totals 3,500 and 700 are debited to Purchases and VAT. Each supplier is credited with its own total (Aldo 1,200; Brennan 720; Corrib 1,680; Dunne 600), which together are 4,200 = 3,500 + 700.
+[acc3-s1.3.7] The VAT column is shown here as a posting layout only. The VAT account itself is taught in the next subsection.
+[acc3-s1.4.b] Some transactions do not fit any day book. The general journal is the book of first entry for these, and the cash book handles money in and out of the bank.
+[acc3-s1.4.0] The general journal is the book of first entry for transactions that do not belong in any other book: buying or selling fixed assets on credit, opening entries, writing off bad debts, correcting errors and (in later chapters) adjustments.
+[acc3-s1.4.1] Each journal entry shows the account to be debited, the account to be credited, the amounts and a short narrative (a one-line explanation).
+[acc3-s1.4.2] In the example, Linden Crafts bought a display cabinet on credit from Dunne Tools for 4,000 (VAT ignored for simplicity). The narrative reads: being display cabinet bought on credit.
+[acc3-s1.4.3] Debit the asset that increased (Equipment account) and credit the supplier who is now owed (Dunne Tools, a creditor).
+[acc3-s1.4.4] The cash book (cash and bank accounts) is a book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments.
+[acc3-s1.4.5] A lodgement book records money lodged to the bank, and a cheques journal records cheques paid out.
+[acc3-s1.5.b] Every transaction changes two accounts, so every transaction is recorded twice: once as a debit and once as a credit. This is double entry, and every ledger question depends on it.
+[acc3-s1.5.0] Double entry (dual aspect) means every transaction has two effects, so it is recorded as a debit in one account and a credit in another for the same amount. Total debits therefore equal total credits.
+[acc3-s1.5.1] The debit side (Dr, the left) records: an increase in an asset; an increase in an expense; drawings; a decrease in a liability; a decrease in capital; a decrease in income, for example sales returns.
+[acc3-s1.5.2] The credit side (Cr, the right) records: an increase in a liability, such as creditors and loans; an increase in capital; an increase in income, such as sales; a decrease in an asset; a decrease in an expense.
+[acc3-s1.5.3] Debit and credit just mean left and right. Debit does not mean bad and credit does not mean good.
+[acc3-s1.5.4] Sales returns go to the debit side because they are a decrease in income. Purchases returns go to the credit side.
+[acc3-s1.5.5] Double entry matters because it gives a complete record of both aspects of every transaction, it lets the books be checked by the trial balance, and it supplies the figures for the final accounts.
+[acc3-s1.6.b] The ledger is where the entries from the books of first entry end up, sorted by account. At the end of the period each account is balanced to show what is left.
+[acc3-s1.6.0] The ledger is the set of accounts. Each account has a debit side and a credit side (a T-account) with date, details, folio and amount columns.
+[acc3-s1.6.1] The folio is the page or number of the other account or book, so the entry can be traced. It is a reference, not an amount.
+[acc3-s1.6.2] Posting means copying entries from the day books and journal to the ledger. The totals go to the nominal accounts and the single items to the personal accounts of debtors and creditors. For each entry the details name the other account involved.
+[acc3-s1.6.3] To balance an account, add both sides and put the difference (the balancing figure) on the smaller side as Balance c/d (carried down), so both sides total the same.
+[acc3-s1.6.4] Write the total on both sides with a double rule, then bring the balance down on the opposite side as Balance b/d (brought down) to start the next period.
+[acc3-s1.6.5] Assets and expenses normally have a debit balance. Liabilities, capital and income have a credit balance. A debtor's account has a debit balance and a creditor's a credit balance.
+[acc3-s1.6.6] In the example, the bank account of Linden Crafts opens at 2,000. The receipts (900 and 500) are debits, and the payments (400, 1,200 and 600) are credits.
+[acc3-s1.6.7] Debits total 3,400, so the Balance c/d of 1,200 on the credit side makes both sides 3,400, and 1,200 is brought down as a debit balance on 1 April.
+[acc3-s1.7.b] Examiners ask you to interpret an account as well as write one. For each line you say what happened, and for the closing balance you say what it means.
+[acc3-s1.7.0] To interpret an account, say for each entry what transaction it records and which other account holds the other half of the entry. For the closing balance, say what it means and whether it is an asset, a liability, an expense or income.
+[acc3-s1.7.1] In the Linden Crafts bank account, the opening 2,000 is money already in the bank (an asset, so a debit). The 900 lodged from sales and the 500 from a debtor increase the bank (debit), and the 500 reduces what the debtor owes.
+[acc3-s1.7.2] The rent, the payment to a creditor and the wages reduce the bank (credit). The other side is an expense or a smaller liability.
+[acc3-s1.7.3] The closing balance of 1,200 is a debit balance, so the bank holds 1,200 on 1 April.
+[acc3-s1.7.4] A bank account with a debit balance means a favourable balance in the bank (an asset). A credit balance means an overdraft, which is a liability, not an asset.
+[acc3-s1.7.5] A debtor's account with a debit balance means the customer owes the business. A credit balance on it means the business owes the customer.
+[acc3-s1.7.6] A creditor's account with a credit balance means the business owes the supplier.
+[acc3-s1.8.b] Once the accounts are balanced, the balances are listed in a trial balance. It is a quick test that the double entry was done correctly before the final accounts are drawn up.
+[acc3-s1.8.0] A trial balance is a list of all the ledger balances at a given date, with debit balances in one column and credit balances in the other. If the double entry is correct, the two column totals agree.
+[acc3-s1.8.1] Its purpose is to test the arithmetical accuracy of the double entry before the final accounts are prepared. It also lists the balances from which the final accounts are drawn up.
+[acc3-s1.8.2] Method: list every account balance. Put debit balances (assets, expenses, drawings and stock at the start) in the Dr column and credit balances (capital, liabilities and income) in the Cr column. Add each column. The totals must agree.
+[acc3-s1.8.3] Give it a heading with the date, because it is a list of balances at one moment.
+[acc3-s1.8.4] The stock in a trial balance is the opening stock. Closing stock is not in the trial balance; it is an adjustment in the final accounts, in later chapters.
+[acc3-s1.8.5] In the example, the debit column adds to 60,000 + 8,000 + 5,000 + 3,300 + 1,200 + 20,500 + 12,000 + 4,800 + 6,000 = 120,800, and the credit column to 50,000 + 20,000 + 4,200 + 46,600 = 120,800.
+[acc3-s1.8.6] Drawings are debit balances and capital is a credit balance. Check each in the table.
+[acc3-s1.9.b] A trial balance that agrees shows the books are arithmetically consistent, but not that they are right. Six types of error leave the totals equal, so you must be able to name and explain each.
+[acc3-s1.9.0] Error of original entry: a wrong amount is entered in the book of first entry, so both sides carry the wrong amount. Example: an invoice for 450 entered as 540 in the day book.
+[acc3-s1.9.1] Error of principle: an item is entered in the wrong class of account. Example: a delivery van bought for 9,000 debited to the Purchases account.
+[acc3-s1.9.2] Error of complete omission: neither the debit nor the credit is entered. Example: a credit sale of 300 not entered anywhere.
+[acc3-s1.9.3] Error of commission: posted to the wrong account but of the right class, on the right side. Example: a payment of 200 for electricity debited to the Rent account.
+[acc3-s1.9.4] Compensating errors: two errors of equal amount that cancel out. Example: Sales account overcast (added up too high) by 100 and Wages account overcast by 100.
+[acc3-s1.9.5] Error of reversal: the debit and credit sides of the entry are swapped. Example: cash received from a debtor, 250, debited to the debtor's account and credited to the bank account.
+[acc3-s1.9.6] Errors that do make the trial balance disagree include a single entry (only one side posted), an addition error, and a debit and a credit of different amounts. The difference is put to a suspense account until the error is found.
+[acc3-s1.9.7] If the totals differ, there is an error, but the difference is the net effect of one or more errors, not itself the error.
+[acc3-s1.10.b] Most businesses now keep their accounts on computer. A computer accounting package does the repetitive work of recording and posting, but it brings its own risks.
+[acc3-s1.10.0] A computer accounting package records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.
+[acc3-s1.10.1] The benefits are speed, accuracy (the arithmetic is done by the program), easy updating, storage of large amounts of data, and ready-made reports.
+[acc3-s1.10.2] Data can be lost or damaged, so the business keeps backups (spare copies).
+[acc3-s1.10.3] Unauthorised access is a risk, so passwords are used to control who can see and change the records.
+[acc3-s1.10.4] Input errors still happen: wrong data in gives wrong results out (garbage in, garbage out).
+[acc3-s1.10.5] Staff need training to use the package correctly.
+[acc3-s1.11.b] A spreadsheet is the tool most often used for accounting calculations. Its strength is that a formula updates itself when a figure changes.
+[acc3-s1.11.0] A spreadsheet is a grid of cells in rows and columns. A cell holds a number, text or a formula, which always begins with =.
+[acc3-s1.11.1] A formula recalculates when the cells it refers to change. This is why you type the formula and not the answer: a typed answer will not update.
+[acc3-s1.11.2] A cell reference names a cell, such as B2. A range names a block of cells, such as B2:B5. A function is a built-in calculation, such as SUM.
+[acc3-s1.11.3] Fill-down or copy copies a formula to other rows, so the same calculation is repeated without retyping.
+[acc3-s1.11.4] Totals and checks: if cells B2 to B5 hold 1,200; 720; 1,680 and 600, then B6 containing =SUM(B2:B5) shows 4,200. This suits a day book total or the two columns of a trial balance.
+[acc3-s1.11.5] A cell that compares the two totals of a trial balance can show whether they agree.
+[acc3-s1.12.b] Three areas of the course work well in a spreadsheet because each is a set of formulas that depend on a few inputs.
+[acc3-s1.12.0] Depreciation schedule: columns for cost, rate and year. Straight line is =cost × rate, and reducing balance is =opening net book value × rate. Net book value = cost less accumulated depreciation.
+[acc3-s1.12.1] Example: B1 cost 10,000; B2 rate 0.2 (20%); B3 =B1*B2 shows 2,000 (year 1 straight line); B4 =B1-B3 shows 8,000. Reducing balance in year 2: =B4*B2 shows 1,600.
+[acc3-s1.12.2] Ratio table: accounts figures sit in cells and the ratios are formulas, such as current ratio = current assets ÷ current liabilities. Change a figure and the ratio updates.
+[acc3-s1.12.3] Example: B1 current assets 30,000; B2 current liabilities 20,000; B3 =B1/B2 shows 1.5, meaning 1.5 : 1.
+[acc3-s1.12.4] Cash budget: opening cash, receipts and payments, with closing cash = opening + receipts − payments. The closing cash becomes next month's opening by a cell reference.
+[acc3-s1.12.5] Example: B1 opening cash 4,000; B2 receipts 9,000; B3 payments 7,500; B4 =B1+B2-B3 shows 5,500.
+[acc3-s1.13.b] The remaining applications turn a few inputs into a finished table or graph, which updates whenever an input changes.
+[acc3-s1.13.0] Break-even table: contribution per unit = selling price − variable cost, and break-even units = fixed costs ÷ contribution per unit. A table over a range of output can be drawn as a chart.
+[acc3-s1.13.1] Example: B1 fixed costs 12,000; B2 selling price per unit 20; B3 variable cost per unit 8; B4 =B2-B3 shows contribution 12; B5 =B1/B4 shows break-even 1,000 units.
+[acc3-s1.13.2] Final accounts layout: gross profit = sales − cost of sales, and net profit = gross profit − expenses. Formulas make the statement update when a figure changes.
+[acc3-s1.13.3] Example: B1 sales 80,000; B2 cost of sales 50,000; B3 =B1-B2 shows gross profit 30,000; B4 expenses 18,000; B5 =B3-B4 shows net profit 12,000.
+[acc3-s1.13.4] Charts: a spreadsheet can draw a graph from a table, such as a break-even chart.
+
+CANDIDATES acc1-s2: 2. Concepts, conventions, bases and policies
+[acc1-s2.0.b] Accounts are prepared using broad ideas, which are then put into practice by choosing particular methods. Three words describe the steps: concept, basis and policy.
+[acc1-s2.0.0] An accounting concept is a broad, basic assumption that underlies the preparation of accounts, such as going concern or accruals.
+[acc1-s2.0.1] An accounting basis is an accepted method of applying a concept in practice, one of several allowed. Straight-line and reducing-balance are two bases for depreciation (the yearly fall in the value of an asset).
+[acc1-s2.0.2] An accounting policy is the particular basis a business chooses and uses in its own accounts, and discloses. For example: "equipment is depreciated at 10% a year on a straight-line basis".
+[acc1-s2.0.3] The business should disclose its accounting policies so users can understand and compare the accounts. Changing a policy requires giving the reason and the effect on profit.
+[acc1-s2.0.4] The policy chosen for depreciation is the usual example. The depreciation methods themselves are taught in the depreciation chapter.
+[acc1-s2.1.b] A question that says "distinguish" wants a comparison of the three, not three separate definitions. The clearest way is one chain with one example.
+[acc1-s2.1.0] Concept is the general idea, basis is the possible methods of applying it, and policy is the one the business has chosen.
+[acc1-s2.1.1] Sample data chain: the concept is consistency (treating items the same way each year); the basis is straight-line or reducing-balance; the policy is that this business uses straight line at 10% a year.
+[acc1-s2.1.2] Write the contrast in one chain like this, so the three are compared against each other. Three separate definitions do not distinguish them.
+[acc1-s2.2.b] The standard SSAP 2 names four fundamental accounting concepts: going concern, accruals, consistency and prudence. Going concern comes first because every other valuation depends on whether the business will carry on.
+[acc1-s2.2.0] Going concern: the accounts are prepared on the assumption that the business will continue in operation for the foreseeable future, with no intention or need to close down or greatly reduce its activities.
+[acc1-s2.2.1] Because of this, assets such as equipment are shown at book value (cost less depreciation), not at the lower break-up value (what a forced sale would fetch). Fixed assets are valued for use in the business, not for sale.
+[acc1-s2.2.2] Sample data: a machine cost €10,000 and has been depreciated by €4,000, so its book value is €6,000. If forced to sell tomorrow it would fetch only €2,500. Going concern means the Balance Sheet shows €6,000.
+[acc1-s2.2.3] If the business is not a going concern, because it is about to close, assets would be shown at what they could be sold for.
+[acc1-s2.2.4] Going concern does not mean making a profit. It means the business will continue in operation.
+[acc1-s2.3.b] Accruals (also called matching) means a period's income and expenses are those that belong to it, whether or not cash moved. It is the concept that most often needs figures.
+[acc1-s2.3.0] Income and expenses are recorded in the period in which they are earned or incurred, whether or not cash has been received or paid in that period.
+[acc1-s2.3.1] An expense owing at the year end (expense due, accrued) is added to the year's expense. Sample data: electricity is €1,100 paid plus €300 due and unpaid at 31 December, so the expense is €1,400 (1,100 + 300).
+[acc1-s2.3.2] An expense paid in advance (prepaid) is taken out of the year's expense and shown as a current asset. Sample data: insurance paid is €2,400, of which €600 covers next year, so the expense is €1,800 (2,400 − 600) and €600 is a current asset.
+[acc1-s2.3.3] Credit sales count as income when sold, not when the cash is received. Sample data: sales on credit of €8,000 in December with cash received in January are income of December's year.
+[acc1-s2.3.4] If accounts are prepared on a cash basis instead, profit and assets are overstated or understated, because items that belong to another period are included or left out. The adjustments themselves are taught in a later chapter.
+[acc1-s2.3.5] An expense owing is still an expense of the year, and an expense prepaid is not an expense of this year. Accruals is not the same as the cash basis.
+[acc1-s2.4.b] Consistency means a business keeps using the same methods, so one year's profit can be compared fairly with the next.
+[acc1-s2.4.0] Items are treated the same way from one accounting period to the next, using the same methods and policies, so that years can be compared.
+[acc1-s2.4.1] Sample data: equipment cost €20,000 depreciated at 10% straight line gives €2,000 a year, every year. Depreciation is charged on the same basis each year.
+[acc1-s2.4.2] Changing to reducing balance in one year without a reason would make the profits of the years incomparable.
+[acc1-s2.4.3] If a method is changed, the business must give the reason for the change and show the effect on profit. Consistency does not forbid ever changing a policy; it requires that a change be disclosed.
+[acc1-s2.5.b] Prudence means being cautious, so the accounts never paint a better picture than the facts support. It is why stock is valued the way it is.
+[acc1-s2.5.0] Prudence (conservatism): do not overstate profits or assets, and do not understate losses or liabilities.
+[acc1-s2.5.1] Gains (profits) are included only when realised, but provision is made for all expected expenses and losses even before they happen.
+[acc1-s2.5.2] Stock is valued at the lower of cost and net realisable value (selling price less the costs of selling). A fall in value is recognised but a rise is not, so profit is not overstated by an overvalued closing stock.
+[acc1-s2.5.3] Sample data: closing stock cost €4,000 and could now be sold for €3,200 after selling costs. Stock is valued at €3,200, the lower of cost €4,000 and net realisable value €3,200.
+[acc1-s2.5.4] If stock had cost €4,000 and could be sold for €5,000, stock stays at €4,000. The gain is not recorded until the goods are sold.
+[acc1-s2.5.5] Other applications are a provision for bad debts (an expected loss from debtors not paying, recognised before it happens) and depreciation. Prudence does not mean always undervalue; it means recognise losses early and gains only when realised.
+[acc1-s2.6.b] Two concepts decide what goes into the books at all. Entity decides whose transactions are recorded, and money measurement decides which things can be recorded.
+[acc1-s2.6.0] Entity (business entity): the business is treated as separate from its owner, so only the business's transactions are recorded in its books.
+[acc1-s2.6.1] Money the owner takes out for personal use is drawings, not a business expense. It is recorded separately and reduces the owner's capital, not profit. Sample data: the owner takes €150 of goods for home use, which is drawings of €150, not a cost of selling.
+[acc1-s2.6.2] A private expense paid from the business, for example the owner's home insurance, is also drawings, not a business cost. The owner's capital invested in the business is still a business item.
+[acc1-s2.6.3] A record of drawings stops them being entered in error as an expense, which would understate profit, and lets the owner see how much has been taken out.
+[acc1-s2.6.4] Money measurement: only items that can be expressed in money are recorded in the accounts.
+[acc1-s2.6.5] So the skills of the staff, the reputation of the business and the quality of management are not recorded as assets, although they matter, because they have no reliable money value. Sample data: a skilled team of ten staff and a good name are not recorded.
+[acc1-s2.7.b] Materiality decides how exact the accounts need to be, and realisation decides when a sale counts. Both affect profit in the period.
+[acc1-s2.7.0] Materiality: an item is material if leaving it out or getting it wrong would change a user's decision. Small, immaterial items need not be treated separately or exactly.
+[acc1-s2.7.1] Sample data: a box of pens bought for €15 is charged as an expense in the year, not shown as an asset and depreciated.
+[acc1-s2.7.2] What counts as material depends on the size of the business and the item. A €50 error is trivial for a large firm and important for a very small one, so there is no fixed threshold.
+[acc1-s2.7.3] Realisation: revenue (a sale) is recognised, and so profit is taken, when the sale is made. That is when goods are delivered or the service is done and the customer is committed to pay, not when the cash comes in and not when the order is placed.
+[acc1-s2.7.4] So a credit sale is income immediately. Goods held by a customer on a sale-or-return basis (the customer may send them back) and not yet accepted are not yet a sale. Sample data: goods worth €2,000 delivered on sale-or-return and not yet accepted.
+[acc1-s2.7.5] If such goods were recorded as a credit sale at the year end, the credit sale is reversed, so sales and debtors are reduced. The goods go back into closing stock at cost, not at selling price.
+[acc1-s2.8.b] Double entry is the principle behind the whole system of books. Knowing how to use it is not enough; you also need to say why it matters.
+[acc1-s2.8.0] Every transaction has two aspects, so it is recorded twice: once as a debit in one account and once as a credit of the same amount in another account. This is the dual aspect, and it means the two sides of the books equal each other.
+[acc1-s2.8.1] Sample data: equipment bought for €1,500 and paid in cash. Debit the equipment account €1,500 and credit the cash account €1,500, so both sides are €1,500.
+[acc1-s2.8.2] Linked principle: the accounting equation (assets = capital + liabilities) holds after every transaction, because each transaction has two effects. The books of prime entry and ledgers are taught later.
+[acc1-s2.8.3] Double entry gives a more accurate picture of the financial position than single-entry records, and it reduces errors through checks and balances.
+[acc1-s2.8.4] It reduces fraud because transactions can be traced and audited, and it is the basis for preparing the financial statements.
+[acc1-s2.8.5] A trader using double entry would therefore have accurate financial position figures, error checks, traceable transactions and figures for the financial statements, which is also the advice to give on record keeping.
+[acc1-s2.9.b] A business does not wait until it closes to report. Its life is cut into periods, and each concept can be recognised from a short situation.
+[acc1-s2.9.0] Period of account convention: the life of the business is divided into equal periods, usually one year, so that final accounts are prepared for a period, not only when the business closes. Sample data: a 31 December year end gives accounts for the year ended 31 December.
+[acc1-s2.9.1] This is why accruals matter, because income and expenses are matched to each period. It is also why users get regular information, which is the relevance quality in the previous subsection.
+[acc1-s2.9.2] To recognise a concept, match the situation to the idea. The owner takes goods home: entity. The same depreciation method every year: consistency. Staff skill not on the Balance Sheet: money measurement. A credit sale recorded on delivery: realisation.

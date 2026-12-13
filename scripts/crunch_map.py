@@ -167,7 +167,28 @@ SUBJECTS = {
     "business": {"groups": {"Q1": [0.3, None], "short": [0.7 / 4, 0.8], "long": [0.7 * 3 / 4, 0.75]},
                  "question": lambda q: ({"1": "short", "2": "Q1", "3": "long"}[q["sectionId"][-1]], ""),
                  "track": lambda sid: "", "skipOffSpec": True},
+    # HL and OL (400, current syllabus to June 2029, no coursework): Section 1 Q1 (120) OR two of Q2-4 (60 each),
+    # Section 2 two of Q5-7 (100 each), Section 3 one of Q8-9 (80). 2021-22 had one Section 2 question (300 marks);
+    # they are re-marked the 400 way. acc_expand turns Q1 into two 60-mark units per alternative ((A) OR (B) since 2021).
+    "accounting": {"groups": {"1": [0.3, 2], "2": [0.5, 2], "3": [0.2, 1]},
+                   "question": lambda q: (q["sectionId"][-1], ""), "track": lambda sid: "",
+                   "expand": lambda qs: acc_expand(qs)},
 }
+
+
+def acc_expand(qs):
+    """Accounting Q1: one question per alternative ((A) OR (B) from 2021), each listed twice so the best 2 of Section 1
+    can take it as its 120 marks or take two of Q2-4 at 60.
+    shortcut: best-2 may also pair one Q1 copy with Q2-4, which the paper forbids; it overstates only when Q1 falls
+    between the best and second-best of Q2-4. Upgrade by giving crunch-score.js an OR group if backtests look high."""
+    out = []
+    for q in qs:
+        if q["sectionId"] != "acc-section1" or q["questionNumber"] != 1:
+            out.append(q)
+            continue
+        alts = [[p] for p in q["parts"]] if all(p["label"] in ("(A)", "(B)") for p in q["parts"]) else [q["parts"]]
+        out += [{**q, "parts": a} for a in alts for _ in (0, 1)]
+    return out
 
 
 def sitting_year(q):
@@ -277,6 +298,8 @@ def papers(qs, all_items, pos, tags, cfg):
             for w in ws:
                 df[w] = df.get(w, 0) + 1
         idf = {w: math.log(len(vec) / d) for w, d in df.items()}
+    if cfg.get("expand"):
+        qs = cfg["expand"](qs)
     if cfg.get("split"):  # a choice of titles inside one question: each title is a question of its own
         qs = [q for q0 in qs for q in ([q0] if cfg["question"](q0)[0] == "docs" else [{**q0, "parts": [p]} for p in q0["parts"]])]
     untagged = set()  # years with questions a point-tagged subject hasn't tagged yet (e.g. a new paper)

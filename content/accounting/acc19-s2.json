@@ -236,7 +236,9 @@
     { "term": "(Higher Level) Payback formula", "definition": "Payback period = cost ÷ annual saving." },
     { "term": "(Higher Level) Order of a management comment", "definition": "Recommendation first, then figures from the accounts, then the reason and one reservation." },
     { "term": "(Higher Level) Reservation when dropping an enterprise", "definition": "Only the costs that belong to it are removed; shared costs may not fall by the same amount, so the whole farm's profit may fall by more than the enterprise's profit." },
-    { "term": "(Higher Level) Per hectare and per animal", "definition": "Per hectare = gross profit ÷ hectares; per animal = gross profit ÷ number of animals." }
+    { "term": "(Higher Level) Per hectare and per animal", "definition": "Per hectare = gross profit ÷ hectares; per animal = gross profit ÷ number of animals." },
+    {"term": "Do the two enterprise account layouts give the same profit?", "definition": "Yes. The cost of sales layout and the increase in value layout give the same profit (one number, two layouts). Use the one the question suggests and state which method is used."},
+    {"term": "Other matters outside the accounts in a Higher Level comparison", "definition": "Matters the accounts do not show, such as prices, labour and land suited to the enterprise, may be mentioned briefly. The advice rests on the figures."}
   ],
   "questions": [
     {

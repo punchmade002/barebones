@@ -136,7 +136,11 @@
     { "term": "Special order rule", "definition": "With spare capacity, accept an order if its price is more than the variable cost per unit, because the extra contribution is extra profit and the fixed costs are unchanged." },
     { "term": "Closing stock value: marginal and absorption", "definition": "Marginal costing values closing stock at variable production cost only; absorption costing values it at full production cost including fixed production overhead." },
     { "term": "Profit difference between the two methods", "definition": "When stock rises, absorption profit is higher than marginal profit by the fixed overhead carried in the closing stock; when production equals sales the profits are equal." },
-    { "term": "Which costing method for the financial accounts", "definition": "Absorption costing, because it agrees with standard accounting practice and matches costs to revenues; marginal costing is used for internal decisions." }
+    { "term": "Which costing method for the financial accounts", "definition": "Absorption costing, because it agrees with standard accounting practice and matches costs to revenues; marginal costing is used for internal decisions." },
+    {"term": "Uses of sensitivity analysis for management", "definition": "Management can see how much a forecast can be wrong before a loss results, and plan ahead for different outcomes."},
+    {"term": "Rounding a break-even answer in each sensitivity scenario", "definition": "Round break-even units up to a whole unit in each scenario, and label the answer \"units\"."},
+    {"term": "Layout when comparing marginal and absorption costing statements", "definition": "Two statements side by side, in order: the marginal costing statement first (variable costs, closing stock at variable cost, contribution, fixed costs, profit), then the absorption costing statement (all production costs, closing stock at full cost, profit)."},
+    {"term": "Closing stock fraction when 2,000 of 10,000 units made are unsold", "definition": "Closing stock is 20% of the production cost under each method."}
   ],
   "questions": [
     {

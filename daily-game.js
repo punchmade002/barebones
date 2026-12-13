@@ -2206,7 +2206,42 @@
     { s: 'Spanish', q: 'Name a province of Andalusia in Spain.', a: [
       ['Sevilla', 1, ['Seville']], ['Málaga', 1], ['Granada', 1], ['Córdoba', 2], ['Cádiz', 2], ['Almería', 3], ['Huelva', 3], ['Jaén', 3]] },
     { s: 'Spanish', q: 'Name a major river of Spain.', a: [
-      ['Ebro', 1], ['Tajo', 1, ['Tagus']], ['Duero', 2, ['Douro']], ['Guadalquivir', 2], ['Guadiana', 3], ['Júcar', 3], ['Segura', 3], ['Miño', 4, ['Minho']]] }
+      ['Ebro', 1], ['Tajo', 1, ['Tagus']], ['Duero', 2, ['Douro']], ['Guadalquivir', 2], ['Guadiana', 3], ['Júcar', 3], ['Segura', 3], ['Miño', 4, ['Minho']]] },
+    // ---------------------------------------------------------------- Accounting
+    { s: 'Accounting', q: 'Name an accounting concept or convention on the Leaving Cert course.', a: [
+      ['going concern', 1, ['going concern concept']], ['accruals', 1, ['accruals concept', 'accrual', 'matching', 'matching concept']],
+      ['prudence', 1, ['prudence concept', 'conservatism']], ['consistency', 2, ['consistency concept']],
+      ['business entity', 2, ['entity', 'entity concept', 'separate entity', 'business entity concept']], ['money measurement', 3, ['money measurement concept']],
+      ['materiality', 3, ['materiality concept']], ['realisation', 3, ['realization', 'realisation concept', 'realization concept']],
+      ['period of account', 4, ['periodicity', 'accounting period', 'period of account convention', 'time period']],
+      ['double entry', 3, ['duality', 'dual aspect', 'double-entry', 'double entry bookkeeping']], ['historical cost', 4, ['cost concept', 'historic cost']]] },
+    { s: 'Accounting', q: 'Name one of the six types of error that leave the trial balance agreeing.', a: [
+      ['error of omission', 1, ['omission', 'complete omission', 'error of complete omission']], ['error of commission', 2, ['commission']],
+      ['error of principle', 2, ['principle']], ['error of original entry', 3, ['original entry']],
+      ['compensating errors', 3, ['compensating error', 'compensating']], ['complete reversal of entries', 4, ['complete reversal', 'reversal of entries', 'reversal']]] },
+    { s: 'Accounting', q: 'Name a heading in an FRS 1 cash flow statement.', a: [
+      ['operating activities', 1, ['operating']], ['returns on investments and servicing of finance', 4, ['returns on investment and servicing of finance', 'servicing of finance', 'returns on investments']],
+      ['taxation', 2, ['tax']], ['capital expenditure and financial investment', 3, ['capital expenditure', 'investing activities', 'investing']],
+      ['acquisitions and disposals', 4], ['equity dividends paid', 3, ['dividends paid', 'equity dividends', 'dividends']],
+      ['management of liquid resources', 4, ['liquid resources']], ['financing', 1, ['financing activities']]] },
+    { s: 'Accounting', q: 'Name a book of first entry.', a: [
+      ['sales day book', 1, ['sales book', 'sales journal', 'sales daybook']], ['purchases day book', 1, ['purchases book', 'purchases journal', 'purchases daybook']],
+      ['sales returns book', 3, ['returns inwards book', 'sales returns day book', 'sales returns journal']],
+      ['purchases returns book', 3, ['returns outwards book', 'purchases returns day book', 'purchases returns journal']],
+      ['cash book', 1, ['analysed cash book', 'cashbook']], ['petty cash book', 4, ['petty cash']], ['general journal', 2, ['journal', 'the journal']]] },
+    { s: 'Accounting', q: 'Name one of the five groups of accounting ratios on the Leaving Cert course.', a: [
+      ['profitability', 1, ['profitability ratios', 'profitability and efficiency', 'profitability and efficiency ratios', 'efficiency', 'efficiency ratios']],
+      ['liquidity', 1, ['liquidity ratios', 'solvency', 'solvency ratios', 'liquidity and solvency', 'liquidity/solvency']],
+      ['gearing', 2, ['gearing ratios', 'capital structure']], ['working capital', 3, ['working capital ratios', 'activity ratios']],
+      ['investment', 3, ['investment ratios', 'shareholder ratios', "shareholders' ratios"]]] },
+    { s: 'Accounting', q: 'Name an investment (shareholder) ratio on the Leaving Cert course.', a: [
+      ['earnings per share', 1, ['eps']], ['dividend per share', 2, ['dps']], ['price earnings ratio', 2, ['p/e ratio', 'pe ratio', 'p/e', 'price-earnings ratio', 'price/earnings ratio']],
+      ['dividend yield', 2], ['dividend cover', 3], ['dividend payout ratio', 4, ['payout ratio', 'dividend payout']]] },
+    { s: 'Accounting', q: 'Name a liquidity or working capital ratio on the Leaving Cert course.', a: [
+      ['current ratio', 1, ['working capital ratio']], ['acid test ratio', 1, ['acid test', 'quick ratio', 'quick asset ratio', 'liquid ratio']],
+      ['stock turnover', 2, ['rate of stock turnover', 'stock turnover ratio', 'inventory turnover']],
+      ['debtors collection period', 3, ['debtors period', 'period of credit given to debtors', 'debtor days', 'average collection period']],
+      ['creditors payment period', 3, ['creditors collection period', 'creditors period', 'period of credit received from creditors', 'creditor days']]] }
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
@@ -2451,6 +2486,13 @@
         'Name a number from 1 to 15 in Spanish.',
         'Name a country where Spanish is an official language.',
       ],
+      'Accounting': [
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+      ],
     },
     '2026-12-08': {
       'Biology': [
@@ -2543,6 +2585,13 @@
         'Name a Spanish subject pronoun.',
         'Name a month in Spanish.',
         'Name the capital city of a country where Spanish is an official language.',
+      ],
+      'Accounting': [
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
       ],
     },
     '2026-12-09': {
@@ -2637,6 +2686,13 @@
         'Name a Spanish definite or indefinite article.',
         'Name a day of the week in Spanish.',
       ],
+      'Accounting': [
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+      ],
     },
     '2026-12-10': {
       'Biology': [
@@ -2729,6 +2785,13 @@
         'Name one of the ten largest cities in Spain.',
         'Name a Spanish question word.',
         'Name a school subject in Spanish.',
+      ],
+      'Accounting': [
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
       ],
     },
     '2026-12-11': {
@@ -2823,6 +2886,13 @@
         'Name a fruit in Spanish.',
         'Name a part of the body in Spanish.',
       ],
+      'Accounting': [
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+      ],
     },
     '2026-12-12': {
       'Biology': [
@@ -2915,6 +2985,13 @@
         'Name a present-tense form of tener.',
         'Name a room in a house, in Spanish.',
         'Name a means of transport in Spanish.',
+      ],
+      'Accounting': [
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
       ],
     },
     '2026-12-13': {
@@ -3009,6 +3086,13 @@
         'Name a type of shop in Spanish.',
         'Name a farm animal in Spanish.',
       ],
+      'Accounting': [
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+      ],
     },
     '2026-12-14': {
       'Biology': [
@@ -3101,6 +3185,13 @@
         'Name a present-tense form of the verb estar.',
         'Name a present-tense form of the verb poder.',
         'Name a present-tense form of the verb saber.',
+      ],
+      'Accounting': [
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
       ],
     },
     '2026-12-15': {
@@ -3195,6 +3286,13 @@
         'Name a present-tense form of the verb jugar.',
         'Name one of the Canary Islands.',
       ],
+      'Accounting': [
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+      ],
     },
     '2026-12-16': {
       'Biology': [
@@ -3287,6 +3385,13 @@
         'Name a present-tense form of the verb dar.',
         'Name a present-tense form of the verb vivir.',
         'Name a country in South America where Spanish is an official language.',
+      ],
+      'Accounting': [
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
       ],
     },
     '2026-12-17': {
@@ -3381,6 +3486,13 @@
         'Name a present-tense form of the verb querer.',
         'Name a present-tense form of the verb venir.',
       ],
+      'Accounting': [
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+      ],
     },
     '2026-12-18': {
       'Biology': [
@@ -3473,6 +3585,13 @@
         'Name a time of day in Spanish.',
         'Name a job or profession in Spanish.',
         'Name a present-tense form of the verb hacer.',
+      ],
+      'Accounting': [
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
       ],
     },
     '2026-12-19': {
@@ -3567,6 +3686,13 @@
         'Name a conditional-tense form of the verb poder.',
         'Name an imperfect-tense form of the verb ser.',
       ],
+      'Accounting': [
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+      ],
     },
     '2026-12-20': {
       'Biology': [
@@ -3659,6 +3785,13 @@
         'Name a future-tense form of the verb tener.',
         'Name a preterite (simple past) form of the verb ir.',
         'Name a future-tense form of the verb ser.',
+      ],
+      'Accounting': [
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
       ],
     },
     '2026-12-21': {
@@ -3753,6 +3886,13 @@
         'Name a major river of Spain.',
         'Name a Spanish indirect object pronoun.',
       ],
+      'Accounting': [
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
+        'Name a heading in an FRS 1 cash flow statement.',
+        'Name an investment (shareholder) ratio on the Leaving Cert course.',
+      ],
     },
     '2026-12-22': {
       'Biology': [
@@ -3845,6 +3985,13 @@
         'Name a present-tense form of the verb haber (as used in the perfect tense).',
         'Name a Central American country where Spanish is an official language.',
         'Name an imperfect-tense form of the verb ir.',
+      ],
+      'Accounting': [
+        'Name one of the six types of error that leave the trial balance agreeing.',
+        'Name an accounting concept or convention on the Leaving Cert course.',
+        'Name a book of first entry.',
+        'Name a liquidity or working capital ratio on the Leaving Cert course.',
+        'Name one of the five groups of accounting ratios on the Leaving Cert course.',
       ],
     },
   };

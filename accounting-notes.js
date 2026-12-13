@@ -96,6 +96,14 @@
    {
     "definition": "Performance (profit or loss over a period) and financial position (what it owns and owes at a date).",
     "term": "Two ways the information shows how a business is doing"
+   },
+   {
+    "definition": "That the business is stable and will continue to trade, so that supply, guarantees and after-sales service continue.",
+    "term": "What do customers want to know from the accounts?"
+   },
+   {
+    "definition": "The qualities can pull against each other (for example, speed of reporting against certainty of figures); preparers aim for the best balance.",
+    "term": "How the qualitative characteristics can conflict"
    }
   ],
   "notes": [
@@ -301,6 +309,22 @@
    {
     "definition": "Concept: consistency; basis: straight-line or reducing-balance; policy: this business uses straight line at 10% a year.",
     "term": "(Higher Level) Concept, basis and policy chain for depreciation"
+   },
+   {
+    "definition": "Profit and assets are overstated or understated, because items that belong to another period are included or left out.",
+    "term": "Effect on profit and assets of not using the accruals basis (cash basis)"
+   },
+   {
+    "definition": "A provision for bad debts (expected losses recognised) and depreciation.",
+    "term": "Two other applications of prudence besides closing stock"
+   },
+   {
+    "definition": "What counts as material depends on the size of the business and the item; a €50 error is trivial for a large firm and important for a very small one.",
+    "term": "How the size of a business affects materiality"
+   },
+   {
+    "definition": "Assets = capital + liabilities. It holds after every transaction because each transaction has two effects.",
+    "term": "The accounting equation and when it holds"
    }
   ],
   "notes": [
@@ -587,6 +611,30 @@
    {
     "definition": "To find the profit figure for outsiders such as the tax authorities and a bank (external use), and to give the owner information to run the business (internal use).",
     "term": "Why a sole trader keeps accounts"
+   },
+   {
+    "definition": "A sole trader is the most common form of business in Ireland and covers many small businesses and farms.",
+    "term": "How common is the sole trader form of business in Ireland?"
+   },
+   {
+    "definition": "A trial balance lists every ledger balance, debits on one side and credits on the other; the two totals agree if the double-entry was correct. The final accounts are prepared from it plus the year-end adjustments.",
+    "term": "What a trial balance lists and what its totals show"
+   },
+   {
+    "definition": "'For the year ended [date]' heads the Trading, Profit and Loss Account (a period); 'as at [date]' heads the Balance Sheet (a moment).",
+    "term": "Heading wording: 'for the year ended' versus 'as at'"
+   },
+   {
+    "definition": "It is added to this year's net profit to give the profit and loss balance at the year end, shown at the foot of the account.",
+    "term": "Profit and loss balance from earlier years in the trial balance"
+   },
+   {
+    "definition": "Shown separately, at the figure given, above the fixed assets in the SEC schemes. No figure or amortisation is taught here.",
+    "term": "Where an intangible fixed asset such as patents is shown"
+   },
+   {
+    "definition": "They show how much the owner has taken out, let the true profit and the capital left in the business be found, and keep private and business money separate.",
+    "term": "Why records of drawings matter"
    }
   ],
   "notes": [
@@ -888,6 +936,30 @@
    {
     "definition": "180 minutes ÷ 400 marks = 0.45 minutes per mark, so Q1 (120 marks) is about 54 minutes.",
     "term": "Time per mark in the exam"
+   },
+   {
+    "definition": "No. The purchase of a fixed asset is not an expense; only the depreciation is. The asset goes in the Balance Sheet at cost.",
+    "term": "Is buying a fixed asset an expense?"
+   },
+   {
+    "definition": "List them by name, such as 'wages due' and 'insurance prepaid', not lumped into creditors or debtors.",
+    "term": "How to list accrued and prepaid items in the Balance Sheet"
+   },
+   {
+    "definition": "FIFO only for stock calculations; the closing stock figure is given in Q1.",
+    "term": "Stock method used in Q1 and where the closing stock figure comes from"
+   },
+   {
+    "definition": "A corrected bank balance on the debit side is a current asset; a credit balance (overdraft) is a current liability.",
+    "term": "Corrected bank balance: debit side versus credit side"
+   },
+   {
+    "definition": "Closing stock; stationery or supplies; accrued expenses; prepaid expenses; income due; income in advance; loan interest due; depreciation (rate, cost or NBV); bad debts; provision; bad debts recovered; owner's goods; private part of expense; bank statement items; split of an expense.",
+    "term": "Q1 checklist: the 15 points to tick off"
+   },
+   {
+    "definition": "Q1 alone (120 marks), or any two of Q2-4 (60 marks each). From 2021 Q1 is (A) or (B), and the sole trader question has been Q1A.",
+    "term": "Section 1 choice: Q1 or other questions"
    }
   ],
   "notes": [
@@ -1212,6 +1284,22 @@
    {
     "definition": "A reserve is not a sum of money held in the bank; the assets it is backed by are in the balance sheet.",
     "term": "Reserves are not cash"
+   },
+   {
+    "definition": "Sole trader, then private company, then public company. A sole trader forms a company to raise more capital, to gain limited liability and to continue after the owner's death.",
+    "term": "Natural progression of business ownership from sole trader"
+   },
+   {
+    "definition": "Shares issued at par are issued at their nominal value. The whole amount received is share capital.",
+    "term": "Shares issued at par: what is received and where it goes"
+   },
+   {
+    "definition": "In the exam questions on this course, shares issued are fully paid, so issued = called-up = paid-up. Authorised is usually larger.",
+    "term": "Issued, called-up and paid-up capital when shares are fully paid"
+   },
+   {
+    "definition": "Reserves keep profit in the business for expansion, replacing assets and bad years, so the company is not forced to pay out all its profit. They show previous success and prudence.",
+    "term": "Purpose of reserves"
    }
   ],
   "notes": [
@@ -1499,6 +1587,22 @@
    {
     "definition": "First interest, to reach net profit before taxation; then tax; then dividends and transfers to reserves, to reach retained profit.",
     "term": "Order of deductions after operating profit"
+   },
+   {
+    "definition": "A limited company is required by law to prepare final accounts (Trading, Profit and Loss Account and Balance Sheet) for each financial year.",
+    "term": "Legal duty of a limited company on final accounts"
+   },
+   {
+    "definition": "The directors are responsible for the preparation of the financial statements.",
+    "term": "Who is responsible for preparing a company's financial statements"
+   },
+   {
+    "definition": "Internal accounts are for the directors, managers and shareholders and use the layout in this chapter. Published accounts are a fuller, standard-format set sent outside the company.",
+    "term": "Internal accounts compared with published accounts"
+   },
+   {
+    "definition": "A company is owned by shareholders, so it has no drawings and no owner's capital account. The owners' stake is share capital and reserves.",
+    "term": "Owners' stake in a company instead of drawings and capital account"
    }
   ],
   "notes": [
@@ -2050,6 +2154,14 @@
    {
     "definition": "Issued when any one or more of the five conditions is not met or the auditor cannot conclude; it states which elements of the accounts or directors' report are unsatisfactory.",
     "term": "(Higher Level) A qualified report: when and what it says"
+   },
+   {
+    "definition": "The chairperson's statement is not examined and is not part of the directors' report list.",
+    "term": "Is the chairperson's statement examined, and is it in the directors' report list?"
+   },
+   {
+    "definition": "Plcs must use the vertical operating format, Format 1, laid out as the Companies Acts require, and must give notes to the accounts; workings are kept apart; accounts are audited and come with the directors' and auditor's reports.",
+    "term": "Effect of company law on the form and content of a plc's published statements"
    }
   ],
   "notes": [
@@ -2304,6 +2416,22 @@
    {
     "definition": "Pick a figure, state the trend between the two years, and comment on what it means for the company, using ratios and the cash flow statement as evidence.",
     "term": "(Higher Level) Method for commenting on a published report"
+   },
+   {
+    "definition": "Debtors include investment income due. Other creditors include amounts due for debenture interest, auditors' fees, directors' fees and a claim provided for; taxation is the corporation tax provided.",
+    "term": "What debtors and other creditors include in a published balance sheet"
+   },
+   {
+    "definition": "The amount of interest payable on the debentures, with the amount and the repayment year of the debentures.",
+    "term": "What the interest payable note shows"
+   },
+   {
+    "definition": "The profit and loss account, the balance sheet, the notes (accounting policies, dividends, fixed assets, contingent liability and commitments), and the directors' and auditor's reports.",
+    "term": "Sources used to read a published report"
+   },
+   {
+    "definition": "Legal (the Companies Acts fix the format and the notes); accounting standards; and the directors' choices of policy, such as depreciation rates, revaluing buildings and how stock is valued (stated in note 1).",
+    "term": "Three influences on the content of a published report"
    }
   ],
   "notes": [
@@ -2611,6 +2739,14 @@
    {
     "definition": "Compare the unit cost of making with the outside price; if the fixed costs would continue anyway, compare only the variable cost per unit, and state the assumption.",
     "term": "Make or buy: method"
+   },
+   {
+    "definition": "Manufacturing account first (it gives the cost of production), then trading, profit and loss account, then balance sheet.",
+    "term": "Order in which the four accounts are prepared for a manufacturer"
+   },
+   {
+    "definition": "It is the same classification used when costing products in management accounting.",
+    "term": "Where the direct/indirect and factory/non-factory classification is used again"
    }
   ],
   "notes": [
@@ -2918,6 +3054,10 @@
    {
     "definition": "Cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up; with a margin, cost = selling price × (1 − margin).",
     "term": "Cost from a selling price with a mark-up"
+   },
+   {
+    "definition": "Gross and net profit are understated by that amount, and stock, current assets and capital are understated.",
+    "term": "Effect on profit and balance sheet of closing stock undervalued by an amount"
    }
   ],
   "notes": [
@@ -3136,6 +3276,18 @@
    {
     "definition": "A high turnover tends to go with a low mark-up or margin, and a low turnover with a high one; gross profit = profit per item × items sold.",
     "term": "Link between turnover and margin"
+   },
+   {
+    "definition": "When it is out of line with the industry norm, or changes from year to year (teacher guidelines 5.11).",
+    "term": "When a firm's mark-up or margin signals a need for investigation"
+   },
+   {
+    "definition": "Margins come under pressure: customers buy less or look for lower prices, so firms cut mark-up to keep turnover up (teacher guidelines 5.11).",
+    "term": "Margins in a recession and the firm's response"
+   },
+   {
+    "definition": "Compare stock turnover with the previous year and with similar firms; a fall suggests stock building up or slowing sales.",
+    "term": "What a fall in stock turnover compared with last year and similar firms suggests"
    }
   ],
   "notes": [
@@ -3379,6 +3531,34 @@
    {
     "definition": "The closing balance is cash actually held; the surplus matches income and expenditure to the year (amounts due or prepaid, depreciation, stock) and leaves out capital items.",
     "term": "Why the closing balance differs from the surplus"
+   },
+   {
+    "definition": "Watch all spending, keep in mind the purpose the club was founded for, and do not hold back its long-term development through over-cautious spending.",
+    "term": "Treasurer's attitude to spending and the club's long-term development"
+   },
+   {
+    "definition": "To know how much money the club has and where it came from and went; to account to the members (e.g. at the AGM); to show whether income covers running costs; to give the committee figures to plan and decide.",
+    "term": "Four purposes of record-keeping in a club"
+   },
+   {
+    "definition": "The committee's instructions and the treasurer's notes: depreciation rates, years over which life membership is credited to income, and amounts due or prepaid at the year end.",
+    "term": "Source of the adjustments in club accounts"
+   },
+   {
+    "definition": "An annual grant, annual sponsorship and a National Lottery grant are income.",
+    "term": "Which grants and sponsorship count as club income"
+   },
+   {
+    "definition": "A bar trading account; the bar profit or loss is transferred to the income and expenditure account.",
+    "term": "What a club that buys and sells goods prepares, and where its profit goes"
+   },
+   {
+    "definition": "Income earned on the club's investments, shown in the income and expenditure account, adjusted for interest due.",
+    "term": "Investment interest in club accounts"
+   },
+   {
+    "definition": "Use the same test: a day-to-day running cost is revenue expenditure; a purchase of a lasting asset is capital expenditure.",
+    "term": "Classifying match, competition and affiliation costs"
    }
   ],
   "notes": [
@@ -3707,6 +3887,34 @@
    {
     "definition": "Short-term: fundraising events, raffles and lotto, a levy, subscriptions. Long-term: grants, loans, increased subscriptions.",
     "term": "(Higher Level) Short-term and long-term sources of income"
+   },
+   {
+    "definition": "Entrance fees are income of the year they are received, so they are not in the opening accumulated fund.",
+    "term": "Entrance fees and the opening accumulated fund"
+   },
+   {
+    "definition": "Debit: balance b/d subscriptions due, balance c/d subscriptions prepaid, transfer to income and expenditure (balancing figure). Credit: balance b/d prepaid, bank, balance c/d due. Both sides total the same.",
+    "term": "Layout of a subscriptions ledger account"
+   },
+   {
+    "definition": "It is written off as an expense, for example a dishonoured cheque not recovered.",
+    "term": "Treatment of a debt that cannot be collected"
+   },
+   {
+    "definition": "The surplus includes non-cash items (depreciation, life membership credited), amounts due and prepaid, and changes in stock and creditors; the bank also moves for capital payments such as equipment.",
+    "term": "Why the surplus differs from the increase in the bank balance"
+   },
+   {
+    "definition": "Below the fixed assets, as financial assets, at the amount invested.",
+    "term": "Where investments appear on the Balance Sheet"
+   },
+   {
+    "definition": "Higher subscriptions give income the committee can spend where it likes, but some members may leave; a levy is for a stated purpose only.",
+    "term": "(Higher Level) Raising subscriptions compared with a levy"
+   },
+   {
+    "definition": "The purpose for which the club was founded, and it should not hinder long-term development through over-cautious spending.",
+    "term": "(Higher Level) What advice on financing should keep in mind"
    }
   ],
   "notes": [
@@ -4073,6 +4281,10 @@
    {
     "definition": "Net profit as a percentage of fees; current ratio = current assets : current liabilities; acid test ratio = (current assets − stock) : current liabilities.",
     "term": "Interpreting a service firm: ratios"
+   },
+   {
+    "definition": "Collect fees owed faster, raise fees, cut an expense, reduce drawings, invest a surplus bank balance, or borrow to buy equipment.",
+    "term": "Decisions the owner of a service firm can make from the accounts"
    }
   ],
   "notes": [
@@ -4441,6 +4653,10 @@
    {
     "definition": "Net profit depends on the basis used for shared expenses, and shared costs such as rent are still paid if a department closes, so total profit may not rise.",
     "term": "(Higher Level) Why closing a weak department may not help"
+   },
+   {
+    "definition": "They are in the receiving department's closing stock.",
+    "term": "Where goods transferred in and unsold at year end appear"
    }
   ],
   "notes": [
@@ -4740,6 +4956,46 @@
    {
     "definition": "Total net assets = capital + any long-term loan.",
     "term": "Balancing check for the farm balance sheet"
+   },
+   {
+    "definition": "An ordinary trading and profit and loss account, as for any business, then a balance sheet. The enterprise analysis step is needed only when there are two or more enterprises.",
+    "term": "Accounts prepared by a farmer with only one enterprise"
+   },
+   {
+    "definition": "The totals of the analysis columns are the figures used in the enterprise analysis accounts; shared totals are divided as the question instructs.",
+    "term": "Where analysis column totals of the cash book are used"
+   },
+   {
+    "definition": "Closing stock is a current asset in the balance sheet. Opening stock is the closing stock of the year before.",
+    "term": "Where closing stock appears in the farm balance sheet; what opening stock is"
+   },
+   {
+    "definition": "It changes profit, the balance sheet and next year's opening stock figure. Cost of sales, gross profit, net profit, tax liability, ratios and the amount the farmer may borrow are also affected.",
+    "term": "Effects of a wrong closing stock"
+   },
+   {
+    "definition": "Machinery bought during the year is depreciated for the full year at the rate on its cost, so the base is opening cost plus additions. Follow the question's instruction where given.",
+    "term": "Depreciation base for machinery bought during the year (2024 HL)"
+   },
+   {
+    "definition": "A list of assets and liabilities (land, farm buildings, machinery at cost, livestock value, bank, electricity due, wages due). Use the values as given.",
+    "term": "What Ordinary Level farm questions give for the balance sheet"
+   },
+   {
+    "definition": "A loss in one enterprise is deducted from the other enterprise's profit.",
+    "term": "Treatment of a loss in one enterprise"
+   },
+   {
+    "definition": "Fixed assets, current assets, current liabilities, net current assets (working capital), total net assets, financed by capital (and any long-term loan).",
+    "term": "Layout of the vertical farm balance sheet"
+   },
+   {
+    "definition": "Drawings = drawings of cash plus produce used by the family. The trial balance gives stocks, purchases, sales and cash drawings; enterprise accounts give the gross profits.",
+    "term": "Drawings in the trial balance route (Ordinary Level)"
+   },
+   {
+    "definition": "The full year's interest is the expense (paid plus due). The amount due is a current liability.",
+    "term": "Loan interest due at the year end"
    }
   ],
   "notes": [
@@ -5162,6 +5418,14 @@
    {
     "definition": "Per hectare = gross profit ÷ hectares; per animal = gross profit ÷ number of animals.",
     "term": "(Higher Level) Per hectare and per animal"
+   },
+   {
+    "definition": "Yes. The cost of sales layout and the increase in value layout give the same profit (one number, two layouts). Use the one the question suggests and state which method is used.",
+    "term": "Do the two enterprise account layouts give the same profit?"
+   },
+   {
+    "definition": "Matters the accounts do not show, such as prices, labour and land suited to the enterprise, may be mentioned briefly. The advice rests on the figures.",
+    "term": "Other matters outside the accounts in a Higher Level comparison"
    }
   ],
   "notes": [
@@ -5493,6 +5757,22 @@
    {
     "definition": "When the auditor is not satisfied, or is unable to conclude, that any one or more of the conditions apply; the report states which parts are unsatisfactory.",
     "term": "(Higher Level) When a report is qualified"
+   },
+   {
+    "definition": "The form and content of an interim report are not required.",
+    "term": "(Higher Level) What is required for the form and content of an interim report"
+   },
+   {
+    "definition": "The Accounting Standards Board.",
+    "term": "(Higher Level) Source of the FRSs and SSAPs that accountants must follow"
+   },
+   {
+    "definition": "The Companies Acts require the auditor to certify the true and fair view; the statutory requirement for an audit means the audit is required by law for companies.",
+    "term": "(Higher Level) Why a company must have an audit, and what the auditor certifies"
+   },
+   {
+    "definition": "Through procedures for enforcing accounting standards in Ireland (through the standard-setting mechanism) and through the auditor.",
+    "term": "(Higher Level) How compliance with regulation is monitored"
    }
   ],
   "notes": [
@@ -5785,6 +6065,34 @@
    {
     "definition": "A covenant or standing order for a charitable donation is a business expense, not drawings, unless the question says it is private.",
     "term": "Charitable donation paid by the business"
+   },
+   {
+    "definition": "A full set of books costs money and time to keep, and a small business may not think it worth the cost.",
+    "term": "Why some businesses keep incomplete records"
+   },
+   {
+    "definition": "Net worth method, control account method, and [HL] mark-up, margin and ratio method. Ordinary Level is examined on net worth and control accounts only.",
+    "term": "Three methods of preparing accounts from incomplete records, and which Ordinary Level examines"
+   },
+   {
+    "definition": "It is cheap and simple to keep, which suits a small sole trader with few transactions; final accounts can still be prepared from what exists.",
+    "term": "Advantage of keeping incomplete records"
+   },
+   {
+    "definition": "The owner has little information for analysis and decision-making, and the figures are hard to verify.",
+    "term": "Incomplete records: drawback for analysis and verification"
+   },
+   {
+    "definition": "The owner's list of assets and liabilities, bank statements (lodgements and payments), cash records, invoices and receipts, and a count of stock at the end of the year.",
+    "term": "Sources of the figures in an incomplete records question"
+   },
+   {
+    "definition": "Where possible a figure is checked against a second source, such as the bank statement against the owner's cheque records; an estimate given in the question is accepted as given.",
+    "term": "Checking a figure in incomplete records, and a given estimate"
+   },
+   {
+    "definition": "The same formula is used; a negative answer is a net loss.",
+    "term": "Net worth method when closing net worth is lower than opening net worth"
    }
   ],
   "notes": [
@@ -6098,6 +6406,10 @@
    {
     "definition": "Cost of sales, sales, gross profit, net profit, expenses, purchases, credit sales, debtors, credit purchases, creditors; then complete the final accounts.",
     "term": "(Higher Level) Order of work with ratios"
+   },
+   {
+    "definition": "It assumes the same mark-up on all goods sold in the period, so its results are estimates.",
+    "term": "(Higher Level) Assumption and limit of the mark-up and margin method"
    }
   ],
   "notes": [
@@ -6772,6 +7084,14 @@
    {
     "definition": "Headed to, from, date and subject, then an introduction, headed findings that quote figures from the statement, and a conclusion or recommendation.",
     "term": "(Higher Level) Format of a report to management"
+   },
+   {
+    "definition": "It is asked as part of the Q6 or Q7 answer on papers at both levels (5 marks in 2024 OL, 10 marks in 2023 OL); it is the last part of the statement.",
+    "term": "Where the net debt reconciliation is asked in the exam"
+   },
+   {
+    "definition": "New debentures or loans, and rising net debt, mean more interest and more risk; repaying debt means lower dependence.",
+    "term": "(Higher Level) Dependence on borrowing: what new loans or debentures mean"
    }
   ],
   "notes": [
@@ -7051,6 +7371,30 @@
    {
     "definition": "It depends on the ratio: a rise in ROCE is good, but a rise in the debtors collection period is bad; say which and why.",
     "term": "Is a higher ratio good or bad?"
+   },
+   {
+    "definition": "€120,000 of profit means something different for a firm with €800,000 of sales than for one with €8,000,000, so the figures need a comparison.",
+    "term": "Why one year's figures say little on their own"
+   },
+   {
+    "definition": "Problem areas tell management what to put right, and strengths tell management what to protect.",
+    "term": "What problem areas and strengths found by ratio analysis tell management"
+   },
+   {
+    "definition": "Customers want the supplier to stay in business and keep supplying; they are interested in profitability and liquidity.",
+    "term": "What customers want from a supplier's ratios"
+   },
+   {
+    "definition": "Tax, employment, statistical returns and regulation; they are interested in profit, sales and employment ratios.",
+    "term": "What the government and its agencies use ratios for"
+   },
+   {
+    "definition": "A business affects the local community (jobs, spending, environment) and its survival matters to them; they are interested in profitability and growth.",
+    "term": "Why the public is interested in a business's ratios"
+   },
+   {
+    "definition": "Ratios do not tell the cause of a result, and they must be read together, not one at a time.",
+    "term": "What ratios cannot tell you, and how to read them"
    }
   ],
   "notes": [
@@ -7315,6 +7659,18 @@
    {
     "definition": "Share prices and EPS are in cent, so put both in cent before dividing.",
     "term": "Units for investment ratios"
+   },
+   {
+    "definition": "Profitability and efficiency ratios; working capital ratios; liquidity/solvency ratios; gearing ratios; investment ratios.",
+    "term": "The five groups of ratios (all five are required)"
+   },
+   {
+    "definition": "Sales, cost of sales, gross profit, net profit, interest and dividends come from the Trading, Profit and Loss Account; stock, debtors, bank, creditors, capital and loans come from the Balance Sheet.",
+    "term": "Which statement each ratio figure comes from"
+   },
+   {
+    "definition": "Expenses ÷ sales × 100, using a named expense or the total of the expenses.",
+    "term": "Expenses to sales formula"
    }
   ],
   "notes": [
@@ -7584,6 +7940,46 @@
    {
     "definition": "Shareholder: dividends, cover, EPS, share value, prospects. Lender or debenture holder: ROCE against the interest rate, interest cover, gearing, liquidity. Share buyer: P/E, yield, dividend cover, market value.",
     "term": "(Higher Level) What to write for each user"
+   },
+   {
+    "definition": "More productive staff; check the figures against pay and staff costs.",
+    "term": "What higher profit per employee and sales per employee mean"
+   },
+   {
+    "definition": "A higher figure means stock is selling faster, less money is tied up and there is less risk of stock going out of date; a low or falling figure points to slow stock or overstocking.",
+    "term": "What a high or low stock turnover means"
+   },
+   {
+    "definition": "Free credit from suppliers, but too long risks losing credit terms and discounts and harming the firm's reputation; compare it with the debtors period.",
+    "term": "What a longer creditors collection period means"
+   },
+   {
+    "definition": "A higher or rising figure means the company has no problem paying its interest; a fall means less margin of safety.",
+    "term": "What a higher or falling interest cover means"
+   },
+   {
+    "definition": "Name the ratio, give the figure for each year, and say whether the firm is more or less dependent on loan finance.",
+    "term": "Ordinary Level comment on gearing"
+   },
+   {
+    "definition": "A rising EPS means the earnings of each ordinary share are growing; DPS shows the cash actually paid per share.",
+    "term": "What a rising EPS and the DPS show"
+   },
+   {
+    "definition": "Yield is the return in dividends on the market price of a share; compare it with the return on a risk-free investment. A rising share price lowers the yield if the dividend stays the same.",
+    "term": "How to judge dividend yield and the effect of a rising share price"
+   },
+   {
+    "definition": "Stock market confidence in the company.",
+    "term": "What a rise in the market value of the share indicates"
+   },
+   {
+    "definition": "Both strengths and weaknesses: the trading operations (profitability and efficiency) and the financial management of working capital (stock, debtors, creditors, liquidity) and of long-term funds (gearing, interest cover, loans, capital).",
+    "term": "(Higher Level) What a report comments on"
+   },
+   {
+    "definition": "Use the sector facts in the question (the industry and its outlook), plus the market value trend; do not add sector facts of your own.",
+    "term": "(Higher Level) Where the report's prospects facts come from"
    }
   ],
   "notes": [
@@ -7910,6 +8306,10 @@
    {
     "definition": "It depends on the level of management: a cost a senior manager can change may not be controllable by a department manager. Performance is judged on controllable costs only.",
     "term": "(Higher Level) Why is a cost controllable or not?"
+   },
+   {
+    "definition": "Manufacturing organisations, job/batch costing (made to order or for stock), product costing, break-even and what-if analyses, and comparing budgets with actual outcomes.",
+    "term": "Scope of the costing and budgeting section"
    }
   ],
   "notes": [
@@ -8814,6 +9214,10 @@
    {
     "definition": "Linear costs and revenue; constant selling price; fixed costs unchanged over the range; a single product; production equals sales; results are estimates for current conditions only.",
     "term": "Limitations of break-even analysis: list"
+   },
+   {
+    "definition": "A larger margin of safety means a lower risk of making a loss if sales fall short of budget. Profit also equals margin of safety units x contribution per unit (a check).",
+    "term": "Meaning of a larger margin of safety, and the profit check"
    }
   ],
   "notes": [
@@ -9016,6 +9420,22 @@
    {
     "definition": "Absorption costing, because it agrees with standard accounting practice and matches costs to revenues; marginal costing is used for internal decisions.",
     "term": "Which costing method for the financial accounts"
+   },
+   {
+    "definition": "Management can see how much a forecast can be wrong before a loss results, and plan ahead for different outcomes.",
+    "term": "Uses of sensitivity analysis for management"
+   },
+   {
+    "definition": "Round break-even units up to a whole unit in each scenario, and label the answer \"units\".",
+    "term": "Rounding a break-even answer in each sensitivity scenario"
+   },
+   {
+    "definition": "Two statements side by side, in order: the marginal costing statement first (variable costs, closing stock at variable cost, contribution, fixed costs, profit), then the absorption costing statement (all production costs, closing stock at full cost, profit).",
+    "term": "Layout when comparing marginal and absorption costing statements"
+   },
+   {
+    "definition": "Closing stock is 20% of the production cost under each method.",
+    "term": "Closing stock fraction when 2,000 of 10,000 units made are unsold"
    }
   ],
   "notes": [
@@ -9249,6 +9669,18 @@
    {
     "definition": "A budget can show in advance a problem such as too little cash, too little production capacity or a loss, so action is taken before it happens.",
     "term": "Early warning from a budget"
+   },
+   {
+    "definition": "A budget is a tool, not a guarantee: it does not itself make profit; it helps management decide and then check.",
+    "term": "A budget and profit: does a budget make profit?"
+   },
+   {
+    "definition": "The starting budget changes and the other budgets are redrawn from it.",
+    "term": "Effect on the other budgets when the principal budget factor changes"
+   },
+   {
+    "definition": "The actual results of the past year (the normal accounts) are the starting point for the budget of the next period.",
+    "term": "Starting point for next period's budget in many cases"
    }
   ],
   "notes": [
@@ -9485,6 +9917,22 @@
    {
     "definition": "Cost of sales = sales ÷ (1 + mark-up %).",
     "term": "Cost of sales when the margin is a mark-up on cost"
+   },
+   {
+    "definition": "The firm must make enough to meet sales and to build the closing stock wanted, but it does not need to make what it already has in opening stock.",
+    "term": "Why opening stock is deducted in the production budget"
+   },
+   {
+    "definition": "Cost per unit x budgeted production for each product, added, equals the cost of manufacture.",
+    "term": "Check on cost of manufacture using cost per unit"
+   },
+   {
+    "definition": "Each expense is listed with its budgeted amount, subtotals for the two groups, and a total. A percentage of sales (for example, commission) is calculated on budgeted sales.",
+    "term": "Layout of the non-factory expenses budget and a percentage-of-sales expense"
+   },
+   {
+    "definition": "Any interest on a loan, and any other item given, is entered at the amount budgeted for the period (annual interest, not a month's, if the period is a year).",
+    "term": "Amount entered for loan interest in a budget"
    }
   ],
   "notes": [
@@ -9869,6 +10317,14 @@
    {
     "definition": "Market research and sales staff opinion, trends and the economy, selling price, competition, past sales or sales of other outlets, and luxury or necessity.",
     "term": "Factors in forecasting sales"
+   },
+   {
+    "definition": "Including VAT: the customer pays the full VAT-inclusive amount, so that is the receipt. Excluding VAT: add the VAT at the rate stated.",
+    "term": "Cash budget receipt when sales are given including VAT, and excluding VAT"
+   },
+   {
+    "definition": "That part is not received and is left out of receipts; the bad debt itself, and any provision for bad debts, is not a payment or a receipt.",
+    "term": "Cash budget: credit sales that will never be paid"
    }
   ],
   "notes": [
@@ -10271,6 +10727,10 @@
    {
     "definition": "Benefits: control of costs, responsibility, motivation, early warning. Limitations: a budget too tight discourages, one that ignores changes goes out of date, and managers can manipulate it.",
     "term": "(Higher Level) Benefits and limitations of budgetary control"
+   },
+   {
+    "definition": "Name the biggest adverse differences, say the likely cause and the manager responsible (production manager for materials, sales manager for sales), and suggest an action.",
+    "term": "(Higher Level) What a written comment on the comparison table should contain"
    }
   ],
   "notes": [
@@ -10607,6 +11067,34 @@
    {
     "definition": "Break-even units = fixed costs ÷ contribution per unit, where contribution = selling price − variable cost. Current ratio = current assets ÷ current liabilities.",
     "term": "Spreadsheet formulas: break-even and current ratio"
+   },
+   {
+    "definition": "Drawings are not an expense: they reduce the owner's capital, so unrecorded or mixed-up drawings give a wrong net profit and a wrong capital figure.",
+    "term": "Why records of drawings matter: drawings and expenses"
+   },
+   {
+    "definition": "A book of first entry and a ledger account together, with a debit side for receipts and a credit side for payments.",
+    "term": "The cash book: what kind of book it is and which side is which"
+   },
+   {
+    "definition": "Debit side 3,400 (2,000 opening, 900 sales, 500 debtor); credit side 2,200 (rent 400, creditor 1,200, wages 600). Balance c/d 1,200, which becomes balance b/d on 1 April.",
+    "term": "Worked bank account: opening 2,000, receipts 1,400, payments 2,200, closing balance"
+   },
+   {
+    "definition": "Records transactions, posts to the ledger automatically, produces trial balances and final accounts, and keeps a database of customers, suppliers and stock.",
+    "term": "What a computer accounting package does automatically"
+   },
+   {
+    "definition": "Closing cash = opening cash + receipts − payments; the closing cash becomes next month's opening by a cell reference.",
+    "term": "Spreadsheet cash budget: closing cash formula"
+   },
+   {
+    "definition": "Gross profit = sales − cost of sales; net profit = gross profit − expenses. With formulas the statement updates when a figure changes.",
+    "term": "Spreadsheet final accounts: gross profit and net profit formulas"
+   },
+   {
+    "definition": "A spreadsheet can draw a graph from a table, such as a break-even chart.",
+    "term": "What a spreadsheet chart does"
    }
   ],
   "notes": [
@@ -10937,6 +11425,18 @@
    {
     "definition": "Trade creditors, VAT, and PAYE and PRSI, shown as separate lines and added to one total.",
     "term": "Creditors in the Balance Sheet: lines under current liabilities"
+   },
+   {
+    "definition": "The same logic applies to receipts: sale proceeds of a fixed asset treated as sales overstate profit.",
+    "term": "Effect on profit of treating fixed asset sale proceeds as sales"
+   },
+   {
+    "definition": "A mistake in one year also changes the next year's opening capital, so the Balance Sheet carries the error forward.",
+    "term": "How an error in one year affects the next year"
+   },
+   {
+    "definition": "The rate in a question is given in the question. Rates, registration thresholds and exempt supplies: do not state a current rate as a fact.",
+    "term": "Where the VAT rate in an exam question comes from"
    }
   ],
   "notes": [
@@ -11201,6 +11701,18 @@
    {
     "definition": "Only the business part is charged to the Profit and Loss Account; the private part is treated as drawings.",
     "term": "Private part of an expense"
+   },
+   {
+    "definition": "A provision for an asset is deducted from that asset in the Balance Sheet; the provision for bad debts is deducted from debtors.",
+    "term": "Balance Sheet treatment of a provision for an asset"
+   },
+   {
+    "definition": "Opening received-in-advance b/d on the credit side; closing received-in-advance c/d on the debit side; cash received on the credit side. The Profit and Loss transfer (debit side) is the income for the year.",
+    "term": "Income account with income received in advance: which sides?"
+   },
+   {
+    "definition": "A provision for bad debts is deducted from debtors in current assets.",
+    "term": "Where the provision for bad debts appears in current assets"
    }
   ],
   "notes": [
@@ -11452,6 +11964,14 @@
    {
     "definition": "Prudence: assets and profit must not be overstated. Matching: the expected loss is charged to the year the credit sales were made.",
     "term": "Two reasons for a provision"
+   },
+   {
+    "definition": "The customer's business closes or is wound up, the customer is made bankrupt, cannot be traced, dies without means to pay, or simply refuses to pay and it is not worth the cost of pursuing.",
+    "term": "Ways a bad debt can arise"
+   },
+   {
+    "definition": "If there is no opening provision (the first year), the whole new provision is the increase.",
+    "term": "Increase in provision when there is no opening provision"
    }
   ],
   "notes": [
@@ -11701,6 +12221,10 @@
    {
     "definition": "The rate; whether it is on cost or on NBV; whether there is a scrap value; the treatment of the year of purchase.",
     "term": "Four things to read before calculating depreciation"
+   },
+   {
+    "definition": "In a trial balance the asset is shown at cost and the provision for depreciation to date is a credit balance; the year's charge is added to it to give the closing accumulated depreciation.",
+    "term": "Trial balance treatment of an asset and its provision for depreciation"
    }
   ],
   "notes": [
@@ -12005,6 +12529,14 @@
    {
     "definition": "From date of purchase to date of disposal: add the part-year charge to the date of sale. Full year in the year of purchase and none in the year of disposal: use the amount at the start of the year.",
     "term": "Depreciation in the year of disposal under the two policies"
+   },
+   {
+    "definition": "Complete the accounts for each year in turn; the disposal may fall in either year and each year has its own disposal account.",
+    "term": "Asked for two years: how to complete the accounts"
+   },
+   {
+    "definition": "Total assets rise by the increase in NBV and capital and reserves (the revaluation reserve) rise by the same amount, so the Balance Sheet still balances.",
+    "term": "Effect of a revaluation on the Balance Sheet totals"
    }
   ],
   "notes": [
@@ -12400,6 +12932,14 @@
    {
     "definition": "The true cash position, unrecorded items, errors by the bank and the business, delays in cheques and lodgements, a customer who could not pay, and possible fraud.",
     "term": "(Higher Level) What can a reconciliation reveal?"
+   },
+   {
+    "definition": "Tick each cheque on the statement's debit (payments) column against the credit side of the cash book, and each lodgement on the statement's credit column against the debit side. Compare the opening balances first: they should agree.",
+    "term": "Tick-off method: comparing statement and cash book"
+   },
+   {
+    "definition": "If the examiner can see the right items in the right place, marks are earned for them even if the final total is wrong.",
+    "term": "Why show workings in a bank reconciliation"
    }
   ],
   "notes": [
@@ -13118,6 +13658,18 @@
    {
     "definition": "The difference on the trial balance equals the net of the suspense lines in the journal entries, and the account closes with equal totals.",
     "term": "Check that the suspense account is right"
+   },
+   {
+    "definition": "Included in a balance sheet or expense figure, e.g. Creditors (including suspense). It need not be a debit balance. When the errors are corrected, the suspense figure is taken out of that line again.",
+    "term": "Where the suspense balance sits in a balance sheet before it is cleared"
+   },
+   {
+    "definition": "Right amount, right side, wrong account of the same type (e.g. a debtor's account). Correct it by debiting and crediting the two personal accounts.",
+    "term": "Correction for an error of commission"
+   },
+   {
+    "definition": "Separate the VAT from the net amount in the correction, using the VAT account (e.g. equipment bought on credit, entered in purchases at the VAT-inclusive figure).",
+    "term": "Correction of an error where VAT is involved"
    }
   ],
   "notes": [
@@ -13653,6 +14205,14 @@
    {
     "definition": "Drawings, capital introduced, revaluation, transfers to reserves and share issues.",
     "term": "Transactions that change capital but not profit"
+   },
+   {
+    "definition": "Same as a credit purchase or sale, but the bank changes in place of creditors or debtors.",
+    "term": "Cash or cheque purchase or sale of goods: what changes in place of creditors or debtors"
+   },
+   {
+    "definition": "Charged on the new value from the date of the revaluation (follow the rate and dates in the question).",
+    "term": "Depreciation on an asset after it is revalued"
    }
   ],
   "notes": [

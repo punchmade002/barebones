@@ -212,7 +212,8 @@
     { "term": "Balance Sheet extract for fixed assets: columns", "definition": "Cost | Accumulated depreciation | Net book value. Accumulated depreciation is the provision account's closing balance; NBV = cost − accumulated depreciation." },
     { "term": "Method for several assets bought at different dates", "definition": "Calculate each asset's depreciation separately for each year held, under the stated policy, to find the opening provision; then the current year's charge; then add the charge to the opening provision." },
     { "term": "Where does land go in depreciation?", "definition": "Land is not depreciated. When land and buildings are one figure, depreciate the buildings only." },
-    { "term": "Four things to read before calculating depreciation", "definition": "The rate; whether it is on cost or on NBV; whether there is a scrap value; the treatment of the year of purchase." }
+    { "term": "Four things to read before calculating depreciation", "definition": "The rate; whether it is on cost or on NBV; whether there is a scrap value; the treatment of the year of purchase." },
+    { "term": "Trial balance treatment of an asset and its provision for depreciation", "definition": "In a trial balance the asset is shown at cost and the provision for depreciation to date is a credit balance; the year's charge is added to it to give the closing accumulated depreciation." }
   ],
   "questions": [
     {

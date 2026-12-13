@@ -1,0 +1,491 @@
+CHAPTER acc21: write 2 new question(s), spread across its subsections.
+
+=== SUBSECTION acc21-s1: 1. Profit and cash; the reconciliation of operating profit
+--- PACKAGE (sections 1-3)
+# Package: acc21-s1 — Profit and cash; the reconciliation of operating profit (code ACC21.1)
+
+- **loId:** `acc21-s1` · **chapterId:** `acc21` · **syllabusRef:** 8.8
+- **Syllabus:** 8.8 "the importance of cash flow statements"; "the distinction between profit and cash"; "the distinction between items that do and do not involve the movement of cash"; "the different sources of cash inflows and outflows"; "the impact of the movement in working capital on cash flows"; completion bullets "understand the importance of cash flow statements/data", "be able to explain the difference between profit and cash", "be able to identify and treat items not involving the movement of cash", "be able to identify and classify the sources of cash inflows and cash outflows". Outline items §1–§5 (K26, first half). No Higher Level marking in these bullets.
+- **Prepared by:** a higher model, 2026-12-12. This subsection owns why cash flow statements matter, what cash means, why profit is not cash, which items move cash and which do not, the classification of cash flows under FRS 1 headings, how changes in stock, debtors and creditors affect cash, and the reconciliation of operating profit to net cash inflow from operating activities. Building the whole statement (the headings in order, the workings for tax, dividends and fixed assets, the net debt reconciliation, the abridged Profit and Loss Account and advising management) belongs to "The cash flow statement and what it shows". Depreciation and disposal entries are taught in the fixed assets chapters; here they are used only to find the charge and the profit or loss that the reconciliation needs. Use the SEC terms: Trading, Profit and Loss Account; Balance Sheet; stock; debtors; creditors; provision for bad debts. All figures are sample data.
+
+### 1. Must cover
+
+Why cash flow statements matter (one block)
+- [ ] I1 A cash flow statement shows the cash that came into the business and went out of it during the year, grouped under standard headings. It is a statement of cash flows, not a statement of profit.
+- [ ] I2 Companies are required to prepare one. Financial Reporting Standard 1 (FRS 1) requires it; a Financial Reporting Standard is a rule that must be applied to financial statements so they give a true and fair view and can be compared from year to year and between companies.
+- [ ] I3 Purposes: it shows that profit does not always equal cash; it shows the cash inflows and outflows of the past year; it helps to predict future cash flows and to plan finances; it gives information to assess liquidity and solvency; it complies with legal requirements; it supports an application for a loan.
+- [ ] I4 Users can judge liquidity (the ability to pay short-term debts as they fall due), viability (whether the business can carry on) and financial adaptability (the ability to find cash to meet unexpected needs or take up opportunities).
+- [ ] I5 Solvency is the ability of a company to pay all of its debts as they fall due (long term). A business is solvent if its total assets exceed its external (outside) liabilities.
+- [ ] I6 (assumed) The Balance Sheet and Profit and Loss Account are the sources the statement is built from (see the chapters on final accounts of companies and the Balance Sheet).
+
+Cash and the difference between profit and cash (one block)
+- [ ] P1 For the cash flow statement, cash means cash on hand plus deposits repayable on demand, less bank overdrafts. Cash equivalents are not required.
+- [ ] P2 Profit is income earned less expenses incurred in the year (the accruals concept); cash is money actually received and paid. The two differ because many items change profit without moving cash, and many cash movements do not change profit.
+- [ ] P3 Reasons why profit may rise without a similar rise in cash: stock is bought but not yet sold (cash paid, no expense); sales are made on credit (profit recorded, cash not yet received); depreciation reduces profit but no cash leaves; loan repayments reduce cash but are not an expense; fixed assets bought reduce cash but only the depreciation reaches the Profit and Loss Account; dividends and tax paid reduce cash.
+- [ ] P4 Comparison table: profit against cash (what it measures, where it is shown, what causes a difference).
+- [ ] P5 A business can be profitable and still run short of cash (it cannot pay its bills), or make a loss and still have cash; this is why users need both statements.
+
+Items that do and do not involve the movement of cash (one block)
+- [ ] N1 Items that do not involve cash: depreciation, profit or loss on the disposal of a fixed asset, provisions (for example the increase in the provision for bad debts), goodwill or a patent written off, revaluation of fixed assets, transfers to reserves.
+- [ ] N2 Treatment: an expense that did not use cash is added back to operating profit (depreciation, loss on disposal, increase in provision for bad debts, amounts written off); a profit that did not bring in cash is deducted (profit on disposal). The adjustment is made in the reconciliation of operating profit (see R1–R6).
+- [ ] N3 Depreciation charge for the year = closing provision for depreciation − opening provision + provision on assets sold. Use the provision for depreciation account (W1 in worked example 2).
+- [ ] N4 Profit or loss on disposal = proceeds − (cost − provision for depreciation on that asset). A loss means proceeds are below net book value. Use the disposal account.
+- [ ] N5 The cash received from the sale of the asset is a real cash inflow; it is not in the reconciliation but is shown under capital expenditure and financial investment in the statement (see "The cash flow statement and what it shows").
+- [ ] N6 The purchase of a fixed asset reduces cash but does not affect profit; only its depreciation does. It is a cash outflow for the statement, not an adjustment in the reconciliation.
+
+Sources of cash inflows and outflows (one block)
+- [ ] S1 Inflows: profits (cash from operations), proceeds from the sale of fixed assets, issue of shares or introduction of capital, receipt of loans or debentures, investment income received.
+- [ ] S2 Outflows: losses, purchase of fixed assets, repayment of loans or debentures, interest paid, tax paid, dividends paid, purchase of investments or government securities.
+- [ ] S3 Classification table: item, inflow or outflow, FRS 1 heading (worked example 4).
+- [ ] S4 FRS 1 headings the SEC schemes print, in order: operating activities; returns on investments and servicing of finance; taxation; capital expenditure and financial investment; equity dividends paid; management of liquid resources; financing. The teacher guidelines also use the name "investing activities" for the heading that covers the purchase and sale of fixed assets and investments.
+- [ ] S5 Which heading holds which item: interest paid and investment income received go under returns on investments and servicing of finance; tax paid under taxation; the purchase and sale of fixed assets under capital expenditure and financial investment; dividends paid to shareholders under equity dividends paid; the purchase of government securities under management of liquid resources; shares issued (with the share premium) and debentures or loans issued or repaid under financing.
+- [ ] S6 Direction matters: decide first whether cash came in (inflow, positive) or went out (outflow, shown in brackets), then the heading. Items that involve no cash (depreciation, provisions, revaluation) are not in the statement.
+
+How changes in working capital affect cash (one block)
+- [ ] W1 Working capital here means stock, debtors and creditors (the items that move with trading).
+- [ ] W2 An increase in stock reduces cash: cash was spent on stock that has not been sold. A decrease in stock increases cash.
+- [ ] W3 An increase in debtors reduces cash: sales were recorded as profit but customers have not paid. A decrease in debtors increases cash (customers paid what they owed from earlier).
+- [ ] W4 An increase in creditors increases cash: goods were received and expensed, but cash has not yet gone out. A decrease in creditors reduces cash (more was paid to suppliers than was bought on credit).
+- [ ] W5 Find each movement by comparing the closing and opening Balance Sheet figures (closing − opening). Layout: comparison table with the change and its effect on cash (worked example 5).
+- [ ] W6 Memory check: assets up = cash down; liabilities up = cash up.
+
+Reconciliation of operating profit to net cash inflow from operating activities (K26) (one block)
+- [ ] R1 Operating profit is the profit from trading before investment income, interest and tax, as given in the Profit and Loss Account extract.
+- [ ] R2 Layout, one column, in this order: operating profit; add depreciation (and other non-cash expenses); add loss on disposal or deduct profit on disposal; then each working capital movement with its sign; then net cash inflow from operating activities.
+- [ ] R3 Sign of each working capital line: increase in stock (bracketed, deduct); decrease in stock (add); increase in debtors (deduct); decrease in debtors (add); increase in creditors (add); decrease in creditors (deduct).
+- [ ] R4 A bracket means a deduction; an unbracketed figure is added. The final figure is "net cash inflow from operating activities" (or outflow if negative).
+- [ ] R5 The notes to the cash flow statement are not required, but every adjustment must be shown as its own line.
+- [ ] R6 The reconciliation figure is carried to the top of the cash flow statement under operating activities (worked example 6 and 7 here; the full statement is in "The cash flow statement and what it shows").
+- [ ] R7 The reconciliation shows why net cash from operations differs from operating profit: the non-cash items and the working capital movements.
+- [ ] R8 Other non-cash adjustments seen in the schemes: patent written off and goodwill written off (added back); increase in the provision for bad debts (added back). Show each as its own line.
+
+### 2. Checked facts and examples
+
+All figures are sample data (invented for teaching). No tax rates are used. The business is not named; call it "the company".
+
+| Item | Fact |
+|---|---|
+| I2 | FRS 1 requires companies to prepare a cash flow statement (outline guidelines 5.16; 2017 HL scheme gives the definition of a Financial Reporting Standard). |
+| I3 | The purposes listed are those printed in the 2015 HL scheme. |
+| I5 | Solvency: ability to pay all debts as they fall due; solvent if total assets exceed external liabilities (2017 HL and 2026 HL schemes). |
+| P1 | Cash = cash on hand and deposits repayable on demand, less bank overdrafts. |
+| N3 | Charge = closing provision − opening provision + provision on assets sold. |
+| N4 | Profit or loss on disposal = proceeds − (cost − provision). |
+| W2–W4 | Stock up = cash down; debtors up = cash down; creditors up = cash up. |
+| R2 | The SEC schemes print: Operating profit; Add depreciation; (loss on disposal); Increase/decrease in stock, debtors, creditors; Net cash inflow from operating activities. |
+| Named examples | No checked example of a real business. Do not name one. |
+
+**Worked example 1 (P4): profit and cash compared.** This is a table of words, not figures.
+
+```table
+| | Profit | Cash |
+| What it measures | Income earned less expenses incurred in the year | Money actually received and paid in the year |
+| Where it is shown | Profit and Loss Account | Cash flow statement; bank balance in the Balance Sheet |
+| Depreciation | Reduces profit | No cash leaves |
+| Credit sales | Counted when the sale is made | Counted when the debtor pays |
+| Purchase of a fixed asset | Only the depreciation reduces profit | The full price is paid out |
+| Repayment of a loan | Not an expense | Cash leaves |
+```
+
+**Worked example 2 (N1–N5): finding the depreciation charge and the loss on disposal.** Sample data: machinery at cost at the start of the year €100,000; machinery bought during the year by bank €40,000; one machine that cost €20,000 was sold for €4,000 by bank, with €14,000 of depreciation provided on it. Provision for depreciation at the start of the year €38,000; at the end of the year €39,000.
+W1: depreciation charge = 39,000 − 38,000 + 14,000 = 15,000.
+W2: loss on disposal = 20,000 − 14,000 − 4,000 = 2,000.
+
+```table
+| Dr | € | Cr | € |
+| Balance b/d | 100,000 | Disposal (cost of machine sold) | 20,000 |
+| Bank (machine bought) | 40,000 | Balance c/d | 120,000 |
+| | --- | | --- |
+| | **140,000** | | **140,000** |
+| | === | | === |
+| Balance b/d | 120,000 | | |
+```
+
+```table
+| Dr | € | Cr | € |
+| Disposal (provision on machine sold) | 14,000 | Balance b/d | 38,000 |
+| Balance c/d | 39,000 | Profit and Loss (charge for the year) | 15,000 |
+| | --- | | --- |
+| | **53,000** | | **53,000** |
+| | === | | === |
+| | | Balance b/d | 39,000 |
+```
+
+```table
+| Dr | € | Cr | € |
+| Machinery (cost) | 20,000 | Provision for depreciation | 14,000 |
+| | | Bank (proceeds) | 4,000 |
+| | | Profit and Loss (loss on disposal) | 2,000 |
+| | --- | | --- |
+| | **20,000** | | **20,000** |
+| | === | | === |
+```
+
+The first account is machinery at cost, the second the provision for depreciation, the third the disposal account. The €15,000 charge and the €2,000 loss are the two non-cash figures carried to worked example 6; the €4,000 proceeds are a cash inflow in the statement.
+
+**Worked example 3 (N1, N2): items that do not involve cash and how each is treated.**
+
+```table
+| Item | Does cash move? | Treatment in the reconciliation of operating profit |
+| Depreciation charge | No | Add back |
+| Loss on disposal of a fixed asset | No | Add back |
+| Profit on disposal of a fixed asset | No | Deduct |
+| Increase in provision for bad debts | No | Add back |
+| Patent or goodwill written off | No | Add back |
+| Transfer to reserves, revaluation of a fixed asset | No | Not in the statement (no cash and not in operating profit) |
+| Purchase of a fixed asset | Yes, outflow | Not in the reconciliation; shown in the statement |
+| Proceeds from sale of a fixed asset | Yes, inflow | Not in the reconciliation; shown in the statement |
+```
+
+**Worked example 4 (S3): classifying cash flows.**
+
+```table
+| Item | Inflow or outflow | FRS 1 heading |
+| Cash from trading (net cash from operations) | Inflow if positive | Operating activities |
+| Interest paid on debentures | Outflow | Returns on investments and servicing of finance |
+| Investment income received | Inflow | Returns on investments and servicing of finance |
+| Corporation tax paid | Outflow | Taxation |
+| Purchase of a fixed asset | Outflow | Capital expenditure and financial investment |
+| Proceeds from the sale of a fixed asset | Inflow | Capital expenditure and financial investment |
+| Dividends paid to ordinary shareholders | Outflow | Equity dividends paid |
+| Purchase of government securities | Outflow | Management of liquid resources |
+| Issue of ordinary shares (and share premium) | Inflow | Financing |
+| Issue of debentures | Inflow | Financing |
+| Repayment of debentures | Outflow | Financing |
+| Depreciation charge | No cash moves | Not in the statement (added back in the reconciliation) |
+```
+
+**Worked example 5 (W5): working capital movements.** Sample data: stock at the start €30,000, at the end €36,000; debtors at the start €25,000, at the end €21,000; creditors at the start €18,000, at the end €23,000.
+
+```table
+| | Start € | End € | Movement | Effect on cash |
+| Stock | 30,000 | 36,000 | Increase of 6,000 | Cash down 6,000 |
+| Debtors | 25,000 | 21,000 | Decrease of 4,000 | Cash up 4,000 |
+| Creditors | 18,000 | 23,000 | Increase of 5,000 | Cash up 5,000 |
+```
+
+**Worked example 6 (K26, R1–R6): reconciliation of operating profit.** Sample data: operating profit €84,000 (after charging depreciation and the loss on disposal); depreciation €15,000 and loss on disposal €2,000 from worked example 2; working capital movements from worked example 5.
+
+```table
+| | € | € |
+| Operating profit | | 84,000 |
+| Add: Depreciation | | 15,000 |
+| Add: Loss on disposal of fixed asset | | 2,000 |
+| Increase in stock | | (6,000) |
+| Decrease in debtors | | 4,000 |
+| Increase in creditors | | 5,000 |
+| | | --- |
+| Net cash inflow from operating activities | | **104,000** |
+| | | === |
+```
+
+Check: 84,000 + 15,000 + 2,000 = 101,000; − 6,000 = 95,000; + 4,000 = 99,000; + 5,000 = 104,000. Cash from operations (104,000) is higher than operating profit (84,000) because depreciation and the loss did not use cash and creditors rose.
+
+**Worked example 7 (K26, N2): a profit on disposal and falling creditors.** Sample data: operating profit €60,000; depreciation €12,000; profit on disposal of fixed asset €1,500; stock decreased by €3,000; debtors increased by €7,000; creditors decreased by €2,500.
+
+```table
+| | € | € |
+| Operating profit | | 60,000 |
+| Add: Depreciation | | 12,000 |
+| Less: Profit on disposal of fixed asset | | (1,500) |
+| Decrease in stock | | 3,000 |
+| Increase in debtors | | (7,000) |
+| Decrease in creditors | | (2,500) |
+| | | --- |
+| Net cash inflow from operating activities | | **64,000** |
+| | | === |
+```
+
+Check: 60,000 + 12,000 = 72,000; − 1,500 = 70,500; + 3,000 = 73,500; − 7,000 = 66,500; − 2,500 = 64,000. The profit on disposal is deducted because it is a gain that is not cash; the cash from the sale is shown under capital expenditure and financial investment.
+
+### 3. Traps
+
+From the Chief Examiner's Reports (each marked `misconception` or `exam-error`):
+- `misconception` Candidates picked out the transactions that affected cash but did not understand whether each was an inflow or an outflow, a sign of rote learning (CER 2011 OL; the same point in CER 2006 OL, CER 2003 OL and CER 2000 OL). Reason out the direction every time: cash in or cash out? Do not learn "which items appear".
+- `exam-error` Because the direction was wrong, the amounts were put in the statement with the wrong sign and the computations (subtotals and the final change in cash) were wrong (CER 2011 OL). Decide the direction first, then write the figure, bracketed if it is an outflow.
+
+Our own (uncited):
+- Depreciation is added back because it reduced profit but not cash. It is not a source of cash. Do not write "depreciation provides cash".
+- A profit on disposal is deducted and a loss is added; the sale proceeds are not in the reconciliation.
+- Stock up and debtors up reduce cash; creditors up increases cash. A frequent slip is to reverse the sign. Test: assets up = cash down; liabilities up = cash up.
+- Take each movement as closing minus opening, from the Balance Sheets. Do not use the year's purchases or sales figure.
+- The bank balance and the bank overdraft are cash itself. Do not treat a change in them as a working capital movement; the change in cash is the final answer of the whole statement, not a line in the reconciliation.
+- Tax paid, interest paid and dividends paid are not in the reconciliation: operating profit is before them. They have their own headings (see "The cash flow statement and what it shows").
+- Operating profit is not net profit: it is before investment income, interest and tax.
+- Do not teach the headings' full layout, the net debt reconciliation or the abridged Profit and Loss Account here.
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Classify each of these under its FRS 1 heading and say whether it is an inflow or an outflow of cash, or involves no cash: (a) purchase of a delivery van; (b) proceeds from the sale of old machinery; 
+- Sample data: operating profit €72,000; depreciation €9,000; profit on disposal of fixed assets €800; stock at the start €18,000, at the end €22,000; debtors at the start €14,000, at the end €11,000; c
+- Sample data: provision for depreciation on machinery €20,000 at the start of the year and €26,000 at the end. A machine that cost €10,000, on which €6,000 depreciation had been provided, was sold duri
+- Sample data: a company's operating profit rose to €95,000, yet its bank balance fell from €20,000 to €6,000. During the year the company bought machinery for €70,000, repaid a loan of €25,000, paid di
+Key terms: Cash flow statement; Financial Reporting Standard; Cash (for the cash flow statement); Liquidity; Solvency; Viability; Financial adaptability; Operating profit; Item not involving the movement of cash; Reconciliation of operating profit; Net cash inflow from operating activities; Working capital (in this chapter)
+Flashcard fronts: ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; 
+
+=== SUBSECTION acc21-s2: 2. The cash flow statement and what it shows
+--- PACKAGE (sections 1-3)
+# Package: acc21-s2 — The cash flow statement and what it shows (code ACC21.2)
+
+- **loId:** `acc21-s2` · **chapterId:** `acc21` · **syllabusRef:** 8.8
+- **Syllabus:** 8.8 "the preparation of simple cash flow statements"; completion bullets "be able to prepare a simple cash flow statement" and "be able to advise the management on the organisation's financial position using cash flow statements (HL)". Outline items §6–§7 (K26, second half). Only the advising bullet (§7) is Higher Level.
+- **Prepared by:** a higher model, 2026-12-12. This subsection owns building the whole cash flow statement: the FRS 1 headings in order, the workings for tax paid, dividends paid, interest and fixed assets, share and debenture issues, the check against the bank balance, the abridged Profit and Loss Account that gives operating profit, the reconciliation of net cash flow to movement in net debt, and (Higher Level) advising management. The reasons cash flow statements matter, profit against cash, non-cash items, the classification of items and the reconciliation of operating profit (the first heading's figure) are in "Profit and cash; the reconciliation of operating profit"; use that figure here without re-teaching it. Ratios and the interpretation of accounts are in their own chapter. Use the SEC terms: Trading, Profit and Loss Account; Balance Sheet; stock; debtors; creditors. All figures are sample data and the company is not named.
+
+### 1. Must cover
+
+The method and the FRS 1 headings (one block)
+- [ ] M1 The statement is prepared by the indirect method: it starts from operating profit (through the reconciliation) and lists the other cash flows under the FRS 1 headings.
+- [ ] M2 The data come from the opening and closing Balance Sheets, the Profit and Loss Account extract and any additional information. Each cash flow is found by comparing the two Balance Sheets and using ledger accounts or workings where a figure is not given.
+- [ ] M3 The seven headings the SEC schemes print, in this order: 1 operating activities; 2 returns on investments and servicing of finance; 3 taxation; 4 capital expenditure and financial investment; 5 equity dividends paid; (subtotal: net cash outflow or inflow before liquid resources and financing); 6 management of liquid resources; 7 financing.
+- [ ] M4 Ordinary Level papers give a list of headings to use (2024 OL: operating activities; returns on investments and servicing of finance; taxation; capital expenditure and financial investment; equity dividends paid; financing). A heading with no cash flow (for example no liquid resources) is left out. The papers say "Return on Investment and Servicing of Finance" in some years and "Returns on investments and servicing of finance" in others: use the wording on the paper. The teacher guidelines also use "investing activities" for the heading that holds the purchase and sale of fixed assets.
+- [ ] M5 Layout: vertical statement; each heading, then its lines; items inside a heading in one column, the heading's subtotal in the next column; outflows in brackets; the last line is the increase or decrease in cash.
+- [ ] M6 Operating activities holds one line: net cash inflow from operating activities, taken from the reconciliation.
+- [ ] M7 The subtotal after equity dividends paid is called "net cash outflow before liquid resources and financing" (or "net cash inflow ..." if positive); the schemes print it. Management of liquid resources and financing follow it.
+- [ ] M8 The last line is "increase in cash" or "decrease in cash" for the year.
+
+What goes under each heading and how to find the figure (one block)
+- [ ] F1 Returns on investments and servicing of finance: interest paid (outflow) and investment income received (inflow). If the Profit and Loss Account charge for interest differs from the cash paid because interest is owing at either year end, interest paid = opening interest due + interest charged − closing interest due.
+- [ ] F2 Taxation: tax paid = opening tax owing + tax charge for the year − closing tax owing (the taxation account). The tax charge is in the Profit and Loss Account; the opening and closing tax owing are under creditors in the Balance Sheets (worked example 2).
+- [ ] F3 Capital expenditure and financial investment: payments to acquire fixed assets (outflow) = closing cost − opening cost + cost of assets sold; receipts from the sale of fixed assets (inflow) = the proceeds of the disposal (cost − provision ± profit or loss).
+- [ ] F4 Equity dividends paid: the dividends paid to ordinary shareholders (outflow). If a dividend is owing at either year end, dividends paid = opening dividend owing + dividends in the Profit and Loss Account − closing dividend owing (same method as tax).
+- [ ] F5 Management of liquid resources: purchase of government securities (outflow) or their sale (inflow).
+- [ ] F6 Financing: issue of ordinary shares = closing share capital − opening; share premium = closing − opening (both are inflows); issue of debentures or loans (inflow); repayment of debentures or loans (outflow) = opening − closing balance.
+- [ ] F7 Depreciation, provisions, revaluation and transfers to reserves never appear in the statement (no cash moves).
+- [ ] F8 If a question gives only the change in retained profit, rebuild the Profit and Loss Account extract (worked example 5) to find the interest, tax and dividends and the operating profit.
+
+Checking and the bank figure (one block)
+- [ ] K1 The increase or decrease in cash must agree with the change between the opening and closing bank figures in the Balance Sheets (cash = bank balance less any overdraft).
+- [ ] K2 An overdraft is negative cash: a closing overdraft makes the closing cash figure negative, and the decrease in cash is the difference between the opening bank balance and that negative figure.
+- [ ] K3 If the check does not agree, one flow is missing, wrong or has the wrong sign; check the direction of each flow first.
+- [ ] K4 Show workings (W1, W2 …) for each figure that is not given: tax paid, fixed asset purchases, depreciation charge, share issues and the like. Method marks are awarded.
+
+Reconciliation of net cash flow to movement in net debt (one block)
+- [ ] D1 Net debt is borrowings (debentures and loans) less cash at bank; a negative figure is shown in brackets. The reconciliation shows how the year's cash flow changes net debt.
+- [ ] D2 Layout: increase in cash (or decrease, bracketed); add cash used to buy liquid resources; deduct cash received from new debentures or loans, or add the repayment of debentures; this gives the change in net debt; then net debt at the start and at the end, in brackets.
+- [ ] D3 Net debt at the end = net debt at the start with the change applied; check it against borrowings less bank at the end of the year (worked example 3).
+- [ ] D4 This reconciliation is asked as a part of the Q6 or Q7 answer on papers at both levels (5 marks in 2024 OL and 10 marks in 2023 OL). It is not a separate syllabus bullet; teach it as the last part of the statement.
+
+The abridged Profit and Loss Account (one block)
+- [ ] A1 Higher Level questions ask for an abridged Profit and Loss Account "to ascertain the operating profit"; Ordinary Level gives the operating profit.
+- [ ] A2 Layout, in order: operating profit; investment income received (if any); debenture interest (bracketed); profit before tax; taxation; profit after tax; dividends; retained profit; profit and loss balance at the start; profit and loss balance at the end.
+- [ ] A3 Working back to find operating profit: retained profit = closing profit and loss balance − opening; profit after tax = retained profit + dividends; profit before tax = profit after tax + tax charge; operating profit = profit before tax + interest − investment income. (Only when there are no transfers to reserves.)
+- [ ] A4 The tax charge, dividends, interest and investment income come from the question's data (the tax charge may be found from tax paid and the opening and closing tax owing).
+
+Advising management from a cash flow statement [HL] (one block)
+- [ ] V1 [HL] Read the statement heading by heading: where cash came from (operations, share issues, borrowing, sale of assets) and where it went (interest, tax, dividends, fixed assets, repaying debt).
+- [ ] V2 [HL] Compare net cash from operating activities with operating profit: cash above profit means the profit is backed by cash; cash below profit warns of cash tied up in stock or debtors.
+- [ ] V3 [HL] Does operations fund the investment and dividends? Compare net cash from operating activities with interest, tax and dividends paid and with spending on fixed assets; a shortfall must be financed by borrowing, share issues or using the bank balance.
+- [ ] V4 [HL] Dependence on borrowing: new debentures or loans (and rising net debt) mean more interest and more risk; repaying debt means lower dependence.
+- [ ] V5 [HL] Liquidity: the cash position at the end (an overdraft or a small balance is a warning) and the direction of the change in cash; solvency means assets exceed outside liabilities.
+- [ ] V6 [HL] Format: a report: headed (to, from, date, subject), with an introduction, headed findings that quote figures from the statement, and a conclusion or recommendation.
+- [ ] V7 [HL] Usefulness: the statement helps users to assess liquidity, plan finance, judge whether profit is backed by cash and support a loan application (the purposes are taught in the previous subsection).
+
+### 2. Checked facts and examples
+
+All figures are sample data (invented for teaching). No tax rates are used.
+
+| Item | Fact |
+|---|---|
+| M3 | The seven headings and the subtotal name as printed in the 2019 HL, 2023 OL and 2024 HL/OL schemes. |
+| F2 | Tax paid = opening tax owing + tax charge − closing tax owing. |
+| F3 | Purchase of fixed assets = closing cost − opening cost + cost of assets sold. |
+| F6 | Share issue = closing − opening; debenture repayment = opening − closing. |
+| A3 | Retained profit → profit after tax → profit before tax → operating profit, adding back each deduction. |
+| D1–D3 | Change in net debt = increase in cash − new debentures + debentures repaid + cash used for liquid resources; the schemes show net debt in brackets. |
+| Named examples | No checked example of a real business. Do not name one. |
+
+**Worked example 1 (K26, M1–M8, K1): a complete cash flow statement.** Sample data: Profit and Loss Account extract for the year ended 31/12/2026: operating profit €110,000; interest paid €8,000 (none owing); taxation charge €24,000; dividends paid €30,000 (none owing); Profit and loss balance at 01/01/2026 €20,000, at 31/12/2026 €68,000. Balance Sheets (the figures at 31/12/2026 and 31/12/2025):
+
+```table
+| | 31/12/2026 € | 31/12/2025 € |
+| Land and buildings at cost | 520,000 | 400,000 |
+| Less provision for depreciation | (90,000) | (70,000) |
+| Net fixed assets | **430,000** | **330,000** |
+| Stock | 46,000 | 40,000 |
+| Debtors | 28,000 | 32,000 |
+| Bank | 0 | 13,000 |
+| Current assets | **74,000** | **85,000** |
+| Creditors | 31,000 | 25,000 |
+| Taxation | 24,000 | 20,000 |
+| Bank overdraft | 1,000 | 0 |
+| Current liabilities | **56,000** | **45,000** |
+| Net current assets | **18,000** | **40,000** |
+| Total net assets | **448,000** | **370,000** |
+| 8% debentures | 70,000 | 100,000 |
+| Ordinary share capital | 300,000 | 250,000 |
+| Share premium | 10,000 | 0 |
+| Profit and loss account | 68,000 | 20,000 |
+| Capital employed | **448,000** | **370,000** |
+```
+
+Workings: W1 depreciation charge = 90,000 − 70,000 = 20,000 (no disposals). W2 tax paid = 20,000 + 24,000 − 24,000 = 20,000 (see worked example 2). W3 purchase of land and buildings = 520,000 − 400,000 = 120,000. W4 shares issued = 300,000 − 250,000 = 50,000; share premium = 10,000 − 0 = 10,000; debentures repaid = 100,000 − 70,000 = 30,000. W5 stock increased by 46,000 − 40,000 = 6,000; debtors decreased by 32,000 − 28,000 = 4,000; creditors increased by 31,000 − 25,000 = 6,000.
+
+First the reconciliation of operating profit (from the previous subsection):
+
+```table
+| | € | € |
+| Operating profit | | 110,000 |
+| Add: Depreciation | | 20,000 |
+| Increase in stock | | (6,000) |
+| Decrease in debtors | | 4,000 |
+| Increase in creditors | | 6,000 |
+| | | --- |
+| Net cash inflow from operating activities | | **134,000** |
+| | | === |
+```
+
+Then the cash flow statement of the company for the year ended 31/12/2026:
+
+```table
+| | € | € |
+| Operating activities | | |
+| Net cash inflow from operating activities | | 134,000 |
+| Returns on investments and servicing of finance | | |
+| Interest paid | | (8,000) |
+| Taxation | | |
+| Tax paid | | (20,000) |
+| Capital expenditure and financial investment | | |
+| Purchase of land and buildings | | (120,000) |
+| Equity dividends paid | | |
+| Dividends paid | | (30,000) |
+| | | --- |
+| Net cash outflow before liquid resources and financing | | (44,000) |
+| Financing | | |
+| Issue of ordinary share capital | 50,000 | |
+| Share premium | 10,000 | |
+| Repayment of debentures | (30,000) | |
+| | --- | |
+| | | 30,000 |
+| | | --- |
+| Decrease in cash | | **(14,000)** |
+| | | === |
+```
+
+The check against the Balance Sheets (K1, K2):
+
+```table
+| | € |
+| Bank at 31/12/2025 | 13,000 |
+| Decrease in cash | (14,000) |
+| | --- |
+| Bank overdraft at 31/12/2026 | **(1,000)** |
+| | === |
+```
+
+**Worked example 2 (F2, K4): the taxation account to find tax paid.** From worked example 1: tax owing at the start €20,000; charge for the year €24,000; tax owing at the end €24,000.
+
+```table
+| Dr | € | Cr | € |
+| Bank (tax paid) | 20,000 | Balance b/d | 20,000 |
+| Balance c/d | 24,000 | Profit and Loss (charge for the year) | 24,000 |
+| | --- | | --- |
+| | **44,000** | | **44,000** |
+| | === | | === |
+| | | Balance b/d | 24,000 |
+```
+
+**Worked example 3 (D1–D3): reconciliation of net cash flow to movement in net debt.** From worked example 1: net debt at 31/12/2025 = debentures 100,000 − bank 13,000 = 87,000; net debt at 31/12/2026 = debentures 70,000 + overdraft 1,000 = 71,000.
+
+```table
+| | € | € |
+| Decrease in cash | | (14,000) |
+| Debentures repaid | | 30,000 |
+| | | --- |
+| Change in net debt | | 16,000 |
+| Net debt at 31/12/2025 | | (87,000) |
+| | | --- |
+| Net debt at 31/12/2026 | | **(71,000)** |
+| | | === |
+```
+
+The change in net debt is a fall of 16,000, so net debt moves from 87,000 to 71,000.
+
+**Worked example 4 (K26, F1, F3, F5, F6): a statement with investment income, a disposal and liquid resources.** Sample data (the cash flows are given): net cash inflow from operating activities €90,000; interest paid €6,000; investment income received €1,500; tax paid €15,000; fixed assets bought €50,000; fixed assets sold for €4,000; dividends paid €20,000; government securities bought €10,000; debentures issued €25,000; ordinary shares issued €15,000.
+
+```table
+| | € | € |
+| Operating activities | | |
+| Net cash inflow from operating activities | | 90,000 |
+| Returns on investments and servicing of finance | | |
+| Interest paid | (6,000) | |
+| Investment income received | 1,500 | |
+| | --- | |
+| | | (4,500) |
+| Taxation | | |
+| Tax paid | | (15,000) |
+| Capital expenditure and financial investment | | |
+| Payments to acquire fixed assets | (50,000) | |
+| Receipts from sale of fixed assets | 4,000 | |
+| | --- | |
+| | | (46,000) |
+| Equity dividends paid | | |
+| Dividends paid | | (20,000) |
+| | | --- |
+| Net cash inflow before liquid resources and financing | | 4,500 |
+| Management of liquid resources | | |
+| Purchase of government securities | | (10,000) |
+| Financing | | |
+| Issue of debentures | 25,000 | |
+| Issue of ordinary share capital | 15,000 | |
+| | --- | |
+| | | 40,000 |
+| | | --- |
+| Increase in cash | | **34,500** |
+| | | === |
+```
+
+Check: 90,000 − 4,500 − 15,000 − 46,000 − 20,000 = 4,500; 4,500 − 10,000 + 40,000 = 34,500.
+
+**Worked example 5 (A1–A4): the abridged Profit and Loss Account.** Sample data from worked example 1: the Profit and loss balance rose from €20,000 to €68,000; dividends €30,000; taxation charge €24,000; interest €8,000. W1: retained profit = 68,000 − 20,000 = 48,000. W2: profit after tax = 48,000 + 30,000 = 78,000. W3: profit before tax = 78,000 + 24,000 = 102,000. W4: operating profit = 102,000 + 8,000 = 110,000.
+
+```table
+| | € | € |
+| Operating profit | | 110,000 |
+| Debenture interest | | (8,000) |
+| | | --- |
+| Profit before tax | | 102,000 |
+| Taxation | | (24,000) |
+| | | --- |
+| Profit after tax | | 78,000 |
+| Dividends paid | | (30,000) |
+| | | --- |
+| Retained profit | | 48,000 |
+| Profit and loss balance at 01/01/2026 | | 20,000 |
+| | | --- |
+| Profit and loss balance at 31/12/2026 | | **68,000** |
+| | | === |
+```
+
+**Worked example 6 (V1–V7 [HL]): a report advising management.** Sample data from worked example 1.
+
+To: The directors. From: The accountant. Date: 31/12/2026 (sample). Subject: Cash flow statement for the year ended 31/12/2026.
+1. Operations: net cash inflow from operating activities was €134,000 against an operating profit of €110,000, so profit is backed by cash (depreciation of €20,000 and a rise in creditors of €6,000 outweighed the rise in stock of €6,000).
+2. Servicing and dividends: interest €8,000, tax €20,000 and dividends €30,000 (together €58,000) were covered by operations, leaving €76,000.
+3. Investment: the purchase of land and buildings for €120,000 was €44,000 more than this surplus, so the company had a net cash outflow of €44,000 before financing.
+4. Financing: €60,000 was raised from shares (€50,000 plus a premium of €10,000) and €30,000 of debentures was repaid, a net inflow of €30,000. Dependence on borrowing has fallen (debentures from €100,000 to €70,000).
+5. Liquidity: cash fell by €14,000, from a bank balance of €13,000 to an overdraft of €1,000. This is weak.
+Conclusion: the company funded its expansion partly from new shares and partly from its bank balance; the directors should watch the overdraft and the next year's cash from operations before more large purchases.
+
+### 3. Traps
+
+From the Chief Examiner's Reports (each marked `misconception` or `exam-error`):
+- `misconception` Candidates selected the transactions that affected cash but were unsure whether each was an inflow or an outflow, and answered by rote (CER 2011 OL; the direction point is also in CER 2006 OL, CER 2003 OL and CER 2000 OL). Every line in the statement needs its direction decided from the Balance Sheet change: for example, a fall in debentures is a repayment (outflow) and a rise in share capital is an issue (inflow).
+- `exam-error` Wrong direction gave wrong subtotals and a wrong final change in cash (CER 2011 OL). Check the final figure against the bank balances (K1).
+Our own (uncited):
+- Higher Level part (b) asks for figures from the question (2021, 2024, 2026): a general answer about profit and cash without the purchase of fixed assets, dividends, tax or stock increase from the data loses the point.
+- The share premium and the share capital are both financing inflows when new shares are issued; do not forget the premium.
+- Purchase of fixed assets is the change in cost, not the change in net book value: the depreciation charge must not be included.
+- Tax paid is not the tax charge. The Balance Sheet tax owing at the start is paid in the year; use the taxation account.
+- A bank overdraft is negative cash. Do not put the overdraft under financing or add it as a loan.
+- Dividends and tax are not part of operating profit; do not repeat them in the reconciliation.
+- Operating profit in the reconciliation is the figure before interest, tax and dividends; do not start from retained profit.
+- Net debt is a negative number (shown in brackets). A fall in net debt is an improvement.
+- The same depreciation charge is in the reconciliation, not in the statement.
+- Do not teach the profit against cash comparison or the classification table here; they are in the previous subsection. Ratios belong to interpretation of accounts.
+--- ALREADY IN THE NOTES (do not duplicate)
+Questions:
+- Sample data: Profit and Loss Account extract for the year ended 31/12/2026: operating profit €95,000; interest paid €6,000 (none owing); taxation charge €18,000; dividends paid €20,000; Profit and los
+- Sample data: the Profit and loss balance was €40,000 at 01/01/2026 and €52,000 at 31/12/2026. During the year dividends of €15,000 were paid, the taxation charge was €21,000, debenture interest was €5
+- (Higher Level) Sample data from a company's cash flow statement: operating profit €95,000; net cash inflow from operating activities €114,000; interest paid €6,000, tax paid €15,000 and dividends paid
+- Sample data: a company's operating profit was €95,000 but its cash increased by only €53,000. During the year it bought equipment for €60,000, paid tax of €15,000, paid dividends of €20,000 and paid i
+Key terms: Indirect method; Net cash outflow before liquid resources and financing; Tax paid; Management of liquid resources; Financing; Cash (increase or decrease); Net debt; Reconciliation of net cash flow to movement in net debt; Abridged Profit and Loss Account; Retained profit; (Higher Level) Report to management
+Flashcard fronts: ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; 

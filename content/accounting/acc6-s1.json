@@ -218,7 +218,9 @@
     { "term": "Which bank balance goes into the Balance Sheet?", "definition": "The adjusted cash book balance, because it is the true position once all items are recorded; the statement balance leaves out unpresented cheques and lodgements not yet credited." },
     { "term": "How is an overdraft shown in a reconciliation?", "definition": "In brackets as a negative, labelled overdraft, with items added and deducted as normal; it is a credit balance in the cash book and a debit balance on the statement." },
     { "term": "Checks that the reconciliation is right", "definition": "The final figure equals the other balance, and the adjusted cash book balance equals the balance c/d of the updated bank account." },
-    { "term": "(Higher Level) What can a reconciliation reveal?", "definition": "The true cash position, unrecorded items, errors by the bank and the business, delays in cheques and lodgements, a customer who could not pay, and possible fraud." }
+    { "term": "(Higher Level) What can a reconciliation reveal?", "definition": "The true cash position, unrecorded items, errors by the bank and the business, delays in cheques and lodgements, a customer who could not pay, and possible fraud." },
+    { "term": "Tick-off method: comparing statement and cash book", "definition": "Tick each cheque on the statement's debit (payments) column against the credit side of the cash book, and each lodgement on the statement's credit column against the debit side. Compare the opening balances first: they should agree." },
+    { "term": "Why show workings in a bank reconciliation", "definition": "If the examiner can see the right items in the right place, marks are earned for them even if the final total is wrong." }
   ],
   "questions": [
     {

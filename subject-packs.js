@@ -39,7 +39,7 @@
     ],
     physics: ["./physics-notes.js?v=4", "./physics-test-questions.js?v=1"],
     economics: ["./economics-notes.js?v=4", "./economics-test-questions.js?v=1"],
-    accounting: ["./accounting-notes.js?v=3"],
+    accounting: ["./accounting-notes.js?v=4", "./accounting-test-questions.js?v=1"],
     geography: [
       "./geography-test-questions.js?v=1",
       "./geography-notes.js?v=27",

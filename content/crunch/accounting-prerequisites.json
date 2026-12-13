@@ -1,0 +1,751 @@
+{
+ "acc1-s1": [],
+ "acc1-s2": [],
+ "acc10-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "trial balance as starting point",
+   "confidence": "high"
+  }
+ ],
+ "acc10-s2": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading, profit and loss and balance sheet layout",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "helpful",
+   "why": "accruals and prepayments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s2",
+   "strength": "helpful",
+   "why": "bad debts and provision",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "helpful",
+   "why": "depreciation methods",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc15-s1",
+   "strength": "helpful",
+   "why": "closing stock valuation",
+   "confidence": "low"
+  }
+ ],
+ "acc11-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "helpful",
+   "why": "balance sheet and profit and loss layout",
+   "confidence": "high"
+  }
+ ],
+ "acc12-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading and profit and loss account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s2",
+   "strength": "essential",
+   "why": "year-end adjustments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc11-s1",
+   "strength": "essential",
+   "why": "share capital, debentures and reserves",
+   "confidence": "high"
+  }
+ ],
+ "acc12-s2": [
+  {
+   "needs": "acc12-s1",
+   "strength": "essential",
+   "why": "profit and loss figures carried to balance sheet",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc11-s1",
+   "strength": "essential",
+   "why": "share capital and reserves",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "balance sheet layout",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s2",
+   "strength": "helpful",
+   "why": "revaluation entries",
+   "confidence": "low"
+  }
+ ],
+ "acc13-s1": [
+  {
+   "needs": "acc2-s1",
+   "strength": "helpful",
+   "why": "true and fair view and auditor role",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s1",
+   "strength": "helpful",
+   "why": "company accounts the directors report on",
+   "confidence": "low"
+  }
+ ],
+ "acc13-s2": [
+  {
+   "needs": "acc12-s1",
+   "strength": "essential",
+   "why": "company profit and loss account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s2",
+   "strength": "essential",
+   "why": "company balance sheet",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s2",
+   "strength": "helpful",
+   "why": "fixed asset disposals and revaluation in notes",
+   "confidence": "low"
+  },
+  {
+   "needs": "acc13-s1",
+   "strength": "helpful",
+   "why": "legal requirements behind published accounts",
+   "confidence": "low"
+  }
+ ],
+ "acc14-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading and profit and loss account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s2",
+   "strength": "helpful",
+   "why": "closing stock and adjustments",
+   "confidence": "low"
+  }
+ ],
+ "acc15-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading account and cost of sales",
+   "confidence": "high"
+  }
+ ],
+ "acc15-s2": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading account and gross profit",
+   "confidence": "high"
+  }
+ ],
+ "acc16-s1": [
+  {
+   "needs": "acc3-s2",
+   "strength": "helpful",
+   "why": "capital and revenue expenditure",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc3-s1",
+   "strength": "helpful",
+   "why": "cash book receipts and payments",
+   "confidence": "low"
+  }
+ ],
+ "acc16-s2": [
+  {
+   "needs": "acc16-s1",
+   "strength": "essential",
+   "why": "analysed receipts and payments account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "essential",
+   "why": "accruals and prepayments adjustments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading account and balance sheet layout",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "helpful",
+   "why": "depreciation in expenditure",
+   "confidence": "high"
+  }
+ ],
+ "acc17-s1": [
+  {
+   "needs": "acc16-s1",
+   "strength": "essential",
+   "why": "receipts and payments account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc16-s2",
+   "strength": "helpful",
+   "why": "income and expenditure account method",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "essential",
+   "why": "accruals and prepayments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s2",
+   "strength": "helpful",
+   "why": "bad debts",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "helpful",
+   "why": "depreciation",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "balance sheet and capital account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s2",
+   "strength": "helpful",
+   "why": "private use and drawings adjustments",
+   "confidence": "low"
+  }
+ ],
+ "acc18-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "trading and profit and loss account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s1",
+   "strength": "helpful",
+   "why": "limited company profit and loss layout",
+   "confidence": "low"
+  }
+ ],
+ "acc19-s1": [
+  {
+   "needs": "acc16-s1",
+   "strength": "essential",
+   "why": "analysed receipts and payments account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "essential",
+   "why": "cash to income and expense adjustments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "profit and loss, balance sheet and drawings",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "helpful",
+   "why": "depreciation",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc17-s1",
+   "strength": "helpful",
+   "why": "statement of capital method",
+   "confidence": "low"
+  },
+  {
+   "needs": "acc15-s1",
+   "strength": "helpful",
+   "why": "stock valuation",
+   "confidence": "low"
+  }
+ ],
+ "acc19-s2": [
+  {
+   "needs": "acc19-s1",
+   "strength": "essential",
+   "why": "farm records and final account figures",
+   "confidence": "high"
+  }
+ ],
+ "acc2-s1": [
+  {
+   "needs": "acc1-s1",
+   "strength": "helpful",
+   "why": "users and qualities behind true and fair view",
+   "confidence": "low"
+  }
+ ],
+ "acc20-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "net worth, capital, drawings and balance sheet",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "essential",
+   "why": "accruals and prepayments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s2",
+   "strength": "helpful",
+   "why": "private use adjustments",
+   "confidence": "low"
+  }
+ ],
+ "acc20-s2": [
+  {
+   "needs": "acc20-s1",
+   "strength": "essential",
+   "why": "statement of affairs and drawings",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc7-s1",
+   "strength": "essential",
+   "why": "control accounts for credit sales and purchases",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc15-s2",
+   "strength": "essential",
+   "why": "mark-up and margin",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "final accounts layout",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc22-s2",
+   "strength": "helpful",
+   "why": "ratio calculations",
+   "confidence": "low"
+  }
+ ],
+ "acc21-s1": [
+  {
+   "needs": "acc12-s2",
+   "strength": "essential",
+   "why": "company balance sheet being compared",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s2",
+   "strength": "essential",
+   "why": "profit or loss on disposal",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "essential",
+   "why": "depreciation charge",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s1",
+   "strength": "helpful",
+   "why": "operating profit, tax and dividends",
+   "confidence": "high"
+  }
+ ],
+ "acc21-s2": [
+  {
+   "needs": "acc21-s1",
+   "strength": "essential",
+   "why": "reconciliation of operating profit",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s1",
+   "strength": "helpful",
+   "why": "tax and dividends paid",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc11-s1",
+   "strength": "helpful",
+   "why": "share issues and loan capital",
+   "confidence": "low"
+  }
+ ],
+ "acc22-s1": [
+  {
+   "needs": "acc1-s1",
+   "strength": "helpful",
+   "why": "users of accounting information",
+   "confidence": "low"
+  }
+ ],
+ "acc22-s2": [
+  {
+   "needs": "acc12-s1",
+   "strength": "essential",
+   "why": "company profit and loss account figures",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc12-s2",
+   "strength": "essential",
+   "why": "company balance sheet figures",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc22-s1",
+   "strength": "helpful",
+   "why": "purpose of ratios",
+   "confidence": "low"
+  },
+  {
+   "needs": "acc15-s2",
+   "strength": "helpful",
+   "why": "stock turnover and margin",
+   "confidence": "low"
+  }
+ ],
+ "acc22-s3": [
+  {
+   "needs": "acc22-s2",
+   "strength": "essential",
+   "why": "calculated ratios being interpreted",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc22-s1",
+   "strength": "helpful",
+   "why": "users and limitations of ratios",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc11-s1",
+   "strength": "helpful",
+   "why": "loan capital and capital structure",
+   "confidence": "low"
+  }
+ ],
+ "acc23-s1": [
+  {
+   "needs": "acc14-s1",
+   "strength": "helpful",
+   "why": "direct costs, prime cost and overheads",
+   "confidence": "high"
+  }
+ ],
+ "acc24-s1": [
+  {
+   "needs": "acc23-s1",
+   "strength": "essential",
+   "why": "direct and indirect cost classification",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc15-s1",
+   "strength": "helpful",
+   "why": "FIFO issue method",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc14-s1",
+   "strength": "helpful",
+   "why": "factory overheads",
+   "confidence": "low"
+  }
+ ],
+ "acc24-s2": [
+  {
+   "needs": "acc24-s1",
+   "strength": "essential",
+   "why": "absorption rates and overhead apportionment",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc15-s1",
+   "strength": "helpful",
+   "why": "FIFO stock valuation",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "helpful",
+   "why": "trading account layout",
+   "confidence": "low"
+  }
+ ],
+ "acc25-s1": [
+  {
+   "needs": "acc23-s1",
+   "strength": "essential",
+   "why": "fixed and variable costs",
+   "confidence": "high"
+  }
+ ],
+ "acc25-s2": [
+  {
+   "needs": "acc25-s1",
+   "strength": "essential",
+   "why": "contribution and break-even",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc24-s2",
+   "strength": "helpful",
+   "why": "absorption costing profit comparison",
+   "confidence": "high"
+  }
+ ],
+ "acc26-s1": [],
+ "acc26-s2": [
+  {
+   "needs": "acc26-s1",
+   "strength": "essential",
+   "why": "budget order and principal budget factor",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "budgeted profit and loss and balance sheet",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc24-s1",
+   "strength": "helpful",
+   "why": "overhead and materials costing",
+   "confidence": "low"
+  },
+  {
+   "needs": "acc23-s1",
+   "strength": "helpful",
+   "why": "fixed and variable cost behaviour",
+   "confidence": "low"
+  }
+ ],
+ "acc27-s1": [
+  {
+   "needs": "acc26-s2",
+   "strength": "helpful",
+   "why": "budgeted balance sheet and master budget link",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc3-s2",
+   "strength": "helpful",
+   "why": "VAT receipts and payments",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "helpful",
+   "why": "profit versus cash timing",
+   "confidence": "low"
+  }
+ ],
+ "acc28-s1": [
+  {
+   "needs": "acc23-s1",
+   "strength": "essential",
+   "why": "fixed and variable cost separation",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc25-s1",
+   "strength": "essential",
+   "why": "marginal costing and break-even",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc26-s2",
+   "strength": "essential",
+   "why": "budgets being flexed and compared",
+   "confidence": "high"
+  }
+ ],
+ "acc3-s1": [
+  {
+   "needs": "acc1-s2",
+   "strength": "helpful",
+   "why": "double-entry principles and period of account",
+   "confidence": "low"
+  }
+ ],
+ "acc3-s2": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "day books, ledger posting and trial balance",
+   "confidence": "high"
+  }
+ ],
+ "acc4-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "ledger accounts and posting",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc1-s2",
+   "strength": "helpful",
+   "why": "accruals concept",
+   "confidence": "high"
+  }
+ ],
+ "acc4-s2": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "ledger accounts and debtors",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc1-s2",
+   "strength": "helpful",
+   "why": "prudence concept",
+   "confidence": "low"
+  }
+ ],
+ "acc5-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "ledger accounts and trial balance",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc3-s2",
+   "strength": "helpful",
+   "why": "capital expenditure and cost of assets",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc1-s2",
+   "strength": "helpful",
+   "why": "consistency and matching concepts",
+   "confidence": "low"
+  }
+ ],
+ "acc5-s2": [
+  {
+   "needs": "acc5-s1",
+   "strength": "essential",
+   "why": "depreciation methods and provision account",
+   "confidence": "high"
+  }
+ ],
+ "acc6-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "cash book and ledger balancing",
+   "confidence": "high"
+  }
+ ],
+ "acc7-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "day books, debtors and creditors ledgers, journal",
+   "confidence": "high"
+  }
+ ],
+ "acc8-s1": [
+  {
+   "needs": "acc3-s1",
+   "strength": "essential",
+   "why": "trial balance, journal and ledger posting",
+   "confidence": "high"
+  }
+ ],
+ "acc8-s2": [
+  {
+   "needs": "acc8-s1",
+   "strength": "essential",
+   "why": "journal corrections and suspense account",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "net profit and balance sheet layout",
+   "confidence": "high"
+  }
+ ],
+ "acc9-s1": [
+  {
+   "needs": "acc10-s1",
+   "strength": "essential",
+   "why": "balance sheet and net worth",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s1",
+   "strength": "helpful",
+   "why": "accruals and prepayments effects",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc5-s1",
+   "strength": "helpful",
+   "why": "depreciation effects",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc11-s1",
+   "strength": "helpful",
+   "why": "shares, debentures and reserves in company transactions",
+   "confidence": "high"
+  },
+  {
+   "needs": "acc4-s2",
+   "strength": "helpful",
+   "why": "bad debts and provision effects",
+   "confidence": "high"
+  }
+ ]
+}

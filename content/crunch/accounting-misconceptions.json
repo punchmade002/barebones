@@ -1,0 +1,2948 @@
+[
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc1-s1.2.b"
+  ],
+  "text": "Listing a general rote list of everyone who reads accounts instead of answering for the user named in the question.",
+  "fix": "Answer for the user named in the question and give that user's reasons for reading the accounts.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc1-s1.3.b",
+   "acc1-s1.3.0"
+  ],
+  "text": "Leaving out the key feature of a term, such as the fixed rate on debentures, in a terms question.",
+  "fix": "For each characteristic give what it means and why it makes the information useful.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc1-s1.2.b",
+   "acc1-s1.3.b"
+  ],
+  "text": "Learning concept names without understanding why each user and quality matters, so new wording throws the student.",
+  "fix": "Teach why each user and quality matters, not only the names; understanding the concepts copes with new wording.",
+  "source": "CER 2000 OL; CER 2000 HL recommendation"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc1-s2.1.b",
+   "acc1-s2.1.2"
+  ],
+  "text": "Writing two separate definitions when the question says distinguish, instead of comparing the two things.",
+  "fix": "Write the contrast in one chain with an example, comparing concept, basis and policy against each other.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc1-s2.5.2",
+   "acc1-s2.5.3"
+  ],
+  "text": "Knowing how to value closing stock but not linking it to prudence, so profit may be overstated.",
+  "fix": "Prudence is why stock is valued at the lower of cost and net realisable value, so profit is not overstated.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc1-s2.8.3",
+   "acc1-s2.8.4",
+   "acc1-s2.8.5"
+  ],
+  "text": "Applying double entry but unable to say why it matters.",
+  "fix": "Say it gives accuracy, checks that reduce errors, traceable transactions that reduce fraud, and a basis for the financial statements.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc1-s2.6.3",
+   "acc1-s2.6.1"
+  ],
+  "text": "Not explaining why a record of drawings matters.",
+  "fix": "Without a record, drawings can be entered in error as a business expense, understating profit, and the owner cannot monitor them.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc1-s2.6.2",
+   "acc1-s2.6.1"
+  ],
+  "text": "Moving an insurance cost that includes private use to the Balance Sheet as a current asset, instead of treating the private part as drawings.",
+  "fix": "An insurance cost that includes private use is drawings; link the private part to drawings, not to a current asset.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc1-s2.0.0",
+   "acc1-s2.9.2"
+  ],
+  "text": "Knowing concept names without knowing what each concept means, so changed wording is not recognised.",
+  "fix": "Know what each concept means, not only its name; to recognise a concept, match the situation to the idea.",
+  "source": "CER 2000 OL; CER 2000 HL recommendation"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s1.2.6",
+   "acc10-s1.2.3"
+  ],
+  "text": "Carriage, wages and salaries not split as the question instructs between the Trading Account and the Profit and Loss Account.",
+  "fix": "Follow the split given: carriage inwards in the Trading Account, carriage outwards in the Profit and Loss Account, applying any ratio given.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s1.2.5",
+   "acc10-s1.2.0",
+   "acc10-s1.2.1"
+  ],
+  "text": "Returns inwards and returns outwards confused, so net sales and cost of sales are both wrong.",
+  "fix": "Returns inwards come off sales; returns outwards come off purchases.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.3.4",
+   "acc10-s1.3.0"
+  ],
+  "text": "Treating commission received and discount received as expenses.",
+  "fix": "They are gains, added after the expenses in the Profit and Loss Account. Discount allowed is the expense.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.3.2",
+   "acc10-s1.6.2"
+  ],
+  "text": "Treating a term loan as part of capital.",
+  "fix": "A loan is owed to an outsider: show it separately under financed by, never as capital. Its interest is an expense.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.9.1",
+   "acc10-s1.3.5"
+  ],
+  "text": "Treating drawings as an expense, leaving them out, or putting them in the income account.",
+  "fix": "Drawings are never an expense: keep them out of the Profit and Loss Account and deduct them from capital in the Balance Sheet.",
+  "source": "CER 2011 OL; CER 2003 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s1.6.2",
+   "acc10-s2.7.3"
+  ],
+  "text": "Leaving drawings out of the Balance Sheet, or using the wrong drawings figure.",
+  "fix": "Show drawings under financed by, at the trial balance figure plus any private items.",
+  "source": "CER 2003 OL; CER 2011 HL; CER 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.9.4",
+   "acc10-s1.9.1"
+  ],
+  "text": "Not being able to say why records of drawings matter.",
+  "fix": "Drawings reduce the owner's capital and are not an expense; without them the true profit and capital cannot be found.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.9.2"
+  ],
+  "text": "Treating receipts from the cash register as capital introduced.",
+  "fix": "Receipts from customers are sales; capital introduced is only the owner's own money put in.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s1.5.5",
+   "acc10-s2.4.3"
+  ],
+  "text": "Building the Balance Sheet from opening figures such as opening stock and fixed assets, or leaving out new equipment bought.",
+  "fix": "Use closing stock and closing fixed assets, adding any new fixed asset bought at cost.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.14.1",
+   "acc10-s2.14.2",
+   "acc10-s1.1.2"
+  ],
+  "text": "Leaving the Balance Sheet out altogether in a Q1 final accounts question.",
+  "fix": "Always attempt the Balance Sheet: it carries 40 of the 120 marks at Ordinary Level and 45 at Higher Level.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.1.1",
+   "acc10-s2.1.0",
+   "acc10-s2.0.3"
+  ],
+  "text": "Prepayment or accrual calculated wrongly or left out, such as advertising, rates or insurance at the start or end of the year.",
+  "fix": "Work each one out from the dates and months covered. A prepaid expense is partly this year's cost and partly a current asset; an accrual is a current liability.",
+  "source": "CER 2000 OL; CER 2003 OL; CER 2000 HL; CER 2003 HL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.2.2",
+   "acc10-s2.2.3"
+  ],
+  "text": "Interest due on a loan not provided for, or the interest figure wrong.",
+  "fix": "Calculate the full year's interest and subtract what was paid; the unpaid part is a current liability.",
+  "source": "CER 2000 OL; CER 2003 OL; CER 2000 HL; CER 2003 HL; CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.7.2",
+   "acc10-s2.7.3"
+  ],
+  "text": "Moving the prepaid insurance to the Balance Sheet as a current asset without first taking out the owner's private part.",
+  "fix": "Work out any prepayment on the business part only. The private part goes to drawings, never to a current asset.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.5.2",
+   "acc10-s2.5.3"
+  ],
+  "text": "Wrong treatment of the provision for bad debts in the Profit and Loss Account or the Balance Sheet.",
+  "fix": "Profit and Loss shows only the change in the provision; the Balance Sheet deducts the whole new provision from debtors.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.4.0",
+   "acc10-s2.4.4",
+   "acc10-s2.3.2"
+  ],
+  "text": "Depreciation on office equipment worked out on the wrong base, or the charge not added to the old accumulated depreciation.",
+  "fix": "Use the rate and base the question gives, cost or net book value, and add the charge to the old accumulated depreciation.",
+  "source": "CER 2000 OL; CER 2003 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.4.3",
+   "acc10-s1.3.5"
+  ],
+  "text": "Putting an asset bought for use into purchases instead of fixed assets.",
+  "fix": "An asset bought for use goes to fixed assets at cost; purchases are only goods bought for resale.",
+  "source": "CER 2018 HL; CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.7.2",
+   "acc10-s2.7.3"
+  ],
+  "text": "Putting private items through business expenses instead of drawings.",
+  "fix": "Remove the private part from the expense in the Profit and Loss Account and add it to drawings.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.0.1",
+   "acc10-s2.12.1"
+  ],
+  "text": "Making an adjustment in the Profit and Loss Account but leaving it out of the Balance Sheet.",
+  "fix": "Every adjustment must appear in both statements: as a current asset, current liability, accumulated depreciation or drawings.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.6.1",
+   "acc10-s2.6.2"
+  ],
+  "text": "Applying the lower of cost and NRV to stock without seeing that it records a likely loss now but never an early profit.",
+  "fix": "Prudence: a loss is recognised as soon as it is expected, but a profit is not recorded until a sale is made.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc10-s2.3.3",
+   "acc10-s2.3.1",
+   "acc10-s2.3.2"
+  ],
+  "text": "Asked to distinguish straight line from reducing balance depreciation, giving two definitions and no comparison.",
+  "fix": "Compare them: straight line gives an equal charge each year; reducing balance gives a larger charge early and a smaller one later.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.3.0"
+  ],
+  "text": "Defining depreciation without saying that it applies to fixed assets.",
+  "fix": "Depreciation is the fall in value of fixed assets through use and time; it applies to fixed assets only.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc10-s2.1.1"
+  ],
+  "text": "Not recognising prepaid rent as both an expense and a prepayment.",
+  "fix": "A prepaid expense is partly this year's cost and partly a current asset: expense is the amount paid less the amount prepaid.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.3.6",
+   "acc11-s1.3.0"
+  ],
+  "text": "Leaving the authorised capital out of the balance sheet.",
+  "fix": "Show authorised capital in an Authorised column beside the issued figure, and add in only the issued figure.",
+  "source": "CER 2000 OL; CER 2003 OL; CER 2006 OL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.6.3"
+  ],
+  "text": "Leaving taxation owing out of the balance sheet.",
+  "fix": "Show taxation owing as a current liability: a creditor due within one year.",
+  "source": "CER 2000, 2003, 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.5.4",
+   "acc11-s1.8.2"
+  ],
+  "text": "Putting debentures inside Capital and Reserves.",
+  "fix": "Show debentures as loan capital under creditors due after more than one year, not in Capital and Reserves.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.5.5",
+   "acc11-s1.5.6"
+  ],
+  "text": "Leaving debenture interest out of the Profit and Loss Account, or unpaid interest out of the balance sheet, or calculating interest wrongly.",
+  "fix": "Charge debenture interest (debentures × rate) before net profit; show unpaid interest as interest due, a current liability.",
+  "source": "CER 2011 OL; CER 2011 HL, CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.7.2",
+   "acc11-s1.6.4"
+  ],
+  "text": "Wrong interim or proposed dividends, wrong general reserve or wrong profit and loss balance.",
+  "fix": "Work the dividend from the shares (preference: rate × nominal value), then roll the balance forward from the opening balance.",
+  "source": "CER 2000, 2003, 2006 OL; CER 2003 HL, 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc11-s1.5.2",
+   "acc11-s1.0.4",
+   "acc11-s1.1.2"
+  ],
+  "text": "Not saying a debenture carries a fixed rate of interest; explaining ordinary shares when asked for an ordinary dividend.",
+  "fix": "A dividend is the share of profit paid to shareholders, not fixed; a debenture carries a fixed rate of interest.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc11-s1.1.4",
+   "acc11-s1.1.3",
+   "acc11-s1.6.2"
+  ],
+  "text": "Difficulty explaining the preference dividend and capital employed.",
+  "fix": "Preference dividend: a fixed rate on nominal value, paid before the ordinary dividend. Capital employed: shareholders' funds plus loan capital.",
+  "source": "CER 2000 OL; CER 2003 OL, 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.2.2"
+  ],
+  "text": "Adding debentures and subtracting shares issued in a cash flow reconciliation.",
+  "fix": "A new share issue brings cash in, so add it; debenture repayment is cash out, so subtract it.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc11-s1.5.4",
+   "acc11-s1.5.2",
+   "acc11-s1.5.3"
+  ],
+  "text": "Analysis for a debenture holder written from the shareholders' point of view.",
+  "fix": "Say only that the debenture holder is a lender, with fixed interest and a claim on assets; no shareholder view.",
+  "source": "CER 2006 HL, 2011 HL, 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.3.1",
+   "acc12-s1.3.2"
+  ],
+  "text": "Leaving debenture interest out of the Profit and Loss Account, or the interest due out of the balance sheet, or calculating them wrongly.",
+  "fix": "Charge the full year's debenture interest in the Profit and Loss Account; only the unpaid part is a creditor.",
+  "source": "CER 2011 OL, CER 2006 OL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.5.5",
+   "acc12-s1.5.3",
+   "acc12-s1.5.4"
+  ],
+  "text": "Interim and proposed ordinary dividends calculated wrongly.",
+  "fix": "Work out each from issued shares, not authorised; show interim and proposed separately.",
+  "source": "CER 2000 OL, CER 2003 OL, CER 2006 OL; CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.9.2",
+   "acc12-s1.6.1"
+  ],
+  "text": "General reserve and Profit and Loss balance at 31/12 wrong.",
+  "fix": "General reserve: opening balance + the transfer. Profit and Loss balance: opening balance + retained profit for the year.",
+  "source": "CER 2000 OL, CER 2003 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.6.2",
+   "acc12-s1.3.1"
+  ],
+  "text": "Wrong sequence of entries in the Profit and Loss Account; dividends, debenture interest and investment income wrongly calculated.",
+  "fix": "Follow the fixed order: gross profit, expenses, operating profit, interest, tax, net profit after tax, appropriations, retained profit.",
+  "source": "CER 2011 HL, CER 2006 HL, CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.2.1",
+   "acc12-s1.2.2",
+   "acc12-s1.2.3"
+  ],
+  "text": "Figures or order of distribution and administration costs wrong; Administration or Selling and Distribution heading left out.",
+  "fix": "Show both headings, Administration and Selling and distribution, each with its own subtotal.",
+  "source": "CER 2006 HL, CER 2003 HL; CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.4.0",
+   "acc12-s1.4.3"
+  ],
+  "text": "Taxation omitted from the accounts.",
+  "fix": "Charge tax in the Profit and Loss Account; the unpaid part is a creditor due within one year.",
+  "source": "CER 2006 OL, CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc12-s1.5.2",
+   "acc12-s1.5.0",
+   "acc12-s1.5.1"
+  ],
+  "text": "Ordinary dividend explained without reference to profit or ordinary shareholders, or ordinary shares explained instead; preference dividend hard to explain.",
+  "fix": "An ordinary dividend is the share of profit the directors decide to pay to ordinary shareholders; a preference dividend is a fixed rate on preference shares.",
+  "source": "CER 2011 OL; CER 2018 OL; CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc12-s1.5.7",
+   "acc12-s1.3.1"
+  ],
+  "text": "Fixed rate of interest not mentioned when explaining debentures.",
+  "fix": "A debenture is a loan on which the company pays interest at a fixed rate, whether or not it makes a profit.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s2.1.1",
+   "acc12-s2.1.2",
+   "acc12-s2.0.4"
+  ],
+  "text": "Authorised capital and taxation left out of the balance sheet.",
+  "fix": "Show authorised and issued share capital columns (only issued is added), and taxation due as a creditor.",
+  "source": "CER 2000 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s1.9.4",
+   "acc12-s2.0.4"
+  ],
+  "text": "Interest due left out of the balance sheet.",
+  "fix": "Show interest due among creditors due within one year.",
+  "source": "CER 2011 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s2.4.1",
+   "acc12-s1.9.2",
+   "acc12-s1.9.1"
+  ],
+  "text": "Proposed dividends, general reserve or Profit and Loss balance at 31/12 wrong in the balance sheet.",
+  "fix": "Carry them from the Profit and Loss Account: proposed dividend, general reserve (opening + transfer), closing Profit and Loss balance.",
+  "source": "CER 2000 OL, CER 2003 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s2.6.2",
+   "acc12-s2.9.1"
+  ],
+  "text": "Revaluation reserve figure wrong.",
+  "fix": "Check the revaluation reserve as new value − NBV before revaluation.",
+  "source": "CER 2000 HL, CER 2006 HL, CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc12-s2.5.2",
+   "acc12-s2.6.4"
+  ],
+  "text": "Depreciation on land and buildings wrong after the revaluation.",
+  "fix": "Depreciate only the buildings element of the new value; land is not depreciated.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc12-s2.3.4",
+   "acc12-s2.1.3"
+  ],
+  "text": "Capital employed explained as the amount invested in the business, without its components.",
+  "fix": "Capital employed is share capital, reserves and long-term loans, not just the amount invested.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc12-s1.5.7",
+   "acc12-s1.3.1"
+  ],
+  "text": "Explanation of debentures leaves out the fixed rate of interest.",
+  "fix": "A debenture is a loan on which the company pays interest at a fixed rate, whether or not it makes a profit.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc13-s1.2.5",
+   "acc13-s1.4.0"
+  ],
+  "text": "Weak answers to part (b), the theory part of the published accounts question, though part (a) notes earned high marks.",
+  "fix": "Learn the directors' report list, the auditor's factors and the five conditions as exact lists.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc13-s2.3.7",
+   "acc13-s1.6.4"
+  ],
+  "text": "Showing workings as part of the published profit and loss account, which earns penalties.",
+  "fix": "Show published accounts in the Companies Acts format and show workings separately, outside the account.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc13-s2.6.0",
+   "acc13-s2.6.1",
+   "acc13-s2.6.2"
+  ],
+  "text": "Accounting policy note for tangible fixed assets and stock given in inadequate wording.",
+  "fix": "Give full wording: buildings at revalued amount; each asset's depreciation rate and method; stock FIFO at lower of cost and net realisable value.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc13-s2.10.4",
+   "acc13-s2.10.5"
+  ],
+  "text": "Capital expenditure commitments note struggled with, or left out altogether.",
+  "fix": "State the contract entered into and its amount, and the further improvements intended and their amount.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc13-s2.3.0",
+   "acc13-s2.3.1",
+   "acc13-s2.5.0"
+  ],
+  "text": "Departing from the prescribed published layout or the heading order of the profit and loss account and balance sheet.",
+  "fix": "Keep the Companies Acts layout and heading order, with workings shown separately from the published accounts.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.4.5",
+   "acc14-s1.4.3"
+  ],
+  "text": "Leaving out or mislabelling the manufacturing account headings, or putting items under the wrong heading.",
+  "fix": "Write each heading (prime cost, factory overheads, factory cost, cost of production) and put each item under the right one.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc14-s1.4.4"
+  ],
+  "text": "Subtracting factory costs instead of adding them, as if factory costs did not build up.",
+  "fix": "Costs are added; only closing stocks, scrap income and profit on a sale are deducted.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc14-s1.2.2",
+   "acc14-s1.0.1"
+  ],
+  "text": "Putting factory costs in the profit and loss account, or administration and selling costs in the manufacturing account.",
+  "fix": "Factory costs go in the manufacturing account; administration and selling go in the profit and loss account.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc14-s1.1.3",
+   "acc14-s1.2.3"
+  ],
+  "text": "Direct expenses and factory overheads put on the wrong side of prime cost.",
+  "fix": "Direct = traced to the product (hire of special equipment, royalties): above prime cost. General factory costs: below it.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc14-s1.8.2"
+  ],
+  "text": "Leaving out, or wrongly treating, an invoice for raw materials in transit at the year end.",
+  "fix": "Include the goods in purchases and in closing stock of raw materials, because the goods belong to the firm.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.5.3"
+  ],
+  "text": "Leaving out the profit on sale of machinery, or putting it in the profit and loss account.",
+  "fix": "Deduct the profit in the manufacturing account after work-in-progress; a loss is a factory overhead.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.3.2",
+   "acc14-s1.4.2"
+  ],
+  "text": "Calculating depreciation on plant and machinery wrongly, ignoring the cost, the rate or the dates given.",
+  "fix": "Use cost, the rate given and the dates given; a machine sold part-way through the year is depreciated up to the date of sale.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.7.0",
+   "acc14-s1.7.2"
+  ],
+  "text": "Leaving closing stocks of raw materials and work-in-progress out of the balance sheet.",
+  "fix": "All three closing stocks (raw materials, work-in-progress, finished goods) are current assets and go in the balance sheet.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.3.4",
+   "acc14-s1.8.4"
+  ],
+  "text": "Not showing workings, so marks are lost even when the figure is nearly right.",
+  "fix": "Show W1, W2 … for each calculated figure.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc14-s1.4.3"
+  ],
+  "text": "Starting the 120-mark manufacturing question, then abandoning it for two shorter questions because the account was unprepared.",
+  "fix": "Know the manufacturing account layout before the exam; the question carries 120 marks.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s1.0.1",
+   "acc15-s1.4.1"
+  ],
+  "text": "Knowing how stock is valued but not linking it to prudence, so overvalued closing stock is never shown to overstate profit.",
+  "fix": "Say that overvalued closing stock overstates profit, so stock is valued at the lower of cost and NRV (prudence).",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc15-s1.0.4",
+   "acc15-s1.0.5"
+  ],
+  "text": "Closing stock wrong because NRV was ignored or mishandled, such as damaged or obsolete stock left in at cost.",
+  "fix": "Write damaged or obsolete stock down to NRV, item by item, using the lower of cost and NRV.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s1.2.1",
+   "acc15-s1.2.2"
+  ],
+  "text": "Valuing stock before working out the number of units in closing stock, so FIFO is misapplied.",
+  "fix": "Find the closing units first, then value them from the latest purchase backwards.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s1.4.0",
+   "acc15-s1.4.1"
+  ],
+  "text": "Incorrect gross profit in the Trading Account, the usual way marks are lost when closing stock is wrong.",
+  "fix": "Check closing stock first: cost of sales = opening stock + purchases - closing stock; a wrong closing stock gives a wrong gross profit.",
+  "source": "CER 2000 HL; CER 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc15-s2.0.1",
+   "acc15-s2.3.1"
+  ],
+  "text": "Working a 20% margin as 20% on cost, when margin is a percentage of selling price.",
+  "fix": "Margin is a percentage of selling price: cost of sales = sales x (100 - margin) / 100.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc15-s2.3.0",
+   "acc15-s2.0.0"
+  ],
+  "text": "Working a 25% mark-up as cost / 75 x 100, which treats it as a margin on selling price.",
+  "fix": "Mark-up is on cost: selling price = cost x 125 / 100 for a 25% mark-up.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s2.3.3",
+   "acc15-s2.3.4"
+  ],
+  "text": "Difficulty with the percentage mark-up on cost and with working back to the opening stock figure.",
+  "fix": "Build cost of sales first, then solve the missing stock figure: opening stock = cost of sales + closing stock - purchases.",
+  "source": "CER 2003 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s2.5.1",
+   "acc15-s2.3.4"
+  ],
+  "text": "Difficulty with stock turnover and with finding the purchases figure.",
+  "fix": "Turnover = cost of sales / average stock; purchases = cost of sales + closing stock - opening stock.",
+  "source": "CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc15-s2.0.3",
+   "acc15-s2.4.3"
+  ],
+  "text": "Incorrect gross profit in the trading account, the usual way marks were lost.",
+  "fix": "Check gross profit = sales - cost of sales, and test it against the mark-up or margin.",
+  "source": "CER 2003 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s1.10.2",
+   "acc16-s1.10.3"
+  ],
+  "text": "Not explaining why the receipts and payments closing balance differs from the income and expenditure surplus.",
+  "fix": "Receipts and payments balance is cash held at year end; the surplus is income less expenditure for the year. Differences: due/prepaid items, depreciation, capital items.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s1.11.1",
+   "acc16-s1.11.3",
+   "acc16-s1.11.4"
+  ],
+  "text": "Limitations of the receipts and payments account given as irrelevant general remarks about clubs.",
+  "fix": "Give limitations about the account itself: it omits amounts due or prepaid, depreciation, bar profitability, and does not separate receipts by year; not general comments about the club.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s1.5.1",
+   "acc16-s2.10.1"
+  ],
+  "text": "Showing lotto receipts and lotto prizes as separate lines in the income and expenditure account.",
+  "fix": "Show one net line: lotto receipts less lotto prizes paid.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s1.6.2"
+  ],
+  "text": "Treating buying prize bonds as an expense in the income and expenditure account.",
+  "fix": "Buying prize bonds is capital spending: an asset in the Balance Sheet, not an expense. Only any interest or winnings is income.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s2.5.3"
+  ],
+  "text": "Showing subscriptions due as a liability, when members owe it to the club.",
+  "fix": "Subscriptions due is an asset, as the club is owed it; subscriptions prepaid is the liability.",
+  "source": "CER 2011 OL, CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s2.5.3",
+   "acc16-s2.5.4"
+  ],
+  "text": "Treating subscriptions prepaid as an asset, when the club owes the service.",
+  "fix": "Subscriptions prepaid is a current liability: members have paid for a service the club still owes.",
+  "source": "CER 2000 OL, CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.0.4",
+   "acc16-s2.13.0"
+  ],
+  "text": "Leaving the cash or bank balance out of the accumulated fund or the Balance Sheet.",
+  "fix": "Take the opening bank balance from the receipts and payments account into the accumulated fund, and the closing balance into the Balance Sheet as bank or cash.",
+  "source": "CER 2000 OL, CER 2011 OL; CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.3.2",
+   "acc16-s2.3.3"
+  ],
+  "text": "Leaving creditors or debtors out of the bar purchases or sales, giving a wrong bar profit.",
+  "fix": "Adjust bar purchases for creditors at both dates (cash paid minus opening creditors plus closing), and sales for debtors if given.",
+  "source": "CER 2011 OL; CER 2011 HL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.9.0"
+  ],
+  "text": "Expenses due omitted or wrongly adjusted, including expenses due at the start of the year and wages prepaid.",
+  "fix": "Expense for the year = cash paid, less due at 01/01, plus due at 31/12, less prepaid at 31/12, plus prepaid at 01/01. Deduct wages prepaid.",
+  "source": "CER 2011 OL; CER 2000 OL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.8.1"
+  ],
+  "text": "Leaving out the heading Surplus of income over expenditure in the income and expenditure account.",
+  "fix": "Write the heading Surplus of income over expenditure and the figure under it (total income less total expenditure).",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s2.7.4",
+   "acc16-s2.7.5"
+  ],
+  "text": "Treating the life membership credited to income each year as an expense.",
+  "fix": "Life membership credited each year is income, a gain; the unwritten balance is a liability in the Balance Sheet.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.1.4"
+  ],
+  "text": "Omitting the government investment from the accumulated fund, or using an incorrect figure for it.",
+  "fix": "If the investment is not stated, work it out: investment equals interest ÷ rate, scaling part-year interest to a full year first.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.1.1",
+   "acc16-s2.9.3",
+   "acc16-s2.9.4"
+  ],
+  "text": "Loan or loan interest due left out of the accumulated fund, and wrong investment or loan interest in the income and expenditure account.",
+  "fix": "Loan and interest due are liabilities. Loan interest = loan × rate × months ÷ 12. Investment interest = received + due 31/12 − due 01/01.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.9.1",
+   "acc16-s2.9.6"
+  ],
+  "text": "Leaving out the loss on disposal of equipment, or using the wrong depreciation.",
+  "fix": "Loss on sale = net book value − proceeds, an expense. Depreciation uses the rate and policy given for the year of purchase and sale.",
+  "source": "CER 2011 HL; CER 2011 HL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.13.0",
+   "acc16-s2.13.1"
+  ],
+  "text": "Leaving prepayments and accruals out of the Balance Sheet.",
+  "fix": "Every due or prepaid figure in the income and expenditure account has a matching entry in the Balance Sheet, as a current asset or liability.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc16-s2.8.2",
+   "acc16-s2.12.0"
+  ],
+  "text": "Presenting the income and expenditure account badly and leaving out the Balance Sheet altogether.",
+  "fix": "Set out the income and expenditure account vertically with its headings, and always attempt the Balance Sheet; it carries a large share of the marks.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc16-s2.12.4"
+  ],
+  "text": "Preparing the Balance Sheet with opening figures, such as opening stock and no new equipment.",
+  "fix": "Use closing figures: closing stock, the bank balance at 31/12, and equipment bought in the year added at cost.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc17-s1.0.5",
+   "acc17-s1.11.0",
+   "acc17-s1.1.4"
+  ],
+  "text": "Leaving out the balance sheet, or not presenting an income and expenditure account for the service firm.",
+  "fix": "Present both an income and expenditure account and a balance sheet for the service firm, with a working for each adjusted figure.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc17-s1.15.b",
+   "acc17-s1.15.1",
+   "acc17-s1.15.2"
+  ],
+  "text": "Weak analysis of a service firm's accounts for a loan, with no firm figures and no explanation of how a lender uses each factor.",
+  "fix": "Give the firm's own figures and say how a lender uses each factor: gearing, ability to pay interest, liquidity, purpose and security.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc17-s1.14.4"
+  ],
+  "text": "Ratio comments that only say a figure 'increased' or 'decreased'.",
+  "fix": "Say whether the change is an improvement or a deterioration against the comparison, and what it means for the firm.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc17-s1.8.b",
+   "acc17-s1.8.4",
+   "acc17-s1.1.4"
+  ],
+  "text": "Not practising the full layout and workings for the long service firm question, which was answered poorly at both levels.",
+  "fix": "Practise the full layout and workings for a long service firm question: the income and expenditure account, workings and balance sheet.",
+  "source": "CER 2018 HL; CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc18-s1.0.2",
+   "acc18-s1.0.3"
+  ],
+  "text": "Leaving out the Total column, or the department columns, in the departmental accounts layout.",
+  "fix": "Always lay out the account with one column for each department and a Total column, and check the department columns add to the total.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc18-s1.3.6",
+   "acc18-s1.4.0"
+  ],
+  "text": "Incorrect advertising figures, with the prepaid advertising left out.",
+  "fix": "Subtract the advertising prepaid from the advertising paid first, then apportion the charge for the year across departments.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc18-s1.5.4",
+   "acc18-s1.7.3",
+   "acc18-s1.7.4"
+  ],
+  "text": "Debenture interest left out of the Profit and Loss Account, and interest due left out of the Balance Sheet.",
+  "fix": "Deduct debenture interest after operating profit in the Profit and Loss Account, and show any interest due as a current liability in the Balance Sheet.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc18-s1.3.4",
+   "acc18-s1.3.2",
+   "acc18-s1.3.3"
+  ],
+  "text": "Apportioning shared expenses on a basis other than the one the question states.",
+  "fix": "Use the basis the question states; if none, floor area for premises costs, sales for selling costs, salaries and delivery costs, staff numbers for staff costs.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc18-s1.7.b",
+   "acc18-s1.7.0",
+   "acc18-s1.7.1"
+  ],
+  "text": "Administration and Selling and Distribution headings left out of a company's expenses.",
+  "fix": "For a company, group the expenses under Administration and Selling and Distribution headings, and subtotal each group.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc18-s1.5.7",
+   "acc18-s1.5.0"
+  ],
+  "text": "A single total Profit and Loss Account presented without the breakdown by department.",
+  "fix": "Every line of the Trading and Profit and Loss Account needs the department columns, with a Total column alongside them.",
+  "source": "CER 2006 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc18-s1.5.6",
+   "acc18-s1.5.2"
+  ],
+  "text": "Not preparing the departmental element, losing marks in the department columns of the Trading and Profit and Loss Account.",
+  "fix": "The Balance Sheet is for the whole firm with no department columns; the marks are in the department columns, so check every line adds across.",
+  "source": "CER 2006 OL; CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc19-s2.1.0",
+   "acc19-s1.2.5"
+  ],
+  "text": "Treating the single farm payment as an expenditure item.",
+  "fix": "It is income, not expenditure: divide it between the enterprises in the ratio the question gives.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc19-s1.11.0",
+   "acc19-s1.19.4",
+   "acc19-s1.19.5"
+  ],
+  "text": "Treating drawings wrongly: as an expenditure item, or leaving them out altogether.",
+  "fix": "Add produce used by the family to its enterprise's income, show it as a debit in the drawings account, and deduct the drawings total from capital.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s1.10.1",
+   "acc19-s2.2.5"
+  ],
+  "text": "Working out the electricity figure from the cash paid alone, without adjusting for amounts due.",
+  "fix": "Electricity for the year = paid + due at year end − due at year start; show this as a working.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s2.1.1",
+   "acc19-s2.1.3"
+  ],
+  "text": "Wrong apportionment of shared expenses between the enterprises.",
+  "fix": "Divide the adjusted expense using the ratio the question gives, and check the enterprise shares add back to the whole.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s1.0.1",
+   "acc19-s1.0.4",
+   "acc19-s2.12.1"
+  ],
+  "text": "Making no attempt at the short written theory part of the question.",
+  "fix": "Answer it from the purposes of farm accounts and the advantages of enterprise accounts; the written part is worth marks.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc19-s2.1.0",
+   "acc19-s2.2.0"
+  ],
+  "text": "Treating the single farm payment as an expenditure item in the enterprise accounts.",
+  "fix": "The single farm payment is income of the enterprises, divided in the ratio given, and goes on the income side.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc19-s2.2.0",
+   "acc19-s1.11.0"
+  ],
+  "text": "Treating produce used by the family as an expense, or leaving it out of the enterprise account.",
+  "fix": "Produce used by the family is income in its enterprise account and a drawing, not an expense.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s2.2.5",
+   "acc19-s1.10.1"
+  ],
+  "text": "Calculating the electricity figure without adjusting for amounts due, or not showing the working.",
+  "fix": "Show paid + due at year end − due at year start as a working, then divide between the enterprises.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s2.1.1",
+   "acc19-s2.1.3"
+  ],
+  "text": "Incorrect apportionment of expenses between the enterprises.",
+  "fix": "Divide the adjusted figure by the ratio given (equal means half each), and check the shares add to the whole.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc19-s2.12.0",
+   "acc19-s2.12.1",
+   "acc19-s2.12.2"
+  ],
+  "text": "Few full marks on the written part, and some candidates leave it blank.",
+  "fix": "Give at least two advantages of enterprise accounts in full sentences, using the checked points.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc2-s1.11.b",
+   "acc2-s1.11.3",
+   "acc2-s1.11.2"
+  ],
+  "text": "Listing the auditor's functions instead of showing how the auditor protects shareholders.",
+  "fix": "Link each function to shareholders: independence, true and fair view, and a qualified report as a deterrent.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc2-s1.8.0",
+   "acc2-s1.8.2"
+  ],
+  "text": "Showing little understanding of the term audit.",
+  "fix": "An audit is an independent examination of the statements, with an opinion on whether they give a true and fair view.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc2-s1.1.0",
+   "acc2-s1.1.5"
+  ],
+  "text": "Leaving out or badly answering part (b) regulation questions, such as naming the bodies that regulate.",
+  "fix": "Learn the four regulators and their mechanisms: Government (legislation), EU (directives), accountancy profession (standards), Stock Exchange (Listing Rules).",
+  "source": "CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc2-s1.0.2",
+   "acc2-s1.0.6"
+  ],
+  "text": "Reciting a rote-learned list of bodies when the question asks why regulation matters.",
+  "fix": "Answer the command word: explain why regulation matters with reasons, such as comparability and fraud less likely.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc20-s1.11.5"
+  ],
+  "text": "Treating a covenant or standing order for a charitable donation paid by the business as drawings.",
+  "fix": "A covenant or standing order for a charitable donation paid by the business is a business expense, not drawings, unless the question says it is private.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s1.2.2",
+   "acc20-s1.2.3"
+  ],
+  "text": "Giving a short answer on the trader's record keeping that does not address the trader in the question.",
+  "fix": "Give specific points tied to this trader: record drawings, keep a separate business bank account, keep a full set of books.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s1.1.b",
+   "acc20-s1.1.2"
+  ],
+  "text": "Not answering the question asked in a theory part, so no marks are scored for it.",
+  "fix": "Explain the inadequacy of incomplete records: say what is missing and what goes wrong because of it.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s1.5.5",
+   "acc20-s1.6.1",
+   "acc20-s1.7.2"
+  ],
+  "text": "Giving only the final figures in a net worth answer, without showing the workings.",
+  "fix": "Show each working in a net worth answer (drawings, depreciation, closing assets), not just the final figures.",
+  "source": "CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s2.0.b",
+   "acc20-s2.4.5"
+  ],
+  "text": "Preparing a Profit and Loss Account that the question did not ask for.",
+  "fix": "Read exactly which statement is required and prepare only that; extra work earns nothing and takes time.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s2.1.0",
+   "acc20-s2.1.1"
+  ],
+  "text": "Getting the closing bank balance wrong because the bank summary is not completed as a ledger account.",
+  "fix": "Complete the bank summary as a ledger account and carry down the balance; the balance feeds the Balance Sheet and the capital check.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc20-s2.3.5",
+   "acc20-s2.3.0"
+  ],
+  "text": "Leaving out a numbered working for sales, purchases or expenses that are not read straight from the data.",
+  "fix": "Give a numbered working for each figure not read straight from the data (sales, purchases, each expense).",
+  "source": "CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc21-s1.6.b",
+   "acc21-s1.6.2"
+  ],
+  "text": "Picking out cash transactions without working out whether each is an inflow or an outflow, learning by rote.",
+  "fix": "Reason out the direction every time: cash in or cash out? Do not learn \"which items appear\".",
+  "source": "CER 2011 OL; the same point in CER 2006 OL, CER 2003 OL and CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc21-s1.6.2",
+   "acc21-s2.5.3"
+  ],
+  "text": "Writing cash amounts with the wrong sign, so the subtotals and the final change in cash come out wrong.",
+  "fix": "Decide the direction first, then write the figure, bracketed if it is an outflow.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc21-s2.1.5",
+   "acc21-s1.6.b"
+  ],
+  "text": "Selecting cash lines but unsure whether each is an inflow or outflow, answering by rote rather than from the Balance Sheet change.",
+  "fix": "Decide each line's direction from the Balance Sheet change: a fall in debentures is a repayment (outflow); a rise in share capital is an issue (inflow).",
+  "source": "CER 2011 OL; the direction point is also in CER 2006 OL, CER 2003 OL and CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc21-s2.5.0",
+   "acc21-s2.5.3"
+  ],
+  "text": "A wrong flow direction gives wrong subtotals and a wrong final change in cash.",
+  "fix": "Check the final figure against the bank balances.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s1.7.0",
+   "acc22-s1.7.1",
+   "acc22-s1.7.2"
+  ],
+  "text": "Giving only one limitation of ratio analysis, or leaving the limitations part out.",
+  "fix": "Give at least four limitations, such as past figures, missing non-financial factors and window dressing, and say why each weakens the conclusion.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s1.3.2",
+   "acc22-s1.3.3",
+   "acc22-s3.12.1"
+  ],
+  "text": "Answering for shareholders or debenture holders when the question names a prospective lender.",
+  "fix": "Check the user named in the question and write for a lender, linking the ratios in the table to the lender's interest.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.3.b",
+   "acc22-s3.12.b"
+  ],
+  "text": "Learning one fixed answer by rote and reusing it, or relying on the format of previous years.",
+  "fix": "Use the figures given in the question and make the points fit that user; each answer must be built for that question, not copied.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s1.1.2",
+   "acc22-s2.0.1"
+  ],
+  "text": "Giving figures without units or symbols, so the examiner cannot tell what they represent.",
+  "fix": "Write each ratio with its unit or symbol: %, times, days, cent, years or x : 1.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc22-s2.8.1",
+   "acc22-s2.8.2"
+  ],
+  "text": "Calculating the acid test ratio with current assets, as if it were the current ratio.",
+  "fix": "Take closing stock out of current assets first, then divide by current liabilities: (current assets − closing stock) : current liabilities.",
+  "source": "CER 2006 OL, CER 2003 OL, CER 2000 OL, CER 2018 OL, CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.7.1",
+   "acc22-s2.0.1"
+  ],
+  "text": "Knowing the formula but not finishing the working, e.g. stopping before total and cash purchases are found.",
+  "fix": "Finish every step: from credit purchases find total purchases, then cash purchases = total purchases − credit purchases.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s1.1.2",
+   "acc22-s2.0.1"
+  ],
+  "text": "Giving answers with no unit or symbol.",
+  "fix": "Write the unit or symbol with every answer: %, times, days, cent, years or x : 1.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.7.2",
+   "acc22-s2.7.3"
+  ],
+  "text": "Finding opening stock without doubling the average stock first.",
+  "fix": "Opening stock = (average stock × 2) − closing stock, since average stock is half of opening plus closing stock.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.9.0",
+   "acc22-s2.9.4"
+  ],
+  "text": "Not subtracting the preference dividend from net profit before finding EPS and dividend cover.",
+  "fix": "Subtract the preference dividend from net profit first, for both EPS and dividend cover, because it is not available to ordinary shareholders.",
+  "source": "CER 2011 HL, CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.9.3",
+   "acc22-s2.9.1"
+  ],
+  "text": "Using the total dividend instead of the ordinary dividend in dividend yield.",
+  "fix": "Use the ordinary dividend only: dividend yield = DPS ÷ market price × 100, with DPS taken from the ordinary dividend.",
+  "source": "CER 2011 HL, CER 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc22-s2.9.2",
+   "acc22-s2.9.1"
+  ],
+  "text": "Using EPS instead of DPS when finding the years to recover a share's price from dividends.",
+  "fix": "Dividend payback period = market price ÷ DPS. Use EPS only for the P/E ratio.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.7.0",
+   "acc22-s2.6.3"
+  ],
+  "text": "Not deducting credit sales from total sales to get cash sales.",
+  "fix": "Cash sales = total sales − credit sales. Use credit sales, not total sales, for the debtors collection period.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s2.5.2",
+   "acc22-s2.7.2",
+   "acc22-s2.0.4"
+  ],
+  "text": "Difficulty with mark-up on cost, opening stock, stock turnover and purchases.",
+  "fix": "Mark-up = gross profit ÷ cost of sales × 100. Opening stock = 2 × average − closing stock. Purchases: cost of sales = opening + purchases − closing stock.",
+  "source": "CER 2006 OL, CER 2003 OL; CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc22-s2.2.5",
+   "acc22-s2.1.1",
+   "acc22-s2.5.0"
+  ],
+  "text": "Explaining ordinary dividend without profit or ordinary shareholders, and capital employed as only the amount invested.",
+  "fix": "Ordinary dividend is the part of profit paid to ordinary shareholders, who own the company. Capital employed is share capital, reserves and long-term loans, not just the amount invested.",
+  "source": "CER 2011 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.0.1",
+   "acc22-s1.2.1"
+  ],
+  "text": "Saying a ratio increased or decreased without saying whether that is better or worse for the company.",
+  "fix": "Give the trend and say whether it is an improvement on last year, with the amount of change and a stated reason, e.g. ROCE improved from X to Y.",
+  "source": "CER 2018 HL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.1.0",
+   "acc22-s3.12.1"
+  ],
+  "text": "Not linking return on capital employed to the debenture interest rate when answering for debenture holders.",
+  "fix": "Compare ROCE with the debenture interest rate: ROCE well above it means profit can cover the debenture holders' interest.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.12.4",
+   "acc22-s3.0.2"
+  ],
+  "text": "Giving no conclusion on the company's performance for the user named in the question.",
+  "fix": "End with a conclusion that answers the question for the named user, e.g. whether the debenture holders would be satisfied.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.12.3",
+   "acc22-s3.7.b"
+  ],
+  "text": "Giving a lender's analysis that is vague, with no explanation of how a lender should use the accounts to decide on a loan.",
+  "fix": "Recalculate gearing and interest cover with the new loan added, compare with the yardsticks, and recommend granting or refusing the loan.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.5.0",
+   "acc22-s3.5.1"
+  ],
+  "text": "After the acid test ratio, giving a basic comment that does not link it to short-term liquidity.",
+  "fix": "Say the firm has €x of liquid assets for every €1 owed short term, compare with 1 : 1, then state whether it can pay its bills.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.1.0",
+   "acc22-s3.0.0"
+  ],
+  "text": "Calculating ROCE and comparing it with risk-free interest, but writing no comment on the company's profitability.",
+  "fix": "ROCE well above the risk-free return and the debenture rate means the company is profitable. State that conclusion explicitly.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.1.0",
+   "acc22-s3.1.2",
+   "acc22-s3.0.3"
+  ],
+  "text": "Comparing ROCE only between years, using gross margin alone for profitability, and not using the acid test for liquidity.",
+  "fix": "Compare ROCE with the risk-free return; judge profitability with net margin and expenses, not gross margin alone; back liquidity with the acid test.",
+  "source": "CER 2011 OL, CER 2006 OL, CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.5.1",
+   "acc22-s3.3.2"
+  ],
+  "text": "Saying 'for every €1 owed, €1.76 of liquid assets' and stopping there without developing it.",
+  "fix": "Explain what it means: the company can pay its short-term debts, because €1.76 is above the ideal 1 : 1, then state the liquidity position.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.12.b",
+   "acc22-s3.12.1",
+   "acc22-s1.3.2"
+  ],
+  "text": "Writing for shareholders or debenture holders when the question names a prospective lender, or the reverse.",
+  "fix": "Check the named user first, then write for them: a lender is told about ROCE against interest rate, gearing, interest cover and liquidity.",
+  "source": "CER 2011 HL, CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.7.1",
+   "acc22-s3.7.2",
+   "acc22-s3.12.3"
+  ],
+  "text": "Not explaining how a loan would affect gearing, interest cover or liquidity, and not stating whether the company is profitable or liquid.",
+  "fix": "Recalculate gearing and interest cover with the loan added, say how they change, then state whether the company is profitable and liquid, and recommend.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc22-s3.8.5",
+   "acc22-s3.5.2",
+   "acc22-s3.0.2"
+  ],
+  "text": "Leaving out trends, sector, share value, gearing, interest cover, dividends and cover, missing a liquidity problem, and giving little advice.",
+  "fix": "Cover trends, sector, share market value, gearing and interest cover, return to shareholders, dividends and cover; spot liquidity problems and give advice.",
+  "source": "CER 2003 HL, CER 2006 HL, CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc22-s3.3.b",
+   "acc22-s3.12.b"
+  ],
+  "text": "Learning one answer by rote and using it for every question, without using the figures in each question.",
+  "fix": "Build each report from the figures in the question; the same ratios are used, but the choice and conclusion change with the reader.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.8.0",
+   "acc23-s1.8.6"
+  ],
+  "text": "Defining a fixed cost without saying it stays the same as output changes, and without an example such as rent.",
+  "fix": "A fixed cost is constant in total over a range of output, so it does not change when output changes; give an example such as rent or insurance.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.8.1",
+   "acc23-s1.8.3"
+  ],
+  "text": "Answering 'distinguish' with two separate definitions instead of comparing the two costs on the same point.",
+  "fix": "Compare on the same point, e.g. what happens to the total when output changes: fixed stays the same, variable rises in proportion.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.11.1",
+   "acc23-s1.8.5"
+  ],
+  "text": "Step-fixed cost answers are incomplete: not saying the cost is fixed within a range and rises to a new level outside it.",
+  "fix": "Say the cost is fixed within a range of output, rises to a new level outside it, and give an example such as rent.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.11.4",
+   "acc23-s1.11.6"
+  ],
+  "text": "Drawing a step-fixed cost as a sloped straight line instead of steps.",
+  "fix": "Draw flat steps with jumps, not a sloping line: a flight of horizontal steps, e.g. rent in 10,000-unit bands.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.9.b",
+   "acc23-s1.11.6"
+  ],
+  "text": "Leaving one or both axes unlabelled on a cost graph.",
+  "fix": "Put output on the horizontal axis and cost on the vertical axis, and label both.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc23-s1.8.2",
+   "acc23-s1.8.1"
+  ],
+  "text": "Putting a sales commission (a percentage of sales) among the fixed costs.",
+  "fix": "Sales commission as a percentage of sales is variable, not fixed: it rises when sales rise.",
+  "source": "CER 2011 HL, CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.12.0",
+   "acc23-s1.12.2"
+  ],
+  "text": "Separating the fixed and variable parts of a mixed cost inaccurately.",
+  "fix": "Use high-low: difference in cost ÷ difference in units gives the variable rate; then fixed part from one level.",
+  "source": "CER 2006 HL, CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.6.0",
+   "acc23-s1.6.3"
+  ],
+  "text": "Giving facts learned by heart instead of answering the question asked.",
+  "fix": "Tie each answer to the cost or business in the question, e.g. classify timber and builders' wages for the table firm.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc23-s1.12.1",
+   "acc23-s1.10.3"
+  ],
+  "text": "Giving figures with no labels such as 'units' or '€'.",
+  "fix": "Label every figure, e.g. €4 per unit or 6,000 units.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s1.0.2",
+   "acc24-s1.7.5"
+  ],
+  "text": "Direct labour and factory overhead figures confused or hard to calculate, as if they were the same rate.",
+  "fix": "Direct labour = actual hours × wage rate. Overhead = hours × absorption rate. Different rates, different lines.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s1.3.0",
+   "acc24-s1.3.1",
+   "acc24-s1.3.2"
+  ],
+  "text": "Absorption costing terms (absorption, apportionment, allocation) confused, or the theory part skipped.",
+  "fix": "Allocation: overhead wholly to one department. Apportionment: shared between departments on a basis. Absorption: charged to products by a rate.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s1.9.5"
+  ],
+  "text": "Monetary amounts shown without the € symbol, and answers left unlabelled.",
+  "fix": "Put € in every money column heading and in labels; state units such as hours or kg beside figures.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s1.7.3",
+   "acc24-s1.7.0"
+  ],
+  "text": "Fixed overhead per direct labour hour calculated incorrectly.",
+  "fix": "Divide fixed and variable overhead separately by the budgeted hours of that department, then add the two rates.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s1.9.1",
+   "acc24-s1.9.3"
+  ],
+  "text": "Selling price wrong when a 20% margin is given: the 20% was added to cost as if it were a mark-up.",
+  "fix": "A margin is a percentage of selling price: price = cost ÷ (1 − margin), so cost ÷ 0.80 for a 20% margin.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s2.4.0",
+   "acc24-s2.4.1"
+  ],
+  "text": "Closing stock valued without first working out the number of units; FIFO not understood or not applied.",
+  "fix": "Units first: opening + purchases − sales. Then value FIFO from the newest purchases back.",
+  "source": "CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s2.4.3",
+   "acc24-s2.4.2"
+  ],
+  "text": "Gross profit wrong in the trading account part.",
+  "fix": "Gross profit = sales − (opening stock + purchases − closing stock); sales include cash sales as well as credit sales.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s2.4.3"
+  ],
+  "text": "Opening and closing stock mixed up or omitted in the profit statements.",
+  "fix": "Opening stock is added; closing stock is deducted.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc24-s2.7.2",
+   "acc24-s2.7.4",
+   "acc24-s2.7.6"
+  ],
+  "text": "Difference between marginal and absorption costing not explained.",
+  "fix": "The difference is whether fixed factory overhead is included in the unit cost and the stock value.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s2.9.0",
+   "acc24-s2.10.0"
+  ],
+  "text": "Only one of the marginal and absorption statements presented when both were asked for.",
+  "fix": "When asked for both, lay out two separate statements with the same sales figure.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s2.10.0",
+   "acc24-s2.10.1"
+  ],
+  "text": "Closing stock and contribution figures wrong in the profit statements.",
+  "fix": "Value stock at the cost basis of that statement; show contribution in the variable statement.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc24-s2.11.1",
+   "acc24-s2.11.2",
+   "acc24-s2.11.3"
+  ],
+  "text": "Reasons for product costing given vaguely, without explaining how each one helps.",
+  "fix": "Give each reason with a short explanation: price quotes, stock value, most profitable product, control of cost.",
+  "source": "CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.0.3",
+   "acc25-s1.2.1"
+  ],
+  "text": "Contribution per unit calculated wrongly, and the wrong figure used in the break-even formula.",
+  "fix": "Contribution per unit = selling price less variable cost per unit. Break-even units = fixed costs ÷ contribution per unit.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.0.1"
+  ],
+  "text": "Sales commission (a percentage of sales) included in the fixed costs.",
+  "fix": "Commission varies with sales, so it is a variable cost, not a fixed cost.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.2.1"
+  ],
+  "text": "The break-even formula not known.",
+  "fix": "Break-even in units = fixed costs ÷ contribution per unit; fixed costs go on top of the formula.",
+  "source": "CER 2003 OL; CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s1.1.4",
+   "acc25-s1.1.2"
+  ],
+  "text": "Contribution not shown in the marginal costing statement.",
+  "fix": "Show contribution on its own line in the marginal costing statement; it is a separate line and earns marks.",
+  "source": "CER 2003 OL; CER 2000 OL; CER 2006 HL; CER 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.0.3"
+  ],
+  "text": "Variable cost used where contribution was needed, in part of the question.",
+  "fix": "Use contribution per unit (selling price less variable cost per unit), not the variable cost per unit.",
+  "source": "CER 2003 OL; CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.5.0",
+   "acc25-s1.5.1"
+  ],
+  "text": "Margin of safety not found, in units or in sales value.",
+  "fix": "Margin of safety = budgeted sales − break-even sales, then × selling price for value.",
+  "source": "CER 2003 OL; CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s1.0.0",
+   "acc25-s1.0.1"
+  ],
+  "text": "Fixed and variable costs not separated correctly before starting.",
+  "fix": "Sort costs first: variable costs change with output (materials, commission); fixed costs do not (rent, insurance).",
+  "source": "CER 2006 HL; CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s1.2.3"
+  ],
+  "text": "Break-even units not rounded up.",
+  "fix": "Round break-even units up to the next whole unit, e.g. 7,058.8 becomes 7,059 units.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s1.2.6",
+   "acc25-s1.6.0"
+  ],
+  "text": "Labels such as units left off an answer, and a graph axis left unlabelled.",
+  "fix": "Label each answer with its unit (units or €), and label both graph axes with scale and units.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s1.0.4",
+   "acc25-s1.0.5"
+  ],
+  "text": "Contribution and profit defined the same way, or the difference between them not stated.",
+  "fix": "State that contribution = sales − variable costs and goes towards fixed costs, and profit = what is left after fixed costs as well.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s2.0.2",
+   "acc25-s1.0.1"
+  ],
+  "text": "Sales commission (a percentage of sales) included in the fixed costs.",
+  "fix": "Commission is a percentage of sales, so it is a variable cost; it moves with the selling price.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.0.2",
+   "acc25-s2.1.0"
+  ],
+  "text": "After a price change, commission not recalculated on the new sales figure, and old variable cost used for the new profit.",
+  "fix": "When the price changes, a percentage-of-sales cost changes with it: recalculate the commission and the contribution per unit.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.0.6",
+   "acc25-s1.2.3"
+  ],
+  "text": "Break-even units not rounded up.",
+  "fix": "Round break-even units up to a whole unit in each scenario.",
+  "source": "CER 2011 HL; CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.0.6"
+  ],
+  "text": "Label such as units left off the answer.",
+  "fix": "Label the break-even answer units, in each scenario.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.2.0",
+   "acc25-s2.8.0"
+  ],
+  "text": "Two statements not presented when two are required.",
+  "fix": "When two are required, lay out two separate statements: one per option, or marginal and absorption.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.7.1",
+   "acc25-s2.8.1"
+  ],
+  "text": "Closing stock and contribution figures wrong in the profit statements.",
+  "fix": "Value closing stock at variable cost under marginal costing and at full production cost under absorption costing.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc25-s2.6.0",
+   "acc25-s2.6.1"
+  ],
+  "text": "Difference between marginal and absorption costing not explained; the absorption part was very mixed.",
+  "fix": "The difference is how fixed overhead is treated, and so how stock is valued.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s2.2.0"
+  ],
+  "text": "Contribution not shown in a marginal costing statement.",
+  "fix": "Show contribution on its own line in each marginal costing statement, before fixed costs.",
+  "source": "CER 2006 HL; CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc25-s1.0.4",
+   "acc25-s1.0.5"
+  ],
+  "text": "Contribution and profit defined separately instead of distinguished from each other.",
+  "fix": "Contribution is taken before fixed costs and profit after them: profit = contribution less fixed costs.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc26-s1.4.0",
+   "acc26-s1.4.1"
+  ],
+  "text": "Treating the principal budget factor as the biggest cost or most important budget, rather than the thing that limits activity.",
+  "fix": "The principal budget factor is the aspect that limits activity. Sales volume is usually it, and budgeting starts there.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc26-s1.1.b"
+  ],
+  "text": "Vague budget answers that say it 'helps the business' without naming what the budget does for it.",
+  "fix": "Say what the budget does, in a sentence naming its objective: planning, coordination, control, motivation or authorising expenditure.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc26-s2.10.0",
+   "acc26-s2.10.1"
+  ],
+  "text": "Valuing closing stock of finished goods at the opening stock's unit cost, and using those opening figures in the budgeted trading account.",
+  "fix": "Value closing finished goods at this period's unit cost from the production cost budget, not at the opening stock's unit cost.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc26-s2.12.0",
+   "acc26-s2.12.1"
+  ],
+  "text": "Being unable to explain the master budget or list its components.",
+  "fix": "A master budget summarises all the other budgets. For a manufacturer: budgeted manufacturing account, trading and profit and loss account, and balance sheet.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc26-s2.5.0",
+   "acc26-s2.5.2"
+  ],
+  "text": "Using usage alone as the amount to buy, or deducting closing stock, in the purchases budget.",
+  "fix": "Purchases = usage + closing stock of raw materials − opening stock. Closing stock is added and opening stock is deducted.",
+  "source": "CER 2003 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc26-s2.14.1",
+   "acc26-s2.14.2"
+  ],
+  "text": "Using opening stock and opening fixed asset balances in the budgeted balance sheet, instead of closing stock and equipment bought in the period.",
+  "fix": "Fixed assets = opening cost + equipment bought − accumulated depreciation. Stock is the closing stock figure, not the opening.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc26-s2.0.2"
+  ],
+  "text": "Giving budget figures without units or symbols, so the reader cannot tell what they represent.",
+  "fix": "Write the unit or the € sign in the row label or with each figure, so the reader knows what the figure is.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc26-s2.13.2",
+   "acc26-s2.13.3"
+  ],
+  "text": "Incorrect purchases, opening and closing stock, rates, interest and depreciation in the budgeted profit and loss account.",
+  "fix": "Work out each figure for the whole budget period, e.g. annual interest rather than a month's, using the budgeted stock figures.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc27-s1.4.1",
+   "acc27-s1.4.5"
+  ],
+  "text": "Leaving out the opening cash balance, or getting closing balances wrong, so the balances do not carry forward.",
+  "fix": "Enter the first month's opening bank balance, carry each closing balance to the next opening, and check the Total column.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc27-s1.8.2",
+   "acc27-s1.8.1"
+  ],
+  "text": "Incorrect loan repayment and incorrect interest figures in the cash budget.",
+  "fix": "Interest is on the loan outstanding, so it falls as capital is repaid; the capital repayment is a separate payment line.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc27-s1.7.6"
+  ],
+  "text": "An incorrect monthly rent figure in the cash budget.",
+  "fix": "Divide a yearly amount payable monthly by 12; a stated increase applies only from the month given.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc27-s1.7.0",
+   "acc27-s1.7.3"
+  ],
+  "text": "Getting the purchases payments wrong in the cash budget, so only the stronger candidates had them right.",
+  "fix": "The payment for purchases is the purchases given, moved to the month it is paid, after any discount.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc27-s1.19.1",
+   "acc27-s1.19.2"
+  ],
+  "text": "Using opening balances for fixed assets and opening stock in the budgeted balance sheet, instead of the budget's figures.",
+  "fix": "Add equipment bought to fixed assets and use the closing stock figure given; the budget changes fixed assets, cash, debtors and creditors.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc27-s1.2.0"
+  ],
+  "text": "Incorrect opening and closing stocks, rates, interest and depreciation in the budgeted income statement.",
+  "fix": "The budgeted profit and loss account belongs to the budgeting chapter; in the cash budget, depreciation never appears because no cash moves.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc28-s1.8.2",
+   "acc28-s1.8.3"
+  ],
+  "text": "Adverse variance misunderstood: treating it as bad news about a good item, or as simply a negative number.",
+  "fix": "An adverse difference makes profit lower than budget: sales below budget or a cost above it. It is not simply a negative number.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc28-s1.8.5",
+   "acc28-s1.8.6"
+  ],
+  "text": "Controllable and uncontrollable costs given vaguely, without a definition or an example for each.",
+  "fix": "Define controllable (manager can influence and is held responsible, e.g. sales commission) and uncontrollable (e.g. rates to the local authority).",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc28-s1.1.0",
+   "acc28-s1.1.1",
+   "acc28-s1.1.3"
+  ],
+  "text": "Purpose of a flexible budget answered vaguely, with limited understanding.",
+  "fix": "Give the specific purposes: show costs at different activity levels, compare actual with budget at the same level, and identify differences for corrective action.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc28-s1.11.5",
+   "acc28-s1.8.4"
+  ],
+  "text": "Written part (b) poorly answered; candidates struggled to gain marks after the table.",
+  "fix": "After the table, write two or three short specific points using the figures: each big adverse difference, its amount, likely cause and responsible manager.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc3-s1.5.5",
+   "acc3-s1.5.0"
+  ],
+  "text": "Doing double entry correctly but being unable to explain why double entry matters.",
+  "fix": "Explain that double entry gives a complete record of both aspects, lets the trial balance check the books, and supplies the figures for the final accounts.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s1.0.3"
+  ],
+  "text": "Not being able to explain why a business must record drawings.",
+  "fix": "Drawings are not an expense: they reduce the owner's capital, so unrecorded drawings give a wrong net profit and a wrong capital figure.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s1.6.5"
+  ],
+  "text": "Putting opening balances on the wrong side of control accounts.",
+  "fix": "Opening balances sit on their normal side: a debtor's debit balance goes on the debit side, and a creditor's credit balance on the credit side.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s1.5.0",
+   "acc3-s1.5.1",
+   "acc3-s1.5.2"
+  ],
+  "text": "Weak double-entry understanding, which limited marks across Sections 1 and 2 of the paper.",
+  "fix": "Double entry is the foundation of every ledger question: each transaction is a debit in one account and an equal credit in another.",
+  "source": "CER 2011 OL, 2011 HL, 2006 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s2.0.4",
+   "acc3-s2.0.0"
+  ],
+  "text": "Recording equipment, or a payment for a delivery van, as a purchase of goods for resale.",
+  "fix": "Capital items are debited to the asset account and shown in the Balance Sheet, not debited to Purchases.",
+  "source": "CER 2018 HL, a car lift; CER 2006 HL, 2003 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s2.3.3",
+   "acc3-s2.3.1",
+   "acc3-s2.6.1"
+  ],
+  "text": "Showing VAT as a liability in the final accounts whatever the VAT balance is.",
+  "fix": "VAT is a liability only when output VAT exceeds input VAT; a refund is a current asset; VAT is never an expense or income.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s2.3.4"
+  ],
+  "text": "Wrong VAT figures, including VAT on a new warehouse, which is a fixed asset.",
+  "fix": "VAT on a fixed asset is input VAT: show the asset at cost without VAT and debit the VAT to the VAT account.",
+  "source": "CER 2003 HL for the new warehouse, 2006 HL for VAT alone"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s2.0.2",
+   "acc3-s2.0.4"
+  ],
+  "text": "Treating a car lift, kept for use in the business, as a purchase of goods for resale.",
+  "fix": "Items kept for use in the business for more than a year are fixed assets, debited to the asset account, not to purchases.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc3-s2.0.4",
+   "acc3-s2.0.0"
+  ],
+  "text": "Entering the payment for a delivery van in purchases, giving the wrong purchases figure.",
+  "fix": "A van is capital: debit the Delivery Vans asset account, not Purchases.",
+  "source": "CER 2006 HL, 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc3-s2.0.2",
+   "acc3-s2.0.0",
+   "acc3-s2.0.1"
+  ],
+  "text": "In distinguish questions, giving only a definition of each term instead of a comparison.",
+  "fix": "For capital and revenue, give both definitions, a contrast such as benefit lasting more than a year against used up within the year, and one example of each.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.1.5"
+  ],
+  "text": "Putting an insurance adjustment on the Balance Sheet as a prepayment without checking whether part of it is private.",
+  "fix": "Check whether part of the expense is private: that part is drawings, and only the business part is charged to the Profit and Loss Account.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.4.0",
+   "acc4-s1.2.1"
+  ],
+  "text": "Ignoring opening balances, so an expense due or prepaid at the start of the year is left out of the charge.",
+  "fix": "Put the opening balance in the account first, then charge = cash paid - opening accrual + closing accrual + opening prepayment - closing prepayment.",
+  "source": "CER 2000 OL \"expenses due on 1 January 1999\", CER 2006 OL, CER 2011 HL rates prepaid at the start, CER 2000 HL insurance prepaid at the start, CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.11.0",
+   "acc4-s1.11.1"
+  ],
+  "text": "Leaving a closing prepayment or accrual out of the Balance Sheet.",
+  "fix": "Every adjustment has a Balance Sheet entry: prepayments and income due are current assets; accruals and income received in advance are current liabilities.",
+  "source": "CER 2011 OL advertising prepaid omitted; CER 2011 HL prepayments and accruals omitted from the Balance Sheet; CER 2006 HL insurance prepayment omitted; CER 2003 HL; CER 2011 HL \"omission of expenses due at 31/12/2010\""
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.4.3",
+   "acc4-s1.5.0"
+  ],
+  "text": "Carrying the wrong charge for one expense to the Profit and Loss Account, with no working shown.",
+  "fix": "Write each adjusted figure as a workings line (W1, W2 and so on) so the method earns marks even if one figure is wrong.",
+  "source": "CER 2011 OL, CER 2006 HL, CER 2003 HL, CER 2000 OL advertising due; CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.0.1",
+   "acc4-s1.0.2"
+  ],
+  "text": "Leaving interest due on a loan or debenture out of the Profit and Loss Account and the Balance Sheet.",
+  "fix": "Interest owed at the year end is an accrual: increase the expense in the Profit and Loss Account and show a current liability.",
+  "source": "CER 2011 OL, CER 2006 OL, CER 2011 HL, CER 2003 HL \"omission of interest due\""
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc4-s1.0.5",
+   "acc4-s1.1.3"
+  ],
+  "text": "Treating subscriptions due as a liability and subscriptions prepaid as an asset, the wrong way round.",
+  "fix": "Income due is an asset, because someone owes the business money; income received in advance is a liability, because the business still owes the service.",
+  "source": "CER 2011 OL, CER 2011 HL, CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc4-s1.9.2"
+  ],
+  "text": "Treating commission received as an expense and rent paid as a gain.",
+  "fix": "Income such as commission received is added in the Profit and Loss Account; expenses such as rent paid are deducted.",
+  "source": "CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s1.4.1",
+   "acc4-s1.7.3"
+  ],
+  "text": "Wrong transfer to profit and loss and a wrong current liability for rent received; rent receivable prepayment omitted.",
+  "fix": "Work out income earned first (cash received, adjusted for opening and closing income due or received in advance), then show the due or advance figure in the Balance Sheet.",
+  "source": "CER 2006 HL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.3.6",
+   "acc4-s2.3.3"
+  ],
+  "text": "Leaving the provision for bad debts out of the Profit and Loss Account.",
+  "fix": "If a provision percentage is given, put only the change in the Profit and Loss Account: an increase is an expense, a decrease is a gain.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.1.0",
+   "acc4-s2.1.1"
+  ],
+  "text": "Leaving a bad debt written off out of the Profit and Loss Account, or not recognising it in ledger entries.",
+  "fix": "A write-off has two effects: credit the debtor to remove the debt, and debit Bad debts, transferring the expense to the Profit and Loss Account.",
+  "source": "CER 2011 HL; CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.3.0",
+   "acc4-s2.1.0"
+  ],
+  "text": "Getting debtors wrong because the bad debt was not written off before the provision was worked out.",
+  "fix": "Write off the bad debt first, so debtors are right, then apply the provision percentage to debtors after the write-off.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.3.0",
+   "acc4-s2.3.6",
+   "acc4-s2.3.4"
+  ],
+  "text": "Getting the provision for bad debts figure wrong.",
+  "fix": "Apply the percentage to debtors after write-off, compare with last year's provision, and put only the change through the Profit and Loss Account.",
+  "source": "CER 2000 HL, 2003 HL, 2006 HL, 2011 HL, 2000 OL, 2003 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.8.4",
+   "acc4-s2.8.3"
+  ],
+  "text": "Treating bad debts recovered as a debtor balance, although the debt was already written off.",
+  "fix": "Bad debts recovered is income, added in the Profit and Loss Account; it does not change debtors, because the debt was already written off.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc4-s2.1.3"
+  ],
+  "text": "Practising bad debts in only one kind of question, when examiners expect final accounts, control accounts and ledger entries.",
+  "fix": "Practise bad debts in every setting: final accounts, control accounts and ledger entries.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.0.0"
+  ],
+  "text": "Defining depreciation without mentioning fixed assets.",
+  "fix": "Depreciation is the loss in value of a fixed asset over its useful economic life.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.4.0",
+   "acc5-s1.4.1"
+  ],
+  "text": "Defining straight line and diminishing value separately when asked to distinguish them, with no side-by-side comparison.",
+  "fix": "Compare side by side: straight line charges the same amount on cost each year, whereas diminishing value charges a percentage of the falling NBV.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.7.4"
+  ],
+  "text": "Leaving the dates off the lines of the accounts.",
+  "fix": "Every line in every account carries its date, for example 01/01/2024 Balance b/d.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.7.1",
+   "acc5-s1.7.2"
+  ],
+  "text": "Reversing the entries in the Provision for Depreciation Account while the asset account is right.",
+  "fix": "The provision balance b/d and the year's charge are credits; the closing balance c/d is a debit.",
+  "source": "CER 2011 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.5.0",
+   "acc5-s1.6.0"
+  ],
+  "text": "Getting the depreciation charge to Profit and Loss wrong through the wrong rate, base, asset or year-of-purchase treatment.",
+  "fix": "Before charging, check the rate, whether it is on cost or NBV, the asset held, and the year-of-purchase policy stated in the question.",
+  "source": "CER 2011 OL, CER 2003 HL, CER 2011 HL plant and machinery, CER 2006 HL and CER 2003 HL buildings and delivery vans, CER 2000 HL buildings and delivery vans"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.6.1",
+   "acc5-s1.6.0"
+  ],
+  "text": "Getting the opening provision for depreciation wrong when assets were bought on different dates.",
+  "fix": "Work out each asset's depreciation separately for each year held, under the stated policy, as W1; the total is the opening provision.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.7.5",
+   "acc5-s1.7.3"
+  ],
+  "text": "Completing the accounts for one year only when two were asked, and getting the second year's depreciation wrong.",
+  "fix": "Where more than one year is asked, complete the accounts for each year in turn, carrying the closing balance forward as the next year's b/d.",
+  "source": "CER 2011 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.1.2"
+  ],
+  "text": "Charging depreciation on land as well as on buildings.",
+  "fix": "Land is not depreciated: depreciate the buildings only.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.0.4",
+   "acc5-s1.7.2"
+  ],
+  "text": "Leaving out the depreciation charge in an adjustment or fixed-asset question.",
+  "fix": "Every adjustment or fixed-asset question has a charge to the Profit and Loss Account: debit Profit and Loss, credit the provision for depreciation.",
+  "source": "CER 2006 HL, CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s1.8.4"
+  ],
+  "text": "Leaving out the workings, so a wrong figure earns no method marks.",
+  "fix": "Show workings: a W line for the opening provision, a W line for the year's charge, and the rate and base used.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.2.0",
+   "acc5-s2.2.1",
+   "acc5-s2.2.2"
+  ],
+  "text": "Reversing the entries in the disposal account, or in the accounts generally.",
+  "fix": "Debit the disposal account with the cost and credit it with the accumulated depreciation and the proceeds; the asset account is credited and the provision account debited.",
+  "source": "CER 2011 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.5.0",
+   "acc5-s2.5.1",
+   "acc5-s2.5.2"
+  ],
+  "text": "Using the wrong words in the details column, such as Purchases for Bank, building for Disposal, or Balance for Profit and Loss.",
+  "fix": "Write Bank for a purchase paid by bank, Disposal for the asset sold, and Profit and Loss for the transfer to the Profit and Loss Account.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.7.0",
+   "acc5-s2.7.1",
+   "acc5-s2.7.2"
+  ],
+  "text": "Leaving out one of the three revaluation entries, or omitting the Revaluation Reserve Account altogether.",
+  "fix": "A revaluation has three entries: the asset account, the provision for depreciation account and the revaluation reserve account.",
+  "source": "CER 2006 OL, CER 2011 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.7.2",
+   "acc5-s2.7.1"
+  ],
+  "text": "Transferring the wrong amounts from the asset and provision accounts to the revaluation reserve, or getting the reserve figure wrong.",
+  "fix": "The reserve is the increase in cost plus the accumulated depreciation cleared; check it equals new value minus NBV before revaluation.",
+  "source": "CER 2003 HL; CER 2011 HL, CER 2006 HL, CER 2003 HL, CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.2.0"
+  ],
+  "text": "Transferring the buildings account to the disposal account at NBV instead of at cost.",
+  "fix": "Transfer the cost of the asset sold, not its NBV: debit the disposal account with the cost and credit the asset account.",
+  "source": "CER 2003 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.3.0",
+   "acc5-s2.3.3"
+  ],
+  "text": "Leaving the profit or loss on disposal out of the Profit and Loss Account, or putting it in the wrong place.",
+  "fix": "Every disposal has a profit or loss to the Profit and Loss Account: a profit is added as income, a loss is deducted as an expense.",
+  "source": "CER 2006 OL; CER 2011 HL; CER 2006 HL; CER 2003 HL; CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.4.6",
+   "acc5-s2.8.0"
+  ],
+  "text": "Completing the accounts for one year only when two were asked, and charging depreciation after revaluation on the old figure.",
+  "fix": "Do every year asked; after revaluation, depreciate the new value from the date of revaluation at the rate the question gives.",
+  "source": "CER 2011 OL, CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.0.0"
+  ],
+  "text": "Putting a delivery van or building bought during the year into purchases.",
+  "fix": "A fixed asset is never part of purchases: debit the asset account at cost on the date of purchase, and credit Bank or creditors.",
+  "source": "CER 2003 HL, CER 2006 HL, CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc5-s2.8.1",
+   "acc5-s2.8.2"
+  ],
+  "text": "Depreciating the land as well as the buildings after a revaluation.",
+  "fix": "Separate the land element and depreciate the buildings only: the buildings element is the new value minus the land element.",
+  "source": "CER 2006 HL; CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc6-s1.8.3",
+   "acc6-s1.8.2"
+  ],
+  "text": "Starting the reconciliation statement from the wrong balance, such as an opening balance or the unadjusted cash book figure.",
+  "fix": "Start from the closing balance of the adjusted bank account or of the bank statement, not an opening balance or the unadjusted cash book balance.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc6-s1.8.0",
+   "acc6-s1.8.1"
+  ],
+  "text": "Putting items the firm had not recorded, such as interest or charges, into the reconciliation statement.",
+  "fix": "Only items the bank has not recorded (unpresented cheques, uncredited lodgements, bank errors) go in the reconciliation; firm omissions go in the updated bank account.",
+  "source": "CER 2006 OL, CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc6-s1.8.5",
+   "acc6-s1.9.4"
+  ],
+  "text": "Leaving out the reconciliation statement, or giving up on it, and losing the method marks.",
+  "fix": "Attempt the reconciliation: list each unrecorded item with its amount, so method marks are earned even if the final balance is wrong.",
+  "source": "CER 2006 OL, CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc6-s1.0.7",
+   "acc6-s1.8.0"
+  ],
+  "text": "Copying out the bank account and bank statement again instead of a short list of unrecorded items.",
+  "fix": "The reconciliation statement is a short list of unrecorded items between two balances, not a rewritten account.",
+  "source": "CER 2006 OL, CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc6-s1.4.5",
+   "acc6-s1.4.4",
+   "acc6-s1.5.2"
+  ],
+  "text": "Getting the sides wrong for interest received, a dishonoured cheque, and a bank error entered in the bank account.",
+  "fix": "Interest received is a debit (money in); a dishonoured cheque is a credit; a bank error stays out of the bank account, in the reconciliation.",
+  "source": "CER 2003 OL, CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc6-s1.8.5"
+  ],
+  "text": "Not showing the supporting work, so errors cannot be traced and method marks are lost.",
+  "fix": "Show every working, so errors can be traced and method marks are earned.",
+  "source": "CER 2018 HL and OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.1.2",
+   "acc7-s1.2.0"
+  ],
+  "text": "Candidates could not tell which items belong in a control account.",
+  "fix": "Only credit transactions belong in a control account; cash sales and cash purchases never do. Place each item by its effect on what customers owe.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.6.2",
+   "acc7-s1.3.0"
+  ],
+  "text": "Opening balances put on the wrong side of the account, a debit balance on the credit side or a credit balance on the debit side.",
+  "fix": "Each opening balance goes on the side it belongs to: a debit balance on the debit side, a credit balance on the credit side. Never net them.",
+  "source": "CER 2018 OL; CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.4.4",
+   "acc7-s1.4.3"
+  ],
+  "text": "Discount allowed, discount received and discount disallowed mixed up; discount disallowed put in both control accounts.",
+  "fix": "Discount disallowed goes only in the account of the party whose discount was refused. Discount allowed belongs in debtors, discount received in creditors.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.10.2",
+   "acc7-s1.10.4"
+  ],
+  "text": "Contra item treated the wrong way round, or entered in only one control account.",
+  "fix": "Credit the contra in debtors control and debit it in creditors control, once in each. Never the reverse, and never in only one.",
+  "source": "CER 2011 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.2.6",
+   "acc7-s1.2.0"
+  ],
+  "text": "Entries reversed within the control account, or debtor entries treated as creditor entries.",
+  "fix": "Pick each side by the effect on what customers owe. Never reverse an entry or treat a debtor item as a creditor item.",
+  "source": "CER 2000 OL; CER 2003 HL; CER 2000 HL; CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.2.6"
+  ],
+  "text": "Some items treated as both a debit and a credit.",
+  "fix": "No item is both a debit and a credit in the same account. Pick one side by its effect on what customers owe.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc7-s1.16.2",
+   "acc7-s1.16.3"
+  ],
+  "text": "In the adjusted schedule, adding where they should deduct, or deducting where they should add.",
+  "fix": "Use the effect on the customer's balance: an item that increased what the customer owed is added; one that reduced it is deducted.",
+  "source": "CER 2011 HL; CER 2003 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.7.3",
+   "acc7-s1.1.2"
+  ],
+  "text": "Cash sales treated wrongly, such as included in the control account and again in total sales.",
+  "fix": "A cash sale creates no debtor, so it stays out of the control account. Total sales = credit sales + cash sales, added outside the account.",
+  "source": "CER 2011 HL; CER 2003 HL; CER 2006 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc7-s1.2.2",
+   "acc7-s1.16.4"
+  ],
+  "text": "Interest, restocking charge and final balance wrong in the adjusted accounts; dishonoured cheque treated wrongly.",
+  "fix": "A dishonoured cheque is debited to the customer again, so it is added. Interest charged on an overdue account is debited as it adds to the debt.",
+  "source": "CER 2003 HL; CER 2000 HL; CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc7-s1.16.0"
+  ],
+  "text": "Figures in the control account and schedule not labelled, so marks were lost.",
+  "fix": "Label every figure with its item or note number in the adjusted control account and the adjusted schedule.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc7-s1.1.3",
+   "acc7-s1.20.0",
+   "acc7-s1.20.1"
+  ],
+  "text": "Could not name the books of first entry for the debtors control account, or explain why control accounts matter.",
+  "fix": "Name the sales book, sales returns book, general journal and cash book. Give reasons: it checks ledger accuracy and narrows the search for errors.",
+  "source": "CER 2011 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc7-s1.16.b",
+   "acc7-s1.16.1"
+  ],
+  "text": "Skipping or under-doing the adjusted control account, which earns more marks than the adjusted schedule.",
+  "fix": "Do both statements: the adjusted control account first, then the adjusted schedule. Both must end at the same figure.",
+  "source": "CER 2003 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s1.6.4",
+   "acc8-s1.2.2"
+  ],
+  "text": "Treating a car lift (equipment, a fixed asset) as a purchase of goods for resale.",
+  "fix": "A fixed asset such as a car lift is not purchases of goods for resale. Debit equipment and credit purchases.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s1.6.4",
+   "acc8-s1.12.0"
+  ],
+  "text": "Treating equipment or another asset as purchases (stock) in a correction.",
+  "fix": "Equipment is a fixed asset, not purchases of goods for resale. Correct it by debiting equipment and crediting purchases.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s1.3.6",
+   "acc8-s1.3.1"
+  ],
+  "text": "A superficial answer on the purpose of the suspense account, missing why it is needed and how it is cleared.",
+  "fix": "Give four points: it holds the difference when a mistake stops the trial balance agreeing, so final accounts can proceed; errors are corrected through it, then it is eliminated.",
+  "source": "CER 2018 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s1.3.2",
+   "acc8-s1.8.2"
+  ],
+  "text": "Suspense figure entered wrongly, as the wrong amount or on the wrong side, without proving it.",
+  "fix": "Enter the difference on the side that makes the trial balance agree, then prove it: the suspense account must close with nothing left.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s1.6.6"
+  ],
+  "text": "Not recognising a cash discount in a correction, such as a debtor settling for less than he owed.",
+  "fix": "A debtor who settles for less than he owed has been allowed discount. Record the difference as discount allowed, not as part of the payment.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s1.6.2",
+   "acc8-s1.6.3"
+  ],
+  "text": "Goods or cash taken by the owner, or money put in by the owner, not recognised as drawings or capital.",
+  "fix": "Goods or cash taken by the owner are drawings; money or an asset put in by the owner is capital. Neither is a business expense.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s1.4.4",
+   "acc8-s1.4.1"
+  ],
+  "text": "Leaving out the narrative on a journal entry.",
+  "fix": "Every journal entry needs a narrative beginning 'Being ...' that says what was wrong and what is corrected, not just 'correction'.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s1.6.5",
+   "acc8-s1.5.7"
+  ],
+  "text": "Mixing up a creditors account with an expense account such as advertising, so the correction hits the wrong account.",
+  "fix": "Debit the expense (advertising) and credit advertising due, a current liability. Correct the two accounts the error names, not a similar creditor account.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s2.1.1",
+   "acc8-s2.1.3"
+  ],
+  "text": "Incorrect corrected net profit, from adding or deducting the wrong amount.",
+  "fix": "Start from net profit as originally calculated. Add credits to revenue accounts and deduct debits, using the doubled figure for a wrong-side error.",
+  "source": "CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s2.4.0",
+   "acc8-s2.5.2"
+  ],
+  "text": "Some corrections left out of the corrected balance sheet.",
+  "fix": "Work out every line that changes (before, adjustment, corrected) so that no correction is left out of the corrected balance sheet.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s2.6.0",
+   "acc8-s2.6.4"
+  ],
+  "text": "Failing to recognise rent as an expense, with the unexpired part as prepaid (a current asset).",
+  "fix": "Rent is an expense. The unexpired part of rent paid in advance is a prepayment, a current asset, and reduces the rent expense.",
+  "source": "CER 2006 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc8-s2.5.3",
+   "acc8-s2.0.4"
+  ],
+  "text": "Not showing drawings or capital in the corrected balance sheet.",
+  "fix": "In the Financed by section, deduct the corrected drawings and add any capital introduced by the owner to the capital line.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc8-s2.5.2",
+   "acc8-s2.3.1"
+  ],
+  "text": "Suspense figure left in the creditors line of the balance sheet, such as in Creditors (including suspense).",
+  "fix": "Take the suspense balance out of the creditors line when correcting. The suspense line must not appear in the corrected balance sheet.",
+  "source": "CER 2006 HL; CER 2000 HL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc9-s1.0.2",
+   "acc9-s1.0.1"
+  ],
+  "text": "Copying the opening asset and liability balances from the question and showing no change for the transactions.",
+  "fix": "Copy opening balances only in the first row. Each transaction row shows only that transaction's changes, not a copy of the balance sheet.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc9-s1.0.b",
+   "acc9-s1.0.1"
+  ],
+  "text": "Producing ledger accounts when the question asks for a tabular statement.",
+  "fix": "Lay the answer out as a tabular statement: balance sheet headings as columns, one row per transaction.",
+  "source": "CER 2000 OL"
+ },
+ {
+  "kind": "exam-error",
+  "points": [
+   "acc9-s1.0.1",
+   "acc9-s1.1.2",
+   "acc9-s1.1.3"
+  ],
+  "text": "Not completing the tabular statement with one row per transaction and double entry kept each time, so earning no marks.",
+  "fix": "Work in the layout with one row per transaction, keep the double entry in each row, and check that each row balances.",
+  "source": "CER 2018 OL"
+ },
+ {
+  "kind": "misconception",
+  "points": [
+   "acc9-s1.9.3",
+   "acc9-s1.9.4",
+   "acc9-s1.7.4"
+  ],
+  "text": "Charging a whole year's insurance paid in advance to profit, or charging an expense to profit when it is paid rather than when it belongs.",
+  "fix": "Charge each expense to the period it belongs to: only this period's part of a prepayment, and nothing when paying an expense already owed.",
+  "source": "CER 2018 OL"
+ }
+]

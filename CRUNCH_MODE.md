@@ -476,3 +476,23 @@ were re-marked in the backtest:
   the adopted half-life of 50. The app shows an old-course caveat above the controls (`note`, crunch_export.js).
 - **Tuning:** exact 1 / half-life 50 beats the defaults by 4.1 ± 0.5 a year over 11 test years: adopted.
 
+
+## Accounting (2026-12-13)
+- **Graphs.** Subsections: 1 Sonnet agent, 110 links (`drafts/crunch/accounting/prereq-prompt.md`, catalogue.txt). Points: 46
+  packages in 26 Sonnet jobs (≤110 KB, ≤4 packages; `point-prompt.md`, jobs.json), about 1.7M tokens, no redos. 3,647 items,
+  3,137 links, 580 cost-2 items (16%), 2 two-point loops. `audit.py` flags acc22-s1 (0.39 links/item): read, it is the intro
+  theory subsection (uses, users and limits of ratios), not a default fill.
+- **Misconception map** (first subject with one): `scripts/crunch_misconceptions.py`; 17 Haiku jobs mapped the 296 CER-cited
+  package traps → `content/crunch/accounting-misconceptions.json` (294 entries). Two have no teaching point and are left out
+  (acc13 choosing a question; acc28 Principal Budget Factor, which the acc28 notes don't teach).
+- **Paper** (`crunch_map.py` "accounting"): current syllabus (examined to June 2029), so every bank paper (2015-2026 HL)
+  counts in full; no off-spec parts, no weighting. Section 1 = Q1 (120) OR two of Q2-4 (60), Section 2 two of Q5-7,
+  Section 3 one of Q8-9 → groups 0.3 best 2 / 0.5 best 2 / 0.2 best 1. `acc_expand` makes each Q1 alternative ((A) OR (B)
+  since 2021) two 60-mark units, so best 2 takes Q1 or two of Q2-4 (shortcut: it can also pair one Q1 unit with a Q2-4
+  question, which only overstates when Q1 lies between the best two of Q2-4). 2021-22 (300 marks, one Section 2 question)
+  are re-marked the 400 way. No point tags: parts spread over their notesRefs subsections (as Business and Economics).
+- **Tuning:** exact 1 / half-life 50 beats the defaults by 4.0 ± 0.8 a year over 7 test years (2020-2026): adopted.
+- **Cuts** at a written target of 88/72/55/38%: 46/73/85/93% of study effort (48 h of notes): steeper than other subjects
+  because of the paper's choice (2 of 7 units, 2 of 3, 1 of 2). Out-of-sample backtest (each year cut on earlier papers):
+  target reached in 6/7 (88%), 6/7 (80%), 5/7 (72%), 5/7 (64%), 6/7 (55%), 5/7 (38%) years.
+- **App:** `accounting-crunch.js` (77 KB, 585 key terms matched), in `CRUNCH_FILES` (app.js v200). No AAC (no coursework).

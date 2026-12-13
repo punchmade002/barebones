@@ -1,0 +1,348 @@
+TARGET acc28-s1: 1. Flexible budgets and comparing actual with budget
+[acc28-s1.0.b] An ordinary budget is built for one level of activity, but a firm rarely sells exactly the number of units it planned. A flexible budget adjusts to the level of activity actually reached, using what is known about how fixed and variable costs behave.
+[acc28-s1.0.0] A fixed (ordinary) budget is prepared for one level of activity. A flexible budget adjusts to the actual level, or to any level chosen, so management can see costs and profit at the level the firm really reaches.
+[acc28-s1.0.1] Fixed costs do not change in total when activity changes within the range the budget covers, so the same € amount is carried to every level. Administration is a typical example.
+[acc28-s1.0.2] Variable costs change in direct proportion to activity: the cost per unit stays the same, so total variable cost = units × cost per unit.
+[acc28-s1.0.3] Sales change with units. Where the question gives a selling price, sales = units × price. Where it gives profit as a percentage of sales instead, sales are worked out from the costs, as the method block below shows.
+[acc28-s1.0.4] Contribution = sales − variable costs, and profit = contribution − fixed costs. Contribution per unit = selling price per unit − variable cost per unit. Contribution is what each sale leaves towards paying the fixed costs.
+[acc28-s1.0.5] Activity is often given as a percentage of capacity (the most the firm can make), so work out the units first: units = percentage × capacity. Sample: 70% of a capacity of 50,000 units is 35,000 units.
+[acc28-s1.0.6] A flexible budget is not a cash budget. A cash budget forecasts cash month by month; a flexible budget restates costs and profit at a different level of activity.
+[acc28-s1.1.b] The reason for flexing is fairness: a firm should judge what it spent against what it should have spent for the output it really made. The same question often asks for the difference between contribution and profit.
+[acc28-s1.1.0] It shows management the cost levels at different levels of production, so managers can plan how much to make.
+[acc28-s1.1.1] It lets actual costs be compared with budgeted costs at the same level of activity, so like is compared with like.
+[acc28-s1.1.2] It is misleading to compare the budgeted costs at one level of activity with the actual costs at a different level, because variable costs would differ just because the volume differs.
+[acc28-s1.1.3] It identifies the differences (variances, the gaps between budget and actual) so that corrective action can be taken. This helps to control costs or plan production levels.
+[acc28-s1.1.4] Contribution is sales less variable costs. It goes towards paying the fixed costs, and once the fixed costs are covered, further contribution is profit.
+[acc28-s1.1.5] Profit is sales less total costs, fixed and variable. This is why profit is lower than contribution by exactly the fixed costs.
+[acc28-s1.2.b] Many overheads are mixed: part fixed, part variable. Before a flexible budget can be prepared, each mixed overhead must be split into a variable cost per unit and a fixed amount.
+[acc28-s1.2.0] Questions give the total of each overhead, such as production overheads or other overheads, at two or three activity levels. Split each into a variable cost per unit and a fixed cost.
+[acc28-s1.2.1] High-low method: take the highest and the lowest activity levels given. Variable cost per unit = (total cost at high − total cost at low) ÷ (units at high − units at low). The extra cost at the high level comes only from the variable part.
+[acc28-s1.2.2] Fixed cost = total cost at a level − (units at that level × variable cost per unit). Work it at two levels: the same fixed figure must come out each time, which is the check.
+[acc28-s1.2.3] A wholly variable cost, such as materials or direct wages in the sample, costs the same per unit at every level, so cost ÷ units gives the rate.
+[acc28-s1.2.4] A wholly fixed cost, such as administration in the sample, is the same € amount at every level and is carried across unchanged.
+[acc28-s1.2.5] Set the working out as a small table with High, Low and Difference rows and columns for units and for total cost. Write the rate and the fixed cost under it.
+[acc28-s1.3.b] Sample data: a firm has capacity for 50,000 units and sells at €25 a unit. Costs at 20,000, 30,000 and 40,000 units (40%, 60% and 80% of capacity): materials €120,000, €180,000, €240,000; direct wages €160,000, €240,000, €320,000; production overheads €72,000, €97,000, €122,000; other overheads €39,000, €54,000, €69,000; administration €49,000 at each level. First, production overheads are split.
+[acc28-s1.3.0] W1 takes the highest level (40,000 units, €122,000) and the lowest (20,000 units, €72,000). The differences are 20,000 units and €50,000.
+[acc28-s1.3.1] Variable cost per unit = 50,000 ÷ 20,000 = €2.50.
+[acc28-s1.3.2] Fixed cost = 122,000 − (40,000 × 2.50) = 122,000 − 100,000 = €22,000.
+[acc28-s1.3.3] Check at the low level: 72,000 − (20,000 × 2.50) = 72,000 − 50,000 = €22,000. The same fixed cost comes out, so the split is right.
+[acc28-s1.4.b] The same method splits the other overheads, which cost €69,000 at 40,000 units and €39,000 at 20,000 units (sample data). Materials, direct wages and administration need no split because each is wholly variable or wholly fixed.
+[acc28-s1.4.0] Variable cost per unit = 30,000 ÷ 20,000 = €1.50.
+[acc28-s1.4.1] Fixed cost = 69,000 − (40,000 × 1.50) = 69,000 − 60,000 = €9,000.
+[acc28-s1.4.2] Check at the low level: 39,000 − (20,000 × 1.50) = 39,000 − 30,000 = €9,000, the same fixed figure.
+[acc28-s1.4.3] Materials: 120,000 ÷ 20,000 = €6 a unit at every level. Direct wages: 160,000 ÷ 20,000 = €8 a unit at every level.
+[acc28-s1.4.4] Administration is €49,000 at every level, so it is fixed and is carried across.
+[acc28-s1.5.b] With the rates and fixed costs found in W1 and W2, each level is budgeted in its own column, using the same rows. The selling price is €25 a unit (sample data).
+[acc28-s1.5.0] Use one column for each level and the same rows. Every variable cost row grows with the units, but the fixed costs are the same in every column.
+[acc28-s1.5.1] Sales = units × €25: 500,000 at 20,000 units, 750,000 at 30,000 and 1,000,000 at 40,000.
+[acc28-s1.5.2] Each variable cost = units × rate: materials × 6, direct wages × 8, production overheads × 2.50, other overheads × 1.50. At 20,000 units these are 120,000, 160,000, 50,000 and 30,000.
+[acc28-s1.5.3] Total variable costs are 360,000, 540,000 and 720,000. Contribution = sales − variable costs, which gives 140,000, 210,000 and 280,000.
+[acc28-s1.5.4] The three fixed costs, 22,000, 9,000 and 49,000, total 80,000 in every column.
+[acc28-s1.5.5] Profit = contribution − fixed costs, which gives 60,000, 130,000 and 200,000.
+[acc28-s1.6.b] A level not given in the question, here 35,000 units (70% of the 50,000 capacity), is budgeted from the same rates. Marginal costing format (a layout that shows contribution) puts the workings in one column and the totals in the next.
+[acc28-s1.6.0] Layout for one level: sales (units stated); less variable costs, each as units × rate; contribution; less fixed costs, each carried across; profit.
+[acc28-s1.6.1] Show the working beside each variable line in the form [35,000 × 6], so a slip in one line costs only that line.
+[acc28-s1.6.2] Sales = 35,000 × €25 = 875,000. Variable costs: materials 210,000, direct wages 280,000, production overheads 87,500 and other overheads 52,500, a total of 630,000.
+[acc28-s1.6.3] Contribution = 875,000 − 630,000 = 245,000.
+[acc28-s1.6.4] Fixed costs are carried across: 22,000 + 9,000 + 49,000 = 80,000. Profit = 245,000 − 80,000 = 165,000.
+[acc28-s1.6.5] Check: contribution per unit is 25 − (6 + 8 + 2.50 + 1.50) = €7, and 35,000 × 7 = 245,000, the contribution in the table.
+[acc28-s1.7.b] Every flexible budget question follows the same steps. Two variations need extra care: a profit given as a percentage of sales, which changes how sales are found, and a proposed change in costs, which changes one rate or one fixed cost.
+[acc28-s1.7.0] Steps 1 to 4: (1) turn the percentage level into units; (2) split each mixed cost with the high-low method; (3) work sales, from price × units or from the profit percentage; (4) work each variable cost as units × rate.
+[acc28-s1.7.1] Steps 5 to 8: (5) add the variable costs and find contribution; (6) list and total the fixed costs; (7) find profit; (8) check that contribution per unit × units = contribution and that profit = contribution − fixed costs.
+[acc28-s1.7.2] When profit is a percentage of sales, such as 20%, total costs are the rest of sales (80%). So sales = total costs (variable + fixed) ÷ 80 × 100. Sample: total costs €281,000 gives 281,000 ÷ 80 × 100 = €351,250.
+[acc28-s1.7.3] Check that sample: profit = 20% of 351,250 = €70,250, which equals contribution less fixed costs. Work sales out afresh for each level asked for.
+[acc28-s1.7.4] Questions may ask for a budget at a new level, two or three budgets at different levels or under different options, or a proposed change to the cost structure.
+[acc28-s1.7.5] Examples of a change: a saving of an amount per unit on a variable overhead, a percentage cut in fixed overheads, or more capacity. Replace the rate or fixed cost affected, keep the rest, prepare the new budget and compare the profits.
+[acc28-s1.7.6] Advise by choosing the option with the higher profit, after allowing for any cost of the change that the question states.
+[acc28-s1.7.7] Break-even point in units (the output at which profit is zero) = fixed costs ÷ contribution per unit. Margin of safety (how far budgeted units are above break-even) = budgeted units − break-even units. Round break-even up to the next whole unit.
+[acc28-s1.8.b] Once the period is over, a firm sets what happened against what was planned. The comparison is made item by item, and every gap is labelled as good or bad news for profit.
+[acc28-s1.8.0] Compare budget and actual for sales, each cost and profit. Work out the difference for each item.
+[acc28-s1.8.1] Sign rule: for sales and profit, difference = actual − budget; for each cost, difference = budget − actual. So a bracketed difference is always adverse and an unbracketed one favourable.
+[acc28-s1.8.2] A difference is favourable (F) when it makes profit higher than budget (sales higher or a cost lower). It is adverse (A) when it makes profit lower (sales lower or a cost higher). Label it F or A and say so in words.
+[acc28-s1.8.3] Adverse does not simply mean a negative number. It means the item pulls profit below budget. Example (sample data): materials of 224,000 against a flexed budget of 210,000 is (14,000), adverse, because the cost is higher.
+[acc28-s1.8.4] Each difference has a cause and a manager who is asked to explain it and take action. Give the item, the amount and F or A, then a specific reason, such as more material used or a higher price paid. Not just "materials were high".
+[acc28-s1.8.5] Only differences on controllable costs are held against a manager: costs the manager can influence, such as sales commission, controlled by the sales manager.
+[acc28-s1.8.6] A difference on a cost the manager cannot influence, such as rates to the local authority, is reported but not blamed on that manager.
+[acc28-s1.8.7] The simple comparison has a weakness. If actual activity differs from the budgeted activity, every variable cost differs from the budget just because of volume, which says nothing about cost control.
+[acc28-s1.9.b] To remove the weakness of the simple comparison, the original budget is flexed to the activity actually reached, and actual results are compared with that flexed budget.
+[acc28-s1.9.0] Flex the original budget to the actual activity, then compare. The difference between the original and the flexed budget is caused by volume (a different number of units).
+[acc28-s1.9.1] The difference between the flexed budget and actual is caused by cost control (and selling price). It shows how well managers kept to the budgeted costs for the output actually made.
+[acc28-s1.9.2] Layout: columns for Original budget, Flexed budget, Actual and Difference (actual against flexed), plus an F or A label. Adverse differences are shown in brackets.
+[acc28-s1.9.3] The rows are those of the flexible budget: sales, each variable cost, total variable cost, contribution, each fixed cost, total fixed costs and profit.
+[acc28-s1.9.4] Fixed costs are the same in the original and the flexed budget, so any difference on a fixed cost is a spending difference, not a volume one.
+[acc28-s1.10.b] Sample data: the original budget was for 30,000 units and the firm actually made and sold 35,000. The flexed budget is the 35,000-unit budget. Actual: sales €868,000; materials €224,000; direct wages €276,500; variable production overheads €88,000; variable other overheads €52,000; fixed costs €23,500, €9,000 and €49,000.
+[acc28-s1.10.0] The original budget column is the 30,000-unit column of the earlier three-level budget. The flexed column is the 35,000-unit budget. Actual figures are the results for the 35,000 units.
+[acc28-s1.10.1] Sales: 868,000 against a flexed 875,000 is (7,000), adverse, because sales are lower. Materials: 224,000 against 210,000 is (14,000), adverse, because the cost is higher.
+[acc28-s1.10.2] Direct wages: 276,500 against 280,000 is 3,500 favourable. Variable production overheads: 88,000 against 87,500 is (500), adverse. Variable other overheads: 52,000 against 52,500 is 500, favourable.
+[acc28-s1.10.3] Total variable costs: actual 640,500 against a flexed 630,000 is (10,500), adverse. Contribution: actual 868,000 − 640,500 = 227,500 against 245,000, so (17,500), adverse.
+[acc28-s1.10.4] Fixed production overheads: 23,500 against 22,000 is (1,500), adverse. Other overheads and administration are on budget, so their difference is 0, and total fixed costs are 81,500, (1,500) adverse.
+[acc28-s1.10.5] Profit: actual 227,500 − 81,500 = 146,000 against a flexed 165,000, so (19,000), adverse.
+[acc28-s1.11.b] The table is only half the answer. The check shows what caused the change in profit, and the comment tells management what to do about it.
+[acc28-s1.11.0] Check: actual profit − original profit = (flexed profit − original profit) + (actual profit − flexed profit). This is the volume effect plus the control effect.
+[acc28-s1.11.1] In the example: 146,000 − 130,000 = +16,000, which is volume +35,000 (165,000 − 130,000) less control (19,000) (165,000 − 146,000).
+[acc28-s1.11.2] The total difference on profit is the sum of the differences down the column: the sales difference plus the cost differences, with their signs.
+[acc28-s1.11.3] A profit above the original budget is not necessarily good. Here actual profit is €16,000 above the original budget but €19,000 below the flexed budget.
+[acc28-s1.11.4] The gain came from selling 5,000 more units, which should have added €35,000. Cost control and the selling price were worse than the budget allowed for the output actually made.
+[acc28-s1.11.5] In the written comment, name the biggest adverse differences, say the likely cause and the manager responsible, and suggest an action. For example, the production manager explains materials (14,000 adverse) and the sales manager explains sales (7,000 adverse).
+[acc28-s1.12.b] Budgetary control is the use of budgets to control a business. Its value lies in the comparison and the action that follows, not in the budget alone.
+[acc28-s1.12.0] It works as a cycle: (1) set the budget; (2) record the actual results; (3) compare actual with budget; (4) investigate the differences; (5) take action, and use what is learned in the next budget.
+[acc28-s1.12.1] Control of costs: managers know the limit they must keep to. Responsibility: each manager is answerable for the budget of his or her own department.
+[acc28-s1.12.2] Motivation: a budget gives a target to work towards. Early warning: differences show a problem while there is still time to act.
+[acc28-s1.12.3] A budget set too tight can discourage managers, who may give up trying to meet it.
+[acc28-s1.12.4] A budget that ignores changes in prices, demand or conditions becomes out of date and gives false signals.
+[acc28-s1.12.5] Managers can manipulate the budget, for example by overstating costs to make a target easy to meet.
+[acc28-s1.12.6] Comparing against a flexed budget makes the control fairer, because the budget allowed for the activity actually reached.
+
+CANDIDATES acc23-s1: 1. Management accounting and cost classification
+[acc23-s1.0.b] Managers have to decide what a business should aim for and then check that it is getting there. Management accounting is the accounting that supplies the figures for both jobs.
+[acc23-s1.0.0] Two important functions of management are planning and control. Planning is setting goals and working out ways to achieve them. Budgeting is part of planning because it relates each goal to the specific means of achieving it.
+[acc23-s1.0.1] Control checks whether the goals are being met and, if they are not, what can be done about it. Control needs a plan to measure against, so the two functions work as a pair.
+[acc23-s1.0.2] "Management accounting" is the term the syllabus uses to cover product costing (working out what a product costs to make) and budgetary planning and control.
+[acc23-s1.0.3] The scope is manufacturing organisations, with job/batch costing (products made to order or for stock), product costing, break-even and "what if?" analyses, and comparing budgets with actual outcomes.
+[acc23-s1.0.4] Not on the course: contract costing, process costing, service costing, and standard costs and variances. Do not bring them into an answer.
+[acc23-s1.0.5] The costing work builds on knowledge you already have: final accounts, manufacturing accounts, stock and departmental accounts, ratio analysis and cash flow statements.
+[acc23-s1.1.b] A business keeps two kinds of accounts for two kinds of reader. Financial accounting looks back for outsiders. Management accounting looks forward for the people running the business.
+[acc23-s1.1.0] Management accounting is the preparation and presentation of financial information (costs, budgets, break-even and similar) for managers inside a business, to help them plan, control and make decisions.
+[acc23-s1.1.1] Financial accounting records and reports what has actually happened, in the Trading, Profit and Loss Account and the Balance Sheet, mainly for outsiders.
+[acc23-s1.1.2] Users differ: management accounts are for managers inside the business, whereas financial accounts are for owners, lenders, Revenue and other outsiders.
+[acc23-s1.1.3] Time differs: management accounting looks to the future, whereas financial accounting looks at the past.
+[acc23-s1.1.4] Legal requirements differ: management accounts have no legal format, whereas company accounts must follow the law and accounting rules. For the same reason, managers set the format for their own needs, whereas financial accounts use standard layouts.
+[acc23-s1.1.5] Detail differs: management accounts are detailed, by product, job or department, whereas financial accounts are summary statements of the whole business.
+[acc23-s1.1.6] The link: budgets try to project what future financial reports are likely to look like, whilst financial accounting records actual outcomes. Actual results from the financial accounts often form the basis of the budgets for a future period.
+[acc23-s1.2.b] Management accounting earns its place by helping managers do six things. Each one turns cost information into action.
+[acc23-s1.2.0] Planning: it helps set targets and budgets, so that every department knows what the business is aiming for.
+[acc23-s1.2.1] Control: it compares actual results with the budget and acts on any differences, so that problems are spotted while they can still be fixed.
+[acc23-s1.2.2] Decision-making: it supplies figures for decisions such as whether to accept an order, change a price or make more units, using break-even and "what if?" analysis.
+[acc23-s1.2.3] Costing products: it works out what each unit, job or batch costs to make, so the business knows what its output really costs.
+[acc23-s1.2.4] Setting prices: the cost of a product is the starting point for its selling price, because the price must at least cover the cost.
+[acc23-s1.2.5] Performance measurement: it judges managers and departments against budget. The budgetary control chapters develop this.
+[acc23-s1.3.b] The first way to classify a cost is by where it arises. Costs of making the product are in one group, and every other cost of running the business is in the other.
+[acc23-s1.3.0] Manufacturing costs are the costs of making the product: direct materials, direct labour and factory overhead. Factory overhead means all other factory costs, such as factory rent and power.
+[acc23-s1.3.1] Non-manufacturing costs arise outside the factory: selling costs, administration costs and finance costs, such as loan interest.
+[acc23-s1.3.2] A cost can be sorted using one question: is it incurred in making the product? Factory rent is, so it is manufacturing; office salaries are not, so they are non-manufacturing.
+[acc23-s1.4.b] The second way to classify a cost is by whether it can be traced to a product. This matters because indirect costs have to be shared out, which later chapters on product costing deal with.
+[acc23-s1.4.0] A direct cost can be traced to a particular product, job or batch. Direct materials and direct labour are direct costs because you can see how much went into each product.
+[acc23-s1.4.1] An indirect cost cannot be traced to one product and is shared over products. Factory rent, power and the supervisor's salary are indirect because they serve every product made in the factory.
+[acc23-s1.4.2] Non-manufacturing costs are indirect: they are not traced to a product.
+[acc23-s1.4.3] Direct and indirect describe whether a cost can be traced, not whether it is large or small.
+[acc23-s1.5.b] The third way to classify a cost is by when it is charged as an expense. This decides whether a cost sits in the value of unsold stock or is charged straight away.
+[acc23-s1.5.0] Product costs are included in the cost of the product, so they are carried in the value of stock until the product is sold. They are direct materials, direct labour and factory overhead.
+[acc23-s1.5.1] Period costs are charged as an expense in the period in which they are incurred and are not part of the cost of the product. They are selling, administration and finance costs.
+[acc23-s1.5.2] Period costs are not "small costs". They are charged in the period, and they are not carried in stock value.
+[acc23-s1.6.b] A classification table gives each cost one row and answers the three questions in turn. Sample data: a firm making wooden tables incurs these costs: timber, wages of workers who build the tables, factory rent, the factory supervisor's salary, sales representatives' salaries, office salaries and loan interest.
+[acc23-s1.6.0] Timber and the table builders' wages are manufacturing and direct, because they go into the tables and can be traced to them. They are product costs.
+[acc23-s1.6.1] Factory rent and the supervisor's salary are manufacturing but indirect, because they cannot be traced to one table. They are still product costs, because they are factory costs.
+[acc23-s1.6.2] Sales representatives' salaries, office salaries and loan interest are non-manufacturing, so they are indirect. They are period costs, charged in the year.
+[acc23-s1.6.3] Work along each row: first decide whether the cost is incurred in the factory, then whether it can be traced to a product, then whether it is a product or a period cost.
+[acc23-s1.7.b] A vertical statement separates the total product cost from the total period costs. Sample data for one year: direct materials €40,000; direct labour €25,000; factory overhead €15,000; selling costs €9,000; administration costs €6,000; finance costs €2,000.
+[acc23-s1.7.0] W1 Total product cost = direct materials €40,000 + direct labour €25,000 + factory overhead €15,000 = €80,000.
+[acc23-s1.7.1] W2 Total period costs = selling €9,000 + administration €6,000 + finance €2,000 = €17,000.
+[acc23-s1.7.2] The €80,000 goes into the cost of the product, and into stock if the product is unsold, because product costs are carried in the value of stock.
+[acc23-s1.7.3] The €17,000 is charged in the year, because period costs are expenses of the period in which they are incurred.
+[acc23-s1.8.b] Costs also behave differently when output changes. Some stay the same however many units you make, and others rise with every extra unit. This is called cost behaviour.
+[acc23-s1.8.0] A fixed cost is constant in total over a range of output; it does not change when output changes. Examples: rent, insurance, depreciation at cost, a supervisor's salary and fixed loan interest.
+[acc23-s1.8.1] A variable cost changes in total in direct proportion to output, so the cost per unit stays constant. Examples: direct materials, direct labour paid per unit, and sales commission as a percentage of sales.
+[acc23-s1.8.2] Sales commission as a percentage of sales is variable, not fixed, because it rises when sales rise.
+[acc23-s1.8.3] Fixed cost per unit falls as output rises, because the same total is shared over more units. Variable cost per unit stays the same. Do not say fixed costs are the same per unit.
+[acc23-s1.8.4] Total cost = fixed costs + variable costs.
+[acc23-s1.8.5] Fixed costs are fixed only within a range of output (a relevant range); they are not fixed for ever.
+[acc23-s1.8.6] To discuss a cost behaviour pattern, state its definition, its graph shape and an example. The patterns are fixed and variable, and at Higher Level mixed, step-fixed and step-variable.
+[acc23-s1.9.b] A graph shows each pattern at a glance. Put output on the horizontal axis and cost on the vertical axis, and label both.
+[acc23-s1.9.0] Fixed cost is a horizontal line, because the cost is the same at every level of output.
+[acc23-s1.9.1] Variable cost is a straight line from the origin sloping up, because there is no cost at zero output and the cost rises in proportion to output.
+[acc23-s1.9.2] Total cost is a straight line sloping up that starts at the fixed-cost level on the vertical axis, because even at zero output the fixed costs must be paid.
+[acc23-s1.9.3] Diagram: one set of axes, output (units) on the horizontal and cost (€) on the vertical. Draw and label three lines: fixed cost (horizontal), variable cost (from the origin) and total cost (from the fixed-cost level).
+[acc23-s1.10.b] A table shows what happens to the totals and the per-unit figures as output rises. Sample data: fixed costs are €12,000 a month (rent and insurance) and the variable cost is €5 per unit.
+[acc23-s1.10.0] The fixed total stays at €12,000 at every level of output.
+[acc23-s1.10.1] The variable total rises by €5,000 for every 1,000 units, because each unit costs €5.
+[acc23-s1.10.2] Total cost = fixed + variable, so at 1,000 units it is €12,000 + €5,000 = €17,000.
+[acc23-s1.10.3] Fixed cost per unit falls (€12.00, €6.00, €4.00, €3.00) because the same €12,000 is shared over more units. Variable cost per unit is constant at €5.00.
+[acc23-s1.11.b] Not every cost is purely fixed or purely variable. Some mix the two patterns, and some change in jumps rather than smoothly.
+[acc23-s1.11.0] A mixed (semi-variable) cost has a fixed part and a variable part, for example a power bill with a standing charge plus a charge per unit used.
+[acc23-s1.11.1] A step-fixed cost is fixed within a certain range of activity but changes outside that range, rising in steps. For example, rent is fixed up to a level of production and rises to a new level when more factory space is rented.
+[acc23-s1.11.2] A step-variable cost varies with output in steps rather than smoothly: it rises only when a whole extra block of resource is needed, for example an extra shift of workers for each extra block of output.
+[acc23-s1.11.3] Graph of a mixed cost: a straight line sloping up that starts above zero on the vertical axis, because the fixed part is paid at zero output.
+[acc23-s1.11.4] Graph of a step-fixed cost: a flight of horizontal steps, a line with jumps, not a sloping line. Sample data: rent is €6,000 for 0 to 10,000 units, €12,000 for 10,001 to 20,000 units and €18,000 for 20,001 to 30,000 units.
+[acc23-s1.11.5] Graph of a step-variable cost: a staircase that rises on average as output rises.
+[acc23-s1.11.6] Diagram: output (units) on the horizontal axis and rent (€) on the vertical axis, both labelled. Draw three flat steps at €6,000, €12,000 and €18,000, each covering one 10,000-unit band.
+[acc23-s1.12.b] The high-low method splits a mixed cost into its variable and fixed parts using the highest and lowest output levels. Sample data: factory power, a mixed cost, was €74,000 at the highest output of 12,000 units and €50,000 at the lowest output of 6,000 units.
+[acc23-s1.12.0] Variable cost per unit = (cost at high output − cost at low output) ÷ (high units − low units).
+[acc23-s1.12.1] W1 Variable cost per unit = €24,000 ÷ 6,000 units = €4.
+[acc23-s1.12.2] Fixed cost = total cost at either level − (variable cost per unit × units at that level).
+[acc23-s1.12.3] W2 Fixed cost = €74,000 − (12,000 × €4 = €48,000) = €26,000.
+[acc23-s1.12.4] Check at the low output: €50,000 − (6,000 × €4 = €24,000) = €26,000. The two agree, so the split is right.
+[acc23-s1.13.b] Once the high-low method has given the fixed part and the rate per unit, you can estimate the mixed cost at any output. This example uses the factory power figures above: fixed €26,000 and variable €4 per unit, at 9,000 units.
+[acc23-s1.13.0] Mixed cost at any output = fixed part + (variable rate × units).
+[acc23-s1.13.1] W1 Variable part = 9,000 units × €4 = €36,000.
+[acc23-s1.13.2] W2 Total mixed cost at 9,000 units = €26,000 + €36,000 = €62,000.
+[acc23-s1.13.3] The fixed part stays at €26,000 whatever the output, so only the variable part changes with the number of units.
+[acc23-s1.14.b] Managers are held responsible for the costs they can influence, not for costs outside their reach. So costs are also classified by whether the manager in question can control them.
+[acc23-s1.14.0] A controllable cost is one a manager of a cost centre (a department whose costs are collected together) can influence in the period: the manager decides its amount or whether it is incurred, and is responsible for variances. Example: the sales manager controls sales commission.
+[acc23-s1.14.1] Many variable costs, such as materials usage and overtime, are controllable. Not all are: a price set by a supplier or a regulated tariff may not be.
+[acc23-s1.14.2] An uncontrollable cost is one over which that manager has no control and cannot be held responsible for variances. Example: rates to the local authority.
+[acc23-s1.14.3] Whether a cost is controllable depends on the level of management: a cost a senior manager can change may not be controllable by a department manager.
+[acc23-s1.14.4] In use, performance is judged on controllable costs only. In budgetary control, a manager is held to account for variances in the costs he or she controls. The budgetary control chapter develops this.
+
+CANDIDATES acc25-s1: 1. Contribution, break-even and margin of safety
+[acc25-s1.0.b] Every sale brings in money, but part of it is used up straight away by the costs that rise with each unit sold. Contribution is what is left of a sale after those costs, and it is the figure all break-even work is built on.
+[acc25-s1.0.0] First, sort the costs. A variable cost changes in total as output changes (materials, direct labour, sales commission as a percentage of sales). A fixed cost does not change in total over the normal range of output (rent, insurance).
+[acc25-s1.0.1] Separate fixed from variable costs correctly before any calculation. A cost given as a percentage of sales, such as commission, is variable, and it varies with the selling price.
+[acc25-s1.0.2] Contribution = sales less variable costs. It is the amount each sale "contributes" towards paying the fixed costs and then towards profit.
+[acc25-s1.0.3] Contribution per unit = selling price per unit less variable cost per unit (the examiners abbreviate this to C.P.U.). Total contribution = contribution per unit × units sold.
+[acc25-s1.0.4] Contribution is not profit: profit = contribution less fixed costs. A loss is made until total contribution has covered the fixed costs, and after that every further unit's contribution is extra profit.
+[acc25-s1.0.5] So contribution and profit differ in one step: contribution is taken before the fixed costs, profit after them. Don't call contribution "gross profit", and don't describe it as sales less all costs.
+[acc25-s1.1.b] The marginal costing statement lays out sales and costs in a fixed order so that contribution shows on its own line. This worked example uses Business A (sample data): price €20 a unit; variable cost €12 a unit (materials and labour €11 plus sales commission of 5% of the selling price, €1); fixed costs €48,000; budgeted sales 9,000 units.
+[acc25-s1.1.0] W1 Sales: 9,000 units × €20 selling price = €180,000.
+[acc25-s1.1.1] W2 Variable costs: 9,000 × €12 = €108,000. The €12 is €11 of materials and labour plus €1 commission, because commission is a variable cost.
+[acc25-s1.1.2] W3 Contribution: €180,000 − €108,000 = €72,000. This is also 9,000 × the contribution per unit of €8 (€20 − €12).
+[acc25-s1.1.3] W4 Fixed costs of €48,000 come off the contribution, never off the sales, leaving a profit of €24,000.
+[acc25-s1.1.4] Statement order: sales; less variable costs; contribution (always on its own line); less fixed costs; profit.
+[acc25-s1.2.b] A business wants to know how much it must sell before it stops losing money. That level of sales is the break-even point, and it comes straight from the contribution per unit.
+[acc25-s1.2.0] The break-even point (BEP) is the level of output and sales at which total contribution equals the fixed costs, so the profit is nil: no profit and no loss.
+[acc25-s1.2.1] Formula, in units: BEP (units) = fixed costs ÷ contribution per unit. Fixed costs go on top of the formula, never into the contribution.
+[acc25-s1.2.2] Formula, in sales value: BEP (sales value) = BEP in units × selling price per unit.
+[acc25-s1.2.3] Round a BEP in units up to the next whole unit, because a part unit can't be sold and the fixed costs are not covered at the lower figure. Show the label "units" with the answer.
+[acc25-s1.2.4] Layout, each on its own line, for Business A (sample data): contribution per unit = €20 − €12 = €8. Break-even point = €48,000 ÷ €8 = 6,000 units. Break-even sales value = 6,000 units × €20 = €120,000.
+[acc25-s1.2.5] Proof at the BEP: 6,000 × €8 = €48,000 contribution, equal to the €48,000 fixed costs, so a marginal costing statement at the BEP ends in nil profit.
+[acc25-s1.2.6] Break-even in units and break-even in sales value are different answers. Give both when asked, each with its label (units or €).
+[acc25-s1.3.b] Often the question is not how to break even but how much to sell to earn a profit the owner wants. The break-even formula adapts easily: the target profit is just added to the fixed costs that the contribution has to cover.
+[acc25-s1.3.0] Units needed for a target profit = (fixed costs + target profit) ÷ contribution per unit. The BEP is the case where the target profit is nil.
+[acc25-s1.3.1] Sales value for the target profit = units × selling price per unit.
+[acc25-s1.3.2] Business A (sample data) wants a profit of €40,000: units = (€48,000 + €40,000) ÷ €8 = 88,000 ÷ 8 = 11,000 units. Sales value = 11,000 × €20 = €220,000.
+[acc25-s1.3.3] When the target is a percentage of sales, such as a profit of 10% of sales, let N be the number of units: contribution per unit × N − fixed costs = target profit in terms of N. The formula or the equation is accepted (N or X for units).
+[acc25-s1.3.4] For Business A with a profit of 10% of sales: 20N − 12N − 48,000 = 0.10 × 20N, so 8N − 2N = 48,000, so 6N = 48,000, so N = 8,000 units. Sales value = 8,000 × €20 = €160,000.
+[acc25-s1.3.5] Check: profit = 8,000 × €8 − €48,000 = €16,000, which is 10% of €160,000. Don't ignore the percentage.
+[acc25-s1.4.b] A target-profit answer is proved with a marginal costing statement at the new number of units. This is the proof for Business A (sample data) at a target profit of €40,000.
+[acc25-s1.4.0] W1 Sales: 11,000 units × €20 = €220,000, the sales value for the target.
+[acc25-s1.4.1] W2 Variable costs: 11,000 × €12 = €132,000.
+[acc25-s1.4.2] W3 Contribution: €220,000 − €132,000 = €88,000, which is the fixed costs plus the target profit (€48,000 + €40,000).
+[acc25-s1.4.3] W4 Less fixed costs of €48,000 leaves €40,000 profit, which agrees with the target and proves the 11,000 units.
+[acc25-s1.5.b] The break-even point tells you the minimum to sell. The margin of safety tells you how far above that minimum the budget is, so how much sales can disappoint before the business starts making a loss.
+[acc25-s1.5.0] The margin of safety is how far sales can fall before the business reaches the break-even point: budgeted (or actual) sales less break-even sales. It is measured down from the budget to the BEP, not up from the BEP.
+[acc25-s1.5.1] In units: budgeted sales units − BEP units. In sales value: margin of safety units × selling price per unit (or budgeted sales value − BEP sales value).
+[acc25-s1.5.2] As a percentage: margin of safety units ÷ budgeted sales units × 100, a percentage of budgeted sales.
+[acc25-s1.5.3] A larger margin of safety means a lower risk of making a loss if sales fall short of budget.
+[acc25-s1.5.4] Business A (sample data), each on its own line: margin of safety = 9,000 − 6,000 = 3,000 units. Value = 3,000 units × €20 = €60,000. Percentage = 3,000 ÷ 9,000 × 100 = 33.3% of budgeted sales.
+[acc25-s1.5.5] Check: profit also equals margin of safety units × contribution per unit. Here 3,000 units × €8 = €24,000, which agrees with the statement.
+[acc25-s1.6.b] A break-even chart shows the same result as a picture: the point where sales overtake costs. It is drawn from a few calculated points, so the first job is a table of figures. This is Business A (sample data).
+[acc25-s1.6.0] Axes: output (units) goes on the horizontal axis and money (€ of cost and revenue) on the vertical axis. Label both axes, with a scale and units: here 0 to 12,000 in steps of 2,000 across, and 0 to 240,000 in steps of 40,000 up.
+[acc25-s1.6.1] Points: total costs = €48,000 + (units × €12). At 6,000 units this is €48,000 + €72,000 = €120,000; at 9,000, €48,000 + €108,000 = €156,000; at 12,000, €48,000 + €144,000 = €192,000. Sales = units × €20.
+[acc25-s1.6.2] The fixed cost line is horizontal at €48,000. The total cost line starts on the vertical axis at the fixed cost, not at the origin, and rises by the variable cost per unit. The sales line starts at the origin and rises by the selling price per unit.
+[acc25-s1.6.3] The break-even point is where the sales line crosses the total cost line: 6,000 units and €120,000. Read the units on the horizontal axis and the sales value on the vertical axis.
+[acc25-s1.6.4] The margin of safety is marked on the horizontal axis between the BEP (6,000) and the budgeted output (9,000): 3,000 units. Left of the BEP the total cost line is above the sales line (loss area); right of it, the sales line is above (profit area).
+[acc25-s1.6.5] At 9,000 units the gap between the lines is €180,000 − €156,000 = €24,000, the budgeted profit.
+[acc25-s1.6.6] To draw it: choose a scale, calculate two or three points for each line (output 0, an output past the BEP, and the budgeted output), plot them, join each with a straight line, label every line, and mark the BEP, margin of safety, profit area and loss area.
+[acc25-s1.7.b] Break-even analysis gives neat answers because it makes simple assumptions about costs and sales. The limitations are those assumptions: each one is true only for part of the range of output, so each is a reason to treat the answer as an estimate.
+[acc25-s1.7.0] Costs and revenue are assumed to be linear: variable cost per unit and selling price are the same at every level of output. In practice, bulk discounts, overtime and price cuts change them.
+[acc25-s1.7.1] The selling price is assumed constant, but selling more often needs a lower price.
+[acc25-s1.7.2] Fixed costs are assumed to stay the same over the range of output considered. In practice they step up when capacity is exceeded (more rent, more supervisors).
+[acc25-s1.7.3] A single product is assumed. The syllabus does not test multiple product mix, so don't calculate one.
+[acc25-s1.7.4] Production is assumed to equal sales, so stock levels do not change.
+[acc25-s1.7.5] The results are estimates only, based on forecast figures and on the split between fixed and variable cost, which can be wrong. They hold only for current conditions (technology, efficiency, prices of inputs).
+[acc25-s1.7.6] To answer a "limitations" question, name the assumption and say why it may not hold in practice.
+
+CANDIDATES acc26-s2: 2. Functional budgets and the master budget
+[acc26-s2.0.b] A manufacturer's budgets are prepared one after another, each using the figures of the one before it. Every budget is laid out the same way, so once you know the layout you can set out any of them.
+[acc26-s2.0.0] The order is: sales, production, raw materials usage, raw materials purchases, direct labour, factory overhead, production cost (manufacturing), closing stock, non-factory expense, then the master budget. Each budget uses the figures of those before it.
+[acc26-s2.0.1] Every budget is a small table with a header row, one row per step, a rule above each subtotal and a double rule under the final total. The columns are one per product, or one per material.
+[acc26-s2.0.2] Show units in the unit of the question (units, kg, hours) and money in €. Write the unit or the € sign in the row label or with each figure, so the reader knows what the figure is.
+[acc26-s2.0.3] Closing and opening stock figures given in a question are used as given. A closing stock stated as "an increase of 10%" (or a similar percentage) is opening stock × (1 + the percentage).
+[acc26-s2.1.b] The next blocks build one set of budgets for a small manufacturer. Every figure is sample data, and no real business is named.
+[acc26-s2.1.0] Lakeside Mouldings (sample business, sole trader) budgets for the coming year. It makes two products, Standard and Deluxe. Sales: Standard 5,000 units at €40; Deluxe 2,000 units at €60.
+[acc26-s2.1.1] Finished goods stock: Standard opening 400 units (last year's cost €27 per unit), closing 500 units; Deluxe opening 200 units (last year's cost €48 per unit), closing 150 units.
+[acc26-s2.1.2] Raw materials per unit: Standard 3 kg of Material A and 2 kg of Material B; Deluxe 4 kg of A and 3 kg of B. Material A: opening 1,000 kg, closing 1,400 kg, price €2 per kg.
+[acc26-s2.1.3] Material B: opening 800 kg, closing 600 kg, price €3 per kg. Prices are the same for opening stock and purchases. Direct labour: Standard 1 hour per unit, Deluxe 2 hours per unit, at €12 per hour.
+[acc26-s2.1.4] Factory overhead: variable €2 per direct labour hour; fixed rent and insurance €17,000 and depreciation of machinery €10,000.
+[acc26-s2.1.5] Non-factory expenses: administration salaries €22,000, office expenses €4,000, depreciation of office equipment €2,000; selling advertising €7,000, delivery €5,000 and sales commission 2% of sales. Loan interest is €1,600.
+[acc26-s2.1.6] Balance sheet data: machinery at cost €100,000 with accumulated depreciation of €30,000 at the start; office equipment at cost €14,000 at the start with €6,000 bought in the year and accumulated depreciation of €6,000 at the start.
+[acc26-s2.1.7] Also: debtors €26,000 at the end; creditors €7,900; bank €7,550 (closing balance from the cash budget); long-term loan €20,000; capital at the start €90,000; drawings €12,000.
+[acc26-s2.2.b] The sales budget comes first when sales is the principal budget factor, because every later budget depends on how much the firm expects to sell.
+[acc26-s2.2.0] The sales budget in units is the budgeted number of units of each product to be sold.
+[acc26-s2.2.1] The sales budget in € is units × selling price per unit for each product, then added to give total sales.
+[acc26-s2.2.2] Total budgeted sales (€) is the sales figure in the budgeted Trading, Profit and Loss Account. The sales units feed the production budget.
+[acc26-s2.2.3] A commission that is a percentage of sales, in the non-factory expense budget, is worked out on the sales value.
+[acc26-s2.2.4] W1 Standard 5,000 × €40 = 200,000. W2 Deluxe 2,000 × €60 = 120,000, so total sales are 320,000.
+[acc26-s2.3.b] The firm must make enough to meet sales and to build the closing stock it wants. It does not need to make what it already holds in opening stock.
+[acc26-s2.3.0] Production in units, for each product = budgeted sales + budgeted closing stock of finished goods − budgeted opening stock of finished goods.
+[acc26-s2.3.1] The reason is that the firm must meet sales and the closing stock wanted, but the opening stock is already made and covers part of that need.
+[acc26-s2.3.2] Opening stock of finished goods is the figure given, which is last period's closing stock. A budgeted closing stock is a management decision, given in the question as units or as a percentage change on the opening stock.
+[acc26-s2.3.3] W1 Standard 5,000 + 500 − 400 = 5,100. W2 Deluxe 2,000 + 150 − 200 = 1,950.
+[acc26-s2.4.b] Once you know how many units will be made, you can work out how much of each material the factory will use.
+[acc26-s2.4.0] For each material, multiply the budgeted production of each product by the kilograms (or grams) of that material in one unit of the product. Then add across the products for the total usage of that material.
+[acc26-s2.4.1] W1 Standard: 5,100 × 3 kg = 15,300 kg of A; 5,100 × 2 kg = 10,200 kg of B.
+[acc26-s2.4.2] W2 Deluxe: 1,950 × 4 kg = 7,800 kg of A; 1,950 × 3 kg = 5,850 kg of B.
+[acc26-s2.5.b] Usage is what the factory uses, not what it buys. The firm must also buy the closing stock it wants to hold, but it need not buy what it already has in opening stock.
+[acc26-s2.5.0] Purchases in kg for each material = budgeted usage + budgeted closing stock of the material − budgeted opening stock of the material.
+[acc26-s2.5.1] Purchases in € = quantity to buy × the expected purchase price per kg, for each material, then added for total purchases.
+[acc26-s2.5.2] The closing stock of a raw material is added and the opening stock is deducted, just as for finished goods. Using only usage as the amount to buy, or deducting closing stock, is the usual error.
+[acc26-s2.5.3] W1 A: 23,100 + 1,400 − 1,000 = 23,500 kg; × €2 = 47,000. W2 B: 16,050 + 600 − 800 = 15,850 kg; × €3 = 47,550.
+[acc26-s2.5.4] W3 Total purchases 47,000 + 47,550 = 94,550.
+[acc26-s2.6.b] The labour budget uses the production budget again: more units made means more hours worked, and hours worked set the wages cost.
+[acc26-s2.6.0] Direct labour hours = budgeted production of each product × hours per unit, added for total hours.
+[acc26-s2.6.1] Direct labour cost = hours × the expected labour rate per hour, for each product and then in total.
+[acc26-s2.6.2] The labour budget is the wages cost of production only. Wages in the office or sales department are non-factory expenses, so they do not go here.
+[acc26-s2.6.3] W1 Standard hours 5,100 × 1 = 5,100; Deluxe hours 1,950 × 2 = 3,900; total 9,000 hours.
+[acc26-s2.6.4] W2 Cost: 5,100 × €12 = 61,200; 3,900 × €12 = 46,800; total 108,000.
+[acc26-s2.7.b] Factory overhead is the cost of running the factory that isn't materials or direct labour. Part of it moves with labour hours and part stays fixed.
+[acc26-s2.7.0] Variable overhead is a rate per direct labour hour × the total hours in the labour budget.
+[acc26-s2.7.1] Fixed overhead is a fixed amount for the period, for example rent and insurance of the factory and depreciation of machinery.
+[acc26-s2.7.2] Total budgeted factory overhead = variable overhead + fixed overhead.
+[acc26-s2.7.3] The overhead absorption rate per direct labour hour = total budgeted factory overhead ÷ total budgeted direct labour hours. A unit's overhead cost = this rate × the labour hours for one unit of the product.
+[acc26-s2.7.4] Depreciation of factory machinery is a factory overhead (a non-cash cost). Depreciation of office equipment is a non-factory expense.
+[acc26-s2.7.5] W1 Variable: 9,000 hours × €2 = 18,000. W2 Fixed 17,000 + 10,000 = 27,000.
+[acc26-s2.7.6] W3 Total 18,000 + 27,000 = 45,000; the overhead rate per labour hour is 45,000 ÷ 9,000 = €5.
+[acc26-s2.8.b] This budget is the budgeted manufacturing account. It brings together the three costs of making the goods: materials, labour and factory overhead.
+[acc26-s2.8.0] Raw materials used + direct labour = prime cost. Prime cost + factory overhead = cost of manufacture.
+[acc26-s2.8.1] Cost of raw materials used = opening stock of raw materials (units × price) + purchases (€) − closing stock of raw materials (units × price).
+[acc26-s2.8.2] Under FIFO the closing stock is valued at the most recent price (the price expected for the period), and the opening stock at the price at which it was bought.
+[acc26-s2.8.3] W1 Opening raw materials: A 1,000 × €2 = 2,000; B 800 × €3 = 2,400; total 4,400.
+[acc26-s2.8.4] W2 Closing raw materials (FIFO, latest price): A 1,400 × €2 = 2,800; B 600 × €3 = 1,800; total 4,600.
+[acc26-s2.8.5] W3 Materials used 4,400 + 94,550 − 4,600 = 94,350. Check: A 23,100 × €2 = 46,200 plus B 16,050 × €3 = 48,150 gives 94,350.
+[acc26-s2.9.b] To value the finished goods left in stock, the firm needs the cost of making one unit of each product. That cost is built from the same three parts as the production cost budget.
+[acc26-s2.9.0] Cost per unit = materials per unit + labour per unit + factory overhead per unit.
+[acc26-s2.9.1] Materials per unit = the quantity of each material × its price. Labour per unit = hours × rate. Overhead per unit = hours × the overhead rate per hour.
+[acc26-s2.9.2] Check: cost per unit × budgeted production for each product, added, equals the cost of manufacture.
+[acc26-s2.9.3] W1 Materials per unit: Standard 3 × €2 + 2 × €3 = 12; Deluxe 4 × €2 + 3 × €3 = 17.
+[acc26-s2.9.4] W2 Labour per unit: 1 × €12 = 12; 2 × €12 = 24. W3 Overhead per unit at €5 per hour: 5; 10.
+[acc26-s2.9.5] W4 Check: 5,100 × 29 = 147,900 plus 1,950 × 51 = 99,450 gives 247,350, the cost of manufacture.
+[acc26-s2.10.b] The closing stock budget gives the value in euro of the finished goods the firm plans to hold at the end of the period.
+[acc26-s2.10.0] Closing stock of finished goods = closing stock units × cost per unit of this period's production, for each product.
+[acc26-s2.10.1] Under FIFO the closing stock is the latest production, so it is valued at this period's cost, not at the cost of the opening stock.
+[acc26-s2.10.2] Opening stock of finished goods is valued at the unit cost given in the question, which is last period's cost. Here 400 × €27 = 10,800 and 200 × €48 = 9,600, a total of 20,400.
+[acc26-s2.10.3] Raw materials closing stock and finished goods closing stock are both current assets in the budgeted balance sheet.
+[acc26-s2.11.b] Not every cost belongs to the factory. Costs of running the office and of selling the goods are budgeted separately.
+[acc26-s2.11.0] Non-factory expenses are those not in the production cost budget: administration expenses (office salaries, office expenses, depreciation of office equipment) and selling and distribution expenses (advertising, delivery, commission, depreciation of delivery vehicles).
+[acc26-s2.11.1] Layout: each expense is listed with its budgeted amount, with a subtotal for each of the two groups and a total.
+[acc26-s2.11.2] A percentage of sales, such as commission, is calculated on budgeted sales.
+[acc26-s2.11.3] W1 Commission 2% × 320,000 = 6,400. W2 Administration 22,000 + 4,000 + 2,000 = 28,000. W3 Selling 7,000 + 5,000 + 6,400 = 18,400.
+[acc26-s2.12.b] The functional budgets each cover one part of the business. The master budget pulls them into one summary, so management can see the plan for the whole period.
+[acc26-s2.12.0] A master budget is a summary of all the other budgets and gives an overview of the operations for the planned period.
+[acc26-s2.12.1] For a manufacturing firm it consists of the budgeted manufacturing account (the production cost budget), the budgeted Trading, Profit and Loss Account and the budgeted balance sheet.
+[acc26-s2.12.2] The subsidiary (functional) budgets are the sales, production, raw materials usage and purchases, direct labour, factory overhead, non-factory expense, closing stock and cash budgets. The master budget uses their totals.
+[acc26-s2.12.3] The cash budget is one of the budgets that feed the master budget, and its closing cash figure is the bank figure in the budgeted balance sheet. The cash budget is its own chapter (acc27).
+[acc26-s2.13.b] The budgeted Trading, Profit and Loss Account has the same layout as an actual one. The difference is that its figures come from the budgets just prepared.
+[acc26-s2.13.0] Layout: sales; less cost of sales (opening stock of finished goods + cost of manufacture from the production cost budget − closing stock of finished goods); gross profit; less non-factory expenses; operating profit; less interest and other items given; net profit.
+[acc26-s2.13.1] The cost of manufacture takes the place of purchases, because the firm makes its goods rather than buying them.
+[acc26-s2.13.2] Closing stock of finished goods is the figure from the closing stock budget. Opening stock is last period's closing stock at last period's cost.
+[acc26-s2.13.3] Interest on a loan, and any other item given, is entered at the amount budgeted for the period: annual interest, not a month's, if the period is a year.
+[acc26-s2.13.4] W1 Cost of sales: 20,400 + 247,350 − 22,150 = 245,600. W2 Gross profit 320,000 − 245,600 = 74,400.
+[acc26-s2.13.5] W3 Operating profit 74,400 − 46,400 = 28,000. W4 Net profit 28,000 − 1,600 = 26,400.
+[acc26-s2.13.6] Check by product under FIFO: Standard 400 × €27 + 4,600 × €29 = 144,200; Deluxe 200 × €48 + 1,800 × €51 = 101,400; total 245,600.
+[acc26-s2.14.b] The budgeted balance sheet shows the firm's position at the end of the budget period. It uses closing figures, not opening ones, and it must balance.
+[acc26-s2.14.0] Layout: vertical format with fixed assets at net book value; current assets (stock, debtors, bank); less current liabilities (creditors); working capital; less long-term liabilities; net assets; financed by capital (opening capital + net profit − drawings).
+[acc26-s2.14.1] Fixed assets at the end = opening cost + purchases of the period (the cash budget supplies equipment bought) − accumulated depreciation to date (opening + the budgeted charge). Don't use the opening balance alone.
+[acc26-s2.14.2] Stock is the closing stock figures (raw materials closing stock and finished goods closing stock from the closing stock budget), not the opening figures.
+[acc26-s2.14.3] Bank is the closing balance of the cash budget. Debtors and creditors are given or calculated in the cash budget workings. A negative bank balance is shown as an overdraft among current liabilities.
+[acc26-s2.14.4] Capital at the end = capital at the start + budgeted net profit − drawings. The balance sheet must balance: net assets = capital, which is the check.
+[acc26-s2.14.5] W1 Machinery: cost 100,000 − accumulated depreciation (30,000 + 10,000 = 40,000) = 60,000. W2 Office equipment: cost 14,000 + 6,000 = 20,000; accumulated depreciation 6,000 + 2,000 = 8,000; net 12,000.
+[acc26-s2.14.6] W3 Stocks: raw materials 4,600 and finished goods 22,150. W4 Current assets 4,600 + 22,150 + 26,000 + 7,550 = 60,300.
+[acc26-s2.14.7] W5 Capital 90,000 + 26,400 − 12,000 = 104,400. Check: net assets 104,400 equals capital 104,400.
+[acc26-s2.15.b] Sometimes a question gives last year's figures and a stated growth, instead of unit data. Then the budget is built from percentages, and purchases becomes the balancing figure.
+[acc26-s2.15.0] A question may give last year's figures, a stated percentage growth in sales (for example 10%) and a stated percentage increase in closing stock (for example 25%), with the gross margin held constant or changed by a stated percentage.
+[acc26-s2.15.1] Budgeted sales = last year's sales × (1 + growth %). If the margin (gross profit as a % of sales) is constant, budgeted cost of sales = budgeted sales × (1 − margin %), and budgeted gross profit is the rest.
+[acc26-s2.15.2] Opening stock is last year's closing stock. Budgeted closing stock = last year's closing stock × (1 + stock increase %).
+[acc26-s2.15.3] Purchases (the amount to buy) = cost of sales + closing stock − opening stock. This is the same method as the purchases budget, applied to a trader.
+[acc26-s2.15.4] If the margin is a mark-up on cost, cost of sales = sales ÷ (1 + mark-up %). Always check which one the question gives.
+[acc26-s2.15.5] In a manufacturer, a larger closing stock of finished goods raises the production budget by the extra units, and a larger closing stock of raw materials raises the purchases budget.
+[acc26-s2.15.6] Sample data: last year's sales €400,000; cost of sales €300,000 (gross profit €100,000, a margin of 25% of sales); closing stock €60,000. Sales rise by 10%, the margin stays at 25% and closing stock rises by 25%.
+[acc26-s2.15.7] W1 Sales 400,000 × 110% = 440,000. W2 Cost of sales 440,000 × 75% = 330,000; gross profit 110,000. W3 Closing stock 60,000 × 125% = 75,000. W4 Purchases 330,000 + 75,000 − 60,000 = 345,000.

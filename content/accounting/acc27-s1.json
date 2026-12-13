@@ -413,7 +413,9 @@
     {
       "term": "Factors in forecasting sales",
       "definition": "Market research and sales staff opinion, trends and the economy, selling price, competition, past sales or sales of other outlets, and luxury or necessity."
-    }
+    },
+    {"term": "Cash budget receipt when sales are given including VAT, and excluding VAT", "definition": "Including VAT: the customer pays the full VAT-inclusive amount, so that is the receipt. Excluding VAT: add the VAT at the rate stated."},
+    {"term": "Cash budget: credit sales that will never be paid", "definition": "That part is not received and is left out of receipts; the bad debt itself, and any provision for bad debts, is not a payment or a receipt."}
   ],
   "questions": [
     {

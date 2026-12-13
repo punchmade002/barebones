@@ -1,0 +1,316 @@
+TARGET acc24-s1: 1. Overhead apportionment, absorption rates and job costing
+[acc24-s1.0.b] Product costing is how a firm works out what it cost to make something, so that it can set a price and value its stock. Every cost is sorted into direct materials, direct labour or factory overhead, and the three add up to the cost of the product.
+[acc24-s1.0.0] Product costing means working out the cost of making one product, one job or one batch. Cost = direct materials + direct labour + factory overhead. A direct cost can be traced to one job; an indirect cost is shared by several jobs.
+[acc24-s1.0.1] Direct materials are the materials that become part of the product and can be traced to a job. They are priced at FIFO when they are issued from stores.
+[acc24-s1.0.2] Direct labour is the pay of the workers who make the product, charged on the actual basis: actual hours × wage rate, or the actual wages the question gives. It is not charged through the overhead rate.
+[acc24-s1.0.3] Prime cost = direct materials + direct labour. Production cost = prime cost + factory overhead.
+[acc24-s1.0.4] Factory overhead = indirect production costs: indirect materials, indirect labour, depreciation of factory buildings, factory light and heat, cleaning, canteen and machine maintenance. They can't be traced to one job, so they are shared out by an absorption rate.
+[acc24-s1.0.5] Job costing gives each customer order its own job cost sheet, so it suits products made to order. Batch costing costs identical units as one lot: cost per unit = batch cost ÷ units in the batch. Both suit goods made to order or for stock.
+[acc24-s1.0.6] Sample data for a batch: 500 units with a total cost of €6,250 cost €12.50 per unit (6,250 ÷ 500).
+[acc24-s1.0.7] General administration overhead, when given, has its own rate: administration overhead ÷ budgeted labour hours. It is a separate line below factory overhead. Sample data: €30,000 ÷ 12,000 hours = €2.50 per hour, so a 34-hour job bears 34 × €2.50 = €85.00.
+[acc24-s1.1.b] Materials are bought at different prices over time, so a job needs a rule for which price it is charged. The rule used here is FIFO.
+[acc24-s1.1.0] FIFO (first in, first out) is the only issue method used. Materials leave the store at the oldest cost first, as if the oldest stock was used up before the newer stock.
+[acc24-s1.1.1] Method, step 1: list the stock in the order it was bought, oldest first.
+[acc24-s1.1.2] Method, step 2: take the units issued from the oldest layer, then the next layer, until the issue is covered.
+[acc24-s1.1.3] Method, step 3: price each layer at its own cost and add the layers to get the cost of the issue.
+[acc24-s1.1.4] What is left in the store is closing stock. It is valued at the newest prices, because the oldest layers were used first.
+[acc24-s1.1.5] Layout: a FIFO issue table with columns kg, € per kg and €, a single rule above the total, then the total is carried to the job cost sheet as direct materials.
+[acc24-s1.2.b] Sample data: the stores record for material M shows opening stock of 200 kg at €5.00 per kg and a purchase of 300 kg at €6.00 per kg. Job 101 is issued 350 kg.
+[acc24-s1.2.0] The oldest layer goes first: all 200 kg of opening stock at €5.00 = €1,000.
+[acc24-s1.2.1] The job needs 150 kg more (350 − 200), which comes from the purchase at €6.00 = €900.
+[acc24-s1.2.2] The issue to Job 101 is 350 kg costing €1,900. This is the figure carried to the job cost sheet as W1.
+[acc24-s1.2.3] Closing stock after the issue is 150 kg at €6.00 = €900, valued at the newest price.
+[acc24-s1.3.b] Factory overhead reaches the products through the departments that make them. Three separate steps do this: allocation, apportionment and absorption.
+[acc24-s1.3.0] Allocation: an overhead that can be identified wholly with one department is charged to it in full, for example the indirect labour of Production 1.
+[acc24-s1.3.1] Apportionment: an overhead shared by several departments is divided between them on a stated basis, for example factory cleaning divided by floor area.
+[acc24-s1.3.2] Absorption: overhead is charged to products (cost units) by a rate, so that it is recovered in the selling price.
+[acc24-s1.3.3] Production departments make the products. Service departments, such as stores or maintenance, don't make products but serve the production departments, and they have overhead of their own.
+[acc24-s1.3.4] The usual bases are floor area (cleaning), volume in cubic metres (light and heat), number of employees (canteen), book value of buildings (depreciation of buildings) and machine hours (machine maintenance).
+[acc24-s1.3.5] The basis should reflect how much each department uses or benefits from the overhead. The question gives the figures, and you state the basis you used.
+[acc24-s1.3.6] Method for one shared overhead: share = overhead ÷ total basis units × the department's basis units. Check that every row adds across to the overhead total.
+[acc24-s1.4.b] Sample data: Alder Fittings Ltd has two production departments and a stores (service) department. Each overhead is allocated or shared on its basis, and the Total column must equal the sum of the three departments.
+[acc24-s1.4.0] Allocated overheads go straight to their department: indirect materials Production 1 €20,000 and Production 2 €12,000; indirect labour Production 1 €30,000, Production 2 €18,000 and Stores €5,000.
+[acc24-s1.4.1] Depreciation of buildings is €24,000, shared by book value of buildings (Production 1 €200,000; Production 2 €150,000; Stores €50,000). €24,000 ÷ €400,000 = €0.06 per € of book value, so 12,000 / 9,000 / 3,000.
+[acc24-s1.4.2] Light and heat is €16,000, shared by volume (Production 1 2,000 m³; Production 2 1,500 m³; Stores 500 m³). €16,000 ÷ 4,000 m³ = €4 per m³, so 8,000 / 6,000 / 2,000.
+[acc24-s1.4.3] Machine maintenance is €9,000, shared by machine hours (Production 1 5,000; Production 2 1,000). €9,000 ÷ 6,000 hours = €1.50 per hour, so 7,500 / 1,500.
+[acc24-s1.4.4] Canteen is €10,000, shared by number of employees (Production 1 26; Production 2 14). €10,000 ÷ 40 employees = €250 each, so 6,500 / 3,500.
+[acc24-s1.4.5] The department totals 84,000 + 50,000 + 10,000 = 144,000 equal the Total column, which proves the table adds across and down.
+[acc24-s1.5.b] After allocation and apportionment, a service department still holds overhead, here the €10,000 in Stores. That overhead has to be moved to the departments that make the products.
+[acc24-s1.5.0] Each service department's overhead is transferred to the production departments on the percentages (or the basis) the question gives, so the service department ends at nil.
+[acc24-s1.5.1] Why: no production takes place in service departments, so their overhead can't be recovered from products directly. Overhead can only be recovered through production, so it becomes part of the production departments' cost.
+[acc24-s1.5.2] Layout: first the overhead apportionment table (one row per overhead, a Basis column, and columns Total, Production 1, Production 2 and Service), then a short transfer table showing the service department going to nil.
+[acc24-s1.5.3] A service department has no rate and no products, so its overhead is transferred once and never absorbed a second time.
+[acc24-s1.6.b] Sample data: the Stores overhead of €10,000 is transferred 60% to Production 1 and 40% to Production 2.
+[acc24-s1.6.0] 60% of €10,000 = €6,000 goes to Production 1, and 40% of €10,000 = €4,000 goes to Production 2.
+[acc24-s1.6.1] Add each transfer to that department's overhead: Production 1 is 84,000 + 6,000 = 90,000 and Production 2 is 50,000 + 4,000 = 54,000.
+[acc24-s1.6.2] Stores shows (10,000), with brackets meaning a deduction, so it ends at 0.
+[acc24-s1.6.3] The two totals, 90,000 + 54,000 = 144,000, equal the overhead in the apportionment table, so nothing was lost or counted twice. These totals are the overhead to be absorbed.
+[acc24-s1.7.b] A production department's overhead is charged to jobs through a rate per hour. The rate is fixed in advance from the budget, so a job can be costed while it is being made.
+[acc24-s1.7.0] Absorption rate = budgeted overhead of the department ÷ budgeted activity (hours). It comes from the budget, not from actual figures.
+[acc24-s1.7.1] Use a labour-hour rate for a labour-intensive department and a machine-hour rate for a machine-intensive one. There is one rate per production department. Either basis can be used if you state it and use it consistently.
+[acc24-s1.7.2] Round each rate to two decimal places, as the SEC does, and use the rounded rate in the job calculation. An answer such as €12.61 per machine hour is used for the job as it stands.
+[acc24-s1.7.3] Where fixed and variable overhead are given separately, work out a rate for each (fixed overhead ÷ hours, variable overhead ÷ hours) and add the two. Sample data: €36,000 fixed and €12,000 variable over 8,000 labour hours give €4.50 + €1.50 = €6.00, so 10 hours bear €60.00.
+[acc24-s1.7.4] A factory-wide rate (all overhead ÷ all budgeted hours) is used when only totals are given. Sample data: €60,000 over 12,000 labour hours is €5.00 per labour hour, but over 8,000 machine hours it is €7.50 per machine hour, so a job costs differently under each basis.
+[acc24-s1.7.5] Overhead charged to a job = hours the job spends in the department × that department's rate. Add the departments together.
+[acc24-s1.7.6] Actual hours are used only to find the overhead absorbed in the period. There is more on this in Under- and over-absorption and stock valuation in costing.
+[acc24-s1.8.b] Sample data: the overhead to be absorbed is €90,000 in Production 1, which is machine-intensive, and €54,000 in Production 2, which is labour-intensive. Budgeted hours are 5,000 machine hours and 6,000 labour hours.
+[acc24-s1.8.0] Production 1: €90,000 ÷ 5,000 machine hours = €18.00 per machine hour.
+[acc24-s1.8.1] Production 2: €54,000 ÷ 6,000 labour hours = €9.00 per labour hour.
+[acc24-s1.8.2] Each department has one rate on its own basis, and the table states the basis so the rate can be used correctly in the job.
+[acc24-s1.9.b] Once the rates are known, a job can be costed line by line. The job cost sheet adds up what the job used and then adds profit to reach the selling price.
+[acc24-s1.9.0] Layout: direct materials (FIFO issue), direct labour, prime cost, factory overhead by department, production cost, profit, selling price. Show the hours × rate in the label of each overhead line.
+[acc24-s1.9.1] Mark-up is a percentage of cost: selling price = cost × (1 + mark-up). Profit margin is a percentage of selling price, so cost is (100% − margin) of the price: selling price = cost ÷ (1 − margin).
+[acc24-s1.9.2] The same profit can be given either way: a 25% mark-up on cost is a 20% margin on selling price. Read the question for which one it gives, because a 20% margin is not a 20% mark-up.
+[acc24-s1.9.3] Pricing steps for a margin: total the cost; it is 80% of the price if the margin is 20%; price = cost ÷ 0.80; profit = price − cost (or 20% × price).
+[acc24-s1.9.4] Show the percentages 80%, 20% and 100% beside cost, profit and price on the sheet, so the reader can follow the logic.
+[acc24-s1.9.5] Put € on money columns, state units (hours, kg) and show the working (hours × rate) beside each figure.
+[acc24-s1.10.b] Sample data: Job 101 has materials of €1,900 (the FIFO issue above), direct labour of €3,000 in Production 1 and €4,500 in Production 2, 60 machine hours in Production 1 and 90 labour hours in Production 2. The profit margin is 20% of selling price.
+[acc24-s1.10.0] Overhead: 60 × €18.00 = €1,080 in Production 1 and 90 × €9.00 = €810 in Production 2, so factory overhead is €1,890.
+[acc24-s1.10.1] Direct labour is 3,000 + 4,500 = €7,500, so prime cost is 1,900 + 7,500 = €9,400.
+[acc24-s1.10.2] Production cost is 9,400 + 1,890 = €11,290, which is 80% of the selling price.
+[acc24-s1.10.3] Selling price = 11,290 ÷ 0.80 = €14,112.50, and profit = 14,112.50 − 11,290 = €2,822.50.
+[acc24-s1.10.4] Check: a 25% mark-up on cost gives the same price, because 11,290 × 1.25 = €14,112.50.
+
+CANDIDATES acc23-s1: 1. Management accounting and cost classification
+[acc23-s1.0.b] Managers have to decide what a business should aim for and then check that it is getting there. Management accounting is the accounting that supplies the figures for both jobs.
+[acc23-s1.0.0] Two important functions of management are planning and control. Planning is setting goals and working out ways to achieve them. Budgeting is part of planning because it relates each goal to the specific means of achieving it.
+[acc23-s1.0.1] Control checks whether the goals are being met and, if they are not, what can be done about it. Control needs a plan to measure against, so the two functions work as a pair.
+[acc23-s1.0.2] "Management accounting" is the term the syllabus uses to cover product costing (working out what a product costs to make) and budgetary planning and control.
+[acc23-s1.0.3] The scope is manufacturing organisations, with job/batch costing (products made to order or for stock), product costing, break-even and "what if?" analyses, and comparing budgets with actual outcomes.
+[acc23-s1.0.4] Not on the course: contract costing, process costing, service costing, and standard costs and variances. Do not bring them into an answer.
+[acc23-s1.0.5] The costing work builds on knowledge you already have: final accounts, manufacturing accounts, stock and departmental accounts, ratio analysis and cash flow statements.
+[acc23-s1.1.b] A business keeps two kinds of accounts for two kinds of reader. Financial accounting looks back for outsiders. Management accounting looks forward for the people running the business.
+[acc23-s1.1.0] Management accounting is the preparation and presentation of financial information (costs, budgets, break-even and similar) for managers inside a business, to help them plan, control and make decisions.
+[acc23-s1.1.1] Financial accounting records and reports what has actually happened, in the Trading, Profit and Loss Account and the Balance Sheet, mainly for outsiders.
+[acc23-s1.1.2] Users differ: management accounts are for managers inside the business, whereas financial accounts are for owners, lenders, Revenue and other outsiders.
+[acc23-s1.1.3] Time differs: management accounting looks to the future, whereas financial accounting looks at the past.
+[acc23-s1.1.4] Legal requirements differ: management accounts have no legal format, whereas company accounts must follow the law and accounting rules. For the same reason, managers set the format for their own needs, whereas financial accounts use standard layouts.
+[acc23-s1.1.5] Detail differs: management accounts are detailed, by product, job or department, whereas financial accounts are summary statements of the whole business.
+[acc23-s1.1.6] The link: budgets try to project what future financial reports are likely to look like, whilst financial accounting records actual outcomes. Actual results from the financial accounts often form the basis of the budgets for a future period.
+[acc23-s1.2.b] Management accounting earns its place by helping managers do six things. Each one turns cost information into action.
+[acc23-s1.2.0] Planning: it helps set targets and budgets, so that every department knows what the business is aiming for.
+[acc23-s1.2.1] Control: it compares actual results with the budget and acts on any differences, so that problems are spotted while they can still be fixed.
+[acc23-s1.2.2] Decision-making: it supplies figures for decisions such as whether to accept an order, change a price or make more units, using break-even and "what if?" analysis.
+[acc23-s1.2.3] Costing products: it works out what each unit, job or batch costs to make, so the business knows what its output really costs.
+[acc23-s1.2.4] Setting prices: the cost of a product is the starting point for its selling price, because the price must at least cover the cost.
+[acc23-s1.2.5] Performance measurement: it judges managers and departments against budget. The budgetary control chapters develop this.
+[acc23-s1.3.b] The first way to classify a cost is by where it arises. Costs of making the product are in one group, and every other cost of running the business is in the other.
+[acc23-s1.3.0] Manufacturing costs are the costs of making the product: direct materials, direct labour and factory overhead. Factory overhead means all other factory costs, such as factory rent and power.
+[acc23-s1.3.1] Non-manufacturing costs arise outside the factory: selling costs, administration costs and finance costs, such as loan interest.
+[acc23-s1.3.2] A cost can be sorted using one question: is it incurred in making the product? Factory rent is, so it is manufacturing; office salaries are not, so they are non-manufacturing.
+[acc23-s1.4.b] The second way to classify a cost is by whether it can be traced to a product. This matters because indirect costs have to be shared out, which later chapters on product costing deal with.
+[acc23-s1.4.0] A direct cost can be traced to a particular product, job or batch. Direct materials and direct labour are direct costs because you can see how much went into each product.
+[acc23-s1.4.1] An indirect cost cannot be traced to one product and is shared over products. Factory rent, power and the supervisor's salary are indirect because they serve every product made in the factory.
+[acc23-s1.4.2] Non-manufacturing costs are indirect: they are not traced to a product.
+[acc23-s1.4.3] Direct and indirect describe whether a cost can be traced, not whether it is large or small.
+[acc23-s1.5.b] The third way to classify a cost is by when it is charged as an expense. This decides whether a cost sits in the value of unsold stock or is charged straight away.
+[acc23-s1.5.0] Product costs are included in the cost of the product, so they are carried in the value of stock until the product is sold. They are direct materials, direct labour and factory overhead.
+[acc23-s1.5.1] Period costs are charged as an expense in the period in which they are incurred and are not part of the cost of the product. They are selling, administration and finance costs.
+[acc23-s1.5.2] Period costs are not "small costs". They are charged in the period, and they are not carried in stock value.
+[acc23-s1.6.b] A classification table gives each cost one row and answers the three questions in turn. Sample data: a firm making wooden tables incurs these costs: timber, wages of workers who build the tables, factory rent, the factory supervisor's salary, sales representatives' salaries, office salaries and loan interest.
+[acc23-s1.6.0] Timber and the table builders' wages are manufacturing and direct, because they go into the tables and can be traced to them. They are product costs.
+[acc23-s1.6.1] Factory rent and the supervisor's salary are manufacturing but indirect, because they cannot be traced to one table. They are still product costs, because they are factory costs.
+[acc23-s1.6.2] Sales representatives' salaries, office salaries and loan interest are non-manufacturing, so they are indirect. They are period costs, charged in the year.
+[acc23-s1.6.3] Work along each row: first decide whether the cost is incurred in the factory, then whether it can be traced to a product, then whether it is a product or a period cost.
+[acc23-s1.7.b] A vertical statement separates the total product cost from the total period costs. Sample data for one year: direct materials €40,000; direct labour €25,000; factory overhead €15,000; selling costs €9,000; administration costs €6,000; finance costs €2,000.
+[acc23-s1.7.0] W1 Total product cost = direct materials €40,000 + direct labour €25,000 + factory overhead €15,000 = €80,000.
+[acc23-s1.7.1] W2 Total period costs = selling €9,000 + administration €6,000 + finance €2,000 = €17,000.
+[acc23-s1.7.2] The €80,000 goes into the cost of the product, and into stock if the product is unsold, because product costs are carried in the value of stock.
+[acc23-s1.7.3] The €17,000 is charged in the year, because period costs are expenses of the period in which they are incurred.
+[acc23-s1.8.b] Costs also behave differently when output changes. Some stay the same however many units you make, and others rise with every extra unit. This is called cost behaviour.
+[acc23-s1.8.0] A fixed cost is constant in total over a range of output; it does not change when output changes. Examples: rent, insurance, depreciation at cost, a supervisor's salary and fixed loan interest.
+[acc23-s1.8.1] A variable cost changes in total in direct proportion to output, so the cost per unit stays constant. Examples: direct materials, direct labour paid per unit, and sales commission as a percentage of sales.
+[acc23-s1.8.2] Sales commission as a percentage of sales is variable, not fixed, because it rises when sales rise.
+[acc23-s1.8.3] Fixed cost per unit falls as output rises, because the same total is shared over more units. Variable cost per unit stays the same. Do not say fixed costs are the same per unit.
+[acc23-s1.8.4] Total cost = fixed costs + variable costs.
+[acc23-s1.8.5] Fixed costs are fixed only within a range of output (a relevant range); they are not fixed for ever.
+[acc23-s1.8.6] To discuss a cost behaviour pattern, state its definition, its graph shape and an example. The patterns are fixed and variable, and at Higher Level mixed, step-fixed and step-variable.
+[acc23-s1.9.b] A graph shows each pattern at a glance. Put output on the horizontal axis and cost on the vertical axis, and label both.
+[acc23-s1.9.0] Fixed cost is a horizontal line, because the cost is the same at every level of output.
+[acc23-s1.9.1] Variable cost is a straight line from the origin sloping up, because there is no cost at zero output and the cost rises in proportion to output.
+[acc23-s1.9.2] Total cost is a straight line sloping up that starts at the fixed-cost level on the vertical axis, because even at zero output the fixed costs must be paid.
+[acc23-s1.9.3] Diagram: one set of axes, output (units) on the horizontal and cost (€) on the vertical. Draw and label three lines: fixed cost (horizontal), variable cost (from the origin) and total cost (from the fixed-cost level).
+[acc23-s1.10.b] A table shows what happens to the totals and the per-unit figures as output rises. Sample data: fixed costs are €12,000 a month (rent and insurance) and the variable cost is €5 per unit.
+[acc23-s1.10.0] The fixed total stays at €12,000 at every level of output.
+[acc23-s1.10.1] The variable total rises by €5,000 for every 1,000 units, because each unit costs €5.
+[acc23-s1.10.2] Total cost = fixed + variable, so at 1,000 units it is €12,000 + €5,000 = €17,000.
+[acc23-s1.10.3] Fixed cost per unit falls (€12.00, €6.00, €4.00, €3.00) because the same €12,000 is shared over more units. Variable cost per unit is constant at €5.00.
+[acc23-s1.11.b] Not every cost is purely fixed or purely variable. Some mix the two patterns, and some change in jumps rather than smoothly.
+[acc23-s1.11.0] A mixed (semi-variable) cost has a fixed part and a variable part, for example a power bill with a standing charge plus a charge per unit used.
+[acc23-s1.11.1] A step-fixed cost is fixed within a certain range of activity but changes outside that range, rising in steps. For example, rent is fixed up to a level of production and rises to a new level when more factory space is rented.
+[acc23-s1.11.2] A step-variable cost varies with output in steps rather than smoothly: it rises only when a whole extra block of resource is needed, for example an extra shift of workers for each extra block of output.
+[acc23-s1.11.3] Graph of a mixed cost: a straight line sloping up that starts above zero on the vertical axis, because the fixed part is paid at zero output.
+[acc23-s1.11.4] Graph of a step-fixed cost: a flight of horizontal steps, a line with jumps, not a sloping line. Sample data: rent is €6,000 for 0 to 10,000 units, €12,000 for 10,001 to 20,000 units and €18,000 for 20,001 to 30,000 units.
+[acc23-s1.11.5] Graph of a step-variable cost: a staircase that rises on average as output rises.
+[acc23-s1.11.6] Diagram: output (units) on the horizontal axis and rent (€) on the vertical axis, both labelled. Draw three flat steps at €6,000, €12,000 and €18,000, each covering one 10,000-unit band.
+[acc23-s1.12.b] The high-low method splits a mixed cost into its variable and fixed parts using the highest and lowest output levels. Sample data: factory power, a mixed cost, was €74,000 at the highest output of 12,000 units and €50,000 at the lowest output of 6,000 units.
+[acc23-s1.12.0] Variable cost per unit = (cost at high output − cost at low output) ÷ (high units − low units).
+[acc23-s1.12.1] W1 Variable cost per unit = €24,000 ÷ 6,000 units = €4.
+[acc23-s1.12.2] Fixed cost = total cost at either level − (variable cost per unit × units at that level).
+[acc23-s1.12.3] W2 Fixed cost = €74,000 − (12,000 × €4 = €48,000) = €26,000.
+[acc23-s1.12.4] Check at the low output: €50,000 − (6,000 × €4 = €24,000) = €26,000. The two agree, so the split is right.
+[acc23-s1.13.b] Once the high-low method has given the fixed part and the rate per unit, you can estimate the mixed cost at any output. This example uses the factory power figures above: fixed €26,000 and variable €4 per unit, at 9,000 units.
+[acc23-s1.13.0] Mixed cost at any output = fixed part + (variable rate × units).
+[acc23-s1.13.1] W1 Variable part = 9,000 units × €4 = €36,000.
+[acc23-s1.13.2] W2 Total mixed cost at 9,000 units = €26,000 + €36,000 = €62,000.
+[acc23-s1.13.3] The fixed part stays at €26,000 whatever the output, so only the variable part changes with the number of units.
+[acc23-s1.14.b] Managers are held responsible for the costs they can influence, not for costs outside their reach. So costs are also classified by whether the manager in question can control them.
+[acc23-s1.14.0] A controllable cost is one a manager of a cost centre (a department whose costs are collected together) can influence in the period: the manager decides its amount or whether it is incurred, and is responsible for variances. Example: the sales manager controls sales commission.
+[acc23-s1.14.1] Many variable costs, such as materials usage and overtime, are controllable. Not all are: a price set by a supplier or a regulated tariff may not be.
+[acc23-s1.14.2] An uncontrollable cost is one over which that manager has no control and cannot be held responsible for variances. Example: rates to the local authority.
+[acc23-s1.14.3] Whether a cost is controllable depends on the level of management: a cost a senior manager can change may not be controllable by a department manager.
+[acc23-s1.14.4] In use, performance is judged on controllable costs only. In budgetary control, a manager is held to account for variances in the costs he or she controls. The budgetary control chapter develops this.
+
+CANDIDATES acc15-s1: 1. Stock valuation and its effect on profit
+[acc15-s1.0.b] Closing stock is the one figure in the final accounts that has to be judged, not just copied from the books. A single rule, the lower of cost and net realisable value, decides what figure goes in, and it exists so that profit is never overstated.
+[acc15-s1.0.0] Stock is goods bought for resale (or made for sale) and not yet sold at the year end. Closing stock is deducted in the Trading Account and shown as a current asset (something the business expects to turn into cash within a year) in the Balance Sheet.
+[acc15-s1.0.1] The rule: stock is valued at the lower of cost and net realisable value (NRV). This follows the prudence concept: do not count a profit before it is made, and provide for a loss as soon as it is expected.
+[acc15-s1.0.2] Cost is the purchase price plus the costs of bringing the stock to its present location and condition, for example carriage inwards (delivery to the business). Selling and distribution costs, such as carriage outwards and advertising, and reclaimable VAT are not part of cost.
+[acc15-s1.0.3] Net realisable value (NRV) is the estimated selling price less any costs still to be incurred to complete the item and sell it, for example repairs, packing or commission.
+[acc15-s1.0.4] Apply the rule item by item (or to each group of similar items), not to the stock as a whole: compare cost and NRV for each item, take the lower, then add up the values used. Never set a gain on one item against a loss on another.
+[acc15-s1.0.5] Most stock is worth at least its cost, so it stays at cost. Only stock that is damaged, obsolete, out of fashion or in a falling market has an NRV below cost, and it must be written down to NRV, item by item. Stock is never written up above cost.
+[acc15-s1.0.6] Why: valuing stock above what it can be sold for would overstate profit and the assets on the balance sheet.
+[acc15-s1.0.7] Diagram: a table with the columns item, cost, NRV and value used, and a bold total for cost and for value used.
+[acc15-s1.1.b] This example values four products at 31/12/2025 (sample data). Product B is damaged, so its NRV is its selling price less the repair and selling cost.
+[acc15-s1.1.0] Product A cost 4,000 and is expected to sell for 5,200. Product C cost 6,000 and has an NRV of 6,900. Both stay at cost, because cost is the lower figure.
+[acc15-s1.1.1] Product B cost 3,500 and is damaged. It could be sold for 3,600, but 800 must be spent repairing and selling it, so NRV is 3,600 − 800 = 2,800. NRV is lower, so it is used.
+[acc15-s1.1.2] Product D cost 2,200, is out of fashion and has an NRV of 500, so it is written down to 500.
+[acc15-s1.1.3] Closing stock is 13,300, not the total cost of 15,700. The write-down is 15,700 − 13,300 = 2,400.
+[acc15-s1.1.4] The NRV column is not added: it is only used to pick the lower figure for each item.
+[acc15-s1.2.b] When the same goods were bought at different prices, you need a rule for which units are left. FIFO (first in, first out) is the method used for this.
+[acc15-s1.2.0] FIFO assumes the oldest stock is sold first, so closing stock is made up of the most recent purchases and is valued at their prices.
+[acc15-s1.2.1] Step 1: find the units in closing stock: opening units + units bought − units sold.
+[acc15-s1.2.2] Step 2: take that many units from the latest purchase backwards, valuing each layer at its own cost. Work out the units first, because valuing before you know the units leads to FIFO being misapplied.
+[acc15-s1.2.3] Cost of sales in the Trading Account then uses this closing stock: opening stock + purchases − closing stock.
+[acc15-s1.2.4] In a period of rising prices FIFO gives a higher closing stock value, and so a higher profit, than selling the latest stock first would.
+[acc15-s1.2.5] Average cost (weighted average) is the other method the exam accepts when asked for a method other than FIFO. FIFO is the one worked through with figures.
+[acc15-s1.2.6] Diagram: a FIFO table with the columns layer, units, cost each and value, with a bold total of units and value.
+[acc15-s1.3.b] A business had opening stock of 100 units at 5 each. It bought 200 units at 6 each, later bought 150 units at 7 each, and sold 280 units in the year (sample data).
+[acc15-s1.3.0] W1 Closing units = 100 + 200 + 150 − 280 = 170.
+[acc15-s1.3.1] W2 Take the latest purchase first: all 150 units at 7 each, which is 1,050.
+[acc15-s1.3.2] W3 The other 20 units come from the batch bought at 6, because the 100 opening units and the first 180 units of that batch were sold. 20 × 6 = 120.
+[acc15-s1.3.3] Closing stock is 1,050 + 120 = 1,170.
+[acc15-s1.4.b] Closing stock is deducted in working out cost of sales, so a mistake in it flows straight into profit. It also appears in the Balance Sheet, so the same mistake is made twice.
+[acc15-s1.4.0] Cost of sales = opening stock + purchases − closing stock. Closing stock goes in with the opposite sign, so a higher closing stock gives a lower cost of sales and a higher gross profit.
+[acc15-s1.4.1] Closing stock overvalued by an amount: gross profit and net profit are overstated by that same amount, and stock in the Balance Sheet, current assets, net worth and capital are overstated by the same amount.
+[acc15-s1.4.2] Closing stock undervalued by an amount: gross profit and net profit are understated by that amount, and stock, current assets and capital are understated.
+[acc15-s1.4.3] Next year: this year's closing stock is next year's opening stock. If it was overvalued, next year's cost of sales is too high and next year's profit is understated by the same amount, all else equal. The error cancels over the two years, but both years' profits are wrong.
+[acc15-s1.4.4] Others affected: the tax liability (profit overstated means too much tax, understated too little); the firm's standing for borrowing, because a bank lends on the profit and assets shown; and a company's share price.
+[acc15-s1.4.5] Any ratio that uses stock, current assets or net profit is also wrong, such as gross profit percentage, net profit percentage, current ratio and stock turnover.
+[acc15-s1.4.6] Overvaluing stock to show a better profit misleads owners, banks and the tax authorities. The lower-of-cost-and-NRV rule is there to prevent it.
+[acc15-s1.4.7] Diagram: a before and after table showing closing stock, cost of sales, gross profit, net profit and stock in the Balance Sheet.
+[acc15-s1.5.b] Opening stock is 10,000 and purchases are 70,000 (sample data). The correct closing stock is 15,000, but the business valued it at 18,000 because damaged goods which cost 5,000 and could be sold for only 2,000 were left in at cost, an overvaluation of 3,000.
+[acc15-s1.5.0] Goods available for sale are the same in both columns: 10,000 + 70,000 = 80,000.
+[acc15-s1.5.1] The correct cost of sales is 80,000 − 15,000 = 65,000.
+[acc15-s1.5.2] With the overvalued closing stock, cost of sales is 80,000 − 18,000 = 62,000, which is 3,000 too low.
+[acc15-s1.6.b] Sales are 120,000 and expenses are 25,000 (sample data). The cost of sales figures come from the correct and overvalued columns just worked out.
+[acc15-s1.6.0] Gross profit is overstated by 3,000 (58,000 against 55,000), and net profit is overstated by 3,000 (33,000 against 30,000).
+[acc15-s1.6.1] Stock in the Balance Sheet is overstated by 3,000 (18,000 against 15,000), so net worth and capital are overstated by 3,000.
+[acc15-s1.6.2] Next year the opening stock would be 18,000 instead of 15,000, so next year's cost of sales is 3,000 too high and next year's profit is 3,000 too low.
+[acc15-s1.7.b] A stock-take is often done a few days after (or before) the balance sheet date. The count gives the stock on the count date, so it must be adjusted back to the stock on the balance sheet date.
+[acc15-s1.7.0] Ask what happened between the two dates, and put yourself at the year end. Goods that were in stock at the year end but have left by the count date (sold, or returned to suppliers) are added back.
+[acc15-s1.7.1] Goods in the count that were not in stock at the year end (bought, or returned by customers) are deducted. This is the method when the count is after the year end.
+[acc15-s1.7.2] So, for a count after the year end: add goods sold (at cost) and goods returned to suppliers (at cost); less goods bought and received, and goods returned by customers (at cost).
+[acc15-s1.7.3] If the count is before the year end, the movements run the other way round: add purchases and customers' returns between the count date and the year end, and deduct sales and returns to suppliers, at cost.
+[acc15-s1.7.4] All movements are adjusted at cost, not selling price. Convert a sale to cost using the mark-up given: cost = selling price ÷ (1 + mark-up as a decimal), for example selling price ÷ 1.25 for a 25% mark-up.
+[acc15-s1.7.5] With a margin given instead, cost = selling price × (1 − margin).
+[acc15-s1.7.6] Layout: stock per stock-take; add; less; stock at year end. The adjusted figure is the closing stock for the Trading Account and Balance Sheet. The trial balance's purchases, sales and returns are not changed: they already cover the whole year.
+[acc15-s1.7.7] Damaged or obsolete goods found at the count are valued by the lower of cost and NRV rule, not at cost or selling price.
+[acc15-s1.8.b] The year end is 31/12/2025 and the stock-take on 07/01/2026 gave 48,000 at cost (sample data). Between 01/01/2026 and 07/01/2026, goods were sold on credit for 6,250 at selling price (mark-up 25% on cost, so cost 6,250 ÷ 1.25 = 5,000), goods bought on credit and received on 03/01/2026 cost 4,200, goods returned to the supplier on 04/01/2026 cost 1,100, and goods returned by a customer on 05/01/2026 cost 750.
+[acc15-s1.8.0] The sale goes in at cost, 5,000, not at selling price, 6,250.
+[acc15-s1.8.1] Add back the goods sold (5,000) and the goods returned to the supplier (1,100): they were in stock at the year end but had gone by the count. The total added is 6,100.
+[acc15-s1.8.2] Deduct the goods bought and received (4,200) and the goods returned by the customer (750): they were not in stock at the year end. The total deducted is 4,950.
+[acc15-s1.8.3] Check: 48,000 + 6,100 − 4,950 = 49,150.
+
+CANDIDATES acc14-s1: 1. The manufacturing account and unit cost
+[acc14-s1.0.b] A trader buys goods and sells them on. A manufacturer makes the goods itself, so before it can find its profit it must first work out what the making cost. The manufacturing account does that job.
+[acc14-s1.0.0] A manufacturing account works out the cost of manufacturing the firm's products in the year, called the cost of production (the SEC papers also call it the cost of manufacture, which is the same figure). It does this by collecting every cost of running the factory.
+[acc14-s1.0.1] It keeps factory costs apart from administration and selling costs, so the cost of production is not mixed up with the costs of running the office and selling the goods.
+[acc14-s1.0.2] In the trading account of a manufacturer, the cost of production takes the place of purchases: a trader buys goods in, a manufacturer makes them.
+[acc14-s1.0.3] A manufacturer holds three kinds of stock: raw materials (not yet used), work-in-progress (started but not finished) and finished goods (ready to sell). Raw materials and work-in-progress are dealt with in the manufacturing account, finished goods in the trading account, and all three closing stocks appear in the balance sheet.
+[acc14-s1.0.4] It lets the firm compare the cost of making a product with the alternative of buying it from outside. This is why the unit cost of production (the cost of making one unit) matters.
+[acc14-s1.0.5] The order of preparation is: manufacturing account first, because it gives the cost of production; then the trading, profit and loss account; then the balance sheet.
+[acc14-s1.1.b] Every cost of a manufacturer belongs in one of a few groups, and the group decides which line of the manufacturing account it goes on. The test is whether the cost can be traced to the units made.
+[acc14-s1.1.0] Direct materials are the raw materials used in the product. Opening stock of raw materials plus purchases of raw materials plus carriage on raw materials (carriage inwards) less closing stock of raw materials gives the cost of raw materials consumed.
+[acc14-s1.1.1] Carriage on raw materials goes with purchases of raw materials. Delivery costs of selling goods are selling expenses and belong in the profit and loss account.
+[acc14-s1.1.2] Direct labour (direct factory wages) is the pay of the workers who make the product, so it can be traced to the units made.
+[acc14-s1.1.3] Direct expenses are other costs that can be traced to the product, such as hire of special equipment for a job and royalty payments on units made. Placed above prime cost, they are not overheads.
+[acc14-s1.1.4] Prime cost = cost of raw materials consumed + direct wages + direct expenses. It does not include factory overheads.
+[acc14-s1.2.b] Costs that cannot be traced to a unit of product are overheads. They sit below prime cost, and costs outside the factory do not belong in the manufacturing account at all.
+[acc14-s1.2.0] Factory overheads (indirect costs) are factory costs that cannot be traced to a unit of product: indirect materials, indirect labour (supervisors' wages), and factory expenses such as factory light and heat and factory insurance.
+[acc14-s1.2.1] Depreciation of plant, machinery and the factory part of buildings is also a factory overhead. Patents written off and a loss on the sale of a machine have also been placed here by the SEC.
+[acc14-s1.2.2] Non-factory costs (administration, and selling and distribution) are not manufacturing costs, so they go to the profit and loss account.
+[acc14-s1.2.3] Test: could the cost be traced to the units made? If yes, it is direct and sits above prime cost. If it is a general cost of running the factory, it is a factory overhead and sits below prime cost.
+[acc14-s1.3.b] Some costs are shared between the factory and the office, and some figures must be calculated before they can be entered. These are worked out first and shown as workings.
+[acc14-s1.3.0] Where one cost is shared, the question says how to split it, and you apply the percentages given. For example, factory wages split 80% direct and 20% supervisors, or depreciation of buildings split 75% factory and 25% administration.
+[acc14-s1.3.1] The factory share of building depreciation is a factory overhead. The rest goes in the profit and loss account as an administration expense. Depreciation of plant is wholly a factory overhead.
+[acc14-s1.3.2] Calculate depreciation before entering it: a percentage of cost, from the date of purchase to the date of sale where a machine is sold part-way through the year.
+[acc14-s1.3.3] Adjust for expenses owing (accruals) and expenses prepaid before entering a factory expense, so the account shows the cost of the year only.
+[acc14-s1.3.4] Show each calculated figure as a working (W1, W2 and so on) beside its line, so the figure can be followed.
+[acc14-s1.4.b] The manufacturing account builds the cost of production line by line, from raw materials down to the finished figure. This worked example uses sample data for a made-up firm, Corrib Joinery Ltd, for the year ended 31 December.
+[acc14-s1.4.0] Sample data: stocks of raw materials are 24,000 on 1 January and 28,000 on 31 December; purchases are 210,000 and carriage on raw materials 6,000. Direct expenses are hire of special equipment 9,000 and royalties 5,000.
+[acc14-s1.4.1] W1 factory wages 125,000 are split 80% direct and 20% supervisors: 125,000 × 80% = 100,000 direct wages, and 125,000 × 20% = 25,000 supervisors' wages (a factory overhead).
+[acc14-s1.4.2] W2 depreciation of plant: cost 200,000 at 10% of cost = 20,000. W3 depreciation of buildings: cost 400,000 at 2% = 8,000, split 75% factory (6,000) and 25% administration (2,000, which goes to the profit and loss account).
+[acc14-s1.4.3] Layout, top to bottom: cost of raw materials consumed; direct wages; direct expenses; prime cost; factory overheads, listed with a total; factory cost; work-in-progress adjustment; scrap; cost of production.
+[acc14-s1.4.4] Every cost is added, never subtracted. Only the closing stocks, scrap income and a profit on sale are deducted.
+[acc14-s1.4.5] Write each heading (prime cost, factory overheads, factory cost, cost of production) and put each item under the right one. Closing stock of raw materials is deducted when working out raw materials consumed, not at the end.
+[acc14-s1.5.b] After factory cost, the account is adjusted for work started but not finished, and for income that reduces the cost of making. The order of these three lines matters.
+[acc14-s1.5.0] Factory cost is adjusted for work-in-progress (goods started but not finished). Add the opening work-in-progress, because it was finished this year, and deduct the closing work-in-progress, because it is carried forward to next year as stock. Do not reverse these.
+[acc14-s1.5.1] The adjustment goes after factory cost, not after raw materials. In the worked example, factory cost 397,000 + 11,000 − 14,000 = 394,000.
+[acc14-s1.5.2] Sale of scrap materials is deducted after the work-in-progress adjustment, because the scrap income reduces the net cost of production. It is not added to sales. In the worked example, 394,000 − 3,000 = 391,000.
+[acc14-s1.5.3] A profit on the sale of a machine is also deducted there, after work-in-progress, and not put in the profit and loss account. A loss on the sale of a machine is added in with the factory overheads.
+[acc14-s1.5.4] A scheme checked here, for 2011 Higher Level, deducted a machine's profit on sale in that place; the 2016 and 2018 Higher Level schemes put a loss in the factory overheads.
+[acc14-s1.6.b] The cost of production goes into the trading account in place of purchases. From there the rest of the profit and loss account is prepared as in any final accounts.
+[acc14-s1.6.0] Cost of sales for a manufacturer = opening stock of finished goods + cost of production (goods transferred from the factory) − closing stock of finished goods. Sales less cost of sales gives gross profit.
+[acc14-s1.6.1] Do not enter factory cost in the trading account. In the worked example, 40,000 + 391,000 − 45,000 = 386,000, and 520,000 − 386,000 = 134,000 gross profit.
+[acc14-s1.6.2] Administration and selling expenses, and the administration share of shared costs, go in the profit and loss account as in any final accounts. Here that is 38,000 + 2,000 + 22,000 = 62,000.
+[acc14-s1.6.3] Net profit = gross profit less total expenses: 134,000 − 62,000 = 72,000.
+[acc14-s1.7.b] A manufacturer has three closing stocks, and all three belong in the balance sheet. The stocks of raw materials and work-in-progress are easy to forget because they were used in the manufacturing account.
+[acc14-s1.7.0] Closing stocks of raw materials, work-in-progress and finished goods are all current assets (stock), at the closing figures given or calculated.
+[acc14-s1.7.1] In the worked example, the figures are 28,000 + 14,000 + 45,000 = 87,000 total stock. This is an extract: the other assets and the financing side are shown in the rest of the balance sheet.
+[acc14-s1.7.2] The total of the closing stocks of raw materials and work-in-progress must be in the balance sheet, as well as finished goods.
+[acc14-s1.8.b] Higher Level questions (2018 and 2024 seen) add adjustments that change the manufacturing account, the trading account and the balance sheet. Each one needs a clear rule about where the figure goes.
+[acc14-s1.8.0] Goods sent to a customer on sale or return are not yet sold. Remove the sale from sales (and debtors) and add the goods back to closing stock of finished goods, at cost.
+[acc14-s1.8.1] With a mark-up of 25% on cost, the selling price is 125% of cost, so cost = selling price × 100/125. For example, a sale of 15,000 has a cost of 12,000 (sample figures). It is not 75% of the selling price.
+[acc14-s1.8.2] An invoice for raw materials in transit at the year end is included in purchases and in closing stock of raw materials, because the goods belong to the firm.
+[acc14-s1.8.3] A building extension built by the firm's own employees from its own materials: take the labour out of factory wages, take the materials out of raw materials used (purchases), and add both to the cost of the building (a fixed asset).
+[acc14-s1.8.4] Show each adjustment as a working, because the final figures depend on them.
+[acc14-s1.9.b] Goods can pass from the factory to the trading account at what they cost to make, or at what an outside supplier would charge. The second method shows how much the firm gains by making the goods itself.
+[acc14-s1.9.0] Goods can be transferred from the factory to the trading account at cost of production (the normal method) or at current market value (what an outside supplier would charge for the same goods).
+[acc14-s1.9.1] Manufacturing profit = current market value of goods transferred − cost of production. Sample data: 120,000 − 100,000 = 20,000.
+[acc14-s1.9.2] Layout: the manufacturing account ends with the cost of production, then adds the manufacturing profit to give the market value of goods transferred. The trading account then uses the market value in place of the cost of production.
+[acc14-s1.9.3] The reason to use it is to compare the factory's performance with buying the goods outside, and to see the profit of the manufacturing side separately from the trading side.
+[acc14-s1.10.b] When goods are transferred at market value, the trading account uses that figure. The manufacturing profit does not go into sales: it goes to the profit and loss account.
+[acc14-s1.10.0] Sample data: sales 150,000; no opening stock of finished goods; closing stock of finished goods valued at the transfer price 18,000. Cost of sales is 120,000 − 18,000 = 102,000, and gross profit is 150,000 − 102,000 = 48,000.
+[acc14-s1.10.1] The manufacturing profit of 20,000 is carried to the profit and loss account, where it is added as income. Do not add it into sales.
+[acc14-s1.10.2] The overall profit of the firm is the same whichever method is used, provided all the goods are sold. Only the split between manufacturing profit and trading profit changes.
+[acc14-s1.11.b] Closing stock valued at the transfer price includes manufacturing profit that has not yet been earned by a sale. That profit is unrealised, so it must be taken out.
+[acc14-s1.11.0] Unrealised profit in closing stock = closing stock at transfer price × (manufacturing profit ÷ market value). Sample data: 18,000 × (20,000 ÷ 120,000) = 3,000.
+[acc14-s1.11.1] A provision for unrealised profit is deducted in the profit and loss account, so the profit does not include a gain on goods still unsold.
+[acc14-s1.11.2] Profit before expenses = 48,000 + 20,000 − 3,000 = 65,000.
+[acc14-s1.11.3] Check on the cost basis: stock at cost is 18,000 − 3,000 = 15,000, so cost of sales = 100,000 − 15,000 = 85,000 and gross profit = 150,000 − 85,000 = 65,000. The profit is the same.
+[acc14-s1.11.4] Scope: this case has no opening stock of finished goods, so the provision for unrealised profit on opening stock is not covered here.
+[acc14-s1.12.b] The balance sheet must not show the unrealised profit, so the stock of finished goods is shown at cost. The provision is deducted from the transfer value.
+[acc14-s1.12.0] Stock at cost = stock at transfer value − provision for unrealised profit: 18,000 − 3,000 = 15,000 (sample data).
+[acc14-s1.12.1] This matches the cost basis, where the closing stock is simply valued at the cost of making it.
+[acc14-s1.12.2] Do not add the manufacturing profit into sales. It goes to the profit and loss account, and the unrealised profit in closing stock is taken out.
+[acc14-s1.13.b] The unit cost shows what it costs to make one item. It lets the firm compare its own cost with an outside price. This worked example uses sample data for 20,000 units produced.
+[acc14-s1.13.0] Unit cost of production = cost of production ÷ number of units produced. Here 180,000 ÷ 20,000 = 9.00.
+[acc14-s1.13.1] Use the units produced in the year, not the units sold. Every cost per unit must be the total ÷ the same number of units.
+[acc14-s1.13.2] The unit cost can be split by cost type by dividing each total by units produced: materials 4.00, wages 2.50, direct expenses 0.50 and factory overheads 2.00. The parts add to the unit cost.
+[acc14-s1.13.3] Prime cost per unit = prime cost ÷ units produced: 140,000 ÷ 20,000 = 7.00.
+[acc14-s1.13.4] Table layout: a column of totals and a column of costs per unit, with the same sub-totals (prime cost, cost of production).
+[acc14-s1.14.b] Costs behave differently when output changes. Knowing which costs move and which stay still explains why the unit cost rises or falls.
+[acc14-s1.14.0] Variable costs (materials, direct labour, direct expenses, variable overheads) change in total with output and stay the same per unit.
+[acc14-s1.14.1] Fixed costs (for example factory rent or depreciation) stay the same in total whatever the output, so the fixed cost per unit falls when output rises.
+[acc14-s1.14.2] Sample data: factory overheads of 40,000 are 16,000 variable and 24,000 fixed. Variable cost per unit = 4.00 + 2.50 + 0.50 + 0.80 (variable overheads 16,000 ÷ 20,000) = 7.80.
+[acc14-s1.14.3] At 25,000 units, fixed cost per unit = 24,000 ÷ 25,000 = 0.96, so unit cost = 7.80 + 0.96 = 8.76.
+[acc14-s1.14.4] So if output rises the unit cost falls, because more units share the fixed cost. If output falls the unit cost rises.
+[acc14-s1.15.b] A firm can use the unit cost to decide whether to make an item or buy it from an outside supplier. The answer depends on comparing like with like.
+[acc14-s1.15.0] Compare the unit cost of making with the price quoted for buying the same item from outside. If making costs less per unit, making is cheaper.
+[acc14-s1.15.1] Sample data, 25,000 units wanted, supplier quote 8.50: making costs 8.76 per unit, so on unit cost buying looks cheaper (8.50 < 8.76, a saving of 0.26 per unit, 6,500 in all).
+[acc14-s1.15.2] The unit cost of making includes a share of fixed overheads. If the fixed costs would continue even if the firm bought from outside, they are not saved by buying, so compare only the variable cost with the outside price. State this assumption.
+[acc14-s1.15.3] If the 24,000 fixed overheads continue, buying saves only the variable cost 195,000 and costs 25,000 × 8.50 = 212,500, so making is cheaper by 17,500.
+[acc14-s1.15.4] Other factors can change the decision, such as quality, reliability of supply, spare factory capacity and the effect on workers. These are points to consider.
+[acc14-s1.15.5] Explain a recommendation in one or two sentences with figures, using the unit cost, the effect of a change in output and the market value comparison.
+[acc14-s1.15.6] Costing methods such as absorption and marginal costing use the same direct and indirect classification. They are taught in later management accounting chapters.
