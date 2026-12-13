@@ -4,8 +4,8 @@
 <circle cx="204" cy="100" r="11"/><circle cx="228" cy="100" r="11"/><circle cx="192" cy="120" r="11"/><circle cx="216" cy="120" r="11"/><circle cx="240" cy="120" r="11"/><circle cx="204" cy="140" r="11"/><circle cx="228" cy="140" r="11"/>
 <rect x="315" y="105" width="90" height="30" rx="15"/>
 </g>
-<path class="ln" fill="none" stroke-width="7" stroke-linecap="round" d="M450 120 q13.5 -40 27 0 t27 0 t27 0 t27 0"/>
-<path class="ln" fill="none" stroke-width="13" stroke-linecap="round" d="M613 98 Q648 160 683 98"/>
+<path class="ln" fill="none" style="stroke-width:7" stroke-linecap="round" d="M450 120 q13.5 -40 27 0 t27 0 t27 0 t27 0"/>
+<path class="ln" fill="none" style="stroke-width:13" stroke-linecap="round" d="M613 98 Q648 160 683 98"/>
 <line class="lead" x1="72" y1="140" x2="72" y2="205"/>
 <text class="b sm" x="72" y="222" text-anchor="middle">Cocci in a chain</text><text class="sm" x="72" y="240" text-anchor="middle">Streptococcus</text>
 <line class="lead" x1="216" y1="156" x2="216" y2="205"/>

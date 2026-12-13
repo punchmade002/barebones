@@ -1,0 +1,37 @@
+<svg viewBox="0 0 720 520" role="img" aria-label="Four leaves A to D hanging on a string, with a bar chart of expected percentage mass loss: A highest, B slightly lower, C much lower, D lowest.">
+<line class="ln" x1="80" y1="40" x2="640" y2="40"/>
+<g>
+<line class="thin" x1="170" y1="40" x2="170" y2="60"/>
+<path class="fl" d="M170 60 Q192 105 170 150 Q148 105 170 60 Z"/>
+<line class="thin" x1="305" y1="40" x2="305" y2="60"/>
+<path class="fl" d="M305 60 Q327 105 305 150 Q283 105 305 60 Z"/>
+<path class="a2" fill="none" d="M305 60 Q283 105 305 150"/>
+<line class="thin" x1="440" y1="40" x2="440" y2="60"/>
+<path class="fl" d="M440 60 Q462 105 440 150 Q418 105 440 60 Z"/>
+<path class="a2" fill="none" d="M440 60 Q462 105 440 150"/>
+<line class="thin" x1="575" y1="40" x2="575" y2="60"/>
+<path class="fl" d="M575 60 Q597 105 575 150 Q553 105 575 60 Z"/>
+<path class="a2" fill="none" d="M575 60 Q553 105 575 150 M575 60 Q597 105 575 150"/>
+</g>
+<text class="sm" x="170" y="176" text-anchor="middle">A untreated</text>
+<text class="sm" x="305" y="176" text-anchor="middle">B upper surface</text>
+<text class="sm" x="305" y="192" text-anchor="middle">coated</text>
+<text class="sm" x="440" y="176" text-anchor="middle">C lower surface</text>
+<text class="sm" x="440" y="192" text-anchor="middle">coated</text>
+<text class="sm" x="575" y="176" text-anchor="middle">D both surfaces</text>
+<text class="sm" x="575" y="192" text-anchor="middle">coated</text>
+<line class="ln" x1="80" y1="250" x2="80" y2="455"/>
+<polygon class="solid" points="80,242 74,256 86,256"/>
+<line class="ln" x1="80" y1="455" x2="650" y2="455"/>
+<polygon class="solid" points="658,455 644,449 644,461"/>
+<rect class="fl" x="130" y="265" width="80" height="190"/>
+<rect class="fl" x="265" y="295" width="80" height="160"/>
+<rect class="fl" x="400" y="385" width="80" height="70"/>
+<rect class="fl" x="535" y="430" width="80" height="25"/>
+<text x="170" y="477" text-anchor="middle">A</text>
+<text x="305" y="477" text-anchor="middle">B</text>
+<text x="440" y="477" text-anchor="middle">C</text>
+<text x="575" y="477" text-anchor="middle">D</text>
+<text class="sm" x="370" y="506" text-anchor="middle">Leaf</text>
+<text class="sm" x="30" y="352" text-anchor="middle" transform="rotate(-90 30 352)">Percentage mass loss (%)</text>
+</svg>

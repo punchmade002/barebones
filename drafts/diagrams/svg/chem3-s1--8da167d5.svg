@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 420" role="img" aria-label="Bohr diagram of sodium: a nucleus of 11 protons and 12 neutrons with shells holding 2, 8 and 1 electrons.">
+<circle class="thin" fill="none" cx="360" cy="210" r="70"/>
+<circle class="thin" fill="none" cx="360" cy="210" r="120"/>
+<circle class="thin" fill="none" cx="360" cy="210" r="170"/>
+<circle class="fl a2" cx="360" cy="210" r="28"/>
+<g class="s1">
+<circle cx="409.5" cy="160.5" r="6"/><circle cx="310.5" cy="259.5" r="6"/>
+<circle cx="470.9" cy="164.1" r="6"/><circle cx="249.1" cy="164.1" r="6"/><circle cx="470.9" cy="255.9" r="6"/><circle cx="249.1" cy="255.9" r="6"/>
+<circle cx="405.9" cy="99.1" r="6"/><circle cx="314.1" cy="99.1" r="6"/><circle cx="405.9" cy="320.9" r="6"/><circle cx="314.1" cy="320.9" r="6"/>
+<circle cx="480.2" cy="89.8" r="6"/>
+</g>
+<line class="lead" x1="156" y1="210" x2="332" y2="210"/>
+<text x="150" y="196" text-anchor="end">nucleus:</text>
+<text x="150" y="214" text-anchor="end">11 protons</text>
+<text x="150" y="232" text-anchor="end">12 neutrons</text>
+<line class="lead" x1="550" y1="130" x2="512" y2="130"/>
+<text x="556" y="134">shell 3: 1 electron</text>
+<line class="lead" x1="550" y1="210" x2="482" y2="210"/>
+<text x="556" y="214">shell 2: 8 electrons</text>
+<line class="lead" x1="550" y1="290" x2="418" y2="251"/>
+<text x="556" y="294">shell 1: 2 electrons</text>
+</svg>
