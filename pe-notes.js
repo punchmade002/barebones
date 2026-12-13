@@ -7258,7 +7258,8 @@
      "A combined approach develops a health-related and a performance-related component in the same activity or session. It must name one HRF and one PRF component and train both together.",
      "To design one, name the two components, describe what the performer does with sets, repetitions or time, and state how it progresses. Then explain how each component is trained and link it to the activity's demands.",
      "Example, flexibility (HRF) and balance (PRF): a single-leg balance-and-reach routine, standing on one leg and reaching the free foot out slowly to points around the body through a full range. It progresses to an unstable surface, which makes balance harder.",
-     "Example, muscular endurance (HRF) and agility (PRF): a circuit alternating ladder footwork drills with body-weight squats and lunges, with timed work and rest at each station."
+     "Example, muscular endurance (HRF) and agility (PRF): a circuit alternating ladder footwork drills with body-weight squats and lunges, with timed work and rest at each station.",
+     "Diagram: a standing athlete on one leg with an imagined clock face on the floor around them. Labels: clock face with 12, 3, 6 and 9 o'clock; standing leg with slight knee bend; free leg reaching to each o'clock point; start position; arrows showing the return to the start."
     ],
     "tip": "Exams ask you to choose one HRF and one PRF component and outline one activity that trains both. Name both components, describe the work with sets, repetitions or time, and say how it progresses and links to the activity."
    }
@@ -10773,7 +10774,8 @@
      "Overlap run: a team-mate runs outside the player with the ball, creating an extra attacker on that flank (side of the pitch).",
      "Fast break in basketball: after a defensive rebound or turnover (winning the ball), the team pushes the ball up the court before the defence is set, using speed and quick passes.",
      "Pick and roll in basketball: the ball-handler dribbles towards a team-mate who sets a screen (a legal block of a defender), then the screener rolls to the basket, forcing a defender to choose between two players.",
-     "Playing to the space behind a high defensive line: passes and runs are timed into the gap behind defenders who have pushed up, exploiting slow pace or poor recovery."
+     "Playing to the space behind a high defensive line: passes and runs are timed into the gap behind defenders who have pushed up, exploiting slow pace or poor recovery.",
+     "Diagram: positions and movement for a basketball pick and roll. Labels: attacker with the ball (ball-handler); defender marking the ball-handler; screener setting a stationary screen; arrow showing the ball-handler dribbling tight off the screen; arrow showing the screener rolling towards the basket."
     ],
     "tip": "When describing a strategy, always add how it uses a strength or exploits a weakness, for example the fast break works because the defence is not yet set."
    },

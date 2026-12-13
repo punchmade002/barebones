@@ -24,7 +24,8 @@
     "Below a certain frequency, called the threshold frequency, no electrons are emitted, however bright the light. Not fewer electrons: none at all.",
     "Above the threshold frequency, electrons are emitted at once, with no measurable delay (less than about 10⁻⁹ s), even for very dim light.",
     "The number of electrons emitted per second (the photocurrent) is proportional to the intensity of the light.",
-    "The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency."
+    "The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency.",
+    "Diagram: electrons leaving a metal surface, with a velocity arrow for each case. Labels: f = f₀ (no arrow), f = 2f₀ (short arrow labelled v), f = 5f₀ at intensity I (longer arrow), f = 5f₀ at intensity 2I (same length as at I)."
    ],
    "tip": "A brighter light does not give faster electrons: it gives more electrons per second, once the frequency is above the threshold. A higher frequency gives faster electrons, not more. Below the threshold no electrons are emitted however bright the light or however long you wait."
   },

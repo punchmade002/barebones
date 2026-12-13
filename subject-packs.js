@@ -10,23 +10,23 @@
 (function () {
   var PACKS = {
     english: ["./english-course.js?v=3", "./english-poems.js?v=1", "./english-lines.js?v=1", "./english-quotes.js?v=2", "./english-bank.js?v=3", "./english-moments.js?v=1", "./english.js?v=9"],
-    business: ["./business-notes.js?v=3"],
+    business: ["./business-notes.js?v=4"],
     pe: [
       "./pe-content.js?v=1",
       "./pe-flashcards.js?v=3",
       "./pe-pipeline-content.js?v=4",
       "./pe-test-questions.js?v=3",
-      "./pe-notes.js?v=4",
+      "./pe-notes.js?v=5",
     ],
     biology: [
       "./bio-content.js?v=3",
       "./biology-test-questions.js?v=2",
-      "./biology-notes.js?v=5",
+      "./biology-notes.js?v=6",
     ],
     chemistry: [
       "./chemistry-content.js?v=5",
       "./chemistry-test-questions.js?v=4",
-      "./chemistry-notes.js?v=4",
+      "./chemistry-notes.js?v=5",
     ],
     history: [
       "./history-test-questions.js?v=3",
@@ -37,11 +37,11 @@
       "./home-economics-test-questions.js?v=2",
       "./home-economics-notes.js?v=5",
     ],
-    physics: ["./physics-notes.js?v=4", "./physics-test-questions.js?v=1"],
-    economics: ["./economics-notes.js?v=4", "./economics-test-questions.js?v=1"],
+    physics: ["./physics-notes.js?v=5", "./physics-test-questions.js?v=1"],
+    economics: ["./economics-notes.js?v=5", "./economics-test-questions.js?v=1"],
     geography: [
       "./geography-test-questions.js?v=1",
-      "./geography-notes.js?v=27",
+      "./geography-notes.js?v=28",
     ],
   };
   var loaded = new Set();

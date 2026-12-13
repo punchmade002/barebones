@@ -25,7 +25,8 @@
         "By Faraday's law, the changing flux induces an alternating emf in the secondary coil. This effect is called mutual inductance: a changing current in one coil induces an emf in a neighbouring coil.",
         "The induced emf is greater when the secondary has more turns, because each turn has the same flux change and the emf is proportional to the number of turns.",
         "A transformer does not work with direct current. A steady d.c. in the primary gives a constant magnetic field, so there is no changing flux through the secondary and no emf. There is only a brief emf when the d.c. is switched on or off.",
-        "A transformer changes voltages without changing the frequency. The output has the same frequency as the input."
+        "A transformer changes voltages without changing the frequency. The output has the same frequency as the input.",
+        "Diagram: a transformer with an a.c. supply to the primary coil and a load across the secondary coil, and a d.c. switch set-up on the same core. Labels: primary coil, secondary coil, iron core, a.c. supply, load, d.c. supply, make-and-break switch, galvanometer."
       ],
       "tip": "If asked why a transformer does not work with d.c., give the reason: there is no changing current, so no changing magnetic flux, so no emf is induced."
     },

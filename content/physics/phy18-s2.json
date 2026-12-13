@@ -26,7 +26,8 @@
         "Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.",
         "E is a vector pointing in the direction of the force on a positive charge.",
         "The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.",
-        "A larger field strength means a larger force on the same charge."
+        "A larger field strength means a larger force on the same charge.",
+        "Diagram: a charged conductor with a sharp point. Labels: sharp point, + signs crowded at the point, + signs spread on the flat parts, air ions streaming away from the point, opposite-sign charges in the air attracted to the point."
       ],
       "tip": "Field strength is a force per unit charge, not a force: a force is in N, a field strength is in N C⁻¹. When asked to define it, give force per unit charge and explain the symbols."
     },
@@ -37,7 +38,8 @@
         "Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.",
         "Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.",
         "Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.",
-        "Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field."
+        "Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.",
+        "Diagram: a dot for the oil drop, with two arrows of equal length. Labels: oil drop, downward arrow weight W = mg, upward arrow electric force F = Eq."
       ],
       "tip": "Give the direction in every answer. For an electron, the force is opposite to the field."
     },

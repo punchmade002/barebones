@@ -8491,7 +8491,8 @@
      "Worked example (sample data): a good imported at €100 faces a 20% tariff, so the new price is 100 × 1.20 = €120.",
      "If 1,000 units are imported after the tariff, revenue = €20 × 1,000 = €20,000.",
      "A quota of 800 units on the same good limits supply and raises the price but earns no revenue for the government.",
-     "Do not say the foreign exporter pays a tariff. The importing country's consumers and firms usually bear much of it."
+     "Do not say the foreign exporter pays a tariff. The importing country's consumers and firms usually bear much of it.",
+     "Diagram: domestic supply and demand graph with import price and tariff. Labels: Price (€) on the vertical axis; Quantity (units) on the horizontal axis; domestic supply; domestic demand; import price; import price with tariff; quantity imported; domestic production; tariff revenue area."
     ],
     "tip": "Show the new price calculation, then the revenue calculation, and say what each means."
    },
@@ -15264,7 +15265,8 @@
      "Land is completely immobile geographically, because it cannot be moved from place to place. Its ownership and use can change, though.",
      "Labour is supplied by people who choose whether, where and how long to work. Labour cannot be separated from the worker, so conditions of work matter.",
      "Labour is only partly mobile, and its productivity can be raised by education and training.",
-     "Capital is produced, so creating it means giving up current consumption, which is an opportunity cost (the next best alternative given up). Capital also wears out (depreciation) and must be replaced."
+     "Capital is produced, so creating it means giving up current consumption, which is an opportunity cost (the next best alternative given up). Capital also wears out (depreciation) and must be replaced.",
+     "Diagram: land market graph with rent on the vertical axis. Labels: Price (rent) on the vertical axis; Quantity of land on the horizontal axis; demand curve D, downward sloping; supply curve S, vertical (fixed supply); equilibrium E; PE; QE."
     ],
     "tip": "Say 'geographically immobile' for land, not just 'immobile', and then say it can be used for many purposes."
    },

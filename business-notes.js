@@ -1789,7 +1789,8 @@
      "Licensing earns fees for letting others use intellectual property (creations of the mind that the owner has legal rights over) such as a brand, patent or software. A licence fee can be one-off or recurring, so classify it from the example given.",
      "Usage fees charge customers according to how much they use a service, such as a per-unit charge for mobile data, so the more the customer uses, the more the business earns.",
      "Advertising revenue comes from selling space or airtime to other businesses, which is how many free apps and websites earn their income even though users pay nothing.",
-     "A business can combine streams. A sample software firm might sell a one-off set-up service, a monthly subscription and advertising space in its app."
+     "A business can combine streams. A sample software firm might sell a one-off set-up service, a monthly subscription and advertising space in its app.",
+     "Diagram: a grouped bar chart of sales, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value; a key for each data set."
     ],
     "tip": "Common mistake: treating a one-off sale as a subscription. Identify the stream, then say why recurring income helps: predictable cash."
    },
@@ -1801,7 +1802,8 @@
      "Contribution per unit is the selling price minus the variable cost per unit. It is the amount each sale has left over after its own variable costs, and it goes towards covering fixed costs.",
      "Break-even quantity equals fixed costs divided by contribution per unit, because that is how many units are needed to cover the fixed costs.",
      "Sample figures: fixed costs of €6,000, a selling price of €15 and a variable cost of €9 give a contribution of €6 and a break-even of 1,000 units, since 6,000 divided by 6 is 1,000.",
-     "Above break-even each extra unit adds to profit, while below it the business makes a loss."
+     "Above break-even each extra unit adds to profit, while below it the business makes a loss.",
+     "Diagram: a break-even chart. Labels: Output (units) on the horizontal axis, Costs and revenue (€) on the vertical axis, fixed cost line, total cost line, total revenue line, break-even point, profit area, loss area."
     ],
     "tip": "If a calculation is set, show the formula, the substitution and the unit. Common mistake: dividing by the selling price instead of by the contribution per unit."
    },
@@ -2143,7 +2145,8 @@
      "Sample figures, receipts: cash sales of €7,000 in January, €5,000 in February and €9,000 in March.",
      "Sample figures, payments January: stock €3,000, wages €2,500, rent €1,000, utilities €500, total €7,000.",
      "Sample figures, payments February: stock €2,500, wages €2,500, rent €1,000, utilities €500, oven purchase €4,000, total €10,500. The oven is equipment, so it is a payment in the month it is bought.",
-     "Sample figures, payments March: stock €3,500, wages €2,500, rent €1,000, utilities €500, total €7,500."
+     "Sample figures, payments March: stock €3,500, wages €2,500, rent €1,000, utilities €500, total €7,500.",
+     "Diagram: a bar chart of projected monthly sales. Labels: title Projected sales of water conservation product, July to December; horizontal axis Months (July to December); vertical axis Sales (€); bars July €50,000 down to December €10,000."
     ],
     "tip": "If a gap is left in a cash-flow table, work out net cash flow first, then the closing balance, and show your working."
    },
@@ -3503,7 +3506,8 @@
      "Managers plan, organise, staff, direct and control operations so that targets for output, quality and budget are met, which keeps the work running to plan.",
      "Leaders set direction, inspire staff, champion change, develop people and shape the culture by modelling the values they want the firm to hold, because staff copy what leaders do.",
      "A person can lead while managing, or manage without leading. The distinction lies in the activity carried out, not the job title, so a team leader may do both in one day.",
-     "Everyone affected by how an organisation is led has a stake in it: owners, employees and customers (its stakeholders). Good leadership and good management both matter to all three."
+     "Everyone affected by how an organisation is led has a stake in it: owners, employees and customers (its stakeholders). Good leadership and good management both matter to all three.",
+     "Diagram: an organisation chart showing the chain of command from the top down. Labels: Shareholders, Board of directors, Managing director, Finance, Production, Marketing, Human resources departments, lines linking each level."
     ],
     "tip": "Treat leader and manager as activities, not job titles. Do not write as if leaders are good and managers are bad, because organisations need both."
    },
@@ -3985,7 +3989,8 @@
      "Its purpose is to match the supply of labour (the people available to work) to what the business needs, so that shortages or surpluses are spotted early rather than in a crisis.",
      "Internal factors come from inside the firm: planned growth or contraction, staff turnover (how often employees leave and need replacing), retirements, and the skills and qualifications the current workforce already has.",
      "External factors come from outside the firm and it cannot control them: the labour market (how many suitable workers are looking for jobs), employment legislation, technological change and the wider economy.",
-     "Applying it: a sample business expecting rapid growth in an area with few skilled workers may train its existing staff or start recruiting earlier, so the gap is filled before the extra work arrives."
+     "Applying it: a sample business expecting rapid growth in an area with few skilled workers may train its existing staff or start recruiting earlier, so the gap is filled before the extra work arrives.",
+     "Diagram: a bar chart of employee numbers over time, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Keep internal and external factors in separate lists. A common mistake is mixing them or giving only one side. Then link each factor to the firm in the case study, using its size, sector or location."
    },
@@ -5339,7 +5344,8 @@
      "Charts and graphs make trends and comparisons easy to grasp, so they suit reporting numerical performance.",
      "Diagrams and flowcharts show processes or structures, which helps staff follow a new procedure step by step.",
      "Presentations combine slides, images and speech and can hold an audience's attention, but slides overloaded with text reduce clarity.",
-     "Videos and infographics (images and short text combined to explain a topic) engage people who learn best visually and can be shared widely, though producing good-quality content takes time and money."
+     "Videos and infographics (images and short text combined to explain a topic) engage people who learn best visually and can be shared widely, though producing good-quality content takes time and money.",
+     "Diagram: a bar chart of audio books loaned by the library, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ]
    },
    {
@@ -5513,7 +5519,8 @@
      "The key distinction is control: a business starts internal change and can only respond to external change. For a small business, hiring a new manager is internal, while a new competitor opening nearby is external.",
      "New technology can be either. It is internal when the firm chooses to install it, such as moving to cloud systems or automation, and external when it arrives in the market and forces the firm to respond.",
      "Digital technology can change how businesses operate and how consumers deal with them, an effect called disruptive impact, which can be positive and negative.",
-     "Climate change and environmental regulation are external pressures that push firms to cut waste and emissions. Ethical expectations from customers and staff, such as fair treatment and responsible sourcing, are also an external pressure to change."
+     "Climate change and environmental regulation are external pressures that push firms to cut waste and emissions. Ethical expectations from customers and staff, such as fair treatment and responsible sourcing, are also an external pressure to change.",
+     "Diagram: an organisation chart with the Managing Director at the top. Labels: Managing Director, Production, Finance and Marketing departments, departmental manager in each, staff under each manager, lines linking each level."
     ],
     "tip": "When asked to identify or distinguish internal and external change, say which type each example is and why. A new competitor, a new law and a pandemic are external; a new manager, a restructuring and a new product launch are internal because the firm chooses them."
    },
@@ -7935,7 +7942,8 @@
      "The annual Budget is the government's plan for raising tax and spending in the coming year. It is usually announced in the autumn for the following year, in October: Budget 2026 was announced on 7 October 2025 and Budget 2027 on 6 October 2026.",
      "The Minister for Finance presents the Budget. Its tax changes are given legal effect through the Finance Act, a new Act each year, after debate in the Oireachtas (the Dáil and Seanad, which pass Ireland's laws).",
      "The Budget sets tax bands, tax credits, social welfare rates and spending on services such as health, education and housing.",
-     "Workers are affected directly, through their take-home pay, and indirectly, through the quality and cost of the public services they use."
+     "Workers are affected directly, through their take-home pay, and indirectly, through the quality and cost of the public services they use.",
+     "Diagram: a bar chart of government yearly expenditure, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Keep the Budget and the Finance Act apart: the Budget is the announcement of the plan, and the Finance Act is the law that makes the tax changes happen. Say the Budget is usually announced in October rather than on a fixed day."
    },
@@ -8792,7 +8800,8 @@
      "In Ireland the CSO publishes these figures from the Labour Force Survey, which is a household survey. In Quarter 3 2026 it counted 2,884,100 people in employment and 150,700 unemployed, a labour force of 3,034,800.",
      "Low unemployment means more consumers have income to spend, so demand for goods and services tends to grow.",
      "Low unemployment also makes it harder and more expensive to recruit, because workers have more choice of employer. This pushes up wages and can limit the expansion of labour-intensive firms (firms that rely on many staff, such as a hotel).",
-     "High unemployment reduces consumer spending and weakens demand, although it may let firms hire staff more easily and at lower cost."
+     "High unemployment reduces consumer spending and weakens demand, although it may let firms hire staff more easily and at lower cost.",
+     "Diagram: a bar chart of Live Register totals over time, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Keep the two rates apart: employment rate is a share of the working-age population, unemployment rate is a share of the labour force. Show that low unemployment is good for demand but bad for recruitment costs."
    },
@@ -9155,7 +9164,8 @@
      "National Development Plan (engineering and construction): the National Development Plan Review 2025, published on 22 July 2025, sets total public capital investment of EUR 275.4 billion over 2026 to 2035. It replaced the 2021-2030 plan and funds roads, public transport, water, housing and energy, which supports engineering and construction firms.",
      "Food Vision 2030 (agri-food): launched by Government on 3 August 2021 as a ten-year strategy for primary agriculture, food and drink, fisheries, aquaculture and forestry. It aims to grow sustainable production and export value, so it affects farmers and food processors such as Kerry Group and Glanbia.",
      "National Minimum Wage (low-paid sectors such as hospitality and retail): the National Minimum Wage Act 2000 sets the legal minimum hourly pay, and the Low Pay Commission recommends the rate each year. Any change alters labour costs in these sectors, because they employ many low-paid staff.",
-     "Policy effects are seldom one-sided, because most policies bring a cost and an opportunity together. For example, a carbon tax increase may raise a haulier's costs while giving the haulier a reason to buy electric vans."
+     "Policy effects are seldom one-sided, because most policies bring a cost and an opportunity together. For example, a carbon tax increase may raise a haulier's costs while giving the haulier a reason to buy electric vans.",
+     "Diagram: a bar chart of government expenditure by category, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "To explain how a policy affects a sector, give the policy, the sector, what changes for firms (the cause) and the cost or opportunity that results. A common mistake is describing the effect on households only."
    },
@@ -12084,7 +12094,8 @@
      "It tests demand for a product or service before large sums are spent developing it, which protects the business from costly mistakes.",
      "It shows what customers value, what they are willing to pay and where gaps exist in the market that a new product could fill.",
      "It reduces the risk of launching something customers do not want.",
-     "A clear, specific research question keeps the work focused. The specification calls this refining a question using SMART objectives: \"Refining a question for research based on it being specific, measurable, achievable, relevant, and timebound.\""
+     "A clear, specific research question keeps the work focused. The specification calls this refining a question using SMART objectives: \"Refining a question for research based on it being specific, measurable, achievable, relevant, and timebound.\"",
+     "Diagram: a bar chart of cars sold per month, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "If asked to appreciate why research or the target market matters, show it through a consequence for the business, such as the cost of a failed launch, rather than just saying it helps the business."
    },
@@ -12296,7 +12307,8 @@
      "Branding gives the product a name, identity and reputation that help customers recognise and trust it. This is a product decision, separate from the packaging that the product comes in.",
      "The range offered (how many versions or sizes are sold) is part of the product decision, and it depends on the variety the target market expects.",
      "The product life cycle (assumed knowledge: the stages a product passes through) runs through introduction, growth, maturity and decline. Each stage needs different marketing decisions, so the mix is not fixed.",
-     "A good is tangible (you can touch it), whereas a service is intangible. Services are usually described as intangible, variable and perishable, so their quality depends on the people delivering them."
+     "A good is tangible (you can touch it), whereas a service is intangible. Services are usually described as intangible, variable and perishable, so their quality depends on the people delivering them.",
+     "Diagram: a product life cycle curve. Labels: vertical axis Sales, horizontal axis Time, curve stages in order: introduction, growth, maturity, saturation, decline."
     ],
     "tip": "Do not confuse branding with packaging. Branding is a product decision (name, identity, reputation); packaging is its own P covering protection, design and labelling."
    },
@@ -12371,7 +12383,8 @@
      "A direct channel sells from producer to customer, such as a sample farm shop or the business's own website.",
      "An indirect channel uses intermediaries (businesses between producer and customer) such as wholesalers and retailers, for example a sample manufacturer selling through supermarkets.",
      "Online channels allow sale and delivery without physical outlets, widening reach but adding delivery costs. Delivery also has an environmental cost.",
-     "Location decisions for a physical outlet depend on where the target market shops, travels and works, so that customers can reach it easily."
+     "Location decisions for a physical outlet depend on where the target market shops, travels and works, so that customers can reach it easily.",
+     "Diagram: a flow chart of an indirect channel of distribution, with arrows showing goods moving onward. Labels: Producer, Wholesaler, Retailer, Consumer."
     ],
     "tip": "Remember that a direct channel includes online selling by the producer. For a discuss or evaluate question on direct against indirect channels, weigh both sides for the stated business and give a justified choice."
    }
@@ -12556,7 +12569,8 @@
      "Process: slow or manual steps, such as phone-only booking, can be replaced with online ordering to save time for both sides. Digital tools like this are common improvements, but they also make a USP easier to copy.",
      "Packaging: a design that looks dated, or that customers see as wasteful, can be refreshed with lighter or more recyclable materials.",
      "People: when customers report poor experiences, training and clearer service standards address the cause, since service depends on staff.",
-     "Match the improvement to the weakest element. Name the P, the specific change and the effect it should have."
+     "Match the improvement to the weakest element. Name the P, the specific change and the effect it should have.",
+     "Diagram: a line graph of sales over time, drawn from the data the question gives. Labels: a title saying what the data shows and when; the horizontal axis for time, evenly spaced; the vertical axis with the quantity and unit on an even scale; each value plotted as a point; points joined with straight lines."
     ],
     "tip": "A common mistake is a vague 'improve advertising'. A full answer names the weakest P, a specific change and its expected effect."
    },
@@ -12568,7 +12582,8 @@
      "In growth the business widens distribution and builds the brand, so more customers can buy the product and recognise it.",
      "In maturity the mix often shifts towards loyalty, price competition and cost control, because sales growth has levelled off and rivals compete hard.",
      "In decline the business may reduce spending and drop weak channels, or it may reposition the product for a new group of customers.",
-     "Competitor moves, new technology, such as online ordering, and changing costs can force changes to place and process at any stage."
+     "Competitor moves, new technology, such as online ordering, and changing costs can force changes to place and process at any stage.",
+     "Diagram: a product life cycle curve. Labels: vertical axis Sales, horizontal axis Time, curve stages in order: introduction, growth, maturity, saturation, decline; key point, sales peak at maturity."
     ],
     "tip": "Keep the three terms apart: evaluating judges the mix, improving changes a weak element, and modifying changes the mix over time as the life cycle and market change."
    }

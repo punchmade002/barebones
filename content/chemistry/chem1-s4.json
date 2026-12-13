@@ -76,7 +76,8 @@
         "Points are plotted accurately as small crosses, which show the exact position of each reading.",
         "A line or smooth curve of best fit is drawn through the general trend, because the line shows the underlying pattern. The points are not joined dot to dot.",
         "The line is not forced through the origin unless the origin is a real data point.",
-        "A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories."
+        "A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories.",
+        "Diagram: a graph of the dependent variable against the independent variable, scaled to fill the grid, with points plotted and a smooth curve through them. Labels: x-axis (independent variable, with unit), y-axis (dependent variable, with unit), axis scales, plotted points, smooth curve, origin (0, 0)."
       ],
       "tip": "Exams ask you to plot a graph from a table of results and use it to read off a value or find a rate. Plot the points, draw a line or curve of best fit through the general trend, and do not join point to point."
     },

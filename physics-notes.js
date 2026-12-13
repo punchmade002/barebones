@@ -1876,7 +1876,8 @@
     "points": [
      "Range is the lowest to the highest temperature a thermometer can measure. Sensitivity is the change in the reading per degree. Resolution is the smallest change it can show. Do not use these three words interchangeably.",
      "Linearity means equal reading steps for equal temperature steps. Response time is how fast it reaches the temperature, which is quick when the heat capacity is small.",
-     "Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically)."
+     "Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically).",
+     "Diagram: a beaker of water heated from below, with a standard thermometer and an uncalibrated thermometer placed in the water side by side. Labels: beaker of water, heat source, standard thermometer, uncalibrated thermometer."
     ],
     "tip": "Advantage of a thermocouple over a mercury thermometer: wider range, less fragile, and mercury is toxic. Properties that improve accuracy in a heat experiment include a small heat capacity, a quick response and reading to at least one or two decimal places."
    },
@@ -3758,7 +3759,8 @@
      "Barton's pendulums: several light pendulums of different lengths hang from one string, with one heavier driver pendulum. Swing the driver.",
      "Observation: the light pendulum with the same length as the driver, so the same natural frequency, swings with the largest amplitude. The others swing little.",
      "Write any demonstration as apparatus, method, observation: what is set up, what is done and what is seen.",
-     "Diagram: for the forks, draw two tuning forks on boxes facing each other, labelled driver fork, second fork and resonance box. For the pendulums, draw a horizontal string with the driver and light pendulums of different lengths, the one of equal length marked."
+     "Diagram: for the forks, draw two tuning forks on boxes facing each other, labelled driver fork, second fork and resonance box. For the pendulums, draw a horizontal string with the driver and light pendulums of different lengths, the one of equal length marked.",
+     "Diagram: a glass tube standing upright and open at the top, partly filled with water, with a water reservoir connected to it by rubber tubing, a metre rule beside it, and a vibrating tuning fork held over the open end. Labels: glass tube, air column, water reservoir, rubber tubing, metre rule, tuning fork."
     ],
     "tip": "Marks in past papers for this experiment were for apparatus, method and observation, and accepted examples included two tuning forks on a box with the second one starting to vibrate. Say what you see at the end."
    },
@@ -3999,7 +4001,8 @@
     "points": [
      "A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.",
      "Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.",
-     "Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them."
+     "Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.",
+     "Diagram: a principal axis with a concave mirror, its focal point F and an object beyond F. Draw two rays from the top of the object, reflected so that they meet at the inverted real image. Labels: principal axis, concave mirror, focal point F, object, reflected rays, inverted real image."
     ]
    },
    {
@@ -4013,7 +4016,8 @@
      "A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).",
      "A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen.",
      "Reflection of sound is an echo, from a distant wall or cliff. Other uses are mirrors, periscopes (two plane mirrors) and reflecting road signs. Ultrasound scans use reflection of ultrasound.",
-     "Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines."
+     "Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines.",
+     "Diagram: a vertical tube with a plane mirror at 45 degrees at the top and another plane mirror at the bottom, with the ray from the object reflected down the tube and into the observer's eye. Labels: tube, upper plane mirror, lower plane mirror, incident ray from the object, observer's eye."
     ],
     "tip": "Angles in reflection are measured from the normal, not from the mirror surface. A virtual image cannot be formed on a screen, so do not say the light went behind the mirror. Exams ask for the laws of reflection and an example of reflection of sound."
    },
@@ -4340,7 +4344,9 @@
      "A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.",
      "An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.",
      "A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.",
-     "A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool."
+     "A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool.",
+     "Diagram: a long thin glass fibre with a light ray entering one end and zigzagging along it, hitting the inside wall each time at an angle of incidence larger than the critical angle. Labels: core, cladding, angle of incidence, critical angle, normal, reflected ray.",
+     "Diagram: two plane mirrors at 45 degrees, one at the top and one at the bottom of a tube, with the light path between them. Labels: tube, upper plane mirror, lower plane mirror, 45° angle, incident ray."
     ],
     "tip": "Questions about an underwater lamp or diver ask for the area of the disc of light, why the region around it is dark (TIR), and n from the diameter of the disc."
    },
@@ -4721,7 +4727,8 @@
      "If u is less than f a virtual image forms, which cannot be shown on a screen.",
      "1. Set up the apparatus in line on the bench. 2. Place the object at a measured distance u from the lens (for example u = 20, 25, 30, 40, 50, 60 cm for f = 15 cm).",
      "3. Move the screen until a sharp image forms. 4. Measure v from the lens to the screen with a metre stick. 5. Repeat for each u, moving the lens or object to change u, and record the values in a table.",
-     "Diagram: the lamp-box or object on the left, the lens holder in the middle, the screen on the right, all on the bench in line along the principal axis at the same height. Mark u from object to lens and v from lens to screen."
+     "Diagram: the lamp-box or object on the left, the lens holder in the middle, the screen on the right, all on the bench in line along the principal axis at the same height. Mark u from object to lens and v from lens to screen.",
+     "Diagram: a concave mirror on a bench, with the object and screen in a straight line in front of it, and a ray diagram. Labels: concave mirror, object (crosswire or pin), screen, metre rule, principal axis, focal point F, centre of curvature."
     ],
     "tip": "Examiners have asked why the approximate focal length is found first, how v was found, and why the experiment fails if the object is closer than the focal length."
    },
@@ -5502,7 +5509,8 @@
     "points": [
      "Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.",
      "A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.",
-     "Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction."
+     "Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.",
+     "Diagram: a central white image with a spectrum of colours on each side of it, with red furthest from the centre and blue diffracted least. Labels: central white image, spectrum on each side, red (furthest from centre), blue (diffracted least)."
     ],
     "tip": "Name a prism as one laboratory method and a diffraction grating or CD as a second technique, and give a rainbow as the natural example."
    },
@@ -5538,7 +5546,8 @@
      "1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).",
      "3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.",
      "5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.",
-     "8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum."
+     "8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.",
+     "Diagram: a telescope on a circular arm and a collimator on the opposite side, with a table in the centre. Labels: telescope, collimator, table and scale."
     ],
     "tip": "Describe the method so that a reader could repeat it, and say which colour is bent most."
    },
@@ -6187,7 +6196,8 @@
      "To read the frequency from an oscilloscope trace, find the period T, the time for one complete wave. Read it along the time axis using the time-base setting (time per division). Then f = 1/T.",
      "More waves across the screen at the same time-base setting means a higher frequency and a higher pitch.",
      "Worked example (sample data): one complete wave takes 4.0 divisions with the time-base at 2.0 ms per division. T = 4.0 × 2.0 ms = 8.0 ms = 0.0080 s, f = 1/0.0080 = 125 Hz, and λ = c/f = 340/125 = 2.7 m.",
-     "Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m."
+     "Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m.",
+     "Diagram: a long glass resonance tube standing in a water trough with a vibrating tuning fork over its open end, and a closed pipe showing the first harmonic. Labels: resonance tube, water trough, tuning fork, signal generator, metre stick, closed end, open end, node, antinode, λ/4."
     ],
     "tip": "Pitch is frequency and loudness is amplitude. A high-pitched sound is not necessarily loud, and changing the frequency does not change the loudness. Convert the time to seconds before using f = 1/T."
    },
@@ -6788,7 +6798,8 @@
      "Light from a source moving towards us is shifted towards shorter wavelengths, towards the blue end, and is blue-shifted.",
      "Astronomers identify the shift by comparing the pattern of spectral lines from the star or galaxy, for example the lines of hydrogen, with the same lines measured in a laboratory. The whole pattern is displaced, and the size of the displacement gives the speed along the line of sight.",
      "In the 1920s Edwin Hubble found that most galaxies show a red shift, so they are moving away from us. The more distant the galaxy, the larger the red shift and the faster it is moving away. The conclusion is that the universe is expanding.",
-     "A named example: the Andromeda galaxy shows a blue shift, so it is moving towards our own galaxy."
+     "A named example: the Andromeda galaxy shows a blue shift, so it is moving towards our own galaxy.",
+     "Diagram: a spectrum with an absorption line shifted towards the red end. Labels: spectrum, absorption line, shifted line, red end, longer wavelength."
     ],
     "tip": "Red shift is not 'turning red'. It is a shift of the whole spectrum towards longer wavelengths, and the light need not look red. Past questions ask what red shift shows: that the universe is expanding."
    },
@@ -7090,7 +7101,8 @@
      "Second harmonic: 3 nodes and 2 antinodes, with λ = l.",
      "Third harmonic: 4 nodes and 3 antinodes, with λ = 2l/3.",
      "Each time the harmonic number goes up by one, one more half wavelength fits on the string, so the wavelength gets shorter and the frequency higher.",
-     "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it."
+     "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it.",
+     "Diagram: an open pipe showing the first harmonic, with an antinode at each end and a node in the middle. Labels: open pipe, antinode, node, first harmonic."
     ]
    },
    {
@@ -7166,7 +7178,8 @@
      "Using the slope m to find μ: f against √T gives μ = 1/(4l²m²); f² against T gives μ = 1/(4l²m); f against 1/l gives μ = T/(4m²). Say which graph you used, because the m is squared in the first and the third but not in the second.",
      "Conclusion: the graph is a straight line through the origin, so f ∝ √T (or f ∝ 1/l), as the model predicts. The model is verified if μ from the slope agrees, within the uncertainty, with μ found by weighing a measured length of the string.",
      "Sources of error: judging when the rider falls (resonance happens over a small range of frequency); a wrong tension reading, such as leaving out the hanger or pulley friction; bridges that are not sharp; a string that is not uniform.",
-     "Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low."
+     "Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low.",
+     "Diagram: two graphs with labelled axes: f (Hz) against 1/l (m⁻¹), with eight plotted points and a best-fit straight line through the origin, and f against √T (√N). Labels: f (Hz), 1/l (m⁻¹), best-fit line through the origin, f, √T (√N)."
     ],
     "tip": "Ordinary Level verifies the model with primary data. A graph of f against T is a curve, so plot f against √T or f² against T."
    },
@@ -7742,7 +7755,8 @@
      "A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.",
      "Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.",
      "A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.",
-     "Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away."
+     "Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away.",
+     "Diagram: a polythene rod rubbed with a cloth, with minus signs drawn on the rod and the same number of plus signs on the cloth. Labels: polythene rod, cloth, minus signs (negative charge), plus signs (positive charge)."
     ],
     "tip": "Rubbing does not create charge; it moves electrons from one object to the other. Don't write that conductors cannot be charged by rubbing: they can, if insulated from the hand and ground."
    },
@@ -8052,7 +8066,8 @@
      "On an isolated sphere the charge is spread evenly over the surface, with the same amount on each part.",
      "On a conductor that is not spherical the charge is not even. It is most concentrated where the surface is most sharply curved, at a point or edge, and least where the surface is flat or gently curved.",
      "On a pear-shaped body the charge is greatest at the narrow, pointed end.",
-     "Diagram: draw (i) a circle with '+' signs evenly spaced around the outside and nothing inside; (ii) a pear-shaped outline with '+' signs close together at the narrow end and widely spaced along the broad end. Label 'charge on outer surface only' and 'more charge at the point'."
+     "Diagram: draw (i) a circle with '+' signs evenly spaced around the outside and nothing inside; (ii) a pear-shaped outline with '+' signs close together at the narrow end and widely spaced along the broad end. Label 'charge on outer surface only' and 'more charge at the point'.",
+     "Diagram: a gold-leaf electroscope. Labels: metal cap, two gold leaves, metal case, glass window, insulating stopper."
     ],
     "tip": "On a pointed conductor say that the charge is more concentrated at the point (more charge per unit area), not that there is more charge overall. Draw charge throughout the outside surface with the concentration at the pointed end. Explain with like charges repelling, not with field lines."
    },
@@ -8509,7 +8524,8 @@
      "Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.",
      "E is a vector pointing in the direction of the force on a positive charge.",
      "The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.",
-     "A larger field strength means a larger force on the same charge."
+     "A larger field strength means a larger force on the same charge.",
+     "Diagram: a charged conductor with a sharp point. Labels: sharp point, + signs crowded at the point, + signs spread on the flat parts, air ions streaming away from the point, opposite-sign charges in the air attracted to the point."
     ],
     "tip": "Field strength is a force per unit charge, not a force: a force is in N, a field strength is in N C⁻¹. When asked to define it, give force per unit charge and explain the symbols."
    },
@@ -8520,7 +8536,8 @@
      "Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.",
      "Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.",
      "Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.",
-     "Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field."
+     "Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.",
+     "Diagram: a dot for the oil drop, with two arrows of equal length. Labels: oil drop, downward arrow weight W = mg, upward arrow electric force F = Eq."
     ],
     "tip": "Give the direction in every answer. For an electron, the force is opposite to the field."
    },
@@ -9071,7 +9088,8 @@
      "A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.",
      "A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.",
      "The resistance of connecting wires is ignored in circuit diagrams.",
-     "R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about."
+     "R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.",
+     "Diagram: a multimeter set to ohms, connected across the two ends of a metal conductor. Labels: multimeter (set to ohms), metal conductor, two ends of the conductor."
     ],
     "tip": "To define resistance, give R = V/I and say what each letter stands for. Include the unit, the ohm."
    },
@@ -9492,7 +9510,8 @@
      "Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.",
      "Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.",
      "Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.",
-     "Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair."
+     "Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.",
+     "Diagram: four resistors in a diamond network across a supply. Labels: resistors (two in each branch), cell, switch, galvanometer, top, bottom, left and right corners."
     ],
     "tip": "Combine step by step and check each part. The branch currents must add to the total, and the series p.d.s must add to the supply p.d."
    },
@@ -10323,7 +10342,8 @@
      "Count the spaces between dots, not the dots. Ten spaces is 0.20 s (11 dots), and five spaces is 0.10 s.",
      "Cut the tape into strips of 10 spaces (0.20 s) or 5 spaces (0.10 s) and stand them side by side on a sheet. This makes a bar chart of velocity against time, because each strip's length ÷ its time is the average velocity for that interval.",
      "Diagram: the trolley on a runway with the ticker timer at the high end and the tape attached to the trolley. Add two light gates a measured distance apart with a card on the trolley and a data logger connected, plus a pulley and hanging mass if used.",
-     "Diagram labels: runway, trolley, tape, ticker timer, light gate 1 and 2, card, data logger and stop block."
+     "Diagram labels: runway, trolley, tape, ticker timer, light gate 1 and 2, card, data logger and stop block.",
+     "Diagram: the ramp set-up and the horizontal track set-up for measuring motion. Labels: ramp, cart at start line, metre stick for displacement s, stopwatch for time t, stop block at bottom of ramp, horizontal track, trolley, string and weights, timing system."
     ],
     "tip": "A ticker tape counts spaces between dots, not dots. Ten spaces is 0.20 s."
    },
@@ -10709,7 +10729,8 @@
      "Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.",
      "Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current.",
      "Diagram (forward bias): supply, switch, protective resistor and diode in series with the anode on the positive side, a milliammeter in series, and a voltmeter across the diode only. Label each component.",
-     "Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together."
+     "Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together.",
+     "Diagram: the diode circuit. Labels: variable d.c. supply, silicon diode, ammeter (in series with the diode), voltmeter (in parallel across the diode only)."
     ],
     "tip": "Draw the voltmeter in parallel and the ammeter in series. For reverse bias, give all three changes: a microammeter, the voltmeter across the diode and microammeter, and the protective resistor removed."
    },
@@ -12057,7 +12078,8 @@
      "The direction of the field at a point is the direction in which the N pole of a small compass would point there. In other words, it is the direction of the force on a free N pole, so a compass needle's N end points along the field.",
      "Field lines are a model for drawing the field. The direction of a line is the direction of the field, shown by an arrow. Outside a magnet the lines run from the N pole to the S pole.",
      "Inside the magnet the lines continue from S to N, so each line is a closed loop. Lines never cross, because the field at one point can have only one direction.",
-     "Lines are closer together where the field is stronger and further apart where it is weaker. The field is strongest at the poles of a bar magnet, where the lines are closest, and weakens with distance from the magnet."
+     "Lines are closer together where the field is stronger and further apart where it is weaker. The field is strongest at the poles of a bar magnet, where the lines are closest, and weakens with distance from the magnet.",
+     "Diagram: the Earth with curved magnetic field lines around it, drawn closer together near the poles. Labels: Earth, poles, field lines, arrows showing direction."
     ],
     "tip": "Every field line needs an arrowhead, and none may cross or stop in mid-air. A diagram with no arrows can't show the direction."
    },
@@ -12610,7 +12632,8 @@
      "To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.",
      "Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.",
      "The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.",
-     "Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes."
+     "Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes.",
+     "Diagram: a loudspeaker, with a cylindrical coil in the gap of a permanent magnet and a paper cone attached to the coil. Labels: permanent magnet, coil, paper cone, a.c. input."
     ],
     "tip": "Reversing both the current and the field leaves the direction unchanged. Reverse only one."
    }
@@ -13145,7 +13168,8 @@
      "The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.",
      "The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.",
      "The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.",
-     "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s."
+     "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s.",
+     "Diagram: a graph of voltage (V) or current (A) against time (s) showing a sine wave. Labels: vertical axis voltage (V) or current (A), horizontal axis time (s), peak value V₀ or I₀ at the highest point, r.m.s. value V₀/√2 or I₀/√2, period T for one complete cycle."
     ],
     "tip": "The r.m.s. value is neither the average nor the peak. If asked why r.m.s. values are used, say that they let a.c. and d.c. be compared because they give the same power."
    },
@@ -13387,7 +13411,8 @@
      "By Faraday's law, the changing flux induces an alternating emf in the secondary coil. This effect is called mutual inductance: a changing current in one coil induces an emf in a neighbouring coil.",
      "The induced emf is greater when the secondary has more turns, because each turn has the same flux change and the emf is proportional to the number of turns.",
      "A transformer does not work with direct current. A steady d.c. in the primary gives a constant magnetic field, so there is no changing flux through the secondary and no emf. There is only a brief emf when the d.c. is switched on or off.",
-     "A transformer changes voltages without changing the frequency. The output has the same frequency as the input."
+     "A transformer changes voltages without changing the frequency. The output has the same frequency as the input.",
+     "Diagram: a transformer with an a.c. supply to the primary coil and a load across the secondary coil, and a d.c. switch set-up on the same core. Labels: primary coil, secondary coil, iron core, a.c. supply, load, d.c. supply, make-and-break switch, galvanometer."
     ],
     "tip": "If asked why a transformer does not work with d.c., give the reason: there is no changing current, so no changing magnetic flux, so no emf is induced."
    },
@@ -14228,7 +14253,8 @@
      "Below a certain frequency, called the threshold frequency, no electrons are emitted, however bright the light. Not fewer electrons: none at all.",
      "Above the threshold frequency, electrons are emitted at once, with no measurable delay (less than about 10⁻⁹ s), even for very dim light.",
      "The number of electrons emitted per second (the photocurrent) is proportional to the intensity of the light.",
-     "The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency."
+     "The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency.",
+     "Diagram: electrons leaving a metal surface, with a velocity arrow for each case. Labels: f = f₀ (no arrow), f = 2f₀ (short arrow labelled v), f = 5f₀ at intensity I (longer arrow), f = 5f₀ at intensity 2I (same length as at I)."
     ],
     "tip": "A brighter light does not give faster electrons: it gives more electrons per second, once the frequency is above the threshold. A higher frequency gives faster electrons, not more. Below the threshold no electrons are emitted however bright the light or however long you wait."
    },
@@ -14893,7 +14919,8 @@
      "Electrons move round the nucleus only in certain allowed orbits, each with a definite fixed energy. These energies are the energy levels of the atom.",
      "An electron in an allowed level does not radiate energy. This went against classical physics, but Bohr accepted it because it explained the hydrogen spectrum.",
      "The energy of an electron in an atom is quantised, which means restricted to certain separate amounts, with no values in between.",
-     "Success: the model gave the correct frequencies for the hydrogen spectrum."
+     "Success: the model gave the correct frequencies for the hydrogen spectrum.",
+     "Diagram: a nucleus at the centre with circular electron orbits around it. Labels: nucleus (protons and neutrons), electron orbits, energy levels."
     ],
     "tip": "In the Bohr model an electron radiates only when it changes level, not while it stays in one."
    },
@@ -18557,7 +18584,8 @@
      "Timing: a ticker timer and tape (50 Hz), or two light gates with an electronic timer or data logger and a card of known width on the trolley, or a motion sensor and data logger.",
      "Distances are measured with a metre stick or ruler, and a buffer at the end of the runway stops the trolleys.",
      "Diagram (collision): the runway or air track, trolley A with the pin or Velcro moving towards trolley B at rest with cork or Velcro, the ticker timer and tape on A or the light gates with the card, the buffer, and an arrow for the direction of motion.",
-     "Diagram (explosion): two trolleys touching with a compressed spring between them (or a spring plunger held by a pin), at rest in the middle of the track, with a light gate or ticker timer at each side and arrows for opposite directions after release."
+     "Diagram (explosion): two trolleys touching with a compressed spring between them (or a spring plunger held by a pin), at rest in the middle of the track, with a light gate or ticker timer at each side and arrows for opposite directions after release.",
+     "Diagram: a collision set-up and a spring-release explosion set-up on a level runway. Labels: runway, trolley A, trolley B, Velcro pads, compressed spring, photo-gates, timer, metre stick."
     ],
     "tip": "A labelled diagram is asked for in this experiment. Show two bodies on a track, the way they join or the spring, and the timing device."
    },

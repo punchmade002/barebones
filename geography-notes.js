@@ -314,7 +314,8 @@
      "The exam usually asks for half the length and half the breadth: each side is halved, so the sketch has a quarter of the photograph's area.",
      "Measure the photograph and calculate the sketch size before drawing.",
      "Divide the photograph and the frame into the nine-area grid lightly in pencil, so that you can place features accurately.",
-     "Show only the features asked for, in approximately the correct position, shape and proportion, because a sketch is a simplified copy and not a tracing."
+     "Show only the features asked for, in approximately the correct position, shape and proportion, because a sketch is a simplified copy and not a tracing.",
+     "Diagram: sketch map of a vertical aerial photograph, ruled frame, titled, with labelled features. Labels: Title, Sketch map of the aerial photograph; frame; river; bridge; harbour."
     ],
     "tip": "A sketch map is not a tracing and must not include features that were not asked for. Higher Level sketch maps are worth 20 marks (half length and half breadth); Ordinary Level sketch maps are worth 30 marks (about half size)."
    },
@@ -1139,7 +1140,8 @@
      "Tourism supported about a quarter of a million jobs in 2019 (industry estimate), which means it is a major employer.",
      "Britain, the USA and continental Europe (Germany, France) are the main source markets, so most visitors come from these.",
      "Fáilte Ireland, set up in 2003, develops tourism in the Republic; Tourism Ireland, an all-island marketing body created under the Good Friday Agreement (1998), markets the island abroad.",
-     "The Wild Atlantic Way, launched in 2014, runs about 2,500 km from Inishowen to Kinsale; Ireland's Ancient East was launched in 2015."
+     "The Wild Atlantic Way, launched in 2014, runs about 2,500 km from Inishowen to Kinsale; Ireland's Ancient East was launched in 2015.",
+     "Diagram: bar chart of tourist accommodation shares, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Exams ask for one advantage of tourism. Give jobs, with its link to remote areas, and use the year with any figure."
    },
@@ -2142,7 +2144,8 @@
      "It is simple and gives one comparable figure, so countries can be ranked at a glance.",
      "It is available for almost every country, collected in a standard way, so like is compared with like.",
      "It allows change over time to be tracked, so a country's progress or decline can be seen.",
-     "It is closely linked to a government's ability to fund health, education and other services, because higher output means more tax revenue."
+     "It is closely linked to a government's ability to fund health, education and other services, because higher output means more tax revenue.",
+     "Diagram: vertical bar chart of one indicator by country, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "A short question may ask for one advantage of a high GNP. Pick the link to funding services or the ease of comparison and give the reason."
    },
@@ -2490,7 +2493,8 @@
      "The North (North America, Europe, Russia, Japan, Australia and New Zealand) is richer than the South (Latin America, Africa and most of Asia).",
      "The line is a simplification because some countries in the South are now rich: Singapore, South Korea and the Gulf states.",
      "The terms First World and Third World are outdated. The critique of these labels belongs to the Global Interdependence option.",
-     "Global inequality is extreme: the richest tenth of the world's people own about 76% of global wealth, and the poorest half own about 2% (World Inequality Report 2022). The justice angle is in the Global issues and a justice perspective note."
+     "Global inequality is extreme: the richest tenth of the world's people own about 76% of global wealth, and the poorest half own about 2% (World Inequality Report 2022). The justice angle is in the Global issues and a justice perspective note.",
+     "Diagram: vertical bar chart of expected years of schooling by country, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "The Brandt Line comes from 1980, so don't present it as a current UN classification. Australia and New Zealand are in the North despite their location."
    },
@@ -4286,7 +4290,8 @@
     "b": "The greenhouse effect is the natural trapping of heat by gases in the atmosphere. Burning fossil fuels adds extra gas to it.",
     "h": "The enhanced greenhouse effect",
     "points": [
-     "CO2 traps heat in the atmosphere, so extra CO2 from burning fossil fuels enhances the greenhouse effect and causes global warming. There is more on this in Environmental pollution."
+     "CO2 traps heat in the atmosphere, so extra CO2 from burning fossil fuels enhances the greenhouse effect and causes global warming. There is more on this in Environmental pollution.",
+     "Diagram: bar chart of Ireland's projected greenhouse gas emissions by source, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "If asked for a negative effect of CO2, say global warming. For a question on the impact of burning fossil fuels, give global warming briefly and spend your time on acid rain and smog."
    },
@@ -8134,7 +8139,8 @@
      "The USA is the largest single market for Irish goods, taking about a third of them, which makes it Ireland's biggest buyer.",
      "Other main markets, such as EU partners Belgium, Germany and the Netherlands, then the UK and China.",
      "US pharmaceutical and technology MNCs export from their Irish plants back to the USA and worldwide, which is why the USA dominates.",
-     "In early 2025 Irish exports to the USA rose sharply as US buyers stockpiled medicines (bought extra in advance) before new tariffs."
+     "In early 2025 Irish exports to the USA rose sharply as US buyers stockpiled medicines (bought extra in advance) before new tariffs.",
+     "Diagram: bar chart of Ireland's top export partners, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "If asked for the main destination of Irish exports, answer the USA and give the reason: US MNCs export from their Irish plants. Do not quote export values from past-paper charts."
    },
@@ -8387,7 +8393,8 @@
      "Core regions have capital (money to invest), MNC headquarters, research and development, skilled labour, good infrastructure and political power.",
      "The core's examples are the USA, western Europe's Blue Banana (Europe's core belt of dense development) and Japan.",
      "The periphery supplies raw materials, food and cheap labour, with weak infrastructure and out-migration of people (people leaving to find work elsewhere).",
-     "Most of sub-Saharan Africa, parts of Latin America and parts of South Asia are periphery."
+     "Most of sub-Saharan Africa, parts of Latin America and parts of South Asia are periphery.",
+     "Diagram: bar chart of market value of the best performing multinationals, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ]
    },
    {
@@ -9584,7 +9591,8 @@
      "The scale starts at zero, is evenly divided, and its interval is chosen so the largest value fits (e.g. steps of 5 or 10 units).",
      "On a line graph, time intervals are spaced in proportion to the years. If the data is for 1990, 2000, 2010 and 2015, the last gap is half the others.",
      "Plot every value accurately. Bars have equal widths and equal gaps; points are joined with ruled straight lines.",
-     "Use a key or legend (a box saying what each colour or shading means) whenever more than one colour or shading is used, and shade or colour each category distinctly."
+     "Use a key or legend (a box saying what each colour or shading means) whenever more than one colour or shading is used, and shade or colour each category distinctly.",
+     "Diagram: bar chart drawn on graph paper, titled, with labelled axes. Labels: Title; horizontal axis with the category name (e.g. Town); vertical axis with unit and scale (e.g. Population (thousands)); bars of equal width, one per category; key if more than one series."
     ],
     "tip": "Marks go for title, labelled axes, an evenly divided scale from zero, accurate plotting, equal bars and key or shading. The vertical axis on a bar chart must start at 0 and be evenly scaled, because uneven scales and missing zeros lose marks."
    },
@@ -9666,7 +9674,8 @@
      "Reading a pyramid: a wide base means a high birth rate; a narrow top means low life expectancy; a narrowing base means a falling birth rate; bulges and indentations suggest baby booms, migration, war or famine.",
      "Describe the dependent groups (the young and the old, who rely on others) and the working-age group when reading a pyramid.",
      "Drawing one band (illustrative, Country Z): males aged 20 to 24 are 3.5% and females 3.4%, so at the 20 to 24 level draw a bar 3.5 units long left of the centre axis and one 3.4 units long to the right.",
-     "The shapes of pyramids and the stages of demographic transition (how a country's birth and death rates change over time) are taught fully elsewhere. There is more on this in Changing population characteristics."
+     "The shapes of pyramids and the stages of demographic transition (how a country's birth and death rates change over time) are taught fully elsewhere. There is more on this in Changing population characteristics.",
+     "Diagram: population pyramid, a back-to-back horizontal bar chart of age and sex structure. Labels: Title; age groups on the central vertical axis; Male and Female bars on either side; horizontal axis Population."
     ],
     "tip": "Males go on the left and females on the right. The horizontal axis is percentage (or number), not age."
    },
@@ -9924,7 +9933,8 @@
      "Census 2022, held on 3 April 2022: 5,149,139, about 5.15 million people.",
      "Between the 2016 and 2022 censuses the population rose by about 387,000, about 8%.",
      "Northern Ireland has its own census, run by NISRA (Northern Ireland Statistics and Research Agency). Its latest was held on 21 March 2021 and counted about 1.9 million people.",
-     "Ireland's census figures cover the State, not the island. The Republic's latest census was 2022 and Northern Ireland's was 2021, so their figures must not be merged."
+     "Ireland's census figures cover the State, not the island. The Republic's latest census was 2022 and Northern Ireland's was 2021, so their figures must not be merged.",
+     "Diagram: bar chart of town populations in Ireland, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "The Republic's latest census was 2022, not 2021, and 2027 is the next one. Quote only these totals, and do not copy figures from past-paper infographics or tables."
    },
@@ -9986,7 +9996,8 @@
      "Illustrative Rivertown ED, later census: 0 to 14 = 1,050; 15 to 64 = 3,120; 65 and over = 660; total 4,830.",
      "Illustrative dependency ratio = (1,050 + 660) ÷ 3,120 × 100 = 54.8, about 55 dependents per 100 people of working age.",
      "Illustrative share aged 65 and over = 660 ÷ 4,830 × 100 = 13.7%.",
-     "Census data is drawn as a population pyramid (a bar chart of age and sex groups) in the way taught in the notes on Figure interpretation; the meaning of pyramid shapes is taught in the notes on Changing population characteristics."
+     "Census data is drawn as a population pyramid (a bar chart of age and sex groups) in the way taught in the notes on Figure interpretation; the meaning of pyramid shapes is taught in the notes on Changing population characteristics.",
+     "Diagram: population pyramid of age and sex structure. Labels: Title; age groups 0 to 14, 15 to 64 and 65 and over on the central vertical axis; Male and Female bars on either side; horizontal axis Population."
     ],
     "tip": "The dependency ratio divides by the working-age group (15 to 64), not by the total population. Use the illustrative Rivertown values for every calculation rather than inventing national statistics."
    },
@@ -10493,7 +10504,8 @@
      "5. Label the rivers, roads, the summit, the slope types and the ends (X and Y, with grid references); give a title and both scales.",
      "Vertical exaggeration: the vertical scale is stretched so that relief shows, since otherwise the hills would look almost flat. It equals the horizontal scale distance ÷ the vertical scale distance for the same map length, and is stated in the title or key.",
      "Illustrative: a cross-section north from the summit to the river uses a horizontal scale of 1:50 000 (1 cm = 500 m) and a vertical scale of 1 cm = 50 m (1:5 000); vertical exaggeration = 500 m ÷ 50 m = ×10.",
-     "Illustrative: the slope from the summit is concave, with contours crowded near the top and widely spaced near the river."
+     "Illustrative: the slope from the summit is concave, with contours crowded near the top and widely spaced near the river.",
+     "Diagram: cross-section drawn from contour lines, to scale, along a straight line between two points. Labels: Title; the two end points of the line; height scale on the vertical axis; each contour crossed, with its height; rivers, roads and other features crossed."
     ]
    },
    {
@@ -10543,7 +10555,8 @@
      "Draw roads and railways as lines along their entire route where asked; draw areas (land above a contour, plantation, built-up area, golf course) as shaded closed shapes; draw point features (post office, triangulation pillar, viewpoint, camping site) as a symbol or dot.",
      "'Land above 300 m': follow the 300 m contour accurately round every part of the area asked for. 'Entire area' means all of it; 'at' or 'in the south-west of the map' means only that part.",
      "Label every feature on the sketch or in a key; an unlabelled feature earns nothing. Add a title, a north arrow and the words 'half scale'.",
-     "Never trace the map. Draw only the features asked for, in the correct part of the frame, since a feature placed in the wrong part loses marks."
+     "Never trace the map. Draw only the features asked for, in the correct part of the frame, since a feature placed in the wrong part loses marks.",
+     "Diagram: half-scale sketch map of an OS map extract, ruled frame, titled, with symbols. Labels: Title, Sketch map of the OS map; north arrow at the top; grid of eastings and northings; each feature asked for, shaded and labelled (e.g. Reservoir); rough scale."
     ],
     "tip": "A sketch map is not a tracing: draw a ruled frame, label every feature, include only what is asked, and remember that half scale halves each side. Exams ask for four or five features, such as a river's course, the railway or a plantation in a named part of the map."
    },
@@ -10999,7 +11012,8 @@
      "Historical maps usually have no grid, so divide the map and the frame into a light pencil grid of equal sections. This lets you place features accurately.",
      "Place each requested feature by its grid section, draw it in the correct position and label it.",
      "Show and label only the features the question asks for, because extra features are not wanted.",
-     "Illustrative: an old Rivertown town plan, 20 cm × 15 cm, is to be sketched showing the River Dallow, two connecting streets drawn meeting, the market house and the church."
+     "Illustrative: an old Rivertown town plan, 20 cm × 15 cm, is to be sketched showing the River Dallow, two connecting streets drawn meeting, the market house and the church.",
+     "Diagram: a small open triangle drawn in black ink, with a single dot at its centre. Labels: Open triangle; single dot at centre."
     ],
     "tip": "Examiners expect a ruled frame, features correctly placed and labelled, and a title. Past questions have asked for a harbour or shoreline, two connecting streets and named buildings such as a school or a court house."
    },
@@ -23541,7 +23555,9 @@
     "h": "Endogenic forces and plate boundaries",
     "points": [
      "Plate movement drives endogenic forces, which, for example, cause folding, faulting, volcanic activity and earthquakes and are concentrated mostly along plate boundaries.",
-     "The continental drift and sea-floor spreading evidence above is why the plate tectonics model replaced the earlier theory."
+     "The continental drift and sea-floor spreading evidence above is why the plate tectonics model replaced the earlier theory.",
+     "Diagram: world map showing volcano distribution along plate boundaries. Labels: Pacific Ring of Fire (about 75% of active volcanoes), Pacific plate, Mid-Atlantic Ridge (mid-ocean ridge), plate boundaries, volcanoes, key.",
+     "Diagram: cross-section of fold mountains formed where two plates collide. Labels: Indo-Australian plate, Eurasian plate, Tethys Sea (between the plates), Himalayas, Mount Everest (8,849 m), convection currents in the mantle."
     ],
     "tip": "A 30-mark Higher Level question asks you to discuss the theory of plate tectonics. Cover continental drift and its evidence, sea-floor spreading and its evidence, plates, convection and the three boundary types by name."
    },
@@ -23818,7 +23834,8 @@
      "Crust is modified, thickened and folded, rather than destroyed, because it is too light to sink.",
      "The Indo-Australian plate is colliding with the Eurasian plate, forming the Himalayas and the Tibetan Plateau; the collision began about 50 million years ago and continues.",
      "Mount Everest, 8,849 m, is the highest mountain on earth; for example, marine fossils in limestone near its summit show the rocks were once on the floor of the Tethys Sea.",
-     "The Alps formed where the African plate is colliding with the Eurasian plate."
+     "The Alps formed where the African plate is colliding with the Eurasian plate.",
+     "Diagram: cross-section of two continental plates moving towards each other. Labels: continental plates (both sides), direction of movement (arrows), convection currents, ocean sediments, fold mountains."
     ],
     "tip": "The Himalayas are a collision boundary, with no subduction and almost no volcanoes, so do not put volcanoes in the Himalayas. If asked for a landform at colliding boundaries with an example, give fold mountains, such as the Himalayas or the Andes."
    },
@@ -23874,7 +23891,8 @@
      "The Pacific Ring of Fire is the belt of destructive and some transform boundaries around the edge of the Pacific plate and its neighbours.",
      "The Ring of Fire, because it follows destructive boundaries, contains about 75% of the world's active volcanoes and about 90% of its earthquakes.",
      "Ridges, subduction zones, collision zones and transform faults are the boundaries where these belts form, because plates interact there.",
-     "Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples."
+     "Fold mountains are found only at convergent boundaries, as long chains along the plate edge; the Andes, Himalayas and Alps are examples.",
+     "Diagram: world map showing volcano distribution along plate boundaries. Labels: Pacific Ring of Fire (about 75% of active volcanoes), Pacific plate, Mid-Atlantic Ridge, plate boundaries, volcanoes, key."
     ],
     "tip": "Exams ask for the name of the earthquake and volcano belt around the Pacific (the Ring of Fire). Higher Level also sets a 30-mark question on how plate tectonics explains the global distribution of earthquakes, volcanoes or fold mountains."
    }
@@ -24114,7 +24132,8 @@
     "points": [
      "Distribution is the spread of people across an area, so a map can show crowded and empty places. Density turns that into a number you can compare.",
      "Density = population ÷ area in km².",
-     "Illustrative example (invented figures): a region of 400 km² with 120,000 people has a density of 120,000 ÷ 400 = 300 people per km²."
+     "Illustrative example (invented figures): a region of 400 km² with 120,000 people has a density of 120,000 ÷ 400 = 300 people per km².",
+     "Diagram: bar chart on graph paper. Labels: title, vertical axis (quantity and unit, scale from 0 in equal steps), horizontal axis (category), bars of equal width with values, key if needed."
     ],
     "tip": "Density is people per km², not per hectare or per mile. In your own worked examples, use invented figures and label them illustrative."
    },
@@ -24223,7 +24242,8 @@
     "h": "Demographic Transition Model: stage 1 (high stationary)",
     "points": [
      "Birth rate high, death rate high, and little growth. 'Stationary' means the population stays roughly the same size because births and deaths nearly cancel out.",
-     "Example: no country is in stage 1 today; the best examples are pre-industrial societies (societies before factories and modern medicine)."
+     "Example: no country is in stage 1 today; the best examples are pre-industrial societies (societies before factories and modern medicine).",
+     "Diagram: Demographic Transition Model graph with five stages. Labels: Time (horizontal axis), Birth and death rates (vertical axis), birth rate line, death rate line, gap between them, Stage 1 high stationary, Stage 2 early expanding, Stage 3 late expanding, Stage 4 low stationary, Stage 5 declining."
     ],
     "tip": "Exams ask you to name stages 1 and 2. Use the model's names: stage 1 is high stationary and stage 2 is early expanding."
    },
@@ -24324,7 +24344,8 @@
     "h": "Population pyramids",
     "points": [
      "A population pyramid shows age cohorts (groups of people of similar age) in five-year bands, with males on the left and females on the right, as percentages or numbers.",
-     "Uses: planning services, forecasting future needs, comparing countries, and showing past events such as baby booms, wars and emigration."
+     "Uses: planning services, forecasting future needs, comparing countries, and showing past events such as baby booms, wars and emigration.",
+     "Diagram: population pyramid with age groups as bars, males and females shown as separate bars side by side. Labels: population pyramid (title), Age groups (vertical axis), Male, Female."
     ],
     "tip": "Exams ask for one use of population pyramids. Give a use and say what it helps with, for example planning services."
    },
@@ -24737,7 +24758,8 @@
      "Optimum population: the number that gives the highest standard of living with existing resources and technology.",
      "The Netherlands has over 500 people per km² (2020s) and is densely populated but not overpopulated, because its wealth, technology and trade let it support them well.",
      "The Sahel (the dry belt south of the Sahara) is thinly populated but overpopulated, because its fragile resources, drought and poverty cannot support its people.",
-     "Niger, a Sahel country, has about 27 million people (2023) in a very large, mostly desert country, so little of the land can feed anyone."
+     "Niger, a Sahel country, has about 27 million people (2023) in a very large, mostly desert country, so little of the land can feed anyone.",
+     "Diagram: bar chart on graph paper. Labels: title, vertical axis (quantity and unit, scale from 0 in equal steps), horizontal axis (category), bars of equal width with values, key if needed."
     ],
     "tip": "Never say overpopulation means high density. Examiners reward the distinction, so use the Netherlands (dense, not overpopulated) against the Sahel (thin, overpopulated). Questions ask what overpopulation means, so define it as a balance of people, resources, technology and economy."
    },
@@ -25251,7 +25273,8 @@
      "Causes: economic recovery, job growth in multinationals and services, returning Irish emigrants, and non-EU skilled workers.",
      "Ukrainians came under EU temporary protection after Russia's full-scale invasion of Ukraine on 24 February 2022; over 100,000 people from Ukraine came to Ireland by 2024.",
      "International protection applicants (people applying for asylum) also arrived.",
-     "Housing pressure, because more people needing homes added to demand for housing."
+     "Housing pressure, because more people needing homes added to demand for housing.",
+     "Diagram: line graph on graph paper of estimated number of immigrants to Ireland over time. Labels: title, vertical axis (number of immigrants, scale from 0 in equal steps), horizontal axis (Year, evenly spaced years), plotted points joined by a line."
     ],
     "tip": "Ukrainians are under EU temporary protection, not the international protection (asylum) process."
    },
@@ -25568,7 +25591,8 @@
      "The International Protection Act 2015 introduced a single application procedure, in which all protection claims are considered together rather than one after another.",
      "The International Protection Office decides first-instance claims (the first decision on each application, before any appeal).",
      "Over 13,000 international protection applications were made in 2022, a record at the time; numbers in 2023 were comparable.",
-     "Recent countries of origin include Algeria, Georgia, Nigeria, Somalia and Afghanistan."
+     "Recent countries of origin include Algeria, Georgia, Nigeria, Somalia and Afghanistan.",
+     "Diagram: bar chart on graph paper of asylum applications by country. Labels: title, vertical axis (quantity and unit, scale from 0 in equal steps), horizontal axis (country of origin or nationality), bars of equal width with values, key if needed."
     ],
     "tip": "Ukrainians on temporary protection are not counted in asylum applications, so keep them out of these figures."
    },
@@ -26832,7 +26856,8 @@
      "Its boundaries are exact lines on a map, unlike the transition zones (gradual border areas where one region shades into the next) of physical and cultural regions.",
      "Governments create administrative regions to deliver services close to people, such as housing, roads and planning (deciding where and what can be built).",
      "They also organise elections fairly, collect statistics and channel funding, including EU regional funds (money the European Union gives to particular regions).",
-     "In other words, an administrative region is one involved in governing the functions and organisation of an area."
+     "In other words, an administrative region is one involved in governing the functions and organisation of an area.",
+     "Diagram: outline map of Ireland with the West Region outlined. Labels: Outline Map of Ireland (title), West Region (inside its boundary), Galway (dot on the coast at the head of Galway Bay)."
     ],
     "tip": "Exams ask you to match an administrative region to examples: a named county, a county council, a constituency such as Sligo-Leitrim, or a département as an administrative region in France."
    },
@@ -27406,7 +27431,8 @@
      "West of Ireland: the Northern and Western regional assembly area. Co. Leitrim has the smallest population of any Irish county.",
      "The Mezzogiorno, southern Italy. There is more on this in the European Regions chapter.",
      "Northern Norway: Arctic, remote and reliant on fishing.",
-     "North-west Scotland: the Highlands and Islands."
+     "North-west Scotland: the Highlands and Islands.",
+     "Diagram: map of Ireland with two outlined areas. Labels: Greater Dublin Area (Dublin, Kildare, Meath, Wicklow), core region; West of Ireland (Counties Mayo and Leitrim), peripheral region."
     ],
     "tip": "Exams match the West of Ireland, the BMW region, the Mezzogiorno and northern Norway as peripheral regions. For a 30-mark question, name one and explain why it is peripheral, using the characteristics above."
    },
@@ -27977,7 +28003,8 @@
      "River: the Ganges, drawn from the Himalayas in Uttarakhand south-east across the northern plain, past Varanasi, to its delta (the fan of land where a river splits and meets the sea) on the Bay of Bengal. Show it within India, ending at the delta.",
      "Urban centres as dots on the correct river or coast: Mumbai on the west coast; Kolkata on the Hooghly near the Bay of Bengal; Delhi on the Yamuna in the north; Chennai on the east coast; Bengaluru on the southern Deccan.",
      "Agricultural region as an outlined area: Punjab in the north-west (wheat and the Green Revolution, the introduction of high-yielding crops and modern inputs), or Assam (tea, Brahmaputra valley).",
-     "Industrial region as an outlined area: the Chota Nagpur Plateau and Damodar valley, north-east of the Deccan around Jamshedpur, or Mumbai–Pune."
+     "Industrial region as an outlined area: the Chota Nagpur Plateau and Damodar valley, north-east of the Deccan around Jamshedpur, or Mumbai–Pune.",
+     "Diagram: outline sketch map of India with each named feature drawn and labelled. Labels: India (title), Himalayas, Arabian Sea (west), Bay of Bengal (east), Deccan, Chota Nagpur Plateau, Jamshedpur, Mumbai, Pune, Bengaluru."
     ],
     "tip": "Examiners ask for the outline, a named relief feature shown as an outline, the course of a named river, one or two named urban centres and sometimes an outlined agricultural or industrial region. Prefer the Ganges as your river: the Indus flows mostly through Pakistan, and the lower Ganges and Brahmaputra and most of their delta lie in Bangladesh."
    },
@@ -31048,7 +31075,8 @@
      "Placement elsewhere: Chartres lies in the Beauce (a lowland plain) and Amiens is on the Somme.",
      "Relief: shade the Beauce (lowland plain) and the Brie plateau, and mark the edging uplands on the rim, labelled as bounding the region.",
      "Agricultural area: the Beauce for cereals, and Champagne for vines.",
-     "Industrial area: the Lower Seine between Rouen and Le Havre."
+     "Industrial area: the Lower Seine between Rouen and Le Havre.",
+     "Diagram: outline sketch map of Northern France. Labels: Northern France (title), English Channel, Armorican Massif, Paris Basin, River Seine, Paris, and two other towns from Rouen, Le Havre, Reims, Orléans, Troyes, Chartres or Amiens."
     ],
     "tip": "The expected answer is a named river (the Seine), two named urban centres, a named relief feature and a named farming or industrial area. The Beauce is the safest named lowland. Remember Reims is not on the Marne, and Lyon is not in the Paris Basin."
    },
@@ -31660,7 +31688,8 @@
      "Urban centres: Naples, Bari, Taranto, Brindisi, Palermo, Catania and Reggio Calabria.",
      "Relief: the Apennines (the mountain chain down the peninsula), the Sila in Calabria, Mount Etna and Vesuvius.",
      "Lowlands: the Tavoliere di Puglia around Foggia, the Campanian plain and the plain of Catania.",
-     "Agricultural and industrial areas: the Tavoliere (durum wheat) and the Bari–Brindisi–Taranto industrial triangle, which is the South's own industrial area."
+     "Agricultural and industrial areas: the Tavoliere (durum wheat) and the Bari–Brindisi–Taranto industrial triangle, which is the South's own industrial area.",
+     "Diagram: outline sketch map of Italy with the Mezzogiorno (southern Italy and its islands) outlined. Labels: Italy (title), Mezzogiorno, Volturno, Ofanto, Basento (rivers), Naples, Bari, Taranto, Brindisi, Palermo, Catania, Reggio Calabria (urban centres)."
     ],
     "tip": "A sketch map question asks for a named river, two urban centres, a named relief feature and a named agricultural or industrial area. Pick one of each from this list."
    },
@@ -33078,7 +33107,8 @@
      "Draw the River Liffey from the Wicklow Mountains, through Kildare, to Dublin Bay.",
      "Draw the River Boyne through Trim and Navan, reaching the sea at Drogheda, just outside the GDA.",
      "Mark Dublin city, and the towns of Navan, Naas and Bray.",
-     "Show relief (the height and shape of the land): the Wicklow Mountains in the south and the lowland plain of Meath and Kildare, so the map shows both upland and lowland."
+     "Show relief (the height and shape of the land): the Wicklow Mountains in the south and the lowland plain of Meath and Kildare, so the map shows both upland and lowland.",
+     "Diagram: sketch outline of Ireland filling most of the page, with the Greater Dublin Area marked. Labels: Ireland, Greater Dublin Area, Dublin, Wicklow, Meath, Kildare, River Liffey."
     ],
     "tip": "A sketch map asks for the outline of the region, one river, one or two urban centres and one relief feature."
    },
@@ -33769,7 +33799,8 @@
      "Mark the urban centres, such as Galway city, Castlebar, Westport and Ballina.",
      "Mark one upland: the Twelve Bens in Connemara, or Mweelrea in west Mayo.",
      "Shade the limestone lowland (low, flat to rolling land on limestone rock) of east Galway and Roscommon.",
-     "Mark the Aran Islands offshore from Galway, for example as a small group of islands in the Atlantic."
+     "Mark the Aran Islands offshore from Galway, for example as a small group of islands in the Atlantic.",
+     "Diagram: freehand outline of the Western Region, about a quarter of a page, with the Atlantic coast along the west. Labels: Western Region, Atlantic coast, Galway, Mayo, Roscommon, River Corrib, Lough Corrib, Galway Bay, River Moy, Connemara Mountains."
     ],
     "tip": "Sketch map questions ask for the outline of the region, one river, one or two urban centres and one relief feature (an upland or a lowland)."
    },
@@ -35420,7 +35451,8 @@
      "Flood walls and demountable (removable) barriers protect towns.",
      "Dams and reservoirs store floodwater.",
      "Dredging and deepening increase channel capacity, but the flow is faster and downstream flooding can increase.",
-     "Relief (bypass) channels take floodwater around the town."
+     "Relief (bypass) channels take floodwater around the town.",
+     "Diagram: labelled cross-section of a river channel with embankments (levees) along its banks, showing the floodplain behind them. Labels: River channel, Embankment (levee), Floodplain, Floodwater, Raised river bed (deposited silt)."
     ],
     "tip": "For each hard measure give its effect on processes as well as its purpose, for example levees confine flow so deposition raises the bed, and dredging increases capacity but speeds flow and can increase downstream flooding."
    },
@@ -36418,7 +36450,9 @@
      "Rainwater absorbs carbon dioxide from the air and soil to form weak carbonic acid.",
      "The acid reacts with calcium carbonate in limestone to form calcium bicarbonate, which is soluble, so it is carried away in solution (dissolved in water).",
      "Word equation: calcium carbonate + water + carbon dioxide gives calcium bicarbonate.",
-     "Carbonation is the process behind karst (distinctive limestone scenery); it operates on the Carboniferous limestone of the Burren, Co. Clare."
+     "Carbonation is the process behind karst (distinctive limestone scenery); it operates on the Carboniferous limestone of the Burren, Co. Clare.",
+     "Diagram: cross-section of limestone showing rainwater with carbon dioxide dissolving the rock along a joint and a bedding plane. Labels: Rainwater with carbon dioxide, Weak carbonic acid, Limestone (calcium carbonate), Vertical joint, Bedding plane, Calcium bicarbonate in solution.",
+     "Diagram: two drawings, a limestone pavement surface and an underground cave cross-section. Labels: Clints, Grikes, Bedding planes, Vertical joints, Cave roof, Stalactite, Stalagmite."
     ],
     "tip": "Carbonation is chemical. If asked to name and explain it, give the acid formed, what it reacts with, and why the product is carried away (it is soluble). The word equation may be asked."
    },
@@ -36987,7 +37021,8 @@
      "Saturated material, often clay over or under permeable rock (rock that lets water through), slides along a curved (concave) slip plane and rotates backward.",
      "The slump leaves a crescent-shaped scar (scarp) at the top, a back-tilted block and a bulging toe at the foot.",
      "Slumps are common on clay cliffs undercut by the sea, because the sea removes the support at the base, for example on the Antrim coast.",
-     "A slump moves on a curved plane. A landslide moves on a flat plane."
+     "A slump moves on a curved plane. A landslide moves on a flat plane.",
+     "Diagram: cross-section of a slump showing the curved slip plane and the block of saturated material rotated backward. Labels: Scarp (crescent-shaped scar at the top), Curved (concave) slip plane, Saturated material, Permeable rock, Backward-rotated block."
     ],
     "tip": "Slump is rotational, on a curved slip plane. Do not mix it up with a landslide or rockslide, which moves on a flat plane."
    },
@@ -41981,7 +42016,8 @@
      "3. When the stress exceeds the strength of the rock, the rock fractures or slips suddenly along a fault (a crack in the crust along which rock can move).",
      "4. The stored energy is released as seismic waves, which are vibrations that travel through the Earth and shake the ground.",
      "This cycle of locking, stress build-up and sudden release is called elastic rebound: the rock stores energy like a bent stick, then snaps back.",
-     "Foreshocks are smaller tremors before the main shock. Aftershocks are tremors after it, and can bring down buildings already weakened by the main shock."
+     "Foreshocks are smaller tremors before the main shock. Aftershocks are tremors after it, and can bring down buildings already weakened by the main shock.",
+     "Diagram: cross-section of a plate boundary with the plates locked by friction, stress building in the rock and a fault where the rock slips. Labels: Plates, Locked boundary (friction), Stress build-up, Fault, Focus, Epicentre, Seismic waves."
     ],
     "tip": "To explain how an earthquake occurs, give the sequence: plates lock by friction, stress builds, the rock fractures or slips along a fault, and the energy is released as seismic waves."
    },
@@ -43548,7 +43584,8 @@
      "Worked example W3 (drawing practice): in a box, draw each of the four symbols above, placing the symbol on the side the front moves towards.",
      "Draw a curved line with three triangles for cold and three semicircles for warm. Alternate them on one side for occluded and on opposite sides for stationary.",
      "Diagram cue: a plan of a depression shows the warm front ahead, the warm sector (the area of warm air between the fronts), the cold front behind and the occlusion near the centre.",
-     "The isobars are kinked where they cross the fronts. There is more on the weather as a depression passes in Atmospheric and oceanic circulation."
+     "The isobars are kinked where they cross the fronts. There is more on the weather as a depression passes in Atmospheric and oceanic circulation.",
+     "Diagram: symbols for two fronts drawn on a line, with the triangles and semicircles pointing in the direction the front moves. Labels: Cold front (blue line with solid blue triangles), Warm front (line with semicircles, red on colour charts)."
     ],
     "tip": "Triangles mean cold and semicircles mean warm, and they sit on the side the front is moving towards. Occluded has both on the same side and stationary has them on opposite sides. Exams ask you to draw a cold or warm front symbol, and to name the front type at a labelled position or around a named storm, which is often occluded near a mature low's centre."
    },
@@ -43623,7 +43660,8 @@
      "Other tasks: find the difference between two places; count the months or days above a threshold; find the highest or lowest month. Always give units.",
      "Hourly graphs: read times carefully on the horizontal axis (00:00 is midnight), read the value at a given hour, and count the hours with rain.",
      "Climate graphs (a temperature line with rainfall bars by month) at an Irish station typically show mild winters, cool summers and rain all year, with the wettest months usually in autumn and winter.",
-     "This links to the cool temperate oceanic climate in The Concept of a Region. There is more on the graph method in Figure interpretation."
+     "This links to the cool temperate oceanic climate in The Concept of a Region. There is more on the graph method in Figure interpretation.",
+     "Diagram: climate graph for a weather station, with monthly temperature as a line and monthly rainfall as bars. Labels: Title, Months, Temperature (°C), Rainfall (mm), Temperature line, Rainfall bars, Key."
     ],
     "tip": "Exams set station tables and graphs asking for the highest or lowest value, the value for a month, totals over three months or days, ranges, means, and counts above a threshold."
    },

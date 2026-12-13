@@ -110,7 +110,8 @@
         "Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.",
         "Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current.",
         "Diagram (forward bias): supply, switch, protective resistor and diode in series with the anode on the positive side, a milliammeter in series, and a voltmeter across the diode only. Label each component.",
-        "Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together."
+        "Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together.",
+        "Diagram: the diode circuit. Labels: variable d.c. supply, silicon diode, ammeter (in series with the diode), voltmeter (in parallel across the diode only)."
       ],
       "tip": "Draw the voltmeter in parallel and the ammeter in series. For reverse bias, give all three changes: a microammeter, the voltmeter across the diode and microammeter, and the protective resistor removed."
     },

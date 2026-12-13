@@ -90,7 +90,8 @@
         "The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.",
         "The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.",
         "The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.",
-        "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s."
+        "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s.",
+        "Diagram: a graph of voltage (V) or current (A) against time (s) showing a sine wave. Labels: vertical axis voltage (V) or current (A), horizontal axis time (s), peak value V₀ or I₀ at the highest point, r.m.s. value V₀/√2 or I₀/√2, period T for one complete cycle."
       ],
       "tip": "The r.m.s. value is neither the average nor the peak. If asked why r.m.s. values are used, say that they let a.c. and d.c. be compared because they give the same power."
     },

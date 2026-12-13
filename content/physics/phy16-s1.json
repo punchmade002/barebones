@@ -73,7 +73,8 @@
         "Second harmonic: 3 nodes and 2 antinodes, with λ = l.",
         "Third harmonic: 4 nodes and 3 antinodes, with λ = 2l/3.",
         "Each time the harmonic number goes up by one, one more half wavelength fits on the string, so the wavelength gets shorter and the frequency higher.",
-        "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it."
+        "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it.",
+        "Diagram: an open pipe showing the first harmonic, with an antinode at each end and a node in the middle. Labels: open pipe, antinode, node, first harmonic."
       ]
     },
     {
@@ -149,7 +150,8 @@
         "Using the slope m to find μ: f against √T gives μ = 1/(4l²m²); f² against T gives μ = 1/(4l²m); f against 1/l gives μ = T/(4m²). Say which graph you used, because the m is squared in the first and the third but not in the second.",
         "Conclusion: the graph is a straight line through the origin, so f ∝ √T (or f ∝ 1/l), as the model predicts. The model is verified if μ from the slope agrees, within the uncertainty, with μ found by weighing a measured length of the string.",
         "Sources of error: judging when the rider falls (resonance happens over a small range of frequency); a wrong tension reading, such as leaving out the hanger or pulley friction; bridges that are not sharp; a string that is not uniform.",
-        "Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low."
+        "Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low.",
+        "Diagram: two graphs with labelled axes: f (Hz) against 1/l (m⁻¹), with eight plotted points and a best-fit straight line through the origin, and f against √T (√N). Labels: f (Hz), 1/l (m⁻¹), best-fit line through the origin, f, √T (√N)."
       ],
       "tip": "Ordinary Level verifies the model with primary data. A graph of f against T is a curve, so plot f against √T or f² against T."
     },

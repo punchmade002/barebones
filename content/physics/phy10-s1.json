@@ -72,7 +72,8 @@
       "points": [
         "Range is the lowest to the highest temperature a thermometer can measure. Sensitivity is the change in the reading per degree. Resolution is the smallest change it can show. Do not use these three words interchangeably.",
         "Linearity means equal reading steps for equal temperature steps. Response time is how fast it reaches the temperature, which is quick when the heat capacity is small.",
-        "Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically)."
+        "Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically).",
+        "Diagram: a beaker of water heated from below, with a standard thermometer and an uncalibrated thermometer placed in the water side by side. Labels: beaker of water, heat source, standard thermometer, uncalibrated thermometer."
       ],
       "tip": "Advantage of a thermocouple over a mercury thermometer: wider range, less fragile, and mercury is toxic. Properties that improve accuracy in a heat experiment include a small heat capacity, a quick response and reading to at least one or two decimal places."
     },

@@ -572,7 +572,8 @@
      "3. Decide on control measures that reduce the risk.",
      "4. Know what to do in an emergency.",
      "The GHS (Globally Harmonized System) uses nine hazard pictograms, each with a red diamond border: corrosive, flammable, toxic, harmful or irritant (exclamation mark), oxidising, health hazard, environmental hazard, explosive and compressed gas.",
-     "Example: concentrated sodium hydroxide is corrosive, so there is a risk of skin and eye burns. Controls are goggles, gloves, small volumes and dilute solutions where possible; if it touches the skin, wash it with plenty of water."
+     "Example: concentrated sodium hydroxide is corrosive, so there is a risk of skin and eye burns. Controls are goggles, gloves, small volumes and dilute solutions where possible; if it touches the skin, wash it with plenty of water.",
+     "Diagram: two hazard warning symbols, each a black drawing on an orange square: corrosive (liquid spilling from a test tube onto a hand and a surface) and oxidising (a flame above a circle). Labels: corrosive symbol, oxidising symbol, test tube, liquid, hand, surface, flame, circle."
     ],
     "tip": "You may be asked to carry out a simple risk assessment. Name the hazard, state the risk, give the control measures, and say what to do in an emergency."
    }
@@ -756,7 +757,8 @@
      "Points are plotted accurately as small crosses, which show the exact position of each reading.",
      "A line or smooth curve of best fit is drawn through the general trend, because the line shows the underlying pattern. The points are not joined dot to dot.",
      "The line is not forced through the origin unless the origin is a real data point.",
-     "A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories."
+     "A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories.",
+     "Diagram: a graph of the dependent variable against the independent variable, scaled to fill the grid, with points plotted and a smooth curve through them. Labels: x-axis (independent variable, with unit), y-axis (dependent variable, with unit), axis scales, plotted points, smooth curve, origin (0, 0)."
     ],
     "tip": "Exams ask you to plot a graph from a table of results and use it to read off a value or find a rate. Plot the points, draw a line or curve of best fit through the general trend, and do not join point to point."
    },
@@ -2006,7 +2008,8 @@
      "Acids react with reactive metals such as magnesium and zinc to give hydrogen gas, so bubbles form on the metal.",
      "Acids react with carbonates (compounds containing the CO₃²⁻ ion, such as chalk) to give carbon dioxide, seen as fizzing.",
      "Acids neutralise bases, which means they react with them so that both lose their acidic or basic character.",
-     "Examples: hydrochloric acid (HCl), sulfuric acid (H₂SO₄), nitric acid (HNO₃), ethanoic acid (CH₃COOH, in vinegar) and citric acid (in citrus fruits)."
+     "Examples: hydrochloric acid (HCl), sulfuric acid (H₂SO₄), nitric acid (HNO₃), ethanoic acid (CH₃COOH, in vinegar) and citric acid (in citrus fruits).",
+     "Diagram: a corrosive hazard symbol, a black drawing of liquid being poured from a test tube onto a hand and a metal object. Labels: corrosive symbol, test tube, liquid, hand, metal object."
     ],
     "tip": "If asked for properties of acids, give several: sour taste, blue litmus turns red, pH below 7, reaction with metals and carbonates, and neutralising bases."
    },
@@ -2105,7 +2108,8 @@
      "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g); acids react with carbonates even when the carbonate is insoluble, as calcium carbonate is.",
      "Na₂CO₃(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + H₂O(l) + CO₂(g).",
      "Hydrogencarbonates react the same way: NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g).",
-     "Test for carbon dioxide: it turns limewater (a solution of calcium hydroxide) milky, Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)."
+     "Test for carbon dioxide: it turns limewater (a solution of calcium hydroxide) milky, Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l).",
+     "Diagram: a reaction flask with a gas delivery tube leading from it, its open end under the surface of limewater in a container. Labels: reaction flask, delivery tube, limewater, container, mouth of the tube under the surface of the liquid."
     ],
     "tip": "Acids react with carbonates even if the carbonate is insoluble, such as CaCO₃. Use limewater for CO₂ and the lighted splint for H₂, and don't mix them up."
    },
@@ -2562,7 +2566,8 @@
      "Add solution from the burette while swirling the flask; first do a rough titration to find the approximate end point.",
      "In the accurate titrations, add the solution quickly to within about 1 cm³ of the rough titre, then add it drop by drop, swirling, until one drop gives a permanent colour change.",
      "Wash the inside walls of the flask with deionised water near the end point, so that all the reagent reacts.",
-     "Repeat until two accurate titres agree to within 0.1 cm³, then average them, leaving out the rough titre."
+     "Repeat until two accurate titres agree to within 0.1 cm³, then average them, leaving out the rough titre.",
+     "Diagram: a close view of a burette with the meniscus (curved surface of the liquid) at the mark. Labels: burette, graduation mark, meniscus, bottom of the meniscus (read the volume here)."
     ],
     "tip": "Do not include the rough titre in the mean. Exams ask how the end point is detected, why you wash down the sides and why you swirl."
    },
@@ -2576,7 +2581,8 @@
      "Sample data: 25.0 cm³ of NaOH needs a mean titre of 22.5 cm³ of 0.100 mol L⁻¹ HCl.",
      "Moles HCl = 0.100 × 0.0225 = 2.25 × 10⁻³ mol.",
      "Moles NaOH = 2.25 × 10⁻³ mol, because the mole ratio is 1 : 1.",
-     "Concentration of NaOH = 2.25 × 10⁻³ mol ÷ 0.0250 L = 0.0900 mol L⁻¹."
+     "Concentration of NaOH = 2.25 × 10⁻³ mol ÷ 0.0250 L = 0.0900 mol L⁻¹.",
+     "Diagram: a titration curve of pH against volume of NaOH added, rising through pH 7 and then a steep, almost vertical rise at the equivalence point. Labels: pH (vertical axis, 0 to 14), volume of NaOH added (cm³, horizontal axis, 0 to 40), smooth curve, equivalence point, steep vertical section."
     ],
     "tip": "Exams ask you to name a suitable indicator and give its colour change, and to calculate the concentration from titration data. Take the mole ratio from the balanced equation."
    },
@@ -4592,7 +4598,8 @@
     "points": [
      "Increasing the concentration of a reactant in solution increases the number of particles per unit volume.",
      "The particles collide more often, so there are more collisions, and more effective collisions, per second, and the rate increases.",
-     "In many reactions the rate is directly proportional to the concentration of a reactant: a graph of rate against concentration is a straight line through the origin, as shown by the thiosulfate investigation in “Investigation: factors affecting rate”."
+     "In many reactions the rate is directly proportional to the concentration of a reactant: a graph of rate against concentration is a straight line through the origin, as shown by the thiosulfate investigation in “Investigation: factors affecting rate”.",
+     "Diagram: a graph of rate of reaction against concentration of sodium thiosulfate, a straight line through the origin. Labels: x-axis concentration of sodium thiosulfate (M), scale 0 to 0.10; y-axis rate = 1/time (min⁻¹), scale 0 to 0.80; plotted points; straight line through the origin."
     ]
    },
    {
@@ -4764,7 +4771,8 @@
      "Average rate in the second minute = (36 − 21) cm³ ÷ 1 min = 15 cm³ min⁻¹. This is lower than the first minute because the concentration of H₂O₂ has fallen as it is used up.",
      "Initial rate: the tangent at the origin passes through (1.0 min, 24 cm³), so the initial rate = 24 cm³ ÷ 1.0 min = 24.0 cm³ min⁻¹.",
      "To convert a rate in g min⁻¹ to mol min⁻¹, divide by the molar mass (the mass of one mole): M(CO₂) = 44 g mol⁻¹ (C 12, O 16).",
-     "If the mass of CO₂ lost is 0.220 g min⁻¹ (sample data), the rate = 0.220 g min⁻¹ ÷ 44 g mol⁻¹ = 5.00 × 10⁻³ mol CO₂ min⁻¹."
+     "If the mass of CO₂ lost is 0.220 g min⁻¹ (sample data), the rate = 0.220 g min⁻¹ ÷ 44 g mol⁻¹ = 5.00 × 10⁻³ mol CO₂ min⁻¹.",
+     "Diagram: a graph of volume of gas against time, a smooth curve steep at first and levelling off. Labels: y-axis volume of gas (cm³), scale; x-axis time (min), scale; plotted points; smooth curve; steep initial part (faster rate); levelling-off part (final volume)."
     ],
     "tip": "Exams ask you to plot volume or mass against time, read off volumes and times, find when the reaction ended, calculate an average rate over an interval, and compare the first and second minutes. They also ask you to convert a rate in g min⁻¹ to mol min⁻¹."
    },
@@ -4858,7 +4866,8 @@
      "Rates (1/time) for those temperatures: 0.0125, 0.0244, 0.0476 and 0.0909 s⁻¹.",
      "A graph of rate against temperature is a curve rising ever more steeply. The rate roughly doubles for each 10 °C rise.",
      "The same total volume means the same depth of liquid over the cross, so the same amount of sulfur hides it in each run.",
-     "1/time is used as the measure of rate because a shorter time means a faster rate."
+     "1/time is used as the measure of rate because a shorter time means a faster rate.",
+     "Diagram: a graph of rate (1/time) against concentration of sodium thiosulfate, with points plotted and a line through them. Labels: x-axis concentration of sodium thiosulfate (M), scaled to cover 0.04 to 0.20 M; y-axis rate = 1/time (s⁻¹); plotted points; line through the points."
     ],
     "tip": "Exams ask you to explain why 1/time is a measure of rate, then plot rate against concentration or temperature and draw a conclusion."
    },
@@ -5030,7 +5039,9 @@
      "Manganese(IV) oxide filtered off after decomposing hydrogen peroxide has the same mass as it had at the start, which shows it was not used up.",
      "A catalyst does not change ΔH (the heat change of the reaction) or the amount of product formed; it speeds up the forward and reverse reactions equally. There is more on this in Le Châtelier's principle.",
      "Without a catalyst, hydrogen peroxide decomposes very slowly on its own at room temperature.",
-     "With manganese(IV) oxide added, hydrogen peroxide decomposes rapidly, with vigorous fizzing of oxygen."
+     "With manganese(IV) oxide added, hydrogen peroxide decomposes rapidly, with vigorous fizzing of oxygen.",
+     "Diagram: a conical flask of hydrogen peroxide solution with a test tube of manganese(IV) oxide catalyst standing upright inside, a stopper, and a delivery tube to a graduated gas collection vessel. Labels: conical flask, hydrogen peroxide solution (H₂O₂), test tube, MnO₂ catalyst, stopper, delivery tube, gas collection vessel.",
+     "Diagram: a graph of volume of oxygen against time for the catalysed decomposition of hydrogen peroxide, a smooth curve steep at first and levelling off. Labels: y-axis volume of O₂ (cm³), scale; x-axis time (minutes), scale; plotted points; smooth curve; steep initial part; levelling-off part."
     ],
     "tip": "A catalyst does not change ΔH or the reactant and product energies, so never say it changes the amount of product formed."
    },
@@ -5135,7 +5146,8 @@
      "Exothermic reaction: both curves start at the reactant level and end at the lower product level; Ea(catalysed) is less than Ea(uncatalysed), and ΔH is negative and the same for both.",
      "Endothermic reaction: both curves start at the reactant level and end at the higher product level; Ea(catalysed) is less than Ea(uncatalysed), and ΔH is positive and the same for both.",
      "The catalyst lowers the activation energy of the reverse reaction by the same amount as the forward one, which is why it speeds up both directions equally.",
-     "The catalysed pathway may show two or more smaller humps with a dip between them when it goes through an intermediate (a species formed in one step and used up in the next)."
+     "The catalysed pathway may show two or more smaller humps with a dip between them when it goes through an intermediate (a species formed in one step and used up in the next).",
+     "Diagram: an energy profile with two curves on the same axes: the uncatalysed pathway, and a catalysed pathway with a lower peak between the same reactant and product levels. Labels: energy (y-axis), progress of reaction (x-axis), reactants, products, uncatalysed peak, catalysed peak, activation energy (Ea) for each, ΔH."
     ],
     "tip": "You may be asked to draw and label energy profiles for an exothermic and an endothermic reaction with and without a catalyst, mark Ea and ΔH, and say by how much a catalyst lowers Ea. Don't draw the catalysed curve ending at a different level."
    },
@@ -6045,7 +6057,8 @@
      "Kw at 50 °C is 5.5 × 10⁻¹⁴, giving a neutral pH of 6.63.",
      "Kw at 100 °C is 5.1 × 10⁻¹³, giving a neutral pH of 6.15.",
      "Hot pure water has a pH below 7 but is still neutral, because [H⁺] and [OH⁻] increase equally and stay equal; neutral means [H⁺] = [OH⁻], not pH = 7.",
-     "The neutral pH is therefore lower at higher temperatures and higher at lower temperatures, so pH 7 is the neutral point only at 25 °C."
+     "The neutral pH is therefore lower at higher temperatures and higher at lower temperatures, so pH 7 is the neutral point only at 25 °C.",
+     "Diagram: a graph of neutral pH against temperature for pure water, with points plotted at each temperature and a smooth curve through them, falling as temperature rises. Labels: x-axis temperature (°C), y-axis pH, scales on both axes, plotted points, smooth curve."
     ],
     "tip": "You may be asked to explain why the pH of pure water falls as temperature rises yet the water stays neutral. Water at pH 6.6 is not acidic: [H⁺] still equals [OH⁻]. The neutral pH is the square root of Kw, then −log₁₀."
    },
@@ -6670,7 +6683,8 @@
      "Dalton's atoms of the same element are identical, atoms of different elements differ in mass, and atoms combine in simple whole-number ratios to form compounds.",
      "Dalton's atoms are not created or destroyed in chemical reactions, so a reaction only rearranges the atoms that were already there.",
      "Thomson discovered the electron in 1897 using cathode rays (beams of particles given off in a glass tube from which the air has been removed). The electron is a negatively charged particle much lighter than an atom and present in all atoms, so atoms are divisible.",
-     "Thomson's plum pudding model: the atom is a sphere of positive charge with negative electrons embedded in it, like plums in a pudding, so the atom is neutral overall because the charges cancel."
+     "Thomson's plum pudding model: the atom is a sphere of positive charge with negative electrons embedded in it, like plums in a pudding, so the atom is neutral overall because the charges cancel.",
+     "Diagram: a large circle for the positive sphere, with small dots (electrons) scattered inside it like plums in a pudding. Labels: positive sphere (labelled positive), electrons (labelled negative)."
     ],
     "tip": "The plum pudding model is Thomson's model, not the nuclear model, so don't mix the two up."
    },
@@ -6698,7 +6712,8 @@
      "An electron can move to a higher energy level by absorbing a definite amount of energy.",
      "When the electron falls back to a lower level, it emits light of a definite energy. This explains the lines in emission spectra (the separate coloured lines an element gives out when heated).",
      "Energy levels are numbered n = 1, 2, 3…, with n = 1 closest to the nucleus and lowest in energy.",
-     "The energy levels hold up to 2, 8, 18… electrons."
+     "The energy levels hold up to 2, 8, 18… electrons.",
+     "Diagram: an atom with a central nucleus and one or more circular electron shells around it, with electrons on the shells. Labels: nucleus (central mass), electron shell(s) (energy levels), electrons."
     ],
     "tip": "You may be asked to describe the Bohr model and state a limitation, or to compare it with the orbital model. The equation Em − En = hf and the hydrogen spectrum belong to a later subsection, not here."
    },
@@ -7561,7 +7576,8 @@
      "Sand filtration: water passes down through beds of sand on a layer of gravel, and the remaining small particles and flocs are trapped in the spaces between the sand grains.",
      "The filters are cleaned regularly by backwashing, which pumps clean water up through the bed so that the trapped particles are flushed out and the filter does not clog.",
      "Microfiltration forces water through membranes (thin sheets) with very small pores (about 0.1–10 µm), which remove fine particles, bacteria and protozoan parasites (single-celled organisms that cause disease) such as Cryptosporidium.",
-     "Microfiltration does not remove dissolved substances or most viruses, because these are smaller than the pores."
+     "Microfiltration does not remove dissolved substances or most viruses, because these are smaller than the pores.",
+     "Diagram: filtration apparatus, a filter funnel holding filter paper set in a conical flask. Labels: filter funnel, filter paper, conical flask, residue of suspended solids (on the filter paper), filtered water (in the flask)."
     ],
     "tip": "Filtration does not remove dissolved substances, so don't say it does. Chlorination does not remove particles either."
    },
@@ -8229,7 +8245,8 @@
      "Endothermic: the products line is above the reactants line, the arrow points up, ΔH is positive, and the energy difference is taken in from the surroundings.",
      "A second way to model the transfer is a box containing the system, with arrows for heat flowing out to the surroundings (exothermic: the surroundings get warmer) or in from them (endothermic: the surroundings get cooler).",
      "Diagram: two enthalpy level diagrams side by side: combustion of methane (CH₄ + 2O₂ above CO₂ + 2H₂O, ΔH = −890 kJ mol⁻¹, arrow down) and decomposition of calcium carbonate (CaO + CO₂ above CaCO₃, ΔH = +178 kJ mol⁻¹, arrow up).",
-     "Energy profile diagrams, which also show the activation energy (the energy needed to start the reaction) along the reaction pathway, are not needed here. There is more on this in Calculating ΔH and energy profiles."
+     "Energy profile diagrams, which also show the activation energy (the energy needed to start the reaction) along the reaction pathway, are not needed here. There is more on this in Calculating ΔH and energy profiles.",
+     "Diagram: an energy profile for an exothermic reaction, energy against reaction progress, with a peak between the reactant and product levels. Labels: Energy (kJ) on the vertical axis, Reaction progress (path) on the horizontal axis, reactants, products, activated complex (peak), activation energy Eₐ, ΔH."
     ],
     "tip": "When asked to draw an energy diagram, label the vertical axis enthalpy (H), name the reactants and products lines, and draw the ΔH arrow pointing down for exothermic and up for endothermic."
    }
@@ -9456,7 +9473,9 @@
      "Negative ions (anions) move to the positive electrode, the anode, where they lose electrons (oxidation).",
      "The current is carried by electrons in the wires and by moving ions in the electrolyte.",
      "Inert electrodes (ones that do not react), platinum or carbon (graphite), conduct electricity but do not take part in the reaction; they ensure the products come only from the electrolyte.",
-     "Michael Faraday introduced the words electrolysis, electrode, anode, cathode and ion in 1834; electrolysis means breaking up by electricity."
+     "Michael Faraday introduced the words electrolysis, electrode, anode, cathode and ion in 1834; electrolysis means breaking up by electricity.",
+     "Diagram: a rectangular steel electrolytic cell lined with carbon, with graphite anodes hanging down into the cell. Labels: steel cell, graphite cathode (the carbon lining), graphite anode(s), molten alumina and cryolite (electrolyte).",
+     "Diagram: a beaker of copper(II) sulfate solution as the electrolyte, with an impure copper anode (+) and a pure copper cathode (−) connected to a battery or power supply. Labels: beaker, copper(II) sulfate solution (electrolyte), impure copper anode (+), pure copper cathode (−), battery or power supply."
     ],
     "tip": "Use d.c., not a.c. If asked how current is conducted through the electrolyte, say it is carried by moving ions, while electrons carry it in the wires. Platinum or carbon are suitable electrode materials. In electrolysis the cathode is negative and the anode positive, but oxidation is still at the anode."
    },
@@ -10133,7 +10152,8 @@
     "points": [
      "Small molecules are gases that burn easily, so they make fuels.",
      "Unsaturated alkenes (hydrocarbons with a C=C double bond) react readily, so they make feedstocks for plastics.",
-     "Large molecules are viscous (thick and slow-flowing) or solid, so they make lubricants, waxes and bitumen."
+     "Large molecules are viscous (thick and slow-flowing) or solid, so they make lubricants, waxes and bitumen.",
+     "Diagram: structural formulae of the isomers but-1-ene (CH₂=CH–CH₂–CH₃), but-2-ene (CH₃–CH=CH–CH₃) and 2-methylprop-1-ene (CH₂=C(CH₃)–CH₃), with the C=C double bond marked. Labels: but-1-ene, but-2-ene, 2-methylprop-1-ene, C=C double bond."
     ],
     "tip": "When asked to explain why a hydrocarbon suits a use, link the use to its structure: the C=C double bond makes ethene reactive, so it can be polymerised to poly(ethene). Propane and butane are easily liquefied under pressure, so they are portable in cylinders."
    },
@@ -10437,7 +10457,8 @@
      "Acidified potassium manganate(VII): add a few drops of dilute KMnO₄ acidified with dilute sulfuric acid, stopper and shake; the purple colour disappears.",
      "In the manganate(VII) test the alkene is oxidised (it is attacked by the oxidising agent), and MnO₄⁻ is reduced (gains electrons) to almost colourless Mn²⁺, which is why the purple fades.",
      "Both decolourisations are positive tests for unsaturation, meaning a C=C or C≡C bond is present.",
-     "Control: repeat both tests with a saturated hydrocarbon, e.g. a few drops of cyclohexane or methane from the gas tap; there is no rapid colour change, so the decolourisation is due to the double bond."
+     "Control: repeat both tests with a saturated hydrocarbon, e.g. a few drops of cyclohexane or methane from the gas tap; there is no rapid colour change, so the decolourisation is due to the double bond.",
+     "Diagram: structural formula of ethene, H₂C=CH₂, with the C=C double bond shown clearly. Labels: ethene, C=C double bond."
     ],
     "tip": "Bromine water goes from orange to colourless, not clear: clear means transparent and can still be coloured. Exams ask you to describe a test for unsaturation, give the colour change, and say what it shows about the structure of ethene (a double bond)."
    },
@@ -12942,7 +12963,8 @@
      "Ethene and hydrogen chloride: CH₂=CH₂ + HCl → CH₃CH₂Cl, giving chloroethane.",
      "Ethene and water: CH₂=CH₂ + H₂O → CH₃CH₂OH, giving ethanol; this is the industrial route to ethanol.",
      "Ethene and hydrogen with a nickel catalyst (a substance that speeds up the reaction without being used up): CH₂=CH₂ + H₂ → CH₃CH₃, giving ethane; this is hydrogenation.",
-     "Addition polymerisation, e.g. ethene to poly(ethene), is a series of addition reactions, because each monomer (small molecule) adds on to the growing chain. It is taught in full later in this subsection."
+     "Addition polymerisation, e.g. ethene to poly(ethene), is a series of addition reactions, because each monomer (small molecule) adds on to the growing chain. It is taught in full later in this subsection.",
+     "Diagram: curly-arrow steps for the electrophilic addition of HCl to ethene. Labels: electron-rich C=C double bond, polarised Hδ⁺–Clδ⁻, curly arrow from the pi electrons to H⁺, H⁺ and Cl⁻ ions, carbocation (carbonium ion) intermediate."
     ],
     "tip": "Define addition as atoms adding across a multiple bond to give one product, not as 'adding a reagent'. Alkanes do not undergo addition; alkenes do. You may be asked to name the reaction type for ethene + bromine."
    },
@@ -13938,7 +13960,8 @@
      "The H–Cl bond is already polar, Hδ⁺–Clδ⁻, because chlorine is more electronegative (it pulls the shared electrons towards itself), so no dipole needs to be induced.",
      "Step 1: the pi electrons of C=C form a bond to the Hδ⁺ atom, and the H–Cl bond breaks heterolytically, giving Cl⁻ and the carbocation CH₃CH₂⁺. Draw a curved arrow from the pi bond to H, and one from the H–Cl bond to Cl.",
      "Step 2: Cl⁻ bonds to the positive carbon, giving chloroethane. Draw a curved arrow from a lone pair on Cl⁻ to C⁺.",
-     "Evidence that the H–X bond breaks in the mechanism: the rate of addition to ethene increases in the order HF < HCl < HBr < HI, the order in which the H–X bond gets weaker."
+     "Evidence that the H–X bond breaks in the mechanism: the rate of addition to ethene increases in the order HF < HCl < HBr < HI, the order in which the H–X bond gets weaker.",
+     "Diagram: curly-arrow steps for the ionic addition of HCl to ethene, through a carbocation. Labels: C=C double bond, polar Hδ⁺–Clδ⁻, curly arrow from the pi electrons to H⁺, carbocation intermediate, Cl⁻ ion, product chloroethane (CH₃CH₂Cl)."
     ],
     "tip": "You may be asked to describe the ionic addition of HCl to ethene. Show both curved arrows in step 1, and remember the H–Cl bond is already polar."
    },
@@ -15405,7 +15428,8 @@
      "Hund's rule: when filling orbitals of equal energy, such as the three 2p orbitals, electrons occupy them singly with parallel spins before any pairing occurs.",
      "Orbital (box) diagrams show one box per orbital, with arrows for electrons.",
      "Nitrogen: 1s ↑↓; 2s ↑↓; 2p ↑ ↑ ↑, giving three unpaired electrons (electrons alone in an orbital).",
-     "Oxygen: 1s ↑↓; 2s ↑↓; 2p ↑↓ ↑ ↑, giving two unpaired electrons, because its fourth 2p electron has to pair up with one already in an orbital."
+     "Oxygen: 1s ↑↓; 2s ↑↓; 2p ↑↓ ↑ ↑, giving two unpaired electrons, because its fourth 2p electron has to pair up with one already in an orbital.",
+     "Diagram: an orbital (box) diagram of ground-state sulfur showing the 1s, 2s, 2p, 3s and 3p orbitals, each a box with electron arrows. Labels: 1s, 2s, 2p, 3s, 3p, 3pₓ, 3p_y, 3p_z, paired electrons (↑↓), unpaired electrons (↑)."
     ],
     "tip": "You may be asked to state Hund's rule or the Pauli principle, and to give the number of unpaired electrons in an atom. For nitrogen it is three."
    },
@@ -16614,7 +16638,8 @@
     "points": [
      "A polar molecule has a permanent dipole: a δ+ end and a δ− end, which arises from polar bonds. There is more on this in “Electronegativity and bond type”.",
      "Dipole–dipole forces are attractions between the δ+ end of one polar molecule and the δ− end of a neighbouring one, for example between HCl molecules (Hδ+–Clδ−).",
-     "Dipole–dipole forces are stronger than London dispersion forces between molecules of similar size, because the charged ends are permanent."
+     "Dipole–dipole forces are stronger than London dispersion forces between molecules of similar size, because the charged ends are permanent.",
+     "Diagram: two NF₃ molecules side by side, each pyramidal, with a dotted line showing the attraction between one molecule's δ+ nitrogen end and the neighbour's δ− fluorine end. Labels: δ+ N, δ− F, dotted line, dipole–dipole attraction, NF₃ molecule."
     ],
     "tip": "Dipole moments are not required, so don't define or calculate them."
    },

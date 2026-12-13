@@ -148,7 +148,8 @@
         "To read the frequency from an oscilloscope trace, find the period T, the time for one complete wave. Read it along the time axis using the time-base setting (time per division). Then f = 1/T.",
         "More waves across the screen at the same time-base setting means a higher frequency and a higher pitch.",
         "Worked example (sample data): one complete wave takes 4.0 divisions with the time-base at 2.0 ms per division. T = 4.0 × 2.0 ms = 8.0 ms = 0.0080 s, f = 1/0.0080 = 125 Hz, and λ = c/f = 340/125 = 2.7 m.",
-        "Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m."
+        "Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m.",
+        "Diagram: a long glass resonance tube standing in a water trough with a vibrating tuning fork over its open end, and a closed pipe showing the first harmonic. Labels: resonance tube, water trough, tuning fork, signal generator, metre stick, closed end, open end, node, antinode, λ/4."
       ],
       "tip": "Pitch is frequency and loudness is amplitude. A high-pitched sound is not necessarily loud, and changing the frequency does not change the loudness. Convert the time to seconds before using f = 1/T."
     },

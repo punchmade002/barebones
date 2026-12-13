@@ -1602,7 +1602,8 @@
      "A gene carries the information to make one protein, although some genes code instead for RNA molecules that are used directly, such as ribosomal RNA and transfer RNA. So not every gene codes for a protein.",
      "Through the protein it codes for, a gene controls a trait (a characteristic of the organism). The gene is copied and passed to daughter cells in division and to offspring in gametes (sex cells).",
      "Humans have about 20,000 protein-coding genes spread across the 23 kinds of chromosome; each chromosome carries hundreds to thousands of genes.",
-     "Because homologous chromosomes carry the same genes, a body cell has two copies of each autosomal gene. These may be the same or different versions, called alleles. There is more on this in Key concepts of information transfer."
+     "Because homologous chromosomes carry the same genes, a body cell has two copies of each autosomal gene. These may be the same or different versions, called alleles. There is more on this in Key concepts of information transfer.",
+     "Diagram: two diagrams, one per parent, each with two pairs of homologous chromosomes drawn the same way in both parents. Labels: parent 1 (FFDD), colour gene pair, shape gene pair, locus, alleles at matching loci."
     ],
     "tip": "Define a locus as the fixed position of a gene on a chromosome, and explain the role of a gene in three parts: it codes for a protein, controls a trait, and is passed on in division and gametes."
    },
@@ -1790,7 +1791,8 @@
      "Write the allele as a superscript on the X, and the Y with no allele, because the Y has no matching allele for these genes.",
      "Colour blindness: Xᴮ = normal colour vision, Xᵇ = colour blind. Haemophilia: Xᴴ = normal clotting, Xʰ = haemophilia.",
      "Colour-blindness genotypes: female XᴮXᴮ (normal), XᴮXᵇ (carrier), XᵇXᵇ (colour blind); male XᴮY (normal), XᵇY (colour blind).",
-     "Use the letters a question gives."
+     "Use the letters a question gives.",
+     "Diagram: one pair of sex chromosomes for each parent, showing alleles at the same locus on the X. Labels: Female (heterozygous carrier), Male (non-sufferer), X chromosome with N, X chromosome with n, smaller Y chromosome with no allele, locus."
     ],
     "tip": "Write the Y with no allele (XᵇY, not XᵇYᵇ), and never call a male a carrier of an X-linked trait."
    },
@@ -3188,7 +3190,8 @@
      "Parents' genotypes: RRYY × rryy, so each parent is homozygous for both genes.",
      "Gametes: RY × ry, because each parent has only one type of gamete.",
      "F1 genotype: all RrYy, as every offspring gets one dominant and one recessive allele of each gene.",
-     "F1 phenotype: all round yellow (both dominant traits), because the dominant alleles hide the recessive ones."
+     "F1 phenotype: all round yellow (both dominant traits), because the dominant alleles hide the recessive ones.",
+     "Diagram: one diagram per parent, each with two pairs of homologous chromosomes drawn the same way in both parents. Labels: colour gene pair, shape gene pair, locus, alleles at matching loci, parent 1 (FFDD)."
     ],
     "tip": "Set out each cross in order: parents' phenotypes, parents' genotypes, gametes, offspring genotypes, offspring phenotypes."
    },
@@ -4323,7 +4326,8 @@
      "Lactose intolerance: many adults make little lactase, the enzyme that digests lactose (milk sugar), so undigested lactose passes to the large intestine, where bacteria ferment it, causing bloating, wind, cramps and diarrhoea.",
      "Lactose-free milk is made using lactase, which digests the lactose in the milk before it is drunk.",
      "Phenylketonuria (PKU): an inherited lack of the enzyme that converts the amino acid phenylalanine into another amino acid (tyrosine), so phenylalanine builds up in the blood and damages the developing brain.",
-     "PKU is detected by the heel-prick test given to newborn babies in Ireland, and is controlled by a diet low in phenylalanine."
+     "PKU is detected by the heel-prick test given to newborn babies in Ireland, and is controlled by a diet low in phenylalanine.",
+     "Diagram: a dashed line on the rate graph, lying on or very close to the x-axis. Labels: dashed line, x-axis (light intensity or CO₂ concentration), rate of photosynthesis, 60 °C (enzymes denatured, little or no photosynthesis)."
     ],
     "tip": "You only need to know that some poisons block an enzyme. Types of inhibition (competitive and non-competitive) and enzyme kinetics are not on the specification."
    }
@@ -6688,7 +6692,9 @@
      "Mitosis for asexual reproduction: some multicellular organisms, including many plants, also reproduce asexually by mitosis, producing clones of the parent. Methods of asexual reproduction in plants are not on the specification.",
      "Meiosis for sexual reproduction takes place only in the reproductive organs. In humans it happens in the testes (forming sperm) and the ovaries (forming eggs). There is more on how human gametes form in 'Gametes and fertilisation'. In flowering plants it happens in the anthers and the ovules, leading to the pollen grains and the egg cell.",
      "Because body cells are made by mitosis and gametes by meiosis, a change to the DNA of a body cell, such as a skin cell, is not passed to offspring. A change in a cell that gives rise to gametes can be.",
-     "There is more on this in 'Mutations', which is Higher Level only."
+     "There is more on this in 'Mutations', which is Higher Level only.",
+     "Diagram: long narrow L.S. of a root with a rounded tip at the bottom. Labels: root cap, meristematic region (dividing cells), region of root hairs, root hairs, xylem/vascular core.",
+     "Diagram: bread mould sporangiophore. Labels: sporangiophore, sporangium (labelled M, the spore case at the top where spores are formed)."
     ],
     "tip": "Exams ask for a function of mitosis in multicellular organisms (growth, repair or replacement) and where meiosis happens in humans or plants. Name the testes and ovaries, or the anthers and ovules, not 'the reproductive system'. Meiosis never happens in body cells."
    },
@@ -7957,7 +7963,8 @@
      "Bone is a living connective tissue, which means a tissue that supports and holds the body together.",
      "Bone cells lie in a hard matrix (the material around the cells) of calcium phosphate, which gives bone its hardness and resists compression (being squashed).",
      "Collagen fibres in the matrix give bone some flexibility and resist bending and snapping, so bone is not brittle like chalk.",
-     "Bone has a blood supply and nerves, can grow and repair itself, and changes shape slowly in response to the forces put on it."
+     "Bone has a blood supply and nerves, can grow and repair itself, and changes shape slowly in response to the forces put on it.",
+     "Diagram: long bone in longitudinal section. Labels: compact bone (shaft wall), spongy bone (ends), bone marrow (central cavity of shaft and within spongy bone)."
     ]
    },
    {
@@ -8868,7 +8875,8 @@
     "h": "Reflexes controlled by the brain",
     "points": [
      "Some reflexes are controlled by the brain rather than the spinal cord.",
-     "Examples are blinking, coughing, sneezing and the pupil narrowing in bright light."
+     "Examples are blinking, coughing, sneezing and the pupil narrowing in bright light.",
+     "Diagram: front of the eye, drawn in bright light. Labels: iris (coloured ring), pupil (small, dark, central)."
     ]
    }
   ],
@@ -10137,7 +10145,8 @@
      "Bar chart: used when the independent variable is categoric or discrete, e.g. the number of a species in three habitats. Bars are separate and of equal width, because the categories are distinct groups.",
      "Histogram: shows the frequency (how many) of a continuous variable divided into classes, e.g. the number of students in each height range. Bars touch, because the classes run on from one to the next.",
      "Scatter graph: used to look for a correlation (a link) between two measured variables, e.g. light intensity and the number of a plant species in quadrats.",
-     "Pie chart: shows proportions of a whole, e.g. the percentage of each blood group in a class."
+     "Pie chart: shows proportions of a whole, e.g. the percentage of each blood group in a class.",
+     "Diagram: bar chart of pulse rate at rest, in moderate exercise and in intense exercise, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis pulse rate (beats per minute) on an even scale starting at zero; the horizontal axis naming each exercise level; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Bar chart versus histogram is a common trap: bars are separate for categories and touch for continuous classes."
    },
@@ -10414,7 +10423,8 @@
      "A labelled diagram shows apparatus or a structure. A flow chart shows the steps of a method or process in order. A photograph records a result, e.g. a colour change or colonies on an agar plate (the jelly on which microbes are grown).",
      "A diagram of apparatus is drawn in two dimensions as a cross-section (as if the apparatus were cut through), in pencil. Ruled label lines touch the part labelled and do not cross, so each label is clearly linked to one part.",
      "Biological drawings use clear single lines with no shading, labels to the side, and a title with magnification or scale where relevant, so that the size of the real structure can be worked out.",
-     "Every table, graph and figure has a title or caption and is referred to in the text, so the reader knows what it shows and when to look at it."
+     "Every table, graph and figure has a title or caption and is referred to in the text, so the reader knows what it shows and when to look at it.",
+     "Diagram: bar chart, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "When asked to choose a representation, say what it shows best (exact values, trend, apparatus, steps or a record of a result) and tie that to the audience. In drawings, use single clean lines, ruled label lines that touch the part and do not cross, and a title, because these are the conventions for biological drawings."
    },
@@ -11229,7 +11239,8 @@
     "h": "Worked example: water balance (hormonal)",
     "points": [
      "The hypothalamus detects the water concentration of the blood, and the pituitary adjusts the release of ADH (antidiuretic hormone).",
-     "ADH changes how much water the kidneys reabsorb (take back into the blood): when the blood is short of water, more ADH is released, so more water is reabsorbed and less is lost in urine. There is more on this in The Urinary System."
+     "ADH changes how much water the kidneys reabsorb (take back into the blood): when the blood is short of water, more ADH is released, so more water is reabsorbed and less is lost in urine. There is more on this in The Urinary System.",
+     "Diagram: copy graph Y, then continue the line so it falls and levels off at the level it started at. Labels: graph Y line, continued falling line, ADH level (decreasing), levelling-off level."
     ]
    },
    {
@@ -17081,7 +17092,8 @@
      "4. The collecting ducts become less permeable to water, because fewer water channels are present in their walls.",
      "5. Less water is reabsorbed, so more stays in the duct.",
      "6. A large volume of dilute, pale urine is produced.",
-     "7. The blood's water concentration falls back to normal and ADH release returns to its usual level."
+     "7. The blood's water concentration falls back to normal and ADH release returns to its usual level.",
+     "Diagram: copy graph Y, then continue the line so it falls and levels off at the level it started at. Labels: graph Y line, continued falling line, ADH level (decreasing), levelling-off level."
     ],
     "tip": "ADH is released when the blood is too concentrated (short of water), not when there is too much water. Less ADH gives more, paler urine."
    },
@@ -19036,7 +19048,8 @@
      "The pulse rises during exercise and falls gradually afterwards. The time taken to return to the resting rate, the recovery time, is shorter in fitter people.",
      "Fitter people also tend to have a lower resting pulse, because each beat pumps more blood.",
      "Independent variable (the one you change): activity level (rest, or after exercise). Dependent variable (the one you measure): pulse rate in beats per minute.",
-     "Controlled variables (kept the same): the type, duration and intensity of the exercise, the same person, the same counting method and the same posture."
+     "Controlled variables (kept the same): the type, duration and intensity of the exercise, the same person, the same counting method and the same posture.",
+     "Diagram: bar chart of pulse rate at rest, in moderate exercise and in intense exercise, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis pulse rate (beats per minute) on an even scale starting at zero; the horizontal axis naming each exercise level; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "For the effect of exercise on pulse rate, give the rise during exercise and the gradual fall afterwards, and name the independent and dependent variables correctly."
    },
@@ -20158,7 +20171,8 @@
      "Xylem and phloem, the two transport tissues, link the roots and the leaves, so that each end gets what it cannot make or collect for itself.",
      "The root system, everything below ground, anchors the plant, absorbs water and minerals through root hairs, and often stores food, e.g. the swollen root of a carrot.",
      "The shoot system (stem, leaves, buds and flowers) holds the leaves up to the light, carries out photosynthesis and gas exchange, transports materials between roots and leaves, and reproduces.",
-     "The two systems are joined by continuous vascular tissue (the transport tissue): the xylem and phloem of the root run up through the stem and branch out into every leaf as the veins, giving an unbroken pipeline from root hair to leaf cell."
+     "The two systems are joined by continuous vascular tissue (the transport tissue): the xylem and phloem of the root run up through the stem and branch out into every leaf as the veins, giving an unbroken pipeline from root hair to leaf cell.",
+     "Diagram: whole plant with roots below ground, a stem above, and leaves attached to the stem. Labels: root (below ground), stem, leaf."
     ],
     "tip": "Remember that xylem carries water and minerals, never sugar, while phloem carries sucrose. Keep the two jobs apart from the start."
    },
@@ -20230,7 +20244,8 @@
      "The root cortex is a wide zone of ground tissue made of large, thin-walled, loosely packed living cells with air spaces between them. Water and minerals pass across it from the root hairs to the xylem, and it stores food, often as starch.",
      "The air spaces in the cortex let oxygen from the soil air reach the cells for respiration. The innermost single layer of the cortex, the endodermis, surrounds the vascular tissue and controls what passes into the xylem.",
      "In the centre of the root the xylem forms a star or X shape, with the phloem in groups between its arms. This central core resists the pulling forces on a root as the shoot is blown about, as the core of a rope does.",
-     "Diagram: a transverse section (a slice across) of a young root of a broad-leaved (dicotyledonous) plant, labelled epidermis (dermal tissue), root hair, cortex (ground tissue), endodermis, xylem and phloem (vascular tissue); label the three tissue types by name as well as the structures."
+     "Diagram: a transverse section (a slice across) of a young root of a broad-leaved (dicotyledonous) plant, labelled epidermis (dermal tissue), root hair, cortex (ground tissue), endodermis, xylem and phloem (vascular tissue); label the three tissue types by name as well as the structures.",
+     "Diagram: long narrow L.S. of a root with a rounded tip at the bottom. Labels: root cap, meristematic region (dividing cells), region of root hairs, root hairs, xylem/vascular core."
     ],
     "tip": "Root hairs are extensions of single epidermal cells, not separate cells and not tiny roots; they have no cuticle and no chloroplasts. Exams ask you to relate a root hair's structure to its function: large surface area, thin wall, concentrated sap, mitochondria."
    },
@@ -22481,7 +22496,8 @@
     "points": [
      "Predator and prey populations rise and fall in linked cycles, with the predator peak following the prey peak. More prey gives more food for predators, so predators increase; then the prey decrease, the predators starve and decrease, and the prey recover.",
      "Classic example: the snowshoe hare and the lynx in Canada, from fur-trade records (Hudson's Bay Company) kept over many decades. An Irish link is fox and rabbit numbers.",
-     "Diagram: (a) a curve that plateaus at K1 and, after a habitat change, falls to a lower plateau K2, labelled “habitat loss lowers carrying capacity”; (b) linked predator and prey curves, with the predator curve lower and lagging behind the prey curve."
+     "Diagram: (a) a curve that plateaus at K1 and, after a habitat change, falls to a lower plateau K2, labelled “habitat loss lowers carrying capacity”; (b) linked predator and prey curves, with the predator curve lower and lagging behind the prey curve.",
+     "Diagram: population size against time, with two repeating wave curves, one solid and one dashed, the predator curve lower and peaking after the prey curve. Labels: time (x-axis), population size (number of individuals, y-axis), prey curve, predator curve, time lag between peaks."
     ],
     "tip": "Exams ask you to interpret predator–prey graphs. Identify which curve is the predator: it is the lower one, and its peak comes after the prey peak."
    },
@@ -22600,7 +22616,8 @@
      "Irish examples, one per ecosystem. Grassland: grass → rabbit → fox. Hedgerow or woodland: oak leaves → caterpillar → blue tit → sparrowhawk. Rocky shore: seaweed → periwinkle → crab → herring gull.",
      "Two more Irish examples. Freshwater: phytoplankton → water flea → minnow → heron (or pike). Sea: phytoplankton → zooplankton → herring → seal.",
      "Grazing food chains start with living producers. Detritus (decomposer) food chains start with dead organic matter, e.g. dead leaves → earthworm → blackbird. Much of the energy in a woodland passes through detritus chains.",
-     "Food chains rarely have more than four or five trophic levels, because so much energy is lost at each level that too little is left to support a further level."
+     "Food chains rarely have more than four or five trophic levels, because so much energy is lost at each level that too little is left to support a further level.",
+     "Diagram: a pyramid of numbers as four centred horizontal bars, one per trophic level, producers at the bottom. Labels: producers, primary consumers, secondary consumers, tertiary consumers."
     ],
     "tip": "Arrows point to the eater, in the direction of energy flow, not from predator to prey. Producers are trophic level 1, not 0, and decomposers are not given a trophic level number. If asked why chains are short, say that energy is lost at each level."
    },
@@ -23078,7 +23095,8 @@
      "Use a fixed number of sweeps (for example ten) in each area so that catches can be compared.",
      "A sweep net doesn’t work in wet grass, which soaks the bag and damages the animals.",
      "A beating tray is a white sheet or tray (or an upturned umbrella) held under a branch of a hedge, shrub or tree at the grassland edge. The branch is struck sharply with a stick a set number of times.",
-     "Animals living on the branch fall onto the tray, where they are easy to see against the white. A beating tray catches caterpillars, beetles, spiders, ladybirds and shield bugs, which are then collected with a pooter."
+     "Animals living on the branch fall onto the tray, where they are easy to see against the white. A beating tray catches caterpillars, beetles, spiders, ladybirds and shield bugs, which are then collected with a pooter.",
+     "Diagram: a sweep net, a strong net with a fine cloth bag on a stout frame (hoop) with a handle. Labels: net bag, frame (hoop), handle."
     ]
    },
    {
@@ -23383,7 +23401,8 @@
      "Worked example (sample data): the 10-pin frame was placed at 10 random points, so 100 pins were lowered; grass was touched by 72 pins and white clover by 23.",
      "Grass cover = 72 ÷ 100 × 100 = 72%; clover cover = 23%.",
      "The total cover of all species in a quadrat can be more than 100%, because plants overlap in layers (for example clover leaves above grass).",
-     "Percentage cover estimated by eye is subjective. The grid and point methods are more objective, and the point method is the most objective because a pin either touches or doesn't."
+     "Percentage cover estimated by eye is subjective. The grid and point methods are more objective, and the point method is the most objective because a pin either touches or doesn't.",
+     "Diagram: a bar chart, drawn from the data the question gives. Labels: a title saying what the data shows and when; the vertical axis with the quantity and unit on an even scale starting at zero; the horizontal axis naming each category; bars of equal width with equal gaps, each reaching its value."
     ],
     "tip": "Total percentage cover can exceed 100%, so don't 'correct' it. In a calculation, check whether you divide by the number of pins (point method) or take a mean over quadrats (grid method)."
    },
@@ -24438,7 +24457,8 @@
     "points": [
      "Yeasts are single-celled fungi, e.g. Saccharomyces cerevisiae (baker's and brewer's yeast), which are oval cells.",
      "Yeasts reproduce asexually by budding: a small outgrowth grows from the parent cell, the nucleus divides by mitosis (copying itself to give two identical nuclei), and the bud separates as a new cell.",
-     "Yeast can respire aerobically or ferment sugar to ethanol and CO₂, which is why it is used in baking and brewing."
+     "Yeast can respire aerobically or ferment sugar to ethanol and CO₂, which is why it is used in baking and brewing.",
+     "Diagram: a single oval yeast cell with a smaller bud attached as an outgrowth on its side, with a nucleus inside the parent cell. Labels: yeast (parent) cell, nucleus, bud."
     ]
    },
    {
@@ -28887,7 +28907,8 @@
      "Vascular tissue carries materials around the plant: xylem carries water and minerals; phloem carries food.",
      "Ground tissue makes up the bulk of the plant, carrying out photosynthesis and storage, e.g. the mesophyll (the inner tissue) of a leaf.",
      "Meristematic tissue consists of dividing cells at root and shoot tips, where growth happens, so new cells for growth are made there.",
-     "A leaf contains dermal, ground and vascular tissue, which shows that an organ is made of several tissue types. Plant organs are root, stem, leaf and flower."
+     "A leaf contains dermal, ground and vascular tissue, which shows that an organ is made of several tissue types. Plant organs are root, stem, leaf and flower.",
+     "Diagram: a whole plant with roots below the ground, a stem above, and leaves attached to the stem. Labels: root (below ground), stem, leaf."
     ],
     "tip": "Exams ask you to name the plant tissue types (dermal, vascular, ground) and say where each is found, for example vascular tissue is xylem and phloem and ground tissue includes leaf mesophyll."
    },
@@ -29732,7 +29753,8 @@
      "The image is inverted, meaning upside down and reversed left to right. This means moving the slide to the left moves the image to the right.",
      "At higher magnification the field of view is smaller and the image is dimmer, so more light is needed.",
      "At high power the objective is very close to the slide, which is why the coarse focus must not be used: it could crash the lens into the slide.",
-     "Never use a mirror to reflect direct sunlight into the microscope, as it can damage the eye."
+     "Never use a mirror to reflect direct sunlight into the microscope, as it can damage the eye.",
+     "Diagram: a transverse section of a plant stem as a round outline, with a title. Labels: epidermis (with cuticle), cortex, pith, vascular bundle, phloem (outside), xylem (inside)."
     ]
    },
    {
@@ -30134,7 +30156,8 @@
      "In cheek cells the nucleus is small, central and stained dark blue, and the cytoplasm stains pale blue. There is no large vacuole and no chloroplasts.",
      "Unstained controls: the cells are almost transparent. The onion cell walls are faintly visible but the nucleus is hard to see, and the cheek cells are barely visible. So stains make the nucleus and cytoplasm visible by adding contrast.",
      "Structures the light microscope cannot show: ribosomes, the internal detail of mitochondria, and nuclear pores. Mitochondria are too small to see clearly at ×400.",
-     "Diagram: pencil drawings of (i) a few onion epidermis cells labelled cell wall, cell membrane (pressed against the wall), cytoplasm, vacuole and nucleus, and (ii) two or three cheek cells labelled cell membrane, cytoplasm and nucleus, each with the total magnification (e.g. ×400) written beside it."
+     "Diagram: pencil drawings of (i) a few onion epidermis cells labelled cell wall, cell membrane (pressed against the wall), cytoplasm, vacuole and nucleus, and (ii) two or three cheek cells labelled cell membrane, cytoplasm and nucleus, each with the total magnification (e.g. ×400) written beside it.",
+     "Diagram: a circular transverse section of a stem, drawn in pencil, with the magnification written beside it. Labels: epidermis (with cuticle), cortex, ring of vascular bundles, phloem, xylem, pith."
     ],
     "tip": "A common question is to name a structure seen in plant cells but not in animal cells: the cell wall, the large vacuole or chloroplasts. Do not say onion cells show chloroplasts, or that cheek cells show a cell wall or vacuole. Iodine stains the onion nucleus yellow-brown, not blue-black. When you draw, include the total magnification."
    },
