@@ -23,7 +23,7 @@ Run it with `deno test -A tests/lessons.test.cjs`.
 - `DESIGN.md`: the look.
 
 **The worked example of every stage:**
-- `drafts/lessons/biology/` (`01-candidates.md`, `02-outline.md`, `visuals-preview.html`);
+- `drafts/lessons/biology/` (`01-candidates-v1.md`, `02-outline.md`, `visuals-preview.html`);
 - `lessons/biology-osmosis*.js`.
 
 ## 1. What a lesson is

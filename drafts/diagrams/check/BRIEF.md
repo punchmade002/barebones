@@ -29,6 +29,13 @@ anatomy, so look twice before passing one.
 5. **Against the cue and context**: nothing contradicts the notes beside it; everything the cue asks for
    is there.
 
+6. **Physics and logic of what is drawn**: trace rays, forces, currents and flows yourself. Do mirrors and
+   lenses send light where they should? Does an arrow that says "matches" or "equals" point to the item that
+   really matches? Do numbers or labels on the picture agree with each other?
+7. **Facts not in the notes**: if the picture states a value, equation or name that the context does not
+   give, check it against what you know; if it is wrong it is **wrong**, if it is right but unsupported say
+   so in `differences`.
+
 Do not mark down style, colour, neatness or simplification that a textbook schematic would also use.
 
 ## Verdicts
