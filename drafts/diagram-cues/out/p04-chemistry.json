@@ -1,1 +1,77 @@
-[{"id":"chem1-s3","block":8,"cue":"Diagram: two hazard warning symbols, each a black drawing on an orange square: corrosive (liquid spilling from a test tube onto a hand and a surface) and oxidising (a flame above a circle). Labels: corrosive symbol, oxidising symbol, test tube, liquid, hand, surface, flame, circle."},{"id":"chem1-s4","block":5,"cue":"Diagram: a graph of the dependent variable against the independent variable, scaled to fill the grid, with points plotted and a smooth curve through them. Labels: x-axis (independent variable, with unit), y-axis (dependent variable, with unit), axis scales, plotted points, smooth curve, origin (0, 0)."},{"id":"chem11-s1","block":0,"cue":"Diagram: a corrosive hazard symbol, a black drawing of liquid being poured from a test tube onto a hand and a metal object. Labels: corrosive symbol, test tube, liquid, hand, metal object."},{"id":"chem11-s1","block":8,"cue":"Diagram: a reaction flask with a gas delivery tube leading from it, its open end under the surface of limewater in a container. Labels: reaction flask, delivery tube, limewater, container, mouth of the tube under the surface of the liquid."},{"id":"chem12-s1","block":6,"cue":"Diagram: a titration curve of pH against volume of NaOH added, rising through pH 7 and then a steep, almost vertical rise at the equivalence point. Labels: pH (vertical axis, 0 to 14), volume of NaOH added (cm³, horizontal axis, 0 to 40), smooth curve, equivalence point, steep vertical section."},{"id":"chem12-s1","block":5,"cue":"Diagram: a close view of a burette with the meniscus (curved surface of the liquid) at the mark. Labels: burette, graduation mark, meniscus, bottom of the meniscus (read the volume here)."},{"id":"chem17-s1","block":8,"cue":"Diagram: a graph of rate of reaction against concentration of sodium thiosulfate, a straight line through the origin. Labels: x-axis concentration of sodium thiosulfate (M), scale 0 to 0.10; y-axis rate = 1/time (min⁻¹), scale 0 to 0.80; plotted points; straight line through the origin."},{"id":"chem17-s2","block":1,"cue":"Diagram: a graph of volume of gas against time, a smooth curve steep at first and levelling off. Labels: y-axis volume of gas (cm³), scale; x-axis time (min), scale; plotted points; smooth curve; steep initial part (faster rate); levelling-off part (final volume)."},{"id":"chem17-s2","block":9,"cue":"Diagram: a graph of rate (1/time) against concentration of sodium thiosulfate, with points plotted and a line through them. Labels: x-axis concentration of sodium thiosulfate (M), scaled to cover 0.04 to 0.20 M; y-axis rate = 1/time (s⁻¹); plotted points; line through the points."},{"id":"chem17-s3","block":1,"cue":"Diagram: a conical flask of hydrogen peroxide solution with a test tube of manganese(IV) oxide catalyst standing upright inside, a stopper, and a delivery tube to a graduated gas collection vessel. Labels: conical flask, hydrogen peroxide solution (H₂O₂), test tube, MnO₂ catalyst, stopper, delivery tube, gas collection vessel."},{"id":"chem17-s3","block":10,"cue":"Diagram: an energy profile with two curves on the same axes: the uncatalysed pathway, and a catalysed pathway with a lower peak between the same reactant and product levels. Labels: energy (y-axis), progress of reaction (x-axis), reactants, products, uncatalysed peak, catalysed peak, activation energy (Ea) for each, ΔH."},{"id":"chem17-s3","block":1,"cue":"Diagram: a graph of volume of oxygen against time for the catalysed decomposition of hydrogen peroxide, a smooth curve steep at first and levelling off. Labels: y-axis volume of O₂ (cm³), scale; x-axis time (minutes), scale; plotted points; smooth curve; steep initial part; levelling-off part."},{"id":"chem19-s1","block":4,"cue":"Diagram: a graph of neutral pH against temperature for pure water, with points plotted at each temperature and a smooth curve through them, falling as temperature rises. Labels: x-axis temperature (°C), y-axis pH, scales on both axes, plotted points, smooth curve."},{"id":"chem2-s1","block":0,"cue":"Diagram: a large circle for the positive sphere, with small dots (electrons) scattered inside it like plums in a pudding. Labels: positive sphere (labelled positive), electrons (labelled negative)."},{"id":"chem2-s1","block":2,"cue":"Diagram: an atom with a central nucleus and one or more circular electron shells around it, with electrons on the shells. Labels: nucleus (central mass), electron shell(s) (energy levels), electrons."}]
+[
+ {
+  "id": "chem1-s3",
+  "block": 8,
+  "cue": "Diagram: two hazard warning symbols, each a black drawing on an orange square: corrosive (liquid spilling from a test tube onto a hand and a surface) and oxidising (a flame above a circle). Labels: corrosive symbol, oxidising symbol, test tube, liquid, hand, surface, flame, circle."
+ },
+ {
+  "id": "chem1-s4",
+  "block": 5,
+  "cue": "Diagram: a graph of the dependent variable against the independent variable, scaled to fill the grid, with points plotted and a smooth curve through them. Labels: x-axis (independent variable, with unit), y-axis (dependent variable, with unit), axis scales, plotted points, smooth curve, origin (0, 0)."
+ },
+ {
+  "id": "chem11-s1",
+  "block": 0,
+  "cue": "Diagram: a corrosive hazard symbol, a black drawing of liquid being poured from a test tube onto a hand and a metal object. Labels: corrosive symbol, test tube, liquid, hand, metal object."
+ },
+ {
+  "id": "chem11-s1",
+  "block": 8,
+  "cue": "Diagram: a reaction flask with a gas delivery tube leading from it, its open end under the surface of limewater in a container. Labels: reaction flask, delivery tube, limewater, container, mouth of the tube under the surface of the liquid."
+ },
+ {
+  "id": "chem12-s1",
+  "block": 6,
+  "cue": "Diagram: a titration curve of pH against volume of NaOH added, rising through pH 7 and then a steep, almost vertical rise at the equivalence point. Labels: pH (vertical axis, 0 to 14), volume of NaOH added (cm³, horizontal axis, 0 to 40), smooth curve, equivalence point, steep vertical section."
+ },
+ {
+  "id": "chem12-s1",
+  "block": 5,
+  "cue": "Diagram: a close view of a burette with the meniscus (curved surface of the liquid) at the mark. Labels: burette, graduation mark, meniscus, bottom of the meniscus (read the volume here)."
+ },
+ {
+  "id": "chem17-s1",
+  "block": 8,
+  "cue": "Diagram: a graph of rate of reaction against concentration of sodium thiosulfate, a straight line through the origin. Labels: x-axis concentration of sodium thiosulfate (M), scale 0 to 0.10; y-axis rate = 1/time (min⁻¹), scale 0 to 0.80; plotted points; straight line through the origin."
+ },
+ {
+  "id": "chem17-s2",
+  "block": 1,
+  "cue": "Diagram: a graph of volume of gas against time, a smooth curve steep at first and levelling off. Labels: y-axis volume of gas (cm³), scale; x-axis time (min), scale; plotted points; smooth curve; steep initial part (faster rate); levelling-off part (final volume)."
+ },
+ {
+  "id": "chem17-s2",
+  "block": 9,
+  "cue": "Diagram: a graph of rate (1/time) against concentration of sodium thiosulfate, with points plotted and a line through them. Labels: x-axis concentration of sodium thiosulfate (M), scaled to cover 0.04 to 0.20 M; y-axis rate = 1/time (s⁻¹); plotted points; line through the points."
+ },
+ {
+  "id": "chem17-s3",
+  "block": 1,
+  "cue": "Diagram: a conical flask of hydrogen peroxide solution with a test tube of manganese(IV) oxide catalyst standing upright inside, a stopper, and a delivery tube to a graduated gas collection vessel. Labels: conical flask, hydrogen peroxide solution (H₂O₂), test tube, MnO₂ catalyst, stopper, delivery tube, gas collection vessel."
+ },
+ {
+  "id": "chem17-s3",
+  "block": 10,
+  "cue": "Diagram: an energy profile with two curves on the same axes: the uncatalysed pathway, and a catalysed pathway with a lower peak between the same reactant and product levels. Labels: energy (y-axis), progress of reaction (x-axis), reactants, products, uncatalysed peak, catalysed peak, activation energy (Ea) for each, ΔH."
+ },
+ {
+  "id": "chem17-s3",
+  "block": 1,
+  "cue": "Diagram: a graph of volume of oxygen against time for the catalysed decomposition of hydrogen peroxide, a smooth curve steep at first and levelling off. Labels: y-axis volume of O₂ (cm³), scale; x-axis time (minutes), scale; plotted points; smooth curve; steep initial part; levelling-off part."
+ },
+ {
+  "id": "chem19-s1",
+  "block": 4,
+  "cue": "Diagram: a graph of neutral pH against temperature for pure water, with points plotted at each temperature and a smooth curve through them, falling as temperature rises. Labels: x-axis temperature (°C), y-axis pH, scales on both axes, plotted points, smooth curve."
+ },
+ {
+  "id": "chem2-s1",
+  "block": 0,
+  "cue": "Diagram: a large circle for the positive sphere, with small dots (electrons) scattered inside it like plums in a pudding. Labels: positive sphere (labelled positive), electrons (labelled negative)."
+ },
+ {
+  "id": "chem2-s1",
+  "block": 2,
+  "cue": "Diagram: an atom with a central nucleus and one or more circular electron shells around it, with electrons on the shells. Labels: nucleus (central mass), electron shell(s) (energy levels), electrons."
+ }
+]

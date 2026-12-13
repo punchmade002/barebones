@@ -1,16 +1,72 @@
 [
-{"id":"phy17-s2","block":5,"cue":"Diagram: a gold-leaf electroscope. Labels: metal cap, two gold leaves, metal case, glass window, insulating stopper."},
-{"id":"phy18-s2","block":1,"cue":"Diagram: a charged conductor with a sharp point. Labels: sharp point, + signs crowded at the point, + signs spread on the flat parts, air ions streaming away from the point, opposite-sign charges in the air attracted to the point."},
-{"id":"phy18-s2","block":2,"cue":"Diagram: a dot for the oil drop, with two arrows of equal length. Labels: oil drop, downward arrow weight W = mg, upward arrow electric force F = Eq."},
-{"id":"phy19-s2","block":0,"cue":"Diagram: a multimeter set to ohms, connected across the two ends of a metal conductor. Labels: multimeter (set to ohms), metal conductor, two ends of the conductor."},
-{"id":"phy19-s3","block":7,"cue":"Diagram: four resistors in a diamond network across a supply. Labels: resistors (two in each branch), cell, switch, galvanometer, top, bottom, left and right corners."},
-{"id":"phy2-s3","block":3,"cue":"Diagram: the ramp set-up and the horizontal track set-up for measuring motion. Labels: ramp, cart at start line, metre stick for displacement s, stopwatch for time t, stop block at bottom of ramp, horizontal track, trolley, string and weights, timing system."},
-{"id":"phy20-s1","block":7,"cue":"Diagram: the diode circuit. Labels: variable d.c. supply, silicon diode, ammeter (in series with the diode), voltmeter (in parallel across the diode only)."},
-{"id":"phy22-s1","block":2,"cue":"Diagram: the Earth with curved magnetic field lines around it, drawn closer together near the poles. Labels: Earth, poles, field lines, arrows showing direction."},
-{"id":"phy22-s2","block":16,"cue":"Diagram: a loudspeaker, with a cylindrical coil in the gap of a permanent magnet and a paper cone attached to the coil. Labels: permanent magnet, coil, paper cone, a.c. input."},
-{"id":"phy23-s2","block":6,"cue":"Diagram: a graph of voltage (V) or current (A) against time (s) showing a sine wave. Labels: vertical axis voltage (V) or current (A), horizontal axis time (s), peak value V₀ or I₀ at the highest point, r.m.s. value V₀/√2 or I₀/√2, period T for one complete cycle."},
-{"id":"phy23-s3","block":1,"cue":"Diagram: a transformer with an a.c. supply to the primary coil and a load across the secondary coil, and a d.c. switch set-up on the same core. Labels: primary coil, secondary coil, iron core, a.c. supply, load, d.c. supply, make-and-break switch, galvanometer."},
-{"id":"phy24-s2","block":1,"cue":"Diagram: electrons leaving a metal surface, with a velocity arrow for each case. Labels: f = f₀ (no arrow), f = 2f₀ (short arrow labelled v), f = 5f₀ at intensity I (longer arrow), f = 5f₀ at intensity 2I (same length as at I)."},
-{"id":"phy25-s1","block":4,"cue":"Diagram: a nucleus at the centre with circular electron orbits around it. Labels: nucleus (protons and neutrons), electron orbits, energy levels."},
-{"id":"phy6-s1","block":8,"cue":"Diagram: a collision set-up and a spring-release explosion set-up on a level runway. Labels: runway, trolley A, trolley B, Velcro pads, compressed spring, photo-gates, timer, metre stick."}
+ {
+  "id": "phy17-s2",
+  "block": 5,
+  "cue": "Diagram: a gold-leaf electroscope. Labels: metal cap, two gold leaves, metal case, glass window, insulating stopper."
+ },
+ {
+  "id": "phy18-s2",
+  "block": 1,
+  "cue": "Diagram: a charged conductor with a sharp point. Labels: sharp point, + signs crowded at the point, + signs spread on the flat parts, air ions streaming away from the point, opposite-sign charges in the air attracted to the point."
+ },
+ {
+  "id": "phy18-s2",
+  "block": 2,
+  "cue": "Diagram: a dot for the oil drop, with two arrows of equal length. Labels: oil drop, downward arrow weight W = mg, upward arrow electric force F = Eq."
+ },
+ {
+  "id": "phy19-s2",
+  "block": 0,
+  "cue": "Diagram: a multimeter set to ohms, connected across the two ends of a metal conductor. Labels: multimeter (set to ohms), metal conductor, two ends of the conductor."
+ },
+ {
+  "id": "phy19-s3",
+  "block": 7,
+  "cue": "Diagram: four resistors in a diamond network across a supply. Labels: resistors (two in each branch), cell, switch, galvanometer, top, bottom, left and right corners."
+ },
+ {
+  "id": "phy2-s3",
+  "block": 3,
+  "cue": "Diagram: the ramp set-up and the horizontal track set-up for measuring motion. Labels: ramp, cart at start line, metre stick for displacement s, stopwatch for time t, stop block at bottom of ramp, horizontal track, trolley, string and weights, timing system."
+ },
+ {
+  "id": "phy20-s1",
+  "block": 7,
+  "cue": "Diagram: the diode circuit. Labels: variable d.c. supply, silicon diode, ammeter (in series with the diode), voltmeter (in parallel across the diode only)."
+ },
+ {
+  "id": "phy22-s1",
+  "block": 2,
+  "cue": "Diagram: the Earth with curved magnetic field lines around it, drawn closer together near the poles. Labels: Earth, poles, field lines, arrows showing direction."
+ },
+ {
+  "id": "phy22-s2",
+  "block": 16,
+  "cue": "Diagram: a loudspeaker, with a cylindrical coil in the gap of a permanent magnet and a paper cone attached to the coil. Labels: permanent magnet, coil, paper cone, a.c. input."
+ },
+ {
+  "id": "phy23-s2",
+  "block": 6,
+  "cue": "Diagram: a graph of voltage (V) or current (A) against time (s) showing a sine wave. Labels: vertical axis voltage (V) or current (A), horizontal axis time (s), peak value V₀ or I₀ at the highest point, r.m.s. value V₀/√2 or I₀/√2, period T for one complete cycle."
+ },
+ {
+  "id": "phy23-s3",
+  "block": 1,
+  "cue": "Diagram: a transformer with an a.c. supply to the primary coil and a load across the secondary coil, and a d.c. switch set-up on the same core. Labels: primary coil, secondary coil, iron core, a.c. supply, load, d.c. supply, make-and-break switch, galvanometer."
+ },
+ {
+  "id": "phy24-s2",
+  "block": 1,
+  "cue": "Diagram: electrons leaving a metal surface, with a velocity arrow for each case. Labels: f = f₀ (no arrow), f = 2f₀ (short arrow labelled v), f = 5f₀ at intensity I (longer arrow), f = 5f₀ at intensity 2I (same length as at I)."
+ },
+ {
+  "id": "phy25-s1",
+  "block": 4,
+  "cue": "Diagram: a nucleus at the centre with circular electron orbits around it. Labels: nucleus (protons and neutrons), electron orbits, energy levels."
+ },
+ {
+  "id": "phy6-s1",
+  "block": 8,
+  "cue": "Diagram: a collision set-up and a spring-release explosion set-up on a level runway. Labels: runway, trolley A, trolley B, Velcro pads, compressed spring, photo-gates, timer, metre stick."
+ }
 ]

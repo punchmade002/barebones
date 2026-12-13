@@ -1,15 +1,72 @@
-[{"id":"phy10-s1","block":5,"cue":"Diagram: a beaker of water heated from below, with a standard thermometer and an uncalibrated thermometer placed in the water side by side. Labels: beaker of water, heat source, standard thermometer, uncalibrated thermometer."},
-{"id":"phy10-s3","block":7,"cue":"Diagram: a polystyrene cup of cool water, with a steam generator connected to the cup by a delivery tube and a thermometer placed in the water. Labels: polystyrene cup, cool water, steam generator, delivery tube, thermometer."},
-{"id":"phy12-s2","block":2,"cue":"Diagram: a glass tube standing upright and open at the top, partly filled with water, with a water reservoir connected to it by rubber tubing, a metre rule beside it, and a vibrating tuning fork held over the open end. Labels: glass tube, air column, water reservoir, rubber tubing, metre rule, tuning fork."},
-{"id":"phy12-s3","block":2,"cue":"Diagram: a vertical tube with a plane mirror at 45 degrees at the top and another plane mirror at the bottom, with the ray from the object reflected down the tube and into the observer's eye. Labels: tube, upper plane mirror, lower plane mirror, incident ray from the object, observer's eye."},
-{"id":"phy12-s3","block":1,"cue":"Diagram: a principal axis with a concave mirror, its focal point F and an object beyond F. Draw two rays from the top of the object, reflected so that they meet at the inverted real image. Labels: principal axis, concave mirror, focal point F, object, reflected rays, inverted real image."},
-{"id":"phy13-s1","block":8,"cue":"Diagram: a long thin glass fibre with a light ray entering one end and zigzagging along it, hitting the inside wall each time at an angle of incidence larger than the critical angle. Labels: core, cladding, angle of incidence, critical angle, normal, reflected ray."},
-{"id":"phy13-s1","block":8,"cue":"Diagram: two plane mirrors at 45 degrees, one at the top and one at the bottom of a tube, with the light path between them. Labels: tube, upper plane mirror, lower plane mirror, 45° angle, incident ray."},
-{"id":"phy13-s2","block":10,"cue":"Diagram: a concave mirror on a bench, with the object and screen in a straight line in front of it, and a ray diagram. Labels: concave mirror, object (crosswire or pin), screen, metre rule, principal axis, focal point F, centre of curvature."},
-{"id":"phy14-s1","block":18,"cue":"Diagram: a central white image with a spectrum of colours on each side of it, with red furthest from the centre and blue diffracted least. Labels: central white image, spectrum on each side, red (furthest from centre), blue (diffracted least)."},
-{"id":"phy14-s1","block":21,"cue":"Diagram: a telescope on a circular arm and a collimator on the opposite side, with a table in the centre. Labels: telescope, collimator, table and scale."},
-{"id":"phy15-s1","block":11,"cue":"Diagram: a long glass resonance tube standing in a water trough with a vibrating tuning fork over its open end, and a closed pipe showing the first harmonic. Labels: resonance tube, water trough, tuning fork, signal generator, metre stick, closed end, open end, node, antinode, λ/4."},
-{"id":"phy15-s3","block":9,"cue":"Diagram: a spectrum with an absorption line shifted towards the red end. Labels: spectrum, absorption line, shifted line, red end, longer wavelength."},
-{"id":"phy16-s1","block":5,"cue":"Diagram: an open pipe showing the first harmonic, with an antinode at each end and a node in the middle. Labels: open pipe, antinode, node, first harmonic."},
-{"id":"phy16-s1","block":11,"cue":"Diagram: two graphs with labelled axes: f (Hz) against 1/l (m⁻¹), with eight plotted points and a best-fit straight line through the origin, and f against √T (√N). Labels: f (Hz), 1/l (m⁻¹), best-fit line through the origin, f, √T (√N)."},
-{"id":"phy17-s1","block":4,"cue":"Diagram: a polythene rod rubbed with a cloth, with minus signs drawn on the rod and the same number of plus signs on the cloth. Labels: polythene rod, cloth, minus signs (negative charge), plus signs (positive charge)."}]
+[
+ {
+  "id": "phy10-s1",
+  "block": 5,
+  "cue": "Diagram: a beaker of water heated from below, with a standard thermometer and an uncalibrated thermometer placed in the water side by side. Labels: beaker of water, heat source, standard thermometer, uncalibrated thermometer."
+ },
+ {
+  "id": "phy12-s2",
+  "block": 2,
+  "cue": "Diagram: a glass tube standing upright and open at the top, partly filled with water, with a water reservoir connected to it by rubber tubing, a metre rule beside it, and a vibrating tuning fork held over the open end. Labels: glass tube, air column, water reservoir, rubber tubing, metre rule, tuning fork."
+ },
+ {
+  "id": "phy12-s3",
+  "block": 2,
+  "cue": "Diagram: a vertical tube with a plane mirror at 45 degrees at the top and another plane mirror at the bottom, with the ray from the object reflected down the tube and into the observer's eye. Labels: tube, upper plane mirror, lower plane mirror, incident ray from the object, observer's eye."
+ },
+ {
+  "id": "phy12-s3",
+  "block": 1,
+  "cue": "Diagram: a principal axis with a concave mirror, its focal point F and an object beyond F. Draw two rays from the top of the object, reflected so that they meet at the inverted real image. Labels: principal axis, concave mirror, focal point F, object, reflected rays, inverted real image."
+ },
+ {
+  "id": "phy13-s1",
+  "block": 8,
+  "cue": "Diagram: a long thin glass fibre with a light ray entering one end and zigzagging along it, hitting the inside wall each time at an angle of incidence larger than the critical angle. Labels: core, cladding, angle of incidence, critical angle, normal, reflected ray."
+ },
+ {
+  "id": "phy13-s1",
+  "block": 8,
+  "cue": "Diagram: two plane mirrors at 45 degrees, one at the top and one at the bottom of a tube, with the light path between them. Labels: tube, upper plane mirror, lower plane mirror, 45° angle, incident ray."
+ },
+ {
+  "id": "phy13-s2",
+  "block": 10,
+  "cue": "Diagram: a concave mirror on a bench, with the object and screen in a straight line in front of it, and a ray diagram. Labels: concave mirror, object (crosswire or pin), screen, metre rule, principal axis, focal point F, centre of curvature."
+ },
+ {
+  "id": "phy14-s1",
+  "block": 18,
+  "cue": "Diagram: a central white image with a spectrum of colours on each side of it, with red furthest from the centre and blue diffracted least. Labels: central white image, spectrum on each side, red (furthest from centre), blue (diffracted least)."
+ },
+ {
+  "id": "phy14-s1",
+  "block": 21,
+  "cue": "Diagram: a telescope on a circular arm and a collimator on the opposite side, with a table in the centre. Labels: telescope, collimator, table and scale."
+ },
+ {
+  "id": "phy15-s1",
+  "block": 11,
+  "cue": "Diagram: a long glass resonance tube standing in a water trough with a vibrating tuning fork over its open end, and a closed pipe showing the first harmonic. Labels: resonance tube, water trough, tuning fork, signal generator, metre stick, closed end, open end, node, antinode, λ/4."
+ },
+ {
+  "id": "phy15-s3",
+  "block": 9,
+  "cue": "Diagram: a spectrum with an absorption line shifted towards the red end. Labels: spectrum, absorption line, shifted line, red end, longer wavelength."
+ },
+ {
+  "id": "phy16-s1",
+  "block": 5,
+  "cue": "Diagram: an open pipe showing the first harmonic, with an antinode at each end and a node in the middle. Labels: open pipe, antinode, node, first harmonic."
+ },
+ {
+  "id": "phy16-s1",
+  "block": 11,
+  "cue": "Diagram: two graphs with labelled axes: f (Hz) against 1/l (m⁻¹), with eight plotted points and a best-fit straight line through the origin, and f against √T (√N). Labels: f (Hz), 1/l (m⁻¹), best-fit line through the origin, f, √T (√N)."
+ },
+ {
+  "id": "phy17-s1",
+  "block": 4,
+  "cue": "Diagram: a polythene rod rubbed with a cloth, with minus signs drawn on the rod and the same number of plus signs on the cloth. Labels: polythene rod, cloth, minus signs (negative charge), plus signs (positive charge)."
+ }
+]
