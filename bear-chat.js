@@ -101,7 +101,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=41"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=42"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -203,6 +203,7 @@
       if (act === "full") setFull(!panel.classList.contains("is-full"));
       if (act === "fresh") { gen++; items = []; queued = []; voiceStop(); lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
+      if (act === "lesson-short" && lesson) { lesson.short = true; lessonNext(); } // short on time: optional steps are skipped from here on
       if (act === "lesson-beat") lessonBeat();
       if (act === "voice") voiceButton();
       if (act === "unfold") { showLessonChat = true; render(); }
@@ -900,7 +901,7 @@
       lesson.back = lesson.at + 1;
       lesson.redo = missed;
       lesson.at = missed[0];
-    } else lesson.at++;
+    } else do lesson.at++; while (lesson.short && steps[lesson.at]?.optional);
     if (lesson.at >= steps.length) return lessonEnd(true);
     lessonShow();
   }
@@ -1100,7 +1101,7 @@
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>`
       : stuck ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
     const go = !done ? `<button type="button" class="ls-go" data-act="lesson-beat">Continue</button>`
-      : lesson.wait === "next" && !pending && !error ? `<button type="button" class="ls-go${inCls(fresh.fb || (fresh.task && t.type === "next"))}" data-act="lesson-next">${esc(t.label || "Continue")}</button>` : "";
+      : lesson.wait === "next" && !pending && !error ? `<button type="button" class="ls-go${inCls(fresh.fb || (fresh.task && t.type === "next"))}" data-act="lesson-next">${esc(t.label || "Continue")}</button>${t.short && !lesson.short && lesson.back == null ? `<button type="button" class="ls-short" data-act="lesson-short">${esc(t.short)}</button>` : ""}` : "";
     const asking = panel.classList.contains("bl-asking");
     return `<div class="ls">${mileAt >= 0 ? (fresh.step ? `<div class="bl-new">${mileHtml(items[mileAt])}</div>` : mileHtml(items[mileAt])) : ""}${head}<div class="ls-body">${body}</div>${task}${fb}${aside}${status}
       <div class="ls-foot">${go}<button type="button" class="ls-ask" data-act="lesson-ask" aria-expanded="${asking}">${asking ? "Hide the question box" : "Ask Bear a question"}</button></div></div>`;

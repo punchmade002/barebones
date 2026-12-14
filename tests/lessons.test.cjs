@@ -135,6 +135,10 @@ for (const id of ids) {
     a.equal(half.length, 1, "one halfway milestone");
     a.equal(steps[partOf.lastIndexOf(1)].id, half[0].id, "the halfway step ends part 1");
     for (const x of steps.filter((s) => /^check-\d+$/.test(s.id))) a.equal(x.unscored, true, `${x.id}: the opening check is never marked`);
+    // Short on time (bear-chat.js lessonNext): optional steps are skipped once the student taps a next task's `short` button.
+    for (const x of steps.filter((s) => s.optional)) a.ok(!/^(intro|check-\d+|half|before|exam|close)$/.test(x.id) && !x.redo && !x.milestone, `${x.id}: the frame of the lesson is never optional`);
+    for (const x of steps.filter((s) => s.task.short)) a.equal(x.task.type, "next", `${x.id}: only a next task offers the short-on-time button`);
+    if (steps.some((s) => s.optional)) a.ok(steps[0].task.short, "a lesson with optional steps offers 'short on time' on its first step");
     done();
   });
 

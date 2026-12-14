@@ -248,10 +248,11 @@ it with no `BEAR_LESSONS` set.
 | `unscored` | no badge, no XP, can't break the streak, never replayed: the opening check, the hook, early predictions, the close |
 | `milestone` | `"half"`: the halfway card |
 | `redo` | on `before`: missed taps replay before this step |
+| `optional` | skipped once the student says they're short on time (user, 2026-12-14). Mark the least necessary teaching steps: never asked on a past paper, and nothing later needs them. Never on `intro`, `check-N`, `half`, `before`, `exam` or `close`. The outline reports the minutes with and without them. |
 
 | Task | Fields | What happens |
 |---|---|---|
-| `next` | `label` (default "Continue") | a button |
+| `next` | `label` (default "Continue"), `short` (optional: a second button, e.g. "I'm short on time", that turns on skipping; required on `intro` when any step is optional) | a button |
 | `choice` | `prompt`, `options: [{ text, reply, right }]` | tap one; its hand-written reply shows. No model call. |
 | `type` | `prompt`, `note` | the student types; Bear replies on Haiku using the note, tagged [right]/[partly]/[not yet] |
 | `questions` | `title`, `questions` (an array of plain strings), `note` | answer boxes marked on Sonnet using the note |

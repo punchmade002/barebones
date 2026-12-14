@@ -12,6 +12,14 @@ No critic has walked through it yet (stage 4).
 - Past papers as "YYYY HL Qn(x)". Marks were read off the scheme images, not the bank, unless it says "bank".
 - **Every minute in this file is a guess.** Nothing has been timed. The cost figures are guesses too.
 
+## User decision, 2026-12-14: two lessons
+Open decision 1 is settled as (b): **two lessons, split at the part break.** Lesson 2a `biology-dna-rna` "DNA and
+RNA" (Part 1, bio10-s1, both levels, its own hook, ends on 2020 HL Q4(b)-(f)); lesson 2b `biology-genetic-code`
+"Genes and the genetic code" (Part 2, bio10-s2 and -s3, ends on 2026 HL Q5(c)-(g)). The user also asked to "mark
+the least necessary parts and cut them if the user says they're under time pressure": steps carry `optional: true`
+and the intro offers "I'm short on time" (bear-chat.js, LESSONS.md §8). Open decisions 2-9 take this file's
+defaults. The single-lesson plan below is kept as the source both lessons were built from.
+
 ## Decisions carried over
 1. **User decision (2026-12-14): the whole chapter.** Offered three single skills in `01-candidates.md` (A
    structure, B genetic code, C gene-protein-trait), the user answered "All of the chapter". So this lesson covers

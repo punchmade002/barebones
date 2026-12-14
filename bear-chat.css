@@ -495,6 +495,29 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 @keyframes bl-jig-b { from { transform: translate(0.8px, 1px) rotate(-6deg); } to { transform: translate(-1px, -1px) rotate(6deg); } }
 /* A molecule crossing: fades in, travels, fades out, again. */
 .bl-vis .trav { opacity: 0; animation: bl-trav 2.4s ease-in-out infinite; }
+/* DNA and RNA symbols (lessons/biology-dna-rna-visuals.js, biology-genetic-code-visuals.js). Bases always print their
+   letter, so colour never carries the meaning alone. Purines are drawn longer than pyrimidines. */
+.bl-vis { --dna-p: #f3d9a8; --dna-p-s: #c98a1e; --dna-sug: #e3dccb; --dna-sug-s: #8a7a55;
+  --dna-a: #f6c9c4; --dna-a-s: #c8483c; --dna-t: #f6e3a6; --dna-t-s: #b38a12; --dna-c: #c9e8d3; --dna-c-s: #2f8a55;
+  --dna-g: #ddd0f2; --dna-g-s: #7450b8; --dna-u: #f8d3b4; --dna-u-s: #c4631a; --dna-aa: #bfe3df; --dna-aa-s: #2b8a80; }
+html[data-theme="dark"] .bl-vis { --dna-p: #4a3a1c; --dna-p-s: #e3a94a; --dna-sug: #39342a; --dna-sug-s: #c4b48a;
+  --dna-a: #4d2622; --dna-a-s: #ef7a6e; --dna-t: #463b17; --dna-t-s: #e5c14e; --dna-c: #1d3b29; --dna-c-s: #5cc68a;
+  --dna-g: #33284a; --dna-g-s: #a888e6; --dna-u: #4a2e18; --dna-u-s: #ef9a52; --dna-aa: #183a37; --dna-aa-s: #5cc4b8; }
+.bl-vis .dna-p { fill: var(--dna-p); stroke: var(--dna-p-s); stroke-width: 1.5; }
+.bl-vis .dna-sug { fill: var(--dna-sug); stroke: var(--dna-sug-s); stroke-width: 1.5; }
+.bl-vis .dna-b { stroke-width: 1.5; }
+.bl-vis .dna-b.a { fill: var(--dna-a); stroke: var(--dna-a-s); }
+.bl-vis .dna-b.t { fill: var(--dna-t); stroke: var(--dna-t-s); }
+.bl-vis .dna-b.c { fill: var(--dna-c); stroke: var(--dna-c-s); }
+.bl-vis .dna-b.g { fill: var(--dna-g); stroke: var(--dna-g-s); }
+.bl-vis .dna-b.u { fill: var(--dna-u); stroke: var(--dna-u-s); }
+.bl-vis .dna-b.n { fill: var(--panel-2); stroke: var(--line); }
+.bl-vis .dna-cov { fill: none; stroke: var(--ink-2); stroke-width: 3; stroke-linecap: round; }
+.bl-vis .dna-hb { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.bl-vis .dna-aa { fill: var(--dna-aa); stroke: var(--dna-aa-s); stroke-width: 1.5; }
+.bl-vis .dna-win { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.bl-vis .dna-hi { fill: color-mix(in srgb, var(--accent) 18%, transparent); stroke: var(--accent); stroke-width: 1.5; }
+.bl-vis .dna-x { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
 @keyframes bl-trav { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)); } }
 .bl-vis .rise, .bl-vis .fall { transform-origin: 50% 100%; animation: bl-level 4.5s cubic-bezier(0.45, 0, 0.2, 1) infinite; }
 @keyframes bl-level { 0%, 12% { transform: scaleY(var(--from)); } 70%, 100% { transform: scaleY(1); } }
@@ -649,6 +672,8 @@ html[data-theme="dark"] .bl-vis .cuc { fill: #4d5c32; }
 .ls-go { width: 100%; min-height: 3.2rem; border: 0; border-radius: 14px; background: color-mix(in srgb, var(--accent) 80%, #000); color: #fff; font: inherit; font-size: 1.02rem; font-weight: 700; letter-spacing: 0.01em; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 65%, #000); cursor: pointer; transition: transform 0.08s, box-shadow 0.08s; }
 .ls-go:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 65%, #000); }
 .ls-go:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
+.ls-short { width: 100%; min-height: 2.8rem; margin-top: 0.5rem; border: 1.5px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+.ls-short:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
 .ls-ask { justify-self: center; padding: 0.35rem 0.6rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
 .ls-ask:hover { color: var(--ink); }
 .ls-ask:focus-visible { outline: 2px solid var(--ink); }
