@@ -85,12 +85,22 @@
           "title": "Types of data and averages",
           "skills": [
             "stat-data-types",
-            "stat-averages",
-            "stat-grouped-mean"
+            "stat-averages"
           ]
         },
         {
-          "n": 2,
+          "title": "Averages from tables, and working backwards",
+          "skills": [
+            "stat-grouped-mean"
+          ],
+          "continues": [
+            "stat-averages"
+          ],
+          "why": "Split from Statistics 1 on the user's say-so (2026-12-14): one lesson was about 45 minutes. stat-averages is taught across both (lists and the mean-to-total move in 1; frequency tables and working back from a median or two unknowns in 2); split the skill at source after sign-off.",
+          "n": 2
+        },
+        {
+          "n": 3,
           "title": "Collecting data",
           "skills": [
             "stat-populations-samples",
@@ -101,7 +111,7 @@
           ]
         },
         {
-          "n": 3,
+          "n": 4,
           "title": "Charts and the shape of data",
           "skills": [
             "stat-charts",
@@ -110,7 +120,7 @@
           ]
         },
         {
-          "n": 4,
+          "n": 5,
           "title": "Measuring spread",
           "skills": [
             "stat-quartiles-iqr",
@@ -120,7 +130,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 6,
           "title": "Comparing data sets",
           "skills": [
             "stat-back-to-back",
@@ -129,7 +139,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 7,
           "title": "Scatter plots and correlation",
           "skills": [
             "stat-scatter-correlation",

@@ -1,5 +1,5 @@
 // Checks drafts/lessons/<subject>/series.json against the skills map: every skill of each chapter is taught once,
-// no lesson needs a skill taught later, and cross-chapter needs are listed. Run: node scripts/check_lesson_series.cjs maths
+// a lesson may also continue a skill an earlier lesson started ("continues"); no lesson needs a skill taught later, and cross-chapter needs are listed. Run: node scripts/check_lesson_series.cjs maths
 const fs = require("fs"), path = require("path"), assert = require("assert");
 const subject = process.argv[2] || "maths", root = path.join(__dirname, "..");
 const plan = JSON.parse(fs.readFileSync(path.join(root, `drafts/lessons/${subject}/series.json`), "utf8"));
@@ -15,6 +15,7 @@ for (const c of plan.chapters) {
   assert.deepStrictEqual([...covered].sort(), [...inChapter].sort(), `${c.chapter}: the lessons cover each of its ${inChapter.length} skills exactly once`);
   for (const l of c.lessons) {
     order++;
+    for (const id of l.continues || []) assert.ok(taught[id] && taught[id] < order, `${c.series} ${l.n} continues ${id}, which no earlier lesson starts`);
     for (const id of l.skills) taught[id] = order;
     const outside = new Set();
     for (const id of l.skills) for (const p of by[id].prereqs || []) {
@@ -22,8 +23,9 @@ for (const c of plan.chapters) {
       assert.ok(taught[p] && taught[p] <= order, `${c.series} ${l.n} needs ${p} (for ${id}) before it is taught`);
     }
     const levels = [...new Set(l.skills.map((id) => by[id].level))].join("/");
-    const h = l.skills.reduce((t, id) => t + (parts[id]?.H || 0), 0), o = l.skills.reduce((t, id) => t + (parts[id]?.O || 0), 0);
-    out.push(`${c.series} ${l.n}: ${l.title} [${levels}] ${l.skills.length} skills, tagged parts HL ${h} / OL ${o}${outside.size ? `; from outside strand: ${[...outside].join(", ")}` : ""}`);
+    const all = [...l.skills, ...(l.continues || [])];
+    const h = all.reduce((t, id) => t + (parts[id]?.H || 0), 0), o = all.reduce((t, id) => t + (parts[id]?.O || 0), 0);
+    out.push(`${c.series} ${l.n}: ${l.title} [${levels}] ${l.skills.length} skills${l.continues ? ` (continues ${l.continues.join(", ")})` : ""}, tagged parts HL ${h} / OL ${o}${outside.size ? `; from outside strand: ${[...outside].join(", ")}` : ""}`);
   }
 }
 console.log(out.join("\n") + `\nok: ${order} lessons, ${Object.keys(taught).length} skills, each taught once, every need taught first`);

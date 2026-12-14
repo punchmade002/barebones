@@ -18,12 +18,13 @@ Probability 5: Counting arrangements [OL] 3 skills, tagged parts HL 11 / OL 12
 Probability 6: Counting selections [HL] 2 skills, tagged parts HL 11 / OL 1
 Probability 7: The binomial distribution [HL] 2 skills, tagged parts HL 17 / OL 0
 Probability 8: Conditional probability and independence [HL] 2 skills, tagged parts HL 12 / OL 1
-Statistics 1: Types of data and averages [OL/JC] 3 skills, tagged parts HL 8 / OL 31; from outside strand: num-order-operations
-Statistics 2: Collecting data [OL/HL] 5 skills, tagged parts HL 1 / OL 2
-Statistics 3: Charts and the shape of data [JC/OL] 3 skills, tagged parts HL 1 / OL 18; from outside strand: num-ratio-proportion
-Statistics 4: Measuring spread [OL/HL] 4 skills, tagged parts HL 4 / OL 14
-Statistics 5: Comparing data sets [OL/HL] 3 skills, tagged parts HL 1 / OL 7
-Statistics 6: Scatter plots and correlation [OL/HL] 3 skills, tagged parts HL 12 / OL 10; from outside strand: line-equation
+Statistics 1: Types of data and averages [OL/JC] 2 skills, tagged parts HL 7 / OL 29; from outside strand: num-order-operations
+Statistics 2: Averages from tables, and working backwards [OL] 1 skills (continues stat-averages), tagged parts HL 8 / OL 29
+Statistics 3: Collecting data [OL/HL] 5 skills, tagged parts HL 1 / OL 2
+Statistics 4: Charts and the shape of data [JC/OL] 3 skills, tagged parts HL 1 / OL 18; from outside strand: num-ratio-proportion
+Statistics 5: Measuring spread [OL/HL] 4 skills, tagged parts HL 4 / OL 14
+Statistics 6: Comparing data sets [OL/HL] 3 skills, tagged parts HL 1 / OL 7
+Statistics 7: Scatter plots and correlation [OL/HL] 3 skills, tagged parts HL 12 / OL 10; from outside strand: line-equation
 The normal curve 1: The empirical rule [OL] 1 skills, tagged parts HL 2 / OL 13
 The normal curve 2: z-scores and normal tables [HL] 2 skills, tagged parts HL 38 / OL 0
 The normal curve 3: Working backwards from a probability [HL] 1 skills, tagged parts HL 13 / OL 0; from outside strand: sim-linear-2
@@ -31,7 +32,7 @@ Inferential statistics 1: Samples, variability and margin of error [OL] 4 skills
 Inferential statistics 2: Hypotheses and testing a proportion [OL/HL] 3 skills, tagged parts HL 16 / OL 22
 Inferential statistics 3: Confidence intervals for a mean [HL] 3 skills, tagged parts HL 13 / OL 1
 Inferential statistics 4: z-tests and p-values [HL] 2 skills, tagged parts HL 14 / OL 0
-ok: 21 lessons, 58 skills, each taught once, every need taught first
+ok: 22 lessons, 58 skills, each taught once, every need taught first
 ```
 
 Each chapter then has its test: Probability, Statistics, The normal curve and Inferential statistics chapter tests.
@@ -43,19 +44,23 @@ Each chapter then has its test: Probability, Statistics, The normal curve and In
   and is HL; `series.json` overrides that prerequisite, to be fixed at source once you agree.
 - **Arrangements sit just before selections** (Probability 5 and 6), so "does order matter?" is taught where
   students mix them up. Probability 1-5 are JC/OL; 6-8 are HL.
-- **Collecting data is Statistics 2**, as the syllabus orders it (1.4 and 1.5 before 1.6).
+- **Collecting data is Statistics 3**, as close to the syllabus order as the split allows.
 - **The normal curve is three lessons**, so OL has a whole lesson (the empirical rule) and the two big HL table
   methods each get room.
+
+- **Statistics 1 split in two** (your decision, 2026-12-14): as one lesson it was about 45 minutes. Statistics 1,
+  "Types of data and averages", teaches the types of data, the averages and range of a list, and the mean-to-total
+  move. Statistics 2, "Averages from tables, and working backwards", teaches frequency tables, grouped data, and
+  working back from a median or from two unknowns. `stat-averages` runs across both, so Statistics 2 lists it under
+  `continues` (the checker requires an earlier lesson to start it). Split the skill in `skills.json` once you agree.
+  The unsplit outline and its four review logs are kept as `maths-statistics-1-outline-v3-unsplit.md`.
 
 ## Open decisions (yours)
 
 1. **Where Ordinary Level ends.** In Probability and the normal curve, OL ends at a lesson boundary. In Statistics,
-   HL skills sit inside lessons 2-6 (sampling methods, percentiles, outlier effect, comparing, correlation, line of
+   HL skills sit inside lessons 3-7 (sampling methods, percentiles, outlier effect, comparing, correlation, line of
    best fit). Skip HL steps for OL students, or teach everyone everything? (LESSONS.md §18, Level.)
 2. **Probability 4 is one skill** (expected value and fair games), likely about 20 minutes. Keep it short, or move
    relative frequency in from Probability 1 ("In the long run")? Probability 1's outline already teaches expected
    frequency, so Probability 4 must not repeat it.
 3. **`prob-addition-rule` is labelled HL** in `skills.json`, but OL papers ask it. Fix the label at source?
-4. **Statistics 1 is too long as outlined**: about 43.5 minutes (a guess) against 25-30. Its outline's decision 1
-   lists the options: two sittings, split into two lessons (Statistics becomes 7), or move univariate/bivariate to
-   Statistics 6.
