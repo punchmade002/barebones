@@ -56,3 +56,6 @@ Each chapter then has its test: Probability, Statistics, The normal curve and In
    relative frequency in from Probability 1 ("In the long run")? Probability 1's outline already teaches expected
    frequency, so Probability 4 must not repeat it.
 3. **`prob-addition-rule` is labelled HL** in `skills.json`, but OL papers ask it. Fix the label at source?
+4. **Statistics 1 is too long as outlined**: about 43.5 minutes (a guess) against 25-30. Its outline's decision 1
+   lists the options: two sittings, split into two lessons (Statistics becomes 7), or move univariate/bivariate to
+   Statistics 6.
