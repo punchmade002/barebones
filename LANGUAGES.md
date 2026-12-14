@@ -13,8 +13,8 @@ marks **skills**, and most of the marks are for things you produce or hear, not 
 |---|---|---|---|
 | Oral | **240 / 600 (40%)**: fáiltiú, poem reading, sraith pictiúr 80, comhrá 120 | 100 / 400 (25%) | 100 / 400 (25%), role-play option |
 | Aural | 60 | 80 (20%) | 80 (20%) |
-| Reading | 100 + literature 100 (prós, filíocht, litríocht bhreise) | 120 | 70 + 50 |
-| Writing | 100 (ceapadóireacht) | 100 | 50 + opinion piece 50 |
+| Reading | 100 + literature 100 (prós, filíocht, litríocht bhreise) | 120 | 70, plus Section B 100 (reading and an opinion piece) |
+| Writing | 100 (ceapadóireacht) | 100 | Section C 50 (dialogue/letter, diary/note) |
 
 Sources: `pipeline/exam-info/<lang>.json`, `content/aac/research/<lang>.json`.
 So the systems follow the mark split: one per examined component, on a shared vocab/verb base.
@@ -31,15 +31,15 @@ So the systems follow the mark split: one per examined component, on a shared vo
 | Clozemaster | Real sentences with the rarest word blanked (top-10k frequency list); typed, multiple-choice and listening modes | reported (FAQ + reviews) |
 | LingQ | Imported reading/audio with known-word tracking, tap to gloss | reported |
 | Educate.ie aural apps (Ir/Fr/Es/De) | Past LC aural audio + transcripts, free, used alongside their printed booklets; no AI | seen (App Store) |
-| Studyclix | Aural tool: play audio while viewing questions and answers | reported (Farmers Journal); their page didn't load |
-| SimpleStudy | Generic notes, papers, quizzes, flashcards; nothing language-specific shown | seen |
+| Studyclix | Past-paper and mock questions sorted by task type (aural by type, opinion pieces by theme, letter/diary/note...), full aural audio tracks with each paper, quizzes, Chief Examiner's Reports, community posts. No oral coach, vocab or verb drills shown | seen (LC French page) |
+| SimpleStudy | Generic notes, papers, quizzes, flashcards; nothing language-specific shown | seen (homepage only) |
 | LC GPT | Generic AI Qs and solutions; nothing language-specific | seen (App Store) |
 | Examinaite | Building an Irish-speaking voice bot for the oral (Dec 2025, "in development") and a scheme-based auto-corrector | reported (Irish Times) |
 | Gaelchultúr | Paid human Irish courses; LC oral page didn't load | seen (course list only) |
 
 **The gap:** nobody we found offers LC-specific oral practice marked against the SEC oral
 criteria, in any language, and Examinaite is working on it for Irish. Aural audio + transcripts
-is a commodity (free from Educate.ie). Generic apps (Duolingo etc.) teach tourist language, not
+is a commodity (free from Educate.ie, included in Studyclix). Generic apps (Duolingo etc.) teach tourist language, not
 the LC topics, role-plays, sraith pictiúr or opinion piece.
 
 ## 3. Proposed systems
@@ -51,10 +51,11 @@ Ranked by marks reached ÷ build cost.
    environment, technology...) plus a frequency list mined by script from past reading and aural
    texts. Each item: target word/phrase, English, one example sentence, audio. Drills: cloze in a
    sentence, typed recall both ways, listen-and-type. Accents strict (a near-miss shows
-   "check your accent", not a pass). Spaced repetition through the existing card scheduler.
+   "check your accent", not a pass). Spaced repetition: the app has no scheduler today
+   (grep of app.js/progress.js, 2026-12-14), so the pilot builds a small one (e.g. Leitner boxes).
 2. **Verb and grammar drills** (code, not a model). Conjugation tables from an open library
-   (`mlconjug3` / `verbecc` cover Fr/Es/It/Pt; German and Irish need their own source: for Irish
-   the National Morphology Database / Gramadach, licence to check). Endless drills by tense ×
+   (to check: `mlconjug3` / `verbecc` are said to cover Fr/Es/It/Pt; German and Irish need their
+   own source, for Irish perhaps the National Morphology Database / Gramadach; licences to check). Endless drills by tense ×
    person × verb, marked by code at zero cost. A short rule card per mistake type ("explain my
    answer"), written once and verified.
 3. **Oral coach.** Three parts:
@@ -70,7 +71,9 @@ Ranked by marks reached ÷ build cost.
      Irish recogniser, access to check).
 4. **Aural trainer.** Real SEC aural audio (the archive has it; our scraper skips it on
    purpose, `scripts/fetch_exam_papers.py:121`). Cut into the segments the questions use, replay
-   one segment, answer, check against the marking scheme, transcript shown after the attempt.
+   one segment, answer, check against the marking scheme, transcript shown after the attempt
+   (check first whether the SEC publishes transcripts; a Whisper transcript is model-made
+   target-language text and falls under §4).
    Tracks which kinds of detail the student misses (numbers, times, places). Beats the free
    apps on per-segment replay and marking, not on content.
 5. **Writing practice + marker.** Past-paper writing tasks by type (opinion piece, letter,
@@ -90,9 +93,24 @@ Ranked by marks reached ÷ build cost.
    March/April). User's call whether this is worth building.
 
 Bear uses all of it: imports vocab, verbs, oral topics and writing bands into the knowledge
-map; voice in for oral practice (BEAR.md, LEARNING.md art. 34). TTS voices per language:
-Kokoro has Fr/Es/It/Pt voices (Apache); Imogen is English only; Irish needs ABAIR (dialect
-choice: Connacht, Munster, Ulster; licence to check).
+map; voice in for oral practice (BEAR.md, LEARNING.md art. 34). TTS voice per language is the
+user's pick from listening samples (they rejected six Kokoro English voices on quality; Kokoro's
+Fr/Es/It voices are untested; Imogen is English only). Irish needs ABAIR or similar (dialect:
+Connacht, Munster, Ulster; licence to check).
+
+## 3b. How this follows LEARNING.md
+
+Art. 2 (not every mark costs the same): systems ranked by the mark split. Art. 5–6 (recall,
+spacing): vocab and verbs are recall drills on a schedule. Art. 9 and 13 (worked examples,
+guided before solo): model answers and picture-series tellings before the student's own, and
+writing models before marked attempts. Art. 12 (mostly right): drills start with frequent
+regular verbs. Art. 16–17 (different mistakes, correct before it sets): marked writing tags each
+error and sends the student to its drill straight away. Art. 18 (traps in advance): CER traps
+become rule cards and oral tips. Art. 34 (short things spoken): voice for oral practice only.
+Art. 35 (practise the way you're tested): orals are spoken, but writing is typed for now, not
+handwritten (apimarker decision), a known gap.
+Teaching first (LESSONS.md): language lessons are not part of this build; Bear-led lessons per
+topic come later, in their own sessions, as for content subjects.
 
 ## 4. Hard problem: is the target-language text right?
 

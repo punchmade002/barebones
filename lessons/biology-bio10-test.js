@@ -47,7 +47,7 @@
       ] } },
 
     { id: "q6", title: "A sample with ribose", part: 1, lessons: ["biology-dna-rna"], outcomes: ["bio10-s1"], say: "A sample of nucleic acid is tested for its sugar and its bases.",
-      task: { type: "choice", prompt: "A nucleic acid sample contains the sugar ribose. Which of these bases does it contain?", options: [
+      task: { type: "choice", prompt: "A nucleic acid sample contains the sugar ribose. Which of these bases does the sample contain?", options: [
         { text: "Thymine", reply: "Thymine is only in DNA. Ribose means RNA, and RNA has uracil in place of thymine. " + DNA },
         { text: "Uracil", right: true, reply: "Yes. Ribose means RNA, and RNA has uracil in place of thymine. " + DNA },
         { text: "Both thymine and uracil", reply: "No nucleic acid has both. Ribose means RNA, and RNA has uracil in place of thymine. " + DNA },
@@ -87,9 +87,9 @@
         { text: "64%", reply: "64% is cytosine and guanine together. Half of it is 32% guanine. " + DNA },
       ] } },
 
-    { id: "q12", title: "Same genes, different heights", part: 2, lessons: ["biology-genetic-code"], outcomes: ["bio10-s2"], say: "Plants grown from cuttings of one parent plant have the same genes as each other.",
-      task: { type: "type", prompt: "Two plants grown from cuttings of the same parent have the same genes, but the one in richer soil grows twice as tall. Explain why their heights differ, in one line.",
-        note: "Model: a trait such as height comes from genes and the environment together; the genes are the same, so the difference comes from the environment (the soil). If they say the plants' genes differ, or that one has a mutation, it's wrong: cuttings have the same genes. " + MARK(CODE) + " 1 line." } },
+    { id: "q12", title: "Same genes, different leaves", part: 2, lessons: ["biology-genetic-code"], outcomes: ["bio10-s2"], say: "Plants grown from cuttings of one parent plant have the same genes as each other.",
+      task: { type: "type", prompt: "Two plants grown from cuttings of the same parent have the same genes, but the one in richer soil grows leaves twice as large. Explain why their leaf sizes differ, in one line.",
+        note: "Model: a trait such as leaf size comes from genes and the environment together; the genes are the same, so the difference comes from the environment (the soil). If they say the plants' genes differ, or that one has a mutation, it's wrong: cuttings have the same genes. " + MARK(CODE) + " 1 line." } },
 
     { id: "q13", title: "Decoding a gene", part: 2, lessons: ["biology-genetic-code"], outcomes: ["bio10-s3"], say: "A cell makes mRNA by pairing with one strand of a gene's DNA. The mRNA is then read at a ribosome.",
       task: { type: "type", prompt: "An mRNA is made by pairing with the DNA strand TAC AAG CTT ATC. Name, in order, the amino acids the mRNA codes for, in one line. Codon table: AUG methionine, UAC tyrosine, AAG lysine, UUC phenylalanine, CUU leucine, GAA glutamic acid; UAA, UAG and UGA stop.",
@@ -103,11 +103,11 @@
       task: { type: "type", prompt: "A change in one base gives an enzyme a different amino acid at one place in its chain. Explain how the different amino acid can stop the enzyme working, in two lines.",
         note: "Model: the amino-acid sequence sets how the chain folds, so a changed amino acid can change the enzyme's shape; its active site may then no longer fit its substrate, so it stops working. Right needs the shape and the fit (active site or substrate). 'The active site changes shape' counts as the shape point. If they say only 'the gene is faulty' or 'it's a mutation', that's not yet: no link through shape is given. " + MARK(CODE) + " 2 lines." } },
 
-    { id: "q16", title: "RNA in a ribosome", part: 2, lessons: ["biology-dna-rna"], outcomes: ["bio10-s1"], say: "A cell makes three types of RNA: mRNA, tRNA and rRNA.",
-      task: { type: "choice", prompt: "Which type of RNA is part of the structure of a ribosome?", options: [
-        { text: "mRNA", reply: "mRNA carries a copy of a gene to the ribosome. rRNA is part of the ribosome. " + DNA },
-        { text: "tRNA", reply: "tRNA brings amino acids to the ribosome. rRNA is part of the ribosome. " + DNA },
-        { text: "rRNA", right: true, reply: "Yes. Ribosomal RNA (rRNA) is part of the ribosome. " + DNA },
+    { id: "q16", title: "Bringing amino acids", part: 2, lessons: ["biology-dna-rna"], outcomes: ["bio10-s1"], say: "A cell makes three types of RNA: mRNA, tRNA and rRNA.",
+      task: { type: "choice", prompt: "Which type of RNA brings amino acids to a ribosome?", options: [
+        { text: "mRNA", reply: "mRNA carries a copy of a gene to the ribosome. tRNA brings the amino acids. " + DNA },
+        { text: "tRNA", right: true, reply: "Yes. Transfer RNA (tRNA) brings amino acids to the ribosome. " + DNA },
+        { text: "rRNA", reply: "rRNA is part of the ribosome itself. tRNA brings the amino acids. " + DNA },
       ] } },
 
     { id: "q17", title: "A jellyfish gene in a mouse", part: 2, lessons: ["biology-genetic-code"], outcomes: ["bio10-s3"], say: "Scientists put a jellyfish gene for a glowing green protein into mice.",
