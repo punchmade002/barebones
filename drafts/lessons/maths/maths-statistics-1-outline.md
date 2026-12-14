@@ -1,18 +1,20 @@
-# Maths, Statistics 1, stage 2: outline (Types of data and averages), version 2
+# Maths, Statistics 1, stage 2: outline (Types of data and averages), version 3
 
 Lesson id `maths-statistics-1`, "Statistics 1: Types of data and averages", chapter maths22 Statistics, lesson 1 of 6 in
 `drafts/lessons/maths/series.json` (`node scripts/check_lesson_series.cjs maths`, run 2026-12-14: "Statistics 1: Types of
 data and averages [OL/JC] 3 skills, tagged parts HL 8 / OL 31; from outside strand: num-order-operations" and "ok: 21
 lessons, 58 skills, each taught once, every need taught first").
 
-Status: DRAFT for the user to agree. Version 1 is kept as `maths-statistics-1-outline-v1.md`. Version 2 applies the
-first critique (a learning scientist and a novice student, 2026-12-14; the Leaving Cert maths teacher returned no
-findings); the log is at the end. Outline level: Bear's exact taps come in stage 3, but every question below is written
+Status: DRAFT for the user to agree. Versions 1 and 2 are kept as `maths-statistics-1-outline-v1.md` and `-v2.md`.
+Version 2 applied the first critique (a learning scientist and a novice student, 2026-12-14). Version 3 applies the
+second (stage 2b, 2026-12-14: a Leaving Cert maths teacher and a syllabus reader, 26 findings); both logs are at the
+end. Outline level: Bear's exact taps come in stage 3, but every question below is written
 out in full, to LESSONS.md §7 "Ask directly", with its model answer written first.
 
-**Read this first: the lesson is now about 43.5 minutes** (a guess at §6's rates), over §3's 25-30 minute aim. The
-critics' fixes added steps, and real exam parts used as steps are now counted at 0.5 a mark. Open decision 1 asks you
-how to bring it back into range. Nothing in the series plan has been changed.
+**Read this first: the lesson is now about 45 minutes** (a guess at §6's rates), over §3's 25-30 minute aim. Version 2's
+fixes added steps and counted real exam parts at 0.5 a mark (43.5 minutes); version 3 adds the range (`B4b`) and the
+group that holds the median (`D3`), 1.5 minutes more. Open decision 1 asks you how to bring it back into range, and now
+offers moving the types of data to Statistics 2. Nothing in the series plan or in any source file has been changed.
 
 **How things are cited.**
 - Skills by their `skills.json` id. Skill packs as `maths-skills/<id>.js` ("pack") and `.more.js` ("pack more"); learn
@@ -28,44 +30,53 @@ how to bring it back into range. Nothing in the series plan has been changed.
   a `questions` box, 0.5 an exam mark, 4 for two fixes). A real past part used as a step is counted at 0.5 a mark, like
   the exam (open decision 2). Nothing has been timed. Cost figures are guesses too.
 - Every sum, count, median and mode in a model answer, and every numeric trap value in the new notes (B2-B4, C3, C4,
-  E1, E3), was checked by script (2026-12-14, versions 1 and 2).
+  E1, E3), was checked by script (2026-12-14, versions 1 and 2). Version 3's new numbers (B4b, `round-1` question 5,
+  D2's and `round-2` question 2's whole-number readings, D3, E2's even-count tap, E3's half-done, and the median counts
+  in C4 and `round-2` question 4) were checked the same way.
 
 ## Decisions carried over
 1. **The series rule** (user, 2026-12-14; LESSONS.md §1, §3): a chapter is a numbered series, basic first, each lesson a
    few topics, then a chapter test. This is lesson 1 of Statistics: the most basic ideas, for a Leaving Cert student
    who may have forgotten Junior Cycle. Nothing is assumed beyond arithmetic, rounding and a one-step equation.
 2. **The three skills, each with its own steps:** `stat-data-types` (Teach A), `stat-averages` (Teach B for a list,
-   Teach C for a frequency table, Teach E for working back from a given average), `stat-grouped-mean` (Teach D). Each
+   with the range in `B4b`; Teach C for a frequency table; `D3` for the group that holds the median; Teach E for working
+   back from a given average), `stat-grouped-mean` (`D1`, `D2`). Each
    skill has core steps that are never optional.
 3. Teaching is at least half (memory note feedback-teaching-first; user on osmosis v1: "just asking questions won't
-   teach anyone anything"). Here about 31.5 of 43.5 minutes (72%); 29 (67%) if the one real part done alone (B6) counts
-   as practice; 26 (60%) if every step whose check is done alone counts as practice. Guesses; see "Length".
+   teach anyone anything"). Here about 33 of 45 minutes (73%); 30.5 (68%) if the one real part done alone (B6) counts
+   as practice; 27.5 (61%) if every step whose check is done alone counts as practice. Guesses; see "Length".
 4. 3 Sonnet markings (2 rounds and the exam), as osmosis, the Biology lessons and Probability 1. 3 against 5 is still
    open (§18).
 5. **One model of the mean all the way through: the total, shared out equally** (pack `stat-averages` "what": "the mean
    shares the total out equally"). Every mean in the lesson, from a list, a frequency table or grouped data, and
    working backwards, is "total ÷ how many". A frequency table is the same list written short: f copies of x, so the
    total is the total of f × x and "how many" is the total of f. **One model of the median: the ordered row, with the
-   middle marked and as many values below it as above it.** Never a second model of either.
+   middle marked.** One sentence says it, word for word wherever it is said (B6, `stat1-V8`, `before`): "The median is
+   the middle of the ordered list: as many values come before it as after it." (Version 2's "as many values below it as
+   above it" is false when values repeat: in C4's table 9 values are below the median and 6 above.) Never a second model
+   of either.
 6. The fade (art. 9), each stage on a different case:
    - classifying: A3 choice, A4 worked then half-done (Bear gives the type, the student gives the reason), `round-1`
      and `round-2` alone;
    - the mean of a list: B1 worked then alone, `round-1` alone;
    - the median of a list: B2 worked then alone (odd count), B3 worked then half-done (even count), `round-1` alone;
    - the mode: B4 worked then alone, `round-1` alone;
+   - the range: B4b taught then a choice, `round-1` alone;
    - what a median means: B6 a worked sentence, then a real part alone;
    - frequency-table mean: C1 worked, C2 a real part half-done, `round-2` alone;
    - frequency-table mode and median: C3 choice (mode), C4 worked then half-done (median), `round-2` alone;
    - grouped mean: D2 worked then half-done, `round-2` alone;
+   - the group that holds the median: D3 worked then half-done;
    - working back from a mean: E1 worked then a real part half-done, `round-2` alone;
-   - what a median forces: E2 worked then half-done;
-   - two unknowns sharing a total: E3 worked then half-done;
+   - what a median forces: E2 worked then half-done (an odd count), with one worked tap on an even count;
+   - two unknowns sharing a total: E3 worked then half-done (the student writes the equation);
    - then the exam, which joins E2 and E3. No step uses the exam's case (§5, §17.2).
 7. Higher Level for the exam (§12). Three Ordinary Level parts are used as teaching steps (B6, C2, E1), because no unused
    Higher Level part teaches these steps on their own (open decision 9).
 8. **Plain-text maths only:** the lesson player has no KaTeX (`bear-chat.js`, 0 hits for "katex", checked). Fractions
-   as "39 ÷ 6" or "134/19", products as "3 × 45", the sum sign spelled out ("the total of f × x"). "Σfx" appears only as
-   a printed label in a picture, never in a tap. Every table is a drawn picture, never text in a tap.
+   as "39 ÷ 6" or "134/19", products as "3 × 45", the sum sign spelled out ("the total of f × x"). C1 names the
+   scheme's first line, "μ = Σfx ÷ Σf", once as a translation (§7): μ is the mean, Σ means "the total of". It is printed
+   on `stat1-V9` f1, never asked for and never typed. Every table is a drawn picture, never text in a tap.
 9. Copybook: typed steps say "work it in your copybook, then type"; prompts ask for the key numbers (a total, a count)
    and the answer, never the whole working. Bear can't see the copybook or the calculator. **This outline puts the
    worked example first (art. 9). The older maths skill lessons put a copybook attempt first** (memory note
@@ -73,8 +84,9 @@ how to bring it back into range. Nothing in the series plan has been changed.
 10. Steps marked `optional` are skipped when the student taps "I'm short on time" on `intro` (§8).
 11. No coursework guard: no investigation outcome is in these skills.
 12. Calculators: allowed, and needed once (C2, 134 ÷ 19). The lesson teaches the written method and does not teach the
-    calculator's statistics mode (open decision 7). The Formulae and Tables booklet is not used: whether it prints the
-    mean formula was not checked, as the repo has no maths copy of it (open decision 8).
+    calculator's statistics mode (open decision 7). The Formulae and Tables booklet is not used yet: whether it prints the
+    mean formula is not checked, as the repo has no copy of it, though the app's own advice is to "learn where each
+    formula sits" in it (`maths-exam-info.js` line 117; open decision 8).
 13. Every typed note accepts "x", "*" and "/" for the signs (students type on a phone), and asks for totals and counts
     in words ("the total", "how many").
 
@@ -84,9 +96,9 @@ how to bring it back into range. Nothing in the series plan has been changed.
   they decide which average makes sense (B5: the mode is the only average for nominal data). Within `stat-averages`, a
   list (B) comes before a frequency table (C), since a table is a list written short. Grouped data (D) needs C's method.
   Working backwards (E) comes last, right before the exam that needs it.
-- **The half break comes after Teach B**: Part 1 is the kinds of data and the three averages of a plain list; Part 2 is
+- **The half break comes after Teach B**: Part 1 is the kinds of data, the three averages of a plain list and the range; Part 2 is
   the same averages from tables, grouped data and working backwards. That is the skills' own seam, not the clock's:
-  Part 1 is about 17.5 minutes, Part 2 about 26.
+  Part 1 is about 18 minutes, Part 2 about 27.
 - **The ending is 2022 HL Q8(c), 10 marks** (see "The exam"). It tests `stat-averages` only: a given mean and a given
   median with two unknown scores. **It cannot test data types or the grouped mean.** `stat-data-types` has one real past
   part, 2015 OL Q9(a), which is walked in the pack and in older lessons `N25.json` and `N35.json` (its other tagged part,
@@ -96,27 +108,81 @@ how to bring it back into range. Nothing in the series plan has been changed.
 - **The mean of counted data need not be a whole number, and is not rounded unless asked.** The hook and B1 teach it;
   the 2023 OL Q4(b) scheme pays 7.05 points per game and takes a mark for wrong rounding ("Full Credit (-1): Incorrect
   rounding", read).
-- **Counted or measured** is the one test for discrete against continuous, in every say, model and note (pack more:
-  "Numerical continuous data is measured"; "sorted into groups, not counted or measured"). The 2015 OL Q9(a) scheme also
-  gives full credit for "a tick and a correct explanation for Numerical Discrete" for height (read), and the 2025 HL
-  Q4(c) scheme says "No penalty if data is assumed to be integer-valued" for ages (read). So **no step asks the type of
-  height or age as a question**. Where a scheme allows discrete (height, age), notes accept it with a sound reason; for
-  the other measured cases in the lesson (a leaf's length in A3, a baby's mass in `round-1`), no scheme says so, and the
-  lesson teaches continuous (open decision 11).
+- **The test for discrete against continuous is the pack's**: discrete takes "separate values you could list",
+  continuous "any value in a range" (`stat-data-types.js`, read). **Counted or measured is the usual sign, not the
+  definition** (pack more: "Numerical continuous data is measured"). Shoe size is not counted, yet the pack calls it
+  discrete because its values (40, 40.5, 41) are separate, so a counted-or-measured rule would break on the lesson's own
+  trap. Every say, model and note gives the pack's test first. The 2015 OL Q9(a) scheme gives full credit for "A tick
+  and a correct explanation for Numerical Discrete" for height as well as for continuous (read), so **no step asks the
+  type of height as a question**, and a note that meets height accepts discrete with a sound reason. The other measured
+  cases (a leaf's length in A3, a baby's mass in `round-1`) are taught as continuous, since no scheme says otherwise (open
+  decision 11). Version 2 also cited the 2025 HL Q4(c) line "No penalty if data is assumed to be integer-valued" for
+  age. The full line goes on "i.e., intervals treated as 24 − 29, 30 − 35, and so on" (read): it is about mid-interval
+  values in a grouped mean, not the type of data, so it is now used only in D2 and `round-2` question 2.
 - **Univariate and bivariate** are in `stat-data-types`'s `skills.json` output and syllabus 1.6 ("describe the sample
   (both univariate and bivariate data)"), but no pack text teaches them and no tagged past part asks them. They get one
   optional step, A5 (open decision 10).
-- **Range is not taught here.** No `skills.json` skill names range as its output, though syllabus 1.6 (Foundation
-  table) lists "variability – range", `maths-content.js` maths22 has "Range = max − min", and two range parts are tagged
-  `stat-averages` (2024 OL Q1(a)(iii), 2026 OL Q5(a)(i)). Open decision 12.
+- **The range is taught here, in `B4b`** (version 2 left it to Statistics 4). No Statistics 4 skill outputs range:
+  `series.json` gives Statistics 4 `stat-quartiles-iqr`, `stat-outliers`, `stat-sd` and `stat-percentiles`, whose
+  `skills.json` outputs are Q1-Q3 and IQR, outliers, σ and percentiles. Under version 2's default it was taught nowhere.
+  Syllabus 1.6 lists "central tendency: mean, median, mode" and "variability – range" in one bullet (pdftotext, read), and
+  the range parts asked beside the averages are tagged `stat-averages`: 2024 OL Q1(a)(iii) (5C), 2025 OL Q6(b) (item 3 of
+  4) and 2026 OL Q5(a)(i), where mode and range share one 15C and "Mode or range correct" is only High Partial (all
+  read). `skills.json` still gives `stat-averages` the output "mean, median, mode", so the series check can't see the
+  range: a fix at source after sign-off (open decision 12).
 - **Which average to use when the data has one very big value is not taught here.** `stat-distribution-shape`
   (Statistics 3, "effect on mean vs median") and `stat-outlier-effect` (Statistics 5, "effect on mean/median/σ/IQR") own
   it in `skills.json`. This lesson teaches only that the mode is the one average for nominal data (B5).
-- **Correct answers without work earn full marks** in these schemes (2023 OL Q4(b), 2024 HL Q1(a), read), but the
-  fully substituted formula is what earns high partial credit when the arithmetic slips (2023 OL Q4(b), 2024 OL Q1(b),
-  read). The habit taught: write "total ÷ how many" with every number in, then work it out.
-- **Groups on a boundary:** the 2025 HL Q4(c) question prints "Note: 24 – 30 means 'at least 24, and less than 30', and
-  so on" (read). Every grouped table in the lesson is written "40-50" and D1 says once what that means.
+- **Whether a right answer with no working earns full marks varies by part.** Many schemes here say it does: 2023 OL
+  Q4(b), 2015 OL Q9(b)(i), 2021 OL Q7(a)(iv), 2022 OL Q3(a)(iii) and 2024 HL Q1(a), the last two find-a-value parts (all
+  read). 2024 OL Q1(b) has no such line, and 2025 HL Q4(c) puts "Correct answer with no supporting work" under Low
+  Partial Credit, 3 of 10 (read). The fully substituted formula earns high partial credit when the arithmetic slips (2023
+  OL Q4(b), 2024 OL Q1(b), read). The habit taught: write "total ÷ how many" with every number in, then work it out,
+  every time.
+- **Groups on a boundary:** three grouped-data papers print what a group means: 2021 OL Q7(a) ("25 − 35 means 25 years
+  and over but less than 35 years"), 2023 OL Q9(a) ("30 − 60 means '30 minutes or more, but less than 60 minutes'") and
+  2025 HL Q4(c) ("at least 24, and less than 30"); 2015 OL Q9(b) prints none (all read). Every grouped table in the lesson
+  is written "40-50" and D1 says once what that means.
+- **From grouped data, the median is given as its group** (new step `D3`). 2021 OL Q7(a)(iii) asks for "the age group
+  which contains the median age" (5B (0, 2, 5)), and 2023 OL Q9(a)(ii) pays full credit for "any value of median in the
+  range 60 ≤ median < 90", High Partial for "[60–90] interval indicated" and nothing for "Mean = 83·7" (5C (0, 3, 4, 5))
+  (both read; both tagged `stat-averages`; 2023's part is walked in no pack, lesson or learn file). The modal class
+  (`maths-content.js`) is left out: no bank part asks it (0 hits for "modal" in `maths-exam-questions.js`).
+
+## What changed from version 2, and why
+Every finding is in "Critique log (stage 2b: teacher)" at the end, with what was opened to check it. Step ids are
+version 2's, plus two new steps: `B4b` (the range) and `D3` (the group that holds the median). `B4b` keeps version 2's
+ids, so the stage 2 log still reads true; renumber B4b to B6 at build if you prefer (nothing has shipped, §5).
+- **f, x and frequency are defined**: C1's first tap, `stat1-V9` f1's row labels ("x: goals", "f: matches"), and C2's
+  and D2's prompts.
+- **One true sentence for the median**, word for word in B6, `stat1-V8` and `before`: "The median is the middle of the
+  ordered list: as many values come before it as after it." Version 2's "as many values below it as above it" is false
+  when values repeat (C4: 9 below, 6 above). E2 now says the equal count only for values that are all different.
+- **The range is taught** (`B4b`, a choice with its own picture, and `round-1` question 5), since no later lesson's
+  skills output it.
+- **The group that holds the median, from grouped data** (`D3`, worked then half-done): tagged `stat-averages` on two OL
+  papers and taught nowhere in version 2.
+- **E3's half-done makes the student write the equation** in the two unknowns. E1 says Bear's first line alone is worth
+  5 of its 10 marks.
+- **E2 gains an even-count tap**: the median is halfway between the middle two, so knowing it and one of them gives the
+  other (2022 OL Q3(a)(iii), 2026 OL Q5(a)(iii) schemes).
+- **Bare answers:** `before` and "What this version settles" now say it varies by part (2025 HL Q4(c) gave it 3 of 10).
+- **Group ends cost marks, not all of them:** at best 7 of 10 (2021 OL Q7(a)(iv); 2025 HL Q4(c)), in D2's note, the fix
+  rule, the misconception table and the B77 content error.
+- **Discrete against continuous** uses the pack's test (separate values you could list, or any value in a range), with
+  counted or measured as the usual sign, so shoe size no longer breaks the lesson's own rule.
+- **The 2025 HL Q4(c) "integer-valued" line** is no longer used about types of data. D2 and `round-2` question 2 accept
+  whole-number groups (40-49, mid-value 44.5) with no penalty.
+- **Smaller fixes:** the exam box question starts "(c)"; A4's worked answer is the scheme's own sentence; `before`'s
+  ordering line no longer overclaims; the boundary note is cited on three papers; μ and Σ are named once in C1 as the
+  scheme's translation; D2 says a table of percentages has a total of f of 100.
+- **Open decisions:** 1 gains option (e), moving the types of data to Statistics 2; 4 names two Ordinary Level endings
+  with their scales read; 5 asks again now that E3 writes the equation; 8's default is to check the booklet before build;
+  11 is narrowed to height; 12's default is flipped to teaching the range here; 17 is new (how a scale-marked note is
+  written).
+- **Length:** 45 minutes, teaching 33 (73%), by the table below.
+- **Content errors** gain the B76 range citation, the B77 rewording, the range's owner (with the 2015 OL Q9(b)(ii) tag),
+  and two off-course lines in `maths-content.js`.
 
 ## What changed from version 1, and why
 Every finding and what was done with it is in "Critique log (stage 2)", which starts with a map of old ids to new. The
@@ -161,38 +227,38 @@ At §6's rates, with real parts at 0.5 a mark. All guesses. Built by script, one
 | Opening check | `check-1` to `check-3`, 3 choices | 1.5 | check |
 | Hook | `A0`, typed | 1 | teaching |
 | **Teach A: types of data** | `A1`, `A2`, `A3` choices; `A4` typed; `A5` choice (optional) | 3 | teaching |
-| **Teach B: mean, median and mode of a list** | `B1`-`B4` typed (4); `B5` choice (0.5); `B6` 2015 OL Q9(b)(iii), 5 marks (2.5) | 7 | teaching (B6 practice on the strict reading) |
-| `round-1` | 1 box, 4 questions | 2 | practice (marked) |
+| **Teach B: mean, median, mode and range of a list** | `B1`-`B4` typed (4); `B4b`, `B5` choices (1); `B6` 2015 OL Q9(b)(iii), 5 marks (2.5) | 7.5 | teaching (B6 practice on the strict reading) |
+| `round-1` | 1 box, 5 questions | 2 | practice (marked) |
 | Fix reserve, Part 1 | one fix | 2 | teaching |
 | `half` | 1 next | 0.5 | |
 | **Teach C: frequency tables** | `C1` next (0.5); `C2` 2023 OL Q4(b) half-done, 10 marks (5); `C3` choice (0.5); `C4` typed (1) | 7 | teaching |
-| **Teach D: grouped data** | `D1` choice; `D2` typed | 1.5 | teaching |
+| **Teach D: grouped data** | `D1` choice (0.5); `D2`, `D3` typed (2) | 2.5 | teaching |
 | **Teach E: working backwards** | `E1` 2024 OL Q1(b) half-done, 10 marks (5); `E2`, `E3` typed (2) | 7 | teaching |
 | `round-2` | 1 box, 5 questions | 2 | practice (marked) |
 | Fix reserve, Part 2 | one fix, after `round-2` | 2 | teaching |
 | `before` | 1 next | 0.5 | teaching |
 | `exam` | 2022 HL Q8(c), 10 marks | 5 | exam |
 | `close` | typed | 1 | |
-| **Total** | | **43.5** | **teaching 31.5, testing 10.5 (check 1.5, practice 4, exam 5), half and close 1.5** |
+| **Total** | | **45** | **teaching 33, testing 10.5 (check 1.5, practice 4, exam 5), half and close 1.5** |
 
 - **Readings of the teaching share** (all guesses):
   - §6 as written (teaching steps with their checks, worked and half-done steps, `before`, both fix reserves):
-    **31.5 of 43.5 (72%)**.
-  - Strict: B6, the one real part done alone, counted as practice: **29 of 43.5 (67%)**.
-  - Strictest: every step whose check is done alone (B1, B2, B4 and B6) counted as practice: **26 of 43.5 (60%)**.
-  - Without either fix (the share that is guaranteed): **27.5 of 39.5 (70%)**.
-  - With real parts at the 1-minute typed rate instead (version 1's rule, and Probability 1's): **22 of 34 (65%)**.
+    **33 of 45 (73%)**.
+  - Strict: B6, the one real part done alone, counted as practice: **30.5 of 45 (68%)**.
+  - Strictest: every step whose check is done alone (B1, B2, B4 and B6) counted as practice: **27.5 of 45 (61%)**.
+  - Without either fix (the share that is guaranteed): **29 of 41 (71%)**.
+  - With real parts at the 1-minute typed rate instead (version 1's rule, and Probability 1's): **23.5 of 35.5 (66%)**.
   Every reading is over half. There is no post-exam fix any more, so version 1's "fix after the exam as testing" reading
   no longer applies.
-- Part 1 (to `half`) is 17.5 minutes; Part 2 is 26.
-- **Short on time** (`A5` skipped): 43 minutes, teaching 31 (72%), or 28.5 (66%) strict.
-- **Against §3's aim of 25-30 minutes: about 13 minutes over.** Open decision 1.
+- Part 1 (to `half`) is 18 minutes; Part 2 is 27.
+- **Short on time** (`A5` skipped): 44.5 minutes, teaching 32.5 (73%), or 30 (67%) strict.
+- **Against §3's aim of 25-30 minutes: about 15 minutes over.** Open decision 1.
 - **Where the rates are probably wrong, and which way:**
   - Real parts at 0.5 a mark probably run high for the half-done ones (C2 and E1 leave the student a few lines, not a
-    whole 10-mark part): perhaps 2-3 minutes each, which would make the lesson about 39.
+    whole 10-mark part): perhaps 2-3 minutes each, which would make the lesson about 40.
   - Copybook working runs low: C2, C4, D2, E1 and both rounds ask for several multiplications. A minute more for each
     would add about 6.
-  - A 5-question box at 2 minutes (`round-2`) is low.
+  - A 5-question box at 2 minutes (`round-1` and `round-2`) is low.
   - The exam's 5 minutes is the per-mark rate; it needs ordering 11 numbers, a total and two lines of reasoning.
   - One timed play-through would settle it before anyone cuts a step (memory note feedback-label-estimates). The two
     Biology series lessons took about 20 minutes each against guesses of 45 and 60 under the old rates.
@@ -212,53 +278,56 @@ own step's question.**
 | `stat1-V1` | 2 | `A0` (f1), `B1` (f2) | The mean as a share-out. f1: five columns (families) holding 0, 1, 2, 2 and 3 blocks, each block labelled "child", the number under each column, a `.t.q` "?" for "mean". f2: the 8 blocks shown as a total, "8 children ÷ 5 families", and a `.stat-mean` level line across the five columns at height 1.6, labelled "mean = 1.6", with "no family has 1.6 children". No block is cut into parts. |
 | `stat1-V2` | 1 | `A1` | Numbers or labels: variable cards sorted into two piles, "numerical: you can add or average it" (number of goals, height) and "categorical: a label" (eye colour, county). A jersey card "No. 9" sits in the categorical pile with "a number used as a name". Doesn't show the step's own question cards. |
 | `stat1-V3` | 1 | `A2` | Two kinds of label: S, M, L on an arrow "has an order: ordinal"; red, blue, green in a loose heap "no order: nominal". |
-| `stat1-V4` | 2 | `A3` (f1), `A4` (f2) | Counted or measured. f1: left, a row of goal dots 0, 1, 2, 3 with gaps between, "counted: separate values you could list: discrete"; right, a ruler zoomed from 164 to 165 cm with 164.3 and 164.37 marked, "measured: any value in a range: continuous". Shoe sizes 40, 40.5, 41 drawn as separate dots, "discrete, even with half sizes". f2: the exam's tick-box layout, four rows (categorical nominal, categorical ordinal, numerical discrete, numerical continuous), a tick on numerical continuous for "height", and an explanation line "measured: any value between two whole numbers". |
+| `stat1-V4` | 2 | `A3` (f1), `A4` (f2) | Separate values or any value in a range. f1: left, a row of goal dots 0, 1, 2, 3 with gaps between, "separate values you could list (usually counted): discrete"; right, a ruler zoomed from 164 to 165 cm with 164.3 and 164.37 marked, "any value in a range (usually measured): continuous". Shoe sizes 40, 40.5, 41 drawn as separate dots with nothing between them, "discrete, even with half sizes". f2: the exam's tick-box layout, four rows (categorical nominal, categorical ordinal, numerical discrete, numerical continuous), a tick on numerical continuous for "height", and an explanation line "any value between two whole numbers (measured)". |
 | `stat1-V5` | 1 | `A5` (optional) | One value or two: a one-column table "height" for 4 students, "univariate"; a two-column table "height, arm span" for the same 4, each row bracketed as a pair, "bivariate". |
-| `stat1-V6` | 2 | `B2` (f1), `B3` (f2) | The ordered row. f1: 7 value blocks out of order (9, 3, 7, 4, 7, 6, 5) slide into order (motion), 3, 4, 5, 6, 7, 7, 9, both 7s kept and labelled "a repeat counts every time"; the 4th ringed "median = 6", "3 below, 3 above", "position (7 + 1) ÷ 2 = 4th". f2: 6 blocks 4, 10, 7, 2, 9, 6 slide into order 2, 4, 6, 7, 9, 10; "(6 + 1) ÷ 2 = 3.5: halfway between the 3rd and 4th"; the 3rd and 4th bracketed, "(6 + 7) ÷ 2 = 6.5". |
+| `stat1-V6` | 2 | `B2` (f1), `B3` (f2) | The ordered row. f1: 7 value blocks out of order (9, 3, 7, 4, 7, 6, 5) slide into order (motion), 3, 4, 5, 6, 7, 7, 9, both 7s kept and labelled "a repeat counts every time"; the 4th ringed "median = 6", "3 before it, 3 after it", "position (7 + 1) ÷ 2 = 4th". f2: 6 blocks 4, 10, 7, 2, 9, 6 slide into order 2, 4, 6, 7, 9, 10; "(6 + 1) ÷ 2 = 3.5: halfway between the 3rd and 4th"; the 3rd and 4th bracketed, "(6 + 7) ÷ 2 = 6.5". |
 | `stat1-V7` | 2 | `B4` (f1), `B5` (f2) | The mode. f1: the values 2, 6, 2, 9, 2, 6 stacked as dots over a number line, the 2 column ringed "mode = 2, the value"; beside it "2 appears 3 times: 3 is how often, not the mode". A key across the bottom: "mean: share out · median: middle · mode: most common". f2: a tally list of favourite subjects (Maths \|\|\|\|, English \|\|\|\| \|\|, Art \|\|\|), the longest tally ringed "mode: the most common" (a tally, not a bar chart, which is Statistics 3). Beside it, "mean of subjects?" and "median of subjects?" struck through: "you can't add or order these labels". |
-| `stat1-V8` | 1 | `B6` | What a median means: 11 figures in a line from shortest to tallest, the 6th marked by a line "median"; the 5 to its left bracketed "5 shorter", the 5 to its right "5 taller"; under it, "as many below the median as above it". Different numbers from the step's own question. |
-| `stat1-V9` | 3 | `C1` (f1), `C3` (f2), `C4` (f3) | A frequency table is a short list. f1: goals 0, 1, 2, 3 across, matches 2, 3, 4, 1 below; under it the long list 0, 0, 1, 1, 1, 2, 2, 2, 2, 3 unfolding (motion), a third row "f × x: 0, 3, 8, 3", the label "Σfx = 14, Σf = 10" with "total of f × x = 14, total of f = 10, mean = 14 ÷ 10 = 1.4" under it. The 0 column is ringed: "2 matches, still counted". f2: the same table, the tallest frequency ringed "mode = 2 goals (not 4)". f3: the same table with a running-total row 2, 5, 9, 10; the 5th and 6th values marked in the unfolded list, "1 and 2: median 1.5". |
+| `stat1-V14` | 1 | `B4b` | The range: the values 4, 9, 15, 6 and 11 as dots on a number line, the smallest (4) and the largest (15) ringed, a bracket between them "range = 15 − 4 = 11"; beside it "4 to 15" struck through, "one number, not an interval". Different numbers from the step's question. |
+| `stat1-V8` | 1 | `B6` | What a median means: 11 figures in a line from shortest to tallest, the 6th marked by a line "median"; the 5 to its left bracketed "5 before it (shorter)", the 5 to its right "5 after it (taller)"; under it, the rule sentence word for word: "The median is the middle of the ordered list: as many values come before it as after it." Different numbers from the step's own question. |
+| `stat1-V9` | 3 | `C1` (f1), `C3` (f2), `C4` (f3) | A frequency table is a short list. f1: a top row labelled "x: goals" (0, 1, 2, 3) and a second row labelled "f: matches (the frequency)" (2, 3, 4, 1); under it the long list 0, 0, 1, 1, 1, 2, 2, 2, 2, 3 unfolding (motion), a third row "f × x: 0, 3, 8, 3", the scheme's line "μ = Σfx ÷ Σf" with "total of f × x = 14, total of f = 10, mean = 14 ÷ 10 = 1.4" under it. The 0 column is ringed: "2 matches, still counted". f2: the same table, the tallest frequency ringed "mode = 2 goals (not 4)". f3: the same table with a running-total row 2, 5, 9, 10; the 5th and 6th values marked in the unfolded list, "1 and 2: median 1.5". |
 | Exam picture | | `C2` | `lessons/img/stat1-2023-q4b.webp`, a copy of `exam-images/maths/2023/ordinary-p2-q4-2.webp` (980 × 245, read): part (b) only, its table and question, no answers printed. |
-| `stat1-V10` | 2 | `D1` (f1), `D2` (f2) | Grouped data. f1: a number line with a band 10-20, five dots scattered inside it, "exact values unknown", then all five slide to 15 (motion), "pretend each sits at the middle: (10 + 20) ÷ 2 = 15"; a dot at 20 sits in the next band, "20 goes in 20-30". f2: the D2 worked table (journey times 0-10, 10-20, 20-30; 4, 10, 6 people) with a new row "mid-interval value: 5, 15, 25", then f × x, "320 ÷ 20 = 16 minutes (an estimate)". |
+| `stat1-V10` | 3 | `D1` (f1), `D2` (f2), `D3` (f3) | Grouped data. f1: a number line with a band 10-20, five dots scattered inside it, "exact values unknown", then all five slide to 15 (motion), "pretend each sits at the middle: (10 + 20) ÷ 2 = 15"; a dot at 20 sits in the next band, "20 goes in 20-30". f2: the D2 worked table (journey times 0-10, 10-20, 20-30; 4, 10, 6 people) with a new row "mid-interval value: 5, 15, 25", then f × x, "320 ÷ 20 = 16 minutes (an estimate)". f3: the same table with a running-total row 4, 14, 20; the 10th and 11th people marked inside 10-20, "the median is in the group 10-20". |
 | `stat1-V11` | 1 | `E1` | Working back from a mean: four bars levelled at 15 (the mean line), "4 × 15 = 60 in total"; three known bars 10, 12, 20 stacked "= 42"; a dashed bar "? = 60 − 42 = 18". |
 | `stat1-V12` | 1 | `E2` | What a median forces: E2's worked row on a number line, 8, 12, 20, 25, 31, 40, the median 20 marked, "2 below, 3 above"; a dashed "?" block with an arrow into the left side, "needs 3 each side". |
 | `stat1-V13` | 1 | `E3` | Two unknowns sharing a total: a bar of length 25 split into p and q; q shrinks to its least, 8 (motion), and p grows to 17; labels "p + q = 25", "q at least 8", "p is greatest when q is least". |
 | Exam picture | | `exam` | `lessons/img/stat1-2022-q8c.webp`, **a new crop to be made**: rows about 300 to 576 of `exam-images/maths/2022/higher-p2-q8-3.webp` (982 × 576, whose top half prints part (b)). A test crop of exactly those rows, made in the scratchpad, holds (c) alone: its text, the 13-cell score table and the two blank answer lines, nothing of (b). |
 
-A picture is on every teaching step that brings in a new idea: A0-A5, B1-B6, C1-C4, D1-D2, E1-E3. 13 drawn visuals and 2
-exam pictures. `round-1`, `round-2`, `before` and `close` have none.
+A picture is on every teaching step that brings in a new idea: A0-A5, B1-B4, B4b, B5, B6, C1-C4, D1-D3, E1-E3. 14 drawn
+visuals and 2 exam pictures. E2's even-count tap has no picture of its own (`stat1-V12` shows the odd case). `round-1`, `round-2`, `before` and `close` have none.
 
 **Where KaTeX or a picture would be needed:**
 - A stacked fraction would read better than "134 ÷ 19" or "(15 + 16 + 19 + t + 26) ÷ 5 = 19.6" in C2, E1 and the exam
   note. Plain text works if the brackets are kept.
-- Σ in a tap is a symbol many students won't read aloud; taps say "the total of f × x" and `stat1-V9` f1 carries "Σfx"
-  as a label, so the student meets the scheme's notation (the 2023 OL Q4(b) scheme writes μ = Σfx/Σf).
+- Σ in a tap is a symbol many students won't read aloud; taps say "the total of f × x". C1 names "μ = Σfx ÷ Σf" once as
+  the scheme's translation and `stat1-V9` f1 prints it, so the student meets the line the scheme pays for (the 2023 OL
+  Q4(b) scheme opens μ = Σfx/Σf, and its High Partial is "Correct formula fully substituted").
 - Every table (frequency, grouped, the exam's scores) is a picture or quoted as a list; a table in plain-text taps is
   unreadable on a phone.
 - Coloured terms (f, x and f × x keeping one colour from line to line, as the skill lessons do) can be done in the
   pictures but not in plain-text taps (open decision 16).
 
 ## The steps
-Ids follow §5. Choice steps have exactly 3 options; **(right)** marks the right one. Scored choices: A1, A2, A3, A5, B5,
-C3, D1 (7). Right answers sit in position 1 twice (A3, D1), position 2 three times (A1, A5, C3) and position 3 twice
-(A2, B5): none holds more than half (§9). Each step gives its model answer first, then the question. Every typed note
+Ids follow §5. Choice steps have exactly 3 options; **(right)** marks the right one. Scored choices: A1, A2, A3, A5, B4b,
+B5, C3, D1 (8). Right answers sit in position 1 three times (A3, B4b, D1), position 2 three times (A1, A5, C3) and
+position 3 twice (A2, B5): none holds more than half (§9). Each step gives its model answer first, then the question. Every typed note
 also carries "Accept x, * or / for the signs" (decision 13); it is left out below to save space.
 
 **Which numbers each step uses**, so no question repeats another or its picture: hook and B1 worked, families 0, 1, 2,
 2, 3; B1 question 3, 5, 6, 6, 9, 10; B2 worked 9, 3, 7, 4, 7, 6, 5, question 14, 9, 21, 6, 17; B3 worked 4, 10, 7, 2, 9,
-6, half-done 26, 15, 30, 12, 15, 21, 22, 18; B4 picture 2, 6, 2, 9, 2, 6, question 4, 9, 2, 9, 5, 1, 9; V8 11 heights;
+6, half-done 26, 15, 30, 12, 15, 21, 22, 18; B4 picture 2, 6, 2, 9, 2, 6, question 4, 9, 2, 9, 5, 1, 9; B4b question 12, 30, 7, 25, 18, picture 4, 9, 15, 6, 11;
+V8 11 heights;
 B6 worked 30 students' marks, question 500 girls; `round-1` 2, 4, 4, 5, 10 and 11, 3, 8, 6, 14, 9 and 5, 8, 2, 8, 5, 8,
-1; C1 worked goals in 10 matches; C2 Rohan's points; C3 people in 25 cars; C4 worked C1's goals, half-done absences 9,
-5, 4, 2; D1 group 50-60; D2 worked journey times, half-done masses; E1 worked four numbers with mean 15, half-done 2024
-OL Q1(b); E2 worked median 20, half-done median 50; E3 worked mean 10, half-done mean 20; `round-2` goals in 25 matches,
+1 and 41, 18, 33, 52, 26, 47; C1 worked goals in 10 matches; C2 Rohan's points; C3 people in 25 cars; C4 worked C1's goals, half-done absences 9,
+5, 4, 2; D1 group 50-60; D2 worked journey times, half-done masses; D3 the same two tables; E1 worked four numbers with mean 15, half-done 2024
+OL Q1(b); E2 worked median 20, half-done median 50, even-count tap 2, 6, w, 15; E3 worked mean 10, half-done mean 20; `round-2` goals in 25 matches,
 lengths of 40 fish, six numbers with mean 12, absences 6, 4, 3, 2, a Maths paper's level; exam 13 garage scores;
 `close` families 0, 1, 1, 2, 3, 4.
 
 ### Part 1: types of data, and the averages of a list
 
 **`intro`** (0.5 min, teaching, next "Go", `short` "I'm short on time"). What the lesson is: the kinds of data, then the
-three averages, mean, median and mode, from a list, from a frequency table and from grouped data, and how to work
-backwards from a given mean or median. Why: `stat-averages` is on the Ordinary Level Paper 2 every year 2015-2026, and
+three averages, mean, median and mode, from a list, from a frequency table and from grouped data; the range of a list;
+and how to work backwards from a given mean or median. Why: `stat-averages` is on the Ordinary Level Paper 2 every year 2015-2026, and
 on the Higher papers in 7 of those 12 years (3 as the main skill) (`skill-tags.json`, counted 2026-12-14); every later
 statistics lesson uses the mean and the median. "Have your copybook, a pen and a calculator ready." "Nothing's marked,
 and a guess is fine."
@@ -319,13 +388,14 @@ labels have a natural order (small, medium, large). **Nominal**: they have none 
   rating is ordinal." "Walk, bus and car have no natural order: nominal. The film rating is ordinal: poor comes before
   fair, and fair before good." Right: "Yes. Poor, fair and good go in an order, so it's ordinal."
 
-**`A3` Counted or measured** (0.5 min, teaching, choice, `stat1-V4` f1; pack "discrete if it takes separate values you
+**`A3` Separate values or any value** (0.5 min, teaching, choice, `stat1-V4` f1; pack "discrete if it takes separate values you
 could list … continuous if any value in a range is possible"; pack more "Numerical continuous data is measured"; 2015 OL
 Q9(a) scheme: height "can take an infinity of values between any two consecutive whole numbers", read). Numerical data
-comes in two kinds too. **Discrete**: counted, so it takes separate values you could list (goals, pets). The number of
-children in a family, from the start, is counted: numerical discrete. **Continuous**: measured, so any value in a range
-is possible (time, mass, length). Trap, by name: discrete doesn't mean "whole numbers only". Shoe sizes 40, 40.5, 41 are
-separate values you could list, so shoe size is discrete (pack example).
+comes in two kinds too. **Discrete**: only separate values you could list, usually because it is counted (goals, pets).
+The number of children in a family, from the start, is counted: numerical discrete. **Continuous**: any value in a range
+is possible, usually because it is measured (time, mass, length). Separate values or any value in a range is the test;
+counted or measured is the usual sign. Trap, by name: discrete doesn't mean "whole numbers only". Shoe sizes 40, 40.5,
+41 are separate values you could list, with nothing allowed between them, so shoe size is discrete (pack example).
 - Model: the length of a leaf. (No option is named in `say` or drawn in `stat1-V4` f1.)
 - Question: "Which of these is numerical continuous data? Pick one." The length of a leaf, in cm **(right)**; the number
   of cars in a car park; the number of pages in a book.
@@ -338,16 +408,17 @@ separate values you could list, so shoe size is discrete (pack example).
 4, 5): Low Partial "Tick in Numerical Continuous with no explanation", High Partial "A tick and an incomplete
 explanation", read; pack tip "a correct choice with no reason earns only part of the marks"). On the paper this comes as
 "Tick one box … Explain your choice." The tick alone earns only low partial credit: the reason earns the rest. Worked,
-thinking aloud, on height: "Numerical continuous: height is measured, and it can take any value between two whole
-numbers, like 164.37 cm." (That is 2015 OL Q9(a)'s own answer, already walked in the pack; used here as the worked case,
-never as a question.) Half-done: Bear gives the type; the student writes the reason.
+thinking aloud, on height: "Numerical continuous. Height is a number and can take an infinity of values between any two
+consecutive whole numbers (it is measured)." (That is the 2015 OL Q9(a) scheme's own sentence, read, with "(it is
+measured)" added. The part is already walked in the pack; it is used here as the worked case, never as a question.) Half-done: Bear gives the type; the student writes the reason.
 - Model: the number of messages is counted, so it takes separate values you could list (12, 13, 14), not any value in a
   range.
 - Prompt: "The number of text messages each student sent yesterday is numerical discrete data. Explain why it is
   numerical discrete, in one line."
 - Note: "Half-done. Model: messages are counted, so they take separate values you could list (12, 13, 14), not any value
-  in a range. If they only say 'it's a number', it's partly: that makes it numerical, not discrete; ask counted or
-  measured. If 'because it's a whole number', it's partly: say counted, separate values. 1 line."
+  in a range. If they only say 'it's a number', it's partly: that makes it numerical, not discrete; ask whether it
+  takes separate values or any value in a range. If 'because it's a whole number', it's partly: say separate values you
+  could list. 1 line."
 
 **`A5` One value or two** (0.5 min, teaching, choice, `stat1-V5`, **optional**; `skills.json` `stat-data-types` output
 "univariate/bivariate"; syllabus 1.6 "describe the sample (both univariate and bivariate data)"). **Univariate** data
@@ -361,7 +432,7 @@ tagged past part asks this, and nothing later in this lesson needs it.
   pairs: that one is bivariate." "Colours are one value for each student (and categorical): univariate. The cars, with
   an age and a price each, are bivariate." Right: "Yes. Two values for each car, kept in pairs."
 
-#### Teach B: mean, median and mode of a list (`stat-averages`)
+#### Teach B: mean, median, mode and range of a list (`stat-averages`)
 
 **`B1` The mean** (1 min, teaching, worked then typed alone, `stat1-V1` f2; pack "what": "the mean shares the total out
 equally"). The mean is the total shared out equally: add all the values, then divide by how many there are. The hook:
@@ -378,7 +449,7 @@ median is the middle value once the data is in order"; 2024 OL Q1(a)(i)-(ii) sch
 first of three items, read). Put the values in order, smallest to largest, first. A repeated value stays in every time
 it appears. With an odd number of values, the median is the one in the middle: for n values it is at position
 (n + 1) ÷ 2. Worked: 9, 3, 7, 4, 7, 6, 5 in order is 3, 4, 5, 6, 7, 7, 9; (7 + 1) ÷ 2 = 4, the 4th value, 6, with 3
-below and 3 above. Trap, by name: (n + 1) ÷ 2 gives the position, not the median.
+values before it and 3 after it in the ordered row. Trap, by name: (n + 1) ÷ 2 gives the position, not the median.
 - Model: in order 6, 9, 14, 17, 21; the 3rd value, 14.
 - Prompt: "Find the median of 14, 9, 21, 6 and 17. Give the ordered list, then the median."
 - Note: "Model: 6, 9, 14, 17, 21; (5 + 1) ÷ 2 = 3, the 3rd value, 14. If 21, they took the middle of the unordered list:
@@ -405,6 +476,19 @@ the mode is the most common.
 - Note: "Model: 9, which appears 3 times. If 3, that's how often, not the value: the mode is 9. If 5, that's the
   median, the middle. If 5.57 or 5.6, that's the mean. The mode is the most common value. 1 line."
 
+**`B4b` The range** (0.5 min, teaching, choice, `stat1-V14`; `maths-content.js` maths22 "Range = max − min"; syllabus
+1.6 "variability – range"; 2026 OL Q5(a)(i) scheme "Range: 15 [mins] (23 − 8)", read; trap from `maths-exam-info.js`
+line 330, "Writing the range as an interval 54 to 85 instead of 31", and the 2026 HL Q1(a) scheme's "Apply a * once
+if the range and/or the IQR are given as an interval instead of a value", read). The range is not an average: it says how spread
+out the values are. The range is the largest value minus the smallest. It is one number, never an interval like "from
+4 to 15". (Statistics 4 measures spread in other ways.)
+- Model: 23. (`stat1-V14` uses different numbers.)
+- Question: "Find the range of 12, 30, 7, 25 and 18. Pick one." 23 **(right)**; 7 to 30; 18.
+- Replies: "7 to 30 gives the smallest and the largest, but the range is one number: 30 − 7 = 23." "18 is the median,
+  the middle of 7, 12, 18, 25, 30. The range is the largest minus the smallest: 30 − 7 = 23." Right: "Yes. The largest
+  minus the smallest, 30 − 7 = 23: one number."
+- Checked: range 23, median 18.
+
 **`B5` Which average fits labels** (0.5 min, teaching, choice, `stat1-V7` f2). For categorical nominal data the mode is
 the only average: you can find the most common favourite subject, but you can't add subjects for a mean or put them in
 order for a median.
@@ -418,8 +502,8 @@ order for a median.
 **`B6` What the median tells you** (2.5 min at 0.5 a mark, teaching, worked sentence then a real part alone, `stat1-V8`;
 2015 OL Q9(b)(iii) model answer "250 girls are 164·5 cm tall or taller and 250 girls are 164·5 cm tall or shorter",
 read; 2024 OL Q1(a)(ii) scheme "Explanation: Half the students scored more than 74 and half scored less", read; learn tip
-B76 "The explanation is a mark of its own"). The median splits the ordered data in two: there are as many values below
-it as above it. When a question asks what the median means, name both halves, with the number and the people in the
+B76 "The explanation is a mark of its own"). The median is the middle of the ordered list: as many values come before
+it as after it. When a question asks what the median means, name both halves, with the number and the people in the
 question. Worked, on a different case: "The median mark of 30 students is 62. This means half the students, 15, scored
 62 or more, and half, 15, scored 62 or less." Then 2015 OL Q9(b)(iii), quoted in full without its crop
 (`exam-images/maths/2015/ordinary-p2-q9-b.webp` also prints the table and (i), (ii)). Bear says this is a real Ordinary
@@ -436,23 +520,25 @@ Level part, to try alone.
   Presents an incomplete explanation e.g. 'Half are tall'. Full Credit: Indicates 'middle' of the sample." Model answer
   from `ordinary-p2-q9-ms-1.webp` (both read).
 
-**`round-1` Marked round 1** (2 min, practice, Sonnet; box title "Round 1"; invented, so no marks shown). Copybook
-first; type the answers.
+**`round-1` Marked round 1** (2 min, practice, Sonnet; box title "Round 1"; invented, so no marks shown; 5 questions,
+the §11 limit). Copybook first; type the answers.
 1. "Classify the mass of a newborn baby as categorical nominal, categorical ordinal, numerical discrete or numerical
    continuous, and give a reason in one line." Model: numerical continuous: mass is measured and can take any value in a
    range, like 3.45 kg.
 2. "Find the mean of 2, 4, 4, 5 and 10. Give a number." Model: 25 ÷ 5 = 5.
 3. "Find the median of 11, 3, 8, 6, 14 and 9. Give a number." Model: in order 3, 6, 8, 9, 11, 14; (8 + 9) ÷ 2 = 8.5.
 4. "Find the mode of 5, 8, 2, 8, 5, 8 and 1. Give a number." Model: 8 (three times).
+5. "Find the range of 41, 18, 33, 52, 26 and 47. Give a number." Model: 52 − 18 = 34.
 - Note traps as conditions: "If question 1 has the type with no reason, it's partly. If question 3 is 7, they took the
   middle two of the unordered list (8 and 6): confront it, order first. If question 3 is 8 or 9, halfway between the
-  middle two. If question 3 is 3.5, that's the position. If question 4 is 3, they gave how often, not the value." Ends
+  middle two. If question 3 is 3.5, that's the position. If question 4 is 3, they gave how often, not the value. If
+  question 5 is '18 to 52', the range is one number: 34. If 52, that's the largest value: take away the smallest." Ends
   "Mark each right, partly or wrong, and fix what's wrong."
 
 **Fix reserve, Part 1** (2 min, teaching): one fix by the rule below.
 
-**`half`** (0.5 min, `milestone: "half"`, "Start the second half"). That's the kinds of data and the three averages of a
-list. The second half finds them from tables, estimates a mean from grouped data, works backwards from a given mean or
+**`half`** (0.5 min, `milestone: "half"`, "Start the second half"). That's the kinds of data, the three averages of a list and
+the range. The second half finds them from tables, estimates a mean from grouped data, works backwards from a given mean or
 median, and ends on a real Higher Level question.
 
 ### Part 2: tables, grouped data and working backwards
@@ -460,20 +546,22 @@ median, and ends on a real Higher Level question.
 #### Teach C: averages from a frequency table (`stat-averages`)
 
 **`C1` Mean from a frequency table** (0.5 min, teaching, worked, next "Continue", `stat1-V9` f1; pack example "Multiply
-each value by its frequency and add. Then divide by n"; 2023 OL Q4(b) scheme "μ = Σfx/Σf", read). A frequency table is a
-short way to write a list: 4 matches with 2 goals means the value 2 written 4 times. So the total of all the values is
+each value by its frequency and add. Then divide by n"; 2023 OL Q4(b) scheme "μ = Σfx/Σf", read). In a frequency table, x
+is the value (here, goals) and f is the frequency: how many times that value appears (here, matches). A frequency table
+is a short way to write a list: 4 matches with 2 goals means the value 2 written 4 times. So the total of all the values is
 the total of f × x, and how many values there are is the total of f. The mean is still total ÷ how many: the total of
 f × x divided by the total of f. Worked: goals in 10 matches, 0 goals in 2, 1 in 3, 2 in 4, 3 in 1: total of f = 10,
 total of f × x = 0 + 3 + 8 + 3 = 14, mean 14 ÷ 10 = 1.4. Trap, by name: don't average 0, 1, 2 and 3, and don't divide by
-the 4 columns. Divide by the total of f, the 10 matches. The 2 matches with 0 goals still count in it. (The picture
-carries "Σfx" and "Σf" as labels; the taps don't use Σ.) C2 checks it.
+the 4 columns. Divide by the total of f, the 10 matches. The 2 matches with 0 goals still count in it. One tap names
+how the marking scheme writes it, printed on the picture: "μ = Σfx ÷ Σf. μ is the mean, and Σ means 'the total of'."
+Named once as a translation (§7), never asked for. C2 checks it.
 
 **`C2` A real one: points per game** (5 min at 0.5 a mark, teaching, half-done typed, img `stat1-2023-q4b.webp`). 2023 OL
 Q4(b). Bear says this is a real Ordinary Level part, that a calculator is fine, and starts it: the total of f is 4 + 5 +
 4 + 2 + 3 + 1 = 19, and the first two products are 4 × 0 = 0 and 5 × 6 = 30.
 - Model: total of f × x = 0 + 30 + 32 + 20 + 36 + 16 = 134; total of f = 19; 134 ÷ 19 = 7.0526… = 7.05.
 - Prompt (the paper's facts, Bear's start, then its question): "Rohan scored 0 points in 4 games, 6 points in 5 games, 8
-  points in 4 games, 10 points in 2 games, 12 points in 3 games and 16 points in 1 game. The total of f is 19. The first
+  points in 4 games, 10 points in 2 games, 12 points in 3 games and 16 points in 1 game. Here x is the number of points and f is the number of games. The total of f is 19. The first
   two products are 4 × 0 = 0 and 5 × 6 = 30. 2023 Ordinary Level Q4(b): Work out Rohan's mean number of points per game,
   based on the values in the table. Give your answer correct to 2 decimal places. Type the total of f × x, then the
   mean."
@@ -515,7 +603,8 @@ the middle of 0, 1, 2, 3. Half-done: Bear gives the running total for a new tabl
 
 **`D1` Groups, and the middle of a group** (0.5 min, teaching, choice, `stat1-V10` f1; pack "what": "It estimates the
 mean, because you no longer know the exact values. Pretend every value in a group sits at the middle of that group, the
-mid-interval value"; 2025 HL Q4(c) question "Note: 24 – 30 means 'at least 24, and less than 30', and so on", read).
+mid-interval value"; boundary notes printed on 2021 OL Q7(a) ("25 − 35 means 25 years and over but less than 35
+years"), 2023 OL Q9(a) and 2025 HL Q4(c) ("at least 24, and less than 30"), all read; 2015 OL Q9(b) prints none).
 Sometimes a table gives groups, like 10-20 minutes, not exact values. Papers usually print what that means, as in
 "10-20 means at least 10 and less than 20": then a value of 20 goes in the next group, 20-30. You can't know each value, so you can only **estimate** the mean. Pretend
 every value in a group sits at its middle, the mid-interval value: add the two ends of the group and halve. For 10-20,
@@ -527,17 +616,40 @@ every value in a group sits at its middle, the mid-interval value: add the two e
 
 **`D2` Estimate the mean of grouped data** (1 min, teaching, worked then half-done typed, `stat1-V10` f2; learn tip B77
 "Start by finding the mid-interval values. It is the first step the marks are tied to", source 2025 HL Q4(c) scheme
-"Step 1. Finds mid-interval values" of four steps (`exam-images/maths/2025/higher-p2-q4-ms-2.webp`, read for version
-2)). Then it is C1's method with the mid-interval values as x. Worked: journey times 0-10 minutes, 4 people; 10-20, 10
+"Step 1. Finds mid-interval values" of four steps (`exam-images/maths/2025/higher-p2-q4-ms-2.webp`, read); 2021 OL Q7(a)(iv)
+scheme, 10C (0, 3, 7, 10): High Partial "Consistent incorrect mid interval values, finished correctly", Low Partial
+"Division by 100" (`exam-images/maths/2021/ordinary-p2-q7-ms-2.webp`, read)). Then it is C1's method: x is the
+mid-interval value and f is the number in the group. If a table gives percentages instead of numbers, the total of f is
+100. Worked: journey times 0-10 minutes, 4 people; 10-20, 10
 people; 20-30, 6 people. Mid-interval values 5, 15, 25; total of f × x = 20 + 150 + 150 = 320; total of f = 20; 320 ÷ 20
 = 16 minutes, an estimate. Half-done: Bear gives the first mid-interval value of a new table.
 - Model: mid-interval values 45, 55, 65, 75; total of f × x = 3(45) + 8(55) + 6(65) + 3(75) = 1190; 1190 ÷ 20 = 59.5 kg.
 - Prompt: "The masses of 20 students: 40-50 kg, 3 students; 50-60 kg, 8 students; 60-70 kg, 6 students; 70-80 kg, 3
-  students. The first mid-interval value is 45. Give the other three mid-interval values, the total of f × x, and the
+  students. Here x is the mid-interval value and f is the number of students. The first mid-interval value is 45. Give the other three mid-interval values, the total of f × x, and the
   estimated mean mass in kg."
 - Note: "Half-done, invented. Model: 45, 55, 65, 75; 135 + 440 + 390 + 225 = 1190; 1190 ÷ 20 = 59.5 kg. If 64.5 or 54.5,
-  they used the top or bottom ends of the groups: confront it, use the mid-interval values. If 297.5, they divided by
+  they used the top or bottom ends of the groups: confront it, use the mid-interval values; done all through, that
+  drops the part to 7 of 10 at best. If 59, they took the groups as 40-49, 50-59 (mid-values 44.5, 54.5…): accept it, a
+  scheme allows it. If 297.5, they divided by
   the 4 groups: divide by the 20 students. 59.5 is an estimate: the exact mean can't be known from groups. 1 line."
+
+**`D3` Which group holds the median** (1 min, teaching, worked then half-done typed, `stat1-V10` f3; `stat-averages`;
+2021 OL Q7(a)(iii) "write down the age group which contains the median age", 5B (0, 2, 5), and 2023 OL Q9(a)(ii)
+"Estimate the median time", 5C (0, 3, 4, 5): full credit "any value of median in the range 60 ≤ median < 90", High
+Partial "[60–90] interval indicated", Zero Credit "Mean = 83·7", all read; C4's running total). From groups you can't
+find the median exactly, only the group that holds it. Use C4's running total. Worked on D2's journey times: 20 people,
+so the middle two are the 10th and 11th; the running total is 4, 14, 20, so both are in 10-20, and the median is in the
+group 10-20 minutes. If a question asks for the group, give the group. If it asks you to estimate the median, give one
+value inside that group, like 15. Trap, by name: the estimated mean, 16, is a different thing from the median.
+Half-done: Bear gives the running total for D2's masses.
+- Model: the 10th and 11th students; both in 50-60 kg.
+- Prompt: "The masses of 20 students: 40-50 kg, 3 students; 50-60 kg, 8 students; 60-70 kg, 6 students; 70-80 kg, 3
+  students. The running total is 3, 11, 17, 20. Give the positions of the middle two students, then the group that holds
+  the median mass."
+- Note: "Half-done, invented. Model: the 10th and 11th; the running total passes 3 and reaches 11 in 50-60, so both are
+  in 50-60 kg. If 59.5, that's the estimated mean of these masses (1190 ÷ 20), not the median: give the group. If 60-70,
+  check where the running total passes 10. If 10.5, that's the position. Accept the group with or without 'kg'. 1 line."
+- Checked: running totals 4, 14, 20 and 3, 11, 17, 20.
 
 #### Teach E: working backwards from a given average (`stat-averages`)
 
@@ -546,24 +658,30 @@ people; 20-30, 6 people. Mid-interval values 5, 15, 25; total of f × x = 20 + 1
 total ÷ how many, then total = mean × how many. Worked: four numbers have a mean of 15, so they add to 4 × 15 = 60; three
 of them are 10, 12 and 20, which add to 42; the fourth is 60 − 42 = 18. Trap, by name: the mean is not one of the
 values, and averaging the known numbers gives nothing. Use mean × how many. Half-done, on a real Ordinary Level part:
-Bear writes the mean as total ÷ how many, "(15 + 16 + 19 + t + 26) ÷ 5 = 19.6".
+Bear writes the mean as total ÷ how many, "(15 + 16 + 19 + t + 26) ÷ 5 = 19.6". One tap says that this first line alone,
+the formula with every number in, is worth 5 of the 10 marks on this part's scheme.
 - Model: 19.6 × 5 = 98; 15 + 16 + 19 + 26 = 76; 76 + t = 98; t = 22.
 - Prompt (the paper's facts, then its question): "Five students' scores were 15, 16, 19, t and 26, where t ∈ N (t is a
   natural number: 1, 2, 3 and so on). 2024 Ordinary Level Q1(b): The mean of the five scores is 19.6. Work out the value
   of t. The first line is (15 + 16 + 19 + t + 26) ÷ 5 = 19.6. Type the total of the five scores, then t."
 - Note: "Half-done, 2024 OL Q1(b), 10 marks, scale 10C (0, 4, 5, 10). Model: total 19.6 × 5 = 98; the four known scores
-  add to 76; t = 98 − 76 = 22. Low partial (4): correct relevant formula, or some addition of terms. High partial (5):
-  correct formula fully substituted. If wrong, ask for their total of the five scores. If 19, they averaged the four
+  add to 76; t = 98 − 76 = 22. Bear's line is High Partial (5); 98 and t = 22 complete it to 10. If wrong, ask for their total of the five scores. If 19, they averaged the four
   known scores: confront it, the mean gives the total, 19.6 × 5. If 3.92 or 4, they divided by 5 instead of multiplying.
   Help one step at a time. 1 line."
 - Scale read from `exam-images/maths/2024/ordinary-p2-q1-ms-1.webp`; question from `ordinary-p2-q1-2.webp`.
 
-**`E2` What a median forces** (1 min, teaching, worked then half-done typed, `stat1-V12`; source: B2's "3 below, 3
-above", and the 2024 OL Q1(a) scheme's ordered row with X lowest and Y highest, read). With an odd number of values, the
-median has as many values below it as above it: of 7 values, 3 and 3. So if you know the median and all but one value,
+**`E2` What a median forces** (1 min, teaching, worked then half-done typed, `stat1-V12`; source: B2's position rule
+and the 2024 OL Q1(a) scheme's ordered row with X lowest and Y highest, read; for the even-count tap, the 2022 OL
+Q3(a)(iii) scheme, 5C (0, 2, 3, 5), Low Partial "Indicates average of two numbers", High Partial "Works to 21", and the
+2026 OL Q5(a)(iii) scheme's trial "8, 11, 15, 15, 17, 20, 20, 23, Median = 16", both read). With an odd number of values that are all
+different, the median has exactly as many values below it as above it: of 7 values, 3 and 3. (When values repeat, only the
+places before and after it in the list must match, not the counts below and above.) So if you know the median and all but one value,
 count each side. Worked: seven different whole numbers have a median of 20; six are 8, 12, 20, 25, 31 and 40. Below 20:
 8 and 12, two. Above 20: 25, 31 and 40, three. The median needs three on each side, so the seventh number is below 20.
-"Different whole numbers" then gives a limit: the greatest it can be is 19. Half-done: Bear counts one side.
+"Different whole numbers" then gives a limit: the greatest it can be is 19. Half-done: Bear counts one side. Last tap,
+worked, the even count: with an even number of values the median is halfway between the middle two, so knowing the
+median and one of them gives the other. Four numbers in order are 2, 6, w and 15, with a median of 7: halfway between 6
+and w is 7, so 6 + w = 14 and w = 8. (Checked: the median of 2, 6, 8, 15 is 7.)
 - Model: k is above 50 (4 values below 50, only 3 above); the least k can be is 51.
 - Prompt: "Nine different whole numbers have a median of 50. Eight of them are 31, 42, 45, 48, 50, 58, 63 and 70. Four
   of them, 31, 42, 45 and 48, are below 50. The ninth number is k. Is k above 50 or below 50? Then give the least whole
@@ -575,13 +693,15 @@ count each side. Worked: seven different whole numbers have a median of 20; six 
 **`E3` Two unknowns that share a total** (1 min, teaching, worked then half-done typed, `stat1-V13`; source: E1's
 total = mean × how many; the reasoning step is in no source the lesson may cite, see "Analogies, and facts not in the
 sources"). When two unknown values must add to a fixed total, one is as big as it can be when the other is as small as
-it is allowed to be. Worked: four numbers have a mean of 10, so they add to 40. Two of them are 6 and 9, which add to
-15, so the other two, p and q, add to 25. p and q are whole numbers, each at least 8. p is greatest when q is least, 8:
-p = 25 − 8 = 17. Half-done: Bear gives the sum of the two unknowns.
-- Model: b is least at 15, so a = 43 − 15 = 28.
-- Prompt: "Five numbers have a mean of 20. Three of them are 14, 18 and 25, so the other two, a and b, add to
-  100 − 57 = 43. a and b are whole numbers, each at least 15. Find the greatest value a could be. Give a whole number."
-- Note: "Half-done, invented. Model: a is greatest when b is least, 15: a = 43 − 15 = 28. If 21.5, they shared 43
+it is allowed to be. Worked: four numbers have a mean of 10, so they add to 4 × 10 = 40. Two of them are 6 and 9.
+Write the equation first: 6 + 9 + p + q = 40, so p + q = 25. p and q are whole numbers, each at least 8. p is greatest
+when q is least, 8: p = 25 − 8 = 17. Half-done: Bear gives the mean, the known values and the lower limit; the student
+writes the equation, then the greatest value.
+- Model: 14 + 18 + 25 + a + b = 5 × 20 = 100, so a + b = 43; a is greatest when b is least, 15: a = 28.
+- Prompt: "Five numbers have a mean of 20. Three of them are 14, 18 and 25. The other two, a and b, are whole numbers,
+  each at least 15. Write the equation for a + b, then give the greatest value a could be."
+- Note: "Half-done, invented. Model: 14 + 18 + 25 + a + b = 100 (5 × 20), so a + b = 43; a is greatest when b is least,
+  15: a = 43 − 15 = 28. If the equation is missing, ask for it: that line earns marks on its own. If 21.5, they shared 43
   equally: confront it, the greatest a needs the least b. If 43, b can't be 0: it is at least 15. If 15, that is the
   least b, not the greatest a. 1 line."
 - Checked: 14 + 18 + 25 + 28 + 15 = 100; 6 + 9 + 17 + 8 = 40.
@@ -602,27 +722,28 @@ p = 25 − 8 = 17. Half-done: Bear gives the sum of the two unknowns.
 5. "Classify the level of a student's Maths paper (Foundation, Ordinary or Higher) as categorical nominal, categorical
    ordinal, numerical discrete or numerical continuous, and give a reason in one line." Model: categorical ordinal: a
    label with a natural order.
-- Note draft (824 characters by `node`, before the wrapper and the "mark each one" line; to be counted at build against
-  §11's 1,200): model answers as above, then "If 1 is 1.44, it is partly: the question asks 1 decimal place. If 1
-  divides by 5, divide by the 25 matches. If 2 uses the ends of the groups, confront it: mid-interval values. If 3
+- Note draft (824 characters by `node` in version 2; version 3's two new conditions add 78, so about 902, before the
+  wrapper and the "mark each one" line; to be counted at build against §11's 1,200): model answers as above, then "If 1 is 1.44, it is partly: the question asks 1 decimal place. If 1
+  divides by 5, divide by the 25 matches. If 2 uses the ends of the groups (34.5 or 44.5), confront it: mid-interval values. If 2 is 39, they took whole-number
+  groups (20-29…): accept it. If 3
   averages the five known numbers, confront it: the mean gives the total, 6 × 12. If 4 gives 6 as the mode, that is the
   frequency: the mode is the value, 0 days. If 5 says nominal: Foundation, Ordinary and Higher have an order. Accept x,
   * or / for the signs. Mark each right, partly or wrong, and fix what is wrong."
 
 **Fix reserve, Part 2** (2 min, teaching): one fix after `round-2`, by the rule below, before the exam (art. 17).
 
-**`before` Habits for the paper** (0.5 min, teaching, `redo: true`, next "I'm ready"). Missed taps come back first. Two
-taps, three habits each (about 45 words a tap).
-- Tap 1, the averages:
-  - Order the values before a median, repeats included. The ordering earns marks of its own (2024 OL Q1(a) scheme,
-    read).
-  - Explain a median in the question's words: as many at or above it as at or below it, with the number.
-  - The mode is a value, never a frequency.
-- Tap 2, the working:
-  - Write total ÷ how many with every number in before you work it out: that line earns high partial credit if the
-    arithmetic slips (2023 OL Q4(b), 2024 OL Q1(b) schemes, read).
-  - Round exactly as asked: wrong rounding costs a mark (2023 OL Q4(b)).
-  - A given mean gives you a total, mean × how many. Work in the copybook; in the box, type the key lines.
+**`before` Habits for the paper** (0.5 min, teaching, `redo: true`, next "I'm ready"). Missed taps come back first. Four
+taps (word counts by script, each under §7's 60):
+- Tap 1, the median (56 words): "Order the values before you find a median, repeats included. Ordering is one of the
+  three things marked when a median is asked for (2024 Ordinary Level Q1(a)). To explain a median, use the question's
+  people and numbers. The median is the middle of the ordered list: as many values come before it as after it."
+- Tap 2, mode and range (27 words): "The mode is a value, never a frequency. The range is one number, the largest value
+  minus the smallest, never an interval like 'from 4 to 15'."
+- Tap 3, the working line (55 words): "Write total ÷ how many with every number in before you work it out. That line earns
+  high partial credit if the arithmetic slips (2023 and 2024 Ordinary Level). A right answer with no working doesn't
+  always earn full marks: on 2025 Higher Level Q4(c) it earned 3 of 10. So always write the line."
+- Tap 4, the rest (31 words): "Round exactly as asked: wrong rounding costs a mark. A given mean gives you a total, mean ×
+  how many. Work in your copybook; in the box, type the key lines."
 
 **`exam` A real exam question** (5 min, exam, Sonnet, img `stat1-2022-q8c.webp`). See "The exam".
 
@@ -640,13 +761,14 @@ was a whole number was a guess; now it is 1.6. A fresh case:
 |---|---|---|
 | `A5` One value or two | 0.5 | No tagged past part asks univariate or bivariate, and nothing later in this lesson needs it (§8's rule). But it is in the skill's `skills.json` output and syllabus 1.6, and Statistics 6 (scatter plots) relies on it, so a student who skips it misses a course idea (open decision 10). |
 
-- **With it:** 43.5 minutes, teaching 31.5 (72%; 67% strict), testing 10.5. **Without it:** 43 minutes, teaching 31
-  (72%; 66% strict), testing 10.5.
+- **With it:** 45 minutes, teaching 33 (73%; 68% strict), testing 10.5. **Without it:** 44.5 minutes, teaching 32.5
+  (73%; 67% strict), testing 10.5.
 - Every other teaching step is asked on a past paper or needed by a later step, so it isn't marked (§8's rule). Candidate
   that nearly fails the rule, for the user: `A2` (nominal against ordinal is never asked alone 2015-2026, but B5's "which
   average fits" leans on it, the 2015 tick-box lists both, and `round-2` question 5 asks it). Making it optional would
   save 0.5 more.
-- No whole skill is optional: A keeps A1-A4; B keeps B1-B6; C keeps C1-C4; D keeps D1-D2; E keeps E1-E3.
+- No whole skill is optional: A keeps A1-A4; B keeps B1-B6 and B4b; C keeps C1-C4; D keeps D1-D3; E keeps E1-E3. B4b
+  (range) is asked on three OL papers, and D3 on two, so neither is optional by §8's rule.
 
 ## The exam
 **2022 HL Q8(c), 10 marks, on `stat1-2022-q8c.webp`.** Bank id `maths-pp-2022-higher-p2-q8`, part "(c)", 10 marks
@@ -659,8 +781,8 @@ was a whole number was a guess; now it is 1.6. A fresh case:
   value of S:".
 - `say`: "This is 2022 Higher Level, Paper 2, Question 8(c). Answer as you would in the exam: no notes, no hints. Do your
   working in your copybook, then type the key lines of your working and both answers."
-- Box title "2022 Higher Level, Q8(c): 10 marks". One question: the printed text and the 13 scores as a list, ending
-  "Find the least value and the greatest value that S could be. (10 marks)"
+- Box title "2022 Higher Level, Q8(c): 10 marks". One question, starting "(c)" (§12): the printed text and the 13 scores as a
+  list, ending "Find the least value and the greatest value that S could be. (10 marks)"
 - **Model** (scheme, read on `exam-images/maths/2022/higher-p2-q8-ms-2.webp`): Mean = (534 + S + M) ÷ 13 = 52;
   534 + S + M = 676; S + M = 142. "Median = 54, so the least value S could be is 55". Greatest value of S = 142 − 55 =
   87. (Checked by script: the 11 known scores total 534; in order 24, 28, 30, 42, 46, 50, 54, 57, 61, 68, 74, so 6 are
@@ -705,10 +827,10 @@ was a whole number was a guess; now it is 1.6. A fresh case:
     HL Q5(a) (correlation), 2026 HL Q1(a) (quartiles).
 - **A different case from every worked example** (§5, §17.2): no earlier step has a mean and a median given together,
   or the exam's scores, garage, paper or picture. E1 has one unknown and a mean; E2 one unknown and a median; E3 two
-  unknowns and a mean with the lower limit given outright; `round-2` question 3 one unknown and a mean. No worked
+  unknowns and a mean with the lower limit given outright (the student writes the equation); `round-2` question 3 one unknown and a mean. No worked
   example's model answer would score on (c).
-  **Honestly:** E2 teaches the exam's lower-limit step, E1 its mean-to-total step and E3 its "greatest = total − least"
-  step. What is left for the exam is joining them: finding the lower limit from the median (both unknowns, not one) and
+  **Honestly:** E2 teaches the exam's lower-limit step, E1 its mean-to-total step, and E3 both its equation in two unknowns
+  (the line the scheme pays Mid Partial for) and its "greatest = total − least" step. What is left for the exam is joining them: finding the lower limit from the median (both unknowns, not one) and
   using it in E3's move (open decision 5).
 - **Guided practice first** (art. 13): the median of an ordered list (B2, B3, `round-1`), mean to total (E1, `round-2`
   question 3), counting each side of a median (E2), two unknowns sharing a total (E3).
@@ -718,7 +840,7 @@ was a whole number was a guess; now it is 1.6. A fresh case:
 ## The 15-minute version (15 minutes; teaching 11.5; not built)
 1. `intro` (0.5), `check-1` order of operations (0.5).
 2. Hook `A0` (1).
-3. Teach (8 min): `A1` numbers or labels (0.5); `A3` counted or measured (0.5); `B1` the mean (1); `B2` the median, odd
+3. Teach (8 min): `A1` numbers or labels (0.5); `A3` separate values or any value (0.5); `B1` the mean (1); `B2` the median, odd
    (1); `B3` the median, even (1); `B4` the mode (1); `C1` frequency-table mean, worked, then version 1's invented
    half-done (pets in 20 houses: total of f is 20; model 25 ÷ 20 = 1.25) (1); `D2` grouped mean, with D1's mid-interval
    line folded into its first tap (1); `E1` mean back to a total, worked, then an invented half-done ("Six numbers have a
@@ -732,7 +854,8 @@ was a whole number was a guess; now it is 1.6. A fresh case:
   **Teaching 77%**, or 9.5 of 13 (73%) without the fix. No real exam part is used, so the per-mark question doesn't
   arise, and there is no exam, so no strict reading applies.
 - It drops nominal and ordinal (A2, A4, A5), "which average fits" (B5), what a median means (B6), the real parts (C2,
-  E1), the table mode and median (C3, C4), E2, E3, both full rounds and the exam. The exam ending needs at least 5 more
+  E1), the table mode and median (C3, C4), the range (B4b), the median's group (D3), E2, E3, both full rounds and the
+  exam. The exam ending needs at least 5 more
   minutes, so the HL part goes to the next sitting.
 
 ## The 5-minute version (5 minutes; teaching 4, or 2 without the fix; not built): one idea, one check
@@ -751,8 +874,21 @@ was a whole number was a guess; now it is 1.6. A fresh case:
   and the total of f), since he can't see it.
 - Signs: every typed note accepts "x", "*" and "/" (decision 13).
 - Level (not built): all three skills are Junior Cycle or Ordinary Level; OL and HL take the same lesson. An OL ending,
-  if one is wanted: 2024 OL Q1(a)(i)-(ii) is 15D, over 12; 2022 OL Q3(a)(iii), 2025 OL Q6(b) and 2020 OL Q8(a)(iii) are
-  unwalked candidates whose scheme images were **not** opened.
+  if one is wanted (open decision 4), from schemes read for version 3:
+  - **2025 OL Q6(b)**, 10 marks, 10D (0, 3, 5, 7, 10), "Four items involved in solution: Median of 9; Mode of 6, 6; Range
+    of 11; Mean of 10". Five whole numbers from all three averages and the range. Walked nowhere (learn B83 cites only
+    (a)(i)). Question `exam-images/maths/2025/ordinary-p2-q6-2.webp` holds (b) alone; scheme `-ms-1.webp`.
+  - **2026 OL Q5(a)(ii),(iii)**, 10 marks, 10D (0, 3, 5, 8, 10): the median of 7 guesses, then which box must be true of
+    an eighth guess that makes the median 16, with a justification. Low Partial includes "correct box ticked or a value
+    trialled". The latest paper, tagged `stat-averages`, walked nowhere (grep of packs, `lessons/out/` and `learn/out/`
+    for `2026-ordinary-p2-q5`: 0 hits). Its question shares a page with (a)(i) (`ordinary-p2-q5-1.webp`), so quote the
+    stem and the 7 values in full, or crop (ii)-(iii) with the list. If chosen, `round-2` question 3 becomes the
+    even-count case in open decision 5.
+  - Ruled out: 2024 OL Q1(a)(i)-(ii) is 15D, over 12; 2022 OL Q3(a)(iii) is 5C (0, 2, 3, 5), too small, and needs
+    (a)(i)-(ii) (read). 2020 OL Q8(a)(iii) is E1's twin (scheme not opened).
+  No note or tap before `exam` may cite whichever is chosen (§12). B4b's and E2's source lines cite 2026 OL Q5(a), and
+  the "settles" bullet cites 2025 OL Q6(b); none of these is in a note or tap, but if either part is chosen, B4b's
+  range source and E2's even-count source would be swapped for 2024 OL Q1(a)(iii) and 2022 OL Q3(a)(iii).
 
 ## Fix rule, by kind of mistake (art. 16)
 - **Didn't know it:** teach it: two or three lines aimed at the gap, with the step's picture, then one check worded
@@ -767,7 +903,14 @@ was a whole number was a guess; now it is 1.6. A fresh case:
   - a median "explained" as "half are tall": partial credit only (2015 OL Q9(b)(iii), read);
   - wrong rounding: full credit −1 (2023 OL Q4(b), read);
   - a bare wrong answer with no formula: nothing, where the substituted formula would have earned high partial credit
-    (2023 OL Q4(b), 2024 OL Q1(b), read).
+    (2023 OL Q4(b), 2024 OL Q1(b), read);
+  - a bare right answer: full marks on some parts, not on others (2025 HL Q4(c) put it at Low Partial, 3 of 10, read), so
+    Bear asks for the line;
+  - the ends of the groups used as x all through: at best 7 of 10, not nothing (2021 OL Q7(a)(iv) High Partial
+    "Consistent incorrect mid interval values, finished correctly"; on 2025 HL Q4(c) it fails Step 1 of 4, and "3 steps
+    correct" is High Partial, 7, by this outline's reading of the step scale) (both read);
+  - the range written as an interval: full credit −1 (2026 HL Q1(a) scheme: "Apply a * once if the range and/or the IQR
+    are given as an interval instead of a value", read).
 - **Slip** (one wrong product in the total of f × x, a misread value): point it out once; ignore unless it repeats.
   Maths schemes take a slip off within the scale ("One error and finishes correctly" is high partial in 2023 OL Q4(b);
   "Apply a * for one incorrect MIV" is full credit −1 in 2025 HL Q4(c), read), so say what it would cost.
@@ -790,28 +933,34 @@ in the critique log). The "Where" column uses version 2 ids.
 | Mixing up which word is mean, median and mode; "average" always means the middle | novice critic, 2026-12-14 (A0, B4) | A0 names all three; B4's recall line and `stat1-V7` f1's key: share out, middle, most common | A0, B4, `round-1` |
 | A number used as a name (jersey number, phone number) is numerical data | novice critic, 2026-12-14 (A1); guess from the pack's "a number you can do arithmetic with" | `stat1-V2`: the jersey card in the label pile | A1 |
 | Ordinal and nominal swapped, or any category is ordinal | novice critic, 2026-12-14 (A2); pack defines both | `stat1-V3`: S, M, L on an arrow against colours in a heap | A2, `round-2` 5 |
-| Discrete means whole numbers only; any number with a decimal is continuous | novice critic, 2026-12-14 (A3); pack example (shoe size with half sizes is discrete) | `stat1-V4` f1: 40, 40.5, 41 as separate dots | A3, A4 |
-| Continuous "because it's a number" | guess | counted against measured, `stat1-V4` f1 | A3, A4, `round-1` 1 |
+| Discrete means whole numbers only; any number with a decimal is continuous | novice critic, 2026-12-14 (A3); pack example (shoe size with half sizes is discrete) | `stat1-V4` f1: 40, 40.5, 41 as separate dots, nothing between them | A3, A4 |
+| Discrete means counted, so anything not counted (shoe size) is continuous | teacher critic, 2026-12-14 (stage 2b); pack test "separate values you could list" | A3: separate values or any value in a range is the test, counted or measured only the usual sign | A3 |
+| Continuous "because it's a number" | guess | separate values against any value in a range, `stat1-V4` f1 | A3, A4, `round-1` 1 |
 | A tick with no reason answers "classify" | 2015 OL Q9(a) scheme: Low Partial "Tick … with no explanation" (read); pack tip | `stat1-V4` f2: the explanation line under the tick | A4, `round-1` 1, `round-2` 5, fix rule |
-| Only "continuous" can be right for height, or for age | 2015 OL Q9(a) scheme gives full credit for "Numerical Discrete" with a correct explanation (read); 2025 HL Q4(c) scheme "No penalty if data is assumed to be integer-valued" (read); novice critic, 2026-12-14, believed age is discrete | not taught either way; no step asks the type of height or age; a note meeting either accepts discrete with a sound reason (open decision 11) | notes |
+| Only "continuous" can be right for height | 2015 OL Q9(a) scheme gives full credit for "A tick and a correct explanation for Numerical Discrete" (read) | not taught either way; no step asks the type of height; a note meeting it accepts discrete with a sound reason (open decision 11). (Version 2 also cited 2025 HL Q4(c)'s "integer-valued" line here; that line is about grouped intervals, so it moved to D2.) | notes |
 | Dividing by the wrong count, or leaving out a repeated value | guess | B1: count every value, repeats included | B1, `round-1` 2 |
 | A repeated value is dropped when ordering | novice critic, 2026-12-14 (B2) | `stat1-V6` f1: both 7s kept, "a repeat counts every time"; B3's half-done has two 15s | B2, B3 |
 | Taking the middle of an unordered list as the median | novice critic, 2026-12-14 (`round-1`); 2024 OL Q1(a) scheme makes ordering one of three items (read) | `stat1-V6` f1: the blocks slide into order first | B2, B3, `round-1` 3, `before` |
 | (n + 1) ÷ 2 is the median, not its position | guess | B2's worked line: position 4, value 6 | B2, B3 |
 | With an even count, the median is one of the middle two | novice critic, 2026-12-14 (B2) | `stat1-V6` f2: halfway between the bracketed pair | B3, `round-1` 3, `close` |
 | The mode is the frequency, not the value | guess | `stat1-V7` f1 ("3 is how often, not the mode"), `stat1-V9` f2 ("mode = 2 goals (not 4)") | B4, C3, `round-1` 4, `round-2` 4 |
+| The range is an interval ("from 4 to 15"), or the largest value | `maths-exam-info.js` line 330 trap "Writing the range as an interval 54 to 85 instead of 31"; 2026 HL Q1(a) scheme applies a * for it (read) | `stat1-V14`: "4 to 15" struck through, one number | B4b, `round-1` 5, `before` |
 | You can find a mean or median of categorical nominal data | guess | `stat1-V7` f2: mean and median of subjects struck through | B5 |
-| The median "means the average", or "half are tall" | novice critic, 2026-12-14 (B4); 2015 OL Q9(b)(iii) scheme: partial credit for "Half are tall" (read) | B6's worked sentence; `stat1-V8`: 5 shorter, 5 taller | B6, `before` |
+| The median "means the average", or "half are tall" | novice critic, 2026-12-14 (B4); 2015 OL Q9(b)(iii) scheme: partial credit for "Half are tall" (read) | B6's worked sentence; `stat1-V8`: 5 before it, 5 after it | B6, `before` |
+| There are always as many values below the median as above it | teacher critic, 2026-12-14 (stage 2b): version 2's own wording; C4's table has 9 below and 6 above | the rule by place in the list: "as many values come before it as after it"; equal counts only for different values (E2) | B6, C4, E2, `before` |
 | Frequency-table mean = average of the x values, or ÷ the number of columns | novice critic, 2026-12-14 (C1); 2023 OL Q4(b) scheme Low Partial "Some addition of numerator or denominator terms" (read) | C1's trap line; `stat1-V9` f1: the table unfolds into the long list | C1, C2, `round-2` 1 |
 | A value of 0 doesn't count in the total of f | novice critic, 2026-12-14 (C1) | `stat1-V9` f1: the 0 column ringed, "still counted" | C1, C2 |
 | Median from a table = the middle of the x values | novice critic, 2026-12-14 (C3) | `stat1-V9` f3: the running total | C4, `round-2` 4 |
-| Using the ends of the groups instead of the mid-interval values | novice critic, 2026-12-14 (D1); 2025 HL Q4(c) scheme gives only Low Partial for multiplying by "a relevant age (for example, min or max in the class)" (read) | `stat1-V10` f1: dots slide to the middle | D1, D2, `round-2` 2 |
-| A value on a boundary (50 in 40-50, 50-60) could go in either group | novice critic, 2026-12-14 (D2) | D1: "10-20 means at least 10 and less than 20" (2025 HL Q4(c) note, read); `stat1-V10` f1 | D1, `round-2` 2 |
+| Using the ends of the groups instead of the mid-interval values | novice critic, 2026-12-14 (D1). It costs marks, not all of them: 2021 OL Q7(a)(iv) High Partial, 7 of 10, "Consistent incorrect mid interval values, finished correctly"; on 2025 HL Q4(c) it misses Step 1 of 4 (3 steps correct is High Partial, 7, by this outline's reading), and "min or max in the class" is a Low Partial example of work of merit (both read) | `stat1-V10` f1: dots slide to the middle | D1, D2, `round-2` 2 |
+| A value on a boundary (50 in 40-50, 50-60) could go in either group | novice critic, 2026-12-14 (D2) | D1: "10-20 means at least 10 and less than 20" (printed on 2021 OL Q7(a), 2023 OL Q9(a), 2025 HL Q4(c), read); `stat1-V10` f1 | D1, `round-2` 2 |
 | The grouped mean is exact | novice critic, 2026-12-14 (D2); pack "what": "It estimates the mean" | D1: exact values unknown | D1, D2 |
 | Dividing a grouped total by the number of groups | guess | D2 note: ÷ the students | D2, `round-2` 2 |
+| The estimated mean of grouped data is the median | 2023 OL Q9(a)(ii) scheme, Zero Credit "Mean = 83·7" (read); syllabus critic, 2026-12-14 | `stat1-V10` f3: the running total puts the 10th and 11th in one group; D3's trap line | D3 |
+| A bare right answer always earns full marks | 2025 HL Q4(c) scheme, "Correct answer with no supporting work" under Low Partial (read) | `before` tap 3 | `before`, fix rule |
 | A given mean is the missing value, or the known values are averaged | novice critic, 2026-12-14 (E1); 2024 OL Q1(b) scheme Low Partial "Correct relevant formula" (read) | E1's trap line; `stat1-V11`: mean × how many = total | E1, `round-2` 3 |
 | The unknown sits wherever it's listed; it goes below because the median is "in the middle"; or it may equal the median | novice critic, 2026-12-14 (E2); 2022 HL Q8(c) scheme High Partial "54 and 88, 56 and 86" (outline only) | `stat1-V12`: count each side; "all different" | E2, exam |
 | Two unknowns with a fixed total are each half of it | learning critic, 2026-12-14 (guess) | `stat1-V13`: q shrinks to its least, p grows | E3, exam |
+| A mean with two unknowns needs no equation: just guess values | teacher critic, 2026-12-14 (stage 2b); the exam's own scheme pays Mid Partial for the equation (outline only) | E3's worked line "6 + 9 + p + q = 40" and its half-done | E3, exam |
 
 ## Analogies, and facts not in the sources (for the user, §4)
 - **Analogies used:** the share-out (the pack's own words, "the mean shares the total out equally"). The level line, the
@@ -821,8 +970,8 @@ in the critique log). The "Where" column uses version 2 ids.
   set (line 519 on): "Mean: x̄ = Σx / n (or Σfx / Σf for grouped data). Median: middle value when sorted. Mode: most
   frequent value"; "Range = max − min"; "Use midpoints of class intervals for mean …. Modal class = the class with the
   highest frequency". It agrees with the lesson; it calls Σfx/Σf the grouped formula though it is also the
-  frequency-table one, and the lesson does not teach the modal class (a grouped-data idea, left for the chapter test or
-  Statistics 3 to decide).
+  frequency-table one. The lesson does not teach the modal class: no bank part asks it (0 hits for "modal" in
+  `maths-exam-questions.js`). Two other lines in the same block are off the course (see "Content errors").
   - **In the syllabus** (`spec-syllabus.pdf`, tables checked with `pdftotext -layout`): "work with different types of
     data: categorical: nominal or ordinal; numerical: discrete or continuous" (1.4) and "central tendency: mean, median,
     mode; variability – range" (1.6) are in the **Foundation-level** tables, with the same caveat as Probability 1's
@@ -831,16 +980,20 @@ in the critique log). The "Where" column uses version 2 ids.
   - **In the packs**: categorical and numerical; nominal and ordinal; discrete and continuous; shoe size discrete; mean
     as share-out; median as the middle in order; mode as most common, read off as the x with the biggest frequency;
     frequency-table mean and running-total median; mid-interval values and "estimate".
-  - **On a paper or scheme** (read): "24 – 30 means at least 24, and less than 30" (2025 HL Q4(c) question); "Finds
-    mid-interval values" as the first marked step (2025 HL Q4(c) scheme).
-  - **A convention, not a rule:** "10-20 means at least 10 and less than 20" is one paper's printed note (2025 HL
-    Q4(c)); the 2015 OL Q9(b) table prints none. D1 presents it as what papers usually say.
+  - **On a paper or scheme** (read): the boundary notes (2021 OL Q7(a), 2023 OL Q9(a), 2025 HL Q4(c) questions); "Finds
+    mid-interval values" as the first marked step (2025 HL Q4(c) scheme); the median of grouped data given as its group
+    (2021 OL Q7(a)(iii), 2023 OL Q9(a)(ii)); "Range: 15 (23 − 8)" (2026 OL Q5(a)(i)); working back from an even-count
+    median (2022 OL Q3(a)(iii) and 2026 OL Q5(a)(iii) schemes); a table of percentages divided by 100 (2021 OL
+    Q7(a)(iv)).
+  - **A convention, not a rule:** "10-20 means at least 10 and less than 20" is printed on 2021 OL Q7(a), 2023 OL Q9(a)
+    and 2025 HL Q4(c); not on 2015 OL Q9(b). D1 presents it as what papers usually print.
   - **Still in no source**, each needing a line in the pack's learn text before build: a number used as a name is
     categorical (A1); the definitions of univariate and bivariate (A5); the mode is the only average for nominal data
     (B5); the median's position (n + 1) ÷ 2, and "a half position means halfway between the two values" (B2, B3; the
     bank's 2019 OL Q7(b) worked solution uses (n + 1) ÷ 2, but no pack says it); "∈ N means a natural number, 1, 2, 3
-    and so on" (E1's prompt gloss); the median of an odd count has equal numbers each side, and what that forces (E2;
-    only the 2022 HL Q8(c) scheme, outline only, and the bank's worked solution say it); one of two unknowns with a fixed
+    and so on" (E1's prompt gloss); the median of an odd count of different values has equal numbers each side, and what
+    that forces (E2; only the 2022 HL Q8(c) scheme, outline only, and the bank's worked solution say it; the even-count
+    case now has sources, above); one of two unknowns with a fixed
     total is greatest when the other is least (E3; only the 2022 HL Q8(c) scheme, outline only).
   - **Cut in version 2:** "a data set can have two modes, or none" (no source; some texts call every value a mode when
     none repeats).
@@ -870,13 +1023,21 @@ in the critique log). The "Where" column uses version 2 ids.
     `ordinary-p2-q9-ms-1.webp`, scale `ordinary-p2-q9-ms-4.webp` (all read). `B6`. Its (a) scale (same image) cited in
     A3, A4.
   - Read for sources only: `exam-images/maths/2025/higher-p2-q4-c.webp` (the boundary note) and
-    `higher-p2-q4-ms-2.webp` (the (c) scheme: "Finds mid-interval values", "min or max", "integer-valued"), both read
-    for version 2.
+    `higher-p2-q4-ms-2.webp` (the (c) scheme: "Finds mid-interval values", "min or max", "integer-valued", "Correct answer
+    with no supporting work"), both read for version 2, the scheme again for version 3.
+  - Read for version 3 (stage 2b checks): `exam-images/maths/2021/ordinary-p2-q7-a.webp`, `-ms-1.webp`, `-ms-2.webp`
+    (D1, D2, D3); `2023/ordinary-p2-q9-a.webp`, `-ms-1.webp` (D1, D3); `2026/ordinary-p2-q5-1.webp`, `-ms-1.webp` (B4b,
+    E2, open decision 4); `2026/higher-p2-q1-ms-1.webp` (the range * line, B4b and the fix rule); `2025/ordinary-p2-q6-2.webp`, `-ms-1.webp` (open decision 4); `2022/ordinary-p2-q3-1.webp`,
+    `-ms-1.webp` (E2); `2024/higher-p2-q1-ms-1.webp` again (bare answers); `2015/ordinary-p2-q9-b.webp`, `-ms-1.webp`,
+    `-ms-4.webp` again; `2024/ordinary-p2-q1-1.webp`, `-2.webp`, `-ms-1.webp` again; `2023/ordinary-p2-q4-2.webp`,
+    `-ms-2.webp` again; `2022/higher-p2-q8-ms-2.webp` again. Tags from `skill-tags.json`; `series.json`, `series.md`
+    line 46, `skills.json`; `maths-exam-info.js` lines 9, 117, 326, 330; `maths-content.js` lines 519-540; syllabus 1.6
+    (pdftotext).
   - Read to rule out: `exam-images/maths/2024/higher-p2-q1-ms-1.webp`; bank entries for 2019 HL P1 Q6(a)(ii), 2025 HL
     Q4(a)-(c), 2022 HL Q8 (all parts); paper `exam-images/maths/2017/ordinary-p2-q9-1.webp` (the mistag).
-  - **Not opened:** 2025 HL Q4 `-ms-1`; the schemes of the OL candidates 2016 OL Q5(a), 2018 OL Q7(c)-(d), 2019 OL
-    Q7(b)-(c), 2020 OL Q8(a)(iii), 2022 OL Q3(a)(ii)-(iii), 2023 OL Q9(a)(ii), 2025 OL Q6(b), 2026 OL Q5(a).
-- New, not yet in the repo: visual ids `stat1-V1` to `stat1-V13`, the `stat-` CSS classes (none exist; 0 hits for
+  - **Not opened:** 2025 HL Q4 `-ms-1`; the schemes of 2016 OL Q5(a), 2018 OL Q7(c)-(d), 2019 OL Q7(b)-(c) and 2020 OL
+    Q8(a)(iii).
+- New, not yet in the repo: visual ids `stat1-V1` to `stat1-V14`, the `stat-` CSS classes (none exist; 0 hits for
   `.stat-` in `bear-chat.css`), `lessons/img/stat1-2023-q4b.webp`, `lessons/img/stat1-2022-q8c.webp`.
 
 ## Content errors and gaps found on the way (to fix at source after sign-off)
@@ -887,72 +1048,123 @@ in the critique log). The "Where" column uses version 2 ids.
 - **Learn tip B77 cites the wrong part.** "The question tells you to use mid-interval values. Do it: using the group
   ends loses the marks." cites 2015 OL Q9(b)(i) with the quote "using mid-". That quote is the question's wording; the
   2015 scheme (`ordinary-p2-q9-ms-4.webp`, read) has only "Work of merit", "Correctly calculates Σfx and fails to finish"
-  and "Finishes Σfx/Σf = Δ/500 (with only one error)". The advice itself holds on another part: the 2025 HL Q4(c) scheme
-  gives only Low Partial for multiplying by "min or max in the class" (read). The tip should cite that part.
-- **Height (and age) as discrete.** The 2015 OL Q9(a) scheme gives full credit for "A tick and a correct explanation for
-  Numerical Discrete" for height, and the 2025 HL Q4(c) scheme accepts ages treated as whole numbers (both read). The
-  pack, B75 and the bank teach continuous only. Not wrong, but the learn text could say the reason is what earns the
-  marks.
+  and "Finishes Σfx/Σf = Δ/500 (with only one error)". Version 2 said the advice holds; it overstates the cost. Using the group
+  ends consistently and finishing earns High Partial, 7 of 10, on 2021 OL Q7(a)(iv) ("Consistent incorrect mid interval
+  values, finished correctly", `exam-images/maths/2021/ordinary-p2-q7-ms-2.webp`, read), and on 2025 HL Q4(c) it misses
+  Step 1 of 4, where "min or max in the class" is only an example of Low Partial work of merit (read). The tip should
+  say "costs marks" (at best 7 of 10) and cite `maths-pp-2021-ordinary-p2-q7#(a)(iv)` and
+  `maths-pp-2025-higher-p2-q4#(c)`.
+- **Height as discrete.** The 2015 OL Q9(a) scheme gives full credit for "A tick and a correct explanation for
+  Numerical Discrete" for height (read). The pack, B75 and the bank teach continuous only. Not wrong, but the learn text
+  could say the reason is what earns the marks. (Version 2 added age here from the 2025 HL Q4(c) line "No penalty if data
+  is assumed to be integer-valued"; its full line, "i.e., intervals treated as 24 − 29, 30 − 35, and so on", is about
+  mid-interval values, not the type of data, so age is withdrawn.)
 - **Univariate and bivariate** are in `stat-data-types`'s `skills.json` output, but the pack never teaches them and no
   past part is tagged with them.
-- **Range has no owner.** No `skills.json` skill names range as its output, though syllabus 1.6 (Foundation table) lists
-  "variability – range", `maths-content.js` maths22 gives "Range = max − min", and 2024 OL Q1(a)(iii) and 2026 OL
-  Q5(a)(i) (range parts) are tagged `stat-averages`. Either `stat-averages` includes range (and this lesson should teach
-  it) or the tags are wrong.
+- **Range has no owner.** No `skills.json` skill names range as its output, though syllabus 1.6 lists "variability –
+  range" in the same bullet as the averages and `maths-content.js` maths22 gives "Range = max − min". The range parts are
+  tagged across two skills: 2024 OL Q1(a)(iii), 2025 OL Q6(b) and 2026 OL Q5(a)(i) as `stat-averages`, but 2015 OL
+  Q9(b)(ii) ("largest possible value for the range", 5C) as `stat-quartiles-iqr` alone. None of Statistics 4's skills
+  outputs range (`series.json`, `skills.json`), so the series check can't see that it is taught nowhere. Fix after
+  sign-off: add "range" to `stat-averages`' output, and retag 2015 OL Q9(b)(ii) `stat-averages` (with
+  `stat-grouped-mean`, since it reads the range from groups), so the series check sees range taught here (open decision
+  12).
+- **Learn tip B76 (stat-averages, ordinary) cites the wrong part.** "For a short part like finding the range, a correct
+  answer with no working still gets full marks" cites `maths-pp-2024-ordinary-p2-q1#(a)(i), (ii)` with the quote "Accept
+  correct answer without work". On `exam-images/maths/2024/ordinary-p2-q1-ms-1.webp` (read) that line sits under (a)(iii)
+  (Scale 5C, the range part); the (a)(i)-(ii) 15D block has no such line. It should cite
+  `maths-pp-2024-ordinary-p2-q1#(a)(iii)`.
+- **Two lines in `maths-content.js` maths22 are off the Leaving Cert course** (lines 519-540, read), to fix before
+  Statistics 3 and 4 cite them: "For a sample: use (n−1) in the denominator" (the course uses σ with n, and syllabus 1.6
+  says only "use a calculator to calculate standard deviation"); "Histogram: area proportional to frequency" (syllabus
+  1.6 says "histograms (equal intervals)") (pdftotext, read).
 - **The facts listed under "Still in no source"** are missing from the maths sources.
 - **`stat-grouped-mean` has no unwalked past part**, and `stat-data-types` none at all, so the chapter test (§19) must
   test both with new questions.
 
 ## Needs that don't exist yet
-- The 13 visuals, the `stat-` classes in `bear-chat.css` (dark-theme colours, version bumps), the copy of the 2023 crop
+- The 14 visuals, the `stat-` classes in `bear-chat.css` (dark-theme colours, version bumps), the copy of the 2023 crop
   and the new 2022 crop.
 - A registry entry: `LESSONS["maths-statistics-1"] = { subject: "maths", title: "Statistics 1: Types of data and
-  averages", chapter: "maths22", minutes: 43, … }` (a guess, and open decision 1 may change it), first of the Statistics
+  averages", chapter: "maths22", minutes: 45, … }` (a guess, and open decision 1 may change it), first of the Statistics
   series, after the Probability series (§16).
 - Voice: every line recorded with Imogen once the text is agreed.
 - `tests/lessons.test.cjs` has no maths case and was not run (there is no build). Whether it accepts a scale-marked exam
   note ("out of 10" with levels, not mark points that add up) is not checked.
 - Tap counts and words per tap are not counted at outline level. The steps most likely to pass §7's 6 taps or 60 words
-  are C1 (table as a list, the rule, the worked case, the trap), C4 and E3 (worked case and half-done): check them first
-  at build.
+  are C1 (now also f and x, and the μ = Σfx ÷ Σf line), C4, E2 (now with the even-count tap), D2 and E3: check them first
+  at build. `before` is counted: four taps of 56, 27, 55 and 31 words.
+- Note lengths at build against §11's 1,200: `round-1` now has 5 questions, and D2's, E3's and `round-2`'s notes grew
+  (raw counts in the stage 2b log).
 
 ## Open decisions for the user
-1. **Length: about 43.5 minutes, against §3's aim of 25-30** (a guess at §6's rates; Part 1 about 17.5, Part 2 about
-   26). The critics' fixes added steps, and real parts are now counted at 0.5 a mark (decision 2 below). Choose one:
+1. **Length: about 45 minutes, against §3's aim of 25-30** (a guess at §6's rates; Part 1 about 18, Part 2 about 27).
+   The critics' fixes added steps (version 3 adds the range and the median's group, 1.5 minutes), and real parts are now
+   counted at 0.5 a mark (decision 2 below). Choose one:
    - (a) keep one lesson and run it in two sittings, split at `half` (no change to the series plan);
    - (b) split it into two lessons at `half`, making the Statistics series 7 lessons: "Types of data and the averages
-     of a list" (Teach A and B, about 22 with its own `before`, exam and `close`) and "Averages from tables, and working
-     back" (Teach C, D and E, about 29 with its own `intro`, checks and hook). The first would need its own ending: no
-     unwalked Higher Level part fits, so it would end on an Ordinary Level part whose scheme hasn't been read (2022 OL
-     Q3(a)(iii), 2025 OL Q6(b) or 2020 OL Q8(a)(iii));
+     of a list" (Teach A and B, about 22.5 with its own `before`, exam and `close`) and "Averages from tables, and working
+     back" (Teach C, D and E, about 30 with its own `intro`, checks and hook). The first would need its own ending: no
+     unwalked Higher Level part fits. 2025 OL Q6(b) (scheme now read) tests its mean, median, mode and range, but also
+     needs E1's mean-to-total move; 2022 OL Q3(a)(iii) is 5 marks;
    - (c) move `A5` to Statistics 6 (saves 0.5) or Teach E to another lesson (saves 7). Teach E is part of
      `stat-averages`, so moving it splits a skill across lessons, which `check_lesson_series.cjs` may reject;
-   - (d) time one play-through first. The per-mark count probably runs high on the half-done real parts (C2, E1).
-   All of (b) and (c) change the series plan, which isn't changed without you.
-2. **How to count a real past part used as a teaching step.** Default (new in this version, at both critics' request):
+   - (d) time one play-through first. The per-mark count probably runs high on the half-done real parts (C2, E1);
+   - (e) **new (syllabus critic):** move `stat-data-types` (A1-A5) to Statistics 2, "Collecting data", which has only 1
+     HL and 2 OL tagged parts (`check_lesson_series.cjs`, run 2026-12-14), and keep B5 as one line ("for labels, like
+     county, only the mode works"). That saves about 3.5 minutes (Teach A's 3 and B5's 0.5; a guess), to about 41.5, and
+     lets the hook lead straight into B1's mean. `stat-data-types` is used only by `stat-choose-display` (Statistics 3,
+     `skills.json`), so "taught first" still holds. `round-1` question 1 and `round-2` question 5 would become average
+     questions, and A3's tie-back to the hook would go. Against it: data types are syllabus 1.4, and `series.md` line
+     46 orders the series by the syllabus ("1.4 and 1.5 before 1.6"); this option teaches 1.4 after 1.6's averages.
+   All of (b), (c) and (e) change the series plan, which isn't changed without you.
+2. **How to count a real past part used as a teaching step.** Default (new in version 2, at both critics' request):
    0.5 a mark, like the exam, so B6 is 2.5 minutes, C2 and E1 5 each. Probability 1 kept its typed real parts at 1
-   minute. Which rule should maths use? At 1 minute, this lesson would be about 34 minutes.
+   minute. Which rule should maths use? At 1 minute, this lesson would be about 35.5 minutes.
 3. **The ending tests averages only.** 2022 HL Q8(c) (default) is the one clean, unwalked Higher Level part. Teach A
    (data types) and Teach D (grouped mean) are checked only by their steps and rounds. Or end on 2025 HL Q4(c), 10
    marks, the grouped mean with an unknown frequency: it covers D and B, but it is already walked in
-   `stat-grouped-mean.more.js` and `L20.json`, and needs a fraction equation not taught here.
+   `stat-grouped-mean.more.js` and `L20.json`, and needs a fraction equation not taught here. If it were chosen, the
+   citations of 2025 HL Q4(c) before the exam (`before` tap 3, the D1 and D2 source lines) would have to go (§12). For
+   Ordinary Level, see decision 4.
 4. **A hard Higher Level ending for a basics lesson.** The skills are Junior Cycle and Ordinary Level, and 31 of the 39
    tagged parts are Ordinary Level; the ending is a 10D reasoning part. Keep it (default, as §12 says, until the level
-   question in §18 is settled), or give Ordinary Level students an OL ending (not built; candidates in "Branches",
-   schemes unread)?
+   question in §18 is settled), or give Ordinary Level students an OL ending (not built)? Both critics named one, and
+   both schemes are now read (details in "Branches"):
+   - **2025 OL Q6(b)**, 10D (0, 3, 5, 7, 10), four items: median 9; mode 6, 6; range 11; mean 10. Five numbers from all
+     three averages and the range, so it tests most of Teach B and E on one 10-mark part. The syllabus critic recommends
+     it if one OL ending is to serve everyone; E3 could then be `optional`, since no OL part needs two unknowns.
+   - **2026 OL Q5(a)(ii),(iii)**, 10D (0, 3, 5, 8, 10): the median of 7 guesses, then what must be true of an eighth
+     guess that makes the median 16. The latest paper, and close to E2's even-count tap (it asks where an added value must fall, not for a middle value). The teacher critic
+     names it the leading candidate. If chosen, swap `round-2` question 3 for the even-count case in decision 5.
+   Neither is walked anywhere. Which, if either?
 5. **How much guided practice before the exam.** Version 1 had no step on two unknowns, so the exam's "greatest S"
-   was untaught. Version 2 adds E3 (two unknowns sharing a total, with the lower limit given outright). The exam still
-   asks the student to find the lower limit from the median and join it to E3's move. Keep E3 (default), or is that too
-   close to the exam?
+   was untaught. Version 2 added E3 (two unknowns sharing a total, with the lower limit given outright). **Version 3 has
+   the student write E3's equation** (14 + 18 + 25 + a + b = 100), because the exam's scheme pays Mid Partial for
+   "Correct equation in S and M" and no step practised it; E3 is now closer to the exam. The exam still asks the student
+   to find the lower limit from the median and join it to E3's move. Keep E3 as it is (default), go back to version 2's
+   E3, or drop it? Separately, the syllabus critic asked to swap `round-2` question 3 (a mean back to a total, E1's
+   move) for an even-count median case: "The numbers 3, 5, 9, 12 and 15 have a median of 9. One more number, x, is
+   added, and the median of the six numbers is 10. Find x. Give a whole number." (model x = 11, checked: (9 + 11) ÷ 2 =
+   10, and no other x works; traps: 10 sets x equal to the median; 20 stops at 9 + x = 20). Not done by default: it
+   would remove the only solo mean-to-total question before an exam that needs it. Version 3 adds an even-count worked
+   tap to E2 instead; under this default that tap is taught but never checked. Swap it if you choose 2026 OL Q5(a) in
+   decision 4?
 6. **Typed working on the exam.** The scheme puts "55 and 87 with insufficient supporting work" at 8 of 10. Default now:
    the equation (or S + M = 142) typed with 55 and 87 earns 10; bare 55 and 87 earn 8. Or require a typed reason that
    both scores are above 54 for 10 (version 1's default), or accept bare correct answers as 10, since the copybook can't
    be seen?
 7. **Calculators.** Default: teach the written method (total ÷ how many), allow the calculator for the division, and have
    Bear ask for the two totals. Or teach the statistics mode for a mean? Models differ (key presses can't be given
-   generally), and the schemes accept a correct answer without work.
+   generally), and many schemes accept a correct answer without work, though not all (see "What this version settles").
 8. **The Formulae and Tables booklet.** Not checked whether it prints the mean of a frequency distribution: the repo has
-   no maths copy. Default: say nothing about it. Or add the page as a picture once a copy is in the repo?
+   no copy (no file found). The app's own advice is to use it: "The Formulae and Tables booklet is handed out in the
+   exam: learn where each formula sits so you don't burn time hunting" (`maths-exam-info.js` line 117; line 9 says it is
+   handed out). Both critics expect it to print μ = Σfx/Σf, from memory, unverified. **New default:** add the booklet's
+   statistics page to the repo before build and check it. If it prints the frequency-table mean, C1 gets one line ("This
+   formula is in your Formulae and Tables booklet"), `stat1-V9` f1 the same label, and `before` the habit "copy the mean
+   formula from the booklet as your first line". Until then, the taps say nothing about the booklet. Can you add the
+   page?
 9. **Ordinary Level parts in the teaching.** `B6` (2015 OL Q9(b)(iii)), `C2` (2023 OL Q4(b)) and `E1` (2024 OL Q1(b))
    are OL parts. §12 says Higher Level parts until the level question is settled, but no unwalked HL part does these
    steps on their own. Keep them (default), or replace them with invented questions in the same style (which would
@@ -960,14 +1172,18 @@ in the critique log). The "Where" column uses version 2 ids.
 10. **Univariate and bivariate (`A5`).** Optional here by §8's rule (default), core here, or moved to Statistics 6 where
     scatter plots need it? As an optional step, a student short on time never meets an idea Statistics 6 relies on.
     Moving it changes the series plan.
-11. **Height and age as discrete.** The 2015 scheme accepts numerical discrete for height with a correct explanation, and
-    the 2025 HL Q4(c) scheme accepts ages treated as whole numbers. Default: teach counted against measured only, ask no
-    question about height or age themselves, and accept a sound discrete answer only for those two, where a scheme
-    allows it. Leaf length (A3) and a baby's mass (`round-1`) are taught as continuous, since no scheme says otherwise. Or add one line saying the reason is
-    what earns the marks?
-12. **Range.** Not taught here (see "Content errors"). Add one step here (about 0.5 minutes; two range parts are tagged
-    `stat-averages`), or leave it to Statistics 4, Measuring spread (default)? Either way the series plan should say who
-    owns it.
+11. **Height as discrete.** The 2015 OL Q9(a) scheme accepts numerical discrete for height with a correct explanation.
+    (Version 2 also named age, from a 2025 HL Q4(c) line that turned out to be about grouped intervals, not data types.)
+    Default: teach the pack's test (separate values or any value in a range), ask no question about height itself, and
+    accept a sound discrete answer only for height, where a scheme allows it. Leaf length (A3) and a baby's mass
+    (`round-1`) are taught as continuous, since no scheme says otherwise. Or add one line saying the reason is what earns
+    the marks?
+12. **Range.** **New default: taught here**, in `B4b` (a 0.5-minute choice with `stat1-V14`) and `round-1` question 5.
+    Version 2 left it to Statistics 4, but none of Statistics 4's skills outputs range, so it was taught nowhere. Three
+    range parts are tagged `stat-averages` (2024 OL Q1(a)(iii), 2025 OL Q6(b), 2026 OL Q5(a)(i)), and syllabus 1.6 lists
+    it with the averages. After sign-off, add "range" to `stat-averages`' output in `skills.json` and retag 2015 OL
+    Q9(b)(ii), so the series check sees it (see "Content errors"). Or move it to Statistics 4 by adding range to
+    `stat-quartiles-iqr`'s output and retagging the three parts. Agree?
 13. **Where the second fix goes.** Version 1 put it after the exam, which could count as teaching or testing. Default
     now: after `round-2`, before the exam, where it is plainly teaching (art. 17). Agree?
 14. **Sources for the facts in no source** (§4): add them to the packs' learn text first (default), or drop them where
@@ -979,6 +1195,13 @@ in the critique log). The "Where" column uses version 2 ids.
 16. **Coloured terms.** The skill lessons keep a term in one colour from line to line (KaTeX classes). The lesson player
     has plain-text taps only. Default: the pictures colour f, x and f × x the same way every time, and the taps don't.
     Or wait for KaTeX in the player?
+17. **How a maths note gives the marks** (new; `01-candidates.md`, "How a Maths lesson differs" and "Brief problems
+    found"). LESSONS.md §10 says to list the scheme's mark points word for word and the test checks that they add up to
+    N. Maths schemes mark on levels with * penalties, so this outline already writes notes another way, without asking:
+    the exam note says "award only 0, 3, 5, 8 or 10", and the C2, E1 and B6 notes give Low, Mid and High Partial lines.
+    Proposed rule for maths: a note gives the scale (e.g. "10D (0, 3, 5, 8, 10)"), quotes its Low, Mid and High Partial
+    lines word for word, tells Bear to award only those scores, and says how a * (−1) applies; §10's additive rule and
+    the test's "marks add up to N" are replaced for maths. Agree? (The test would need a maths case; it was not run.)
 
 ## Critique log (stage 2)
 Two critics read version 1 on 2026-12-14: a learning scientist (13 findings, 3 "must") and a novice student (22
@@ -1045,3 +1268,62 @@ version 1's ids in the "Step" column.
 | N20 | minor | D2 source line | The 2025 HL Q4(c) quote was not reopened | Opened `exam-images/maths/2025/higher-p2-q4-ms-2.webp`: "Step 1. Finds mid-interval values" is the first of four steps, so the tip's quote holds. Also used its "min or max" Low Partial line (misconception table, Content errors) and "Apply a * for one incorrect MIV" (fix rule). |
 | N21 | minor | typed steps | Phones may lack ×, ÷, Σ | Decision 13: every typed note accepts x, * and /, and prompts ask for "the total" and "how many" in words. Σ is no longer in any tap or prompt. |
 | N22 | minor | B4 prompt | "This" in the printed wording | Kept: it is the paper's own wording (§7 keeps printed wording), and the prompt already puts "The median height of the girls in the sample is 164.5 cm." directly before "Explain what this means", so "this" points at a named sentence. |
+
+## Critique log (stage 2b: teacher)
+Two critics read version 2 on 2026-12-14: a Leaving Cert maths teacher (15 findings: 2 "must", 7 "should", 6 "minor")
+and a syllabus reader (11 findings: 2 "must", 6 "should", 3 "minor"): 26 in all. Every factual claim was re-checked
+against the repo before anything changed, and every scheme image named below was opened for this version. Where a
+critic was right on the facts but the fix as written would break something else, the row says what was done instead.
+Only the outline was edited: every source-file fix is in "Content errors", for after sign-off.
+
+**Ids.** Version 2's ids stand. New: `B4b` (the range, after B4) and `D3` (the group that holds the median, after D2).
+`B4b` rather than a renumber, so the stage 2 log above still reads true; renumber at build if preferred (§5).
+
+**Recount** (by script, all guesses at §6's rates; nothing timed). Version 2: 43.5 minutes, teaching 31.5 (72%).
+Version 3: B4b +0.5 (choice), D3 +1 (typed); `round-1` grows to 5 questions inside one 2-minute box; E2's extra tap and
+E3's rewording add no step. **45 minutes, teaching 33 (73%)**; strict (B6 as practice) 30.5 (68%); strictest (B1, B2,
+B4, B6 as practice) 27.5 (61%); without either fix 29 of 41 (71%); real parts at 1 minute 23.5 of 35.5 (66%). Part 1 18,
+Part 2 27. Short on time 44.5, teaching 32.5 (73%). Every reading is over half. Scored choices 8; right answers in
+positions 1, 2, 3: 3, 3, 2 (none over half, §9).
+
+**Note lengths** (raw characters by script, before the wrapper and the "mark each one" line; §11's limit is 1,200 with
+them, so each is to be counted again at build): D2 499, D3 347, E1 437, E2 321, E3 382, A4 362; `round-1` models and traps
+about 608; `round-2` about 902 (824 in version 2, plus 78).
+
+### Teacher
+| # | Sev. | Step | Finding | What changed, or why not | Opened to check |
+|---|---|---|---|---|---|
+| T1 | must | C1, C2, C3, D2, `stat1-V9` f1 | f, x and "frequency" are never defined; C2's prompt says "the total of f × x" while the paper's rows say "Number of points", "Number of games" | Done as proposed. C1's first tap: "In a frequency table, x is the value (here, goals) and f is the frequency: how many times that value appears (here, matches)." V9 f1's rows are labelled "x: goals" and "f: matches (the frequency)". C2's prompt adds "Here x is the number of points and f is the number of games"; D2's adds "Here x is the mid-interval value and f is the number of students". | `exam-images/maths/2023/ordinary-p2-q4-2.webp` (row labels confirmed), `-ms-2.webp` (μ = Σfx/Σf); grep of the outline for a definition (none) |
+| T2 | must | B6, `stat1-V8`, `before` tap 1 | "As many values below it as above it" is false with repeats; `before` words it a second way | The finding holds: by script, C4's table has 9 values below the median 1 and 6 above; `round-2` question 4 has 6 and 5. **The critic's sentence was not used**: "half the values are at or below the median and half are at or above it" also fails on C4 by count (14 at or below, 11 at or above, of 20). Used instead, a rule by place in the list that holds for any data: "The median is the middle of the ordered list: as many values come before it as after it", word for word in B6, V8's caption and `before` tap 1, and in carried decision 5. B2's worked line and V6 f1 say "3 before it, 3 after it". E2 now says the equal count below and above holds only for an odd number of values that are all different. V8 keeps 11 figures (version 2's N1 fix), labelled "5 before it (shorter)", "5 after it (taller)". B6's worked sentence (15 scored 62 or less, 15 scored 62 or more) and the scheme's 250/250 model are true by position. | `2024/ordinary-p2-q1-ms-1.webp` ("Half the students scored more than 74 and half scored less", distinct scores); `2015/ordinary-p2-q9-ms-1.webp` (250 or taller, 250 or shorter); counts by script |
+| T3 | should | E3, E1 | No step makes the student write the equation the exam scheme pays Mid Partial for; E1's half-done hands over the High Partial line | Done. E3's worked case now writes "6 + 9 + p + q = 40, so p + q = 25" first; its half-done gives the mean, the three known values and the lower limit, and the prompt is "Write the equation for a + b, then give the greatest value a could be" (model 14 + 18 + 25 + a + b = 100, a + b = 43, a = 28, checked). E1 gains a tap saying Bear's first line alone is worth 5 of the 10 marks, and its note now reads "Bear's line is High Partial (5); 98 and t = 22 complete it to 10." Open decision 5 says E3 is now closer to the exam. | `2022/higher-p2-q8-ms-2.webp` (Mid Partial "Correct equation in S and M"); `2024/ordinary-p2-q1-ms-1.webp` ((b) 10C (0, 4, 5, 10), High Partial "Correct formula fully substituted", no line accepting a bare answer) |
+| T4 | should | `before` tap 2, "What this version settles" | A bare right answer is not always safe: 2025 HL Q4(c) gives it 3 of 10 | Done, with a narrower wording than the critic's. The critic's "not on find-the-missing-value questions" is too broad: 2022 OL Q3(a)(iii) (a find-a-value part) and 2024 HL Q1(a) (find a, b, c, d) both give full credit without work. The bullet now says it varies by part, listing both kinds with sources; `before` tap 3 says "A right answer with no working doesn't always earn full marks: on 2025 Higher Level Q4(c) it earned 3 of 10. So always write the line." 2022 HL Q8(c) is not cited (§12). A new fix-rule line and misconception row. | `2025/higher-p2-q4-ms-2.webp` ("Correct answer with no supporting work" under Low Partial); `2022/ordinary-p2-q3-ms-1.webp`; `2024/higher-p2-q1-ms-1.webp` ("Full credit for correct answers without work"); `2015/ordinary-p2-q9-ms-4.webp`; `2021/ordinary-p2-q7-ms-2.webp`; `2023/ordinary-p2-q4-ms-2.webp` |
+| T5 | should | E2 source, "Still in no source", decision 4, Branches | 2026 OL Q5(a)(ii),(iii) is what-a-median-forces reasoning, unwalked, missing from the OL candidates | Partly. The part is as described: 10D (0, 3, 5, 8, 10), Low Partial includes "correct box ticked or a value trialled", tagged `stat-averages` alone, 0 hits in packs, `lessons/out/` and `learn/out/`. It is named in open decision 4 and Branches, with the note that its question shares a page with (a)(i), and moved out of "Not opened". **But it is an even-count case** (8 guesses), so it sources E2's new even-count tap, not E2's odd-count rule: "the median of an odd count of different values has equal numbers each side" stays in "Still in no source". The critic's "leading candidate" is reported as theirs; the syllabus critic recommends 2025 OL Q6(b); decision 4 puts both to you. | `2026/ordinary-p2-q5-1.webp`, `-ms-1.webp`; `skill-tags.json`; grep for `2026-ordinary-p2-q5` |
+| T6 | should | Decision 12, Content errors | Range is left to Statistics 4, whose skills don't output it; three range parts are split over two skills | Done (same as S2). `B4b` teaches the range (choice, 0.5 minutes, `stat1-V14`, model 23, checked), `round-1` question 5 asks it (model 34), `before` tap 2 recalls it. Decision 12's default is now "taught here". The `skills.json` output and the 2015 OL Q9(b)(ii) retag are logged in "Content errors" for after sign-off, not made now (§2: the series plan isn't changed without you). | `series.json`; `skills.json` (Statistics 4 outputs); `skill-tags.json` (2015 OL Q9(b)(ii) is `stat-quartiles-iqr`; 2024 OL Q1(a)(iii), 2026 OL Q5(a)(i), 2025 OL Q6(b) are `stat-averages`); `2026/ordinary-p2-q5-ms-1.webp`; syllabus 1.6 (pdftotext); `maths-exam-info.js` lines 326, 330; `2026/higher-p2-q1-ms-1.webp` (the range * line) |
+| T7 | should | A3, `stat1-V4` f1, "settles" | Shoe size breaks "counted or measured": it isn't counted | Done, by the critic's first option. The test is now the pack's ("separate values you could list" against "any value in a range"), with counted or measured as the usual sign, in A3's say and title ("Separate values or any value"), V4 f1's labels, A4's note and the misconception rows. Shoe size stays as the trap, now consistent with the rule. | `maths-skills/stat-data-types.js` ("Shoe size: only 40, 40.5, 41, and so on. Separate values"; "discrete if it takes separate values you could list"); `.more.js` |
+| T8 | should | Misconception row, decision 11, Content errors, "settles" | The 2025 HL Q4(c) "integer-valued" line is about grouped intervals, not data types | Done. Its full line is quoted where it's discussed, and it is dropped as data-type evidence in all four places; decision 11 is narrowed to height; age is withdrawn from the content error. It is now used where it applies: D2's note accepts 59 (groups read as 40-49, mid-values 44.5…) and `round-2` question 2's accepts 39, both checked by script. The notes say "a scheme allows it" without citing the paper, since 2025 HL Q4(c) is decision 3's alternative ending. | `2025/higher-p2-q4-ms-2.webp` (the full line) |
+| T9 | should | Open decisions | The outline set a new marking-note rule for maths without asking | Done: open decision 17 puts it to you in the critic's terms. | `01-candidates.md` lines 335-386; LESSONS.md §10 |
+| T10 | minor | `exam` | The box question doesn't start with its part label | Done: it starts "(c)". | LESSONS.md §12 |
+| T11 | minor | A4 | The worked answer paraphrases the scheme | Done: "Numerical continuous. Height is a number and can take an infinity of values between any two consecutive whole numbers (it is measured)." V4 f2's line is shortened to fit a picture. | `2015/ordinary-p2-q9-ms-1.webp` |
+| T12 | minor | `before` tap 1 | "Ordering earns marks of its own" overclaims: ordering was the asked part (i) | Done with the critic's wording: "Ordering is one of the three things marked when a median is asked for (2024 Ordinary Level Q1(a))." | `2024/ordinary-p2-q1-1.webp` ("(i) Write the scores in order"); `-ms-1.webp` |
+| T13 | minor | D1, facts section | The boundary note is on more than one paper | Done (with S9): cited on 2021 OL Q7(a), 2023 OL Q9(a) and 2025 HL Q4(c); none on 2015 OL Q9(b). | `2021/ordinary-p2-q7-a.webp`; `2023/ordinary-p2-q9-a.webp`; `2015/ordinary-p2-q9-b.webp` |
+| T14 | minor | Content errors | Learn tip B76's range tip cites (a)(i),(ii) for a line under (a)(iii) | Done: added to "Content errors". | `pipeline/requirements/maths/learn/out/B76.json`; `2024/ordinary-p2-q1-ms-1.webp` |
+| T15 | minor | Decision 8 | "Say nothing about the booklet" goes against the app's own advice | Partly. The booklet's page could not be added: the repo has no copy, and fetching one is a download for you to approve. Decision 8's default is now to add and check the page before build, with the lines to add if it prints the formula; it quotes `maths-exam-info.js` lines 9 and 117. | `find` for formulae or tables files (none for maths); `maths-exam-info.js` lines 9, 117 |
+
+### Syllabus
+| # | Sev. | Step | Finding | What changed, or why not | Opened to check |
+|---|---|---|---|---|---|
+| S1 | must | D2 note, fix rule, misconception row, B77 | Group ends don't "lose the marks": at most High Partial | Holds. Checked further: on 2025 HL Q4(c), wrong mid-interval values with the other three steps right would be "3 steps correct", High Partial, 7 of 10, so "at best 7 of 10" holds at both levels. At Higher Level this is my reading of the 4-step scale, not a printed line. D2's note: "done all through, that drops the part to 7 of 10 at best"; the fix rule, the misconception row and the B77 content error say the same, citing both parts. `round-2` question 2's note names the end-value answers (34.5, 44.5). | `2021/ordinary-p2-q7-ms-2.webp` (10C (0, 3, 7, 10)); `2025/higher-p2-q4-ms-2.webp` (4 steps, 10D (0, 3, 5, 7, 10)); `learn/out/B77.json` |
+| S2 | must | "settles", decision 12, Content errors | Range is taught nowhere under the default | Done, as T6. The critic's step id `B4b` is used. As a choice it is 0.5 minutes, as the critic and decision 12 said. | as T6, plus `2025/ordinary-p2-q6-ms-1.webp` (item 3 "Range of 11"), `2024/ordinary-p2-q1-2.webp` ((a)(iii) "different scores", range 61) |
+| S3 | should | D2, `round-2` question 2 | The median of grouped data is tagged but never taught | Done, but as its own step, not folded into D2 (which would put the mean, the median's group and a five-part prompt in one exchange, against art. 8). New `D3`: worked on D2's journey times (running total 4, 14, 20; 10th and 11th in 10-20), half-done on D2's masses (running total 3, 11, 17, 20 given; model 50-60 kg; the trap 59.5 is the mean). It also teaches what 2023 OL Q9(a)(ii)'s scheme pays: asked for the group, give the group; asked to estimate the median, give a value in it (the group alone was High Partial, 4 of 5). **The modal class is left out**: no bank part asks it (0 hits for "modal"). `round-2` question 2 is unchanged: its fish table puts the 20th and 21st in different groups. 1 minute more (a guess). | `2023/ordinary-p2-q9-a.webp`, `-ms-1.webp`; `2021/ordinary-p2-q7-a.webp`, `-ms-1.webp`; `skill-tags.json`; grep of `L19.json`, `N26.json`, `B76.json` (2023 OL Q9 cited only as (a)(i), (iii) and (a)(iv)) |
+| S4 | should | E2, `round-2` question 3 | Working back from an even-count median isn't taught | Partly. The facts hold: 2022 OL Q3(a)(iii) is 5C (0, 2, 3, 5) with Low Partial "Indicates average of two numbers" and High Partial "Works to 21" (answer 10); 2026 OL Q5(a)(iii) is an even count. **E2 gains a worked even-count tap** (2, 6, w, 15 with median 7, so w = 8; checked). **The `round-2` swap was not made by default**: it would remove the only solo mean-to-total question before an exam that needs it. The critic's question (x = 11) is checked and put to you in open decision 5, with one trap corrected: the critic's "If 21" is copied from the 2022 paper; here stopping at 9 + x = 20 gives 20. | `2022/ordinary-p2-q3-1.webp`, `-ms-1.webp`; `2026/ordinary-p2-q5-1.webp`, `-ms-1.webp`; script (only x = 11 gives a median of 10) |
+| S5 | should | `exam`, decisions 3 and 4, Branches | The HL ending tests none of the tables or the mode; name 2025 OL Q6(b) as the OL ending | Partly. 2022 HL Q8(c) stays the default (§12). 2025 OL Q6(b) is named with its scale and four items in decision 4 and Branches, as the syllabus critic's recommendation, beside the teacher's 2026 OL Q5(a)(ii),(iii); the choice is yours. Checked: 6, 6, 9, 12, 17 has median 9, mode 6, range 11, mean 10; the part is walked nowhere (B83 cites only (a)(i)). E3 is not made optional, since the default ending needs it; decision 4 says it could be if one OL ending is chosen. 2022 OL Q3(a)(iii) is ruled out (5C, and needs (a)(i)-(ii)). 2020 OL Q8(a)(iii)'s scheme was not opened. | `2022/higher-p2-q8-3.webp` (from version 2), `-ms-2.webp`; `2025/ordinary-p2-q6-2.webp`, `-ms-1.webp`; `2022/ordinary-p2-q3-ms-1.webp`; grep of `learn/out` and `lessons/out` for 2025 OL Q6 |
+| S6 | should | `before` tap 2, "settles" | A bare answer is safe at OL only, not on HL find-the-unknown parts | Done with T4, but not as "OL only": 2024 HL Q1(a), a find-the-unknown part, gives full credit without work, and 2024 OL Q1(b) has no such line. So the wording is "varies by part". | as T4 |
+| S7 | should | C1, `stat1-V9` f1, `before`, decision 8 | Name μ and Σ once; use the booklet's formula | Partly. **Done:** C1 names "μ = Σfx ÷ Σf" once as the scheme's translation (μ the mean, Σ "the total of"), printed on V9 f1, never asked for or typed. This changes version 2's L11 resolution (Σ out of every tap), because the 2023 OL scheme's first line and its High Partial "Correct formula fully substituted" are written that way, and §7 allows a scheme's term named once; carried decision 8 now says so. **Not done:** the booklet label and the "copy the formula from the booklet" habit, because nobody has checked the booklet (decision 8). | `2023/ordinary-p2-q4-ms-2.webp`; `2015/ordinary-p2-q9-ms-1.webp` (μ = Σfx/Σf), `-ms-4.webp` ("Finishes Σfx/Σf"); grep for the booklet |
+| S8 | should | Decision 1, Teach A | Offer moving `stat-data-types` to Statistics 2 | Done as option (e) in decision 1, with its cost: about 3.5 minutes saved (Teach A 3, B5 0.5; a guess), and the note that it puts syllabus 1.4 after 1.6, against `series.md` line 46. Checked: Statistics 2 has HL 1 / OL 2 tagged parts; `stat-data-types` is used only by `stat-choose-display` (Statistics 3). A series change, so yours. | `series.json`; `series.md` line 46; `skills.json` (usedBy); `node scripts/check_lesson_series.cjs maths` |
+| S9 | minor | D1, facts section | The boundary note is printed on OL papers too | Done with T13. | `2021/ordinary-p2-q7-a.webp`; `2023/ordinary-p2-q9-a.webp`; `2015/ordinary-p2-q9-b.webp` |
+| S10 | minor | D2 | Some tables give percentages; the total of f is then 100 | Done: one clause in D2's say. A note condition wouldn't help, since no table in the lesson uses percentages. | `2021/ordinary-p2-q7-ms-2.webp` (Low Partial "Division by 100") |
+| S11 | minor | Facts section, Content errors | Two `maths-content.js` lines are off the LC course | Done: both added to "Content errors", flagged for Statistics 3 and 4. | `maths-content.js` lines 519-540; syllabus 1.6 (pdftotext: "use a calculator to calculate standard deviation", "histograms (equal intervals)") |
+
+**Not checked in this round:** the Formulae and Tables booklet (no copy); 2020 OL Q8(a)(iii)'s scheme; the Higher
+Level "7 of 10 at best" for group ends, which is a reading of 2025 HL Q4(c)'s step scale, not a printed line; tap counts other than `before`'s; and
+`tests/lessons.test.cjs` (no build). The novice student has not walked version 3; §2 asks for that after fixes.
