@@ -73,7 +73,7 @@
   const V2 = svg(320, 258, "One nucleotide, drawn large: a circle labelled phosphate, joined to a pentagon labelled five-carbon sugar (deoxyribose in DNA, ribose in RNA), joined to a rectangle labelled nitrogenous base. Below, two small nucleotides: a box round all three parts, labelled one nucleotide, and a box round the base alone, crossed out, labelled only the base: not a nucleotide.", `
     <line class="dna-cov" x1="46" y1="56" x2="110" y2="56"/><line class="dna-cov" x1="110" y1="72" x2="110" y2="80"/>
     ${PH(46, 56, 14)}${SUG(110, 56, 18)}${B(110, 80, "A", "d", 44, 30)}
-    ${M(PH(-14, 56, 14), 60, 0, 0, 3)}${M(SUG(50, 56, 18), 60, 0, 0.6, 3)}${M(B(110, 140, "A", "d", 44, 30), 0, -60, 1.2, 3)}
+    ${M(PH(-14, 56, 14), 60, 0, 0, 3)}${M(SUG(50, 56, 18), 60, 0, 0.6, 3)}${M(B(110, 80, "A", "d", 44, 30), 0, 0, 1.2, 3)}
     ${T(46, 90, "phosphate", "t")}
     ${T(140, 46, "five-carbon sugar", "t", "start")}${T(140, 61, "deoxyribose in DNA", "t m", "start")}${T(140, 75, "ribose in RNA", "t m", "start")}
     ${T(128, 108, "nitrogenous base", "t", "start")}
@@ -89,7 +89,7 @@
     <rect class="dna-hi" x="54" y="62" width="40" height="16" rx="4"/><line class="dna-cov" x1="55" y1="70" x2="94" y2="70"/>${PH(94, 70)}${SUG(112, 70)}
     ${A(74, 60, 74, 42)}<circle class="w bead" cx="74" cy="34" r="6"/>${T(84, 38, "water", "t m", "start")}
     ${M('<circle class="w bead" cx="74" cy="64" r="6"/>', 0, -30, 0, 2.2)}${M(nuc(132, 70, "T"), -20, 0, 0.3, 2.2)}
-    ${T(80, 140, "condensation:", "t m")}${T(80, 154, "one water removed per bond", "t m")}
+    ${T(80, 140, "condensation: one water", "t m")}${T(80, 154, "removed per bond", "t m")}
     ${strand(196, 70, "ATGC", 36)}
     ${T(240, 36, "backbone: strong", "t m")}${T(240, 50, "covalent bonds", "t m")}
     ${T(240, 140, "bases stick out,", "t m")}${T(240, 154, "one per sugar", "t m")}
@@ -216,10 +216,10 @@
   }
 
   // V8: three kinds of RNA. The mRNA copy leaves the nucleus for a ribosome; a tRNA brings an amino acid.
-  const mrna = (x, y) => ["A", "U", "G", "G", "C", "U"].map((L, i) => `<rect class="dna-b ${L.toLowerCase()}" x="${x + i * 11}" y="${y}" width="10" height="12" rx="1"/>`).join("") +
-    `<line class="dna-cov" x1="${x}" y1="${y + 14}" x2="${x + 65}" y2="${y + 14}"/>`;
-  const trna = (x, y) => `<rect class="dna-b n" x="${x - 8}" y="${y}" width="16" height="22" rx="3"/><circle class="dna-aa" cx="${x}" cy="${y - 8}" r="8"/>`;
-  const V8 = svg(320, 232, "Three kinds of RNA. Left, the nucleus with DNA inside, which stays there. An mRNA strip, a copy of a gene, travels out of the nucleus to a ribosome, labelled mRNA: a copy of a gene, nucleus to ribosome. Below, a tRNA carrying one amino-acid bead moves to the ribosome, labelled tRNA: brings amino acids. The ribosome, two rounded parts, is labelled rRNA: part of the ribosome.", `
+  // shortcut: the mRNA strip prints its bases as text on one neutral strip, not as coloured base rectangles (too small here).
+  const mrna = (x, y) => `<rect class="box" x="${x}" y="${y}" width="66" height="16" rx="3"/>${T(x + 33, y + 12, "AUGGCU", "t m")}`;
+  const trna = (x, y) => `<rect class="box" x="${x - 8}" y="${y}" width="16" height="22" rx="3"/><circle class="dna-aa" cx="${x}" cy="${y - 8}" r="8"/>`;
+  const V8 = svg(320, 232, "Three kinds of RNA. Left, the nucleus with DNA inside, which stays there. An mRNA strip printed AUGGCU, a copy of a gene, travels out of the nucleus to a ribosome, labelled mRNA: a copy of a gene, nucleus to ribosome. Below, a tRNA carrying one amino-acid bead moves to the ribosome, labelled tRNA: brings amino acids. The ribosome, two rounded parts, is labelled rRNA: part of the ribosome.", `
     <rect class="box" x="4" y="20" width="312" height="180" rx="16"/>${T(160, 14, "cytoplasm", "t m")}
     <circle class="box" cx="62" cy="104" r="48"/>${T(62, 46, "nucleus", "t")}
     <line class="dna-cov" x1="52" y1="80" x2="52" y2="124"/><line class="dna-cov" x1="72" y1="80" x2="72" y2="124"/>
@@ -230,7 +230,7 @@
     ${T(166, 62, "mRNA: a copy of a gene,", "t m")}${T(166, 76, "nucleus to ribosome", "t m")}
     <ellipse class="box" cx="264" cy="92" rx="34" ry="17"/><ellipse class="box" cx="264" cy="118" rx="28" ry="11"/>${T(264, 64, "ribosome", "t")}
     ${T(264, 146, "rRNA: part", "t m")}${T(264, 160, "of the ribosome", "t m")}
-    ${trna(160, 140)}${M(trna(160, 160), 0, -20, 0.8, 2.6)}${A(176, 146, 232, 124)}
+    ${trna(160, 140)}${M(trna(160, 140), 64, -22, 0.8, 2.6)}${A(176, 146, 232, 124)}
     ${T(160, 182, "tRNA: brings", "t m")}${T(160, 196, "amino acids", "t m")}
     ${T(160, 222, "RNA: made in the nucleus, works in the cytoplasm", "t m")}`);
 

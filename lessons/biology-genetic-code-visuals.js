@@ -16,7 +16,7 @@
   }
   const svg = (w, h, label, body) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg>`;
   // A piece on the move (bear-chat.css .trav), drawn as an extra copy: the still drawing carries the meaning without it.
-  const move = (dx, dy, delay = 0, dur = 2.6) => `style="--dx:${dx}px;--dy:${dy}px;animation-delay:${delay}s;animation-duration:${dur}s"`;
+  const move = (dx, dy, delay = 0, dur = 2.6, extra = "") => `style="--dx:${dx}px;--dy:${dy}px;animation-delay:${delay}s;animation-duration:${dur}s${extra}"`;
 
   // One base off a backbone at y: hanging down (dir 1) or standing up (dir -1). "?" is an unknown base.
   function B(x, y, L, dir = 1, w = 14, long = 22, short = 15) {
@@ -119,14 +119,14 @@
     ${ion(120, 196)}${T(130, 200, "chloride ion", "t m", "start")}`);
 
   // V5: the same genes in every cell; each cell type lights only the ones it uses.
-  const genes = ["insulin", "haemoglobin", "keratin"], gx = [140, 197, 254];
+  const genes = ["insulin gene", "haemoglobin gene"], gx = [140, 228];
   const cellRow = (y, name, lit) => `<rect class="box" x="10" y="${y}" width="300" height="44" rx="12"/>${name}
-    ${gx.map((x, i) => `<rect class="${i === lit ? "dna-hi" : "box"}" x="${x}" y="${y + 13}" width="50" height="18" rx="4"/>${i === lit ? T(x + 25, y + 26, "used", "t m") : ""}`).join("")}`;
-  const V5 = svg(320, 196, "Three cells, one row each: a pancreas cell, a developing red blood cell and a skin cell. Each has the same three genes, insulin, haemoglobin and keratin. In the pancreas cell only the insulin gene is lit and marked used; in the red blood cell only haemoglobin; in the skin cell only keratin. Underneath: same genes in every cell, each cell type uses only some.", `
-    ${genes.map((g, i) => T(gx[i] + 25, 16, g, "t m")).join("")}
+    ${gx.map((x, i) => `<rect class="${i === lit ? "dna-hi" : "box"}" x="${x}" y="${y + 13}" width="76" height="18" rx="4"/>${i === lit ? T(x + 38, y + 26, "used", "t m") : ""}`).join("")}`;
+  const V5 = svg(320, 196, "Three cells, one row each: a pancreas cell, a developing red blood cell and a skin cell. Each has the same two genes, the insulin gene and the haemoglobin gene. In the pancreas cell only the insulin gene is lit and marked used; in the red blood cell only the haemoglobin gene; in the skin cell neither. Underneath: same genes in every cell, each cell type uses only some.", `
+    ${genes.map((g, i) => T(gx[i] + 38, 16, g, "t m")).join("")}
     ${cellRow(24, T(22, 50, "pancreas cell", "t", "start"), 0)}
     ${cellRow(76, T(22, 95, "developing", "t", "start") + T(22, 109, "red blood cell", "t", "start"), 1)}
-    ${cellRow(128, T(22, 154, "skin cell", "t", "start"), 2)}
+    ${cellRow(128, T(22, 154, "skin cell", "t", "start"), -1)}
     ${T(160, 190, "Same genes in every cell. Each cell type uses only some.", "t m")}`);
 
   // V6: genes and environment. Identical twins, same genes, different heights.
@@ -167,7 +167,7 @@
       ${T(160, 124, "start codon AUG: methionine")}`);
     return svg(320, 222, "The mRNA strand AUG CCU AAA UGA. A reading window slides along it one codon at a time. Above the first three codons, three amino-acid beads joined in a chain: methionine, proline, lysine. Above UGA: stop codon, no amino acid. An arrow under the strand: read one codon at a time. An inset shows one base removed: AUG CCU AAA UGA becomes AUG CUA AAU GA, every codon after it changed, a frameshift.", `
       ${base}<rect class="dna-win" x="${s.xs[9] - 4}" y="68" width="52" height="34" rx="4"/>
-      <rect class="dna-win trav" x="${s.xs[0] - 4}" y="68" width="52" height="34" rx="4" ${move(144, 0, 0, 3.6)}/>
+      <rect class="dna-win trav" x="${s.xs[0] - 4}" y="68" width="52" height="34" rx="4" ${move(144, 0, 0, 3.6, ";animation-timing-function:steps(4,jump-none)")}/>
       <line class="dna-cov" x1="${c(0)}" y1="52" x2="${c(2)}" y2="52"/>${AA(c(0), 52, 7)}${AA(c(1), 52, 7)}${AA(c(2), 52, 7)}
       ${T(c(0), 22, "methionine", "t m")}${T(c(1), 36, "proline", "t m")}${T(c(2), 22, "lysine", "t m")}
       ${T(c(3) + 6, 44, "stop codon:", "t m")}${T(c(3) + 6, 58, "no amino acid", "t m")}

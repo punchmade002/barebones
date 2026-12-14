@@ -897,11 +897,15 @@
       lesson.redo.shift();
       if (lesson.redo.length) lesson.at = lesson.redo[0];
       else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; lesson.missed = []; }
-    } else if (steps[lesson.at + 1]?.redo && missed.length) { // the ones they missed, once more, before the exam question
-      lesson.back = lesson.at + 1;
-      lesson.redo = missed;
-      lesson.at = missed[0];
-    } else do lesson.at++; while (lesson.short && steps[lesson.at]?.optional);
+    } else {
+      let n = lesson.at + 1;
+      while (lesson.short && steps[n]?.optional) n++; // short on time: optional steps are skipped
+      if (steps[n]?.redo && missed.length) { // the ones they missed, once more, before the exam question
+        lesson.back = n;
+        lesson.redo = missed;
+        lesson.at = missed[0];
+      } else lesson.at = n;
+    }
     if (lesson.at >= steps.length) return lessonEnd(true);
     lessonShow();
   }

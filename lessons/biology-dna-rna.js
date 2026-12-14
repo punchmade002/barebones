@@ -14,7 +14,7 @@
   "use strict";
 
   const IMG_2023 = { src: "./lessons/img/dna-2023-q4.webp", alt: "2023 exam picture: part of a DNA molecule drawn as circles, pentagons and rectangles. The top strand is two circles and two pentagons, with a short empty line hanging down from each pentagon. The bottom strand is two pentagons and two circles, carrying a base printed T and a base printed G that point up. Dashed lines rise from the tops of T and G, and an arrow labelled X points at the dashes above T.", caption: "2023 Higher Level, Question 4" };
-  const IMG_2020 = { src: "./lessons/img/dna-2020-q4.webp", alt: "2020 exam picture: part of a DNA molecule. Two backbones of circles printed P and pentagons printed S run along the top and the bottom. Between them are four pairs of bases joined by dotted lines: A with T, T with A, G with C, C with G (top base first). Box J surrounds one circle P, one pentagon S and the base C joined to it. Box K surrounds the second pair, T and A, with the dotted lines between them. Label L points at the dotted lines between the first pair, A and T. A label reading Identify G points at the base printed G in the fourth pair.", caption: "2020 Higher Level, Question 4" };
+  const IMG_2020 = { src: "./lessons/img/dna-2020-q4.webp", alt: "2020 exam picture: part of a DNA molecule. Two backbones of circles printed P and pentagons printed S run along the top and the bottom. Between them, at four places, a base from the top meets a base from the bottom across dotted lines: A and T, T and A, G and C, C and G (top base first). Box J surrounds one circle P, one pentagon S and the base C joined to it. Box K surrounds the T and the A at the second place, with the dotted lines between them. Label L points at the dotted lines between the A and T at the first place. A label reading Identify G points at the base printed G at the fourth place.", caption: "2020 Higher Level, Question 4" };
 
   const steps = [
     // ── Opening check: prerequisites only (bio7, bio8), not scored ──
@@ -37,7 +37,7 @@
 
     // ── Teach A, part 1: DNA ──
     { id: "A0", title: "Four letters", unscored: true, part: 1, say: "Every instruction for building and running your body is stored in DNA. And DNA's alphabet has only four letters.", visual: { id: "dna-V1", frame: 1 },
-      task: { type: "type", prompt: "How could just four letters hold all the instructions for a whole body? A guess is fine.",
+      task: { type: "type", prompt: "How could just four letters hold all the instructions for a whole body? A line or two, and a guess is fine.",
         note: "Hook, not marked. Where the lesson goes: the four letters are DNA's four bases, and the order (sequence) of the bases along the strand carries the information, as the order of letters makes a word. Read what they actually wrote. If it's already right, say so plainly in a line and that the next few minutes show how it works. Only if they gave a wrong reason, quote it back in their own words and say the lesson will test it; never mention a mistake they didn't make. Don't teach yet. 2 lines." } },
     { id: "A1", title: "One nucleotide", part: 1, say: "DNA and RNA are nucleic acids: long chains of small units called nucleotides, like beads on a string. Here is one bead, one nucleotide.\n\nIt has three parts. The circle is a phosphate. The pentagon is a five-carbon sugar. The rectangle is a nitrogenous base, joined to the sugar.\n\nThe sugar is deoxyribose in DNA and ribose in RNA. Deoxy means an oxygen has been removed: deoxyribose has one fewer oxygen atom than ribose. That's where DNA (deoxyribonucleic acid) and RNA (ribonucleic acid) get their names.\n\nBoth contain carbon, hydrogen, oxygen, nitrogen and phosphorus. Two traps: a nucleotide isn't the same as a base, since the base is only one of its three parts. And DNA and RNA are nucleic acids, not proteins.", visual: { id: "dna-V2" },
       task: { type: "choice", prompt: "Which of these is one whole nucleotide?", options: [
@@ -83,9 +83,9 @@
     // ── Round 1 (marked, invented questions) ──
     { id: "round-1", title: "Marked round 1", part: 1, say: "Your first marked round. Notes closed: answer from what you've just learned.",
       task: { type: "questions", title: "Round 1", questions: [
-        "Name the three parts of a DNA nucleotide. Name the sugar.",
-        "Write the strand that pairs with GACCTA, and say what holds each pair of bases together.",
-        "Where is the DNA in a leaf cell, and where is it in a bacterium?",
+        "Name the three parts of a DNA nucleotide, including the name of the sugar, in one line.",
+        "Write the strand that pairs with GACCTA, and say what holds each pair of bases together, in one or two lines.",
+        "Where is the DNA in a leaf cell, and where is it in a bacterium? Two lines.",
       ],
         note: "Model answers. 1: a phosphate, a sugar (deoxyribose) and a nitrogenous base. 'Ribose' is RNA's sugar; a base alone is not a nucleotide. 2: CTGGAT; hydrogen bonds (two between A and T, three between C and G). If they copy the letters or write U, fix it; if they say covalent bonds hold the pairs, fix it (covalent bonds are the backbone). 3: leaf cell: mostly in the nucleus (in the chromosomes), with small amounts in mitochondria and chloroplasts; bacterium: a loop in the cytoplasm, plus plasmids. 'Only in the nucleus', or DNA in the ribosomes, is wrong: fix it. Mark each right, partly or wrong, and fix what's wrong." } },
     { id: "half", title: "Halfway", part: 1, milestone: "half", say: "That's the first half: DNA, what it's made of, and how its strands pair. The second half is RNA, how to answer DNA and RNA questions for the marks, and a real exam question at the end. Take a break here if you want; the lesson will be waiting.", task: { type: "next", label: "Start the second half" } },

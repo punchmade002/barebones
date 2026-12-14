@@ -4,8 +4,8 @@
 // step) or marks their boxes ("questions" on Sonnet), told the step's aim, model answer and traps in the step's note.
 //
 // Step ids: A = the outline's B0-B6 (genes, proteins and traits), B = its C0-C9 (the genetic code). Steps marked
-// optional are skipped once the student taps "I'm short on time" on the intro: none was asked on a 2015-2026 paper
-// and no later step needs them (A7 the simplification, B0 the prediction before why three, B7 counting bases).
+// optional are skipped once the student taps "I'm short on time" on the intro: the brief's least necessary steps,
+// which no later step needs (A7 the simplification, B0 the prediction before why three, B7 counting bases).
 (function () {
   "use strict";
 
@@ -13,7 +13,7 @@
 
   const steps = [
     // ── Opening check: lesson 2a's basics, not scored ──
-    { id: "intro", title: "Genes and the genetic code", part: 1, say: "This lesson follows the DNA and RNA lesson. Today: how a gene decides what a living thing is like, and how a cell reads the genetic code to build a protein. Both come up on the Higher Level paper, and a real exam question is waiting at the end.\n\nIf you're short on time, tap that button below and I'll skip three extras that have never come up on the paper.\n\nFirst, three quick questions on the last lesson so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go", short: "I'm short on time" } },
+    { id: "intro", title: "Genes and the genetic code", part: 1, say: "This lesson follows the DNA and RNA lesson. Today: how a gene decides what a living thing is like, and how a cell reads the genetic code to build a protein. Both come up on the Higher Level paper, and a real exam question is waiting at the end.\n\nIf you're short on time, tap that button below and I'll skip three extra steps that the exam question at the end doesn't need.\n\nFirst, three quick questions on the last lesson so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go", short: "I'm short on time" } },
     { id: "check-1", title: "Quick check 1 of 3", unscored: true, part: 1, say: "What is one nucleotide made of?", task: { type: "choice", options: [
       { text: "A phosphate, a sugar and a base", right: true, reply: "Yes: a phosphate, a five-carbon sugar and a nitrogenous base. The order of the bases is what carries the code." },
       { text: "Just a base, like A or T", reply: "The base is only one part. A nucleotide is a phosphate, a five-carbon sugar and a base, joined together. The order of the bases is what carries the code." },
@@ -77,7 +77,7 @@
         "Pea plants with two non-working copies of the gene for starch-branching enzyme have wrinkled seeds. Explain how the gene decides the seed shape, in two or three sentences.",
         "Explain why the shape of a protein matters, using an enzyme as the example, in two sentences.",
       ],
-        note: "Model answers. 1 (far transfer, bio10-s2 block 3): the gene codes for starch-branching enzyme, which helps convert sugar into starch in the developing seed, so seeds with a working copy are round; with two non-working copies little starch is made and more sugar is kept, and the seed wrinkles. The chain gene, enzyme, starch, seed shape earns right. The water-and-drying detail (more water taken up, then it wrinkles as it dries) is a bonus, never required. If they say the gene codes for starch, fix it: starch isn't a protein, the gene codes for the enzyme. 2: the amino-acid sequence sets how the chain folds, and the shape sets the function, because other molecules fit only the right shape: an enzyme's active site must fit its substrate. If they put shape before the amino-acid sequence, fix the order. Mark each right, partly or wrong, and fix what's wrong." } },
+        note: "Model answers. 1 (far transfer, bio10-s2 block 3): the gene codes for starch-branching enzyme, which helps convert sugar into starch in the developing seed, so seeds with a working copy are round; with two non-working copies less starch is made and more sugar is kept, and the seed wrinkles. The chain gene, enzyme, starch, seed shape earns right. The water-and-drying detail (more water taken up, then it wrinkles as it dries) is a bonus, never required. If they say the gene codes for starch, fix it: starch isn't a protein, the gene codes for the enzyme. 2: the amino-acid sequence sets how the chain folds, and the shape sets the function, because other molecules fit only the right shape: an enzyme's active site must fit its substrate. If they put shape before the amino-acid sequence, fix the order. Mark each right, partly or wrong, and fix what's wrong." } },
     { id: "half", title: "Halfway", part: 1, milestone: "half", say: "That's the first half: how a gene decides a trait. The second half zooms in on the first link, from gene to protein. That's the genetic code, and a real exam question comes at the end.\n\nThe genetic code is Higher Level only. Take a break here if you want; the lesson will be waiting.", task: { type: "next", label: "Start the second half" } },
 
     // ── Teach B: the genetic code (bio10-s3, Higher Level only) ──
