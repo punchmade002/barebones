@@ -45,8 +45,8 @@
 
   // V1: the hook. A human gene goes into a bacterium, and human insulin comes out.
   const V1 = svg(320, 180, "The hook. Left, a human cell with its nucleus; in the nucleus a DNA strand with one gene marked, labelled human insulin gene. An arrow carries a copy of that gene to a bacterium on the right, with a big question mark over the bacterium; the marked gene now sits in the bacterium's DNA loop. A chain of 5 amino-acid beads leaves the bacterium, labelled human insulin.", `
-    ${T(62, 16, "human insulin gene", "t m")}${A(62, 22, 62, 94)}
     <circle class="box" cx="62" cy="108" r="50"/><circle class="box" cx="62" cy="108" r="24"/>
+    ${T(62, 16, "human insulin gene", "t m")}${A(62, 22, 62, 99)}
     <line class="dna-cov" x1="42" y1="108" x2="82" y2="108"/><rect class="dna-hi" x="54" y="102" width="16" height="12" rx="2"/>
     ${T(62, 174, "human cell", "t m")}
     ${A(118, 108, 156, 108)}
@@ -85,7 +85,7 @@
     ${A(80, 50, 104, 50)}${[[114, 44], [124, 52], [116, 58], [130, 42]].map(([x, y]) => `<circle class="arr-ink-h" cx="${x}" cy="${y}" r="4"/>`).join("")}
     ${T(82, 92, "enzyme:")}${T(82, 106, "makes a pigment", "t m")}
     <path class="dna-cov" d="M184,72 C210,30 240,80 268,40 S296,50 300,30"/>
-    ${beads(200, 54, 4, 11, 4.5)}${beads(205, 64, 4, 11, 4.5)}
+    ${beads(194, 26, 4, 11, 4.5)}${beads(199, 36, 4, 11, 4.5)}
     ${T(238, 92, "keratin in hair:")}${T(238, 106, "structural", "t m")}
     <line class="mem" x1="20" y1="152" x2="145" y2="152"/><line class="mem" x1="20" y1="168" x2="145" y2="168"/>
     <rect class="dna-aa" x="62" y="144" width="10" height="32" rx="3"/><rect class="dna-aa" x="82" y="144" width="10" height="32" rx="3"/>
@@ -94,7 +94,7 @@
     ${T(82, 206, "channel:")}${T(82, 220, "moves substances", "t m")}
     <line class="mem" x1="175" y1="182" x2="300" y2="182"/>
     <path class="dna-aa" d="M222,182 L222,160 Q222,150 230,150 L230,164 Q238,172 246,164 L246,150 Q254,150 254,160 L254,182 Z"/>
-    <circle class="dna-aa" cx="238" cy="160" r="7"/>${A(270, 134, 248, 154)}${T(282, 140, "insulin", "t m")}
+    <circle class="dna-aa" cx="238" cy="160" r="7"/>${A(264, 140, 248, 154)}${T(266, 136, "insulin", "t m", "start")}
     ${T(238, 206, "insulin and its receptor:")}${T(238, 220, "a signal", "t m")}
     ${T(160, 242, "Each protein's shape fits what it works on.", "t m")}`);
 
@@ -108,7 +108,7 @@
          ${A(cx, 122, cx, 60)}<rect class="salt trav" x="${cx - 4}" y="120" width="8" height="8" ${move(0, -66, 0.3)}/>`
       : `<rect class="dna-aa" x="${cx - 11}" y="78" width="10" height="30" rx="3"/><rect class="dna-aa" x="${cx + 1}" y="78" width="10" height="30" rx="3"/>
          <line class="dna-x" x1="${cx - 14}" y1="80" x2="${cx + 14}" y2="106"/><line class="dna-x" x1="${cx + 14}" y1="80" x2="${cx - 14}" y2="106"/>
-         <path class="hide" d="M${cx - 62},62 Q${cx - 40},30 ${cx - 14},48 T${cx + 34},40 T${cx + 62},58 L${cx + 62},74 L${cx - 62},74 Z"/>${T(cx, 30, "thick, sticky mucus", "t m")}`;
+         <path class="hide" d="M${cx - 52},62 Q${cx - 34},32 ${cx - 10},48 T${cx + 34},40 T${cx + 62},58 L${cx + 62},74 L${cx - 52},74 Z"/>${T(cx, 30, "thick, sticky mucus", "t m")}`;
     return `<line class="mem" x1="${cx - 68}" y1="84" x2="${cx + 68}" y2="84"/><line class="mem" x1="${cx - 68}" y1="102" x2="${cx + 68}" y2="102"/>${ions}${channel}`;
   }
   const V4 = svg(320, 210, "Cystic fibrosis, two halves. Left: a cell membrane with a working CFTR channel protein; chloride ions, drawn as small squares, pass out through it from inside the cell to outside, shown by an arrow: chloride ions pass out. Right: a faulty channel, crossed out, with 6 chloride ions held inside the cell and thick, sticky mucus outside: ions held in.", `
@@ -203,7 +203,7 @@
   // V10: decoding, row by row. Frame 1 the notes' worked example; 2 a half-done strand; 3 counting bases.
   function V10(frame) {
     if (frame === 1) {
-      const cols = [142, 200, 252, 298];
+      const cols = [140, 196, 248, 292];
       const row = (y, label, vals, cls = "t") => `<rect class="box" x="108" y="${y - 17}" width="206" height="24" rx="6"/>${T(10, y, label, "t m", "start")}${vals.map((v, i) => T(cols[i], y, v, cls)).join("")}`;
       return svg(320, 186, "Decoding in four rows. DNA strand read: TAC GGA TTT ACT. mRNA: AUG CCU AAA UGA. Amino acids: methionine, proline, lysine, stop. Anticodons: UAC, GGA, UUU, none for UGA. Underneath: the anticodons match the DNA strand read, with U for T.", `
         ${row(30, "DNA strand read", ["TAC", "GGA", "TTT", "ACT"])}
@@ -256,7 +256,7 @@
       `<circle class="box" cx="265" cy="22" r="8"/><rect class="box" x="256" y="32" width="18" height="28" rx="6"/>`,
     ];
     const cx = [55, 160, 265], names = ["bacterium", "plant", "human"];
-    const top = cx.map((x, i) => `${icons[i]}${T(x, 76, names[i], "t m")}${T(x - 20, 101, "AUG")}${A(x - 6, 97, x + 12, 97)}${AA(x + 22, 97, 6)}${T(x, 118, "methionine", "t m")}`).join("");
+    const top = cx.map((x, i) => `${icons[i]}${T(x, 76, names[i], "t m")}${T(x - 20, 101, "AUG")}${A(x - 2, 97, x + 13, 97)}${AA(x + 22, 97, 6)}${T(x, 118, "methionine", "t m")}`).join("");
     return svg(320, 240, "The code is universal. Top: a bacterium, a plant and a human, and under each AUG with an arrow to the same amino-acid bead, methionine. Bottom: a bacterium carrying the marked human insulin gene, with an arrow to a chain of 5 amino-acid beads labelled human insulin; no question mark now. Footnote: a few exceptions, in human mitochondria UGA codes for tryptophan instead of stop.", `
       ${top}
       ${T(75, 144, "human insulin gene", "t m")}${bacterium(35, 152, 80, 36)}<rect class="dna-hi" x="67" y="155" width="16" height="10" rx="2"/>
