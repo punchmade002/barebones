@@ -138,14 +138,19 @@ Sources, best first:
 2. **Native-speaker recordings** for the lines that matter most: the oral topic-bank model
    answers and key phrases (a few hundred lines per language, a few hours of a speaker's time;
    guess, not measured). Irish especially, and per dialect if we offer more than one.
-3. **Top cloud TTS, pre-rendered**: candidates ElevenLabs (Fr/Es/De/It; Irish not confirmed in
-   its v3/v4 lists), Azure Neural (Fr/Es/De/It, and Irish voices Orla and Colm, current status to
-   check), Google. One-off cost for a whole language's lines is small (guess: tens of euro, to
-   be measured on the pilot's real character count).
-4. **ABAIR (TCD)** for Irish: the best Irish synthesis, three dialects, but commercial use
-   needs written permission from the team (abair.ie terms); ask them.
-5. Local models (Phonon, Kokoro): not for target-language lines unless they pass the listening
-   test; the user rejected six Kokoro English voices on quality.
+3. **Free local TTS, pre-rendered** (user, 2026-12-14: **no paid services**, render time
+   doesn't matter). Only weights licensed for commercial use: **Chatterbox Multilingual**
+   (MIT, 23 languages incl. Fr/Es/De/It, inaudible watermark) and **Qwen3-TTS 1.7B**
+   (Apache-2.0, Fr/Es/De/It; reported to anglicise sometimes) as front-runners, Kokoro
+   (Apache-2.0, one French voice) as the baseline. Both front-runners clone a voice from a short
+   clip, and the accent follows the clip, so the reference is a native speaker who agreed to it.
+   Since time is free: render 3–5 takes per line and keep the one that passes the round trip.
+   Ruled out by licence (non-commercial weights): Voxtral TTS, XTTS-v2, Fish Audio, F5-TTS,
+   Higgs. Paid cloud voices (ElevenLabs, Azure, Google) are out for now.
+4. **Irish has no good free model.** ABAIR (TCD) is the best Irish synthesis, free for
+   non-commercial use; a paid app needs the team's written permission, so ask them (an email
+   costs nothing). Otherwise native-speaker recordings (teachers, Gaeltacht speakers) and the
+   SEC aural audio. Unlicensed Irish VITS models on Hugging Face are not usable as they stand.
 
 **Checks on every rendered file** (pipeline, before shipping):
 - *Round trip*: transcribe the file back with Whisper and compare with the text; a mismatch
@@ -161,9 +166,10 @@ Sources, best first:
 **Pronunciation feedback for the student** (three steps, cheapest first):
 1. *Record and compare* (no model): the student records a line and plays it back next to the
    model audio. Works offline, every language, costs nothing.
-2. *Scored pronunciation*: a pronunciation-assessment service scores the student's recording
-   per word and per sound against the expected text (Azure Pronunciation Assessment does
-   phoneme-level scores; French, Spanish and German reported GA, Italian not confirmed, no Irish).
+2. *Scored pronunciation*: score the student's recording per word and per sound against the
+   expected text. Paid services do this (Azure Pronunciation Assessment) but are out for now;
+   the free route is a local phoneme recogniser compared with the expected phonemes
+   (espeak-ng), to be tried later. No Irish either way.
    A transcript alone can't do this: speech-to-text guesses the word the student meant and hides
    the mispronunciation. Short lines only, so cost per student stays low.
 3. *Mock oral with Bear* (later). Is it viable? Each turn is speech-to-text → Claude → speech.
