@@ -24,7 +24,7 @@ export const Sfx: React.FC<{readonly at: number; readonly src: string; readonly 
 );
 
 // Pop-up card: snaps up in 6 frames, drops in 4. enter=false shows it fully on frame 0 (the hook), exit=false holds it to the end.
-const Card: React.FC<{readonly length: number; readonly enter?: boolean; readonly exit?: boolean; readonly children: React.ReactNode}> = ({length, enter = true, exit = true, children}) => {
+export const Card: React.FC<{readonly length: number; readonly enter?: boolean; readonly exit?: boolean; readonly children: React.ReactNode}> = ({length, enter = true, exit = true, children}) => {
 	const f = useCurrentFrame();
 	const a = enter ? 0 : -6;
 	const b = exit ? length : 1e6;
@@ -47,7 +47,7 @@ const Card: React.FC<{readonly length: number; readonly enter?: boolean; readonl
 	);
 };
 
-const slam = (frame: number, at: number) => ({
+export const slam = (frame: number, at: number) => ({
 	opacity: interpolate(frame, [at, at + 1], [0, 1], clamp),
 	scale: interpolate(frame, [at, at + 4, at + 7], [1.35, 0.95, 1], {...clamp, easing: out, output: 'perceptual-scale' as const}),
 	translate: interpolate(frame, [at + 3, at + 5, at + 7, at + 9], ['0px 0px', '-8px 4px', '6px -3px', '0px 0px'], clamp),
@@ -236,9 +236,9 @@ export const CrunchNotes: React.FC = () => {
 };
 
 // ── "Free now until a thousand users." (51, held to the last frame) ─ Free +1, until +15, thousand +27, users +40.
-export const UsersCounter: React.FC = () => {
+export const UsersCounter: React.FC<{readonly users?: number}> = ({users = USERS}) => {
 	const f = useCurrentFrame();
-	const n = Math.round(interpolate(f, [12, 40], [0, USERS], {...clamp, easing: out}));
+	const n = Math.round(interpolate(f, [12, 40], [0, users], {...clamp, easing: out}));
 	return (
 		<Card length={51} exit={false}>
 			<div style={{position: 'absolute', left: 0, right: 0, top: 24, display: 'flex', justifyContent: 'center', ...slam(f, 1)}}>

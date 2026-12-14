@@ -8,6 +8,9 @@ import {Reel02b} from './Reel02b';
 import {Reel03, REEL03_FRAMES} from './Reel03';
 import {Reel04, REEL04_FRAMES} from './Reel04';
 import {Reel05, REEL05_FRAMES} from './reel05/Reel';
+import {Reel06, REEL06_FRAMES} from './reel06/Reel';
+import {Reel07, REEL07_FRAMES} from './reel07/Reel';
+import {Reel08, REEL08_FRAMES} from './reel08/Reel';
 import {V1, V1_FRAMES} from './v1/Reel';
 import {V2, V2_FRAMES} from './v2/Reel';
 import {V3, V3_FRAMES} from './v3/Reel';
@@ -22,6 +25,9 @@ const Root = () => (
     <Composition id="Reel03" component={Reel03} durationInFrames={REEL03_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel04" component={Reel04} durationInFrames={REEL04_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel05" component={Reel05} durationInFrames={REEL05_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Reel06" component={Reel06} durationInFrames={REEL06_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Reel07" component={Reel07} durationInFrames={REEL07_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Reel08" component={Reel08} durationInFrames={REEL08_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel02b" component={Reel02b} durationInFrames={482} fps={30} width={1080} height={1920} />
     <Folder name="Reel02-variants">
       <Composition id="V1" component={V1} durationInFrames={V1_FRAMES} fps={30} width={1080} height={1920} />

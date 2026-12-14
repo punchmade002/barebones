@@ -33,7 +33,7 @@
   {
    "take": "take09",
    "trimBefore": 738,
-   "durationInFrames": 50,
+   "durationInFrames": 47,
    "from": 360
   }
  ],
@@ -94,7 +94,8 @@
    "startMs": 2581,
    "endMs": 2820,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " English",
@@ -294,7 +295,8 @@
    "startMs": 9597,
    "endMs": 9696,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " prompts",
@@ -366,40 +368,41 @@
   {
    "text": " Free",
    "startMs": 12040,
-   "endMs": 12202,
+   "endMs": 12190,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " until",
-   "startMs": 12202,
-   "endMs": 12569,
+   "startMs": 12190,
+   "endMs": 12532,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " a",
-   "startMs": 12569,
-   "endMs": 12656,
+   "startMs": 12532,
+   "endMs": 12596,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " thousand",
-   "startMs": 12656,
-   "endMs": 13217,
+   "startMs": 12596,
+   "endMs": 13153,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " users.",
-   "startMs": 13217,
-   "endMs": 13667,
+   "startMs": 13153,
+   "endMs": 13567,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   }
  ],
- "total": 410
+ "total": 407
 }

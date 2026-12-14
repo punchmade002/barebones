@@ -3,567 +3,575 @@
   {
    "take": "take15",
    "trimBefore": 36,
-   "durationInFrames": 70,
+   "durationInFrames": 68,
    "from": 0
   },
   {
    "take": "take15",
    "trimBefore": 457,
    "durationInFrames": 32,
-   "from": 70
+   "from": 68
   },
   {
    "take": "take15",
    "trimBefore": 493,
    "durationInFrames": 79,
-   "from": 102
+   "from": 100
   },
   {
    "take": "take15",
    "trimBefore": 647,
    "durationInFrames": 43,
-   "from": 181
+   "from": 179
   },
   {
    "take": "take15",
    "trimBefore": 692,
    "durationInFrames": 28,
-   "from": 224
+   "from": 222
   },
   {
    "take": "take15",
    "trimBefore": 721,
    "durationInFrames": 56,
-   "from": 252
+   "from": 250
   },
   {
    "take": "take15",
    "trimBefore": 814,
    "durationInFrames": 102,
-   "from": 308
+   "from": 306
   },
   {
    "take": "take15",
    "trimBefore": 986,
    "durationInFrames": 46,
-   "from": 410
+   "from": 408
   },
   {
    "take": "take15",
    "trimBefore": 1045,
    "durationInFrames": 24,
-   "from": 456
+   "from": 454
   },
   {
    "take": "take15",
    "trimBefore": 1070,
    "durationInFrames": 98,
-   "from": 480
+   "from": 478
   },
   {
    "take": "take15",
    "trimBefore": 1262,
    "durationInFrames": 32,
-   "from": 578
+   "from": 576
   },
   {
    "take": "take15",
    "trimBefore": 1295,
    "durationInFrames": 139,
-   "from": 610
+   "from": 608
   },
   {
    "take": "take15",
    "trimBefore": 1472,
-   "durationInFrames": 43,
-   "from": 749
+   "durationInFrames": 41,
+   "from": 747
   }
  ],
  "captions": [
   {
    "text": " Leaving",
    "startMs": 0,
-   "endMs": 262,
+   "endMs": 496,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " Cert",
-   "startMs": 262,
-   "endMs": 740,
+   "startMs": 496,
+   "endMs": 799,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " study",
-   "startMs": 740,
-   "endMs": 1139,
+   "startMs": 799,
+   "endMs": 1154,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " method",
-   "startMs": 1139,
-   "endMs": 1617,
+   "startMs": 1154,
+   "endMs": 1559,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " tier",
-   "startMs": 1617,
-   "endMs": 1939,
+   "startMs": 1559,
+   "endMs": 1862,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " list.",
-   "startMs": 1939,
-   "endMs": 2333,
+   "startMs": 1862,
+   "endMs": 2267,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Reading",
-   "startMs": 2373,
-   "endMs": 2915,
+   "startMs": 2307,
+   "endMs": 2848,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " notes.",
-   "startMs": 2915,
-   "endMs": 3400,
+   "startMs": 2848,
+   "endMs": 3333,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " F",
-   "startMs": 3440,
-   "endMs": 3469,
+   "startMs": 3373,
+   "endMs": 3403,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " tier,",
-   "startMs": 3469,
-   "endMs": 3910,
+   "startMs": 3403,
+   "endMs": 3843,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " basically",
-   "startMs": 3910,
-   "endMs": 4379,
+   "startMs": 3843,
+   "endMs": 4312,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " useless.",
-   "startMs": 4379,
-   "endMs": 4849,
+   "startMs": 4312,
+   "endMs": 4782,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " You",
-   "startMs": 4849,
-   "endMs": 5152,
+   "startMs": 4782,
+   "endMs": 5085,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " won't",
-   "startMs": 5152,
-   "endMs": 5396,
+   "startMs": 5085,
+   "endMs": 5330,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " remember",
-   "startMs": 5396,
-   "endMs": 5778,
+   "startMs": 5330,
+   "endMs": 5711,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " them.",
-   "startMs": 5778,
-   "endMs": 6033,
+   "startMs": 5711,
+   "endMs": 5967,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Writing",
-   "startMs": 6073,
-   "endMs": 6589,
+   "startMs": 6007,
+   "endMs": 6523,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " flashcards.",
-   "startMs": 6589,
-   "endMs": 7467,
+   "startMs": 6523,
+   "endMs": 7400,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " C",
-   "startMs": 7507,
-   "endMs": 7760,
+   "startMs": 7440,
+   "endMs": 7693,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " tier.",
-   "startMs": 7760,
-   "endMs": 8400,
+   "startMs": 7693,
+   "endMs": 8333,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Good",
-   "startMs": 8440,
-   "endMs": 8821,
+   "startMs": 8373,
+   "endMs": 8754,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " but",
-   "startMs": 8821,
-   "endMs": 9138,
+   "startMs": 8754,
+   "endMs": 9071,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " time-consuming.",
-   "startMs": 9138,
-   "endMs": 10267,
+   "startMs": 9071,
+   "endMs": 10200,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Grinds,",
-   "startMs": 10307,
-   "endMs": 11249,
+   "startMs": 10240,
+   "endMs": 11183,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " A",
-   "startMs": 11249,
-   "endMs": 11396,
+   "startMs": 11183,
+   "endMs": 11329,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " tier,",
-   "startMs": 11396,
-   "endMs": 12108,
+   "startMs": 11329,
+   "endMs": 12042,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " really",
-   "startMs": 12108,
-   "endMs": 12391,
+   "startMs": 12042,
+   "endMs": 12324,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " good",
-   "startMs": 12391,
-   "endMs": 12590,
-   "timestampMs": null,
-   "confidence": null
-  },
-  {
-   "text": " if",
-   "startMs": 12590,
-   "endMs": 12684,
-   "timestampMs": null,
-   "confidence": null
-  },
-  {
-   "text": " you",
-   "startMs": 12684,
-   "endMs": 12831,
+   "startMs": 12324,
+   "endMs": 12523,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
-   "text": " can",
-   "startMs": 12831,
-   "endMs": 13041,
+   "text": " if",
+   "startMs": 12523,
+   "endMs": 12618,
    "timestampMs": null,
    "confidence": null
   },
   {
+   "text": " you",
+   "startMs": 12618,
+   "endMs": 12764,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " can",
+   "startMs": 12764,
+   "endMs": 12974,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
    "text": " afford",
-   "startMs": 13041,
-   "endMs": 13261,
+   "startMs": 12974,
+   "endMs": 13194,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " them.",
-   "startMs": 13261,
-   "endMs": 13667,
+   "startMs": 13194,
+   "endMs": 13600,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Studyclix.",
-   "startMs": 13707,
-   "endMs": 15200,
+   "startMs": 13640,
+   "endMs": 15133,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " B",
-   "startMs": 15240,
-   "endMs": 15337,
+   "startMs": 15173,
+   "endMs": 15271,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " tier,",
-   "startMs": 15337,
-   "endMs": 16000,
+   "startMs": 15271,
+   "endMs": 15933,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " valuable",
-   "startMs": 16040,
-   "endMs": 16420,
+   "startMs": 15973,
+   "endMs": 16353,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " information,",
-   "startMs": 16420,
-   "endMs": 17119,
+   "startMs": 16353,
+   "endMs": 17052,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " but",
-   "startMs": 17119,
-   "endMs": 17229,
+   "startMs": 17052,
+   "endMs": 17162,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " it's",
-   "startMs": 17229,
-   "endMs": 17369,
+   "startMs": 17162,
+   "endMs": 17302,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " hard",
-   "startMs": 17369,
-   "endMs": 17538,
-   "timestampMs": null,
-   "confidence": null
-  },
-  {
-   "text": " to",
-   "startMs": 17538,
-   "endMs": 17658,
-   "timestampMs": null,
-   "confidence": null
-  },
-  {
-   "text": " know",
-   "startMs": 17658,
-   "endMs": 17798,
+   "startMs": 17302,
+   "endMs": 17472,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
-   "text": " what",
-   "startMs": 17798,
-   "endMs": 17948,
+   "text": " to",
+   "startMs": 17472,
+   "endMs": 17592,
    "timestampMs": null,
    "confidence": null
   },
   {
+   "text": " know",
+   "startMs": 17592,
+   "endMs": 17731,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " what",
+   "startMs": 17731,
+   "endMs": 17881,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
    "text": " to",
-   "startMs": 17948,
-   "endMs": 18148,
+   "startMs": 17881,
+   "endMs": 18081,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " prioritise.",
-   "startMs": 18148,
-   "endMs": 19267,
+   "startMs": 18081,
+   "endMs": 19200,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Barebones.",
-   "startMs": 19307,
-   "endMs": 20333,
+   "startMs": 19240,
+   "endMs": 20267,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " S",
-   "startMs": 20373,
-   "endMs": 20523,
+   "startMs": 20307,
+   "endMs": 20456,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " tier.",
-   "startMs": 20523,
-   "endMs": 20873,
+   "startMs": 20456,
+   "endMs": 20806,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Tells",
-   "startMs": 20873,
-   "endMs": 21222,
+   "startMs": 20806,
+   "endMs": 21155,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " you",
-   "startMs": 21222,
-   "endMs": 21472,
-   "timestampMs": null,
-   "confidence": null
-  },
-  {
-   "text": " what's",
-   "startMs": 21472,
-   "endMs": 21871,
+   "startMs": 21155,
+   "endMs": 21405,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
-   "text": " worth",
-   "startMs": 21871,
-   "endMs": 22221,
+   "text": " what's",
+   "startMs": 21405,
+   "endMs": 21804,
    "timestampMs": null,
    "confidence": null
   },
   {
+   "text": " worth",
+   "startMs": 21804,
+   "endMs": 22154,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
    "text": " studying.",
-   "startMs": 22221,
-   "endMs": 22770,
+   "startMs": 22154,
+   "endMs": 22703,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " All",
-   "startMs": 22770,
-   "endMs": 23019,
+   "startMs": 22703,
+   "endMs": 22953,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " the",
-   "startMs": 23019,
-   "endMs": 23269,
+   "startMs": 22953,
+   "endMs": 23202,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " same",
-   "startMs": 23269,
-   "endMs": 23569,
+   "startMs": 23202,
+   "endMs": 23502,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " resources",
-   "startMs": 23569,
-   "endMs": 24118,
+   "startMs": 23502,
+   "endMs": 24051,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " as",
-   "startMs": 24118,
-   "endMs": 24318,
+   "startMs": 24051,
+   "endMs": 24251,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " Studyclix.",
-   "startMs": 24318,
-   "endMs": 24967,
+   "startMs": 24251,
+   "endMs": 24900,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " Free",
-   "startMs": 25007,
-   "endMs": 25128,
+   "startMs": 24940,
+   "endMs": 25052,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " until",
-   "startMs": 25128,
-   "endMs": 25471,
+   "startMs": 25052,
+   "endMs": 25410,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   },
   {
    "text": " a",
-   "startMs": 25471,
-   "endMs": 25502,
+   "startMs": 25410,
+   "endMs": 25410,
    "timestampMs": null,
    "confidence": null
   },
   {
    "text": " thousand",
-   "startMs": 25502,
-   "endMs": 26007,
+   "startMs": 25410,
+   "endMs": 25890,
    "timestampMs": null,
-   "confidence": null
+   "confidence": null,
+   "pageBreakAfter": true
   },
   {
    "text": " users.",
-   "startMs": 26007,
-   "endMs": 26400,
+   "startMs": 25890,
+   "endMs": 26267,
    "timestampMs": null,
    "confidence": null,
    "pageBreakAfter": true
   }
  ],
- "total": 792
+ "total": 788
 }
