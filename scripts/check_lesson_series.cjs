@@ -5,6 +5,7 @@ const subject = process.argv[2] || "maths", root = path.join(__dirname, "..");
 const plan = JSON.parse(fs.readFileSync(path.join(root, `drafts/lessons/${subject}/series.json`), "utf8"));
 const skills = require(path.join(root, `pipeline/requirements/${subject}/skills.json`));
 const list = Array.isArray(skills) ? skills : skills.skills || Object.values(skills), by = Object.fromEntries(list.map((s) => [s.id, s]));
+for (const [id, o] of Object.entries(plan.prereqOverrides || {})) by[id] = { ...by[id], prereqs: o.prereqs }; // agreed in the plan, fixed at source later
 const tags = require(path.join(root, `pipeline/requirements/${subject}/skill-tags.json`));
 const parts = {}; for (const [k, v] of Object.entries(tags)) for (const id of v.skills || []) (parts[id] ||= { H: 0, O: 0 })[/higher/.test(k) ? "H" : "O"]++;
 const taught = {}; let order = 0; const out = [];
