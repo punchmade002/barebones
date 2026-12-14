@@ -1,0 +1,33 @@
+{
+  "_note": "Maths strand 1 lesson series, basic first (user, 2026-12-14). Each chapter: numbered lessons of a few skills, then one chapter test. Checked by scripts/check_lesson_series.cjs.",
+  "chapters": [
+    { "chapter": "maths20", "series": "Probability", "lessons": [
+      { "n": 1, "title": "Outcomes and chance", "skills": ["prob-counting-principle", "prob-sample-space", "prob-equally-likely", "prob-relative-frequency"] },
+      { "n": 2, "title": "Counting arrangements", "skills": ["prob-factorial", "prob-npr", "prob-arrangement-restrictions"] },
+      { "n": 3, "title": "Combining events", "skills": ["prob-venn", "prob-independent", "prob-addition-rule"] },
+      { "n": 4, "title": "Tree diagrams and repeated trials", "skills": ["prob-tree", "prob-bernoulli-3", "prob-first-success"] },
+      { "n": 5, "title": "Expected value and fair games", "skills": ["prob-expected-value"] },
+      { "n": 6, "title": "Counting selections", "skills": ["prob-ncr", "prob-selection-restrictions"] },
+      { "n": 7, "title": "Conditional probability", "skills": ["prob-conditional", "prob-independence-test", "prob-without-replacement"] },
+      { "n": 8, "title": "The binomial distribution", "skills": ["prob-binomial", "prob-kth-success"] }
+    ]},
+    { "chapter": "maths22", "series": "Statistics", "lessons": [
+      { "n": 1, "title": "Types of data and averages", "skills": ["stat-data-types", "stat-averages", "stat-grouped-mean"] },
+      { "n": 2, "title": "Charts and the shape of data", "skills": ["stat-charts", "stat-distribution-shape", "stat-choose-display"] },
+      { "n": 3, "title": "Measuring spread", "skills": ["stat-quartiles-iqr", "stat-outliers", "stat-sd", "stat-percentiles"] },
+      { "n": 4, "title": "Comparing data sets", "skills": ["stat-back-to-back", "stat-outlier-effect", "stat-compare-hl"] },
+      { "n": 5, "title": "Collecting data", "skills": ["stat-populations-samples", "stat-srs-bias", "stat-study-types", "stat-plan-collect", "stat-sampling-methods-hl"] },
+      { "n": 6, "title": "Scatter plots and correlation", "skills": ["stat-scatter-correlation", "stat-correlation-calc", "stat-line-best-fit"] }
+    ]},
+    { "chapter": "maths24", "series": "The normal curve", "lessons": [
+      { "n": 1, "title": "The empirical rule and z-scores", "skills": ["stat-empirical-rule", "stat-z-score"] },
+      { "n": 2, "title": "Normal tables, forwards and backwards", "skills": ["stat-normal-prob", "stat-normal-inverse"] }
+    ]},
+    { "chapter": "maths23", "series": "Inferential statistics", "lessons": [
+      { "n": 1, "title": "Samples, variability and margin of error", "skills": ["inf-sampling-variability", "inf-histogram", "inf-interpret", "inf-margin-of-error"] },
+      { "n": 2, "title": "Hypotheses and testing a proportion", "skills": ["inf-hypothesis-concept", "inf-hypothesis-moe", "inf-ci-proportion"] },
+      { "n": 3, "title": "Confidence intervals for a mean", "skills": ["inf-sampling-distribution", "inf-ci-mean", "inf-confidence-width"] },
+      { "n": 4, "title": "z-tests and p-values", "skills": ["inf-z-test", "inf-p-value"] }
+    ]}
+  ]
+}
