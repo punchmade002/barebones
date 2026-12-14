@@ -14,11 +14,14 @@ Status: DRAFT for the user to agree. **You decided on 2026-12-14 to split the un
 guess; its open decision 1) into two lessons. This is the second: averages from frequency tables, grouped data, and
 working backwards from a given median or from a mean with two unknowns. Statistics 1 (`maths-statistics-1-outline.md`)
 has the types of data, the averages of a list and the mean-to-total move. **The split partitions; it does not rewrite.**
-Every step copied from the unsplit outline is copied word for word (id, taps, task, model answer, note, source line,
+At the split, every step copied from the unsplit outline was copied word for word (id, taps, task, model answer, note, source line,
 visual). **Ids keep their unsplit letters (C, D, E), so the four logs stay valid**; there is no Teach A or B here. The new
 text (`intro`, the three opening checks, the hook `A0`, `half`, `before` tap 2, `close`, and the marked round's changes)
 and every changed line are listed in "Split log" at the end; what the split review (2026-12-14) changed, including a
-new step `E2b`, is in "Review log (split)" after it. **The new text has not been through a review round.**
+new step `E2b`, is in "Review log (split)" after it. **The split text has had one review (teacher, novice and
+a script check); that review changed some copied steps (`C4`, `D1`, `E3`, `round-1` question 3), as "Review log
+(split)" lists. Its own fixes (`E2b`, the hook's benchmark, the runners question, `before` taps 2 and 6, C4's odd-count
+line, D1's new group) have only had a skeptic check.**
 Outline level: Bear's exact taps come in stage 3, but every question below is written out in full, to LESSONS.md §7 "Ask
 directly", with its model answer written first.
 
@@ -63,7 +66,7 @@ about 16.5 of them (62%). (It was 25.5 until the split review added `E2b`.) It e
    `round-1`, E1 and its `close` are Statistics 1. `stat-averages` runs across both lessons (`series.json` lists it under
    this lesson's `continues`; split the skill in `skills.json` at sign-off, "Content errors").
 3. **The skills, each with its own steps:** the tables-and-working-back half of `stat-averages` (Teach C for a frequency
-   table; `D3` for the group that holds the median; `E2` and `E3` for working back from a median and from two unknowns),
+   table; `D3` for the group that holds the median; `E2`, `E2b` and `E3` for working back from a median and from two unknowns),
    and `stat-grouped-mean` (`D1`, `D2`). Each skill has core steps; none is optional here.
 4. Teaching is at least half (memory note feedback-teaching-first; user on osmosis v1: "just asking questions won't
    teach anyone anything"). Here about 16.5 of 26.5 minutes (62%). C2, the one real part, is half-done, so the strict
@@ -117,7 +120,7 @@ about 16.5 of them (62%). (It was 25.5 until the split review added `E2b`.) It e
 ## What this version settles, and why
 - **Order C, D, E** follows `skills.json`: `stat-grouped-mean` needs `stat-averages`. A list (Statistics 1) comes before a
   frequency table (C), since a table is a list written short. Grouped data (D) needs C's method. Working backwards from
-  a median and from two unknowns (E2, E3) comes last, right before the exam that needs them.
+  a median and from two unknowns (E2, E2b, E3) comes last, right before the exam that needs them.
 - **The half break comes after Teach D and `round-1`**: Part 1 is the averages from tables and grouped data (about 17
   minutes); Part 2 is working backwards, then the exam (about 9.5). That is the topics' seam, not the clock's; Part 2 is
   the shorter.
@@ -155,8 +158,8 @@ about 16.5 of them (62%). (It was 25.5 until the split review added `E2b`.) It e
   only, §5), a hook `A0` asked directly, `half`, `before` tap 2 and `close`. Unreviewed.
 - **The marked round** (the unsplit `round-2`, renamed `round-1` by §5's numbering): question 5, on types of data
   (Statistics 1 only), is dropped. Question 3, a mean back to a total, stayed at first; the split review replaced it
-  with a D3 question (the group that holds the median of 30 runners), because it repeated Statistics 1's 15-minute
-  half-done word for word and re-tested `check-3`'s move, while D3 had no solo check.
+  with a D3 question (the group that holds the median of 30 runners), because D3 had no solo check; it also
+  re-tested `check-3`'s move, with the same numbers as Statistics 1's unbuilt 15-minute half-done.
 - **Lines the split made false**: E2's and E3's source lines (they named B2 and E1, now in Statistics 1), and lines in
   "The exam" that named E1, Teach A, `round-2` and the old tagged-part counts.
 - **Cross-references renumbered**: Statistics 2-6 of the old plan are now Statistics 3-7 (Collecting data 3, Charts 4,
@@ -218,7 +221,7 @@ prints the answer to its own step's question.**
 | `stat1-V9` | 3 | `C1` (f1), `C3` (f2), `C4` (f3) | A frequency table is a short list. f1: a top row labelled "x: goals" (0, 1, 2, 3) and a second row labelled "f: matches (the frequency)" (2, 3, 4, 1); under it the long list 0, 0, 1, 1, 1, 2, 2, 2, 2, 3 unfolding (motion), a third row "f × x: 0, 3, 8, 3", the scheme's line "μ = Σfx ÷ Σf", labelled "Formulae and Tables, page 33: from frequency table", with the booklet's line above it, smaller, "μ = Σx ÷ n: from list of n numbers" (open decision 7's default; the one place the lesson shows the list formula), with "total of f × x = 14, total of f = 10, mean = 14 ÷ 10 = 1.4" under it. The 0 column is ringed: "2 matches, still counted". f2: the same table, the tallest frequency ringed "mode = 2 goals (not 4)". f3: the same table with a running-total row 2, 5, 9, 10; the 5th and 6th values marked in the unfolded list, "1 and 2: median 1.5". |
 | Exam picture | | `C2` | `lessons/img/stat1-2023-q4b.webp`, a copy of `exam-images/maths/2023/ordinary-p2-q4-2.webp` (980 × 245, read): part (b) only, its table and question, no answers printed. |
 | `stat1-V10` | 3 | `D1` (f1), `D2` (f2), `D3` (f3) | Grouped data. f1: a number line with a band 10-20, five dots scattered inside it, "exact values unknown", then all five slide to 15 (motion), "pretend each sits at the middle: (10 + 20) ÷ 2 = 15"; a dot at 20 sits in the next band, "20 goes in 20-30". f2: the D2 worked table (journey times 0-10, 10-20, 20-30; 4, 10, 6 people) with a new row "mid-interval value: 5, 15, 25", then f × x, "320 ÷ 20 = 16 minutes (an estimate)". f3: the same table with a running-total row 4, 14, 20; the 10th and 11th people marked inside 10-20, "the median is in the group 10-20". |
-| `stat1-V12` | 1 | `E2` | What a median forces: E2's worked row on a number line, 8, 12, 20, 25, 31, 40, the median 20 marked, "2 below, 3 above"; a dashed "?" block with an arrow into the left side, "(7 − 1) ÷ 2 = 3: needs 3 each side". |
+| `stat1-V12` | 1 | `E2`, `E2b` (shown again; split review) | What a median forces: E2's worked row on a number line, 8, 12, 20, 25, 31, 40, the median 20 marked, "2 below, 3 above"; a dashed "?" block with an arrow into the left side, "(7 − 1) ÷ 2 = 3: needs 3 each side". |
 | `stat1-V13` | 1 | `E3` | Two unknowns sharing a total: a bar of length 25 split into p and q; q shrinks to its least, 8 (motion), and p grows to 17; labels "p + q = 25", "q at least 8", "p is greatest when q is least". |
 | Exam picture | | `exam` | `lessons/img/stat1-2022-q8c.webp`, **a new crop to be made**: rows about 300 to 576 of `exam-images/maths/2022/higher-p2-q8-3.webp` (982 × 576, whose top half prints part (b)). A test crop of exactly those rows, made in the scratchpad, holds (c) alone: its text, the 13-cell score table and the two blank answer lines, nothing of (b). |
 
@@ -243,7 +246,7 @@ case). `round-1`, `before` and `close` have none.
 ## The steps
 Ids follow §5, with one exception: the teaching blocks keep their unsplit letters, C, D and E, so the four review logs
 stay valid. There is no Teach A or B; the hook is `A0`, as §5 names it. The marked round is `round-1` (the unsplit
-`round-2`, renamed by §5's rule that rounds count from 1). Renumber at build if you prefer: nothing has shipped (§5).
+`round-2`, renamed by §5's rule that rounds count from 1). `E2b` (split review) takes a `b` so E3 keeps its logged id. Renumber at build if you prefer: nothing has shipped (§5).
 Choice steps have exactly 3 options; **(right)** marks the right one. Scored choices: C3 (position 2) and D1 (position
 1); with fewer than 4, §9's position rule doesn't apply. The three opening checks are unscored; their right answers sit
 in positions 3, 2 and 1. Each step gives its model answer first, then the question. Every typed note also carries "Accept
@@ -532,7 +535,7 @@ tap 5 is open decision 7's default; tap 6 is new in the split review):
   the booklet's mean lines by their printed labels and says which data each fits, since this lesson's exam part is a
   list mean; 2024 OL Q1(b)'s scheme, a list mean, gives Low Partial for "Correct relevant formula", read. Its own tap,
   since joined to tap 4 it came to 66 words. Without it, `before` has five taps.)
-- Tap 6, unknowns (56 words, new in the split review; cites no 2022 paper, §12): "Write the equation with the unknown letters in it as its own line: it earns marks even if the answer goes wrong (2025 Higher Level Q4(c) marks "Writes an equation in k"). When two unknowns share a total, one is greatest when the other is least. Count the values each side of a given median first."
+- Tap 6, unknowns (54 words, new in the split review; cites no 2022 paper, §12): "Write the equation with the unknown letters in it as its own line: it earns marks even if the answer goes wrong (2025 Higher Level Q4(c) marks 'Writes an equation'). When two unknowns share a total, one is greatest when the other is least. Count the values each side of a given median first."
 
 **`exam` A real exam question** (5 min, exam, Sonnet, img `stat1-2022-q8c.webp`). See "The exam".
 
@@ -841,8 +844,8 @@ in the unsplit file's critique log). The "Where" column uses this lesson's ids.
   are C1 (f and x, and the μ = Σfx ÷ Σf line), C4, E2 (with the even-count tap), D2 and E3: check them first at build.
   C1's say is about 217 words by script (split review), so it needs at least 4 taps at build (the list idea, the
   worked mean, the trap, the μ and booklet line), and its 0.5 minutes, a guess, probably runs long.
-  `before` is counted: six taps of 46, 56, 55, 31, 35 and 56 words. C1's μ tap is 33 words with the booklet sentence.
-- Note lengths at build against §11's 1,200: `round-1`'s note (about 959 raw as written after the split review, about 821 with short models; see the step), D2's,
+  `before` is counted: six taps of 46, 56, 55, 31, 35 and 54 words. C1's μ tap is 33 words with the booklet sentence.
+- Note lengths at build against §11's 1,200: `round-1`'s note (about 959 raw as written after the split review, about 823 with short models; see the step), D2's,
   E3's (raw counts in the unsplit file's stage 2b and 2d logs), and the exam note (774 by `node`).
 
 ## Open decisions for you
@@ -1019,8 +1022,8 @@ Dropped: nothing whole. Inside steps, only the unsplit `round-2` question 5 (cla
 17 → 14. 18 → 15. New: 16-18. Unsplit 10, 11 and 12 are Statistics 1's (its 5, 6, 7).
 
 ### Changed lines in copied text (each made false by the split, or a renumbered cross-reference)
-- `before`: tap 2 was "The mode is a value, never a frequency. The range is one number, the largest value minus the smallest, never an interval like 'from 4 to 15'." (the range is Statistics 1). It is now "The mode is a value, never a frequency: in a table, it is the x with the biggest f, not the f. From groups, give the group that holds the median, or one value in it if the question says estimate." (41 words). Taps 1, 3, 4 and 5 are word for word.
-- Marked round: the unsplit `round-2` is now `round-1` (title "Marked round 1", box "Round 1"), 4 questions. Question 5 (classify a Higher Level grade, Statistics 1 content) and its model and two note conditions are dropped; questions 1-4, their models and the other conditions are word for word. The note's length line is recounted (about 810 raw).
+- `before`: tap 2 was "The mode is a value, never a frequency. The range is one number, the largest value minus the smallest, never an interval like 'from 4 to 15'." (the range is Statistics 1). At the split it became "The mode is a value, never a frequency: in a table, it is the x with the biggest f, not the f. From groups, give the group that holds the median, or one value in it if the question says estimate." (41 words); the split review reworded its second half (56 words, see the step). At the split taps 1, 3, 4 and 5 were word for word; the split review then cut one sentence from tap 1 and added tap 6 (see "Review log (split)").
+- Marked round: the unsplit `round-2` is now `round-1` (title "Marked round 1", box "Round 1"), 4 questions. Question 5 (classify a Higher Level grade, Statistics 1 content) and its model and two note conditions are dropped; at the split, questions 1-4, their models and the other conditions were word for word and the note was about 810 raw. The split review replaced question 3 and its condition (now a D3 question), added two question 4 conditions, and recounted the note by script (about 959 raw; see the step and "Review log (split)").
 - misconception row (unsplit line 1000): "`stat1-V6` f1: the blocks slide into order first" → "`check-2`'s wrong reply: order first (Statistics 1's `stat1-V6` f1)"
 - misconception row (unsplit line 1001): "B2's worked line: position 4, value 6" → "`check-2`'s wrong reply: 3 is the position, the value there is 9"
 - misconception row (unsplit line 1003): "`stat1-V7` f1 ("3 is how often, not the mode"), " → "(removed)"
@@ -1042,13 +1045,13 @@ Dropped: nothing whole. Inside steps, only the unsplit `round-2` question 5 (cla
 - "The exam", why this part: E1 and B2 are named as Statistics 1's.
 - "The exam", rule-outs: "the range (taught here in B4b)" is now "taught in Statistics 1's B4b".
 - "The exam", different case: E1 named as Statistics 1's.
-- "The exam": `round-2` question 3 is now `round-1` question 3.
+- "The exam": `round-2` question 3 was renamed `round-1` question 3 at the split; the split review then replaced that question, so both mentions are gone.
 - unsplit lines 831-895: "E2 teaches the exam's lower-limit step, E1 its mean-to-total step," → "E2 teaches the exam's lower-limit step, Statistics 1's E1 its mean-to-total step,"
-- "The exam", guided practice: the list median and mean-to-total steps are named as Statistics 1's, with this lesson's checks and round.
+- "The exam", guided practice: the list median and mean-to-total steps are named as Statistics 1's, with this lesson's checks (and, at the split, its round's question 3, removed in the split review).
 - "The exam", weakness: the tagged-part count is now this lesson's (29 of 37 OL, was 31 of 39 for the unsplit lesson), and "none of Teach A or D" is now "none of Teach C or D".
 - unsplit lines 831-895: "Statistics N" cross-references renumbered (old 2-6 are now 3-7)
 - unsplit lines 929-932: "(decision 13)" → "(decision 14)"
-- unsplit lines 938-945: "If chosen, `round-2` question 3 becomes the even-count case in open decision 5." → "If chosen, `round-1` question 3 becomes the even-count case in open decision 5."
+- unsplit lines 938-945: "If chosen, `round-2` question 3 becomes the even-count case in open decision 5." → "If chosen, `round-1` question 3 becomes the even-count case in open decision 5." (The split review then changed it to "add the even-count case … to `round-1` as question 5", since question 3 is now D3's only solo check.)
 - unsplit lines 938-945: "2020 OL Q8(a)(iii) is E1's twin" → "2020 OL Q8(a)(iii) is Statistics 1's E1's twin"
 - unsplit lines 971-978: "C2, C4 and `round-2` question 1" → "C2, C4 and `round-1` question 1"
 - unsplit lines 981-985: "(see the id map in the critique log)" → "(see the id map in the unsplit file's critique log)"
@@ -1070,7 +1073,7 @@ Dropped: nothing whole. Inside steps, only the unsplit `round-2` question 5 (cla
 - Added in the split review (the verifier found these, left out of the first list):
   - open decision 2: "it covers D and B" → "it covers D (and Statistics 1's B)"; its list of 2025 HL Q4(c) citations now names `before` taps 3 and 6;
   - open decision 15: "(A3 teaches length as continuous)" → "(Statistics 1's A3 teaches length as continuous)";
-  - `before`'s header: "tap 5 is open decision 8's default" → "tap 2 is new in the split; tap 5 is open decision 7's default" (now rewritten again for six taps).
+  - `before`'s header: "tap 5 is open decision 8's default" became "tap 2 is new in the split; tap 5 is open decision 7's default" at the split, and the split review rewrote it again for six taps.
 - Open-decision numbers inside copied text are renumbered to this file's list (map above).
 
 ## Review log (split)
@@ -1086,13 +1089,13 @@ because of the new step `E2b` (finding 10); every minute figure in this file was
 | 3 | must | verify | open decisions 2, 15 | "covers D and B", "(A3 teaches …)" point to steps not in this lesson | Held. Now "covers D (and Statistics 1's B)" and "(Statistics 1's A3 teaches …)"; both added to "Changed lines". Also renamed two bare `B4b`s in the Ids section. |
 | 4 | must | verify | Split log | `before`'s header change missing from "Changed lines" | Held; added, with decisions 2 and 15. The destination table (in both files) now records the review's changes. |
 | 5 | must | teacher | `A0`, `stat1-V16`, `close` | The benchmark 1.5 is this table's median (C4 works it), so the hook sets up a right median as a wrong answer; and 1.4 against 1.5 is a coin toss | Held (script: mean 1.4, median 1.5, mode 2). Benchmark is now 2: "2 goals was the most common score. Is the team's mean … more than 2, less than 2, or exactly 2?" (the reviewer's "Most matches had 2 goals" is false, 4 of 10, so not used). Model "less than 2". `stat1-V16` labels 2 "the most common score"; `close` says "1.4, less than 2, because the 0-goal and 1-goal matches pull the total down"; open decision 18's proposed tap and the New text line updated; `A0` taken out of the "average of the x values" misconception row, which the hook no longer targets. C1 is unchanged. |
-| 6 | should | teacher | `round-1` question 3 | Repeats Statistics 1's 15-minute half-done word for word; D3 has no solo check | Held (`exam-images/maths/2023/ordinary-p2-q9-ms-1.webp` opened: (a)(ii) 5C (0, 3, 4, 5)). Replaced by the reviewer's runners question (running total 5, 17, 26, 30; 15th and 16th in 20-30; estimated mean 29, all by script), with traps for 15.5 and 29. Propagated to "What changed", "Which numbers", the fade (decision 7), "The exam" (two places), the misconception "Where" cells, open decision 3 and the Level branch (the even-count case would now be added as question 5, not swapped for 3), and the brief log. Not opened: `2021/ordinary-p2-q7-ms-1.webp`. |
-| 7 | should | teacher | `before` | Tap 1 teaches an explanation this lesson doesn't; nothing covers E2 or E3 | Held (`exam-images/maths/2025/higher-p2-q4-ms-2.webp` opened: Step 3 "Writes an equation in k"). Tap 1 loses "To explain a median, use the question's people and numbers." (46 words). New tap 6 (56 words by script, not the reviewer's 48), citing 2025 HL Q4(c), not the 2022 paper (§12); open decision 2's list of 2025 HL Q4(c) citations now includes tap 6. Six taps is §7's most. I did not re-open the 2022 HL Q8 scheme. |
+| 6 | should | teacher | `round-1` question 3 | D3 has no solo check (the reviewer also said it repeated Statistics 1's 15-minute half-done word for word; it used the same numbers in other words, and that version is not built) | Held (`exam-images/maths/2023/ordinary-p2-q9-ms-1.webp` opened: (a)(ii) 5C (0, 3, 4, 5)). Replaced by the reviewer's runners question (running total 5, 17, 26, 30; 15th and 16th in 20-30; estimated mean 29, all by script), with traps for 15.5 and 29. Propagated to "What changed", "Which numbers", the fade (decision 7), "The exam" (two places), the misconception "Where" cells, open decision 3 and the Level branch (the even-count case would now be added as question 5, not swapped for 3), and the brief log. Not opened: `2021/ordinary-p2-q7-ms-1.webp`. |
+| 7 | should | teacher | `before` | Tap 1 teaches an explanation this lesson doesn't; nothing covers E2 or E3 | Held (`exam-images/maths/2025/higher-p2-q4-ms-2.webp` opened: Step 3 "Writes an equation in k"). Tap 1 loses "To explain a median, use the question's people and numbers." (46 words). New tap 6 (54 words by script, not the reviewer's 48; it quotes the scheme as 'Writes an equation', leaving out "in k"), citing 2025 HL Q4(c), not the 2022 paper (§12); open decision 2's list of 2025 HL Q4(c) citations now includes tap 6. Six taps is §7's most. I did not re-open the 2022 HL Q8 scheme. |
 | 8 | minor | teacher | `before` tap 2 | Leaves out where the marks go for an estimated median | Held (2023 OL Q9(a)(ii): the interval alone is High Partial, "Gives answer as 90" Low Partial). Reworded to the reviewer's text; 56 words by script (the reviewer's "about 50" was low). |
 | 9 | minor | teacher | `round-1` question 4 | No trap for its median | Held (script: running total 6, 10, 13, 15; median 1, mode 0). Added "If 4's median is 8, that's the position; if 2.5, halfway between 0 and 5 days". **Note length recounted by script:** models as written 313 and conditions 644, about 959 raw, about 1,200 with the wrapper, at §11's limit; the step now says to give short models at build (177 characters), about 1,060 with the wrapper. The earlier "about 810" was low. |
 | 10 | should | novice | exam vs `E2` | Two unknowns on one side of a median is new at the exam | Held. A `type` step has one prompt (§8), so this is a new step, **`E2b`** (1 minute, half-done, `stat1-V12` again): seven different whole numbers, median 35, known 12, 20, 28, 35, 41; do p and q both go above or below, and the least p. Model: both above, 36 (script: every valid pair is above 35; least p 36). The reviewer's sketch ("3 below and 2 above" among five known) would have forced one unknown to be the median, so the median is one of the known five here, as in the exam. Its prompt glosses "∈ N" (finding 15). Its model can't score on the exam (55 needed). Length table, header, decision 4, the fade, "Which numbers", "The exam" (different case, honestly, guided practice), the misconception row, open decisions 1, 4, 8 and 10, the registry line and Statistics 1's open decision 1 recounted: 26.5 total, teaching 16.5 (62%); without the fix 14.5 of 24.5 (59%); real parts at 1 minute 12.5 of 22.5 (56%); with a second fix 18.5 of 28.5 (65%). |
 | 11 | should | novice | `E3` prompt | Doesn't say what form the equation takes | Applied: "Write an equation using a and b: the five numbers added together equal their total. Then give the greatest value a could be." Note unchanged. |
-| 12 | should | novice | `C4`, `round-1` question 4 | Every table before question 4 has an even count | Held. C4 gains one line: "With an odd total there is one middle value, as in a list: for 21 values it is the 11th, (21 + 1) ÷ 2, and the running total shows which column holds it." 21, not 15, so question 4 isn't given away. |
+| 12 | should | novice | `C4`, `round-1` question 4 | Every table whose median is asked before question 4 has an even count | Held. C4 gains one line: "With an odd total there is one middle value, as in a list: for 21 values it is the 11th, (21 + 1) ÷ 2, and the running total shows which column holds it." 21, not 15, so question 4 isn't given away. |
 | 13 | minor | novice | prompts with tables | Inline tables are hard to read on a phone | Not rewritten (the prompts are reviewed text). Added one line to the steps preamble: at build each table goes one row per line, as "- " list lines (§7). |
 | 14 | minor | novice | `D1`, `D2` | D1's 50-60 kg answer (55) carries into D2 | Held. D1's group is now 80-90 kg (model 85; distractors 5 and 90), in no other table (not 30-40, which the fish and runners use). |
 | 15 | minor | novice | exam | "∈ N" not explained in this lesson | Glossed in `E2b`'s prompt ("p, q ∈ N (natural numbers: 1, 2, 3 and so on)"), which is new text, so no copied step changed for it. |

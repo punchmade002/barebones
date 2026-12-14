@@ -13,11 +13,12 @@ lessons, 58 skills, each taught once, every need taught first").
 Status: DRAFT for the user to agree. **You decided on 2026-12-14 to split the unsplit lesson** (about 45 minutes, a
 guess; its open decision 1) into two lessons. This is the first: the types of data, the mean, median, mode and range of
 a list, and the mean-to-total move. Statistics 2 (`maths-statistics-2-outline.md`) has the frequency tables, grouped
-data and the rest of working backwards. **The split partitions; it does not rewrite.** Every step copied from the
-unsplit outline is copied word for word (id, taps, task, model answer, note, source line, visual). The lines the split
+data and the rest of working backwards. **The split partitions; it does not rewrite.** At the split, every step copied from the
+unsplit outline was copied word for word (id, taps, task, model answer, note, source line, visual). The lines the split
 made false, the renumbered cross-references and the new text (step `E1b`, the exam and its note, `half`, and one line
-each in `intro` and `check-1`) are listed in "Split log" at the end; what the split review (2026-12-14) changed is in "Review log (split)" after it. **The new text has not been through a review
-round.** Outline level: Bear's exact taps come in stage 3, but every question below is written out in full, to
+each in `intro` and `check-1`) are listed in "Split log" at the end; what the split review (2026-12-14) changed is in "Review log (split)" after it. **The split text has had one review (teacher, novice and a
+script check); some copied steps were changed by it, such as B4b's picture `stat1-V14`, as "Review log (split)" lists. That
+review's own fixes (`E1b`'s half-done, `before` tap 5, the exam note's two new lines) have only had a skeptic check.** Outline level: Bear's exact taps come in stage 3, but every question below is written out in full, to
 LESSONS.md §7 "Ask directly", with its model answer written first.
 
 **Read this first: the lesson is now about 30.5 minutes** (a guess at §6's rates), against §3's aim of 25-30. Teaching
@@ -616,7 +617,7 @@ empirical rule; part (b)'s topic is maths22.)
   each one" line, about 1173 with them, by the same 239-character allowance as before, so under, but tight: count it at
   build), written to open decision 10's proposed rule (the scale, the partial-credit lines word for
   word, award only those scores, how a * applies): "Exam marking: 2025 OL Q6(b), out of 10. Scale 10D (0, 3, 5, 7, 10): award only 0, 3, 5, 7 or 10. Model: 6, 6, 9, 12, 17 (3rd: the median, 9; the mode 6 is below 9, so 1st and 2nd; largest 6 + 11 = 17; total 5 × 10 = 50, 4th 50 − 38 = 12). Scheme items: 1. Median of 9; 2. Mode of 6, 6; 3. Range of 11; 4. Mean of 10. Count an item correct when their five numbers have it (6, 6, 9, 10, 17 has the median, mode and range, but a mean of 9.6: three items). Fewer than five numbers: count the items their working shows. The mode item needs 6 more often than any other number. Low Partial (3): work of merit, for example, displays some knowledge of mean or median or range or mode; or one item correct. Mid Partial (5): two items correct. High Partial (7): three items correct. 10: all four, with or without working. No * applies on this part. Accept x, * or / for the signs. Say which items their numbers meet and give the score out of 10."
-- **Three lines of that note are this outline's reading, not the scheme's** (open decision 11): "count an item correct
+- **Four lines of that note are this outline's reading, not the scheme's** (open decision 11): "count an item correct
   when their five numbers have it" (the scheme lists the items, not how to count them on a wrong list); "fewer than
   five numbers: count the items their working shows" and "the mode item needs 6 more often than any other number"
   (added in the split review, for a list left unfinished or with a tied mode); and "10 with or without working" (the
@@ -635,8 +636,8 @@ empirical rule; part (b)'s topic is maths22.)
 - **A different case from every worked example** (§5, §17.2): E1b's worked list (3, 4, 8, 10, 10) has its mode above
   the median, gives the smallest value outright and uses no range; its half-done (4, 4, 7, d, 14) has its mode below
   the median and a range, but no mean, and leaves the 4th open. E1 has one unknown and a mean only. Every list shown or
-  asked before `exam` was scripted against the exam's four items (split review): none meets more than one. Three share
-  only the range of 11: `stat1-V14` (4, 8, 15, 5, 13, B4b's picture; it was 4, 9, 15, 6, 11, which had the median 9 as
+  asked before `exam` was scripted against the exam's four items (split review): none meets more than one. B1's list (3, 5, 6, 6,
+  9, 10) has a mode of 6, but six numbers. Three share only the range of 11: `stat1-V14` (4, 8, 15, 5, 13, B4b's picture; it was 4, 9, 15, 6, 11, which had the median 9 as
   well, so it is changed), `round-1` question 3, and E1's 2024 list (15, 16, 19, 22, 26), each one item, Low Partial at
   most. No worked example's model answer would score more than that on (b).
   **Honestly:** E1b now teaches every move the exam needs: the mode's places on both sides of the median, the range
@@ -737,7 +738,7 @@ in the unsplit file's critique log). The "Where" column uses this lesson's ids.
 | The median "means the average", or "half are tall" | novice critic, 2026-12-14 (B4); 2015 OL Q9(b)(iii) scheme: partial credit for "Half are tall" (read) | B6's worked sentence; `stat1-V8`: 5 before it, 5 after it | B6, `before` |
 | There are always as many values below the median as above it | teacher critic, 2026-12-14 (stage 2b): version 2's own wording; Statistics 2's C4 table has 9 below and 6 above | the rule by place in the list: "as many values come before it as after it"; equal counts only for different values (Statistics 2's E2) | B6, `before` |
 | A bare right answer always earns full marks | 2025 HL Q4(c) scheme, "Correct answer with no supporting work" under Low Partial (read) | `before` tap 3 | `before`, fix rule |
-| A given mean is the missing value, or the known values are averaged | novice critic, 2026-12-14 (E1); 2024 OL Q1(b) scheme Low Partial "Correct relevant formula" (read) | E1's trap line; E1b's note; `stat1-V11`: mean × how many = total | E1, E1b |
+| A given mean is the missing value, or the known values are averaged | novice critic, 2026-12-14 (E1); 2024 OL Q1(b) scheme Low Partial "Correct relevant formula" (read) | E1's trap line; E1b's worked case (total 5 × 7 = 35); `stat1-V11`: mean × how many = total | E1, E1b |
 | A given mode can appear once, or sit anywhere in the ordered list | guess (split, 2026-12-14; split review) | `stat1-V15`: the two 10s fill two places side by side, above the median, "at least twice"; E1b's half-done: the two 4s go 1st and 2nd, below the median | E1b, `before` |
 | The largest value is the range itself, or the range minus the smallest | guess (split, 2026-12-14; unreviewed) | E1b's note: the largest is the smallest plus the range; `stat1-V14`: the range is the largest minus the smallest | E1b |
 
@@ -901,7 +902,10 @@ in the unsplit file's critique log). The "Where" column uses this lesson's ids.
 11. **Reading the exam's scheme for a typed answer** (new). The 2025 OL Q6(b) scheme counts "items correct" but doesn't
     say how to count them on a wrong list. Default: an item is correct when the student's five numbers have it (6, 6,
     9, 10, 17 has three, so 7 of 10), and the right five numbers earn 10 with or without working, since the scheme's
-    model is the five numbers alone. Or require a working line for 10, as Statistics 2's exam note does?
+    model is the five numbers alone. Or require a working line for 10, as Statistics 2's exam note does? Two more readings
+    the scheme doesn't print, both in the note: fewer than five numbers counts the items their working shows (default; or
+    score it 0 as no list); and the mode item needs 6 more often than any other number, so a tie (no single mode) loses
+    it (default; or accept a list where 6 ties).
 12. **Two Sonnet markings and one fix reserve** (new). The split leaves this lesson with `round-1` and the exam (2
     markings, about $0.07 a play, a guess) and one fix reserve, where §6 allows two fixes (a second would make it 32.5
     minutes, teaching 22.5, 69%). Keep it lean (default), or add a second fix after E1b?
@@ -962,15 +966,15 @@ Dropped: nothing whole. Inside steps, only the unsplit `round-2` question 5 (cla
 ### New text in this lesson (unreviewed)
 - Split review (2026-12-14): `E1b`'s new rule lines and half-done (4, 4, 7, d, 14), `before` tap 5, the exam note's
   "fewer than five numbers" and mode-tie lines, open decision 15, and the other changes in "Review log (split)".
-- `E1b` "Find the numbers from their averages": its say, worked case (3, 4, 8, 10, 10), half-done prompt and note
-  (2, 4, 5, 8, 11), visual `stat1-V15`.
+- `E1b` "Find the numbers from their averages and range": its say, worked case (3, 4, 8, 10, 10), half-done prompt
+  and note (at the split 2, 4, 5, 8, 11; since the split review 4, 4, 7, d, 14), visual `stat1-V15`.
 - `exam`: 2025 OL Q6(b), its `say`, box title, box question, model and note (written to open decision 10's rule), and
   its picture `lessons/img/stat1-2025-q6b.webp`.
 - `half`'s second sentence; `intro`'s scope sentence; `check-1`'s closing sentence; the opening-check branch line.
 - The header, "Decisions carried over" 2-5, 8, 9 and 13, "What this version settles" (order, half break, ending),
   "What changed", the length readings, the optional-steps notes, "The exam", the 15-minute version, the Level branch,
   two fix-rule lines, two misconception rows, the facts lines on E1b and B4b's source, the Ids, Content errors and
-  Needs lines on the split, and open decisions 1, 2, 11-14.
+  Needs lines on the split, and open decisions 1, 2, 11-14 (15 added in the split review).
 
 ### What the brief asked for and what was done instead
 - **`close`:** the brief asked for a new `close` here. The unsplit `close` returns to this lesson's own hook (the five
@@ -985,15 +989,15 @@ Dropped: nothing whole. Inside steps, only the unsplit `round-2` question 5 (cla
 - **A second fix reserve and a second marked round:** not added (open decision 12).
 
 ### Open decisions: unsplit number → here
-1 (length) → 1, decided. 4 (level) → 2. 2 → 3. 9 → 4. 10 → 5. 11 → 6. 12 → 7. 14 → 8. 15 → 9. 17 → 10. New: 11-14.
+1 (length) → 1, decided. 4 (level) → 2. 2 → 3. 9 → 4. 10 → 5. 11 → 6. 12 → 7. 14 → 8. 15 → 9. 17 → 10. New: 11-14, and 15 (split review).
 Unsplit 3, 5, 6, 7, 8, 13, 16 and 18 are Statistics 2's (its 2, 4, 5, 6, 7, 10, 13, 15).
 
 ### Changed lines in copied text (each made false by the split, or a renumbered cross-reference)
-- `before`: taps 1-4 copied word for word; the header line now says four taps; tap 5 (the booklet habit) and its note are dropped, with a line saying why (open decision 13).
+- `before`: taps 1-4 copied word for word; the header line said four taps at the split (five since the split review, which added a new tap 5); tap 5 (the booklet habit) and its note are dropped, with a line saying why (open decision 13).
 - misconception row (unsplit line 1003): ", `stat1-V9` f2 ("mode = 2 goals (not 4)")" → "(removed)"
 - misconception row (unsplit line 1007): "equal counts only for different values (E2)" → "equal counts only for different values (Statistics 2's E2)"
 - misconception row (unsplit line 1007): "C4's table has 9 below and 6 above" → "Statistics 2's C4 table has 9 below and 6 above"
-- misconception row (unsplit line 1017): "E1's trap line;" → "E1's trap line; E1b's note;"
+- misconception row (unsplit line 1017): "E1's trap line;" → "E1's trap line; E1b's note;" (since the split review, "E1's trap line; E1b's worked case (total 5 × 7 = 35);", as E1b's new half-done has no mean)
 - Misconception table: rows kept whose "Where" is in this lesson, with "Where" cut to this lesson's steps; the `stat1-V9` f2 refutation dropped from the mode row; two new rows for E1b (guesses, unreviewed).
 - Added in the split review (the verifier's reverse line check found these, left out of the first list):
   - decision 6 (unsplit 5): "all the way through" → "all the way through, in both Statistics 1 and 2"; "Every mean in the lesson, from a list, a frequency table or grouped data" → "Every mean, from a list here and from a frequency table or grouped data in Statistics 2"; the frequency-table sentence dropped; "(Version 2's "as many values below it as above it" … in C4's table" → "("As many values below it as above it" … in Statistics 2's C4 table";
@@ -1041,14 +1045,14 @@ it was applied. Minutes are guesses at §6's rates; this lesson's total does not
 
 | # | Sev. | From | Step | Finding | What I did, and what I opened |
 |---|---|---|---|---|---|
-| 1 | must | verify | `stat1-V14`, "The exam" | B4b's picture 4, 9, 15, 6, 11 has median 9 and range 11, two of the exam's four items (Mid Partial, 5 of 10) | Held (script). V14 is now 4, 8, 15, 5, 13: median 8, range 11, mean 9, no mode. The smallest and largest stay 4 and 15, so B4b's say, `before` tap 2 and the misconception row ("from 4 to 15") stay true and word for word; range 11 stays. I scripted every list shown or asked before `exam` against the four items: none meets more than one; V14, `round-1` question 3 and E1's 2024 list share only the range (one item, Low Partial at most). "The exam"'s different-case paragraph and open decision 14 now say so. The reviewer's example (3, 8, 14, 6, 10) would have changed the endpoints and kept range 11 anyway. |
+| 1 | must | verify | `stat1-V14`, "The exam" | B4b's picture 4, 9, 15, 6, 11 has median 9 and range 11, two of the exam's four items (Mid Partial, 5 of 10) | Held (script). V14 is now 4, 8, 15, 5, 13: median 8, range 11, mean 9, no mode. The smallest and largest stay 4 and 15, so B4b's say, `before` tap 2 and the misconception row ("from 4 to 15") stay true and word for word; range 11 stays. I scripted every list shown or asked before `exam` against the four items: none meets more than one; V14, `round-1` question 3 and E1's 2024 list share only the range, and B1's six-number list only a mode of 6 (one item each, Low Partial at most). "The exam"'s different-case paragraph and open decision 14 now say so. The reviewer's example (3, 8, 14, 6, 10) would have changed the endpoints and kept range 11 anyway. |
 | 2 | must | verify | "What changed" | "Word for word" list contradicts the Split log | Held (`split_check.py` re-run after all fixes). Rewritten from that run: word for word `check-2`, `A0`, `A1`-`A4`, `B1`-`B6` except `B4b`, `round-1`, the fix reserve, `E1`, `close`; with logged changes `intro`, `check-1`, `check-3`, `half`, `A5`, `B4b`, `before`. The header now points to this log too. |
 | 3 | must | verify | 15-minute version | Header doesn't say B4b was added | Held (unsplit lines 897-909 read: no B4b). Header now "with B4b added". |
 | 4 | must | verify | open decision 13 | Booklet tap is 26 words, not 25 | Held (`len(s.split())` = 26). Now "(26 words, by script)", and it says the tap would be tap 6, §7's most. |
 | 5 | must | verify | Split log | Changed lines missing from the lists | Held (unsplit decision 5 and the steps preamble, lines 65-72 and 350-353, read). Added: decisions 6, 7 and 10, the steps preamble (scored choices 8 → 6, positions), and B4b's "5C (0, 2, 3, 5)". The destination table (in both files) now also records the split review's changes and the new `E1b`/`E2b` rows. |
 | 6 | should | teacher | `E1b` | Range backwards and mode-below-median chain never shown before the exam | Held (`exam-images/maths/2025/ordinary-p2-q6-ms-1.webp` opened: 10D (0, 3, 5, 7, 10), four items). E1b's say gains "it fills at least two places on its side of the median, the 1st and 2nd if it is below the median, the 4th and 5th if it is above" and "the largest is the smallest + the range". The half-done is replaced: median 7, mode 4, range 10, give the 1st, 2nd, 3rd and 5th (model 4, 4, 7, 14; the 4th is 8-13), with the reviewer's two traps and one more (3rd is 4). Script: those facts fit exactly 4, 4, 7, d, 14 with d 8-13; no item of the exam is met. Propagated to the header, decision 7, "Which numbers", "The exam", open decision 14, the brief log and a misconception row. I did not open `ordinary-p2-q6-2.webp` this round. |
 | 7 | should | teacher | `before` | No tap recaps E1b; tap 3's habit isn't what this exam pays | Held. New tap 5 (58 words by script), the reviewer's text, citing no paper. Taps 1-4 unchanged. Header, Needs and the brief log updated. Tap 3 is kept: it is true for the other parts. |
-| 8 | minor | teacher | exam note | Fewer than five numbers, or a tied mode, not covered | Held. Added "Fewer than five numbers: count the items their working shows. The mode item needs 6 more often than any other number." To stay under §11, the model's reasoning was shortened and "6, 6, 9, 12, 17" dropped from the 10-mark line (it is in the model). 934 raw by script; about 1,173 with the 239-character allowance the outline used before, so under 1,200 but tight. "Three lines are this outline's reading" updated. |
+| 8 | minor | teacher | exam note | Fewer than five numbers, or a tied mode, not covered | Held. Added "Fewer than five numbers: count the items their working shows. The mode item needs 6 more often than any other number." To stay under §11, the model's reasoning was shortened and "6, 6, 9, 12, 17" dropped from the 10-mark line (it is in the model). 934 raw by script; about 1,173 with the 239-character allowance the outline used before, so under 1,200 but tight. "Three lines are this outline's reading" updated (it should have read "Four"; corrected by the final check). |
 | 9 | minor | teacher | `E1b`, `half` | "From its averages" but the range isn't an average (§7, one name) | Applied: title "Find the numbers from their averages and range", say "give the averages and the range", `half` "from its averages and range", and the same name in decision 7, "The exam" and Content errors. `stat1-V15`'s row keeps "from its averages": its worked case uses no range. |
 | 10 | minor | teacher | `close` | Teach A is checked only by `round-1` question 1 | Not changed: `close` keeps its reviewed wording. Offered as new open decision 15, with the reviewer's swap (model 1.83; numerical discrete). |
 | 11 | minor | teacher | minutes | E1b at 1 minute is likely low | Noted in "Needs": split E1b into E1b and E1c at build if it passes §7's 6 taps or 60 words (+1 minute: 31.5, teaching 21.5, 68%, guesses). Not timed; `tests/lessons.test.cjs` not run (no build). |
