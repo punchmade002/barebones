@@ -19,7 +19,7 @@ visual). **Ids keep their unsplit letters (C, D, E), so the four logs stay valid
 text (`intro`, the three opening checks, the hook `A0`, `half`, `before` tap 2, `close`, and the marked round's changes)
 and every changed line are listed in "Split log" at the end; what the split review (2026-12-14) changed, including a
 new step `E2b`, is in "Review log (split)" after it. **The split text has had one review (teacher, novice and
-a script check); that review changed some copied steps (`C4`, `D1`, `E3`, `round-1` question 3), as "Review log
+a script check); that review changed copied steps `C1`, `C4`, `D1`, `E2`, `E3`, `round-1` and `before`, as "Review log
 (split)" lists. Its own fixes (`E2b`, the hook's benchmark, the runners question, `before` taps 2 and 6, C4's odd-count
 line, D1's new group) have only had a skeptic check.**
 Outline level: Bear's exact taps come in stage 3, but every question below is written out in full, to LESSONS.md §7 "Ask

@@ -123,7 +123,9 @@ the old candidate files, such as `drafts/lessons/maths/01-candidates.md`, are ke
 - **A few topics a lesson.** Usually two to four, grouped so the student meets the ones they must tell apart
   together. Aim for about 25-30 minutes at §6's rates. A single topic is a lesson only when it is big enough.
 - **Every topic exactly once.** Every skill (maths) or learning outcome of the chapter is in exactly one lesson,
-  except practicals (§1), which are listed as left out.
+  except practicals (§1), which are listed as left out. One exception is being tried, not yet agreed: a skill too big
+  for one lesson is started in one and carried on in the next, which lists it under `continues` in series.json; the
+  checker fails if no earlier lesson starts it (Statistics 1 and 2, `stat-averages`, 2026-12-14; series.md decision 4).
 - **Chapters in order too.** A chapter whose topics need another chapter's comes after it (maths24, the normal
   curve, comes before maths23, inference). List needs from outside the series by id.
 - **Higher Level only** topics are marked in the plan, so an Ordinary Level student can see where their course

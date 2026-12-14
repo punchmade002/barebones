@@ -52,7 +52,8 @@ Each chapter then has its test: Probability, Statistics, The normal curve and In
   "Types of data and averages", teaches the types of data, the averages and range of a list, and the mean-to-total
   move. Statistics 2, "Averages from tables, and working backwards", teaches frequency tables, grouped data, and
   working back from a median or from two unknowns. `stat-averages` runs across both, so Statistics 2 lists it under
-  `continues` (the checker requires an earlier lesson to start it). Split the skill in `skills.json` once you agree.
+  `continues` (the checker requires an earlier lesson to start it). Split the skill in `skills.json` once you agree. The tagged-part counts for Statistics 1 and 2 above overlap: both
+  count every `stat-averages` part.
   The unsplit outline and its four review logs are kept as `maths-statistics-1-outline-v3-unsplit.md`.
 
 ## Open decisions (yours)
@@ -64,3 +65,6 @@ Each chapter then has its test: Probability, Statistics, The normal curve and In
    relative frequency in from Probability 1 ("In the long run")? Probability 1's outline already teaches expected
    frequency, so Probability 4 must not repeat it.
 3. **`prob-addition-rule` is labelled HL** in `skills.json`, but OL papers ask it. Fix the label at source?
+4. **A skill across two lessons.** LESSONS.md §3 says every topic is taught exactly once. The Statistics split needs
+   `continues` (a lesson may carry on a skill an earlier lesson started). Keep it as the way to split a skill that
+   won't fit one lesson, or split `stat-averages` into two skills in `skills.json` so the rule stays exact?

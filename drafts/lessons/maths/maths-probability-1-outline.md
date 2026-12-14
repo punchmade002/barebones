@@ -71,7 +71,7 @@ end. Outline level: Bear's exact taps come in stage 3, but every question below 
   `N42.json` (2017 OL Q1(a)(i) is tagged with it too, but is a subtraction: see "Content errors"). Teach D is checked
   by its own steps and `round-2` only.
 - **"A fair game" means only what the 2020 question says it means**: "all 3 participants equally likely to win".
-  Probability 5 redefines a fair game by expected value (`prob-expected-value`). C6 says it this way and no other. "A
+  Probability 4 redefines a fair game by expected value (`prob-expected-value`). C6 says it this way and no other. "A
   fair die" (every face equally likely) is a different phrase, defined once in C2, since papers use it ("two fair,
   standard, six-sided dice", 2018 OL Q1(a)).
 - **Unsimplified fractions earn full marks** in these schemes (2015 HL Q1(b)(i) scheme accepts 10/36 and 5/18, read;
@@ -265,7 +265,7 @@ read).
 digits can repeat. Draw a box for each place, write how many choices that place has (10 digits, 0 to 9), multiply:
 10 × 10 × 10 × 10 = 10 000. **The number of places is the number of boxes; the choices go inside.** A 2-letter code
 from 6 letters is two boxes with 6 in each, 6 × 6 = 36, not six boxes with 2 in each. (Codes where letters can't
-repeat are Probability 2.)
+repeat are Probability 5.)
 - Half-done: Bear draws three boxes for a letter code and writes 4 in the first: "4 × _ × _".
 - Model: 4 × 4 × 4 = 64.
 - Prompt: "A code is 3 letters. Each letter is A, B, C or D, and letters can repeat. The first box holds 4. Fill in
@@ -590,7 +590,7 @@ A fresh case on the same dice:
   Higher Level parts with at least one of the four skills; 10 have one of them as the main skill: the exam's own part and these 9, each ruled out:
   - 2015 HL Q1(a): a drawn 36-cell W/L table, 10C (0, 4, 8, 10) (`exam-images/maths/2015/higher-p2-q1-ms-2.webp`).
   - 2015 HL Q1(b)(i), (ii): one 10C scale shared with (ii), three losses in a row, which is `prob-independent`
-    (Probability 3). And `prob-equally-likely`'s learn example (two dice, sum 9 or more, 5/18) is its (b)(i) already.
+    (Probability 2). And `prob-equally-likely`'s learn example (two dice, sum 9 or more, 5/18) is its (b)(i) already.
   - 2024 HL Q10(c)(i): counting only, 5B (0, 2, 5), and its crop prints (ii) and (iii). Used as `A4` instead.
   - 2026 HL Q5(b)(i), (ii): one 10D (0, 2, 5, 8, 10) scale shared by (i), writing a circle's equation from dice values
     (`circ-eq-centre-radius`, maths8), and (ii), 6 × 6 × 6 = 216 (`exam-images/maths/2026/higher-p2-q5-ms-1.webp`). Not
@@ -698,7 +698,7 @@ said they would hold the belief.
 
 ## Analogies, and facts not in the sources (for the user, §4)
 - **Analogies used:** none beyond drawing devices. The box per place (`prob1-V3`) makes no fact claim. Listing uses
-  the sample-space table, not a branching list, so nothing looks like Probability 4's tree diagram.
+  the sample-space table, not a branching list, so nothing looks like Probability 3's tree diagram.
 - **Facts used and where they come from.** There is no `content/maths/`; `maths-content.js` maths20 has only the
   addition, conditional, binomial and expected-value rules. Version 1 said the scale and "more trials" were in no
   source; that was wrong.
@@ -765,7 +765,7 @@ said they would hold the belief.
   prime-total part.
 - **Expected frequency sits in two lessons' skills.** D3 teaches "probability × trials" under
   `prob-relative-frequency` (the pack's own "what"), but its one past part, 2017 OL Q1(c)(ii), is tagged
-  `prob-expected-value` (Probability 5). Open decision 12.
+  `prob-expected-value` (Probability 4). Open decision 12.
 - **The facts listed under "Still in no source"** are missing from the maths sources.
 - **No remainder skill** in `skills.json`, though 2020 HL Q5(b) needs one.
 - **`prob-relative-frequency` has no Higher Level part 2015-2026** (pack `exam.higher.byYear` all 0) and one real OL
@@ -820,16 +820,21 @@ said they would hold the belief.
    2015-2026. Keep it optional (default; a student short on time skips a course outcome), or make it core? And also
    mark `C1` and `B1` optional (saves 1.5 more minutes; B1 is the only step that builds a table with help)?
 9. **"Fair"** is taught only as "every player equally likely to win", from the question's wording. The syllabus puts
-   "explore the issue of fair games" with expected value (OL 1.2), and Probability 5 will define a fair game that way.
-   Should this lesson add one line saying the word gets a second meaning later, or leave it to Probability 5?
+   "explore the issue of fair games" with expected value (OL 1.2), and Probability 4 will define a fair game that way.
+   Should this lesson add one line saying the word gets a second meaning later, or leave it to Probability 4?
 10. **Level.** The lesson is Junior Cycle content, taught the same to OL and HL, ending on an HL part. An OL student
     meets an HL exam ending. Same lesson for both (default), or an OL ending for OL students (not built)?
 11. **How to count the fix after the exam.** LESSONS.md §6 counts "the fix reserve" as teaching and "the marking and
     its fixes" as testing, and the Part 2 fix is both. This outline reports both (67% and 60%). Which should §6 say?
-12. **Expected frequency: here or in Probability 5?** D3 teaches it, as the `prob-relative-frequency` pack does. Its
-    only past part (2017 OL Q1(c)(ii)) is tagged `prob-expected-value`, Probability 5's skill. Keep D3 here and note
-    in the series plan that Probability 5 must not teach "probability × trials" again (default; the series plan is
-    not changed without you), or move it to Probability 5?
+12. **Expected frequency: here or in Probability 4?** D3 teaches it, as the `prob-relative-frequency` pack does. Its
+    only past part (2017 OL Q1(c)(ii)) is tagged `prob-expected-value`, Probability 4's skill. Keep D3 here and note
+    in the series plan that Probability 4 must not teach "probability × trials" again (default; the series plan is
+    not changed without you), or move it to Probability 4?
+
+## Series renumbering (2026-12-14)
+The series plan was reordered after this outline was written (series.json). References were remapped by lesson
+title: arrangements are now Probability 5 (were 2), combining events and independence Probability 2 (were 3), tree
+diagrams Probability 3 (were 4), expected value and fair games Probability 4 (were 5). Nothing else changed.
 
 ## Critique log (stage 2)
 Three critics read version 1 on 2026-12-14: a learning scientist (17 findings), a Leaving Cert maths teacher (18) and
@@ -860,7 +865,7 @@ recounts at 29 minutes, teaching 19.5 (67%), or 17.5 (60%) with the fix after th
 | L14 | minor | checks, A1 | Wrong replies don't say why; check-1 primes "simplest form" | Every wrong reply has a reason. check-1 asks "Which fraction is equal to 12/16?"; its closing says either form earns the marks. A1's numbers changed (N3), so the 8 distractor became 4, "counts the fillings and forgets the bread". |
 | L15 | minor | D1 note | Calls 0.35 alone right while citing "must be in fraction" | The citation was wrong (T1). 0.35 stays right, as the 2017 scheme gives full credit without work; the note adds a one-line habit. Not tagged [partly]. |
 | L16 | minor | `before` | About 90 words in one tap | Two taps of three habits, about 50 words each. |
-| L17 | minor | A3 title, D2 | Title implies an untaught contrast; D2 held but counted | A3 renamed "The same choices at every place", with one line that no-repeat codes are Probability 2. D2 is now sourced (T3), so the default totals include it. |
+| L17 | minor | A3 title, D2 | Title implies an untaught contrast; D2 held but counted | A3 renamed "The same choices at every place", with one line that no-repeat codes are Probability 5. D2 is now sourced (T3), so the default totals include it. |
 
 ### Leaving Cert maths teacher
 | # | Sev. | Step | Finding | What changed, or why not |
@@ -874,7 +879,7 @@ recounts at 29 minutes, teaching 19.5 (67%), or 17.5 (60%) with the fix after th
 | T7 | should | A1 | A branching list is a third model and looks like a tree diagram | V2 f1 is now the lesson's table (3 colours down, 2 sizes across). 2021 OL Q1(a)'s 10C lines (read) cited in A2 as the evidence for the adding trap. |
 | T8 | should | exam note, open decision 3 | Scores outside 0, 3, 4, 5 possible; bare-No line is an inference | Note says "award only 0, 3, 4 or 5"; the bare-No line is labelled the outline's reading; open decision 3 gives the 9-outcome reasoning. Note now 734 characters. |
 | T9 | should | Length table | Post-exam fix should count as testing too | Both readings reported everywhere; open decision 11 added. C6 counted at 1 minute. |
-| T10 | should | D3, series | Expected frequency's past part is tagged Probability 5's skill; "fair die" second meaning | Confirmed: 2017 OL Q1(c)(ii) tagged `prob-expected-value`; scheme read (1300 × 0.16 = 208, 5B (0, 3, 5)). Cited in D3. `series.md` doesn't exist and the series plan isn't changed without the user, so this is open decision 12 and a Content errors line. "Fair die" defined once in C2; the one-meaning rule now covers "a fair game" only. |
+| T10 | should | D3, series | Expected frequency's past part is tagged Probability 4's skill; "fair die" second meaning | Confirmed: 2017 OL Q1(c)(ii) tagged `prob-expected-value`; scheme read (1300 × 0.16 = 208, 5B (0, 3, 5)). Cited in D3. `series.md` doesn't exist and the series plan isn't changed without the user, so this is open decision 12 and a Content errors line. "Fair die" defined once in C2; the one-meaning rule now covers "a fair game" only. |
 | T11 | should | 15-minute version | Conclusion habit and remainders not taught | Same rebuild as L3: `before`, `check-2`, C6 and C7 are in. |
 | T12 | minor | The exam | "Every other HL part fails" overclaims | Recounted from `skill-tags.json`: 20 HL parts, 10 as the main skill (the exam's own part and 9 ruled out in the list), 10 secondary only, now listed by name. The critic's 23 and 13 didn't match my count. |
 | T13 | minor | A4 | Quote drops a printed sentence | Quoted in full. |
