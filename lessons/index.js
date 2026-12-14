@@ -27,9 +27,12 @@
   // Lessons run in Bear's chat, so they show only where Bear does: admins, or the local simulator (?bear=sim).
   const allowed = (user) => Boolean(user?.isAdmin) || desktop || (local && sessionStorage.getItem("bb_bear_sim") === "1");
   const forSubject = (subject) => Object.entries(LESSONS).filter(([, l]) => l.subject === subject).map(([id, l]) => ({ id, ...l }));
+  // The lesson after this one in the same chapter, in the order listed above (DNA and RNA, then the genetic code).
+  const next = (id) => { const ids = Object.keys(LESSONS), at = ids.indexOf(id);
+    return ids.slice(at + 1).find((n) => LESSONS[n].chapter === LESSONS[id]?.chapter) || null; };
   const forSession = (s) => forSubject(s.subject).find((l) => (s.chapters || []).includes(l.chapter)) || null;
   // Bear's chat on the subject page opens and starts the lesson (bear-chat.js startFromLink).
   const href = (id) => `app/${LESSONS[id].subject}/?lesson=${encodeURIComponent(id)}`;
 
-  window.BarebonesLessons = { LESSONS, allowed, forSubject, forSession, href };
+  window.BarebonesLessons = { LESSONS, allowed, forSubject, forSession, href, next };
 })();

@@ -604,6 +604,7 @@ html[data-theme="dark"] .bl-vis { --dna-p: #4a3a1c; --dna-p-s: #e3a94a; --dna-su
 .bl-mile, .bl-score, .bl-verdict { flex: none; }
 .bl-mile { align-self: stretch; position: relative; overflow: hidden; text-align: center; padding: 1.1rem 1rem 1rem; border-radius: var(--r-xl, 24px); background: linear-gradient(160deg, var(--accent-xlight), var(--panel) 70%); border: 1px solid var(--accent-edge); }
 .bl-mile-bear { display: block; width: 80px; height: 80px; margin: 0 auto 0.3rem; }
+.bl-next { margin-top: 1rem; }
 .bl-mile-note { margin: 0.7rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--ink-2); }
 .bl-mile h3 { margin: 0 0 0.8rem; font-size: 1.35rem; font-weight: 800; color: var(--ink); letter-spacing: -0.01em; }
 .bl-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }

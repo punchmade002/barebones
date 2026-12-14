@@ -35,6 +35,8 @@ function load() {
   const [reg, regCtx] = sandbox();
   vm.runInContext(read("lessons/index.js"), regCtx, { filename: "lessons/index.js" });
   const LESSONS = reg.BarebonesLessons.LESSONS, data = {}, visualsOf = {}, owners = {};
+  assert.equal(reg.BarebonesLessons.next("biology-dna-rna"), "biology-genetic-code", "the end card offers the chapter's next lesson");
+  assert.equal(reg.BarebonesLessons.next("biology-genetic-code"), null, "the last lesson of a chapter has no next one");
   for (const [id, l] of Object.entries(LESSONS)) {
     const [window, ctx] = sandbox();
     for (const f of l.files) {

@@ -5856,15 +5856,15 @@ function crunchBarHtml() {
     </section>`;
 }
 
-// A Lesson tile first, where a lesson exists for this subject and Bear runs (lessons/index.js). It opens Bear and
-// starts the lesson. shortcut: one lesson per subject so far; a subject with more needs a list to pick from.
+// Lesson tiles first, one per lesson for this subject, where Bear runs (lessons/index.js). Each opens Bear and
+// starts its lesson. shortcut: a tile per lesson, fine for a few; a subject with many needs a list to pick from.
 function withLessonTile(tilesHtml) {
   const L = window.BarebonesLessons;
-  const l = L?.allowed(getCurrentUser()) && L.forSubject(PAGE_SUBJECT)[0];
-  if (!l) return tilesHtml;
-  const tile = `
-    <li><a class="section-tile lesson-tile" href="${L.href(l.id)}">${iconHtml("skills")}<span>Lesson: ${escapeHtml(l.title)}<small>With Bear · about ${l.minutes} min</small></span></a></li>`;
-  return tilesHtml.replace(/(<ul[^>]*>)/, `$1${tile}`);
+  const ls = L?.allowed(getCurrentUser()) ? L.forSubject(PAGE_SUBJECT) : [];
+  if (!ls.length) return tilesHtml;
+  const tiles = ls.map((l) => `
+    <li><a class="section-tile lesson-tile" href="${L.href(l.id)}">${iconHtml("skills")}<span>Lesson: ${escapeHtml(l.title)}<small>With Bear · about ${l.minutes} min</small></span></a></li>`).join("");
+  return tilesHtml.replace(/(<ul[^>]*>)/, `$1${tiles}`);
 }
 
 // Once set up, Crunch Mode is a tile like the other sections

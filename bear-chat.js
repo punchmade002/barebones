@@ -102,7 +102,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=42"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=43"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -918,7 +918,7 @@
       const steps = lessonData().steps, mins = (ms) => Math.max(1, Math.round(ms / 60000));
       const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
       console.table(Object.fromEntries(steps.map((x) => [x.id, { seconds: Math.round((lesson.times[x.id] || 0) / 1000) }])));
-      items.push({ role: "mile", kind: "end", ...lessonStats() },
+      items.push({ role: "mile", kind: "end", next: window.BarebonesLessons?.next?.(lesson.id) || null, ...lessonStats() },
         { role: "assistant", content: `That's the lesson done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
     } else {
       items.push({ role: "assistant", content: "Lesson stopped." });
@@ -1049,7 +1049,8 @@
     <div class="bl-stats"><div class="bl-stat xp"><span>Total XP</span><b data-count="${Number(m.xp)}">${Number(m.xp)}</b></div>
     <div class="bl-stat acc"><span>Accuracy</span><b>${Number(m.acc)}%</b></div>
     <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${Number(m.kind === "end" ? m.mins : m.best)}</b></div></div>
-    ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${Number(m.best)} right in a row.</p>` : ""}</div>`;
+    ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${Number(m.best)} right in a row.</p>` : ""}
+    ${m.kind === "end" && LESSONS[m.next] ? `<button type="button" class="ls-go bl-next" data-lesson-start="${esc(m.next)}">Next lesson: ${esc(LESSONS[m.next].title)}</button>` : ""}</div>`;
   // ── The lesson stage: during a lesson the chat log gives way to one step at a time ──
   // A heading, then Bear's paragraphs one tap at a time (the picture after the first), then the question in its own
   // card, then Bear's feedback under it, then Continue. Earlier steps stay in the chat history the model sees, not on screen.
