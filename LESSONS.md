@@ -32,16 +32,25 @@ Run it with `deno test -A tests/lessons.test.cjs`.
   needs to have a lot of time and thought behind it." Design before code.
 - Bear leads it. Bear's teaching is fixed text, written and checked here. The model only answers what the
   student types, and marks their boxes.
-- It teaches one skill, plus that chapter's related outcomes, so a student can tell them apart. Osmosis gained
-  step A4b on diffusion and active transport (the rest of bio25.1), which exams ask students to distinguish.
+- **A chapter is a numbered series, then a chapter test** (user, 2026-12-14: "break them up into prob 1, 2, 3 etc,
+  each covering a few different topics, then create a revision package for the end as well, where nothing is
+  taught but everything is tested. This should become standard practice"):
+  - The chapter's lessons are numbered and titled by the series, basic first: "Probability 1: Outcomes and
+    chance", "Probability 2: Counting arrangements"… Planning the series is §3.
+  - Each lesson covers a few related topics (skills, or the chapter's learning outcomes), so a student can tell
+    them apart. Osmosis gained step A4b on diffusion and active transport (the rest of bio25.1), which exams ask
+    students to distinguish.
+  - Every chapter ends with a premade **chapter test**: nothing taught, everything tested (§19).
 - It leaves practical and investigation outcomes alone (bio25.3, rate of osmosis, has no lesson). Where a topic
   touches coursework, Bear says once that he can't help with the student's own Investigation, and the note carries
   the coursework guard.
 - It is mostly teaching. Checks serve the teaching: they come after each idea, they don't replace it. The user
   rejected osmosis v1 (about 7 of 35 minutes teaching): "just asking questions won't teach anyone anything".
+  The chapter test is the one exception, by design: it comes after the teaching and teaches nothing (§19).
 - It is as visual as is helpful: each new idea gets the picture that teaches it best (§13).
 - **Out of scope:**
-  - Maths keeps its own skill-lesson flow (memory note maths-skill-teaching).
+  - Maths now gets Bear-led series like every subject (user, 2026-12-14). The older maths skill lessons
+    (`maths-skills/`, memory note maths-skill-teaching) stay as they are; a series lesson may link to them.
   - `drafts/lessons/english.md` and `spanish.md` are unreviewed leftovers: don't build on them.
   - Osmosis outlines v1 and v2 are history, not models.
 
@@ -52,11 +61,12 @@ were launched at once, the user stopped it: "you're jumping the gun". Taking day
 
 | Stage | Output (`<id>` is the lesson id, e.g. `biology-enzymes`) | Who decides |
 |---|---|---|
-| 1. Candidate skills | `drafts/lessons/<subject>/01-candidates.md`: the top 3, each with evidence, its ending, its opening check, for and against. Re-run for the subject's next lesson, keeping the old file as `-v1`. | The user picks one |
+| 1. Series plan | `drafts/lessons/<subject>/series.json` and `series.md`: for each chapter, its numbered lessons, basic first, each with its topics, levels, exam evidence and likely ending (§3). `node scripts/check_lesson_series.cjs <subject>` must pass. Then each lesson in order, stages 2-5. | The user agrees the plan |
 | 2. Outline | `drafts/lessons/<subject>/<id>-outline.md` (old versions kept as `<id>-outline-v1.md`…) | The user agrees it, usually after a round or two |
 | 3. Build | `lessons/<id>.js`, `lessons/<id>-visuals.js`, `drafts/lessons/<subject>/<id>-visuals-preview.html` (copy osmosis's preview and change its one `<script src>`) | |
 | 4. Fact-check and critique | A log at the end of the outline: what each critic found and what changed | |
 | 5. Play-through | §17's checks, then the user plays it | The user's changes, then sign-off |
+| 6. Chapter test | After the chapter's last lesson is signed off: `drafts/lessons/<subject>/<chapter>-test-outline.md`, then the build, checks and play-through as above (§19) | The user agrees the outline, then signs it off |
 
 Osmosis's drafts keep their older names (`02-outline*.md`, `visuals-preview.html`).
 
@@ -66,7 +76,7 @@ Osmosis's drafts keep their older names (`02-outline*.md`, `visuals-preview.html
 - fix what they find, within the agreed outline.
 
 **An agent asks before:**
-- picking the skill;
+- agreeing the series plan, or changing a lesson's topics or order in it;
 - changing the agreed outline's steps or ending;
 - deleting or merging steps;
 - anything in §18.
@@ -103,16 +113,26 @@ Fix what they find, then the novice walks through again. Every critic recounts t
 Content errors found in the app (a wrong mark in the bank, a wrong tip) are logged and fixed at source after
 sign-off.
 
-## 3. Choosing the skill
+## 3. Planning the series
 
-- Propose candidates from three angles: where the marks are, what the 2027 spec says, and what is hard to learn
-  from the notes alone.
+(Until 2026-12-14 this section picked one skill from a top 3. The user replaced that with whole-chapter series;
+the old candidate files, such as `drafts/lessons/maths/01-candidates.md`, are kept for their evidence.)
+- **Basic first.** Order the chapter's topics by what each needs: prerequisites before the topics that use them,
+  then by level (Junior Cycle, then Ordinary, then Higher). Lesson 1 is the most basic concepts of the chapter.
+  Exam marks don't decide the order; they decide each lesson's ending and how much its chapter test asks.
+- **A few topics a lesson.** Usually two to four, grouped so the student meets the ones they must tell apart
+  together. Aim for about 25-30 minutes at §6's rates. A single topic is a lesson only when it is big enough.
+- **Every topic exactly once.** Every skill (maths) or learning outcome of the chapter is in exactly one lesson,
+  except practicals (§1), which are listed as left out.
+- **Chapters in order too.** A chapter whose topics need another chapter's comes after it (maths24, the normal
+  curve, comes before maths23, inference). List needs from outside the series by id.
+- **Higher Level only** topics are marked in the plan, so an Ordinary Level student can see where their course
+  ends (the level question is open, §18).
+- `scripts/check_lesson_series.cjs <subject>` checks the coverage and the order, and counts the tagged exam parts
+  per lesson (maths has `skill-tags.json`; other subjects need an equivalent before the script can run for them).
 - **Count exam frequency from the bank, not from memory.** Use real past-paper parts, with years, levels and marks.
   Keep 2027 sample-paper evidence separate, and flag formats that are gone from 2027.
 - A skeptic re-checks every claim against the repo. For osmosis, 8 of 34 claims were wrong.
-- For each candidate, list the chapter's outcomes: which the lesson covers, which it leaves out, and why. Leave out
-  practicals (§1).
-- Put the top 3 to the user. The user picks.
 
 ## 4. Sources of truth
 
@@ -178,7 +198,8 @@ different organism, landform or river, a different paper's picture.
 
 - Report teaching minutes against testing minutes up front, in every outline and every report to the user, and
   say they are guesses until timed (memory note feedback-teaching-first).
-- Teaching is the largest part: at least half. Osmosis is about 19.5 of 31 minutes (63%).
+- Teaching is the largest part of a lesson: at least half. Osmosis is about 19.5 of 31 minutes (63%). A chapter
+  test is all testing (§19).
 - **How to count:**
   - **An exchange is one step:** Bear's taps, plus the student reading, thinking and answering that step's task.
     Count by the task: about 0.5 minutes for a `next` or `choice` step, 1 for a `type` step, 2 for a box of
@@ -196,7 +217,9 @@ different organism, landform or river, a different paper's picture.
 - **Two parts**, split by the `half` step at the topic's natural break, not at the clock's midpoint. Osmosis splits
   after its first marked round: about 10 minutes, then about 21, roughly 1:2. The player expects two parts: its
   end message reports "first half" and "second half".
-- A lesson of 30 minutes or more ends on a real exam question. Shorter versions aren't built yet (§14).
+- Every series lesson ends on a real exam question on its own topics, where the bank has one. A lesson whose
+  topics have no past-paper part (some Junior Cycle basics) ends on a question written to the scheme's style, and
+  the outline says so. Shorter versions aren't built yet (§14).
 - Osmosis is about 30 minutes in the registry, DNA and RNA 25, the genetic code 30 (guesses, by the rates above). Target length per subject is open (§18).
 
 ## 7. Writing for the stage
@@ -493,7 +516,9 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
 ## 16. Wiring
 
 1. **Registry.** Add the lesson to `lessons/index.js` as
-   `LESSONS["<subject>-<skill>"] = { subject, title, chapter, minutes, files, audio }`:
+   `LESSONS["<id>"] = { subject, title, chapter, minutes, files, audio }`. A series lesson's id is
+   `<subject>-<series>-<n>`, e.g. `maths-probability-1`, titled "Probability 1: Outcomes and chance" (the Biology
+   lessons built before 2026-12-14 keep their skill ids):
    - `chapter` is the chapter id, e.g. `bio25`, with notes in `content/<subject>/`;
    - `minutes` is a guess;
    - `files` lists the visuals file before the lesson, each with `?v=N`.
@@ -503,7 +528,9 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
    - After any `app.html` change, run `deno run -A scripts/build_subject_pages.ts`.
 3. **Who sees it.** Lessons show only to admins, or locally with `?bear=sim`.
 4. **How students reach it.**
-   - The subject page's Lesson tile opens that subject's first lesson only (app.js `withLessonTile`).
+   - The subject page has one Lesson tile per lesson, in registry order (app.js `withLessonTile`), so register a
+    series in its order, with the chapter test last.
+  - A lesson's end card offers the next lesson of its chapter (`next()` in `lessons/index.js`).
    - Every lesson of the subject gets a "Lesson: <title>" starter in an empty Bear chat.
    - A study-plan session on its chapter offers it.
    - `?lesson=<id>` starts any lesson of that subject page.
@@ -556,7 +583,9 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   - check-1's right reply ends on a different sentence from its two wrong replies (§5).
   - Check-1 and check-3's right replies don't open "Yes.", and B5b's gives no reason (§9).
   - The A4, B1b, B3 and explain-back notes have no length cue (§10).
-- **Several lessons per subject:** how should the subject tile choose between them (§16)?
+- **Several lessons per subject:** settled. One tile per lesson, in series order (§16).
+- **The chapter test** (§19): offered only after the chapter's lessons, or open to anyone at any time? Do Ordinary
+  Level students skip its Higher Level questions?
 - **Bear's voice:** on or muted by default? With it on, screen-reader users hear two voices.
 - **Does the shape differ by subject?** The next subject's example lesson should answer this.
 - **When Bear is unavailable:** what happens mid-lesson?
@@ -568,3 +597,32 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   - 60 words a reply (osmosis's longest is about 43);
   - 12 marks per question (a Biology estimate; measure it on real answers);
   - rounds numbered from `round-1` (a naming fix).
+
+## 19. The chapter test
+
+Every chapter has one, after its last lesson (user, 2026-12-14: "a revision package for the end as well, where
+nothing is taught but everything is tested … every chapter should have a premade understanding test as well as
+lessons to teach it"). Not built in the player yet: the first one builds it (registry `kind: "test"`, below).
+
+- **Nothing taught.** No hook, no teaching steps, no worked or half-done examples, no fix or redo steps. Bear opens
+  in two lines: what it covers, how long it takes, and that it's marked. Then questions only.
+- **Everything tested.** Every skill or learning outcome of the chapter is tested at least once, and each question
+  carries the ids it tests (`skills: [...]` or `outcomes: [...]`), so the checker can prove full coverage. Topics
+  with more exam marks get two or three questions.
+- **Understanding, not recall of the lessons.** New numbers, new cases and new contexts, never a lesson's own
+  question or example again (as with the opening checks, §5). Include the chapter's misconceptions as wrong options
+  and the scheme's lost-mark traps.
+- **Mixed, not in lesson order** (LEARNING.md art. 11, "Mix once you have the pieces"): the student must spot which idea a question
+  needs. Ends on a real exam question that joins two or more of the chapter's topics.
+- **After each answer:** right or wrong, the correct answer in one line, and the lesson that teaches it ("This is
+  Probability 3."). No re-teaching. The end card shows the score per lesson and links each weak one.
+- **Cost.** Mostly choice steps and short typed answers (Haiku). Sonnet marks the exam ending and at most one other
+  box. Report the Sonnet markings.
+- **Length:** §6's rates, about 15-25 minutes for most chapters. All of it counts as testing; report 0 teaching
+  minutes and say it's by design.
+- **Every rule in §7 applies**, Ask directly above all: a test question has no lesson around it, so it must stand
+  completely alone.
+- **Registry:** `LESSONS["<subject>-<chapter>-test"] = { kind: "test", title: "<Series>: chapter test", … }`,
+  registered after the chapter's lessons, so the last lesson's end card offers it.
+- **Chapters with lessons and no test yet:** bio25 (Osmosis), bio10 (DNA and RNA; Genes and the genetic code).
+

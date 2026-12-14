@@ -1,3 +1,5 @@
+> **Superseded 2026-12-14:** the user replaced "pick one skill" with numbered series, basic first (LESSONS.md §3; plan in `series.json`). Kept for its evidence: exam parts, crops, scheme readings and the bank errors at the end.
+
 # Maths lesson 1, stage 1: which skill? (probability, statistics and inference)
 
 This is stage 1 for the first Bear-led Maths lesson. The user set the scope: syllabus strand 1, probability,
