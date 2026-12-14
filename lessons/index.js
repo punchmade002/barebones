@@ -10,6 +10,11 @@
       files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=14"],
         audio: "./lessons/audio/biology-osmosis/manifest.js?v=2", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
+    // A chapter test (LESSONS.md §19): nothing taught, every outcome tested; listed after its chapter's lessons.
+    "biology-bio25-test": {
+      subject: "biology", kind: "test", title: "Osmosis: chapter test", chapter: "bio25", minutes: 15,
+      files: ["./lessons/biology-bio25-test.js?v=1"],
+    },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 25,
       files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=7"],
@@ -19,6 +24,10 @@
       subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 30,
       files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=5"],
       audio: "./lessons/audio/biology-genetic-code/manifest.js?v=4",
+    },
+    "biology-bio10-test": {
+      subject: "biology", kind: "test", title: "DNA, RNA and the genetic code: chapter test", chapter: "bio10", minutes: 20,
+      files: ["./lessons/biology-bio10-test.js?v=1"],
     },
   };
 
@@ -30,7 +39,7 @@
   // The lesson after this one in the same chapter, in the order listed above (DNA and RNA, then the genetic code).
   const next = (id) => { const ids = Object.keys(LESSONS), at = ids.indexOf(id);
     return ids.slice(at + 1).find((n) => LESSONS[n].chapter === LESSONS[id]?.chapter) || null; };
-  const forSession = (s) => forSubject(s.subject).find((l) => (s.chapters || []).includes(l.chapter)) || null;
+  const forSession = (s) => forSubject(s.subject).find((l) => l.kind !== "test" && (s.chapters || []).includes(l.chapter)) || null;
   // Bear's chat on the subject page opens and starts the lesson (bear-chat.js startFromLink).
   const href = (id) => `app/${LESSONS[id].subject}/?lesson=${encodeURIComponent(id)}`;
 

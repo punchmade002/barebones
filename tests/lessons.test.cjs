@@ -36,7 +36,8 @@ function load() {
   vm.runInContext(read("lessons/index.js"), regCtx, { filename: "lessons/index.js" });
   const LESSONS = reg.BarebonesLessons.LESSONS, data = {}, visualsOf = {}, owners = {};
   assert.equal(reg.BarebonesLessons.next("biology-dna-rna"), "biology-genetic-code", "the end card offers the chapter's next lesson");
-  assert.equal(reg.BarebonesLessons.next("biology-genetic-code"), null, "the last lesson of a chapter has no next one");
+  assert.equal(reg.BarebonesLessons.next("biology-genetic-code"), "biology-bio10-test", "the chapter's last lesson offers its chapter test");
+  assert.equal(reg.BarebonesLessons.next("biology-bio10-test"), null, "the chapter test is last in its chapter");
   for (const [id, l] of Object.entries(LESSONS)) {
     const [window, ctx] = sandbox();
     for (const f of l.files) {
@@ -115,7 +116,7 @@ for (const id of ids) {
   });
 
   if (!lesson) continue;
-  const steps = lesson.steps, visuals = visualsOf[id];
+  const steps = lesson.steps, visuals = visualsOf[id], isTest = reg.kind === "test";
 
   test(`${id}: step ids, parts and flags (LESSONS.md §8)`, () => {
     const [a, done] = soft();
@@ -148,11 +149,12 @@ for (const id of ids) {
     const [a, done] = soft();
     const scored = steps.map((x, i) => [x, i]).filter(([x]) => x.task.type === "choice" && !x.unscored && x.task.options.some((o) => o.right));
     const redo = steps.map((x, i) => [x, i]).filter(([x]) => x.redo);
-    if (scored.length) {
+    if (isTest) a.equal(redo.length, 0, "a chapter test has no redo round (LESSONS.md §19)");
+    else if (scored.length) {
       a.equal(redo.length, 1, "one step carries redo: true (missed taps come back before it)");
       a.ok(redo.length === 1 && scored.every(([, i]) => i < redo[0][1]), "no scored choice after the redo step (it could never come back)");
     }
-    if (reg.minutes >= 30) {
+    if (reg.minutes >= 30 || isTest) {
       const exam = steps.find((x) => x.id === "exam");
       assert.ok(exam, "a lesson of 30+ minutes ends on a real exam question, step id 'exam'");
       a.equal(exam.task.type, "questions");
@@ -164,6 +166,37 @@ for (const id of ids) {
       const total = Number((exam.task.note.match(/out of (\d+)/) || [])[1]);
       a.equal(marks.reduce((sum, m) => sum + m, 0), total, "the exam note's 'out of N' is the questions' marks added up");
       a.match(exam.task.title, new RegExp(`\\b${total} marks\\b`), "the exam box title gives the total");
+    }
+    done();
+  });
+
+  if (isTest) test(`${id}: nothing taught, everything tested (LESSONS.md §19)`, () => {
+    const [a, done] = soft();
+    const own = Object.entries(LESSONS).filter(([n, l]) => l.chapter === reg.chapter && l.subject === reg.subject && l.kind !== "test").map(([n]) => n);
+    const subsections = fs.readdirSync(path.join(ROOT, "content", reg.subject)).filter((f) => f.startsWith(`${reg.chapter}-`) && f.endsWith(".json"))
+      .map((f) => JSON.parse(read(`content/${reg.subject}/${f}`))).filter((d) => !/^investigation/i.test(d.subsection)).map((d) => d.loId); // practicals left out (§1)
+    const asked = steps.filter((x) => x.task.type !== "next"), tested = new Set(asked.flatMap((x) => x.outcomes || []));
+    const lessonText = new Set(own.flatMap((n) => (data[n]?.steps || []).flatMap((x) => [x.task.prompt, ...(x.task.questions || [])]).filter(Boolean).map((q) => q.trim())));
+    for (const x of steps) {
+      a.ok(!x.unscored && !x.optional && !x.redo, `${x.id}: no unscored, optional or redo steps in a test`);
+      if (x.task.type === "next") { a.ok(["intro", "half"].includes(x.id), `${x.id}: the only next steps are intro and half (nothing is taught)`); continue; }
+      a.ok(x.lessons?.length && x.lessons.every((l) => own.includes(l)), `${x.id}: lessons names the chapter's lesson(s) that teach it`);
+      a.ok(x.outcomes?.length && x.outcomes.every((o) => subsections.includes(o)), `${x.id}: outcomes lists the chapter subsection(s) it tests`);
+      for (const q of [x.task.prompt, ...(x.task.questions || [])].filter(Boolean)) a.ok(!lessonText.has(q.trim()), `${x.id}: "${q.slice(0, 50)}…" is a lesson's own question; ask a new case`);
+      if (x.task.type === "choice") for (const o of x.task.options.filter((o) => !o.right))
+        a.ok(x.lessons?.some((l) => o.reply.includes(LESSONS[l]?.title)), `${x.id}: a wrong reply gives the answer and names the lesson that teaches it ("This is in ${LESSONS[x.lessons?.[0]]?.title}.")`);
+    }
+    const ref = paperRefs(steps.find((x) => x.id === "exam")?.task.title || "")[0];
+    if (ref) for (const n of own) for (const x of data[n]?.steps || []) {
+      const t = x.task, txt = [x.say, t.prompt, t.note, t.title, ...(t.questions || [])].filter(Boolean).join(" ");
+      a.ok(!paperRefs(txt).some((r) => r.q === ref.q && (!r.part || !ref.part || r.part === ref.part)), `the exam, ${ref.q}${ref.part ? `(${ref.part})` : ""}, is already used in ${n} ${x.id}`);
+    }
+    for (const o of subsections) a.ok(tested.has(o), `${o} is never tested`);
+    for (const l of own) a.ok(asked.filter((x) => x.lessons?.includes(l)).length >= 2, `${l} is tested at least twice`);
+    a.ok(steps.filter((x) => x.task.type === "questions").length <= 2, "at most two Sonnet-marked boxes: the exam and one other");
+    if (own.length > 1) {
+      const order = asked.map((x) => x.lessons[0]), switches = order.filter((l, i) => i && l !== order[i - 1]).length;
+      a.ok(switches >= own.length * 2, `the questions are mixed, not in lesson order (${switches} switches between lessons)`);
     }
     done();
   });

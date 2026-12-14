@@ -605,6 +605,11 @@ html[data-theme="dark"] .bl-vis { --dna-p: #4a3a1c; --dna-p-s: #e3a94a; --dna-su
 .bl-mile { align-self: stretch; position: relative; overflow: hidden; text-align: center; padding: 1.1rem 1rem 1rem; border-radius: var(--r-xl, 24px); background: linear-gradient(160deg, var(--accent-xlight), var(--panel) 70%); border: 1px solid var(--accent-edge); }
 .bl-mile-bear { display: block; width: 80px; height: 80px; margin: 0 auto 0.3rem; }
 .bl-next { margin-top: 1rem; }
+/* A chapter test's score per lesson; under 4 in 5 offers that lesson again (LESSONS.md §19). */
+.bl-scores { list-style: none; margin: 1rem 0 0; padding: 0; text-align: left; display: grid; gap: 0.5rem; }
+.bl-scores li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; font-size: 0.9rem; }
+.bl-scores li span { flex: 1; font-weight: 600; }
+.bl-scores li .ls-go { flex-basis: 100%; }
 .bl-mile-note { margin: 0.7rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--ink-2); }
 .bl-mile h3 { margin: 0 0 0.8rem; font-size: 1.35rem; font-weight: 800; color: var(--ink); letter-spacing: -0.01em; }
 .bl-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }

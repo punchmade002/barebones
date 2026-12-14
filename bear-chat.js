@@ -102,7 +102,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=43"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=44"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -919,7 +919,7 @@
       const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
       console.table(Object.fromEntries(steps.map((x) => [x.id, { seconds: Math.round((lesson.times[x.id] || 0) / 1000) }])));
       items.push({ role: "mile", kind: "end", next: window.BarebonesLessons?.next?.(lesson.id) || null, ...lessonStats() },
-        { role: "assistant", content: `That's the lesson done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
+        { role: "assistant", content: `That's the ${LESSONS[lesson.id]?.kind === "test" ? "test" : "lesson"} done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
     } else {
       items.push({ role: "assistant", content: "Lesson stopped." });
     }
@@ -996,11 +996,24 @@
     const got = exact ? xp : verdict === "right" ? xp : verdict === "partly" ? Math.round(xp / 2) : 0;
     lesson.xp += got;
     lesson.right += verdict === "right" ? 1 : verdict === "partly" ? 0.5 : 0;
+    const at = lessonStep()?.id; // per step, for a chapter test's score by lesson
+    if (at) (lesson.score ||= {})[at] = verdict === "right" ? 1 : verdict === "partly" ? 0.5 : 0;
     if (verdict === "right") { lesson.streak++; lesson.best = Math.max(lesson.best, lesson.streak); }
     else if (verdict === "not") lesson.streak = 0;
     return got;
   }
+  // A chapter test (LESSONS.md §19) scores each lesson it tests: [lesson id, marks got, questions].
+  const byLesson = () => {
+    const t = {};
+    for (const x of lessonData()?.steps || []) for (const l of x.lessons || []) {
+      const r = (t[l] ||= [l, 0, 0]);
+      r[1] += lesson.score?.[x.id] || 0;
+      r[2]++;
+    }
+    return Object.values(t);
+  };
   const lessonStats = () => ({ xp: lesson.xp, acc: lesson.asked ? Math.round((lesson.right / lesson.asked) * 100) : 100,
+    ...(LESSONS[lesson.id]?.kind === "test" && { test: true, byLesson: byLesson() }),
     best: lesson.best, mins: Math.max(1, Math.round((Date.now() - lesson.startedAt) / 60000)) });
   // After the render: the badge just drawn gets the sparks and the +XP; Bear claps.
   function celebrate(verdict, xp) {
@@ -1045,11 +1058,12 @@
   const verdictHtml = (v, at) => !PRAISE[v] ? "" : `<span class="bl-verdict is-${v}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${MARK[v]}" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${PRAISE[v][at % PRAISE[v].length]}</span>`;
   const scoreHtml = (sc) => `<div class="bl-score" role="img" aria-label="${Number(sc.got)} out of ${Number(sc.of)}"><svg class="bl-ring" viewBox="0 0 74 74" aria-hidden="true"><circle class="bg" cx="37" cy="37" r="30"/><circle class="fg" cx="37" cy="37" r="30" style="--off:${(188.5 * (1 - sc.got / sc.of)).toFixed(1)}"/></svg>
     <span class="bl-score-num"><b data-count="${Number(sc.got)}">${Number(sc.got)}</b><small>/${Number(sc.of)}</small></span></div>`;
-  const mileHtml = (m) => `<div class="bl-mile" role="status"><div class="bl-mile-bear" aria-hidden="true"></div><h3>${m.kind === "end" ? "Lesson complete!" : "Halfway there!"}</h3>
+  const mileHtml = (m) => `<div class="bl-mile" role="status"><div class="bl-mile-bear" aria-hidden="true"></div><h3>${m.kind === "end" ? (m.test ? "Test complete!" : "Lesson complete!") : "Halfway there!"}</h3>
     <div class="bl-stats"><div class="bl-stat xp"><span>Total XP</span><b data-count="${Number(m.xp)}">${Number(m.xp)}</b></div>
     <div class="bl-stat acc"><span>Accuracy</span><b>${Number(m.acc)}%</b></div>
     <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${Number(m.kind === "end" ? m.mins : m.best)}</b></div></div>
     ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${Number(m.best)} right in a row.</p>` : ""}
+    ${m.kind === "end" && m.test ? `<ul class="bl-scores">${(m.byLesson || []).filter(([l]) => LESSONS[l]).map(([l, got, of]) => `<li><span>${esc(LESSONS[l].title)}</span><b>${Number(got)} / ${Number(of)}</b>${got / of < 0.8 ? `<button type="button" class="ls-go" data-lesson-start="${esc(l)}">Go over this lesson</button>` : ""}</li>`).join("")}</ul>` : ""}
     ${m.kind === "end" && LESSONS[m.next] ? `<button type="button" class="ls-go bl-next" data-lesson-start="${esc(m.next)}">Next lesson: ${esc(LESSONS[m.next].title)}</button>` : ""}</div>`;
   // ── The lesson stage: during a lesson the chat log gives way to one step at a time ──
   // A heading, then Bear's paragraphs one tap at a time (the picture after the first), then the question in its own
@@ -1300,7 +1314,7 @@
     }).join("");
     const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
       <div class="bear-starters">${Object.entries(LESSONS).filter(([, l]) => l.subject === subject)
-        .map(([id, l]) => `<button type="button" class="bear-starter bl-start" data-lesson-start="${esc(id)}">Lesson: ${esc(l.title)}</button>`).join("")}${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
+        .map(([id, l]) => `<button type="button" class="bear-starter bl-start" data-lesson-start="${esc(id)}">${l.kind === "test" ? "" : "Lesson: "}${esc(l.title)}</button>`).join("")}${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`

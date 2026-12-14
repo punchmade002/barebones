@@ -5863,7 +5863,7 @@ function withLessonTile(tilesHtml) {
   const ls = L?.allowed(getCurrentUser()) ? L.forSubject(PAGE_SUBJECT) : [];
   if (!ls.length) return tilesHtml;
   const tiles = ls.map((l) => `
-    <li><a class="section-tile lesson-tile" href="${L.href(l.id)}">${iconHtml("skills")}<span>Lesson: ${escapeHtml(l.title)}<small>With Bear · about ${l.minutes} min</small></span></a></li>`).join("");
+    <li><a class="section-tile lesson-tile" href="${L.href(l.id)}">${iconHtml("skills")}<span>${l.kind === "test" ? "" : "Lesson: "}${escapeHtml(l.title)}<small>With Bear · about ${l.minutes} min</small></span></a></li>`).join("");
   return tilesHtml.replace(/(<ul[^>]*>)/, `$1${tiles}`);
 }
 
