@@ -141,7 +141,7 @@ methods call for a different shape, propose it in the outline (stage 2) and let 
 |---|---|---|
 | `intro` | What the skill is and why it matters, in the exam and in life. "Nothing's marked, and a guess is fine." | task next, label "Go" |
 | `check-1`… (2-3 checks) | Quick check. **Purpose (user, 2026-12-10): skip what they already know, and fix a missing basic.** | unscored. Prerequisites only, never the lesson's own idea, which a beginner can't know yet. A wrong reply teaches the basic in a line or two (osmosis check-3 does this for diffusion). The three replies end on the same closing sentence, word for word (check-2: "That difference matters a lot later."). |
-| `A0` | The hook: a concrete everyday puzzle (limp celery goes crisp in water; salted cucumber goes limp) | unscored typed step. Bear reads what they wrote and doesn't teach yet. |
+| `A0` | The hook: a concrete everyday puzzle (limp celery goes crisp in water; salted cucumber goes limp), said plainly: what happens, why it's surprising, and what this lesson will explain | unscored typed step: a plain "why do you think…" guess. Bear reads what they wrote and doesn't teach yet. |
 | `A1`… | Teach A: one model, one new idea per step (art. 8), a check after most | The model is the notes' own, kept all the way through. Never two models of one idea. |
 | from `A5` on, through B and C | **The fade (art. 9):** worked example, then half-done, then the exam done alone | See below |
 | `round-1` | First marked round | questions on Sonnet (§10) |
@@ -211,6 +211,11 @@ boxes…"). The user found long text overwhelming; that is why the stage exists.
   - Nothing from BEAR.md's banned words, openers and constructions.
   - Call a thing by one name every time.
   - Every comparison says "than".
+  - **No teasing, no figures of speech** (user, 2026-12-14, on the genetic-code hook: "language is too flowery
+    and it's unclear what it's trying to teach"). Say the fact, not "here's something that sounds impossible".
+    No metaphor the student must decode ("an instruction written for a human"): say what it means.
+  - Every step says what it teaches before it asks anything. A question says what kind of answer it wants, and
+    asks only about something the student has had a way to think about.
 - **Scheme wording over textbook jargon.** Students learn and write what the scheme pays ("more concentrated
   than"). Jargon the scheme doesn't need (hypotonic, hypertonic, isotonic) is named once as a translation and
   never tested.
