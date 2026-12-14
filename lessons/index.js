@@ -12,19 +12,20 @@
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
-      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=2"],
+      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=3"],
       audio: "./lessons/audio/biology-dna-rna/manifest.js?v=1",
     },
     "biology-genetic-code": {
       subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 60,
-      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=1"],
+      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=2"],
       audio: "./lessons/audio/biology-genetic-code/manifest.js?v=1",
     },
   };
 
+  const desktop = typeof location !== "undefined" && location.protocol === "barebones:"; // the Mac app, Bear on the subscription
   const local = typeof location !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname);
   // Lessons run in Bear's chat, so they show only where Bear does: admins, or the local simulator (?bear=sim).
-  const allowed = (user) => Boolean(user?.isAdmin) || (local && sessionStorage.getItem("bb_bear_sim") === "1");
+  const allowed = (user) => Boolean(user?.isAdmin) || desktop || (local && sessionStorage.getItem("bb_bear_sim") === "1");
   const forSubject = (subject) => Object.entries(LESSONS).filter(([, l]) => l.subject === subject).map(([id, l]) => ({ id, ...l }));
   const forSession = (s) => forSubject(s.subject).find((l) => (s.chapters || []).includes(l.chapter)) || null;
   // Bear's chat on the subject page opens and starts the lesson (bear-chat.js startFromLink).

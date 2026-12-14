@@ -14,7 +14,7 @@ const PORT = Number(Deno.env.get("PORT") || 8788);
 const MAX_MESSAGES = 20; // as index.ts
 const MAX_REPLY_CHARS = 40_000; // as index.ts
 // Only pages on this machine: without it any website open in the browser could start a turn on your subscription.
-const LOCAL = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
+const LOCAL = /^(http:\/\/(localhost|127\.0\.0\.1)(:\d+)?|barebones:\/\/app)$/; // barebones://app is the Mac app (desktop/)
 const CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, content-type, apikey, x-client-info",

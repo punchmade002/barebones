@@ -10,13 +10,14 @@
   const SIM_URL = "http://127.0.0.1:8788";
   const MAX_CHARS = 4000; // as the function
   const MAX_SENT = 20;
-  const local = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const desktop = location.protocol === "barebones:"; // the Mac app (desktop/BarebonesApp.swift): Bear always on the subscription simulator
+  const local = desktop || ["localhost", "127.0.0.1"].includes(location.hostname);
   // ?bear=sim turns the simulator on for the rest of this tab (links inside the app drop the query); ?bear=live turns
   // it off again.
   const bearParam = new URLSearchParams(location.search).get("bear");
   if (local && bearParam === "sim") sessionStorage.setItem("bb_bear_sim", "1");
   if (bearParam === "live") sessionStorage.removeItem("bb_bear_sim");
-  const simMode = local && sessionStorage.getItem("bb_bear_sim") === "1";
+  const simMode = desktop || (local && sessionStorage.getItem("bb_bear_sim") === "1");
   const subject = document.body.dataset.subject || "";
   const storeKey = `bb_bear_chat_${subject}`;
 
