@@ -42,7 +42,7 @@ criteria, in any language, and Examinaite is working on it for Irish. Aural audi
 is a commodity (free from Educate.ie, included in Studyclix). Generic apps (Duolingo etc.) teach tourist language, not
 the LC topics, role-plays, sraith pictiúr or opinion piece.
 
-## 3. Proposed systems
+## 3. Systems (agreed 2026-12-14)
 
 Built once (the first language is the pilot), then each later language only fills data.
 Ranked by marks reached ÷ build cost.
@@ -110,7 +110,8 @@ Ranked by marks reached ÷ build cost.
    - a **"How do I type á?"** button that shows the steps for the student's own device
      (iPhone/iPad and Android: hold the letter; Mac: Option+E then the letter; Windows: the
      Irish or US-International keyboard; Chromebook: the same), detected from the browser,
-     with the others one tap away. The same button sits on every typed language drill.
+     with the others one tap away. The same button sits on every typed language drill, with
+     the characters taken from that language's data (French è ê ç, Spanish ñ ¿ ¡, German ä ß...).
 8. **Language Crunch** (**agreed, works differently**). Crunch cuts facts by exam value;
    languages have no point graph. Instead it plans by **marks per hour**: which components and
    which topics give the most marks for the time left (oral first, since it's sat in
@@ -149,7 +150,9 @@ Sources, best first:
 **Checks on every rendered file** (pipeline, before shipping):
 - *Round trip*: transcribe the file back with Whisper and compare with the text; a mismatch
   (dropped word, wrong word) flags the line for re-render or a human. Cheap, catches gross
-  errors, cannot judge accent or liaison.
+  errors, cannot judge accent or liaison. Sentences only: single words mis-transcribe too often
+  (homophones) and go to the listening pass. Where Whisper can't do the language (Irish is
+  unverified), the human listens to every line, not a sample.
 - *Human listening pass*: the teacher check (§5) includes listening to a sample of the audio,
   and every flagged line.
 - *Report button* on every audio clip in the app ("this sounds wrong"), feeding a re-check list.
@@ -200,10 +203,11 @@ Haiku never writes or checks target-language text.
 
 ## 5. Open decisions (user)
 
-- Which systems are in, and the pilot language (Irish has the most students and the biggest
+- The pilot language (Irish has the most students and the biggest
   oral; French the biggest MFL cohort).
 - Teacher check: who, how many items per language, before or after launch.
-- Aural audio: host it ourselves (size, SEC reuse terms) or link to the SEC files.
+- Aural audio is stored (agreed); still open: whether the SEC's reuse terms let us serve it to
+  students from our own host.
 - Irish dialect for audio; ABAIR access and licence.
 - Target-language voice per language (listening test, §3c); native-speaker recordings: who, how many lines.
 - Pronunciation scoring service (step 2 of §3c): which, and which tier gets it.
