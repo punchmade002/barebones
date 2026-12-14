@@ -1064,7 +1064,7 @@
     <div class="bl-stat time"><span>${m.kind === "end" ? "Minutes" : "Best run"}</span><b>${Number(m.kind === "end" ? m.mins : m.best)}</b></div></div>
     ${m.kind === "end" && m.best > 1 ? `<p class="bl-mile-note">Best run: ${Number(m.best)} right in a row.</p>` : ""}
     ${m.kind === "end" && m.test ? `<ul class="bl-scores">${(m.byLesson || []).filter(([l]) => LESSONS[l]).map(([l, got, of]) => `<li><span>${esc(LESSONS[l].title)}</span><b>${Number(got)} / ${Number(of)}</b>${got / of < 0.8 ? `<button type="button" class="ls-go" data-lesson-start="${esc(l)}">Go over this lesson</button>` : ""}</li>`).join("")}</ul>` : ""}
-    ${m.kind === "end" && LESSONS[m.next] ? `<button type="button" class="ls-go bl-next" data-lesson-start="${esc(m.next)}">Next lesson: ${esc(LESSONS[m.next].title)}</button>` : ""}</div>`;
+    ${m.kind === "end" && LESSONS[m.next] ? `<button type="button" class="ls-go bl-next" data-lesson-start="${esc(m.next)}">Next: ${LESSONS[m.next].kind === "test" ? "" : "lesson "}${esc(LESSONS[m.next].title)}</button>` : ""}</div>`;
   // ── The lesson stage: during a lesson the chat log gives way to one step at a time ──
   // A heading, then Bear's paragraphs one tap at a time (the picture after the first), then the question in its own
   // card, then Bear's feedback under it, then Continue. Earlier steps stay in the chat history the model sees, not on screen.

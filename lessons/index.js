@@ -14,6 +14,7 @@
     "biology-bio25-test": {
       subject: "biology", kind: "test", title: "Osmosis: chapter test", chapter: "bio25", minutes: 15,
       files: ["./lessons/biology-bio25-test.js?v=1"],
+      audio: "./lessons/audio/biology-bio25-test/manifest.js?v=1",
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 25,
@@ -27,7 +28,8 @@
     },
     "biology-bio10-test": {
       subject: "biology", kind: "test", title: "DNA, RNA and the genetic code: chapter test", chapter: "bio10", minutes: 20,
-      files: ["./lessons/biology-bio10-test.js?v=1"],
+      files: ["./lessons/biology-bio10-test.js?v=2"],
+      audio: "./lessons/audio/biology-bio10-test/manifest.js?v=1",
     },
   };
 

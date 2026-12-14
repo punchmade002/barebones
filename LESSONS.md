@@ -602,7 +602,9 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
 
 Every chapter has one, after its last lesson (user, 2026-12-14: "a revision package for the end as well, where
 nothing is taught but everything is tested … every chapter should have a premade understanding test as well as
-lessons to teach it"). Not built in the player yet: the first one builds it (registry `kind: "test"`, below).
+lessons to teach it"). Built 2026-12-14 for bio25 and bio10 (`lessons/biology-bio25-test.js`, `biology-bio10-test.js`;
+build log `drafts/lessons/biology/chapter-tests-log.md`). Those two were made on the user's direct request without a
+separate outline stage; later ones follow stage 6 (§2).
 
 - **Nothing taught.** No hook, no teaching steps, no worked or half-done examples, no fix or redo steps. Bear opens
   in two lines: what it covers, how long it takes, and that it's marked. Then questions only.
@@ -622,7 +624,18 @@ lessons to teach it"). Not built in the player yet: the first one builds it (reg
   minutes and say it's by design.
 - **Every rule in §7 applies**, Ask directly above all: a test question has no lesson around it, so it must stand
   completely alone.
+- **Shape in the file:** `intro` (next), the questions, `half` (next, the halfway milestone), more questions, then
+  `exam`. No other next steps. Every question step carries `lessons: [ids that teach it]` and
+  `outcomes: [subsection ids it tests]`. Wrong choice replies end "This is in <lesson title>."; typed notes say to
+  give the correct answer in one line and name the lesson.
 - **Registry:** `LESSONS["<subject>-<chapter>-test"] = { kind: "test", title: "<Series>: chapter test", … }`,
-  registered after the chapter's lessons, so the last lesson's end card offers it.
-- **Chapters with lessons and no test yet:** bio25 (Osmosis), bio10 (DNA and RNA; Genes and the genetic code).
+  registered after the chapter's lessons, so the last lesson's end card offers it ("Next: <title>"). Tiles and
+  starters drop the "Lesson:" prefix for it; a study-plan session never offers it in place of a lesson.
+- **End card:** "Test complete!", then each lesson's score (marks per step: right 1, partly 0.5; the exam counts as
+  one step), with "Go over this lesson" under 4 in 5 (bear-chat.js `byLesson`).
+- **Checked by** `tests/lessons.test.cjs` ("nothing taught, everything tested"): no teaching steps, every non-practical
+  subsection tested, each lesson at least twice, no lesson question repeated word for word, mixed order, the exam
+  not used in the chapter's lessons, at most two Sonnet boxes, wrong replies naming the lesson.
+- **"Everything" is checked per subsection only.** Finer points (a key term, a Crunch point) can go untested:
+  bio25's guard cells, and bio10's gene expression and base-percentage sums, are not asked.
 
