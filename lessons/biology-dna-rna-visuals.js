@@ -203,7 +203,7 @@
     }
     const ring = (x, y, w, h, i) => `<rect class="dna-win" x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/>` +
       M(`<rect class="dna-hi" x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/>`, 0, 0, i * 1.5, 6);
-    return svg(320, 270, "DNA beside RNA, with the differences ringed one after another. Strands: DNA has two, RNA one (both whole drawings ringed). Sugar: a DNA sugar, deoxyribose, and an RNA sugar, ribose, ringed; deoxy means one oxygen fewer. Base: a T in DNA and the U in RNA ringed; U pairs with A. Below, a list of the differences, ending RNA is shorter and is broken down after use.", `
+    return svg(320, 270, "DNA beside RNA, with the differences ringed one after another. Strands: DNA has two, RNA one (both whole drawings ringed). Sugar: a DNA sugar, deoxyribose, and an RNA sugar, ribose, ringed; deoxy means one oxygen fewer. Base: a T in DNA and the U in RNA ringed; U pairs with A. Below, a list of the differences: strands, sugar, base, size (RNA is shorter and is broken down after use) and job (DNA stores the information, RNA uses it).", `
       ${head}
       ${ring(20, 24, 112, 134, 0)}${ring(204, 24, 58, 144, 0)}
       ${ring(19, 41, 22, 22, 1)}${ring(203, 37, 22, 22, 1)}

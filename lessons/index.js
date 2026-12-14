@@ -12,7 +12,7 @@
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
-      files: ["./lessons/biology-dna-rna-visuals.js?v=1", "./lessons/biology-dna-rna.js?v=1"],
+      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=2"],
       audio: "./lessons/audio/biology-dna-rna/manifest.js?v=1",
     },
     "biology-genetic-code": {
