@@ -38,15 +38,15 @@
       task: { type: "type", prompt: "Raisins left in a bowl of water overnight swell up. Explain why, using the word osmosis, in one or two sentences.",
         note: "Model: water enters the raisin cells by osmosis, from a high water concentration (the water in the bowl) to a low water concentration (the sugary cell contents), across the selectively permeable cell membrane. If they write 'high to low concentration' without the word water, mark it partly: the scheme reads that as the sugar's concentration. If they give 'the sugar pulls or draws the water in' as the reason, mark it partly. Mark it: start with the verdict tag, then give the correct answer in one line and say 'This is in Osmosis.' Don't re-teach or ask anything else. 2 lines." } },
 
-    { id: "q5", title: "A flooded field", part: 1, lessons: L, outcomes: ["bio25-s2"], say: "A storm surge floods a coastal field with seawater. Afterwards the soil is soaking wet.",
-      task: { type: "choice", prompt: "The potato plants in the flooded field wilt, even though the soil is wet. Which sentence explains why?", options: [
-        { text: "The soil water is now more concentrated than the root cells, so water leaves the roots by osmosis", right: true, reply: "Yes. The plants can't take up the water they need, so their cells go flaccid and they wilt." },
+    { id: "q5", title: "A flooded field", part: 1, lessons: L, outcomes: ["bio25-s2"], say: "A storm surge floods a coastal field with seawater.",
+      task: { type: "choice", prompt: "A field flooded by seawater stays soaking wet, but its potato plants wilt. Which sentence explains why the potato plants wilt?", options: [
+        { text: "The soil water is now more concentrated than the root cells, so water leaves the roots by osmosis", right: true, reply: "Yes. Water leaves the roots by osmosis, so the plants can't take up the water they need." },
         { text: "The salt poisons the root cells", reply: "The damage comes from water loss. The soil water is more concentrated than the root cells, so water leaves the roots by osmosis and the plants wilt. This is in Osmosis." },
         { text: "The root cells take in so much water that they burst", reply: "Plant cells don't burst, and here water goes out, not in: the soil water is more concentrated than the root cells, so water leaves by osmosis. This is in Osmosis." },
       ] } },
 
-    { id: "q6", title: "Beetroot in salt", part: 1, lessons: L, outcomes: ["bio25-s1"], say: "Beetroot cells are left in a strong salt solution. Under the microscope, each cell membrane has pulled away from its cell wall.",
-      task: { type: "choice", prompt: "Which process moved the water out of the beetroot cells?", options: [
+    { id: "q6", title: "Beetroot in salt", part: 1, lessons: L, outcomes: ["bio25-s1"], say: "Beetroot cells under the microscope, after an hour in salt solution.",
+      task: { type: "choice", prompt: "Beetroot cells left in a strong salt solution lose water, and each cell membrane pulls away from its cell wall. Which process moved the water out of the beetroot cells?", options: [
         { text: "Plasmolysis", reply: "Osmosis. Plasmolysis is what happened to the cells; the process that moved the water is osmosis. This is in Osmosis." },
         { text: "Osmosis", right: true, reply: "Yes. Water left by osmosis, and the cells are plasmolysed as a result." },
         { text: "Active transport", reply: "Osmosis. Water always moves by osmosis, which is passive. Active transport moves solutes, not water. This is in Osmosis." },
@@ -57,7 +57,7 @@
     { id: "q7", title: "Red blood cells in salt", part: 2, lessons: L, outcomes: ["bio25-s1"], say: "A drop of blood is mixed with a strong salt solution, much more concentrated than the cells' contents.",
       task: { type: "choice", prompt: "What happens to the red blood cells in the strong salt solution?", options: [
         { text: "They swell and burst", reply: "They shrink. Bursting needs water coming in, and here water leaves the cells by osmosis. This is in Osmosis." },
-        { text: "They are plasmolysed", reply: "They shrink. Plasmolysis needs a cell wall for the membrane to pull away from, and red blood cells have none. This is in Osmosis." },
+        { text: "They are plasmolysed", reply: "They shrink. Only plant cells (and microbes) are plasmolysed; water leaves the red blood cells by osmosis and they shrink. This is in Osmosis." },
         { text: "They shrink", right: true, reply: "Yes. The solution is more concentrated than the cells, so water leaves them by osmosis." },
       ] } },
 
@@ -74,13 +74,13 @@
 
     { id: "q10", title: "Guard cells", part: 2, lessons: L, outcomes: ["bio25-s1", "bio25-s2"], say: "Each pore in a leaf sits between two guard cells. The pore opens when the guard cells become turgid.",
       task: { type: "choice", prompt: "Two guard cells have just become turgid. What has happened to the guard cells?", options: [
-        { text: "They have gained water by osmosis", right: true, reply: "Yes. Water entered their vacuoles by osmosis, and the contents now press on the cell walls." },
-        { text: "They have lost water by osmosis", reply: "They have gained water by osmosis. A turgid cell is full of water, pressing on its wall; cells that lose water go flaccid. This is in Osmosis." },
+        { text: "They have gained water by osmosis", right: true, reply: "Yes. A turgid cell has gained water by osmosis." },
+        { text: "They have lost water by osmosis", reply: "They have gained water by osmosis. A turgid cell has gained water, not lost it. This is in Osmosis." },
         { text: "They have taken in water by active transport", reply: "They have gained water by osmosis. Water always moves by osmosis, which is passive; active transport moves solutes. This is in Osmosis." },
       ] } },
 
     { id: "q11", title: "Salted fish", part: 2, lessons: L, outcomes: ["bio25-s2"], say: "Before fridges, fish were packed in dry salt to keep them through the winter.",
-      task: { type: "type", prompt: "Explain how the salt stops bacteria growing on the fish, in two or three sentences.",
+      task: { type: "type", prompt: "Fish packed in dry salt keep for months. Explain how the salt stops bacteria growing on the salted fish, in two or three sentences.",
         note: "Model: the salt dissolves in the fish's own water and makes a very concentrated solution, more concentrated (a lower water concentration) than the bacteria's cytoplasm. Water leaves the bacteria by osmosis, so they are dehydrated (plasmolysed), their enzymes can't work and they can't grow or reproduce. The word osmosis is needed for right. If they give 'the salt poisons or kills them' or 'the salt sucks the water out' as the reason, mark it partly. Mark it: start with the verdict tag, then give the correct answer in one line and say 'This is in Osmosis.' Don't re-teach or ask anything else. 2 lines." } },
 
     { id: "q12", title: "Wall and membrane", part: 2, lessons: L, outcomes: ["bio25-s1"], say: "A plant cell has a cell wall outside its cell membrane.",
