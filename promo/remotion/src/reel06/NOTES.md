@@ -1,6 +1,6 @@
 Reels 06–08 (2026-12-13/14), 4K: authored 1080×1920, rendered `--scale=2 --crf=14` → 2160×3840. Takes made by prep4k.sh (avconvert Preset3840x2160, **hflip** at the user's request: overrides hard rule 10, mirrors hoodie text; reel05 voice chain).
 - 06 "140 quotes" = IMG_1046 (take09). Quote learner flow from english.js: pick texts → suggested starter quotes (english-quotes.js, letter for letter) → type until word-perfect; a miss shakes red.
-- 07 "Can't pick up a book" = IMG_1049 (take11; its hook beat 1047's). Stickman face-plant, wordmark + feature tiles, Biology ranking (real), tests/guides/notes/flashcards/game panels.
+- 07 "Can't pick up a book" = IMG_1049 (take11: one continuous take with the body lines; 1047 hook is 0.6 s longer with a pause before "try this", delivery otherwise similar). Stickman face-plant, wordmark + feature tiles, Biology ranking (real), tests/guides/notes/flashcards/game panels.
 - 08 tier list = IMG_1053 (take15; only take with "basically useless"). Black board, grey row lines, tiermaker colours; tiles pop in and a cursor drags each onto its tier letter. "Same resources" bracket on the Studyclix line.
 - Counter: USERS = 440 in kit.tsx (user confirmed real, 2026-12-13). Cut lists + captions: timing.json in each folder (scratch timing6.py; captions say what was spoken, e.g. "study texts", "really good", "Good but time-consuming").
 - Unused: 1047/1050/1052 (hook retakes), 1051 (goggles, walks off), 1048 (cut short), 1054 (2 frames), 1055 (retakes).
