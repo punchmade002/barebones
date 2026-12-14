@@ -178,22 +178,26 @@ different organism, landform or river, a different paper's picture.
 
 - Report teaching minutes against testing minutes up front, in every outline and every report to the user, and
   say they are guesses until timed (memory note feedback-teaching-first).
-- Teaching is the largest part: at least half. Osmosis is 31 of 49 minutes (63%).
+- Teaching is the largest part: at least half. Osmosis is about 19.5 of 31 minutes (63%).
 - **How to count:**
   - **An exchange is one step:** Bear's taps, plus the student reading, thinking and answering that step's task.
-    Count about 2 minutes an exchange.
+    Count by the task: about 0.5 minutes for a `next` or `choice` step, 1 for a `type` step, 2 for a box of
+    `questions` (user, 2026-12-14: both bio10 lessons took about 20 minutes each against guesses of 45 and 60;
+    the old flat 2 minutes a step was two to three times too slow. These rates sit a little above that run, since
+    its author knows the content and rarely needed a fix).
   - Count about 0.5 minutes per exam mark.
-  - Allow one or two fixes, at about 2 minutes each, at the 4-in-5 right rate (art. 12).
+  - Allow two fixes, at about 2 minutes each, at the 4-in-5 right rate (art. 12).
+  - Replace these rates with real student times once the player's end-of-lesson times are collected.
   - Recount after every change.
 - **What counts as what** (the outline's kinds: check / teaching / practice / exam / feedback):
   - **Teaching:** teaching steps, including their checks; `intro`; the hook; the worked and half-done steps;
     `before`; the fix reserve.
   - **Testing:** the opening checks, the marked rounds, the exam, and the marking and its fixes.
 - **Two parts**, split by the `half` step at the topic's natural break, not at the clock's midpoint. Osmosis splits
-  after its first marked round: about 18 minutes, then about 31, roughly 1:2. The player expects two parts: its
+  after its first marked round: about 10 minutes, then about 21, roughly 1:2. The player expects two parts: its
   end message reports "first half" and "second half".
 - A lesson of 30 minutes or more ends on a real exam question. Shorter versions aren't built yet (§14).
-- Osmosis is about 50 minutes in the registry (a guess). Target length per subject is open (§18).
+- Osmosis is about 30 minutes in the registry, DNA and RNA 25, the genetic code 30 (guesses, by the rates above). Target length per subject is open (§18).
 
 ## 7. Writing for the stage
 
@@ -535,7 +539,7 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   The rewritten outline kept "fewer, bigger rounds" with no number, and osmosis was built with 3 Sonnet markings.
   Is 3 the standard now, or 5?
 - **Length:**
-  - Is about 50 minutes in two parts the standard, or does it differ by subject?
+  - Is about 30 minutes in two parts the standard, or does it differ by subject?
   - Should the player let a student pick the 15- or 5-minute version, and how?
   - Should the parts be near even, or should each fit one sitting (osmosis's outline option (b) runs them on
     separate days)?

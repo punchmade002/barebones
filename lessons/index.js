@@ -1,22 +1,22 @@
 // The lessons that exist, for Bear (bear-chat.js plays them), the home page's Today block (dashboard.js) and the
 // subject page's Lesson tile (app.js). A lesson belongs to one chapter, so a study-plan session on that chapter
-// offers it. minutes is a rough guess (about ±10), not measured yet.
+// offers it. minutes is a guess from LESSONS.md §6's per-step rates; the only timed runs are the author's (about 20 each for bio10, 2026-12-14).
 (function () {
   "use strict";
 
   const LESSONS = {
     "biology-osmosis": {
-      subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 50,
+      subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 30,
       files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=14"],
         audio: "./lessons/audio/biology-osmosis/manifest.js?v=2", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
     "biology-dna-rna": {
-      subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
+      subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 25,
       files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=7"],
       audio: "./lessons/audio/biology-dna-rna/manifest.js?v=4",
     },
     "biology-genetic-code": {
-      subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 60,
+      subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 30,
       files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=5"],
       audio: "./lessons/audio/biology-genetic-code/manifest.js?v=4",
     },
