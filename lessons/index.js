@@ -7,18 +7,18 @@
   const LESSONS = {
     "biology-osmosis": {
       subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 50,
-      files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=13"],
-        audio: "./lessons/audio/biology-osmosis/manifest.js?v=1", // Bear's voice trial (scripts/lesson_audio.py); optional
+      files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=14"],
+        audio: "./lessons/audio/biology-osmosis/manifest.js?v=2", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
-      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=6"],
-      audio: "./lessons/audio/biology-dna-rna/manifest.js?v=3",
+      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=7"],
+      audio: "./lessons/audio/biology-dna-rna/manifest.js?v=4",
     },
     "biology-genetic-code": {
       subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 60,
-      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=4"],
-      audio: "./lessons/audio/biology-genetic-code/manifest.js?v=3",
+      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=5"],
+      audio: "./lessons/audio/biology-genetic-code/manifest.js?v=4",
     },
   };
 
