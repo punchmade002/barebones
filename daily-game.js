@@ -3192,7 +3192,65 @@
       ['novel', 1], ['poem', 1], ['play', 1], ['newspaper', 1], ['magazine', 1],
       ['short story', 2], ['comic', 2, ['comic book', 'graphic novel']], ['letter', 2], ['diary', 2, ['journal']], ['biography', 2], ['autobiography', 2], ['email', 2], ['blog', 2], ['textbook', 2],
       ['article', 3], ['review', 3], ['speech', 3], ['report', 3], ['recipe', 3], ['advertisement', 3, ['advert', 'ad']], ['dictionary', 3], ['leaflet', 3, ['flyer', 'pamphlet']], ['memoir', 3], ['script', 3, ['screenplay']],
-      ['encyclopedia', 4, ['encyclopaedia']], ['brochure', 4], ['manifesto', 4], ['essay', 4], ['obituary', 4], ['editorial', 4], ['menu', 4], ['instruction manual', 4, ['manual', 'instructions']], ['travelogue', 4, ['travel writing']], ['anthology', 4]] }
+      ['encyclopedia', 4, ['encyclopaedia']], ['brochure', 4], ['manifesto', 4], ['essay', 4], ['obituary', 4], ['editorial', 4], ['menu', 4], ['instruction manual', 4, ['manual', 'instructions']], ['travelogue', 4, ['travel writing']], ['anthology', 4]] },
+{ s: 'Art', q: 'Name a Pixar film.', a: [
+      ['Toy Story', 1], ['Finding Nemo', 1], ['Cars', 1], ['Inside Out', 1], ['Monsters, Inc.', 1, ['Monsters Inc']], ['The Incredibles', 1, ['Incredibles']],
+      ['Up', 2], ['Coco', 2], ['Ratatouille', 2], ['WALL-E', 2, ['Wall E']], ['Toy Story 2', 2], ['Toy Story 3', 2], ['Toy Story 4', 2], ['Inside Out 2', 2], ['Finding Dory', 2], ['Brave', 2], ['Monsters University', 2], ['Incredibles 2', 2], ['Cars 2', 2], ['Cars 3', 2],
+      ['A Bug\'s Life', 3, ['Bugs Life']], ['Soul', 3], ['Luca', 3], ['Turning Red', 3], ['Onward', 3], ['Elemental', 3], ['Lightyear', 3], ['The Good Dinosaur', 3, ['Good Dinosaur']],
+      ['Elio', 4]] },
+    { s: 'Art', q: 'Name a famous painting.', a: [
+      ['Mona Lisa', 1], ['The Starry Night', 1, ['Starry Night']], ['The Scream', 1, ['Scream']], ['Sunflowers', 1],
+      ['The Last Supper', 2, ['Last Supper']], ['Girl with a Pearl Earring', 2], ['The Persistence of Memory', 2, ['Persistence of Memory', 'the melting clocks']], ['Guernica', 2], ['Water Lilies', 2], ['The Birth of Venus', 2, ['Birth of Venus']], ['The Creation of Adam', 2, ['Creation of Adam']], ['The Kiss', 2],
+      ['The Night Watch', 3, ['Night Watch']], ['The Hay Wain', 3, ['Hay Wain']], ['The Great Wave off Kanagawa', 3, ['The Great Wave', 'Great Wave']], ['American Gothic', 3], ['Nighthawks', 3], ['Las Meninas', 3], ['The Arrest of Christ', 3, ['The Taking of Christ', 'Taking of Christ']], ['Campbell\'s Soup Cans', 3, ['Campbells Soup Cans', 'soup cans']], ['Impression, Sunrise', 3, ['Impression Sunrise']],
+      ['The Arnolfini Portrait', 4, ['Arnolfini Portrait']], ['The Garden of Earthly Delights', 4, ['Garden of Earthly Delights']], ['Liberty Leading the People', 4], ['The Raft of the Medusa', 4, ['Raft of the Medusa']], ['A Sunday Afternoon on the Island of La Grande Jatte', 4, ['La Grande Jatte', 'Sunday Afternoon']], ['The Fighting Temeraire', 4, ['Fighting Temeraire']], ['Wanderer above the Sea of Fog', 4], ['The School of Athens', 4, ['School of Athens']], ['Primavera', 4], ['Hunters in the Snow', 4], ['The Third of May 1808', 4, ['Third of May']], ['The Son of Man', 4, ['Son of Man']]] },
+    { s: 'Art', q: 'Name a famous castle.', a: [
+      ['Blarney Castle', 1, ['Blarney']], ['Windsor Castle', 1, ['Windsor']], ['Edinburgh Castle', 1], ['Dublin Castle', 1], ['Neuschwanstein Castle', 1, ['Neuschwanstein', 'Disney castle']],
+      ['Bunratty Castle', 2, ['Bunratty']], ['Kilkenny Castle', 2], ['Tower of London', 2], ['Balmoral Castle', 2, ['Balmoral']], ['Dracula\'s Castle', 2, ['Bran Castle', 'Draculas castle']], ['Malahide Castle', 2, ['Malahide']], ['Cahir Castle', 2, ['Cahir']],
+      ['Trim Castle', 3, ['Trim']], ['Dunluce Castle', 3, ['Dunluce']], ['Carrickfergus Castle', 3, ['Carrickfergus']], ['Ashford Castle', 3, ['Ashford']], ['Warwick Castle', 3], ['Cardiff Castle', 3], ['Stirling Castle', 3], ['Alnwick Castle', 3, ['Alnwick', 'Hogwarts castle']], ['Prague Castle', 3], ['Himeji Castle', 3, ['Himeji']], ['Cinderella Castle', 3, ['Cinderella\'s castle']],
+      ['Caernarfon Castle', 4, ['Caernarfon']], ['Conwy Castle', 4, ['Conwy']], ['Eilean Donan', 4, ['Eilean Donan Castle']], ['Leeds Castle', 4], ['Hohenzollern Castle', 4, ['Hohenzollern']], ['Château de Chambord', 4, ['Chambord']], ['Lismore Castle', 4, ['Lismore']], ['Johnstown Castle', 4], ['Glenveagh Castle', 4, ['Glenveagh']]] },
+    { s: 'Art', q: 'Name a famous painter.', a: [
+      ['Vincent van Gogh', 1, ['Van Gogh', 'Vincent']], ['Pablo Picasso', 1, ['Picasso']], ['Leonardo da Vinci', 1, ['Da Vinci', 'Leonardo']], ['Michelangelo', 1], ['Claude Monet', 1, ['Monet']],
+      ['Rembrandt', 2], ['Salvador Dalí', 2, ['Dali', 'Dalí']], ['Frida Kahlo', 2, ['Kahlo', 'Frida']], ['Andy Warhol', 2, ['Warhol']], ['Raphael', 2], ['Edvard Munch', 2, ['Munch']], ['Johannes Vermeer', 2, ['Vermeer']], ['Banksy', 2], ['Bob Ross', 2],
+      ['Pierre-Auguste Renoir', 3, ['Renoir']], ['Edgar Degas', 3, ['Degas']], ['Paul Cézanne', 3, ['Cezanne', 'Cézanne']], ['Henri Matisse', 3, ['Matisse']], ['Gustav Klimt', 3, ['Klimt']], ['Sandro Botticelli', 3, ['Botticelli']], ['Caravaggio', 3], ['J. M. W. Turner', 3, ['Turner', 'JMW Turner']], ['John Constable', 3, ['Constable']], ['Jack B. Yeats', 3, ['Jack Yeats', 'Jack B Yeats']], ['Jackson Pollock', 3, ['Pollock']], ['Francisco Goya', 3, ['Goya']], ['Diego Velázquez', 3, ['Velazquez', 'Velázquez']], ['Paul Gauguin', 3, ['Gauguin']], ['Édouard Manet', 3, ['Manet', 'Edouard Manet']], ['Georges Seurat', 3, ['Seurat']], ['Wassily Kandinsky', 3, ['Kandinsky']], ['René Magritte', 3, ['Magritte']], ['Roy Lichtenstein', 3, ['Lichtenstein']], ['David Hockney', 3, ['Hockney']],
+      ['Francis Bacon', 4], ['Paul Henry', 4], ['El Greco', 4], ['Titian', 4], ['Katsushika Hokusai', 4, ['Hokusai']], ['Edward Hopper', 4, ['Hopper']], ['Georgia O\'Keeffe', 4, ['O\'Keeffe', 'Georgia OKeeffe']], ['Jean-Michel Basquiat', 4, ['Basquiat']], ['Piet Mondrian', 4, ['Mondrian']], ['Joan Miró', 4, ['Miro', 'Miró']], ['Mark Rothko', 4, ['Rothko']], ['Pieter Bruegel', 4, ['Bruegel', 'Brueghel']], ['Jan van Eyck', 4, ['Van Eyck']], ['Peter Paul Rubens', 4, ['Rubens']], ['Albrecht Dürer', 4, ['Durer', 'Dürer']], ['Mainie Jellett', 4, ['Jellett']], ['Sarah Purser', 4, ['Purser']], ['William Orpen', 4, ['Orpen']]] },
+    { s: 'Art', q: 'Name a Disney princess.', a: [
+      ['Cinderella', 1], ['Snow White', 1], ['Ariel', 1], ['Belle', 1], ['Elsa', 1], ['Rapunzel', 1],
+      ['Jasmine', 2], ['Anna', 2], ['Moana', 2], ['Aurora', 2, ['Sleeping Beauty']], ['Mulan', 2], ['Pocahontas', 2], ['Tiana', 2], ['Merida', 2],
+      ['Raya', 3],
+      ['Esmeralda', 4], ['Megara', 4, ['Meg']], ['Giselle', 4], ['Kida', 4], ['Asha', 4], ['Vanellope', 4, ['Vanellope von Schweetz']]] },
+    { s: 'Art', q: 'Name a colour on the colour wheel.', a: [
+      ['red', 1], ['blue', 1], ['yellow', 1], ['green', 1], ['orange', 1], ['purple', 1, ['violet']],
+      ['red-orange', 3, ['red orange', 'vermilion']], ['yellow-orange', 3, ['yellow orange', 'amber']], ['yellow-green', 3, ['yellow green', 'lime', 'chartreuse']], ['blue-green', 3, ['blue green', 'teal', 'turquoise']], ['blue-violet', 4, ['blue violet', 'blue-purple', 'blue purple', 'indigo']], ['red-violet', 4, ['red violet', 'red-purple', 'red purple', 'magenta']]] },
+    { s: 'Art', q: 'Name a famous landmark in New York City.', a: [
+      ['Statue of Liberty', 1], ['Empire State Building', 1], ['Times Square', 1], ['Central Park', 1],
+      ['Brooklyn Bridge', 2], ['Rockefeller Center', 2, ['Rockefeller Centre']], ['One World Trade Center', 2, ['Freedom Tower', 'World Trade Center', 'One World Trade Centre']], ['9/11 Memorial', 2, ['911 memorial', 'Ground Zero']], ['Chrysler Building', 2], ['Fifth Avenue', 2, ['5th Avenue']], ['Broadway', 2], ['Wall Street', 2], ['Grand Central Terminal', 2, ['Grand Central', 'Grand Central Station']], ['Madison Square Garden', 2],
+      ['Flatiron Building', 3, ['Flatiron']], ['High Line', 3], ['Ellis Island', 3], ['Metropolitan Museum of Art', 3, ['the Met', 'Met Museum']], ['Museum of Modern Art', 3, ['MoMA']], ['Guggenheim Museum', 3, ['Guggenheim']], ['Yankee Stadium', 3], ['Coney Island', 3], ['St Patrick\'s Cathedral', 3, ['Saint Patrick\'s Cathedral']], ['Radio City Music Hall', 3, ['Radio City']], ['United Nations Headquarters', 3, ['UN Headquarters', 'United Nations building']], ['Charging Bull', 3, ['Wall Street Bull']],
+      ['Top of the Rock', 4], ['Washington Square Park', 4, ['Washington Square Arch']], ['Manhattan Bridge', 4], ['Chelsea Market', 4], ['The Vessel', 4, ['Vessel']], ['Apollo Theater', 4, ['Apollo Theatre']], ['Carnegie Hall', 4], ['Lincoln Center', 4]] },
+    { s: 'Art', q: 'Name an animation studio.', a: [
+      ['Disney', 1, ['Walt Disney Animation Studios', 'Walt Disney']], ['Pixar', 1], ['DreamWorks', 1, ['DreamWorks Animation', 'Dreamworks']],
+      ['Studio Ghibli', 2, ['Ghibli']], ['Illumination', 2, ['Illumination Entertainment']], ['Aardman', 2, ['Aardman Animations']], ['Nickelodeon', 2, ['Nickelodeon Animation']], ['Warner Bros. Animation', 2, ['Warner Bros', 'Warner Brothers']],
+      ['Cartoon Saloon', 3], ['Sony Pictures Animation', 3, ['Sony Animation']], ['Laika', 3], ['Blue Sky Studios', 3, ['Blue Sky']], ['Cartoon Network', 3, ['Cartoon Network Studios']], ['Toei Animation', 3, ['Toei']],
+      ['Brown Bag Films', 4], ['Hanna-Barbera', 4, ['Hanna Barbera']], ['Studio Trigger', 4, ['Trigger']], ['Kyoto Animation', 4], ['Fleischer Studios', 4, ['Fleischer']], ['Sunrise', 4], ['MAPPA', 4], ['Weta Workshop', 4, ['Weta']]] },
+    { s: 'Art', q: 'Name a famous bridge.', a: [
+      ['Golden Gate Bridge', 1, ['Golden Gate']], ['Tower Bridge', 1], ['Brooklyn Bridge', 1], ['Ha\'penny Bridge', 1, ['Halfpenny Bridge', 'Hapenny Bridge']], ['London Bridge', 1],
+      ['Sydney Harbour Bridge', 2, ['Sydney Harbor Bridge']], ['Rialto Bridge', 2, ['Rialto']], ['Ponte Vecchio', 2], ['Samuel Beckett Bridge', 2, ['Beckett Bridge', 'harp bridge']], ['Bridge of Sighs', 2], ['O\'Connell Bridge', 2, ['OConnell Bridge']], ['Millennium Bridge', 2],
+      ['Charles Bridge', 3], ['Forth Bridge', 3], ['Pont du Gard', 3], ['Pont Neuf', 3], ['Clifton Suspension Bridge', 3], ['Carrick-a-Rede', 3, ['Carrick-a-Rede rope bridge']], ['Peace Bridge', 3], ['Seven Mile Bridge', 3], ['Millau Viaduct', 3],
+      ['Øresund Bridge', 4, ['Oresund Bridge', 'the Bridge']], ['Akashi Kaikyō Bridge', 4, ['Akashi Kaikyo Bridge', 'Akashi Bridge']], ['Pont Alexandre III', 4], ['Severn Bridge', 4], ['Humber Bridge', 4], ['Mackinac Bridge', 4], ['Stari Most', 4, ['Mostar Bridge']], ['Chain Bridge', 4, ['Széchenyi Chain Bridge']], ['Rakotzbrücke', 4, ['Devil\'s Bridge']]] },
+    { s: 'Art', q: 'Name a famous palace.', a: [
+      ['Buckingham Palace', 1, ['Buckingham']], ['Palace of Versailles', 1, ['Versailles']], ['Kensington Palace', 1, ['Kensington']],
+      ['Forbidden City', 2], ['Hampton Court Palace', 2, ['Hampton Court']], ['Palace of Westminster', 2, ['Houses of Parliament']], ['Alhambra', 2], ['Winter Palace', 2], ['Schönbrunn Palace', 2, ['Schonbrunn', 'Schönbrunn']], ['Palace of Holyroodhouse', 2, ['Holyrood Palace', 'Holyroodhouse']],
+      ['Topkapi Palace', 3, ['Topkapi']], ['Potala Palace', 3, ['Potala']], ['Royal Palace of Madrid', 3, ['Palacio Real']], ['Peterhof Palace', 3, ['Peterhof']], ['Blenheim Palace', 3, ['Blenheim']], ['Doge\'s Palace', 3, ['Doges Palace', 'Palazzo Ducale']], ['Sanssouci', 3], ['St James\'s Palace', 3, ['St James Palace']],
+      ['Pitti Palace', 4, ['Palazzo Pitti']], ['Linderhof Palace', 4, ['Linderhof']], ['Catherine Palace', 4], ['Mysore Palace', 4], ['Grand Palace', 4, ['Grand Palace Bangkok']], ['Palace of Caserta', 4, ['Caserta']], ['Hofburg', 4, ['Hofburg Palace']], ['Royal Palace of Amsterdam', 4], ['Dolmabahçe Palace', 4, ['Dolmabahce']]] },
+    { s: 'Art', q: 'Name a famous skyscraper or tower.', a: [
+      ['Eiffel Tower', 1], ['Burj Khalifa', 1], ['Empire State Building', 1], ['Leaning Tower of Pisa', 1, ['Tower of Pisa', 'Pisa']], ['The Shard', 1, ['Shard']],
+      ['CN Tower', 2], ['Big Ben', 2, ['Elizabeth Tower']], ['One World Trade Center', 2, ['Freedom Tower', 'One World Trade Centre']], ['Chrysler Building', 2], ['Petronas Towers', 2, ['Petronas Twin Towers']], ['Burj Al Arab', 2], ['The Gherkin', 2, ['Gherkin', '30 St Mary Axe']], ['Space Needle', 2], ['Spire of Dublin', 2, ['the Spire', 'Spire']],
+      ['Taipei 101', 3], ['Shanghai Tower', 3], ['Tokyo Skytree', 3, ['Skytree']], ['Willis Tower', 3, ['Sears Tower']], ['Berlin TV Tower', 3, ['Fernsehturm']], ['Blackpool Tower', 3], ['Liberty Hall', 3], ['Marina Bay Sands', 3], ['Tokyo Tower', 3], ['Canton Tower', 3],
+      ['Merdeka 118', 4], ['Lotte World Tower', 4], ['Ping An Finance Centre', 4, ['Ping An']], ['Flatiron Building', 4], ['Capital Gate', 4], ['Turning Torso', 4], ['Sky Tower', 4], ['Oriental Pearl Tower', 4]] },
+    { s: 'Art', q: 'Name a famous cathedral or church.', a: [
+      ['Notre-Dame', 1, ['Notre Dame', 'Notre-Dame de Paris']], ['St Peter\'s Basilica', 1, ['Saint Peter\'s Basilica', 'St Peters']], ['Sagrada Família', 1, ['Sagrada Familia']], ['Westminster Abbey', 1], ['Sistine Chapel', 1],
+      ['St Paul\'s Cathedral', 2, ['Saint Paul\'s Cathedral', 'St Pauls']], ['St Patrick\'s Cathedral', 2, ['Saint Patrick\'s Cathedral']], ['Christ Church Cathedral', 2, ['Christchurch Cathedral']], ['Hagia Sophia', 2], ['Florence Cathedral', 2, ['the Duomo', 'Duomo']], ['St Basil\'s Cathedral', 2, ['Saint Basil\'s Cathedral']], ['Sacré-Cœur', 2, ['Sacre Coeur', 'Sacré-Coeur']], ['Knock Shrine', 2, ['Knock', 'Knock Basilica']],
+      ['Cologne Cathedral', 3], ['Milan Cathedral', 3], ['Canterbury Cathedral', 3], ['St Mark\'s Basilica', 3, ['Saint Mark\'s Basilica']], ['Chartres Cathedral', 3, ['Chartres']], ['York Minster', 3], ['Sainte-Chapelle', 3, ['Sainte Chapelle']], ['Galway Cathedral', 3], ['St Fin Barre\'s Cathedral', 3, ['St Finbarr\'s Cathedral', 'St Fin Barres']], ['St Mary\'s Pro-Cathedral', 3, ['Pro-Cathedral', 'Pro Cathedral']],
+      ['Salisbury Cathedral', 4], ['Seville Cathedral', 4], ['Santiago de Compostela Cathedral', 4, ['Santiago de Compostela']], ['Reims Cathedral', 4], ['St Vitus Cathedral', 4], ['Washington National Cathedral', 4], ['Westminster Cathedral', 4], ['St Stephen\'s Cathedral', 4], ['Basilica of Our Lady of Lourdes', 4, ['Lourdes']], ['Cobh Cathedral', 4, ['St Colman\'s Cathedral']]] }
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
@@ -4310,10 +4368,10 @@
         'Name a Grand Slam tennis tournament, or a city that hosts one.',
       ],
       'Art': [
-        'Name a painting technique.',
+        'Name a Pixar film.',
         'Name a genre of painting.',
-        'Name a feature of the human face (for a portrait drawing).',
-        'Name a type of paintbrush.',
+        'Name a famous castle.',
+        'Name a famous painting.',
         'Name a part of a picture\'s composition.',
       ],
       'French': [
@@ -4328,7 +4386,7 @@
         'Name a unit of time or a part of the day in Irish.',
         'Name a dairy product in Irish.',
         'Name something you would find in a bathroom, in Irish.',
-        'Name a three-dimensional shape in Irish.',
+        'Name a personal number in Irish, used for counting people, from 2 to 10 (like beirt).',
       ],
       'Spanish': [
         'Name a material in Spanish.',
@@ -4355,7 +4413,7 @@
       ],
       'Chemistry': [
         'Name an element whose name begins with C.',
-        'Name a type of mixture.',
+        'Name a hazard warning symbol used on chemical containers.',
         'Name a substance in the kitchen that is acidic.',
         'Name a poisonous gas.',
         'Name a named group of elements in the periodic table.',
@@ -4410,10 +4468,10 @@
         'Name a Formula 1 driver who raced in 2025.',
       ],
       'Art': [
-        'Name a painting by Salvador Dalí.',
+        'Name a famous painter.',
         'Name a famous landmark in Rome.',
         'Name a material used to construct buildings.',
-        'Name a type of paper or card used in art.',
+        'Name a Disney princess.',
         'Name a famous landmark in London.',
       ],
       'French': [
@@ -4425,7 +4483,7 @@
       ],
       'Irish': [
         'Name an electronic device in Irish.',
-        'Name a baby animal in Irish.',
+        'Name a form of the verb bí in the present tense with a pronoun (like táim).',
         'Name a part of a plant or tree in Irish.',
         'Name a fruit in Irish.',
         'Name a planet of the solar system in Irish.',
@@ -4458,7 +4516,7 @@
         'Name an element whose name begins with T.',
         'Name a gemstone.',
         'Name a metal used in coins or jewellery.',
-        'Name an element whose name begins with B.',
+        'Name a pollutant in car exhaust fumes.',
       ],
       'Physics': [
         'Name a unit of power.',
@@ -4511,7 +4569,7 @@
       ],
       'Art': [
         'Name an art movement.',
-        'Name a type of colour harmony (colour scheme).',
+        'Name a colour on the colour wheel.',
         'Name a type of line used in drawing.',
         'Name a form of visual art.',
         'Name a famous landmark in Paris.',
@@ -4561,11 +4619,11 @@
         'Name a material used to make a kitchen pot, pan or cutlery.',
       ],
       'Physics': [
-        'Name a type of telescope.',
+        'Name a state of matter.',
         'Name a part of a guitar.',
         'Name a gauge or warning light on a car dashboard.',
         'Name a type of engine or motor.',
-        'Name a type of motion.',
+        'Name a safety feature of a car that reduces injury in a crash or helps avoid one.',
       ],
       'Geography': [
         'Name a major river of the world.',
@@ -4611,8 +4669,8 @@
       ],
       'Art': [
         'Name a type of camera shot (in photography or film).',
-        'Name a subject of one of Claude Monet\'s famous series of paintings.',
-        'Name a painting by Pablo Picasso.',
+        'Name a famous landmark in New York City.',
+        'Name an animation studio.',
         'Name an architectural style.',
         'Name a piece of software used for drawing, design or photo editing.',
       ],
@@ -4621,7 +4679,7 @@
         'Name a meal in French.',
         'Name a unit of time in French.',
         'Name a present-tense form of aller.',
-        'Name a river in France.',
+        'Name a drink in French.',
       ],
       'Irish': [
         'Name one of the five ancient provinces of Ireland in Irish (including Meath).',
@@ -4634,7 +4692,7 @@
         'Name a unit of time in Spanish.',
         'Name a number from 16 to 30 in Spanish.',
         'Name a piece of furniture in Spanish.',
-        'Name a tree in Spanish.',
+        'Name a present-tense form of the verb hablar.',
         'Name an illness or health complaint in Spanish.',
       ],
       'Accounting': [
@@ -4662,14 +4720,14 @@
       ],
       'Physics': [
         'Name a device that supplies electrical energy.',
-        'Name a use of an electromagnet.',
+        'Name a national space agency.',
         'Name a type of screen or display technology.',
         'Name a type of power station.',
         'Name a part of a smartphone.',
       ],
       'Geography': [
         'Name a mineral or ore that is mined.',
-        'Name a province or territory of Canada.',
+        'Name a desert.',
         'Name a river in Ireland.',
         'Name an island off the coast of Ireland.',
         'Name a volcano.',
@@ -4712,9 +4770,9 @@
       'Art': [
         'Name one of the New Seven Wonders of the World.',
         'Name a famous museum or art gallery.',
-        'Name a work by Andy Warhol.',
+        'Name a famous bridge.',
         'Name a type of sculpture or three-dimensional artwork.',
-        'Name a painting by Rembrandt.',
+        'Name a famous palace.',
       ],
       'French': [
         'Name a compass direction in French.',
@@ -4810,9 +4868,9 @@
         'Name a skill in soccer.',
       ],
       'Art': [
-        'Name a sculpture by Auguste Rodin.',
+        'Name a famous skyscraper or tower.',
         'Name one of the twelve apostles shown in Leonardo\'s The Last Supper.',
-        'Name a type of ceramic ware or clay body.',
+        'Name a famous cathedral or church.',
         'Name a part of a paintbrush.',
         'Name a material used for drawing.',
       ],
@@ -4876,7 +4934,7 @@
       ],
       'History': [
         'Name an ancient civilisation.',
-        'Name someone who has been President of the French Fifth Republic.',
+        'Name an agreement or declaration of the Northern Ireland peace process between 1973 and 2007.',
         'Name a city-state of Renaissance Italy.',
         'Name a famous Roman building or structure.',
         'Name a Labour Party Prime Minister of the United Kingdom.',

@@ -1358,6 +1358,19 @@ HAND = {
     "Name a famous building or landmark in Ireland.",
     "Name a zoo animal in Irish.",
     "Name a type of text you might read.",
+    # 2026-12-14 easy fixes for 16-22 Dec
+    "Name a Pixar film.",
+    "Name a famous painting.",
+    "Name a famous castle.",
+    "Name a famous painter.",
+    "Name a Disney princess.",
+    "Name a colour on the colour wheel.",
+    "Name a famous landmark in New York City.",
+    "Name an animation studio.",
+    "Name a famous bridge.",
+    "Name a famous palace.",
+    "Name a famous skyscraper or tower.",
+    "Name a famous cathedral or church.",
 }
 # What to look up for each answer: a template (or several, summed) per question.
 TEMPLATE = {
