@@ -11,7 +11,10 @@ second (stage 2b, 2026-12-14: a Leaving Cert maths teacher and a syllabus reader
 end. A skeptic then re-checked version 3 against the repo (stage 2c, 2026-12-14: 6 errors, all upheld, plus 3 more
 found while checking); the fixes are made in place in this file and listed in "Critique log (stage 2c: skeptic)" at the
 very end. The main one: the Formulae and Tables booklet **is** in the repo and prints the frequency-table mean, so open
-decision 8 now has the booklet lines as its default. Outline level: Bear's exact taps come in stage 3, but every question below is written
+decision 8 now has the booklet lines as its default. A novice student walked this version and a second skeptic
+re-checked it (stage 2d, 2026-12-14): 4 must-fix items, all upheld and fixed in place, plus 8 smaller findings, listed
+with what was done in "Critique log (stage 2d: novice walk of v3 and second skeptic)" at the very end. No step was
+added, so the length is unchanged. Outline level: Bear's exact taps come in stage 3, but every question below is written
 out in full, to LESSONS.md §7 "Ask directly", with its model answer written first.
 
 **Read this first: the lesson is now about 45 minutes** (a guess at §6's rates), over §3's 25-30 minute aim. Version 2's
@@ -89,7 +92,8 @@ offers moving the types of data to Statistics 2. Nothing in the series plan or i
    as "39 ÷ 6" or "134/19", products as "3 × 45", the sum sign spelled out ("the total of f × x"). C1 names the
    scheme's first line, "μ = Σfx ÷ Σf", once as a translation (§7): μ is the mean, Σ means "the total of". It is also
    the booklet's own line: booklet p. 33 prints "μ = Σfx/Σf, from frequency table" (and "μ = Σx/n, from list of n
-   numbers"). It is printed on `stat1-V9` f1, never asked for and never typed. Every table is a drawn picture, never
+   numbers"). It is printed on `stat1-V9` f1, never asked for and never typed; the picture also prints the list line,
+   μ = Σx ÷ n, smaller, so `before` tap 5's "from list of n numbers" has been seen (stage 2d). Every table is a drawn picture, never
    text in a tap.
 9. Copybook: typed steps say "work it in your copybook, then type"; prompts ask for the key numbers (a total, a count)
    and the answer, never the whole working. Bear can't see the copybook or the calculator. **This outline puts the
@@ -101,8 +105,10 @@ offers moving the types of data to Statistics 2. Nothing in the series plan or i
     calculator's statistics mode (open decision 7). **The Formulae and Tables booklet** is in the repo and prints both
     mean formulas on p. 33, under "Statistics and probability": "μ = Σx/n, from list of n numbers" and "μ = Σfx/Σf,
     from frequency table" (read on the page image). The app's own advice is to "learn where each formula sits" in it
-    (`maths-exam-info.js` line 117). By open decision 8's default, C1, `stat1-V9` f1 and `before` tap 4 now point the
-    student to that page; the user can decline, and the three lines come out.
+    (`maths-exam-info.js` line 117). By open decision 8's default, C1, `stat1-V9` f1 and `before` tap 5 now point the
+    student to that page; `before` tap 5 names both mean lines by the booklet's labels ("from list of n numbers", "from
+    frequency table"), since the exam part is a list mean (stage 2d). The user can decline, and the three lines come
+    out.
 13. Every typed note accepts "x", "*" and "/" for the signs (students type on a phone), and asks for totals and counts
     in words ("the total", "how many").
 
@@ -134,7 +140,8 @@ offers moving the types of data to Statistics 2. Nothing in the series plan or i
   cases (a leaf's length in A3, a baby's mass in `round-1`) are taught as continuous, since no scheme says otherwise (open
   decision 11). Version 2 also cited the 2025 HL Q4(c) line "No penalty if data is assumed to be integer-valued" for
   age. The full line goes on "i.e., intervals treated as 24 − 29, 30 − 35, and so on" (read): it is about mid-interval
-  values in a grouped mean, not the type of data, so it is now used only in D2 and `round-2` question 2.
+  values in a grouped mean, not the type of data, so it is now used only in D2. (Stage 2d took it out of `round-2`
+  question 2, whose fish are measured and whose question prints "at least 20 and less than 30".)
 - **Univariate and bivariate** are in `stat-data-types`'s `skills.json` output and syllabus 1.6 ("describe the sample
   (both univariate and bivariate data)"), but no pack text teaches them and no tagged past part asks them. They get one
   optional step, A5 (open decision 10).
@@ -199,10 +206,10 @@ ids, so the stage 2 log still reads true; renumber B4b to B6 at build if you pre
 - **Discrete against continuous** uses the pack's test (separate values you could list, or any value in a range), with
   counted or measured as the usual sign, so shoe size no longer breaks the lesson's own rule.
 - **The 2025 HL Q4(c) "integer-valued" line** is no longer used about types of data. D2 and `round-2` question 2 accept
-  whole-number groups (40-49, mid-value 44.5) with no penalty.
+  whole-number groups (40-49, mid-value 44.5) with no penalty. (Stage 2d: `round-2` question 2 no longer does.)
 - **Smaller fixes:** the exam box question starts "(c)"; A4's worked answer is the scheme's own sentence; `before`'s
   ordering line no longer overclaims; the boundary note is cited on three papers; μ and Σ are named once in C1 as the
-  scheme's translation; D2 says a table of percentages has a total of f of 100.
+  scheme's translation; D2 says a table of percentages has a total of f of 100 (moved to D2's note in stage 2d, W11).
 - **Open decisions:** 1 gains option (e), moving the types of data to Statistics 2; 4 names two Ordinary Level endings
   with their scales read; 5 asks again now that E3 writes the equation; 8's default was to check the booklet before
   build (stage 2c: the booklet was in the repo all along, so 8's default is now the booklet lines themselves);
@@ -314,11 +321,11 @@ own step's question.**
 | `stat1-V7` | 2 | `B4` (f1), `B5` (f2) | The mode. f1: the values 2, 6, 2, 9, 2, 6 stacked as dots over a number line, the 2 column ringed "mode = 2, the value"; beside it "2 appears 3 times: 3 is how often, not the mode". A key across the bottom: "mean: share out · median: middle · mode: most common". f2: a tally list of favourite subjects (Maths \|\|\|\|, English \|\|\|\| \|\|, Art \|\|\|), the longest tally ringed "mode: the most common" (a tally, not a bar chart, which is Statistics 3). Beside it, "mean of subjects?" and "median of subjects?" struck through: "you can't add or order these labels". |
 | `stat1-V14` | 1 | `B4b` | The range: the values 4, 9, 15, 6 and 11 as dots on a number line, the smallest (4) and the largest (15) ringed, a bracket between them "range = 15 − 4 = 11"; beside it "4 to 15" struck through, "one number, not an interval". Different numbers from the step's question. |
 | `stat1-V8` | 1 | `B6` | What a median means: 11 figures in a line from shortest to tallest, the 6th marked by a line "median"; the 5 to its left bracketed "5 before it (shorter)", the 5 to its right "5 after it (taller)"; under it, the rule sentence word for word: "The median is the middle of the ordered list: as many values come before it as after it." Different numbers from the step's own question. |
-| `stat1-V9` | 3 | `C1` (f1), `C3` (f2), `C4` (f3) | A frequency table is a short list. f1: a top row labelled "x: goals" (0, 1, 2, 3) and a second row labelled "f: matches (the frequency)" (2, 3, 4, 1); under it the long list 0, 0, 1, 1, 1, 2, 2, 2, 2, 3 unfolding (motion), a third row "f × x: 0, 3, 8, 3", the scheme's line "μ = Σfx ÷ Σf", labelled "Formulae and Tables, page 33" (open decision 8's default), with "total of f × x = 14, total of f = 10, mean = 14 ÷ 10 = 1.4" under it. The 0 column is ringed: "2 matches, still counted". f2: the same table, the tallest frequency ringed "mode = 2 goals (not 4)". f3: the same table with a running-total row 2, 5, 9, 10; the 5th and 6th values marked in the unfolded list, "1 and 2: median 1.5". |
+| `stat1-V9` | 3 | `C1` (f1), `C3` (f2), `C4` (f3) | A frequency table is a short list. f1: a top row labelled "x: goals" (0, 1, 2, 3) and a second row labelled "f: matches (the frequency)" (2, 3, 4, 1); under it the long list 0, 0, 1, 1, 1, 2, 2, 2, 2, 3 unfolding (motion), a third row "f × x: 0, 3, 8, 3", the scheme's line "μ = Σfx ÷ Σf", labelled "Formulae and Tables, page 33: from frequency table", with the booklet's line above it, smaller, "μ = Σx ÷ n: from list of n numbers" (open decision 8's default; the one place the lesson shows the list formula), with "total of f × x = 14, total of f = 10, mean = 14 ÷ 10 = 1.4" under it. The 0 column is ringed: "2 matches, still counted". f2: the same table, the tallest frequency ringed "mode = 2 goals (not 4)". f3: the same table with a running-total row 2, 5, 9, 10; the 5th and 6th values marked in the unfolded list, "1 and 2: median 1.5". |
 | Exam picture | | `C2` | `lessons/img/stat1-2023-q4b.webp`, a copy of `exam-images/maths/2023/ordinary-p2-q4-2.webp` (980 × 245, read): part (b) only, its table and question, no answers printed. |
 | `stat1-V10` | 3 | `D1` (f1), `D2` (f2), `D3` (f3) | Grouped data. f1: a number line with a band 10-20, five dots scattered inside it, "exact values unknown", then all five slide to 15 (motion), "pretend each sits at the middle: (10 + 20) ÷ 2 = 15"; a dot at 20 sits in the next band, "20 goes in 20-30". f2: the D2 worked table (journey times 0-10, 10-20, 20-30; 4, 10, 6 people) with a new row "mid-interval value: 5, 15, 25", then f × x, "320 ÷ 20 = 16 minutes (an estimate)". f3: the same table with a running-total row 4, 14, 20; the 10th and 11th people marked inside 10-20, "the median is in the group 10-20". |
 | `stat1-V11` | 1 | `E1` | Working back from a mean: four bars levelled at 15 (the mean line), "4 × 15 = 60 in total"; three known bars 10, 12, 20 stacked "= 42"; a dashed bar "? = 60 − 42 = 18". |
-| `stat1-V12` | 1 | `E2` | What a median forces: E2's worked row on a number line, 8, 12, 20, 25, 31, 40, the median 20 marked, "2 below, 3 above"; a dashed "?" block with an arrow into the left side, "needs 3 each side". |
+| `stat1-V12` | 1 | `E2` | What a median forces: E2's worked row on a number line, 8, 12, 20, 25, 31, 40, the median 20 marked, "2 below, 3 above"; a dashed "?" block with an arrow into the left side, "(7 − 1) ÷ 2 = 3: needs 3 each side". |
 | `stat1-V13` | 1 | `E3` | Two unknowns sharing a total: a bar of length 25 split into p and q; q shrinks to its least, 8 (motion), and p grows to 17; labels "p + q = 25", "q at least 8", "p is greatest when q is least". |
 | Exam picture | | `exam` | `lessons/img/stat1-2022-q8c.webp`, **a new crop to be made**: rows about 300 to 576 of `exam-images/maths/2022/higher-p2-q8-3.webp` (982 × 576, whose top half prints part (b)). A test crop of exactly those rows, made in the scratchpad, holds (c) alone: its text, the 13-cell score table and the two blank answer lines, nothing of (b). |
 
@@ -331,7 +338,9 @@ visuals and 2 exam pictures. E2's even-count tap has no picture of its own (`sta
 - Σ in a tap is a symbol many students won't read aloud; taps say "the total of f × x". C1 names "μ = Σfx ÷ Σf" once as
   the scheme's translation and `stat1-V9` f1 prints it, so the student meets the line the scheme pays for (the 2023 OL
   Q4(b) scheme opens μ = Σfx/Σf, and its High Partial is "Correct formula fully substituted"). It is the line booklet
-  p. 33 prints, "from frequency table".
+  p. 33 prints, "from frequency table". The picture also prints the booklet's list line, μ = Σx ÷ n, "from list of n
+  numbers", smaller, because `before` tap 5 names both lines by those labels (open decision 8, stage 2d). No tap says
+  Σx ÷ n aloud.
 - Every table (frequency, grouped, the exam's scores) is a picture or quoted as a list; a table in plain-text taps is
   unreadable on a phone.
 - Coloured terms (f, x and f × x keeping one colour from line to line, as the skill lessons do) can be done in the
@@ -351,7 +360,7 @@ B6 worked 30 students' marks, question 500 girls; `round-1` 2, 4, 4, 5, 10 and 1
 1 and 41, 18, 33, 52, 26, 47; C1 worked goals in 10 matches; C2 Rohan's points; C3 people in 25 cars; C4 worked C1's goals, half-done absences 9,
 5, 4, 2; D1 group 50-60; D2 worked journey times, half-done masses; D3 the same two tables; E1 worked four numbers with mean 15, half-done 2024
 OL Q1(b); E2 worked median 20, half-done median 50, even-count tap 2, 6, w, 15; E3 worked mean 10, half-done mean 20; `round-2` goals in 25 matches,
-lengths of 40 fish, six numbers with mean 12, absences 6, 4, 3, 2, a Maths paper's level; exam 13 garage scores;
+lengths of 40 fish, six numbers with mean 12, absences 6, 4, 3, 2, a Higher Level grade H1-H8; exam 13 garage scores;
 `close` families 0, 1, 1, 2, 3, 4.
 
 ### Part 1: types of data, and the averages of a list
@@ -398,8 +407,8 @@ give the typical value of data like this. This lesson teaches all three, and how
 
 **`A1` Numbers or labels** (0.5 min, teaching, choice, `stat1-V2`; pack `stat-data-types` "what": "Is it a number you
 can do arithmetic with?"; syllabus 1.4, Foundation level table: "categorical: nominal or ordinal; numerical: discrete
-or continuous"; the OL/HL 1.4 table says only "work with different types of bivariate data" and assumes the Junior
-Certificate content; the OL/HL evidence is 2015 OL Q9(a), which asks the four types). Data is
+or continuous"; on types of data, the OL/HL 1.4 table lists only "work with different types of bivariate data", and
+assumes the Junior Certificate content; the OL/HL evidence is 2015 OL Q9(a), which asks the four types). Data is
 **numerical** when each answer is an amount you could add up or average: goals, height, age. It is **categorical** when
 each answer is a label: eye colour, county. A number used as a name, like a jersey number, is a label: the average of
 jersey numbers means nothing.
@@ -447,9 +456,9 @@ measured)" added. The part is already walked in the pack; it is used here as the
 - Model: the number of messages is counted, so it takes separate values you could list (12, 13, 14), not any value in a
   range.
 - Prompt: "The number of text messages each student sent yesterday is numerical discrete data. Explain why it is
-  numerical discrete, in one line."
+  numerical discrete: say what kind of values the number of messages can take. One line."
 - Note: "Half-done. Model: messages are counted, so they take separate values you could list (12, 13, 14), not any value
-  in a range. If they only say 'it's a number', it's partly: that makes it numerical, not discrete; ask whether it
+  in a range. 'It is counted' or 'you can't send part of a message' is right. If they only say 'it's a number', it's partly: that makes it numerical, not discrete; ask whether it
   takes separate values or any value in a range. If 'because it's a whole number', it's partly: say separate values you
   could list. 1 line."
 
@@ -537,7 +546,7 @@ order for a median.
 2015 OL Q9(b)(iii) model answer "250 girls are 164·5 cm tall or taller and 250 girls are 164·5 cm tall or shorter",
 read; 2024 OL Q1(a)(ii) scheme "Explanation: Half the students scored more than 74 and half scored less", read; learn tip
 B76 "The explanation is a mark of its own"). The median is the middle of the ordered list: as many values come before
-it as after it. When a question asks what the median means, name both halves, with the number and the people in the
+it as after it. Count places in the list: a repeated value takes a place each time it appears. When a question asks what the median means, name both halves, with the number and the people in the
 question. Worked, on a different case: "The median mark of 30 students is 62. This means half the students, 15, scored
 62 or more, and half, 15, scored 62 or less." Then 2015 OL Q9(b)(iii), quoted in full without its crop
 (`exam-images/maths/2015/ordinary-p2-q9-b.webp` also prints the table and (i), (ii)). Bear says this is a real Ordinary
@@ -624,7 +633,8 @@ frequency is 4 matches, at 2 goals, so the mode is 2 goals, not 4.
 total: 2, 5, 11, 15, 20. The 10th and 11th values are both in the group for x = 3"). For the median, add the
 frequencies as you go, a running total, to find where the middle values sit. Worked on C1's goals: 10 values, so the
 median is halfway between the 5th and 6th. Running total 2, 5, 9, 10: the 5th value is the last in the 1-goal column,
-the 6th is the first in the 2-goal column, so the median is (1 + 2) ÷ 2 = 1.5. The median goes by the matches, not by
+the 6th is the first in the 2-goal column, so the median is (1 + 2) ÷ 2 = 1.5. It sits at the middle place: 5 places
+before it and 5 after, whatever the values. The median goes by the matches, not by
 the middle of 0, 1, 2, 3. Half-done: Bear gives the running total for a new table.
 - Model: the 10th and 11th students; both in the 1-day group; median 1 day.
 - Prompt: "20 students were absent for these numbers of days: 0 days, 9 students; 1 day, 5 students; 2 days, 4
@@ -655,8 +665,7 @@ every value in a group sits at its middle, the mid-interval value: add the two e
 "Step 1. Finds mid-interval values" of four steps (`exam-images/maths/2025/higher-p2-q4-ms-2.webp`, read); 2021 OL Q7(a)(iv)
 scheme, 10C (0, 3, 7, 10): High Partial "Consistent incorrect mid interval values, finished correctly", Low Partial
 "Division by 100" (`exam-images/maths/2021/ordinary-p2-q7-ms-2.webp`, read)). Then it is C1's method: x is the
-mid-interval value and f is the number in the group. If a table gives percentages instead of numbers, the total of f is
-100. Worked: journey times 0-10 minutes, 4 people; 10-20, 10
+mid-interval value and f is the number in the group. Worked: journey times 0-10 minutes, 4 people; 10-20, 10
 people; 20-30, 6 people. Mid-interval values 5, 15, 25; total of f × x = 20 + 150 + 150 = 320; total of f = 20; 320 ÷ 20
 = 16 minutes, an estimate. Half-done: Bear gives the first mid-interval value of a new table.
 - Model: mid-interval values 45, 55, 65, 75; total of f × x = 3(45) + 8(55) + 6(65) + 3(75) = 1190; 1190 ÷ 20 = 59.5 kg.
@@ -667,7 +676,9 @@ people; 20-30, 6 people. Mid-interval values 5, 15, 25; total of f × x = 20 + 1
   they used the top or bottom ends of the groups: confront it, use the mid-interval values; done all through, that
   drops the part to 7 of 10 at best. If 59, they took the groups as 40-49, 50-59 (mid-values 44.5, 54.5…): accept it, a
   scheme allows it. If 297.5, they divided by
-  the 4 groups: divide by the 20 students. 59.5 is an estimate: the exact mean can't be known from groups. 1 line."
+  the 4 groups: divide by the 20 students. 59.5 is an estimate: the exact mean can't be known from groups. If they ask
+  about a table of percentages: the total of f is then 100. 1 line." (Stage 2d: the percentages line moved here from
+  `say`, where it was an extra rule no step uses.)
 
 **`D3` Which group holds the median** (1 min, teaching, worked then half-done typed, `stat1-V10` f3; `stat-averages`;
 2021 OL Q7(a)(iii) "write down the age group which contains the median age", 5B (0, 2, 5), and 2023 OL Q9(a)(ii)
@@ -710,7 +721,8 @@ the formula with every number in, is worth 5 of the 10 marks on this part's sche
 and the 2024 OL Q1(a) scheme's ordered row with X lowest and Y highest, read; for the even-count tap, the 2022 OL
 Q3(a)(iii) scheme, 5C (0, 2, 3, 5), Low Partial "Indicates average of two numbers", High Partial "Works to 21", and the
 2026 OL Q5(a)(iii) scheme's trial "8, 11, 15, 15, 17, 20, 20, 23, Median = 16", both read). With an odd number of values that are all
-different, the median has exactly as many values below it as above it: of 7 values, 3 and 3. (When values repeat, only the
+different, the median has exactly as many values below it as above it: for n values, (n − 1) ÷ 2 on each side, so of
+7 values, 3 and 3. (When values repeat, only the
 places before and after it in the list must match, not the counts below and above.) So if you know the median and all but one value,
 count each side. Worked: seven different whole numbers have a median of 20; six are 8, 12, 20, 25, 31 and 40. Below 20:
 8 and 12, two. Above 20: 25, 31 and 40, three. The median needs three on each side, so the seventh number is below 20.
@@ -735,9 +747,12 @@ when q is least, 8: p = 25 − 8 = 17. Half-done: Bear gives the mean, the known
 writes the equation, then the greatest value.
 - Model: 14 + 18 + 25 + a + b = 5 × 20 = 100, so a + b = 43; a is greatest when b is least, 15: a = 28.
 - Prompt: "Five numbers have a mean of 20. Three of them are 14, 18 and 25. The other two, a and b, are whole numbers,
-  each at least 15. Write the equation for a + b, then give the greatest value a could be."
+  each at least 15. Write an equation for the total of all five numbers, then use it to give the greatest value a
+  could be."
 - Note: "Half-done, invented. Model: 14 + 18 + 25 + a + b = 100 (5 × 20), so a + b = 43; a is greatest when b is least,
-  15: a = 43 − 15 = 28. If the equation is missing, ask for it: that line earns marks on its own. If 21.5, they shared 43
+  15: a = 43 − 15 = 28. Accept either 14 + 18 + 25 + a + b = 100 or a + b = 43 as the equation. If the line has no a
+  and b (like 5 × 20 = 100), it's partly: ask for the equation with a and b in it. If the equation is missing, ask for
+  it: that line earns marks on its own. If 21.5, they shared 43
   equally: confront it, the greatest a needs the least b. If 43, b can't be 0: it is at least 15. If 15, that is the
   least b, not the greatest a. 1 line."
 - Checked: 14 + 18 + 25 + 28 + 15 = 100; 6 + 9 + 17 + 8 = 40.
@@ -755,21 +770,22 @@ writes the equation, then the greatest value.
 4. "15 students were absent for these numbers of days: 0 days, 6 students; 1 day, 4 students; 2 days, 3 students; 5
    days, 2 students. Find the median and the mode of the number of days absent." Model: running total 6, 10, 13, 15; the
    8th student is in the 1-day group, median 1; mode 0.
-5. "Classify the level of a student's Maths paper (Foundation, Ordinary or Higher) as categorical nominal, categorical
-   ordinal, numerical discrete or numerical continuous, and give a reason in one line." Model: categorical ordinal: a
-   label with a natural order.
-- Note draft (824 characters by `node` in version 2; version 3's two new conditions add 78, so about 902, before the
-  wrapper and the "mark each one" line; to be counted at build against §11's 1,200): model answers as above, then "If 1 is 1.44, it is partly: the question asks 1 decimal place. If 1
-  divides by 5, divide by the 25 matches. If 2 uses the ends of the groups (34.5 or 44.5), confront it: mid-interval values. If 2 is 39, they took whole-number
-  groups (20-29…): accept it. If 3
+5. "Classify a student's Higher Level grade in a subject (H1, H2, and so on to H8) as categorical nominal, categorical
+   ordinal, numerical discrete or numerical continuous, and give a reason in one line." Model: categorical ordinal:
+   the grades are labels with a natural order, H1 above H2. (Stage 2d: version 3's Maths paper level, Foundation,
+   Ordinary or Higher, could fairly be called nominal.)
+- Note draft (824 characters by `node` in version 2; version 3's two new conditions add 78, so about 902; stage 2d's
+  changes to questions 2 and 5 add about 101, so about 1,003, before the wrapper and the "mark each one" line; to be counted at build against §11's 1,200): model answers as above, then "If 1 is 1.44, it is partly: the question asks 1 decimal place. If 1
+  divides by 5, divide by the 25 matches. If 2 uses the ends of the groups (34.5 or 44.5), confront it: mid-interval values. If 2 is 39, they read the groups
+  as 20-29: the question says less than 30, so 25, 35, 45, 55. If 3
   averages the five known numbers, confront it: the mean gives the total, 6 × 12. If 4 gives 6 as the mode, that is the
-  frequency: the mode is the value, 0 days. If 5 says nominal: Foundation, Ordinary and Higher have an order. Accept x,
+  frequency: the mode is the value, 0 days. If 5 says nominal: H1 to H8 go in an order. If 5 says numerical: the grades are labels, not amounts you add. Accept x,
   * or / for the signs. Mark each right, partly or wrong, and fix what is wrong."
 
 **Fix reserve, Part 2** (2 min, teaching): one fix after `round-2`, by the rule below, before the exam (art. 17).
 
-**`before` Habits for the paper** (0.5 min, teaching, `redo: true`, next "I'm ready"). Missed taps come back first. Four
-taps (word counts by script, each under §7's 60):
+**`before` Habits for the paper** (0.5 min, teaching, `redo: true`, next "I'm ready"). Missed taps come back first. Five
+taps (word counts by script, each under §7's 60; tap 5 is open decision 8's default):
 - Tap 1, the median (56 words): "Order the values before you find a median, repeats included. Ordering is one of the
   three things marked when a median is asked for (2024 Ordinary Level Q1(a)). To explain a median, use the question's
   people and numbers. The median is the middle of the ordered list: as many values come before it as after it."
@@ -778,10 +794,12 @@ taps (word counts by script, each under §7's 60):
 - Tap 3, the working line (55 words): "Write total ÷ how many with every number in before you work it out. That line earns
   high partial credit if the arithmetic slips (2023 and 2024 Ordinary Level). A right answer with no working doesn't
   always earn full marks: on 2025 Higher Level Q4(c) it earned 3 of 10. So always write the line."
-- Tap 4, the rest (48 words): "Round exactly as asked: wrong rounding costs a mark. A given mean gives you a total, mean ×
-  how many. Copy the mean formula from page 33 of the Formulae and Tables booklet as your first line. Work in your
-  copybook; in the box, type the key lines." (The booklet sentence is open decision 8's default;
-  without it the tap is 31 words.)
+- Tap 4, the rest (31 words): "Round exactly as asked: wrong rounding costs a mark. A given mean gives you a total, mean ×
+  how many. Work in your copybook; in the box, type the key lines."
+- Tap 5, the booklet (35 words): "Copy the mean formula from page 33 of your Formulae and Tables booklet as your first line: the one labelled 'from list of n numbers' for a list, or 'from frequency table' for a table." (Open decision 8's default. It names both of
+  the booklet's mean lines by their printed labels and says which data each fits, since this lesson's exam part is a
+  list mean; 2024 OL Q1(b)'s scheme, a list mean, gives Low Partial for "Correct relevant formula", read. Its own tap,
+  since joined to tap 4 it came to 66 words. Without it, `before` has four taps.)
 
 **`exam` A real exam question** (5 min, exam, Sonnet, img `stat1-2022-q8c.webp`). See "The exam".
 
@@ -1157,7 +1175,7 @@ in the critique log). The "Where" column uses version 2 ids.
   note ("out of 10" with levels, not mark points that add up) is not checked.
 - Tap counts and words per tap are not counted at outline level. The steps most likely to pass §7's 6 taps or 60 words
   are C1 (now also f and x, and the μ = Σfx ÷ Σf line), C4, E2 (now with the even-count tap), D2 and E3: check them first
-  at build. `before` is counted: four taps of 56, 27, 55 and 48 words (tap 4 is 31 without open decision 8's booklet sentence). C1's μ tap
+  at build. `before` is counted: five taps of 56, 27, 55, 31 and 35 words (tap 5 is open decision 8's booklet habit; without it, four taps). C1's μ tap
   is 33 words with the booklet sentence.
 - Note lengths at build against §11's 1,200: `round-1` now has 5 questions, and D2's, E3's and `round-2`'s notes grew
   (raw counts in the stage 2b log).
@@ -1180,8 +1198,10 @@ in the critique log). The "Where" column uses version 2 ids.
      county, only the mode works"). That saves about 3.5 minutes (Teach A's 3 and B5's 0.5; a guess), to about 41.5, and
      lets the hook lead straight into B1's mean. `stat-data-types` is used only by `stat-choose-display` (Statistics 3,
      `skills.json`), so "taught first" still holds. `round-1` question 1 and `round-2` question 5 would become average
-     questions, and A3's tie-back to the hook would go. Against it: data types are syllabus 1.4, and `series.md` line
-     46 orders the series by the syllabus ("1.4 and 1.5 before 1.6"); this option teaches 1.4 after 1.6's averages.
+     questions, and A3's tie-back to the hook would go. Against it: `stat-data-types` is labelled 1.4 in `skills.json`
+     (the four types are in the 1.4 Foundation level table; the OL/HL 1.4 table has types of bivariate data), and
+     `series.md` line 46 orders the series by the syllabus ("1.4 and 1.5 before 1.6"); this option teaches a 1.4 skill
+     after 1.6's averages.
    All of (b), (c) and (e) change the series plan, which isn't changed without you.
 2. **How to count a real past part used as a teaching step.** Default (new in version 2, at both critics' request):
    0.5 a mark, like the exam, so B6 is 2.5 minutes, C2 and E1 5 each. Probability 1 kept its typed real parts at 1
@@ -1234,11 +1254,25 @@ in the critique log). The "Where" column uses version 2 ids.
    9 says it is handed out). **New default: the booklet lines are in.**
    - C1's μ tap ends "Your Formulae and Tables booklet prints this formula on page 33, as the mean from a frequency
      table." (the tap is 33 words);
-   - `stat1-V9` f1 labels the μ line "Formulae and Tables, page 33";
-   - `before` tap 4 adds "Copy the mean formula from page 33 of the Formulae and Tables booklet as your first line."
-     (version 3's drafted habit, with the page added; the tap is 48 words).
-   No step or tap is added, so the minutes don't change. You can still decline: the three lines come out, and the taps
-   say nothing about the booklet. One thing not checked: that the booklet handed out in June 2027 has the same page
+   - `stat1-V9` f1 labels the μ line "Formulae and Tables, page 33: from frequency table", and prints the booklet's
+     list line above it, smaller, "μ = Σx ÷ n: from list of n numbers";
+   - `before` gains a tap 5, the booklet habit: "Copy the mean formula from page 33 of your Formulae and Tables
+     booklet as your first line: the one labelled 'from list of n numbers' for a list, or 'from frequency table' for
+     a table." (35 words by script).
+   **Changed in stage 2d.** Stage 2c's habit, inside tap 4, said "Copy the mean formula from page 33 …" with no data
+   type, while the lesson named only the table formula and the exam part straight after `before` is a list mean (2022
+   HL Q8(c), whose scheme pays for the total and the equation, not a formula line). The default now names both lines
+   by the booklet's labels and says which data each fits. Joined to tap 4 that came to 66 words, over §7's 60, so it
+   is its own tap; `before` stays one `next` step. A formula line does earn something on one list part: 2024 OL
+   Q1(b)'s Low Partial is "Correct relevant formula" (`2024/ordinary-p2-q1-ms-1.webp`, read). Choose one:
+   - (i) **both lines, by the booklet's labels** (default: tap 5 as above, 35 words; `stat1-V9` f1 prints the list
+     line);
+   - (ii) **the table only**: tap 5 is "For a frequency table, copy the formula labelled 'from frequency table' on page
+     33 of your Formulae and Tables booklet as your first line." (24 words); `stat1-V9` f1 drops the list line;
+   - (iii) **no habit**: no tap 5; C1's booklet sentence and `stat1-V9` f1's table-line label stay, and f1 drops the
+     list line.
+   No step is added under any of them (a tap is not a step), so the minutes don't change. You can still decline the
+   booklet altogether: all the lines come out, and the taps say nothing about it. One thing not checked: that the booklet handed out in June 2027 has the same page
    numbers (the physics file says this is the edition the 2025 sample papers cite). If that is in doubt, the lines can
    say "the Statistics and probability page" instead of "page 33". Keep them?
 9. **Ordinary Level parts in the teaching.** `B6` (2015 OL Q9(b)(iii)), `C2` (2023 OL Q4(b)) and `E1` (2024 OL Q1(b))
@@ -1287,6 +1321,15 @@ in the critique log). The "Where" column uses version 2 ids.
     Proposed rule for maths: a note gives the scale (e.g. "10D (0, 3, 5, 8, 10)"), quotes the partial-credit lines its
     scale has word for word (Low, Mid and High for a D scale; Low and High for a C scale; one line for a B scale), tells Bear to award only those scores, and says how a * (−1) applies; §10's additive rule and
     the test's "marks add up to N" are replaced for maths. Agree? (The test would need a maths case; it was not run.)
+18. **Whole-number groups for measured data (new, stage 2d).** 2025 HL Q4(c)'s scheme says "No penalty if data is
+    assumed to be integer-valued, i.e., intervals treated as 24 − 29, 30 − 35", for ages, even though the paper prints
+    "at least 24, and less than 30" (both read). Stage 2d took the matching accept line out of `round-2` question 2,
+    because fish lengths are measured (A3 teaches length as continuous) and the question prints "at least 20 and less
+    than 30". D2's note still accepts 59 for the students' masses (groups read as 40-49, mid-values 44.5 …), since D2's
+    prompt prints no boundary meaning. But masses are measured too, and D1 has just taught "10-20 means at least 10
+    and less than 20". Default: keep D2's accept line, as a half-done teaching step where leniency costs little. Or
+    treat 59 as a wrong-groups slip in D2 too ("If 59, they read the groups as 40-49: these groups mean at least 40
+    and less than 50, so 45"), so measured data is never read as whole numbers anywhere in the lesson?
 
 ## Critique log (stage 2)
 Two critics read version 1 on 2026-12-14: a learning scientist (13 findings, 3 "must") and a novice student (22
@@ -1380,12 +1423,12 @@ about 608; `round-2` about 902 (824 in version 2, plus 78).
 |---|---|---|---|---|---|
 | T1 | must | C1, C2, C3, D2, `stat1-V9` f1 | f, x and "frequency" are never defined; C2's prompt says "the total of f × x" while the paper's rows say "Number of points", "Number of games" | Done as proposed. C1's first tap: "In a frequency table, x is the value (here, goals) and f is the frequency: how many times that value appears (here, matches)." V9 f1's rows are labelled "x: goals" and "f: matches (the frequency)". C2's prompt adds "Here x is the number of points and f is the number of games"; D2's adds "Here x is the mid-interval value and f is the number of students". | `exam-images/maths/2023/ordinary-p2-q4-2.webp` (row labels confirmed), `-ms-2.webp` (μ = Σfx/Σf); grep of the outline for a definition (none) |
 | T2 | must | B6, `stat1-V8`, `before` tap 1 | "As many values below it as above it" is false with repeats; `before` words it a second way | The finding holds: by script, C4's table has 9 values below the median 1 and 6 above; `round-2` question 4 has 6 and 5. **The critic's sentence was not used**: "half the values are at or below the median and half are at or above it" also fails on C4 by count (14 at or below, 11 at or above, of 20). Used instead, a rule by place in the list that holds for any data: "The median is the middle of the ordered list: as many values come before it as after it", word for word in B6, V8's caption and `before` tap 1, and in carried decision 5. B2's worked line and V6 f1 say "3 before it, 3 after it". E2 now says the equal count below and above holds only for an odd number of values that are all different. V8 keeps 11 figures (version 2's N1 fix), labelled "5 before it (shorter)", "5 after it (taller)". B6's worked sentence (15 scored 62 or less, 15 scored 62 or more) and the scheme's 250/250 model are true by position. | `2024/ordinary-p2-q1-ms-1.webp` ("Half the students scored more than 74 and half scored less", distinct scores); `2015/ordinary-p2-q9-ms-1.webp` (250 or taller, 250 or shorter); counts by script |
-| T3 | should | E3, E1 | No step makes the student write the equation the exam scheme pays Mid Partial for; E1's half-done hands over the High Partial line | Done. E3's worked case now writes "6 + 9 + p + q = 40, so p + q = 25" first; its half-done gives the mean, the three known values and the lower limit, and the prompt is "Write the equation for a + b, then give the greatest value a could be" (model 14 + 18 + 25 + a + b = 100, a + b = 43, a = 28, checked). E1 gains a tap saying Bear's first line alone is worth 5 of the 10 marks, and its note now reads "Bear's line is High Partial (5); 98 and t = 22 complete it to 10." Open decision 5 says E3 is now closer to the exam. | `2022/higher-p2-q8-ms-2.webp` (Mid Partial "Correct equation in S and M"); `2024/ordinary-p2-q1-ms-1.webp` ((b) 10C (0, 4, 5, 10), High Partial "Correct formula fully substituted", no line accepting a bare answer) |
+| T3 | should | E3, E1 | No step makes the student write the equation the exam scheme pays Mid Partial for; E1's half-done hands over the High Partial line | Done. E3's worked case now writes "6 + 9 + p + q = 40, so p + q = 25" first; its half-done gives the mean, the three known values and the lower limit, and the prompt is "Write the equation for a + b, then give the greatest value a could be" (model 14 + 18 + 25 + a + b = 100, a + b = 43, a = 28, checked). E1 gains a tap saying Bear's first line alone is worth 5 of the 10 marks, and its note now reads "Bear's line is High Partial (5); 98 and t = 22 complete it to 10." Open decision 5 says E3 is now closer to the exam. **Changed in stage 2d (W1):** the prompt now names the equation: "Write an equation for the total of all five numbers, then use it to give the greatest value a could be", and the note accepts either line. | `2022/higher-p2-q8-ms-2.webp` (Mid Partial "Correct equation in S and M"); `2024/ordinary-p2-q1-ms-1.webp` ((b) 10C (0, 4, 5, 10), High Partial "Correct formula fully substituted", no line accepting a bare answer) |
 | T4 | should | `before` tap 2, "What this version settles" | A bare right answer is not always safe: 2025 HL Q4(c) gives it 3 of 10 | Done, with a narrower wording than the critic's. The critic's "not on find-the-missing-value questions" is too broad: 2022 OL Q3(a)(iii) (a find-a-value part) and 2024 HL Q1(a) (find a, b, c, d) both give full credit without work. The bullet now says it varies by part, listing both kinds with sources; `before` tap 3 says "A right answer with no working doesn't always earn full marks: on 2025 Higher Level Q4(c) it earned 3 of 10. So always write the line." 2022 HL Q8(c) is not cited (§12). A new fix-rule line and misconception row. | `2025/higher-p2-q4-ms-2.webp` ("Correct answer with no supporting work" under Low Partial); `2022/ordinary-p2-q3-ms-1.webp`; `2024/higher-p2-q1-ms-1.webp` ("Full credit for correct answers without work"); `2015/ordinary-p2-q9-ms-4.webp`; `2021/ordinary-p2-q7-ms-2.webp`; `2023/ordinary-p2-q4-ms-2.webp` |
 | T5 | should | E2 source, "Still in no source", decision 4, Branches | 2026 OL Q5(a)(ii),(iii) is what-a-median-forces reasoning, unwalked, missing from the OL candidates | Partly. The part is as described: 10D (0, 3, 5, 8, 10), Low Partial includes "correct box ticked or a value trialled", tagged `stat-averages` alone, 0 hits in packs, `lessons/out/` and `learn/out/`. It is named in open decision 4 and Branches, with the note that its question shares a page with (a)(i), and moved out of "Not opened". **But it is an even-count case** (8 guesses), so it sources E2's new even-count tap, not E2's odd-count rule: "the median of an odd count of different values has equal numbers each side" stays in "Still in no source". The critic's "leading candidate" is reported as theirs; the syllabus critic recommends 2025 OL Q6(b); decision 4 puts both to you. | `2026/ordinary-p2-q5-1.webp`, `-ms-1.webp`; `skill-tags.json`; grep for `2026-ordinary-p2-q5` |
 | T6 | should | Decision 12, Content errors | Range is left to Statistics 4, whose skills don't output it; three range parts are split over two skills | Done (same as S2). `B4b` teaches the range (choice, 0.5 minutes, `stat1-V14`, model 23, checked), `round-1` question 5 asks it (model 34), `before` tap 2 recalls it. Decision 12's default is now "taught here". The `skills.json` output and the 2015 OL Q9(b)(ii) retag are logged in "Content errors" for after sign-off, not made now (§2: the series plan isn't changed without you). **Corrected in stage 2c:** the range is on 10 OL/HL parts, not three; four are not tagged `stat-averages` (2015 OL Q9(b)(ii), 2018 OL Q7(a), 2019 OL Q7(a), 2022 OL Q4(c)), and the retag now covers all four; the syllabus line is Foundation level only. | `series.json`; `skills.json` (Statistics 4 outputs); `skill-tags.json` (2015 OL Q9(b)(ii) is `stat-quartiles-iqr`; 2024 OL Q1(a)(iii), 2026 OL Q5(a)(i), 2025 OL Q6(b) are `stat-averages`); `2026/ordinary-p2-q5-ms-1.webp`; syllabus 1.6 (pdftotext); `maths-exam-info.js` lines 326, 330; `2026/higher-p2-q1-ms-1.webp` (the range * line) |
 | T7 | should | A3, `stat1-V4` f1, "settles" | Shoe size breaks "counted or measured": it isn't counted | Done, by the critic's first option. The test is now the pack's ("separate values you could list" against "any value in a range"), with counted or measured as the usual sign, in A3's say and title ("Separate values or any value"), V4 f1's labels, A4's note and the misconception rows. Shoe size stays as the trap, now consistent with the rule. | `maths-skills/stat-data-types.js` ("Shoe size: only 40, 40.5, 41, and so on. Separate values"; "discrete if it takes separate values you could list"); `.more.js` |
-| T8 | should | Misconception row, decision 11, Content errors, "settles" | The 2025 HL Q4(c) "integer-valued" line is about grouped intervals, not data types | Done. Its full line is quoted where it's discussed, and it is dropped as data-type evidence in all four places; decision 11 is narrowed to height; age is withdrawn from the content error. It is now used where it applies: D2's note accepts 59 (groups read as 40-49, mid-values 44.5…) and `round-2` question 2's accepts 39, both checked by script. The notes say "a scheme allows it" without citing the paper, since 2025 HL Q4(c) is decision 3's alternative ending. | `2025/higher-p2-q4-ms-2.webp` (the full line) |
+| T8 | should | Misconception row, decision 11, Content errors, "settles" | The 2025 HL Q4(c) "integer-valued" line is about grouped intervals, not data types | Done. Its full line is quoted where it's discussed, and it is dropped as data-type evidence in all four places; decision 11 is narrowed to height; age is withdrawn from the content error. It is now used where it applies: D2's note accepts 59 (groups read as 40-49, mid-values 44.5…) and `round-2` question 2's accepts 39, both checked by script. The notes say "a scheme allows it" without citing the paper, since 2025 HL Q4(c) is decision 3's alternative ending. **Changed in stage 2d:** `round-2` question 2 no longer accepts 39 (fish lengths are measured, and the question prints the groups' meaning); D2 still accepts 59. | `2025/higher-p2-q4-ms-2.webp` (the full line) |
 | T9 | should | Open decisions | The outline set a new marking-note rule for maths without asking | Done: open decision 17 puts it to you in the critic's terms. | `01-candidates.md` lines 335-386; LESSONS.md §10 |
 | T10 | minor | `exam` | The box question doesn't start with its part label | Done: it starts "(c)". | LESSONS.md §12 |
 | T11 | minor | A4 | The worked answer paraphrases the scheme | Done: "Numerical continuous. Height is a number and can take an infinity of values between any two consecutive whole numbers (it is measured)." V4 f2's line is shortened to fit a picture. | `2015/ordinary-p2-q9-ms-1.webp` |
@@ -1403,10 +1446,10 @@ about 608; `round-2` about 902 (824 in version 2, plus 78).
 | S4 | should | E2, `round-2` question 3 | Working back from an even-count median isn't taught | Partly. The facts hold: 2022 OL Q3(a)(iii) is 5C (0, 2, 3, 5) with Low Partial "Indicates average of two numbers" and High Partial "Works to 21" (answer 10); 2026 OL Q5(a)(iii) is an even count. **E2 gains a worked even-count tap** (2, 6, w, 15 with median 7, so w = 8; checked). **The `round-2` swap was not made by default**: it would remove the only solo mean-to-total question before an exam that needs it. The critic's question (x = 11) is checked and put to you in open decision 5, with one trap corrected: the critic's "If 21" is copied from the 2022 paper; here stopping at 9 + x = 20 gives 20. | `2022/ordinary-p2-q3-1.webp`, `-ms-1.webp`; `2026/ordinary-p2-q5-1.webp`, `-ms-1.webp`; script (only x = 11 gives a median of 10) |
 | S5 | should | `exam`, decisions 3 and 4, Branches | The HL ending tests none of the tables or the mode; name 2025 OL Q6(b) as the OL ending | Partly. 2022 HL Q8(c) stays the default (§12). 2025 OL Q6(b) is named with its scale and four items in decision 4 and Branches, as the syllabus critic's recommendation, beside the teacher's 2026 OL Q5(a)(ii),(iii); the choice is yours. Checked: 6, 6, 9, 12, 17 has median 9, mode 6, range 11, mean 10; the part is walked nowhere (B83 cites only (a)(i)). E3 is not made optional, since the default ending needs it; decision 4 says it could be if one OL ending is chosen. 2022 OL Q3(a)(iii) is ruled out (5C, and needs (a)(i)-(ii)). 2020 OL Q8(a)(iii)'s scheme was not opened. | `2022/higher-p2-q8-3.webp` (from version 2), `-ms-2.webp`; `2025/ordinary-p2-q6-2.webp`, `-ms-1.webp`; `2022/ordinary-p2-q3-ms-1.webp`; grep of `learn/out` and `lessons/out` for 2025 OL Q6 |
 | S6 | should | `before` tap 2, "settles" | A bare answer is safe at OL only, not on HL find-the-unknown parts | Done with T4, but not as "OL only": 2024 HL Q1(a), a find-the-unknown part, gives full credit without work, and 2024 OL Q1(b) has no such line. So the wording is "varies by part". | as T4 |
-| S7 | should | C1, `stat1-V9` f1, `before`, decision 8 | Name μ and Σ once; use the booklet's formula | Partly. **Done:** C1 names "μ = Σfx ÷ Σf" once as the scheme's translation (μ the mean, Σ "the total of"), printed on V9 f1, never asked for or typed. This changes version 2's L11 resolution (Σ out of every tap), because the 2023 OL scheme's first line and its High Partial "Correct formula fully substituted" are written that way, and §7 allows a scheme's term named once; carried decision 8 now says so. **Not done in version 3:** the booklet label and the "copy the formula from the booklet" habit, because the booklet had not been checked (decision 8). **Done in stage 2c:** the booklet (in the repo, p. 33) prints μ = Σfx/Σf "from frequency table", so C1, `stat1-V9` f1 and `before` tap 4 now carry the lines, as decision 8's default. | `2023/ordinary-p2-q4-ms-2.webp`; `2015/ordinary-p2-q9-ms-1.webp` (μ = Σfx/Σf), `-ms-4.webp` ("Finishes Σfx/Σf"); grep for the booklet |
-| S8 | should | Decision 1, Teach A | Offer moving `stat-data-types` to Statistics 2 | Done as option (e) in decision 1, with its cost: about 3.5 minutes saved (Teach A 3, B5 0.5; a guess), and the note that it puts syllabus 1.4 after 1.6, against `series.md` line 46. Checked: Statistics 2 has HL 1 / OL 2 tagged parts; `stat-data-types` is used only by `stat-choose-display` (Statistics 3). A series change, so yours. | `series.json`; `series.md` line 46; `skills.json` (usedBy); `node scripts/check_lesson_series.cjs maths` |
+| S7 | should | C1, `stat1-V9` f1, `before`, decision 8 | Name μ and Σ once; use the booklet's formula | Partly. **Done:** C1 names "μ = Σfx ÷ Σf" once as the scheme's translation (μ the mean, Σ "the total of"), printed on V9 f1, never asked for or typed. This changes version 2's L11 resolution (Σ out of every tap), because the 2023 OL scheme's first line and its High Partial "Correct formula fully substituted" are written that way, and §7 allows a scheme's term named once; carried decision 8 now says so. **Not done in version 3:** the booklet label and the "copy the formula from the booklet" habit, because the booklet had not been checked (decision 8). **Done in stage 2c:** the booklet (in the repo, p. 33) prints μ = Σfx/Σf "from frequency table", so C1, `stat1-V9` f1 and `before` tap 4 now carry the lines, as decision 8's default. **Corrected in stage 2d:** a new `before` tap 5 names both of the booklet's mean lines by their labels, and `stat1-V9` f1 prints the list line too (see K1, and W2 in the stage 2d log). | `2023/ordinary-p2-q4-ms-2.webp`; `2015/ordinary-p2-q9-ms-1.webp` (μ = Σfx/Σf), `-ms-4.webp` ("Finishes Σfx/Σf"); grep for the booklet |
+| S8 | should | Decision 1, Teach A | Offer moving `stat-data-types` to Statistics 2 | Done as option (e) in decision 1, with its cost: about 3.5 minutes saved (Teach A 3, B5 0.5; a guess), and the note that it puts a skill `skills.json` labels 1.4 after 1.6, against `series.md` line 46 (the four types are in the 1.4 Foundation level table; the OL/HL 1.4 table has types of bivariate data; wording corrected in stage 2d, W4). Checked: Statistics 2 has HL 1 / OL 2 tagged parts; `stat-data-types` is used only by `stat-choose-display` (Statistics 3). A series change, so yours. | `series.json`; `series.md` line 46; `skills.json` (usedBy); `node scripts/check_lesson_series.cjs maths` |
 | S9 | minor | D1, facts section | The boundary note is printed on OL papers too | Done with T13. | `2021/ordinary-p2-q7-a.webp`; `2023/ordinary-p2-q9-a.webp`; `2015/ordinary-p2-q9-b.webp` |
-| S10 | minor | D2 | Some tables give percentages; the total of f is then 100 | Done: one clause in D2's say. A note condition wouldn't help, since no table in the lesson uses percentages. | `2021/ordinary-p2-q7-ms-2.webp` (Low Partial "Division by 100") |
+| S10 | minor | D2 | Some tables give percentages; the total of f is then 100 | Done: one clause in D2's say. A note condition wouldn't help, since no table in the lesson uses percentages. **Changed in stage 2d (W11):** the clause loaded D2's say with a rule no step uses, so it is now a note condition after all, for a student who asks. | `2021/ordinary-p2-q7-ms-2.webp` (Low Partial "Division by 100") |
 | S11 | minor | Facts section, Content errors | Two `maths-content.js` lines are off the LC course | Done: both added to "Content errors", flagged for Statistics 3 and 4. **Corrected in stage 2c:** both syllabus lines quoted are from the 1.6 Foundation level table; the histogram error is withdrawn (with equal intervals, area is still proportional to frequency), and the n − 1 line is reworded as needing context, since booklet p. 34 prints s with n − 1 under "Sampling". | `maths-content.js` lines 519-540; syllabus 1.6 (pdftotext: "use a calculator to calculate standard deviation", "histograms (equal intervals)") |
 
 **Not checked in this round:** 2020 OL Q8(a)(iii)'s scheme; the Higher
@@ -1425,16 +1468,55 @@ testing 10.5**; every other reading in "Length" is unchanged.
 
 | # | Error found | What I found | What changed | Opened to check |
 |---|---|---|---|---|
-| K1 | The booklet: "the repo has no copy", so nobody can check whether it prints the frequency-table mean (facts, decision 8, T15, S7, "Not checked") | Holds. `pipeline/resources/physics/formulae-and-tables.pdf` is the full SEC bilingual booklet. Printed p. 33 (PDF page 35), "Statistics and probability", prints "μ = Σx/n, from list of n numbers" and "μ = Σfx/Σf, from frequency table", then σ for both; p. 34 (PDF page 36) prints s with n − 1 under "Sampling". pdftotext returns only the page buttons' text ("Clár Staitisticí / Statistics Contents") for these pages, so they were read as page images. The physics file's "PDF page = printed + 3" does not hold here: it is + 2. | Decision 8 is rewritten: checked, and **the booklet lines are the new default**, which you can still decline: C1's μ tap gains "Your Formulae and Tables booklet prints this formula on page 33, as the mean from a frequency table." (33 words); `stat1-V9` f1 labels the line "Formulae and Tables, page 33"; `before` tap 4 gains "Copy the mean formula from page 33 of the Formulae and Tables booklet as your first line." (version 3's drafted habit with the page added; 48 words). A first wording naming both formulas came to 61 words, over §7's 60, and named μ = Σx/n, which no tap shows, so it was dropped. The booklet is now cited by page in "How things are cited", carried decisions 8 and 12, the KaTeX bullet, the facts section and the read list. T15's download request is withdrawn; T15 and S7 carry "corrected in stage 2c" notes; the booklet is gone from "Not checked". New in decision 8: the June 2027 booklet's page numbers are not checked. | `formulae-and-tables.pdf` PDF pages 34-36 (`pdftotext`, then `pdftoppm` page images); `formulae-and-tables-physics.md`; `maths-exam-info.js` lines 9, 117 |
+| K1 | The booklet: "the repo has no copy", so nobody can check whether it prints the frequency-table mean (facts, decision 8, T15, S7, "Not checked") | Holds. `pipeline/resources/physics/formulae-and-tables.pdf` is the full SEC bilingual booklet. Printed p. 33 (PDF page 35), "Statistics and probability", prints "μ = Σx/n, from list of n numbers" and "μ = Σfx/Σf, from frequency table", then σ for both; p. 34 (PDF page 36) prints s with n − 1 under "Sampling". pdftotext returns only the page buttons' text ("Clár Staitisticí / Statistics Contents") for these pages, so they were read as page images. The physics file's "PDF page = printed + 3" does not hold here: it is + 2. | Decision 8 is rewritten: checked, and **the booklet lines are the new default**, which you can still decline: C1's μ tap gains "Your Formulae and Tables booklet prints this formula on page 33, as the mean from a frequency table." (33 words); `stat1-V9` f1 labels the line "Formulae and Tables, page 33"; `before` tap 4 gains "Copy the mean formula from page 33 of the Formulae and Tables booklet as your first line." (version 3's drafted habit with the page added; 48 words). A first wording naming both formulas came to 61 words, over §7's 60, and named μ = Σx/n, which no tap shows, so it was dropped. The booklet is now cited by page in "How things are cited", carried decisions 8 and 12, the KaTeX bullet, the facts section and the read list. T15's download request is withdrawn; T15 and S7 carry "corrected in stage 2c" notes; the booklet is gone from "Not checked". New in decision 8: the June 2027 booklet's page numbers are not checked. **Corrected in stage 2d (W2):** the drafted habit said "the mean formula" with no data type, while the lesson named only Σfx/Σf and the exam part after `before` is a list mean. The habit is now its own `before` tap 5, naming both lines by the booklet's labels and the data each fits (35 words by script; joined to tap 4 it came to 66, over §7's 60); `stat1-V9` f1 prints the list line smaller; decision 8 offers the table-only and no-habit versions. Dropping μ = Σx/n because "no tap shows" it is superseded: the picture now shows it, and no tap says it aloud. | `formulae-and-tables.pdf` PDF pages 34-36 (`pdftotext`, then `pdftoppm` page images); `formulae-and-tables-physics.md`; `maths-exam-info.js` lines 9, 117 |
 | K2 | Range parts: "three", plus 2015 OL Q9(b)(ii) to retag (settles, decision 12, Content errors, Optional steps) | Holds, and the skeptic's list was short by one. A text search for "range" in every maths22 part of `maths-exam-questions.js`, each hit then opened, finds 10 range parts. Asked for directly: 2015 OL Q9(b)(ii), 2018 OL Q7(a)(i), 2019 OL Q7(a), **2022 OL Q4(c)** ("Find the range and the standard deviation", tagged `stat-sd` alone, not in the skeptic's list), 2026 OL Q5(a)(i) and 2026 HL Q1(a) (Step 2, "Finds range"). A given range used: 2024 OL Q1(a)(iii), 2025 OL Q6(b), 2024 HL Q1(a)(ii) ("Range = 49") and 2020 HL Q8(e) ("The range of the list is 21"). That is 7 OL papers and 3 HL. Six carry `stat-averages`, two of them only as a second skill (2020 HL Q8(e), 2026 HL Q1(a)). Four do not: three are `stat-quartiles-iqr` alone and one is `stat-sd` alone. False hits dropped, among others: 2018 OL Q7(d)(ii) (a range of values around a mean), 2024 OL Q7(a)(iii) (the word only in the bank's solution), 2015 OL Q9(a) ("any value in a range"), 2021 OL Q5(a) (the empirical rule), 2026 HL Q1(c) ("the range 70 to 79"), the IQR-only parts, and trigonometry parts. | The settles bullet lists all 10 and says they came from a search, so the list is not proven complete. B4b's source line, Content errors ("Range has no owner") and decision 12 give the real counts, and the after-sign-off retag now covers all four parts without `stat-averages`, with the note that the series check's tagged counts for Statistics 1 and 4 will change. "Three OL papers" under Optional steps is now "10 past parts, on 7 OL papers and 3 HL". The changelog bullet, T6 and S2 carry "corrected in stage 2c" notes. | `skill-tags.json`; bank text of every maths22 part; `exam-images/maths/2018/ordinary-p2-q7-1.webp`, `2019/ordinary-p2-q7-1.webp`, `2020/higher-p2-q8-e.webp`, `2022/ordinary-p2-q4-2.webp`, `2024/higher-p2-q1-ms-1.webp`, `2026/higher-p2-q1-ms-1.webp` |
 | K3 | Syllabus 1.6's "central tendency: mean, median, mode" / "variability – range" and "histograms (equal intervals)" quoted as OL/HL content | Holds. In `relevant-resources/syllabi/maths.pdf` (byte-for-byte the same as `pipeline/resources/maths/spec-syllabus.pdf`, `cmp`), both lines are in the table headed "Strand 1: Statistics and Probability – Foundation level". The OL/HL 1.6 table names standard deviation, quartiles and the IQR, not the range. The syllabus says "The Foundation level learning outcomes are distinct from the Ordinary level and Higher level outcomes and are listed separately." | "How things are cited" now says how Foundation lines are cited and that they are not OL/HL evidence. The range argument now rests on the tagged OL/HL parts (K2) in the settles bullet, B4b's source line, decision 12 and Content errors. The facts section, which already said "Foundation-level", gains one line saying so. The histogram content error is withdrawn: with equal intervals, area is still proportional to frequency. | `pdftotext -layout` of the syllabus, Strand 1 Foundation and OL/HL tables and the "Structure" page |
 | K4 | "For a sample: use (n−1) in the denominator" is off the course | Holds. Booklet p. 34 prints s = √(Σ(x − x̄)²/(n − 1)) as "estimate of population standard deviation from sample", under "Sampling". | The content error is reworded: "One line in `maths-content.js` maths22 needs context". The booklet has σ with n for a list (p. 33) and s with n − 1 only for estimating a population SD from a sample (p. 34), so the note should say which is which. It no longer claims where the course uses s. The facts section and S11 are corrected to match. | booklet PDF page 36 (image); `maths-content.js` lines 519-540 |
 | K5 | Decision 17: "the C2, E1 and B6 notes give Low, Mid and High Partial lines" | Holds. C2's 10C (0, 4, 6, 10) has Low and High Partial only; E1's 10C (0, 4, 5, 10) has Low and High, and its note quotes only High; B6's 5B (0, 3, 5) has one "Partial credit" line. No C or B scale has a Mid Partial level. | Decision 17 now says the C2, E1 and B6 notes give the partial-credit lines of their C or B scales, and that the exam note (10D) is the one with Low, Mid and High. The proposed rule says a note quotes whichever partial-credit lines its scale has. | `2023/ordinary-p2-q4-ms-2.webp`, `2024/ordinary-p2-q1-ms-1.webp`, `2015/ordinary-p2-q9-ms-4.webp` |
 | K6 | Decision 4: "E3 could then be optional, since no OL part needs two unknowns" | Holds as stated. 2024 OL Q1(a)(iii) asks for "the maximum possible value of X and the corresponding value of Y" with a range of 61: two unknowns tied by a fixed difference, with X greatest under a limit. In the bank's full worked solutions for the 27 OL parts tagged `stat-averages` (scanned by script for unknowns and for any "a + b = N" line, then the hits read), none has two unknowns that share a total; 2025 OL Q6(b) names a, b, c, d and x, but the median, mode and range fix all but d before the mean is used. | Narrowed to "among the OL parts tagged `stat-averages`, none found needs two unknowns that share a total", with 2024 OL Q1(a)(iii) named as the nearest OL case and left to your judgement. | `2024/ordinary-p2-q1-2.webp`; bank text for every part tagged `stat-averages` |
-| X1 | (found while checking K3) A1's source line quotes syllabus 1.4 "categorical: nominal or ordinal; numerical: discrete or continuous" with no qualifier | It is in the 1.4 Foundation level table. The OL/HL 1.4 table says only "work with different types of bivariate data". | A1's source line says "Foundation level table" and names 2015 OL Q9(a) as the OL/HL evidence. | syllabus, pdftotext |
+| X1 | (found while checking K3) A1's source line quotes syllabus 1.4 "categorical: nominal or ordinal; numerical: discrete or continuous" with no qualifier | It is in the 1.4 Foundation level table. On types of data, the OL/HL 1.4 table lists only "work with different types of bivariate data" (its other two outcomes are "discuss populations and samples" and "decide to what extent conclusions can be generalised"; wording corrected in stage 2d, W3). | A1's source line says "Foundation level table" and names 2015 OL Q9(a) as the OL/HL evidence. | syllabus, pdftotext |
 | X2 | (found while checking K2) The rule-out of 2024 HL Q1(a) said it needs "a stem-and-leaf plot and the range (Statistics 3 and 4)" | That contradicts B4b, which now teaches the range in this lesson. | Reworded: a stem-and-leaf plot (Statistics 3), as well as the range taught here in B4b. The part is still ruled out by its 15D scale. | `2024/higher-p2-q1-ms-1.webp` |
 | X3 | (found while checking K1) Page offset | `formulae-and-tables-physics.md` gives "PDF page = printed + 3 up to p. 77". For the statistics pages it is + 2 (printed 33 is PDF page 35). | This outline cites printed pages and gives the PDF pages it read. The physics file is not changed (not this lesson's file); logged here for whoever cites it next. | `formulae-and-tables.pdf` PDF pages 35-36 |
 
 **Not checked in stage 2c:** whether the booklet handed out in June 2027 keeps the same page numbers (decision 8);
 whether a range part exists that the bank's text doesn't call "range"; the schemes of 2018 OL Q7(a), 2019 OL Q7(a)
 and 2022 OL Q4(c) (only their questions were opened).
+
+## Critique log (stage 2d: novice walk of v3 and second skeptic)
+A novice student walked version 3 (after stage 2c's fixes) and a second skeptic re-checked it on 2026-12-14: 4
+"must" items, then 5 "should" and 3 "minor" from the novice. I re-checked every factual claim against the repo before
+changing anything. All four must items hold and are fixed. Of the eight others, four are applied (W5, W7, W8, W11), two in part (W9,
+W12) and two not (W6, W10), each with a reason. Ids W1-W12 are this log's own, kept apart from step ids. Only this outline was edited.
+
+**Recount** (all guesses at §6's rates; nothing timed). No step, tap or box was added or removed, and no task changed
+kind: the booklet habit moves out of `before` tap 4 into a tap 5 of the same `next` step (a tap, not a step), the E3, A4 and `round-2` edits change wording only, and the
+places clauses in B6 and C4, E2's (n − 1) ÷ 2 clause and the D2 move change words, not steps. **Still 45 minutes,
+teaching 33 (73%), testing 10.5**; every other reading in "Length" is unchanged. Choice positions unchanged (3, 3, 2).
+Note lengths grow (raw characters by script, before the wrapper): E3 about 556 (+174), A4 about 426 (+64), D2 about
+569 (+70, by `node`), and `round-2` about 1,003 (+101). **`round-2` is now the note nearest §11's 1,200 with the wrapper and the
+"mark each one" line: count it first at build.**
+
+### Must
+| # | Step | Finding | What I found | What changed | Opened to check |
+|---|---|---|---|---|---|
+| W1 | E3 half-done prompt | "Write the equation for a + b" doesn't say which equation; the model has two lines; the cover test fails | Holds: the worked example writes both "6 + 9 + p + q = 40" and "p + q = 25", and the prompt names neither | Prompt now: "Write an equation for the total of all five numbers, then use it to give the greatest value a could be." The note accepts either 14 + 18 + 25 + a + b = 100 or a + b = 43, and a line with no a and b (like 5 × 20 = 100) is partly right, with Bear asking for the equation with a and b. The 2022 HL Q8(c) scheme's Mid Partial is "Correct equation in S and M", so an equation without the unknowns is not the line it pays for. | `exam-images/maths/2022/higher-p2-q8-ms-2.webp` |
+| W2 | `before` tap 4, decision 8, carried decisions 8 and 12, KaTeX bullet, K1, S7 | "Copy the mean formula from page 33" names no data type; the lesson shows only Σfx/Σf; the exam part after `before` is a list mean whose scheme pays for the total and the equation | Holds. Booklet PDF page 35 (printed 33), read again as an image: "μ = Σx/n, from list of n numbers" and "μ = Σfx/Σf, from frequency table". 2022 HL Q8(c)'s model opens "Mean = (534 + S + M)/13 = 52"; Low Partial is "finds total of the scores", Mid "Correct equation in S and M", and no line names a formula. One thing the critic didn't have: **2024 OL Q1(b), a list mean, gives Low Partial for "Correct relevant formula"**, so a formula line does earn something on at least one list part. Naming both formulas is therefore a live option, not only dropping the habit. | **Default now: both lines, named by the booklet's labels, in their own tap.** `before` gains tap 5: "Copy the mean formula from page 33 of your Formulae and Tables booklet as your first line: the one labelled 'from list of n numbers' for a list, or 'from frequency table' for a table." (35 words by script). Joined to tap 4 it came to 66 words, over §7's 60, so tap 4 goes back to its 31 words and `before` stays one `next` step. `stat1-V9` f1 prints the list line, μ = Σx ÷ n, smaller, above the table line, so the list formula is shown once; no tap says it aloud. Decision 8 offers (i) this default, (ii) the table only (24 words; the picture drops the list line), and (iii) no habit (no tap 5; C1's sentence and the picture's table label stay). Carried decisions 8 and 12, the KaTeX bullet, the "Needs" word counts (56, 27, 55, 31, 35), K1 and S7 are updated to match. Tap 3, the list habit, is unchanged. | booklet PDF page 35 (`pdftoppm`); `2022/higher-p2-q8-ms-2.webp`; `2024/ordinary-p2-q1-ms-1.webp`; word counts by `node` |
+| W3 | A1 source line, X1 | "the OL/HL 1.4 table says only 'work with different types of bivariate data'" | Holds: `pdftotext -layout` of `relevant-resources/syllabi/maths.pdf` shows three outcomes in the OL/HL 1.4 row, under the "Ordinary level and Higher level" heading: "discuss populations and samples", "decide to what extent conclusions can be generalised" and "work with different types of bivariate data" | A1: "on types of data, the OL/HL 1.4 table lists only 'work with different types of bivariate data'". X1 says the same and names the other two outcomes. A grep for "says only" and "1.4" finds no other place that calls the four types OL/HL 1.4 content. The Ids list's "`stat-data-types` (OL, syllabus 1.4 …)" stays, since it reports `skills.json`. | syllabus, pdftotext (lines 504-513 Foundation, 556-560 OL/HL) |
+| W4 | Decision 1(e), S8 | "data types are syllabus 1.4" / "puts syllabus 1.4 after 1.6" | Holds: the four types are in the 1.4 Foundation level table only. The 1.4 label comes from `skills.json` (`stat-data-types` "syllabus": "1.4"), and `series.md` line 46 orders by it | Decision 1(e) and S8 now cite the label: "`stat-data-types` is labelled 1.4 in `skills.json` (the four types are in the 1.4 Foundation level table; the OL/HL 1.4 table has types of bivariate data)". The argument about series order stands, since the label is real. | `skills.json` line 5859; `series.md` line 46; syllabus, pdftotext |
+
+### Novice's other findings
+| # | Sev. | Step | Finding | Done? | What changed, or why not |
+|---|---|---|---|---|---|
+| W5 | should | `round-2` question 2 note | "If 2 is 39 … accept it" contradicts the question, which prints "20-30 means at least 20 and less than 30" | **Applied, for a different reason** | The novice's reason doesn't hold by itself. 2025 HL Q4(c), the source of the allowance, prints "at least 24, and less than 30" on the paper, and its scheme still says "No penalty if data is assumed to be integer-valued, i.e., intervals treated as 24 − 29" (both images read again). So a printed boundary did not cancel the allowance there. But that allowance is for data assumed to be whole numbers (ages), and fish lengths are measured, which A3 teaches as continuous. So the accept line goes. The note now says: "If 2 is 39, they read the groups as 20-29: the question says less than 30, so 25, 35, 45, 55." **Kept:** D2's "accept 59", since D2's prompt prints no boundary meaning (the novice's own second option). **Left for you, as open decision 18:** D2's masses are also measured, so the same reasoning would question D2's accept line too. The "settles" bullet, the version 3 changelog and T8 say `round-2` no longer accepts 39. |
+| W6 | should | C1 | The densest step in the lesson: 0.5 minutes, no check, then a 10-mark half-done | **Not applied** | Both proposed fixes cost something the brief rules out or that would break the fade. A typed check inside C1 would put a solo check before C2's half-done (worked, then alone, then half-done, against art. 9's order) and add 0.5-1 minute. Moving the μ / Σ / booklet tap to after C2 would put a second idea into C3, the mode step (art. 8). C2's note already catches the two errors the novice predicts (22.33 for the 6 columns, 8.67 for averaging the points). C1 is already first on "Needs"' list of steps to count for §7's 6 taps and 60 words at build. If the build count passes 6 taps, splitting C1 is the first fix, and it would need your say on adding a step. |
+| W7 | should | `round-2` question 5 | "Foundation, Ordinary or Higher" could fairly be called nominal; the model test fails | **Applied** | Now: "Classify a student's Higher Level grade in a subject (H1, H2, and so on to H8) …". Model: categorical ordinal, labels with a natural order, H1 above H2. Note: "If 5 says nominal: H1 to H8 go in an order. If 5 says numerical: the grades are labels, not amounts you add." Not a star rating (a number, the N3 problem), not a rating like A2's film, not the pack's coffee sizes (pack more). No pack or lesson uses H1-H8 (grep). It also recalls A1's "a number used as a name". |
+| W8 | should | A4 half-done prompt | "Explain why it is numerical discrete" doesn't say what to include | **Applied** | Prompt: "… Explain why it is numerical discrete: say what kind of values the number of messages can take. One line." Note: "'It is counted' or 'you can't send part of a message' is right." The partly cases ("it's a number", "a whole number") stay. |
+| W9 | should | E2 and the exam bridge | The equal-sides rule is stated only for 7 values; the even-count tap is never checked | **Applied in part** | E2's say now states the rule for n values: "(n − 1) ÷ 2 on each side, so of 7 values, 3 and 3". `stat1-V12` adds "(7 − 1) ÷ 2 = 3". **Not done:** changing the half-done to ask how many are needed on each side, which would make three asks in one prompt (§7 rule 3); and a check on the even-count tap, which would add a step. Whether to check the even count stays in open decision 5 (the `round-2` swap), as before. The exam's two-unknowns-above-54 step is the "joining" that "The exam" already says is left to the exam. |
+| W10 | minor | D3 | "Estimate the median" (give a value) is said but never practised | **Not applied** | D3's say already shows both forms ("If it asks you to estimate the median, give one value inside that group, like 15"). A third ask in the half-done prompt (positions, group, value) breaks §7 rule 3. 2023 OL Q9(a)(ii)'s full credit for a value in the group is in D3's source line for the build. |
+| W11 | minor | D2 say | "If a table gives percentages … the total of f is 100" is an unused extra rule | **Applied** | Moved out of D2's `say` into D2's note as a condition ("If they ask about a table of percentages: the total of f is then 100"). The source (2021 OL Q7(a)(iv) Low Partial "Division by 100") stays in D2's source line and the facts section. |
+| W12 | minor | B6, C4, D3 | "As many values come before it as after it" is ambiguous as a count when values repeat | **Applied in part** | The rule sentence is unchanged, word for word, in B6, `stat1-V8` and `before`. B6's say adds after it: "Count places in the list: a repeated value takes a place each time it appears." C4's worked case adds: "It sits at the middle place: 5 places before it and 5 after, whatever the values." **D3 not changed:** it already names the positions (the 10th and 11th) and has no repeated values to count. |
+
+**Not checked in stage 2d:** the note lengths with the wrapper (raw counts only; `round-2` at about 1,003 is the risk);
+tap counts for C1, C4, E2 and E3 (still for the build); whether the June 2027 booklet keeps page 33; whether any other
+list-mean scheme pays for a formula line (only 2024 OL Q1(b) was read for it). D2's "accept 59" for measured masses is
+left to you as open decision 18.
