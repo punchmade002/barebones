@@ -89,6 +89,11 @@ Ranked by marks reached ÷ build cost.
      it into text; **the student confirms or corrects the reading before it is marked** (accents
      and fadas are the easiest thing to misread, and a misread accent must not cost them marks).
      Disclaimer on screen: the reader can make mistakes, check the text before marking.
+     Known risk from the apimarker tests (2026-11-20/22): the readers tried **add accents the
+     student left out**, which would hand out marks not earned, and students were judged
+     unlikely to catch it (the reason handwriting was dropped then). So the reader is told to
+     copy accents exactly, and it is tested on pages with accents deliberately missing before
+     it goes live.
    - *Vocab improver*: after marking, basic words and phrases are flagged with stronger
      alternatives an examiner would reward ("bon" → "enrichissant", "maith" → "thar barr").
      Suggestions come **from the verified topic packets and phrase bank only** (§4), never
