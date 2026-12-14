@@ -6,7 +6,7 @@ import {clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, SHUFFLED, VALUE} from '../Graphics02';
 import {Card, Sfx, slam} from '../reel05/Graphics';
 import {Wordmark} from '../Wordmark';
-import {Reel} from '../reel06/kit';
+import {Reel, Sx, useF, wordAt, type Timing} from '../reel06/kit';
 import timing from './timing.json';
 
 export const REEL07_FRAMES = timing.total;
@@ -18,14 +18,14 @@ const label = {fontFamily, fontWeight: 800, fontSize: 26, letterSpacing: '0.08em
 
 // ── "If you're a sixth year who can't pick up a book to save their life, try this." (113, on frame 0)
 // pick up +48 (book lifts), book +63 (opens), save +74 (head shakes), life +89 (head crashes onto the book).
-const Stickman: React.FC = () => {
-	const f = useCurrentFrame();
-	const lift = interpolate(f, [48, 56], [0, 1], {...clamp, easing: snap});
-	const open = interpolate(f, [61, 67], [0, 1], {...clamp, easing: out});
-	const shake = f >= 72 && f < 84 ? Math.sin((f - 72) * 1.6) * 7 : 0;
-	const crash = interpolate(f, [84, 89, 92, 95], [0, 81, 75, 79], {...clamp, easing: Easing.in(Easing.quad)});
-	const hit = interpolate(f, [89, 90, 100], [0, 1, 0], clamp);
-	const jolt = f >= 89 && f < 95 ? ['0px 8px', '0px -5px', '4px 3px', '-3px 0px', '0px 2px', '0px 0px'][f - 89] : '0px 0px';
+const Stickman: React.FC<{readonly len: number; readonly k: {readonly pick: number; readonly book: number; readonly save: number; readonly life: number}}> = ({len, k}) => {
+	const f = useCurrentFrame(); // keyed straight to this option's word frames (the hook take can change)
+	const lift = interpolate(f, [k.pick, k.pick + 8], [0, 1], {...clamp, easing: snap});
+	const open = interpolate(f, [k.book - 2, k.book + 4], [0, 1], {...clamp, easing: out});
+	const shake = f >= k.save - 2 && f < k.life - 5 ? Math.sin((f - k.save + 2) * 1.6) * 7 : 0;
+	const crash = interpolate(f, [k.life - 5, k.life, k.life + 3, k.life + 6], [0, 81, 75, 79], {...clamp, easing: Easing.in(Easing.quad)});
+	const hit = interpolate(f, [k.life, k.life + 1, k.life + 11], [0, 1, 0], clamp);
+	const jolt = f >= k.life && f < k.life + 6 ? ['0px 8px', '0px -5px', '4px 3px', '-3px 0px', '0px 2px', '0px 0px'][f - k.life] : '0px 0px';
 	const S = {stroke: INK, strokeWidth: 9, strokeLinecap: 'round', fill: 'none'} as const;
 	const bookY = 318 - lift * 30;
 	// arms go limp onto the desk as the body folds (target points are in the rotating body's own frame)
@@ -33,7 +33,7 @@ const Stickman: React.FC = () => {
 	const m = (a: number, b: number) => a + (b - a) * c;
 	const arm = (ex: number, ey: number, hx: number, hy: number) => `215,215 ${m(ex, 236)},${m(ey, 186)} ${m(hx, 249)},${m(hy, 158)}`;
 	return (
-		<Card length={113} enter={false}>
+		<Card length={len} enter={false}>
 			<svg viewBox="0 0 800 470" style={{position: 'absolute', inset: 0, translate: jolt}}>
 				{/* desk + chair */}
 				<line x1={290} y1={340} x2={720} y2={340} {...S} strokeWidth={12} />
@@ -79,9 +79,9 @@ const Stickman: React.FC = () => {
 					<line key={i} x1={400 + dx * 0.6} y1={250 + dy * 0.6} x2={400 + dx * (1 + hit)} y2={250 + dy * (1 + hit)} stroke={ORANGE} strokeWidth={9} strokeLinecap="round" opacity={hit} />
 				))}
 			</svg>
-			<Sfx at={61} src="window-close" volume={0.3} />
-			<Sfx at={89} src="sfx-reel05/impact" volume={0.6} />
-			<Sfx at={89} src="stamp" volume={0.3} />
+			<Sfx at={k.book - 2} src="window-close" volume={0.3} />
+			<Sfx at={k.life} src="sfx-reel05/impact" volume={0.6} />
+			<Sfx at={k.life} src="stamp" volume={0.3} />
 		</Card>
 	);
 };
@@ -89,11 +89,11 @@ const Stickman: React.FC = () => {
 // ── "Barebones gives you everything you need to study for your Leaving Cert," (98)
 // Barebones +1 (wordmark), everything +27 (tiles pop in), Leaving Cert +78 (all light up).
 const FEATURES = ['Notes', 'Flashcards', 'Past papers', 'Marking schemes', 'Exam guides', 'Games'];
-const Everything: React.FC = () => {
-	const f = useCurrentFrame();
+const Everything: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const lit = f >= 78;
 	return (
-		<Card length={98}>
+		<Card length={len}>
 			<div style={{position: 'absolute', left: 0, right: 0, top: 40, display: 'flex', justifyContent: 'center', ...slam(f, 2)}}>
 				<Wordmark width={430} />
 			</div>
@@ -108,20 +108,20 @@ const Everything: React.FC = () => {
 				})}
 			</div>
 			{FEATURES.map((_, i) => (
-				<Sfx key={i} at={27 + i * 4} src="drop" volume={0.22} />
+				<Sx key={i} at={27 + i * 4} src="drop" volume={0.22} />
 			))}
-			<Sfx at={78} src="sfx-reel05/whoosh" volume={0.3} />
+			<Sx at={78} src="sfx-reel05/whoosh" volume={0.3} />
 		</Card>
 	);
 };
 
 // ── "sorted by how valuable it is in an exam," (80) ─ sorted +1, valuable +27. Biology, in Crunch Mode's real order.
 const ROW = 50;
-const Sorted: React.FC = () => {
-	const f = useCurrentFrame();
+const Sorted: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const sort = interpolate(f, [3, 15], [0, 1], {...clamp, easing: snap});
 	return (
-		<Card length={80}>
+		<Card length={len}>
 			<div style={{...label, position: 'absolute', left: 44, top: 34}}>Biology · by exam value</div>
 			{RANKED.map((name, i) => (
 				<div key={name} style={{position: 'absolute', left: 44, width: 540, top: 86 + (SHUFFLED[i] + (i - SHUFFLED[i]) * sort) * ROW, height: ROW - 10, display: 'flex', alignItems: 'center', gap: 14}}>
@@ -140,9 +140,9 @@ const Sorted: React.FC = () => {
 				LEAST
 				<br />▼
 			</div>
-			<Sfx at={3} src="window-close" volume={0.3} />
-			<Sfx at={27} src="stamp" volume={0.35} />
-			<Sfx at={40} src="drop" volume={0.3} />
+			<Sx at={3} src="window-close" volume={0.3} />
+			<Sx at={27} src="stamp" volume={0.35} />
+			<Sx at={40} src="drop" volume={0.3} />
 		</Card>
 	);
 };
@@ -213,11 +213,11 @@ const Game = ({f}: {f: number}) => (
 	</div>
 );
 const NAMES = ['Tests', 'Exam guides', 'Notes', 'Flashcards', 'Games'];
-const Features: React.FC = () => {
-	const f = useCurrentFrame();
+const Features: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const k = PANELS.filter((t) => f >= t - 2).length - 1;
 	return (
-		<Card length={121}>
+		<Card length={len}>
 			{[Test, Guide, Notes, Flash, Game].map((P, i) => {
 				const at = PANELS[i] - 2;
 				const next = PANELS[i + 1] === undefined ? 1e6 : PANELS[i + 1] - 2;
@@ -237,17 +237,27 @@ const Features: React.FC = () => {
 				) : null}
 			</div>
 			{PANELS.map((t) => (
-				<Sfx key={t} at={t - 2} src="window-open" volume={0.22} />
+				<Sx key={t} at={t - 2} src="window-open" volume={0.22} />
 			))}
 		</Card>
 	);
 };
 
-export const Reel07 = () => (
-	<Reel timing={timing}>
-		<Sequence name="Stickman" from={0} durationInFrames={113}><Stickman /></Sequence>
-		<Sequence name="Everything" from={113} durationInFrames={98}><Everything /></Sequence>
-		<Sequence name="Sorted" from={211} durationInFrames={80}><Sorted /></Sequence>
-		<Sequence name="Features" from={291} durationInFrames={121}><Features /></Sequence>
-	</Reel>
-);
+const shot = (t: Timing, line: string) => {
+	const x = t.shots.find((v) => (v as {line?: string}).line === line);
+	if (!x) throw new Error(`no shot ${line}`);
+	return x;
+};
+
+export const Reel07: React.FC<{readonly t?: Timing}> = ({t = timing}) => {
+	const [a, b, c] = [shot(t, 's2'), shot(t, 's3'), shot(t, 's4')];
+	const k = {pick: wordAt(t, 'pick'), book: wordAt(t, 'book'), save: wordAt(t, 'save'), life: wordAt(t, 'life')};
+	return (
+		<Reel timing={t}>
+			<Sequence name="Stickman" from={0} durationInFrames={a.from}><Stickman len={a.from} k={k} /></Sequence>
+			<Sequence name="Everything" from={a.from} durationInFrames={a.durationInFrames}><Everything len={a.durationInFrames} /></Sequence>
+			<Sequence name="Sorted" from={b.from} durationInFrames={b.durationInFrames}><Sorted len={b.durationInFrames} /></Sequence>
+			<Sequence name="Features" from={c.from} durationInFrames={c.durationInFrames}><Features len={c.durationInFrames} /></Sequence>
+		</Reel>
+	);
+};

@@ -1,0 +1,415 @@
+{
+ "shots": [
+  {
+   "take": "take1046e",
+   "trimBefore": 55,
+   "durationInFrames": 103,
+   "from": 0,
+   "line": "q1"
+  },
+  {
+   "take": "take1046e",
+   "trimBefore": 161,
+   "durationInFrames": 46,
+   "from": 103,
+   "line": "q2"
+  },
+  {
+   "take": "take1046e",
+   "trimBefore": 361,
+   "durationInFrames": 66,
+   "from": 149,
+   "line": "q3"
+  },
+  {
+   "take": "take1046e",
+   "trimBefore": 427,
+   "durationInFrames": 42,
+   "from": 215,
+   "line": "q4"
+  },
+  {
+   "take": "take1046e",
+   "trimBefore": 544,
+   "durationInFrames": 70,
+   "from": 257,
+   "line": "q5"
+  },
+  {
+   "take": "take1046e",
+   "trimBefore": 671,
+   "durationInFrames": 43,
+   "from": 327,
+   "line": "q6"
+  }
+ ],
+ "captions": [
+  {
+   "text": " You",
+   "startMs": 0,
+   "endMs": 280,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " need",
+   "startMs": 280,
+   "endMs": 479,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " to",
+   "startMs": 479,
+   "endMs": 629,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " learn",
+   "startMs": 629,
+   "endMs": 1008,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " 140",
+   "startMs": 1008,
+   "endMs": 1697,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " quotes",
+   "startMs": 1697,
+   "endMs": 2196,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " for",
+   "startMs": 2196,
+   "endMs": 2345,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " your",
+   "startMs": 2345,
+   "endMs": 2555,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " English",
+   "startMs": 2555,
+   "endMs": 2934,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Paper",
+   "startMs": 2934,
+   "endMs": 3204,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " Two,",
+   "startMs": 3204,
+   "endMs": 3433,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " and",
+   "startMs": 3473,
+   "endMs": 3580,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " this",
+   "startMs": 3580,
+   "endMs": 3764,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " is",
+   "startMs": 3764,
+   "endMs": 3851,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " the",
+   "startMs": 3851,
+   "endMs": 3987,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " fastest",
+   "startMs": 3987,
+   "endMs": 4316,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " way",
+   "startMs": 4316,
+   "endMs": 4452,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " to",
+   "startMs": 4452,
+   "endMs": 4539,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " do",
+   "startMs": 4539,
+   "endMs": 4626,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " it.",
+   "startMs": 4626,
+   "endMs": 4967,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Tell",
+   "startMs": 5007,
+   "endMs": 5270,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " barebones",
+   "startMs": 5270,
+   "endMs": 5754,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " what",
+   "startMs": 5754,
+   "endMs": 6018,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " your",
+   "startMs": 6018,
+   "endMs": 6281,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " study",
+   "startMs": 6281,
+   "endMs": 6589,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " texts",
+   "startMs": 6589,
+   "endMs": 6897,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " are",
+   "startMs": 6897,
+   "endMs": 7167,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " and",
+   "startMs": 7207,
+   "endMs": 7314,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " it'll",
+   "startMs": 7314,
+   "endMs": 7559,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " suggest",
+   "startMs": 7559,
+   "endMs": 7901,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " quotes",
+   "startMs": 7901,
+   "endMs": 8194,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " for",
+   "startMs": 8194,
+   "endMs": 8341,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you.",
+   "startMs": 8341,
+   "endMs": 8567,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Then",
+   "startMs": 8607,
+   "endMs": 8761,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " it",
+   "startMs": 8761,
+   "endMs": 8847,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " prompts",
+   "startMs": 8847,
+   "endMs": 9165,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you",
+   "startMs": 9165,
+   "endMs": 9310,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " until",
+   "startMs": 9310,
+   "endMs": 9502,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " you",
+   "startMs": 9502,
+   "endMs": 9618,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " remember",
+   "startMs": 9618,
+   "endMs": 9926,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " them",
+   "startMs": 9926,
+   "endMs": 10099,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " word",
+   "startMs": 10099,
+   "endMs": 10311,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " for",
+   "startMs": 10311,
+   "endMs": 10542,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " word.",
+   "startMs": 10542,
+   "endMs": 10900,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " Free",
+   "startMs": 10940,
+   "endMs": 11069,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " until",
+   "startMs": 11069,
+   "endMs": 11381,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " a",
+   "startMs": 11381,
+   "endMs": 11434,
+   "timestampMs": null,
+   "confidence": null
+  },
+  {
+   "text": " thousand",
+   "startMs": 11434,
+   "endMs": 11939,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  },
+  {
+   "text": " users.",
+   "startMs": 11939,
+   "endMs": 12333,
+   "timestampMs": null,
+   "confidence": null,
+   "pageBreakAfter": true
+  }
+ ],
+ "total": 370,
+ "speed": 1.1
+}

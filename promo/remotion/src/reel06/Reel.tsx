@@ -2,10 +2,10 @@
 // pick your texts → it suggests starter quotes (letter for letter from english-quotes.js) → practise by typing until word-perfect; a miss un-learns it.
 // Keyframes are frames from each card's start; comments give the word and its global frame.
 import React from 'react';
-import {Easing, interpolate, Sequence, useCurrentFrame} from 'remotion';
+import {Easing, interpolate, Sequence} from 'remotion';
 import {clamp, fontFamily, out, snap} from '../Graphics';
-import {Card, Sfx, slam} from '../reel05/Graphics';
-import {Reel} from './kit';
+import {Card, slam} from '../reel05/Graphics';
+import {Reel, Sx, useF, type Timing} from './kit';
 import timing from './timing.json';
 
 export const REEL06_FRAMES = timing.total;
@@ -17,10 +17,10 @@ const RED = '#d93025';
 const label = {fontFamily, fontWeight: 800, fontSize: 26, letterSpacing: '0.08em', color: MUTED, textTransform: 'uppercase'} as const;
 
 // ── "You need to learn 140 quotes for your English Paper Two," (113, on frame 0) ─ 140 +33, Paper +97.
-const Quotes140: React.FC = () => {
-	const f = useCurrentFrame();
+const Quotes140: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	return (
-		<Card length={113} enter={false}>
+		<Card length={len} enter={false}>
 			<div style={{position: 'absolute', left: 0, right: 0, top: 26, display: 'flex', justifyContent: 'center', alignItems: 'baseline', gap: 18, scale: interpolate(f, [33, 36, 41], [1, 1.1, 1], {...clamp, easing: out})}}>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 170, lineHeight: 0.85, color: ORANGE, letterSpacing: '-0.03em'}}>140</div>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 76, lineHeight: 1, color: INK}}>QUOTES</div>
@@ -41,20 +41,20 @@ const Quotes140: React.FC = () => {
 				<div style={{fontFamily, fontWeight: 900, fontSize: 70, lineHeight: 1, color: '#fff', backgroundColor: ORANGE, borderRadius: 16, padding: '14px 30px 18px'}}>ENGLISH PAPER 2</div>
 			</div>
 			{[0, 6, 12, 18, 24, 30].map((t) => (
-				<Sfx key={t} at={t} src="sfx-reel05/tick" volume={0.22} />
+				<Sx key={t} at={t} src="sfx-reel05/tick" volume={0.22} />
 			))}
-			<Sfx at={33} src="drop" volume={0.35} />
-			<Sfx at={97} src="stamp" volume={0.45} />
+			<Sx at={33} src="drop" volume={0.35} />
+			<Sx at={97} src="stamp" volume={0.45} />
 		</Card>
 	);
 };
 
 // ── "and this is the fastest way to do it." (50) ─ fastest +21, way +32.
-const Fastest: React.FC = () => {
-	const f = useCurrentFrame();
+const Fastest: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const a = interpolate(f, [4, 21, 24, 27], [-80, 85, 76, 80], {...clamp, easing: out});
 	return (
-		<Card length={50}>
+		<Card length={len}>
 			<div style={{position: 'absolute', left: 250, top: 40, width: 300, height: 150, overflow: 'hidden'}}>
 				<div style={{position: 'absolute', left: 0, top: 0, width: 300, height: 300, borderRadius: 150, background: `conic-gradient(from 270deg, #CFCAC0 0deg 90deg, ${ORANGE} 90deg 180deg, transparent 180deg)`}} />
 				<div style={{position: 'absolute', left: 40, top: 40, width: 220, height: 220, borderRadius: 110, backgroundColor: '#EDEBE6'}} />
@@ -64,8 +64,8 @@ const Fastest: React.FC = () => {
 			<div style={{position: 'absolute', left: 0, right: 0, top: 236, display: 'flex', justifyContent: 'center', ...slam(f, 21)}}>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 92, lineHeight: 1, color: INK, whiteSpace: 'nowrap'}}>FASTEST WAY</div>
 			</div>
-			<Sfx at={4} src="sfx-reel05/whoosh" volume={0.35} />
-			<Sfx at={21} src="stamp" volume={0.4} />
+			<Sx at={4} src="sfx-reel05/whoosh" volume={0.35} />
+			<Sx at={21} src="stamp" volume={0.4} />
 		</Card>
 	);
 };
@@ -74,8 +74,8 @@ const Fastest: React.FC = () => {
 const TEXTS = ['Othello', 'The Great Gatsby', 'Dracula', 'W.B. Yeats', 'John Donne', 'Macbeth'];
 const PICK = [[0, 20], [1, 34], [3, 48]] as const;
 const CHIP = (i: number) => ({x: 50 + (i % 2) * 360, y: 110 + Math.floor(i / 2) * 104});
-const Picker: React.FC = () => {
-	const f = useCurrentFrame();
+const Picker: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const k = PICK.filter(([, t]) => f >= t - 8).length - 1;
 	const target = CHIP(PICK[Math.max(0, k)][0]);
 	const prev = CHIP(PICK[Math.max(0, k - 1)][0]);
@@ -83,7 +83,7 @@ const Picker: React.FC = () => {
 	const cx = k <= 0 ? target.x : prev.x + (target.x - prev.x) * mv;
 	const cy = k <= 0 ? target.y : prev.y + (target.y - prev.y) * mv;
 	return (
-		<Card length={73}>
+		<Card length={len}>
 			<div style={{...label, position: 'absolute', left: 50, top: 40}}>Your texts · Paper 2</div>
 			{TEXTS.map((t, i) => {
 				const at = PICK.find(([j]) => j === i)?.[1];
@@ -100,7 +100,7 @@ const Picker: React.FC = () => {
 			{/* the tap: a finger-tip circle that glides between picks */}
 			<div style={{position: 'absolute', left: cx + 230, top: cy + 30, width: 54, height: 54, borderRadius: 27, backgroundColor: 'rgba(26,25,22,0.35)', border: '4px solid #fff', opacity: interpolate(f, [8, 10, 60, 64], [0, 1, 1, 0], clamp), scale: String(PICK.some(([, t]) => f >= t && f < t + 4) ? 0.75 : 1)}} />
 			{PICK.map(([, t]) => (
-				<Sfx key={t} at={t} src="sfx-reel05/toggle" volume={0.45} />
+				<Sx key={t} at={t} src="sfx-reel05/toggle" volume={0.45} />
 			))}
 		</Card>
 	);
@@ -111,10 +111,10 @@ const SUGGESTED = [
 	{text: '“I am not what I am.”', from: 'Othello · Act 1, Scene 1', at: 10},
 	{text: '“a single green light, minute and far away”', from: 'The Great Gatsby · Chapter 1', at: 22},
 ];
-const Suggest: React.FC = () => {
-	const f = useCurrentFrame();
+const Suggest: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	return (
-		<Card length={46}>
+		<Card length={len}>
 			<div style={{...label, position: 'absolute', left: 50, top: 40, color: ORANGE}}>Suggested for you</div>
 			{SUGGESTED.map((q, i) => (
 				<div
@@ -130,7 +130,7 @@ const Suggest: React.FC = () => {
 				</div>
 			))}
 			{SUGGESTED.map((q) => (
-				<Sfx key={q.at} at={q.at} src="window-open" volume={0.2} />
+				<Sx key={q.at} at={q.at} src="window-open" volume={0.2} />
 			))}
 		</Card>
 	);
@@ -140,8 +140,8 @@ const Suggest: React.FC = () => {
 // prompts +9: the cue shows; a wrong try is typed, shakes red (a miss un-learns the quote); the right one is typed; word for word +51.
 const WRONG = 'I am not who I am.';
 const RIGHT = 'I am not what I am.';
-const Practice: React.FC = () => {
-	const f = useCurrentFrame();
+const Practice: React.FC<{readonly len: number}> = ({len}) => {
+	const f = useF();
 	const first = f < 26;
 	const typed = first ? WRONG.slice(0, Math.max(0, Math.floor((f - 6) * 1.1))) : RIGHT.slice(0, Math.max(0, Math.floor((f - 28) * 1.1)));
 	const miss = f >= 22 && f < 26;
@@ -149,7 +149,7 @@ const Practice: React.FC = () => {
 	const shake = miss ? ['-10px 0px', '10px 0px', '-6px 0px', '0px 0px'][f - 22] : '0px 0px';
 	const box = done ? GREEN : miss ? RED : INK;
 	return (
-		<Card length={78}>
+		<Card length={len}>
 			<div style={{...label, position: 'absolute', left: 50, top: 40}}>Othello · Act 1, Scene 1</div>
 			<div style={{position: 'absolute', left: 50, right: 50, top: 86, fontFamily, fontWeight: 800, fontSize: 38, lineHeight: 1.15, color: INK}}>Iago admits he is not what he seems</div>
 			<div style={{position: 'absolute', left: 50, right: 50, top: 196, height: 110, borderRadius: 20, border: `6px solid ${box}`, backgroundColor: '#fff', display: 'flex', alignItems: 'center', padding: '0 28px', translate: shake}}>
@@ -163,20 +163,21 @@ const Practice: React.FC = () => {
 				<div style={{fontFamily, fontWeight: 900, fontSize: 60, lineHeight: 1, color: '#fff', backgroundColor: GREEN, borderRadius: 14, padding: '12px 26px 16px'}}>✓ WORD FOR WORD</div>
 			</div>
 			{[7, 9, 11, 13, 15, 17, 19, 29, 31, 33, 35, 37, 39, 41, 43].map((t) => (
-				<Sfx key={t} at={t} src="sfx-reel05/tick" volume={0.14} />
+				<Sx key={t} at={t} src="sfx-reel05/tick" volume={0.14} />
 			))}
-			<Sfx at={22} src="drop" volume={0.35} />
-			<Sfx at={51} src="stamp" volume={0.45} />
+			<Sx at={22} src="drop" volume={0.35} />
+			<Sx at={51} src="stamp" volume={0.45} />
 		</Card>
 	);
 };
 
-export const Reel06 = () => (
-	<Reel timing={timing}>
-		<Sequence name="140 quotes" from={0} durationInFrames={113}><Quotes140 /></Sequence>
-		<Sequence name="Fastest" from={113} durationInFrames={50}><Fastest /></Sequence>
-		<Sequence name="Pick texts" from={163} durationInFrames={73}><Picker /></Sequence>
-		<Sequence name="Suggested quotes" from={236} durationInFrames={46}><Suggest /></Sequence>
-		<Sequence name="Practice" from={282} durationInFrames={78}><Practice /></Sequence>
+const PARTS = [['140 quotes', Quotes140], ['Fastest', Fastest], ['Pick texts', Picker], ['Suggested quotes', Suggest], ['Practice', Practice]] as const;
+export const Reel06: React.FC<{readonly t?: Timing}> = ({t = timing}) => (
+	<Reel timing={t}>
+		{PARTS.map(([name, C], i) => (
+			<Sequence key={name} name={name} from={t.shots[i].from} durationInFrames={t.shots[i].durationInFrames}>
+				<C len={t.shots[i].durationInFrames} />
+			</Sequence>
+		))}
 	</Reel>
 );

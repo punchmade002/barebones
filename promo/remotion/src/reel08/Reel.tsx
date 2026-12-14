@@ -6,7 +6,7 @@ import {Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame} from 'r
 import {clamp, fontFamily, out, snap} from '../Graphics';
 import {Sfx} from '../reel05/Graphics';
 import {Wordmark} from '../Wordmark';
-import {Reel} from '../reel06/kit';
+import {Reel, wordAt, type Timing} from '../reel06/kit';
 import timing from './timing.json';
 
 export const REEL08_FRAMES = timing.total;
@@ -17,16 +17,15 @@ const BOARD = {left: 140, top: 1100, width: 800, row: 76, label: 100};
 const TRAY_Y = BOARD.top + 3 * BOARD.row - 32; // a named item pops up on the right of the board, mid-height
 const TILE = {w: 200, h: 64};
 
-// appear = the name is said, land = the tier letter is said
-const ITEMS = [
-	{id: 'notes', tier: 5, appear: 69, land: 101},
-	{id: 'flashcards', tier: 3, appear: 180, land: 223},
-	{id: 'grinds', tier: 1, appear: 307, land: 335},
-	{id: 'studyclix', tier: 2, appear: 409, land: 455},
-	{id: 'barebones', tier: 0, appear: 577, land: 609},
-] as const;
-const SAME = 681; // "All the same resources as Studyclix"
-const END = 743; // the board drops away for the users counter (Free +748)
+// appear = the name is said, land = the tier letter is said; looked up from each option's captions
+type Item = {readonly id: string; readonly tier: number; readonly appear: number; readonly land: number};
+const items = (t: Timing): Item[] => [
+	{id: 'notes', tier: 5, appear: wordAt(t, 'reading'), land: wordAt(t, 'f')},
+	{id: 'flashcards', tier: 3, appear: wordAt(t, 'writing'), land: wordAt(t, 'c')},
+	{id: 'grinds', tier: 1, appear: wordAt(t, 'grinds'), land: wordAt(t, 'a')},
+	{id: 'studyclix', tier: 2, appear: wordAt(t, 'studyclix'), land: wordAt(t, 'b')},
+	{id: 'barebones', tier: 0, appear: wordAt(t, 'barebones'), land: wordAt(t, 's')},
+];
 
 const slotX = BOARD.left + BOARD.label + 16;
 const rowY = (t: number) => BOARD.top + t * BOARD.row + (BOARD.row - TILE.h) / 2;
@@ -52,7 +51,7 @@ const Face: React.FC<{readonly id: string}> = ({id}) => {
 	);
 };
 
-const Tile: React.FC<{readonly item: (typeof ITEMS)[number]}> = ({item}) => {
+const Tile: React.FC<{readonly item: Item; readonly same: number; readonly grey: number}> = ({item, same: SAME, grey}) => {
 	const f = useCurrentFrame();
 	const grab = item.land - 13;
 	const pop = interpolate(f, [item.appear, item.appear + 6], [0, 1], {...clamp, easing: snap});
@@ -72,7 +71,7 @@ const Tile: React.FC<{readonly item: (typeof ITEMS)[number]}> = ({item}) => {
 					border: `4px solid ${linked ? ORANGE : '#F7F6F2'}`,
 					boxShadow: held ? '0 18px 30px rgba(0,0,0,0.55)' : '0 4px 10px rgba(0,0,0,0.35)',
 					scale: String(s),
-					filter: item.id === 'notes' && f >= 115 ? 'grayscale(1) brightness(0.8)' : undefined, // "basically useless"
+					filter: item.id === 'notes' && f >= grey ? 'grayscale(1) brightness(0.8)' : undefined, // "basically useless"
 				}}
 			>
 				<Face id={item.id} />
@@ -93,10 +92,15 @@ const Tile: React.FC<{readonly item: (typeof ITEMS)[number]}> = ({item}) => {
 	);
 };
 
-const TierList: React.FC = () => {
+const TierList: React.FC<{readonly t: Timing}> = ({t}) => {
 	const f = useCurrentFrame();
+	const ITEMS = items(t);
+	const SAME = wordAt(t, 'all');
+	const END = t.shots[t.shots.length - 1].from - 4; // the board drops away for the users counter
+	const S0 = ITEMS[4].land;
+	const grey = t.captions.some((c) => c.text.includes('basically')) ? wordAt(t, 'basically') : wordAt(t, 'wont');
 	const gone = interpolate(f, [END, END + 4], [0, 1], {...clamp, easing: out});
-	const sPulse = interpolate(f, [609, 612, 618], [0, 1, 0], clamp);
+	const sPulse = interpolate(f, [S0, S0 + 3, S0 + 9], [0, 1, 0], clamp);
 	return (
 		<div style={{position: 'absolute', inset: 0, opacity: 1 - gone, translate: `0px ${gone * 120}px`}}>
 			<div style={{position: 'absolute', left: BOARD.left, top: BOARD.top, width: BOARD.width, height: BOARD.row * 6, backgroundColor: '#111', borderRadius: 14, overflow: 'hidden', boxShadow: '0 24px 60px rgba(0,0,0,0.5)'}}>
@@ -119,7 +123,7 @@ const TierList: React.FC = () => {
 				SAME RESOURCES
 			</div>
 			{ITEMS.map((it) => (
-				<Tile key={it.id} item={it} />
+				<Tile key={it.id} item={it} same={SAME} grey={grey} />
 			))}
 			<Sfx at={SAME} src="window-open" volume={0.25} />
 			<Sfx at={END} src="window-close" volume={0.25} />
@@ -127,8 +131,8 @@ const TierList: React.FC = () => {
 	);
 };
 
-export const Reel08 = () => (
-	<Reel timing={timing}>
-		<Sequence name="Tier list" from={0} durationInFrames={END + 5}><TierList /></Sequence>
+export const Reel08: React.FC<{readonly t?: Timing}> = ({t = timing}) => (
+	<Reel timing={t}>
+		<Sequence name="Tier list" from={0} durationInFrames={t.shots[t.shots.length - 1].from + 1}><TierList t={t} /></Sequence>
 	</Reel>
 );

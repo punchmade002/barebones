@@ -1,7 +1,7 @@
 # Languages: the systems a language subject needs
 
-Drafted 2026-12-14. **Proposed, not agreed**: the user picks which systems are in (the
-`/add-language-subject` skill asks in phase 0). Covers Irish, French, Spanish, German, Italian
+Drafted 2026-12-14. **Systems agreed 2026-12-14** (user's replies, §3): all eight are in, with
+the changes noted on each. Still open: §5. Covers Irish, French, Spanish, German, Italian
 and the other LC languages. English has its own plan (`ENGLISH_PLAN.md`).
 
 ## 1. Why languages need new systems
@@ -47,8 +47,10 @@ the LC topics, role-plays, sraith pictiúr or opinion piece.
 Built once (the first language is the pilot), then each later language only fills data.
 Ranked by marks reached ÷ build cost.
 
-1. **Vocab and phrase trainer** (Clozemaster-style). Topic lists (the LC themes: family, school,
-   environment, technology...) plus a frequency list mined by script from past reading and aural
+1. **Vocab and phrase trainer** (Clozemaster-style). **Agreed: one vocab packet per oral/exam
+   topic** (the set topics a student can be asked about: sport, plans after school, family,
+   school, environment, technology...), each with its own learner that tests the student on that
+   packet, plus a frequency list mined by script from past reading and aural
    texts. Each item: target word/phrase, English, one example sentence, audio. Drills: cloze in a
    sentence, typed recall both ways, listen-and-type. Accents strict (a near-miss shows
    "check your accent", not a pass). Spaced repetition: the app has no scheduler today
@@ -56,8 +58,9 @@ Ranked by marks reached ÷ build cost.
 2. **Verb and grammar drills** (code, not a model). Conjugation tables from an open library
    (to check: `mlconjug3` / `verbecc` are said to cover Fr/Es/It/Pt; German and Irish need their
    own source, for Irish perhaps the National Morphology Database / Gramadach; licences to check). Endless drills by tense ×
-   person × verb, marked by code at zero cost. A short rule card per mistake type ("explain my
-   answer"), written once and verified.
+   person × verb, marked by code at zero cost. **Agreed: verb cards** (one per common verb: the
+   tables, the irregular forms, an example per tense) alongside a short rule card per mistake
+   type ("explain my answer"), written once and verified.
 3. **Oral coach.** Three parts:
    - *Topic bank*: the standard conversation questions per topic with HL and OL model answers.
    - *My answers*: the student types facts about themselves; a model drafts answers in the target
@@ -67,36 +70,103 @@ Ranked by marks reached ÷ build cost.
      each with key verbs, a model telling and the follow-up questions examiners ask.
    - *Mock oral with Bear* (later, needs Bear live + speech in): Bear plays the examiner, asks
      follow-ups, ends with a report against the SEC oral criteria (Duolingo Roleplay's report,
-     on LC terms). Speech-in for Irish is the hard part (Whisper is weak; ABAIR's ÉIST is the
-     Irish recogniser, access to check).
+     on LC terms). Viability and pronunciation: §3c.
 4. **Aural trainer.** Real SEC aural audio (the archive has it; our scraper skips it on
-   purpose, `scripts/fetch_exam_papers.py:121`). Cut into the segments the questions use, replay
-   one segment, answer, check against the marking scheme, transcript shown after the attempt
+   purpose, `scripts/fetch_exam_papers.py:121`). **Agreed: change the scraper to download and
+   store the aurals** (skill phase 3), and make them **playable by section and by question**:
+   each paper's audio is cut into sections and question segments with a timestamp map, so a
+   student can play "Section C" or "Q3, second playing" on its own. Replay one segment, answer, check against the marking scheme, transcript shown after the attempt
    (check first whether the SEC publishes transcripts; a Whisper transcript is model-made
    target-language text and falls under §4).
    Tracks which kinds of detail the student misses (numbers, times, places). Beats the free
    apps on per-segment replay and marking, not on content.
 5. **Writing practice + marker.** Past-paper writing tasks by type (opinion piece, letter,
-   diary, dialogue; Irish aiste/scéal/díospóireacht/óráid). **Typed** answers (handwriting
-   for languages is out for now, apimarker decision 2026-11-22). Marked by the existing marker
+   diary, dialogue; Irish aiste/scéal/díospóireacht/óráid). Marked by the existing marker
    pipeline against the SEC bands (communication + language), errors tagged by type and fed
    back into system 2. A phrase bank for structure (linking words, opinion phrases; also on
-   the timeline).
+   the timeline). **Agreed 2026-12-14 (replaces the typed-only rule of 2026-11-22):**
+   - *Handwriting checker*: the student photographs a handwritten answer; a vision model reads
+     it into text; **the student confirms or corrects the reading before it is marked** (accents
+     and fadas are the easiest thing to misread, and a misread accent must not cost them marks).
+     Disclaimer on screen: the reader can make mistakes, check the text before marking.
+   - *Vocab improver*: after marking, basic words and phrases are flagged with stronger
+     alternatives an examiner would reward ("bon" → "enrichissant", "maith" → "thar barr").
+     Suggestions come **from the verified topic packets and phrase bank only** (§4), never
+     invented on the spot, and each one shows the sentence rewritten so the grammar still fits.
 6. **Reading comprehension bank.** The content-subject exam bank (crops, scan, fill, check)
    with a language brief: answers from the scheme only; grammar questions ("find a verb in the
    preterite") checked by code where possible.
 7. **Irish literature.** Prós, filíocht, litríocht bhreise: reuse English's poem, quote and
    key-moment systems (`english-poems.js`, `english-quotes.js`, `english-moments.js`), with the
-   same copyright rules.
-8. **Language Crunch** (open). Crunch cuts facts by exam value; languages have no point graph.
-   The equivalent is a marks-per-hour plan by component (oral first, since it's sat in
-   March/April). User's call whether this is worth building.
+   same copyright rules. **Agreed: quote learners**, with two additions for typing in Irish
+   (and later any language with accents):
+   - an **"Ignore fadas/accents"** toggle (off by default; when on, á = a for marking, and the
+     result still shows the correct spelling);
+   - a **"How do I type á?"** button that shows the steps for the student's own device
+     (iPhone/iPad and Android: hold the letter; Mac: Option+E then the letter; Windows: the
+     Irish or US-International keyboard; Chromebook: the same), detected from the browser,
+     with the others one tap away. The same button sits on every typed language drill.
+8. **Language Crunch** (**agreed, works differently**). Crunch cuts facts by exam value;
+   languages have no point graph. Instead it plans by **marks per hour**: which components and
+   which topics give the most marks for the time left (oral first, since it's sat in
+   March/April; the topics most asked in past orals and papers; the writing task types most
+   likely to come up). Designed in the pilot's phase 0, not copied from content Crunch.
 
 Bear uses all of it: imports vocab, verbs, oral topics and writing bands into the knowledge
-map; voice in for oral practice (BEAR.md, LEARNING.md art. 34). TTS voice per language is the
-user's pick from listening samples (they rejected six Kokoro English voices on quality; Kokoro's
-Fr/Es/It voices are untested; Imogen is English only). Irish needs ABAIR or similar (dialect:
-Connacht, Munster, Ulster; licence to check).
+map; voice in for oral practice (BEAR.md, LEARNING.md art. 34). Target-language audio: §3c.
+
+## 3c. Audio and pronunciation (the user's main worry)
+
+Pronunciation counts in the oral, and a student who copies a wrong model voice learns it wrong.
+So target-language audio is held to the same bar as target-language text (§4).
+
+**Everything a student is told to copy is pre-rendered, never live.** Vocab, verb cards, model
+oral answers, sraith pictiúr tellings, role-plays and the examiner's standard questions are a
+fixed list of lines, so each is made once, checked, and stored as a file. That changes the
+economics: the cost is per line, once, not per student per play, so the best voices are
+affordable, and a person can listen to the files before they ship. Bear's English voice stays
+Imogen (local, live); target-language lines use a separate voice per language.
+
+Sources, best first:
+1. **Real SEC aural audio** (native speakers): the listening practice itself.
+2. **Native-speaker recordings** for the lines that matter most: the oral topic-bank model
+   answers and key phrases (a few hundred lines per language, a few hours of a speaker's time;
+   guess, not measured). Irish especially, and per dialect if we offer more than one.
+3. **Top cloud TTS, pre-rendered**: candidates ElevenLabs (Fr/Es/De/It; Irish not confirmed in
+   its v3/v4 lists), Azure Neural (Fr/Es/De/It, and Irish voices Orla and Colm, current status to
+   check), Google. One-off cost for a whole language's lines is small (guess: tens of euro, to
+   be measured on the pilot's real character count).
+4. **ABAIR (TCD)** for Irish: the best Irish synthesis, three dialects, but commercial use
+   needs written permission from the team (abair.ie terms); ask them.
+5. Local models (Phonon, Kokoro): not for target-language lines unless they pass the listening
+   test; the user rejected six Kokoro English voices on quality.
+
+**Checks on every rendered file** (pipeline, before shipping):
+- *Round trip*: transcribe the file back with Whisper and compare with the text; a mismatch
+  (dropped word, wrong word) flags the line for re-render or a human. Cheap, catches gross
+  errors, cannot judge accent or liaison.
+- *Human listening pass*: the teacher check (§5) includes listening to a sample of the audio,
+  and every flagged line.
+- *Report button* on every audio clip in the app ("this sounds wrong"), feeding a re-check list.
+- The voice per language is the user's pick from side-by-side samples of the same lines.
+
+**Pronunciation feedback for the student** (three steps, cheapest first):
+1. *Record and compare* (no model): the student records a line and plays it back next to the
+   model audio. Works offline, every language, costs nothing.
+2. *Scored pronunciation*: a pronunciation-assessment service scores the student's recording
+   per word and per sound against the expected text (Azure Pronunciation Assessment does
+   phoneme-level scores; French, Spanish and German reported GA, Italian not confirmed, no Irish).
+   A transcript alone can't do this: speech-to-text guesses the word the student meant and hides
+   the mispronunciation. Short lines only, so cost per student stays low.
+3. *Mock oral with Bear* (later). Is it viable? Each turn is speech-to-text → Claude → speech.
+   - *Pace*: streamed, roughly 1–3 s per reply (guess, to measure), close to a real examiner's pause.
+   - *Voice quality*: the examiner's standard questions are a fixed bank, so they are
+     **pre-rendered** in the checked voice; only Bear's unscripted follow-ups need live speech,
+     and those can be short. The end-of-session report is in English, in Imogen's voice.
+   - *Pronunciation*: comes from step 2 on the student's turns, not from the conversation model.
+   - *Cost*: a 10-minute mock is a handful of short model calls plus a few minutes of speech
+     recognition (guess: tens of cent each, to measure before pricing it; Master tier).
+   - *Irish*: the weak link (speech recognition and scoring); likely French/Spanish first.
 
 ## 3b. How this follows LEARNING.md
 
@@ -107,8 +177,8 @@ writing models before marked attempts. Art. 12 (mostly right): drills start with
 regular verbs. Art. 16–17 (different mistakes, correct before it sets): marked writing tags each
 error and sends the student to its drill straight away. Art. 18 (traps in advance): CER traps
 become rule cards and oral tips. Art. 34 (short things spoken): voice for oral practice only.
-Art. 35 (practise the way you're tested): orals are spoken, but writing is typed for now, not
-handwritten (apimarker decision), a known gap.
+Art. 35 (practise the way you're tested): orals are spoken, and writing can be handwritten and
+photographed (handwriting checker, system 5), as in the exam.
 Teaching first (LESSONS.md): language lessons are not part of this build; Bear-led lessons per
 topic come later, in their own sessions, as for content subjects.
 
@@ -130,7 +200,8 @@ Haiku never writes or checks target-language text.
 - Teacher check: who, how many items per language, before or after launch.
 - Aural audio: host it ourselves (size, SEC reuse terms) or link to the SEC files.
 - Irish dialect for audio; ABAIR access and licence.
-- Whether Language Crunch is wanted.
+- Target-language voice per language (listening test, §3c); native-speaker recordings: who, how many lines.
+- Pronunciation scoring service (step 2 of §3c): which, and which tier gets it.
 - Whether the NCCA's redeveloped MFL specs (approved May 2025, first-exam year not found)
   change anything for 2027–28.
 

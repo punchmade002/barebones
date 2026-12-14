@@ -11,6 +11,13 @@ import {Reel05, REEL05_FRAMES} from './reel05/Reel';
 import {Reel06, REEL06_FRAMES} from './reel06/Reel';
 import {Reel07, REEL07_FRAMES} from './reel07/Reel';
 import {Reel08, REEL08_FRAMES} from './reel08/Reel';
+import o06B from './reel06/opt-06B.json';
+import o07A from './reel07/opt-07A.json';
+import o07B from './reel07/opt-07B.json';
+import o08A from './reel08/opt-08A.json';
+import o08B from './reel08/opt-08B.json';
+import o08C from './reel08/opt-08C.json';
+
 import {V1, V1_FRAMES} from './v1/Reel';
 import {V2, V2_FRAMES} from './v2/Reel';
 import {V3, V3_FRAMES} from './v3/Reel';
@@ -29,6 +36,11 @@ const Root = () => (
     <Composition id="Reel07" component={Reel07} durationInFrames={REEL07_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel08" component={Reel08} durationInFrames={REEL08_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel02b" component={Reel02b} durationInFrames={482} fps={30} width={1080} height={1920} />
+    <Folder name="Energised-options">
+      {([['O06B', Reel06, o06B], ['O07A', Reel07, o07A], ['O07B', Reel07, o07B], ['O08A', Reel08, o08A], ['O08B', Reel08, o08B], ['O08C', Reel08, o08C]] as const).map(([id, C, t]) => (
+        <Composition key={id} id={id} component={() => <C t={t as never} />} durationInFrames={t.total} fps={30} width={1080} height={1920} />
+      ))}
+    </Folder>
     <Folder name="Reel02-variants">
       <Composition id="V1" component={V1} durationInFrames={V1_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="V2" component={V2} durationInFrames={V2_FRAMES} fps={30} width={1080} height={1920} />

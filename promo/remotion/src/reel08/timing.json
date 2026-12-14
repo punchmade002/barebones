@@ -1,82 +1,95 @@
 {
  "shots": [
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 36,
    "durationInFrames": 68,
-   "from": 0
+   "from": 0,
+   "line": "h53"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 457,
    "durationInFrames": 32,
-   "from": 68
+   "from": 68,
+   "line": "n53a"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 493,
    "durationInFrames": 79,
-   "from": 100
+   "from": 100,
+   "line": "n53b"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 647,
    "durationInFrames": 43,
-   "from": 179
+   "from": 179,
+   "line": "f53a"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 692,
    "durationInFrames": 28,
-   "from": 222
+   "from": 222,
+   "line": "f53b"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 721,
    "durationInFrames": 56,
-   "from": 250
+   "from": 250,
+   "line": "f53c"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 814,
    "durationInFrames": 102,
-   "from": 306
+   "from": 306,
+   "line": "g53"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 986,
    "durationInFrames": 46,
-   "from": 408
+   "from": 408,
+   "line": "c53a"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 1045,
    "durationInFrames": 24,
-   "from": 454
+   "from": 454,
+   "line": "c53b"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 1070,
    "durationInFrames": 98,
-   "from": 478
+   "from": 478,
+   "line": "c53c"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 1262,
    "durationInFrames": 32,
-   "from": 576
+   "from": 576,
+   "line": "b53a"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 1295,
    "durationInFrames": 139,
-   "from": 608
+   "from": 608,
+   "line": "b53b"
   },
   {
-   "take": "take15",
+   "take": "take15v",
    "trimBefore": 1472,
    "durationInFrames": 41,
-   "from": 747
+   "from": 747,
+   "line": "fr53"
   }
  ],
  "captions": [
@@ -573,5 +586,6 @@
    "pageBreakAfter": true
   }
  ],
- "total": 788
+ "total": 788,
+ "speed": 1.0
 }
