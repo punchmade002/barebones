@@ -141,7 +141,7 @@ methods call for a different shape, propose it in the outline (stage 2) and let 
 |---|---|---|
 | `intro` | What the skill is and why it matters, in the exam and in life. "Nothing's marked, and a guess is fine." | task next, label "Go" |
 | `check-1`… (2-3 checks) | Quick check. **Purpose (user, 2026-12-10): skip what they already know, and fix a missing basic.** | unscored. Prerequisites only, never the lesson's own idea, which a beginner can't know yet. A wrong reply teaches the basic in a line or two (osmosis check-3 does this for diffusion). The three replies end on the same closing sentence, word for word (check-2: "That difference matters a lot later."). |
-| `A0` | The hook: a concrete everyday puzzle (limp celery goes crisp in water; salted cucumber goes limp), said plainly: what happens, why it's surprising, and what this lesson will explain | unscored typed step: a plain "why do you think…" guess. Bear reads what they wrote and doesn't teach yet. |
+| `A0` | The hook: a concrete everyday puzzle (limp celery goes crisp in water; salted cucumber goes limp), said plainly: what happens, why it's surprising, and what this lesson will explain | unscored typed step: a direct prediction about the outcome, with the choices named ("into the celery or out of it?"; **Ask directly**, §7). Bear reads what they wrote and doesn't teach yet. |
 | `A1`… | Teach A: one model, one new idea per step (art. 8), a check after most | The model is the notes' own, kept all the way through. Never two models of one idea. |
 | from `A5` on, through B and C | **The fade (art. 9):** worked example, then half-done, then the exam done alone | See below |
 | `round-1` | First marked round | questions on Sonnet (§10) |
@@ -214,19 +214,53 @@ boxes…"). The user found long text overwhelming; that is why the stage exists.
   - **No teasing, no figures of speech** (user, 2026-12-14, on the genetic-code hook: "language is too flowery
     and it's unclear what it's trying to teach"). Say the fact, not "here's something that sounds impossible".
     No metaphor the student must decode ("an instruction written for a human"): say what it means.
-  - Every step says what it teaches before it asks anything. A question says what kind of answer it wants, and
-    asks only about something the student has had a way to think about.
+  - Every step says what it teaches before it asks anything. Its question asks only about something the
+    student has had a way to think about, and is direct (**Ask directly**, below).
 - **Scheme wording over textbook jargon.** Students learn and write what the scheme pays ("more concentrated
   than"). Jargon the scheme doesn't need (hypotonic, hypertonic, isotonic) is named once as a translation and
   never tested.
 - Teach the sentence shape the scheme pays, then make the student apply it to a new case.
   - Osmosis: three parts, three marks each.
   - An SRP scheme: one clear point per sentence, N of them, plus the named items.
-- **Every prompt says what is wanted** (memory note test-mode-question-wording):
-  - Name the content to give: "which way, and why"; "name the structure and say what it does".
-  - Typed and marked prompts give a length the student can see: "in one line", "two or three sentences", or
-    "(N marks)" on exam parts.
-  - Write each prompt against its step's model answer, and re-check it when the model answer changes.
+- **Ask directly** (user, 2026-12-14: "these questions seem too indirect, the user won't know what they're being
+  asked". It kept recurring, so it is a rule here, and the test checks what a script can). A student who reads
+  only the question, with the step's `say` covered, must know exactly what to write or tap. Every `prompt`,
+  every question in a box, and a question left at the end of `say` follows these. A real exam part keeps its
+  printed wording.
+  1. **Start with what to do.** A command word the scheme uses (Name, State, Write, Give, Calculate, Explain,
+     Describe), or a question word that names the thing (Which base…? How many…? What percentage…?).
+  2. **Name the thing asked about**, by its taught name: "the mRNA", "the anticodon", "the cell wall". Never "it",
+     "this", "that one" or "the message".
+  3. **One thing per question.** Two only when both are named: "Name the process and explain why it happens".
+     Never a tacked-on "and why?" or "which mark, and why?".
+  4. **Say the form of the answer:** a word, a sequence of letters, a number, a choice between named options, or
+     a length the student can see ("in one line", "two or three sentences", "(N marks)" on exam parts).
+  5. **Stand alone.** Put the facts it needs in the question. Not "Back to the start:", "as before", "the one
+     above". A picture on the same step may be named ("in the picture").
+  6. **No hedging or guess-why.** Not "How could…", "Why might…", "What do you think…", "Why do you think…", "Can
+     you…". Ask "Explain why…", "What happens to…?".
+  7. **Literal verbs, the scheme's own.** A gene "codes for" a protein, not "decides" or "holds" it; a base "pairs
+     with", it doesn't "stand for". No metaphor in a question, ever.
+  8. **A whole sentence.** A question ends in "?", an instruction in "." or in ":" followed by what to write. A sentence for the student to
+     finish is in quotes after "Finish this:" (osmosis C1). Never a bare half-sentence ending "…".
+  9. **Predictions and hooks ask about an outcome the student can picture, with the choices named**: "In each
+     one, did water move into the vegetable or out of it?" Not "why do you think it went that way?". The reason
+     is taught after.
+- **Two tests before a question is kept:**
+  - **Cover test:** hide `say`. Could a student who did the earlier steps say what kind of answer is wanted?
+  - **Model test:** write the model answer (`note`) first. If the question could fairly get a different kind of
+    answer (a reason instead of a name, a story instead of a sequence), rewrite the question, not the note.
+    Re-check the question whenever the model answer changes (memory note test-mode-question-wording).
+- **Rewrites from the first three lessons**, so the pattern is clear:
+
+  | Indirect | Direct |
+  |---|---|
+  | How could four letters be enough to store all those instructions? | Which changes from one instruction to the next: the letters used, or their order? One line, a guess is fine. |
+  | Each of these answers loses a mark. Which mark, and why? | Each answer below loses one mark. For each, name the mistake and write the correct words, in one line each. |
+  | A new nucleotide joins a strand by a bond between… | A new nucleotide joins a strand. Which two parts does the bond link? |
+  | Explain how the gene decides the seed shape. | Explain how the gene controls the seed shape: gene, enzyme, starch, seed. Two or three sentences. |
+  | Back to the start: how can a bacterium make human insulin from a human gene? | Explain why a bacterium given the human insulin gene makes human insulin, in one or two lines. |
+  | Why might changing one base change a trait, and why might it change nothing at all? | One base in a gene changes. Give one way this can change the trait and one way it can change nothing, in one or two lines. |
 
 ## 8. Step reference
 

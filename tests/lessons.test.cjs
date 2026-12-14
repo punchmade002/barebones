@@ -279,6 +279,30 @@ for (const id of ids) {
   });
 }
 
+test("every lesson question is asked directly (LESSONS.md §7, Ask directly)", () => {
+  // What a script can see of the rule. The cover test and the model test are still a reader's job.
+  const INDIRECT = /\b(how could|why might|what do you think|why do you think|can you|back to the start|as before|the one above|which mark, and why)\b|\bdecides?\b|,? and why\?$/i;
+  const LENGTH = /\b(lines?|sentences?|words?)\b|\(\d+ marks?\)|\bFinish\b|\bStart it\b/i;
+  const [a, done] = soft();
+  for (const [id, L] of Object.entries(data)) {
+    for (const x of L?.steps || []) {
+      if (x.id === "exam") continue; // a real paper's printed wording
+      const t = x.task, qs = [];
+      if (t.prompt) qs.push([`${x.id} prompt`, t.prompt, t.type === "type"]);
+      (t.questions || []).forEach((q, i) => qs.push([`${x.id} question ${i + 1}`, q, true]));
+      if (t.type === "choice" && !t.prompt) { const m = x.say.match(/(^|[.!:]\s+)([^.!:]*\?)\s*$/); if (m) qs.push([`${x.id} question in say`, m[2], false]); }
+      for (const [where, q, written] of qs) {
+        const last = q.trim().split("\n")[0].trim();
+        const m = last.match(INDIRECT);
+        a.equal(m, null, `${id} ${where}: "${m?.[0]}" is indirect; ask it directly`);
+        a.doesNotMatch(q.trim(), /(…|\.\.\.)$/, `${id} ${where}: a bare half-sentence; put a sentence to finish in quotes after "Finish this:"`);
+        if (written) a.match(q, LENGTH, `${id} ${where}: say how long the answer is ("in one line", "two sentences")`);
+      }
+    }
+  }
+  done();
+});
+
 test("the voice script splits stage text the way the player does (LESSONS.md §16)", () => {
   // A line with no clip only goes silent, so drift here would show up as a quiet lesson, not an error.
   const player = read("bear-chat.js"), voice = read("scripts/lesson-audio-texts.mjs");
